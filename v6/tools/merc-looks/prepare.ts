@@ -20,6 +20,7 @@ import POSES from '../../../v5/src/unitart/data/poses.json';
 import { ARCHETYPES } from '../../../v5/src/engine/roster/archetypes';
 import type { PoseArchetype } from '../../../v5/src/unitart/deal';
 import { artRace } from '../../../v5/src/unitart/input';
+import { buildingWorkFor, preservedWork } from './work-poses';
 import { CONCISE_SHEET_STYLE, offlinePrompts, primaryKit, writePrompts, type OfflinePromptSpec } from './prompts';
 
 type Concept = {
@@ -43,9 +44,10 @@ type Concept = {
   legacyKey: string | null;
   // E-0473 battle looks per fighting style: the roster kit for the combat poses, the camp chore, optional strike lines, the archetypes.
   styleLook?: boolean;
+  artPersona?: string;
   style?: string;
   poseKit?: string;
-  work?: { trade: string; a: string; b: string };
+  work?: { trade: string; pose?: string; a: string; b: string; source?: string };
   windup?: string;
   attack?: string;
   archetypes?: string[];
@@ -124,8 +126,10 @@ const WORK_END: Record<string, string> = {
 };
 
 function poseFor(look: Concept, slot: string, kit: string): PoseArchetype {
+  const allowed = look.styleLook && kit === 'unarmed' && slot === 'serious'
+    ? [...STANCES.serious, 'beast-crouch', 'knuckle-crack'] : STANCES[slot];
   const vetted = ROSTER[slot]!.filter(p =>
-    (!STANCES[slot] || STANCES[slot].includes(p.id)) && (!p.kits || p.kits.includes('any') || p.kits.includes(kit)));
+    (!allowed || allowed.includes(p.id)) && (!p.kits || p.kits.includes('any') || p.kits.includes(kit)));
   const matches = vetted.filter(p => p.temperaments.some(t => TEMPERAMENTS[look.group]?.includes(t)));
   const acceptable = vetted.filter(p => p.temperaments.includes('any'));
   // Prefer a match, with a smaller share of temperament-neutral alternatives.
@@ -163,11 +167,35 @@ const STRIKES: Record<string, [string, string][]> = {
     ['kneeling beside the companion, one hand on its back, both facing right', 'pointing right with the whole arm as the companion springs to the right at full reach']],
 };
 
-function useKit(line: string, ranged: boolean, slung = false, named?: string): string {
+// New looks keep long equipment upright in the narrow wind-up cell.
+const NARROW_WINDUPS: Record<string, readonly [string, string]> = {
+  heavy: [
+    'feet planted wide, both hands drawing the T upright against the rear shoulder as the torso coils away',
+    'knees bent, both hands low and the T angled tightly upright behind the rear hip, ready to sweep',
+  ],
+  melee: [
+    'side-on, the T upright and drawn close to the rear hip, the free hand reaching forward at chest height',
+    'feet apart, the T standing diagonally beside the rear shoulder, elbow bent close, ready to cut',
+  ],
+  shield: [
+    'the shield raised before the chest, the T held upright just behind the shield beside the shoulder',
+    'crouched behind the shield, gripping the T low with its tip angled up close to the rear leg',
+  ],
+  dual: [
+    'knees bent, weapons crossed close before the chest, both hilts below the shoulders',
+    'weight on the rear foot, one weapon held upright beside the cheek and the other drawn back at the hip',
+  ],
+  caster: [
+    'feet set apart, holding the T upright close beside the rear shoulder, the free palm open at chest height',
+    'braced side-on, the T held upright in front with both hands below the chest, eyes on the target',
+  ],
+};
+
+function useKit(line: string, ranged: boolean, slung = false, named?: string, long = false): string {
   const tool = named ?? (ranged ? 'ranged weapon' : 'work kit');
   return line
     .replace(/the weapon slung on the back or the companion at the boots/g, 'kit secured at the hip')
-    .replace(/the weapon (?:slung on the back|leaning upright against the (?:shoulder|hip))/g, `the ${tool} ${slung ? 'secured at the hip' : 'settled close against the body'}`)
+    .replace(/the weapon (?:slung on the back|leaning upright against the (?:shoulder|hip))/g, `the ${tool} ${slung ? (long ? 'secured upright on the back' : 'secured at the hip') : 'settled close against the body'}`)
     .replace(/the weapon|the tool/g, `the ${tool}`)
     .replace(/the trade's small object|the trade's object|the finished piece of the trade/g, 'the small object from the kit');
 }
@@ -233,21 +261,37 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
   const poses = Object.fromEntries(Object.keys(STANCES).map(slot => [slot, poseFor(look, slot, kit)]));
   const anatomical = look.style === 'Natural weapons' || look.style === 'Beast form';
   const handsOnly = anatomical || kit === 'unarmed';
-  const line = (slot: string): string => handsOnly
+  const long = !!look.styleLook && /\b(?:staff|spear|halberd|bow|crossbow|pike|scythe|greatsword|zweihänder|maul)\b/i.test(fighter ?? '');
+  const poseLine = (pose: string, slung = false): string => {
+    if (look.styleLook && handsOnly) return pose.replace(/, (?:the weapon|the other hand on the planted weapon)[^,.]*/g, '');
+    if (look.styleLook && look.style === 'Animal companion') {
+      return pose.replace(/, the weapon [^,.]+/g, ', the companion close at the boots');
+    }
+    return useKit(pose, ranged, slung, fighter, long).replace('kit secured at the hip', 'kit strapped close against the body');
+  };
+  const line = (slot: string): string => handsOnly && !look.styleLook
     ? HANDS_ONLY[slot]!
-    : useKit(poses[slot]!.line, ranged, slot === 'leisure' || slot === 'rest', fighter)
-      .replace('kit secured at the hip', 'kit strapped close against the body');
+    : poseLine(poses[slot]!.line, slot === 'leisure' || slot === 'rest');
   const [restPose, restA, restB] = line('rest').split(/ A: | \/ B: /);
   if (!restPose || !restA || !restB) throw new Error(`Invalid rest pair: ${poses.rest!.id}`);
   const mainTool = primaryKit(look.kit);
-  const work = look.work
-    ? { trade: look.work.trade, pose: 'keeps both feet planted and the working hands visible', a: look.work.a, b: look.work.b }
+  const authoredWork = look.work;
+  const selectedWork = authoredWork && look.styleLook && !authoredWork.pose && !preservedWork.has(look.seedName ?? '')
+    ? buildingWorkFor(authoredWork.trade, look.name, look.style === 'Animal companion')
+    : authoredWork;
+  const work = selectedWork
+    ? {
+        trade: selectedWork.trade,
+        pose: selectedWork.pose ? poseLine(selectedWork.pose, true).replace(/[.]$/, '') : 'keeps both feet planted and the working hands visible',
+        a: selectedWork.a,
+        b: selectedWork.b,
+      }
     : ranged
     ? { trade: 'Crafting', pose: 'stands with gear held at waist height', a: sling ? 'pulls the sling cord taut between hands' : 'draws the string back with bent elbows', b: sling ? 'raises one clay shot and cups it deep in the sling' : 'places a bright quarrel in the track with the free hand extended' }
     : { trade: look.skill, pose: `stays planted with the ${mainTool} in clear view`, a: WORK_START[look.skill]!, b: WORK_END[look.skill]! };
   if (!work.a || !work.b) throw new Error(`Missing trade motion: ${look.skill}`);
   const temperament = TEMPERAMENTS[look.group] ?? [];
-  const primary = ARCHETYPES.find(a => archetypes.includes(a.name) && temperament.includes(a.temperament))?.name ?? archetypes[0] ?? '';
+  const primary = look.artPersona ?? ARCHETYPES.find(a => archetypes.includes(a.name) && temperament.includes(a.temperament))?.name ?? archetypes[0] ?? '';
   return {
     _sheet: { body: look.body, bulge: male && look.bulge === 'large' ? 'large' : 'none', body_hair: look.bodyHair ?? 'no', look_family: look.group },
     name: look.name, race, gender: look.gender, skill: look.skill, furry,
@@ -267,14 +311,22 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
       splash: look.action,
       idle: 'a relaxed, confident stance with shoulders lowered, the near forearm down by the hip and any held gear carried low',
       ...(look.styleLook ? (() => {
-        const options = STRIKES[look.style === 'Natural weapons' ? 'claws' : look.style === 'Crossbow' ? 'crossbow' : kit] ?? STRIKES.melee!;
-        const [windup, attack] = options[createHash('sha256').update(look.name + '/strike').digest().readUInt32BE() % options.length]!;
+        const styleKit = look.style === 'Natural weapons' ? 'claws' : look.style === 'Crossbow' ? 'crossbow' : kit;
+        const options = STRIKES[styleKit] ?? STRIKES.melee!;
+        const index = createHash('sha256').update(look.name + '/strike').digest().readUInt32BE() % options.length;
+        const [originalWindup, originalAttack] = options[index]!;
+        const windup = NARROW_WINDUPS[styleKit]?.[index] ?? originalWindup;
+        const attack = styleKit === 'caster' && index === 1
+          ? 'steps to the right and drives the T forward in both hands at shoulder height, weight over the front foot'
+          : originalAttack;
         return { windup: look.windup ?? windup.replace(/\bT\b/g, fighter!), attack: look.attack ?? attack.replace(/\bT\b/g, fighter!) };
       })() : combat(look)),
       hurt: line('hurt').split(';')[0]!,
       victory: line('victory'),
       serious: !handsOnly && ['tool-raised-guard', 'upright-guard-by-face'].includes(poses.serious!.id)
-        ? 'steps into a wide brace with bent knees and leans forward, both hands held low in front of the hips and eyes fixed to the right'
+        ? look.styleLook && poses.serious!.id === 'upright-guard-by-face'
+          ? `turns side-on, bends the front knee and holds the ${fighter} upright close to the rear shoulder, eyes fixed right`
+          : 'steps into a wide brace with bent knees and leans forward, both hands held low in front of the hips and eyes fixed to the right'
         : line('serious'),
       leisure: line('leisure'),
       rest: { pose: restPose, a: restA, b: restB },

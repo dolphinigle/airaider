@@ -65,7 +65,7 @@ def frame_paths(spec):
     return name, layout, groups, hint
 
 
-def montage(group, out):
+def montage(group, out, *, numbered=False):
     ims = [(r, Image.open(p).convert('RGBA')) for r, p in group]
     H0 = max(im.height for _, im in ims)
     # rows of cells, each frame at one scale; pick the scale so the montage is about 1.15 MP
@@ -73,9 +73,16 @@ def montage(group, out):
         W = 1500; rows, row, x = [], [], 0
         for r, im in ims:
             w = int(im.width * s) + 12
+            if numbered and r == 'attack' and im.width > 640:
+                if row:
+                    rows.append(row)
+                rows.append([(r, im)])
+                row, x = [], 0
+                continue
             if row and x + w > W: rows.append(row); row, x = [], 0
             row.append((r, im)); x += w
-        rows.append(row)
+        if row:
+            rows.append(row)
         Ht = len(rows) * (int(H0 * s) + 34)
         Wt = max(sum(int(im.width * s) + 12 for _, im in rw) for rw in rows)
         if Wt * Ht <= 1_150_000: break
@@ -95,9 +102,12 @@ def montage(group, out):
             for i in range(11):
                 gx, gy = x + 6 + round(i * (w - 1) / 10), top + round(i * (h - 1) / 10)
                 d.line([(gx, top), (gx, top + h)], fill=(0, 230, 230), width=1); d.line([(x + 6, gy), (x + 6 + w, gy)], fill=(0, 230, 230), width=1)
-                if i % 5 == 0:
-                    d.text((gx + 2, top + 2), str(i), fill=(0, 255, 255), font=g, stroke_width=2, stroke_fill=(0, 0, 0))
-                    d.text((x + 8, gy + 1), str(i), fill=(0, 255, 255), font=g, stroke_width=2, stroke_fill=(0, 0, 0))
+                if numbered or i % 5 == 0:
+                    label_x = gx - 14 if numbered and i == 10 else gx + 2
+                    label_y = min(gy + 1, top + h - 13) if numbered else gy + 1
+                    d.text((label_x, top + 2), str(i), fill=(0, 255, 255), font=g, stroke_width=2, stroke_fill=(0, 0, 0))
+                    if i or not numbered:
+                        d.text((x + 8, label_y), str(i), fill=(0, 255, 255), font=g, stroke_width=2, stroke_fill=(0, 0, 0))
             x += w + 12
         y += int(H0 * s) + 34
     canvas.save(out, quality=88)
@@ -395,18 +405,22 @@ def overlay(frames, arcs, flags, out, name):
 
 def run(spec, outdir):
     name, layout, groups, hint = frame_paths(spec)
-    frames, flags, cost, fails = {}, [], 0.0, 0
+    frames, flags, cost = {}, [], 0.0
     for g in groups:
         with tempfile.TemporaryDirectory(prefix='fx-m-') as folder:
             tmp = os.path.join(folder, 'm.jpg')
             montage(g, tmp)
             ans, c = ask(tmp, [role for role, _ in g], hint)
         cost += c or 0
-        if 'error' in ans: fails += 1; flags.append(f'read failed: {ans["error"]}'); continue
+        if 'error' in ans: flags.append(f'read failed: {ans["error"]}'); continue
         cells = {c.get('cell'): c for c in ans.get('cells', [])}
         for r, p in g:
             if r not in cells: flags.append(f'{r}: not answered'); continue
             f, fl = check(r, p, cells[r]); f['_path'] = p; frames[r] = f; flags += fl
+    return write_read(name, layout, outdir, frames, flags, cost)
+
+
+def write_read(name, layout, outdir, frames, flags, cost):
     arcs = derive(frames, flags)
     overlay(frames, arcs, flags, os.path.join(outdir, f'{name}-overlay.jpg'), name)
     for f in frames.values(): f.pop('_path', None)

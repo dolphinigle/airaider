@@ -1,0 +1,300 @@
+"""Calibrate and review one exact offline sprite delivery with one subscription read."""
+import argparse
+import importlib.util
+import json
+import os
+import re
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+from cut import cut
+from height import SPRITE_REVIEW_POLICY as POLICY, SPRITE_REVIEW_SOURCES as SOURCES, completed_height_read
+from install import CutoutAlphaError, FX_ROLES, digest, load, replace_json, validate_images
+from motion import duplicates, sample
+from review import REVIEW_FIELDS
+from scale_review import LANDMARK_REQUEST, decision, eligible, ruler_board
+
+FIELDS = tuple(field for field in REVIEW_FIELDS if field != 'faces')
+SPRITE_POLICY = """Review the clean sprite strip. Return these booleans at the top level:
+identity (consistent face, hair and skin/fur); silhouette (readable build and role); ink (dark traced outline);
+clean (whole sprites with clean edges and backgrounds); idle, walk, work, rest (each labelled A/B pair
+shows distinct motion); attack (windup and attack read as distinct stages);
+kit (the expected weapon, tool or natural strike reads in its active poses. Empty hands fit
+unarmed fighters);
+outfit (coherent opaque clothing. Small trim may be indistinct at game size.
+Authored open tops and fabric-covered bulges are acceptable.
+Hurt can have torn clothing. Women's busts and everyone's hips and groin stay covered);
+body_scale (consistent head, torso and limb proportions across poses, allowing posture and perspective);
+grounded (each pose has believable support at the ground line, including seated poses and strides).
+Give every boolean. Use false when a visible defect prevents a pass. Add a short notes string naming visible defects."""
+SYSTEM = 'Inspect the attached game sprites. Return only one JSON object.'
+
+TOOLS = Path(__file__).resolve().parents[3] / 'tools'
+sys.path.insert(0, str(TOOLS))
+from art_vision import read_luna
+
+
+class ReviewHold(ValueError):
+    """One art set or its saved evidence needs operator review."""
+
+
+def hashes(directory, names):
+    return {name: digest(directory / name) for name in names}
+
+
+def fx_module():
+    spec = importlib.util.spec_from_file_location('fx_read', TOOLS / 'fx-read.py')
+    fx = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(fx)
+    return fx
+
+
+ITEM_POINTS = ('grip', 'base', 'tip', 'head', 'emit', 'face', 'rim', 'strike', 'swing')
+
+
+def grid_fraction(value):
+    if type(value) not in (int, float) or not 0 <= value <= 10:
+        raise ValueError('Expected a grid measurement from 0 to 10')
+    return value / 10
+
+
+def grid_point(values, length):
+    if not isinstance(values, list) or len(values) != length:
+        raise ValueError(f'Expected {length} grid measurements')
+    return [grid_fraction(value) for value in values]
+
+
+def fractions(cell):
+    """Translate the numbered board coordinates to the legacy FX checker's units."""
+    points = {key: grid_point(value, 2) for key, value in cell['points'].items()}
+    items = [
+        {**item, **{key: grid_point(item[key], 2) for key in ITEM_POINTS if key in item},
+         'glow': [grid_point(circle, 3) for circle in item.get('glow', [])]}
+        for item in cell['items']
+    ]
+    sources = [{**source, **{key: grid_fraction(source[key]) for key in ('x', 'y', 'w', 'h')}}
+               for source in cell['sources']]
+    return {'points': points, 'items': items, 'sources': sources}
+
+
+def write_effects(directory, fx, name, layout, groups, answer):
+    cells = answer.get('cells')
+    roles = {role for group in groups for role, _ in group}
+    if not isinstance(cells, dict) or cells.keys() != roles or not FX_ROLES <= roles:
+        raise ReviewHold('Missing or unknown sprite effects roles')
+    frames, flags = {}, []
+    for group in groups:
+        for role, path in group:
+            try:
+                frame, warnings = fx.check(role, path, fractions(cells[role]))
+            except (TypeError, ValueError, KeyError, IndexError, AttributeError) as error:
+                raise ReviewHold(f'Malformed effects data for {role}: {error}') from error
+            if role == 'attack':
+                if {'head', 'chest', 'ground'}.intersection(frame['points'].get('_fallback', [])):
+                    raise ReviewHold('Wide attack head, chest or ground point missed the sprite')
+                if not any(item['slot'] == 'main' and item['ok'] for item in frame['items']):
+                    raise ReviewHold('Wide attack primary strike anchor missed the sprite')
+            frame['_path'] = path
+            frames[role] = frame
+            flags.extend(warnings)
+    fx.write_read(name, layout, directory, frames, flags, cost=0)
+    return {'ok': not flags, 'flags': flags, 'model': 'gpt-6-luna'}
+
+
+def calibrate(report, answer, call):
+    """Keep the exact reviewed raster. Its physical height is its baked pixels / canvas px per cm."""
+    read = cut.evaluate_height_read(dict(report['read'], call=call),
+                                    json.dumps({key: answer.get(key) for key in ('skull_top', 'feet_bottom')}),
+                                    source='luna')
+    if not completed_height_read(read):
+        raise ReviewHold('Native idle height read is missing or invalid')
+    top, bottom = read['alpha_top_px'], read['alpha_bottom_px']
+    # An accepted ruler mark may round just outside the real silhouette.
+    # Constrain it to the source pixels already used to fit the exact raster.
+    skull, feet = max(top, read['skull_top_px']), min(bottom, read['feet_bottom_px'])
+    if feet <= skull:
+        raise ReviewHold('Idle landmarks do not span the silhouette')
+    read['skull_top_px'], read['feet_bottom_px'] = skull, feet
+    ppc = (feet - skull) / report['height_cm']
+    read['px_per_cm'] = round(ppc, 4)
+    fit = report['canvas_fit']
+    uncapped_cm = fit['scale'] * (feet - skull) / cut.PPC_CANVAS
+    # The provisional cut rounded its pixels-per-cm to four decimals.
+    fit['drawn_cm'] = min(report['height_cm'], uncapped_cm)
+    fit['provisional_requested_scale'] = fit.get('provisional_requested_scale', fit['requested_scale'])
+    fit['requested_scale'] = cut.PPC_CANVAS / ppc
+    fit['fitted'] = fit['scale'] < fit['requested_scale']
+    fit['calibrated_without_resize'] = True
+    report['read'] = read
+
+
+def prompt_for(spec, roles, types, scale_cases, image_count):
+    kit = re.split(r' (?:and|with) ', spec['gear'].split('. Finish the carried tools', 1)[0], maxsplit=1)[0]
+    outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
+    height = cut.ASK.split('Answer with only JSON:', 1)[0].replace('The image shows', 'Image 2 is only for height. It shows')
+    height += 'Put these two numbers at the top level, rounded to the nearest 5 px tick.\n\n'
+    definitions = types.PROMPT.split('For every cell give:', 1)[1].split('{hint}Answer', 1)[0]
+    definitions = definitions.format(types=', '.join(f'{k} ({v})' for k, v in types.TYPES.items()))
+    definitions = definitions.replace("as a fraction of the frame's HEIGHT", 'in vertical grid steps')
+    definitions = definitions.replace('as fractions of the frame', 'in grid steps')
+    definitions = definitions.replace('attack, cast and work-b', 'attack and work-b')
+    definitions = definitions.replace('windup, cast-windup or work cell', 'windup or work cell')
+    fx = f"""Images 3 through {image_count} are the only views for effects coordinates.
+Use the numbered grid in the cell bearing the role's label, from 0 at the left/top to 10 at
+the right/bottom. Read coordinates directly as 0–10 grid numbers with decimals.
+The attack cell spans the full wide rectangle from its left 0 to its right 10. Read the
+figure and its weapon against that full grid. Give its head, chest and ground points and label
+its primary weapon, focus or natural strike as the main item.
+Write points as [x, y]. Use horizontal grid steps for widths and vertical grid steps for heights and radii.
+Return a top-level "cells" object with one key for every role: {', '.join(roles)}.
+Each role has "points", "items" and "sources". Use empty arrays when there are no items or sources.
+{definitions.strip()}"""
+    prompt = (f"Review {spec['name']}, an adult {spec['race']} {spec['gender']}. "
+              f"Expected body: {spec['body']}. Outfit: {outfit.rstrip('.')}. Main kit: {kit}.\n"
+              f"Image 1 is the clean strip for visual review only.\n{SPRITE_POLICY}\n\n{height}\n{fx}")
+    if scale_cases:
+        prompt += '\n' + LANDMARK_REQUEST.replace('Image 3 shows', f'Image {image_count + 1} is only for anatomy. It shows', 1)
+    return prompt
+
+
+def archive_legacy_delivery(directory):
+    """Keep a legacy review, its inputs and the immutable WebPs it examined."""
+    marker = next((directory / name for name in ('review.json', 'checkpoint.json')
+                   if (directory / name).is_file()), None)
+    if marker is None:
+        return
+    history = directory / 'review-history' / f'legacy-{digest(marker)[:16]}'
+    history.mkdir(parents=True, exist_ok=True)
+    for name in ('report.json', 'review.json', 'review-answer.txt', 'checkpoint.json', 'u.fx.json'):
+        source, target = directory / name, history / name
+        if source.is_file() and not target.exists():
+            shutil.copy2(source, target)
+    for source in directory.glob('u-*.webp'):
+        target = history / source.name
+        if not target.exists():
+            os.link(source, target)
+
+
+def run(directory, prepare_only=False):
+    directory = directory.resolve()
+    report_path = directory / 'report.json'
+    native_path = directory / 'sprite-cut-report.json'
+    receipt_path = directory / 'sprite-read.json'
+    review_path = directory / 'review.json'
+    source_hashes = hashes(directory, SOURCES)
+    old_receipt = load(receipt_path) if receipt_path.exists() else None
+    prepared_path = directory / 'sprite-prepared.json'
+    prepared = load(prepared_path) if prepared_path.exists() else {}
+    cache = old_receipt or prepared
+    cached_assets = cache.get('sha256', {})
+    prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
+                   and cached_assets and all((directory / name).is_file() for name in cached_assets)
+                   and cached_assets == hashes(directory, cached_assets)
+                   and native_path.is_file() and cache.get('cut_sha256') == digest(native_path))
+    if old_receipt and not prepared_ok:
+        raise ReviewHold('Saved sprite read differs from the source, assets or policy; preserve it before a fresh review')
+    if not prepared_ok:
+        archive_legacy_delivery(directory)
+        result = subprocess.run([sys.executable, str(Path(__file__).with_name('cut.py')), str(directory),
+                                 '--sprite-review'], check=False)
+        if result.returncode in (os.EX_DATAERR, 4, 5):
+            raise ReviewHold('Native art layout or alpha needs review')
+        result.check_returncode()
+        replace_json(native_path, load(report_path))
+    native_hash = digest(native_path)
+    report = load(native_path)
+    scale_cases = eligible(report['checks'], cut.STAND_BAND)
+    if not report['checks']['ok'] and not scale_cases:
+        raise ReviewHold('Native art layout needs review')
+    files, _ = validate_images(directory / 'u')
+    asset_hashes = hashes(directory, [file.name for file in files])
+    motion = sample(directory.name, directory / 'u')['pairs']
+    near_duplicates = duplicates(motion)
+    if near_duplicates:
+        raise ReviewHold('Nearly identical game-size poses: ' + ', '.join(near_duplicates))
+    fx = fx_module()
+    name, layout, groups, _ = fx.frame_paths(f'u={directory / "u"}:merc')
+    images = [directory / 'game-strip.jpg', directory / 'idle-ruler.jpg']
+    for i, group in enumerate(groups, 1):
+        image = directory / f'sprite-fx-{i}.jpg'
+        if not prepared_ok or not image.exists():
+            fx.montage(group, image, numbered=True)
+        images.append(image)
+    prompt = prompt_for(load(directory / 'spec.json'), [role for group in groups for role, _ in group],
+                        fx, scale_cases, len(images))
+    if scale_cases:
+        images.append(ruler_board(directory, scale_cases))
+    (directory / 'sprite-review-prompt.txt').write_text(prompt + '\n')
+    evidence = {'policy': POLICY, 'sources': source_hashes, 'sha256': asset_hashes, 'cut_sha256': native_hash,
+                'images': hashes(directory, [image.name for image in images]),
+                'prompt_sha256': digest(directory / 'sprite-review-prompt.txt'), 'system': SYSTEM,
+                'word_count': len(prompt.split())}
+    replace_json(prepared_path, evidence)
+    if prepare_only:
+        print(f"Rendered {evidence['word_count']} words across {len(images)} images.")
+        return 0
+    if old_receipt:
+        if any(old_receipt.get(key) != value for key, value in evidence.items()):
+            raise ReviewHold('Saved sprite read differs from the source, assets or policy; preserve it before a fresh review')
+        receipt = old_receipt
+    else:
+        os.environ['AIRAIDER_VISION'] = 'luna'
+        pending_path = directory / 'sprite-read-inflight.json'
+        try:
+            with pending_path.open('x') as pending:
+                json.dump(evidence, pending, indent=2)
+        except FileExistsError as error:
+            raise ReviewHold('Review attempt has no saved outcome; recover it before another call') from error
+        meta = {}
+        try:
+            response = read_luna(images, prompt, SYSTEM, timeout=300, meta=meta)
+        except RuntimeError as error:
+            if re.search(r'usage limit|rate limit|usage_limit|rate_limit|quota exceeded|credits exhausted|too many requests',
+                         str(error), re.IGNORECASE):
+                pending_path.unlink()
+            raise
+        receipt = {**evidence, 'answer': response, 'call': meta}
+        replace_json(receipt_path, receipt)
+        pending_path.unlink()
+    if (source_hashes != hashes(directory, SOURCES) or asset_hashes != hashes(directory, asset_hashes)
+            or native_hash != digest(native_path)
+            or evidence['images'] != hashes(directory, evidence['images'])
+            or evidence['prompt_sha256'] != digest(directory / 'sprite-review-prompt.txt')):
+        raise ReviewHold('Source, delivery or attached evidence bytes changed during review')
+    answer = cut.first_json(receipt['answer'])
+    if not isinstance(answer, dict):
+        raise ReviewHold('Sprite read returned invalid JSON')
+    calibrate(report, answer, receipt['call'])
+    report['fx'] = write_effects(directory, fx, name, layout, groups, answer)
+    visual_ok = all(answer.get(field) is True for field in FIELDS)
+    scale_result = decision(answer, scale_cases, cut.STAND_BAND) if scale_cases else None
+    ok = visual_ok and (report['checks']['ok'] or bool(scale_result and scale_result['accepted']))
+    if scale_result:
+        scale_result.update(raw_standing_percent=scale_cases, raw_flags=report['checks']['flags'],
+                            delivery_sha256=asset_hashes)
+        report['standing_scale_resolution'] = scale_result
+    report['sprite_policy'] = POLICY
+    review = {field: answer.get(field) for field in (*FIELDS, 'notes')}
+    review.update(policy=POLICY, ok=ok, visual_ok=visual_ok, portraits='pending',
+                  model='gpt-6-luna', sha256=asset_hashes, sources=source_hashes, motion=motion,
+                  read_sha256=digest(receipt_path), fx_sha256=digest(directory / 'u.fx.json'),
+                  cut_sha256=native_hash,
+                  call=receipt['call'])
+    replace_json(report_path, report)
+    review['report_sha256'] = digest(report_path)
+    replace_json(review_path, review)
+    print(f"Sprite review {'passed' if ok else 'held'}; portrait visual review pending.")
+    return 0 if ok else os.EX_DATAERR
+
+
+if __name__ == '__main__':
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('directory', type=Path)
+    parser.add_argument('--prepare-only', action='store_true', help='Render the prompt and boards without a provider call')
+    args = parser.parse_args()
+    try:
+        raise SystemExit(run(args.directory, args.prepare_only))
+    except (ReviewHold, CutoutAlphaError) as error:
+        parser.exit(os.EX_DATAERR, f'{error}\n')

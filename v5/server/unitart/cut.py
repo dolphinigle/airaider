@@ -266,19 +266,27 @@ def height_read(idle_rgba, fi, cm, rundir, no_ai):
         r['call'] = {}
         try: raw, r['cli_cost_usd'] = vision([(open(rp, 'rb').read(), 'image/jpeg')], ASK, ASK_SYSTEM, r['call'])
         except Exception as e: r['error'] = str(e)[:200]
+    return evaluate_height_read(r, raw, source='luna' if use_luna() and not canned else 'haiku')
+
+
+def evaluate_height_read(r, raw, source):
+    for key in ('why_alpha', 'skull_top_read_px', 'feet_bottom_read_px'):
+        r.pop(key, None)
     r['answer'] = raw
+    cm = r['height_cm']
+    alpha_top, alpha_bottom = r['alpha_top_px'], r['alpha_bottom_px']
     a = first_json(raw) if raw else None
     head = a.get('skull_top') if isinstance(a, dict) else None; feet = a.get('feet_bottom') if isinstance(a, dict) else None
     num = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
     if num(head) and num(feet):
         r['skull_top_read_px'], r['feet_bottom_read_px'] = float(head), float(feet)
-        below = max(fi['alpha_top'] + max(READ_OFF_PX, HEAD_BELOW * fi['alpha_height_px']), r['wide_top_px'] + READ_OFF_PX)
-        good = (fi['alpha_top'] - READ_OFF_PX <= head <= below) and abs(feet - fi['alpha_bottom']) <= READ_OFF_PX and feet > head
+        below = max(alpha_top + max(READ_OFF_PX, HEAD_BELOW * (alpha_bottom - alpha_top + 1)), r['wide_top_px'] + READ_OFF_PX)
+        good = (alpha_top - READ_OFF_PX <= head <= below) and abs(feet - alpha_bottom) <= READ_OFF_PX and feet > head
         if not good: r['why_alpha'] = 'the read is too far from the figure'
     else:
         good = False; r['why_alpha'] = 'no read' if not raw else 'no usable numbers in the read'
-    if good: r['source'], r['skull_top_px'], r['feet_bottom_px'] = ('luna' if use_luna() and not canned else 'haiku'), float(head), float(feet)
-    else: r['source'], r['skull_top_px'], r['feet_bottom_px'] = 'alpha', float(fi['alpha_top']), float(fi['alpha_bottom'])
+    if good: r['source'], r['skull_top_px'], r['feet_bottom_px'] = source, float(head), float(feet)
+    else: r['source'], r['skull_top_px'], r['feet_bottom_px'] = 'alpha', float(alpha_top), float(alpha_bottom)
     r['px_per_cm'] = round((r['feet_bottom_px'] - r['skull_top_px']) / cm, 4)
     return r
 
@@ -371,7 +379,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
         c = im[y0:y1, x0:x1]; f = figure(LN[y0:y1, x0:x1], AL[y0:y1, x0:x1]); ys, xs = np.where(f)
         if not len(ys): frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'empty': True, 'pass': False}; continue
         e = edges(f); figs[n] = (c, f)
-        frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e) if frame_fits is None else frame_fits(f, c), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
+        frames[n] = {'cell': [int(x0), int(y0), int(x1), int(y1)], 'edges_px': e, 'pass': ok(e) if frame_fits is None else frame_fits(f, c, (x0, y0, x1, y1)), 'feet_gap_px': int(c.shape[0] - 1 - ys.max()),
                      'alpha_top': int(ys.min()), 'alpha_bottom': int(ys.max()), 'alpha_height_px': int(ys.max() - ys.min() + 1)}
     if 'idle' not in figs: print('the idle cell is empty', file=sys.stderr); sys.exit(4)
 

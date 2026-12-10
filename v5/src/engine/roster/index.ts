@@ -1059,6 +1059,15 @@ const styleArt = (style: string | undefined, cls: string, race: string): string 
     : style === 'Natural weapons' || style === 'Beast form' ? (['northerner', 'westerner', 'easterner', 'southerner', 'elf', 'orc'].includes(race) ? 'beast-form' : 'natural-weapons')
       : STYLE_ART[style ?? ''];
 const slug = (x: string): string => x.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+/** D-1250: art follows the fighting class when the unit's main skill is combat. Older style traits can lack a class tag. */
+export function fightingArt(m: Pick<Merc, 'traits'> & Partial<Pick<Merc, 'battle'>>, top: SkillName | null) {
+  if (!top || !isBattleSkill(top)) return undefined;
+  const attack = m.battle?.[0];
+  const skill = attack?.skill ?? top;
+  const styles = m.traits.filter(t => t.kind === 'style' && FIGHT_STYLES[skill].includes(t.name));
+  const style = styles.find(t => t.skill === skill) ?? styles.find(t => !t.skill);
+  return { skill, style: style?.name, type: attack?.type };
+}
 /** D-0327: the fixed-set sheet a merc or thrall shows, "<race>-<gender>/<skill slug>" ("orc-woman/two-handed"), from its top skill
  * that has art (ART_PENDING left out); a combat skill's by its style trait (D-0561 item 13, D-0584); null while its race, gender or skills are
  * not known (the GUI keeps the silhouette). */
@@ -1068,8 +1077,10 @@ export function artKey(m: Pick<Merc, 'skills' | 'traits'> & { battle?: Merc['bat
   if (!race || !gender || !top) return null;
   // D-0861: a captive or thrall shows the thrall set, one sheet per race, gender and top skill, a combat skill by its class only
   if (m.thrall || m.captive) return `${race}-${gender}/thrall-${isBattleSkill(top) ? (m.battle?.[0]?.skill ?? top).toLowerCase() : slug(top)}`;
-  const b = isBattleSkill(top) ? m.battle?.[0] : undefined, cls = b?.skill ?? top; // D-0585: a second combat skill never picks the art: the fighting one does
-  const art = isBattleSkill(top) ? styleArt(styleOf(m)?.name, cls, race) ?? CLASS_ART[cls === 'Magic' ? b?.type ?? 'Fire' : cls] ?? 'single-weapon' : slug(top);
+  const fight = fightingArt(m, top);
+  const art = fight
+    ? styleArt(fight.style, fight.skill, race) ?? CLASS_ART[fight.skill === 'Magic' ? fight.type ?? 'Fire' : fight.skill] ?? 'single-weapon'
+    : slug(top);
   return `${race}-${gender}/${art}`;
 }
 

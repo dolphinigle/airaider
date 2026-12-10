@@ -3,7 +3,7 @@
 
 import { COMMON_SKILLS, isBattleSkill, isWorkSkill, type WorkSkill } from '../engine/data/content';
 import { artKey, bestSkill, dealBody, dispositionOf } from '../engine/roster';
-import { installedLook } from './shared';
+import { installedLook, type ArtUnit } from './shared';
 import type { LookEdits, Merc } from '../engine/types';
 
 export type Fur = 'furry' | 'ears' | 'scales';
@@ -34,10 +34,10 @@ export interface ArtInput {
 
 /** D-1103 point 923: the shared set a merc with no art of its own shows (img/units/<race>-<gender>/<key>, as the GUI's artBase names it),
  *  which the 'sprites' redraw poses; null for a merc with its own art, a thrall or a captive, or one with no art key. */
-export function setBaseOf(m: Merc, available = (_base: string): boolean => true): string | null {
+export function setBaseOf(m: ArtUnit, available = (_base: string): boolean => true): string | null {
   if (m.artSet || m.thrall || m.captive) return null;
-  const shared = installedLook(m);
-  if (shared && (shared.canvas === 'stock' || available(shared.base))) return shared.base;
+  const shared = installedLook(m, available);
+  if (shared) return shared.base;
   const k = artKey(m);
   return k ? `img/units/${k}` : null;
 }

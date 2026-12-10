@@ -1,0 +1,559 @@
+{
+  "stats": {
+    "distinctArchetypePartitions": 498,
+    "partitionsOccurrenceCounts": {
+      "1": 492,
+      "2": 6
+    },
+    "distinctGroupSizeProfiles": 495,
+    "lookAssignmentRange": [
+      1,
+      65
+    ],
+    "chuunVariantsCoincide": 376,
+    "freshSourceKeys": 1512,
+    "sourceHashes": {
+      "looks.json": "401a7e3e4ad4f51548ef098d63196548b9dce4a3da145d70aab972e71ca86881",
+      "style-mapping.json": "f75ee843e009dd0060dfcbd10ea5c93edb0847411691af059fccc514fa015113",
+      "prepare.ts": "2714efd75a71433b22f6829427e4fc3f0fc93c8d12d47600d6ec652b3ebf0784"
+    },
+    "oneBodyFamily": [],
+    "minimalClothingFamilies": [],
+    "duplicateFreshIds": 0
+  },
+  "groups": 504,
+  "looks": 4518,
+  "unchangedSource": 3006,
+  "poses": {
+    "splash": {
+      "6": 504
+    },
+    "idle": {
+      "2": 504
+    },
+    "serious": {
+      "3": 36,
+      "4": 103,
+      "5": 193,
+      "6": 172
+    },
+    "leisure": {
+      "3": 4,
+      "4": 19,
+      "5": 29,
+      "6": 452
+    },
+    "rest": {
+      "3": 4,
+      "4": 12,
+      "5": 30,
+      "6": 458
+    },
+    "work": {
+      "4": 14,
+      "5": 26,
+      "6": 464
+    },
+    "windup": {
+      "2": 3,
+      "3": 60,
+      "4": 4,
+      "5": 6,
+      "6": 431
+    },
+    "attack": {
+      "2": 5,
+      "3": 76,
+      "4": 15,
+      "6": 408
+    },
+    "hurt": {
+      "3": 4,
+      "4": 34,
+      "5": 16,
+      "6": 450
+    },
+    "victory": {
+      "2": 1,
+      "3": 22,
+      "4": 31,
+      "6": 450
+    },
+    "workA": {
+      "4": 25,
+      "5": 175,
+      "6": 304
+    },
+    "workB": {
+      "4": 25,
+      "5": 175,
+      "6": 304
+    },
+    "restA": {
+      "3": 15,
+      "4": 175,
+      "5": 250,
+      "6": 64
+    },
+    "restB": {
+      "3": 15,
+      "4": 174,
+      "5": 251,
+      "6": 64
+    }
+  },
+  "details": {
+    "kit": {
+      "2": 18,
+      "6": 486
+    },
+    "silhouetteKnown": {
+      "6": 504
+    },
+    "clothes": {
+      "6": 504
+    },
+    "appearance": {
+      "4": 8,
+      "5": 108,
+      "6": 388
+    },
+    "body": {
+      "3": 125,
+      "4": 347,
+      "5": 32
+    },
+    "clothingFamily": {
+      "4": 44,
+      "5": 305,
+      "6": 155
+    },
+    "hair": {
+      "1": 442,
+      "2": 48,
+      "3": 13,
+      "4": 1
+    },
+    "heritage": {
+      "1": 270,
+      "2": 143,
+      "3": 53,
+      "4": 28,
+      "5": 10
+    },
+    "paletteHexes": {
+      "5": 25,
+      "6": 479
+    },
+    "palettePrimeHex": {
+      "2": 18,
+      "3": 9,
+      "4": 103,
+      "5": 239,
+      "6": 135
+    }
+  },
+  "personas": {
+    "chuunibyou": {
+      "slots": {
+        "0": 10,
+        "1": 228,
+        "2": 72,
+        "3": 64,
+        "4": 65,
+        "5": 65
+      },
+      "groups": {
+        "Bold": 68,
+        "Showy": 414,
+        "Uncanny": 15,
+        "stock": 7
+      },
+      "nameExamples": [
+        [
+          "Two-handed heavy",
+          "Nordic arena greatsword champion"
+        ],
+        [
+          "Two-handed graceful",
+          "Nordic ribbon-blade dancer"
+        ],
+        [
+          "Polearm",
+          "Slavic halberd sergeant"
+        ],
+        [
+          "Weapon and shield",
+          "Slavic parade buckler gallant"
+        ],
+        [
+          "Dual wield",
+          "Nordic axe-and-seax raider"
+        ],
+        [
+          "Single weapon",
+          "Slavic Cossack sabre dancer"
+        ],
+        [
+          "Unarmed",
+          "Slavic acrobat kick-fighter"
+        ],
+        [
+          "Beast form",
+          "Nordic peacock-dragon dancer"
+        ],
+        [
+          "Unorthodox",
+          "Nordic longship anchor bosun"
+        ],
+        [
+          "Bow",
+          "Slavic trick-shot archer"
+        ],
+        [
+          "Crossbow",
+          "Slavic repeater crossbow gunner"
+        ],
+        [
+          "Throwing",
+          "Nordic twin-hammer thrower"
+        ]
+      ]
+    },
+    "chuunibyou hero": {
+      "slots": {
+        "0": 12,
+        "1": 214,
+        "2": 73,
+        "3": 74,
+        "4": 66,
+        "5": 65
+      },
+      "groups": {
+        "Bold": 88,
+        "Showy": 403,
+        "stock": 13
+      },
+      "nameExamples": [
+        [
+          "Two-handed heavy",
+          "Nordic arena greatsword champion"
+        ],
+        [
+          "Two-handed graceful",
+          "Nordic ribbon-blade dancer"
+        ],
+        [
+          "Polearm",
+          "Slavic halberd sergeant"
+        ],
+        [
+          "Weapon and shield",
+          "Slavic parade buckler gallant"
+        ],
+        [
+          "Dual wield",
+          "Nordic twin-axe raider"
+        ],
+        [
+          "Single weapon",
+          "Slavic Cossack sabre dancer"
+        ],
+        [
+          "Unarmed",
+          "Slavic acrobat kick-fighter"
+        ],
+        [
+          "Beast form",
+          "Nordic peacock-dragon dancer"
+        ],
+        [
+          "Unorthodox",
+          "Nordic longship anchor bosun"
+        ],
+        [
+          "Bow",
+          "Slavic trick-shot archer"
+        ],
+        [
+          "Crossbow",
+          "Slavic repeater crossbow gunner"
+        ],
+        [
+          "Throwing",
+          "Nordic twin-hammer thrower"
+        ]
+      ]
+    },
+    "chuunibyou villain": {
+      "slots": {
+        "0": 44,
+        "1": 206,
+        "2": 77,
+        "3": 62,
+        "4": 61,
+        "5": 54
+      },
+      "groups": {
+        "Bold": 24,
+        "Careful": 8,
+        "Gentle": 11,
+        "Guarded": 4,
+        "Showy": 411,
+        "Steady": 7,
+        "Uncanny": 18,
+        "stock": 21
+      },
+      "nameExamples": [
+        [
+          "Two-handed heavy",
+          "Nordic arena greatsword champion"
+        ],
+        [
+          "Two-handed graceful",
+          "Nordic ribbon-blade dancer"
+        ],
+        [
+          "Polearm",
+          "Slavic scythe-lance reaper"
+        ],
+        [
+          "Weapon and shield",
+          "Slavic parade buckler gallant"
+        ],
+        [
+          "Dual wield",
+          "Nordic twin-sickle harvester"
+        ],
+        [
+          "Single weapon",
+          "Slavic Cossack sabre dancer"
+        ],
+        [
+          "Unarmed",
+          "Slavic acrobat kick-fighter"
+        ],
+        [
+          "Beast form",
+          "Nordic peacock-dragon dancer"
+        ],
+        [
+          "Unorthodox",
+          "Nordic longship anchor bosun"
+        ],
+        [
+          "Bow",
+          "Slavic trick-shot archer"
+        ],
+        [
+          "Crossbow",
+          "Slavic repeater crossbow gunner"
+        ],
+        [
+          "Throwing",
+          "Nordic twin-hammer thrower"
+        ]
+      ]
+    }
+  },
+  "exactSameRestEndpoints": [],
+  "exactSameWorkEndpoints": [],
+  "freshBulgeExamples": [
+    [
+      "northerner-man/firearm-6",
+      "crosses both pistols before the chest with a smirk"
+    ],
+    [
+      "northerner-man/animal-companion-5",
+      "stands still with the wolf at the knee, both staring"
+    ],
+    [
+      "westerner-man/crossbow-6",
+      "carries the crossbow on one shoulder with a friendly wave"
+    ],
+    [
+      "easterner-man/dual-wield-6",
+      "crosses the two axes before the chest and roars"
+    ],
+    [
+      "wolfkin-man/two-handed-heavy-5",
+      "holds the hammer across both shoulders like a yoke, smiling"
+    ],
+    [
+      "catkin-man/crossbow-4",
+      "winds the clockwork crossbow with a manic grin"
+    ],
+    [
+      "catkin-man/frost-magic-5",
+      "blows a cold kiss across the palm"
+    ],
+    [
+      "catkin-man/animal-companion-5",
+      "stands still with the wolf at the knee, both staring"
+    ],
+    [
+      "elf-man/two-handed-graceful-6",
+      "plants the zweihänder and leans one elbow on its crossguard with a cocky smile"
+    ],
+    [
+      "dragonkin-man/single-weapon-5",
+      "stands relaxed with the arming sword sheathed at the hip, hand on the pommel"
+    ],
+    [
+      "dragonkin-man/frost-magic-4",
+      "blows a cold kiss across the palm"
+    ],
+    [
+      "orc-man/two-handed-heavy-4",
+      "holds the hammer across both shoulders like a yoke, smiling"
+    ],
+    [
+      "orc-man/single-weapon-4",
+      "stands relaxed with the arming sword sheathed at the hip, hand on the pommel"
+    ],
+    [
+      "orc-man/crossbow-6",
+      "stands with the crossbow cradled and a bolt ready"
+    ]
+  ],
+  "freshHazards": [
+    [
+      "northerner-man/dual-wield-5",
+      "crossed chest straps and a short fur half-cape",
+      "rust / grey / bone",
+      "the red-hot blade held over the bucket"
+    ],
+    [
+      "northerner-man/frost-magic-5",
+      "a heavy fur cloak and ice-blue armour plates",
+      "ice blue / white / steel",
+      "the hammer lifted over the helmet"
+    ],
+    [
+      "northerner-man/draconic-6",
+      "a serpentine coat with scaled sleeves",
+      "purple / green / gold",
+      "the scroll rolled tight across the lap"
+    ],
+    [
+      "northerner-man/animal-companion-5",
+      "a fur-lined hood and a dark cloak",
+      "grey / black / brown",
+      "the knife set at the top of the hide"
+    ],
+    [
+      "northerner-woman/two-handed-heavy-4",
+      "a soft fur collar over a laced work tunic",
+      "moss / honey / walnut",
+      "the rope's strands twisted apart in each hand"
+    ],
+    [
+      "northerner-woman/polearm-5",
+      "a scaled oilskin cape and wading gaiters",
+      "fen green / black / bone",
+      "the wire loop opened over the stake"
+    ],
+    [
+      "northerner-woman/draconic-4",
+      "a dark scaled cloak and an eyepatch",
+      "black / amber / grey",
+      "the scroll rolled tight across the lap"
+    ],
+    [
+      "westerner-man/two-handed-heavy-6",
+      "a soft fur collar over a laced work tunic",
+      "moss / honey / walnut",
+      "the plane set at the near end of the plank"
+    ],
+    [
+      "westerner-man/dual-wield-5",
+      "crossed chest straps and a short fur half-cape",
+      "rust / grey / bone",
+      "the hammer lifted over the helmet"
+    ],
+    [
+      "westerner-man/frost-magic-5",
+      "a heavy fur cloak and ice-blue armour plates",
+      "ice blue / white / steel",
+      "the hammer drawn up to head height over the anvil"
+    ],
+    [
+      "westerner-man/draconic-4",
+      "a dark scaled cloak and an eyepatch",
+      "black / amber / grey",
+      "the brush set on the relic"
+    ],
+    [
+      "westerner-man/animal-companion-4",
+      "a fur-lined hood and a dark cloak",
+      "grey / black / brown",
+      "the fingers pinching an herb stem"
+    ],
+    [
+      "westerner-woman/polearm-6",
+      "a scaled oilskin cape and wading gaiters",
+      "fen green / black / bone",
+      "the knife set at the top of the hide"
+    ],
+    [
+      "westerner-woman/dual-wield-5",
+      "crossed chest straps and a short fur half-cape",
+      "rust / grey / bone",
+      "the red-hot blade held over the bucket"
+    ],
+    [
+      "westerner-woman/frost-magic-6",
+      "a heavy fur cloak and ice-blue armour plates",
+      "ice blue / white / steel",
+      "the bellows handles pulled open"
+    ],
+    [
+      "westerner-woman/animal-companion-5",
+      "a fur-lined hood and a dark cloak",
+      "grey / black / brown",
+      "the knife set at the top of the hide"
+    ],
+    [
+      "easterner-man/dual-wield-6",
+      "crossed chest straps and a short fur half-cape",
+      "rust / grey / bone",
+      "the bellows handles pulled open"
+    ],
+    [
+      "easterner-man/draconic-5",
+      "a dark scaled cloak and an eyepatch",
+      "black / amber / grey",
+      "the scroll rolled tight across the lap"
+    ],
+    [
+      "easterner-man/animal-companion-6",
+      "a fur-lined hood and a dark cloak",
+      "grey / black / brown",
+      "the knife set at the top of the hide"
+    ],
+    [
+      "easterner-woman/polearm-4",
+      "a scaled oilskin cape and wading gaiters",
+      "fen green / black / bone",
+      "the knife set at the top of the hide"
+    ],
+    [
+      "easterner-woman/dual-wield-6",
+      "crossed chest straps and a short fur half-cape",
+      "rust / grey / bone",
+      "the hammer drawn up to head height over the anvil"
+    ],
+    [
+      "easterner-woman/frost-magic-4",
+      "a heavy fur cloak and ice-blue armour plates",
+      "ice blue / white / steel",
+      "the red-hot blade held over the bucket"
+    ],
+    [
+      "easterner-woman/draconic-4",
+      "a dark scaled cloak and an eyepatch",
+      "black / amber / grey",
+      "the brush set on the relic"
+    ]
+  ]
+}

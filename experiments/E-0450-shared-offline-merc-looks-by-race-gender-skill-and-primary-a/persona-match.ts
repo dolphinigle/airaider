@@ -97,6 +97,8 @@ const neighboringTemperaments: Record<string, string[]> = {
 
 export interface PersonaLook {
   legacyFamily?: string;
+  visualArchetypes?: readonly string[];
+  visualCues?: string;
   sourceTemperament?: string;
   sourcePersonality?: string;
   sourceTwist?: string;
@@ -107,15 +109,16 @@ export interface PersonaLook {
 function profile(look: PersonaLook) {
   const names = aliases(look.legacyFamily ?? '');
   const primaries = textTraits(look.sourcePersonality ?? draftManner[look.preferredGroup]);
-  const support = textTraits([look.sourceTwist, look.face, look.action].join(' '));
+  const support = textTraits([look.sourceTwist, look.face, look.action, look.visualCues].join(' '));
   const relatives = names.flatMap(name => [...(personaTraits.get(name) ?? [])]);
-  return { names, primaries, support, relatives, temperament: look.sourceTemperament ?? canonical.get(names[0])?.temperament, group: look.preferredGroup };
+  return { names, primaries, support, relatives, visualArchetypes: look.visualArchetypes, temperament: look.sourceTemperament ?? canonical.get(names[0])?.temperament, group: look.preferredGroup };
 }
 
 function score(a: Archetype, look: ReturnType<typeof profile>, group: string): number {
   const exact = look.names.indexOf(a.name);
   if (exact >= 0) return 1000 - exact * 100;
   let n = group === look.group ? 11 : 0;
+  if (look.visualArchetypes?.includes(a.name)) n += 24;
   if (group === 'Careful' && look.group === 'Steady') n += 6;
   if (group === 'Steady' && look.group === 'Careful') n += 4;
   if (a.temperament === 'Earnest worker' && !['earnest rookie','rookie'].includes(a.name) && look.primaries.has('Craven')) n -= 4;

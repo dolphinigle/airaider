@@ -11,7 +11,7 @@ import re
 import shutil
 import tempfile
 
-from height import completed_height_read
+from height import SPRITE_REVIEW_POLICY, SPRITE_REVIEW_SOURCES, completed_height_read
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
@@ -34,7 +34,7 @@ class CutoutAlphaError(ValueError):
     """A delivered cutout fails the required transparent/opaque alpha range."""
 
 
-def validate(prefix, *, pixels=True):
+def validate_images(prefix, *, pixels=True):
     files = []
     dimensions = {}
     for role in (*SPRITES, *PORTRAITS):
@@ -49,6 +49,11 @@ def validate(prefix, *, pixels=True):
                 raise CutoutAlphaError(f'{image}: missing transparent or opaque pixels')
             dimensions[role] = list(decoded.size)
         files.append(image)
+    return files, dimensions
+
+
+def validate(prefix, *, pixels=True):
+    files, dimensions = validate_images(prefix, pixels=pixels)
     file = Path(f'{prefix}.fx.json')
     frames = load(file)['frames']
     if not FX_ROLES <= frames.keys() or any(f.get('size') != dimensions.get(role) for role, f in frames.items()):
@@ -125,11 +130,26 @@ def generated(look_id, directory, public):
         raise ValueError(f'Invalid look ID: {look_id}')
     report = load(directory / 'report.json')
     review = load(directory / 'review.json')
-    if not report['checks']['ok'] or not completed_height_read(report['read']):
+    combined = report.get('sprite_policy') == SPRITE_REVIEW_POLICY
+    scale = report.get('standing_scale_resolution', {})
+    checks_ok = report['checks']['ok'] or (combined and scale.get('accepted') is True)
+    if not checks_ok or not completed_height_read(report['read']):
         raise ValueError('Native canvas checks or Luna height check failed')
     if (review.get('ok') is not True or review.get('model') not in ('gpt-6-luna', 'haiku')
         or review.get('body_scale') is not True or review.get('grounded') is not True):
         raise ValueError('Game-size Luna review did not pass')
+    if combined:
+        if (review.get('policy') != SPRITE_REVIEW_POLICY or review.get('portraits') != 'pending'
+                or review.get('model') != 'gpt-6-luna'):
+            raise ValueError('Combined sprite review policy or scope changed')
+        reviewed_files = {'report.json': review.get('report_sha256'), 'u.fx.json': review.get('fx_sha256'),
+                          'sprite-read.json': review.get('read_sha256'),
+                          'sprite-cut-report.json': review.get('cut_sha256')}
+        reviewed_files.update({name: review.get('sources', {}).get(name) for name in SPRITE_REVIEW_SOURCES})
+        if any(digest(directory / name) != expected for name, expected in reviewed_files.items()):
+            raise ValueError('Combined sprite review evidence changed')
+    elif report.get('sprite_policy') or review.get('policy'):
+        raise ValueError('Unsupported combined sprite review policy')
     spec = load(directory / 'spec.json')
     if spec.get('_offlinePoseDelivery') != report.get('pose_delivery'):
         raise ValueError('Pose delivery version changed since cutting')
@@ -168,7 +188,10 @@ def generated(look_id, directory, public):
                 shutil.copyfile(source, staged)
         for staged in Path(staging).iterdir():
             staged.replace(target.parent / staged.name)
-    return {'base': base, 'cm': spec['height_cm'], 'drawnCm': drawn_cm, 'canvas': 'v3', 'source': f'E-0450:{look_id}'}
+    entry = {'base': base, 'cm': spec['height_cm'], 'drawnCm': drawn_cm, 'canvas': 'v3', 'source': f'E-0450:{look_id}'}
+    if combined:
+        entry['portraitReview'] = 'pending'
+    return entry
 
 
 def main():

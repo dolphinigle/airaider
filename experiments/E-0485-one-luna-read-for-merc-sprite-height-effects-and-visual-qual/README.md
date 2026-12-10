@@ -24,8 +24,18 @@ Findings cross-check. E-0483 established sharp opaque magenta sprite sheets and 
 
 ## Result
 
-Implementation and retained-source trial in progress.
+Eight retained native pairs received eight initial single-merc Luna calls and no image redraws. The text-token total per call was 16,122–17,323, median 16,578. Five quality results passed, two early rubric holds concerned allowed empty hands/clothed bulge, and one answer omitted work-b. Every reply and original source remains saved. These first calls exposed a systematic wide-attack coordinate ambiguity and are retained as failed/intermediate evidence.
+
+The corrected protocol reads effect geometry from each frame's full numbered 0–10 grid, in a role-keyed dictionary. Code converts grid values to the existing fractional FX schema. The fixed positional example was removed. Separate attached views serve quality, native height and effect geometry. Wide attacks require directly valid head/chest/ground and a primary strike. Missing roles are held. Pure-code fixtures confirm x=2.5 projects to 320px on a 1280px-wide canvas and reject half-width assumptions. Two existing targeted cutter tests passed.
+
+A new, genuinely needed wolfkin-man/fire-magic-3 pair received one live corrected v3 call with four views and 16,191 tokens. All twelve effects roles validated, 94 body points were accepted and no body point fell back. Attack head/chest/ground and primary focus were valid, with zero attack warnings. Nine nonattack warnings remained. Nineteen exact delivered WebPs and the sidecar were hashed and validated without changing native sources. The quality result held on minor missing garment trim. Its original ruler read fell outside the accepted tolerance, so physical scaling used the documented D-1215 alpha fallback. This is recorded as fallback evidence, not an independent anatomical-height success.
+
+The next policy v4 limits expected-outfit input to structural garment construction and permits indistinct small trim at game size. It retains opacity and identity requirements and the corrected coordinate protocol. Standard prompt length is 1,492 words on the live spec, 1,612 with a standing-scale exception. Earlier receipts are preserved and have not been retried. Fresh assets will each use one call under the final policy.
+
+Calibration keeps exact reviewed rasters and updates effective canvas height from accepted native landmarks. The publisher records portraitReview pending. Code checks raw layout, alpha, silhouette fit and metadata schema. Registered divider fringe needs positive evidence and zero foreground contact. Source, prepared views, provisional cut report, output assets and policy bind the cached receipt. A zero-provider-call replay test passed, and mutated calibration/FX evidence was rejected. Runtime physical-height fixtures and the first seven complete retained-source results matched the intended height within rounding tolerance. An unconstrained height-first crop could have 1.96–17.42% more landmark pixels in these cases, subject to its own canvas fit, while all native full-resolution sources stay retained.
+
+Real overall token savings remain partly unmeasured because earlier FX calls did not store token tallies. The initial median single call is below the historical 18,601-token median for height plus qualitative review alone, before that workflow's two additional effects calls. The vision request count drops from four to one per merc. Image-generation usage remains a separate measured stage.
 
 ## Verdict
 
-Awaiting single-call correctness and usage measurements.
+The one-call design and wide-grid geometry are implemented and code-tested. One new live asset validated effects geometry, while its quality result remains held. Fresh v4 source assets are the next production validation step. No prior failed receipt was silently approved or retried.

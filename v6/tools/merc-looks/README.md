@@ -2,6 +2,10 @@
 
 `mapping.json` maps the race and gender, top skill, and canonical primary archetype to one look ID. The race keys use the art spelling `catkin`, and skill keys use lowercase with hyphens. `looks.json` contains the concept and its source references. The E-0450 table builder generates both files. `installed.json` lists verified sets that can be used in the game. Asset bases are relative to the public asset root.
 
+Combat uses `style-mapping.json` to share six slots per race, gender and fighting style within the unit's actual combat class. Each style row stores the six concept IDs, the current archetype assignment digits and the original three-slot assignment digits. A null ID points to the style's stock set. Pending art can show a compatible installed look from the same style. The archived E-0450 combat rows and E-0473 concepts keep their source identities.
+
+Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts`. The builder retains the original three IDs and only regenerates the three additions per group. It matches the concept's temperament and specific visual cues to eligible archetypes, and uses the existing building work pose pool where the concept has no approved custom motion.
+
 ## Produce one new look
 
 Run from the repository root. Use a separate work directory for each look and keep native PNG sources under E-0450's shared `raw` directory.
@@ -13,13 +17,13 @@ v5/node_modules/.bin/tsx v6/tools/merc-looks/prepare.ts LOOK_ID WORK_DIR
 Give the Sol image tool the prepared painted splash prompt with transparency enabled. Save the original image as `splash.png`. For the opaque magenta sprite sheet, attach `template.png` first and the generated `splash.png` second. Give Sol the prepared sheet prompt verbatim with transparency disabled and save the native result as `sheet.png`. E-0450's `draw-pair.sh` runs this pair on the Codex subscription.
 
 ```sh
-python3 v6/tools/merc-looks/cut.py WORK_DIR
-python3 v6/tools/merc-looks/cut.py WORK_DIR --vision
-python3 v6/tools/merc-looks/review.py WORK_DIR
+python3 v6/tools/merc-looks/sprite_review.py WORK_DIR
 python3 v6/tools/merc-looks/install.py --install-look LOOK_ID WORK_DIR
 ```
 
-The native cut applies the live magenta keyer before checking cyan separators, frame boundaries, scale and alpha. It also reads archived sheets drawn with native alpha. It preserves the input PNGs and records any removed near-transparent canvas or guide pixels. A wide or tall pose can reduce the common canvas scale for all sprites. The registry stores the effective canvas height as `drawnCm` and the authored height as `cm` so the game can compensate. The second run calibrates height and effects with Luna medium using the Codex subscription. The numeric range for authored standing frames is 90–110% of idle. A sole standing-height hold adds exact-crop rulers to the same delivered Luna review. It clears only when the complete measured head-to-ground ratio interval is inside the same range, the body remains in scale and grounded, and every other check passes. The report keeps the original pixel-height flags and the measured ratio bounds. Seated, kneeling, and crouched poses use the same cut scale and are checked for grounding and body proportions in the delivered review. Legacy raw layout diagnostics remain in past reports. With `--recheck-legacy-scale`, review.py can re-evaluate a hold caused only by the old standing-height question, using the original source checkpoint and previously reviewed asset hashes. The new report retains the original verdict in its audit trail. The game-size review checks the actual sprites, A/B movement, body-scale consistency and grounding, splash, faces and traceable outfit. Publication checks reviewed asset hashes and effect-sidecar sizes, then updates the registry after all assets are present. Any partial file installation can be retried with identical bytes.
+The cutter keys the opaque sprite sheet, fits every pose to the same game canvas scale, and checks native separators, delivered alpha, and motion. Legacy native-alpha sheets remain readable. The combined Luna medium subscription read gives the idle height landmarks, effects anchors, and delivered sprite review. The effects views label every 0–10 grid line and give the wide attack its own row. Publication holds an attack whose head, chest, ground, or primary strike anchor fails the sprite mask. The game uses the resulting `drawnCm` to show the authored height while the exact reviewed WebPs stay fixed. The publisher records splash and portrait visual review as pending. Their code integrity checks still run. Native PNGs, prepared inputs, the prompt, and the read receipt stay with the work. Resume reuses the receipt when the inputs, export bytes, preview images, and policy hashes match.
+
+The standing-height range is 90–110% of idle. A sole standing-height hold adds exact-crop rulers to the combined review. It clears only when the complete measured ratio interval is inside the range and every other check passes. The report retains the original height flags and the measured ratio bounds. Legacy `cut.py --vision` and `review.py` remain available for archived jobs and approved repairs. Publication verifies hashes and effects-sidecar sizes. A partial install can be retried with identical bytes.
 
 The existing stock files stay at their existing paths. `install.py --check-stock` verifies the mapped source exports and effects sidecars. `--install-stock` also registers every passing stock row.
 

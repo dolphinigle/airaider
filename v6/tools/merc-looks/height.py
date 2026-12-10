@@ -1,6 +1,10 @@
 """Recognise an offline height calibrated by the normal unit-art ruler workflow."""
 import math
 
+SPRITE_REVIEW_POLICY = 'merc-sprite-review-v4'
+SPRITE_REVIEW_SOURCES = ('splash.png', 'sheet.png', 'spec.json', 'concept.json',
+                         'splash-prompt.txt', 'sheet-prompt.txt', 'template.png')
+
 
 def completed_height_read(read):
     model = str(read.get('call', {}).get('model', ''))

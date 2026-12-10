@@ -60,13 +60,6 @@ def request_stop(_signal, _frame):
     STOP.set()
 
 
-def sources(work):
-    def fingerprint(name):
-        info = (work / name).stat()
-        return [info.st_ino, info.st_size, info.st_mtime_ns]
-    return {name: fingerprint(name) for name in ('splash.png', 'sheet.png', 'spec.json')}
-
-
 def free_space():
     return shutil.disk_usage(RUN).free
 
@@ -82,7 +75,7 @@ def run_phase(work, name, command):
             with subprocess.Popen(command, cwd=REPO, env=env, stdout=log, stderr=subprocess.STDOUT,
                                   start_new_session=True) as process:
                 try:
-                    code = process.wait(timeout=1200 if name in ('draw', 'height-and-fx') else 600)
+                    code = process.wait(timeout=1200 if name in ('draw', 'sprite-review') else 600)
                 except subprocess.TimeoutExpired:
                     os.killpg(process.pid, signal.SIGKILL)
                     process.wait()
@@ -126,16 +119,12 @@ def run_look(key, workers):
         operator = HERE / 'draw-pair.sh'
         # Bash parses a pathname incrementally. Pass a complete snapshot so
         # changes to the producer script cannot alter an in-flight draw.
+        if not all((work / name).is_file() for name in ('splash.png', 'sheet.png')):
+            phases.append(('draw', ['bash', '-c', operator.read_text(), operator, work]))
         phases.extend([
-            ('draw', ['bash', '-c', operator.read_text(), operator, work]),
-            ('cut', [PYTHON, TOOLS / 'cut.py', work]),
-            ('height-and-fx', [PYTHON, TOOLS / 'cut.py', work, '--vision']),
-            ('review', [PYTHON, TOOLS / 'review.py', work]),
+            ('sprite-review', [PYTHON, TOOLS / 'sprite_review.py', work]),
             ('publish', [PYTHON, TOOLS / 'install.py', '--install-look', key, work]),
         ])
-
-        checkpoint_path = work / 'checkpoint.json'
-        checkpoint = read(checkpoint_path, {})
         for name, command in phases:
             if STOP.is_set() or (RUN / 'pause').exists():
                 return key, 'paused'
@@ -143,13 +132,6 @@ def run_look(key, workers):
                 pause('working reserve reached', key)
                 return key, 'paused for disk capacity'
 
-            fingerprints = None if name in ('prepare', 'draw') else sources(work)
-            if name in ('cut', 'height-and-fx', 'review') and checkpoint.get('sources') == fingerprints:
-                if name in checkpoint['completed']:
-                    continue
-            if name == 'cut':
-                checkpoint = {'sources': fingerprints, 'completed': []}
-                marker(checkpoint_path, checkpoint)
             try:
                 code, output = run_phase(work, name, command)
             except OSError as error:
@@ -164,21 +146,9 @@ def run_look(key, workers):
                     return hold(key, work, name, code, 'delivered cutout alpha needs review')
                 if PROVIDER_LIMIT.search(output):
                     return hold(key, work, name, code, 'provider usage limit', halt=True)
-                if name in ('cut', 'height-and-fx') and (work / 'report.json').is_file():
-                    report = read(work / 'report.json')
-                    if report.get('checks', {}).get('flags'):
-                        return hold(key, work, name, code, 'art checks rejected the cut')
-                if name == 'cut' and code in (1, 2, 4) and any(message in output for message in (
-                        'interior separators', 'Separators outside expected slots', 'needs a transparent canvas',
-                        'needs an alpha channel',
-                        'the idle cell is empty', 'cells found,')):
-                    return hold(key, work, name, code, 'native art layout needs review')
-                if name == 'review' and (work / 'review.json').is_file():
-                    return hold(key, work, name, code, 'visual review rejected the cut')
+                if name == 'sprite-review' and code == os.EX_DATAERR:
+                    return hold(key, work, name, code, 'sprite calibration, quality or native layout needs review')
                 return hold(key, work, name, code, 'required production step failed', halt=True)
-            if name in ('cut', 'height-and-fx', 'review'):
-                checkpoint['completed'].append(name)
-                marker(checkpoint_path, checkpoint)
         marker(work / 'result.json', {'look': key, 'stage': 'installed'})
         return key, 'installed'
 

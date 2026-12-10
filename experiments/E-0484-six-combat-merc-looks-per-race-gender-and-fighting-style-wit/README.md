@@ -5,7 +5,7 @@ date: 2026-12-10
 status: done
 type: lab
 question: How many concepts and draws does six looks per combat style require while preserving existing art and reducing production overhead?
-verdict: Six looks require 1512 additional concepts and 4894 initial source-missing calls; implementation drafts are parked for proposal review
+verdict: Six combat looks implemented across 504 groups with 1512 additional concepts and varied archetype mapping; existing art is preserved
 decisions: [D-1250]
 commit:
 ---
@@ -22,7 +22,7 @@ Findings cross-check. E-0450 establishes shared archetype looks and phenotype qu
 
 ## Result
 
-This is a findings and proposal pass. The designer clarified, verbatim: "pls report first your findings / proposal / etc before you start ofc". The implementation draft was made too early. Its source/table edits were restored to HEAD. Draft code and the proposed rendering marker remain in `raw/parked-drafts/`, awaiting approval. No images were generated and production remains paused.
+The initial findings pass preceded approval. The designer clarified, verbatim: "pls report first your findings / proposal / etc before you start ofc". The early implementation draft was restored to HEAD and parked until the findings were reviewed. The designer subsequently approved six, requested varied archetype fits, selected Sol and individual per-merc Luna checks, then approved one combined sprite read in D-1251. The implementation below is now applied; prior draft evidence remains in `raw/parked-drafts/`.
 
 The existing table already supplies three looks per fighting style across 18 race/gender tables and 28 applicable style rows per table. There are 504 groups, with nine Melee, five Ranged, seven Magic and seven Spirit rows per race/gender. The original E-0450 design grouped art by combat skill. E-0473 subsequently added the style mapping, with only three looks per style.
 
@@ -45,10 +45,19 @@ All 504 combat stock bases have nineteen WebPs and their FX file, including 36 i
 
 **Measured usage.** E-0450 saved 1,790 image-worker CLI token totals. The 893 measured pairs have median 26,378 and p90 37,864 tokens. Across 430 looks with both height and qualitative QA receipts, their combined median is 18,601 and p90 18,645. E-0483's eight image pairs have median 37,365 and p90 52,969, with qualitative vision median 9,845. These logged measures cannot isolate repeated startup overhead or account-level subscription billing.
 
-The proposed efficiency trial reuses existing pilot assets for testing a compact combined Luna read, retaining all required height, effects and visible-quality outputs. Image workers would handle both calls in one bounded Sol session, use explicit low reasoning and minimal tool/context exposure, and emit compact receipts. Required checks and the accepted art wording remain the baseline. Measure any reduced prompt variant before changing it globally. The coordinator receives short cohort summaries. Completed stages remain cached by asset hashes. These changes are proposals, with savings awaiting measurement.
+The efficiency implementation and retained-source trial are recorded separately in E-0485. One per-merc Luna call combines sprite height, effect anchors and visible sprite quality. Splash/face visual review is explicitly pending. Raw PNGs and exact inputs remain saved. Required check receipts bind source, final assets, attached views, cut geometry and policy. No automatic whole-look rerolls are introduced.
 
+**Approved implementation.** Six looks now cover all 504 groups. All original 3,006 catalog records are preserved, with 1,512 appended designs. The compact index covers 151 current archetypes, including scary softie, and keeps prior assignment digits available as same-style installed fallbacks. Shared and stock art now agree on the actual fighting class and tagged style, with legacy untagged-style handling retained. The current catalog is 9,943,313 bytes, under the repository media-blob cap. Its preserved prefix and deterministic rebuild are verified.
+
+**Concept and poser variety.** Every group has six distinct splash, clothing and work descriptions, at least three body families and four wardrobe families. Body-family counts are 125 groups with three, 347 with four and 32 with five. Every group has at least three serious descriptions, and 158 have six. Idle and walk keep their common animation directions. Six-look assignment has 498 distinct archetype partitions; related chuunibyou variants still share a look in 376 groups. For example, Northern men's polearm assigns the villain to Scythe-lance Reaper and the hero to Halberd Sergeant. Pose text diversity is an authoring measure. Actual silhouette and motion are assessed in the sprite call.
+
+Fresh style preparations, including older planned but undrawn entries, use narrow wind-ups, effect-free action wording, appropriate carried-gear placement and vetted building-work pairs. Already prepared/drawn source inputs stay intact. The first new wolfkin fire pair completed from its prior preparation before this final fresh-only correction and retains that receipt.
+
+**Checks.** Typecheck passed. The full v5 suite passed 165 files and 1,556 tests, with two files and sixty tests skipped, in 851.68 seconds. Seven added shared-look regressions cover fighting-class selection and fallbacks. All 1,512 new prompt pairs and 3,745 non-stock preparation specs passed text audits. The final renderer uses 465 distinct authored wind-up texts. The full test log and rendered inputs are under `raw/`.
+
+The finite launcher previews eight looks and requires explicit launch. Its initial eligible combat list has 2,445 entries, leaving two old provider-limit preparations excluded for receipt recovery. No old-style native/candidate art is scheduled for redraw. The source-only first cohort records eight needed look IDs spanning all four fighting classes and both genders in `raw/first-production-cohort.json`, with uncut outputs saved under E-0450 `raw/draws/<look-id>/`. Its source log is `raw/draw-status.log`. All raw/prepared inputs are retained for deferred review.
 OpenAI's current documentation says image generation shares the general subscription allowance and averages 3–5 times the included-usage consumption of similar turns without image generation. It also identifies context, model, reasoning, tools and caching as factors. References checked December 10, 2026 at https://learn.chatgpt.com/docs/pricing . The image quota therefore needs monitoring alongside logged text tokens.
 
 ## Verdict
 
-Propose six looks per fighting style, preserve every original identity, append 1,512 concepts, correct the combat lookup, and use source receipts to mark older rendering for later surplus-capacity redraw. Keep existing art available through compatible same-style fallbacks. Report and obtain the designer's review before applying the parked implementation or starting image production.
+Six-look combat mapping, varied concepts/poses, same-style installed fallback and older-style provenance are implemented. Older source art stays available for deferred redraw. The first finite source cohort is drawing, with one combined sprite vision call per generated sprite set under D-1251. E-0485 carries the validation and continued image-production handover.

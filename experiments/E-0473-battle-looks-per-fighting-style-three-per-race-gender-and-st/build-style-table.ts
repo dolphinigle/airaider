@@ -1,25 +1,21 @@
-// E-0473. Three shared battle looks per (race and gender, fighting style), spread over the temperament clusters, so a fighter's
-// picture is drawn for its own style and its archetype picks one of three (the designer: "generating images for the combat skills
-// PER combat style, i.e., (merc, combat style, gender), and several per so it is spread across archetypes").
-// Every existing E-0450 look stays exactly as it is. A style keeps its E-0354 look (an E-0450 id where E-0450 registered it, else
-// the per-style stock set, written null) and E-0450's fresh sling and hand-crossbow looks; fresh looks fill the clusters still empty.
-// The new looks take E-0450's per-table body, clothing, bulge, heritage and face rules (build-table.ts), apportioned over the new rows.
-// Writes: v6/tools/merc-looks/looks.json (new rows appended), style-mapping.json, and this folder's style-audit.json.
+// D-1250 / E-0484: extend the three E-0473 slots to six without changing the existing concepts.
 // Run from the repo root: v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts
 import { strict as assert } from 'node:assert';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { FIGHT_STYLES, GENDERS, RACES, type BattleSkill } from '../../v5/src/engine/data/content';
+import { buildingWorkFor, preservedWork } from '../../v6/tools/merc-looks/work-poses';
 import { ARCHETYPES } from '../../v5/src/engine/roster/archetypes';
 import { ART_RACE } from '../../v5/src/engine/roster/body';
 import { cuts, localMaterials } from '../E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/concept-seeds.mjs';
 import { matchPersonas } from '../E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/persona-match';
-import { CLUSTERS, POSE_KIT, STYLE_SEEDS } from './style-seeds.mjs';
+import { CLUSTERS, POSE_KIT, STYLE_SEEDS, VISUAL_ARCHETYPES } from './style-seeds.mjs';
 
 const root = join(__dirname, '../..');
 const experiments = join(root, 'experiments');
 const legacy = join(experiments, readdirSync(experiments).find(name => name.startsWith('E-0354-'))!);
+const record = join(experiments, readdirSync(experiments).find(name => name.startsWith('E-0484-'))!);
 const tools = join(root, 'v6/tools/merc-looks');
 const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
 const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -95,10 +91,17 @@ const seedsFor = (style: string, skill: string) => STYLE_SEEDS[style === 'Unorth
 const poseKitFor = (style: string, skill: string) => POSE_KIT[style === 'Unorthodox' ? `Unorthodox:${skill}` : style];
 
 const looks: Record<string, any> = json(join(tools, 'looks.json'));
-for (const id of Object.keys(looks)) if (looks[id].styleLook) delete looks[id]; // rebuild: drop this builder's earlier rows
-const lookStyles: Record<string, string> = json(join(root, 'v5/src/unitart/data/look-styles.json'));
+// An expanded run retains its original three IDs and old assignment digits in each row.
+const previous = json(join(tools, 'style-mapping.json'));
+for (const id of Object.keys(looks)) if (looks[id].sixLook) delete looks[id];
+const originalCatalog = JSON.stringify(looks, null, 2).slice(0, -2);
+const names = ARCHETYPES.map(a => a.name).sort();
+for (const personas of Object.values(VISUAL_ARCHETYPES)) {
+  assert(personas.every(name => names.includes(name)), personas.join(', '));
+}
+const previousIndex = new Map<string, number>(previous.archetypes.map((name: string, index: number) => [name, index]));
+const compact: Record<string, Record<string, Record<string, [(string | null)[], string, string]>>> = {};
 const quotaTables = json(join(legacy, 'quotas-v4.json')).tables;
-const styleMapping: Record<string, Record<string, Record<string, Record<string, string | null>>>> = {};
 const audit: Record<string, any> = { fresh: 0, tables: {} };
 
 for (const race of RACES) for (const gender of GENDERS) {
@@ -111,7 +114,7 @@ for (const race of RACES) for (const gender of GENDERS) {
   const identity = native.filter(row => !(artRace === 'catkin' && male && row.furry !== 'furry'));
   const legal = ARCHETYPES.filter(a => a.gender === 'any' || a.gender === gender);
   const dress = ({ northerner: 'northern', westerner: 'western', easterner: 'eastern', southerner: 'southern' } as Record<string, string>)[artRace] ?? artRace;
-  type Slot = { skill: BattleSkill; style: string; key: string; entries: any[] };
+  type Slot = { skill: BattleSkill; style: string; key: string; entries: any[]; original: string };
   const slots: Slot[] = [];
   const fresh: any[] = [];
 
@@ -121,27 +124,22 @@ for (const race of RACES) for (const gender of GENDERS) {
       const key = styleKey(style, skill);
       const row = native.find(r => r.key === key);
       assert(row, `${table}/${key}`);
-      // The E-0354 look: the E-0450 id that registered it, else the per-style stock set (null), described from its E-0354 row.
-      const known = Object.entries(looks).filter(([id, x]) => id.startsWith(table + '/') && x.skill === skill && lookStyles[id] === style);
-      const stock = known.find(([, x]) => x.legacyKey === `${table}/${key}`);
-      const entries: any[] = [stock
-        ? { id: stock[0], ...stock[1] }
+      const [previousIds, previousDigits, originalDigits = previousDigits] = previous.tables[table][slug(skill)][style];
+      const original = names.map(name => originalDigits[previousIndex.get(name) ?? -1] ?? '-').join('');
+      const ids: (string | null)[] = previousIds.slice(0, 3);
+      const entries = ids.map(id => id
+        ? { id, ...looks[id] }
         : { id: null, name: row.name, legacyFamily: row.archetype_family, sourcePersonality: row.personality, sourceTwist: row.twist,
             sourceTemperament: ARCHETYPES.find(a => a.name === row.archetype_family)?.temperament,
             preferredGroup: byTemperament[ARCHETYPES.find(a => a.name === row.archetype_family)?.temperament ?? ''] ?? 'Steady',
-            face: specs[key]?.expression ?? '', action: specs[key]?.poses?.splash ?? '', kit: specs[key]?.gear ?? '' }];
-      for (const [id, x] of known) if (!x.legacyKey) entries.push({ id, ...x });
-      // Fill the clusters still empty, one fresh look each, until the style has three.
-      const covered = new Set(entries.map(e => clusterOf(e.preferredGroup)));
-      const open = by(Object.keys(CLUSTERS).filter(c => !covered.has(c)), c => `${table}/${key}/${c}`);
+            face: specs[key]?.expression ?? '', action: specs[key]?.poses?.splash ?? '', kit: specs[key]?.gear ?? '' });
       const seeds = seedsFor(style, skill);
-      assert.equal(seeds.length, 6, `${style}`);
-      for (const cluster of open.slice(0, 3 - entries.length)) {
-        const options = seeds.filter(s => clusterOf(s[0]) === cluster);
-        const [group, title, silhouette, kit, action, palette, work, extra = {}] = options[hash(`${table}/${key}/${cluster}/seed`) % options.length];
+      assert.equal(seeds.length, 6, style);
+      const unused = by(seeds.filter(seed => !entries.some(e => e.seedName === seed[1])), seed => `${table}/${key}/${seed[1]}`);
+      for (const [group, title, silhouette, kit, action, palette, work, extra = {}] of unused.slice(0, 3)) {
         const n = entries.length + 1;
         const entry: any = {
-          id: `${table}/${key}-${n}`, styleLook: true, style, styleKey: key, name: title, seedName: title, skill, race, gender,
+          id: `${table}/${key}-${n}`, styleLook: true, sixLook: true, style, styleKey: key, name: title, seedName: title, skill, race, gender,
           group, preferredGroup: group, slot: n, silhouette, kit, action, palette, face: faceExpression[group],
           work: { trade: work[0], a: work[1], b: work[2] }, poseKit: extra.pose ?? poseKitFor(style, skill),
           windup: extra.windup, attack: extra.attack, legacyKey: null, legacySource: null, completeV5Set: false,
@@ -150,23 +148,52 @@ for (const race of RACES) for (const gender of GENDERS) {
         entries.push(entry);
         fresh.push(entry);
       }
-      assert.equal(entries.length, 3, `${table}/${key}`);
+      assert.equal(entries.length, 6, `${table}/${key}`);
       assert.equal(new Set(entries.map(e => clusterOf(e.preferredGroup))).size >= 2, true, `${table}/${key}: clusters`);
-      slots.push({ skill, style, key, entries });
+      slots.push({ skill, style, key, entries, original });
+    }
+  }
+
+  for (const slot of slots) {
+    const used = new Set<string>();
+    for (const e of slot.entries.filter(x => x.sixLook && !preservedWork.has(x.seedName))) {
+      e.work = buildingWorkFor(e.work.trade, e.id, slot.style === 'Animal companion', used);
+      used.add(e.work.source);
+    }
+  }
+
+  // Improve within-style variety with quota-preserving swaps between new concepts.
+  function spread(field: 'body' | 'clothingFamily') {
+    const pairs = slots.flatMap(slot => slot.entries.filter(e => e.sixLook).map(e => ({ slot, e })));
+    const times = (slot: Slot, value: string) => slot.entries.filter(e => e[field] === value).length;
+    const variety = (slot: Slot) => new Set(slot.entries.map(e => e[field]).filter(Boolean)).size;
+    for (const { slot, e } of pairs) {
+      const value = e[field];
+      if (times(slot, value) < 2) continue;
+      const donor = pairs.find(({ slot: other, e: alt }) =>
+        other !== slot && !times(slot, alt[field]) &&
+        (!times(other, value) || times(other, alt[field]) > 1 || variety(other) > variety(slot) + 1));
+      if (donor) [e[field], donor.e[field]] = [donor.e[field], value];
     }
   }
 
   // Bodies: the table's E-0354 body quota over the new rows, no body twice within one style where the quota allows.
   const bodyPool = by(Object.entries(apportioned(quota.body, fresh.length)).flatMap(([b, n]) => Array<string>(n).fill(b)).map((b, i) => ({ b, i })),
     ({ i }) => `${table}/style-body/${i}`).map(r => r.b);
-  for (const slot of slots) for (const e of slot.entries.filter(x => x.styleLook)) {
+  for (const slot of slots) for (const e of slot.entries.filter(x => x.sixLook)) {
     const used = slot.entries.map(x => x.body).filter(Boolean);
     const i = bodyPool.findIndex(b => !used.includes(b));
     e.body = bodyPool.splice(i < 0 ? 0 : i, 1)[0];
   }
+  spread('body');
   // Large bulge: E-0450's shares (a third of the heavy men, the hunk share of large_hunk / 45), over the new rows.
   if (male) {
-    const pick = (pred: (e: any) => boolean, goal: number) => by(fresh.filter(pred), e => `${e.id}/bulge`).slice(0, goal).forEach(e => { e.bulge = 'large'; });
+    const pick = (pred: (e: any) => boolean, goal: number) => {
+      // The fitted splash needs an unobstructed front and a grounded stance.
+      const candidates = fresh.filter(e => pred(e) && !/\b(?:kneels?|crouches?|sits?|kicks?|spins?|twirls?)\b|across the body|before the body/i.test(e.action));
+      assert(candidates.length >= goal, `${table}: fitted splash positions`);
+      by(candidates, e => `${e.id}/bulge`).slice(0, goal).forEach(e => { e.bulge = 'large'; });
+    };
     pick(e => maleBulgeBodies.has(e.body), Math.round(fresh.filter(e => maleBulgeBodies.has(e.body)).length / 3));
     pick(e => e.body === 'hunk', Math.round(fresh.length * (quota.bulge?.large_hunk ?? 0) / 45));
   }
@@ -174,7 +201,7 @@ for (const race of RACES) for (const gender of GENDERS) {
   const cutsLeft = apportioned(quota.clothing, fresh.length);
   for (const slot of slots) {
     const worn = new Set(slot.entries.map(e => e.clothingFamily).filter(Boolean));
-    for (const e of slot.entries.filter(x => x.styleLook)) {
+    for (const e of slot.entries.filter(x => x.sixLook)) {
       const options = by(Object.keys(cutsLeft).filter(k => cutsLeft[k] > 0), k => `${e.id}/${k}`)
         .sort((a, b) => Number(worn.has(a)) - Number(worn.has(b)) || Number(battleFit.includes(b)) - Number(battleFit.includes(a)) || cutsLeft[b] - cutsLeft[a]);
       e.clothingFamily = options[0];
@@ -183,6 +210,7 @@ for (const race of RACES) for (const gender of GENDERS) {
       worn.add(e.clothingFamily);
     }
   }
+  spread('clothingFamily');
   // Heritage, face, skin, height and dress: E-0450's fresh-look rules.
   const exemplars = identity.filter(row => row.heritage);
   const heritages = exemplars.length
@@ -224,33 +252,42 @@ for (const race of RACES) for (const gender of GENDERS) {
       cut = cut.split(/,? (?:over |and |with full legs)/)[0].replace(/, tapered riding trousers$/, '');
       if (/one-piece|breeches/i.test(cut)) cut = 'a short fitted leather work vest';
       e.clothes = `${cut}, fitted opaque breeches with an uninterrupted front, and ${trim}. Add ${e.silhouette}, attached clear of the front.`;
-      e.coverage = 'Smooth rounded fullness through the fitted fabric in the splash only. The hem and apron finish at the side of the hip. The breeches stay fully in place in all frames.';
     } else {
       e.clothes = `${cut}; ${trim}; ${e.silhouette}.`;
-      e.coverage = male ? 'Full opaque lower coverage in every frame.'
-        : 'The fitted bust layer stays opaque and whole. The lower layers stay whole at the hips. Hurt-frame tears belong on sleeves, loose outer layers or below the knee.';
     }
     if (BEASTS.has(artRace)) e.clothes = e.clothes.replace(/\.$/, '') + '; side-fastened back split keeps the tail visible.';
     if (heritage) e.name = `${initial(heritage)} ${e.name.toLowerCase()}`;
   });
 
-  // Archetypes: every legal archetype to one of the style's three looks (E-0450's persona matcher, battle temperament groups).
-  styleMapping[table] = {};
+  compact[table] = {};
   for (const slot of slots) {
-    const ranked = matchPersonas(legal, slot.entries, a => byTemperament[a.temperament]!);
-    const aliases: Record<string, string | null> = {};
-    legal.forEach((a, i) => {
-      const chosen = slot.entries[ranked.picked[i]];
-      aliases[a.name] = chosen.id;
-      chosen.archetypeCount = (chosen.styleArchetypes ??= []).push(a.name);
-    });
-    assert(slot.entries.every(e => e.styleArchetypes?.length), `${table}/${slot.key}: an unused look`);
-    ((styleMapping[table][slug(slot.skill)] ??= {})[slot.style] = aliases);
-    for (const e of slot.entries.filter(x => x.styleLook)) {
-      const { id, ...row } = e;
-      looks[id] = { ...row, archetypes: e.styleArchetypes };
-      delete looks[id].styleArchetypes;
+    const profiles = slot.entries.map(e => ({
+      ...e,
+      visualArchetypes: VISUAL_ARCHETYPES[e.seedName],
+      visualCues: e.seedName ? `${e.seedName} ${e.silhouette}` : undefined,
+    }));
+    const { picked } = matchPersonas(legal, profiles, a => byTemperament[a.temperament]!);
+    const aliases = new Map(legal.map((a, i) => [a.name, picked[i]]));
+    const people = slot.entries.map((_, i) => legal.filter((_, j) => picked[j] === i).map(a => a.name));
+    assert.equal(new Set(slot.entries.map(e => e.id)).size, 6, `${table}/${slot.key}: duplicate IDs`);
+    const authored = slot.entries.filter(e => e.seedName && e.styleLook);
+    for (const field of ['seedName', 'silhouette', 'action']) {
+      assert.equal(new Set(authored.map(e => e[field])).size, authored.length, `${table}/${slot.key}: duplicate ${field}`);
     }
+    assert(people.every(personas => personas.length), `${table}/${slot.key}: an unused look`);
+    (compact[table][slug(slot.skill)] ??= {})[slot.style] = [
+      slot.entries.map(e => e.id),
+      names.map(n => aliases.get(n) ?? '-').join(''),
+      slot.original,
+    ];
+    slot.entries.forEach((entry, i) => {
+      entry.styleArchetypes = people[i];
+      if (!entry.sixLook) return;
+      const { id, styleArchetypes, ...row } = entry;
+      assert(!looks[id], id);
+      const artPersona = VISUAL_ARCHETYPES[entry.seedName]?.find((name: string) => styleArchetypes.includes(name));
+      looks[id] = { ...row, ...(artPersona ? { artPersona } : {}), archetypeCount: styleArchetypes.length, archetypes: styleArchetypes };
+    });
   }
   audit.fresh += fresh.length;
   audit.tables[table] = {
@@ -260,15 +297,10 @@ for (const race of RACES) for (const gender of GENDERS) {
   };
 }
 
-writeFileSync(join(tools, 'looks.json'), JSON.stringify(looks, null, 2) + '\n');
-// Compact form for the game bundle: the archetype names once; per style its three look IDs (null: the per-style stock set) and one
-// digit per archetype naming its look ('-' where the archetype is not dealt to that gender).
-const names = ARCHETYPES.map(a => a.name).sort();
-const compact: Record<string, Record<string, Record<string, [(string | null)[], string]>>> = {};
-for (const [table, skills] of Object.entries(styleMapping)) for (const [skill, styles] of Object.entries(skills)) for (const [style, aliases] of Object.entries(styles)) {
-  const ids = [...new Set(Object.values(aliases))];
-  ((compact[table] ??= {})[skill] ??= {})[style] = [ids, names.map(n => n in aliases ? String(ids.indexOf(aliases[n]!)) : '-').join('')];
-}
+// Keep prior bytes and the generated additions under the repository's staged-file size cap.
+const additions = Object.entries(looks).filter(([, entry]) => entry.sixLook)
+  .map(([id, entry]) => `  ${JSON.stringify(id)}: ${JSON.stringify(entry)}`);
+writeFileSync(join(tools, 'looks.json'), `${originalCatalog},\n${additions.join(',\n')}\n}\n`);
 writeFileSync(join(tools, 'style-mapping.json'), JSON.stringify({ archetypes: names, tables: compact }) + '\n');
-writeFileSync(join(__dirname, 'style-audit.json'), JSON.stringify(audit, null, 2) + '\n');
+writeFileSync(join(record, 'raw/style-audit.json'), JSON.stringify(audit, null, 2) + '\n');
 console.log(JSON.stringify({ fresh: audit.fresh, tables: Object.keys(audit.tables).length }));

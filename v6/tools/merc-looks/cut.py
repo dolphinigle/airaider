@@ -106,16 +106,21 @@ def guide_tone(im, chroma=25):
     return (green - red > chroma) & (blue - red > chroma) & (opacity > 40)
 
 
-def clean_inner_fringe(im):
-    cyan, _, _ = cut.masks(im)
-    _, rows, lines, _, _ = registered_cells(im)
-    core = np.zeros_like(cyan)
+def guide_core(im, rows, lines):
+    core = np.zeros(im.shape[:2], dtype=bool)
     for guide in lines['horizontal']:
         lo, hi = guide['drawn_px']
         core[lo:hi + 1] = True
     for (top, bottom), guides in zip(rows, lines['vertical']):
         for lo, hi in guides:
             core[top:bottom, lo:hi + 1] = True
+    return core
+
+
+def clean_inner_fringe(im):
+    cyan, _, _ = cut.masks(im)
+    _, rows, lines, _, _ = registered_cells(im)
+    core = guide_core(im, rows, lines)
     # The registered intervals establish the geometry. Only lightly painted
     # guide-colored pixels immediately beside them can be guide fringe.
     guide = core & cyan
@@ -136,6 +141,34 @@ def frame_fits(figure, rgba):
     # boundary contact visible to this check even if that mask hides it.
     usable = figure | (rgba[..., 3] >= 160)
     return not (usable[0].any() or usable[:, 0].any() or usable[:, -1].any())
+
+
+def verify_key_fringe(figure, rgba, registered_near, evidence):
+    """Distinguish registered separator fringe from top/side foreground contact."""
+    if frame_fits(figure, rgba):
+        evidence.append({})
+        return True
+    edges = {}
+    for name, art, color, near in (
+        ('top', figure, rgba, registered_near),
+        ('left', figure.T, rgba.swapaxes(0, 1), registered_near.T),
+        ('right', figure.T[::-1], rgba.swapaxes(0, 1)[::-1], registered_near.T[::-1]),
+    ):
+        opaque = color[0, :, 3] >= 160
+        if art[0].any():
+            evidence.append({})
+            return False
+        if not opaque.any():
+            continue
+        # The game mask excludes this edge only when it classifies selected
+        # pixels as cyan or divider blend. Also require a clear gap between
+        # those pixels and the figure on the inboard side.
+        if not near[0, opaque].all() or art[:4, opaque].any():
+            evidence.append({})
+            return False
+        edges[name] = int(opaque.sum())
+    evidence.append(edges)
+    return bool(edges)
 
 
 def thin_outer_fragments(core, trace, opacity):
@@ -309,7 +342,10 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path)
     parser.add_argument('--vision', action='store_true', help='Run Luna medium on the Codex subscription')
+    parser.add_argument('--sprite-review', action='store_true', help='Prepare exact sprites for the combined read')
     args = parser.parse_args()
+    if args.sprite_review and args.vision:
+        parser.error('Choose one review mode.')
     directory = args.directory.resolve()
     report_path = directory / 'report.json'
     report_path.unlink(missing_ok=True)
@@ -321,6 +357,8 @@ def main():
         splash, splash_alpha = source_image(directory / 'splash.png')
         sheet, sheet_alpha = sheet_image(directory / 'sheet.png')
     except ValueError as error:
+        if args.sprite_review:
+            parser.exit(os.EX_DATAERR, f'{error}\n')
         parser.error(str(error))
     os.environ.pop('UNITART_READ', None)
     os.environ.setdefault('AIRAIDER_VISION', 'luna')
@@ -328,8 +366,13 @@ def main():
     if not args.vision:
         sys.argv.append('--no-ai')
     cut.cells_of = registered_cells
-    cleaned_sheet, repair = clean_outer_guides(sheet)
-    cleaned_sheet, inner_fringe = clean_inner_fringe(cleaned_sheet)
+    try:
+        cleaned_sheet, repair = clean_outer_guides(sheet)
+        cleaned_sheet, inner_fringe = clean_inner_fringe(cleaned_sheet)
+    except ValueError as error:
+        if args.sprite_review:
+            parser.exit(os.EX_DATAERR, f'{error}\n')
+        raise
     # The final files may be hard-linked into the shared store. Replace the
     # work copies so a repeat cut never changes an installed inode.
     for name in ('splash', *cut.FACES, *cut.NAMES):
@@ -337,7 +380,20 @@ def main():
     (directory / 'u.fx.json').unlink(missing_ok=True)
     writer = write_q95_pose if pose_delivery == POSE_DELIVERY_Q95 else cut.write_lossless_pose
     standing = standing_roles(spec)
-    cut.main(sheet_rgba=cleaned_sheet, splash_rgba=splash, frame_fits=frame_fits, fit_canvas=True,
+    fringe = []
+    guide_near = None
+    if args.sprite_review and 'magenta_key' in sheet_alpha:
+        cyan, _, _ = cut.masks(cleaned_sheet)
+        _, rows, lines, _, _ = registered_cells(cleaned_sheet)
+        guide_near = cut.grow(cyan & guide_core(cleaned_sheet, rows, lines), 3)
+
+    def fits(figure, rgba, bounds):
+        if guide_near is not None:
+            left, top, right, bottom = bounds
+            return verify_key_fringe(figure, rgba, guide_near[top:bottom, left:right], fringe)
+        return frame_fits(figure, rgba)
+
+    cut.main(sheet_rgba=cleaned_sheet, splash_rgba=splash, frame_fits=fits, fit_canvas=True,
              advisory_raw=True, pose_writer=writer, standing_roles=standing)
     game_strip(directory)
     report = json.loads(report_path.read_text())
@@ -347,11 +403,19 @@ def main():
     report['outer_guides'] = repair
     report['inner_guide_fringe_pixels'] = inner_fringe
     report['standing_roles'] = standing
+    if args.sprite_review:
+        reports = report['checks']
+        drawn_roles = [role for role in cut.NAMES if not reports['frames'][role].get('empty')]
+        report['key_fringe_advisories'] = {role: item for role, item in zip(drawn_roles, fringe) if item}
+        portrait_edges = [flag for flag in reports['flags'] if flag.startswith('Some faces touch an edge:')]
+        reports['flags'] = [flag for flag in reports['flags'] if flag not in portrait_edges]
+        report['portrait_edge_advisories'] = portrait_edges
+        reports['ok'] = not reports['flags']
     report_path.write_text(json.dumps(report, indent=2) + '\n')
     if not report['checks']['ok']:
         if not eligible(report['checks'], cut.STAND_BAND):
             print('\n'.join(report['checks']['flags']), file=sys.stderr)
-            return 1
+            return os.EX_DATAERR if args.sprite_review else 1
         print('Standing scale is pending exact-crop landmark review.', file=sys.stderr)
     if args.vision:
         if not completed_height_read(report['read']) or not (directory / 'u.fx.json').is_file():
