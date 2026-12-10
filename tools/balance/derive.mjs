@@ -1040,10 +1040,13 @@ function deriveOnce(C) {
     for (const p of raw) { while (hull.length >= 2) { const [a, b] = hull.slice(-2); if ((b[1] - a[1]) * (p[0] - a[0]) >= (p[1] - a[1]) * (b[0] - a[0])) hull.pop(); else break; } hull.push(p); }
     const hullAt = k => { const i = hull.findIndex(p => p[0] >= k); const [a, b] = [hull[i - 1] ?? hull[0], hull[i]]; return b[0] === a[0] ? b[1] : a[1] + ((b[1] - a[1]) * (k - a[0])) / (b[0] - a[0]); };
     // every rung's exact price: the mains on the hull, SUB_RUNGS evenly between, the tail at the last gap to the held at the last reach
-    const exact = [], isMain = [];
+    // D-1103 point 1362: the first recruit (the 4★ bait, firstStar) is its own rung, paid in RECRUIT_WEEKS: the span holding the Prestige held
+    // midway takes one more sub rung, the recruit the one nearest that Prestige
+    const recHeld = heldAt((T.RECRUIT_WEEKS[0] + T.RECRUIT_WEEKS[1]) / 2);
+    const exact = [], isMain = []; let recruitK = -1;
     for (let k = base + 1; k <= cap; k++) {
-      const p0 = k === base + 1 ? null : hullAt(k - 1), p1 = hullAt(k);
-      if (p0 != null) for (let j = 1; j <= T.SUB_RUNGS; j++) { exact.push(p0 + ((p1 - p0) * j) / (T.SUB_RUNGS + 1)); isMain.push(false); }
+      const p0 = k === base + 1 ? null : hullAt(k - 1), p1 = hullAt(k), rec = p0 != null && p0 < recHeld && recHeld <= p1, n = T.SUB_RUNGS + (rec ? 1 : 0);
+      if (p0 != null) for (let j = 1; j <= n; j++) { const x = p0 + ((p1 - p0) * j) / (n + 1); if (rec && (recruitK < 0 || Math.abs(x - recHeld) < Math.abs(exact[recruitK] - recHeld))) recruitK = exact.length; exact.push(x); isMain.push(false); }
       exact.push(p1); isMain.push(true);
     }
     const tableMains = isMain.filter(Boolean).length;
@@ -1063,6 +1066,8 @@ function deriveOnce(C) {
     pr.rungs = ats.map((at, j) => [at, isMain[j] ? 1 : 0]); // the limit after the beyond rungs: cap + MANPOWER_BEYOND.length
     pr.rungs.push([ats.at(-1) + gap, 0]);
     pr.mainRungs = pr.rungs.map((r, k) => k).filter(k => isMain[k]); pr.tableMains = pr.mainRungs.slice(0, tableMains);
+    pr.recruitRung = recruitK;
+    if (recruitK < 0 || pr.rungPay[recruitK] < T.RECRUIT_WEEKS[0] - 1e-9 || pr.rungPay[recruitK] > T.RECRUIT_WEEKS[1] + 1e-9) bad('R41', `the first recruit's rung (${recruitK}) is paid in week ${r1(pr.rungPay[recruitK] ?? -1)}, not ${T.RECRUIT_WEEKS.join('-')}`, 'RECRUIT_WEEKS');
     pr.mainRaw = raw.slice(1).map(([k, h]) => ({ k, held: r1(h), at: pr.rungs[pr.tableMains[k - base - 1]][0] }));
     { const g = pr.rungs.slice(1).map(([a], k) => a - pr.rungs[k][0]); g.forEach((x, k) => { if (k && x < g[k - 1] && k < g.length - 1) bad('R41', `rung ${k + 1}'s gap ${x} is under rung ${k}'s ${g[k - 1]}`, 'SUB_RUNGS'); }); }
     // the standings (D-0629's names; D-1103 point 1358: "the prestige name changes should happen like 12 times, e.g., first at level 4, then
@@ -1553,7 +1558,8 @@ function deriveOnce(C) {
   // tickets, the `mat` count), paid on the paper's rung weeks
   { const Lad = C.P.prestige.ladder, end = D.reach[T.MAX_LEVEL - 1];
     // D-1103 point 1358: the prizes on the main rungs (each +1 of the limit), rung 0 the first; the n-th prize after it prizes[n % 3]
-    const main = k => k === 0 || (pr.rungs[k]?.[1] ?? 0) > 0, before = k => pr.rungs.slice(1, k).filter((r, j) => main(j + 1)).length;
+    // D-1103 point 1362: rung 0 is a main rung like the rest; the first recruit is its own rung (pr.recruitRung), counted as the first unit ticket
+    const main = k => (pr.rungs[k]?.[1] ?? 0) > 0, before = k => pr.rungs.slice(0, k).filter((r, j) => main(j)).length;
     const lvAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
     // D-1099 points 23, 25: past the first recruitTickets unit tickets a recruit prize is a lootbox worth a week of progress where it lands
     // (the row's progress x WP_TO_GOLD at the level the paper reaches the rung), its star by that level's tier row (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)
@@ -1562,7 +1568,7 @@ function deriveOnce(C) {
     let firstRelic = true; lo.ladder = { rec: 0, cap: 0, mat: 0, relic: 0, box: 0, byTier: [1, 2, 3, 4].map(() => ({ rec: 0, cap: 0, mat: 0, relic: 0, box: 0 })) };
     pr.rungPay.forEach((wk, k) => { if (wk > end + 1e-9) return; const un = lootUnlocks(lvAt(wk)), t = tierOf(lvAt(wk));
       let kind = null;
-      if (k === 0) kind = 'rec';
+      if (k === pr.recruitRung) kind = 'rec';
       else if (main(k)) { const n = before(k), dealt = Lad.prizes[n % Lad.prizes.length], tickets = 1 + Array.from({ length: n }, (_, i) => Lad.prizes[i % Lad.prizes.length]).filter(x => x !== 'relic').length;
         kind = dealt === 'relic' ? 'mat' : /* D-1103 point 1168: every relic prize a relic Unknown */ tickets < Lad.recruitTickets || (dealt === 'captive' && !un.pens) ? 'rec' : dealt === 'captive' ? 'cap' : 'box';
         if (kind === 'box') { const L = lvAt(wk); lo.prizeBoxes.push([k, starAt(L), weekWorth(L)]); }

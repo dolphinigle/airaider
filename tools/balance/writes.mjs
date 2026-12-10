@@ -56,6 +56,7 @@ export function writes(D, C) {
     { path: 'prestige.buildingPerW', value: T.POINTS_PER_WP, cite: `${doc('prestige')}: Prestige IS WP, shown x10`, from: A },
     { path: 'prestige.buildingMaxW', value: r2(D.prestige.buildingMax / T.POINTS_PER_WP), cite: `${doc('prestige')}: a staffed Prestige building's work at Lv ${T.MAX_LEVEL} with every source (the unique bonus's scale)`, from: A },
     { path: 'prestige.ladder.rungs', value: D.prestige.rungs, perLine: 10, cite: `${doc('prestige')}: D-1103 point 1358: [Prestige held, manpower]: a main rung (+1) at each +1 of the key table's manpower at the Prestige held then (convex), ${T.SUB_RUNGS} sub rungs evenly between; no gap shrinks`, from: A },
+    { path: 'prestige.ladder.recruitRung', value: D.prestige.recruitRung, cite: `${doc('prestige')}: D-1103 point 1362: the first recruit's own rung (a ${'firstStar'} recruit Unknown), paid in week ${T.RECRUIT_WEEKS.join('-')}` },
     { path: 'prestige.standings', value: D.prestige.standingRungs.map((k, i) => [k, T.STANDING_NAMES[i]]), cite: `${doc('prestige')}: D-1103 point 1358: the start and a change on the first main rung paid at or after Lv ${T.STANDING_LEVELS.join(' / ')}` },
     { path: 'prestige.manpower.base', value: D.prestige.manpowerBase, cite: `${doc('prestige')}: the Lv 1 row's manpower`, from: A },
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },

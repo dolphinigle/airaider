@@ -30,7 +30,7 @@ const arg = (k: string) => { const i = process.argv.indexOf(k); return i < 0 ? n
 const Lad = P.prestige.ladder;
 // D-1103 point 1358: a main rung (each +1 manpower; rung 0 the first) pays a prize and, where placed, a big extra (a raise or a rare copy);
 // the sub rungs between pay the consumables
-const isMain = (k: number) => k === 0 || (Lad.rungs[k]?.[1] ?? 0) > 0;
+const isMain = (k: number) => k === Lad.recruitRung /* D-1103 point 1362: the first recruit's own rung, a prize */ || (Lad.rungs[k]?.[1] ?? 0) > 0;
 const D: any = derive(loadContent({ fresh: true }));
 const starAt = (L: number) => [1, 6, 11, 16, 21].filter(x => L >= x).length; // derive.mjs lo.rungStar's rule (the tier rows)
 
@@ -52,7 +52,7 @@ if (old) {
   boxStar = k => stars[k] ?? stars.at(-1)!;
 }
 const lvOf = (k: number) => rows.find(r => r.k === k)!.lv;
-const cons = rows.filter(r => r.cls !== 'r-prize'), mains = rows.filter(r => r.cls === 'r-prize' && r.k > 0 && (old || (D.prestige.rungPay[r.k] ?? Infinity) < D.reach[T.MAX_LEVEL - 1] - 1e-9)); // D-1103 point 1360: the big extras only on main rungs the table reaches (T5's beyond rungs pay their prize alone)
+const cons = rows.filter(r => r.cls !== 'r-prize'), mains = rows.filter(r => r.cls === 'r-prize' && r.k !== Lad.recruitRung && (old || (D.prestige.rungPay[r.k] ?? Infinity) < D.reach[T.MAX_LEVEL - 1] - 1e-9)); // D-1103 point 1360: the big extras only on main rungs the table reaches (T5's beyond rungs pay their prize alone)
 const key = (it: Item): string => ['item', it.kind, it.form, it.star].filter(x => x != null).join(':');
 const out = new Map<number, string>(), why = new Map<number, string>(), moved: string[] = [];
 // the first free consumable rung at or after level L (a taken one moves the thing on, reported)

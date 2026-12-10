@@ -51,11 +51,14 @@ export function manpowerAt(rungs: number, s?: Pick<GameState, 'difficulty'>): nu
 
 /** D-1103 point 1358 (the designer: "there should be a RUNG for every manpower limit increase ... the big rewards should all coincide
  *  with manpower changes"): a main rung adds manpower (rung 0, the opening's bait, is one); the rest are sub rungs paying a consumable. */
-export const isMainRung = (k: number): boolean => k === 0 || (k < P.prestige.ladder.rungs.length && rungManpower(k) > 0);
-/** How many prize (main) rungs come after rung 0 and before rung k: the next prize's place in P.prestige.ladder.prizes. */
+export const isMainRung = (k: number): boolean => k < P.prestige.ladder.rungs.length && rungManpower(k) > 0;
+/** D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
+ *  week 3-4"): the first recruit's own rung, a sub rung by its manpower; it and the main rungs pay prizes. */
+export const isRecruitRung = (k: number): boolean => k === P.prestige.ladder.recruitRung;
+/** How many main rungs come before rung k: the next prize's place in P.prestige.ladder.prizes. */
 function prizesBefore(k: number): number {
   let n = 0;
-  for (let j = 1; j < k; j++) if (isMainRung(j)) n++;
+  for (let j = 0; j < k; j++) if (isMainRung(j)) n++;
   return n;
 }
 
@@ -77,7 +80,7 @@ export function rung(k: number): Rung {
 }
 function rungBase(k: number): Rung {
   const L = P.prestige.ladder, at = rungAt(k), index = k;
-  if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
+  if (isRecruitRung(k)) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   if (!isMainRung(k)) {
     // D-1103 point 333: the rung's fixed reward (P.prestige.ladder.rewards); past the table the last gold rung's (D-1237: reroll orb's)
     const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:') || r[1].startsWith('item:reroll:')) /* the orb, not Reroll an attack */.at(-1)?.[1] : undefined) ?? 'gold:0';
@@ -90,7 +93,7 @@ function rungBase(k: number): Rung {
   }
   const n = prizesBefore(k), dealt = L.prizes[n % L.prizes.length]!;
   const star = Math.min(L.prizeStarMax, L.prizeStar + L.prizeStarStep * Math.floor(n / L.prizes.length));
-  // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (rung 0's is the first), whatever the prizes deal
+  // D-1028: the first P.prestige.ladder.recruitTickets unit tickets are recruits (the recruit rung's is the first, D-1103 point 1362), whatever the prizes deal
   const tickets = 1 + Array.from({ length: n }, (_, i) => L.prizes[i % L.prizes.length]!).filter(x => x !== 'relic').length;
   // D-1027, D-1178: the first relic prize is a finished relic, every later one a relic Unknown at the prize's star
   // D-1103 point 1168 (the designer: "all prestige reward that give relic should give relic tickets instaed"): every relic prize a relic Unknown (D-1178's first finished relic goes)
@@ -108,7 +111,7 @@ function rungBase(k: number): Rung {
 export function firstRelicRung(): number {
   const L = P.prestige.ladder;
   if (!L.prizes.includes('relic')) return -1;
-  for (let k = 1; k < L.rungs.length; k++) if (isMainRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
+  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
   return -1;
 }
 

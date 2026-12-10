@@ -244,6 +244,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1103 point 1360 (the designer: "there is another +1 manpower and another +1 manpower for total 40. its reserved for T5 ... around
   // 4800 and 6000"): the Prestige of the main rungs past the table (manpower 39 and 40), the designer's, not reached by Lv 21
   MANPOWER_BEYOND: [4800, 6000],
+  // D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
+  // week 3-4"): the weeks the first recruit's own rung is paid in; its span (the main rungs around the Prestige held midway) takes one more sub rung
+  RECRUIT_WEEKS: [3, 4],
   // D-1103 point 1358 (the designer: "the prestige name changes should happen like 12 times, e.g., first at level 4, then 6, 8 10, 12,
   // 14, 16, 17, 18, 19, 20, 21"): the standings' changes, each on the first main rung paid at or after the level's reach
   STANDING_LEVELS: [4, 6, 8, 10, 12, 14, 16, 17, 18, 19, 20, 21],
