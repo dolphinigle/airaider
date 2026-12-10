@@ -975,7 +975,7 @@ innRows: [
     // dealt from a class's own pool, everything it does × this: its damage a second (so its hits, heals, blocks and DoTs) and, in the sim,
     // its effects' sizes (knock back, Weak, Mark, Brace, Rally, Strength; D-1109)
     improvised: 0.5,
-    thrallDamage: 0.75,      // D-1103 point 1124 (the designer: "allow bringing thralls into combat quests. but they suffer thrall penalty, -25% damage."): a thrall's damage on a quest
+    thrallDamage: 0.9,       // D-1103 point 1368 (the designer: "reduce thrall combat penalty from 20% to 10%."): a thrall's damage on a quest, −10%; was 0.75 (point 1124: "they suffer thrall penalty, -25% damage.")
     // D-0297: the hand-tuned table per level (balance.md "Foes by quest level"; generated from g(L) = 1.2^(L−1) × lead(L),
     // lead = 1 + 0.02(L − 3) past Lv 3, then tuned by hand). Index L − 1.
     //   foeHp, foeDps: a fight's foe HP and damage a second per squad member (× 1.1^(★ − 1)), shared by its foes
