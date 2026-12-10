@@ -65,6 +65,13 @@
     "drawnCm": 181.50179330712032,
     "source": "E-0450:catkin-man/athletics-5"
   },
+  "catkin-man/blood-magic-2": {
+    "base": "img/units/shared/catkin-man/blood-magic-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "source": "E-0450:catkin-man/blood-magic-2"
+  },
   "catkin-man/cooking-1": {
     "base": "img/units/catkin-man/cooking",
     "canvas": "stock",
@@ -91,6 +98,20 @@
     "drawnCm": 188.0,
     "source": "E-0450:catkin-man/doctor-4"
   },
+  "catkin-man/draconic-2": {
+    "base": "img/units/shared/catkin-man/draconic-2",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 178.14846841611143,
+    "source": "E-0450:catkin-man/draconic-2"
+  },
+  "catkin-man/firearm-2": {
+    "base": "img/units/shared/catkin-man/firearm-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "source": "E-0450:catkin-man/firearm-2"
+  },
   "catkin-man/intimidation-1": {
     "base": "img/units/catkin-man/intimidation",
     "canvas": "stock",
@@ -109,6 +130,13 @@
     "canvas": "stock",
     "cm": 190,
     "source": "E-0354:catkin-man/leadership"
+  },
+  "catkin-man/lightning-magic-2": {
+    "base": "img/units/shared/catkin-man/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "source": "E-0450:catkin-man/lightning-magic-2"
   },
   "catkin-man/lore-1": {
     "base": "img/units/catkin-man/lore",
@@ -377,6 +405,20 @@
     "drawnCm": 186.0,
     "source": "E-0450:catkin-man/tailoring-5"
   },
+  "catkin-man/unorthodox-magic-2": {
+    "base": "img/units/shared/catkin-man/unorthodox-magic-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "source": "E-0450:catkin-man/unorthodox-magic-2"
+  },
+  "catkin-man/unorthodox-spirit-2": {
+    "base": "img/units/shared/catkin-man/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 186.0,
+    "source": "E-0450:catkin-man/unorthodox-spirit-2"
+  },
   "catkin-woman/alchemy-1": {
     "base": "img/units/catkin-woman/alchemy",
     "canvas": "stock",
@@ -460,6 +502,20 @@
     "cm": 169,
     "drawnCm": 169.0,
     "source": "E-0450:catkin-woman/doctor-3"
+  },
+  "catkin-woman/elemental-magic-2": {
+    "base": "img/units/shared/catkin-woman/elemental-magic-2",
+    "canvas": "v3",
+    "cm": 160,
+    "drawnCm": 160.0,
+    "source": "E-0450:catkin-woman/elemental-magic-2"
+  },
+  "catkin-woman/fae-2": {
+    "base": "img/units/shared/catkin-woman/fae-2",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "source": "E-0450:catkin-woman/fae-2"
   },
   "catkin-woman/intimidation-1": {
     "base": "img/units/catkin-woman/intimidation",
