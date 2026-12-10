@@ -125,7 +125,7 @@ def delivery_drawn_cm(report, spec):
     raise ValueError('Missing or invalid fitted canvas height')
 
 
-def generated(look_id, directory, public):
+def verified_delivery(look_id, directory):
     if not KEY.fullmatch(look_id):
         raise ValueError(f'Invalid look ID: {look_id}')
     report = load(directory / 'report.json')
@@ -162,13 +162,21 @@ def generated(look_id, directory, public):
     reviewed = review.get('sha256', {})
     if any(digest(source) != reviewed.get(source.name) for source in parts if source.suffix == '.webp'):
         raise ValueError('The reviewed sprite or portrait bytes changed')
+    base = f'img/units/shared/{look_id}'
+    entry = {'base': base, 'cm': spec['height_cm'], 'drawnCm': drawn_cm, 'canvas': 'v3', 'source': f'E-0450:{look_id}'}
+    if combined:
+        entry['portraitReview'] = 'pending'
+    return entry, [*parts, directory / 'spec.json']
+
+
+def generated(look_id, directory, public):
+    entry, parts = verified_delivery(look_id, directory)
     if public == PUBLIC:
         canonical_link(public)
-    base = f'img/units/shared/{look_id}'
-    target = public / base
+    target = public / entry['base']
     target.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=target.parent, prefix='.install-') as staging:
-        for source in [*parts, directory / 'spec.json']:
+        for source in parts:
             suffix = '.spec.json' if source.name == 'spec.json' else source.name[1:]
             name = target.name + suffix
             staged = Path(staging) / name
@@ -188,9 +196,6 @@ def generated(look_id, directory, public):
                 shutil.copyfile(source, staged)
         for staged in Path(staging).iterdir():
             staged.replace(target.parent / staged.name)
-    entry = {'base': base, 'cm': spec['height_cm'], 'drawnCm': drawn_cm, 'canvas': 'v3', 'source': f'E-0450:{look_id}'}
-    if combined:
-        entry['portraitReview'] = 'pending'
     return entry
 
 
@@ -209,7 +214,8 @@ def main():
         print(json.dumps({'verified': len(entries), 'skipped': skipped}, indent=2))
         if args.check_stock:
             return
-    with open(Path(tempfile.gettempdir()) / 'airaider-merc-looks.lock', 'w') as lock:
+    # Production assigns a different TMPDIR to every worker phase.
+    with Path('/tmp/airaider-merc-looks.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX)
         installed = load(args.registry) if args.registry.exists() else {}
         if args.install_look:

@@ -2,10 +2,10 @@
 id: E-0485
 title: One Luna read for merc sprite height effects and visual quality with portraits deferred
 date: 2026-12-10
-status: running
+status: done
 type: lab
 question: Can one per-merc Luna call produce height effects metadata and sprite quality without separate portrait review?
-verdict:
+verdict: One Luna call supplies sprite metadata and quality; the first eight new looks used eight calls and four passed while four remain held
 decisions: [D-1250, D-1251]
 commit:
 ---
@@ -30,12 +30,29 @@ The corrected protocol reads effect geometry from each frame's full numbered 0�
 
 A new, genuinely needed wolfkin-man/fire-magic-3 pair received one live corrected v3 call with four views and 16,191 tokens. All twelve effects roles validated, 94 body points were accepted and no body point fell back. Attack head/chest/ground and primary focus were valid, with zero attack warnings. Nine nonattack warnings remained. Nineteen exact delivered WebPs and the sidecar were hashed and validated without changing native sources. The quality result held on minor missing garment trim. Its original ruler read fell outside the accepted tolerance, so physical scaling used the documented D-1215 alpha fallback. This is recorded as fallback evidence, not an independent anatomical-height success.
 
-The next policy v4 limits expected-outfit input to structural garment construction and permits indistinct small trim at game size. It retains opacity and identity requirements and the corrected coordinate protocol. Standard prompt length is 1,492 words on the live spec, 1,612 with a standing-scale exception. Earlier receipts are preserved and have not been retried. Fresh assets will each use one call under the final policy.
+The next policy v4 limits expected-outfit input to structural garment construction and permits indistinct small trim at game size. It retains opacity and identity requirements and the corrected coordinate protocol. Standard prompt length is 1,492 words on the live spec, 1,612 with a standing-scale exception. Earlier receipts are preserved and have not been retried. Fresh assets each use one call under the final policy.
 
 Calibration keeps exact reviewed rasters and updates effective canvas height from accepted native landmarks. The publisher records portraitReview pending. Code checks raw layout, alpha, silhouette fit and metadata schema. Registered divider fringe needs positive evidence and zero foreground contact. Source, prepared views, provisional cut report, output assets and policy bind the cached receipt. A zero-provider-call replay test passed, and mutated calibration/FX evidence was rejected. Runtime physical-height fixtures and the first seven complete retained-source results matched the intended height within rounding tolerance. An unconstrained height-first crop could have 1.96–17.42% more landmark pixels in these cases, subject to its own canvas fit, while all native full-resolution sources stay retained.
 
 Real overall token savings remain partly unmeasured because earlier FX calls did not store token tallies. The initial median single call is below the historical 18,601-token median for height plus qualitative review alone, before that workflow's two additional effects calls. The vision request count drops from four to one per merc. Image-generation usage remains a separate measured stage.
 
+**First new production cohort.** Eight needed native pairs were drawn in E-0484 using sixteen subscription image calls and 292,401 CLI-reported drawing tokens. Their eight combined vision calls used 134,334 text tokens, median 16,710 and range 15,865–17,980. The first wolfkin used v3 and the other seven used v4. There were no repeated vision calls on those assets. Four passed and were installed with portraitReview pending. Four stayed held with their exact sources and replies preserved.
+
+| Look | Result |
+|---|---|
+| elf-man/unorthodox-ranged-2 | Passed and installed |
+| elf-man/fae-3 | Passed and installed |
+| easterner-woman/dark-magic-2 | Passed and installed |
+| westerner-man/single-weapon-2 | Passed and installed |
+| wolfkin-man/fire-magic-3 | v3 minor-trim hold retained |
+| easterner-woman/polearm-3 | Attack anchor and standing-scale evidence held |
+| catkin-woman/fae-3 | Idle/walk movement held |
+| southerner-woman/unorthodox-ranged-2 | Primary attack anchor held |
+
+The final exact-file checks confirmed no original source/prepared input changed. The source and per-look summaries are in E-0484 `raw/first-production-native-pngs.json` and E-0485 `raw/v4-live/cohort-summary.json`. Game-ready media moved into the dedicated asset repository using verified hardlinks, preserving the earlier local store. The first four publications are durable in airaider-assets main and the code registry on main. The remaining 2,437 undrawn combat looks started as a finite three-worker subscription cohort, with held art preserved and deferred older-style redraws excluded.
+
+The automatic checkpoint reuses the installer's read-only evidence validation and pushes reviewed media before registry rows. Local Git fixtures cover remote advancement, dirty-worktree holds, idempotence and unrelated staged work. Real sparse-worktree record checking passed after including the media-link manifest. A controlled concurrency fixture reproduced one lost registry row with per-phase temporary locks and preserved both rows with the fixed shared `/tmp/airaider-merc-looks.lock`.
+
 ## Verdict
 
-The one-call design and wide-grid geometry are implemented and code-tested. One new live asset validated effects geometry, while its quality result remains held. Fresh v4 source assets are the next production validation step. No prior failed receipt was silently approved or retried.
+The single-asset call is validated by exact-file geometry tests and four new published sprite sets. It reduces routine vision request count from four to one and keeps portrait review pending. Full-run art outcomes retain their own pass/hold status and all native sources. Failed receipts were preserved without automatic repeat calls.

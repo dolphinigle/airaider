@@ -25,6 +25,9 @@ REGISTRY = 'v6/tools/merc-looks/installed.json'
 LOOKS = 'v6/tools/merc-looks/looks.json'
 RUN = (HERE / 'raw/draws').resolve()
 PRIVATE = Path.home() / 'airaider-data/e0450-checkpoints'
+ASSET_REPO = Path.home() / 'airaider/assets'
+ASSET_REF = 'refs/airaider-checkpoint/e0450-assets-origin-main'
+PUSH_RACE = re.compile(r'non-fast-forward|fetch first|stale info|cannot lock ref', re.I)
 REMOTE_REF = 'refs/airaider-checkpoint/e0450-origin-main'
 UNIT = 'airaider-e0450-production.service'
 STOP = Event()
@@ -33,7 +36,7 @@ ENV = {key: value for key, value in os.environ.items()
                       'OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL'}}
 ENV['GIT_TERMINAL_PROMPT'] = '0'
 sys.path.insert(0, str(TOOL_DIR))
-from install import CANONICAL, completed_height_read, delivery_drawn_cm, digest, validate
+from install import CANONICAL, completed_height_read, delivery_drawn_cm, digest, validate, verified_delivery
 from reconcile_lowered_work import qualify
 
 
@@ -65,12 +68,12 @@ def additions(local, remote):
             and value.get('source', '').startswith('E-0450:')}
 
 
-def remote_tip(ref=REMOTE_REF):
+def remote_tip(ref=REMOTE_REF, cwd=REPO):
     # A large asset pack can take longer than five minutes of continuous transfer.
     # Let Git abort a stalled connection and clean up its own temporary pack.
     run('git', '-c', 'http.lowSpeedLimit=1024', '-c', 'http.lowSpeedTime=300',
-        'fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{ref}', timeout=None)
-    return git('rev-parse', '--verify', f'{ref}^{{commit}}')
+        'fetch', '--no-tags', '--no-write-fetch-head', 'origin', f'refs/heads/main:{ref}', cwd=cwd, timeout=None)
+    return git('rev-parse', '--verify', f'{ref}^{{commit}}', cwd=cwd)
 
 
 def remote_registry(tip):
@@ -197,25 +200,31 @@ def verified_assets(key, row, looks):
     if any(row.get(name) != value for name, value in expected.items()):
         raise ValueError(f'{key}: unexpected generated asset address or source')
     directory, report, review = publication_evidence(key)
-    spec = read(directory / 'spec.json')
     verify_soft_edge_replay(key, directory, report)
-    if read(directory / 'concept.json').get('id') != key:
-        raise ValueError(f'{key}: review provenance identifies a different look')
-    if not report['checks']['ok'] or not completed_height_read(report['read']):
-        raise ValueError(f'{key}: required native cut and Luna height checks did not pass')
-    if review.get('ok') is not True or review.get('model') != 'gpt-6-luna':
-        raise ValueError(f'{key}: no approved Luna visual review')
-    cm, drawn = row['cm'], row['drawnCm']
-    if (not isinstance(cm, (int, float)) or not isinstance(drawn, (int, float))
-        or not math.isfinite(cm) or not math.isfinite(drawn) or not 0 < drawn <= cm
-        or cm != spec['height_cm'] or cm != report['height_cm']
-        or drawn != delivery_drawn_cm(report, spec)
-        or spec.get('_offlinePoseDelivery') != report.get('pose_delivery')):
-        raise ValueError(f'{key}: registry and approved spec, fitted height or pose delivery disagree')
+    if report.get('sprite_policy') or review.get('policy') or 'portraitReview' in row:
+        approved, _ = verified_delivery(key, directory)
+        if row_data(approved) != row_data(row):
+            raise ValueError(f'{key}: registry differs from the verified sprite delivery')
+    else:
+        spec = read(directory / 'spec.json')
+        if read(directory / 'concept.json').get('id') != key:
+            raise ValueError(f'{key}: review provenance identifies a different look')
+        if not report['checks']['ok'] or not completed_height_read(report['read']):
+            raise ValueError(f'{key}: required native cut and Luna height checks did not pass')
+        if review.get('ok') is not True or review.get('model') != 'gpt-6-luna':
+            raise ValueError(f'{key}: no approved Luna visual review')
+        cm, drawn = row['cm'], row['drawnCm']
+        if (not isinstance(cm, (int, float)) or not isinstance(drawn, (int, float))
+            or not math.isfinite(cm) or not math.isfinite(drawn) or not 0 < drawn <= cm
+            or cm != spec['height_cm'] or cm != report['height_cm']
+            or drawn != delivery_drawn_cm(report, spec)
+            or spec.get('_offlinePoseDelivery') != report.get('pose_delivery')):
+            raise ValueError(f'{key}: registry and approved spec, fitted height or pose delivery disagree')
     prefix = CANONICAL / key
     if not prefix.parent.resolve(strict=True).is_relative_to(CANONICAL.resolve(strict=True)):
         raise ValueError(f'{key}: canonical asset directory points outside the shared store')
     assets = [*validate(prefix), Path(str(prefix) + '.spec.json')]
+    verified = {}
     for asset in assets:
         if asset.is_symlink():
             raise ValueError(f'{key}: expected a regular immutable canonical asset: {asset.name}')
@@ -226,7 +235,105 @@ def verified_assets(key, row, looks):
             expected_digest = digest(directory / ('spec.json' if suffix == '.spec.json' else 'u.fx.json'))
         if expected_digest != digest(asset):
             raise ValueError(f'{key}: canonical {asset.name} differs from reviewed work')
-    return len(assets)
+        verified[asset.relative_to(ASSET_REPO).as_posix()] = expected_digest
+    return verified
+
+
+class MediaPublicationPending(RuntimeError):
+    """Retry the checkpoint when the media repository can be published."""
+
+
+def media_tree(tip, paths):
+    listing = git('ls-tree', '-r', '-z', tip, '--', *paths, cwd=ASSET_REPO)
+    result = {}
+    for line in listing.split('\0'):
+        if not line:
+            continue
+        info, path = line.split('\t', 1)
+        mode, kind, blob = info.split()
+        if kind != 'blob' or mode != '100644':
+            raise ValueError(f'{path}: expected a regular media file on the remote')
+        result[path] = blob
+    return result
+
+
+def verify_local_media_commits(base, paths, tip):
+    """Allow retrying our unpushed media, without pushing other local history."""
+    commits = git('rev-list', f'{base}..{tip}', cwd=ASSET_REPO).splitlines()
+    allowed = set(paths)
+    for commit in commits:
+        parents = git('rev-list', '--parents', '-1', commit, cwd=ASSET_REPO).split()
+        if len(parents) != 2:
+            raise MediaPublicationPending('Local media history contains an unpublished merge.')
+        changes = git('diff-tree', '--no-commit-id', '--name-status', '--no-renames',
+                      '-r', commit, cwd=ASSET_REPO).splitlines()
+        if not changes or any(not line.startswith('A\t') or line[2:] not in allowed for line in changes):
+            raise MediaPublicationPending('Local media history contains commits outside this checkpoint.')
+
+
+def publish_media(verified):
+    paths = sorted(verified)
+    for path in paths:
+        if digest(ASSET_REPO / path) != verified[path]:
+            raise ValueError(f'{path}: canonical media changed after verification')
+    blobs = run('git', 'hash-object', '--no-filters', '--stdin-paths', cwd=ASSET_REPO,
+                input=''.join(f'{path}\n' for path in paths)).stdout.splitlines()
+    expected = dict(zip(paths, blobs, strict=True))
+    try:
+        for _ in range(4):
+            tip = remote_tip(ASSET_REF, cwd=ASSET_REPO)
+            tracked = media_tree(tip, paths)
+            if any(blob != expected[path] for path, blob in tracked.items()):
+                raise ValueError('Remote media contains different bytes at a reviewed path.')
+            if tracked == expected:
+                return
+            if git('symbolic-ref', '--short', 'HEAD', cwd=ASSET_REPO) != 'main':
+                raise MediaPublicationPending('The media checkout must be on main.')
+            for marker in ('rebase-merge', 'rebase-apply', 'MERGE_HEAD', 'CHERRY_PICK_HEAD', 'REVERT_HEAD'):
+                git_path = Path(git('rev-parse', '--git-path', marker, cwd=ASSET_REPO))
+                if (ASSET_REPO / git_path).exists():
+                    raise MediaPublicationPending(f'Media checkout has an active {marker}.')
+            head = git('rev-parse', 'HEAD', cwd=ASSET_REPO)
+            common = git('merge-base', tip, head, cwd=ASSET_REPO)
+            if common != head:
+                verify_local_media_commits(common, paths, head)
+            if common == head and head != tip:
+                git('merge', '--ff-only', tip, cwd=ASSET_REPO)
+            elif common not in (tip, head):
+                if git('status', '--porcelain', '--untracked-files=no', cwd=ASSET_REPO):
+                    raise MediaPublicationPending('Media main advanced while tracked work is dirty.')
+                pending = run('git', '-c', 'rebase.updateRefs=false', 'rebase', '--no-autostash', tip,
+                              cwd=ASSET_REPO, check=False)
+                if pending.returncode:
+                    run('git', 'rebase', '--abort', cwd=ASSET_REPO, check=False)
+                    raise MediaPublicationPending(pending.stderr.strip())
+            local = media_tree('HEAD', paths)
+            if any(blob != expected[path] for path, blob in local.items()):
+                raise ValueError('Local media contains different bytes at a reviewed path.')
+            missing = sorted(expected.keys() - local.keys())
+            if missing:
+                git('add', '--', *missing, cwd=ASSET_REPO)
+                if any(digest(ASSET_REPO / path) != verified[path] for path in missing):
+                    raise ValueError('Canonical media changed before commit.')
+                git('commit', '--only', '-m', f'v5: publish {len(missing)} reviewed merc assets',
+                    '--', *missing, cwd=ASSET_REPO)
+            commit = git('rev-parse', 'HEAD', cwd=ASSET_REPO)
+            if media_tree(commit, paths) != expected:
+                raise ValueError('Committed media bytes differ from the reviewed exports.')
+            if git('merge-base', tip, commit, cwd=ASSET_REPO) != tip:
+                raise MediaPublicationPending('The local media head changed during checkpoint.')
+            verify_local_media_commits(tip, paths, commit)
+            pushed = run('git', 'push', 'origin', f'{commit}:refs/heads/main', cwd=ASSET_REPO,
+                         check=False, timeout=None)
+            if not pushed.returncode:
+                return
+            if not PUSH_RACE.search(pushed.stderr):
+                raise MediaPublicationPending(f'Media push failed: {pushed.stderr.strip()}')
+        raise MediaPublicationPending('Media origin/main advanced through all four checkpoint attempts.')
+    except RuntimeError as error:
+        if isinstance(error, MediaPublicationPending):
+            raise
+        raise MediaPublicationPending(str(error)) from error
 
 
 def markdown_at(tip, paths):
@@ -257,7 +364,7 @@ def sparse_paths(tip):
         info, path = row.split('\t', 1)
         size = info.rsplit(None, 1)[-1]
         inventory[path] = int(size) if size.isdigit() else 0
-    root_files = {REGISTRY, 'README.md', '.gitignore', 'tools/rec.mjs',
+    root_files = {REGISTRY, 'README.md', '.gitignore', 'tools/rec.mjs', 'tools/assets.txt',
                   'tools/githooks/pre-commit', 'v5/src/engine/params.ts'}
     included = root_files | {path for path in inventory if path.startswith('docs/')}
     markdown = sorted(path for path in inventory if path.endswith('.md')
@@ -334,8 +441,10 @@ def publish(snapshot, skip):
         if not new:
             return tip, []
         looks = json.loads(git('show', f'{tip}:{LOOKS}'))
+        media = {}
         for key, row in new.items():
-            verified_assets(key, row, looks)
+            media.update(verified_assets(key, row, looks))
+        publish_media(media)
         with isolated_worktree(tip) as work:
             validate_clean_record_base(work)
             (work / REGISTRY).write_text(json.dumps({**remote, **new}, indent=2, sort_keys=True) + '\n')
@@ -353,7 +462,7 @@ def publish(snapshot, skip):
             if pushed.returncode == 0:
                 print(json.dumps({'published': list(new), 'commit': commit, 'parent': tip}), flush=True)
                 return commit, list(new)
-            if not re.search(r'non-fast-forward|fetch first|stale info|cannot lock ref', pushed.stderr, re.I):
+            if not PUSH_RACE.search(pushed.stderr):
                 raise RuntimeError(f'Checkpoint push failed: {pushed.stderr.strip()}')
             print('origin/main advanced. Revalidating the registry against its new tip.', flush=True)
             previous = tip
@@ -380,9 +489,15 @@ def watch(invocation, skip, period, interval, batch):
         finishing = STOP.is_set() or not running
         elapsed = monotonic() - last_flush
         if waiting and (len(waiting) >= batch or elapsed >= period or finishing):
-            tip, _ = publish(snapshot, skip)
-            cache = remote_registry(tip)
-            last_flush = monotonic()
+            try:
+                tip, _ = publish(snapshot, skip)
+            except MediaPublicationPending as error:
+                print(f'Media publication pending; registry checkpoint held: {error}', file=sys.stderr, flush=True)
+                if finishing:
+                    raise
+            else:
+                cache = remote_registry(tip)
+                last_flush = monotonic()
         if finishing:
             print('E-0450 production invocation ended. Final checkpoint scan complete.', flush=True)
             return
@@ -420,7 +535,7 @@ def main():
             looks = json.loads(git('show', f'{tip}:{LOOKS}'))
             pending = additions(snap, remote)
             selected = dict.fromkeys([*pending, *args.verify])
-            checked = {key: {'files': verified_assets(key, snap[key], looks), 'on_main': key in remote}
+            checked = {key: {'files': len(verified_assets(key, snap[key], looks)), 'on_main': key in remote}
                        for key in selected}
             if args.check_worktree:
                 with isolated_worktree(tip) as work:

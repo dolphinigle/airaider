@@ -29,6 +29,8 @@ The existing stock files stay at their existing paths. `install.py --check-stock
 
 By default, fresh game assets live in `~/airaider/assets/v6/merc-looks`. The publisher creates `v5/public/img/units/shared` as a link to that store. The other clones use the same link. Vite falls back to the stock look if the shared files are unavailable. `--public` and `--registry` support verification against a different asset root and registry.
 
+The E-0450 checkpoint verifies the recorded sprite review and matches the canonical game files to it. It pushes those media paths to the assets repository before publishing their registry entries on game main. Unrelated staged work stays staged. A blocked media push leaves the registry checkpoint pending while generation continues.
+
 The motion precheck compares game-size A/B frames at common ground with a one-pixel horizontal torso adjustment. It records silhouette and visible painted change. Only pairs under both near-duplicate bounds are held mechanically. Larger differences can come from cloth or texture, so the delivered review still checks purposeful movement in each pair.
 
 For a completed look held by the former upright check on an authored lowered work pose, run `python3 v6/tools/merc-looks/reconcile_lowered_work.py DRAW_DIR` to list eligible matches. Add `--install` to publish the exact reviewed files. The script checks the original source checkpoint, recorded visual verdict and asset hashes. It leaves first-attempt reports, assets and result markers in place and writes a separate reconciliation record.
