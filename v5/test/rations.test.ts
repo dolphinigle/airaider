@@ -157,12 +157,16 @@ describe('D-0450: the floor', () => {
   it('the last good of a basic need cannot be switched off: listed with its reason, refused by the engine; another good on frees it', () => {
     const s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
     const m = s.roster.mercs[0]!;
+    // Food's two ration goods (D-1103 point 1356: vegetables and fruit come with the Mess Hall's Build): fruit may go, then vegetables is the last
+    expect(accessLock(s, m.id, 'vegetables')).toBeNull();
+    s.base.noAccess[m.id] = [...(s.base.noAccess[m.id] ?? []), 'fruit'];
+    expect(accessLock(s, m.id, 'fruit')).toBeNull(); // unticked: nothing to lock
     // the ration good is on the tab before the Mess Hall (D-0451), greyed: no untick choice, the reason from accessLock
     expect(choices(s).some(c => c.cmd.t === 'access' && c.cmd.unit === m.id && c.cmd.good === 'vegetables')).toBe(false);
     expect(accessLock(s, m.id, 'vegetables')).toMatch(/vegetables is .*'s last Food good/);
     const r = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false });
     expect(r.events.some(e => e.t === 'error')).toBe(true);
-    expect(r.state.base.noAccess[m.id]).toBeUndefined();
+    expect(r.state.base.noAccess[m.id]).toEqual(['fruit']);
     const ev: GameEvent[] = [], raw = JSON.parse(JSON.stringify(s)) as GameState; // the module itself refuses too, saying why
     applyBaseCommand(raw, { t: 'access', unit: m.id, good: 'vegetables', on: false }, ev);
     expect(ev.some(e => e.t === 'error' && /last Food good/.test(e.text))).toBe(true);
@@ -183,6 +187,7 @@ describe('D-0450: the floor', () => {
     const meat = needItems('Food').find(i => i.label === 'Meat')!.node!;
     b.nodes[t2.id] = 1; b.nodes[meat] = 1; b.tier = 2;
     s.stock.vegetables = 50; s.stock.meat = 50;
+    s = step(s, { t: 'access', unit: m.id, good: 'fruit', on: false }).state; // Food's second ration good off: Meat is the merc's other good
     s = step(s, { t: 'access', unit: m.id, good: 'vegetables', on: false }).state;
     expect(hasAccess(s, m.id, 'vegetables')).toBe(false);
     // the building's toggle switches Meat off: the merc's untick of vegetables no longer holds (D-0450)

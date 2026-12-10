@@ -224,8 +224,9 @@ describe('D-1123 the Morale moodlets', () => {
     const rule = (p: number, L: number): number => Math.max(1, Math.round(p * P.moodlets.pointShare * f[L]!));
     expect([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([7, 10, 14, 18, 21].map(L => [f[L], ...[2, 5, 10, 15].map(p => rule(p, L))]));
     // D-1103 point 977: forLevel re-applied from the paper, 84 / 137 / 193 at Lv 14 / 18 / 21 (point 711 had 83 / 135 / 190; D-1179 82 / 131 / 180);
-    // D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34)
-    expect([7, 10].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([[17, 1, 1, 2, 3], [44, 1, 2, 4, 7]]);
+    // D-1139: Lv 7 asks 17 (five T1 goods of seven), Lv 10 44 (were 21, 45); D-1133: the thresholds less the leeway, 1 at every level (balance.md R34);
+    // D-1103 points 1348-1350: one goods size (2 Morale), Lv 7 asks ten of the 14 T1 goods, 20; Lv 10 38 (were 17, 44)
+    expect([7, 10].map(L => [f[L], ...[2, 5, 10, 15].map(p => pointsMorale(p, L))])).toEqual([[20, 1, 1, 2, 3], [38, 1, 2, 4, 6]]);
     expect([pointsMorale(-2, 3), pointsMorale(-15, 1), pointsMorale(0, 10)]).toEqual([-1, -1, 0]);
   });
   it('D-1133 (D-1103 point 516): Beside a rival is a fixed −1 Morale at every level; With a friend still reads its points', () => {
@@ -234,7 +235,7 @@ describe('D-1123 the Morale moodlets', () => {
     giveMoodlet(m, 'friend', 5);
     const at = (L: number) => { m.level = L; return moodletRows(m, 5).map(r => [r.kind, r.morale]); };
     expect([1, 7, 14, 19, 21].map(at)).toEqual([1, 7, 14, 19, 21].map(L => [['rival', -1], ['friend', pointsMorale(2, L)]]));
-    expect([pointsMorale(2, 14), pointsMorale(2, 21)]).toEqual([2, 4]); // the friend's 2 points grow with the level; the rival's 1 does not
+    expect([pointsMorale(2, 14), pointsMorale(2, 21)]).toEqual([1, 4]); // the friend's 2 points grow with the level; the rival's 1 does not (D-1103 point 1348's thresholds: Lv 14 68, was 2 at 83)
     expect(moodletRows(m, 6)).toEqual([]); // both last the week they are given
   });
   it('fades evenly week by week; "while" ones hold; each kind counted once', () => {
@@ -247,7 +248,7 @@ describe('D-1123 the Morale moodlets', () => {
     giveMoodlet(m, 'friendGone', 6); // a second friend gone: the same kind, counted once
     giveMoodlet(m, 'married', 6);
     expect(m.moodlets).toEqual([{ kind: 'friendGone', points: -5, week: 6, weeks: 12 }, { kind: 'married', points: 20, week: 6, weeks: 24 }]);
-    expect(moodletMorale(m, 6)).toBe(-2 + 9);
+    expect(moodletMorale(m, 6)).toBe(-2 + 8); // Lv 10 asks 38 Morale (D-1103 points 1348-1350; was 44, -2 + 9)
   });
   it('setMorale adds them: the week resolves with a merc on a 15-point moodlet higher by its Morale', () => {
     let s = go(newGame({ seed: 7 }), c => c.cmd.t === 'skipQuest');

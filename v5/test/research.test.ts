@@ -155,7 +155,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     run(s, { t: 'assign', unit: scribe.id, building: 'Library', job: 0 });
     const lore = scribe.skills[JOBS.Library![0]!.skill as keyof typeof scribe.skills]!;
     lore.level = 9; lore.star = 5; scribe.level = 9; scribe.morale = 1e9; scribe.moraleLevel = 9; // a seasoned Scribe: Prestige is 10 a point of work (balance-numbers.md "Engine units"), so a Lv 1 one no longer holds this buy
-    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!; // D-1136: Food T2 is soup, meal, meat
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!; // D-1136, D-1103 point 1356: Food T2 is meal, meat
     expect(meat.state).toBe('ready');
     expect(meat.note).toBeNull();
     const p = previewBuy(s, meat);
@@ -163,7 +163,7 @@ describe('the buy preview (research-screen.md "Honesty": the engine\'s own numbe
     expect(p.key.after).toBeGreaterThan(p.key.before);
     expect(p.morale.after).toBeGreaterThan(p.morale.before);
     const poor = { ...s, gold: 10 };
-    const short = treeNodes(buildingTree(poor, 'Mess Hall')).find(n => n.key === 'toggle:Soup')!;
+    const short = treeNodes(buildingTree(poor, 'Mess Hall')).find(n => n.key === 'toggle:Meal')!; // D-1103 point 1356: Food T2 is meal and meat (Soup left the needs)
     expect(short.state).toBe('short');
     expect(short.why.join(' ')).toMatch(/Need \d+ more gold/);
     const q = previewBuy(poor, short);
@@ -238,7 +238,7 @@ describe('the key-number gauge (research-screen.md "The WP gauge")', () => {
     for (const e of s.base.prestige.entries) e.cost = 0; // the mark is the undimmed value: no Prestige shortage (the standing base of D-0500 moved a knife-edge one)
     const full = gaugeScale(s, 'Mess Hall');
     expect(full).toBeGreaterThanOrEqual(keyValue(s, 'Mess Hall'));
-    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!; // D-1136: Food T2 is soup, meal, meat
+    const meat = treeNodes(buildingTree(s, 'Mess Hall')).find(n => n.key === 'toggle:Meat')!; // D-1136, D-1103 point 1356: Food T2 is meal, meat
     const after = step(on(s, 'Mess Hall'), meat.cmd!).state;
     for (const e of after.base.prestige.entries) e.cost = 0; // D-0606: the unstaffed Library is the fixture's only Prestige now, so the dish's own ◆ would dim it
     expect(keyValue(after, 'Mess Hall')).toBeGreaterThan(keyValue(s, 'Mess Hall'));

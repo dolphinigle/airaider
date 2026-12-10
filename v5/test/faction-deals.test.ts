@@ -241,8 +241,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1103 point 1151 (a box's relic and stretched Skill XP or potion only on its first draw): the box contents' draws moved the rng
     // D-1103 point 1276 (medium's odds 44.5 / 44.5 / 10 / 1, adding to 100): the kinds moved again
     // D-1103 point 1334 (the paper re-applied after point 1310: the ticket weights refitted 1.54 / 0.295 / 6.63 / 1.16): the kinds moved again
-    expect(kinds).toEqual({ box: 26, favour: 38, goods: 43, heal: 2, 'raise:best': 6, 'raise:specific': 6, recruit: 25, relic: 70,
-      'skillXp:generic': 4, 'skillXp:random': 28, 'skillXp:specific': 19 });
+    // D-1103 points 1348-1355 (the paper re-derived and applied: the ticket weights refitted 2.19 / 0.423 / 10.3 / 1.24, the goods one size): the kinds moved again
+    expect(kinds).toEqual({ box: 22, favour: 40, goods: 42, 'raise:best': 3, 'raise:specific': 2, 'raise:volatile': 1, recruit: 25, relic: 77,
+      'skillXp:generic': 8, 'skillXp:random': 24, 'skillXp:specific': 15 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;
@@ -271,12 +272,12 @@ describe('the board and the office (D-1103 points 397-402)', () => {
       for (const o of s.contracts.offers) if (o.faction) { expect(QUEST_GIVERS.factions[o.faction.id]).toContain(o.client); got.push({ kind: o.kind, f: o.faction.id, text: o.text.slice(o.client.length + 2), favour: o.faction.favour }); }
     }
     expect(got).toEqual([
-      // D-1103 point 977: a T1 unit is 0.379 WP (was 1), so the bundle is 3 wood for about the same WP
-      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'wants 3 wood for 14 gold.' },
+      // D-1103 point 977: a T1 unit is 0.379 WP (was 1), so the bundle is 3 wood for about the same WP; point 1348: one goods size, 0.201 WP, so 6 wood (was 3 for 14 gold)
+      { f: 'isles', favour: { isles: 0.1 }, kind: 'supply', text: 'wants 6 wood for 15 gold.' },
       // D-1136: the base's own goods (ownGoods) hold every line's build materials now, so the Supplies' goods moved
-      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 3 stone for 14 gold.' },
-      // D-1103 point 977: iron's unit is 0.916 WP (was 3.15), so one iron (the floor) pays 11 gold, its surplus under a tenth of a favour point
-      { f: 'empire', favour: { empire: 0 }, kind: 'supply', text: 'wants 1 iron for 11 gold.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 6 stone for 15 gold.' }, // point 1348: 6 stone (was 3 for 14 gold)
+      // D-1103 point 977: iron's unit is 0.916 WP (was 3.15), so one iron (the floor) paid 11 gold; point 1348: iron one 0.201 WP unit, so 6 iron, its surplus a tenth of a favour point and a pull (was 1 iron for 11 gold, favour 0)
+      { f: 'empire', favour: { empire: 0.1 }, kind: 'supply', text: 'wants 6 iron for 13 gold + 1 games.' /* D-1103 points 710-711: the seeded name moved */ }, // D-1179: the envoy's name moved (was Bo) // D-1139: S an offer re-derived (contracts.surplusWp), its favour 0.2; D-1178: the envoy's name moved with the dice
     ]); // a tier-1 office at threat Lv 1: one Supply a week, S about 3 gold (paid in gold: under a favour point)
   });
 });

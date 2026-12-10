@@ -130,14 +130,17 @@ for (const [category, name, status, jobs, build, opens, specials, bonus, cardNot
   if (made && !known.has(build)) warn(PC, `${name}: its Build good "${build}" is not one of its goods`);
   const upgrades = [];
   if (made) for (const [g, t] of [...made].sort((x, y) => x[1] - y[1])) if (g !== build) upgrades.push({ kind: 'yield', name: g, tier: t, good: g });
-  if (rows) for (const r of rows) if (r.tier > 1) upgrades.push({ kind: 'toggle', name: r.label, tier: r.tier, consumes: r.goods });
+  // D-1103 points 1349, 1356: a merc need's second T1 item opens by a T1 purchase at its building; Food's two (vegetables and fruit) both come
+  // with the Mess Hall's Build (the designer: "fruit is open from the start, mess ahll just make it give morale")
+  const withBuild = r => r.tier > 1 ? false : THRALL_BLD.has(name) || name === 'Mess Hall' || rows.filter(x => x.tier === 1).indexOf(r) === 0;
+  if (rows) for (const r of rows) if (!withBuild(r)) upgrades.push({ kind: 'toggle', name: r.label, tier: r.tier, consumes: r.goods });
   for (const x of toggles.filter(x => x.building === name)) upgrades.push({ kind: 'toggle', name: x.label, tier: x.tier, consumes: [x.good] });
   for (const [label, t] of specials) upgrades.push({ kind: 'special', name: label, tier: t });
   upgrades.sort((x, y) => x.tier - y.tier); // each tier's upgrades together, the page's order within a tier
   buildings.push({
     category, name, status,
     jobs: jobs.map(([n, skill, max, at]) => ({ name: n, skill, slots: max === 0 ? null : max, note: at || '' })),
-    base: { goods: made ? [build] : rows ? rows.filter(r => r.tier === 1).flatMap(r => r.goods) : [], text: made ? '' : build },
+    base: { goods: made ? [build] : rows ? rows.filter(withBuild).flatMap(r => r.goods) : [], text: made ? '' : build },
     opens: opens ?? null,
     upgrades,
     prestigeBonus: bonus || '',

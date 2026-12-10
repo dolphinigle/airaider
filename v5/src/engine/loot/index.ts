@@ -171,7 +171,13 @@ export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {
     // D-1099 point 22: a leaned row weighs leanMult (super lean 5) plain rows of weight 1, its own (fitted) weight aside; D-1103 point 1073:
     // a row fitted heavier than one plain row (the relic row, 4.13) weighs leanMult x its own weight, so a lean never lowers a row
     const lm = opts.leanMult ?? L.leanMult;
-    const c = weighted(r, cands, x => (opts.lean?.includes(x.row.row) ? lm * Math.max(1, x.row.weight) : x.row.weight) * (opts.off?.includes(x.row.row) ? L.offMult : 1)), o = pick(r, c.opts); // D-1103 point 1138: Do not drop x 0.2
+    // D-1103 point 1138: a Do not drop row draws at offMult (x 0.2) of its CHANCE, not of its weight (a dominant row, the relic row,
+    // would fall far less than 80% by weight; D-1103 point 1356): the damped rows' weights scale by k so their share is offMult of what it was
+    const w0 = (x: (typeof cands)[number]): number => (opts.lean?.includes(x.row.row) ? lm * Math.max(1, x.row.weight) : x.row.weight);
+    const isOff = (x: (typeof cands)[number]): boolean => !!opts.off?.includes(x.row.row);
+    const offW = cands.reduce((a, x) => a + (isOff(x) ? Math.max(0, w0(x)) : 0), 0), restW = cands.reduce((a, x) => a + (isOff(x) ? 0 : Math.max(0, w0(x))), 0);
+    const k = offW > 0 && restW > 0 ? (L.offMult * restW) / (restW + (1 - L.offMult) * offW) : L.offMult;
+    const c = weighted(r, cands, x => w0(x) * (isOff(x) ? k : 1)), o = pick(r, c.opts);
     const got = make(s, c.row, o, tier, left, opts);
     drawn++;
     if (got.drop) { drops.push(got.drop); nonGold++; }

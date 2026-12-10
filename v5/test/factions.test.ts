@@ -36,15 +36,15 @@ describe('favour and the ladder (D-1103 points 375-382, 425)', () => {
   it('decays on the curve (D-1103 points 1239, 1252), never below 20 (point 1248); a debt and favour at 20 or under stay', () => {
     const s = withEmbassy(), k = favourKey('woods');
     const after = (fav: number): number => { s.stock[k] = fav; s.factions = { lanes: {}, blueprints: [] }; factionWeek(s, []); return Math.round(s.stock[k]! * 1000) / 1000; };
-    // D-1103 point 1239: straight lines through (20, 0) (point 1248; was 10), (40, 19), (160, 39), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85)
-    expect(P.factions.decayCurve).toEqual([[20, 1], [40, 1], [40, 19], [160, 39], [640, 81], [1000, 100]]); // point 1252: 1 from 20 to 40, the free lane's 0.385 WP / 0.5
-    expect(P.factions.ladder.map(after)).toEqual([10, 20, 21, 54.333, 121, 267, 559, 900]);
+    // D-1103 point 1239: straight lines through (20, 0) (point 1248; was 10), (40, 19), (160, 38), (640, 81), (1000, 100) (was the step's own: 0, 1, 19, 20, 39, 41, 81, 85; points 1348-1355's paper: 160's was 39)
+    expect(P.factions.decayCurve).toEqual([[20, 1], [40, 1], [40, 19], [160, 38], [640, 81], [1000, 100]]); // point 1252: 1 from 20 to 40, the free lane's 0.385 WP / 0.5
+    expect(P.factions.ladder.map(after)).toEqual([10, 20, 21, 54.667, 122, 267.667, 559, 900]); // points 1348-1355: 160's decay 38 (was 54.333, 121, 267)
     expect(after(30)).toBe(29);      // between 20 and 40: the free lane's 1 a week
     expect(after(20.5)).toBe(20);    // just above 20: never below 20
     expect(after(39.9)).toBe(38.9);  // just under 40: still 1
     expect(decayAt(40)).toBe(19);    // at 40 the value lane opens: 19
     expect(after(15)).toBe(15);      // at 20 or under: no decay (point 1248)
-    expect(after(45)).toBe(25.167);  // past 40 the curve goes on rising (19 + 20 x 5/120)
+    expect(after(45)).toBe(25.208);  // past 40 the curve goes on rising (19 + 19 x 5/120; points 1348-1355: was 20 x 5/120, 25.167)
     expect(after(5)).toBe(5);
     expect(after(-30)).toBe(-30);    // a debt never recovers on its own (point 380)
     expect(stepAt(39.9)).toBe(20);
@@ -145,7 +145,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): 73 ink (Common) + 1 gold.', // D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
+      'week 8: Elven Woods sends a gift (favour 40): 450 ink (Common) + 1 gold.', // D-1103 point 1348: one goods size, ink a 0.201 WP unit (was 1.239), so the same worth is more ink (was 73 ink); D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
       'week 16: Elven Woods sends a gift (favour 40): 743 gold.', // D-1103 point 1239: 9.115 a week at 40 (the decay's 19 x 0.5 less the unit share 0.385; was 9), so the second gift lands by week 16
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;

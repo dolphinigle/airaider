@@ -79,20 +79,21 @@ describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () 
 
 describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
   const toggles = (b: string): [string, number, string[]][] => BUILDINGS[b]!.upgrades.flatMap(u => (u.kind === 'toggle' ? [[u.name, u.tier, u.consumes] as [string, number, string[]]] : []));
-  it('charms are a tier-3 good made in the Shrine from woodenware + herbs, valued on the T3 frame; spirit essence is made from charms + oil', () => {
-    // D-1136: the real game's (charms T1 from wood + herbs; spirit essence from holy water + incense + mana, D-1103 point 1133)
-    expect(GOODS.charms).toMatchObject({ tier: 1, raw: false, sources: [{ building: 'Shrine', recipes: [['wood', 'herbs']] }] });
+  it('charms are a tier-2 Shrine yield from wood + herbs; honey the Shrine\'s T1 base good from flowers; spirit essence is made from holy water + incense + mana', () => {
+    // D-1136: the real game's (spirit essence from holy water + incense + mana, D-1103 point 1133); D-1103 point 1356: honey the Shrine's T1 base good, charms a T2 yield (was T1 from wood + herbs)
+    expect(GOODS.charms).toMatchObject({ tier: 2, raw: false, sources: [{ building: 'Shrine', recipes: [['wood', 'herbs']] }] });
+    expect(GOODS.honey).toMatchObject({ tier: 1, raw: false, sources: [{ building: 'Shrine', recipes: [['flowers']] }] });
     expect(goodValue('charms')).toBeGreaterThan(0);
     expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['holy water', 'incense', 'mana']] }] });
   });
-  it('the Shrine comes at tier 3 with charms; spirit essence a tier-4 recipe; its toggles Honey Offerings, Incense (sweet resin), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
+  it('the Shrine opens at tier 1 with honey; charms a tier-2 yield, spirit essence a tier-4 one; its toggles Prayer Scrolls (parchment), Incense (sweet resin), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
     const shrine = BUILDINGS.Shrine!;
-    // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's
+    // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's; D-1103 point 1356: honey its base good, charms a T2 yield, the T2 toggle Prayer Scrolls (was charms; Honey Offerings)
     expect(buildTier('Shrine')).toBe(1);
-    expect(shrine.base.goods).toEqual(['charms']);
-    expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['candles', 2], ['incense', 3], ['holy water', 3], ['spirit essence', 4]]);
-    expect(toggles('Shrine')).toEqual([['Honey Offerings', 2, ['honey']], ['Incense', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
-    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Honey Offerings', 2], ['Incense', 3], ['Holy Unguents', 4]]);
+    expect(shrine.base.goods).toEqual(['honey']);
+    expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['charms', 2], ['candles', 2], ['incense', 3], ['holy water', 3], ['spirit essence', 4]]);
+    expect(toggles('Shrine')).toEqual([['Prayer Scrolls', 2, ['parchment']], ['Incense', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
+    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Prayer Scrolls', 2], ['Incense', 3], ['Holy Unguents', 4]]);
   });
   it.skip('the Museum\'s tier-3 toggle is Talismans (charms); the Pasture\'s Salt Lick is tier 3', () => {
     expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);
@@ -369,12 +370,12 @@ describe('D-1097, D-1098: consumable values by level and the rarity scale', () =
     const xp = (star: number) => ({ kind: 'skillXp' as const, form: 'specific' as const, star, skill: 'Nature' as const });
     const k = P.loot.skillXpScale.specific!, er = (L: number) => P.loot.easyReward[L - 1]!; // D-1100 point 29: the form's derived scale (4★ = a nightmare's mean loot part at Lv 19)
     expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([1, 6, 11, 16, 21].map((L, i) => Math.round(er(L) * k * (i === 0 ? P.loot.skillXpOneStar : 1)))); // the 1★ half (D-1100 point 25)
-    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([37, 564, 1314, 2729, 5619]); // D-1179 (the paper re-derived: the toggles took the building relic's half): was 35 / 534 / 1244 / 2585 / 5322; D-1169 (the multipliers x1.22): was 29 / 437 / 1019 / 2119 / 4362; D-1139 (the goods paper pass applied the quest keys: the easy and nightmare cards priced at their own levels, E-0410's dropped level offset): was 38 / 480 / 1158 / 2448 / 5054; D-1105 (easy at 2 from Lv 12: the easy reward at the 4★ level fell, the scale rose): was 25 / 320 / 773 / 2448 / 5055; E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
+    expect([1, 2, 3, 4, 5].map(x => itemGold(xp(x)))).toEqual([37, 557, 1298, 2635, 5549]); // D-1103 points 1348-1355 (the paper re-derived, applied): was 37 / 564 / 1314 / 2729 / 5619; D-1179 (the paper re-derived: the toggles took the building relic's half): was 35 / 534 / 1244 / 2585 / 5322; D-1169 (the multipliers x1.22): was 29 / 437 / 1019 / 2119 / 4362; D-1139 (the goods paper pass applied the quest keys: the easy and nightmare cards priced at their own levels, E-0410's dropped level offset): was 38 / 480 / 1158 / 2448 / 5054; D-1105 (easy at 2 from Lv 12: the easy reward at the 4★ level fell, the scale rose): was 25 / 320 / 773 / 2448 / 5055; E-0383 (D-1100 point 29, Lv 17's lowest nightmare draw): was 45 / 565 / 1365 / 4325 / 8930
     expect(itemGold(xp(2.5))).toBe(Math.round(k * er(Math.round((6 + 11) / 2))));
     expect([1, 2.5, 5].map(star => itemGold({ kind: 'heal', star }))).toEqual([20, 145, 3939]); // D-1179 (the paper re-derived): was 20 / 140 / 3591; D-1169: the fee cap reads the multiplier (was 20 / 124 / 2627); D-1112, D-1113: a potion's value is its star's injury fee
     expect(itemGold({ kind: 'raise', form: 'specific', star: 2.5, skill: 'Nature' })).toBe(387); // D-1169 (x1.22): was 315; Lv 11 (point 25); D-1139: the easy reward at its own level (was 273)
     expect(itemGold({ kind: 'raise', form: 'generic', star: 5 })).toBe(1655); // Lv 21's easy reward (D-1169: x1.22, was 1348; D-1139: at its own level, was 1191; D-1105: easy at 2, was 1786 at 3)
-    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon, 1314 gold)'); // D-1179: was 1244; D-1169: was 1019; D-1139: was 1158; D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
+    expect(itemLabel(xp(3))).toBe('Nature XP 3★ (Uncommon, 1298 gold)'); // D-1103 points 1348-1355: was 1314; D-1179: was 1244; D-1169: was 1019; D-1139: was 1158; D-1097 point 33: specific Uncommon+ (its value, D-1100 point 29)
   });
   it('a star\'s rarity: 1★ Common, 1½★ Common+, 2★ Uncommon, 3★ Rare, 4★ Epic, 4½★ Epic+, 5★ Legendary', () => {
     expect([1, 1.5, 2, 3, 4, 4.5, 5].map(starRarity)).toEqual(['Common', 'Common+', 'Uncommon', 'Rare', 'Epic', 'Epic+', 'Legendary']);

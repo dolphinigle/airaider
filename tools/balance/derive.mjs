@@ -479,7 +479,7 @@ function deriveOnce(C) {
   // worker's WP / manpower a head, principle 17), and that is the sequence whose step never shrinks. At T1 it runs from Lv 1's T1_GOODS to
   // Lv 6's row (its Morale room), the step linear and its last one Lv 7's; from T2 it is the row's. The walkthrough's workers are
   // WALK_MORALE_STAFF on the smooth curve (none at T1): how much of the goods is workers is the player's pick, never a filler
-  if (C.proposed) { const Xi = mo.inc[0], t1 = LEVELS.filter(L => tierOf(L) === 1), L6 = t1.at(-1), room = L => { const r = row(L); return (r.company - r.prestige - r.decay) / r.m / Xi; };
+  if (C.twoT1) { const Xi = mo.inc[0], t1 = LEVELS.filter(L => tierOf(L) === 1), L6 = t1.at(-1), room = L => { const r = row(L); return (r.company - r.prestige - r.decay) / r.m / Xi; };
     const g1 = T.T1_GOODS[1], g6 = room(L6), dLast = row(L6 + 1).goodsMerc / Xi - g6, n = L6 - 1, dFirst = (2 * (g6 - g1)) / n - dLast;
     mo.t1Draw = [g1]; for (let j = 1; j <= n; j++) mo.t1Draw.push(mo.t1Draw.at(-1) + dFirst + ((dLast - dFirst) * (j - 1)) / Math.max(1, n - 1)); }
   // the items on at tier t for a merc's Morale goods g, filled tier by tier: each lower tier's all at its own size first (R36)
@@ -493,17 +493,17 @@ function deriveOnce(C) {
   mo.max = fullSet(mo.options, mo.inc);
   const X1 = mo.inc[0];
   mo.drawn = LEVELS.map((L, i) => (BASIC - mo.out[i]) * X1);              // a T1 merc's draw a week (items and rations)
-  // D-1103 point 1349 (C.proposed: two T1 items a need): a T1 merc draws T1_GOODS goods, from Lv 3 at most its row's Morale room, Lv 6 its
+  // D-1103 point 1349 (C.twoT1: two T1 items a need): a T1 merc draws T1_GOODS goods, from Lv 3 at most its row's Morale room, Lv 6 its
   // row's, never over the T1 options; each goods is one T1 item on (no rations, no unmet need on the walkthrough: Food is served from Lv 1)
-  mo.t1Goods = LEVELS.map((L, i) => (row(L).tier === 1 && C.proposed ? mo.t1Draw[i] : 0)); // the goods a T1 merc draws (its items and its workers' worth)
+  mo.t1Goods = LEVELS.map((L, i) => (row(L).tier === 1 && C.twoT1 ? mo.t1Draw[i] : 0)); // the goods a T1 merc draws (its items and its workers' worth)
   // R24 (the designer: "it should "break even" by level 3", "if its still shortfall at level 3 we should rduce the goods"): from Lv 3 a T1
   // level draws at most its row's Morale room
-  LEVELS.forEach((L, i) => { const r = row(L); if (r.tier === 1 && L >= 3 && C.proposed && mo.t1Goods[i] * X1 > (r.company - r.prestige - r.decay) / r.m + 1e-9) bad('R24', `Lv ${L}: the T1 merc draws ${r2(mo.t1Goods[i])} goods, over its row's ${r2((r.company - r.prestige - r.decay) / r.m / X1)}`, 'T1_GOODS'); });
-  if (C.proposed) LEVELS.forEach((L, i) => { if (row(L).tier === 1) { mo.drawn[i] = mo.t1Goods[i] * X1; mo.outNeeds[i] = []; mo.out[i] = 0; } });
+  LEVELS.forEach((L, i) => { const r = row(L); if (r.tier === 1 && L >= 3 && C.twoT1 && mo.t1Goods[i] * X1 > (r.company - r.prestige - r.decay) / r.m + 1e-9) bad('R24', `Lv ${L}: the T1 merc draws ${r2(mo.t1Goods[i])} goods, over its row's ${r2((r.company - r.prestige - r.decay) / r.m / X1)}`, 'T1_GOODS'); });
+  if (C.twoT1) LEVELS.forEach((L, i) => { if (row(L).tier === 1) { mo.drawn[i] = mo.t1Goods[i] * X1; mo.outNeeds[i] = []; mo.out[i] = 0; } });
   for (const r of rows) if (r.tier === 1) {                                       // the T1 rows: Morale = the walkthrough's draw; the rest is surplus
     r.made = r.morale; r.morale = r.m * mo.drawn[r.L - 1]; r.mGoods = r.morale; r.moraleMerc = r.goodsMerc = mo.drawn[r.L - 1];
     r.share = r.morale / r.company; r.surplus = r.company - r.morale - r.prestige - r.decay; r.sShare = r.surplus / r.company; // E-0380: decay its own share
-    r.carry = C.proposed ? 0 : r.surplus; }                                      // stock carried (D-1054: the quest pays the goods part): under 0 the opening pays, over 0 into T2 (point 1349: none, T1 draws its row)
+    r.carry = C.twoT1 ? 0 : r.surplus; }                                      // stock carried (D-1054: the quest pays the goods part): under 0 the opening pays, over 0 into T2 (point 1349: none, T1 draws its row)
   // the home goods = the producers' goods less the Prestige toggles' goods (E-0380: the quest pays no goods, D-1049 gone; the purchases'
   // goods part is the card's material slots and the stall); the home cover is that over the row's Morale goods
   // D-1100 point 10 (R1): the squad's WP is in the Morale budget like a producer's, so the home goods the cover reads are the row's Morale goods
@@ -525,7 +525,7 @@ function deriveOnce(C) {
   mo.unmetAt = LEVELS.map((L, i) => sum(mo.outNeeds[i].map(n => T.UNMET_ITEMS[n] ?? 0)) * X1); // the out needs' unmet penalty a merc at L, in WP
   // forLevel[L + 1] = 10 x what a merc at L gets on the walkthrough: staff service + its served items x the home cover, less the unmet
   // Clothing (T1: served items at X1; T2 on: the row's goods a merc), floored so a merc that gets the row reaches it
-  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? (C.proposed ? mo.t1Goods[i] : mo.served[i]) * X1 : r.goodsMerc) * mo.cover[i] - mo.unmetAt[i]);
+  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? (C.twoT1 ? mo.t1Goods[i] : mo.served[i]) * X1 : r.goodsMerc) * mo.cover[i] - mo.unmetAt[i]);
   mo.gets.forEach((g, i) => { if (!(g > 0)) bad('R34', `Lv ${i + 1}: a merc on the walkthrough gets ${r2(g * 10)} Morale`, 'WALK_ORDER or UNMET_ITEMS'); });
   mo.forLevel = [0, 0, ...LEVELS.slice(1).map(L => Math.floor(T.POINTS_PER_WP * mo.gets[L - 2] + 1e-9))];
   mo.staffService = rows.map(r => r.staffMerc * T.POINTS_PER_WP);
@@ -1256,13 +1256,13 @@ function deriveOnce(C) {
   // T2 draws it, the same share a merc-week on top of its row's goods at every T2 level (D-1103 point 1348: was all at Lv 7, so a merc drew
   // 4.93 WP there and 4.19 at Lv 8, the designer: "Tf is that negative on level 8???")
   const L7 = T.TIER_START[1], T2L = LEVELS.filter(L => tierOf(L) === 2);
-  D.carryGoods = C.proposed ? 0 : sum(Object.values(NEED_GOOD).map(g => Math.max(0, opening.at(-1).stockEnd[g] ?? 0))); // the Morale goods (the materials left are the next purchases'; point 1349: T1 draws its row, nothing carried)
+  D.carryGoods = C.twoT1 ? 0 : sum(Object.values(NEED_GOOD).map(g => Math.max(0, opening.at(-1).stockEnd[g] ?? 0))); // the Morale goods (the materials left are the next purchases'; point 1349: T1 draws its row, nothing carried)
   D.carryDraw = D.carryGoods / sum(T2L.map(L => D.weeks[L - 1] * row(L).m));
   for (const L of T2L) mo.drawn[L - 1] += D.carryDraw;
-  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? (C.proposed ? mo.t1Goods[i] : mo.served[i]) * X1 : r.goodsMerc + (r.tier === 2 ? D.carryDraw : 0)) * mo.cover[i] - mo.unmetAt[i]);
+  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? (C.twoT1 ? mo.t1Goods[i] : mo.served[i]) * X1 : r.goodsMerc + (r.tier === 2 ? D.carryDraw : 0)) * mo.cover[i] - mo.unmetAt[i]);
   // point 1348: the items a merc has on at each level (R36): T1 the basic needs served; from T2 its Morale goods filled tier by tier, each
   // lower tier's items (all of T1's seven) first at their own sizes, the rest on its own tier's items
-  D.needsOn = rows.map((r, i) => (r.tier === 1 ? [C.proposed ? mo.t1Goods[i] : mo.served[i], 0, 0, 0] : mo.fill(mo.drawn[i] - mo.staffShare[i], r.tier))); // the goods part (the workers' share apart)
+  D.needsOn = rows.map((r, i) => (r.tier === 1 ? [C.twoT1 ? mo.t1Goods[i] : mo.served[i], 0, 0, 0] : mo.fill(mo.drawn[i] - mo.staffShare[i], r.tier))); // the goods part (the workers' share apart)
   D.completeness = D.needsOn.map((n, i) => (sum(n) * mo.inc[0] + mo.staffShare[i]) / (mo.options[rows[i].tier - 1].goods * mo.inc[0] + mo.placeShare[i])); // goods and workers in WP, of every item open to the row's tier and every place
   // R35 (point 1348): a merc's Morale goods and the Morale it gets never fall from one level to the next
   for (const r of rows) if (r.L > 1) { const i = r.L - 1;
@@ -1294,7 +1294,7 @@ function deriveOnce(C) {
     mo.rawForLevel = raw; }
   // point 1350 (the designer: "yes lets keep 10/14", point 607's 5/7 of T1): T2's first level asks at most T1_ASK T1 goods' Morale; the
   // hull then lowers the thresholds around it, their steps still never shrinking
-  mo.forLevel = convexMinorant(mo.getsAt.map((g, L) => Math.max(0, Math.min(g - mo.leeway[L], C.proposed && L === T.TIER_START[1] ? T.POINTS_PER_WP * X1 * T.T1_ASK : Infinity))));
+  mo.forLevel = convexMinorant(mo.getsAt.map((g, L) => Math.max(0, Math.min(g - mo.leeway[L], C.twoT1 && L === T.TIER_START[1] ? T.POINTS_PER_WP * X1 * T.T1_ASK : Infinity))));
   // ROOM_RELIC_SHARE of Lv 16's Morale for its anchor relic (the first room relic in the anchors), read from the table as WRITTEN (E-0378 audit:
   // it read the pre-hull table, 112 at Lv 16 against the 107 written, so the room and cell relics did not mirror)
   mo.roomRelicPerPoint = r2((T.ROOM_RELIC_SHARE * mo.forLevel[16]) / T.RELIC_ANCHORS[16].star / D.relicValue(16).bonus); // the average score (0-5): a matching anchor relic scores its star; its Value bonus in the share (E-0382)
@@ -1902,7 +1902,7 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 14. left open (a rule, not a number)
   const capStar = L => (L - 1) / C.P.roster.starCap.perStar;
   D.open = [
-    ...(C.proposed ? [`Waits on the engine (D-1103 point 1349, the designer's "for now definitely (1)"): the merc needs' two T1 items a need (2 / 2 / 3 / 3 items a tier) are laid over the engine's content on paper (tools/balance/proposed.mjs). The core table, the sizes and the completeness read them; the T1 walkthrough's ledger and the opening simulation still run on the engine's one T1 item a need, so their flags (R25's rations, R47's T1 gold, R118) wait until the engine has the new items and they are rebuilt.`] : []),
+    `The T1 walkthrough's ledger and the opening simulation are rebuilt later (D-1103 point 1355, the designer: "walkthrough is going to be rebuilt pls just rmb"; deferred 2026-12-10 to save tokens): their flags (R25's rations, R47's T1 gold, R118) wait for it.`,
     ...(D.loot.matNotes ?? []),
     ...(D.loot.atFloor ?? []).map(x => `The ${x.kind} ticket row's weight is under a thousandth of a plain row's (its tickets come almost only from lootboxes) and loot still deals ${r1(x.game)} ${x.kind} tickets a game against the ${r1(x.target)} the rows need: a lootbox's contents have no gold or box row, so above Uncommon+ a ticket is drawn wherever no item fits, whatever its weight (${r1(x.game - x.target)} over, a rule of the box, not a number).`),
     `The star cap (D-0298: a skill stops at ${C.P.roster.starCap.perStar} levels a star + ${C.P.roster.starCap.plus}) holds a Job skill under the merc's level for low-star workers: skill = level needs ${r1(capStar(11))}★ at Lv 11, ${r1(capStar(16))}★ at Lv 16, ${r1(capStar(21))}★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.`,

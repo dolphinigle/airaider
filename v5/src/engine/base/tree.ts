@@ -102,15 +102,17 @@ export const rationDraw = (good: string, need?: string): number => itemWp(need ?
 // ------------------------------------------------------------ need and dread items (base.md "Morale: the six needs", "Terror")
 
 export interface NeedItem { need: string; tier: number; label: string; goods: string[]; node: string | null } // node null: comes with Build
-/** Every item of a need or dread; tier-1 items come with Build, later ones are the card's toggles (or the Den special). */
+/** Every item of a need or dread; the T1 items with no node come with Build, the rest are the card's toggles (or the Den special). */
 export function needItems(need: string): NeedItem[] {
   const rows = (isDread(need) ? LEDGER.dreads[need] : LEDGER.needs[need]) ?? [];
   const card = BUILDINGS[NEED_BUILDING[need as keyof typeof NEED_BUILDING]]!;
   return rows.map(r => {
     const u = card.upgrades.find(x => x.name === r.label && x.tier === r.tier);
-    return { need, tier: r.tier, label: r.label, goods: r.goods, node: r.tier === 1 || !u ? null : `${u.kind}:${u.name}` };
+    return { need, tier: r.tier, label: r.label, goods: r.goods, node: !u ? null : `${u.kind}:${u.name}` }; // D-1103 point 1356: a T1 second is a T1 purchase
   });
 }
+/** The items a need has from the start: its T1 items that come with Build (the rations before its building; D-1103 point 1356). */
+export const startItems = (need: string): NeedItem[] => needItems(need).filter(i => i.tier === 1 && !i.node);
 
 // ------------------------------------------------------------ building trees (prestige.md, base.md "The building card")
 

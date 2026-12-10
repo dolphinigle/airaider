@@ -3,92 +3,92 @@
  "productionBonus": 0,
  "goods": {
   "vegetables": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Farm",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "grain": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Farm",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "flax": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Farm",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "fruit": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Farm",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "flowers": {
-   "value": 0.946,
-   "size": 0.9463663599537037,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Farm",
      "recipe": [],
      "inputs": {},
-     "work": 0.9464
+     "work": 0.2014
     }
    ]
   },
   "smokeleaf": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Farm",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "eggs": {
-   "value": 0.842,
-   "size": 0.84167890625,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Pasture",
      "recipe": [],
      "inputs": {},
-     "work": 0.8417
+     "work": 0.2014
     }
    ]
   },
   "milk": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Pasture",
@@ -96,9 +96,9 @@
       "vegetables"
      ],
      "inputs": {
-      "vegetables": 0.2
+      "vegetables": 0.16
      },
-     "work": 0.3034
+     "work": 0.1692
     },
     {
      "building": "Pasture",
@@ -106,15 +106,15 @@
       "grain"
      ],
      "inputs": {
-      "grain": 0.2
+      "grain": 0.16
      },
-     "work": 0.3034
+     "work": 0.1692
     }
    ]
   },
   "meat": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Pasture",
@@ -122,9 +122,9 @@
       "vegetables"
      ],
      "inputs": {
-      "vegetables": 0.6537
+      "vegetables": 0.16
      },
-     "work": 0.9915
+     "work": 0.1692
     },
     {
      "building": "Pasture",
@@ -132,15 +132,15 @@
       "grain"
      ],
      "inputs": {
-      "grain": 0.6537
+      "grain": 0.16
      },
-     "work": 0.9915
+     "work": 0.1692
     }
    ]
   },
   "wool": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Pasture",
@@ -148,9 +148,9 @@
       "vegetables"
      ],
      "inputs": {
-      "vegetables": 0.6537
+      "vegetables": 0.16
      },
-     "work": 0.9915
+     "work": 0.1692
     },
     {
      "building": "Pasture",
@@ -158,91 +158,75 @@
       "grain"
      ],
      "inputs": {
-      "grain": 0.6537
+      "grain": 0.16
      },
-     "work": 0.9915
-    }
-   ]
-  },
-  "honey": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
-   "sources": [
-    {
-     "building": "Pasture",
-     "recipe": [
-      "flowers"
-     ],
-     "inputs": {
-      "flowers": 0.2619
-     },
-     "work": 0.9915
+     "work": 0.1692
     }
    ]
   },
   "fertilizer": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Pasture",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "hides": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Hunter's Lodge",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "herbs": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Hunter's Lodge",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "fish": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Hunter's Lodge",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "mushrooms": {
-   "value": 0.954,
-   "size": 0.9537906486742425,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Hunter's Lodge",
      "recipe": [],
      "inputs": {},
-     "work": 0.9538
+     "work": 0.2014
     }
    ]
   },
   "beasts": {
-   "value": 5.513,
-   "size": 3.1641452914798207,
+   "value": 0.201,
+   "size": 0.11562328932397256,
    "sources": [
     {
      "building": "Hunter's Lodge",
@@ -251,64 +235,64 @@
       "meat"
      ],
      "inputs": {
-      "cages": 0.5104,
-      "meat": 0.7978
+      "cages": 0.2466,
+      "meat": 0.1794
      },
-     "work": 3.1642
+     "work": 0.1156
     }
    ]
   },
   "wood": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Work Yard",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "water": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Work Yard",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "sand": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Work Yard",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "clay": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Work Yard",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "bricks": {
-   "value": 1.239,
-   "size": 0.8262635416666666,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Work Yard",
@@ -317,64 +301,64 @@
       "coal"
      ],
      "inputs": {
-      "clay": 0.5447,
-      "coal": 0.5447
+      "clay": 0.175,
+      "coal": 0.1333
      },
-     "work": 0.8263
+     "work": 0.1393
     }
    ]
   },
   "stone": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Mine",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "ore": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Mine",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "coal": {
-   "value": 0.379,
-   "size": 0.37921796874999997,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Mine",
      "recipe": [],
      "inputs": {},
-     "work": 0.3792
+     "work": 0.2014
     }
    ]
   },
   "salt": {
-   "value": 1.666,
-   "size": 1.6659804924242423,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Mine",
      "recipe": [],
      "inputs": {},
-     "work": 1.666
+     "work": 0.2014
     }
    ]
   },
   "gems": {
-   "value": 5.513,
-   "size": 3.2367174311926608,
+   "value": 0.201,
+   "size": 0.11827519962956827,
    "sources": [
     {
      "building": "Mine",
@@ -383,16 +367,16 @@
       "bombs"
      ],
      "inputs": {
-      "stone": 1,
-      "bombs": 0.5506
+      "stone": 0.135,
+      "bombs": 0.2601
      },
-     "work": 3.6666
+     "work": 0.1218
     }
    ]
   },
   "woodenware": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Workshop",
@@ -400,15 +384,15 @@
       "wood"
      ],
      "inputs": {
-      "wood": 0.6537
+      "wood": 0.2205
      },
-     "work": 0.9915
+     "work": 0.157
     }
    ]
   },
   "planks": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Workshop",
@@ -416,15 +400,15 @@
       "wood"
      ],
      "inputs": {
-      "wood": 0.2
+      "wood": 0.2205
      },
-     "work": 0.3034
+     "work": 0.157
     }
    ]
   },
   "rope": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Workshop",
@@ -432,15 +416,15 @@
       "flax"
      ],
      "inputs": {
-      "flax": 0.2
+      "flax": 0.168
      },
-     "work": 0.3034
+     "work": 0.1676
     }
    ]
   },
   "furniture": {
-   "value": 1.239,
-   "size": 0.9443011904761904,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Workshop",
@@ -448,15 +432,15 @@
       "planks"
      ],
      "inputs": {
-      "planks": 0.7782
+      "planks": 0.2375
      },
-     "work": 0.9443
+     "work": 0.1536
     }
    ]
   },
   "practice weapons": {
-   "value": 1.239,
-   "size": 0.7627048076923076,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Workshop",
@@ -465,16 +449,16 @@
       "leather"
      ],
      "inputs": {
-      "planks": 0.6285,
-      "leather": 0.2332
+      "planks": 0.1918,
+      "leather": 0.2019
      },
-     "work": 0.7627
+     "work": 0.1221
     }
    ]
   },
   "cushions": {
-   "value": 2.664,
-   "size": 1.6392461538461538,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Workshop",
@@ -483,16 +467,16 @@
       "wool"
      ],
      "inputs": {
-      "linen": 1,
-      "wool": 0.4133
+      "linen": 0.2019,
+      "wool": 0.2019
      },
-     "work": 1.7723
+     "work": 0.1201
     }
    ]
   },
   "luxury furniture": {
-   "value": 5.513,
-   "size": 2.5473083032490975,
+   "value": 0.201,
+   "size": 0.09308300909475048,
    "sources": [
     {
      "building": "Workshop",
@@ -502,17 +486,17 @@
       "velvet"
      ],
      "inputs": {
-      "furniture": 0.6744,
-      "cushions": 0.3885,
-      "velvet": 0.4109
+      "furniture": 0.1512,
+      "cushions": 0.1873,
+      "velvet": 0.2085
      },
-     "work": 2.5473
+     "work": 0.0913
     }
    ]
   },
   "glassware": {
-   "value": 2.664,
-   "size": 1.42068,
+   "value": 0.201,
+   "size": 0.10743330633019117,
    "sources": [
     {
      "building": "Workshop",
@@ -522,17 +506,17 @@
       "coal"
      ],
      "inputs": {
-      "sand": 0.9366,
-      "lye": 0.4299,
-      "coal": 0.9366
+      "sand": 0.147,
+      "lye": 0.1785,
+      "coal": 0.112
      },
-     "work": 1.4206
+     "work": 0.1133
     }
    ]
   },
   "linen": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Tailor",
@@ -540,15 +524,15 @@
       "flax"
      ],
      "inputs": {
-      "flax": 0.2
+      "flax": 0.16
      },
-     "work": 0.3034
+     "work": 0.1692
     }
    ]
   },
   "rags": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Tailor",
@@ -556,15 +540,15 @@
       "hides"
      ],
      "inputs": {
-      "hides": 0.2
+      "hides": 0.26
      },
-     "work": 0.3034
+     "work": 0.1491
     }
    ]
   },
   "leather": {
-   "value": 1.022,
-   "size": 0.8176579425182482,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Tailor",
@@ -572,15 +556,15 @@
       "hides"
      ],
      "inputs": {
-      "hides": 0.539
+      "hides": 0.26
      },
-     "work": 0.8177
+     "work": 0.1491
     }
    ]
   },
   "basic clothes": {
-   "value": 1.239,
-   "size": 0.9443011904761904,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Tailor",
@@ -588,9 +572,9 @@
       "linen"
      ],
      "inputs": {
-      "linen": 0.7782
+      "linen": 0.2381
      },
-     "work": 0.9443
+     "work": 0.1535
     },
     {
      "building": "Tailor",
@@ -600,13 +584,13 @@
      "inputs": {
       "wool": 0.2381
      },
-     "work": 0.9443
+     "work": 0.1535
     }
    ]
   },
   "boots": {
-   "value": 1.239,
-   "size": 0.9443011904761904,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Tailor",
@@ -614,15 +598,15 @@
       "leather"
      ],
      "inputs": {
-      "leather": 0.2887
+      "leather": 0.2381
      },
-     "work": 0.9443
+     "work": 0.1535
     }
    ]
   },
   "hats": {
-   "value": 1.239,
-   "size": 0.9443011904761904,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Tailor",
@@ -630,9 +614,9 @@
       "grain"
      ],
      "inputs": {
-      "grain": 0.6225
+      "grain": 0.1524
      },
-     "work": 1.0033
+     "work": 0.1707
     },
     {
      "building": "Tailor",
@@ -642,13 +626,13 @@
      "inputs": {
       "wool": 0.2381
      },
-     "work": 0.9443
+     "work": 0.1535
     }
    ]
   },
   "buckles": {
-   "value": 2.664,
-   "size": 1.5785333333333331,
+   "value": 0.201,
+   "size": 0.11937034036687909,
    "sources": [
     {
      "building": "Tailor",
@@ -657,16 +641,16 @@
       "iron"
      ],
      "inputs": {
-      "leather": 0.4826,
-      "iron": 0.6465
+      "leather": 0.1852,
+      "iron": 0.2222
      },
-     "work": 1.5785
+     "work": 0.1194
     }
    ]
   },
   "cloak": {
-   "value": 2.664,
-   "size": 1.6392461538461538,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Tailor",
@@ -675,10 +659,10 @@
       "oil"
      ],
      "inputs": {
-      "wool": 0.4133,
-      "oil": 1
+      "wool": 0.1923,
+      "oil": 0.1635
      },
-     "work": 1.7723
+     "work": 0.1298
     },
     {
      "building": "Tailor",
@@ -688,13 +672,13 @@
      "inputs": {
       "velvet": 0.2644
      },
-     "work": 1.9595
+     "work": 0.1482
     }
    ]
   },
   "gloves": {
-   "value": 2.664,
-   "size": 1.6392461538461538,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Tailor",
@@ -703,16 +687,16 @@
       "wool"
      ],
      "inputs": {
-      "leather": 0.5012,
-      "wool": 0.4133
+      "leather": 0.1923,
+      "wool": 0.1923
      },
-     "work": 1.6393
+     "work": 0.124
     }
    ]
   },
   "velvet": {
-   "value": 2.664,
-   "size": 1.5498327272727273,
+   "value": 0.201,
+   "size": 0.11719997054202674,
    "sources": [
     {
      "building": "Tailor",
@@ -721,16 +705,16 @@
       "dye"
      ],
      "inputs": {
-      "linen": 1,
-      "dye": 0.2364
+      "linen": 0.1818,
+      "dye": 0.2009
      },
-     "work": 1.6548
+     "work": 0.1243
     }
    ]
   },
   "fine clothes": {
-   "value": 5.513,
-   "size": 2.767076078431373,
+   "value": 0.201,
+   "size": 0.10111370007547404,
    "sources": [
     {
      "building": "Tailor",
@@ -740,17 +724,17 @@
       "hides"
      ],
      "inputs": {
-      "velvet": 0.4464,
-      "linen": 1,
-      "hides": 1
+      "velvet": 0.2157,
+      "linen": 0.1569,
+      "hides": 0.1631
      },
-     "work": 3.565
+     "work": 0.0935
     }
    ]
   },
   "fine boots": {
-   "value": 5.513,
-   "size": 2.5751985401459856,
+   "value": 0.201,
+   "size": 0.0941021661286346,
    "sources": [
     {
      "building": "Tailor",
@@ -760,17 +744,17 @@
       "dye"
      ],
      "inputs": {
-      "leather": 0.7874,
-      "buckles": 0.4078,
-      "dye": 0.3927
+      "leather": 0.146,
+      "buckles": 0.1971,
+      "dye": 0.1613
      },
-     "work": 2.5754
+     "work": 0.0998
     }
    ]
   },
   "iron": {
-   "value": 0.916,
-   "size": 0.6104484374999999,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Smithy",
@@ -779,10 +763,10 @@
       "wood"
      ],
      "inputs": {
-      "ore": 0.4024,
-      "wood": 0.4024
+      "ore": 0.1333,
+      "wood": 0.175
      },
-     "work": 0.6105
+     "work": 0.1393
     },
     {
      "building": "Smithy",
@@ -791,16 +775,16 @@
       "coal"
      ],
      "inputs": {
-      "ore": 0.4024,
-      "coal": 0.4024
+      "ore": 0.1333,
+      "coal": 0.1333
      },
-     "work": 0.6105
+     "work": 0.1477
     }
    ]
   },
   "iron tools": {
-   "value": 1.239,
-   "size": 0.7344564814814815,
+   "value": 0.201,
+   "size": 0.11937034036687909,
    "sources": [
     {
      "building": "Smithy",
@@ -809,16 +793,16 @@
       "planks"
      ],
      "inputs": {
-      "iron": 0.3008,
-      "planks": 0.6052
+      "iron": 0.2222,
+      "planks": 0.1759
      },
-     "work": 0.7345
+     "work": 0.1212
     }
    ]
   },
   "cages": {
-   "value": 2.664,
-   "size": 1.5498327272727273,
+   "value": 0.201,
+   "size": 0.11719997054202674,
    "sources": [
     {
      "building": "Smithy",
@@ -827,16 +811,16 @@
       "rope"
      ],
      "inputs": {
-      "steel": 0.3342,
-      "rope": 1
+      "steel": 0.2364,
+      "rope": 0.1727
      },
-     "work": 1.6549
+     "work": 0.119
     }
    ]
   },
   "armaments": {
-   "value": 1.725,
-   "size": 0.8622668570369525,
+   "value": 0.201,
+   "size": 0.10071872468455423,
    "sources": [
     {
      "building": "Smithy",
@@ -846,17 +830,17 @@
       "leather"
      ],
      "inputs": {
-      "iron": 0.3531,
-      "planks": 0.7106,
-      "leather": 0.2636
+      "iron": 0.1875,
+      "planks": 0.1484,
+      "leather": 0.1563
      },
-     "work": 0.8623
+     "work": 0.1023
     }
    ]
   },
   "steel": {
-   "value": 1.884,
-   "size": 1.1593475284090908,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Smithy",
@@ -865,16 +849,16 @@
       "coal"
      ],
      "inputs": {
-      "iron": 0.4748,
-      "coal": 0.7643
+      "iron": 0.2308,
+      "coal": 0.1231
      },
-     "work": 1.1593
+     "work": 0.1301
     }
    ]
   },
   "steel tools": {
-   "value": 5.513,
-   "size": 3.2072927272727276,
+   "value": 0.201,
+   "size": 0.11719997054202674,
    "sources": [
     {
      "building": "Smithy",
@@ -883,16 +867,16 @@
       "planks"
      ],
      "inputs": {
-      "steel": 0.6916,
-      "planks": 1
+      "steel": 0.2364,
+      "planks": 0.1727
      },
-     "work": 3.8304
+     "work": 0.119
     }
    ]
   },
   "armour": {
-   "value": 5.513,
-   "size": 2.5751985401459856,
+   "value": 0.201,
+   "size": 0.0941021661286346,
    "sources": [
     {
      "building": "Smithy",
@@ -902,17 +886,17 @@
       "buckles"
      ],
      "inputs": {
-      "steel": 0.5553,
-      "linen": 1,
-      "buckles": 0.4078
+      "steel": 0.1898,
+      "linen": 0.146,
+      "buckles": 0.1971
      },
-     "work": 3.0009
+     "work": 0.0941
     }
    ]
   },
   "machinery": {
-   "value": 5.513,
-   "size": 2.713863076923077,
+   "value": 0.201,
+   "size": 0.0991692058432534,
    "sources": [
     {
      "building": "Smithy",
@@ -922,17 +906,17 @@
       "oil"
      ],
      "inputs": {
-      "steel": 0.5852,
-      "rope": 1,
-      "oil": 1
+      "steel": 0.2,
+      "rope": 0.1462,
+      "oil": 0.1308
      },
-     "work": 3.6516
+     "work": 0.1054
     }
    ]
   },
   "oil": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -940,9 +924,9 @@
       "fish"
      ],
      "inputs": {
-      "fish": 0.2
+      "fish": 0.299
      },
-     "work": 0.3034
+     "work": 0.1412
     },
     {
      "building": "Alchemy Lab",
@@ -950,15 +934,15 @@
       "flax"
      ],
      "inputs": {
-      "flax": 0.2
+      "flax": 0.184
      },
-     "work": 0.3034
+     "work": 0.1644
     }
    ]
   },
   "lye": {
-   "value": 1.239,
-   "size": 0.8262635416666666,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -967,16 +951,16 @@
       "water"
      ],
      "inputs": {
-      "wood": 0.5447,
-      "water": 0.5447
+      "wood": 0.2012,
+      "water": 0.2012
      },
-     "work": 0.8263
+     "work": 0.1204
     }
    ]
   },
   "soap": {
-   "value": 2.664,
-   "size": 1.3748516129032258,
+   "value": 0.201,
+   "size": 0.10396771580341081,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -986,17 +970,17 @@
       "flowers"
      ],
      "inputs": {
-      "oil": 1,
-      "lye": 0.416,
-      "flowers": 0.3632
+      "oil": 0.1577,
+      "lye": 0.1892,
+      "flowers": 0.1187
      },
-     "work": 1.4252
+     "work": 0.1076
     }
    ]
   },
   "fragrance": {
-   "value": 5.513,
-   "size": 2.584631501831502,
+   "value": 0.201,
+   "size": 0.09444686270786037,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1006,17 +990,17 @@
       "glassware"
      ],
      "inputs": {
-      "flowers": 0.6828,
-      "moonshine": 0.4018,
-      "glassware": 0.4548
+      "flowers": 0.1078,
+      "moonshine": 0.2233,
+      "glassware": 0.2401
      },
-     "work": 2.5846
+     "work": 0.0864
     }
    ]
   },
   "bombs": {
-   "value": 2.664,
-   "size": 1.4696689655172412,
+   "value": 0.201,
+   "size": 0.11113790310019776,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1026,17 +1010,17 @@
       "fertilizer"
      ],
      "inputs": {
-      "pottery": 0.3706,
-      "coal": 0.9689,
-      "fertilizer": 0.9689
+      "pottery": 0.1983,
+      "coal": 0.1269,
+      "fertilizer": 0.1586
      },
-     "work": 1.4696
+     "work": 0.104
     }
    ]
   },
   "dye": {
-   "value": 2.664,
-   "size": 1.6392461538461538,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Alchemy Lab",
@@ -1045,10 +1029,10 @@
       "lye"
      ],
      "inputs": {
-      "flowers": 0.433,
-      "lye": 0.496
+      "flowers": 0.1415,
+      "lye": 0.2256
      },
-     "work": 1.6393
+     "work": 0.1275
     },
     {
      "building": "Alchemy Lab",
@@ -1057,16 +1041,16 @@
       "lye"
      ],
      "inputs": {
-      "mushrooms": 0.4297,
-      "lye": 0.496
+      "mushrooms": 0.23,
+      "lye": 0.2256
      },
-     "work": 1.6392
+     "work": 0.1097
     }
    ]
   },
   "lotions": {
-   "value": 5.513,
-   "size": 2.3678000000000003,
+   "value": 0.201,
+   "size": 0.08652346818538886,
    "sources": [
     {
      "building": "Apothecary",
@@ -1077,18 +1061,18 @@
       "salve"
      ],
      "inputs": {
-      "milk": 1,
-      "honey": 0.597,
-      "oil": 1,
-      "salve": 0.7463
+      "milk": 0.1342,
+      "honey": 0.1342,
+      "oil": 0.1141,
+      "salve": 0.1678
      },
-     "work": 3.0892
+     "work": 0.0906
     }
    ]
   },
   "bandages": {
-   "value": 0.379,
-   "size": 0.28892797619047617,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Apothecary",
@@ -1098,13 +1082,13 @@
      "inputs": {
       "linen": 0.2381
      },
-     "work": 0.2889
+     "work": 0.1535
     }
    ]
   },
   "salve": {
-   "value": 1.239,
-   "size": 0.793213,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Apothecary",
@@ -1113,16 +1097,16 @@
       "oil"
      ],
      "inputs": {
-      "herbs": 0.5229,
-      "oil": 0.6537
+      "herbs": 0.208,
+      "oil": 0.17
      },
-     "work": 0.7932
+     "work": 0.1253
     }
    ]
   },
   "pipeweed": {
-   "value": 1.239,
-   "size": 0.793213,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Apothecary",
@@ -1131,16 +1115,16 @@
       "woodenware"
      ],
      "inputs": {
-      "smokeleaf": 0.5229,
-      "woodenware": 0.2
+      "smokeleaf": 0.128,
+      "woodenware": 0.19
      },
-     "work": 0.7932
+     "work": 0.1374
     }
    ]
   },
   "potion": {
-   "value": 2.664,
-   "size": 1.3530285714285712,
+   "value": 0.201,
+   "size": 0.10231743460018207,
    "sources": [
     {
      "building": "Apothecary",
@@ -1150,17 +1134,17 @@
       "glassware"
      ],
      "inputs": {
-      "herbs": 0.892,
-      "mana": 0.3539,
-      "glassware": 0.2381
+      "herbs": 0.1651,
+      "mana": 0.127,
+      "glassware": 0.2262
      },
-     "work": 1.353
+     "work": 0.097
     }
    ]
   },
   "sweet resin": {
-   "value": 2.664,
-   "size": 1.7048159999999999,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Apothecary",
@@ -1169,16 +1153,16 @@
       "honey"
      ],
      "inputs": {
-      "smokeleaf": 1,
-      "honey": 0.4299
+      "smokeleaf": 0.128,
+      "honey": 0.2
      },
-     "work": 1.7517
+     "work": 0.1354
     }
    ]
   },
   "medicines": {
-   "value": 5.513,
-   "size": 2.4933017667844526,
+   "value": 0.201,
+   "size": 0.09110951773585117,
    "sources": [
     {
      "building": "Apothecary",
@@ -1188,17 +1172,17 @@
       "potion"
      ],
      "inputs": {
-      "bandages": 1,
-      "salve": 0.7858,
-      "potion": 0.4607
+      "bandages": 0.1484,
+      "salve": 0.1767,
+      "potion": 0.2226
      },
-     "work": 2.9322
+     "work": 0.0911
     }
    ]
   },
   "tea": {
-   "value": 1.947,
-   "size": 0.8900391071428571,
+   "value": 0.201,
+   "size": 0.09208569114016386,
    "sources": [
     {
      "building": "Apothecary",
@@ -1209,18 +1193,18 @@
       "milk"
      ],
      "inputs": {
-      "flowers": 0.2351,
-      "sugar": 0.2244,
-      "honey": 0.2244,
-      "milk": 0.7334
+      "flowers": 0.1,
+      "sugar": 0.1714,
+      "honey": 0.1429,
+      "milk": 0.1429
      },
-     "work": 0.8901
+     "work": 0.0892
     }
    ]
   },
   "opium": {
-   "value": 5.513,
-   "size": 2.6133496296296297,
+   "value": 0.201,
+   "size": 0.09549627229350327,
    "sources": [
     {
      "building": "Apothecary",
@@ -1230,17 +1214,17 @@
       "flowers"
      ],
      "inputs": {
-      "sweet resin": 0.3832,
-      "glassware": 0.4599,
-      "flowers": 0.6904
+      "sweet resin": 0.1852,
+      "glassware": 0.2111,
+      "flowers": 0.1
      },
-     "work": 2.6133
+     "work": 0.1015
     }
    ]
   },
   "poison": {
-   "value": 2.664,
-   "size": 1.6007661971830984,
+   "value": 0.201,
+   "size": 0.12105161276641259,
    "sources": [
     {
      "building": "Apothecary",
@@ -1249,10 +1233,10 @@
       "moonshine"
      ],
      "inputs": {
-      "flowers": 0.4229,
+      "flowers": 0.1202,
       "moonshine": 0.2488
      },
-     "work": 1.6008
+     "work": 0.1271
     },
     {
      "building": "Apothecary",
@@ -1261,16 +1245,16 @@
       "moonshine"
      ],
      "inputs": {
-      "mushrooms": 0.4196,
+      "mushrooms": 0.1953,
       "moonshine": 0.2488
      },
-     "work": 1.6008
+     "work": 0.112
     }
    ]
   },
   "gruel": {
-   "value": 0.379,
-   "size": 0.25281197916666664,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Kitchen",
@@ -1279,10 +1263,10 @@
       "water"
      ],
      "inputs": {
-      "grain": 0.1667,
-      "water": 0.1667
+      "grain": 0.1133,
+      "water": 0.1488
      },
-     "work": 0.2528
+     "work": 0.1486
     },
     {
      "building": "Kitchen",
@@ -1291,16 +1275,16 @@
       "water"
      ],
      "inputs": {
-      "vegetables": 0.1667,
-      "water": 0.1667
+      "vegetables": 0.1133,
+      "water": 0.1488
      },
-     "work": 0.2528
+     "work": 0.1486
     }
    ]
   },
   "soup": {
-   "value": 1.239,
-   "size": 0.8262635416666666,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Kitchen",
@@ -1309,10 +1293,10 @@
       "water"
      ],
      "inputs": {
-      "fish": 0.5447,
-      "water": 0.5447
+      "fish": 0.1842,
+      "water": 0.1488
      },
-     "work": 0.8263
+     "work": 0.1344
     },
     {
      "building": "Kitchen",
@@ -1321,16 +1305,16 @@
       "water"
      ],
      "inputs": {
-      "mushrooms": 0.2166,
-      "water": 0.5447
+      "mushrooms": 0.1842,
+      "water": 0.1488
      },
-     "work": 0.8262
+     "work": 0.1344
     }
    ]
   },
   "sugar": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Kitchen",
@@ -1338,15 +1322,15 @@
       "vegetables"
      ],
      "inputs": {
-      "vegetables": 0.6537
+      "vegetables": 0.136
      },
-     "work": 0.9915
+     "work": 0.174
     }
    ]
   },
   "meal": {
-   "value": 1.239,
-   "size": 0.7082258928571428,
+   "value": 0.201,
+   "size": 0.11510711392520483,
    "sources": [
     {
      "building": "Kitchen",
@@ -1356,11 +1340,11 @@
       "fish"
      ],
      "inputs": {
-      "vegetables": 0.4669,
-      "eggs": 0.2104,
-      "fish": 0.4669
+      "vegetables": 0.1,
+      "eggs": 0.1214,
+      "fish": 0.1579
      },
-     "work": 0.7082
+     "work": 0.125
     },
     {
      "building": "Kitchen",
@@ -1370,11 +1354,11 @@
       "fish"
      ],
      "inputs": {
-      "vegetables": 0.4669,
-      "mushrooms": 0.1856,
-      "fish": 0.4669
+      "vegetables": 0.1,
+      "mushrooms": 0.1579,
+      "fish": 0.1579
      },
-     "work": 0.7083
+     "work": 0.1177
     },
     {
      "building": "Kitchen",
@@ -1384,11 +1368,11 @@
       "mushrooms"
      ],
      "inputs": {
-      "vegetables": 0.4669,
-      "eggs": 0.2104,
-      "mushrooms": 0.1856
+      "vegetables": 0.1,
+      "eggs": 0.1214,
+      "mushrooms": 0.1579
      },
-     "work": 0.7082
+     "work": 0.125
     },
     {
      "building": "Kitchen",
@@ -1398,17 +1382,17 @@
       "mushrooms"
      ],
      "inputs": {
-      "eggs": 0.2104,
-      "fish": 0.4669,
-      "mushrooms": 0.1856
+      "eggs": 0.1214,
+      "fish": 0.1579,
+      "mushrooms": 0.1579
      },
-     "work": 0.7082
+     "work": 0.1134
     }
    ]
   },
   "bread": {
-   "value": 2.664,
-   "size": 1.77585,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Kitchen",
@@ -1417,16 +1401,16 @@
       "eggs"
      ],
      "inputs": {
-      "grain": 1,
-      "eggs": 0.5275
+      "grain": 0.1133,
+      "eggs": 0.1417
      },
-     "work": 1.8406
+     "work": 0.1501
     }
    ]
   },
   "cheese": {
-   "value": 2.664,
-   "size": 1.7048159999999999,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Kitchen",
@@ -1435,16 +1419,16 @@
       "salt"
      ],
      "inputs": {
-      "milk": 1,
-      "salt": 0.2558
+      "milk": 0.17,
+      "salt": 0.1088
      },
-     "work": 1.8584
+     "work": 0.1453
     }
    ]
   },
   "jerky": {
-   "value": 2.664,
-   "size": 1.7048159999999999,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Kitchen",
@@ -1453,16 +1437,16 @@
       "salt"
      ],
      "inputs": {
-      "meat": 0.4299,
-      "salt": 0.2558
+      "meat": 0.17,
+      "salt": 0.1088
      },
-     "work": 1.7048
+     "work": 0.1453
     }
    ]
   },
   "preserved food": {
-   "value": 2.664,
-   "size": 1.4696689655172412,
+   "value": 0.201,
+   "size": 0.11113790310019776,
    "sources": [
     {
      "building": "Kitchen",
@@ -1472,11 +1456,11 @@
       "pottery"
      ],
      "inputs": {
-      "fish": 0.9689,
-      "salt": 0.2205,
-      "pottery": 0.3706
+      "fish": 0.1524,
+      "salt": 0.1,
+      "pottery": 0.1466
      },
-     "work": 1.4697
+     "work": 0.1211
     },
     {
      "building": "Kitchen",
@@ -1486,17 +1470,17 @@
       "pottery"
      ],
      "inputs": {
-      "vegetables": 0.9689,
-      "salt": 0.2205,
-      "pottery": 0.3706
+      "vegetables": 0.1,
+      "salt": 0.1,
+      "pottery": 0.1466
      },
-     "work": 1.4697
+     "work": 0.1316
     }
    ]
   },
   "feast": {
-   "value": 5.513,
-   "size": 2.4331186206896556,
+   "value": 0.201,
+   "size": 0.08891032248015822,
    "sources": [
     {
      "building": "Kitchen",
@@ -1506,11 +1490,11 @@
       "jerky"
      ],
      "inputs": {
-      "meal": 0.8589,
-      "soup": 0.7362,
-      "jerky": 0.3568
+      "meal": 0.197,
+      "soup": 0.1688,
+      "jerky": 0.1759
      },
-     "work": 2.5851
+     "work": 0.0923
     },
     {
      "building": "Kitchen",
@@ -1520,17 +1504,17 @@
       "preserved food"
      ],
      "inputs": {
-      "meal": 0.8589,
-      "soup": 0.7362,
-      "preserved food": 0.4139
+      "meal": 0.197,
+      "soup": 0.1688,
+      "preserved food": 0.204
      },
-     "work": 2.433
+     "work": 0.0867
     }
    ]
   },
   "roast": {
-   "value": 5.513,
-   "size": 2.6727439393939396,
+   "value": 0.201,
+   "size": 0.09766664211835561,
    "sources": [
     {
      "building": "Kitchen",
@@ -1541,18 +1525,18 @@
       "mushrooms"
      ],
      "inputs": {
-      "meat": 0.6739,
-      "salt": 0.4011,
-      "herbs": 1,
-      "mushrooms": 0.7006
+      "meat": 0.1288,
+      "salt": 0.1,
+      "herbs": 0.1339,
+      "mushrooms": 0.1339
      },
-     "work": 2.9616
+     "work": 0.1014
     }
    ]
   },
   "sweets": {
-   "value": 5.513,
-   "size": 2.3678000000000003,
+   "value": 0.201,
+   "size": 0.08652346818538886,
    "sources": [
     {
      "building": "Kitchen",
@@ -1563,18 +1547,18 @@
       "fruit"
      ],
      "inputs": {
-      "bread": 0.3333,
-      "cheese": 0.3472,
-      "sugar": 0.597,
-      "fruit": 1
+      "bread": 0.1643,
+      "cheese": 0.1711,
+      "sugar": 0.1369,
+      "fruit": 0.1
      },
-     "work": 2.5807
+     "work": 0.0862
     }
    ]
   },
   "juice": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Brewery",
@@ -1582,15 +1566,15 @@
       "fruit"
      ],
      "inputs": {
-      "fruit": 0.2
+      "fruit": 0.16
      },
-     "work": 0.3034
+     "work": 0.1692
     }
    ]
   },
   "grog": {
-   "value": 1.239,
-   "size": 0.793213,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Brewery",
@@ -1599,16 +1583,16 @@
       "water"
      ],
      "inputs": {
-      "sugar": 0.2,
-      "water": 0.5229
+      "sugar": 0.24,
+      "water": 0.168
      },
-     "work": 0.7932
+     "work": 0.1193
     }
    ]
   },
   "mead": {
-   "value": 1.239,
-   "size": 0.7627048076923076,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Brewery",
@@ -1618,15 +1602,15 @@
      ],
      "inputs": {
       "honey": 0.1923,
-      "woodenware": 0.1923
+      "woodenware": 0.1827
      },
-     "work": 0.7627
+     "work": 0.1259
     }
    ]
   },
   "beer": {
-   "value": 2.664,
-   "size": 1.4696689655172412,
+   "value": 0.201,
+   "size": 0.11113790310019776,
    "sources": [
     {
      "building": "Brewery",
@@ -1636,17 +1620,17 @@
       "woodenware"
      ],
      "inputs": {
-      "grain": 0.9689,
-      "herbs": 0.9689,
-      "woodenware": 0.3706
+      "grain": 0.1103,
+      "herbs": 0.1793,
+      "woodenware": 0.1638
      },
-     "work": 1.4696
+     "work": 0.1101
     }
    ]
   },
   "wine": {
-   "value": 2.664,
-   "size": 1.7048159999999999,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Brewery",
@@ -1655,16 +1639,16 @@
       "woodenware"
      ],
      "inputs": {
-      "fruit": 1,
-      "woodenware": 0.4299
+      "fruit": 0.128,
+      "woodenware": 0.19
      },
-     "work": 1.7517
+     "work": 0.1374
     }
    ]
   },
   "moonshine": {
-   "value": 2.664,
-   "size": 1.6083169811320754,
+   "value": 0.201,
+   "size": 0.12162261093983907,
    "sources": [
     {
      "building": "Brewery",
@@ -1673,10 +1657,10 @@
       "coal"
      ],
      "inputs": {
-      "grog": 0.5069,
-      "coal": 1
+      "grog": 0.2358,
+      "coal": 0.1208
      },
-     "work": 1.6563
+     "work": 0.1296
     },
     {
      "building": "Brewery",
@@ -1685,16 +1669,16 @@
       "coal"
      ],
      "inputs": {
-      "mead": 0.5272,
-      "coal": 1
+      "mead": 0.2453,
+      "coal": 0.1208
      },
-     "work": 1.6311
+     "work": 0.1277
     }
    ]
   },
   "mulled wine": {
-   "value": 5.513,
-   "size": 2.8224176,
+   "value": 0.201,
+   "size": 0.10313597407698354,
    "sources": [
     {
      "building": "Brewery",
@@ -1704,17 +1688,17 @@
       "herbs"
      ],
      "inputs": {
-      "wine": 0.4139,
-      "honey": 0.7116,
-      "herbs": 1
+      "wine": 0.2,
+      "honey": 0.16,
+      "herbs": 0.1664
      },
-     "work": 3.1488
+     "work": 0.0954
     }
    ]
   },
   "liqueur": {
-   "value": 5.513,
-   "size": 2.703465134099617,
+   "value": 0.201,
+   "size": 0.09878924720017579,
    "sources": [
     {
      "building": "Brewery",
@@ -1724,17 +1708,33 @@
       "sugar"
      ],
      "inputs": {
-      "moonshine": 0.4202,
-      "juice": 1,
-      "sugar": 0.6816
+      "moonshine": 0.2031,
+      "juice": 0.1533,
+      "sugar": 0.1839
      },
-     "work": 3.1692
+     "work": 0.0926
+    }
+   ]
+  },
+  "honey": {
+   "value": 0.201,
+   "size": 0.16114995949528677,
+   "sources": [
+    {
+     "building": "Shrine",
+     "recipe": [
+      "flowers"
+     ],
+     "inputs": {
+      "flowers": 0.16
+     },
+     "work": 0.1692
     }
    ]
   },
   "charms": {
-   "value": 1.445,
-   "size": 0.9633417067307691,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Shrine",
@@ -1743,16 +1743,16 @@
       "herbs"
      ],
      "inputs": {
-      "wood": 0.6351,
-      "herbs": 0.6351
+      "wood": 0.175,
+      "herbs": 0.2167
      },
-     "work": 0.9633
+     "work": 0.1225
     }
    ]
   },
   "incense": {
-   "value": 2.664,
-   "size": 1.6236342857142856,
+   "value": 0.201,
+   "size": 0.1227809215202185,
    "sources": [
     {
      "building": "Shrine",
@@ -1762,15 +1762,15 @@
      ],
      "inputs": {
       "sweet resin": 0.2381,
-      "herbs": 1
+      "herbs": 0.1981
      },
-     "work": 1.6503
+     "work": 0.1136
     }
    ]
   },
   "candles": {
-   "value": 1.239,
-   "size": 0.9443011904761904,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Shrine",
@@ -1780,13 +1780,13 @@
      "inputs": {
       "honey": 0.2381
      },
-     "work": 0.9443
+     "work": 0.1535
     }
    ]
   },
   "holy water": {
-   "value": 2.664,
-   "size": 1.6392461538461538,
+   "value": 0.201,
+   "size": 0.12396150730406674,
    "sources": [
     {
      "building": "Shrine",
@@ -1795,16 +1795,16 @@
       "charms"
      ],
      "inputs": {
-      "water": 1,
-      "charms": 0.4254
+      "water": 0.1615,
+      "charms": 0.2308
      },
-     "work": 1.6698
+     "work": 0.1224
     }
    ]
   },
   "spirit essence": {
-   "value": 5.513,
-   "size": 2.6676914933837432,
+   "value": 0.201,
+   "size": 0.09748201708599577,
    "sources": [
     {
      "building": "Shrine",
@@ -1814,29 +1814,29 @@
       "mana"
      ],
      "inputs": {
-      "holy water": 0.4068,
-      "incense": 0.4108,
-      "mana": 0.6978
+      "holy water": 0.1966,
+      "incense": 0.1985,
+      "mana": 0.121
      },
-     "work": 2.6677
+     "work": 0.0975
     }
    ]
   },
   "mana": {
-   "value": 0.956,
-   "size": 0.9556997514880952,
+   "value": 0.201,
+   "size": 0.20143744936910846,
    "sources": [
     {
      "building": "Mage Tower",
      "recipe": [],
      "inputs": {},
-     "work": 0.9557
+     "work": 0.2014
     }
    ]
   },
   "runestones": {
-   "value": 1.239,
-   "size": 0.8262635416666666,
+   "value": 0.201,
+   "size": 0.13429163291273896,
    "sources": [
     {
      "building": "Mage Tower",
@@ -1845,16 +1845,16 @@
       "mana"
      ],
      "inputs": {
-      "stone": 0.5447,
-      "mana": 0.2161
+      "stone": 0.1333,
+      "mana": 0.1667
      },
-     "work": 0.8263
+     "work": 0.141
     }
    ]
   },
   "magic scrolls": {
-   "value": 1.805,
-   "size": 0.9240339499999999,
+   "value": 0.201,
+   "size": 0.10313597407698354,
    "sources": [
     {
      "building": "Mage Tower",
@@ -1864,17 +1864,17 @@
       "mana"
      ],
      "inputs": {
-      "parchment": 0.7615,
-      "ink": 0.2912,
-      "mana": 0.2417
+      "parchment": 0.2,
+      "ink": 0.25,
+      "mana": 0.128
      },
-     "work": 0.9241
+     "work": 0.085
     }
    ]
   },
   "lightning essence": {
-   "value": 5.513,
-   "size": 2.4758049122807018,
+   "value": 0.201,
+   "size": 0.09047015269910835,
    "sources": [
     {
      "building": "Mage Tower",
@@ -1885,16 +1885,16 @@
      ],
      "inputs": {
       "machinery": 0.2281,
-      "glassware": 0.4357,
-      "mana": 0.6476
+      "glassware": 0.2,
+      "mana": 0.1123
      },
-     "work": 2.4756
+     "work": 0.0926
     }
    ]
   },
   "frost essence": {
-   "value": 5.513,
-   "size": 2.688016761904762,
+   "value": 0.201,
+   "size": 0.09822473721617479,
    "sources": [
     {
      "building": "Mage Tower",
@@ -1904,17 +1904,17 @@
       "mana"
      ],
      "inputs": {
-      "gems": 0.2076,
-      "runestones": 0.8133,
-      "mana": 0.7032
+      "gems": 0.1661,
+      "runestones": 0.1829,
+      "mana": 0.1219
      },
-     "work": 2.6881
+     "work": 0.1066
     }
    ]
   },
   "fire essence": {
-   "value": 5.513,
-   "size": 2.603706273062731,
+   "value": 0.201,
+   "size": 0.09514388752489256,
    "sources": [
     {
      "building": "Mage Tower",
@@ -1924,17 +1924,17 @@
       "mana"
      ],
      "inputs": {
-      "bombs": 0.4429,
-      "moonshine": 0.4047,
-      "mana": 0.6811
+      "bombs": 0.1819,
+      "moonshine": 0.1956,
+      "mana": 0.1181
      },
-     "work": 2.6038
+     "work": 0.1016
     }
    ]
   },
   "dark essence": {
-   "value": 5.513,
-   "size": 2.513283704363313,
+   "value": 0.201,
+   "size": 0.09183969196525693,
    "sources": [
     {
      "building": "Mage Tower",
@@ -1944,17 +1944,17 @@
       "mana"
      ],
      "inputs": {
-      "poison": 0.3925,
+      "poison": 0.1897,
       "opium": 0.2404,
-      "mana": 0.6574
+      "mana": 0.114
      },
-     "work": 2.5135
+     "work": 0.0918
     }
    ]
   },
   "parchment": {
-   "value": 0.379,
-   "size": 0.303374375,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Scriptorium",
@@ -1962,9 +1962,9 @@
       "hides"
      ],
      "inputs": {
-      "hides": 0.2
+      "hides": 0.234
      },
-     "work": 0.3034
+     "work": 0.1543
     },
     {
      "building": "Scriptorium",
@@ -1972,15 +1972,15 @@
       "flax"
      ],
      "inputs": {
-      "flax": 0.2
+      "flax": 0.144
      },
-     "work": 0.3034
+     "work": 0.1724
     }
    ]
   },
   "ink": {
-   "value": 1.239,
-   "size": 0.793213,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Scriptorium",
@@ -1989,16 +1989,16 @@
       "oil"
      ],
      "inputs": {
-      "coal": 0.5229,
-      "oil": 0.6537
+      "coal": 0.1152,
+      "oil": 0.153
      },
-     "work": 0.7932
+     "work": 0.1474
     }
    ]
   },
   "books": {
-   "value": 2.664,
-   "size": 1.3215627906976743,
+   "value": 0.201,
+   "size": 0.09993795937692203,
    "sources": [
     {
      "building": "Scriptorium",
@@ -2008,17 +2008,17 @@
       "leather"
      ],
      "inputs": {
-      "parchment": 1,
-      "ink": 0.4165,
-      "leather": 0.4041
+      "parchment": 0.1744,
+      "ink": 0.218,
+      "leather": 0.1395
      },
-     "work": 1.3553
+     "work": 0.0943
     }
    ]
   },
   "tomes": {
-   "value": 5.513,
-   "size": 2.2983856677524432,
+   "value": 0.201,
+   "size": 0.08398694957409082,
    "sources": [
     {
      "building": "Scriptorium",
@@ -2028,17 +2028,17 @@
       "holy water"
      ],
      "inputs": {
-      "books": 0.4348,
-      "magic scrolls": 0.6218,
-      "holy water": 0.3505
+      "books": 0.2364,
+      "magic scrolls": 0.1832,
+      "holy water": 0.1524
      },
-     "work": 2.2985
+     "work": 0.0862
     }
    ]
   },
   "jewelry": {
-   "value": 5.513,
-   "size": 3.0611904555314537,
+   "value": 0.201,
+   "size": 0.11186114325052443,
    "sources": [
     {
      "building": "Atelier",
@@ -2047,16 +2047,16 @@
       "runestones"
      ],
      "inputs": {
-      "gems": 0.2364,
-      "runestones": 0.9262
+      "gems": 0.1892,
+      "runestones": 0.2082
      },
-     "work": 3.0614
+     "work": 0.1214
     }
    ]
   },
   "games": {
-   "value": 0.379,
-   "size": 0.24269949999999998,
+   "value": 0.201,
+   "size": 0.12891996759622942,
    "sources": [
     {
      "building": "Atelier",
@@ -2065,16 +2065,16 @@
       "wood"
      ],
      "inputs": {
-      "parchment": 0.2,
-      "wood": 0.16
+      "parchment": 0.25,
+      "wood": 0.168
      },
-     "work": 0.2427
+     "work": 0.1172
     }
    ]
   },
   "rugs": {
-   "value": 1.239,
-   "size": 0.9443011904761904,
+   "value": 0.201,
+   "size": 0.1534761519002731,
    "sources": [
     {
      "building": "Atelier",
@@ -2084,13 +2084,13 @@
      "inputs": {
       "wool": 0.2381
      },
-     "work": 0.9443
+     "work": 0.1535
     }
    ]
   },
   "figurines": {
-   "value": 2.664,
-   "size": 1.6083169811320754,
+   "value": 0.201,
+   "size": 0.12162261093983907,
    "sources": [
     {
      "building": "Atelier",
@@ -2099,16 +2099,16 @@
       "dye"
      ],
      "inputs": {
-      "stone": 1,
-      "dye": 0.2453
+      "stone": 0.1208,
+      "dye": 0.2085
      },
-     "work": 1.6311
+     "work": 0.1351
     }
    ]
   },
   "art": {
-   "value": 1.239,
-   "size": 0.7277183486238532,
+   "value": 0.201,
+   "size": 0.11827519962956827,
    "sources": [
     {
      "building": "Atelier",
@@ -2117,16 +2117,16 @@
       "ink"
      ],
      "inputs": {
-      "parchment": 0.5997,
-      "ink": 0.2294
+      "parchment": 0.2294,
+      "ink": 0.2867
      },
-     "work": 0.7277
+     "work": 0.0975
     }
    ]
   },
   "fine art": {
-   "value": 5.513,
-   "size": 2.565834181818182,
+   "value": 0.201,
+   "size": 0.0937599764336214,
    "sources": [
     {
      "building": "Atelier",
@@ -2136,17 +2136,17 @@
       "oil"
      ],
      "inputs": {
-      "velvet": 0.4139,
-      "dye": 0.3913,
-      "oil": 1
+      "velvet": 0.2,
+      "dye": 0.1607,
+      "oil": 0.1236
      },
-     "work": 2.9884
+     "work": 0.1039
     }
    ]
   },
   "pottery": {
-   "value": 1.239,
-   "size": 0.9915162499999999,
+   "value": 0.201,
+   "size": 0.16114995949528677,
    "sources": [
     {
      "building": "Atelier",
@@ -2154,17 +2154,17 @@
       "clay"
      ],
      "inputs": {
-      "clay": 0.6537
+      "clay": 0.21
      },
-     "work": 0.9915
+     "work": 0.1591
     }
    ]
   }
  },
  "itemValueWp": [
   0.68,
-  2.23,
-  18.72,
-  125.16
+  2.18,
+  17.82,
+  122.91
  ]
 }

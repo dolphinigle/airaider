@@ -64,7 +64,7 @@ describe('embassyView (the Embassy page)', () => {
     expect(said(0)).toBe('Their quests and requests');
     expect(said(2)).toBe('Gift: medium quest loot · More of their quests');
     expect(r.steps[2]!.gives[0]!.tip).toBe('A medium quest\'s loot, worth about 720 gold: about every 8 weeks here, sooner the more favour you hold.'); // D-1103 point 1239
-    expect(r.steps.map(x => Math.round(x.gift))).toEqual([0, 0, 9, 12, 19, 25, 39, 46]); // the decay's worth less the unit share
+    expect(r.steps.map(x => Math.round(x.gift))).toEqual([0, 0, 9, 12, 18, 24, 39, 46]); // the decay's worth less the unit share (D-1103 points 1348-1355: 160's decay 38, was 19 / 25)
     expect(said(1)).toMatch(/^2½★ (recruit|captive) · Blueprint: Elf search$/);
     expect(r.steps[1]!.gives[0]!.tip).toMatch(/every 10½ weeks/);
     expect(said(7)).toMatch(/4★ (recruit|captive) · Blueprint: Library T5/);

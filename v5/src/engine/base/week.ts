@@ -23,8 +23,8 @@ import { claimRungs, manpowerAt, rungsPaid, rungsReached } from './ladder';
 import { uniqueBonus } from './bonus';
 import { TORTURE, mpText, syncIdle, weekControlShare } from './manpower';
 import { moodletMorale } from '../relations/moodlets';
-import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
-export { needItems };
+import { LIFT_NODE, NEED_OF, OWN_NODE, PRISON, WORK_ORDER, goodValue, inputUnits, isDread, itemDrawShare, itemPoints, rationDraw, isPrestigeBuilding, isProduction, needItems, startItems, treeOf, unitWork, type NeedItem, type NodeDef } from './tree';
+export { needItems, startItems };
 
 const EPS = 1e-9;
 const add = (m: Record<string, number>, k: string, n: number): void => { m[k] = (m[k] ?? 0) + n; };
@@ -361,7 +361,7 @@ export const isConsumed = (good: string): boolean => !P.base.durableGoods.includ
  */
 export function rationItems(s: GameState, need: string): NeedItem[] {
   if (s.base.buildings[NEED_BUILDING[need as keyof typeof NEED_BUILDING]]) return servedItems(s, need);
-  return isBasic(need) && rationUnlocked(s, need) ? needItems(need).filter(i => i.tier === 1) : [];
+  return isBasic(need) && rationUnlocked(s, need) ? startItems(need) : [];
 }
 /**
  * D-0450: why a merc's good cannot be switched off (null: it can): it is the last consumed good the merc has ticked among one of
@@ -479,7 +479,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
         if (need === 'Quarters' && !u.thrall) for (const i of needItems(need).filter((x, k, all) => x.tier >= 2 && x.node && all.findIndex(y => y.tier === x.tier && y.node) === k /* point 982: two fixed items a tier, the first opens the picks */ && (activeNodes(s, nb!)[x.node] ?? 0) > 0 && (activeNodes(s, nb!)[OWN_NODE(x.tier)] ?? 0) > 0)) // point 959: and its own comforts bought
           for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
             items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1, label: g[0]!.toUpperCase() + g.slice(1) });
-      } else for (const i of needItems(need).filter(x => x.tier === 1 && x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1, label: i.label });
+      } else for (const i of startItems(need).filter(x => x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1, label: i.label });
       out.push({ unit: u, need, items, mult: drainMult(s, need) * needsMult(s), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }

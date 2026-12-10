@@ -8,7 +8,7 @@ import { renderScreen } from '../src/cli/screen';
 import type { Command, GameEvent, GameState, Merc } from '../src/engine/types';
 import { applyRosterCommand } from '../src/engine/roster';
 
-/** Seed 5 on the Food tab with a tier-2 Mess Hall serving Meat beside vegetables (rations.test's set-up). */
+/** Seed 5 on the Food tab with a tier-2 Mess Hall serving Meat beside vegetables and fruit (rations.test's set-up). */
 function food(): GameState {
   const s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
   const b = makeBuilding('Mess Hall'), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
@@ -23,6 +23,8 @@ const ok = (s: GameState, cmd: Command): GameState => {
   return r.state;
 };
 const mode = (good: string, m: 'everyone' | 'nobody' | 'custom'): Command => ({ t: 'accessMode', need: 'Food', good, mode: m });
+/** food() with Food's second ration good, fruit (D-1103 point 1356), on Nobody: vegetables and meat are each merc's two Food goods. */
+const noFruit = (): GameState => ok(food(), mode('fruit', 'nobody'));
 /** A new merc joining: a copy of one with a fresh id, put on the roster and housed (as the hire does). */
 function join(s: GameState): Merc {
   const m: Merc = { ...JSON.parse(JSON.stringify(s.roster.mercs[0]!)), id: `u${s.nextId++}`, name: 'Newcomer' };
@@ -47,7 +49,7 @@ describe('D-1189: Everyone / Nobody / Custom per good', () => {
     expect(s.base.goodAccess).toBeUndefined(); // Everyone is the default: nothing stored
   });
   it('Nobody respects the floor: a merc\'s last Food good stays on, named in the view and the event', () => {
-    let s = food();
+    let s = noFruit();
     s = ok(s, mode('vegetables', 'nobody'));
     const r = step(s, mode('meat', 'nobody'));
     expect(r.events.filter(e => e.t === 'error')).toEqual([]);
@@ -74,7 +76,7 @@ describe('D-1189: Everyone / Nobody / Custom per good', () => {
     expect(renderScreen(n, choices(n))).toMatch(/meat: CUSTOM \(0\/\d+ draw it\) · new recruits go without/);
   });
   it('a single tick turns Everyone or Nobody into Custom, new recruits as the mode had them', () => {
-    let s = food();
+    let s = noFruit();
     const m = s.roster.mercs[1]!;
     s = ok(s, { t: 'access', unit: m.id, good: 'meat', on: false });
     expect(goodAccess(s, false, 'meat')).toEqual({ mode: 'custom', recruits: true });
@@ -87,7 +89,7 @@ describe('D-1189: Everyone / Nobody / Custom per good', () => {
     expect(goodAccess(s, false, 'vegetables')).toEqual({ mode: 'custom', recruits: false });
   });
   it('a unit that joins takes the defaults: Nobody and Custom-no switch it off, Everyone and Custom-yes leave it on', () => {
-    let s = food();
+    let s = noFruit();
     s = ok(s, mode('vegetables', 'nobody'));
     s = ok(s, mode('meat', 'custom'));
     let a = join(s);

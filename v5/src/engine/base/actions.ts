@@ -21,7 +21,7 @@ import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
-import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
+import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { workBlock, workFits } from './manpower';
 import { LIFT_NODE, PORTIONS_NAME, PRISON, TOGGLE_LIFT, buildTier as nodeBuildTier, isDread, itemDrawShare, itemPoints, placeBuyName } from './tree';
@@ -40,7 +40,7 @@ import { decorName } from '../data/decor';
 const jobHint = (name: string): string => {
   const j = JOBS[name]?.[0], need = NEED_OF[name];
   // a need building names what it serves first (E-0039 playtest r3: the Tavern stood idle until a water yield was bought)
-  const t1 = need ? needItems(need).filter(i => i.tier === 1) : [];
+  const t1 = need ? startItems(need) : [];
   const serves = t1.length ? `; serves ${need}: ${t1.map(i => (i.goods.length ? `${i.label} (${i.goods.join('/')})` : `${i.label} (no goods)`)).join(', ')}` : '';
   return `${madeHint(name)}${j ? `; Job ${j.name}${j.skill ? ` (${j.skill})` : ''}` : ''}${serves}`;
 };

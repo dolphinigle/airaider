@@ -57,19 +57,19 @@ describe('tier steps: +10% each, T2 to T4, each bought in the tier before (D-107
 });
 
 describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', () => {
-  it('a step is a tier: net 25 / 37.5 / 50% (D-1238; was 25 / 35 / 45), shown at twice that; a toggle starts at its own tier\'s step', () => {
+  it('a step is a tier: net 25 / 35 / 45% (D-1103 point 1348 undid D-1238\'s 25 / 37.5 / 50), shown at twice that; a toggle starts at its own tier\'s step', () => {
     expect([2, 3, 4].map(toggleNet)).toEqual(P.base.toggleNet);
-    expect(P.base.toggleNet.map(x => Math.round(x * 1000) / 10)).toEqual([25, 37.5, 50]); // D-1103 point 711; D-1238: the relics' cut moved into the toggles
-    expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([50, 75, 100]);
+    expect(P.base.toggleNet.map(x => Math.round(x * 1000) / 10)).toEqual([25, 35, 45]); // D-1103 point 711; point 1348: back to 25 / 35 / 45 (D-1238 had moved the relics' cut into the toggles)
+    expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([50, 70, 90]);
     expect(toggleText({ consumes: ['water'] }, 2)).toBe('+50% effectiveness, costs water worth 25% of its work before effectiveness'); // D-1103 point 711
     const s = rich();
-    buy(s, 'Farm', 't2', 't3', 't4', 'toggle:Fertilizing', 'toggle:Straw Hats', 'toggle:Steel Ploughs');
+    buy(s, 'Farm', 't2', 't3', 't4', 'toggle:Fertilizing', 'toggle:Pesticides', 'toggle:Steel Ploughs');
     const b = s.base.buildings.Farm!, act = activeNodes(s, b), node = (id: string) => treeOf('Farm').find(n => n.id === id)!;
     expect(toggleCap(act)).toBe(0);
-    expect(['toggle:Fertilizing', 'toggle:Straw Hats', 'toggle:Steel Ploughs'].map(id => toggleLevel(b, node(id), act))).toEqual([2, 3, 4]);
-    // each running at its own tier's step: 50 + 75 + 100 shown (D-1238) (D-1103 point 711), on top of the three steps
-    for (const g of ['fertilizer', 'hats', 'steel tools']) s.stock[g] = 1e4; // D-1136: the Farm's toggles are the page's (Fertilizing, Straw Hats, Steel Ploughs)
-    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5 + 0.75 + 1);
+    expect(['toggle:Fertilizing', 'toggle:Pesticides', 'toggle:Steel Ploughs'].map(id => toggleLevel(b, node(id), act))).toEqual([2, 3, 4]);
+    // each running at its own tier's step: 50 + 70 + 90 shown (D-1103 points 711, 1348), on top of the three steps
+    for (const g of ['fertilizer', 'poison', 'steel tools']) s.stock[g] = 1e4; // D-1136: the Farm's toggles are the page's (Fertilizing, Pesticides, Steel Ploughs; D-1103 point 1356: Pesticides was Straw Hats)
+    expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5 + 0.7 + 0.9);
   });
   it('the supplies upgrade of a tier unlocks that step on every switched-on good of the building; − and + move a step; past the cap is refused', () => {
     const s = rich();
@@ -142,9 +142,10 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
 describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only', () => {
   const outs = (name: string): [string, number, string[]][] => treeOf(name).filter(n => n.kind === 'toggle' && !n.item).map(n => [n.label, n.tier, n.consumes ?? []]);
   it('Morale and Captive buildings (the Torture Chamber aside; the Inn and the Captive Market have none, point 1069), the Arsenal, the Forge and the Warehouse have no output toggle; every production building has some, from tier 2', () => {
-    // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's candles, books and mail are Quarters need items, no output toggle
+    // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's toggles are Quarters need items, no output toggle;
+    // point 1356: Plank bunks is Quarters' second T1 item, a T1 purchase
     expect(outs('Dormitory')).toEqual([]);
-    expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual(expect.arrayContaining([['Candlelit rooms', 2], ['Bookshelves', 3], ['Armour stands', 4]]));
+    expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual([['Plank bunks', 1], ['Furniture', 2], ['Cushions', 3], ['Bookshelves', 3], ['Luxury furniture', 4], ['Armour stands', 4]]);
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
       if (name === 'Captive Market' || name === 'Inn') { expect(outs(name), name).toEqual([]); continue; } // D-1103 point 1069: no toggles

@@ -15,7 +15,7 @@ import { TRAINING, stallSelling, recordFirstMade, overWork, holdOrder, relicMenu
 import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
-import { needItems } from '../base/tree';
+import { needItems, startItems } from '../base/tree';
 import { unmetShown } from './unmet';
 export { unmetShown } from './unmet';
 import type { SkillName } from '../data/content';
@@ -578,7 +578,7 @@ export function rationView(s: GameState, expected: WeekPreview | null = previewW
   // (shown once its building stands or it is in stock or moving; red only once served, as point 758's unmet needs)
   return NEEDS.flatMap(need => {
     const basic = (BASIC_NEEDS as readonly string[]).includes(need), served = (basic && rationUnlocked(s, need)) || !!s.base.buildings[NEED_BUILDING[need]];
-    const items = served ? rationItems(s, need) : needItems(need).filter(i => i.tier === 1);
+    const items = served ? rationItems(s, need) : startItems(need);
     const goods = [...new Set(items.flatMap(i => i.goods))].filter(g => isConsumed(g) || !basic);
     const stock = goods.reduce((a, g) => a + (s.stock[g] ?? 0), 0), change = goods.reduce((a, g) => a + (net.get(g) ?? 0), 0);
     if (!basic && !served && stock <= 1e-9 && Math.abs(change) <= 1e-9) return [];

@@ -169,24 +169,6 @@
    ]
   },
   {
-   "name": "honey",
-   "tier": 2,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Pasture",
-     "gathered": true,
-     "recipes": [
-      [
-       "flowers"
-      ]
-     ],
-     "note": "beehives by the flower beds",
-     "flagged": false
-    }
-   ]
-  },
-  {
    "name": "fertilizer",
    "tier": 2,
    "raw": true,
@@ -572,7 +554,7 @@
        "coal"
       ]
      ],
-     "note": "sand and ash in the furnace: the fine vessel; a T3 building material (moved from the Smithy ; from the Laboratory)",
+     "note": "sand and ash in the furnace: the fine vessel; a T3 building material",
      "flagged": false
     }
    ]
@@ -626,7 +608,7 @@
        "hides"
       ]
      ],
-     "note": "tanned hides: T1",
+     "note": "tanned hides",
      "flagged": false
     }
    ]
@@ -672,7 +654,7 @@
   },
   {
    "name": "hats",
-   "tier": 2,
+   "tier": 1,
    "raw": false,
    "sources": [
     {
@@ -686,7 +668,7 @@
        "wool"
       ]
      ],
-     "note": "straw or felt",
+     "note": "straw (grain, T1) or felt (wool, from T2)",
      "flagged": false
     }
    ]
@@ -825,7 +807,7 @@
        "dye"
       ]
      ],
-     "note": "dyed and buckled: boots two tiers up (the v5 recipe)",
+     "note": "dyed and buckled: boots two tiers up",
      "flagged": false
     }
    ]
@@ -964,7 +946,7 @@
        "buckles"
       ]
      ],
-     "note": "steel plate and rings over a padded linen coat, buckled on (renamed from mail:)",
+     "note": "steel plate and rings over a padded linen coat, buckled on",
      "flagged": false
     }
    ]
@@ -1084,7 +1066,7 @@
        "fertilizer"
       ]
      ],
-     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs (moved from the Workshop ; from the Laboratory)",
+     "note": "black powder in a clay pot, its saltpetre from manure beds: fireworks, blasting and battle bombs",
      "flagged": false
     }
    ]
@@ -1128,7 +1110,7 @@
        "salve"
       ]
      ],
-     "note": "a rich cream: milk and honey in salve and oil, no still (moved from the Alchemy Lab)",
+     "note": "a rich cream: milk and honey in salve and oil, no still",
      "flagged": false
     }
    ]
@@ -1308,7 +1290,7 @@
        "moonshine"
       ]
      ],
-     "note": "nightshade or toadstool steeped in moonshine (moved from the Alchemy Lab:)",
+     "note": "nightshade or toadstool steeped in moonshine",
      "flagged": false
     }
    ]
@@ -1735,8 +1717,26 @@
    ]
   },
   {
-   "name": "charms",
+   "name": "honey",
    "tier": 1,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Shrine",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers"
+      ]
+     ],
+     "note": "the temple's beehives",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "charms",
+   "tier": 2,
    "raw": false,
    "sources": [
     {
@@ -1877,7 +1877,7 @@
        "mana"
       ]
      ],
-     "note": "a spell inked with mana (mana:)",
+     "note": "a spell inked with mana",
      "flagged": false
     }
    ]
@@ -2056,7 +2056,7 @@
        "runestones"
       ]
      ],
-     "note": "gems set in carved runestone (moved from the Smithy ; runestones:)",
+     "note": "gems set in carved runestone",
      "flagged": false
     }
    ]
@@ -2093,7 +2093,7 @@
        "wool"
       ]
      ],
-     "note": "woven wall and floor rugs: decor, from the Tailor",
+     "note": "woven wall and floor rugs: decor",
      "flagged": false
     }
    ]
@@ -2169,7 +2169,7 @@
        "clay"
       ]
      ],
-     "note": "fired jugs, jars and pots (moved from the Workshop:)",
+     "note": "fired jugs, jars and pots",
      "flagged": false
     }
    ]
@@ -2185,10 +2185,10 @@
     ]
    },
    {
-    "tier": 2,
-    "label": "Soup",
+    "tier": 1,
+    "label": "Fruit",
     "goods": [
-     "soup"
+     "fruit"
     ]
    },
    {
@@ -2257,7 +2257,7 @@
     ]
    },
    {
-    "tier": 2,
+    "tier": 1,
     "label": "Milk",
     "goods": [
      "milk"
@@ -2329,17 +2329,17 @@
     ]
    },
    {
-    "tier": 2,
-    "label": "Very hot bath",
+    "tier": 1,
+    "label": "Salt scrub",
     "goods": [
-     "coal"
+     "salt"
     ]
    },
    {
     "tier": 2,
-    "label": "Bath oil",
+    "label": "Very hot bath",
     "goods": [
-     "oil"
+     "coal"
     ]
    },
    {
@@ -2401,6 +2401,13 @@
     ]
    },
    {
+    "tier": 1,
+    "label": "Hats",
+    "goods": [
+     "hats"
+    ]
+   },
+   {
     "tier": 2,
     "label": "Basic clothes",
     "goods": [
@@ -2412,13 +2419,6 @@
     "label": "Boots",
     "goods": [
      "boots"
-    ]
-   },
-   {
-    "tier": 2,
-    "label": "Hats",
-    "goods": [
-     "hats"
     ]
    },
    {
@@ -2473,7 +2473,7 @@
     ]
    },
    {
-    "tier": 2,
+    "tier": 1,
     "label": "Bandages",
     "goods": [
      "bandages"
@@ -2488,9 +2488,9 @@
    },
    {
     "tier": 2,
-    "label": "Splints",
+    "label": "Candles",
     "goods": [
-     "planks"
+     "candles"
     ]
    },
    {
@@ -2545,7 +2545,7 @@
     ]
    },
    {
-    "tier": 2,
+    "tier": 1,
     "label": "Games",
     "goods": [
      "games"
@@ -2617,17 +2617,17 @@
     ]
    },
    {
-    "tier": 2,
-    "label": "Furniture",
+    "tier": 1,
+    "label": "Plank bunks",
     "goods": [
-     "furniture"
+     "planks"
     ]
    },
    {
     "tier": 2,
-    "label": "Candlelit rooms",
+    "label": "Furniture",
     "goods": [
-     "candles"
+     "furniture"
     ]
    },
    {
@@ -2892,9 +2892,9 @@
    },
    {
     "tier": 2,
-    "label": "Bandages",
+    "label": "Sleeping rugs",
     "goods": [
-     "bandages"
+     "rugs"
     ]
    },
    {
@@ -2941,9 +2941,9 @@
    },
    {
     "tier": 4,
-    "label": "Balm for the lash",
+    "label": "Cooling compresses",
     "goods": [
-     "lotions"
+     "frost essence"
     ]
    },
    {
@@ -3219,8 +3219,8 @@
   {
    "building": "Farm",
    "tier": 3,
-   "label": "Straw Hats",
-   "good": "hats"
+   "label": "Pesticides",
+   "good": "poison"
   },
   {
    "building": "Farm",
@@ -3429,8 +3429,8 @@
   {
    "building": "Shrine",
    "tier": 2,
-   "label": "Honey Offerings",
-   "good": "honey"
+   "label": "Prayer Scrolls",
+   "good": "parchment"
   },
   {
    "building": "Shrine",
@@ -3718,7 +3718,7 @@
  "categories": [
   {
    "name": "Prestige",
-   "note": "One Job slot each (made the Colosseum's 1 as well). Ten buildings for the 9 Prestige staff at Lv 21: a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
+   "note": "One Job slot each. Ten buildings for the 9 Prestige staff at Lv 21: a merc company leaves out the Colosseum (thralls only), a thrall company the Guild Hall (mercs only), and either fills the other nine. A unique soft-capped bonus, about 20% of the building's Prestige. Building any Prestige building opens Prestige and the research tree, even unstaffed: each scenario owns its first one at the start and guarantees its Job's skill; the default company's is the Library, and Lore."
   },
   {
    "name": "Gatherers",
@@ -3734,7 +3734,7 @@
   },
   {
    "name": "Captives",
-   "note": "The thrall rework: the Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier)."
+   "note": "The Prison houses captives and thralls; the Torture Chamber's Thrall masters give Control against the thralls' summed Defiance; three thrall needs, Food, Discipline and Wellbeing, each with one core building (2 / 4 / 4 / 4 goods a tier)."
   },
   {
    "name": "Quest and other",
@@ -4262,10 +4262,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Straw Hats",
+     "name": "Pesticides",
      "tier": 3,
      "consumes": [
-      "hats"
+      "poison"
      ]
     },
     {
@@ -4317,12 +4317,6 @@
      "name": "wool",
      "tier": 2,
      "good": "wool"
-    },
-    {
-     "kind": "yield",
-     "name": "honey",
-     "tier": 2,
-     "good": "honey"
     },
     {
      "kind": "yield",
@@ -4698,6 +4692,12 @@
     },
     {
      "kind": "yield",
+     "name": "hats",
+     "tier": 1,
+     "good": "hats"
+    },
+    {
+     "kind": "yield",
      "name": "basic clothes",
      "tier": 2,
      "good": "basic clothes"
@@ -4707,12 +4707,6 @@
      "name": "boots",
      "tier": 2,
      "good": "boots"
-    },
-    {
-     "kind": "yield",
-     "name": "hats",
-     "tier": 2,
-     "good": "hats"
     },
     {
      "kind": "toggle",
@@ -5160,7 +5154,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The drinks moved to the Brewery."
+   "note": ""
   },
   {
    "category": "Workshops",
@@ -5250,7 +5244,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "New: the moonshiner and bootlegger."
+   "note": "The moonshiner and bootlegger."
   },
   {
    "category": "Workshops",
@@ -5266,12 +5260,18 @@
    ],
    "base": {
     "goods": [
-     "charms"
+     "honey"
     ],
     "text": ""
    },
    "opens": 1,
    "upgrades": [
+    {
+     "kind": "yield",
+     "name": "charms",
+     "tier": 2,
+     "good": "charms"
+    },
     {
      "kind": "yield",
      "name": "candles",
@@ -5280,10 +5280,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Honey Offerings",
+     "name": "Prayer Scrolls",
      "tier": 2,
      "consumes": [
-      "honey"
+      "parchment"
      ]
     },
     {
@@ -5322,7 +5322,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Opens at T1."
+   "note": "Opens at T1. Its T1 good is honey, from its bees; charms come at T2."
   },
   {
    "category": "Workshops",
@@ -5406,7 +5406,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The Laboratory renamed. Opens at T1 like every production building: mana, runestones, magic scrolls and every element's essence. Any Magic merc, whatever its element, makes every essence here."
+   "note": "Opens at T1 like every production building: mana, runestones, magic scrolls and every element's essence. Any Magic merc, whatever its element, makes every essence here."
   },
   {
    "category": "Workshops",
@@ -5472,7 +5472,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "New."
+   "note": ""
   },
   {
    "category": "Workshops",
@@ -5556,7 +5556,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "New."
+   "note": ""
   },
   {
    "category": "Morale",
@@ -5572,20 +5572,13 @@
    ],
    "base": {
     "goods": [
-     "vegetables"
+     "vegetables",
+     "fruit"
     ],
     "text": ""
    },
    "opens": null,
    "upgrades": [
-    {
-     "kind": "toggle",
-     "name": "Soup",
-     "tier": 2,
-     "consumes": [
-      "soup"
-     ]
-    },
     {
      "kind": "toggle",
      "name": "Meal",
@@ -5677,7 +5670,7 @@
     {
      "kind": "toggle",
      "name": "Milk",
-     "tier": 2,
+     "tier": 1,
      "consumes": [
       "milk"
      ]
@@ -5772,18 +5765,18 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Very hot bath",
-     "tier": 2,
+     "name": "Salt scrub",
+     "tier": 1,
      "consumes": [
-      "coal"
+      "salt"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Bath oil",
+     "name": "Very hot bath",
      "tier": 2,
      "consumes": [
-      "oil"
+      "coal"
      ]
     },
     {
@@ -5868,6 +5861,14 @@
    "upgrades": [
     {
      "kind": "toggle",
+     "name": "Hats",
+     "tier": 1,
+     "consumes": [
+      "hats"
+     ]
+    },
+    {
+     "kind": "toggle",
      "name": "Basic clothes",
      "tier": 2,
      "consumes": [
@@ -5880,14 +5881,6 @@
      "tier": 2,
      "consumes": [
       "boots"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Hats",
-     "tier": 2,
-     "consumes": [
-      "hats"
      ]
     },
     {
@@ -5969,17 +5962,17 @@
    "opens": null,
    "upgrades": [
     {
-     "kind": "special",
-     "name": "Patient beds",
-     "tier": 1
-    },
-    {
      "kind": "toggle",
      "name": "Bandages",
-     "tier": 2,
+     "tier": 1,
      "consumes": [
       "bandages"
      ]
+    },
+    {
+     "kind": "special",
+     "name": "Patient beds",
+     "tier": 1
     },
     {
      "kind": "toggle",
@@ -5991,10 +5984,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Splints",
+     "name": "Candles",
      "tier": 2,
      "consumes": [
-      "planks"
+      "candles"
      ]
     },
     {
@@ -6072,7 +6065,7 @@
     {
      "kind": "toggle",
      "name": "Games",
-     "tier": 2,
+     "tier": 1,
      "consumes": [
       "games"
      ]
@@ -6166,6 +6159,14 @@
    "opens": null,
    "upgrades": [
     {
+     "kind": "toggle",
+     "name": "Plank bunks",
+     "tier": 1,
+     "consumes": [
+      "planks"
+     ]
+    },
+    {
      "kind": "special",
      "name": "Rooms up to 10",
      "tier": 1
@@ -6176,14 +6177,6 @@
      "tier": 2,
      "consumes": [
       "furniture"
-     ]
-    },
-    {
-     "kind": "toggle",
-     "name": "Candlelit rooms",
-     "tier": 2,
-     "consumes": [
-      "candles"
      ]
     },
     {
@@ -6235,7 +6228,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Serves Quarters: a need building with Effectiveness and tier steps, its rooms kept (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 1 good of its own (2 until), picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
+   "note": "Serves Quarters: a need building with Effectiveness and tier steps, and its rooms (no room relics; a merc holds its relic itself). Each room adds 1 to the fort's max mercs and holds no Prestige. At T2-T4 each merc also wants 1 good of its own, picked once by the game's AI from that tier's pool (the Chains tab), optional extras."
   },
   {
    "category": "Captives",
@@ -6578,10 +6571,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Bandages",
+     "name": "Sleeping rugs",
      "tier": 2,
      "consumes": [
-      "bandages"
+      "rugs"
      ]
     },
     {
@@ -6634,10 +6627,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Balm for the lash",
+     "name": "Cooling compresses",
      "tier": 4,
      "consumes": [
-      "lotions"
+      "frost essence"
      ]
     },
     {
@@ -6658,7 +6651,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The thralls' Wellbeing, served with nobody in it. A captive becomes a thrall or a merc in its own Training Pit lesson (the Warden, its Captive place and the Interrogation Room went with that)."
+   "note": "The thralls' Wellbeing, served with nobody in it. A captive becomes a thrall or a merc in its own Training Pit lesson."
   },
   {
    "category": "Captives",
@@ -6700,7 +6693,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity. The Trafficker moved from Negotiation to Leadership."
+   "note": "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity."
   },
   {
    "category": "Captives",
@@ -6926,7 +6919,7 @@
    "opens": null,
    "upgrades": [],
    "prestigeBonus": "",
-   "note": "staffless like the Warehouse: building it opens the Relic menu, its Effectiveness (1 + 10% a tier step) multiplies every held relic's mods; the orbs drop once it stands. Was the Inn for relics."
+   "note": "staffless like the Warehouse: building it opens the Relic menu, its Effectiveness (1 + 10% a tier step) multiplies every held relic's mods; the orbs drop once it stands."
   },
   {
    "category": "Quest and other",
@@ -7032,7 +7025,7 @@
    "opens": null,
    "upgrades": [],
    "prestigeBonus": "",
-   "note": "No Job, no toggles, no Effectiveness. Goods only, in any amount (FT-049): each Market tier opens that tier's goods, listed by the production building that makes them. Selling relics and thralls always works."
+   "note": "No Job, no toggles, no Effectiveness. Goods only, in any amount (FT-049): each stall upgrade opens one goods family's tier (Food and Drink, Materials, Cloth and Remedies, Arts and Rites). Selling relics and thralls always works."
   },
   {
    "category": "Quest and other",

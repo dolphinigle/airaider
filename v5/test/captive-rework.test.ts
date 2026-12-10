@@ -12,8 +12,8 @@ import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
 
 describe('the skill XP table (D-1094 point 30, D-1096 point 43; captives.md section 1)', () => {
-  it('XP to reach a level = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 620; from the Lv 20 soft cap each bar 3x (D-1103 point 1319: Lv 21 1,288 + 3 x 194 = 1,870); each bar the step between', () => {
-    expect([6, 11, 16, 20, 21].map(skillXpTo)).toEqual([36, 240, 620, 1288, 1870]);
+  it('XP to reach a level = w(L) x 10 x (WP(L) - WP(1)): Lv 6 36, Lv 11 240, Lv 16 604; from the Lv 20 soft cap each bar 3x (D-1103 point 1319: Lv 21 1,279 + 3 x 205 = 1,894); each bar the step between', () => {
+    expect([6, 11, 16, 20, 21].map(skillXpTo)).toEqual([36, 240, 604, 1279, 1894]); // D-1103 points 1348-1355 (the paper re-derived, applied): was 620 / 1288 / 1870
     expect([20, 21, 22].map(skillXpNeed)).toEqual([3, 9, 27].map(k => k * skillXpNeed(19))); // 100, 300, 900, 2700
     expect(skillXpTo(1)).toBe(0);
     for (let L = 1; L < 30; L++) expect(skillXpNeed(L)).toBe(skillXpTo(L + 1) - skillXpTo(L));

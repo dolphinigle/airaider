@@ -78,7 +78,7 @@ describe('D-1063: the buildings', () => {
 
 describe('D-1063: Control and Defiance', () => {
   it('Defiance reads the earned level (the placeholder key-table row), never the Terror-capped one', () => {
-    for (const [L, d] of [[1, 1], [6, 3.85], [11, 9], [16, 18.7], [21, 38.5]] as const) expect(defianceOf({ level: L })).toBeCloseTo(d);
+    for (const [L, d] of [[1, 1], [6, 3.85], [11, 9], [16, 18.27], [21, 38.5]] as const) expect(defianceOf({ level: L })).toBeCloseTo(d); // Lv 16 18.27 (D-1103 points 1348-1355's smooth macro rows; was 18.7)
     const s = game(), [t] = thralls(s, 1, 11);
     t!.moraleLevel = 2;
     expect(defianceSum(s)).toBeCloseTo(9);
