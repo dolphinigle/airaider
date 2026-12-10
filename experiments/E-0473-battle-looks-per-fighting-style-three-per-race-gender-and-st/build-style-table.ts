@@ -282,13 +282,27 @@ for (const race of RACES) for (const gender of GENDERS) {
     }));
     const { picked } = matchPersonas(legal, profiles, a => byTemperament[a.temperament]!);
     const aliases = new Map(legal.map((a, i) => [a.name, picked[i]]));
-    const people = slot.entries.map((_, i) => legal.filter((_, j) => picked[j] === i).map(a => a.name));
     assert.equal(new Set(slot.entries.map(e => e.id)).size, 6, `${table}/${slot.key}: duplicate IDs`);
     const authored = slot.entries.filter(e => e.seedName && e.styleLook);
     for (const field of ['seedName', 'silhouette', 'action']) {
       assert.equal(new Set(authored.map(e => e[field])).size, authored.length, `${table}/${slot.key}: duplicate ${field}`);
     }
-    assert(people.every(personas => personas.length), `${table}/${slot.key}: an unused look`);
+    assert(slot.entries.every((_, i) => picked.includes(i)), `${table}/${slot.key}: an unused look`);
+    // Approved playtest art extends the six authored options without rebalancing their concepts.
+    const approved = Object.entries(looks).filter(([, entry]) => entry.designerApproved &&
+      entry.race === race && entry.gender === gender && entry.skill === slot.skill && entry.style === slot.style);
+    for (const [id, entry] of approved) {
+      assert(!slot.entries.some(e => e.id === id), `${id}: approved look already occupies a base slot`);
+      const index = slot.entries.length;
+      assert(index < 10, `${table}/${slot.key}: assignment digits support at most ten looks`);
+      assert(entry.archetypes?.length, `${id}: missing approved archetypes`);
+      for (const name of entry.archetypes) {
+        assert(aliases.has(name), `${id}: ineligible approved archetype ${name}`);
+        aliases.set(name, index);
+      }
+      slot.entries.push({ id, ...entry });
+    }
+    const people = slot.entries.map((_, i) => legal.filter(a => aliases.get(a.name) === i).map(a => a.name));
     (compact[table][slug(slot.skill)] ??= {})[slot.style] = [
       slot.entries.map(e => e.id),
       names.map(n => aliases.get(n) ?? '-').join(''),

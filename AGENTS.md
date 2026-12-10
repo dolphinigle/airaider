@@ -104,6 +104,8 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 - **Check what the designer will see:** test the exact copy that goes on the page, not its source, against every rule the designer has set, in code and include its relevant views in the asset's one combined cheap-vision read (D-1251). The page's framing is part of that copy: an image is shown at its own edges, with nothing around it that the eye reads as part of the image. Every number in a spec traces to a record or the designer's words; anything Claude or an agent chose is flagged as such before it is built.
 
 ## Art rules (designer)
+
+When the designer selects art from a live playthrough for the shared game, preserve the exact selected art and spec as an additional compatible option, keep the original sources, and add its written look/concept to `v6/tools/merc-looks/looks.json` and `v5/src/unitart/data/pools.json` for future inspiration (D-1103 point 1369). Keep existing options.
 Unit art is hot but SFW: adults only, never childlike or petite; a bulge is fine; torn clothes only in the hurt pose, and hurt poses are sexy-SFW (men's tops burst open, women's rips stay off the bust and hips). No furry women (cat, wolf and dragon girls are human-skinned with ears, tails or horns); catkin and wolfkin men are furry, dragonkin men scaled. Hotness over variety. The game ships on Steam: keep art at full resolution. Detail: `experiments/E-0041-…/prompt.mjs`, `units.mjs` and README.
 
 ## Layout

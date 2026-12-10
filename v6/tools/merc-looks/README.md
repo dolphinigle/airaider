@@ -4,6 +4,8 @@
 
 Combat uses `style-mapping.json` to share six slots per race, gender and fighting style within the unit's actual combat class. Each style row stores the six concept IDs, the current archetype assignment digits and the original three-slot assignment digits. A null ID points to the style's stock set. Pending art can show a compatible installed look from the same style. The archived E-0450 combat rows and E-0473 concepts keep their source identities.
 
+Designer-approved playtest art can extend a style beyond its six generated options. Keep its concept in `looks.json` with `designerApproved: true`, `sixLook: false`, its race, gender, skill and style, and the eligible `archetypes`. The builder retains that concept, appends its ID after the six options and assigns those archetypes to it. Existing option IDs and original fallback assignments remain intact. Also add its written look to the live inspiration pool in `v5/src/unitart/data/pools.json`, and retain the exact source art and approval record when publishing the installed set.
+
 Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts`. The builder retains all six IDs and stored work choices. E-0487's tracked face corrections distinguish reused facial identities while retaining their original complexion, fur or scale colors. Specific visual affinities match eligible archetypes to suitable concepts. The current preparation renderer selects building-work motion and equipment handling from the authored kit.
 
 ## Produce one new look

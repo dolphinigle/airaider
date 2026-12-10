@@ -8,6 +8,13 @@ import { mercSheetOf } from '../src/web/stage/assets';
 
 vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
   default: {
+    'wolfkin-man/two-handed-heavy-7': {
+      base: 'img/units/shared/wolfkin-man/two-handed-heavy-7',
+      cm: 192,
+      drawnCm: 192,
+      canvas: 'v3',
+      source: 'playtest:Blidger Rowanpelt',
+    },
     'wolfkin-man/ranged-6': {
       base: 'img/units/shared/wolfkin-man/ranged-6',
       cm: 192,
@@ -41,6 +48,21 @@ const thrower = { ...unit, traits: [...unit.traits, style('Throwing', 'Ranged')]
 const SHARED = 'img/units/shared/wolfkin-man/ranged-6';
 
 describe('an installed shared merc look', () => {
+  it('selects approved playtest art appended beyond the original six style options', () => {
+    const base = 'img/units/shared/wolfkin-man/two-handed-heavy-7';
+    for (const archetype of ['cool guy', 'born leader']) {
+      const captain: ArtUnit = { ...unit,
+        skills: { Melee: { star: 5, level: 1, xp: 0 } },
+        traits: [...unit.traits, style('Two-handed heavy', 'Melee')],
+        archetypes: [archetype],
+      };
+      expect(sharedLookId(captain)).toBe('wolfkin-man/two-handed-heavy-7');
+      expect(artBase(captain)).toBe(base);
+      expect(mercFace(captain, 'happy')).toBe(`${base}-face-happy.webp`);
+      expect(mercSheetOf(captain)).toMatchObject({ base, drawnCm: 192 });
+      expect(setBaseOf(captain, () => false)).toBe('img/units/wolfkin-man/two-handed-heavy');
+    }
+  });
   it('uses the canonical primary and one base for poses, faces, scale and effects', () => {
     expect(sharedLookId(thrower)).toBe('wolfkin-man/throwing-6');
     expect(artBase(thrower)).toBe(SHARED);

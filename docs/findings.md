@@ -250,6 +250,7 @@ Rules:
 - **Checking the actual depiction preserves identity when complexion metadata is missing.** E-0487 corrected 124 repeated face briefs using their original skin clauses, fur markings or scale coloration, verified two identical rebuilds, and used a separate final-prompt reader to resolve equipment and ground-contact ambiguities before any redraw. (E-0487)
 - **Stage soundtrack batches outside the watched game tree.** Incremental live mastering repeatedly invalidated Vite; isolated mastering and playback checks allowed one final media/catalog publish. (E-0489)
 - **A replacement hold cue must pass duration and live playback checks.** Happy Ukulele replaced the rejected Perigrine Grandeur at 96.10 seconds; the first candidate Dobro Mashup was only 17.21 seconds and was held out. (E-0490)
+- **Designer-picked live art can extend shared styles without discarding existing looks.** Retaining exact exports, the written concept and the live inspiration row makes the approved grey-wolf captain available both as art and as a future writing reference; the builder preserves the seventh option. (E-0491)
 
 ## Doesn't work
 
