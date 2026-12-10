@@ -929,8 +929,9 @@ innRows: [
     goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
     // D-1103 point 1294: the goods the Market sells from the start, before the company makes them (the designer: "only water and vegetables
     // (because they cause mercs to leave if unfulfilled), and wood (partly because building materila)"; "which ones unlcok from start will be
-    // depending on the scenario btw": a scenario sets its own)
-    stallBasics: ['water', 'vegetables', 'wood'] as string[],
+    // depending on the scenario btw": a scenario sets its own); point 1357: hides ("hides should be a buyable good from start too since its
+    // needed for certain early upgrades"), and stone ("yes stone should also be added")
+    stallBasics: ['water', 'vegetables', 'wood', 'hides', 'stone'] as string[],
     tierStart: [1, 7, 12, 17], // balance-numbers.md "quests": the level each tier starts at (TIER_START): a quest's materials are its level's tier's (D-1054)
     // D-1097 points 13, 14: half a card's value is gold, the other half a loot pull (P.loot; engine/loot): the drop slots, their kinds and the
     // discount (D-1088) are gone

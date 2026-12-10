@@ -18,7 +18,7 @@ import { tally } from '../util';
 import { materialUnits, prestigeCovers, prestigeFree } from './rules';
 import { MARKET, STALL_FAMILIES, familyGoods, goodFamily, goodValue, stallGold, type Cost } from './tree';
 
-/** Point 1294: the goods on the stall from the start (P.quest.stallBasics: water and vegetables, whose lack makes mercs leave, and wood;
+/** Point 1294: the goods on the stall from the start (P.quest.stallBasics: water and vegetables, whose lack makes mercs leave, and wood; hides and stone, point 1357, for the early upgrades;
  *  "linen and herbs should not appear from start"; a scenario may set its own). */
 export const STALL_BASICS: readonly string[] = P.quest.stallBasics;
 /** A goods tier is open: the Market stands at that tier or higher. */
