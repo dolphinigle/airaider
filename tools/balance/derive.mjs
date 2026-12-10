@@ -1049,6 +1049,9 @@ function deriveOnce(C) {
       if (p0 != null) for (let j = 1; j <= n; j++) { const x = p0 + ((p1 - p0) * j) / (n + 1); if (rec && (recruitK < 0 || Math.abs(x - recHeld) < Math.abs(exact[recruitK] - recHeld))) recruitK = exact.length; exact.push(x); isMain.push(false); }
       exact.push(p1); isMain.push(true);
     }
+    // D-1103 point 1365 (the designer: "move the +1 manpower limit to 18 from 12. the first one is wonky its fine"): the first +1 is on the
+    // first recruit's rung (one main rung, its prize the recruit), and the rung it leaves is a sub rung
+    if (recruitK > 0 && isMain[0]) { isMain[0] = false; isMain[recruitK] = true; }
     const tableMains = isMain.filter(Boolean).length;
     // D-1103 point 1360 (the designer: "there is another +1 manpower and another +1 manpower for total 40. its reserved for T5. can you just
     // put it on some future prestige (thats not attainable yet, its fine), e.g., around 4800 and 6000"): main rungs past the table at
@@ -1560,7 +1563,7 @@ function deriveOnce(C) {
   { const Lad = C.P.prestige.ladder, end = D.reach[T.MAX_LEVEL - 1];
     // D-1103 point 1358: the prizes on the main rungs (each +1 of the limit), rung 0 the first; the n-th prize after it prizes[n % 3]
     // D-1103 point 1362: rung 0 is a main rung like the rest; the first recruit is its own rung (pr.recruitRung), counted as the first unit ticket
-    const main = k => (pr.rungs[k]?.[1] ?? 0) > 0, before = k => pr.rungs.slice(0, k).filter((r, j) => main(j)).length;
+    const main = k => (pr.rungs[k]?.[1] ?? 0) > 0, before = k => pr.rungs.slice(0, k).filter((r, j) => main(j) && j !== pr.recruitRung).length; // point 1365: the recruit's rung, a main rung, deals none of the cycle
     const lvAt = t => LEVELS.filter(L => D.reach[L - 1] <= t + 1e-9).at(-1);
     // D-1099 points 23, 25: past the first recruitTickets unit tickets a recruit prize is a lootbox worth a week of progress where it lands
     // (the row's progress x WP_TO_GOLD at the level the paper reaches the rung), its star by that level's tier row (1★ Lv 1, 2★ 6, 3★ 11, 4★ 16, 5★ 21)

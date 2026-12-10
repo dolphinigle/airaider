@@ -55,10 +55,11 @@ export const isMainRung = (k: number): boolean => k < P.prestige.ladder.rungs.le
 /** D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
  *  week 3-4"): the first recruit's own rung, a sub rung by its manpower; it and the main rungs pay prizes. */
 export const isRecruitRung = (k: number): boolean => k === P.prestige.ladder.recruitRung;
-/** How many main rungs come before rung k: the next prize's place in P.prestige.ladder.prizes. */
+/** How many main rungs come before rung k, the first recruit's aside (D-1103 point 1365: it carries the first +1 but deals none of the
+ *  cycle): the next prize's place in P.prestige.ladder.prizes. */
 function prizesBefore(k: number): number {
   let n = 0;
-  for (let j = 0; j < k; j++) if (isMainRung(j)) n++;
+  for (let j = 0; j < k; j++) if (isMainRung(j) && !isRecruitRung(j)) n++;
   return n;
 }
 
@@ -111,7 +112,7 @@ function rungBase(k: number): Rung {
 export function firstRelicRung(): number {
   const L = P.prestige.ladder;
   if (!L.prizes.includes('relic')) return -1;
-  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
+  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && !isRecruitRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
   return -1;
 }
 

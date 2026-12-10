@@ -497,15 +497,15 @@ export const P = {
       // rung 1) at the new unit (x 10 / 31, prestige.buildingPerW), 0.4 manpower a rung (D-0847). D-1103 points 1052, 1053: at most +1 a rung, a
       // rung's units spread evenly over the rungs since the last one (the first rungs' run on to the next): derive.mjs spaceManpower
       rungs: [
-        [12, 1], [15, 0], [18, 0], [21, 0], [24, 1], [28, 0], [32, 0], [36, 1], [40, 0], [44, 0],
+        [12, 0], [15, 0], [18, 1], [21, 0], [24, 1], [28, 0], [32, 0], [36, 1], [40, 0], [44, 0],
         [49, 1], [54, 0], [60, 0], [66, 1], [72, 0], [78, 0], [84, 1], [91, 0], [98, 0], [105, 1],
         [113, 0], [122, 0], [131, 1], [140, 0], [149, 0], [158, 1], [169, 0], [180, 0], [192, 1], [204, 0],
         [216, 0], [228, 1], [243, 0], [258, 0], [273, 1], [290, 0], [307, 0], [324, 1], [341, 0], [360, 0],
         [379, 1], [401, 0], [423, 0], [445, 1], [467, 0], [491, 0], [515, 1], [541, 0], [568, 0], [595, 1],
         [624, 0], [653, 0], [682, 1], [715, 0], [750, 0], [785, 1], [821, 0], [858, 0], [895, 1], [938, 0],
-        [982, 0], [1026, 1], [1074, 0], [1122, 0], [1170, 1], [1225, 0], [1281, 0], [1337, 1], [1399, 0], [1462, 0],
+        [982, 0], [1026, 1], [1073, 0], [1121, 0], [1170, 1], [1225, 0], [1281, 0], [1337, 1], [1399, 0], [1462, 0],
         [1525, 1], [1594, 0], [1663, 0], [1733, 1], [1813, 0], [1893, 0], [1973, 1], [2063, 0], [2154, 0], [2245, 1],
-        [2345, 0], [2445, 0], [2546, 1], [2658, 0], [2770, 0], [2882, 1], [3002, 0], [3124, 0], [3246, 1], [3377, 0],
+        [2345, 0], [2445, 0], [2546, 1], [2658, 0], [2770, 0], [2882, 1], [3003, 0], [3124, 0], [3246, 1], [3377, 0],
         [3508, 0], [3639, 1], [3779, 0], [3919, 0], [4059, 1], [4205, 0], [4353, 0], [4501, 1], [4650, 0], [4800, 1],
         [5200, 0], [5600, 0], [6000, 1], [6400, 0],
       ] as [number, number][],
@@ -520,10 +520,10 @@ export const P = {
       // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
       // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
       // agent 4 (paper), each pegged to the economy where the paper reaches that rung
-      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 14, at: 73, star: 2, worth: 69 }, { after: 41, at: 407, star: 3, worth: 311 }, { after: 68, at: 1419, star: 4, worth: 740 }, { after: 102, at: 4721, star: 5, worth: 2936 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
+      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 14, at: 73, star: 2, worth: 69 }, { after: 41, at: 407, star: 3, worth: 311 }, { after: 68, at: 1419, star: 4, worth: 739 }, { after: 102, at: 4721, star: 5, worth: 2935 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
-      prizeBoxes: [[7, 1, 46], [16, 2, 69], [25, 2, 200], [34, 2, 227], [43, 3, 311], [52, 3, 465], [61, 3, 560], [70, 4, 740], [79, 4, 1646], [88, 4, 2236], [97, 4, 2580]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
+      prizeBoxes: [[10, 1, 57], [19, 2, 69], [28, 2, 200], [37, 2, 267], [46, 3, 311], [55, 3, 505], [64, 3, 640], [73, 4, 739], [82, 4, 1925], [91, 4, 2235], [99, 5, 2935]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
       // D-1103 point 333 (the designer: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution
       // is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that"): every consumable rung's reward,
       // [rung, reward]: 'item:kind[:form][:star]' (the loot table's spelling; a specific Skill XP item's skill drawn from the rung's own
@@ -543,22 +543,22 @@ export const P = {
       // again (worth 216 each, the same value); the 88 from named-skill and random-skill Skill XP stay boxes, so no named skill's XP is left
       // D-1103 point 1278 (2026-12-09): re-placed on the 155-rung ladder (116 consumable rungs) by the same rules and levels, E-0406 rescale.mts: 16 any-skill Skill XP, 33 boxes, 20 reroll and 4 exalt orbs (2★ before rung 26)
       rewards: [
-        [1, 'item:heal:1'], [3, 'item:heal:1'], [5, 'box:1:37'], [6, 'item:heal:1.5'], [8, 'box:1:49'], [9, 'item:reroll:2'],
-        [11, 'item:skillXp:generic:1'], [12, 'item:heal:1.5'], [14, 'box:1:37'], [15, 'item:reroll:2'], [17, 'box:2:49'], [18, 'item:skillXp:generic:1'],
-        [20, 'item:heal:2'], [21, 'item:heal:2'], [22, 'item:raise:generic:2'], [23, 'item:heal:2.5'], [24, 'item:reroll:2'], [26, 'box:2:37'],
-        [27, 'box:2:49'], [29, 'item:heal:2.5'], [30, 'item:reroll:2'], [31, 'item:raise:best:2.5'], [32, 'item:skillXp:generic:1'], [33, 'box:2:37'],
-        [35, 'item:exalt:2.5'], [36, 'item:heal:3'], [37, 'item:raise:generic:2.5'], [38, 'box:2:49'], [39, 'item:skillXp:generic:1'], [41, 'item:heal:3'],
-        [42, 'item:reroll:2.5'], [43, 'item:raise:best:3'], [44, 'box:3:37'], [45, 'box:3:49'], [46, 'item:attrTrade'], [47, 'item:heal:3.5'],
-        [48, 'item:reroll:3'], [49, 'item:raise:generic:3'], [50, 'item:skillXp:generic:1'], [51, 'box:3:37'], [52, 'item:rerollAttack'], [53, 'item:reroll:3'],
-        [54, 'box:3:49'], [55, 'item:raise:best:3.5'], [56, 'item:skillXp:generic:1'], [57, 'item:reroll:3.5'], [58, 'item:raise:generic:3.5'], [59, 'box:3:37'],
-        [60, 'item:heal:3.5'], [61, 'item:attrTrade'], [62, 'box:3:49'], [63, 'item:exalt:3.5'], [64, 'item:raise:best:4'], [65, 'item:skillXp:generic:1'],
-        [66, 'box:3:37'], [67, 'item:rerollAttack'], [68, 'item:reroll:4'], [69, 'box:4:49'], [70, 'item:raise:generic:4'], [71, 'item:skillXp:generic:1'],
-        [72, 'item:reroll:4'], [73, 'item:annul'], [74, 'box:4:37'], [75, 'item:heal:4'], [76, 'item:raise:best:4.5'], [77, 'item:heal:4'],
-        [78, 'item:heal:4.5'], [79, 'item:addSkill:craft:1'], [80, 'box:4:49'], [81, 'item:reroll:4.5'], [82, 'item:raise:generic:4.5'], [83, 'item:skillXp:generic:1'],
-        [84, 'box:4:37'], [85, 'item:addSkill:martial:1'], [86, 'item:reroll:4.5'], [87, 'box:4:49'], [88, 'item:raise:best:5'], [88, 'item:addSkill:craft:3'],
-        [89, 'item:heal:4.5'], [90, 'item:skillXp:generic:1'], [91, 'item:attrTrade'], [92, 'item:exalt:5'], [93, 'box:4:37'], [94, 'item:raise:generic:5'],
-        [94, 'item:addSkill:martial:3'], [95, 'box:4:49'], [96, 'item:reroll:5'], [97, 'item:rerollAttack'], [97, 'item:annul'], [98, 'item:skillXp:generic:1'],
-        [100, 'item:heal:5'], [101, 'item:heal:5'], [103, 'box:5:37'],
+        [0, 'item:heal:1'], [1, 'box:1:37'], [3, 'item:heal:1'], [5, 'box:1:49'], [6, 'item:heal:1.5'], [8, 'item:reroll:2'],
+        [9, 'item:skillXp:generic:1'], [11, 'box:1:37'], [12, 'item:heal:1.5'], [14, 'item:reroll:2'], [15, 'box:2:49'], [17, 'item:skillXp:generic:1'],
+        [18, 'item:reroll:2'], [20, 'item:heal:2'], [21, 'item:heal:2'], [22, 'item:raise:generic:2'], [23, 'item:heal:2.5'], [24, 'box:2:37'],
+        [26, 'box:2:49'], [27, 'item:reroll:2'], [29, 'item:heal:2.5'], [30, 'item:skillXp:generic:1'], [31, 'item:raise:best:2.5'], [32, 'box:2:37'],
+        [33, 'item:exalt:2.5'], [35, 'box:2:49'], [36, 'item:heal:3'], [37, 'item:raise:generic:2.5'], [38, 'item:skillXp:generic:1'], [39, 'item:reroll:2.5'],
+        [41, 'item:heal:3'], [42, 'box:3:37'], [43, 'item:raise:best:3'], [44, 'box:3:49'], [45, 'item:reroll:3'], [46, 'item:attrTrade'],
+        [47, 'item:heal:3.5'], [48, 'item:skillXp:generic:1'], [49, 'item:raise:generic:3'], [50, 'box:3:37'], [51, 'item:reroll:3'], [52, 'item:rerollAttack'],
+        [53, 'box:3:49'], [54, 'item:skillXp:generic:1'], [55, 'item:raise:best:3.5'], [56, 'item:reroll:3.5'], [57, 'box:3:37'], [58, 'item:raise:generic:3.5'],
+        [59, 'box:3:49'], [60, 'item:heal:3.5'], [61, 'item:attrTrade'], [62, 'item:exalt:3.5'], [63, 'item:skillXp:generic:1'], [64, 'item:raise:best:4'],
+        [65, 'box:3:37'], [66, 'item:reroll:4'], [67, 'item:rerollAttack'], [68, 'box:3:49'], [69, 'item:skillXp:generic:1'], [70, 'item:raise:generic:4'],
+        [71, 'item:reroll:4'], [72, 'box:4:37'], [73, 'item:annul'], [74, 'box:4:49'], [75, 'item:heal:4'], [76, 'item:raise:best:4.5'],
+        [77, 'item:heal:4'], [78, 'item:heal:4.5'], [79, 'item:addSkill:craft:1'], [80, 'item:reroll:4.5'], [81, 'item:skillXp:generic:1'], [82, 'item:raise:generic:4.5'],
+        [83, 'box:4:37'], [84, 'item:reroll:4.5'], [85, 'item:addSkill:martial:1'], [86, 'box:4:49'], [87, 'item:skillXp:generic:1'], [88, 'item:raise:best:5'],
+        [88, 'item:addSkill:craft:3'], [89, 'item:heal:4.5'], [90, 'item:exalt:5'], [91, 'item:attrTrade'], [92, 'box:4:37'], [93, 'box:4:49'],
+        [94, 'item:raise:generic:5'], [94, 'item:addSkill:martial:3'], [95, 'item:reroll:5'], [96, 'item:skillXp:generic:1'], [97, 'item:rerollAttack'], [97, 'item:annul'],
+        [98, 'box:4:37'], [100, 'item:heal:5'], [101, 'item:heal:5'], [103, 'item:reroll:5'],
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
