@@ -252,6 +252,7 @@ Rules:
 - **A replacement hold cue must pass duration and live playback checks.** Happy Ukulele replaced the rejected Perigrine Grandeur at 96.10 seconds; the first candidate Dobro Mashup was only 17.21 seconds and was held out. (E-0490)
 - **Designer-picked live art can extend shared styles without discarding existing looks.** Retaining exact exports, the written concept and the live inspiration row makes the approved grey-wolf captain available both as art and as a future writing reference; the builder preserves the seventh option. (E-0491)
 - **A finite 100-merc corrected combat cohort used three displayed weekly percentage points account-wide with one combined Luna sprite read.** E-0488 attempted 100 looks and published 41; 59 retained holds show that source and sprite yield, not only subscription usage, needs attention. Meter 91 to 88 percent remaining in the same weekly reset window; this is not isolated image billing. (E-0488)
+- **Native splash alpha 254 can be recovered without redrawing by deriving only its 254-to-255 alpha ceiling.** Four first-read recoveries retained every original PNG and export; two published and two stayed anchor holds. Exact libwebp encoding preserves even hidden RGB when Pillow ignores exact mode; decode and full gate checks precede the single combined Luna read. (E-0492)
 
 ## Doesn't work
 

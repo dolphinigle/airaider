@@ -28,6 +28,16 @@ Started 2026-12-10 20:04:10 UTC (December 11 03:04 Jakarta) in `airaider-e0492-p
 
 Status: `python3 experiments/E-0492-overnight-corrected-combat-merc-production-and-retained-sour/overnight.py status`. Code-only retained-source investigation is separate from fresh drawing. Preliminary E-0488 hold breakdown:32 native layout/alpha gates,3 delivered splash-alpha gates,2 native source holds,10 combined visual/scale holds,12 response/anchor validation holds. These are held classifications, not proof all pictures need regeneration.
 
+## Recovery and publication status
+
+The frozen production and in-flight checkpoint passed their first real publication: dragonkin-woman/unorthodox-melee-2, media10145cc94c8546cae2e8408cc6a778389ca5742b, registrya4b07db2f5fd2142e50234b0071b7ce94a1b803b. Checkpoints publish first pass promptly, then16new rows or30minutes, and flush when the bound production invocation ends.
+
+Read `recovery-report.md` for the full59-hold source audit. The proven derived alpha-only export fix published old westerner-man/draconic-2 (registrybd8f75ff/mediaa4bc1c85) and new northerner-woman/throwing-3 (registryab1e5e40/mediad3c54331), no new drawings. Two old archive alpha recoveries remain held on first-read attack anchors. `airaider-e0492-alpha-recovery-v2.service` watches only the frozen current cohort and runs one first combined review for eligible source-only alpha repairs. It uses exact libwebp encoding to preserve hidden RGB too; v1 stopped before a read and remains archived. All original sources and receipts remain untouched.
+
+A separate single-pose Rest B repair pilot for easterner-woman/unorthodox-ranged-3 is active under `airaider-e0492-targeted-pilot-v2.service`. Offline byte-preservation/code tests passed; actual image/review outcome is pending. Only one targeted edit and one combined sprite read are allowed for this pilot. No19-candidate expansion has launched.
+
+The first-attempt native result remains held after a separate recovery succeeds. Actual usable counts must join the installed registry against the frozen selected IDs rather than counting original result markers alone.
+
 ## Verdict
 
 Pending production and retained-source recovery. Report actual created, held and installed counts and account-wide usage, with source art retained for later checks.
