@@ -67,6 +67,18 @@ def compare(a, b):
     }
 
 
+def write_template(output, image):
+    data = BytesIO()
+    image.save(data, format='PNG', optimize=True)
+    if not output.exists() or output.read_bytes() != data.getvalue():
+        # A prepared work directory may be holding the old template by hardlink.
+        with NamedTemporaryFile(dir=HERE, delete=False) as temp:
+            temp.write(data.getvalue())
+        staged = Path(temp.name)
+        staged.chmod(0o664)
+        staged.replace(output)
+
+
 def build():
     source = np.asarray(Image.open(V76).convert('RGBA'))
     assert source.shape == (504, 640, 4)
@@ -94,15 +106,14 @@ def build():
     assert not np.any(ready[..., 3][:, :4]) and not np.any(ready[..., 3][:, -4:])
 
     output = HERE / 't-v76-idle.png'
-    data = BytesIO()
-    Image.fromarray(variant).save(data, format='PNG', optimize=True)
-    if not output.exists() or output.read_bytes() != data.getvalue():
-        # A prepared work directory may be holding the old template by hardlink.
-        with NamedTemporaryFile(dir=HERE, delete=False) as temp:
-            temp.write(data.getvalue())
-        staged = Path(temp.name)
-        staged.chmod(0o664)
-        staged.replace(output)
+    idle_template = Image.fromarray(variant)
+    write_template(output, idle_template)
+
+    # E-0483: keep both idle stand-ins and all separator geometry exactly.
+    magenta = Image.new('RGBA', idle_template.size, '#ff00ff')
+    magenta.alpha_composite(idle_template)
+    write_template(HERE / 't-v76-idle-mag.png',
+                   magenta.convert('RGB').resize((1280, 1008), Image.NEAREST))
     audit = {
         'source_sha256': hashlib.sha256(V76.read_bytes()).hexdigest(),
         'source_idle': old, 'offline_idle': new,

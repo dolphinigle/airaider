@@ -22,7 +22,11 @@ Findings cross-check. E-0437 restricts the ink line to sprite art. E-0462 establ
 
 ## Result
 
-The offline prompt had frozen an older live prompt with the ink line in both calls, transparent sprites and short painted attack effects. E-0473 also selected Haiku for its checks. Pilot inputs, outcomes and the review Page will be recorded here.
+The offline prompt had frozen an older live prompt with the ink line in both calls, transparent sprites and short painted attack effects. E-0473 also selected Haiku for its checks. Fresh inputs now reuse the live renderer. Source sheets stay opaque and unchanged, and the live keyer supplies alpha to the existing cutter. The two-call wrapper selects the background for each role. Archived transparent sources remain readable. Explicit archival concise previews retain their recorded wording.
+
+All sixteen final prompts passed a zero-context Luna subscription read after correcting anatomical gear, crossbow handling and same-task work endpoints. Word counts are 645–737 for splash prompts and 1,438–1,514 for sprite sheets. Exact rendered prompts and the read are in `raw/`. Scoped TypeScript checking passed. The existing parity and pipeline tests passed 24 cases, including opaque keying to all fourteen frames. The template builder reproduces the full-size magenta guide and the source-key smoke check preserved cyan and original source bytes.
+
+The review Page is https://chatgpt.com/space/page_ef3f5bbca0608191a4770a2c23215b34. The gallery exporter keeps the wide attack at the same scale as other frames and supplies paired animation previews. Native generation and delivered-file reviews are in progress.
 
 ## Verdict
 

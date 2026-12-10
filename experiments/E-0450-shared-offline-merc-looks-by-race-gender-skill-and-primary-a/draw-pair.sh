@@ -8,13 +8,22 @@ flock -n 9 || exit 75
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
 
 valid_png() {
-    python3 - "$1" <<'PY'
+    python3 - "$1" "$2" <<'PY'
 from PIL import Image
 import sys
 try:
     with Image.open(sys.argv[1]) as image:
         image.load()
-        if image.format != 'PNG' or 'A' not in image.getbands():
+        if image.format != 'PNG':
+            raise ValueError('expected a native PNG')
+        if sys.argv[2] == 'false':
+            import numpy as np
+            rgba = np.asarray(image.convert('RGBA')).astype(np.int32)
+            magenta = ((rgba[..., :3] - [255, 0, 255]) ** 2).sum(-1) <= 60 ** 2
+            if rgba[..., 3].min() < 250 or magenta.mean() < .1:
+                raise ValueError('expected an opaque magenta canvas')
+            sys.exit(0)
+        if 'A' not in image.getbands():
             raise ValueError('no native PNG alpha channel')
         counts = image.getchannel('A').histogram()
         if sum(counts[:21]) < image.width * image.height * .1 or not sum(counts[250:]):
@@ -26,13 +35,17 @@ PY
 
 cd "$work"
 for part in splash sheet; do
+    transparent=true
+    if [[ "$part" = sheet ]] && [[ "$(tail -n 1 "$work/sheet-prompt.txt")" == *'#FF00FF'* ]]; then
+        transparent=false
+    fi
     if [[ -e "$work/$part.png" ]]; then
-        valid_png "$work/$part.png" || exit 65
+        valid_png "$work/$part.png" "$transparent" || exit 65
         continue
     fi
     candidate="$work/$part.candidate.png"
     if [[ -e "$candidate" ]]; then
-        valid_png "$candidate" || exit 65
+        valid_png "$candidate" "$transparent" || exit 65
         mv -T -- "$candidate" "$work/$part.png"
         continue
     fi
@@ -45,7 +58,7 @@ for part in splash sheet; do
     refs=()
     if [[ "$part" = sheet ]]; then refs=(--image "$work/template.png" --image "$work/splash.png"); fi
     brief=$(cat <<EOF
-Use the built-in Codex image tool once on the ChatGPT subscription. Read "$work/$part-prompt.txt" verbatim, including its ink and final transparent Background lines. Set transparent_background true. For a sheet, pass the attached template and splash in that order as absolute referenced_image_paths. Locate the generated PNG from output_hint. Hardlink its unmodified bytes to "$candidate" or copy if hardlinking fails. If the result is only image data, save those exact bytes there. Report the saved path or the exact provider error.
+Use the built-in Codex image tool once on the ChatGPT subscription. Read "$work/$part-prompt.txt" verbatim, including its final Background line. Set transparent_background $transparent. For a sheet, pass the attached template and splash in that order as absolute referenced_image_paths. Locate the generated PNG from output_hint. Hardlink its unmodified bytes to "$candidate" or copy if hardlinking fails. If the result is only image data, save those exact bytes there. Report the saved path or the exact provider error.
 EOF
 )
     date -Is >"$work/$part.attempt"
@@ -54,14 +67,14 @@ EOF
         -c 'model_reasoning_effort="low"' -c 'forced_login_method="chatgpt"' -c 'model_provider="openai"' \
         -s danger-full-access "${refs[@]}" -- "$brief" < /dev/null >"$work/$part-worker.txt" 2>"$work/$part-worker.log" || true
     if [[ -e "$candidate" ]]; then
-        valid_png "$candidate" || exit 65
+        valid_png "$candidate" "$transparent" || exit 65
         mv -T -- "$candidate" "$work/$part.png"
-    elif grep -Eiq 'usage limit|rate limit|usage_limit|rate_limit|quota exceeded|credits exhausted|too many requests' \
+    elif rg -iq 'usage limit|rate limit|usage_limit|rate_limit|quota exceeded|credits exhausted|too many requests' \
         "$work/$part-worker.txt" "$work/$part-worker.log"; then
         # The provider explicitly refused the request without producing an image.
         mv -T -- "$work/$part.attempt" "$work/$part.limit"
         exit 75
-    elif grep -Eiq 'moderation|content policy|safety refusal|blocked by.*policy' \
+    elif rg -iq 'moderation|content policy|safety refusal|blocked by.*policy' \
         "$work/$part-worker.txt" "$work/$part-worker.log"; then
         cp -- "$work/$part-worker.txt" "$work/$part.hold"
         [[ -s "$work/$part.hold" ]] || printf '%s\n' 'Provider moderation hold; see worker log.' >"$work/$part.hold"

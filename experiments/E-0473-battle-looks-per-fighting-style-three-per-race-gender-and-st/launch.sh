@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# E-0473: draw the fresh battle looks with E-0450's producer, every image check on Haiku. Second looks of every style go first, then
+# E-0473: draw the fresh battle looks with E-0450's producer, every image check on Luna. Second looks of every style go first, then
 # the thirds, so each style reaches two looks early. Skips looks already installed or holding a result. Runs in the user's service
 # manager so it outlives the chat; stop after the current step with: systemctl --user stop airaider-e0473
 #   launch.sh [--workers N] [--limit N]
@@ -31,6 +31,6 @@ fi
 [[ ${#ids[@]} -gt 0 ]] || { echo 'Nothing left to draw.'; exit 0; }
 echo "Drawing ${#ids[@]} looks with $workers workers."
 systemd-run --user --unit airaider-e0473 --collect --same-dir \
-  --setenv=AIRAIDER_VISION=haiku --setenv=PATH="$PATH" --setenv=HOME="$HOME" \
+  --setenv=AIRAIDER_VISION=luna --setenv=PATH="$PATH" --setenv=HOME="$HOME" \
   -p StandardOutput=append:"$here/raw/production.log" -p StandardError=append:"$here/raw/production.log" \
   python3 "$repo/experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/production.py" --workers "$workers" "${ids[@]}"

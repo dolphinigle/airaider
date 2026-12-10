@@ -1,26 +1,31 @@
-// E-0450. Render a look's authored ArtSpec into the subscription image tool's two inputs.
+// Render offline art with the live splash and sprite styles (E-0483).
 import { constants, copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { sheetPrompt, splashPrompt } from './offline-v5-prompts';
+import { sheetPrompt, splashPrompt } from '../../../v5/src/unitart/prompts';
+import { sheetPrompt as archivedSheetPrompt, splashPrompt as archivedSplashPrompt } from './offline-v5-prompts';
 
 const OFFLINE_TEMPLATE = fileURLToPath(new URL(
+  '../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/t-v76-idle-mag.png', import.meta.url,
+));
+
+const ARCHIVED_TEMPLATE = fileURLToPath(new URL(
   '../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/t-v76-idle.png', import.meta.url,
 ));
 
-function linkTemplate(path: string): void {
+function linkTemplate(path: string, template: string): void {
   if (existsSync(path)) {
-    if (!readFileSync(path).equals(readFileSync(OFFLINE_TEMPLATE))) {
+    if (!readFileSync(path).equals(readFileSync(template))) {
       throw new Error('Prepared work has a different template: ' + path);
     }
     return;
   }
   try {
-    linkSync(OFFLINE_TEMPLATE, path);
+    linkSync(template, path);
   } catch (error) {
     if ((error as NodeJS.ErrnoException).code !== 'EXDEV') throw error;
-    copyFileSync(OFFLINE_TEMPLATE, path, constants.COPYFILE_EXCL);
+    copyFileSync(template, path, constants.COPYFILE_EXCL);
   }
 }
 
@@ -77,33 +82,31 @@ function conciseSheet(spec: ArtSpec, ink: string): string {
 }
 
 export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet: string } {
-  const draft = sheetPrompt({ ...spec, gear: kitDescription(spec.gear) });
-  const splash = splashPrompt(spec);
+  // The explicit E-0450 comparison arm remains reproducible as an archival preview.
   if (spec._offlineSheetStyle === CONCISE_SHEET_STYLE) {
+    const draft = archivedSheetPrompt({ ...spec, gear: kitDescription(spec.gear) });
     const ink = draft.split('\n').find(line => line.startsWith('Ink and paint:'));
-    if (!ink) throw new Error('Missing approved ink instruction');
-    return { splash, sheet: conciseSheet(spec, ink) };
+    if (!ink) throw new Error('Missing archived ink instruction');
+    return { splash: archivedSplashPrompt(spec), sheet: conciseSheet(spec, ink) };
   }
+
   return {
-    splash,
-    sheet: draft
-      .replace('a rough layout guide', 'an exact layout guide')
+    splash: splashPrompt(spec).replace('; carrying empty hands', '; hands empty'),
+    sheet: sheetPrompt({ ...spec, gear: kitDescription(spec.gear) })
+      .replace('; carrying empty hands', '; hands empty')
+      .replace('the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it',
+        'the exact full-size 1280 by 1008 sprite layout: draw the sprites at the size and position of the stand-ins')
       .replace('the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite',
-        'a ready stance on the same planted feet: straighten the chest, lift and bend the near forearm toward the shoulder, and angle the familiar gear up within the cell')
-      .replace('the arms, hands and tool clearly moved from work A, not just the face',
-        'move one arm and the tool to a clearly different position readable at game size, keeping the same equipment')
-      .replace('the weapon carried as in idle', 'carrying the same kit low')
-      .replace('the weapon carried the same way', 'keeping the same low carry')
-      .replace(' The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines.', '')
-      .replace('The wind-up and the attack show at most a short burst just leaving the hand or weapon, well inside the cell, like the wide cell\'s stand-in burst; the game adds the big effects later.',
-        'Any attack effect is a short burst at the hand or tool, entirely within the cell.'),
+        'a ready stance on the same planted feet: straighten the chest, lift and bend the near forearm toward the shoulder, and angle any held gear up within the cell')
+      .replace('the weapon carried as in idle', 'keeping hands and any carried kit low')
+      .replace('the weapon carried the same way', 'keeping the same low carry'),
   };
 }
 
 export function writePrompts(spec: OfflinePromptSpec, dir: string): void {
   const prompts = offlinePrompts(spec);
   mkdirSync(dir, { recursive: true });
-  linkTemplate(resolve(dir, 'template.png'));
+  linkTemplate(resolve(dir, 'template.png'), spec._offlineSheetStyle ? ARCHIVED_TEMPLATE : OFFLINE_TEMPLATE);
   for (const [part, prompt] of Object.entries(prompts)) {
     writeFileSync(resolve(dir, `${part}-prompt.txt`), prompt + '\n');
     console.log(`${part}: ${prompt.split(/\s+/u).length} words`);

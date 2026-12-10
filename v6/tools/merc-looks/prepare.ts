@@ -51,7 +51,7 @@ type Concept = {
   archetypes?: string[];
 };
 
-type OfflineSpec = OfflinePromptSpec & { _offlinePoseDelivery?: 'webp-q95-v1'; _offlineSheetCohort?: string };
+type OfflineSpec = OfflinePromptSpec & { _offlinePoseDelivery: 'webp-q95-v1' };
 
 const PALETTE: [RegExp, string][] = [
   [/cream|white|chalk|ivory|parchment|oat|alabaster|linen|pearl|bone|oyster/i, '#e7dbbd'],
@@ -85,7 +85,7 @@ const STANCES: Record<string, readonly string[]> = {
 const WORK_START: Record<string, string> = {
   Nature: 'brings the sample low and opens the working hand well away from it',
   Athletics: 'starts in a low brace with bent knees and the training gear close to the torso',
-  Cooking: 'raises the working utensil above the food and keeps the supporting arm steady',
+  Cooking: 'steadies the food vessel and raises the utensil above it',
   Crafting: 'sets the piece at waist height and draws the working hand well out to the side',
   Tailoring: 'braces the cloth or leather and lifts the working hand away from the material',
   Mining: 'sets the sample or tool low and raises the other arm to shoulder height',
@@ -100,6 +100,27 @@ const WORK_START: Record<string, string> = {
   Doctor: 'holds the medical piece close and reaches outward to ready the working hand',
   Alchemy: 'sets the vessel below chest height and draws the working hand well above it',
   Survival: 'settles into a low stance and holds the outdoor kit apart before the action',
+};
+
+// Both endpoints act on the same workpiece. The splash gesture is independent.
+const WORK_END: Record<string, string> = {
+  Nature: 'bends closer and pinches the sample between the fingertips for inspection',
+  Athletics: 'straightens the front leg and shifts weight forward with the training gear extended',
+  Cooking: 'bends the utensil arm down across the body and dips the utensil into the food',
+  Crafting: 'steadies the piece and presses the working hand inward against it',
+  Tailoring: 'draws the working hand down into the braced material',
+  Mining: 'reaches the raised hand down to turn the sample or press the tool into it',
+  Artistry: 'brings the working hand across to play or shape the held piece',
+  Negotiation: 'extends the trading prop toward the right and brings the other elbow back',
+  Leadership: 'raises the signal gear and sweeps the free arm out in the direction of the signal',
+  Intimidation: 'straightens the back and thrusts the free palm forward',
+  Lore: 'brings the reading or marking hand down to a point on the record',
+  Smithing: 'brings the working tool down into contact with the braced material',
+  Roguery: 'reaches the working hand back across the torso to manipulate the held object',
+  'Animal Handling': 'moves the handling prop inward and extends the free hand low in front',
+  Doctor: 'brings the working hand in and presses it onto the held medical piece',
+  Alchemy: 'lowers the working hand to the vessel and turns the wrist over its mouth',
+  Survival: 'leans forward and brings the outdoor kit together at waist height',
 };
 
 function poseFor(look: Concept, slot: string, kit: string): PoseArchetype {
@@ -130,6 +151,8 @@ const STRIKES: Record<string, [string, string][]> = {
     ['side-on, one clawed hand drawn back by the ear, the fangs bared', 'a wide raking swipe to the right, the claws spread at full reach']],
   bow: [['side-on, the T raised and an arrow nocked, the string half drawn', 'the T at full draw and aimed level to the right, the arrow just loosed'],
     ['dropped onto one knee, an arrow nocked and the T lifted', 'kneeling, the T drawn to the cheek and aimed level to the right, the arrow just loosed']],
+  crossbow: [['feet braced, the loaded T held low in both hands and angled down', 'plants the front foot, shoulders the T and aims it level to the right'],
+    ['crouches with the loaded T close across the waist, eyes turned right', 'rises into a forward brace and extends the T level to the right']],
   gun: [['feet braced, the T brought up from the hip toward the shoulder in both hands', 'the T shouldered and aimed level to the right, the shot just leaving it'],
     ['dropped onto one knee, the T lifted toward the shoulder', 'kneeling, the T aimed level to the right, the shot just leaving it']],
   thrown: [['side-on, front foot forward, one piece of the T drawn back beside the ear, the free arm pointed right', 'a whipping overhand throw to the right off the front foot, the thrown piece just leaving the hand'],
@@ -148,6 +171,14 @@ function useKit(line: string, ranged: boolean, slung = false, named?: string): s
     .replace(/the weapon|the tool/g, `the ${tool}`)
     .replace(/the trade's small object|the trade's object|the finished piece of the trade/g, 'the small object from the kit');
 }
+
+const HANDS_ONLY: Record<string, string> = {
+  serious: 'bends both knees, leans forward with both hands low and fixes a sharp stare to the right',
+  hurt: 'rocks back onto one heel, one forearm up over the brow and the other arm thrown back for balance',
+  victory: 'steps forward and pumps a fist at shoulder height, free hand open low at the side',
+  leisure: 'tilts the head and balances a coin on the upturned near hand, opposite hand loose by the hip',
+  rest: 'slumps into a seated rest, forearms on the knees A: fingers relaxed and open / B: lifts one hand to rub the nape',
+};
 
 function combat(look: Concept) {
   const kit = look.kit.toLowerCase();
@@ -200,16 +231,21 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
   const kit = look.poseKit ?? (ranged ? (sling ? 'thrown' : 'bow') : 'tool');
   const fighter = look.styleLook ? primaryKit(look.kit) : undefined;
   const poses = Object.fromEntries(Object.keys(STANCES).map(slot => [slot, poseFor(look, slot, kit)]));
-  const line = (slot: string): string => useKit(poses[slot]!.line, ranged, slot === 'leisure' || slot === 'rest', fighter);
+  const anatomical = look.style === 'Natural weapons' || look.style === 'Beast form';
+  const handsOnly = anatomical || kit === 'unarmed';
+  const line = (slot: string): string => handsOnly
+    ? HANDS_ONLY[slot]!
+    : useKit(poses[slot]!.line, ranged, slot === 'leisure' || slot === 'rest', fighter)
+      .replace('kit secured at the hip', 'kit strapped close against the body');
   const [restPose, restA, restB] = line('rest').split(/ A: | \/ B: /);
   if (!restPose || !restA || !restB) throw new Error(`Invalid rest pair: ${poses.rest!.id}`);
   const mainTool = primaryKit(look.kit);
   const work = look.work
-    ? { trade: look.work.trade, pose: `stays planted with the ${mainTool} in clear view`, a: look.work.a, b: look.work.b }
+    ? { trade: look.work.trade, pose: 'keeps both feet planted and the working hands visible', a: look.work.a, b: look.work.b }
     : ranged
     ? { trade: 'Crafting', pose: 'stands with gear held at waist height', a: sling ? 'pulls the sling cord taut between hands' : 'draws the string back with bent elbows', b: sling ? 'raises one clay shot and cups it deep in the sling' : 'places a bright quarrel in the track with the free hand extended' }
-    : { trade: look.skill, pose: `stays planted with the ${mainTool} in clear view`, a: WORK_START[look.skill]!, b: look.action };
-  if (!work.a) throw new Error(`Missing trade motion: ${look.skill}`);
+    : { trade: look.skill, pose: `stays planted with the ${mainTool} in clear view`, a: WORK_START[look.skill]!, b: WORK_END[look.skill]! };
+  if (!work.a || !work.b) throw new Error(`Missing trade motion: ${look.skill}`);
   const temperament = TEMPERAMENTS[look.group] ?? [];
   const primary = ARCHETYPES.find(a => archetypes.includes(a.name) && temperament.includes(a.temperament))?.name ?? archetypes[0] ?? '';
   return {
@@ -219,7 +255,7 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
     face: look.appearance.replace(/^Striking adult features\. /, ''),
     details: 'mature adult, with the outfit clearly showing the specified silhouette',
     clothes: male && look.bulge === 'large' ? addBulge(look.clothes)[0] : look.clothes,
-    gear: look.kit, colors, persona: primary, personality: look.group.toLowerCase(), expression: look.face,
+    gear: anatomical ? 'empty hands' : look.kit, colors, persona: primary, personality: look.group.toLowerCase(), expression: look.face,
     height_cm: look.heightCm,
     faces: {
       neutral: look.face,
@@ -229,15 +265,17 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
     },
     poses: {
       splash: look.action,
-      idle: `a relaxed, confident stance with shoulders lowered, the near forearm down by the hip and the ${mainTool} held low`,
+      idle: 'a relaxed, confident stance with shoulders lowered, the near forearm down by the hip and any held gear carried low',
       ...(look.styleLook ? (() => {
-        const options = STRIKES[look.style === 'Natural weapons' ? 'claws' : kit] ?? STRIKES.melee!;
+        const options = STRIKES[look.style === 'Natural weapons' ? 'claws' : look.style === 'Crossbow' ? 'crossbow' : kit] ?? STRIKES.melee!;
         const [windup, attack] = options[createHash('sha256').update(look.name + '/strike').digest().readUInt32BE() % options.length]!;
         return { windup: look.windup ?? windup.replace(/\bT\b/g, fighter!), attack: look.attack ?? attack.replace(/\bT\b/g, fighter!) };
       })() : combat(look)),
       hurt: line('hurt').split(';')[0]!,
       victory: line('victory'),
-      serious: line('serious'),
+      serious: !handsOnly && ['tool-raised-guard', 'upright-guard-by-face'].includes(poses.serious!.id)
+        ? 'steps into a wide brace with bent knees and leans forward, both hands held low in front of the hips and eyes fixed to the right'
+        : line('serious'),
       leisure: line('leisure'),
       rest: { pose: restPose, a: restA, b: restB },
       work,
@@ -265,17 +303,9 @@ const preview = command === '--preview-concise';
 const id = preview ? argument : command;
 const experiment = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/', import.meta.url);
 const dir = preview && id ? fileURLToPath(new URL('raw/concise-sheet-preview/' + id + '/', experiment)) : argument;
-const pilots: string[] = JSON.parse(readFileSync(new URL('concise-sheet-pilots.json', experiment), 'utf8'));
-const blockPath = fileURLToPath(new URL('concise-sheet-block40.json', experiment));
-const block: { cohort: string; looks: { look: string; arm: 'concise' | 'standard' }[] } | undefined =
-  existsSync(blockPath) ? JSON.parse(readFileSync(blockPath, 'utf8')) : undefined;
-const allocation = block?.looks.find(row => row.look === id);
 if (preview) {
+  const pilots: string[] = JSON.parse(readFileSync(new URL('concise-sheet-pilots.json', experiment), 'utf8'));
   if (!id || !pilots.includes(id)) throw new Error('Choose a nominated concise preview ID');
-  const active = fileURLToPath(new URL('raw/draws/' + id + '/', experiment));
-  if (['template.png', 'spec.json', 'splash.attempt', 'sheet.attempt'].some(file => existsSync(resolve(active, file)))) {
-    throw new Error('Preserve the existing queued inputs for ' + id);
-  }
 }
 if (id === '--audit') {
   const designs = Object.entries(looks).filter(([, look]) => !look.legacyKey);
@@ -299,26 +329,17 @@ if (id === '--audit') {
   if (!look) throw new Error(`Unknown look ID: ${id}`);
   const directory = resolve(dir);
   mkdirSync(directory, { recursive: true });
-  const filename = resolve(directory, 'spec.json');
-  const existing = existsSync(filename) ? JSON.parse(readFileSync(filename, 'utf8')) as OfflineSpec : undefined;
-  const spec: OfflineSpec = specFor(id, look);
-  const delivery = existing ? existing._offlinePoseDelivery : 'webp-q95-v1';
-  if (delivery) spec._offlinePoseDelivery = delivery;
   const prepared = ['template.png', 'spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt']
     .every(file => existsSync(resolve(directory, file)));
-  if (!preview && (pilots.includes(id) || allocation) && prepared) {
+  if (prepared) {
     console.log('Existing prepared inputs retained for ' + id);
     process.exit(0);
   }
-  const hasSource = ['template.png', 'splash.png', 'sheet.png', 'splash.attempt', 'sheet.attempt']
-    .some(file => existsSync(resolve(directory, file)));
-  const fresh = !existing && !hasSource;
-  if (existing?._offlineSheetCohort) spec._offlineSheetCohort = existing._offlineSheetCohort;
-  if (fresh && allocation && block) spec._offlineSheetCohort = block.cohort;
-  if (preview || existing?._offlineSheetStyle === CONCISE_SHEET_STYLE ||
-      (fresh && (pilots.includes(id) || allocation?.arm === 'concise'))) {
-    spec._offlineSheetStyle = CONCISE_SHEET_STYLE;
+  if (['splash.png', 'sheet.png', 'splash.attempt', 'sheet.attempt'].some(file => existsSync(resolve(directory, file)))) {
+    throw new Error('Keep inputs and source art together in ' + directory);
   }
+  const spec: OfflineSpec = { ...specFor(id, look), _offlinePoseDelivery: 'webp-q95-v1' };
+  if (preview) spec._offlineSheetStyle = CONCISE_SHEET_STYLE;
   writePrompts(spec, directory);
   writeFileSync(resolve(directory, 'concept.json'), JSON.stringify({ id, ...look }, null, 2) + '\n');
 }

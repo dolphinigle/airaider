@@ -83,6 +83,24 @@ def source_image(path):
     return im, report
 
 
+def sheet_image(path):
+    with Image.open(path) as source:
+        rgba = np.asarray(source.convert('RGBA'))
+    if float((rgba[..., 3] <= 20).mean()) >= .1:
+        return source_image(path)
+    rgb = rgba[..., :3]
+    magenta = ((rgb.astype(np.int32) - [255, 0, 255]) ** 2).sum(-1) <= 60 ** 2
+    if rgba[..., 3].min() < 250 or magenta.mean() < .1:
+        raise ValueError(f'{path.name} needs a transparent or opaque magenta canvas')
+    keyer = importlib.util.spec_from_file_location('game_magenta_key', REPO / 'v5/server/unitart/magenta_key.py')
+    magenta_key = importlib.util.module_from_spec(keyer)
+    keyer.loader.exec_module(magenta_key)
+    keyed, info = magenta_key.key_sheet(rgb)
+    return keyed, {'source_alpha': [int(rgba[..., 3].min()), int(rgba[..., 3].max())],
+                   'transparent_percent': round(float((keyed[..., 3] <= 20).mean()) * 100, 2),
+                   'magenta_key': info}
+
+
 def guide_tone(im, chroma=25):
     red, green, blue, opacity = np.moveaxis(im.astype(np.int16), -1, 0)
     return (green - red > chroma) & (blue - red > chroma) & (opacity > 40)
@@ -301,11 +319,11 @@ def main():
         parser.error(f'Unknown offline pose delivery version: {pose_delivery}')
     try:
         splash, splash_alpha = source_image(directory / 'splash.png')
-        sheet, sheet_alpha = source_image(directory / 'sheet.png')
+        sheet, sheet_alpha = sheet_image(directory / 'sheet.png')
     except ValueError as error:
         parser.error(str(error))
     os.environ.pop('UNITART_READ', None)
-    os.environ.setdefault('AIRAIDER_VISION', 'luna')  # E-0473: haiku when the producer sets it
+    os.environ.setdefault('AIRAIDER_VISION', 'luna')
     sys.argv[:] = [str(cutter.origin), str(directory), str(spec['height_cm'])]
     if not args.vision:
         sys.argv.append('--no-ai')
