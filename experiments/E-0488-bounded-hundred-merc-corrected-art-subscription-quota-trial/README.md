@@ -37,3 +37,7 @@ Pending. Stop at the frozen 100 merc attempts or a provider/infrastructure stop,
 ## Publication
 
 The existing game-integration authorization remains active. Publish only passing exact reviewed deliveries through the installer and media-before-registry checkpoint workflow; hold rejected deliveries without rerolling. The 100-attempt cap includes held/failed mercs and does not mean 100 published mercs. The trial stages immutable sources before publication; previous canonical artwork and registry rows remain preserved. Existing broad E-0450 pause stays in place while the separately bounded E-0488 run operates.
+
+`airaider-e0488-finalizer.service` separately watches only trial invocation `e435d8295a73405581069a720734247c` and its frozen plan. `finalize.py` waits for terminal evidence, revalidates exact verified deliveries, publishes through the private registry and media-first checkpoint, then saves a second ending meter and `raw/e0487-v1/finalization.json`. It never starts generation or another cohort and has `Restart=no`. Publication failures are retained for recovery. The account meter measures all account activity during the interval, including coordination; it does not isolate image costs.
+
+The ordinary E-0484 selector does not yet scan E-0488 held sources. Before any later cohort, exclude these 100 IDs or extend receipt inventory to this versioned directory. Keep the old broad queue paused until that integration is complete.
