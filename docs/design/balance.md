@@ -1244,6 +1244,34 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 | Tier-1 items that reach it | 0 | 0 | 1 | 2 | 3 | 4 | 5 | 7 | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + | 7 + |
 <!-- balance:morale:end -->
 
+**The need items a merc has on, level by level** (D-1103 point 1347; tables.mjs `needs`): the walkthrough's merc. T1 counts the basic needs served (Entertainment and Quarters left, R36); from T2 a tier's items are the row's Morale goods a merc over the tier's item size, the lower tiers kept at the previous peak's (R123). The paper picks no goods past T1, only their count: which of a tier's options a merc has on is the player's choice (each gives 10 Morale per WP of goods). Lv 7 includes the T1 stock drawn there (the carry), so Lv 8 shows fewer. The designer: "show the table that shows the expected goods at each level", after "my mercs rn are around level 10. They have all T1 needs fulfilled, but T2 needs only two out of 21?"
+
+<!-- balance:needs:start -->
+| Lv | From week (weeks at it) | Morale goods a merc (WP a week) | Need items on a merc: T1 / T2 / T3 / T4 | New items this level | Staff service a merc (Morale) | Morale a merc gets → the next level needs |
+|---|---|---|---|---|---|---|
+| 1 | 0 (1) | 1.14 | 1 / – / – / – | 1 | 0 | 1.9 → 0 |
+| 2 | 1 (2) | 1.14 | 2 / – / – / – | 1 | 0 | 5.7 → 3 |
+| 3 | 3 (4) | 1.52 | 3 / – / – / – | 1 | 0 | 9.5 → 6 |
+| 4 | 7 (13.9) | 1.52 | 4 / – / – / – | 1 | 0 | 13.3 → 9 |
+| 5 | 21 (13.9) | 1.90 | 5 / – / – / – | 1 | 0 | 19.0 → 13 |
+| 6 | 35 (13.9) | 1.90 | 5 / – / – / – | 0 | 0 | 19.0 → 17 |
+| 7 | 49 (14.8) | 4.93 | 5 / 2.4 / – / – | 2.4 | 0 | 49.3 → 26 |
+| 8 | 63 (14.8) | 4.19 | 5 / 1.9 / – / – | -0.6 | 0 | 41.9 → 35 |
+| 9 | 78 (14.8) | 4.94 | 5 / 2.5 / – / – | 0.6 | 0 | 49.4 → 44 |
+| 10 | 93 (14.8) | 5.25 | 5 / 2.7 / – / – | 0.3 | 4.2 | 56.7 → 53 |
+| 11 | 108 (14.8) | 5.59 | 5 / 3.0 / – / – | 0.3 | 8.3 | 64.3 → 62 |
+| 12 | 123 (26.0) | 6.46 | 5 / 3.0 / 0.3 / – | 0.3 | 8.8 | 73.4 → 72 |
+| 13 | 149 (26.0) | 7.61 | 5 / 3.0 / 0.8 / – | 0.4 | 8.9 | 84.9 → 83 |
+| 14 | 175 (26.0) | 8.22 | 5 / 3.0 / 1.0 / – | 0.2 | 13.4 | 95.6 → 94 |
+| 15 | 201 (26.0) | 8.86 | 5 / 3.0 / 1.2 / – | 0.2 | 18.0 | 106.7 → 105 |
+| 16 | 227 (26.0) | 9.53 | 5 / 3.0 / 1.5 / – | 0.2 | 22.8 | 118.1 → 117 |
+| 17 | 253 (39.9) | 10.91 | 5 / 3.0 / 1.5 / 0.2 | 0.2 | 25.1 | 134.1 → 133 |
+| 18 | 293 (39.9) | 12.32 | 5 / 3.0 / 1.5 / 0.5 | 0.3 | 27.4 | 150.6 → 149 |
+| 19 | 332 (39.9) | 13.78 | 5 / 3.0 / 1.5 / 0.8 | 0.3 | 29.7 | 167.4 → 166 |
+| 20 | 372 (79.8) | 14.79 | 5 / 3.0 / 1.5 / 1.0 | 0.2 | 37.2 | 185.1 → 184 |
+| 21 | 452 (0) | 15.79 | 5 / 3.0 / 1.5 / 1.1 | 0.2 | 45.3 | 203.2 → cap |
+<!-- balance:needs:end -->
+
 **The thrall walkthrough:** a company that builds the Prison when T2 opens, every captive broken into a thrall (an upper bound), against the same manpower in mercs.
 
 <!-- balance:thralls:start -->

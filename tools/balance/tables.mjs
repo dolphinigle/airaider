@@ -148,6 +148,15 @@ export const BLOCKS = {
   leeway: D => { const L = D.thralls.leeway, cap1 = s => s[0].toUpperCase() + s.slice(1);
     return md(['Lv', 'Merc WP', ...L.map(d => `Merc company: ${cap1(d.name)} (${d.needs})`), ...L.map(d => `Thrall company: ${cap1(d.name)} (${d.needs})`)],
       L[0].rows.map((r, i) => [r.L, f(P(r.L), 2), ...L.map(d => f(d.rows[i].merc, 1)), ...L.map(d => (d.rows[i].thrall == null ? '–' : f(d.rows[i].thrall, 1)))])); },
+  // D-1103 point 1347: the need items a merc has on at each level on the walkthrough (T1: the basic needs served; T2 on: the row's Morale
+  // goods over the tier's item size, the lower tiers kept at the previous peak's, R123), the designer: "show the table that shows the expected goods at each level"
+  needs: D => { const mo = D.morale, R = D.rows, pk = T.TIER_PEAK, G = L => mo.drawn[L - 1];
+    const on = L => { const t = R[L - 1].tier, n = [0, 0, 0, 0]; if (t === 1) { n[0] = mo.served[L - 1]; return n; }
+      n[0] = mo.served[pk[0] - 1]; for (let u = 2; u < t; u++) n[u - 1] = (G(pk[u - 1]) - G(pk[u - 2])) / mo.inc[u - 1];
+      n[t - 1] = Math.max(0, G(L) - G(pk[t - 2])) / mo.inc[t - 1]; return n; };
+    return md(['Lv', 'From week (weeks at it)', 'Morale goods a merc (WP a week)', 'Need items on a merc: T1 / T2 / T3 / T4', 'New items this level', 'Staff service a merc (Morale)', 'Morale a merc gets → the next level needs'],
+      R.map(r => { const n = on(r.L), p = r.L > 1 ? on(r.L - 1) : [0, 0, 0, 0], tot = x => x.reduce((a, b) => a + b, 0);
+        return [r.L, `${f(D.reach[r.L - 1], 0)} (${f(D.weeks[r.L - 1], 1)})`, f(G(r.L), 2), n.map((x, i) => (i + 1 > r.tier ? '–' : f(x, 1))).join(' / '), f(tot(n) - tot(p), 1), f(mo.staffService[r.L - 1], 1), `${f(T.POINTS_PER_WP * mo.gets[r.L - 1], 1)} → ${mo.forLevel[r.L + 1] ?? 'cap'}`]; })); },
   misc: D => { const m = D.misc; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
     ['A tile', `${D.tile.base} + ${D.tile.step} x k gold, k the tiles the building bought (D-1066)`, `a formality price: one building holding all the producers buys ${D.tile.focus.map(x => `${x.tiles} tiles (${Math.round(x.total)} g, ${f(x.purchases, 1)} purchases)`).join(' / ')} by Lv 6 / 11 / 16 / 21`],
