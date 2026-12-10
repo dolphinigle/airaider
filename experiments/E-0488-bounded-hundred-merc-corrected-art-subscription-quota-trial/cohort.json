@@ -1,0 +1,1408 @@
+{
+  "frozen_at": "2026-12-10T11:56:54.863449+00:00",
+  "user_weekly_remaining_percent": 91,
+  "limit": 100,
+  "workers": 3,
+  "max_image_calls": 200,
+  "draw_model": "gpt-6.2-sol",
+  "sprite_review_model": "gpt-6-luna",
+  "sources_sha256": {
+    "v6/tools/merc-looks/looks.json": "9c29fea16202dac621d986a07c4933b1330113d8c480886d050e59a36343dbda",
+    "v6/tools/merc-looks/style-mapping.json": "7dde3945c45e20cbc71c5d4275231a0c6794bd02408acdf9b5bc7517998172c5",
+    "v6/tools/merc-looks/prepare.ts": "ddb230cb31c76010a562a7352377896fde2374edc7a97e8f6c4c1209c83c3a0a",
+    "v6/tools/merc-looks/prompts.ts": "a1b5a42f6420040e9f303714a699105d52dd74bd64fbe673c9e5d9221050eb96",
+    "v6/tools/merc-looks/work-poses.ts": "427dd5a12d7090329fec5042e7eef917d573d2f46107fbd3ef6e24818e19b2f5",
+    "experiments/E-0473-battle-looks-per-fighting-style-three-per-race-gender-and-st/build-style-table.ts": "c7b639403215e2919772f1e7bdd6f1abc2b7b792d998e619fe1efa276058e4ba",
+    "experiments/E-0473-battle-looks-per-fighting-style-three-per-race-gender-and-st/style-seeds.mjs": "2e77287a669a6490ecf898669539fb46d072f98ad8e85aa8940e53f8fdf556f2",
+    "experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/draw-pair.sh": "256ad188c176ce1755a1f938b66c67e41fae16ec38e9155939f7befb0f85fae1",
+    "experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/production.py": "e0256e4b009f00a693ffb783af9e773d71c1c4b8a88b859dcd10576bf3cedf44",
+    "experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/t-v76-idle-mag.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c",
+    "experiments/E-0484-six-combat-merc-looks-per-race-gender-and-fighting-style-wit/inventory.py": "be92b06caf1b62ac7f664eee810197700d099c1d91a7ec6174feec639b4ce822",
+    "experiments/E-0484-six-combat-merc-looks-per-race-gender-and-fighting-style-wit/production-cohort.py": "e121335b2e61bef2e3d252116d3e0064bc1de6e395129ce783f20d41be2e9bfa",
+    "experiments/E-0487-correct-combat-merc-concepts-and-pose-handling-before-regene/final-validation.json": "54b7cce115364884177ee8cdb12919a257bc06bf2ee5458c1fd835f0c53e101e",
+    "experiments/E-0488-bounded-hundred-merc-corrected-art-subscription-quota-trial/trial.py": "26f06d700e5d26eab3bb3988d840d44d7bdff0956da47b5eeaae48f7d1823e46",
+    "tools/art_vision.py": "fda608d0b3b61e1f39a6b9218661ff56e216ec1f23088f2b6d31830f759a7f76",
+    "tools/fx-read.py": "08d4486b784e0ed25b8ee4222e44d61082b9c8975a8a525e9083e731cf88d5dc",
+    "v5/server/unitart/magenta_key.py": "3ccdc0f1177eae72d64542c95ed4fa984c4024671d77e79b45530f1fa41b20dc",
+    "v5/src/unitart/data/poses.json": "1fa4e3f9132e64cda755cacdcc1066b56d97fc462edfe3f665edff7e3ce7787d",
+    "v5/src/unitart/prompts.ts": "a6811160bf07d069e58ee10dd59815ae91acfa679fe1c98719c0aa6322c8ba4b",
+    "v6/tools/merc-looks/cut.py": "9b68033d945ce8df58a0935c14ac1627256d2c22d3a375ff05dac76822723df1",
+    "v6/tools/merc-looks/delivery.py": "693b7bb1bb400a513352bbe1250224b652c0fd9677e4a4975684f1444859d387",
+    "v6/tools/merc-looks/height.py": "46f2e87e6b503e0e0bc2dabbc2318c00c7b68a242a9a32b55aa2aabb8fa6d3e6",
+    "v6/tools/merc-looks/install.py": "e0f47afccfcfc52ada470b82c1f6688b684b928a597e43ad2dab6db639b73f94",
+    "v6/tools/merc-looks/motion.py": "899db5417bc69c2184e46eb1627b159b0d0b6a44da56d203824fdb48f5e7ffc9",
+    "v6/tools/merc-looks/patch_repair.py": "6bb920ab74997c8bfabceab3ec7fa4521114d7088c3951ec36e158105e36de0e",
+    "v6/tools/merc-looks/reconcile_lowered_work.py": "3ad3a2357d289ee551a97a18289fe3d3ae9f442b1178bb1b5189bdb5273c582b",
+    "v6/tools/merc-looks/repair.py": "f9a9dbb2d7c81b2f1357c0751fab50e630a09b32dd03c1ae17ee2edf77bf6812",
+    "v6/tools/merc-looks/review.py": "7ce8b98f8418997a9d1126fa8b79bcbf628777dbddc4d211530c9c136efeb93c",
+    "v6/tools/merc-looks/scale_review.py": "5fe2a154a0a6c73359355265ae6532591dd253017a096c46db71980eec07267c",
+    "v6/tools/merc-looks/sprite_review.py": "4686cbfd4f08f3b15df0e7a20b15da1118874f4d30d345a5a11cb4d9e304ce7e"
+  },
+  "final_prompt_manifest_sha256": "63a3b124dac6cce01388ff2f9bcea92fb3afc26433e698347a96be4c4dd8b6f9",
+  "inventory": {
+    "installed_or_stock": 543,
+    "native_source_preserved": 100,
+    "new": 2379,
+    "previous_provider_limit": 2
+  },
+  "mix": {
+    "race_gender": {
+      "catkin-man": 5,
+      "catkin-woman": 5,
+      "dragonkin-man": 6,
+      "dragonkin-woman": 6,
+      "easterner-man": 5,
+      "easterner-woman": 6,
+      "elf-man": 5,
+      "elf-woman": 5,
+      "northerner-man": 6,
+      "northerner-woman": 6,
+      "orc-man": 5,
+      "orc-woman": 6,
+      "southerner-man": 6,
+      "southerner-woman": 5,
+      "westerner-man": 6,
+      "westerner-woman": 5,
+      "wolfkin-man": 6,
+      "wolfkin-woman": 6
+    },
+    "gender": {
+      "woman": 50,
+      "man": 50
+    },
+    "styles": {
+      "magic/Blood": 4,
+      "magic/Dark": 3,
+      "magic/Elemental": 3,
+      "magic/Fire": 4,
+      "magic/Frost": 3,
+      "magic/Lightning": 4,
+      "magic/Unorthodox": 4,
+      "melee/Beast form": 3,
+      "melee/Dual wield": 4,
+      "melee/Natural weapons": 3,
+      "melee/Polearm": 3,
+      "melee/Single weapon": 3,
+      "melee/Two-handed graceful": 4,
+      "melee/Two-handed heavy": 3,
+      "melee/Unarmed": 4,
+      "melee/Unorthodox": 4,
+      "melee/Weapon and shield": 3,
+      "ranged/Bow": 4,
+      "ranged/Crossbow": 3,
+      "ranged/Firearm": 4,
+      "ranged/Throwing": 4,
+      "ranged/Unorthodox": 4,
+      "spirit/Animal companion": 3,
+      "spirit/Draconic": 4,
+      "spirit/Fae": 3,
+      "spirit/Faith": 3,
+      "spirit/Holy": 3,
+      "spirit/Nature": 3,
+      "spirit/Unorthodox": 3
+    }
+  },
+  "looks": [
+    {
+      "look": "catkin-woman/fire-magic-3",
+      "race_gender": "catkin-woman",
+      "skill": "magic",
+      "style": "Fire",
+      "prepared_sha256": {
+        "spec.json": "2bfbbcf3a8aeebb52b801e877a76c81a122b021c1721c9dc8c0880f8b36c1ab4",
+        "concept.json": "19eed6bab70086f6a50218a5f1a12d65ed02f23ae5312b828b8185d913fa6ac8",
+        "splash-prompt.txt": "e3089879707e6072a134124c6c0c3d849c27c0f31f547830f609d6464c5c0010",
+        "sheet-prompt.txt": "af5b353b799dca50a44334789297c5fb52bccbcb1e69dacdb419fec47f14bb9d",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-man/two-handed-graceful-3",
+      "race_gender": "elf-man",
+      "skill": "melee",
+      "style": "Two-handed graceful",
+      "prepared_sha256": {
+        "spec.json": "7fee87b3d63cd4425a3a20744672b699e99776c12527db8655bc6f963e4761a1",
+        "concept.json": "9ee4d84cf867483952909b73a6cf4df9f0ba3989d8213a362f83651fb097d2dd",
+        "splash-prompt.txt": "fd02a0a5f8d93b2214d972b2782cb7f4233261dcf68993a8bec8abccab1b3792",
+        "sheet-prompt.txt": "ea864f5a08a7a4bbb7c13e0bdfc9eea95cb84d4372a98fd6804ceace09663412",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-man/throwing-3",
+      "race_gender": "wolfkin-man",
+      "skill": "ranged",
+      "style": "Throwing",
+      "prepared_sha256": {
+        "spec.json": "fbcab167ab1da99368efc11a5f8f09015a7b1fd84b0c378fde986b670597fea9",
+        "concept.json": "dbf866fdac7761f75bc2311c9076cbd17dcc18cfddb0991aebb2074e8ee834b8",
+        "splash-prompt.txt": "f4867dad9ec9cade5bd87542838c6d64e720bc7599d5551ef7ffe8b76cd1519b",
+        "sheet-prompt.txt": "e1e3839ed2efe5ef26e8d39ccd542d083eec96fad15c227d1ee30f37530a9c3a",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-woman/animal-companion-2",
+      "race_gender": "easterner-woman",
+      "skill": "spirit",
+      "style": "Animal companion",
+      "prepared_sha256": {
+        "spec.json": "01e8409164ec8857bdfcbbaad89265b8eee837da0b8938fb7e461b94c429fadd",
+        "concept.json": "8284063a0c416590271c99ebc640afcc8a69d6fafa2531afac09b28bb15bfdaa",
+        "splash-prompt.txt": "37a377ea32645fffc46b51376245f2aa423b5e4b6d150302dcd438cd4b32c69f",
+        "sheet-prompt.txt": "7191812852924b7eae1f377684ddf5b120a51dd268a87de9246bcaa17149aae0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-man/bow-2",
+      "race_gender": "westerner-man",
+      "skill": "ranged",
+      "style": "Bow",
+      "prepared_sha256": {
+        "spec.json": "1656eecab66809747c0093ca72547cc669aecd7a4b4c059068823acdc7012765",
+        "concept.json": "d619928789b876c76fd89956ab15096c20aa3297d650c90e6998448698095d6e",
+        "splash-prompt.txt": "7a8ff929aa727ca626c1dfea958a5a71294d37331bb8af283f226c7d587d4ad3",
+        "sheet-prompt.txt": "7d02221a93fbc0dad056aea305c9bbe8e2425e2612f2be9c040cb955e9302be3",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-woman/weapon-and-shield-2",
+      "race_gender": "northerner-woman",
+      "skill": "melee",
+      "style": "Weapon and shield",
+      "prepared_sha256": {
+        "spec.json": "5fb4d270c2b7fb0f565bb7978d15220557b75aa3215bf6f6680c26c2d6961531",
+        "concept.json": "beab1fe57a4c89fc1032d9bdc0b52c1f8b0b79d8d82c1faf5ffb7c6a688222fe",
+        "splash-prompt.txt": "5ab5e02642b8d2fdef9ac89854fbb15c4ccc6765a8c4551f70e8c4d27cf76705",
+        "sheet-prompt.txt": "6850c2741231d5d7755eb530c33a219ad2dc41fd72249934d8eac4f3d0cfae88",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-man/unorthodox-spirit-3",
+      "race_gender": "easterner-man",
+      "skill": "spirit",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "6fba9dcae740d953c90b418a09d8e3c0390cc15c5766a13a5caebaf612a96d0a",
+        "concept.json": "a1be9a639edd12049f8075370157b8dc01efe7cbd5459c11bbf187aa7ad4539a",
+        "splash-prompt.txt": "bc924a65bfef258309a42c628c7cfa00646d5c76758583511611bdedc0604fcd",
+        "sheet-prompt.txt": "ca485a179c282cad53c45d05e660a4f41e727e186ec96f5df995a6a76458da0d",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-woman/unorthodox-ranged-3",
+      "race_gender": "wolfkin-woman",
+      "skill": "ranged",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "e19819228e78a4f89018107e0ef5b3951083712f24ce80fbc57316351ab81b09",
+        "concept.json": "54cf19f2c26294ca65df9981d678848c9379a2e7394e42097d535b5272b3b49c",
+        "splash-prompt.txt": "be011c61d809f47b68660bc0a5505fd3e248ed482320654fee8a7f925782ff9f",
+        "sheet-prompt.txt": "b0c67c2542eeafc12bce9e2eed0eff951648aed61d298ad39ba9aa167f4ad1cc",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-woman/blood-magic-3",
+      "race_gender": "southerner-woman",
+      "skill": "magic",
+      "style": "Blood",
+      "prepared_sha256": {
+        "spec.json": "1a5f13075fd0643572e22155061b8e8821560a28107520cb92fc0841a19d6dca",
+        "concept.json": "8f335989e950f3087cf6b7f25963295b8abd153173767d24a78a572f4027f519",
+        "splash-prompt.txt": "5f991f3010b170108ad08c66e6cbb2d1c8bdd7e78d98be8cc852e6960147ea5e",
+        "sheet-prompt.txt": "c02c2b9edcce918ab4da22ae1c6defafb6b27b67b253f0ab2e94bb1c81cfd4b7",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-woman/frost-magic-3",
+      "race_gender": "westerner-woman",
+      "skill": "magic",
+      "style": "Frost",
+      "prepared_sha256": {
+        "spec.json": "e96b74fe97e45b7adf848dd83c836c39e64332b8b6344b68ff561de2bcfd5012",
+        "concept.json": "8c958b5e730858877d08191792a66cef6cb15efbd58c1d2d15c8a08cccf04406",
+        "splash-prompt.txt": "cf17150d9a807cae389a8ce9e61fbaf39c97076d8cb246a73c8fdd60c0782589",
+        "sheet-prompt.txt": "46cf2d6648a8525cf1d15f1c82edb678834f684c1d3a41fb14908885c8c5b66f",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-woman/unarmed-2",
+      "race_gender": "dragonkin-woman",
+      "skill": "melee",
+      "style": "Unarmed",
+      "prepared_sha256": {
+        "spec.json": "442bf089ee38f3ce6eb658e21551a140aebc114baf2c7d06602b586337e93091",
+        "concept.json": "945ada993253b444f04becbbf3feff50d86b5a02bf038a463891b144081c5237",
+        "splash-prompt.txt": "2d9dfff2e3bdfb185b7fc0633d75d1f7d71f3e67bac0eb7cef4e4ba63d8c5516",
+        "sheet-prompt.txt": "4366787f8c62141e27e8ef9ab693c63ce82cee4e0d4072c795cabb10fd2be00f",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-man/dark-magic-3",
+      "race_gender": "dragonkin-man",
+      "skill": "magic",
+      "style": "Dark",
+      "prepared_sha256": {
+        "spec.json": "1ae2f0526937f020de469867496d2eed5e5a819be1432205a9f853c660b78066",
+        "concept.json": "14bdd3b3d4585a7c9fe98f12a5062ec33fcf206b653c77ee61d935775ef2c008",
+        "splash-prompt.txt": "2608fc3702677a20a07cfcf07c1f53e7897d1de64e09e395da7e9880df6f12d8",
+        "sheet-prompt.txt": "76fb639af0d24f0e781946f1be6d3608f9b7f2b96b6791d7e3d4a8b94310d2f7",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-man/beast-form-3",
+      "race_gender": "northerner-man",
+      "skill": "melee",
+      "style": "Beast form",
+      "prepared_sha256": {
+        "spec.json": "3a2db82c4d891a3b1688bc478c8dc4f2e1ec250d15635e15aa47533de5de76f2",
+        "concept.json": "532119cea067a7fb426059a2800dff5e02a6986e35c09b4cc356cbe816cee603",
+        "splash-prompt.txt": "1a4ebc9b1e1bb3c99f5122908f1f7e36e687c94c166299b44e8326770fb30a55",
+        "sheet-prompt.txt": "5efd1aac9076eda7fe27a2933852b35108ef7025edec1a629f310db2417c6b76",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-woman/unorthodox-melee-3",
+      "race_gender": "elf-woman",
+      "skill": "melee",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "4f5e7c3ff458ae4766f81ff1e597ffe5d9c4a13cd952196425b21e9fc88c926d",
+        "concept.json": "95c9b7a0f8a296d351d4b81f2200552e800fba3f1761b7f8b1118abe183a7c62",
+        "splash-prompt.txt": "9a70b9f13840a2a0ae220182fc75d120fce21980949d60a5ad7eac5a09d4fc0c",
+        "sheet-prompt.txt": "9fd5d326b9cb0671abd17ead3de21a67981105ffb8a661336e76be8343ce7a72",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-man/dual-wield-2",
+      "race_gender": "orc-man",
+      "skill": "melee",
+      "style": "Dual wield",
+      "prepared_sha256": {
+        "spec.json": "39a2896810ea616c3aa2909bed4400acc2e8978b0581eb5a38af4fb4884cc019",
+        "concept.json": "e65b29cd4118dc24e13c4ea260bbbc0c424931d234b530e54f1bb52802665fb9",
+        "splash-prompt.txt": "0fac5c1660905734ce091d287d31a5d3c8192faa8a97848c613fcdec4a7399ef",
+        "sheet-prompt.txt": "66467afd43711f1fd225a5e1de9be6ef8bff98c47187bf04f059a3a6d93c14c2",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-woman/lightning-magic-3",
+      "race_gender": "orc-woman",
+      "skill": "magic",
+      "style": "Lightning",
+      "prepared_sha256": {
+        "spec.json": "135006ec7038cf81e763de1c5443be8a5759453005ff351cc29921aec643bdcb",
+        "concept.json": "442d8272853d019710565b84e22de9091e7590e5141a2858bb9542e5b2210c3b",
+        "splash-prompt.txt": "5741f948042d7ae21c72a1f6aaff242c50eb9252bbdc43699b7de8f8b62f873d",
+        "sheet-prompt.txt": "8d355bb2a019e966923f5808cd757e302e586d86d6d11c5bdef0d9ba62163933",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-man/firearm-3",
+      "race_gender": "catkin-man",
+      "skill": "ranged",
+      "style": "Firearm",
+      "prepared_sha256": {
+        "spec.json": "cb18595e16fb763d146b97787a5c698bff58b2d6541374747b112d25c8629c35",
+        "concept.json": "c0761d15ea4a9626a5a1cd2d7cc7541d4be511b9d9634f2701dc9fc9119b4243",
+        "splash-prompt.txt": "652acc47a24289154ecc10305c48ce7b74b1dcece34d8a70e729d86a58d9cff4",
+        "sheet-prompt.txt": "d77b433a2f4adc5bcc06753f8e8a22d0e9d2721bfaf7b0290d5f025192347b39",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-man/polearm-3",
+      "race_gender": "southerner-man",
+      "skill": "melee",
+      "style": "Polearm",
+      "prepared_sha256": {
+        "spec.json": "45badaff11d99870690ca61c8b97485dd233ef6c9ce1ee313148c08a0e815b79",
+        "concept.json": "b13d477182b6f3d742f8d3d27a5749dc71e9bfbf3a6110d600de9cb1671cbb80",
+        "splash-prompt.txt": "cbc6b88475458ff673efd50c4792fb5a076118ca686c813ba248ca1769169b9e",
+        "sheet-prompt.txt": "3f8a0650a30261d7890752594a96597e24c6f7fe40a91f95693a09e2f0b027fa",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-woman/spirit-nature-2",
+      "race_gender": "wolfkin-woman",
+      "skill": "spirit",
+      "style": "Nature",
+      "prepared_sha256": {
+        "spec.json": "dbe164f361b862a63d2b85bf9c5e8b1d3e44322ad76e0f5d5e645770c75ddac9",
+        "concept.json": "9493ec369df533e1d23fe005559a72e64dc00572f218f04c4b35d104beab7fe2",
+        "splash-prompt.txt": "e68d3352b356047014fea85aa00d498972929c69f547ff1055676582869fbc62",
+        "sheet-prompt.txt": "c3689cc2cd75ba8ee2d42955061746f38150b7ea963af7693326e7e91b61895b",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-woman/fae-3",
+      "race_gender": "dragonkin-woman",
+      "skill": "spirit",
+      "style": "Fae",
+      "prepared_sha256": {
+        "spec.json": "014849faf6e231a80656fe3db7070b756f5cb8d7dce01b77461e59ac7017ee63",
+        "concept.json": "044f51fea665385722545aeb9de4945876b80da40fd1e73bc7c6fcbb4a799fa2",
+        "splash-prompt.txt": "6961978bd48c5346af18cf090f0187903befb82b61272a5b657bdf98ab9af677",
+        "sheet-prompt.txt": "8c5cb6882181b6fca404f6485135e2b8d02528effa7784d48cc15e9bcf38316c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-woman/unorthodox-magic-3",
+      "race_gender": "catkin-woman",
+      "skill": "magic",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "76ba6614bf739b40165cad3682bd73a1a58b8751d3e4b7871a33cf29bbcc3b11",
+        "concept.json": "d65f05320a8ffd8c43a32eb25c5621da2f574368b1a383f8a9f4bf6d0a1313bc",
+        "splash-prompt.txt": "f44126644a3e75e2a763e361accb04a2cd80bbb1998dfa21b79c859949a6e7a7",
+        "sheet-prompt.txt": "bd45313f6baec53ad5f9a6e510e1f890a8ad3d64fa70ff5a00cd9791ca2d3838",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-man/draconic-2",
+      "race_gender": "westerner-man",
+      "skill": "spirit",
+      "style": "Draconic",
+      "prepared_sha256": {
+        "spec.json": "7aee9d3928d210c140ab57bc869b31f60c4cb58e0e771f75591f21c9fcb9556d",
+        "concept.json": "76e008cbd77ad382c577c8a6ee8b773c56873ad04b6ac5c5fafcd7db4d208f6c",
+        "splash-prompt.txt": "e5173da89f2d788e4827f8b61172655424f89e1dc6367e0b181748e7795188a2",
+        "sheet-prompt.txt": "6683510a6807fa155bce642a11931132dade80468fc2c99d062b0751d6828535",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-woman/two-handed-heavy-3",
+      "race_gender": "easterner-woman",
+      "skill": "melee",
+      "style": "Two-handed heavy",
+      "prepared_sha256": {
+        "spec.json": "b81f5176f862e71212425fe7c1946202a01f3db4436462da223ee646ba45898e",
+        "concept.json": "113125c399860316e06ccdf79b7b771f56d9ca31c75ff0bdef9e8a7d99930d78",
+        "splash-prompt.txt": "000edeca96442cce72a520a942aab701db205c599bb8ac12dc5a65d052d7b87c",
+        "sheet-prompt.txt": "2fad661187c23b2009200240cabe5b80b93cc7215362e7cdb88f6885f785e10e",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-woman/single-weapon-2",
+      "race_gender": "orc-woman",
+      "skill": "melee",
+      "style": "Single weapon",
+      "prepared_sha256": {
+        "spec.json": "27a9d8b2a4c806d73e5b38aae5f4d592848d94caba17cc8e91c101e0e996e502",
+        "concept.json": "59185abe13524d28811affaf5c2bd0807cd743df93a523189df9651ea1db9ffb",
+        "splash-prompt.txt": "743b7386081203e9d851c0a5a2252091dcc5d748f0558b2d6b23368178b4c7e5",
+        "sheet-prompt.txt": "6d9ae986e5decfd557e99fd895ef952c063e4de1c60d25946b0ed5af3fc69f34",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-man/natural-weapons-2",
+      "race_gender": "dragonkin-man",
+      "skill": "melee",
+      "style": "Natural weapons",
+      "prepared_sha256": {
+        "spec.json": "66a5fd978dc079091f36a634f2aaf2aa65ae2b430a290e0add9ab0e3dd272fbb",
+        "concept.json": "c3cddb60f3f4ebeb48cedba2135a54447e38444455b8ec3612b796d6d1047d92",
+        "splash-prompt.txt": "36e8248e334b8b9e99f7d375bed4011e9a298f323ef6dc1548165def3551f435",
+        "sheet-prompt.txt": "c9bc1ae33d788773c278c013e5cf7e5c2b2d08bc7eea585c64d27e79d5a1a622",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-man/elemental-magic-2",
+      "race_gender": "northerner-man",
+      "skill": "magic",
+      "style": "Elemental",
+      "prepared_sha256": {
+        "spec.json": "5ab345b8ac8cf4d0c89b561fdb187b02fc8a6df8d5a3d547112b430049149308",
+        "concept.json": "99705afb632f604aecd6f06e5514a52bd798e6aba933e5bb9d2f5622876688ae",
+        "splash-prompt.txt": "8ec83def4ef78a8766c24204c857484df5b02b3400b1a69688fe1823d50d57ad",
+        "sheet-prompt.txt": "e777bdaa5f5a7e7d9d6ca65ae2b0820178ef84edf99a97cc916c7cd255833db2",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-woman/faith-2",
+      "race_gender": "northerner-woman",
+      "skill": "spirit",
+      "style": "Faith",
+      "prepared_sha256": {
+        "spec.json": "92f631cf68ed5d68c8a23138cbe1201d23774738d771a8812407c9b0c3d4761a",
+        "concept.json": "16700e7cba860c790c850d18c2d0c84dc320cfb67573ddf990bbce7168923ff4",
+        "splash-prompt.txt": "3d5e9559a3fe640063af377a420ed32ade20334c18a0134aa56038014da6f0ff",
+        "sheet-prompt.txt": "0de9a22225cc164cbb6b841ada8f4b197534510752e0fc6f9950c4124eb26b51",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-woman/holy-2",
+      "race_gender": "southerner-woman",
+      "skill": "spirit",
+      "style": "Holy",
+      "prepared_sha256": {
+        "spec.json": "ea090955a8784ea5df01578b59f41b50a45cee395594ac366f4dc89435a61a21",
+        "concept.json": "c60218608279a421a2fe352db71bbb280bd424a9fd0cf4a7a3159ddf1a8f2c11",
+        "splash-prompt.txt": "b06fedbc9dcee0179d7383cfab76c9ecde01fe1550b75c9df5212b261418d664",
+        "sheet-prompt.txt": "a5366b56c513ea72b9f6ac6ca64bb2bacf5b60f80126422a825430f8cdffe440",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-man/crossbow-3",
+      "race_gender": "southerner-man",
+      "skill": "ranged",
+      "style": "Crossbow",
+      "prepared_sha256": {
+        "spec.json": "5bf8c2da170cc5c7a2c80d12f035704605d64f96ee49c351163a069e1ccf5176",
+        "concept.json": "0410ab1c65374d74b7a3455ddcd22a8174b3810de1bdaa7078d5de39d9b3d42a",
+        "splash-prompt.txt": "2758122fca1afb182ca1adc1096dba0f828959d8e1fa35c9880e2cf075df14ef",
+        "sheet-prompt.txt": "c8acab41b3f51d45cecdf5410d741f7624f47e3ee7a80a306f62b58c8bec8411",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-man/firearm-3",
+      "race_gender": "elf-man",
+      "skill": "ranged",
+      "style": "Firearm",
+      "prepared_sha256": {
+        "spec.json": "06d57eedea36869e05529fbff10192923f60cfc0c5618cb2e7934f20fe6f3008",
+        "concept.json": "00e7580b073b6085580dadb324836ce5fa4346ca935c837b9d115ca6813f71db",
+        "splash-prompt.txt": "3530fa2cfac165ad2f9d0527641f187f5d5a262bd44b8092c8bd5546bf1c4987",
+        "sheet-prompt.txt": "fc754bf2dcee55a6b055b38e6792d4c7348c81628a98a083a6190356fafa8c8c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-woman/unorthodox-melee-3",
+      "race_gender": "westerner-woman",
+      "skill": "melee",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "4b360317d91d697662bc0e356cbdc9f380527d847072fd1009d04571e2cace25",
+        "concept.json": "876b528e941fedde688e7560f14f07bbc3b69526fe2dee07f2c48ae9f8315eb4",
+        "splash-prompt.txt": "d4480fc29a65028066dad93583c8020c9ebea2c4896f549817b1f1f1104ac867",
+        "sheet-prompt.txt": "bc13012a90796dc3ce225053e97934cda9ceb01642aa0f40c2611c7c89530f97",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-woman/throwing-3",
+      "race_gender": "elf-woman",
+      "skill": "ranged",
+      "style": "Throwing",
+      "prepared_sha256": {
+        "spec.json": "54091f444c1177bec9b81b4f0ef8f4713522d47de8d5ee729776764ef4e5a235",
+        "concept.json": "066a037802ad9364097fda3e219cf269110169af774bd16f1e116aa63b6a92aa",
+        "splash-prompt.txt": "6908ffcedadf209c72e786f1e95f9f2730d55c6e34cdfc3d825e2dabf202a5ac",
+        "sheet-prompt.txt": "f6483a9a92efed2b7e11c75b5a880ce20e4453adc62c631e5106645549224372",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-man/bow-2",
+      "race_gender": "wolfkin-man",
+      "skill": "ranged",
+      "style": "Bow",
+      "prepared_sha256": {
+        "spec.json": "61ddf4b4fe8b856b2cc6072ee857253ec8b58facfcbb0a16822d6856a8a7ca9e",
+        "concept.json": "022d44df394044faaa45e9dbeba8c4ed246b298f9a82f54467d45fb2bbee2feb",
+        "splash-prompt.txt": "a5029b81d75dde9e48aae60a023ad2030afd15cf60c5282167798a15a645a8e8",
+        "sheet-prompt.txt": "f4b811203bd85b62216acfd513a49c67686a7d5145311c04c89489407e790f50",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-man/dual-wield-3",
+      "race_gender": "easterner-man",
+      "skill": "melee",
+      "style": "Dual wield",
+      "prepared_sha256": {
+        "spec.json": "064be4ad78e4a29964440644119c8db248f02c15fa84c40325de01da86074b88",
+        "concept.json": "f3be07eb5b7f680e6a713681efd471086222fc7b2417281a36cba4d23d2eeffe",
+        "splash-prompt.txt": "1f848d5d205c008db789a301ed73ae62f95120f23d76578f372ad77705a8f1f1",
+        "sheet-prompt.txt": "421bc955d5bad4eb115a964a10b76186bd7f0840f7c2d74924e7ec7eee160cb2",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-man/lightning-magic-2",
+      "race_gender": "orc-man",
+      "skill": "magic",
+      "style": "Lightning",
+      "prepared_sha256": {
+        "spec.json": "d0017b5b1c52aee2a013fdbff3bd427d8c78f8c7fbf45731be9867111e349680",
+        "concept.json": "b415e71092032a046366055e74fc0cfd741e3ee1420fdc06871e92db16206f7c",
+        "splash-prompt.txt": "6fb29e52d4efb8ffbc7b0a7ae3ce3b6c792d22db4d1ad81de862661f4b405760",
+        "sheet-prompt.txt": "40ce0365d6fcefaf3d6f36ad475ddef54dd3e5d0f5e8eb89b8863f9b89789eb5",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-man/unarmed-3",
+      "race_gender": "catkin-man",
+      "skill": "melee",
+      "style": "Unarmed",
+      "prepared_sha256": {
+        "spec.json": "8807fa24df4a2637ecbe45a95283632c5e81f8814f7740051c654284d244eea8",
+        "concept.json": "f116c9c28854108d67b43c4e21998560034a3dc10b42d85af93767cc71aa2e8b",
+        "splash-prompt.txt": "1b3e3fb042c2d0e8bcd73252e16a2c678ca9ba02b07b751a6c07b974e2b2e3c2",
+        "sheet-prompt.txt": "d0f519e9bb1925ba33687aac5439d27b253b8748bac727c4de2b1492f200e740",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-woman/animal-companion-2",
+      "race_gender": "southerner-woman",
+      "skill": "spirit",
+      "style": "Animal companion",
+      "prepared_sha256": {
+        "spec.json": "12917d7b3327494c55d20146507dcd605981e47e7eed2b91ae9a60a02237f5d7",
+        "concept.json": "9ba80269358385f8307907e908781b00cebefd3b548835794dc53402339eeaac",
+        "splash-prompt.txt": "0e2c4a2620fe7c7c6c7a0cf360d9cd70fb7420ab4ec0b50e2678618ed8950769",
+        "sheet-prompt.txt": "1d88a8256d4aa8f49d368fe05aa9c447645a1919e51521c52b96fe48be4772bd",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-woman/two-handed-graceful-2",
+      "race_gender": "wolfkin-woman",
+      "skill": "melee",
+      "style": "Two-handed graceful",
+      "prepared_sha256": {
+        "spec.json": "51052a03fad0d15ea6937f67aabb25fb8553aff5238569efd645d5e7e1978c8b",
+        "concept.json": "a015ea123768196be6d933e368068666dfc1e31812aac865e8ea6cbca4aa15d7",
+        "splash-prompt.txt": "f8b23364d543013a4f4480bec4a3e2a717b7e7c306dff57010ef39b4808a1723",
+        "sheet-prompt.txt": "0a9f3e607f0a2ae2025453420983ece8000aedafe898314ce837984045b989e0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-man/unorthodox-ranged-3",
+      "race_gender": "westerner-man",
+      "skill": "ranged",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "c84b63e291cc138874543416e937ef82e109a8f0b14f1e6b2daee00c9b7867f7",
+        "concept.json": "3798b235ea41ece3e5fbe984be0ac27d5b25e8911a4636c268686b3665e14155",
+        "splash-prompt.txt": "f4d9266b6d971e0f67f8f7a4a95f331fd5b2a262550c76c75803555a71d7d0f3",
+        "sheet-prompt.txt": "0c8b076cfe36e98debd54e3f72da1f24f7caa835ccd83dc5fcad9acac14fac6b",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-woman/dark-magic-3",
+      "race_gender": "dragonkin-woman",
+      "skill": "magic",
+      "style": "Dark",
+      "prepared_sha256": {
+        "spec.json": "987606cde3034c2f271ece6a81cd882a432cbae97b1941c4a316260e32d1dc6f",
+        "concept.json": "7017c75f77be192a430d0530a9339b2cbd4accdcf01a6f8189a7d06c0a289fa6",
+        "splash-prompt.txt": "8e9f5b8666ba9d13918393afd528fb1e55f166fa7cd146220fe196dcbe454406",
+        "sheet-prompt.txt": "e33a09506929b0dfab446195481f9d1aa0b730dc9fddf1fc71925898ddc8e01b",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-man/unorthodox-spirit-2",
+      "race_gender": "southerner-man",
+      "skill": "spirit",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "052733865a9e26a8d3dc969baa832d1634b569736dd920dc488373794e54f0c1",
+        "concept.json": "71a815ce6a8e617d7086f938c2993f1a6a3c39e2ebc27e2b5210fa961c7bae3f",
+        "splash-prompt.txt": "e1047dfcb877de78c8fad5c45f2f8488f5337bae51cd52ee072df54a12a3324c",
+        "sheet-prompt.txt": "218d84d73cdead1b4cee87d87effbf622fc4524fef3f3b4cd3dd81208778195b",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-woman/frost-magic-3",
+      "race_gender": "elf-woman",
+      "skill": "magic",
+      "style": "Frost",
+      "prepared_sha256": {
+        "spec.json": "426fa3dd6aac60a2eab6448b9d2104b887ac81ee2b3a0f889ddd9f3e12683a7b",
+        "concept.json": "64902639737e5db57184dcd0adc37f8f37e231aa3ff7b5125c63da857c6cd612",
+        "splash-prompt.txt": "2b7b6d225e1f21591275ea8c3b7a2aeacf20ae2ae036f7374aa04eb28e35042a",
+        "sheet-prompt.txt": "8fc7b0cc4bbbcc908c8e91efccdcba08bde90c7b1a6dd8f653d45ccfa8056101",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-woman/fire-magic-2",
+      "race_gender": "northerner-woman",
+      "skill": "magic",
+      "style": "Fire",
+      "prepared_sha256": {
+        "spec.json": "803ff7c2d205c78d14a8e99aca0fab23c7833720aeed35bcf5bd5cbb4e6f395f",
+        "concept.json": "82a7e423742afd69d242fc976eae168f0bd74e9eeae87f72119440b8760e33db",
+        "splash-prompt.txt": "771e0cd34d24e2dc7f8ace5a4916e496c527dcd519c030520dba1cac8dbb3ef8",
+        "sheet-prompt.txt": "b6013327713d72edd4d526560325958859104ccf94c71e472d74060464395e1e",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-woman/beast-form-2",
+      "race_gender": "easterner-woman",
+      "skill": "melee",
+      "style": "Beast form",
+      "prepared_sha256": {
+        "spec.json": "8701906633a7d9691f5d2c4e4b264b5d3c27eefe15424a47c2ba27e32ce03dd8",
+        "concept.json": "755551bf16b463727ceb85df1a32ee4ec26f0bfd25e7ec99735bfbc3f3c8f017",
+        "splash-prompt.txt": "c53c02a446bd993aa8beae936c6769070c4cc502d0d030067ea7cbf1a9bddffb",
+        "sheet-prompt.txt": "1e81264d2d05321150bea65842f24e7e1bfbbbb5c4d48a6d019acd7171d9426b",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-woman/polearm-3",
+      "race_gender": "catkin-woman",
+      "skill": "melee",
+      "style": "Polearm",
+      "prepared_sha256": {
+        "spec.json": "ad7d9115fd3e03bd645fe751b6c39113842c2cdb97c33097c919804e52c61688",
+        "concept.json": "12170cf3f5ae08e18ee992a7bf527c780a592ed911d337ecb259cbfc7db0fe28",
+        "splash-prompt.txt": "487ba4fdff49f879c4b9f8619363d6dab350c8912ad36a0b4230daaae1fcb971",
+        "sheet-prompt.txt": "02acd5377c68e2c52c5612a5a0691ce1b03b11314a918ddc4ce2d97514c7b51f",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-man/two-handed-heavy-2",
+      "race_gender": "northerner-man",
+      "skill": "melee",
+      "style": "Two-handed heavy",
+      "prepared_sha256": {
+        "spec.json": "e591aa8ffd83806053fce4b1af6dfbe49f8bb4162bf135fb357c8cafa74f1371",
+        "concept.json": "4c81d70db16a3e1a7b900865579850c95ba515b5adb00f1e4bf2ca6626f00e15",
+        "splash-prompt.txt": "98db7c0f76769d1fe3ea45c1ae4b3baeeccb1956a561d905955026a881e7c54a",
+        "sheet-prompt.txt": "2ffcebe8c6aa83a45bd954831ca3f73fcd10f49657939febb188ecdd74b2d556",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-woman/single-weapon-2",
+      "race_gender": "westerner-woman",
+      "skill": "melee",
+      "style": "Single weapon",
+      "prepared_sha256": {
+        "spec.json": "4f0de4fa63d4365cc5e95052540023db3b31be2ef47e05b4845971cecf4a6cb9",
+        "concept.json": "4e0620c301cdf3b45cea1f29682791791b24f99b40a3595275732b31d220aa70",
+        "splash-prompt.txt": "f2371e26502d0b01a09d9ccc842c9ab3f04ff2e3b11f194a5fd386a444e76d49",
+        "sheet-prompt.txt": "2277228271f61c1d9cb6e7510d0aab21b34c1dc0d910b8baeb5cefe1d02d2fa8",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-man/fae-2",
+      "race_gender": "wolfkin-man",
+      "skill": "spirit",
+      "style": "Fae",
+      "prepared_sha256": {
+        "spec.json": "69db210ac1d4ddedc4123be42458ef28c2061ce9d89d2589d2e3d8b5df876ee3",
+        "concept.json": "769a148cbd1715fefc437eef920b1aa9a432df15422bf82a07360ec732677f55",
+        "splash-prompt.txt": "a85bfac15e4f8f49b0da50fa88c3eb4dc6f0d3caa1cd9066c7d672d3927daf97",
+        "sheet-prompt.txt": "a31ebae2cd399f05f0deee5101de78aa23c80639b9b8efab399e8b93870f44a2",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-man/blood-magic-2",
+      "race_gender": "dragonkin-man",
+      "skill": "magic",
+      "style": "Blood",
+      "prepared_sha256": {
+        "spec.json": "a9c78b1b3567b969f6ab7f8f10fdc8dc6ee08f49e21be5dc69006598197ee06c",
+        "concept.json": "1fc8e9eb6f77b2cda1b6221287495448b6d35380c42e675545fee058667ded72",
+        "splash-prompt.txt": "afd2c81901df54a53c09f1ccce09ec0e19b14504a6d51220a46933fb1887360a",
+        "sheet-prompt.txt": "573ab812c5cb10de6557702ae0ac956436fcabb2343bd815d6dab500be6be102",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-man/unorthodox-magic-2",
+      "race_gender": "orc-man",
+      "skill": "magic",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "bd657b84b4ff1573f39253dbd0aed46838f2fb2d8f76ba41f8a2f1eacad0c0db",
+        "concept.json": "b41ae18d66de45202559da0309510116a5d09066824df0cdf6a2c160e18da667",
+        "splash-prompt.txt": "c7038eb244eb7d47dca5d49119c84ead9ed47e1fa8bc41e50f7265cf8464da15",
+        "sheet-prompt.txt": "ab1a2e1bb41c7fe7f543cd238b8c1ac9b7f1be00e61d81225aafec2859f73d7a",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-woman/holy-2",
+      "race_gender": "orc-woman",
+      "skill": "spirit",
+      "style": "Holy",
+      "prepared_sha256": {
+        "spec.json": "70d9422066a438613154047c512f0b1344fde458bb1ebb570fa838045b1e6c8f",
+        "concept.json": "76042149d711075b6a80ea4b049e6285cc59ecb9f1d1367eacded5c2c5f0325c",
+        "splash-prompt.txt": "b5167e195ac7ee6bc29aa7165b53176b397d19258186a377993c1d27bf2d1b24",
+        "sheet-prompt.txt": "c3029ca94159c8df8970d228410996de0a3639976e92a1a33c1a2c3d60c1c3d1",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-man/weapon-and-shield-3",
+      "race_gender": "elf-man",
+      "skill": "melee",
+      "style": "Weapon and shield",
+      "prepared_sha256": {
+        "spec.json": "b25e6bc54d98737b9ca96cca47729473cba5db745f8c4c3c03cdbb7e44f68ae7",
+        "concept.json": "0bbb5a3ad8d5867447d841ea37d109a7cf3fdaff2c53e46ba5321e4aa4f0bb10",
+        "splash-prompt.txt": "0105444e9f67a2eabe6420bf6d7f7f1a02d2d0c9494448eeec3055b4961a1794",
+        "sheet-prompt.txt": "7cf46ea1ab95996e06daca4c07e12a5605ddcf278e6429641f13fd6fbf6b9e98",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-man/draconic-3",
+      "race_gender": "easterner-man",
+      "skill": "spirit",
+      "style": "Draconic",
+      "prepared_sha256": {
+        "spec.json": "1784fca30f7152dc1d13c338f8e0b032843ac469d28bd5c95d518358ac1bd772",
+        "concept.json": "cc9d85ea59410ad744d8f9492651b2670ee19d5b4c63cfff2d69dfcd96cb04a1",
+        "splash-prompt.txt": "4cddc5745882cd0610aef675cfcb211f899caebe4ac6bcdbcaf4b183cd12943c",
+        "sheet-prompt.txt": "3b49c19d14142c6ec85283f14c8e580d92dd947f8ace2cf344abde55e4692c89",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-man/spirit-nature-3",
+      "race_gender": "catkin-man",
+      "skill": "spirit",
+      "style": "Nature",
+      "prepared_sha256": {
+        "spec.json": "0da49d51e3ccc0a936742490400fcfd4a50832077a0b821acfeaaf43ed54ccae",
+        "concept.json": "17d0df36140e20fcf28b7717ad5119017fbfe1aedbc7fb39cd404faef55bf030",
+        "splash-prompt.txt": "6ca165523e6d686e28a42cfc9a7b165928b195d804e7be29037b62e692f2e0fa",
+        "sheet-prompt.txt": "b9b4e6e543fc8034e474f4a91d4463edaea04a6a6e6cefab898656c44d50fda1",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-woman/natural-weapons-3",
+      "race_gender": "wolfkin-woman",
+      "skill": "melee",
+      "style": "Natural weapons",
+      "prepared_sha256": {
+        "spec.json": "03de87bfa9b031ade23e0397bfaf173a217d743883ca0396fef64d5235558ca9",
+        "concept.json": "aacf6f03d3e4a761864e3d96ef4d36027b79bf60316b14faab1d754d629f94bd",
+        "splash-prompt.txt": "731697f51ae7083f8ba3daab92d8ee5e70906be0ff51cc4f2ab19cc766864319",
+        "sheet-prompt.txt": "e887751cf14d872eea9a2e6cea8f53097d8b0885fb4216e692c3bce76bd466fe",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-woman/elemental-magic-3",
+      "race_gender": "catkin-woman",
+      "skill": "magic",
+      "style": "Elemental",
+      "prepared_sha256": {
+        "spec.json": "55a84e847399be48466006d4f3ec8b572838faeb9c52867645e3b05010ce09e8",
+        "concept.json": "b9caae50c11dfe6b2454e785b1956d00072189b2166a5117307d0782087f511d",
+        "splash-prompt.txt": "25177764658ed98b60423860433e90e9beb719f21c69d60d29b8073ed8f16d2c",
+        "sheet-prompt.txt": "0a61858f4191399c2d940573fe3dc908408c5cac5bc2bfeec37542e601434b98",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-man/faith-2",
+      "race_gender": "easterner-man",
+      "skill": "spirit",
+      "style": "Faith",
+      "prepared_sha256": {
+        "spec.json": "3a35b03c311d3f49166a46c3fd52746b7a975c3ea892c1d2bb059a27aa40c6e4",
+        "concept.json": "f3c83346128453dc3548a7641c864835e6d8dda50dd8356a5f17717bd85ebb81",
+        "splash-prompt.txt": "f6d1385b3d22cbf0a257e5c697f55ad4732928cb1c695b8263b36329c78962ad",
+        "sheet-prompt.txt": "2e913db16686c25028315f4562f51f8fc3dceba9729d301891911c0b2200e6df",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-man/crossbow-3",
+      "race_gender": "dragonkin-man",
+      "skill": "ranged",
+      "style": "Crossbow",
+      "prepared_sha256": {
+        "spec.json": "37d5d178908332fa34b49c173a5fe54edacc22628ccecf4c54f6ba7aef96cc5a",
+        "concept.json": "f9aaa876c19f44494d105bbc5d917a131e28275126d6e354f4fbe1f0fab61edd",
+        "splash-prompt.txt": "b47951c27d5598a59fabacbc6fd270a01447b92fd24141e61da6e98d38b0c95a",
+        "sheet-prompt.txt": "1c24a1704abc1d8ceb8e13edf908cc8d053be09d35e1e4e3f025309df47188d8",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-woman/throwing-3",
+      "race_gender": "easterner-woman",
+      "skill": "ranged",
+      "style": "Throwing",
+      "prepared_sha256": {
+        "spec.json": "5e22551d56c1af8c7a6b16aba0811500c7269ffbfdce8edae8d9cba59ec9af8d",
+        "concept.json": "7375b7117862a4bb812f71ff258e22478a834730ed506c453cb8997ba5ec39f4",
+        "splash-prompt.txt": "69a5366a42fa3cb10b46397ca81bdfced7a0e3789b48b77f26b3d1a892b53a56",
+        "sheet-prompt.txt": "a1eba997a9885fe7ca8cfed4d655e48076f86f9f7e649a8252224e95e2ba38c6",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-man/firearm-2",
+      "race_gender": "wolfkin-man",
+      "skill": "ranged",
+      "style": "Firearm",
+      "prepared_sha256": {
+        "spec.json": "48b631aad85355a26ce6223490b5826dd24ed2b971e41345cf9f0b3f4bfebf08",
+        "concept.json": "e210a5d21affb972e52f23c2a86e490db413922141071817a802d2055e513edd",
+        "splash-prompt.txt": "39ec5c790de880147bb5bc035307d6357f99ee753fb5578e33bef954f720f892",
+        "sheet-prompt.txt": "53e5d6140a82dcd3241a2a9a7877806796699808d94e457bb04fb77693c0731f",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-man/beast-form-3",
+      "race_gender": "westerner-man",
+      "skill": "melee",
+      "style": "Beast form",
+      "prepared_sha256": {
+        "spec.json": "975939927863a1a6b6c302829d3bd29241c037fd3e37b13cdbceac2ee4e257c8",
+        "concept.json": "809e1df14c0286b820b974b5eec6bf78913db2bf4f60fa590f18a3c50d1e58a0",
+        "splash-prompt.txt": "7bcc3c03e43c871d17728becd3ee05bb2daf708c78893405d57cb34a0aa4fef5",
+        "sheet-prompt.txt": "b69d62e415c816a43e74ebd3deae8e6492cb12c96d5821578352335422beb1e8",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-woman/fire-magic-2",
+      "race_gender": "dragonkin-woman",
+      "skill": "magic",
+      "style": "Fire",
+      "prepared_sha256": {
+        "spec.json": "e295ea18cd590b4c611c3942c3877815c8f0f8b5e4ad704045b780b7dae35846",
+        "concept.json": "158cbbd1e00b8992be7714d213de54a68ef77dfe7dd9eaffbc7900f9b114db92",
+        "splash-prompt.txt": "53be614ecec1727bc54eeda03f7320e39a996720d922ac1996f0b1c853469e03",
+        "sheet-prompt.txt": "06579bedea02be43913a01db312dd590f71d1262cf8204874a8b7c511763c0d2",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-woman/dual-wield-3",
+      "race_gender": "southerner-woman",
+      "skill": "melee",
+      "style": "Dual wield",
+      "prepared_sha256": {
+        "spec.json": "74dad64d74def1cfa12dec1a9df8e2e4c7781add02dad6b62e2f9d58fd3e9f1b",
+        "concept.json": "d7031246e3d5ceeaf4235887b3111aa1d4d21740d1d23fc8df75c51707f14735",
+        "splash-prompt.txt": "77e8b019f40321d8dd496cb8c5dc3466bab6dcfbca5fc8e422f6114bbc86dd1c",
+        "sheet-prompt.txt": "1f2d544fce633ae1d84de1ec62f33d29fc99382c6efcd21f7812449c499d57fd",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-man/unorthodox-melee-2",
+      "race_gender": "southerner-man",
+      "skill": "melee",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "94ae63e4e69a78c91ecf56ff7d1a9937520a385878e8b35befc5ab8b344e8d3b",
+        "concept.json": "fd9dd4e7a61b4106b8bdd658585b35310c0733a658fb351f36f4cac1585fb1d2",
+        "splash-prompt.txt": "af6af7d61143ea486d5a52d3290929287d75f25a253309b1f2e90eeb4e05a2f6",
+        "sheet-prompt.txt": "8f874f89897e6b91183fbdb2268f11895de2dfd47c9029fb9e27e717cb3268e5",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-woman/lightning-magic-3",
+      "race_gender": "westerner-woman",
+      "skill": "magic",
+      "style": "Lightning",
+      "prepared_sha256": {
+        "spec.json": "c3e8b5915c7ba8e778e473489db0bf2bebb1e6402ab0228e4ba2e667f4a04112",
+        "concept.json": "4731bfe93a7b6aaf51cca7bd5665e4dd4cae53f0249d22e1de3f0d512d598fb9",
+        "splash-prompt.txt": "3bf57fd6ccd3685da967213c87181b9d0416fdf8eb15a9a13b5e34b1bf890e6c",
+        "sheet-prompt.txt": "24bcb919b99ea48da26fe417fbd60bce6d20bd9fa3190d77abe8db299fe9864c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-woman/polearm-3",
+      "race_gender": "orc-woman",
+      "skill": "melee",
+      "style": "Polearm",
+      "prepared_sha256": {
+        "spec.json": "4fb10a16e9f7bd46bae74271e6ff1bb3d4ce5e2e25fb1ace23b06c7abc867cc1",
+        "concept.json": "beb7e8668d93fbd50b786a710e1fac9b1934a36b64d27bef85dbb7911c0b9ec2",
+        "splash-prompt.txt": "f495b9b754494f59648ecf4cb00819976514e1fc2736cef7a1feef535c6bedbe",
+        "sheet-prompt.txt": "6412824c40cdae71c58b90c1b3d505a8c0aa3a4772f7ac799c9767f1cd9fab79",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-man/spirit-nature-3",
+      "race_gender": "northerner-man",
+      "skill": "spirit",
+      "style": "Nature",
+      "prepared_sha256": {
+        "spec.json": "718fa9c969b8604493dd62843d7e88664585e8d127f2e7c17a8fca496004b530",
+        "concept.json": "15ab6a52fa8e8ab21feea4fbab255aee4ecd3601af7488b68e3e57f4e2988a5c",
+        "splash-prompt.txt": "42cada4a9e54a1d04c1cf69dfdb4d3806c72003db1c42c19f5cdfeeac282b725",
+        "sheet-prompt.txt": "255ad8f3a02b00e94bb6071df582af9e6fb4fd1b616bc4ed5fbe46885fc94f40",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-man/blood-magic-3",
+      "race_gender": "elf-man",
+      "skill": "magic",
+      "style": "Blood",
+      "prepared_sha256": {
+        "spec.json": "50656c26d95106168e26623bd0826824bdfdd1797618118c0aa33116ab4a696b",
+        "concept.json": "0f1c9eec58fdb292fe4aa100a3b793ee9240e40bdf666c7e4d311c0523728ace",
+        "splash-prompt.txt": "8db35820914d2e0ddd72f64008dabaaf597167b8ed9be74ba954e16204d6a185",
+        "sheet-prompt.txt": "5be7df8fbd7d99819595a4cef9cdb62b7fb64036e4c12c8027bb3628e796d7a0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-woman/single-weapon-3",
+      "race_gender": "northerner-woman",
+      "skill": "melee",
+      "style": "Single weapon",
+      "prepared_sha256": {
+        "spec.json": "a3309f9b020f80bcd967d1d54cb40e43b2a3a357101b0145e99f229bf9679f27",
+        "concept.json": "28b78dd8e6ca34e6f123cfcd9d151319fc072fba1e23b61e889a298dbd1052ee",
+        "splash-prompt.txt": "1e7ec7d9320b745d658fab8a2a198c986ccbce3931af206802accaf7839664f9",
+        "sheet-prompt.txt": "0b9ac9666fcb6ea4321f80f15a1ba1ee0ae3480789943b5abac58c5d6bc91266",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-man/bow-3",
+      "race_gender": "catkin-man",
+      "skill": "ranged",
+      "style": "Bow",
+      "prepared_sha256": {
+        "spec.json": "256f5c34511c04204c1c87bf0d8d2745a6f51734c30303b63c6fa13cfd43794d",
+        "concept.json": "a50dd378b3ef27c9fa40f8da6b932c5230344c2c5ce5dca4dd0159a6492c5ca7",
+        "splash-prompt.txt": "f5b5a19a2ec68a48987f5066d39af9a0718bef81bd3dacf3fd1c3ae368f2fa7c",
+        "sheet-prompt.txt": "4a1aeec6025d7f1fda4bef63819419426b61a5e4df67839eb2655c69db5c69ad",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-woman/unarmed-2",
+      "race_gender": "elf-woman",
+      "skill": "melee",
+      "style": "Unarmed",
+      "prepared_sha256": {
+        "spec.json": "4bc7240eb78ad3839a9f674cb28511351a74ed751aa76c8aed0480e3b00cd6f7",
+        "concept.json": "53d7d5572658dead7d33ff40b056414ffb9e793bad167e3f06030f56d5f54143",
+        "splash-prompt.txt": "7665b9b88fa66a7ecba1e24eada2ec256c56c928686aac577709ad3610d932ed",
+        "sheet-prompt.txt": "3ab68903753edcdf943d0390974582d36525cbbbe612b8260295aece5a982919",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-man/dark-magic-3",
+      "race_gender": "orc-man",
+      "skill": "magic",
+      "style": "Dark",
+      "prepared_sha256": {
+        "spec.json": "9f5779581747dd9fc5ffb575a37328453ad7802de16755832bdf497b36d156f1",
+        "concept.json": "017fd04a122657e9c223fc3d14ad7151b30163779af025ecc339bb39425107cb",
+        "splash-prompt.txt": "5220d1530e4f2af1caed2eeafbd1239f55652e5ed88fec206db0406aeef0ee68",
+        "sheet-prompt.txt": "eedebda9a9f235fbae01380f3ca230944b769386f390ae2098e44c9792aad5d3",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-woman/frost-magic-3",
+      "race_gender": "wolfkin-woman",
+      "skill": "magic",
+      "style": "Frost",
+      "prepared_sha256": {
+        "spec.json": "7af03a9fbd5a14ac87cf33ba68f1048364064b4c4537ca147772c5aaf0bc76ec",
+        "concept.json": "d573b4f5577c48bab5310043834c99c7ed7872bc8732b32473938dad3dfb8399",
+        "splash-prompt.txt": "f938bb57fb2cc0db83c7e403ca1be78826dd91abb8c795050acaaeb677bbde4e",
+        "sheet-prompt.txt": "a2f2555d715be680f710e38dd336a34751adced743c622e096928f58dfa750d7",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-man/two-handed-graceful-3",
+      "race_gender": "dragonkin-man",
+      "skill": "melee",
+      "style": "Two-handed graceful",
+      "prepared_sha256": {
+        "spec.json": "3646d5d021097465f785bb8686d14489d79966423fae1d403da2a41a98dd8724",
+        "concept.json": "1bf451d1243696ddcd4230c74381112b3fd3e6168d8967cd6ba378efdcf0175a",
+        "splash-prompt.txt": "50c15c1d817c667a4a41854e42483729e36ce8c64397f4d6a550276657d08e9a",
+        "sheet-prompt.txt": "56862cde04c89df14bc76ee6f16a6cdbf3f31b61d1f402770226e0abd079ee3d",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-woman/two-handed-heavy-2",
+      "race_gender": "dragonkin-woman",
+      "skill": "melee",
+      "style": "Two-handed heavy",
+      "prepared_sha256": {
+        "spec.json": "bd0733d389b6aaffd423d81d5a3d8e26f0ea107bd6e0b6e5c83ab1bfd8510d83",
+        "concept.json": "40e2af0649e2d97ed9973c8bd7d89fa1ddbb7693702710c618e40309c3bc764d",
+        "splash-prompt.txt": "c414e39ad19a79ad0dec72c5e00aeb9653147d542e8430bf3c3601a3f67820be",
+        "sheet-prompt.txt": "5d27accebf7aa3e5db04d48ee6b937578225622bd4c8ac183e383aec6405aba2",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-woman/unorthodox-ranged-3",
+      "race_gender": "easterner-woman",
+      "skill": "ranged",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "f1ff7083e138e1fde8f9c6c430e752091cb480870f7785c346f80ae734b4d9b0",
+        "concept.json": "3e1b149880629cdc8b4f77c8b6a4541dda8fc9134b6cddd6ef8818c340350c7a",
+        "splash-prompt.txt": "eda989316e218dbc044568541ddc2a69ca0c781fe097b80958fcd067ef5e8e01",
+        "sheet-prompt.txt": "8bcfc35c263102df1b6931e0c52361ef86ec9d39f18a5f09ce1788959db3f309",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-man/natural-weapons-2",
+      "race_gender": "wolfkin-man",
+      "skill": "melee",
+      "style": "Natural weapons",
+      "prepared_sha256": {
+        "spec.json": "7268971ee7cbf8db5b02039f65697f8c82c4c754f00d30a40bf06593e2fee204",
+        "concept.json": "3893c518a4db8be649388cae8ea6e311b8d8c55543912e37914a70e91ee91698",
+        "splash-prompt.txt": "d6ebfc78da7165fdbf5fbe9b78bab1e869fc6217df5457124c5e399f4d9c774e",
+        "sheet-prompt.txt": "ba8917f6421503c89ac86174f00f667f2e1dc52dee67ecc005e5184cc4c31e55",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-man/draconic-3",
+      "race_gender": "southerner-man",
+      "skill": "spirit",
+      "style": "Draconic",
+      "prepared_sha256": {
+        "spec.json": "80b626b78c70e548e56a4f396eb73769074c194b55f44b781e2c40c16c50a8d2",
+        "concept.json": "489b5601e302ffbdf77f69f4c0e48566b5baf81e7f93cb4cf5ce6e3860d5b6c7",
+        "splash-prompt.txt": "d135f956400f6b076dbbad8f82949ef5763ae42b397872cde8f47a27c3afe3d3",
+        "sheet-prompt.txt": "3448c575c054cc7c2f31a9d69fa9bd012587faf5f6deed54abb9445cd3866b3c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-man/unorthodox-spirit-2",
+      "race_gender": "elf-man",
+      "skill": "spirit",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "88e2968802e82a3a4fc7eb6e34b3c4e488d00efd47d8c3228fb2f7cc702f0e0a",
+        "concept.json": "1a80f701e86dd4da248beb2029592f93ebccf2711950b0fba4bcc3c30f01aab5",
+        "splash-prompt.txt": "d4bd0f06a1bbe9e39af16169f6027045bde9194595492d34412dcf146c3c398c",
+        "sheet-prompt.txt": "9973afa8cf7604dd66ace7475adf56699e926db8775018b41cb2d641ca4af056",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-woman/unorthodox-magic-2",
+      "race_gender": "northerner-woman",
+      "skill": "magic",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "5332711cd1410a133878fe73a1c7af92b473d3f310909e1e6a1992c6fa6609f3",
+        "concept.json": "765e67e4fad0dd4edbc0c4a58ebbf3feda31b15283166e47d62d80126c0293e5",
+        "splash-prompt.txt": "e05c35e8c169b42b8dcd006e12c5fa6d187d2c8c8458683c66330bee857724ea",
+        "sheet-prompt.txt": "20fe248e7818f1cf8d15c1b37d0a21c4d20a1c753860b0aba1e5dafc1fb11be0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "elf-woman/fae-3",
+      "race_gender": "elf-woman",
+      "skill": "spirit",
+      "style": "Fae",
+      "prepared_sha256": {
+        "spec.json": "ab6a12dc0cb1a43803d81af75e9b81257529ac7bd8223003273ec69ce16c4815",
+        "concept.json": "57ff770ffccd759ee04be182035fae3c8266cb87d6109f8294ab5d270bd9d90a",
+        "splash-prompt.txt": "d00f656ed0ddacb8a1594b61cec3830c9825e6181335193c965e548a1712772e",
+        "sheet-prompt.txt": "602251a7c6ed4f9676c5d17f5443c5a3b872a469b245dfbdf0f01f27a4e54e2c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-woman/elemental-magic-3",
+      "race_gender": "westerner-woman",
+      "skill": "magic",
+      "style": "Elemental",
+      "prepared_sha256": {
+        "spec.json": "4a9826fe6125b64a942991bc9a980fe15c135ac28ce5d1f27b11e8579ea1feef",
+        "concept.json": "9301409a1855f51bb4df7d31ca2ab41744e8b7e734e809c3e43ba370f7125c65",
+        "splash-prompt.txt": "83651c3a9756804280952dff61d5308fadde4e80190b2e848bfe65980bf3bcf0",
+        "sheet-prompt.txt": "a23badf9d329f758a7668426d1f3392bf2f8a920d79d35530ec2b9796e6dafdd",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-man/weapon-and-shield-3",
+      "race_gender": "catkin-man",
+      "skill": "melee",
+      "style": "Weapon and shield",
+      "prepared_sha256": {
+        "spec.json": "a58adc1b673ee61e8e171e4ab58404a8c686d8e8e087495477ce6f0463b85a96",
+        "concept.json": "f3dda1e9196c48e89354f4457f29d5c057da2792a0d7769d9fc05a3b1c5a03ed",
+        "splash-prompt.txt": "e97ac0717ce221af4f8cf767a2c0cf950440a0a6e38c04f3d95e507a98615f93",
+        "sheet-prompt.txt": "7fb9006dbee72db623832ca4b89d4ef75aa410d2b7f82c448f876aed04b1f298",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-man/faith-2",
+      "race_gender": "northerner-man",
+      "skill": "spirit",
+      "style": "Faith",
+      "prepared_sha256": {
+        "spec.json": "1c6a77cf3a79b2ba19a897e0c5e0002745c3765f8175b6e924a7d4b115fc8881",
+        "concept.json": "349d1e068fb9f82109aa75d2a039121324206bbf0a9e970882585e7a86450b2e",
+        "splash-prompt.txt": "d9249aa2adebd7b8cd1040a339cf83c3d2f7f36665a8609e2c4ee6dd75c53d31",
+        "sheet-prompt.txt": "3ac9f0e9854bac83a7abd71dca176903759a916fe2a9f5d6eba1f843adcfb87a",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-man/holy-2",
+      "race_gender": "easterner-man",
+      "skill": "spirit",
+      "style": "Holy",
+      "prepared_sha256": {
+        "spec.json": "03f610cb278da6575679dfebddf7483a9aff771c1185a22d72dd823c697b6f19",
+        "concept.json": "b3b2a66a570b6c79cf11c79a901cc66c8620a79dbe18319823a510459dc82d52",
+        "splash-prompt.txt": "67bba8b33dd43518d7a53c5fcb26b0c4dedc7626b4728a72f4326e10d5bdfa6a",
+        "sheet-prompt.txt": "ff78fd5594d96d047beccbcf024177972333d51aa4bc2af0bb91f848b4f35798",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-man/animal-companion-2",
+      "race_gender": "orc-man",
+      "skill": "spirit",
+      "style": "Animal companion",
+      "prepared_sha256": {
+        "spec.json": "334103c0bf3ba076a14af1c355db064a158b20ab6f68e6c7536fa1de147f1f1d",
+        "concept.json": "a99a9a202e46b26bb70ce46c7c36a49a10ab7f7eeb34d8db7f424e83ed0bf911",
+        "splash-prompt.txt": "ec47599f806e830d35065643601e7f0249ff94d2ea5515f6b6874993f97dbd8c",
+        "sheet-prompt.txt": "24d8638827c0a57b2e251bcbf5c5eb089e60c3dbfcc29fb5ef769c278b4b2e22",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-man/crossbow-3",
+      "race_gender": "westerner-man",
+      "skill": "ranged",
+      "style": "Crossbow",
+      "prepared_sha256": {
+        "spec.json": "c591b90b16029fa0f65c48c1077180959df422a9f86e201051c6155e4395e71f",
+        "concept.json": "fc5730edc514ea29621634e7dbacdd70043c9b98ec78f7872f2831db18c29798",
+        "splash-prompt.txt": "40ea6c77eb59b289a3c2621189409ecb1100a21f1b66d3617159b3d854599c7d",
+        "sheet-prompt.txt": "9bc59484c0548ba1d2bab96527b23e06ef4b7701c9217c697538fa058f27664c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-woman/throwing-3",
+      "race_gender": "southerner-woman",
+      "skill": "ranged",
+      "style": "Throwing",
+      "prepared_sha256": {
+        "spec.json": "b8f5ee6c4e2ee71a437f09e7c9400be51f28fa91041aeb6b34e38ffaec703afd",
+        "concept.json": "dac9d1ee972a2f28b530c7159649e874d7302568c96496df94ea844fbe7d302d",
+        "splash-prompt.txt": "37ce042e9715bd4c83b400f8547da6afdd63be98a6188f13ded3190420e109ac",
+        "sheet-prompt.txt": "f18a84b1edd470a2f4f1466185e5abb3ce224994d0d9a8beb5045db84d1e7318",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-woman/bow-3",
+      "race_gender": "orc-woman",
+      "skill": "ranged",
+      "style": "Bow",
+      "prepared_sha256": {
+        "spec.json": "e5d2f6540136d4acad870867ac0105461d429da426f0eda46a1091d1c8258bbb",
+        "concept.json": "07efdb9929962a7a5e835ecb4d5e333972f80fb35931ceaac8641a10e4c0fe28",
+        "splash-prompt.txt": "71efd1ecc819a9aacbc6fef9fb1081c699f5608fad1eda80fd5ae04cb9452ec1",
+        "sheet-prompt.txt": "cf5352d57394caf736886fd6b80d1128ac316ce3fafbe719608c8484b3272e67",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "catkin-woman/lightning-magic-2",
+      "race_gender": "catkin-woman",
+      "skill": "magic",
+      "style": "Lightning",
+      "prepared_sha256": {
+        "spec.json": "8ca7941e66ffc2c9feb88df11fb74d4ecad765a1d14578ea268060423873bec6",
+        "concept.json": "9a9ce285605a6be0d7025c2cced112faaaf9b426ef7be406f27c4c85a11c4562",
+        "splash-prompt.txt": "3f57382d5e8cc89ad223fd93822b18382093aa4fbbe11a4a7f0b6ef8f1c4abdc",
+        "sheet-prompt.txt": "0fd3d690187ed9b167fa244eeacd65c050cc64b94c902f685c829eda9ee8d977",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "westerner-man/unarmed-2",
+      "race_gender": "westerner-man",
+      "skill": "melee",
+      "style": "Unarmed",
+      "prepared_sha256": {
+        "spec.json": "f89d715a8d36e3a793f0ba077832923f4d2785d2589e2822547e607af258cfb2",
+        "concept.json": "bb4015614cedd8b32b4a146d2f375bd575d80f5dd5a1a648aac3fcf245b727dd",
+        "splash-prompt.txt": "b3b4536398445074b5a1867fdfb8b293a4aee97ded987a8825103b67e4da5c7c",
+        "sheet-prompt.txt": "53e44f252a6bf6c251632e4c5a2ac50136908df69667d9ed9d8f8392c241465e",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-woman/draconic-3",
+      "race_gender": "wolfkin-woman",
+      "skill": "spirit",
+      "style": "Draconic",
+      "prepared_sha256": {
+        "spec.json": "011da1e85943a6c7f212c6889d543d06b488429f8d41a0cef2a6f7846069fc04",
+        "concept.json": "a96f49194cf97a01993a2e8b2a5f1556705b6b6e9cbcea39f2d6dadce8fcf451",
+        "splash-prompt.txt": "af5cb463465f3d702afee7636ee85a525adb3138f6ee57b0e50d5d363da16179",
+        "sheet-prompt.txt": "4a182897c4dd90e6659cb2eea8b3669e82da1a17bcef7d049c6956a2152950ea",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "wolfkin-man/two-handed-graceful-2",
+      "race_gender": "wolfkin-man",
+      "skill": "melee",
+      "style": "Two-handed graceful",
+      "prepared_sha256": {
+        "spec.json": "03b2717d9816d3079c0cbebece2299afc435ce6f006c81d7bedad4846d738385",
+        "concept.json": "74ca7bacdb59415d2a3f3074b89d49219fca1878743b2814de4af29f9ecce637",
+        "splash-prompt.txt": "c1490f96cccf9b9577bfa17d51d120e8db64bd05abea776da1e1c09c5893c62a",
+        "sheet-prompt.txt": "4441b5283fc187f68aa1b4d632d0ebb38cb21a76aea199fa95142a4fe3ff325c",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-woman/unorthodox-melee-2",
+      "race_gender": "northerner-woman",
+      "skill": "melee",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "7c314708ff0ac696c626368432420fb0f921d78acc8aaf9c9f31c8caa74a4851",
+        "concept.json": "01a7f1623765c8ca54fefd6e84f5a36ee3a23505d9b6c3776016f8cf6bde2c08",
+        "splash-prompt.txt": "9667397c8d8c056b63fe86300809e236c87e5fa43d18b80f0badac612f9beb0a",
+        "sheet-prompt.txt": "4cd0caecc06a4a501af28af674a700d3ae34069b5ae2b1462520ca16b9572198",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "easterner-woman/firearm-3",
+      "race_gender": "easterner-woman",
+      "skill": "ranged",
+      "style": "Firearm",
+      "prepared_sha256": {
+        "spec.json": "3caa46224d5a97793eb383f061fbc0c053c02862e2c56fc132a8cbdc791bae3a",
+        "concept.json": "9253b4d4d2d3331d519a684901a8ceda60c99cdd0fcc1a17c249ddb295fea296",
+        "splash-prompt.txt": "7406ddfbe4a01482f52f6b135cc03884a9ca3688e13fd84dfa6eca62079e12e3",
+        "sheet-prompt.txt": "dd15b31e6a232ec4ad3358a5ba66ce01b691439aa8420f6ff69581b37a5f7503",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-woman/unorthodox-ranged-3",
+      "race_gender": "dragonkin-woman",
+      "skill": "ranged",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "bc95165fa987db8980f608a5cfb2932ad9055293ee21a09b744a7004bddc2e6c",
+        "concept.json": "dec1e3e892d39589a302143404587972f8ee2e8d2c04667f58b2ff48427ff852",
+        "splash-prompt.txt": "c24585c421cc916a0bd62c96bba54949255790f4a697ddf534d55bead76b9f30",
+        "sheet-prompt.txt": "ea34b253088747ce63cc70c514990ae6c3632ff04b68863d0f4b03cefe5f1c18",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "orc-woman/fire-magic-3",
+      "race_gender": "orc-woman",
+      "skill": "magic",
+      "style": "Fire",
+      "prepared_sha256": {
+        "spec.json": "dd94788c7442afb7d878ca7807f9017207d3a67cb16702ea80dc85ca811a258d",
+        "concept.json": "5fed04701cf83f6df5ec3d4a159fe4f7058346aa07ee0fcbc66f0d0a135b2672",
+        "splash-prompt.txt": "82e1ea64c54f5953960609ecc75b00c4c569e165ea07b152d2ac214c87f0d3d0",
+        "sheet-prompt.txt": "8445193016594735dfe958346463e2ed44a233daeb470ab8f3d2ac30c50e62c3",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "southerner-man/blood-magic-3",
+      "race_gender": "southerner-man",
+      "skill": "magic",
+      "style": "Blood",
+      "prepared_sha256": {
+        "spec.json": "71306950fccc8936d0d254d64d02043c0dad068d8204963cec4be17e283cb0f8",
+        "concept.json": "0817fa301e1236c494fe9d04cf28bff504926310db2728e02ea4c0d6e4950252",
+        "splash-prompt.txt": "f5151530f8b6c81fee5a8bbd2e187a77f0a317ce3196b811545d8a0ba3365b73",
+        "sheet-prompt.txt": "d7f148023b412203356864cf9396f6dfa3a3b08d75524bc140419a55abd4c8c6",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "dragonkin-man/unorthodox-magic-2",
+      "race_gender": "dragonkin-man",
+      "skill": "magic",
+      "style": "Unorthodox",
+      "prepared_sha256": {
+        "spec.json": "993264063be3be4d6865fb4b8d29fedb2ea63de8d5d6b979257bbcdfc5587816",
+        "concept.json": "5483c45413c695bfbe312c506d775ad0dd0d5de3c919271387387d8609f070d4",
+        "splash-prompt.txt": "8fe5fb33247b4566e0bafe4db95212bcfa05a52066afdfa0a703b46697aa268c",
+        "sheet-prompt.txt": "4c962db9e150034877a6bc6e64e2a854612101e5fca801ab48d53b25404faf91",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    },
+    {
+      "look": "northerner-man/dual-wield-2",
+      "race_gender": "northerner-man",
+      "skill": "melee",
+      "style": "Dual wield",
+      "prepared_sha256": {
+        "spec.json": "4481e1ca81547bb36c8831132de36b8d41dbe1d3ed4729f513d60ddab765ee04",
+        "concept.json": "2b2da5f5c7d17e32c865e5481dcf41007d83ef6a67cde3a226592218143caba6",
+        "splash-prompt.txt": "888cb11e08261055446efd4e3fe5351816a43fc79f58bcf4d2f922965528bc28",
+        "sheet-prompt.txt": "290b56c6c5a08a936d1d921944de016e64efffa5d6a807acc6a6a6d66f1a61d0",
+        "template.png": "94843e87416dfc685cd0c2b3e7396a4b698068c13a8ee09ed079ab0ef981a68c"
+      }
+    }
+  ],
+  "raw_plan_sha256": "20b010777cff5afd3044dddc23f2ace2d877ea5bd672d226713740e0cf259dea"
+}

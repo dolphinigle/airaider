@@ -1,0 +1,37 @@
+{
+  "plan_sha256": "20b010777cff5afd3044dddc23f2ace2d877ea5bd672d226713740e0cf259dea",
+  "prepared_looks": 100,
+  "distinct_race_gender_skill_style_groups": 100,
+  "race_gender_buckets": 18,
+  "skill_styles": 28,
+  "male_looks": 50,
+  "female_looks": 50,
+  "audited_prompt_hashes_matched": 200,
+  "opaque_template_hashes_matched": 100,
+  "launch": {
+    "unit": "airaider-e0488-trial.service",
+    "invocation": "e435d8295a73405581069a720734247c",
+    "at": "2026-12-10T11:57:06.568486+00:00",
+    "restart": "no",
+    "prior_queues_inactive": true,
+    "prior_pause_retained": true
+  },
+  "checks_without_provider_calls": [
+    "Shell parse and Python compilation passed.",
+    "Stubbed source art confirmed that a splash request does not start a sheet.",
+    "Stubbed sheet required the existing splash and passed the template then splash to the worker.",
+    "Stubbed transparent splash and opaque magenta sheet passed native alpha checks.",
+    "The shell worker stripped API keys and base URL overrides.",
+    "A stubbed first attempt reached the delivery verification with one draw per role and one review phase.",
+    "A duplicate look claim was rejected before issuing a new draw.",
+    "A source hold ended the look; quota and unresolved receipts stopped the cohort.",
+    "The sheet request bound the exact template and generated splash hashes before drawing."
+  ],
+  "retained_preflight": {
+    "path": "raw/preflight-legacy-alias-discrepancy",
+    "look": "elf-man/ranged-7",
+    "difference": "Live prepare uses the legacy mapping alias in the personality line where the E-0487 audit used only the personality group.",
+    "resolution": "The trial uses authored fighting-style rows with explicit archetypes and exact audited prompt hashes.",
+    "image_calls": 0
+  }
+}

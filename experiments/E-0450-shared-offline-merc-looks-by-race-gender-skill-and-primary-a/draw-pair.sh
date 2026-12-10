@@ -3,6 +3,12 @@
 set -euo pipefail
 work=$(realpath "${1:?draw-pair.sh requires a prepared look directory}")
 [[ -s "$work/spec.json" && -s "$work/splash-prompt.txt" && -s "$work/sheet-prompt.txt" && -s "$work/template.png" ]]
+case "${2:-pair}" in
+    pair) parts=(splash sheet) ;;
+    splash) parts=(splash) ;;
+    sheet) parts=(sheet) ;;
+    *) printf 'Expected pair, splash or sheet.\n' >&2; exit 64 ;;
+esac
 exec 9>>"$work/draw.lock"
 flock -n 9 || exit 75
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
@@ -34,7 +40,10 @@ PY
 }
 
 cd "$work"
-for part in splash sheet; do
+if [[ "${parts[*]}" == sheet ]]; then
+    valid_png "$work/splash.png" true || exit 65
+fi
+for part in "${parts[@]}"; do
     transparent=true
     if [[ "$part" = sheet ]] && [[ "$(tail -n 1 "$work/sheet-prompt.txt")" == *'#FF00FF'* ]]; then
         transparent=false

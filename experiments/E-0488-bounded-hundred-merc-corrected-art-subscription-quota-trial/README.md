@@ -20,11 +20,15 @@ Run 100 combat mercs, then stop for a usage comparison. The coordinator stated t
 
 Use the E-0487 reviewed catalog and current preparation renderer unchanged. Sol handles image production through the Codex subscription. Code gates precede one combined Luna medium sprite read per generated asset version; splash and face visual review remains pending. No paid API. Preserve original images, prepared inputs, candidates, receipts and installed media. Prefer genuinely never-drawn IDs across race, gender and fighting style, with a frozen allowlist and fresh version-specific preparation directories. The old work-skill queue, broad production queue, and reset/continuation monitors stay stopped. Save native uncut sources for deferred checks.
 
-The starting weekly allowance is designer-reported **91% remaining**, not a logged account-meter measurement. Record any machine-readable allowance measurement separately with its timestamp and window. Token logs alone do not establish a percentage of the weekly subscription allowance. Compare the same meter at the end; do not infer exact account usage from token counts or include usage across a reset as one uninterrupted window.
+The designer-reported starting weekly allowance is **91% remaining**. A read-only authenticated Codex account meter confirmed **9% used / 91% remaining** at 2026-12-10 11:52:06 UTC, window 10,080 minutes and reset epoch 1797492516. Saved minimal receipt: `raw/account-limits-start.json`. No model turn or image call was made for this reading. Record any subsequent meter separately with its timestamp and window. Token logs alone do not establish a percentage of the weekly subscription allowance. Compare the same meter at the end; do not infer exact account usage from token counts or include usage across a reset as one uninterrupted window.
 
 ## Result
 
-Worker preparing the finite cohort. Source hashes and durable limits are checked before drawing. This record will hold the run manifest, terminal status, generated/held/installed counts and available usage receipts.
+Started at **2026-12-10 11:57:06 UTC** in `airaider-e0488-trial.service` with `Restart=no`. Frozen plan SHA-256: `20b010777cff5afd3044dddc23f2ace2d877ea5bd672d226713740e0cf259dea`; tracked selection and hashes: `cohort.json`. The 100 unique fresh groups cover 50 men, 50 women, all 18 race/gender groups and all 28 skill/style combinations. All 200 prompt hashes match E-0487. Launch meter: 9% used / 91% remaining at 11:57:07 UTC. Maximum 100 claims and 200 first-attempt image calls; restarting the same plan is refused.
+
+Preflight retained a legacy-alias discrepancy in `raw/preflight-legacy-alias-discrepancy/`: `elf-man/ranged-7` gets a fallback archetype in live preparation omitted by the E-0487 audit. No drawing occurred in preflight. The actual trial selects authored style rows with explicit archetypes and exact audited prompt hashes. No prompt directions were changed.
+
+Status: `python3 experiments/E-0488-bounded-hundred-merc-corrected-art-subscription-quota-trial/trial.py status`. Evidence lives in `raw/e0487-v1/`, including final `finished.json` and `quota-after.json`. Stop with `systemctl --user stop airaider-e0488-trial.service`. The broad queue pause stays intact. `validation.json` records frozen-input and stub-check evidence. `publish.py` separately validates and publishes passing exact deliveries after terminal state.
 
 ## Verdict
 
