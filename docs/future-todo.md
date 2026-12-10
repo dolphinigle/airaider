@@ -836,3 +836,11 @@ Today a relic has one of 34 subtypes under its six Types (`RELIC_SUBTYPES`, data
 **Status:** open · **Reported:** 2026-12-10
 
 The designer, verbatim: "add small todo for v6 to rename manpower to command limit". The player-facing name of the company's size limit (the Prestige ladder's +1 manpower, the Dormitory rooms, the roster's cap) becomes "command limit" in v6; v5 keeps "manpower".
+
+## FT-095 — v6: players can share the unit art they generate with other players
+
+**Status:** open (v6, the AI server's job, FT-064) · **Reported:** 2026-12-10
+
+The designer, verbatim: "for v6, add a todo: ability for users to allow images they generated to be used by other players -- this is the ai server's job. specifically, requests made by user carrying a certain flag that asks to draw both pose and splash arts can be flagged so it allows the art to be used by other players too."
+
+So the AI server (FT-064) takes an opt-in flag on a player's art request: a request that draws both the poses (the sprite sheet) and the splash art of a unit can carry it, and the server then keeps that art for other players' games too. The client only sets the flag; storing the shared art, and dealing it to other players, is the server's work.
