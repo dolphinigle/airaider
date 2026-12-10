@@ -2,7 +2,7 @@
 
 Selection for D-1252 / E-0489, 2026-12-10. These originals are retained in the author cache. The present seasonal hold and melodic quest/battle slots leave 64 works without a suitable situation. This is a scene-fit selection from the publisher’s descriptions and instrumentation; it is not a claim that every excluded piece has had a complete listening review.
 
-The 22 newer works below are a separate licensing hold.
+Counts are by work; a shipped instrumental arrangement counts as using that work. The 22 newer works below are a separate licensing hold.
 
 ## Short jingles and stingers (12)
 

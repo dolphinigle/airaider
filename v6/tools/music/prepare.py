@@ -297,7 +297,9 @@ if __name__ == "__main__":
     parser.add_argument("action", choices=("master", "check", "routes", "credits"))
     parser.add_argument("ids", nargs="*")
     parser.add_argument("--cache", type=Path, default=CACHE)
-    args = parser.parse_args()
+    parser.add_argument("--output", type=Path, default=AUDIO, help="Audio directory; use an unwatched staging directory for a batch")
+    args = parser.parse_intermixed_args()
+    AUDIO = args.output
     library = load_catalog()
     if args.action == "check":
         check(library)

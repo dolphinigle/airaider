@@ -195,7 +195,8 @@ def install():
         assert source.is_file(), source
         target = RELEASE / "audio" / name
         if not target.exists():
-            target.hardlink_to(source.resolve())
+            # Keep inode attributes on already watched live files untouched.
+            shutil.copyfile(source, target)
     (RELEASE / "library.json").write_text(json.dumps(library, ensure_ascii=False, indent=2) + "\n")
     (RELEASE / "CREDITS.txt").write_text(prepare.release_credits(library))
     (RAW / "route-changes.json").write_text(json.dumps(changes, indent=2) + "\n")
@@ -212,15 +213,19 @@ def publish():
         track = final_recording(name)
         source = RELEASE / "audio" / (track["id"] + ".ogg")
         assert source.is_file(), source
+    pending_catalog = RAW / "library-publish.json"
+    pending_credits = RAW / "credits-publish.txt"
+    shutil.copyfile(RELEASE / "library.json", pending_catalog)
+    shutil.copyfile(RELEASE / "CREDITS.txt", pending_credits)
     for name in selections():
         track = final_recording(name)
         source = RELEASE / "audio" / (track["id"] + ".ogg")
         target = live / source.name
         if not target.exists():
             target.hardlink_to(source.resolve())
-    prepare.CATALOG.write_text((RELEASE / "library.json").read_text())
-    (prepare.MUSIC / "CREDITS.txt").write_text((RELEASE / "CREDITS.txt").read_text())
     (live / "hold-buckley-mr-lonogan.ogg").unlink(missing_ok=True)
+    pending_credits.replace(prepare.MUSIC / "CREDITS.txt")
+    pending_catalog.replace(prepare.CATALOG)
     print("Published", len(list(prepare.all_tracks(library))), "recordings in one batch.")
 
 

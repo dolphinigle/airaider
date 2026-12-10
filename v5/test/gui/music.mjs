@@ -7,7 +7,7 @@ import { readFileSync } from 'node:fs';
 
 const [url, save] = process.argv.slice(2);
 const fixture = JSON.parse(readFileSync(save, 'utf8'));
-const lib = JSON.parse(readFileSync(new URL('../../../v6/apps/game/music/library.json', import.meta.url)));
+const lib = JSON.parse(readFileSync(process.env.MUSIC_CATALOG ?? new URL('../../../v6/apps/game/music/library.json', import.meta.url)));
 const quest = fixture.quest.board.find(q => q.id === fixture.quest.plan.quest);
 // Keep the visual sequence while guaranteeing this audio fixture reaches a victory.
 for (const node of quest.nodes) {
