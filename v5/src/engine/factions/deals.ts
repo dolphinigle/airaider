@@ -11,7 +11,7 @@ import { RACES, WORK_SKILLS, raceLabel, raceWord } from '../data';
 import type { DealFaction, GameState, OfferKind, RelationEvent, WeirdMod } from '../types';
 import { float, pick, weighted, type RngState } from '../rng';
 import { factionPerson, factionPersonSeen, givenOf } from '../names';
-import { addFavour, favour, questsOpen } from './index';
+import { addFavour, factionsOpen, favour, questsOpen } from './index';
 import { otherSide, relationOf, runningRelations } from './relations';
 
 // ------------------------------------------------------------ the faction-or-not roll (point 402) and which faction (point 405)
@@ -37,18 +37,25 @@ export function dealOdds(s: GameState, slot: 'quest' | 'offer'): number {
 export const relationSlot = (e: Pick<RelationEvent, 'kind'>): { slot: 'quest' | 'offer'; kinds?: readonly OfferKind[] } =>
   e.kind === 'military' ? { slot: 'quest' } : { slot: 'offer', kinds: e.kind === 'trade' ? ['supply', 'relic'] : ['loan', 'captive'] };
 
+/**
+ * The sides of a relation event that deal its work. D-1103 point 1344 (the designer: "conflict quest should come whatever your favour is."):
+ * a conflict's sides deal whatever the company's favour with them, once the Embassy stands (factionsOpen); any other event's sides only
+ * from favour 10 (questsOpen, point 408).
+ */
+export const eventSides = (s: GameState, e: Pick<RelationEvent, 'a' | 'b' | 'stance'>): string[] =>
+  [e.a, e.b].filter(id => (e.stance === 'conflict' ? factionsOpen(s) : questsOpen(s, id)));
 /** A faction deal as rolled: its faction, and the relation event that dealt it (absent: the plain roll). */
 export interface DealPick { faction: FactionDef; event?: RelationEvent }
 /**
  * Point 402: a card or an offer first rolls whether it is a faction one. One draw: under the plain odds (dealOdds) a faction by weight;
  * else under each running relation event's P.factionDeals.relation.deals a week spread over the slots of its kind (`n`, this week's), one of
- * its sides past 10 (point 405: an event's own odds ignore favour); else none. `kinds`: the offer kinds the office can deal now (an event
+ * its sides that deal (eventSides: a conflict's whatever the favour, point 1344; another event's past 10; point 405: an event's own odds ignore favour); else none. `kinds`: the offer kinds the office can deal now (an event
  * none of whose kinds it can deal adds nothing). No draw at all when nothing can be dealt, so a game with no faction past 10 plays as before.
  */
 export function rollDeal(s: GameState, slot: 'quest' | 'offer', n: number, kinds: readonly string[] = []): DealPick | null {
   const open = dealingFactions(s), base = dealOdds(s, slot), per = Math.min(1, P.factionDeals.relation.deals / Math.max(1, n));
   const evs = runningRelations(s).flatMap(e => {
-    const at = relationSlot(e), sides = [e.a, e.b].filter(id => questsOpen(s, id));
+    const at = relationSlot(e), sides = eventSides(s, e);
     return at.slot === slot && (!at.kinds || at.kinds.some(k => kinds.includes(k))) && sides.length ? [{ e, sides }] : [];
   });
   if (base + per * evs.length <= 0) return null;
@@ -61,13 +68,13 @@ export function rollDeal(s: GameState, slot: 'quest' | 'offer', n: number, kinds
 /**
  * D-1103 point 1333 (the designer: "when a cold war / conflict opens, it should GUARANTEE one of their quests at that week (i.e., guaranteed
  * conflict quest on conflict opening week)"): each conflict starting this week (a War, a Trade war, a Cold war) deals one of its own works
- * this week for sure: the first card or offer of its slot is its deal, from one of its sides past 10 (point 408: a faction below 10 deals
- * none, so with neither side past 10 nothing is guaranteed). An offer slot needs one of the event's kinds the office can deal (`kinds`).
+ * this week for sure: the first card or offer of its slot is its deal, from either side whatever the company's favour (point 1344;
+ * the Embassy built). An offer slot needs one of the event's kinds the office can deal (`kinds`).
  * The callers put these first and roll the rest as before (rollDeal).
  */
 export function openingDeals(s: GameState, slot: 'quest' | 'offer', kinds: readonly string[] = []): DealPick[] {
   return runningRelations(s).filter(e => e.stance === 'conflict' && e.starts === s.week).flatMap(e => {
-    const at = relationSlot(e), sides = [e.a, e.b].filter(id => questsOpen(s, id));
+    const at = relationSlot(e), sides = eventSides(s, e);
     if (at.slot !== slot || (at.kinds && !at.kinds.some(k => kinds.includes(k))) || !sides.length) return [];
     return [{ faction: FACTION[sides.length > 1 ? pick(s.rng, sides) : sides[0]!]!, event: e }];
   });

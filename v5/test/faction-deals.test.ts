@@ -327,7 +327,7 @@ describe('D-1103 point 1180: the Broker\'s Hall\'s requests come from factions t
 
 describe('D-1103 point 1333: a conflict deals one of its works for sure in its opening week', () => {
   const ev = (kind: RelationEvent['kind'], starts: number): RelationEvent => ({ id: 'rOpen', a: 'woods', b: 'horde', kind, stance: 'conflict', announced: starts - 3, starts, ends: starts + 8 });
-  it('a War starting this week: a board card is its quest, every seed; the week after, only the usual odds', () => {
+  it('a War starting this week: a board card is its quest, every seed; the week after, only the usual odds', async () => {
     for (let seed = 1; seed <= 12; seed++) {
       const s = withFavour({ woods: 20, horde: 20 }, seed);
       s.factions!.relations = [ev('military', s.week)];
@@ -336,10 +336,17 @@ describe('D-1103 point 1333: a conflict deals one of its works for sure in its o
       expect(cards.length).toBeGreaterThanOrEqual(1);
       expect(['woods', 'horde']).toContain(cards[0]!.faction!.id);
     }
-    // neither side past 10: nothing guaranteed (point 408)
-    const low = withFavour({ woods: 5, horde: 5 });
-    low.factions!.relations = [ev('military', low.week)];
-    expect(makeBoard(low).some(q => q.faction?.event === 'rOpen')).toBe(false);
+    // D-1103 point 1344 (the designer: "conflict quest should come whatever your favour is."): neither side past 10, even one below 0, still deals it
+    for (const f of [{ woods: 5, horde: 5 }, { woods: -20, horde: 0 }]) {
+      const low = withFavour(f);
+      low.factions!.relations = [ev('military', low.week)];
+      expect(makeBoard(low).some(q => q.faction?.event === 'rOpen')).toBe(true);
+    }
+    // a relation event that is not a conflict keeps point 408's gate: below 10 it deals nothing
+    const { eventSides } = await import('../src/engine/factions/deals');
+    const calm = withFavour({ woods: 5, horde: 5 });
+    expect(eventSides(calm, { a: 'woods', b: 'horde', stance: 'conflict' })).toEqual(['woods', 'horde']);
+    expect(eventSides(calm, { a: 'woods', b: 'horde', stance: 'alliance' })).toEqual([]);
   });
   it('a Trade war starting this week: a new office offer is its Supply request, every seed (a Cold war the same, its loan from an office tier 2 on)', () => {
     for (let seed = 1; seed <= 12; seed++) {
