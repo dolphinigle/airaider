@@ -324,6 +324,19 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(none.asked).toEqual([]);
   }, 180_000);
 
+  it('D-1103 point 1345: splash only draws the kept look as written: a pose the spec check fails is never swapped for a dealt one', async () => {
+    expect(full).toBeDefined();
+    const pose = 'a sadistic grin, cracking the whip toward the viewer, one boot planted forward', spec = full!.look.spec as Record<string, unknown>;
+    const kept = { ...full!.look, spec: { ...spec, _kit: ['bullwhip'], poses: { ...(spec.poses as object), splash: pose } } };
+    for (const seed of [51, 52]) {
+      const { f } = stubFetch(answer(), ...images());
+      const r = await regenerate(input, { key: KEY, dir, fetch: f, seed, part: 'splash', current: { art: full!.art!, look: kept }, ...cut });
+      const got = r.look.spec as { poses: { splash: string }; clothes?: string; body?: string };
+      expect(got.poses.splash).toBe(pose); // the check fails it (no "bullwhip"), and it stands
+      expect(got.clothes).toBe(spec.clothes); expect(got.body).toBe(spec.body); // nothing tidied
+    }
+  }, 180_000);
+
   it('D-1103 point 1083: Look only: one writer call, no image, the whole look as edits; then Splash on the shared art draws from the edited look', async () => {
     const SET = 'img/units/easterner-woman/alchemy', one = stubFetch(answer(), ...images()), steps: string[] = [];
     const w = await regenerate(input, { key: KEY, dir, fetch: one.f, seed: 49, part: 'lookonly', set: SET, onStep: (_n, _of, l) => steps.push(l), ...cut });

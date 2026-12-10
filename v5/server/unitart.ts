@@ -321,7 +321,11 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     step(STEP_LABELS[part][1]!);
     if (part === 'splash') { // point 1044: no writer: the kept spec (with the player's edits) draws the splash and faces again
       // point 1083: the player's lines stand as typed (the check's fallbacks and tidy never rewrite an edited line)
-      const checked = checkSpec(curSpec!, deal), drawn = applyLookEdits(checked.spec, input.edits);
+      // D-1103 point 1345 (the designer: "why does redraw splash only sometimes regenerate the splash pose?", then "for "draw splash only" just
+      // never recreate the spslash look / just trust the player"): the kept look is drawn exactly as written (an edited line, once drawn, is the
+      // kept look's and its edit is cleared), the player's edits on it; the check only reports, its fallbacks and tidy never touch it. They did:
+      // a kept pose the check failed (the player's whip scene not naming the kit's "bullwhip") fell back to a dealt pose, a new one each redraw
+      const checked = checkSpec(curSpec!, deal), drawn = applyLookEdits(curSpec!, input.edits);
       look = { ...cur!.look!, spec: drawn as unknown as Record<string, unknown> };
       pSplash = splashPrompt(drawn);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
