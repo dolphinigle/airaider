@@ -17,20 +17,29 @@ export const ART_RACE: Record<Race, string> = { northerner: 'northerner', wester
 /** The race and gender's art table (undefined for a race or gender with none). */
 export const artTable = (race: string, gender: string): ArtTable | undefined => TABLES[`${ART_RACE[race as Race]}-${gender}`];
 
+/** D-1211's body types by gender (the art tables' words). D-1103 point 1343 (the designer: "also add a chubby body type for men (women already
+ *  have thick)"): chubby, the men's soft heavy build; no art table row has it, so it deals at BODY_FLOOR. */
+export const BODY_TYPES: Record<string, readonly string[]> = { man: ['hunk', 'bara', 'musclegut', 'bear', 'chubby', 'lean', 'mature', 'slender'], woman: ['curvy', 'slender', 'voluptuous', 'athletic', 'thick'] };
+/** D-1103 point 1342 (the designer, on the bodies a table's quota left at 0, e.g. slender orc men: "remove that restriction, allows them to be
+ *  dealt just rarer"): every body type of the gender is dealt, one at the table's quota or BODY_FLOOR when the quota has none (1 of about 46). */
+export const BODY_FLOOR = 1;
+export const bodyWeights = (t: Pick<ArtTable, 'body'>, gender: string): Record<string, number> =>
+  Object.fromEntries([...new Set([...(BODY_TYPES[gender] ?? []), ...Object.keys(t.body)])].map(b => [b, t.body[b] || BODY_FLOOR]));
 /** D-1216 (D-0838): the bodies that may carry a bulge, besides two hunks a table. */
-const BULGE_BODIES = ['bara', 'musclegut', 'bear'];
+const BULGE_BODIES = ['bara', 'musclegut', 'bear', 'chubby']; // point 1343: chubby is a heavy man too (character-art rule: a third of the heavy men)
 export interface BodyDeal { body: string; heightCm: number; bulge?: boolean; fur?: Merc['fur'] }
 
 /**
- * D-1211, D-1216: a unit's body, height, bulge and fur, on its own hashed stream (no s.rng draw). Body: weighted by the table's quota;
- * height: one of the rows with that body (any row if none has it); bulge (men): a third of the bara, musclegut and bear men, and
+ * D-1211, D-1216: a unit's body, height, bulge and fur, on its own hashed stream (no s.rng draw). Body: weighted by the table's quota (a body it
+ * has none of at BODY_FLOOR, point 1342);
+ * height: one of the rows with that body (any row if none has it); bulge (men): a third of the bara, musclegut, bear and chubby men, and
  * 2 / the hunk count of the hunks; fur: wolfkin and catfolk men furry by the table's share, else ears; dragonkin men scales.
  */
 export function dealBody(seed: number, id: string, race: string, gender: string): BodyDeal | null {
   const t = artTable(race, gender);
   if (!t) return null;
   const r = seedRng(hash(`${seed}:${id}:body`));
-  const body = weighted(r, Object.keys(t.body), b => t.body[b]!);
+  const w = bodyWeights(t, gender), body = weighted(r, Object.keys(w), b => w[b]!); // point 1342: a body the quota left out at BODY_FLOOR
   const rows = t.heights.filter(h => h[1] === body);
   const heightCm = pick(r, rows.length ? rows : t.heights)[0];
   const out: BodyDeal = { body, heightCm };
@@ -76,7 +85,7 @@ export const LORE_MAX = 600; // D-1103 point 1241 (the designer: "image gneerait
 export const LOOK_MAX = 600;
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */
 /** D-1103 point 1002: the Body types a unit may take, its race and gender's art table's (the dealt ones), as trait names. */
-export const bodyTypesFor = (m: Pick<Merc, 'traits'>): string[] => Object.keys(artTable(traitOf(m, 'race'), traitOf(m, 'gender'))?.body ?? {}).map(bodyTypeName);
+export const bodyTypesFor = (m: Pick<Merc, 'traits'>): string[] => { const g = traitOf(m, 'gender'), t = artTable(traitOf(m, 'race'), g); return t ? Object.keys(bodyWeights(t, g)).map(bodyTypeName) : []; }; // point 1342: every body type of the gender
 export const SHOWN_MAX = 40;
 /** D-1103 point 1259: a flavor line's length (a speech sample, a greeting, a bark, the persona, the speech tone), and how many lines a
  *  list takes (the speech samples, each bark's): Claude's numbers, room above what the recruit call writes (D-0361's two short remarks). */

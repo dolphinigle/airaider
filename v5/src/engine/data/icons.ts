@@ -29,7 +29,7 @@ export const TRAIT_GLYPH: Record<string, string> = {
   Depressive: '🌧️', Pessimist: '☁️', Optimist: '🌈', Sanguine: '😄',
   Avatar: '👑', // D-1103 point 911
   // D-1212: the Body type (the dealt body; no pictures, the emoji everywhere)
-  Hunk: '🦾', Bara: '🦬', Musclegut: '🍺', Bear: '🐻', Lean: '🐆', Mature: '🧔', Slender: '🎋', Curvy: '🍐', Voluptuous: '🍒', Athletic: '🤸', Thick: '🌳',
+  Hunk: '🦾', Bara: '🦬', Musclegut: '🍺', Bear: '🐻', Chubby: '🧸', Lean: '🐆', Mature: '🧔', Slender: '🎋', Curvy: '🍐', Voluptuous: '🍒', Athletic: '🤸', Thick: '🌳',
 };
 /** A trait kind's glyph, for a trait with none of its own (a background, an injury). */
 export const TRAIT_KIND_GLYPH: Record<string, string> = { race: '🧬', gender: '⚥', background: '🎒', body: '🧍', mark: '✳️', personality: '💭', mood: '🌤️', injury: '✚', style: '🤺', build: '🧍', avatar: '👑' };

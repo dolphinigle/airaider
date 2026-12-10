@@ -3,6 +3,7 @@
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import { artTable, dealBody, newMerc, sizeTrait } from '../src/engine/roster';
+import { BODY_TYPES, bodyWeights } from '../src/engine/roster/body';
 import { seedRng } from '../src/engine/rng';
 import type { ArtSet, EditField, GameState, Merc, UnitLook } from '../src/engine/types';
 import { bodyTypesFor } from '../src/engine/roster';
@@ -23,14 +24,26 @@ describe('D-1211, D-1216: the art deal at recruit', () => {
   });
   it('the body follows the table quota (within 3 points over 4,000 deals); the height is a row of that body; women never bulge', () => {
     for (const [race, gender] of [['orc', 'man'], ['catfolk', 'woman'], ['northerner', 'man']] as const) {
-      const t = artTable(race, gender)!, ds = deals(race, gender), total = Object.values(t.body).reduce((a, x) => a + x, 0);
-      for (const [b, n] of Object.entries(t.body)) expect(Math.abs(ds.filter(d => d.body === b).length / ds.length - n / total), `${race} ${gender} ${b}`).toBeLessThan(0.03);
+      const t = artTable(race, gender)!, ds = deals(race, gender), w = bodyWeights(t, gender), total = Object.values(w).reduce((a, x) => a + x, 0);
+      for (const [b, n] of Object.entries(w)) expect(Math.abs(ds.filter(d => d.body === b).length / ds.length - n / total), `${race} ${gender} ${b}`).toBeLessThan(0.03);
       for (const d of ds) {
         const rows = t.heights.filter(h => h[1] === d.body);
         expect((rows.length ? rows : t.heights).some(h => h[0] === d.heightCm)).toBe(true);
       }
       if (gender === 'woman') expect(ds.some(d => d.bulge || d.fur)).toBe(false);
     }
+  });
+  it('D-1103 point 1342: every body type of the gender is dealt, one the table has no quota for rarely (slender and lean orc men)', () => {
+    for (const race of ['northerner', 'westerner', 'easterner', 'southerner', 'elf', 'orc', 'catfolk', 'wolfkin', 'dragonkin']) for (const gender of ['man', 'woman']) {
+      const t = artTable(race, gender); if (!t) continue;
+      const got = new Set(deals(race, gender, 3000).map(d => d.body));
+      for (const b of BODY_TYPES[gender]!) expect(got.has(b), `${race} ${gender} ${b}`).toBe(true);
+    }
+    const orc = deals('orc', 'man', 4000), slender = orc.filter(d => d.body === 'slender').length / orc.length;
+    expect(slender).toBeGreaterThan(0.005); expect(slender).toBeLessThan(0.05);
+    // point 1343 (the designer: "chubby should be rare"): no table has a chubby quota, so every race's men deal it at the floor, about 2%
+    for (const race of ['northerner', 'orc', 'elf', 'wolfkin']) { const ds = deals(race, 'man', 4000), c = ds.filter(d => d.body === 'chubby').length / ds.length; expect(c, race).toBeGreaterThan(0.005); expect(c, race).toBeLessThan(0.04); }
+    expect(deals('orc', 'woman', 2000).some(d => d.body === 'chubby')).toBe(false);
   });
   it('fur comes from the race: dragonkin men scales, wolfkin and catfolk men furry or ears, everyone else none', () => {
     expect(deals('dragonkin', 'man', 200).every(d => d.fur === 'scales')).toBe(true);
@@ -40,11 +53,11 @@ describe('D-1211, D-1216: the art deal at recruit', () => {
     expect(cat.filter(d => d.fur === 'ears').length).toBeGreaterThan(0);
     for (const race of ['northerner', 'westerner', 'easterner', 'southerner', 'elf', 'orc']) expect(deals(race, 'man', 200).some(d => d.fur), race).toBe(false);
   });
-  it('D-0838: a large bulge only on bara, musclegut, bear (about a third) or hunk men (2 of the table\'s hunks)', () => {
+  it('D-0838: a large bulge only on bara, musclegut, bear, chubby (about a third; chubby point 1343) or hunk men (2 of the table\'s hunks)', () => {
     for (const race of ['northerner', 'orc', 'dragonkin', 'elf']) {
       const ds = deals(race, 'man'), t = artTable(race, 'man')!;
-      expect(ds.filter(d => d.bulge).every(d => ['bara', 'musclegut', 'bear', 'hunk'].includes(d.body))).toBe(true);
-      const big = ds.filter(d => ['bara', 'musclegut', 'bear'].includes(d.body));
+      expect(ds.filter(d => d.bulge).every(d => ['bara', 'musclegut', 'bear', 'chubby', 'hunk'].includes(d.body))).toBe(true);
+      const big = ds.filter(d => ['bara', 'musclegut', 'bear', 'chubby'].includes(d.body));
       expect(Math.abs(big.filter(d => d.bulge).length / big.length - 1 / 3)).toBeLessThan(0.06);
       const hunks = ds.filter(d => d.body === 'hunk');
       expect(Math.abs(hunks.filter(d => d.bulge).length / hunks.length - Math.min(1, 2 / t.hunks))).toBeLessThan(0.06);

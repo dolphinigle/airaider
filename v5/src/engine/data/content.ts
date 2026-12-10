@@ -142,7 +142,7 @@ export const BODY_AXES: [string, string][] = [
 /** D-1212: the two body traits the height sets (top and bottom fifth of the race and gender's art-table heights). */
 export const SIZE_TRAITS = ['Tall', 'Short'] as const;
 /** D-1212: the Body type trait's names, the art tables' body words capitalised (men's, then women's). */
-export const BODY_TYPES = ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Lean', 'Mature', 'Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick'] as const;
+export const BODY_TYPES = ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Chubby', 'Lean', 'Mature', 'Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick'] as const; // Chubby: D-1103 point 1343
 /** D-1103 point 1142 (the designer: "pls rename the geeky ones like the "danderer", "bara" etc into ordinary names (eg "muscular", etc). when you
  *  are giving to AI you can still use the "bara" etc, just the DISPLAY needs to be fixed"): a Body type's player-facing word (Claude's picks);
  *  the stored trait, the art tables and every prompt keep the precise word. */

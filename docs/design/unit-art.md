@@ -15,7 +15,7 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 | Field | Filled | By | Player edit |
 |---|---|---|---|
 | Name, race, gender, skills, archetype(s), persona, bio | At recruit (today's recruit call) | Engine and the recruit AI (D-0619, D-1186) | Name, archetype, lore: stored as typed, no AI call, the bio is never rewritten (D-1216); archetype and lore steer the next regenerate |
-| **Body** | At recruit | Engine: the art table's body quota for the race and gender (E-0354 `quotas-v4.json`, 45 a table) (D-1211) | No (Claude's reading) |
+| **Body** | At recruit | Engine: the art table's body quota for the race and gender (E-0354 `quotas-v4.json`, 45 a table) (D-1211); every body type of the gender is dealt, one the quota has none of at 1 (`BODY_FLOOR`, about 2%: D-1103 point 1342), chubby among the men's (rare, point 1343) | No (Claude's reading) |
 | **Height (cm)** | At recruit | Engine: a height from that table's rows with the dealt body; all its rows if none has it (D-1211, Claude's reading flagged there) | Yes: rescales the shown sprite at once, no redraw (Claude's) |
 | **Work job** | At recruit | Engine: the work pose's trade (D-1211) | No |
 | **Bulge** (men) | At recruit, with the body | Engine: D-0838's shares; part of the body (D-1216) | No |
