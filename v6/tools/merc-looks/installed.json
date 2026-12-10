@@ -5634,6 +5634,14 @@
     "cm": 180,
     "source": "E-0354:westerner-man/doctor"
   },
+  "westerner-man/draconic-2": {
+    "base": "img/units/shared/westerner-man/draconic-2",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 167.1442215854823,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/draconic-2"
+  },
   "westerner-man/fae-3": {
     "base": "img/units/shared/westerner-man/fae-3",
     "canvas": "v3",
@@ -6851,9 +6859,9 @@
   },
   "wolfkin-man/two-handed-heavy-7": {
     "base": "img/units/shared/wolfkin-man/two-handed-heavy-7",
+    "canvas": "v3",
     "cm": 192,
     "drawnCm": 192,
-    "canvas": "v3",
     "source": "E-0491:m1-mxhupjj0"
   },
   "wolfkin-woman/alchemy-1": {
