@@ -6,7 +6,7 @@ import { P, boardMix, mediumOpen, mixText, checkPreview, downCostText, skillGlyp
 import { mercLine, skillXpLines, unitName, type Render } from './common';
 import { foeText, makeFoes, HAZARD_WORD, hazardText, placeText, roomName, atHome, HOME_LINE, HOME_BACK } from '../../engine/index';
 import { threatLine } from '../../engine/events';
-import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
+import { NO_FACTION, answersWeird, broughtBy, dealFactionName, factionsOpen, favourWords, questWar, relationsOf, shapeName, weirdNeeds, weirdText } from '../../engine/index';
 import { metLines } from './roster';
 import { chipText } from './fight';
 import { fetchLines } from './contracts';
@@ -36,7 +36,9 @@ export function standsText(s: GameState, q: Quest): string {
 function factionCard(s: GameState, q: Quest): string[] {
   const d = q.faction;
   if (!d) return factionsOpen(s) ? [`     ${NO_FACTION}`] : [];
+  const war = q.threat ? null : questWar(s, d); // D-1103 point 1339: a conflict quest is marked, its two sides named
   return [
+    ...(war ? [`     CONFLICT (${war.shape}): ${war.client.name} against ${war.foe.name}`] : []),
     q.threat ? `     FACTION ${dealFactionName(d)}, collecting its debt: no favour either way` // D-1127: a debtor's raid carries its faction for the weird mod only
       : `     ${broughtBy(d)}. FACTION ${dealFactionName(d)} · free favour on a win: ${favourWords(d)}${d.event ? ` (${shapeName(relationsOf(s).find(e => e.id === d.event) ?? { kind: 'military', stance: 'conflict' })})` : ''}`,
     ...(d.weird ? [`     WEIRD MOD (${weirdNeeds(d.weird)}): ${weirdText(d.weird)}${s.quest.plan.quest === q.id && s.quest.plan.squad.length ? ` · your answers: ${s.quest.plan.squad.map(id => s.roster.mercs.find(m => m.id === id)).filter((m): m is Merc => !!m && answersWeird(m, d.weird!)).map(m => m.name).join(', ') || 'none'}` : ''}`] : []),

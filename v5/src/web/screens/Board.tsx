@@ -25,7 +25,7 @@ import {
 } from '../../engine/index';
 import { onStall, stallCost } from '../../engine/index'; // D-1103 point 1315
 import { presetBasket } from './Market';
-import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
+import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, questWar, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, MOD_ICON, TYPE_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -134,8 +134,10 @@ export function eventMods(q: Quest): { names: string; parts: string[] } | null {
   return parts.length ? { names: (q.conds ?? []).join(', '), parts } : null;
 }
 function Flags({ s, q }: { s: GameState; q: Quest }) {
-  const el = eliteLine(q), w = q.faction?.weird;
+  const el = eliteLine(q), w = q.faction?.weird, war = q.threat ? null : questWar(s, q.faction);
   const out = [
+    // D-1103 point 1339 (the designer: "quests that originates from conflicts should be marked"): a quest one side of a conflict deals, its two sides named
+    war ? <Flag key="war" tone="bad" testid="conflict-mark" tipLines={[`${war.shape}: ${war.client.name} against ${war.foe.name}`, `taking ${war.client.name}'s side`, `a win: ${favourWords(q.faction!)}`]}>⚔️ {war.shape} · vs {war.foe.name}</Flag> : null,
     eventMods(q) ? <Flag key="ev" tone="event" testid="event-mods" tipLines={[eventMods(q)!.names, `this week's events: ${eventMods(q)!.parts.join(', ')}`]}>📣 {eventMods(q)!.names} · {eventMods(q)!.parts.join(' · ')}</Flag> : null,
     q.threat ? <Flag key="t" tone="bad" testid="threat" tipLines={[threatLine(s, q)]}>Threat · {dueText(s, q)}</Flag> : null,
     el ? <Flag key="e" tone="bad" testid="elite" tipLines={[`${el.mod}: ${el.text}`, `${el.softener} (${el.who}) answers it: ${el.answered}`]}>{el.mod}</Flag> : null,
@@ -320,7 +322,7 @@ function QuestTab({ s, q, n, c, send, hot }: { s: GameState; q: Quest; n: number
     <button type="button" className={`qb-qtab${q.faction && factionOf(q.faction) ? ' fac' : ''}${factionDark(q.faction) ? ' dark' : ''}`} style={factionPaper(q.faction)} data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
       onMouseEnter={() => hot(q.id)} onMouseLeave={() => hot(null)} onFocus={() => hot(q.id)} onBlur={() => hot(null)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
       <span className="qb-qpips"><DiffPill q={q} /></span>
-      <span className="qb-qtitle"><b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b> {q.title}</span>
+      <span className="qb-qtitle"><b className="qb-pinno" aria-label={`pin ${n}`}>{n}</b> {!q.threat && questWar(s, q.faction) && <span data-testid="tab-conflict" aria-label="conflict quest">⚔️ </span>}{q.title}</span>
       <span className="qb-qgold" data-testid="tab-pay" {...tip(goldTip(questGold(q)))}><Coin size={18} />{num(questGold(q))}
         {questDrops(q).map((d, i) => <Loot key={i} d={d} short />)}
         {q.stands != null && <b className="qb-qstays">{weeksText(s, q)}</b>}

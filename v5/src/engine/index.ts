@@ -132,6 +132,7 @@ export {
   // D-1124: factions, part 2: faction quests and requests, weird mods, relation events
   broughtBy, dealFactionName, dealLine, dealOdds, dealWeight, dealingFactions, factionOf, factionPeopleLine, factionsInDebt, favourPoints, favourStamp, favourWords, forecastRelations, relationLines, relationOf,
   relationText, relationsOf, rollDeal, rollWeird, runningRelations, shapeName, weirdNeeds, weirdText, WEIRD_ANSWERS,
+  questWar, // D-1103 point 1339: a conflict quest's two sides and the relation's name, for both UIs' mark
 } from './factions';
 // D-1125 (engine/world): the world map: the base's biome and its effect, each quest's place (biome, region), the pins, the homes, both UIs' views
 export { BIOMES, FACTION_HOMES, GATHERERS, MAP_BIO, MAP_H, MAP_OWNER, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, REGIONS, FACTION_LAND, baseBiome, baseBiomeLine, baseCell, biomeEffectText, biomeMult, biomeWhy, cellX, cellY, homeAt, homeOf, isWater, mapLines, mapView, middleCell, ownerAt, placeCell, placeOf, questBiome, questPlace, questRegion, questRoute, regionOf, LEAGUES, settleBase, territoryCells, wonPlaces, type Biome, type BiomeDef, type FactionHome, type MapPin, type MapPlace, type MapView, type QuestRoute, type Region } from './world';

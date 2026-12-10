@@ -86,3 +86,21 @@ describe('D-0406: a need met free on the Needs screens and the warnings', () => 
     expect(endNote(force(clone(s), 'need.food.free'))).not.toContain('NOT SERVED: Food');
   });
 });
+
+describe('D-1103 point 1339: a quest from a conflict is marked on both UIs', () => {
+  it('the poster flag, the tab and the text board name the two sides; a plain faction quest has none', async () => {
+    const { Board } = await import('../src/web/screens/Board');
+    const { FACTIONS } = await import('../src/engine/data/factions');
+    const s = onScreen(newGame({ seed: 4 }), 'board');
+    const [a, b] = FACTIONS, q = s.quest.board[0]!;
+    s.factions = { lanes: {}, blueprints: [], relations: [{ id: 'r', a: a!.id, b: b!.id, kind: 'military', stance: 'conflict', announced: 1, starts: 1, ends: 99 }] };
+    q.faction = { id: a!.id, envoy: 'x', event: 'r', favour: { [a!.id]: 3, [b!.id]: -2 } };
+    const html = gui(Board as unknown as typeof Market, s), txt = renderScreen(s, choices(s));
+    expect(html).toContain('data-testid="conflict-mark"');
+    expect(html).toContain(`vs ${b!.name}`);
+    expect(txt).toContain(`CONFLICT (War): ${a!.name} against ${b!.name}`);
+    q.faction = { id: a!.id, envoy: 'x', favour: { [a!.id]: 3 } };
+    expect(gui(Board as unknown as typeof Market, s)).not.toContain('conflict-mark');
+    expect(renderScreen(s, choices(s))).not.toContain('CONFLICT');
+  });
+});
