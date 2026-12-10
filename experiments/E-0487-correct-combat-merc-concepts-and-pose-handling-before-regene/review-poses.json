@@ -1,0 +1,172 @@
+{
+  "verdict": "pass",
+  "sources": {
+    "v6/tools/merc-looks/looks.json": "9c29fea16202dac621d986a07c4933b1330113d8c480886d050e59a36343dbda",
+    "v6/tools/merc-looks/style-mapping.json": "7dde3945c45e20cbc71c5d4275231a0c6794bd02408acdf9b5bc7517998172c5",
+    "v6/tools/merc-looks/prepare.ts": "ddb230cb31c76010a562a7352377896fde2374edc7a97e8f6c4c1209c83c3a0a",
+    "v6/tools/merc-looks/work-poses.ts": "427dd5a12d7090329fec5042e7eef917d573d2f46107fbd3ef6e24818e19b2f5",
+    "v6/tools/merc-looks/prompts.ts": "a1b5a42f6420040e9f303714a699105d52dd74bd64fbe673c9e5d9221050eb96",
+    "v6/tools/merc-looks/offline-v5-prompts.ts": "53f1ae87b82850f6665e24397353c6fa897d144809e5d69b0fcde69b1e422d2d",
+    "v6/tools/merc-looks/installed.json": "c4dea29b1679f9e6b79465c45d2f0e0d85c0230041687e2e399a8a5b980782c9"
+  },
+  "cold_reader_input_sha256": "d557fb5bb6ef25a4efddf814cc073adf134015f4745c386b3e3f2028ec1c00cf",
+  "full_prompt_scope": {
+    "sheet_only": 2160,
+    "both": 360
+  },
+  "retained_saved_receipts_verified": {
+    "E-0450": 134,
+    "E-0483": 6
+  },
+  "equipment_checks": {
+    "staff_sling": 17,
+    "bolas": 15
+  },
+  "remaining_blockers": {},
+  "reviewed_example_prompts": {
+    "northerner-man/bow-4": {
+      "words": {
+        "splash": 660,
+        "sheet": 1390
+      },
+      "poses": {
+        "windup": "side-on, the light ash bow raised and an arrow nocked, the string half drawn",
+        "attack": "the light ash bow at full draw and aimed level to the right, the bow hand steady and the draw hand drawn back beside the jaw",
+        "work": {
+          "trade": "Nature",
+          "pose": "Standing, feet apart, a watering can tipped over one small sprout at the boots, the light ash bow secured upright on the back, humming",
+          "a": "tips the watering can toward the sprout with both hands",
+          "b": "lifts the watering can upright with bent elbows, clear of the sprout"
+        }
+      }
+    },
+    "northerner-man/throwing-3": {
+      "words": {
+        "splash": 655,
+        "sheet": 1395
+      },
+      "poses": {
+        "windup": "braces on the rear foot with one hand gripping the joined cords beside the shoulder, the weights close",
+        "attack": "steps right and sweeps the bolas hand forward at chest height, fingers easing around the joined cords",
+        "work": {
+          "trade": "Animal Handling",
+          "pose": "Standing, feet apart, one feed bucket on the hip, the other hand doing the feeding, the three-weighted bolas on braided cord secured at the hip, a fond smile",
+          "a": "the hand dipped into the bucket",
+          "b": "sweeps the feeding hand outward low with fingers open, the bucket steady on the hip"
+        }
+      }
+    },
+    "northerner-man/unorthodox-ranged-3": {
+      "words": {
+        "splash": 653,
+        "sheet": 1375
+      },
+      "poses": {
+        "windup": "braces side-on with both hands on the shaft, the slingstaff upright beside the rear shoulder",
+        "attack": "steps right and swings the slingstaff through at shoulder height, both hands gripping the shaft",
+        "work": {
+          "trade": "Animal Handling",
+          "pose": "Standing, feet apart, one feed bucket on the hip, the other hand doing the feeding, the long slingstaff secured upright on the back, a fond smile",
+          "a": "the hand dipped into the bucket",
+          "b": "sweeps the feeding hand outward low with fingers open, the bucket steady on the hip"
+        }
+      }
+    },
+    "northerner-man/unorthodox-ranged-2": {
+      "words": {
+        "splash": 682,
+        "sheet": 1414
+      },
+      "poses": {
+        "windup": "kneels, bracing the tube close upright with both hands and one elbow against the body",
+        "attack": "lowers the tube level at the shoulder and leans into a steady aim to the right from the front knee",
+        "work": {
+          "trade": "Alchemy",
+          "pose": "Standing, feet apart over one knee-high oil press at the boots, both hands on its screw handle, the shoulder tube of fireworks rockets leaning upright beside the leg",
+          "a": "the handle gripped and pulled round",
+          "b": "pushes the screw handle around with both hands, elbows swinging across the body"
+        }
+      }
+    },
+    "northerner-man/unorthodox-ranged-6": {
+      "words": {
+        "splash": 648,
+        "sheet": 1382
+      },
+      "poses": {
+        "windup": "kneels with the blowpipe across the near shoulder and both elbows tucked close",
+        "attack": "braces on the front knee and blows with the pipe held level to the right, the free elbow lowered",
+        "work": {
+          "trade": "Doctor",
+          "pose": "Standing, feet together, tipping one small bottle over a spoon held at chest height, the long reed blowpipe secured upright on the back, eyes on the spoon",
+          "a": "tips the bottle toward the spoon while the other hand holds the spoon level",
+          "b": "the bottle upright, the full spoon held level"
+        }
+      }
+    },
+    "northerner-man/lightning-magic-6": {
+      "words": {
+        "splash": 656,
+        "sheet": 1336
+      },
+      "poses": {
+        "windup": "draws the near wrist back at chest height with the other hand low, weight on the rear foot",
+        "attack": "turns through a rightward sweep with the near hand open and the other arm drawn back",
+        "work": {
+          "trade": "Artistry",
+          "pose": "Sitting on the heels, one small lute on the thigh, strumming and crooning, eyes half-lidded",
+          "a": "the hand strumming down across the lute, mouth open in song",
+          "b": "the hand lifted off the lute, a held note"
+        }
+      }
+    },
+    "northerner-man/unorthodox-spirit-6": {
+      "words": {
+        "splash": 645,
+        "sheet": 1366
+      },
+      "poses": {
+        "windup": "braces side-on, one palm drawn in to the chest as the floating kit hovers close to the rear shoulder",
+        "attack": "steps toward the right with an open hand extended, the floating kit beside the reaching forearm",
+        "work": {
+          "trade": "Lore",
+          "pose": "Standing, feet apart, one ledger open on the forearm, an iron record stamp in the other fist, the floating kit close beside the shoulder",
+          "a": "the stamp lifted to the chest over the ledger",
+          "b": "the stamp thumped down onto the ledger"
+        }
+      }
+    },
+    "elf-man/unorthodox-ranged-2": {
+      "words": {
+        "splash": 659,
+        "sheet": 1371
+      },
+      "poses": {
+        "windup": "turns side-on, holding the blowpipe upright close to the chest with both hands",
+        "attack": "leans forward, cheeks tensed at the mouthpiece, the blowpipe aimed level to the right",
+        "work": {
+          "trade": "Doctor",
+          "pose": "Standing, feet together, rolling one clean bandage tight between the hands at chest height, the long reed blowpipe secured upright on the back, a gentle look",
+          "a": "the bandage loose, unrolled from the hands",
+          "b": "the bandage rolled tight in the hands"
+        }
+      }
+    },
+    "dragonkin-woman/firearm-5": {
+      "words": {
+        "splash": 675,
+        "sheet": 1395
+      },
+      "poses": {
+        "windup": "feet braced, the long-barrelled rifle brought up from the hip toward the shoulder in both hands",
+        "attack": "the long-barrelled rifle shouldered and aimed level to the right, braced into the stock with the rear shoulder drawn back",
+        "work": {
+          "trade": "Crafting",
+          "pose": "Kneeling on one knee, one short plank laid across the raised knee, pushing a hand plane along it, the long-barrelled rifle secured upright on the back, absorbed",
+          "a": "the plane set at the near end of the plank",
+          "b": "the plane pushed along the plank"
+        }
+      }
+    }
+  }
+}

@@ -32,6 +32,26 @@ function linkTemplate(path: string, template: string): void {
 export const kitDescription = (gear: string): string => gear.split(/\. Finish the carried tools/u, 1)[0]!;
 export const primaryKit = (gear: string): string => kitDescription(gear).split(/ (?:and|with) /u, 1)[0]!.replace(/^(?:a|an|the) /u, '');
 
+/** Keep the illustrated equipment in sprite poses as solid props. The stage draws their effects. */
+export const spriteKitText = (text: string): string => text
+  .replace(/burning-edged/gi, 'ember-red-edged')
+  .replace(/ wreathed in shadow/gi, ' with a dark finish')
+  .replace(/jar of crackling lightning/gi, 'sealed lightning jar')
+  .replace(/cauldron bubbling(?: with colours)?/gi, 'cauldron with colored enamel')
+  .replace(/glowing lily staff/gi, 'lily-headed staff')
+  .replace(/with a floating stone/gi, 'with its solid stone resting at the staff head')
+  .replace(/and a brass dial box/gi, 'and a brass dial box clipped to the belt');
+
+export function kitMotion(kit: string): 'blowpipe' | 'tube' | 'slingstaff' | 'sling' | 'bolas' | 'worn' | 'floating' | undefined {
+  if (/\bblowpipe\b/i.test(kit)) return 'blowpipe';
+  if (/\bshoulder tube\b/i.test(kit)) return 'tube';
+  if (/\bslingstaff\b/i.test(kit)) return 'slingstaff';
+  if (/\bbolas\b/i.test(kit)) return 'bolas';
+  if (/\bsling$/i.test(kit)) return 'sling';
+  if (/\bgauntlets?\b|\bspools?\b.*\bfingers?\b/i.test(kit)) return 'worn';
+  if (/\bfloating\b/i.test(kit)) return 'floating';
+}
+
 export const CONCISE_SHEET_STYLE = 'e0450-concise-sheet-v1';
 export type OfflinePromptSpec = ArtSpec & { _offlineSheetStyle?: typeof CONCISE_SHEET_STYLE };
 
@@ -90,12 +110,31 @@ export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet
     return { splash: archivedSplashPrompt(spec), sheet: conciseSheet(spec, ink) };
   }
 
+  const gear = spriteKitText(kitDescription(spec.gear));
+  const motion = kitMotion(primaryKit(spec.gear));
+  const carry = motion === 'worn' ? 'wearing' : motion === 'floating' ? 'accompanied by' : 'carrying';
+  const splash = splashPrompt(spec).replace('; carrying empty hands', '; hands empty');
   return {
-    splash: splashPrompt(spec).replace('; carrying empty hands', '; hands empty'),
-    sheet: sheetPrompt({ ...spec, gear: kitDescription(spec.gear) })
+    splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
+    sheet: sheetPrompt({ ...spec, gear })
       .replace('; carrying empty hands', '; hands empty')
+      .replace(`; carrying ${gear}`, `; ${carry} ${gear}`)
+      // The shared sheet formatter turns layout boxes into cells. Preserve actual props.
+      .replace(/\b(music|dial) cell\b/g, '$1 box')
       .replace('the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it',
-        'the exact full-size 1280 by 1008 sprite layout: draw the sprites at the size and position of the stand-ins')
+        'the full-size 1280 by 1008 layout: draw the sprites at the stand-ins’ scale')
+      .replace("Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst.",
+        'The stand-ins mark scale and ground position. The wide-cell burst guides aim and placement. Draw the character at the reach of its pose and leave the guides out.')
+      .replace('Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its cell (in the wide cell, at its left), only the pose changing. The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines. In the wide cell the attacker stands in the left half and strikes to the right. The wind-up and the attack are shown by the pose and the weapon alone, well inside the cell.',
+        'Keep one scale and a common ground anchor, with natural rise, lean and foot travel around it. The walk alternates step and passing with distinct leg outlines. In the wide cell the attacker is positioned in the left half and aims or strikes right.')
+      .replace('The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there.',
+        'Ground the supporting feet, knees, seat or objects on the cell baseline. Lifted feet stay clear. Keep other parts inside the separators. The bottom row uses the image edge as its unmarked baseline.')
+      .replace('the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face)',
+        'the other end of the same task with the same gear and materials (the acting limb or tool visibly moves, supported gear stays steady)')
+      .replace('The leisure, rest and work cells show only the character, what they hold and at most one small object: the game places them on a building tile that brings the furniture and the room.',
+        'Keep named equipment and materials as worn, held, stowed, leaning or grounded as the pose requires, including worn pouches. Leisure, rest and work may add one small optional prop.')
+      .replace('Effects: every cell shows only the character and what it holds.',
+        'Effects: every cell shows the character with their named gear and materials.')
       .replace('the same stance breathing in: the chest heaved up, the shoulders raised, the hair, clothes and gear shifted with the breath, a clearly visible change from idle A, like a classic tactics-RPG battle sprite',
         'a ready stance on the same planted feet: straighten the chest, lift and bend the near forearm toward the shoulder, and angle any held gear up within the cell')
       .replace('the weapon carried as in idle', 'keeping hands and any carried kit low')

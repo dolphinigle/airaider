@@ -1,0 +1,49 @@
+{
+  "status": "pass",
+  "scope": "instruction/code review; no generated-art visual certification",
+  "groups": 504,
+  "combat_slots": 3024,
+  "nonstock_prompt_pairs": 2520,
+  "full_preparation_specs": 3745,
+  "faces_corrected": 124,
+  "face_duplicate_groups_before": 116,
+  "face_duplicate_groups_after": 0,
+  "assignment_changes": 300,
+  "assignment_groups": 274,
+  "typecheck_v5": "pass",
+  "typecheck_art_renderer": "pass (existing untyped JavaScript imports accepted)",
+  "affected_tests": {
+    "files": 3,
+    "passed": 31,
+    "seconds": 42.86,
+    "ai": "stubbed"
+  },
+  "catalog_rebuilds": {
+    "isolated_runs": 2,
+    "byte_identical": true
+  },
+  "independent_reviews": {
+    "full_table": "review-poses.json",
+    "concepts": "review-concept.json",
+    "prompt_contract": "prompt-reader-final-review.md"
+  },
+  "sources_sha256": {
+    "v6/tools/merc-looks/looks.json": "9c29fea16202dac621d986a07c4933b1330113d8c480886d050e59a36343dbda",
+    "v6/tools/merc-looks/style-mapping.json": "7dde3945c45e20cbc71c5d4275231a0c6794bd02408acdf9b5bc7517998172c5",
+    "v6/tools/merc-looks/prepare.ts": "ddb230cb31c76010a562a7352377896fde2374edc7a97e8f6c4c1209c83c3a0a",
+    "v6/tools/merc-looks/prompts.ts": "a1b5a42f6420040e9f303714a699105d52dd74bd64fbe673c9e5d9221050eb96",
+    "v6/tools/merc-looks/work-poses.ts": "427dd5a12d7090329fec5042e7eef917d573d2f46107fbd3ef6e24818e19b2f5",
+    "experiments/E-0473-battle-looks-per-fighting-style-three-per-race-gender-and-st/build-style-table.ts": "c7b639403215e2919772f1e7bdd6f1abc2b7b792d998e619fe1efa276058e4ba",
+    "experiments/E-0473-battle-looks-per-fighting-style-three-per-race-gender-and-st/style-seeds.mjs": "2e77287a669a6490ecf898669539fb46d072f98ad8e85aa8940e53f8fdf556f2"
+  },
+  "unchanged_since_baseline": {
+    "v6/tools/merc-looks/installed.json": true,
+    "v6/tools/merc-looks/offline-v5-prompts.ts": true,
+    "v6/tools/merc-looks/sprite_review.py": true,
+    "v6/tools/merc-looks/height.py": true,
+    "v6/tools/merc-looks/install.py": true,
+    "v5/src/unitart/prompts.ts": true
+  },
+  "prompt_reader_input_sha256": "d557fb5bb6ef25a4efddf814cc073adf134015f4745c386b3e3f2028ec1c00cf",
+  "generation": "paused until explicit request after compaction"
+}

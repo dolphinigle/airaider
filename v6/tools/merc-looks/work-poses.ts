@@ -21,6 +21,46 @@ const buildingWork: Record<string, string[]> = {
   Survival: ['herbs-into-a-basket', 'scraping-a-hide', 'setting-a-snare'],
   Tailoring: ['cutting-cloth', 'sewing-a-button', 'embroidery-hoop', 'drop-spindle'],
 };
+type WorkMotion = { trade: string; pose?: string; a: string; b: string; source?: string };
+
+// Keep the same tool and task. Read fluid or loose-material work from the hands and props.
+const workMotion: Record<string, { pose?: [string, string]; a?: string; b?: string }> = {
+  'measuring-a-dose': {
+    pose: ['eyes on the drops', 'eyes on the spoon'],
+    a: 'tips the bottle toward the spoon while the other hand holds the spoon level',
+  },
+  'pouring-into-a-vial': {
+    pose: ['pouring a thin stream from one flask into one small vial', 'holding one flask beside one small vial'],
+    a: 'angles the flask mouth over the vial, with the vial held steady in the other hand',
+  },
+  'pouring-with-a-flourish': {
+    pose: ['pouring from one long-spouted jug held up at head height into one goblet at the chest',
+      'holding one long-spouted jug near the shoulder and one goblet at the chest'],
+    a: 'raises the jug and tips its spout toward the goblet',
+  },
+  'small-oil-press': {
+    b: 'pushes the screw handle around with both hands, elbows swinging across the body',
+  },
+  'scattering-feed': {
+    pose: ['scattering feed with the other hand', 'the other hand doing the feeding'],
+    b: 'sweeps the feeding hand outward low with fingers open, the bucket steady on the hip',
+  },
+  'watering-can': {
+    a: 'tips the watering can toward the sprout with both hands',
+    b: 'lifts the watering can upright with bent elbows, clear of the sprout',
+  },
+  'weighing-coins': {
+    b: 'lowers the coin hand to steady the pan as the scale beam settles',
+  },
+};
+
+export function workForSheet(pair: WorkMotion): WorkMotion {
+  const motion = workMotion[pair.source ?? ''];
+  const pose = pair.pose && motion?.pose ? pair.pose.replace(...motion.pose) : pair.pose;
+  const trim = (line: string) => line.replace(/, (?:a puff of air|green dust puffing|dust drifting|a curl of shaving rising|a shaving curling off the spoon|scrapings falling)$/, '');
+  return { ...pair, pose, a: trim(motion?.a ?? pair.a), b: trim(motion?.b ?? pair.b) };
+}
+
 export function buildingWorkFor(trade: string, key: string, companion: boolean, used?: ReadonlySet<string>) {
   const choices = buildingWork[trade];
   const score = (id: string) => createHash('sha256').update(`${key}/work/${id}`).digest().readUInt32BE();

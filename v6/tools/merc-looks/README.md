@@ -4,7 +4,7 @@
 
 Combat uses `style-mapping.json` to share six slots per race, gender and fighting style within the unit's actual combat class. Each style row stores the six concept IDs, the current archetype assignment digits and the original three-slot assignment digits. A null ID points to the style's stock set. Pending art can show a compatible installed look from the same style. The archived E-0450 combat rows and E-0473 concepts keep their source identities.
 
-Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts`. The builder retains the original three IDs and only regenerates the three additions per group. It matches the concept's temperament and specific visual cues to eligible archetypes, and uses the existing building work pose pool where the concept has no approved custom motion.
+Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts`. The builder retains all six IDs and stored work choices. E-0487's tracked face corrections distinguish reused facial identities while retaining their original complexion, fur or scale colors. Specific visual affinities match eligible archetypes to suitable concepts. The current preparation renderer selects building-work motion and equipment handling from the authored kit.
 
 ## Produce one new look
 
@@ -34,6 +34,10 @@ The E-0450 checkpoint verifies the recorded sprite review and matches the canoni
 The motion precheck compares game-size A/B frames at common ground with a one-pixel horizontal torso adjustment. It records silhouette and visible painted change. Only pairs under both near-duplicate bounds are held mechanically. Larger differences can come from cloth or texture, so the delivered review still checks purposeful movement in each pair.
 
 For a completed look held by the former upright check on an authored lowered work pose, run `python3 v6/tools/merc-looks/reconcile_lowered_work.py DRAW_DIR` to list eligible matches. Add `--install` to publish the exact reviewed files. The script checks the original source checkpoint, recorded visual verdict and asset hashes. It leaves first-attempt reports, assets and result markers in place and writes a separate reconciliation record.
+
+## Corrected instructions and retained sources
+
+E-0487 corrects future concept and sprite instructions. Existing art and prepared inputs remain unchanged. A complete work directory makes `prepare.ts` preserve its saved inputs, so a restart can reuse an earlier prompt. After the designer explicitly requests regeneration, prepare approved replacements in fresh version-specific directories and retain the original sources, prompts and receipts. Use the per-ID changed-role and prompt-hash evidence to select sprite-only or splash-and-sprite work. A text change does not prove the older picture failed. See [the regeneration handover](../../../experiments/E-0487-correct-combat-merc-concepts-and-pose-handling-before-regene/regeneration-handover.md).
 
 ## Repair only approved poses
 

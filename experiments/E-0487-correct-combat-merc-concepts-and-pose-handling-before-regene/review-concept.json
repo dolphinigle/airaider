@@ -1,0 +1,60 @@
+{
+  "groups": 504,
+  "slots": 3024,
+  "catalog_rows": 4518,
+  "catalog_bytes": 9952371,
+  "baseline_duplicate_groups": 116,
+  "candidate_duplicate_groups": 0,
+  "checked_face_surfaces": 124,
+  "assignment_changes": {
+    "chuunibyou villain": 196,
+    "chuunibyou": 35,
+    "chuunibyou hero": 57,
+    "hero worshipper": 2,
+    "hot-blooded": 1,
+    "bully": 2,
+    "cynic": 2,
+    "team mom/dad": 1,
+    "queen bee": 1,
+    "kamidere": 2,
+    "aloof prince": 1
+  },
+  "assignment_groups": 274,
+  "installed_registry_exact": true,
+  "examples": {
+    "elf-man/unorthodox-ranged-2": {
+      "before": "Striking adult features. a wild sun-bleached blond mop tied up with a coral cord, deep sun-tanned skin, long pointed ears, bright sky-blue eyes, a wide whooping grin, a mature face",
+      "after": "Striking adult features. sleek dark-brown hair swept to one side, deep sun-tanned skin, long pointed ears, courteous half-lidded green eyes, a neat thin moustache, a knowing smile, a mature face"
+    },
+    "wolfkin-woman/lightning-magic-4": {
+      "before": "Striking adult features. a human face with no fur, thick wavy dark-auburn hair in a loose low bun with a sprig of rosemary tucked in, warm brown skin, gentle hazel eyes with laugh lines, a warm motherly smile, a mature face in her thirties",
+      "after": "Striking adult features. a human face with no fur, dark-brown hair in a neat low queue tied with a black ribbon, warm brown skin, calm dark eyes, a straight serious mouth, a mature face"
+    },
+    "dragonkin-woman/firearm-5": {
+      "before": "Striking adult features. long wavy honey-blonde hair with pink tips in a high side ponytail, deep sun-tanned skin, bright amber eyes with slit pupils and long lashes, glossy pink lips, a mature face",
+      "after": "Striking adult features. very long straight teal-black hair held by gold pins, deep sun-tanned skin, serene gold eyes with slit pupils, a few small azure scales at her temples, a proud serene smile, a mature face"
+    },
+    "northerner-man/unorthodox-ranged-6": {
+      "before": "Striking adult features. a Slavic face: long strawberry-blond hair tied back, a short strawberry-blond beard, fair weathered skin, sharp pale green eyes, broad high cheekbones, a narrow scarred nose, a hard mature face",
+      "after": "Striking adult features. Slavic adult face, fair weathered skin, a broad nose, deep-set steel-grey eyes, dark hair swept back from the temples and a close-cropped square beard"
+    },
+    "northerner-man/unorthodox-spirit-5": {
+      "before": "Striking adult features. a Slavic face: short copper hair, a round copper beard, ruddy fair skin with freckles, warm green eyes, broad high cheekbones, a snub nose, a fond mature face",
+      "after": "Striking adult features. Slavic adult face, ruddy fair skin with freckles, a strong cleft chin, narrow hazel eyes, wavy chestnut hair brushed to one side and a short russet moustache"
+    },
+    "northerner-woman/spirit-nature-4": {
+      "before": "Striking adult features. a Slavic face: wide flat cheekbones, a small soft nose, narrow pale grey eyes, a calm mouth, long ash-white hair in many fine braids with bone beads, pale skin with blue dot tattoos on the chin, a mature face",
+      "after": "Striking adult features. Slavic adult face, pale skin with blue dot tattoos on the chin, a heart-shaped face, straight dark brows, clean-cut grey eyes and dark blonde hair in one thick side braid"
+    }
+  },
+  "sha256": {
+    "looks.json": "9c29fea16202dac621d986a07c4933b1330113d8c480886d050e59a36343dbda",
+    "style-mapping.json": "7dde3945c45e20cbc71c5d4275231a0c6794bd02408acdf9b5bc7517998172c5",
+    "installed.json": "c4dea29b1679f9e6b79465c45d2f0e0d85c0230041687e2e399a8a5b980782c9"
+  },
+  "isolated_builder_reruns": 2,
+  "isolated_outputs_exact": {
+    "looks.json": "9c29fea16202dac621d986a07c4933b1330113d8c480886d050e59a36343dbda",
+    "style-mapping.json": "7dde3945c45e20cbc71c5d4275231a0c6794bd02408acdf9b5bc7517998172c5"
+  }
+}

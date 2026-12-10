@@ -20,8 +20,8 @@ import POSES from '../../../v5/src/unitart/data/poses.json';
 import { ARCHETYPES } from '../../../v5/src/engine/roster/archetypes';
 import type { PoseArchetype } from '../../../v5/src/unitart/deal';
 import { artRace } from '../../../v5/src/unitart/input';
-import { buildingWorkFor, preservedWork } from './work-poses';
-import { CONCISE_SHEET_STYLE, offlinePrompts, primaryKit, writePrompts, type OfflinePromptSpec } from './prompts';
+import { buildingWorkFor, preservedWork, workForSheet } from './work-poses';
+import { CONCISE_SHEET_STYLE, kitMotion, offlinePrompts, primaryKit, spriteKitText, writePrompts, type OfflinePromptSpec } from './prompts';
 
 type Concept = {
   name: string;
@@ -125,9 +125,9 @@ const WORK_END: Record<string, string> = {
   Survival: 'leans forward and brings the outdoor kit together at waist height',
 };
 
-function poseFor(look: Concept, slot: string, kit: string): PoseArchetype {
+function poseFor(look: Concept, slot: string, kit: string, alternateTo?: string): PoseArchetype {
   const allowed = look.styleLook && kit === 'unarmed' && slot === 'serious'
-    ? [...STANCES.serious, 'beast-crouch', 'knuckle-crack'] : STANCES[slot];
+    ? [...STANCES.serious!, 'beast-crouch', 'knuckle-crack'] : STANCES[slot];
   const vetted = ROSTER[slot]!.filter(p =>
     (!allowed || allowed.includes(p.id)) && (!p.kits || p.kits.includes('any') || p.kits.includes(kit)));
   const matches = vetted.filter(p => p.temperaments.some(t => TEMPERAMENTS[look.group]?.includes(t)));
@@ -136,15 +136,20 @@ function poseFor(look: Concept, slot: string, kit: string): PoseArchetype {
   const candidates = matches.length ? [...matches, ...matches, ...acceptable] : acceptable.length ? acceptable : vetted;
   const seed = createHash('sha256').update([look.race, look.gender, look.name, slot].join('/')).digest().readUInt32BE();
   if (!candidates.length) throw new Error(`No vetted ${slot} pose for ${look.name}`);
+  if (alternateTo) {
+    const alternatives = candidates.filter(p => p.id !== alternateTo);
+    const compatible = alternatives.length ? alternatives : vetted.filter(p => p.id !== alternateTo);
+    if (compatible.length) return compatible[seed % compatible.length]!;
+  }
   return candidates[seed % candidates.length]!;
 }
 
 // E-0473: a fighter's wind-up and attack by the kind of weapon (two each, picked per look); T is the main weapon. Seeds may override.
 const STRIKES: Record<string, [string, string][]> = {
-  heavy: [['feet planted wide, the T hauled back high over the rear shoulder in both hands, the torso coiled away', 'steps in and brings the T down in a long two-handed chop to the right at full reach'],
+  heavy: [['feet planted wide, the T drawn upright close to the rear shoulder in both hands, the torso coiled away', 'steps in and brings the T down in a long two-handed chop to the right at full reach'],
     ['knees bent, the T swung low behind the rear hip in both hands', 'a huge rising sweep to the right, the T swung up at full reach, the body turning behind it']],
   melee: [['side-on, the T drawn back beside the rear hip, the free hand forward to measure the distance', 'a long lunge to the right, back leg straight, the T thrust out level at full reach'],
-    ['feet apart, the T raised high above the head, ready to cut', 'a big diagonal cut down to the right, the T swung at full reach, the front knee bent']],
+    ['feet apart, the T held diagonally beside the rear shoulder, ready to cut', 'a big diagonal cut down to the right, the T swung at full reach, the front knee bent']],
   shield: [['the shield raised before the chest, the T drawn back over the shoulder behind it', 'steps in behind the shield and drives the T out to the right at full reach, the shield still up'],
     ['crouched behind the shield, the T held low and back', 'a shield bash to the right with the whole body behind it, the T raised to follow']],
   dual: [['knees bent, both weapons crossed before the chest', 'a spinning double slash to the right, both arms swept out at full reach'],
@@ -153,21 +158,70 @@ const STRIKES: Record<string, [string, string][]> = {
     ['weight on the rear leg, the lead knee raised and chambered', 'a high roundhouse kick to the right, the leg at full extension, the arms balancing']],
   claws: [['crouched low on wide feet, both clawed hands drawn back to the chest, ready to spring', 'a long low pounce to the right, both clawed hands raking forward at full reach'],
     ['side-on, one clawed hand drawn back by the ear, the fangs bared', 'a wide raking swipe to the right, the claws spread at full reach']],
-  bow: [['side-on, the T raised and an arrow nocked, the string half drawn', 'the T at full draw and aimed level to the right, the arrow just loosed'],
-    ['dropped onto one knee, an arrow nocked and the T lifted', 'kneeling, the T drawn to the cheek and aimed level to the right, the arrow just loosed']],
+  bow: [['side-on, the T raised and an arrow nocked, the string half drawn', 'the T at full draw and aimed level to the right, the bow hand steady and the draw hand drawn back beside the jaw'],
+    ['dropped onto one knee, an arrow nocked and the T lifted', 'kneeling, the T drawn to the cheek and aimed level to the right, the bow hand steady and the draw hand drawn back beside the jaw']],
   crossbow: [['feet braced, the loaded T held low in both hands and angled down', 'plants the front foot, shoulders the T and aims it level to the right'],
     ['crouches with the loaded T close across the waist, eyes turned right', 'rises into a forward brace and extends the T level to the right']],
-  gun: [['feet braced, the T brought up from the hip toward the shoulder in both hands', 'the T shouldered and aimed level to the right, the shot just leaving it'],
-    ['dropped onto one knee, the T lifted toward the shoulder', 'kneeling, the T aimed level to the right, the shot just leaving it']],
-  thrown: [['side-on, front foot forward, one piece of the T drawn back beside the ear, the free arm pointed right', 'a whipping overhand throw to the right off the front foot, the thrown piece just leaving the hand'],
-    ['turned away, the throwing arm swung low behind the hip', 'a whipping sidearm throw to the right, the thrown piece just leaving the hand']],
-  caster: [['feet set apart, the T drawn back by the ear, the free hand raised as power gathers', 'standing on the left, feet apart, the T thrust out to the right at full reach, the free hand flung back'],
-    ['the T held high overhead in both hands, eyes on the target', 'the T brought down and pointed to the right, a short burst at its tip, the cloth swept back']],
+  gun: [['feet braced, the T brought up from the hip toward the shoulder in both hands', 'the T shouldered and aimed level to the right, braced into the stock with the rear shoulder drawn back'],
+    ['dropped onto one knee, the T lifted toward the shoulder', 'kneeling, the T aimed level to the right, braced into the stock with the rear shoulder drawn back']],
+  thrown: [['side-on, front foot forward, the throwing hand drawn back beside the ear with its weapon in hand, the free arm pointed right', 'a whipping overhand throw to the right off the front foot, the throwing arm following through and the fingers open'],
+    ['turned away, the throwing arm swung low behind the hip', 'a whipping sidearm throw to the right, the throwing arm following through and the fingers open']],
+  caster: [['feet set apart, the T drawn back by the ear, the free hand open at chest height', 'standing on the left, feet apart, the T thrust out to the right at full reach, the free hand flung back'],
+    ['the T held upright in front in both hands below the chest', 'steps to the right and drives the T forward in both hands at shoulder height, weight over the front foot']],
   companion: [['one hand raised beside the cheek to signal, the companion crouched low at the boots facing right', 'one arm swept out in command, the companion leaping out to the right at full reach'],
     ['kneeling beside the companion, one hand on its back, both facing right', 'pointing right with the whole arm as the companion springs to the right at full reach']],
 };
 
 // New looks keep long equipment upright in the narrow wind-up cell.
+const SPECIAL_STRIKES: Record<string, [string, string][]> = {
+  blowpipe: [
+    ['turns side-on, holding the blowpipe upright close to the chest with both hands',
+      'leans forward, cheeks tensed at the mouthpiece, the blowpipe aimed level to the right'],
+    ['kneels with the blowpipe across the near shoulder and both elbows tucked close',
+      'braces on the front knee and blows with the pipe held level to the right, the free elbow lowered'],
+  ],
+  tube: [
+    ['braces both feet and cradles the tube diagonally against the rear shoulder in both hands',
+      'plants the front foot with the tube braced on the shoulder and aimed to the right, rear elbow drawn back'],
+    ['kneels, bracing the tube close upright with both hands and one elbow against the body',
+      'lowers the tube level at the shoulder and leans into a steady aim to the right from the front knee'],
+  ],
+  slingstaff: [
+    ['braces side-on with both hands on the shaft, the slingstaff upright beside the rear shoulder',
+      'steps right and swings the slingstaff through at shoulder height, both hands gripping the shaft'],
+    ['lowers into a wide stance with both hands gripping the slingstaff upright by the rear hip',
+      'turns into a rising sweep to the right, keeping both hands on the slingstaff'],
+  ],
+  sling: [
+    ['plants both feet and draws the loaded sling back beside the rear shoulder, the other hand forward',
+      'strides right with the sling arm extended and the sling cord still in the hand'],
+    ['turns the shoulders and draws the sling in low beside the rear hip, the other elbow bent',
+      'swings the sling arm side-on to the right, keeping hold of the cord'],
+  ],
+  bolas: [
+    ['braces on the rear foot with one hand gripping the joined cords beside the shoulder, the weights close',
+      'steps right and sweeps the bolas hand forward at chest height, fingers easing around the joined cords'],
+    ['kneels with the joined cords held low in the throwing hand and the weights close to the rear thigh',
+      'rises into a low rightward swing, holding the joined cords at the start of release'],
+  ],
+  worn: [
+    ['braces side-on and draws both forearms close to the ribs, hands open and elbows bent',
+      'leans forward with feet planted and thrusts both forearms to the right, fingers spread'],
+    ['draws the near wrist back at chest height with the other hand low, weight on the rear foot',
+      'turns through a rightward sweep with the near hand open and the other arm drawn back'],
+  ],
+  floating: [
+    ['braces side-on, one palm drawn in to the chest as the floating kit hovers close to the rear shoulder',
+      'steps toward the right with an open hand extended, the floating kit beside the reaching forearm'],
+    ['bends both knees and gathers the hands near the waist with the floating kit close beside the ribs',
+      'straightens into a forward brace, arms spread low with the floating kit ahead on the right'],
+  ],
+};
+
+function battleKit(look: Concept): string {
+  return look.poseKit ?? (look.skill === 'Ranged' ? (look.kit.includes('sling') ? 'thrown' : 'bow') : 'tool');
+}
+
 const NARROW_WINDUPS: Record<string, readonly [string, string]> = {
   heavy: [
     'feet planted wide, both hands drawing the T upright against the rear shoulder as the torso coils away',
@@ -191,9 +245,28 @@ const NARROW_WINDUPS: Record<string, readonly [string, string]> = {
   ],
 };
 
+function strikePair(look: Concept, alternate = false): [string, string] {
+  const special = kitMotion(primaryKit(look.kit));
+  const styleKit = look.style === 'Natural weapons' ? 'claws' : look.style === 'Crossbow' ? 'crossbow' : battleKit(look);
+  const options = (special && SPECIAL_STRIKES[special]) || STRIKES[styleKit] || STRIKES.melee!;
+  const base = createHash('sha256').update(look.name + '/strike').digest().readUInt32BE();
+  const index = (base + Number(alternate)) % options.length;
+  const [windup, attack] = options[index]!;
+  return [
+    look.windup ?? (!special && NARROW_WINDUPS[styleKit]?.[index] || windup),
+    look.attack ?? attack,
+  ];
+}
+
+function backCarry(kit: string): boolean {
+  return /\b(?:staff|spear|halberd|pike|scythe|greatsword|zweihänder|maul|glaive|trident|estoc|nodachi|rifle|(?:war|long)bow|bow|crossbow|slingstaff|blowpipe|arbalest|musket|harpoon|javelins?|greataxe|shoulder tube|war banner|totem pole|long-hafted)\b/i.test(kit)
+    || /\b(?:long|two-handed|long ash haft)\b.*\b(?:blade|sword|hammer|axe)\b|\blong ash haft\b/i.test(kit);
+}
+
 function useKit(line: string, ranged: boolean, slung = false, named?: string, long = false): string {
   const tool = named ?? (ranged ? 'ranged weapon' : 'work kit');
   return line
+    .replace(/the weapon secured at the hip/g, `the ${tool} ${long ? 'secured upright on the back' : 'secured at the hip'}`)
     .replace(/the weapon slung on the back or the companion at the boots/g, 'kit secured at the hip')
     .replace(/the weapon (?:slung on the back|leaning upright against the (?:shoulder|hip))/g, `the ${tool} ${slung ? (long ? 'secured upright on the back' : 'secured at the hip') : 'settled close against the body'}`)
     .replace(/the weapon|the tool/g, `the ${tool}`)
@@ -213,10 +286,10 @@ function combat(look: Concept) {
   if (look.skill === 'Ranged') {
     return kit.includes('sling') ? {
       windup: 'braces on the rear boot and raises the braided sling behind the shoulder',
-      attack: 'plants the leading foot and releases a clay shot right with the sling arm extended',
+      attack: 'plants the leading foot and follows through to the right with the open sling extended',
     } : {
       windup: 'plants both feet and raises the loaded crossbow from the hip',
-      attack: 'shoulders the compact crossbow and sends a bolt to the right',
+      attack: 'shoulders the compact crossbow and aims it level to the right, cheek close to the stock',
     };
   }
   if (/hammer|mallet|sledge|mace|pestle/.test(kit)) return {
@@ -233,7 +306,7 @@ function combat(look: Concept) {
   };
   if (/thrown|stone|stone|shot|pebble|token|waxed tube|weighted lid/.test(kit)) return {
     windup: 'rocks onto the rear foot, holding the smallest carried object loose at the ear',
-    attack: 'steps right and sends the small carried object forward from the shoulder',
+    attack: 'steps right and follows through from the shoulder with the throwing hand open',
   };
   return {
     windup: 'plants the rear heel, secures the fragile kit close under one arm and raises the other elbow',
@@ -256,14 +329,26 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
 
   const ranged = look.skill === 'Ranged';
   const sling = look.kit.includes('sling');
-  const kit = look.poseKit ?? (ranged ? (sling ? 'thrown' : 'bow') : 'tool');
-  const fighter = look.styleLook ? primaryKit(look.kit) : undefined;
-  const poses = Object.fromEntries(Object.keys(STANCES).map(slot => [slot, poseFor(look, slot, kit)]));
+  const kit = battleKit(look);
+  const fighter = look.styleLook ? spriteKitText(primaryKit(look.kit)) : undefined;
+  const peers = motionPeers.get(motionKey(look));
+  const groupLast = peers?.at(-1);
+  const lastInGroup = groupLast && motionKey(groupLast) === motionKey(look);
+  const poses = Object.fromEntries(Object.keys(STANCES).map(slot => {
+    const first = poseFor(look, slot, kit);
+    const diversify = lastInGroup && (slot === 'serious' || slot === 'victory')
+      && peers!.every(peer => poseFor(peer, slot, battleKit(peer)).id === first.id);
+    return [slot, diversify ? poseFor(look, slot, kit, first.id) : first];
+  }));
   const anatomical = look.style === 'Natural weapons' || look.style === 'Beast form';
   const handsOnly = anatomical || kit === 'unarmed';
-  const long = !!look.styleLook && /\b(?:staff|spear|halberd|bow|crossbow|pike|scythe|greatsword|zweihänder|maul)\b/i.test(fighter ?? '');
+  const special = kitMotion(fighter ?? '');
+  const long = fighter !== undefined && backCarry(fighter);
   const poseLine = (pose: string, slung = false): string => {
-    if (look.styleLook && handsOnly) return pose.replace(/, (?:the weapon|the other hand on the planted weapon)[^,.]*/g, '');
+    if (look.styleLook && (handsOnly || special === 'worn')) return pose.replace(/, (?:the weapon|the other hand on the planted weapon)[^,.]*/g, '');
+    if (special === 'floating') {
+      return pose.replace(/, the weapon [^,.]+/g, ', the floating kit close beside the shoulder');
+    }
     if (look.styleLook && look.style === 'Animal companion') {
       return pose.replace(/, the weapon [^,.]+/g, ', the companion close at the boots');
     }
@@ -272,13 +357,18 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
   const line = (slot: string): string => handsOnly && !look.styleLook
     ? HANDS_ONLY[slot]!
     : poseLine(poses[slot]!.line, slot === 'leisure' || slot === 'rest');
-  const [restPose, restA, restB] = line('rest').split(/ A: | \/ B: /);
+  const restLine = poses.rest!.id === 'sentry-doze' && look.styleLook
+    ? line('rest').replace('the head nodding forward / B: snapping awake, blinking hard',
+      'slumps forward with both elbows tucked / B: straightens and opens one forearm to the side at chest height')
+    : line('rest');
+  const [restPose, restA, restB] = restLine.split(/ A: | \/ B: /);
   if (!restPose || !restA || !restB) throw new Error(`Invalid rest pair: ${poses.rest!.id}`);
   const mainTool = primaryKit(look.kit);
   const authoredWork = look.work;
-  const selectedWork = authoredWork && look.styleLook && !authoredWork.pose && !preservedWork.has(look.seedName ?? '')
+  const chosenWork = authoredWork && look.styleLook && !authoredWork.pose && !preservedWork.has(look.seedName ?? '')
     ? buildingWorkFor(authoredWork.trade, look.name, look.style === 'Animal companion')
     : authoredWork;
+  const selectedWork = chosenWork && workForSheet(chosenWork);
   const work = selectedWork
     ? {
         trade: selectedWork.trade,
@@ -311,19 +401,15 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
       splash: look.action,
       idle: 'a relaxed, confident stance with shoulders lowered, the near forearm down by the hip and any held gear carried low',
       ...(look.styleLook ? (() => {
-        const styleKit = look.style === 'Natural weapons' ? 'claws' : look.style === 'Crossbow' ? 'crossbow' : kit;
-        const options = STRIKES[styleKit] ?? STRIKES.melee!;
-        const index = createHash('sha256').update(look.name + '/strike').digest().readUInt32BE() % options.length;
-        const [originalWindup, originalAttack] = options[index]!;
-        const windup = NARROW_WINDUPS[styleKit]?.[index] ?? originalWindup;
-        const attack = styleKit === 'caster' && index === 1
-          ? 'steps to the right and drives the T forward in both hands at shoulder height, weight over the front foot'
-          : originalAttack;
-        return { windup: look.windup ?? windup.replace(/\bT\b/g, fighter!), attack: look.attack ?? attack.replace(/\bT\b/g, fighter!) };
+        const standard = strikePair(look);
+        const diversify = lastInGroup && !look.windup && !look.attack && peers!.every(peer =>
+          peer.styleLook && strikePair(peer).every((line, index) => line === standard[index]));
+        const [windup, attack] = diversify ? strikePair(look, true) : standard;
+        return { windup: windup.replace(/\bT\b/g, fighter!), attack: attack.replace(/\bT\b/g, fighter!) };
       })() : combat(look)),
       hurt: line('hurt').split(';')[0]!,
       victory: line('victory'),
-      serious: !handsOnly && ['tool-raised-guard', 'upright-guard-by-face'].includes(poses.serious!.id)
+      serious: !handsOnly && special !== 'worn' && special !== 'floating' && ['tool-raised-guard', 'upright-guard-by-face'].includes(poses.serious!.id)
         ? look.styleLook && poses.serious!.id === 'upright-guard-by-face'
           ? `turns side-on, bends the front knee and holds the ${fighter} upright close to the rear shoulder, eyes fixed right`
           : 'steps into a wide brace with bent knees and leans forward, both hands held low in front of the hips and eyes fixed to the right'
@@ -338,6 +424,20 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
 
 const looks = JSON.parse(readFileSync(new URL('./looks.json', import.meta.url), 'utf8')) as Record<string, Concept>;
 const mapping = JSON.parse(readFileSync(new URL('./mapping.json', import.meta.url), 'utf8')) as Record<string, Record<string, Record<string, string>>>;
+
+const motionKey = (look: Concept) => [look.race, look.gender, look.name, look.kit].join('/');
+const styleMapping = JSON.parse(readFileSync(new URL('./style-mapping.json', import.meta.url), 'utf8')) as {
+  tables: Record<string, Record<string, Record<string, [(string | null)[]]>>>;
+};
+const motionPeers = new Map<string, Concept[]>();
+for (const skills of Object.values(styleMapping.tables)) {
+  for (const styles of Object.values(skills)) {
+    for (const [ids] of Object.values(styles)) {
+      const peers = ids.flatMap(id => id && looks[id] && !looks[id].legacyKey ? [looks[id]] : []);
+      for (const peer of peers) motionPeers.set(motionKey(peer), peers);
+    }
+  }
+}
 
 function specFor(id: string, look: Concept): ArtSpec {
   const [bucket, key] = id.split('/') as [string, string];

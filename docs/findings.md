@@ -247,6 +247,7 @@ Rules:
 - **Transparent WebP hidden RGB can mislead vision reads.** E-0483 PNG previews clear RGB only at alpha zero, preserve every visible pixel and composite byte, and remove false colored-debris reports without changing native art. (E-0483)
 - **A source inventory separates missing combat draws from existing art awaiting review.** All 504 combat stock bases have nineteen exports and FX, while held pairs and accepted pilot replacements require separate counts to avoid budgeting duplicate draws. (E-0484)
 - **Direct full-width grid coordinates remove a wide-attack FX normalization error in the combined merc read.** The first fresh v3 asset returned valid attack head/chest/ground and primary focus with zero attack warnings in one Luna call; earlier receipts remain held. (E-0485)
+- **Checking the actual depiction preserves identity when complexion metadata is missing.** E-0487 corrected 124 repeated face briefs using their original skin clauses, fur markings or scale coloration, verified two identical rebuilds, and used a separate final-prompt reader to resolve equipment and ground-contact ambiguities before any redraw. (E-0487)
 
 ## Doesn't work
 

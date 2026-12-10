@@ -1,4 +1,4 @@
-// D-1250 / E-0484: extend the three E-0473 slots to six without changing the existing concepts.
+// D-1250 / E-0484: extend the three E-0473 slots to six. E-0487 corrects overlapping faces and visual fit.
 // Run from the repo root: v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts
 import { strict as assert } from 'node:assert';
 import { createHash } from 'node:crypto';
@@ -15,7 +15,7 @@ import { CLUSTERS, POSE_KIT, STYLE_SEEDS, VISUAL_ARCHETYPES } from './style-seed
 const root = join(__dirname, '../..');
 const experiments = join(root, 'experiments');
 const legacy = join(experiments, readdirSync(experiments).find(name => name.startsWith('E-0354-'))!);
-const record = join(experiments, readdirSync(experiments).find(name => name.startsWith('E-0484-'))!);
+const corrections = join(experiments, readdirSync(experiments).find(name => name.startsWith('E-0487-'))!);
 const tools = join(root, 'v6/tools/merc-looks');
 const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
 const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -93,8 +93,13 @@ const poseKitFor = (style: string, skill: string) => POSE_KIT[style === 'Unortho
 const looks: Record<string, any> = json(join(tools, 'looks.json'));
 // An expanded run retains its original three IDs and old assignment digits in each row.
 const previous = json(join(tools, 'style-mapping.json'));
+const savedWork = new Map(Object.entries(looks).filter(([, look]) => look.sixLook && look.work)
+  .map(([id, look]) => [id, look.work]));
 for (const id of Object.keys(looks)) if (looks[id].sixLook) delete looks[id];
-const originalCatalog = JSON.stringify(looks, null, 2).slice(0, -2);
+const originalIds = Object.keys(looks);
+const faceCorrections: Record<string, { appearance: string; appearanceSource: string }> =
+  json(join(corrections, 'concept-face-corrections.json'));
+const appliedFaces = new Set<string>();
 const names = ARCHETYPES.map(a => a.name).sort();
 for (const personas of Object.values(VISUAL_ARCHETYPES)) {
   assert(personas.every(name => names.includes(name)), personas.join(', '));
@@ -137,11 +142,11 @@ for (const race of RACES) for (const gender of GENDERS) {
       assert.equal(seeds.length, 6, style);
       const unused = by(seeds.filter(seed => !entries.some(e => e.seedName === seed[1])), seed => `${table}/${key}/${seed[1]}`);
       for (const [group, title, silhouette, kit, action, palette, work, extra = {}] of unused.slice(0, 3)) {
-        const n = entries.length + 1;
+        const n = entries.length + 1, id = `${table}/${key}-${n}`;
         const entry: any = {
-          id: `${table}/${key}-${n}`, styleLook: true, sixLook: true, style, styleKey: key, name: title, seedName: title, skill, race, gender,
+          id, styleLook: true, sixLook: true, style, styleKey: key, name: title, seedName: title, skill, race, gender,
           group, preferredGroup: group, slot: n, silhouette, kit, action, palette, face: faceExpression[group],
-          work: { trade: work[0], a: work[1], b: work[2] }, poseKit: extra.pose ?? poseKitFor(style, skill),
+          work: savedWork.get(id) ?? { trade: work[0], a: work[1], b: work[2] }, poseKit: extra.pose ?? poseKitFor(style, skill),
           windup: extra.windup, attack: extra.attack, legacyKey: null, legacySource: null, completeV5Set: false,
           bulge: male ? 'none' : null, bodyHair: null, archetypeCount: 0,
         };
@@ -155,8 +160,9 @@ for (const race of RACES) for (const gender of GENDERS) {
   }
 
   for (const slot of slots) {
-    const used = new Set<string>();
-    for (const e of slot.entries.filter(x => x.sixLook && !preservedWork.has(x.seedName))) {
+    const used = new Set<string>(slot.entries.filter(e => e.sixLook && savedWork.has(e.id))
+      .map(e => e.work.source).filter(Boolean));
+    for (const e of slot.entries.filter(x => x.sixLook && !savedWork.has(x.id) && !preservedWork.has(x.seedName))) {
       e.work = buildingWorkFor(e.work.trade, e.id, slot.style === 'Animal companion', used);
       used.add(e.work.source);
     }
@@ -261,6 +267,14 @@ for (const race of RACES) for (const gender of GENDERS) {
 
   compact[table] = {};
   for (const slot of slots) {
+    for (const entry of slot.entries) {
+      const change = entry.id && faceCorrections[entry.id];
+      if (!change) continue;
+      assert(entry.styleLook && !entry.legacyKey, entry.id);
+      Object.assign(entry, change);
+      if (!entry.sixLook) Object.assign(looks[entry.id], change);
+      appliedFaces.add(entry.id);
+    }
     const profiles = slot.entries.map(e => ({
       ...e,
       visualArchetypes: VISUAL_ARCHETYPES[e.seedName],
@@ -297,10 +311,12 @@ for (const race of RACES) for (const gender of GENDERS) {
   };
 }
 
-// Keep prior bytes and the generated additions under the repository's staged-file size cap.
+assert.equal(appliedFaces.size, Object.keys(faceCorrections).length);
+// Keep original formatting and the generated additions under the repository's staged-file size cap.
+const originalCatalog = JSON.stringify(Object.fromEntries(originalIds.map(id => [id, looks[id]])), null, 2).slice(0, -2);
 const additions = Object.entries(looks).filter(([, entry]) => entry.sixLook)
   .map(([id, entry]) => `  ${JSON.stringify(id)}: ${JSON.stringify(entry)}`);
 writeFileSync(join(tools, 'looks.json'), `${originalCatalog},\n${additions.join(',\n')}\n}\n`);
 writeFileSync(join(tools, 'style-mapping.json'), JSON.stringify({ archetypes: names, tables: compact }) + '\n');
-writeFileSync(join(record, 'raw/style-audit.json'), JSON.stringify(audit, null, 2) + '\n');
+writeFileSync(join(corrections, 'raw/concept-style-builder-audit.json'), JSON.stringify(audit, null, 2) + '\n');
 console.log(JSON.stringify({ fresh: audit.fresh, tables: Object.keys(audit.tables).length }));
