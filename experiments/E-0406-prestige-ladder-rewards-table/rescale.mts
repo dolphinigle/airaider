@@ -52,7 +52,7 @@ if (old) {
   boxStar = k => stars[k] ?? stars.at(-1)!;
 }
 const lvOf = (k: number) => rows.find(r => r.k === k)!.lv;
-const cons = rows.filter(r => r.cls !== 'r-prize'), mains = rows.filter(r => r.cls === 'r-prize' && r.k > 0);
+const cons = rows.filter(r => r.cls !== 'r-prize'), mains = rows.filter(r => r.cls === 'r-prize' && r.k > 0 && (old || (D.prestige.rungPay[r.k] ?? Infinity) < D.reach[T.MAX_LEVEL - 1] - 1e-9)); // D-1103 point 1360: the big extras only on main rungs the table reaches (T5's beyond rungs pay their prize alone)
 const key = (it: Item): string => ['item', it.kind, it.form, it.star].filter(x => x != null).join(':');
 const out = new Map<number, string>(), why = new Map<number, string>(), moved: string[] = [];
 // the first free consumable rung at or after level L (a taken one moves the thing on, reported)

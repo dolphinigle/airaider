@@ -1046,22 +1046,30 @@ function deriveOnce(C) {
       if (p0 != null) for (let j = 1; j <= T.SUB_RUNGS; j++) { exact.push(p0 + ((p1 - p0) * j) / (T.SUB_RUNGS + 1)); isMain.push(false); }
       exact.push(p1); isMain.push(true);
     }
-    { const g = exact.at(-1) - exact.at(-2), top = heldAt(end); while (exact.at(-1) + g <= top + 1e-9) { exact.push(exact.at(-1) + g); isMain.push(false); } }
+    const tableMains = isMain.filter(Boolean).length;
+    // D-1103 point 1360 (the designer: "there is another +1 manpower and another +1 manpower for total 40. its reserved for T5. can you just
+    // put it on some future prestige (thats not attainable yet, its fine), e.g., around 4800 and 6000"): main rungs past the table at
+    // MANPOWER_BEYOND, each span with as many sub rungs (up to SUB_RUNGS) as keep its gaps at or over the last one
+    for (const b of T.MANPOWER_BEYOND) {
+      const p0 = exact.at(-1), g = exact.at(-1) - exact.at(-2), n = Math.max(0, Math.min(T.SUB_RUNGS, Math.floor((b - p0) / g + 1e-9) - 1));
+      for (let j = 1; j <= n; j++) { exact.push(p0 + ((b - p0) * j) / (n + 1)); isMain.push(false); }
+      exact.push(b); isMain.push(true);
+    }
     // whole Prestige: each gap the exact one rounded against the whole price before it, never under the gap before (R41: no gap shrinks)
     const ats = []; let gap = 0;
     exact.forEach((x, j) => { if (!j) { ats.push(Math.max(1, Math.round(x))); return; } const prev = ats[j - 1]; gap = Math.max(gap, Math.round(x) - prev, 1); ats.push(prev + gap); }); // the first rung's own price is no gap
     pr.rungPay = ats.map(payWeek);
     pr.gaps = pr.rungPay.slice(1).map((w, k) => w - pr.rungPay[k]);
-    pr.rungs = ats.map((at, j) => [at, isMain[j] ? 1 : 0]);
+    pr.rungs = ats.map((at, j) => [at, isMain[j] ? 1 : 0]); // the limit after the beyond rungs: cap + MANPOWER_BEYOND.length
     pr.rungs.push([ats.at(-1) + gap, 0]);
-    pr.mainRungs = pr.rungs.map((r, k) => k).filter(k => isMain[k]);
-    pr.mainRaw = raw.slice(1).map(([k, h]) => ({ k, held: r1(h), at: pr.rungs[pr.mainRungs[k - base - 1]][0] }));
+    pr.mainRungs = pr.rungs.map((r, k) => k).filter(k => isMain[k]); pr.tableMains = pr.mainRungs.slice(0, tableMains);
+    pr.mainRaw = raw.slice(1).map(([k, h]) => ({ k, held: r1(h), at: pr.rungs[pr.tableMains[k - base - 1]][0] }));
     { const g = pr.rungs.slice(1).map(([a], k) => a - pr.rungs[k][0]); g.forEach((x, k) => { if (k && x < g[k - 1] && k < g.length - 1) bad('R41', `rung ${k + 1}'s gap ${x} is under rung ${k}'s ${g[k - 1]}`, 'SUB_RUNGS'); }); }
     // the standings (D-0629's names; D-1103 point 1358: "the prestige name changes should happen like 12 times, e.g., first at level 4, then
     // 6, 8 10, 12, 14, 16, 17, 18, 19, 20, 21"): each change on the first main rung the paper pays at or after that level's reach (a big
     // moment with the manpower); a level past the last main rung (Lv 21: the limit tops out at Lv 20) on the last main rung
     // P.prestige.standings counts rungs PAID (base/ladder.ts standingAt), so a change on rung k reads k + 1
-    pr.standingRungs = [0, ...T.STANDING_LEVELS.map(L => { const k = pr.mainRungs.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return (k ?? pr.mainRungs.at(-1)) + 1; })];
+    pr.standingRungs = [0, ...T.STANDING_LEVELS.map(L => { const k = pr.tableMains.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return (k ?? pr.tableMains.at(-1)) + 1; })];
     // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
     // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
     // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit

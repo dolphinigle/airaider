@@ -500,13 +500,14 @@ export const P = {
         [12, 1], [16, 0], [20, 0], [24, 1], [28, 0], [32, 0], [36, 1], [40, 0], [44, 0], [49, 1],
         [54, 0], [60, 0], [66, 1], [72, 0], [78, 0], [84, 1], [91, 0], [98, 0], [105, 1], [113, 0],
         [122, 0], [131, 1], [140, 0], [149, 0], [158, 1], [169, 0], [180, 0], [192, 1], [204, 0], [216, 0],
-        [228, 1], [243, 0], [258, 0], [273, 1], [290, 0], [307, 0], [324, 1], [341, 0], [360, 0], [379, 1],
+        [229, 1], [243, 0], [258, 0], [273, 1], [290, 0], [307, 0], [324, 1], [341, 0], [360, 0], [379, 1],
         [401, 0], [423, 0], [445, 1], [467, 0], [491, 0], [515, 1], [541, 0], [568, 0], [595, 1], [624, 0],
-        [653, 0], [682, 1], [715, 0], [750, 0], [785, 1], [821, 0], [858, 0], [895, 1], [938, 0], [982, 0],
-        [1026, 1], [1073, 0], [1121, 0], [1169, 1], [1225, 0], [1281, 0], [1337, 1], [1399, 0], [1462, 0], [1525, 1],
-        [1594, 0], [1664, 0], [1734, 1], [1813, 0], [1893, 0], [1973, 1], [2063, 0], [2153, 0], [2244, 1], [2345, 0],
-        [2446, 0], [2547, 1], [2658, 0], [2770, 0], [2882, 1], [3002, 0], [3124, 0], [3246, 1], [3376, 0], [3508, 0],
-        [3640, 1], [3779, 0], [3918, 0], [4057, 1], [4205, 0], [4353, 0], [4501, 1], [4649, 0], [4797, 0],
+        [653, 0], [682, 1], [715, 0], [750, 0], [785, 1], [821, 0], [857, 0], [894, 1], [938, 0], [982, 0],
+        [1026, 1], [1073, 0], [1122, 0], [1171, 1], [1225, 0], [1281, 0], [1337, 1], [1399, 0], [1462, 0], [1525, 1],
+        [1594, 0], [1663, 0], [1733, 1], [1813, 0], [1893, 0], [1973, 1], [2063, 0], [2154, 0], [2245, 1], [2345, 0],
+        [2446, 0], [2547, 1], [2658, 0], [2769, 0], [2881, 1], [3002, 0], [3123, 0], [3245, 1], [3376, 0], [3508, 0],
+        [3640, 1], [3778, 0], [3918, 0], [4058, 1], [4205, 0], [4353, 0], [4501, 1], [4650, 0], [4800, 1], [5200, 0],
+        [5600, 0], [6000, 1], [6400, 0],
       ] as [number, number][],
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // UNUSED since D-1103 point 1358 (the prizes are on the main rungs, base/ladder.ts isMainRung; old tests still read it). D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
@@ -518,10 +519,10 @@ export const P = {
       // big to break the game at that point"): box rungs, each between ladder rung `after` and the next (its Prestige midway, the main
       // ladder's places unmoved), paying a lootbox of `star` worth `worth` gold, opened at once. PLACEHOLDER worths and places: derived by
       // agent 4 (paper), each pegged to the economy where the paper reaches that rung
-      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 13, at: 73, star: 2, worth: 69 }, { after: 40, at: 407, star: 3, worth: 311 }, { after: 67, at: 1419, star: 4, worth: 741 }, { after: 97, at: 4721, star: 5, worth: 2942 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
+      boxes: [{ after: 0, at: 1, star: 1, worth: 9 }, { after: 13, at: 73, star: 2, worth: 69 }, { after: 40, at: 407, star: 3, worth: 311 }, { after: 67, at: 1419, star: 4, worth: 740 }, { after: 101, at: 4721, star: 5, worth: 2939 }] as { after: number; at?: number; star: number; worth: number }[], // balance-numbers.md "loot": D-1099 point 4: a box of each star at the key table's star row (Lv 1 / 6 / 11 / 16 / 21), after the last rung the paper pays by that level's reach, worth a week of progress at that level (D-1099 point 23: the row's progress x WP_TO_GOLD)
       // D-1099 point 25 (the designer: "the ladder keeps only its first two recruit prizes"): every later recruit prize is a lootbox, [rung, star,
       // worth gold]: a week of progress at the level the paper reaches that rung, its star by that level's tier row (D-1099 point 23). Written by the paper
-      prizeBoxes: [[9, 1, 57], [18, 2, 69], [27, 2, 200], [36, 2, 267], [45, 3, 311], [54, 3, 506], [63, 3, 641], [72, 4, 741], [81, 4, 1929], [90, 4, 2240]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
+      prizeBoxes: [[9, 1, 57], [18, 2, 69], [27, 2, 200], [36, 2, 267], [45, 3, 311], [54, 3, 505], [63, 3, 640], [72, 4, 740], [81, 4, 1928], [90, 4, 2238], [98, 5, 2939]] as [number, number, number][], // balance-numbers.md "loot": D-1099 points 23, 25: each recruit prize past the first two unit tickets (D-1028) is a box: [rung, star by the landing level's tier row, a week of progress at that level x WP_TO_GOLD]
       // D-1103 point 333 (the designer: "too many healing potions: instead just give more skill XP of various kinds. id suggest ditribution
       // is like 18 healing potions (2 copies of each star), 50 gold, 100 skill XP or something like that"): every consumable rung's reward,
       // [rung, reward]: 'item:kind[:form][:star]' (the loot table's spelling; a specific Skill XP item's skill drawn from the rung's own
@@ -553,10 +554,10 @@ export const P = {
         [65, 'box:3:37'], [66, 'item:rerollAttack'], [67, 'item:reroll:4'], [68, 'box:4:49'], [69, 'item:raise:generic:4'], [70, 'item:skillXp:generic:1'],
         [71, 'item:reroll:4'], [72, 'item:annul'], [73, 'box:4:37'], [74, 'item:heal:4'], [75, 'item:raise:best:4.5'], [76, 'item:heal:4'],
         [77, 'item:heal:4.5'], [78, 'item:addSkill:craft:1'], [79, 'box:4:49'], [80, 'item:reroll:4.5'], [81, 'item:raise:generic:4.5'], [82, 'item:skillXp:generic:1'],
-        [83, 'box:4:37'], [84, 'item:addSkill:martial:1'], [85, 'item:heal:4.5'], [86, 'item:reroll:4.5'], [87, 'item:raise:best:5'], [87, 'item:addSkill:craft:3'],
-        [88, 'box:4:49'], [89, 'item:skillXp:generic:1'], [90, 'item:attrTrade'], [91, 'item:exalt:5'], [92, 'item:heal:5'], [93, 'item:raise:generic:5'],
-        [93, 'item:addSkill:martial:3'], [94, 'box:4:37'], [95, 'item:heal:5'], [96, 'item:rerollAttack'], [96, 'item:annul'], [97, 'box:4:49'],
-        [98, 'item:reroll:5'],
+        [83, 'box:4:37'], [84, 'item:addSkill:martial:1'], [85, 'item:reroll:4.5'], [86, 'box:4:49'], [87, 'item:raise:best:5'], [87, 'item:addSkill:craft:3'],
+        [88, 'item:heal:4.5'], [89, 'item:skillXp:generic:1'], [90, 'item:attrTrade'], [91, 'item:exalt:5'], [92, 'box:4:37'], [93, 'item:raise:generic:5'],
+        [93, 'item:addSkill:martial:3'], [94, 'box:4:49'], [95, 'item:reroll:5'], [96, 'item:rerollAttack'], [96, 'item:annul'], [97, 'item:skillXp:generic:1'],
+        [99, 'item:heal:5'], [100, 'item:heal:5'], [102, 'box:5:37'],
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
@@ -848,7 +849,7 @@ export const P = {
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
     // the clamp is asymmetric: the easy card never sits above the squad's level)
     worldBase: 1, // balance-numbers.md "misc": the world level = 1 + worldPerRung x rungs, never under the squad's level; was 5
-    worldPerRung: 0.202, // balance-numbers.md "misc": the game's rungs spread over its levels; was 0.13
+    worldPerRung: 0.194, // balance-numbers.md "misc": the game's rungs spread over its levels; was 0.202
     worldClampDown: 0, // balance-numbers.md "quests": the budget is read at the squad's level, never under it; was 1
     worldClampUp: 1,
     // R88 (D-1103 point 51, the designer: "drop level offset"; E-0387 build spec section 9): every card at the world level (the squad's); the

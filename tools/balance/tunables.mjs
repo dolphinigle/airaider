@@ -241,6 +241,9 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1103 point 1358 ("add few things between manpower limit changes as sub rewards"; "a reward about every 3 weeks is w/e and up to u"):
   // the sub rungs between two main rungs, Claude's; one count for every span keeps the gaps from shrinking ("the delta never decreases")
   SUB_RUNGS: 2,
+  // D-1103 point 1360 (the designer: "there is another +1 manpower and another +1 manpower for total 40. its reserved for T5 ... around
+  // 4800 and 6000"): the Prestige of the main rungs past the table (manpower 39 and 40), the designer's, not reached by Lv 21
+  MANPOWER_BEYOND: [4800, 6000],
   // D-1103 point 1358 (the designer: "the prestige name changes should happen like 12 times, e.g., first at level 4, then 6, 8 10, 12,
   // 14, 16, 17, 18, 19, 20, 21"): the standings' changes, each on the first main rung paid at or after the level's reach
   STANDING_LEVELS: [4, 6, 8, 10, 12, 14, 16, 17, 18, 19, 20, 21],

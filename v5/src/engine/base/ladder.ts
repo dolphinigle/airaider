@@ -80,7 +80,7 @@ function rungBase(k: number): Rung {
   if (k === 0) return { index, at, kind: 'recruit', amount: 1, star: L.firstStar, prize: true, text: ticketText('recruit', L.firstStar) };
   if (!isMainRung(k)) {
     // D-1103 point 333: the rung's fixed reward (P.prestige.ladder.rewards); past the table the last gold rung's (D-1237: reroll orb's)
-    const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:') || r[1].startsWith('item:reroll')).at(-1)?.[1] : undefined) ?? 'gold:0';
+    const t = L.rewards, x = t.find(r => r[0] === k)?.[1] ?? (k > (t.at(-1)?.[0] ?? 0) ? t.filter(r => r[1].startsWith('gold:') || r[1].startsWith('item:reroll:')) /* the orb, not Reroll an attack */.at(-1)?.[1] : undefined) ?? 'gold:0';
     // D-1103 point 1149 (the designer: "prestige ladder should give more lootboes instead of gneric rewards"): 'box:<star>:<worth gold>', a
     // lootbox opened at once (the Skill XP rungs' worth, its star by the rung's landing level; E-0406 xpboxes.mts)
     if (x.startsWith('box:')) { const [, st, w] = x.split(':').map(Number); return { index, at, kind: 'box', amount: 1, star: st!, worth: w!, prize: false, text: `a ${starNum(st!)} lootbox (worth ${w} gold)` }; }
