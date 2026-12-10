@@ -845,6 +845,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/two-handed-heavy-2"
   },
+  "catkin-woman/unorthodox-ranged-3": {
+    "base": "img/units/shared/catkin-woman/unorthodox-ranged-3",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 155.01839201261166,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/unorthodox-ranged-3"
+  },
   "dragonkin-man/alchemy-1": {
     "base": "img/units/dragonkin-man/alchemy",
     "canvas": "stock",
@@ -1341,6 +1349,14 @@
     "cm": 178,
     "drawnCm": 178.0,
     "source": "E-0450:dragonkin-woman/doctor-3"
+  },
+  "dragonkin-woman/draconic-2": {
+    "base": "img/units/shared/dragonkin-woman/draconic-2",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/draconic-2"
   },
   "dragonkin-woman/fae-3": {
     "base": "img/units/shared/dragonkin-woman/fae-3",
@@ -3131,6 +3147,14 @@
     "drawnCm": 174.0,
     "source": "E-0450:elf-woman/leadership-4"
   },
+  "elf-woman/lightning-magic-2": {
+    "base": "img/units/shared/elf-woman/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 157.9446140886596,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/lightning-magic-2"
+  },
   "elf-woman/lore-1": {
     "base": "img/units/elf-woman/lore",
     "canvas": "stock",
@@ -3391,6 +3415,14 @@
     "drawnCm": 141.7004048582996,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-melee-3"
+  },
+  "elf-woman/unorthodox-spirit-2": {
+    "base": "img/units/shared/elf-woman/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 146.2578172281622,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/unorthodox-spirit-2"
   },
   "northerner-man/alchemy-1": {
     "base": "img/units/northerner-man/alchemy",
@@ -4645,6 +4677,14 @@
     "drawnCm": 162.474088184212,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/two-handed-heavy-3"
+  },
+  "orc-man/unorthodox-spirit-3": {
+    "base": "img/units/shared/orc-man/unorthodox-spirit-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 174.8455530947663,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/unorthodox-spirit-3"
   },
   "orc-woman/alchemy-1": {
     "base": "img/units/orc-woman/alchemy",
@@ -5938,6 +5978,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/fae-3"
   },
+  "westerner-man/fire-magic-3": {
+    "base": "img/units/shared/westerner-man/fire-magic-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 179.64424549416893,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/fire-magic-3"
+  },
   "westerner-man/frost-magic-3": {
     "base": "img/units/shared/westerner-man/frost-magic-3",
     "canvas": "v3",
@@ -6264,6 +6312,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/unarmed-2"
   },
+  "westerner-man/unorthodox-melee-3": {
+    "base": "img/units/shared/westerner-man/unorthodox-melee-3",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 180.27814342127854,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/unorthodox-melee-3"
+  },
   "westerner-man/unorthodox-ranged-3": {
     "base": "img/units/shared/westerner-man/unorthodox-ranged-3",
     "canvas": "v3",
@@ -6429,6 +6485,14 @@
     "drawnCm": 160.2478500080124,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/fae-3"
+  },
+  "westerner-woman/fire-magic-2": {
+    "base": "img/units/shared/westerner-woman/fire-magic-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 163.22935019172974,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/fire-magic-2"
   },
   "westerner-woman/intimidation-1": {
     "base": "img/units/westerner-woman/intimidation",
@@ -6836,6 +6900,14 @@
     "drawnCm": 184.05766057284293,
     "source": "E-0450:wolfkin-man/athletics-3"
   },
+  "wolfkin-man/blood-magic-3": {
+    "base": "img/units/shared/wolfkin-man/blood-magic-3",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 196.99457002146735,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/blood-magic-3"
+  },
   "wolfkin-man/cooking-1": {
     "base": "img/units/wolfkin-man/cooking",
     "canvas": "stock",
@@ -6868,6 +6940,14 @@
     "cm": 187,
     "drawnCm": 182.0242936456806,
     "source": "E-0450:wolfkin-man/doctor-5"
+  },
+  "wolfkin-man/elemental-magic-2": {
+    "base": "img/units/shared/wolfkin-man/elemental-magic-2",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 197.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/elemental-magic-2"
   },
   "wolfkin-man/fae-2": {
     "base": "img/units/shared/wolfkin-man/fae-2",
