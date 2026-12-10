@@ -4,6 +4,18 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+### BT-027 — The first Prestige building is the player's choice, not always the Library (2026-12-10)
+
+**Priority:** tomorrow, with BT-026 · **Status:** open
+
+The designer, verbatim: "the initial building should not always be library, any prestige building can be bought without prestige now so all are fine, players are encouraged to choose whichever fits their merc. tutorial will be library but yea thats for v6". Since D-1103 point 1289 a Prestige building's research and build hold no Prestige, so any of them can open the game. To do:
+- Drop the Library-first assumptions: `firstPrestigeText` ("build a Prestige building first (the Library)", base/actions.ts) names no building; `P.base.starterSkills` keeps Lore only for the Library's Scribe (D-0363/BT-001): the starters should cover whichever Prestige building fits them, or the roster's skills say which fits.
+- The paper's opening (tools/balance/opening.mjs plan, `WALK_OFFICE` and the walkthrough text in tables.mjs: "the Mess Hall with the Library at Lv 1") assumes the Library; re-derive with "a Prestige building that fits the starters" (the T1 walkthrough rebuild, R25/R26/R47/R118).
+- The auto-player (cli/policy.ts) builds the Library first; let it pick the Prestige building its starters' skills staff best.
+- Anything else the Library alone opens early (e.g. `P.starUp.building`, off) should not force it.
+- The v6 tutorial will use the Library (the designer's); nothing for v5.
+
+
 ### BT-026 — Test and tune the new Prestige ladder (2026-12-10, D-1103 points 1358-1359)
 
 Built on paper only (the designer: "just paper balance it, no need for tests etc to save tokens. you can add a todo (among others) after token reset tmr to test it adjust etc, i just wanna play now"). After the token reset:
