@@ -1059,8 +1059,9 @@ function deriveOnce(C) {
     { const g = pr.rungs.slice(1).map(([a], k) => a - pr.rungs[k][0]); g.forEach((x, k) => { if (k && x < g[k - 1] && k < g.length - 1) bad('R41', `rung ${k + 1}'s gap ${x} is under rung ${k}'s ${g[k - 1]}`, 'SUB_RUNGS'); }); }
     // the standings (D-0629's names; D-1103 point 1358: "the prestige name changes should happen like 12 times, e.g., first at level 4, then
     // 6, 8 10, 12, 14, 16, 17, 18, 19, 20, 21"): each change on the first main rung the paper pays at or after that level's reach (a big
-    // moment with the manpower); Lv 21, past the last main rung, on the last rung paid by its reach
-    pr.standingRungs = [0, ...T.STANDING_LEVELS.map(L => { const k = pr.mainRungs.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return k ?? pr.rungPay.filter(w => w <= end + 1e-9).length - 1; })];
+    // moment with the manpower); a level past the last main rung (Lv 21: the limit tops out at Lv 20) on the last main rung
+    // P.prestige.standings counts rungs PAID (base/ladder.ts standingAt), so a change on rung k reads k + 1
+    pr.standingRungs = [0, ...T.STANDING_LEVELS.map(L => { const k = pr.mainRungs.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return (k ?? pr.mainRungs.at(-1)) + 1; })];
     // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
     // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
     // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit
