@@ -173,7 +173,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   },
   market: s => {
     const b = s.base.buildings.Market;
-    // D-1138 (FT-049): the stall sells goods only, in any amount; its families open with the Market (T1 Food and Drink, T1 Materials) and its upgrades
+    // D-1138 (FT-049): the stall sells goods only, in any amount; its families (one a production building, D-1103 point 1338) open with the Market and its upgrades
     const soon = marketClosing(s), out = [b && marketClosed(s) ? 'MARKET CLOSED this week (condition Market Closed): no goods to buy.' : b ? `Market stall: goods in any amount at ${P.quest.goodsMarkup.join('/')}x value by tier · w<n> buys one · buy <good> <n> buys any amount${soon ? ` · WARNING: the Market closes ${soon === 1 ? 'next week' : `in ${soon} weeks`} (rumour): stock up now` : ''}` : 'No Market built.'];
     if (isHalt(s)) out.push(`Winter: food costs x${P.calendar.winterFoodMult} this week (no food is gathered).`);
     // D-1103 point 978 (the GUI's Running short): the goods this week uses that run out within P.food.lowWeeks, first, with a week's use
@@ -183,6 +183,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
     if (b) {
       const open = stallGoods(s);
       for (const f of stallFamilies(s)) {
+        if (!f.goods.length) continue; // D-1103 point 1338: a family a production building; one whose goods none is listed yet is left out
         if (!f.open) { out.push(`  LOCKED ${f.family} T${f.tier}: ${[...f.goods, ...f.later].join(', ')} · opens with ${f.label}, then each good the week after your buildings first make it`); continue; }
         if (f.goods.length) out.push(`  ${f.family} T${f.tier}: ${f.goods.map(g => `w${open.indexOf(g) + 1} ${g} ${Math.round(stallUnit(s, g) * 100) / 100}g (have ${Math.round((s.stock[g] ?? 0) * 10) / 10})`).join(' · ')}`);
       }

@@ -129,7 +129,8 @@ function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, 
 /** D-1138 (FT-049): the stall by family (tabs), the open tiers' goods as cards, each locked tier one line with what opens it; D-1103 point 1294:
  *  a good sells from the week after the company first makes it, and one not made yet is not listed (the designer: "dont bother telling which goods are not made yet"). */
 function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; fam: string; setFam: (f: string) => void }) {
-  const all = stallFamilies(s), closed = marketClosed(s), closing = marketClosing(s);
+  const every = stallFamilies(s), closed = marketClosed(s), closing = marketClosing(s);
+  const made = every.filter(f => every.some(x => x.family === f.family && x.goods.length)), all = made.length ? made : every; // point 1338: a tab a building with goods listed
   const names = [...new Set(all.map(f => f.family))], tiers = all.filter(f => f.family === fam), open = tiers.filter(f => f.open), shut = tiers.filter(f => !f.open);
   return (
     <div className="mk-stall" data-testid="market-stall">
@@ -185,7 +186,8 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   // D-1103 point 1049: a week's use is what the week would take with enough in stock (weekNeed), not what the short stock let it take
   const held = useMemo(() => { const e = previewWeek(s), need = weekNeed(s, e); return new Map(stockView(s, e).goods.map(g => [g.good, { stock: g.stock, use: need[g.good] ?? Math.max(0, -g.net), weeks: g.weeks, low: g.low || (e.notEnough ?? []).includes(g.good), ne: (e.notEnough ?? []).includes(g.good) }] as const)); }, [s]);
   const short = [...held].filter(([, h]) => h.low && h.use > 0).sort((a, c) => (a[1].stock - c[1].stock) || ((a[1].weeks ?? 0) - (c[1].weeks ?? 0))).map(([g]) => g);
-  const fams = stallFamilies(s), firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
+  // D-1103 point 1338: a family a production building; only those with a good on the stall's list (made once, or a basic) get a tab
+  const all = stallFamilies(s), withGoods = all.filter(f => all.some(x => x.family === f.family && x.goods.length)), fams = withGoods.length ? withGoods : all, firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
   const [order, setOrder] = useState<Order>(() => { const o = preset ?? {}; preset = null; return o; });
   const firstAsked = fams.find(f => f.open && Object.keys(order).some(g => f.goods.includes(g)))?.family; // point 1315: the preset basket's family first
   const [fam, setFam] = useState<string>(firstAsked ?? firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');

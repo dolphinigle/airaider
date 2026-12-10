@@ -11,7 +11,8 @@ import { renderScreen } from '../src/cli/screen';
 import { Market } from '../src/web/screens/Market';
 import { Needs } from '../src/web/screens/Needs';
 import type { GameState, ScreenName } from '../src/engine/types';
-import { stallGoods } from '../src/engine/base';
+import { goodFamily, stallGoods } from '../src/engine/base';
+import { BUILDINGS } from '../src/engine/data';
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const gui = (C: typeof Market, s: GameState): string => {
@@ -41,7 +42,13 @@ describe('D-1126: Market Closed on both UIs (D-1103 point 478: was Washed-Out Ro
     expect(stallGoods(t).length).toBeGreaterThanOrEqual(3); // D-1103 point 1294: the basics (rations and wood)
     expect(gui(Market, t)).not.toContain('Needs the Trader');
     expect(renderScreen(t, choices(t))).toContain('Market stall: goods in any amount'); // D-1138
-    expect(renderScreen(t, choices(t))).toContain('LOCKED Food and Drink T2'); // point 1294: a tier opens with the Market's tier
+    // D-1103 point 1338 (the designer: "market classification should be based on production building instead of \"food and drink\""):
+    // the stall lists by the building that makes each good, and only a building with a good on the list (a basic, or made once)
+    const txt = renderScreen(t, choices(t)), fam = goodFamily('water')!;
+    expect(BUILDINGS[fam]?.category).toMatch(/Gatherers|Workshops/);
+    expect(txt).toContain(`  ${fam} T1: `);
+    expect(txt).not.toContain('Food and Drink');
+    expect(txt).not.toContain('LOCKED'); // week 1 makes no T2 good, so no locked tier is listed
     expect(renderScreen(t, choices(t))).not.toContain('not made yet'); // the designer: "dont bother telling which goods are not made yet"
     const buy = choices(t).find(c => c.cmd.t === 'buyGoods');
     expect(step(t, buy!.cmd).events.some(e => e.t === 'error')).toBe(false);

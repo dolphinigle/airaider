@@ -5,6 +5,7 @@
 import { P, terrorScale } from '../params';
 import { ARSENAL_FREE, BUILDINGS, DREADS, GOODS, JOBS, LEDGER, NEED_BUILDING, RESEARCH_NODES, costMaterials, halfTier, tierHalf, type JobDef } from '../data';
 import balanceJson from '../data/balance.json';
+import { BUILDING_GLYPH } from '../data/icons';
 import { EMBASSY, FAVOUR_KEYS, T5_NODE, isFavourKey } from '../factions/keys';
 
 // ------------------------------------------------------------ groups
@@ -230,16 +231,13 @@ function buildTree(name: string): NodeDef[] {
 
 export const MARKET = 'Market';
 /**
- * D-1138 (Claude's, FT-049: "each upgrade unlocks more goods to buy"): the stall's goods families, by the building that makes a good. A
- * good's family is its first maker's in the ledger that this table names (read generically, so a ported good joins its maker's family);
- * a good whose makers are all outside it is never on the stall. Brewery, Scriptorium and Atelier come with the goods port.
+ * D-1138 (FT-049): the stall's goods families, by the building that makes a good. D-1103 point 1338 (the designer: "market classification
+ * should be based on production building instead of \"food and drink\""): one family a production building (the ledger's Gatherers and
+ * Workshops, in ledger order), named and iconed as the building; was four groups (Food and Drink, Materials, Cloth and Remedies, Arts and
+ * Rites). A good's family is its first maker in the ledger; a good no production building makes is never on the stall.
  */
-export const STALL_FAMILIES: readonly { name: string; icon: string; makers: readonly string[] }[] = [
-  { name: 'Food and Drink', icon: '🍞', makers: ['Farm', 'Pasture', "Hunter's Lodge", 'Kitchen', 'Brewery'] },
-  { name: 'Materials', icon: '🪵', makers: ['Work Yard', 'Mine', 'Workshop', 'Smithy'] },
-  { name: 'Cloth and Remedies', icon: '🧵', makers: ['Tailor', 'Alchemy Lab', 'Apothecary'] },
-  { name: 'Arts and Rites', icon: '🕯️', makers: ['Shrine', 'Mage Tower', 'Scriptorium', 'Atelier'] },
-];
+export const STALL_FAMILIES: readonly { name: string; icon: string; makers: readonly string[] }[] = LEDGER.buildings
+  .filter(b => ['Gatherers', 'Workshops'].includes(b.category ?? '')).map(b => ({ name: b.name, icon: BUILDING_GLYPH[b.name] ?? '🏭', makers: [b.name] }));
 const FAMILY_OF = new Map<string, string | null>();
 /** A good's stall family: its first maker the family table names (null: none). */
 export function goodFamily(good: string): string | null {
