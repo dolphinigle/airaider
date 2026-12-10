@@ -1074,7 +1074,8 @@ function deriveOnce(C) {
     // 6, 8 10, 12, 14, 16, 17, 18, 19, 20, 21"): each change on the first main rung the paper pays at or after that level's reach (a big
     // moment with the manpower); a level past the last main rung (Lv 21: the limit tops out at Lv 20) on the last main rung
     // P.prestige.standings counts rungs PAID (base/ladder.ts standingAt), so a change on rung k reads k + 1
-    pr.standingRungs = [0, ...T.STANDING_LEVELS.map(L => { const k = pr.tableMains.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return (k ?? pr.tableMains.at(-1)) + 1; })];
+    // D-1103 point 1364 (the designer: "no it SHOULD give a new title is what im saying"): the first recruit's rung gives a title too
+    pr.standingRungs = [0, pr.recruitRung + 1, ...T.STANDING_LEVELS.map(L => { const k = pr.tableMains.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return (k ?? pr.tableMains.at(-1)) + 1; })];
     // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
     // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
     // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit

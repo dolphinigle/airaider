@@ -509,7 +509,7 @@ export const P = {
         [3508, 0], [3639, 1], [3779, 0], [3919, 0], [4059, 1], [4205, 0], [4353, 0], [4501, 1], [4650, 0], [4800, 1],
         [5200, 0], [5600, 0], [6000, 1], [6400, 0],
       ] as [number, number][],
-      recruitRung: 2, // balance-numbers.md "prestige": D-1103 point 1362: the first recruit's own rung (a firstStar recruit Unknown), paid in week 3-4
+      recruitRung: 2, // balance-numbers.md "prestige": D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week 3-4
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // UNUSED since D-1103 point 1358 (the prizes are on the main rungs, base/ladder.ts isMainRung; old tests still read it). D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
       // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027, D-1178: the first relic prize is a finished relic, the later ones a
@@ -565,7 +565,7 @@ export const P = {
     // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
     // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
     // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
-    standings: [[0, 'Nobodies'], [8, 'A Name in the Village'], [17, 'Known in the Valley'], [26, 'Talk of the Town'], [38, 'A Trusted Company'], [50, 'A Respected Company'], [59, 'A Famed Company'], [71, 'Sung of in Taverns'], [77, 'Renowned Across the Realm'], [83, 'Feared and Honoured'], [89, 'Legends'], [95, 'Living Legends'], [98, 'Legends of the Age']] as [number, string][], // balance-numbers.md "prestige": D-1103 point 1358: the start and a change on the first main rung paid at or after Lv 4 / 6 / 8 / 10 / 12 / 14 / 16 / 17 / 18 / 19 / 20 / 21
+    standings: [[0, 'Nobodies'], [3, 'Hired Swords'], [8, 'A Name in the Village'], [17, 'Known in the Valley'], [26, 'Talk of the Town'], [38, 'A Trusted Company'], [50, 'A Respected Company'], [59, 'A Famed Company'], [71, 'Sung of in Taverns'], [77, 'Renowned Across the Realm'], [83, 'Feared and Honoured'], [89, 'Legends'], [95, 'Living Legends'], [98, 'Legends of the Age']] as [number, string][], // balance-numbers.md "prestige": D-1103 points 1358, 1364: the start, a change on the first recruit's rung, and one on the first main rung paid at or after Lv 4 / 6 / 8 / 10 / 12 / 14 / 16 / 17 / 18 / 19 / 20 / 21
     // D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
     // table and make note of it"): a Prestige building's unique bonus is Effectiveness, bonusEff x its share (0 to 1, against the most at
     // the end of the game: base/bonus.ts); the Guild Hall's and the Colosseum's shares split the roster, so each scales to bonusPairEff
