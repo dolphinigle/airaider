@@ -4,6 +4,12 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+### BT-025 — The starting goods, after every Food item draws a full portion (2026-12-10, D-1103 points 1356-1357)
+
+**Priority:** with the T1 walkthrough rebuild · **Status:** open
+
+The designer, verbatim: "with the 0.3 wp thing the early game pressure is much eased and the starting goods should be adjusted". Context: a merc with vegetables and fruit draws a full T1 portion of each (D-0927), and the stall now sells hides and stone from the start (point 1357). Re-derive `P.base.stock` (the designer's 35 / 25 / 30 / 0 / 0 / 10, point 1277) on paper in the opening walkthrough rebuild (R25, R26), never by bench.
+
 ### BT-024 — The Dormitory's three Own comforts buys (D-1103 point 959)
 
 The designer: "i think should ask player to buy since otherwise its a surprise", "yes do that". The mercs' own Quarters picks (tiers 2-4) now open with a Dormitory buy a tier, Own / Fine own / Lavish own comforts, priced as the servings node of the tier (gold and goods, no Prestige; 125 / 487 / 3641 g today). Three more buys in the Dormitory's tree: put them on the paper's upgrade count, and check the extras' draw against the tier's Quarters budget once a merc's picks are bought (the designer: "its VERY hard to satisfy that need ... because its random").
