@@ -13,7 +13,7 @@ import { RISK_AT, checkOdds, riskTier } from '../quest/dialogue';
 import { checker } from '../quest/run';
 import { archetypeName, maxHp, unitArchetypes } from '../roster';
 import type { GameState, Merc, Quest, Run } from '../types';
-import { findMerc, hash } from '../util';
+import { findMerc, findUnit, hash } from '../util';
 import { hashDeal } from './atoms';
 import { factionTie, questWar } from '../factions/relations';
 
@@ -61,7 +61,7 @@ function chipWords(trait: string, good: boolean, f: string, cls: string, type: s
  * answer or suffer, a long quest for a healer).
  */
 export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'items'>): Match[] {
-  const q = run.quest, mercs = run.squad.map(id => findMerc(s, id)).filter((m): m is Merc => !!m), w = q.faction?.weird, out: Match[] = [];
+  const q = run.quest, mercs = run.squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m) /* D-1103 point 1373: a thrall's matches too */, w = q.faction?.weird, out: Match[] = [];
   const skills = [...new Set(q.nodes.flatMap(n => (n.kind === 'check' ? [n.skill] : [])))];
   mercs.forEach((m, pos) => {
     const f = first(m);
@@ -85,7 +85,7 @@ export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'i
 const RISK = ['', 'someone may well get hurt on this job', 'someone will more likely than not get hurt on this job', 'someone will almost surely get hurt on this job'];
 /** D-1103 point 1176: the quest's own odd terms (a faction's weird mod no squad merc answers, the foes' elite mod), as rumour or the client's wish */
 export function questOdd(s: GameState, q: Quest, squad: readonly string[], items?: Run['items']): string[] {
-  const w = q.faction?.weird, answered = !!w && squad.some(id => { const m = findMerc(s, id); return !!m && answersWeird(m, w); });
+  const w = q.faction?.weird, answered = !!w && squad.some(id => { const m = findUnit(s, id); return !!m && answersWeird(m, w); });
   const risk = riskTier(s, { quest: q, squad: [...squad], ...(items ? { items } : {}) }).tier; // D-1103 point 1329: the injury odds, over 20 / 50 / 90%
   return [
     risk ? `the odds say ${RISK[risk]} (someone goes down in over ${Math.round(RISK_AT[risk - 1]! * 100)}% of runs)` : '',

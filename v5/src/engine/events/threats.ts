@@ -12,7 +12,7 @@
 import { P } from '../params';
 import type { GameEvent, GameState, Interaction, Merc, Quest, QuestThreat } from '../types';
 import { chance, int, pick, seedRng } from '../rng';
-import { hash } from '../util';
+import { findUnit, hash } from '../util';
 import { FACTION } from '../data/factions';
 import { raceWord } from '../data';
 import { FACTIONS, factionsInDebt, favour, originOf } from '../factions';
@@ -29,7 +29,7 @@ import { dateShort } from '../calendar';
 import { postEvent } from './post';
 import { ESCAPE, EVENT_BY_ID, POSTS, SOLO } from './data';
 
-const nameOf = (s: GameState, id: string): string => s.roster.mercs.find(m => m.id === id)?.name ?? id;
+const nameOf = (s: GameState, id: string): string => findUnit(s, id)?.name ?? id; // D-1103 point 1373: a thrall's name too
 const first = (name: string): string => name.split(' ')[0]!;
 
 // ------------------------------------------------------------ the threat card's words (both UIs)

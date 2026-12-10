@@ -1444,7 +1444,7 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
   if (questRan && run) {
     const q = run.quest, share = run.result === 'win' ? 1 : Math.min(1, run.at / Math.max(1, q.nodes.length));
     for (const id of run.squad) {
-      const m = s.roster.mercs.find(x => x.id === id);
+      const m = unitOf(id); // D-1103 point 1373 (the designer: "thralls dont get combat xp?"): a thrall in the squad too (point 1247), was the mercs alone
       if (!m) continue;
       const used = [...new Set((run.skillUse[id] ?? []).map(u => u.replace(/^fight:/, '')))] as SkillName[];
       const ks = used.length ? used : [attackOf(m)?.skill ?? bestSkill(m)];

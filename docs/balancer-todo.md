@@ -27,6 +27,7 @@ Built on paper only (the designer: "just paper balance it, no need for tests etc
 - The 4★ sub-rung boxes are worth 37-49 gold (the Skill XP they replaced): too small for 4★. Re-size them from the landing level's week.
 - Ask the designer: are the three added standing names fine, and is "the middle +1 manpower on a minor rung" read right (a +1 with a prize, no title change)?
 - The Mess Hall's Fruit is a T1 purchase now (point 1361): re-derive on paper (the walkthrough buys it; Lv 2's Morale 3 was the two Food goods) and fix `test/rations.test.ts` (it reads fruit as a Build ration), `auto-level`/`report-xp` tests that stock fruit without the toggle.
+- `test/report-xp.test.ts` fails 5 (seen 2026-12-11): its standings expect the old names by rung ("Hired Swords" now first, points 1364-1365) and its Lv 2 Morale stocks fruit without the Mess Hall's Fruit purchase (point 1361).
 - Then a fresh audit of the mechanisms (memory rule 13).
 
 ### BT-025 — The starting goods, after every Food item draws a full portion (2026-12-10, D-1103 points 1356-1357)

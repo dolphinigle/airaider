@@ -22,4 +22,18 @@ describe('point 1124: thralls on quests', () => {
     expect(P.fight.thrallDamage).toBe(0.9);
     expect(fightMerc(s, th, 100).dps).toBeCloseTo(fightMerc(s, asMerc, 100).dps * P.fight.thrallDamage, 6);
   });
+  it('D-1103 point 1373: a thrall in the squad gains the quest\'s XP, as a merc does', () => {
+    let s = newGame({ seed: 7 });
+    const th = newMerc(s, { thrall: true });
+    s.roster.thralls.push(th);
+    s.phase = 'plan'; s.screen = { name: 'board' };
+    const pick = choices(s).find(c => c.cmd.t === 'selectQuest');
+    if (pick) s = step(s, pick.cmd).state;
+    s = step(s, choices(s).find(c => c.cmd.t === 'squad' && c.cmd.op === 'add' && c.cmd.unit === th.id)!.cmd).state;
+    const w = s.week;
+    for (let i = 0; i < 80 && s.week === w; i++) { const c = choices(s).find(x => /endWeek|confirmPlan|^go$|continue/.test(x.cmd.t)); if (!c) break; s = step(s, c.cmd).state; }
+    expect(s.week).toBe(w + 1);
+    expect(s.report?.xp?.[th.id]?.did).toBe('quest');
+    expect(s.report!.xp![th.id]!.got).toBeGreaterThan(0);
+  });
 });

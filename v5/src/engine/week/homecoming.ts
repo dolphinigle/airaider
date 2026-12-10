@@ -3,7 +3,7 @@
 // from the run's record (Run.tally, checks, injuries, facts), the week's report (xp) and the Reward comment; both UIs print it.
 
 import type { GameState, MercTally, Run } from '../types';
-import { allUnits } from '../util';
+import { allUnits, findUnit } from '../util';
 import { rewardComment, rewardFace } from '../quest/dialogue';
 import { levelNote } from './views';
 
@@ -36,7 +36,7 @@ export function homecoming(s: GameState, run: Run = s.quest.run!): HomeCard[] {
   const bossFight = run.quest.nodes.findIndex(n => n.kind === 'fight' && n.boss), killer = run.facts?.find(f => f.index === bossFight)?.killer;
   const dealt = sum('dealt'), taken = sum('taken');
   return sq.map(id => {
-    const t = tally(id), m = s.roster.mercs.find(x => x.id === id), checks = (run.checks ?? []).filter(c => c.unit === id), inj = run.injuries[id] ?? [];
+    const t = tally(id), m = findUnit(s, id) /* D-1103 point 1373: a thrall's card too */, checks = (run.checks ?? []).filter(c => c.unit === id), inj = run.injuries[id] ?? [];
     const parts: string[] = [];
     if (killer === id) parts.push(`struck ${run.quest.bossName || 'the boss'} down`);
     if (many && pctOf(t.dealt, dealt) >= 40) parts.push(`${pctOf(t.dealt, dealt)}% of the damage`);
