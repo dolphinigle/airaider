@@ -14,6 +14,7 @@ The designer, verbatim: "the initial building should not always be library, any 
 - The auto-player (cli/policy.ts) builds the Library first; let it pick the Prestige building its starters' skills staff best.
 - Anything else the Library alone opens early (e.g. `P.starUp.building`, off) should not force it.
 - The v6 tutorial will use the Library (the designer's); nothing for v5.
+- The designer, verbatim: "that "starting merc include lore skill" and "first building library" should only be for tutorial. the general sneario dont have that". So in the general scenario drop the forced Lore starter (`P.base.starterSkills`' Lore) and the Library-first opening altogether; both belong to the v6 tutorial only. The starters' skills are dealt freely, and the player opens with whichever Prestige building fits them.
 
 
 ### BT-026 — Test and tune the new Prestige ladder (2026-12-10, D-1103 points 1358-1359)
