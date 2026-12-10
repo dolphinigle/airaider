@@ -1,0 +1,508 @@
+{
+  "source_experiment": "E-0488",
+  "audit_sha256": "d4842c12277240480935a402787145079969d30d673f75b241c0ea9fae19250f",
+  "status": "candidate inventory",
+  "looks": [
+    {
+      "look": "catkin-man/bow-3",
+      "failed_pose": "work",
+      "native_contact": {
+        "left": {
+          "pixels": 13,
+          "max_alpha": 248,
+          "opaque_pixels": 13,
+          "span": [
+            313,
+            325
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "68fc4ea2e73b6e58dad68cd6bd0f1d88845ef4530fdc7c38a00df42a68da5cfc",
+        "sheet.png": "f8bd07eb76530d5e2decdc4ca7b4c6b144ff818be06aef345f6ddccab14aa21e",
+        "report.json": "946c8f4047d0adc890b51050d318caa83046a74b4ed86a5f046b006cf439b394",
+        "result.json": "13a4e73655de8c5463c063f855b5d44bd7e58b1ce84d149d6d2d92ded2983902",
+        "sprite-review.log": "4e14d3474c772a7623ef53f09ebe6461a01b8fb3bcaf61356992176d4b619a8e"
+      }
+    },
+    {
+      "look": "catkin-man/spirit-nature-3",
+      "failed_pose": "celebrate",
+      "native_contact": {
+        "left": {
+          "pixels": 2,
+          "max_alpha": 255,
+          "opaque_pixels": 2,
+          "span": [
+            359,
+            360
+          ]
+        },
+        "right": {
+          "pixels": 16,
+          "max_alpha": 255,
+          "opaque_pixels": 15,
+          "span": [
+            194,
+            209
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "e9441bf41c18d3b86e38ec9309970a22bf0ef37ee2349357f4503dfb2f15dba8",
+        "sheet.png": "072c93da286a373e924a984fd2fe6ae247d4119209508d934e54ba68790bbe8b",
+        "report.json": "bdc545aa220e8ff6d6b418a1e2864d1b5ce095a6038c76130aeaa2c1b1c1b49b",
+        "result.json": "a49b447b092a43f0eb8cc0ee83b1ec9d622c09606377c812b599ea3126246272",
+        "sprite-review.log": "396e7d0c554843bb24a9d5451bb5665595f021b41011d361320e724c45ced9ff"
+      }
+    },
+    {
+      "look": "dragonkin-woman/fae-3",
+      "failed_pose": "hurt",
+      "native_contact": {
+        "top": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            0,
+            0
+          ]
+        },
+        "left": {
+          "pixels": 17,
+          "max_alpha": 255,
+          "opaque_pixels": 17,
+          "span": [
+            0,
+            361
+          ]
+        },
+        "right": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            361,
+            361
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "ae24d72debd4fa944c196bcf53d2461d9e2096b1cbc16b9052591eeab41ce168",
+        "sheet.png": "c5fba78572b1575ba536b4dc840c0962f368cabea27fa3789d1e8033402f33a0",
+        "report.json": "941462a3266d91612cb761b7f69d28bcc028851fee70cbd4f614472b8fdbbd2e",
+        "result.json": "3c14269d612e260349377b9ad2f33c71774732ec3c29e36f9e3bbb464f0ac6ba",
+        "sprite-review.log": "d236d908b9df1bb8a3e9bb239db86fa1fb2a8d8b4a18b64fd42fd002b2113774"
+      }
+    },
+    {
+      "look": "easterner-woman/animal-companion-2",
+      "failed_pose": "idle",
+      "native_contact": {
+        "top": {
+          "pixels": 4,
+          "max_alpha": 255,
+          "opaque_pixels": 4,
+          "span": [
+            0,
+            279
+          ]
+        },
+        "left": {
+          "pixels": 5,
+          "max_alpha": 255,
+          "opaque_pixels": 5,
+          "span": [
+            0,
+            4
+          ]
+        },
+        "right": {
+          "pixels": 190,
+          "max_alpha": 255,
+          "opaque_pixels": 190,
+          "span": [
+            0,
+            364
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "27235c314e7a16c71d2325d9b6d85f37b16cad5adfc969d6e013db88bc6a7855",
+        "sheet.png": "fd17272ef6d1dba94e56ee4347ff790295e22c89c43c213e0c66feef45edf575",
+        "report.json": "36167106ace463946b375e2d5f69202722a685e22d48d5e0e532314b7d6f89ac",
+        "result.json": "812db531143037407493008f8a6a5846eaa889c1bd7ecfd21066c92e08cee9a9",
+        "sprite-review.log": "a7adcdc37150841656b51c13072e0e8f62e5b036e71a418866b134f01a8dc2c1"
+      }
+    },
+    {
+      "look": "easterner-woman/beast-form-2",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 8,
+          "max_alpha": 234,
+          "opaque_pixels": 8,
+          "span": [
+            302,
+            309
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "07fd82e28d29ab3ab385df7f20821becec7df3f1f6504569a7c6ad3be36d058f",
+        "sheet.png": "ce9cdb4221622383a2958318ed915763d90dcbbf128212f42cf245882cb80bed",
+        "report.json": "17bbe0bc44010659e5c39def68840fdd2926479400f3fbf4a3cb84550e49ffbd",
+        "result.json": "75c84e9adee2e3a839e18c1a3406e57f36fd40b349723ad960c76a28da25b5d8",
+        "sprite-review.log": "e74555f6bf7aa28ed70a341eea7db7c5da8deaa57dadd5a0ccc139774946f5e8"
+      }
+    },
+    {
+      "look": "elf-man/firearm-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 1,
+          "max_alpha": 202,
+          "opaque_pixels": 1,
+          "span": [
+            294,
+            294
+          ]
+        },
+        "right": {
+          "pixels": 7,
+          "max_alpha": 249,
+          "opaque_pixels": 7,
+          "span": [
+            161,
+            167
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "fa68afd2edb9c2e75713409ae9d02e9ed6d41adee59d628cf8f5948d0ac59279",
+        "sheet.png": "4d33bef193affe55e1b766b2f2b83639b7960c16a14e939931abfc3f6da20cf4",
+        "report.json": "30550ba38bc960cd0e3dc9bdfca868d764835fb46ac95063b9e101c3aca43370",
+        "result.json": "29168f3e170548d3d58caf6ac6aca59f6df2c999ea339be30eda31e3c404916f",
+        "sprite-review.log": "9d4e43b9ff07f67ea3ac863f0896f98a5fcea1a05522eb0554ba46019825dfa8"
+      }
+    },
+    {
+      "look": "elf-woman/unarmed-2",
+      "failed_pose": "work",
+      "native_contact": {
+        "right": {
+          "pixels": 24,
+          "max_alpha": 255,
+          "opaque_pixels": 24,
+          "span": [
+            335,
+            358
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "5504a8ffa22c521fe2fe3469574001ff936edd62bb9651ac88fbda2c05f0d714",
+        "sheet.png": "e77978dd79766f9ce59f8d1715be72dce2077e6d4f38db3a7101705e0e0d6108",
+        "report.json": "1087d62ed57f9ec2c3145b1ba6bba07db2bd479f7a0ff0a84fdbac8b15b88799",
+        "result.json": "75edd9172dffae9079776ff64ef428906e9cf043895fde6df8d5ec5e12b8ba37",
+        "sprite-review.log": "a4dbf810169b7e17f6f355f45e5d0f5c783625e756025980416b1ca02f6b188e"
+      }
+    },
+    {
+      "look": "northerner-man/dual-wield-2",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 11,
+          "max_alpha": 255,
+          "opaque_pixels": 11,
+          "span": [
+            360,
+            370
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "b0d458e3e8a3a59579043341f26e9a69ffcf58e57b1d765070bd44a7f1cc4d9b",
+        "sheet.png": "0a845947ac85e684b986e2993d4110286348ee8d513f1eebbffcc131e6ac3ab2",
+        "report.json": "942ca17ecc11bc4484ef8f2fcbc4eb0662ba0e462ee13627a02844928e139965",
+        "result.json": "cc95cfe7cbb61c5c57ad00ec5325e0937c8c9b04308e355d62b69c23df8251bc",
+        "sprite-review.log": "6961318c413af07878b4d331f4e8081c2647072e6bf4f92d63a565a760437090"
+      }
+    },
+    {
+      "look": "northerner-man/faith-2",
+      "failed_pose": "attack",
+      "native_contact": {
+        "right": {
+          "pixels": 4,
+          "max_alpha": 239,
+          "opaque_pixels": 2,
+          "span": [
+            160,
+            163
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "eda796eb61545ecc7f7e766338e553b548f1b91cacd6b1a5b09b1aca9637661c",
+        "sheet.png": "50a9d9c5fea60f8b9e2520eedfb276b2095522dc97cc660ea0daafff664dfa4b",
+        "report.json": "e72b19ec2323a46e9eb0fdb65a6df442b5a51cc2422b4541ac835d24ef3a9fe9",
+        "result.json": "fc14db012ad1236117fa1dc0353067f7eb5c979745b1a966e676ebc9bf38bf4d",
+        "sprite-review.log": "7da4a9f825c2eca929e4e7396cba841c12cca81e20baf8aca2581d25bbe99f5e"
+      }
+    },
+    {
+      "look": "northerner-man/spirit-nature-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 7,
+          "max_alpha": 254,
+          "opaque_pixels": 7,
+          "span": [
+            297,
+            303
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "7bd031e9a66308260d2e182b56013c8dce947b1c65144ca0909222a16c661caa",
+        "sheet.png": "9a5bf4795bfe4a1815aa34e95b4dbdb6ae9aa72caedd07f0a69fad799f242ffa",
+        "report.json": "37d94ea09785f9c415dba00cfc208b4f7721d375555b80bc862dde668fe4d05f",
+        "result.json": "c704ee45d479933f949885a690c4836b0eecef8079f44d1eff60855a39c14c26",
+        "sprite-review.log": "0491ed2903cb1d156c7ddd5dea058e952599bb718c2ef16cc126ed42055655c2"
+      }
+    },
+    {
+      "look": "northerner-man/two-handed-heavy-2",
+      "failed_pose": "hurt",
+      "native_contact": {
+        "left": {
+          "pixels": 24,
+          "max_alpha": 255,
+          "opaque_pixels": 24,
+          "span": [
+            73,
+            361
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "aaf70e06cf154925cb39197733a073ac65083f91eee4a90b47af674d43da2a62",
+        "sheet.png": "438c760a85a0b6f3e35c65c0d1086929f7223afdb2fa4d3c2a0ae7ba007201d6",
+        "report.json": "32d3740f4d46b8858cf7fcd8ad7714c272d88b5a0b60190b81f116141fd1d3f2",
+        "result.json": "b03c1614e36aab2835cf2aa29cbaf77c6f2b7669a7f7054c369d5240601fe8db",
+        "sprite-review.log": "92a1fc61ebf1c558e9e174554118cf4ef797206e787578e8522cea4032b38e2c"
+      }
+    },
+    {
+      "look": "northerner-woman/faith-2",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 8,
+          "max_alpha": 249,
+          "opaque_pixels": 8,
+          "span": [
+            293,
+            300
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "3836eff255dc9b39e35a03e10e826294966e6c2ca149d0707350960b2b48b064",
+        "sheet.png": "632d35ae7d85357c3c1351b45ed4bf160dd2ef6d7ffb83668c4c3735ee6457bd",
+        "report.json": "9e7ce362d902c1ad2cf454cefefa71537d3b63f29abc1c32efc83ec239bb7a36",
+        "result.json": "d0ca4e8420f9929b1e33559e111a980fa2f046f373ad0e17d0ba782750c09083",
+        "sprite-review.log": "b0fd60185d40c1aaeaa5739efc5a64736a8c6bdb5ac5ba2352eca160eb37edbf"
+      }
+    },
+    {
+      "look": "orc-man/animal-companion-2",
+      "failed_pose": "work-b",
+      "native_contact": {
+        "left": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            362,
+            362
+          ]
+        },
+        "right": {
+          "pixels": 3,
+          "max_alpha": 255,
+          "opaque_pixels": 3,
+          "span": [
+            344,
+            346
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "0b3cf07826d8483fd7613f068ac22874c3555a1112161e11b618b0032f11cf19",
+        "sheet.png": "8bae36e091041eb2eb54fc2b8766aa5f18fced325a6814035cd34417389f2d81",
+        "report.json": "8636eebcbb60b99f07fbe69045f9e0f1d19d9a588aa28082ab240ab6a94186d3",
+        "result.json": "e4220f5887ba8f2c50e61d57f10bcc8e5e93c3a3911d1ed896c510ffcb75db6a",
+        "sprite-review.log": "edd80faff3bf8eb8b9c3ae8f06bdc12929fdadcd139953e97c6804a7f0089367"
+      }
+    },
+    {
+      "look": "southerner-man/crossbow-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "right": {
+          "pixels": 5,
+          "max_alpha": 248,
+          "opaque_pixels": 5,
+          "span": [
+            271,
+            275
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "98542795e467614e8d523bdd52bf49e76c13dc3c42c05b64482413774107b6b7",
+        "sheet.png": "7224d1410fe4377f9c4345c82595a1ccc89892b3ba93afb7dfa86df243b6f7af",
+        "report.json": "6e3a5e08cf8af4742bab290e48fecb8c3df21ba2e9f8d2f426f24d5e0ca54430",
+        "result.json": "a2d1bb11d2b9583358c0bfe274b4af6c6254b5cc952a93df4d0874d3318fcc75",
+        "sprite-review.log": "3e6d4ba1254ea6b7c2a90bd27f3cfe6ecbf9bae0bfe5a00598ab5a03e971b1bc"
+      }
+    },
+    {
+      "look": "southerner-woman/throwing-3",
+      "failed_pose": "work",
+      "native_contact": {
+        "left": {
+          "pixels": 1,
+          "max_alpha": 255,
+          "opaque_pixels": 1,
+          "span": [
+            363,
+            363
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "5a737c7da702ee4ecae69183247638ffc0d139a4dcd4b4b340d6ee6af6c5dfd7",
+        "sheet.png": "fe66c4748a2a3d0b6f6eecbc7fc9c22ab1f22c95342000fd527ba17dd72fc2db",
+        "report.json": "7b39d23001ebba5447f2afcbf062e9d35548af3c76106250eb4a0cd6fde90070",
+        "result.json": "f271a5e592a65b32aa640ae6ec58c1c3349ba7331955117c1be009adfc180710",
+        "sprite-review.log": "1961919cec0c9688e6dd285cae46b397b37fb9a2057b557b1844e81f9f89ea56"
+      }
+    },
+    {
+      "look": "westerner-man/beast-form-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 14,
+          "max_alpha": 253,
+          "opaque_pixels": 14,
+          "span": [
+            357,
+            370
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "677c8023a46ba1756baf1714ac94215d59310076558ef6b1cc89a8cccdf494a2",
+        "sheet.png": "20e64645ffed66f79610103adb7da996edcfebf2953ae2b753a894cd6f81053d",
+        "report.json": "df8a5fdb9189b4d2407ba0fe20a5468bbd72f81ce376500153ee8b8b96c6bde2",
+        "result.json": "61ccbb1abe6774a205ce1ec14d6347eb144b835c7dc1fe89c763235f7ad411fd",
+        "sprite-review.log": "bfce2f12900c989abb558c75512e67ff541e897643b305023bb8ec5d3318c4c1"
+      }
+    },
+    {
+      "look": "westerner-woman/frost-magic-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 16,
+          "max_alpha": 255,
+          "opaque_pixels": 16,
+          "span": [
+            306,
+            381
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "3fe11264407e49cae73164ef390861c58627c4aa20c05ba79f3e5ded17bdf777",
+        "sheet.png": "3f0841308a9b623909d49f9ddf12fcf4831ab225a00b859d6aa272049905fa15",
+        "report.json": "649b2a755950945aec5a8c2258983c09ec75c879f67e1792401f660b0d6620f7",
+        "result.json": "a8be3cd388a7b5c4d25e054f79d392b80f2916bd97674866b11a9854664b5c7a",
+        "sprite-review.log": "c9dd1fed6a1e34f61bb9e422ce68760994b4f4e8825db0345f0343a0f85cfdc1"
+      }
+    },
+    {
+      "look": "wolfkin-man/natural-weapons-2",
+      "failed_pose": "walk",
+      "native_contact": {
+        "right": {
+          "pixels": 5,
+          "max_alpha": 252,
+          "opaque_pixels": 5,
+          "span": [
+            336,
+            340
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "e126f269e92d6e595f47ad0d7e54c70eaadb58163fa4139a62248df10792ed60",
+        "sheet.png": "0723fb1bf99d7c5d538187b2bcab7604450e7381af5ebf0104489757d4c66128",
+        "report.json": "4d431ff15648c9ac03e9b4e8166bb8edcec16c2c708b846ad596207582e0a88e",
+        "result.json": "ec59e7334b2d1b936902428dec5b8926d92772c2eb409bb2e581cd35e42ba847",
+        "sprite-review.log": "13f406eb80c62922562a9ee0a23cbbb57cec5bbf96195496e853a922af4e4cb8"
+      }
+    },
+    {
+      "look": "wolfkin-woman/draconic-3",
+      "failed_pose": "windup",
+      "native_contact": {
+        "left": {
+          "pixels": 47,
+          "max_alpha": 255,
+          "opaque_pixels": 47,
+          "span": [
+            7,
+            304
+          ]
+        }
+      },
+      "source_sha256": {
+        "splash.png": "1aa9e644188148c80d62ca4c1c4a8a4d47e6d131588775100a540458fcf434ef",
+        "sheet.png": "1640538ed051f58aef0190f2f40b91670ea04c2fb93d308d0fefa94366acb2c7",
+        "report.json": "3e47a254b988e174320386cc41f83bdd3475f9415e646a375f12545e9ed04b4a",
+        "result.json": "e75a8c73a2f1fff0ec5f64bbe7968b339b29d7871cc1dc7a1b48487b824e431f",
+        "sprite-review.log": "2c097d14f9a6f0fac4eaa495515d2f41762fe8d61fe76e63bbc5357759195252"
+      }
+    }
+  ],
+  "export_alpha_preflight": {
+    "checked": 19,
+    "passed": 17,
+    "holds": {
+      "catkin-man/bow-3": {
+        "export": "u-face-happy.webp",
+        "alpha": [
+          0,
+          254
+        ]
+      },
+      "orc-man/animal-companion-2": {
+        "export": "u-splash.webp",
+        "alpha": [
+          0,
+          254
+        ]
+      }
+    }
+  }
+}
