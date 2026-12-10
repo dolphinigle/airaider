@@ -32,9 +32,23 @@ for (let i = 0; i < 8 && await page.locator('.k-modal-layer').count(); i++) {
   await page.waitForTimeout(400);
 }
 if (!(await page.locator('[data-testid="market-stall"]').count())) await page.locator('button:has-text("Market")').first().click().catch(() => {});
-await page.waitForSelector('[data-testid="market-stall"]', { timeout: 15000 }).catch(() => fails.push('no stall'));
+await page.waitForSelector('[data-testid="mk-rail"]', { timeout: 15000 }).catch(() => fails.push('no building rail')); // point 1340: it opens on Running short when a good is short
+// D-1103 point 1340: every production building is in view in the rail, none past the window's bottom, no sideways scroll
+const rail = await page.evaluate(() => { const bs = [...document.querySelectorAll('[data-testid="mk-rail-building"]')], h = innerHeight;
+  return { n: bs.length, below: bs.filter(b => b.getBoundingClientRect().bottom > h + 1).map(b => b.dataset.building), bottom: Math.round(Math.max(0, ...bs.map(b => b.getBoundingClientRect().bottom))), h, wide: document.documentElement.scrollWidth > innerWidth + 1 }; });
+console.log(`rail: ${rail.n} buildings, its bottom at ${rail.bottom}px of ${rail.h}px`);
+if (!rail.n) fails.push('no production building rail'); if (rail.below.length) fails.push(`buildings past the window's bottom: ${rail.below.join(', ')}`); if (rail.wide) fails.push('the page scrolls sideways');
+const shortRail = await page.locator('[data-testid="mk-rail-short"]').count() ? Number((await page.locator('[data-testid="mk-rail-short"] .mk-rn').innerText()).trim()) : 0;
+console.log(`running short (the rail's first entry): ${shortRail}`);
+if (shortRail) { await page.locator('[data-testid="mk-rail-short"]').click(); const rows = await page.locator('[data-testid="mk-short-row"]').count(); if (rows !== shortRail) fails.push(`Running short lists ${rows} rows, its rail entry says ${shortRail}`); }
+// a building with a locked tier (the stall shows the picked building's tiers), then the first building with goods on sale
+let shut = 0;
+for (const b of await page.locator('[data-testid="mk-rail-building"]').all()) { await b.click(); if ((shut = await page.locator('[data-testid="stall-family"][data-open="no"]').count())) break; }
+const pick = page.locator('[data-testid="mk-rail-building"]:not(.locked)').first();
+if (await pick.count()) await pick.click();
+if (!(await page.locator('[data-testid="market-stall"]').count())) fails.push('no stall after picking a building');
 const fams = page.locator('[data-testid="stall-family"]');
-const open = await page.locator('[data-testid="stall-family"][data-open="yes"]').count(), shut = await page.locator('[data-testid="stall-family"][data-open="no"]').count();
+const open = await page.locator('[data-testid="stall-family"][data-open="yes"]').count();
 console.log(`families: ${await fams.count()} (${open} open, ${shut} locked); goods cards: ${await page.locator('[data-testid="stall-good"]').count()}`);
 if (!open) fails.push('no open family'); if (!shut) fails.push('no locked family');
 const card = page.locator('[data-testid="stall-good"]').first(), good = await card.getAttribute('data-good');
@@ -50,13 +64,11 @@ const goldAfter = Number((await page.locator('[data-testid="mk-gold"]').innerTex
 console.log(`bought 3 ${good}: gold ${goldBefore} -> ${goldAfter}`);
 if (!(goldAfter < goldBefore)) fails.push('Buy all spent no gold');
 if (await page.locator('[data-testid="mk-order-line"]').count()) fails.push('the order did not clear after Buy all');
-const short = await page.locator('[data-testid="mk-short-row"]').count();
-console.log(`running short rows: ${short}`);
 const spill = await page.evaluate(() => [...document.querySelectorAll('[data-testid="stall-good"]')].filter(c => { const r = c.getBoundingClientRect(); return [...c.querySelectorAll('button, input')].some(b => b.getBoundingClientRect().right > r.right + 1); }).length);
 if (spill) fails.push(`${spill} goods cards with a box or button past their edge`);
 const over = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
 if (over > 0) fails.push(`horizontal overflow ${over}px`);
-await page.screenshot({ path: join(process.cwd(), 'test', 'screens', 'market-stall.png'), fullPage: true });
+await page.screenshot({ path: join(process.cwd(), 'test', 'screens', 'market-stall.png') }); // point 1340: the window as the player sees it
 await browser.close();
 for (const e of errors) console.log('console error:', e);
 for (const f of fails) console.log('FAIL:', f);

@@ -236,3 +236,18 @@
 .mk-wnl .mk-wk { flex: none; }
 .mk-stall .k-tabs { flex-wrap: nowrap; overflow-x: auto; }
 .mk-stall .k-tabs > * { padding: 4px 9px; font-size: var(--t-sm); white-space: nowrap; }
+
+/* D-1103 point 1340: the production buildings as a column beside the shelf, every one in view (no sideways tab row) */
+.mk-body.rail { grid-template-columns: 196px minmax(0, 1fr) clamp(250px, 28%, 340px); }
+.mk-rail { display: flex; flex-direction: column; gap: 2px; padding: var(--s1); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); min-width: 0; }
+.mk-rb { display: grid; grid-template-columns: 22px minmax(0, 1fr) auto auto; align-items: center; gap: 6px; padding: 4px 8px; border: 1px solid transparent; border-radius: var(--r); background: none; color: inherit; font: 600 var(--t-sm) var(--body); text-align: left; cursor: pointer; }
+.mk-rb:hover { background: var(--hover, rgba(0, 0, 0, .06)); }
+.mk-rb.on { border-color: var(--accent, #a8742a); background: var(--sel, rgba(168, 116, 42, .14)); }
+.mk-rb.locked { opacity: .62; }
+.mk-rb.warn { color: #8a4600; }
+.mk-rb .mk-ric { font-size: 17px; line-height: 1; text-align: center; }
+.mk-rb .mk-rname { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.mk-rb .mk-rn { min-width: 1.6em; text-align: right; font-variant-numeric: tabular-nums; }
+.mk-rb .mk-rlow { color: #a85a00; }
+.mk-sthead { margin: 0; }
+@media (max-width: 900px) { .mk-body.rail { grid-template-columns: minmax(0, 1fr); } .mk-rail { flex-direction: row; flex-wrap: wrap; } }

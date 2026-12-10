@@ -12,11 +12,11 @@
 
 import { useMemo, useState } from 'react';
 import type { GameState, Ticket } from '../../engine/types';
-import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor } from '../../engine/index';
+import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor, type StallFamilyView } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { IconKey, TicketStar, starNum } from '../icons';
-import { Badge, Chip, Panel, ScreenHead, Tabs, num, tip } from '../kit';
+import { Badge, Chip, Panel, ScreenHead, num, tip } from '../kit';
 import { MoreMenu } from './Stock';
 import { Upgrades } from './parts';
 import type { ScreenProps } from './props';
@@ -128,13 +128,12 @@ function Short({ s, held, order, set, rows }: { s: GameState; held: Map<string, 
 }
 /** D-1138 (FT-049): the stall by family (tabs), the open tiers' goods as cards, each locked tier one line with what opens it; D-1103 point 1294:
  *  a good sells from the week after the company first makes it, and one not made yet is not listed (the designer: "dont bother telling which goods are not made yet"). */
-function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; fam: string; setFam: (f: string) => void }) {
-  const every = stallFamilies(s), closed = marketClosed(s), closing = marketClosing(s);
-  const made = every.filter(f => every.some(x => x.family === f.family && x.goods.length)), all = made.length ? made : every; // point 1338: a tab a building with goods listed
-  const names = [...new Set(all.map(f => f.family))], tiers = all.filter(f => f.family === fam), open = tiers.filter(f => f.open), shut = tiers.filter(f => !f.open);
+function Stall({ s, held, order, set, fam }: { s: GameState; held: Map<string, Held>; order: Order; set: (g: string, n: number) => void; fam: string }) {
+  const all = stallFamilies(s), closed = marketClosed(s), closing = marketClosing(s);
+  const tiers = all.filter(f => f.family === fam), open = tiers.filter(f => f.open), shut = tiers.filter(f => !f.open);
   return (
     <div className="mk-stall" data-testid="market-stall">
-      <Tabs items={names.map(n => { const f = all.find(x => x.family === n)!, any = all.some(x => x.family === n && x.open); return { key: n, icon: f.icon, label: `${n}${any ? '' : ' 🔒'}` }; })} value={fam} onChange={setFam} />
+      <h3 className="uh mk-sthead">{tiers[0]?.icon} {fam}</h3>
       {closed && <p className="note bad">🚫 The Market is closed this week: nothing to buy.</p>}
       {!closed && closing > 0 && <p className="note bad" data-testid="market-closing">⚠️ The Market closes {closing === 1 ? 'next week' : `in ${closing} weeks`}: stock up now.</p>}
       {open.length > 0 && !closed && <div className="mk-shelf">{open.flatMap(f => f.goods.map(g => <GoodCard key={g} s={s} good={g} h={held.get(g)} n={order[g] ?? 0} set={set} />))}</div>}
@@ -143,6 +142,28 @@ function Stall({ s, held, order, set, fam, setFam }: { s: GameState; held: Map<s
         {shut.map(f => <span key={f.tier} className="mk-lockline" data-testid="stall-family" data-open="no" {...tip([`${f.family}, tier ${f.tier}`, [...f.goods, ...f.later].map(cap).join(', '), `opens with ${f.label}, then each good the week after your buildings first make it`])}>🔒 T{f.tier} · {f.goods.length + f.later.length} goods{open.length ? '' : <> · <b>{f.label}</b></>}</span>)}
       </div>
     </div>
+  );
+}
+/** D-1103 point 1340 (the designer: "pls rework market screen so you dont have to scroll to see the production building list"): the
+ *  production buildings as one column beside the shelf, every one in view, Running short its first entry; each shows its goods on sale (🔒
+ *  none yet) and ⚠ when one of them runs short. Replaces the stall's tab row (it scrolled sideways under the Running short list). */
+const SHORT = 'short';
+function Rail({ fams, short, fam, setFam }: { fams: StallFamilyView[]; short: string[]; fam: string; setFam: (f: string) => void }) {
+  const names = [...new Set(fams.map(f => f.family))];
+  return (
+    <nav className="mk-rail" data-testid="mk-rail" aria-label="Production buildings">
+      {short.length > 0 && <button type="button" className={`mk-rb warn${fam === SHORT ? ' on' : ''}`} data-testid="mk-rail-short" aria-pressed={fam === SHORT} onClick={() => setFam(SHORT)}
+        {...tip(['Running short', `${short.length} good${short.length === 1 ? '' : 's'} run out within ${P.food.lowWeeks} weeks`])}><span className="mk-ric">⚠</span><span className="mk-rname">Running short</span><b className="mk-rn">{short.length}</b></button>}
+      {names.map(n => {
+        const tiers = fams.filter(f => f.family === n), sale = tiers.filter(f => f.open).reduce((a, f) => a + f.goods.length, 0), low = tiers.some(f => f.goods.some(g => short.includes(g)));
+        return (
+          <button key={n} type="button" className={`mk-rb${fam === n ? ' on' : ''}${sale ? '' : ' locked'}`} data-testid="mk-rail-building" data-building={n} aria-pressed={fam === n} onClick={() => setFam(n)}
+            {...tip([n, sale ? `${sale} good${sale === 1 ? '' : 's'} on sale` : 'nothing on sale yet', ...(low ? ['a good here is running short'] : [])])}>
+            <span className="mk-ric">{tiers[0]!.icon}</span><span className="mk-rname">{n}</span>{low && <span className="mk-rlow" aria-label="running short">⚠</span>}<b className="mk-rn">{sale || '🔒'}</b>
+          </button>
+        );
+      })}
+    </nav>
   );
 }
 /** The order: each good and its gold, the total, the gold after, Buy all (one buyGoods a good, in order). */
@@ -190,7 +211,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   const all = stallFamilies(s), withGoods = all.filter(f => all.some(x => x.family === f.family && x.goods.length)), fams = withGoods.length ? withGoods : all, firstShort = fams.find(f => f.open && short.some(g => f.goods.includes(g)))?.family;
   const [order, setOrder] = useState<Order>(() => { const o = preset ?? {}; preset = null; return o; });
   const firstAsked = fams.find(f => f.open && Object.keys(order).some(g => f.goods.includes(g)))?.family; // point 1315: the preset basket's family first
-  const [fam, setFam] = useState<string>(firstAsked ?? firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? '');
+  const [fam, setFam] = useState<string>(firstAsked ?? (short.length ? SHORT : null) ?? firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? ''); // point 1340: Running short first when anything is
   const set = (g: string, n: number): void => setOrder(o => { const x = { ...o }; if (n > 0) x[g] = n; else delete x[g]; return x; });
   const mk = P.quest.goodsMarkup;
   return (
@@ -207,10 +228,12 @@ export function Market({ s, cs, send, act }: ScreenProps) {
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />
       </div>}
-      <div className="mk-body">
+      <div className={`mk-body${b ? ' rail' : ''}`}>
+        {b && <Rail fams={fams} short={short} fam={fam === SHORT && !short.length ? fams[0]?.family ?? '' : fam} setFam={setFam} />}
         <Panel className="mk-main">
-          <Short s={s} held={held} order={order} set={set} rows={short} />
-          {b ? <Stall s={s} held={held} order={order} set={set} fam={fam} setFam={setFam} /> : <Sign />}
+          {!b ? <><Short s={s} held={held} order={order} set={set} rows={short} /><Sign /></>
+            : fam === SHORT && short.length ? <Short s={s} held={held} order={order} set={set} rows={short} />
+            : <Stall s={s} held={held} order={order} set={set} fam={fam === SHORT ? fams[0]?.family ?? '' : fam} />}
         </Panel>
         <div className="mk-side">
           {b && <OrderPanel s={s} order={order} set={set} act={act} clear={() => setOrder({})} />}
