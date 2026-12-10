@@ -169,11 +169,11 @@ function runReq(s: GameState, run: Run, quirk = false): RunReq {
       return n.kind === 'fight' ? [{ kind: 'fight' as const, boss: n.boss, foes: fightFoes(q, i), ...at }]
         : n.kind === 'check' ? [{ kind: 'check' as const, skill: n.skill, place: n.place, ...curioAct(q, n), ...(n.prize ? { prize: prizeWords(n.prize) } : {}), endsQuest: n.ends, ...(n.prize ? {} : { hazard: hazardOf(n).kind }), ...at, odds: checkOdds(s, run, n.skill) }] : [];
     }),
-    party: run.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean).map(m => {
+    party: run.squad.map(id => findUnit(s, id)).filter((m): m is Merc => !!m).map(m => { // D-1103 point 1370 (the designer: "thralls dont talk in quests?"): a thrall in the squad too (point 1247), was the mercs alone
       const speech = quirkSpeech(m.speech ?? '', `${s.seed}:${q.id}:${m.id}:quirk`);
       const ties = tiesAmong(s, m.id, run.squad); // D-1123 (point 442): one phrase for each squadmate with family or a status
       const epithet = displayedEpithet(m)?.word; // D-1103 point 1284 (the designer: "epithets were never referenced in dialgoues"): every run call, not only a boss win (D-1186 rule 6)
-      return { id: m.id, name: m.name, gender: traitOf(m, 'gender'), persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(ties.length ? { ties } : {}), ...(epithet ? { epithet } : {}) };
+      return { id: m.id, name: m.name, gender: traitOf(m, 'gender'), persona: m.persona ?? '', speech: quirk ? speech : speech.split(';')[0]!.trim(), speechExamples: voiceExamples(m), traits: m.traits.filter(t => t.kind === 'personality').map(t => t.name), ...(isAvatar(m) && m.title ? { leader: m.title } : {}), ...(m.thrall ? { thrall: dispositionOf(m).toLowerCase() } : {}), ...(ties.length ? { ties } : {}), ...(epithet ? { epithet } : {}) };
     }),
     speaking: Object.keys(run.dialogue ?? {}).map(Number),
     fallback: Object.fromEntries(Object.entries(run.dialogue ?? {}).map(([i, x]) => [`n${Number(i) + 1}`, x])),
