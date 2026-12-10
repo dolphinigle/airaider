@@ -2,7 +2,7 @@
 # Exercise the production Node and audio from an exported offline Godot package.
 set -euo pipefail
 here=$(cd "$(dirname "$0")" && pwd)
-music=$(cd "$here/../../../apps/game/music" && pwd)
+music=${MUSIC_DIR:-$(cd "$here/../../../apps/game/music" && pwd)}
 godot=${GODOT:-godot}
 work=$(mktemp -d)
 trap 'rm -rf "$work"' EXIT

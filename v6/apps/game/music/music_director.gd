@@ -187,7 +187,11 @@ func credits() -> String:
     for pair in LIBRARY.data.quest:
         tracks.append_array([pair.exploration, pair.battle])
     var lines := PackedStringArray(["The spring Guitar Quartet recording uses a game-specific stem balance."])
+    var credited := {}
     for track in tracks:
+        if credited.has(track.id):
+            continue
+        credited[track.id] = true
         var license_url := "https://creativecommons.org/licenses/by/%s/" % str(track.license).get_slice(" ", 2)
         if track.license == "CC0 1.0":
             license_url = "https://creativecommons.org/publicdomain/zero/1.0/"

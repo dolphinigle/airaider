@@ -59,7 +59,9 @@ try {
   assert.equal(await page.getByTestId('sound-mute').getAttribute('aria-pressed'), 'true');
   await page.getByTestId('sound-mute').click();
   await page.getByText('Music credits', { exact: true }).click();
-  assert.equal(await page.locator('.snd details li').count(), lib.hold.length + lib.victory.length + 2 * lib.quest.length);
+  const recordings = [...new Map([...lib.hold, ...lib.victory,
+    ...lib.quest.flatMap(p => [p.exploration, p.battle])].map(t => [t.id, t])).values()];
+  assert.equal(await page.locator('.snd details li').count(), recordings.length);
   assert.match(await page.locator('.snd details small').innerText(), /spring Guitar Quartet/);
   for (const credit of Object.values(lib.credits)) {
     const link = page.locator('.snd details').getByRole('link', { name: credit.label, exact: true }).first();

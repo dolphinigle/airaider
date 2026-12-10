@@ -31,14 +31,25 @@ def digest(path):
 
 
 def all_tracks(catalog):
-    yield from catalog["hold"]
-    yield from catalog["victory"]
+    # Several named-site scores can share one recording (D-1252).
+    # Keep one master and credit, and reject inconsistent copies of its metadata.
+    tracks = list(catalog["hold"]) + list(catalog["victory"])
     for pair in catalog["quest"]:
-        yield pair["exploration"]
-        yield pair["battle"]
+        tracks.extend((pair["exploration"], pair["battle"]))
+    seen = {}
+    for track in tracks:
+        if track["id"] in seen:
+            if seen[track["id"]] != track:
+                raise ValueError(f"Conflicting recording metadata: {track['id']}")
+            continue
+        seen[track["id"]] = track
+        yield track
 
 
 def validate_catalog(catalog):
+    for pool in (catalog["hold"], catalog["victory"]):
+        if len({t["id"] for t in pool}) != len(pool):
+            raise ValueError("Duplicate recording within playlist")
     tracks = list(all_tracks(catalog))
     if len({t["id"] for t in tracks}) != len(tracks):
         raise ValueError("Duplicate recording id")
@@ -88,6 +99,9 @@ def validate_catalog(catalog):
     for terrain in terrains:
         if sum(t == terrain for t in pairs.values()) < 10:
             raise ValueError(f"Expected at least ten quest pairs for {terrain}")
+    for pair in catalog["quest"]:
+        if pair["exploration"]["id"] == pair["battle"]["id"]:
+            raise ValueError(f"Exploration and battle must differ: {pair['id']}")
     if {routes[s] for s in sites} != set(pairs):
         raise ValueError("Every quest pair must be assigned to a named site")
     for site, pair_id in routes.items():
@@ -209,6 +223,7 @@ def master(track, cache, *, battle=False):
             break
         pending.replace(output)
         print(output.name, flush=True)
+        return measured
 
 
 def target_loudness(track, battle):

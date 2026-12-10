@@ -15,6 +15,9 @@ interface Catalog {
 }
 // A running v5 client can receive the new player before a catalog update.
 export const library: Catalog = { ...catalog, victory: catalog.victory ?? [] };
+// A battle recording may accompany several related named-site scores (D-1252).
+export const recordings = [...new Map([...library.hold, ...library.victory,
+  ...library.quest.flatMap(pair => [pair.exploration, pair.battle])].map(track => [track.id, track])).values()];
 const pairs = new Map(library.quest.map(pair => [pair.id, pair]));
 const FADE = 1.1; // seconds, as in the approved listening demo
 
