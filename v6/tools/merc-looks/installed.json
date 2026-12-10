@@ -412,6 +412,14 @@
     "drawnCm": 187.0,
     "source": "E-0450:catkin-man/unorthodox-magic-2"
   },
+  "catkin-man/unorthodox-ranged-3": {
+    "base": "img/units/shared/catkin-man/unorthodox-ranged-3",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 192.9987249333488,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-man/unorthodox-ranged-3"
+  },
   "catkin-man/unorthodox-spirit-2": {
     "base": "img/units/shared/catkin-man/unorthodox-spirit-2",
     "canvas": "v3",
@@ -789,6 +797,14 @@
     "cm": 167,
     "source": "E-0354:catkin-woman/tailoring"
   },
+  "catkin-woman/two-handed-heavy-2": {
+    "base": "img/units/shared/catkin-woman/two-handed-heavy-2",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 164.99736425935689,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/two-handed-heavy-2"
+  },
   "dragonkin-man/alchemy-1": {
     "base": "img/units/dragonkin-man/alchemy",
     "canvas": "stock",
@@ -1137,6 +1153,14 @@
     "canvas": "stock",
     "cm": 199,
     "source": "E-0354:dragonkin-man/tailoring"
+  },
+  "dragonkin-man/throwing-3": {
+    "base": "img/units/shared/dragonkin-man/throwing-3",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 176.89722271360338,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/throwing-3"
   },
   "dragonkin-woman/alchemy-1": {
     "base": "img/units/dragonkin-woman/alchemy",
@@ -2396,6 +2420,14 @@
     "cm": 183,
     "source": "E-0354:elf-man/doctor"
   },
+  "elf-man/elemental-magic-2": {
+    "base": "img/units/shared/elf-man/elemental-magic-2",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 171.09839560192978,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/elemental-magic-2"
+  },
   "elf-man/fae-3": {
     "base": "img/units/shared/elf-man/fae-3",
     "canvas": "v3",
@@ -2775,6 +2807,14 @@
     "cm": 173,
     "drawnCm": 173.0,
     "source": "E-0450:elf-woman/doctor-4"
+  },
+  "elf-woman/dual-wield-2": {
+    "base": "img/units/shared/elf-woman/dual-wield-2",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/dual-wield-2"
   },
   "elf-woman/intimidation-1": {
     "base": "img/units/elf-woman/intimidation",
@@ -3522,6 +3562,14 @@
     "canvas": "stock",
     "cm": 170,
     "source": "E-0354:northerner-woman/doctor"
+  },
+  "northerner-woman/frost-magic-2": {
+    "base": "img/units/shared/northerner-woman/frost-magic-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 166.45397547578094,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/frost-magic-2"
   },
   "northerner-woman/intimidation-1": {
     "base": "img/units/northerner-woman/intimidation",
@@ -4514,6 +4562,14 @@
     "cm": 173,
     "source": "E-0354:orc-woman/tailoring"
   },
+  "orc-woman/two-handed-heavy-2": {
+    "base": "img/units/shared/orc-woman/two-handed-heavy-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 166.12299142201283,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/two-handed-heavy-2"
+  },
   "southerner-man/alchemy-1": {
     "base": "img/units/southerner-man/alchemy",
     "canvas": "stock",
@@ -5138,6 +5194,14 @@
     "cm": 168,
     "source": "E-0354:southerner-woman/roguery"
   },
+  "southerner-woman/single-weapon-2": {
+    "base": "img/units/shared/southerner-woman/single-weapon-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 145.1830343254174,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/single-weapon-2"
+  },
   "southerner-woman/smithing-1": {
     "base": "img/units/southerner-woman/smithing",
     "canvas": "stock",
@@ -5281,6 +5345,14 @@
     "canvas": "stock",
     "cm": 180,
     "source": "E-0354:westerner-man/doctor"
+  },
+  "westerner-man/fae-3": {
+    "base": "img/units/shared/westerner-man/fae-3",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 157.47596419493865,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/fae-3"
   },
   "westerner-man/intimidation-1": {
     "base": "img/units/westerner-man/intimidation",
@@ -6103,6 +6175,14 @@
     "canvas": "stock",
     "cm": 194,
     "source": "E-0354:wolfkin-man/crafting"
+  },
+  "wolfkin-man/dark-magic-3": {
+    "base": "img/units/shared/wolfkin-man/dark-magic-3",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 151.89728304482404,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/dark-magic-3"
   },
   "wolfkin-man/doctor-1": {
     "base": "img/units/wolfkin-man/doctor",
