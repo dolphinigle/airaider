@@ -1242,6 +1242,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/two-handed-heavy-2"
   },
+  "dragonkin-man/unarmed-3": {
+    "base": "img/units/shared/dragonkin-man/unarmed-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 175.21765317855775,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/unarmed-3"
+  },
   "dragonkin-man/unorthodox-magic-2": {
     "base": "img/units/shared/dragonkin-man/unorthodox-magic-2",
     "canvas": "v3",
@@ -1249,6 +1257,14 @@
     "drawnCm": 199.0,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-magic-2"
+  },
+  "dragonkin-man/unorthodox-melee-3": {
+    "base": "img/units/shared/dragonkin-man/unorthodox-melee-3",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 168.7051876845213,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/unorthodox-melee-3"
   },
   "dragonkin-man/unorthodox-ranged-2": {
     "base": "img/units/shared/dragonkin-man/unorthodox-ranged-2",
@@ -2222,6 +2238,14 @@
     "drawnCm": 168.0,
     "source": "E-0450:easterner-woman/doctor-3"
   },
+  "easterner-woman/dual-wield-2": {
+    "base": "img/units/shared/easterner-woman/dual-wield-2",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/dual-wield-2"
+  },
   "easterner-woman/fae-2": {
     "base": "img/units/shared/easterner-woman/fae-2",
     "canvas": "v3",
@@ -2229,6 +2253,14 @@
     "drawnCm": 169.9968615964013,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/fae-2"
+  },
+  "easterner-woman/faith-3": {
+    "base": "img/units/shared/easterner-woman/faith-3",
+    "canvas": "v3",
+    "cm": 162,
+    "drawnCm": 162.0,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/faith-3"
   },
   "easterner-woman/firearm-3": {
     "base": "img/units/shared/easterner-woman/firearm-3",
@@ -2876,6 +2908,14 @@
     "cm": 186,
     "source": "E-0354:elf-man/roguery"
   },
+  "elf-man/single-weapon-2": {
+    "base": "img/units/shared/elf-man/single-weapon-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 164.51878256100906,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/single-weapon-2"
+  },
   "elf-man/smithing-1": {
     "base": "img/units/elf-man/smithing",
     "canvas": "stock",
@@ -2965,6 +3005,14 @@
     "drawnCm": 186.066373840898,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/two-handed-graceful-3"
+  },
+  "elf-man/unarmed-3": {
+    "base": "img/units/shared/elf-man/unarmed-3",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/unarmed-3"
   },
   "elf-man/unorthodox-ranged-2": {
     "base": "img/units/shared/elf-man/unorthodox-ranged-2",
@@ -3408,6 +3456,14 @@
     "cm": 178,
     "source": "E-0354:elf-woman/tailoring"
   },
+  "elf-woman/unorthodox-magic-2": {
+    "base": "img/units/shared/elf-woman/unorthodox-magic-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 166.0,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/unorthodox-magic-2"
+  },
   "elf-woman/unorthodox-melee-3": {
     "base": "img/units/shared/elf-woman/unorthodox-melee-3",
     "canvas": "v3",
@@ -3517,6 +3573,14 @@
     "drawnCm": 184.9973145551113,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/elemental-magic-2"
+  },
+  "northerner-man/fire-magic-2": {
+    "base": "img/units/shared/northerner-man/fire-magic-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 178.09439002671417,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/fire-magic-2"
   },
   "northerner-man/frost-magic-2": {
     "base": "img/units/shared/northerner-man/frost-magic-2",
@@ -3970,6 +4034,14 @@
     "canvas": "stock",
     "cm": 170,
     "source": "E-0354:northerner-woman/doctor"
+  },
+  "northerner-woman/dual-wield-3": {
+    "base": "img/units/shared/northerner-woman/dual-wield-3",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 155.40220197018382,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/dual-wield-3"
   },
   "northerner-woman/fire-magic-2": {
     "base": "img/units/shared/northerner-woman/fire-magic-2",
@@ -5550,6 +5622,14 @@
     "drawnCm": 172.0,
     "source": "E-0450:southerner-woman/doctor-5"
   },
+  "southerner-woman/fire-magic-2": {
+    "base": "img/units/shared/southerner-woman/fire-magic-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 146.7545590145792,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/fire-magic-2"
+  },
   "southerner-woman/holy-2": {
     "base": "img/units/shared/southerner-woman/holy-2",
     "canvas": "v3",
@@ -5741,6 +5821,14 @@
     "cm": 175,
     "drawnCm": 175.0,
     "source": "E-0450:southerner-woman/negotiation-4"
+  },
+  "southerner-woman/polearm-3": {
+    "base": "img/units/shared/southerner-woman/polearm-3",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 174.99860669899127,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/polearm-3"
   },
   "southerner-woman/ranged-1": {
     "base": "img/units/southerner-woman/bow",
@@ -7405,6 +7493,14 @@
     "drawnCm": 170.0,
     "source": "E-0450:wolfkin-woman/leadership-5"
   },
+  "wolfkin-woman/lightning-magic-2": {
+    "base": "img/units/shared/wolfkin-woman/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 167.99845961297777,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/lightning-magic-2"
+  },
   "wolfkin-woman/lore-1": {
     "base": "img/units/wolfkin-woman/lore",
     "canvas": "stock",
@@ -7541,6 +7637,14 @@
     "cm": 166,
     "drawnCm": 166.0,
     "source": "E-0450:wolfkin-woman/negotiation-3"
+  },
+  "wolfkin-woman/polearm-3": {
+    "base": "img/units/shared/wolfkin-woman/polearm-3",
+    "canvas": "v3",
+    "cm": 160,
+    "drawnCm": 141.46341463414637,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/polearm-3"
   },
   "wolfkin-woman/ranged-1": {
     "base": "img/units/wolfkin-woman/bow",
