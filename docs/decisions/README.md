@@ -1100,9 +1100,10 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1243](D-1243-the-bio-is-editable-on-the-merc-card.md) | The bio is editable on the merc card | accepted | designer | 2026-12-05 |
 | [D-1244](D-1244-thralls-lose-obedience-a-captive-s-conversion-is-its-own-training-pit-lesson.md) | "Thralls lose Obedience; a captive's conversion is its own Training Pit lesson; Obedience stays for captive selling, capping no skill" | accepted | designer | 2026-12-05 |
 | [D-1245](D-1245-the-live-sprite-sheet-is-drawn-opaque-on-a-magenta-template-.md) | The live sprite sheet is drawn opaque on a magenta template with a black outline and no effects, and cut.py keys it; the splash stays transparent | accepted | designer | 2026-12-05 |
-| [D-1246](D-1246-double-the-seasonal-base-rotation-and-location-quest-scores.md) | Double the seasonal base rotation and location quest scores | accepted | designer | 2026-12-06 |
+| [D-1246](D-1246-double-the-seasonal-base-rotation-and-location-quest-scores.md) | Double the seasonal base rotation and location quest scores | accepted, amended by D-1252 | designer | 2026-12-06 |
 | [D-1247](D-1247-game-media-lives-in-its-own-repo-airaider-assets-cloned-once.md) | Game media lives in its own repo airaider-assets, cloned once at ~/airaider/assets and linked into every folder | accepted | designer | 2026-12-06 |
 | [D-1249](D-1249-nature-is-a-con-skill.md) | Nature is a CON skill | accepted | designer | 2026-12-09 |
 | [D-1250](D-1250-combat-mercs-share-six-looks-per-race-gender-and-fighting-st.md) | Combat mercs share six looks per race gender and fighting style with older art kept for later redraw | accepted | designer | 2026-12-10 |
 | [D-1251](D-1251-every-generated-art-asset-gets-one-combined-vision-call-for-.md) | Every generated art asset gets one combined vision call for metadata and quality | accepted | designer | 2026-12-10 |
+| [D-1252](D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) | Expand the soundtrack with every fitting PeriTune recording and replace Mr Lonogan | accepted | designer | 2026-12-10 |
 <!-- index:end -->
