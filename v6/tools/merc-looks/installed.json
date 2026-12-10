@@ -1977,6 +1977,14 @@
     "drawnCm": 161.0,
     "source": "E-0450:easterner-woman/crafting-4"
   },
+  "easterner-woman/dark-magic-2": {
+    "base": "img/units/shared/easterner-woman/dark-magic-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 140.4637858821126,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/dark-magic-2"
+  },
   "easterner-woman/doctor-1": {
     "base": "img/units/easterner-woman/doctor",
     "canvas": "stock",
@@ -2388,6 +2396,14 @@
     "cm": 183,
     "source": "E-0354:elf-man/doctor"
   },
+  "elf-man/fae-3": {
+    "base": "img/units/shared/elf-man/fae-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 179.79938174247684,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/fae-3"
+  },
   "elf-man/intimidation-1": {
     "base": "img/units/elf-man/intimidation",
     "canvas": "stock",
@@ -2645,6 +2661,14 @@
     "canvas": "stock",
     "cm": 185,
     "source": "E-0354:elf-man/tailoring"
+  },
+  "elf-man/unorthodox-ranged-2": {
+    "base": "img/units/shared/elf-man/unorthodox-ranged-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 175.42912663284034,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/unorthodox-ranged-2"
   },
   "elf-woman/alchemy-1": {
     "base": "img/units/elf-woman/alchemy",
@@ -5468,6 +5492,14 @@
     "cm": 180,
     "drawnCm": 180.0,
     "source": "E-0450:westerner-man/roguery-4"
+  },
+  "westerner-man/single-weapon-2": {
+    "base": "img/units/shared/westerner-man/single-weapon-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 174.5302228169178,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/single-weapon-2"
   },
   "westerner-man/smithing-1": {
     "base": "img/units/westerner-man/smithing",

@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[2]
 PUBLIC = REPO / 'v5/public'
 REGISTRY = HERE / 'installed.json'
-CANONICAL = Path.home() / 'airaider-assets/v6/merc-looks'
+CANONICAL = Path.home() / 'airaider/assets/v6/merc-looks'
 KEY = re.compile(r'[a-z]+-(?:man|woman)/[a-z0-9-]+')
 SPRITES = ('idle', 'idle-b', 'walk', 'walk-b', 'rest', 'rest-b', 'work', 'work-b',
            'leisure', 'serious', 'celebrate', 'hurt', 'windup', 'attack')

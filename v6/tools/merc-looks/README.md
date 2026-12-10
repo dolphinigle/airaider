@@ -27,7 +27,7 @@ The standing-height range is 90–110% of idle. A sole standing-height hold adds
 
 The existing stock files stay at their existing paths. `install.py --check-stock` verifies the mapped source exports and effects sidecars. `--install-stock` also registers every passing stock row.
 
-By default, fresh game assets live in `~/airaider-assets/v6/merc-looks`. The publisher creates `v5/public/img/units/shared` as a link to that store. The other clones use the same link. Vite falls back to the stock look if the shared files are unavailable. `--public` and `--registry` support verification against a different asset root and registry.
+By default, fresh game assets live in `~/airaider/assets/v6/merc-looks`. The publisher creates `v5/public/img/units/shared` as a link to that store. The other clones use the same link. Vite falls back to the stock look if the shared files are unavailable. `--public` and `--registry` support verification against a different asset root and registry.
 
 The motion precheck compares game-size A/B frames at common ground with a one-pixel horizontal torso adjustment. It records silhouette and visible painted change. Only pairs under both near-duplicate bounds are held mechanically. Larger differences can come from cloth or texture, so the delivered review still checks purposeful movement in each pair.
 

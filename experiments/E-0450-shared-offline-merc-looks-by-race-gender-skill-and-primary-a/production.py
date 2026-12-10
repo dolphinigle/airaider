@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 TOOLS = REPO / 'v6/tools/merc-looks'
 RUN = (HERE / 'raw/draws').resolve()
-CANONICAL = Path.home() / 'airaider-assets/v6/merc-looks'
+CANONICAL = Path.home() / 'airaider/assets/v6/merc-looks'
 ENV = {key: value for key, value in os.environ.items()
        if key not in {'OPENAI_API_KEY', 'CODEX_API_KEY', 'OPENAI_BASE_URL', 'CODEX_THREAD_ID'}}
 ENV.update(OPENBLAS_NUM_THREADS='1', OMP_NUM_THREADS='1')
