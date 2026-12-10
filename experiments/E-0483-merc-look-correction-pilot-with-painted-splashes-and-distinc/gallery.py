@@ -1,7 +1,6 @@
 """Export the E-0483 library images from delivered merc WebPs."""
 import argparse
 import json
-import shutil
 from pathlib import Path
 
 from PIL import Image, ImageDraw, ImageFont
@@ -46,6 +45,25 @@ def source(directory, role):
 def rgba(path):
     with Image.open(path) as image:
         return image.convert('RGBA')
+
+
+def splash_preview(source_path, target):
+    image = rgba(source_path)
+    alpha = image.getchannel('A')
+    if alpha.getextrema() != (0, 255):
+        raise ValueError(f'Unexpected splash alpha: {source_path}')
+    invisible = alpha.point([255] + [0] * 255)
+    preview = image.copy()
+    preview.paste((0, 0, 0, 0), mask=invisible)
+    preview.save(target)
+    exported = rgba(target)
+    if preview.tobytes() != exported.tobytes() or exported.getchannel('A').tobytes() != alpha.tobytes():
+        raise ValueError(f'PNG export changed the splash pixels: {target}')
+    for background in ('black', 'white', BACKGROUND):
+        backdrop = Image.new('RGBA', image.size, background)
+        if (Image.alpha_composite(backdrop, image).tobytes() !=
+                Image.alpha_composite(backdrop, exported).tobytes()):
+            raise ValueError(f'Splash differs over {background}: {target}')
 
 
 def label_font():
@@ -127,7 +145,7 @@ def export(look, raw):
     directory = raw / look
     target = raw / 'gallery' / look
     target.mkdir(parents=True, exist_ok=True)
-    splash = target / 'splash.webp'
+    splash = target / 'splash.png'
     faces = target / 'faces.png'
     poses = target / 'poses.png'
     motion = target / 'motion.gif'
@@ -135,10 +153,8 @@ def export(look, raw):
     labels = {}
     splash_source = source(directory, 'splash')
     if splash_source.exists():
-        image = rgba(splash_source)
-        if image.getchannel('A').getextrema() != (0, 255):
-            raise ValueError(f'Unexpected splash alpha: {splash_source}')
-        shutil.copyfile(splash_source, splash)
+        splash_preview(splash_source, splash)
+        (target / 'splash.webp').unlink(missing_ok=True)
         labels[splash] = 'Pilot splash'
         previous = None
         if look == 'catkin-woman/cooking-5':

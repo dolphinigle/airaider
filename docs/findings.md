@@ -243,6 +243,8 @@ Rules:
 - **A boss art's disgusting look came from its own row's words.** The Plague Fountain's throat-sac and well-mouth drew as a huge chin, and a colour named "dried blood" and rot-sacs drew blood and sores; rewriting the row (and renaming the colour, same hex) fixed it in three splashes (E-0480)
 - **A Frontline Mage boss needs its element in the weapon's own description (a blade OF seawater), not a glow on a plain weapon.** The Mermen boss's 'the saw glows' drew as a plain brute with no magic; the redesign reads as water magic on Haiku (E-0481)
 - **Status lines drift after every re-derive; a two-agent zero-context audit plus a verify-before-edit agent found 42 stale lines and 12 rule-text misses with no formula wrong, and the verifier caught four auditor errors.** Run it after each apply (E-0482)
+- **Sharing the current live art renderer removed obsolete splash cel-ink from fresh offline merc prompts.** Eight E-0483 subscription trials delivered richer splashes and distinct sprite pairs with no delivered clipping; two visible details and native source-edge warnings remain for review. (E-0483)
+- **Transparent WebP hidden RGB can mislead vision reads.** E-0483 PNG previews clear RGB only at alpha zero, preserve every visible pixel and composite byte, and remove false colored-debris reports without changing native art. (E-0483)
 
 ## Doesn't work
 
