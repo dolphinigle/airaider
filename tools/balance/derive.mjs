@@ -1437,8 +1437,10 @@ function deriveOnce(C) {
   // the walkthrough has bought the office by then (D-1053: the row's side column is 0 before WALK_OFFICE, which made a Lv 1 offer pay its floor only)
   D.surplusWp = rows.map(r => r1((T.SIDE_PEG * Math.max(0, r.wq.expected)) / T.OFFERS[r.tier - 1]));
   for (const r of rows) if (r.side > Math.max(0, r.wq.expected) + 1e-9) bad('R46', `Lv ${r.L}: side incomes ${r2(r.side)} WP over the quest's spendable surplus ${r2(r.wq.expected)}`, 'SIDE_PEG');
-  D.effTarget = Object.keys(T.EFF).map(Number).sort((a, b) => a - b).map(L => [L, T.EFF[L]]);
-  D.stepTarget = Object.keys(T.STEPS).map(Number).sort((a, b) => a - b).map(L => [L, T.STEPS[L]]); // D-1103 point 1014
+  // D-1103 point 1355 (the designer: "everything that matters should go rom the core balancing table. its a TABLE not a curve. pls put the
+  // table in game"): every level's row is written, so the game reads the table and draws no line between the macro rows
+  D.effTarget = LEVELS.map(L => [L, r4(EFF(L))]);
+  D.stepTarget = LEVELS.map(L => [L, r4(smooth(T.STEPS, L))]); // D-1103 point 1014
 
   // ---------------------------------------------------------- 12. Effectiveness sources
   const ef = (D.eff = { tierStep: T.STEPS[6], toggleNet: T.TOGGLE_NET, toggleShown: T.TOGGLE_SHOWN, goldLevelPct: T.GOLD_LEVEL_PCT, bonusEff: C.P.prestige.bonusEff, bonusHalf: PBH });
