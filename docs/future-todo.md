@@ -813,11 +813,15 @@ Suggested plan: tweens and shaders everywhere as the baseline, mesh deformation 
 
 ## FT-092 — Grab more PeriTune (and Jason Shaw) songs for the soundtrack
 
-**Status:** open · **Reported:** 2026-12-09
+**Status:** PeriTune pass complete; Jason Shaw expansion open · **Reported:** 2026-12-09 · **Updated:** 2026-12-10
 
-The designer, verbatim: “peritune songs are high quality” and “add a todo to grab more peritune songs”; then “jason shaw also good i think (music)”: Jason Shaw (audionautix.com, CC BY 4.0) is a preferred source too, 53 of his pieces in the catalog today, most of them in the hold.
+The designer, verbatim: “peritune songs are high quality” and “add a todo to grab more peritune songs”; then “jason shaw also good i think (music)”. Prefer a fitting PeriTune piece when replacing a track after a playtest.
 
-The catalog holds about 197 PeriTune recordings (`v6/apps/game/music/library.json`). Add more, following `v6/tools/music/README.md` (CC BY 4.0 only for originals published before March 2026, the publisher's licence notice; instrumental for the hold; no duplicates of the catalog). When a track is replaced after a playtest, prefer a PeriTune piece. The free catalog (the site's music-material category, 24 pages) had 477 posts on 2026-12-09, 455 from before March 2026; the game holds 196 of them, so **259 are not in yet** (some are jingles, vocal songs or battle pieces: sort them by the page's tags). Gentle ones met in a first tag scan (check each before adding): Harvest4, Prairie3, Prairie4 (a battle piece), Minstrel2, Folk Roma, Positive Happy, Whistling Winds, Gentle Theme (guitar or music box), Recollection, Limpid Water, Silvery Sea, Raindrop, Moonforest, Misty Hollow, Cerulean Relics, Quiet Ocean, Nook Nights, Soaring, Tir Sonas and Sceal Realta (both have invented-language vocals: battle or menu, not the hold).
+**PeriTune completed in [E-0489](../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/README.md), [D-1252](decisions/D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md).** Inventoried all 476 works and downloaded the 277 previously unrepresented works. The legacy category’s 477th post is an announcement. Added 191 recordings: 65 seasonal and 126 quest/battle, including **Folk Roma in place of Mr Lonogan**. The game now has 391 PeriTune recordings, representing 390 works. The full shared soundtrack has 792 recordings, 464 seasonal pieces and 175 location scores; every score belongs to a currently playable site. There is no count ceiling.
+
+**Still unused:** [all 64 works without a suitable current situation, grouped and linked](../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/unused.md): 12 short jingles/stingers, 16 horror/suspense ambience pieces, 26 quiet melancholy/solo/ballad pieces, and 10 modern city/pop/party pieces. These are scene-fit selections from publisher descriptions and instrumentation; a full listening review remains open. A further **22 newer works are held separately for licensing**, not scene fit: commercial bundling requires encryption, while the shared browser/offline library ships open Ogg files. All originals remain in the author cache. The [complete inventory](../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/inventory.csv) records every work’s outcome and assignment.
+
+**Remaining work:** Jason Shaw (Audionautix) is still a preferred source; his remaining catalog has not been expanded in this PeriTune pass. Follow `v6/tools/music/README.md`, retain required credits, and stage future batches outside the watched game folder before one final publish.
 
 ## FT-093 — Far more relic subtypes, each object kind its own, with its own icon
 

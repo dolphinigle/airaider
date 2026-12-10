@@ -85,7 +85,7 @@ def audit():
         assert receipt["master_sha256"] == hashes[paths.index(build.prepare.AUDIO / (t["id"] + ".ogg"))]
     (HERE / "inventory.json").write_text(json.dumps(outcomes, ensure_ascii=False, indent=2) + "\n")
     with (HERE / "inventory.csv").open("w") as output:
-        writer = csv.writer(output)
+        writer = csv.writer(output, lineterminator="\n")
         writer.writerow(("title", "published", "outcome", "assignment", "reason", "source"))
         for item in outcomes:
             use = item.get("use", {})

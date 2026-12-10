@@ -60,10 +60,12 @@ def recording(name):
         return None
     title = work["title"]["en"].replace("_", " ")
     if version != next((v for v in work["versions"] if v["id"] == "original"), work["versions"][0]):
-        title += " (" + version["labels"]["en"] + ")"
+        label = version["labels"]["en"]
+        title += " (" + ("Instrumental" if "instrumental" in label.casefold() else label) + ")"
     result = {"id": source["id"], "title": title, "artist": "PeriTune", "license": "CC BY 4.0",
               "source": work["sourceUrl"], "download": source["download"],
               "source_sha256": source["source_sha256"]}
+    result.update(SELECTION.get("recording_edits", {}).get(name, {}))
     if source["ext"] == "zip":
         with zipfile.ZipFile(CACHE / (source["id"] + ".zip")) as archive:
             members = [m for m in archive.namelist() if m.lower().endswith(".mp3")]
@@ -209,23 +211,27 @@ def publish():
     library = prepare.validate_catalog(json.loads((RELEASE / "library.json").read_text()))
     live = prepare.AUDIO
     # Same filesystem: stage complete files, then rename them in a tight batch.
+    sources = []
     for name in selections():
         track = final_recording(name)
         source = RELEASE / "audio" / (track["id"] + ".ogg")
         assert source.is_file(), source
+        sources.append(source)
     pending_catalog = RAW / "library-publish.json"
     pending_credits = RAW / "credits-publish.txt"
     shutil.copyfile(RELEASE / "library.json", pending_catalog)
     shutil.copyfile(RELEASE / "CREDITS.txt", pending_credits)
-    for name in selections():
-        track = final_recording(name)
-        source = RELEASE / "audio" / (track["id"] + ".ogg")
+    started = time.perf_counter()
+    for source in sources:
         target = live / source.name
         if not target.exists():
             target.hardlink_to(source.resolve())
     (live / "hold-buckley-mr-lonogan.ogg").unlink(missing_ok=True)
     pending_credits.replace(prepare.MUSIC / "CREDITS.txt")
     pending_catalog.replace(prepare.CATALOG)
+    (RAW / "published.json").write_text(json.dumps({
+        "recordings": len(list(prepare.all_tracks(library))),
+        "batch_seconds": time.perf_counter() - started}, indent=2) + "\n")
     print("Published", len(list(prepare.all_tracks(library))), "recordings in one batch.")
 
 

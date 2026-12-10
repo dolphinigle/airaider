@@ -1,0 +1,37 @@
+{
+  "baseline": "8cc993173",
+  "publisher_works": 476,
+  "outcomes": {
+    "license-held": 22,
+    "existing": 199,
+    "added": 191,
+    "musical-exclusion": 64
+  },
+  "added_recordings": 191,
+  "removed_recordings": [
+    "hold-buckley-mr-lonogan"
+  ],
+  "recordings": 792,
+  "seasons": {
+    "spring": 123,
+    "summer": 113,
+    "autumn": 115,
+    "winter": 113
+  },
+  "quest_scores": 175,
+  "scores_by_terrain": {
+    "waterside": 17,
+    "sanctum": 15,
+    "wilderness": 20,
+    "mountains-frozen-north": 15,
+    "caves-undercity": 14,
+    "wastes": 15,
+    "ruins": 16,
+    "settlement": 19,
+    "stronghold": 21,
+    "otherworld": 23
+  },
+  "changed_sites": 75,
+  "audio_bytes": 2914325923,
+  "added_seconds": 35802.9
+}

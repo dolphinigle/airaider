@@ -46,6 +46,14 @@ class SharedRecordings(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "Exploration and battle must differ"):
             prepare.validate_catalog(self.library)
 
+    def test_count_in_trim_is_finite_and_nonnegative(self):
+        for value in (-1, float("nan"), float("inf")):
+            with self.subTest(value=value):
+                modified = copy.deepcopy(self.library)
+                modified["hold"][0]["source_start_seconds"] = value
+                with self.assertRaisesRegex(ValueError, "Invalid source trim"):
+                    prepare.validate_catalog(modified)
+
 
 if __name__ == "__main__":
     unittest.main()

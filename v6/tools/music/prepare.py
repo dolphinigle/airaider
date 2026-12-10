@@ -74,6 +74,8 @@ def validate_catalog(catalog):
             raise ValueError(f"Add terms and credit handling for {t['license']}")
         if "stem_mix" in t and (t["id"], t["stem_mix"]) != ("guitar-quartet", "spring"):
             raise ValueError("A new stem mix needs its own recipe")
+        if "source_start_seconds" in t and not (math.isfinite(t["source_start_seconds"]) and t["source_start_seconds"] >= 0):
+            raise ValueError(f"Invalid source trim for {t['id']}")
     if not catalog["victory"]:
         raise ValueError("Missing victory music")
     for cue in catalog["victory"]:
@@ -185,6 +187,11 @@ def master(track, cache, *, battle=False):
                 original = temp / ("recording" + Path(track["archive_member"]).suffix)
                 with archive.open(track["archive_member"]) as src, original.open("wb") as dst:
                     shutil.copyfileobj(src, dst)
+        if "source_start_seconds" in track:
+            trimmed = temp / "after-count-in.wav"
+            ffmpeg(["-i", str(original), "-ss", str(track["source_start_seconds"]),
+                    "-c:a", "pcm_f32le", str(trimmed)])
+            original = trimmed
         target = target_loudness(track, battle)
         if battle:
             # Two-pass R128 retains linear gain when the peaks and range permit it.

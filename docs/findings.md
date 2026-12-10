@@ -248,6 +248,7 @@ Rules:
 - **A source inventory separates missing combat draws from existing art awaiting review.** All 504 combat stock bases have nineteen exports and FX, while held pairs and accepted pilot replacements require separate counts to avoid budgeting duplicate draws. (E-0484)
 - **Direct full-width grid coordinates remove a wide-attack FX normalization error in the combined merc read.** The first fresh v3 asset returned valid attack head/chest/ground and primary focus with zero attack warnings in one Luna call; earlier receipts remain held. (E-0485)
 - **Checking the actual depiction preserves identity when complexion metadata is missing.** E-0487 corrected 124 repeated face briefs using their original skin clauses, fur markings or scale coloration, verified two identical rebuilds, and used a separate final-prompt reader to resolve equipment and ground-contact ambiguities before any redraw. (E-0487)
+- **Stage soundtrack batches outside the watched game tree.** Incremental live mastering repeatedly invalidated Vite; isolated mastering and playback checks allowed one final media/catalog publish. (E-0489)
 
 ## Doesn't work
 
@@ -350,6 +351,7 @@ Rules:
 - **Switching the image model at medium does not fix soft transparent sprites: 2.5-flare and 2.6-flare draw like 2.5-sunburst; 2.6-sunburst is ~1.5x sharper but returns a hazy background and broken layout lines at 1.7x the price (/bin/bash.063 vs /bin/bash.037 a sheet)** (E-0462)
 - **A thousand items a key pads out for epithets and move names.** E-0478: past a few hundred a deed's epithets turn to synonym runs ("Sly, Cunning, Crafty, Wily"); keep the first 300 (lists put their best first). Names that vary by parts (foes, weapons, trades, relics) stay usable to a thousand (E-0478)
 - **Distinct pose wording can hide repeated motion and incompatible equipment handling.** E-0486 normalized weapon names across all combat slots and found 35 groups with one attack family across five non-stock looks, plus launcher-as-throw and worn-kit-as-handheld instructions; text uniqueness alone cannot certify variety or physical fit. (E-0486)
+- **An _inst suffix can remove an instrumental lead.** Conjurer’s page explicitly calls it melody-off; Forest Sage’s original is also instrumental. Choose a vocal-free edition only for a vocal work and read the source page. (E-0489)
 
 ## Open
 

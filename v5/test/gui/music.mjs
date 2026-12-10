@@ -68,8 +68,9 @@ try {
     assert.equal(await link.getAttribute('href'), credit.url);
   }
   const printed = await page.locator('.snd details').innerText();
+  const words = value => value.replace(/\s+/g, ' ').trim();
   for (const t of [...lib.hold, ...lib.victory, ...lib.quest.flatMap(p => [p.exploration, p.battle])]) {
-    if (t.credit_note) assert(printed.includes(t.credit_note));
+    if (t.credit_note) assert(words(printed).includes(words(t.credit_note)));
   }
   await page.keyboard.press('Escape');
 

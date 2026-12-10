@@ -70,7 +70,11 @@ def preferred(work):
     versions = work["versions"]
     instrumental = next((v for v in versions if re.search(
         r"(?:_inst(?:_|$)|offvocal)", v["fileName"], re.I)), None)
-    return instrumental or next((v for v in versions if v["id"] == "original"), versions[0])
+    # The publisher also uses _inst for melody-off versions of instrumental works.
+    # Remove vocals only from a vocal work; keep the lead in an instrumental one.
+    vocal = bool(set(work["tags"]) & {"vocals", "chorus"}) or bool(re.search(
+        r"造語|ボーカル|歌もの|invented.language|vocal", json.dumps(work.get("description", {}), ensure_ascii=False), re.I))
+    return (instrumental if vocal else None) or next((v for v in versions if v["id"] == "original"), versions[0])
 
 
 def fetch(work):
