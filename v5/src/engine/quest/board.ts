@@ -135,16 +135,21 @@ export const packWp = (difficulty: Difficulty): number =>
 /**
  * D-1103 point 317 (the designer: "medium/hard quests that have hazard checks should reward more." / "or alternatively reduce when it
  * DOESNT hav eit"): a quest's reward follows its hazards' threat, the average quest of its difficulty unchanged. R101 prices a hazard at
- * h × a normal fight's budget (B = N × Y × T, R100), so the quest's threat in fight-length units is W = the fights' T + hazards × h × T_normal;
- * the pay is × W ÷ (W's mean over the difficulty's dealt fights and checks, evenly, the first check the reward check, h at its mean).
+ * h × a normal fight's budget (B = N × Y × T, R100), so in fight-length units a quest's threat is its fights' T + hazards × h × T_normal.
+ * D-1103 point 1341 (the designer: "something wonky with hard quests? i have a hard quest with 5 nodes giving reward of 725 + 683 (relic).
+ * meanwhile medium quest is 1425?"): only the hazards move the pay, the fights read at their mean over the difficulty's dealt counts. Point
+ * 317's W counted the fights too (Claude's reading), so a two-fight hard paid x 0.81 and a two-hazard medium x 1.08: the same shape with
+ * harder foes paid about the medium's, and the Arsenal's cut of the pack and the loot's roll put it under. Now the pay is
+ * (F + hazards × h × T_normal) ÷ (F + the mean hazards × h × T_normal), F the fights' mean T; the fight count no longer moves it.
  */
-export function hazardPay(d: Difficulty, fights: number, hazards: number): number {
+export function hazardPay(d: Difficulty, _fights: number, hazards: number): number {
   const L = P.foes.length, h = P.quest.hazardH[d] ?? 0, [f0, f1] = P.foes.fights[d] ?? [1, 1], [c0, c1] = P.quest.checkCount[d] ?? [1, 1];
   if (!h || d === 'easy') return 1;
-  const W = (f: number, n: number): number => (f - 1) * L.normal! + L.boss! + n * h * L.normal!;
-  let sum = 0, k = 0;
-  for (let f = f0; f <= f1; f++) for (let c = c0; c <= c1; c++) { sum += W(f, Math.max(0, c - 1)); k++; }
-  return W(fights, hazards) / (sum / k);
+  let F = 0, n = 0, H = 0, m = 0;
+  for (let f = f0; f <= f1; f++) { F += (f - 1) * L.normal! + L.boss!; n++; }
+  for (let c = c0; c <= c1; c++) { H += Math.max(0, c - 1); m++; }
+  F /= n; H /= m;
+  return (F + hazards * h * L.normal!) / (F + H * h * L.normal!);
 }
 
 export function questBudget(s: GameState, size: number, difficulty: Difficulty, wp: number): number {

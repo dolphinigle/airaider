@@ -526,5 +526,10 @@ describe('the reward follows the hazards (D-1103 point 317)', () => {
     }
     expect(hazardPay('medium', 2, 0)).toBeLessThan(1); // medium with no hazard pays less than before
     expect(hazardPay('easy', 1, 0)).toBe(1);
+    // D-1103 point 1341: the fight count no longer moves the pay, and a hard card never pays under a medium one of its shape
+    expect(hazardPay('hard', 2, 1)).toBeCloseTo(hazardPay('hard', 3, 1), 9);
+    const { packWp } = await import('../src/engine/quest/board');
+    const pay = (d: 'medium' | 'hard', n: number) => (3 + packWp(d)) * P.quest.mult[d]! * hazardPay(d, 2, n);
+    expect(pay('hard', 1)).toBeGreaterThan(pay('medium', 1) * 1.15);
   });
 });
