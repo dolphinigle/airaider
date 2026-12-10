@@ -2,10 +2,10 @@
 id: E-0488
 title: Bounded hundred merc corrected art subscription quota trial
 date: 2026-12-10
-status: running
+status: done
 type: lab
 question: What does a finite 100-merc cohort consume on the subscription after the corrected E-0487 instructions?
-verdict: Pending bounded production; 91 percent remaining reported by designer at authorization
+verdict: 100 mercs attempted; 41 published and 59 held; weekly account allowance fell from 91 to 88 percent remaining
 decisions: []
 commit: 98d0ec1ed
 ---
@@ -32,7 +32,9 @@ Status: `python3 experiments/E-0488-bounded-hundred-merc-corrected-art-subscript
 
 ## Verdict
 
-Pending. Stop at the frozen 100 merc attempts or a provider/infrastructure stop, report the actual count, and wait for another designer instruction before any continuation.
+Completed the 100-attempt cap and stopped both services. 41 sets passed and were published; 57 sets are held for sprite calibration, quality or native layout and two for source alpha or moderation. No automatic rerolls ran. The account meter moved from 9% used to 12% used in the same weekly/reset window, or 91% to 88% remaining: three displayed percentage points account-wide. This measures the whole account interval, rather than isolating image consumption. Low usage is established for this cohort; a 41% publication yield makes held-source triage the next issue. The designer subsequently authorized remaining overnight work; it is recorded separately.
+
+The terminal evidence is in `completion.json` and the retained raw receipts. Generation ended 2026-12-10 13:51:51 UTC, about 1h55m after launch. Final publication completed 13:53:15 UTC: media commit `57fa7792317811cfd75549fd86af53c689af0046`, registry commit `51e47a91e0c84066c399b45782377d8f9ed52382`. 99 admitted splashes and 98 sheets are preserved; 199 role requests were issued. Two source holds prevented complete pairs. All 41 published IDs remain present in the latest registry.
 
 ## Publication
 

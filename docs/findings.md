@@ -251,6 +251,7 @@ Rules:
 - **Stage soundtrack batches outside the watched game tree.** Incremental live mastering repeatedly invalidated Vite; isolated mastering and playback checks allowed one final media/catalog publish. (E-0489)
 - **A replacement hold cue must pass duration and live playback checks.** Happy Ukulele replaced the rejected Perigrine Grandeur at 96.10 seconds; the first candidate Dobro Mashup was only 17.21 seconds and was held out. (E-0490)
 - **Designer-picked live art can extend shared styles without discarding existing looks.** Retaining exact exports, the written concept and the live inspiration row makes the approved grey-wolf captain available both as art and as a future writing reference; the builder preserves the seventh option. (E-0491)
+- **A finite 100-merc corrected combat cohort used three displayed weekly percentage points account-wide with one combined Luna sprite read.** E-0488 attempted 100 looks and published 41; 59 retained holds show that source and sprite yield, not only subscription usage, needs attention. Meter 91 to 88 percent remaining in the same weekly reset window; this is not isolated image billing. (E-0488)
 
 ## Doesn't work
 
