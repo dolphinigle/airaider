@@ -357,6 +357,7 @@ Rules:
 - **A thousand items a key pads out for epithets and move names.** E-0478: past a few hundred a deed's epithets turn to synonym runs ("Sly, Cunning, Crafty, Wily"); keep the first 300 (lists put their best first). Names that vary by parts (foes, weapons, trades, relics) stay usable to a thousand (E-0478)
 - **Distinct pose wording can hide repeated motion and incompatible equipment handling.** E-0486 normalized weapon names across all combat slots and found 35 groups with one attack family across five non-stock looks, plus launcher-as-throw and worn-kit-as-handheld instructions; text uniqueness alone cannot certify variety or physical fit. (E-0486)
 - **An _inst suffix can remove an instrumental lead.** Conjurer’s page explicitly calls it melody-off; Forest Sage’s original is also instrumental. Choose a vocal-free edition only for a vocal work and read the source page. (E-0489)
+- **A cutter-only offline fixture does not prove that serialized delivery evidence will validate before a paid-in-quota image draw.** E-0492 contact v1 stopped after one retained edit and no review because tuples differed from equivalent JSON arrays. The continuation exercises the actual exact-evidence guard, rejects altered numbers, normalizes only JSON representation, and recovered the same image without another draw. (E-0492)
 
 ## Open
 
