@@ -3,7 +3,7 @@
 // there; this file holds the rest. A rule that paper cannot check says so in balance.md (its Check line).
 import { T } from './tunables.mjs';
 import { progressAndPiles } from './opening.mjs';
-import { ARSENAL_E, BASE, EFF, P, lerp, lootUnlocks, presBonus, quest } from './derive.mjs';
+import { ARSENAL_E, BASE, EFF, P, lerp, smooth, lootUnlocks, presBonus, quest } from './derive.mjs';
 
 const LEVELS = Array.from({ length: T.MAX_LEVEL }, (_, i) => i + 1);
 const tierOf = L => T.TIER_START.filter(s => L >= s).length;
@@ -18,9 +18,9 @@ export function checkRules(D, C, ops) {
   // R1, R3, R83: production (every merc's WP, the squad's included, the Morale staff at E - toggles) = Morale + Prestige + decay + surplus,
   // each WP once; past T1 the Morale goods are the producers' and the squad's WP less the Prestige toggles' goods
   for (const r of D.rows) {
-    const made = (r.m - r.mStaff) * r.p + r.mStaff * r.base * (1 + r.eff - r.tog) + r.dStaff * r.base * r.tog, parts = r.morale + r.prestige + r.decay + (r.surplus ?? 0);
-    if (!near(made, parts, 1e-6)) bad('R1', `Lv ${r.L}: Morale ${r2(r.morale)} + Prestige ${r2(r.prestige)} + decay ${r2(r.decay)} + surplus ${r2(r.surplus ?? 0)} = ${r2(parts)} WP, not the production ${r2(made)} ((manpower ${r.m} - Morale staff ${r.mStaff}) x ${r2(r.p)} + the Morale staff at E - toggles)`, 'keyRow');
-    if (!near(r.mGoodsRow, (r.producers + r.squad) * r.p - r.pGoods - r.dGoods)) bad('R1', `Lv ${r.L}: the Morale goods ${r2(r.mGoodsRow)} leave the squad's WP out`, 'keyRow');
+    const made = (r.m - r.free - r.mStaff) * r.p + r.mStaff * r.base * (1 + r.eff - r.tog) + r.dStaff * r.base * r.tog, parts = r.morale + r.prestige + r.decay + (r.surplus ?? 0);
+    if (!near(made, parts, 1e-6)) bad('R1', `Lv ${r.L}: Morale ${r2(r.morale)} + Prestige ${r2(r.prestige)} + decay ${r2(r.decay)} + surplus ${r2(r.surplus ?? 0)} = ${r2(parts)} WP, not the production ${r2(made)} ((manpower ${r.m} - free ${r2(r.free)} - Morale staff ${r.mStaff}) x ${r2(r.p)} + the Morale staff at E - toggles)`, 'keyRow');
+    if (!near(r.mGoodsRow, (r.producers + r.sqWork) * r.p - r.pGoods - r.dGoods)) bad('R1', `Lv ${r.L}: the Morale goods ${r2(r.mGoodsRow)} leave the squad's WP out`, 'keyRow');
     if (!near(r.gap, r.L === 1 ? 0 : P(r.L) - P(r.L - 1))) bad('R3', `Lv ${r.L}: progression a merc ${r2(r.gap)} is not P(L) - P(L - 1)`, 'keyRow');
     // R4: the shares divide by production and sum to 100%, decay its own column
     const sh = [r.morale, r.prestige, r.decay, r.surplus ?? 0].map(x => x / made);
@@ -37,9 +37,9 @@ export function checkRules(D, C, ops) {
   }
   if (T.INCREMENT !== 0.5 || P(1) !== 1) bad('R2', `INCREMENT ${T.INCREMENT} or Lv 1's WP ${P(1)}`, 'INCREMENT');
   // R8: the designer's manpower and splits
-  const MAN = { 1: T.STARTERS, 2: T.STARTERS, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 };
+  const MAN = { 1: T.STARTERS, 6: 10, 11: 19, 16: 28, 21: 38 }; // D-1103 point 1348: the limits at the macro rows (the rows between on the smooth curve)
   for (const [L, m] of Object.entries(MAN)) if (row(+L).m !== m) bad('R8', `Lv ${L}: manpower ${row(+L).m}, the designer's ${m}`, 'MANPOWER');
-  for (const [L, sp] of [[16, [3, 13, 5, 6]], [21, [3, 15, 7, 9]]]) { const r = row(L); if (!eqJ([r.squad, r.producers, r.mStaff, r.pStaff], sp)) bad('R8', `Lv ${L}: squad / producers / Morale / Prestige staff ${[r.squad, r.producers, r.mStaff, r.pStaff].join(' / ')}, the designer's ${sp.join(' / ')}`, 'the staff rows'); }
+  for (const [L, sp] of [[6, [2, 5, 2, 1]], [11, [3, 9, 4, 3]], [16, [3, 15, 6, 4]], [21, [3, 24, 9, 5]]]) { const r = row(L), got = [r.squad, Math.round(r.producers * 1e6) / 1e6, r.pStaff, r.free]; if (!eqJ(got, sp)) bad('R8', `Lv ${L}: squad / producers (the Morale staff among them) / Prestige staff / free ${got.join(' / ')}, the designer's ${sp.join(' / ')} (D-1103 point 1348)`, 'the staff rows'); }
   for (let L = 2; L <= T.MAX_LEVEL; L++) if (row(L).m < row(L - 1).m) bad('R8', `Lv ${L}: manpower falls`, 'MANPOWER');
   // R9 (D-1105, the designer: "easy always 2", "merc third slot is ALWAYS NECESSARY for medium/hard/nightmare quests"): the squad is the
   // difficulty's, easy 2 (1 until the manpower row holds SQUAD_MANPOWER, D-1103 point 925), medium and harder 3, and the row's squad column
@@ -50,12 +50,12 @@ export function checkRules(D, C, ops) {
   // R10: the worker places read the goods the producers and the squad make, (producers + squad) x merc WP: the Morale goods and the Prestige
   // toggles' goods (R1; T1: the walkthrough's draw)
   // and the places sum to the producers + squad (the production buildings' own toggles in, solved as a fixed point; E-0447 audit 2)
-  T.TIER_PEAK.forEach((L, i) => { const n = Object.values(D.placesAt[i]).reduce((a, x) => a + x, 0); if (row(L).tier > 1 && Math.abs(n - (row(L).producers + row(L).squad)) > 0.1) bad('R10', `Lv ${L}: the places sum to ${r2(n)}, not the producers + squad ${r2(row(L).producers + row(L).squad)}`, 'derive.mjs places'); });
-  T.TIER_PEAK.forEach((L, i) => { if (!near(D.placesGoods[i], row(L).tier === 1 ? row(L).morale + row(L).pGoods + row(L).dGoods : (row(L).producers + row(L).squad) * row(L).p)) bad('R10', `Lv ${L}: the places read ${r2(D.placesGoods[i])} WP of goods`, 'derive.mjs places'); });
+  T.TIER_PEAK.forEach((L, i) => { const n = Object.values(D.placesAt[i]).reduce((a, x) => a + x, 0); if (row(L).tier > 1 && Math.abs(n - (row(L).producers + row(L).sqWork - mo.staffN[L - 1])) > 0.1) bad('R10', `Lv ${L}: the places sum to ${r2(n)}, not the producers + the squad's working share less the Morale workers ${r2(row(L).producers + row(L).sqWork - mo.staffN[L - 1])}`, 'derive.mjs places'); });
+  T.TIER_PEAK.forEach((L, i) => { if (!near(D.placesGoods[i], row(L).tier === 1 ? row(L).morale + row(L).pGoods + row(L).dGoods : (row(L).producers + row(L).sqWork) * row(L).p)) bad('R10', `Lv ${L}: the places read ${r2(D.placesGoods[i])} WP of goods`, 'derive.mjs places'); });
   // R11: the staff rows
   for (const L of LEVELS) if (L <= 7 && row(L).mStaff !== 0) bad('R11', `Lv ${L}: ${row(L).mStaff} Morale staff before the bought place`, 'MORALE_STAFF');
-  for (const [L, n] of [[11, 2], [16, 5], [21, 7]]) if (row(L).mStaff !== n) bad('R11', `Lv ${L}: Morale staff ${row(L).mStaff}, not ${n}`, 'MORALE_STAFF');
-  for (const [L, n] of [[2, 1], [6, 2], [11, 4], [16, 6], [21, 9]]) if (row(L).pStaff !== n) bad('R11', `Lv ${L}: Prestige staff ${row(L).pStaff}, not ${n}`, 'PRESTIGE_STAFF');
+  for (const L of LEVELS) if (row(L).mStaff !== 0) bad('R11', `Lv ${L}: ${row(L).mStaff} Morale staff apart from the producers (D-1103 point 1348: lumped)`, 'MORALE_STAFF');
+  for (const [L, n] of [[6, 2], [11, 4], [16, 6], [21, 9]]) if (row(L).pStaff !== n) // the macro rows (point 1350: Lv 2's 1 went to the smooth curve) bad('R11', `Lv ${L}: Prestige staff ${row(L).pStaff}, not ${n}`, 'PRESTIGE_STAFF');
   // R13: WP is shown x10; 1 WP = 10 gold
   if (T.POINTS_PER_WP !== 10 || T.WP_TO_GOLD !== 10 || W('morale.pointsPerWp') !== 10 || W('prestige.buildingPerW') !== 10 || C.P.base.wpToGold !== 10) bad('R13', 'Morale, Prestige or gold is not 10 a WP', 'POINTS_PER_WP, WP_TO_GOLD');
   // R14, R15: the tier anchors
@@ -64,27 +64,27 @@ export function checkRules(D, C, ops) {
   D.priceWp.forEach((x, i) => { const r = row(T.TIER_MID[i]); if (!near(x, r.progress / T.PURCHASES[i])) bad('R15', `T${i + 1}: the price ${r2(x)} is not the Lv ${r.L} progress / its purchases`, 'derive.mjs prices'); });
   D.items.tierWp.forEach((x, i) => { if (!near(x, r2(T.ITEM_WP[i] * P(T.TIER_MID[i])), 1e-2)) bad('R15', `T${i + 1}: a battle item's value ${x} is not read at Lv ${T.TIER_MID[i]}`, 'ITEM_WP'); });
   // R16, R17: the Effectiveness row and its sources
-  const EF = { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 };
+  const EF = { 1: 0, 6: 0.1, 11: 0.5, 16: 1.15, 21: 2.5 }; // D-1103 point 1348: Lv 16 the split's sum; the macro rows (the rows between on the smooth curve)
   for (const [L, e] of Object.entries(EF)) if (!near(EFF(+L), e)) bad('R16', `Lv ${L}: target Effectiveness ${EFF(+L)}, the designer's ${e}`, 'EFF');
-  T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(lerp(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${lerp(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
+  T.TIER_PEAK.forEach((L, i) => { const want = D.eff.tierStep * Math.min(i + 1, 3); if (!near(smooth(T.STEPS, L), want)) bad('R17', `Lv ${L}: tier steps ${smooth(T.STEPS, L)}, the steps bought by the peak give ${want}`, 'STEPS'); });
   // the designer's split (D-1103 point 711: the relics' share is the unit's relic, which carries it whole; the toggles unchanged)
-  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.75, 0.15, 0], 21: [0.3, 1.5, 0.3, 0.4] }; // D-1238: the relics 5 / 15 / 30 (D-1237), the toggles take the cut
-  for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(lerp(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
+  const SRC = { 11: [0.2, 0.25, 0.05, 0], 16: [0.3, 0.7, 0.15, 0], 21: [0.3, 1.35, 0.3, 0.55] }; // D-1103 point 1348: the designer's toggles 25 / 70 / 135, the relics 5 / 15 / 30 (D-1237), the freed points to Lv 21's gold levels
+  for (const [L, v] of Object.entries(SRC)) if ([T.STEPS, T.TOGGLES, T.RELICS, T.GOLD_LEVELS].some((x, i) => !near(smooth(x, +L), v[i], 1e-9))) bad('R17', `Lv ${L}: the split is not the designer's ${v.join(' / ')}`, 'STEPS, TOGGLES, RELICS, GOLD_LEVELS');
   // D-1103 point 1189 ("the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable upgrade"
   // contribution"): a Prestige building's split beside it, the unique bonus's half (P.prestige.bonusEff / 2) at Lv 21 only, out of its gold levels
   const HALF = C.P.prestige.bonusEff / 2;
   for (const [L, v] of Object.entries(SRC)) { const want = +L === T.MAX_LEVEL ? HALF : 0, b = presBonus(+L, HALF);
-    if (!near(b, want, 1e-9) || !near(lerp(T.GOLD_LEVELS, +L) - b, v[3] - want, 1e-9)) bad('R17', `Lv ${L}: a Prestige building's split is not ${[...v.slice(0, 3), r3(v[3] - want)].join(' / ')} + its unique bonus ${r3(want)} (gold levels ${r3(lerp(T.GOLD_LEVELS, +L) - b)}, bonus ${r3(b)})`, 'GOLD_LEVELS, P.prestige.bonusEff'); }
-  for (const L of [11, 16, 21]) if (!near(lerp(T.RELICS, L), lerp(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the held relic does not carry the relics' share (D-1237)`, 'RELICS, RELIC_SHARE');
+    if (!near(b, want, 1e-9) || !near(smooth(T.GOLD_LEVELS, +L) - b, v[3] - want, 1e-9)) bad('R17', `Lv ${L}: a Prestige building's split is not ${[...v.slice(0, 3), r3(v[3] - want)].join(' / ')} + its unique bonus ${r3(want)} (gold levels ${r3(smooth(T.GOLD_LEVELS, +L) - b)}, bonus ${r3(b)})`, 'GOLD_LEVELS, P.prestige.bonusEff'); }
+  for (const L of [11, 16, 21]) if (!near(smooth(T.RELICS, L), smooth(T.RELIC_SHARE, L), 1e-9)) bad('R72', `Lv ${L}: the held relic does not carry the relics' share (D-1237)`, 'RELICS, RELIC_SHARE');
   // R18: toggles
-  if (!eqJ(T.TOGGLE_NET, [0.25, 0.375, 0.5]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 37.5 / 50%, shown twice (D-1238)', 'TOGGLE_NET, TOGGLE_SHOWN');
+  if (!eqJ(T.TOGGLE_NET, [0.25, 0.35, 0.45]) || T.TOGGLE_SHOWN !== 2) bad('R18', 'a toggle step is not net 25 / 35 / 45%, shown twice (the designer\'s, D-1103 point 1348)', 'TOGGLE_NET, TOGGLE_SHOWN');
   // R19 (D-1103 point 591, the designer: "it is okay forlower tier goods to fill higher tier ones"; the DEFAULT toggles ruled, point 596):
   // a toggle draws a good of its own tier or lower
   for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
   // R20: gold levels
-  if (lerp(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 4 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, four by Lv 21', 'GOLD_LEVELS');
+  if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 5.5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, 55% by Lv 21 (the designer\'s 30 + the freed 25, D-1103 point 1348)', 'GOLD_LEVELS');
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0
-  if (presBonus(16, HALF) !== 0 || LEVELS.some(L => lerp(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
+  if (presBonus(16, HALF) !== 0 || LEVELS.some(L => smooth(T.GOLD_LEVELS, L) - presBonus(L, HALF) < -1e-9)) bad('R20', `a Prestige building's gold levels: T4 only, ${r2(T.GOLD_LEVELS[T.MAX_LEVEL] - HALF)} by Lv ${T.MAX_LEVEL} (the unique bonus's ${HALF} out of the ${T.GOLD_LEVELS[T.MAX_LEVEL]})`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // R21: the split has no trait source
   for (const s of D.eff.split) if (Object.keys(s).some(k => /trait/i.test(k))) bad('R21', `Lv ${s.L}: a trait in the split`, 'derive.mjs');
   // R22: 4★ workers carry skill = level to Lv 16-17; Lv 21 needs 5★
@@ -109,14 +109,17 @@ export function checkRules(D, C, ops) {
   for (const w of [...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]]) if (w.L < T.MAX_LEVEL && !(w.buys > 0)) bad('R29', `Lv ${w.L}: nothing bought`, 'the walkthrough');
   // R30, R31: X1 at the Lv 3 row with the squad in; X_t
   { const r = row(T.TIER_MID[0]), x1 = (r.mGoodsRow - r.dM) / r.m / mo.drawnAtMid;
-    if (mo.drawnAtMid !== 4 || !near(mo.inc[0], x1)) bad('R30', `X1 ${r2(mo.inc[0])}, the rule's ${r2(x1)} (the Lv 3 row's Morale goods a merc / ${mo.drawnAtMid})`, 'the Lv 3 row');
-    mo.inc.forEach((x, i) => { if (!near(x, mo.inc[0] * P(T.TIER_MID[i]) / P(T.TIER_MID[0])) || (i && x < mo.inc[i - 1])) bad('R31', `X${i + 1} ${r2(x)} is not X1 x P(mid) / P(Lv 3)`, 'the item sizes'); }); }
+    const one = (row(T.MAX_LEVEL).goodsMerc - mo.placeShare[T.MAX_LEVEL - 1]) / mo.options[3].goods; if (!near(mo.inc[0], one)) bad('R30', `X1 ${r2(mo.inc[0])}, not the one size ${r3(one)} (D-1103 point 1348; the Lv 3 row gives ${r2(x1)}, the T1 leeway)`, 'derive.mjs mo.inc');
+    // R31, R36 (D-1103 point 1348): every item one size, a merc's Lv 21 Morale goods over every item; at Lv 21 a merc's Morale goods hold every item; the items on never fall
+    { const one = (row(T.MAX_LEVEL).goodsMerc - mo.placeShare[T.MAX_LEVEL - 1]) / mo.options[3].goods; if (mo.inc.some(x => !near(x, one))) bad('R31', `the item sizes ${mo.inc.join(' / ')} are not all a merc's Lv 21 Morale less the Morale places' share, over every item, ${r3(one)}`, 'derive.mjs mo.inc');
+      const full = mo.options[3].goods * mo.inc[3], g21 = row(T.MAX_LEVEL).goodsMerc - mo.placeShare[T.MAX_LEVEL - 1]; if (g21 + 1e-9 < full) bad('R36', `Lv ${T.MAX_LEVEL}: a merc's Morale goods ${r2(g21)} hold ${r2(g21 / mo.inc[3])} of the ${mo.options[3].goods} items (${r2(full)} WP)`, 'the table');
+      D.needsOn.forEach((n, i) => { if (i && n.reduce((a, x) => a + x, 0) < D.needsOn[i - 1].reduce((a, x) => a + x, 0) - 1e-9) bad('R36', `Lv ${i + 1}: fewer items on than Lv ${i}`, 'the table'); }); } }
   // R32: the engine draws each spending level's whole size
   if (!eqJ(W('morale.levelWp'), mo.inc.map(x => Math.round(x * 1000) / 1000))) bad('R32', 'morale.levelWp is not the item sizes', 'balance-apply');
   // R33: a tier's options count every lower good once (raised to it) and its own
   mo.options.forEach((o, i) => { const own = mo.options.slice(0, i + 1).reduce((a, x) => a + x.own, 0); if (o.goods !== own) bad('R33', `T${i + 1}: ${o.goods} goods options, the tiers' own sum to ${own}`, 'derive.mjs options'); });
   // R34: what a merc gets past T1 reads the Morale goods with the squad in
-  for (const r of D.rows) if (r.tier > 1 && r.L !== T.TIER_START[1] && !near(mo.gets[r.L - 1], r.staffMerc + r.goodsMerc * mo.cover[r.L - 1] - mo.unmetAt[r.L - 1])) bad('R34', `Lv ${r.L}: a merc's Morale is not the row's`, 'derive.mjs gets');
+  for (const r of D.rows) if (r.tier > 1 && !near(mo.gets[r.L - 1], r.staffMerc + (r.goodsMerc + (r.tier === 2 ? D.carryDraw : 0)) * mo.cover[r.L - 1] - mo.unmetAt[r.L - 1])) bad('R34', `Lv ${r.L}: a merc's Morale is not the row's`, 'derive.mjs gets');
   // R35: the progress and the quest surplus only rise (flat at the cap)
   for (let L = 2; L <= T.MAX_LEVEL; L++) { const a = row(L - 1), b = row(L);
     if (b.progress < a.progress - 1e-9) bad('R35', `Lv ${L}: the progress ${r2(b.progress)} falls under Lv ${L - 1}'s ${r2(a.progress)}`, 'the quest rows');
@@ -125,18 +128,19 @@ export function checkRules(D, C, ops) {
   // on 5 T1 goods of the 7 needs' (its Morale less the leeway: the T1 items the Lv 7 threshold asks); and Quarters' per-merc picks (point
   // 540: optional extras) are not among the options the thresholds read (Quarters' items are its fixed goods, one a tier)
   { const ask = Math.ceil((mo.forLevel[T.TIER_START[1]] - 1e-9) / (T.POINTS_PER_WP * mo.inc[0])), opts = mo.options[0].goods;
-    if (ask !== 5 || opts !== Object.keys(C.needs).length) bad('R36', `T1: the Lv ${T.TIER_START[1]} threshold asks ${ask} T1 goods of ${opts}, the designer's 5 of 7`, 'WALK_ORDER');
+    // point 1350, the designer: "yes lets keep 10/14" (5/7 of the two T1 items a need)
+    const want = C.proposed ? T.T1_ASK : 5; if (ask !== want || opts !== (C.proposed ? 2 : 1) * Object.keys(C.needs).length) bad('R36', `T1: the Lv ${T.TIER_START[1]} threshold asks ${ask} goods' Morale (one size, any tier) of T1's ${opts}, the designer's ${want} of ${(C.proposed ? 2 : 1) * Object.keys(C.needs).length}`, 'the thresholds (R34)');
     // D-1103 point 982 (the designer: "isnt it a need building now?"): Quarters' fixed goods are one at T1 and two at T2-T4 (candles, books
     // and mail beside the furniture), need items like every need's; a merc's own pick is never one of them, so the picks stay outside
     const q = C.needs.Quarters ?? [], pool = new Set(Object.values(C.quarters?.pools ?? {}).flat());
-    if ([1, 2, 3, 4].some(t => q.filter(i => i.tier === t).length !== (t === 1 ? 1 : 2)) || q.some(i => i.goods.some(g => pool.has(g)))) bad('R36', `Quarters has ${q.length} items, not its fixed goods (1 at T1, 2 a tier after, none from the picks' pools)`, 'the content (ledger needs.Quarters)'); }
+    if ([1, 2, 3, 4].some(t => q.filter(i => i.tier === t).length !== (t === 2 && C.proposed ? 1 : t === 1 && !C.proposed ? 1 : 2)) /* point 1349 (proposed): 2 / 1 / 2 / 2 */ || q.some(i => i.goods.some(g => pool.has(g)))) bad('R36', `Quarters has ${q.length} items, not its fixed goods (${C.proposed ? '2 / 1 / 2 / 2 at T1-T4, point 1349' : '1 at T1, 2 a tier after'}; was: 1 at T1, 2 a tier after, none from the picks' pools)`, 'the content (ledger needs.Quarters)'); }
   // R37 (also derive.mjs): the thrall's U has the squad's goods in
   for (const r of D.rows) if (!near(th.U[r.L - 1], r.goodsMerc + r.staffMerc)) bad('R37', `Lv ${r.L}: a thrall's U is not the merc's Morale goods and service`, 'derive.mjs thralls');
   if (T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 1 master : 4 thralls (D-1060)', 'THRALLS_PER_MASTER');
   // R37 (D-1103 point 1269): the share is derived, never set: the lowest parity at Lv 11 / 16 / 21, rounded down to the hundredth (point 1337)
   if (th.z !== Math.floor(Math.min(...T.TIER_PEAK.slice(1).map(L => th.company[L - 1].parity)) * 100 + 1e-9) / 100) bad('R37', `the thrall share ${th.z} is not the lowest parity rounded down to the hundredth`, 'derive.mjs thralls');
   // R38: the dread items, the mercs' formula
-  th.inc.forEach((x, i) => { if (!near(x, (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R38', `Y${i + 1} is not the mercs' formula`, 'the dread sizes'); });
+  { const y = th.goods[T.MAX_LEVEL - 1] / th.options[3].goods; th.inc.forEach((x, i) => { if (!near(x, y) || !(x > 0)) bad('R38', `Y${i + 1} is not a thrall's Lv 21 dread goods over every dread option`, 'the dread sizes'); }); }
   // R39: Defiance and Control
   if (W('captives.controlPerWp') !== 4) bad('R39', 'Control is not 4 x the masters\' WP', 'THRALLS_PER_MASTER');
   // R42: the quest budget. The pack's items in merc WP, computed apart from quest()
@@ -286,9 +290,9 @@ export function checkRules(D, C, ops) {
   // D-1161 (D-1103 point 648: "actually lets just use 10 for good number."; "the above table should finish as 36."): 10 by Lv 4, then the
   // row + 1, 36 at Lv 21 (Lv 17-20 smoothed from Lv 16's), whole and never falling
   const lr = D.prestige.limitRow;
-  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 1 || T.MANPOWER_LIMIT_TOP !== 36 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 36) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
-  lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < row(i + 1).m + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
-  for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < row(L).m + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
+  if (!eqJ(T.MANPOWER_LIMIT, { 1: 5, 2: 6, 3: 7, 4: 10 }) || T.MANPOWER_LIMIT_OVER !== 0 || T.MANPOWER_LIMIT_TOP !== 38 || D.prestige.manpowerBase !== 5 || lr.at(-1) !== 38) bad('R77', `the limit starts at ${D.prestige.manpowerBase}, ${lr.at(-1)} at Lv 21`, 'MANPOWER_LIMIT'); // D-1103 point 1052: +1 a rung, so 10 comes at ◆47, not by Lv 4
+  lr.forEach((x, i) => { if (x !== Math.round(x) || (i && x < lr[i - 1]) || (i >= 4 && x < Math.round(row(i + 1).m) + T.MANPOWER_LIMIT_OVER)) bad('R77', `Lv ${i + 1}: the limit row is ${x} (whole, never falling, at least the row + ${T.MANPOWER_LIMIT_OVER})`, 'MANPOWER_LIMIT_TOP'); });
+  for (let L = 5; L <= T.MAX_LEVEL; L++) if (D.prestige.limitAt[L - 1] + 1e-9 < Math.round(row(L).m) + T.MANPOWER_LIMIT_OVER) bad('R77', `Lv ${L}: the rungs paid by its reach give ${D.prestige.limitAt[L - 1]} manpower, the row + ${T.MANPOWER_LIMIT_OVER} is ${row(L).m + T.MANPOWER_LIMIT_OVER}`, 'RUNG_WEEKS');
   // R121 (D-1103 point 930: "dorm prices go progressively up instead of on ladders"; D-1161: "thrall rooms should be the same"): room k at the
   // key table's price at the first level whose manpower row passes the beds it adds to, so each room costs more than the one before
   { const H = C.P.base.housing, cap = H.beds * H.band * 4, w = ops.find(o => o.path === 'base.cost.room')?.value ?? [];
@@ -351,15 +355,15 @@ export function checkRules(D, C, ops) {
     for (const a of F.atRow) if (a.perWeek + 1e-9 < a.freeUpkeep) bad('R107', `Lv ${a.L}: one faction's deals pay ${r2(a.perWeek)} WP of favour a week, under the free lane's ${r2(a.freeUpkeep)}`, 'P.factionDeals'); }
   // R108 (D-1103 point 368, D-1128): the T5 upgrade is postgame, outside the table: no purchase counts it, and the split has no T5 source
   if (D.buys.some(b => /T5/.test(b.what))) bad('R108', 'a T5 upgrade is counted as a purchase', 'derive.mjs the purchases');
-  // R124, the designer's law (D-1103 point 980): "morale should still take the same amt of WP to fulfill". (a) The item sizes are the law's
-  // (LAW1_LEVEL_WP, HEAD's when it was given) and come from the rows alone (R30, R31); (b) every need and dread item draws its size in WP
+  // R124, the designer's law (D-1103 point 980): "morale should still take the same amt of WP to fulfill". (a) The item sizes are the
+  // completeness's (R31, R36) and the need goods' units (R79); (b) every need and dread item draws its size in WP
   // whatever its good's unit; (c) a row's Morale WP moves only by the Dormitory toggles' share (point 982): less their Morale (their goods,
   // dGoods) it is the producers' and the squad's goods less the Prestige toggles', plus the Morale staff at E - toggles, less decay's half
   { const X = W('morale.levelWp') ?? D.morale.inc, Yd = W('morale.dreadLevelWp') ?? D.thralls.inc, wv = g => Math.round(D.goods[g].value * 1000) / 1000;
-    mo.inc.forEach((x, i) => { if (Math.abs(Math.round(x * 1000) / 1000 - T.LAW1_LEVEL_WP[i]) > 1e-9 || !near(x, mo.inc[0] * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R124', `X${i + 1} ${r3(x)}, the law's ${T.LAW1_LEVEL_WP[i]}`, 'R30, R31 (the law: LAW1_LEVEL_WP)'); });
+    if (mo.unit.some((x, i) => x !== mo.inc[i])) bad('R124', 'a need good\'s unit is not its tier\'s item size', 'R79');
     for (const [tab, sizes] of [[C.needs, X], [C.dreads, Yd]]) for (const it of Object.values(tab).flat()) for (const g of it.goods) {
       const units = sizes[it.tier - 1] / wv(g); if (Math.abs(units * wv(g) - sizes[it.tier - 1]) > 1e-9) bad('R124', `${it.label}: draws ${r3(units * wv(g))} WP, not its size ${sizes[it.tier - 1]}`, 'the unit rule (R79)'); }
-    for (const r of D.rows.filter(x => x.tier > 1)) { const without = (r.producers + r.squad) * r.p - r.pGoods + r.mStaff * r.base * (1 + r.eff - r.tog) - r.dM;
+    for (const r of D.rows.filter(x => x.tier > 1)) { const without = (r.producers + r.sqWork) * r.p - r.pGoods + r.mStaff * r.base * (1 + r.eff - r.tog) - r.dM;
       if (!near(r.morale - r.dGoods, without)) bad('R124', `Lv ${r.L}: the Morale ${r2(r.morale)} moves by more than the Dormitory toggles' ${r2(r.dGoods)}`, 'keyRow'); } }
   // R125, the designer's law (D-1103 point 980): "we want roughly even workers at the production buildings at T4": at the Lv 21 row every
   // production building's places (R10) sit inside LAW2_BAND.each, the Tailor inside LAW2_BAND.Tailor (the band Claude's, to confirm)

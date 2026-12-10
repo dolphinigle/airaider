@@ -40,7 +40,8 @@ function render(text) {
       i += 2;
       while (i < L.length && /^\|/.test(L[i])) rows.push(cells(L[i++]));
       const num = head.map((_, k) => rows.length && rows.every(r => /^[-+−]?[\d.,]+\s*(%|x|★)?$|^$/.test(r[k] ?? '')));
-      out.push(`<div class="scroll"><table><thead><tr>${head.map((c, k) => `<th${num[k] ? ' class="n"' : ''}>${inline(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map((c, k) => `<td${num[k] ? ' class="n"' : ''}>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
+      const lvCol = /^(Lv|Level)$/.test(head[0]); // the macro levels (the designer: "do highlithg the level 1, 6, 11, 16, 21 row")
+      out.push(`<div class="scroll"><table><thead><tr>${head.map((c, k) => `<th${num[k] ? ' class="n"' : ''}>${inline(c)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr${lvCol && [1, 6, 11, 16, 21].includes(+r[0]) && /^\d+$/.test(r[0]) ? ' class="peak"' : ''}>${r.map((c, k) => `<td${num[k] ? ' class="n"' : ''}>${inline(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`);
       continue;
     }
     if (/^\s*([-*]|\d+\.) /.test(l)) {
@@ -91,7 +92,10 @@ const ruleCount = (S.rules.match(/^\*\*R\d+\. /gm) ?? []).length;
 
 // ------------------------------------------------------------ data for the summary: the key table and the Effectiveness split
 const tableRows = (block) => { const L = block.split('\n').filter(l => /^\|/.test(l)); return L.length < 3 ? [] : [cells(L[0]), ...L.slice(2).map(cells)]; };
-const keyT = tableRows(S.table), H = keyT[0] ?? [], col = name => H.findIndex(h => h.startsWith(name));
+// section 4 holds two tables (the key rows, then what is computed from them): joined row by row on the level
+const tablesIn = text => { const out = [[]]; for (const l of text.split('\n')) { if (/^\|/.test(l)) out[out.length - 1].push(l); else if (out[out.length - 1].length) out.push([]); } return out.filter(b => b.length).map(b => tableRows(b.join('\n'))).filter(t => t.length); };
+const [kt = [], dt = []] = tablesIn(S.table);
+const keyT = kt.map((r, i) => [...r, ...(dt[i] ?? []).slice(1)]), H = keyT[0] ?? [], col = name => H.findIndex(h => h.startsWith(name));
 const num = s => parseFloat(String(s).replace(/[^\d.-]/g, ''));
 const key = keyT.slice(1).filter(r => /^\d+$/.test(r[0])).map(r => ({ lv: +r[0], tier: r[1], eff: num(r[col('Effectiveness')]), wp: num(r[col('Merc WP')]), mp: num(r[col('Manpower')]), co: num(r[col('Company WP')]), wk: num(r[col('Week reached')]) }));
 const effBlock = S.derived.split(/^### /m).find(b => b.startsWith('Effectiveness')) ?? '';

@@ -85,6 +85,27 @@ export function convexInt(rows, L) {
   }
   return rows[ks.at(-1)];
 }
+// The designer (2026-12-10): "smoothness: this is prioritized over adhereing specifically to the percentages. what we want is the MACRO
+// effect of those (ie at level 1, 6, 11, 16, 21), the in between are picked to smoothen these". So every row tunable set at the macro
+// levels is read through one smooth curve (a monotone cubic, Fritsch-Carlson: through every knot, no overshoot, its slope continuous at
+// the knots), not a straight line a tier whose slope jumps at each peak; Merc WP's curve runs in log space, so its growth a level is smooth.
+export function smooth(rows, L, log = false) {
+  const xs = Object.keys(rows).map(Number).sort((a, b) => a - b), ys = xs.map(k => (log ? Math.log(rows[k]) : rows[k])), n = xs.length;
+  if (L <= xs[0]) return rows[xs[0]];
+  if (L >= xs[n - 1]) return rows[xs[n - 1]];
+  const d = [], m = [];
+  for (let i = 0; i < n - 1; i++) d.push((ys[i + 1] - ys[i]) / (xs[i + 1] - xs[i]));
+  m[0] = d[0]; m[n - 1] = d[n - 2];
+  for (let i = 1; i < n - 1; i++) m[i] = d[i - 1] * d[i] <= 0 ? 0 : (d[i - 1] + d[i]) / 2;
+  for (let i = 0; i < n - 1; i++) { if (d[i] === 0) { m[i] = m[i + 1] = 0; continue; }
+    const a = m[i] / d[i], b = m[i + 1] / d[i], q = a * a + b * b; if (q > 9) { const t = 3 / Math.sqrt(q); m[i] = t * a * d[i]; m[i + 1] = t * b * d[i]; } }
+  let k = 0; while (k < n - 2 && L > xs[k + 1]) k++;
+  const h = xs[k + 1] - xs[k], t = (L - xs[k]) / h, t2 = t * t, t3 = t2 * t;
+  const y = (2 * t3 - 3 * t2 + 1) * ys[k] + (t3 - 2 * t2 + t) * h * m[k] + (-2 * t3 + 3 * t2) * ys[k + 1] + (t3 - t2) * h * m[k + 1];
+  return log ? Math.exp(y) : y;
+}
+/** whole people on the smooth curve (manpower, the walkthrough's Morale workers): rounded, never falling */
+export function smoothInt(rows, L) { let v = 0; for (let k = 1; k <= L; k++) v = Math.max(v, Math.round(smooth(rows, k) + 1e-9)); return v; }
 /** D-1057: the greatest convex minorant of v[1..] (v[1] = 0, Lv 1), floored, its steps never shrinking (each value lowered only). */
 function convexMinorant(v) {
   const pts = v.map((y, L) => [L, y]).slice(1), hull = [];
@@ -95,17 +116,20 @@ function convexMinorant(v) {
   return f;
 }
 export const BASE = L => 1 + T.INCREMENT * (L - 1);
-export const EFF = L => lerp(T.EFF, L);
+// Effectiveness on the smooth curve through the macro rows' targets; Merc WP what it gives
+export const EFF = L => smooth(T.EFF, L);
 export const P = L => BASE(L) * (1 + EFF(L));
+// the squad's size reads the row's manpower (R9: easy 2 once it holds SQUAD_MANPOWER)
+Object.defineProperty(T, 'manAt', { value: L => smoothInt(T.MANPOWER, L), enumerable: false }); // a helper, not a tunable
 // D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
 // table and make note of it", then "the 15% addition is only added for T4 in the core balancing table -- subtract it from the "repeatable
 // upgrade" contribution"): a Prestige building's unique bonus (up to P.prestige.bonusEff Effectiveness) counts half in the split, T4 only,
 // ramped as the gold levels row is (none at Lv 16, the whole at Lv 21), and comes out of the Prestige buildings' gold levels, so their
 // row's Effectiveness (EFF) holds. Production buildings keep GOLD_LEVELS whole (the bonus is the Prestige buildings' only).
 let PBH = 0; // half of P.prestige.bonusEff, set by derive()
-export const presBonus = (L, half = PBH) => (lerp(T.GOLD_LEVELS, L) / T.GOLD_LEVELS[T.MAX_LEVEL]) * half;
+export const presBonus = (L, half = PBH) => (smooth(T.GOLD_LEVELS, L) / T.GOLD_LEVELS[T.MAX_LEVEL]) * half;
 // its tier steps (D-1179: no building holds a relic, so D-1069's relic slot is gone, R73 retired); no toggles, no gold levels
-export const ARSENAL_E = L => 1 + lerp(T.STEPS, L);
+export const ARSENAL_E = L => 1 + smooth(T.STEPS, L);
 
 // the engine's quest rules the table models (D-1055; read from params.ts by derive(), absent: none): the card's level offset, the fights
 // (a loss keeps the gold banked so far)
@@ -188,15 +212,18 @@ export const weeklyQuest = L => Object.keys(T.QUEST).filter(d => tierOf(L) >= T.
 
 // ------------------------------------------------------------ 1. the key table
 function keyRow(L) {
-  const tier = tierOf(L), m = convexInt(T.MANPOWER, L), base = BASE(L), eff = EFF(L), p = P(L), tog = lerp(T.TOGGLES, L);
+  const tier = tierOf(L), m = smooth(T.MANPOWER, L), base = BASE(L), eff = EFF(L), p = P(L), tog = smooth(T.TOGGLES, L);
   // whole people. The Morale staff: the odd hires late in a span (D-1049's lag, D-1057). The Prestige staff (E-0383, principle 12: "we use
   // 1, 6, 11, 16, 21 to guide first, THEN smooth it over all the other levels"): set at the jump levels, smoothed linearly between them,
   // so the Prestige held follows the purchases a tier buys and the hold read at the peaks (R40) waits little mid-tier. D-1101 point 5
   // (the designer: "option 1 is fine."): not rounded to whole mercs (an average on paper), so Prestige held climbs evenly level to level
   // and the rungs priced on it pay a rung every RUNG_WEEKS (whole Librarians made it climb in lumps: +38 Lv 8 -> 9, +130 Lv 9 -> 10)
   // R9 (D-1105): the squad column is the weekly quest's squad (all the gold-gaining work): easy 2, medium and harder 3
-  const wq = weeklyQuest(L), squad = wq.n, mStaff = convexInt(T.MORALE_STAFF, L), pStaff = lerp(T.PRESTIGE_STAFF, L),
-    producers = m - squad - mStaff - pStaff;
+  // D-1103 point 1348: the row's people are the limit; its free units (FREE, the squad among them by SQUAD_IN_FREE) consume and make nothing;
+  // the Morale staff are producers (MORALE_STAFF 0)
+  const wq = weeklyQuest(L), squad = wq.n, mStaff = convexInt(T.MORALE_STAFF, L), pStaff = smooth(T.PRESTIGE_STAFF, L),
+    free = smooth(T.FREE, L), sqFree = squad * smooth(T.SQUAD_IN_FREE, L), sqWork = squad - sqFree,
+    producers = m - free - sqWork - mStaff - pStaff;
   // Morale buildings have no toggles: the row less the toggles' share (R12). The Dormitory's do since D-1103 point 982: its staff (the
   // Morale staff's even share, TOGGLED_MORALE of them) runs at the full row, shows twice its toggles' net (R18) and draws base x tog of goods
   const mEff = eff - tog, dStaff = mStaff * TOGGLED_MORALE, dGoods = dStaff * base * tog;
@@ -207,7 +234,7 @@ function keyRow(L) {
   // R1 (the designer: "the production is merc WP all summed up. doesnt matter what the merc does, quest etc."; D-1100 point 10): production
   // is every merc's WP, the squad's included, the Morale staff at the Effectiveness they work at (R12, D-1100 point 19), the Dormitory's
   // at the full row's net (its service less its toggles' goods)
-  const production = (m - mStaff) * p + mStaff * base * (1 + mEff) + dGoods;
+  const production = (m - free - mStaff) * p + mStaff * base * (1 + mEff) + dGoods; // point 1348: the free units make nothing
   // side incomes: SIDE_PEG of the weekly quest's surplus over its 1x part (R45, R46; D-1058): "for now peg side income to be half or a third
   // of quest surplus", "side income should NEVER exceed quest surplus"
   const side = L >= T.WALK_OFFICE ? T.SIDE_PEG * Math.max(0, wq.expected) : 0,
@@ -229,12 +256,12 @@ function keyRow(L) {
   // service; Prestige what its staff and toggles make (R7). R5 (D-1100 point 13, the designer: "it comes from both? 1% from morale 1% frmo
   // prestige???"): the stock's decay, the mean of the goods and perishable rates over the Warehouse's Effectiveness, comes half from Morale
   // and half from Prestige
-  const mGoods = (producers + squad) * p - pGoods - dGoods; // the Dormitory's toggles' goods come out of the producers' too (point 982)
+  const mGoods = (producers + sqWork) * p - pGoods - dGoods; // point 1348: the squad's working share // the Dormitory's toggles' goods come out of the producers' too (point 982)
   const dRate = DEC ? DEC(L) : 0, decay = dRate * production;
   const dP = Math.min(decay / 2, pStaffWp + pGoods), dM = decay - dP; // the Prestige half, never more than Prestige makes (Lv 1 has none)
   const morale = mGoods + mStaffWp - dM, prestige = pStaffWp + pGoods - dP, company = production;
   const needMult = ((T.PROGRESS_SHARE / (1 + T.SIDE_PEG)) * company + wq.oneX) / (wq.odds * wq.oneX);
-  return { L, tier, m, mRaw: lerp(T.MANPOWER, L), base, eff, p, tog, gap: L === 1 ? 0 : p - P(L - 1), squad, mStaff, dStaff, dGoods, pStaff, pBonus, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, prestigeMade: pStaffWp + pGoods, mGoods, mGoodsRow: mGoods, moraleRow: morale, morale, company, production,
+  return { L, tier, m, mRaw: smooth(T.MANPOWER, L), base, eff, p, tog, gap: L === 1 ? 0 : p - P(L - 1), squad, free, sqFree, sqWork, mStaff, dStaff, dGoods, pStaff, pBonus, producers, mEff, mStaffWp, pStaffWp, pGoods, prestige, prestigeMade: pStaffWp + pGoods, mGoods, mGoodsRow: mGoods, moraleRow: morale, morale, company, production,
     goodsOver, mk, share: morale / company, pShare: prestige / company, decay, dM, dP, dShare: decay / company, sShare: 0, surplus: 0, moraleMerc: morale / m, goodsMerc: (mGoods - dM) / m, staffMerc: mStaffWp / m, wq, side, progress, qMat, qGot, stall, stallGoods, stallOverhead, homeBuild, per, price: progress / per, needMult, inKind: K, spendable: S };
 }
 
@@ -426,20 +453,61 @@ function deriveOnce(C) {
   // D-1048: an item at spending level t draws X_t, the T1 item scaled by the merc WP at the tiers' middle rows (a merc at a higher level
   // spends more a week, and a higher-tier item never draws less than a lower one): X_t = X1 x P(mid_t) / P(mid_1). The engine reads
   // morale.levelWp[t - 1] as the whole draw at spending level t (not slices). A tier's full set = its options at X_t.
-  mo.inc = T.TIER_MID.map(L => (mo.t1Made / mo.drawnAtMid) * (P(L) / P(T.TIER_MID[0])));
-  // a tier's full set (R33, R123, D-1103 point 974): its own items at its size, every lower item raised to the size one tier below
-  const fullSet = (opts, inc) => opts.map((o, i) => inc[i] * (o.own + o.rooms) + (i ? inc[i - 1] * (o.goods - o.own) : 0));
+  // D-1103 point 1348 (the designer's target completeness restored, 2026-11-18: "how much of maximum if we do all the previous tier morale
+  // stuffs we need to complete to advance to next tier"; 2026-12-10: "Yes wtf the core table is missing morale completeness????"): X1 as
+  // above (the T1 walkthrough, 5 of the 7 at its peak, point 607); from T2 a tier's item X_t = (a merc's Morale goods at the tier's peak - every
+  // lower tier's items all on at their own sizes) / (COMPLETENESS_t x the tier's own items). Replaces D-1048's X1 x P(mid_t) / P(mid_1), which
+  // grew an item with production (0.379 / 1.239 / 2.664 / 5.513) and left 3 / 1.5 / 1.1 new items a merc over T2 / T3 / T4.
+  // (point 1348, the designer: "100% only for t1. For the others just put at 90%. So 90% and 75%", "21 is 100% on all"): at tier t's
+  // peak each lower tier at T.COMPLETENESS.lower[t - 1] (T1 1, T2-T3 0.9; all 1 at T4), the tier's own at T.COMPLETENESS.own (0.75; T4 1)
+  const CP = T.COMPLETENESS;
+  mo.sizeBy = (goodsAt, opts, x1) => { const x = [x1];
+    for (const t of [2, 3, 4]) { const low = sum([...Array(t - 1).keys()].map(u => CP.lower[t - 1][u] * opts[u].own * x[u]));
+      x.push((goodsAt(T.TIER_PEAK[t - 1]) - low) / (CP.own[t - 1] * opts[t - 1].own)); }
+    return x; };
+  D.needTable = C.needs;
+  // point 1348 ("Morale completeness still incorrect. It should have the morale worket share too", "A morale worker effect on morale/terror
+  // should be exactly (worker wp) / manpower"): the Morale workers are producers whose goods is Morale, a worker's WP / manpower a head; the
+  // walkthrough staffs WALK_MORALE_STAFF of the places (all at Lv 21). One goods size: a merc's Lv 21 Morale less every place's share, over
+  // every need item, so Lv 21 holds every item and every worker
+  mo.staffN = rows.map(r => smooth(T.WALK_MORALE_STAFF, r.L)); // an average on paper, like the Prestige staff (D-1101 point 5)
+  mo.staffShare = rows.map((r, i) => (mo.staffN[i] * r.p) / r.m); // the walkthrough's workers' Morale a head (WP)
+  mo.placeShare = rows.map(r => (D.moralePlaces * r.p) / r.m);      // every Morale place staffed
+  mo.inc = [1, 2, 3, 4].map(() => (row(T.MAX_LEVEL).goodsMerc - mo.placeShare[T.MAX_LEVEL - 1]) / mo.options[3].goods);
+  // D-1103 points 1350, 1354 (the designer: "the DELTA should never decrease"; "morale worker why is this a thing again??? didnt i say morale
+  // worker just computed as "goods"????"): a merc's Morale is ONE quantity, its goods a week with the Morale workers counted as goods (a
+  // worker's WP / manpower a head, principle 17), and that is the sequence whose step never shrinks. At T1 it runs from Lv 1's T1_GOODS to
+  // Lv 6's row (its Morale room), the step linear and its last one Lv 7's; from T2 it is the row's. The walkthrough's workers are
+  // WALK_MORALE_STAFF on the smooth curve (none at T1): how much of the goods is workers is the player's pick, never a filler
+  if (C.proposed) { const Xi = mo.inc[0], t1 = LEVELS.filter(L => tierOf(L) === 1), L6 = t1.at(-1), room = L => { const r = row(L); return (r.company - r.prestige - r.decay) / r.m / Xi; };
+    const g1 = T.T1_GOODS[1], g6 = room(L6), dLast = row(L6 + 1).goodsMerc / Xi - g6, n = L6 - 1, dFirst = (2 * (g6 - g1)) / n - dLast;
+    mo.t1Draw = [g1]; for (let j = 1; j <= n; j++) mo.t1Draw.push(mo.t1Draw.at(-1) + dFirst + ((dLast - dFirst) * (j - 1)) / Math.max(1, n - 1)); }
+  // the items on at tier t for a merc's Morale goods g, filled tier by tier: each lower tier's all at its own size first (R36)
+  mo.fill = (g, t) => { const n = [0, 0, 0, 0]; let left = g;
+    for (let u = 1; u <= t; u++) { const x = Math.max(0, Math.min(u < t ? CP.lower[t - 1][u - 1] * mo.options[u - 1].own : Infinity, left / mo.inc[u - 1])); n[u - 1] = x; left -= x * mo.inc[u - 1]; }
+    return n; };
+  // a need good's unit (R79, point 980: "need goods keep their consumption units"): one merc-week of its tier's item, the one size (R31)
+  mo.unit = mo.inc;
+  // a tier's full set (R33): every item to the tier, each at its own size (point 1348: a [+] serving adds its own size again, R123, an extra)
+  const fullSet = (opts, inc) => opts.map((o, i) => sum(opts.slice(0, i + 1).map((u, k) => inc[k] * (u.own + u.rooms))));
   mo.max = fullSet(mo.options, mo.inc);
   const X1 = mo.inc[0];
   mo.drawn = LEVELS.map((L, i) => (BASIC - mo.out[i]) * X1);              // a T1 merc's draw a week (items and rations)
+  // D-1103 point 1349 (C.proposed: two T1 items a need): a T1 merc draws T1_GOODS goods, from Lv 3 at most its row's Morale room, Lv 6 its
+  // row's, never over the T1 options; each goods is one T1 item on (no rations, no unmet need on the walkthrough: Food is served from Lv 1)
+  mo.t1Goods = LEVELS.map((L, i) => (row(L).tier === 1 && C.proposed ? mo.t1Draw[i] : 0)); // the goods a T1 merc draws (its items and its workers' worth)
+  // R24 (the designer: "it should "break even" by level 3", "if its still shortfall at level 3 we should rduce the goods"): from Lv 3 a T1
+  // level draws at most its row's Morale room
+  LEVELS.forEach((L, i) => { const r = row(L); if (r.tier === 1 && L >= 3 && C.proposed && mo.t1Goods[i] * X1 > (r.company - r.prestige - r.decay) / r.m + 1e-9) bad('R24', `Lv ${L}: the T1 merc draws ${r2(mo.t1Goods[i])} goods, over its row's ${r2((r.company - r.prestige - r.decay) / r.m / X1)}`, 'T1_GOODS'); });
+  if (C.proposed) LEVELS.forEach((L, i) => { if (row(L).tier === 1) { mo.drawn[i] = mo.t1Goods[i] * X1; mo.outNeeds[i] = []; mo.out[i] = 0; } });
   for (const r of rows) if (r.tier === 1) {                                       // the T1 rows: Morale = the walkthrough's draw; the rest is surplus
     r.made = r.morale; r.morale = r.m * mo.drawn[r.L - 1]; r.mGoods = r.morale; r.moraleMerc = r.goodsMerc = mo.drawn[r.L - 1];
     r.share = r.morale / r.company; r.surplus = r.company - r.morale - r.prestige - r.decay; r.sShare = r.surplus / r.company; // E-0380: decay its own share
-    r.carry = r.surplus; }                                                       // stock carried (D-1054: the quest pays the goods part): under 0 the opening pays, over 0 into T2
+    r.carry = C.proposed ? 0 : r.surplus; }                                      // stock carried (D-1054: the quest pays the goods part): under 0 the opening pays, over 0 into T2 (point 1349: none, T1 draws its row)
   // the home goods = the producers' goods less the Prestige toggles' goods (E-0380: the quest pays no goods, D-1049 gone; the purchases'
   // goods part is the card's material slots and the stall); the home cover is that over the row's Morale goods
   // D-1100 point 10 (R1): the squad's WP is in the Morale budget like a producer's, so the home goods the cover reads are the row's Morale goods
-  mo.homeGoods = rows.map(r => Math.max(0, (r.producers + r.squad) * r.p - r.pGoods - r.dGoods)); // the toggles' goods out (Prestige, the Dormitory, point 982)
+  mo.homeGoods = rows.map(r => Math.max(0, (r.producers + r.sqWork) * r.p - r.pGoods - r.dGoods)); // the toggles' goods out (Prestige, the Dormitory, point 982)
   // T2 on (D-1048, the walkthrough past T1): the company turns on items as its home goods feed them (the T2 walkthrough: the T2 need
   // items, the [+] raising a T1 good to T2), so a merc draws its row's home goods / manpower, never under the T1 basics; the rest of the
   // company's WP (the squad's gold) is the surplus to progress. Gold never buys Morale goods in the row.
@@ -457,7 +525,7 @@ function deriveOnce(C) {
   mo.unmetAt = LEVELS.map((L, i) => sum(mo.outNeeds[i].map(n => T.UNMET_ITEMS[n] ?? 0)) * X1); // the out needs' unmet penalty a merc at L, in WP
   // forLevel[L + 1] = 10 x what a merc at L gets on the walkthrough: staff service + its served items x the home cover, less the unmet
   // Clothing (T1: served items at X1; T2 on: the row's goods a merc), floored so a merc that gets the row reaches it
-  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? mo.served[i] * X1 : r.goodsMerc) * mo.cover[i] - mo.unmetAt[i]);
+  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? (C.proposed ? mo.t1Goods[i] : mo.served[i]) * X1 : r.goodsMerc) * mo.cover[i] - mo.unmetAt[i]);
   mo.gets.forEach((g, i) => { if (!(g > 0)) bad('R34', `Lv ${i + 1}: a merc on the walkthrough gets ${r2(g * 10)} Morale`, 'WALK_ORDER or UNMET_ITEMS'); });
   mo.forLevel = [0, 0, ...LEVELS.slice(1).map(L => Math.floor(T.POINTS_PER_WP * mo.gets[L - 2] + 1e-9))];
   mo.staffService = rows.map(r => r.staffMerc * T.POINTS_PER_WP);
@@ -490,10 +558,11 @@ function deriveOnce(C) {
   th.k = T.THRALLS_PER_MASTER; th.h = C.P.base.thrallHousing; th.mp = 1 + th.k * th.h;
   th.wage = rows.map(r => wageWp(r.L));
   th.U = rows.map(r => r.goodsMerc + r.staffMerc);
-  th.tog = rows.map(r => lerp(T.TOGGLES, r.L));
+  th.tog = rows.map(r => smooth(T.TOGGLES, r.L));
   th.togGoods = rows.map((r, i) => r.base * th.tog[i]); // a master's Torture Chamber toggle goods (D-1069)
-  th.company = rows.map((r, i) => { const M = (r.m - r.squad) / th.mp, N = th.k * M, mercs = r.squad + M, U = th.U[i], w = th.wage[i], W = r.mStaffWp;
-    const supply = (N - r.mStaff - r.pStaff + r.squad) * r.p, masterGoods = M * th.togGoods[i];
+  // point 1348: the same free units in both companies (mercs that consume and make nothing), the squad working its share
+  th.company = rows.map((r, i) => { const pureFree = r.free - r.sqFree, M = (r.m - r.squad - pureFree) / th.mp, N = th.k * M, mercs = r.squad + M + pureFree, U = th.U[i], w = th.wage[i], W = r.mStaffWp;
+    const supply = (N - r.mStaff - r.pStaff + r.sqWork) * r.p, masterGoods = M * th.togGoods[i];
     const parity = (supply - mercs * U + W - r.dM - r.pGoods - r.dGoods - masterGoods - mercs * w + r.m * w) / (N * (U + w));
     return { L: r.L, masters: M, thralls: N, mercs, producers: N - r.mStaff - r.pStaff, supply, masterGoods, parity }; });
   th.parityAt = T.TIER_PEAK.slice(1).map(L => th.company[L - 1].parity);
@@ -504,7 +573,7 @@ function deriveOnce(C) {
   th.T = rows.map((r, i) => th.z * (th.U[i] + th.wage[i]));
   th.T.forEach((t, i) => { if (i && rows[i].tier === rows[i - 1].tier && t < th.T[i - 1] - 1e-9) bad('R37', `Lv ${i + 1}: a thrall's upkeep ${r2(t)} falls under Lv ${i}'s`, 'the staff rows'); });
   // a thrall's share of the staff's service in the thrall company (the weights; the least a thrall gets, so its dread goods are the most)
-  th.service = rows.map((r, i) => { const c = th.company[i]; return (th.z * r.mStaffWp) / Math.max(1, c.mercs + th.z * c.thralls); });
+  th.service = rows.map((r, i) => th.z * mo.staffShare[i]); // point 1348: the walkthrough's Morale workers, z of a merc's share a thrall (the same fraction of its needs)
   th.goods = rows.map((r, i) => th.T[i] - th.service[i]);
   th.goods.forEach((g, i) => { if (!(g > 0)) bad('R37', `Lv ${i + 1}: a thrall's dread goods (its upkeep less the staff's service) are ${r2(g)} WP`, 'MORALE_STAFF'); });
   th.gets = th.T;
@@ -541,12 +610,19 @@ function deriveOnce(C) {
   // (D-1048, D-1053): Y1 = a thrall's dread goods at the T1 middle row / the T1 dread items drawn there (all of them: no out need), and
   // Y_t = Y1 x P(mid_t) / P(mid_1); an item draws Y at the level it is raised to ([+]), its own tier's by default
   th.drawnAtMid = th.options[0].goods;
-  th.inc = T.TIER_MID.map(L => (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * (P(L) / P(T.TIER_MID[0])));
+  // point 1348 (the designer: "Thrall dread items at t3 lowe than t2 makes zero sense????? Isnt theyre pegged to mercs??"): the mercs'
+  // completeness exactly, T1 included: Y1 = a thrall's dread goods at the T1 peak / the mercs' T1 share there (5 of 7) of its T1 options,
+  // then Y_t as X_t. (Y1 from the Lv 3 row over all six T1 options had made T1 dread items small, 0.202 against a merc's 0.379, so T2's
+  // took 73% of a thrall's goods at Lv 11, a merc's T2 53%, and T2's 90% then left T3 less: Y 0.202 / 0.363 / 0.292)
+  th.t1Share = mo.served[T.TIER_PEAK[0] - 1] / mo.options[0].own;
+  // point 1348 (all items one size): a dread item is a thrall's dread goods at Lv 21 over every dread option, so a thrall holds them all at
+  // Lv 21 as a merc holds its 67 (pegged: a thrall's goods are about 0.8 of a merc's, over 42 options against 67)
+  th.inc = [1, 2, 3, 4].map(() => th.goods[T.MAX_LEVEL - 1] / th.options[3].goods); // a thrall's Lv 21 dread goods (its upkeep less the workers' z share, th.service) over every dread option
   th.max = fullSet(th.options, th.inc); // R123: the dread buildings' servings move a tier later too
   // a thrall's draw against the merc's per-option draw at the peak (a merc's Morale goods there / its options): D-1064 said "about 0.67 / 1.06 / 1.23 / 1.33"
   th.vsMerc = T.TIER_PEAK.map((L, i) => th.inc[i] / (row(L).goodsMerc / (mo.options[i].goods + mo.options[i].rooms)));
   // the room every dread option of the row's tier holds (all on at that tier's size): T at every row of the tier must fit
-  th.room = th.options.map((o, i) => th.inc[i] * o.own + (i ? th.inc[i - 1] * (o.goods - o.own) : 0)); // R123
+  th.room = th.max; // point 1348: every dread option to the tier at its own size
   // the room check on the rows thralls live on: the thrall buildings' build tier (T1 since D-1170), but from T2 (below)
   // D-1103 point 1276 (the designer, on section 6 point 40: "eh its fine, T1 usually thrall is very few / non existant"): the room check reads
   // from T2, the first tier a company holds thralls in number
@@ -621,10 +697,12 @@ function deriveOnce(C) {
     for (const [i, sh] of sp.ins) { if (flow) (flow[i] ??= {})[g] = (flow[i][g] ?? 0) + wp * sh; spreadWp(at, flow, i, wp * sh, written, depth + 1); } };
   const chainAt = (L, written = false) => { const at = {}, flow = {}, r = row(L), t = r.tier, M = x => mo.drawn[x - 1];
     const spread = (g, wp) => spreadWp(at, flow, g, wp, written);
-    const shares = [1, 2, 3, 4].filter(s => s <= t).map(s => ({ s, wp: (s === t ? M(L) : M(T.TIER_PEAK[s - 1])) - (s > 1 ? M(T.TIER_PEAK[s - 2]) : 0) }));
+    // D-1103 point 1348: the composition is the completeness's (D.needsOn): tier s's items on at their own size, even over its own options
+    // (T1: the basic needs while the walkthrough serves only them, all seven of its goods from T2)
+    const on = t === 1 ? [1, 0, 0, 0] : mo.fill(r.goodsMerc - mo.staffShare[L - 1], t), shares = [1, 2, 3, 4].filter(s => s <= t).map(s => ({ s, wp: on[s - 1] * mo.inc[s - 1] }));
     const tot = sum(shares.map(x => x.wp));
-    for (const { s, wp } of shares) { const gs = s === 1 ? basics : needItemsAll.filter(i => i.tier === s).map(i => i.goods[0]);
-      for (const g of gs) spread(g, (r.mGoods * wp) / tot / gs.length); }
+    for (const { s, wp } of shares) { const gs = s === 1 && t === 1 ? basics : needItemsAll.filter(i => i.tier === s && i.goods.length).map(i => i.goods[0]);
+      for (const g of gs) spread(g, ((r.mGoods - mo.staffN[L - 1] * r.p) * wp) / tot / gs.length); } // point 1348: the Morale workers make no goods
     const pt = prestigeToggles(t); for (const g of pt) spread(g, r.pGoods / pt.length);
     const mt = moraleToggles(t); for (const g of mt) spread(g, r.dGoods / mt.length); // the Dormitory's toggles (point 982)
     return { at, flow }; };
@@ -634,7 +712,7 @@ function deriveOnce(C) {
   // smaller input share, never a larger one: the designer, point 980, "instead we want the work to be shifted to the new building, e.g.,
   // furniture, it should be "efficient" in that a small piece of wood produces a lot of runiture, but its hidden simply by making 1 piece of
   // furniture worth more?"); the unit only sets how that reads, so it cancels out of every WP and worker count (E-0447 round 2).
-  // - A need good (one a need or dread item draws) is pinned at one merc-week of its own tier's item, X_t (mo.inc, R31); a gathered one is
+  // - A need good (one a need or dread item draws) is pinned at its own tier's consumption unit (mo.unit: one merc-week of its tier's item, the one size, R31); a gathered one is
   //   a T1 unit, X1 (point 977): "at Tier 1, wood consumption per merc is 1 wood per merc per week. Then at Tier 2, we want 1 furniture per
   //   merc per week" (point 974).
   // - Every other good's unit is free inside the window its recipes allow (point 980): (i) every recipe takes at most one unit of each input
@@ -648,7 +726,7 @@ function deriveOnce(C) {
   const recipesOf = g => (G[g]?.sources ?? []).flatMap(x => x.recipes.filter(r => r.length));
   const productsOf = {}; for (const g of C.goods) for (const r of recipesOf(g.name)) for (const i of r) (productsOf[i] ??= new Set()).add(g.name);
   const sz = {}, free = C.goods.map(g => g.name).filter(g => !isNeed(g));
-  for (const g of C.goods) sz[g.name] = mo.inc[unitTier(g.name) - 1] / std(g.name); // pinned ones final; free ones start at their tier's unit
+  for (const g of C.goods) sz[g.name] = mo.unit[unitTier(g.name) - 1] / std(g.name); // pinned ones final; free ones start at their tier's unit
   // the window, in standard units: (ii) is hard (worth at least its own inputs, at most each product); (i) narrows it where it can (its
   // products take at most one unit of it, it takes at most one of each input); where (i) cannot hold inside (ii), a recipe takes one unit
   // of the input and its maker works the rest (R80: a smaller input share, never a larger one)
@@ -656,7 +734,7 @@ function deriveOnce(C) {
     const lo2 = Math.max(0, ...js.map(j => (sz[j] * std(j)) / v0)), hi2 = Math.min(Infinity, ...ps.map(p => (sz[p] * std(p)) / v0));
     const lo = Math.max(lo2, ...ps.map(p => sz[p] / T.RECIPE_YIELD)), hi = Math.min(hi2, ...js.map(j => T.RECIPE_YIELD * sz[j]));
     return lo <= hi + 1e-12 ? { lo, hi, lo2, hi2, soft: true } : { lo: lo2, hi: hi2, lo2, hi2, soft: false }; };
-  const pick = (g, w) => { const want = mo.inc[unitTier(g) - 1] / std(g);
+  const pick = (g, w) => { const want = mo.unit[unitTier(g) - 1] / std(g);
     if (want >= w.lo - 1e-12 && want <= w.hi + 1e-12) return want;
     return Number.isFinite(w.hi) ? (w.lo + w.hi) / 2 : Math.max(w.lo, want); };
   for (let sweep = 0; sweep < 200; sweep++) { let moved = 0;
@@ -665,7 +743,7 @@ function deriveOnce(C) {
   const unitOf = {};
   for (const g of C.goods) { const n = g.name;
     if (isNeed(n)) unitOf[n] = { kind: 'need', tier: unitTier(n) };
-    else { const w = windowOf(n), want = mo.inc[unitTier(n) - 1] / std(n);
+    else { const w = windowOf(n), want = mo.unit[unitTier(n) - 1] / std(n);
       unitOf[n] = { kind: Math.abs(sz[n] - want) <= 1e-9 * Math.max(1, want) ? 'tier' : 'window', tier: unitTier(n), lo: w.lo * std(n), hi: w.hi * std(n), soft: w.soft };
       if (w.lo2 > w.hi2 + 1e-9) bad('R79', `${n}: no unit is worth at least its inputs and at most its products (${r3(w.lo2 * std(n))} WP over ${r3(w.hi2 * std(n))})`, 'the unit rule'); } }
   D.unitOf = unitOf;
@@ -682,7 +760,10 @@ function deriveOnce(C) {
     for (const r of recs) {
       // R80: a unit made takes 1 / RECIPE_YIELD of a standard unit of each input a standard unit (the ¼ target), in the inputs' own units, and
       // never more than one unit (R79 (i), point 980): where two pinned units ask more, the input's share is smaller and the maker works more
-      const inputs = Object.fromEntries(r.map(x => [x, r4(Math.min(1, me.size / T.RECIPE_YIELD / goods[x].size))]));
+      // INPUT_SHARE_OF / INPUT_SHARE_AT (D-1103 point 1352): an input's share scaled, at least INPUT_MIN of a unit a unit made (the designer: "i think 10%
+      // is minimum (i.e 0.1 -> 1, cannot go lower)") and at most one unit (R79)
+      const inputs = Object.fromEntries(r.map(x => { const q = Math.min(1, me.size / T.RECIPE_YIELD / goods[x].size), f = (T.INPUT_SHARE_OF?.[G[x]?.sources?.[0]?.building] ?? 1) * (T.INPUT_SHARE_AT?.[s.building] ?? 1); // the input's maker's goods (INPUT_SHARE_OF) and this maker's recipes (INPUT_SHARE_AT)
+        return [x, r4(f === 1 ? q : Math.min(1, Math.max(Math.min(q, T.INPUT_MIN ?? 0.1), q * f)))]; }));
       // every recipe of a good makes the same value: the work is the rest, a cheaper recipe more (R80)
       const work = r.length ? me.value / (1 + T.PRODUCTION_BONUS) - sum(r.map(x => inputs[x] * goods[x].value)) : me.value;
       me.sources.push({ building: s.building, recipe: r, inputs, work: r4(work), capped: r.filter(x => me.size / T.RECIPE_YIELD / goods[x].size > 1 + 1e-9) });
@@ -696,7 +777,7 @@ function deriveOnce(C) {
   // R79's checks: a need good's unit is its tier's item size and a merc-week of its item draws over DRAW_MIN units; every recipe takes at
   // most one unit of each input a unit made (i) and its product's unit is worth at least each input's (ii)
   for (const g of Object.values(goods)) {
-    if (g.unit.kind === 'need' && Math.abs(g.value - mo.inc[g.unitTier - 1]) > 1e-9) bad('R79', `${g.name}: a unit is ${r3(g.value)} WP, not its tier-${g.unitTier} item's ${r3(mo.inc[g.unitTier - 1])}`, 'the unit rule');
+    if (g.unit.kind === 'need' && Math.abs(g.value - mo.unit[g.unitTier - 1]) > 1e-9) bad('R79', `${g.name}: a unit is ${r3(g.value)} WP, not its tier-${g.unitTier} consumption unit ${r3(mo.unit[g.unitTier - 1])}`, 'the unit rule');
     for (const s of g.sources) for (const x of s.recipe) {
       if (s.inputs[x] > 1 + 1e-4) bad('R79', `${g.name} takes ${s.inputs[x]} ${x} a unit (over one)`, 'the unit rule');
       if (goods[x].value > g.value + 1e-9) bad('R79', `${g.name} (${r3(g.value)} WP a unit) from ${x} worth ${r3(goods[x].value)} a unit`, 'the unit rule'); }
@@ -771,12 +852,31 @@ function deriveOnce(C) {
     // solved as a fixed point. The squad's share runs toggles like a producer's (R1: its week is hands at the buildings), so the places sum
     // to producers + squad
     const prodToggles = (b, t) => (C.buildings.find(x => x.name === b)?.nodes ?? []).filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]);
-    const placesOf = L => { const r = row(L), t = r.tier, at0 = workAt(L), gross = r.base * (1 + r.eff + r.tog); let w = Object.fromEntries(Object.entries(at0).map(([b, x]) => [b, x / r.p]));
+    const placesOf = (L, given) => { const r = row(L), t = r.tier, at0 = given ?? workAt(L), gross = r.base * (1 + r.eff + r.tog); let w = Object.fromEntries(Object.entries(at0).map(([b, x]) => [b, x / r.p]));
       if (r.tog > 0) for (let k = 0; k < 400; k++) { const at = { ...at0 };
         for (const [b, n] of Object.entries(w)) { const gs = prodToggles(b, t); for (const g of gs) spreadWp(at, null, g, (n * r.base * r.tog) / gs.length, true); }
         const nw = Object.fromEntries(Object.entries(at).map(([b, x]) => [b, x / gross])), d = Math.max(0, ...Object.keys(nw).map(b => Math.abs(nw[b] - (w[b] ?? 0)))); w = nw; if (d < 1e-10) break; }
       return w; };
     D.placesAt = T.TIER_PEAK.map(L => Object.fromEntries(Object.entries(placesOf(L)).map(([b, x]) => [b, Math.round(x * 100) / 100])));
+    // D-1103 point 1351 (the designer: "i want to see what the net effect of the workers are at T21 per production building on both thrall
+    // company and merc company. T21 means every goods is fulfilled"): the Lv 21 row's workers a production building, for the merc company
+    // (placesOf, the row) and for a thrall company on the same row (th.company: the squad, the masters and the free units are mercs, every
+    // other place a thrall). The thrall company's goods: each merc every need item at its size, each thrall every dread item at the dread
+    // size, the Prestige toggles' goods (its nine Prestige buildings: the Guild Hall is mercs only), the Dormitory's, and the masters'
+    // Torture Chamber toggles (base x tog a master, D-1069); traced up the written recipes like the merc company's, the production
+    // buildings' own toggles in, at the row's merc WP (a thrall works as a merc, D-1060)
+    { const L = T.MAX_LEVEL, r = row(L), t = r.tier, c = th.company[L - 1], written = true, at0 = {};
+      const items = tab => Object.values(tab).flat().filter(i => i.goods.length).map(i => i.goods[0]);
+      const spreadAll = (gs, wp) => { for (const g of gs) spreadWp(at0, null, g, wp / gs.length, written); };
+      const mercItems = items(C.needs), dreadItems = items(C.dreads);
+      spreadAll(mercItems, c.mercs * mercItems.length * mo.inc[3]);
+      spreadAll(dreadItems, c.thralls * dreadItems.length * th.inc[3]);
+      const presT = C.buildings.filter(b => b.prestige && b.jobs.some(j => j.who !== 'merc')).flatMap(b => b.nodes.filter(n => n.kind === 'toggle' && !n.item && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]));
+      spreadAll(presT, r.pGoods); spreadAll(moraleToggles(t), r.dGoods);
+      const tc = C.buildings.find(b => b.name === 'Torture Chamber'); spreadAll((tc?.nodes ?? []).filter(n => n.kind === 'toggle' && n.consumes?.[0] && n.tier <= t).map(n => n.consumes[0]), c.masters * th.togGoods[L - 1]);
+      const thrallAt = placesOf(L, at0), mercAt = placesOf(L), rnd = o => Object.fromEntries(Object.entries(o).map(([b, x]) => [b, Math.round(x * 100) / 100]));
+      D.workers21 = { L, merc: { at: rnd(mercAt), total: sum(Object.values(mercAt)), have: r.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: r.m, thralls: 0, masters: 0 },
+        thrall: { at: rnd(thrallAt), total: sum(Object.values(thrallAt)), have: c.producers + r.sqWork - mo.staffN[L - 1], people: r.m, mercs: c.mercs, thralls: c.thralls, masters: c.masters } }; }
     let had = 0;
     D.placesBought = D.placesAt.map((at, i) => { const want = Math.max(had, sum(Object.values(at).map(x => Math.max(0, Math.round(x) - 1)))), n = want - had; had = want;
       for (let k = 0; k < n; k++) add('Production', 'Worker place', tierHalf(i + 1), 'slot', false); return want; }); }
@@ -840,8 +940,12 @@ function deriveOnce(C) {
     th.walk = [2, 3, 4].map(t => {
       const L0 = T.TIER_START[t - 1], Lp = T.TIER_PEAK[t - 1], perWeek = sum(LEVELS.filter(L => tierOf(L) === t).map(L => D.weeks[L - 1] * row(L).wq.cap)) / Math.max(1e-9, tierWeeks(t)), arrive = perWeek * tierWeeks(t); // E-0382: the weekly quest's captive tickets
       held += arrive;
-      const item = T.POINTS_PER_WP * th.inc[t - 1], svc = L => T.POINTS_PER_WP * th.service[L - 1]; // D-1067: the staff's service Terror counts first
-      const hold = Math.max(0, Math.ceil((th.forLevel[L0] - svc(L0)) / item - 1e-9)), climb = Math.max(0, Math.ceil((th.forLevel[Math.min(T.MAX_LEVEL, Lp + 1)] - svc(Lp)) / item - 1e-9));
+      const svc = L => T.POINTS_PER_WP * th.service[L - 1]; // D-1067: the staff's service Terror counts first
+      // point 1348: the dread items that give `pts` Terror, filled tier by tier (each lower tier's all at its own size first), the last one whole
+      const itemsFor = pts => { let left = Math.max(0, pts) / T.POINTS_PER_WP, n = 0;
+        for (let u = 1; u <= t; u++) { const y = th.inc[u - 1], full = u < t ? CP.lower[t - 1][u - 1] * th.options[u - 1].own : Infinity;
+          if (left <= full * y + 1e-9) return n + Math.ceil(left / y - 1e-9); n += full; left -= full * y; } return n; };
+      const hold = itemsFor(th.forLevel[L0] - svc(L0)), climb = itemsFor(th.forLevel[Math.min(T.MAX_LEVEL, Lp + 1)] - svc(Lp));
       const r = row(Lp), masters = Math.ceil(held / th.perMaster[Lp - 1] - 1e-9), G = th.U[Lp - 1] + th.wage[Lp - 1];
       // against mercs on the same manpower (D-1061's comparison: a thrall takes thrallHousing of the limit, a master 1): the thralls net W - T
       // each, the masters make nothing and eat G and their toggles' goods; the same manpower in mercs nets W - G a point
@@ -899,7 +1003,7 @@ function deriveOnce(C) {
   // D-1103 point 1279: the Port's bonus reads the gold earned over the game, 90% at X = the gold the table's company takes in by Lv 21 (the
   // quest's gold and the side incomes, a week of each level's row x its weeks), to the hundred
   pr.bonusGold = Math.round(sum(rows.filter(r => r.L < T.MAX_LEVEL).map(r => D.weeks[r.L - 1] * r.goldIn * T.WP_TO_GOLD)) / 100) * 100;
-  pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + lerp(T.TOGGLES, T.MAX_LEVEL)));
+  pr.buildingMax = Math.round(T.POINTS_PER_WP * BASE(T.MAX_LEVEL) * (1 + EFF(T.MAX_LEVEL) + smooth(T.TOGGLES, T.MAX_LEVEL)));
   pr.rungs = [];
   { // a rung every RUNG_WEEKS on the table's timeline, to the week the last level is reached; the engine repeats the last row for ever,
     // so the table ends on a row that adds no manpower (the limit stops at the last row's manpower).
@@ -918,7 +1022,7 @@ function deriveOnce(C) {
     // D-1144 (D-1103 point 611): the company's row + MANPOWER_LIMIT_OVER ("subsequent ones just +1 to everything")
     // D-1161 (the designer: "the above table should finish as 36."): Lv 21's limit is MANPOWER_LIMIT_TOP, the last tier's levels smoothed
     // from Lv 16's limit to it (principle 12: the jump levels guide, then smooth), whole, never under the row + MANPOWER_LIMIT_OVER
-    const limRow = L => Math.max(row(L).m + T.MANPOWER_LIMIT_OVER, convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
+    const limRow = L => Math.max(Math.round(row(L).m) + T.MANPOWER_LIMIT_OVER, /* point 1350: the row's manpower is an average on paper (the smooth curve); the limit is whole */ convexInt(T.MANPOWER_LIMIT, Math.min(L, Math.max(...Object.keys(T.MANPOWER_LIMIT).map(Number)))));
     const L4 = T.TIER_PEAK[2];
     const limM = L => (L <= L4 ? limRow(L) : Math.max(limRow(L), Math.round(lerp({ [L4]: limRow(L4), [T.MAX_LEVEL]: T.MANPOWER_LIMIT_TOP }, L))));
     pr.limitRow = LEVELS.map(limM);
@@ -950,7 +1054,7 @@ function deriveOnce(C) {
       pr.entranceRungs = [T.TIER_START[1], T.TIER_START[2], T.TIER_START[3], HS.tiers[3].level, T.MAX_LEVEL].map(L => { const h = heldAtL(L), k = pr.rungs.findIndex(([at]) => at + 1e-9 >= h); return k < 0 ? pr.rungs.length - 1 : k; }); }
     // the walkthrough's manpower limit at each level's reach (the rungs paid by then), against the row
     pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
-    pr.limitAt.forEach((x, i) => { if (x + 1e-9 < rows[i].m) bad('R41', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });
+    pr.limitAt.forEach((x, i) => { if (x + 1e-9 < Math.round(rows[i].m)) bad('R41', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });
   }
   pr.manpowerBase = Math.max(T.MANPOWER[1], T.MANPOWER_LIMIT[1] ?? 0); // D-1081: the starting limit
 
@@ -988,7 +1092,7 @@ function deriveOnce(C) {
   // materials with no maker (stone) come from the stock and the stall
   const madeOn = (g, i) => startGoods.has(g) || T.WALK_ORDER.slice(0, mo.served[i]).includes(NEED_OF_GOOD[g]) || i + 1 >= (T.WALK_MATERIALS[g]?.at ?? Infinity);
   const makerOf = g => (NEED_OF_GOOD[g] ? T.WALK_MAKERS[NEED_OF_GOOD[g]] : T.WALK_MATERIALS[g]?.maker);
-  const openLibrarian = L => Math.max(0, lerp(T.PRESTIGE_STAFF, 2) - row(L).pStaff);
+  const openLibrarian = L => Math.max(0, 1 - row(L).pStaff); // the Librarian the game opens with (the opening's A at the Library)
   // the T1 purchase as written (section 9's price row, D-1053; D-1165: the T1 half's): its goods part in wood, its gold part in gold, its rate a week
   const buyGoods = D.treePerHalf[0] * D.cost.half[0][0], buyGold = (D.treePerHalf[0] * D.cost.half[0][1]) / T.WP_TO_GOLD;
   const t1 = LEVELS.filter(L => tierOf(L) === 1), mk1 = T.GOODS_MARKUP[0];
@@ -1148,13 +1252,22 @@ function deriveOnce(C) {
   D.start = { goldWp: startGold / T.WP_TO_GOLD, woodWp, goodsWp, derivedWood: byGood.wood, openLibrarian: openLibrarian(1), gold: startGold, shortLevels: opening.filter(o => o.short > 1e-9).map(o => o.L), buyGoods, buyGold,
     stock: stockUnits, lows: byGood, raised };
   for (const r of rows) if (r.tier === 1) mo.cover[r.L - 1] = 1;
-  // D-1055: the T1 leftover (the surplus column at Lv 4-6: the goods the level ledger holds at the T1 peak) has a consumer: the company at
-  // T2's first level draws it over that level's weeks, on top of its row's goods (its T1 items stay on), so it counts in what a Lv 7 merc gets
-  const L7 = T.TIER_START[1];
-  D.carryGoods = sum(Object.values(NEED_GOOD).map(g => Math.max(0, opening.at(-1).stockEnd[g] ?? 0))); // the Morale goods (the materials left are the next purchases')
-  D.carryDraw = D.carryGoods / (D.weeks[L7 - 1] * row(L7).m);
-  mo.drawn[L7 - 1] += D.carryDraw;
-  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? mo.served[i] * X1 : r.goodsMerc + (r.L === L7 ? D.carryDraw : 0)) * mo.cover[i] - mo.unmetAt[i]);
+  // D-1055: the T1 leftover (the surplus column at Lv 4-6: the goods the level ledger holds at the T1 peak) has a consumer: the company over
+  // T2 draws it, the same share a merc-week on top of its row's goods at every T2 level (D-1103 point 1348: was all at Lv 7, so a merc drew
+  // 4.93 WP there and 4.19 at Lv 8, the designer: "Tf is that negative on level 8???")
+  const L7 = T.TIER_START[1], T2L = LEVELS.filter(L => tierOf(L) === 2);
+  D.carryGoods = C.proposed ? 0 : sum(Object.values(NEED_GOOD).map(g => Math.max(0, opening.at(-1).stockEnd[g] ?? 0))); // the Morale goods (the materials left are the next purchases'; point 1349: T1 draws its row, nothing carried)
+  D.carryDraw = D.carryGoods / sum(T2L.map(L => D.weeks[L - 1] * row(L).m));
+  for (const L of T2L) mo.drawn[L - 1] += D.carryDraw;
+  mo.gets = rows.map((r, i) => r.staffMerc + (r.tier === 1 ? (C.proposed ? mo.t1Goods[i] : mo.served[i]) * X1 : r.goodsMerc + (r.tier === 2 ? D.carryDraw : 0)) * mo.cover[i] - mo.unmetAt[i]);
+  // point 1348: the items a merc has on at each level (R36): T1 the basic needs served; from T2 its Morale goods filled tier by tier, each
+  // lower tier's items (all of T1's seven) first at their own sizes, the rest on its own tier's items
+  D.needsOn = rows.map((r, i) => (r.tier === 1 ? [C.proposed ? mo.t1Goods[i] : mo.served[i], 0, 0, 0] : mo.fill(mo.drawn[i] - mo.staffShare[i], r.tier))); // the goods part (the workers' share apart)
+  D.completeness = D.needsOn.map((n, i) => (sum(n) * mo.inc[0] + mo.staffShare[i]) / (mo.options[rows[i].tier - 1].goods * mo.inc[0] + mo.placeShare[i])); // goods and workers in WP, of every item open to the row's tier and every place
+  // R35 (point 1348): a merc's Morale goods and the Morale it gets never fall from one level to the next
+  for (const r of rows) if (r.L > 1) { const i = r.L - 1;
+    if (mo.drawn[i] < mo.drawn[i - 1] - 1e-9) bad('R35', `Lv ${r.L}: a merc draws ${r2(mo.drawn[i])} WP of Morale goods, under Lv ${r.L - 1}'s ${r2(mo.drawn[i - 1])}`, 'the carry or the staff rows');
+    if (mo.gets[i] < mo.gets[i - 1] - 1e-9) bad('R35', `Lv ${r.L}: a merc gets ${r2(mo.gets[i] * T.POINTS_PER_WP)} Morale, under Lv ${r.L - 1}'s ${r2(mo.gets[i - 1] * T.POINTS_PER_WP)}`, 'the carry or the staff rows'); }
   // D-1057 (the designer, verbatim: "pls smoothen the table though, for example, the morale to reach isnt smooth, e.g., 17 -> 24 is 7, then
   // 24 -> 29 back to 5. worst offerender is 60 -> 65 -> 90. 60 -> 70 -> 90 would be much beter because the graph isnt snaky, just convex
   // (convex is fine)."): the Morale to reach L = the greatest convex minorant of what a merc on the row below gets (10 x gets(L - 1), with
@@ -1179,7 +1292,9 @@ function deriveOnce(C) {
     mo.moodletAt = (f, L) => (rv.morale != null ? Math.abs(rv.morale) : Math.max(1, Math.round(pts * MD.pointShare * (f[Math.max(0, Math.min(f.length - 1, L))] ?? 0))));
     mo.leeway = mo.getsAt.map((_, L) => (L < 2 ? 0 : Math.min(T.LEEWAY_MAX, mo.moodletAt(raw, L - 1))));
     mo.rawForLevel = raw; }
-  mo.forLevel = convexMinorant(mo.getsAt.map((g, L) => Math.max(0, g - mo.leeway[L])));
+  // point 1350 (the designer: "yes lets keep 10/14", point 607's 5/7 of T1): T2's first level asks at most T1_ASK T1 goods' Morale; the
+  // hull then lowers the thresholds around it, their steps still never shrinking
+  mo.forLevel = convexMinorant(mo.getsAt.map((g, L) => Math.max(0, Math.min(g - mo.leeway[L], C.proposed && L === T.TIER_START[1] ? T.POINTS_PER_WP * X1 * T.T1_ASK : Infinity))));
   // ROOM_RELIC_SHARE of Lv 16's Morale for its anchor relic (the first room relic in the anchors), read from the table as WRITTEN (E-0378 audit:
   // it read the pre-hull table, 112 at Lv 16 against the 107 written, so the room and cell relics did not mirror)
   mo.roomRelicPerPoint = r2((T.ROOM_RELIC_SHARE * mo.forLevel[16]) / T.RELIC_ANCHORS[16].star / D.relicValue(16).bonus); // the average score (0-5): a matching anchor relic scores its star; its Value bonus in the share (E-0382)
@@ -1276,7 +1391,6 @@ function deriveOnce(C) {
       let backlog = 0; const seg = { pile: null, income5: 0, cost5: null };
       D.walks[t] = lv.map(L => {
         const r = row(L), w = D.weeks[L - 1], wTX = inTX(L), w5 = w - wTX, draw = mo.drawn[L - 1];
-        const lower = mo.drawn[T.TIER_PEAK[t - 2] - 1]; // R123: what a merc drew at the tier before's peak, kept at its own sizes (T2: the T1 basics at X1)
         const rungs = Math.floor((D.reach[L - 1] + w) / T.RUNG_WEEKS) - rungAt; rungAt += rungs;
         // the gold in less the stall's goods for the purchases' goods part past the pull's goods, at the markup (D-1087 point 2; E-0383: as the T1 ledger pays it)
         const goldStart = gold, perWeek = (r.goldIn - r.stallGoods * r.mk) * T.WP_TO_GOLD;
@@ -1292,8 +1406,8 @@ function deriveOnce(C) {
         const h = HS.share[L - 1] < 0.5 ? hX + 1 : hX; // the half that holds most of its weeks (a level with none, Lv 21: past the boundary)
         const heldEnd = (L < T.MAX_LEVEL ? row(L + 1) : r).prestige * T.POINTS_PER_WP, ps = presStep(hold * pr.purchase[t - 1], heldEnd);
         return { L, half: h, wTX, week: D.reach[L - 1], weeks: w, m: r.m, mNext: L < T.MAX_LEVEL ? row(L + 1).m : r.m, rungs, squad: r.squad, mStaff: r.mStaff, pStaff: r.pStaff, producers: r.producers,
-          planned, buys, by, backlog, idle, poolLeft: { ...pool }, needs: perL('need', wTX, w5), toggles: perL('toggle', wTX, w5), tiers: perL('tier', wTX, w5), relics: perL('relic', wTX, w5), itemsOn: Math.max(0, draw - lower) / Xt, draw, Xt,
-          eff: { target: r.eff, steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L), presBonus: presBonus(L), presGold: lerp(T.GOLD_LEVELS, L) - presBonus(L) }, // D-1103 point 1189: a Prestige building's gold levels less its bonus
+          planned, buys, by, backlog, idle, poolLeft: { ...pool }, needs: perL('need', wTX, w5), toggles: perL('toggle', wTX, w5), tiers: perL('tier', wTX, w5), relics: perL('relic', wTX, w5), itemsOn: D.needsOn[L - 1][t - 1], draw, Xt,
+          eff: { target: r.eff, steps: smooth(T.STEPS, L), toggles: smooth(T.TOGGLES, L), relics: smooth(T.RELICS, L), gold: smooth(T.GOLD_LEVELS, L), presBonus: presBonus(L), presGold: smooth(T.GOLD_LEVELS, L) - presBonus(L) }, // D-1103 point 1189: a Prestige building's gold levels less its bonus
           gets: T.POINTS_PER_WP * mo.gets[L - 1], next: mo.forLevel[L + 1] ?? null, goldStart, goldEnd: gold,
           held: heldEnd, inUse: ps.inUse, wait: ps.wait, share: r.share, pShare: r.pShare, sShare: r.sShare, limit: pr.limitAt[L - 1] }; });
       // D-1165: the halves' gold, shown (not a rule): the gold left at the boundary, the gold the TX.5 weeks have (that and their own income),
@@ -1329,7 +1443,7 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 12. Effectiveness sources
   const ef = (D.eff = { tierStep: T.STEPS[6], toggleNet: T.TOGGLE_NET, toggleShown: T.TOGGLE_SHOWN, goldLevelPct: T.GOLD_LEVEL_PCT, bonusEff: C.P.prestige.bonusEff, bonusHalf: PBH });
   // D-1103 point 1189: a Prestige building's split beside it: its gold levels less presBonus, the unique bonus's half (bonus) in their place
-  ef.split = T.TIER_PEAK.map(L => ({ L, target: EFF(L), steps: lerp(T.STEPS, L), toggles: lerp(T.TOGGLES, L), relics: lerp(T.RELICS, L), gold: lerp(T.GOLD_LEVELS, L), presGold: lerp(T.GOLD_LEVELS, L) - presBonus(L), bonus: presBonus(L) }));
+  ef.split = T.TIER_PEAK.map(L => ({ L, target: EFF(L), steps: smooth(T.STEPS, L), toggles: smooth(T.TOGGLES, L), relics: smooth(T.RELICS, L), gold: smooth(T.GOLD_LEVELS, L), presGold: smooth(T.GOLD_LEVELS, L) - presBonus(L), bonus: presBonus(L) }));
   for (const s of ef.split) if (Math.abs(s.steps + s.toggles + s.relics + s.gold - s.target) > 1e-9) bad('R17', `Lv ${s.L}: the sources sum to ${Math.round((s.steps + s.toggles + s.relics + s.gold) * 100)}%, the target is ${Math.round(s.target * 100)}%`, 'the split rows');
   for (const s of ef.split) if (Math.abs(s.steps + s.toggles + s.relics + s.presGold + s.bonus - s.target) > 1e-9 || s.presGold < -1e-9) bad('R17', `Lv ${s.L}: a Prestige building's sources sum to ${Math.round((s.steps + s.toggles + s.relics + s.presGold + s.bonus) * 100)}% (gold levels ${Math.round(s.presGold * 100)}%), the target is ${Math.round(s.target * 100)}%`, 'GOLD_LEVELS, P.prestige.bonusEff');
   // D-1046 (the designer: "in level 11 relic share 5* its like 1 star relic. 20% is like TWO three star relics, one in the building, one in
@@ -1338,7 +1452,7 @@ function deriveOnce(C) {
   // gives its merc the same at the same star: its working levels a star = a 3★ relic's share x base WP at Lv 16 / 3.
   // D-1179, D-1103 point 711: no building holds a relic; one relic on its unit carries the anchor's whole share (RELIC_ANCHORS n 1, was
   // building + room at n 2), so a staffed building's Effectiveness through its workers is as before; staffless buildings lose theirs
-  ef.relic = Object.keys(T.RELIC_ANCHORS).map(Number).map(L => ({ L, ...T.RELIC_ANCHORS[L], each: lerp(T.RELIC_SHARE, L) / T.RELIC_ANCHORS[L].n }));
+  ef.relic = Object.keys(T.RELIC_ANCHORS).map(Number).map(L => ({ L, ...T.RELIC_ANCHORS[L], each: smooth(T.RELIC_SHARE, L) / T.RELIC_ANCHORS[L].n }));
   { const [p1, p2, p3] = ef.relic, A = [[1, p1.star, p1.star ** 2], [1, p2.star, p2.star ** 2], [1, p3.star, p3.star ** 2]], y = [p1, p2, p3].map(a => a.each / D.relicValue(a.L).bonus); // E-0382: the anchor's whole effect is its share, the Value bonus in it
     const det = m => m[0][0] * (m[1][1] * m[2][2] - m[1][2] * m[2][1]) - m[0][1] * (m[1][0] * m[2][2] - m[1][2] * m[2][0]) + m[0][2] * (m[1][0] * m[2][1] - m[1][1] * m[2][0]);
     const d = det(A), coef = [0, 1, 2].map(k => det(A.map((row, i) => row.map((v, j) => (j === k ? y[i] : v)))) / d);
@@ -1448,7 +1562,7 @@ function deriveOnce(C) {
   lo.relicsAt = [1, 2, 3, 4].map(t => { const Lp = T.TIER_PEAK[t - 1], a = T.RELIC_ANCHORS[Lp]; return a ? T.RELICS_PER_MERC * row(Lp).m : 0; }); // point 1073
   { const relRow = C.loot.rows.find(r => r.row === 'relic'), cells = relRow ? Object.keys(relRow.cells).map(Number).sort((a, b) => a - b) : [];
     const starAt = t => { if (!cells.length) return 1; const c = t < cells[0] ? cells[0] : t > cells.at(-1) ? cells.at(-1) : cells.filter(x => x <= t).at(-1); const o = relRow.cells[c]?.[0]; return o && o.star != null ? o.star : 1; };
-    const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * lerp(T.TOGGLES, L), k = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
+    const mE = L => 1 + EFF(L) + (T.TOGGLE_SHOWN - 1) * smooth(T.TOGGLES, L), k = r3(T.INN_IR_TOP / (BASE(T.MAX_LEVEL) * mE(T.MAX_LEVEL)));
     const atLeast = (L, star) => tierOdds(C.P.loot.base.map(x => x / 100), 12, k * BASE(L) * mE(L)).reduce((a, p, tt) => a + (p > 0 && starAt(tt) >= star ? p : 0), 0);
     lo.reliquary = [0, 0, 0, 0]; void atLeast; } // D-1236: the Reliquary deals no relic ticket (no Artisan, no weekly relic)
   const fT = 1; // D-1178: relic tickets deal from T1
@@ -1786,6 +1900,7 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 14. left open (a rule, not a number)
   const capStar = L => (L - 1) / C.P.roster.starCap.perStar;
   D.open = [
+    ...(C.proposed ? [`Waits on the engine (D-1103 point 1349, the designer's "for now definitely (1)"): the merc needs' two T1 items a need (2 / 2 / 3 / 3 items a tier) are laid over the engine's content on paper (tools/balance/proposed.mjs). The core table, the sizes and the completeness read them; the T1 walkthrough's ledger and the opening simulation still run on the engine's one T1 item a need, so their flags (R25's rations, R47's T1 gold, R118) wait until the engine has the new items and they are rebuilt.`] : []),
     ...(D.loot.matNotes ?? []),
     ...(D.loot.atFloor ?? []).map(x => `The ${x.kind} ticket row's weight is under a thousandth of a plain row's (its tickets come almost only from lootboxes) and loot still deals ${r1(x.game)} ${x.kind} tickets a game against the ${r1(x.target)} the rows need: a lootbox's contents have no gold or box row, so above Uncommon+ a ticket is drawn wherever no item fits, whatever its weight (${r1(x.game - x.target)} over, a rule of the box, not a number).`),
     `The star cap (D-0298: a skill stops at ${C.P.roster.starCap.perStar} levels a star + ${C.P.roster.starCap.plus}) holds a Job skill under the merc's level for low-star workers: skill = level needs ${r1(capStar(11))}★ at Lv 11, ${r1(capStar(16))}★ at Lv 16, ${r1(capStar(21))}★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.`,

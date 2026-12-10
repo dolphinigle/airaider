@@ -5,12 +5,15 @@ import { existsSync, mkdirSync, readFileSync, statSync, writeFileSync, readdirSy
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { applyProposed } from './proposed.mjs';
 
 const here = dirname(fileURLToPath(import.meta.url));
 export const ROOT = resolve(here, '../..');
 export const V5 = process.env.BAL_V5 ? resolve(process.env.BAL_V5) : join(ROOT, 'v5'); // BAL_V5: derive against another checkout's v5 (read-only)
 
-export function loadContent({ fresh = false } = {}) {
+export function loadContent(opts = {}) { return applyProposed(loadEngineContent(opts)); }
+/** the engine's own content (v5's data), before the designer's approved changes the engine does not carry yet (proposed.mjs) */
+export function loadEngineContent({ fresh = false } = {}) {
   const dirs = ['src/engine', 'src/engine/data', 'src/engine/base', 'src/engine/events'].map(d => join(V5, d)); // D-1129: the events' rows
   const stamp = dirs.flatMap(d => readdirSync(d).filter(f => /\.(ts|json)$/.test(f)).map(f => statSync(join(d, f)).mtimeMs)).reduce((a, x) => Math.max(a, x), statSync(join(here, 'tree-dump.mts')).mtimeMs);
   const dir = join(tmpdir(), 'airaider-balance'), file = join(dir, `content-${Buffer.from(V5).toString('hex').slice(-32)}.json`);

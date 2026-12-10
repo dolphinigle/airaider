@@ -6,7 +6,7 @@ export const T = {
   // ---- the production table (designer's walkthrough, 2026-11-18)
   // the designer (D-1051): "a core issue i think is that the 1.0 multiplier on level is making issues everywhere. eg it made the T1-T6 morale table skews too much, etc., Id suggest redoing balancing by trying this: base WP is 1, each additional level adds 0.5?"
   INCREMENT: 0.5,                                            // base WP a level: base = 1 + INCREMENT x (L - 1)
-  EFF: { 1: 0, 2: 0, 6: 0.1, 11: 0.5, 16: 1.2, 21: 2.5 },    // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1100 point 17: Lv 21 is 250%, "fix it"; E-0383 moved 2.4 -> 2.5)
+  EFF: { 1: 0, 6: 0.1, 11: 0.5, 16: 1.15, 21: 2.5 },   // target Effectiveness at the rows, linear between (designer: 10 / 50 / 120 / 250; D-1100 point 17: Lv 21 is 250%, "fix it"; E-0383 moved 2.4 -> 2.5). D-1103 point 1348, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that": the sum of the designer's split, Lv 16 115% (the relics' cut, 5 points, left out; was 120), Lv 21 250% (the freed points to the gold levels)
   // the split of each row's target over its sources (designer 2026-11-18), a typical production building at its tier's peak
   // D-1079 (the designer: "didnt i tell u the 10% boost should be from upgrading???", "at T6, you should be doing all the T1 stuffs PLUS
   // UPGRADING IT TO T2 but not purchase any of the T2 upgrades. same with level 11, 16"): the step to T2 is bought in T1, to T3 in T2, to T4
@@ -15,13 +15,13 @@ export const T = {
   // the toggles' net share of the target: one toggle at 25% (Lv 11), two at 37.5% (Lv 16), three at 50% (Lv 21). D-1238: the 5 and 15 points
   // the relics' cut freed at Lv 16 / 21 (D-1237) moved here, so EFF holds (was two at 35, three at 45). D-1179 had moved the building relic's
   // half here too (27.5 / 40 / 52.5), undone by D-1103 point 711
-  TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.75, 21: 1.5 },      // toggles, NET (one at 25, two at 37.5, three at 50; D-1023, D-1024; D-1238: the relics' cut 5 / 15 points at Lv 16 / 21 moved here, so EFF holds; was two at 35, three at 45)
+  TOGGLES: { 1: 0, 6: 0, 11: 0.25, 16: 0.7, 21: 1.35 },      // toggles, NET, the designer's 25 / 70 / 135 (one at 25, two at 35, three at 45; D-1023, D-1024); D-1103 point 1348 undid D-1238's move of the relics' cut here (37.5 / 50 a toggle)
   RELICS: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },       // D-1237 (BT-025): a typical held relic's mods, an average over every merc, never the ideal relic (was 5 / 20 / 45)
   RELIC_SHARE: { 1: 0, 6: 0, 11: 0.05, 16: 0.15, 21: 0.3 },  // D-1237 (the designer: "probably change to 5, 15, 30"; "lower the end game relic eff target to 30"): the relics' share (R72)
   // D-1103 point 1189: a Prestige building's gold levels give up P.prestige.bonusEff / 2 (0.15 at Lv 21, ramped as this row) to its unique
   // bonus, so its row holds (derive.mjs presBonus); production buildings keep this row whole
-  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.4 },                    // gold levels, T4 only, four at +10% (D-1100 point 17, Claude's: the 10 points the tier steps no longer give; E-0383 moved 0.3 -> 0.4)
-  TOGGLE_NET: [0.25, 0.375, 0.5],  // D-1238: was [0.25, 0.35, 0.45]; the relics' cut moved into the toggles (EFF holds)
+  GOLD_LEVELS: { 1: 0, 16: 0, 21: 0.55 },                   // gold levels, T4 only, +10% each: the designer's 30 + the points the steps (10, they stop at T4's 30, D-1079) and the relics' cut (15, D-1237) freed, the designer (2026-12-10, D-1103 point 1348): "Eff split: the freed point shoukd mobe to the T21 gold lebels. At low level just make thr eff total lower and well rebalance bazed on that"; was 40 (D-1100 point 17, Claude's)
+  TOGGLE_NET: [0.25, 0.35, 0.45],  // the designer's (D-1024); D-1103 point 1348 undid D-1238's [0.25, 0.375, 0.5]
                              // a toggle's net by its step (its own tier, +1, +2); it shows TOGGLE_SHOWN x the net (D-1103 point 711: unchanged by D-1179)
   TOGGLE_SHOWN: 2,
   GOLD_LEVEL_PCT: 0.1, GOLD_LEVEL_GROWTH: 1.5,               // D-1023; "increase exponentially"
@@ -41,7 +41,17 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1144 (D-1073's "three starters and room for one hire", the engine's start.starters 3): Lv 1-2 read the three starters (D-1046's row
   // was 3 -> 4 -> 5; D-1073 moved Lv 1 to 4 when the row was also the starting limit, which MANPOWER_LIMIT has been since D-1081). The 4th
   // merc comes with the Inn at Lv 3 on the opening simulation (tools/balance/opening.mjs), so Lv 2 is 3 too; the designer's rows from Lv 3
-  MANPOWER: { 1: 3, 2: 3, 3: 5, 4: 6, 5: 7, 6: 8, 11: 18, 16: 27, 21: 34 },
+  // D-1103 point 1348, the designer: "Econ should be balanc3d on the 36 at 21. With the 6% "bonus". In effect this makes all need consumption
+  // slightly less", "3 squaddie is not counted. So limit is 38", "Free units ideally 1 3 4 5": the economy is balanced on the limit, everyone
+  // in it consuming (free units and the squad too); Lv 6 / 11 / 16 / 21 the limits 10 / 19 / 28 / 38 (was 8 / 18 / 27 / 34, the limit a place
+  // ahead and 36 at Lv 21); Lv 1-5 the opening's rows (D-1144)
+  MANPOWER: { 1: 3, 6: 10, 11: 19, 16: 28, 21: 38 }, // the macro rows; the levels between on the smooth curve (derive.mjs smooth)
+  // the free units (point 1348): people in the limit who consume and make nothing, the "bonus" that makes every need a little less: 1 / 3 / 4 / 5
+  // at Lv 6 / 11 / 16 / 21, none before Lv 6; Lv 21's 5 are 2 free and the squad ("The squaddie share is only balanced at level 21. At
+  // lower level they are expected to contribute. In essence, just put them as part of the 2 free units so total 5 free units at end")
+  FREE: { 1: 0, 6: 1, 11: 3, 16: 4, 21: 5 },
+  // the squad's share counted among the free units: none to Lv 16, all at Lv 21, smoothed between (Claude's reading of "only balanced at level 21")
+  SQUAD_IN_FREE: { 1: 0, 16: 0, 21: 1 },
   // D-1081, the designer: "game should start with 5 manpower, and unlock 8 early. the prestige to unlock 8 manpower was too late. then after 8
   // you can slow down.", "early on, having large manpower doesnt help, you are starved for rss anyways, so its a good carrot to dangle": the
   // LIMIT the rungs give runs ahead of the company early (MANPOWER stays the company's size, the economy's row); past Lv 4 the limit is
@@ -51,10 +61,10 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1161 (D-1103 point 648), the designer: "we increased manpower by about 1 to 9 right early? so new room price should remain same 1->9.
   // actually lets just use 10 for good number.": the early plateau 9 -> 10 (Lv 4)
   MANPOWER_LIMIT: { 1: 5, 2: 6, 3: 7, 4: 10 },
-  MANPOWER_LIMIT_OVER: 1,
+  MANPOWER_LIMIT_OVER: 0, // D-1103 point 1348: the limit is the row from Lv 5 (the free units are in it); was 1
   // D-1161, the designer: "the above table should finish as 36.": the limit at Lv 21 (was the row 34 + 1); the last tier's levels are
   // smoothed from Lv 16's limit to it (principle 12), never under the row + MANPOWER_LIMIT_OVER
-  MANPOWER_LIMIT_TOP: 36,
+  MANPOWER_LIMIT_TOP: 38, // D-1103 point 1348 (was 36): 17 producers at the production buildings + 7 at the Morale buildings + 9 Prestige staff + 5 free; the endgame's 40 (full T5) goes past Lv 21 on the Prestige ladder
   // D-1161, the designer: "1-10, 11-20, 21-30, 31-40, 41+ instead" and "thrall rooms should be the same": the rooms' (and the Prison's
   // cells') price bands: a copy up to 10 costs the T1 price, 11-20 T2, 21-30 T3, 31-40 T4, past 40 the T4 price x extraRoomGrowth a copy past
   // it (was each tier's cap the manpower row at its peak: 8 / 18 / 27 / 34). The rooms at build stay the row at Lv 2 (3, D-1144)
@@ -66,14 +76,21 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // (the company's size, MANPOWER) holds SQUAD_MANPOWER, 1 before (was 2 from Lv 2, the engine's 2nd fighter at Lv 2, D-1106). The row's
   // Lv 1-6 are each a key, so the key at or below L is the row there (R9 checks it against the derived row)
   SQUAD_MANPOWER: 5,
-  SQUAD: (d, L) => (d === 'easy' ? (T.MANPOWER[Math.max(...Object.keys(T.MANPOWER).map(Number).filter(k => k <= L))] >= T.SQUAD_MANPOWER ? 2 : 1) : 3),
+  SQUAD: (d, L) => (d === 'easy' ? (T.manAt(L) >= T.SQUAD_MANPOWER ? 2 : 1) : 3), // T.manAt: the row's manpower (derive.mjs)
   // SQUAD_FIGHTER_LEVEL ({ 2: 3 }, D-1044) deleted (D-1050): a patch to pass a run; the engine's squad step follows SQUAD (squad 2 from Lv 2)
-  MORALE_STAFF: { 1: 0, 7: 0, 11: 2, 16: 5, 21: 7 },         // a bought place from T2 (designer: 0 at Lv 6); 7 places
+  // D-1103 point 1348, the designer: "Morale staff should be lumped to producers. Dont split them. Its up to player how many they want to put to
+  // morale staff. The advantage of morale worker is free morale that automatically scales with level. The disadvantage is you csnt get
+  // byproducts": the table counts the Morale staff among the producers (their Morale a goods made at a producer's WP); was 2 / 5 / 7 apart
+  MORALE_STAFF: { 1: 0, 21: 0 },
+  // the walkthrough's Morale workers, among the producers (D-1103 point 1348: in the game the player's choice): the designer's former
+  // split 0 / 2 / 5 / 7 at Lv 6 / 11 / 16 / 21, all seven places at Lv 21. A worker gives every head its WP / manpower (a thrall z of it):
+  // "A morale worker effect on morale/terror should be exactly (worker wp) / manpower"
+  WALK_MORALE_STAFF: { 1: 0, 6: 0, 11: 2, 16: 5, 21: 7 },
   // moved, pass 1: Lv 11 3 -> 4. The row did not sum: at 3 staff the Prestige buildings and their toggles (a toggle's goods are its
   // net x W, D-1024) make 57.75 WP of Prestige at Lv 11 against the 89.1 the 70% Morale share left for it. The staff are the real
   // places, so the share is now DERIVED from them (below) and the Lv 11 staff move to 4 for a smooth 2 / 4 / 6 / 9.
   // Lv 1 0 (D-1045; D-1044 had moved it to 1): the Lv 1 row is all consumption (designer); the game's opening Librarian is paid by the opening.
-  PRESTIGE_STAFF: { 1: 0, 2: 1, 6: 2, 11: 4, 16: 6, 21: 9 }, // the designer's 9 (R8), in 10 places less one left-out building (D-1103 point 1268; was "9 places (D-1017)", stale since D-1134)
+  PRESTIGE_STAFF: { 1: 0, 6: 2, 11: 4, 16: 6, 21: 9 }, // the designer's 9 (R8), in 10 places less one left-out building (D-1103 point 1268; was "9 places (D-1017)", stale since D-1134)
   // MORALE_SHARE was a tunable (100 / 75 / 80 / 70 / 65 / 60%): deleted, pass 1. Prestige WP = what its staff and toggles make; Morale
   // is the rest of the company's week (derive.mjs keyRow), so every row sums by construction.
 
@@ -127,6 +144,13 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // Entertainment (smokeleaf) and Quarters (hides) are the two it leaves for later (no ration, no unmet penalty; R27: a path a player can
   // take, not the paper's). Was six with the Common Room's no-good room at Lv 6 (gone with the goods rework, D-1136)
   WALK_ORDER: ['Food', 'Drink', 'Medicine', 'Hygiene', 'Clothing'],
+  // D-1103 point 1349, the designer (2026-12-10): "for opening i think do something like 4 / 6 / 8 / 10 / 12" (the T1 goods a merc draws at
+  // Lv 1-5); "it should "break even" by level 3", "if its still shortfall at level 3 we should rduce the goods": from Lv 3 a level draws at
+  // most its row's Morale (the company less Prestige and decay), Lv 1-2 may run under (the opening stock pays, R24); Lv 6 draws its row's,
+  // "asking to do all 14 is unreasonable. player should be allowed to choose"
+  T1_GOODS: { 1: 4 }, // point 1354: Lv 1's goods a merc (the designer's 4 / 6 / 8 / 10 / 12); Lv 6 draws its row's, the levels between on a step that only grows
+  MACRO: [1, 6, 11, 16, 21], // the designer's macro rows
+  T1_ASK: 10, // the goods' Morale (one size, any tier) the Lv 7 threshold asks at most: the designer's "yes lets keep 10/14" (point 1350; point 607's 5 of 7)
   UNMET_ITEMS: { Food: 1, Drink: 1, Hygiene: 0.5, Clothing: 0.5 }, // an unmet basic need costs this many tier-1 items' Morale (D-0546 kept its 2 : 1)
   // D-1103 point 1073 (the designer: "im not getting enough relics in my game. pls incrase its chance in the loot table." / "ok up to u"):
   // the relic tickets loot deals a tier, per merc on the manpower row (R63's target; Claude's pick 1.5, was 1: a spare to choose from)
@@ -143,16 +167,33 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // consumption unit). 4: E-0447's best whole number (every production building about one worker at Lv 21, the Tailor two); Claude's,
   // the designer's "go ahead and implement eveyrthing" (point 977)
   RECIPE_YIELD: 4,
+  // D-1103 point 1352 (the designer: "adjusting consumption i think is a good idea ... make sure nothing is too extreme ... i think 10% is
+  // minimum (i.e 0.1 -> 1, cannot go lower)"; "The goal is around 1.0-1.1 for each EXEPT mage tower, scriptiorium, and shrine ... and tailor
+  // ... until 2.0 is fine"; "can you make mine a bit lower and scriptorium a bit higher?"; "ok lets go with variant A"): a recipe's input
+  // share is R80's quarter target x INPUT_SHARE_OF its input's maker x INPUT_SHARE_AT its own maker, never under INPUT_MIN of a unit a unit
+  // made nor over one, so the merc company's Lv 21 workers sit at 1.0-1.1 a production building (recipes only; a toggle's draw is unchanged)
+  INPUT_SHARE_OF: { Farm: 0.8, Mine: 0.8, "Hunter's Lodge": 1.3, Kitchen: 1.2, 'Alchemy Lab': 0.85, 'Work Yard': 1.05, Workshop: 0.95, Scriptorium: 1.25 },
+  INPUT_SHARE_AT: { Kitchen: 0.85, 'Alchemy Lab': 1.15, Workshop: 1.05, Mine: 1.15, Scriptorium: 0.9 },
+  INPUT_MIN: 0.1,
   RAW_VALUE: { gems: 4 },  // the designer (D-1046): "maybe id change gems base value to 4 (so that when mining it just produces less per tile)"; gems are made since D-1139, so no gathered good reads it
-  // R79's check (the consumption unit, D-1103 points 974, 977, replaced the linen rule's halving): a merc-week of a need good's item draws
-  // over DRAW_MIN units (pass 1's 0.1; today every merc item draws a unit or more and a thrall's half a unit)
+  // R79's check (point 980: a need good keeps its consumption unit; replaced the linen rule's halving): a merc-week of a need good's item
+  // draws over DRAW_MIN units (pass 1's 0.1; a merc item draws one unit, a thrall's dread item about 1.3)
   DRAW_MIN: 0.1,
   // R18's lower bound: one worker's toggle at its tier's middle level draws at least TOGGLE_MIN units (Claude's, D-1055; the upper 60 is the
   // same check's); was also the toggle goods' halving bound (D-1051), gone with the linen rule (point 977)
   TOGGLE_MIN: 0.2,
-  // R124, the designer's law (D-1103 point 980): "morale should still take the same amt of WP to fulfill": the item sizes (morale.levelWp)
-  // as the law found them (HEAD's derivation when the law was given, 2026-12-04); R124 checks the derivation still gives them
-  LAW1_LEVEL_WP: [0.379, 1.239, 2.664, 5.513],
+  // R36 (D-1103 point 1348, the designer's target completeness, 2026-11-18: "how much of maximum if we do all the previous tier morale stuffs
+  // we need to complete to advance to next tier"; the 2026-11-18 baseline: the lower tiers 100% done, the current tier's 75% at its peak;
+  // 2026-12-10: "I thought when you are at T20 you should be using like 90% of the moralr goods???", "Yes"): the share of a tier's own items
+  // a merc has on at the tier's peak (own), and each lower tier's share then (lower): the designer, 2026-12-10, "100% only for t1. For the
+  // others just put at 90%. So 90% and 75%", then "21 is 100% on all". own[t-1]: the tier's own at its peak; lower[t-1]: each lower tier's
+  // share at tier t's peak (T1's own is the walkthrough's 5 of 7, point 607, not an input)
+  // D-1103 point 1348, the designer: "I think we can just make all good 0.3", "I think is cleaner", then "No. Completeness is the goal but
+  // ONLy for t21. The 0.3 should be derived from that": every need item draws one size at every tier, a merc's Morale goods at Lv 21 over all
+  // the need items (derive.mjs mo.inc, R31), so Lv 21 holds them all; the completeness at other levels is what the table's goods buy (R36)
+  // since "all good 0.3" (point 1348) only `lower` is read: how far a merc fills a lower tier before the next one, T2 to 90% at T3 (the
+  // designer's 90%); `own` is what came before, shown for the record
+  COMPLETENESS: { own: [null, 0.75, 0.75, 1], lower: [null, [1], [1, 0.9], [1, 1, 1]] },
   // R125, the designer's law (D-1103 point 980): "we want roughly even workers at the production buildings at T4": the band each production
   // building's places at Lv 21 sit in (Claude's, to confirm); the Tailor two (point 976), the Scriptorium its accepted 0.4 (point 977)
   LAW2_BAND: { each: [0.6, 1.45], Tailor: [1.6, 2.4], Scriptorium: [0.35, 1.45] },

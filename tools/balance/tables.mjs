@@ -2,7 +2,7 @@
 // `node tools/balance-table.mjs --doc` rewrites them). One function a block.
 import { T } from './tunables.mjs';
 import { ENGINE as ENG, progressAndPiles } from './opening.mjs';
-import { BASE, EFF, P, lerp, quest } from './derive.mjs';
+import { BASE, EFF, P, lerp, smooth, quest } from './derive.mjs';
 
 const f = (x, d = 1) => (x == null ? '-' : Math.abs(x - Math.round(x)) < 1e-9 ? String(Math.round(x)) : Number(x).toFixed(d));
 const pct = x => `${Math.round(x * 100)}%`;
@@ -10,13 +10,18 @@ const md = (head, rows) => `| ${head.join(' | ')} |\n|${head.map(() => '---').jo
 const cap = s => s[0].toUpperCase() + s.slice(1);
 
 export const BLOCKS = {
-  'key-table': D => md(['Level', 'Tier', 'Effectiveness', 'Merc WP', 'Progression a merc', 'Manpower', 'Company WP = production = consumption (R1)', 'Morale share (T1: the walkthrough\'s draw)', 'Prestige share', 'Decay share (half from Morale, half from Prestige, R5)', 'Surplus share = stock carried (T1; under 0 the opening stock pays, R24)', 'Morale WP', 'Morale buildings\' Effectiveness', 'Morale staff WP (at it)',
-    'Prestige WP', 'Prestige goods WP (its toggles)', 'Squad', 'Producers', 'Morale staff', 'Prestige staff', 'Prestige completeness', 'Morale WP a merc', 'Morale to reach this level (shown)', 'Weekly quest', 'Quest surplus on a win',
-    'Quest surplus expected', 'Side incomes (½ the quest surplus)', 'Progress WP a week (the quest\'s whole surplus + side incomes, D-1058)', 'Progress / company WP', 'Purchases a week', 'Price of a purchase (WP, its tier\'s one price)', 'Price of a purchase (gold)', 'Multiplier the 25% check needs', 'Weeks at the level', 'Week reached'],
-  D.rows.map(r => [r.L, `T${r.tier}`, pct(r.eff), f(r.p, 2), f(r.gap, 2), r.m, f(r.company), pct(r.share), pct(r.pShare), `${(r.dShare * 100).toFixed(1)}%`, pct(r.sShare), f(r.morale), pct(r.mEff), f(r.mStaffWp), f(r.prestige), f(r.pGoods), r.squad, f(r.producers), r.mStaff, f(r.pStaff),
-    `${f(r.pStaff)} of ${D.prestigePlaces.room} = ${pct(r.pStaff / D.prestigePlaces.room)}`, // R11: the places a company fills, from the content (D-1103 point 1268)
-    f(r.moraleMerc, 2), D.morale.forLevel[r.L], cap(r.wq.d), f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progress), pct(r.progress / r.company), f(r.per, 2), f(D.priceWp[r.tier - 1]), D.priceGold[r.tier - 1],
-    `${f(r.needMult, 2)}x (has ${r.wq.mult}x)`, f(D.weeks[r.L - 1]), Math.round(D.reach[r.L - 1])])),
+  // the Core Balancing Table in two (the designer, 2026-12-10: "separate the core tables into two versions: one that contains the key
+  // thigns, and the other thats like derived from it", "the core table is unreadable for humans right now"): the key rows, short headers
+  'key-table': D => md(['Lv', 'Tier', 'Effectiveness', 'Merc WP', 'Manpower', 'Producers (Morale workers)', 'Prestige staff', 'Squad working', 'Free', 'Morale share', 'Morale completeness (goods a merc, the Morale workers counted as goods, of every item and Morale place)', 'Prestige share', 'Purchases a week', 'Weekly quest'],
+    D.rows.map(r => { const n = D.morale.staffN[r.L - 1];
+      return [r.L, `T${r.tier}`, pct(r.eff), f(r.p, 2), r.m, n > 0.05 ? `${f(r.producers)} (${f(n)})` : f(r.producers), f(r.pStaff), f(r.sqWork), f(r.m - r.producers - r.pStaff - r.sqWork - r.mStaff),
+        pct(r.share), (() => { const X = D.morale.inc[0], i = r.L - 1, g = D.needsOn[i].reduce((x, y) => x + y, 0) + D.morale.staffShare[i] / X, all = D.morale.options[r.tier - 1].goods + D.morale.placeShare[i] / X; return `${f(g)} of ${f(all)} = ${pct(D.completeness[i])}`; })(),
+        pct(r.pShare), f(r.per, 2), cap(r.wq.d)]; })),
+  // ... and what is computed from them
+  'key-derived': D => md(['Lv', 'Progression a merc (WP)', 'Company WP', 'Decay share', 'Surplus share (T1 stock)', 'Morale WP', 'Morale WP a merc', 'Morale to reach the level', 'Morale buildings\' Effectiveness', 'Prestige WP', 'Prestige goods WP', 'Prestige completeness', 'Quest surplus on a win', 'Quest surplus expected', 'Side incomes', 'Progress WP a week', 'Progress / company WP', 'Price of a purchase (WP)', 'Price (gold)', 'Multiplier needed (has)', 'Weeks at the level', 'Week reached'],
+    D.rows.map(r => [r.L, f(r.gap, 2), f(r.company), `${(r.dShare * 100).toFixed(1)}%`, pct(r.sShare), f(r.morale), f(r.moraleMerc, 2), D.morale.forLevel[r.L], pct(r.mEff), f(r.prestige), f(r.pGoods),
+      `${f(r.pStaff)} of ${D.prestigePlaces.room} = ${pct(r.pStaff / D.prestigePlaces.room)}`, // R11: the places a company fills, from the content (D-1103 point 1268)
+      f(r.wq.win), f(r.wq.expected), f(r.side), f(r.progress), pct(r.progress / r.company), f(D.priceWp[r.tier - 1]), D.priceGold[r.tier - 1], `${f(r.needMult, 2)}x (${r.wq.mult}x)`, f(D.weeks[r.L - 1]), Math.round(D.reach[r.L - 1])])),
 
   quests: D => md(['Quest', 'Threat Lv', 'Merc WP', 'Mercs', 'Mercs x WP', 'Items', 'Multiplier', 'Budget (WP)', 'Gold', 'Items\' share', 'Of the company\'s week', 'Quests winnable with the pack', 'Surplus on a win', 'Surplus expected', 'Its loot half pays (value a gold of budget: gold / goods / in kind, E-0382)'],
     [['easy', 6], ['medium', 6], ['medium', 11], ['hard', 12], ['hard', 16], ['nightmare', 17], ['nightmare', 21]].map(([d, L]) => { const q = quest(d, L); return [cap(d), L, f(q.p, 2), q.n, f(q.n * q.p), q.it ? f(q.it) : '-', `${q.mult}x`, f(q.budget), Math.round(q.budget * T.WP_TO_GOLD), pct(q.it / q.spent), pct(q.budget / D.rows[L - 1].company), pct(q.odds), f(q.win), f(q.expected), `${f(q.loot.value / Math.max(1e-9, q.budget / 2), 2)}: ${pct(q.loot.gold / Math.max(1e-9, q.loot.value))} / ${pct(q.loot.goods / Math.max(1e-9, q.loot.value))} / ${pct(q.loot.kind / Math.max(1e-9, q.loot.value))}`]; })),
@@ -59,10 +64,10 @@ export const BLOCKS = {
     [1, ...T.TIER_PEAK].map(L => { const r = D.rows[L - 1]; return [L, f(r.p, 2), pct(r.share), `**${f(r.moraleMerc, 1)}**`, Math.round(r.moraleMerc * T.POINTS_PER_WP), r.m, `**${f(r.prestige, 1)}**`, Math.round(r.prestige * T.POINTS_PER_WP), f(r.prestige / r.m, 1)]; })),
 
   morale: D => { const m = D.morale, t = D.thralls; return [
-    md(['Tier', 'Peak Lv', 'Goods a merc needs at the peak (WP a week)', 'The tier\'s full Morale goods (WP a merc week)', 'Options (goods items to the tier + its rooms)', '**One option\'s draw (WP a merc week)**', 'Its Morale (shown)', 'Thralls: dread goods at the peak (T less the staff service)', 'Dread options (to the tier)', '**A dread item\'s draw at the tier** (the mercs\' formula, D-1069)', 'Its Terror', 'Against a merc\'s per-option draw'],
+    md(['Tier', 'Peak Lv', 'Goods a merc needs at the peak (WP a week)', 'The tier\'s full Morale goods (WP a merc week)', 'Options (goods items to the tier + its rooms)', '**One option\'s draw (WP a merc week)**', 'Its Morale (shown)', 'Thralls: dread goods at the peak (T less the staff service)', 'Dread options (to the tier)', '**A dread item\'s draw at the tier** (the mercs\' completeness rule, D-1069, D-1103 point 1348)', 'Its Terror', 'Against a merc\'s per-option draw'],
       [0, 1, 2, 3].map(i => [`T${i + 1}`, T.TIER_PEAK[i], f(D.rows[T.TIER_PEAK[i] - 1].goodsMerc, 2), f(m.max[i], 2), `${m.options[i].goods} + ${m.options[i].rooms}`, f(m.inc[i], 3), f(m.inc[i] * T.POINTS_PER_WP), f(t.goodsAtPeak[i], 2), t.options[i].goods, f(t.inc[i], 3), f(t.inc[i] * T.POINTS_PER_WP), `${f(t.vsMerc[i], 2)}x`])),
     '',
-    `**Target completeness, a guideline** (R36, D-1100 point 20: "a ROUGH GUIDELINE"): the share of a tier's full Morale set a merc has on at the tier's peak on the walkthrough (its Morale goods a merc there over the tier's options at their size): ${[0, 1, 2, 3].map(i => `T${i + 1} ${pct(D.rows[T.TIER_PEAK[i] - 1].goodsMerc / m.max[i])}`).join(', ')}. Not an input and not an indicator.`,
+    `**Completeness** (R31, R36, D-1103 point 1348): every need item draws ${f(D.morale.inc[0], 3)} WP a merc-week, a merc's Lv 21 Morale goods over all ${D.morale.options[3].goods} items; a merc's Morale goods fill T1, then each lower tier to ${pct(T.COMPLETENESS.lower[2][1])} at T3, then its own tier. The items on over every option open to the tier at its peak: ${[0, 1, 2, 3].map(i => `T${i + 1} ${pct(D.completeness[T.TIER_PEAK[i] - 1])}`).join(', ')}.`,
     '',
     md(['Level', ...D.rows.map(r => r.L)], [['Morale to reach it', ...D.rows.map(r => m.forLevel[r.L])], [`Terror to reach it (a thrall: ${t.z} of a merc\'s Morale goods, staff service and wage, the share derived from parity, D-1103 point 1269)`, ...D.rows.map(r => t.forLevel[r.L])], ['A thrall\'s upkeep T: its staff service + its dread goods (WP, D-1067)', ...D.rows.map(r => `${f(t.T[r.L - 1], 2)}: ${f(t.service[r.L - 1], 2)} + ${f(t.goods[r.L - 1], 2)}`)], ['Its Defiance (the row\'s Merc WP, D-1063)', ...D.rows.map(r => f(t.defiance[r.L - 1], 2))], ['Thralls a master handles, the Chamber\'s toggles off / on (its row\'s E holds their net)', ...D.rows.map(r => `${f(t.perMasterOff[r.L - 1], 2)} / ${f(t.perMaster[r.L - 1], 2)}`)], ['A thrall company\'s parity: the share at which it nets what a merc company nets (R37; z the lowest at Lv 11 / 16 / 21, rounded down)', ...D.rows.map(r => f(t.company[r.L - 1].parity, 3))], ['Staff service a merc at the row', ...D.rows.map(r => f(m.staffService[r.L - 1]))], ['Tier-1 items that reach it', ...D.rows.map(r => (m.forLevel[r.L] <= m.options[0].goods * m.inc[0] * T.POINTS_PER_WP ? Math.ceil(m.forLevel[r.L] / (m.inc[0] * T.POINTS_PER_WP) - 1e-9) : `${m.options[0].goods} +`))]]),
   ].join('\n'); },
@@ -111,7 +116,7 @@ export const BLOCKS = {
     '',
     md(['Lv', 'Target', 'Tier steps', 'Toggles (net)', 'Relics (the merc\'s)', 'Gold levels', 'A Prestige building: gold levels + unique bonus'], e.split.map(s => [s.L, pct(s.target), pct(s.steps), pct(s.toggles), pct(s.relics), pct(s.gold), `${pct(s.presGold)} + ${pct(s.bonus)}`])),
     '',
-    md(['Lv', 'Relics\' share (the designer\'s)', 'Relics (the designer\'s anchors)', 'Star', 'A relic\'s share', 'The star table gives', 'In the split now (the merc\'s, D-1179)'], e.relic.map(r => [r.L, pct(lerp(T.RELIC_SHARE, r.L)), r.n, `${r.star}★`, pct(r.each), pct(e.relicByStar[r.star - 1]), pct(lerp(T.RELICS, r.L))])),
+    md(['Lv', 'Relics\' share (the designer\'s)', 'Relics (the designer\'s anchors)', 'Star', 'A relic\'s share', 'The star table gives', 'In the split now (the merc\'s, D-1179)'], e.relic.map(r => [r.L, pct(smooth(T.RELIC_SHARE, r.L)), r.n, `${r.star}★`, pct(r.each), pct(e.relicByStar[r.star - 1]), pct(smooth(T.RELICS, r.L))])),
   ].join('\n'); },
 
   toggles: D => md(['Building', 'Toggle', 'Tier', 'Good (its tier)', 'W of the example (one worker at the tier\'s middle level)', `Units a week at the T2 step (net ${pct(T.TOGGLE_NET[0])}, Lv 9)`, `T3 step (${pct(T.TOGGLE_NET[1])}, Lv 14)`, `T4 step (${pct(T.TOGGLE_NET[2])}, Lv 19)`],
@@ -150,13 +155,18 @@ export const BLOCKS = {
       L[0].rows.map((r, i) => [r.L, f(P(r.L), 2), ...L.map(d => f(d.rows[i].merc, 1)), ...L.map(d => (d.rows[i].thrall == null ? '–' : f(d.rows[i].thrall, 1)))])); },
   // D-1103 point 1347: the need items a merc has on at each level on the walkthrough (T1: the basic needs served; T2 on: the row's Morale
   // goods over the tier's item size, the lower tiers kept at the previous peak's, R123), the designer: "show the table that shows the expected goods at each level"
-  needs: D => { const mo = D.morale, R = D.rows, pk = T.TIER_PEAK, G = L => mo.drawn[L - 1];
-    const on = L => { const t = R[L - 1].tier, n = [0, 0, 0, 0]; if (t === 1) { n[0] = mo.served[L - 1]; return n; }
-      n[0] = mo.served[pk[0] - 1]; for (let u = 2; u < t; u++) n[u - 1] = (G(pk[u - 1]) - G(pk[u - 2])) / mo.inc[u - 1];
-      n[t - 1] = Math.max(0, G(L) - G(pk[t - 2])) / mo.inc[t - 1]; return n; };
-    return md(['Lv', 'From week (weeks at it)', 'Morale goods a merc (WP a week)', 'Need items on a merc: T1 / T2 / T3 / T4', 'New items this level', 'Staff service a merc (Morale)', 'Morale a merc gets → the next level needs'],
-      R.map(r => { const n = on(r.L), p = r.L > 1 ? on(r.L - 1) : [0, 0, 0, 0], tot = x => x.reduce((a, b) => a + b, 0);
-        return [r.L, `${f(D.reach[r.L - 1], 0)} (${f(D.weeks[r.L - 1], 1)})`, f(G(r.L), 2), n.map((x, i) => (i + 1 > r.tier ? '–' : f(x, 1))).join(' / '), f(tot(n) - tot(p), 1), f(mo.staffService[r.L - 1], 1), `${f(T.POINTS_PER_WP * mo.gets[r.L - 1], 1)} → ${mo.forLevel[r.L + 1] ?? 'cap'}`]; })); },
+  needs: D => { const mo = D.morale, R = D.rows, tot = x => x.reduce((a, b) => a + b, 0);
+    return md(['Lv', 'From week (weeks at it)', 'Morale goods a merc (WP a week)', 'Need items on a merc: T1 / T2 / T3 / T4', 'New items this level', 'Completeness: of the options open to its tier', 'Staff service a merc (Morale)', 'Morale a merc gets → the next level needs'],
+      R.map(r => { const n = D.needsOn[r.L - 1], p = r.L > 1 ? D.needsOn[r.L - 2] : [0, 0, 0, 0];
+        return [r.L, `${f(D.reach[r.L - 1], 0)} (${f(D.weeks[r.L - 1], 1)})`, f(mo.drawn[r.L - 1], 2), n.map((x, i) => (i + 1 > r.tier ? '–' : f(x, 1))).join(' / '), f(tot(n) - tot(p), 1), `${f(tot(n), 1)} of ${mo.options[r.tier - 1].goods} = ${pct(D.completeness[r.L - 1])}`, f(mo.staffService[r.L - 1], 1), `${f(T.POINTS_PER_WP * mo.gets[r.L - 1], 1)} → ${mo.forLevel[r.L + 1] ?? 'cap'}`]; })); },
+  // D-1103 point 1348 (the designer: "Before i can see drop consumption i need to see your computed wp per goods first for each tier"): every
+  // need item, its draw a merc-week, in today's units, and the company's week of it at the tier peaks (the items on, even over the tier's own)
+  needGoods: D => { const mo = D.morale, R = D.rows, pk = [11, 16, 21];
+    const frac = (L, t) => { const on = D.needsOn[L - 1][t - 1] ?? 0; return t > R[L - 1].tier ? 0 : on / mo.options[t - 1].own; };
+    const items = Object.entries(D.needTable).flatMap(([need, its]) => its.filter(i => i.goods.length).map(i => ({ need, ...i }))).sort((a, b) => a.tier - b.tier || a.need.localeCompare(b.need));
+    return md(['Tier', 'Need', 'Item', 'Good', 'WP a merc-week', 'Units a merc-week', ...pk.map(L => `Company WP a week at Lv ${L}`), 'Workers\' worth at Lv 21 (its whole chain)'],
+      items.map(i => { const x = mo.inc[i.tier - 1], g = i.goods[0], v = D.goods[g]?.value ?? 1;
+        return [`T${i.tier}`, i.need, i.label, i.goods.join(' / '), f(x, 3), f(x / v, 3), ...pk.map(L => f(R[L - 1].m * frac(L, i.tier) * x, 2)), f((R[20].m * frac(21, i.tier) * x) / R[20].p, 2)]; })); },
   misc: D => { const m = D.misc; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
     ['A tile', `${D.tile.base} + ${D.tile.step} x k gold, k the tiles the building bought (D-1066)`, `a formality price: one building holding all the producers buys ${D.tile.focus.map(x => `${x.tiles} tiles (${Math.round(x.total)} g, ${f(x.purchases, 1)} purchases)`).join(' / ')} by Lv 6 / 11 / 16 / 21`],
