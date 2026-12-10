@@ -549,6 +549,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/fire-magic-3"
   },
+  "catkin-woman/holy-3": {
+    "base": "img/units/shared/catkin-woman/holy-3",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 159.10898965791569,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/holy-3"
+  },
   "catkin-woman/intimidation-1": {
     "base": "img/units/catkin-woman/intimidation",
     "canvas": "stock",
@@ -845,6 +853,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/two-handed-heavy-2"
   },
+  "catkin-woman/unorthodox-melee-2": {
+    "base": "img/units/shared/catkin-woman/unorthodox-melee-2",
+    "canvas": "v3",
+    "cm": 160,
+    "drawnCm": 159.99999999999997,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/unorthodox-melee-2"
+  },
   "catkin-woman/unorthodox-ranged-3": {
     "base": "img/units/shared/catkin-woman/unorthodox-ranged-3",
     "canvas": "v3",
@@ -944,6 +960,14 @@
     "cm": 192,
     "drawnCm": 192.0,
     "source": "E-0450:dragonkin-man/crafting-4"
+  },
+  "dragonkin-man/dark-magic-2": {
+    "base": "img/units/shared/dragonkin-man/dark-magic-2",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 173.36624353549598,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/dark-magic-2"
   },
   "dragonkin-man/doctor-1": {
     "base": "img/units/dragonkin-man/doctor",
@@ -1643,6 +1667,14 @@
     "cm": 176,
     "source": "E-0354:dragonkin-woman/unorthodox-spirit"
   },
+  "dragonkin-woman/spirit-nature-3": {
+    "base": "img/units/shared/dragonkin-woman/spirit-nature-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 150.56397693053643,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/spirit-nature-3"
+  },
   "dragonkin-woman/survival-1": {
     "base": "img/units/dragonkin-woman/survival",
     "canvas": "stock",
@@ -1814,6 +1846,14 @@
     "drawnCm": 164.4547028274668,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/draconic-3"
+  },
+  "easterner-man/elemental-magic-2": {
+    "base": "img/units/shared/easterner-man/elemental-magic-2",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 180.99805869590043,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/elemental-magic-2"
   },
   "easterner-man/faith-2": {
     "base": "img/units/shared/easterner-man/faith-2",
@@ -2724,6 +2764,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/fae-3"
   },
+  "elf-man/holy-2": {
+    "base": "img/units/shared/elf-man/holy-2",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 187.261588255693,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/holy-2"
+  },
   "elf-man/intimidation-1": {
     "base": "img/units/elf-man/intimidation",
     "canvas": "stock",
@@ -3167,6 +3215,14 @@
     "drawnCm": 178.0,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/dual-wield-2"
+  },
+  "elf-woman/faith-2": {
+    "base": "img/units/shared/elf-woman/faith-2",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 161.91537930668366,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/faith-2"
   },
   "elf-woman/firearm-3": {
     "base": "img/units/shared/elf-woman/firearm-3",
@@ -4391,6 +4447,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/throwing-3"
   },
+  "northerner-woman/two-handed-heavy-3": {
+    "base": "img/units/shared/northerner-woman/two-handed-heavy-3",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 172.2553973357832,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/two-handed-heavy-3"
+  },
   "northerner-woman/unorthodox-melee-2": {
     "base": "img/units/shared/northerner-woman/unorthodox-melee-2",
     "canvas": "v3",
@@ -5485,6 +5549,14 @@
     "drawnCm": 187.0,
     "source": "E-0450:southerner-man/roguery-5"
   },
+  "southerner-man/single-weapon-2": {
+    "base": "img/units/shared/southerner-man/single-weapon-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 180.66579789124512,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/single-weapon-2"
+  },
   "southerner-man/smithing-1": {
     "base": "img/units/southerner-man/smithing",
     "canvas": "stock",
@@ -6098,6 +6170,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/draconic-2"
   },
+  "westerner-man/dual-wield-3": {
+    "base": "img/units/shared/westerner-man/dual-wield-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 181.999063670412,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/dual-wield-3"
+  },
   "westerner-man/fae-3": {
     "base": "img/units/shared/westerner-man/fae-3",
     "canvas": "v3",
@@ -6113,6 +6193,14 @@
     "drawnCm": 179.64424549416893,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/fire-magic-3"
+  },
+  "westerner-man/firearm-2": {
+    "base": "img/units/shared/westerner-man/firearm-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 164.59298108575572,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/firearm-2"
   },
   "westerner-man/frost-magic-3": {
     "base": "img/units/shared/westerner-man/frost-magic-3",
@@ -7093,6 +7181,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/fae-2"
   },
+  "wolfkin-man/holy-3": {
+    "base": "img/units/shared/wolfkin-man/holy-3",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 188.82175226586102,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/holy-3"
+  },
   "wolfkin-man/intimidation-1": {
     "base": "img/units/wolfkin-man/intimidation",
     "canvas": "stock",
@@ -7423,6 +7519,14 @@
     "cm": 192,
     "drawnCm": 192,
     "source": "E-0491:m1-mxhupjj0"
+  },
+  "wolfkin-man/unorthodox-spirit-3": {
+    "base": "img/units/shared/wolfkin-man/unorthodox-spirit-3",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 197.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/unorthodox-spirit-3"
   },
   "wolfkin-man/weapon-and-shield-3": {
     "base": "img/units/shared/wolfkin-man/weapon-and-shield-3",
