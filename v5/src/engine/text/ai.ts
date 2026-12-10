@@ -663,8 +663,10 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   if (!hidden) say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`); // a hidden recruit is news only at its reveal
   const b = attackOf(m); // D-0561 item 8: then the merc's fight call, now that its class and name stand (D-0631: an improvised attack's too)
-  // D-0721: asked for a recruit not hired yet (hidden: its picks land; met: its names and text only) and a starter before the first End week
-  if ((open || s.roster.met.some(x => x.id === m.id)) && b) abilitiesRequest(s, m, b, Math.max(s.week, req.week));
+  // D-0721: asked for a recruit not hired yet (hidden: its picks land; met: its names and text only) and a starter before the first End week.
+  // D-1103 point 1367 (the designer: "i recruited him, but the abilities ai isnt called? ie the abilities isnt named?"): also for a unit
+  // already shown when this reply lands (a ticket opened before its card came back): its names and text only, as for a met one
+  if (b) abilitiesRequest(s, m, b, Math.max(s.week, req.week));
 }
 
 /** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
