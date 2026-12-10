@@ -13,6 +13,7 @@ Built on paper only (the designer: "just paper balance it, no need for tests etc
 - Late pacing: a rung every 13 weeks at Lv 20 (Lv 3: every 1-2 weeks). `quest.worldPerRung` (0.202) assumes rungs spread evenly over levels; with the new spacing the world level lags the table mid-game (rung 24 ≈ world 5.8 at Lv 8). Re-derive it from the rungs' landing levels.
 - The 4★ sub-rung boxes are worth 37-49 gold (the Skill XP they replaced): too small for 4★. Re-size them from the landing level's week.
 - Ask the designer: are the three added standing names fine, and is "the middle +1 manpower on a minor rung" read right (a +1 with a prize, no title change)?
+- The Mess Hall's Fruit is a T1 purchase now (point 1361): re-derive on paper (the walkthrough buys it; Lv 2's Morale 3 was the two Food goods) and fix `test/rations.test.ts` (it reads fruit as a Build ration), `auto-level`/`report-xp` tests that stock fruit without the toggle.
 - Then a fresh audit of the mechanisms (memory rule 13).
 
 ### BT-025 — The starting goods, after every Food item draws a full portion (2026-12-10, D-1103 points 1356-1357)

@@ -5572,13 +5572,20 @@
    ],
    "base": {
     "goods": [
-     "vegetables",
-     "fruit"
+     "vegetables"
     ],
     "text": ""
    },
    "opens": null,
    "upgrades": [
+    {
+     "kind": "toggle",
+     "name": "Fruit",
+     "tier": 1,
+     "consumes": [
+      "fruit"
+     ]
+    },
     {
      "kind": "toggle",
      "name": "Meal",

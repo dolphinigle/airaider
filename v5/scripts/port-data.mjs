@@ -130,9 +130,9 @@ for (const [category, name, status, jobs, build, opens, specials, bonus, cardNot
   if (made && !known.has(build)) warn(PC, `${name}: its Build good "${build}" is not one of its goods`);
   const upgrades = [];
   if (made) for (const [g, t] of [...made].sort((x, y) => x[1] - y[1])) if (g !== build) upgrades.push({ kind: 'yield', name: g, tier: t, good: g });
-  // D-1103 points 1349, 1356: a merc need's second T1 item opens by a T1 purchase at its building; Food's two (vegetables and fruit) both come
-  // with the Mess Hall's Build (the designer: "fruit is open from the start, mess ahll just make it give morale")
-  const withBuild = r => r.tier > 1 ? false : THRALL_BLD.has(name) || name === 'Mess Hall' || rows.filter(x => x.tier === 1).indexOf(r) === 0;
+  // D-1103 points 1349, 1356: a merc need's second T1 item opens by a T1 purchase at its building, Food's fruit too (point 1361, the designer:
+  // "no its bought by default, it shouldnt be"; was both with the Mess Hall's Build, point 1356)
+  const withBuild = r => r.tier > 1 ? false : THRALL_BLD.has(name) || rows.filter(x => x.tier === 1).indexOf(r) === 0;
   if (rows) for (const r of rows) if (!withBuild(r)) upgrades.push({ kind: 'toggle', name: r.label, tier: r.tier, consumes: r.goods });
   for (const x of toggles.filter(x => x.building === name)) upgrades.push({ kind: 'toggle', name: x.label, tier: x.tier, consumes: [x.good] });
   for (const [label, t] of specials) upgrades.push({ kind: 'special', name: label, tier: t });
