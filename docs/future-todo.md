@@ -844,3 +844,11 @@ The designer, verbatim: "add small todo for v6 to rename manpower to command lim
 The designer, verbatim: "for v6, add a todo: ability for users to allow images they generated to be used by other players -- this is the ai server's job. specifically, requests made by user carrying a certain flag that asks to draw both pose and splash arts can be flagged so it allows the art to be used by other players too."
 
 So the AI server (FT-064) takes an opt-in flag on a player's art request: a request that draws both the poses (the sprite sheet) and the splash art of a unit can carry it, and the server then keeps that art for other players' games too. The client only sets the flag; storing the shared art, and dealing it to other players, is the server's work.
+
+## FT-096 — Sprite scaling never clips: fit into the cell instead
+
+**Status:** open, tomorrow (2026-12-12) · **Reported:** 2026-12-11
+
+The designer, verbatim: "btw for tmr: add a safeguard: if you were to enlarge a sprite etc and it would CLIP or go over the borders, then dont and just fit it into the max size without clipping".
+
+So wherever the art pipeline scales a frame up (the unit art's "Scaling the frames" step in `v5/server/unitart/cut.py`, which sizes each frame to the unit's height; any other sprite or picture scaled the same way), it first checks the scaled frame against the frame or cell's bounds. If the scale would push any part past an edge, it uses the largest scale that still fits instead, so nothing is clipped. Check every place a sprite, splash or face is enlarged, not just this one.
