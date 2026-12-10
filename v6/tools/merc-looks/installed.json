@@ -935,6 +935,14 @@
     "cm": 199,
     "source": "E-0354:dragonkin-man/doctor"
   },
+  "dragonkin-man/firearm-3": {
+    "base": "img/units/shared/dragonkin-man/firearm-3",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 192.78606965174131,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/firearm-3"
+  },
   "dragonkin-man/intimidation-1": {
     "base": "img/units/dragonkin-man/intimidation",
     "canvas": "stock",
@@ -1217,6 +1225,14 @@
     "drawnCm": 199.0,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-magic-2"
+  },
+  "dragonkin-man/unorthodox-ranged-2": {
+    "base": "img/units/shared/dragonkin-man/unorthodox-ranged-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 165.67840948726894,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/unorthodox-ranged-2"
   },
   "dragonkin-woman/alchemy-1": {
     "base": "img/units/dragonkin-woman/alchemy",
@@ -1605,6 +1621,14 @@
     "drawnCm": 172.0,
     "source": "E-0450:dragonkin-woman/tailoring-4"
   },
+  "dragonkin-woman/throwing-3": {
+    "base": "img/units/shared/dragonkin-woman/throwing-3",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/throwing-3"
+  },
   "dragonkin-woman/two-handed-heavy-2": {
     "base": "img/units/shared/dragonkin-woman/two-handed-heavy-2",
     "canvas": "v3",
@@ -1628,6 +1652,14 @@
     "drawnCm": 161.32560428743304,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/unorthodox-ranged-3"
+  },
+  "dragonkin-woman/unorthodox-spirit-2": {
+    "base": "img/units/shared/dragonkin-woman/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 171.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/unorthodox-spirit-2"
   },
   "easterner-man/alchemy-1": {
     "base": "img/units/easterner-man/alchemy",
@@ -2149,6 +2181,14 @@
     "cm": 168,
     "drawnCm": 168.0,
     "source": "E-0450:easterner-woman/doctor-3"
+  },
+  "easterner-woman/fae-2": {
+    "base": "img/units/shared/easterner-woman/fae-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.9968615964013,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/fae-2"
   },
   "easterner-woman/firearm-3": {
     "base": "img/units/shared/easterner-woman/firearm-3",
@@ -3378,6 +3418,14 @@
     "cm": 185,
     "source": "E-0354:northerner-man/leadership"
   },
+  "northerner-man/lightning-magic-2": {
+    "base": "img/units/shared/northerner-man/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 169.2524682651622,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/lightning-magic-2"
+  },
   "northerner-man/lore-1": {
     "base": "img/units/northerner-man/lore",
     "canvas": "stock",
@@ -3665,6 +3713,14 @@
     "cm": 183,
     "drawnCm": 169.19267017811012,
     "source": "E-0450:northerner-man/tailoring-5"
+  },
+  "northerner-man/throwing-3": {
+    "base": "img/units/shared/northerner-man/throwing-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 166.7778519012675,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/throwing-3"
   },
   "northerner-woman/alchemy-1": {
     "base": "img/units/northerner-woman/alchemy",
@@ -5273,6 +5329,14 @@
     "cm": 172,
     "source": "E-0354:southerner-woman/crafting"
   },
+  "southerner-woman/dark-magic-3": {
+    "base": "img/units/shared/southerner-woman/dark-magic-3",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.9983387784484,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/dark-magic-3"
+  },
   "southerner-woman/doctor-1": {
     "base": "img/units/southerner-woman/doctor",
     "canvas": "stock",
@@ -5326,6 +5390,14 @@
     "cm": 170,
     "drawnCm": 170.0,
     "source": "E-0450:southerner-woman/leadership-5"
+  },
+  "southerner-woman/lightning-magic-2": {
+    "base": "img/units/shared/southerner-woman/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 173.31314151102137,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/lightning-magic-2"
   },
   "southerner-woman/lore-1": {
     "base": "img/units/southerner-woman/lore",
@@ -5588,6 +5660,14 @@
     "drawnCm": 176.0,
     "source": "E-0450:southerner-woman/tailoring-2"
   },
+  "southerner-woman/two-handed-graceful-3": {
+    "base": "img/units/shared/southerner-woman/two-handed-graceful-3",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 165.23289970625262,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/two-handed-graceful-3"
+  },
   "westerner-man/alchemy-1": {
     "base": "img/units/westerner-man/alchemy",
     "canvas": "stock",
@@ -5707,6 +5787,14 @@
     "cm": 183,
     "drawnCm": 183.0,
     "source": "E-0450:westerner-man/leadership-3"
+  },
+  "westerner-man/lightning-magic-2": {
+    "base": "img/units/shared/westerner-man/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 173.63120731566153,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/lightning-magic-2"
   },
   "westerner-man/lore-1": {
     "base": "img/units/westerner-man/lore",
@@ -6585,6 +6673,14 @@
     "cm": 190,
     "source": "E-0354:wolfkin-man/leadership"
   },
+  "wolfkin-man/lightning-magic-2": {
+    "base": "img/units/shared/wolfkin-man/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 179.61711711711712,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/lightning-magic-2"
+  },
   "wolfkin-man/lore-1": {
     "base": "img/units/wolfkin-man/lore",
     "canvas": "stock",
@@ -7288,6 +7384,14 @@
     "drawnCm": 167.0,
     "source": "E-0450:wolfkin-woman/tailoring-3"
   },
+  "wolfkin-woman/throwing-3": {
+    "base": "img/units/shared/wolfkin-woman/throwing-3",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 135.4443977394797,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/throwing-3"
+  },
   "wolfkin-woman/two-handed-graceful-2": {
     "base": "img/units/shared/wolfkin-woman/two-handed-graceful-2",
     "canvas": "v3",
@@ -7295,6 +7399,14 @@
     "drawnCm": 166.0,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/two-handed-graceful-2"
+  },
+  "wolfkin-woman/unarmed-3": {
+    "base": "img/units/shared/wolfkin-woman/unarmed-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 145.24328249818447,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/unarmed-3"
   },
   "wolfkin-woman/unorthodox-spirit-2": {
     "base": "img/units/shared/wolfkin-woman/unorthodox-spirit-2",
