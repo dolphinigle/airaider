@@ -375,11 +375,11 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Check:** `R36` (the T1 items the Lv 7 threshold asks are 5 of the 7 T1 options; Quarters' items are its fixed goods, 1 at T1 and 2 at each of T2-T4 (hides; furniture and candles; cushions and books; luxury furniture and armour, D-1103 points 982, 983), none from the picks' pools, so no pick enters the options).
 - **Status:** holds (D-1139).
 
-**R37. Thralls are pegged to mercs, and a thrall's upkeep share is derived from company parity:** one master to four thralls at equal levels, a thrall works by the merc's formula, and its upkeep T = z × (a merc's Morale goods + its share of the staff service + its wage). The share z is derived, never set: the share at which a thrall company (the squad and the masters, (m − squad) / (1 + k h), are mercs; every other place a thrall's, the Morale and Prestige places too; the Guild Hall left out) leaves what a merc company leaves on the same row, counting the masters' Torture Chamber toggle goods (base × tog a master) and the Prestige and Dormitory toggles' goods and the decay as the row has them: z = [supply − mercs U + W − dM − pGoods − dGoods − the masters' toggle goods − mercs w + m w] / [N (U + w)], read at Lv 11 / 16 / 21 (principle 12, the rows thralls live on), the lowest, rounded down to the tenth, so a thrall company comes out very slightly ahead. The Morale staff's service W splits by weight, a merc 1 and a thrall z: a merc gets W / (mercs + z thralls), a thrall z W / (…) as Terror; all of W is given out, so the split never changes the company's total. A thrall's dread goods are T less its share in the thrall company (the least a thrall gets).
-- Designer: "make entertainer provide BOTH MORALE AND TERROR" (D-1067); on the service, "a merc counts as (1), a thrall counts as (3/4). so say you have 2 mercs 2 thralls, then a 100 wp entertainer effect on a merc is: 1 / (2 + 2 * 3/4), while effect on thrall is (3/4) / (2 + 2 * 3/4), yea?"; then "so now say that this number "3/4" should instead be DERIVED from this mathing, not fixed. if the facts change (eg we change thrallmaster to support 3 instead of 4) this should be re-derived. 0.7 is fine i think, make thralls very slightly better yea?" and "just make sure the mathing is correct, like taking care the torture chamber toggles etc" (D-1103 point 1269; replaces D-1060's fixed ¾, whose 4/3 consequence, D-1061, left out the masters' toggle goods and how the service spreads).
+**R37. Thralls are pegged to mercs, and a thrall's upkeep share is derived from company parity:** one master to four thralls at equal levels, a thrall works by the merc's formula, and its upkeep T = z × (a merc's Morale goods + its share of the staff service + its wage). The share z is derived, never set: the share at which a thrall company (the squad and the masters, (m − squad) / (1 + k h), are mercs; every other place a thrall's, the Morale and Prestige places too; the Guild Hall left out) leaves what a merc company leaves on the same row, counting the masters' Torture Chamber toggle goods (base × tog a master) and the Prestige and Dormitory toggles' goods and the decay as the row has them: z = [supply − mercs U + W − dM − pGoods − dGoods − the masters' toggle goods − mercs w + m w] / [N (U + w)], read at Lv 11 / 16 / 21 (principle 12, the rows thralls live on), the lowest, rounded down to the hundredth (D-1103 point 1337; was the tenth), so a thrall company comes out very slightly ahead. The Morale staff's service W splits by weight, a merc 1 and a thrall z: a merc gets W / (mercs + z thralls), a thrall z W / (…) as Terror; all of W is given out, so the split never changes the company's total. A thrall's dread goods are T less its share in the thrall company (the least a thrall gets).
+- Designer: "make entertainer provide BOTH MORALE AND TERROR" (D-1067); on the service, "a merc counts as (1), a thrall counts as (3/4). so say you have 2 mercs 2 thralls, then a 100 wp entertainer effect on a merc is: 1 / (2 + 2 * 3/4), while effect on thrall is (3/4) / (2 + 2 * 3/4), yea?"; then "so now say that this number "3/4" should instead be DERIVED from this mathing, not fixed. if the facts change (eg we change thrallmaster to support 3 instead of 4) this should be re-derived. 0.7 is fine i think, make thralls very slightly better yea?" and "just make sure the mathing is correct, like taking care the torture chamber toggles etc" (D-1103 point 1269; replaces D-1060's fixed ¾, whose 4/3 consequence, D-1061, left out the masters' toggle goods and how the service spreads); on the leeway (point 1337: at 0.7 a thrall company sat 1.2-1.5 mercs of WP over a merc company on every difficulty, 6.0 at Lv 21 on Normal against the mercs' 3.5): "ok restore is to 0.75" (the hundredth gives it: Lv 16's parity 0.754).
 - **Reads:** every row; the morale and thralls blocks; `morale.thrallWeight` (the engine's weight, `base/wp.ts servicePoints`).
-- **Check:** `R37` (U = the merc's Morale goods with the squad in + its staff service; 1 master : 4 thralls; z the lowest parity at Lv 11 / 16 / 21 rounded down to the tenth, at or under each; the engine's `morale.thrallWeight` = z; a master handles 4 thralls in the engine with the Chamber's toggles on).
-- **Status:** holds (D-1103 point 1269, re-derived 2026-12-09): parity 0.783 / 0.754 / 0.765, so z = 0.7 (Y1 0.189, was 0.202 at ¾).
+- **Check:** `R37` (U = the merc's Morale goods with the squad in + its staff service; 1 master : 4 thralls; z the lowest parity at Lv 11 / 16 / 21 rounded down to the hundredth, at or under each; the engine's `morale.thrallWeight` = z; a master handles 4 thralls in the engine with the Chamber's toggles on).
+- **Status:** holds (D-1103 point 1337, re-derived 2026-12-10): parity 0.783 / 0.754 / 0.765, so z = 0.75 at the hundredth (was 0.7 at the tenth, point 1269): `morale.dreadLevelWp` 0.202 / 0.661 / 1.42 / 2.938 (was 0.189 / 0.617 / 1.325 / 2.742), `morale.terrorForLevel` up 7-8% (Lv 21 141, was 131), the cell relic's Terror a point 1.35 (was 1.27). A thrall company now leaves 1.0-1.3 mercs of WP over a merc company on Hard at Lv 11-21 (was 1.9-2.4) and 5.2 at Lv 21 on Normal (was 6.0; the leeway block).
 
 **R38. The dread items use the mercs' formula:** Y1 = a thrall's dread goods at the Lv 3 row ÷ the T1 dread items drawn there; Y_t = Y1 × P(mid_t) / P(mid_1).
 - Designer: "shouldnt the formula is exactly the asme with mercs???" (D-1069).
@@ -1225,18 +1225,18 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 <!-- balance:morale:start -->
 | Tier | Peak Lv | Goods a merc needs at the peak (WP a week) | The tier's full Morale goods (WP a merc week) | Options (goods items to the tier + its rooms) | **One option's draw (WP a merc week)** | Its Morale (shown) | Thralls: dread goods at the peak (T less the staff service) | Dread options (to the tier) | **A dread item's draw at the tier** (the mercs' formula, D-1069) | Its Terror | Against a merc's per-option draw |
 |---|---|---|---|---|---|---|---|---|---|---|---|
-| T1 | 6 | 1.90 | 2.65 | 7 + 0 | 0.379 | 3.8 | 1.40 | 6 | 0.189 | 1.9 | 0.70x |
-| T2 | 11 | 5.59 | 27.44 | 27 + 0 | 1.239 | 12.4 | 4.16 | 18 | 0.617 | 6.2 | 2.98x |
-| T3 | 16 | 9.53 | 86.74 | 47 + 0 | 2.664 | 26.6 | 7.19 | 30 | 1.325 | 13.3 | 6.54x |
-| T4 | 21 | 15.79 | 235.45 | 67 + 0 | 5.513 | 55.1 | 11.96 | 42 | 2.742 | 27.4 | 11.63x |
+| T1 | 6 | 1.90 | 2.65 | 7 + 0 | 0.379 | 3.8 | 1.50 | 6 | 0.202 | 2.0 | 0.75x |
+| T2 | 11 | 5.59 | 27.44 | 27 + 0 | 1.239 | 12.4 | 4.48 | 18 | 0.661 | 6.6 | 3.19x |
+| T3 | 16 | 9.53 | 86.74 | 47 + 0 | 2.664 | 26.6 | 7.76 | 30 | 1.420 | 14.2 | 7.00x |
+| T4 | 21 | 15.79 | 235.45 | 67 + 0 | 5.513 | 55.1 | 12.94 | 42 | 2.938 | 29.4 | 12.46x |
 
 **Target completeness, a guideline** (R36, D-1100 point 20: "a ROUGH GUIDELINE"): the share of a tier's full Morale set a merc has on at the tier's peak on the walkthrough (its Morale goods a merc there over the tier's options at their size): T1 71%, T2 20%, T3 11%, T4 7%. Not an input and not an indicator.
 
 | Level | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 | 14 | 15 | 16 | 17 | 18 | 19 | 20 | 21 |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 | Morale to reach it | 0 | 0 | 3 | 6 | 9 | 13 | 17 | 26 | 35 | 44 | 53 | 62 | 72 | 83 | 94 | 105 | 117 | 133 | 149 | 166 | 184 |
-| Terror to reach it (a thrall: 0.7 of a merc's Morale goods, staff service and wage, the share derived from parity, D-1103 point 1269) | 0 | 2 | 4 | 6 | 8 | 10 | 13 | 19 | 25 | 31 | 38 | 45 | 52 | 60 | 68 | 76 | 84 | 95 | 107 | 119 | 131 |
-| A thrall's upkeep T: its staff service + its dread goods (WP, D-1067) | 0.80: 0 + 0.80 | 0.80: 0 + 0.80 | 1.13: 0 + 1.13 | 1.13: 0 + 1.13 | 1.40: 0 + 1.40 | 1.40: 0 + 1.40 | 2.52: 0 + 2.52 | 3.00: 0 + 3.00 | 3.60: 0 + 3.60 | 4.11: 0.24 + 3.87 | 4.64: 0.48 + 4.16 | 5.28: 0.50 + 4.77 | 6.09: 0.51 + 5.58 | 6.83: 0.76 + 6.07 | 7.68: 1.02 + 6.65 | 8.48: 1.29 + 7.19 | 9.60: 1.42 + 8.18 | 10.75: 1.55 + 9.20 | 11.93: 1.67 + 10.26 | 13.16: 2.10 + 11.07 | 14.51: 2.55 + 11.96 |
+| Terror to reach it (a thrall: 0.75 of a merc's Morale goods, staff service and wage, the share derived from parity, D-1103 point 1269) | 0 | 2 | 4 | 6 | 8 | 11 | 14 | 21 | 28 | 35 | 42 | 49 | 56 | 64 | 72 | 81 | 90 | 102 | 114 | 127 | 141 |
+| A thrall's upkeep T: its staff service + its dread goods (WP, D-1067) | 0.85: 0 + 0.85 | 0.85: 0 + 0.85 | 1.21: 0 + 1.21 | 1.21: 0 + 1.21 | 1.50: 0 + 1.50 | 1.50: 0 + 1.50 | 2.70: 0 + 2.70 | 3.22: 0 + 3.22 | 3.85: 0 + 3.85 | 4.40: 0.25 + 4.16 | 4.97: 0.49 + 4.48 | 5.65: 0.52 + 5.14 | 6.52: 0.52 + 6.00 | 7.32: 0.78 + 6.54 | 8.23: 1.05 + 7.18 | 9.08: 1.32 + 7.76 | 10.28: 1.45 + 8.84 | 11.52: 1.58 + 9.94 | 12.78: 1.71 + 11.07 | 14.10: 2.14 + 11.96 | 15.54: 2.61 + 12.94 |
 | Its Defiance (the row's Merc WP, D-1063) | 1 | 1.50 | 2.05 | 2.63 | 3.22 | 3.85 | 4.72 | 5.67 | 6.70 | 7.81 | 9 | 10.66 | 12.46 | 14.40 | 16.48 | 18.70 | 22.14 | 25.84 | 29.80 | 34.02 | 38.50 |
 | Thralls a master handles, the Chamber's toggles off / on (its row's E holds their net) | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 4 / 4 | 3.83 / 4 | 3.68 / 4 | 3.55 / 4 | 3.44 / 4 | 3.33 / 4 | 3.15 / 4 | 2.99 / 4 | 2.85 / 4 | 2.74 / 4 | 2.64 / 4 | 2.54 / 4 | 2.46 / 4 | 2.39 / 4 | 2.33 / 4 | 2.29 / 4 |
 | A thrall company's parity: the share at which it nets what a merc company nets (R37; z the lowest at Lv 11 / 16 / 21, rounded down) | 0.564 | 0.679 | 0.817 | 1.202 | 1.162 | 1.459 | 0.814 | 0.804 | 0.789 | 0.786 | 0.783 | 0.778 | 0.768 | 0.763 | 0.757 | 0.754 | 0.756 | 0.758 | 0.761 | 0.764 | 0.765 |
@@ -1249,10 +1249,38 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 <!-- balance:thralls:start -->
 | Tier | Opens (week) | Captives a week (one every N weeks) | Captives over the tier | Thralls held by its peak (all broken, an upper bound) | Dread items on to hold its first level | To climb past its peak (of the options) | Masters at the peak (toggles on): Defiance / a master's Control, whole | Their manpower | Thralls' net less the masters' upkeep (WP a week) | The same manpower in mercs | Gain (whole masters) | Gain at the exact masters (the peg) | Of the company's WP (whole) |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| T2 | 48.6 | 0.015 (66.2) | 1.1 | 1.1 | 3 | 7 of 18 | 0.28 → 1 | 1.6 | -1.7 | 3.7 | -5.4 | 1 | -3.4% |
-| T3 | 122.7 | 0.016 (62.5) | 2.1 | 3.2 | 4 | 6 of 30 | 0.8 → 1 | 2.6 | 20.6 | 17.1 | 3.4 | 7.2 | 0.7% |
-| T4 | 252.6 | 0.016 (62.5) | 3.2 | 6.4 | 3 | 4 of 42 (Lv 21, the cap) | 1.6 → 2 | 5.2 | 111.8 | 92.3 | 19.5 | 35 | 1.6% |
+| T2 | 48.6 | 0.015 (66.2) | 1.1 | 1.1 | 3 | 7 of 18 | 0.28 → 1 | 1.6 | -2.1 | 3.7 | -5.8 | 0.7 | -3.7% |
+| T3 | 122.7 | 0.016 (62.5) | 2.1 | 3.2 | 4 | 6 of 30 | 0.8 → 1 | 2.6 | 18.6 | 17.1 | 1.5 | 5.3 | 0.3% |
+| T4 | 252.6 | 0.016 (62.5) | 3.2 | 6.4 | 3 | 4 of 42 (Lv 21, the cap) | 1.6 → 2 | 5.2 | 105.2 | 92.3 | 12.9 | 28.4 | 1.1% |
 <!-- balance:thralls:end -->
+
+**The leeway each game difficulty leaves** (D-1103 point 1337; derive.mjs `th.leeway`). The paper is balanced at 100% of the need and dread goods. A difficulty draws `difficulty.needs` of them (Hard 0.95, Normal 0.75, Easy 0.5; the points unchanged, point 975), so a company keeps the rest as spare WP, shown here in mercs' worth of the row's Merc WP. A merc company: (1 − needs) × its mercs' Morale goods (T1: the walkthrough's draw, plus the stock the T1 row carries, R24; under 0 at Lv 1-2 the opening pays). A thrall company (from T2, point 1276): its parity gap at 100% ((parity − z) × its thralls × (U + w), R37) plus (1 − needs) × its mercs' Morale goods and its thralls' dread goods. Normal's and Easy's +1 / +2 manpower (point 1212) is not counted. The designer: "can we just adjust this number so on normal you have 3-5 manpower leeawy at level 21" (Normal's 0.75 gives 3.5 a merc company and about 5 a thrall company, so the number stays), "yeah i think this is fine".
+
+<!-- balance:leeway:start -->
+| Lv | Merc WP | Merc company: Hard (0.95) | Merc company: Normal (0.75) | Merc company: Easy (0.5) | Thrall company: Hard (0.95) | Thrall company: Normal (0.75) | Thrall company: Easy (0.5) |
+|---|---|---|---|---|---|---|---|
+| 1 | 1 | -0.3 | 0.4 | 1.2 | – | – | – |
+| 2 | 1.50 | -0.2 | 0.3 | 0.8 | – | – | – |
+| 3 | 2.05 | 0.2 | 0.9 | 1.8 | – | – | – |
+| 4 | 2.63 | 1.1 | 1.8 | 2.7 | – | – | – |
+| 5 | 3.22 | 1.3 | 2.1 | 3.1 | – | – | – |
+| 6 | 3.85 | 2.2 | 3.0 | 3.9 | – | – | – |
+| 7 | 4.72 | 0.4 | 1.9 | 3.7 | 0.9 | 2.8 | 5.1 |
+| 8 | 5.67 | 0.4 | 2.2 | 4.4 | 1.1 | 3.3 | 6.1 |
+| 9 | 6.70 | 0.5 | 2.6 | 5.2 | 1.1 | 3.8 | 7.1 |
+| 10 | 7.81 | 0.5 | 2.7 | 5.4 | 1.2 | 4.0 | 7.5 |
+| 11 | 9 | 0.6 | 2.8 | 5.6 | 1.2 | 4.2 | 7.9 |
+| 12 | 10.66 | 0.6 | 2.9 | 5.8 | 1.2 | 4.3 | 8.1 |
+| 13 | 12.46 | 0.6 | 3.2 | 6.4 | 1.1 | 4.6 | 8.8 |
+| 14 | 14.40 | 0.7 | 3.3 | 6.6 | 1.1 | 4.6 | 9.1 |
+| 15 | 16.48 | 0.7 | 3.4 | 6.7 | 1.1 | 4.7 | 9.3 |
+| 16 | 18.70 | 0.7 | 3.4 | 6.9 | 1.0 | 4.8 | 9.5 |
+| 17 | 22.14 | 0.7 | 3.4 | 6.9 | 1.1 | 4.8 | 9.6 |
+| 18 | 25.84 | 0.7 | 3.5 | 6.9 | 1.1 | 4.9 | 9.6 |
+| 19 | 29.80 | 0.7 | 3.5 | 6.9 | 1.2 | 5.0 | 9.7 |
+| 20 | 34.02 | 0.7 | 3.5 | 7.0 | 1.3 | 5.1 | 9.8 |
+| 21 | 38.50 | 0.7 | 3.5 | 7.0 | 1.3 | 5.2 | 10.0 |
+<!-- balance:leeway:end -->
 
 **Morale and Prestige in WP at the tier peaks** (R13):
 
@@ -1514,7 +1542,7 @@ R79, R80.
 |---|---|---|---|---|---|---|---|---|
 | vegetables | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 | 1 | Farm: gathered → 0.3792 |
 | grain | T1 | 1 | T1 unit | 0.379 | 3.8 | - | - | Farm: gathered → 0.3792 |
-| flax | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 dread | 0.50 | Farm: gathered → 0.3792 |
+| flax | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 dread | 0.53 | Farm: gathered → 0.3792 |
 | fruit | T1 | 1 | T1 unit | 0.379 | 3.8 | - | - | Farm: gathered → 0.3792 |
 | flowers | T1 | 1 | 0.946 WP (its window 0.65-1.24) | 0.946 | 9.5 | - | - | Farm: gathered → 0.9464 |
 | smokeleaf | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 | 1 | Farm: gathered → 0.3792 |
@@ -1526,29 +1554,29 @@ R79, R80.
 | fertilizer | T2 | 1 | T1 unit | 0.379 | 3.8 | - | - | Pasture: gathered → 0.3792 |
 | hides | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 | 1 | Hunter's Lodge: gathered → 0.3792 |
 | herbs | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 | 1 | Hunter's Lodge: gathered → 0.3792 |
-| fish | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T2 dread | 1.63 | Hunter's Lodge: gathered → 0.3792 |
+| fish | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T2 dread | 1.74 | Hunter's Lodge: gathered → 0.3792 |
 | mushrooms | T1 | 1 | 0.954 WP (its window 0.67-1.24) | 0.954 | 9.5 | - | - | Hunter's Lodge: gathered → 0.9538 |
-| beasts | T4 | 1.742 | T4 item (pinned) | 5.513 | 55.1 | T4 dread | 0.50 | Hunter's Lodge: 0.5104 cages + 0.7978 meat → 3.1642 |
+| beasts | T4 | 1.742 | T4 item (pinned) | 5.513 | 55.1 | T4 dread | 0.53 | Hunter's Lodge: 0.5104 cages + 0.7978 meat → 3.1642 |
 | wood | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 (build material) | 1 | Work Yard: gathered → 0.3792 |
 | water | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T1 | 1 | Work Yard: gathered → 0.3792 |
 | sand | T1 | 1 | T1 unit | 0.379 | 3.8 | - | - | Work Yard: gathered → 0.3792 |
 | clay | T1 | 1 | T1 unit | 0.379 | 3.8 | - | - | Work Yard: gathered → 0.3792 |
 | bricks | T2 | 1.500 | T2 unit | 1.239 | 12.4 | - | - | Work Yard: 0.5447 clay + 0.5447 coal → 0.8263 |
-| stone | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T2 dread (build material) | 1.63 | Mine: gathered → 0.3792 |
+| stone | T1 | 1 | T1 item (pinned) | 0.379 | 3.8 | T2 dread (build material) | 1.74 | Mine: gathered → 0.3792 |
 | ore | T1 | 1 | T1 unit | 0.379 | 3.8 | - | - | Mine: gathered → 0.3792 |
 | coal | T2 | 1 | T1 item (pinned) | 0.379 | 3.8 | T2 | 3.27 | Mine: gathered → 0.3792 |
 | salt | T1 | 1 | 1.666 WP (its window 0.67-2.66) | 1.666 | 16.7 | - | - | Mine: gathered → 1.666 |
 | gems | T4 | 1.703 | T4 unit | 5.513 | 55.1 | - | - | Mine: 1 stone + 0.5506 bombs → 3.6666 |
 | woodenware | T2 | 1.250 | T2 unit | 1.239 | 12.4 | - | - | Workshop: 0.6537 wood → 0.9915 |
 | planks | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T2 (build material) | 3.27 | Workshop: 0.2 wood → 0.3034 |
-| rope | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T2 dread | 1.63 | Workshop: 0.2 flax → 0.3034 |
+| rope | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T2 dread | 1.74 | Workshop: 0.2 flax → 0.3034 |
 | furniture | T2 | 1.313 | T2 item (pinned) | 1.239 | 12.4 | T2 (build material) | 1 | Workshop: 0.7782 planks → 0.9443 |
-| practice weapons | T2 | 1.625 | T2 item (pinned) | 1.239 | 12.4 | T3 dread | 1.07 | Workshop: 0.6285 planks + 0.2332 leather → 0.7627 |
+| practice weapons | T2 | 1.625 | T2 item (pinned) | 1.239 | 12.4 | T3 dread | 1.15 | Workshop: 0.6285 planks + 0.2332 leather → 0.7627 |
 | cushions | T3 | 1.625 | T3 item (pinned) | 2.664 | 26.6 | T3 | 1 | Workshop: 1 linen + 0.4133 wool → 1.7723 |
 | luxury furniture | T4 | 2.164 | T4 item (pinned) | 5.513 | 55.1 | T4 (build material) | 1 | Workshop: 0.6744 furniture + 0.3885 cushions + 0.4109 velvet → 2.5473 |
 | glassware | T3 | 1.875 | T3 unit | 2.664 | 26.6 | - | - | Workshop: 0.9366 sand + 0.4299 lye + 0.9366 coal → 1.4206 |
 | linen | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T1 | 1 | Tailor: 0.2 flax → 0.3034 |
-| rags | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T1 dread | 0.50 | Tailor: 0.2 hides → 0.3034 |
+| rags | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T1 dread | 0.53 | Tailor: 0.2 hides → 0.3034 |
 | leather | T1 | 1.250 | 1.022 WP (its window 0.80-1.24) | 1.022 | 10.2 | - | - | Tailor: 0.539 hides → 0.8177 |
 | basic clothes | T2 | 1.313 | T2 item (pinned) | 1.239 | 12.4 | T2 | 1 | Tailor: 0.7782 linen → 0.9443; Tailor: 0.2381 wool → 0.9443 |
 | boots | T2 | 1.313 | T2 item (pinned) | 1.239 | 12.4 | T2 | 1 | Tailor: 0.2887 leather → 0.9443 |
@@ -1560,11 +1588,11 @@ R79, R80.
 | fine clothes | T4 | 1.992 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Tailor: 0.4464 velvet + 1 linen + 1 hides → 3.565 |
 | fine boots | T4 | 2.141 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Tailor: 0.7874 leather + 0.4078 buckles + 0.3927 dye → 2.5754 |
 | iron | T1 | 1.500 | 0.916 WP (its window 0.59-1.24) | 0.916 | 9.2 | - | - | Smithy: 0.4024 ore + 0.4024 wood → 0.6105; Smithy: 0.4024 ore + 0.4024 coal → 0.6105 |
-| iron tools | T2 | 1.688 | T2 item (pinned) | 1.239 | 12.4 | T3 dread (durable) | 1.07 | Smithy: 0.3008 iron + 0.6052 planks → 0.7345 |
-| cages | T3 | 1.719 | T3 item (pinned) | 2.664 | 26.6 | T3 dread | 0.50 | Smithy: 0.3342 steel + 1 rope → 1.6549 |
+| iron tools | T2 | 1.688 | T2 item (pinned) | 1.239 | 12.4 | T3 dread (durable) | 1.15 | Smithy: 0.3008 iron + 0.6052 planks → 0.7345 |
+| cages | T3 | 1.719 | T3 item (pinned) | 2.664 | 26.6 | T3 dread | 0.53 | Smithy: 0.3342 steel + 1 rope → 1.6549 |
 | armaments | T3 | 2 | 1.725 WP (its window 1.02-2.43) | 1.725 | 17.2 | - | - | Smithy: 0.3531 iron + 0.7106 planks + 0.2636 leather → 0.8623 |
 | steel | T3 | 1.625 | 1.884 WP (its window 1.30-2.46) | 1.884 | 18.8 | - | - | Smithy: 0.4748 iron + 0.7643 coal → 1.1593 |
-| steel tools | T4 | 1.719 | T4 item (pinned) | 5.513 | 55.1 | T4 dread (durable) | 0.50 | Smithy: 0.6916 steel + 1 planks → 3.8304 |
+| steel tools | T4 | 1.719 | T4 item (pinned) | 5.513 | 55.1 | T4 dread (durable) | 0.53 | Smithy: 0.6916 steel + 1 planks → 3.8304 |
 | armour | T4 | 2.141 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Smithy: 0.5553 steel + 1 linen + 0.4078 buckles → 3.0009 |
 | machinery | T4 | 2.031 | T4 item (pinned) | 5.513 | 55.1 | T4 (build material) | 1 | Smithy: 0.5852 steel + 1 rope + 1 oil → 3.6516 |
 | oil | T1 | 1.250 | T1 item (pinned) | 0.379 | 3.8 | T2 | 3.27 | Alchemy Lab: 0.2 fish → 0.3034; Alchemy Lab: 0.2 flax → 0.3034 |
@@ -1582,13 +1610,13 @@ R79, R80.
 | medicines | T4 | 2.211 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Apothecary: 1 bandages + 0.7858 salve + 0.4607 potion → 2.9322 |
 | tea | T4 | 2.188 | 1.947 WP (its window 1.24-2.65) | 1.947 | 19.5 | - | - | Apothecary: 0.2351 flowers + 0.2244 sugar + 0.2244 honey + 0.7334 milk → 0.8901 |
 | opium | T4 | 2.109 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Apothecary: 0.3832 sweet resin + 0.4599 glassware + 0.6904 flowers → 2.6133 |
-| poison | T3 | 1.664 | T3 item (pinned) | 2.664 | 26.6 | T3 dread | 0.50 | Apothecary: 0.4229 flowers + 0.2488 moonshine → 1.6008; Apothecary: 0.4196 mushrooms + 0.2488 moonshine → 1.6008 |
-| gruel | T1 | 1.500 | T1 item (pinned) | 0.379 | 3.8 | T2 dread | 1.63 | Kitchen: 0.1667 grain + 0.1667 water → 0.2528; Kitchen: 0.1667 vegetables + 0.1667 water → 0.2528 |
+| poison | T3 | 1.664 | T3 item (pinned) | 2.664 | 26.6 | T3 dread | 0.53 | Apothecary: 0.4229 flowers + 0.2488 moonshine → 1.6008; Apothecary: 0.4196 mushrooms + 0.2488 moonshine → 1.6008 |
+| gruel | T1 | 1.500 | T1 item (pinned) | 0.379 | 3.8 | T2 dread | 1.74 | Kitchen: 0.1667 grain + 0.1667 water → 0.2528; Kitchen: 0.1667 vegetables + 0.1667 water → 0.2528 |
 | soup | T2 | 1.500 | T2 item (pinned) | 1.239 | 12.4 | T2 | 1 | Kitchen: 0.5447 fish + 0.5447 water → 0.8263; Kitchen: 0.2166 mushrooms + 0.5447 water → 0.8262 |
 | sugar | T2 | 1.250 | T2 unit | 1.239 | 12.4 | - | - | Kitchen: 0.6537 vegetables → 0.9915 |
 | meal | T2 | 1.750 | T2 item (pinned) | 1.239 | 12.4 | T2 | 1 | Kitchen: 0.4669 vegetables + 0.2104 eggs + 0.4669 fish → 0.7082; Kitchen: 0.4669 vegetables + 0.1856 mushrooms + 0.4669 fish → 0.7083; Kitchen: 0.4669 vegetables + 0.2104 eggs + 0.1856 mushrooms → 0.7082; Kitchen: 0.2104 eggs + 0.4669 fish + 0.1856 mushrooms → 0.7082 |
 | bread | T3 | 1.500 | T3 item (pinned) | 2.664 | 26.6 | T3 | 1 | Kitchen: 1 grain + 0.5275 eggs → 1.8406 |
-| cheese | T3 | 1.563 | T3 item (pinned) | 2.664 | 26.6 | T3 dread | 0.50 | Kitchen: 1 milk + 0.2558 salt → 1.8584 |
+| cheese | T3 | 1.563 | T3 item (pinned) | 2.664 | 26.6 | T3 dread | 0.53 | Kitchen: 1 milk + 0.2558 salt → 1.8584 |
 | jerky | T3 | 1.563 | T3 item (pinned) | 2.664 | 26.6 | T3 | 1 | Kitchen: 0.4299 meat + 0.2558 salt → 1.7048 |
 | preserved food | T3 | 1.813 | T3 item (pinned) | 2.664 | 26.6 | T3 | 1 | Kitchen: 0.9689 fish + 0.2205 salt + 0.3706 pottery → 1.4697; Kitchen: 0.9689 vegetables + 0.2205 salt + 0.3706 pottery → 1.4697 |
 | feast | T4 | 2.266 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Kitchen: 0.8589 meal + 0.7362 soup + 0.3568 jerky → 2.5851; Kitchen: 0.8589 meal + 0.7362 soup + 0.4139 preserved food → 2.433 |
@@ -1613,9 +1641,9 @@ R79, R80.
 | lightning essence | T4 | 2.227 | T4 unit | 5.513 | 55.1 | - | - | Mage Tower: 0.2281 machinery + 0.4357 glassware + 0.6476 mana → 2.4756 |
 | frost essence | T4 | 2.051 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Mage Tower: 0.2076 gems + 0.8133 runestones + 0.7032 mana → 2.6881 |
 | fire essence | T4 | 2.117 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Mage Tower: 0.4429 bombs + 0.4047 moonshine + 0.6811 mana → 2.6038 |
-| dark essence | T4 | 2.193 | T4 item (pinned) | 5.513 | 55.1 | T4 dread | 0.50 | Mage Tower: 0.3925 poison + 0.2404 opium + 0.6574 mana → 2.5135 |
+| dark essence | T4 | 2.193 | T4 item (pinned) | 5.513 | 55.1 | T4 dread | 0.53 | Mage Tower: 0.3925 poison + 0.2404 opium + 0.6574 mana → 2.5135 |
 | parchment | T1 | 1.250 | T1 unit | 0.379 | 3.8 | - | - | Scriptorium: 0.2 hides → 0.3034; Scriptorium: 0.2 flax → 0.3034 |
-| ink | T2 | 1.563 | T2 item (pinned) | 1.239 | 12.4 | T2 dread | 0.50 | Scriptorium: 0.5229 coal + 0.6537 oil → 0.7932 |
+| ink | T2 | 1.563 | T2 item (pinned) | 1.239 | 12.4 | T2 dread | 0.53 | Scriptorium: 0.5229 coal + 0.6537 oil → 0.7932 |
 | books | T3 | 2.016 | T3 item (pinned) | 2.664 | 26.6 | T3 | 1 | Scriptorium: 1 parchment + 0.4165 ink + 0.4041 leather → 1.3553 |
 | tomes | T4 | 2.398 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Scriptorium: 0.4348 books + 0.6218 magic scrolls + 0.3505 holy water → 2.2985 |
 | jewelry | T4 | 1.801 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Atelier: 0.2364 gems + 0.9262 runestones → 3.0614 |
@@ -1624,7 +1652,7 @@ R79, R80.
 | figurines | T3 | 1.656 | T3 item (pinned) | 2.664 | 26.6 | T3 | 1 | Atelier: 1 stone + 0.2453 dye → 1.6311 |
 | art | T2 | 1.703 | T2 item (pinned) | 1.239 | 12.4 | T2 | 1 | Atelier: 0.5997 parchment + 0.2294 ink → 0.7277 |
 | fine art | T4 | 2.148 | T4 item (pinned) | 5.513 | 55.1 | T4 | 1 | Atelier: 0.4139 velvet + 0.3913 dye + 1 oil → 2.9884 |
-| pottery | T2 | 1.250 | T2 item (pinned) | 1.239 | 12.4 | T3 dread (durable) | 1.07 | Atelier: 0.6537 clay → 0.9915 |
+| pottery | T2 | 1.250 | T2 item (pinned) | 1.239 | 12.4 | T3 dread (durable) | 1.15 | Atelier: 0.6537 clay → 0.9915 |
 <!-- balance:goods:end -->
 
 ### Toggle draws

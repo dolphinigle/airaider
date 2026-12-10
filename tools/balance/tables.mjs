@@ -144,6 +144,10 @@ export const BLOCKS = {
 
   thralls: D => md(['Tier', 'Opens (week)', 'Captives a week (one every N weeks)', 'Captives over the tier', 'Thralls held by its peak (all broken, an upper bound)', 'Dread items on to hold its first level', 'To climb past its peak (of the options)', 'Masters at the peak (toggles on): Defiance / a master\'s Control, whole', 'Their manpower', 'Thralls\' net less the masters\' upkeep (WP a week)', 'The same manpower in mercs', 'Gain (whole masters)', 'Gain at the exact masters (the peg)', 'Of the company\'s WP (whole)'],
     D.thralls.walk.map(w => [`T${w.t}`, w.from, `${w.perWeek} (${w.every})`, w.arrive, w.held, w.hold, `${w.climb} of ${w.options}${w.t === 4 ? ' (Lv 21, the cap)' : ''}`, `${w.exact} → ${w.masters}`, w.mp, w.net, w.mercs, w.gain, w.pegGain, `${f(w.share * 100, 1)}%`])),
+  // D-1103 point 1337: the leeway each game difficulty leaves (derive.mjs th.leeway), in mercs' worth of the row's WP, Lv 1-21
+  leeway: D => { const L = D.thralls.leeway, cap1 = s => s[0].toUpperCase() + s.slice(1);
+    return md(['Lv', 'Merc WP', ...L.map(d => `Merc company: ${cap1(d.name)} (${d.needs})`), ...L.map(d => `Thrall company: ${cap1(d.name)} (${d.needs})`)],
+      L[0].rows.map((r, i) => [r.L, f(P(r.L), 2), ...L.map(d => f(d.rows[i].merc, 1)), ...L.map(d => (d.rows[i].thrall == null ? '–' : f(d.rows[i].thrall, 1)))])); },
   misc: D => { const m = D.misc; return md(['Number', 'Value', 'Method'], [
     ['Wage', `${m.wagePerW} gold a point of base work`, `${pct(T.WAGE_SHARE)} of progress at the T2 middle level; the table ignores wages`],
     ['A tile', `${D.tile.base} + ${D.tile.step} x k gold, k the tiles the building bought (D-1066)`, `a formality price: one building holding all the producers buys ${D.tile.focus.map(x => `${x.tiles} tiles (${Math.round(x.total)} g, ${f(x.purchases, 1)} purchases)`).join(' / ')} by Lv 6 / 11 / 16 / 21`],

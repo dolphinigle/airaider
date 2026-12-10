@@ -497,7 +497,9 @@ function deriveOnce(C) {
     const parity = (supply - mercs * U + W - r.dM - r.pGoods - r.dGoods - masterGoods - mercs * w + r.m * w) / (N * (U + w));
     return { L: r.L, masters: M, thralls: N, mercs, producers: N - r.mStaff - r.pStaff, supply, masterGoods, parity }; });
   th.parityAt = T.TIER_PEAK.slice(1).map(L => th.company[L - 1].parity);
-  th.z = Math.floor(Math.min(...th.parityAt) * 10 + 1e-9) / 10;
+  // D-1103 point 1337 (the designer: "ok restore is to 0.75"): rounded down to the hundredth, not the tenth (0.7 left a thrall company 1.2-1.5
+  // mercs of WP ahead of a merc company on every setting; at the hundredth it is 0.75, Lv 16's parity 0.754 the lowest)
+  th.z = Math.floor(Math.min(...th.parityAt) * 100 + 1e-9) / 100;
   if (!(th.z > 0)) bad('R37', `the derived thrall share is ${th.z} (parity ${th.parityAt.map(r3).join(' / ')})`, 'THRALLS_PER_MASTER or the staff rows');
   th.T = rows.map((r, i) => th.z * (th.U[i] + th.wage[i]));
   th.T.forEach((t, i) => { if (i && rows[i].tier === rows[i - 1].tier && t < th.T[i - 1] - 1e-9) bad('R37', `Lv ${i + 1}: a thrall's upkeep ${r2(t)} falls under Lv ${i}'s`, 'the staff rows'); });
@@ -523,7 +525,17 @@ function deriveOnce(C) {
   th.perMasterOff = rows.map((r, i) => (th.k * r.base * (1 + r.eff - th.tog[i])) / r.p);
   // R37: the derived share sits at or under every parity read, and within a tenth of the lowest (rounded down, point 1269)
   th.parityAt.forEach((x, k) => { if (th.z > x + 1e-9) bad('R37', `Lv ${T.TIER_PEAK[k + 1]}: the thrall share ${th.z} over its parity ${r3(x)}: a thrall company falls behind`, 'derive.mjs thralls'); });
-  if (Math.min(...th.parityAt) - th.z >= 0.1 - 1e-9) bad('R37', `the thrall share ${th.z} is a tenth or more under the lowest parity ${r3(Math.min(...th.parityAt))}`, 'derive.mjs thralls');
+  if (Math.min(...th.parityAt) - th.z >= 0.01 - 1e-9) bad('R37', `the thrall share ${th.z} is a hundredth or more under the lowest parity ${r3(Math.min(...th.parityAt))}`, 'derive.mjs thralls');
+  // D-1103 point 1337: the leeway each game difficulty leaves, in mercs' worth of the row's WP (the designer: "on normal you have 3-5 manpower
+  // leeawy at level 21"). The paper is balanced at 100% of the need and dread goods; a difficulty draws P.difficulty.needs of them (points
+  // unchanged), so a company keeps (1 - needs) of its goods. A merc company: its mercs' Morale goods (T1: the walkthrough's draw, plus the
+  // stock the T1 row carries, R24). A thrall company (from T2, R38's rows): its parity gap at 100% (it leaves (parity - z) N (U + w) over the
+  // merc company, R37) plus (1 - needs) of its mercs' Morale goods and its thralls' dread goods. The manpower bonus is not counted.
+  th.leeway = Object.entries(C.P.difficulty.needs).map(([name, n]) => ({ name, needs: n, rows: rows.map((r, i) => {
+    const c = th.company[i], U = th.U[i], w = th.wage[i];
+    const merc = ((1 - n) * r.m * r.goodsMerc + (r.tier === 1 ? r.surplus : 0)) / r.p;
+    const thrall = r.tier < 2 ? null : ((c.parity - th.z) * c.thralls * (U + w) + (1 - n) * (c.mercs * r.goodsMerc + c.thralls * th.goods[i])) / r.p;
+    return { L: r.L, merc, thrall }; }) }));
   // the dread items: THE MERCS' FORMULA (D-1069, the designer: "shouldnt the formula is exactly the asme with mercs???", "the [+] is
   // UNIVERSAL isnt it for ALL buildings"; D-1065's "fill" sizing came out flat, 0.294 WP at every level, so [+] gave nothing). As mo.inc
   // (D-1048, D-1053): Y1 = a thrall's dread goods at the T1 middle row / the T1 dread items drawn there (all of them: no out need), and

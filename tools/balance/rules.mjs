@@ -133,8 +133,8 @@ export function checkRules(D, C, ops) {
   // R37 (also derive.mjs): the thrall's U has the squad's goods in
   for (const r of D.rows) if (!near(th.U[r.L - 1], r.goodsMerc + r.staffMerc)) bad('R37', `Lv ${r.L}: a thrall's U is not the merc's Morale goods and service`, 'derive.mjs thralls');
   if (T.THRALLS_PER_MASTER !== 4) bad('R37', 'the peg is not 1 master : 4 thralls (D-1060)', 'THRALLS_PER_MASTER');
-  // R37 (D-1103 point 1269): the share is derived, never set: the lowest parity at Lv 11 / 16 / 21, rounded down to the tenth
-  if (th.z !== Math.floor(Math.min(...T.TIER_PEAK.slice(1).map(L => th.company[L - 1].parity)) * 10 + 1e-9) / 10) bad('R37', `the thrall share ${th.z} is not the lowest parity rounded down to the tenth`, 'derive.mjs thralls');
+  // R37 (D-1103 point 1269): the share is derived, never set: the lowest parity at Lv 11 / 16 / 21, rounded down to the hundredth (point 1337)
+  if (th.z !== Math.floor(Math.min(...T.TIER_PEAK.slice(1).map(L => th.company[L - 1].parity)) * 100 + 1e-9) / 100) bad('R37', `the thrall share ${th.z} is not the lowest parity rounded down to the hundredth`, 'derive.mjs thralls');
   // R38: the dread items, the mercs' formula
   th.inc.forEach((x, i) => { if (!near(x, (th.goods[T.TIER_MID[0] - 1] / th.drawnAtMid) * P(T.TIER_MID[i]) / P(T.TIER_MID[0]))) bad('R38', `Y${i + 1} is not the mercs' formula`, 'the dread sizes'); });
   // R39: Defiance and Control
