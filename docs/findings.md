@@ -348,6 +348,7 @@ Rules:
 - **Removing every background/transparency word from the sheet prompt does not sharpen gpt-image's transparent output (-1%); the flag alone gives the same alpha and softness.** Without those words the opaque flag paints plain black, not a checkerboard (E-0462)
 - **Switching the image model at medium does not fix soft transparent sprites: 2.5-flare and 2.6-flare draw like 2.5-sunburst; 2.6-sunburst is ~1.5x sharper but returns a hazy background and broken layout lines at 1.7x the price (/bin/bash.063 vs /bin/bash.037 a sheet)** (E-0462)
 - **A thousand items a key pads out for epithets and move names.** E-0478: past a few hundred a deed's epithets turn to synonym runs ("Sly, Cunning, Crafty, Wily"); keep the first 300 (lists put their best first). Names that vary by parts (foes, weapons, trades, relics) stay usable to a thousand (E-0478)
+- **Distinct pose wording can hide repeated motion and incompatible equipment handling.** E-0486 normalized weapon names across all combat slots and found 35 groups with one attack family across five non-stock looks, plus launcher-as-throw and worn-kit-as-handheld instructions; text uniqueness alone cannot certify variety or physical fit. (E-0486)
 
 ## Open
 
