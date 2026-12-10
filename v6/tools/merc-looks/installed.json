@@ -1808,6 +1808,14 @@
     "drawnCm": 180.0,
     "source": "E-0450:easterner-man/leadership-2"
   },
+  "easterner-man/lightning-magic-2": {
+    "base": "img/units/shared/easterner-man/lightning-magic-2",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 158.77216194760518,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/lightning-magic-2"
+  },
   "easterner-man/lore-1": {
     "base": "img/units/easterner-man/lore",
     "canvas": "stock",
@@ -3040,6 +3048,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/dual-wield-2"
   },
+  "elf-woman/firearm-3": {
+    "base": "img/units/shared/elf-woman/firearm-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 156.89871584435647,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/firearm-3"
+  },
   "elf-woman/frost-magic-3": {
     "base": "img/units/shared/elf-woman/frost-magic-3",
     "canvas": "v3",
@@ -3414,6 +3430,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/elemental-magic-2"
   },
+  "northerner-man/frost-magic-2": {
+    "base": "img/units/shared/northerner-man/frost-magic-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 184.80861244019138,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/frost-magic-2"
+  },
   "northerner-man/intimidation-1": {
     "base": "img/units/northerner-man/intimidation",
     "canvas": "stock",
@@ -3737,6 +3761,14 @@
     "drawnCm": 159.39597315436242,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/two-handed-heavy-2"
+  },
+  "northerner-man/unorthodox-melee-3": {
+    "base": "img/units/shared/northerner-man/unorthodox-melee-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 178.31043554516225,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/unorthodox-melee-3"
   },
   "northerner-woman/alchemy-1": {
     "base": "img/units/northerner-woman/alchemy",
@@ -4228,6 +4260,14 @@
     "drawnCm": 187.0,
     "source": "E-0450:orc-man/athletics-4"
   },
+  "orc-man/blood-magic-2": {
+    "base": "img/units/shared/orc-man/blood-magic-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 173.55824858413007,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/blood-magic-2"
+  },
   "orc-man/cooking-1": {
     "base": "img/units/orc-man/cooking",
     "canvas": "stock",
@@ -4444,6 +4484,14 @@
     "cm": 188,
     "drawnCm": 188.0,
     "source": "E-0450:orc-man/roguery-3"
+  },
+  "orc-man/single-weapon-3": {
+    "base": "img/units/shared/orc-man/single-weapon-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 175.70575143493033,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/single-weapon-3"
   },
   "orc-man/smithing-1": {
     "base": "img/units/orc-man/smithing",
@@ -5013,6 +5061,14 @@
     "canvas": "stock",
     "cm": 186,
     "source": "E-0354:southerner-man/doctor"
+  },
+  "southerner-man/fire-magic-3": {
+    "base": "img/units/shared/southerner-man/fire-magic-3",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 169.93315962388127,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/fire-magic-3"
   },
   "southerner-man/intimidation-1": {
     "base": "img/units/southerner-man/intimidation",
@@ -5665,6 +5721,14 @@
     "cm": 166,
     "source": "E-0354:southerner-woman/unorthodox-spirit"
   },
+  "southerner-woman/spirit-nature-2": {
+    "base": "img/units/shared/southerner-woman/spirit-nature-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 158.99093751656156,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/spirit-nature-2"
+  },
   "southerner-woman/survival-1": {
     "base": "img/units/southerner-woman/survival",
     "canvas": "stock",
@@ -5764,6 +5828,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/crossbow-3"
   },
+  "westerner-man/dark-magic-3": {
+    "base": "img/units/shared/westerner-man/dark-magic-3",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 165.73669962985468,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/dark-magic-3"
+  },
   "westerner-man/doctor-1": {
     "base": "img/units/westerner-man/doctor",
     "canvas": "stock",
@@ -5785,6 +5857,14 @@
     "drawnCm": 157.47596419493865,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/fae-3"
+  },
+  "westerner-man/frost-magic-3": {
+    "base": "img/units/shared/westerner-man/frost-magic-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 184.4344201450351,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/frost-magic-3"
   },
   "westerner-man/intimidation-1": {
     "base": "img/units/westerner-man/intimidation",
@@ -6068,6 +6148,14 @@
     "canvas": "stock",
     "cm": 179,
     "source": "E-0354:westerner-man/unorthodox-spirit"
+  },
+  "westerner-man/spirit-nature-3": {
+    "base": "img/units/shared/westerner-man/spirit-nature-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.9981912969465,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/spirit-nature-3"
   },
   "westerner-man/survival-1": {
     "base": "img/units/westerner-man/survival",
@@ -6569,6 +6657,14 @@
     "cm": 161,
     "drawnCm": 161.0,
     "source": "E-0450:westerner-woman/tailoring-4"
+  },
+  "westerner-woman/throwing-3": {
+    "base": "img/units/shared/westerner-woman/throwing-3",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 134.55191673013454,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/throwing-3"
   },
   "westerner-woman/unorthodox-magic-3": {
     "base": "img/units/shared/westerner-woman/unorthodox-magic-3",
