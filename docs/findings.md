@@ -245,6 +245,7 @@ Rules:
 - **Status lines drift after every re-derive; a two-agent zero-context audit plus a verify-before-edit agent found 42 stale lines and 12 rule-text misses with no formula wrong, and the verifier caught four auditor errors.** Run it after each apply (E-0482)
 - **Sharing the current live art renderer removed obsolete splash cel-ink from fresh offline merc prompts.** Eight E-0483 subscription trials delivered richer splashes and distinct sprite pairs with no delivered clipping; two visible details and native source-edge warnings remain for review. (E-0483)
 - **Transparent WebP hidden RGB can mislead vision reads.** E-0483 PNG previews clear RGB only at alpha zero, preserve every visible pixel and composite byte, and remove false colored-debris reports without changing native art. (E-0483)
+- **A source inventory separates missing combat draws from existing art awaiting review.** All 504 combat stock bases have nineteen exports and FX, while held pairs and accepted pilot replacements require separate counts to avoid budgeting duplicate draws. (E-0484)
 
 ## Doesn't work
 
