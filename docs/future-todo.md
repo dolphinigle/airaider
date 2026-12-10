@@ -826,3 +826,9 @@ The catalog holds about 197 PeriTune recordings (`v6/apps/game/music/library.jso
 The designer, verbatim: “add todo: relic subtypes should be way, way, WAYYY more, now that its just pure flavor. e.g., each object type for relic should become a relic subtype, and has their own unique icons.”
 
 Today a relic has one of 34 subtypes under its six Types (`RELIC_SUBTYPES`, data/content.ts; D-1183's table: Chair, Table, Storage …), flavour only since D-1236. The name pools already hold the object words under each subtype (`data/pools/relic-objects.json`: about 1,000 a subtype, 32,890 in all; E-0479), so the subtypes can come from there: each object kind (Throne, Stool, Divan, Chaise …) becomes a subtype of its own. Steps: (1) cut the object lists to the kinds that read as a distinct thing with a picture (the lists' heads; the open question on dealing only from each list's first half, E-0479, is the same cut), likely a few hundred in all; (2) the relic's subtype is the object kind, its name's object word from that kind; (3) one icon per kind (gpt-image at medium quality, the Batch API for the full set, D-0581; icon style as the item icons), shown wherever the Type icon is now; (4) the AI's relic call picks the kind (or the engine deals it), as it picks the subtype now. Both UIs show the kind.
+
+## FT-094 — v6: rename "manpower" to "command limit"
+
+**Status:** open · **Reported:** 2026-12-10
+
+The designer, verbatim: "add small todo for v6 to rename manpower to command limit". The player-facing name of the company's size limit (the Prestige ladder's +1 manpower, the Dormitory rooms, the roster's cap) becomes "command limit" in v6; v5 keeps "manpower".
