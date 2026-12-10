@@ -1162,6 +1162,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/throwing-3"
   },
+  "dragonkin-man/two-handed-heavy-2": {
+    "base": "img/units/shared/dragonkin-man/two-handed-heavy-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 182.6928932464527,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/two-handed-heavy-2"
+  },
   "dragonkin-woman/alchemy-1": {
     "base": "img/units/dragonkin-woman/alchemy",
     "canvas": "stock",
@@ -2350,6 +2358,14 @@
     "drawnCm": 168.0,
     "source": "E-0450:easterner-woman/tailoring-4"
   },
+  "easterner-woman/two-handed-graceful-2": {
+    "base": "img/units/shared/easterner-woman/two-handed-graceful-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 151.8064973180852,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/two-handed-graceful-2"
+  },
   "elf-man/alchemy-1": {
     "base": "img/units/elf-man/alchemy",
     "canvas": "stock",
@@ -2387,6 +2403,14 @@
     "canvas": "stock",
     "cm": 182,
     "source": "E-0354:elf-man/athletics"
+  },
+  "elf-man/beast-form-3": {
+    "base": "img/units/shared/elf-man/beast-form-3",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 166.44474034620507,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/beast-form-3"
   },
   "elf-man/cooking-1": {
     "base": "img/units/elf-man/cooking",
@@ -4912,6 +4936,14 @@
     "cm": 175,
     "source": "E-0354:southerner-man/tailoring"
   },
+  "southerner-man/throwing-3": {
+    "base": "img/units/shared/southerner-man/throwing-3",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 164.54585344449322,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/throwing-3"
+  },
   "southerner-woman/alchemy-1": {
     "base": "img/units/southerner-woman/alchemy",
     "canvas": "stock",
@@ -5781,6 +5813,14 @@
     "cm": 168,
     "drawnCm": 168.0,
     "source": "E-0450:westerner-woman/doctor-4"
+  },
+  "westerner-woman/fae-3": {
+    "base": "img/units/shared/westerner-woman/fae-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 160.2478500080124,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/fae-3"
   },
   "westerner-woman/intimidation-1": {
     "base": "img/units/westerner-woman/intimidation",
@@ -6880,5 +6920,13 @@
     "cm": 167,
     "drawnCm": 167.0,
     "source": "E-0450:wolfkin-woman/tailoring-3"
+  },
+  "wolfkin-woman/unorthodox-spirit-2": {
+    "base": "img/units/shared/wolfkin-woman/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/unorthodox-spirit-2"
   }
 }
