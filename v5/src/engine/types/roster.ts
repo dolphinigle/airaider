@@ -29,7 +29,7 @@ export type LookKey = 'name' | 'body' | 'face' | 'expression' | 'personality' | 
 /** D-1103 point 1258 (the designer: "make pose generation work like splash: thers an "pose only" button and you can edit the poses"):
  *  every sprite-sheet pose line the sheet is drawn from (the spec's poses but the splash's), the player's to rewrite (Merc.lookEdits);
  *  the edit field is the key itself ('poseIdle'). */
-export type PoseKey = 'poseIdle' | 'poseLeisure' | 'poseRest' | 'poseRestA' | 'poseRestB' | 'poseSerious' | 'poseHurt' | 'poseVictory' | 'poseWork' | 'poseWorkA' | 'poseWorkB' | 'poseWindup' | 'poseAttack';
+export type PoseKey = 'poseIdle' | 'poseLeisure' | 'poseRest' | 'poseRestA' | 'poseRestB' | 'poseSerious' | 'poseHurt' | 'poseVictory' | 'poseWork' | 'poseWorkA' | 'poseWorkB' | 'poseWalk' | 'poseWindup' | 'poseAttack'; // poseWalk: D-1103 point 1371
 export type LookEdits = Partial<Record<LookKey | PoseKey, string>>;
 /** The edit command's field for a look line: 'lookBody', 'lookPose', 'lookHappy', ... */
 export type LookField = `look${Capitalize<LookKey>}`;

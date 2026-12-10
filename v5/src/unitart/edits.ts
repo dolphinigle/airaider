@@ -30,7 +30,7 @@ export const LOOK_ROWS: readonly { key: LookKey; field: LookField; label: string
 export const POSE_ROWS: readonly { key: PoseKey; field: PoseKey; label: string; slot: string; part?: 'pose' | 'a' | 'b' }[] = ([
   ['poseIdle', 'Idle', 'idle'], ['poseLeisure', 'Leisure', 'leisure'], ['poseRest', 'Rest', 'rest', 'pose'], ['poseRestA', 'Rest A', 'rest', 'a'], ['poseRestB', 'Rest B', 'rest', 'b'],
   ['poseSerious', 'Serious', 'serious'], ['poseHurt', 'Hurt', 'hurt'], ['poseVictory', 'Victory', 'victory'],
-  ['poseWork', 'Work', 'work', 'pose'], ['poseWorkA', 'Work A', 'work', 'a'], ['poseWorkB', 'Work B', 'work', 'b'], ['poseWindup', 'Wind-up', 'windup'], ['poseAttack', 'Attack', 'attack'],
+  ['poseWork', 'Work', 'work', 'pose'], ['poseWorkA', 'Work A', 'work', 'a'], ['poseWorkB', 'Work B', 'work', 'b'], ['poseWalk', 'Walk', 'walk'] /* D-1103 point 1371: empty, the stock walk */, ['poseWindup', 'Wind-up', 'windup'], ['poseAttack', 'Attack', 'attack'],
 ] as const).map(([key, label, slot, part]) => ({ key, field: key, label, slot, ...(part ? { part } : {}) }));
 
 /** The colour scheme as the splash prompt says it: "crimson, bone white and black". */

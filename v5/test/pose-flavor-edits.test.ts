@@ -44,7 +44,7 @@ afterAll(() => { for (const d of tmp) rmSync(d, { recursive: true, force: true }
 
 describe('D-1103 point 1258: every sprite pose line is an edit', () => {
   it('the pose rows cover every pose the sheet reads (all but the splash), read back from a spec', () => {
-    expect(POSE_ROWS.map(r => r.slot).filter((x, i, a) => a.indexOf(x) === i).sort()).toEqual(['attack', 'hurt', 'idle', 'leisure', 'rest', 'serious', 'victory', 'windup', 'work']);
+    expect(POSE_ROWS.map(r => r.slot).filter((x, i, a) => a.indexOf(x) === i).sort()).toEqual(['attack', 'hurt', 'idle', 'leisure', 'rest', 'serious', 'victory', 'walk', 'windup', 'work']); // walk: D-1103 point 1371
     expect(poseText(SPEC)).toEqual({ poseIdle: 'idle line', poseLeisure: 'leisure line', poseRest: 'rest line', poseRestA: 'rest a line', poseRestB: 'rest b line',
       poseSerious: 'serious line', poseHurt: 'hurt line', poseVictory: 'victory line', poseWork: 'work line', poseWorkA: 'work a line', poseWorkB: 'work b line', poseAttack: 'attack line' });
     expect(applyLookEdits(SPEC, {})).toBe(SPEC);

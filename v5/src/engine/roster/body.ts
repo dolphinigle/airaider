@@ -155,7 +155,7 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       return info(ev, v ? `${m.name}'s ${LOOK_WORD[k]} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${LOOK_WORD[k]} for the art is back to the drawn one.`);
     }
     case 'poseIdle': case 'poseLeisure': case 'poseRest': case 'poseRestA': case 'poseRestB': case 'poseSerious': case 'poseHurt': case 'poseVictory':
-    case 'poseWork': case 'poseWorkA': case 'poseWorkB': case 'poseWindup': case 'poseAttack': { // D-1103 point 1258: a sprite pose line, rewritten; empty: back to the drawn one
+    case 'poseWork': case 'poseWorkA': case 'poseWorkB': case 'poseWalk': case 'poseWindup': case 'poseAttack': { // D-1103 point 1258: a sprite pose line, rewritten; empty: back to the drawn one
       const e = { ...(m.lookEdits ?? {}) };
       if (v) e[field] = v.slice(0, LOOK_MAX); else delete e[field];
       if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
@@ -223,7 +223,7 @@ const LOOK_WORD: Record<LookKey, string> = { name: 'concept', body: 'body', face
   clothes: 'clothes', gear: 'gear', colours: 'colours', pose: 'splash pose', neutral: 'calm face', happy: 'happy face', serious: 'serious face', shocked: 'shocked face' };
 /** D-1103 point 1258: each sprite pose line as an event names it. */
 const POSE_WORD: Record<PoseKey, string> = { poseIdle: 'idle', poseLeisure: 'leisure', poseRest: 'rest', poseRestA: 'rest A', poseRestB: 'rest B', poseSerious: 'serious',
-  poseHurt: 'hurt', poseVictory: 'victory', poseWork: 'work', poseWorkA: 'work A', poseWorkB: 'work B', poseWindup: 'wind-up', poseAttack: 'attack' };
+  poseHurt: 'hurt', poseVictory: 'victory', poseWork: 'work', poseWorkA: 'work A', poseWorkB: 'work B', poseWalk: 'walk', poseWindup: 'wind-up', poseAttack: 'attack' };
 /** D-1103 point 1083: a Look only write lands as the unit's look edits, every line (the art and the kept look stay); Splash draws from them.
  *  Point 1258: a Pose only write is the pose lines (Redraw sprites only draws them). A write replaces its own kind's lines; the other
  *  kind's edits stay. */

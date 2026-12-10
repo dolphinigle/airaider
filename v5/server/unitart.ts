@@ -331,9 +331,12 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
       save(run, 'look.json', { look, check: checked.check, deal });
     } else if (part === 'sheet') { // point 1258: no writer: the kept poses (with the player's edits) draw the sheet again
+      // D-1103 point 1372 (the designer: "it often just ignore my prompt after the first one?", "or does it have some stupid "checker" again
+      // that defaults when the pose is bad"): as point 1345 for the splash, the kept poses are drawn exactly as written, the player's edits on
+      // them; the check only reports. Its fallbacks had rewritten every kept pose that failed it (the player's crawling thrall naming no
+      // feet and not the kit's "command baton") to a stock pose, so a line the player typed held for one redraw and was gone the next
       const checked = checkSpec(curSpec!, deal);
-      // the splash and faces are drawn already; the player's lines stand as typed (the check never rewrites an edited line)
-      const spec = applyLookEdits({ ...checked.spec, poses: { ...checked.spec.poses, splash: curSpec!.poses.splash }, faces: curSpec!.faces } as ArtSpec, input.edits);
+      const spec = applyLookEdits(curSpec!, input.edits);
       look = { ...cur!.look!, spec: spec as unknown as Record<string, unknown> };
       pSheet = sheetPrompt(spec);
       prompts = `== sheet (the kept poses${input.edits ? ', the player\'s edits on them' : ''})\n${pSheet}\n`;

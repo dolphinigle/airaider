@@ -19,7 +19,8 @@ export type ArtSpec = {
   persona: string; personality: string; expression: string; height_cm: number; posture?: 'kneeling' | 'crouching' | 'sitting';
   faces: Partial<Record<Mood, string>>;
   poses: {
-    splash: string; idle: string; windup?: string; attack: string; hurt: string; victory: string; serious: string; leisure: string;
+    splash: string; idle: string; walk?: string; windup?: string; // walk: D-1103 point 1371, the player's own walk (none: the stock step and passing)
+    attack: string; hurt: string; victory: string; serious: string; leisure: string;
     rest: PoseAB; work: PoseAB & { trade: string };
   };
   _kit: string[];

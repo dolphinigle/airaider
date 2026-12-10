@@ -49,7 +49,7 @@ describe('specCheck', () => {
 
 describe('checkSpec fallbacks', () => {
   it('a failing pose takes its first idea with the carried noun put in', () => {
-    const sp = good(); sp._kit = ['astrolabe']; sp.poses.serious = 'glaring';
+    const sp = good(); sp._kit = ['astrolabe']; sp.poses.serious = 'glaring, the astrolabe held high, feet apart'; // D-1103 point 1372: a rule broken (raised in a narrow cell) falls back
     const { spec, check } = checkSpec(sp, deal);
     expect(check.fallback).toContain('serious');
     const want = deal.poses.serious![0]!.line.replace(/\bthe (weapon|focus|tool|throwing weapon)\b/g, 'the astrolabe');
@@ -71,7 +71,7 @@ describe('checkSpec fallbacks', () => {
     expect(r.spec.poses.work.a).toBeTruthy();
   });
   it('a failing wind-up is left out (the template\'s own line), a failing face is left out (the default face)', () => {
-    const sp = good(); sp._kit = ['astrolabe']; sp.poses.windup = 'drawing back'; sp.faces.shocked = 'a grin, tongue out'; sp.faces.happy = 'tongue out, laughing';
+    const sp = good(); sp._kit = ['astrolabe']; sp.poses.windup = 'drawing back, the astrolabe overhead, feet apart'; sp.faces.shocked = 'a grin, tongue out'; sp.faces.happy = 'tongue out, laughing';
     const { spec, check } = checkSpec(sp, deal);
     expect(spec.poses.windup).toBeUndefined();
     expect(check.fallback).toEqual(expect.arrayContaining(['windup', 'face-shocked']));
@@ -92,6 +92,13 @@ describe('checkSpec fallbacks', () => {
   it('a stub answer for a fresh build checks clean on pose slots after the fallback', () => {
     const b = build(input, deal, stubAnswer(deal, { carried: ['astrolabe'] }));
     const { check } = checkSpec(b.spec, deal);
-    expect(check.errors_after.filter(e => e.slot !== 'field')).toEqual([]);
+    expect(check.errors_after.filter(e => e.slot !== 'field' && !/no feet or stance|does not place the|word for word/.test(e.msg))).toEqual([]); // D-1103 point 1372: those only reported
+  });
+  it('D-1103 point 1372: a line that leaves out the feet or the kit\'s item is reported, never replaced', () => {
+    const sp = good(); sp._kit = ['astrolabe']; sp.poses.serious = 'crawling on his knees, snarling';
+    const { spec, check } = checkSpec(sp, deal);
+    expect(check.fallback).not.toContain('serious');
+    expect(spec.poses.serious).toBe('crawling on his knees, snarling');
+    expect(check.errors_first.some(e => e.slot === 'serious')).toBe(true);
   });
 });

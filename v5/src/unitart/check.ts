@@ -127,7 +127,12 @@ export function fallbackLine(slot: string, deal: Deal, kit: string[]): string | 
 export function checkSpec(spec: ArtSpec, deal: Deal): { spec: ArtSpec; check: CheckReport } {
   const sp = structuredClone(spec), first = specCheck(sp), by: Record<string, string[]> = {};
   for (const e of first.errors) (by[e.slot] ??= []).push(e.msg);
-  const fell = Object.keys(by).filter(s => s !== 'field');
+  // D-1103 point 1372 (the designer: "or does it have some stupid "checker" again that defaults when the pose is bad"): a slot falls back only
+  // for what breaks a rule (empty, a second tongue, the clothes changed, a weapon raised in a narrow cell, a face that is no mood); what a
+  // line leaves out (no feet or stance named, the kit's item not placed) or a line repeated is reported, never replaced: a crawling thrall's
+  // poses the player asked for (its lore) had all fallen back to stock standing poses with the kit's item
+  const REPORT_ONLY = /: no feet or stance named$| does not place the | repeats .* word for word$/;
+  const fell = Object.keys(by).filter(s => s !== 'field' && by[s]!.some(msg => !REPORT_ONLY.test(msg)));
   for (const s of fell) {
     if (s === 'windup') delete sp.poses.windup;
     else if (s.startsWith('face-')) delete (sp.faces as Record<string, string>)[s.slice(5)];
