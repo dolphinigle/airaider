@@ -13,6 +13,11 @@ PRODUCTION, PILOT = [
     next((REPO / 'experiments').glob(f'E-{number}-*')) / tail
     for number, tail in [('0450', 'raw/draws'), ('0483', 'raw')]
 ]
+VERSIONED = {
+    f'E-{number}': folder / 'raw' / version
+    for number, version in [('0488', 'e0487-v1'), ('0492', 'combat-v1')]
+    for folder in (REPO / 'experiments').glob(f'E-{number}-*')
+}
 PUBLIC = REPO / 'v5/public'
 ASSETS = (
     'splash', 'face', 'face-happy', 'face-serious', 'face-shocked',
@@ -105,7 +110,7 @@ def derive(mapping, installed, looks):
     prior_style = Counter()
     seen = combat | installed.keys() | {
         '/'.join(folder.parts[-2:])
-        for root in (PRODUCTION, PILOT) for folder in root.glob('*/*')
+        for root in (PRODUCTION, PILOT, *VERSIONED.values()) for folder in root.glob('*/*')
         if folder.is_dir() and (folder / 'spec.json').is_file()
     }
     missing_concepts = combat - looks.keys()
@@ -122,6 +127,17 @@ def derive(mapping, installed, looks):
                 record['installed']['portrait_review'] = installed_row['portraitReview']
         old = pair(PRODUCTION / look)
         pilot = pair(PILOT / look, record_hash=True)
+        versioned = {}
+        for experiment, root in VERSIONED.items():
+            work = root / look
+            sources = pair(work, record_hash=True)
+            markers = sorted(file.name for file in work.iterdir()
+                             if file.name.endswith(('.attempt', '.limit', '.hold', '-request.json'))
+                             or file.name in {'claimed.json', 'result.json'}) if work.is_dir() else []
+            if sources or markers:
+                versioned[experiment] = {'sources': sources, 'markers': markers}
+        if versioned:
+            record['versioned_receipts'] = versioned
         if old:
             record['production_sources'] = old
         if pilot:
@@ -135,7 +151,8 @@ def derive(mapping, installed, looks):
         old_style = any(x['style'].startswith('old-') for x in old.values())
         verified_native_pair = has_native_pair(old)
         current_pilot = has_corrected_pair(pilot)
-        current_production = has_corrected_pair(old)
+        current_production = has_corrected_pair(old) or any(
+            has_corrected_pair(entry['sources']) for entry in versioned.values())
         if old_style:
             record['deferred_style_update'] = 'reuse-corrected-pilot' if current_pilot else 'redraw'
             prior_style['looks'] += 1
@@ -171,8 +188,10 @@ def derive(mapping, installed, looks):
                 work = 'current_native_pair_held'
             elif verified_native_pair:
                 work = 'old_native_pair_held' if old_style else 'unclassified_native_pair_held'
-            elif old:
+            elif old or any(entry['sources'] for entry in versioned.values()):
                 work = 'partial_verified_native_sources'
+            elif versioned:
+                work = 'prior_attempt_needs_recovery'
             else:
                 work = 'no_native_sources'
             totals[work] += 1
@@ -182,7 +201,8 @@ def derive(mapping, installed, looks):
         totals['stock_fallback_files_present' if complete else 'stock_fallback_files_missing'] += 1
     return {
         'source_roots': {'production_sources': str(PRODUCTION.relative_to(REPO)),
-                         'pilot_sources': str(PILOT.relative_to(REPO))},
+                         'pilot_sources': str(PILOT.relative_to(REPO)),
+                         **{key: str(path.relative_to(REPO)) for key, path in VERSIONED.items()}},
         'combat_groups': groups,
         'combat_slots': len(combat) + len(stock_fallbacks),
         'combat_coverage': dict(sorted(totals.items())),

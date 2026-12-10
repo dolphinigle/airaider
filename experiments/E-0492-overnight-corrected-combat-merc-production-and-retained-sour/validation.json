@@ -1,0 +1,32 @@
+{
+  "plan_sha256": "e45157fa7c9c6ab4f4b530932173824ffd46615851f53f04f8255c26b5fe9415",
+  "fresh_selected": 2279,
+  "maximum_initial_source_calls": 4558,
+  "maximum_initial_combined_sprite_reads": 2279,
+  "account_at_launch": {
+    "observed_at": "2026-12-10T20:04:12.807984+00:00",
+    "weekly_percent_used": 13,
+    "weekly_percent_remaining": 87,
+    "reset_epoch": 1797492516
+  },
+  "checks": [
+    "Inventory accepts E-0491's installed seventh option and preserves the six normal look slots.",
+    "All 100 E-0488 IDs are disjoint from the fresh E-0492 allowlist.",
+    "Additional experiment archive scan found no matching native source or attempt outside the indexed draw folders.",
+    "Frozen renderer prepared a splash and sheet for the first selected look. The sheet used the expected opaque template and magenta final line.",
+    "Python compilation, Git whitespace checks and records validation passed.",
+    "Publication watcher stubs verified active first-pass publication, terminal flush and holds for a replacement invocation or missing terminal receipt."
+  ],
+  "production": {
+    "unit": "airaider-e0492-production.service",
+    "invocation": "6d6fb83876834ac08bc6f0fae298455e",
+    "started_utc": "2026-12-10T20:04:10.914885+00:00",
+    "restart": "no"
+  },
+  "checkpoint": {
+    "unit": "airaider-e0492-checkpoint.service",
+    "invocation": "8272197537734ecd8c570b0363f3de96",
+    "started_utc": "2026-12-10T20:05:17.050308+00:00",
+    "restart": "no"
+  }
+}

@@ -5,7 +5,7 @@ date: 2026-12-11
 status: running
 type: lab
 question: Can the remaining corrected combat art be produced and integrated overnight while recovering usable retained sources efficiently?
-verdict: Preparing continuation after the completed 100-merc quota trial
+verdict: Finite 2279-look combat queue running with immutable renderer and retained-source recovery investigation
 decisions: []
 commit: 62d2ddb4b
 ---
@@ -24,7 +24,9 @@ Inventory must recognize E-0488's separate native/hold/attempt directory before 
 
 ## Result
 
-Sol is inspecting inventory and held-source diagnostics and preparing continuation. E-0488 sources and its 41 installed deliveries remain intact. No new cohort has launched yet.
+Started 2026-12-10 20:04:10 UTC (December 11 03:04 Jakarta) in `airaider-e0492-production.service`, invocation `6d6fb83876834ac08bc6f0fae298455e`, Restart=no. Frozen `cohort.json` covers **2,279 genuinely undrawn combat looks**, maximum **4,558 initial image calls** and 2,279 combined sprite reads. Raw plan SHA-256: `e45157fa7c9c6ab4f4b530932173824ffd46615851f53f04f8255c26b5fe9415`. Launch account meter:13% used /87% remaining, same weekly reset. The earlier authorization reading was12% used /88% remaining. Immutable renderer/data snapshot and versioned evidence in `raw/combat-v1/`; each look is prepared and hashed before drawing. E-0484 selection now recognizes E-0488/E-0492 sources and preserves E-0491 installed extra slots. All100 previous trial IDs are excluded.
+
+Status: `python3 experiments/E-0492-overnight-corrected-combat-merc-production-and-retained-sour/overnight.py status`. Code-only retained-source investigation is separate from fresh drawing. Preliminary E-0488 hold breakdown:32 native layout/alpha gates,3 delivered splash-alpha gates,2 native source holds,10 combined visual/scale holds,12 response/anchor validation holds. These are held classifications, not proof all pictures need regeneration.
 
 ## Verdict
 

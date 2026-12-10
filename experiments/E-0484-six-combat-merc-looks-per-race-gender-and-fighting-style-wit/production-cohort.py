@@ -9,7 +9,7 @@ import json
 from pathlib import Path
 import subprocess
 
-from inventory import PILOT, PRODUCTION, TOOLS, load
+from inventory import PILOT, PRODUCTION, TOOLS, VERSIONED, load
 
 HERE = Path(__file__).resolve().parent
 NATIVE_SOURCES = ('splash.png', 'sheet.png', 'splash.candidate.png', 'sheet.candidate.png')
@@ -29,14 +29,15 @@ def classify(key, installed, catalog):
         return 'installed_or_stock'
     work = PRODUCTION / key
     pilot = PILOT / key
-    if any((folder / file).exists() for folder in (work, pilot) for file in NATIVE_SOURCES):
+    preserved = (work, pilot, *(root / key for root in VERSIONED.values()))
+    if any((folder / file).exists() for folder in preserved for file in NATIVE_SOURCES):
         return 'native_source_preserved'
     if any(work.parent.glob(f'{work.name}.attempt*')):
         return 'prior_attempt_needs_recovery'
-    files = {file.name for file in work.iterdir()} if work.is_dir() else set()
+    files = {file.name for folder in preserved if folder.is_dir() for file in folder.iterdir()}
     if any(name.endswith('.hold') for name in files):
         return 'moderation_or_source_hold'
-    if any(name.endswith('.attempt') for name in files):
+    if any(name.endswith(('.attempt', '-request.json')) for name in files):
         return 'unresolved_draw_attempt'
     if any(name.endswith('.limit') for name in files):
         return 'previous_provider_limit'
@@ -55,8 +56,8 @@ def select(limit):
     for group, skills in mapping['tables'].items():
         for skill, styles in skills.items():
             for style, (ids, *_assignments) in styles.items():
-                if len(ids) != 6:
-                    raise ValueError(f'Expected six mapped slots for {group}/{skill}/{style}.')
+                if len(ids) < 6 or any(key not in installed for key in ids[6:]):
+                    raise ValueError(f'Expected six mapped slots and only installed additions for {group}/{skill}/{style}.')
                 group_key = '\0'.join((group, skill, style)).encode()
                 current = sum(
                     bool(key and all((PILOT / key / role).is_file() for role in ('splash.png', 'sheet.png')))
