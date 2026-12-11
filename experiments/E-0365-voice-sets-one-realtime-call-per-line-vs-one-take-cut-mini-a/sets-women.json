@@ -5870,5 +5870,89 @@
    "a sharp offended cry on an open 'ai', cut short",
    "a passionate shout of effort on one breath, elegant"
   ]
+ },
+ {
+  "id": "brainwashed--woman",
+  "voice": "marin",
+  "style": [
+   "deadpan"
+  ],
+  "direction": "a brainwashed adult woman: conditioned to serve, an even, empty, flat tone, every reply halting and broken by unnatural pauses, like a doll reciting what it was taught",
+  "job": [
+   "Yes. ...Working.",
+   "Un...derstood."
+  ],
+  "quest": [
+   "Ready. ...Yes.",
+   "Go...ing."
+  ],
+  "thanks": [
+   "Thank... you.",
+   "Hap...py."
+  ],
+  "sounds": {
+   "base": "Mm?",
+   "happy": "Ha... ha.",
+   "angry": "Hm.",
+   "surprised": "Oh.",
+   "hurt": "Ah.",
+   "attack": "Hup."
+  },
+  "cues": [
+   "even and empty, a stiff pause before \"Working\"",
+   "the word split in the middle by a blank pause, doll-like",
+   "flat, a dead pause before the second word",
+   "the word broken in two by an unnatural pause, empty",
+   "flat, a blank pause in the middle, no warmth",
+   "the word split by a blank pause, a smile with nothing behind it",
+   "a short, toneless hum rising a little, lips closed",
+   "two hollow, evenly spaced laughs, no joy in them",
+   "one short, flat hum with the lips closed, no anger in it",
+   "a small, flat open \"Oh\", barely surprised",
+   "a short open gasp, cut off, then nothing",
+   "a light, even push of breath, mechanical"
+  ]
+ },
+ {
+  "id": "scary-softie--woman",
+  "voice": "coral",
+  "style": [
+   "raspy"
+  ],
+  "direction": "a scary softie adult woman: a raspy voice, gruff, short and glaring like a brawler, then going soft, awkward and flustered the moment anyone is kind to her, and denying it",
+  "job": [
+   "Tch. Fine.",
+   "Yeah, whatever."
+  ],
+  "quest": [
+   "Hmph. Sure.",
+   "Fine. Going."
+  ],
+  "thanks": [
+   "...Th-thanks.",
+   "Don't say anything."
+  ],
+  "sounds": {
+   "base": "Hmph.",
+   "happy": "Hehe...",
+   "angry": "Tch!",
+   "surprised": "Huh?!",
+   "hurt": "Kh!",
+   "attack": "Hah!"
+  },
+  "cues": [
+   "a click of the tongue, then a gruff \"Fine\"",
+   "rough and dismissive, a scowl in the voice",
+   "a hard huff through the nose, then a curt \"Sure\"",
+   "gruff and impatient, already turning away",
+   "suddenly soft and flustered, stumbling on the \"Th-th\"",
+   "embarrassed and gruff, warning you off",
+   "a short huff through the nose, lips closed, glaring",
+   "a soft, embarrassed giggle she tries to hide",
+   "a sharp click of the tongue, angry",
+   "a rough open \"Huh?!\", jumping up, caught off guard",
+   "a quick breath hissed through clenched teeth, cut off",
+   "a sharp shout of effort from the gut"
+  ]
  }
 ]

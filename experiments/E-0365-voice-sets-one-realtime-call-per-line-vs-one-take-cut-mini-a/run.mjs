@@ -18,9 +18,14 @@ const MODEL = process.env.RT_MODEL || 'gpt-realtime-2.1-mini';
 // $ per 1M, the same rates E-0293 used (the full model's text rates assumed from gpt-audio-1.5)
 const RATE = 24000, PRICE = MODEL === 'gpt-realtime-2.1' ? { textIn: 2.5, textOut: 10, audioOut: 64 } : { textIn: 0.6, textOut: 2.4, audioOut: 20 };
 const items = s => [...s.job, ...s.quest, ...s.thanks, ...['base', 'happy', 'angry', 'surprised', 'hurt', 'attack'].map(k => s.sounds[k])];
+// E-0494 (D-1103 points 1383, 1384): the gagged dispositions' twelve items are all muffles (the designer: "their \"voices\" are just muffles"),
+// read from the engine's GAGGED; each is acted as a sound, and its check is a transcript with no vowel (a word is a re-roll), not word for word.
+const GAGGED = new Set([...(fs.readFileSync(path.resolve(here, '../../v5/src/engine/roster/archetypes.ts'), 'utf8').match(/GAGGED[^=]*=\s*new Set\(\[(.*?)\]\)/s)?.[1] ?? '').matchAll(/'([^']+)'/g)].map(m => m[1]));
+const gagged = s => GAGGED.has(s.temperament);
 const system = (s, i) => `You are a voice actor recording one game line. Voice ${s.direction}. Always an adult voice. Normal, even speaking volume, never whispering. `
   + 'Say only the line the user gives, exactly as written, once: nothing before it, nothing after it, no comments. '
-  + (i >= 6 ? (OLD ? 'It is a short wordless sound, acted, not read as a word. ' : 'It is a short sound, acted, not read as a word. ') : '')
+  + (gagged(s) ? 'It is a short muffled sound made with the lips pressed shut, through the nose, acted, never a word. '
+    : i >= 6 ? (OLD ? 'It is a short wordless sound, acted, not read as a word. ' : 'It is a short sound, acted, not read as a word. ') : '')
   + `How to act it (never read this aloud): ${s.cues[i]}.`;
 
 function wav(pcm) {
@@ -75,10 +80,10 @@ async function worker() {
     try {
       const v = await voice(s, i), usd = cost(v.usage), clip = trim(v.pcm), secs = clip.length / (RATE * 2);
       fs.writeFileSync(path.join(dir, `${k}.wav`), wav(clip));
-      const line = items(s)[i], verbatim = i < 6 ? norm(v.text) === norm(line) : null;
+      const line = items(s)[i], verbatim = gagged(s) ? !/[aeiou]/i.test(v.text) : i < 6 ? norm(v.text).replace(/ /g, '') === norm(line).replace(/ /g, '') : null; // E-0494: spaces aside, so a halting "Go...ing." said "Go... ing" passes
       fs.writeFileSync(path.join(dir, `${k}.json`), JSON.stringify({ id: s.id, key: k, line, said: v.text, verbatim, secs: +secs.toFixed(2), usd, usage: v.usage }, null, 1));
       ledger.push({ when: new Date().toISOString(), model: MODEL, id: s.id, key: k, usd });
-      console.log(`${s.id}/${k}`.padEnd(32), `${secs.toFixed(2)} s`, `$${usd.toFixed(5)}`, i < 6 && !verbatim ? `SAID "${v.text}"` : '');
+      console.log(`${s.id}/${k}`.padEnd(32), `${secs.toFixed(2)} s`, `$${usd.toFixed(5)}`, verbatim === false ? `SAID "${v.text}"` : '');
     } catch (e) { console.log(`${s.id}/${k}`.padEnd(32), 'FAILED', String(e.message).replace(/sk-[A-Za-z0-9_-]*/g, 'sk-***')); }
   }
 }

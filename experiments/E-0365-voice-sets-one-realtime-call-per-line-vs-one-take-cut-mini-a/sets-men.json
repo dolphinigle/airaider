@@ -5797,5 +5797,89 @@
    "a sharp offended gasp through the teeth, more insulted than hurt",
    "a crisp, elegant shout of effort on one breath"
   ]
+ },
+ {
+  "id": "brainwashed--man",
+  "voice": "echo",
+  "style": [
+   "deadpan"
+  ],
+  "direction": "a brainwashed adult man: conditioned to serve, an even, empty, flat tone, every reply halting and broken by unnatural pauses, like a puppet reciting what it was taught",
+  "job": [
+   "Task... accepted.",
+   "Yes. Work...ing."
+  ],
+  "quest": [
+   "Go...ing.",
+   "Order... received."
+  ],
+  "thanks": [
+   "Thank... you.",
+   "Good. ...Good."
+  ],
+  "sounds": {
+   "base": "Mm.",
+   "happy": "Heh... heh.",
+   "angry": "Hm.",
+   "surprised": "Ah.",
+   "hurt": "Nn.",
+   "attack": "Hup."
+  },
+  "cues": [
+   "flat and mechanical, a dead pause after \"Task\"",
+   "even and empty, the last word split by a blank pause",
+   "the word broken in two by an unnatural pause, flat",
+   "stiff and toneless, a pause after \"Order\"",
+   "flat, a blank pause in the middle, no warmth",
+   "the same \"Good\" twice, evenly, a dead pause between",
+   "a short, toneless hum with the lips closed, level",
+   "two hollow, evenly spaced breaths of a laugh, no joy",
+   "one short, flat hum with the lips closed, no anger in it",
+   "one small, flat open breath, barely surprised",
+   "a dull grunt through closed lips, no flinch",
+   "an even push of breath from the chest, mechanical"
+  ]
+ },
+ {
+  "id": "scary-softie--man",
+  "voice": "ash",
+  "style": [
+   "raspy"
+  ],
+  "direction": "a scary softie adult man: a raspy, gruff growl, short and glaring like a brute, then going soft, awkward and flustered the moment anyone is kind to him, and denying it",
+  "job": [
+   "Hmph. Fine.",
+   "Yeah, yeah."
+  ],
+  "quest": [
+   "Tch. Sure.",
+   "Fine. Going."
+  ],
+  "thanks": [
+   "...Thanks.",
+   "D-don't look."
+  ],
+  "sounds": {
+   "base": "Hrm.",
+   "happy": "Heh...",
+   "angry": "Grr!",
+   "surprised": "Hah?!",
+   "hurt": "Ngh!",
+   "attack": "Raah!"
+  },
+  "cues": [
+   "a gruff grumble, \"Fine\" growled low",
+   "rough and dismissive, rolling his eyes",
+   "a click of the tongue, then a gruff \"Sure\"",
+   "grumbling and short, already turning away",
+   "suddenly soft and awkward, said shyly but clearly",
+   "flustered and gruff, stumbling on the \"D-d\"",
+   "a low, rough hum in the throat, lips closed, glaring",
+   "a soft, embarrassed chuckle he tries to swallow",
+   "a deep growl through bared teeth",
+   "a sharp, rough open \"Hah?!\", caught off guard",
+   "a harsh grunt through clenched teeth",
+   "a big rough roar of effort, mouth wide open"
+  ]
  }
 ]

@@ -30,63 +30,64 @@ Design first: the clip list, a direction per disposition and gender, the voice p
 | base, happy, angry, surprised | a speech bubble's face: the week report and paper comments (point 1140) | yes | yes |
 | hurt, attack | a fight (thralls quest since point 1124) | yes | yes |
 
-Every merc event happens to a thrall, so a thrall set keeps all 12 clips (no replacement event). Also, the GUI looks a bark's speaker up in `roster.mercs` only (`web/App.tsx`), so a thrall's bark would find no unit even once emitted. Wiring is not part of this design (see the open questions).
+Every merc event happens to a thrall, so a thrall set keeps all 12 clips (no replacement event). Also, the GUI looks a bark's speaker up in `roster.mercs` only (`web/App.tsx`), so a thrall's bark would find no unit even once emitted. Since D-1103 point 1385 (2026-12-11, built in another folder while this ran) a thrall plays its job, quest and thanks clips like a merc; the 40 recorded sets' clips play from then on.
 
 ## Design
 
-**Format: E-0365's, unchanged** (the designer, 2026-11-17: "thrall sets should be exactly the same with merc sets"): job ×2, quest ×2, thanks ×2 (quips, 1 to 3 words, the thrall's reply to the leader's action), six wordless sounds spelled in letters, a 15-to-35-word `direction`, 12 acting `cues`, `style` tags from the D-0954 toolbox, `temperament` (the disposition). One realtime call per item on full `gpt-realtime-2.1` (D-0781: reused sets use the full model; E-0365: per item beats one take cut).
+**Format: E-0365's, unchanged** (the designer, 2026-11-17: "thrall sets should be exactly the same with merc sets"): job ×2, quest ×2, thanks ×2, six wordless sounds spelled in letters, a 15-to-35-word `direction`, 12 acting `cues`, `style` tags from the D-0954 toolbox, `temperament` (the disposition). One realtime call per item on full `gpt-realtime-2.1` (D-0781: reused sets use the full model; E-0365: per item beats one take cut).
 
-**The writer brief:** `writer-brief.md` (this folder): E-0365's brief in full, plus what changed for thralls: the thrall knows it is a thrall (never asks to be freed, never orders the leader, never a hired hand's banter), "master" where the disposition suits it, never "mistress" or a rank title; directions avoid refusal-trip words; the gagged rules; each new disposition played against its nearest recorded one (the table there).
+**One source for all 60:** E-0365's `thralls-men.json` and `thralls-women.json` (the pipeline's input: `run.mjs`, `v5/scripts/port-voices.mjs`), 30 sets each since this pass. `rewrite.py` built them: the 40 as recorded on 2026-11-17 (kept here as `recorded-2026-11-17-*.json`) and the 20 new captivity sets (first written here by `write-sets.py`, now in git history), with every change below, each with its reason. `merc-sets.py` adds the four merc sets.
 
-**The 20 new sets:** `thralls-captivity-men.json`, `thralls-captivity-women.json`, written by `write-sets.py`. All Claude's writing, for the designer's review:
+**The writer brief:** `writer-brief.md`: E-0365's brief in full, plus the thrall rules: the thrall knows it is a thrall; generic, mostly grunts; "master" where it suits, never "mistress" or a rank title; directions avoid refusal-trip words; the gagged rules; each new disposition against its nearest recorded one.
+
+**The designer's rulings on lines (2026-12-11, verbatim):**
+- "\"unchain me\" should not be there. the dialgoues should be such that the thralls knows theyre thralls": a thrall line never asks or bargains for freedom, never orders the leader, never sounds like a hired hand. Pushing back is in: "make me is fine".
+- "making sure the dialogues are fine and not too specific. rmb these should serve mostly as grunts and stuffs": a clip plays over every occasion of its event, so a line names no job, place, object or situation; a thanks line fits a relic AND a Patient bed (D-0784); a quest line fits a loan, where the leader stays home.
+- "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing.": Brainwashed is halting, flat and broken ("Yes. ...Yes.", "Ser...ving.", "Go...ing."), no longer sweet sing-song; the merc archetype brainwashed (point 1386) takes the same style.
+- "master" (first "dont have master there because player can be master or mistress", then "i think master is fine then. master still kinda work for mistress"): one line in sets that suit it (Perfectly trained, Brainwashed, Willing, Blind loyalty, Docile).
+
+**The 20 new sets** (Claude's writing):
 
 | Disposition | Man: voice, style | Woman: voice, style | How it plays |
 |---|---|---|---|
 | Broken will | cedar | marin | absent: flat faraway monotone, a beat late, no attitude (Resigned sighs; this does not) |
 | Perfectly trained | echo, uk | coral, uk | drilled, crisp, clipped and correct; "At once, master." |
-| Content in slavery | ash, deep-warm | coral, australian | homely, well fed, easy grin; "Back by supper?" |
+| Content in slavery | ash, deep-warm | coral, australian | homely, well fed, easy grin |
 | Longing | cedar, scottish | sage, russian | wistful, homesick, lifting at the thought of outside |
-| Brainwashed | cedar, sweet | sage, very-light | the same too-sweet sing-song on every line, even the angry sound |
+| Brainwashed | cedar, deadpan | sage, very-light | mind-controlled: halting, flat, broken words ("Go...ing.") |
 | Willing | echo, deep-warm | marin, deep-warm | calm, settled, glad not to choose |
 | Blind loyalty | ash | coral | fervent, loud, instant: a sworn bodyguard's pride |
 | Violent | echo, raspy | marin, raspy | hot and tense, about to snap, but obeying: growls and roars (Menacing stays cold) |
 | Gagged defiant | ash | coral | muffles only: angry, jerky protests through the nose, a mocking snort-laugh |
 | Gagged obedient | echo, deep-warm | sage, sweet | muffles only: gentle agreeing hums, "Mm-hm." |
 
-- **Voices:** each gender's ten spread 3/4/3 over its three voices (men ash, echo, cedar; women coral, marin, sage), so all 60 thrall sets sit at 9 to 11 a voice.
-- **Accents:** 5 of the 20 (uk ×2, scottish, australian, russian). Cockney and southern are left alone: they sit near the cap of about 20 sets across mercs and thralls.
-- **"master":** one line in each of 8 sets (Perfectly trained, Brainwashed, Willing, Blind loyalty, both genders), per the designer's second ruling. The 40 recorded sets have none, and Docile could take one on a re-roll if the designer wants.
-- **Directions that could trip a refusal** (E-0365: "thrilled by violence" with a gore word was refused twice; Claude's): Violent is directed as "a volatile thrall", Content in slavery as "a contented thrall", the gagged ones as "a silenced defiant / obedient thrall ... lips pressed shut". The set ids and `temperament` keep the engine's names.
-- **Gagged muffles:** every one of the 12 items is a muffle spelled with no vowel (m n h f p g r: "Mmph!", "Mm-mm!", "Mm-hm.", "Nngh!"), each cue begins "lips shut:" and gives the tune that carries the meaning (two falling notes a "no", low-then-high a "yes"). Defiant: loud, jerky, furious. Obedient: gentle, agreeing, sing-song. The gagged art is out of scope (the designer: "ignore the gagged arts"); only the voice is muffled.
+- Voices: each gender's ten spread 3/4/3, so all 60 thrall sets sit at 9 to 11 a voice. Accents: 5 of the 20; cockney and southern left alone (near their cap of about 20).
+- Directions that could trip a refusal (E-0365: "thrilled by violence" with a gore word was refused twice; Claude's): Violent is directed as "a volatile thrall", Content in slavery as "a contented thrall", the gagged as "a silenced defiant / obedient thrall ... lips pressed shut". Set ids keep the engine's names.
+- Gagged: all 12 items are muffles with no vowel ("Mmph!", "Mm-mm!", "Mm-hm."), every cue begins "lips shut:" and gives the tune that carries the meaning. The gagged art is out of scope ("ignore the gagged arts").
 
-**The thrall-knows-it ruling (2026-12-11, after the first sheet):** four new lines rewritten: Violent woman "Unchain me." → "Ugh. Going." and "Don't touch me." → "Hmph. Fine."; Violent man "Don't push." → "Hmph. Again."; Content in slavery man "Nice one." (a hired hand's banter) → "You spoil me.".
+**The four merc sets** (`merc-sets.py`, to E-0365's merc brief, appended to its `sets-men.json` / `sets-women.json` as point 1145's 13 were): brainwashed man (echo, deadpan) and woman (marin, deadpan), in the halting style; scary softie man (ash, raspy) and woman (coral, raspy), gruff and glaring, flustered on thanks ("...Thanks.", "D-don't look."). Note: the brainwashed archetype's own talk cue in `archetypes.json` still says "sweet and even, a little sing-song"; the voice now differs from it.
 
-**The recorded 40, rechecked** by the checker and read by Claude: 8 lines are re-roll candidates, listed, not rewritten (`build-sheet.py` FLAG; marked on the sheet and in the page's cues): Schemer man "Course, guv." and Schemer woman "Course, Chief." (a hired hand's talk); Schemer woman "Owe you." (a bargain between equals); Dramatic man "Freedom! At last!" (a quest as freedom); Cold man "Lead." (orders the leader); Masochistic man "Ooh, it bites?" (the SOP's figurative "bites"; the designer, 2026-12-09: "no more of the \"bites\" thing"); and, Claude's borderline reading, Defiant man and woman "Make me." (a dare rather than grudging obedience). About $0.025 to re-roll all eight.
+**The line pass over all 60** (`rewrite.py` CHANGES, each with its reason):
+1. The rulings above: "Unchain me.", "Don't touch me.", "Don't push.", "Nice one.", "Course, guv.", "Course, Chief.", "Owe you.", "Freedom! At last!", "Lead.", "Ooh, it bites?", and objects a bed cannot be ("I'll treasure it.", "Splendid tool!", "Ooh, pretty!", "Pretty.", "A gift! For me?!", "Rough? Good!", "Heavy? Good!", "I'll guard it!"); Docile takes "Yes, master.".
+2. A zero-context Opus reader (rules A to G, all 60 sets; it read the sheet and the JSON cold): 21 problems, all taken: quest lines that need the leader along ("With you?", "Just us?", "Together~", "Right behind you."), thanks lines about owning a thing ("Mine now.", "Huh. Mine?", "Like home.", "Finally, taste."), "Heavier, please!" (not every Job is heavy), workmates' banter ("Sure thing!", "No worries.", "Right you are."), "Tch. What?" (not a reply to work), and the masochists' hurt sounds and two cues that would be played as moans. Its borderline notes ("On it!", "Happy to.", "Bribe?") are left as they are.
+3. A second fresh reader over all 60 and the four merc sets: see Result.
 
-**Sample sheet:** `sample-sheet.md`, all 60 sets as text (the 20 new first, then the 40 recorded with the candidates marked "[re-roll? ...]"). Review page with every cue (E-0365's template, `python3 build-sheet.py raw/page.html`): https://claude.ai/artifact/681Ny78XRzQAU67qWrTVnk
+**Sample sheet:** `sample-sheet.md`, all 60 sets as text; each set's state is read from the clips on disk (recorded; not re-recorded since the change, with the old line the clip still says; not recorded). Review page with every cue (`python3 build-sheet.py raw/page.html`): https://claude.ai/artifact/681Ny78XRzQAU67qWrTVnk
 
 ## The checks
 
 `check-thralls.py` is E-0365's `check-sets.py` with every rule kept (ids, voice by gender, "adult" and 15 to 35 words in the direction, 1 to 3 words a line, 4 for Dramatic and Captured noble, no orders in job or quest lines, six sounds spelled in letters with no leading pause, 12 cues of 4 to 18 words, style tags and their wording, the banned words, race words) and these changes:
-- reads the folder's own root (check-sets.py still read the old `/home/irvan/airaider/v5` path) and the 30 dispositions and `GAGGED` from `archetypes.ts`, never a typed list;
+- reads the folder's own root (check-sets.py still reads the old `/home/irvan/airaider/` path; the merc sets were checked with a copy pointed at this folder) and the 30 dispositions and `GAGGED` from `archetypes.ts`, never a typed list;
 - gagged sets: every item is a muffle (no vowel), the direction says the lips stay shut, every cue begins "lips shut";
-- a thrall knows it is a thrall: a line demanding or bargaining for freedom (unchain, untie, let me go, free me, freedom, owe you), an order to the leader ("Lead.", "Don't push.", "Don't touch me."), a hired hand's talk or a title (guv, chief, boss, "mistress", the SOP's ADDRESS list); the SOP's FIGURATIVE words;
+- a thrall knows it is a thrall: a line demanding or bargaining for freedom (unchain, untie, let me go, free me, freedom, owe you), an order to the leader ("Lead.", "Don't push."), a hired hand's talk or a title (guv, chief, boss, "mistress", the SOP's ADDRESS list); the SOP's FIGURATIVE words;
 - refusal-trip words in a direction or cue (violence, blood, kill, gag, bound, slave...).
 
-Result now: 60 sets, none missing; 86% of lines are 1 to 2 words (want 75%+); the 20 new sets have no notes; the recorded 40 have 5 sets with notes (6 of the 8 candidates below; "Make me." is Claude's reading).
-
-**At recording (when the designer approves), the run changes in two places** (Claude's): the 20 sets are appended to E-0365's `thralls-men.json` and `thralls-women.json` (as the 13 new archetypes were appended to its merc files), so `run.mjs` and `v5/scripts/port-voices.mjs` (`ONLY=<ids>`) work unchanged; and `run.mjs` treats every item of a gagged set as a sound ("a short sound through closed lips, acted, not read as a word"), and checks a gagged clip by its transcript holding no vowel (a word is a re-roll) rather than word for word. First a pilot: the four gagged sets alone, listened to, then the other 16.
+**The run's changes** (Claude's): `run.mjs` reads `GAGGED` from the engine and acts every item of a gagged set as a sound ("a short muffled sound made with the lips pressed shut, through the nose, acted, never a word"), its check a transcript with no vowel; the word-for-word check ignores spaces, so a halting "Go...ing." said "Go... ing" passes. `clips.py stale --move` puts aside the clips whose line changed (to `raw/redo-first/<set>/<item>.<stamp>.*`, E-0365's place for first takes), so `run.mjs` voices only those; `clips.py check` is the clip check after a run (every item present, lines word for word, a gagged item no vowel, a line 0.25-3.0 s, a sound 0.15-2.5 s), `--move` puts failures aside for one re-roll. Port: `ONLY=<ids> node v5/scripts/port-voices.mjs`, then commit in `~/airaider/assets`.
 
 ## Cost
 
-Measured in E-0365 on the full model: the 40 thrall sets cost $1.17 with their re-rolls (481 calls), **$0.029 a set**. The 20 new sets: 240 calls, about **$0.60**, about $0.80 with re-rolls (the gagged pilot, 48 calls, about $0.15, is inside that). The 8 recorded re-roll candidates: about $0.025. Run at CONC=2: E-0365's CONC=6 hit the 200k tokens-a-minute limit. About 10 minutes. No Batch API for realtime speech.
-
-## Open questions for the designer
-
-1. **Should a thrall's job, quest and thanks clips play?** They exist for the 20 temperaments and never play: a thrall's barks were never built (D-0613; point 1140). Claude's suggestion: play the clip with no text line (the voice is atmosphere, D-0761), until the thrall-speech text pool you have in review lands (folder 4's board, 2026-12-09). Or wait and build both together.
-2. **The 8 recorded re-roll candidates** (above): re-roll which? Is "Make me." (Defiant) inside the rule?
-3. **"master" in a recorded set?** Docile (or Devoted) could take one "Yes, master." on a re-roll; the eight new sets above carry it now.
+Measured in E-0365 on the full model: the 40 thrall sets cost $1.17 with their re-rolls (481 calls), **$0.029 a set** (about $0.0025 a clip). This run: the 20 new thrall sets and 4 merc sets (288 clips) plus the changed clips of the recorded sets, about $0.75 to $0.95. Run at CONC=2 (E-0365's CONC=6 hit the 200k tokens-a-minute limit).
 
 ## Result
 
-Design and text only (2026-12-11); no audio made. Waiting on the designer's read of the sample sheet.
+PENDING

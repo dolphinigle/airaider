@@ -12,7 +12,7 @@
 #     a deal), ordering the leader ("Lead.", "Don't push.", "Don't touch me."), or a hired merc's employee talk (guv, chief, boss) is flagged;
 #   - the SOP's FIGURATIVE words (tools/pools.mts: "bites" and the like) in a line;
 #   - refusal-trip words in a direction or cue (E-0365: "thrilled by violence" with a gore word was refused twice): Claude's list.
-#   python3 check-thralls.py [files...]   (default: E-0365's 40 thrall sets and this folder's 20 captivity sets)
+#   python3 check-thralls.py [files...]   (default: E-0365's thralls-men.json and thralls-women.json, all 60 sets since E-0494's pass)
 import json, re, sys, os, glob, collections
 E = os.path.dirname(os.path.abspath(__file__)) + '/'
 R = os.path.normpath(E + '../..') + '/'
@@ -45,7 +45,7 @@ MUFFLE = r"^[MmNnHhFfPpGgRr~?!.,\- ]+$"
 words = lambda t: len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'~-]*", t))
 SOUNDS = ['base', 'happy', 'angry', 'surprised', 'hurt', 'attack']
 E365 = glob.glob(R + 'experiments/E-0365-*/')[0]
-files = sys.argv[1:] or [E365 + 'thralls-men.json', E365 + 'thralls-women.json', E + 'thralls-captivity-men.json', E + 'thralls-captivity-women.json']
+files = sys.argv[1:] or [E365 + 'thralls-men.json', E365 + 'thralls-women.json']
 probs = collections.defaultdict(list); seen = set(); voices = collections.Counter(); lens = collections.Counter(); acc = collections.Counter()
 for f in files:
     for s in json.load(open(f)):
