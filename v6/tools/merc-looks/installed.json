@@ -562,6 +562,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/crossbow-3"
   },
+  "catkin-woman/dark-magic-3": {
+    "base": "img/units/shared/catkin-woman/dark-magic-3",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/dark-magic-3"
+  },
   "catkin-woman/doctor-1": {
     "base": "img/units/catkin-woman/doctor",
     "canvas": "stock",
@@ -1566,6 +1574,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/fire-magic-2"
   },
+  "dragonkin-woman/holy-3": {
+    "base": "img/units/shared/dragonkin-woman/holy-3",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/holy-3"
+  },
   "dragonkin-woman/intimidation-1": {
     "base": "img/units/dragonkin-woman/intimidation",
     "canvas": "stock",
@@ -2458,6 +2474,14 @@
     "drawnCm": 161.31678241373652,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/unorthodox-spirit-3"
+  },
+  "easterner-man/weapon-and-shield-2": {
+    "base": "img/units/shared/easterner-man/weapon-and-shield-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 167.25959751500028,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/weapon-and-shield-2"
   },
   "easterner-woman/alchemy-1": {
     "base": "img/units/easterner-woman/alchemy",
@@ -5501,6 +5525,14 @@
     "drawnCm": 171.95450753084793,
     "source": "E-0450:orc-man/tailoring-4"
   },
+  "orc-man/two-handed-heavy-2": {
+    "base": "img/units/shared/orc-man/two-handed-heavy-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 176.522506619594,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/two-handed-heavy-2"
+  },
   "orc-man/two-handed-heavy-3": {
     "base": "img/units/shared/orc-man/two-handed-heavy-3",
     "canvas": "v3",
@@ -6180,6 +6212,14 @@
     "drawnCm": 169.93315962388127,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/fire-magic-3"
+  },
+  "southerner-man/firearm-2": {
+    "base": "img/units/shared/southerner-man/firearm-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 150.4803796735733,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/firearm-2"
   },
   "southerner-man/frost-magic-3": {
     "base": "img/units/shared/southerner-man/frost-magic-3",
