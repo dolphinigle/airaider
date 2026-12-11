@@ -326,7 +326,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   event: ['What a week that was.', 'Did you hear what happened?', 'Strange week, this one.', 'Well, that was something.', 'Everyone was talking about it.'],
   season: ["The season's turning.", "Weather's changing again.", 'New season already?', 'Time goes fast here.', 'Feels different out there.'],
   escaped: ['They got away.', 'Somebody left a door open.', 'Gone, just like that.', 'We should have watched closer.', 'No sign of them anywhere.', 'One less mouth to feed, I suppose.'], // D-1103 point 1394
-  stall: ['First batch done. Not bad.', 'Made something new this week.', 'The Market can sell that now.', 'Took a few tries, but it works.', 'Now we know how to make it.'], // D-1103 point 1294
+  stall: ['First batch done. Not bad.', 'Made something new this week.', 'Never made one of those before.', 'Took a few tries, but it works.', 'Now we know how to make it.'], // D-1103 point 1294; point 1432: no Market in the line
   taste: ['Something new this week. Nice.', "Now that's a change.", 'Where did this come from?', 'I could get used to this.', 'Finally, something different.'], // D-1103 point 1183
   enjoy: ['Little things make the week.', 'That was nice.', 'I needed that.', 'Small comforts.', 'Good stuff, this.'],
   rare: ['Did you see the new one?', 'That one looks special.', 'We got lucky there.', "Now that's a find.", "I've got a good feeling about that one."],

@@ -162,7 +162,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   // D-1103 point 1183: a need good served the first time, by a unit who got it (a merc's need good, a thrall's dread good); and now and then
   // (P.ai.enjoyShare of the weeks, by hash) a merc of a good it used this week
   // D-1103 point 1294: a good made the first time, by a unit who made it (merc or thrall): the Market sells it from next week
-  for (const x of s.base.newOnStall ?? []) if (findUnit(s, x.unit)) raw.push({ kind: 'stall', why: `made ${x.good} for the first time: the Market sells it from next week`, who: [x.unit] });
+  for (const x of s.base.newOnStall ?? []) if (findUnit(s, x.unit)) raw.push({ kind: 'stall', why: `made ${x.good} for the first time` /* D-1103 point 1432: the comment needs no Market */, who: [x.unit] });
   for (const t of s.base.tastes ?? []) if (findUnit(s, t.unit)) raw.push({ kind: 'taste', why: `started getting ${t.good} (${needName(t.need)}) for the first time`, who: [t.unit] });
   if (hash(`${s.seed}:${r.week}:enjoy`) % 1000 < P.ai.enjoyShare * 1000) {
     const got = order(Object.keys(s.base.servedNow ?? {}).filter(id => findMerc(s, id) && !findMerc(s, id)!.thrall));
