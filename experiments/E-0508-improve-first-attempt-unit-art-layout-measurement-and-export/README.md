@@ -5,7 +5,7 @@ date: 2026-12-12
 status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
-verdict: Revised source layout and combined measurement checks pass offline and cold prompt review; eight-look first-attempt pilot running
+verdict: First pilot clears native and attack-coordinate path but exposes thrall source omissions and contradictory visual output; procedure refinement continues
 decisions: []
 commit: 305317363
 ---
@@ -28,7 +28,9 @@ Both old queues stopped safely; production-drain.md binds 3,044 untouched IDs an
 
 The merged v5 typecheck and 21 focused parity/spec-check/look-edit tests passed. Offline native fixtures preserve real edge/ground/gear failures. Exact coordinate transforms, four native crop alpha proofs and serialized export-tamper rejection passed without provider calls. No broad game suite or balance bench was necessary.
 
-pilot-run.md and pilot-looks.json bind eight new looks selected before seeing any art: four mercs and four thralls spanning body, gender, kin, weapon and work cases. Exact frozen plan631c977c0ede7a7d37d2d920d8193c29406e8c5c8bac929efafacd9000a930b5 and preflight0baae5c490c4e45f2287d3b8711d4aec55542888b4d43c3f1def44943f97e6ec passed the live-style offline wrapper. The durable bounded pilot started its first actual subscription source request at Dec11 18:44:59.497689UTC (Dec12 01:44:59WIB). No rerolls or new bulk run are authorized by this pilot. Actual first-attempt yield is pending.
+pilot-run.md and pilot-looks.json bind eight new looks selected before seeing any art: four mercs and four thralls spanning body, gender, kin, weapon and work cases. Exact frozen plan631c977c0ede7a7d37d2d920d8193c29406e8c5c8bac929efafacd9000a930b5 and preflight0baae5c490c4e45f2287d3b8711d4aec55542888b4d43c3f1def44943f97e6ec passed the live-style offline wrapper. The durable bounded pilot started its first actual subscription source request at Dec11 18:44:59.497689UTC (Dec12 01:44:59WIB). No rerolls or new bulk run are authorized by this pilot. All eight source pairs and eight single combined reads completed. None failed native layout or wide-attack coordinate validation. Four mercs returned passing booleans, but one orc merc's notes contradicted its motion flags; only three are unambiguous pending separate adjudication. All four thralls were held for kit, clothing/restraints or anatomy. This pilot does not establish a production-ready thrall procedure. Preserve original receipts and outcomes; contradictory passes are excluded or withdrawn with separate evidence rather than rewriting their original results.
+
+The next iteration targets explicit authored thrall gear and outfit identity in generation, plus a single consistent structured visual-defect output. It will use a second small fresh cohort after offline checks and cold review; no original pilot draws or reads are repeated. Bulk remains paused.
 
 ## Verdict
 
