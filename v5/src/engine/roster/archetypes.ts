@@ -94,7 +94,7 @@ export const CAPTIVITY_DISPOSITIONS: Readonly<Record<string, string>> = {
   Longing: 'quietly sad, gazing far off, missing home and freedom',
   Brainwashed: 'a fixed, too-bright calm smile, the eyes a little glazed, glad to serve without knowing why',
   Willing: 'chose the collar for themself, calm and glad to be told what to do',
-  'Blind loyalty': 'utterly loyal to the leader, eager, eyes always on the leader', // never "master": the designer, "player can be master or mistress"
+  'Blind loyalty': 'utterly loyal to the leader, eager, eyes always on the leader', // the art gloss names the leader; a thrall's lines may say "master" (point 1383)
   Violent: 'volatile and violent, ready to lash out without warning, kept on a short chain', // the designer: "also add a Dangerous disposition", then "change dangerous to violent"
   // the designer: "and gagged defiant and gagged obedient (so their \"voices\" are just muffles)"; the art draws no gag (the designer:
   // "ignore the gagged arts"), so the gloss says only the temper
