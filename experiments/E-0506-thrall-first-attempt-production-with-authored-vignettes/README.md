@@ -33,3 +33,5 @@ V2 service `airaider-e0506-thrall-vignette-v2.service` started at 15:22:25 UTC w
 The first sheet passed native gates and received one combined read. Its primary wide-attack strike anchor missed the sprite, so the delivery is held. Its native sheet SHA-256 is `060b56e2298c68ec5bd4734df03258aab03497966b54d59f50f79f5c898e2495`, and its combined read SHA-256 is `a1fab3f5c8588aa5bd3a0f5c00c2f81b483a5e6f61421f3b5bdef9b6ceba773e`. The worker continued to `catkin-man/thrall-artistry-1`. Merc V2 uses slots 0 and 1 at its separate receipt-aware checkpoint. Thralls continue on slot 2.
 
 `python3 produce.py status` reports saved request, native image, review and publication counts. The raw capture and published media index identify exact inputs, versions and verified export hashes.
+
+[Hold diagnosis](hold-diagnosis.md) reconciles 138 completed pairs across both queues and distinguishes source layout from coordinate and delivery checks.
