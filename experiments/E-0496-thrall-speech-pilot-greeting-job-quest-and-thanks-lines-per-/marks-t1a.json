@@ -1,0 +1,183 @@
+{
+ "Defiant/greeting": [
+  "I was having a fine day until now.",
+  "You took your time. Not that I care.",
+  "I'm yours on paper. That's as far as it goes.",
+  "What, did you miss getting glared at?"
+ ],
+ "Defiant/job": [
+  "Do it yourself! ...Okay, okay, I'm going.",
+  "My back's going to hate you. So will the rest of me.",
+  "You couldn't pay me to like this. Not that you pay me."
+ ],
+ "Defiant/quest": [
+  "About time! My fists were getting bored of the walls.",
+  "If I save your neck out there, it's an accident.",
+  "A thrall in the squad. Your people must love that.",
+  "Great. A long walk with my favorite person.",
+  "I'll come back in one piece, just to annoy you.",
+  "Ugh, fine. Somebody has to keep your sorry squad alive.",
+  "My fight, your loot. That really burns me."
+ ],
+ "Defiant/thanks": [
+  "My face is not red. Shut up.",
+  "Seriously? For me? ...You idiot.",
+  "I won't forget this. Don't ask me what that means."
+ ],
+ "Shy/greeting": [
+  "I was practicing how to say good morning. Now I've forgotten.",
+  "I'm not blushing. It's just warm in here.",
+  "You came. I've been hoping someone would. Hoping you would."
+ ],
+ "Shy/quest": [
+  "I've been wanting to see the sky. Just not like this."
+ ],
+ "Captured noble/greeting": [
+  "You may come in. Not that I can stop you.",
+  "Look at this cell. My dogs slept better than this.",
+  "I didn't miss you. I was merely bored.",
+  "Come to admire me? I can hardly blame you.",
+  "You're the only visitor I get. How dreadful.",
+  "Speak, then. I'll decide whether to listen.",
+  "The food here is an insult. So is the bed.",
+  "It's not as if I was hoping you'd come."
+ ],
+ "Captured noble/job": [
+  "My tutors never prepared me for this.",
+  "As you wish, master. Though your wishes are ridiculous."
+ ],
+ "Captured noble/quest": [
+  "I'm not sleeping on the ground. Oh, I am?",
+  "You clearly can't manage without me. How sad.",
+  "Watch closely. You might learn how it's done."
+ ],
+ "Captured noble/thanks": [
+  "I suppose that was nice. For someone like you.",
+  "I've had better. But I haven't had any lately.",
+  "I'm not blushing. It's just warm in here.",
+  "I won't forget this. Probably.",
+  "Of course you'd want to spoil me. Who wouldn't?",
+  "At home this was nothing. Here, it's something.",
+  "How unexpected. You do have some breeding after all."
+ ],
+ "Cheerful survivor/greeting": [
+  "Still your thrall! Still smiling!",
+  "I counted the stones in my cell! Then I lost count.",
+  "Hello! I've been super good today. Mostly.",
+  "I'm doing great! A bit locked up, but great!",
+  "Master! I saved you some bread. Then I ate it.",
+  "I never thought I'd be a thrall. Anyway, hi!"
+ ],
+ "Cheerful survivor/job": [
+  "I'm not very good at this, but I'm really cheerful!"
+ ],
+ "Cheerful survivor/quest": [
+  "I've never been good at fighting. I'm great at screaming!",
+  "I'll carry the food! You can totally trust me. Mostly.",
+  "I'm so excited! Which boot goes on which foot?",
+  "I won't run off. I'd just get lost.",
+  "Let me grab a snack first! Oh, I don't have one."
+ ],
+ "Cheerful survivor/thanks": [
+  "That's so nice. It's even better than cake. Almost.",
+  "I'm going to remember this forever. I hope.",
+  "Thanks! You're really nice, for someone who locks me up."
+ ],
+ "Schemer/greeting": [
+  "There you are. I was hoping you'd come alone.",
+  "Still locked up, still yours. Still smiling.",
+  "Sit a while. A thrall can be good company.",
+  "My favorite master. My only one, but still.",
+  "I'd bow, but you'd know I didn't mean it.",
+  "You own me. That doesn't mean you know me.",
+  "What a nice surprise. I mean that, mostly.",
+  "Good to see you. It's dull with nobody to fool.",
+  "You look pleased. Did someone else have a bad day?",
+  "I dreamed I was home. Then I heard your boots."
+ ],
+ "Schemer/job": [
+  "Me? And here I thought you liked me.",
+  "Certainly. I'll look very busy.",
+  "You'll hear how hard I worked. From me.",
+  "I've never done this before. That's true this time.",
+  "You could give this to someone you like less.",
+  "I'll be careful. I'm always careful when you're watching.",
+  "Whatever pleases you. I'm keeping track of how much I please you.",
+  "Oh, I love it. Can't you tell?",
+  "If it goes wrong, I know whose fault it'll be. Not mine.",
+  "You trust me with this? How sweet."
+ ],
+ "Schemer/quest": [
+  "If there's fighting, I'll be right behind someone bigger.",
+  "Fighting isn't really my gift. Lying is.",
+  "I'll watch your back. I watch it all the time.",
+  "Fresh air and strangers with purses. I can't complain.",
+  "If we lose, I was never really on your side.",
+  "Of course I'll come. Somebody has to cheat for you.",
+  "I could get lost out there. I probably won't.",
+  "This could go badly. I'm only warning you because I'm going.",
+  "Lead on, master. I'll be the one smiling."
+ ],
+ "Schemer/thanks": [
+  "You're kind. I'll try not to take advantage.",
+  "Careful. I might start to actually like you.",
+  "I'll remember this. I remember everything.",
+  "Thank you, master. I mean it. How strange.",
+  "I didn't even have to trick you into it.",
+  "You're softer than you let on. I won't tell. Probably.",
+  "Well, now I feel bad about some things.",
+  "That's the way to buy me. Keep going.",
+  "Is this a trick? It's what I would do.",
+  "I had you all wrong. Well, partly wrong.",
+  "If you keep this up, I may stop plotting.",
+  "Oh. I had a speech ready for this, and it's gone."
+ ],
+ "Serene/greeting": [
+  "Welcome. I haven't much to offer, being yours and all.",
+  "I've been sitting and breathing. There's plenty of time for it here.",
+  "I counted the stones in my wall again. Same number. Good."
+ ],
+ "Serene/job": [
+  "All work is holy if you do it properly.",
+  "I won't rush it. Rushing is how things break.",
+  "I serve you, and I serve heaven. I can manage both."
+ ],
+ "Serene/quest": [
+  "I'm ready. I own nothing, so there's nothing to pack.",
+  "My fate's in your hands, and in higher ones.",
+  "Danger doesn't trouble me much. Everything ends sometime."
+ ],
+ "Cold/greeting": [
+  "I'm still here. The door was locked.",
+  "I've been counting the days. The number is my business.",
+  "I'm fine. You didn't ask, but I am.",
+  "I know my place. It's in here."
+ ],
+ "Cold/job": [
+  "You'll get your work. You won't get thanks."
+ ],
+ "Cold/quest": [
+  "I might not come back. That's your loss to risk.",
+  "You trust me with a weapon? Interesting.",
+  "I've been in fights before. Don't ask which."
+ ],
+ "Cold/thanks": [
+  "I'll let you see that I appreciate it. Just this once."
+ ],
+ "Resentful/greeting": [
+  "I was having a decent day until you showed up.",
+  "I heard you coming. I was hoping you'd walk past."
+ ],
+ "Resentful/job": [
+  "Do it yourself. No? Didn't think so.",
+  "Fine. It beats sitting in that cell with you visiting."
+ ],
+ "Resentful/quest": [
+  "I'm not carrying anyone's bags. Unless you make me.",
+  "You get the glory. I get the bruises.",
+  "Whoever we're fighting, I probably like them better than you."
+ ],
+ "Resentful/thanks": [
+  "Whatever. It's... nice. Shut up."
+ ]
+}

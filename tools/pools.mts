@@ -8,6 +8,8 @@
 //                                                           (keys with no raw answer keep what the file already holds)
 //   npx tsx ../tools/pools.mts show <pool> [n] [keyRegex] [--tag main]   n items per key, spread through the list
 //   npx tsx ../tools/pools.mts cost [--tag main]              tokens and the API-price dollars per pool
+//   npx tsx ../tools/pools.mts dump <pool> [--tag main] [--uncapped]   every kept item a key as JSON (--uncapped: before the size cap)
+// A spec's `drop` file (a reader's drop list) is read before the cap, by show, merge and dump alike.
 // Adding a key later (a new archetype, background, foe type…): add it to its data file, then `write <pool> '^<key>$'` and `merge <pool>`
 // for every pool keyed by that kind (section 4b).
 import { spawn } from 'node:child_process';
@@ -123,9 +125,21 @@ function keptOfFile(p: PoolSpec, key: string, f: string): { by: Record<string, s
     seen.add(n);
     (by[c.key] ??= []).push(c.item);
   }
+  const drop = dropsOf(p); // a reader's drop list (E-0496: the clever lines), read before the cap so the next lines fill in
+  for (const k of Object.keys(by)) by[k] = by[k]!.filter(x => !drop.get(k)?.has(norm(x)));
   const cap = p.tags ? Math.ceil(p.size / p.tags(key).length) : p.size;
-  for (const k of Object.keys(by)) by[k] = by[k]!.slice(0, cap);
+  if (!has('--uncapped')) for (const k of Object.keys(by)) by[k] = by[k]!.slice(0, cap);
   return { by, raw: lines.length };
+}
+/** a spec's drop list (`drop`: a JSON file `{ "<item key>": ["line", …] }` in the repo), by item key, the lines normalised */
+const DROPS = new Map<string, Map<string, Set<string>>>();
+function dropsOf(p: PoolSpec): Map<string, Set<string>> {
+  if (!p.drop) return new Map();
+  if (!DROPS.has(p.name)) {
+    const f = join(REPO, p.drop), j = existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) as Record<string, string[]> : {};
+    DROPS.set(p.name, new Map(Object.entries(j).map(([k, xs]) => [k, new Set(xs.map(norm))])));
+  }
+  return DROPS.get(p.name)!;
 }
 
 // ------------------------------------------------------------ commands
@@ -197,6 +211,10 @@ if (cmd === 'list') {
       for (let i = 0; i < xs.length && i / step < n; i += step) console.log(`- ${xs[i]}`);
     }
   }
+} else if (cmd === 'dump') { // every kept item a key as JSON (with --uncapped: before the size cap; what a reader is given)
+  const p = pools(pos[1])[0]!, all: Record<string, string[]> = {};
+  for (const k of p.keys()) Object.assign(all, keptOf(p, k.key)?.by ?? {});
+  console.log(JSON.stringify(all, null, 1));
 } else if (cmd === 'cost') {
   let ti = 0, to = 0;
   for (const p of POOLS) {

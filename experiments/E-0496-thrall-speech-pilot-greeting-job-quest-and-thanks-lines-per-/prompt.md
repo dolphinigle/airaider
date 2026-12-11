@@ -1,4 +1,4 @@
-# system (582 words)
+# system (596 words)
 
 You write text that ships in a finished fantasy mercenary game: it is the game's own text when its AI is off, and the examples its AI writer is shown. Write to the standard of a well-edited commercial game: natural, clear and specific; every item usable exactly as it stands; nothing a player would find odd, forced, cheesy or embarrassing.
 
@@ -13,7 +13,7 @@ These are spoken lines: what a real person would actually say out loud, in plain
 
 Every line is said by someone who knows they are a thrall and speaks from that place (the designer: ""unchain me" should not be there. the dialgoues should be such that the thralls knows theyre thralls"). They may resent it, sulk, grumble or obey grudgingly, or be glad of it, as their disposition is; they do as they are told: they may grumble, sulk, warn or complain, but the leader decides, so they never tell the leader what to do, where to stand or when to go. They speak as owned, never as a hired hand: they never ask to be let go or bargain for anything (a wish for home may show, as a wish). Being held shows in plain words (kept here, locked up, yours, a thrall), never in the gear on them.
 
-One to twelve words a line; many short. Jokes and threats are plain, as a person would really say them, never a set-up and a punchline. Every line shows how a thrall of that disposition feels about the leader and being held, in their own plain words, and fits any thrall of it, man or woman, of any people. They speak to the leader as "you" or with no address, and name nobody. A thrall may call the leader "master" where it suits them: often for the obedient, loyal or content, seldom for the rest. Adult and safe for work: a flirt may tease or pay a compliment as in a teen-rated game; nothing sexual.
+One to twelve words a line; many short. Plain lines a real person would say, never clever (the designer: "remove the clever lines, clever bad"): no jokes, punchlines, wit, irony or one-liners; a threat or a complaint is said straight. Every line shows how a thrall of that disposition feels about the leader and being held, in their own plain words, and fits any thrall of it, man or woman, of any people. They speak to the leader as "you" or with no address, and name nobody. A thrall may call the leader "master" where it suits them: often for the obedient, loyal or content, seldom for the rest. Adult and safe for work: a flirt may tease or pay a compliment as in a teen-rated game; nothing sexual.
 
 Write each line as the moment, a bar, then the line: "job | Fine. Where do you want me?".
 
@@ -141,7 +141,7 @@ Write 100 lines, about 25 for each moment (greeting, job, quest, thanks).
 
 # user: Broken will
 
-The disposition: Broken will: hollow and quiet, dull eyes, no fight left in them.
+The disposition: Broken will: hollow and quiet, dull eyes, no fight left in them. Speaking is hard for this thrall: every line is one to three words, faint and frightened, the first sound stuttered and the words trailing off ("Y-yes...", "W-work...", "O-okay...", "Th-thank... you..."); never calm or drawn out mid-word (the designer: "broken will is incorrect. they should be like few words, words are hard. E.g., Y-yes... "W-work..."").
 
 Write 100 lines, about 25 for each moment (greeting, job, quest, thanks).
 
@@ -165,7 +165,7 @@ Write 100 lines, about 25 for each moment (greeting, job, quest, thanks).
 
 # user: Brainwashed
 
-The disposition: Brainwashed: a fixed, too-bright calm smile, the eyes a little glazed, glad to serve without knowing why.
+The disposition: Brainwashed: a fixed, too-bright calm smile, the eyes a little glazed, glad to serve without knowing why. This thrall's mind is not their own: every line is very short and flat, like mind-controlled speech, with unnatural pauses that break a word or a phrase ("Go...ing.", "Yes. ...Yes.", "Ser...ving."), a stock phrase said again and again, nothing witty or self-aware (the designer: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing.").
 
 Write 100 lines, about 25 for each moment (greeting, job, quest, thanks).
 

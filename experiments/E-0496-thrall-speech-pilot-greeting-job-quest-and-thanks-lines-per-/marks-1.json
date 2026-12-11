@@ -1,0 +1,380 @@
+{
+ "Defiant/greeting": [
+  "Don't expect me to stand up for you.",
+  "I wasn't waiting for you. I've just got nowhere to go.",
+  "You again? Don't you have friends?",
+  "Hmph. You took your time. Not that I care.",
+  "I'd say welcome, but it's your stupid cell.",
+  "You look tired. Good.",
+  "I've been practising my glare. How is it?",
+  "You can lock me up, but you can't make me nice."
+ ],
+ "Defiant/job": [
+  "Do it yourself. Ugh, fine, I'm going.",
+  "You'll get your work. You won't get a thank-you.",
+  "Yes, master. Of course, master. Drop dead, master.",
+  "Great. My back's going to hate you too.",
+  "I'm good at this, and I hate that you noticed."
+ ],
+ "Defiant/quest": [
+  "Anything's better than that cell. Even your company.",
+  "You want your thrall in the fight? Your funeral.",
+  "If I die out there, I'm blaming you.",
+  "Fresh air. Don't ruin it by talking.",
+  "You trust me with a fight? You're dumber than you look.",
+  "Your enemies, your problem. But sure, I'll hit them.",
+  "Whoever we're fighting, I probably like them more than you.",
+  "Watch your own back. I'm busy watching mine.",
+  "All right! Let's crack some heads. I mean, ugh, whatever.",
+  "Dragging me along again? Can't get enough of me, huh?",
+  "I'm not losing to anyone. Not even for spite.",
+  "Great, a long walk with my favourite person."
+ ],
+ "Defiant/thanks": [
+  "Don't get the wrong idea. I still hate you.",
+  "I'm not crying. Shut up.",
+  "You can't buy me twice, you know.",
+  "It's not like I'm happy or anything.",
+  "Is this so I'll behave? It might work. A little.",
+  "You'd do this for a thrall? Idiot."
+ ],
+ "Devoted/greeting": [
+  "I saved my best smile for you.",
+  "This cell feels warmer with you here.",
+  "I'm all yours, master. But you knew that.",
+  "I used to miss home. Now I mostly miss you.",
+  "Hello, you. I've been waiting.",
+  "Of all the people to belong to, I got you."
+ ],
+ "Devoted/job": [
+  "I'll have it done before you miss me.",
+  "I may be a thrall, but I'm a good one.",
+  "A smile from you and I could work all night."
+ ],
+ "Devoted/quest": [
+  "My life's yours already. I'll fight like it.",
+  "I won't run. I'd only run back to you.",
+  "Fighting isn't my favorite thing. You are.",
+  "I'll watch your back. I like watching it anyway."
+ ],
+ "Devoted/thanks": [
+  "I was already yours. Now I'm even happier about it.",
+  "You're so sweet. Don't worry, I won't tell anyone.",
+  "If this is being a thrall, I can't complain.",
+  "Careful, or I'll fall for you even harder."
+ ],
+ "Captured noble/greeting": [
+  "Oh. It's you. I was hoping for someone important.",
+  "You may look at me. Briefly.",
+  "Do you bow, or must I teach you?",
+  "This cell is smaller than my wardrobe at home.",
+  "Don't think I was waiting for you. I wasn't.",
+  "I look wonderful, even in here. You may agree.",
+  "The food here is an insult. So are you.",
+  "Hmph. I've had better company from the rats.",
+  "Visiting again? Not that I can blame you.",
+  "Stand up straight. It's embarrassing to be owned by a slouch.",
+  "What is it now, master? See how politely I sneer?",
+  "Even your best clothes are dreadful.",
+  "Fine, you may keep me company. I'm not asking."
+ ],
+ "Captured noble/job": [
+  "Very well. Watch closely, you may learn some elegance.",
+  "This is beneath me. Everything here is beneath me.",
+  "I've never done this in my life, and it shows.",
+  "Naturally you picked me. The others would ruin it.",
+  "Fine. But I'm not getting on my knees with a smile.",
+  "I'll do it beautifully, just to make you feel clumsy.",
+  "Work. How dreadfully common.",
+  "Do you have any idea what my tutors cost?",
+  "You'll get my work. You won't get my respect."
+ ],
+ "Captured noble/quest": [
+  "Of course you need me. Look at the rest of them.",
+  "I am not sleeping on the ground. Oh, I am, aren't I?",
+  "Marching with mercenaries. Mother would faint.",
+  "I'll fight, but only because dying here would be undignified.",
+  "Try to keep up with me. It'd be a first.",
+  "A thrall in your little squad. How thrilling for you.",
+  "My fencing master would weep to see me fighting for you.",
+  "All that mud. You really do hate me.",
+  "Very well. Someone has to make this company look respectable.",
+  "Don't expect me to save you. I might, but don't expect it.",
+  "You chose me first, I assume. As you should.",
+  "Whoever we're fighting, I'm sure they have better manners.",
+  "If I die, I expect a very large funeral.",
+  "Fine. But I'm not smelling like the others when we're back."
+ ],
+ "Captured noble/thanks": [
+  "I suppose that was... adequate.",
+  "Don't expect me to thank you. ...Thank you.",
+  "I didn't ask for this. I'm still accepting it.",
+  "You may consider yourself slightly less awful.",
+  "Stop that. I'm trying very hard to dislike you.",
+  "How thoughtful. I didn't know you could be.",
+  "I'm not blushing. It's stuffy in here.",
+  "Very well, you have my gratitude. Don't waste it.",
+  "If you were nobly born, I might even be charmed.",
+  "Well. You may do that again.",
+  "Thank you, master. There, I said it. Once.",
+  "Obviously you adore me. I can hardly blame you.",
+  "You shouldn't have. No, you should have. Much sooner.",
+  "Don't look so pleased with yourself. It's only a little sweet."
+ ],
+ "Charmer/greeting": [
+  "I'd get up and bow, but you'd enjoy it too much.",
+  "I saved you a seat. It's a small cell, so sit close.",
+  "Back again? People will say you like me.",
+  "Don't be shy. I'm the one who's locked in.",
+  "I was just dreaming about you. You were much nicer.",
+  "Did you come to see me, or just to be seen?",
+  "Who else were you visiting? I only ask because I care.",
+  "Stay a while. I promise I'm very good company.",
+  "Careful, master. Keep smiling like that and I'll get ideas.",
+  "I counted the hours. All of them were about you.",
+  "You can lock the door behind you. With you inside.",
+  "Mmm, my favorite jailer."
+ ],
+ "Charmer/job": [
+  "For you? I'll even pretend I like it.",
+  "You just want to watch me work. I understand.",
+  "Yours to command. I do like how you say it.",
+  "Putting me to work already? And we were getting along so well.",
+  "I'll do it so well you'll get jealous of it.",
+  "If I get all sweaty, you're not allowed to complain.",
+  "I was hoping you had something cozier in mind.",
+  "Stick around. I work much better with an audience.",
+  "Hard work, and not even a kiss for luck?",
+  "If I do this nicely, will you think of me tonight?",
+  "You own me, so I suppose you get the work too.",
+  "Watch closely. I even make chores look good.",
+  "You could've asked anyone. You wanted me, didn't you?",
+  "Happy to. I like being useful to you. Very useful.",
+  "Whatever you like. I'm not going to wear out."
+ ],
+ "Charmer/quest": [
+  "A trip together. How romantic.",
+  "I'll go. Try not to stare at me the whole way.",
+  "Finally, some fresh air and a nice view of you.",
+  "I'll fight for you. I'd do worse than that for you.",
+  "Danger, long nights, you. I've had worse offers.",
+  "I'll come back in one piece. You'd miss all of them.",
+  "Bandits are easy. I just smile, then stab.",
+  "As you wish. I'll be the good-looking one in your squad.",
+  "You want me to bleed for you? You flirt.",
+  "If I save your life, you'll have to be very grateful.",
+  "Run away? From a face like yours? Please.",
+  "I'll watch your back. I was going to look anyway.",
+  "I'm going to complain about my feet, and you'll find it adorable.",
+  "You just can't leave your favorite thing at home.",
+  "A fight? And here I got all dressed up for you.",
+  "I'll kill anyone you like. Some you don't, if they flirt.",
+  "Your thrall's ready. Ready for what, you'll have to see."
+ ],
+ "Charmer/thanks": [
+  "Careful. You're making it very easy to be yours.",
+  "Thank you, master. I'd kiss you if you asked.",
+  "You're sweet. Don't worry, I won't tell anyone.",
+  "I'm usually the one doing the charming.",
+  "I had a clever line ready, and now I've forgotten it.",
+  "Mmm, I could get used to being your favorite.",
+  "Do you treat all your thralls like this? Say no.",
+  "And here I thought you only liked me for my looks.",
+  "I owe you one. I'm yours already, so make it two smiles.",
+  "Well, now I'm the one who's been charmed.",
+  "So generous. Come here, let me look at you properly.",
+  "I'm keeping you, master. I know it's supposed to be backwards."
+ ],
+ "Resigned/greeting": [
+  "Oh, it's you. I'd get up, but why.",
+  "Come to count your property? All present.",
+  "Morning, master. Or evening. It's all one in here.",
+  "I'd offer you a seat, but there isn't one.",
+  "Don't mind me. I'm just where you left me.",
+  "Nice of you to visit. I had nothing planned.",
+  "Your thrall, at your service. Apparently.",
+  "You look busy. I wouldn't know the feeling in here.",
+  "I used to have plans. Now I have you.",
+  "The food's bad and the bed's worse. Otherwise, lovely.",
+  "I'd say I missed you, but we both know.",
+  "Being locked up is mostly sitting. I'm getting good."
+ ],
+ "Resigned/job": [
+  "Right. I'll try to contain my excitement.",
+  "Work. And here I was enjoying the wall.",
+  "My back's going to hate this. It'll live.",
+  "You'll get a fair day's work. I won't.",
+  "Consider it done. Eventually.",
+  "Putting the thrall to use. Very sensible.",
+  "It's dull, it's hard, and it's mine now. Lovely.",
+  "Hard work builds character. I've got plenty already, thanks."
+ ],
+ "Resigned/quest": [
+  "A trip. How nice to be asked. Told.",
+  "So I get to nearly die outdoors this time.",
+  "Your fight, my neck. Sounds about right.",
+  "Fine. Somebody out there can be miserable with me.",
+  "If I die, you're out one thrall. Just saying.",
+  "Fresh air and people trying to stab me. Wonderful.",
+  "I'll keep your people alive. Mostly out of habit.",
+  "Long walk, bad food, sharp things. I remember.",
+  "Don't worry, I won't run. Too much effort.",
+  "I've had worse company. Not much worse.",
+  "You want it dead, it'll probably end up dead.",
+  "Marching again. My feet will be thrilled.",
+  "Beats the cell. So would most things.",
+  "I'll do the bleeding. You keep the coin.",
+  "Well, I wasn't doing anything else with my life."
+ ],
+ "Resigned/thanks": [
+  "Thanks. I mean it, annoyingly.",
+  "Careful. I might start liking you.",
+  "That's decent of you. Don't make a habit of surprising me.",
+  "I'd repay you, but you already own everything I've got.",
+  "I had something sarcastic ready. Never mind.",
+  "Kindness. In this place. I'll try to cope.",
+  "Thank you, master. No joke this time.",
+  "I'm not crying. It's dusty in this cell.",
+  "I don't know what to say. That's new.",
+  "You're all right, for someone who keeps people locked up.",
+  "I expected nothing. This is much better than that.",
+  "Cheers. Almost makes up for the whole captivity thing."
+ ],
+ "Dramatic/greeting": [
+  "Welcome to my cell! Please, admire the gloom.",
+  "Ta-da! Still here. Still yours. Still gorgeous.",
+  "Did you come to gloat? Go on, I'll gasp.",
+  "I've been practicing my tragic sigh for you. Haaah.",
+  "Master! I love it here today! Ask again tomorrow.",
+  "Careful. I've been plotting in here. Magnificently.",
+  "You caught me mid-speech. I'll start over.",
+  "Alas, a poor thrall, forgotten in the dark! Until now."
+ ],
+ "Dramatic/job": [
+  "Very well. I shall lower myself. Dramatically.",
+  "Even a fallen hero must earn their soup.",
+  "I once did this blindfolded. Twice as fast, too.",
+  "You own the thrall, so you get the show.",
+  "If I collapse, tell everyone it was heroic.",
+  "My talents! Wasted! Oh well, where's the bucket?",
+  "This is beneath me. Most things are.",
+  "A secret technique would finish this at once. Shame it's secret.",
+  "Fine! But I want it noted that I suffered.",
+  "Prepare to be dazzled by some very ordinary work."
+ ],
+ "Dramatic/quest": [
+  "You're taking me? Oh, I could cry. I might.",
+  "I'll fight for you, but I'll look reluctant.",
+  "If I fall, I expect a very long funeral.",
+  "Into battle as a thrall. What a twist!",
+  "I was just starting to enjoy sulking in here.",
+  "My destiny calls! Well, you did. Close enough.",
+  "I've slain bigger things than whatever's out there. Probably.",
+  "Oh no, we're all doomed. Doomed! I'll get ready.",
+  "You'd trust your wicked prisoner with a fight? Delicious.",
+  "I shall return covered in glory, and then be locked up.",
+  "Somebody had better be writing this down.",
+  "I go where I'm dragged. But I go with style.",
+  "The shadows and I will serve you. Today.",
+  "I'll scream a bit first, then I'll be fine."
+ ],
+ "Dramatic/thanks": [
+  "You've melted my dark heart. A little.",
+  "I was all set to hate you today. Ruined.",
+  "Nobody's this nice to a thrall. Are you dying?",
+  "The villain is moved. Tell no one.",
+  "I'm so happy! I've never been so happy! Since breakfast.",
+  "When my armies rise, you'll be spared.",
+  "I'd bow lower, but I'd fall over.",
+  "Thank you. No speech. All right, a small speech.",
+  "Curse you! Now I like you.",
+  "This is the greatest day of my whole captivity!",
+  "My loyalty is yours! Well, the rest was already.",
+  "You may be my captor, but you've got excellent taste.",
+  "I'm not crying. I'm performing. It's very convincing."
+ ],
+ "Resentful/greeting": [
+  "I heard your boots and hoped it was someone else.",
+  "I'd offer you a seat, but I hate you.",
+  "I had a home once. Now I have you.",
+  "You look tired. Good.",
+  "Hmph. I wasn't waiting for you or anything."
+ ],
+ "Resentful/job": [
+  "Do your own dirty work. No? Thought not.",
+  "You've got two hands. Just saying."
+ ],
+ "Resentful/quest": [
+  "If I die out there, you're out one thrall.",
+  "I'll fight. I'll be picturing your face.",
+  "A long walk with you. Just what I wanted.",
+  "Your loot, my blisters. Same as always.",
+  "Why me? Was nobody else dumb enough?",
+  "Yes, master. I'll go nearly die for you.",
+  "Whoever we're fighting, I probably like them more than you.",
+  "Some squad. A bunch of idiots and their thrall."
+ ],
+ "Resentful/thanks": [
+  "It's not like I'm happy or anything.",
+  "I suppose you're not the worst. Some days."
+ ],
+ "Perfectly trained/job": [
+  "Yes, master. Thank you for using me.",
+  "I'll do it the way you like it."
+ ],
+ "Perfectly trained/quest": [
+  "I'll make the others look untidy.",
+  "I'll guard your belongings as carefully as my manners."
+ ],
+ "Brainwashed/greeting": [
+  "Before you? ...There is no before."
+ ],
+ "Brainwashed/quest": [
+  "If I bleed. I smile.",
+  "To serve is. To go.",
+  "Your will. ...My legs."
+ ],
+ "Brainwashed/thanks": [
+  "I will. Remember. ...I think."
+ ],
+ "Violent/greeting": [
+  "Oh good. The one I hate most.",
+  "I was just thinking about your neck.",
+  "I broke the stool. It was looking at me.",
+  "I hate this cell. I hate that door. Guess who else.",
+  "I dreamed I strangled you. Slept great.",
+  "You're braver than the last one who came in."
+ ],
+ "Violent/job": [
+  "Your thrall, your orders. Your broken furniture.",
+  "I could do this. I could also wring your neck.",
+  "Yes, master. See how nicely I said that?",
+  "Own a thrall, never lift a finger. Must be nice.",
+  "Somebody's going to bleed over this. Probably not me.",
+  "I'll pretend it's your face. That'll get it done.",
+  "Of course you picked me. You like watching me seethe."
+ ],
+ "Violent/quest": [
+  "You're letting me near a weapon? Bold.",
+  "Good. Better them than you. For now.",
+  "Taking your mad dog out, are you?",
+  "Anything's better than that cell. Even your company.",
+  "A long road with you. Someone's getting punched.",
+  "Good, I was about to start on the door.",
+  "They've done nothing to me. They'll still regret it.",
+  "Me? Good choice. Terrible for everyone else."
+ ],
+ "Violent/thanks": [
+  "...Thanks. Tell anyone and I'll hurt you.",
+  "Nobody's kind to a thrall like me. Are you stupid?",
+  "Fine. You can keep your teeth.",
+  "All right, you're not the worst. You're close.",
+  "I still hate being locked up. I hate you less.",
+  "My hands don't know what to do with this.",
+  "You're making it really hard to want you dead.",
+  "Last person who got this close lost an ear. Thanks.",
+  "Careful, master. I could get used to you.",
+  "I'm not crying. Look away before I hit you.",
+  "Hm. Maybe I'll break someone else's nose instead."
+ ]
+}

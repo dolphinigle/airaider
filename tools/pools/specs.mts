@@ -23,6 +23,7 @@ export interface PoolSpec {
   slots?: string[]; // every item must hold these
   tags?: (key: string) => string[]; // items written "tag | item", filed under key/tag
   explained?: boolean; // items written "item | why": the why is dropped
+  drop?: string; // a drop list in the repo, { "<item key>": ["line", …] }: lines a reader struck (E-0496's clever lines), skipped before the cap
   json?: boolean; // one JSON object per line
   fields?: string[]; // a JSON row keeps these keys only
   unwrap?: (key: string) => RegExp; // an item the writer wrapped (the good's name before it): the capture is kept
@@ -407,19 +408,21 @@ const SPEECH_KINDS: Record<string, string> = {
 const NOT_THRALL = /\b(unchain|untie|uncuff|unlock me|let me go(?: home| free)?(?=[.!?,]|$)|set me free|locks? off|chains?|chained|collar|leash|shackles?|manacles?|cuffs|fetters|ropes?|paid|for pay|my pay|no pay|the pay|wages?|my share|a share|price|money|guv|chief|handsome|beautiful)\b/i;
 /** the designer, 2026-12-11, on the E-0496 pilot: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing." */
 const BRAINWASHED = ' This thrall\'s mind is not their own: every line is very short and flat, like mind-controlled speech, with unnatural pauses that break a word or a phrase ("Go...ing.", "Yes. ...Yes.", "Ser...ving."), a stock phrase said again and again, nothing witty or self-aware (the designer: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing.").';
+/** the designer, 2026-12-11, on the E-0496 pilot: "broken will is incorrect. they should be like few words, words are hard. E.g., Y-yes... \"W-work...\"" */
+const BROKEN = ' Speaking is hard for this thrall: every line is one to three words, faint and frightened, the first sound stuttered and the words trailing off ("Y-yes...", "W-work...", "O-okay...", "Th-thank... you..."); never calm or drawn out mid-word (the designer: "broken will is incorrect. they should be like few words, words are hard. E.g., Y-yes... \"W-work...\"").';
 const thrallSpeech: PoolSpec = {
-  name: 'thrall-speech', kind: 'everyday', exp: E0496, out: `${OUT}/thrall-speech.json`, size: 80, over: 1.25,
+  name: 'thrall-speech', kind: 'everyday', exp: E0496, out: `${OUT}/thrall-speech.json`, size: 80, over: 1.25, drop: `experiments/${E0496}/drop.json`,
   keys: () => TEMPERAMENTS.map(t => {
     const gloss = CAPTIVITY[t] ?? (t === 'Masochistic' ? 'glad of the hard work and proud to serve' : null), f = THRALL_FACES[t]; // Claude's: the art gloss's "collar" left out (the art decides restraints)
     const who = gloss ?? `${f!.faces.splash}; the kind of person: ${f!.archetypes.slice(0, 6).join(', ')}`;
-    return { key: t, brief: `The disposition: ${t}: ${who}.${t === 'Brainwashed' ? BRAINWASHED : ''}${MUFFLED.has(t) ? ' This thrall is gagged: every line is muffled sounds only, written as the sounds ("Mmph!", "Mm-mmh.", "Hnnngh?"), never a word and never a description; the sounds and the punctuation show the mood and the moment.' : ''}` };
+    return { key: t, brief: `The disposition: ${t}: ${who}.${t === 'Brainwashed' ? BRAINWASHED : t === 'Broken will' ? BROKEN : ''}${MUFFLED.has(t) ? ' This thrall is gagged: every line is muffled sounds only, written as the sounds ("Mmph!", "Mm-mmh.", "Hnnngh?"), never a word and never a description; the sounds and the punctuation show the mood and the moment.' : ''}` };
   }),
   system: [SHIP,
     'A thrall is a captive owned by a mercenary company\'s leader, kept in a cell at the fort to work it; some go out on quests with the squad. Write what a thrall of the disposition given says to the leader at four moments, a quarter of the lines each:',
     Object.entries(SPEECH_KINDS).map(([k, d]) => `${k}: ${d}`).join('\n'),
     SPEAK.replace(' They speak to the leader as "you", or with no address at all, and name nobody.', ''),
     'Every line is said by someone who knows they are a thrall and speaks from that place (the designer: "\"unchain me\" should not be there. the dialgoues should be such that the thralls knows theyre thralls"). They may resent it, sulk, grumble or obey grudgingly, or be glad of it, as their disposition is; they do as they are told: they may grumble, sulk, warn or complain, but the leader decides, so they never tell the leader what to do, where to stand or when to go. They speak as owned, never as a hired hand: they never ask to be let go or bargain for anything (a wish for home may show, as a wish). Being held shows in plain words (kept here, locked up, yours, a thrall), never in the gear on them.',
-    'One to twelve words a line; many short. Jokes and threats are plain, as a person would really say them, never a set-up and a punchline. Every line shows how a thrall of that disposition feels about the leader and being held, in their own plain words, and fits any thrall of it, man or woman, of any people. They speak to the leader as "you" or with no address, and name nobody. A thrall may call the leader "master" where it suits them: often for the obedient, loyal or content, seldom for the rest. Adult and safe for work: a flirt may tease or pay a compliment as in a teen-rated game; nothing sexual.',
+    'One to twelve words a line; many short. Plain lines a real person would say, never clever (the designer: "remove the clever lines, clever bad"): no jokes, punchlines, wit, irony or one-liners; a threat or a complaint is said straight. Every line shows how a thrall of that disposition feels about the leader and being held, in their own plain words, and fits any thrall of it, man or woman, of any people. They speak to the leader as "you" or with no address, and name nobody. A thrall may call the leader "master" where it suits them: often for the obedient, loyal or content, seldom for the rest. Adult and safe for work: a flirt may tease or pay a compliment as in a teen-rated game; nothing sexual.',
     'Write each line as the moment, a bar, then the line: "job | Fine. Where do you want me?".', SET].join('\n\n'),
   user: (k, n) => `${k.brief}\n\n${lines(n, `lines, about ${Math.round(n / 4)} for each moment (greeting, job, quest, thanks)`)}`,
   words: [1, 12], chars: 80, spoken: true, tags: () => Object.keys(SPEECH_KINDS),
