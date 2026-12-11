@@ -5,7 +5,7 @@ date: 2026-12-11
 status: running
 type: lab
 question: Can the approved remaining image queues continue after a verified natural daily reset without duplicating any draw or expanding their scope?
-verdict: Preparing receipt-aware bounded continuation after a separate daily image limit
+verdict: Ten offline guard tests passed and the bounded natural-reset continuation is armed; actual generation pending
 decisions: []
 commit: 80fd360d0
 ---
@@ -30,8 +30,8 @@ The three merc refusals match the provider's explicit daily reset and have no im
 
 ## Verdict
 
-Pending controller tests and scheduled continuation. This handles natural provider availability for existing authorized work; it does not authorize more images or new image variants.
+Ten zero-provider tests passed, including explicit refusal proof, source preservation, duplicate claims, reset boundaries, future inventory, periodic checkpointing during holds, and media-first publication. A frozen-renderer preparation smoke test also passed without a model call. The single persistent airaider-e0499-merc-w1.timer is enabled for December 11 at 08:40 UTC / 15:40 WIB; its service has Restart=no and no invocation yet. See merc-handover.md for the captured hashes, exact refusal receipts and status command. This handles natural provider availability for existing authorized work; it does not authorize more images or new image variants.
 
 ## Next
 
-Complete zero-provider guard tests, schedule the bounded natural-reset probes, save continuation lineage and terminal summaries, and verify successful media-first publication.
+Observe the scheduled first ordinary probe, retain continuation lineage and terminal summaries, and verify actual media-first publication. Provider generation and publication remain pending; no new images were generated while preparing or testing the controller.

@@ -31,6 +31,20 @@ def load(path):
     return json.loads(path.read_text())
 
 
+def continuation_roots(folder):
+    manifest = folder / 'merc-cohort.json'
+    if not manifest.is_file():
+        return {}
+    expected = [f'raw/merc-v1/window-{number}' for number in range(1, 5)]
+    if load(manifest)['evidence_roots'] != expected:
+        raise ValueError('The E-0499 source roots differ from its four captured windows')
+    return {f'E-0499-window-{number}': folder / path for number, path in enumerate(expected, start=1)}
+
+
+for folder in (REPO / 'experiments').glob('E-0499-*'):
+    VERSIONED.update(continuation_roots(folder))
+
+
 def stock_key(group, skill, style):
     style_slug = re.sub(r'[^a-z0-9]+', '-', style.lower()).strip('-')
     if style == 'Unorthodox':
@@ -133,7 +147,7 @@ def derive(mapping, installed, looks):
             sources = pair(work, record_hash=True)
             markers = sorted(file.name for file in work.iterdir()
                              if file.name.endswith(('.attempt', '.limit', '.hold', '-request.json'))
-                             or file.name in {'claimed.json', 'result.json'}) if work.is_dir() else []
+                             or file.name in {'claimed.json', 'result.json', 'blocked.json'}) if work.is_dir() else []
             if sources or markers:
                 versioned[experiment] = {'sources': sources, 'markers': markers}
         if versioned:
