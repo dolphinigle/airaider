@@ -212,6 +212,21 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
       expect(workingIds(t).has(idle.id)).toBe(false);
     }
   });
+  it('D-1103 point 1398: a thrall in a Training Pit seat is not work: past the limit End week goes, and the sync keeps it seated', () => {
+    const s = overGame(2);
+    fillWork(s);
+    const limit = manpowerLimit(s), th = s.roster.thralls[0] ?? (() => { const m = mercs(s, 1)[0]!; s.roster.mercs = s.roster.mercs.filter(x => x.id !== m.id); m.thrall = true; s.roster.thralls.push(m); return m; })();
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== th.id);
+    s.base.buildings['Training Pit'] ??= makeBuilding('Training Pit');
+    const pit = s.base.buildings['Training Pit']!, k = JOBS['Training Pit']!.findIndex(j => j.kind === 'worker');
+    expect(k).toBeGreaterThanOrEqual(0);
+    pit.jobs[k]!.workers.push(th.id);
+    expect(workingIds(s).has(th.id)).toBe(false);
+    expect(workingManpower(s)).toBeLessThanOrEqual(limit);
+    expect(overWork(s)).toBe('');
+    syncIdle(s);
+    expect(pit.jobs[k]!.workers).toContain(th.id);
+  });
   it('the limit falling under the work: the newest joiners leave their seats first', () => {
     const s = overGame(0);
     fillWork(s);

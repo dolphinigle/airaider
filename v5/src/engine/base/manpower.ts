@@ -35,10 +35,15 @@ export const manpowerFits = (s: GameState, kind: ManKind): boolean => manpowerUs
 export const manpowerOver = (s: GameState): number => Math.max(0, manpowerUsed(s) - manpowerLimit(s));
 /** What a unit takes of the limit: a merc 1, a thrall thrallHousing, a captive none. */
 const takeOf = (m: Merc): number => (m.captive ? 0 : manpowerTake(m.thrall ? 'thrall' : 'merc'));
-/** Point 1031: the units at work now: a worker seat (a Patient bed and a trainee place are not work), the quest squad, a loan. */
+/** Point 1031: the units at work now: a worker seat (a Patient bed and a trainee place are not work), the quest squad, a loan. D-1103 point
+ *  1398 (the designer: "training pit thrall shoudl allow exceeding manpower"): a thrall in a Training Pit seat (its Trainer places) is not
+ *  work either, so it may teach there past the limit. */
 export function workingIds(s: GameState): Set<string> {
   const ids = new Set<string>(awayIds(s));
-  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (jobsOf(b.name)[k]?.kind === 'worker') for (const w of j.workers) ids.add(w); });
+  const thralls = new Set(s.roster.thralls.map(m => m.id));
+  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => {
+    if (jobsOf(b.name)[k]?.kind === 'worker') for (const w of j.workers) if (!(b.name === 'Training Pit' && thralls.has(w))) ids.add(w);
+  });
   return ids;
 }
 /** Point 1031: the manpower at work (`except`: leave one unit out, as when it moves from one Job to another). */
@@ -70,7 +75,7 @@ export function syncIdle(s: GameState): void {
   for (const m of units) {
     if (workingManpower(s) <= limit) return;
     if (away.has(m.id)) continue;
-    for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (jobsOf(b.name)[k]?.kind === 'worker') j.workers = j.workers.filter(w => w !== m.id); });
+    for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (jobsOf(b.name)[k]?.kind === 'worker' && !(b.name === 'Training Pit' && m.thrall)) j.workers = j.workers.filter(w => w !== m.id); }); // point 1398: a Pit thrall keeps its seat
   }
 }
 
