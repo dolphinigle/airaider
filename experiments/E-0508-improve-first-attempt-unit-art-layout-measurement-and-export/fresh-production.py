@@ -33,6 +33,7 @@ def prepared_pilot():
     started = read(PILOT_ROOT / 'started.json')
     if (started['plan_sha256'] != digest(PILOT_PLAN) or outcome['stopped']
             or outcome['publication_error'] or outcome['results'].keys() != set(pilot.KINDS)
+            or plan['source_sha256'][str(PILOT_SOURCE.relative_to(pilot.REPO))] != digest(PILOT_SOURCE)
             or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
             or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']):
         raise ValueError('Expected the completed, published pilot and its exact reviewed procedure')
@@ -94,8 +95,8 @@ def capture(expected_pilot_terminal):
             'weekly_resets_at': expected_weekly, 'original_refusals': {},
             'first_earliest_epoch': int(time()) + 60,
             'maximum_unique_image_roles': len(keys) * 2, 'maximum_combined_luna_reads': len(keys),
-            'code_sha256': hashes(pilot.REPO, map(str, (SCRIPT.relative_to(pilot.REPO),
-                                                     QUEUE_SOURCE.relative_to(pilot.REPO))))}
+            'code_sha256': hashes(pilot.REPO, map(str, (
+                path.relative_to(pilot.REPO) for path in (SCRIPT, QUEUE_SOURCE, PILOT_SOURCE, MEDIA_SOURCE))))}
     # Use the original observed provider image reset, not a derived weekly date.
     data['first_daily_reset'] = read(pilot.experiment('0505') / 'raw/vignette-v2-fair/capture.json')['first_daily_reset']
     once(CAPTURE, data)
@@ -281,6 +282,8 @@ def drive(directory, window, original, remote, weekly_reset, code_sha256):
 
 ROLES = receipt.ROLES
 QUEUE_SOURCE = Path(queue.__file__).resolve()
+PILOT_SOURCE = Path(pilot.__file__).resolve()
+MEDIA_SOURCE = Path(media.__file__).resolve()
 
 
 def configure_queue():

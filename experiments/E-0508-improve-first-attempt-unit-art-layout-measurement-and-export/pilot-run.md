@@ -39,3 +39,9 @@ The accepted pilot count is three mercs and zero thralls. The terminal checkpoin
 | `raw/pilot-adjudication.json` | `9fe68fe6f27680d57ad1a8bbf555960eead13d6bfa3feb55231eef9991c0946e` |
 
 The local gallery reports the original machine outcome. The table above and the separate adjudication carry the quality finding. Both production queues remain stopped while the next procedure revision addresses captive gear and makes combined review fields agree with the reported defects.
+
+## Four-look follow-up preparation
+
+[pilot-followup-looks.json](pilot-followup-looks.json) fixes one merc with visible idle and work motion changes and three fresh thralls with unbound, light wrist-cuff and collar-plus-manacle cases. The unbound doctor has a two-piece job kit. All four are in the untouched ledger and outside the eight-look pilot. The retained exact four full prompt pairs matched the final review render index in a temporary offline preparation. The sourced word counts are 685/1,251 for the merc and 751/1,186, 713/1,146 and 728/1,159 for the thralls. The launcher rejected an old response format before entering the review phase.
+
+[pilot-followup.py](pilot-followup.py) prepares a separate `raw/first-attempt-pilot-v2` capture after the revised procedure is committed and reviewed. Mercs use `--inset-layout`. Thralls use `--inset-thrall-gear`, keeping inset geometry and recording `thrall-gear-v1`. The fresh review must bind `keyed-findings-v1` and the cropped attack board before the single Luna call. The follow-up cap is eight source requests and four combined Luna-medium reads. It uses the same subscription workflow, media-first publishing and local gallery. At preparation close, there was no follow-up capture or provider request.
