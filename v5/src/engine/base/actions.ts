@@ -441,6 +441,8 @@ export const autoKeys = (s: GameState, b: BuildingState): string[] => unlockedGo
 
 // D-0325: the level the Job reads (the attribute counted)
 const skillOf = (s: GameState, m: Merc, b: string, k: number): number => { const j = workJob(s, b, JOBS[b]![k]!, m); return j.skill ? effLevel(m, j.skill) : 0; };
+/** D-1103 point 1436 (the designer: "for sorting workers for eg farm, sort by nature THEN by nature star as tiebreaker"): the Job skill's star. */
+const starOf = (s: GameState, m: Merc, b: string, k: number): number => { const j = workJob(s, b, JOBS[b]![k]!, m); return j.skill ? m.skills[j.skill as keyof Merc['skills']]?.star ?? 0 : 0; };
 const jobLabel = (s: GameState, m: Merc, b: string, k: number): string => {
   const j = workJob(s, b, JOBS[b]![k]!, m), away = s.quest.plan.squad.includes(m.id) ? ' (on the quest: the slot idles this week)' : '';
   return `${m.name}${j.skill ? ` (${j.skill} ${effLevelText(m, j.skill)})` : ''} → ${j.name} @ ${b}${away}`;
@@ -475,8 +477,8 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
       return skips.length ? `the other tiles skip (${skips.join(', ')}): buy a tile or repaint` : 'no tile left for it: buy a tile';
     };
     const unusedText = (w: Wp | null): string => { const u = unused(w); return u > 0.05 ? `; ${u} WP of its work unused, ${why(w!)}` : ''; };
-    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && (j.kind !== 'worker' || workFits(s, m)) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name))).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k)) // D-0859: a locked Warden stays
-      .forEach(m => { const w = sim(m); out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}${unusedText(w)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(w), ...(unused(w) > 0.05 ? { unused: unused(w), unusedWhy: why(w!) } : {}) } }); });
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && (j.kind !== 'worker' || workFits(s, m)) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name))).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k) || starOf(s, y, b.name, k) - starOf(s, x, b.name, k)) // D-0859: a locked Warden stays
+      .forEach(m => { const w = sim(m); out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}${unusedText(w)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), star: starOf(s, m, b.name, k), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(w), ...(unused(w) > 0.05 ? { unused: unused(w), unusedWhy: why(w!) } : {}) } }); });
   });
   return out;
 }

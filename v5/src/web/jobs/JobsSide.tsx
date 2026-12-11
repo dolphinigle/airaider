@@ -66,13 +66,14 @@ export function JobsSide({ s }: { s: GameState }) {
   const k = keyOf(s, b.name), key = keyNumber(k), seats = seatsOf(s, b), here = seats.filter(x => x.unit);
   const route = jobsRoute(s), board = route ? walk(s, route) : s;
   const asg = route ? choices(board).filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name) : [];
-  const best = new Map<string, { unit: string; job: number; wp: number; lv: number }>();
+  const best = new Map<string, { unit: string; job: number; wp: number; lv: number; star: number }>();
   for (const c of asg) {
     if (c.cmd.t !== 'assign') continue;
-    const pv = (c.preview ?? {}) as { wp?: number; level?: number }, was = best.get(c.cmd.unit);
-    if (!was || (pv.wp ?? 0) > was.wp) best.set(c.cmd.unit, { unit: c.cmd.unit, job: c.cmd.job, wp: pv.wp ?? 0, lv: pv.level ?? 0 });
+    const pv = (c.preview ?? {}) as { wp?: number; level?: number; star?: number }, was = best.get(c.cmd.unit);
+    if (!was || (pv.wp ?? 0) > was.wp) best.set(c.cmd.unit, { unit: c.cmd.unit, job: c.cmd.job, wp: pv.wp ?? 0, lv: pv.level ?? 0, star: pv.star ?? 0 });
   }
-  const fits = [...best.values()].filter(x => !here.some(h => h.unit!.id === x.unit)).sort((a, z) => z.wp - a.wp);
+  // D-1103 point 1436 (the designer: "sort by nature THEN by nature star as tiebreaker"): the Job skill's level, then its star, then the work
+  const fits = [...best.values()].filter(x => !here.some(h => h.unit!.id === x.unit)).sort((a, z) => z.lv - a.lv || z.star - a.star || z.wp - a.wp);
   return (
     <div className="jside" data-testid="jobs-side" data-building={b.name} onClick={stop}>
       <header className="js-hd"><b><BuildingIcon name={b.name} tier={b.tier} />{b.name}</b>
