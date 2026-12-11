@@ -20,6 +20,8 @@ from alpha_export import ALPHA_PROOF, EXPORTS, ORIGINAL, rgba, validate_with_alp
 EXPERIMENTS = HERE.parent
 MERC = next(EXPERIMENTS.glob('E-0505-*')) / 'raw/vignette-v2-fair/window-1'
 THRALL = next(EXPERIMENTS.glob('E-0506-*')) / 'raw/vignette-v2'
+FIRST_PILOT = HERE / 'raw/first-attempt-pilot-v1'
+FIRST_CROPPED = HERE / 'raw/combined-review-v5'
 CASES = {
     'merc-normal': (MERC / 'catkin-man/two-handed-graceful-3', False, False),
     'merc-standing': (MERC / 'wolfkin-man/single-weapon-3', False, True),
@@ -62,6 +64,7 @@ def render(destination):
         prepared = sprite.load(work / 'sprite-prepared.json')
         images = list(prepared['images'])
         assert prepared['view_format'] == 'cropped-attack-v1'
+        assert prepared['response_format'] == sprite.KEYED_FINDINGS
         assert images[4] == 'sprite-fx-attack.jpg' and len(images) == 5 + scale
         assert not (work / 'sprite-read.json').exists()
 
@@ -77,9 +80,18 @@ def render(destination):
         archived = thrall.with_thrall_policy(thrall.prepare_binding(work), legacy) if captive else legacy()
         assert archived + '\n' == before.read_text(), label
 
+        def cropped_booleans():
+            return sprite.prompt_for(sprite.load(work / 'spec.json'), roles, fx,
+                                     scale_cases, 3 + len(groups), view_format=sprite.ATTACK_VIEW)
+        cropped = thrall.with_thrall_policy(thrall.prepare_binding(work), cropped_booleans) if captive else cropped_booleans()
+        first_cropped = FIRST_CROPPED / label / 'sprite-review-prompt.txt'
+        assert cropped + '\n' == first_cropped.read_text(), label
+        shutil.copyfile(first_cropped, work / 'before-keyed.txt')
+
         captures[label] = {
             'id': '/'.join(source.parts[-2:]), 'words_before': len(before.read_text().split()),
             'words_after': prepared['word_count'], 'attack_view': prepared['attack_view'],
+            'words_before_keyed': len(cropped.split()), 'before_keyed_sha256': sprite.digest(first_cropped),
             'before_sha256': sprite.digest(before), 'after_sha256': sprite.digest(after),
             'system_words': len(prepared['system'].split()), 'images_sha256': prepared['images'],
         }
@@ -108,17 +120,18 @@ def saved_alpha():
     return cases
 
 
-def replay_legacy_read():
-    source = CASES['merc-normal'][0]
-    receipt = sprite.load(source / 'sprite-read.json')
-    assert 'view_format' not in receipt
+def replay_legacy_reads():
     with TemporaryDirectory(prefix='e0508-legacy-read-') as temporary:
-        work = Path(temporary) / source.name
-        names = (*sprite.SOURCES, *receipt['sha256'], *receipt['images'],
-                 'sprite-read.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt')
-        copy_files(source, work, names)
-        assert sprite.run(work) == 0
-        assert sprite.hashes(work, names) == sprite.hashes(source, names)
+        cases = (CASES['merc-normal'][0], FIRST_PILOT / 'merc/catkin-man/lightning-magic-4')
+        for source, view in zip(cases, (None, sprite.ATTACK_VIEW), strict=True):
+            receipt = sprite.load(source / 'sprite-read.json')
+            assert receipt.get('view_format') == view and 'response_format' not in receipt
+            work = Path(temporary) / source.name
+            names = (*sprite.SOURCES, *receipt['sha256'], *receipt['images'],
+                     'sprite-read.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt')
+            copy_files(source, work, names)
+            assert sprite.run(work) == 0
+            assert sprite.hashes(work, names) == sprite.hashes(source, names)
 
 
 def to_crop(x, y, view):
@@ -147,6 +160,9 @@ def replay_one_read(destination):
             if name in item:
                 item[name] = to_crop(*item[name], view)
     assert all(answer[field] is True for field in (*sprite.FIELDS, 'restraint', 'effect_free'))
+    fields = (*sprite.FIELDS, 'restraint', 'effect_free')
+    answer['visual'] = dict.fromkeys(field for field in fields if answer.pop(field) is True)
+    answer.pop('notes', None)
     old = sprite.read_answer(receipt['answer'])['cells']['attack']['points']
     restored = sprite.attack_coordinates(sprite.fractions(attack), view)
     for name, coordinates in old.items():
@@ -160,6 +176,7 @@ def replay_one_read(destination):
         calls.append(sprite.hashes(work, [path.name for path in images]))
         assert calls[0] == saved['images']
         assert 'Image 5 shows attack alone.' in prompt and system == sprite.SYSTEM
+        assert 'top-level "visual" object' in prompt
         meta.update(receipt['call'])
         return json.dumps(answer) + '}'
     sprite.read_luna = simulated
@@ -172,6 +189,44 @@ def replay_one_read(destination):
     assert len(calls) == 1
     assert thrall.with_thrall_policy(thrall.prepare_binding(work), lambda: sprite.run(work)) == 0
     assert len(calls) == 1
+
+
+def reject_contradictions():
+    work = FIRST_PILOT / 'merc/orc-man/weapon-and-shield-4'
+    old = sprite.read_answer(sprite.load(work / 'sprite-read.json')['answer'])
+    assert all(old[field] is True for field in sprite.FIELDS) and 'lack their paired distinct motions' in old['notes']
+    visual = dict.fromkeys(sprite.FIELDS)
+    answer = {'visual': visual, **{name: old[name] for name in ('skull_top', 'feet_bottom', 'cells')}}
+    visual.update(idle='Idle A/B lack distinct motions.', work='Work A/B lack distinct motions.')
+    modern = sprite.visual_fields(answer, {}, sprite.KEYED_FINDINGS)
+    assert modern['idle'] is False and modern['work'] is False
+    assert modern['notes'] == 'idle: Idle A/B lack distinct motions.; work: Work A/B lack distinct motions.'
+    for illegal in (old, {**answer, 'notes': old['notes']}, {**answer, 'idle': True},
+                    {**answer, 'visual': {'idle': False}}, {**answer, 'visual': {**visual, 'idle': ' '}}):
+        try:
+            sprite.visual_fields(illegal, {}, sprite.KEYED_FINDINGS)
+        except sprite.ReviewHold:
+            pass
+        else:
+            raise AssertionError('Invalid or contradictory findings admitted')
+    try:
+        sprite.read_answer('{"visual":{"idle":"same pose","idle":null}}', unique=True)
+    except sprite.ReviewHold:
+        pass
+    else:
+        raise AssertionError('Duplicate category can overwrite a defect')
+
+    work = FIRST_PILOT / 'thrall/westerner-man/thrall-melee-2'
+    old = sprite.read_answer(sprite.load(work / 'sprite-read.json')['answer'])
+    assert old['restraint'] is True and 'no painted effects or obvious worn restraints' in old['notes']
+    visual = dict.fromkeys((*sprite.FIELDS, 'restraint', 'effect_free'))
+    visual['restraint'] = 'Uncertain: rawhide cuffs are not clear.'
+    answer = {'visual': visual, **{name: old[name] for name in ('skull_top', 'feet_bottom', 'cells', 'anatomy')}}
+    scale_cases = sprite.eligible(sprite.load(work / 'sprite-cut-report.json')['checks'], sprite.cut.STAND_BAND)
+    report = thrall.with_thrall_policy(thrall.prepare_binding(work),
+                                      lambda: sprite.visual_fields(answer, scale_cases, sprite.KEYED_FINDINGS))
+    assert report['restraint'] is False and report['effect_free'] is True
+    assert not sprite.decision(answer, scale_cases, sprite.cut.STAND_BAND)['accepted']
 
 
 def reject_misses():
@@ -199,12 +254,13 @@ def main():
     captures = render(folder)
     cases = saved_alpha()
     reject_misses()
+    reject_contradictions()
     replay_one_read(folder)
-    replay_legacy_read()
+    replay_legacy_reads()
     (folder / 'system.txt').write_text(sprite.SYSTEM + '\n')
     evidence = {'captures': captures, 'alpha_only_pixels': cases, 'normalization_replayed': True,
                 'legacy_prompts_byte_exact': True, 'legacy_receipt_reused': True,
-                'combined_reads_simulated': 1, 'provider_calls': 0}
+                'keyed_findings_blocks_contradiction': True, 'combined_reads_simulated': 1, 'provider_calls': 0}
     sprite.replace_json(folder / 'manifest.json', evidence)
     print(json.dumps(evidence, indent=2))
 

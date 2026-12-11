@@ -16,3 +16,18 @@ A splash export capped at alpha 254 is eligible for a proven derivation before i
 The ten-word system prompt is identical. Run `python3 combined-review-preflight.py raw/combined-review-NEXT` to recapture every variant and check exact board hashes, the original receipts, representative invalid geometry and the four alpha cases. The recorded run is raw/combined-review-v5. Its manifest SHA-256 is `d76859d12c3f7b982dff15b5e0b1c2fc98a7a9fbd553bbee4aefe15477ee1382`. It reproduced the four prior prompts byte for byte, replayed a complete legacy pass without another call, and exercised one simulated combined read through the new coordinates, exact receipt reuse and thrall delivery verification. The four previously held crop fixtures derived 28, 3, 5 and 8 alpha pixels in isolated copies. The historical E-0497 standalone mock supplies old full-canvas coordinates to a fresh workdir and is specific to its frozen legacy procedure.
 
 Freeze `v6/tools/merc-looks/alpha_export.py`, the existing E-0492 `recovery-webp.c` fallback and the shared review helpers in future queue captures. The preflight made zero provider calls. Its simulated reads establish geometric and receipt correctness. A representative new first-attempt pilot is still needed to measure Luna's accuracy on the new board.
+
+## Keyed visual findings after the first pilot
+
+All eight fresh receipts passed native and wide-attack checks. The merc Orc `weapon-and-shield-4` had true idle and work booleans alongside a note saying the A/B poses lacked distinct motion. The held Westerner `thrall-melee-2` reported true restraints beside a note which could not locate the written cuffs, and separately failed standing-scale bounds. Orc `thrall-artistry-2` reported a kit failure without a reason while the review prompt listed only the brush from the written brush-and-bowl kit. Catkin and Dragonkin receipts identified missing restraint pieces explicitly.
+
+Fresh `keyed-findings-v1` receipts put every required category in one `visual` object. A checked category clears only when its value is null. Brief category-local reasons record defects or uncertainty and produce a hold. Missing, duplicate, unknown and contradictory legacy fields fail schema validation. Code derives the ordinary consumer booleans and notes from those values. The thrall prompt supplies the full written work kit and worn restraint description. The geometry, alpha, relative-scale and one-call rules stay in force.
+
+| Full prompt | First pilot | Keyed findings |
+| --- | ---: | ---: |
+| Merc with native height | 1,221 | 1,220 |
+| Merc with standing-scale anatomy | 1,367 | 1,366 |
+| Thrall with native height | 1,265 | 1,291 |
+| Thrall with standing-scale anatomy | 1,367 | 1,403 |
+
+The thrall increase carries the complete written kit and restraints. The ten-word system prompt is identical. The zero-provider capture at raw/combined-review-keyed-v1 has manifest SHA-256 `8df78eaa10238f11f0b232d1009f3256403f808c99d91810858bfaeb49e63bc1`. It replays a saved full-canvas receipt and a saved cropped-board receipt byte for byte, retains the held Westerner's anatomy result, checks both contradiction examples as local field fixtures, and verifies one simulated keyed read through the existing delivery path. The eight source pairs and their review receipts stay in their original run. The next fresh pilot tests whether the revised report captures quality defects consistently.

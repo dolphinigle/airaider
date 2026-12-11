@@ -18,8 +18,7 @@ from review import REVIEW_FIELDS
 from scale_review import LANDMARK_REQUEST, decision, eligible, ruler_board
 
 FIELDS = tuple(field for field in REVIEW_FIELDS if field != 'faces')
-SPRITE_POLICY = """Review the clean sprite strip. Return these booleans at the top level:
-identity (consistent face, hair and skin/fur); silhouette (readable build and role); ink (dark traced outline);
+VISUAL_CRITERIA = """identity (consistent face, hair and skin/fur); silhouette (readable build and role); ink (dark traced outline);
 clean (whole sprites with clean edges and backgrounds); idle, walk, work, rest (each labelled A/B pair
 shows distinct motion); attack (windup and attack read as distinct stages);
 kit (the expected weapon, tool or natural strike reads in its active poses. Empty hands fit
@@ -28,10 +27,12 @@ outfit (coherent opaque clothing. Small trim may be indistinct at game size.
 Authored open tops and fabric-covered bulges are acceptable.
 Hurt can have torn clothing. Women's busts and everyone's hips and groin stay covered);
 body_scale (consistent head, torso and limb proportions across poses, allowing posture and perspective);
-grounded (each pose has believable support at the ground line, including seated poses and strides).
-Give every boolean. Use false when a visible defect prevents a pass. Add a short notes string naming visible defects."""
+grounded (each pose has believable support at the ground line, including seated poses and strides)."""
+SPRITE_POLICY = ('Review the clean sprite strip. Return these booleans at the top level:\n' + VISUAL_CRITERIA
+                 + '\nGive every boolean. Use false when a visible defect prevents a pass. Add a short notes string naming visible defects.')
 SYSTEM = 'Inspect the attached game sprites. Return only one JSON object.'
 ATTACK_VIEW = 'cropped-attack-v1'
+KEYED_FINDINGS = 'keyed-findings-v1'
 
 TOOLS = Path(__file__).resolve().parents[3] / 'tools'
 sys.path.insert(0, str(TOOLS))
@@ -104,12 +105,20 @@ def attack_coordinates(cell, view):
     return cell
 
 
-def read_answer(text):
+def unique_members(pairs):
+    result = dict(pairs)
+    if len(result) != len(pairs):
+        raise ValueError('Duplicate JSON member')
+    return result
+
+
+def read_answer(text, *, unique=False):
     """Recover one valid object with a harmless extra terminal brace; leave data validation to the gates."""
     bare = re.fullmatch(r'\s*```(?:json)?\s*(.*?)\s*```\s*', text, flags=re.S | re.I)
     text = (bare.group(1) if bare else text).strip()
     try:
-        answer, end = json.JSONDecoder().raw_decode(text)
+        decoder = json.JSONDecoder(object_pairs_hook=unique_members if unique else None)
+        answer, end = decoder.raw_decode(text)
     except ValueError as error:
         raise ReviewHold('Sprite read returned invalid JSON') from error
     if not isinstance(answer, dict) or text[end:].strip() not in ('', '}'):
@@ -117,6 +126,28 @@ def read_answer(text):
     if isinstance(answer.get('error'), str):
         raise ReviewHold('Sprite read returned an error: ' + answer['error'][:400])
     return answer
+
+
+def visual_fields(answer, scale_cases, response_format):
+    if response_format is None:
+        return {field: answer.get(field) for field in (*FIELDS, 'notes')}
+    expected = {'visual', 'skull_top', 'feet_bottom', 'cells'}
+    if scale_cases:
+        expected.add('anatomy')
+    if set(answer) != expected:
+        raise ReviewHold('Combined review returned missing or unexpected top-level fields')
+    findings = answer['visual']
+    if not isinstance(findings, dict) or set(findings) != set(FIELDS):
+        raise ReviewHold('Visual findings need exactly the requested category keys')
+    reasons = {}
+    for field in FIELDS:
+        value = findings[field]
+        if value is not None:
+            if not isinstance(value, str) or not value.strip():
+                raise ReviewHold(f'Visual finding for {field} needs a reason or null')
+            reasons[field] = value.strip()
+    return {**{field: field not in reasons for field in FIELDS}, 'visual_findings': reasons,
+            'notes': '; '.join(f'{field}: {reason}' for field, reason in reasons.items())}
 
 
 def write_effects(directory, fx, name, layout, groups, answer, attack_view=None):
@@ -173,8 +204,10 @@ def calibrate(report, answer, call):
     report['read'] = read
 
 
-def prompt_for(spec, roles, types, scale_cases, image_count, *, view_format=ATTACK_VIEW):
-    kit = re.split(r' (?:and|with) ', spec['gear'].split('. Finish the carried tools', 1)[0], maxsplit=1)[0]
+def prompt_for(spec, roles, types, scale_cases, image_count, *, view_format=ATTACK_VIEW,
+               response_format=None, work_kit=False):
+    gear = spec['gear'].split('. Finish the carried tools', 1)[0]
+    kit = gear if work_kit else re.split(r' (?:and|with) ', gear, maxsplit=1)[0]
     outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
     height = cut.ASK.split('Answer with only JSON:', 1)[0].replace('The image shows', 'Image 2 is only for height. It shows')
     height += 'Put these two numbers at the top level, rounded to the nearest 5 px tick.\n\n'
@@ -205,9 +238,14 @@ Write points as [x, y]. Use horizontal grid steps for widths and vertical grid s
 Return a top-level "cells" object with one key for every role: {', '.join(roles)}.
 Each role has "points", "items" and "sources". Use empty arrays when there are no items or sources.
 {definitions.strip()}"""
+    policy = SPRITE_POLICY
+    if response_format == KEYED_FINDINGS:
+        policy = ('Use every category below in the top-level "visual" object. For each, use null for a clear pass, a short '
+                  'reason for a visible defect, or "Uncertain: …" when you cannot tell.\n'
+                  + VISUAL_CRITERIA)
     prompt = (f"Review {spec['name']}, an adult {spec['race']} {spec['gender']}. "
               f"Expected body: {spec['body']}. Outfit: {outfit.rstrip('.')}. Main kit: {kit}.\n"
-              f"Image 1 is the clean strip for visual review only.\n{SPRITE_POLICY}\n\n{height}\n{fx}")
+              f"Image 1 is the clean strip for visual review only.\n{policy}\n\n{height}\n{fx}")
     if scale_cases:
         if view_format == ATTACK_VIEW:
             anatomy_roles = ', '.join(('idle', *scale_cases))
@@ -273,8 +311,11 @@ def run(directory, prepare_only=False):
     prepared = load(prepared_path) if prepared_path.exists() else {}
     cache = old_receipt or prepared
     view_format = cache.get('view_format') if cache else ATTACK_VIEW
+    response_format = cache.get('response_format') if cache else KEYED_FINDINGS
     if view_format not in (None, ATTACK_VIEW):
         raise ReviewHold('Unknown sprite review coordinate view')
+    if response_format not in (None, KEYED_FINDINGS) or (response_format and view_format != ATTACK_VIEW):
+        raise ReviewHold('Unknown sprite review response format')
     cached_assets = cache.get('sha256', {})
     prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
                    and cached_assets and all((directory / name).is_file() for name in cached_assets)
@@ -307,7 +348,7 @@ def run(directory, prepare_only=False):
     boards, attack_view = numbered_views(directory, fx, groups, prepared_ok, view_format)
     images = [directory / 'game-strip.jpg', directory / 'idle-ruler.jpg', *boards]
     prompt = prompt_for(load(directory / 'spec.json'), [role for group in groups for role, _ in group],
-                        fx, scale_cases, len(images), view_format=view_format)
+                        fx, scale_cases, len(images), view_format=view_format, response_format=response_format)
     if scale_cases:
         images.append(ruler_board(directory, scale_cases))
     (directory / 'sprite-review-prompt.txt').write_text(prompt + '\n')
@@ -319,6 +360,8 @@ def run(directory, prepare_only=False):
         evidence['view_format'] = view_format
         evidence['attack_view'] = [list(box) for box in attack_view]
         evidence['alpha_derivation'] = bound_alpha(directory)
+    if response_format:
+        evidence['response_format'] = response_format
     replace_json(prepared_path, evidence)
     if prepare_only:
         print(f"Rendered {evidence['word_count']} words across {len(images)} images.")
@@ -352,12 +395,13 @@ def run(directory, prepare_only=False):
             or (view_format and evidence['alpha_derivation'] != bound_alpha(directory))
             or evidence['prompt_sha256'] != digest(directory / 'sprite-review-prompt.txt')):
         raise ReviewHold('Source, delivery or attached evidence bytes changed during review')
-    answer = read_answer(receipt['answer']) if view_format else cut.first_json(receipt['answer'])
+    answer = read_answer(receipt['answer'], unique=bool(response_format)) if view_format else cut.first_json(receipt['answer'])
     if not isinstance(answer, dict):
         raise ReviewHold('Sprite read returned invalid JSON')
+    review = visual_fields(answer, scale_cases, response_format)
     calibrate(report, answer, receipt['call'])
     report['fx'] = write_effects(directory, fx, name, layout, groups, answer, attack_view)
-    visual_ok = all(answer.get(field) is True for field in FIELDS)
+    visual_ok = all(review.get(field) is True for field in FIELDS)
     scale_result = decision(answer, scale_cases, cut.STAND_BAND) if scale_cases else None
     ok = visual_ok and (report['checks']['ok'] or bool(scale_result and scale_result['accepted']))
     if scale_result:
@@ -365,7 +409,8 @@ def run(directory, prepare_only=False):
                             delivery_sha256=asset_hashes)
         report['standing_scale_resolution'] = scale_result
     report['sprite_policy'] = POLICY
-    review = {field: answer.get(field) for field in (*FIELDS, 'notes')}
+    if response_format:
+        review['response_format'] = response_format
     review.update(policy=POLICY, ok=ok, visual_ok=visual_ok, portraits='pending',
                   model='gpt-6-luna', sha256=asset_hashes, sources=source_hashes, motion=motion,
                   read_sha256=digest(receipt_path), fx_sha256=digest(directory / 'u.fx.json'),

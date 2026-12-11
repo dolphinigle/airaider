@@ -16,8 +16,7 @@ from install import digest, load, replace_json, verified_delivery
 
 PREPARED = ('spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt', 'template.png')
 EVIDENCE = 'thrall-code-evidence.json'
-SPRITE_POLICY = """Score Image 1 with these top-level booleans and a short notes string:
-identity (same mature adult face, hair and skin, fur or scales)
+VISUAL_CRITERIA = """identity (same mature adult face, hair and skin, fur or scales)
 silhouette (readable build and role), ink (dark outline), clean (complete edges and clear backgrounds)
 idle, walk, work, rest (distinct A/B movement), attack (distinct wind-up and strike)
 kit (expected tool, weapon or natural strike)
@@ -25,8 +24,13 @@ outfit (consistent opaque clothing: bust on women, hips and groin covered. Open 
 body_scale (consistent anatomy through posture and perspective)
 grounded (credible floor support, seated or moving included)
 restraint (expected worn gear is consistent and allows work and gait. Floor attachment only in rest)
-effect_free (physical pose and kit only, without painted effects).
-Give each boolean. Use false for visible failures."""
+effect_free (physical pose and kit only, without painted effects)."""
+SPRITE_POLICY = ('Score Image 1 with these top-level booleans and a short notes string:\n' + VISUAL_CRITERIA
+                 + '\nGive each boolean. Use false for visible failures.')
+FINDINGS_CRITERIA = VISUAL_CRITERIA.replace(
+    'kit (expected tool, weapon or natural strike)',
+    'kit (expected combat gear in action and every written work tool across Work A/B. Keepsakes are worn details)',
+)
 
 
 def png_modes(directory):
@@ -74,6 +78,7 @@ def prepare_binding(directory):
 
 def with_thrall_policy(concept, operation):
     prompt_for, policy, fields = sprite.prompt_for, sprite.SPRITE_POLICY, sprite.FIELDS
+    criteria = sprite.VISUAL_CRITERIA
     restraint = concept['restraint']
     worn = {
         'none': 'unbound',
@@ -87,16 +92,22 @@ def with_thrall_policy(concept, operation):
     }[restraint['weight']]
 
     def prompt(spec, roles, types, scale_cases, image_count, **options):
+        if options.get('response_format') == sprite.KEYED_FINDINGS:
+            expected = restraint.get('worn') or 'unbound'
+            baseline = prompt_for(spec, roles, types, scale_cases, image_count, work_kit=True, **options)
+            return f'Expected worn restraints: {expected}.\n' + baseline
         baseline = prompt_for(spec, roles, types, scale_cases, image_count, **options)
         return f'Expected captive gear: {worn}.\n' + baseline
 
     try:
         sprite.prompt_for = prompt
         sprite.SPRITE_POLICY = SPRITE_POLICY
+        sprite.VISUAL_CRITERIA = FINDINGS_CRITERIA
         sprite.FIELDS = (*fields, 'restraint', 'effect_free')
         return operation()
     finally:
         sprite.prompt_for, sprite.SPRITE_POLICY, sprite.FIELDS = prompt_for, policy, fields
+        sprite.VISUAL_CRITERIA = criteria
 
 
 def prepare(directory):
