@@ -72,6 +72,11 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   const raw: Raw[] = [];
   const own = (m: Merc, kind: NoteKind, why: string): void => { raw.push({ kind, why, who: [m.id] }); };
 
+  // D-1103 point 1375 (the designer: "add mersc commenting on rare captives too not just rare mercs"): a rare captive kept in the pens
+  // this week is the company's news, as a rare talent joining is (D-0630)
+  for (const c of s.roster.pens.filter(x => x.joined === s.week && x.ticket && rare(unitStar(x)))) {
+    raw.push({ kind: 'rare', why: `saw ${c.name} brought to the pens, a captive ${grade('captive', unitStar(c))}`, who: all, topic: 'company' });
+  }
   for (const f of s.roster.fallen.filter(x => x.week === s.week && (x.cause === 'hunger' || x.cause === 'thirst'))) { // D-1121: a sold unit's card is not a leave
     raw.push({ kind: 'left', why: `saw ${f.name} leave the company`, who: all });
   }
