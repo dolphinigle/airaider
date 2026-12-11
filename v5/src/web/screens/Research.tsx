@@ -17,7 +17,8 @@ import { Chip, Cost, Delta, Drawer, Gauge, IconBtn, Panel, Pips, ScreenHead, num
 import { Rest, TopUpBtn } from './parts';
 import { RecipeNote } from './common';
 import { JobWhoIcons } from '../icons';
-import { GoodOr } from '../GoodIcon';
+import { GoodIcon, GoodLink, GoodOr } from '../GoodIcon';
+import { GOODS } from '../../engine/data';
 import { InUse } from './Building';
 import type { ScreenProps } from './props';
 import { setView, useResearchView } from '../researchView';
@@ -122,6 +123,8 @@ function SidePanel({ s, cs, send, n, t }: { s: GameState; cs: Choice[]; send: Se
   const step = n.row > 0 && n.row < 4 && n.branch !== 'step' && n.branch !== 'gold' ? t.rows.find(r => r.tier === n.row + 1) : undefined;
   const where = [t.building, n.branch === 'gold' ? 'Gold levels' : step?.name].filter(Boolean).join(' · ');
   const verb = n.branch === 'build' ? 'Build' : n.branch === 'research' ? 'Research' : 'Buy';
+  // D-1103 point 1420: the good the node is about (its own, else its key's: "yield:woodenware", "gold:wheat")
+  const kg = /^(yield|gold):/.test(n.key) ? n.key.slice(n.key.indexOf(':') + 1) : undefined, ng = n.good ?? (kg && GOODS[kg] ? kg : undefined);
   return (
     <Panel className="rs-side" testid="rs-side">
       <div className="rs-c1">
@@ -130,6 +133,7 @@ function SidePanel({ s, cs, send, n, t }: { s: GameState; cs: Choice[]; send: Se
           <div><h3 className="rs-sname">{n.name}</h3><span className="rs-where">{where}</span> <span className={`rs-state st-${n.state}`}>{STATE_WORD[n.state]}</span></div>
         </div>
         {n.flavour && <p className="rs-flavour">{n.flavour}</p>}
+        {ng && <GoodLink good={ng} className="rs-goodlink"><GoodIcon good={ng} /> What is {ng} for? ▸</GoodLink>}{/* D-1103 point 1420 */}
       </div>
       <div className="rs-c2">
         <p className="rs-sline">{n.line}</p>

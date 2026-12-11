@@ -30,3 +30,8 @@
 .gc-net.down { color: var(--bad); } .gc-net.up { color: var(--ok); }
 /* a good's icon outside a button opens its card */
 .gi.gc-click, .gi-emo.gc-click { cursor: pointer; }
+/* D-1103 point 1420: a good as a link (the upgrade menu's good, a recipe's goods) */
+.gc-link { display: inline-flex; align-items: center; gap: 4px; padding: 1px 6px; border: 1px dashed var(--edge); border-radius: var(--r-pill); background: transparent; color: inherit; font: inherit; cursor: pointer; }
+.gc-link:hover, .gc-link:focus-visible { border-style: solid; border-color: var(--ink); background: var(--card); }
+.gc-link .gi, .gc-link .gi-emo { width: 20px; height: 20px; font-size: 16px; line-height: 20px; }
+.rs-goodlink { margin-top: var(--s2); padding: var(--s1) var(--s3); font-weight: 700; }

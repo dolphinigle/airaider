@@ -25,6 +25,16 @@ export function GoodIcon({ good, className, ground }: { good: string; className?
   return <img className={`gi${cls}`} src={src} alt="" draggable={false} onError={() => setBad(src)} style={ground ? { background: goodBg(good) } : undefined} {...open} />;
 }
 
+/** D-1103 point 1420 (the designer: "should be able to click goods from the upgrade menu too, eg say woodenware, what does it do?"): a
+ *  good as a link that opens its card (where it is made, what uses it); plain text outside the game. */
+export function GoodLink({ good, children, className }: { good: string; children?: ReactNode; className?: string }) {
+  const card = useGoodCard();
+  const body = children ?? <><GoodIcon good={good} /> {good}</>;
+  if (!card) return <span className={className}>{body}</span>;
+  return <button type="button" className={`gc-link${className ? ` ${className}` : ''}`} data-testid="good-link" data-good={good} aria-label={`${good}: where it is made and what uses it`}
+    onClick={e => { e.stopPropagation(); card.openGood(good); }}>{body}</button>;
+}
+
 /** D-1103 point 632 (one icon per good): a view's icon slot, the good's picture when it stands for a good, else its own glyph. */
 export const GoodOr = ({ good, icon, className }: { good?: string | null; icon: ReactNode; className?: string }) =>
   good ? <GoodIcon good={good} className={className} /> : <>{icon}</>;

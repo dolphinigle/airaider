@@ -3,7 +3,7 @@
 import type { ReactNode } from 'react';
 import type { ScreenProps } from './props';
 import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, libraryOpen, step, workDoes, type EventBanner, type RecipeView } from '../../engine/index';
-import { GoodIcon, GoodOr } from '../GoodIcon';
+import { GoodIcon, GoodLink, GoodOr } from '../GoodIcon';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
@@ -23,7 +23,7 @@ export { ScreenHead } from '../kit/frames';
 export function RecipeNote({ rs, named = false }: { rs?: readonly RecipeView[]; named?: boolean }) {
   if (!rs?.length) return null;
   const nm = named || rs.length > 1;
-  const good = (g: string): ReactNode => <span className="rn-good"><GoodIcon good={g} /> {g}</span>;
+  const good = (g: string): ReactNode => <GoodLink good={g} className="rn-good" />; // D-1103 point 1420: each good opens its card
   return (
     <span className="recipe-note" data-testid="recipe-note">
       {rs.map((r, i) => (
