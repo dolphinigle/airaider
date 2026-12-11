@@ -79,8 +79,14 @@ button.tb-block:hover { background: var(--dark-2); }
 .tb-grace { font: 700 var(--t-xs)/1 var(--mono); color: var(--dark-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
 .tb-grace.neg { color: var(--hp-foe-l); }
 .tb-grace b { font-family: var(--body); }
-.gamebar > .tb-track { flex: 0 1 auto; min-width: 0; }
-.gamebar > :not(.tb-track) { flex-shrink: 0; }
+.gamebar > .tb-track { flex: 0 1000 auto; min-width: 0; } /* the first to give way (it shrinks a thousand times faster) */
+/* the blocks give way next, never past the window: each can narrow, its words cut short (each block's tip keeps them); the End week group
+   and the calendar never shrink */
+.gamebar > * { min-width: 0; }
+.gamebar > .tb-block, .gamebar > .k-chip, .gamebar > span:not(.tb-end):not(.tb-track) { flex-shrink: 1; overflow: hidden; }
+.gamebar > .tb-end, .gamebar > .tb-cal { flex-shrink: 0; }
+.gamebar .tb-pnum, .tb-mpsub { overflow: hidden; text-overflow: ellipsis; }
+@media (min-width: 701px) { .gamebar .tb-pres, .gamebar .tb-mor { min-width: 0; } }
 @media (min-width: 701px) and (max-width: 1500px) { .gamebar { gap: var(--s3); } }
 /* with thralls (Terror and Control on the bar) below 1400 px: the season's week pips go (the date names the season and week; the calendar's tip keeps the rest) */
 @media (min-width: 701px) and (max-width: 1400px) { .gamebar.crowded .tb-pips { display: none; } }

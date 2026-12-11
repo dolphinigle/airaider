@@ -15,7 +15,7 @@ main.stagewrap.wide { position: relative; display: block; max-width: none; paddi
 .stagewrap.wide > .respanel { left: var(--s3); width: 136px; box-sizing: border-box; }
 /* D-1103 point 998 (the designer: "can you try making the background semi transparent?"): the goods panel lets the hold show through; the blur keeps its text readable */
 .stagewrap.wide > .respanel { background: color-mix(in srgb, var(--panel) 65%, transparent); backdrop-filter: blur(6px); }
-.stagewrap.wide > .trayp { right: var(--s3); overscroll-behavior: contain; }
+.stagewrap.wide > .trayp { right: var(--s3); overscroll-behavior: contain; overflow-x: hidden; } /* D-1103 point 1416: its scroll is up and down only (its faces stood 2 px wide: a sideways scrollbar) */
 .stagewrap.wide > .trayp .trayp-ctl { top: 0; } /* sticky inside its own scroll */
 .stagewrap.wide .tray-strip { right: calc(var(--s3) + var(--tray-w) + var(--s2)); }
 .screen.hold { display: grid; gap: var(--s2); padding: 0; /* D-1103 point 1174: no bottom padding, so the base never scrolls */ border: 0; border-radius: 0; box-shadow: none; } /* edge to edge: no card frame */
