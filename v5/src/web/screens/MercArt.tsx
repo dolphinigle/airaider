@@ -5,7 +5,7 @@
 
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { BarkOn, Choice, EarnedEpithet, EditField, GameState, LookEdits, Merc } from '../../engine/types';
-import { P, ARCHETYPES, ABILITY_NAME_MAX, LORE_MAX, NAME_MAX, SAY_LINES, SAY_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf, greetingOf, voiceExamples } from '../../engine/index';
+import { P, ARCHETYPES, ABILITY_NAME_MAX, BIO_MAX, LORE_MAX, NAME_MAX, SAY_LINES, SAY_MAX, SHOWN_MAX, TEMPERAMENTS, archetypeName, archetypeShown, artTable, bodyTypesFor, dispositionOf, greetingOf, voiceExamples } from '../../engine/index';
 import { bodyShown } from '../../engine/data';
 import { BACKGROUNDS } from '../../engine/data';
 import { artBase, mercImg, spriteBase } from '../look';
@@ -91,7 +91,7 @@ export function Edit({ m, field, send, what, children, initial }: { m: Merc; fie
     </select>;
   } else if (long) { // D-1103 point 1090 (the designer: "pls fix the textboxes when i edit the look, theyre really small"): a full-width box that grows with the text
     input = <textarea className="txt mc-edbox" autoFocus aria-label={cap(what)} value={v} onKeyDown={keys} onChange={e => setV(e.target.value)}
-      rows={Math.min(14, Math.max(5, Math.ceil(v.length / 80) + 2))} maxLength={LOOK_FIELD.has(field) ? LOOK_MAX : LIST_FIELD.has(field) ? (SAY_MAX + 1) * SAY_LINES : FLAVOR_FIELD.has(field) ? SAY_MAX : LORE_MAX}
+      rows={Math.min(14, Math.max(5, Math.ceil(v.length / 80) + 2))} maxLength={LOOK_FIELD.has(field) ? LOOK_MAX : LIST_FIELD.has(field) ? (SAY_MAX + 1) * SAY_LINES : FLAVOR_FIELD.has(field) ? SAY_MAX : field === 'bio' ? BIO_MAX : LORE_MAX}
       placeholder={field === 'lore' ? 'what the next redraw should show, e.g. a scar over one eye, red hair' : LOOK_FIELD.has(field) ? 'empty: back to the drawn text'
         : LIST_FIELD.has(field) ? `one line each, up to ${SAY_LINES}; empty: the stock lines` : FLAVOR_FIELD.has(field) ? 'empty: none, or the stock line' : undefined} />;
   } else {

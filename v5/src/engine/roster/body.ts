@@ -80,7 +80,9 @@ function setSize(m: Merc): void {
 
 export const NAME_MAX = 24;
 export const ABILITY_NAME_MAX = 32;
-export const LORE_MAX = 600; // D-1103 point 1241 (the designer: "image gneeraito instruction limit shoudl be doubled" / "the charct erlimti"): was 300
+export const LORE_MAX = 1200; // D-1103 point 1396 (the designer: "double the size of the free text for image generation agin (the image generation instructions)"): was 600 (point 1241: was 300)
+/** D-1103 point 1396: the bio's limit, kept at the old 600 when the image generation instructions doubled. */
+export const BIO_MAX = 600;
 /** D-1103 point 1083: a written-look line's length (an outfit line with its fixed bulge phrase runs long). */
 export const LOOK_MAX = 600;
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */
@@ -151,7 +153,7 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       return info(ev, v ? `${m.name}'s image generation instructions saved.` : `${m.name}'s image generation instructions cleared.`); // D-1103 point 1039
     case 'bio': // D-1103 point 1047 (the designer: "allow players to change the background too", the bio line): stored as typed, no AI call; the next redraw's writer reads it
       if (!v) return err(ev, 'A bio needs some words.');
-      m.backstory = v.slice(0, LORE_MAX);
+      m.backstory = v.slice(0, BIO_MAX);
       return info(ev, `${m.name}'s bio saved.`);
     case 'disposition': { // D-1103 point 1141 (the designer: "(and editable as usual)"): one of the thrall table's temperaments; the AI's lines and the next redraw read it
       if (!m.thrall && !m.captive) return err(ev, 'Only a thrall or a captive has a disposition.');
