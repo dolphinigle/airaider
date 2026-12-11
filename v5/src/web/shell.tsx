@@ -127,7 +127,9 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
         ? <><b className={`tb-big${short ? ' neg' : ''}`}><CountUp n={pb.free} /></b><span className="tb-word">{short ? 'short' : 'free'}</span></>
         : <span className="tb-first">🎁 {g.reward}</span>}
       {Math.abs(d) >= 0.05 && <span className={`k-d ${d > 0 ? 'up' : 'down'}`}>{signed(d)}</span>}
-      <span className={`tb-word${coming ? ' neg' : ''}`} data-testid="grace">{pb.grace.text}{coming ? (pb.grace.coming!.includes('no grace') ? ': none left, short this week' : ': short this week, spends 1') : ''}</span>
+      {/* D-1103 point 1413 (the designer: "optimize the top bar. it should fit"): the grace pool as a short chip, "🛡 2/3", red with
+          "short!" when this week as planned is Prestige-short; the sentence in the block's tip */}
+      <span className={`tb-grace${coming ? ' neg' : ''}`} data-testid="grace" aria-label={`grace ${pb.grace.left} of ${pb.grace.weeks}${coming ? `, ${pb.grace.coming}` : ''}`}>🛡{pb.grace.left}/{pb.grace.weeks}{coming ? <b> short!</b> : null}</span>
     </span>
     <Gauge size="sm" tone="prestige" onDark value={pb.held} max={max} ghost={live ? projected : undefined} target={{ at: g.at, icon: '🎁' }}
       segments={pb.open ? [{ n: Math.min(pb.inUse, pb.held), hatch: true }, { n: Math.max(0, pb.free) }, { n: Math.max(0, -pb.free), hatch: true, tone: 'bad' }] : undefined} />
