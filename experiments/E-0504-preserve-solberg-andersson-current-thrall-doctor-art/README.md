@@ -2,10 +2,10 @@
 id: E-0504
 title: Preserve Solberg Andersson current thrall doctor art
 date: 2026-12-11
-status: running
+status: done
 type: playtest
 question: Can Solberg’s current northern male thrall doctor art become another compatible shared option with its concept retained?
-verdict:
+verdict: Preserved Solberg’s complete current thrall doctor art as an additional shared option and future inspiration.
 decisions: [D-1103]
 commit: 24453b0a2
 ---
@@ -30,8 +30,8 @@ Catalog delta audit: 1,890 original concepts are unchanged and the approved addi
 
 The production browser lookup selects the shared set even for the normal pinned stock doctor key; nineteen images decode and the effects/spec load. Private redraws and unavailable sets retain their previous identities and fallbacks. The shared spec reader also makes this installed set available to the text UI and existing redraw commands.
 
-Typecheck and focused tests pending behind an already-running test process in this folder. No full engine suite, WP golden, bench, new vision review or regeneration requested for this change.
+Typecheck and all 25 tests across shared-merc-look, unitart/deal and cli-unit-art pass. Checks waited for the pre-existing full-suite process to finish. No full engine suite, WP golden, bench, new vision review or regeneration was run by this task.
 
 ## Verdict
 
-Pending.
+Solberg’s current art is another northern male thrall Doctor option. Its exact source and concept are retained for future inspiration, with the earlier choices and private redraws preserved. D-1103 point 1404 records this pick.
