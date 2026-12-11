@@ -943,6 +943,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/blood-magic-3"
   },
+  "dragonkin-man/bow-2": {
+    "base": "img/units/shared/dragonkin-man/bow-2",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 195.6882255389718,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/bow-2"
+  },
   "dragonkin-man/cooking-1": {
     "base": "img/units/dragonkin-man/cooking",
     "canvas": "stock",
@@ -1305,6 +1313,14 @@
     "drawnCm": 165.67840948726894,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-ranged-2"
+  },
+  "dragonkin-man/unorthodox-spirit-2": {
+    "base": "img/units/shared/dragonkin-man/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 191.09119662625196,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/unorthodox-spirit-2"
   },
   "dragonkin-woman/alchemy-1": {
     "base": "img/units/dragonkin-woman/alchemy",
@@ -2263,6 +2279,14 @@
     "cm": 166,
     "source": "E-0354:easterner-woman/athletics"
   },
+  "easterner-woman/bow-2": {
+    "base": "img/units/shared/easterner-woman/bow-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 143.45732144686957,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/bow-2"
+  },
   "easterner-woman/cooking-1": {
     "base": "img/units/easterner-woman/cooking",
     "canvas": "stock",
@@ -2309,6 +2333,14 @@
     "cm": 168,
     "drawnCm": 168.0,
     "source": "E-0450:easterner-woman/doctor-3"
+  },
+  "easterner-woman/draconic-2": {
+    "base": "img/units/shared/easterner-woman/draconic-2",
+    "canvas": "v3",
+    "cm": 162,
+    "drawnCm": 148.93394648829434,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/draconic-2"
   },
   "easterner-woman/dual-wield-2": {
     "base": "img/units/shared/easterner-woman/dual-wield-2",
@@ -2718,6 +2750,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/unarmed-2"
   },
+  "easterner-woman/unorthodox-magic-3": {
+    "base": "img/units/shared/easterner-woman/unorthodox-magic-3",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 156.06526365571057,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/unorthodox-magic-3"
+  },
   "elf-man/alchemy-1": {
     "base": "img/units/elf-man/alchemy",
     "canvas": "stock",
@@ -3083,6 +3123,14 @@
     "canvas": "stock",
     "cm": 181,
     "source": "E-0354:elf-man/unorthodox-spirit"
+  },
+  "elf-man/spirit-nature-2": {
+    "base": "img/units/shared/elf-man/spirit-nature-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 179.1272684559817,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/spirit-nature-2"
   },
   "elf-man/survival-1": {
     "base": "img/units/elf-man/survival",
@@ -5800,6 +5848,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/throwing-3"
   },
+  "southerner-man/two-handed-graceful-2": {
+    "base": "img/units/shared/southerner-man/two-handed-graceful-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 163.14100821143074,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/two-handed-graceful-2"
+  },
   "southerner-man/two-handed-heavy-2": {
     "base": "img/units/shared/southerner-man/two-handed-heavy-2",
     "canvas": "v3",
@@ -5815,6 +5871,14 @@
     "drawnCm": 179.89998780339067,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/unorthodox-melee-2"
+  },
+  "southerner-man/unorthodox-ranged-2": {
+    "base": "img/units/shared/southerner-man/unorthodox-ranged-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/unorthodox-ranged-2"
   },
   "southerner-woman/alchemy-1": {
     "base": "img/units/southerner-woman/alchemy",
@@ -5909,6 +5973,14 @@
     "drawnCm": 146.7545590145792,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/fire-magic-2"
+  },
+  "southerner-woman/firearm-3": {
+    "base": "img/units/shared/southerner-woman/firearm-3",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.99842594050054,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/firearm-3"
   },
   "southerner-woman/frost-magic-3": {
     "base": "img/units/shared/southerner-woman/frost-magic-3",
@@ -6877,6 +6949,14 @@
     "cm": 168,
     "drawnCm": 168.0,
     "source": "E-0450:westerner-woman/doctor-4"
+  },
+  "westerner-woman/draconic-3": {
+    "base": "img/units/shared/westerner-woman/draconic-3",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/draconic-3"
   },
   "westerner-woman/elemental-magic-3": {
     "base": "img/units/shared/westerner-woman/elemental-magic-3",
