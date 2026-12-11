@@ -1111,4 +1111,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1255](D-1255-most-shared-splash-concepts-include-varied-vignettes-while-e.md) | Most shared splash concepts include varied vignettes while existing images stay unchanged | accepted, amended by D-1256 | designer | 2026-12-11 |
 | [D-1256](D-1256-splash-tables-keep-pose-and-vignette-in-separate-columns-wit.md) | Splash tables keep pose and vignette in separate columns with larger painted settings | accepted | designer | 2026-12-11 |
 | [D-1257](D-1257-elite-enemies-have-independently-authored-concepts-within-th.md) | Elite enemies have independently authored concepts within their type and archetype | accepted | designer | 2026-12-11 |
+| [D-1258](D-1258-fresh-offline-unit-art-uses-inset-layouts-and-one-source-bou.md) | Fresh offline unit art uses inset layouts and one source-bound combined review | accepted | codex | 2026-12-12 |
 <!-- index:end -->

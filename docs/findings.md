@@ -261,6 +261,8 @@ Rules:
 - **A splash vignette draws from one prompt line.** "a partial background of where they are, fading to transparent before the splash's edges, never a full rectangle" gave a forge vignette on 2 of 2, faces clean, cut checks passing; Haiku misread a fade as touching the edge (E-0503)
 
 - **Separate pose and vignette fields can expand shared splash concepts without changing sprite motions.** E-0501 authored all 6,410 rows with varied scenery, verified all 5,258 renderable prompt pairs, and retained every sheet prompt byte through the same renderer. Every look group has at least two settings; all existing images and mappings remain. (E-0501)
+- **Before one combined sprite read, replace tiny full-canvas thumbnails with source-bound common-scale clean crops and a dedicated invertible attack view.** Code fixtures preserve exact exports and old receipts without provider calls; clearer evidence stays inside the same vision request. (E-0508)
+- **A native cyan-to-magenta divider blend may key to opaque brown and look like clipped figure pixels.** Source-color, registered-guide and transparent-gap proofs isolated 3, 34 and 4 pixels in three saved sheets; all seven real-art or ambiguous negative fixtures still held. (E-0508)
 
 ## Doesn't work
 
@@ -371,6 +373,7 @@ Rules:
 - **Distinct pose wording can hide repeated motion and incompatible equipment handling.** E-0486 normalized weapon names across all combat slots and found 35 groups with one attack family across five non-stock looks, plus launcher-as-throw and worn-kit-as-handheld instructions; text uniqueness alone cannot certify variety or physical fit. (E-0486)
 - **An _inst suffix can remove an instrumental lead.** Conjurer’s page explicitly calls it melody-off; Forest Sage’s original is also instrumental. Choose a vocal-free edition only for a vocal work and read the source page. (E-0489)
 - **A cutter-only offline fixture does not prove that serialized delivery evidence will validate before a paid-in-quota image draw.** E-0492 contact v1 stopped after one retained edit and no review because tuples differed from equivalent JSON arrays. The continuation exercises the actual exact-evidence guard, rejects altered numbers, normalizes only JSON representation, and recovered the same image without another draw. (E-0492)
+- **Separate visual booleans and freeform notes can contradict each other.** One mandatory category-keyed null-or-reason map derives both flags and reasons; uncertain findings remain holds. (E-0508)
 
 ## Open
 
