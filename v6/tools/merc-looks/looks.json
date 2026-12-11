@@ -159093,6 +159093,62 @@
       "Image check (sheet): not feet on the ground: The row 3 figures' boots sit roughly 15–20 px above the bottom edge, while the row 1 and row 2 figures stand on their cell bottoms."
     ]
   },
+  "westerner-man/holy-7": {
+    "styleLook": true,
+    "designerApproved": true,
+    "style": "Holy",
+    "styleKey": "holy",
+    "name": "Western human holy bulwark",
+    "skill": "Spirit",
+    "race": "westerner",
+    "gender": "man",
+    "slot": 7,
+    "group": "Steady",
+    "preferredGroup": "Steady",
+    "body": "bara",
+    "bodyDescription": "a bara build: huge thick chest, solid waist, massive arms and thick legs, fair skin across his broad bare arms",
+    "appearance": "a Roman face: fair skin, straight high-bridged nose, deep-set soft hazel eyes, short dark curls, a short neat beard, broad kind mouth, gentle mature features",
+    "face": "a warm, steadfast look of welcome and conviction",
+    "details": "a pale brow scar and a plain brass prayer ring",
+    "heightCm": 184,
+    "clothes": "a sleeveless ivory warpriest cuirass with a high bronze-edged collar, layered plates protecting his chest and abdomen, broad arms left bare, a dark red sash at the waist, fitted black trousers, and sturdy bronze-buckled boots",
+    "clothingFamily": "military",
+    "kit": "a tall iron-capped warstaff carved with simple sun motifs, glowing with steady holy light",
+    "action": "feet wide, he strides across the panel, left hand open toward the viewer, right gripping the warstaff upright beside him, hazel eyes warmly resolute",
+    "palette": [
+      {
+        "name": "chapel ivory",
+        "hex": "#e8dfc8"
+      },
+      {
+        "name": "brass",
+        "hex": "#b5913f"
+      },
+      {
+        "name": "boot black",
+        "hex": "#1c1d22"
+      }
+    ],
+    "artPersona": "Idealist",
+    "sourcePersonality": "honest, chaste; Cast out for protecting a helpless heretic, he carries his old order's compassion toward a home he has yet to find",
+    "work": {
+      "trade": "Negotiation",
+      "pose": "standing feet apart, left hand supports one contract at chest height, right holds a quill poised above it; holy warstaff slung on his back, face open and persuasive",
+      "a": "quill poised above the contract",
+      "b": "quill records agreed terms on the contract"
+    },
+    "archetypes": [
+      "idealist"
+    ],
+    "archetypeCount": 1,
+    "sourceRun": "m51-mxhr6hmz",
+    "sourceName": "Esne Autrey",
+    "sourceRecord": "E-0493",
+    "sourceSpec": "img/units/shared/westerner-man/holy-7.spec.json",
+    "sourceCheckFlags": [
+      "Standing frames differ in size from the idle: leisure 86.5%"
+    ]
+  },
   "northerner-man/two-handed-heavy-4": {"styleLook":true,"sixLook":true,"style":"Two-handed heavy","styleKey":"two-handed-heavy","name":"Nordic siege-maul breaker","seedName":"Siege-maul breaker","skill":"Melee","race":"northerner","gender":"man","group":"Bold","preferredGroup":"Bold","slot":4,"silhouette":"riveted half-cuirass with one massive bare arm","kit":"a long-hafted iron siege maul with a squared head. Finish the carried tools or hard fittings in ashwood and punched pewter.","action":"swings the maul up onto one shoulder and grins over it","palette":"iron / brick / soot","face":"level chin and confident half grin","work":{"trade":"Smithing","pose":"Standing, feet apart over one small anvil, the tongs holding a red-hot bar on it, the hammer in hand, the weapon slung on the back.","a":"the hammer drawn up to head height over the anvil","b":"the hammer struck down on the red-hot bar","source":"hammer-on-the-anvil"},"poseKit":"heavy","legacyKey":null,"legacySource":null,"completeV5Set":false,"bulge":"large","bodyHair":"light","archetypeCount":1,"body":"bara","clothingFamily":"revealing","dress":"orc","heritage":"nordic","skin":"ruddy, weathered","appearance":"Striking adult features. a Nordic face: short grey-shot red hair under a knit cap, a grey-shot red beard, ruddy weathered skin, crinkled pale blue eyes, broad high cheekbones, a bulbous nose, a weathered mature face","appearanceSource":"E-0354/specs/northerner-man.json#unorthodox-magic","raceDepiction":"Nordic features; ruddy, weathered skin.","heightCm":182,"heightSource":"E-0354/table/northerner-man.json#lightning-magic","bodyDescription":"Massively muscular adult man with a wide chest, very thick shoulders and heavy thighs. Ruddy, weathered skin. A light dusting of body hair.","clothes":"one shoulder wrap above an exposed chest with a close canvas sash, fitted opaque breeches with an uninterrupted front, and a wide stitched hide collar. Add riveted half-cuirass with one massive bare arm, attached clear of the front.","archetypes":["dumb muscle"]},
   "northerner-man/two-handed-heavy-5": {"styleLook":true,"sixLook":true,"style":"Two-handed heavy","styleKey":"two-handed-heavy","name":"Slavic gate-warden axeman","seedName":"Gate-warden axeman","skill":"Melee","race":"northerner","gender":"man","group":"Steady","preferredGroup":"Steady","slot":5,"silhouette":"quilted gambeson under a plain mail cape","kit":"a heavy bearded war axe on a long ash haft. Finish the carried tools or hard fittings in waxed birch and brushed iron.","action":"rests the axe head on the ground and leans on the haft","palette":"olive / steel / oat","face":"relaxed shoulders and a small assured smile","work":{"trade":"Smithing","pose":"Kneeling on one knee by one small anvil, a company helmet on it, a small hammer in the other hand, the weapon slung on the back.","a":"the hammer lifted over the helmet","b":"the hammer struck on the helmet's dent","source":"beating-out-a-dent"},"poseKit":"heavy","legacyKey":null,"legacySource":null,"completeV5Set":false,"bulge":"none","bodyHair":"no","archetypeCount":35,"body":"bara","clothingFamily":"revealing","dress":"northern","heritage":"slavic","skin":"ruddy fair","appearance":"Striking adult features. a Slavic face: long tangled flaxen hair with leaves in it, a wild flaxen beard, ruddy fair skin, bright blue eyes, broad high cheekbones, a broad nose, a sweet mature face","appearanceSource":"E-0354/specs/northerner-man.json#nature","raceDepiction":"Slavic features; ruddy fair skin.","heightCm":188,"heightSource":"E-0354/table/northerner-man.json#draconic","bodyDescription":"Massively muscular adult man with a wide chest, very thick shoulders and heavy thighs. Ruddy fair skin.","clothes":"one shoulder wrap above an exposed chest with a close canvas sash and fitted trousers; a punched pewter toggle at the shoulder; quilted gambeson under a plain mail cape.","archetypes":["team mom/dad","big brother","daddy","workaholic","nerd","aloof prince","know-it-all","kuudere","cool guy","control freak","heartless sellsword","mercenary professional","miser","laid-back","honor-bound","mad scientist","cynic","deadpan snarker","curmudgeon","tough survivor","death seeker","the stoic","consummate professional","disciplinarian","perfectionist","silent protector","the reliable one","genius","rookie","tease","jaded","penitent","haunted veteran","reluctant hero","old hand"]},
   "northerner-man/two-handed-heavy-6": {"styleLook":true,"sixLook":true,"style":"Two-handed heavy","styleKey":"two-handed-heavy","name":"Nordic arena greatsword champion","seedName":"Arena greatsword champion","skill":"Melee","race":"northerner","gender":"man","group":"Showy","preferredGroup":"Showy","slot":6,"silhouette":"gilded pauldron on one shoulder and a bright victory sash","kit":"a broad two-handed greatsword with a gilded crossguard. Finish the carried tools or hard fittings in dark bog oak and bone pins.","action":"spins the greatsword overhead into a two-handed salute","palette":"gold / scarlet / cream","face":"sweeping grin and raised cheek","work":{"trade":"Smithing","pose":"Kneeling on one knee, one small hand bellows worked at the knee, the weapon slung on the back, cheeks red from the heat.","a":"the bellows handles pulled open","b":"the bellows squeezed shut","source":"pumping-bellows"},"poseKit":"heavy","legacyKey":null,"legacySource":null,"completeV5Set":false,"bulge":"none","bodyHair":"light","archetypeCount":34,"body":"bara","clothingFamily":"non-revealing, plain","dress":"northern","heritage":"nordic","skin":"fair, ruddy","appearance":"Striking adult features. a Nordic face: long dark-copper hair braided on one side, a short copper beard, fair ruddy skin, steady grey eyes, broad high cheekbones, a scarred lip, an earnest mature face","appearanceSource":"E-0354/specs/northerner-man.json#blood-magic","raceDepiction":"Nordic features; fair, ruddy skin.","heightCm":189,"heightSource":"E-0354/table/northerner-man.json#fire-magic","bodyDescription":"Massively muscular adult man with a wide chest, very thick shoulders and heavy thighs. Fair, ruddy skin. A light dusting of body hair.","clothes":"a straight box-cut wool coat and thick cloth trousers tucked into low boots; embroidered birch-leaf cuff bands; gilded pauldron on one shoulder and a bright victory sash.","artPersona":"chuunibyou hero","archetypes":["idealist","klutz","genki","airhead","foodie","showman","kamidere","narcissist","smug tease","snob","smooth talker","kanedere","freeloader","drunkard","braggart","paper tiger","cloudcuckoolander","chuunibyou","chuunibyou hero","mood swinger","lecher","lusty","casanova","yottadere","shameless flirt","secret pervert","stepford smiler","spoiled rich","spendthrift","glutton","thrill-seeker","joker","free spirit","aesthete"]},
