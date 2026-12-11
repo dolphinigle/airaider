@@ -1372,7 +1372,7 @@ The options and item sizes by tier (R30, R31-R33), the Morale and Terror to reac
 | T1 | Hygiene | Salt scrub | salt | 0.201 | 1 | 3.83 | 5.64 | 7.65 | 0.20 |
 | T1 | Medicine | Herbs | herbs | 0.201 | 1 | 3.83 | 5.64 | 7.65 | 0.20 |
 | T1 | Medicine | Bandages | bandages | 0.201 | 1 | 3.83 | 5.64 | 7.65 | 0.20 |
-| T1 | Quarters | Hides | hides | 0.201 | 1 | 3.83 | 5.64 | 7.65 | 0.20 |
+| T1 | Quarters | Blankets | hides | 0.201 | 1 | 3.83 | 5.64 | 7.65 | 0.20 |
 | T1 | Quarters | Plank bunks | planks | 0.201 | 1 | 3.83 | 5.64 | 7.65 | 0.20 |
 | T2 | Clothing | Basic clothes | basic clothes | 0.201 | 1 | 2.25 | 5.08 | 7.65 | 0.20 |
 | T2 | Clothing | Boots | boots | 0.201 | 1 | 2.25 | 5.08 | 7.65 | 0.20 |

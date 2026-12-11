@@ -41,7 +41,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Dormitory: {
     icon: '🛏️', gold: 'Softer Beds', role: 'Mercs sleep here. Each room is one more merc you can hire, and what they keep in their rooms is their Quarters Morale.', build: 'Bunks, a door, a lamp.', noun: 'furnishings', // D-1136: Quarters
     steps: [s('Bunkhouse', 'Proper bunks and a stove in the corner.'), s('Barracks', 'Stone walls and a locker for every blade.'), s("Officers' Quarters", 'A room each, and a key to it.')],
-    card: 'Rooms and Quarters for your mercs', items: { Hides: 'Hide Rugs', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Luxury furniture': 'Upholstered Suites' },
+    card: 'Rooms and Quarters for your mercs', items: { Blankets: 'Blankets', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Luxury furniture': 'Upholstered Suites' },
   },
   'Mess Hall': {
     icon: '🍲', gold: 'Hearty Portions', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
