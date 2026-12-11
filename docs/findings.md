@@ -258,6 +258,7 @@ Rules:
 - **Muffled voices: gpt-realtime-2.1 voices a gagged character's twelve clips as pure closed-mouth hums when the direction says the lips stay pressed shut and every sound goes through the nose, each item is framed as a sound, and the text is a vowel-free spelling (Mmph!, Mm-mm!, Mhm, mhm.): 48 of 48 clean, no word, no refusal.** Check by a vowel-free transcript (E-0494)
 - **Tell a cheap model most lines carry no title, not that it may use one.** E-0498: the thrall call's "They may call the leader \"master\"" put master in 22 of 42 Haiku lines ("now and then" 19); "Most lines use no name or title for the leader; one now and then says \"master\"" brought it to 4 of 42, near the pool's 7.7%. (E-0498)
 - **A held unit's card call must know it writes a prisoner.** Without a word of capture and with a merc bio example, captives got merc bios and merc voices; a background-keyed captive bio pool as the example and the AI-off text fixes it (E-0500)
+- **A splash vignette draws from one prompt line.** "a partial background of where they are, fading to transparent before the splash's edges, never a full rectangle" gave a forge vignette on 2 of 2, faces clean, cut checks passing; Haiku misread a fade as touching the edge (E-0503)
 
 ## Doesn't work
 
