@@ -991,6 +991,14 @@
     "cm": 199,
     "source": "E-0354:dragonkin-man/doctor"
   },
+  "dragonkin-man/dual-wield-3": {
+    "base": "img/units/shared/dragonkin-man/dual-wield-3",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 176.14408699592207,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/dual-wield-3"
+  },
   "dragonkin-man/elemental-magic-2": {
     "base": "img/units/shared/dragonkin-man/elemental-magic-2",
     "canvas": "v3",
@@ -2243,6 +2251,14 @@
     "cm": 180,
     "source": "E-0354:easterner-man/tailoring"
   },
+  "easterner-man/two-handed-heavy-2": {
+    "base": "img/units/shared/easterner-man/two-handed-heavy-2",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 176.0,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/two-handed-heavy-2"
+  },
   "easterner-man/unarmed-2": {
     "base": "img/units/shared/easterner-man/unarmed-2",
     "canvas": "v3",
@@ -2413,6 +2429,14 @@
     "drawnCm": 155.65817464847197,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/firearm-3"
+  },
+  "easterner-woman/frost-magic-3": {
+    "base": "img/units/shared/easterner-woman/frost-magic-3",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 150.13404825737265,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/frost-magic-3"
   },
   "easterner-woman/holy-3": {
     "base": "img/units/shared/easterner-woman/holy-3",
@@ -3688,6 +3712,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-magic-2"
   },
+  "elf-woman/unorthodox-magic-3": {
+    "base": "img/units/shared/elf-woman/unorthodox-magic-3",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 173.99628357452556,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/unorthodox-magic-3"
+  },
   "elf-woman/unorthodox-melee-3": {
     "base": "img/units/shared/elf-woman/unorthodox-melee-3",
     "canvas": "v3",
@@ -3821,6 +3853,14 @@
     "drawnCm": 178.09439002671417,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/fire-magic-2"
+  },
+  "northerner-man/fire-magic-3": {
+    "base": "img/units/shared/northerner-man/fire-magic-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 181.00984439504606,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/fire-magic-3"
   },
   "northerner-man/frost-magic-2": {
     "base": "img/units/shared/northerner-man/frost-magic-2",
@@ -6254,6 +6294,14 @@
     "drawnCm": 175.0,
     "source": "E-0450:southerner-woman/negotiation-4"
   },
+  "southerner-woman/polearm-2": {
+    "base": "img/units/shared/southerner-woman/polearm-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 147.63528992516422,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/polearm-2"
+  },
   "southerner-woman/polearm-3": {
     "base": "img/units/shared/southerner-woman/polearm-3",
     "canvas": "v3",
@@ -6403,6 +6451,14 @@
     "drawnCm": 155.3473469585902,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/two-handed-heavy-3"
+  },
+  "southerner-woman/unorthodox-melee-3": {
+    "base": "img/units/shared/southerner-woman/unorthodox-melee-3",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 145.104628073927,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/unorthodox-melee-3"
   },
   "westerner-man/alchemy-1": {
     "base": "img/units/westerner-man/alchemy",
