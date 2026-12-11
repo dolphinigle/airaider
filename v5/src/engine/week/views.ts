@@ -11,7 +11,7 @@ import { stallFamilies } from '../base/stall';
 import { setMoraleProjector } from '../base/training';
 import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, activeTier, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, nodeEffs, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
-import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems } from '../base/tree';
+import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems, treeOf } from '../base/tree';
 import { uniqueBonus } from '../base/bonus';
 import { buildingTicketOdds, ticketIrs, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
@@ -900,7 +900,7 @@ export const buildingFlowsText = (fs: BuildingFlow[]): string => (fs.length ? `T
 export interface GoodInfo {
   good: string; tier: number; value: number; stock: number; raw: boolean;
   makers: { building: string; built: boolean; gathered: boolean; inputs: string[][] }[];
-  users: { kind: 'recipe' | 'need' | 'item'; label: string; building?: string; makes?: string; need?: string; had: boolean }[];
+  users: { kind: 'recipe' | 'need' | 'item' | 'toggle'; label: string; building?: string; makes?: string; need?: string; had: boolean }[];
   week: GoodsCard | null;
 }
 export function goodInfo(s: GameState, good: string): GoodInfo {
@@ -913,6 +913,11 @@ export function goodInfo(s: GameState, good: string): GoodInfo {
     users.push({ kind: 'need', label: i.label, need, building: b, had: !!bb && (!i.node || !!activeNodes(s, bb)[i.node]) });
   }
   for (const it of BATTLE_ITEMS) if (it.goods.includes(good)) users.push({ kind: 'item', label: it.name, building: 'Arsenal', had: unlockedItems(s).some(x => x.id === it.id) });
+  // D-1103 point 1430 (the designer: "the "used by" doesnt have toggles? on goods?"): each building's output toggle that draws it (bought: had)
+  for (const bname of Object.keys(BUILDINGS)) for (const n of treeOf(bname)) if (n.kind === 'toggle' && !n.item && n.consumes?.includes(good)) {
+    const bb = s.base.buildings[bname];
+    users.push({ kind: 'toggle', label: n.label, building: bname, had: !!bb && !!activeNodes(s, bb)[n.id] });
+  }
   const b = goodsBreakdown(s), week = [...b.running, ...b.moving, ...b.idle].find(c => c.good === good) ?? null;
   return { good, tier: d?.tier ?? 1, value: goodValue(good), stock: s.stock[good] ?? 0, raw: !!d?.raw, makers, users, week };
 }
@@ -923,7 +928,7 @@ export function goodInfoText(i: GoodInfo): string[] {
   return [
     `${i.good}: tier ${i.tier}${i.raw ? ', raw' : ''}, worth ${n1(i.value)} WP, ${n1(i.stock)} in stock`,
     'Made at:', ...(i.makers.length ? i.makers.map(m => `  ${m.building}${m.built ? '' : ' (not built)'}: ${m.gathered || !m.inputs.length ? 'gathered' : `from ${m.inputs.map(r => r.join(' + ')).join(' or ')}`}`) : ['  not made (quests, the Market, contracts)']),
-    'Used by:', ...(i.users.length ? i.users.map(u => `  ${u.kind === 'recipe' ? `to make ${u.makes} at the ${u.building}${shut(u.had)}` : u.kind === 'need' ? `${needName(u.need!)}: ${u.label} at the ${u.building}${shut(u.had)}` : `battle item: ${u.label}${u.had ? '' : ' (locked)'}`}`) : ['  nothing']),
+    'Used by:', ...(i.users.length ? i.users.map(u => `  ${u.kind === 'recipe' ? `to make ${u.makes} at the ${u.building}${shut(u.had)}` : u.kind === 'toggle' ? `toggle: ${u.label} at the ${u.building}${shut(u.had)}` : u.kind === 'need' ? `${needName(u.need!)}: ${u.label} at the ${u.building}${shut(u.had)}` : `battle item: ${u.label}${u.had ? '' : ' (locked)'}`}`) : ['  nothing']),
     ...(i.week && i.week.made.length + i.week.used.length + i.week.short.length ? ['This week:', `  ${goodsCardText(i.week)}`] : []),
   ];
 }

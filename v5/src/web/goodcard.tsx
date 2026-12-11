@@ -24,7 +24,7 @@ function Bld({ name, built }: { name: string; built: boolean }) {
 const Goods = ({ gs }: { gs: string[] }) => <span className="gc-goods">{gs.map((g, i) => <span key={g} className="gc-g">{i > 0 && <i>+</i>}<GoodIcon good={g} /><span>{cap(g)}</span></span>)}</span>;
 
 function GoodDetail({ s, i, toStock }: { s: GameState; i: GoodInfo; toStock?: (() => void) | null }) {
-  const recipes = i.users.filter(u => u.kind === 'recipe'), needs = i.users.filter(u => u.kind === 'need'), items = i.users.filter(u => u.kind === 'item');
+  const recipes = i.users.filter(u => u.kind === 'recipe'), needs = i.users.filter(u => u.kind === 'need'), items = i.users.filter(u => u.kind === 'item'), toggles = i.users.filter(u => u.kind === 'toggle');
   const w = i.week;
   return (
     <div className="gc" data-testid="good-card" data-good={i.good}>
@@ -50,6 +50,9 @@ function GoodDetail({ s, i, toStock }: { s: GameState; i: GoodInfo; toStock?: ((
         {needs.length > 0 && <><h5>Needs</h5><ul>{needs.map((u, k) => (
           <li key={k} className={u.had ? '' : 'shut'}><span className="gc-need" aria-hidden="true">{NEED_GLYPH[u.need!] ?? '•'}</span><b>{u.label}</b><span className="gc-how">{needName(u.need!)}, at the {u.building}{u.had ? '' : ' (not had yet)'}</span></li>
         ))}</ul></>}
+        {toggles.length > 0 && <><h5>Toggles</h5><ul>{toggles.map((u, k) => (
+          <li key={k} className={u.had ? '' : 'shut'}><span className="gc-need" aria-hidden="true">⚙️</span><b>{u.label}</b><span className="gc-how">switched on at</span><Bld name={u.building!} built={u.had} /></li>
+        ))}</ul></>}{/* D-1103 point 1430 */}
         {items.length > 0 && <><h5>Battle items</h5><ul>{items.map((u, k) => (
           <li key={k} className={u.had ? '' : 'shut'}><span className="gc-need" aria-hidden="true">⚔</span><b>{u.label}</b><span className="gc-how">packed for a quest, from the Arsenal{u.had ? '' : ' (locked)'}</span></li>
         ))}</ul></>}
