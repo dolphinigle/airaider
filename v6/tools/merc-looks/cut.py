@@ -137,6 +137,98 @@ def clean_inner_fringe(im):
     return clean, int(remove.sum())
 
 
+DIVIDER_POLICY = 'registered-divider-blend-v1'
+DIVIDER_REQUEST = 'native-edge-policy.json'
+
+
+def divider_witness(source, keyed, registered, x, y, dx, dy, error_limit):
+    """Measure a native pixel against local magenta and registered cyan along one axis."""
+    magenta = np.array([255, 0, 255])
+    clear = [(x + dx, y + dy), (x + 2 * dx, y + 2 * dy)]
+    backgrounds = [source[by, bx, :3].astype(float) for bx, by in clear]
+    if any(keyed[by, bx, 3] or np.linalg.norm(bg - magenta) > 60
+           for (bx, by), bg in zip(clear, backgrounds)):
+        return None
+    pixel = source[y, x, :3].astype(float)
+    height, width = registered.shape
+    best = None
+    for step in range(1, 4):
+        gx, gy = x - step * dx, y - step * dy
+        if not (0 <= gx < width and 0 <= gy < height and registered[gy, gx]):
+            continue
+        guide = source[gy, gx, :3].astype(float)
+        if not (guide[0] < 120 and guide[1] > 170 and guide[2] > 170):
+            continue
+        for index, bg in enumerate(backgrounds):
+            segment = guide - bg
+            fraction = float((pixel - bg) @ segment / (segment @ segment))
+            error = float(np.linalg.norm(pixel - (bg + fraction * segment)))
+            if .2 <= fraction <= .6 and error <= error_limit and (best is None or error < best['error']):
+                best = {'xy': [x, y], 'native_rgba': source[y, x].tolist(), 'keyed_rgba': keyed[y, x].tolist(),
+                        'clear_inboard': [{'xy': [bx, by], 'native_rgba': source[by, bx].tolist(),
+                                           'keyed_rgba': keyed[by, bx].tolist()} for bx, by in clear],
+                        'background_index': index, 'guide_xy': [gx, gy], 'guide_rgba': source[gy, gx].tolist(),
+                        'cyan_fraction': fraction, 'error': error}
+    return best
+
+
+def clean_divider_blends(source, keyed, im):
+    """Remove only source-proven divider blend from the transient keyed raster."""
+    from scipy import ndimage
+
+    cyan, line, alpha = cut.masks(im)
+    cells, rows, lines, _, _ = registered_cells(im)
+    registered = guide_core(im, rows, lines) & cyan
+    near = cut.grow(registered, 3)
+    cleaned = im.copy()
+    components = []
+    for role, (left, top, right, bottom) in zip(cut.NAMES, cells):
+        cell = np.s_[top:bottom, left:right]
+        figure = cut.figure(line[cell], alpha[cell])
+        edges = (
+            (zip(range(left, right), [top] * (right - left)), 0, 1),
+            (zip([left] * (bottom - top), range(top, bottom)), 1, 0),
+            (zip([right - 1] * (bottom - top), range(top, bottom)), -1, 0),
+            (zip(range(left, right), [bottom - 1] * (right - left)), 0, -1),
+        )
+        detached, gaps = {}, {}
+        for points, dx, dy in edges:
+            for x, y in points:
+                if im[y, x, 3] < 160 or not near[y, x]:
+                    continue
+                if figure[y - top, x - left]:
+                    proof = divider_witness(source, keyed, registered, x, y, dx, dy, 12)
+                    if proof is not None:
+                        detached[(x, y)] = proof
+                elif line[y, x] and figure[y + 3 * dy - top, x + 3 * dx - left]:
+                    # The old four-pixel veto also caught an already-masked line
+                    # followed by two physically clear rows and intact ink.
+                    proof = divider_witness(source, keyed, registered, x, y, dx, dy, 20)
+                    if proof is not None:
+                        gaps[(x, y)] = proof
+        if detached:
+            support = (im[cell][..., 3] > 0) & (~line[cell] | figure)
+            labels, _ = ndimage.label(support, structure=np.ones((3, 3)))
+            counts = np.bincount(labels.ravel())
+            proposed = {}
+            for (x, y), proof in detached.items():
+                label = labels[y - top, x - left]
+                proposed.setdefault(label, []).append(proof)
+            for label, proof in proposed.items():
+                if label and len(proof) == counts[label]:
+                    components.append({'role': role, 'kind': 'detached', 'size': len(proof), 'pixels': proof})
+        if gaps:
+            components.append({'role': role, 'kind': 'transparent-gap', 'size': len(gaps), 'pixels': list(gaps.values())})
+
+    for component in components:
+        for pixel in component['pixels']:
+            x, y = pixel['xy']
+            cleaned[y, x, 3] = 0
+    if components and registered_cells(cleaned)[0] != cells:
+        raise ValueError('Divider cleanup changed registered frame boundaries')
+    return cleaned, components
+
+
 def frame_fits(figure, rgba, inset=False):
     # One fully clear outer pixel is a real gap. The legacy two-pixel
     # margin flags art that is intact in the second pixel.
@@ -436,15 +528,31 @@ def main():
         parser.error('Choose one review mode.')
     directory = args.directory.resolve()
     report_path = directory / 'report.json'
-    report_path.unlink(missing_ok=True)
     spec = json.loads((directory / 'spec.json').read_text())
     inset = spec.get('_offlineArtLayout') == 'inset-layout-v1'
     pose_delivery = spec.get('_offlinePoseDelivery')
     if pose_delivery not in (None, POSE_DELIVERY_Q95):
         parser.error(f'Unknown offline pose delivery version: {pose_delivery}')
+    sheet_path = directory / 'sheet.png'
+    request = directory / DIVIDER_REQUEST
+    divider = None
+    if request.exists():
+        if not (args.sprite_review and inset) or any((directory / name).exists() for name in (
+            'sprite-prepared.json', 'sprite-read.json', 'sprite-read-inflight.json',
+            'review.json', 'checkpoint.json', 'thrall-code-evidence.json',
+        )):
+            parser.error('Divider proof requires a fresh inset sprite review')
+        native_bytes = sheet_path.read_bytes()
+        source_hash = sha256(native_bytes).hexdigest()
+        request_bytes = request.read_bytes()
+        if json.loads(request_bytes) != {'policy': DIVIDER_POLICY, 'sheet_sha256': source_hash}:
+            parser.error('Divider proof request does not match the native sheet')
+        divider = {'policy': DIVIDER_POLICY, 'sheet_sha256': source_hash,
+                   'request_sha256': sha256(request_bytes).hexdigest()}
+    report_path.unlink(missing_ok=True)
     try:
         splash, splash_alpha = source_image(directory / 'splash.png')
-        sheet, sheet_alpha = sheet_image(directory / 'sheet.png')
+        sheet, sheet_alpha = sheet_image(sheet_path)
     except ValueError as error:
         if args.sprite_review:
             parser.exit(os.EX_DATAERR, f'{error}\n')
@@ -458,6 +566,13 @@ def main():
     try:
         cleaned_sheet, repair = clean_outer_guides(sheet)
         cleaned_sheet, inner_fringe = clean_inner_fringe(cleaned_sheet)
+        if divider is not None:
+            if 'magenta_key' not in sheet_alpha or digest(sheet_path) != divider['sheet_sha256']:
+                raise ValueError('Divider proof needs the exact opaque native magenta sheet')
+            with Image.open(BytesIO(native_bytes)) as image:
+                source = np.asarray(image.convert('RGBA'))
+            cleaned_sheet, components = clean_divider_blends(source, sheet, cleaned_sheet)
+            divider.update(removed_pixels=sum(component['size'] for component in components), components=components)
     except ValueError as error:
         if args.sprite_review:
             parser.exit(os.EX_DATAERR, f'{error}\n')
@@ -490,6 +605,8 @@ def main():
         report['pose_delivery'] = pose_delivery
     if inset:
         report['art_layout'] = spec['_offlineArtLayout']
+    if divider is not None:
+        report['divider_blend'] = divider
     report['alpha'] = {'splash': splash_alpha, 'sheet': sheet_alpha}
     report['outer_guides'] = repair
     report['inner_guide_fringe_pixels'] = inner_fringe
