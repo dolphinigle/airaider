@@ -3,6 +3,7 @@
 
 import argparse
 import json
+import shutil
 from pathlib import Path
 import sys
 
@@ -11,7 +12,7 @@ import pilot
 SCRIPT = Path(__file__).resolve()
 CASES = SCRIPT.with_name('pilot-followup-looks.json')
 FIRST = pilot.RUN
-RUN = FIRST.with_name('first-attempt-pilot-v2')
+RUN = FIRST.with_name('first-attempt-pilot-v2-r2')
 PLAN = RUN / 'plan.json'
 GEAR_RENDER = pilot.HERE / 'raw/thrall-gear-v4/index.json'
 GEAR_SHA = '9513cb9058ee65352ef8cdc912ad529c98acf9ae20ab39141c6b909affd80a80'
@@ -91,6 +92,32 @@ def prepare(kind, key, rendered):
     return {'inputs': inputs, 'words': {role: rendered[role]['gearWords'] for role in pilot.ROLES}}
 
 
+def freeze_receipt_fixtures():
+    raw = pilot.HERE / 'raw'
+    cropped = raw / 'combined-review-v5'
+    names = [cropped / variant / 'sprite-review-prompt.txt' for variant in (
+             'merc-normal', 'merc-standing', 'thrall-normal', 'thrall-standing')]
+    lightning = FIRST / 'merc/catkin-man/lightning-magic-4'
+    receipt = read(lightning / 'sprite-read.json')
+    names.extend(lightning / name for name in (*receipt['sources'], *receipt['sha256'], *receipt['images'],
+                 'sprite-read.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt'))
+    names.append(FIRST / 'merc/orc-man/weapon-and-shield-4/sprite-read.json')
+    westerner = FIRST / 'thrall/westerner-man/thrall-melee-2'
+    names.extend(westerner / name for name in (*pilot.trial.PREPARED, 'prepared.json',
+                 'sprite-read.json', 'sprite-cut-report.json'))
+    record = {}
+    for source in names:
+        name = str(source.relative_to(pilot.REPO))
+        sha = digest(source)
+        target = pilot.RUNTIME / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
+        if digest(target) != sha:
+            raise ValueError(f'Archived fixture changed during copy: {name}')
+        record[name] = sha
+    return record
+
+
 def capture():
     candidates = roster()
     pilot.stopped_units()
@@ -100,11 +127,13 @@ def capture():
         'thrall': {row['id']: row for row in read(GEAR_RENDER)},
     }
     files = pilot.freeze()
+    fixtures = freeze_receipt_fixtures()
     looks = {kind: {row['id']: prepare(kind, row['id'], rendered[kind][row['id']]) for row in rows}
              for kind, rows in candidates.items()}
     plan = {'at': pilot.trial.timestamp(), 'source_sha256': files, 'looks': looks,
             'publication_sha256': {str(path): files[str(path)] for path in pilot.publication_code()},
             'initial_evidence': evidence(), 'review_format': FORMAT, 'thrall_profile': PROFILE,
+            'receipt_fixtures_sha256': fixtures,
             'maximum_image_calls': 8, 'maximum_luna_reads': 4}
     once(PLAN, plan)
     print(digest(PLAN), flush=True)
@@ -114,6 +143,7 @@ def check_plan(expected):
     plan = read(PLAN)
     if (digest(PLAN) != expected or plan['initial_evidence'] != evidence()
             or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
+            or hashes(pilot.RUNTIME, plan['receipt_fixtures_sha256']) != plan['receipt_fixtures_sha256']
             or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']
             or plan['review_format'] != FORMAT or plan['thrall_profile'] != PROFILE
             or (plan['maximum_image_calls'], plan['maximum_luna_reads']) != (8, 4)):
