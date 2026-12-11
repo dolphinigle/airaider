@@ -105,6 +105,8 @@ Benches and golden checks are slow (E-0199: `bench --quick` is ~2 min, `--full` 
 
 ## Art rules (designer)
 
+**Splash staging varies (D-1254).** Merc and thrall splashes may show mid-work or mid-attack moments alongside quieter poses. Relevant compact scenery is allowed, such as a smith striking metal at an anvil with swords racked behind. Keep the full figure and face readable, the vignette within its splash region, and transparent space around it. Apply this sporadically with different action phases and compositions across groups. Splash staging does not change sprite-sheet rules or add scenery to sprite cells. Table edits preserve existing images and frozen inputs and never enqueue regeneration.
+
 When the designer selects art from a live playthrough for the shared game, preserve the exact selected art and spec as an additional compatible option, keep the original sources, and add its written look/concept to `v6/tools/merc-looks/looks.json` and `v5/src/unitart/data/pools.json` for future inspiration (D-1103 point 1369). Keep existing options.
 Unit art is hot but SFW: adults only, never childlike or petite; a bulge is fine; torn clothes only in the hurt pose, and hurt poses are sexy-SFW (men's tops burst open, women's rips stay off the bust and hips). No furry women (cat, wolf and dragon girls are human-skinned with ears, tails or horns); catkin and wolfkin men are furry, dragonkin men scaled. Hotness over variety. The game ships on Steam: keep art at full resolution. Detail: `experiments/E-0041-…/prompt.mjs`, `units.mjs` and README.
 

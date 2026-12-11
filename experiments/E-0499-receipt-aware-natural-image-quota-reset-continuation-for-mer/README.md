@@ -5,7 +5,7 @@ date: 2026-12-11
 status: running
 type: lab
 question: Can the approved remaining image queues continue after a verified natural daily reset without duplicating any draw or expanding their scope?
-verdict: Thirteen offline guards passed; quota handshake timeout diagnosed with 71 percent remaining and same-window continuation rearmed
+verdict: Continuation published fourteen looks; all outputs retained and queue held for the designer's no-regeneration table revision
 decisions: []
 commit: 80fd360d0
 ---
@@ -36,6 +36,10 @@ A matching user-systemd preflight at 10:42:55 UTC verified 71% remaining and ord
 
 Thirteen zero-provider tests passed, including slow/fragmented quota reads, distinct meter failures, zero-attempt rearm proof, refusal proof, source preservation, reset boundaries, both inventory versions, periodic checkpoints and media-first publication. The original frozen-renderer preparation smoke test remains valid. The bounded approved continuation is rearmed; actual image progress is reported from its receipts. This changes no art instructions, expands no cohort and spends no API key or reset credit.
 
+## Current hold
+
+The V2 first window ended at12:00:27 UTC on December11 with55 claimed looks:14 published,39 sprite holds, one source pair awaiting its first review and one explicit provider moderation hold. It retained108 native images from109 requests and31 combined review receipts.1691 IDs remain untouched with absent source directories and zero installed overlap. The later D-1254/E-0501 table-only revision leaves the service stopped with its existing durable stop marker and no next timer. Exact terminal/publication hashes and per-ID exceptions are curated in merc-handover.md. No image or vision call was made during the hold audit.
+
 ## Next
 
-Observe the scheduled first ordinary probe, retain continuation lineage and terminal summaries, and verify actual media-first publication. Provider generation and publication remain pending; no new images were generated while preparing or testing the controller.
+Keep current art and frozen evidence. Any later authorized first-attempt continuation needs a fresh capture of the1691 untouched IDs and the reviewed revised table; table changes alone never restart production or redraw existing art.
