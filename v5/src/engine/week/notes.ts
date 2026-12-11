@@ -24,6 +24,7 @@ import { needName } from '../data/content';
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, built: 78, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, loan: 18, patient: 16,
+  escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
   taste: 63, enjoy: 52, stall: 58, // D-1103 point 1294: a good new at the Market, just under a skill up // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
   // building with the big news (was 45, raised's now); point 769: a relationship notice low (tie)
@@ -37,7 +38,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   win: 'quest', loss: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
-  newcomer: 'company', left: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
+  newcomer: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
   built: 'base', stall: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
@@ -79,6 +80,11 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   }
   for (const f of s.roster.fallen.filter(x => x.week === s.week && (x.cause === 'hunger' || x.cause === 'thirst'))) { // D-1121: a sold unit's card is not a leave
     raw.push({ kind: 'left', why: `saw ${f.name} leave the company`, who: all });
+  }
+  // D-1103 point 1394 (the designer: "add new comment option: commenting on an successfu captive escape (ie they escaped)"): a captive or
+  // thrall whose escape was not stopped (D-1127), spoken of by a merc
+  for (const f of s.roster.fallen.filter(x => x.week === s.week && x.cause === 'escaped')) {
+    raw.push({ kind: 'escaped', why: `saw ${f.name}, a ${f.was === 'thrall' ? 'thrall' : 'captive'}, escape and get away for good`, who: all });
   }
   for (const m of mercs) {
     const x = r.xp?.[m.id], bar = xpBar(m), up = (r.skillUps ?? []).find(u => u.unit === m.id), hurt = m.injuries.find(i => i.week === s.week);
