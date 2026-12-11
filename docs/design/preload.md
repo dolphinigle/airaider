@@ -29,6 +29,7 @@
 
 - An AI answer may set game facts only on content the player has not been shown: a prepared quest, a prepared recruit. Once it is shown (the week adopted, the ticket revealed), a late answer writes names and text only; the engine's own picks stand as the facts.
 - Leaving the report waits a short time (the End week spinner's pattern, a few seconds, one number) for the prepared quests' answers; after that the board opens with whatever has landed, facts frozen.
+- Meet waits the same way (D-1103 point 1376): a ticket whose hidden recruit's card or abilities call is still out waits up to `PREP_WAIT_MS` (the top bar's spinner), then opens (`revealPending`, `revealNow` in App.tsx), so a Prestige or Inn recruit opens named, its abilities named too.
 - So the board's odds, a check's skill and a recruit's skills never move in front of the player.
 
 ### 3. A ticket's recruit exists before the click

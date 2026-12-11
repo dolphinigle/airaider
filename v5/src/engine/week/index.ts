@@ -42,7 +42,7 @@ import { epithetWeek } from '../names/epithets';
 const ROOM_SCREEN: Partial<Record<ScreenName, string[]>> = { dorm: ['Dormitory'], cells: [PENS], market: ['Market'], training: [TRAINING], contracts: [OFFICE, BROKER], pens: [PIT] };
 
 export { weekPlan } from './plan';
-export { prepPending, reportPending } from './prep';
+export { prepPending, reportPending, revealPending } from './prep';
 export type { PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan } from './plan';
 
 export interface WeekPreview {

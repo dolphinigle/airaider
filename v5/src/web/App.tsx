@@ -8,7 +8,7 @@ import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
-import { aiRequests, atHome, questLocation, choices, eventBanner, newGame, prepPending, reportPending, step } from '../engine/index';
+import { aiRequests, atHome, questLocation, choices, eventBanner, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
@@ -186,13 +186,30 @@ export function App() {
       if (again) sendNow(again);
     }, 150);
   }, [ai, sendNow]);
+  // D-1103 point 1376 (the designer, of tickets waiting for their card: "is fine"; the preload rule, D-0720): Meet waits for the hidden
+  // recruit's card and abilities calls, at most PREP_WAIT_MS, then opens; with the AI off, or both back, nothing waits
+  const revealNow = useCallback((c: Choice) => {
+    const g = gameRef.current, t = String((c.cmd as { ticket?: string }).ticket ?? '');
+    if (!g || !ai.enabled || ai.mode === 'off' || !revealPending(g, t)) { sendNow(c); return; }
+    if (waiting.current) return;
+    waiting.current = true; setAiWait(true);
+    const until = Date.now() + PREP_WAIT_MS;
+    const tick = setInterval(() => {
+      const now = gameRef.current;
+      if (now && revealPending(now, t) && Date.now() < until) return;
+      clearInterval(tick); waiting.current = false; setAiWait(false);
+      const again = now ? choices(now).find(x => x.cmd.t === 'reveal' && (x.cmd as { ticket?: string }).ticket === t) : undefined; // the ticket still there
+      if (again) sendNow(again);
+    }, 150);
+  }, [ai, sendNow]);
   // D-0628: End week asks first; the popup's Confirm ends it as above, Back closes it
   const [asking, setAsking] = useState<Choice | null>(null);
   const send = useCallback((c: Choice) => {
     if (c.cmd.t === 'endWeek') setAsking(c);
     else if (c.cmd.t === 'continue' && gameRef.current?.phase === 'report') continueNow(c);
+    else if (c.cmd.t === 'reveal') revealNow(c);
     else sendNow(c);
-  }, [sendNow, continueNow]);
+  }, [sendNow, continueNow, revealNow]);
   const closeAsk = useCallback(() => setAsking(null), []);
   // D-1200's beats now play after the quest (D-1103 point 919): End week marks the state it leaves and the week turns at once; the
   // hold shows the beats when the player is back on it

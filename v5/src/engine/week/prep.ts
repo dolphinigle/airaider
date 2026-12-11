@@ -73,6 +73,13 @@ export function adoptPrep(s: GameState, p: PrepWeek, ev: GameEvent[]): void {
 /** Read helper (the run's Skip waits on it, D-1101 point 2): the end-of-week report's AI call not answered yet (0 or 1). */
 export const reportPending = (s: GameState): number => (s.report ? s.ai.requests.filter(r => r.kind === 'report' && r.ref === String(s.report!.week)).length : 0);
 
+/** Read helper (the GUI's wait on Meet, D-1103 point 1376, the preload rule D-0720): the AI calls of the recruits hidden in these tickets
+ *  ('all': every Unknown) not answered yet, its card (recruit) and then its abilities, so a ticket opens on a finished recruit. */
+export const revealPending = (s: GameState, ticket: string): number => {
+  const h = s.roster.hidden ?? {}, ids = new Set((ticket === 'all' ? Object.keys(h) : [ticket]).map(t => h[t]?.id).filter(Boolean));
+  return ids.size ? s.ai.requests.filter(r => (r.kind === 'recruit' || r.kind === 'abilities') && ids.has(r.ref)).length : 0;
+};
+
 /** Read helper (the GUI's wait on leaving the report): the next paper's comments and this week's earned title (the cards are dealt, E-0470). */
 export const prepPending = (s: GameState): number =>
   s.ai.requests.filter(r => r.kind === 'report' && (r.epithet || r.speakers.some(x => x.paper))).length;
