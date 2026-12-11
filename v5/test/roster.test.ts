@@ -6,7 +6,7 @@ import { choices, newGame, P, step } from '../src/engine';
 import {
   artKey, attrTenths, effLevel, skillXpNeed, captivePrice, marketSale, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMerc, newTicket, sellables, sellThing,
   attackOf, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, rollBattleSkill, rollCombat, skillLevel, styleOf, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
-  dealtStar, injuryCap, injuryFee, landingKinds, newInjury, stackedStar,
+  dealtStar, injuryCap, injuryFee, laidUp, newInjury,
 } from '../src/engine/roster';
 import { fightMerc } from '../src/engine/fight';
 import { seedRng } from '../src/engine/rng';
@@ -219,7 +219,7 @@ describe('mercs.md checklist: rolling a merc', () => {
     const m = { ...ms[0]!, traits: [] as Merc['traits'] };
     expect(attrTenths(m, 'STR')).toBe(m.attrs.STR);
     const hurt = { ...m, injuries: [{ kind: 'arm' as const, star: 1, name: 'Broken Arm', attr: 'STR' as const, week: 1 }] };
-    expect(attrTenths(hurt, 'STR')).toBe(Math.max(Math.min(m.attrs.STR, 50), m.attrs.STR - 10)); // D-1112: −1 a star, never under 5.0
+    expect(attrTenths(hurt, 'STR')).toBe(Math.max(Math.min(m.attrs.STR, 50), m.attrs.STR - 20)); // D-1112, D-1103 point 1414: −1 a half star (−2 a star), never under 5.0
   });
   it('M12/M13: one race, gender, background; 1–3 personality, never both ends; backgrounds shift no attribute', () => {
     for (const m of ms) {
@@ -238,19 +238,17 @@ describe('mercs.md checklist: rolling a merc', () => {
 });
 
 describe('mercs.md checklist: injuries, dismissal, thralls', () => {
-  it('M14 (D-1112, point 1292): a down lands on a random kind; a held kind stacks to the lowest star worth both; three held, it always stacks; nobody dies', () => {
+  it('M14 (D-1112, D-1103 point 1422): a down adds a new injury of a random kind at its star, never stacking; at three the unit is laid up and takes no more; nobody dies', () => {
     const s = game(), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
-    for (let i = 0; i < 12; i++) expect(injure(s, m.id, 1.5, ev)).toMatch(/★$/);
+    for (let i = 0; i < 3; i++) expect(injure(s, m.id, 1.5, ev)).toMatch(/★$/);
+    expect(m.injuries.map(i => i.star)).toEqual([1.5, 1.5, 1.5]); // no star rises
+    for (const inj of m.injuries) expect(INJURY_KINDS[inj.kind].names[Math.round((inj.star - 1) * 2)]).toContain(inj.name); // point 1300: one of its star's names
+    expect(laidUp(m)).toBe(true);
+    expect(ev.at(-1)!.text).toMatch(/laid up/);
+    expect(injure(s, m.id, 3, ev)).toBe(''); // laid up: no fourth
+    expect(m.injuries).toHaveLength(P.roster.maxInjuries);
     expect(s.roster.mercs.find(x => x.id === m.id)).toBe(m);
-    expect(m.injuries.length).toBeLessThanOrEqual(P.roster.maxInjuries);
-    expect(new Set(m.injuries.map(i => i.kind)).size).toBe(m.injuries.length);
-    for (const inj of m.injuries) expect(INJURY_KINDS[inj.kind].names[Math.round((inj.star - 1) * 2)]).toContain(inj.name); // point 1300: one of its star's names (half stars their own)
-    expect(m.injuries.reduce((a, i) => a + i.star, 0)).toBeGreaterThan(1.5 * m.injuries.length); // twelve downs: some stacked
-    const full = { ...m, injuries: [newInjury('arm', 1, 1), newInjury('leg', 2, 1), newInjury('head', 5, 1)] };
-    expect(landingKinds(full).sort()).toEqual(['arm', 'head', 'leg']);
-    expect([stackedStar(2, 1), stackedStar(1, 3), stackedStar(1.5, 1), stackedStar(3, 3), stackedStar(5, 5)]).toEqual([2.5, 3.5, 2, 4, 5]); // fees 74+20, 20+280, 38+20, 280+280
-    for (const a of [1, 2, 3.5]) for (const b of [1, 2.5, 4]) { const x = stackedStar(a, b); expect(injuryFee(x)).toBeGreaterThanOrEqual(Math.min(injuryFee(5), injuryFee(a) + injuryFee(b))); if (x > 1) expect(injuryFee(x - 0.5)).toBeLessThan(injuryFee(a) + injuryFee(b)); }
-    expect(attrTenths({ ...m, injuries: [newInjury('arm', 3, 1)] }, 'STR')).toBe(Math.max(Math.min(attrTenths({ ...m, injuries: [] }, 'STR'), 50), attrTenths({ ...m, injuries: [] }, 'STR') - 30));
+    expect(attrTenths({ ...m, injuries: [newInjury('arm', 3, 1)] }, 'STR')).toBe(Math.max(Math.min(attrTenths({ ...m, injuries: [] }, 'STR'), 50), attrTenths({ ...m, injuries: [] }, 'STR') - 60)); // point 1414: −1 a half star
   });
   it('D-1112: a down deals the highest star whose fee fits the difficulty\'s cap of the whole reward (1★ when none fits)', () => {
     expect(P.roster.injuryFee).toHaveLength(9);

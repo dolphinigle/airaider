@@ -94,7 +94,7 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     expect(c.level).toMatch(/^Lv \d+(\.\d)? \(works at Lv [\d.]+ with [A-Z]{3} \d+\.\d(, INT \d+\.\d)?\)$/); // D-0457: attributes with one decimal // D-0334: INT's 1% on a non-battle skill
   });
 
-  it('15. D-1112: a merc with three injuries goes down, stacks one, and fights on', () => {
+  it('15. D-1112, D-1103 point 1422: a merc with three injuries goes down, takes no more (no star rises), and fights on', () => {
     const { s, a } = run2(42);
     const m = s.roster.mercs.find(x => x.id === a)!;
     m.injuries = [{ kind: 'arm' as const, star: 1, name: 'x1', attr: 'STR' as const, week: 1 }, { kind: 'leg' as const, star: 1, name: 'x2', attr: 'DEX' as const, week: 1 }, { kind: 'chest' as const, star: 1, name: 'x3', attr: 'CON' as const, week: 1 }];
@@ -102,7 +102,7 @@ describe('injuries and HP in a run (quests.md "Injuries and healing")', () => {
     advanceRun(s, []);
     expect(s.roster.mercs.some(x => x.id === a)).toBe(true);
     expect(m.injuries).toHaveLength(3);
-    expect(m.injuries.map(i => i.star).sort()).toEqual([1, 1, dealtStar(s.quest.run!.quest) + 1].sort());
+    expect(m.injuries.map(i => i.star)).toEqual([1, 1, 1]);
     advanceRun(s, []);
     expect(fight.inputs[1]!.mercs.map(x => x.id)).toContain(a);
   });

@@ -67,7 +67,7 @@ describe('D-0457: shifts, the relic and the formulas', () => {
     expect(attrTenths(m, 'CON')).toBe(123);
     m.injuries.push({ kind: 'chest' as const, star: 2.5, name: 'Cracked Ribs', attr: 'CON' as const, week: 1 });
     expect(attrTenths(m, 'CON')).toBe(123 + 2.5 * P.roster.injuryAttrTenths);
-    expect(P.roster.injuryAttrTenths).toBe(-10); // D-1112: −1 a star
+    expect(P.roster.injuryAttrTenths).toBe(-20); // D-1103 point 1414: −1 a half star (D-1112's −1 a star)
   });
   it('D-1237: an attribute mod and a skill mod each add 0.5 a star (5 tenths), with no cap', () => {
     const m = newGame({ seed: 4 }).roster.mercs[0]!;

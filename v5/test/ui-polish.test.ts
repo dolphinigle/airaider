@@ -2,6 +2,7 @@
 // next step and the Forge notice are gone); the slot guide says what is true now; the second bed
 // counts after the first; a Patient's assign says it rests in a bed.
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { readFileSync, readdirSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { choices, newGame, step } from '../src/engine';
@@ -52,7 +53,7 @@ describe('no record id reaches the player (ui-language.md: plain words)', () => 
     }
     for (const b of Object.keys(BUILDINGS)) expect(BUILDINGS[b]!.base.text ?? '', b).not.toMatch(ID);
   });
-  it('every text-UI screen of a rich state and of played games, every building card and the slot guide', () => {
+  playIt('every text-UI screen of a rich state and of played games, every building card and the slot guide', () => {
     const states = [rich(), play(3, 12), play(5, 30)];
     for (const s of states) {
       for (const t of allScreens(s)) expect(t.match(ID)?.[0] ?? null, t.split('\n')[1]).toBeNull();

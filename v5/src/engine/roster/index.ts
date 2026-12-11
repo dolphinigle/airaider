@@ -46,7 +46,7 @@ import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit, applyL
 import { dispositionOf, fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
-import { injuryFee, injuryLabel, injuryStarText, injuryTenths, landInjury } from './injury';
+import { injuryFee, injuryLabel, injuryStarText, injuryTenths, landInjury, laidUp } from './injury';
 import { marketMult } from '../calendar';
 import { RARITY, lootTable, tierOdds } from '../loot/table';
 import { applyToPens, toPensChoices } from './convert';
@@ -54,7 +54,7 @@ import { rollOrientation } from '../relations';
 import { PENS, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
 import { FACTION } from '../data/factions';
 import { staffOf, wpCtx } from '../base/wp'; // D-1103 point 1251: the Inn's tickets by worker
-import { CAPTIVE_MARKET, EXACT_NODE, KIN_NODE, SHARP_NODE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
+import { CAPTIVE_MARKET, jobOf, EXACT_NODE, KIN_NODE, SHARP_NODE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
 
 export function newRoster(): RosterState {
   return { mercs: [], thralls: [], pens: [], tickets: [], met: [], relics: [], fallen: [] };
@@ -70,7 +70,7 @@ export function newRoster(): RosterState {
 export function attrTenths(m: Merc, a: Attr, relic = true): number {
   let v = m.attrs[a];
   for (const t of m.traits) v += (t.kind === 'race' ? RACE_ATTRS[t.name as Race]?.[a] : TRAIT_ATTRS[t.name]?.[a]) ?? 0;
-  // D-1112: −1 a star of each injury on it, never pushing it under the attribute floor (5.0)
+  // D-1112, D-1103 point 1414: −1 a half star of each injury on it (−2 a star), never pushing it under the attribute floor (5.0)
   const hurt = m.injuries.reduce((x, i) => x + (i.attr === a ? injuryTenths(i) : 0), 0);
   if (hurt) v = Math.max(Math.min(v, P.roster.attrRange[0]), v + hurt);
   // D-1109 (Foe Archetypes 5b, points 109, 120): a passive mod on its attack, +1 to its attribute (10 tenths)
@@ -1466,15 +1466,32 @@ export function weeklyXp(s: GameState, work: WorkLine[], questRan: boolean, ev: 
 }
 
 /**
+ * D-1103 point 1422: a unit just laid up (its third injury) leaves every Job but a Patient bed, its lessons and the planned squad; with a
+ * free Patient bed in the Infirmary it takes it (it heals the worst injury first).
+ */
+function layUp(s: GameState, m: Merc): void {
+  for (const b of Object.values(s.base.buildings)) b.jobs.forEach((j, k) => { if (JOBS[b.name]?.[k]?.kind !== 'patient') j.workers = j.workers.filter(w => w !== m.id); });
+  dropLessons(s, m.id);
+  s.quest.plan.squad = s.quest.plan.squad.filter(u => u !== m.id);
+  const inf = s.base.buildings.Infirmary, k = (JOBS.Infirmary ?? []).findIndex(j => j.kind === 'patient');
+  if (inf && k >= 0 && !jobOf(s, m.id)) {
+    const slots = activeSlots(activeNodes(s, inf), k, 'Infirmary');
+    if (inf.jobs[k] && inf.jobs[k]!.workers.length < slots) inf.jobs[k]!.workers.push(m.id);
+  }
+}
+
+/**
  * D-1112: a merc reaches 0 HP in a fight and takes a down of `star` (the quest's dealtStar), rolled from s.rng (injury.ts landInjury: a
  * random kind; a held kind stacks to the lowest star worth both, point 1292). No death (D-0305's 4th injury no longer kills). Returns the injury's label.
  */
 export function injure(s: GameState, id: string, star: number, ev: GameEvent[]): string {
   const m = findUnit(s, id);
   if (!m) return '';
-  const { injury: i, from } = landInjury(s.rng, m, star, s.week), label = injuryLabel(i), fee = injuryFee(i.star);
-  const what = from == null ? `${label}` : `${i.name} ${injuryStarText(from)} → ${injuryStarText(i.star)}`;
-  ev.push({ t: 'injury', unit: id, injury: label, text: `${m.name} is injured: ${what} (${i.attr} ${signedTenths(injuryTenths(i))}; treatment ${fee} gold; ${m.injuries.length}/${P.roster.maxInjuries}).` });
+  const got = landInjury(s.rng, m, star, s.week);
+  if (!got) return ''; // D-1103 point 1422: laid up already, it takes no more
+  const i = got.injury, label = injuryLabel(i), fee = injuryFee(i.star), up = laidUp(m);
+  ev.push({ t: 'injury', unit: id, injury: label, text: `${m.name} is injured: ${label} (${i.attr} ${signedTenths(injuryTenths(i))}; treatment ${fee} gold; ${m.injuries.length}/${P.roster.maxInjuries})${up ? `: laid up, it works no Job until the Infirmary heals one` : ''}.` });
+  if (up) layUp(s, m);
   return label;
 }
 

@@ -639,7 +639,7 @@ export const P = {
     markChance: 0.4,         // D-0298
     personalityCount: [25, 50, 25], // D-0298 sketch: 1 / 2 / 3
     moodChance: 0.3,         // sketch: chance of one mood trait
-    injuryAttrTenths: -10,   // D-1112: −1 to its attribute a star (−½ a half star); D-0457: in tenths
+    injuryAttrTenths: -20,   // D-1103 point 1414 (the designer: "-1 attribute per HALF star. so at 5* ihnjury its -10"): −2 to its attribute a star, −1 a half star (D-1112's −1 a star); D-0457: in tenths
     maxInjuries: 3,          // D-0305, D-1112: a merc carries up to 3; a down past them lands on a held one (no death)
     // D-1112 (the designer: "the healing price goes up not linearly (but derived from the core wp table)"): an injury's fee (its value,
     // what a Patient bed charges, a healing potion's value) by its star, 1★ to 5★ in half stars: the weekly quest's injury cap at

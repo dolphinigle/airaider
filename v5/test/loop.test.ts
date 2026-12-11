@@ -6,6 +6,7 @@ import { forCmd, forPick } from './board';
 import { traitMoraleOf } from '../src/engine/base/week';
 import { unmetPenaltyOf } from '../src/engine/base/week';
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { bedsInfirmary, hardGame, openBeds } from './unlock-helpers';
 import { buildBuy, choices, newGame, P, step } from '../src/engine';
 import { applyBaseCommand, makeBuilding } from '../src/engine/base';
@@ -39,7 +40,7 @@ function staffed(seed = 7): GameState {
 }
 
 describe('loop.md checklist: the week', () => {
-  it('L2, L24: every week\'s board is easy, medium, then the hard and the nightmare the War Room has opened; the phase is always one of the path\'s, with no end', () => {
+  playIt('L2, L24: every week\'s board is easy, medium, then the hard and the nightmare the War Room has opened; the phase is always one of the path\'s, with no end', () => {
     let s = newGame({ seed: 3 }), guard = 0;
     while (s.week <= 20 && guard++ < 3000) {
       expect(['plan', 'run', 'reward', 'report']).toContain(s.phase);

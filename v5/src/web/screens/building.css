@@ -198,3 +198,7 @@
 .bs-mix:disabled:not(.locked):not(.on) { cursor: default; }
 .bs-mixc { display: inline-grid; place-items: center; width: 22px; height: 22px; border-radius: 5px; font-weight: 700; font-size: 13px; color: #111; }
 .bs-mixc.e { background: #7cc576; } .bs-mixc.m { background: #e8c15a; } .bs-mixc.h { background: #e07a5a; } .bs-mixc.n { background: #b48ce0; }
+
+/* D-1103 point 1421: a toggle's goods, each a small link to its card beside the switch */
+.bs-tw { display: inline-flex; align-items: center; gap: 2px; }
+.bs-tgood { padding: 0 5px; font-size: 13px; line-height: 18px; border-color: transparent; color: var(--ink-2, var(--ink)); }

@@ -366,14 +366,14 @@ describe('E-0042 playtest round 6 fixes', () => {
     expect(v.have).toBeLessThan(v.need);
   });
 
-  it('D-1112: the Add choice says what a down would cost the merc: a new injury at the dealt star, or a held one stacked', () => {
+  it('D-1112, D-1103 point 1422: the Add choice says what a down would cost the merc: a new injury at the dealt star, and the third lays it up', () => {
     let s = toBoard(newGame({ seed: 4 }));
     const m = s.roster.mercs[0]!, q = s.quest.board[0]!;
     s = step(s, { t: 'selectQuest', quest: q.id } as never).state;
     const add = () => choices(s).find(c => c.cmd.t === 'squad' && (c.cmd as { unit?: string }).unit === m.id && (c.cmd as { op?: string }).op === 'add')!;
-    expect(add().label).toContain(`a down: ${injuryStarText(dealtStar(q))} new`);
-    s.roster.mercs[0]!.injuries.push(newInjury('arm', 1, 1));
-    expect(add().label).toMatch(/Pulled Muscle 1★ → \d½?★ \(1 in 5\)/);
+    expect(add().label).toContain(`a down: ${injuryStarText(dealtStar(q))} (1 of 3)`);
+    s.roster.mercs[0]!.injuries.push(newInjury('arm', 1, 1), newInjury('leg', 1, 1));
+    expect(add().label).toContain(`a down: ${injuryStarText(dealtStar(q))} (3 of 3: it lays it up)`);
   });
 });
 

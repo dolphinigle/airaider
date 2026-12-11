@@ -24,7 +24,7 @@
 import { P } from '../params';
 import { ALL_SKILLS, JOBS, type SkillName } from '../data';
 import type { BaseCommand, Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
-import { CONVERT_ING, OBEDIENCE, baseLevel, convertForecast, convertProgress, convertShort, convertText, convertTrainer, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
+import { CONVERT_ING, OBEDIENCE, baseLevel, laidUp, convertForecast, convertProgress, convertShort, convertText, convertTrainer, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
 import { manpowerWarn } from './manpower';
 import { thrallRequest } from '../text';
 import { err, findUnit, idNum, info, round1 } from '../util';
@@ -94,7 +94,7 @@ export const paceRule = (): string => `Each lesson gives ${P.training.xpPerWp} s
 
 /** Who may be a building's trainee: the Training Ground's mercs (not a Trainer, not locked); the Pit's captives in the pens and the thralls. */
 export function studentsOf(s: GameState, building: string = TRAINING): Merc[] {
-  const ok = (m: Merc): boolean => !isTrainer(s, m.id);
+  const ok = (m: Merc): boolean => !isTrainer(s, m.id) && !laidUp(m); // D-1103 point 1422: a laid-up unit takes no lesson
   return building === PIT ? [...(s.roster.pens ?? []), ...s.roster.thralls].filter(ok) : s.roster.mercs.filter(ok);
 }
 

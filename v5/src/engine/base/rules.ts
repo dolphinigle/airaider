@@ -5,7 +5,7 @@
 import { P, workW } from '../params';
 import { COMMON_SKILLS, JOBS, tierMaterials, type JobDef, type SkillName } from '../data';
 import type { BuildingState, GameState, Merc, Relic } from '../types';
-import { convertSkill, effLevel, hasTrait, maxHp, relicEffect, reliquaryE, teacherSkill } from '../roster';
+import { convertSkill, effLevel, hasTrait, laidUp, maxHp, relicEffect, reliquaryE, teacherSkill } from '../roster';
 import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
@@ -248,6 +248,7 @@ export function canWork(m: Merc, j: JobDef): boolean {
   if (j.who === 'merc' && m.thrall) return false;
   if (j.who === 'thrall' && !m.thrall) return false;
   if (j.kind === 'patient') return m.injuries.length > 0; // D-1103 point 1124: a thrall hurt on a quest takes a bed too (was mercs only)
+  if (laidUp(m)) return false; // D-1103 point 1422: three injuries, a Patient bed only
   if (j.kind === 'trainee') return true;
   return !j.skill || !!j.anyHand || (COMMON_SKILLS as readonly string[]).includes(j.skill) || !!m.skills[j.skill]; // D-0298: a common skill, anyone; D-0866: the Gladiator's Melee, any thrall (none: the unskilled floor)
 }

@@ -452,7 +452,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
     expect(seen).toBeGreaterThan(0);
   });
 
-  it('C26/C27 (D-1112): no injury kills, a down past three stacks; when every merc is out the quest ends as a wipe', () => {
+  it('C26/C27 (D-1112, D-1103 point 1422): no injury kills, a down past three adds none (laid up, no star rises); when every merc is out the quest ends as a wipe', () => {
     let s = inRun(12, 14);
     const id = s.quest.run!.squad[0]!;
     s.roster.mercs.find(m => m.id === id)!.injuries = (['arm', 'leg', 'chest'] as const).map((kind, i) => newInjury(kind, 1, i));
@@ -460,7 +460,7 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
     expect(s.quest.run!.result).toBe('wipe');
     const m = s.roster.mercs.find(x => x.id === id)!;
     expect(m.injuries).toHaveLength(3);
-    expect(Math.max(...m.injuries.map(i => i.star))).toBeGreaterThan(1);
+    expect(m.injuries.map(i => i.star)).toEqual([1, 1, 1]); // point 1422: nothing stacks
   });
 
   it('D-0561 item 11: a fight trains the class skill, or a no-skill merc\'s best skill at the fight\'s rate', () => {

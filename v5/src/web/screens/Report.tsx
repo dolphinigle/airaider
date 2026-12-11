@@ -16,7 +16,7 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, blueprintNews, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -159,7 +159,7 @@ function sceneOf(s: GameState, m: Merc, ready: Set<string>): Scene | null {
 function sceneOf1(s: GameState, m: Merc, ready: Set<string>): Scene | null {
   const r = s.report!, x = r.xp?.[m.id], w = r.work.find(l => l.unit === m.id), u = m.id;
   const hurt = m.injuries.find(i => i.week === r.week), up = (r.skillUps ?? []).find(k => k.unit === u);
-  if (hurt) return { kind: 'hurt', unit: u, act: 'hurt', text: `hurt: ${hurt.name}` };
+  if (hurt) return { kind: 'hurt', unit: u, act: 'hurt', text: `hurt: ${hurt.name}, ${hurt.attr} −${Math.abs(injuryTenths(hurt)) / 10}` }; // D-1103 point 1415: what it does
   if (x?.leveled) return { kind: 'level', unit: u, act: 'celebrate', text: `Lv ${x.leveled.from} → ${x.leveled.to}` };
   if (ready.has(u)) return { kind: 'level', unit: u, act: 'celebrate', text: 'can level up' };
   if (up) return { kind: 'skill', unit: u, act: 'celebrate', skill: up.skill, text: `${up.skill} ${up.from} → ${up.to}` };

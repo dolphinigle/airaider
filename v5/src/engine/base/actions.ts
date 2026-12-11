@@ -8,7 +8,7 @@ import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971)
 import { ALL_SKILLS, BUILDINGS, BUILDING_NAMES, DREADS, GENDERS, RACES, raceLabel, JOBS, NEEDS, RESEARCH, RESEARCH_NODES, parentsMet, type SkillName } from '../data';
 import type { BaseCommand, BuildingState, Choice, GameEvent, GameState, Merc, PrestigeEntry, Relic, Wp } from '../types';
 import { seedRng } from '../rng';
-import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, bestFit, swapNet, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
+import { INN_SEEK_NODE, KIN_BUILDINGS, injuryLabel, laidUp, worstInjury, gendersWord, kinOf, kinOpen, kinStrength, kinStrengths, PIT, effLevel, effLevelText, minStar, timesText, marketPrice, relicForLine, relicFor, relicsFor, bestFit, swapNet, sellables, valueText, huntHit, huntPossible, modsLine, orbBlock, relicLine, reliquaryE } from '../roster';
 import { allUnits, err, findUnit, hash, hashPick, idNum, info, round1, tally } from '../util';
 import { starText, themeRequest } from '../text';
 import { needFree } from '../events/read';
@@ -977,7 +977,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     case 'assign': {
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
       if (!b || !j || !m) return err(ev, 'No such Job or unit.');
-      if (!canWork(m, j)) return err(ev, `${m.name} can't work as ${j.name}.`); // D-0298, D-0299
+      if (!canWork(m, j)) return err(ev, laidUp(m) && j.kind !== 'patient' ? `${m.name} is laid up (${P.roster.maxInjuries} injuries): only a Patient bed in the Infirmary.` : `${m.name} can't work as ${j.name}.`); // D-0298, D-0299; D-1103 point 1422
       if ((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) return err(ev, `${m.name} is the trainee here: stop the lesson first (a Trainer's week is teaching).`); // D-0405
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       if (j.kind === 'worker' && !workFits(s, m)) return err(ev, workBlock(s, m)); // D-1103 point 1031: only the manpower limit's worth works

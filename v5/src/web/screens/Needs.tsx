@@ -14,7 +14,7 @@ import { AheadChips, Rest } from './parts';
 import type { ScreenProps } from './props';
 import { walkToResearch } from '../researchView';
 import './needs.css';
-import { GoodIcon } from '../GoodIcon';
+import { GoodIcon, GoodLink } from '../GoodIcon';
 
 const isDread = (need: string): boolean => (DREADS as readonly string[]).includes(need);
 /** The engine's note in game words: no decision ids, no shouting capitals (display only; the CLI keeps its own lines). */
@@ -115,6 +115,10 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
 
 // ------------------------------------------------------------ the toggles list (D-1103 point 1392)
 
+/** D-1103 point 1421 (the designer: "needs / toggles should be able to click the item to know where it is produced"): a row's goods, each a
+ *  link to its card (where it is made, what uses it). */
+const GoodLinks = ({ goods }: { goods: string[] }) => <span className="nt-goods">{goods.map(g => <GoodLink key={g} good={g}><GoodIcon good={g} /></GoodLink>)}</span>;
+
 const TOGGLE_STATE = { on: { icon: '✅', word: 'on' }, partial: { icon: '◐', word: 'partial' }, off: { icon: '⛔', word: 'off' } } as const;
 /** D-1103 point 1392 (the designer: "the morale screen should have a list of activated needs toggles (ie which ones are activated,
  *  disabled, or partial)", "and how much each gives"): every item the need buildings have, by need: on, partial or off, its goods, and
@@ -139,13 +143,15 @@ function ToggleList({ s, who, onOpen }: { s: GameState; who: 'mercs' | 'thralls'
             <div className="nt-rows">{its.map(r => {
               const st = TOGGLE_STATE[r.state], sg = r.gives >= 0.05 ? `+${num(r.gives)}` : '0';
               return (
-                <button type="button" key={`${r.need}-${r.label}`} className={`nt-row ${r.state}${r.state !== 'off' && r.gives < 0.05 ? ' none' : ''}`} data-testid="need-toggle" data-state={r.state} onClick={() => onOpen(r.need)}
-                  {...tip([`${r.label} (${needName(r.need)})`, `${st.word}${r.fixed ? ', comes with the ' + r.building : ''}`, `gives ${sg} ${stat} a week (the ${who}' mean)`, `${num(r.full)} to each who gets it whole`, r.total ? `${r.got} of ${r.total} get it whole${r.some ? `, ${r.some} part` : ''}` : null, r.why])}>
-                  <span className="nt-st" aria-hidden="true">{st.icon}</span>
-                  <span className="nt-label">{r.label}</span>
-                  <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
-                  <b className="nt-v">{sg}</b>
-                </button>
+                <div key={`${r.need}-${r.label}`} className={`nt-row ${r.state}${r.state !== 'off' && r.gives < 0.05 ? ' none' : ''}`} data-testid="need-toggle" data-state={r.state}>
+                  <button type="button" className="nt-main" onClick={() => onOpen(r.need)}
+                    {...tip([`${r.label} (${needName(r.need)})`, `${st.word}${r.fixed ? ', comes with the ' + r.building : ''}`, `gives ${sg} ${stat} a week (the ${who}' mean)`, `${num(r.full)} to each who gets it whole`, r.total ? `${r.got} of ${r.total} get it whole${r.some ? `, ${r.some} part` : ''}` : null, r.why])}>
+                    <span className="nt-st" aria-hidden="true">{st.icon}</span>
+                    <span className="nt-label">{r.label}</span>
+                    <b className="nt-v">{sg}</b>
+                  </button>
+                  <GoodLinks goods={r.goods} />
+                </div>
               );
             })}</div>
           </section>
@@ -155,14 +161,16 @@ function ToggleList({ s, who, onOpen }: { s: GameState; who: 'mercs' | 'thralls'
         <section key={need} className="nt-fgroup" data-testid="need-future-group" data-need={need}>
           <h4 className="nt-fgh"><span aria-hidden="true">{NEED_GLYPH[need] ?? '•'}</span> {needName(need)} <span className="nt-sum">🔮 {future.filter(r => r.need === need).length} to come</span></h4>
           <div className="nt-rows">{future.filter(r => r.need === need).map(r => (
-            <button type="button" key={`${r.need}-${r.label}-${r.tier}`} className="nt-row future" data-testid="need-future-row" onClick={() => onOpen(r.need)}
-              {...tip([`${r.label} (${needName(r.need)})`, `tier ${r.tier}: not had yet`, `${num(r.full)} ${stat} a week to each who gets it whole`, r.how])}>
-              <span className="nt-st nt-tier" aria-label={`tier ${r.tier}`}>T{r.tier}</span>
-              <span className="nt-label">{r.label}</span>
-              <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
-              <b className="nt-v">+{num(r.full)}</b>
+            <div key={`${r.need}-${r.label}-${r.tier}`} className="nt-row future" data-testid="need-future-row">
+              <button type="button" className="nt-main" onClick={() => onOpen(r.need)}
+                {...tip([`${r.label} (${needName(r.need)})`, `tier ${r.tier}: not had yet`, `${num(r.full)} ${stat} a week to each who gets it whole`, r.how])}>
+                <span className="nt-st nt-tier" aria-label={`tier ${r.tier}`}>T{r.tier}</span>
+                <span className="nt-label">{r.label}</span>
+                <b className="nt-v">+{num(r.full)}</b>
+              </button>
+              <GoodLinks goods={r.goods} />
               <span className="nt-how">{r.how}</span>
-            </button>
+            </div>
           ))}</div>
         </section>
       ))}</div>}
@@ -189,7 +197,7 @@ function GoodRow({ s, need, good, cs, send }: { s: GameState; need: string; good
     <div className="nd-good" data-testid={`good-${good}`}>
       <div className="nd-ghead">
         <Chip icon={<GoodIcon good={good} />} n={stock} short={stock <= 1e-9} tip={[good, `stock ${num(stock)}`, `${v.on} of ${v.total} draw it`, SHORTAGE_RULE]} />
-        <span className="nd-gname">{good}</span>
+        <GoodLink good={good} className="nd-gname">{good} ▸</GoodLink>{/* D-1103 point 1421: where it is made */}
         <Tabs items={items} value={v.mode} onChange={pick} />
         <Chip size="sm" icon="👥" n={`${v.on}/${v.total}`} tip={[`${v.on} of ${v.total} draw ${good}`]} />
         {v.mode === 'custom' && (

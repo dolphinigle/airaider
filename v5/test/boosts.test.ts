@@ -2,6 +2,7 @@
 // building but housing has one gold level for the building that ALSO holds Prestige (D-0491, D-1018); Research holds every purchase.
 // D-0455: the slot of an unlimited Job costs no Prestige. The text UI's Research outline and its views, the outline's read helpers (D-0462).
 import { afterAll, beforeAll, describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { P, boostCost, boostMods, boostPct, boostGoods, boostTotals, boostView, choices, foldText, newGame, nodeCost, prestigeInUse, researchOutline, step, treeOf, treeView } from '../src/engine';
 import { applyBaseCommand, isPlaceNode, runHomeWork, unitWork } from '../src/engine/base';
 import { activeNodes, applyEff, buildingModParts, buildingMods, sumMods } from '../src/engine/base/rules';
@@ -371,7 +372,7 @@ describe('the Research outline (D-0462, engine read helpers)', () => {
 });
 
 describe('the auto-player sinks spare gold into production gold levels (D-0453, D-1018)', () => {
-  it('keeps every pick legal over 20 weeks on seed 8', () => {
+  playIt('keeps every pick legal over 20 weeks on seed 8', () => {
     let s = newGame({ seed: 8 }), guard = 0;
     while (s.week <= 20 && guard++ < 20000) {
       const c = autoPick(s, choices(s))!;
@@ -380,7 +381,7 @@ describe('the auto-player sinks spare gold into production gold levels (D-0453, 
       s = r.state;
     }
   }, 120_000);
-  it('buys a gold level with gold to spare once last week\'s tiles were bound by the work', () => {
+  playIt('buys a gold level with gold to spare once last week\'s tiles were bound by the work', () => {
     let s = base();
     s.gold = 1e9;
     s.base.buildings['Work Yard']!.tiles = ['wood', 'wood', 'wood'];

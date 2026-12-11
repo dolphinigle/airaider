@@ -3,6 +3,7 @@
 // coming true, the regional conditions by biome group, the routed posters, the week's paper and the calendar with years.
 import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { choices, eventBanner, makeFoes, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { goodValue, makeBuilding, runHomeWork, consumeNeeds, setMorale } from '../src/engine/base';
@@ -99,7 +100,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     }
     expect(at10).toBeGreaterThan(10); // about 80% of the seeds
   });
-  it('played through the real flow: nothing random in weeks 1-9, the history lines carry the events from week 10', () => {
+  playIt('played through the real flow: nothing random in weeks 1-9, the history lines carry the events from week 10', () => {
     let s = newGame({ seed: 4 }), guard = 0, checked = 0;
     while (s.week <= 16 && guard++ < 8000) {
       s = step(s, autoPick(s, choices(s))!.cmd).state;
@@ -232,7 +233,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
     m.events.ahead = [];
     expect(marketClosing(m)).toBe(0);
   });
-  it('determinism: the same seed and commands deal the same events; a saved state draws what the live one does', () => {
+  playIt('determinism: the same seed and commands deal the same events; a saved state draws what the live one does', () => {
     const play = (): string[][] => {
       let s = newGame({ seed: 9 }), guard = 0;
       while (s.week <= 20 && guard++ < 9000) s = step(s, autoPick(s, choices(s))!.cmd).state; // D-1153 (point 635): to week 20, the random events start at week 10

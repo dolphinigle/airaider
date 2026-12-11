@@ -2,6 +2,7 @@
 // floors up, three dug down. Opening a slot costs gold by its floors from the ground; a building goes only into an open slot (the
 // first one it may stand on); moving and swapping rooms is free; a new floor gets its stair; where a room stands changes no number.
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { P, choices, newGame, previewWeek, step, type GameState } from '../src/engine';
 import { applyBaseCommand, buildGate, canOpen, firstSlotFor, holdOrder, openPrice, slotOf } from '../src/engine/base';
 import { placeWhy } from '../src/engine/base/hold';
@@ -174,7 +175,7 @@ describe('the hold (D-1200)', () => {
     expect(p1.gold).toEqual(p0.gold);
   });
 
-  it('the auto-player opens slots and builds into them (6 weeks)', () => {
+  playIt('the auto-player opens slots and builds into them (6 weeks)', () => {
     let s = newGame({ seed: 7 });
     const end = s.week + 6;
     for (let guard = 0; s.week < end || s.phase !== 'plan' || s.screen.name !== 'board'; guard++) {

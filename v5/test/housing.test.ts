@@ -3,6 +3,7 @@
 // room by room, P.base.cost.room), the bands every `band` slots the tier gate, each opened by a tier step; one tier step raises every
 // slot (the tier belongs to the building). D-1103 point 930: another room is built from the build menu (the Base screen, bd<n>).
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { P, buildId, buildMenu, buildingTree, choices, newGame, step, treeNodes, type GameState } from '../src/engine';
 import { OPEN_SLOT, applyBaseCommand, freeRooms, housingCap, housingFull, joinBlock, nodeCost, nodeState, slotOf, treeOf } from '../src/engine/base';
 import { newTicket } from '../src/engine/roster';
@@ -118,7 +119,7 @@ describe('housing slots (D-1200)', () => {
 
   // D-1103 point 925 (the easy squad 1 until 5 manpower is filled): seed 1's auto-player earns at one merc longer and opens the second
   // Dormitory slot at week 64 (was before week 40)
-  it('the auto-player fills the 4 beds, then buys a second Dormitory slot into an opened slot (seed 1, by week 80)', () => {
+  playIt('the auto-player fills the 4 beds, then buys a second Dormitory slot into an opened slot (seed 1, by week 80)', () => {
     let s = newGame({ seed: 1 });
     const end = s.week + 80, before = Object.keys(s.base.hold.slots).length;
     let full = false, grew = false;

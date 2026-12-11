@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { allUnits, err, findUnit, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { dealtStar, downText, captiveMarketTickets, ticketIrs, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
+import { dealtStar, downText, laidUp, captiveMarketTickets, ticketIrs, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
@@ -82,7 +82,7 @@ export function newQuestState(): QuestState {
 /** A squad unit's number in choice ids: a merc's place in the roster; a thrall's 't' and its place among the thralls (D-1103 point 1124). */
 const mercNo = (s: GameState, id: string): string => { const i = s.roster.mercs.findIndex(m => m.id === id); return i >= 0 ? String(i + 1) : `t${s.roster.thralls.findIndex(m => m.id === id) + 1}`; };
 /** Units free to go (D-1103 point 1124: thralls too, at full damage since point 1374; was D-0299's thralls never quest; D-0308: one with no battle skill may go, for checks). */
-const goers = (s: GameState) => allUnits(s).filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
+const goers = (s: GameState) => allUnits(s).filter(m => !isLoaned(s, m.id) && !laidUp(m)); // a merc on a Merc loan (D-0405) is away already; D-1103 point 1422: a laid-up one stays home
 /** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a hurt merc off its Infirmary bed), then the strongest by Power, then the fewest injuries. */
 const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {
   const rest = (id: string): number => (resting(s, id) ? 1 : 0);
@@ -177,7 +177,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
     }
     case 'squad': {
       const at = plan.squad.indexOf(cmd.unit);
-      if (cmd.op === 'add' && at < 0) { const m = findUnit(s, cmd.unit); if (m && !workFits(s, m)) return err(ev, workBlock(s, m)); plan.squad.push(cmd.unit); bark(s, m, 'quest', ev); } // point 1031 // D-0625; its item slot starts empty (the designer 2026-11-20)
+      if (cmd.op === 'add' && at < 0) { const m = findUnit(s, cmd.unit); if (m && laidUp(m)) return err(ev, `${m.name} is laid up (${P.roster.maxInjuries} injuries): the Infirmary first`); if (m && !workFits(s, m)) return err(ev, workBlock(s, m)); plan.squad.push(cmd.unit); bark(s, m, 'quest', ev); } // point 1031 // D-0625; its item slot starts empty (the designer 2026-11-20)
       if (cmd.op === 'remove' && at >= 0) { plan.squad.splice(at, 1); trimPack(s); }
       if (cmd.op === 'up' && at > 0) [plan.squad[at - 1], plan.squad[at]] = [plan.squad[at]!, plan.squad[at - 1]!];
       return;

@@ -18,7 +18,7 @@ import { err, findMerc, hashPick, idNum, newId, round1, tally, earnGold } from '
 import { QUEST_GIVERS } from '../data/pools';
 import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
 import { worldLevel, worldSquad } from '../quest/board';
-import { baseLevel, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
+import { baseLevel, laidUp, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { bark } from '../quest/dialogue';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
@@ -120,7 +120,7 @@ export const supplyUnit = (g: string): number => goldValue(g) * supplyMultOf(g);
 /** The mercs who can take a loan now: BASE skill at the ask or better, at home (not in the planned squad, not on another loan, not resting as a Patient). */
 export function loanCandidates(s: GameState, o: LoanOffer): Merc[] {
   const taken = new Set(loansOf(s).filter(x => x.id !== o.id).map(x => x.unit));
-  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id) && workFits(s, m)); // D-0859's lock went with the Warden (D-1188); a locked Warden stays home
+  return s.roster.mercs.filter(m => baseLevel(m, o.skill as SkillName) >= o.level && !s.quest.plan.squad.includes(m.id) && !taken.has(m.id) && !resting(s, m.id) && !laidUp(m) && workFits(s, m)); // D-0859's lock went with the Warden (D-1188); a locked Warden stays home
 }
 
 

@@ -3,6 +3,7 @@
 // switch HABITS.ignoreOptional (never the pens). The pens also open from the Captive Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
@@ -117,7 +118,7 @@ describe('BT-011: HABITS.ignoreOptional (the player who ignores the pens)', () =
     setIgnoreOptional(false);
   });
 
-  it('a 10-week ignoring auto-run builds no pens, cells or Pit', () => {
+  playIt('a 10-week ignoring auto-run builds no pens, cells or Pit', () => {
     setIgnoreOptional(true);
     let s = newGame({ seed: 3 });
     for (let i = 0; i < 20000 && s.history.length < 10; i++) {

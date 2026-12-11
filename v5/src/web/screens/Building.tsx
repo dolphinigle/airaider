@@ -20,7 +20,7 @@ import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Panel, Pips, Popover, Por
 import { JobSlots } from './JobSlots';
 import { CropCards, TileGrid } from './Tiles';
 import { EmbassyFloor } from './Embassy';
-import { GoodIcon } from '../GoodIcon';
+import { GoodIcon, GoodLink } from '../GoodIcon';
 import { PlaceBuys, Rest, UnitRelic, Upgrades, unitOf, walkToRelics } from './parts';
 const walkMenu = (cs: Choice[], act: ScreenProps['act']): void => walkToRelics(cs, act);
 import type { ScreenProps } from './props';
@@ -167,7 +167,10 @@ function Toggles({ s, name, cs, send, items }: { s: GameState; name: string; cs:
   return <span className="bs-toggles">{ts.map(c => {
     const cmd = c.cmd as { toggle: string; on: boolean }, n = treeOf(name).find(x => x.id === cmd.toggle);
     const icon = n?.consumes?.length ? <GoodIcon good={n.consumes[0]!} /> : '⚙️';
-    const sw = <Toggle key={c.id} on={!cmd.on} icon={icon} c={c} send={send} tip={[n?.label ?? cmd.toggle, n?.consumes?.length ? `uses ${n.consumes.join(' or ')}` : null, c.label]} />;
+    const sw0 = <Toggle key={c.id} on={!cmd.on} icon={icon} c={c} send={send} tip={[n?.label ?? cmd.toggle, n?.consumes?.length ? `uses ${n.consumes.join(' or ')}` : null, c.label]} />;
+    // D-1103 point 1421 (the designer: "needs / toggles should be able to click the item to know where it is produced"): each good the toggle
+    // uses, a link to its card beside the switch
+    const sw = n?.consumes?.length ? <span key={c.id} className="bs-tw">{sw0}{n.consumes.map(g => <GoodLink key={g} good={g} className="bs-tgood">ⓘ</GoodLink>)}</span> : sw0;
     if (!n || n.item) return sw;
     const l = toggleLevel(b, n, act), g = n.consumes?.[0];
     const up = findChoice(cs, 'toggleLevel', x => x.toggle === n.id && (x.level as number) > l), down = findChoice(cs, 'toggleLevel', x => x.toggle === n.id && (x.level as number) < l);

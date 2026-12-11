@@ -1,4 +1,5 @@
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { choices, newGame, P, questBudget, questWp, step, wage, workW } from '../src/engine';
 import { rowPay } from '../src/engine/params';
 import { balancedMerc, edgeLast, makeFoes } from '../src/engine/fight';
@@ -67,7 +68,7 @@ describe('engine contract (ARCHITECTURE.md rules 2–3)', () => {
     const c = play(JSON.parse(JSON.stringify(play(newGame({ seed: 11 }), 30))) as GameState, 30); // a save in the middle replays the same
     expect(JSON.stringify(c)).toBe(JSON.stringify(a));
   });
-  it('every listed choice is accepted without an error, never mutates its input, and ids are unique', () => {
+  playIt('every listed choice is accepted without an error, never mutates its input, and ids are unique', () => {
     walk(5, 4, s => {
       const cs = choices(s), before = JSON.stringify(s);
       expect(new Set(cs.map(c => c.id)).size).toBe(cs.length);
@@ -119,7 +120,7 @@ describe('the weekly path (D-0320)', () => {
     s = by(s, 'jobs'); expect(s.screen.name).toBe('jobs');
     s = by(s, 'back'); expect(s.screen.name).toBe('base');
   });
-  it('the auto-player runs 10 weeks', () => {
+  playIt('the auto-player runs 10 weeks', () => {
     const s = walk(9, 10, () => {});
     expect(s.week).toBe(11);
     expect(s.history).toHaveLength(10);

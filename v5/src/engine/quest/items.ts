@@ -99,7 +99,7 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
   const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
   if ((d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
   if (d.effect === 'map' && gate) helps.push('risky check');
-  if (d.effect === 'salts') { const m = unit ? findUnit(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next down stacks'); }
+  if (d.effect === 'salts') { const m = unit ? findUnit(s, unit) : undefined; if (m && m.injuries.length === P.roster.maxInjuries - 1) helps.push('next down lays it up'); } // D-1103 point 1422
   return { counters, helps };
 }
 

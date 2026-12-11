@@ -7,8 +7,8 @@
 import { unmetShown } from './unmet';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, ReportTopic, TopicFact, WeekReport } from '../types';
-import { BUILDINGS, RUNG_GLYPH } from '../data';
-import { hungerStatus, levelTable, unitStar } from '../roster';
+import { ATTR_NAME, BUILDINGS, RUNG_GLYPH } from '../data';
+import { hungerStatus, injuryEffect, injuryFee, injuryLabel, injuryTenths, levelTable, unitStar } from '../roster';
 import { ticketShown } from '../roster/tickets';
 import { activeDefs } from '../events/read';
 import { isHalt, seasonAt } from '../calendar';
@@ -102,7 +102,7 @@ export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: Gam
     if (mvp) add('quest', { icon: '👑', unit: mvp.present ? mvp.unit : undefined, text: `MVP: ${mvp.name} (${mvp.part.charAt(0).toLowerCase()}${mvp.part.slice(1)})`,
       kind: 'mvp', short: mvp.present ? 'MVP' : `MVP: ${mvp.name}`, parts: [{ text: `${mvp.part.charAt(0).toLowerCase()}${mvp.part.slice(1)}` }] });
   }
-  for (const m of s.roster.mercs) for (const i of m.injuries.filter(x => x.week === s.week)) add('quest', { icon: '🩹', unit: m.id, tone: 'bad', text: `${name(m)} came home hurt: ${i.name}`, kind: 'hurt', short: 'hurt', parts: [{ icon: '🩹', text: i.name, tone: 'bad' }] });
+  for (const m of s.roster.mercs) for (const i of m.injuries.filter(x => x.week === s.week)) add('quest', { icon: '🩹', unit: m.id, tone: 'bad', text: `${name(m)} came home hurt: ${injuryLabel(i)}, ${injuryEffect(i)}`, kind: 'hurt', short: 'hurt', parts: [{ icon: '🩹', text: injuryLabel(i), tone: 'bad' }, { text: `${i.attr} −${Math.abs(injuryTenths(i)) / 10}`, tone: 'bad' }], more: `${ATTR_NAME[i.attr]} −${Math.abs(injuryTenths(i)) / 10} until healed; treatment ${injuryFee(i.star)} gold` });
 
   // Work and rest: no Job, the buildings whose work made nothing, the patients and who healed
   for (const m of units) if (r.xp?.[m.id]?.did === 'idle') add('work', { icon: '💤', unit: m.id, tone: 'warn', text: `${name(m)} has no Job this week.`, kind: 'idle', short: 'no Job' });

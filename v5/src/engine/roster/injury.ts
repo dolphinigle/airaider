@@ -34,56 +34,45 @@ export const injuryName = (kind: InjuryKind, star: number, seed = ''): string =>
 export const newInjury = (kind: InjuryKind, star: number, week: number, seed = ''): Injury => ({ kind, star, name: injuryName(kind, star, seed), attr: INJURY_KINDS[kind].attr, week });
 /** Raises a held injury to a star (its name follows, dealt anew). */
 export const setInjuryStar = (i: Injury, star: number, seed = ''): void => { i.star = star; i.name = injuryName(i.kind, star, seed); };
-/** D-1103 point 1292 (the designer: "so say merc X got injury A. then it got another injury B. the new severity should be the lowest thats at
- *  least the value of A plus the value of B"; was D-1112's one star over the higher): a kind already held rises to the lowest star whose
- *  value (its fee) is at least the two injuries' values together, up to 5★. */
-export const stackedStar = (held: number, dealt: number): number => {
-  const want = injuryFee(held) + injuryFee(dealt);
-  return INJURY_STARS.find(x => injuryFee(x) >= want - 1e-9) ?? INJURY_TOP;
-};
+/**
+ * D-1103 point 1422 (the designer: "instead of increasing the star, instead just make a merc have at most three injuries. at three injuries
+ * they cannot work etc, just have to heal in infirmary"; "the "increase star" injury system is not working well"; point 1292's stacking
+ * gone): a unit at P.roster.maxInjuries is laid up: no Job but a Patient bed, no quest, lesson or loan, until a heal takes one off.
+ */
+export const laidUp = (m: Pick<Merc, 'injuries'>): boolean => m.injuries.length >= P.roster.maxInjuries;
 /** An injury's attribute cost in tenths (−10 a star). */
 export const injuryTenths = (i: Pick<Injury, 'star'>): number => Math.round(P.roster.injuryAttrTenths * i.star);
 
-/** D-1112: the kinds a down can land on: any of the five, or only the held ones once the merc carries P.roster.maxInjuries. */
-export const landingKinds = (m: Pick<Merc, 'injuries'>): InjuryKind[] =>
-  m.injuries.length >= P.roster.maxInjuries ? m.injuries.map(i => i.kind) : INJURY_KIND_LIST;
+
 
 /**
- * D-1112: a down of `star` on a merc: a random kind (landingKinds); a new kind is a new injury at the star, a held one rises
- * (stackedStar). Returns the injury and its star before (null: new).
+ * D-1112, D-1103 point 1422: a down of `star` on a merc: a new injury of a random kind (a kind held twice is two injuries), never past
+ * P.roster.maxInjuries (null then: a laid-up unit takes no more). No star rises.
  */
-export function landInjury(r: RngState, m: Merc, star: number, week: number): { injury: Injury; from: number | null } {
-  const kind = pick(r, landingKinds(m)), held = m.injuries.find(i => i.kind === kind);
-  const seed = `${m.id}:${kind}:${week}:${m.injuries.length}`; // point 1300: which of the star's names
-  if (!held) { const injury = newInjury(kind, star, week, seed); m.injuries.push(injury); return { injury, from: null }; }
-  const from = held.star;
-  setInjuryStar(held, stackedStar(from, star), seed);
-  held.week = week;
-  return { injury: held, from };
+export function landInjury(r: RngState, m: Merc, star: number, week: number): { injury: Injury } | null {
+  if (laidUp(m)) return null;
+  const kind = pick(r, INJURY_KIND_LIST), seed = `${m.id}:${kind}:${week}:${m.injuries.length}`; // point 1300: which of the star's names
+  const injury = newInjury(kind, star, week, seed);
+  m.injuries.push(injury);
+  return { injury };
 }
 
 /** The worst injury first (the Patient bed's order): the highest star, then the oldest. */
 export const worstInjury = (m: Pick<Merc, 'injuries'>): Injury | undefined =>
   m.injuries.reduce<Injury | undefined>((b, i) => (!b || i.star > b.star ? i : b), undefined);
 
+/** D-1103 point 1415 (the designer: "the victory scren, if someone got injured, should tell what the injury does"): an injury's effect in
+ *  words, "STR −4 until healed (treatment 38 gold)". */
+export const injuryEffect = (i: Pick<Injury, 'star' | 'attr'>): string => `${i.attr} −${Math.abs(injuryTenths(i)) / 10} until healed (treatment ${injuryFee(i.star)} gold)`;
 /** "3½★" */
 export const injuryStarText = (star: number): string => `${Math.floor(star)}${star % 1 ? '½' : ''}★`;
 /** "Broken Arm 3½★" */
 export const injuryLabel = (i: Pick<Injury, 'name' | 'star'>): string => `${i.name} ${injuryStarText(i.star)}`;
 
-/**
- * D-1112 (shown as data): what a down costs a merc on a quest dealing `star`: "3½★ new" and each held kind it may stack on, with its odds
- * ("Broken Arm 3½★ → 4½★ (1 in 5)").
- */
+/** D-1112, D-1103 point 1422 (shown as data): what a down costs a merc on a quest dealing `star`: "3½★ (2 of 3: the third lays it up)". */
 export function downText(m: Pick<Merc, 'injuries'>, star: number): string {
-  const kinds = landingKinds(m), n = kinds.length, held = m.injuries.filter(i => kinds.includes(i.kind));
-  const fresh = n - held.length, parts: string[] = [];
-  if (fresh > 0) parts.push(`${injuryStarText(star)} new${held.length ? ` (${fresh} in ${n})` : ''}`);
-  for (const i of held) {
-    const to = stackedStar(i.star, star);
-    parts.push(`${injuryLabel(i)} → ${injuryStarText(to)}${i.star >= INJURY_TOP ? ' (no worse)' : ''} (1 in ${n})`);
-  }
-  return parts.join(', or ');
+  const n = m.injuries.length + 1, max = P.roster.maxInjuries;
+  return `${injuryStarText(star)} (${Math.min(n, max)} of ${max}${n >= max ? ': it lays it up' : ''})`;
 }
 
 /** D-1112 (shown as data on the quest card): what one down costs on this quest: "a down: 3½★, 421 gold". */

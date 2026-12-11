@@ -1,6 +1,7 @@
 // D-1103 point 1406 (the designer: "new goods notice should be its own separate imprtant box in the end of week screen"): the week's Market
 // news is its own block in the text report, first, and leaves the Base section. Point 1409: its maker always comments on it.
 import { describe, expect, it } from 'vitest';
+import { playIt } from './play';
 import { choices, newGame, step } from '../src/engine';
 import { stallNews } from '../src/engine/base/stall';
 import { sectionLines } from '../src/engine/week/topics';
@@ -8,7 +9,7 @@ import { autoPick } from '../src/cli/policy';
 import type { GameState } from '../src/engine/types';
 
 describe('D-1103 point 1406: the new goods block', () => {
-  it('a week that first made a good opens its text report with NEW GOODS, and no other section repeats it', () => {
+  playIt('a week that first made a good opens its text report with NEW GOODS, and no other section repeats it', () => {
     let s: GameState = newGame({ seed: 7 });
     for (let k = 0; k < 40000 && s.week < 40; k++) {
       const c = autoPick(s, choices(s)); if (!c) break; s = step(s, c.cmd).state;

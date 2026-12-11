@@ -27,7 +27,7 @@ export const busOf = (name: string): Bus => (isLoop(name) ? 'ambience' : 'effect
 export const pickIn = (range: readonly [number, number], r: number): number => range[0] + (range[1] - range[0]) * Math.min(1, Math.max(0, r));
 
 /** Heard from indoors (the stage's `muffled`: a storm's thunder and the weather loop under a roof): a lowpass and less gain. */
-export const MUFFLE = { lowpassHz: 650, gain: 0.45 } as const;
+export const MUFFLE = { lowpassHz: 1400, gain: 0.65 } as const; // D-1103 point 1424 (the designer: "when its raining outside and you're in indoor location the rain sound should be still hearable just muffled"): was 650 Hz and 0.45, which cut rain (mostly above 1 kHz) to near silence
 /** Open air: the loops' lowpass sits here (out of hearing), so muffling is a ramp of one filter. */
 export const OPEN_HZ = 20000;
 
