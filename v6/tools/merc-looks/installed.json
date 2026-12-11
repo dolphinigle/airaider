@@ -2095,6 +2095,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/elemental-magic-3"
   },
+  "easterner-man/fae-2": {
+    "base": "img/units/shared/easterner-man/fae-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 151.74506828528072,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/fae-2"
+  },
   "easterner-man/faith-2": {
     "base": "img/units/shared/easterner-man/faith-2",
     "canvas": "v3",
@@ -4079,6 +4087,14 @@
     "drawnCm": 146.2578172281622,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-spirit-2"
+  },
+  "elf-woman/unorthodox-spirit-3": {
+    "base": "img/units/shared/elf-woman/unorthodox-spirit-3",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 160.45730331444616,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/unorthodox-spirit-3"
   },
   "northerner-man/alchemy-1": {
     "base": "img/units/northerner-man/alchemy",
@@ -6535,6 +6551,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/two-handed-graceful-2"
   },
+  "southerner-man/two-handed-graceful-3": {
+    "base": "img/units/shared/southerner-man/two-handed-graceful-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 169.97167138810198,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/two-handed-graceful-3"
+  },
   "southerner-man/two-handed-heavy-2": {
     "base": "img/units/shared/southerner-man/two-handed-heavy-2",
     "canvas": "v3",
@@ -7288,9 +7312,9 @@
   },
   "westerner-man/intimidation-6": {
     "base": "img/units/shared/westerner-man/intimidation-6",
+    "canvas": "v3",
     "cm": 183,
     "drawnCm": 183,
-    "canvas": "v3",
     "source": "E-0507:m677-mxj9ma7a"
   },
   "westerner-man/leadership-1": {
@@ -8919,6 +8943,14 @@
     "drawnCm": 163.9965873542516,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/faith-3"
+  },
+  "wolfkin-woman/holy-3": {
+    "base": "img/units/shared/wolfkin-woman/holy-3",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 164.9990379064845,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/holy-3"
   },
   "wolfkin-woman/intimidation-1": {
     "base": "img/units/wolfkin-woman/intimidation",
