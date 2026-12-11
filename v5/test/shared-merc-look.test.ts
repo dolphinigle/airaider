@@ -8,6 +8,10 @@ import { mercSheetOf } from '../src/web/stage/assets';
 
 vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
   default: {
+    'westerner-man/intimidation-6': {
+      base: 'img/units/shared/westerner-man/intimidation-6', cm: 183, drawnCm: 183,
+      canvas: 'v3', source: 'playtest:Coemgenus Otho',
+    },
     'northerner-man/thrall-doctor-6': {
       base: 'img/units/shared/northerner-man/thrall-doctor-6',
       cm: 186,
@@ -55,6 +59,18 @@ const thrower = { ...unit, traits: [...unit.traits, style('Throwing', 'Ranged')]
 const SHARED = 'img/units/shared/wolfkin-man/ranged-6';
 
 describe('an installed shared merc look', () => {
+  it('selects an approved work look through the primary archetype alias', () => {
+    const intimidator: ArtUnit = {
+      traits: [{ kind: 'race', name: 'westerner' }, { kind: 'gender', name: 'man' }],
+      skills: { Intimidation: { star: 5, level: 1, xp: 0 } }, archetypes: ['ruthless pragmatist'],
+    };
+    const base = 'img/units/shared/westerner-man/intimidation-6';
+    expect(sharedLookId(intimidator)).toBe('westerner-man/intimidation-6');
+    expect(artBase(intimidator)).toBe(base);
+    expect(mercSheetOf(intimidator)).toMatchObject({ base, drawnCm: 183 });
+    expect(setBaseOf(intimidator)).toBe(base);
+    expect(setBaseOf(intimidator, () => false)).toBe('img/units/westerner-man/intimidation');
+  });
   it('uses a disposition-matched approved thrall set and retains explicit private identities', () => {
     const base = 'img/units/shared/northerner-man/thrall-doctor-6';
     const doctor: ArtUnit = {

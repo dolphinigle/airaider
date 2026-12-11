@@ -5,7 +5,7 @@ import { strict as assert } from 'node:assert';
 import { createHash } from 'node:crypto';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { FIGHT_STYLES, GENDERS, RACES, type BattleSkill } from '../../v5/src/engine/data/content';
+import { FIGHT_STYLES, GENDERS, RACES, isBattleSkill, type BattleSkill } from '../../v5/src/engine/data/content';
 import { buildingWorkFor, preservedWork } from '../../v6/tools/merc-looks/work-poses';
 import { ARCHETYPES } from '../../v5/src/engine/roster/archetypes';
 import { ART_RACE } from '../../v5/src/engine/roster/body';
@@ -20,6 +20,19 @@ const corrections = join(experiments, readdirSync(experiments).find(name => name
 const tools = join(root, 'v6/tools/merc-looks');
 const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
 const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+function writeApprovedWorkMappings(looks: Record<string, any>) {
+  const mapping = json(join(tools, 'mapping.json'));
+  for (const [id, look] of Object.entries(looks)) {
+    if (!look.designerApproved || look.styleLook || isBattleSkill(look.skill)) continue;
+    const aliases = mapping[id.split('/')[0]]?.[slug(look.skill)];
+    assert(aliases && look.archetypes?.length, `${id}: missing approved work mapping`);
+    for (const name of look.archetypes) {
+      assert(Object.hasOwn(aliases, name), `${id}: ineligible approved archetype ${name}`);
+      aliases[name] = id;
+    }
+  }
+  writeFileSync(join(tools, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
+}
 const hash = (text: string) => createHash('sha256').update(text).digest().readUInt32BE();
 const by = <T>(rows: T[], key: (row: T) => string) => [...rows].sort((a, b) => hash(key(a)) - hash(key(b)));
 const count = (values: string[]) => values.reduce((n, v) => ({ ...n, [v]: (n[v] ?? 0) + 1 }), {} as Record<string, number>);
@@ -92,6 +105,10 @@ const seedsFor = (style: string, skill: string) => STYLE_SEEDS[style === 'Unorth
 const poseKitFor = (style: string, skill: string) => POSE_KIT[style === 'Unorthodox' ? `Unorthodox:${skill}` : style];
 
 const looks: Record<string, any> = json(join(tools, 'looks.json'));
+if (process.argv.includes('--approved-work-only')) {
+  writeApprovedWorkMappings(looks);
+  process.exit(0);
+}
 // An expanded run retains its original three IDs and old assignment digits in each row.
 const previous = json(join(tools, 'style-mapping.json'));
 const savedWork = new Map(Object.entries(looks).filter(([, look]) => look.sixLook && look.work)
@@ -326,7 +343,9 @@ for (const race of RACES) for (const gender of GENDERS) {
 }
 
 assert.equal(appliedFaces.size, Object.keys(faceCorrections).length);
-applyMercSplashScenes(looks);
+applyMercSplashScenes(Object.fromEntries(Object.entries(looks).filter(([, look]) => !look.designerApproved)));
+// A combat catalog rebuild also retains explicit assignments for approved noncombat concepts.
+writeApprovedWorkMappings(looks);
 writeFileSync(join(tools, 'looks.json'), mercCatalogJson(looks));
 writeFileSync(join(tools, 'style-mapping.json'), JSON.stringify({ archetypes: names, tables: compact }) + '\n');
 writeFileSync(join(corrections, 'raw/concept-style-builder-audit.json'), JSON.stringify(audit, null, 2) + '\n');

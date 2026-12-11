@@ -385,4 +385,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0504](E-0504-preserve-solberg-andersson-current-thrall-doctor-art/) | Preserve Solberg Andersson current thrall doctor art | playtest | done | Preserved Solberg’s complete current thrall doctor art as an additional shared option and future inspiration. | 2026-12-11 |
 | [E-0505](E-0505-merc-first-attempt-production-with-authored-vignettes/) | Merc first-attempt production with authored vignettes | lab | running | Subscription drawing resumed on 1690 untouched looks using the frozen reviewed vignette renderer | 2026-12-11 |
 | [E-0506](E-0506-thrall-first-attempt-production-with-authored-vignettes/) | Thrall first-attempt production with authored vignettes | lab | running | First-attempt production running on shared slot 2 after the first pair and combined read | 2026-12-11 |
+| [E-0507](E-0507-preserve-coemgenus-otho-current-intimidation-art/) | Preserve Coemgenus Otho current intimidation art | playtest | done | Added Coemgenus’s exact Intimidation art as another shared work option with concept and inspiration retained. | 2026-12-12 |
 <!-- index:end -->

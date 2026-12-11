@@ -15,6 +15,8 @@ const legacy = join(experiments, readdirSync(experiments).find(name => name.star
 const destination = join(root, 'v6/tools/merc-looks');
 const stocks = join(root, 'v5/public/img/units');
 const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
+const previousLooks: Record<string, any> = existsSync(join(destination, 'looks.json')) ? json(join(destination, 'looks.json')) : {};
+const approvedLooks = Object.entries(previousLooks).filter(([, look]) => look.designerApproved);
 const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const hash = (text: string) => createHash('sha256').update(text).digest().readUInt32BE();
 const count = (values: string[]) => values.reduce((counts, value) => ({ ...counts, [value]: (counts[value] ?? 0) + 1 }), {} as Record<string, number>);
@@ -421,8 +423,20 @@ assert.equal(audit.reused + audit.drafts, audit.looks);
 assert.equal(new Set(Object.values(looks).flatMap(look => look.legacyKey ? [look.legacyKey] : [])).size, audit.reused);
 
 mkdirSync(destination, { recursive: true });
-writeFileSync(join(destination, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
 applyMercSplashScenes(looks);
+// Keep the selected playtest concept intact, outside the original five-look quotas and scene rewrite.
+for (const [id, look] of approvedLooks) {
+  assert(!looks[id], `${id}: approved look collides with an original concept`);
+  looks[id] = look;
+  if (look.styleLook || isBattleSkill(look.skill)) continue;
+  const aliases = mapping[id.split('/')[0]]?.[slug(look.skill)];
+  assert(aliases && look.archetypes?.length, `${id}: missing approved work mapping`);
+  for (const name of look.archetypes) {
+    assert(Object.hasOwn(aliases, name), `${id}: ineligible approved archetype ${name}`);
+    aliases[name] = id;
+  }
+}
+writeFileSync(join(destination, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
 writeFileSync(join(destination, 'looks.json'), mercCatalogJson(looks));
 writeFileSync(join(__dirname, 'audit.json'), JSON.stringify(audit, null, 2) + '\n');
 const template = readFileSync(join(__dirname, 'table-template.html'), 'utf8');
