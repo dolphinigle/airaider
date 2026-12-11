@@ -91,6 +91,14 @@ export function toggleWork(s: GameState, name: string, o: Pick<WpOpts, 'ctx' | '
   if (!b) return 0;
   const act = o.act ?? activeNodes(s, b);
   const st = o.staff ?? staffOf(s, b, o.ctx ?? wpCtx(s), act);
+  // D-1103 point 1428 (the designer: "training pit leashses should not be used on 1 week stuffs like "make into a thrall"", "same for all
+  // other its toggles"): a lesson building's toggles are not charged on a Trainer whose every lesson is a make-a-thrall one (it takes
+  // its one week whatever the work)
+  if (name === 'Training Pit' || name === 'Training Ground') {
+    const ls = (m: Merc) => (s.base.lessons ?? []).filter(l => l.building === name && l.trainer === m.id);
+    const oneWeek = (m: Merc): boolean => { const x = ls(m); return x.length > 0 && x.every(l => l.convert === 'thrall'); };
+    return st.present.reduce((a, m, i) => a + (oneWeek(m) ? 0 : st.powers[i]!), 0);
+  }
   if (!isProduction(name) || !hasWorkerJob(name) || st.raw <= 0) return st.raw;
   return tilePlan(s, b, st, 1 + sumMods(buildingModParts(s, b, act, 0))).used;
 }

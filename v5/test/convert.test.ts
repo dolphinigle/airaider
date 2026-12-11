@@ -283,3 +283,15 @@ describe('D-1103 point 1061: a captive\'s worth counts each skill at most at its
     expect(skillsXp(th)).toBe(heldXp(c.skills.Smithing) + heldXp(c.skills.Cooking));
   });
 });
+
+describe('D-1103 point 1428: the Pit\'s toggles are not charged on a one-week make-a-thrall lesson', () => {
+  it('make a thrall: no toggle work charged (no rope drawn); winning over: charged', async () => {
+    const { toggleWork } = await import('../src/engine/base/wp');
+    let { s, c } = pit(2, 6);
+    expect(toggleWork(s, PIT)).toBeGreaterThan(0); // a Trainer with no student yet: charged as before
+    const thr = play(s, convertOf(s, c, 'thrall'));
+    expect(toggleWork(thr, PIT)).toBe(0);
+    const win = play(s, convertOf(s, c, 'merc'));
+    expect(toggleWork(win, PIT)).toBeGreaterThan(0);
+  });
+});
