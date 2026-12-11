@@ -16,6 +16,8 @@ The designer requests, verbatim: "btw can you also do the same image gen for thr
 
 Latest steering, verbatim: "just info but dangerous is being renamed to voilent". Use Violent in the proposed table, replacing Dangerous rather than adding a thirty-first disposition. The rename is being handled separately; this research does not alter the engine.
 
+The designer clarified, verbatim: "just note for thralls we dont want to separate by combat styles, eya?". Thrall art uses only top skill, gender and race; no combat-style or weapon-style multiplier. The existing 378-group estimate already follows this scope.
+
 ## Setup
 
 Sol inventories current runtime lists, accepted thrall art decisions, E-0359's table and existing assets. The proposal compares three, four and five looks per group, disposition compatibility, original-art reuse, production calls, measured size and subscription/time ranges. Existing merc image services continue unchanged. No new image, vision call, API spend, runtime implementation or full replacement concept table runs during this proposal.

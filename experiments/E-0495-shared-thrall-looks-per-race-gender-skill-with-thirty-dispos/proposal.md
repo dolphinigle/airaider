@@ -6,7 +6,7 @@
 
 ## Scope and estimates
 
-The live art resolver and D-0861 both cover **378 groups** (nine races × two genders × 17 work skills and four combat classes). Thralls can quest and earn combat XP. The four class groups use one pool each, across their fighting styles. Obedience is captive-only. There are **11,340 assignment rows** (378 × 30), including 20 archetype-derived dispositions and ten captivity dispositions. **Violent** is the target name for the current captivity entry **Dangerous**. **Menacing** is a separate, controlled threat.
+The live art resolver and D-0861 both cover **378 groups** (nine races × two genders × 17 work skills and four combat classes). Thralls can quest and earn combat XP. **Thrall art is keyed only by top skill, gender and race. Combat styles and weapon styles do not create extra groups.** Melee, Ranged, Magic and Spirit each use their shared skill pool across all fighting styles. Obedience is captive-only. There are **11,340 assignment rows** (378 × 30), including 20 archetype-derived dispositions and ten captivity dispositions. **Violent** is the target name for the current captivity entry **Dangerous**. **Menacing** is a separate, controlled threat.
 
 | Looks per group | Total looks | Fresh looks with one stock fit in every group / all fresh | First-attempt source calls | Draw time | Weekly meter used | Extra art storage |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
