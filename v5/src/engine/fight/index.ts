@@ -51,8 +51,7 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
   const skill = improvised ? improvisedSkill(m) : b.skill, // D-1103 point 1019: its main skill's
     level = abilityLevel(m, skill);
   const relic = m.worn?.damage ?? 0; // D-1237: its held relic's Damage mod, if it works today
-  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1)
-    * (m.thrall ? F.thrallDamage : 1); // D-1103 point 1124: a thrall on a quest fights at the thrall penalty
+  const dps = F.wpDps * workW(level) * (1 + (tall ? T.tallDamage : 0) + (short ? T.shortDamage : 0)) * (1 + relic) * (improvised ? F.improvised : 1);
   const cd = abilityCd(b.ability);
   return {
     id: m.id, name: m.name, hp, maxHp: maxHp(m),

@@ -81,7 +81,7 @@ export function newQuestState(): QuestState {
 
 /** A squad unit's number in choice ids: a merc's place in the roster; a thrall's 't' and its place among the thralls (D-1103 point 1124). */
 const mercNo = (s: GameState, id: string): string => { const i = s.roster.mercs.findIndex(m => m.id === id); return i >= 0 ? String(i + 1) : `t${s.roster.thralls.findIndex(m => m.id === id) + 1}`; };
-/** Units free to go (D-1103 point 1124: thralls too, at the thrall penalty; was D-0299's thralls never quest; D-0308: one with no battle skill may go, for checks). */
+/** Units free to go (D-1103 point 1124: thralls too, at full damage since point 1374; was D-0299's thralls never quest; D-0308: one with no battle skill may go, for checks). */
 const goers = (s: GameState) => allUnits(s).filter(m => !isLoaned(s, m.id)); // a merc on a Merc loan (D-0405) is away already
 /** Auto-pick's order (fillSquad, shownSquad): Patients last (playtest round 6: Fill sent a hurt merc off its Infirmary bed), then the strongest by Power, then the fewest injuries. */
 const autoOrder = (s: GameState, ms: GameState['roster']['mercs']) => {

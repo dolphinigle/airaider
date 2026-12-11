@@ -1,12 +1,12 @@
-// D-1103 point 1124: thralls go on combat quests, at the thrall penalty (P.fight.thrallDamage, -10% damage since point 1368).
+// D-1103 point 1124: thralls go on combat quests, with no damage penalty since point 1374 (was -25%, then -10%).
 import { describe, expect, it } from 'vitest';
-import { choices, newGame, P, step } from '../src/engine';
+import { choices, newGame, step } from '../src/engine';
 import { fightMerc } from '../src/engine/fight';
 import { newMerc } from '../src/engine/roster';
 import { clone } from '../src/engine/util';
 
 describe('point 1124: thralls on quests', () => {
-  it('a thrall is offered on the board and joins the squad; its damage is x P.fight.thrallDamage of the same unit as a merc', () => {
+  it('a thrall is offered on the board and joins the squad; it deals the same damage as the same unit as a merc (point 1374)', () => {
     let s = newGame({ seed: 7 });
     const th = newMerc(s, { thrall: true });
     s.roster.thralls.push(th);
@@ -19,8 +19,7 @@ describe('point 1124: thralls on quests', () => {
     s = step(s, add!.cmd).state;
     expect(s.quest.plan.squad).toContain(th.id);
     const asMerc = clone(th); (asMerc as { thrall?: boolean }).thrall = false;
-    expect(P.fight.thrallDamage).toBe(0.9);
-    expect(fightMerc(s, th, 100).dps).toBeCloseTo(fightMerc(s, asMerc, 100).dps * P.fight.thrallDamage, 6);
+    expect(fightMerc(s, th, 100).dps).toBeCloseTo(fightMerc(s, asMerc, 100).dps, 6);
   });
   it('D-1103 point 1373: a thrall in the squad gains the quest\'s XP, as a merc does', () => {
     let s = newGame({ seed: 7 });
