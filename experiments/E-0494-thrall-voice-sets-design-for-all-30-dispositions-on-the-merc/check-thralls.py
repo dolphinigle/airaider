@@ -7,6 +7,9 @@
 #   - "master" is allowed (the designer, 2026-12-11, verbatim: "i think master is fine then. master still kinda work for mistress"); a title
 #     that names one leader's gender or rank is flagged: "mistress", the SOP's ADDRESS list (tools/pools.mts: sir, ma'am, captain, boss...),
 #     guv and chief (the clips are recorded once and shared by every company);
+#   - a thrall knows it is a thrall (the designer, 2026-12-11, verbatim: "\"unchain me\" should not be there. the dialgoues should be such that
+#     the thralls knows theyre thralls"): a line demanding or bargaining for freedom (unchain, untie, let me go, free me, freedom, owe you,
+#     a deal), ordering the leader ("Lead.", "Don't push.", "Don't touch me."), or a hired merc's employee talk (guv, chief, boss) is flagged;
 #   - the SOP's FIGURATIVE words (tools/pools.mts: "bites" and the like) in a line;
 #   - refusal-trip words in a direction or cue (E-0365: "thrilled by violence" with a gore word was refused twice): Claude's list.
 #   python3 check-thralls.py [files...]   (default: E-0365's 40 thrall sets and this folder's 20 captivity sets)
@@ -35,6 +38,8 @@ ORD = r'\b(stay|careful|keep up|behind me|follow|formation|move out|watch out|st
 RACE = r'\b(orc|orcs|elf|elves|elven|human|cat|catkin|wolf|wolfkin|dragon|dragonkin|kin|fur|furry|tail|tails|ears|scales)\b'
 ADDRESS = r"\b(mistress|my lord|my lady|milord|milady|sir|ma'am|madam|captain|commander|boss|guv|chief)\b"
 FIGURATIVE = r'\b(bites?|biting|bit me|stings? (?:me|you)|howls? at|whispers? to me|screams? at|sings? to me|groans? at|creaks? at)\b'
+DEMAND = r"\b(unchain|untie|unlock|let me go|let me out|free me|set me free|release me|freedom|owe you|a deal|deal\?|pay me|my cut|my wage)\b"
+ORDER_LEADER = r"^(\.\.\.)?(lead(?! on)|back off|don't push|don't touch|hands off|leave me|get lost|move)\b"
 REFUSAL = r'\b(violence|violent|blood|bloody|gore|kill|killing|murder|torture|whip|whipped|gag|gagged|bound|tied|slave|slavery|naked|sexy|sexual)\b'
 MUFFLE = r"^[MmNnHhFfPpGgRr~?!.,\- ]+$"
 words = lambda t: len(re.findall(r"[A-Za-z0-9][A-Za-z0-9'~-]*", t))
@@ -65,8 +70,10 @@ for f in files:
                 n = words(t); lens[min(n, 5)] += 1
                 if not 1 <= n <= (4 if name in THEATRICAL else 3): P.append(f'{k} {n} words: {t!r}')
                 if k in ('job', 'quest') and re.search(ORD, t, re.I): P.append(f'order? {k} {t!r}')
-                for m in set(re.findall(ADDRESS, t, re.I)): P.append(f'address {m!r} in {t!r}')
+                for m in set(re.findall(ADDRESS, t, re.I)): P.append(f'not a thrall: a title or employee talk {m!r} in {t!r}')
                 for m in set(re.findall(FIGURATIVE, t, re.I)): P.append(f'figurative {m!r} in {t!r}')
+                for m in set(re.findall(DEMAND, t, re.I)): P.append(f'not a thrall: freedom or a bargain {m!r} in {t!r}')
+                if re.search(ORDER_LEADER, t, re.I): P.append(f'not a thrall: an order to the leader {t!r}')
         so = s.get('sounds', {})
         if list(so) != SOUNDS: P.append(f'sound keys {list(so)}')
         for k, t in so.items():
