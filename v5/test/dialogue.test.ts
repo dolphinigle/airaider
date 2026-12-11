@@ -286,7 +286,7 @@ describe('D-0358 sparse dialogue', () => {
     const cr = aiRequests(s)[0]!;
     if (cr.kind !== 'recruit') throw new Error('recruit');
     expect(cr.archetypes.every(a => a.greet === undefined)).toBe(true);
-    expect(recruitPrompt(cr).user).toContain('Archetypes that fit them, and how each talks:');
+    expect(recruitPrompt(cr).user).toContain('Archetypes that fit who they were:');
   });
   it('D-0614, D-0622: about half of the mercs\' greetings are dealt the name, by hash, no rng drawn; a captive has no greeting to deal', () => {
     let named = 0, total = 0;

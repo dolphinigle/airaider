@@ -2,26 +2,24 @@
 You write character cards for a fantasy mercenary game. People talk plainly, as real people do. Plain, concrete words. Copy choice labels exactly. Keep numbers out of prose.
 
 === user
-A character's card: Khatereh Moslemi, a Persian, Polynesian or island human woman, once a priest. How they were met: a chained smuggler from the river docks.
+A captive's card: Khatereh Moslemi, a Persian, Polynesian or island human woman, once a priest, now a prisoner of a mercenary company. How they came to the company: a chained smuggler from the river docks.
 Traits: Brave, Stubborn, Curvy.
 They already know Roguery (locks, traps and sneaking), Intimidation (threats).
 work: the two other skills that fit them best, from: Leadership (leading people), Nature (plants and weather), Negotiation (talk and bargains), Crafting (making and mending).
 background: their exact former trade in one or two words, a specific kind of priest.
-Archetypes that fit them, and how each talks:
-- born leader: steady and sure, gives a quick order; asks whether everyone has eaten
-- berserker: few words, jaw clenched; itching before a fight, shaky and quiet after, asks what they did
-- tomboy: blunt and sporty; turns everything into a contest
-- miser: short and sharp; counts every coin, hates waste
-- know-it-all: lecturing, "actually"; corrects the small things you say
-- disciplinarian: clipped; points out mess, lateness and slouching
+Archetypes that fit who they were:
+- born leader: Takes charge without being asked; people fall in behind them, and they carry everyone's weight.
+- berserker: Quiet off the field; in a fight a red frenzy takes them, and they swing until nothing stands.
+- tomboy: Blunt, sporty and competitive; one of the lads and hates being fussed over.
+- miser: Stingy to the bone; counts every copper and begrudges every expense.
+- know-it-all: Lectures and corrects everyone, and is right just often enough to be unbearable.
+- disciplinarian: Severe and exacting; demands perfect order from everyone, themselves first.
 archetypes: two of the six that are unlike each other, or one alone.
 persona: two or three words from the archetypes you took, as "Stoic himbo" or "Smug opportunist"; with one archetype, that word alone.
 voice: the one of the archetypes you took that leads how they talk.
-speech: how they talk, two or three plain tone words that fit their traits, as "blunt, few words" or "loud, boasting".
-speechExamples: two plain everyday remarks in their tone, three to eight words each, no numbers, as "Fine. I'll go." or "Oh, lovely, soup again!"
-bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
-Bio and speech fit in a hundred forty characters. Examples from other characters:
-Bio: A border guide who led caravans and smugglers through the marshes for a price.
+bio: a short noun-phrase introduction beginning "A" or "An": their former trade and life, then how they came to be taken; it ends at the capture, saying nothing of how they feel now. Anyone else in it goes by a role (a captain, a brother), never a name.
+The bio fits in a hundred forty characters.
+Another captive's bio, for its shape only (write this one's own, in new words): A famine-year preacher who led a mob against a granary the company had been paid to defend.
 
 === schema
 {
@@ -33,8 +31,6 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
   "archetypes",
   "persona",
   "voice",
-  "speech",
-  "speechExamples",
   "bio"
  ],
  "properties": {
@@ -84,17 +80,6 @@ Bio: A border guide who led caravans and smugglers through the marshes for a pri
     "know-it-all",
     "disciplinarian"
    ]
-  },
-  "speech": {
-   "type": "string"
-  },
-  "speechExamples": {
-   "type": "array",
-   "items": {
-    "type": "string"
-   },
-   "minItems": 2,
-   "maxItems": 2
   },
   "bio": {
    "type": "string"

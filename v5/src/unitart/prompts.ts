@@ -95,7 +95,9 @@ export function splashPrompt(sp: ArtSpec): string {
     NO_TEXT,
     STYLE,
     RENDER,
-    'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects and the four portraits.',
+    // D-1103 point 1400 (the designer: "remove the no scenery rule"; "its fine to even draw the room they are in"; "the room is partially drawn, e.g., tokyo afterschool summoners"): a vignette, fading to transparent
+    'Vignette: behind the splash character, a partial background of where they are (the place the pose names, else a place that fits them), up to the room they are in, that fades out to transparent well before the edges of the splash part, never a full rectangle; the faces have none.',
+    'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
   ].join('\n');
 }
 

@@ -152,7 +152,7 @@ describe('D-0428 S5: the Pens door and the captive reveal call', () => {
     expect(m.captive).toBe(true);
     expect(reqs).toHaveLength(1);
     const p = promptFor(reqs[0]!);
-    expect(p.user).toMatch(/^A character's card: /);
+    expect(p.user).toMatch(/^A captive's card: /);
     expect(p.user.length + p.system.length).toBeLessThan(3400); // D-0594: the recruit call writes nine fields, the greeting among them (ai.test.ts); D-0622: six Persona samples; E-0215 round 5: a Talks cue per archetype
     const fallback = m.name;
     s = step(s, choices(s).find(c => c.cmd.t === 'keep')!.cmd).state;

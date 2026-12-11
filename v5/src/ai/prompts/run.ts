@@ -6,7 +6,7 @@
 
 import type { RunReq } from '../../engine/types';
 import type { AiPrompt } from '../types';
-import { BUBBLE, FACES, TIES, arr, foeWords, obj, str, strEnum, type Schema } from './common';
+import { BUBBLE, FACES, TIES, an, arr, foeWords, obj, str, strEnum, type Schema } from './common';
 import { ODDS_WORDS } from '../../engine/quest/dialogue';
 import { hash } from '../../engine/util';
 
@@ -38,8 +38,10 @@ const CHECK_EX: [desc: string, then: string, before: string, after: string][] = 
 
 /** a merc as one plain line: id, name, persona and traits, its ties to the squad as background (D-1123: the blurb, only for family or a status; D-1159: TIES), then how they talk, a dealt quirk (D-0548: the part after the semicolon,
  *  on the after lines' request of one quest in P.ai.quirkEvery) and their own sample lines; empty parts left out */
-function mercLine(m: RunReq['party'][number]): string {
-  const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [m.persona, m.traits.join(', ')].filter(Boolean).join('; ');
+export function mercLine(m: RunReq['party'][number]): string {
+  // D-1103 point 1399 (the designer: thrall speech "is a whiplash compared to their disposition"): a thrall's persona is who it was, its voice its disposition's
+  const persona = m.thrall && m.persona ? `once ${an(m.persona.toLowerCase())}` : m.persona;
+  const [tone = '', quirk = ''] = m.speech.split(';').map(x => x.trim()), who = [persona, m.traits.join(', ')].filter(Boolean).join('; ');
   const says = (m.speechExamples ?? []).map(x => `"${x}"`).join(' ');
   return `${m.id} ${m.name}${m.gender ? `, a ${m.gender}` : ''}${m.thrall ? `, a thrall, ${m.thrall}` : ''}${who ? `: ${who}` : ''}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; others may call ${m.name.split(' ')[0]} ${m.leader} at times.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}; another merc may call them that in one bubble, once in the whole reply.` : ''}${m.ties?.length ? ` Background: ${m.ties.join('; ')}.` : ''}${tone ? ` Talks: ${tone}.` : ''}${quirk ? ` Habit, used in just one of their lines: ${quirk}.` : ''}${says ? ` At the fort says things like: ${says}` : ''}`;
 }

@@ -87,6 +87,7 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 | speechExamples[0] card line | `gold-samples.json`, 30 personas, one dealt from another persona | CARD pool, 25 traits × 2-3 | 🟡 | a "leader drops by" pool per archetype, ~100, beside the remark |
 | lines.job / quest / gift | one fixed "Fine. I'll get started." | BARK, 4 voices × 3 × 3 | ❌ | pool per archetype × kind, ~50 each; **the engine deals a line each time, no AI** (generic by design; the call shrinks) |
 | bio | one fixed bio | template: race, background, place, turn | ❌ | pool per background group (~30), with `{race}` `{place}` slots; dealt one as example |
+| bio, a captive or thrall (D-1103 point 1399) | `captive-bios.json`, 28 backgrounds × 100 (E-0500), one dealt | the same pool, by hash | ✅ | its card writes no voice (speech, examples, greeting, lines, quirk): the thrall call does |
 | persona, speech | fixed labels | archetype name; none | ✅ labels (copy under 1%) | keep; offline speech from the archetype's talk cue |
 | quartersUse | two fixed | none | 🟡 | pool per good (~10 each), offline shown beside the good |
 
@@ -133,6 +134,7 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 
 | Field | Pool now | Offline now | Status | Proposal |
 |---|---|---|---|---|
+| speech (tone words; D-1103 point 1399) | none (a label field) | `THRALL_TONE`, 30 dispositions (`roster/archetypes.ts`) | ✅ label | the reply also sets the speech examples (its greeting and first job line); offline, a greeting and a job line of the pool |
 | greeting, job, quest, thanks | `thrall-speech`, 30 dispositions × 4 moments × 20 (E-0496); two a moment dealt into the call by hash | the same pool, by hash of the unit and week (greeting: seed and unit); the card's bubble for the greeting | ✅ | grow to 100 a moment if the log audit finds copies (E-0498: 5 of 42 near-copies) |
 
 Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`, 5,185, E-0470) and side-quest clients (`quest-givers.json`, E-0470).

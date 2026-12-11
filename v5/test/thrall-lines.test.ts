@@ -144,16 +144,17 @@ describe('D-1103 point 1388: the prompt and the check', () => {
     expect(p.user).toMatch(/up to twelve words/);
     expect(p.user).toMatch(/up to eight words each/);
     for (const x of [...r.like.greeting, ...r.like.job, ...r.like.quest, ...r.like.gift]) expect(p.user).toContain(`"${x}"`);
-    expect(Object.keys((p.schema as { properties: Record<string, unknown> }).properties)).toEqual(['greeting', 'lines']);
-    const d = thrallPrompt({ ...r, disposition: 'Defiant', gloss: '', manner: undefined, speech: 'clipped, sullen' });
-    expect(d.user).toContain("This thrall's disposition: Defiant. They talk clipped, sullen.");
+    expect(Object.keys((p.schema as { properties: Record<string, unknown> }).properties)).toEqual(['speech', 'greeting', 'lines']); // point 1399: its tone words too
+    const d = thrallPrompt({ ...r, disposition: 'Defiant', gloss: '', manner: undefined });
+    expect(d.user).toContain("This thrall's disposition: Defiant.");
+    expect(d.user).toMatch(/speech: how they talk, two or three plain tone words that fit the disposition/);
   });
 
   it('the check keeps short lines, drops a long one or a number (that moment keeps the pool), and strips wrapping quotes', () => {
     const r = { id: 'thrall:u1:Defiant', kind: 'thrall', ref: 'u1', week: 1, disposition: 'Defiant', gloss: '', like: { greeting: [], job: [], quest: [], gift: [] }, fallback: {} } as ThrallReq;
     const c = checkReply(r, { greeting: '"What now?"', lines: { job: ['Fine.', 'This is a much much much much much too long line for a bark'], quest: ['I have 3 knives.'], gift: ['Thanks.', 'Huh.'] } });
     expect(c.ok).toEqual({ greeting: 'What now?', lines: { job: ['Fine.'], gift: ['Thanks.', 'Huh.'] } });
-    expect(c.bad).toEqual(['lines.quest']);
+    expect(c.bad).toEqual(['speech', 'lines.quest']); // point 1399: no tone words in this reply
   });
 });
 

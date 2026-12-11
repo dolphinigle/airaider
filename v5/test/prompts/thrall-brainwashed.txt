@@ -6,6 +6,7 @@ A thrall is a captive owned by the leader of a mercenary company: kept in a cell
 This thrall's disposition: Brainwashed, calm and glad to serve without knowing why.
 Every line is very short and flat, like mind-controlled speech, with unnatural pauses that break a word or a phrase.
 They know they are a thrall and speak from that place: they do as they are told, in the mood their disposition gives them. Most lines use no name or title for the leader; one now and then says "master".
+speech: how they talk, two or three plain tone words that fit the disposition, as "curt, flat" or "bright, chatty".
 Write what they say to the leader, in plain, straight words:
 greeting: one line for when the leader comes to see them, up to twelve words.
 lines.job: two lines for being put to work, that suit every kind of work, up to eight words each.
@@ -22,10 +23,14 @@ Other thralls of this disposition said these. Take their manner only, in new wor
  "type": "object",
  "additionalProperties": false,
  "required": [
+  "speech",
   "greeting",
   "lines"
  ],
  "properties": {
+  "speech": {
+   "type": "string"
+  },
   "greeting": {
    "type": "string"
   },

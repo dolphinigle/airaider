@@ -178,5 +178,22 @@ export const THRALL_MANNER: Readonly<Record<string, string>> = {
   'Gagged obedient': 'They are gagged: every line is only muffled sounds through the gag, soft and agreeable (like "Mm-hm." or "Mmh."), never a word.',
 };
 
+/** D-1103 point 1399 (the designer: thrall speech "is a whiplash compared to their disposition"; the thrall call is "the only AI call for
+ *  voice"): a thrall's tone words with the AI off and until its call's reply lands, by disposition (Claude's words, the label shape of the
+ *  card's "blunt, few words"). */
+export const THRALL_TONE: Readonly<Record<string, string>> = {
+  'Blind loyalty': 'eager, adoring', Brainwashed: 'flat, broken pauses', 'Broken will': 'faint, stammering, few words',
+  'Captured noble': 'haughty, offended', Charmer: 'teasing, warm', 'Cheerful survivor': 'bright, chatty', Cold: 'curt, flat',
+  'Content in slavery': 'easy, contented', Defiant: 'sullen, sharp', Devoted: 'warm, devoted', Docile: 'meek, eager to please',
+  Dramatic: 'grand, theatrical', 'Earnest worker': 'earnest, dutiful', Enduring: 'steady, uncomplaining', Fearful: 'nervous, quick',
+  'Gagged defiant': 'muffled, angry', 'Gagged obedient': 'muffled, soft', Longing: 'quiet, wistful', Masochistic: 'keen, hungry for work',
+  Menacing: 'soft, unsettling', Obsessive: 'intent, clingy', 'Perfectly trained': 'crisp, formal', Resentful: 'bitter, short',
+  Resigned: 'dry, tired', Schemer: 'smooth, probing', Serene: 'calm, gentle', Shy: 'timid, halting', Unruffled: 'relaxed, easygoing',
+  Violent: 'harsh, threatening', Willing: 'calm, glad',
+};
+/** Point 1399: a thrall's speech examples with the AI off and until its call lands: a greeting and a job line of its disposition's pool. */
+export const thrallVoiceLines = (key: string, disposition: string): string[] =>
+  [dealtThrallLine(`${key}:voice:greeting`, disposition, 'greeting'), dealtThrallLine(`${key}:voice:job`, disposition, 'job')].filter(Boolean);
+
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */
 export const fallbackPersona = (deal: readonly DealtArchetype[]): string => (deal[0] ? deal[0].name[0]!.toUpperCase() + deal[0].name.slice(1) : '');

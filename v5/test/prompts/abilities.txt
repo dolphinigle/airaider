@@ -14,7 +14,7 @@ move: the move that fits them best:
 - Weaken: hits the front foe and weakens its hits for a while
 - Heavy Attack: slow, heavy hits on the front foe
 mods: three different touches that shape the move, from: Poisonous (its hits poison), Berserking (stronger as it gets hurt), Executioner (stronger against hurt foes), Keen (more crits), Lumbering (strong at first, then fading), Potent (more damage).
-name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly.
+name: a fantasy-skill name for the move, two or three words saying what it does, as this merc would name it: a humble merc plainly, a proud one grandly, a cruel one menacingly. For example, Weaken might be "Cobra Smoke Ring".
 
 === schema
 {

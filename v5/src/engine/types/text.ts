@@ -47,6 +47,7 @@ export interface RecruitReq extends ReqBase {
   quarters?: { n: number; pools: Record<string, string[]> }; // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods, pick n a tier from each tier's pool (keys "2"-"4"); absent for a captive
   leader?: string;                               // D-1103 point 914: the avatar's title, what the company calls the leader the recruit talks to
   name: string; atom: string;                    // D-1186: the person's dealt name, given whole (the AI never writes or completes it); a dealt word for the backstory
+  bioLike?: string;                              // D-1103 point 1399: a held unit's example bio, dealt from its background's captive bios (E-0500)
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
   archetypes: { name: string; what: string; trait: string; talk: string; greet?: string; remark?: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5); greet: D-1103 point 1214, a merc's first greeting dealt from that archetype's pool (E-0474); remark: point 1281, an everyday remark from its small-talk pool (E-0477)
   named?: boolean;                               // D-0614, D-0622: whether its greeting gives its first name (about half); absent for a captive
@@ -113,7 +114,6 @@ export interface ThrallReq extends ReqBase {
   kind: 'thrall';
   disposition: string; gloss: string;           // the disposition (roster's TEMPERAMENTS) and its plain gloss ('' for a thrall-table temperament)
   manner?: string;                               // the designer's ruled manner (Brainwashed, Broken will), one sentence
-  speech?: string;                               // the unit's own tone words (its recruit call's `speech`, the quirk left off)
   like: { greeting: string[]; job: string[]; quest: string[]; gift: string[] }; // dealt by hash from the disposition's pool (thrall-speech.json)
 }
 

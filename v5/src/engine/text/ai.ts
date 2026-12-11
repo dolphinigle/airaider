@@ -28,11 +28,11 @@ import type {
   AbilityMod, AiRequest, BarkOn, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, thrallSpeechGloss, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
-import { bossGender, bossWord, questPlace, ticketPrefix } from './index';
+import { bossGender, bossWord, captiveBioLike, questPlace, ticketPrefix } from './index';
 import { pooledMoveName } from '../names/moves';
 import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
@@ -58,15 +58,16 @@ const foundWords = (text: string): string => {
   return (i >= 0 ? text.slice(i + 2) : text).replace(/[★½\d]/g, '').replace(/\s+/g, ' ').trim();
 };
 /** D-1103 point 1236: where a Stranger was found, for its recruit writer: "found on a quest at the salt marsh", "met at the Inn". */
-const metWords = (o: Merc['origin']): string => {
+const metWords = (o: Merc['origin'], held = false): string => {
   if (!o) return '';
   const fac = o.faction ? FACTION[o.faction]?.name : undefined;
+  // D-1103 point 1399 (the designer's thrall bio "came seeking the company's fame and found a place among its fighters"): a captive or thrall is taken, never met
   switch (o.from) {
-    case 'quest': return o.where ? `found on a quest at ${o.where}` : 'found on a quest';
-    case 'inn': return 'met at the Inn';
+    case 'quest': return held ? (o.where ? `taken on a quest at ${o.where}` : 'taken on a quest') : o.where ? `found on a quest at ${o.where}` : 'found on a quest';
+    case 'inn': return held ? 'handed over at the Inn' : 'met at the Inn';
     case 'market': return 'bought at the Market';
     case 'captiveMarket': return 'bought at the Captive Market';
-    case 'prestige': return 'came for the company\'s fame';
+    case 'prestige': return held ? 'given to the company as a prize for its fame' : 'came for the company\'s fame';
     case 'contract': return 'part of a request\'s payment';
     case 'faction': return fac ? `sent by the ${fac.replace(/^The /, '')}` : 'sent by a faction';
     default: return '';
@@ -192,7 +193,8 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
   if (!d) return;
   const key = `${s.seed}:${m.id}`;
   // D-0548: a rare speech quirk, hashed (no gameplay rng)
-  const quirk = hash(`${key}:quirk`) % 100 < P.ai.quirkChance * 100 ? hashPick(`${key}:quirkPick`, QUIRKS) : undefined;
+  const held = !!(m.captive || m.thrall), quirk = !held && hash(`${key}:quirk`) % 100 < P.ai.quirkChance * 100 ? hashPick(`${key}:quirkPick`, QUIRKS) : undefined; // point 1399: a held unit's voice is the thrall call's
+  const bioLike = held ? captiveBioLike(s, m.id, traitOf(m, 'background')) : '';
   // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
   const known = [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])];
   const fights = BATTLE_SKILLS.filter(k => m.skills[k]).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k));
@@ -204,11 +206,11 @@ export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
     id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(avatarTitle(s) && !isAvatar(m) ? { leader: avatarTitle(s) } : {}), ...(m.captive ? { captive: true as const } : {}),
     race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
     traits: m.traits.filter(t => ['body', 'build', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines); D-1212: the Body type rides along
-    found: [m.ticket ? foundWords(m.ticket) : '', metWords(m.origin)].filter(Boolean).join(', '), // D-1103 point 1236: and where
+    found: [m.ticket ? foundWords(m.ticket) : '', metWords(m.origin, held)].filter(Boolean).join(', '), // D-1103 point 1236: and where
     known, fights, ...(does && !m.captive ? { does } : {}),
     work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
     battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
-    name: m.name, atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}), // D-1186: the dealt name, whole
+    name: m.name, atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}), ...(bioLike ? { bioLike } : {}), // D-1186: the dealt name, whole
     // D-0619; D-1103 point 1214 (E-0474): a merc's call is dealt one greeting from each archetype's written pool, hashed (a captive has no greeting, D-0613);
     // point 1281 (E-0477): and one everyday remark from its small-talk pool
     archetypes: unitArchetypes(s.seed, m).map(a => (m.captive ? a : { ...a, greet: dealtGreeting(key, a.name), remark: dealtRemark(key, a.name) })),
@@ -385,10 +387,14 @@ export function thrallRequest(s: GameState, m: Merc): void {
   // a reply landed (an AI line stands), or the player wrote every line: nothing to ask
   const kinds = ['greeting', 'job', 'quest', 'gift'] as const, has = (k: typeof kinds[number]): boolean => (k === 'greeting' ? !!m.greeting : !!m.barks?.[k]?.length);
   if (!d || kinds.some(k => has(k) && !playerLine(m, k)) || kinds.every(k => playerLine(m, k)) || s.ai.requests.some(r => r.id === id)) return;
-  const key = `${s.seed}:${m.id}:${d}`, like = (on: 'greeting' | BarkOn): string[] => dealtThrallLines(key, d, on, 2);
-  const speech = THRALL_MANNER[d] ? '' : (m.speech ?? '').split(';')[0]!.trim(), gloss = thrallSpeechGloss(d); // point 1388: a ruled manner stands alone (the cold read found "clipped, sullen" fighting Brainwashed's)
+  const key = `${s.seed}:${m.id}:${d}`, like = (on: 'greeting' | BarkOn): string[] => dealtThrallLines(key, d, on, 2), gloss = thrallSpeechGloss(d);
+  // D-1103 point 1399 (the designer: "it should be the only AI call for voice right?"): the card call writes a held unit no voice; its
+  // tone words and speech examples are its disposition's, from the pool now (the AI-off text) and from this call's reply when it lands
+  m.speech = THRALL_TONE[d] ?? 'plain';
+  m.speechExamples = thrallVoiceLines(key, d);
+  delete m.speechExample;
   put(s, {
-    id, kind: 'thrall', ref: m.id, week: s.week + 1, disposition: d, gloss, ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}), ...(speech ? { speech } : {}),
+    id, kind: 'thrall', ref: m.id, week: s.week + 1, disposition: d, gloss, ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}),
     like: { greeting: like('greeting'), job: like('job'), quest: like('quest'), gift: like('gift') },
     fallback: { greeting: dealtThrallLine(`${s.seed}:${m.id}:greeting`, d, 'greeting'), lines: Object.fromEntries((['job', 'quest', 'gift'] as const).map(on => [on, [dealtThrallLine(`${m.id}:${s.week}:${on}`, d, on)]])) },
   });
@@ -571,6 +577,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       });
       break;
     case 'thrall': { // point 1388: the greeting one or two short sentences; two short lines a moment, a moment with none keeps the pool
+      f('speech', line(out.speech, 40)); // point 1399: its tone words
       if ('greeting' in out) f('greeting', greetingUtterance(unlabel(out.greeting)));
       const o = obj(out.lines), kept: Record<string, string[]> = {};
       for (const k of ['job', 'quest', 'gift']) {
@@ -633,6 +640,10 @@ function applyThrall(s: GameState, req: Req<'thrall'>, ok: Record<string, unknow
   if (!m || dispositionOf(m) !== req.disposition) return;
   if (typeof ok.greeting === 'string' && !playerLine(m, 'greeting')) m.greeting = ok.greeting;
   if (ok.lines) m.barks = { ...(m.barks ?? {}), ...Object.fromEntries(Object.entries(ok.lines as Record<string, string[]>).filter(([on]) => !playerLine(m, on as BarkOn))) }; // the player's edited lines stay
+  // point 1399: its voice for every later call (quest bubbles, the report): its tone words, and its greeting and a job line as its examples
+  if (typeof ok.speech === 'string') m.speech = ok.speech;
+  const says = [m.greeting, m.barks?.job?.[0]].filter((x): x is string => !!x);
+  if (says.length === 2) m.speechExamples = says;
   if (m.thrall && m.greeting) say(ev, `${m.name}: “${m.greeting}”`);
 }
 

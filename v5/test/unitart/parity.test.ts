@@ -25,7 +25,8 @@ function v76spec(sp: ArtSpec, m: string): ArtSpec {
 const raw = (p: string) => readFileSync(resolve(RAW!, p), 'utf8');
 /** D-1103 point 919 added the sharpness line and "a rough layout guide" to the sheet prompt, point 924 the ink line to both; the rest
  *  is still E-0429's word for word. */
-const noInk = (p: string): string => p.split('\n').filter(l => !l.startsWith('Ink and paint: ')).join('\n');
+const noInk = (p: string): string => p.split('\n').filter(l => !l.startsWith('Ink and paint: ') && !l.startsWith('Vignette: ')) // D-1103 point 1400: the splash's vignette line, after E-0429
+  .map(l => l.replace(", their effects, the splash's vignette and the four portraits.", ', their effects and the four portraits.')).join('\n');
 const pre919 = (p: string): string => noInk(p.replace(', a rough layout guide', '')).split('\n').filter(l => !l.startsWith('Sharpness: ')).join('\n');
 /** D-1103 point 1057 (E-0462, magenta, no effects drawn): the sheet's four changed phrases back to E-0429's, its Effects line dropped,
  *  its magenta Background line back to the transparent one. */

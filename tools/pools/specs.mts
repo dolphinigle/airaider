@@ -245,6 +245,18 @@ const bios: PoolSpec = {
   words: [7, 24], chars: 140, check: (x: string) => /^An? /.test(x) && !/\b(he|she|his|her|him)\b/i.test(x),
 };
 
+// D-1103 point 1399 (E-0500; the designer: "their bios for thralls are often wrong, feels like its merc bio instead of thrall"): a captive's
+// or thrall's bio, the dealt example of the card call for a held unit and its text with the AI off. It ends at the capture: the disposition
+// (what captivity made of them) is the player's to change, so the bio never says how they feel now.
+const E0500 = 'E-0500-captive-bios-pool-a-held-unit-s-bio-is-its-old-trade-and-how';
+const captiveBios: PoolSpec = {
+  name: 'captive-bios', kind: 'long', exp: E0500, out: `${OUT}/captive-bios.json`, size: 100, over: 1.2,
+  keys: () => BACKGROUNDS.map(b => ({ key: b, brief: `The background: ${b.toLowerCase()}.` })),
+  system: [SHIP, 'A mercenary company takes prisoners on its quests and raids, buys them at market, or has them handed over, and keeps them at its fort as captives and thralls. Write the bio on a captive\'s card: a short noun phrase that begins "A" or "An", eight to twenty words: their former trade and life, then how they came to be taken, as "A river smuggler, caught with a hold full of salt when the company stopped the barge." It ends at the capture: nothing of how they feel now or what they do at the fort. It fits anyone of the background given, of any people, man or woman: no race, no "he" or "she", no names (anyone else is a role: a captain, a brother, a rival). These are examples the game\'s AI writer is shown to write its own, so each is a different take: vary how they were taken (beaten in a fight, caught in a raid, run down after a battle, sold for a debt, handed over by a rival or their own people, bought at a slave market, caught stealing from the company, found hiding in a ruin, surrendered to save others, taken from a wreck) and the opening words. Plain, specific and human: facts, not a punchline, a witty twist or a quotable turn; no grand or tragic clichés.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, 'captive bios for this background')}`,
+  words: [7, 24], chars: 140, check: (x: string) => /^An? /.test(x) && !/\b(he|she|his|her|him|hers|himself|herself)\b/i.test(x),
+};
+
 const ART_KEYS = (): Key[] => Object.keys(ART).map(k => { const [race, g] = k.split('-'); return { key: k, brief: `Race: ${race === 'northerner' ? 'a Northern human (Nordic or Slavic)' : race === 'westerner' ? 'a Western human (European or Greco-Roman)' : race === 'easterner' ? 'an Eastern human (East Asian)' : race === 'southerner' ? 'a Southern human (Persian, Polynesian or island)' : race}. Gender: ${g}.` }; });
 const thrallLooks: PoolSpec = {
   name: 'thrall-looks', kind: 'long', out: `${OUT}/thrall-looks.json`, size: 100, over: 1.2,
@@ -429,4 +441,4 @@ const thrallSpeech: PoolSpec = {
   check: (x: string, key: string) => !THRALL_GENDERED.test(x) && !NOT_THRALL.test(x) && (MUFFLED.has(key) ? MUFFLE(x) : !MUFFLE(x)),
 };
 
-export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech];
+export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech, captiveBios];
