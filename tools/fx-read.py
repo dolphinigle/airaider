@@ -11,7 +11,7 @@ does not inspect the overlays one by one (AGENTS.md: never read many images).
   python3 tools/fx-read.py <out-dir> '<set-name>=<frames-dir>/<prefix>:<layout>[|<hint>]' ...     layout: merc | foe1 | foe3
   hint: what the game knows of the set (its archetype or fight style), e.g. "a dragon: claws and jaws (natural), breath from the mouth"
 """
-import json, os, re, subprocess, sys, tempfile, threading
+import json, math, os, re, subprocess, sys, tempfile, threading
 from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -65,8 +65,23 @@ def frame_paths(spec):
     return name, layout, groups, hint
 
 
-def montage(group, out, *, numbered=False):
+def attack_view(path):
+    """Crop only empty horizontal canvas, giving measured anchors room at both sides."""
+    with Image.open(path) as frame:
+        width, height = frame.size
+        mask = frame.getchannel('A').point(lambda value: 255 if value > 40 else 0)
+        box = mask.getbbox()
+    if not box:
+        raise ValueError('Wide attack has no visible silhouette')
+    left, top, right, bottom = box
+    padding = max(1, math.ceil(0.02 * max(right - left, bottom - top)))
+    return (max(0, left - padding), 0, min(width, right + padding), height), (width, height)
+
+
+def montage(group, out, *, numbered=False, attack_crop=None):
     ims = [(r, Image.open(p).convert('RGBA')) for r, p in group]
+    if attack_crop is not None:
+        ims = [(role, im.crop(attack_crop) if role == 'attack' else im) for role, im in ims]
     H0 = max(im.height for _, im in ims)
     # rows of cells, each frame at one scale; pick the scale so the montage is about 1.15 MP
     for s in [x / 100 for x in range(90, 15, -2)]:

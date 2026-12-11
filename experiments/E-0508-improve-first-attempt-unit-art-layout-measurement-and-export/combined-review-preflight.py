@@ -1,0 +1,213 @@
+"""Reproduce the four combined review variants and regression checks without provider calls."""
+
+import argparse
+import json
+from pathlib import Path
+import shutil
+import sys
+from tempfile import TemporaryDirectory
+
+import numpy as np
+
+HERE = Path(__file__).resolve().parent
+REPO = HERE.parents[1]
+sys.dont_write_bytecode = True
+sys.path[:0] = [str(REPO / 'v6/tools' / owner) for owner in ('merc-looks', 'thrall-looks')]
+import sprite_review as sprite
+import thrall_review as thrall
+from alpha_export import ALPHA_PROOF, EXPORTS, ORIGINAL, rgba, validate_with_alpha
+
+EXPERIMENTS = HERE.parent
+MERC = next(EXPERIMENTS.glob('E-0505-*')) / 'raw/vignette-v2-fair/window-1'
+THRALL = next(EXPERIMENTS.glob('E-0506-*')) / 'raw/vignette-v2'
+CASES = {
+    'merc-normal': (MERC / 'catkin-man/two-handed-graceful-3', False, False),
+    'merc-standing': (MERC / 'wolfkin-man/single-weapon-3', False, True),
+    'thrall-normal': (THRALL / 'catkin-man/thrall-artistry-1', True, False),
+    'thrall-standing': (THRALL / 'catkin-man/thrall-animal-handling-2', True, True),
+}
+ALPHA_CASES = {
+    MERC / 'catkin-woman/frost-magic-3': 28,
+    MERC / 'northerner-woman/crossbow-3': 3,
+    THRALL / 'elf-woman/thrall-animal-handling-2': 5,
+    THRALL / 'westerner-man/thrall-alchemy-2': 8,
+}
+
+
+def no_provider(*_args, **_kwargs):
+    raise AssertionError('Offline preflight attempted a provider read')
+
+
+def copy_files(source, target, names):
+    target.mkdir()
+    for name in names:
+        shutil.copyfile(source / name, target / name)
+
+
+def render(destination):
+    captures = {}
+    for label, (source, captive, scale) in CASES.items():
+        work = destination / label
+        copy_files(source, work, (*sprite.SOURCES, 'prepared.json'))
+        if captive:
+            thrall.prepare(work)
+        else:
+            sprite.run(work, prepare_only=True)
+        before = source / 'sprite-review-prompt.txt'
+        after = work / 'sprite-review-prompt.txt'
+        shutil.copyfile(before, work / 'before.txt')
+        old = sprite.load(source / 'sprite-read.json')
+        assert old['prompt_sha256'] == sprite.digest(before)
+        assert old['images'] == sprite.hashes(source, old['images'])
+        prepared = sprite.load(work / 'sprite-prepared.json')
+        images = list(prepared['images'])
+        assert prepared['view_format'] == 'cropped-attack-v1'
+        assert images[4] == 'sprite-fx-attack.jpg' and len(images) == 5 + scale
+        assert not (work / 'sprite-read.json').exists()
+
+        # Legacy reads retain the exact prompt and image numbering they used.
+        fx = sprite.fx_module()
+        name, layout, groups, _ = fx.frame_paths(f'u={work / "u"}:merc')
+        report = sprite.load(source / 'sprite-cut-report.json')
+        scale_cases = sprite.eligible(report['checks'], sprite.cut.STAND_BAND)
+        roles = [role for group in groups for role, _ in group]
+        def legacy():
+            return sprite.prompt_for(sprite.load(work / 'spec.json'), roles, fx,
+                                     scale_cases, 2 + len(groups), view_format=None)
+        archived = thrall.with_thrall_policy(thrall.prepare_binding(work), legacy) if captive else legacy()
+        assert archived + '\n' == before.read_text(), label
+
+        captures[label] = {
+            'id': '/'.join(source.parts[-2:]), 'words_before': len(before.read_text().split()),
+            'words_after': prepared['word_count'], 'attack_view': prepared['attack_view'],
+            'before_sha256': sprite.digest(before), 'after_sha256': sprite.digest(after),
+            'system_words': len(prepared['system'].split()), 'images_sha256': prepared['images'],
+        }
+    return captures
+
+
+def saved_alpha():
+    cases = {}
+    for source, count in ALPHA_CASES.items():
+        with TemporaryDirectory(prefix='e0508-alpha-proof-') as temporary:
+            work = Path(temporary) / 'sample'
+            files = ('splash.png', *EXPORTS)
+            frozen = sprite.hashes(source, files)
+            copy_files(source, work, files)
+            validate_with_alpha(work / 'u')
+            proof = sprite.load(work / ALPHA_PROOF)
+            previous = rgba(work / ORIGINAL).copy()
+            expected = previous.copy()
+            expected[..., 3][expected[..., 3] == 254] = 255
+            assert np.array_equal(expected, rgba(work / 'u-splash.webp'))
+            assert proof['pixels_changed'] == count
+            assert frozen == sprite.hashes(source, files)
+            assert proof['unchanged_exports'] == sprite.hashes(work, proof['unchanged_exports'])
+            assert sprite.digest(work / 'splash.png') == frozen['splash.png']
+            cases['/'.join(source.parts[-2:])] = count
+    return cases
+
+
+def replay_legacy_read():
+    source = CASES['merc-normal'][0]
+    receipt = sprite.load(source / 'sprite-read.json')
+    assert 'view_format' not in receipt
+    with TemporaryDirectory(prefix='e0508-legacy-read-') as temporary:
+        work = Path(temporary) / source.name
+        names = (*sprite.SOURCES, *receipt['sha256'], *receipt['images'],
+                 'sprite-read.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt')
+        copy_files(source, work, names)
+        assert sprite.run(work) == 0
+        assert sprite.hashes(work, names) == sprite.hashes(source, names)
+
+
+def to_crop(x, y, view):
+    (left, top, right, bottom), (width, height) = view
+    return [(x * width / 10 - left) * 10 / (right - left - 1),
+            (y * height / 10 - top) * 10 / (bottom - top - 1)]
+
+
+def replay_one_read(destination):
+    work = destination / 'thrall-normal'
+    source = CASES['thrall-normal'][0]
+    receipt = sprite.load(source / 'sprite-read.json')
+    answer = sprite.read_answer(receipt['answer'])
+    saved = sprite.load(work / 'sprite-prepared.json')
+    view = saved['attack_view']
+    attack = answer['cells']['attack']
+    assert attack['sources'] == []
+    for name, point in attack['points'].items():
+        attack['points'][name] = to_crop(*point, view)
+    for item in attack['items']:
+        item.pop('glow', None)
+        # The original fixture's optional focus swing is outside the crop and
+        # unused by the FX system. Keep the real grip and release coordinates.
+        item.pop('swing', None)
+        for name in sprite.ITEM_POINTS:
+            if name in item:
+                item[name] = to_crop(*item[name], view)
+    assert all(answer[field] is True for field in (*sprite.FIELDS, 'restraint', 'effect_free'))
+    old = sprite.read_answer(receipt['answer'])['cells']['attack']['points']
+    restored = sprite.attack_coordinates(sprite.fractions(attack), view)
+    for name, coordinates in old.items():
+        assert np.allclose(restored['points'][name], np.array(coordinates) / 10)
+    endpoint = sprite.attack_coordinates(sprite.fractions({
+        'points': {'head': [0, 0], 'ground': [10, 10]}, 'items': [], 'sources': [],
+    }), view)['points']['ground']
+    assert np.allclose(endpoint, [(view[0][2] - 1) / view[1][0], (view[0][3] - 1) / view[1][1]])
+    calls = []
+    def simulated(images, prompt, system, timeout, meta):
+        calls.append(sprite.hashes(work, [path.name for path in images]))
+        assert calls[0] == saved['images']
+        assert 'Image 5 shows attack alone.' in prompt and system == sprite.SYSTEM
+        meta.update(receipt['call'])
+        return json.dumps(answer) + '}'
+    sprite.read_luna = simulated
+    try:
+        assert thrall.with_thrall_policy(thrall.prepare_binding(work), lambda: sprite.run(work)) == 0
+        assert thrall.verified(work)['portraits'] == 'pending'
+        assert thrall.verified(work)['look'] == 'catkin-man/thrall-artistry-1'
+    finally:
+        sprite.read_luna = no_provider
+    assert len(calls) == 1
+    assert thrall.with_thrall_policy(thrall.prepare_binding(work), lambda: sprite.run(work)) == 0
+    assert len(calls) == 1
+
+
+def reject_misses():
+    fx = sprite.fx_module()
+    work = MERC / 'catkin-woman/single-weapon-3'
+    saved = sprite.read_answer(sprite.load(work / 'sprite-read.json')['answer'])['cells']['attack']
+    frame, issues = fx.check('attack', work / 'u-attack.webp', sprite.fractions(saved))
+    assert 'attack: blade tip off the figure' in issues and not frame['items'][0]['ok']
+    for sample in ('{"a":', '{"a":true} {"b":0}', '{"a":true} commentary', '{"error":"No reliable measurements"}'):
+        try:
+            sprite.read_answer(sample)
+        except sprite.ReviewHold:
+            pass
+        else:
+            raise AssertionError(f'Malformed response accepted: {sample}')
+    assert sprite.read_answer('{"a":true}}') == {'a': True}
+
+
+def main():
+    args = argparse.ArgumentParser(description=__doc__)
+    args.add_argument('destination', type=Path)
+    folder = args.parse_args().destination.resolve()
+    folder.mkdir(parents=True)
+    sprite.read_luna = no_provider
+    captures = render(folder)
+    cases = saved_alpha()
+    reject_misses()
+    replay_one_read(folder)
+    replay_legacy_read()
+    (folder / 'system.txt').write_text(sprite.SYSTEM + '\n')
+    evidence = {'captures': captures, 'alpha_only_pixels': cases, 'normalization_replayed': True,
+                'legacy_prompts_byte_exact': True, 'legacy_receipt_reused': True,
+                'combined_reads_simulated': 1, 'provider_calls': 0}
+    sprite.replace_json(folder / 'manifest.json', evidence)
+    print(json.dumps(evidence, indent=2))
+
+
+if __name__ == '__main__':
+    main()

@@ -9,6 +9,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+from alpha_export import bound_alpha, validate_with_alpha
 from cut import cut
 from height import SPRITE_REVIEW_POLICY as POLICY, SPRITE_REVIEW_SOURCES as SOURCES, completed_height_read
 from install import CutoutAlphaError, FX_ROLES, digest, load, replace_json, validate_images
@@ -30,6 +31,7 @@ body_scale (consistent head, torso and limb proportions across poses, allowing p
 grounded (each pose has believable support at the ground line, including seated poses and strides).
 Give every boolean. Use false when a visible defect prevents a pass. Add a short notes string naming visible defects."""
 SYSTEM = 'Inspect the attached game sprites. Return only one JSON object.'
+ATTACK_VIEW = 'cropped-attack-v1'
 
 TOOLS = Path(__file__).resolve().parents[3] / 'tools'
 sys.path.insert(0, str(TOOLS))
@@ -79,7 +81,45 @@ def fractions(cell):
     return {'points': points, 'items': items, 'sources': sources}
 
 
-def write_effects(directory, fx, name, layout, groups, answer):
+def attack_coordinates(cell, view):
+    """Map the numbered crop's first and last pixel back to the full attack canvas."""
+    (left, top, right, bottom), (width, height) = view
+    x_scale = (right - left - 1) / width
+    y_scale = (bottom - top - 1) / height
+
+    def point(x, y):
+        return [left / width + x * x_scale, top / height + y * y_scale]
+
+    for name, coords in cell['points'].items():
+        cell['points'][name] = point(*coords)
+    for item in cell['items']:
+        for name in ITEM_POINTS:
+            if name in item:
+                item[name] = point(*item[name])
+        item['glow'] = [[*point(x, y), radius * y_scale] for x, y, radius in item['glow']]
+    for source in cell['sources']:
+        source['x'], source['y'] = point(source['x'], source['y'])
+        source['w'] *= x_scale
+        source['h'] *= y_scale
+    return cell
+
+
+def read_answer(text):
+    """Recover one valid object with a harmless extra terminal brace; leave data validation to the gates."""
+    bare = re.fullmatch(r'\s*```(?:json)?\s*(.*?)\s*```\s*', text, flags=re.S | re.I)
+    text = (bare.group(1) if bare else text).strip()
+    try:
+        answer, end = json.JSONDecoder().raw_decode(text)
+    except ValueError as error:
+        raise ReviewHold('Sprite read returned invalid JSON') from error
+    if not isinstance(answer, dict) or text[end:].strip() not in ('', '}'):
+        raise ReviewHold('Sprite read returned invalid JSON')
+    if isinstance(answer.get('error'), str):
+        raise ReviewHold('Sprite read returned an error: ' + answer['error'][:400])
+    return answer
+
+
+def write_effects(directory, fx, name, layout, groups, answer, attack_view=None):
     cells = answer.get('cells')
     roles = {role for group in groups for role, _ in group}
     if not isinstance(cells, dict) or cells.keys() != roles or not FX_ROLES <= roles:
@@ -88,7 +128,10 @@ def write_effects(directory, fx, name, layout, groups, answer):
     for group in groups:
         for role, path in group:
             try:
-                frame, warnings = fx.check(role, path, fractions(cells[role]))
+                cell = fractions(cells[role])
+                if attack_view is not None and role == 'attack':
+                    cell = attack_coordinates(cell, attack_view)
+                frame, warnings = fx.check(role, path, cell)
             except (TypeError, ValueError, KeyError, IndexError, AttributeError) as error:
                 raise ReviewHold(f'Malformed effects data for {role}: {error}') from error
             if role == 'attack':
@@ -130,24 +173,35 @@ def calibrate(report, answer, call):
     report['read'] = read
 
 
-def prompt_for(spec, roles, types, scale_cases, image_count):
+def prompt_for(spec, roles, types, scale_cases, image_count, *, view_format=ATTACK_VIEW):
     kit = re.split(r' (?:and|with) ', spec['gear'].split('. Finish the carried tools', 1)[0], maxsplit=1)[0]
     outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
     height = cut.ASK.split('Answer with only JSON:', 1)[0].replace('The image shows', 'Image 2 is only for height. It shows')
     height += 'Put these two numbers at the top level, rounded to the nearest 5 px tick.\n\n'
     definitions = types.PROMPT.split('For every cell give:', 1)[1].split('{hint}Answer', 1)[0]
     definitions = definitions.format(types=', '.join(f'{k} ({v})' for k, v in types.TYPES.items()))
+    if view_format == ATTACK_VIEW:
+        start = definitions.index('- Every item also gets')
+        end = definitions.index('- "sources"', start)
+        definitions = definitions[:start] + definitions[end:]
     definitions = definitions.replace("as a fraction of the frame's HEIGHT", 'in vertical grid steps')
     definitions = definitions.replace('as fractions of the frame', 'in grid steps')
     definitions = definitions.replace('attack, cast and work-b', 'attack and work-b')
     definitions = definitions.replace('windup, cast-windup or work cell', 'windup or work cell')
-    fx = f"""Images 3 through {image_count} are the only views for effects coordinates.
+    fx = f"""Images 3 through {image_count-1} show the other effects cells. Image {image_count} shows attack alone.
+Read each labelled frame on its own grid, 0 at the left/top and 10 at the right/bottom.
+For attack, the grid is cropped around the figure. Use this attack grid for its head, chest,
+ground and primary weapon, focus or natural strike. Mark that item as main. Put each point on
+the visible figure or held gear, with ground at the feet. Use decimals and write points [x, y]."""
+    if view_format is None:
+        fx = f"""Images 3 through {image_count} are the only views for effects coordinates.
 Use the numbered grid in the cell bearing the role's label, from 0 at the left/top to 10 at
 the right/bottom. Read coordinates directly as 0–10 grid numbers with decimals.
 The attack cell spans the full wide rectangle from its left 0 to its right 10. Read the
 figure and its weapon against that full grid. Give its head, chest and ground points and label
 its primary weapon, focus or natural strike as the main item.
-Write points as [x, y]. Use horizontal grid steps for widths and vertical grid steps for heights and radii.
+Write points as [x, y]. Use horizontal grid steps for widths and vertical grid steps for heights and radii."""
+    fx += f"""
 Return a top-level "cells" object with one key for every role: {', '.join(roles)}.
 Each role has "points", "items" and "sources". Use empty arrays when there are no items or sources.
 {definitions.strip()}"""
@@ -155,8 +209,38 @@ Each role has "points", "items" and "sources". Use empty arrays when there are n
               f"Expected body: {spec['body']}. Outfit: {outfit.rstrip('.')}. Main kit: {kit}.\n"
               f"Image 1 is the clean strip for visual review only.\n{SPRITE_POLICY}\n\n{height}\n{fx}")
     if scale_cases:
-        prompt += '\n' + LANDMARK_REQUEST.replace('Image 3 shows', f'Image {image_count + 1} is only for anatomy. It shows', 1)
+        if view_format == ATTACK_VIEW:
+            anatomy_roles = ', '.join(('idle', *scale_cases))
+            measurements = LANDMARK_REQUEST.split('For every role report ', 1)[1]
+            prompt += (f'\nImage {image_count + 1} is only for anatomy. It shows {anatomy_roles}. '
+                       'Use each listed frame’s own 0–512 px ruler, with 0 at its top. '
+                       'Return an "anatomy" object keyed by just those labels. For each listed role report '
+                       + measurements)
+        else:
+            prompt += '\n' + LANDMARK_REQUEST.replace('Image 3 shows', f'Image {image_count + 1} is only for anatomy. It shows', 1)
     return prompt
+
+
+def numbered_views(directory, fx, groups, cached, view_format):
+    images = []
+    attack = None
+    if view_format == ATTACK_VIEW:
+        frames = dict(frame for group in groups for frame in group)
+        attack = ('attack', frames['attack'])
+        groups = [[frame for frame in group if frame != attack] for group in groups]
+    for i, group in enumerate(groups, 1):
+        image = directory / f'sprite-fx-{i}.jpg'
+        if not cached or not image.exists():
+            fx.montage(group, image, numbered=True)
+        images.append(image)
+    view = None
+    if attack:
+        view = fx.attack_view(attack[1])
+        image = directory / 'sprite-fx-attack.jpg'
+        if not cached or not image.exists():
+            fx.montage([attack], image, numbered=True, attack_crop=view[0])
+        images.append(image)
+    return images, view
 
 
 def archive_legacy_delivery(directory):
@@ -188,6 +272,9 @@ def run(directory, prepare_only=False):
     prepared_path = directory / 'sprite-prepared.json'
     prepared = load(prepared_path) if prepared_path.exists() else {}
     cache = old_receipt or prepared
+    view_format = cache.get('view_format') if cache else ATTACK_VIEW
+    if view_format not in (None, ATTACK_VIEW):
+        raise ReviewHold('Unknown sprite review coordinate view')
     cached_assets = cache.get('sha256', {})
     prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
                    and cached_assets and all((directory / name).is_file() for name in cached_assets)
@@ -208,7 +295,8 @@ def run(directory, prepare_only=False):
     scale_cases = eligible(report['checks'], cut.STAND_BAND)
     if not report['checks']['ok'] and not scale_cases:
         raise ReviewHold('Native art layout needs review')
-    files, _ = validate_images(directory / 'u')
+    validator = validate_with_alpha if view_format == ATTACK_VIEW and not cache else validate_images
+    files, _ = validator(directory / 'u')
     asset_hashes = hashes(directory, [file.name for file in files])
     motion = sample(directory.name, directory / 'u')['pairs']
     near_duplicates = duplicates(motion)
@@ -216,14 +304,10 @@ def run(directory, prepare_only=False):
         raise ReviewHold('Nearly identical game-size poses: ' + ', '.join(near_duplicates))
     fx = fx_module()
     name, layout, groups, _ = fx.frame_paths(f'u={directory / "u"}:merc')
-    images = [directory / 'game-strip.jpg', directory / 'idle-ruler.jpg']
-    for i, group in enumerate(groups, 1):
-        image = directory / f'sprite-fx-{i}.jpg'
-        if not prepared_ok or not image.exists():
-            fx.montage(group, image, numbered=True)
-        images.append(image)
+    boards, attack_view = numbered_views(directory, fx, groups, prepared_ok, view_format)
+    images = [directory / 'game-strip.jpg', directory / 'idle-ruler.jpg', *boards]
     prompt = prompt_for(load(directory / 'spec.json'), [role for group in groups for role, _ in group],
-                        fx, scale_cases, len(images))
+                        fx, scale_cases, len(images), view_format=view_format)
     if scale_cases:
         images.append(ruler_board(directory, scale_cases))
     (directory / 'sprite-review-prompt.txt').write_text(prompt + '\n')
@@ -231,6 +315,10 @@ def run(directory, prepare_only=False):
                 'images': hashes(directory, [image.name for image in images]),
                 'prompt_sha256': digest(directory / 'sprite-review-prompt.txt'), 'system': SYSTEM,
                 'word_count': len(prompt.split())}
+    if attack_view is not None:
+        evidence['view_format'] = view_format
+        evidence['attack_view'] = [list(box) for box in attack_view]
+        evidence['alpha_derivation'] = bound_alpha(directory)
     replace_json(prepared_path, evidence)
     if prepare_only:
         print(f"Rendered {evidence['word_count']} words across {len(images)} images.")
@@ -261,13 +349,14 @@ def run(directory, prepare_only=False):
     if (source_hashes != hashes(directory, SOURCES) or asset_hashes != hashes(directory, asset_hashes)
             or native_hash != digest(native_path)
             or evidence['images'] != hashes(directory, evidence['images'])
+            or (view_format and evidence['alpha_derivation'] != bound_alpha(directory))
             or evidence['prompt_sha256'] != digest(directory / 'sprite-review-prompt.txt')):
         raise ReviewHold('Source, delivery or attached evidence bytes changed during review')
-    answer = cut.first_json(receipt['answer'])
+    answer = read_answer(receipt['answer']) if view_format else cut.first_json(receipt['answer'])
     if not isinstance(answer, dict):
         raise ReviewHold('Sprite read returned invalid JSON')
     calibrate(report, answer, receipt['call'])
-    report['fx'] = write_effects(directory, fx, name, layout, groups, answer)
+    report['fx'] = write_effects(directory, fx, name, layout, groups, answer, attack_view)
     visual_ok = all(answer.get(field) is True for field in FIELDS)
     scale_result = decision(answer, scale_cases, cut.STAND_BAND) if scale_cases else None
     ok = visual_ok and (report['checks']['ok'] or bool(scale_result and scale_result['accepted']))
