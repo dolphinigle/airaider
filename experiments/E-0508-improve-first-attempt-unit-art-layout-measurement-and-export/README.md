@@ -5,7 +5,7 @@ date: 2026-12-12
 status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
-verdict: First pilot clears native and attack-coordinate path but exposes thrall source omissions and contradictory visual output; procedure refinement continues
+verdict: Geometry and keyed review fixes verified; final two-case clean-view and structural-restraint validation preparing
 decisions: []
 commit: 305317363
 ---
@@ -30,7 +30,11 @@ The merged v5 typecheck and 21 focused parity/spec-check/look-edit tests passed.
 
 pilot-run.md and pilot-looks.json bind eight new looks selected before seeing any art: four mercs and four thralls spanning body, gender, kin, weapon and work cases. Exact frozen plan631c977c0ede7a7d37d2d920d8193c29406e8c5c8bac929efafacd9000a930b5 and preflight0baae5c490c4e45f2287d3b8711d4aec55542888b4d43c3f1def44943f97e6ec passed the live-style offline wrapper. The durable bounded pilot started its first actual subscription source request at Dec11 18:44:59.497689UTC (Dec12 01:44:59WIB). No rerolls or new bulk run are authorized by this pilot. All eight source pairs and eight single combined reads completed. None failed native layout or wide-attack coordinate validation. Four mercs returned passing booleans, but one orc merc's notes contradicted its motion flags; only three are unambiguous pending separate adjudication. All four thralls were held for kit, clothing/restraints or anatomy. This pilot does not establish a production-ready thrall procedure. Preserve original receipts and outcomes; contradictory passes are excluded or withdrawn with separate evidence rather than rewriting their original results.
 
-The next iteration targets explicit authored thrall gear and outfit identity in generation, plus a single consistent structured visual-defect output. It will use a second small fresh cohort after offline checks and cold review; no original pilot draws or reads are repeated. Bulk remains paused.
+The next iteration foregrounded exact written outfit, kit and restraints, resolved generic implement aliases, and introduced one mandatory null-or-reason visual map so notes cannot contradict flags. Both earlier receipt formats remain exact. The second four-look cohort returned one unambiguous merc pass and three thrall holds: one true celebration-frame edge, one ambiguous structural/material identification of visible cuffs, and one missing kit/restraints plus anatomy hold. Its eight native images and three real Luna calls remain preserved. No old image was reviewed again.
+
+Inspection found the clean visual strip reduced each full 640×512 canvas to150px high, making worn parts only a few pixels wide. The final prospective grounded-visual-v1 replaces Image1 with horizontal alpha-cropped, common-scale clean exports and outside labels, capped at1.15MP. The checked cases render at1536×672, with silhouettes about227–254px instead of117–130px. Delivery WebPs do not change. A sidecar binds all14 inputs, transforms and final PNG; the receipt binds explicit image order. Attachment counts remain5normal/6withanatomy and one combined Luna call.
+
+Restraint checking follows D-0913/D-1253 and the existing game-size outfit rule: readable pieces, count, placement, links, signature and visible material family; tiny ties, stitching and grain may be indistinct. Missing or wrong pieces/links and unclear basic structure still hold. The earlier ambiguous LIGHT receipt stays held; it cannot retroactively establish a pass. A final two-look fresh LIGHT/MIDDLE cohort is authorized for at most four new source images and two cheap combined Luna reads after frozen offline preflight. No further trial loop is planned; report the actual result and retain genuine defects. Bulk remains unarmed pending that result.
 
 ## Verdict
 
