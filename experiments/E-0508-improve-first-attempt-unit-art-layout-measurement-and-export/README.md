@@ -5,7 +5,7 @@ date: 2026-12-12
 status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
-verdict: Procedure diagnosis and implementation in progress; bulk new draws are being drained before a bounded fresh pilot
+verdict: Revised source layout and combined measurement checks pass offline and cold prompt review; eight-look first-attempt pilot running
 decisions: []
 commit: 305317363
 ---
@@ -24,7 +24,11 @@ Before any prompt changes, read docs/design/samples.md and the prior art prompt 
 
 ## Result
 
-Pending. Implementation, exact changes, tests, rendered prompts and pilot receipts will be recorded here and linked named subreports.
+Both old queues stopped safely; production-drain.md binds 3,044 untouched IDs and one deferred original pair awaiting its first review. No old draw schedule remains. layout-procedure.md records inset ground and silhouette space, scale-consistent reference figures, plain outer canvas and proportional splash fade margins. All 5,258 legacy prompt pairs remain byte-exact. New sheets are 116 words shorter. combined-review.md records the dedicated attack crop with invertible coordinates, unchanged geometric thresholds, crop-proven alpha-only export handling, and bounded read parsing. All four combined prompt variants are 250 words shorter; existing receipts and legacy prompts replay unchanged. prompt-review.md records the zero-context Luna read and the anatomy ambiguity it caught and resolved. Final prompt read verdict is PASS.
+
+The merged v5 typecheck and 21 focused parity/spec-check/look-edit tests passed. Offline native fixtures preserve real edge/ground/gear failures. Exact coordinate transforms, four native crop alpha proofs and serialized export-tamper rejection passed without provider calls. No broad game suite or balance bench was necessary.
+
+pilot-run.md and pilot-looks.json bind eight new looks selected before seeing any art: four mercs and four thralls spanning body, gender, kin, weapon and work cases. Exact frozen plan631c977c0ede7a7d37d2d920d8193c29406e8c5c8bac929efafacd9000a930b5 and preflight0baae5c490c4e45f2287d3b8711d4aec55542888b4d43c3f1def44943f97e6ec passed the live-style offline wrapper. The durable bounded pilot started its first actual subscription source request at Dec11 18:44:59.497689UTC (Dec12 01:44:59WIB). No rerolls or new bulk run are authorized by this pilot. Actual first-attempt yield is pending.
 
 ## Verdict
 
