@@ -18,13 +18,16 @@ read, hashes, digest, once = pilot.read, pilot.hashes, pilot.digest, pilot.once
 producer, trial, checkpoint = pilot.producer, pilot.trial, pilot.checkpoint
 SCRIPT = Path(__file__).resolve()
 followup = import_module('pilot-followup')
+grounded = import_module('pilot-grounded')
 INITIAL_PILOT_ROOT = pilot.RUN
 INITIAL_PILOT_PLAN = pilot.PLAN
-PILOT_ROOT = followup.RUN
-PILOT_PLAN = followup.PLAN
-RUN = PILOT_ROOT.with_name('fresh-production-v2')
+SECOND_PILOT_ROOT = followup.RUN
+SECOND_PILOT_PLAN = followup.PLAN
+PILOT_ROOT = grounded.RUN
+PILOT_PLAN = grounded.PLAN
+RUN = PILOT_ROOT.with_name('fresh-production-v3')
 CAPTURE = RUN / 'capture.json'
-PREFIX = 'airaider-e0508-fresh-production-v2-w'
+PREFIX = 'airaider-e0508-fresh-production-v3-w'
 prepare_source = followup.prepare
 SLOTS = {'merc': (0, 1), 'thrall': (2,)}
 sys.path.insert(0, str(pilot.experiment('0506')))
@@ -36,12 +39,13 @@ def prepared_pilot():
     outcome = read(PILOT_ROOT / 'finished.json')
     started = read(PILOT_ROOT / 'started.json')
     if (started['plan_sha256'] != digest(PILOT_PLAN)
-            or plan['initial_evidence'] != followup.evidence()
+            or plan['initial_evidence'] != grounded.evidence()
+            or plan['visual_view'] != grounded.VIEW
             or plan['review_format'] != followup.FORMAT or plan['thrall_profile'] != followup.PROFILE
             or outcome['stopped']
             or outcome['publication_error'] or outcome['results'].keys() != set(pilot.KINDS)
             or any(plan['source_sha256'][str(path.relative_to(pilot.REPO))] != digest(path)
-                   for path in (PILOT_SOURCE, FOLLOWUP_SOURCE))
+                   for path in (PILOT_SOURCE, FOLLOWUP_SOURCE, GROUNDED_SOURCE))
             or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
             or hashes(pilot.RUNTIME, plan['receipt_fixtures_sha256']) != plan['receipt_fixtures_sha256']
             or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']):
@@ -49,7 +53,12 @@ def prepared_pilot():
     for kind, rows in plan['looks'].items():
         if outcome['results'][kind].keys() != rows.keys() or 'unstarted' in outcome['results'][kind].values():
             raise ValueError(f'{kind}: all pilot candidates need an accounted attempt')
-    followup.check_response(PILOT_ROOT / 'offline-preflight/thrall-normal')
+    fixture = PILOT_ROOT / 'offline-preflight/thrall-normal'
+    grounded.check_view(fixture, read(fixture / 'sprite-read.json'))
+    proof = read(PILOT_ROOT / 'preflight.json')
+    if (proof['grounded_view_log_sha256'] != digest(PILOT_ROOT / 'grounded-view-preflight.log')
+            or started['preflight_sha256'] != digest(PILOT_ROOT / 'preflight.json')):
+        raise ValueError('The terminal pilot is missing its exact larger-view preflight evidence')
     return plan, {'plan': digest(PILOT_PLAN), 'started': digest(PILOT_ROOT / 'started.json'),
                   'finished': digest(PILOT_ROOT / 'finished.json'),
                   'preflight': digest(PILOT_ROOT / 'preflight.json'),
@@ -96,16 +105,17 @@ def capture(expected_pilot_terminal):
     catalog = {kind: read(pilot.REPO / pilot.tool_path(kind) / 'looks.json') for kind in pilot.KINDS}
     keys, occupied = [], []
     initial = read(INITIAL_PILOT_PLAN)['looks']
+    second = read(SECOND_PILOT_PLAN)['looks']
     for kind in pilot.KINDS:
         for look in old[kind]['untouched_ids']:
-            if look in initial[kind] or look in plan['looks'][kind]:
+            if look in initial[kind] or look in second[kind] or look in plan['looks'][kind]:
                 continue
             key = f'{kind}/{look}'
             relative = f'v6/{kind}-looks/{look}'
             in_media = any(path.startswith((relative + '/', relative + '.', relative + '-')) for path in media_files)
             (keys if not in_media and available(key, installed, catalog) else occupied).append(key)
-    if len(keys) + len(occupied) != 3032:
-        raise ValueError('Capture must reconcile the original 3,044 untouched IDs and twelve pilot IDs')
+    if len(keys) + len(occupied) != 3030:
+        raise ValueError('Capture must reconcile the original 3,044 untouched IDs and fourteen pilot IDs')
     reviewed = render_index()
     if any(tuple(key.split('/', 1)) not in reviewed for key in keys):
         raise ValueError('An untouched look lacks its reviewed inset render')
@@ -116,7 +126,8 @@ def capture(expected_pilot_terminal):
             'first_earliest_epoch': int(time()) + 60,
             'maximum_unique_image_roles': len(keys) * 2, 'maximum_combined_luna_reads': len(keys),
             'code_sha256': hashes(pilot.REPO, map(str, (
-                path.relative_to(pilot.REPO) for path in (SCRIPT, QUEUE_SOURCE, PILOT_SOURCE, FOLLOWUP_SOURCE, MEDIA_SOURCE))))}
+                path.relative_to(pilot.REPO) for path in (
+                    SCRIPT, QUEUE_SOURCE, PILOT_SOURCE, FOLLOWUP_SOURCE, GROUNDED_SOURCE, MEDIA_SOURCE))))}
     # Use the original observed provider image reset, not a derived weekly date.
     data['first_daily_reset'] = read(pilot.experiment('0505') / 'raw/vignette-v2-fair/capture.json')['first_daily_reset']
     once(CAPTURE, data)
@@ -304,6 +315,7 @@ ROLES = receipt.ROLES
 QUEUE_SOURCE = Path(queue.__file__).resolve()
 PILOT_SOURCE = Path(pilot.__file__).resolve()
 FOLLOWUP_SOURCE = Path(followup.__file__).resolve()
+GROUNDED_SOURCE = Path(grounded.__file__).resolve()
 MEDIA_SOURCE = Path(media.__file__).resolve()
 
 
@@ -337,7 +349,7 @@ def main():
     if not args.sha:
         parser.error('Supply the approved terminal or capture hash.')
     pilot.RUNTIME = PILOT_ROOT / 'runtime'
-    producer.run_phase = followup.phase
+    producer.run_phase = grounded.phase
     with (trial.PRODUCTION / 'cohort.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         pilot.stopped_units()

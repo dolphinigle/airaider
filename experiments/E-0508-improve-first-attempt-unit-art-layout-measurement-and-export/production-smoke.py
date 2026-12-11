@@ -40,7 +40,7 @@ raise SystemExit(result)
 
 
 def run(destination, followup=False):
-    pilot_root = bulk.PILOT_ROOT if followup else bulk.INITIAL_PILOT_ROOT
+    pilot_root = bulk.SECOND_PILOT_ROOT if followup else bulk.INITIAL_PILOT_ROOT
     pilot_plan = read(pilot_root / 'plan.json')
     runtime = pilot_root / 'runtime'
     assert hashes(runtime, pilot_plan['source_sha256']) == pilot_plan['source_sha256']

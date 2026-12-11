@@ -84,3 +84,18 @@ The bulk queue remains uncaptured and unarmed. All pilot artifacts stay archived
 [pilot-grounded-looks.json](pilot-grounded-looks.json) fixes two further untouched first attempts. `orc-man/thrall-cooking-2` has light gear with two separate tan rawhide wrist cuffs and a bread peel. `elf-woman/thrall-alchemy-3` has middle gear with a collar and separate dark iron wrist manacles, plus a paired mortar and pestle. Neither appeared in the earlier pilots. The unchanged gear-v4 prompts matched temporary preparations at 756/1,174 words for the cook and 737/1,153 for the alchemist.
 
 [pilot-grounded.py](pilot-grounded.py) reuses the subscription and one-combined-read pipeline in a separate `raw/first-attempt-pilot-v3` capture. Its cap is four new source images and two Luna-medium reads. The ungridded grounded crop replaces the previous Image 1 within the same five or six review attachments. Before a read, the launcher checks the PNG and layout hashes, rejects the previous clean strip as an extra input, and verifies the 1.15 MP cap. It retains the exact viewed PNG and layout sidecar in the receipt index. A code-only preparation verified the two exact prompt pairs and checked the previous strip rejection. No capture or request was made during setup.
+
+### Two-look terminal
+
+The final snapshot `raw/first-attempt-pilot-v3-r2` includes the complete, two bounded prior fixture directories needed by the geometry and restraint checks. The earlier `first-attempt-pilot-v3` setup stopped before any request because it lacked the archived preparation metadata used by the restraint-scope fixture. Its failure log is retained.
+
+Final plan SHA-256 `2f87ef41ed09d5f4c7bd51b504cae0ef87653237b289ea2f3d2e80b2bdb6a2f8`. Frozen preflight SHA-256 `117299fcb931d4339159fd7aa9f700ba3ebd643bb9e75be489a278115c969e50`. The offline geometry check reproduced two 1,536×672 reviewed-layout fixture boards. Its exact check log SHA-256 is `7c7b83a151076490865e6034879958e09469cb2010d08cd37f73510eeb0ab731`. The fixture replay exercised the larger view in the single combined call with a saved response and zero provider reads.
+
+The one-shot service began its light splash at 20:24:01.507415 UTC and finished at 20:28:38.504015 UTC December 11 (03:28:38 WIB December 12). Both source pairs arrived from four first-attempt requests. Both stopped at the native edge gate, before building the review attachments or making a Luna request. This run supplies no fresh provider-read evidence for the larger restraint view.
+
+| Look | Native-cell outcome | Retained splash and sheet SHA-256 |
+|---|---|---|
+| `orc-man/thrall-cooking-2` | Celebrate, 2 right and 3 bottom edge pixels. | `97488ce0b8331bb79b033c6d6760ca622d3e548399798802f936fa8952780d92` / `9b90d7bb9c14a2fb533ec106eb151d00bd9f7a83cab512ed1252eff474d7b445` |
+| `elf-woman/thrall-alchemy-3` | Work, 34 left edge pixels. | `42433dea9140432ab75a8ab670c8c7c3b14461e1565af238e57b1686cfb2c187` / `de43cc88ec10021dd06099b7f6bb8f32ecd6a4c91d3b47433f3c3188bbf8d556` |
+
+There were zero publication writes, zero rerolls and zero paid API calls. The gallery shows the exact native images and available derived cuts. Terminal SHA-256 `f8bf15ebc64d3ff15d2df9ad3f8546c1c1dec6fdca1caebbda78203a1c238bc0`, receipt index `fcd92af1b5935b8b8095228471dcc758b10e20bb8b773d6ec7087988fbeca4ee`, gallery `aa7cbf180b0c41b14eccefddbfbd55db384dcc0e1224392811491e72880976cd`. No bulk capture or timer exists.
