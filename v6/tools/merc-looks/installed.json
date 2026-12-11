@@ -5666,6 +5666,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/beast-form-2"
   },
+  "orc-woman/beast-form-3": {
+    "base": "img/units/shared/orc-woman/beast-form-3",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 160.37043311310637,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/beast-form-3"
+  },
   "orc-woman/bow-2": {
     "base": "img/units/shared/orc-woman/bow-2",
     "canvas": "v3",
@@ -7663,9 +7671,9 @@
   },
   "westerner-man/thrall-nature-6": {
     "base": "img/units/shared/westerner-man/thrall-nature-6",
+    "canvas": "v3",
     "cm": 182,
     "drawnCm": 182,
-    "canvas": "v3",
     "source": "E-0509:c844-mxjf0lb9"
   },
   "westerner-man/two-handed-heavy-3": {
