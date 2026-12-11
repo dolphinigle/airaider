@@ -991,6 +991,14 @@
     "cm": 199,
     "source": "E-0354:dragonkin-man/doctor"
   },
+  "dragonkin-man/elemental-magic-2": {
+    "base": "img/units/shared/dragonkin-man/elemental-magic-2",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 193.9991266920342,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/elemental-magic-2"
+  },
   "dragonkin-man/fire-magic-3": {
     "base": "img/units/shared/dragonkin-man/fire-magic-3",
     "canvas": "v3",
@@ -1422,6 +1430,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/draconic-2"
   },
+  "dragonkin-woman/draconic-3": {
+    "base": "img/units/shared/dragonkin-woman/draconic-3",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/draconic-3"
+  },
   "dragonkin-woman/fae-3": {
     "base": "img/units/shared/dragonkin-woman/fae-3",
     "canvas": "v3",
@@ -1748,6 +1764,14 @@
     "drawnCm": 176.0,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/two-handed-heavy-2"
+  },
+  "dragonkin-woman/unorthodox-magic-2": {
+    "base": "img/units/shared/dragonkin-woman/unorthodox-magic-2",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 175.99999999999997,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/unorthodox-magic-2"
   },
   "dragonkin-woman/unorthodox-melee-2": {
     "base": "img/units/shared/dragonkin-woman/unorthodox-melee-2",
@@ -2086,6 +2110,14 @@
     "cm": 181,
     "drawnCm": 176.77108347859178,
     "source": "E-0450:easterner-man/negotiation-4"
+  },
+  "easterner-man/polearm-2": {
+    "base": "img/units/shared/easterner-man/polearm-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 177.0,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/polearm-2"
   },
   "easterner-man/ranged-1": {
     "base": "img/units/easterner-man/bow",
@@ -2579,6 +2611,14 @@
     "cm": 170,
     "drawnCm": 170.0,
     "source": "E-0450:easterner-woman/negotiation-4"
+  },
+  "easterner-woman/polearm-2": {
+    "base": "img/units/shared/easterner-woman/polearm-2",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 157.38437325481038,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/polearm-2"
   },
   "easterner-woman/ranged-1": {
     "base": "img/units/easterner-woman/bow",
@@ -4678,6 +4718,14 @@
     "cm": 190,
     "source": "E-0354:orc-man/doctor"
   },
+  "orc-man/draconic-3": {
+    "base": "img/units/shared/orc-man/draconic-3",
+    "canvas": "v3",
+    "cm": 195,
+    "drawnCm": 188.10153970211934,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/draconic-3"
+  },
   "orc-man/fae-3": {
     "base": "img/units/shared/orc-man/fae-3",
     "canvas": "v3",
@@ -4982,6 +5030,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/two-handed-heavy-3"
   },
+  "orc-man/unarmed-3": {
+    "base": "img/units/shared/orc-man/unarmed-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/unarmed-3"
+  },
   "orc-man/unorthodox-spirit-3": {
     "base": "img/units/shared/orc-man/unorthodox-spirit-3",
     "canvas": "v3",
@@ -5042,6 +5098,14 @@
     "canvas": "stock",
     "cm": 178,
     "source": "E-0354:orc-woman/athletics"
+  },
+  "orc-woman/beast-form-2": {
+    "base": "img/units/shared/orc-woman/beast-form-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 150.7537688442211,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/beast-form-2"
   },
   "orc-woman/cooking-1": {
     "base": "img/units/orc-woman/cooking",
@@ -5401,6 +5465,14 @@
     "canvas": "stock",
     "cm": 173,
     "source": "E-0354:orc-woman/tailoring"
+  },
+  "orc-woman/two-handed-graceful-3": {
+    "base": "img/units/shared/orc-woman/two-handed-graceful-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 168.18837097549252,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/two-handed-graceful-3"
   },
   "orc-woman/two-handed-heavy-2": {
     "base": "img/units/shared/orc-woman/two-handed-heavy-2",
@@ -6945,6 +7017,14 @@
     "drawnCm": 163.0,
     "source": "E-0450:westerner-woman/crafting-3"
   },
+  "westerner-woman/crossbow-3": {
+    "base": "img/units/shared/westerner-woman/crossbow-3",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 165.58118997681862,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/crossbow-3"
+  },
   "westerner-woman/doctor-1": {
     "base": "img/units/westerner-woman/doctor",
     "canvas": "stock",
@@ -7883,6 +7963,14 @@
     "canvas": "stock",
     "cm": 165,
     "source": "E-0354:wolfkin-woman/athletics"
+  },
+  "wolfkin-woman/blood-magic-3": {
+    "base": "img/units/shared/wolfkin-woman/blood-magic-3",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/blood-magic-3"
   },
   "wolfkin-woman/cooking-1": {
     "base": "img/units/wolfkin-woman/cooking",
