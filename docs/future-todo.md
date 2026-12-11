@@ -860,3 +860,11 @@ So wherever the art pipeline scales a frame up (the unit art's "Scaling the fram
 The designer, verbatim: "add a v6 todo the ability to talk to your mercs via ai" and "it should be a robust system, e.g., it can reference other mercs, memories, etc".
 
 So in v6 the player can open a conversation with any of their units (mercs, and thralls too: one unit kind, D-1103 point 1385) and type freely; the unit answers in its own voice through the AI server (FT-064). It is a robust system, not a one-off chat box: the unit knows and can bring up the other units (its ties, relations and rivals, who it fought beside), its own memories (quests it went on and what happened there, injuries, gifts and relics, its moments with others, its week reports' notes), its persona, speech samples and disposition, and the company's state as it sees it. This needs a per-unit memory the game keeps as it plays (what happened to this unit, compact and retrievable) and a prompt that deals in only the relevant pieces each turn, so the call stays cheap. Open for the design: what a talk can change in play (flavor only, as D-0467 keeps AI text, or small effects like Morale), cost per turn and limits, and Steam's live-AI content rule (D-1103 point 1332).
+
+## FT-098 — v7: a faction quest's giver opens the quest in person, with AI dialogue
+
+**Status:** open, v7 (after Early Access, D-1103 point 1417) · **Reported:** 2026-12-11
+
+The designer, verbatim: "add todo for v7 (pls record v7 as AFTER early access); faction quest should have the quest giver appear at start of quest with ai dialogue".
+
+So in v7 a faction quest starts with its giver on the stage: the envoy who brought the card (DealFaction.envoy, "Sera, emissary of Elven Woods") appears at the quest's start and speaks to the squad through the AI, in the faction's voice (each faction's own letter style, `factions/deals.ts` HOOK), about the job ahead, and the squad answers. v5 already has the pieces: the envoy's name and title on the card, the faction's written voice, and the quest call that writes the squad's lines.

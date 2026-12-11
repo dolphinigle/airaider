@@ -4,8 +4,8 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DIFFICULTIES, P, choices, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
-import { BUILDING_NAMES } from '../engine/data';
+import { DIFFICULTIES, P, choices, goodInfo, goodInfoText, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
+import { BUILDING_NAMES, GOODS } from '../engine/data';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
 import { applySets, bench } from './bench';
@@ -52,6 +52,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli inv [n]                           the Inventory (consumables, rarest first); n opens one: its targets, lit or dimmed with the reason, and the odds
        cli use <n> on <k>                    use consumable n of \`inv\` on its target k (as listed by \`inv n\`)
        cli report                             reread last week's end-of-week report
+       cli good <name>                        a good's detail: where it is made, what uses it, its week
        cli slots [save <n> [name...] [yes] | load <n> | del <n> [yes] | auto <week>]   the save slots (FT-060, the GUI's) and the 3 week autosaves: list them, save the game to slot n (yes: overwrite),
                                              load slot n as the game (it replaces the --save file), delete one (yes: confirm); files beside the save (saves/slot.N.json)
        cli ailog [--n 20] [--full] [--provider haiku] [--reset]   the AI call log (saves/ai-calls.jsonl); --reset empties it
@@ -360,6 +361,11 @@ async function main(): Promise<void> {
     }
     case 'slots': slotsCmd(path, rest); return;
     case 'report': console.log(lastReportText(load(path))); return; // D-1103 point 1296: reread last week's report
+    case 'good': { // D-1103 point 1419: a good's detail (parity with the GUI's good card): where it is made, what uses it, its week
+      const s = load(path), g = rest.join(' ').toLowerCase();
+      if (!GOODS[g]) { console.log(`No good "${g}". Goods: ${Object.keys(GOODS).sort().join(', ')}`); return; }
+      console.log(goodInfoText(goodInfo(s, g)).join('\n')); return;
+    }
     case 'ailog': printAiLog(flags); return;
     case 'prompts': renderPrompts(Number(flags.seed ?? 7)); return;
     default:

@@ -381,7 +381,8 @@ const needsScreen = (who: 'mercs' | 'thralls'): Render => s => {
   // D-1103 point 1392: every item the need buildings have, on / partial / off, and what each gives this week (the units' mean)
   const tg = needToggles(s, who);
   if (tg.length) out.push(`Items (${tg.filter(r => r.state === 'on').length} on, ${tg.filter(r => r.state === 'partial').length} partial, ${tg.filter(r => r.state === 'off').length} off):`,
-    ...tg.map(r => `  [${r.state.toUpperCase()}] ${needName(r.need)}: ${r.label}${r.goods.length ? ` (${r.goods.join('/')})` : ''} ${r.gives >= 0.05 ? `+${r1(r.gives)}` : '0'}${r.state !== 'off' ? ` · ${r.got}/${r.total} whole${r.some ? `, ${r.some} part` : ''}` : ''}${r.why ? ` · ${r.why}` : ''}${r.fixed ? ' · comes with the building' : ''}`));
+    // D-1103 point 1418: grouped a need, its heading then its items
+    ...[...new Set(tg.map(r => r.need))].flatMap(n => [`  ${needName(n)}:`, ...tg.filter(r => r.need === n).map(r => `    [${r.state.toUpperCase()}] ${r.label}${r.goods.length ? ` (${r.goods.join('/')})` : ''} ${r.gives >= 0.05 ? `+${r1(r.gives)}` : '0'}${r.state !== 'off' ? ` · ${r.got}/${r.total} whole${r.some ? `, ${r.some} part` : ''}` : ''}${r.why ? ` · ${r.why}` : ''}${r.fixed ? ' · comes with the building' : ''}`)]));
   // D-1103 point 1405: the items not had yet, one line a need: its tier, what it gives one unit whole, and what opens it
   const fu = futureNeedItems(s, who);
   if (fu.length) out.push(`Future items (${fu.length} not had yet; ${who === 'thralls' ? 'Terror' : 'Morale'} a week to each who gets it whole):`,

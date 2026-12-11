@@ -23,6 +23,8 @@
 | 5 | **Early Access** | Launch, patch, add content on a public rhythm, keep saves working. | The 1.0 scope is met. |
 | 6 | **1.0** | Leave Early Access. | |
 
+**The version names (D-1103 point 1417):** v5 is the final prototype; v6 is the real game built to Steam Early Access (phases 3 and 4); **v7 is after Early Access** (the designer, verbatim: "pls record v7 as AFTER early access"), the content added while in Early Access on toward 1.0 (phases 5 and 6). A todo marked v7 in [future-todo.md](future-todo.md) waits for the launch.
+
 ## Phase 2: the decision backlog, in order
 
 Each cluster unblocks the ones after it. The questions are the designer's to rule unless marked **(Claude)** (engine and operations, D-0201 rule: the engine is Claude's). Cluster 1 is a gate; clusters 2–6 shape everything else, so they come first even though they are not systems.

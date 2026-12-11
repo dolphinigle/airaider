@@ -129,29 +129,42 @@ function ToggleList({ s, who, onOpen }: { s: GameState; who: 'mercs' | 'thralls'
       <h3 className="nt-h">🎚 {who === 'thralls' ? 'Dread' : 'Need'} items <span className="nt-sum">✅ {count('on')} · ◐ {count('partial')} · ⛔ {count('off')}</span>
         {future.length > 0 && <button type="button" className={`nt-fbtn${ahead ? ' on' : ''}`} data-testid="need-future-open" aria-pressed={ahead} onClick={() => setAhead(a => !a)}
           {...tip(['Future items', `${future.length} ${who === 'thralls' ? 'dread' : 'need'} items not had yet`, 'what each gives and what opens it'], { named: true })}>🔮 Future {future.length}</button>}</h3>
-      <div className="nt-rows">{rows.map(r => {
-        const st = TOGGLE_STATE[r.state], sg = r.gives >= 0.05 ? `+${num(r.gives)}` : '0';
+      {/* D-1103 point 1418 (the designer: "need items should also be grouped per needs", "the future needs screen should be grouped per need"):
+          a group a need, its name and what it gives over its items */}
+      <div className="nt-groups">{[...new Set(rows.map(r => r.need))].map(need => {
+        const its = rows.filter(r => r.need === need), sum = its.reduce((a, r) => a + r.gives, 0);
         return (
-          <button type="button" key={`${r.need}-${r.label}`} className={`nt-row ${r.state}${r.state !== 'off' && r.gives < 0.05 ? ' none' : ''}`} data-testid="need-toggle" data-state={r.state} onClick={() => onOpen(r.need)}
-            {...tip([`${r.label} (${needName(r.need)})`, `${st.word}${r.fixed ? ', comes with the ' + r.building : ''}`, `gives ${sg} ${stat} a week (the ${who}' mean)`, `${num(r.full)} to each who gets it whole`, r.total ? `${r.got} of ${r.total} get it whole${r.some ? `, ${r.some} part` : ''}` : null, r.why])}>
-            <span className="nt-st" aria-hidden="true">{st.icon}</span>
-            <span className="nt-need" aria-hidden="true">{NEED_GLYPH[r.need] ?? '•'}</span>
-            <span className="nt-label">{r.label}</span>
-            <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
-            <b className="nt-v">{sg}</b>
-          </button>
+          <section key={need} className="nt-fgroup" data-testid="need-toggle-group" data-need={need}>
+            <h4 className="nt-fgh" {...tip([needName(need), `its items give ${sum >= 0.05 ? `+${num(sum)}` : '0'} ${stat} a week together (the ${who}' mean)`])}><span aria-hidden="true">{NEED_GLYPH[need] ?? '•'}</span> {needName(need)} <span className="nt-sum">{sum >= 0.05 ? `+${num(sum)}` : '0'} {stat}</span></h4>
+            <div className="nt-rows">{its.map(r => {
+              const st = TOGGLE_STATE[r.state], sg = r.gives >= 0.05 ? `+${num(r.gives)}` : '0';
+              return (
+                <button type="button" key={`${r.need}-${r.label}`} className={`nt-row ${r.state}${r.state !== 'off' && r.gives < 0.05 ? ' none' : ''}`} data-testid="need-toggle" data-state={r.state} onClick={() => onOpen(r.need)}
+                  {...tip([`${r.label} (${needName(r.need)})`, `${st.word}${r.fixed ? ', comes with the ' + r.building : ''}`, `gives ${sg} ${stat} a week (the ${who}' mean)`, `${num(r.full)} to each who gets it whole`, r.total ? `${r.got} of ${r.total} get it whole${r.some ? `, ${r.some} part` : ''}` : null, r.why])}>
+                  <span className="nt-st" aria-hidden="true">{st.icon}</span>
+                  <span className="nt-label">{r.label}</span>
+                  <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
+                  <b className="nt-v">{sg}</b>
+                </button>
+              );
+            })}</div>
+          </section>
         );
       })}</div>
-      {ahead && <div className="nt-rows nt-future" data-testid="need-future">{future.map(r => (
-        <button type="button" key={`${r.need}-${r.label}-${r.tier}`} className="nt-row future" data-testid="need-future-row" onClick={() => onOpen(r.need)}
-          {...tip([`${r.label} (${needName(r.need)})`, `tier ${r.tier}: not had yet`, `${num(r.full)} ${stat} a week to each who gets it whole`, r.how])}>
-          <span className="nt-st nt-tier" aria-label={`tier ${r.tier}`}>T{r.tier}</span>
-          <span className="nt-need" aria-hidden="true">{NEED_GLYPH[r.need] ?? '•'}</span>
-          <span className="nt-label">{r.label}</span>
-          <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
-          <b className="nt-v">+{num(r.full)}</b>
-          <span className="nt-how">{r.how}</span>
-        </button>
+      {ahead && <div className="nt-future" data-testid="need-future">{[...new Set(future.map(r => r.need))].map(need => (
+        <section key={need} className="nt-fgroup" data-testid="need-future-group" data-need={need}>
+          <h4 className="nt-fgh"><span aria-hidden="true">{NEED_GLYPH[need] ?? '•'}</span> {needName(need)} <span className="nt-sum">🔮 {future.filter(r => r.need === need).length} to come</span></h4>
+          <div className="nt-rows">{future.filter(r => r.need === need).map(r => (
+            <button type="button" key={`${r.need}-${r.label}-${r.tier}`} className="nt-row future" data-testid="need-future-row" onClick={() => onOpen(r.need)}
+              {...tip([`${r.label} (${needName(r.need)})`, `tier ${r.tier}: not had yet`, `${num(r.full)} ${stat} a week to each who gets it whole`, r.how])}>
+              <span className="nt-st nt-tier" aria-label={`tier ${r.tier}`}>T{r.tier}</span>
+              <span className="nt-label">{r.label}</span>
+              <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
+              <b className="nt-v">+{num(r.full)}</b>
+              <span className="nt-how">{r.how}</span>
+            </button>
+          ))}</div>
+        </section>
       ))}</div>}
     </Panel>
   );

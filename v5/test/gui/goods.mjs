@@ -122,9 +122,19 @@ await h0.focus();
 await page.keyboard.press('Enter');
 check((await h0.getAttribute('aria-expanded')) === 'true', 'Enter on a focused group header opens it');
 
-// 5. a good opens the Stock screen lit on that good, from the base
+// 5. D-1103 point 1419: a good opens its card (what makes it, what uses it, its week); the card's Stock ▸ opens the Stock lit on that good
+const viaCard = async sel => {
+  await page.locator(sel).first().click();
+  await page.waitForSelector('[data-testid="good-card"]');
+  await click('[data-testid="good-card-stock"]');
+};
 const good = (await goodsOf(target).first().getAttribute('data-testid')).replace(/^good-/, '');
 await goodsOf(target).first().click();
+await page.waitForSelector('[data-testid="good-card"]');
+check((await page.locator(`[data-testid="good-card"][data-good="${good}"]`).count()) === 1, `the good opens its card (${good})`);
+check((await page.locator('[data-testid="good-made"] li, [data-testid="good-made"] .gc-none').count()) > 0 && (await page.locator('[data-testid="good-used"]').count()) === 1, 'the card says where it is made and what uses it');
+await page.waitForTimeout(900); await shot('good-card', false);
+await click('[data-testid="good-card-stock"]');
 await page.waitForSelector('[data-testid="stock-good"][data-good]');
 await page.waitForTimeout(400);
 check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, `the good opens the Stock screen with its row lit (${good})`);
@@ -136,12 +146,12 @@ const others = await page.locator('[data-testid="goods"] .rp-good').evaluateAll(
 const other = others.find(g => g !== good);
 check(!!other, 'a second good is listed to move the light to');
 if (other) {
-  await click(`[data-testid="good-${other}"]`);
+  await viaCard(`[data-testid="good-${other}"]`);
   await page.waitForTimeout(300);
   check((await page.locator(`[data-testid="stock-good"].lit[data-good="${other}"]`).count()) === 1 && (await page.locator('[data-testid="stock-good"].lit').count()) === 1, `on the Stock, another good moves the light (${other})`);
 }
 // a ration's good opens the Stock on itself too (point 1105: under its maker)
-await click('[data-testid="good-water"]');
+await viaCard('[data-testid="good-water"]');
 await page.waitForTimeout(300);
 check((await page.locator('[data-testid="stock-good"].lit[data-good="water"]').count()) === 1, "a ration's good opens the Stock on itself");
 await sameWidth(W, 'water pressed');
@@ -151,7 +161,7 @@ await click('.shead button:has-text("←")');
 await page.waitForSelector('[data-testid="hold"]');
 await click('[data-door="roster"]');
 await page.waitForSelector('[data-testid="roster-card"]');
-await click(`[data-testid="good-${good}"]`);
+await viaCard(`[data-testid="good-${good}"]`);
 await page.waitForSelector('[data-testid="stock-good"].lit');
 check((await page.locator(`[data-testid="stock-good"].lit[data-good="${good}"]`).count()) === 1, 'from the Roster, a good opens the Stock on it');
 

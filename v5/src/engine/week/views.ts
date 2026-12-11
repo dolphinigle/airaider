@@ -17,10 +17,10 @@ import { buildingTicketOdds, ticketIrs, moraleNeed, innLookFor, looksLines, reli
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { askedLevel, payRule } from '../contracts';
-import { arsenalE } from '../quest/items';
+import { arsenalE, unlockedItems } from '../quest/items';
 import { needFree } from '../events/read';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
-import { BUILDINGS, DREADS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
+import { BATTLE_ITEMS, BUILDINGS, DREADS, GOODS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
@@ -893,6 +893,40 @@ export function buildingFlows(s: GameState, name: string): BuildingFlow[] {
 }
 /** The same as one line (the text UI's building card): "This week here: +10.5 vegetables, −1.2 water (short: ...)". */
 export const buildingFlowsText = (fs: BuildingFlow[]): string => (fs.length ? `This week here: ${fs.map(x => `${x.made > EPS ? flowFig(x.made) : ''}${x.made > EPS && x.used > EPS ? '/' : ''}${x.used > EPS ? flowFig(-x.used) : ''}${!x.made && !x.used ? '0' : ''} ${x.good}${x.short ? ` (short: ${x.short})` : ''}`).join(', ')}` : '');
+
+/** D-1103 point 1419: a good's detail (the designer: "goods should be clickable into a goods detail screen where you can see where its
+ *  produced and used"): what makes it (each building that does, built or not, and what each recipe takes), what uses it (the recipes that
+ *  take it, the need and dread items that draw it, the battle items made of it), and its week (goodsBreakdown's card). Display only. */
+export interface GoodInfo {
+  good: string; tier: number; value: number; stock: number; raw: boolean;
+  makers: { building: string; built: boolean; gathered: boolean; inputs: string[][] }[];
+  users: { kind: 'recipe' | 'need' | 'item'; label: string; building?: string; makes?: string; need?: string; had: boolean }[];
+  week: GoodsCard | null;
+}
+export function goodInfo(s: GameState, good: string): GoodInfo {
+  const d = GOODS[good], built = (b: string): boolean => !!s.base.buildings[b];
+  const makers = (d?.sources ?? []).map(x => ({ building: x.building, built: built(x.building), gathered: x.gathered, inputs: x.recipes.filter(r => r.length) }));
+  const users: GoodInfo['users'] = [];
+  for (const [g, gd] of Object.entries(GOODS)) for (const src of gd.sources) if (src.recipes.some(r => r.includes(good))) users.push({ kind: 'recipe', label: g, building: src.building, makes: g, had: built(src.building) });
+  for (const need of [...NEEDS, ...DREADS] as string[]) for (const i of needItems(need)) if (i.goods.includes(good)) {
+    const b = NEED_BUILDING[need as keyof typeof NEED_BUILDING], bb = s.base.buildings[b];
+    users.push({ kind: 'need', label: i.label, need, building: b, had: !!bb && (!i.node || !!activeNodes(s, bb)[i.node]) });
+  }
+  for (const it of BATTLE_ITEMS) if (it.goods.includes(good)) users.push({ kind: 'item', label: it.name, building: 'Arsenal', had: unlockedItems(s).some(x => x.id === it.id) });
+  const b = goodsBreakdown(s), week = [...b.running, ...b.moving, ...b.idle].find(c => c.good === good) ?? null;
+  return { good, tier: d?.tier ?? 1, value: goodValue(good), stock: s.stock[good] ?? 0, raw: !!d?.raw, makers, users, week };
+}
+
+/** D-1103 point 1419: a good's detail as text (the text UI's `good <name>`, parity with the GUI's good card). */
+export function goodInfoText(i: GoodInfo): string[] {
+  const shut = (had: boolean): string => (had ? '' : ' (not had yet)');
+  return [
+    `${i.good}: tier ${i.tier}${i.raw ? ', raw' : ''}, worth ${n1(i.value)} WP, ${n1(i.stock)} in stock`,
+    'Made at:', ...(i.makers.length ? i.makers.map(m => `  ${m.building}${m.built ? '' : ' (not built)'}: ${m.gathered || !m.inputs.length ? 'gathered' : `from ${m.inputs.map(r => r.join(' + ')).join(' or ')}`}`) : ['  not made (quests, the Market, contracts)']),
+    'Used by:', ...(i.users.length ? i.users.map(u => `  ${u.kind === 'recipe' ? `to make ${u.makes} at the ${u.building}${shut(u.had)}` : u.kind === 'need' ? `${needName(u.need!)}: ${u.label} at the ${u.building}${shut(u.had)}` : `battle item: ${u.label}${u.had ? '' : ' (locked)'}`}`) : ['  nothing']),
+    ...(i.week && i.week.made.length + i.week.used.length + i.week.short.length ? ['This week:', `  ${goodsCardText(i.week)}`] : []),
+  ];
+}
 
 /** D-0740: a good's card as one text block (the text UI): "wheat 14.9: +2.4 Farm (3 Farmers on 4 wheat tiles) −1.2 Mess Hall (Food for 9 mercs) = +1.2 a week". */
 export function goodsCardText(c: GoodsCard): string {

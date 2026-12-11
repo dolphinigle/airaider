@@ -10,7 +10,7 @@ import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { NowPlaying, SoundControl } from './sound';
 import { KIND_ICON, byId, cap, goodIcon, r1, unitById } from './look';
-import { GoodIcon } from './GoodIcon';
+import { GoodIcon, useGoodCard } from './GoodIcon';
 import { RelicCard } from './screens/parts';
 import { focusStock } from './screens/Stock';
 import type { ScreenProps } from './screens/props';
@@ -369,6 +369,8 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
   const rations = rationView(s, expected), view = stockView(s, expected), groups = goodsView(s, expected, !narrow); // point 1105: the wide bar groups every good by its maker; the phone strip keeps the rations
   const opener = stockOpener(s, cs, act, send);
   const toStock = opener && ((good: string) => { setGoodsOpen(false); opener(good); });
+  // D-1103 point 1419: a good's row opens its card (what makes it, what uses it, its week); the card's Stock ▸ goes on to the Stock
+  const card = useGoodCard(), toCard = card ? (good: string) => card.openGood(good, toStock) : toStock;
   const setGroup = (name: string, on: boolean, short: boolean): void => setPicked(p => {
     const n = { ...p, [name]: { open: on, short } };
     try { localStorage.setItem(GROUPS, JSON.stringify(n)); } catch { /* storage off: the rail still works this session */ }
@@ -381,8 +383,8 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     const x = line.get(good), stock = x?.stock ?? s.stock[good] ?? 0, low = !!x?.low || stock <= 1e-9, ne = !!x?.notEnough, out = low && stock <= 1e-9, short = ne && stock > 1e-9;
     return (
       <div key={good} className="rp-line">
-        <Row press={toStock ? () => toStock(good) : null} className={`rp-row rp-item ${kind === 'ration' ? 'rp-sub-row' : 'rp-good'}${stateCls(out, short, low, ne)}`} testid={kind === 'ration' ? `rgood-${good}` : `good-${good}`}
-          lines={[cap(good), ne && 'not enough this week', `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toStock && 'Press for the Stock']}>
+        <Row press={toCard ? () => toCard(good) : null} className={`rp-row rp-item ${kind === 'ration' ? 'rp-sub-row' : 'rp-good'}${stateCls(out, short, low, ne)}`} testid={kind === 'ration' ? `rgood-${good}` : `good-${good}`}
+          lines={[cap(good), ne && 'not enough this week', `${r1(stock)} in stock`, ...(x ? weekLine(plan, x.net, x.weeks) : []), x && `from ${x.madeAt}`, toCard && 'Press: where it is made and used']}>
           <span className="rp-ic" aria-hidden="true"><GoodIcon good={good} /></span>
           <b className="rp-n">{r1(stock)}</b>{plan && x ? <Change c={x.net} /> : <span className="rp-d" />}<Mark out={out} short={short} />
         </Row>
@@ -395,9 +397,9 @@ export function ResourcePanel({ s, cs, act, send }: { s: GameState; cs?: Choice[
     const g = r.goods[0], name = label(r.need, r.goods), one = r.goods.length === 1; // a ration of several goods shows its need's glyph
     const out = r.out, short = !r.out && r.notEnough && r.stock > 1e-9;
     const lines = [name, r.notEnough && 'not enough this week', `${r1(r.stock)} in stock`, ...weekLine(plan, r.change, r.weeks), r.goods.length > 1 && r.goods.map(cap).join(', '),
-      'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toStock && g && 'Press for the Stock'];
+      'each merc draws a ration a week', r.need === 'Medicine' && (r.out ? 'every Medicine good is out: the wounded stay wounded' : 'heals the wounded'), r.note, toCard && g && 'Press: where it is made and used'];
     const row = (
-      <Row press={toStock && g ? () => toStock(g) : null} className={`rp-row rp-ration${stateCls(out, short, r.low, r.notEnough)}`} testid={`ration-${r.need}`} lines={lines}>
+      <Row press={toCard && g ? () => toCard(g) : null} className={`rp-row rp-ration${stateCls(out, short, r.low, r.notEnough)}`} testid={`ration-${r.need}`} lines={lines}>
         <span className="rp-ic" aria-hidden="true">{one ? <GoodIcon good={g!} /> : NEED_GLYPH[r.need] ?? goodIcon('')}</span><b className="rp-n">{r1(r.stock)}</b>
         {plan ? <Change c={r.change} /> : <span className="rp-d" />}<Mark out={out} short={short} />
       </Row>

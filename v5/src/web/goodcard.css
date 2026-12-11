@@ -1,0 +1,32 @@
+/* D-1103 point 1419: a good's card (goodcard.tsx) */
+.gc { display: grid; gap: var(--s4); min-width: min(560px, 90vw); }
+.gc-head { display: flex; align-items: center; gap: var(--s3); flex-wrap: wrap; }
+.gc-pic .gi, .gc-pic .gi-emo { width: 64px; height: 64px; font-size: 52px; line-height: 64px; }
+.gc-id { display: grid; gap: 2px; flex: 1 1 auto; }
+.gc-name { font: 800 var(--t-xl) var(--display, var(--body)); }
+.gc-sub { font: 600 var(--t-sm) var(--body); color: var(--ink-2, var(--ink)); }
+.gc-stock { display: grid; justify-items: center; padding: var(--s1) var(--s3); border: 1.5px solid var(--edge); border-radius: var(--r); background: var(--card); }
+.gc-stock b { font: 800 var(--t-lg) var(--mono); }
+.gc-stock span { font: 600 var(--t-xs) var(--body); color: var(--muted); }
+.gc-sec h4 { margin: 0 0 var(--s2); font: 700 var(--t-md)/1.2 var(--body); }
+.gc-sec h5 { margin: var(--s2) 0 var(--s1); font: 700 var(--t-sm) var(--body); color: var(--ink-2, var(--ink)); text-transform: uppercase; letter-spacing: .04em; }
+.gc-sec ul { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s1); }
+.gc-sec li { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); font: 600 var(--t-sm) var(--body); }
+.gc-sec li.shut { opacity: .6; border-style: dashed; }
+.gc-sec li.up .gc-amt { color: var(--ok); } .gc-sec li.down .gc-amt { color: var(--bad); }
+.gc-bld { display: inline-flex; align-items: center; gap: var(--s1); }
+.gc-bld.shut { opacity: .7; }
+.gc-bpic { width: 36px; height: 28px; object-fit: cover; border-radius: 4px; }
+.gc-bpic.none { display: inline-block; background: var(--sunk); }
+.gc-how { color: var(--ink-2, var(--ink)); font-weight: 500; }
+.gc-goods { display: inline-flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
+.gc-g { display: inline-flex; align-items: center; gap: 3px; color: var(--ink); font-weight: 600; }
+.gc-g i { font-style: normal; color: var(--muted); margin-right: 3px; }
+.gc-g .gi, .gc-g .gi-emo { width: 26px; height: 26px; font-size: 20px; line-height: 26px; }
+.gc-need { font-family: "Game Emoji", var(--body); }
+.gc-none, .gc-short, .gc-net { margin: 0; font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.gc-short { color: var(--warn); }
+.gc-net { margin-top: var(--s2); }
+.gc-net.down { color: var(--bad); } .gc-net.up { color: var(--ok); }
+/* a good's icon outside a button opens its card */
+.gi.gc-click, .gi-emo.gc-click { cursor: pointer; }
