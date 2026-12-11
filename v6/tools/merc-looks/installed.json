@@ -3595,6 +3595,14 @@
     "drawnCm": 172.0,
     "source": "E-0450:elf-woman/crafting-4"
   },
+  "elf-woman/dark-magic-3": {
+    "base": "img/units/shared/elf-woman/dark-magic-3",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/dark-magic-3"
+  },
   "elf-woman/doctor-1": {
     "base": "img/units/elf-woman/doctor",
     "canvas": "stock",
@@ -3655,6 +3663,14 @@
     "drawnCm": 172.33833023306704,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/frost-magic-3"
+  },
+  "elf-woman/holy-3": {
+    "base": "img/units/shared/elf-woman/holy-3",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 165.39774218955105,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/holy-3"
   },
   "elf-woman/intimidation-1": {
     "base": "img/units/elf-woman/intimidation",
@@ -6117,6 +6133,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/elemental-magic-3"
   },
+  "southerner-man/fae-2": {
+    "base": "img/units/shared/southerner-man/fae-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 172.52533965926247,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/fae-2"
+  },
   "southerner-man/fire-magic-3": {
     "base": "img/units/shared/southerner-man/fire-magic-3",
     "canvas": "v3",
@@ -6532,6 +6556,14 @@
     "drawnCm": 149.2113116384823,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/elemental-magic-2"
+  },
+  "southerner-woman/faith-3": {
+    "base": "img/units/shared/southerner-woman/faith-3",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 162.539957739611,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/faith-3"
   },
   "southerner-woman/fire-magic-2": {
     "base": "img/units/shared/southerner-woman/fire-magic-2",
@@ -7613,6 +7645,14 @@
     "drawnCm": 154.14532346803264,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/beast-form-2"
+  },
+  "westerner-woman/blood-magic-3": {
+    "base": "img/units/shared/westerner-woman/blood-magic-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 153.62505575102833,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/blood-magic-3"
   },
   "westerner-woman/cooking-1": {
     "base": "img/units/westerner-woman/cooking",
@@ -8752,6 +8792,14 @@
     "cm": 166,
     "drawnCm": 166.0,
     "source": "E-0450:wolfkin-woman/doctor-4"
+  },
+  "wolfkin-woman/faith-3": {
+    "base": "img/units/shared/wolfkin-woman/faith-3",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 163.9965873542516,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/faith-3"
   },
   "wolfkin-woman/intimidation-1": {
     "base": "img/units/wolfkin-woman/intimidation",
