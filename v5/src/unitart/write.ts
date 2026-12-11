@@ -101,15 +101,15 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     : `Name ${noun} and its place in every pose: in hand, at the hip, slung on the back, or leaning upright against the body.` + (weapon ? '' : ` ${capitalize(his)} tool is both ${his} weapon and ${his} work tool.`);
   const narrow = 'Every other box except the attack is narrow, taller than wide: long weapons stand upright close to the body, and hands and weapons stay at head height or lower.';
   const adult = full
-    ? 'A grown adult, sexy and hot, still safe for work: the look, the outfit and every pose show off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.'
+    ? 'A grown adult, sexy and hot, still safe for work. The look and poses show off their body and their confidence. Props carry no readable writing. A tongue out in one pose at most.'
     : 'A grown adult, sexy and hot, still safe for work: every pose shows off their body and their confidence, like popular game character art. Props carry no readable writing. A tongue out in one pose at most.';
   return [
     `Each pose line is 15 to 30 words and says the stance with the feet, where each hand is, where ${noun} ${bodyWeapon ? 'are' : 'is'}, and the look on the face.`,
     companion
       ? `The ideas say "the weapon" or "the focus" for anything ${he} carries: leave out any part of an idea that does not fit.`
       : `The ideas say "the weapon" or "the focus" for whatever is carried: write ${noun} there, and leave out any part of an idea that does not fit ${bodyWeapon ? 'them' : 'it'}.`,
-    `The figure faces right; blows come from the right. ${capitalize(he)} is alone in every box; a companion (an animal or spirit that moves on its own) appears only if the gear names one.`,
-    full ? `The splash is its own big panel. ${narrow}` : narrow.replace('Every other box', 'Every box'),
+    `${full ? 'The sprites face' : 'The figure faces'} right; blows come from the right. ${capitalize(he)} is alone in every box; a companion (an animal or spirit that moves on its own) appears only if the gear names one.`,
+    narrow.replace('Every other box', full ? 'Every sprite box' : 'Every box'),
     place,
     `The same outfit in every pose. Only hurt changes it, and the hurt line says what tears: ${hurt}.`,
     // D-1103 point 1400 (the designer: "they can also generate mid-work poses, esp for non combat mercs/thralls. as always vary the poses, this is just one more possible options";
@@ -144,7 +144,7 @@ const thrallHurt = (m: ArtInput): string => m.gender === 'man'
 /**
  * D-1103 points 1055, 1081 (the designer: "you cant regenerate thrall images/poses/etc? they should be the same. thralls only not
  * captive"): a thrall's redraw keeps D-0861's look: prisoner rags shaped by background and trade, a job piece, a keepsake, undyed tones
- * (THRALL_COLOURS), restraints by the dealt weight (D-0863), the temperament in the poses, props only in the sprite poses. `look`: the
+ * (THRALL_COLOURS), restraints by the dealt weight (D-0863), and the temperament in the poses. D-1254 covers splash staging. `look`: the
  * look write's lines; `poses`: the lines the pose write keeps (the look is drawn already).
  */
 function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; poses: string[]; bound: boolean } {

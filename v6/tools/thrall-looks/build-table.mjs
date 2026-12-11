@@ -6,6 +6,7 @@ import { direction, distance, fitCost, mapDispositions, opposed } from './dispos
 import { adaptOutfit, deriveAppearance, mountKeepsake, oldLifeLabel, restraintFor, usableIdea, varyOutfit } from './people.mjs';
 import { roles, writePoses } from './poses.mjs';
 import { work } from './work.mjs';
+import { applyThrallSplashScene } from './splash-scenes.mjs';
 
 const home = dirname(fileURLToPath(import.meta.url));
 const root = resolve(home, '../../..');
@@ -425,6 +426,7 @@ function build() {
   }
   dealTableBulge(groups);
   const restraintAssignments = mapDispositions(groups, shares);
+  for (const group of groups) applyThrallSplashScene(group.looks);
   const looks = Object.fromEntries(groups.flatMap(group => group.looks.map(look => [look.id, look])));
   const mapping = {
     dispositions: Object.keys(shares), aliases: { Dangerous: 'Violent' },

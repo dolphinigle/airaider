@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSy
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { offlinePrompts } from '../merc-looks/prompts';
+import { offlinePrompts, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
 
 const ROWS = [
   ['idle', 'idle-b', 'leisure', 'rest', 'rest-b'],
@@ -26,6 +26,8 @@ type Look = {
   legacyKey: string | null;
   spec: Omit<ArtSpec, 'poses'>;
   splash: string;
+  splashScene?: SplashScene;
+  vignette?: string;
   workTrade: string;
   poses: Record<Role, string>;
   restraint: {
@@ -69,6 +71,8 @@ function specFor(look: Look) {
   return {
     ...spec,
     body,
+    ...(look.splashScene?.posture ? { posture: look.splashScene.posture } : {}),
+    ...(look.vignette?.trim() ? { vignette: look.vignette.trim() } : {}),
     details: phrase(spec.details),
     persona: personality.includes(phrase(spec.persona)) ? '' : spec.persona,
     personality: personality.join('; '),
@@ -80,7 +84,7 @@ function specFor(look: Look) {
       work: { trade: look.workTrade, pose: '', a: poses.work, b: poses['work-b'] },
     },
     _offlinePoseDelivery: 'webp-q95-v1' as const,
-  } satisfies ArtSpec & { _offlinePoseDelivery: string };
+  } satisfies OfflinePromptSpec & { _offlinePoseDelivery: string };
 }
 
 function removeSharedRestraint(text: string, restraint: Look['restraint']) {
@@ -137,7 +141,7 @@ export function render(look: Look) {
   lines[animation] = 'Keep a common ground anchor and distinct limb positions within each pair. The wide attack starts in the left half and acts to the right with the named tool or hand gesture.';
   let splash = live.splash;
   if (skin) splash = splash.replace('\nLayout:', `\n${skin}\nLayout:`);
-  if (/\b(crouch\w*|kneel\w*|seated|sit(?:s|ting)?|squat\w*|low over one heel)\b/i.test(look.splash)) {
+  if (!spec.posture && /\b(crouch\w*|kneel\w*|seated|sit(?:s|ting)?|squat\w*|low over one heel)\b/i.test(look.splash)) {
     splash = splash.replace('about a tenth of the image height empty above the head and below the feet',
       'about a tenth of the image height clear below the feet, with more room above the head to keep the low pose at natural adult scale');
   }
@@ -161,7 +165,7 @@ function retained(id: string, directory: string) {
   return true;
 }
 
-function prepare(id: string, look: Look, directory: string) {
+export function prepare(id: string, look: Look, directory: string) {
   if (look.origin !== 'new' || look.legacyKey) throw new Error(`Use the preserved source for stock look ${id}`);
   if (existsSync(directory) && readdirSync(directory).length) throw new Error(`Use a fresh version directory for ${id}`);
   const { spec, splash, sheet } = render(look);

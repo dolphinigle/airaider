@@ -1,6 +1,6 @@
 // D-1214, D-1213 (docs/design/unit-art.md section 4 steps 4-5): the two image prompts of the accepted v76 setup, each written whole:
 // E-0206 prompt-final.mjs's fixed lines with E-0429's v76 changes (sep.mjs VARIANT=v76 for the splash and faces, sepsheet.mjs
-// VARIANT=v76 for the sheet). The text is the accepted one word for word: change it only after a zero-context read (D-1214).
+// VARIANT=v76 for the sheet). D-1254 and D-1103 point 1400 cover splash staging. Change the wording only after a zero-context read (D-1214).
 
 import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
@@ -83,12 +83,15 @@ const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 export function splashPrompt(sp: ArtSpec): string {
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
   const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
+  const margins = sp.posture
+    ? 'clear space below and beside the pose and extra headroom to keep natural adult scale'
+    : 'about a tenth of the image height empty above the head and below the feet and clear space at both sides';
   return [
     `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a full-body splash on the left and four face portraits of the same character in a column on the right.`,
     `Subject: ${subjectFull(sp)}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
     'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
-    `Splash: the whole body from the top of the head (hair, ears and horns included) to the soles of the feet, and everything they hold, fits inside the left part with clear empty space all round: about a tenth of the image height empty above the head and below the feet, and empty space at both sides; nothing touches the image edge or the separator. Seen from a full-body distance with the camera near chest height, the face fully visible and turned toward the viewer. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
+    `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the vignette, figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
     `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 230 pixels wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
     cap(layers(sp)),
@@ -108,7 +111,7 @@ export function sheetPrompt(sp: ArtSpec): string {
   // the subject names no height (the template's stand-ins carry the scale)
   const subject = `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
   return [
-    `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input image is this character's splash art (left of its vertical cyan line) and four face portraits (right of it): draw the sprites as exactly this character, with the same face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear.`,
+    `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input shows the splash (left of cyan) and four faces (right). Match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and worn or carried gear. Draw scene props only where the cell names them.`,
     `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
     subject,
     'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',

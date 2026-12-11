@@ -1,3 +1,4 @@
+import { applyMercSplashScenes, mercCatalogJson } from '../../v6/tools/merc-looks/splash-scenes.mjs';
 import { strict as assert } from 'node:assert';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
@@ -421,7 +422,8 @@ assert.equal(new Set(Object.values(looks).flatMap(look => look.legacyKey ? [look
 
 mkdirSync(destination, { recursive: true });
 writeFileSync(join(destination, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
-writeFileSync(join(destination, 'looks.json'), JSON.stringify(looks, null, 2) + '\n');
+applyMercSplashScenes(looks);
+writeFileSync(join(destination, 'looks.json'), mercCatalogJson(looks));
 writeFileSync(join(__dirname, 'audit.json'), JSON.stringify(audit, null, 2) + '\n');
 const template = readFileSync(join(__dirname, 'table-template.html'), 'utf8');
 const payload = JSON.stringify({ looks, mapping, audit }).replace(/</g, '\\u003c');

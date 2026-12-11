@@ -1,5 +1,4 @@
-// D-1214: the ported prompts equal E-0429's rendered ones word for word: the v76 splash (sep.mjs), the v76 sheet (sepsheet.mjs, on
-// v76spec: tidy plus E-0429's hand fixes, applied here only, as the game has no hand step) and the writer prompt (write.py render).
+// D-1214: check the original v76 prompt wording outside later changes, including D-1254's splash framing and sheet reference.
 import { readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
@@ -37,23 +36,51 @@ const PRE1057: [string, string][] = [
 ];
 const pre1057 = (p: string): string => PRE1057.reduce((s, [now, then]) => { expect(s).toContain(now); return s.replace(now, then); }, p).split('\n')
   .filter(l => !l.startsWith('Effects: ')).map(l => l.startsWith('Background: ') ? 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.' : l).join('\n');
+const splashLayoutStyle = (p: string): string => p.split('\n').filter(line => !/^(Splash|Vignette|Background):/.test(line)).join('\n');
+const withoutReference = (p: string): string => p.replace(/ The second input[^\n]*/, '');
 
 describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
   if (!RAW) console.warn('parity skipped: E-0429 raw/ (the rendered v76 prompts) is not in this checkout or ../airaider');
   for (const m of MERCS) {
     it(`${m}: the splash and faces prompt`, () => {
       const sp0 = drawn(m);
-      expect(noInk(splashPrompt({ ...sp0, faces: tidy(sp0).faces }))).toBe(raw(`sep/${m}-v76-prompt.txt`));
+      expect(splashLayoutStyle(splashPrompt({ ...sp0, faces: tidy(sp0).faces }))).toBe(splashLayoutStyle(raw(`sep/${m}-v76-prompt.txt`)));
     });
     it(`${m}: the sheet prompt`, () => {
-      expect(pre919(pre1057(sheetPrompt(v76spec(drawn(m), m))))).toBe(raw(`art/${m}-v76-sheet-prompt.txt`));
+      expect(withoutReference(pre919(pre1057(sheetPrompt(v76spec(drawn(m), m)))))).toBe(withoutReference(raw(`art/${m}-v76-sheet-prompt.txt`)));
     });
   }
 });
 
 describe('the writer prompt', () => {
-  it('equals write.py render for Firoz (fixture from E-0429 write.py on mercs.json + deals/firoz.json)', () => {
+  it('keeps the historical Firoz writer outside D-1254 splash staging', () => {
     const d = json<Deal>('deals/firoz.json'), w = renderWrite(e0429Input('firoz', d), d);
-    expect(`${w.system}\n\n${w.user}`).toBe(readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8'));
+    const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
+    const comparable = (p: string) => p.replace(/^- splash:.*\n/m, '')
+      .replace(/^- A grown adult, sexy and hot, still safe for work.*\n/m, '')
+      .replace('- The sprites face right', '- The figure faces right')
+      .replace('- Every sprite box', '- The splash is its own big panel. Every other box');
+    expect(w.user).toContain('Pick mid-work, mid-attack, or a quiet moment');
+    expect(w.user).toContain('Give it a vignette');
+    expect(comparable(`${w.system}\n\n${w.user}`)).toBe(comparable(previous));
   });
+});
+
+it('keeps authored splash scenery in its own transparent vignette', () => {
+  const original = drawn('veylan');
+  const posed: ArtSpec = {
+    ...original,
+    posture: 'kneeling',
+    poses: { ...original.poses, splash: 'kneels beside the anvil, hammering a blade with a rack of swords behind' },
+  };
+  const splash = splashPrompt(posed), sheet = sheetPrompt(posed);
+  expect(splash).toContain(posed.poses.splash);
+  expect(splash).toContain('extra headroom to keep natural adult scale');
+  expect(splashPrompt(original)).toContain('the place the pose names, else a place that fits them');
+  expect(splash).toContain('the faces have none');
+  expect(splash).not.toContain('Ink and paint:');
+  expect(splash.split('\n').at(-1)).toMatch(/^Background: fully transparent .*vignette/);
+  expect(sheet).toBe(sheetPrompt(original));
+  expect(sheet).toContain('Draw scene props only where the cell names them.');
+  expect(sheet.split('\n').at(-1)).toContain('#FF00FF');
 });

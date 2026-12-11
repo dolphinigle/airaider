@@ -1,0 +1,957 @@
+{
+  "published_registry_commit": "eaf2aea60880ebad6a250c2b89e59b44d48433cb",
+  "published_registry_sha256": "38d0dae18fd40ae80880bd3d98cf5f813727e0e62fa134d5709ab8bae37ed9ed",
+  "semantic_diff_sha256": "6b90a51daa200cdcb72f900c6911f1cd22d873a9eb68e4d46174fa24afcbb2a9",
+  "csv_sha256": "61ee2763bef01b43d1c6e1a2c91b0986d25776cc9032c4979fbafbfad3e9a80b",
+  "csv_data_rows": 6410,
+  "catalogs": {
+    "merc": {
+      "before_sha256": "c4c8a382d1685060e9f5f3656988061c81124008573e851faac96cea73d4524b",
+      "catalog_sha256": "131912fac5e44705528db545f850c134c6506c8361669b1e8e6854cd17389b9c",
+      "bytes": 9438478,
+      "cohorts": {
+        "archived merc combat": {
+          "rows": 504,
+          "unique_vignettes": 20,
+          "painted": 385,
+          "small": 119,
+          "action": {
+            "existing pose": 504
+          }
+        },
+        "merc work skill": {
+          "rows": 1530,
+          "unique_vignettes": 176,
+          "painted": 1132,
+          "small": 398,
+          "action": {
+            "existing pose": 1344,
+            "work": 186
+          }
+        },
+        "merc fighting style": {
+          "rows": 2486,
+          "unique_vignettes": 147,
+          "painted": 1915,
+          "small": 571,
+          "action": {
+            "existing pose": 2294,
+            "combat": 192
+          }
+        }
+      },
+      "by_skill_or_style": {
+        "Melee": {
+          "rows": 126,
+          "unique_vignettes": 5,
+          "painted": 96,
+          "small": 30,
+          "action": {
+            "existing pose": 126
+          }
+        },
+        "Ranged": {
+          "rows": 126,
+          "unique_vignettes": 5,
+          "painted": 91,
+          "small": 35,
+          "action": {
+            "existing pose": 126
+          }
+        },
+        "Magic": {
+          "rows": 126,
+          "unique_vignettes": 5,
+          "painted": 109,
+          "small": 17,
+          "action": {
+            "existing pose": 126
+          }
+        },
+        "Spirit": {
+          "rows": 126,
+          "unique_vignettes": 5,
+          "painted": 89,
+          "small": 37,
+          "action": {
+            "existing pose": 126
+          }
+        },
+        "Nature": {
+          "rows": 180,
+          "unique_vignettes": 18,
+          "painted": 143,
+          "small": 37,
+          "action": {
+            "existing pose": 163,
+            "work": 9,
+            "combat": 8
+          }
+        },
+        "Athletics": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 69,
+          "small": 21,
+          "action": {
+            "existing pose": 80,
+            "work": 10
+          }
+        },
+        "Cooking": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 64,
+          "small": 26,
+          "action": {
+            "existing pose": 76,
+            "work": 14
+          }
+        },
+        "Crafting": {
+          "rows": 90,
+          "unique_vignettes": 12,
+          "painted": 62,
+          "small": 28,
+          "action": {
+            "existing pose": 78,
+            "work": 12
+          }
+        },
+        "Tailoring": {
+          "rows": 90,
+          "unique_vignettes": 13,
+          "painted": 62,
+          "small": 28,
+          "action": {
+            "existing pose": 75,
+            "work": 15
+          }
+        },
+        "Mining": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 64,
+          "small": 26,
+          "action": {
+            "existing pose": 81,
+            "work": 9
+          }
+        },
+        "Artistry": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 69,
+          "small": 21,
+          "action": {
+            "existing pose": 79,
+            "work": 11
+          }
+        },
+        "Negotiation": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 65,
+          "small": 25,
+          "action": {
+            "existing pose": 82,
+            "work": 8
+          }
+        },
+        "Leadership": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 64,
+          "small": 26,
+          "action": {
+            "existing pose": 79,
+            "work": 11
+          }
+        },
+        "Intimidation": {
+          "rows": 90,
+          "unique_vignettes": 8,
+          "painted": 71,
+          "small": 19,
+          "action": {
+            "existing pose": 84,
+            "work": 6
+          }
+        },
+        "Lore": {
+          "rows": 90,
+          "unique_vignettes": 8,
+          "painted": 65,
+          "small": 25,
+          "action": {
+            "existing pose": 85,
+            "work": 5
+          }
+        },
+        "Smithing": {
+          "rows": 90,
+          "unique_vignettes": 7,
+          "painted": 66,
+          "small": 24,
+          "action": {
+            "existing pose": 74,
+            "work": 16
+          }
+        },
+        "Roguery": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 70,
+          "small": 20,
+          "action": {
+            "existing pose": 77,
+            "work": 13
+          }
+        },
+        "Animal Handling": {
+          "rows": 90,
+          "unique_vignettes": 12,
+          "painted": 72,
+          "small": 18,
+          "action": {
+            "existing pose": 77,
+            "work": 13
+          }
+        },
+        "Doctor": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 71,
+          "small": 19,
+          "action": {
+            "existing pose": 77,
+            "work": 13
+          }
+        },
+        "Alchemy": {
+          "rows": 90,
+          "unique_vignettes": 12,
+          "painted": 61,
+          "small": 29,
+          "action": {
+            "existing pose": 78,
+            "work": 12
+          }
+        },
+        "Survival": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 81,
+            "work": 9
+          }
+        },
+        "Two-handed heavy": {
+          "rows": 91,
+          "unique_vignettes": 10,
+          "painted": 73,
+          "small": 18,
+          "action": {
+            "existing pose": 83,
+            "combat": 8
+          }
+        },
+        "Two-handed graceful": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 74,
+          "small": 16,
+          "action": {
+            "existing pose": 81,
+            "combat": 9
+          }
+        },
+        "Polearm": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 63,
+          "small": 27,
+          "action": {
+            "combat": 8,
+            "existing pose": 82
+          }
+        },
+        "Weapon and shield": {
+          "rows": 90,
+          "unique_vignettes": 12,
+          "painted": 73,
+          "small": 17,
+          "action": {
+            "existing pose": 80,
+            "combat": 10
+          }
+        },
+        "Dual wield": {
+          "rows": 90,
+          "unique_vignettes": 7,
+          "painted": 65,
+          "small": 25,
+          "action": {
+            "existing pose": 85,
+            "combat": 5
+          }
+        },
+        "Single weapon": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 66,
+          "small": 24,
+          "action": {
+            "existing pose": 82,
+            "combat": 8
+          }
+        },
+        "Unarmed": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 68,
+          "small": 22,
+          "action": {
+            "existing pose": 82,
+            "combat": 8
+          }
+        },
+        "Beast form": {
+          "rows": 60,
+          "unique_vignettes": 10,
+          "painted": 42,
+          "small": 18,
+          "action": {
+            "existing pose": 54,
+            "combat": 6
+          }
+        },
+        "Unorthodox": {
+          "rows": 360,
+          "unique_vignettes": 31,
+          "painted": 279,
+          "small": 81,
+          "action": {
+            "existing pose": 342,
+            "combat": 18
+          }
+        },
+        "Bow": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 72,
+          "small": 18,
+          "action": {
+            "existing pose": 86,
+            "combat": 4
+          }
+        },
+        "Crossbow": {
+          "rows": 72,
+          "unique_vignettes": 9,
+          "painted": 61,
+          "small": 11,
+          "action": {
+            "existing pose": 66,
+            "combat": 6
+          }
+        },
+        "Throwing": {
+          "rows": 72,
+          "unique_vignettes": 8,
+          "painted": 51,
+          "small": 21,
+          "action": {
+            "existing pose": 67,
+            "combat": 5
+          }
+        },
+        "Firearm": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 66,
+          "small": 24,
+          "action": {
+            "existing pose": 82,
+            "combat": 8
+          }
+        },
+        "Fire": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 71,
+          "small": 19,
+          "action": {
+            "existing pose": 82,
+            "combat": 8
+          }
+        },
+        "Frost": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 69,
+          "small": 21,
+          "action": {
+            "combat": 8,
+            "existing pose": 82
+          }
+        },
+        "Lightning": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 72,
+          "small": 18,
+          "action": {
+            "existing pose": 83,
+            "combat": 7
+          }
+        },
+        "Dark": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 66,
+          "small": 24,
+          "action": {
+            "existing pose": 80,
+            "combat": 10
+          }
+        },
+        "Elemental": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 68,
+          "small": 22,
+          "action": {
+            "existing pose": 85,
+            "combat": 5
+          }
+        },
+        "Blood": {
+          "rows": 90,
+          "unique_vignettes": 7,
+          "painted": 68,
+          "small": 22,
+          "action": {
+            "existing pose": 85,
+            "combat": 5
+          }
+        },
+        "Fae": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 70,
+          "small": 20,
+          "action": {
+            "combat": 9,
+            "existing pose": 81
+          }
+        },
+        "Holy": {
+          "rows": 91,
+          "unique_vignettes": 8,
+          "painted": 72,
+          "small": 19,
+          "action": {
+            "existing pose": 87,
+            "combat": 4
+          }
+        },
+        "Faith": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 75,
+          "small": 15,
+          "action": {
+            "existing pose": 84,
+            "combat": 6
+          }
+        },
+        "Draconic": {
+          "rows": 90,
+          "unique_vignettes": 10,
+          "painted": 69,
+          "small": 21,
+          "action": {
+            "existing pose": 83,
+            "combat": 7
+          }
+        },
+        "Animal companion": {
+          "rows": 90,
+          "unique_vignettes": 11,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 82,
+            "combat": 8
+          }
+        },
+        "Natural weapons": {
+          "rows": 30,
+          "unique_vignettes": 9,
+          "painted": 22,
+          "small": 8,
+          "action": {
+            "existing pose": 26,
+            "combat": 4
+          }
+        }
+      },
+      "groups": 882,
+      "within_group_unique_vignette_counts": {
+        "3": 308,
+        "4": 415,
+        "2": 54,
+        "5": 104,
+        "1": 1
+      },
+      "action_phases": {
+        "planting": 5,
+        "shaving": 7,
+        "marking": 6,
+        "performing": 3,
+        "weighing": 6,
+        "directing": 4,
+        "impact": 28,
+        "prying": 7,
+        "dressing prep": 9,
+        "dosing": 9,
+        "cutting": 13,
+        "fitting": 14,
+        "signaling": 7,
+        "pruning": 4,
+        "splitting": 4,
+        "securing": 6,
+        "wrapping": 4,
+        "grinding": 3,
+        "hauling": 6,
+        "withdrawing": 1,
+        "lifting": 4,
+        "stitching": 9,
+        "painting": 8,
+        "picking": 6,
+        "sampling": 4,
+        "flattening": 1,
+        "padding": 4,
+        "rebound": 6,
+        "rubbing": 4,
+        "appraising": 2,
+        "thrust": 5,
+        "spread": 3,
+        "binding": 9,
+        "deflection": 9,
+        "block": 3,
+        "recoil": 5,
+        "release": 33,
+        "diagonal cut": 4,
+        "hooking strike": 5,
+        "command": 8,
+        "containment": 2,
+        "parry and thrust": 1,
+        "body blow": 8,
+        "freeze": 5,
+        "discharge": 6,
+        "counter": 7,
+        "follow-through": 5,
+        "ignition": 6,
+        "unbinding": 7,
+        "riposte": 4,
+        "rake": 3,
+        "low cut": 4,
+        "brace and fire": 3,
+        "warding": 7,
+        "rising strike": 3,
+        "full draw": 2,
+        "recovery": 8,
+        "gathering": 1,
+        "cross-cut": 4,
+        "firing": 3,
+        "sealing": 2,
+        "return sweep": 3,
+        "invocation": 2,
+        "transformation strike": 3,
+        "low swipe": 1
+      },
+      "action_slots": {
+        "work": {
+          "2": 87,
+          "3": 55,
+          "5": 29,
+          "4": 15
+        },
+        "combat": {
+          "3": 54,
+          "2": 35,
+          "6": 30,
+          "4": 32,
+          "5": 41
+        }
+      },
+      "retained_art_evidence": {
+        "Proposal only · stock or designer-approved art retained": 775,
+        "Proposed revision · earlier splash retained": 1589,
+        "Proposed direction · no earlier splash found in audited sources": 2156
+      },
+      "unchanged_mapping_hashes": {
+        "mapping.json": "6456e62b74b7eacff0e7e6ca3ce0e785c3d50a2d625cc6b562c36a644a3fec88",
+        "style-mapping.json": "39626e44c0dcdb7484a9469e7e250e211fab037b61c0437f5a7d568a1af7425e"
+      }
+    },
+    "thrall": {
+      "before_sha256": "aa2e251b3b85a9ed3faa0f1c2b9f1450f5e2cf68742a447ece53bcc8e8aa67ff",
+      "catalog_sha256": "cb1094ff6df77dbf6662fee03bb495d2f80a39c50d5fd7864a27ba7d7a52c52e",
+      "bytes": 9730999,
+      "cohorts": {
+        "thrall": {
+          "rows": 1890,
+          "unique_vignettes": 172,
+          "painted": 1390,
+          "small": 500,
+          "action": {
+            "existing pose": 1675,
+            "work": 175,
+            "combat": 40
+          }
+        }
+      },
+      "by_skill_or_style": {
+        "Melee": {
+          "rows": 90,
+          "unique_vignettes": 59,
+          "painted": 72,
+          "small": 18,
+          "action": {
+            "existing pose": 83,
+            "work": 3,
+            "combat": 4
+          }
+        },
+        "Ranged": {
+          "rows": 90,
+          "unique_vignettes": 53,
+          "painted": 62,
+          "small": 28,
+          "action": {
+            "existing pose": 78,
+            "combat": 10,
+            "work": 2
+          }
+        },
+        "Magic": {
+          "rows": 90,
+          "unique_vignettes": 58,
+          "painted": 59,
+          "small": 31,
+          "action": {
+            "existing pose": 77,
+            "combat": 12,
+            "work": 1
+          }
+        },
+        "Spirit": {
+          "rows": 90,
+          "unique_vignettes": 61,
+          "painted": 66,
+          "small": 24,
+          "action": {
+            "existing pose": 74,
+            "combat": 14,
+            "work": 2
+          }
+        },
+        "Nature": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 80,
+            "work": 10
+          }
+        },
+        "Athletics": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 61,
+          "small": 29,
+          "action": {
+            "existing pose": 77,
+            "work": 13
+          }
+        },
+        "Mining": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 60,
+          "small": 30,
+          "action": {
+            "existing pose": 81,
+            "work": 9
+          }
+        },
+        "Cooking": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 70,
+          "small": 20,
+          "action": {
+            "existing pose": 79,
+            "work": 11
+          }
+        },
+        "Crafting": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 80,
+            "work": 10
+          }
+        },
+        "Tailoring": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 68,
+          "small": 22,
+          "action": {
+            "existing pose": 80,
+            "work": 10
+          }
+        },
+        "Survival": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 81,
+            "work": 9
+          }
+        },
+        "Artistry": {
+          "rows": 90,
+          "unique_vignettes": 8,
+          "painted": 76,
+          "small": 14,
+          "action": {
+            "existing pose": 78,
+            "work": 12
+          }
+        },
+        "Negotiation": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 70,
+          "small": 20,
+          "action": {
+            "existing pose": 82,
+            "work": 8
+          }
+        },
+        "Leadership": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 64,
+          "small": 26,
+          "action": {
+            "existing pose": 82,
+            "work": 8
+          }
+        },
+        "Intimidation": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 65,
+          "small": 25,
+          "action": {
+            "existing pose": 81,
+            "work": 9
+          }
+        },
+        "Lore": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 79,
+            "work": 11
+          }
+        },
+        "Smithing": {
+          "rows": 90,
+          "unique_vignettes": 7,
+          "painted": 62,
+          "small": 28,
+          "action": {
+            "existing pose": 83,
+            "work": 7
+          }
+        },
+        "Roguery": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 62,
+          "small": 28,
+          "action": {
+            "existing pose": 79,
+            "work": 11
+          }
+        },
+        "Animal Handling": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 67,
+          "small": 23,
+          "action": {
+            "existing pose": 82,
+            "work": 8
+          }
+        },
+        "Doctor": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 73,
+          "small": 17,
+          "action": {
+            "existing pose": 77,
+            "work": 13
+          }
+        },
+        "Alchemy": {
+          "rows": 90,
+          "unique_vignettes": 9,
+          "painted": 65,
+          "small": 25,
+          "action": {
+            "existing pose": 82,
+            "work": 8
+          }
+        }
+      },
+      "groups": 378,
+      "within_group_unique_vignette_counts": {
+        "5": 100,
+        "4": 148,
+        "3": 110,
+        "2": 20
+      },
+      "action_phases": {
+        "preparing a vial transfer": 3,
+        "release": 10,
+        "firm-descent": 3,
+        "reverent-turn": 5,
+        "spinning yarn": 4,
+        "coiling a boundary rope": 2,
+        "dusting a relic": 5,
+        "impact": 5,
+        "measuring a cup": 3,
+        "cleaning a grooming brush": 2,
+        "grinding a poultice": 3,
+        "open-close-weave": 3,
+        "witness-roll": 3,
+        "harvesting reeds": 4,
+        "block-printing a motif": 3,
+        "presenting a trade sample": 3,
+        "palming a coin": 2,
+        "checking a filter weave": 1,
+        "low-drive": 1,
+        "coiling a hauling line": 5,
+        "stamping dough": 1,
+        "seating a tool handle": 5,
+        "sewing a hem": 2,
+        "setting a small loop": 4,
+        "weighing a trade token": 1,
+        "showing a yard marker": 3,
+        "checking a seal impression": 4,
+        "free-palm-sign": 2,
+        "hoisting a sack": 1,
+        "stirring stock": 4,
+        "sorting shift markers": 2,
+        "checking a headstall buckle": 6,
+        "side-step-check": 1,
+        "grounded-invocation": 4,
+        "sifting ore fragments": 4,
+        "seating a camp peg": 1,
+        "playing a pipe trill": 3,
+        "pressing a parcel seal": 2,
+        "keeping a drill count": 2,
+        "closing a pouch": 4,
+        "preparing a splint": 3,
+        "twisting cord": 4,
+        "offering-rise": 2,
+        "splitting kindling": 5,
+        "chipping a seam sample": 1,
+        "signaling changeover": 2,
+        "shouldering a loaded pannier": 3,
+        "seating a mining wedge": 3,
+        "wringing dyed cloth": 2,
+        "checking a tally": 1,
+        "downward-beat": 1,
+        "setting out seedlings": 3,
+        "trimming orchard shoots": 1,
+        "weaving a basket base": 2,
+        "pulling a stitch through a hoop": 2,
+        "painting a bowl border": 3,
+        "tying a scroll": 2,
+        "rebound": 2,
+        "laying out a suture kit": 4,
+        "checking a ledger": 1,
+        "striking a warning gong": 2,
+        "drawing a loaf out of an oven": 3,
+        "signaling a work shift": 2,
+        "measuring a dose": 3,
+        "low-sigil": 1,
+        "dividing stiff dough": 2,
+        "checking a warning drill": 2,
+        "seating a flask stopper": 3,
+        "upward-sign": 1,
+        "checking a route marker": 2,
+        "crossed-presentation": 1,
+        "cleaning a hide piece": 1,
+        "mixing a dense binder": 1,
+        "watering a sprout": 1,
+        "playing a drum phrase": 2,
+        "rolling fresh bandage": 1,
+        "cutting a seed furrow": 2,
+        "balancing a serving tray": 1,
+        "shoulder-drive": 1,
+        "marking an ore cut": 1,
+        "picking herbs": 1,
+        "marking a work section": 1,
+        "moving counting beads": 1,
+        "crushing a reagent": 1,
+        "turning a flatbread": 1,
+        "drawing a fiddle stroke": 1,
+        "two-finger-mark": 1,
+        "checking a work roster": 1,
+        "shuffling a card packet": 1
+      },
+      "action_slots": {
+        "work": {
+          "3": 45,
+          "5": 48,
+          "2": 39,
+          "4": 43
+        },
+        "combat": {
+          "5": 6,
+          "3": 14,
+          "2": 9,
+          "4": 11
+        }
+      },
+      "retained_art_evidence": {
+        "Proposal only · stock or designer-approved art retained": 377,
+        "Proposed direction · no earlier splash found in audited sources": 1505,
+        "Proposed revision · earlier splash retained": 8
+      },
+      "unchanged_mapping_hashes": {
+        "mapping.json": "b574fc1832ec66e5a893aa0192c9837260a395bb5b385fbcbfbaaf7191106d16"
+      }
+    }
+  }
+}

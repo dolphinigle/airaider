@@ -1,3 +1,4 @@
+import { applyMercSplashScenes, mercCatalogJson } from '../../v6/tools/merc-looks/splash-scenes.mjs';
 // D-1250 / E-0484: extend the three E-0473 slots to six. E-0487 corrects overlapping faces and visual fit.
 // Run from the repo root: v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts
 import { strict as assert } from 'node:assert';
@@ -96,7 +97,6 @@ const previous = json(join(tools, 'style-mapping.json'));
 const savedWork = new Map(Object.entries(looks).filter(([, look]) => look.sixLook && look.work)
   .map(([id, look]) => [id, look.work]));
 for (const id of Object.keys(looks)) if (looks[id].sixLook) delete looks[id];
-const originalIds = Object.keys(looks);
 const faceCorrections: Record<string, { appearance: string; appearanceSource: string }> =
   json(join(corrections, 'concept-face-corrections.json'));
 const appliedFaces = new Set<string>();
@@ -326,11 +326,8 @@ for (const race of RACES) for (const gender of GENDERS) {
 }
 
 assert.equal(appliedFaces.size, Object.keys(faceCorrections).length);
-// Keep original formatting and the generated additions under the repository's staged-file size cap.
-const originalCatalog = JSON.stringify(Object.fromEntries(originalIds.map(id => [id, looks[id]])), null, 2).slice(0, -2);
-const additions = Object.entries(looks).filter(([, entry]) => entry.sixLook)
-  .map(([id, entry]) => `  ${JSON.stringify(id)}: ${JSON.stringify(entry)}`);
-writeFileSync(join(tools, 'looks.json'), `${originalCatalog},\n${additions.join(',\n')}\n}\n`);
+applyMercSplashScenes(looks);
+writeFileSync(join(tools, 'looks.json'), mercCatalogJson(looks));
 writeFileSync(join(tools, 'style-mapping.json'), JSON.stringify({ archetypes: names, tables: compact }) + '\n');
 writeFileSync(join(corrections, 'raw/concept-style-builder-audit.json'), JSON.stringify(audit, null, 2) + '\n');
 console.log(JSON.stringify({ fresh: audit.fresh, tables: Object.keys(audit.tables).length }));

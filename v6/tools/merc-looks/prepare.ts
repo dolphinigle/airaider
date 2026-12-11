@@ -3,7 +3,6 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { BULGE } from '../../../v5/src/unitart/write';
 
 const LOWER = /\b(trousers|breeches|pants|loincloth|breechclout|fundoshi|britches|leggings|shorts|chaps)\b/i;
@@ -21,7 +20,7 @@ import { ARCHETYPES } from '../../../v5/src/engine/roster/archetypes';
 import type { PoseArchetype } from '../../../v5/src/unitart/deal';
 import { artRace } from '../../../v5/src/unitart/input';
 import { buildingWorkFor, preservedWork, workForSheet } from './work-poses';
-import { CONCISE_SHEET_STYLE, kitMotion, offlinePrompts, primaryKit, spriteKitText, writePrompts, type OfflinePromptSpec } from './prompts';
+import { CONCISE_SHEET_STYLE, kitMotion, offlinePrompts, primaryKit, spriteKitText, writePrompts, type OfflinePromptSpec, type SplashScene } from './prompts';
 
 type Concept = {
   name: string;
@@ -33,6 +32,8 @@ type Concept = {
   clothes: string;
   kit: string;
   action: string;
+  splashScene?: SplashScene;
+  vignette?: string;
   palette: string | { name: string; hex: string }[];
   body: string;
   bodyDescription: string;
@@ -314,7 +315,7 @@ function combat(look: Concept) {
   };
 }
 
-export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
+export function artSpec(look: Concept, archetypes: string[]): OfflinePromptSpec {
   if (look.legacyKey) throw new Error(`Use the preserved stock assets at ${look.legacyKey}`);
   const race = artRace(look.race), male = look.gender === 'man';
   const feline = race === 'catkin', wolf = race === 'wolfkin', dragon = race === 'dragonkin';
@@ -391,6 +392,8 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
     clothes: male && look.bulge === 'large' ? addBulge(look.clothes)[0] : look.clothes,
     gear: anatomical ? 'empty hands' : look.kit, colors, persona: primary, personality: look.group.toLowerCase(), expression: look.face,
     height_cm: look.heightCm,
+    ...(look.splashScene?.posture ? { posture: look.splashScene.posture } : {}),
+    ...(look.vignette?.trim() ? { vignette: look.vignette.trim() } : {}),
     faces: {
       neutral: look.face,
       happy: poseFor(look, 'face-happy', kit).line,
@@ -439,7 +442,7 @@ for (const skills of Object.values(styleMapping.tables)) {
   }
 }
 
-function specFor(id: string, look: Concept): ArtSpec {
+export function specFor(id: string, look: Concept): OfflinePromptSpec {
   const [bucket, key] = id.split('/') as [string, string];
   const aliases = look.archetypes ?? Object.entries(mapping[bucket]?.[key.replace(/-\d+$/, '')] ?? {})
     .filter(([, target]) => target === id).map(([name]) => name);
@@ -450,33 +453,7 @@ function specFor(id: string, look: Concept): ArtSpec {
   return spec;
 }
 
-const [, , command, argument] = process.argv;
-const preview = command === '--preview-concise';
-const id = preview ? argument : command;
-const experiment = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/', import.meta.url);
-const dir = preview && id ? fileURLToPath(new URL('raw/concise-sheet-preview/' + id + '/', experiment)) : argument;
-if (preview) {
-  const pilots: string[] = JSON.parse(readFileSync(new URL('concise-sheet-pilots.json', experiment), 'utf8'));
-  if (!id || !pilots.includes(id)) throw new Error('Choose a nominated concise preview ID');
-}
-if (id === '--audit') {
-  const designs = Object.entries(looks).filter(([, look]) => !look.legacyKey);
-  const unique = new Map<string, Set<string>>();
-  for (const [key, look] of designs) {
-    const spec = specFor(key, look);
-    const prompts = offlinePrompts(spec);
-    if (spec._sheet.bulge === 'large' && (!prompts.splash.includes('whose crotch area bulges') || prompts.sheet.includes('whose crotch area bulges'))) {
-      throw new Error(`Splash-only tailoring instruction failed: ${key}`);
-    }
-    for (const [slot, pose] of Object.entries(spec.poses)) {
-      const seen = unique.get(slot) ?? new Set<string>();
-      seen.add(JSON.stringify(pose));
-      unique.set(slot, seen);
-    }
-  }
-  console.log(JSON.stringify({ specs: designs.length, distinctPoses: Object.fromEntries([...unique].map(([slot, poses]) => [slot, poses.size])) }, null, 2));
-} else {
-  if (!id || !dir) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR, --audit, or --preview-concise LOOK_ID');
+export function prepareLook(id: string, dir: string, preview = false): void {
   const look = looks[id];
   if (!look) throw new Error(`Unknown look ID: ${id}`);
   const directory = resolve(dir);
@@ -485,7 +462,7 @@ if (id === '--audit') {
     .every(file => existsSync(resolve(directory, file)));
   if (prepared) {
     console.log('Existing prepared inputs retained for ' + id);
-    process.exit(0);
+    return;
   }
   if (['splash.png', 'sheet.png', 'splash.attempt', 'sheet.attempt'].some(file => existsSync(resolve(directory, file)))) {
     throw new Error('Keep inputs and source art together in ' + directory);
@@ -495,3 +472,37 @@ if (id === '--audit') {
   writePrompts(spec, directory);
   writeFileSync(resolve(directory, 'concept.json'), JSON.stringify({ id, ...look }, null, 2) + '\n');
 }
+
+function main() {
+  const [, , command, argument] = process.argv;
+  const preview = command === '--preview-concise';
+  const id = preview ? argument : command;
+  const experiment = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/', import.meta.url);
+  const dir = preview && id ? fileURLToPath(new URL('raw/concise-sheet-preview/' + id + '/', experiment)) : argument;
+  if (preview) {
+    const pilots: string[] = JSON.parse(readFileSync(new URL('concise-sheet-pilots.json', experiment), 'utf8'));
+    if (!id || !pilots.includes(id)) throw new Error('Choose a nominated concise preview ID');
+  }
+  if (id === '--audit') {
+    const designs = Object.entries(looks).filter(([, look]) => !look.legacyKey);
+    const unique = new Map<string, Set<string>>();
+    for (const [key, look] of designs) {
+      const spec = specFor(key, look);
+      const prompts = offlinePrompts(spec);
+      if (spec._sheet.bulge === 'large' && (!prompts.splash.includes('whose crotch area bulges') || prompts.sheet.includes('whose crotch area bulges'))) {
+        throw new Error(`Splash-only tailoring instruction failed: ${key}`);
+      }
+      for (const [slot, pose] of Object.entries(spec.poses)) {
+        const seen = unique.get(slot) ?? new Set<string>();
+        seen.add(JSON.stringify(pose));
+        unique.set(slot, seen);
+      }
+    }
+    console.log(JSON.stringify({ specs: designs.length, distinctPoses: Object.fromEntries([...unique].map(([slot, poses]) => [slot, poses.size])) }, null, 2));
+  } else {
+    if (!id || !dir) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR, --audit, or --preview-concise LOOK_ID');
+    prepareLook(id, dir, preview);
+  }
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
