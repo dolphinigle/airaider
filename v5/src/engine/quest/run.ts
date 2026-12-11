@@ -13,7 +13,7 @@ import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
 import { boxText, dropLabel, noteBox } from '../loot';
 import { answers, packAtDeparture, packCost } from './items';
-import { attrFrom10, dealtStar, effLevel, hasTrait, injure, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { attrFrom10, dealtStar, effLevel, hasTrait, injure, injuryStarText, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakIntro, speakNode } from './dialogue';
 import { payFavour } from '../factions';
@@ -115,16 +115,19 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
   const moment = dealMoment(moments(res, foes.find(f => f.boss)?.id), `${s.seed}:${q.id}:${idx}:moment`); // D-1103 point 1155
   if (moment) facts.moment = moment;
+  const eased: string[] = []; // D-1103 point 1407: the Bandages that lightened a down's injury this fight
   for (const m of res.mercs) {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
     if (m.spent) (run.spent ??= {})[m.id] = true; // a once-a-quest item used up
     if (!m.downed) continue;
-    const name = findUnit(s, m.id)?.name ?? m.id, inj = injure(s, m.id, dealtStar(q), ev);
-    if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}.`); }
+    const name = findUnit(s, m.id)?.name ?? m.id, h = hurtOne(s, run, m.id, ev), inj = h.inj;
+    if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}${h.eased ? ' (the Bandages: half a star lighter)' : ''}.`); }
+    else if (h.eased) run.log.push(`${name} goes down: only a scratch, the Bandages hold.`);
+    if (h.eased) eased.push(m.id);
     facts.down!.push({ unit: m.id, injury: inj });
   }
   addTally(run, res);
-  const fired = itemsFired(res, run.items);
+  const fired = [...itemsFired(res, run.items), ...eased.map(u => ({ unit: u, item: run.items![u]! }))];
   if (fired.length) facts.items = fired;
   (run.facts ??= []).push(facts);
   // D-0561 item 11: a fight trains the skill each merc fought with: its class skill, or a no-skill merc's best skill at the
@@ -135,11 +138,9 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     // whole HP (E-0039 playtest r5: the run line read 235.75 HP); shown as a heal event (GUI) and a run log line (both UIs)
     const end = res.events.at(-1)?.at ?? 0, healed: string[] = [];
     for (const m of living(s, run)) {
-      const it = run.items?.[m.id], mx = questMaxHp(m, it), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare(it, q.nodes.filter(x => x.kind === 'fight').length, q.nodes.slice(idx + 1).some(x => x.kind === 'fight')) * mx)); // D-0983, R93: the Bandages, the Padded jack
+      const it = run.items?.[m.id], mx = questMaxHp(m, it), was = run.hp[m.id] ?? 1, hp = Math.min(mx, was + Math.round(healShare() * mx)); // R93: the Padded jack's max HP
       run.hp[m.id] = hp;
-      // D-1119, display only: the Bandages' part of it (the heal without them, the same cap)
-      const plain = Math.min(mx, was + Math.round(healShare(undefined, 0, false) * mx)), boost = it && BATTLE_ITEM[it]?.effect === 'bandages' ? hp - Math.max(was, plain) : 0;
-      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).`, ...(boost > 0 ? { cause: it!, boost } : {}) }); healed.push(`${m.name} +${hp - was} HP`); }
+      if (hp > was) { ev.push({ t: 'heal', at: end, unit: m.id, amount: hp - was, hp, text: `${m.name} patches up: +${hp - was} HP (${hp}/${mx}).` }); healed.push(`${m.name} +${hp - was} HP`); }
     }
     run.fightsWon++;
     run.banked.gold += node.gold; // quests.md Open details: the fight's share of the gold, banked as it is won (D-1103 point 154: gold only)
@@ -192,6 +193,21 @@ function fightFacts(index: number, res: FightResult, maxHp: Record<string, numbe
  * The packed battle items that took effect in a fight, by carrier (NodeFacts.items, flavor only; read off the result, no rng): a
  * once-a-quest item used up (Healing draught, Smelling salts), an attack item's shot (bombs, scrolls), a poison's damage on a foe.
  */
+/**
+ * D-1103 point 1407 (the designer: "lighter injury is a good idea. reduce injury severity by half a star"): an injury on a quest (a down, a
+ * Wound check's fail) at the quest's star (dealtStar), half a star lighter on a merc carrying Bandages (P.items.bandages); a 1★ one is kept
+ * off (a scratch, no injury). `eased`: the Bandages worked.
+ */
+export function hurtOne(s: GameState, run: Run, id: string, ev: GameEvent[]): { inj: string; eased: boolean } {
+  const star = dealtStar(run.quest), item = run.items?.[id], eased = !!item && BATTLE_ITEM[item]?.effect === 'bandages';
+  if (!eased) return { inj: injure(s, id, star, ev), eased };
+  (run.eased ??= {})[id] = true;
+  const lighter = star - P.items.bandages;
+  if (lighter >= 1) { const n0 = ev.length, inj = injure(s, id, lighter, ev), e = ev.slice(n0).find(x => x.t === 'injury'); if (e?.t === 'injury') e.cause = item; return { inj, eased }; }
+  ev.push({ t: 'injury', unit: id, injury: '', cause: item, text: `${findUnit(s, id)?.name ?? id} is only scratched: the Bandages keep a ${injuryStarText(star)} injury off.` });
+  return { inj: '', eased };
+}
+
 function itemsFired(res: FightResult, items: Record<string, string> | undefined): { unit: string; item: string }[] {
   if (!items) return [];
   return res.mercs.flatMap(m => {
@@ -225,9 +241,10 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   else if (hz!.kind === 'wound') {
     if (passed) what = 'nobody is hurt';
     else {
-      injury = injure(s, m.id, dealtStar(q), ev);
+      const h = hurtOne(s, run, m.id, ev);
+      injury = h.inj;
       if (injury) (run.injuries[m.id] ??= []).push(injury);
-      what = `${m.name} is injured: ${injury || 'hurt'}`;
+      what = injury ? `${m.name} is injured: ${injury}${h.eased ? ' (the Bandages: half a star lighter)' : ''}` : h.eased ? `${m.name} is only scratched: the Bandages hold` : `${m.name} is injured: hurt`;
     }
   } else if (hz!.kind === 'injure') {
     if (passed) what = 'nobody is hurt';

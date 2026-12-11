@@ -80,6 +80,19 @@ export function openingDeals(s: GameState, slot: 'quest' | 'offer', kinds: reado
   });
 }
 
+/**
+ * D-1103 point 1410 (the designer: "the first week an embassy opens, it should guarantee a faction quest"): the first board made with the
+ * Embassy standing deals one faction quest for sure, once a game (FactionsState.firstQuest): from the factions dealing work (by dealWeight),
+ * else from the one with the highest favour (ties at random), so it comes even before any faction reaches 10. Null otherwise.
+ */
+export function embassyDeal(s: GameState): DealPick | null {
+  if (!factionsOpen(s) || s.factions?.firstQuest != null) return null;
+  const open = dealingFactions(s), top = Math.max(...FACTIONS.map(f => favour(s, f.id)));
+  const faction = open.length ? weighted(s.rng, open, f => dealWeight(s, f.id)) : pick(s.rng, FACTIONS.filter(f => favour(s, f.id) >= top - 1e-9));
+  (s.factions ??= { lanes: {}, blueprints: [] }).firstQuest = s.week;
+  return { faction };
+}
+
 // ------------------------------------------------------------ leans (points 401-402, 429)
 
 /** Point 429: a roll a faction deal makes weighs the faction's favoured rows x5 (no faction: an even pick). */

@@ -519,7 +519,11 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         log(e.text, 'good');
         break;
       }
-      case 'injury': U({ t: 'pop', actor: e.unit, text: '🩹', tone: 'bad' }); log(e.text, 'bad'); break;
+      case 'injury':
+        if (e.injury) { U({ t: 'pop', actor: e.unit, text: '🩹', tone: 'bad' }); log(e.text, 'bad'); }
+        // D-1103 point 1407: the Bandages' pop on a lighter injury, or on one kept off
+        if (e.cause) showItem(e.unit, e.cause, 'heal', e.injury ? 'half a star lighter' : 'only a scratch', e.injury ? itemMoment(e.cause, nameOf(e.unit)) : e.text);
+        break;
       case 'info': {
         if (node.kind === 'treasure' && !opened) { opened = true; claim(); S({ t: 'curio', curio: memo.hoard!, state: 'open' }); for (const c of ends?.at.slice(1) ?? []) S({ t: 'curio', curio: c.curio, state: 'open' }); U({ t: 'sound', name: 'chest' }); }
         log(e.text, node.kind === 'treasure' ? 'good' : 'ai');

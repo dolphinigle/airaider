@@ -271,7 +271,7 @@ export function playSeed(seed: number, weeks: number): SeedRun {
     // E-0353: the gold a non-resolving step spent, by what spent it; a ticket bought; injuries; the stall's Unknowns as they show
     if (r.state.history.length === s.history.length && r.state.gold < s.gold) spend[cat] = (spend[cat] ?? 0) + s.gold - r.state.gold;
     if (bw && MORALE_GOODS.has(bw) && r.state.gold < s.gold) boughtMorale += ((r.state.stock[bw] ?? 0) - (s.stock[bw] ?? 0)) * wpOf(bw); // E-0363
-    for (const e of r.events) if (e.t === 'injury' && !e.healed && e.short == null) injuries++;
+    for (const e of r.events) if (e.t === 'injury' && e.injury && !e.healed && e.short == null) injuries++;
     // BT-011: a captive ticket bought at the Market is the captive gold's cost (its Stranger's floor sale counts in sold)
     // D-0426 item 4: every Unknown gained, by kind and source; the rare-find moments
     if (finds.pensWeek == null && r.state.base.buildings.Prison) finds.pensWeek = r.state.week;

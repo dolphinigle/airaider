@@ -27,7 +27,7 @@ import {
 function withFavour(fav: Record<string, number>, seed = 5): GameState {
   const s = newGame({ seed });
   s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
-  s.factions = { lanes: {}, blueprints: [] };
+  s.factions = { lanes: {}, blueprints: [], firstQuest: 0 }; // an Embassy open for a while: its first quest (point 1410) long dealt
   for (const [id, n] of Object.entries(fav)) s.stock[favourKey(id)] = n;
   return s;
 }
@@ -371,5 +371,25 @@ describe('D-1103 point 1333: a conflict deals one of its works for sure in its o
       dealBoard(s, []);
       expect(s.contracts.offers.some(o => o.faction?.event === 'rOpen')).toBe(false);
     }
+  });
+});
+
+describe('D-1103 point 1410: the Embassy\'s first week guarantees a faction quest', () => {
+  it('the first board with the Embassy standing has a faction card on every seed, even with no faction at 10; once a game', () => {
+    for (let seed = 1; seed <= 12; seed++) {
+      const s = newGame({ seed });
+      expect(makeBoard(s).some(q => q.faction)).toBe(false); // no Embassy: nothing
+      s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
+      s.rng = seedRng(700 + seed);
+      const cards = makeBoard(s).filter(q => q.faction);
+      expect(cards.length).toBeGreaterThanOrEqual(1);
+      expect(s.factions?.firstQuest).toBe(s.week);
+      s.rng = seedRng(700 + seed);
+      expect(makeBoard(s).some(q => q.faction)).toBe(false); // the next board: the usual odds (no faction at 10: none)
+    }
+    // with a faction at 10 or more, the guaranteed card is one that deals work
+    const s = withFavour({ woods: 30 });
+    delete s.factions!.firstQuest;
+    expect(makeBoard(s).filter(q => q.faction).map(q => q.faction!.id)).toContain('woods');
   });
 });

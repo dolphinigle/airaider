@@ -67,12 +67,8 @@ export function fightMerc(_s: GameState, m: Merc, hp: number): FightMerc {
 
 /** D-0983, R93: a merc's max HP on a quest with its item (the Padded jack's +10%). */
 export const questMaxHp = (m: Merc, item?: string): number => Math.round(maxHp(m) * (item && BATTLE_ITEM[item]?.effect === 'jack' ? 1 + P.items.jack : 1));
-/**
- * D-0324, D-0983: the share of max HP a merc heals after a won fight: D-0324's, plus the Bandages' at a between-fight heal (`between`: a
- * fight follows; R93: +10% of max HP over the quest, P.items.bandages ÷ (fights − 1) at each; easy's one fight has no heal between).
- */
-export const healShare = (item: string | undefined, fights: number, between: boolean): number =>
-  P.fight.healAfterFight + (between && fights > 1 && item && BATTLE_ITEM[item]?.effect === 'bandages' ? P.items.bandages / (fights - 1) : 0);
+/** D-0324: the share of max HP a merc heals after a won fight (D-1103 point 1407: the Bandages no longer add to it; they lighten injuries). */
+export const healShare = (_item?: string, _fights?: number, _between?: boolean): number => P.fight.healAfterFight;
 /** D-0990, R99: does the squad's pack mitigate the quest's elite mod (its T4 item carried by anyone in the squad: the whole squad, all quest)? */
 export const softens = (q: Pick<Quest, 'elite'>, items: Record<string, string> | undefined): boolean =>
   !!q.elite && Object.values(items ?? {}).some(i => BATTLE_ITEM[i]?.elite === q.elite);

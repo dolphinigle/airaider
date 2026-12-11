@@ -97,7 +97,7 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
   }
   if (d.effect === 'soften' && q.elite === d.elite) counters.push(q.elite!);
   const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
-  if ((d.effect === 'bandages' || d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
+  if ((d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
   if (d.effect === 'map' && gate) helps.push('risky check');
   if (d.effect === 'salts') { const m = unit ? findUnit(s, unit) : undefined; if (m && m.injuries.length >= P.roster.maxInjuries) helps.push('next down stacks'); }
   return { counters, helps };
@@ -188,7 +188,7 @@ export function itemMoment(id: string, who = '', o: { amount?: number; boost?: n
   if (!d) return '';
   const w = who ? `${who} ` : '';
   switch (d.effect) {
-    case 'bandages': return `${itemTag(id)}: ${w}+${o.boost ?? 0} HP more on the patch-up`;
+    case 'bandages': return `${itemTag(id)}: ${w}takes a lighter injury`; // D-1103 point 1407
     case 'draught': return `${itemTag(id)}: ${w}+${o.amount ?? 0} HP`;
     case 'salts': return `${itemTag(id)}: ${w}stands back up, no injury`;
     case 'map': return `${itemTag(id)}: ${who ? `${who}'s level` : 'level'} +${Math.round(P.items.map * 100)}% on this check`;

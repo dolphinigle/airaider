@@ -226,11 +226,11 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
   const looks = (items: QItem[]): Extract<StageBeat, { t: 'item' }>[] => flat(items).filter((x): x is Extract<StageBeat, { t: 'item' }> => x.t === 'item');
   const kindOf = (p: Played): string => p.before.quest.run!.quest.nodes[p.before.quest.run!.at]!.kind;
   const SEEDS = [3, 5, 7, 11, 17];
-  const NAME: Record<string, string> = { bandages: 'Bandages', draught: 'Healing draught', salts: 'Smelling salts' };
-  const ICON: Record<string, string> = { bandages: '🩹', draught: '🧪', salts: '🧂' };
+  const NAME: Record<string, string> = { draught: 'Healing draught', salts: 'Smelling salts' };
+  const ICON: Record<string, string> = { draught: '🧪', salts: '🧂' };
 
-  it('the Bandages, the Healing draught and Smelling salts pop on their carrier with the stage\'s look, their sound and a log line naming them', () => {
-    const seen: Record<string, number> = { bandages: 0, draught: 0, salts: 0 };
+  it('the Healing draught and Smelling salts pop on their carrier with the stage\'s look, their sound and a log line naming them', () => {
+    const seen: Record<string, number> = { draught: 0, salts: 0 };
     for (const seed of SEEDS) for (const p of packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] })) {
       const heals = p.events.filter((e): e is Extract<GameEvent, { t: 'heal' }> => e.t === 'heal' && !!e.cause);
       const steps = itemSteps(p.items), stage = looks(p.items), u = uis(p.items);
@@ -243,19 +243,18 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
         expect(stage.some(x => x.actor === e.unit && x.look === (e.cause === 'salts' ? 'rise' : 'heal'))).toBe(true);
         expect(u.some(x => x.t === 'sound' && x.name === (e.cause === 'salts' ? 'buff' : 'heal'))).toBe(true);
         expect(u.some(x => x.t === 'log' && x.text.includes(name))).toBe(true);
-        if (e.cause === 'bandages') { expect(e.boost).toBeGreaterThan(0); expect(step!.note).toBe(`+${e.boost} HP`); }
       }
       // only a heal its item caused gets an item pop (no pop for a plain patch-up)
       expect(steps.filter(x => Object.values(NAME).includes(x.name)).length).toBe(heals.length);
     }
-    expect(seen.bandages).toBeGreaterThan(0); expect(seen.draught).toBeGreaterThan(0); expect(seen.salts).toBeGreaterThan(0);
+    expect(seen.draught).toBeGreaterThan(0); expect(seen.salts).toBeGreaterThan(0);
   });
 
-  it('the Bandages\' part of a patch-up is at most the heal; the draught and salts fire once a quest', () => {
+  it('the draught and salts fire once a quest; the Bandages never heal (D-1103 point 1407)', () => {
     for (const seed of SEEDS) {
       const all = packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] }).flatMap(p => p.events);
       for (const c of ['draught', 'salts']) expect(all.filter(e => e.t === 'heal' && e.cause === c).length).toBeLessThanOrEqual(1);
-      for (const e of all) if (e.t === 'heal' && e.cause === 'bandages') expect(e.boost!).toBeLessThanOrEqual(e.amount);
+      expect(all.some(e => e.t === 'heal' && e.cause === 'bandages')).toBe(false);
     }
   });
 
@@ -313,7 +312,6 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
   it('the text UI prints a line for each item moment too (text-UI parity)', () => {
     const lines: string[] = [];
     for (const seed of SEEDS) for (const p of packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] })) for (const e of p.events) lines.push(...itemLines(e));
-    expect(lines.some(l => l.includes('🩹 Bandages') && /\+\d+ HP more/.test(l))).toBe(true);
     expect(lines.some(l => l.includes('🧪 Healing draught'))).toBe(true);
     expect(lines.some(l => l.includes('🧂 Smelling salts') && l.includes('stands back up'))).toBe(true);
     const passive: string[] = [];

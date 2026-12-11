@@ -4,7 +4,7 @@
 import { forCmd } from './board';
 import { describe, expect, it } from 'vitest';
 import { BATTLE_ITEM, BATTLE_ITEMS, ELITE_MODS, P, choices, effLevel, itemGold, itemLabel, itemTier, newGame, starRarity, starTier, step } from '../src/engine/index';
-import type { Command, FightInput, FightMerc, Foe, GameState, Merc, Quest } from '../src/engine/types';
+import type { Command, FightInput, FightMerc, Foe, GameEvent, GameState, Merc, Quest, Run } from '../src/engine/types';
 import { BUILDINGS, GOODS, LEDGER } from '../src/engine/data';
 import { BUILDING_NAMES_DATA } from '../src/engine/data/names';
 import { buildTier, goodValue, nodeCost, nodeDef, treeOf } from '../src/engine/base/tree';
@@ -14,7 +14,8 @@ import { runFight } from '../src/engine/fight/sim';
 import { fightLine, healShare, questMaxHp, softens } from '../src/engine/fight';
 import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
 import { arsenalE, canPack, itemCost, itemOptions, itemSlots, packCost, unlockedItems } from '../src/engine/quest/items';
-import { checkChance, checkItem } from '../src/engine/quest/run';
+import { checkChance, checkItem, hurtOne } from '../src/engine/quest/run';
+import { dealtStar } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { openHard, openMedium, openNightmare } from './unlock-helpers';
 
@@ -267,12 +268,18 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier si
     expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * (1 + P.items.jack)));
     expect([P.items.whetstone, P.items.jack]).toEqual([0.15, 0.15]); // point 321
   });
-  it('Bandages: 10% of max HP over the quest, 10% ÷ (fights − 1) more at each between-fight heal', () => {
-    expect(healShare('bandages', 2, true)).toBeCloseTo(P.fight.healAfterFight + P.items.bandages, 9); // medium's one heal between
-    expect(healShare('bandages', 3, true)).toBeCloseTo(P.fight.healAfterFight + P.items.bandages / 2, 9); // a 3-fight quest's two
-    expect(healShare('bandages', 3, false)).toBe(P.fight.healAfterFight); // after the last fight: no fight follows
-    expect(healShare('bandages', 1, false)).toBe(P.fight.healAfterFight); // easy's one fight: no heal between
-    expect(healShare('whetstone', 3, true)).toBe(P.fight.healAfterFight);
+  it('Bandages (D-1103 point 1407): an injury its carrier takes is half a star lighter, a 1★ one kept off; no heal; others take the quest\'s star', () => {
+    expect(P.items.bandages).toBe(0.5);
+    expect(healShare('bandages', 2, true)).toBe(P.fight.healAfterFight); // no heal any more
+    for (const budget of [5000, 1]) { // a quest dealing a star above 1★, and one dealing 1★ (Lv 1-2)
+      const s = newGame({ seed: 3 }), [a, b] = s.roster.mercs as [Merc, Merc], ev: GameEvent[] = [];
+      const run = { quest: { budget, difficulty: 'hard' }, items: { [a.id]: 'bandages' } } as unknown as Run, star = dealtStar(run.quest);
+      const h = hurtOne(s, run, a.id, ev), plain = hurtOne(s, run, b.id, ev);
+      expect(h.eased).toBe(true); expect(plain.eased).toBe(false); expect(run.eased?.[a.id]).toBe(true);
+      expect(b.injuries.at(-1)!.star).toBe(star);
+      if (star > 1) { expect(a.injuries.at(-1)!.star).toBe(star - 0.5); expect(ev.find(e => e.t === 'injury' && e.unit === a.id)).toMatchObject({ cause: 'bandages' }); }
+      else { expect(a.injuries).toHaveLength(0); expect(h.inj).toBe(''); expect(ev.find(e => e.t === 'injury' && e.unit === a.id)).toMatchObject({ injury: '', cause: 'bandages' }); }
+    }
   });
   it('the Map: x 2 on every squad check\'s chance while any squad merc carries it, at most the clamp\'s top (D-1103 point 1079)', () => {
     const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;

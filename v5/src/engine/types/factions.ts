@@ -16,6 +16,7 @@ export interface FactionsState {
   lanes: Record<string, FactionLanes>; // by faction id
   blueprints: string[];    // owned for good: 'race:<race>' (a race's search, point 385), 't5:<building>' (its T5 upgrade, point 368)
   relations?: RelationEvent[]; // D-1124: the relation events forecast or running (at most P.factionDeals.relation.max)
+  firstQuest?: number;     // D-1103 point 1410: the week the Embassy's first faction quest was dealt (once a game)
   standing?: Record<string, { best: number; band: 'ok' | 'out' | 'debt' }>; // D-1127: each faction's highest ladder step reached and its band (10 up, under 10, −10 down), for the standing notices
 }
 

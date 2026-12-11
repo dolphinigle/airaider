@@ -1695,7 +1695,7 @@ The sources and their sizes (R17-R20), the relic star table and the anchors (R72
 | Battle item | Tier | Its budget (merc WP) | Pinned at Lv | **Value (WP)** | Gold | Goods a quest, before the Arsenal's discount |
 |---|---|---|---|---|---|---|
 | Bandages | T1 | 0.33 | 3 | 0.68 | 7 | 3.38 herbs |
-| Whetstone | T1 | 0.33 | 3 | 0.68 | 7 | 3.38 wood |
+| Whetstone | T1 | 0.33 | 3 | 0.68 | 7 | 3.38 stone |
 | Padded jack | T1 | 0.33 | 3 | 0.68 | 7 | 3.38 hides |
 | Map | T2 | 0.33 | 9 | 2.18 | 22 | 10.82 parchment |
 | Healing draught | T2 | 0.33 | 9 | 2.18 | 22 | 10.82 salve |

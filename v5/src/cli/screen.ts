@@ -214,6 +214,7 @@ export function itemLines(e: GameEvent): string[] {
   }
   const who = (id: string): string => fightNames.get(id) ?? '';
   if (e.t === 'heal' && e.cause) return [pre + itemMoment(e.cause, who(e.unit), { amount: e.amount, ...(e.boost != null ? { boost: e.boost } : {}) })];
+  if (e.t === 'injury' && e.cause && e.injury) return [pre + itemMoment(e.cause, who(e.unit))]; // D-1103 point 1407 (a scratch's own line says it)
   if (e.t === 'check' && e.item) return [pre + itemMoment(e.item)]; // the check's own line names who tried
   if (e.t === 'act' && e.kind === 'item' && !e.hits.length) { const d = BATTLE_ITEMS.find(x => x.name === e.move); return d ? [pre + itemMoment(d.id, who(e.unit))] : []; }
   return [];

@@ -25,7 +25,7 @@ const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, built: 78, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, loan: 18, patient: 16,
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
-  taste: 63, enjoy: 52, stall: 58, // D-1103 point 1294: a good new at the Market, just under a skill up // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
+  taste: 63, enjoy: 52, stall: 91, // D-1103 point 1409 (the designer: "the comment is high priority?"): a good first made, above a level-up, and pickNotes gives its maker a line of its own (point 1294: 58, under a skill up) // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
   // building with the big news (was 45, raised's now); point 769: a relationship notice low (tie)
 };
@@ -199,6 +199,10 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
   const held = sorted.filter(n => n.kind === 'held').sort((a, b) => gap(a.who[0]!) - gap(b.who[0]!) || tie(a) - tie(b));
   for (const n of held.slice(0, P.ai.heldSpeakers)) take(n, n.who[0]!);
   const heldMore = held.slice(P.ai.heldSpeakers).map(n => n.who[0]!);
+  // D-1103 point 1409 (the designer: "the comment is high priority?"): a good first made always gets its maker's line, as a held merc
+  // does, outside the 2-3 other speakers (so it crowds out no other news); one a week
+  const made = sorted.find(n => n.kind === 'stall'), maker = made?.who.find(id => !used.has(id));
+  if (made && maker && out.length < P.ai.reportMax) take(made, maker);
   // D-0663: a held merc past the speaker is a fact of the Level ups section and may still speak of the week's other news
   const [min, max] = P.ai.reportSpeakers as [number, number];
   let others = 0;

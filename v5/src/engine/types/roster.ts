@@ -275,7 +275,7 @@ export type RosterEvent =
   | { t: 'find'; at: FindAt; kind: FindKind; star: number; ref: string; headline: string; detail: string; text: string }
   | { t: 'hire' | 'keep' | 'pass' | 'dismiss' | 'death' | 'leave' | 'toPens'; unit: string; text: string } // D-0426: 'leave', a merc gone over Food; D-0857: 'toPens' a thrall sent back
   | { t: 'enthrall' | 'winOver'; unit: string; text: string; by?: string } // D-1188, D-1244: a captive made a thrall or won over into a merc in its Training Pit conversion; `by` its Trainer
-  | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; text: string } // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
+  | { t: 'injury'; unit: string; injury: string; healed?: boolean; fee?: number; short?: number; cause?: string; text: string } // D-1103 point 1407: `cause` the Bandages that lightened it; injury '' with a cause: kept off (a scratch) // D-0662: a heal's treatment fee; `short`: ready to heal, the fee unpaid (healed false)
   | { t: 'wage'; amount: number; gold: number; text: string }
   | { t: 'skillUp'; unit: string; skill: string; level: number; text: string }
   // D-1020: every skill XP gain, and every gain that came to nothing: `gained` the XP the bar took (after the soft star-cap cut),

@@ -196,6 +196,7 @@ export interface Run {
   items?: Record<string, string>; // D-0977, D-0993: the battle items packed at departure (merc id -> item id), their upkeep paid that week
   upkeep?: Record<string, number>; // the goods those items took (good -> units), drawn as the week resolves
   spent?: Record<string, boolean>; // a once-a-quest item (Healing draught, Smelling salts) used up, by merc
+  eased?: Record<string, boolean>; // D-1103 point 1407: a merc whose Bandages made an injury half a star lighter (or kept a 1★ one off) this quest
   soft?: boolean;          // D-0990: the squad packed the elite mod's softener: it is softened for the whole squad all quest
   right?: number;          // how many packed items answer a trait of the card at departure (the bench's with/without right items)
   buff?: number;           // D-1114: the squad's damage factor for the next fight (a Strengthen passed × (1 + h), a Weaken failed ÷ (1 + h)); cleared by that fight

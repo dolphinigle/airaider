@@ -36,7 +36,7 @@ function playRun(s0: GameState, q: Quest, squad: string[], seed: number, nodeOdd
   while (!run.result) {
     const f = nodeOdds ? nextFight(s) : null, won = run.fightsWon, from = ev.length;
     advanceRun(s, ev);
-    injuries += ev.slice(from).filter(e => e.t === 'injury').length;
+    injuries += ev.slice(from).filter(e => e.t === 'injury' && !!e.injury).length;
     if (f && nodeOdds) nodeOdds.push([f.estimate.win, run.fightsWon > won ? 1 : 0]);
   }
   return { win: run.result === 'win', injuries };

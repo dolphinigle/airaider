@@ -61,8 +61,8 @@ const bomb = (type: DamageType, name: string, mod: BattleMod): BattleItemDef => 
 export const ARSENAL_FREE: readonly string[] = ['Whetstone'];
 export const BATTLE_ITEMS: BattleItemDef[] = [
   // T1: general buffs on the carrier (D-0981, D-0983; R93: +15% each, point 321); D-1006: on cheap goods
-  { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'heals 25% more of its max HP over the quest, shared over the heals between its fights' },
-  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['wood'], unlock: 'Whetstone', effect: 'whetstone', text: '+15% damage all quest' }, // D-1103 point 328: on wood (was stone)
+  { id: 'bandages', name: 'Bandages', tier: 1, who: 'any', goods: ['herbs'], unlock: 'Bandages', effect: 'bandages', text: 'an injury it takes on the quest is half a star lighter (a 1★ one, none)' }, // D-1103 point 1407 (was a between-fight heal)
+  { id: 'whetstone', name: 'Whetstone', tier: 1, who: 'any', goods: ['stone'], unlock: 'Whetstone', effect: 'whetstone', text: '+15% damage all quest' }, // D-1103 point 1411 (the designer: "change whetstone (STONE) to stone not wood"): on stone again (point 328 had it on wood)
   { id: 'jack', name: 'Padded jack', tier: 1, who: 'any', goods: ['hides'], unlock: 'Padded jack', effect: 'jack', text: '+15% max HP all quest' },
   // T2: reactive
   { id: 'map', name: 'Map', tier: 2, who: 'any', goods: ['parchment'], unlock: 'Map', effect: 'map', text: '+100% chance on every check the squad takes (one Map a quest)' },
