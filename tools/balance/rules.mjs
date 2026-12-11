@@ -307,7 +307,7 @@ export function checkRules(D, C, ops) {
   // 2½★ to 5★, each best one before its star's any one
   { const L = C.P.prestige.ladder, t = L.rewards ?? [], main = k => k === L.recruitRung || (L.rungs[k]?.[1] ?? 0) > 0, cons = L.rungs.map((_, k) => k).filter(k => !main(k));
     const of = re => t.filter(x => re.test(x[1])), st = x => Number(x[1].split(':').at(-1)), heal = of(/^item:heal:/).map(st), any = of(/^item:raise:generic:/), best = of(/^item:raise:best:/);
-    if (!eqJ(t.filter(x => !main(x[0])).map(x => x[0]), cons) || t.some(x => x[0] === L.recruitRung || x[0] >= L.rungs.length) || !eqJ(heal, [1, 1, 1.5, 1.5, 2, 2, 2.5, 2.5, 3, 3, 3.5, 3.5, 4, 4, 4.5, 4.5, 5, 5]) || !eqJ(any.map(st), [2, 2.5, 3, 3.5, 4, 4.5, 5]) || !eqJ(best.map(st), [2.5, 3, 3.5, 4, 4.5, 5])
+    if (!eqJ(t.filter(x => !main(x[0])).map(x => x[0]), cons) || t.some(x => x[0] === L.recruitRung || x[0] >= L.rungs.length) || [...any, ...best].some(x => !main(x[0])) || !eqJ(heal, [1, 1, 1.5, 1.5, 2, 2, 2.5, 2.5, 3, 3, 3.5, 3.5, 4, 4, 4.5, 4.5, 5, 5]) || !eqJ(any.map(st), [2, 2.5, 3, 3.5, 4, 4.5, 5]) || !eqJ(best.map(st), [2.5, 3, 3.5, 4, 4.5, 5])
       || best.some(b => b[0] >= any.find(a => st(a) === st(b))[0])) bad('R87', `the ladder's reward table (${t.filter(x => !main(x[0])).length} rows on ${cons.length} consumable rungs, ${t.filter(x => main(x[0])).length} extras on main rungs)`, 'the ladder'); }
   // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself: the per-good split the loot model keeps (K.t1)
   // sums to its tier-1 goods (K.g1, kept apart), and the ledger's credit is that split at the drops' keep

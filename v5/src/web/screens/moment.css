@@ -7,9 +7,10 @@
 .msc-u { position: absolute; bottom: 8%; transform: translateX(-50%); display: grid; justify-items: center; gap: 2px; }
 .msc-fig { display: block; }
 .msc-u.flip .msc-fig { transform: scaleX(-1); } /* the figure only: the bubble and the name never mirror */
-.msc { --shmax: 170px; } .msc.small { --shmax: 115px; }
-/* D-1103 point 1377: a tall unit's canvas is capped to the scene (it hides overflow), so its head is never cut off; it stands shorter instead */
-.msc .spr { position: relative; display: block; --h: min(calc(var(--sh) * var(--k, 1)), var(--shmax)); height: var(--h); width: calc(var(--h) * 341 / 512); }
+.msc { --room: 165px; } .msc.small { --room: 110px; }
+/* D-1103 point 1377: the scene hides overflow, so a unit whose FIGURE (k x 192 of the canvas's 220 cm) would pass the scene's headroom
+   (--room, above the ground and the name tag) is shrunk to fit; shorter units keep their size */
+.msc .spr { position: relative; display: block; --h: min(calc(var(--sh) * var(--k, 1)), calc(var(--room) * 220 / 192 / var(--k, 1))); height: var(--h); width: calc(var(--h) * 341 / 512); }
 .msc .spr img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; max-width: none; }
 .msc .sil { height: calc(var(--sh) * .78); width: auto; }
 .msc .aname { font-size: .8rem; }
