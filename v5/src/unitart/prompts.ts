@@ -139,7 +139,9 @@ export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string
     insetLayout
       ? 'Size and placement: Use one head and body scale throughout, matching the stand-ins. Sitting and crouching keep the same proportions. Place every supporting foot, seat or grounded prop at the stand-in’s sole height, with plain magenta beneath. Keep clear magenta around the entire silhouette, including hair, tails and gear. Tuck backswings in and angle long gear inward while preserving the named pose.'
       : 'Size: in every cell draw the character at the stand-in\'s scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there. A long weapon stays inside its cell, its top well below the top of the cell.',
-    ragged(sp)
+    equipment
+      ? `Every cell wears the written outfit and restraints. ${ragged(sp) ? 'Keep the same worn edges, with new tears only in Hurt.' : `Outside Hurt, ${WHOLE}.`}`
+      : ragged(sp)
       ? 'Every cell wears the splash outfit, nothing taken off, added or changed; outside the hurt cell it looks exactly as in the splash, the same worn edges and no new tears.'
       : `Every cell wears the splash outfit, nothing taken off, added or changed; outside the hurt cell ${WHOLE}.`,
     `Outside the hurt cell, ${layers(sp)}`,

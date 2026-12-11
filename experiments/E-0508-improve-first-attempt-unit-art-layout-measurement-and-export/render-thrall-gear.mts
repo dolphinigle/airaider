@@ -34,6 +34,9 @@ for (const entry of legacy.filter(row => row.kind === 'thrall')) {
   const source = after.sheet.split('\n');
   assert(source[0]?.includes('Draw the outfit, restraints and kit listed below.'));
   assert(!source[0]?.includes('outfit, colors and gear'));
+  assert(source.some(line => line.startsWith('Every cell wears the written outfit and restraints.')));
+  assert(!after.sheet.includes('the splash outfit') && !after.sheet.includes('exactly as in the splash'));
+  assert(source.some(line => line.endsWith('Keep the same worn edges, with new tears only in Hurt.')));
   assert.equal(poseLines(after.sheet).length, 14);
   if (look.restraint.weight === 'heavy') assert.deepEqual(poseLines(after.sheet), poseLines(before.sheet));
   assert.deepEqual(source.slice(-3), before.sheet.split('\n').slice(-3));
