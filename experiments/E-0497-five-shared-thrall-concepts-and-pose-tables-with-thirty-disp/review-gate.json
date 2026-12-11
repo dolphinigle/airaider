@@ -1,0 +1,19 @@
+{
+  "status": "pass_for_bounded_pilot",
+  "scope": "written concepts, poses, mappings, source preservation, complete prompt contracts and code-only receipt path; image quality pending",
+  "looks_sha256": "aa2e251b3b85a9ed3faa0f1c2b9f1450f5e2cf68742a447ece53bcc8e8aa67ff",
+  "mapping_sha256": "b574fc1832ec66e5a893aa0192c9837260a395bb5b385fbcbfbaaf7191106d16",
+  "groups": 378,
+  "looks": 1890,
+  "fresh": 1513,
+  "stock": 377,
+  "assignments": 11340,
+  "distinct_partitions": 344,
+  "independent_review": "review-tables.md",
+  "reviewed_pilot_plan_sha256": "4c37c623608064b43f1a6c170986afe5b9e7244bb83290986ab0cdf7ca91dd2e",
+  "source_image_generation_results": 0,
+  "vision_results": 0,
+  "pilot_limit": "daily image tool refusal, not exhausted ordinary weekly allowance",
+  "scheduled_local": "2026-12-11 15:09:35 WIB",
+  "bulk_authorized": false
+}

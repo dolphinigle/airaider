@@ -3,6 +3,7 @@
   "providerRequests": 0,
   "typescript": "Strict isolated check of the preparer and its imports passed",
   "python": "Pilot, review and gallery scripts compile",
+  "workerEnvironment": "Offline check confirmed the absolute Node 22 Codex CLI, Luna review selection and cleared API variables",
   "fixture": {
     "look": "westerner-man/draconic-2",
     "nativeSource": "E-0488 raw/e0487-v1 preserved pair",
@@ -46,6 +47,36 @@
     "normalReviewWordsRange": [1474, 1504],
     "standingScaleReviewWordsRange": [1594, 1624],
     "wordsSavedFromSameSpecSharedReview": [17, 23]
+  },
+  "thirdFrozenDraft": {
+    "directory": "raw/thrall-pilot-v3",
+    "planSha256": "776feb29c1d5de2dd91cb61e42fcb4b74f827b6ee54d32a98990dd9b6f51adf9",
+    "looksSha256": "a002eda9e3e47f907e63f8e96fc18e41b2b486559a05d06caef29bb100665445",
+    "mappingSha256": "b574fc1832ec66e5a893aa0192c9837260a395bb5b385fbcbfbaaf7191106d16",
+    "frozenInputsVerified": true,
+    "retainedStockLooks": 2,
+    "freshLooks": 8,
+    "maximumImageRequests": 16,
+    "maximumCombinedReads": 8,
+    "splashWordsRange": [696, 764],
+    "sheetWordsRange": [1289, 1421],
+    "normalReviewWordsRange": [1474, 1494],
+    "standingScaleReviewWordsRange": [1594, 1614],
+    "wordsSavedFromSameSpecSharedReview": [17, 23]
+  },
+  "fourthFrozenDraft": {
+    "directory": "raw/thrall-pilot-v4",
+    "planSha256": "4c37c623608064b43f1a6c170986afe5b9e7244bb83290986ab0cdf7ca91dd2e",
+    "looksSha256": "aa2e251b3b85a9ed3faa0f1c2b9f1450f5e2cf68742a447ece53bcc8e8aa67ff",
+    "mappingSha256": "b574fc1832ec66e5a893aa0192c9837260a395bb5b385fbcbfbaaf7191106d16",
+    "frozenInputsVerified": true,
+    "changedSheetsFromThirdDraft": [
+      "wolfkin-man/thrall-cooking-2",
+      "wolfkin-man/thrall-cooking-3",
+      "dragonkin-woman/thrall-magic-5"
+    ],
+    "unchangedSplashPrompts": 8,
+    "unchangedCombinedPromptVariants": 16
   },
   "splashAndFaceVisualReview": "Pending",
   "freshThrallVisualReview": "Pending until the pilot runs"

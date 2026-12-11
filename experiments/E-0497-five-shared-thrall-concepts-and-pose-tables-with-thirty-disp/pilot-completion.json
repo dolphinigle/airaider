@@ -1,0 +1,43 @@
+{
+  "directory": "raw/thrall-pilot-v4",
+  "planSha256": "4c37c623608064b43f1a6c170986afe5b9e7244bb83290986ab0cdf7ca91dd2e",
+  "unit": "airaider-e0497-thrall-pilot-v4.service",
+  "invocationId": "056de96073cf48a5935bd062f4784eb6",
+  "startedUtc": "2026-12-11T07:09:56.634147+00:00",
+  "finishedUtc": "2026-12-11T07:10:28.248306+00:00",
+  "stockLooks": 2,
+  "plannedFreshLooks": 8,
+  "freshLooksUnstarted": 7,
+  "imageRequests": { "splash": 1, "sheet": 0 },
+  "sourceImagesDelivered": 0,
+  "combinedSpriteReads": 0,
+  "verifiedFreshLooks": 0,
+  "stop": {
+    "look": "wolfkin-man/thrall-cooking-2",
+    "role": "splash",
+    "imageProviderHttpStatus": 429,
+    "imageProviderError": "usage_limit_reached",
+    "imageLimitWindowMinutes": 1440,
+    "imageLimitResetEpoch": 1796976515,
+    "imageLimitResetUtc": "2026-12-11T08:08:35+00:00",
+    "launcherExitStatus": 76,
+    "launcherDetail": "The systemd PATH omitted the bundled rg, so the existing draw wrapper did not classify the refusal. The underlying provider 429 is explicit in the captured tool receipt.",
+    "receipt": "raw/thrall-pilot-v4/wolfkin-man/thrall-cooking-2/splash-worker.txt"
+  },
+  "weeklyMeter": {
+    "beforeUsedPercent": 28,
+    "afterUsedPercent": 28,
+    "windowMinutes": 10080,
+    "resetEpoch": 1797492516,
+    "scope": "Account-wide displayed reading"
+  },
+  "gallery": {
+    "entry": "raw/pilot-gallery-v4/index.html",
+    "looks": 10,
+    "dispositionMappings": 60,
+    "exactStockPortraitAndSplashCopies": 10,
+    "stockSpriteStrips": 2,
+    "freshRefusedStatuses": 1,
+    "freshUnstartedStatuses": 7
+  }
+}

@@ -1,0 +1,1353 @@
+{
+  "groups": 378,
+  "looks": 1890,
+  "fresh": 1513,
+  "stock": 377,
+  "assignments": 11340,
+  "eligibleAssignments": 11340,
+  "usedLooks": 1890,
+  "stockNativePairsPresent": 378,
+  "uniqueDispositionPartitions": 344,
+  "exactSourceComplexionClauses": 1513,
+  "complexionFallbacks": [],
+  "preservedFallbackOnly": [
+    {
+      "legacyKey": "catkin-man/thrall-artistry",
+      "reason": "The archived male Catfolk look is human-skinned. The shared catalog uses furry men.",
+      "sources": {
+        "concept": "E-0359/table/catkin-man.json#artistry",
+        "poses": "E-0359/specs/catkin-man.json#artistry",
+        "nativeSplash": "E-0359/raw/full/catkin-man__artistry-splash.png",
+        "nativeSheet": "E-0359/raw/full/catkin-man__artistry-sheet.png"
+      }
+    }
+  ],
+  "authoredRestraints": {
+    "middle": 453,
+    "none": 540,
+    "light": 595,
+    "heavy": 302
+  },
+  "authoredByGender": {
+    "man": {
+      "middle": 226,
+      "none": 262,
+      "light": 268,
+      "heavy": 189
+    },
+    "woman": {
+      "heavy": 113,
+      "none": 278,
+      "light": 327,
+      "middle": 227
+    }
+  },
+  "authoredBulgeByBody": {
+    "bara": 59,
+    "hunk": 41,
+    "musclegut": 59,
+    "bear": 37
+  },
+  "authoredHeavyMenByBody": {
+    "bara": 199,
+    "musclegut": 166,
+    "bear": 150
+  },
+  "heavySignaturesFresh": {
+    "shoulder loops": 108,
+    "cross-chain": 59,
+    "gladiator chain harness": 28,
+    "upper-torso chain": 43,
+    "iron bracers": 2,
+    "wrist bar": 1,
+    "collar-to-wrist chain": 1
+  },
+  "heavyAnkleFetters": 97,
+  "heavyIronBalls": 25,
+  "restraintAssignments": {
+    "Blind loyalty": {
+      "target": [
+        227,
+        151,
+        0,
+        0
+      ],
+      "actual": [
+        227,
+        151,
+        0,
+        0
+      ],
+      "meanFitDistance": 3.8
+    },
+    "Brainwashed": {
+      "target": [
+        151,
+        227,
+        0,
+        0
+      ],
+      "actual": [
+        151,
+        227,
+        0,
+        0
+      ],
+      "meanFitDistance": 6.5
+    },
+    "Broken will": {
+      "target": [
+        265,
+        113,
+        0,
+        0
+      ],
+      "actual": [
+        265,
+        113,
+        0,
+        0
+      ],
+      "meanFitDistance": 7.1
+    },
+    "Captured noble": {
+      "target": [
+        76,
+        189,
+        113,
+        0
+      ],
+      "actual": [
+        76,
+        189,
+        113,
+        0
+      ],
+      "meanFitDistance": 5.2
+    },
+    "Charmer": {
+      "target": [
+        151,
+        189,
+        38,
+        0
+      ],
+      "actual": [
+        151,
+        189,
+        38,
+        0
+      ],
+      "meanFitDistance": 5.7
+    },
+    "Cheerful survivor": {
+      "target": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "actual": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "meanFitDistance": 6.2
+    },
+    "Cold": {
+      "target": [
+        76,
+        189,
+        113,
+        0
+      ],
+      "actual": [
+        76,
+        189,
+        113,
+        0
+      ],
+      "meanFitDistance": 7.1
+    },
+    "Content in slavery": {
+      "target": [
+        227,
+        151,
+        0,
+        0
+      ],
+      "actual": [
+        227,
+        151,
+        0,
+        0
+      ],
+      "meanFitDistance": 4.8
+    },
+    "Defiant": {
+      "target": [
+        0,
+        38,
+        151,
+        189
+      ],
+      "actual": [
+        0,
+        38,
+        151,
+        189
+      ],
+      "meanFitDistance": 3.6
+    },
+    "Devoted": {
+      "target": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "actual": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "meanFitDistance": 3.8
+    },
+    "Docile": {
+      "target": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "actual": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "meanFitDistance": 2.7
+    },
+    "Dramatic": {
+      "target": [
+        76,
+        189,
+        75,
+        38
+      ],
+      "actual": [
+        76,
+        189,
+        75,
+        38
+      ],
+      "meanFitDistance": 11.3
+    },
+    "Earnest worker": {
+      "target": [
+        265,
+        113,
+        0,
+        0
+      ],
+      "actual": [
+        265,
+        113,
+        0,
+        0
+      ],
+      "meanFitDistance": 4.1
+    },
+    "Enduring": {
+      "target": [
+        76,
+        189,
+        75,
+        38
+      ],
+      "actual": [
+        76,
+        189,
+        75,
+        38
+      ],
+      "meanFitDistance": 3.9
+    },
+    "Fearful": {
+      "target": [
+        76,
+        189,
+        113,
+        0
+      ],
+      "actual": [
+        78,
+        189,
+        111,
+        0
+      ],
+      "meanFitDistance": 14.4
+    },
+    "Gagged defiant": {
+      "target": [
+        0,
+        38,
+        151,
+        189
+      ],
+      "actual": [
+        0,
+        38,
+        151,
+        189
+      ],
+      "meanFitDistance": 3.4
+    },
+    "Gagged obedient": {
+      "target": [
+        151,
+        227,
+        0,
+        0
+      ],
+      "actual": [
+        151,
+        227,
+        0,
+        0
+      ],
+      "meanFitDistance": 3.6
+    },
+    "Longing": {
+      "target": [
+        113,
+        189,
+        76,
+        0
+      ],
+      "actual": [
+        113,
+        189,
+        76,
+        0
+      ],
+      "meanFitDistance": 8.5
+    },
+    "Masochistic": {
+      "target": [
+        0,
+        76,
+        151,
+        151
+      ],
+      "actual": [
+        0,
+        128,
+        153,
+        97
+      ],
+      "meanFitDistance": 10.2
+    },
+    "Menacing": {
+      "target": [
+        0,
+        0,
+        113,
+        265
+      ],
+      "actual": [
+        0,
+        0,
+        142,
+        236
+      ],
+      "meanFitDistance": 10.5
+    },
+    "Obsessive": {
+      "target": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "actual": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "meanFitDistance": 4.7
+    },
+    "Perfectly trained": {
+      "target": [
+        151,
+        227,
+        0,
+        0
+      ],
+      "actual": [
+        151,
+        227,
+        0,
+        0
+      ],
+      "meanFitDistance": 4.8
+    },
+    "Resentful": {
+      "target": [
+        0,
+        38,
+        151,
+        189
+      ],
+      "actual": [
+        0,
+        38,
+        151,
+        189
+      ],
+      "meanFitDistance": 4.2
+    },
+    "Resigned": {
+      "target": [
+        76,
+        113,
+        151,
+        38
+      ],
+      "actual": [
+        76,
+        113,
+        151,
+        38
+      ],
+      "meanFitDistance": 6.6
+    },
+    "Schemer": {
+      "target": [
+        38,
+        113,
+        189,
+        38
+      ],
+      "actual": [
+        38,
+        113,
+        189,
+        38
+      ],
+      "meanFitDistance": 4.7
+    },
+    "Serene": {
+      "target": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "actual": [
+        227,
+        113,
+        38,
+        0
+      ],
+      "meanFitDistance": 6.4
+    },
+    "Shy": {
+      "target": [
+        189,
+        151,
+        38,
+        0
+      ],
+      "actual": [
+        189,
+        151,
+        38,
+        0
+      ],
+      "meanFitDistance": 4
+    },
+    "Unruffled": {
+      "target": [
+        76,
+        113,
+        151,
+        38
+      ],
+      "actual": [
+        76,
+        113,
+        151,
+        38
+      ],
+      "meanFitDistance": 4.2
+    },
+    "Violent": {
+      "target": [
+        0,
+        0,
+        113,
+        265
+      ],
+      "actual": [
+        0,
+        0,
+        141,
+        237
+      ],
+      "meanFitDistance": 6.1
+    },
+    "Willing": {
+      "target": [
+        189,
+        189,
+        0,
+        0
+      ],
+      "actual": [
+        189,
+        189,
+        0,
+        0
+      ],
+      "meanFitDistance": 2.4
+    }
+  },
+  "assignmentDeviations": {
+    "Fearful": {
+      "target": [
+        76,
+        189,
+        113,
+        0
+      ],
+      "actual": [
+        78,
+        189,
+        111,
+        0
+      ],
+      "meanFitDistance": 14.4
+    },
+    "Masochistic": {
+      "target": [
+        0,
+        76,
+        151,
+        151
+      ],
+      "actual": [
+        0,
+        128,
+        153,
+        97
+      ],
+      "meanFitDistance": 10.2
+    },
+    "Menacing": {
+      "target": [
+        0,
+        0,
+        113,
+        265
+      ],
+      "actual": [
+        0,
+        0,
+        142,
+        236
+      ],
+      "meanFitDistance": 10.5
+    },
+    "Violent": {
+      "target": [
+        0,
+        0,
+        113,
+        265
+      ],
+      "actual": [
+        0,
+        0,
+        141,
+        237
+      ],
+      "meanFitDistance": 6.1
+    }
+  },
+  "maximumFitDistance": 25.3,
+  "distantAssignmentCount": 94,
+  "distantAssignments": [
+    [
+      "catkin-man/thrall-alchemy",
+      "Fearful",
+      "Unruffled",
+      25.3
+    ],
+    [
+      "dragonkin-woman/thrall-roguery",
+      "Fearful",
+      "Unruffled",
+      25.3
+    ],
+    [
+      "easterner-man/thrall-cooking",
+      "Fearful",
+      "Unruffled",
+      25.3
+    ],
+    [
+      "catkin-man/thrall-magic",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "catkin-man/thrall-crafting",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "catkin-man/thrall-survival",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "catkin-man/thrall-artistry",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "catkin-man/thrall-intimidation",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "catkin-man/thrall-roguery",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "catkin-woman/thrall-nature",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "catkin-woman/thrall-tailoring",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "catkin-woman/thrall-artistry",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "catkin-woman/thrall-leadership",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "catkin-woman/thrall-intimidation",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "catkin-woman/thrall-lore",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "catkin-woman/thrall-doctor",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "dragonkin-man/thrall-melee",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "dragonkin-man/thrall-spirit",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "dragonkin-man/thrall-crafting",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "dragonkin-man/thrall-negotiation",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "dragonkin-man/thrall-intimidation",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "dragonkin-man/thrall-lore",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "dragonkin-woman/thrall-melee",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "dragonkin-woman/thrall-crafting",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "dragonkin-woman/thrall-tailoring",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "dragonkin-woman/thrall-alchemy",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "easterner-man/thrall-magic",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "easterner-man/thrall-spirit",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "easterner-man/thrall-crafting",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "easterner-man/thrall-tailoring",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "easterner-man/thrall-artistry",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "easterner-woman/thrall-mining",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "easterner-woman/thrall-tailoring",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "easterner-woman/thrall-tailoring",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "elf-man/thrall-ranged",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "elf-man/thrall-magic",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "elf-man/thrall-cooking",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "elf-man/thrall-tailoring",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "elf-man/thrall-negotiation",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "elf-man/thrall-intimidation",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "elf-man/thrall-lore",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "elf-man/thrall-doctor",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "elf-woman/thrall-melee",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "elf-woman/thrall-magic",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "elf-woman/thrall-nature",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "elf-woman/thrall-lore",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "northerner-man/thrall-ranged",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "northerner-man/thrall-intimidation",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "northerner-man/thrall-smithing",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "northerner-woman/thrall-ranged",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "northerner-woman/thrall-tailoring",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "northerner-woman/thrall-artistry",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "northerner-woman/thrall-negotiation",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "orc-man/thrall-spirit",
+      "Violent",
+      "Menacing",
+      25
+    ],
+    [
+      "orc-man/thrall-nature",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "orc-man/thrall-nature",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "orc-man/thrall-cooking",
+      "Fearful",
+      "Schemer",
+      25
+    ],
+    [
+      "orc-man/thrall-cooking",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "orc-man/thrall-smithing",
+      "Menacing",
+      "Violent",
+      25
+    ],
+    [
+      "orc-woman/thrall-melee",
+      "Menacing",
+      "Violent",
+      25
+    ]
+  ],
+  "opposedAssignmentCount": 0,
+  "opposedAssignments": [],
+  "menacingAndViolentShareLook": 242,
+  "maximumSameNewFamilyByGroup": {
+    "build": 2,
+    "outfit": 2,
+    "work": 1,
+    "idle": 1,
+    "rest": 1,
+    "walk": 1,
+    "attack": 1
+  },
+  "raceGenderTables": {
+    "northerner-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "bara": 13,
+        "hunk": 16,
+        "bear": 18,
+        "musclegut": 18,
+        "lean": 10,
+        "mature": 9
+      },
+      "outfitCuts": {
+        "sleeveless with trousers": 22,
+        "layered with trousers": 31,
+        "long top with trousers": 22,
+        "work shirt and trousers": 7,
+        "fitted with trousers": 1,
+        "skirt or wrap": 1
+      },
+      "wardrobePhrases": 82,
+      "workFamilies": 77
+    },
+    "northerner-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "voluptuous": 21,
+        "curvy": 28,
+        "athletic": 18,
+        "slender": 17
+      },
+      "outfitCuts": {
+        "skirt or wrap": 26,
+        "sleeveless with trousers": 17,
+        "long top with trousers": 12,
+        "work shirt and trousers": 12,
+        "layered with trousers": 12,
+        "fitted with trousers": 5
+      },
+      "wardrobePhrases": 80,
+      "workFamilies": 78
+    },
+    "westerner-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "bara": 14,
+        "musclegut": 18,
+        "mature": 10,
+        "bear": 19,
+        "hunk": 14,
+        "lean": 9
+      },
+      "outfitCuts": {
+        "sleeveless with trousers": 18,
+        "layered with trousers": 24,
+        "work shirt and trousers": 16,
+        "long top with trousers": 18,
+        "fitted with trousers": 3,
+        "skirt or wrap": 5
+      },
+      "wardrobePhrases": 84,
+      "workFamilies": 78
+    },
+    "westerner-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "slender": 15,
+        "voluptuous": 16,
+        "athletic": 20,
+        "thick": 20,
+        "curvy": 13
+      },
+      "outfitCuts": {
+        "skirt or wrap": 27,
+        "fitted with trousers": 12,
+        "work shirt and trousers": 4,
+        "sleeveless with trousers": 12,
+        "layered with trousers": 22,
+        "long top with trousers": 7
+      },
+      "wardrobePhrases": 80,
+      "workFamilies": 78
+    },
+    "easterner-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "bara": 15,
+        "lean": 19,
+        "mature": 9,
+        "slender": 10,
+        "musclegut": 9,
+        "bear": 10,
+        "hunk": 12
+      },
+      "outfitCuts": {
+        "layered with trousers": 33,
+        "long top with trousers": 15,
+        "fitted with trousers": 11,
+        "work shirt and trousers": 8,
+        "sleeveless with trousers": 11,
+        "skirt or wrap": 6
+      },
+      "wardrobePhrases": 67,
+      "workFamilies": 76
+    },
+    "easterner-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "curvy": 26,
+        "voluptuous": 17,
+        "athletic": 19,
+        "slender": 22
+      },
+      "outfitCuts": {
+        "skirt or wrap": 29,
+        "layered with trousers": 14,
+        "sleeveless with trousers": 16,
+        "long top with trousers": 7,
+        "work shirt and trousers": 11,
+        "fitted with trousers": 7
+      },
+      "wardrobePhrases": 77,
+      "workFamilies": 83
+    },
+    "southerner-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "hunk": 13,
+        "musclegut": 18,
+        "lean": 13,
+        "bear": 13,
+        "mature": 13,
+        "bara": 14
+      },
+      "outfitCuts": {
+        "layered with trousers": 22,
+        "work shirt and trousers": 19,
+        "skirt or wrap": 20,
+        "fitted with trousers": 6,
+        "sleeveless with trousers": 14,
+        "long top with trousers": 3
+      },
+      "wardrobePhrases": 84,
+      "workFamilies": 73
+    },
+    "southerner-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "curvy": 31,
+        "voluptuous": 18,
+        "athletic": 18,
+        "slender": 17
+      },
+      "outfitCuts": {
+        "skirt or wrap": 29,
+        "layered with trousers": 18,
+        "sleeveless with trousers": 18,
+        "long top with trousers": 8,
+        "work shirt and trousers": 5,
+        "fitted with trousers": 6
+      },
+      "wardrobePhrases": 83,
+      "workFamilies": 78
+    },
+    "elf-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "hunk": 11,
+        "slender": 18,
+        "bara": 18,
+        "lean": 15,
+        "musclegut": 8,
+        "mature": 14
+      },
+      "outfitCuts": {
+        "work shirt and trousers": 19,
+        "layered with trousers": 25,
+        "long top with trousers": 19,
+        "fitted with trousers": 6,
+        "skirt or wrap": 3,
+        "sleeveless with trousers": 12
+      },
+      "wardrobePhrases": 80,
+      "workFamilies": 77
+    },
+    "elf-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "slender": 26,
+        "voluptuous": 17,
+        "athletic": 19,
+        "curvy": 22
+      },
+      "outfitCuts": {
+        "skirt or wrap": 30,
+        "layered with trousers": 21,
+        "fitted with trousers": 12,
+        "work shirt and trousers": 9,
+        "sleeveless with trousers": 8,
+        "long top with trousers": 4
+      },
+      "wardrobePhrases": 77,
+      "workFamilies": 78
+    },
+    "orc-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "bara": 14,
+        "hunk": 14,
+        "musclegut": 17,
+        "bear": 19,
+        "mature": 20
+      },
+      "outfitCuts": {
+        "fitted with trousers": 9,
+        "layered with trousers": 21,
+        "long top with trousers": 18,
+        "sleeveless with trousers": 18,
+        "work shirt and trousers": 12,
+        "skirt or wrap": 6
+      },
+      "wardrobePhrases": 84,
+      "workFamilies": 77
+    },
+    "orc-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "curvy": 13,
+        "voluptuous": 16,
+        "athletic": 19,
+        "thick": 20,
+        "slender": 16
+      },
+      "outfitCuts": {
+        "layered with trousers": 20,
+        "skirt or wrap": 23,
+        "work shirt and trousers": 10,
+        "sleeveless with trousers": 13,
+        "fitted with trousers": 8,
+        "long top with trousers": 10
+      },
+      "wardrobePhrases": 84,
+      "workFamilies": 80
+    },
+    "catkin-man": {
+      "identities": 85,
+      "faces": 85,
+      "hairOutlines": 6,
+      "builds": {
+        "hunk": 13,
+        "musclegut": 19,
+        "bear": 18,
+        "slender": 10,
+        "bara": 15,
+        "lean": 10
+      },
+      "outfitCuts": {
+        "sleeveless with trousers": 18,
+        "fitted with trousers": 14,
+        "work shirt and trousers": 12,
+        "layered with trousers": 22,
+        "skirt or wrap": 4,
+        "long top with trousers": 15
+      },
+      "wardrobePhrases": 85,
+      "workFamilies": 80
+    },
+    "catkin-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "curvy": 23,
+        "slender": 24,
+        "athletic": 19,
+        "voluptuous": 18
+      },
+      "outfitCuts": {
+        "skirt or wrap": 31,
+        "layered with trousers": 28,
+        "fitted with trousers": 4,
+        "sleeveless with trousers": 14,
+        "work shirt and trousers": 7
+      },
+      "wardrobePhrases": 84,
+      "workFamilies": 76
+    },
+    "wolfkin-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 6,
+      "builds": {
+        "hunk": 14,
+        "musclegut": 18,
+        "bear": 19,
+        "slender": 20,
+        "bara": 13
+      },
+      "outfitCuts": {
+        "layered with trousers": 33,
+        "sleeveless with trousers": 25,
+        "work shirt and trousers": 8,
+        "fitted with trousers": 2,
+        "long top with trousers": 9,
+        "skirt or wrap": 7
+      },
+      "wardrobePhrases": 79,
+      "workFamilies": 78
+    },
+    "wolfkin-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "curvy": 27,
+        "voluptuous": 17,
+        "athletic": 19,
+        "slender": 21
+      },
+      "outfitCuts": {
+        "layered with trousers": 14,
+        "long top with trousers": 9,
+        "skirt or wrap": 27,
+        "fitted with trousers": 5,
+        "sleeveless with trousers": 19,
+        "work shirt and trousers": 10
+      },
+      "wardrobePhrases": 82,
+      "workFamilies": 75
+    },
+    "dragonkin-man": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 6,
+      "builds": {
+        "bara": 23,
+        "musclegut": 18,
+        "bear": 19,
+        "hunk": 24
+      },
+      "outfitCuts": {
+        "layered with trousers": 33,
+        "sleeveless with trousers": 33,
+        "fitted with trousers": 6,
+        "long top with trousers": 5,
+        "work shirt and trousers": 6,
+        "skirt or wrap": 1
+      },
+      "wardrobePhrases": 84,
+      "workFamilies": 78
+    },
+    "dragonkin-woman": {
+      "identities": 84,
+      "faces": 84,
+      "hairOutlines": 12,
+      "builds": {
+        "slender": 17,
+        "curvy": 27,
+        "athletic": 19,
+        "voluptuous": 21
+      },
+      "outfitCuts": {
+        "skirt or wrap": 33,
+        "fitted with trousers": 7,
+        "sleeveless with trousers": 21,
+        "work shirt and trousers": 5,
+        "layered with trousers": 13,
+        "long top with trousers": 5
+      },
+      "wardrobePhrases": 76,
+      "workFamilies": 76
+    }
+  }
+}

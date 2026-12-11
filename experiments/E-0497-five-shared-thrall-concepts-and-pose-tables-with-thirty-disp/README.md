@@ -5,7 +5,7 @@ date: 2026-12-11
 status: running
 type: lab
 question: Do five shared thrall looks per skill gender and race provide varied concepts poses and compatible mappings for all thirty dispositions?
-verdict: Table authoring and renderer preparation in progress; no images drawn yet
+verdict: Full table and pilot prompts reviewed; first image refused on daily quota; bounded continuation scheduled
 decisions: [D-1253]
 commit: b17c26d65
 ---
@@ -24,12 +24,20 @@ All existing stock and custom art remains. Full table review gates pilot generat
 
 ## Result
 
-The two builders share a compact schema. Catalog/mapping/poser drafts and code-only renderer checks are in flight. Existing merc services continue unchanged. No new thrall image or vision call has run.
+The reviewed catalog has 1,890 complete concepts and pose records: 1,513 fresh and 377 compatible stock, all five slots used per group. All 11,340 disposition mappings are eligible, with 344 distinct partitions after removing slot order. Exact source complexion/fur/scale clauses are preserved. The 302 heavy looks are 16.0%, with 189 men and 113 women. The human-skinned Catkin man Artistry original remains untouched as fallback-only; that shared group uses five fresh furry men.
+
+Author review and independent review are in catalog-review.md and review-tables.md. The independent reader inspected twelve complete five-look groups spanning all nine races, both genders and four combat classes, exact source and pose audits, selected stock byte recuts, full image prompt contracts and both combined-review variants. The review records 94 softer fit distances and four mapped restraint-share deviations, including 29 mild Unruffled/Menacing overlaps. These are explicit shared-art compromises, not hidden oppositions or promises of thirty distinct images.
+
+Final looks hash aa2e251b3b85a9ed3faa0f1c2b9f1450f5e2cf68742a447ece53bcc8e8aa67ff; mapping hash b574fc1832ec66e5a893aa0192c9837260a395bb5b385fbcbfbaaf7191106d16. The source review approved the bounded V4 pilot plan 4c37c623608064b43f1a6c170986afe5b9e7244bb83290986ab0cdf7ca91dd2e. The identical V5 plan retains eight fresh and two comparison looks, 16 intended source images and eight combined reads. Normal source prompts are 696–764 splash words and 1,289–1,421 sheet words; combined requests are 1,474–1,494, or 1,594–1,614 with the conditional scale board.
+
+At 2026-12-11 07:10:12 UTC the first actual image request was refused with HTTP429 usage_limit_reached, 1,440-minute window, reset1796976515 (08:08:35 UTC /15:08:35 WIB). No image, sheet or vision result was created. Weekly meter stayed72% remaining. pilot-completion.json preserves that first stop; the old wrapper also lacked rg on its systemd PATH, so the refusal was independently verified from the exact tool receipt before recovery.
+
+The once-only airaider-e0497-thrall-pilot-v5.timer waits for 08:09:35 UTC /15:09:35 WIB. pilot-resume.py verifies the original refusal, absent PNG/candidate/session cache, identical prompts/specs/templates/references, natural clock boundary, preserved reviewed sources and corrected Node22/Codex/rg PATH. It consumes no reset credit or API key. First normal splash is the sole probe: another refusal stops, without a repeated retry timer. One prior refused request plus at most16 source calls is17 total, within the designer20 cap. The local V4 gallery contains only old stock and pending/held statuses, not a completed new-art pilot. No new-image Page has been published. E-0499 separately records the authorized natural-reset continuation for mercs.
 
 ## Verdict
 
-Pending table review and the pilot. Do not call the full pass complete while its concepts or poses are unreviewed drafts.
+Concept, pose and bounded-pilot prompt review passed against exact final hashes. New image quality remains pending: the backend refused the first request before delivery. Wait for the natural-reset pilot, preserve and label all pass/held results, then present the new-art gallery to the designer. Bulk thrall production is not started.
 
 ## Next
 
-Finish full tables, run independent concept/pose/mapping review, correct findings, then execute and show the ten-look pilot with actual call/usage/storage results.
+Execute only the frozen scheduled pilot after the provider natural reset. Build and show its ten-look gallery with actual call, image-quality, usage and storage results; designer review precedes bulk.

@@ -40,6 +40,29 @@ def copy_image(source, destination):
         raise ValueError(f'{source}: gallery copy differs')
 
 
+def held_card(key, look, work, result, destinations):
+    slug = key.replace('/', '-')
+    worker_messages = [path.read_text() for path in work.glob('*-worker.txt')]
+    limited = any(pilot.producer.PROVIDER_LIMIT.search(message) for message in worker_messages)
+    stage = result.get('stage')
+    if limited:
+        status = 'Image request declined by the image service usage limit'
+    elif stage:
+        status = f'Held during {stage.replace("-", " ")}'
+    else:
+        status = 'Unstarted when the pilot stopped'
+    images = []
+    for role in ('splash', 'sheet'):
+        source = work / f'{role}.png'
+        if source.is_file():
+            target = destinations / f'{slug}-held-{role}.png'
+            copy_image(source, target)
+            images.append(f'<figure><img src="images/{target.name}" alt="Held native {role}">'
+                          f'<figcaption>Held native {role} · review pending</figcaption></figure>')
+    return (f'<article><h3>{escape(look["name"])}</h3><p>{escape(look["concept"])}</p>'
+            f'<p>{escape(status)}</p>{"".join(images)}</article>')
+
+
 def card(key, look, path, reviewed, destinations, strip):
     slug = key.replace('/', '-')
     images = {}
@@ -94,9 +117,7 @@ def build(destination):
             rows.extend((disposition, look['name']) for disposition, assigned in mapping['dispositions'].items() if assigned == key)
             if key not in plan['stock']:
                 if result.get('stage') != 'verified':
-                    stage = result.get('stage', 'unstarted')
-                    cards.append(f'<article><h3>{escape(look["name"])}</h3><p>{escape(look["concept"])}</p>'
-                                 f'<p>Art pending · {escape(stage)}</p></article>')
+                    cards.append(held_card(key, look, work, result, gallery))
                     continue
                 verified(work)
                 strip = work / 'game-strip.jpg'
