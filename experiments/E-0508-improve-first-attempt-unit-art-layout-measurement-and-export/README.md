@@ -5,7 +5,7 @@ date: 2026-12-12
 status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
-verdict: Geometry, review and source-proven divider fixes verified; final two retained pairs receiving their first combined reads
+verdict: Avoidable geometry and review failures corrected; merc continuation viable, thrall restraint visibility still unresolved
 decisions: [D-1258]
 commit: 305317363
 ---
@@ -36,12 +36,16 @@ Inspection found the clean visual strip reduced each full 640×512 canvas to150p
 
 Restraint checking follows D-0913/D-1253 and the existing game-size outfit rule: readable pieces, count, placement, links, signature and visible material family; tiny ties, stitching and grain may be indistinct. Missing or wrong pieces/links and unclear basic structure still hold. The earlier ambiguous LIGHT receipt stays held; it cannot retroactively establish a pass. The final two-look fresh LIGHT/MIDDLE cohort generated its four source images, then stopped before vision on native edge holds. Native RGB inspection proved three detached divider pixels in LIGHT and 34 in MIDDLE, rather than clipped figures. The earlier Doctor also had four already-masked guide pixels separated from its sole by two transparent rows. divider-blend.md and check-divider-blend.py bind source color, registration, whole-component and clear-gap proofs; all three offline replays passed, all seven real-art or ambiguous negative fixtures still held, and every other pixel and original PNG stayed exact. Only fresh admitted-sheet hashes opt into this cleanup. No provider calls were made for these code replays.
 
-After cutter commit f15385156, the final two retained pairs passed the bounded recovery preflight (plan753eaed252d157c597d8fbc689ddc0874a6163aa1fadbe411aeb3104af3a9d96). Each has its original source pair, nineteen gated exports and five ordered combined-review attachments. The two FIRST reads started at20:45:19UTC through the sole recovery runner. Maximum two Luna calls total, zero image draws or rereads. No further drawing trial loop is planned. Bulk remains unarmed pending actual results.
+After cutter commit f15385156, the final two retained pairs passed the bounded recovery preflight (plan753eaed252d157c597d8fbc689ddc0874a6163aa1fadbe411aeb3104af3a9d96). Each has its original source pair, nineteen gated exports and five ordered combined-review attachments. The two FIRST reads ran from20:45:19 to20:47:00UTC through the sole recovery runner: exactly two actual gpt-6-luna receipts, zero image calls, zero passes. TerminalSHA c978f79dfe277671d330beb4a3b12b3ea5f4bb5d4f7e329eafc9afb1677f037d and receipt-indexSHA c75ed43f7bcca4c5967a2c6914cdaa5a69b3df2b8d5cb9d1ca6b80b8dc1dbd3e bind the result. Both independently held unclear restraint visibility. LIGHT additionally returned ten FX advisories (haft head/base metadata); its native/height and primary wide-attack anchors passed. MIDDLE returned zero FX advisories. Neither is installed or reread.
+
+The saved answers also exposed a reviewer scope error: generic requirements demanded separate combat gear for a tool attack and a floor tether on unlinked LIGHT cuffs. The authored LIGHT attack uses its bread peel and neither rest names a floor tether; MIDDLE uses mortar/pestle. A prospective criterion correction must bind attack items and rest links to the actual spec/pose. Original receipts and independent restraint uncertainty remain held. This correction does not establish a thrall pass.
+
+Across all bounded cohorts: fourteen new characters, twenty-eight native images and thirteen actual combined vision requests. Four of five mercs were unambiguously accepted and media-first published; zero of nine thralls passed. One earlier Doctor never reached vision. No generated image was reread. The zero-provider production smoke rebuilt both final copies, reproduced exact divider/layout/receipt evidence and saved holds, checked all3,030 untouched IDs and one future preparation per kind. Source-native cleanup and clearer review evidence are proven; improved overall thrall acceptance is not. Continue the tested merc subset and keep thrall bulk paused rather than spending the remaining subscription on an unproven run.
 
 ## Verdict
 
-Pending first-attempt evidence. No quality gate has been disabled and no old hold is automatically cleared.
+Adopt the source-bound tooling corrections in D-1258. They remove proven processing and review-scope errors while retaining real quality holds and the one-call budget. The small merc sample supports cautious continuation; the thrall sample does not establish reliable generation of visible restraints. Preserve every original source and held receipt; do not clear uncertain art or redraw it automatically.
 
 ## Next
 
-Finish safe drains, implement and review the procedure changes, run the bounded fresh pilot, assess first-attempt results and publish passing sets before resuming verified new production.
+Finish the prospective authored-scope fixture and merc-only capture smoke, commit and push the tested procedure, then start fresh merc production. Thralls remain paused with their retained sources; any later source-design trial needs a separate bounded record and a new image version, never a second vision call on these images.
