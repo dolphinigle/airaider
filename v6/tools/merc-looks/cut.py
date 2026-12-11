@@ -1,6 +1,8 @@
 """Cut an offline merc on the live game's canvas, using native separator geometry."""
 import argparse
+from hashlib import sha256
 import importlib.util
+from io import BytesIO
 import json
 import os
 import re
@@ -11,7 +13,8 @@ import numpy as np
 from scale_review import eligible
 from delivery import POSE_DELIVERY_Q95, write_q95_pose
 from height import completed_height_read
-from PIL import Image, ImageDraw
+from install import digest, replace_json
+from PIL import Image, ImageDraw, ImageFont
 
 REPO = Path(__file__).resolve().parents[3]
 cutter = importlib.util.spec_from_file_location('game_cut', REPO / 'v5/server/unitart/cut.py')
@@ -339,6 +342,88 @@ def game_strip(directory):
         label.text((x + 4, y + 4), role, fill='white')
         x += sample.width
     board.save(directory / 'game-strip.jpg', quality=95)
+
+
+VISUAL_VIEW = 'grounded-visual-v1'
+VISUAL_IMAGE = 'sprite-visual.png'
+VISUAL_LAYOUT = 'sprite-visual-layout.json'
+VISUAL_GROUPS = (('idle', 'idle-b'), ('walk', 'walk-b'), ('work', 'work-b'), ('rest', 'rest-b'),
+                 ('windup', 'attack'), ('hurt', 'celebrate'), ('serious', 'leisure'))
+VISUAL_MAX_PIXELS = 1_150_000
+
+
+def game_visual(directory):
+    """Show exact delivered poses at one scale, trimming only horizontal empty space."""
+    width, max_height = 1536, 300
+    label_height, gap, padding = 24, 8, 8
+    background = '#666666'
+    font = ImageFont.truetype('/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf', 16)
+    frames = {}
+    for group in VISUAL_GROUPS:
+        for role in group:
+            data = (directory / f'u-{role}.webp').read_bytes()
+            with Image.open(BytesIO(data)) as source:
+                image = source.convert('RGBA')
+            expected_width = 2 * cut.CW if role == 'attack' else cut.CW
+            bbox = image.getchannel('A').getbbox()
+            if image.size != (expected_width, cut.CH) or not bbox:
+                raise ValueError(f'{role}: expected a populated delivered sprite canvas')
+            frames[role] = image, bbox, sha256(data).hexdigest()
+
+    def pack(height):
+        cells = []
+        row_height = height + label_height + gap
+        x = y = gap
+        for group in VISUAL_GROUPS:
+            group_cells = []
+            for role in group:
+                image, (xmin, _, xmax, _), _ = frames[role]
+                scaled_width = image.width * height // cut.CH
+                left = max(0, xmin * height // cut.CH - padding)
+                right = min(scaled_width, (xmax * height + cut.CH - 1) // cut.CH + padding)
+                cell_width = max(right - left, font.getbbox(role)[2] + 2 * padding)
+                group_cells.append((role, scaled_width, left, right, cell_width))
+            group_width = sum(cell[-1] + gap for cell in group_cells)
+            if x + group_width > width:
+                x, y = gap, y + row_height
+            for cell in group_cells:
+                cells.append((*cell, x, y))
+                x += cell[-1] + gap
+        return y + row_height, cells
+
+    # Keep the scale exact horizontally and vertically: 640:512 is 5:4.
+    for height in range(max_height, 0, -4):
+        board_height, cells = pack(height)
+        if width * board_height <= VISUAL_MAX_PIXELS:
+            break
+    board = Image.new('RGB', (width, board_height), background)
+    draw = ImageDraw.Draw(board)
+    geometry = []
+    for role, scaled_width, left, right, cell_width, x, y in cells:
+        image, bbox, source_hash = frames[role]
+        scaled = image.resize((scaled_width, height), Image.LANCZOS)
+        alpha = scaled.getchannel('A').getbbox()
+        if not alpha or not left <= alpha[0] < alpha[2] <= right:
+            raise ValueError(f'{role}: the review crop would lose visible pixels')
+        crop = scaled.crop((left, 0, right, height))
+        position = (x + (cell_width - crop.width) // 2, y + label_height)
+        text = (x + (cell_width - font.getbbox(role)[2]) // 2, y)
+        draw.text(text, role, fill='white', font=font)
+        board.paste(crop, position, crop)
+        geometry.append({'role': role, 'source_sha256': source_hash, 'source_size': list(image.size),
+                         'source_alpha_bbox': list(bbox), 'scaled_alpha_bbox': list(alpha),
+                         'scaled_crop_x': [left, right], 'board_xy': list(position),
+                         'label_box': list(draw.textbbox(text, role, font=font))})
+    target = directory / VISUAL_IMAGE
+    staged = directory / f'.{VISUAL_IMAGE}.new'
+    board.save(staged, 'PNG')
+    staged.replace(target)
+    replace_json(directory / VISUAL_LAYOUT, {
+        'version': VISUAL_VIEW, 'image_sha256': digest(target), 'rgb_sha256': sha256(board.tobytes()).hexdigest(),
+        'size': list(board.size), 'scale': [height, cut.CH], 'ground_y': cut.GROUND,
+        'frames': geometry,
+    })
+    return target
 
 
 def main():
