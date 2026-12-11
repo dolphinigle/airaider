@@ -29,7 +29,14 @@ Built on paper only (the designer: "just paper balance it, no need for tests etc
 - The Mess Hall's Fruit is a T1 purchase now (point 1361): ~~the tests~~ fixed 2026-12-11 (point 1380); still to re-derive on paper with the T1 walkthrough rebuild (the walkthrough buys it; Lv 2's Morale 3 was the two Food goods).
 - ~~`test/report-xp.test.ts` fails 5~~ fixed 2026-12-11 (point 1380).
 - ~~`test/event-screens.test.ts` fails 1~~ passes in the full suite 2026-12-11.
-- Then a fresh audit of the mechanisms (memory rule 13).
+- ~~Fresh audit~~ done 2026-12-11 (points 1358-1380; 28 traced). Open for the designer:
+  - "minor rung": is a +1 between two title changes a main rung with a prize (built), or a sub rung? (33 prize rungs now)
+  - raises and rare copies treated as "big" rewards on main rungs: right, and fine that some arrive later?
+  - Lv 21's title sits on the last main rung, about 3 rungs after Lv 20's (no main rung after Lv 21's reach).
+  - the four added standing names and their order.
+  - Meet's wait cap (12 s, then it opens anyway).
+  - ~32 prize rungs against 46 decorations: 14 never given.
+  - Claude's: the sub rungs between ◆4800 and ◆6000 and the closing ◆6400; whole-Prestige rounding up to 2 past the table; the world level rounding (Lv 3 after the first rung).
 
 ### BT-025 — The starting goods, after every Food item draws a full portion (2026-12-10, D-1103 points 1356-1357)
 
