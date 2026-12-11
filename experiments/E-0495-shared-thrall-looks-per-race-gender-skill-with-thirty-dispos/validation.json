@@ -1,0 +1,112 @@
+{
+  "proposal_only": true,
+  "groups": 378,
+  "dispositions": 30,
+  "assignments": 11340,
+  "existing_complete_sets": 378,
+  "existing_exports": 7182,
+  "checked_example": [
+    {
+      "restraint": "None",
+      "dispositions": [
+        "Blind loyalty",
+        "Brainwashed",
+        "Charmer",
+        "Cheerful survivor",
+        "Content in slavery",
+        "Devoted",
+        "Dramatic",
+        "Earnest worker",
+        "Serene",
+        "Willing"
+      ]
+    },
+    {
+      "restraint": "Light collar",
+      "dispositions": [
+        "Broken will",
+        "Docile",
+        "Enduring",
+        "Fearful",
+        "Gagged obedient",
+        "Longing",
+        "Perfectly trained",
+        "Resigned",
+        "Shy"
+      ]
+    },
+    {
+      "restraint": "Middle manacles and collar",
+      "dispositions": [
+        "Captured noble",
+        "Cold",
+        "Masochistic",
+        "Obsessive",
+        "Schemer",
+        "Unruffled"
+      ]
+    },
+    {
+      "restraint": "Heavy shoulder chains",
+      "dispositions": [
+        "Menacing"
+      ]
+    },
+    {
+      "restraint": "Heavy cross-chain and short wrist chain",
+      "dispositions": [
+        "Defiant",
+        "Gagged defiant",
+        "Resentful",
+        "Violent"
+      ]
+    }
+  ],
+  "example_unique_coverage": 30,
+  "all_example_restraints_eligible": true,
+  "heavy_catalog_target": {
+    "source": "D-0913 heavy redo ruling after the initial 20% trial",
+    "heavySharePercentApprox": 16,
+    "historicalRows": {
+      "all": 378,
+      "heavyMen": 38,
+      "heavyWomen": 22
+    },
+    "historicalHeavyShareByGenderPercentApprox": {
+      "man": 20,
+      "woman": 12
+    },
+    "middlePieces": [
+      "manacles",
+      "collar"
+    ],
+    "heavySignaturePiecesVary": true,
+    "yokeReplacedBy": "shoulder loops",
+    "audit": "Compare the share of authored looks independently of the mapped weight shares per disposition. Record misses before drawing."
+  },
+  "counts": [
+    {
+      "looks_per_group": 3,
+      "total_looks": 1134,
+      "fresh_looks_if_all_stock_reused": 756,
+      "fresh_source_calls_if_all_stock_reused": 1512,
+      "fresh_source_calls_no_stock_reuse": 2268
+    },
+    {
+      "looks_per_group": 4,
+      "total_looks": 1512,
+      "fresh_looks_if_all_stock_reused": 1134,
+      "fresh_source_calls_if_all_stock_reused": 2268,
+      "fresh_source_calls_no_stock_reuse": 3024
+    },
+    {
+      "looks_per_group": 5,
+      "total_looks": 1890,
+      "fresh_looks_if_all_stock_reused": 1512,
+      "fresh_source_calls_if_all_stock_reused": 3024,
+      "fresh_source_calls_no_stock_reuse": 3780
+    }
+  ],
+  "new_image_or_vision_calls": 0,
+  "source_commit": "9a9c518fa"
+}
