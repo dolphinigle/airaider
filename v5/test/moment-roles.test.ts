@@ -17,13 +17,13 @@ describe('D-1103 point 1429: the moment call knows mercs from thralls', () => {
   });
   it('a merc and a thrall: master and thrall, said twice', () => {
     const u = ask([merc, thrall]);
-    expect(u).toMatch(/^Ana, a mercenary of the company, and Bors, a thrall the company holds and works \(a slave\), had a bad moment/);
+    expect(u).toMatch(/^Ana, a mercenary of the company, and Bors, Ana's thrall \(a slave\), had a bad moment/);
     expect(u).toContain('Bors Kale: a thrall, defiant; once a dockside bruiser');
-    expect(u).toContain("As one of the company's mercenaries, Ana is a master to Bors: what happened was between a master and a thrall.");
+    expect(u).toContain("Ana is Bors's master: what happened was between a master and their thrall.");
   });
   it('two thralls: two thralls, no master', () => {
     const u = ask([thrall, { ...thrall, name: 'Cela Moor', thrall: 'longing' }]);
     expect(u).toMatch(/^Two thralls \(slaves the company holds and works\)/);
-    expect(u).not.toContain('is a master to');
+    expect(u).not.toContain("'s master:");
   });
 });

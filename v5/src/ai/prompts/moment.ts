@@ -20,7 +20,7 @@ const first = (name: string): string => name.split(' ')[0]!;
 const opening = (r: MomentReq): string => {
   const n = r.pair.filter(m => m.thrall).length;
   // the designer: "in particular thrall/merc intreaction is a master/thrall interaction"
-  if (n === 1) { const m = r.pair.find(x => !x.thrall)!, t = r.pair.find(x => x.thrall)!; return `${first(m.name)}, a mercenary of the company, and ${first(t.name)}, a thrall the company holds and works (a slave),`; }
+  if (n === 1) { const m = r.pair.find(x => !x.thrall)!, t = r.pair.find(x => x.thrall)!; return `${first(m.name)}, a mercenary of the company, and ${first(t.name)}, ${first(m.name)}'s thrall (a slave),`; } // the designer: "its fine to say the thrall is the merc's thrall"
   return n === 0 ? 'Two mercenaries of the same company' : 'Two thralls (slaves the company holds and works)';
 };
 
@@ -29,7 +29,7 @@ export function momentPrompt(r: MomentReq): AiPrompt {
     `${opening(r)} had a ${r.good ? 'good' : 'bad'} moment together ${r.place} this week.`,
     ...r.pair.map(who),
     // the master stands right after who they are (the zero-context reader: an afterthought behind the line's spec read as one)
-    ...(r.pair.filter(m => m.thrall).length === 1 ? [`As one of the company's mercenaries, ${first(r.pair.find(m => !m.thrall)!.name)} is a master to ${first(r.pair.find(m => m.thrall)!.name)}: what happened was between a master and a thrall.`] : []),
+    ...(r.pair.filter(m => m.thrall).length === 1 ? [`${first(r.pair.find(m => !m.thrall)!.name)} is ${first(r.pair.find(m => m.thrall)!.name)}'s master: what happened was between a master and their thrall.`] : []),
     '',
     // the zero-context reader check (D-1127): the first names given (a name like "Xiu Li" is unclear), the example's use said plainly
     ...(r.places ? [`where: where at the fort it happened, one of: ${r.places.join(', ')}.`] : []), // D-1103 point 1297: a building's room or outdoors
