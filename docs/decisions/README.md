@@ -1106,4 +1106,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1250](D-1250-combat-mercs-share-six-looks-per-race-gender-and-fighting-st.md) | Combat mercs share six looks per race gender and fighting style with older art kept for later redraw | accepted | designer | 2026-12-10 |
 | [D-1251](D-1251-every-generated-art-asset-gets-one-combined-vision-call-for-.md) | Every generated art asset gets one combined vision call for metadata and quality | accepted | designer | 2026-12-10 |
 | [D-1252](D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) | Expand the soundtrack with every fitting PeriTune recording and replace Mr Lonogan | accepted | designer | 2026-12-10 |
+| [D-1253](D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) | Five shared thrall looks per race gender and skill mapped across thirty dispositions | accepted | designer | 2026-12-11 |
 <!-- index:end -->

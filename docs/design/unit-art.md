@@ -95,6 +95,16 @@ For the builder (Claude's, flagged):
 
 ## 8. Later, in the real game (FT-063)
 
-- **Offline merc art:** the same pipeline, run outside the game on the Batch API at half price (D-0581), Haiku reading (D-1208), shipped as the offline set.
+- **Offline shared unit art (D-1250, D-1251, D-1253):** Codex draws reusable art through the subscription workflow. Code gates precede one combined Luna-medium sprite read for height, effects anchors and visible quality per generated version. Preserve exact original art, inputs and receipts; pending checks remain pending. Use the accepted painted transparent splash without sprite ink and the opaque magenta sprite sheet with ink and physical effect-free poses.
 - **Enemies and bosses:** first fix their pose lines to point 864 as the unit tables were (E-0388 `specs.json` casts such as "a jet of orange flame right across the box"; E-0403: 14 of 1,419 attack or cast lines use a large-effect word). Then the same image rules (D-1210, D-1213, D-1214: separators only, the stand-in template, short effects, the idle read). An enemy has no recruit deal or look write: its spec comes from its enemy type (E-0388's sheets, `cut-foe-sheets.py`). Bosses wear their type's sheet today; only bosses get splash art (presentation.md), so a boss needs a splash and a sheet. Its height comes from its type.
 - **All unit art redrawn:** mercs, thralls and enemies on this setup; until then the existing art stays (FT-063).
+
+## 9. Shared thrall looks (D-1253)
+
+Thralls have five shared look slots per top skill, gender and race, including compatible existing art. The 21 skills include the four combat classes; combat and weapon styles do not create additional groups. Nine races and two genders give 378 groups and 1,890 look slots.
+
+Each group maps all thirty dispositions to its five looks, giving 11,340 primary assignments. Violent replaces Dangerous; normalize the historical spelling at the boundary. Different groups combine dispositions differently according to the person's expression, physique, history, clothing, tools, restraints and physical poses. A few universal disposition buckets do not substitute for those fits.
+
+Preserve the accepted thrall restraint, clothing, physique and movement rules. Audit per-disposition restraint eligibility separately from the catalog's roughly 16% heavy target and its heavier male treatment (D-0913). Keep existing custom art priority and retained identity through conversion (D-0911). Existing art, original sources and prior versions remain available.
+
+Concept, pose and mapping review precedes generation. The two-group pilot contains ten total looks, eight to ten fresh according to stock fit, capped at twenty source image calls. The designer reviews its gallery before a bulk thrall production queue. Splash/faces and fourteen sprite exports follow the shared format and combined-read rules above.
