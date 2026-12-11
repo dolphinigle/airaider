@@ -2,10 +2,10 @@
 id: E-0497
 title: Five shared thrall concepts and pose tables with thirty disposition variety audit
 date: 2026-12-11
-status: running
+status: done
 type: lab
 question: Do five shared thrall looks per skill gender and race provide varied concepts poses and compatible mappings for all thirty dispositions?
-verdict: Full table and pilot prompts reviewed; first image refused on daily quota; bounded continuation scheduled
+verdict: Reviewed five-look tables; all eight fresh source pairs delivered, two sprite passes and six holds; gallery awaits designer review
 decisions: [D-1253]
 commit: b17c26d65
 ---
@@ -32,12 +32,29 @@ Final looks hash aa2e251b3b85a9ed3faa0f1c2b9f1450f5e2cf68742a447ece53bcc8e8aa67f
 
 At 2026-12-11 07:10:12 UTC the first actual image request was refused with HTTP429 usage_limit_reached, 1,440-minute window, reset1796976515 (08:08:35 UTC /15:08:35 WIB). No image, sheet or vision result was created. Weekly meter stayed72% remaining. pilot-completion.json preserves that first stop; the old wrapper also lacked rg on its systemd PATH, so the refusal was independently verified from the exact tool receipt before recovery.
 
-The once-only airaider-e0497-thrall-pilot-v5.timer waits for 08:09:35 UTC /15:09:35 WIB. pilot-resume.py verifies the original refusal, absent PNG/candidate/session cache, identical prompts/specs/templates/references, natural clock boundary, preserved reviewed sources and corrected Node22/Codex/rg PATH. It consumes no reset credit or API key. First normal splash is the sole probe: another refusal stops, without a repeated retry timer. One prior refused request plus at most16 source calls is17 total, within the designer20 cap. The local V4 gallery contains only old stock and pending/held statuses, not a completed new-art pilot. No new-image Page has been published. E-0499 separately records the authorized natural-reset continuation for mercs.
+The once-only V5 timer ran after the advertised natural daily reset, from 08:09:45 to 08:56:03 UTC on December 11. All eight splashes and eight sheets were delivered and retained with exact input/output hashes. It made six combined Luna-medium reads; two native code holds made no vision call. This is 16 successful source requests, 17 requests including the original V4 refusal, no rerolls. Both weekly meter snapshots timed out, so this pilot has no measured weekly-usage delta. The timer is finished with no next elapse.
+
+| Fresh look | Result |
+| --- | --- |
+| Wolfkin Cooking 2 | Held: work touches its sprite cell edge; no vision call |
+| Wolfkin Cooking 3 | Held: required collar and manacles missing |
+| Wolfkin Cooking 4 | Sprite pass; all 19 WebPs and FX verified |
+| Wolfkin Cooking 5 | Held: work-frame size relative to idle |
+| Dragonkin Magic 2 | Sprite pass; all 19 WebPs and FX verified |
+| Dragonkin Magic 3 | Held: bottom cyan marks and undersized work B; no vision call |
+| Dragonkin Magic 4 | Held: wide attack body anchor |
+| Dragonkin Magic 5 | Held: wide attack strike anchor |
+
+The complete local gallery is raw/pilot-gallery-v5/index.html: ten looks, two 30-disposition maps and 52 exact image files, approximately 17.6 MB. All 52 file hashes were checked; the six reviewed strips match their combined-read receipts byte-for-byte. Held looks remain visibly labelled. The two code-gated holds show native previews only. Splash and face visual checks remain deferred. The Cooking 5 alpha-254 recovery changed 2,404 derived alpha pixels to 255, preserved all native inputs and left the other 18 exports byte-identical; its work-size hold remains. pilot-v5-completion.json records these outcomes separately from the original refused-run pilot-completion.json.
+
+A private ChatGPT Page was created at https://chatgpt.com/space/page_bc657da9f19c8191b1e321ccc9934961. All 52 uploads confirmed destination access and exact SHA-256, but both whole-gallery and single-group body insertions returned page_limit_exceeded / batch_size; readback confirms only the opening paragraph was saved. This Page is incomplete, not the review gallery. raw/pilot-gallery-v5/page-upload-receipts.json preserves every reusable reference and both errors; planned-page.md preserves the intended body. The local gallery is the complete fallback. No runtime art was installed and no bulk thrall queue was started.
+
+The final offline pilot-preflight.py exercises the real cutter, serialized evidence, alpha recovery, one simulated combined read with exact reuse, tamper rejection and local gallery status paths without provider calls. The gallery and preflight changes alter presentation and fixture coverage only; the reviewed source prompts and bounded production plan were unchanged.
 
 ## Verdict
 
-Concept, pose and bounded-pilot prompt review passed against exact final hashes. New image quality remains pending: the backend refused the first request before delivery. Wait for the natural-reset pilot, preserve and label all pass/held results, then present the new-art gallery to the designer. Bulk thrall production is not started.
+The full concept and pose tables passed independent variety review. The bounded pilot delivered all source pairs, but only two of eight new sprite sets passed admission on their first attempt. Preserve all six holds for later targeted work and show the ten-look local gallery to the designer before any bulk thrall production. Splash and face visual checks remain pending.
 
 ## Next
 
-Execute only the frozen scheduled pilot after the provider natural reset. Build and show its ten-look gallery with actual call, image-quality, usage and storage results; designer review precedes bulk.
+Designer review of the complete local gallery. ChatGPT Page body delivery remains blocked by the connector size limit; its confirmed uploads and intended body are preserved for a supported recovery. No automatic rerolls or bulk generation.

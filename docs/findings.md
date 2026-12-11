@@ -260,6 +260,8 @@ Rules:
 
 ## Doesn't work
 
+- **Delivered thrall source pairs are not installed sprite sets.** In the eight-look E-0497 pilot all sixteen source images arrived, but six looks were held for cell edges, missing restraints, relative size or attack anchors; only two passed. Code checks stopped two before vision, and the other six used one combined read each. Retain held sources without calling a complete draw count a usable-art count. (E-0497)
+
 - **Image moderation refuses captives drawn as appealing.** A sexily dressed woman tied, gagged or stuck (tar, ooze, a burrow), a "slave", a person on an altar, a bare-chested man caged: rewritten plainly (wrists roped, ordinary clothes, sitting) they pass. (E-0398)
 - **Batch caps the tokens queued per model.** Over 1,000,000 enqueued tokens, new image batches fail with token_limit_exceeded; submit the next type once the queue drains. (E-0398)
 - **One type's error must never stop a batch driver.** An empty read list threw and stalled every type behind it for 3 hours; each type now runs in its own try/catch and an empty list is skipped, with a watcher on the log. (E-0398)

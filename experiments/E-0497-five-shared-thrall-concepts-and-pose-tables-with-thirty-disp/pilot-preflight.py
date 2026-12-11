@@ -70,7 +70,8 @@ def gallery_fixture(root):
                 work.mkdir(parents=True)
                 review.replace_json(work / 'concept.json', look)
     review.replace_json(run / 'plan.json', plan)
-    review.replace_json(run / 'finished.json', {'requests': {'splash': 0, 'sheet': 0}, 'luna_receipts': 0, 'stock': 2})
+    review.replace_json(run / 'finished.json', {'planned': 8, 'requests': {'splash': 0, 'sheet': 0},
+                                              'luna_receipts': 0, 'stock': 2, 'results': {'unstarted': 8}})
     for phase in ('before', 'after'):
         review.replace_json(run / f'quota-{phase}.json', {'resets_at': 1, 'used_percent': 0})
     output = root / 'gallery'

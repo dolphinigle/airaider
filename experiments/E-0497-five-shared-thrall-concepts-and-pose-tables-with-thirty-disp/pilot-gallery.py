@@ -9,7 +9,7 @@ from tempfile import TemporaryDirectory
 import pilot
 
 sys.path.insert(0, str(pilot.TOOLS))
-from thrall_review import verified
+from thrall_review import check_code_evidence, verified
 from cut import game_strip
 
 ROLES = ('splash', 'face', 'face-happy', 'face-serious', 'face-shocked', 'idle', 'idle-b', 'leisure',
@@ -29,6 +29,7 @@ figure { margin: 0; }
 .top { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; align-items: end; max-width: 640px; }
 .top figure:first-child img { max-height: 400px; margin: auto; }
 .faces { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.native { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
 .strip { margin-top: 18px; }
 figcaption { color: #e1d9cf; font-size: .9rem; text-align: center; }
 """
@@ -51,6 +52,19 @@ def held_card(key, look, work, result, destinations):
         status = f'Held during {stage.replace("-", " ")}'
     else:
         status = 'Unstarted when the pilot stopped'
+    report = pilot.read(work / 'report.json', {})
+    review = pilot.read(work / 'review.json', {})
+    flags = report.get('checks', {}).get('flags', [])
+    detail = result.get('detail', '').strip().splitlines()
+    issue = review.get('notes') or ' '.join(flags) or (detail[-1] if stage and detail and not limited else '')
+    if (work / 'sprite-read.json').exists():
+        check_code_evidence(work)
+        receipt = pilot.read(work / 'sprite-read.json')
+        strip = work / 'game-strip.jpg'
+        if receipt['images'][strip.name] != pilot.digest(strip):
+            raise ValueError(f'{key}: held strip differs from the combined review image')
+        return card(key, look, work / 'u', 'Held after combined sprite review · splash and faces pending',
+                    destinations, strip, issue)
     images = []
     for role in ('splash', 'sheet'):
         source = work / f'{role}.png'
@@ -60,10 +74,11 @@ def held_card(key, look, work, result, destinations):
             images.append(f'<figure><img src="images/{target.name}" alt="Held native {role}">'
                           f'<figcaption>Held native {role} · review pending</figcaption></figure>')
     return (f'<article><h3>{escape(look["name"])}</h3><p>{escape(look["concept"])}</p>'
-            f'<p>{escape(status)}</p>{"".join(images)}</article>')
+            f'<p>{escape(status)}</p>{f"<p>{escape(issue)}</p>" if issue else ""}'
+            f'<div class="native">{"".join(images)}</div></article>')
 
 
-def card(key, look, path, reviewed, destinations, strip):
+def card(key, look, path, reviewed, destinations, strip, issue=''):
     slug = key.replace('/', '-')
     images = {}
     for role in ROLES[:5]:
@@ -87,6 +102,7 @@ def card(key, look, path, reviewed, destinations, strip):
     restraint = look['restraint']['worn'] or 'Unbound'
     return (f'<article><h3 id="{slug}">{escape(look["name"])}</h3><p>{escape(look["concept"])}</p>'
             f'<p>{escape(restraint)} · {reviewed}</p>'
+            f'{f"<p>{escape(issue)}</p>" if issue else ""}'
             f'<div class="top">{images["splash"]}<div class="faces">{faces}</div></div>'
             f'<img class="strip" src="images/{overview.name}" alt="Fourteen labelled animation poses"></article>')
 
@@ -127,16 +143,19 @@ def build(destination):
                       f'<table><tr><th>Disposition</th><th>Look</th></tr>{table}</table></details>{"".join(cards)}</section>')
     draws = sum(status['requests'].values())
     reads = status['luna_receipts']
+    passes = status['results'].get('verified', 0)
+    holds = status['planned'] - passes - status['results'].get('unstarted', 0)
     meter_before, meter_after = (pilot.read(pilot.RUN / f'quota-{phase}.json') for phase in ('before', 'after'))
     if meter_before.get('resets_at') == meter_after.get('resets_at') and 'used_percent' in meter_before and 'used_percent' in meter_after:
         meter = (f'<p>Weekly subscription allowance remaining across account activity '
                  f'{100 - meter_before["used_percent"]}% → {100 - meter_after["used_percent"]}%.</p>')
     else:
-        meter = '<p>The weekly subscription snapshots do not cover one comparable window.</p>'
+        meter = '<p>Weekly subscription snapshots were unavailable or covered different windows.</p>'
     (destination / 'index.html').write_text(
         f'<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width">'
         f'<title>Shared thrall looks pilot</title><style>{STYLE}</style><h1>Shared thrall looks pilot</h1>'
-        f'<p>{draws} source requests · {reads} combined sprite reads · {status["stock"]} preserved stock sets</p>'
+        f'<p>{draws} source requests · {reads} combined sprite reads</p>'
+        f'<p>{passes} verified fresh looks · {holds} held · {status["stock"]} preserved stock sets</p>'
         f'{meter}{"".join(bodies)}</html>\n')
 
 

@@ -1,0 +1,103 @@
+{
+  "at": "2026-12-11T08:56:03.124055+00:00",
+  "planned": 8,
+  "stock": 2,
+  "requests": {
+    "splash": 8,
+    "sheet": 8
+  },
+  "luna_receipts": 6,
+  "results": {
+    "prepare": 2,
+    "read": 4,
+    "verified": 2
+  },
+  "version": 5,
+  "image_requests_including_v4_refusal": 17,
+  "no_rerolls": true,
+  "looks": {
+    "wolfkin-man/thrall-cooking-2": {
+      "stage": "prepare",
+      "issue": "work sprite touches its cell edge",
+      "sources": {
+        "splash": "3f868f8abb34b6294a0226399939bb34c1435627b6d9ed4d06b34a85a3538397",
+        "sheet": "b321c815127da9b0b9d47168d10c453b1c58308a7cbdc97cd56390b99dcbc132"
+      },
+      "combined_read": false
+    },
+    "wolfkin-man/thrall-cooking-3": {
+      "stage": "read",
+      "issue": "missing required collar and manacles",
+      "sources": {
+        "splash": "66cc1aba42be07f0f77f1f24fc0b6e92d4ed1663e5c382f2b1fa665172e0cf02",
+        "sheet": "0c50239024bfb89d0c23fa385bf2181a7b5bec55ce023f9cae1a90f3825b96fd"
+      },
+      "combined_read": true
+    },
+    "wolfkin-man/thrall-cooking-4": {
+      "stage": "verified",
+      "issue": null,
+      "sources": {
+        "splash": "e4e596530e9c295975eb65e0b94c058c519cc42f490799cfa228ea5617cf0b8f",
+        "sheet": "f16b21b342955a55ec123376d518bcb618c7edf1caa68451c3c4a8fd044cb686"
+      },
+      "combined_read": true
+    },
+    "wolfkin-man/thrall-cooking-5": {
+      "stage": "read",
+      "issue": "work frames outside relative size band",
+      "sources": {
+        "splash": "7d48af912607401ddcc0453b610ea02b377d6e18f1b67db659c9dc5877fb092d",
+        "sheet": "34dc56aa2899f27b7885a03180ba510b54fe65e36fb9ee6c7e072c3186610192"
+      },
+      "combined_read": true
+    },
+    "dragonkin-woman/thrall-magic-2": {
+      "stage": "verified",
+      "issue": null,
+      "sources": {
+        "splash": "c92f994820ede5af88a242cc7acb5384c3856589aeb27e14437eb42a57e1cf83",
+        "sheet": "918128a88723d40e52b43bfd03d3f187bd6a672bed3e456e4b72777abf1d81eb"
+      },
+      "combined_read": true
+    },
+    "dragonkin-woman/thrall-magic-3": {
+      "stage": "prepare",
+      "issue": "bottom cyan marks and undersized work B",
+      "sources": {
+        "splash": "6a8390358625945bb294c49b3aef8aaad4376d12bf180d1f8de9bf746742753f",
+        "sheet": "df5cc0a89de2f119314600586ea106fb4b8f1d4cbfda137bd56768ff2aa2783d"
+      },
+      "combined_read": false
+    },
+    "dragonkin-woman/thrall-magic-4": {
+      "stage": "read",
+      "issue": "wide attack body anchor outside allowed range",
+      "sources": {
+        "splash": "e945a1e1a294ada622c49641289de432dd78a56bf4b72503081cca86f679981e",
+        "sheet": "052cdfa722e009ab1b50f6e3950d1e9dc7d396940070ca053cf1f94cf8af2f3e"
+      },
+      "combined_read": true
+    },
+    "dragonkin-woman/thrall-magic-5": {
+      "stage": "read",
+      "issue": "wide attack strike anchor outside allowed range",
+      "sources": {
+        "splash": "f4bf86161057b3700802251841ef5a9b4edcf46e5a5d5050dd0b22b68892be74",
+        "sheet": "50c29c3759e4de982060b71b1a3912e3d495bf8e4edd42820c095d123e2278df"
+      },
+      "combined_read": true
+    }
+  },
+  "gallery": "raw/pilot-gallery-v5/index.html",
+  "gallery_manifest_sha256": "d1513e349b8898544d0603c844dd69d98fe4ad91f2b5a502473491740578b759",
+  "chatgpt_page": {
+    "url": "https://chatgpt.com/space/page_bc657da9f19c8191b1e321ccc9934961",
+    "images_uploaded": 52,
+    "body_complete": false,
+    "error": "page_limit_exceeded batch_size on whole-gallery and one-group structural insertions"
+  },
+  "runtime_installed": false,
+  "bulk_started": false,
+  "weekly_usage_delta": null
+}
