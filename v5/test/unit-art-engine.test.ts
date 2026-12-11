@@ -126,6 +126,12 @@ describe('D-1216: edits are stored as typed, no AI call', () => {
     expect(edit(s, m.id, 'bio', 'b'.repeat(700)).state.roster.mercs[0]!.backstory).toBe('b'.repeat(600));
     expect(edit(a, m.id, 'lore', '').state.roster.mercs[0]!.lore).toBeUndefined();
   });
+  it('D-1103 point 1397: the splash pose line holds 1200 letters, every other look line 600', () => {
+    const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!;
+    const a = edit(s, m.id, 'lookPose', 'p'.repeat(1300)).state, b = edit(a, m.id, 'lookClothes', 'c'.repeat(700)).state;
+    expect(b.roster.mercs[0]!.lookEdits?.pose).toBe('p'.repeat(1200));
+    expect(b.roster.mercs[0]!.lookEdits?.clothes).toBe('c'.repeat(600));
+  });
   it('D-1103 point 1002: body type from its race and gender\'s list; the trait and the stored body follow', () => {
     const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!, list = bodyTypesFor(m), other = list.find(b => b !== traitOf(m, 'build'))!;
     expect(list.length).toBeGreaterThan(1);

@@ -85,6 +85,10 @@ export const LORE_MAX = 1200; // D-1103 point 1396 (the designer: "double the si
 export const BIO_MAX = 600;
 /** D-1103 point 1083: a written-look line's length (an outfit line with its fixed bulge phrase runs long). */
 export const LOOK_MAX = 600;
+/** D-1103 point 1397 (the designer: "art splash pose should be doubled too"): the splash pose line's length, twice a look line's. */
+export const SPLASH_POSE_MAX = 1200;
+/** A written-look (or sprite pose) line's length by its key: the splash pose SPLASH_POSE_MAX, every other LOOK_MAX. */
+export const lookMax = (key: string): number => (key === 'pose' || key === 'lookPose' ? SPLASH_POSE_MAX : LOOK_MAX);
 /** D-1216: a player edit, stored as typed (no AI call; the persona and the bio are never rewritten). */
 /** D-1103 point 1002: the Body types a unit may take, its race and gender's art table's (the dealt ones), as trait names. */
 export const bodyTypesFor = (m: Pick<Merc, 'traits'>): string[] => { const g = traitOf(m, 'gender'), t = artTable(traitOf(m, 'race'), g); return t ? Object.keys(bodyWeights(t, g)).map(bodyTypeName) : []; }; // point 1342: every body type of the gender
@@ -165,7 +169,7 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
     case 'lookName': case 'lookBody': case 'lookFace': case 'lookExpression': case 'lookPersonality': case 'lookDetails': case 'lookClothes': case 'lookGear':
     case 'lookColours': case 'lookPose': case 'lookNeutral': case 'lookHappy': case 'lookSerious': case 'lookShocked': { // D-1103 points 1044, 1083: the written look, rewritten; empty: back to the drawn one
       const k = LOOK_KEY[field], e = { ...(m.lookEdits ?? {}) };
-      if (v) e[k] = v.slice(0, LOOK_MAX); else delete e[k];
+      if (v) e[k] = v.slice(0, lookMax(k)); else delete e[k];
       if (Object.keys(e).length) m.lookEdits = e; else delete m.lookEdits;
       return info(ev, v ? `${m.name}'s ${LOOK_WORD[k]} for the art saved: the next splash or sprites redraw draws it.` : `${m.name}'s ${LOOK_WORD[k]} for the art is back to the drawn one.`);
     }
@@ -248,7 +252,7 @@ export function applyLookWritten(m: Merc | undefined, edits: LookEdits, ev: Game
   if (!m) return info(ev, 'The unit is gone; its new look is not kept.');
   const poses = (Object.keys(POSE_WORD) as PoseKey[]).some(k => typeof edits[k] === 'string' && edits[k]!.trim());
   const mine = (poses ? Object.keys(POSE_WORD) : Object.keys(LOOK_WORD)) as (LookKey | PoseKey)[], e: LookEdits = {};
-  for (const k of mine) { const v = edits[k]; if (typeof v === 'string' && v.trim()) e[k] = v.trim().slice(0, LOOK_MAX); }
+  for (const k of mine) { const v = edits[k]; if (typeof v === 'string' && v.trim()) e[k] = v.trim().slice(0, lookMax(k)); }
   if (!Object.keys(e).length) return err(ev, 'The new look came back empty.');
   const kept = Object.fromEntries(Object.entries(m.lookEdits ?? {}).filter(([k]) => !(mine as string[]).includes(k)));
   m.lookEdits = { ...kept, ...e };
