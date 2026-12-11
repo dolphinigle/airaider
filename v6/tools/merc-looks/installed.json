@@ -1976,6 +1976,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/blood-magic-2"
   },
+  "easterner-man/bow-3": {
+    "base": "img/units/shared/easterner-man/bow-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 171.99743728746733,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/bow-3"
+  },
   "easterner-man/cooking-1": {
     "base": "img/units/easterner-man/cooking",
     "canvas": "stock",
@@ -4476,9 +4484,9 @@
   },
   "northerner-man/thrall-doctor-6": {
     "base": "img/units/shared/northerner-man/thrall-doctor-6",
+    "canvas": "v3",
     "cm": 186,
     "drawnCm": 186,
-    "canvas": "v3",
     "source": "E-0504:c451-mxj44y9z"
   },
   "northerner-man/throwing-3": {
@@ -5928,6 +5936,14 @@
     "drawnCm": 166.12299142201283,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/two-handed-heavy-2"
+  },
+  "orc-woman/unarmed-2": {
+    "base": "img/units/shared/orc-woman/unarmed-2",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 148.700970764828,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/unarmed-2"
   },
   "orc-woman/unorthodox-magic-3": {
     "base": "img/units/shared/orc-woman/unorthodox-magic-3",
@@ -7411,6 +7427,14 @@
     "cm": 179,
     "source": "E-0354:westerner-man/unorthodox-spirit"
   },
+  "westerner-man/spirit-nature-2": {
+    "base": "img/units/shared/westerner-man/spirit-nature-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 171.56582408784172,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/spirit-nature-2"
+  },
   "westerner-man/spirit-nature-3": {
     "base": "img/units/shared/westerner-man/spirit-nature-3",
     "canvas": "v3",
@@ -8673,6 +8697,14 @@
     "drawnCm": 169.0,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/blood-magic-3"
+  },
+  "wolfkin-woman/bow-2": {
+    "base": "img/units/shared/wolfkin-woman/bow-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 153.08075009567548,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/bow-2"
   },
   "wolfkin-woman/cooking-1": {
     "base": "img/units/wolfkin-woman/cooking",
