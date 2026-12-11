@@ -1,0 +1,44 @@
+{
+  "at": "2026-12-10T21:09:43.641783+00:00",
+  "error": null,
+  "planned": 14,
+  "offline_pass": 10,
+  "draw_claims": 10,
+  "review_claims": 8,
+  "stages": {
+    "verified": 3,
+    "assembly-hold": 3,
+    "offline-hold": 3,
+    "review-hold": 5
+  },
+  "looks": {
+    "dragonkin-woman/fae-3": "verified",
+    "easterner-woman/beast-form-2": "assembly-hold",
+    "elf-man/firearm-3": "offline-hold",
+    "elf-woman/unarmed-2": "review-hold",
+    "northerner-man/dual-wield-2": "verified",
+    "northerner-man/faith-2": "offline-hold",
+    "northerner-man/spirit-nature-3": "review-hold",
+    "northerner-man/two-handed-heavy-2": "verified",
+    "northerner-woman/faith-2": "review-hold",
+    "southerner-woman/throwing-3": "review-hold",
+    "westerner-man/beast-form-3": "offline-hold",
+    "westerner-woman/frost-magic-3": "review-hold",
+    "wolfkin-man/natural-weapons-2": "assembly-hold",
+    "wolfkin-woman/draconic-3": "assembly-hold"
+  },
+  "published": {
+    "at": "2026-12-10T20:57:36.114731+00:00",
+    "media_commit": "832b09674df5e3bc31c4a00ccf659d082e3a0899",
+    "registry_commit": "b337c5b8aa5c32052cba3f86a2491c69c6e26c26",
+    "verified": [
+      "dragonkin-woman/fae-3",
+      "northerner-man/dual-wield-2",
+      "northerner-man/two-handed-heavy-2"
+    ],
+    "newly_published": [
+      "northerner-man/two-handed-heavy-2"
+    ]
+  },
+  "pause": {}
+}
