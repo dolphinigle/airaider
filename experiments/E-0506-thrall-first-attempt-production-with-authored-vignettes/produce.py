@@ -10,8 +10,6 @@ import shutil
 import signal
 import subprocess
 import sys
-from tempfile import TemporaryDirectory
-from time import sleep
 
 sys.dont_write_bytecode = True
 SCRIPT = Path(__file__).resolve()
@@ -30,7 +28,8 @@ import checkpoint
 trial, producer = pilot.trial, pilot.producer
 digest, hashes, once, read = pilot.digest, pilot.hashes, pilot.once, pilot.read
 TOOLS = Path('v6/tools/thrall-looks')
-RUN = (HERE / 'raw/vignette-v1').resolve()
+FIRST_START = (HERE / 'raw/vignette-v1').resolve()
+RUN = (HERE / 'raw/vignette-v2').resolve()
 RUNTIME = RUN / 'runtime'
 PLAN = RUN / 'plan.json'
 PILOT = experiment('0497')
@@ -80,6 +79,18 @@ def check_unused(key):
         raise ValueError(f'{key}: existing legacy files take priority')
 
 
+def stopped_first_start():
+    terminal = FIRST_START / 'finished.json'
+    outcome = read(terminal)
+    if (not (FIRST_START / 'stop').is_file() or outcome['reason'] != 'operator stop'
+            or any(outcome['requests'].values()) or any(outcome['native'].values())
+            or outcome['combined_reads'] or outcome['stages'] != {'unstarted': 1504}
+            or any(FIRST_START.glob('*/*/claim.json'))):
+        raise ValueError('The first scheduler must finish without claiming any provider work')
+    return hashes(Path('/'), [str(FIRST_START / name) for name in
+                              ('plan.json', 'started.json', 'finished.json', 'stop')])
+
+
 def snapshot():
     python = [REPO / 'tools/art_vision.py', REPO / 'tools/fx-read.py',
               experiment('0492') / 'recovery-webp.c']
@@ -102,6 +113,7 @@ def capture():
     if digest(REVIEWED) != REVIEWED_SHA or digest(REPO / TOOLS / 'looks.json') != CATALOG_SHA:
         raise ValueError('The reviewed catalog or render index changed')
     old_keys, old_files = old_evidence()
+    old_files.update(stopped_first_start())
     catalog = read(REPO / TOOLS / 'looks.json')
     old_keys = set(old_keys)
     keys = {key for key, look in catalog.items() if look['origin'] == 'new'}
@@ -176,20 +188,27 @@ def stopped():
     return producer.STOP.is_set() or (RUN / 'stop').exists()
 
 
+def slot_timeout(_signal, _frame):
+    raise TimeoutError('Checking the shared slot stop marker')
+
+
 @contextmanager
 def image_slot():
     SLOTS.mkdir(parents=True, exist_ok=True)
-    while not stopped():
-        for number in (2, 1, 0):
-            with (SLOTS / f'slot-{number}.lock').open('a') as lock:
+    with (SLOTS / 'slot-2.lock').open('a') as lock:
+        previous = signal.signal(signal.SIGALRM, slot_timeout)
+        try:
+            while not stopped():
+                signal.setitimer(signal.ITIMER_REAL, 30)
                 try:
-                    fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-                except BlockingIOError:
+                    fcntl.flock(lock, fcntl.LOCK_EX)
+                except TimeoutError:
                     continue
-                yield number
-                return
-        sleep(0.5)
-    yield None
+                break
+        finally:
+            signal.setitimer(signal.ITIMER_REAL, 0)
+            signal.signal(signal.SIGALRM, previous)
+        yield None if stopped() else 2
 
 
 def status(plan):
