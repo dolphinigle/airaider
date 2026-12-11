@@ -20,7 +20,7 @@ SCRIPT = Path(__file__).resolve()
 CASES = SCRIPT.with_name('pilot-grounded-looks.json')
 VIEW_CHECK = SCRIPT.with_name('check-grounded-visual.py')
 SECOND = followup.RUN
-RUN = SECOND.with_name('first-attempt-pilot-v3')
+RUN = SECOND.with_name('first-attempt-pilot-v3-r2')
 PLAN = RUN / 'plan.json'
 VIEW = 'grounded-visual-v1'
 IMAGE = 'sprite-visual.png'
@@ -73,8 +73,7 @@ def freeze_review_fixtures():
     files = followup.freeze_receipt_fixtures()
     raw = pilot.HERE / 'raw'
     case_dirs = (SECOND / 'thrall/westerner-man/thrall-cooking-2', SECOND / 'thrall/catkin-woman/thrall-mining-3')
-    names = [path for directory in case_dirs
-             for path in (*sorted(directory.glob('u-*.webp')), directory / 'game-strip.jpg')]
+    names = [path for directory in case_dirs for path in sorted(directory.rglob('*')) if path.is_file()]
     names.extend(raw / 'combined-review-keyed-v1' / variant / 'sprite-review-prompt.txt'
                  for variant in ('merc-normal', 'merc-standing', 'thrall-normal', 'thrall-standing'))
     keyed = SECOND / 'merc/northerner-woman/weapon-and-shield-4'
@@ -82,12 +81,16 @@ def freeze_review_fixtures():
     names.extend(keyed / name for name in (*receipt['sources'], *receipt['sha256'], *receipt['images'],
                  'sprite-read.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt'))
     for source in names:
-        name = str(raw.relative_to(pilot.REPO) / source.resolve().relative_to(raw.resolve()))
+        try:
+            relative = source.relative_to(raw)
+        except ValueError:
+            relative = source.relative_to(raw.resolve())
+        name = str(raw.relative_to(pilot.REPO) / relative)
         target = pilot.RUNTIME / name
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
-        files[name] = digest(source)
-        if digest(target) != files[name]:
+        files[name] = digest(source.resolve())
+        if digest(target) != files[name] or digest(source.resolve()) != files[name]:
             raise ValueError(f'Frozen sprite fixture changed while copying: {name}')
     return files
 
@@ -130,7 +133,8 @@ def check_plan(expected):
 
 def check_view(work, staged):
     followup.check_response(work)
-    if (staged['visual_view'] != VIEW or 'game-strip.jpg' in staged['images']
+    if (staged['visual_view'] != VIEW or staged['image_order'][0] != IMAGE
+            or set(staged['image_order']) != set(staged['images']) or 'game-strip.jpg' in staged['images']
             or len(staged['images']) not in (5, 6)
             or digest(work / IMAGE) != staged['images'][IMAGE]
             or digest(work / LAYOUT) != staged['visual_layout_sha256']):
