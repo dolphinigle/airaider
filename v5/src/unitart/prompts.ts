@@ -55,12 +55,12 @@ const HUMAN_RACES = ['northerner', 'westerner', 'easterner', 'southerner'];
 const people = (sp: ArtSpec) => { const m = HUMAN_RACES.includes(sp.race) && /^(an? [^:,;]+?) face\b/i.exec(sp.face ?? ''); return m ? `, ${m[1]} ${sp.gender},` : ''; };
 const who = (sp: ArtSpec) => `an attractive ${sp.name.toLowerCase()}${sp.furry === true && ANTHRO[sp.race] ? `, an ${ANTHRO[sp.race]} ${sp.gender},` : people(sp)} with ${sp.body}`;
 const persona = (sp: ArtSpec) => (sp.persona ? (PERSONA_TEXT[sp.persona.toLowerCase()] ?? sp.persona.toLowerCase()) + ' archetype, ' : '');
-const subjectFull = (sp: ArtSpec) => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; wearing ${sp.clothes}; carrying ${sp.gear}; color scheme: ${colorText(sp.colors)}`;
+const subjectFull = (sp: ArtSpec, separateGear: boolean) => `${who(sp)}; ${sp.face}; ${sp.expression}; personality: ${persona(sp)}${sp.personality}; ${sp.details}; ${separateGear ? '' : `wearing ${sp.clothes}; carrying ${sp.gear}; `}color scheme: ${colorText(sp.colors)}`;
 /** D-0835: the sprite call leaves the bulge phrase out. */
 export const noBulge = (c: string) => c
   .replace(/\s*(?:whose crotch area bulges(?: out big and heavy)?|with a huge, heavy bulge at the crotch that strains the cloth|the crotch bulging out huge and heavy),\s*hiding an? (?:large|massive|very large) genital inside it, smooth and rounded, never outlining its shape,?/gi, ',')
   .replace(/,\s*,/g, ',').replace(/\s+,/g, ',').replace(/,(\s*)$/, '');
-const subjectShort = (sp: ArtSpec) => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}; wearing ${noBulge(sp.clothes)}; carrying ${sp.gear}`;
+const subjectShort = (sp: ArtSpec, separateGear: boolean) => `${who(sp)}; ${sp.face}; ${persona(sp)}${sp.personality.split(';')[0]}${separateGear ? '' : `; wearing ${noBulge(sp.clothes)}; carrying ${sp.gear}`}`;
 // a human-faced man keeps his own facial hair in every cell
 const FACIAL_HAIR = /\b(beard|moustache|mustache|stubble|goatee|sideburns)\b/i;
 const manFace = (sp: ArtSpec) => {
@@ -80,7 +80,7 @@ const hurtTears = (sp: ArtSpec) => sp.gender === 'man'
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). */
-export function splashPrompt(sp: ArtSpec, insetLayout = false): string {
+export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
   const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
   const margins = sp.posture
@@ -93,8 +93,10 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false): string {
     : insetLayout ? 'Paint the setting across the interior behind the figure and taper it to full transparency before the clear margin.'
     : 'Fill nearly the entire splash part behind the whole figure, fading to transparency at a narrow outer rim.';
   return [
-    `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a full-body splash on the left and four face portraits of the same character in a column on the right.`,
-    `Subject: ${subjectFull(sp)}. ${ADULT}`,
+    equipment ? 'Use: a full-body anime game splash and four matching portraits.'
+      : `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a full-body splash on the left and four face portraits of the same character in a column on the right.`,
+    ...(equipment ? [equipment] : []),
+    `Subject: ${subjectFull(sp, Boolean(equipment))}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
     insetLayout
       ? 'Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a fully transparent margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.'
@@ -113,15 +115,17 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false): string {
 }
 
 /** Call 2: the 14-frame sheet drawn into the template, at the stand-ins' scale (D-1214: no size number). */
-export function sheetPrompt(sp: ArtSpec, insetLayout = false): string {
+export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
   const p = sp.poses, r = p.rest, w = p.work;
   // the subject names no height (the template's stand-ins carry the scale)
-  const subject = `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
+  const subject = `Subject: ${subjectShort(sp, Boolean(equipment))}. ${equipment ? '' : 'The same character, identical design, drawn fourteen times. '}${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
   return [
     insetLayout
-      ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the approved splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear. Use the scene props named in each pose.`
+      ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the ${equipment ? '' : 'approved '}splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} ${equipment ? 'build and colors. Draw the outfit, restraints and kit listed below.' : 'build, outfit, colors and gear.'} Use the scene props named in each pose.`
       : `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input shows the splash (left of cyan) and four faces (right). Match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and worn or carried gear. Draw scene props only where the cell names them.`,
-    `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
+    equipment ? 'Use: fourteen full-body anime game sprites of one adult.'
+      : `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
+    ...(equipment ? [equipment] : []),
     subject,
     insetLayout
       ? 'Layout: 1280 by 1008, three equal rows. Copy exactly the template’s thin cyan separators between neighboring cells. The canvas perimeter is plain magenta except at separator ends. Five cells in each of the first two rows, three narrow cells and one double-width attack cell below.'

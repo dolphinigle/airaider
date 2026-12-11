@@ -118,7 +118,7 @@ function conciseSheet(spec: ArtSpec, ink: string): string {
   ].join('\n');
 }
 
-export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet: string } {
+export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: string; sheet: string }): { splash: string; sheet: string } {
   // The explicit E-0450 comparison arm remains reproducible as an archival preview.
   if (spec._offlineSheetStyle === CONCISE_SHEET_STYLE) {
     const draft = archivedSheetPrompt({ ...spec, gear: kitDescription(spec.gear) });
@@ -131,10 +131,10 @@ export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet
   const motion = kitMotion(primaryKit(spec.gear));
   const carry = motion === 'worn' ? 'wearing' : motion === 'floating' ? 'accompanied by' : 'carrying';
   const inset = spec._offlineArtLayout === INSET_LAYOUT;
-  const splash = splashPrompt(spec, inset).replace('; carrying empty hands', '; hands empty');
+  const splash = splashPrompt(spec, inset, equipment?.splash).replace('; carrying empty hands', '; hands empty');
   return {
     splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
-    sheet: sheetPrompt({ ...spec, gear }, inset)
+    sheet: sheetPrompt({ ...spec, gear }, inset, equipment?.sheet)
       .replace('; carrying empty hands', '; hands empty')
       .replace(`; carrying ${gear}`, `; ${carry} ${gear}`)
       // The shared sheet formatter turns layout boxes into cells. Preserve actual props.

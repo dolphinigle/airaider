@@ -3,7 +3,8 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSy
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { INSET_LAYOUT, layoutTemplate, offlinePrompts, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
+import { noBulge } from '../../../v5/src/unitart/prompts';
+import { INSET_LAYOUT, kitDescription, layoutTemplate, offlinePrompts, spriteKitText, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
 
 const ROWS = [
   ['idle', 'idle-b', 'leisure', 'rest', 'rest-b'],
@@ -46,6 +47,27 @@ const digest = (value: Buffer | string) => createHash('sha256').update(value).di
 const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
 const phrase = (value: string) => value.trim().replace(/[.;]+$/, '');
 const words = (value: string) => value.trim().split(/\s+/u).length;
+export const THRALL_GEAR = 'thrall-gear-v1';
+type Profile = boolean | typeof THRALL_GEAR;
+const rendererVersion = (profile: Profile) => profile === THRALL_GEAR ? THRALL_GEAR : profile ? INSET_LAYOUT : 'thrall-art-v2';
+
+function workClothes(clothes: string): string {
+  const text = phrase(clothes);
+  return /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed)\b/i.test(text) ? text : `ragged work clothes: ${text}`;
+}
+
+function equipmentFor(look: Look, sheet: boolean): string {
+  const clothes = workClothes(look.spec.clothes);
+  const gear = phrase(sheet ? spriteKitText(kitDescription(look.spec.gear)) : look.spec.gear);
+  const worn = phrase(look.restraint.worn);
+  const visibility = sheet ? 'Draw each worn piece clearly in every cell.' : 'Draw each worn piece clearly on the full figure.';
+  const work = sheet ? 'Show the working tools clearly in Work A and Work B.' : 'Show the tool used by the full-body pose clearly.';
+  return [
+    `Outfit: ${sheet ? noBulge(clothes) : clothes}.`,
+    worn ? `Restraints: ${worn}. ${visibility}` : 'Restraints: unbound.',
+    `Kit: ${gear}. ${work}`,
+  ].join('\n');
+}
 
 function restraintInCell(restraint: Look['restraint']) {
   if (restraint.weight === 'none') return 'Unbound';
@@ -62,8 +84,7 @@ function specFor(look: Look) {
     if (phrase(poses[a]) === phrase(poses[b])) throw new Error(`${look.name}: repeated ${a} and ${b}`);
   }
   const worn = phrase(restraint.worn);
-  const clothes = phrase(spec.clothes);
-  const ragged = /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed)\b/i.test(clothes) ? clothes : `ragged work clothes: ${clothes}`;
+  const ragged = workClothes(spec.clothes);
   const body = spec.body.replace(/^(.+?) adult (man|woman)(?: with |(?=,|$))/i,
     (_, shape: string) => `an adult ${look.gender}'s ${shape} build, `).replace(/,\s*,\s*/g, ', ');
   const personality = [...new Set(spec.personality.split(/\s*;\s*/).map(phrase))];
@@ -102,12 +123,15 @@ function kinSkin(look: Look) {
   return '';
 }
 
-export function render(look: Look, inset = false) {
-  const spec: OfflinePromptSpec & ReturnType<typeof specFor> = {
-    ...specFor(look), ...(inset ? { _offlineArtLayout: INSET_LAYOUT } : {}),
+export function render(look: Look, profile: Profile = false) {
+  const explicitGear = profile === THRALL_GEAR;
+  const spec: OfflinePromptSpec & ReturnType<typeof specFor> & { _offlineThrallPrompt?: typeof THRALL_GEAR } = {
+    ...specFor(look), ...(profile ? { _offlineArtLayout: INSET_LAYOUT } : {}),
+    ...(explicitGear ? { _offlineThrallPrompt: THRALL_GEAR } : {}),
   };
-  const live = offlinePrompts(spec);
-  const cue = restraintInCell(look.restraint);
+  const live = offlinePrompts(spec, explicitGear ? { splash: equipmentFor(look, false), sheet: equipmentFor(look, true) } : undefined);
+  // Heavy sets keep their per-cell parts under D-0913.
+  const cue = !explicitGear || look.restraint.weight === 'heavy' ? restraintInCell(look.restraint) : '';
   const skin = kinSkin(look);
   const prefixes = ['Top row, left to right:', 'Middle row, left to right:', 'Bottom row, left to right:'];
   const lines = live.sheet.split('\n');
@@ -123,13 +147,14 @@ export function render(look: Look, inset = false) {
         ? ' Sleeves and outer edges may rip. Her bust, hips and lower garment stay fully covered and opaque.'
         : ` Rip the top open across his chest or roughen loose straps.${spec.furry ? ` His chest keeps the same ${spec.furry === 'scales' ? 'scales' : 'fur'}.` : ''} His lower garment stays fastened and opaque.`
         : '';
-      return `${position} ${LABELS[role]}. ${pose}.${repeated ? '' : ` ${cue}.`}${hurt}`;
+      return `${position} ${LABELS[role]}. ${pose}.${cue && !repeated ? ` ${cue}.` : ''}${hurt}`;
     });
     lines[start] = [prefixes[index], ...active].join('\n');
   }
   const subject = lines.findIndex(line => line.startsWith('Subject:'));
   if (subject < 0) throw new Error('The shared sheet renderer changed its subject label');
-  const identity = 'Every sprite keeps the adult identity, prisoner rags, job piece and keepsake from the splash.';
+  const identity = explicitGear ? 'Keep the belt pouch and its keepsake from the splash.'
+    : 'Every sprite keeps the adult identity, prisoner rags, job piece and keepsake from the splash.';
   const range = look.restraint.ankles ? 'Keep steps and stances within the ankle chain’s reach.' : '';
   const ball = look.restraint.ball ? 'The iron ball remains ground-supported beside the linked ankles.' : '';
   const wrist = /wrist bar|collar-to-wrist chain|iron bracers/i.test(look.restraint.signature) ? 'Both hands work within the wrist link’s reach.' : '';
@@ -155,22 +180,22 @@ export function render(look: Look, inset = false) {
   return { spec, ...prompts };
 }
 
-function retained(id: string, directory: string, inset: boolean) {
+function retained(id: string, directory: string, profile: Profile) {
   const path = resolve(directory, MANIFEST);
   if (!existsSync(path)) return false;
   const manifest = JSON.parse(readFileSync(path, 'utf8'));
   if (manifest.id !== id || ASSETS.some(name => digest(readFileSync(resolve(directory, name))) !== manifest.sha256?.[name])) {
     throw new Error(`The saved preparation does not match ${id} in ${directory}`);
   }
-  if (inset && manifest.renderer !== INSET_LAYOUT) throw new Error('Use a fresh work directory for the inset layout');
+  if (profile && manifest.renderer !== rendererVersion(profile)) throw new Error('Use a fresh work directory for a different renderer');
   console.log(`Existing prepared inputs retained for ${id}`);
   return true;
 }
 
-export function prepare(id: string, look: Look, directory: string, inset = false) {
+export function prepare(id: string, look: Look, directory: string, profile: Profile = false) {
   if (look.origin !== 'new' || look.legacyKey) throw new Error(`Use the preserved source for stock look ${id}`);
   if (existsSync(directory) && readdirSync(directory).length) throw new Error(`Use a fresh version directory for ${id}`);
-  const { spec, splash, sheet } = render(look, inset);
+  const { spec, splash, sheet } = render(look, profile);
   const inputs = {
     'spec.json': json(spec), 'concept.json': json({ id, ...look }),
     'splash-prompt.txt': splash + '\n', 'sheet-prompt.txt': sheet + '\n', 'template.png': readFileSync(layoutTemplate(spec)),
@@ -180,7 +205,7 @@ export function prepare(id: string, look: Look, directory: string, inset = false
   try {
     for (const name of ASSETS) writeFileSync(resolve(stage, name), inputs[name]);
     const manifest = {
-      id, renderer: inset ? INSET_LAYOUT : 'thrall-art-v2',
+      id, renderer: rendererVersion(profile),
       words: { splash: words(splash), sheet: words(sheet) },
       sha256: Object.fromEntries(ASSETS.map(name => [name, digest(inputs[name])])),
     };
@@ -194,11 +219,11 @@ export function prepare(id: string, look: Look, directory: string, inset = false
 
 function main() {
   const [, , id, path, option] = process.argv;
-  if (option && option !== '--inset-layout') throw new Error(`Unknown option: ${option}`);
-  const inset = option === '--inset-layout';
-  if (!id || (!path && id !== '--audit')) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR [--inset-layout] or --audit');
+  if (option && option !== '--inset-layout' && option !== '--inset-thrall-gear') throw new Error(`Unknown option: ${option}`);
+  const profile = option === '--inset-thrall-gear' ? THRALL_GEAR : option === '--inset-layout';
+  if (!id || (!path && id !== '--audit')) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR [--inset-layout|--inset-thrall-gear] or --audit');
   const directory = path && resolve(path);
-  if (directory && retained(id, directory, inset)) return;
+  if (directory && retained(id, directory, profile)) return;
   const looks = JSON.parse(readFileSync(new URL('./looks.json', import.meta.url), 'utf8')) as Record<string, Look>;
   if (id === '--audit') {
     const counts = Object.values(looks).filter(look => look.origin === 'new').map(look => {
@@ -212,7 +237,7 @@ function main() {
   }
   const look = looks[id];
   if (!look) throw new Error(`Unknown look ID: ${id}`);
-  prepare(id, look, directory!, inset);
+  prepare(id, look, directory!, profile);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
