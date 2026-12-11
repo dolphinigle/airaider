@@ -2,6 +2,10 @@
 
 [D-1253](../../../docs/decisions/D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) gives each race, gender and top skill five shared looks. Combat classes share their looks across styles. The disposition table maps all thirty dispositions, including the Dangerous → Violent alias. [Schema](schema.md) documents the written concept, fourteen poses, restraints and stock source references. [E-0497](../../../experiments/E-0497-five-shared-thrall-concepts-and-pose-tables-with-thirty-disp/README.md) covers the table audit and pilot.
 
+## Splash concept columns
+
+The catalog stores `splash` for the character's pose and `vignette` for their surroundings. Work and combat actions appear alongside the existing personal poses. The scenery varies from a few small objects to broad painted fragments with a transparent rim. Vignette proposals on retained stock and pilot looks carry no change to their original specs, images or receipts. Build and check the catalog with `node v6/tools/thrall-looks/build-table.mjs` and `--check`; E-0501's audit exports both splash columns and retained-art status.
+
 ## Prepare and inspect
 
 Run from the repository root. Give every fresh look and its replacements separate work directories.

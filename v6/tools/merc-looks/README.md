@@ -8,6 +8,12 @@ Designer-approved playtest art can extend a style beyond its six generated optio
 
 Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin/tsx experiments/E-0473-*/build-style-table.ts`. The builder retains all six IDs and stored work choices. E-0487's tracked face corrections distinguish reused facial identities while retaining their original complexion, fur or scale colors. Specific visual affinities match eligible archetypes to suitable concepts. The current preparation renderer selects building-work motion and equipment handling from the authored kit.
 
+## Splash concept columns
+
+Each `looks.json` row has its authored splash pose in `action` and a separate `vignette` with the place and objects around the figure. Most vignettes use a painted room or outdoor fragment that reaches close to the splash edge and fades to transparency. The short `a small …` proposals use a compact setting. Optional `splashScene` metadata records a revised work or combat phase and framing posture. The preparer passes the two columns to `poses.splash` and `vignette`; the sprite cells continue to use their own pose and gear fields.
+
+All vignette descriptions are proposals for future fresh art, including stock, published, and designer-approved looks. Keep those exact source images and prepared specs. The table-only regeneration command `node v6/tools/merc-looks/build-splashes.mjs` updates the concept file without changing mappings, scheduling image requests, or replacing an export. Add `--check` to verify a deterministic rebuild. E-0501's `audit-scenes.py` builds the full table CSV and per-ID provenance report.
+
 ## Produce one new look
 
 Run from the repository root. Use a separate work directory for each look and keep native PNG sources under E-0450's shared `raw` directory.
