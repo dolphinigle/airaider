@@ -81,15 +81,19 @@ function InnResult({ s }: { s: GameState }) {
 function MarketNews({ s }: { s: GameState }) {
   const n = stallNews(s);
   if (!n.made.length && !n.opened.length) return null;
-  const row = (title: string, sub: string | null, goods: string[], testid: string) => goods.length > 0 && (
+  // D-1103 point 1391 (the designer: "the merc commenting on first time produced comment should be in the correct card (the first time
+  // produced card)"): the 'stall' comments sit under this card's First time produced row, never in the week's Base section
+  const talk = s.report ? reportSections(s.report).flatMap(x => x.talk).filter(t => t.about === 'stall') : [];
+  const row = (title: string, sub: string | null, goods: string[], testid: string, say: ReportTalk[] = []) => goods.length > 0 && (
     <div className="wr-mk-row" data-testid={testid}>
       <h3 className="wr-mk-h">🏪 {title}{sub && <span className="wr-mk-sub">{sub}</span>}</h3>
       <div className="wr-mk-goods">{goods.map(g => <span key={g} className="wr-mk-good" {...tip([cap(g), 'on sale at the Market'])}><GoodIcon good={g} /><b>{cap(g)}</b></span>)}</div>
+      {say.length > 0 && <div className="wr-talk" data-testid="market-talk">{say.map((t, j) => <Say key={`${t.unit}:${j}`} s={s} t={t} />)}</div>}
     </div>
   );
   return (
     <div className="wr-mk" data-testid="report-market">
-      {row('First time produced', '(now available in the Market)', n.made, 'market-made')}
+      {row('First time produced', '(now available in the Market)', n.made, 'market-made', talk)}
       {row('The Market now sells', null, n.opened, 'market-opened')}
     </div>
   );
@@ -437,8 +441,14 @@ function factBlocks(facts: TopicFact[]): ({ one: TopicFact } | { kind: FactKind;
   return out;
 }
 
+/** The week page's sections: the Market news is its own card (MarketNews, point 1299), its comments with it (point 1391); a section
+ *  left with nothing by that goes. */
+function weekSections(r: NonNullable<GameState['report']>) {
+  return reportSections(r).map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall'), talk: x.talk.filter(t => t.about !== 'stall'), had: x.facts.length + x.talk.length }))
+    .filter(x => x.facts.length + x.talk.length > 0 || x.had === 0);
+}
 function Sections({ s }: { s: GameState }) {
-  const secs = reportSections(s.report!).map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall') })); // point 1299: the Market news is its own card (MarketNews)
+  const secs = weekSections(s.report!);
   const first = secs.flatMap(x => x.talk)[0], fm = first ? unitById(s, first.unit) : undefined;
   useSpeakOnShow(fm, first ? faceKey((first.face as Mood | undefined) ?? TALK_MOOD[first.about ?? ''] ?? 'neutral') : null, `${s.report!.week}:${first?.unit}`); // D-0785
   if (!secs.length) return null;
@@ -635,7 +645,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
   const notes = lines.filter(l => newsIcon(l) == null);
 
   // D-1184: the pages, each with its count (the sections, the scenes, the units that gained XP); the week's page is red when a section is
-  const secs = reportSections(r), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp ?? {}).filter(x => x.got > 0 || x.leveled).length;
+  const secs = weekSections(r), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp ?? {}).filter(x => x.got > 0 || x.leveled).length;
   const pages: { key: Page; icon: string; label: string; count: number; warn?: boolean }[] = [
     { key: 'week', icon: '📜', label: 'The week', count: secs.length, warn: secs.some(x => x.warn) },
     ...(scenes || byBuilding.size ? [{ key: 'base' as Page, icon: '🏠', label: 'At the base', count: scenes || byBuilding.size }] : []),
