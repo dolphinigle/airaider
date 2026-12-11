@@ -123,9 +123,83 @@ def run(destination, followup=False):
     print(json.dumps(result, indent=2))
 
 
+REPLAY_READ = r"""
+import sys
+from pathlib import Path
+runtime, work = map(Path, sys.argv[1:])
+sys.path.insert(0, str(runtime / 'v6/tools/thrall-looks'))
+import thrall_review as thrall
+def unexpected(*args, **kwargs):
+    raise AssertionError('The saved-receipt smoke attempted a provider call')
+thrall.sprite.read_luna = unexpected
+sys.argv[1:] = ['read', str(work)]
+raise SystemExit(thrall.main())
+"""
+
+
+def check_reconciled(destination):
+    runtime = bulk.RECONCILED / 'runtime'
+    terminal = read(bulk.RECONCILED / 'finished.json')
+    with patch.object(pilot, 'RUNTIME', runtime):
+        plan, bound = bulk.prepared_pilot()
+        destination.mkdir(parents=True)
+        rows = {}
+        for key, entry in plan['looks']['thrall'].items():
+            source = bulk.RECONCILED / 'thrall' / key
+            work = destination / 'thrall' / key
+            work.mkdir(parents=True)
+            names = (*entry['source_files'], 'sprite-read.json')
+            before = hashes(source, names)
+            for name in entry['source_files']:
+                shutil.copyfile(source / name, work / name)
+            bulk.bind_native_edge_policy(work, entry['inputs'])
+            proof = pilot.command(sys.executable, runtime / pilot.tool_path('thrall') / 'thrall_review.py',
+                                  'prepare', work, capture_output=True)
+            divider = bulk.verify_native_edge_policy(work)
+            if hashes(work, entry['prepared_evidence']) != entry['prepared_evidence']:
+                raise ValueError(f'{key}: running corrected preparation changed the approval evidence')
+            shutil.copyfile(source / 'sprite-read.json', work / 'sprite-read.json')
+            stage = terminal['results']['thrall'][key]
+            expected_exit = 0 if stage == 'verified' else 65
+            code, output = bulk.producer.run_phase(work, 'saved-read-smoke',
+                                                   [sys.executable, '-c', REPLAY_READ, runtime, work])
+            if code != expected_exit or hashes(source, names) != before:
+                raise ValueError(f'{key}: stale or changed saved read: {output[-500:]}')
+            verified = pilot.verify_exports(work)['sha256'] if stage == 'verified' else {}
+            rows[key] = {'stage': stage, 'divider_pixels_removed': divider['removed_pixels'],
+                         'prepared_evidence': json.loads(proof.stdout.splitlines()[-1]), 'verified_sha256': verified,
+                         'saved_receipt_sha256': before['sprite-read.json']}
+        earlier = [read(path)['looks'] for path in
+                   (bulk.INITIAL_PILOT_PLAN, bulk.SECOND_PILOT_PLAN, bulk.PILOT_PLAN)]
+        used = {kind: set().union(*(look[kind] for look in earlier)) for kind in pilot.KINDS}
+        ledger = read(pilot.DRAIN)
+        available = {kind: [key for key in ledger[kind]['untouched_ids'] if key not in used[kind]]
+                     for kind in pilot.KINDS}
+        render = bulk.render_index()
+        if [len(available[kind]) for kind in pilot.KINDS] != [1583, 1447] or any(
+                (kind, key) not in render for kind, keys in available.items() for key in keys):
+            raise ValueError('The exact remaining list is not covered by the reviewed render indices')
+        draft = destination / 'next-preparations'
+        with patch.object(bulk.followup, 'RUN', draft), patch.object(pilot, 'RUN', draft):
+            for kind in pilot.KINDS:
+                look = available[kind][0]
+                work = draft / kind / look
+                bulk.prepare(f'{kind}/{look}', work, None, render)
+        proof = {'provider_calls': 0, 'remote_writes': 0, 'terminal_evidence': bound,
+                 'remaining': {kind: len(keys) for kind, keys in available.items()}, 'cases': rows}
+        bulk.once(destination / 'proof.json', proof)
+        print(bulk.digest(destination / 'proof.json'))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('destination', type=Path)
-    parser.add_argument('--followup', action='store_true')
+    history = parser.add_mutually_exclusive_group()
+    history.add_argument('--followup', action='store_true')
+    history.add_argument('--reconciled', action='store_true')
     args = parser.parse_args()
-    run(args.destination.resolve(), args.followup)
+    destination = args.destination.resolve()
+    if args.reconciled:
+        check_reconciled(destination)
+    else:
+        run(destination, args.followup)

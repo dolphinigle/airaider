@@ -20,22 +20,48 @@ All vignette descriptions are proposals for future fresh art, including stock, p
 
 ## Produce one new look
 
-Run from the repository root. Use a separate work directory for each look and keep native PNG sources under E-0450's shared `raw` directory.
+Run from the repository root. Use a fresh versioned work directory for each approved first attempt. The production preparation uses the inset layout and keeps the authored splash pose separate from its vignette. [D-1258](../../../docs/decisions/D-1258-fresh-offline-unit-art-uses-inset-layouts-and-one-source-bou.md) records the procedure.
 
 ```sh
-v5/node_modules/.bin/tsx v6/tools/merc-looks/prepare.ts LOOK_ID WORK_DIR
+v5/node_modules/.bin/tsx v6/tools/merc-looks/prepare.ts LOOK_ID WORK_DIR --inset-layout
 ```
 
-Give the Sol image tool the prepared painted splash prompt with transparency enabled. Save the original image as `splash.png`. For the opaque magenta sprite sheet, attach `template.png` first and the generated `splash.png` second. Give Sol the prepared sheet prompt verbatim with transparency disabled and save the native result as `sheet.png`. E-0450's `draw-pair.sh` runs this pair on the Codex subscription.
+Use the prepared prompts verbatim. Draw the painted splash with transparency enabled and retain the native `splash.png`. For the opaque magenta sprite sheet, attach `template.png` first and the exact native `splash.png` second. Retain the original `sheet.png`, prepared inputs, ordered reference hashes and both source receipts. E-0450's `draw-pair.sh` runs each source role on the Codex subscription.
+
+After the sheet is admitted and its hash matches the successful source outcome, save `native-edge-policy.json` in the same work directory. The fresh production controller writes this marker automatically. For a manual approved run with a saved outcome, the following command creates it once.
 
 ```sh
+python3 - WORK_DIR <<'PYCODE'
+from hashlib import sha256
+import json
+from pathlib import Path
+import sys
+
+work = Path(sys.argv[1])
+sheet = sha256((work / 'sheet.png').read_bytes()).hexdigest()
+outcome = json.loads((work / 'sheet-outcome.json').read_text())
+if outcome['returncode'] or outcome['sha256']['sheet.png'] != sheet:
+    raise SystemExit('The sheet must match its successful native draw receipt.')
+policy = {'policy': 'registered-divider-blend-v1', 'sheet_sha256': sheet}
+with (work / 'native-edge-policy.json').open('x') as output:
+    json.dump(policy, output, indent=2)
+    output.write('\n')
+PYCODE
+```
+
+The cutter proves local blend against the registered cyan divider and the magenta background before removing qualifying artifacts from its working raster. The report binds the marker, native sheet hash and each removal. Retain the source PNG byte for byte. Native edge, clipping, alpha and motion checks still gate the delivered art.
+
+```sh
+python3 v6/tools/merc-looks/sprite_review.py WORK_DIR --prepare-only
 python3 v6/tools/merc-looks/sprite_review.py WORK_DIR
 python3 v6/tools/merc-looks/install.py --install-look LOOK_ID WORK_DIR
 ```
 
-The cutter keys the opaque sprite sheet, fits every pose to the same game canvas scale, and checks native separators, delivered alpha, and motion. Legacy native-alpha sheets remain readable. The combined Luna medium subscription read gives the idle height landmarks, effects anchors, and delivered sprite review. The effects views label every 0–10 grid line and give the wide attack its own row. Publication holds an attack whose head, chest, ground, or primary strike anchor fails the sprite mask. The game uses the resulting `drawnCm` to show the authored height while the exact reviewed WebPs stay fixed. The publisher records splash and portrait visual review as pending. Their code integrity checks still run. Native PNGs, prepared inputs, the prompt, and the read receipt stay with the work. Resume reuses the receipt when the inputs, export bytes, preview images, and policy hashes match.
+The first command checks the native images and the exact nineteen delivery WebPs in code and prepares the combined review attachments. Resolve code holds before proceeding. The combined subscription Luna-medium request uses the larger, ungridded `sprite-visual.png` for visual findings, the idle ruler for height, and the numbered effects boards for anchor measurements. The attack uses its own cropped board with coordinates mapped back to the full canvas. The optional standing board uses each flagged pose's native ruler. The visual layout sidecar binds the exact delivered sprite hashes and review crop. The receipt binds those bytes, attachment order, prompt and response. A visual finding is either clear or holds with its recorded reason. Each version gets one combined image read. Visual review of the splash and portraits stays pending.
 
-The standing-height range is 90–110% of idle. A sole standing-height hold adds exact-crop rulers to the combined review. It clears only when the complete measured ratio interval is inside the range and every other check passes. The report retains the original height flags and the measured ratio bounds. Legacy `cut.py --vision` and `review.py` remain available for archived jobs and approved repairs. Publication verifies hashes and effects-sidecar sizes. A partial install can be retried with identical bytes.
+The standing-height range is 90–110% of idle. A sole standing-height hold clears only when the complete measured ratio interval is inside that range and every other check passes. The report retains the original size flags and measured bounds. The game uses `drawnCm` with the reviewed WebPs to show the authored height. Publish passing media before its registry row.
+
+Frozen older jobs keep their existing preparation profile, source bytes and receipt format. Resume reuses a saved read when the exact inputs, delivery assets, attachments and policy hashes match. Legacy native-alpha inputs, `cut.py --vision` and `review.py` remain available for archived jobs and approved repairs.
 
 The existing stock files stay at their existing paths. `install.py --check-stock` verifies the mapped source exports and effects sidecars. `--install-stock` also registers every passing stock row.
 
