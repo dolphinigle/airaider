@@ -8,6 +8,6 @@ Q = ("The image is a character's splash art on the left and four face portraits 
      "Answer each with yes or no and one short sentence:\n1. Behind the splash character, is there a partial background of a place (scenery, a room, props), not just the character?\n"
      "2. What place is it, in a few words?\n3. Does that background fade out or break off before the edges of the splash area, leaving grey around it (not a full rectangle filling the area)?\n"
      "4. Does anything in the splash touch the image edges or the cyan line?\n5. Do the four faces have no background scenery behind them?\n6. Is the character's whole body, head to feet, visible?")
-for k in ('a', 'b'):
+for k in (sys.argv[1:] or ['a', 'b']):
     img = Image.open(os.path.join(here, 'raw', f'{k}.png'))
     print(f'== {k}'); print(haiku([(on_grey(img), 'image/png')], Q, 'You check game art and answer plainly.')[0])

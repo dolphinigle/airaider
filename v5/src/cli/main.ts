@@ -33,7 +33,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli epithet <unit> <number>   display an earned epithet
        cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
-                                             or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookHappy, ...: the card lists them; empty undoes); no AI call
+                                             or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookVignette, lookHappy, ...: the card lists them; empty undoes); no AI call
                                              a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)
                                              a sprite pose line (poseIdle, poseHurt, poseWorkA, poseAttack, ...: the card lists them; empty undoes)
                                              its voice: speechExamples (lines split by " | "), speech, persona, and a merc's voice, greeting, barkJob, barkQuest, barkGift; empty: the stock text

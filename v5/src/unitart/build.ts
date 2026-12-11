@@ -17,6 +17,7 @@ export type ArtSpec = {
   name: string; race: string; gender: string; skill: string; furry: boolean | 'scales';
   body: string; face: string; details: string; clothes: string; gear: string; colors: [string, string][];
   persona: string; personality: string; expression: string; height_cm: number; posture?: 'kneeling' | 'crouching' | 'sitting';
+  vignette?: string; // D-1103 point 1401: the splash's partial background, where they are (the writer's, the player's to rewrite); none: the prompt's generic one
   faces: Partial<Record<Mood, string>>;
   poses: {
     splash: string; idle: string; walk?: string; windup?: string; // walk: D-1103 point 1371, the player's own walk (none: the stock step and passing)
@@ -103,7 +104,7 @@ export function build(m: ArtInput, d: Deal, a: Record<string, unknown>): { look:
     body: str(a.body), face: str(a.face), details: str(a.details), clothes, gear: gv as string,
     colors: colours.map(c => [c.name, c.hex] as [string, string]), persona: m.persona,
     personality: m.personality.map(t => t.toLowerCase()).join(', ') + '; ' + twist, expression: str(a.expression),
-    height_cm: m.heightCm, ...(posture ? { posture } : {}),
+    height_cm: m.heightCm, ...(posture ? { posture } : {}), ...(str(a.vignette) ? { vignette: str(a.vignette) } : {}),
     faces, poses: poses as ArtSpec['poses'], _kit: carried,
   });
   const lookOut: UnitLook = {

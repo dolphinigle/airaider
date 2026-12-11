@@ -4,7 +4,7 @@
 
 import type { ArtSpec } from './build';
 import { aiSkill } from '../ai/prompts/common';
-import { colourText as colorText, DEFAULT_FACES } from './edits';
+import { colourText as colorText, DEFAULT_FACES, DEFAULT_VIGNETTE } from './edits';
 
 /** Call 1: images/generations, no template. */
 export const SPLASH_SIZE = '1024x1024';
@@ -96,7 +96,8 @@ export function splashPrompt(sp: ArtSpec): string {
     STYLE,
     RENDER,
     // D-1103 point 1400 (the designer: "remove the no scenery rule"; "its fine to even draw the room they are in"; "the room is partially drawn, e.g., tokyo afterschool summoners"): a vignette, fading to transparent
-    'Vignette: behind the splash character, a partial background of where they are (the place the pose names, else a place that fits them), up to the room they are in, that fades out to transparent well before the edges of the splash part, never a full rectangle; the faces have none.',
+    // D-1103 point 1401 (the designer: "ok split it"): the written vignette when the look has one, else where the pose or the character suggests
+    `Vignette: behind the splash character, a partial background of ${(sp.vignette || DEFAULT_VIGNETTE).replace(/[.\s]+$/, '')}, large, filling most of the splash part behind the whole figure, that fades out to transparent only near the edges of the splash part, never a hard-edged rectangle; the faces have none.`, // the designer: "vignette looks good. can be even larger though"
     'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
   ].join('\n');
 }

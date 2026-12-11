@@ -32,12 +32,13 @@ const NEW: Record<LookKey, string> = {
   expression: 'a wry half-smile', personality: 'calm, dry; old sea dog', details: 'a brass earring and rope-burned hands',
   clothes: 'a salt-stained blue pea coat over a linen shirt, canvas trousers, sea boots', gear: 'a coiled rope and a brass spyglass',
   colours: 'navy, brass and salt white', pose: 'standing on planted feet at a ship rail, one hand on the spyglass at the hip',
+  vignette: 'a ship deck at dusk, a coiled hawser and a lantern on the rail', // D-1103 point 1401
   neutral: 'a patient, weathered resting face', happy: 'a broad gap-toothed laugh', serious: 'narrowed eyes against the wind', shocked: 'eyes wide, the braid flying up',
 };
 
 describe('D-1103 point 1083: every splash input is a look edit', () => {
   it('the look rows cover every line the splash reads, with an edit field each', () => {
-    expect(LOOK_ROWS.map(r => r.key)).toEqual(['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'colours', 'pose', 'neutral', 'happy', 'serious', 'shocked']);
+    expect(LOOK_ROWS.map(r => r.key)).toEqual(['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'colours', 'pose', 'vignette', 'neutral', 'happy', 'serious', 'shocked']);
     expect(LOOK_ROWS.map(r => r.field)).toContain('lookColours');
     const t = lookText(SPEC);
     expect(t).toMatchObject({ name: SPEC.name, colours: 'oxblood, brass and ash grey', pose: SPEC.poses.splash, neutral: 'a cool resting face', happy: 'a sly smile' });
@@ -81,7 +82,7 @@ describe('D-1103 point 1083: every splash input is a look edit', () => {
     for (const r of LOOK_ROWS) expect(text, r.key).toMatch(new RegExp(`^ {2}${r.label}: .+$`, 'm'));
     expect(text).toContain('  Colours: navy, brass and salt white (edited: the next splash redraw draws it)');
     expect(text).toContain('  Splash pose: standing tall on planted feet, the sabre drawn and lowered');
-    expect(text).toContain('lookName|lookBody|lookFace|lookExpression|lookPersonality|lookDetails|lookClothes|lookGear|lookColours|lookPose|lookNeutral|lookHappy|lookSerious|lookShocked|poseIdle');
+    expect(text).toContain('lookName|lookBody|lookFace|lookExpression|lookPersonality|lookDetails|lookClothes|lookGear|lookColours|lookPose|lookVignette|lookNeutral|lookHappy|lookSerious|lookShocked|poseIdle');
     expect(text).toContain('`regen m1 lookonly`');
   });
 

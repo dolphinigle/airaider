@@ -15,13 +15,15 @@ export const DEFAULT_FACES = {
   serious: 'a hard stare, the brows lowered, the jaw set',
   shocked: 'eyes wide, the mouth open in a gasp, a big sweat drop on the brow, a flush across the cheeks',
 };
+/** D-1103 point 1401: the splash's vignette when the look names none (an older look): what the splash prompt draws then. */
+export const DEFAULT_VIGNETTE = 'where they are (the place the pose names, else a place that fits them), up to the room they are in';
 const MOOD_KEYS = ['neutral', 'happy', 'serious', 'shocked'] as const;
-const PLAIN_KEYS = ['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear'] as const;
+const PLAIN_KEYS = ['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'vignette'] as const; // vignette: D-1103 point 1401
 
 /** The look lines in the card's order: each key, its edit field and its label. */
 export const LOOK_ROWS: readonly { key: LookKey; field: LookField; label: string }[] = ([
   ['name', 'Concept'], ['body', 'Body'], ['face', 'Face'], ['expression', 'Expression'], ['personality', 'Personality'], ['details', 'Details'],
-  ['clothes', 'Clothes'], ['gear', 'Gear'], ['colours', 'Colours'], ['pose', 'Splash pose'],
+  ['clothes', 'Clothes'], ['gear', 'Gear'], ['colours', 'Colours'], ['pose', 'Splash pose'], ['vignette', 'Splash vignette'],
   ['neutral', 'Calm face'], ['happy', 'Happy face'], ['serious', 'Serious face'], ['shocked', 'Shocked face'],
 ] as const).map(([key, label]) => ({ key, field: `look${key.charAt(0).toUpperCase()}${key.slice(1)}` as LookField, label }));
 
@@ -49,6 +51,7 @@ export function lookText(sp: Partial<ArtSpec> | Record<string, unknown> | undefi
   const c = colourText(s.colors); if (c) out.colours = c;
   if (typeof s.poses?.splash === 'string' && s.poses.splash.trim()) out.pose = s.poses.splash;
   if (s.body || s.poses) for (const m of MOOD_KEYS) out[m] = s.faces?.[m] || DEFAULT_FACES[m];
+  if ((s.body || s.poses) && !out.vignette) out.vignette = DEFAULT_VIGNETTE; // point 1401
   return out;
 }
 
