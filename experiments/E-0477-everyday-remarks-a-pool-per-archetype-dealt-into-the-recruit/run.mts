@@ -27,8 +27,14 @@ Spread the subjects across the set, each about as often: their chores and work a
 Vary the shape: a plain statement, a question, a complaint, a small piece of news, an aside, a thanks. Most lines open with something other than "I".
 Every line different in its words and its opening. Samples of the register (other kinds of people): "Got the fence fixed. Took all morning." / "Whoever made the porridge, thank you." / "My bunkmate snores all night." / "Somebody left the gate open again." / "My boots are falling apart."`;
 
+// D-1103 point 1386 (the designer, 2026-12-11: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled
+// dialogues. eg.., Go...ing."): an archetype whose voice breaks the register above gets its own paragraph after the rules
+const VOICE: Record<string, string> = {
+  brainwashed: "This kind of person speaks unnaturally, like someone under mind control; for them this replaces the register, length and shape rules above: flat, mechanical, very short broken phrases; three to six words; pauses inside or between words, written as an ellipsis (\"Go...ing.\", \"Yes. ...Yes.\", \"Serve... the leader.\"); a few stock phrases come back again and again (\"All is well.\", \"Happy... to serve.\", \"Yes. ...Yes.\"); no fillers, no jokes, nothing witty, clever or self-aware, no feelings explained; plain statements, an echo, a plain question. Still plain words, still no names or numbers. Samples of the register (this kind of person): \"Floor... swept. All is well.\" / \"Ate. ...Ate the soup.\" / \"Boots... clean. Good boots.\"",
+};
+
 const jobs = A.map(a => ({
-  key: a.name, system: RULES,
+  key: a.name, system: VOICE[a.name] ? `${RULES}\n\n${VOICE[a.name]}` : RULES,
   user: `The kind of person: ${a.name}${a.gender === 'man' ? ' (a man)' : a.gender === 'woman' ? ' (a woman)' : ''}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nWrite one hundred twenty lines for this kind of person.`,
   schema: obj({ lines: arr(str, N + 15, N - 15) }),
 }));

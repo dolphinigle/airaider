@@ -27,8 +27,14 @@ Each line:
 Vary the shape: a short claim, a question, a grumble, an aside to a squadmate, a nod and a few words, a feeling. Most lines open with something other than "I".
 Every line different in its words and its opening. Samples of the register (other kinds of people): sure: "Oh, this one's mine." / "Finally. My kind of job." / "Stand back. I've got it." worried: "Hm. Not my kind of job." / "Ugh. This is going to hurt." / "Don't count on me much here."`;
 
+// D-1103 point 1386 (the designer, 2026-12-11: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled
+// dialogues. eg.., Go...ing."): an archetype whose voice breaks the register above gets its own paragraph after the rules
+const VOICE: Record<string, string> = {
+  brainwashed: "This kind of person speaks unnaturally, like someone under mind control; for them this replaces the register, length and shape rules above: flat, mechanical, very short broken phrases; two to five words; pauses inside or between words, written as an ellipsis (\"Go...ing.\", \"Yes. ...Yes.\", \"Serve... the leader.\"); a few stock phrases come back again and again (\"All is well.\", \"Happy... to serve.\", \"Yes. ...Yes.\"); no fillers, no jokes, nothing witty, clever or self-aware, no feelings explained; plain statements, an echo, a plain question. Still plain words, still no names or numbers. Samples of the register (this kind of person): sure: \"Yes. ...Can do.\" / \"This... is mine. Serve.\" worried: \"Not... trained. ...Sorry.\" / \"Wrong. This is... wrong.\"",
+};
+
 const jobs = A.map(a => ({
-  key: a.name, system: RULES,
+  key: a.name, system: VOICE[a.name] ? `${RULES}\n\n${VOICE[a.name]}` : RULES,
   user: `The kind of person: ${a.name}${a.gender === 'man' ? ' (a man)' : a.gender === 'woman' ? ' (a woman)' : ''}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nWrite ${N} sure lines and ${N} worried lines for this kind of person.`,
   schema: obj({ sure: arr(str, N + 10, N - 10), worried: arr(str, N + 10, N - 10) }),
 }));

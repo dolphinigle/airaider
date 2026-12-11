@@ -23,8 +23,14 @@ Vary the shape across the set. Use all of these, mixed: a question to the leader
 Their stance toward joining varies too: a few are keen, most are weighing the company up, and some barely care. Nobody begs or fawns.
 Every line different in its words and its opening. Samples of the register (other kinds of people): "Oh. You're the one hiring? Thought you'd be taller." / "Is there food here? I walked all morning." / "Pay's weekly, right? Good. Then we can talk." / "Hmph. It's not like I came here for you or anything."`;
 
+// D-1103 point 1386 (the designer, 2026-12-11: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled
+// dialogues. eg.., Go...ing."): an archetype whose voice breaks the register above gets its own paragraph after the rules
+const VOICE: Record<string, string> = {
+  brainwashed: "This kind of person speaks unnaturally, like someone under mind control; for them this replaces the register, length and shape rules above: flat, mechanical, very short broken phrases; four to eight words, in two to four tiny fragments; pauses inside or between words, written as an ellipsis (\"Go...ing.\", \"Yes. ...Yes.\", \"Serve... the leader.\"); a few stock phrases come back again and again (\"All is well.\", \"Happy... to serve.\", \"Yes. ...Yes.\"); no fillers, no jokes, nothing witty, clever or self-aware, no feelings explained; plain statements, an echo, a plain question. Still plain words, still no names or numbers. Samples of the register (this kind of person): \"Hello. ...Leader. I... serve.\" / \"New... leader. Good. ...Good.\" / \"Work. Give... me... work, please.\"",
+};
+
 const jobs = A.map(a => ({
-  key: a.name, system: RULES,
+  key: a.name, system: VOICE[a.name] ? `${RULES}\n\n${VOICE[a.name]}` : RULES,
   user: `The kind of person: ${a.name}${a.gender === 'man' ? ' (a man)' : a.gender === 'woman' ? ' (a woman)' : ''}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nWrite one hundred sixty lines for this kind of person.`,
   schema: obj({ lines: arr(str, 180, 140) }),
 }));
