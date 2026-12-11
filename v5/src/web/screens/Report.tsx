@@ -77,7 +77,8 @@ function InnResult({ s }: { s: GameState }) {
 }
 
 /** D-1103 point 1299 (the designer: "new at market ... its tiny. should be its own card", "should be labeled as first time produced (now available
- *  in market)"): the goods first produced this week, and the goods a Market build or tier up opened, as one card of goods. */
+ *  in market)"): the goods first produced this week, and the goods a Market build or tier up opened, as one card of goods. Point 1406 (the
+ *  designer: "new goods notice should be its own separate imprtant box in the end of week screen"): a loud gold box under the week's banner. */
 function MarketNews({ s }: { s: GameState }) {
   const n = stallNews(s);
   if (!n.made.length && !n.opened.length) return null;
@@ -92,10 +93,11 @@ function MarketNews({ s }: { s: GameState }) {
     </div>
   );
   return (
-    <div className="wr-mk" data-testid="report-market">
+    <section className="wr-mk" data-testid="report-market" aria-label="New goods">
+      <span className="wr-mk-flag" aria-hidden="true">✨ New goods</span>
       {row('First time produced', '(now available in the Market)', n.made, 'market-made', talk)}
       {row('The Market now sells', null, n.opened, 'market-opened')}
-    </div>
+    </section>
   );
 }
 
@@ -692,6 +694,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
           {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={<MoraleArrow now={terrorNow - terrorD} after={terrorNow} />} tipLines={['Terror', 'the thralls\' mean']} />}
         </div>
       </div>
+      <MarketNews s={s} />
       {(goods.length > 0 || decayed) && (
         <div className="wr-ledger">
           {goods.length > 0 && <span className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
@@ -706,7 +709,6 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
         </div>
       )}
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
-      <MarketNews s={s} />
       <InnResult s={s} />
       <div className="wr-pagebar">
         <span className="wr-pages" role="tablist">{pages.map(p => (

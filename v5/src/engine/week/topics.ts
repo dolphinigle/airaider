@@ -185,9 +185,13 @@ export function reportSections(r: WeekReport): ReportSection[] {
 /** D-1180: the text UI's sections: a heading per section with its count, its facts, then "Name: line" per comment. */
 export function sectionLines(s: GameState, r: WeekReport): string[] {
   const nm = (id: string): string => allUnits(s).find(m => m.id === id)?.name ?? id;
-  return reportSections(r).flatMap(x => [
+  // D-1103 point 1406 (the designer: "new goods notice should be its own separate imprtant box in the end of week screen"): the Market
+  // news ('stall' facts and their comments) is its own block, first, as the GUI's gold box under the banner
+  const secs = reportSections(r), news = secs.flatMap(x => x.facts.filter(f => f.kind === 'stall')), said = secs.flatMap(x => x.talk.filter(t => t.about === 'stall'));
+  const head = news.length ? ['  !! ✨ NEW GOODS', ...news.map(f => `    ${f.icon} ${f.text}`), ...said.map(t => `    ${nm(t.unit)}: “${t.line}”${t.face ? ` (${t.face})` : ''}`)] : [];
+  return [...head, ...secs.map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall'), talk: x.talk.filter(t => t.about !== 'stall') })).filter(x => x.facts.length + x.talk.length > 0).flatMap(x => [
     `  ${x.warn ? '! ' : ''}${x.icon} ${x.title.toUpperCase()}${x.key ? ` (${x.key})` : ''}`,
     ...x.facts.map(f => `    ${f.tone === 'bad' ? '! ' : ''}${f.icon} ${f.text}`),
     ...x.talk.map(t => `    ${t.about === 'held' ? '! ' : ''}${nm(t.unit)}: “${t.line}”${t.face ? ` (${t.face})` : ''}`),
-  ]);
+  ])];
 }
