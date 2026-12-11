@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, hardGame, openBeds, openRooms } from './unlock-helpers';
 import { aiRequests, checkPreview, checkReply, choices, greetingOf, mercCardLine, newGame, rewardComment, step, type GameEvent, type GameState, type RunReq } from '../src/engine';
 import { advanceRun, startRun } from '../src/engine/quest';
-import { AFTER, CHECK_BEFORE, barkOf, checkLine, checkOdds, stockAfter, reportTalk, dialogueNodes, ensureDialogue, oddsWord, shortUtterance, speakNode, speakingLength, type OddsWord } from '../src/engine/quest/dialogue';
+import { AFTER, CHECK_BEFORE, bark, barkOf, checkLine, checkOdds, stockAfter, reportTalk, dialogueNodes, ensureDialogue, oddsWord, shortUtterance, speakNode, speakingLength, type OddsWord } from '../src/engine/quest/dialogue';
 import { runPrompt } from '../src/ai/prompts/run';
 import { callGroups } from '../src/ai/index';
 import { eventLine } from '../src/cli/screen';
@@ -410,6 +410,16 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     const r = step(s, { t: 'assign', unit: m.id, building: 'Infirmary', job: 1 });
     expect(r.state.base.buildings.Infirmary!.jobs[1]!.workers).toEqual([m.id]);
     expect(said(r.events).map(e => [e.unit, e.on, e.line])).toEqual([[m.id, 'gift', barkOf(s, m, 'gift')]]);
+  });
+});
+
+describe('D-1103 point 1385: a thrall barks like a merc, its voice alone', () => {
+  it('a thrall says a voice-only bark (no line, no text line); a captive says nothing', () => {
+    const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
+    bark(s, { ...m, thrall: true }, 'job', ev);
+    bark(s, { ...m, captive: true }, 'quest', ev);
+    expect(ev).toEqual([{ t: 'bark', unit: m.id, on: 'job', line: '', text: '' }]);
+    expect(eventLine(ev[0]!)).toBe('');
   });
 });
 

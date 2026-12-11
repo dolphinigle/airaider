@@ -1056,7 +1056,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if (!r.holder) tally(s, 'place'); // moving a held relic is not progress (D-0292: no reward for rotating)
       r.holder = u.id; r.given = s.week;
       info(ev, `${u.name} holds ${r.name}${was ? ` (from ${was.name})` : ''}${cur ? `; ${cur.name} goes back to the stock` : ''}. It works at once.`); // D-1103 point 1033
-      return u.thrall ? undefined : bark(s, u, 'gift', ev); // D-0626: given a relic
+      return bark(s, u, 'gift', ev); // D-0626: given a relic; a thrall too (D-1103 point 1385)
     }
     case 'takeRelic': { // D-1103 point 1327: offered wherever a held relic shows (the Relic menu's card and Who gains, the merc card)
       const r = s.roster.relics.find(x => x.id === cmd.relic), u = r ? holderOf(s, r) : undefined;

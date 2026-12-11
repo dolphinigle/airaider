@@ -157,8 +157,8 @@ export function App() {
     noteRaised(g, r.state); // FT-057 (D-1190): a build or tier waits for its room's animation on the hold
     setGame(r.state);
     const said = r.events.filter(e => e.t === 'bark').at(-1);
-    setBarkPop(said?.t === 'bark' ? { unit: said.unit, line: said.line, n: Date.now() } : null);
-    if (said?.t === 'bark') speak(r.state.roster.mercs.find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785
+    setBarkPop(said?.t === 'bark' && said.line ? { unit: said.unit, line: said.line, n: Date.now() } : null);
+    if (said?.t === 'bark') speak([...r.state.roster.mercs, ...r.state.roster.thralls].find(x => x.id === said.unit), said.on === 'gift' ? 'thanks' : said.on, true); // D-0785; a thrall too (D-1103 point 1385)
     if (r.events.some(e => e.t === 'reveal')) setPull(r.events); // the engine has revealed it all; the screen only presents it
     return r;
   }, []);

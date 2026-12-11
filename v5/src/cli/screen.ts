@@ -197,7 +197,7 @@ export async function openByName(s: GameState, name: string, go: (s: GameState, 
 /** One event as a line (empty to skip). */
 export const eventLine = (e: GameEvent): string => {
   if (e.t === 'error') return `! ${e.text}`;
-  if (e.t === 'speech' || e.t === 'bark') return `💬 ${e.text}`;
+  if (e.t === 'speech' || e.t === 'bark') return e.text ? `💬 ${e.text}` : ''; // a thrall's bark is its voice alone (D-1103 point 1385)
   return [e.text, ...itemLines(e)].join('\n');
 };
 /** The units' names by id, from each fight's start (an item line names its carrier). */

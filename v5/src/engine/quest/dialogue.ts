@@ -469,10 +469,13 @@ export function barkOf(s: Pick<GameState, 'week'>, m: Merc, on: BarkOn): string 
   const own = m.barks?.[on]?.filter(Boolean), t = tellingOf(m);
   return hashPick(`${m.id}:${s.week}:${on}`, own?.length ? own : BARK[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry'][on]);
 }
-/** D-0625, D-0626: the merc says it as the player acts (the Jobs screen, the squad picker, a relic placed); the text UI prints the line */
+/** D-0625, D-0626: the merc says it as the player acts (the Jobs screen, the squad picker, a relic placed); the text UI prints the line.
+ *  D-1103 point 1385 (the designer: "thrall voices should play same way as merc"): a thrall barks too, its voice clip only (no text
+ *  line until its own lines land: `line` and `text` empty); a captive never does. */
 export function bark(s: GameState, m: Merc | undefined, on: BarkOn, ev: GameEvent[]): void {
   const line = m ? barkOf(s, m, on) : '';
   if (m && line) ev.push({ t: 'bark', unit: m.id, on, line, text: `${m.name}: “${line}”` });
+  else if (m?.thrall) ev.push({ t: 'bark', unit: m.id, on, line: '', text: '' });
 }
 
 /** Say a node's bubbles in order; a dead speaker is replaced by a living squadmate, never a corpse; a merc speaks once a moment. */
