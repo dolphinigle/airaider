@@ -232,7 +232,7 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
     expect(v.text).toBe(`Manpower ${used} / ${limit}: 1 must idle`);
     expect(header(s)).toContain(`👥 ${used} / ${limit} manpower: 1 must idle (OVER the limit;`);
     const w = overWarning(s);
-    expect(w).toMatch(new RegExp(`^Over the manpower limit \\(${used} of ${limit}\\): only ${limit} can work, 1 must idle\\. Back within: the next Prestige rung \\(◆\\d+\\) raises the limit to [\\d.]+, or dismiss a merc \\(its card\\)\\.$`));
+    expect(w).toMatch(new RegExp(`^Over the manpower limit \\(${used} of ${limit}\\): only ${limit} can work, 1 must idle\\. Back within: (the next Prestige rung \\(◆\\d+\\)|the Prestige rung at ◆\\d+) raises the limit to [\\d.]+, or dismiss a merc \\(its card\\)\\.$`)); // D-1103 point 1365: the first +1 is on the recruit's rung, a few rungs up
     expect(weekPlan(s).warnings.find(x => x.kind === 'manpower')).toMatchObject({ text: w, n: 1, of: limit });
     expect(renderScreen(s, choices(s))).toContain(w);
     expect(manpowerWarn(s, 'merc')).toMatch(new RegExp(`^Still over the manpower limit with this hire \\(${used + 1} of ${limit}; a merc takes 1\\): only ${limit} manpower can work, 2 must idle\\. Back within: `));

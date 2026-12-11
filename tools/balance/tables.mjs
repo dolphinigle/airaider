@@ -179,7 +179,7 @@ export const BLOCKS = {
     ['A trait\'s old Morale point', `${pct(T.TRAIT_SHARE)} of the Morale to reach the merc's next level`, 'D-0298\'s ±1 / ±2 points on a level step of about 10 (D-1054): a gloomy merc lags a level\'s item, never for good'],
     ['A room relic\'s Morale', `${D.morale.roomRelicPerPoint} a slot-score point`, `${pct(T.ROOM_RELIC_SHARE)} of Lv 16's Morale for its ${T.RELIC_ANCHORS[16].star}★ anchor relic`],
     ['An unmet basic need', Object.entries(D.morale.unmet).map(([k, v]) => `${k} -${v}`).join(', '), 'a tier-1 item\'s Morale at the T1 peak (Hygiene and Clothing half); the engine scales it by the merc\'s tier-1 item (t1Wp)'],
-    ['The world level', `1 + ${m.worldPerRung} a rung, never under the squad's level`, 'the rungs of the whole game spread over the levels'],
+    ['The world level', `the table's level where the paper pays the last rung paid (${m.worldByRung.length} rungs, Lv ${m.worldByRung[0]} to ${m.worldByRung.at(-1)}), never under the squad's level`, 'D-1103 point 1380: the rungs\' landing levels'],
   ]); },
 
   tunables: () => md(['Tunable (tools/balance/tunables.mjs)', 'Value'], Object.entries(T).filter(([, v]) => typeof v !== 'function').map(([k, v]) => [`\`${k}\``, JSON.stringify(v).replace(/\|/g, '/').replace(/"/g, '').replace(/,/g, ', ').replace(/(\d\.\d{3})\d+/g, '$1')])),

@@ -1087,7 +1087,10 @@ function deriveOnce(C) {
       pr.entranceRungs = [T.TIER_START[1], T.TIER_START[2], T.TIER_START[3], HS.tiers[3].level, T.MAX_LEVEL].map(L => { const h = heldAtL(L), k = pr.rungs.findIndex(([at]) => at + 1e-9 >= h); return k < 0 ? pr.rungs.length - 1 : k; }); }
     // the walkthrough's manpower limit at each level's reach (the rungs paid by then), against the row
     pr.limitAt = LEVELS.map(L => limM(1) + sum(pr.rungs.filter((r, k) => (pr.rungPay[k] ?? Infinity) <= D.reach[L - 1] + 1e-9).map(r => r[1])));
-    pr.limitAt.forEach((x, i) => { if (x + 1e-9 < Math.round(rows[i].m)) bad('R41', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });
+    // D-1103 point 1365 (the designer: "move the +1 manpower limit to 18 from 12. the first one is wonky its fine"): the first +1 waits for
+    // the recruit's rung, so a level reached before it is paid may sit one under its row
+    const late = k => pr.recruitRung > 0 && (pr.rungs[0]?.[1] ?? 0) === 0 && (pr.rungPay[pr.recruitRung] ?? Infinity) > D.reach[k] + 1e-9 ? 1 : 0;
+    pr.limitAt.forEach((x, i) => { if (x + late(i) + 1e-9 < Math.round(rows[i].m)) bad('R41', `Lv ${i + 1}: the rungs paid by its reach give ${x} manpower, the row ${rows[i].m}`, 'RUNG_WEEKS'); });
   }
   pr.manpowerBase = Math.max(T.MANPOWER[1], T.MANPOWER_LIMIT[1] ?? 0); // D-1081: the starting limit
 
@@ -1529,7 +1532,12 @@ function deriveOnce(C) {
     injuryBill: LEVELS.map(L => { const d = weeklyDiff(L), q = quest(d, L), gold = q.budget * T.WP_TO_GOLD, star = dealtStar(injuryFees, d, gold), fee = injuryFees[(star - 1) * 2]; return { L, d, star, fee, reward: Math.round(gold), ofReward: fee / gold, ofProfit: fee / (q.win * T.WP_TO_GOLD) }; }),
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)
     forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * T.OLD_FORGE_MODS.tierStep + 3 * T.OLD_FORGE_MODS.upgrade); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
-    worldPerRung: r3((T.MAX_LEVEL - 1) / pr.rungs.length),
+    // D-1103 point 1380 (BT-026; D-0521: "the sizes are the balancer's"): the world level after k rungs paid is the table's level where the
+    // paper pays rung k (its week on the level reach, between two levels by the week), so the board follows the table however the rungs
+    // are spaced (the old even spread, (MAX_LEVEL - 1) / rungs a rung, lagged mid-game once the rungs followed the manpower steps); a rung
+    // the table never pays (T5's beyond rungs) reads MAX_LEVEL
+    worldByRung: pr.rungs.map((_, k) => { const w = pr.rungPay[k]; if (w == null || !(w < D.reach[T.MAX_LEVEL - 1])) return T.MAX_LEVEL;
+      const i = Math.max(0, D.reach.findLastIndex(x => x <= w + 1e-9)); return r2(Math.min(T.MAX_LEVEL, i + 1 + (w - D.reach[i]) / ((D.reach[i + 1] ?? Infinity) - D.reach[i]))); }),
     traitScale: mo.oldPoint,
   };
   // E-0380: from Lv 3: the Lv 1-2 rows' wages are paid by the opening's gold (counted on its gold ledger, the starting gold its lowest point;
@@ -1805,8 +1813,8 @@ function deriveOnce(C) {
     // (P.threats.raidWeeks, the week dealt counted), so the mean gap is 1 / p + (raidWeeks - 1) for a card left to its deadline: p = 1 / (18 - 3)
     const DEBT_WEEKS = T.DEBT_RAID_WEEKS, debtChance = 1 / (DEBT_WEEKS - (TH.raidWeeks - 1));
     // the pools a week: the types past their gates, the escape once captives are held (the Prison's tier), the rarer tickets at their Prestige
-    // tier (the world level from the rungs paid: P.quest worldBase + worldPerRung x rungs), Market Closed never in a halt week (3 of 12)
-    const rungFor = tier => { for (let r = 0; r < 2000; r++) if (Math.round(C.P.quest.worldBase + C.P.quest.worldPerRung * r) >= T.TIER_START[tier - 1]) return r; return 2000; };
+    // tier (the world level from the rungs paid: P.quest.worldByRung, point 1380), Market Closed never in a halt week (3 of 12)
+    const rungFor = tier => { if (T.TIER_START[tier - 1] <= C.P.quest.worldBase) return 0; const k = D.misc.worldByRung.findIndex(x => Math.round(x) >= T.TIER_START[tier - 1]); return k < 0 ? 2000 : k + 1; }; // point 1380: the engine's worldFromRungs
     const tierWeek = t => (rungFor(t) ? D.prestige.rungPay[rungFor(t) - 1] ?? Infinity : 0);
     const pool = (week, good) => { const W = good ? goodW : badW, G = good ? gateW.good : gateW.bad, out = {};
       for (const [k, w] of Object.entries(W)) { if (k === 'moodBad' || k === 'moodGood' || week < (G[k] ?? 0)) continue;

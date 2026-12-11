@@ -26,7 +26,7 @@ export { mercLine } from './screens/common';
  */
 export function header(s: GameState): string {
   const b = topBar(s), p = b.prestige, plan = s.phase === 'plan';
-  const pres = p ? `Prestige ${p.held} (${p.inUse} in use, ${p.held - p.inUse} free)${plan ? ` → ${prestigeBar(s).projected}` : ''}` : 'Prestige closed (build the Library)';
+  const pres = p ? `Prestige ${p.held} (${p.inUse} in use, ${p.held - p.inUse} free)${plan ? ` → ${prestigeBar(s).projected}` : ''}` : 'Prestige closed (build a Prestige building)';
   const grace = graceView(s); // D-1103 point 612: the Prestige grace pool, beside the Prestige held
   const goal = `next ◆${b.goal.at} (${b.goal.left} to go): ${b.goal.reward}${b.goal.prize ? ' (a prize!)' : ''}, ${manpowerWords(b.goal.manpower)} (to ${mpText(b.goal.limit)})${b.goal.next ? ` · prize at ◆${b.goal.next.at}: ${b.goal.next.reward}` : ''}`;
   const lv = levelSummary(s).ready.length, mp = manpowerView(s); // D-0813, D-0815: manpower used against the limit

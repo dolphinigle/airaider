@@ -17,10 +17,13 @@ describe('D-0363: no Prestige for a standing base', () => {
       expect(s.base.prestige.sources.buildings).toBeUndefined();
     }
   });
-  it('the starters always include a Scribe (Lore) who is not the founder, so the Library can be staffed from week 1', () => {
+  // D-1103 point 1378 (BT-027, the designer: "that "starting merc include lore skill" and "first building library" should only be for
+  // tutorial. the general sneario dont have that"): no Lore is forced; the opening's Jobs' skills (Cooking, Leadership) still are
+  it('the starters always include the opening Jobs\' skills (P.start.starterSkills) outside the founder; Lore is not forced', () => {
+    expect(P.start.starterSkills).not.toContain('Lore');
     for (let seed = 1; seed <= 40; seed++) {
       const ms = newGame({ seed }).roster.mercs;
-      expect(ms.slice(1).some(m => m.skills.Lore), `seed ${seed}`).toBe(true);
+      for (const k of P.start.starterSkills) expect(ms.slice(1).some(m => m.skills[k as keyof typeof m.skills]), `seed ${seed} ${k}`).toBe(true);
     }
   });
 });
@@ -29,9 +32,10 @@ describe('D-0367: the Prestige ladder', () => {
   it('rungs rise with held; the first is a 4★ recruit Unknown (D-1103 point 327), then consumables (D-0976) with a prize every fourth rung (D-0426 item 4)', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
-    expect(ks[0]).toMatchObject({ at: P.prestige.ladder.rungs[0]![0], kind: 'recruit', star: P.prestige.ladder.firstStar }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
+    const R = P.prestige.ladder.recruitRung; // D-1103 points 1362-1365: the 4★ recruit has its own rung (weeks 3-4), with the first +1
+    expect(ks[R]).toMatchObject({ at: P.prestige.ladder.rungs[R]![0], kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
-    expect(ks.slice(1, 9).map(r => r.kind)).toEqual(['item', 'item', 'item', 'relicUnknown', 'box', 'box', 'item', 'recruit']); // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
+    expect(ks.slice(0, 11).map(r => r.kind)).toEqual(['item', 'box', 'recruit', 'item', 'relicUnknown', 'box', 'item', 'recruit', 'item', 'item', 'box']); // D-1103 points 1358-1365: the prizes on the main rungs (+1 manpower) and the recruit's, the consumables between // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));
   });
 
@@ -46,11 +50,12 @@ describe('D-0367: the Prestige ladder', () => {
 
   it('crossing a rung pays it once: a ticket from "prestige", or a consumable (D-0976); a fall in held takes nothing back and re-crossing pays nothing', () => {
     const s = newGame({ seed: 1 });
+    // D-1103 points 1358-1365: rung 0 a consumable, rung 1 a lootbox, rung 2 the 4★ recruit's own rung
+    const box = (xs: string[]): string[] => xs.filter(l => !/, opened\.$/.test(l)); // E-0382: the 1★ box rung (D-1099 point 4) at the first Prestige pays on its own line
+    const want = rungFor(s, 0).item!;
     s.base.prestige.held = rung(0).at;
-    expect(pay(s).filter(l => !/, opened\.$/.test(l))).toHaveLength(1); // the 1★ box rung (D-1101: at the first Prestige) pays with it
-    const t = s.roster.tickets.filter(x => x.from === 'prestige' && x.kind !== 'relic').at(-1)!; // D-1178: the box rung's contents may hold a relic Unknown
-    expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
-    expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
+    expect(box(pay(s))).toHaveLength(1);
+    expect(s.inv!.stacks.map(x => x.kind)).toContain(want.kind);
     expect(rungsPaid(s)).toBe(1);
     s.base.prestige.held = 10;
     expect(pay(s)).toEqual([]);
@@ -58,14 +63,13 @@ describe('D-0367: the Prestige ladder', () => {
     s.base.prestige.held = rung(0).at;
     expect(pay(s)).toEqual([]);
     expect(s.gold).toBe(gold);
-    s.base.prestige.held = rung(1).at;
-    const want = rungFor(s, 1).item!;
-    const box = (xs: string[]): string[] => xs.filter(l => !/, opened\.$/.test(l)); // E-0382: the 1★ box rung (D-1099 point 4) sits between rungs 0 and 1
-    expect(box(pay(s))).toHaveLength(1);
-    expect(s.inv!.stacks.map(x => x.kind)).toContain(want.kind);
-    s.base.prestige.held = rung(2).at; // D-1103 point 1278: rung 2 is a potion on the re-placed table (was a lootbox, point 1149)
-    expect(box(pay(s))).toHaveLength(1);
-    expect(rungsPaid(s)).toBe(3);
+    const R = P.prestige.ladder.recruitRung;
+    s.base.prestige.held = rung(R).at;
+    expect(box(pay(s))).toHaveLength(R);
+    const t = s.roster.tickets.filter(x => x.from === 'prestige' && x.kind === 'recruit').at(-1)!;
+    expect(t).toMatchObject({ kind: 'recruit', from: 'prestige' });
+    expect(t.star).toBeGreaterThanOrEqual(3); // D-0466: computed from its leans; the rung's star is a Guaranteed lean
+    expect(rungsPaid(s)).toBe(R + 1);
   });
 
   it('one big jump pays every rung it crosses, in order', () => {

@@ -71,13 +71,14 @@ describe('D-1103 point 612: the Prestige grace pool', () => {
 
   it('held under a paid manpower rung: the limit holds on grace and falls once the pool is empty', () => {
     const s = game();
-    s.base.prestige.rungs = 1; // rung 0 paid; the starting base holds far under its Prestige
-    expect(manpowerAt(1)).toBeGreaterThan(manpowerAt(0));
+    const R = P.prestige.ladder.recruitRung; // D-1103 point 1365: the first +1 is the recruit's rung
+    s.base.prestige.rungs = R + 1; // rungs 0..R paid; the starting base holds far under their Prestige
+    expect(manpowerAt(R + 1)).toBeGreaterThan(manpowerAt(R));
     week(s, 2);
     expect(g(s)).toMatchObject({ left: 2, on: true });
-    expect(manpowerLimit(s)).toBe(manpowerAt(1));
+    expect(manpowerLimit(s)).toBe(manpowerAt(R + 1));
     week(s, 3); week(s, 4);
-    expect(manpowerLimit(s)).toBe(manpowerAt(1));
+    expect(manpowerLimit(s)).toBe(manpowerAt(R + 1));
     const ev = week(s, 5);
     expect(manpowerLimit(s)).toBe(manpowerAt(0));
     expect(ev.map(e => e.text)).toContain(`Prestige short: no grace left (0 of 3; one week back every 12 weeks): the manpower limit falls to ${manpowerAt(0)}.`);

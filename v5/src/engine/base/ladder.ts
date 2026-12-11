@@ -213,7 +213,8 @@ export function nextRung(s: GameState): RungView & { held: number; next: RungVie
   while (!r.prize && !rung(j).prize && j < k + 50) j++;
   // D-1099 point 4: a box rung before the next ladder rung is the goal shown (it adds no manpower)
   const b = boxRung(boxesPaid(s));
-  if (b && b.at < r.at) return { at: b.at, reward: b.text, left: Math.max(0, b.at - held), prize: false, manpower: 0, limit: manpowerAt(k, s), held, next: view(r) };
+  // D-1103 point 1380: its `next` is the next prize (the shown "prize at"), the ladder rung itself only when it is one (rung 0 is a sub rung since point 1365)
+  if (b && b.at < r.at) return { at: b.at, reward: b.text, left: Math.max(0, b.at - held), prize: false, manpower: 0, limit: manpowerAt(k, s), held, next: view(r.prize ? r : rungFor(s, j)) };
   return { ...view(r), held, next: r.prize ? null : view(rungFor(s, j)) };
 }
 

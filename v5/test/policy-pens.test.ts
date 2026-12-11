@@ -93,7 +93,7 @@ describe('D-0428 S5: the auto-player with the pens', () => {
   });
 
   it('trains a captive toward a request at the Training Pit: Obedience first (every request asks it at its level, D-1244)', () => {
-    const { s, caps } = pensBase([2, 3], 14); // D-0556 re-rolled the starters: on seed 11 the Trainer is the one hand home and goes to the Work Yard
+    const { s, caps } = pensBase([2, 3], 16); // D-1103 point 1378 (no forced Lore starter) re-rolled the starters: seed 14's hands go elsewhere (was 14; D-0556: on seed 11 the Trainer is the one hand home and goes to the Work Yard)
     pit(s);
     buyer(s, 'Nature', 3); // Nature: a common skill every captive holds
     s.quest.board = []; // D-1199: this week's quest settled (none), as the base screen stood before the hold opened the week

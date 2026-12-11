@@ -244,9 +244,10 @@ describe('determinism and saves', () => {
 describe('D-0464 item 6, D-0466: the starters and the Prestige prize', () => {
   it('a recruit prize promises the rung\'s star as a Guaranteed skill lean, so its computed star is at least the rung\'s', () => {
     const s = newGame({ seed: 22 });
-    s.base.prestige.held = rungAt(0);
+    const R = P.prestige.ladder.recruitRung; // D-1103 points 1362-1365: the first recruit's own rung
+    s.base.prestige.held = rungAt(R);
     claimRungs(s, []);
-    const t = s.roster.tickets.find(x => x.kind === 'recruit' && x.from === 'prestige')!, r = rungFor(s, 0); // D-1179: seed 22's next rung pays a relic Unknown at the same Prestige, so the recruit is not the last ticket
+    const t = s.roster.tickets.find(x => x.kind === 'recruit' && x.from === 'prestige')!, r = rungFor(s, R); // D-1179: seed 22's next rung pays a relic Unknown at the same Prestige, so the recruit is not the last ticket
     expect(t.from).toBe('prestige');
     expect(t.leans[0]).toMatchObject({ group: 'Skill', star: r.star, strength: 'guaranteed' });
     expect(t.star).toBeGreaterThanOrEqual(r.star);

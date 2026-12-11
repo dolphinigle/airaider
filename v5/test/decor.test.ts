@@ -3,15 +3,14 @@
 // floor's walkway (the ground's runs on over the dirt walk), moves it, or puts it back.
 import { describe, expect, it } from 'vitest';
 import { P, newGame, previewWeek, step, type GameState } from '../src/engine';
-import { claimRungs, rung, rungFor, rungReward, walkSpan } from '../src/engine/base';
+import { claimRungs, isMainRung, isRecruitRung, rung, rungFor, rungReward, walkSpan } from '../src/engine/base';
 import { DECOR } from '../src/engine/data';
 import type { Command, GameEvent } from '../src/engine/types';
 
-const prizeRung = (n: number): number => { // the n-th cycle prize rung (n from 1)
-  const c = P.prestige.ladder.cycle;
-  let k = 0;
-  for (let seen = 0; seen < n; ) { k++; if (c[(k - 1) % c.length] === 'prize') seen++; }
-  return k;
+const prizeRung = (n: number): number => { // the n-th prize rung (n from 1): a main rung, the first recruit's aside (D-1103 points 1358, 1365)
+  let k = -1;
+  for (let seen = 0; seen < n; ) { k++; if (k >= P.prestige.ladder.rungs.length) return -1; if (isMainRung(k) && !isRecruitRung(k)) seen++; }
+  return k; // -1: the ladder has fewer prize rungs
 };
 const err = (s: GameState, cmd: Command): string => step(s, cmd).events.find(e => e.t === 'error')?.text ?? '';
 function owning(...ns: number[]): GameState {
@@ -35,13 +34,14 @@ describe('decorations (D-1200)', () => {
     expect(s.base.hold.chest).toEqual([]);
   });
 
-  it('each cycle prize rung also pays the next decoration, in catalogue order; no small rung and not rung 0', () => {
+  it('each prize rung also pays the next decoration, in catalogue order; no sub rung and not the first recruit\'s', () => {
     expect(rung(0).decor).toBeUndefined();
     expect(rung(1).decor).toBeUndefined();
+    expect(rung(P.prestige.ladder.recruitRung).decor).toBeUndefined();
     expect(rung(prizeRung(1)).decor).toBe(1);
     expect(rung(prizeRung(3)).decor).toBe(3);
     expect(rungReward(rung(prizeRung(3)))).toContain('+ a decoration: Hero bust');
-    expect(rung(prizeRung(DECOR.length + 1)).decor).toBeUndefined(); // past the catalogue: the prize alone
+    const past = prizeRung(DECOR.length + 1); if (past >= 0) expect(rung(past).decor).toBeUndefined(); // past the catalogue: the prize alone (D-1103 point 1358: the ladder has fewer prize rungs than decorations)
     const s = newGame({ seed: 7 }), n = [1, 2, 3, 4, 5, 6].find(i => rungFor(s, prizeRung(i)).note)!, r = rungFor(s, prizeRung(n));
     expect(rungReward(r, true)).toBe(`${r.text} (${r.note}) + a decoration: ${DECOR[n - 1]}`); // after a gated prize's note
   });

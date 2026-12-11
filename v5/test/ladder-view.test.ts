@@ -3,13 +3,13 @@
 // `show ladder` and the manpower hints.
 import { describe, expect, it } from 'vitest';
 import { LADDER_AHEAD, MANPOWER_AHEAD, P, ladderView, limitLines, manpowerLimit, manpowerView, newGame, nextManpower, nextManpowerText, rungAt, rungFor, rungManpower, standingAt } from '../src/engine';
-import { claimRungs } from '../src/engine/base';
+import { claimRungs, isMainRung, isRecruitRung } from '../src/engine/base';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { header, renderScreen } from '../src/cli/screen';
 
 const pay = (s: GameState): string[] => claimRungs(s, [] as GameEvent[]);
 /** The first rung at or past k that adds manpower (the table, read directly). */
-const firstManpower = (k: number): number => { while (rungManpower(k) <= 0) k++; return k; };
+const firstManpower = (k: number): number => { while (rungManpower(k) <= 0 && k < P.prestige.ladder.rungs.length) k++; return k; };
 
 /** The first rung k >= 1 whose next rung adds no manpower (D-1103 point 1052 spaced the first rungs' manpower: +1 each). */
 const K = (() => { let k = 1; while (rungManpower(k + 1) !== 0 && k < 40) k++; return k; })();
@@ -18,7 +18,7 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
   it('a new game: nothing paid, the first rung next, the rungs ahead to at least LADDER_AHEAD past it, the summary line', () => {
     const s = newGame({ seed: 1 }), v = ladderView(s);
     expect(v.paid).toBe(0);
-    expect(v.rows[0]).toMatchObject({ index: 0, at: rungAt(0), state: 'next', week: null, left: rungAt(0), prize: true });
+    expect(v.rows[0]).toMatchObject({ index: 0, at: rungAt(0), state: 'next', week: null, left: rungAt(0), prize: isMainRung(0) || isRecruitRung(0) }); // D-1103 point 1365: rung 0 is a sub rung now
     expect(v.rows.slice(1).every(r => r.state === 'ahead')).toBe(true);
     expect(v.rows.length).toBeGreaterThanOrEqual(LADDER_AHEAD + 1);
     expect(v.rows.map(r => r.at)).toEqual(v.rows.map(r => rungAt(r.index)));
@@ -38,7 +38,7 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
       expect(r.limit).toBeCloseTo(P.prestige.manpower.base + Array.from({ length: r.index + 1 }, (_, k) => rungManpower(k)).reduce((a, b) => a + b, 0));
       expect(r.standing).toBe(standingAt(r.index + 1).index !== standingAt(r.index).index ? standingAt(r.index + 1).name : null);
     }
-    expect(v.rows[0]!.standing).toBe(P.prestige.standings[1]![1]); // the first rung paid makes the company "A Name in the Village"
+    expect(v.rows[P.prestige.ladder.recruitRung]!.standing).toBe(P.prestige.standings[1]![1]); // D-1103 point 1364: the first recruit's rung makes the company "Hired Swords"
   });
 
   it('paid rungs: ✓ with the week each paid and what it paid (the paid record), the next rung after them', () => {
@@ -71,8 +71,10 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
   });
 
   it('the rows reach the next rung that adds manpower even when it is more than LADDER_AHEAD rungs up', () => {
+    // D-1103 point 1358: the rungs follow the manpower steps (2 or 3 sub rungs between), so no such gap is left today; the rule stands for a ladder that has one
     let k = 0;
-    while (firstManpower(k) - k <= LADDER_AHEAD) k++;
+    while (k < P.prestige.ladder.rungs.length && firstManpower(k) - k <= LADDER_AHEAD) k++;
+    if (k >= P.prestige.ladder.rungs.length) return;
     const s = newGame({ seed: 1 });
     s.base.prestige.rungs = k;
     s.base.prestige.held = rungAt(k) - 1;
@@ -115,7 +117,8 @@ describe('text UI: `show ladder` and the Prestige screen', () => {
     expect(out).toContain(`The ladder (standing: ${v.standing})`);
     expect(out).toContain(v.summary);
     expect(out).toContain(`👥 New manpower at ◆${mp.at}: +${mp.adds}, limit ${v.limit} → ${mp.limit}`);
-    expect(out).toContain(`    ✓ ◆${rungAt(0)} 🎁 ${v.rows[0]!.reward} · 👥 +${rungManpower(0)} → limit ${v.rows[0]!.limit} · paid week 7`);
+    const R = P.prestige.ladder.recruitRung; // D-1103 point 1365: the first prize paid is the recruit's rung, with the first +1
+    expect(out).toContain(`    ✓ ◆${rungAt(R)} 🎁 ${v.rows[R]!.reward} · 👥 +${rungManpower(R)} → limit ${v.rows[R]!.limit} · paid week 7`);
     expect(out).toContain(`  ● ◆${rungAt(K)} held now · 🏅 ${v.standing}`);
     expect(out).toContain(`    ▶ ◆${rungAt(K + 1)} ${v.rows[K + 1]!.reward} · ${rungAt(K + 1) - rungAt(K)} to go`);
     expect(out).toContain(`    · ◆${mp.at} ${v.rows[mp.index]!.prize ? '🎁 ' : ''}${v.rows[mp.index]!.reward} · 👥 +${mp.adds} → limit ${mp.limit} · ${mp.left} to go`);

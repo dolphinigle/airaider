@@ -2,7 +2,7 @@
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
 import type { ReactNode } from 'react';
 import type { ScreenProps } from './props';
-import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, step, workDoes, type EventBanner, type RecipeView } from '../../engine/index';
+import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, libraryOpen, step, workDoes, type EventBanner, type RecipeView } from '../../engine/index';
 import { GoodIcon, GoodOr } from '../GoodIcon';
 import { RewardPopup } from '../RewardPopup';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
@@ -63,14 +63,14 @@ export function NamedTraits({ m }: { m: Merc }) {
   return ts.length ? <div className="chips" data-testid="named-traits">{ts.map(t => <Chip key={`${t.kind}-${t.name}`} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={cap(t.name)} tip={[cap(t.kind)]} />)}</div> : null;
 }
 
-/** D-0349: show the next step until the Library is built: the Library's icon, three words, and its Build (or the way to the base). */
+/** D-0349: show the next step until a Prestige building stands (D-1103 point 1378, BT-027: any of them, whichever fits the company;
+ *  was the Library): three words and the way to the base. */
 export function LibraryGuide({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
-  if (s.base.buildings.Library) return null;
-  const build = cs.find(c => c.cmd.t === 'build' && c.cmd.building === 'Library');
+  if (libraryOpen(s)) return null;
   const base = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'base');
   return <div className="box libguide" data-testid="library-guide"><div className="row spread">
-    <span {...tip(['Build the Library next', 'It opens Prestige and research for more rooms'])}><span className="lg-ic" aria-hidden="true">📚</span><b>Library next</b></span>
-    {build ? <ChoiceBtn c={build} send={send} kind="go">Build ▸</ChoiceBtn> : base ? <ChoiceBtn c={base} send={send}>Base ▸</ChoiceBtn> : null}
+    <span {...tip(['Build a Prestige building next', 'Any of them: pick one your mercs can staff', 'It opens Prestige and research for more rooms'])}><span className="lg-ic" aria-hidden="true">🏛️</span><b>Prestige building next</b></span>
+    {base ? <ChoiceBtn c={base} send={send}>Base ▸</ChoiceBtn> : null}
   </div></div>;
 }
 

@@ -180,8 +180,9 @@ describe('loop.md "The opening"', () => {
     expect(s.base.prestige.held).toBe(0);
     expect(buildBuy(s, 'Mess Hall')).toMatchObject({ state: 'locked', choice: null }); // closed before the Library
     s = by(s, choices(s).find(c => c.cmd.t === 'build' && (c.cmd as { building: string }).building === 'Library')!.id);
-    const scribe = s.roster.mercs.slice(1).find(m => m.skills.Lore)!; // the starters always include a Scribe who stays home (BT-001)
-    expect(scribe).toBeDefined();
+    // D-1103 point 1378 (BT-027): Lore is no longer forced on a starter; this company opens with the Library, so a starter who stays home learns it
+    const scribe = s.roster.mercs.slice(1).find(m => m.skills.Lore) ?? s.roster.mercs[1]!;
+    scribe.skills.Lore ??= { star: 1, level: 1, xp: 0 };
     s = step(s, { t: 'open', screen: 'building', id: 'Library' }).state;
     s = step(s, choices(s).find(c => c.cmd.t === 'assign' && c.cmd.unit === scribe.id)!.cmd).state;
     s = by(s, 'back');

@@ -31,7 +31,7 @@ export const P = {
     avatarTitle: 'Captain', // D-1103 point 914: the default scenario's title for the avatar (the player may rewrite it on the card)
     // D-1103 points 904, 907, 911: the founder carries the AVATAR trait (roster isAvatar): +2 Morale (P.morale.traitMorale.Avatar), no wage,
     // never dismissed, never leaves over Food or Drink. Stand-in until the creation screen (Roll or Build) replaces the founder's lean
-    starterSkills: ['Lore', 'Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter); D-0363/BT-001: Lore too, the Library's Scribe is the opening's one Prestige source once no building gives it for standing (a roster with no Scribe could earn none)
+    starterSkills: ['Cooking', 'Leadership'], // loop.md Open details (Claude, D-0309): the starters cover the opening Jobs (Mess Hall Server, Inn Recruiter). D-1103 point 1378 (BT-027; the designer: "that \"starting merc include lore skill\" and \"first building library\" should only be for tutorial. the general sneario dont have that"): no forced Lore (was D-0363/BT-001's Library Scribe); the first Prestige building is whichever fits the starters
     buildings: ['Dormitory', 'Work Yard', 'War Room'], // D-0349: built at tier 1
   },
 
@@ -511,7 +511,6 @@ export const P = {
       ] as [number, number][],
       recruitRung: 2, // balance-numbers.md "prestige": D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week 3-4
       firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
-      cycle: ['item', 'item', 'item', 'prize'] as ('item' | 'prize')[], // UNUSED since D-1103 point 1358 (the prizes are on the main rungs, base/ladder.ts isMainRung; old tests still read it). D-0976: the three small rungs pay a consumable each (was gold, goods, gold: D-0426 item 4), then a prize
       // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027, D-1178: the first relic prize is a finished relic, the later ones a
       // relic Unknown at the prize's star. A captive pays a recruit while no pens stand (D-0428)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],
@@ -845,12 +844,12 @@ export const P = {
     // and hard = 2 fights, nightmare = 3 fights."): easy 1 fight (the boss) + 1 check before it, medium 2 + 2, hard 2 + 1, nightmare 3 + 1;
     // each quest's enemyBudget (the whole quest's foe, D-0604) unchanged, split over its fights
     // E-0387 (R88, R101): the line's length moved: the fights a quest are P.foes.fights, its checks P.quest.checkCount (was length: { fights, checks })
-    // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldBase + worldPerRung × Prestige rungs paid), clamped
+    // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldByRung[rungs paid - 1], worldBase before any; D-1103 point 1380), clamped
     // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
     // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
     // the clamp is asymmetric: the easy card never sits above the squad's level)
-    worldBase: 1, // balance-numbers.md "misc": the world level = 1 + worldPerRung x rungs, never under the squad's level; was 5
-    worldPerRung: 0.192, // balance-numbers.md "misc": the game's rungs spread over its levels; was 0.194
+    worldBase: 1, // balance-numbers.md "misc": the world level before any rung is paid; then worldByRung, never under the squad's level; was 5
+    worldByRung: [2.68, 2.98, 3.2, 3.41, 3.63, 3.9, 4.14, 4.35, 4.56, 4.77, 5.02, 5.22, 5.46, 5.7, 5.94, 6.13, 6.3, 6.51, 6.71, 6.91, 7.1, 7.29, 7.48, 7.67, 7.86, 8.04, 8.21, 8.38, 8.57, 8.76, 8.95, 9.1, 9.28, 9.46, 9.64, 9.85, 10.04, 10.2, 10.36, 10.55, 10.73, 10.94, 11.12, 11.3, 11.47, 11.66, 11.85, 12.05, 12.23, 12.41, 12.6, 12.79, 12.98, 13.16, 13.35, 13.54, 13.73, 13.93, 14.1, 14.28, 14.47, 14.65, 14.85, 15.04, 15.2, 15.37, 15.55, 15.74, 15.94, 16.1, 16.25, 16.42, 16.58, 16.75, 16.94, 17.1, 17.25, 17.42, 17.59, 17.75, 17.94, 18.1, 18.25, 18.42, 18.59, 18.75, 18.93, 19.1, 19.25, 19.42, 19.58, 19.75, 19.93, 20.09, 20.25, 20.42, 20.58, 20.75, 20.92, 21, 21, 21, 21, 21] as number[], // balance-numbers.md "misc": the world level after k rungs paid, the table's level where the paper pays rung k (D-1103 point 1380); was []
     worldClampDown: 0, // balance-numbers.md "quests": the budget is read at the squad's level, never under it; was 1
     worldClampUp: 1,
     // R88 (D-1103 point 51, the designer: "drop level offset"; E-0387 build spec section 9): every card at the world level (the squad's); the

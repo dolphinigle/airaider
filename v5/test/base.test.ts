@@ -478,7 +478,9 @@ describe('Morale and Terror (B21–B26)', () => {
   });
   it('B24: unticking a good in a merc\'s access stops it consuming and scoring that good; its last Food good stays on (D-0450)', () => {
     const { s, ms } = fed();
-    expect(refused(clone(s), { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false })).toBe(false); // fruit is its other Food good (D-1103 point 1356)
+    expect(refused(clone(s), { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false })).toBe(true); // D-1103 point 1361: before the Fruit purchase vegetables is the only Food good
+    run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }); s.stock.fruit = 100;
+    expect(refused(clone(s), { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false })).toBe(false); // fruit is its other Food good
     run(s, { t: 'access', unit: ms[1]!.id, good: 'fruit', on: false });
     expect(refused(s, { t: 'access', unit: ms[1]!.id, good: 'vegetables', on: false })).toBe(true); // the last Food good
     run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
@@ -504,9 +506,10 @@ describe('Morale and Terror (B21–B26)', () => {
     for (const m of ms) expect(m.needs.Food).toBeCloseTo(itemPoints('Food', 1) * 0.5 + service, 1);
   });
   describe('D-0531, D-0927: an item with none in stock leaves the basket; the fed share is read on the stocked goods', () => {
-    /** The Mess Hall serving vegetables, fruit, meat and meal (four Food items; D-1103 point 1356: vegetables and fruit come with the Build, Meat and Meal the T2 toggles); then one consumption step with the fed shares. */
+    /** The Mess Hall serving vegetables, fruit, meat and meal (four Food items; D-1103 point 1361: vegetables come with the Build, Fruit the T1 purchase, Meat and Meal the T2 toggles); then one consumption step with the fed shares. */
     const four = (stock: Record<string, number>, items = ['Meat', 'Meal']) => {
       const { s, ms } = fed();
+      run(s, { t: 'buy', building: 'Mess Hall', node: 'toggle:Fruit' }); // D-1103 point 1361: a T1 purchase
       run(s, { t: 'buy', building: 'Mess Hall', node: 't2' });
       for (const i of items) run(s, { t: 'buy', building: 'Mess Hall', node: `toggle:${i}` });
       Object.assign(s.stock, { vegetables: 0, fruit: 0, meat: 0, meal: 0 }, stock);

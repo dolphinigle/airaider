@@ -6,7 +6,7 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ### BT-027 — The first Prestige building is the player's choice, not always the Library (2026-12-10)
 
-**Priority:** tomorrow, with BT-026 · **Status:** open
+**Priority:** tomorrow, with BT-026 · **Status:** engine done 2026-12-11 (D-1103 point 1378); the paper's opening waits on the T1 walkthrough rebuild
 
 The designer, verbatim: "the initial building should not always be library, any prestige building can be bought without prestige now so all are fine, players are encouraged to choose whichever fits their merc. tutorial will be library but yea thats for v6". Since D-1103 point 1289 a Prestige building's research and build hold no Prestige, so any of them can open the game. To do:
 - Drop the Library-first assumptions: `firstPrestigeText` ("build a Prestige building first (the Library)", base/actions.ts) names no building; `P.base.starterSkills` keeps Lore only for the Library's Scribe (D-0363/BT-001): the starters should cover whichever Prestige building fits them, or the roster's skills say which fits.
@@ -20,15 +20,15 @@ The designer, verbatim: "the initial building should not always be library, any 
 ### BT-026 — Test and tune the new Prestige ladder (2026-12-10, D-1103 points 1358-1359)
 
 Built on paper only (the designer: "just paper balance it, no need for tests etc to save tokens. you can add a todo (among others) after token reset tmr to test it adjust etc, i just wanna play now"). After the token reset:
-- Run the suite and fix what the ladder broke: `test/ladder-rewards.test.ts` and `test/decor.test.ts` read the old `cycle` (now unused, kept for them); drop `P.prestige.ladder.cycle` once they read `isMainRung`.
-- `rules.mjs` R41/R87 still describe the time-based rungs and the cycle; re-word them to the principles (prestige.md "The ladder's principles") and check them.
+- ~~Run the suite and fix what the ladder broke: ladder-rewards and decor read the old `cycle`~~ done 2026-12-11 (point 1380): they read `isMainRung`, `cycle` is gone.
+- ~~R41/R87 re-worded to the principles~~ done 2026-12-11 (point 1380); the five new tunables are listed in balance.md.
 - The ladder's total rewards fell from 115 (65,115 g) to 91 (50,021 g), and boxes from 32 to 22 (99 rungs, was 155). Check that the outside bonus still feels right.
-- Late pacing: a rung every 13 weeks at Lv 20 (Lv 3: every 1-2 weeks). `quest.worldPerRung` (0.202) assumes rungs spread evenly over levels; with the new spacing the world level lags the table mid-game (rung 24 ≈ world 5.8 at Lv 8). Re-derive it from the rungs' landing levels.
-- The 4★ sub-rung boxes are worth 37-49 gold (the Skill XP they replaced): too small for 4★. Re-size them from the landing level's week.
+- Late pacing: a rung every 13 weeks at Lv 20 (Lv 3: every 1-2 weeks). ~~`quest.worldPerRung` re-derived~~ done 2026-12-11 (point 1380): `quest.worldByRung`, the rungs' landing levels (rung 24: world 7.9 at Lv 8).
+- The 4★ sub-rung boxes are worth 37-49 gold: points 1149/1152 set them "worth the item" (the 1★ Skill XP they replaced), so resizing them is a ruling: ask the designer (e.g. worth a week of progress where they land, as R78's prize boxes).
 - Ask the designer: are the three added standing names fine, and is "the middle +1 manpower on a minor rung" read right (a +1 with a prize, no title change)?
-- The Mess Hall's Fruit is a T1 purchase now (point 1361): re-derive on paper (the walkthrough buys it; Lv 2's Morale 3 was the two Food goods) and fix `test/rations.test.ts` (it reads fruit as a Build ration), `auto-level`/`report-xp` tests that stock fruit without the toggle.
-- `test/report-xp.test.ts` fails 5 (seen 2026-12-11): its standings expect the old names by rung ("Hired Swords" now first, points 1364-1365) and its Lv 2 Morale stocks fruit without the Mess Hall's Fruit purchase (point 1361).
-- `test/event-screens.test.ts` (Market Closed, open) fails 1 (seen 2026-12-11): it expects 'LOCKED Food and Drink T2' on the stall; check whether the fruit purchase (point 1361) moved it.
+- The Mess Hall's Fruit is a T1 purchase now (point 1361): ~~the tests~~ fixed 2026-12-11 (point 1380); still to re-derive on paper with the T1 walkthrough rebuild (the walkthrough buys it; Lv 2's Morale 3 was the two Food goods).
+- ~~`test/report-xp.test.ts` fails 5~~ fixed 2026-12-11 (point 1380).
+- ~~`test/event-screens.test.ts` fails 1~~ passes in the full suite 2026-12-11.
 - Then a fresh audit of the mechanisms (memory rule 13).
 
 ### BT-025 — The starting goods, after every Food item draws a full portion (2026-12-10, D-1103 points 1356-1357)

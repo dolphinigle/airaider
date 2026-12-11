@@ -50,10 +50,10 @@ const madeHint = (name: string): string => { const t = recipeText(nodeRecipes(na
 const buyLabel = (b: BuildingState, n: NodeDef, copies: number): string => { const t = recipeText(nodeRecipes(b.name, n)); return `${nodeLabel(b, n, copies)}${t ? ` ${t}` : ''}`; };
 
 /** D-1103 point 557 (D-1136): research and Prestige purchases open once ANY Prestige building stands (D-0300, D-0307: unstaffed, any tier;
- *  was the Library only). The name stays: the default company's first Prestige building is the Library (START_RESEARCH). */
+ *  was the Library only). The name stays. D-1103 point 1378 (BT-027): any Prestige building may come first, whichever fits the starters. */
 export const libraryOpen = (s: GameState): boolean => Object.keys(s.base.buildings).some(isPrestigeBuilding);
-/** The words for a shut research: the first Prestige building the company owns (the default company's Library). */
-export const firstPrestigeText = 'build a Prestige building first (the Library)';
+/** The words for a shut research: the first Prestige building the company owns (any, D-1103 point 1378). */
+export const firstPrestigeText = 'build a Prestige building first';
 
 /** The research tree's buildings in data order (the build menu's order and the rs<n> numbering). */
 const RESEARCH_ORDER = RESEARCH.sections.flatMap(sec => sec.nodes.map(n => n.id));
@@ -739,7 +739,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       return;
     }
     case 'research': {
-      if (!libraryOpen(s)) return err(ev, 'Research opens once a Prestige building stands (the Library).'); // D-0300, D-0307, D-1136
+      if (!libraryOpen(s)) return err(ev, 'Research opens once a Prestige building stands.'); // D-0300, D-0307, D-1136
       return err(ev, `${cmd.building}: build it from the build menu (its Prestige and its build in one purchase).`); // D-1192
     }
     case 'buy': {

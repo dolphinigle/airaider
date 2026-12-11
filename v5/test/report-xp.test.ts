@@ -24,6 +24,9 @@ function planAt(week: number): GameState {
   return s;
 }
 
+/** D-1103 points 1358, 1364: the rungs paid at a standing change (the third standing, after Nobodies and Hired Swords) */
+const NEW = P.prestige.standings[2]![0];
+
 describe('report XP (D-0540)', () => {
   const s0 = planAt(3);
   const resolve = (s: GameState): GameState => { resolveWeek(s, [], []); return s; };
@@ -56,7 +59,7 @@ describe('report XP (D-0540)', () => {
     const r1 = resolve(clone(s0)).report!.notes!, r2 = resolve(clone(s0)).report!.notes!;
     expect(r1).toEqual(r2);
     expect(r1.length).toBeLessThanOrEqual(P.ai.reportMax);
-    expect(new Set(r1.map(n => n.unit)).size).toBe(Math.min(s0.roster.mercs.length, P.ai.reportMax)); // the first pass: each merc's most notable note
+    expect(new Set(r1.map(n => n.unit)).size).toBeGreaterThanOrEqual(Math.min(s0.roster.mercs.length, (P.ai.reportSpeakers as number[])[0]!)); // pickNotes: two always, a third only above the plain weeks (the designer's undoing of D-1180's per-section pick); the fixture's third merc had a plain week (D-1103 point 1361's Fruit purchase moved the auto-player's week)
     for (const c of r1) { expect(c.line.length).toBeGreaterThan(0); expect(c.why).not.toMatch(/\d/); expect(c.topic).toBeDefined(); }
     expect(new Set(r1.map(n => n.line)).size).toBe(r1.length);
     expect(new Set(r1.map(n => `${n.topic}:${n.unit}`)).size).toBe(r1.length);
@@ -243,7 +246,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     resolveWeek(s, [], []);
     while (s.roster.mercs.length < 16) s.roster.mercs.push({ ...clone(s.roster.mercs[0]!), id: `mx${s.roster.mercs.length}`, name: `Extra ${s.roster.mercs.length}` });
     for (const m of s.roster.mercs) m.joined = s.report!.week; // sixteen newcomers: The company has more mercs than room
-    s.base.prestige.rungs = 6;
+    s.base.prestige.rungs = NEW;
     const notes = weekNotes(s, s.report!, [], [{ t: 'prestige', held: 0, inUse: 0, milestone: true, text: '' }]);
     const at = (n: (typeof notes)[number]): number => TOPICS.findIndex(t => t.topic === n.topic);
     expect(notes.map(at)).toEqual([...notes.map(at)].sort((a, b) => a - b));
@@ -261,7 +264,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     const r = s.report!, [a, b] = s.roster.mercs as [Merc, Merc];
     r.xp = { ...r.xp, [a.id]: { ...r.xp![a.id]!, leveled: { from: a.level - 1, to: a.level } }, [b.id]: { ...r.xp![b.id]!, did: 'idle' } };
     r.skillUps = [{ unit: a.id, skill: 'Melee', from: 2, to: 3 }];
-    s.base.prestige.rungs = 6; r.rungs = [{ at: 120, reward: 'a 2★ box', prize: false, kind: 'box', star: 2, limit: 7 }];
+    s.base.prestige.rungs = NEW; r.rungs = [{ at: 120, reward: 'a 2★ box', prize: false, kind: 'box', star: 2, limit: 7 }];
     const t = weekTopics(s, r, [], [{ t: 'prestige', held: 120, inUse: 0, milestone: true, text: '', rung: r.rungs[0]! }]);
     expect(t.level![0]!.text).toMatch(new RegExp(`^${a.name}: Lv ${a.level - 1} → ${a.level} \\(Melee 2 → 3\\)`));
     expect(t.skill).toEqual([{ icon: '⤒', unit: a.id, skill: 'Melee', tone: 'good', text: `${a.name}: Melee 2 → 3`, kind: 'skill', parts: [{ skill: 'Melee', from: 2, to: 3 }] }]);
@@ -273,7 +276,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(t.prestige![0]!.parts).toContainEqual({ icon: '👥', n: '7' });
     expect(t.prestige![1]).toMatchObject({ kind: 'next' });
     for (const f of Object.values(t).flat()) expect(f.kind, f.text).toBeTruthy();
-    expect(t.prestige![0]!.text).toBe(`◆ 120 reached: a new standing, ${standingAt(6).name}; the manpower limit rises to 7; reward: a 2★ box`);
+    expect(t.prestige![0]!.text).toBe(`◆ 120 reached: a new standing, ${standingAt(NEW).name}; the manpower limit rises to 7; reward: a 2★ box`);
     expect(t.prestige![1]!.text).toMatch(/^Next: ◆ \d+, /);
     r.topics = t; s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
@@ -327,16 +330,16 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
   });
   it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of (D-0782; D-1103 point 1184: a step inside one is not), a section\'s room at most (D-1180)', () => {
     expect(standingAt(0)).toMatchObject({ name: 'Nobodies', index: 0, height: 'one of the lowest' });
-    expect(standingAt(6).name).toBe('Talk of the Town');
-    expect(standingAt(100)).toMatchObject({ name: 'Living Legends', height: 'among the highest' });
+    expect(standingAt(NEW).name).toBe('A Name in the Village'); // D-1103 points 1358, 1364: Hired Swords at the recruit's rung, then this
+    expect(standingAt(100)).toMatchObject({ name: 'Legends of the Age', height: 'among the highest' });
     const s = plainWeek();
     while (s.roster.mercs.length < 7) s.roster.mercs.push({ ...clone(s.roster.mercs[0]!), id: `mx${s.roster.mercs.length}` });
-    s.base.prestige.rungs = 6;
+    s.base.prestige.rungs = NEW;
     const rung = { t: 'prestige' as const, held: 0, inUse: 0, milestone: true as const, text: '' };
     s.report!.notes = kinds(s, [rung]);
     const big = s.report!.notes.filter(n => n.kind === 'rung');
     expect(big.length).toBe(Math.min(P.ai.bigSpeakers, P.ai.reportMax));
-    expect(big[0]!.why).toBe(`saw the company rise to a new standing, ${standingAt(6).name}, ${standingAt(6).height}`);
+    expect(big[0]!.why).toBe(`saw the company rise to a new standing, ${standingAt(NEW).name}, ${standingAt(NEW).height}`);
     expect(s.report!.notes.length).toBeLessThanOrEqual(P.ai.reportMax);
     expect(new Set(big.map(n => n.unit)).size).toBe(big.length);
     s.ai.requests = []; reportRequest(s);

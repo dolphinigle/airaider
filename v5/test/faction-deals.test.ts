@@ -242,8 +242,9 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1103 point 1276 (medium's odds 44.5 / 44.5 / 10 / 1, adding to 100): the kinds moved again
     // D-1103 point 1334 (the paper re-applied after point 1310: the ticket weights refitted 1.54 / 0.295 / 6.63 / 1.16): the kinds moved again
     // D-1103 points 1348-1355 (the paper re-derived and applied: the ticket weights refitted 2.19 / 0.423 / 10.3 / 1.24, the goods one size): the kinds moved again
-    expect(kinds).toEqual({ box: 22, favour: 40, goods: 42, 'raise:best': 3, 'raise:specific': 2, 'raise:volatile': 1, recruit: 25, relic: 77,
-      'skillXp:generic': 8, 'skillXp:random': 24, 'skillXp:specific': 15 });
+    // D-1103 points 1378, 1380 (no forced Lore starter; the world level from the rungs' landing levels): the dice moved again
+    expect(kinds).toEqual({ box: 21, favour: 40, goods: 41, 'raise:best': 2, 'raise:specific': 2, recruit: 27, relic: 79,
+      'skillXp:generic': 9, 'skillXp:random': 23, 'skillXp:specific': 16 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;

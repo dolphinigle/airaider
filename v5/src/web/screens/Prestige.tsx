@@ -172,11 +172,11 @@ export function Prestige({ s, cs, send }: ScreenProps) {
         </div>
       </Panel>
       <div className="pr-tiles" data-testid="prestige-sources">
-        {!pb.open && !s.base.buildings.Library && (
-          <span className="pr-tile locked" data-testid="prestige-source" tabIndex={0} {...tip(['Library', 'Build to earn ◆', 'it puts Prestige to use'])}>
+        {!pb.open && ( // D-1103 point 1378 (BT-027): any Prestige building opens it, not the Library alone
+          <span className="pr-tile locked" data-testid="prestige-source" tabIndex={0} {...tip(['A Prestige building', 'Build any one to earn ◆', 'it puts Prestige to use'])}>
             <TileArt name="Library" tier={1} locked />
-            <span className="pr-plaque">Library</span>
-            <span className="pr-lockline"><Badge kind="lock" tip={['Build the Library']} /> Build to earn {P_ICON}</span>
+            <span className="pr-plaque">Prestige building</span>
+            <span className="pr-lockline"><Badge kind="lock" tip={['Build any Prestige building']} /> Build to earn {P_ICON}</span>
           </span>
         )}
         {sources.map(x => <SourceTile key={x.name} s={s} x={x} cs={cs} send={send} />)}

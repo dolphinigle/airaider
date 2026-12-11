@@ -13,6 +13,7 @@ function food(): GameState {
   const s: GameState = { ...newGame({ seed: 5 }), screen: { name: 'needs', id: 'Food', from: 'base' } };
   const b = makeBuilding('Mess Hall'), t2 = treeOf('Mess Hall').find(n => n.kind === 'tier' && n.tier === 2)!;
   b.nodes[t2.id] = 1; b.nodes[needItems('Food').find(i => i.label === 'Meat')!.node!] = 1; b.tier = 2;
+  b.nodes[needItems('Food').find(i => i.label === 'Fruit')!.node!] = 1; // D-1103 point 1361: Fruit is a T1 purchase
   b.jobs[0]!.workers = [s.roster.mercs[0]!.id];
   s.base.buildings['Mess Hall'] = b;
   return s;

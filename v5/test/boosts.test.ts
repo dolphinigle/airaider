@@ -119,7 +119,7 @@ describe('D-1018 (amends D-0453, D-0549): a production good\'s gold levels, +10%
     const s = newGame({ seed: 2 });
     s.phase = 'plan';
     s.gold = 1e5;
-    expect(boostView(s).every(v => v.blocked === 'build a Prestige building first (the Library)')).toBe(true); // D-1136 (D-1103 point 557): any Prestige building opens it
+    expect(boostView(s).every(v => v.blocked === 'build a Prestige building first')).toBe(true); // D-1136 (D-1103 point 557): any Prestige building opens it
     expect(allBuys(s).some(c => c.cmd.t === 'boost')).toBe(false);
     run(s, { t: 'build', building: 'Library' });
     s.base.prestige.held = 100;
@@ -323,7 +323,7 @@ describe('the text UI\'s build menu and upgrade screens (research-screen.md "Tex
   it('before the Library: the build menu offers the Library and gates the rest on it; a card lists only its place buys and points to its upgrades', () => {
     const shut = show(research(newGame({ seed: 1 })));
     expect(shut).toMatch(/^ {4}\[\^\] Library .+ \[bd\d+\] \[rs\d+\]$/m);
-    expect(shut).toMatch(/└ \[#\] Mess Hall · build a Prestige building first \(the Library\) \[rs\d+\]/);
+    expect(shut).toMatch(/└ \[#\] Mess Hall · build a Prestige building first \[rs\d+\]/); // D-1103 point 1378: any Prestige building
     const s = late();
     const card = { ...s, screen: { name: 'building' as const, id: 'Work Yard', from: 'base' as const } };
     // the designer, 2026-11-20 ("buy a room directly from dormitory", "same with job slots"): a card lists its place buys only; the rest are on its own screen

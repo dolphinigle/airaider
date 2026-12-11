@@ -301,12 +301,14 @@ export function checkRules(D, C, ops) {
     if (row(T.MAX_LEVEL).m > cap) bad('R121', `the company's ${row(T.MAX_LEVEL).m} manpower is past the top band's ${cap} beds`, 'base.housing'); }
   // R78: the ladder's prizes: two recruits, later recruit prizes boxes worth a week of progress where they land
   if (lo.ladder.rec !== C.P.prestige.ladder.recruitTickets || lo.boxes.some(b => b.worth !== Math.round(row(b.L).progress * T.WP_TO_GOLD))) bad('R78', `the ladder deals ${lo.ladder.rec} recruits, or a box rung is not a week of progress`, 'the ladder');
-  // R87 (D-1103 points 3, 333): the ladder's reward table covers every consumable rung, once each; 18 potions (two of each star); one
-  // Raise any skill of each star 2★ to 5★ and one Raise attack skill 2½★ to 5★, each best one before its star's any one
-  { const L = C.P.prestige.ladder, c = L.cycle, t = L.rewards ?? [], cons = L.rungs.map((_, k) => k).filter(k => k > 0 && c[(k - 1) % c.length] === 'item');
+  // R87 (D-1103 points 3, 333; points 1358-1362, prestige.md "The ladder's principles"): the ladder's reward table covers every consumable
+  // rung (a sub rung: no +1 manpower, not the first recruit's) once each, and its big extras (a raise, a rare copy; point 1360) sit on main
+  // rungs only, never the recruit's; 18 potions (two of each star); one Raise any skill of each star 2★ to 5★ and one Raise attack skill
+  // 2½★ to 5★, each best one before its star's any one
+  { const L = C.P.prestige.ladder, t = L.rewards ?? [], main = k => k === L.recruitRung || (L.rungs[k]?.[1] ?? 0) > 0, cons = L.rungs.map((_, k) => k).filter(k => !main(k));
     const of = re => t.filter(x => re.test(x[1])), st = x => Number(x[1].split(':').at(-1)), heal = of(/^item:heal:/).map(st), any = of(/^item:raise:generic:/), best = of(/^item:raise:best:/);
-    if (!eqJ(t.map(x => x[0]), cons) || !eqJ(heal, [1, 1, 1.5, 1.5, 2, 2, 2.5, 2.5, 3, 3, 3.5, 3.5, 4, 4, 4.5, 4.5, 5, 5]) || !eqJ(any.map(st), [2, 2.5, 3, 3.5, 4, 4.5, 5]) || !eqJ(best.map(st), [2.5, 3, 3.5, 4, 4.5, 5])
-      || best.some(b => b[0] >= any.find(a => st(a) === st(b))[0])) bad('R87', `the ladder's reward table (${t.length} rows for ${cons.length} consumable rungs)`, 'the ladder'); }
+    if (!eqJ(t.filter(x => !main(x[0])).map(x => x[0]), cons) || t.some(x => x[0] === L.recruitRung || x[0] >= L.rungs.length) || !eqJ(heal, [1, 1, 1.5, 1.5, 2, 2, 2.5, 2.5, 3, 3, 3.5, 3.5, 4, 4, 4.5, 4.5, 5, 5]) || !eqJ(any.map(st), [2, 2.5, 3, 3.5, 4, 4.5, 5]) || !eqJ(best.map(st), [2.5, 3, 3.5, 4, 4.5, 5])
+      || best.some(b => b[0] >= any.find(a => st(a) === st(b))[0])) bad('R87', `the ladder's reward table (${t.filter(x => !main(x[0])).length} rows on ${cons.length} consumable rungs, ${t.filter(x => main(x[0])).length} extras on main rungs)`, 'the ladder'); }
   // R80 (recipes in derive.mjs): the opening's ledger credits each looted good as itself: the per-good split the loot model keeps (K.t1)
   // sums to its tier-1 goods (K.g1, kept apart), and the ledger's credit is that split at the drops' keep
   for (const w of D.walk) { const L = w.L, q = row(L).wq, lt = q.loot, t1 = Object.values(lt.t1 ?? {}).reduce((a, x) => a + x, 0);

@@ -3,7 +3,7 @@
 // cap, the key event, decay's 1/E, and the combinator.
 import { describe, expect, it } from 'vitest';
 import { choices, itemValue, newGame, P, step } from '../src/engine';
-import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungFor } from '../src/engine/base';
+import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungAt, rungFor } from '../src/engine/base';
 import {
   COMBINE_NODE, RARITY, combineCost, combineView, combineWeek, drawItem, giftItem, giveItem, inventoryOpen, inventoryView, itemKey, itemTargets, itemTier, rarityWord, xpOf,
 } from '../src/engine/inventory';
@@ -61,17 +61,18 @@ describe('rarity (D-0971 to D-0975)', () => {
 describe('the ladder pays consumables (D-1103 point 333)', () => {
   it('the small rungs are consumable rungs; each names its reward from the table', () => {
     const s = newGame({ seed: 4 });
-    expect([1, 2, 3, 4, 5].map(k => rung(k).kind)).toEqual(['item', 'item', 'item', 'relicUnknown', 'box']); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; point 1278: the table re-placed (rungs 1-3 potions, 5 a lootbox)
-    const r = rungFor(s, 1);
+    expect([0, 1, 3, 5, 6].map(k => rung(k).prize)).toEqual([false, false, false, false, false]); // D-1103 points 1358-1365: the sub rungs between the prizes (2 the recruit's, 4 a main rung)
+    expect([0, 1, 3, 5, 6].map(k => rung(k).kind)).toEqual(['item', 'box', 'item', 'box', 'item']); // point 1149: the Skill XP rungs are lootboxes
+    const r = rungFor(s, 0);
     expect(r.item).toEqual({ kind: 'heal', star: 1 });
     expect(r.text).toMatch(/\(Rare, \d+ gold\)$/); // its gold value on the label (a potion is Rare, D-1103 point 413)
-    expect(rungFor(s, 5)).toMatchObject({ kind: 'box', prize: false }); // D-1103 point 1149: a Skill XP rung is a lootbox now (point 1278: rung 5 on the re-placed table)
+    expect(rungFor(s, 1)).toMatchObject({ kind: 'box', prize: false }); // D-1103 point 1149: a Skill XP rung is a lootbox now
   });
   it('a paid rung puts its consumable in the Inventory (kept before the Warehouse stands)', () => {
     const s = newGame({ seed: 2 });
-    s.base.prestige.rungs = 1; s.base.prestige.held = 10000;
+    s.base.prestige.rungs = 0; s.base.prestige.held = rungAt(0); s.base.prestige.boxes = P.prestige.ladder.boxes.length; // D-1103 point 1365: rung 0 a potion
     const ev: GameEvent[] = [];
-    const want = rungFor(s, 1).item!;
+    const want = rungFor(s, 0).item!;
     const lines = claimRungs(s, ev);
     expect(lines[0]).toMatch(/kept until you build a Warehouse/);
     expect(s.inv!.stacks.some(x => itemKey(x) === itemKey(want))).toBe(true);

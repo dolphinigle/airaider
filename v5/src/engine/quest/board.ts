@@ -395,7 +395,12 @@ export function squadLevel(s: GameState, size: number): number {
 }
 
 /** D-0507 item 1, D-0520, D-0521: the world level before the clamp, from the base's progress (Prestige rungs paid). */
-export const worldFromRungs = (rungs: number): number => Math.round(P.quest.worldBase + P.quest.worldPerRung * rungs);
+/** D-1103 point 1380: the world level after `rungs` paid: the table's level where the paper pays that rung (P.quest.worldByRung), the
+ *  base before any; past the list, its last. */
+export const worldFromRungs = (rungs: number): number => {
+  const W = P.quest.worldByRung;
+  return rungs <= 0 || !W.length ? P.quest.worldBase : Math.round(W[Math.min(rungs, W.length) - 1]!);
+};
 
 /**
  * D-0507 item 1, D-0520, D-0521 (quests.md "Quest level"): the board's world level: the base's progress (worldFromRungs), clamped to

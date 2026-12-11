@@ -110,7 +110,7 @@ export function buildMenuLines(s: GameState): string[] {
 export const RESEARCH_SCREEN: Render = (s, viewArg) => {
   const words = viewArg ?? [], name = s.screen.id ?? '';
   const tb = topBar(s), lib = libraryOpen(s), held = s.base.prestige.held, free = held - prestigeInUse(s);
-  const head = `UPGRADES · 🪙 ${s.gold} · ${lib ? `◆ ${free} free of ${held}` : '◆ closed (build the Library)'} · next prize at ◆${tb.goal.at}: ${tb.goal.reward}, ${manpowerWords(tb.goal.manpower)} (${tb.goal.left} to go)`;
+  const head = `UPGRADES · 🪙 ${s.gold} · ${lib ? `◆ ${free} free of ${held}` : '◆ closed (build a Prestige building)'} · next prize at ◆${tb.goal.at}: ${tb.goal.reward}, ${manpowerWords(tb.goal.manpower)} (${tb.goal.left} to go)`;
   if (!name) return [head, '! No building: open one from the Base screen\'s build menu (show research <building>).'];
   const t = buildingTree(s, name);
   if (words[0]?.toLowerCase() === 'look') {
