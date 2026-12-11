@@ -134,6 +134,7 @@ for kind, pose_key in [('merc', 'action'), ('thrall', 'splash')]:
 
     details = {group: count_group(rows) for group, rows in groups.items()}
     assert all(sum(stat['action'].get(k, 0) for k in ('work', 'combat')) <= 1 for stat in details.values())
+    assert all(stat['unique_vignettes'] >= min(2, stat['rows']) for stat in details.values())
     assert len(new) == sum(stat['painted'] + stat['small'] for stat in details.values())
     results[kind] = {'before_sha256': sha(BASE / f'{kind}.json'), 'catalog_sha256': sha(current), 'bytes': current.stat().st_size,
                      'cohorts': {key: count_group(rows) for key, rows in cohorts.items()},

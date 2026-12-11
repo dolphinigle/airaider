@@ -93,3 +93,12 @@ export function vignetteFor({ skill, style, variation, props, forge = false }) {
   if (size === 0) return 'a small vignette of ' + (props ?? setting);
   return props ? setting + '; beside the figure, ' + props : setting;
 }
+
+// Give otherwise identical groups one compatible alternative without changing any action pose.
+export function ensureVignetteVariety(looks, describe) {
+  const first = looks[0]?.vignette;
+  if (looks.length < 2 || looks.some(look => look.vignette !== first)) return;
+  const alternate = looks.find(look => !look.legacyKey && !look.designerApproved && !look.splashScene);
+  if (!alternate) throw new Error('No eligible look to diversify vignettes for ' + looks[0].name);
+  alternate.vignette = describe(alternate, first.startsWith('a small ') ? 1 : 0);
+}

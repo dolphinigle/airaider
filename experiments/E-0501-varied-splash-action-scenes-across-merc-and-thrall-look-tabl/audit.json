@@ -1,14 +1,14 @@
 {
-  "published_registry_commit": "eaf2aea60880ebad6a250c2b89e59b44d48433cb",
+  "published_registry_commit": "0a7172322962f0321aebca8a3350b1efe16c4912",
   "published_registry_sha256": "38d0dae18fd40ae80880bd3d98cf5f813727e0e62fa134d5709ab8bae37ed9ed",
-  "semantic_diff_sha256": "6b90a51daa200cdcb72f900c6911f1cd22d873a9eb68e4d46174fa24afcbb2a9",
-  "csv_sha256": "61ee2763bef01b43d1c6e1a2c91b0986d25776cc9032c4979fbafbfad3e9a80b",
+  "semantic_diff_sha256": "ae729810af8262e1e76f8760aaba6072803a712e6de0d69dd615da4dc744dd38",
+  "csv_sha256": "9e1398bd75c4f870a65825f1c5d9eb9ca8d0792e67911fad505fc04c7808a1c4",
   "csv_data_rows": 6410,
   "catalogs": {
     "merc": {
       "before_sha256": "c4c8a382d1685060e9f5f3656988061c81124008573e851faac96cea73d4524b",
-      "catalog_sha256": "131912fac5e44705528db545f850c134c6506c8361669b1e8e6854cd17389b9c",
-      "bytes": 9438478,
+      "catalog_sha256": "11dd96a5fa0e670d4c63338d2586d6528b2a40c50c9b86bb83d9fdae9156829e",
+      "bytes": 9438473,
       "cohorts": {
         "archived merc combat": {
           "rows": 504,
@@ -22,8 +22,8 @@
         "merc work skill": {
           "rows": 1530,
           "unique_vignettes": 176,
-          "painted": 1132,
-          "small": 398,
+          "painted": 1131,
+          "small": 399,
           "action": {
             "existing pose": 1344,
             "work": 186
@@ -171,8 +171,8 @@
         "Intimidation": {
           "rows": 90,
           "unique_vignettes": 8,
-          "painted": 71,
-          "small": 19,
+          "painted": 70,
+          "small": 20,
           "action": {
             "existing pose": 84,
             "work": 6
@@ -503,9 +503,8 @@
       "within_group_unique_vignette_counts": {
         "3": 308,
         "4": 415,
-        "2": 54,
-        "5": 104,
-        "1": 1
+        "2": 55,
+        "5": 104
       },
       "action_phases": {
         "planting": 5,

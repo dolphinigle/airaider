@@ -1,6 +1,6 @@
 // A few look slots use the actual task or a class-appropriate attack as their splash.
 import { sceneOrder } from '../merc-looks/splash-scenes.mjs';
-import { vignetteFor } from '../merc-looks/splash-settings.mjs';
+import { ensureVignetteVariety, vignetteFor } from '../merc-looks/splash-settings.mjs';
 
 const workProps = {
   Nature: 'a few small seed pots close to the working foot',
@@ -109,4 +109,5 @@ export function applyThrallSplashScene(looks) {
     if (look.splashScene) continue;
     look.vignette = vignetteFor({ skill: look.workTrade, variation: sceneOrder(look.id + '/size/' + look.temperament) });
   }
+  ensureVignetteVariety(looks, (look, variation) => vignetteFor({ skill: look.workTrade, variation }));
 }

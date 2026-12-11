@@ -59,11 +59,7 @@ export type SplashScene = {
 };
 
 export const CONCISE_SHEET_STYLE = 'e0450-concise-sheet-v1';
-export type OfflinePromptSpec = ArtSpec & { vignette?: string; _offlineSheetStyle?: typeof CONCISE_SHEET_STYLE };
-
-// Use point 1401's field and default ahead of the live editor merge. Authored
-// small settings are allowed alongside the broad default (D-1256).
-const DEFAULT_VIGNETTE = 'where they are (the place the pose names, else a place that fits them), up to the room they are in';
+export type OfflinePromptSpec = ArtSpec & { _offlineSheetStyle?: typeof CONCISE_SHEET_STYLE };
 
 function conciseSheet(spec: ArtSpec, ink: string): string {
   const pose = spec.poses;
@@ -123,15 +119,7 @@ export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet
   const gear = spriteKitText(kitDescription(spec.gear));
   const motion = kitMotion(primaryKit(spec.gear));
   const carry = motion === 'worn' ? 'wearing' : motion === 'floating' ? 'accompanied by' : 'carrying';
-  const setting = spec.vignette?.trim().replace(/[.;]+$/, '') || DEFAULT_VIGNETTE;
-  const framing = /^(?:a )?small\b/i.test(setting)
-    ? 'Keep the setting compact behind the figure and fade its outline to transparency.'
-    : 'Fill nearly the entire splash part behind the whole figure, fading to transparency at a narrow outer rim.';
-  const splash = splashPrompt(spec)
-    .replace('Fit the vignette, figure,', 'Fit the figure,')
-    .replace(/^Vignette:.*$/m, () =>
-      `Vignette: ${setting}. Paint this as a partial background behind the splash character. ${framing} Keep a softly irregular outline inside the left panel. The four faces have no scenery.`)
-    .replace('; carrying empty hands', '; hands empty');
+  const splash = splashPrompt(spec).replace('; carrying empty hands', '; hands empty');
   return {
     splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
     sheet: sheetPrompt({ ...spec, gear })

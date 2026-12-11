@@ -1,6 +1,6 @@
 // Splash-only staging. These lines never supply a sprite's gear or motions.
 import { createHash } from 'node:crypto';
-import { vignetteFor } from './splash-settings.mjs';
+import { ensureVignetteVariety, vignetteFor } from './splash-settings.mjs';
 
 export const sceneOrder = (id) => createHash('sha256').update('splash-scenes/' + id).digest().readUInt32BE();
 
@@ -158,6 +158,15 @@ export function applyMercSplashScenes(looks) {
   for (const [id, look] of options) {
     if (staged.has(id)) continue;
     look.vignette = vignetteFor({ skill: look.skill, style: look.style, variation: sceneOrder(id + '/setting/' + look.group) });
+  }
+  const groups = new Map();
+  for (const [id, look] of options) {
+    const key = id.replace(/-\d+$/, '');
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(look);
+  }
+  for (const group of groups.values()) {
+    ensureVignetteVariety(group, (look, variation) => vignetteFor({ skill: look.skill, style: look.style, variation }));
   }
   const stale = eligible.find(([id, look]) => look.splashScene && !staged.has(id));
   if (stale) throw new Error('Merc scene selection changed. Start from retained pre-revision concepts for ' + stale[0]);

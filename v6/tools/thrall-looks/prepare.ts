@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSy
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { offlinePrompts, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
+import { offlinePrompts, type SplashScene } from '../merc-looks/prompts';
 
 const ROWS = [
   ['idle', 'idle-b', 'leisure', 'rest', 'rest-b'],
@@ -84,7 +84,7 @@ function specFor(look: Look) {
       work: { trade: look.workTrade, pose: '', a: poses.work, b: poses['work-b'] },
     },
     _offlinePoseDelivery: 'webp-q95-v1' as const,
-  } satisfies OfflinePromptSpec & { _offlinePoseDelivery: string };
+  } satisfies ArtSpec & { _offlinePoseDelivery: string };
 }
 
 function removeSharedRestraint(text: string, restraint: Look['restraint']) {

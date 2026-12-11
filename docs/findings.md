@@ -260,6 +260,8 @@ Rules:
 - **A held unit's card call must know it writes a prisoner.** Without a word of capture and with a merc bio example, captives got merc bios and merc voices; a background-keyed captive bio pool as the example and the AI-off text fixes it (E-0500)
 - **A splash vignette draws from one prompt line.** "a partial background of where they are, fading to transparent before the splash's edges, never a full rectangle" gave a forge vignette on 2 of 2, faces clean, cut checks passing; Haiku misread a fade as touching the edge (E-0503)
 
+- **Separate pose and vignette fields can expand shared splash concepts without changing sprite motions.** E-0501 authored all 6,410 rows with varied scenery, verified all 5,258 renderable prompt pairs, and retained every sheet prompt byte through the same renderer. Every look group has at least two settings; all existing images and mappings remain. (E-0501)
+
 ## Doesn't work
 
 - **A gray composite can be mistaken for opaque paint in a cheap vignette read.** Both E-0502 combined reads held the edge fade, although native perimeter alpha was at most12/255 and both cuts passed. Keep raw alpha measurements beside the visual result and retain the disagreement without another vision call or automatic redraw. (E-0502)

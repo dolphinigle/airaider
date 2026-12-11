@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { BULGE } from '../../../v5/src/unitart/write';
 
 const LOWER = /\b(trousers|breeches|pants|loincloth|breechclout|fundoshi|britches|leggings|shorts|chaps)\b/i;
@@ -315,7 +316,7 @@ function combat(look: Concept) {
   };
 }
 
-export function artSpec(look: Concept, archetypes: string[]): OfflinePromptSpec {
+export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
   if (look.legacyKey) throw new Error(`Use the preserved stock assets at ${look.legacyKey}`);
   const race = artRace(look.race), male = look.gender === 'man';
   const feline = race === 'catkin', wolf = race === 'wolfkin', dragon = race === 'dragonkin';
@@ -442,7 +443,7 @@ for (const skills of Object.values(styleMapping.tables)) {
   }
 }
 
-export function specFor(id: string, look: Concept): OfflinePromptSpec {
+export function specFor(id: string, look: Concept): ArtSpec {
   const [bucket, key] = id.split('/') as [string, string];
   const aliases = look.archetypes ?? Object.entries(mapping[bucket]?.[key.replace(/-\d+$/, '')] ?? {})
     .filter(([, target]) => target === id).map(([name]) => name);

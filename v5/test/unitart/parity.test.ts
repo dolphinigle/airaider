@@ -56,12 +56,12 @@ describe('the writer prompt', () => {
   it('keeps the historical Firoz writer outside D-1254 splash staging', () => {
     const d = json<Deal>('deals/firoz.json'), w = renderWrite(e0429Input('firoz', d), d);
     const previous = readFileSync(new URL('./fixtures/write-firoz.txt', import.meta.url), 'utf8');
-    const comparable = (p: string) => p.replace(/^- splash:.*\n/m, '')
+    const comparable = (p: string) => p.replace(/^- (?:splash|vignette):.*\n/gm, '')
       .replace(/^- A grown adult, sexy and hot, still safe for work.*\n/m, '')
       .replace('- The sprites face right', '- The figure faces right')
       .replace('- Every sprite box', '- The splash is its own big panel. Every other box');
-    expect(w.user).toContain('Pick mid-work, mid-attack, or a quiet moment');
-    expect(w.user).toContain('Give it a vignette');
+    expect(w.user).toContain('pick mid-work, mid-attack, or a quiet moment');
+    expect(w.user).toContain('"vignette":');
     expect(comparable(`${w.system}\n\n${w.user}`)).toBe(comparable(previous));
   });
 });
@@ -71,13 +71,18 @@ it('keeps authored splash scenery in its own transparent vignette', () => {
   const posed: ArtSpec = {
     ...original,
     posture: 'kneeling',
-    poses: { ...original.poses, splash: 'kneels beside the anvil, hammering a blade with a rack of swords behind' },
+    vignette: 'a small forge vignette with a rack of swords',
+    poses: { ...original.poses, splash: 'kneels beside the anvil and hammers a blade' },
   };
   const splash = splashPrompt(posed), sheet = sheetPrompt(posed);
   expect(splash).toContain(posed.poses.splash);
+  expect(splash.split('\n').find(line => line.startsWith('Vignette:'))).toContain(posed.vignette);
+  expect(splash.split('\n').find(line => line.startsWith('Splash:'))).not.toContain(posed.vignette);
+  expect(splash).toContain('Keep the setting compact');
   expect(splash).toContain('extra headroom to keep natural adult scale');
   expect(splashPrompt(original)).toContain('the place the pose names, else a place that fits them');
-  expect(splash).toContain('the faces have none');
+  expect(splashPrompt(original)).toContain('Fill nearly the entire splash part');
+  expect(splash).toContain('The four faces have no scenery.');
   expect(splash).not.toContain('Ink and paint:');
   expect(splash.split('\n').at(-1)).toMatch(/^Background: fully transparent .*vignette/);
   expect(sheet).toBe(sheetPrompt(original));

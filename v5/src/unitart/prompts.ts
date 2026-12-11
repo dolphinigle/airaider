@@ -86,21 +86,24 @@ export function splashPrompt(sp: ArtSpec): string {
   const margins = sp.posture
     ? 'clear space below and beside the pose and extra headroom to keep natural adult scale'
     : 'about a tenth of the image height empty above the head and below the feet and clear space at both sides';
+  const setting = sp.vignette?.trim().replace(/[.;]+$/, '') || DEFAULT_VIGNETTE;
+  const framing = /^(?:a )?small\b/i.test(setting)
+    ? 'Keep the setting compact behind the figure and fade its outline to transparency.'
+    : 'Fill nearly the entire splash part behind the whole figure, fading to transparency at a narrow outer rim.';
   return [
     `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a full-body splash on the left and four face portraits of the same character in a column on the right.`,
     `Subject: ${subjectFull(sp)}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
     'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
-    `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the vignette, figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
+    `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
     `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 230 pixels wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
     cap(layers(sp)),
     NO_TEXT,
     STYLE,
     RENDER,
-    // D-1103 point 1400 (the designer: "remove the no scenery rule"; "its fine to even draw the room they are in"; "the room is partially drawn, e.g., tokyo afterschool summoners"): a vignette, fading to transparent
-    // D-1103 point 1401 (the designer: "ok split it"): the written vignette when the look has one, else where the pose or the character suggests
-    `Vignette: behind the splash character, a partial background of ${(sp.vignette || DEFAULT_VIGNETTE).replace(/[.\s]+$/, '')}, large, filling most of the splash part behind the whole figure, that fades out to transparent only near the edges of the splash part, never a hard-edged rectangle; the faces have none.`, // the designer: "vignette looks good. can be even larger though"
+    // D-1103 points 1400–1401 and D-1256: a separate setting with transparent edges.
+    `Vignette: ${setting}. Paint this as a partial background behind the splash character. ${framing} Keep a softly irregular outline inside the left panel. The four faces have no scenery.`,
     'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
   ].join('\n');
 }
