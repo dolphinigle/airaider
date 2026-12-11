@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, accessView, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needToggles, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
+import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, accessView, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needToggles, futureNeedItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -120,12 +120,15 @@ const TOGGLE_STATE = { on: { icon: '✅', word: 'on' }, partial: { icon: '◐', 
  *  disabled, or partial)", "and how much each gives"): every item the need buildings have, by need: on, partial or off, its goods, and
  *  the Morale (Terror) it adds after this week (the mercs' mean, the breakdown's scale). A press opens the need's drawer. */
 function ToggleList({ s, who, onOpen }: { s: GameState; who: 'mercs' | 'thralls'; onOpen: (need: string) => void }) {
-  const rows = needToggles(s, who), stat = who === 'thralls' ? 'Terror' : 'Morale';
-  if (!rows.length) return null;
+  const rows = needToggles(s, who), stat = who === 'thralls' ? 'Terror' : 'Morale', future = futureNeedItems(s, who);
+  const [ahead, setAhead] = useState(false); // D-1103 point 1405: the items not had yet, on a press
+  if (!rows.length && !future.length) return null;
   const count = (k: string): number => rows.filter(r => r.state === k).length;
   return (
     <Panel className="nt-list" testid="need-toggles">
-      <h3 className="nt-h">🎚 {who === 'thralls' ? 'Dread' : 'Need'} items <span className="nt-sum">✅ {count('on')} · ◐ {count('partial')} · ⛔ {count('off')}</span></h3>
+      <h3 className="nt-h">🎚 {who === 'thralls' ? 'Dread' : 'Need'} items <span className="nt-sum">✅ {count('on')} · ◐ {count('partial')} · ⛔ {count('off')}</span>
+        {future.length > 0 && <button type="button" className={`nt-fbtn${ahead ? ' on' : ''}`} data-testid="need-future-open" aria-pressed={ahead} onClick={() => setAhead(a => !a)}
+          {...tip(['Future items', `${future.length} ${who === 'thralls' ? 'dread' : 'need'} items not had yet`, 'what each gives and what opens it'], { named: true })}>🔮 Future {future.length}</button>}</h3>
       <div className="nt-rows">{rows.map(r => {
         const st = TOGGLE_STATE[r.state], sg = r.gives >= 0.05 ? `+${num(r.gives)}` : '0';
         return (
@@ -139,6 +142,17 @@ function ToggleList({ s, who, onOpen }: { s: GameState; who: 'mercs' | 'thralls'
           </button>
         );
       })}</div>
+      {ahead && <div className="nt-rows nt-future" data-testid="need-future">{future.map(r => (
+        <button type="button" key={`${r.need}-${r.label}-${r.tier}`} className="nt-row future" data-testid="need-future-row" onClick={() => onOpen(r.need)}
+          {...tip([`${r.label} (${needName(r.need)})`, `tier ${r.tier}: not had yet`, `${num(r.full)} ${stat} a week to each who gets it whole`, r.how])}>
+          <span className="nt-st nt-tier" aria-label={`tier ${r.tier}`}>T{r.tier}</span>
+          <span className="nt-need" aria-hidden="true">{NEED_GLYPH[r.need] ?? '•'}</span>
+          <span className="nt-label">{r.label}</span>
+          <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
+          <b className="nt-v">+{num(r.full)}</b>
+          <span className="nt-how">{r.how}</span>
+        </button>
+      ))}</div>}
     </Panel>
   );
 }

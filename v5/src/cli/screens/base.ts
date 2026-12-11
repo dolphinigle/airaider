@@ -9,7 +9,7 @@ import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUIL
 import {
   P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicLine, reliquaryE, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY,
-  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, needToggles, moraleArrowText,
+  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, needToggles, futureNeedItems, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, canOpen, cellKey, floorName, holdOrder, openPrice, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -382,6 +382,10 @@ const needsScreen = (who: 'mercs' | 'thralls'): Render => s => {
   const tg = needToggles(s, who);
   if (tg.length) out.push(`Items (${tg.filter(r => r.state === 'on').length} on, ${tg.filter(r => r.state === 'partial').length} partial, ${tg.filter(r => r.state === 'off').length} off):`,
     ...tg.map(r => `  [${r.state.toUpperCase()}] ${needName(r.need)}: ${r.label}${r.goods.length ? ` (${r.goods.join('/')})` : ''} ${r.gives >= 0.05 ? `+${r1(r.gives)}` : '0'}${r.state !== 'off' ? ` · ${r.got}/${r.total} whole${r.some ? `, ${r.some} part` : ''}` : ''}${r.why ? ` · ${r.why}` : ''}${r.fixed ? ' · comes with the building' : ''}`));
+  // D-1103 point 1405: the items not had yet, one line a need: its tier, what it gives one unit whole, and what opens it
+  const fu = futureNeedItems(s, who);
+  if (fu.length) out.push(`Future items (${fu.length} not had yet; ${who === 'thralls' ? 'Terror' : 'Morale'} a week to each who gets it whole):`,
+    ...[...new Set(fu.map(r => r.need))].map(n => `  ${needName(n)}: ${fu.filter(r => r.need === n).map(r => `T${r.tier} ${r.label}${r.goods.length ? ` (${r.goods.join('/')})` : ''} +${r1(r.full)}, ${r.how}`).join('; ')}`));
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   // D-0931: each served good's spending level, a bar from its own tier to 4 (# set, + open to raise, . locked until a portions node)

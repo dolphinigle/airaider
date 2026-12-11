@@ -1,6 +1,6 @@
 // D-1103 point 1392: the Morale screen's need items list (on / partial / off, what each gives); point 1393: a merc's mood list a row a need.
 import { describe, expect, it } from 'vitest';
-import { choices, moraleSources, needToggles, newGame, step } from '../src/engine';
+import { choices, futureNeedItems, moraleSources, needToggles, newGame, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { renderScreen } from '../src/cli/screen';
 import type { GameState } from '../src/engine/types';
@@ -48,5 +48,25 @@ describe('D-1103 point 1393: a merc mood list row a need', () => {
     const r = moraleSources(played, played.roster.mercs[0]!).rows.find(x => x.kind === 'need' && x.value > 0.05 && x.goods?.length);
     expect(r).toBeTruthy();
     expect(r!.tip.some(t => /\(from /.test(t))).toBe(true);
+  });
+});
+
+describe('D-1103 point 1405: future need items', () => {
+  it('lists every item not had yet, never one the list has, each with its whole share and what opens it; both screens in the text UI', () => {
+    for (const who of ['mercs', 'thralls'] as const) {
+      const had = new Set(needToggles(played, who).map(r => `${r.need}/${r.label}`)), fu = futureNeedItems(played, who);
+      for (const r of fu) {
+        expect(had.has(`${r.need}/${r.label}`)).toBe(false);
+        expect(r.full).toBeGreaterThan(0);
+        expect(r.how).toMatch(/^(build|raise|buy) /);
+      }
+    }
+    const fresh = newGame({ seed: 7 });
+    expect(futureNeedItems(fresh).length).toBeGreaterThan(futureNeedItems(played).length);
+    expect(futureNeedItems(fresh, 'thralls').some(r => r.how.startsWith('build '))).toBe(true);
+    for (const name of ['needs', 'terror'] as const) {
+      const s = { ...played, screen: { name } };
+      expect(renderScreen(s, choices(s))).toMatch(/Future items \(\d+ not had yet; (Morale|Terror) a week/);
+    }
   });
 });

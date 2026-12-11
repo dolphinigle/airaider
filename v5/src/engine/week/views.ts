@@ -9,7 +9,7 @@ import { P, rowPay, stepTarget } from '../params';
 import { worldLevel, worldSquad } from '../quest/board';
 import { stallFamilies } from '../base/stall';
 import { setMoraleProjector } from '../base/training';
-import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, activeTier, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
 import { jobsOf, materialUnits, nodeEffs, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
 import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems } from '../base/tree';
 import { uniqueBonus } from '../base/bonus';
@@ -331,6 +331,31 @@ export function needToggles(s: GameState, who: 'mercs' | 'thralls' = 'mercs'): N
       const why = got === n ? null : b.eff <= 0 ? `the ${bname} is dark (Prestige short)` : !serving ? `the ${bname} has no worker` : out0 ? `no ${i.goods.join(' or ')} in stock`
         : [some ? `${some} get part (the stock is short)` : null, none ? `${none} get none (access off or out)` : null].filter(Boolean).join(', ');
       out.push({ ...row, state: got === n ? 'on' : 'partial', gives, got, some, total: n, why });
+    }
+  }
+  return out;
+}
+
+/** D-1103 point 1405: a need (dread) item the company does not have yet, its building unbuilt or its toggle not bought. */
+export interface FutureNeedRow {
+  need: string; building: string; label: string; goods: string[]; tier: number;
+  full: number;   // what it gives one unit that gets its whole share: its own tier's points, the building at full efficiency
+  how: string;    // what opens it, in game words
+}
+/**
+ * D-1103 point 1405 (the designer: "the morale screen should have a way to preview future needs item for each. same with terror"): every
+ * need's (a thrall's dread's) item not had yet, by need then tier: what it gives one unit whole (itemPoints at its own tier, the building
+ * at full efficiency) and what opens it (build the building, raise it to the item's tier, buy the item). Display only.
+ */
+export function futureNeedItems(s: GameState, who: 'mercs' | 'thralls' = 'mercs'): FutureNeedRow[] {
+  const out: FutureNeedRow[] = [];
+  for (const need of who === 'thralls' ? DREADS : NEEDS) {
+    const bname = NEED_BUILDING[need], b = s.base.buildings[bname], act = b ? activeNodes(s, b) : null;
+    for (const i of needItems(need)) {
+      if (b && (!i.node || act![i.node])) continue; // had: it came with the building, or it is bought
+      const how = !b ? `build the ${bname}${i.tier > 1 ? `, raise it to tier ${i.tier}` : ''}${i.node ? `, buy ${i.label}` : ''}`
+        : activeTier(act!) < i.tier ? `raise the ${bname} to tier ${i.tier}, buy ${i.label}` : `buy ${i.label} at the ${bname}`;
+      out.push({ need, building: bname, label: i.label, goods: i.goods, tier: i.tier, full: round1(itemPoints(need, i.tier, i.tier)), how });
     }
   }
   return out;

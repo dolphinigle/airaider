@@ -165,3 +165,11 @@ button.lv-go { cursor: pointer; }
 .nt-goods img, .nt-goods svg, .nt-goods .gi-emo { width: 22px; height: 22px; }
 .nt-v { font: 700 var(--t-sm) var(--body); color: var(--ok); min-width: 3ch; text-align: right; }
 .nt-row.off .nt-v, .nt-row.none .nt-v { color: var(--muted); }
+/* D-1103 point 1405: the future items (not had yet), on the 🔮 Future press: dashed, its tier in the state cell, its whole share and what opens it */
+.nt-fbtn { margin-left: auto; padding: 2px 12px; min-height: 30px; border-radius: var(--r-pill); border: 1.5px solid var(--edge); background: var(--card); color: var(--ink); font: 700 var(--t-sm) var(--body); cursor: pointer; }
+.nt-fbtn.on { background: var(--ink); color: var(--panel); border-color: var(--ink); }
+.nt-future { padding-top: var(--s2); border-top: 1px dashed var(--edge); }
+.nt-row.future { border-style: dashed; background: var(--panel); }
+.nt-row.future .nt-v { color: var(--muted); }
+.nt-tier { font: 700 11px/1 var(--body); color: var(--muted); border: 1px solid var(--edge); border-radius: 3px; padding: 1px 3px; }
+.nt-how { grid-column: 3 / -1; font: 500 12px/1.3 var(--body); color: var(--muted); }
