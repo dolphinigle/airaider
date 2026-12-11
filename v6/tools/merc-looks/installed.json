@@ -1584,6 +1584,14 @@
     "cm": 177,
     "source": "E-0354:dragonkin-woman/negotiation"
   },
+  "dragonkin-woman/polearm-3": {
+    "base": "img/units/shared/dragonkin-woman/polearm-3",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 147.8633742422002,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/polearm-3"
+  },
   "dragonkin-woman/ranged-1": {
     "base": "img/units/dragonkin-woman/bow",
     "canvas": "stock",
@@ -2701,6 +2709,14 @@
     "drawnCm": 141.7918285894339,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/two-handed-heavy-3"
+  },
+  "easterner-woman/unarmed-2": {
+    "base": "img/units/shared/easterner-woman/unarmed-2",
+    "canvas": "v3",
+    "cm": 160,
+    "drawnCm": 148.8372093023256,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/unarmed-2"
   },
   "elf-man/alchemy-1": {
     "base": "img/units/elf-man/alchemy",
@@ -4187,6 +4203,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/dual-wield-3"
   },
+  "northerner-woman/fae-2": {
+    "base": "img/units/shared/northerner-woman/fae-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 144.12997903563945,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/fae-2"
+  },
   "northerner-woman/fire-magic-2": {
     "base": "img/units/shared/northerner-woman/fire-magic-2",
     "canvas": "v3",
@@ -4931,6 +4955,14 @@
     "drawnCm": 176.0,
     "source": "E-0450:orc-woman/alchemy-4"
   },
+  "orc-woman/animal-companion-2": {
+    "base": "img/units/shared/orc-woman/animal-companion-2",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/animal-companion-2"
+  },
   "orc-woman/animal-handling-1": {
     "base": "img/units/orc-woman/animal-handling",
     "canvas": "stock",
@@ -5226,6 +5258,14 @@
     "cm": 176,
     "source": "E-0354:orc-woman/unorthodox-ranged"
   },
+  "orc-woman/ranged-7": {
+    "base": "img/units/shared/orc-woman/ranged-7",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 158.3510721146358,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/ranged-7"
+  },
   "orc-woman/roguery-1": {
     "base": "img/units/orc-woman/roguery",
     "canvas": "stock",
@@ -5329,6 +5369,14 @@
     "drawnCm": 174.2857142857143,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/unorthodox-melee-3"
+  },
+  "orc-woman/weapon-and-shield-2": {
+    "base": "img/units/shared/orc-woman/weapon-and-shield-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 176.99569053970862,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/weapon-and-shield-2"
   },
   "southerner-man/alchemy-1": {
     "base": "img/units/southerner-man/alchemy",
@@ -6276,6 +6324,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/crossbow-3"
   },
+  "westerner-man/dark-magic-2": {
+    "base": "img/units/shared/westerner-man/dark-magic-2",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 179.446280050131,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/dark-magic-2"
+  },
   "westerner-man/dark-magic-3": {
     "base": "img/units/shared/westerner-man/dark-magic-3",
     "canvas": "v3",
@@ -6671,6 +6727,14 @@
     "drawnCm": 178.84959326140887,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/unorthodox-ranged-3"
+  },
+  "westerner-man/unorthodox-spirit-2": {
+    "base": "img/units/shared/westerner-man/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.99881936245572,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/unorthodox-spirit-2"
   },
   "westerner-woman/alchemy-1": {
     "base": "img/units/westerner-woman/alchemy",
@@ -7193,6 +7257,14 @@
     "drawnCm": 153.15499285276698,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/unorthodox-ranged-2"
+  },
+  "westerner-woman/unorthodox-spirit-2": {
+    "base": "img/units/shared/westerner-woman/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/unorthodox-spirit-2"
   },
   "wolfkin-man/alchemy-1": {
     "base": "img/units/wolfkin-man/alchemy",
