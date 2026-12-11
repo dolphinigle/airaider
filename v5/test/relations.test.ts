@@ -341,3 +341,28 @@ describe('D-1103 point 1331: family is marked clearly in the relations panel', (
     expect(lines.slice(0, 2)).toEqual(fam);
   });
 });
+
+describe('D-1103 point 1426: thralls meet, tie and pair up with anyone (one pool); no thrall-thrall romance', () => {
+  const thrall = (s: GameState, id: string, gender: string): Merc => ({ ...unit(s, id, 'elf', gender, 'Monk', []), thrall: true, disposition: 'Longing' });
+  it('the week\'s meetings take mercs and thralls alike: over 30 weeks a merc-thrall and a thrall-thrall pair both meet', () => {
+    const s = company(s => unit(s, 'a', 'elf', 'woman', 'Monk', []), s => unit(s, 'b', 'elf', 'man', 'Monk', []));
+    s.roster.thralls = [thrall(s, 't1', 'man'), thrall(s, 't2', 'woman')];
+    const kinds = new Set<string>();
+    for (let w = 1; w <= 30; w++) {
+      s.week = w;
+      relationsWeek(s, [], []);
+      for (const i of s.relations!.week) kinds.add([i.a, i.b].map(id => (id.startsWith('t') ? 't' : 'm')).sort().join(''));
+    }
+    expect(kinds.has('mt')).toBe(true);
+    expect(kinds.has('tt')).toBe(true);
+  });
+  it('romance: merc-thrall may, thrall-thrall never', () => {
+    const s = company(s => unit(s, 'a', 'elf', 'woman', 'Monk', []));
+    s.roster.thralls = [thrall(s, 't1', 'man'), thrall(s, 't2', 'woman')];
+    const [a] = s.roster.mercs as [Merc], [t1, t2] = s.roster.thralls as [Merc, Merc];
+    pair(s, 'a', 't1', { status: 2 });
+    pair(s, 't1', 't2', { status: 2 });
+    expect(romanceChance(s, a, t1)).toBeGreaterThan(0);
+    expect(romanceChance(s, t1, t2)).toBe(0);
+  });
+});

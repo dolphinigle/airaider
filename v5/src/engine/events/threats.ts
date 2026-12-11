@@ -215,8 +215,15 @@ function soloWeek(s: GameState, ev: GameEvent[]): string[] {
 /** The template line with the AI off (plain words; Claude's wording), hashed from the pair and the week. */
 export function momentTemplate(s: GameState, i: Interaction): string {
   const a = first(nameOf(s, i.a)), b = first(nameOf(s, i.b)), at = momentPlace(i);
-  const good = [`${a} and ${b} worked well together ${at}.`, `${a} helped ${b} out ${at}.`, `${a} and ${b} shared a laugh ${at}.`];
-  const bad = [`${a} and ${b} argued ${at}.`, `${a} and ${b} got in each other's way ${at}.`, `${a} said something that stung ${b} ${at}.`];
+  // D-1103 point 1426: a pair with a thrall in it (a merc and its thrall, or two thralls) has its own lines, the master named first
+  const ua = findUnit(s, i.a), ub = findUnit(s, i.b), ta = !!ua?.thrall, tb = !!ub?.thrall;
+  const [m, t] = ta && !tb ? [b, a] : [a, b];
+  const good = ta && tb ? [`${a} and ${b} kept each other going ${at}.`, `${a} shared a crust with ${b} ${at}.`, `${a} covered for ${b} ${at}.`]
+    : ta || tb ? [`${m} let ${t} rest a while ${at}.`, `${m} praised ${t}'s work ${at}.`, `${m} slipped ${t} something to eat ${at}.`]
+    : [`${a} and ${b} worked well together ${at}.`, `${a} helped ${b} out ${at}.`, `${a} and ${b} shared a laugh ${at}.`];
+  const bad = ta && tb ? [`${a} and ${b} fought over a blanket ${at}.`, `${a} blamed ${b} for a beating ${at}.`, `${a} told on ${b} ${at}.`]
+    : ta || tb ? [`${m} punished ${t} for slacking ${at}.`, `${t} spat at ${m}'s feet ${at}.`, `${m} caught ${t} shirking ${at}.`]
+    : [`${a} and ${b} argued ${at}.`, `${a} and ${b} got in each other's way ${at}.`, `${a} said something that stung ${b} ${at}.`];
   const xs = i.good ? good : bad;
   return xs[hash(`${s.seed}:${s.week}:${i.a}:${i.b}:moment`) % xs.length]!;
 }
@@ -227,7 +234,7 @@ export function momentTemplate(s: GameState, i: Interaction): string {
  * written ahead of the paper (text/ai.ts momentRequest); the template stands with the AI off.
  */
 function momentOfWeek(s: GameState): void {
-  const here = (id: string): boolean => s.roster.mercs.some(m => m.id === id);
+  const here = (id: string): boolean => s.roster.mercs.some(m => m.id === id) || s.roster.thralls.some(m => m.id === id); // D-1103 point 1426: a thrall pair too
   const xs = (s.relations?.week ?? []).filter(i => here(i.a) && here(i.b));
   if (!xs.length) return;
   const tied = xs.filter(i => { const p = pairOf(s, i.a, i.b); return (!!p && (p.status !== 0 || isCouple(p))) || !!kinTie(s, i.a, i.b); });

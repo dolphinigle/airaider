@@ -105,7 +105,7 @@ export function opinion(s: GameState, a: Merc, b: Merc, week = s.week, p = pairO
  * rounded as the unit card shows them. Null when either merc has left or the moodlet is gone. A read: nothing is stored.
  */
 export function interactionChange(s: GameState, i: Interaction): { points: number; now: number } | null {
-  const a = s.roster.mercs.find(m => m.id === i.a), b = s.roster.mercs.find(m => m.id === i.b), p = pairOf(s, i.a, i.b);
+  const a = relPool(s).find(m => m.id === i.a), b = relPool(s).find(m => m.id === i.b), p = pairOf(s, i.a, i.b);
   const k = p ? p.ops.findIndex(([w, v]) => w === i.week && (v > 0) === i.good) : -1;
   if (!a || !b || !p || k < 0) return null;
   const now = opinion(s, a, b), without = opinion(s, a, b, s.week, { ...p, ops: p.ops.filter((_, j) => j !== k) });
@@ -125,12 +125,15 @@ export function nextStatus(op: number, cur: number): number {
 }
 export const STATUS_WORD: Record<string, string> = { '3': 'best friend', '2': 'good friend', '1': 'friend', '0': '', '-1': 'rival', '-2': 'nemesis' };
 
+/** D-1103 point 1426 (the designer: "thralls can just get any pair, merc merc, merc thrall, thrall thrall. just take pool randomly."): the
+ *  units that meet, tie and pair up: the mercs and the thralls, one pool. */
+export const relPool = (s: GameState): Merc[] => [...s.roster.mercs, ...s.roster.thralls];
 /** A merc's ties (point 437's soft cap: friends, rivals and lovers combined), among the mercs in the company. */
 export function tiesOf(s: GameState, id: string): number {
-  return s.roster.mercs.reduce((n, m) => { if (m.id === id) return n; const p = pairOf(s, id, m.id); return n + (p && (p.status !== 0 || isCouple(p)) ? 1 : 0); }, 0);
+  return relPool(s).reduce((n, m) => { if (m.id === id) return n; const p = pairOf(s, id, m.id); return n + (p && (p.status !== 0 || isCouple(p)) ? 1 : 0); }, 0);
 }
 /** A merc's couple partner in the company (lovers, engaged or married), if any. */
-export const partnerOf = (s: GameState, id: string): Merc | undefined => s.roster.mercs.find(m => m.id !== id && isCouple(pairOf(s, id, m.id)));
+export const partnerOf = (s: GameState, id: string): Merc | undefined => relPool(s).find(m => m.id !== id && isCouple(pairOf(s, id, m.id)));
 const friendly = (p: PairState | undefined): boolean => !!p && (p.status > 0 || isCouple(p));
 const hostile = (p: PairState | undefined): boolean => !!p && p.status < 0 && !isCouple(p);
 
@@ -192,6 +195,7 @@ const free = (s: GameState, id: string): boolean => !partnerOf(s, id) && s.week 
 export function romanceChance(s: GameState, a: Merc, b: Merc): number {
   const p = pairOf(s, a.id, b.id);
   if (!p || isCouple(p) || p.status < R_.romance.fromRank || kinTie(s, a.id, b.id) || !free(s, a.id) || !free(s, b.id)) return 0;
+  if (a.thrall && b.thrall) return 0; // D-1103 point 1426 (the designer: "no thrall-thrall romance. merc-thrall is fine")
   if ((p.romance === 'exLovers' || p.romance === 'exSpouses') && p.madeUp) return 0;
   return R_.romance.chance * romanceSide(a, b) * romanceSide(b, a);
 }
@@ -269,7 +273,7 @@ const NOTICE_UP: Record<string, string> = { '1': 'friend', '2': 'goodFriend', '3
  * Returns the report's "In the company" lines (every notice since the last report).
  */
 export function relationsWeek(s: GameState, away: string[], gone: string[]): string[] {
-  const R = rel(s), week = s.week, mercs = s.roster.mercs, r = seedRng(hash(`${s.seed}:relations:${week}`));
+  const R = rel(s), week = s.week, mercs = relPool(s), r = seedRng(hash(`${s.seed}:relations:${week}`)); // D-1103 point 1426: mercs and thralls, one pool
   for (const m of mercs) pruneMoodlets(m, week);
   for (const p of Object.values(R.pairs)) if (p.ops.length) p.ops = p.ops.filter(([w]) => week - w < R_.fadeWeeks);
   R.week = [];
@@ -330,7 +334,7 @@ export function buildingCrews(s: GameState, gone: string[] = []): [string, Merc[
   const out: [string, Merc[]][] = [];
   for (const b of holdOrder(s).map(n => s.base.buildings[n]!)) {
     const ids = [...new Set(b.jobs.flatMap(j => j.workers))].filter(id => !gone.includes(id));
-    const crew = s.roster.mercs.filter(m => ids.includes(m.id));
+    const crew = relPool(s).filter(m => ids.includes(m.id)); // D-1103 point 1426: thralls at work there too
     if (crew.length > 1) out.push([b.name, crew]);
   }
   return out;
@@ -359,7 +363,7 @@ export function tieWork(s: GameState | undefined, id: string, b: Pick<BuildingSt
 export function seedPairs(s: GameState, id: string): void {
   const m = s.roster.mercs.find(x => x.id === id);
   if (!m) return;
-  for (const o of s.roster.mercs) {
+  for (const o of relPool(s)) { // D-1103 point 1426: the thralls too
     if (o.id === id || pairOf(s, id, o.id)?.status) continue;
     const st = nextStatus(opinion(s, m, o), 0);
     if (st) ensurePair(s, id, o.id).status = st;
@@ -374,7 +378,7 @@ export function seedPairs(s: GameState, id: string): void {
 export function unitGone(s: GameState, id: string, week: number): void {
   const R = s.relations;
   if (!R) return;
-  for (const m of s.roster.mercs) {
+  for (const m of relPool(s)) {
     const p = R.pairs[pairKey(id, m.id)];
     if (isCouple(p)) giveMoodlet(m, 'heartbroken', week);
     else if (friendly(p)) giveMoodlet(m, 'friendGone', week);
@@ -412,7 +416,7 @@ export function relationsStep(input: GameState, s: GameState, ev: GameEvent[]): 
 export function statusWord(s: GameState, a: string, b: string): string {
   const p = pairOf(s, a, b);
   if (!p) return '';
-  const u = s.roster.mercs.find(x => x.id === a), woman = !!u && genderOf(u) === 'woman';
+  const u = relPool(s).find(x => x.id === a), woman = !!u && genderOf(u) === 'woman';
   if (p.romance === 'lovers') return 'lover';
   if (p.romance === 'engaged') return woman ? 'fiancée' : 'fiancé';
   if (p.romance === 'married') return u ? (woman ? 'wife' : 'husband') : 'spouse';
@@ -440,7 +444,7 @@ export function blurb(s: GameState, a: string, b: string): string {
   const name = nameOf(s, b), fam = kinWord(s, a, b), st = statusWord(s, a, b), where = fam ? kinWhere(s, b) : '';
   if (fam) return `${fam} of ${name}${where ? `, ${where}` : ''}${st ? `, ${st}` : ''}`;
   if (st) return `${st} of ${name}`;
-  const x = s.roster.mercs.find(m => m.id === a), y = s.roster.mercs.find(m => m.id === b);
+  const x = relPool(s).find(m => m.id === a), y = relPool(s).find(m => m.id === b);
   if (!x || !y) return name;
   if (s.week - Math.max(x.joined, y.joined) < R_.justMet) return `just met ${name}`;
   const op = opinion(s, x, y);
@@ -463,9 +467,9 @@ export function relationsView(s: GameState, id: string): RelationsView {
   const u = [...allUnits(s), ...(s.roster.pens ?? [])].find(x => x.id === id), rows: RelationRow[] = [];
   let distant = 0;
   const lastText = (i: Interaction | undefined): string | null => (i ? `${i.good ? 'good' : 'bad'} ${whereText(i)} (week ${i.week})` : null);
-  if (u && !u.thrall && !u.captive) {
+  if (u && !u.captive) { // D-1103 point 1426: a thrall's card lists its ties too, and a merc's its ties with thralls
     const mine: (RelationRow & { k: number })[] = [];
-    for (const o of s.roster.mercs) {
+    for (const o of relPool(s)) {
       if (o.id === id) continue;
       const p = pairOf(s, id, o.id), c = chemParts(s, u, o), op = opinion(s, u, o), fam = kinWord(s, id, o.id), st = statusWord(s, id, o.id);
       if (!fam && !st && Math.abs(op) < R_.terms - EPS) { distant++; continue; }
@@ -475,7 +479,7 @@ export function relationsView(s: GameState, id: string): RelationsView {
     rows.push(...mine.sort((x, y) => y.k - x.k).map(({ k: _k, ...r }) => r));
   }
   for (const k of familyOf(s, id)) {
-    if (s.roster.mercs.some(m => m.id === k) && u && !u.thrall && !u.captive) continue; // a merc kin is a row above
+    if (relPool(s).some(m => m.id === k) && u && !u.captive) continue; // a kin in the company is a row above
     const fam = kinWord(s, id, k);
     if (!fam) continue;
     rows.push({ id: k, name: nameOf(s, k), blurb: blurb(s, id, k), status: '', family: fam, kin: kinWord(s, k, id), opinion: null, chem: null, why: '', last: null, where: kinWhere(s, k) });

@@ -367,9 +367,11 @@ export const momentPlace = (i: Pick<Interaction, 'where' | 'at'>): string =>
   i.where === 'quest' ? `on the quest "${i.at ?? ''}"` : i.where === 'building' ? `at the ${i.at ?? 'base'}` : 'around the fort';
 
 export function momentRequest(s: GameState, i: Interaction, fallback: string): void {
-  const a = findMerc(s, i.a), b = findMerc(s, i.b);
+  const a = findUnit(s, i.a), b = findUnit(s, i.b); // D-1103 point 1426: a thrall in the pair too
   if (!a || !b) return;
-  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: x.persona ?? '', traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}), ...(displayedEpithet(x)?.word ? { epithet: displayedEpithet(x)!.word } : {}) }); // D-1103 point 914; point 1284: the epithet
+  // a thrall's persona says it is a thrall, its disposition and who it was (the quest call's "once a ...", point 1399)
+  const persona = (x: Merc): string => (x.thrall ? `a thrall, ${dispositionOf(x).toLowerCase()}${x.persona ? `; once ${x.persona.toLowerCase()}` : ''}` : x.persona ?? '');
+  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: persona(x), traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}), ...(displayedEpithet(x)?.word ? { epithet: displayedEpithet(x)!.word } : {}) }); // D-1103 point 914; point 1284: the epithet
   const places = i.where === 'quest' ? undefined : [...Object.keys(s.base.buildings), 'outdoors']; // point 1297: the writer sets it at the fort (a dozen words)
   put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: places ? 'at the fort' : momentPlace(i), ...(places ? { places } : {}), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
 }
