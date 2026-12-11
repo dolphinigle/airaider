@@ -33,6 +33,7 @@ const LOOK_AS: Record<string, string> = {
   berserker: 'wild barbarian', 'born leader': 'proud warrior', rival: 'hot-blooded', penitent: 'silent protector', 'haunted veteran': 'tough survivor',
   'blind loyalist': 'loyal retainer', 'reluctant hero': 'jaded', ambitious: 'schemer', 'hero worshipper': 'earnest rookie', joker: 'genki',
   'old hand': 'consummate professional', 'ruthless pragmatist': 'mercenary professional', 'free spirit': 'thrill-seeker', aesthete: 'snob',
+  brainwashed: 'stepford smiler', // D-1103 point 1386: the same too-bright fixed smile
 };
 
 // D-1250: six IDs per style, one assignment digit per eligible archetype and the original E-0473 digit for fallback.

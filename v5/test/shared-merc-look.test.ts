@@ -87,6 +87,7 @@ describe('an installed shared merc look', () => {
     expect(setBaseOf(blunt, base => base !== current)).toBe(prior);
     expect(setBaseOf(blunt, () => false)).toBe('img/units/wolfkin-man/throwing');
     expect(sharedLookId({ ...thrower, archetypes: ['scary softie'] })).toMatch(/^wolfkin-man\//);
+    expect(sharedLookId({ ...thrower, archetypes: ['brainwashed'] })).toBe(sharedLookId({ ...thrower, archetypes: ['stepford smiler'] })); // D-1103 point 1386
   });
   it('uses the tag of the actual fighting class ahead of earlier and untagged styles', () => {
     const spirit = {

@@ -1637,6 +1637,17 @@
    ],
    "talk": "gruff, short and glaring; goes soft and awkward around anything small or cute, then denies it",
    "temperament": "Menacing"
+  },
+  {
+   "name": "brainwashed",
+   "what": "Conditioned long ago to serve; cheerful, eager and a little blank, with stock phrases for everything.",
+   "gender": "any",
+   "clashes": [
+    "Cynical",
+    "Wrathful"
+   ],
+   "talk": "sweet and even, a little sing-song; repeats a stock phrase",
+   "temperament": "Brainwashed"
   }
  ],
  "byTrait": {
@@ -1686,7 +1697,8 @@
    "the stoic",
    "jaded",
    "sweetheart",
-   "old hand"
+   "old hand",
+   "brainwashed"
   ],
   "Wrathful": [
    "hot-blooded",
@@ -1882,7 +1894,8 @@
    "mad scientist",
    "chuunibyou hero",
    "blind loyalist",
-   "hero worshipper"
+   "hero worshipper",
+   "brainwashed"
   ],
   "Cynical": [
    "paranoid",
@@ -2003,7 +2016,8 @@
    "nice guy",
    "genki",
    "blind loyalist",
-   "ambitious"
+   "ambitious",
+   "brainwashed"
   ],
   "Lazy": [
    "himedere",

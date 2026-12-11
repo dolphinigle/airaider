@@ -85,8 +85,8 @@ export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { 
 
 /** D-1103 point 1383 (the designer: "add Broken, Well trained obedience, Content in slavery, Longing, Brainwashed, and one that covers
  *  someone who willingly enthralls themself"; "broken change to Broken will to keep it separate from resigned. change well trained to
- *  perfectly trained thrall. add willing and blind loyalty"; "also add a Dangerous disposition" (then "change dangerous to violent"); "and gagged defiant and gagged obedient"): what captivity made of a thrall, from E-0467's captivity tropes. No archetype
- *  maps to them, so only the player's pick on the card gives one. Each carries a short gloss the art prompt reads. */
+ *  perfectly trained thrall. add willing and blind loyalty"; "also add a Dangerous disposition" (then "change dangerous to violent"); "and gagged defiant and gagged obedient"): what captivity made of a thrall, from E-0467's captivity tropes. Only
+ *  Brainwashed is an archetype's temperament (the brainwashed archetype, point 1386); the rest come only from the player's pick on the card. Each carries a short gloss the art prompt reads. */
 export const CAPTIVITY_DISPOSITIONS: Readonly<Record<string, string>> = {
   'Broken will': 'hollow and quiet, dull eyes, no fight left in them',
   'Perfectly trained': 'drilled and precise, standing straight, proud of flawless service',
