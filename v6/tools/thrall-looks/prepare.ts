@@ -4,7 +4,7 @@ import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
 import { noBulge } from '../../../v5/src/unitart/prompts';
-import { INSET_LAYOUT, kitDescription, layoutTemplate, offlinePrompts, spriteKitText, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
+import { INSET_LAYOUT, kitDescription, layoutTemplate, offlinePrompts, primaryKit, spriteKitText, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
 
 const ROWS = [
   ['idle', 'idle-b', 'leisure', 'rest', 'rest-b'],
@@ -65,7 +65,7 @@ function equipmentFor(look: Look, sheet: boolean): string {
   return [
     `Outfit: ${sheet ? noBulge(clothes) : clothes}.`,
     worn ? `Restraints: ${worn}. ${visibility}` : 'Restraints: unbound.',
-    `Kit: ${gear}. ${work}`,
+    `${sheet ? 'Carried kit' : 'Kit'}: ${gear}. ${work}`,
   ].join('\n');
 }
 
@@ -132,6 +132,7 @@ export function render(look: Look, profile: Profile = false) {
   const live = offlinePrompts(spec, explicitGear ? { splash: equipmentFor(look, false), sheet: equipmentFor(look, true) } : undefined);
   // Heavy sets keep their per-cell parts under D-0913.
   const cue = !explicitGear || look.restraint.weight === 'heavy' ? restraintInCell(look.restraint) : '';
+  const implement = explicitGear ? spriteKitText(primaryKit(look.spec.gear)) : '';
   const skin = kinSkin(look);
   const prefixes = ['Top row, left to right:', 'Middle row, left to right:', 'Bottom row, left to right:'];
   const lines = live.sheet.split('\n');
@@ -140,7 +141,8 @@ export function render(look: Look, profile: Profile = false) {
     if (start < 0) throw new Error('The shared sheet renderer changed its row labels');
     const active = row.map((role, cell) => {
       const position = index * 5 + cell + 1;
-      const text = removeSharedRestraint(look.poses[role], look.restraint);
+      const authored = removeSharedRestraint(look.poses[role], look.restraint);
+      const text = explicitGear ? authored.replace(/\bthe small implement\b/g, () => `the ${implement}`) : authored;
       const pose = text.charAt(0).toUpperCase() + text.slice(1);
       const repeated = pose.toLowerCase().includes(cue.toLowerCase());
       const hurt = role === 'hurt' ? look.gender === 'woman'

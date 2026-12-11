@@ -5,6 +5,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare';
+import { primaryKit, spriteKitText } from '../../v6/tools/merc-looks/prompts';
 import { noBulge } from '../../v5/src/unitart/prompts';
 
 const tag = process.argv[2];
@@ -32,13 +33,15 @@ for (const entry of legacy.filter(row => row.kind === 'thrall')) {
   assert.equal(_offlineThrallPrompt, THRALL_GEAR);
   assert.deepEqual(sameSpec, before.spec, id);
   const source = after.sheet.split('\n');
-  assert(source[0]?.includes('Draw the outfit, restraints and kit listed below.'));
+  assert(source[0]?.includes('Draw the written outfit, restraints and carried kit. Use the materials and props named in each pose.'));
   assert(!source[0]?.includes('outfit, colors and gear'));
   assert(source.some(line => line.startsWith('Every cell wears the written outfit and restraints.')));
   assert(!after.sheet.includes('the splash outfit') && !after.sheet.includes('exactly as in the splash'));
   assert(source.some(line => line.endsWith('Keep the same worn edges, with new tears only in Hurt.')));
   assert.equal(poseLines(after.sheet).length, 14);
-  if (look.restraint.weight === 'heavy') assert.deepEqual(poseLines(after.sheet), poseLines(before.sheet));
+  const resolveImplement = (line: string) => line.replace(/\bthe small implement\b/g, () => `the ${spriteKitText(primaryKit(look.spec.gear))}`);
+  assert(!source.some(line => /\bthe small implement\b/.test(line)));
+  if (look.restraint.weight === 'heavy') assert.deepEqual(poseLines(after.sheet), poseLines(before.sheet).map(resolveImplement));
   assert.deepEqual(source.slice(-3), before.sheet.split('\n').slice(-3));
   const directory = resolve(output, id);
   mkdirSync(directory, { recursive: true });
@@ -51,7 +54,7 @@ for (const entry of legacy.filter(row => row.kind === 'thrall')) {
     assert(clothes > 0 && clothes < subject);
     const authoredClothes = look.spec.clothes.trim().replace(/[.;]+$/, '');
     assert(lines[clothes]?.includes(role === 'sheet' ? noBulge(authoredClothes) : authoredClothes));
-    assert(lines[clothes + 1]?.startsWith('Restraints:') && lines[clothes + 2]?.startsWith('Kit:'));
+    assert(lines[clothes + 1]?.startsWith('Restraints:') && lines[clothes + 2]?.startsWith(role === 'sheet' ? 'Carried kit:' : 'Kit:'));
     assert(lines[clothes + 1]?.includes(look.restraint.worn.trim() || 'unbound'));
     for (const [arm, text] of [['inset', before[role]], ['gear', prompt]]) {
       writeFileSync(resolve(directory, `${arm}-${role}.txt`), text + '\n');
