@@ -129,6 +129,12 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 | thrall look, clothes | none (fall back to merc rows the writer never saw) | the shared set | ❌ | a thrall table per race × gender (rags, job piece, keepsake), ~20 |
 | expression | none | `''` | ❌ | ~10 per temperament |
 
+### thrall lines (no AI call: the engine deals the line, AI on or off)
+
+| Field | Pool now | Offline now | Status | Proposal |
+|---|---|---|---|---|
+| greeting, job, quest, thanks | `thrall-speech`, 30 dispositions × 4 moments, pilot of 20 each (E-0496, waiting on the designer's read) | none (point 1385: the voice clip only) | 🟡 pilot | 100 a moment; dealt by hash of the unit and week (greeting: seed and unit), the card's bubble for the greeting |
+
 Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`, 5,185, E-0470) and side-quest clients (`quest-givers.json`, E-0470).
 
 ## 7. Order (the designer, 2026-12-09)

@@ -382,4 +382,48 @@ const relicObjects: PoolSpec = {
   words: [1, 2], chars: 22, check: (x: string) => CAPS(x),
 };
 
-export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects];
+// ------------------------------------------------------------ thrall speech (E-0496; the designer, 2026-12-11: "thralls are still missing greetings, text
+// when they are sent on quests, etc?"): a thrall's lines to the player's actions, keyed by disposition, one call a disposition writing its four
+// kinds tagged ("job | line"), so the writer sees the kinds side by side. The engine would deal one by hash, no AI call (Claude's plan, docs/now/4.md).
+// PILOT size: about 20 a kind (80 a disposition); the bulk at the SOP's 100 a key is size 400.
+const E0496 = 'E-0496-thrall-speech-pilot-greeting-job-quest-and-thanks-lines-per-';
+const ARCH_SRC = readFileSync(join(REPO, 'v5/src/engine/roster/archetypes.ts'), 'utf8');
+const CAPTIVITY = Function(`return ${/export const CAPTIVITY_DISPOSITIONS[^=]*= (\{[\s\S]*?\n\});/.exec(ARCH_SRC)![1]!.replace(/\/\/.*$/gm, '')}`)() as Record<string, string>;
+const THRALL_FACES = json<Record<string, { archetypes: string[]; faces: { splash: string } }>>('experiments/E-0358-thrall-art-concept-samples-eight-thrall-splashes-edited-from/temperaments.json');
+/** D-1103 point 1383: the two dispositions whose voice is only muffles ("their \"voices\" are just muffles") */
+const MUFFLED = new Set(['Gagged defiant', 'Gagged obedient']);
+/** a muffle: sounds only (Mmph! Mm-mmh. Hnnngh?), no word */
+const MUFFLE = (x: string): boolean => x.replace(/[-'!?.,…\s]/g, '').length > 0 && x.split(/\s+/).every(w => /^[MmHhNnFfPpGgRrUuKkAaBbLl]+$/.test(w.replace(/[-'!?.,…]/g, '')) && !/^(run|gun|nun|pun|hug|rug|fun|hung|rum|hum|gum|mum|mug|pug|hun|ham|bag|bug|lab|lap|pal|map|fan|ban|man|bun|bang|hang|rank|bulk|hulk|ball|hall|mall|gall|lamb|mama|papa|bah|blah|burn|bark|park|lark|mark|harm|farm|palm|balm|halal|kaka)$/i.test(w.replace(/[-'!?.,…]/g, '')));
+/** the speaker or the leader given a gender, where every line must fit anyone (the designer: "master still kinda work for mistress") */
+const THRALL_GENDERED = /\b(he|she|his|her|him|hers|mistress|madam|girl|boy|lad|lass|milady|mylady)\b/i;
+const SPEECH_KINDS: Record<string, string> = {
+  greeting: 'said when the leader comes to see them (it also shows on their card)',
+  job: 'said when the leader puts them to work at one of the fort\'s jobs; the same lines serve every job, so a line names none (it, this, the work)',
+  quest: 'said when the leader picks them to go out on a quest with the squad (a journey, a fight)',
+  thanks: 'said when the leader does them a kindness; the same lines serve a sickbed while they are hurt and a gift to keep, so a line names neither',
+};
+/** the designer, 2026-12-11 (E-0496 pilot): "\"unchain me\" should not be there. the dialgoues should be such that the thralls knows theyre thralls":
+ *  no demand or bargain for freedom, no talk of pay, no hired-hand banter; and (Claude's) no restraint named, since the art decides those */
+const NOT_THRALL = /\b(unchain|untie|uncuff|unlock me|let me go(?: home| free)?(?=[.!?,]|$)|set me free|locks? off|chains?|chained|collar|leash|shackles?|manacles?|cuffs|fetters|ropes?|paid|for pay|my pay|no pay|the pay|wages?|my share|a share|price|money|guv|chief|handsome|beautiful)\b/i;
+/** the designer, 2026-12-11, on the E-0496 pilot: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing." */
+const BRAINWASHED = ' This thrall\'s mind is not their own: every line is very short and flat, like mind-controlled speech, with unnatural pauses that break a word or a phrase ("Go...ing.", "Yes. ...Yes.", "Ser...ving."), a stock phrase said again and again, nothing witty or self-aware (the designer: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing.").';
+const thrallSpeech: PoolSpec = {
+  name: 'thrall-speech', kind: 'everyday', exp: E0496, out: `${OUT}/thrall-speech.json`, size: 80, over: 1.25,
+  keys: () => TEMPERAMENTS.map(t => {
+    const gloss = CAPTIVITY[t] ?? (t === 'Masochistic' ? 'glad of the hard work and proud to serve' : null), f = THRALL_FACES[t]; // Claude's: the art gloss's "collar" left out (the art decides restraints)
+    const who = gloss ?? `${f!.faces.splash}; the kind of person: ${f!.archetypes.slice(0, 6).join(', ')}`;
+    return { key: t, brief: `The disposition: ${t}: ${who}.${t === 'Brainwashed' ? BRAINWASHED : ''}${MUFFLED.has(t) ? ' This thrall is gagged: every line is muffled sounds only, written as the sounds ("Mmph!", "Mm-mmh.", "Hnnngh?"), never a word and never a description; the sounds and the punctuation show the mood and the moment.' : ''}` };
+  }),
+  system: [SHIP,
+    'A thrall is a captive owned by a mercenary company\'s leader, kept in a cell at the fort to work it; some go out on quests with the squad. Write what a thrall of the disposition given says to the leader at four moments, a quarter of the lines each:',
+    Object.entries(SPEECH_KINDS).map(([k, d]) => `${k}: ${d}`).join('\n'),
+    SPEAK.replace(' They speak to the leader as "you", or with no address at all, and name nobody.', ''),
+    'Every line is said by someone who knows they are a thrall and speaks from that place (the designer: "\"unchain me\" should not be there. the dialgoues should be such that the thralls knows theyre thralls"). They may resent it, sulk, grumble or obey grudgingly, or be glad of it, as their disposition is; they do as they are told: they may grumble, sulk, warn or complain, but the leader decides, so they never tell the leader what to do, where to stand or when to go. They speak as owned, never as a hired hand: they never ask to be let go or bargain for anything (a wish for home may show, as a wish). Being held shows in plain words (kept here, locked up, yours, a thrall), never in the gear on them.',
+    'One to twelve words a line; many short. Jokes and threats are plain, as a person would really say them, never a set-up and a punchline. Every line shows how a thrall of that disposition feels about the leader and being held, in their own plain words, and fits any thrall of it, man or woman, of any people. They speak to the leader as "you" or with no address, and name nobody. A thrall may call the leader "master" where it suits them: often for the obedient, loyal or content, seldom for the rest. Adult and safe for work: a flirt may tease or pay a compliment as in a teen-rated game; nothing sexual.',
+    'Write each line as the moment, a bar, then the line: "job | Fine. Where do you want me?".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, `lines, about ${Math.round(n / 4)} for each moment (greeting, job, quest, thanks)`)}`,
+  words: [1, 12], chars: 80, spoken: true, tags: () => Object.keys(SPEECH_KINDS),
+  check: (x: string, key: string) => !THRALL_GENDERED.test(x) && !NOT_THRALL.test(x) && (MUFFLED.has(key) ? MUFFLE(x) : !MUFFLE(x)),
+};
+
+export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech];
