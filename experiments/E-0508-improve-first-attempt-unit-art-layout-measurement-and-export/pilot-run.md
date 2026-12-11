@@ -13,3 +13,29 @@ The one-shot `python3 pilot.py run PLAN_SHA PREFLIGHT_SHA` uses the reviewed cap
 The committed layout and measurement procedure was frozen at controller commit `f083f8b28`. Capture SHA-256 `631c977c0ede7a7d37d2d920d8193c29406e8c5c8bac929efafacd9000a930b5`. The frozen, zero-provider preflight repeated the four merc/thrall combined prompt variants and saved-read replay, validated all 21 export paths, and rejected deliberately modified output bytes. Preflight SHA-256 `0baae5c490c4e45f2287d3b8711d4aec55542888b4d43c3f1def44943f97e6ec`.
 
 The one-shot service `airaider-e0508-first-attempt-pilot-v1.service`, invocation `0bc5085599fe471c801e7108f1d60ec9`, persisted its start at 18:44:59.398637 UTC on December 11 (01:44:59 WIB on December 12). The first transparent request for `elf-woman/polearm-4` was persisted at 18:44:59.497689 UTC. Status is running. Exact sources, receipts and every outcome will be added below after terminal drain.
+
+## Terminal and adjudication
+
+The one-shot pilot finished at 19:01:50.478232 UTC on December 11 (02:01:50 WIB December 12), with 16 first-attempt native PNGs from 16 source requests and eight combined Luna-medium receipts. Every look reached its single combined read. There were no native early holds and no wide-attack FX flag. Two looks used the standing anatomy board, with one accepted and one rejected. The pilot is a small selected sample, so these outcomes do not estimate a production-wide acceptance rate.
+
+| Kind | Look | Terminal machine result | Adjudication |
+|---|---|---|---|
+| Merc | `elf-woman/polearm-4` | Verified | Pass. Standing anatomy recheck accepted. |
+| Merc | `orc-man/weapon-and-shield-4` | Verified | Unresolved quality hold. Positive idle and work booleans conflict with the read's note about insufficiently distinct paired poses. |
+| Merc | `wolfkin-woman/unarmed-4` | Verified | Pass. |
+| Merc | `catkin-man/lightning-magic-4` | Verified | Pass. |
+| Thrall | `orc-man/thrall-artistry-2` | Sprite hold | Kit false and wind-up unarmed strike anchor off the figure. The read offered no additional note. |
+| Thrall | `dragonkin-woman/thrall-mining-2` | Sprite hold | Outfit and restraint false. The read could not see the specified rawhide cuffs. |
+| Thrall | `catkin-woman/thrall-cooking-3` | Sprite hold | Restraint false. The read could not see the specified collar or separate manacles. |
+| Thrall | `westerner-man/thrall-melee-2` | Sprite hold | Standing anatomy recheck rejected. Positive restraint boolean also conflicts with the note that no obvious worn restraint was visible. |
+
+The accepted pilot count is three mercs and zero thralls. The terminal checkpoint automatically published four merc entries, media `6b2e4219efaef906f5cbd0947663584bfe79c7e6` before registry `dbbec6032b5d99cbc9f1856aaa5a8c1531a6c3f5`. Only `orc-man/weapon-and-shield-4` was withdrawn from the installed registry after adjudication. All 21 published files for that look matched their exact pilot counterparts and remain in the media repository. The original terminal result, gallery, receipts, source images and derived exports retain their bytes. There were no new calls or rerolls.
+
+| Evidence | SHA-256 |
+|---|---|
+| `raw/first-attempt-pilot-v1/finished.json` | `bd5e46a6088ed792019f800531d592966bc4212e977cb2ce4a0a5d713352f79c` |
+| `raw/first-attempt-pilot-v1/receipt-index.json` | `e39390fda8962b416f3fc08891696bfc419358b954c1c444a7d81de93311b660` |
+| `raw/first-attempt-pilot-v1/index.html` | `e230264154678f9b2dc415d6a531f40a029cce39a1bb1ec0bb2206865513b021` |
+| `raw/pilot-adjudication.json` | `9fe68fe6f27680d57ad1a8bbf555960eead13d6bfa3feb55231eef9991c0946e` |
+
+The local gallery reports the original machine outcome. The table above and the separate adjudication carry the quality finding. Both production queues remain stopped while the next procedure revision addresses captive gear and makes combined review fields agree with the reported defects.
