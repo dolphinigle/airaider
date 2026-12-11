@@ -452,6 +452,14 @@
     "drawnCm": 187.0,
     "source": "E-0450:catkin-man/unorthodox-magic-2"
   },
+  "catkin-man/unorthodox-magic-3": {
+    "base": "img/units/shared/catkin-man/unorthodox-magic-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-man/unorthodox-magic-3"
+  },
   "catkin-man/unorthodox-ranged-3": {
     "base": "img/units/shared/catkin-man/unorthodox-ranged-3",
     "canvas": "v3",
@@ -3912,6 +3920,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-melee-3"
   },
+  "elf-woman/unorthodox-ranged-2": {
+    "base": "img/units/shared/elf-woman/unorthodox-ranged-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 173.9968548673464,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/unorthodox-ranged-2"
+  },
   "elf-woman/unorthodox-ranged-3": {
     "base": "img/units/shared/elf-woman/unorthodox-ranged-3",
     "canvas": "v3",
@@ -6988,9 +7004,9 @@
   },
   "westerner-man/holy-7": {
     "base": "img/units/shared/westerner-man/holy-7",
+    "canvas": "v3",
     "cm": 184,
     "drawnCm": 184,
-    "canvas": "v3",
     "source": "E-0493:m51-mxhr6hmz"
   },
   "westerner-man/intimidation-1": {
@@ -8475,6 +8491,14 @@
     "cm": 163,
     "drawnCm": 163.0,
     "source": "E-0450:wolfkin-woman/alchemy-2"
+  },
+  "wolfkin-woman/animal-companion-3": {
+    "base": "img/units/shared/wolfkin-woman/animal-companion-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 162.24420369498088,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/animal-companion-3"
   },
   "wolfkin-woman/animal-handling-1": {
     "base": "img/units/wolfkin-woman/animal-handling",
