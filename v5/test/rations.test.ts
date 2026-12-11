@@ -84,6 +84,7 @@ describe('D-0449, D-0451: rations with no building, no Morale before it', () => 
     thrall.thrall = true;
     s.roster.thralls.push(thrall);
     Object.assign(s.stock, { herbs: 100, linen: 100, rags: 100 });
+    s.base.control = 1e9; // D-1103 point 1433: full Control (a thrall's dread goods are drawn at its share)
     consumeNeeds(s, []);
     expect([s.stock.herbs, s.stock.linen, s.stock.rags]).toEqual([100, 100, 100]);
     s.base.buildings[room] = makeBuilding(room);

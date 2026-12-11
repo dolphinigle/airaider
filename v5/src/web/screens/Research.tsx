@@ -19,6 +19,7 @@ import { RecipeNote } from './common';
 import { JobWhoIcons } from '../icons';
 import { GoodIcon, GoodLink, GoodOr } from '../GoodIcon';
 import { GOODS } from '../../engine/data';
+import { treeOf } from '../../engine/base/tree';
 import { InUse } from './Building';
 import type { ScreenProps } from './props';
 import { setView, useResearchView } from '../researchView';
@@ -124,6 +125,7 @@ function SidePanel({ s, cs, send, n, t }: { s: GameState; cs: Choice[]; send: Se
   const where = [t.building, n.branch === 'gold' ? 'Gold levels' : step?.name].filter(Boolean).join(' · ');
   const verb = n.branch === 'build' ? 'Build' : n.branch === 'research' ? 'Research' : 'Buy';
   // D-1103 point 1420: the good the node is about (its own, else its key's: "yield:woodenware", "gold:wheat")
+  const uses = treeOf(t.building).find(x => x.id === n.key)?.consumes ?? []; // D-1103 point 1434 (the designer: "toggles in upgrade screen should also be clickable the goods")
   const kg = /^(yield|gold):/.test(n.key) ? n.key.slice(n.key.indexOf(':') + 1) : undefined, ng = n.good ?? (kg && GOODS[kg] ? kg : undefined);
   return (
     <Panel className="rs-side" testid="rs-side">
@@ -134,6 +136,7 @@ function SidePanel({ s, cs, send, n, t }: { s: GameState; cs: Choice[]; send: Se
         </div>
         {n.flavour && <p className="rs-flavour">{n.flavour}</p>}
         {ng && <GoodLink good={ng} className="rs-goodlink"><GoodIcon good={ng} /> What is {ng} for? ▸</GoodLink>}{/* D-1103 point 1420 */}
+        {uses.length > 0 && <p className="rs-uses" data-testid="rs-uses">Uses {uses.map((g, i) => <span key={g}>{i > 0 && ' or '}<GoodLink good={g} /></span>)}</p>}{/* D-1103 point 1434: a toggle's goods, each a link to its card */}
       </div>
       <div className="rs-c2">
         <p className="rs-sline">{n.line}</p>

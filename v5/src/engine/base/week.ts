@@ -550,13 +550,18 @@ export const noFed = (): FedShares => ({ Food: {}, Drink: {} });
  */
 export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Record<string, number> {
   const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
+  const held = s.roster.thralls.length ? weekControlShare(s) : 1; // D-1103 point 1433: the thralls' draws are at this share (baskets)
   for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) { u.needs = {}; u.needParts = {}; if (!u.thrall) u.unmet = Object.keys(P.morale.unmetPenalty); } // a need with no basket is unmet
   if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
   const lines = new Map<string, { good: string; amount: number; who: string; need: string; units: number; thrall: boolean; cover: number; wear: boolean }>();
   for (const b of bs) {
     for (const [g, n] of Object.entries(draws(b))) {
-      const x = n * (cover[g] ?? 1); s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); want(s, g, n);
+      // D-1103 point 1433 (the designer: "if thrall terror is reduced because not enough control vs defiance ... their needs should also be
+      // reduced proporitonally ... the 25 should be "refunded""): a thrall's dread goods leave the stock at the week's Control share (its
+      // Terror is that share of its scores, setMorale); a ration (its upkeep, no Terror) whole; the share-out and the scores read the whole basket
+      const k = b.unit.thrall && !b.ration ? held : 1;
+      const x = n * (cover[g] ?? 1) * k; s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); want(s, g, n * k);
       // D-0740: the need's line: its building, or the ration drawn while that building is not serving
       const who = b.ration ? 'Ration' : NEED_BUILDING[b.need as keyof typeof NEED_BUILDING], key = `${g}|${who}|${b.need}|${b.unit.thrall ? 't' : 'm'}`;
       const l = lines.get(key) ?? { good: g, amount: 0, who, need: b.need, units: 0, thrall: !!b.unit.thrall, cover: cover[g] ?? 1, wear: !isConsumed(g) };
@@ -582,7 +587,7 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
   { const svc = Math.round(staffTerror(s) * 100) / 100; if (svc > EPS) for (const t of s.roster.thralls) t.needs.Service = svc; }
   for (const l of lines.values()) {
     const bname = NEED_BUILDING[l.need as keyof typeof NEED_BUILDING], who = plural(l.units, l.thrall ? 'thrall' : 'merc');
-    const how = `${needName(l.need)} for ${who}${l.wear ? ' (wears out slowly)' : ''}${l.who === 'Ration' ? (s.base.buildings[bname] ? `: the ${bname} is not serving` : `: no ${bname}`) : ''}`;
+    const how = `${needName(l.need)} for ${who}${l.wear ? ' (wears out slowly)' : ''}${l.who === 'Ration' ? (s.base.buildings[bname] ? `: the ${bname} is not serving` : `: no ${bname}`) : ''}${l.thrall && held < 1 - EPS ? ` (at ${Math.round(held * 100)}%: Control short)` : ''}`; // D-1103 point 1433
     flowLine(s, l.good, l.amount, l.who, how, l.cover < 1 - EPS ? `${needName(l.need)} for ${who}: each got ${Math.round(l.cover * 100)}% of their share` : undefined);
   }
   const used: Record<string, number> = {};

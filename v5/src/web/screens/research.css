@@ -122,3 +122,5 @@ img.grey { filter: grayscale(1) opacity(.65); }
 }
 @media (prefers-reduced-motion: reduce) { .ub-tile, .rs-reveal { transition: none; animation: none; } }
 .k-drawer .rs-sname { display: none; }
+/* D-1103 point 1434: a toggle's goods in the side panel, each a link to its card */
+.rs-uses { margin: var(--s2) 0 0; font: 600 var(--t-sm) var(--body); display: flex; flex-wrap: wrap; align-items: center; gap: var(--s1); }
