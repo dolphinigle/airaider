@@ -31,3 +31,18 @@ Fresh `keyed-findings-v1` receipts put every required category in one `visual` o
 | Thrall with standing-scale anatomy | 1,367 | 1,403 |
 
 The thrall increase carries the complete written kit and restraints. The ten-word system prompt is identical. The zero-provider capture at raw/combined-review-keyed-v1 has manifest SHA-256 `8df78eaa10238f11f0b232d1009f3256403f808c99d91810858bfaeb49e63bc1`. It replays a saved full-canvas receipt and a saved cropped-board receipt byte for byte, retains the held Westerner's anatomy result, checks both contradiction examples as local field fixtures, and verifies one simulated keyed read through the existing delivery path. The eight source pairs and their review receipts stay in their original run. The next fresh pilot tests whether the revised report captures quality defects consistently.
+
+## Grounded clean view and structural restraints
+
+The second pilot's LIGHT cuff result confirmed visible wrist cuffs but could not identify the fully authored tan rawhide and cord construction. The 150 px canvas height in the review strip also made fine components difficult to read. The LIGHT result stays held. The next revision judges readable form, count, placement, links and distinctive structure across the sheet. Match the material family when visible. Small ties, stitching and grain can be indistinct. Work and gait still have to fit the restraint, with floor attachments limited to rest. This follows D-0913's structural choices and E-0485's existing allowance for indistinct trim. The prompt shortens the controlled finish phrases in the restraint reference. The draw spec and full written kit remain exact.
+
+The new first attachment shows the same delivered sprites at a uniform 292–300 px canvas height in the four checked cases. Pair labels sit clear of the art, the complete vertical frame is preserved, and horizontal cropping removes only empty canvas. The checked boards are 1536 × 656 or 1536 × 672. The existing Image 1 is replaced within five normal or six standing-scale attachments to the same single Luna call. The legacy strip and original review receipts retain their previous pixels and semantics.
+
+| Full prompt | Prior keyed | Grounded view |
+| --- | ---: | ---: |
+| Merc with native height | 1,220 | 1,227 |
+| Merc with standing-scale anatomy | 1,366 | 1,373 |
+| Thrall with native height | 1,291 | 1,318 |
+| Thrall with standing-scale anatomy | 1,403 | 1,426 |
+
+New `grounded-visual-v1` evidence binds the ordered attachments, the sidecar, the Image 1 PNG, and each of the 14 source sprite hashes. The offline capture is raw/combined-review-grounded-v2, with manifest SHA-256 `a39e4fd9779db9172c28c0c560243b882ebf59f3845458d0e1bc73c138fa43c3`. It replays saved full-canvas, cropped-coordinate, and prior keyed receipts byte for byte. One simulated modern combined read passes and reuses the exact saved evidence. A changed sidecar is rejected. LIGHT and MIDDLE captures retain the expected pair and separate pieces, and distinguish structural gear from microdetail. No provider calls were made.

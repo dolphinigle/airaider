@@ -10,9 +10,9 @@ import sys
 from pathlib import Path
 
 from alpha_export import bound_alpha, validate_with_alpha
-from cut import cut
+from cut import VISUAL_IMAGE, VISUAL_LAYOUT, VISUAL_VIEW, cut, game_visual
 from height import SPRITE_REVIEW_POLICY as POLICY, SPRITE_REVIEW_SOURCES as SOURCES, completed_height_read
-from install import CutoutAlphaError, FX_ROLES, digest, load, replace_json, validate_images
+from install import CutoutAlphaError, FX_ROLES, SPRITES, digest, load, replace_json, validate_images
 from motion import duplicates, sample
 from review import REVIEW_FIELDS
 from scale_review import LANDMARK_REQUEST, decision, eligible, ruler_board
@@ -205,7 +205,7 @@ def calibrate(report, answer, call):
 
 
 def prompt_for(spec, roles, types, scale_cases, image_count, *, view_format=ATTACK_VIEW,
-               response_format=None, work_kit=False):
+               response_format=None, work_kit=False, visual_view=None, visual_criteria=None):
     gear = spec['gear'].split('. Finish the carried tools', 1)[0]
     kit = gear if work_kit else re.split(r' (?:and|with) ', gear, maxsplit=1)[0]
     outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
@@ -242,10 +242,13 @@ Each role has "points", "items" and "sources". Use empty arrays when there are n
     if response_format == KEYED_FINDINGS:
         policy = ('Use every category below in the top-level "visual" object. For each, use null for a clear pass, a short '
                   'reason for a visible defect, or "Uncertain: …" when you cannot tell.\n'
-                  + VISUAL_CRITERIA)
+                  + (visual_criteria or VISUAL_CRITERIA))
+    clean_view = 'Image 1 is the clean strip for visual review only.'
+    if visual_view == VISUAL_VIEW:
+        clean_view = 'Image 1 shows the clean exported sprites at a shared display scale. Use it for visual findings.'
     prompt = (f"Review {spec['name']}, an adult {spec['race']} {spec['gender']}. "
               f"Expected body: {spec['body']}. Outfit: {outfit.rstrip('.')}. Main kit: {kit}.\n"
-              f"Image 1 is the clean strip for visual review only.\n{policy}\n\n{height}\n{fx}")
+              f"{clean_view}\n{policy}\n\n{height}\n{fx}")
     if scale_cases:
         if view_format == ATTACK_VIEW:
             anatomy_roles = ', '.join(('idle', *scale_cases))
@@ -281,6 +284,34 @@ def numbered_views(directory, fx, groups, cached, view_format):
     return images, view
 
 
+def visual_attachment(directory, cache, prepared_ok, visual_view, asset_hashes):
+    if visual_view is None:
+        return directory / 'game-strip.jpg', None
+    image, layout = directory / VISUAL_IMAGE, directory / VISUAL_LAYOUT
+    if not prepared_ok:
+        try:
+            rendered = game_visual(directory)
+        except ValueError as error:
+            raise ReviewHold(str(error)) from error
+        if rendered != image:
+            raise ReviewHold('Unexpected clean sprite image path')
+    if not image.is_file() or not layout.is_file():
+        raise ReviewHold('Missing or unsupported clean sprite view')
+    proof = load(layout)
+    image_sha256 = digest(image)
+    sprites = {f'u-{role}.webp': asset_hashes[f'u-{role}.webp'] for role in SPRITES}
+    frames = proof.get('frames', [])
+    if (proof.get('version') != visual_view or proof.get('image_sha256') != image_sha256
+            or len(frames) != len(sprites)
+            or {f'u-{frame["role"]}.webp': frame['source_sha256'] for frame in frames} != sprites):
+        raise ReviewHold('Clean sprite layout does not match the delivered sprite exports')
+    layout_sha256 = digest(layout)
+    if prepared_ok and (cache.get('visual_layout_sha256') != layout_sha256
+                        or cache['images'].get(image.name) != image_sha256):
+        raise ReviewHold('Prepared clean sprite image or layout bytes changed')
+    return image, layout_sha256
+
+
 def archive_legacy_delivery(directory):
     """Keep a legacy review, its inputs and the immutable WebPs it examined."""
     marker = next((directory / name for name in ('review.json', 'checkpoint.json')
@@ -312,10 +343,13 @@ def run(directory, prepare_only=False):
     cache = old_receipt or prepared
     view_format = cache.get('view_format') if cache else ATTACK_VIEW
     response_format = cache.get('response_format') if cache else KEYED_FINDINGS
+    visual_view = cache.get('visual_view') if cache else VISUAL_VIEW
     if view_format not in (None, ATTACK_VIEW):
         raise ReviewHold('Unknown sprite review coordinate view')
     if response_format not in (None, KEYED_FINDINGS) or (response_format and view_format != ATTACK_VIEW):
         raise ReviewHold('Unknown sprite review response format')
+    if visual_view not in (None, VISUAL_VIEW) or (visual_view and response_format != KEYED_FINDINGS):
+        raise ReviewHold('Unknown clean sprite review format')
     cached_assets = cache.get('sha256', {})
     prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
                    and cached_assets and all((directory / name).is_file() for name in cached_assets)
@@ -346,9 +380,11 @@ def run(directory, prepare_only=False):
     fx = fx_module()
     name, layout, groups, _ = fx.frame_paths(f'u={directory / "u"}:merc')
     boards, attack_view = numbered_views(directory, fx, groups, prepared_ok, view_format)
-    images = [directory / 'game-strip.jpg', directory / 'idle-ruler.jpg', *boards]
+    clean_view, layout_sha256 = visual_attachment(directory, cache, prepared_ok, visual_view, asset_hashes)
+    images = [clean_view, directory / 'idle-ruler.jpg', *boards]
     prompt = prompt_for(load(directory / 'spec.json'), [role for group in groups for role, _ in group],
-                        fx, scale_cases, len(images), view_format=view_format, response_format=response_format)
+                        fx, scale_cases, len(images), view_format=view_format, response_format=response_format,
+                        visual_view=visual_view)
     if scale_cases:
         images.append(ruler_board(directory, scale_cases))
     (directory / 'sprite-review-prompt.txt').write_text(prompt + '\n')
@@ -362,6 +398,10 @@ def run(directory, prepare_only=False):
         evidence['alpha_derivation'] = bound_alpha(directory)
     if response_format:
         evidence['response_format'] = response_format
+    if visual_view:
+        evidence['visual_view'] = visual_view
+        evidence['visual_layout_sha256'] = layout_sha256
+        evidence['image_order'] = [image.name for image in images]
     replace_json(prepared_path, evidence)
     if prepare_only:
         print(f"Rendered {evidence['word_count']} words across {len(images)} images.")
@@ -393,6 +433,7 @@ def run(directory, prepare_only=False):
             or native_hash != digest(native_path)
             or evidence['images'] != hashes(directory, evidence['images'])
             or (view_format and evidence['alpha_derivation'] != bound_alpha(directory))
+            or (visual_view and layout_sha256 != digest(directory / VISUAL_LAYOUT))
             or evidence['prompt_sha256'] != digest(directory / 'sprite-review-prompt.txt')):
         raise ReviewHold('Source, delivery or attached evidence bytes changed during review')
     answer = read_answer(receipt['answer'], unique=bool(response_format)) if view_format else cut.first_json(receipt['answer'])
@@ -411,6 +452,9 @@ def run(directory, prepare_only=False):
     report['sprite_policy'] = POLICY
     if response_format:
         review['response_format'] = response_format
+    if visual_view:
+        report['visual_view'] = visual_view
+        review['visual_view'] = visual_view
     review.update(policy=POLICY, ok=ok, visual_ok=visual_ok, portraits='pending',
                   model='gpt-6-luna', sha256=asset_hashes, sources=source_hashes, motion=motion,
                   read_sha256=digest(receipt_path), fx_sha256=digest(directory / 'u.fx.json'),

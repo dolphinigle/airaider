@@ -31,6 +31,18 @@ FINDINGS_CRITERIA = VISUAL_CRITERIA.replace(
     'kit (expected tool, weapon or natural strike)',
     'kit (expected combat gear in action and every written work tool across Work A/B. Keepsakes are worn details)',
 )
+STRUCTURAL_CRITERIA = FINDINGS_CRITERIA.replace(
+    'restraint (expected worn gear is consistent and allows work and gait. Floor attachment only in rest)',
+    'restraint (readable pieces, count, placement, links and signature across poses. Match material family where visible. '
+    'Small ties, stitching and grain may be indistinct. Work and gait stay within reach; floor attachment only in rest)',
+)
+MATERIAL_APPEARANCE = {
+    'tan rough rawhide tied with cord': 'tan rawhide',
+    'brown rough rawhide with saddle stitching': 'brown rawhide',
+    'rough hammered iron': 'iron',
+    'dull riveted iron': 'iron',
+    'brushed dark iron': 'dark iron',
+}
 
 
 def png_modes(directory):
@@ -52,12 +64,14 @@ def current_code_evidence(directory):
     proof = (directory / ALPHA_PROOF).exists()
     sources = (*PREPARED, 'splash.png', 'sheet.png', 'prepared.json')
     files = ('sprite-prepared.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt', *code['images'], *EXPORTS)
+    if code.get('visual_view'):
+        files += (sprite.VISUAL_LAYOUT,)
     if proof:
         files += (ALPHA_PROOF, 'u-splash.source-alpha254.webp')
     if inputs != sprite.hashes(directory, inputs):
         raise ValueError('Rendered review evidence has stale source hashes')
     return {'inputs': sprite.hashes(directory, sources), 'delivery': sprite.hashes(directory, files),
-            'alpha_derivation': proof, 'words': code['word_count'], 'images': list(code['images'])}
+            'alpha_derivation': proof, 'words': code['word_count'], 'images': code.get('image_order', list(code['images']))}
 
 
 def check_code_evidence(directory):
@@ -94,6 +108,12 @@ def with_thrall_policy(concept, operation):
     def prompt(spec, roles, types, scale_cases, image_count, **options):
         if options.get('response_format') == sprite.KEYED_FINDINGS:
             expected = restraint.get('worn') or 'unbound'
+            if options.get('visual_view') == sprite.VISUAL_VIEW:
+                for finish, material in MATERIAL_APPEARANCE.items():
+                    expected = expected.replace(finish, material)
+                baseline = prompt_for(spec, roles, types, scale_cases, image_count, work_kit=True,
+                                      visual_criteria=STRUCTURAL_CRITERIA, **options)
+                return f'Expected restraint pieces and links: {expected}.\n' + baseline
             baseline = prompt_for(spec, roles, types, scale_cases, image_count, work_kit=True, **options)
             return f'Expected worn restraints: {expected}.\n' + baseline
         baseline = prompt_for(spec, roles, types, scale_cases, image_count, **options)
