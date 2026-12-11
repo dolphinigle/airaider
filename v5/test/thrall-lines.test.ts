@@ -167,3 +167,61 @@ describe('D-1103 point 1388: the GUI shows a thrall\'s line', () => {
     expect(card).toMatch(/<SpeechBubble m=\{m\} line=\{mercCardLine\(s, m\)\}/);
   });
 });
+
+describe('D-1103 point 1388: a thrall\'s greeting and lines are editable like a merc\'s (point 1259\'s edits)', () => {
+  const made = (d = 'Defiant'): { s: GameState; id: string } => {
+    const { s: s0, c } = pit(d);
+    const s = step(week(lesson(s0, c)), { t: 'aiText', id: `thrall:${c.id}:${d}`, out: REPLY }).state;
+    return { s, id: c.id };
+  };
+  const edit = (s: GameState, id: string, field: 'greeting' | 'barkJob' | 'barkQuest' | 'barkGift' | 'disposition', value: string): GameState => {
+    const r = step(s, { t: 'edit', merc: id, field, value });
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    return r.state;
+  };
+  it('an edited greeting and job line are what the card, the bark and the text UI say', () => {
+    let { s, id } = made();
+    s = edit(edit(s, id, 'greeting', 'Back again. I kept the floor clean.'), id, 'barkJob', 'Fine. I am on it.');
+    const th = s.roster.thralls.find(x => x.id === id)!;
+    expect(th.playerLines).toEqual(['greeting', 'job']);
+    expect([greetingOf(s, th), mercCardLine(s, th), barkOf(s, th, 'job')]).toEqual(['Back again. I kept the floor clean.', 'Back again. I kept the floor clean.', 'Fine. I am on it.']);
+    const ev: GameEvent[] = []; bark(s, th, 'job', ev);
+    expect(eventLine(ev[0]!)).toBe(`💬 ${th.name}: “Fine. I am on it.”`);
+    s.screen = { name: 'merc', id, from: 'base' };
+    const card = renderScreen(s, []);
+    expect(card).toContain('Greeting: “Back again. I kept the floor clean.”');
+    expect(card).toContain('given a job “Fine. I am on it.”');
+    expect(card).toMatch(/edit \S+ speechExamples\|speech\|persona\|greeting\|barkJob\|barkQuest\|barkGift/);
+  });
+  it('a disposition change keeps the player\'s lines, drops the AI\'s, asks again, and the new reply leaves the player\'s alone', () => {
+    let { s, id } = made();
+    s = edit(edit(s, id, 'greeting', 'Back again. I kept the floor clean.'), id, 'barkJob', 'Fine. I am on it.');
+    s = edit(s, id, 'disposition', 'Resigned');
+    let th = s.roster.thralls.find(x => x.id === id)!;
+    expect(th.greeting).toBe('Back again. I kept the floor clean.');
+    expect(th.barks).toEqual({ job: ['Fine. I am on it.'] });
+    expect(THRALL_SPEECH['Resigned/quest']).toContain(barkOf(s, th, 'quest'));
+    expect(thrallReqs(s).map(r => r.id)).toEqual([`thrall:${id}:Resigned`]);
+    s = step(s, { t: 'aiText', id: `thrall:${id}:Resigned`, out: REPLY }).state;
+    th = s.roster.thralls.find(x => x.id === id)!;
+    expect(th.greeting).toBe('Back again. I kept the floor clean.');
+    expect(th.barks).toEqual({ job: ['Fine. I am on it.'], quest: REPLY.lines.quest, gift: REPLY.lines.gift });
+    // cleared: back to the AI's or the pool's
+    s = edit(s, id, 'barkJob', '');
+    expect(s.roster.thralls.find(x => x.id === id)!.playerLines).toEqual(['greeting']);
+  });
+  it('a gagged thrall\'s lines edit too; a captive\'s still refuse', () => {
+    let { s, id } = made('Gagged obedient');
+    s = edit(s, id, 'barkQuest', 'Mm-hm!');
+    expect(barkOf(s, s.roster.thralls.find(x => x.id === id)!, 'quest')).toBe('Mm-hm!');
+    const p = pit();
+    const r = step(p.s, { t: 'edit', merc: p.c.id, field: 'greeting', value: 'Hello.' });
+    expect(r.events.some(e => e.t === 'error' && /A captive greets no one/.test(e.text))).toBe(true);
+  });
+  it('the GUI\'s edit panel shows the greeting and line rows for any unit but a captive', async () => {
+    const { readFileSync } = await import('node:fs'), src = readFileSync(new URL('../src/web/screens/MercArt.tsx', import.meta.url), 'utf8');
+    expect(src).toContain('mute = !!m.captive');
+    expect(src).toContain("{!mute && row('greeting',");
+    expect(src).toContain('{!mute && BARK.map(');
+  });
+});

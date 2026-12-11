@@ -24,6 +24,7 @@ import { dropLessons, evictUnit, freeCells, freeRooms, houseUnit, lessonsOf, man
 import { baseLevel, convertSkill, maxHp, topLevel, unitStar } from './index';
 import { PIT, findCaptive, freePens } from './captives';
 import { dispositionOf } from './archetypes';
+import { dropAiLines } from './body';
 
 const EPS = 1e-9;
 export const CONVERTS: readonly Convert[] = ['thrall', 'merc'];
@@ -147,7 +148,7 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   c.hp = maxHp(c);
   if (thrall && !c.disposition && dispositionOf(c)) c.disposition = dispositionOf(c); // D-1103 point 1141: its disposition, stored as it becomes a thrall
   if (thrall) thrallRequest(s, c); // point 1388: asked at the lesson; again here only if no reply landed (none waits for a gagged one)
-  else { delete c.greeting; delete c.barks; } // point 1388: a won-over merc drops lines it spoke as a thrall (a captive has no other)
+  else dropAiLines(c); // point 1388: a won-over merc drops the lines the AI wrote it as a thrall (the player's stay)
   (thrall ? ro.thralls : ro.mercs).push(c);
   houseUnit(s, c.id, thrall);
   tally(s, thrall ? 'enthrall' : 'winOver');

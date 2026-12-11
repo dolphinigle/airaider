@@ -28,7 +28,7 @@ import type {
   AbilityMod, AiRequest, BarkOn, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, GAGGED, THRALL_MANNER, thrallSpeechGloss, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, GAGGED, playerLine, THRALL_MANNER, thrallSpeechGloss, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
@@ -382,7 +382,9 @@ export function momentRequest(s: GameState, i: Interaction, fallback: string): v
 export function thrallRequest(s: GameState, m: Merc): void {
   const d = dispositionOf(m), id = `thrall:${m.id}:${d}`;
   s.ai.requests = s.ai.requests.filter(r => r.kind !== 'thrall' || r.ref !== m.id || r.id === id);
-  if (!d || GAGGED.has(d) || m.greeting || m.barks || s.ai.requests.some(r => r.id === id)) return;
+  // a reply landed (an AI line stands), or the player wrote every line: nothing to ask
+  const kinds = ['greeting', 'job', 'quest', 'gift'] as const, has = (k: typeof kinds[number]): boolean => (k === 'greeting' ? !!m.greeting : !!m.barks?.[k]?.length);
+  if (!d || GAGGED.has(d) || kinds.some(k => has(k) && !playerLine(m, k)) || kinds.every(k => playerLine(m, k)) || s.ai.requests.some(r => r.id === id)) return;
   const key = `${s.seed}:${m.id}:${d}`, like = (on: 'greeting' | BarkOn): string[] => dealtThrallLines(key, d, on, 2);
   const speech = THRALL_MANNER[d] ? '' : (m.speech ?? '').split(';')[0]!.trim(), gloss = thrallSpeechGloss(d); // point 1388: a ruled manner stands alone (the cold read found "clipped, sullen" fighting Brainwashed's)
   put(s, {
@@ -629,8 +631,8 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
 function applyThrall(s: GameState, req: Req<'thrall'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
   const m = anyUnit(s, req.ref);
   if (!m || dispositionOf(m) !== req.disposition) return;
-  if (typeof ok.greeting === 'string') m.greeting = ok.greeting;
-  if (ok.lines) m.barks = ok.lines as Merc['barks'];
+  if (typeof ok.greeting === 'string' && !playerLine(m, 'greeting')) m.greeting = ok.greeting;
+  if (ok.lines) m.barks = { ...(m.barks ?? {}), ...Object.fromEntries(Object.entries(ok.lines as Record<string, string[]>).filter(([on]) => !playerLine(m, on as BarkOn))) }; // the player's edited lines stay
   if (m.thrall && m.greeting) say(ev, `${m.name}: “${m.greeting}”`);
 }
 
@@ -699,8 +701,8 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
   if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
-  if (typeof ok.greeting === 'string') m.greeting = ok.greeting; // D-0594
-  if (ok.lines && !m.captive && !m.thrall) m.barks = ok.lines as Merc['barks']; // D-0625, D-0626
+  if (typeof ok.greeting === 'string' && !playerLine(m, 'greeting')) m.greeting = ok.greeting; // D-0594; D-1103 point 1388: an edited one stays
+  if (ok.lines && !m.captive && !m.thrall) m.barks = { ...(m.barks ?? {}), ...Object.fromEntries(Object.entries(ok.lines as Record<string, string[]>).filter(([on]) => !playerLine(m, on as BarkOn))) }; // D-0625, D-0626; point 1388
   const bg = m.traits.find(t => t.kind === 'background');
   if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
   if (!hidden) say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`); // a hidden recruit is news only at its reveal

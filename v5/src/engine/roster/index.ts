@@ -42,7 +42,7 @@ export * from './starup';
 export * from './archetypes';
 export * from './value';
 export * from './body';
-import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit, applyLookWritten } from './body';
+import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit, applyLookWritten, dropAiLines } from './body';
 import { dispositionOf, fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
@@ -1346,8 +1346,8 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       if (!m) return err(ev, 'No such unit.');
       const was = cmd.field === 'disposition' ? dispositionOf(m) : '';
       applyEdit(m, cmd.field, cmd.value, ev);
-      // D-1103 point 1388: a new disposition drops the thrall's own lines (its new pool speaks meanwhile) and asks for new ones
-      if (was && dispositionOf(m) !== was) { delete m.greeting; delete m.barks; if (becomingThrall(s, m)) thrallRequest(s, m); else s.ai.requests = s.ai.requests.filter(r => r.kind !== 'thrall' || r.ref !== m.id); }
+      // D-1103 point 1388: a new disposition drops the thrall's AI-written lines (its new pool speaks meanwhile; the player's edited lines stay) and asks for new ones
+      if (was && dispositionOf(m) !== was) { dropAiLines(m); if (becomingThrall(s, m)) thrallRequest(s, m); else s.ai.requests = s.ai.requests.filter(r => r.kind !== 'thrall' || r.ref !== m.id); }
       return;
     }
     case 'artDrawn': return applyArtDrawn(rosterUnit(s, cmd.merc), cmd.look, cmd.art, ev);

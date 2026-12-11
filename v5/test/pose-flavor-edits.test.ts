@@ -210,21 +210,21 @@ describe('D-1103 point 1259: every flavor line is an edit, stored as typed', () 
     expect(text).toContain('speechExamples|speech|persona|voice|greeting|barkJob|barkQuest|barkGift');
   });
 
-  it('a thrall: speech samples, way of speaking and persona edit as a merc\'s; no greeting or job lines (D-0613); the text UI takes them', () => {
+  it('a thrall: speech samples, way of speaking, persona, greeting and lines edit as a merc\'s (D-1103 point 1388); the text UI takes them', () => {
     let s: GameState = newGame({ seed: 4 });
     const th = newMerc(s, { rng: seedRng(99), id: 'm901', thrall: true });
     s.roster.thralls.push(th);
     s = step(s, { t: 'edit', merc: th.id, field: 'speechExamples', value: 'Yes, master.\nAs you say.' }).state;
     s = step(s, { t: 'edit', merc: th.id, field: 'persona', value: 'Quiet, watchful captive' }).state;
     expect(s.roster.thralls[0]!).toMatchObject({ speechExamples: ['Yes, master.', 'As you say.'], persona: 'Quiet, watchful captive' });
-    expect(step(s, { t: 'edit', merc: th.id, field: 'greeting', value: 'Hi' }).events.some(e => e.t === 'error')).toBe(true);
-    expect(step(s, { t: 'edit', merc: th.id, field: 'barkJob', value: 'Hi' }).events.some(e => e.t === 'error')).toBe(true);
+    expect(step(s, { t: 'edit', merc: th.id, field: 'greeting', value: 'Hi' }).events.some(e => e.t === 'error')).toBe(false);
+    expect(step(s, { t: 'edit', merc: th.id, field: 'barkJob', value: 'Hi' }).events.some(e => e.t === 'error')).toBe(false);
     const lines: string[] = [];
     s = editCmd(s, ['th1', 'speechExamples', 'I', 'will.', '|', 'Not', 'again.'], l => lines.push(l));
     expect(s.roster.thralls[0]!.speechExamples).toEqual(['I will.', 'Not again.']);
     const text = lines.join('\n');
     expect(text).toContain('  Speech samples: “I will.” · “Not again.”');
-    expect(text).toContain('`edit th1 speechExamples|speech|persona <text>`');
-    expect(text).not.toContain('Greeting:');
+    expect(text).toContain('`edit th1 speechExamples|speech|persona|greeting|barkJob|barkQuest|barkGift <text>`');
+    expect(text).toContain('Greeting:');
   });
 });

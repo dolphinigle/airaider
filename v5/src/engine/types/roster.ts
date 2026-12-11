@@ -101,6 +101,7 @@ export interface Merc {
   speechExamples?: string[]; // D-0361: two distinct short remarks
   barks?: Partial<Record<BarkOn, string[]>>; // D-0625, D-0626: two lines each for being given a job, sent on a quest, given a relic (the recruit call); absent or empty: the stock lines
   greeting?: string;       // D-0594: its first words to the leader on meeting (the recruit call); absent: the stock line (dialogue's greetingOf)
+  playerLines?: ('greeting' | BarkOn)[]; // D-1103 point 1388: the greeting and bark kinds the player wrote (point 1259's edits): an AI reply never overwrites them and a thrall's disposition change keeps them
   speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
   persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); optional for older saves
   archetypes?: string[];   // D-0619: the one or two dealt archetypes the Persona took (the AI's, else the first dealt)

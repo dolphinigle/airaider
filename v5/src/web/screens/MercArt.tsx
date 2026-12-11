@@ -214,7 +214,7 @@ export function LookLine({ m, send }: { m: Merc; send?: Send }) {
  *  and for a merc (D-0613: a thrall or captive greets no one and has no job lines) its voice set, greeting and the lines it says when
  *  given a job, sent on a quest or given a relic. An empty edit goes back to the stock text. */
 export function VoiceLines({ s, m, send }: { s: GameState; m: Merc; send: Send }) {
-  const say = voiceExamples(m), held = !!(m.thrall || m.captive), greet = greetingOf(s, m);
+  const say = voiceExamples(m), held = !!(m.thrall || m.captive), mute = !!m.captive, greet = greetingOf(s, m); // D-1103 point 1388: a thrall's greeting and lines edit as a merc's; a captive has none
   const row = (id: string, icon: string, label: string, text: ReactNode, field: EditField, what: string, why: string) =>
     <p className="mc-line" data-testid={`merc-${id}`}><span aria-hidden="true">{icon}</span> <Edit m={m} field={field} send={send} what={what}><span {...tip([label, why])}>{label}: {text}</span></Edit></p>;
   const BARK: [BarkOn, string][] = [['job', 'Given a job'], ['quest', 'Sent on a quest'], ['gift', 'Given a relic']];
@@ -223,12 +223,12 @@ export function VoiceLines({ s, m, send }: { s: GameState; m: Merc; send: Send }
     {row('speech-samples', '💬', 'Speech samples', say.length ? say.map(x => `“${x}”`).join(' · ') : <span className="note">none: a stock line</span>, 'speechExamples', 'speech samples',
       'how they talk: the AI writes their lines in this voice; the first is the card\'s line')}
     <details className="mc-lookedit" data-testid="voice-edit">
-      <summary>🗣️ Voice and lines <small className="note">{held ? 'how they speak, their persona' : 'how they speak, their persona, greeting and lines'}</small></summary>
+      <summary>🗣️ Voice and lines <small className="note">{mute ? 'how they speak, their persona' : 'how they speak, their persona, greeting and lines'}</small></summary>
       {row('speech-tone', '🎙️', 'Way of speaking', m.speech || <span className="note">plain</span>, 'speech', 'way of speaking', 'a tone, then a habit after a semicolon: the AI\'s lines follow it')}
       {row('persona', '🎭', 'Persona', m.persona || <span className="note">none</span>, 'persona', 'persona', 'who they are in a few words: the AI reads it')}
       {!held && voice && row('voice', '🔊', 'Voice', cap(archetypeShown(voice)), 'voice', 'voice', 'the archetype whose voice clips they speak with')}
-      {!held && row('greeting', '👋', 'Greeting', m.greeting ? `“${m.greeting}”` : greet ? <>“{greet}” <span className="note">(stock)</span></> : <span className="note">stock</span>, 'greeting', 'greeting', 'their first words to you')}
-      {!held && BARK.map(([on, label]) => { const xs = m.barks?.[on]?.filter(Boolean) ?? [];
+      {!mute && row('greeting', '👋', 'Greeting', m.greeting ? `“${m.greeting}”` : greet ? <>“{greet}” <span className="note">(stock)</span></> : <span className="note">stock</span>, 'greeting', 'greeting', 'their first words to you')}
+      {!mute && BARK.map(([on, label]) => { const xs = m.barks?.[on]?.filter(Boolean) ?? [];
         return <span key={on}>{row(`bark-${on}`, '💭', label, xs.length ? xs.map(x => `“${x}”`).join(' · ') : <span className="note">the stock lines</span>, BARK_FIELD[on], `lines when ${label.toLowerCase()}`, 'one of these is said as it happens')}</span>; })}
     </details>
   </>;

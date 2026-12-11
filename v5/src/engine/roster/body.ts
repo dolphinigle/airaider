@@ -95,6 +95,19 @@ export const SAY_LINES = 4;
 export const sayLines = (v: string): string[] => v.split(/\n|\s*\|\s*/).map(x => x.trim()).filter(Boolean);
 const BARK_OF: Partial<Record<FlavorField, BarkOn>> = { barkJob: 'job', barkQuest: 'quest', barkGift: 'gift' };
 const BARK_WORD: Record<BarkOn, string> = { job: 'lines when given a job', quest: 'lines when sent on a quest', gift: 'lines when given a relic' };
+/** D-1103 point 1388: whether the player wrote this greeting or bark kind (an edit), so no AI reply or disposition change replaces it. */
+export const playerLine = (m: Pick<Merc, 'playerLines'>, k: 'greeting' | BarkOn): boolean => !!m.playerLines?.includes(k);
+const markPlayerLine = (m: Merc, k: 'greeting' | BarkOn, on: boolean): void => {
+  const xs = (m.playerLines ?? []).filter(x => x !== k);
+  if (on) xs.push(k);
+  if (xs.length) m.playerLines = xs; else delete m.playerLines;
+};
+/** Point 1388: drop the greeting and lines the AI or nobody wrote (a thrall's disposition changed, a thrall won over), keeping the player's. */
+export function dropAiLines(m: Merc): void {
+  if (!playerLine(m, 'greeting')) delete m.greeting;
+  const b = Object.fromEntries(Object.entries(m.barks ?? {}).filter(([on]) => playerLine(m, on as BarkOn)));
+  if (Object.keys(b).length) m.barks = b; else delete m.barks;
+}
 export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEvent[]): void {
   const v = value.trim();
   switch (field) {
@@ -171,8 +184,9 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
     }
     case 'speech': case 'persona': case 'greeting': {
       if (v.length > SAY_MAX) return err(ev, `At most ${SAY_MAX} letters.`);
-      if (field === 'greeting' && (m.thrall || m.captive)) return err(ev, m.thrall ? 'A thrall\'s greeting comes with its disposition: change the disposition for new lines.' : 'A captive greets no one.'); // D-1103 point 1388
+      if (field === 'greeting' && m.captive) return err(ev, 'A captive greets no one.'); // D-0613; a thrall's is editable as a merc's (D-1103 point 1388)
       if (v) m[field] = v; else delete m[field];
+      if (field === 'greeting') markPlayerLine(m, 'greeting', !!v); // point 1388: the player's line; cleared, back to the stock (a thrall: its pool)
       const word = field === 'speech' ? 'way of speaking' : field;
       return info(ev, v ? `${m.name}'s ${word} saved.` : `${m.name}'s ${word} cleared${field === 'greeting' ? ': the stock greeting' : ''}.`);
     }
@@ -184,12 +198,13 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       return info(ev, `${m.name} speaks in the ${name} voice.`);
     }
     case 'barkJob': case 'barkQuest': case 'barkGift': { // one line each; empty: the stock lines
-      if (m.thrall || m.captive) return err(ev, m.thrall ? 'A thrall\'s lines come with its disposition: change the disposition for new lines.' : 'A captive has no such lines.'); // D-1103 point 1388
+      if (m.captive) return err(ev, 'A captive has no such lines.'); // D-0613; a thrall's are editable as a merc's (D-1103 point 1388)
       const on = BARK_OF[field]!, xs = sayLines(v);
       if (xs.length > SAY_LINES || xs.some(x => x.length > SAY_MAX)) return err(ev, `At most ${SAY_LINES} lines, each at most ${SAY_MAX} letters.`);
       const b = { ...(m.barks ?? {}) };
       if (xs.length) b[on] = xs; else delete b[on];
       if (Object.keys(b).length) m.barks = b; else delete m.barks;
+      markPlayerLine(m, on, xs.length > 0); // point 1388
       return info(ev, xs.length ? `${m.name}'s ${BARK_WORD[on]} saved.` : `${m.name}'s ${BARK_WORD[on]} are the stock ones again.`);
     }
     case 'body': { // D-1103 point 1002: one of the race and gender's body types; the next redraw draws it
