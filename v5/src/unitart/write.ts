@@ -19,7 +19,7 @@ const RACE_WORD: Record<string, string> = { catfolk: 'catfolk', northerner: 'Nor
 /** D-0837: the table art's fixed bulge phrase. A player's generated look never adds it (D-1103 point 1093); the server reads it only to tell a kept table look's bulge. */
 export const BULGE = 'whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape';
 const BODY_GLOSS: Record<string, string> = {
-  hunk: 'hunk (tall, broad shoulders, sculpted muscles)', bara: 'bara (huge thick muscles, a massive chest)', musclegut: 'musclegut (big muscles with a big round belly)',
+  hunk: 'hunk (tall, broad shoulders, sculpted muscles)', bara: 'bara (huge thick muscles, a massive chest, sculpted abs)', musclegut: 'musclegut (big muscles with a big round belly)',
   bear: 'bear (big and heavy, a broad soft-muscled chest and belly)', chubby: 'chubby (soft and round: a big soft belly, full cheeks, little visible muscle)', lean: 'lean (slim, wiry muscle)', mature: 'mature (an older, solid build)',
   slender: 'slender (slim and graceful)', curvy: 'curvy (an hourglass figure)', voluptuous: 'voluptuous (a full bust and wide hips)',
   athletic: 'athletic (toned, sporty muscle)', thick: 'thick (heavy-set, a soft round belly, wide hips and thighs)',
