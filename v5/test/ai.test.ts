@@ -72,7 +72,7 @@ describe('requests and prompts (ui-ai.md)', () => {
   it('renders one prompt of each kind, short, with no number and a strict schema', () => {
     for (const seed of [1, 2, 3, 7]) {
       const reqs = sampleRequests(seed);
-      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['run', 'run-after', 'recruit', 'abilities', 'relic', 'theme', 'report', 'moment'])); // D-1127: the moment of the week (the sample's played week picks one)
+      expect(new Set(reqs.map(sampleKey))).toEqual(new Set(['run', 'run-after', 'recruit', 'abilities', 'relic', 'theme', 'report', 'moment', 'thrall'])); // D-1127: the moment of the week (the sample's played week picks one); D-1103 point 1388: a thrall's lines
       for (const r of reqs) {
         const p: AiPrompt = promptFor(r);
         expect(p.user.replace(/\b[nmqf]\d+\b/g, ''), `${r.kind} has a digit`).not.toMatch(/\d/); // node/speaker IDs (n1, m1…) are labels, not game numbers
