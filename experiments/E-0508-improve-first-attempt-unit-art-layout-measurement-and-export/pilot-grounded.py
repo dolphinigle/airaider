@@ -73,15 +73,22 @@ def freeze_review_fixtures():
     files = followup.freeze_receipt_fixtures()
     raw = pilot.HERE / 'raw'
     case_dirs = (SECOND / 'thrall/westerner-man/thrall-cooking-2', SECOND / 'thrall/catkin-woman/thrall-mining-3')
-    for directory in case_dirs:
-        for source in (*sorted(directory.glob('u-*.webp')), directory / 'game-strip.jpg'):
-            name = str(raw.relative_to(pilot.REPO) / source.resolve().relative_to(raw.resolve()))
-            target = pilot.RUNTIME / name
-            target.parent.mkdir(parents=True, exist_ok=True)
-            shutil.copyfile(source, target)
-            files[name] = digest(source)
-            if digest(target) != files[name]:
-                raise ValueError(f'Frozen sprite fixture changed while copying: {name}')
+    names = [path for directory in case_dirs
+             for path in (*sorted(directory.glob('u-*.webp')), directory / 'game-strip.jpg')]
+    names.extend(raw / 'combined-review-keyed-v1' / variant / 'sprite-review-prompt.txt'
+                 for variant in ('merc-normal', 'merc-standing', 'thrall-normal', 'thrall-standing'))
+    keyed = SECOND / 'merc/northerner-woman/weapon-and-shield-4'
+    receipt = read(keyed / 'sprite-read.json')
+    names.extend(keyed / name for name in (*receipt['sources'], *receipt['sha256'], *receipt['images'],
+                 'sprite-read.json', 'sprite-cut-report.json', 'sprite-review-prompt.txt'))
+    for source in names:
+        name = str(raw.relative_to(pilot.REPO) / source.resolve().relative_to(raw.resolve()))
+        target = pilot.RUNTIME / name
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copyfile(source, target)
+        files[name] = digest(source)
+        if digest(target) != files[name]:
+            raise ValueError(f'Frozen sprite fixture changed while copying: {name}')
     return files
 
 
