@@ -85,6 +85,14 @@
     "drawnCm": 190.72582186110475,
     "source": "E-0450:catkin-man/cooking-4"
   },
+  "catkin-man/crossbow-3": {
+    "base": "img/units/shared/catkin-man/crossbow-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 183.45017362248575,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-man/crossbow-3"
+  },
   "catkin-man/doctor-1": {
     "base": "img/units/catkin-man/doctor",
     "canvas": "stock",
@@ -892,6 +900,14 @@
     "drawnCm": 155.01839201261166,
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/unorthodox-ranged-3"
+  },
+  "catkin-woman/unorthodox-spirit-3": {
+    "base": "img/units/shared/catkin-woman/unorthodox-spirit-3",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 165.99978371363687,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/unorthodox-spirit-3"
   },
   "catkin-woman/weapon-and-shield-2": {
     "base": "img/units/shared/catkin-woman/weapon-and-shield-2",
@@ -2423,6 +2439,14 @@
     "cm": 166,
     "source": "E-0354:easterner-woman/athletics"
   },
+  "easterner-woman/beast-form-3": {
+    "base": "img/units/shared/easterner-woman/beast-form-3",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 138.17330210772835,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/beast-form-3"
+  },
   "easterner-woman/bow-2": {
     "base": "img/units/shared/easterner-woman/bow-2",
     "canvas": "v3",
@@ -2782,6 +2806,14 @@
     "canvas": "stock",
     "cm": 167,
     "source": "E-0354:easterner-woman/roguery"
+  },
+  "easterner-woman/single-weapon-2": {
+    "base": "img/units/shared/easterner-woman/single-weapon-2",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 143.2452457396888,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/single-weapon-2"
   },
   "easterner-woman/smithing-1": {
     "base": "img/units/easterner-woman/smithing",
@@ -3727,6 +3759,14 @@
     "canvas": "stock",
     "cm": 168,
     "source": "E-0354:elf-woman/unorthodox-ranged"
+  },
+  "elf-woman/ranged-6": {
+    "base": "img/units/shared/elf-woman/ranged-6",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 154.46400988569664,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/ranged-6"
   },
   "elf-woman/roguery-1": {
     "base": "img/units/elf-woman/roguery",
@@ -4831,6 +4871,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/two-handed-heavy-3"
   },
+  "northerner-woman/unarmed-2": {
+    "base": "img/units/shared/northerner-woman/unarmed-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 155.45080734128976,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/unarmed-2"
+  },
   "northerner-woman/unorthodox-melee-2": {
     "base": "img/units/shared/northerner-woman/unorthodox-melee-2",
     "canvas": "v3",
@@ -4925,6 +4973,14 @@
     "drawnCm": 188.10153970211934,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/draconic-3"
+  },
+  "orc-man/dual-wield-3": {
+    "base": "img/units/shared/orc-man/dual-wield-3",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 186.49871591048063,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/dual-wield-3"
   },
   "orc-man/elemental-magic-2": {
     "base": "img/units/shared/orc-man/elemental-magic-2",
@@ -6676,11 +6732,27 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/unorthodox-melee-3"
   },
+  "southerner-woman/unorthodox-spirit-2": {
+    "base": "img/units/shared/southerner-woman/unorthodox-spirit-2",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/unorthodox-spirit-2"
+  },
   "westerner-man/alchemy-1": {
     "base": "img/units/westerner-man/alchemy",
     "canvas": "stock",
     "cm": 179,
     "source": "E-0354:westerner-man/alchemy"
+  },
+  "westerner-man/animal-companion-2": {
+    "base": "img/units/shared/westerner-man/animal-companion-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 182.47101065395256,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/animal-companion-2"
   },
   "westerner-man/animal-handling-1": {
     "base": "img/units/westerner-man/animal-handling",
@@ -7414,6 +7486,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/holy-2"
   },
+  "westerner-woman/holy-3": {
+    "base": "img/units/shared/westerner-woman/holy-3",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 144.67739479161375,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/holy-3"
+  },
   "westerner-woman/intimidation-1": {
     "base": "img/units/westerner-woman/intimidation",
     "canvas": "stock",
@@ -7836,6 +7916,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/blood-magic-3"
   },
+  "wolfkin-man/bow-3": {
+    "base": "img/units/shared/wolfkin-man/bow-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 177.6150398950705,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/bow-3"
+  },
   "wolfkin-man/cooking-1": {
     "base": "img/units/wolfkin-man/cooking",
     "canvas": "stock",
@@ -7876,6 +7964,14 @@
     "drawnCm": 174.54503834268056,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/draconic-2"
+  },
+  "wolfkin-man/dual-wield-2": {
+    "base": "img/units/shared/wolfkin-man/dual-wield-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 186.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/dual-wield-2"
   },
   "wolfkin-man/elemental-magic-2": {
     "base": "img/units/shared/wolfkin-man/elemental-magic-2",
@@ -8735,6 +8831,14 @@
     "drawnCm": 145.24328249818447,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/unarmed-3"
+  },
+  "wolfkin-woman/unorthodox-magic-2": {
+    "base": "img/units/shared/wolfkin-woman/unorthodox-magic-2",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/unorthodox-magic-2"
   },
   "wolfkin-woman/unorthodox-melee-3": {
     "base": "img/units/shared/wolfkin-woman/unorthodox-melee-3",
