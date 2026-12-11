@@ -101,7 +101,7 @@ export interface MomentReq extends ReqBase {
   kind: 'moment';
   good: boolean; place: string;
   places?: string[]; // point 1297: a moment at home: the built buildings and 'outdoors', the writer picks `where` (its room in the scene)
-  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string; leader?: string; epithet?: string }[]; // D-1103 point 914: `leader`, the avatar's title; point 1284: `epithet`, the displayed one
+  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string; leader?: string; epithet?: string; thrall?: string }[]; // D-1103 point 914: `leader`, the avatar's title; point 1284: `epithet`, the displayed one; point 1429: `thrall`, a thrall's disposition (absent: a merc)
 }
 
 /**
