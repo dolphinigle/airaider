@@ -260,6 +260,8 @@ Rules:
 
 ## Doesn't work
 
+- **A quota-read timeout does not establish an exhausted subscription.** E-0499 stopped with zero draws when app-server initialization exceeded 20 seconds; a 58-second read then showed 71% weekly allowance remaining. Separate bounded initialization and meter deadlines, preserve unknown status, and require a current valid meter before resuming. (E-0499)
+
 - **Delivered thrall source pairs are not installed sprite sets.** In the eight-look E-0497 pilot all sixteen source images arrived, but six looks were held for cell edges, missing restraints, relative size or attack anchors; only two passed. Code checks stopped two before vision, and the other six used one combined read each. Retain held sources without calling a complete draw count a usable-art count. (E-0497)
 
 - **Image moderation refuses captives drawn as appealing.** A sexily dressed woman tied, gagged or stuck (tar, ooze, a burrow), a "slave", a person on an altar, a bare-chested man caged: rewritten plainly (wrists roped, ordinary clothes, sitting) they pass. (E-0398)

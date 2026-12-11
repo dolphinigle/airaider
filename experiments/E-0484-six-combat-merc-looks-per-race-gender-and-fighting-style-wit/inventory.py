@@ -32,13 +32,16 @@ def load(path):
 
 
 def continuation_roots(folder):
-    manifest = folder / 'merc-cohort.json'
-    if not manifest.is_file():
-        return {}
-    expected = [f'raw/merc-v1/window-{number}' for number in range(1, 5)]
-    if load(manifest)['evidence_roots'] != expected:
-        raise ValueError('The E-0499 source roots differ from its four captured windows')
-    return {f'E-0499-window-{number}': folder / path for number, path in enumerate(expected, start=1)}
+    roots = {}
+    for version, filename, label in ((1, 'merc-cohort.json', 'E-0499'), (2, 'merc-rearm.json', 'E-0499-v2')):
+        manifest = folder / filename
+        if not manifest.is_file():
+            continue
+        expected = [f'raw/merc-v{version}/window-{number}' for number in range(1, 5)]
+        if load(manifest)['evidence_roots'] != expected:
+            raise ValueError('The E-0499 source roots differ from its four captured windows')
+        roots.update({f'{label}-window-{number}': folder / path for number, path in enumerate(expected, start=1)})
+    return roots
 
 
 for folder in (REPO / 'experiments').glob('E-0499-*'):

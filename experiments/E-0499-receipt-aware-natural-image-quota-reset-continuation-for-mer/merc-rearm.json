@@ -1,0 +1,53 @@
+{
+  "previous_capture_sha256": "db3210868fa221e9271d36c3b662368568d28d38fde1244c902d6ea517c6e84f",
+  "previous_startup_sha256": {
+    "armed.json": "ca83f7a58a01599f4b9acb7492e052227b63475e0a2ec28abff3a8a7fa72061f",
+    "started.json": "b54b535d04578fe9ea4a050c204854b01b919332d5913e3e846aa63a2c5e6f45",
+    "window.json": "e8bc62cf42197f000bfac22e76558272411e728293369a4c303c0c7e8e65e5bf",
+    "finished.json": "1670c4511aa60a7e584bb2d7ba85b94cf91aa72cdaeed1433947233e4bca3a2f",
+    "quota-before.json": "0f4f31ffd781caad5d4974e425d87da4d26163898fbdbb31b01f8d555adfc8fe",
+    "quota-after.json": "53bb0e4467c74e7d804ec69b786d6b4dd236b13e4f5a661249b9790e8704f650"
+  },
+  "code_sha256": {
+    "experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/checkpoint.py": "f4d59e29a0bbed9e5528095404f2695f5e4f3d48274ac992d536f19a9311c0bb",
+    "experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/production.py": "e0256e4b009f00a693ffb783af9e773d71c1c4b8a88b859dcd10576bf3cedf44",
+    "experiments/E-0488-bounded-hundred-merc-corrected-art-subscription-quota-trial/finalize.py": "8ca32e77776ce7bf30ea386bb3fd571375982308390479f11f8a8f6258d3fb1c",
+    "experiments/E-0488-bounded-hundred-merc-corrected-art-subscription-quota-trial/publish.py": "d24b99786a9163971e8687b4bdcf332120443b149726660b81d1cf08eef01737",
+    "experiments/E-0488-bounded-hundred-merc-corrected-art-subscription-quota-trial/trial.py": "26f06d700e5d26eab3bb3988d840d44d7bdff0956da47b5eeaae48f7d1823e46",
+    "experiments/E-0492-overnight-corrected-combat-merc-production-and-retained-sour/checkpoint-live.py": "0a8ca3ebf29fe49a6d92fe0784ef014caa0462accfbc25662a51c7e16b7539ce",
+    "experiments/E-0492-overnight-corrected-combat-merc-production-and-retained-sour/overnight.py": "42e3daf1d67b6385977388bf10786e0b8b54add92cd1fa95133ca347ddb2dbea",
+    "v6/tools/merc-looks/cut.py": "9b68033d945ce8df58a0935c14ac1627256d2c22d3a375ff05dac76822723df1",
+    "v6/tools/merc-looks/delivery.py": "693b7bb1bb400a513352bbe1250224b652c0fd9677e4a4975684f1444859d387",
+    "v6/tools/merc-looks/height.py": "46f2e87e6b503e0e0bc2dabbc2318c00c7b68a242a9a32b55aa2aabb8fa6d3e6",
+    "v6/tools/merc-looks/install.py": "e0f47afccfcfc52ada470b82c1f6688b684b928a597e43ad2dab6db639b73f94",
+    "v6/tools/merc-looks/motion.py": "899db5417bc69c2184e46eb1627b159b0d0b6a44da56d203824fdb48f5e7ffc9",
+    "v6/tools/merc-looks/patch_repair.py": "6bb920ab74997c8bfabceab3ec7fa4521114d7088c3951ec36e158105e36de0e",
+    "v6/tools/merc-looks/reconcile_lowered_work.py": "3ad3a2357d289ee551a97a18289fe3d3ae9f442b1178bb1b5189bdb5273c582b",
+    "v6/tools/merc-looks/repair.py": "f9a9dbb2d7c81b2f1357c0751fab50e630a09b32dd03c1ae17ee2edf77bf6812",
+    "v6/tools/merc-looks/review.py": "7ce8b98f8418997a9d1126fa8b79bcbf628777dbddc4d211530c9c136efeb93c",
+    "v6/tools/merc-looks/scale_review.py": "5fe2a154a0a6c73359355265ae6532591dd253017a096c46db71980eec07267c",
+    "v6/tools/merc-looks/sprite_review.py": "4686cbfd4f08f3b15df0e7a20b15da1118874f4d30d345a5a11cb4d9e304ce7e",
+    "experiments/E-0499-receipt-aware-natural-image-quota-reset-continuation-for-mer/merc-resume.py": "c5e328c7b2074a0a0d6cc1e09e7623e43916e37301ef714ff8aa9da4c375b538",
+    "experiments/E-0499-receipt-aware-natural-image-quota-reset-continuation-for-mer/merc_receipts.py": "c341b1f749aa1de5b8390a1a850c1f88a2c613128d67fe5e44f9c25b0da3e206",
+    "experiments/E-0499-receipt-aware-natural-image-quota-reset-continuation-for-mer/merc_quota.py": "a010635accfb77ea76204ba8ff112e0a5b5cd8a487dec5da67d1672347d4c3a5"
+  },
+  "first_earliest_epoch": 1796985895,
+  "weekly_resets_at": 1797492516,
+  "preflight_quota": {
+    "observed_at": "2026-12-11T10:42:55.329133+00:00",
+    "limit_id": "codex",
+    "plan_type": "prolite",
+    "used_percent": 29,
+    "window_minutes": 10080,
+    "resets_at": 1797492516,
+    "ordinary_usage_allowed": true,
+    "initialize_seconds": 33.979,
+    "meter_seconds": 1.902
+  },
+  "evidence_roots": [
+    "raw/merc-v2/window-1",
+    "raw/merc-v2/window-2",
+    "raw/merc-v2/window-3",
+    "raw/merc-v2/window-4"
+  ]
+}

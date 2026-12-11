@@ -12,6 +12,7 @@ from unittest.mock import patch
 
 resume = import_module('merc-resume')
 receipt = resume.receipt
+quota = resume.quota
 KEY = 'orc-man/firearm-2'
 SESSION = '01a263b3-7a3f-7e92-9077-04d050e907ff'
 REQUESTED = '2026-12-11T08:41:00+00:00'
@@ -197,8 +198,8 @@ class WindowTests(unittest.TestCase):
                     resume.arm(window, 'a' * 64)
                 self.assertEqual(sum('enable' in call.args for call in commands.call_args_list), 1)
                 config = base / 'config/systemd/user'
-                service = (config / 'airaider-e0499-merc-w1.service').read_text()
-                timer = (config / 'airaider-e0499-merc-w1.timer').read_text()
+                service = (config / f'{resume.UNIT_PREFIX}1.service').read_text()
+                timer = (config / f'{resume.UNIT_PREFIX}1.timer').read_text()
                 self.assertIn('Restart=no', service)
                 self.assertIn('Persistent=true', timer)
                 self.assertIn('OnCalendar=2026-12-11 08:40:00 UTC', timer)
@@ -253,9 +254,98 @@ class WindowTests(unittest.TestCase):
             with (patch.object(selector, 'VERSIONED', roots), patch.object(selector, 'PRODUCTION', base / 'old'),
                   patch.object(selector, 'PILOT', base / 'pilot')):
                 self.assertEqual([selector.classify(key, {}, catalog) for key in catalog], list(states))
+            current = [f'raw/merc-v2/window-{number}' for number in range(1, 5)]
+            write(base / 'merc-rearm.json', {'evidence_roots': current})
+            both = inventory.continuation_roots(base)
+            self.assertEqual(list(both.values()), [base / name for name in expected + current])
+            for name in current:
+                work = base / name / KEY
+                work.mkdir(parents=True)
+                (work / 'sheet.candidate.png').touch()
+            with (patch.object(selector, 'VERSIONED', both), patch.object(selector, 'PRODUCTION', base / 'old'),
+                  patch.object(selector, 'PILOT', base / 'pilot')):
+                self.assertEqual(selector.classify(KEY, {}, catalog), 'native_source_preserved')
             write(base / 'merc-cohort.json', {'evidence_roots': ['../older-run']})
             with self.assertRaisesRegex(ValueError, 'four captured windows'):
                 inventory.continuation_roots(base)
+
+    def test_only_an_exact_zero_attempt_startup_failure_can_rearm(self):
+        with TemporaryDirectory() as temp:
+            base = Path(temp)
+            capture = base / 'merc-cohort.json'
+            directory = base / 'window-1'
+            directory.mkdir()
+            plan = {'first_daily_reset': resume.FIRST_RESET, 'first_earliest_epoch': resume.FIRST_START,
+                    'pending': [KEY], 'original_refusals': {}}
+            write(capture, plan)
+            capture_sha = receipt.digest(capture)
+            write(directory / 'window.json', resume.initial_window(plan))
+            invocation = {'invocation': 'first', 'window_sha256': receipt.digest(directory / 'window.json'),
+                          'plan_sha256': capture_sha}
+            missed = {'observed_at': FINISHED, 'error': 'Quota snapshot unavailable (RuntimeError)'}
+            write(directory / 'started.json', invocation)
+            write(directory / 'armed.json', {'timer': 'old timer'})
+            write(directory / 'quota-before.json', missed)
+            write(directory / 'quota-after.json', missed)
+            finished = {**invocation, 'pending': [KEY], 'counts': {'unstarted': 1}, 'state': 'blocked',
+                        'error': 'The captured weekly subscription allowance is unavailable or exhausted',
+                        'outcomes': {}, 'files': {}, 'publication': {}, 'next': None,
+                        'quota_before': missed, 'quota_after': missed}
+            write(directory / 'finished.json', finished)
+            with (patch.object(resume, 'V1', base), patch.object(resume, 'V1_CAPTURE', capture),
+                  patch.object(resume, 'V1_CAPTURE_SHA', capture_sha)):
+                self.assertEqual(len(resume.previous_startup()), 6)
+                (directory / 'unexpected.attempt').touch()
+                with self.assertRaisesRegex(ValueError, 'extra artifacts'):
+                    resume.previous_startup()
+                (directory / 'unexpected.attempt').unlink()
+                write(directory / 'finished.json', {**finished, 'files': {'new_role_requests': 1}})
+                with self.assertRaisesRegex(ValueError, 'zero-attempt'):
+                    resume.previous_startup()
+
+
+class QuotaTests(unittest.TestCase):
+    def test_slow_handshake_and_fragmented_meter_use_separate_deadlines(self):
+        with TemporaryDirectory() as temp:
+            executable = Path(temp) / 'app-server'
+            executable.write_text('''#!/usr/bin/python3
+import json
+import sys
+import time
+
+assert json.loads(sys.stdin.readline())['method'] == 'initialize'
+time.sleep(0.16)
+sys.stdout.write('{"id":0,"res')
+sys.stdout.flush()
+sys.stdout.write('ult":{}}\\n{"method":"account/updated"}\\n')
+sys.stdout.flush()
+assert json.loads(sys.stdin.readline())['method'] == 'initialized'
+assert json.loads(sys.stdin.readline())['method'] == 'account/rateLimits/read'
+time.sleep(0.16)
+weekly = {'limitId':'codex', 'planType':'prolite', 'primary': {'usedPercent':29,
+          'resetsAt':1797492516, 'windowDurationMins':10080}, 'secondary':None}
+print(json.dumps({'id':1, 'result':{'rateLimits':weekly,'ordinaryUsageAllowed':True}}), flush=True)
+''')
+            executable.chmod(0o700)
+            observed = quota.read_quota({'CODEX_BIN': str(executable)}, startup_timeout=1, read_timeout=1)
+            self.assertEqual(observed['used_percent'], 29)
+            self.assertGreaterEqual(observed['initialize_seconds'], 0.16)
+            self.assertGreaterEqual(observed['meter_seconds'], 0.16)
+            quota.account_window(observed, 1797492516)
+            with self.assertRaisesRegex(quota.QuotaUnavailable, 'during initialize'):
+                quota.read_quota({'CODEX_BIN': str(executable)}, startup_timeout=0.02)
+            with self.assertRaisesRegex(quota.QuotaUnavailable, 'during account/rateLimits/read'):
+                quota.read_quota({'CODEX_BIN': str(executable)}, startup_timeout=1, read_timeout=0.02)
+
+    def test_unavailable_full_weekly_and_new_week_are_distinct_states(self):
+        observed = {'window_minutes': 10080, 'resets_at': RESET, 'used_percent': 29, 'ordinary_usage_allowed': True}
+        quota.account_window(observed, RESET)
+        for meter, failure in (({'error': 'initialize timed out'}, quota.QuotaUnavailable),
+                               ({**observed, 'used_percent': 100}, quota.QuotaExhausted),
+                               ({**observed, 'resets_at': RESET + 1}, quota.QuotaWindowChanged),
+                               ({**observed, 'ordinary_usage_allowed': False}, quota.QuotaUsageBlocked)):
+            with self.assertRaises(failure):
+                quota.account_window(meter, RESET)
 
 
 class PublicationTests(unittest.TestCase):

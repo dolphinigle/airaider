@@ -19,16 +19,21 @@ import sys
 from time import monotonic, sleep, time
 
 sys.dont_write_bytecode = True
+import merc_quota as quota
 import merc_receipts as receipt
 
 HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
-RUN = (HERE / 'raw/merc-v1').resolve()
-CAPTURE = HERE / 'merc-cohort.json'
+V1 = (HERE / 'raw/merc-v1').resolve()
+V1_CAPTURE = HERE / 'merc-cohort.json'
+V1_CAPTURE_SHA = 'db3210868fa221e9271d36c3b662368568d28d38fde1244c902d6ea517c6e84f'
+RUN = (HERE / 'raw/merc-v2').resolve()
+CAPTURE = HERE / 'merc-rearm.json'
 MAX_WINDOWS = 4
 FIRST_START = int(receipt.epoch('2026-12-11T08:40:00+00:00'))
 GRACE_SECONDS = 60
-UNIT_PREFIX = 'airaider-e0499-merc-w'
+REARM_DELAY = 120
+UNIT_PREFIX = 'airaider-e0499-merc-v2-w'
 ORIGINAL_SHA = 'e45157fa7c9c6ab4f4b530932173824ffd46615851f53f04f8255c26b5fe9415'
 ORIGINAL_WRAPPER_COMMIT = 'eeac1ce7b'
 FIRST_RESET = 1796976515
@@ -102,7 +107,8 @@ def code_manifest(original):
              if name.startswith('v6/tools/merc-looks/') and name.endswith('.py')}
     if hashes(REPO, tools) != tools:
         raise ValueError('The live installer or verification helpers differ from the frozen original')
-    own = hashes(REPO, (str(path.relative_to(REPO)) for path in (Path(__file__).resolve(), Path(receipt.__file__))))
+    own = hashes(REPO, (str(path.relative_to(REPO)) for path in (
+        Path(__file__).resolve(), Path(receipt.__file__), Path(quota.__file__))))
     return {**local, **tools, **own}
 
 
@@ -129,64 +135,75 @@ def occupied(key, installed, catalog):
             or any(prefix.parent.glob(f'{prefix.name}-*.webp')))
 
 
-def capture():
+def previous_startup():
+    """The same daily window can be launched again only after a zero-attempt startup failure."""
+    if digest(V1_CAPTURE) != V1_CAPTURE_SHA:
+        raise ValueError('The first continuation capture changed')
+    original = read(V1_CAPTURE)
+    directory = V1 / 'window-1'
+    names = ('armed.json', 'started.json', 'window.json', 'finished.json', 'quota-before.json', 'quota-after.json')
+    if {path.name for path in directory.iterdir()} != set(names):
+        raise ValueError('The prior window has extra artifacts or missing startup receipts')
+    window, started, finished = (read(directory / name) for name in ('window.json', 'started.json', 'finished.json'))
+    if (window != initial_window(original) or started['window_sha256'] != digest(directory / 'window.json')
+            or started['plan_sha256'] != V1_CAPTURE_SHA or finished['invocation'] != started['invocation']
+            or finished['plan_sha256'] != V1_CAPTURE_SHA or finished['window_sha256'] != started['window_sha256']
+            or finished['pending'] != window['keys'] or finished['counts'] != {'unstarted': len(window['keys'])}
+            or finished['state'] != 'blocked'
+            or finished['error'] != 'The captured weekly subscription allowance is unavailable or exhausted'
+            or finished['outcomes'] or finished['files'] or finished['publication'] or finished['next']):
+        raise ValueError('The prior window does not prove a zero-attempt startup block')
+    for name in ('before', 'after'):
+        meter = read(directory / f'quota-{name}.json')
+        if meter != finished[f'quota_{name}'] or meter.get('error') != 'Quota snapshot unavailable (RuntimeError)':
+            raise ValueError('The prior meter failure does not match its terminal receipt')
+    return hashes(directory, names)
+
+
+def read_snapshot():
+    try:
+        return quota.read_quota(producer.ENV)
+    except quota.QuotaUnavailable as error:
+        return {'observed_at': quota.timestamp(), 'state': error.state, 'error': str(error)}
+    except (OSError, subprocess.SubprocessError) as error:
+        return {'observed_at': quota.timestamp(), 'state': 'weekly meter unavailable',
+                'error': f'App-server quota transport failed ({type(error).__name__})'}
+
+
+def prepare_rearm():
+    prior_attempt = previous_startup()
+    old = read(V1_CAPTURE)
     original = original_plan()
-    finished = read(ORIGINAL / 'finished.json')
-    finalized = read(ORIGINAL / 'finalization.json')
-    started = read(ORIGINAL / 'started.json')
-    published = read(ORIGINAL / 'publication.json')
-    if (started['plan_sha256'] != ORIGINAL_SHA or finished['started'] != started
-            or finalized['invocation'] != started['invocation'] or finalized.get('checkpoint_error')
-            or not published.get('media_commit') or not published.get('registry_commit')
-            or finalized['publication'] != published):
-        raise ValueError('The original production and publication did not terminate with matched receipts')
-    installed, catalog = live_state()
-    unstarted, refused = [], {}
-    old_claims = 0
-    for key in original['selected']:
-        directory = ORIGINAL / key
-        if not receipt.exists(directory):
-            quiet_archives(key)
-            unstarted.append(key)
-            continue
-        if directory.is_symlink() or not (directory / 'claimed.json').is_file():
-            raise ValueError(f'{key}: previous preparation or claim is unresolved')
-        old_claims += 1
-        result = read(directory / 'result.json')
-        if result.get('reason') == receipt.QUOTA_REASON:
-            quiet_archives(key)
-            refused[key] = receipt.partial(directory, key, CACHE_ROOTS)
-    if (old_claims != 536 or len(unstarted) != 1743 or len(refused) != 3
-            or {proof['refusal']['resets_at'] for proof in refused.values()} != {FIRST_RESET}
-            or not FIRST_RESET + GRACE_SECONDS <= FIRST_START):
-        raise ValueError('Original absent looks and first refused roles do not match the authorized inventory')
-    previous = list(refused) + unstarted
-    approved = [key for key in previous if not occupied(key, installed, catalog)]
-    weekly = read(ORIGINAL / 'quota-after.json')
-    if weekly['window_minutes'] != 10080 or not FIRST_START < weekly['resets_at']:
-        raise ValueError('The original weekly quota window does not support this daily continuation')
-    original_receipts = ('started.json', 'finished.json', 'finalization.json', 'pause', 'publication.json',
-                         'quota-after.json')
-    retained = sum(len(proof['completed_roles']) for key, proof in refused.items() if key in approved)
-    return {'original_plan_sha256': ORIGINAL_SHA, 'original_receipts_sha256': hashes(ORIGINAL, original_receipts),
-            'code_sha256': code_manifest(original), 'old_claims': old_claims, 'original_unstarted': unstarted,
-            'original_refusals': refused, 'pending': approved, 'already_available': sorted(set(previous) - set(approved)),
-            'first_earliest_epoch': FIRST_START, 'first_daily_reset': FIRST_RESET,
-            'weekly_resets_at': weekly['resets_at'], 'max_windows': MAX_WINDOWS,
-            'maximum_unique_image_roles': len(approved) * len(ROLES) - retained,
-            'maximum_combined_luna_reads': len(approved),
-            'evidence_roots': [f'raw/merc-v1/window-{window}' for window in range(1, MAX_WINDOWS + 1)]}
+    if hashes(ORIGINAL, old['original_receipts_sha256']) != old['original_receipts_sha256']:
+        raise ValueError('The original production receipts differ from the first capture')
+    code = code_manifest(original)
+    observed = read_snapshot()
+    quota.account_window(observed, old['weekly_resets_at'])
+    earliest = int(time()) + REARM_DELAY
+    if not FIRST_START < earliest < old['weekly_resets_at']:
+        raise ValueError('The rearmed start is outside the original weekly window')
+    return {'previous_capture_sha256': V1_CAPTURE_SHA, 'previous_startup_sha256': prior_attempt,
+            'code_sha256': code, 'first_earliest_epoch': earliest,
+            'weekly_resets_at': old['weekly_resets_at'], 'preflight_quota': observed,
+            'evidence_roots': [f'raw/merc-v2/window-{window}' for window in range(1, MAX_WINDOWS + 1)]}
+
+
+def combined_plan():
+    return {**read(V1_CAPTURE), **read(CAPTURE)}
 
 
 def check_capture(plan_sha):
-    plan = read(CAPTURE)
+    plan = combined_plan()
     original = original_plan()
     if (digest(CAPTURE) != plan_sha or plan['original_plan_sha256'] != ORIGINAL_SHA
+            or plan['previous_capture_sha256'] != V1_CAPTURE_SHA
+            or plan['previous_startup_sha256'] != previous_startup()
             or hashes(ORIGINAL, plan['original_receipts_sha256']) != plan['original_receipts_sha256']
             or hashes(REPO, plan['code_sha256']) != plan['code_sha256']
             or not set(plan['pending']) <= set(original['selected'])
             or len(plan['pending']) != len(set(plan['pending']))):
         raise ValueError('The captured queue, prior receipts or continuation code changed')
+    quota.account_window(plan['preflight_quota'], plan['weekly_resets_at'])
     return plan, original
 
 
@@ -504,10 +521,7 @@ def pending_for_next(window, outcomes):
         carried[key]['proof']['refusal'] for key in refusal_keys]
 
 
-def account_window(observed, expected):
-    if (observed.get('window_minutes') != 10080 or observed.get('resets_at') != expected
-            or not 0 <= observed.get('used_percent', 100) < 100):
-        raise ValueError('The captured weekly subscription allowance is unavailable or exhausted')
+account_window = quota.account_window
 
 
 def file_counts(directory, window):
@@ -546,7 +560,8 @@ def run(plan_sha, number, window_sha):
     pending = list(window['keys'])
     publication = {}
     state = 'blocked'
-    before = trial.quota_snapshot(directory / 'quota-before.json')
+    before = read_snapshot()
+    claim(directory / 'quota-before.json', before)
     began = monotonic()
     try:
         weekly_reset = plan['weekly_resets_at']
@@ -568,6 +583,8 @@ def run(plan_sha, number, window_sha):
             state = 'queue complete'
     except DailyWindowBound as error:
         state, problem = 'daily continuation bound reached', str(error)
+    except quota.QuotaError as error:
+        state, problem = error.state, str(error)
     except FAILURES as error:
         problem = str(error)
     if not outcomes:
@@ -579,11 +596,14 @@ def run(plan_sha, number, window_sha):
             elif result:
                 stage = result['stage']
                 outcomes[key] = 'daily refusal' if stage in ROLES else stage
-    after = trial.quota_snapshot(directory / 'quota-after.json')
+    after = read_snapshot()
+    claim(directory / 'quota-after.json', after)
     if next_step is not None:
         try:
             account_window(after, plan['weekly_resets_at'])
             check_capture(plan_sha)
+        except quota.QuotaError as error:
+            next_step, state, problem = None, error.state, str(error)
         except FAILURES as error:
             next_step, state, problem = None, 'blocked', str(error)
     counts = Counter(outcomes.values())
@@ -601,19 +621,23 @@ def run(plan_sha, number, window_sha):
         except FAILURES as error:
             claim(directory / 'schedule-error.json', {'at': trial.timestamp(), 'error': str(error)})
             raise
-    return 0 if state != 'blocked' else 75
+    return 0 if state in ('queue complete', 'daily quota wait', 'daily continuation bound reached') else 75
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action', choices=('prepare', 'arm', 'run', 'status'))
+    parser.add_argument('action', choices=('prepare', 'arm', 'run', 'status', 'quota'))
     parser.add_argument('plan_sha', nargs='?')
     parser.add_argument('number', nargs='?', type=int)
     parser.add_argument('window_sha', nargs='?')
     args = parser.parse_args()
     try:
+        if args.action == 'quota':
+            observed = read_snapshot()
+            print(json.dumps(observed, indent=2))
+            return 0 if 'error' not in observed else 75
         if args.action == 'status':
-            plan = read(CAPTURE)
+            plan = read(V1_CAPTURE)
             windows = {f'window-{n}': {name: read(folder(n) / f'{name}.json', {})
                                       for name in ('armed', 'started', 'finished', 'schedule-error')}
                        for n in range(1, MAX_WINDOWS + 1) if folder(n).is_dir()}
@@ -630,18 +654,26 @@ def main():
                     directory = RUN / name
                     state['live'] = {'files': file_counts(directory, read(directory / 'window.json')),
                                      'publication': read(directory / 'publication.json', {})}
-            print(json.dumps({'pending_at_capture': len(plan['pending']), 'windows': windows}, indent=2))
+            prior = read(V1 / 'window-1/finished.json', {})
+            if prior:
+                prior = {key: prior[key] for key in ('at', 'invocation', 'state', 'error', 'counts', 'files')}
+            print(json.dumps({'pending_at_capture': len(plan['pending']), 'previous_startup': prior,
+                              'windows': windows}, indent=2))
             return 0
         with (trial.PRODUCTION / 'cohort.lock').open('a') as lock:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
             if not (trial.PRODUCTION / 'pause').is_file() or old_checkpoint.unit_state(old_checkpoint.UNIT).get(
                     'ActiveState') not in ('inactive', 'failed'):
                 raise ValueError('The original broad queue and overnight service must stay stopped')
+            if old_checkpoint.unit_state('airaider-e0499-merc-w1.service').get('ActiveState') not in ('inactive', 'failed'):
+                raise ValueError('The first continuation startup service is still active')
             if args.action == 'prepare':
-                plan = capture()
+                plan = prepare_rearm()
                 claim(CAPTURE, plan)
-                print(json.dumps({'plan_sha256': digest(CAPTURE), 'pending': len(plan['pending']),
-                                  'roles': plan['maximum_unique_image_roles'], 'first': initial_window(plan)['earliest']}))
+                original = read(V1_CAPTURE)
+                print(json.dumps({'plan_sha256': digest(CAPTURE), 'pending': len(original['pending']),
+                                  'roles': original['maximum_unique_image_roles'], 'first': plan['first_earliest_epoch'],
+                                  'preflight_quota': plan['preflight_quota']}))
                 return 0
             if args.action == 'arm':
                 plan, _ = check_capture(args.plan_sha)
