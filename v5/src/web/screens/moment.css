@@ -7,7 +7,9 @@
 .msc-u { position: absolute; bottom: 8%; transform: translateX(-50%); display: grid; justify-items: center; gap: 2px; }
 .msc-fig { display: block; }
 .msc-u.flip .msc-fig { transform: scaleX(-1); } /* the figure only: the bubble and the name never mirror */
-.msc .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); }
+.msc { --shmax: 170px; } .msc.small { --shmax: 115px; }
+/* D-1103 point 1377: a tall unit's canvas is capped to the scene (it hides overflow), so its head is never cut off; it stands shorter instead */
+.msc .spr { position: relative; display: block; --h: min(calc(var(--sh) * var(--k, 1)), var(--shmax)); height: var(--h); width: calc(var(--h) * 341 / 512); }
 .msc .spr img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; max-width: none; }
 .msc .sil { height: calc(var(--sh) * .78); width: auto; }
 .msc .aname { font-size: .8rem; }

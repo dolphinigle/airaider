@@ -847,7 +847,7 @@ So the AI server (FT-064) takes an opt-in flag on a player's art request: a requ
 
 ## FT-096 — Sprite scaling never clips: fit into the cell instead
 
-**Status:** open, tomorrow (2026-12-12) · **Reported:** 2026-12-11
+**Status:** done 2026-12-11 (D-1103 point 1377) · **Reported:** 2026-12-11
 
 The designer, verbatim: "btw for tmr: add a safeguard: if you were to enlarge a sprite etc and it would CLIP or go over the borders, then dont and just fit it into the max size without clipping".
 

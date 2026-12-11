@@ -98,7 +98,8 @@
 .wr-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .55; filter: saturate(.8); -webkit-user-drag: none; user-select: none; }
 .wr-ground { position: absolute; inset: 0; background: linear-gradient(to bottom, color-mix(in srgb, var(--morale-l) 22%, var(--panel)) 0 62%, color-mix(in srgb, var(--hp) 30%, var(--sunk)) 62% 100%); }
 .wr-fig { position: relative; --sh: 170px; padding-bottom: var(--s1); }
-.wr-fig .spr { position: relative; display: block; height: calc(var(--sh) * var(--k, 1)); width: calc(var(--sh) * var(--k, 1) * 341 / 512); }
+/* D-1103 point 1377: capped to the stage (it hides overflow), so a tall unit's head is never cut off; it stands shorter instead */
+.wr-fig .spr { position: relative; display: block; --h: min(calc(var(--sh) * var(--k, 1)), 160px); height: var(--h); width: calc(var(--h) * 341 / 512); }
 .wr-fig .spr img { position: absolute; left: 0; bottom: 0; height: 100%; }
 .wr-fig > .sil, .wr-fig > svg { height: 150px; }
 .wr-scene figcaption { display: grid; justify-items: center; align-content: start; gap: 2px; padding: var(--s1) var(--s2) var(--s2); text-align: center; color: var(--ink); }

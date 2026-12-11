@@ -326,7 +326,7 @@ def write_lossless_pose(image, filename):
     image.save(filename, 'WEBP', lossless=True, exact=True)
 
 
-def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, advisory_raw=False,
+def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, advisory_raw=False,
          pose_writer=write_lossless_pose, standing_roles=STAND):
     args = sys.argv[1:]
     if len(args) < 2: print(__doc__); sys.exit(2)
@@ -419,7 +419,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=False, a
         bx = np.where(bandm)[1]
         ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
         placement[n] = (g, ax)
-        if fit_canvas:
+        if fit_canvas:  # D-1103 point 1377 (FT-096): on by default, so the game's own cut never clips either
             # Preserve the idle origin and ground exactly, using the largest
             # common scale that avoids a clipped silhouette in any frame.
             width = 2 * CW if n == 'attack' else CW
