@@ -262,6 +262,8 @@ Rules:
 
 ## Doesn't work
 
+- **A gray composite can be mistaken for opaque paint in a cheap vignette read.** Both E-0502 combined reads held the edge fade, although native perimeter alpha was at most12/255 and both cuts passed. Keep raw alpha measurements beside the visual result and retain the disagreement without another vision call or automatic redraw. (E-0502)
+
 - **A quota-read timeout does not establish an exhausted subscription.** E-0499 stopped with zero draws when app-server initialization exceeded 20 seconds; a 58-second read then showed 71% weekly allowance remaining. Separate bounded initialization and meter deadlines, preserve unknown status, and require a current valid meter before resuming. (E-0499)
 
 - **Delivered thrall source pairs are not installed sprite sets.** In the eight-look E-0497 pilot all sixteen source images arrived, but six looks were held for cell edges, missing restraints, relative size or attack anchors; only two passed. Code checks stopped two before vision, and the other six used one combined read each. Retain held sources without calling a complete draw count a usable-art count. (E-0497)

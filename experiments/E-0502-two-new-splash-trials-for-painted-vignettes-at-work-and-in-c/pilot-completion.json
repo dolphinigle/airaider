@@ -1,0 +1,211 @@
+{
+  "image_requests": 2,
+  "combined_luna_reads": 2,
+  "sprite_requests": 0,
+  "rerolls": 0,
+  "installed": false,
+  "plan_sha256": "94420fcc747f7664dd77841a627f81524a1dba9ec76d7b5c6a531109d377bf6e",
+  "cases": {
+    "forge": {
+      "look": "catkin-man/thrall-smithing-3",
+      "prompt_sha256": "a4cb523b082f3484564d7c876ecb820c16d70f6f6639f582119e46ecffae1862",
+      "source_sha256": "ee9b4af6d8a0829c06a1ae7fe49ad90b71a8834d400368d043cdb3ebdb21f4b6",
+      "code_pass": true,
+      "native_size": [
+        1199,
+        1312
+      ],
+      "left_fully_transparent_percent": 20.984,
+      "portrait_margins": {
+        "face": {
+          "box_w_h": [
+            293,
+            284
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            12,
+            295
+          ],
+          "pass": true
+        },
+        "face-happy": {
+          "box_w_h": [
+            293,
+            287
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            338,
+            624
+          ],
+          "pass": true
+        },
+        "face-serious": {
+          "box_w_h": [
+            293,
+            290
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            657,
+            946
+          ],
+          "pass": true
+        },
+        "face-shocked": {
+          "box_w_h": [
+            294,
+            295
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            985,
+            1279
+          ],
+          "pass": true
+        }
+      },
+      "splash_margins_px": {
+        "top": 76,
+        "bottom": 25,
+        "left": 10,
+        "right_to_separator": 3
+      },
+      "combined_answers": {
+        "figure": true,
+        "action": true,
+        "setting": true,
+        "fade": false,
+        "portraits": true,
+        "style": true,
+        "notes": "The full figure and forge scene read clearly, and the four portraits are distinct against gray. However, the alpha is largely opaque across the scene rather than fading cleanly to transparency at the edges; a separator is also visible."
+      },
+      "combined_prompt_words": 201,
+      "visual_fade_hold_retained": true
+    },
+    "fencing": {
+      "look": "catkin-man/two-handed-graceful-6",
+      "prompt_sha256": "ce245eec2ac48d3f80be37ad07e1e4281066cc5cb7bb04224cd784ff4ab984a7",
+      "source_sha256": "f8da93b34b28caa0df805d0ee80f480ba84132ac3801867fabb07c8047182b5b",
+      "code_pass": true,
+      "native_size": [
+        1199,
+        1312
+      ],
+      "left_fully_transparent_percent": 37.254,
+      "portrait_margins": {
+        "face": {
+          "box_w_h": [
+            274,
+            293
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            18,
+            310
+          ],
+          "pass": true
+        },
+        "face-happy": {
+          "box_w_h": [
+            274,
+            306
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            335,
+            640
+          ],
+          "pass": true
+        },
+        "face-serious": {
+          "box_w_h": [
+            274,
+            299
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            659,
+            957
+          ],
+          "pass": true
+        },
+        "face-shocked": {
+          "box_w_h": [
+            275,
+            309
+          ],
+          "edges_px": {
+            "top": 0,
+            "right": 0,
+            "separator": 0,
+            "bottom": 0
+          },
+          "rows": [
+            979,
+            1287
+          ],
+          "pass": true
+        }
+      },
+      "splash_margins_px": {
+        "top": 108,
+        "bottom": 82,
+        "left": 21,
+        "right_to_separator": 32
+      },
+      "combined_answers": {
+        "figure": true,
+        "action": true,
+        "setting": true,
+        "fade": false,
+        "portraits": true,
+        "style": true,
+        "notes": "The adult figure and all four portraits read clearly. The two-handed sword sweep, grounded rear toe, fencing-hall window, bench with jackets, and peg with a ribbon are legible. However, the gray background remains opaque to the image edges rather than fading to alpha clear; the portrait strip also retains an opaque gray field."
+      },
+      "combined_prompt_words": 185,
+      "visual_fade_hold_retained": true
+    }
+  },
+  "chatgpt_page": "https://chatgpt.com/space/page_d0d6b018ad6c8191ba576be24900c2b3",
+  "page_images": 4,
+  "full_source_links": 2,
+  "table_status": "paused draft awaiting designer look",
+  "schema": "frozen pre-separate-vignette-field trial"
+}

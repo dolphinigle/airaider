@@ -1107,5 +1107,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1251](D-1251-every-generated-art-asset-gets-one-combined-vision-call-for-.md) | Every generated art asset gets one combined vision call for metadata and quality | accepted | designer | 2026-12-10 |
 | [D-1252](D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) | Expand the soundtrack with every fitting PeriTune recording and replace Mr Lonogan | accepted | designer | 2026-12-10 |
 | [D-1253](D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) | Five shared thrall looks per race gender and skill mapped across thirty dispositions | accepted | designer | 2026-12-11 |
-| [D-1254](D-1254-unit-splashes-mix-work-action-combat-action-and-quieter-pose.md) | Unit splashes mix work action combat action and quieter poses while preserving existing art | accepted | designer | 2026-12-11 |
+| [D-1254](D-1254-unit-splashes-mix-work-action-combat-action-and-quieter-pose.md) | Unit splashes mix work action combat action and quieter poses while preserving existing art | accepted, amended by D-1255 | designer | 2026-12-11 |
+| [D-1255](D-1255-most-shared-splash-concepts-include-varied-vignettes-while-e.md) | Most shared splash concepts include varied vignettes while existing images stay unchanged | accepted, amended by D-1256 | designer | 2026-12-11 |
+| [D-1256](D-1256-splash-tables-keep-pose-and-vignette-in-separate-columns-wit.md) | Splash tables keep pose and vignette in separate columns with larger painted settings | accepted | designer | 2026-12-11 |
 <!-- index:end -->
