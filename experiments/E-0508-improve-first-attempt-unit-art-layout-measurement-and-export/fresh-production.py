@@ -17,11 +17,15 @@ queue, receipt = pilot.previous, pilot.receipt
 read, hashes, digest, once = pilot.read, pilot.hashes, pilot.digest, pilot.once
 producer, trial, checkpoint = pilot.producer, pilot.trial, pilot.checkpoint
 SCRIPT = Path(__file__).resolve()
-PILOT_ROOT = pilot.RUN
-PILOT_PLAN = pilot.PLAN
-RUN = PILOT_ROOT.with_name('fresh-production-v1')
+followup = import_module('pilot-followup')
+INITIAL_PILOT_ROOT = pilot.RUN
+INITIAL_PILOT_PLAN = pilot.PLAN
+PILOT_ROOT = followup.RUN
+PILOT_PLAN = followup.PLAN
+RUN = PILOT_ROOT.with_name('fresh-production-v2')
 CAPTURE = RUN / 'capture.json'
-PREFIX = 'airaider-e0508-fresh-production-v1-w'
+PREFIX = 'airaider-e0508-fresh-production-v2-w'
+prepare_source = followup.prepare
 SLOTS = {'merc': (0, 1), 'thrall': (2,)}
 sys.path.insert(0, str(pilot.experiment('0506')))
 media = import_module('media')
@@ -31,15 +35,21 @@ def prepared_pilot():
     plan = read(PILOT_PLAN)
     outcome = read(PILOT_ROOT / 'finished.json')
     started = read(PILOT_ROOT / 'started.json')
-    if (started['plan_sha256'] != digest(PILOT_PLAN) or outcome['stopped']
+    if (started['plan_sha256'] != digest(PILOT_PLAN)
+            or plan['initial_evidence'] != followup.evidence()
+            or plan['review_format'] != followup.FORMAT or plan['thrall_profile'] != followup.PROFILE
+            or outcome['stopped']
             or outcome['publication_error'] or outcome['results'].keys() != set(pilot.KINDS)
-            or plan['source_sha256'][str(PILOT_SOURCE.relative_to(pilot.REPO))] != digest(PILOT_SOURCE)
+            or any(plan['source_sha256'][str(path.relative_to(pilot.REPO))] != digest(path)
+                   for path in (PILOT_SOURCE, FOLLOWUP_SOURCE))
             or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
+            or hashes(pilot.RUNTIME, plan['receipt_fixtures_sha256']) != plan['receipt_fixtures_sha256']
             or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']):
         raise ValueError('Expected the completed, published pilot and its exact reviewed procedure')
     for kind, rows in plan['looks'].items():
         if outcome['results'][kind].keys() != rows.keys() or 'unstarted' in outcome['results'][kind].values():
             raise ValueError(f'{kind}: all pilot candidates need an accounted attempt')
+    followup.check_response(PILOT_ROOT / 'offline-preflight/thrall-normal')
     return plan, {'plan': digest(PILOT_PLAN), 'started': digest(PILOT_ROOT / 'started.json'),
                   'finished': digest(PILOT_ROOT / 'finished.json'),
                   'preflight': digest(PILOT_ROOT / 'preflight.json'),
@@ -54,6 +64,15 @@ def available(key, installed, catalog):
             and not any(target.parent.glob(f'{target.name}.*'))
             and not any(target.parent.glob(f'{target.name}-*.webp'))
             and (row.get('origin') == 'new' if kind == 'thrall' else look not in installed))
+
+
+def render_index():
+    return {**{('merc', row['id']): row for row in read(pilot.RENDER) if row['kind'] == 'merc'},
+            **{('thrall', row['id']): row for row in read(followup.GEAR_RENDER)}}
+
+
+def render_hashes():
+    return {'merc': digest(pilot.RENDER), 'thrall': digest(followup.GEAR_RENDER)}
 
 
 def capture(expected_pilot_terminal):
@@ -76,27 +95,28 @@ def capture(expected_pilot_terminal):
     media_files = set(media_paths.splitlines())
     catalog = {kind: read(pilot.REPO / pilot.tool_path(kind) / 'looks.json') for kind in pilot.KINDS}
     keys, occupied = [], []
+    initial = read(INITIAL_PILOT_PLAN)['looks']
     for kind in pilot.KINDS:
         for look in old[kind]['untouched_ids']:
-            if look in plan['looks'][kind]:
+            if look in initial[kind] or look in plan['looks'][kind]:
                 continue
             key = f'{kind}/{look}'
             relative = f'v6/{kind}-looks/{look}'
             in_media = any(path.startswith((relative + '/', relative + '.', relative + '-')) for path in media_files)
             (keys if not in_media and available(key, installed, catalog) else occupied).append(key)
-    if len(keys) + len(occupied) != 3036:
-        raise ValueError('Capture must reconcile the original 3,044 untouched IDs and eight pilot IDs')
-    reviewed = {(row['kind'], row['id']) for row in read(pilot.RENDER)}
+    if len(keys) + len(occupied) != 3032:
+        raise ValueError('Capture must reconcile the original 3,044 untouched IDs and twelve pilot IDs')
+    reviewed = render_index()
     if any(tuple(key.split('/', 1)) not in reviewed for key in keys):
         raise ValueError('An untouched look lacks its reviewed inset render')
     RUN.mkdir(parents=True, exist_ok=False)
     data = {'pending': keys, 'occupied': occupied, 'pilot_evidence_sha256': evidence,
-            'renderer_index_sha256': digest(pilot.RENDER), 'preflight_quota': meter,
+            'renderer_index_sha256': render_hashes(), 'preflight_quota': meter,
             'weekly_resets_at': expected_weekly, 'original_refusals': {},
             'first_earliest_epoch': int(time()) + 60,
             'maximum_unique_image_roles': len(keys) * 2, 'maximum_combined_luna_reads': len(keys),
             'code_sha256': hashes(pilot.REPO, map(str, (
-                path.relative_to(pilot.REPO) for path in (SCRIPT, QUEUE_SOURCE, PILOT_SOURCE, MEDIA_SOURCE))))}
+                path.relative_to(pilot.REPO) for path in (SCRIPT, QUEUE_SOURCE, PILOT_SOURCE, FOLLOWUP_SOURCE, MEDIA_SOURCE))))}
     # Use the original observed provider image reset, not a derived weekly date.
     data['first_daily_reset'] = read(pilot.experiment('0505') / 'raw/vignette-v2-fair/capture.json')['first_daily_reset']
     once(CAPTURE, data)
@@ -108,7 +128,7 @@ def check_capture(expected):
     data = read(CAPTURE)
     _, evidence = prepared_pilot()
     if (digest(CAPTURE) != expected or evidence != data['pilot_evidence_sha256']
-            or data['renderer_index_sha256'] != digest(pilot.RENDER)
+            or data['renderer_index_sha256'] != render_hashes()
             or hashes(pilot.REPO, data['code_sha256']) != data['code_sha256']
             or len(data['pending']) != len(set(data['pending']))
             or data['maximum_unique_image_roles'] != 2 * len(data['pending'])):
@@ -121,7 +141,7 @@ def prepare(key, work, carry, render):
     kind, look = key.split('/', 1)
     if carry:
         return receipt.carry(queue.folder(carry['window']) / key, work, key, carry['proof'], queue.CACHE_ROOTS)
-    data = pilot.prepare_look(kind, look, render[kind, look])
+    data = prepare_source(kind, look, render[kind, look])
     inputs = {name: data['inputs'][name] for name in trial.PREPARED}
     marker = work / 'prepared.json'
     contents = read(marker, {})
@@ -240,10 +260,10 @@ def publish(directory, keys, remote, code_sha256, final=False):
 
 def drive(directory, window, original, remote, weekly_reset, code_sha256):
     (directory / 'runtime').symlink_to(pilot.RUNTIME, target_is_directory=True)
-    pilot.RUN = directory
+    pilot.RUN = followup.RUN = directory
     pilot.STOP = producer.STOP
     pilot.SLOTS.mkdir(parents=True, exist_ok=True)
-    render = {(row['kind'], row['id']): row for row in read(pilot.RENDER)}
+    render = render_index()
     catalog = {kind: read(pilot.REPO / pilot.tool_path(kind) / 'looks.json') for kind in pilot.KINDS}
     operator = (pilot.RUNTIME / pilot.OPERATOR).read_text()
     outcomes = {}
@@ -283,6 +303,7 @@ def drive(directory, window, original, remote, weekly_reset, code_sha256):
 ROLES = receipt.ROLES
 QUEUE_SOURCE = Path(queue.__file__).resolve()
 PILOT_SOURCE = Path(pilot.__file__).resolve()
+FOLLOWUP_SOURCE = Path(followup.__file__).resolve()
 MEDIA_SOURCE = Path(media.__file__).resolve()
 
 
@@ -315,6 +336,8 @@ def main():
         return 0
     if not args.sha:
         parser.error('Supply the approved terminal or capture hash.')
+    pilot.RUNTIME = PILOT_ROOT / 'runtime'
+    producer.run_phase = followup.phase
     with (trial.PRODUCTION / 'cohort.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         pilot.stopped_units()

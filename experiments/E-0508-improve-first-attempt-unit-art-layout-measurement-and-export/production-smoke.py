@@ -40,12 +40,12 @@ raise SystemExit(result)
 
 
 def run(destination):
-    pilot_plan = read(bulk.PILOT_PLAN)
+    pilot_plan = read(bulk.INITIAL_PILOT_PLAN)
     assert hashes(pilot.RUNTIME, pilot_plan['source_sha256']) == pilot_plan['source_sha256']
     assert pilot_plan['source_sha256'][str(bulk.PILOT_SOURCE.relative_to(pilot.REPO))] == bulk.digest(bulk.PILOT_SOURCE)
     sources = {
-        'merc/elf-woman/polearm-4': bulk.PILOT_ROOT / 'merc/elf-woman/polearm-4',
-        'thrall/catkin-man/thrall-artistry-1': bulk.PILOT_ROOT / 'offline-preflight/thrall-normal',
+        'merc/elf-woman/polearm-4': bulk.INITIAL_PILOT_ROOT / 'merc/elf-woman/polearm-4',
+        'thrall/catkin-man/thrall-artistry-1': bulk.INITIAL_PILOT_ROOT / 'offline-preflight/thrall-normal',
     }
     destination.mkdir(parents=True)
     (destination / 'runtime').symlink_to(pilot.RUNTIME, target_is_directory=True)
@@ -94,7 +94,7 @@ def run(destination):
 
     with (patch.object(bulk.queue, 'RUN', destination),
           patch.object(pilot, 'RUN', destination), patch.object(pilot, 'SLOTS', locks),
-          patch.object(pilot, 'prepare_look', side_effect=prepare),
+          patch.object(bulk, 'prepare_source', side_effect=prepare),
           patch.object(bulk, 'available', return_value=True),
           patch.object(bulk.producer, 'RUN', destination), patch.object(bulk.producer, 'run_phase', side_effect=simulate),
           patch.object(bulk.queue.publish, 'publish', side_effect=merc_media),
