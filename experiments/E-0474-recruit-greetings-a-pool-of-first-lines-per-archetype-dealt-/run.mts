@@ -29,6 +29,9 @@ const VOICE: Record<string, string> = {
   brainwashed: "This kind of person speaks unnaturally, like someone under mind control; for them this replaces the register, length and shape rules above: flat, mechanical, very short broken phrases; four to eight words, in two to four tiny fragments; pauses inside or between words, written as an ellipsis (\"Go...ing.\", \"Yes. ...Yes.\", \"Serve... the leader.\"); a few stock phrases come back again and again (\"All is well.\", \"Happy... to serve.\", \"Yes. ...Yes.\"); no fillers, no jokes, nothing witty, clever or self-aware, no feelings explained; plain statements, an echo, a plain question. Still plain words, still no names or numbers. Samples of the register (this kind of person): \"Hello. ...Leader. I... serve.\" / \"New... leader. Good. ...Good.\" / \"Work. Give... me... work, please.\"",
 };
 
+// D-1103 point 1386: lines Claude's read dropped as witty, self-aware or open to a suggestive reading (the designer rejects clever lines)
+const DROP: Record<string, string[]> = { brainwashed: ['Agreed. ...What did I agree?', 'Tall. You are... tall. Or not.', 'Please... use me. For tasks.'] };
+
 const jobs = A.map(a => ({
   key: a.name, system: VOICE[a.name] ? `${RULES}\n\n${VOICE[a.name]}` : RULES,
   user: `The kind of person: ${a.name}${a.gender === 'man' ? ' (a man)' : a.gender === 'woman' ? ' (a woman)' : ''}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nWrite one hundred sixty lines for this kind of person.`,
@@ -68,7 +71,7 @@ if (process.argv[2] === 'run') {
       // a quote inside a line becomes single (the prompt wraps each line in double quotes)
       const l = l0.trim().replace(/^["“](.*)["”]$/, '$1').replace(/["“”]/g, "'").replace(/\s+/g, ' '), k = l.toLowerCase().replace(/[^a-z ]/g, '').trim(), w = l.split(' ').length;
       const midCaps = !freeCaps && l.split(/(?<=[.!?…]["”]?)\s+/).some(s => s.split(' ').slice(1).some(x => /^[A-Z]/.test(x) && !/^I(?:'[a-z]+)?\W*$/.test(x) && !cued.has(x.replace(/\W/g, ''))));
-      if (w < 4 || w > 18 || l.length > 120 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k)) continue;
+      if (w < 4 || w > 18 || l.length > 120 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k) || DROP[a.name]?.includes(l)) continue;
       seen.add(k); xs.push(l);
     }
     pool[a.name] = xs; kept += xs.length;

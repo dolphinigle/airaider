@@ -33,6 +33,9 @@ const VOICE: Record<string, string> = {
   brainwashed: "This kind of person speaks unnaturally, like someone under mind control; for them this replaces the register, length and shape rules above: flat, mechanical, very short broken phrases; two to five words; pauses inside or between words, written as an ellipsis (\"Go...ing.\", \"Yes. ...Yes.\", \"Serve... the leader.\"); a few stock phrases come back again and again (\"All is well.\", \"Happy... to serve.\", \"Yes. ...Yes.\"); no fillers, no jokes, nothing witty, clever or self-aware, no feelings explained; plain statements, an echo, a plain question. Still plain words, still no names or numbers. Samples of the register (this kind of person): sure: \"Yes. ...Can do.\" / \"This... is mine. Serve.\" worried: \"Not... trained. ...Sorry.\" / \"Wrong. This is... wrong.\"",
 };
 
+// D-1103 point 1386: lines Claude's read dropped as witty, self-aware or open to a suggestive reading (the designer rejects clever lines)
+const DROP: Record<string, string[]> = { brainwashed: ['Oh no... is forbidden. Proceeding.', 'Use me... today.', 'Punish me... later.'] };
+
 const jobs = A.map(a => ({
   key: a.name, system: VOICE[a.name] ? `${RULES}\n\n${VOICE[a.name]}` : RULES,
   user: `The kind of person: ${a.name}${a.gender === 'man' ? ' (a man)' : a.gender === 'woman' ? ' (a woman)' : ''}. ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}\n\nWrite ${N} sure lines and ${N} worried lines for this kind of person.`,
@@ -66,20 +69,20 @@ if (process.argv[2] === 'run') {
   const GEAR = /\b(fists?|punch\w*|swords?|blades?|axes?|bows?|arrows?|spells?|magic\w*|fire|frost|ice|lightning|holy|steel|shields?|daggers?|knife|knives|hammers?|claws?|weapons?|muscles?)\b/i;
   const pool: Record<string, { sure: string[]; worried: string[] }> = {}, report: string[] = [];
   let raw = 0, kept = 0;
-  const clean = (xs0: string[] | undefined, seen: Set<string>): string[] => {
+  const clean = (xs0: string[] | undefined, seen: Set<string>, drop: readonly string[] = []): string[] => {
     const xs: string[] = [];
     for (const l0 of xs0 ?? []) {
       raw++;
       const l = l0.trim().replace(/^["“]|["”]$/g, '').replace(/\s+/g, ' '), k = l.toLowerCase().replace(/[^a-z ]/g, '').trim(), w = l.split(' ').length;
       const midCaps = l.split(/(?<=[.!?…]["”]?)\s+/).some(s => s.split(' ').slice(1).some(x => /^[A-Z]/.test(x) && !/^I(?:'[a-z]+)?\W*$/.test(x)));
-      if (w < 2 || w > 8 || l.length > 50 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k) || GEAR.test(l)) continue;
+      if (w < 2 || w > 8 || l.length > 50 || /[\d{}<>*_`\n]/.test(l) || midCaps || seen.has(k) || GEAR.test(l) || drop.includes(l)) continue;
       seen.add(k); xs.push(l);
     }
     return xs;
   };
   for (const a of A) {
     const out = existsSync(file(a.name)) ? JSON.parse(readFileSync(file(a.name), 'utf8')).out as { sure: string[]; worried: string[] } : undefined;
-    const seen = new Set<string>(), sure = clean(out?.sure, seen), worried = clean(out?.worried, seen);
+    const seen = new Set<string>(), sure = clean(out?.sure, seen, DROP[a.name]), worried = clean(out?.worried, seen, DROP[a.name]);
     pool[a.name] = { sure, worried }; kept += sure.length + worried.length;
     report.push(`${a.name} ${sure.length}+${worried.length}`);
   }
