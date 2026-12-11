@@ -17,7 +17,7 @@ The sweep's bar left out states and past events, and it pulled no captivity inde
 | Brainwashed | Brainwashed ("happily slaving away for someone else"), Heel Face Brainwashing |
 | Willing | Freedom From Choice, The Igor, Subordinate Excuse (Claude's name) |
 | Blind loyalty | Sycophantic Servant, My Master, Right or Wrong (the designer's add; the blind loyalist archetype itself stays Devoted) |
-| Dangerous | the designer's add ("also add a Dangerous disposition"): volatile violence; D-0865's Menacing stays the calm threat |
+| Violent | the designer's add ("also add a Dangerous disposition", then "change dangerous to violent"): volatile violence; D-0865's Menacing stays the calm threat |
 | Gagged defiant, Gagged obedient | the designer's add: their voice is only muffles; no gag drawn until ruled (D-0861) |
 
 Considered, not added: Converted (Becoming the Mask, Going Native), Bratty, Biding (Escape Artist), Feral.

@@ -46,7 +46,7 @@ const LOCS = json<{ types: Record<string, unknown>; locations: { type: string; n
 const ART = json<Record<string, unknown>>('v5/src/unitart/data/pools.json');
 const BOSS_WORDS = { any: ['Warden', 'Butcher', 'Brute', 'Glutton', 'Hunter', 'Tyrant', 'Jailer'], person: ['Captain', 'Hermit', 'Prophet', 'Saint', 'Smith', 'Fool', 'Shepherd'], man: ['King', 'Baron', 'Bishop', 'Knight'], woman: ['Widow', 'Hag', 'Matron', 'Queen'] };
 const TEMPERAMENTS = ['Defiant', 'Menacing', 'Shy', 'Devoted', 'Docile', 'Obsessive', 'Captured noble', 'Unruffled', 'Cheerful survivor', 'Charmer', 'Schemer', 'Enduring', 'Resigned', 'Earnest worker', 'Serene', 'Dramatic', 'Cold', 'Fearful', 'Resentful', 'Masochistic',
-  'Broken will', 'Perfectly trained', 'Content in slavery', 'Longing', 'Brainwashed', 'Willing', 'Blind loyalty', 'Dangerous', 'Gagged defiant', 'Gagged obedient']; // D-1103 point 1383
+  'Broken will', 'Perfectly trained', 'Content in slavery', 'Longing', 'Brainwashed', 'Willing', 'Blind loyalty', 'Violent', 'Gagged defiant', 'Gagged obedient']; // D-1103 point 1383
 
 // ------------------------------------------------------------ the shared writing rules
 

@@ -85,7 +85,7 @@ export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { 
 
 /** D-1103 point 1383 (the designer: "add Broken, Well trained obedience, Content in slavery, Longing, Brainwashed, and one that covers
  *  someone who willingly enthralls themself"; "broken change to Broken will to keep it separate from resigned. change well trained to
- *  perfectly trained thrall. add willing and blind loyalty"; "also add a Dangerous disposition"; "and gagged defiant and gagged obedient"): what captivity made of a thrall, from E-0467's captivity tropes. No archetype
+ *  perfectly trained thrall. add willing and blind loyalty"; "also add a Dangerous disposition" (then "change dangerous to violent"); "and gagged defiant and gagged obedient"): what captivity made of a thrall, from E-0467's captivity tropes. No archetype
  *  maps to them, so only the player's pick on the card gives one. Each carries a short gloss the art prompt reads. */
 export const CAPTIVITY_DISPOSITIONS: Readonly<Record<string, string>> = {
   'Broken will': 'hollow and quiet, dull eyes, no fight left in them',
@@ -94,10 +94,10 @@ export const CAPTIVITY_DISPOSITIONS: Readonly<Record<string, string>> = {
   Longing: 'quietly sad, gazing far off, missing home and freedom',
   Brainwashed: 'a fixed, too-bright calm smile, the eyes a little glazed, glad to serve without knowing why',
   Willing: 'chose the collar for themself, calm and glad to be told what to do',
-  'Blind loyalty': 'utterly loyal to the leader, eager, eyes always on their master',
-  Dangerous: 'volatile and violent, ready to lash out without warning, kept on a short chain', // the designer: "also add a Dangerous disposition"
-  // the designer: "and gagged defiant and gagged obedient (so their \"voices\" are just muffles)"; the art draws no gag until the designer
-  // rules on it (D-0861: no fetish gear), so the gloss says only the temper
+  'Blind loyalty': 'utterly loyal to the leader, eager, eyes always on the leader', // never "master": the designer, "player can be master or mistress"
+  Violent: 'volatile and violent, ready to lash out without warning, kept on a short chain', // the designer: "also add a Dangerous disposition", then "change dangerous to violent"
+  // the designer: "and gagged defiant and gagged obedient (so their \"voices\" are just muffles)"; the art draws no gag (the designer:
+  // "ignore the gagged arts"), so the gloss says only the temper
   'Gagged defiant': 'furious and defiant, glaring, kept silent against their will',
   'Gagged obedient': 'quiet and obedient, eyes lowered, kept silent and accepting it',
 };
