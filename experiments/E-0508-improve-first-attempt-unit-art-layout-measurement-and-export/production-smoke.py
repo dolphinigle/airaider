@@ -1,6 +1,8 @@
 """Exercise prefixed production capture, receipt, review and checkpoint paths without calls."""
 
 import argparse
+from contextlib import redirect_stdout
+import io
 from importlib import import_module
 import json
 from pathlib import Path
@@ -111,8 +113,10 @@ def run(destination, followup=False):
             inputs = receipt.prepared(work, key)
             assert receipt.completed(work, 'splash', inputs) == archived[key]['splash.png']
             assert receipt.completed(work, 'sheet', inputs) == archived[key]['sheet.png']
+        publication_plan = destination / 'publication-smoke-plan.json'
+        bulk.once(publication_plan, {'publication_sha256': pilot_plan['publication_sha256']})
         with (patch.object(pilot, 'REPO', pilot.RUNTIME),
-              patch.object(bulk, 'prepared_pilot', return_value=(pilot_plan, {}))):
+              patch.object(bulk, 'CAPTURE', publication_plan)):
             published = bulk.publish(destination, sources, {}, {}, final=True)
     assert published['merc']['verified'] == [merc_key]
     assert published['thrall'] == ['catkin-man/thrall-artistry-1']
@@ -191,15 +195,79 @@ def check_reconciled(destination):
         print(bulk.digest(destination / 'proof.json'))
 
 
+def check_merc_scope(destination, revision):
+    """Use a scratch runtime and a fake worker to prove the selector and routing."""
+    plan, evidence = bulk.prepared_pilot()
+    source, publication, overrides = bulk.runtime_revision(plan, revision)
+    both = bulk.untouched(bulk.SCOPE['both'], plan['looks'])
+    choices = bulk.untouched(bulk.SCOPE['merc'], plan['looks'])
+    keys = choices['merc']
+    catalog = {'merc': read(pilot.REPO / pilot.tool_path('merc') / 'looks.json')}
+    installed = read(pilot.REPO / bulk.checkpoint.REGISTRY)
+    if ([len(both[kind]) for kind in pilot.KINDS] != [1583, 1447] or choices != {'merc': both['merc']}
+            or not all(bulk.available(key, installed, catalog) for key in keys)):
+        raise ValueError('Expected 1,583 untouched and locally unoccupied merc IDs')
+    renders = bulk.render_index(('merc',))
+    if any(tuple(key.split('/', 1)) not in renders for key in keys):
+        raise ValueError('A merc is absent from its reviewed render index')
+    destination.mkdir(parents=True)
+    shadow = destination / 'scratch'
+    with patch.object(bulk, 'RUN', shadow):
+        bulk.freeze_runtime(source, overrides)
+    runtime = shadow / 'runtime'
+    scope = {'kind': 'merc', 'slots': {'merc': [0, 1]}}
+    window = destination / 'window'
+    window.mkdir()
+    slots = destination / 'slots'
+    visited = {}
+
+    def visit(key, slot, directory, request, catalog, _remote, render, *_args):
+        assert directory == window and request['keys'] == keys
+        assert key.startswith('merc/') and slot in (0, 1)
+        assert sorted(catalog) == ['merc'] and all(kind == 'merc' for kind, _ in render)
+        assert key not in visited
+        if not visited:
+            claim = directory / key
+            claim.mkdir(parents=True)
+            bulk.once(claim / 'splash-request.json', {'synthetic': True})
+        visited[key] = slot
+        return 'native hold'
+
+    with (patch.object(pilot, 'RUNTIME', runtime), patch.object(pilot, 'SLOTS', slots),
+          patch.object(bulk, 'look', side_effect=visit), patch.object(bulk, 'publish', return_value={}),
+          patch.object(bulk.queue, 'stop_requested', return_value=False),
+          patch.object(bulk.producer, 'run_phase', side_effect=AssertionError('The dry run reached a provider phase')),
+          redirect_stdout(io.StringIO())):
+        rejected = window / 'off-scope'
+        try:
+            bulk.drive(rejected, {'keys': both['thrall'][:1]}, scope, {}, float('inf'), {})
+        except ValueError:
+            assert not rejected.exists()
+        else:
+            raise AssertionError('Merc-only worker accepted a thrall key')
+        outcomes = bulk.drive(window, {'keys': keys, 'carry': {}}, scope, {}, float('inf'), {})
+    assert set(visited) == set(outcomes) == set(keys) and set(visited.values()) == {0, 1}
+    proof = {'provider_calls': 0, 'remote_writes': 0, 'scope': scope, 'merc_ids': keys,
+             'review_commit': revision, 'terminal_evidence': evidence,
+             'source_sha256': source, 'publication_sha256': publication,
+             'slot_loads': {slot: list(visited.values()).count(slot) for slot in (0, 1)}}
+    bulk.once(destination / 'proof.json', proof)
+    print(bulk.digest(destination / 'proof.json'))
+
+
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('destination', type=Path)
     history = parser.add_mutually_exclusive_group()
     history.add_argument('--followup', action='store_true')
     history.add_argument('--reconciled', action='store_true')
+    history.add_argument('--merc-scope', action='store_true')
+    parser.add_argument('--review-commit')
     args = parser.parse_args()
     destination = args.destination.resolve()
-    if args.reconciled:
+    if args.merc_scope:
+        check_merc_scope(destination, args.review_commit)
+    elif args.reconciled:
         check_reconciled(destination)
     else:
         run(destination, args.followup)

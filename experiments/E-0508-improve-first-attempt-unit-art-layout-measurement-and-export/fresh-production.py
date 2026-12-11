@@ -5,9 +5,12 @@ import argparse
 from concurrent.futures import ThreadPoolExecutor, wait
 import fcntl
 from importlib import import_module
+from hashlib import sha256
 import json
 import os
 from pathlib import Path
+import shutil
+import subprocess
 import sys
 from time import time
 
@@ -32,7 +35,10 @@ CAPTURE = RUN / 'capture.json'
 PREFIX = 'airaider-e0508-fresh-production-v4-w'
 prepare_source = followup.prepare
 SLOTS = {'merc': (0, 1), 'thrall': (2,)}
+SCOPE = {'both': tuple(SLOTS), 'merc': ('merc',)}
+COHORT_SIZE = {'merc': 1583, 'thrall': 1447}
 EDGE_POLICY = 'registered-divider-blend-v1'
+REVIEW_FILES = ('v6/tools/merc-looks/sprite_review.py', 'v6/tools/thrall-looks/thrall_review.py')
 sys.path.insert(0, str(pilot.experiment('0506')))
 media = import_module('media')
 
@@ -54,8 +60,7 @@ def prepared_pilot():
             or plan['review_format'] != followup.FORMAT or outcome['source_image_calls'] != 0
             or outcome['first_review_requests'] != 2 or outcome['first_review_receipts'] != 2
             or outcome.get('problem') or outcome.get('publication_error')
-            or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
-            or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']
+            or hashes(RECONCILED / 'runtime', plan['source_sha256']) != plan['source_sha256']
             or any(plan['source_sha256'][str(path.relative_to(pilot.REPO))] != digest(path)
                    for path in (PILOT_SOURCE, FOLLOWUP_SOURCE, GROUNDED_SOURCE))):
         raise ValueError('Expected completed first reads and the exact corrected runtime')
@@ -100,23 +105,73 @@ def available(key, installed, catalog):
             and (row.get('origin') == 'new' if kind == 'thrall' else look not in installed))
 
 
-def render_index():
-    return {**{('merc', row['id']): row for row in read(pilot.RENDER) if row['kind'] == 'merc'},
-            **{('thrall', row['id']): row for row in read(followup.GEAR_RENDER)}}
+def render_files(kinds):
+    files = {'merc': pilot.RENDER, 'thrall': followup.GEAR_RENDER}
+    return {kind: files[kind] for kind in kinds}
 
 
-def render_hashes():
-    return {'merc': digest(pilot.RENDER), 'thrall': digest(followup.GEAR_RENDER)}
+def render_index(kinds=pilot.KINDS):
+    return {(kind, row['id']): row for kind, path in render_files(kinds).items()
+            for row in read(path) if row['kind'] == kind}
 
 
-def capture(expected_pilot_terminal):
+def render_hashes(kinds=pilot.KINDS):
+    return {kind: digest(path) for kind, path in render_files(kinds).items()}
+
+
+def untouched(kinds, retired):
+    if digest(pilot.DRAIN) != pilot.DRAIN_SHA:
+        raise ValueError('The reconciled drain inventory changed')
+    ledger = read(pilot.DRAIN)
+    earlier = [read(path)['looks'] for path in (INITIAL_PILOT_PLAN, SECOND_PILOT_PLAN)]
+    candidates = {}
+    for kind in kinds:
+        used = set().union(retired[kind], *(rows[kind] for rows in earlier))
+        keys = [f'{kind}/{look}' for look in ledger[kind]['untouched_ids'] if look not in used]
+        if len(keys) != COHORT_SIZE[kind] or len(set(keys)) != len(keys):
+            raise ValueError(f'{kind}: the exact untouched inventory changed')
+        candidates[kind] = keys
+    return candidates
+
+
+def runtime_revision(prior, revision):
+    overrides = {}
+    if revision:
+        if len(revision) != 40 or subprocess.check_output(
+                ['git', 'rev-parse', f'{revision}^{{commit}}'], cwd=pilot.REPO, text=True).strip() != revision:
+            raise ValueError('Use the full reviewed source commit')
+        for path in REVIEW_FILES:
+            overrides[path] = subprocess.check_output(['git', 'show', f'{revision}:{path}'], cwd=pilot.REPO)
+    source = {**prior['source_sha256'], **{path: sha256(blob).hexdigest() for path, blob in overrides.items()}}
+    publication = {path: source[path] for path in prior['publication_sha256']}
+    committed = {**publication, **{path: source[path] for path in REVIEW_FILES}}
+    if hashes(pilot.REPO, committed) != committed:
+        raise ValueError('The live review or publication helper differs from the captured revision')
+    return source, publication, overrides
+
+
+def freeze_runtime(source, overrides):
+    for path in source:
+        target = RUN / 'runtime' / path
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if path in overrides:
+            target.write_bytes(overrides[path])
+        else:
+            shutil.copyfile(RECONCILED / 'runtime' / path, target)
+    runtime = RUN / 'runtime'
+    (runtime / 'v5/node_modules').symlink_to((RECONCILED / 'runtime/v5/node_modules').resolve(strict=True))
+    if hashes(runtime, source) != source:
+        raise ValueError('The future runtime snapshot changed during capture')
+
+
+def capture(expected_pilot_terminal, kind='both', review_commit=None):
     plan, evidence = prepared_pilot()
     if expected_pilot_terminal != evidence['finished']:
         raise ValueError('Capture requires the explicitly accepted pilot terminal hash')
     pilot.stopped_units()
-    if digest(pilot.DRAIN) != pilot.DRAIN_SHA:
-        raise ValueError('The reconciled drain inventory changed')
-    old = read(pilot.DRAIN)
+    kinds = SCOPE[kind]
+    source, publication, overrides = runtime_revision(plan, review_commit)
+    inventory = untouched(kinds, plan['looks'])
     expected_window = read(pilot.experiment('0505') / 'raw/vignette-v2-fair/window-1/finished.json')
     expected_weekly = expected_window['quota_after']['resets_at']
     meter = queue.read_snapshot()
@@ -125,28 +180,25 @@ def capture(expected_pilot_terminal):
     installed = {**remote, **read(pilot.REPO / checkpoint.REGISTRY)}
     media_tip = checkpoint.remote_tip(checkpoint.ASSET_REF, cwd=checkpoint.ASSET_REPO)
     media_paths = checkpoint.git('ls-tree', '-r', '--name-only', media_tip, '--',
-                                 'v6/merc-looks', 'v6/thrall-looks', cwd=checkpoint.ASSET_REPO)
+                                 *(f'v6/{name}-looks' for name in kinds), cwd=checkpoint.ASSET_REPO)
     media_files = set(media_paths.splitlines())
-    catalog = {kind: read(pilot.REPO / pilot.tool_path(kind) / 'looks.json') for kind in pilot.KINDS}
+    catalog = {name: read(pilot.REPO / pilot.tool_path(name) / 'looks.json') for name in kinds}
     keys, occupied = [], []
-    initial = read(INITIAL_PILOT_PLAN)['looks']
-    second = read(SECOND_PILOT_PLAN)['looks']
-    for kind in pilot.KINDS:
-        for look in old[kind]['untouched_ids']:
-            if look in initial[kind] or look in second[kind] or look in plan['looks'][kind]:
-                continue
-            key = f'{kind}/{look}'
-            relative = f'v6/{kind}-looks/{look}'
+    for name, candidates in inventory.items():
+        for key in candidates:
+            look = key.split('/', 1)[1]
+            relative = f'v6/{name}-looks/{look}'
             in_media = any(path.startswith((relative + '/', relative + '.', relative + '-')) for path in media_files)
             (keys if not in_media and available(key, installed, catalog) else occupied).append(key)
-    if len(keys) + len(occupied) != 3030:
-        raise ValueError('Capture must reconcile the original 3,044 untouched IDs and fourteen pilot IDs')
-    reviewed = render_index()
+    reviewed = render_index(kinds)
     if any(tuple(key.split('/', 1)) not in reviewed for key in keys):
         raise ValueError('An untouched look lacks its reviewed inset render')
     RUN.mkdir(parents=True, exist_ok=False)
-    data = {'pending': keys, 'occupied': occupied, 'pilot_evidence_sha256': evidence,
-            'renderer_index_sha256': render_hashes(), 'preflight_quota': meter,
+    freeze_runtime(source, overrides)
+    data = {'kind': kind, 'slots': {name: list(SLOTS[name]) for name in kinds},
+            'pending': keys, 'occupied': occupied, 'pilot_evidence_sha256': evidence,
+            'renderer_index_sha256': render_hashes(kinds), 'preflight_quota': meter,
+            'review_commit': review_commit, 'runtime_source_sha256': source, 'publication_sha256': publication,
             'weekly_resets_at': expected_weekly, 'original_refusals': {},
             'first_earliest_epoch': int(time()) + 60,
             'maximum_unique_image_roles': len(keys) * 2, 'maximum_combined_luna_reads': len(keys),
@@ -156,18 +208,33 @@ def capture(expected_pilot_terminal):
     # Use the original observed provider image reset, not a derived weekly date.
     data['first_daily_reset'] = read(pilot.experiment('0505') / 'raw/vignette-v2-fair/capture.json')['first_daily_reset']
     once(CAPTURE, data)
-    print(json.dumps({'capture_sha256': digest(CAPTURE), 'pending': len(keys), 'occupied': len(occupied),
+    print(json.dumps({'capture_sha256': digest(CAPTURE), 'kind': kind, 'pending': len(keys), 'occupied': len(occupied),
                       'roles': len(keys) * 2}), flush=True)
+
+
+def capture_slots(capture):
+    kinds = SCOPE[capture['kind']]
+    slots = {kind: SLOTS[kind] for kind in kinds}
+    if capture['slots'] != {kind: list(numbers) for kind, numbers in slots.items()}:
+        raise ValueError('Captured worker slots differ from the selected cohort')
+    return slots
 
 
 def check_capture(expected):
     data = read(CAPTURE)
-    _, evidence = prepared_pilot()
+    plan, evidence = prepared_pilot()
+    slots = capture_slots(data)
+    expected_keys = {key for keys in untouched(slots, plan['looks']).values() for key in keys}
+    keys = data['pending'] + data['occupied']
+    source, publication, _ = runtime_revision(plan, data['review_commit'])
     if (digest(CAPTURE) != expected or evidence != data['pilot_evidence_sha256']
-            or data['renderer_index_sha256'] != render_hashes()
+            or data['renderer_index_sha256'] != render_hashes(slots)
+            or source != data['runtime_source_sha256'] or publication != data['publication_sha256']
+            or hashes(RUN / 'runtime', source) != source
             or hashes(pilot.REPO, data['code_sha256']) != data['code_sha256']
-            or len(data['pending']) != len(set(data['pending']))
-            or data['maximum_unique_image_roles'] != 2 * len(data['pending'])):
+            or len(keys) != len(set(keys)) or set(keys) != expected_keys
+            or data['maximum_unique_image_roles'] != 2 * len(data['pending'])
+            or data['maximum_combined_luna_reads'] != len(data['pending'])):
         raise ValueError('Captured production scope or controller changed')
     queue.account_window(data['preflight_quota'], data['weekly_resets_at'])
     return data, data
@@ -293,8 +360,8 @@ def publish(directory, keys, remote, code_sha256, final=False):
     if not pending or (not final and current and len(pending) < queue.BATCH
                        and time() < receipt.epoch(current['at']) + queue.PERIOD):
         return current
-    pilot_plan, _ = prepared_pilot()
-    if (hashes(pilot.REPO, pilot_plan['publication_sha256']) != pilot_plan['publication_sha256']
+    publication = read(CAPTURE)['publication_sha256']
+    if (hashes(pilot.REPO, publication) != publication
             or hashes(pilot.REPO, code_sha256) != code_sha256):
         raise ValueError('Media checkpoint procedure changed')
     approved = {}
@@ -318,12 +385,15 @@ def publish(directory, keys, remote, code_sha256, final=False):
 
 
 def drive(directory, window, original, remote, weekly_reset, code_sha256):
+    enabled = capture_slots(original)
+    if any(key.split('/', 1)[0] not in enabled for key in window['keys']):
+        raise ValueError('Window contains a look outside its captured worker scope')
     (directory / 'runtime').symlink_to(pilot.RUNTIME, target_is_directory=True)
     pilot.RUN = followup.RUN = directory
     pilot.STOP = producer.STOP
     pilot.SLOTS.mkdir(parents=True, exist_ok=True)
-    render = render_index()
-    catalog = {kind: read(pilot.REPO / pilot.tool_path(kind) / 'looks.json') for kind in pilot.KINDS}
+    render = render_index(enabled)
+    catalog = {kind: read(pilot.REPO / pilot.tool_path(kind) / 'looks.json') for kind in enabled}
     operator = (pilot.RUNTIME / pilot.OPERATOR).read_text()
     outcomes = {}
     pending = iter(window['keys'])
@@ -340,17 +410,17 @@ def drive(directory, window, original, remote, weekly_reset, code_sha256):
     for key in pending:
         if queue.stop_requested():
             break
-        worker([key], SLOTS[key.split('/', 1)[0]][0])
+        worker([key], enabled[key.split('/', 1)[0]][0])
         publish(directory, window['keys'], remote, code_sha256)
         carried = window['carry'].get(key, {}).get('proof', {}).get('completed_roles', {})
         if any(role not in carried and (directory / key / f'{role}-request.json').is_file() for role in ROLES):
             break
-    keys = {kind: [] for kind in SLOTS}
+    keys = {kind: [] for kind in enabled}
     for key in pending:
         keys[key.split('/', 1)[0]].append(key)
-    with ThreadPoolExecutor(max_workers=3) as pool:
+    with ThreadPoolExecutor(max_workers=sum(map(len, enabled.values()))) as pool:
         jobs = {pool.submit(worker, keys[kind][i::len(slots)], slot)
-                for kind, slots in SLOTS.items() for i, slot in enumerate(slots)}
+                for kind, slots in enabled.items() for i, slot in enumerate(slots)}
         while jobs:
             done, jobs = wait(jobs, timeout=queue.CHECKPOINT_POLL)
             for completed in done:
@@ -379,7 +449,11 @@ def main():
     parser.add_argument('sha', nargs='?')
     parser.add_argument('window', nargs='?', type=int)
     parser.add_argument('window_sha', nargs='?')
+    parser.add_argument('--kind', choices=SCOPE, help='Capture cohort, default both')
+    parser.add_argument('--review-commit', help='Freeze the two reviewed review helpers from this full commit')
     args = parser.parse_args()
+    if (args.kind or args.review_commit) and args.action != 'capture':
+        parser.error('Worker scope and review revision are set at capture and retained for arm and run.')
     if args.action == 'status':
         plan = read(CAPTURE, {})
         windows = {}
@@ -392,17 +466,17 @@ def main():
                 'terminal': {key: finished.get(key) for key in ('at', 'state', 'counts')},
                 'publication': read(directory / 'publication.json', {}),
             }
-        print(json.dumps({'captured': len(plan.get('pending', [])), 'windows': windows}, indent=2))
+        print(json.dumps({'kind': plan.get('kind'), 'captured': len(plan.get('pending', [])), 'windows': windows}, indent=2))
         return 0
     if not args.sha:
         parser.error('Supply the approved terminal or capture hash.')
-    pilot.RUNTIME = RECONCILED / 'runtime'
+    pilot.RUNTIME = RUN / 'runtime'
     producer.run_phase = phase
     with (trial.PRODUCTION / 'cohort.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         pilot.stopped_units()
         if args.action == 'capture':
-            capture(args.sha)
+            capture(args.sha, args.kind or 'both', args.review_commit)
             return 0
         configure_queue()
         if args.action == 'arm':
