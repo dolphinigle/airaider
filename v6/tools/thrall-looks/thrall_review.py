@@ -2,6 +2,7 @@
 import argparse
 import json
 from pathlib import Path
+import re
 import sys
 
 import numpy as np
@@ -36,6 +37,10 @@ STRUCTURAL_CRITERIA = FINDINGS_CRITERIA.replace(
     'restraint (readable pieces, count, placement, links and signature across poses. Match material family where visible. '
     'Small ties, stitching and grain may be indistinct. Work and gait stay within reach; floor attachment only in rest)',
 )
+AUTHORED_CRITERIA = STRUCTURAL_CRITERIA.replace(
+    'kit (expected combat gear in action and every written work tool across Work A/B. Keepsakes are worn details)',
+    'kit (listed tools across Work A/B and the authored attack. Work tools can serve both. Keepsakes are worn)',
+).replace('floor attachment only in rest)', 'a floor tether belongs only in the listed rest poses)')
 MATERIAL_APPEARANCE = {
     'tan rough rawhide tied with cord': 'tan rawhide',
     'brown rough rawhide with saddle stitching': 'brown rawhide',
@@ -111,6 +116,15 @@ def with_thrall_policy(concept, operation):
             if options.get('visual_view') == sprite.VISUAL_VIEW:
                 for finish, material in MATERIAL_APPEARANCE.items():
                     expected = expected.replace(finish, material)
+                if options.get('review_profile') == sprite.AUTHORED_THRALL:
+                    poses = spec['poses']
+                    rest = poses['rest']
+                    tether = ', '.join(f'Rest {part.upper()}' for part in ('a', 'b')
+                                       if re.search(r'\bfloor[- ]ring\b', f'{rest.get("pose", "")} {rest.get(part, "")}', re.I))
+                    baseline = prompt_for(spec, roles, types, scale_cases, image_count, work_kit=True,
+                                          visual_criteria=AUTHORED_CRITERIA, **options)
+                    return (f'Expected restraint pieces and links: {expected}. Floor tether: {tether or "none"}.\n'
+                            f'Authored attack: {poses["attack"]}.\n' + baseline)
                 baseline = prompt_for(spec, roles, types, scale_cases, image_count, work_kit=True,
                                       visual_criteria=STRUCTURAL_CRITERIA, **options)
                 return f'Expected restraint pieces and links: {expected}.\n' + baseline
@@ -135,7 +149,8 @@ def prepare(directory):
     if (directory / EVIDENCE).exists():
         return check_code_evidence(directory)
     png_modes(directory)
-    result = with_thrall_policy(concept, lambda: sprite.run(directory, prepare_only=True))
+    result = with_thrall_policy(concept, lambda: sprite.run(directory, prepare_only=True,
+                                                          review_profile=sprite.AUTHORED_THRALL))
     if result:
         raise ValueError('The shared sprite preflight held')
     evidence = current_code_evidence(directory)

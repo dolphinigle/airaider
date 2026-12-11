@@ -33,6 +33,7 @@ SPRITE_POLICY = ('Review the clean sprite strip. Return these booleans at the to
 SYSTEM = 'Inspect the attached game sprites. Return only one JSON object.'
 ATTACK_VIEW = 'cropped-attack-v1'
 KEYED_FINDINGS = 'keyed-findings-v1'
+AUTHORED_THRALL = 'thrall-authored-v1'
 
 TOOLS = Path(__file__).resolve().parents[3] / 'tools'
 sys.path.insert(0, str(TOOLS))
@@ -205,7 +206,8 @@ def calibrate(report, answer, call):
 
 
 def prompt_for(spec, roles, types, scale_cases, image_count, *, view_format=ATTACK_VIEW,
-               response_format=None, work_kit=False, visual_view=None, visual_criteria=None):
+               response_format=None, work_kit=False, visual_view=None, visual_criteria=None,
+               review_profile=None):
     gear = spec['gear'].split('. Finish the carried tools', 1)[0]
     kit = gear if work_kit else re.split(r' (?:and|with) ', gear, maxsplit=1)[0]
     outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
@@ -330,7 +332,7 @@ def archive_legacy_delivery(directory):
             os.link(source, target)
 
 
-def run(directory, prepare_only=False):
+def run(directory, prepare_only=False, review_profile=None):
     directory = directory.resolve()
     report_path = directory / 'report.json'
     native_path = directory / 'sprite-cut-report.json'
@@ -344,12 +346,15 @@ def run(directory, prepare_only=False):
     view_format = cache.get('view_format') if cache else ATTACK_VIEW
     response_format = cache.get('response_format') if cache else KEYED_FINDINGS
     visual_view = cache.get('visual_view') if cache else VISUAL_VIEW
+    review_profile = cache.get('review_profile') if cache else review_profile
     if view_format not in (None, ATTACK_VIEW):
         raise ReviewHold('Unknown sprite review coordinate view')
     if response_format not in (None, KEYED_FINDINGS) or (response_format and view_format != ATTACK_VIEW):
         raise ReviewHold('Unknown sprite review response format')
     if visual_view not in (None, VISUAL_VIEW) or (visual_view and response_format != KEYED_FINDINGS):
         raise ReviewHold('Unknown clean sprite review format')
+    if review_profile not in (None, AUTHORED_THRALL) or (review_profile and visual_view != VISUAL_VIEW):
+        raise ReviewHold('Unknown authored sprite review profile')
     cached_assets = cache.get('sha256', {})
     prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
                    and cached_assets and all((directory / name).is_file() for name in cached_assets)
@@ -384,7 +389,7 @@ def run(directory, prepare_only=False):
     images = [clean_view, directory / 'idle-ruler.jpg', *boards]
     prompt = prompt_for(load(directory / 'spec.json'), [role for group in groups for role, _ in group],
                         fx, scale_cases, len(images), view_format=view_format, response_format=response_format,
-                        visual_view=visual_view)
+                        visual_view=visual_view, review_profile=review_profile)
     if scale_cases:
         images.append(ruler_board(directory, scale_cases))
     (directory / 'sprite-review-prompt.txt').write_text(prompt + '\n')
@@ -402,6 +407,8 @@ def run(directory, prepare_only=False):
         evidence['visual_view'] = visual_view
         evidence['visual_layout_sha256'] = layout_sha256
         evidence['image_order'] = [image.name for image in images]
+    if review_profile:
+        evidence['review_profile'] = review_profile
     replace_json(prepared_path, evidence)
     if prepare_only:
         print(f"Rendered {evidence['word_count']} words across {len(images)} images.")
@@ -455,6 +462,8 @@ def run(directory, prepare_only=False):
     if visual_view:
         report['visual_view'] = visual_view
         review['visual_view'] = visual_view
+    if review_profile:
+        review['review_profile'] = review_profile
     review.update(policy=POLICY, ok=ok, visual_ok=visual_ok, portraits='pending',
                   model='gpt-6-luna', sha256=asset_hashes, sources=source_hashes, motion=motion,
                   read_sha256=digest(receipt_path), fx_sha256=digest(directory / 'u.fx.json'),
