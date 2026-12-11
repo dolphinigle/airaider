@@ -1450,6 +1450,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-spirit-2"
   },
+  "dragonkin-man/unorthodox-spirit-3": {
+    "base": "img/units/shared/dragonkin-man/unorthodox-spirit-3",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 177.14791851195747,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/unorthodox-spirit-3"
+  },
   "dragonkin-woman/alchemy-1": {
     "base": "img/units/dragonkin-woman/alchemy",
     "canvas": "stock",
@@ -5913,6 +5921,14 @@
     "cm": 176,
     "source": "E-0354:orc-woman/unorthodox-ranged"
   },
+  "orc-woman/ranged-6": {
+    "base": "img/units/shared/orc-woman/ranged-6",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 168.07157263277657,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/ranged-6"
+  },
   "orc-woman/ranged-7": {
     "base": "img/units/shared/orc-woman/ranged-7",
     "canvas": "v3",
@@ -6526,6 +6542,14 @@
     "drawnCm": 174.91691446562885,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/two-handed-heavy-2"
+  },
+  "southerner-man/two-handed-heavy-3": {
+    "base": "img/units/shared/southerner-man/two-handed-heavy-3",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 161.40313122074568,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/two-handed-heavy-3"
   },
   "southerner-man/unorthodox-melee-2": {
     "base": "img/units/shared/southerner-man/unorthodox-melee-2",
@@ -8127,6 +8151,14 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:westerner-woman/unorthodox-spirit"
+  },
+  "westerner-woman/spirit-nature-2": {
+    "base": "img/units/shared/westerner-woman/spirit-nature-2",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 142.99828402059174,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/spirit-nature-2"
   },
   "westerner-woman/survival-1": {
     "base": "img/units/westerner-woman/survival",
