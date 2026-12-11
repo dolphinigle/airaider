@@ -39,16 +39,19 @@ raise SystemExit(result)
 """
 
 
-def run(destination):
-    pilot_plan = read(bulk.INITIAL_PILOT_PLAN)
-    assert hashes(pilot.RUNTIME, pilot_plan['source_sha256']) == pilot_plan['source_sha256']
+def run(destination, followup=False):
+    pilot_root = bulk.PILOT_ROOT if followup else bulk.INITIAL_PILOT_ROOT
+    pilot_plan = read(pilot_root / 'plan.json')
+    runtime = pilot_root / 'runtime'
+    assert hashes(runtime, pilot_plan['source_sha256']) == pilot_plan['source_sha256']
     assert pilot_plan['source_sha256'][str(bulk.PILOT_SOURCE.relative_to(pilot.REPO))] == bulk.digest(bulk.PILOT_SOURCE)
+    merc_key = 'northerner-woman/weapon-and-shield-4' if followup else 'elf-woman/polearm-4'
     sources = {
-        'merc/elf-woman/polearm-4': bulk.INITIAL_PILOT_ROOT / 'merc/elf-woman/polearm-4',
-        'thrall/catkin-man/thrall-artistry-1': bulk.INITIAL_PILOT_ROOT / 'offline-preflight/thrall-normal',
+        f'merc/{merc_key}': pilot_root / 'merc' / merc_key,
+        'thrall/catkin-man/thrall-artistry-1': pilot_root / 'offline-preflight/thrall-normal',
     }
     destination.mkdir(parents=True)
-    (destination / 'runtime').symlink_to(pilot.RUNTIME, target_is_directory=True)
+    (destination / 'runtime').symlink_to(runtime, target_is_directory=True)
     locks = destination / 'slots'
     locks.mkdir()
     render = {(r['kind'], r['id']): r for r in read(pilot.RENDER)}
@@ -82,7 +85,7 @@ def run(destination):
         return original(work, phase, args)
 
     def merc_media(approved):
-        assert set(approved) == {'elf-woman/polearm-4'} and bulk.trial.RUN == destination / 'merc'
+        assert set(approved) == {merc_key} and bulk.trial.RUN == destination / 'merc'
         bulk.producer.marker(bulk.trial.RUN / 'publication.json', {'verified': list(approved)})
         return {'verified': list(approved)}
 
@@ -93,7 +96,8 @@ def run(destination):
         bulk.producer.marker(directory / 'verified-index.json', {key: proof})
 
     with (patch.object(bulk.queue, 'RUN', destination),
-          patch.object(pilot, 'RUN', destination), patch.object(pilot, 'SLOTS', locks),
+          patch.object(pilot, 'RUN', destination), patch.object(pilot, 'RUNTIME', runtime),
+          patch.object(pilot, 'SLOTS', locks),
           patch.object(bulk, 'prepare_source', side_effect=prepare),
           patch.object(bulk, 'available', return_value=True),
           patch.object(bulk.producer, 'RUN', destination), patch.object(bulk.producer, 'run_phase', side_effect=simulate),
@@ -110,11 +114,11 @@ def run(destination):
         with (patch.object(pilot, 'REPO', pilot.RUNTIME),
               patch.object(bulk, 'prepared_pilot', return_value=(pilot_plan, {}))):
             published = bulk.publish(destination, sources, {}, {}, final=True)
-    assert published['merc']['verified'] == ['elf-woman/polearm-4']
+    assert published['merc']['verified'] == [merc_key]
     assert published['thrall'] == ['catkin-man/thrall-artistry-1']
     assert all(archived[key] == hashes(source, archived[key]) for key, source in sources.items())
     result = {'provider_calls': 0, 'remote_writes': 0, 'phases': phases, 'published': published,
-              'retained_sources_sha256': archived, 'frozen_checkout': pilot_plan['checkout']}
+              'retained_sources_sha256': archived, 'pilot_capture_sha256': bulk.digest(pilot_root / 'plan.json')}
     bulk.once(destination / 'proof.json', result)
     print(json.dumps(result, indent=2))
 
@@ -122,4 +126,6 @@ def run(destination):
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('destination', type=Path)
-    run(parser.parse_args().destination.resolve())
+    parser.add_argument('--followup', action='store_true')
+    args = parser.parse_args()
+    run(args.destination.resolve(), args.followup)
