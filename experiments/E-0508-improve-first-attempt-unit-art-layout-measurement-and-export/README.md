@@ -48,4 +48,6 @@ Adopt the source-bound tooling corrections in D-1258. They remove proven process
 
 ## Next
 
-Finish the prospective authored-scope fixture and merc-only capture smoke, commit and push the tested procedure, then start fresh merc production. Thralls remain paused with their retained sources; any later source-design trial needs a separate bounded record and a new image version, never a second vision call on these images.
+The authored-scope fixture and merc-only routing smoke passed with zero providers. The scoped smoke f1ce4e42070058bd81f281bcaa50a752c82a69cfb9f941e3ed09ffd43210332f routed1,583 IDs on slots0/1, rejected an injected thrall before work and passed13 quota/scheduler tests. Main is pushed. Fresh merc-only capture eaefe67515774b8820cda4be5a9113f62270c451c61098b5ea00c2462e90835b contains1,583 pending IDs, zero remote/local overlaps, at most3,166 source roles and at most one combined read per new sprite version. The image-free20:53:50UTC meter showed55% weekly remaining in the same subscription window. Window1 started at20:55:01UTC; service airaider-e0508-fresh-production-v4-w1 is active/running and the first merc catkin-woman/unorthodox-ranged-2 has its durable splash request. This is a running request, not a completed image.
+
+Monitor the durable fresh merc run; publish only verified media before its registry. Thralls remain paused with retained sources. A later source-design trial needs its own bounded record and new image versions; these images do not get a second vision call.
