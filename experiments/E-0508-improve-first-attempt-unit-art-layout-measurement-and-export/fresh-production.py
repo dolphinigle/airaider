@@ -48,8 +48,12 @@ def prepared_pilot():
             or original['review_format'] != followup.FORMAT or original['thrall_profile'] != followup.PROFILE
             or hashes(PILOT_ROOT / 'runtime', original['source_sha256']) != original['source_sha256']
             or started['plan_sha256'] != digest(RECONCILED_PLAN)
+            or hashes(PILOT_ROOT, plan['prior_evidence_sha256']) != plan['prior_evidence_sha256']
             or plan['maximum_image_calls'] != 0 or plan['maximum_luna_reads'] != 2
-            or outcome.get('stopped', False) or outcome.get('publication_error')
+            or plan['native_edge_policy'] != EDGE_POLICY or plan['visual_view'] != grounded.VIEW
+            or plan['review_format'] != followup.FORMAT or outcome['source_image_calls'] != 0
+            or outcome['first_review_requests'] != 2 or outcome['first_review_receipts'] != 2
+            or outcome.get('problem') or outcome.get('publication_error')
             or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
             or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']
             or any(plan['source_sha256'][str(path.relative_to(pilot.REPO))] != digest(path)
@@ -57,7 +61,7 @@ def prepared_pilot():
         raise ValueError('Expected completed first reads and the exact corrected runtime')
     for kind, rows in original['looks'].items():
         if (outcome['results'][kind].keys() != rows.keys() or plan['looks'][kind].keys() != rows.keys()
-                or 'unstarted' in outcome['results'][kind].values()):
+                or {'unstarted', 'blocked'} & set(outcome['results'][kind].values())):
             raise ValueError(f'{kind}: all original pilot candidates need an accounted first-read outcome')
         for key, row in rows.items():
             work = RECONCILED / kind / key
@@ -73,6 +77,11 @@ def prepared_pilot():
                         for name in ('request', 'outcome')):
                     raise ValueError(f'{key}/{role}: source or receipt changed in reconciliation')
             verify_native_edge_policy(work)
+            staged = read(work / 'sprite-read.json')
+            grounded.check_view(work, staged)
+            if (digest(work / 'sprite-cut-report.json') != plan['looks'][kind][key]['cleanup']['sha256']
+                    or digest(work / 'sprite-cut-report.json') != staged['cut_sha256']):
+                raise ValueError(f'{key}: review did not use its exact corrected code evidence')
     fixture = PILOT_ROOT / 'offline-preflight/thrall-normal'
     grounded.check_view(fixture, read(fixture / 'sprite-read.json'))
     return plan, {'original_plan': digest(PILOT_PLAN), 'original_terminal': digest(PILOT_ROOT / 'finished.json'),
