@@ -28,6 +28,10 @@ The current renderer snapshot and independent render index were frozen under `ra
 
 Window 1 service `airaider-e0505-merc-vignette-v1-w1.service` started at 15:11:21 UTC (22:11:21 WIB), invocation `e32db8f760864dc9b3d6c39115ddf0fb`. Window SHA-256 `cba6ab2cc8e4b2477d65611938251a8850b363dcd614609eee330db4f1779dcc`. The first transparent splash worker launched for `easterner-man/unorthodox-ranged-3` at 15:11:27.372138 UTC. Its request, attempt marker, worker log and prepared files are under `raw/vignette-v1/window-1/easterner-man/unorthodox-ranged-3`. The source prompt SHA-256 is `a6c369386112c7b3e8885f02835d334327901c922536c6e1ca20df8f113c7957`. The first native PNG was admitted at 15:12:41.190261 UTC (1,247 × 1,261 RGBA, 28.74% fully clear pixels, SHA-256 `3e4fbb87f26800a234ae146f17f48e9ea4edef7d306c6f45a9732066b2ec5a2e`). The sheet request followed at 15:12:41.520837 UTC, with the frozen template followed by that exact uncut splash as its two references.
 
+The native sheet passed code checks and was admitted at 15:14:02.185149 UTC (SHA-256 `6b3e4f0009886b1f9c59b19b5d7d481893272b6669277412abc4c7136fb78dec`). The first complete pair passed its single Luna-medium sprite read (receipt SHA-256 `8b91b27b88206cdb635e8328155c8e62a37e028133494b034e822736dfc7f4ca`). Portrait and splash vision remain pending. The first delivery was published media-first at 15:15:36 UTC: media `256ba9e198ca64d7a157ad050774c179c31698b6`, registry `73c3da818b20ce9e025bbbfde1cc2b5fd4f1dcc8`.
+
 ## Current status
+
+The three workers opened after that first pair. At 15:15:47 UTC, one look was published, three were in flight and 1,686 were untouched.
 
 Run `python3 merc-vignette.py status` from this experiment. Receipt directories record one-shot startup, ordinary requests, original PNGs, combined sprite reads, media-first publication and any confirmed natural reset. The E-0499 display label inherited by the service and timer is cosmetic. The unit names, executable, capture, window and output paths all identify E-0505.
