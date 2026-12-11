@@ -852,3 +852,11 @@ So the AI server (FT-064) takes an opt-in flag on a player's art request: a requ
 The designer, verbatim: "btw for tmr: add a safeguard: if you were to enlarge a sprite etc and it would CLIP or go over the borders, then dont and just fit it into the max size without clipping".
 
 So wherever the art pipeline scales a frame up (the unit art's "Scaling the frames" step in `v5/server/unitart/cut.py`, which sizes each frame to the unit's height; any other sprite or picture scaled the same way), it first checks the scaled frame against the frame or cell's bounds. If the scale would push any part past an edge, it uses the largest scale that still fits instead, so nothing is clipped. Check every place a sprite, splash or face is enlarged, not just this one.
+
+## FT-097 — v6: talk to your mercs through the AI
+
+**Status:** open, v6 · **Reported:** 2026-12-11
+
+The designer, verbatim: "add a v6 todo the ability to talk to your mercs via ai" and "it should be a robust system, e.g., it can reference other mercs, memories, etc".
+
+So in v6 the player can open a conversation with any of their units (mercs, and thralls too: one unit kind, D-1103 point 1385) and type freely; the unit answers in its own voice through the AI server (FT-064). It is a robust system, not a one-off chat box: the unit knows and can bring up the other units (its ties, relations and rivals, who it fought beside), its own memories (quests it went on and what happened there, injuries, gifts and relics, its moments with others, its week reports' notes), its persona, speech samples and disposition, and the company's state as it sees it. This needs a per-unit memory the game keeps as it plays (what happened to this unit, compact and retrievable) and a prompt that deals in only the relevant pieces each turn, so the call stays cheap. Open for the design: what a talk can change in play (flavor only, as D-0467 keeps AI text, or small effects like Morale), cost per turn and limits, and Steam's live-AI content rule (D-1103 point 1332).
