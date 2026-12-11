@@ -35,3 +35,7 @@ The native sheet passed code checks and was admitted at 15:14:02.185149 UTC (SHA
 The three workers opened after that first pair. At 15:15:47 UTC, one look was published, three were in flight and 1,686 were untouched.
 
 Run `python3 merc-vignette.py status` from this experiment. Receipt directories record one-shot startup, ordinary requests, original PNGs, combined sprite reads, media-first publication and any confirmed natural reset. The E-0499 display label inherited by the service and timer is cosmetic. The unit names, executable, capture, window and output paths all identify E-0505.
+
+## Shared worker scheduling
+
+E-0506's queued advisory lock on slot 2 still waited while E-0505 recycled three slots. Use a separate `vignette-v2-fair` capture and keep the prior controller and runtime frozen. Drain V1 using its existing stop marker so an admitted call can finish and approved media can publish. Verify the stopped invocation, classify all its original IDs, retain all holds and carry only hash-proven deferred inputs and native sources. V2 uses merc slots 0 and 1. Thralls have slot 2. Both queues retain their original source limits and subscription windows.
