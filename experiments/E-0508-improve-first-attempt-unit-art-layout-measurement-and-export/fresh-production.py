@@ -25,44 +25,60 @@ SECOND_PILOT_ROOT = followup.RUN
 SECOND_PILOT_PLAN = followup.PLAN
 PILOT_ROOT = grounded.RUN
 PILOT_PLAN = grounded.PLAN
-RUN = PILOT_ROOT.with_name('fresh-production-v3')
+RECONCILED = PILOT_ROOT.with_name('grounded-first-read-v1')
+RECONCILED_PLAN = RECONCILED / 'plan.json'
+RUN = PILOT_ROOT.with_name('fresh-production-v4')
 CAPTURE = RUN / 'capture.json'
-PREFIX = 'airaider-e0508-fresh-production-v3-w'
+PREFIX = 'airaider-e0508-fresh-production-v4-w'
 prepare_source = followup.prepare
 SLOTS = {'merc': (0, 1), 'thrall': (2,)}
+EDGE_POLICY = 'registered-divider-blend-v1'
 sys.path.insert(0, str(pilot.experiment('0506')))
 media = import_module('media')
 
 
 def prepared_pilot():
-    plan = read(PILOT_PLAN)
-    outcome = read(PILOT_ROOT / 'finished.json')
-    started = read(PILOT_ROOT / 'started.json')
-    if (started['plan_sha256'] != digest(PILOT_PLAN)
-            or plan['initial_evidence'] != grounded.evidence()
-            or plan['visual_view'] != grounded.VIEW
-            or plan['review_format'] != followup.FORMAT or plan['thrall_profile'] != followup.PROFILE
-            or outcome['stopped']
-            or outcome['publication_error'] or outcome['results'].keys() != set(pilot.KINDS)
-            or any(plan['source_sha256'][str(path.relative_to(pilot.REPO))] != digest(path)
-                   for path in (PILOT_SOURCE, FOLLOWUP_SOURCE, GROUNDED_SOURCE))
+    original = read(PILOT_PLAN)
+    original_terminal = read(PILOT_ROOT / 'finished.json')
+    plan = read(RECONCILED_PLAN)
+    outcome = read(RECONCILED / 'finished.json')
+    started = read(RECONCILED / 'started.json')
+    if (original['initial_evidence'] != grounded.evidence()
+            or original['visual_view'] != grounded.VIEW
+            or original['review_format'] != followup.FORMAT or original['thrall_profile'] != followup.PROFILE
+            or hashes(PILOT_ROOT / 'runtime', original['source_sha256']) != original['source_sha256']
+            or started['plan_sha256'] != digest(RECONCILED_PLAN)
+            or plan['maximum_image_calls'] != 0 or plan['maximum_luna_reads'] != 2
+            or outcome.get('stopped', False) or outcome.get('publication_error')
             or hashes(pilot.RUNTIME, plan['source_sha256']) != plan['source_sha256']
-            or hashes(pilot.RUNTIME, plan['receipt_fixtures_sha256']) != plan['receipt_fixtures_sha256']
-            or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']):
-        raise ValueError('Expected the completed, published pilot and its exact reviewed procedure')
-    for kind, rows in plan['looks'].items():
-        if outcome['results'][kind].keys() != rows.keys() or 'unstarted' in outcome['results'][kind].values():
-            raise ValueError(f'{kind}: all pilot candidates need an accounted attempt')
+            or hashes(pilot.REPO, plan['publication_sha256']) != plan['publication_sha256']
+            or any(plan['source_sha256'][str(path.relative_to(pilot.REPO))] != digest(path)
+                   for path in (PILOT_SOURCE, FOLLOWUP_SOURCE, GROUNDED_SOURCE))):
+        raise ValueError('Expected completed first reads and the exact corrected runtime')
+    for kind, rows in original['looks'].items():
+        if (outcome['results'][kind].keys() != rows.keys() or plan['looks'][kind].keys() != rows.keys()
+                or 'unstarted' in outcome['results'][kind].values()):
+            raise ValueError(f'{kind}: all original pilot candidates need an accounted first-read outcome')
+        for key, row in rows.items():
+            work = RECONCILED / kind / key
+            prior = PILOT_ROOT / kind / key
+            if original_terminal['results'][kind][key] != 'native hold':
+                raise ValueError(f'{key}: original version was not a native hold')
+            if hashes(work, row['inputs']) != row['inputs']:
+                raise ValueError(f'{key}: original prepared sources changed')
+            for role in ROLES:
+                source_hash = receipt.completed(prior, role, row['inputs'])
+                if receipt.completed(work, role, row['inputs']) != source_hash or any(
+                        digest(work / f'{role}-{name}.json') != digest(prior / f'{role}-{name}.json')
+                        for name in ('request', 'outcome')):
+                    raise ValueError(f'{key}/{role}: source or receipt changed in reconciliation')
+            verify_native_edge_policy(work)
     fixture = PILOT_ROOT / 'offline-preflight/thrall-normal'
     grounded.check_view(fixture, read(fixture / 'sprite-read.json'))
-    proof = read(PILOT_ROOT / 'preflight.json')
-    if (proof['grounded_view_log_sha256'] != digest(PILOT_ROOT / 'grounded-view-preflight.log')
-            or started['preflight_sha256'] != digest(PILOT_ROOT / 'preflight.json')):
-        raise ValueError('The terminal pilot is missing its exact larger-view preflight evidence')
-    return plan, {'plan': digest(PILOT_PLAN), 'started': digest(PILOT_ROOT / 'started.json'),
-                  'finished': digest(PILOT_ROOT / 'finished.json'),
-                  'preflight': digest(PILOT_ROOT / 'preflight.json'),
-                  'receipt_index': digest(PILOT_ROOT / 'receipt-index.json')}
+    return plan, {'original_plan': digest(PILOT_PLAN), 'original_terminal': digest(PILOT_ROOT / 'finished.json'),
+                  'plan': digest(RECONCILED_PLAN), 'started': digest(RECONCILED / 'started.json'),
+                  'finished': digest(RECONCILED / 'finished.json'),
+                  'receipt_index': digest(RECONCILED / 'receipt-index.json')}
 
 
 def available(key, installed, catalog):
@@ -189,6 +205,28 @@ def draw(key, work, role, operator, inputs):
     raise ValueError(f'{key}/{role}: provider or ambiguous source stop, exit {code}: {output[-350:]}')
 
 
+def bind_native_edge_policy(work, inputs):
+    sheet_sha = receipt.completed(work, 'sheet', inputs)
+    once(work / 'native-edge-policy.json', {'policy': EDGE_POLICY, 'sheet_sha256': sheet_sha})
+
+
+def verify_native_edge_policy(work):
+    marker = work / 'native-edge-policy.json'
+    expected = {'policy': EDGE_POLICY, 'sheet_sha256': digest(work / 'sheet.png')}
+    divider = read(work / 'sprite-cut-report.json')['divider_blend']
+    if (read(marker) != expected or any(divider[name] != value for name, value in expected.items())
+            or divider['request_sha256'] != digest(marker)
+            or divider['removed_pixels'] != sum(component['size'] for component in divider['components'])):
+        raise ValueError('Divider cleanup report does not bind the admitted native sheet')
+    return divider
+
+
+def phase(work, name, command):
+    if name == 'sprite-review':
+        verify_native_edge_policy(work)
+    return grounded.phase(work, name, command)
+
+
 def look(key, slot, directory, window, catalog, remote, render, operator, weekly_reset):
     if queue.stop_requested():
         return 'unstarted'
@@ -224,6 +262,7 @@ def look(key, slot, directory, window, catalog, remote, render, operator, weekly
                 return queue.terminal(key, work, 'deferred')
             if time() >= weekly_reset:
                 raise ValueError('The captured weekly subscription window ended')
+            bind_native_edge_policy(work, inputs)
             stage = pilot.review(work, kind)
             return queue.terminal(key, work, 'deferred after code gate' if stage == 'deferred' else stage)
         except queue.FAILURES as error:
@@ -348,8 +387,8 @@ def main():
         return 0
     if not args.sha:
         parser.error('Supply the approved terminal or capture hash.')
-    pilot.RUNTIME = PILOT_ROOT / 'runtime'
-    producer.run_phase = grounded.phase
+    pilot.RUNTIME = RECONCILED / 'runtime'
+    producer.run_phase = phase
     with (trial.PRODUCTION / 'cohort.lock').open('a') as lock:
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         pilot.stopped_units()
