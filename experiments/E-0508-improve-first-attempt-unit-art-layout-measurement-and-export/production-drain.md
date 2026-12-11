@@ -1,0 +1,24 @@
+# Production drain and continuation inventory
+
+Both old queues stopped on December 11 UTC, December 12 WIB. Their durable stop markers and original runtimes remain in place. No image request followed either stop marker.
+
+| Queue | Stop marker UTC | Terminal UTC | Terminal receipt SHA-256 |
+|---|---|---|---|
+| E-0505 merc fair V2 | 18:11:33.424533 | 18:12:20.725604 | `fb05329c74ae07f4253bc140cf45521da5a9bafc604d5b6d3b43c432f80109d9` |
+| E-0506 thrall V2 | 18:11:33.906159 | 18:12:11.871713 | `2392f6fa122f4bb3fb8da132058c2b3310d7c0587b37138759250408e90ca004` |
+
+Both service MainPIDs are zero and all three shared worker locks are released. Merc fair V2 has `next: null` and exited through its operator-stop path. Both E-0505 timers are disabled and inactive with no next firing. E-0506 ended through its operator-stop path, with `Restart=no` and no timer. The last merc meter showed 62% weekly allowance remaining in the same window. No restart or provider call was made for this drain audit.
+
+| Cohort | Complete native pairs | Verified and published | Holds | Awaiting first review | Untouched |
+|---|---:|---:|---:|---:|---:|
+| E-0505 mercs, deduplicated across V1 and fair V2 | 102 | 30 | 71 | 1 | 1,588 |
+| E-0506 thralls | 48 | 12 | 36 | 0 | 1,456 |
+| Total | 150 | 42 | 107 | 1 | 3,044 |
+
+The 102 merc pairs retain 204 original source images and 62 combined sprite receipts. The 48 thrall pairs retain 96 original source images and 35 combined sprite receipts. The last merc checkpoint advanced media to `886ff9aec143aa86ebbdb7dbfaf8dc40d1310e41` before registry `305317363d0461c536e5dce874d7a3ea33828b60`. The 12 portable thrall deliveries are listed in their exact verified index. E-0502 and earlier archived looks stay outside this production inventory.
+
+`raw/production-drain.json` records every untouched ID in its captured order, each terminal classification, and hashes of the plans, stops, starts, windows, terminals and publication evidence. SHA-256 `921a1273037899439158222ba9fcdf9ef988a0ff001244f11699590d77b42a52`. All 3,044 untouched IDs had absent source directories across their captures. Recheck installed registry and shared media occupancy before a later versioned capture.
+
+The only deferred candidate is `dragonkin-man/animal-companion-3` in E-0505 `raw/vignette-v2-fair/window-1`. Both native roles pass prior receipt verification. There is no prior sprite-review claim, request or receipt. Its prepared files, requests, ordered references, outcomes and originals are bound in the drain report. The splash SHA-256 is `0119d578afd2c5fe04c60e84c9a47033d41e1b9701668787b5f09bbd8d244073` and the sheet SHA-256 is `0c5b74d8e8365329b38e0a970caff472737a580ced40ba3b74fb1d8acd8a0bef`. The pair needs zero new source requests. Any later first sprite review must use a procedure verified against its exact original inputs. It is outside the fresh first-attempt pilot.
+
+Prepare fresh versioned captures only after the new procedure and bounded pilot are reviewed. Subtract any trial IDs already started and preserve their independent receipts. The untouched snapshot permits at most 6,088 unique source roles before that subtraction. Retain the two-merc and one-thrall slot allocation, same provider account, applicable natural quota limits, code gates before the one combined sprite review, and media-first publication. No future capture is armed.
