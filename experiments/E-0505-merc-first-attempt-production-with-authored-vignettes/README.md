@@ -5,7 +5,7 @@ date: 2026-12-11
 status: running
 type: lab
 question: Can the untouched merc inventory run with the reviewed separate splash pose and vignette fields while retaining every earlier attempt?
-verdict: First-attempt inventory reconciled against the fenced pilot and previous production, current renderer capture in progress
+verdict: Subscription drawing resumed on 1690 untouched looks using the frozen reviewed vignette renderer
 decisions: [D-1254, D-1255, D-1256]
 commit: 24453b0a2
 ---
@@ -23,3 +23,11 @@ Use a new `raw/vignette-v1` capture, current separate `poses.splash` and `ArtSpe
 ## Result
 
 The prior production directories show 55 earlier claims. All 1,691 remaining IDs have no old production or installed-media overlap. One overlaps the E-0502 fencing splash, yielding 1,690 fully untouched looks. E-0499 remains stopped. No prior source, receipt, table or prompt changed.
+
+The current renderer snapshot and independent render index were frozen under `raw/vignette-v1`. Capture SHA-256 `5033ff7e40b7fa6da810fa42fbd7199faaa3a8d43dfe44a97fe776982a1610ad`, controller commit `d7b67bb79`. Preflight and service startup reported 66% weekly subscription allowance remaining and ordinary usage allowed. All 13 inherited receipt/quota/checkpoint tests passed. The frozen first look matched the reviewed concept, spec and both prompt hashes, with 694 splash words and 1,393 sheet words. The check rejected a deliberately mismatched prompt hash. Its pose spins the chakram on one finger. The authored setting places it on a painted stone overlook.
+
+Window 1 service `airaider-e0505-merc-vignette-v1-w1.service` started at 15:11:21 UTC (22:11:21 WIB), invocation `e32db8f760864dc9b3d6c39115ddf0fb`. Window SHA-256 `cba6ab2cc8e4b2477d65611938251a8850b363dcd614609eee330db4f1779dcc`. The first transparent splash worker launched for `easterner-man/unorthodox-ranged-3` at 15:11:27.372138 UTC. Its request, attempt marker, worker log and prepared files are under `raw/vignette-v1/window-1/easterner-man/unorthodox-ranged-3`. The source prompt SHA-256 is `a6c369386112c7b3e8885f02835d334327901c922536c6e1ca20df8f113c7957`. The first native PNG was admitted at 15:12:41.190261 UTC (1,247 × 1,261 RGBA, 28.74% fully clear pixels, SHA-256 `3e4fbb87f26800a234ae146f17f48e9ea4edef7d306c6f45a9732066b2ec5a2e`). The sheet request followed at 15:12:41.520837 UTC, with the frozen template followed by that exact uncut splash as its two references.
+
+## Current status
+
+Run `python3 merc-vignette.py status` from this experiment. Receipt directories record one-shot startup, ordinary requests, original PNGs, combined sprite reads, media-first publication and any confirmed natural reset. The E-0499 display label inherited by the service and timer is cosmetic. The unit names, executable, capture, window and output paths all identify E-0505.
