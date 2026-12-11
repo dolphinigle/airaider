@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""Build the elite concept and pose rows used by the Enemy Concepts table."""
+"""Reproduce the legacy elite concept and pose rows for the Enemy Concepts table.
+
+D-1257 requires independently authored elite concepts before future elite draws.
+This builder's inherited normal/boss designs plus added details do not establish
+compliance with that rule. See docs/design/enemy-art.md before authoring new art.
+"""
 import argparse
 import json
 import re

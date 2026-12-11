@@ -1085,7 +1085,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1228](D-1228-enemy-art-is-drawn-on-the-codex-cli-image-tool-every-boss-s-.md) | Enemy art is drawn on the Codex CLI image tool: every boss's splash and sheet, the first 22 types redrawn on the v76 setup, the 13 new types' locations | accepted, amended by D-1231 | designer | 2026-12-02 |
 | [D-1229](D-1229-personal-epithets-commemorate-rare-skill-and-service-milesto.md) | Personal epithets commemorate rare skill and service milestones | accepted | designer | 2026-12-03 |
 | [D-1230](D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) | v6 production architecture and the Ubuntu renderer choice | accepted | codex | 2026-12-03 |
-| [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted, amended by D-1251 | designer | 2026-12-03 |
+| [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted, amended by D-1251, D-1257 | designer | 2026-12-03 |
 | [D-1232](D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md) | Godot 4 .NET is the confirmed engine for the v6 Steam client | accepted | designer | 2026-12-03 |
 | [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | accepted, amended by D-1240 | designer | 2026-12-04 |
 | [D-1234](D-1234-play-the-shared-soundtrack-in-v5-for-the-hold-and-watched-fi.md) | Play the shared soundtrack in v5 for the hold and watched fights | accepted, amended by D-1239 | designer | 2026-12-04 |
@@ -1110,4 +1110,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1254](D-1254-unit-splashes-mix-work-action-combat-action-and-quieter-pose.md) | Unit splashes mix work action combat action and quieter poses while preserving existing art | accepted, amended by D-1255 | designer | 2026-12-11 |
 | [D-1255](D-1255-most-shared-splash-concepts-include-varied-vignettes-while-e.md) | Most shared splash concepts include varied vignettes while existing images stay unchanged | accepted, amended by D-1256 | designer | 2026-12-11 |
 | [D-1256](D-1256-splash-tables-keep-pose-and-vignette-in-separate-columns-wit.md) | Splash tables keep pose and vignette in separate columns with larger painted settings | accepted | designer | 2026-12-11 |
+| [D-1257](D-1257-elite-enemies-have-independently-authored-concepts-within-th.md) | Elite enemies have independently authored concepts within their type and archetype | accepted | designer | 2026-12-11 |
 <!-- index:end -->
