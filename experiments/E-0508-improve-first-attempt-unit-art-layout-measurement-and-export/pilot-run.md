@@ -55,3 +55,26 @@ The first two setup roots remain archived at `raw/first-attempt-pilot-v2` and `r
 Final capture SHA-256 `341aa09860d8b859684998b790e5e3b0af628e49f7d1b70adcf9adb73c434d3e`. Frozen preflight SHA-256 `5f579be20091e088dc92cd0995c217f2ac388ce4d27cecceac19ceab11f25e31`. The zero-provider check passed all 21 exports and tamper rejection, normal and standing prompt variants, both actual legacy receipt shapes, and the new keyed findings contradiction examples. It used one simulated combined read.
 
 The one-shot service `airaider-e0508-followup-pilot-r3.service` started at 19:33:39.787363 UTC December 11 (02:33:39 WIB December 12), invocation `447e9b3d7674413499c056a4cbd2065b`. Its first `northerner-woman/weapon-and-shield-4` splash request was claimed at 19:33:40.061123 UTC. The ordinary merc probe runs first, followed by the three thralls using the tested single thrall worker.
+
+### Follow-up results
+
+The service finished at 19:45:25.664483 UTC December 11 (02:45:25 WIB December 12), exit 0. All four new pairs arrived from eight requests. Three looks received one keyed Luna-medium sprite read each. The native hold received no vision call. There were no rerolls, stops or publication errors.
+
+| Look | Outcome | Evidence |
+|---|---|---|
+| `northerner-woman/weapon-and-shield-4` | Verified and published | All keyed visual findings clear. The FX receipt retained an advisory about the attack blade ending behind the chest. |
+| `dragonkin-man/thrall-doctor-2` | Native hold | Celebrate frame touches its edge. Both PNGs retained. |
+| `westerner-man/thrall-cooking-2` | Sprite hold | Wrist cuffs visible. The expected unlinked tan rawhide pair tied with cord could not be identified clearly. Restraint was the sole failed visual field. |
+| `catkin-woman/thrall-mining-3` | Sprite hold | The read reported absent collar and separate manacles and no clear iron striker in the work poses. Work, kit and restraint failed. Work-b standing anatomy recheck also failed to clear. |
+
+One merc and zero thralls passed. The native edge contact, unclear light gear and absent middle gear are separate failure classes. The keyed receipt represents each stated defect in its corresponding consumer fields. This follow-up supplies one clean merc example and no accepted thrall delivery. Its sample size limits comparison of overall acceptance rates.
+
+The verified merc media landed at `cef86a33a6699ce4d5f9b002dd34a2cf926df926` before registry `c5d2f4bb6164bc9f5ef637212e896f78019e98a8`. All four rows, full native sources and derived views are available under `raw/first-attempt-pilot-v2-r3/index.html`. The same directory has the exact receipt index.
+
+| Evidence | SHA-256 |
+|---|---|
+| `finished.json` | `b00b5d1e7a9edafdbca2267a5c7346abd7f60f4eb7073f5a54a73113f8f99900` |
+| `receipt-index.json` | `43eb3577055b3876a1f2272a105c8f06d038173844b62c5e1ed0a9f4490385be` |
+| `index.html` | `dfbb2b015cc3fb4fbaab687c2694319d6b1d26d8f29330649b9db92da69efba7` |
+
+The bulk queue remains uncaptured and unarmed. All pilot artifacts stay archived under their original versions.
