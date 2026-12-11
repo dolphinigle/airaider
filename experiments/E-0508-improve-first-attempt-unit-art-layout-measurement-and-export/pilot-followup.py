@@ -12,7 +12,7 @@ import pilot
 SCRIPT = Path(__file__).resolve()
 CASES = SCRIPT.with_name('pilot-followup-looks.json')
 FIRST = pilot.RUN
-RUN = FIRST.with_name('first-attempt-pilot-v2-r2')
+RUN = FIRST.with_name('first-attempt-pilot-v2-r3')
 PLAN = RUN / 'plan.json'
 GEAR_RENDER = pilot.HERE / 'raw/thrall-gear-v4/index.json'
 GEAR_SHA = '9513cb9058ee65352ef8cdc912ad529c98acf9ae20ab39141c6b909affd80a80'
@@ -107,7 +107,7 @@ def freeze_receipt_fixtures():
                  'sprite-read.json', 'sprite-cut-report.json'))
     record = {}
     for source in names:
-        name = str(source.relative_to(pilot.REPO))
+        name = str(raw.relative_to(pilot.REPO) / source.resolve().relative_to(raw.resolve()))
         sha = digest(source)
         target = pilot.RUNTIME / name
         target.parent.mkdir(parents=True, exist_ok=True)
