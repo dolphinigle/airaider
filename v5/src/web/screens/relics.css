@@ -206,6 +206,15 @@
 .rl-gwho { display: flex; flex-direction: column; gap: 1px; min-width: 0; }
 .rl-gwho b { font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .rl-gline { grid-column: 3; grid-row: 1; display: flex; flex-wrap: wrap; align-items: center; gap: 4px 10px; }
+/* D-1103 point 1403: Who gains sorted by a skill: Gain or a skill's icon; each row shows its level in it */
+.rl-gsort { display: flex; flex-wrap: wrap; align-items: center; gap: 3px; flex: none; }
+.rl-gsk { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border-radius: var(--r-sm); border: 1.5px solid var(--hair); background: var(--card); cursor: pointer; }
+.rl-gsk .gi, .rl-gsk .gi-emo { width: 28px; height: 28px; font-size: 22px; line-height: 28px; }
+.rl-gsk.on { border: 2.5px solid var(--ink); box-shadow: 0 0 0 2px var(--focus); background: var(--panel); }
+.rl-gfit { display: flex; align-items: center; gap: 8px; }
+.rl-gby { display: inline-flex; align-items: center; gap: 3px; font: 800 14px/1 var(--body); color: var(--ink); }
+.rl-gby .gi, .rl-gby .gi-emo { width: 20px; height: 20px; font-size: 16px; line-height: 20px; }
+.rl-gby.none { color: var(--muted); opacity: .6; }
 .rl-gnow { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; color: var(--muted); }
 .rl-gnote { font-size: 13px; color: var(--muted); }
 /* D-1103 point 1102: the net change of a give or swap, a skill as its level now + the change: under the row, gains green, losses red */

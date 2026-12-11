@@ -15,7 +15,8 @@
 import { useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent, type ReactNode } from 'react';
 import type { Command, GameEvent, GameState, Merc, Relic, RelicMod, Ticket } from '../../engine/types';
 import { ALL_SKILLS, HALF_STARS, type SkillName } from '../../engine/data';
-import { choices, relicHolders, relicOf, thrallRelicsOpen } from '../../engine/index';
+import { choices, relicHolders, relicOf, thrallRelicsOpen, trainedLevel } from '../../engine/index';
+import { RELIC_MOD } from '../../engine/data/relicMods';
 import { bestFit, huntHit, huntPossible, modFits, relicPower, relicTier, relicFor, relicMenuState, relicsFor, reliquaryE, swapNet, type RelicFor } from '../../engine/roster/relics';
 import { huntOrbs, inventoryView, isOrb, itemTargets, type InvRow, type UseTarget } from '../../engine/inventory';
 import { TypeIcon } from '../TypeIcon';
@@ -86,14 +87,15 @@ const Gain = ({ g, holds }: { g: number; holds?: boolean }) =>
  * what it holds now, Give or Swap, and the relic's mods lit where they work for it (dimmed where they do nothing), with what it holds now.
  * A drop for a dragged relic too.
  */
-function GainRow({ s, u, r, e, pop, onGive, onTake }: { s: GameState; u: Merc; r: Relic; e: number; pop: boolean; onGive: () => void; onTake: () => void }) {
+function GainRow({ s, u, r, e, pop, by, onGive, onTake }: { s: GameState; u: Merc; r: Relic; e: number; pop: boolean; by: SkillName | null; onGive: () => void; onTake: () => void }) {
   const f = relicFor(s, u, r), cur = relicOf(s, u.id), holds = r.holder === u.id;
   const g = relicPower(u, r) - (cur ? relicPower(u, cur) : 0);
   const net = swapNet(u, r, cur, e); // D-1103 point 1102: the net change, a skill as its level now + the change
   return (
     <div className={`rl-g${holds ? ' holds' : ''}${pop ? ' pop' : ''}`} data-testid="relic-gain" data-rdrop="unit" data-u={u.id}>
       <PortraitCard m={u} size="xs" level={false} name={false} tip={[u.name]} />
-      <span className="rl-gwho"><b>{u.name}</b><Dots f={f} n={r.mods.length} /></span>
+      <span className="rl-gwho"><b>{u.name}</b><span className="rl-gfit"><Dots f={f} n={r.mods.length} />
+        {by && <span className={`rl-gby${trainedLevel(u, by) ? '' : ' none'}`} data-testid="relic-gain-by" {...tip([by, trainedLevel(u, by) ? `Lv ${trainedLevel(u, by)}, without a relic` : `${u.name} lacks it`])}><SkillIcon skill={by} />{trainedLevel(u, by) ? `Lv ${trainedLevel(u, by)}` : '–'}</span>}</span></span>
       <Gain g={g} holds={holds} />
       {holds ? <button type="button" className="btn small" data-testid="relic-take" onClick={onTake} {...tip(['Take off', `${r.name} goes back to the stock; it stops at once`])}>Take off</button> : <button type="button" className="btn small go" data-testid="relic-give" onClick={onGive}>{cur ? 'Swap' : 'Give'}</button>}
       <span className="rl-gline"><ModSlots mods={r.mods} e={e} lands={f.lands} small row />
@@ -295,6 +297,7 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
   const [armed, setArmed] = useState<string | null>(null), [sel, setSel] = useState<string | null>(null), [hunting, setHunting] = useState(false);
   const [spin, setSpin] = useState<Spin | null>(null), [hunted, setHunted] = useState<Hunted | null>(null);
   const [fitOpen, setFitOpen] = useState(false), [pins, setPins] = useState<string[]>([]);
+  const [gainBy, setGainBy] = useState<SkillName | null>(null); // D-1103 point 1403: Who gains sorted by a skill's level (the designer: "for a athletics merc sort by athletics")
   // the text UI's relic pick (rpr: the screen opened on a relic) picks it here
   const relicScreen = s.screen.id && s.roster.relics.some(r => r.id === s.screen.id) ? s.screen.id : null;
   useEffect(() => { if (relicScreen) setSel(relicScreen); }, [relicScreen]);
@@ -438,12 +441,17 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
   }, [s, orbs, selRelic]);
   // D-1103 point 1009, Who gains: every unit the picked relic helps, by the gain over what it holds (its holder first)
   const gains = useMemo(() => {
-    if (!selRelic) return { rows: [] as Merc[], none: 0 };
+    if (!selRelic) return { rows: [] as Merc[], none: 0, skills: [] as SkillName[] };
     const g = (u: Merc): number => { const cur = relicOf(s, u.id); return relicPower(u, selRelic) - (cur ? relicPower(u, cur) : 0); };
     const fit = units.filter(u => selRelic.mods.some(m => modFits(u, m)));
-    fit.sort((a, b) => (b.id === selRelic.holder ? 1 : 0) - (a.id === selRelic.holder ? 1 : 0) || g(b) - g(a) || relicPower(b, selRelic) - relicPower(a, selRelic));
-    return { rows: fit, none: units.length - fit.length };
-  }, [s, units, selRelic]);
+    // D-1103 point 1403: the sort skills: every skill a unit in the list holds, the relic's own skill mods first
+    const mine = selRelic.mods.flatMap(m => (RELIC_MOD[m.mod]?.skill ? [RELIC_MOD[m.mod]!.skill!] : []));
+    const skills = [...mine, ...ALL_SKILLS.filter(k => !mine.includes(k))].filter(k => fit.some(u => u.skills[k]));
+    const by = gainBy && skills.includes(gainBy) ? gainBy : null;
+    fit.sort((a, b) => (by ? trainedLevel(b, by) - trainedLevel(a, by) : (b.id === selRelic.holder ? 1 : 0) - (a.id === selRelic.holder ? 1 : 0))
+      || g(b) - g(a) || relicPower(b, selRelic) - relicPower(a, selRelic));
+    return { rows: fit, none: units.length - fit.length, skills, by };
+  }, [s, units, selRelic, gainBy]);
   // the company (no relic picked): empty sockets first, then the relics that work least for their holder
   const company = useMemo(() => {
     const k = (u: Merc): number => { const r = relicOf(s, u.id); return r ? (r.mods.length ? landCount(relicFor(s, u, r)) / r.mods.length : 0) : -1; };
@@ -498,8 +506,13 @@ export function Relics({ s, cs, send, act, toast }: ScreenProps) {
               onOrb={k => useOrb(k, selRelic.id)} onHunt={() => setHunting(h => !h)} onClose={() => { setSel(null); setHunting(false); }} />
             {hunting ? <HuntPanel key={selRelic.id} s={s} r={selRelic} e={e} unit={picked} listed={huntListed} res={hunted} onHunt={c => hunt(selRelic.id, c.cmd)} onClose={() => setHunting(false)} /> : <>
             <h4 className="rl2-h" data-testid="relic-gains-head">Who gains <span className="rl2-n">{gains.rows.length}</span>{gains.none > 0 && <span className="rl2-none" data-testid="relic-gains-none">· {gains.none} nothing</span>}</h4>
+            {gains.rows.length > 1 && <div className="rl-gsort" role="group" aria-label="Sort who gains" data-testid="relic-gains-sort">
+              <button type="button" className={`rl-fchip${gains.by ? '' : ' on'}`} data-testid="relic-gains-sort-gain" aria-pressed={!gains.by} onClick={() => setGainBy(null)} {...tip(['Sort by gain', 'the most gained first, its holder on top'])}>Gain</button>
+              {gains.skills.map(k => <button key={k} type="button" className={`rl-gsk${k === gains.by ? ' on' : ''}`} data-testid="relic-gains-sort-skill" data-skill={k} aria-pressed={k === gains.by}
+                onClick={() => setGainBy(k === gains.by ? null : k)} {...tip([`Sort by ${k}`, 'the highest level first'])}><SkillIcon skill={k} /></button>)}
+            </div>}
             <div className="rl2-scroll" data-testid="relic-gains">
-              {gains.rows.map(u => <GainRow key={u.id} s={s} u={u} r={selRelic} e={e} pop={pop?.unit === u.id} onGive={() => giveTo(selRelic.id, u.id)} onTake={() => takeOff(selRelic.id)} />)}
+              {gains.rows.map(u => <GainRow key={u.id} s={s} u={u} r={selRelic} e={e} pop={pop?.unit === u.id} by={gains.by ?? null} onGive={() => giveTo(selRelic.id, u.id)} onTake={() => takeOff(selRelic.id)} />)}
               {!gains.rows.length && <p className="note">Nothing on it works for anyone now.</p>}
             </div></>}
           </> : <>

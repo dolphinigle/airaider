@@ -53,7 +53,7 @@ check(await page.locator('[data-testid="relic-offer"] .sr').count() >= await til
 const words = await page.locator('[data-testid="relic-offer"]').allInnerTexts();
 check(!words.some(t => /\b(Common|Uncommon|Rare|Epic|Legendary|Mythic)\b|\d★/.test(t)), 'no rarity word and no "N★" text on the tiles');
 check(await page.locator('[data-testid="relic-socket"] [data-testid="relic-mod"]').count() > 0, 'held relics show their chips in the sockets');
-check(await page.locator('[data-testid="relic-works"]').count() >= 1, 'a relic given this week shows ⏳ wk N');
+check(await page.locator('[data-testid="relic-works"]').count() === 0, 'no ⏳: a given relic works at once (D-1103 point 1327)');
 check(await page.locator('[data-testid="relic-orb"]').count() === 4, 'the orbs tray shows the four stacks');
 check(await page.locator('[data-testid="relic-ticket"]').count() === 1, 'the relic Unknown sits under the shelf');
 await shot('01-menu');
@@ -101,6 +101,17 @@ check(await gains.count() > 0 && await gains.locator('[data-testid="relic-gain-n
 check(/Who gains\s+\d+/.test(await page.locator('[data-testid="relic-gains-head"]').innerText()), 'the head counts them');
 check(await page.locator('[data-testid="relic-gains"] [data-testid="relic-mod"][data-fit="true"]').count() > 0, 'the mods that work for each are lit');
 await shot('05b-who-gains');
+// D-1103 point 1403: a skill sorts Who gains by its level (highest first), each row showing it; Gain sorts back
+const sk = page.locator('[data-testid="relic-gains-sort-skill"]');
+if (await sk.count()) {
+  const k = await sk.nth(Math.min(1, (await sk.count()) - 1)).getAttribute('data-skill');
+  await sk.nth(Math.min(1, (await sk.count()) - 1)).click();
+  const lv = await page.locator('[data-testid="relic-gain-by"]').allInnerTexts(), n = lv.map(x => Number((/Lv (\d+)/.exec(x) ?? [0, 0])[1]));
+  check(lv.length === await gains.count() && n.every((x, i) => !i || x <= n[i - 1]), `sorted by ${k}: ${n.join(' ')}`);
+  await shot('05c-who-gains-by-skill');
+  await page.locator('[data-testid="relic-gains-sort-gain"]').click();
+  check(await page.locator('[data-testid="relic-gain-by"]').count() === 0, 'Gain sorts back');
+} else check(false, 'the Who gains sort shows skills');
 await page.locator('[data-testid="relic-hunt-open"]').click();
 await page.waitForSelector('[data-testid="relic-hunt"]');
 check(await page.locator('[data-testid="relic-gains"]').count() === 0, 'the hunt takes the list\'s place while it is open');
@@ -124,7 +135,7 @@ await page.waitForSelector('[data-testid="relic-gains"]');
 const giveRow = gains.filter({ has: page.locator('[data-testid="relic-give"]') }).first(), giveTo = await giveRow.getAttribute('data-u');
 await giveRow.locator('[data-testid="relic-give"]').click();
 await page.waitForTimeout(300);
-check(/holds it/.test(await page.locator(`[data-testid="relic-gain"][data-u="${giveTo}"]`).innerText()), 'Give from Who gains: the row now holds it');
+check(await page.locator(`[data-testid="relic-gain"][data-u="${giveTo}"] [data-testid="relic-take"]`).count() === 1, 'Give from Who gains: the row now holds it (Take off)');
 await page.locator('[data-testid="relic-card"] button[aria-label="Close"]').click();
 await page.waitForSelector('[data-testid="relic-units"]');
 
@@ -137,8 +148,8 @@ await drag(tile.locator('.rl-thead'), slot.locator('[data-testid="relic-socket"]
   await shot('08-relic-dragging');
 });
 await page.waitForTimeout(300);
-const held = await slot.locator('[data-testid="relic-works"]').count() === 1;
-check(held, 'after the drop the socket holds it, ⏳ next week');
+const held = await slot.locator(`[data-testid="relic-socket"][data-relic="${relic}"]`).count() === 1;
+check(held, 'after the drop the socket holds it, at once');
 if (!held) console.log('     toasts:', (await page.locator('[data-testid="toasts"]').allInnerTexts()).join(' / ').replace(/\s+/g, ' '));
 check(await page.locator(`[data-testid="relic-stock"] [data-relic="${relic}"]`).count() === 0, 'the given relic left the stock');
 await shot('09-dropped');
