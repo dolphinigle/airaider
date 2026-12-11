@@ -1,0 +1,52 @@
+{
+  "scope": "Offline pilot tooling preflight",
+  "providerRequests": 0,
+  "typescript": "Strict isolated check of the preparer and its imports passed",
+  "python": "Pilot, review and gallery scripts compile",
+  "fixture": {
+    "look": "westerner-man/draconic-2",
+    "nativeSource": "E-0488 raw/e0487-v1 preserved pair",
+    "replayedAnswer": "E-0492 raw/recovery-v1 saved response with fixture values for thrall-specific checks",
+    "sameNativeSourceBytes": true,
+    "decodedRgbaExactExceptApprovedAlphaCeiling": true,
+    "splashAlphaPixelsRaisedFrom254To255": 440,
+    "unchangedOtherExports": 18,
+    "actualSerializedEvidenceChecked": true,
+    "alteredNumberRejected": true,
+    "verifiedWebps": 19,
+    "verifiedEffectsSidecar": true,
+    "combinedReadBoards": 4,
+    "normalReviewWords": { "sharedBaseline": 1500, "thrall": 1477 },
+    "standingScaleReviewWords": { "sharedBaseline": 1620, "thrall": 1597 },
+    "simulatedReadCallsAcrossInitialAndRepeatedReview": 1
+  },
+  "galleryFixture": {
+    "preservedStockSets": 2,
+    "reportedLookStatuses": 10,
+    "dispositionRows": 60
+  },
+  "firstFrozenDraft": {
+    "directory": "raw/thrall-pilot-v1",
+    "planSha256": "af8e5f6bc85617ab7cdc90880d0e8e730ef8c73bcfc162f62978923c8c75fb97",
+    "retainedStockLooks": 2,
+    "freshLooks": 8,
+    "normalReviewWordsRange": [1473, 1503],
+    "standingScaleReviewWordsRange": [1593, 1623],
+    "wordsSavedFromSameSpecSharedReview": [14, 23]
+  },
+  "secondFrozenDraft": {
+    "directory": "raw/thrall-pilot-v2",
+    "planSha256": "0979b86d12586a9024cce13372158440bd2e3cfa3cd940ca17929417f7192a58",
+    "frozenInputsVerified": true,
+    "savedPreparationReused": true,
+    "retainedStockLooks": 2,
+    "freshLooks": 8,
+    "splashWordsRange": [700, 773],
+    "sheetWordsRange": [1281, 1430],
+    "normalReviewWordsRange": [1474, 1504],
+    "standingScaleReviewWordsRange": [1594, 1624],
+    "wordsSavedFromSameSpecSharedReview": [17, 23]
+  },
+  "splashAndFaceVisualReview": "Pending",
+  "freshThrallVisualReview": "Pending until the pilot runs"
+}

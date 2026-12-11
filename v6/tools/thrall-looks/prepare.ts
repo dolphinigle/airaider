@@ -1,0 +1,210 @@
+import { createHash } from 'node:crypto';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
+import { dirname, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import type { ArtSpec } from '../../../v5/src/unitart/build';
+import { offlinePrompts } from '../merc-looks/prompts';
+
+const ROWS = [
+  ['idle', 'idle-b', 'leisure', 'rest', 'rest-b'],
+  ['serious', 'hurt', 'celebrate', 'work', 'work-b'],
+  ['walk', 'walk-b', 'windup', 'attack'],
+] as const;
+const ROLES = ROWS.flat();
+type Role = (typeof ROLES)[number];
+const LABELS: Record<Role, string> = {
+  idle: 'Idle A', 'idle-b': 'Idle B', leisure: 'Leisure', rest: 'Rest A', 'rest-b': 'Rest B',
+  serious: 'Serious', hurt: 'Hurt', celebrate: 'Victory', work: 'Work A', 'work-b': 'Work B',
+  walk: 'Walk A rightward', 'walk-b': 'Walk B rightward', windup: 'Attack wind-up', attack: 'Wide attack rightward',
+};
+type Look = {
+  name: string;
+  race: string;
+  gender: 'man' | 'woman';
+  skill: string;
+  origin: 'stock' | 'new';
+  legacyKey: string | null;
+  spec: Omit<ArtSpec, 'poses'>;
+  splash: string;
+  workTrade: string;
+  poses: Record<Role, string>;
+  restraint: {
+    weight: 'none' | 'light' | 'middle' | 'heavy';
+    signature: string;
+    worn: string;
+    cue?: string;
+    ankles?: boolean;
+    ball?: boolean;
+  };
+};
+
+const ASSETS = ['spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt', 'template.png'] as const;
+const MANIFEST = 'prepared.json';
+const TEMPLATE = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/t-v76-idle-mag.png', import.meta.url);
+const digest = (value: Buffer | string) => createHash('sha256').update(value).digest('hex');
+const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
+const phrase = (value: string) => value.trim().replace(/[.;]+$/, '');
+const words = (value: string) => value.trim().split(/\s+/u).length;
+
+function restraintInCell(restraint: Look['restraint']) {
+  if (restraint.weight === 'none') return 'Unbound';
+  if (restraint.weight === 'light') return restraint.signature;
+  if (restraint.weight === 'middle') return 'Collar and separate wrist manacles';
+  return ['Collar', 'wrist manacles', restraint.signature,
+    ...(restraint.ankles ? ['linked ankle fetters'] : []), ...(restraint.ball ? ['grounded iron ball'] : []),
+  ].join(', ');
+}
+
+function specFor(look: Look) {
+  const { spec, poses, restraint } = look;
+  for (const [a, b] of [['idle', 'idle-b'], ['rest', 'rest-b'], ['work', 'work-b'], ['walk', 'walk-b'], ['windup', 'attack']] as const) {
+    if (phrase(poses[a]) === phrase(poses[b])) throw new Error(`${look.name}: repeated ${a} and ${b}`);
+  }
+  const worn = phrase(restraint.worn);
+  const clothes = phrase(spec.clothes);
+  const ragged = /\b(torn|tattered|ragged|frayed|shredded|scorched|slashed)\b/i.test(clothes) ? clothes : `ragged work clothes: ${clothes}`;
+  const body = spec.body.replace(/^(.+?) adult (man|woman)(?: with |(?=,|$))/i,
+    (_, shape: string) => `an adult ${look.gender}'s ${shape} build, `).replace(/,\s*,\s*/g, ', ');
+  const personality = [...new Set(spec.personality.split(/\s*;\s*/).map(phrase))];
+  return {
+    ...spec,
+    body,
+    details: phrase(spec.details),
+    persona: personality.includes(phrase(spec.persona)) ? '' : spec.persona,
+    personality: personality.join('; '),
+    clothes: worn ? `${ragged}; wearing ${worn}` : `${ragged}; unbound`,
+    poses: {
+      splash: phrase(look.splash), idle: poses.idle, walk: poses.walk, windup: poses.windup,
+      attack: poses.attack, hurt: poses.hurt, victory: poses.celebrate, serious: poses.serious, leisure: poses.leisure,
+      rest: { pose: '', a: poses.rest, b: poses['rest-b'] },
+      work: { trade: look.workTrade, pose: '', a: poses.work, b: poses['work-b'] },
+    },
+    _offlinePoseDelivery: 'webp-q95-v1' as const,
+  } satisfies ArtSpec & { _offlinePoseDelivery: string };
+}
+
+function removeSharedRestraint(text: string, restraint: Look['restraint']) {
+  const short = text.replace(/, keeping the ankles close enough for the short ankle chain$/i, '');
+  return restraint.cue ? phrase(short.replace(`; ${restraint.cue}`, '')) : phrase(short);
+}
+
+function kinSkin(look: Look) {
+  if (look.gender !== 'woman') return '';
+  if (look.race === 'dragonkin') {
+    return 'Her face, torso and limbs have human skin. Keep the named horns and scales on her tail.';
+  }
+  if (look.race === 'wolfkin' || look.race === 'catkin') {
+    return 'Her face, torso and limbs have human skin. Keep her named ears and furry tail.';
+  }
+  return '';
+}
+
+export function render(look: Look) {
+  const spec = specFor(look);
+  const live = offlinePrompts(spec);
+  const cue = restraintInCell(look.restraint);
+  const skin = kinSkin(look);
+  const prefixes = ['Top row, left to right:', 'Middle row, left to right:', 'Bottom row, left to right:'];
+  const lines = live.sheet.split('\n');
+  for (const [index, row] of ROWS.entries()) {
+    const start = lines.findIndex(line => line.startsWith(prefixes[index]!));
+    if (start < 0) throw new Error('The shared sheet renderer changed its row labels');
+    const active = row.map((role, cell) => {
+      const position = index * 5 + cell + 1;
+      const text = removeSharedRestraint(look.poses[role], look.restraint);
+      const pose = text.charAt(0).toUpperCase() + text.slice(1);
+      const repeated = pose.toLowerCase().includes(cue.toLowerCase());
+      const hurt = role === 'hurt' ? look.gender === 'woman'
+        ? ' Sleeves and outer edges may rip. Her bust, hips and lower garment stay fully covered and opaque.'
+        : ` Rip the top open across his chest or roughen loose straps.${spec.furry ? ` His chest keeps the same ${spec.furry === 'scales' ? 'scales' : 'fur'}.` : ''} His lower garment stays fastened and opaque.`
+        : '';
+      return `${position} ${LABELS[role]}. ${pose}.${repeated ? '' : ` ${cue}.`}${hurt}`;
+    });
+    lines[start] = [prefixes[index], ...active].join('\n');
+  }
+  const subject = lines.findIndex(line => line.startsWith('Subject:'));
+  if (subject < 0) throw new Error('The shared sheet renderer changed its subject label');
+  const identity = 'Every sprite keeps the adult identity, prisoner rags, job piece and keepsake from the splash.';
+  const range = look.restraint.ankles ? 'Keep steps and stances within the ankle chain’s reach.' : '';
+  const ball = look.restraint.ball ? 'The iron ball remains ground-supported beside the linked ankles.' : '';
+  const wrist = /wrist bar|collar-to-wrist chain|iron bracers/i.test(look.restraint.signature) ? 'Both hands work within the wrist link’s reach.' : '';
+  lines.splice(subject + 1, 0, ...[identity, skin, range, ball, wrist].filter(Boolean));
+  if (ROLES.some(role => /floor[- ]ring/i.test(look.poses[role]))) {
+    lines.splice(subject + 1, 0, 'Only the authored rest pose shows a floor-ring attachment.');
+  }
+  const animation = lines.findIndex(line => line.startsWith('Each A and B pair,'));
+  if (animation < 0) throw new Error('The shared sheet renderer changed its animation line');
+  lines[animation] = 'Keep a common ground anchor and distinct limb positions within each pair. The wide attack starts in the left half and acts to the right with the named tool or hand gesture.';
+  let splash = live.splash;
+  if (skin) splash = splash.replace('\nLayout:', `\n${skin}\nLayout:`);
+  if (/\b(crouch\w*|kneel\w*|seated|sit(?:s|ting)?|squat\w*|low over one heel)\b/i.test(look.splash)) {
+    splash = splash.replace('about a tenth of the image height empty above the head and below the feet',
+      'about a tenth of the image height clear below the feet, with more room above the head to keep the low pose at natural adult scale');
+  }
+  const prompts = { splash, sheet: lines.join('\n') };
+  if (prompts.splash.includes('Ink and paint:') || !live.splash.split('\n').at(-1)?.startsWith('Background: fully transparent') ||
+      !lines.at(-3)?.startsWith('Ink and paint:') || !lines.at(-2)?.startsWith('Effects:') ||
+      !lines.at(-1)?.startsWith('Background: every cell\'s background is one plain, flat, pure magenta (#FF00FF)')) {
+    throw new Error('The shared splash or opaque sheet rendering policy changed');
+  }
+  return { spec, ...prompts };
+}
+
+function retained(id: string, directory: string) {
+  const path = resolve(directory, MANIFEST);
+  if (!existsSync(path)) return false;
+  const manifest = JSON.parse(readFileSync(path, 'utf8'));
+  if (manifest.id !== id || ASSETS.some(name => digest(readFileSync(resolve(directory, name))) !== manifest.sha256?.[name])) {
+    throw new Error(`The saved preparation does not match ${id} in ${directory}`);
+  }
+  console.log(`Existing prepared inputs retained for ${id}`);
+  return true;
+}
+
+function prepare(id: string, look: Look, directory: string) {
+  if (look.origin !== 'new' || look.legacyKey) throw new Error(`Use the preserved source for stock look ${id}`);
+  if (existsSync(directory) && readdirSync(directory).length) throw new Error(`Use a fresh version directory for ${id}`);
+  const { spec, splash, sheet } = render(look);
+  const inputs = {
+    'spec.json': json(spec), 'concept.json': json({ id, ...look }),
+    'splash-prompt.txt': splash + '\n', 'sheet-prompt.txt': sheet + '\n', 'template.png': readFileSync(TEMPLATE),
+  };
+  mkdirSync(dirname(directory), { recursive: true });
+  const stage = mkdtempSync(resolve(dirname(directory), '.prepare-'));
+  try {
+    for (const name of ASSETS) writeFileSync(resolve(stage, name), inputs[name]);
+    const manifest = {
+      id, renderer: 'thrall-art-v2',
+      words: { splash: words(splash), sheet: words(sheet) },
+      sha256: Object.fromEntries(ASSETS.map(name => [name, digest(inputs[name])])),
+    };
+    writeFileSync(resolve(stage, MANIFEST), json(manifest));
+    renameSync(stage, directory);
+    console.log(JSON.stringify(manifest));
+  } finally {
+    rmSync(stage, { recursive: true, force: true });
+  }
+}
+
+function main() {
+  const [, , id, path] = process.argv;
+  if (!id || (!path && id !== '--audit')) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR or --audit');
+  const directory = path && resolve(path);
+  if (directory && retained(id, directory)) return;
+  const looks = JSON.parse(readFileSync(new URL('./looks.json', import.meta.url), 'utf8')) as Record<string, Look>;
+  if (id === '--audit') {
+    const counts = Object.values(looks).filter(look => look.origin === 'new').map(look => {
+      const { splash, sheet } = render(look);
+      return { splash: words(splash), sheet: words(sheet) };
+    });
+    if (!counts.length) throw new Error('No new looks in the catalog');
+    const range = (key: 'splash' | 'sheet') => [Math.min(...counts.map(row => row[key])), Math.max(...counts.map(row => row[key]))];
+    console.log(JSON.stringify({ rendered: counts.length, splashWords: range('splash'), sheetWords: range('sheet') }));
+    return;
+  }
+  const look = looks[id];
+  if (!look) throw new Error(`Unknown look ID: ${id}`);
+  prepare(id, look, directory!);
+}
+
+if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();
