@@ -59,6 +59,8 @@
 .mc-mlrow { display: grid; grid-template-columns: 1.5em minmax(0, 1fr) auto; align-items: center; gap: var(--s2); }
 .mc-mlname { display: grid; min-width: 0; }
 .mc-mlwhy { color: var(--muted); font-size: var(--t-sm); }
+.mc-mlfrom { display: inline-flex; align-items: center; gap: 2px; }
+.mc-mlfrom img, .mc-mlfrom svg { width: 20px; height: 20px; } /* D-1103 point 1393: a need's goods as pictures */
 .mc-mlv { font: 700 var(--t-sm) var(--mono); }
 .mc-mlrow.up .mc-mlv { color: var(--ok); }
 .mc-mlrow.down .mc-mlv { color: var(--bad); }

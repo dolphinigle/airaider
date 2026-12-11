@@ -9,9 +9,9 @@ import { P, rowPay, stepTarget } from '../params';
 import { worldLevel, worldSquad } from '../quest/board';
 import { stallFamilies } from '../base/stall';
 import { setMoraleProjector } from '../base/training';
-import { holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
-import { jobsOf, materialUnits, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
-import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, needItems } from '../base/tree';
+import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
+import { jobsOf, materialUnits, nodeEffs, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
+import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems } from '../base/tree';
 import { uniqueBonus } from '../base/bonus';
 import { buildingTicketOdds, ticketIrs, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
@@ -168,7 +168,7 @@ export function moraleParts(s: GameState, m: Merc): MoraleParts {
 export const unmetMercs = (s: GameState): Record<string, string[]> => unmetByNeed(projectWeek(s).projected);
 
 /** One line of a unit's Morale (Terror) breakdown, RimWorld's mood list (D-0541). */
-export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty' | 'moodlet'; label: string; icon: string; value: number; tip: string[]; from?: string; need?: string } // from: the good an item drew; need: a need row's need (D-1103 point 1264)
+export interface MoraleRow { kind: 'need' | 'trait' | 'relic' | 'penalty' | 'moodlet'; label: string; icon: string; value: number; tip: string[]; from?: string; need?: string; goods?: string[] } // goods: D-1103 point 1393, the goods a need's row drew (the web's pictures) // from: the good an item drew; need: a need row's need (D-1103 point 1264)
 export interface MoraleSources {
   stat: 'Morale' | 'Terror';
   rows: MoraleRow[];        // the moodlets, relic and traits, then the needs, then the penalties; the biggest effect first in each (D-1103 point 1264)
@@ -183,7 +183,7 @@ export interface MoraleSources {
  * D-0541 (the designer, 2026-11-11: "for a merc need to see where the morale is coming from like in rimworld"): moraleParts as one
  * list of rows, after this week as planned: every need (a thrall: dread) with its score, the items it got in the tip, and a need at 0
  * with the reason it is (its building not built, dark, no worker, its goods out or off); then traits, the room (cell) relic, a
- * penalty row for each basic need left unmet (D-0546). The special rows first (moodlets, relic, traits), then the needs a row an item (D-1103 point 1264), then the penalties, the biggest effect (gain or loss) first in each. Display only: the numbers are moraleParts'.
+ * penalty row for each basic need left unmet (D-0546). The special rows first (moodlets, relic, traits), then the needs a row each, from its goods (D-1103 points 1264, 1393), then the penalties, the biggest effect (gain or loss) first in each. Display only: the numbers are moraleParts'.
  */
 export function moraleSources(s: GameState, m: Merc): MoraleSources {
   const parts = moraleParts(s, m), p = projectWeek(s), ps = allUnits(p.projected).some(x => x.id === m.id) ? p.projected : s;
@@ -211,10 +211,14 @@ export function moraleSources(s: GameState, m: Merc): MoraleSources {
     // D-1103 point 1264 (the designer: "merc morale / terror in rimwrold style shown, e.g., +10 warm bath (from <wood icon>) etc as
     // flavors"): a need that gave something is one row an item ("Hot bath", from 🪵 wood; "Linen", from 🧻 alone when the names match) and one
     // for the staff, scaled to add up to it
+    // D-1103 point 1393 (the designer: "the merc screen should combine the food together, etc. for example, food: from <icon> <icon>
+    // <icon>"): one row a need, from each good that gave something; each item's part (and the staff's) in the tip
     const its = v > EPS ? pu?.needParts?.[need] ?? [] : [], sum = its.reduce((a, x) => a + x.v, 0);
     if (its.length && sum > EPS) {
-      for (const x of its) rows.push({ kind: 'need', need, label: x.label, icon: NEED_GLYPH[need] ?? '•', value: x.v * v / sum,
-        from: x.good ? `${goodGlyph(x.good)}${x.label.toLowerCase() === x.good ? '' : ` ${x.good}`}` : undefined, tip: [needName(need), x.good ? `from ${x.good}` : 'the staff\'s service', ...(free ? ['met free this week'] : []), ...out] });
+      const goods = [...new Set(its.flatMap(x => (x.good ? [x.good] : [])))], staff = its.some(x => !x.good);
+      rows.push({ kind: 'need', need, label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: v, goods,
+        from: goods.length ? `${goods.map(goodGlyph).join(' ')}${staff ? ' and staff' : ''}` : staff ? 'staff' : undefined,
+        tip: [...its.map(x => `${x.label} +${n1(x.v * v / sum)}${x.good ? ` (from ${x.good})` : ' (the staff\'s service)'}`), ...(free ? ['met free this week'] : []), ...out] });
       continue;
     }
     rows.push({ kind: 'need', need, label: needName(need), icon: NEED_GLYPH[need] ?? '•', value: v, tip });
@@ -288,6 +292,48 @@ export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'
   // a unit leaving this week keeps its own Morale (moraleParts' first branch), and setMorale rounds: the remainder, when it shows
   if (Math.abs(rest) >= 0.05) shown.push({ kind: 'other', label: 'Other', icon: '±', value: rest, low: [] });
   return { stat, n, now: round1(mean(units.map(m => m.morale))), after, rows: shown };
+}
+
+/** D-1103 point 1392: one bought need (dread) toggle: on, off, or partial (on, but not every unit gets its whole share), with its Morale. */
+export interface NeedToggleRow {
+  need: string; building: string; label: string; goods: string[]; tier: number;
+  fixed: boolean;  // comes with the building (no toggle): never off
+  state: 'on' | 'partial' | 'off';
+  gives: number;   // the Morale (Terror) it adds this week as planned, the mean over the mercs (thralls): the breakdown's scale
+  full: number;    // what it gives one unit that gets its whole share (its tier and spending level, at the building's and node's efficiency)
+  got: number;     // the units that get their whole share
+  some: number;    // the units that get part of it
+  total: number;   // the units it serves
+  why: string | null; // partial or off: why, in game words
+}
+/**
+ * D-1103 point 1392 (the designer: "the morale screen should have a list of activated needs toggles (ie which ones are activated,
+ * disabled, or partial)", "and how much each gives"): every need's (a thrall's dread's) items its building has (the bought toggles and the
+ * tier-1 items that come with it, never off), after this week as planned
+ * (the projection's item-by-item scores, consumeNeeds' needParts). Off: switched off on its building. Partial: on, but some units get
+ * only part of it (a short good shared out) or none (their access off, its goods out, the building dark or unstaffed). Display only.
+ */
+export function needToggles(s: GameState, who: 'mercs' | 'thralls' = 'mercs'): NeedToggleRow[] {
+  const p = projectWeek(s).projected, units = who === 'thralls' ? p.roster.thralls : p.roster.mercs, n = units.length, out: NeedToggleRow[] = [];
+  for (const need of who === 'thralls' ? DREADS : NEEDS) {
+    const bname = NEED_BUILDING[need], b = s.base.buildings[bname];
+    if (!b) continue;
+    const act = activeNodes(s, b), ne = nodeEffs(s, b), serving = (needFree(s, need) && b.eff > 0) || needServing(s, need);
+    for (const i of needItems(need)) {
+      if (i.node && !act[i.node]) continue; // not bought yet
+      const lvl = i.goods.length ? Math.max(...i.goods.map(g => goodLevel(s, need, g, i.tier))) : i.tier;
+      const vs = units.map(u => (u.needParts?.[need] ?? []).filter(x => x.label === i.label).reduce((a, x) => a + x.v, 0));
+      const full = Math.max(itemPoints(need, lvl, i.tier) * (i.node ? ne[i.node] ?? 1 : 1) * b.eff, ...vs);
+      const row = { need, building: bname, label: i.label, goods: i.goods, tier: i.tier, fixed: !i.node, full: round1(full) };
+      if (i.node && b.toggles[i.node] === false) { out.push({ ...row, state: 'off', gives: 0, got: 0, some: 0, total: n, why: `switched off at the ${bname}` }); continue; }
+      const got = vs.filter(v => v >= full - 0.01).length, some = vs.filter(v => v > EPS && v < full - 0.01).length, gives = n ? vs.reduce((a, v) => a + v, 0) / n : 0;
+      const none = n - got - some, out0 = i.goods.length > 0 && i.goods.every(g => (p.stock[g] ?? 0) + (p.base.flows[g]?.used ?? 0) <= EPS);
+      const why = got === n ? null : b.eff <= 0 ? `the ${bname} is dark (Prestige short)` : !serving ? `the ${bname} has no worker` : out0 ? `no ${i.goods.join(' or ')} in stock`
+        : [some ? `${some} get part (the stock is short)` : null, none ? `${none} get none (access off or out)` : null].filter(Boolean).join(', ');
+      out.push({ ...row, state: got === n ? 'on' : 'partial', gives, got, some, total: n, why });
+    }
+  }
+  return out;
 }
 
 export interface NeedScore {

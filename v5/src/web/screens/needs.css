@@ -150,3 +150,18 @@ button.lv-go { cursor: pointer; }
 .nd-recruits { font-size: var(--t-sm); font-weight: 600; padding: 2px var(--s2); border: 1px solid var(--edge); border-radius: 999px; background: var(--card); color: var(--ink); cursor: pointer; }
 .nd-recruits.on { border-color: var(--ok); color: var(--ok); }
 .lv-tface { display: inline-flex; flex-direction: column; align-items: center; gap: var(--s1); }
+
+/* D-1103 point 1392: the need items list (on / partial / off and what each gives) */
+.nt-list { display: grid; gap: var(--s2); }
+.nt-h { margin: 0; font: 700 var(--t-md)/1.2 var(--body); display: flex; gap: var(--s3); align-items: baseline; }
+.nt-sum { font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.nt-rows { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: var(--s1) var(--s2); }
+.nt-row { display: grid; grid-template-columns: auto auto 1fr auto auto; align-items: center; gap: var(--s2); padding: var(--s1) var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); color: var(--ink); font: 600 var(--t-sm) var(--body); text-align: left; cursor: pointer; }
+.nt-row.partial { border-color: var(--warn); }
+.nt-row.partial.none { border-color: var(--bad); }
+.nt-row.off { opacity: 0.6; }
+.nt-label { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.nt-goods { display: inline-flex; gap: 2px; }
+.nt-goods img, .nt-goods svg, .nt-goods .gi-emo { width: 22px; height: 22px; }
+.nt-v { font: 700 var(--t-sm) var(--body); color: var(--ok); min-width: 3ch; text-align: right; }
+.nt-row.off .nt-v, .nt-row.none .nt-v { color: var(--muted); }

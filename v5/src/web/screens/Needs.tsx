@@ -6,7 +6,7 @@
 import { useEffect, useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { DREADS, NEEDS, NEED_BUILDING } from '../../engine/data';
-import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, accessView, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
+import { NEED_GLYPH, P, PORTIONS_NAME, SHORTAGE_RULE, accessView, goodLevel, levelCap, levelText, controlView, needName, accessLock, buildingKey, choices, drainMult, goodGlyph, hasAccess, hungerStatus, levelGate, moraleBreakdown, moraleParts, needItems, needToggles, needScore, needNotes, unmetMercs, rationItems, servedItems, needFree, buildingTree, laneOf, type LevelGate, type MoraleBreakdown } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Badge, Chip, Delta, Drawer, Gauge, MoraleArrow, Panel, Pips, PortraitCard, Tabs, num, tip } from '../kit';
 import { ScreenHead } from './common';
@@ -110,6 +110,36 @@ function NeedDial({ s, need, selected, onOpen }: { s: GameState; need: string; s
       <Thumb name={bname} tier={b?.tier ?? 1} locked={!b} />
       {streak > 0 && <Pips n={streak} max={P.food.leaveAt} tone="bad" tip={[`${need} short ${streak} weeks in a row`, `at ${P.food.leaveAt} a merc leaves`]} />}
     </button>
+  );
+}
+
+// ------------------------------------------------------------ the toggles list (D-1103 point 1392)
+
+const TOGGLE_STATE = { on: { icon: '✅', word: 'on' }, partial: { icon: '◐', word: 'partial' }, off: { icon: '⛔', word: 'off' } } as const;
+/** D-1103 point 1392 (the designer: "the morale screen should have a list of activated needs toggles (ie which ones are activated,
+ *  disabled, or partial)", "and how much each gives"): every item the need buildings have, by need: on, partial or off, its goods, and
+ *  the Morale (Terror) it adds after this week (the mercs' mean, the breakdown's scale). A press opens the need's drawer. */
+function ToggleList({ s, who, onOpen }: { s: GameState; who: 'mercs' | 'thralls'; onOpen: (need: string) => void }) {
+  const rows = needToggles(s, who), stat = who === 'thralls' ? 'Terror' : 'Morale';
+  if (!rows.length) return null;
+  const count = (k: string): number => rows.filter(r => r.state === k).length;
+  return (
+    <Panel className="nt-list" testid="need-toggles">
+      <h3 className="nt-h">🎚 {who === 'thralls' ? 'Dread' : 'Need'} items <span className="nt-sum">✅ {count('on')} · ◐ {count('partial')} · ⛔ {count('off')}</span></h3>
+      <div className="nt-rows">{rows.map(r => {
+        const st = TOGGLE_STATE[r.state], sg = r.gives >= 0.05 ? `+${num(r.gives)}` : '0';
+        return (
+          <button type="button" key={`${r.need}-${r.label}`} className={`nt-row ${r.state}${r.state !== 'off' && r.gives < 0.05 ? ' none' : ''}`} data-testid="need-toggle" data-state={r.state} onClick={() => onOpen(r.need)}
+            {...tip([`${r.label} (${needName(r.need)})`, `${st.word}${r.fixed ? ', comes with the ' + r.building : ''}`, `gives ${sg} ${stat} a week (the ${who}' mean)`, `${num(r.full)} to each who gets it whole`, r.total ? `${r.got} of ${r.total} get it whole${r.some ? `, ${r.some} part` : ''}` : null, r.why])}>
+            <span className="nt-st" aria-hidden="true">{st.icon}</span>
+            <span className="nt-need" aria-hidden="true">{NEED_GLYPH[r.need] ?? '•'}</span>
+            <span className="nt-label">{r.label}</span>
+            <span className="nt-goods">{r.goods.map(g => <GoodIcon key={g} good={g} />)}</span>
+            <b className="nt-v">{sg}</b>
+          </button>
+        );
+      })}</div>
+    </Panel>
   );
 }
 
@@ -316,6 +346,7 @@ function NeedsScreen({ s, cs, send, act, toast, who }: ScreenProps & { who: 'mer
       <Panel className="nd-row" testid="need-dials">
         {list.map(n => <NeedDial key={n} s={s} need={n} selected={n === tab} onOpen={() => openNeed(n)} />)}
       </Panel>
+      <ToggleList s={s} who={who} onOpen={openNeed} />
       {thralls && units.length > 0 && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control" {...tip(['Control', 'the Torture Chamber\'s Thrall masters\' work against the thralls\' Defiance (it grows with their level)', 'short, every thrall\'s Terror falls in proportion'])}>🔗 {h.text}</p>; })()}
       <div className="lv-grid" data-testid="level-strip">
         {gates.map(({ m, g }) => <MercGate key={m.id} s={s} m={m} g={g} cs={cs} send={send} act={act} />)}

@@ -19,6 +19,7 @@ import {
   captiveConvertHint, captiveConvertNote, xpBoostText, type AbilityView,
 } from '../../engine/index';
 import { CLASS_IMG, SKILL_ICON, TYPE_ICON, byId, mercFace, mercImg, mercPlay, pct, r1, type Act, type Mood, type Pose } from '../look';
+import { GoodIcon } from '../GoodIcon';
 import { ChoiceBtn, Frames, SpeechBubble, Splash, type Send } from '../ui';
 import { StarRow, TraitIcon, JobWhoIcons } from '../icons';
 import { TraitArt } from '../TraitArt';
@@ -156,7 +157,7 @@ function MoraleList({ s, m, at, onClose }: { s: GameState; m: Merc; at: HTMLElem
   );
 }
 
-/** The list's rows (D-0541; D-1103 point 1264: a need item by item, "Hot bath +3 · from 🪵 wood", as RimWorld's mood list), the total and
+/** The list's rows (D-0541; D-1103 point 1264, RimWorld's mood list; point 1393: a need a row, "Food +3 · from" its goods' pictures), the total and
  *  the next level's need: in the gauge's popover and in the card's own Morale (Terror) panel. */
 function MoodRows({ s, m }: { s: GameState; m: Merc }) {
   const ms = moraleSources(s, m);
@@ -166,7 +167,7 @@ function MoodRows({ s, m }: { s: GameState; m: Merc }) {
         {ms.rows.map((r, k) => (
           <div key={`${r.kind}-${r.label}-${k}`} className={`mc-mlrow ${r.value > 0.04 ? 'up' : r.value < -0.04 ? 'down' : 'zero'}`} data-testid="morale-row" {...tip([r.label, ...r.tip])}>
             <span className="mc-mlic" aria-hidden="true">{r.icon}</span>
-            <span className="mc-mlname">{r.label}{r.from ? <small className="mc-mlwhy">from {r.from}</small> : r.value <= 0.04 && r.value >= -0.04 && r.tip[0] ? <small className="mc-mlwhy">{r.tip[0]}</small> : null}</span>
+            <span className="mc-mlname">{r.label}{r.goods?.length ? <small className="mc-mlwhy mc-mlfrom">from {r.goods.map(g => <GoodIcon key={g} good={g} />)}{r.from?.endsWith('staff') ? ' and staff' : ''}</small> : r.from ? <small className="mc-mlwhy">from {r.from}</small> : r.value <= 0.04 && r.value >= -0.04 && r.tip[0] ? <small className="mc-mlwhy">{r.tip[0]}</small> : null}</span>
             <b className="mc-mlv">{sg(r.value)}</b>
           </div>
         ))}

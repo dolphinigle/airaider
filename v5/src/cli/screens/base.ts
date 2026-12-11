@@ -9,7 +9,7 @@ import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUIL
 import {
   P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicLine, reliquaryE, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY,
-  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, moraleArrowText,
+  unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, needToggles, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
   choices, buildingTree, canOpen, cellKey, floorName, holdOrder, openPrice, tileView, tileWaste, healFeeText, injuryLabel, worstInjury,
   assignAdd, buildingKey, jobWho, whoRefusedText, workNote, effLevel, jobOutput, levelWhy, skillGlyph, trainedLevel, type BuildingKey,
@@ -378,6 +378,10 @@ const needsScreen = (who: 'mercs' | 'thralls'): Render => s => {
   if (head) out.push(head);
   if (who === 'mercs') out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
   else out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${controlView(s).text}`); // D-1063
+  // D-1103 point 1392: every item the need buildings have, on / partial / off, and what each gives this week (the units' mean)
+  const tg = needToggles(s, who);
+  if (tg.length) out.push(`Items (${tg.filter(r => r.state === 'on').length} on, ${tg.filter(r => r.state === 'partial').length} partial, ${tg.filter(r => r.state === 'off').length} off):`,
+    ...tg.map(r => `  [${r.state.toUpperCase()}] ${needName(r.need)}: ${r.label}${r.goods.length ? ` (${r.goods.join('/')})` : ''} ${r.gives >= 0.05 ? `+${r1(r.gives)}` : '0'}${r.state !== 'off' ? ` · ${r.got}/${r.total} whole${r.some ? `, ${r.some} part` : ''}` : ''}${r.why ? ` · ${r.why}` : ''}${r.fixed ? ' · comes with the building' : ''}`));
   const warn = shortWarning(s);
   if (warn) out.push(warn);
   // D-0931: each served good's spending level, a bar from its own tier to 4 (# set, + open to raise, . locked until a portions node)
