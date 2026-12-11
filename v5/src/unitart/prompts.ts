@@ -80,23 +80,27 @@ const hurtTears = (sp: ArtSpec) => sp.gender === 'man'
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). */
-export function splashPrompt(sp: ArtSpec): string {
+export function splashPrompt(sp: ArtSpec, insetLayout = false): string {
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
   const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
   const margins = sp.posture
     ? 'clear space below and beside the pose and extra headroom to keep natural adult scale'
     : 'about a tenth of the image height empty above the head and below the feet and clear space at both sides';
   const setting = sp.vignette?.trim().replace(/[.;]+$/, '') || DEFAULT_VIGNETTE;
-  const framing = /^(?:a )?small\b/i.test(setting)
+  const compact = /^(?:a )?small\b/i.test(setting);
+  const framing = compact
     ? 'Keep the setting compact behind the figure and fade its outline to transparency.'
+    : insetLayout ? 'Paint the setting across the interior behind the figure and taper it to full transparency before the clear margin.'
     : 'Fill nearly the entire splash part behind the whole figure, fading to transparency at a narrow outer rim.';
   return [
     `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a full-body splash on the left and four face portraits of the same character in a column on the right.`,
     `Subject: ${subjectFull(sp)}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
-    'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
+    insetLayout
+      ? 'Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a fully transparent margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.'
+      : 'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
     `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
-    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 230 pixels wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
+    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about ${insetLayout ? 'four fifths of the column' : '230 pixels'} wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
     cap(layers(sp)),
     NO_TEXT,
@@ -109,29 +113,35 @@ export function splashPrompt(sp: ArtSpec): string {
 }
 
 /** Call 2: the 14-frame sheet drawn into the template, at the stand-ins' scale (D-1214: no size number). */
-export function sheetPrompt(sp: ArtSpec): string {
+export function sheetPrompt(sp: ArtSpec, insetLayout = false): string {
   const p = sp.poses, r = p.rest, w = p.work;
   // the subject names no height (the template's stand-ins carry the scale)
   const subject = `Subject: ${subjectShort(sp)}. The same character, identical design, drawn fourteen times. ${ADULT}${manFace(sp)}${tailLine(sp)}`.replace(/,?\s*\d{3}\s*cm( tall)?/g, '');
   return [
-    `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input shows the splash (left of cyan) and four faces (right). Match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and worn or carried gear. Draw scene props only where the cell names them.`,
+    insetLayout
+      ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the approved splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and gear. Use the scene props named in each pose.`
+      : `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input shows the splash (left of cyan) and four faces (right). Match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and worn or carried gear. Draw scene props only where the cell names them.`,
     `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
     subject,
-    'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
+    insetLayout
+      ? 'Layout: 1280 by 1008, three equal rows. Copy exactly the template’s thin cyan separators between neighboring cells. The canvas perimeter is plain magenta except at separator ends. Five cells in each of the first two rows, three narrow cells and one double-width attack cell below.'
+      : 'Layout: the image (1280 by 1008 pixels) is divided into cells by thin cyan (#00FFFF) separator lines between neighbouring cells, each running from edge to edge or to the line it meets; no outline around the image or any cell. Three rows of equal height. Top row: five narrow cells. Middle row: five narrow cells. Bottom row: three narrow cells, then one wide cell as wide as two narrow ones.',
     `Top row, left to right: 1 idle A, ${IDLE_A}, ${p.idle}; 2 idle B, ${IDLE_B}; 3 leisure, ${p.leisure}; 4 rest A: ${r.pose}, ${r.a}; 5 rest B: the same pose, ${r.b}.`,
     `Middle row, left to right: 6 serious, ${p.serious}; 7 hurt by a blow from the right, ${p.hurt}, the same face as every other cell (the same age, head shape, ears, skin or fur colour, hair, facial hair, glasses and markings), clothes torn and scuffed in this pose only (${hurtTears(sp)}); 8 victory, ${p.victory}; 9 work A, the work is ${aiSkill(w.trade).toLowerCase()}: ${w.pose}, ${w.a ?? 'the start of the motion'}; 10 work B, the same work with the same tool, object and carried items, at the other end of its motion (the arms, hands and tool clearly moved from work A, not just the face): ${w.b ?? 'the end of the motion'}. ${PROPS}`,
     // D-1103 point 1371 (the designer: "also should add a pose for walking too (special instruction for walking)"): the player's own walk, its two frames
     p.walk ? `Bottom row, left to right: 11 walk A, moving to the right: ${p.walk}, the first of its two walking frames; 12 walk B, the same movement to the right, its second frame, the limbs clearly moved from walk A; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`
       : `Bottom row, left to right: 11 walk A, the weapon carried as in idle, ${STEP}; 12 walk B, the weapon carried the same way, ${PASSING}; 13 attack wind-up, ${p.windup ?? WINDUP}; 14 (wide) attack to the right, ${p.attack}.`,
     `Each A and B pair, and the wind-up with the attack, are animation frames: the same character at the same size, the body in the same spot inside its cell (in the wide cell, at its left), only the pose changing. ${p.walk ? 'The walk alternates its two frames, so they have clearly different outlines of the legs and arms.' : 'The walk alternates step, passing, step, passing, so its two frames have clearly different leg outlines.'} In the wide cell the attacker stands in the left half and strikes to the right. The wind-up and the attack are shown by the pose and the weapon alone, well inside the cell.`,
-    'Size: in every cell draw the character at the stand-in\'s scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there. A long weapon stays inside its cell, its top well below the top of the cell.',
+    insetLayout
+      ? 'Size and placement: Use one head and body scale throughout, matching the stand-ins. Sitting and crouching keep the same proportions. Place every supporting foot, seat or grounded prop at the stand-in’s sole height, with plain magenta beneath. Keep clear magenta around the entire silhouette, including hair, tails and gear. Tuck backswings in and angle long gear inward while preserving the named pose.'
+      : 'Size: in every cell draw the character at the stand-in\'s scale, one consistent size throughout (a sitting or crouching pose keeps that scale and is lower). The feet, the seat when sitting, and anything set on the ground rest on the cell\'s bottom edge; everything else stays inside its cell, clear of every line and every image edge. In the bottom row the cell\'s bottom edge is the image\'s bottom edge: the feet stand on it and no line is drawn there. A long weapon stays inside its cell, its top well below the top of the cell.',
     ragged(sp)
       ? 'Every cell wears the splash outfit, nothing taken off, added or changed; outside the hurt cell it looks exactly as in the splash, the same worn edges and no new tears.'
       : `Every cell wears the splash outfit, nothing taken off, added or changed; outside the hurt cell ${WHOLE}.`,
     `Outside the hurt cell, ${layers(sp)}`,
     NO_TEXT,
     MINI,
-    SHARP, // D-1103 point 919: the template is half size with soft stand-ins, and the cut enlarges each figure about 1.4x
+    insetLayout ? 'Sharpness: crisp, hard-edged detail at full resolution, from eyes to gear edges.' : SHARP,
     INK_SHEET,
     NO_FX,
     MAGENTA, // AGENTS.md: a keyed background line goes last

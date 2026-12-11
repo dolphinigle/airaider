@@ -134,26 +134,29 @@ def clean_inner_fringe(im):
     return clean, int(remove.sum())
 
 
-def frame_fits(figure, rgba):
+def frame_fits(figure, rgba, inset=False):
     # One fully clear outer pixel is a real gap. The legacy two-pixel
     # margin flags art that is intact in the second pixel.
     # An opaque cyan item can match the legacy guide mask. Keep its
     # boundary contact visible to this check even if that mask hides it.
     usable = figure | (rgba[..., 3] >= 160)
-    return not (usable[0].any() or usable[:, 0].any() or usable[:, -1].any())
+    return not (usable[0].any() or usable[:, 0].any() or usable[:, -1].any() or (inset and usable[-1].any()))
 
 
-def verify_key_fringe(figure, rgba, registered_near, evidence):
-    """Distinguish registered separator fringe from top/side foreground contact."""
-    if frame_fits(figure, rgba):
+def verify_key_fringe(figure, rgba, registered_near, evidence, inset=False):
+    """Distinguish registered separator fringe from foreground contact."""
+    if frame_fits(figure, rgba, inset):
         evidence.append({})
         return True
     edges = {}
-    for name, art, color, near in (
+    sides = (
         ('top', figure, rgba, registered_near),
         ('left', figure.T, rgba.swapaxes(0, 1), registered_near.T),
         ('right', figure.T[::-1], rgba.swapaxes(0, 1)[::-1], registered_near.T[::-1]),
-    ):
+    )
+    if inset:
+        sides += (('bottom', figure[::-1], rgba[::-1], registered_near[::-1]),)
+    for name, art, color, near in sides:
         opaque = color[0, :, 3] >= 160
         if art[0].any():
             evidence.append({})
@@ -350,6 +353,7 @@ def main():
     report_path = directory / 'report.json'
     report_path.unlink(missing_ok=True)
     spec = json.loads((directory / 'spec.json').read_text())
+    inset = spec.get('_offlineArtLayout') == 'inset-layout-v1'
     pose_delivery = spec.get('_offlinePoseDelivery')
     if pose_delivery not in (None, POSE_DELIVERY_Q95):
         parser.error(f'Unknown offline pose delivery version: {pose_delivery}')
@@ -390,8 +394,8 @@ def main():
     def fits(figure, rgba, bounds):
         if guide_near is not None:
             left, top, right, bottom = bounds
-            return verify_key_fringe(figure, rgba, guide_near[top:bottom, left:right], fringe)
-        return frame_fits(figure, rgba)
+            return verify_key_fringe(figure, rgba, guide_near[top:bottom, left:right], fringe, inset)
+        return frame_fits(figure, rgba, inset)
 
     cut.main(sheet_rgba=cleaned_sheet, splash_rgba=splash, frame_fits=fits, fit_canvas=True,
              advisory_raw=True, pose_writer=writer, standing_roles=standing)
@@ -399,6 +403,8 @@ def main():
     report = json.loads(report_path.read_text())
     if pose_delivery:
         report['pose_delivery'] = pose_delivery
+    if inset:
+        report['art_layout'] = spec['_offlineArtLayout']
     report['alpha'] = {'splash': splash_alpha, 'sheet': sheet_alpha}
     report['outer_guides'] = repair
     report['inner_guide_fringe_pixels'] = inner_fringe

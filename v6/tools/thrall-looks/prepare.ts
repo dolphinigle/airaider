@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSy
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { offlinePrompts, type SplashScene } from '../merc-looks/prompts';
+import { INSET_LAYOUT, layoutTemplate, offlinePrompts, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
 
 const ROWS = [
   ['idle', 'idle-b', 'leisure', 'rest', 'rest-b'],
@@ -42,7 +42,6 @@ type Look = {
 
 const ASSETS = ['spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt', 'template.png'] as const;
 const MANIFEST = 'prepared.json';
-const TEMPLATE = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/t-v76-idle-mag.png', import.meta.url);
 const digest = (value: Buffer | string) => createHash('sha256').update(value).digest('hex');
 const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
 const phrase = (value: string) => value.trim().replace(/[.;]+$/, '');
@@ -103,8 +102,10 @@ function kinSkin(look: Look) {
   return '';
 }
 
-export function render(look: Look) {
-  const spec = specFor(look);
+export function render(look: Look, inset = false) {
+  const spec: OfflinePromptSpec & ReturnType<typeof specFor> = {
+    ...specFor(look), ...(inset ? { _offlineArtLayout: INSET_LAYOUT } : {}),
+  };
   const live = offlinePrompts(spec);
   const cue = restraintInCell(look.restraint);
   const skin = kinSkin(look);
@@ -154,31 +155,32 @@ export function render(look: Look) {
   return { spec, ...prompts };
 }
 
-function retained(id: string, directory: string) {
+function retained(id: string, directory: string, inset: boolean) {
   const path = resolve(directory, MANIFEST);
   if (!existsSync(path)) return false;
   const manifest = JSON.parse(readFileSync(path, 'utf8'));
   if (manifest.id !== id || ASSETS.some(name => digest(readFileSync(resolve(directory, name))) !== manifest.sha256?.[name])) {
     throw new Error(`The saved preparation does not match ${id} in ${directory}`);
   }
+  if (inset && manifest.renderer !== INSET_LAYOUT) throw new Error('Use a fresh work directory for the inset layout');
   console.log(`Existing prepared inputs retained for ${id}`);
   return true;
 }
 
-export function prepare(id: string, look: Look, directory: string) {
+export function prepare(id: string, look: Look, directory: string, inset = false) {
   if (look.origin !== 'new' || look.legacyKey) throw new Error(`Use the preserved source for stock look ${id}`);
   if (existsSync(directory) && readdirSync(directory).length) throw new Error(`Use a fresh version directory for ${id}`);
-  const { spec, splash, sheet } = render(look);
+  const { spec, splash, sheet } = render(look, inset);
   const inputs = {
     'spec.json': json(spec), 'concept.json': json({ id, ...look }),
-    'splash-prompt.txt': splash + '\n', 'sheet-prompt.txt': sheet + '\n', 'template.png': readFileSync(TEMPLATE),
+    'splash-prompt.txt': splash + '\n', 'sheet-prompt.txt': sheet + '\n', 'template.png': readFileSync(layoutTemplate(spec)),
   };
   mkdirSync(dirname(directory), { recursive: true });
   const stage = mkdtempSync(resolve(dirname(directory), '.prepare-'));
   try {
     for (const name of ASSETS) writeFileSync(resolve(stage, name), inputs[name]);
     const manifest = {
-      id, renderer: 'thrall-art-v2',
+      id, renderer: inset ? INSET_LAYOUT : 'thrall-art-v2',
       words: { splash: words(splash), sheet: words(sheet) },
       sha256: Object.fromEntries(ASSETS.map(name => [name, digest(inputs[name])])),
     };
@@ -191,10 +193,12 @@ export function prepare(id: string, look: Look, directory: string) {
 }
 
 function main() {
-  const [, , id, path] = process.argv;
-  if (!id || (!path && id !== '--audit')) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR or --audit');
+  const [, , id, path, option] = process.argv;
+  if (option && option !== '--inset-layout') throw new Error(`Unknown option: ${option}`);
+  const inset = option === '--inset-layout';
+  if (!id || (!path && id !== '--audit')) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR [--inset-layout] or --audit');
   const directory = path && resolve(path);
-  if (directory && retained(id, directory)) return;
+  if (directory && retained(id, directory, inset)) return;
   const looks = JSON.parse(readFileSync(new URL('./looks.json', import.meta.url), 'utf8')) as Record<string, Look>;
   if (id === '--audit') {
     const counts = Object.values(looks).filter(look => look.origin === 'new').map(look => {
@@ -208,7 +212,7 @@ function main() {
   }
   const look = looks[id];
   if (!look) throw new Error(`Unknown look ID: ${id}`);
-  prepare(id, look, directory!);
+  prepare(id, look, directory!, inset);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) main();

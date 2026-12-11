@@ -59,7 +59,18 @@ export type SplashScene = {
 };
 
 export const CONCISE_SHEET_STYLE = 'e0450-concise-sheet-v1';
-export type OfflinePromptSpec = ArtSpec & { _offlineSheetStyle?: typeof CONCISE_SHEET_STYLE };
+export const INSET_LAYOUT = 'inset-layout-v1';
+export type OfflinePromptSpec = ArtSpec & {
+  _offlineSheetStyle?: typeof CONCISE_SHEET_STYLE;
+  _offlineArtLayout?: typeof INSET_LAYOUT;
+};
+
+const INSET_TEMPLATE = fileURLToPath(new URL('./t-inset-mag.png', import.meta.url));
+
+export function layoutTemplate(spec: OfflinePromptSpec): string {
+  return spec._offlineArtLayout === INSET_LAYOUT ? INSET_TEMPLATE
+    : spec._offlineSheetStyle ? ARCHIVED_TEMPLATE : OFFLINE_TEMPLATE;
+}
 
 function conciseSheet(spec: ArtSpec, ink: string): string {
   const pose = spec.poses;
@@ -119,10 +130,11 @@ export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet
   const gear = spriteKitText(kitDescription(spec.gear));
   const motion = kitMotion(primaryKit(spec.gear));
   const carry = motion === 'worn' ? 'wearing' : motion === 'floating' ? 'accompanied by' : 'carrying';
-  const splash = splashPrompt(spec).replace('; carrying empty hands', '; hands empty');
+  const inset = spec._offlineArtLayout === INSET_LAYOUT;
+  const splash = splashPrompt(spec, inset).replace('; carrying empty hands', '; hands empty');
   return {
     splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
-    sheet: sheetPrompt({ ...spec, gear })
+    sheet: sheetPrompt({ ...spec, gear }, inset)
       .replace('; carrying empty hands', '; hands empty')
       .replace(`; carrying ${gear}`, `; ${carry} ${gear}`)
       // The shared sheet formatter turns layout boxes into cells. Preserve actual props.
@@ -151,7 +163,7 @@ export function offlinePrompts(spec: OfflinePromptSpec): { splash: string; sheet
 export function writePrompts(spec: OfflinePromptSpec, dir: string): void {
   const prompts = offlinePrompts(spec);
   mkdirSync(dir, { recursive: true });
-  linkTemplate(resolve(dir, 'template.png'), spec._offlineSheetStyle ? ARCHIVED_TEMPLATE : OFFLINE_TEMPLATE);
+  linkTemplate(resolve(dir, 'template.png'), layoutTemplate(spec));
   for (const [part, prompt] of Object.entries(prompts)) {
     writeFileSync(resolve(dir, `${part}-prompt.txt`), prompt + '\n');
     console.log(`${part}: ${prompt.split(/\s+/u).length} words`);

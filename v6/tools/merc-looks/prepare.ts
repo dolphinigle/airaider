@@ -21,7 +21,7 @@ import { ARCHETYPES } from '../../../v5/src/engine/roster/archetypes';
 import type { PoseArchetype } from '../../../v5/src/unitart/deal';
 import { artRace } from '../../../v5/src/unitart/input';
 import { buildingWorkFor, preservedWork, workForSheet } from './work-poses';
-import { CONCISE_SHEET_STYLE, kitMotion, offlinePrompts, primaryKit, spriteKitText, writePrompts, type OfflinePromptSpec, type SplashScene } from './prompts';
+import { CONCISE_SHEET_STYLE, INSET_LAYOUT, kitMotion, offlinePrompts, primaryKit, spriteKitText, writePrompts, type OfflinePromptSpec, type SplashScene } from './prompts';
 
 type Concept = {
   name: string;
@@ -454,14 +454,18 @@ export function specFor(id: string, look: Concept): ArtSpec {
   return spec;
 }
 
-export function prepareLook(id: string, dir: string, preview = false): void {
+export function prepareLook(id: string, dir: string, preview = false, inset = false): void {
   const look = looks[id];
   if (!look) throw new Error(`Unknown look ID: ${id}`);
   const directory = resolve(dir);
+  if (inset && (preview || look.legacyKey)) throw new Error('The inset layout is for fresh production looks');
   mkdirSync(directory, { recursive: true });
   const prepared = ['template.png', 'spec.json', 'concept.json', 'splash-prompt.txt', 'sheet-prompt.txt']
     .every(file => existsSync(resolve(directory, file)));
   if (prepared) {
+    if (inset && JSON.parse(readFileSync(resolve(directory, 'spec.json'), 'utf8'))._offlineArtLayout !== INSET_LAYOUT) {
+      throw new Error('Use a fresh work directory for the inset layout');
+    }
     console.log('Existing prepared inputs retained for ' + id);
     return;
   }
@@ -470,12 +474,14 @@ export function prepareLook(id: string, dir: string, preview = false): void {
   }
   const spec: OfflineSpec = { ...specFor(id, look), _offlinePoseDelivery: 'webp-q95-v1' };
   if (preview) spec._offlineSheetStyle = CONCISE_SHEET_STYLE;
+  if (inset) spec._offlineArtLayout = INSET_LAYOUT;
   writePrompts(spec, directory);
   writeFileSync(resolve(directory, 'concept.json'), JSON.stringify({ id, ...look }, null, 2) + '\n');
 }
 
 function main() {
-  const [, , command, argument] = process.argv;
+  const [, , command, argument, option] = process.argv;
+  if (option && option !== '--inset-layout') throw new Error(`Unknown option: ${option}`);
   const preview = command === '--preview-concise';
   const id = preview ? argument : command;
   const experiment = new URL('../../../experiments/E-0450-shared-offline-merc-looks-by-race-gender-skill-and-primary-a/', import.meta.url);
@@ -501,8 +507,8 @@ function main() {
     }
     console.log(JSON.stringify({ specs: designs.length, distinctPoses: Object.fromEntries([...unique].map(([slot, poses]) => [slot, poses.size])) }, null, 2));
   } else {
-    if (!id || !dir) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR, --audit, or --preview-concise LOOK_ID');
-    prepareLook(id, dir, preview);
+    if (!id || !dir) throw new Error('Usage: tsx prepare.ts LOOK_ID WORK_DIR [--inset-layout], --audit, or --preview-concise LOOK_ID');
+    prepareLook(id, dir, preview, option === '--inset-layout');
   }
 }
 
