@@ -1,7 +1,7 @@
 // D-1103 point 1388 (amends D-0613 for thralls): a thrall's own greeting and job, quest and thanks lines, one AI call asked as its making
 // is decided (the Pit's make-a-thrall lesson; the conversion as a safety net) and again on a disposition change; the disposition's
 // written pool (E-0496, data/pools/thrall-speech.json) is the text until the reply lands and with the AI off, dealt by hash (no s.rng);
-// a gagged disposition asks nothing; a captive stays silent. Both UIs: the bark event's line (text UI `💬 Name: “line”`), the card line.
+// a gagged disposition is asked too (point 1389); a captive stays silent. Both UIs: the bark event's line (text UI `💬 Name: “line”`), the card line.
 import { describe, expect, it } from 'vitest';
 import { aiRequests, checkReply, greetingOf, mercCardLine, newGame, step, type GameEvent, type GameState, type Merc } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
@@ -115,19 +115,17 @@ describe('D-1103 point 1388: a disposition change, a gagged thrall', () => {
     expect(s.roster.thralls.find(x => x.id === c.id)!.greeting).toBeUndefined();
   });
 
-  it('a gagged disposition asks nothing and speaks its pool\'s muffles; a captive in the pens is never asked for on an edit', () => {
+  it('point 1389: a gagged disposition is asked like the rest, its manner muffles only, and speaks its pool\'s muffles until the reply; a captive in the pens is never asked for on an edit', () => {
     const { s: s0, c } = pit('Gagged defiant');
     let s = lesson(s0, c);
-    expect(thrallReqs(s)).toEqual([]);
+    expect(thrallReqs(s).map(r => r.id)).toEqual([`thrall:${c.id}:Gagged defiant`]);
+    expect(thrallReqs(s)[0]!.manner).toMatch(/muffled/);
     s = week(s);
-    expect(thrallReqs(s)).toEqual([]);
     const th = s.roster.thralls.find(x => x.id === c.id)!;
     expect(THRALL_SPEECH['Gagged defiant/greeting']).toContain(greetingOf(s, th));
     expect(THRALL_SPEECH['Gagged defiant/job']).toContain(barkOf(s, th, 'job'));
-    s = step(s, { t: 'edit', merc: c.id, field: 'disposition', value: 'Defiant' }).state; // ungagged: now asked
-    expect(thrallReqs(s).map(r => r.id)).toEqual([`thrall:${c.id}:Defiant`]);
-    s = step(s, { t: 'edit', merc: c.id, field: 'disposition', value: 'Gagged obedient' }).state; // gagged again: the request goes
-    expect(thrallReqs(s)).toEqual([]);
+    s = step(s, { t: 'edit', merc: c.id, field: 'disposition', value: 'Gagged obedient' }).state; // another gagged one: asked again
+    expect(thrallReqs(s).map(r => r.id)).toEqual([`thrall:${c.id}:Gagged obedient`]);
     const p = pit();
     const e = step(p.s, { t: 'edit', merc: p.c.id, field: 'disposition', value: 'Resigned' }).state;
     expect(thrallReqs(e)).toEqual([]);

@@ -28,7 +28,7 @@ import type {
   AbilityMod, AiRequest, BarkOn, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, GAGGED, playerLine, THRALL_MANNER, thrallSpeechGloss, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, thrallSpeechGloss, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
@@ -376,15 +376,15 @@ export function momentRequest(s: GameState, i: Interaction, fallback: string): v
  * D-1103 point 1388 (amends D-0613 for thralls; the engine choices Claude's): a thrall's own greeting and lines, one call, asked as soon as
  * its making is decided (the Pit's make-a-thrall lesson set, D-1244: it converts that lesson week; the conversion asks again only if no reply
  * landed) and when the player changes its disposition (its own lines were dropped). The disposition's pool (E-0496) deals two examples a
- * moment by hash, and is the text until the reply lands and with the AI off (dialogue's greetingOf, barkOf). A gagged disposition asks
- * nothing: its pool's muffles are its lines (point 1383). One request a unit: an older one (another disposition) goes.
+ * moment by hash, and is the text until the reply lands and with the AI off (dialogue's greetingOf, barkOf). A gagged disposition is
+ * asked like the rest, its manner saying muffles only (point 1389: "dont make exception for gagged thralls"). One request a unit: an older one (another disposition) goes.
  */
 export function thrallRequest(s: GameState, m: Merc): void {
   const d = dispositionOf(m), id = `thrall:${m.id}:${d}`;
   s.ai.requests = s.ai.requests.filter(r => r.kind !== 'thrall' || r.ref !== m.id || r.id === id);
   // a reply landed (an AI line stands), or the player wrote every line: nothing to ask
   const kinds = ['greeting', 'job', 'quest', 'gift'] as const, has = (k: typeof kinds[number]): boolean => (k === 'greeting' ? !!m.greeting : !!m.barks?.[k]?.length);
-  if (!d || GAGGED.has(d) || kinds.some(k => has(k) && !playerLine(m, k)) || kinds.every(k => playerLine(m, k)) || s.ai.requests.some(r => r.id === id)) return;
+  if (!d || kinds.some(k => has(k) && !playerLine(m, k)) || kinds.every(k => playerLine(m, k)) || s.ai.requests.some(r => r.id === id)) return;
   const key = `${s.seed}:${m.id}:${d}`, like = (on: 'greeting' | BarkOn): string[] => dealtThrallLines(key, d, on, 2);
   const speech = THRALL_MANNER[d] ? '' : (m.speech ?? '').split(';')[0]!.trim(), gloss = thrallSpeechGloss(d); // point 1388: a ruled manner stands alone (the cold read found "clipped, sullen" fighting Brainwashed's)
   put(s, {

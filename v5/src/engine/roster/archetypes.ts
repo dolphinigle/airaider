@@ -173,6 +173,9 @@ export const thrallSpeechGloss = (d: string): string => SPEECH_GLOSS[d] ?? '';
 export const THRALL_MANNER: Readonly<Record<string, string>> = {
   Brainwashed: 'Every line is very short and flat, like mind-controlled speech, with unnatural pauses that break a word or a phrase.',
   'Broken will': 'Speaking is hard for them: every line is one to three faint words, the first sound stuttered, trailing off.',
+  // D-1103 point 1389 (the designer: "dont make exception for gagged thralls"): the gagged ones are asked too, told to write only muffles
+  'Gagged defiant': 'They are gagged: every line is only muffled sounds through the gag, angry and protesting (like "Mmph!" or "Mm-mm!"), never a word.',
+  'Gagged obedient': 'They are gagged: every line is only muffled sounds through the gag, soft and agreeable (like "Mm-hm." or "Mmh."), never a word.',
 };
 
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */
