@@ -4,7 +4,7 @@ import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, 
 import { findUnit, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
-import { attackSkill, avatarTitle, isAvatar } from '../roster';
+import { attackSkill, avatarTitle, dealtThrallLine, dispositionOf, isAvatar } from '../roster';
 import { injuryWords, prizeWords } from './foresee';
 import { momentWords } from './moments';
 import { checkChance, checkItem, checker } from './run';
@@ -433,12 +433,14 @@ const CARD: Record<Telling | 'plain', readonly string[]> = {
 };
 
 const tellingOf = (m: Merc): Telling | 'plain' => TELLING.find(t => m.traits.some(x => x.kind === 'personality' && x.name === t)) ?? 'plain';
-/** D-0613 (designer: "just dont have dialogues for captives"): a captive, in a pen or a thrall, has no greeting and no card line. */
+/** D-0613 (designer: "just dont have dialogues for captives"): a captive, in a pen or a thrall, has no greeting and no card line.
+ *  D-1103 point 1388 amends it for thralls: a thrall speaks (its own lines, else its disposition's pool); a captive stays silent. */
 const held = (m: Merc): boolean => !!(m.captive || m.thrall);
 /** D-0594, D-0610: a unit's greeting: the recruit call's, else its stock self-introduction: its first name in its voice (by its most
  *  telling trait), then a hook for its best skill (a fighter's combat skill first). '' for a captive (D-0613). Hashed from the seed
  *  and unit (no rng drawn). Flavor only (D-0467): the skill is the unit's own. */
 export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
+  if (m.thrall && !m.captive) return m.greeting || dealtThrallLine(`${s.seed}:${m.id}:greeting`, dispositionOf(m), 'greeting'); // point 1388
   if (held(m)) return '';
   if (m.greeting) return m.greeting;
   const key = `${s.seed}:${m.id}:greeting`, first = m.name.split(' ')[0] ?? m.name, t = tellingOf(m);
@@ -449,6 +451,7 @@ export function greetingOf(s: Pick<GameState, 'seed'>, m: Merc): string {
 /** D-0598: the card's line to the leader: the first speech example (the recruit call's), else a stock line by its most telling
  *  trait, hashed from the seed and unit. '' for a captive (D-0613). An older merc shows its old first remark. */
 export function mercCardLine(s: Pick<GameState, 'seed' | 'roster'>, m: Merc): string {
+  if (m.thrall && !m.captive) return greetingOf(s, m); // point 1388 (Claude's): a thrall's card says its greeting, as it has no met card
   if (held(m) || isAvatar(m)) return ''; // D-1103 point 914: the avatar's own card has no line (it would talk to itself)
   const t = avatarTitle(s); // D-1103 point 914: the stock lines' "boss" is the avatar's title
   return voiceExamples(m)[0] ?? hashPick(`${s.seed}:${m.id}:card`, CARD[tellingOf(m)]).replace(/\bboss\b/g, t || 'boss').replace(/\bBoss\b/g, t || 'Boss');
@@ -463,15 +466,16 @@ const BARK: Record<keyof typeof OPENER, Record<BarkOn, readonly string[]>> = {
   dry: { job: ['On it.', 'Fine. I\'ll get to it.', 'Right. Where do I start?'], quest: ['Okay. I\'m ready.', 'Let\'s get it done.', 'Right. Let\'s go.'], gift: ['Thanks. That\'s useful.', 'Huh. Thanks.', 'I\'ll put it to use.'] },
 };
 /** D-0625, D-0626: a merc's line for `on`: one of the recruit call's two, else the stock lines, by hash of the unit and week (no rng);
- *  '' for a captive or a thrall (D-0613) */
+ *  '' for a captive (D-0613). Point 1388: a thrall's from its own call's two, else its disposition's pool (a relic and a bed: thanks). */
 export function barkOf(s: Pick<GameState, 'week'>, m: Merc, on: BarkOn): string {
-  if (held(m)) return '';
-  const own = m.barks?.[on]?.filter(Boolean), t = tellingOf(m);
-  return hashPick(`${m.id}:${s.week}:${on}`, own?.length ? own : BARK[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry'][on]);
+  if (m.captive) return '';
+  const own = m.barks?.[on]?.filter(Boolean), t = tellingOf(m), key = `${m.id}:${s.week}:${on}`;
+  if (m.thrall && !own?.length) return dealtThrallLine(key, dispositionOf(m), on);
+  return hashPick(key, own?.length ? own : BARK[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry'][on]);
 }
 /** D-0625, D-0626: the merc says it as the player acts (the Jobs screen, the squad picker, a relic placed); the text UI prints the line.
- *  D-1103 point 1385 (the designer: "thrall voices should play same way as merc"): a thrall barks too, its voice clip only (no text
- *  line until its own lines land: `line` and `text` empty); a captive never does. */
+ *  D-1103 point 1385 (the designer: "thrall voices should play same way as merc"): a thrall barks too, its voice clip and (point 1388) its
+ *  line; a disposition whose pool has none says the clip alone (`line` and `text` empty); a captive never does. */
 export function bark(s: GameState, m: Merc | undefined, on: BarkOn, ev: GameEvent[]): void {
   const line = m ? barkOf(s, m, on) : '';
   if (m && line) ev.push({ t: 'bark', unit: m.id, on, line, text: `${m.name}: “${line}”` });

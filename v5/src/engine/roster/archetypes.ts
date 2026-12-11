@@ -5,8 +5,9 @@ import { P } from '../params';
 import data from '../data/archetypes.json';
 import greetings from '../data/greetings.json';
 import smallTalk from '../data/small-talk.json';
+import thrallSpeech from '../data/pools/thrall-speech.json';
 import { hash, hashPick } from '../util';
-import type { Merc } from '../types';
+import type { BarkOn, Merc } from '../types';
 
 export interface Archetype { name: string; what: string; gender: string; words?: Record<string, string>; clashes: string[]; talk?: string; temperament: string }
 /** A dealt archetype: its name for this unit (the gendered word where it has one), its meaning, the trait whose pool dealt it and how it
@@ -134,6 +135,44 @@ export const SMALL_TALK: Readonly<Record<string, readonly string[]>> = smallTalk
 export const dealtRemark = (key: string, word: string): string => {
   const pool = SMALL_TALK[archetypeName(word) ?? word];
   return pool?.length ? hashPick(`${key}:remark:${word}`, pool) : '';
+};
+
+/**
+ * D-1103 point 1388 (amends D-0613 for thralls; E-0496's pool, the designer's rulings in its brief): what a thrall says to the leader, keyed
+ * "<disposition>/<moment>" (greeting, job, quest, thanks), written once by a lab model (data/pools/thrall-speech.json). The AI-off text and
+ * the thrall call's examples. Dealt by hash, never s.rng. A Patient bed and a relic both say the thanks line (the merc's `gift`).
+ */
+export type ThrallMoment = 'greeting' | 'job' | 'quest' | 'thanks';
+export const THRALL_SPEECH: Readonly<Record<string, readonly string[]>> = thrallSpeech;
+export const thrallMoment = (on: BarkOn | 'greeting'): ThrallMoment => (on === 'gift' ? 'thanks' : on);
+/** One line of the disposition's pool for `on`, by hash of `key` ('' when the key has none). */
+export const dealtThrallLine = (key: string, disposition: string, on: BarkOn | 'greeting'): string => {
+  const pool = THRALL_SPEECH[`${disposition}/${thrallMoment(on)}`];
+  return pool?.length ? hashPick(key, pool) : '';
+};
+/** `n` different lines of the disposition's pool for `on`, by hash of `key`: the thrall call's examples. */
+export const dealtThrallLines = (key: string, disposition: string, on: BarkOn | 'greeting', n: number): string[] => {
+  const left = [...(THRALL_SPEECH[`${disposition}/${thrallMoment(on)}`] ?? [])], out: string[] = [];
+  for (let i = 0; out.length < n && left.length; i++) out.push(left.splice(hash(`${key}:${on}:${i}`) % left.length, 1)[0]!);
+  return out;
+};
+/** Point 1388 (Claude's): a disposition's words for the thrall call: the captivity gloss (point 1383) as feeling only, its looks and
+ *  restraints left out (a zero-context reader took "the eyes a little glazed" as a cue for stage directions; the art decides restraints,
+ *  E-0496's brief); the 20 thrall-table temperaments go by their name alone, Masochistic with its gloss. */
+const SPEECH_GLOSS: Readonly<Record<string, string>> = {
+  'Broken will': 'hollow and quiet, no fight left in them', 'Perfectly trained': 'drilled and precise, proud of flawless service',
+  'Content in slavery': 'at ease and well fed, happy with this life and not wanting to leave', Longing: 'quietly sad, missing home and freedom',
+  Brainwashed: 'calm and glad to serve without knowing why', Willing: 'chose this life for themself, calm and glad to be told what to do',
+  'Blind loyalty': 'utterly loyal to the leader, eager to please', Violent: 'volatile and violent, ready to lash out without warning',
+  Masochistic: 'glad of the hard work and proud to serve',
+};
+export const thrallSpeechGloss = (d: string): string => SPEECH_GLOSS[d] ?? '';
+/** Point 1388: the two dispositions whose manner the designer ruled, as one plain sentence for the thrall call (the pool's lines show it too).
+ *  Brainwashed: "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing."
+ *  Broken will: "broken will is incorrect. they should be like few words, words are hard. E.g., Y-yes... \"W-work...\"" */
+export const THRALL_MANNER: Readonly<Record<string, string>> = {
+  Brainwashed: 'Every line is very short and flat, like mind-controlled speech, with unnatural pauses that break a word or a phrase.',
+  'Broken will': 'Speaking is hard for them: every line is one to three faint words, the first sound stuttered, trailing off.',
 };
 
 /** D-0619: the Persona with the AI off: the first dealt archetype's name, capitalised ('' with no deal). */

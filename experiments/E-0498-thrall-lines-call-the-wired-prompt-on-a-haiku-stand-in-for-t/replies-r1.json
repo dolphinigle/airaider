@@ -1,0 +1,344 @@
+[
+ {
+  "disposition": "Defiant",
+  "chars": 1419,
+  "like": {
+   "greeting": [
+    "Come to gawk at your thrall?",
+    "Being yours is the worst thing that's ever happened to me."
+   ],
+   "job": [
+    "One of these days, you'll be the one scrubbing.",
+    "Fine. But I'm not going to enjoy it."
+   ],
+   "quest": [
+    "Ha! You do need me.",
+    "You're taking me? Good. I was going crazy in there."
+   ],
+   "gift": [
+    "I owe you one. Ugh, I hate that.",
+    "I didn't ask for your help."
+   ]
+  },
+  "reply": {
+   "greeting": "Come to see your property, master? Look your fill.",
+   "lines": {
+    "job": [
+     "Fine. Work me, master. Don't expect a smile.",
+     "Hand me the task. I'll do it sour."
+    ],
+    "quest": [
+     "Ha! So you need me, master. Figures.",
+     "Take me out of this cell, then. Gladly."
+    ],
+    "gift": [
+     "Don't think this buys my loyalty, master.",
+     "I'll take it. I won't say thanks."
+    ]
+   }
+  },
+  "kept": {
+   "greeting": "Come to see your property, master? Look your fill.",
+   "lines": {
+    "job": [
+     "Fine. Work me, master. Don't expect a smile.",
+     "Hand me the task. I'll do it sour."
+    ],
+    "quest": [
+     "Ha! So you need me, master. Figures.",
+     "Take me out of this cell, then. Gladly."
+    ],
+    "gift": [
+     "Don't think this buys my loyalty, master.",
+     "I'll take it. I won't say thanks."
+    ]
+   }
+  },
+  "bad": []
+ },
+ {
+  "disposition": "Brainwashed",
+  "chars": 1415,
+  "like": {
+   "greeting": [
+    "Mas...ter.",
+    "Wel...come."
+   ],
+   "job": [
+    "As you. Say.",
+    "At once. Mas...ter."
+   ],
+   "quest": [
+    "March...ing.",
+    "I may die. That is fine."
+   ],
+   "gift": [
+    "Hap...py. Very happy.",
+    "I love. Being yours."
+   ]
+  },
+  "reply": {
+   "greeting": "Mas...ter. Wel...come. Here. I wait.",
+   "lines": {
+    "job": [
+     "Yes. I do. As you say.",
+     "Work. I will. Mas...ter."
+    ],
+    "quest": [
+     "Go...ing. I walk be...hind you.",
+     "Blood may spill. I am yours."
+    ],
+    "gift": [
+     "Thank...you. Mas...ter. So kind.",
+     "I keep it. Close. Good."
+    ]
+   }
+  },
+  "kept": {
+   "greeting": "Mas...ter. Wel...come. Here. I wait.",
+   "lines": {
+    "job": [
+     "Yes. I do. As you say.",
+     "Work. I will. Mas...ter."
+    ],
+    "quest": [
+     "Go...ing. I walk be...hind you.",
+     "Blood may spill. I am yours."
+    ],
+    "gift": [
+     "Thank...you. Mas...ter. So kind.",
+     "I keep it. Close. Good."
+    ]
+   }
+  },
+  "bad": []
+ },
+ {
+  "disposition": "Broken will",
+  "chars": 1382,
+  "like": {
+   "greeting": [
+    "I-I'm awake...",
+    "Y-your thrall..."
+   ],
+   "job": [
+    "G-going now...",
+    "F-for you..."
+   ],
+   "quest": [
+    "I-I'll follow...",
+    "M-me...?"
+   ],
+   "gift": [
+    "N-no tricks...?",
+    "G-grateful..."
+   ]
+  },
+  "reply": {
+   "greeting": "\"I-I'm here... master.\"",
+   "lines": {
+    "job": [
+     "Y-yes... master.",
+     "A-as you say..."
+    ],
+    "quest": [
+     "I-I'll come... master.",
+     "W-where you lead..."
+    ],
+    "gift": [
+     "W-why... for me?",
+     "T-thank you... master."
+    ]
+   }
+  },
+  "kept": {
+   "greeting": "I-I'm here... master.",
+   "lines": {
+    "job": [
+     "Y-yes... master.",
+     "A-as you say..."
+    ],
+    "quest": [
+     "I-I'll come... master.",
+     "W-where you lead..."
+    ],
+    "gift": [
+     "W-why... for me?",
+     "T-thank you... master."
+    ]
+   }
+  },
+  "bad": []
+ },
+ {
+  "disposition": "Content in slavery",
+  "chars": 1550,
+  "like": {
+   "greeting": [
+    "I just ate. Life's pretty good down here.",
+    "Some folks would hate being locked up. I sleep great."
+   ],
+   "job": [
+    "Sure thing. I'll have it done by supper.",
+    "I'll whistle while I'm at it, if that's all right."
+   ],
+   "quest": [
+    "Out past the walls? All right, if I'm with you.",
+    "I'll get my boots. They've hardly been used lately."
+   ],
+   "gift": [
+    "I'm lucky I ended up yours.",
+    "You didn't have to do that for a thrall."
+   ]
+  },
+  "reply": {
+   "greeting": "Just ate, master. Life's pretty easy down here.",
+   "lines": {
+    "job": [
+     "Yes, master. Supper will find it finished.",
+     "I'll hum while I work, if that's fine."
+    ],
+    "quest": [
+     "Past the walls? Fine, if you're along, master.",
+     "Let me get my boots. Hardly worn lately."
+    ],
+    "gift": [
+     "Lucky the fates put me in your keeping.",
+     "Kind of you, master, to think of me."
+    ]
+   }
+  },
+  "kept": {
+   "greeting": "Just ate, master. Life's pretty easy down here.",
+   "lines": {
+    "job": [
+     "Yes, master. Supper will find it finished.",
+     "I'll hum while I work, if that's fine."
+    ],
+    "quest": [
+     "Past the walls? Fine, if you're along, master.",
+     "Let me get my boots. Hardly worn lately."
+    ],
+    "gift": [
+     "Lucky the fates put me in your keeping.",
+     "Kind of you, master, to think of me."
+    ]
+   }
+  },
+  "bad": []
+ },
+ {
+  "disposition": "Menacing",
+  "chars": 1440,
+  "like": {
+   "greeting": [
+    "Good day to you. I'm being very good today.",
+    "I heard shouting earlier. Was anyone bleeding?"
+   ],
+   "job": [
+    "I'll do it, but I won't forget being ordered.",
+    "As you say, master."
+   ],
+   "quest": [
+    "If I bleed, that's fine. I like that part too.",
+    "Oh, thank you. I've been so bored."
+   ],
+   "gift": [
+    "Thank you, master. I won't forget this.",
+    "I still don't like being owned. But thank you."
+   ]
+  },
+  "reply": {
+   "greeting": "Master. Back again. Keep your hands where I can see them.",
+   "lines": {
+    "job": [
+     "I'll do it, master. Every order gets remembered.",
+     "Set me to it. I never forget orders."
+    ],
+    "quest": [
+     "Take me along. I'll bleed for you, master.",
+     "Bring me out. I've been caged too long."
+    ],
+    "gift": [
+     "I'll remember this, master. I won't forget it.",
+     "I still hate chains. But I'll take this."
+    ]
+   }
+  },
+  "kept": {
+   "greeting": "Master. Back again. Keep your hands where I can see them.",
+   "lines": {
+    "job": [
+     "I'll do it, master. Every order gets remembered.",
+     "Set me to it. I never forget orders."
+    ],
+    "quest": [
+     "Take me along. I'll bleed for you, master.",
+     "Bring me out. I've been caged too long."
+    ],
+    "gift": [
+     "I'll remember this, master. I won't forget it.",
+     "I still hate chains. But I'll take this."
+    ]
+   }
+  },
+  "bad": []
+ },
+ {
+  "disposition": "Shy",
+  "chars": 1454,
+  "like": {
+   "greeting": [
+    "Um... good morning. If it is morning.",
+    "I heard your steps and fixed my hair. Don't look."
+   ],
+   "job": [
+    "Okay. Will anyone be watching me?",
+    "I hope I don't drop anything while you're looking."
+   ],
+   "quest": [
+    "If I'm going, I'll try not to get in the way.",
+    "Will I have to sleep next to strangers?"
+   ],
+   "gift": [
+    "Oh... thank you. I don't know where to look.",
+    "I wish I could say it louder. Thank you."
+   ]
+  },
+  "reply": {
+   "greeting": "Um... master. I heard your steps. Hello.",
+   "lines": {
+    "job": [
+     "Yes, master. I'll do it. Don't watch me.",
+     "I'll be careful. My hands might shake, sorry."
+    ],
+    "quest": [
+     "If you want me along, I'll go, master.",
+     "I'll stay out of the way, master. Sorry."
+    ],
+    "gift": [
+     "Oh... for me? Thank you, master. Truly.",
+     "Thank you, master. I'm... I don't know."
+    ]
+   }
+  },
+  "kept": {
+   "greeting": "Um... master. I heard your steps. Hello.",
+   "lines": {
+    "job": [
+     "Yes, master. I'll do it. Don't watch me.",
+     "I'll be careful. My hands might shake, sorry."
+    ],
+    "quest": [
+     "If you want me along, I'll go, master.",
+     "I'll stay out of the way, master. Sorry."
+    ],
+    "gift": [
+     "Oh... for me? Thank you, master. Truly.",
+     "Thank you, master. I'm... I don't know."
+    ]
+   }
+  },
+  "bad": []
+ }
+]

@@ -26,7 +26,7 @@ import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenth
 import { modFits } from '../fight/abilities';
 import { drawKind, marketPrice, newRelic, relicLine } from './relics';
 import { outsideValue, valueStar } from './value';
-import { backstoryLine, recruitRequest, starText, ticketLine, ticketPrefix } from '../text';
+import { backstoryLine, becomingThrall, recruitRequest, starText, thrallRequest, ticketLine, ticketPrefix } from '../text';
 import { dealName } from '../names';
 import { STRENGTH_WORD, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
@@ -43,7 +43,7 @@ export * from './archetypes';
 export * from './value';
 export * from './body';
 import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit, applyLookWritten } from './body';
-import { fallbackPersona, unitArchetypes } from './archetypes';
+import { dispositionOf, fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
 import { injuryFee, injuryLabel, injuryStarText, injuryTenths, landInjury } from './injury';
@@ -1341,7 +1341,15 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       const m = rosterUnit(s, cmd.merc);
       return m ? editEpithet(s, m, cmd, ev) : err(ev, 'No such unit.');
     }
-    case 'edit': { const m = rosterUnit(s, cmd.merc); return m ? applyEdit(m, cmd.field, cmd.value, ev) : err(ev, 'No such unit.'); }
+    case 'edit': {
+      const m = rosterUnit(s, cmd.merc);
+      if (!m) return err(ev, 'No such unit.');
+      const was = cmd.field === 'disposition' ? dispositionOf(m) : '';
+      applyEdit(m, cmd.field, cmd.value, ev);
+      // D-1103 point 1388: a new disposition drops the thrall's own lines (its new pool speaks meanwhile) and asks for new ones
+      if (was && dispositionOf(m) !== was) { delete m.greeting; delete m.barks; if (becomingThrall(s, m)) thrallRequest(s, m); else s.ai.requests = s.ai.requests.filter(r => r.kind !== 'thrall' || r.ref !== m.id); }
+      return;
+    }
     case 'artDrawn': return applyArtDrawn(rosterUnit(s, cmd.merc), cmd.look, cmd.art, ev);
     case 'artKeep': return applyArtKeep(rosterUnit(s, cmd.merc), cmd.keep, ev);
     case 'lookWritten': return applyLookWritten(rosterUnit(s, cmd.merc), cmd.edits, ev); // D-1103 point 1083

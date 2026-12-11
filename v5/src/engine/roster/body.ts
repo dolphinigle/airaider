@@ -171,7 +171,7 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
     }
     case 'speech': case 'persona': case 'greeting': {
       if (v.length > SAY_MAX) return err(ev, `At most ${SAY_MAX} letters.`);
-      if (field === 'greeting' && (m.thrall || m.captive)) return err(ev, 'A thrall or a captive greets no one.');
+      if (field === 'greeting' && (m.thrall || m.captive)) return err(ev, m.thrall ? 'A thrall\'s greeting comes with its disposition: change the disposition for new lines.' : 'A captive greets no one.'); // D-1103 point 1388
       if (v) m[field] = v; else delete m[field];
       const word = field === 'speech' ? 'way of speaking' : field;
       return info(ev, v ? `${m.name}'s ${word} saved.` : `${m.name}'s ${word} cleared${field === 'greeting' ? ': the stock greeting' : ''}.`);
@@ -184,7 +184,7 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       return info(ev, `${m.name} speaks in the ${name} voice.`);
     }
     case 'barkJob': case 'barkQuest': case 'barkGift': { // one line each; empty: the stock lines
-      if (m.thrall || m.captive) return err(ev, 'A thrall or a captive has no such lines.');
+      if (m.thrall || m.captive) return err(ev, m.thrall ? 'A thrall\'s lines come with its disposition: change the disposition for new lines.' : 'A captive has no such lines.'); // D-1103 point 1388
       const on = BARK_OF[field]!, xs = sayLines(v);
       if (xs.length > SAY_LINES || xs.some(x => x.length > SAY_MAX)) return err(ev, `At most ${SAY_LINES} lines, each at most ${SAY_MAX} letters.`);
       const b = { ...(m.barks ?? {}) };

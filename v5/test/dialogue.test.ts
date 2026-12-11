@@ -167,7 +167,8 @@ describe('D-0358 sparse dialogue', () => {
     const c = { ...m, captive: true, traits: m.traits.filter(t => t.kind !== 'personality') };
     expect(greetingOf(a, c)).toBe('');                            // D-0613: a captive has no dialogue
     expect(mercCardLine(a, c)).toBe('');
-    expect(mercCardLine(a, { ...m, thrall: true })).toBe('');
+    expect(mercCardLine(a, { ...m, thrall: true })).toBe(greetingOf(a, { ...m, thrall: true })); // D-1103 point 1388: a thrall's card says its greeting
+    expect(greetingOf(a, { ...m, thrall: true })).not.toBe('');
   });
 
   it('D-1191: nothing is asked at plan time; departure asks the before and after lines, one call for both', () => {
@@ -413,13 +414,18 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
   });
 });
 
-describe('D-1103 point 1385: a thrall barks like a merc, its voice alone', () => {
-  it('a thrall says a voice-only bark (no line, no text line); a captive says nothing', () => {
-    const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!, ev: GameEvent[] = [];
-    bark(s, { ...m, thrall: true }, 'job', ev);
+describe('D-1103 point 1385: a thrall barks like a merc (point 1388: with its line)', () => {
+  it('a thrall says its line (its disposition\'s pool until its own land); with no pool line, the voice alone; a captive says nothing', () => {
+    const s = newGame({ seed: 9 }), m = s.roster.mercs[0]!, ev: GameEvent[] = [], t = { ...m, thrall: true };
+    bark(s, t, 'job', ev);
     bark(s, { ...m, captive: true }, 'quest', ev);
-    expect(ev).toEqual([{ t: 'bark', unit: m.id, on: 'job', line: '', text: '' }]);
-    expect(eventLine(ev[0]!)).toBe('');
+    const line = barkOf(s, t, 'job');
+    expect(line).not.toBe('');
+    expect(ev).toEqual([{ t: 'bark', unit: m.id, on: 'job', line, text: `${m.name}: “${line}”` }]);
+    const none: GameEvent[] = [];
+    bark(s, { ...t, disposition: 'No such disposition' }, 'job', none);
+    expect(none).toEqual([{ t: 'bark', unit: m.id, on: 'job', line: '', text: '' }]);
+    expect(eventLine(none[0]!)).toBe('');
   });
 });
 

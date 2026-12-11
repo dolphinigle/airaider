@@ -26,6 +26,7 @@ import { ALL_SKILLS, JOBS, type SkillName } from '../data';
 import type { BaseCommand, Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
 import { CONVERT_ING, OBEDIENCE, baseLevel, convertForecast, convertProgress, convertShort, convertText, convertTrainer, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
 import { manpowerWarn } from './manpower';
+import { thrallRequest } from '../text';
 import { err, findUnit, idNum, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
 import { activeNodes, activeSlots, jobsOf } from './rules';
@@ -407,6 +408,7 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
     s.base.lessons = [...s.base.lessons.filter(l => l.building !== PIT),
       { building: PIT, student: student.id, trainer: trainer.id, skill: f.skill, target: 0, convert: cmd.convert, progress: prev?.progress ?? 0, weeks: prev?.weeks ?? 0 }];
     back();
+    if (cmd.convert === 'thrall') thrallRequest(s, student); // D-1103 point 1388: its lines asked as its making is decided (preload, D-0720)
     return info(ev, `${trainer.name} will ${cmd.convert === 'thrall' ? `make ${student.name} a thrall when the lesson week runs (works ${f.skill})` : `win ${student.name} over as a merc (${convertText(f)}, works ${f.skill})`}.`);
   }
   if (!learnable(student, cmd.building).includes(cmd.skill)) return err(ev, `${student.name} cannot learn ${cmd.skill} here.`);

@@ -24,6 +24,7 @@ import { relicPrompt } from './prompts/relic';
 import { themePrompt } from './prompts/theme';
 import { reportPrompt } from './prompts/report';
 import { momentPrompt } from './prompts/moment';
+import { thrallPrompt } from './prompts/thrall';
 import { aiFacing, fromAi } from './prompts/common';
 
 export type { AiCallRecord, AiOptions, AiPrompt, AiReply, Transport, Provider } from './types';
@@ -70,6 +71,7 @@ function built(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
     case 'theme': return themePrompt(req);
     case 'report': return reportPrompt(req);
     case 'moment': return momentPrompt(req);
+    case 'thrall': return thrallPrompt(req);
   }
 }
 

@@ -16,7 +16,7 @@ import { RELIC_MOD } from '../data/relicMods';
 
 export {
   abilitiesRequest, ruleWords, aiRequests, applyAiText, auditAi, checkReply, line, relicRequest, modLabel, NAME, pruneAi,
-  QUARTERS_TIERS, quartersKey, questDeal, quirkSpeech, recruitRequest, reportRequest, runAfterRequest, runRequest, starWord, styleDeal, themeRequest,
+  QUARTERS_TIERS, quartersKey, questDeal, quirkSpeech, recruitRequest, reportRequest, runAfterRequest, runRequest, starWord, styleDeal, themeRequest, thrallRequest, becomingThrall,
 } from './ai';
 export { ATOMS, STUFF, hashDeal } from './atoms';
 

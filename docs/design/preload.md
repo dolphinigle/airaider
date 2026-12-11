@@ -71,6 +71,10 @@ A ticket with no hidden recruit (an older save) is rolled at the reveal from the
 - The twists the AI chooses between are not equal in threat (Swarm x1.18 foe strength, Single target x0.95): a balance point for the enemy redesign.
 - Materials and building themes keep their per-item calls at the moment the item is made.
 
+## A thrall's lines (D-1103 point 1388, built)
+
+A thrall's own greeting and lines (the thrall call) are asked when its making is decided: the Pit's make-a-thrall lesson set in the plan phase (D-1244: it converts when that lesson week runs), so the reply lands on the captive before it is a thrall; the conversion asks again only if none landed. Until then, and with the AI off, its disposition's pool speaks (dealt by hash), so nothing shown waits on the call; a reply is text only. A disposition change drops the own lines at once and asks again.
+
 ## The Forge's relic (D-0802, built)
 
 The Forge makes its relic inside the week's resolution (loop.md step 3c), so it runs on the foresee copy at the End week click and on the real week alike, from its own random stream (seeded by the seed and the week), and both make the same relic with the same id: the prepared week's key is untouched. With a squad out, the copy's relic and its AI call (name and line) are asked at the click: the call joins the real request list and `roster.forgeAhead` holds the relic's id and text; an answer that lands before the real week resolves writes into it, and the real relic takes that text (no second call). An answer after the real relic exists writes its name and line only. With no squad out the real week resolves at the click itself, so the call is asked then.

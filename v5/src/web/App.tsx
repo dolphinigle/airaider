@@ -294,7 +294,7 @@ export function App() {
         {trayOn && !lastOn && <Tray s={game} cs={cs} />}{/* D-1103 point 1312: last week's report is laid out as in the report phase (no tray) */}
       </main>
       <ToastLayer />
-      {barkPop && (() => { const m = game.roster.mercs.find(x => x.id === barkPop.unit); return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
+      {barkPop && (() => { const m = [...game.roster.mercs, ...game.roster.thralls].find(x => x.id === barkPop.unit); /* D-1103 point 1388: a thrall says its line too */ return m ? <div className="barkpop" key={barkPop.n}><SpeechBubble m={m} line={barkPop.line} testid="bark" voice={null} /></div> : null; })()}
       {pull && <PullScreen s={game} events={pull} onClose={closePull} />}
       {!showRun && !pull && <BoxReveals s={game} />}{/* D-1099: each lootbox opened this week, revealed once */}
       {!showRun && !pull && <StandingUp s={game} />}{/* D-1103 point 1185: a new standing's celebration, once */}

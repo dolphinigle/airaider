@@ -1,0 +1,67 @@
+=== system
+You write text for a fantasy mercenary game. Plain, concrete words. The game shows every number, so your text has none, in digits or in words.
+
+=== user
+A thrall is a captive owned by the leader of a mercenary company: kept in a cell at the fort, put to work there, sometimes taken along on quests.
+This thrall's disposition: Defiant. They talk clipped, sullen.
+They know they are a thrall and speak from that place: they do as they are told, in the mood their disposition gives them. Most lines use no name or title for the leader; one now and then says "master".
+Write what they say to the leader, in plain, straight words:
+greeting: one line for when the leader comes to see them, up to twelve words.
+lines.job: two lines for being put to work, that suit every kind of work, up to eight words each.
+lines.quest: two lines for being picked to go on a quest with the squad, up to eight words each.
+lines.gift: two lines for a kindness from the leader, up to eight words each; the same lines serve a sickbed while hurt and a gift to keep, so they name neither.
+Other thralls of this disposition said these. Take their manner only, in new words:
+- greeting: "Come to gawk at your thrall?" "Being yours is the worst thing that's ever happened to me."
+- job: "One of these days, you'll be the one scrubbing." "Fine. But I'm not going to enjoy it."
+- quest: "Ha! You do need me." "You're taking me? Good. I was going crazy in there."
+- gift: "I owe you one. Ugh, I hate that." "I didn't ask for your help."
+
+=== schema
+{
+ "type": "object",
+ "additionalProperties": false,
+ "required": [
+  "greeting",
+  "lines"
+ ],
+ "properties": {
+  "greeting": {
+   "type": "string"
+  },
+  "lines": {
+   "type": "object",
+   "additionalProperties": false,
+   "required": [
+    "job",
+    "quest",
+    "gift"
+   ],
+   "properties": {
+    "job": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "quest": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    },
+    "gift": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     },
+     "minItems": 2,
+     "maxItems": 2
+    }
+   }
+  }
+ }
+}

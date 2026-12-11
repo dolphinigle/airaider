@@ -3,7 +3,7 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment';
+export type AiKind = 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment' | 'thrall';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
@@ -103,9 +103,23 @@ export interface MomentReq extends ReqBase {
   pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string; leader?: string; epithet?: string }[]; // D-1103 point 914: `leader`, the avatar's title; point 1284: `epithet`, the displayed one
 }
 
+/**
+ * D-1103 point 1388 (amends D-0613 for thralls; Claude's engine choices): a thrall's own lines, asked once its making is decided (the
+ * Training Pit's make-a-thrall lesson set, a safety net at the conversion) and again when the player changes its disposition: its greeting
+ * and two lines each for a job, a quest and a kindness (`gift`, said for a relic and a Patient bed). The id carries the disposition, so a
+ * reply for an old one finds nothing. Never asked for a gagged disposition (its pool's muffles stand).
+ */
+export interface ThrallReq extends ReqBase {
+  kind: 'thrall';
+  disposition: string; gloss: string;           // the disposition (roster's TEMPERAMENTS) and its plain gloss ('' for a thrall-table temperament)
+  manner?: string;                               // the designer's ruled manner (Brainwashed, Broken will), one sentence
+  speech?: string;                               // the unit's own tone words (its recruit call's `speech`, the quirk left off)
+  like: { greeting: string[]; job: string[]; quest: string[]; gift: string[] }; // dealt by hash from the disposition's pool (thrall-speech.json)
+}
+
 export interface EpithetNaming { unit: string; milestone: string; name: string; feat: string; detail: string }
 
-export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq;
+export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq | ThrallReq;
 
 export interface AiState { requests: AiRequest[] }
 

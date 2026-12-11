@@ -25,10 +25,10 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
+  AbilityMod, AiRequest, BarkOn, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dispositionOf, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, GAGGED, THRALL_MANNER, thrallSpeechGloss, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
@@ -372,6 +372,28 @@ export function momentRequest(s: GameState, i: Interaction, fallback: string): v
   put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: places ? 'at the fort' : momentPlace(i), ...(places ? { places } : {}), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
 }
 
+/**
+ * D-1103 point 1388 (amends D-0613 for thralls; the engine choices Claude's): a thrall's own greeting and lines, one call, asked as soon as
+ * its making is decided (the Pit's make-a-thrall lesson set, D-1244: it converts that lesson week; the conversion asks again only if no reply
+ * landed) and when the player changes its disposition (its own lines were dropped). The disposition's pool (E-0496) deals two examples a
+ * moment by hash, and is the text until the reply lands and with the AI off (dialogue's greetingOf, barkOf). A gagged disposition asks
+ * nothing: its pool's muffles are its lines (point 1383). One request a unit: an older one (another disposition) goes.
+ */
+export function thrallRequest(s: GameState, m: Merc): void {
+  const d = dispositionOf(m), id = `thrall:${m.id}:${d}`;
+  s.ai.requests = s.ai.requests.filter(r => r.kind !== 'thrall' || r.ref !== m.id || r.id === id);
+  if (!d || GAGGED.has(d) || m.greeting || m.barks || s.ai.requests.some(r => r.id === id)) return;
+  const key = `${s.seed}:${m.id}:${d}`, like = (on: 'greeting' | BarkOn): string[] => dealtThrallLines(key, d, on, 2);
+  const speech = THRALL_MANNER[d] ? '' : (m.speech ?? '').split(';')[0]!.trim(), gloss = thrallSpeechGloss(d); // point 1388: a ruled manner stands alone (the cold read found "clipped, sullen" fighting Brainwashed's)
+  put(s, {
+    id, kind: 'thrall', ref: m.id, week: s.week + 1, disposition: d, gloss, ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}), ...(speech ? { speech } : {}),
+    like: { greeting: like('greeting'), job: like('job'), quest: like('quest'), gift: like('gift') },
+    fallback: { greeting: dealtThrallLine(`${s.seed}:${m.id}:greeting`, d, 'greeting'), lines: Object.fromEntries((['job', 'quest', 'gift'] as const).map(on => [on, [dealtThrallLine(`${m.id}:${s.week}:${on}`, d, on)]])) },
+  });
+}
+/** Point 1388: a unit whose thrall lines are wanted: a thrall, or a captive in the Pit's make-a-thrall lesson. */
+export const becomingThrall = (s: GameState, m: Merc): boolean => m.thrall || (!!m.captive && (s.base.lessons ?? []).some(l => l.student === m.id && l.convert === 'thrall'));
+
 // ------------------------------------------------------------ checking a reply against its request (request-only, pure)
 
 /** a clean line or null: a string within length, no digit (the engine prints every number), no markup; `m`: must hold {m} */
@@ -546,6 +568,16 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
         f(`n${i + 1}`, text ? { text, ...(face ? { face } : {}) } : null);
       });
       break;
+    case 'thrall': { // point 1388: the greeting one or two short sentences; two short lines a moment, a moment with none keeps the pool
+      if ('greeting' in out) f('greeting', greetingUtterance(unlabel(out.greeting)));
+      const o = obj(out.lines), kept: Record<string, string[]> = {};
+      for (const k of ['job', 'quest', 'gift']) {
+        const xs = (Array.isArray(o[k]) ? o[k] as unknown[] : []).map(x => shortUtterance(unlabel(x))).filter((x): x is string => !!x).slice(0, 2);
+        if (xs.length) kept[k] = xs; else bad.push(`lines.${k}`);
+      }
+      if (Object.keys(kept).length) ok.lines = kept;
+      break;
+    }
     case 'moment': { f('line', line(out.line, 160, { min: 10 })); const w = req.places ? pickOne(out.where, req.places) : null; if (w) f('where', w); break; } // D-1127: one plain sentence; point 1297: its place
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
@@ -589,7 +621,17 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
     case 'theme': return applyTheme(s, req, ok, ev);
     case 'report': return applyReport(s, req, ok);
     case 'moment': return applyMoment(s, req, ok);
+    case 'thrall': return applyThrall(s, req, ok, ev);
   }
+}
+
+/** Point 1388: a thrall's own lines land while its disposition is still the one they were written for (the pool stands for what failed). */
+function applyThrall(s: GameState, req: Req<'thrall'>, ok: Record<string, unknown>, ev: GameEvent[]): void {
+  const m = anyUnit(s, req.ref);
+  if (!m || dispositionOf(m) !== req.disposition) return;
+  if (typeof ok.greeting === 'string') m.greeting = ok.greeting;
+  if (ok.lines) m.barks = ok.lines as Merc['barks'];
+  if (m.thrall && m.greeting) say(ev, `${m.name}: “${m.greeting}”`);
 }
 
 /** D-1127: the moment's line lands on its paper item and its memory (the week it was picked). */
@@ -782,5 +824,6 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'theme': return s.base.buildings[r.building]?.theme?.text === r.theme;
     case 'report': return s.report?.week === Number(r.ref) || r.speakers.some(x => !!paperHead(s, x)); // D-1187: or a paper headline it writes for
     case 'moment': return !!s.events?.log?.some(x => x.id === 'moment' && x.week === Number(r.ref));
+    case 'thrall': { const u = anyUnit(s, r.ref); return !!u && dispositionOf(u) === r.disposition && becomingThrall(s, u); } // point 1388
   }
 }

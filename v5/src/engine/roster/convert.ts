@@ -19,7 +19,7 @@
 import { P } from '../params';
 import type { Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
 import { err, findUnit, idNum, round1, tally } from '../util';
-import { starText } from '../text';
+import { starText, thrallRequest } from '../text';
 import { dropLessons, evictUnit, freeCells, freeRooms, houseUnit, lessonsOf, manpowerWarn, trainerOutput, trainersOf } from '../base';
 import { baseLevel, convertSkill, maxHp, topLevel, unitStar } from './index';
 import { PIT, findCaptive, freePens } from './captives';
@@ -146,6 +146,8 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   Object.assign(c, { thrall, level: topLevel(c), morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
   c.hp = maxHp(c);
   if (thrall && !c.disposition && dispositionOf(c)) c.disposition = dispositionOf(c); // D-1103 point 1141: its disposition, stored as it becomes a thrall
+  if (thrall) thrallRequest(s, c); // point 1388: asked at the lesson; again here only if no reply landed (none waits for a gagged one)
+  else { delete c.greeting; delete c.barks; } // point 1388: a won-over merc drops lines it spoke as a thrall (a captive has no other)
   (thrall ? ro.thralls : ro.mercs).push(c);
   houseUnit(s, c.id, thrall);
   tally(s, thrall ? 'enthrall' : 'winOver');

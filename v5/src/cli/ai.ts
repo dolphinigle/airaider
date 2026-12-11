@@ -6,7 +6,7 @@ import { resolve } from 'node:path';
 import { aiRequests, newGame, step } from '../engine/index';
 import type { AiRequest, GameEvent, GameState, Lean } from '../engine/types';
 import { newMerc, newRelic } from '../engine/roster';
-import { abilitiesRequest, recruitRequest } from '../engine/text';
+import { abilitiesRequest, recruitRequest, thrallRequest } from '../engine/text';
 import { newsWords, speakerTone, thrallWords } from '../engine/text/ai';
 import { CALENDAR_EVENTS } from '../engine/events/data';
 import { AI_MODES, promptFor, settle, type AiMode, type AiOptions } from '../ai/index';
@@ -86,6 +86,16 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   y.ai.requests = [];
   recruitRequest(y, c, false);
   const capReq = y.ai.requests.find(r => r.kind === 'recruit');
+  // D-1103 point 1388: that captive made a thrall (Defiant), its own lines asked; and a Brainwashed one, the designer's manner line on it
+  const thrallOf = (d: string): AiRequest | undefined => {
+    const z = clone(y), t = z.roster.met.find(u => u.id === c.id)!;
+    Object.assign(t, { thrall: true, disposition: d, speech: 'clipped, sullen' });
+    delete t.captive;
+    z.ai.requests = [];
+    thrallRequest(z, t);
+    return z.ai.requests.find(r => r.kind === 'thrall');
+  };
+  const thrallReqs = (['Defiant', 'Brainwashed'] as const).flatMap(d => { const r = thrallOf(d); return r ? [[d === 'Defiant' ? 'thrall' : 'thrall-brainwashed', r] as [string, AiRequest]] : []; });
   // a theme, through the engine's command
   const th = step(s, { t: 'theme', building: 'Work Yard', text: 'a moonlit grove tended by woodcutters' }).state;
   take(th);
@@ -108,7 +118,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const reportVariants: [string, AiRequest][] = rep?.kind === 'report' ? [
     ['report-epithet', { ...rep, epithet }], ['report-epithet-alone', { ...rep, speakers: [], epithet }], ...(thrallReq ? [['report-thrall', thrallReq] as [string, AiRequest]] : []),
   ] : [];
-  return [...out.entries(), ...reportVariants, ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
+  return [...out.entries(), ...reportVariants, ...thrallReqs, ...(capReq ? [['recruit-captive', capReq] as [string, AiRequest]] : []), ...(quirkReq ? [['recruit-quirk', quirkReq] as [string, AiRequest]] : []), ...(paperReq ? [['report-paper', paperReq] as [string, AiRequest]] : []), ...masks];
 }
 
 /** `prompts [--seed 7]`: render one prompt of each call to test/prompts/<kind>.txt; prints each one's size in characters. D-1191: as the
