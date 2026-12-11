@@ -1,5 +1,6 @@
 # E-0494: the thrall sets' (and any merc set's, by id) clips on E-0365's pipeline (raw/redo/<set>/<item>.wav + .json, run.mjs; port: v5/scripts/port-voices.mjs).
 #   python3 clips.py stale [ids] [--move] items whose clip says another line than the set (or has no clip); --move puts the old clip aside
+#   python3 clips.py redo ids              every clip of these sets put aside (a set voiced whole again)
 #   python3 clips.py check [ids] [--move]  the clip checks after a run (E-0365's): every item present; a line said word for word (a gagged
 #                                         item: no vowel in what was said); a line 0.25-3.0 s, a sound 0.15-2.5 s; --move puts failures aside
 # Put aside = moved to raw/redo-first/<set>/<item>.<stamp>.wav/.json (E-0365's place for first takes), so run.mjs voices the item again.
@@ -19,6 +20,10 @@ def aside(i, k):
         f = os.path.join(RAW, i, f'{k}.{x}')
         if os.path.exists(f): os.rename(f, os.path.join(OLD, i, f'{k}.{stamp}.{x}'))
 args = [a for a in sys.argv[2:] if not a.startswith('--')]; move = '--move' in sys.argv
+if sys.argv[1] == 'redo':  # python3 clips.py redo <ids>: every clip of these sets put aside (a set whose direction changed is voiced whole again)
+    for i in args:
+        for k in KEYS: aside(i, k)
+    print('put aside:', ' '.join(args)); sys.exit()
 bad = {}
 for i, s in sets.items():
     if args and i not in args: continue

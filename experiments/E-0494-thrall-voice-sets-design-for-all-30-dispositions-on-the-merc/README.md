@@ -2,10 +2,10 @@
 id: E-0494
 title: thrall voice sets: design for all 30 dispositions on the merc voice-set system (20 new captivity sets, gagged muffles)
 date: 2026-12-11
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab
 question: How does the merc voice-set system (D-0761, D-0954, E-0365's one call per item) cover all 30 thrall dispositions, the two gagged ones with muffles only, and which clips does a thrall play?
-verdict:                  # filled in after the designer's review and the recording
+verdict: "All 60 thrall sets (30 dispositions x gender) and two new merc archetypes' sets on the merc system, recorded per item on full gpt-realtime-2.1: 351 calls, $0.91; gagged muffles voice cleanly with no word in 48 of 48; every line word for word"
 decisions: []
 commit:
 ---
@@ -44,13 +44,14 @@ Every merc event happens to a thrall, so a thrall set keeps all 12 clips (no rep
 - "\"unchain me\" should not be there. the dialgoues should be such that the thralls knows theyre thralls": a thrall line never asks or bargains for freedom, never orders the leader, never sounds like a hired hand. Pushing back is in: "make me is fine".
 - "making sure the dialogues are fine and not too specific. rmb these should serve mostly as grunts and stuffs": a clip plays over every occasion of its event, so a line names no job, place, object or situation; a thanks line fits a relic AND a Patient bed (D-0784); a quest line fits a loan, where the leader stays home.
 - "brainwashed should have smaller sentences, like unnaturally, kinda like mind controlled dialogues. eg.., Go...ing.": Brainwashed is halting, flat and broken ("Yes. ...Yes.", "Ser...ving.", "Go...ing."), no longer sweet sing-song; the merc archetype brainwashed (point 1386) takes the same style.
+- "broken will is incorrect. they should be like few words, words are hard. E.g., Y-yes... \"W-work...\"": Broken will is one or two words, the first sound stuttered, trailing off, frightened ("Y-yes...", "W-work...", "Th-thanks..."); distinct from Brainwashed's flat, calm, mid-word breaks.
 - "master" (first "dont have master there because player can be master or mistress", then "i think master is fine then. master still kinda work for mistress"): one line in sets that suit it (Perfectly trained, Brainwashed, Willing, Blind loyalty, Docile).
 
 **The 20 new sets** (Claude's writing):
 
 | Disposition | Man: voice, style | Woman: voice, style | How it plays |
 |---|---|---|---|
-| Broken will | cedar | marin | absent: flat faraway monotone, a beat late, no attitude (Resigned sighs; this does not) |
+| Broken will | cedar, nervous | marin, nervous | frightened, words hard: one or two words, the first sound stuttered, trailing off ("Y-yes...", "W-work...") |
 | Perfectly trained | echo, uk | coral, uk | drilled, crisp, clipped and correct; "At once, master." |
 | Content in slavery | ash, deep-warm | coral, australian | homely, well fed, easy grin |
 | Longing | cedar, scottish | sage, russian | wistful, homesick, lifting at the thought of outside |
@@ -70,7 +71,8 @@ Every merc event happens to a thrall, so a thrall set keeps all 12 clips (no rep
 **The line pass over all 60** (`rewrite.py` CHANGES, each with its reason):
 1. The rulings above: "Unchain me.", "Don't touch me.", "Don't push.", "Nice one.", "Course, guv.", "Course, Chief.", "Owe you.", "Freedom! At last!", "Lead.", "Ooh, it bites?", and objects a bed cannot be ("I'll treasure it.", "Splendid tool!", "Ooh, pretty!", "Pretty.", "A gift! For me?!", "Rough? Good!", "Heavy? Good!", "I'll guard it!"); Docile takes "Yes, master.".
 2. A zero-context Opus reader (rules A to G, all 60 sets; it read the sheet and the JSON cold): 21 problems, all taken: quest lines that need the leader along ("With you?", "Just us?", "Together~", "Right behind you."), thanks lines about owning a thing ("Mine now.", "Huh. Mine?", "Like home.", "Finally, taste."), "Heavier, please!" (not every Job is heavy), workmates' banter ("Sure thing!", "No worries.", "Right you are."), "Tch. What?" (not a reply to work), and the masochists' hurt sounds and two cues that would be played as moans. Its borderline notes ("On it!", "Happy to.", "Bribe?") are left as they are.
-3. A second fresh reader over all 60 and the four merc sets: see Result.
+3. A second fresh reader over all 60 and the four merc sets: 22 problems and 4 borderline cues, all taken: quest lines that need the leader along ("Lead on.", "Off we go.", "A date?", "Fine. Let's go."), "Oh, cute.", "Forever.", the masochists' breathy "Ah... more work?", a sultry "Mm~?", the gagged obedient's long warm thanks hums (now short nods: "Mm!", "Mhm, mhm."), and cues asking for rushed, trailing or soft delivery. Cue-only fixes leave a line's recorded clip as it is.
+4. A third fresh reader, confirming: no line broke a rule; 23 cues ("soft" for a sound, a masochist "relishing the strain") fixed with its wording; `check-thralls.py` now flags "soft", "softly" and "barely there" in a cue.
 
 **Sample sheet:** `sample-sheet.md`, all 60 sets as text; each set's state is read from the clips on disk (recorded; not re-recorded since the change, with the old line the clip still says; not recorded). Review page with every cue (`python3 build-sheet.py raw/page.html`): https://claude.ai/artifact/681Ny78XRzQAU67qWrTVnk
 
@@ -90,4 +92,24 @@ Measured in E-0365 on the full model: the 40 thrall sets cost $1.17 with their r
 
 ## Result
 
-PENDING
+**The line pass** ended clean: `check-thralls.py` and E-0365's `check-sets.py` (a copy pointed at this folder) report no notes on the 60 thrall sets and the four merc sets; 87% of thrall lines are 1 or 2 words.
+
+**The recording** (2026-12-11, full `gpt-realtime-2.1`, one call per item, CONC=2):
+
+| Step | Calls | $ |
+|---|---|---|
+| pilot: the four gagged sets | 48 | 0.111 |
+| the rest: 16 new thrall sets, the 4 merc sets, and the changed clips of 22 recorded sets (`clips.py stale --move`) | 278 | 0.730 |
+| Broken will, both sets whole again after the designer's ruling (`clips.py redo`) | 24 | 0.063 |
+| one re-roll: brainwashed man "Yes. Work...ing." at 3.69 s | 1 | 0.006 |
+| **all** | **351** | **0.91** |
+
+- **Gagged:** 48 of 48 clips came back as muffles, every transcript a vowel-free hum ("Mmph!", "Mm-mm!", "Mhm, mhm."): the "lips pressed shut, through the nose" direction and the sound framing held, and nothing was refused.
+- **Lines:** every line item word for word (the check now ignores spaces, so "Go...ing." passes); no refusal, no chatter, no timeout.
+- **Lengths** (`clips.py check`, all 64 sets): two clips over 3.0 s ship as they are: brainwashed man "Yes. Work...ing." 3.39 s after its one re-roll (the halting pauses are the line), and Dramatic woman "Again?! Woe!" 3.01 s (recorded 2026-11-17, unchanged).
+- **Ported** (`ONLY=<ids> node v5/scripts/port-voices.mjs`, 46 sets): 345 full sets, none partial (285 merc, 60 thrall); committed in `~/airaider/assets` de28372b. With point 1385 a thrall plays job, quest and thanks like a merc.
+- **Not re-voiced:** items whose line stayed the same keep their 2026-11-17 clips, including those whose cue or direction was reworded (Fearful, Longing, Resigned, Shy, Docile, Menacing); a later re-voice of a whole set picks the new wording up (`clips.py redo <ids>`).
+
+## Verdict
+
+The merc voice-set system covers thralls with no new format: 30 dispositions x 2 genders, recorded for $0.91 in this pass, gagged dispositions as pure muffles. The weak spot was the writing, not the voice: three cold reads found lines tied to one situation (a quest without the leader, a thanks that cannot fit a sick bed) and cues the model hears as quiet or as moans; the checker now flags the cue words. The designer listens next.

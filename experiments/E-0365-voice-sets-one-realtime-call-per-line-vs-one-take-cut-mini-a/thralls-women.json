@@ -78,8 +78,8 @@
    "calm and polite, cold underneath",
    "warm and smiling, chilling on 'REMEMBER'",
    "a calm hum with the lips closed, on one cold note; watching",
-   "two soft hums of a laugh through the nose; a cold smile",
-   "one soft click of the tongue on the teeth; a threat held back",
+   "two cold hums of a laugh through the nose; a cold smile",
+   "one cold click of the tongue on the teeth; a threat held back",
    "a short, calm open 'oh', barely rising; mildly interested",
    "a hum pushed out with the lips closed, cut off; utterly composed",
    "one cold breath pushed out on 'hah'; controlled"
@@ -124,7 +124,7 @@
    "two bashful giggles through a small smile; cheeks pink",
    "one tight hum with the lips pressed; a small pout",
    "a small gasp in through parted lips, the pitch jumping; flustered",
-   "a short, soft open 'ow', cut off; small and stung",
+   "a short, small open 'ow', cut off; small and stung",
    "a thin push of breath on 'ei', eyes shut; trying"
   ]
  },
@@ -201,15 +201,15 @@
   },
   "cues": [
    "warm and easy, a happy nod in it",
-   "soft and eager to please, warm on 'master'",
+   "gentle and eager to please, warm on 'master'",
    "puzzled, then a happy 'okay'",
    "simple and willing, warm",
    "blinking and pleased, rising on 'ME'",
    "a big, simple, happy word",
-   "a soft hum with the lips closed, rising; waiting to be told",
-   "three soft, simple giggles through a big grin",
+   "a gentle hum with the lips closed, rising; waiting to be told",
+   "three simple giggles through a big grin",
    "a puzzled hum with the lips closed, falling; trying to look stern",
-   "a soft open 'huh', rising; confused",
+   "a blinking open 'huh', rising; confused",
    "the breath knocked out through an open mouth, short",
    "a short puff of effort on 'hup', mouth snapping shut"
   ]
@@ -337,7 +337,7 @@
    "amused and warm, a knowing smile",
    "relaxed and fond, a lazy smile in it",
    "a relaxed hum with the lips closed, rising; amused",
-   "two soft puffs of laughter through rounded lips; knowing",
+   "two lazy puffs of laughter through rounded lips; knowing",
    "one mild click of the tongue on the teeth; barely bothered",
    "a short open 'oh', rising lazily; one eyebrow raised",
    "a short breath out through an open mouth; unbothered",
@@ -555,7 +555,7 @@
    "one faint, tired breath of a laugh through the nose",
    "a weary groan from the throat, mouth half open",
    "a tired open 'oh', barely rising; a flinch",
-   "a tired open 'ow', falling softly",
+   "a tired open 'ow', falling, tired",
    "a weary puff of effort on 'hup'"
   ]
  },
@@ -636,9 +636,9 @@
    "gentle and touched, warm",
    "peaceful and sincere, a small bow in it",
    "a calm hum with the lips closed, on one even note; eyes half closed",
-   "two soft giggles through a gentle smile",
+   "two warm giggles through a gentle smile",
    "two calm hums with the lips shut, high then low; a grave no",
-   "a soft open 'oh', rising a little; the eyes opened wide",
+   "a calm open 'oh', rising a little; the eyes opened wide",
    "a short calm hum pushed out with the mouth shut",
    "one calm, centered breath pushed out from the belly"
   ]
@@ -845,55 +845,57 @@
    "delighted, rising at the end",
    "hopeful and thrilled, rising on 'ROUGH'",
    "eager, a cheery lift on 'please'",
-   "cheerful and delighted, stretching 'ooh'",
+   "cheery, a quick grin on 'Ooh', then a cheery thanks",
    "cheerful and eager, a delighted gasp on Ooh",
    "a cheerful hum with the lips closed, rising; hoping for work",
    "three delighted giggles through a broad grin",
    "one pouty puff out through the nose, lips pressed; too easy",
    "a short open-mouthed 'oh', popping up, then a grin",
    "a yelp, then a grinning giggle",
-   "a tight grunt squeezed from the gut, relishing the strain"
+   "a hard, eager grunt of effort, teeth clenched"
   ]
  },
  {
   "id": "thrall-broken-will--woman",
   "temperament": "Broken will",
   "voice": "marin",
-  "direction": "a broken will thrall adult woman: hollow and empty, the light gone out of her, every word a flat, faraway monotone at normal volume, answering like someone half asleep",
-  "style": [],
+  "direction": "a broken will thrall adult woman: broken, nervous and frightened, every word hard to get out, stuttering on the first sound and trailing off, at normal volume, as if each word costs her everything",
+  "style": [
+   "nervous"
+  ],
   "job": [
-   "Yes.",
-   "Alright."
+   "Y-yes...",
+   "O-okay..."
   ],
   "quest": [
-   "...Okay.",
-   "If you want."
+   "G-going...",
+   "M-me...?"
   ],
   "thanks": [
-   "Thank you.",
-   "...For me?"
+   "Th-thanks...",
+   "F-for me...?"
   ],
   "sounds": {
-   "base": "Mm.",
-   "happy": "Ah.",
+   "base": "Mm...",
+   "happy": "Ah...",
    "angry": "Hh.",
-   "surprised": "Oh.",
-   "hurt": "Nn.",
+   "surprised": "Ah!",
+   "hurt": "Nn!",
    "attack": "Hn."
   },
   "cues": [
-   "flat and empty, a beat late",
-   "toneless, the voice dropping away at the end",
-   "a small pause, then flat and automatic",
-   "empty, no wish of her own in it",
-   "a beat late and toneless, polite out of habit",
-   "a faint, dull flicker of surprise, then flat",
-   "a short closed-lip hum, toneless, going nowhere",
-   "one small open breath, the ghost of a smile",
-   "a tired breath out through an open mouth, no anger left",
-   "a small, flat \"Oh\", barely surprised",
-   "a dull grunt through closed lips, barely a flinch",
-   "a weak push of breath from the chest, mechanical"
+   "frightened, stuttering the 'Y-', the word trailing off",
+   "a shaky stutter on 'O-', a struggle to get it out",
+   "stuttering the 'G-', the word hard to finish, trailing off",
+   "a frightened stutter on 'M-', rising unsure",
+   "stuttering the 'Th-', startled by kindness, trailing off",
+   "a shaky stutter on 'F-', rising unsure at the end",
+   "a small, shaky hum with the lips closed, trailing off",
+   "a small, unsure breath of relief through an open mouth",
+   "a short, tired breath out, no anger left in it",
+   "a small startled gasp, open mouth, frightened",
+   "a short, frightened grunt through closed lips",
+   "a weak, shaky push of breath from the chest"
   ]
  },
  {
@@ -1014,9 +1016,9 @@
    "wistful, her mind elsewhere, a small sigh first",
    "sad and gentle, wistful",
    "a lift of hope on \"Out\", half afraid to believe it",
-   "a soft, real gladness, the voice catching",
+   "a real gladness, the voice catching",
    "touched and sad, a catch in the voice",
-   "wistful, a soft catch in the voice",
+   "wistful, a catch in the voice",
    "a long, low hum with the lips closed, faraway",
    "a small, sad laugh through the nose",
    "a short sulky huff through the nose, more hurt than angry",

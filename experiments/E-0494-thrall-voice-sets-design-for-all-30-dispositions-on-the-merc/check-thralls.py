@@ -87,6 +87,7 @@ for f in files:
         if len(c) != 12: P.append(f'{len(c)} cues, want 12')
         for x in c:
             if not 4 <= words(x) <= 18: P.append(f'cue {words(x)} words: {x!r}')
+            if re.search(r"\bsoft(?! smile)|\bsoftly\b|barely there", x, re.I): P.append(f'cue asks for soft delivery (heard as quiet): {x!r}')
             if gag and not x.startswith('lips shut'): P.append(f'gagged cue without "lips shut": {x!r}')
         st = s.get('style', [])
         for t in st:

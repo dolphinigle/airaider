@@ -24,7 +24,7 @@ One set per thrall disposition and gender, `thrall-<disposition-hyphenated>--<ma
 
 | New | Nearest recorded | The difference to play |
 |---|---|---|
-| Broken will | Resigned | Resigned sighs and is dry; Broken will is absent: flat, a beat late, no attitude at all |
+| Broken will | Resigned, Brainwashed | Resigned sighs and is dry; Brainwashed is flat and calm, split mid-word; Broken will is frightened: one or two words, the first sound stuttered, trailing off, every word hard ("Y-yes...", "W-work...") |
 | Perfectly trained | Earnest worker | Earnest is keen and proud; Perfectly trained is drilled, formal, clipped, correct |
 | Content in slavery | Cheerful survivor, Docile | Cheerful survivor is plucky against hardship; Docile is simple; Content is homely and well fed, at ease |
 | Longing | Shy, Resigned | wistful and homesick, lifting only at the thought of outside |
@@ -34,6 +34,8 @@ One set per thrall disposition and gender, `thrall-<disposition-hyphenated>--<ma
 | Violent | Menacing, Defiant | Menacing is cold and calm, Defiant mocks; Violent is hot, tense and about to snap (growls, roars) |
 
 5. **Accents:** cockney and southern are near their cap of about 20 sets across the mercs and thralls (E-0365); use the others.
+
+6. **Cues** (three fresh Opus reads, 2026-12-11): never "soft", "softly", "quietly" or "barely there" for how a line or sound is said (the model hears quiet; "a soft smile" is a face, and fine), and nothing that pulls a sound toward a moan (a masochist's "relishing the strain", a long warm fading hum from a gagged mouth): say "warm", "gentle", "small", "cold", "lazy", and keep hums short.
 
 ## Check
 

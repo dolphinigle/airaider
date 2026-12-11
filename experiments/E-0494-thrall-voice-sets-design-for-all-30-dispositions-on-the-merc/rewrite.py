@@ -77,6 +77,22 @@ CHANGES = {
  ('thrall-menacing--woman', 'job-2'): (None, "warm and smiling, a threat on 'NOW'"),
  ('thrall-menacing--woman', 'thanks-2'): (None, "warm and smiling, chilling on 'REMEMBER'"),
 }
+# the third fresh Opus review (2026-12-11; no line breaks, cues only): words in a cue that pull a masochist toward a moan, and "soft",
+# "quietly" or "barely there" for a sound (heard as quiet). (set, item, old words, new words)
+CUE_SUB = [
+ ('thrall-masochistic--woman', 'thanks-1', None, "cheery, a quick grin on 'Ooh', then a cheery thanks"),
+ ('thrall-masochistic--man', 'thanks-1', None, "thrilled, the pitch hopping up on 'me'"),
+ ('thrall-masochistic--man', 'attack', None, 'a hard, eager grunt of effort, teeth clenched'),
+ ('thrall-masochistic--woman', 'attack', None, 'a hard, eager grunt of effort, teeth clenched'),
+ ('thrall-shy--woman', 'hurt', 'soft open', 'small open'), ('thrall-docile--woman', 'job-2', 'soft and eager', 'gentle and eager'),
+ ('thrall-docile--woman', 'base', 'soft hum', 'gentle hum'), ('thrall-docile--woman', 'happy', 'soft, simple', 'simple'),
+ ('thrall-docile--woman', 'surprised', 'soft open', 'blinking open'), ('thrall-serene--woman', 'happy', 'soft giggles', 'warm giggles'),
+ ('thrall-serene--woman', 'surprised', 'soft open', 'calm open'), ('thrall-menacing--woman', 'happy', 'soft hums', 'cold hums'),
+ ('thrall-menacing--woman', 'angry', 'soft click', 'cold click'), ('thrall-unruffled--woman', 'happy', 'soft puffs', 'lazy puffs'),
+ ('thrall-longing--man', 'quest-1', 'softly glad', 'gently glad'), ('thrall-longing--man', 'thanks-2', 'a soft catch', 'a catch'),
+ ('thrall-longing--woman', 'quest-2', 'a soft, real gladness', 'a real gladness'), ('thrall-longing--woman', 'thanks-2', 'a soft catch', 'a catch'),
+ ('thrall-resigned--woman', 'hurt', 'falling softly', 'falling, tired'), ('thrall-cold--man', 'happy', 'barely there', 'a small lift'),
+]
 # direction edits (the same review): "harsh treatment" leans the wrong way; "soft" is heard as quiet. Only re-voiced items hear them.
 DIRECTION = {
  'thrall-masochistic--man': ('gasping with delight at hard work and harsh treatment', 'gasping with delight at hard work'),
@@ -86,6 +102,28 @@ DIRECTION = {
 # whole-set rewrites (the designer, 2026-12-11, verbatim: "brainwashed should have smaller sentences, like unnaturally, kinda like mind
 # controlled dialogues. eg.., Go...ing."): halting, flat, broken words with unnatural pauses; a stray "master" is fine
 REPLACE = {
+ # the designer, 2026-12-11, verbatim: "broken will is incorrect. they should be like few words, words are hard. E.g., Y-yes... \"W-work...\"":
+ # one or two words, the first sound stuttered, trailing off; frightened, every word a struggle (Brainwashed stays flat, calm, split mid-word)
+ 'thrall-broken-will--man': dict(voice='cedar', style=['nervous'],
+   direction='a broken will thrall adult man: broken, nervous and frightened, every word hard to get out, stuttering on the first sound and trailing off, at normal volume, as if speaking costs him everything',
+   job=['Y-yes...', 'W-work...'], quest=['O-okay...', 'G-go...'], thanks=['Th-thanks...', 'F-for me...?'],
+   sounds=dict(base='Mm...', happy='Ah...', angry='Hh.', surprised='Ah!', hurt='Nn!', attack='Hn.'),
+   cues=["frightened, stuttering the 'Y-', the word trailing off", "stuttering the 'W-', a struggle to get it out, trailing off",
+         "a shaky stutter on 'O-', then trailing away", "stuttering the 'G-', the word hard to finish, trailing off",
+         "stuttering the 'Th-', startled by kindness, trailing off", "a shaky stutter on 'F-', rising unsure at the end",
+         'a small, shaky hum with the lips closed, trailing off', 'a small, unsure breath of relief through an open mouth',
+         'a short, tired breath out, no anger left in it', 'a small startled gasp, open mouth, frightened',
+         'a short, frightened grunt through closed lips', 'a weak, shaky push of breath from the chest']),
+ 'thrall-broken-will--woman': dict(voice='marin', style=['nervous'],
+   direction='a broken will thrall adult woman: broken, nervous and frightened, every word hard to get out, stuttering on the first sound and trailing off, at normal volume, as if each word costs her everything',
+   job=['Y-yes...', 'O-okay...'], quest=['G-going...', 'M-me...?'], thanks=['Th-thanks...', 'F-for me...?'],
+   sounds=dict(base='Mm...', happy='Ah...', angry='Hh.', surprised='Ah!', hurt='Nn!', attack='Hn.'),
+   cues=["frightened, stuttering the 'Y-', the word trailing off", "a shaky stutter on 'O-', a struggle to get it out",
+         "stuttering the 'G-', the word hard to finish, trailing off", "a frightened stutter on 'M-', rising unsure",
+         "stuttering the 'Th-', startled by kindness, trailing off", "a shaky stutter on 'F-', rising unsure at the end",
+         'a small, shaky hum with the lips closed, trailing off', 'a small, unsure breath of relief through an open mouth',
+         'a short, tired breath out, no anger left in it', 'a small startled gasp, open mouth, frightened',
+         'a short, frightened grunt through closed lips', 'a weak, shaky push of breath from the chest']),
  'thrall-brainwashed--man': dict(voice='cedar', style=['deadpan'],
    direction='a brainwashed thrall adult man: mind-controlled, an even, empty, flat tone, the words coming out halting and broken by unnatural pauses, like a puppet repeating what it was taught',
    job=['Yes. ...Yes.', 'Ser...ving.'], quest=['Go...ing.', 'As... ordered.'], thanks=['Thank... you.', 'Master... kind.'],
@@ -124,5 +162,11 @@ for g in ('men', 'women'):
                     if i < 6: s[k.split('-')[0]][i % 2] = line
                     else: s['sounds'][k] = line
                 s['cues'][i] = cue
+        for sid, k, old, new in CUE_SUB:  # after CHANGES; a rerun finds the new 20 already substituted
+            if sid == s['id']:
+                i = ALL.index(k)
+                if old is None: s['cues'][i] = new
+                elif old in s['cues'][i]: s['cues'][i] = s['cues'][i].replace(old, new)
+                else: assert new in s['cues'][i], (sid, k, s['cues'][i])
     json.dump(sets, open(os.path.join(E365, f'thralls-{g}.json'), 'w'), indent=1, ensure_ascii=False)
     print(g, len(sets))
