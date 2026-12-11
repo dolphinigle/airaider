@@ -1,14 +1,15 @@
 // E-0450: planned looks and verified installed assets have independent registries.
 import type { Merc } from '../engine/types';
 import { artKey, fightingArt, mainSkill } from '../engine/roster';
-import { archetypeName } from '../engine/roster/archetypes';
+import { archetypeName, dispositionOf } from '../engine/roster/archetypes';
 import { hash } from '../engine/util';
 import mapping from '../../../v6/tools/merc-looks/mapping.json';
 import installed from '../../../v6/tools/merc-looks/installed.json';
 import styleMapping from '../../../v6/tools/merc-looks/style-mapping.json';
+import thrallMapping from '../../../v6/tools/thrall-looks/mapping.json';
 
 export type ArtUnit = Pick<Merc, 'skills' | 'traits'> &
-  Partial<Pick<Merc, 'artSet' | 'heightCm' | 'main' | 'art' | 'battle' | 'thrall' | 'captive' | 'archetypes' | 'artArch'>>;
+  Partial<Pick<Merc, 'artSet' | 'heightCm' | 'main' | 'art' | 'battle' | 'thrall' | 'captive' | 'archetypes' | 'artArch' | 'disposition'>>;
 
 export interface InstalledLook {
   base: string;
@@ -42,9 +43,21 @@ type StyleMap = { archetypes: string[]; tables: Record<string, Record<string, Re
 const STYLE_MAP = styleMapping as unknown as StyleMap;
 const STYLE_INDEX = new Map(STYLE_MAP.archetypes.map((name, i) => [name, i]));
 const BEAST_STYLES = ['Natural weapons', 'Beast form'];
+const THRALL_MAP: {
+  aliases: Record<string, string>;
+  groups: Record<string, { dispositions: Record<string, string> }>;
+} = thrallMapping;
 
 function sharedSelection(m: ArtUnit) {
-  if (m.artSet || m.art || m.thrall || m.captive) return undefined;
+  if (m.artSet) return undefined;
+  if (m.thrall || m.captive) {
+    const key = artKey({ ...m, art: undefined });
+    // Captives normally pin their original stock key. A different explicit art identity stays pinned.
+    if (!key || (m.art && m.art !== key)) return undefined;
+    const disposition = dispositionOf(m);
+    return { id: THRALL_MAP.groups[key]?.dispositions[THRALL_MAP.aliases[disposition] ?? disposition] };
+  }
+  if (m.art) return undefined;
   const key = artKey(m), skill = mainSkill(m), named = archetypeName(m.artArch ?? m.archetypes?.[0] ?? '');
   if (!key || !skill || !named) return undefined;
   const table = key.split('/')[0]!;

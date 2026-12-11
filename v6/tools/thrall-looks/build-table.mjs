@@ -433,6 +433,21 @@ function build() {
     groups: Object.fromEntries(groups.map(group => [group.key, { looks: group.looks.map(look => look.id), dispositions: group.dispositions }])),
   };
   const varieties = audit(groups, looks, mapping, restraintAssignments, tables);
+  // Approved live sets extend the audited five; rebuilding never redraws or replaces their source specs.
+  const approved = existsSync(join(home, 'looks.json'))
+    ? Object.entries(read(join(home, 'looks.json'))).filter(([, look]) => look.designerApproved) : [];
+  for (const [id, look] of approved) {
+    const key = id.replace(/-\d+$/, ''), group = mapping.groups[key];
+    if (!group || looks[id] || look.id !== id || look.slot !== group.looks.length + 1) throw new Error('Invalid approved look ' + id);
+    if (!look.approvedDispositions?.length) throw new Error('Missing approved dispositions ' + id);
+    for (const name of look.approvedDispositions) {
+      if (!Object.hasOwn(group.dispositions, name) || !allows(name, look.restraint.weight)) throw new Error('Invalid approved disposition ' + id + ': ' + name);
+      group.dispositions[name] = id;
+    }
+    looks[id] = look;
+    group.looks.push(id);
+  }
+  if (approved.length) varieties.approvedAdditions = approved.map(([id, look]) => ({ id, dispositions: look.approvedDispositions }));
   return { looks, mapping, varieties };
 }
 

@@ -33,11 +33,12 @@ export interface ArtInput {
 }
 
 /** D-1103 point 923: the shared set a merc with no art of its own shows (img/units/<race>-<gender>/<key>, as the GUI's artBase names it),
- *  which the 'sprites' redraw poses; null for a merc with its own art, a thrall or a captive, or one with no art key. */
+ *  which the 'sprites' redraw poses; null for a unit with its own art, an uninstalled thrall/captive set, or no art key. */
 export function setBaseOf(m: ArtUnit, available = (_base: string): boolean => true): string | null {
-  if (m.artSet || m.thrall || m.captive) return null;
+  if (m.artSet) return null;
   const shared = installedLook(m, available);
   if (shared) return shared.base;
+  if (m.thrall || m.captive) return null;
   const k = artKey(m);
   return k ? `img/units/${k}` : null;
 }

@@ -13,6 +13,8 @@ The build handover for v5's regenerate button (D-1215) and the spec the real gam
 
 Designer-selected playthrough art joins the shared library as an additional compatible option (D-1103 point 1369). Retain its exact delivered art, written spec and source evidence; keep its concept in `v6/tools/merc-looks/looks.json` and its inspiration row in `v5/src/unitart/data/pools.json`. Existing shared options remain. The first approved addition is the grey-wolf greatsword captain, `wolfkin-man/two-handed-heavy-7` (E-0491).
 
+Thrall art picked in play follows the same promotion rule, using `v6/tools/thrall-looks/looks.json` and its disposition mapping (D-1103 point 1404). Installed shared sets supply their frames, faces and written spec to both UIs; unavailable art falls back to the original stock set. A private redraw keeps its own identity.
+
 ## 2. What a merc stores, and when it is filled
 
 | Field | Filled | By | Player edit |

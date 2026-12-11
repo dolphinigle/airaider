@@ -8,6 +8,13 @@ import { mercSheetOf } from '../src/web/stage/assets';
 
 vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
   default: {
+    'northerner-man/thrall-doctor-6': {
+      base: 'img/units/shared/northerner-man/thrall-doctor-6',
+      cm: 186,
+      drawnCm: 186,
+      canvas: 'v3',
+      source: 'playtest:Solberg Andersson',
+    },
     'wolfkin-man/two-handed-heavy-7': {
       base: 'img/units/shared/wolfkin-man/two-handed-heavy-7',
       cm: 192,
@@ -48,6 +55,29 @@ const thrower = { ...unit, traits: [...unit.traits, style('Throwing', 'Ranged')]
 const SHARED = 'img/units/shared/wolfkin-man/ranged-6';
 
 describe('an installed shared merc look', () => {
+  it('uses a disposition-matched approved thrall set and retains explicit private identities', () => {
+    const base = 'img/units/shared/northerner-man/thrall-doctor-6';
+    const doctor: ArtUnit = {
+      traits: [{ kind: 'race', name: 'northerner' }, { kind: 'gender', name: 'man' }],
+      skills: { Doctor: { star: 5, level: 1, xp: 0 } },
+      archetypes: ['slacker', 'casanova'],
+      disposition: 'Unruffled',
+      thrall: true,
+    };
+    for (const held of [doctor, { ...doctor, disposition: 'Charmer' },
+      { ...doctor, thrall: false, captive: true }, { ...doctor, art: 'northerner-man/thrall-doctor' }]) {
+      expect(sharedLookId(held)).toBe('northerner-man/thrall-doctor-6');
+      expect(artBase(held)).toBe(base);
+      expect(mercFace(held, 'happy')).toBe(`${base}-face-happy.webp`);
+      expect(mercSheetOf(held)).toMatchObject({ base, drawnCm: 186 });
+      expect(setBaseOf(held)).toBe(base);
+      expect(setBaseOf(held, () => false)).toBeNull();
+      expect(installedLook(held, () => false)).toBeUndefined();
+    }
+    expect(artBase({ ...doctor, disposition: 'Devoted' })).toBe('img/units/northerner-man/thrall-doctor');
+    expect(artBase({ ...doctor, art: 'northerner-man/thrall-cooking' })).toBe('img/units/northerner-man/thrall-cooking');
+    expect(artBase({ ...doctor, artSet: { base: 'img/gen/solberg/u', drawnCm: 186, checks: { ok: true, flags: [] }, costUsd: 0, week: 4 } })).toBe('img/gen/solberg/u');
+  });
   it('selects approved playtest art appended beyond the original six style options', () => {
     const base = 'img/units/shared/wolfkin-man/two-handed-heavy-7';
     for (const archetype of ['cool guy', 'born leader']) {
