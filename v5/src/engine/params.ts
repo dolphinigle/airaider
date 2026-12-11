@@ -371,7 +371,7 @@ export const P = {
       // Prison, Torture Chamber, Captive Yard, Thrall Mess, Discipline Yard and Captive Market open at T1 (were 2; D-1068's Captive Market at
       // the tier-2 price); the Training Pit stays 2; the Broker's Hall keeps its card's T2 (D-1160)
       Embassy: 2, // D-1122 (D-1103 point 364): a T2 building, priced as the other T2 buildings (its research too, actions.ts researchCost)
-      'Training Ground': 2, Colosseum: 2, // D-0409: builds with goods and gold only (the research holds the Prestige); D-1103 point 772: the Training Pit at T1 (was 2)
+      'Training Ground': 2, // D-0409: builds with goods and gold only (the research holds the Prestige); D-1103 point 772: the Training Pit at T1 (was 2); D-1103 point 1435 (the designer: "wait why is colosseum a T2 building?", "yup go"): the Colosseum at T1, as every other Prestige building (was 2, from the first build, no ruling)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
       // E-0043 r8b: the Market builds at tier 1 (was 2: 3 WP + 120 g), the early bridge from gold to goods (E-0042: tier-1 wood
       // walled weeks 5–13 while 472 g sat idle until the Market came in week 13)
