@@ -83,8 +83,31 @@ export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { 
   return m.thrall ? `thrall-${hyphen(m.disposition ?? ARCHETYPES.find(x => x.name === a)!.temperament)}--${g}` : `${hyphen(a)}--${g}`; // D-1103 point 1141: its stored disposition
 }
 
-/** D-1103 point 1141: the thrall table's temperaments (D-0861: 20, each archetype's), a thrall's disposition is one of them. */
-export const TEMPERAMENTS: readonly string[] = [...new Set(ARCHETYPES.map(a => a.temperament))].sort();
+/** D-1103 point 1383 (the designer: "add Broken, Well trained obedience, Content in slavery, Longing, Brainwashed, and one that covers
+ *  someone who willingly enthralls themself"; "broken change to Broken will to keep it separate from resigned. change well trained to
+ *  perfectly trained thrall. add willing and blind loyalty"; "also add a Dangerous disposition"; "and gagged defiant and gagged obedient"): what captivity made of a thrall, from E-0467's captivity tropes. No archetype
+ *  maps to them, so only the player's pick on the card gives one. Each carries a short gloss the art prompt reads. */
+export const CAPTIVITY_DISPOSITIONS: Readonly<Record<string, string>> = {
+  'Broken will': 'hollow and quiet, dull eyes, no fight left in them',
+  'Perfectly trained': 'drilled and precise, standing straight, proud of flawless service',
+  'Content in slavery': 'at ease and well fed, happy with this life and not wanting to leave',
+  Longing: 'quietly sad, gazing far off, missing home and freedom',
+  Brainwashed: 'a fixed, too-bright calm smile, the eyes a little glazed, glad to serve without knowing why',
+  Willing: 'chose the collar for themself, calm and glad to be told what to do',
+  'Blind loyalty': 'utterly loyal to the leader, eager, eyes always on their master',
+  Dangerous: 'volatile and violent, ready to lash out without warning, kept on a short chain', // the designer: "also add a Dangerous disposition"
+  // the designer: "and gagged defiant and gagged obedient (so their \"voices\" are just muffles)"; the art draws no gag until the designer
+  // rules on it (D-0861: no fetish gear), so the gloss says only the temper
+  'Gagged defiant': 'furious and defiant, glaring, kept silent against their will',
+  'Gagged obedient': 'quiet and obedient, eyes lowered, kept silent and accepting it',
+};
+/** D-1103 point 1383: the dispositions whose voice is only muffled sounds, never words (the designer: "their \"voices\" are just muffles"). */
+export const GAGGED: ReadonlySet<string> = new Set(['Gagged defiant', 'Gagged obedient']);
+/** D-1103 points 1141, 1383: a thrall's disposition is one of these: the thrall table's temperaments (D-0861: 20, each archetype's) and
+ *  the captivity dispositions. */
+export const TEMPERAMENTS: readonly string[] = [...new Set([...ARCHETYPES.map(a => a.temperament), ...Object.keys(CAPTIVITY_DISPOSITIONS)])].sort();
+/** D-1103 point 1383: the art prompt's gloss on a disposition whose name alone could mislead the image model. */
+export const DISPOSITION_GLOSS: Readonly<Record<string, string>> = { Masochistic: 'glad of the hard work and proud of the collar', ...CAPTIVITY_DISPOSITIONS };
 /** D-1103 point 1141: a thrall's (or captive's) disposition: its stored one, else its first archetype's temperament ('' with none). */
 export const dispositionOf = (m: Pick<Merc, 'archetypes'> & { disposition?: string }): string =>
   m.disposition ?? ARCHETYPES.find(a => a.name === archetypeName(m.archetypes?.[0] ?? ''))?.temperament ?? '';

@@ -3,6 +3,7 @@
 // constants are write.py's, word for word; the Traits line is the merc's own traits (D-1212: Body type, Tall and Short among them).
 
 import { thrallTemperament, type Deal } from './deal';
+import { DISPOSITION_GLOSS } from '../engine/roster/archetypes';
 import type { ArtInput } from './input';
 import { aiSkill } from '../ai/prompts/common';
 
@@ -148,7 +149,7 @@ function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; pos
   const man = m.gender === 'man', his = man ? 'his' : 'her', t = thrallTemperament(m), w = worn === undefined ? d.restraint ?? 'light' : /\b(collar|cuffs?|manacles?|chains?|rope|harness)\b/i.test(worn) ? 'light' : 'none';
   const trade = aiSkill(m.job).toLowerCase();
   const tops = man ? 'a sleeveless tunic, a torn shirt, a bare chest, bandages' : 'a sleeveless tunic, a torn shirt, bandages, sackcloth';
-  const temper = `A thrall: a captive kept to work, drawn like a RimWorld or Kenshi prisoner worker. Temperament: ${t || 'their own'}${t === 'Masochistic' ? ' (glad of the hard work and proud of the collar)' : ''}, shown in the poses and faces.`;
+  const temper = `A thrall: a captive kept to work, drawn like a RimWorld or Kenshi prisoner worker. Temperament: ${t || 'their own'}${DISPOSITION_GLOSS[t] ? ` (${DISPOSITION_GLOSS[t]})` : ''}, shown in the poses and faces.`;
   const prop = w === 'none' ? [] : ['Only the rest pose may chain the collar or a cuff to a ring in the floor.'];
   return {
     look: [

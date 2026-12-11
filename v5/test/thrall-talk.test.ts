@@ -3,7 +3,7 @@
 // things", "(and editable as usual)"): a thrall speaks in the week report, the AI is told it is a thrall with its disposition, and the
 // disposition is stored, shown and edited in both UIs.
 import { describe, expect, it } from 'vitest';
-import { TEMPERAMENTS, dispositionOf, newGame, step, weekNotes } from '../src/engine/index';
+import { CAPTIVITY_DISPOSITIONS, TEMPERAMENTS, dispositionOf, newGame, step, weekNotes } from '../src/engine/index';
 import { voiceSetOf } from '../src/engine/roster';
 import { reportRequest } from '../src/engine/text';
 import { speakerTone, thrallWords } from '../src/engine/text/ai';
@@ -50,8 +50,9 @@ describe('thralls speak, said to be thralls (point 1140)', () => {
 });
 
 describe('a thrall\'s disposition (point 1141)', () => {
-  it('is one of the thrall table\'s 20 temperaments, read from the archetype until stored', () => {
-    expect(TEMPERAMENTS.length).toBe(20);
+  it('is one of the thrall table\'s 20 temperaments or the 10 captivity ones (point 1383), read from the archetype until stored', () => {
+    expect(TEMPERAMENTS.length).toBe(30);
+    for (const d of Object.keys(CAPTIVITY_DISPOSITIONS)) expect(TEMPERAMENTS).toContain(d);
     const { t } = withThrall();
     expect(TEMPERAMENTS).toContain(dispositionOf(t));
   });

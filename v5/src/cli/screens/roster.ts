@@ -89,7 +89,7 @@ function bodyLines(m: Merc): string[] {
 }
 /** D-1216: the archetype and the player's image generation instructions (D-1103 point 1039: was "lore"; under the bio, which is never rewritten). */
 const whoLines = (m: Merc): string[] => [`  Archetype: ${(m.archetypes ?? []).map(a => cap(archetypeShown(a))).join(', ') || 'none'}`,
-  ...(m.thrall || m.captive ? [`  Disposition: ${dispositionOf(m) || 'none'}`] : []), // D-1103 point 1141: the thrall table's temperament (edit <unit> disposition <one of the 20>)
+  ...(m.thrall || m.captive ? [`  Disposition: ${dispositionOf(m) || 'none'}`] : []), // D-1103 point 1141: the thrall table's temperament (edit <unit> disposition <one of the 27>, point 1383)
   ...(m.lore ? [`  Image generation instructions: ${m.lore}`] : [])];
 
 /** D-1103 point 1259 (the designer: "also make everything flavor about merc and thralls editalbe. in particular speech samples"): the
