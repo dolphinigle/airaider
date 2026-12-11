@@ -197,6 +197,14 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       return info(ev, v ? `${m.name}'s ${word} saved.` : `${m.name}'s ${word} cleared${field === 'greeting' ? ': the stock greeting' : ''}.`);
     }
     case 'voice': { // the archetype whose voice set it speaks with (D-0785); empty: its first archetype's
+      if (m.captive) return err(ev, 'A captive has no voice clips.');
+      if (m.thrall) { // D-1103 point 1402 (the designer: "you cant change a thralls voice like you can change a merc voice?"): any disposition's set; it stays through a disposition change
+        if (!v) { delete m.thrallVoice; return info(ev, `${m.name} speaks in its disposition's voice.`); }
+        const d = TEMPERAMENTS.find(x => x.toLowerCase() === v.toLowerCase());
+        if (!d) return err(ev, `A thrall's voice is one of ${TEMPERAMENTS.join(', ')}.`);
+        m.thrallVoice = d;
+        return info(ev, `${m.name} speaks in the ${d} voice.`);
+      }
       if (!v) { delete m.voice; return info(ev, `${m.name} speaks in its first archetype's voice.`); }
       const name = archetypeName(v);
       if (!name) return err(ev, `No such archetype: ${v}.`);

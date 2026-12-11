@@ -102,11 +102,12 @@ function voiceLines(s: GameState, m: Merc): string[] {
     `  Speech samples: ${q(voiceExamples(m)) || 'none (a stock line)'}`,
     `  Way of speaking: ${m.speech || 'plain'}`,
     ...(held || !voice ? [] : [`  Voice: ${cap(archetypeShown(voice))}`]),
+    ...(m.thrall ? [`  Voice: ${m.thrallVoice ?? `${dispositionOf(m)} (its disposition's)`}`] : []), // D-1103 point 1402: any disposition's set
     ...(m.captive ? [] : [ // D-1103 point 1388: a thrall's greeting and lines show and edit as a merc's; a captive has none
       `  Greeting: ${m.greeting ? `“${m.greeting}”` : greetingOf(s, m) ? `“${greetingOf(s, m)}” (stock)` : 'stock'}`,
       `  Lines: given a job ${b('job')}; sent on a quest ${b('quest')}; given a relic ${b('gift')}`,
     ]),
-    `  Change the voice: \`edit ${ref} speechExamples|speech|persona${held ? '' : '|voice'}${m.captive ? '' : '|greeting|barkJob|barkQuest|barkGift'} <text>\` (no AI; the lists take lines split by " | "; empty: the stock ones)`,
+    `  Change the voice: \`edit ${ref} speechExamples|speech|persona${m.captive ? '' : '|voice'}${m.captive ? '' : '|greeting|barkJob|barkQuest|barkGift'} <text>\` (no AI; the lists take lines split by " | "; empty: the stock ones)`,
   ];
 }
 

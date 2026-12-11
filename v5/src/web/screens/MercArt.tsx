@@ -20,7 +20,7 @@ type Field = EditField;
 const skinOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.skin ?? '';
 /** D-1103 point 1002: the pickers' lists (body type: its race and gender's; background: all). */
 const PICKS: Partial<Record<string, (m: Merc) => string[]>> = { body: bodyTypesFor, background: () => Object.keys(BACKGROUNDS).sort(), disposition: () => [...TEMPERAMENTS], // disposition: D-1103 point 1141
-  voice: m => archetypesFor(traitOf(m, 'gender')).map(a => a.name) }; // voice: point 1259
+  voice: m => (m.thrall ? [...TEMPERAMENTS] : archetypesFor(traitOf(m, 'gender')).map(a => a.name)) }; // voice: point 1259; a thrall's: any disposition's set (point 1402)
 const SHOWN: Partial<Record<string, string>> = { backgroundShown: 'background', styleShown: 'style' };
 /** D-1103 points 1044, 1083: the written look's lines (an empty one goes back to the drawn text). */
 const LOOK_FIELD = new Set<string>([...LOOK_ROWS.map(r => r.field), ...POSE_ROWS.map(r => r.field)]); // point 1258: and the sprite pose lines
@@ -49,7 +49,7 @@ function current(m: Merc, field: Field): string {
   if (field === 'disposition') return dispositionOf(m);
   if (field === 'speechExamples') return voiceExamples(m).join('\n'); // point 1259
   if (field === 'speech' || field === 'persona' || field === 'greeting') return m[field] ?? '';
-  if (field === 'voice') return archetypeName(m.voice ?? m.archetypes?.[0] ?? '') ?? '';
+  if (field === 'voice') return m.thrall ? m.thrallVoice ?? dispositionOf(m) : archetypeName(m.voice ?? m.archetypes?.[0] ?? '') ?? '';
   if (field === 'barkJob' || field === 'barkQuest' || field === 'barkGift') return (m.barks?.[field === 'barkJob' ? 'job' : field === 'barkQuest' ? 'quest' : 'gift'] ?? []).join('\n');
   if (field === 'backgroundShown' || field === 'styleShown') return skinOf(m, SHOWN[field]!);
   return (m.archetypes ?? []).map(a => archetypeName(a) ?? '').filter(Boolean).join(', ');
@@ -227,6 +227,7 @@ export function VoiceLines({ s, m, send }: { s: GameState; m: Merc; send: Send }
       {row('speech-tone', '🎙️', 'Way of speaking', m.speech || <span className="note">plain</span>, 'speech', 'way of speaking', 'a tone, then a habit after a semicolon: the AI\'s lines follow it')}
       {row('persona', '🎭', 'Persona', m.persona || <span className="note">none</span>, 'persona', 'persona', 'who they are in a few words: the AI reads it')}
       {!held && voice && row('voice', '🔊', 'Voice', cap(archetypeShown(voice)), 'voice', 'voice', 'the archetype whose voice clips they speak with')}
+      {m.thrall && row('voice', '🔊', 'Voice', m.thrallVoice ? m.thrallVoice : <>{dispositionOf(m)} <span className="note">(its disposition's)</span></>, 'voice', 'voice', 'the disposition whose voice clips they speak with; it stays when the disposition changes')}
       {!mute && row('greeting', '👋', 'Greeting', m.greeting ? `“${m.greeting}”` : greet ? <>“{greet}” <span className="note">(stock)</span></> : <span className="note">stock</span>, 'greeting', 'greeting', 'their first words to you')}
       {!mute && BARK.map(([on, label]) => { const xs = m.barks?.[on]?.filter(Boolean) ?? [];
         return <span key={on}>{row(`bark-${on}`, '💭', label, xs.length ? xs.map(x => `“${x}”`).join(' · ') : <span className="note">the stock lines</span>, BARK_FIELD[on], `lines when ${label.toLowerCase()}`, 'one of these is said as it happens')}</span>; })}

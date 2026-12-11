@@ -10,7 +10,7 @@ import { join } from 'node:path';
 import { PassThrough } from 'node:stream';
 import { afterAll, describe, expect, it } from 'vitest';
 import { newGame, step } from '../src/engine';
-import { newMerc } from '../src/engine/roster';
+import { newMerc, voiceSetOf } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { barkOf, greetingOf, mercCardLine } from '../src/engine/quest/dialogue';
 import type { ArtSet, EditField, GameState, LookEdits, PoseKey, UnitLook } from '../src/engine/types';
@@ -224,7 +224,30 @@ describe('D-1103 point 1259: every flavor line is an edit, stored as typed', () 
     expect(s.roster.thralls[0]!.speechExamples).toEqual(['I will.', 'Not again.']);
     const text = lines.join('\n');
     expect(text).toContain('  Speech samples: “I will.” · “Not again.”');
-    expect(text).toContain('`edit th1 speechExamples|speech|persona|greeting|barkJob|barkQuest|barkGift <text>`');
+    expect(text).toContain('`edit th1 speechExamples|speech|persona|voice|greeting|barkJob|barkQuest|barkGift <text>`'); // point 1402: and its voice
     expect(text).toContain('Greeting:');
+  });
+
+  it('D-1103 point 1402: a thrall picks any disposition\'s voice set; it stays through a disposition change; empty goes back; a captive has none', () => {
+    let s: GameState = newGame({ seed: 4 });
+    const th = newMerc(s, { rng: seedRng(99), id: 'm901', thrall: true });
+    th.disposition = 'Defiant';
+    s.roster.thralls.push(th);
+    const g = th.traits.find(t => t.kind === 'gender')!.name, setOf = () => voiceSetOf(s.roster.thralls[0]!);
+    expect(setOf()).toBe(`thrall-defiant--${g}`);
+    s = step(s, { t: 'edit', merc: th.id, field: 'voice', value: 'content in slavery' }).state;
+    expect(s.roster.thralls[0]!.thrallVoice).toBe('Content in slavery');
+    expect(setOf()).toBe(`thrall-content-in-slavery--${g}`);
+    s = step(s, { t: 'edit', merc: th.id, field: 'disposition', value: 'Longing' }).state;
+    expect(setOf()).toBe(`thrall-content-in-slavery--${g}`); // the pick stays
+    expect(step(s, { t: 'edit', merc: th.id, field: 'voice', value: 'crusader' }).events.some(e => e.t === 'error')).toBe(true); // a merc archetype is no thrall set
+    const lines: string[] = [];
+    s = editCmd(s, ['th1', 'voice'], l => lines.push(l));
+    expect(s.roster.thralls[0]!.thrallVoice).toBeUndefined();
+    expect(setOf()).toBe(`thrall-longing--${g}`);
+    expect(lines.join('\n')).toContain("  Voice: Longing (its disposition's)");
+    const cap = newMerc(s, { rng: seedRng(98), id: 'm902', captive: true });
+    s.roster.pens.push(cap);
+    expect(step(s, { t: 'edit', merc: cap.id, field: 'voice', value: 'Longing' }).events.some(e => e.t === 'error')).toBe(true);
   });
 });

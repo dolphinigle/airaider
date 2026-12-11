@@ -78,10 +78,10 @@ const hyphen = (n: string): string => n.toLowerCase().replace(/[^a-z0-9]+/g, '-'
 /** D-0761, D-0785, D-0954: a unit's voice set (E-0365's ids: the archetype's name in hyphens, then the gender): its `voice` pick, else its
  *  first archetype; a thrall the set of that archetype's thrall temperament (`thrall-<temperament>--<gender>`, D-0861); null without
  *  either. Looks only: the GUI plays the set's clips. */
-export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { thrall?: boolean; disposition?: string }): string | null {
+export function voiceSetOf(m: Pick<Merc, 'voice' | 'archetypes' | 'traits'> & { thrall?: boolean; disposition?: string; thrallVoice?: string }): string | null {
   const g = m.traits.find(t => t.kind === 'gender')?.name, a = archetypeName(m.voice ?? m.archetypes?.[0] ?? '');
   if (!a || (g !== 'man' && g !== 'woman')) return null;
-  return m.thrall ? `thrall-${hyphen(m.disposition ?? ARCHETYPES.find(x => x.name === a)!.temperament)}--${g}` : `${hyphen(a)}--${g}`; // D-1103 point 1141: its stored disposition
+  return m.thrall ? `thrall-${hyphen(m.thrallVoice ?? m.disposition ?? ARCHETYPES.find(x => x.name === a)!.temperament)}--${g}` : `${hyphen(a)}--${g}`; // D-1103 point 1141: its stored disposition
 }
 
 /** D-1103 point 1383 (the designer: "add Broken, Well trained obedience, Content in slavery, Longing, Brainwashed, and one that covers

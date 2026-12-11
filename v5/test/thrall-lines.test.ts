@@ -190,7 +190,7 @@ describe('D-1103 point 1388: a thrall\'s greeting and lines are editable like a 
     const card = renderScreen(s, []);
     expect(card).toContain('Greeting: “Back again. I kept the floor clean.”');
     expect(card).toContain('given a job “Fine. I am on it.”');
-    expect(card).toMatch(/edit \S+ speechExamples\|speech\|persona\|greeting\|barkJob\|barkQuest\|barkGift/);
+    expect(card).toMatch(/edit \S+ speechExamples\|speech\|persona\|voice\|greeting\|barkJob\|barkQuest\|barkGift/);
   });
   it('a disposition change keeps the player\'s lines, drops the AI\'s, asks again, and the new reply leaves the player\'s alone', () => {
     let { s, id } = made();

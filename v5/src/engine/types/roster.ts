@@ -110,6 +110,7 @@ export interface Merc {
    *  flavor text things", "(and editable as usual)"): a thrall's temperament, one of the thrall table's 20 (D-0861; roster's TEMPERAMENTS),
    *  stored when the captive is made a thrall (its first archetype's), the player's to change; absent: read from the archetype (dispositionOf) */
   disposition?: string;
+  thrallVoice?: string;    // D-1103 point 1402: a thrall's voice set, by the disposition whose set it speaks with (the player's pick); absent: its disposition's
   voice?: string;          // D-0785: the dealt archetype whose voice set they speak with (the recruit AI's pick); absent: the first of `archetypes`
   backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
   joined: number;          // week hired or kept
