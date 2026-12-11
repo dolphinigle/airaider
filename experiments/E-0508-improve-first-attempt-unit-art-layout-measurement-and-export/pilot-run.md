@@ -78,3 +78,9 @@ The verified merc media landed at `cef86a33a6699ce4d5f9b002dd34a2cf926df926` bef
 | `index.html` | `dfbb2b015cc3fb4fbaab687c2694319d6b1d26d8f29330649b9db92da69efba7` |
 
 The bulk queue remains uncaptured and unarmed. All pilot artifacts stay archived under their original versions.
+
+## Two-look review-view pilot preparation
+
+[pilot-grounded-looks.json](pilot-grounded-looks.json) fixes two further untouched first attempts. `orc-man/thrall-cooking-2` has light gear with two separate tan rawhide wrist cuffs and a bread peel. `elf-woman/thrall-alchemy-3` has middle gear with a collar and separate dark iron wrist manacles, plus a paired mortar and pestle. Neither appeared in the earlier pilots. The unchanged gear-v4 prompts matched temporary preparations at 756/1,174 words for the cook and 737/1,153 for the alchemist.
+
+[pilot-grounded.py](pilot-grounded.py) reuses the subscription and one-combined-read pipeline in a separate `raw/first-attempt-pilot-v3` capture. Its cap is four new source images and two Luna-medium reads. The ungridded grounded crop replaces the previous Image 1 within the same five or six review attachments. Before a read, the launcher checks the PNG and layout hashes, rejects the previous clean strip as an extra input, and verifies the 1.15 MP cap. It retains the exact viewed PNG and layout sidecar in the receipt index. A code-only preparation verified the two exact prompt pairs and checked the previous strip rejection. No capture or request was made during setup.
