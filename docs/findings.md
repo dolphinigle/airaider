@@ -375,6 +375,7 @@ Rules:
 - **A cutter-only offline fixture does not prove that serialized delivery evidence will validate before a paid-in-quota image draw.** E-0492 contact v1 stopped after one retained edit and no review because tuples differed from equivalent JSON arrays. The continuation exercises the actual exact-evidence guard, rejects altered numbers, normalizes only JSON representation, and recovered the same image without another draw. (E-0492)
 - **Separate visual booleans and freeform notes can contradict each other.** One mandatory category-keyed null-or-reason map derives both flags and reasons; uncertain findings remain holds. (E-0508)
 - **A generic reviewer demand for combat gear or floor attachment invents requirements for workers who attack with tools and wear unlinked cuffs.** Bind criteria to authored attack items and rest tethers; preserve the original held receipts and independent restraint uncertainty. (E-0508)
+- **A provider refusal parser depended on rg absent from the systemd PATH, turning one moderation hold into a whole-queue stop.** Validate the exact service environment before draws; terminal per-asset refusals stay quarantined while unrelated untouched assets continue. Preserve ambiguous attempts without retry. (E-0508)
 
 ## Open
 

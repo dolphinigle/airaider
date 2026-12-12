@@ -5,7 +5,7 @@ date: 2026-12-12
 status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
-verdict: Avoidable geometry and review failures corrected; merc continuation viable, thrall restraint visibility still unresolved
+verdict: Geometry fixes adopted; first merc bulk stopped on refusal-classifier dependency, recovery in progress; thralls remain held
 decisions: [D-1258]
 commit: 305317363
 ---
@@ -50,4 +50,8 @@ Adopt the source-bound tooling corrections in D-1258. They remove proven process
 
 The authored-scope fixture and merc-only routing smoke passed with zero providers. The scoped smoke f1ce4e42070058bd81f281bcaa50a752c82a69cfb9f941e3ed09ffd43210332f routed1,583 IDs on slots0/1, rejected an injected thrall before work and passed13 quota/scheduler tests. Main is pushed. Fresh merc-only capture eaefe67515774b8820cda4be5a9113f62270c451c61098b5ea00c2462e90835b contains1,583 pending IDs, zero remote/local overlaps, at most3,166 source roles and at most one combined read per new sprite version. The image-free20:53:50UTC meter showed55% weekly remaining in the same subscription window. Window1 started at20:55:01UTC; service airaider-e0508-fresh-production-v4-w1 is active/running and the first merc catkin-woman/unorthodox-ranged-2 has its durable splash request. This is a running request, not a completed image.
 
-Monitor the durable fresh merc run; publish only verified media before its registry. Thralls remain paused with retained sources. A later source-design trial needs its own bounded record and new image versions; these images do not get a second vision call.
+The initial active status did not establish a durable successful run. Window1 stopped at21:09:24UTC Dec11 after14minutes and remained stopped until the designer asked at14:02UTC Dec12. Its nine claims produced17native images and six combined Luna receipts: one verified/published, five sprite holds, one native hold, one provider-blocked sheet and one deferred complete pair;1,574 untouched. The published orc-woman/beast-form-3 has media commit281463793308636ccbad3d5a9241becadeb8b0ea and game registry40305315b3d7b0f270eeaa11d02b8f4e7dc614fb. The coordinator missed the stop; the old board was stale.
+
+The immediate cause was a provider moderation refusal for orc-woman/firearm-2 sheet, followed by missing rg in the systemd PATH. Both refusal-parser branches failed and reported ambiguous exit76, stopping the whole window. The original provider error, attempt, requests and outcomes stay intact. No refused image is retried or rewritten. A fresh continuation must classify proven per-asset refusals, quarantine ambiguous attempts, validate its exact service environment, preserve every completed read and carry only the proven no-review pair plus untouched inventory. Expected1,575 candidates, merc-only.
+
+Complete that bounded queue fix, then resume verified media-first production. Thralls remain paused. A later thrall source-design trial needs its own bounded record and new image versions; existing images do not get a second vision call.
