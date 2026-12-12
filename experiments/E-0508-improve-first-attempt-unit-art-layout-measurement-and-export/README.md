@@ -6,7 +6,7 @@ status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
 verdict: Geometry fixes adopted; first merc bulk stopped on refusal-classifier dependency, recovery in progress; thralls remain held
-decisions: [D-1258]
+decisions: [D-1258, D-1259]
 commit: 305317363
 ---
 
@@ -54,4 +54,6 @@ The initial active status did not establish a durable successful run. Window1 st
 
 The immediate cause was a provider moderation refusal for orc-woman/firearm-2 sheet, followed by missing rg in the systemd PATH. Both refusal-parser branches failed and reported ambiguous exit76, stopping the whole window. The original provider error, attempt, requests and outcomes stay intact. No refused image is retried or rewritten. A fresh continuation must classify proven per-asset refusals, quarantine ambiguous attempts, validate its exact service environment, preserve every completed read and carry only the proven no-review pair plus untouched inventory. Expected1,575 candidates, merc-only.
 
-Complete that bounded queue fix, then resume verified media-first production. Thralls remain paused. A later thrall source-design trial needs its own bounded record and new image versions; existing images do not get a second vision call.
+The designer then required, verbatim: "can u ensure you dont stop like that again until finished?". D-1259 adopts durable receipt-based supervision, crash recovery with backoff, per-asset quarantine and official quota waits. The future merc-physical-v1 review also removes unrequested luminous effects and alternate-facing walk requirements, while preserving actual held receipts. Its full normal/standing prompts are six words shorter; the code-only exact replay manifest bd9c6a32c026fd2b7baee9c5f4fa9f21689b65c1546843b74c7854ca68612b33 proves the old Elf lightning receipt stays byte-exact and held.
+
+Complete the queue fix and crash/no-duplicate regression, then resume verified media-first production. Thralls remain paused. A later thrall source-design trial needs its own bounded record and new image versions; existing images do not get a second vision call.
