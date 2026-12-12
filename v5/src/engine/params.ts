@@ -760,6 +760,9 @@ export const P = {
       howling: { label: 'Howling Nights', points: -3, weeks: 1 },
       dreams: { label: 'Bad Dreams', points: -3, weeks: 1 },
       hum: { label: 'Dread Hum', points: -5, weeks: 2 },
+      // D-1103 point 1461: the week's tiny story (week/index.ts weekStory): a fixed ±1 Morale for the next week
+      storyUp: { label: 'A good week at work', points: 1, weeks: 1, morale: 1 },
+      storyDown: { label: 'A bad week at work', points: -1, weeks: 1, morale: -1 },
     } as Record<string, { label: string; points: number; weeks: number; perOpinion?: number; morale?: number }>,
   },
   // The chain chemistry → opinion → status (point 435). Every number is the page's (points 440-449); Claude's ones are marked.
@@ -1376,6 +1379,7 @@ innRows: [
     moraleSwing: 1,          // D-0600: a Morale change this big in a week is something to talk about
     bigSpeakers: 5,          // D-0629, D-0782: on a big occasion (a death, a Prestige rung paid: a step or a new standing) up to this many mercs speak of it
     reportSpeakers: [2, 3],  // D-0320: the report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top; D-1103 point 745: back
+    storyChars: 220,         // D-1103 point 1461: the week's tiny story, one or two short sentences
     reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap; D-1103 point 745: back from D-1180's 12
     rareStar: 4,             // D-0630: a find, a newcomer or a found relic at this star or more is rare, something to talk about
     oddsBands: [0.85, 0.6, 0.4, 0.15], // D-1156 (D-1103 point 640): a check's pass chance at or over each floor reads as dialogue's ODDS_WORDS, in order; under the last, the last word

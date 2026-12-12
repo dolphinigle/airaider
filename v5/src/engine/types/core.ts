@@ -168,6 +168,7 @@ export interface WeekReport {
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
   blueprints?: BlueprintGot[];           // D-1103 point 1305: the blueprints the factions sent this week (a popup each; the line stays in lines)
   epithet?: EpithetNaming;  // this week’s award, named on the report call
+  story?: WeekStory;                     // D-1103 point 1461: the week's tiny story of one base worker (week/index.ts weekStory; ±1 Morale next week)
   company?: string[];                    // D-1123: "In the company": the relationship notices posted since the last report (engine/relations)
 }
 /** D-0543: a skill that went up this week, from level `from` to `to`. */
@@ -186,6 +187,11 @@ export interface ReportSkillXp {
 
 /** D-0540: what a unit did this week, the key of its report comment. */
 export type ReportDid = 'quest' | 'work' | 'lesson' | 'patient' | 'loan' | 'idle';
+/** D-1103 point 1461 (the designer: "end of week should pick a random base worker and give it a tiny story with tiny effect (eg a random
+ *  +1 or -1 morale) (eg x baked some delicious cookies this week)" / "(it should be ai written and written in the same prompt that have
+ *  dialogues)"): the merc, where it worked, whether it went well (+1 Morale next week) or not (−1), and the story: a stock line until
+ *  the report's AI call writes it (`ai`). */
+export interface WeekStory { unit: string; building: string; up: boolean; text: string; ai?: true }
 /** D-0600: what a report note is about, most notable first (week/notes.ts NOTE_RANK): its stock lines' key and the face's mood. */
 export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' | 'ticket' | 'rich' | 'skill' | 'win' | 'loss' | 'newcomer' | 'built' | 'hungry' | 'sank' | 'cheered' | 'demoted'
   | 'lesson' | 'loan' | 'patient' | 'idle' | 'work'

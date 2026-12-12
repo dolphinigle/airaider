@@ -335,7 +335,7 @@ export function reportRequest(s: GameState): void {
   const r = s.report;
   if (!r) return;
   const heads = paperHeads(s), epithet = r.epithet;
-  if (!r.notes?.length && !heads.length && !epithet) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
+  if (!r.notes?.length && !heads.length && !epithet && !r.story) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
   const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
@@ -355,7 +355,10 @@ export function reportRequest(s: GameState): void {
     const m = findUnit(s, e.comment!.unit);
     speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: newsWords(e), paper: { id: e.id, week: e.week, title: e.title } });
   }
-  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}),
+  // D-1103 point 1461: the week's tiny story rides on this call too: the merc in words (name, persona, tone), where it worked, good or bad
+  const sm = r.story ? findUnit(s, r.story.unit) : undefined;
+  const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up } : undefined;
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
 
@@ -600,6 +603,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     }
     case 'report':
       if (req.epithet) f('title', nameOf(out.title, P.epithets.titleChars));
+      if (req.story) f('story', line(out.story, P.ai.storyChars, { min: 8 })); // D-1103 point 1461
       req.speakers.forEach((x, i) => { // D-0627: a line and a face (a bare string still reads as a line with no face)
         const v = out[`n${i + 1}`], o = typeof v === 'string' ? { text: v } : obj(v), text = shortUtterance(unlabel(o.text, [x.who.split(' (')[0]!]));
         const face = pickOne(o.face, FACE_NAMES);
@@ -860,6 +864,7 @@ function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknow
     if (e?.comment) e.comment = { unit: x.unit, line: v!.text, ...(v!.face ? { face: v!.face } : {}) };
   });
   if (s.report?.week !== Number(req.ref)) return;
+  if (req.story && s.report.story?.unit === req.story.unit && typeof ok.story === 'string') s.report.story = { ...s.report.story, text: ok.story, ai: true }; // D-1103 point 1461
   s.report.bubbles = req.speakers.flatMap((x, i) => {
     const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined;
     return v && !x.paper ? [{ unit: x.unit, line: v.text, about: x.about, ...(v.face ? { face: v.face } : {}) }] : []; // D-0627

@@ -23,6 +23,16 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}.${x.ties ? ` Background: ${x.ties}.` : ''}`), // D-1123, D-1159: a tie to a speaker the subject names, as background
   ] : [];
   const fields = Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, obj({ text: str, face: strEnum(FACES) })]));
+  // D-1103 point 1461 (the designer: "a random base worker and give it a tiny story with tiny effect ... (eg x baked some delicious cookies
+  // this week)" / "(it should be ai written and written in the same prompt that have dialogues)"): the week's tiny story, its merc,
+  // its Job's building and whether it went well, the engine's
+  if (r.story) {
+    const st = r.story, first = st.who.split(/[ ,(]/)[0];
+    if (!lines.length) lines.push("The week ends at a mercenary company's base.");
+    lines.push('', `${st.who} worked at the ${st.at} this week.`,
+      `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
+    fields.story = str;
+  }
   if (r.epithet) {
     const e = r.epithet;
     lines.push(`${e.name} ${e.feat}. ${e.detail}`.trim(), 'title: a short nickname the company would give this merc for that deed. Draw on their background.');

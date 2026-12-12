@@ -415,3 +415,13 @@
 .wr-mk-good img, .wr-mk-good svg, .wr-mk-good .gi-emo { width: 56px; height: 56px; font-size: 44px; line-height: 56px; }
 .wr-mk-good { font: 700 var(--t-md) var(--body); border-color: var(--gold); }
 .wr-mk-row + .wr-mk-row { padding-top: var(--s2); border-top: 1px dashed var(--gold); }
+
+/* D-1103 point 1461: the week's tiny story of one base worker */
+.wr-story { display: flex; align-items: center; gap: var(--s2); margin: 0 0 var(--s2); padding: var(--s2); border: 2px solid var(--edge); border-radius: var(--r); background: var(--card); }
+.wr-story.good { border-color: var(--ok); }
+.wr-story.bad { border-color: var(--bad); }
+.wr-story .face.big { width: var(--face-xs); height: var(--face-xs); border-radius: var(--r); }
+.wr-storyb { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.wr-storyb p { margin: 0; font-style: italic; }
+.wr-storyh { font-weight: 700; font-size: var(--t-sm); color: var(--muted); }
+.wr-storyb .chip { align-self: flex-start; }

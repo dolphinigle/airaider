@@ -41,7 +41,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Dormitory: {
     icon: '🛏️', gold: 'Softer Beds', role: 'Mercs sleep here. Each room is one more merc you can hire, and what they keep in their rooms is their Quarters Morale.', build: 'Bunks, a door, a lamp.', noun: 'furnishings', // D-1136: Quarters
     steps: [s('Bunkhouse', 'Proper bunks and a stove in the corner.'), s('Barracks', 'Stone walls and a locker for every blade.'), s("Officers' Quarters", 'A room each, and a key to it.')],
-    card: 'Rooms and Quarters for your mercs', items: { Blankets: 'Blankets', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Luxury furniture': 'Upholstered Suites' },
+    card: 'Rooms and Quarters for your mercs', items: { Blankets: 'Blankets', Furniture: 'Chairs and Cots', Cushions: 'Cushions', 'Velvet drapes': 'Velvet Drapes', 'Luxury furniture': 'Upholstered Suites' },
   },
   'Mess Hall': {
     icon: '🍲', gold: 'Hearty Portions', role: 'Mercs eat here. What they eat is their Food Morale.', build: 'Lay the tables.', noun: 'dishes',
@@ -63,7 +63,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     icon: '🛁', gold: 'Hotter Water', role: 'Mercs wash here. Their baths and kit are their Hygiene Morale.', build: 'Heat the first tub.', noun: 'comforts',
     steps: [s('Sauna', 'Hot stones and a cold plunge.'), s('Tiled Baths', 'Warm tiles, clean water.'), s('Marble Thermae', "A bath fit for a lord's guard.")],
     items: {
-      'Hot bath': 'Hot Bath', 'Very hot bath': 'Coal Stove', 'Bath oil': 'Bath Oil', 'Lye wash': 'Lye Wash', Soap: 'Soap Bars', Incense: 'Incense Steam',
+      'Hot bath': 'Hot Bath', 'Privy paper': 'Privy Paper', 'Bath oil': 'Bath Oil', 'Lye wash': 'Lye Wash', Soap: 'Soap Bars', Incense: 'Incense Steam',
       Towels: 'Wool Towels', Perfume: 'Perfume', Lotions: 'Lotions', 'Steam room': 'Ember Steam Room',
     },
   },

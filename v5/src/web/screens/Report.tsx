@@ -368,6 +368,23 @@ function Say({ s, t, inline }: { s: GameState; t: ReportTalk; inline?: boolean }
   );
 }
 
+/** D-1103 point 1461: the week's tiny story of one base worker (report.story): its face, the story (the AI's, else the stock line), where it
+ *  worked and its ±1 Morale next week. */
+function WeekStory({ s }: { s: GameState }) {
+  const card = useUnitCard(), st = s.report?.story, m = st ? unitById(s, st.unit) : undefined;
+  if (!st || !m) return null;
+  return (
+    <div className={`wr-story ${st.up ? 'good' : 'bad'}`} data-testid="week-story" data-unit={st.unit} data-up={st.up}>
+      <span className="wr-sayface" data-card={st.unit} {...cardPress(() => card.openUnit(st.unit))}><Face m={m} name={m.name} big mood={st.up ? 'happy' : 'serious'} /></span>
+      <div className="wr-storyb">
+        <span className="wr-storyh"><span aria-hidden="true">📖</span> A story from the {st.building}</span>
+        <p>{st.text}</p>
+        <Chip size="sm" icon="🙂" n={st.up ? '+1' : '−1'} text="Morale next week" tone={st.up ? 'ok' : 'bad'} tip={[st.up ? 'A good week at work' : 'A bad week at work', `${m.name.split(' ')[0]}: ${st.up ? '+1' : '−1'} Morale through next week`]} />
+      </div>
+    </div>
+  );
+}
+
 /** One fact as a row: the picture (the unit's face, the mood's when it speaks here; a good; a building), the unit's name, the short
  *  label and the chips, the longer line small, then its unit's comment. */
 function FactRow({ s, f, say }: { s: GameState; f: TopicFact; say?: ReportTalk }) {
@@ -719,7 +736,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
         <span className="wr-cta">{cta}</span>
       </div>
       <div className="wr-pagebody" key={on} data-page={on}>
-        {on === 'week' && <Sections s={s} />}
+        {on === 'week' && <><WeekStory s={s} /><Sections s={s} /></>}
         {on === 'base' && <>
           <WeekStrip s={s} />
           {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}

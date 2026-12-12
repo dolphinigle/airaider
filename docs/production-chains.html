@@ -242,11 +242,11 @@ td .chips + .chips { margin-top: 4px; }
       <tbody>
         <tr><td class="name">Food · Mess Hall</td><td>vegetables, fruit, mushrooms, fish</td><td>soup, eggs, meat, meal</td><td>meal, bread, jerky, preserved food</td><td>sweets, feast, roast, cheese</td></tr>
         <tr><td class="name">Drink · Tavern</td><td>water, milk</td><td>juice, grog, woodenware, sugar</td><td>beer, wine, glassware, mead</td><td>liqueur, tea, iced drinks, mulled wine</td></tr>
-        <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), sand scrub (sand), salt scrub (salt)</td><td>very hot bath (coal), bath oil, lye</td><td>towels (wool), bath salts, wash basins (pottery), incense, soap</td><td>steam room, hair dye, perfume, lotions</td></tr>
+        <tr><td class="name">Hygiene · Bathhouse</td><td>hot bath (wood), sand scrub (sand), salt scrub (salt)</td><td>privy paper (parchment, D-1103 point 1458), bath oil, lye</td><td>towels (wool), bath salts, wash basins (pottery), incense, soap</td><td>steam room, hair dye, perfume, lotions</td></tr>
         <tr><td class="name">Clothing · Laundry</td><td>linen, rags, hats</td><td>basic clothes, boots, leather</td><td>buckles, cloak, gloves, winterwear, armaments</td><td>fine clothes, jewelry, fine boots</td></tr>
         <tr><td class="name">Medicine · Infirmary</td><td>herbs, mushrooms, linen, bandages</td><td>salve, splints (planks), candles</td><td>potions, surgery (iron tools), wound wash (moonshine), holy water</td><td>medicines, spirit essence, fine surgery (steel tools), prosthetics (machinery)</td></tr>
         <tr><td class="name">Entertainment · Common Room</td><td>smokeleaf, stone, games</td><td>art, pipeweed</td><td>reading (books), fireworks (bombs), sweet resin, art, figurines, fortune telling (charms)</td><td>magicians (tomes), gem lights, opium den, fine art</td></tr>
-        <tr><td class="name">Quarters · Dormitory</td><td>hides, plank bunks (planks)</td><td>furniture + 1 of the merc's own picks (point 982)</td><td>cushions, books + 1 pick</td><td>luxury furniture, armour + 1 pick</td></tr>
+        <tr><td class="name">Quarters · Dormitory</td><td>hides, plank bunks (planks)</td><td>furniture + 1 of the merc's own picks (point 982)</td><td>cushions, velvet drapes (velvet, point 1458) + 1 pick</td><td>luxury furniture, armour + 1 pick</td></tr>
         <tr><td class="name">Thralls' Food · Thrall Mess</td><td>raw vegetables, water</td><td>gruel, grog, milk, fish</td><td>bread, meat scraps, cheese, beer</td><td>roast reward, meal, glassware, wine</td></tr>
         <tr><td class="name">Thralls' Discipline · Discipline Yard</td><td>hauling wood, scutching flax</td><td>rope binds, breaking stone, scrubbing the yard (lye), ink marks (ink)</td><td>irons (iron tools), venom (poison), cages, cudgels (practice weapons)</td><td>steel irons (steel tools), beasts, dark rites (dark essence), brands (fire essence)</td></tr>
         <tr><td class="name">Thralls' Wellbeing · Captive Yard</td><td>herbs, rags</td><td>candles, lye scrub (lye), sleeping rugs (rugs), bandages, salve</td><td>cushions, potions, chamber pots, boots, soap</td><td>medicines, herbal tea, cooling compresses (frost essence), cloak, gloves</td></tr>
@@ -482,18 +482,18 @@ const DEFAULT = {
   needs: {
     "Food": {1: [["vegetables"],["fruit"]], 2: [["meal"],["meat"]], 3: [["bread"],["jerky"],["preserved food"]], 4: [["sweets"],["feast"],["roast"]]},
     "Drink": {1: [["water"],["milk"]], 2: [["juice"],["grog"]], 3: [["beer"],["wine"],["mead"]], 4: [["liqueur"],["mulled wine"],["frost essence","iced drinks"]]},
-    "Hygiene": {1: [["wood","hot bath"],["salt","salt scrub"]], 2: [["coal","very hot bath"],["lye","lye wash"]], 3: [["soap"],["incense"],["wool","towels"]], 4: [["fragrance","perfume"],["lotions"],["fire essence","steam room"]]},
+    "Hygiene": {1: [["wood","hot bath"],["salt","salt scrub"]], 2: [["parchment","privy paper"],["lye","lye wash"]], 3: [["soap"],["incense"],["wool","towels"]], 4: [["fragrance","perfume"],["lotions"],["fire essence","steam room"]]},
     "Clothing": {1: [["linen"],["hats"]], 2: [["basic clothes"],["boots"]], 3: [["cloak"],["gloves"],["buckles"]], 4: [["fine clothes"],["fine boots"],["jewelry"]]},
     "Medicine": {1: [["herbs"],["bandages"]], 2: [["salve"],["candles"]], 3: [["potion"],["moonshine","wound wash"],["holy water"]], 4: [["medicines"],["spirit essence"],["machinery","prosthetics"]]},
     "Entertainment": {1: [["smokeleaf"],["games"]], 2: [["art"],["pipeweed"]], 3: [["sweet resin"],["books","reading nights"],["figurines"]], 4: [["opium","opium den"],["fine art"],["tomes","magicians"]]},
-    "Quarters": {1: [["hides"],["planks","plank bunks"]], 2: [["furniture"]], 3: [["cushions"],["books","bookshelves"]], 4: [["luxury furniture"],["armour","armour stands"]]}, // the Dormitory's fixed need items; each merc's own pick is from luxPool
+    "Quarters": {1: [["hides","blankets"],["planks","plank bunks"]], 2: [["furniture"]], 3: [["cushions"],["velvet","velvet drapes"]], 4: [["luxury furniture"],["armour","armour stands"]]}, // the Dormitory's fixed need items; each merc's own pick is from luxPool
     "Thralls' Food": {1: [["vegetables","raw vegetables"],["water"]], 2: [["gruel"],["grog"],["milk"],["fish"]], 3: [["bread"],["meat","meat scraps"],["cheese"],["beer"]], 4: [["roast","roast reward"],["meal"],["wine"],["preserved food"]]},
     "Thralls' Discipline": {1: [["wood","hauling wood"],["flax","scutching flax"]], 2: [["rope","rope binds"],["stone","breaking stone"],["lye","scrubbing the yard"],["ink","ink marks"]], 3: [["iron tools","irons"],["poison","venom"],["cages"],["practice weapons","cudgels"]], 4: [["steel tools","steel irons"],["beasts"],["dark essence","dark rites"],["fire essence","brands"]]},
     "Thralls' Wellbeing": {1: [["herbs"],["rags"]], 2: [["candles"],["furniture","cots"],["rugs","sleeping rugs"],["salve"]], 3: [["cushions"],["potion"],["pottery","chamber pots"],["soap"]], 4: [["medicines"],["frost essence","cooling compresses"],["cloak"],["gloves"]]},
   },
   luxPool: {
     2: ["rugs","wool","linen","pottery","woodenware","flowers","fruit","parchment","ink","games","charms","art","hats","boots","practice weapons","leather","pipeweed","mead","mana","runestones"],
-    3: ["velvet","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"],
+    3: ["books","figurines","glassware","armaments","cloak","gloves","buckles","incense","soap","wine","moonshine","sweet resin","holy water","potion","cages","poison","bombs","dye","iron tools","honey"],
     4: ["fine art","jewelry","gems","fine clothes","fine boots","fragrance","lotions","liqueur","tea","sweets","opium","beasts","steel tools","medicines","magic scrolls","tomes"],
   },
   toggles: [

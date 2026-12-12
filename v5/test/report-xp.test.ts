@@ -71,7 +71,7 @@ describe('report XP (D-0540)', () => {
     const j = jobOf(s, m.id)!, k = JOBS[j.building]![j.job]!.skill!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; s.stock.fruit = 50; // Lv 2's Morale (P.morale.forLevel[2] 3, D-1103 points 1348-1350; was 0): the two Food goods
     for (const v of Object.values(m.skills)) { v!.level = 1; v!.xp = 0; }
-    m.level = 1; m.skills[k]!.xp = skillXpNeed(1) - 0.01;
+    m.level = 1; m.skills[k]!.xp = skillXpNeed(1) - 0.01; m.moodlets = []; // D-1103 point 1461: a story's −1 from an earlier week would hold Lv 2's Morale back
     resolve(s);
     const x = s.report!.xp![m.id]!;
     expect(x.got).toBeGreaterThanOrEqual(0);
@@ -96,7 +96,7 @@ describe('report skill level-ups (D-0543)', () => {
   it('a skill one XP short levels up and is in the report, its comment and the text report', () => {
     const s = clone(s0), { m, skill } = worker(s), sk = m.skills[skill]!;
     s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall'); s.stock.vegetables = 50; s.stock.fruit = 50; // Lv 2 is supported (P.morale.forLevel[2] is 3 since D-1103 points 1348-1350, was 0): the two Food goods' Morale
-    sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = skillXpNeed(1) - 0.01;
+    sk.level = 1; sk.star = Math.max(sk.star, 3); sk.xp = skillXpNeed(1) - 0.01; m.moodlets = []; // D-1103 point 1461: no earlier story's −1
     const other = (Object.keys(m.skills) as SkillName[]).find(x => x !== skill)!; m.skills[other]!.level = Math.max(4, m.skills[other]!.level); // its top skill stays above: no level-up, only the skill-up (D-1158: 4, as a boosted Lv 1 week can carry to Lv 3)
     m.level = Math.max(...Object.values(m.skills).map(v => v!.level));
     for (const o of s.roster.mercs) if (o.id !== m.id) for (const v of Object.values(o.skills)) v!.xp = 0; // nobody else levels up at End week: level-ups outrank skill-ups for the comments, and one skill-up comment is taken

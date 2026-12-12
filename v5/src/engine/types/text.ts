@@ -87,6 +87,7 @@ export interface ThemeReq extends ReqBase {
 export interface ReportReq extends ReqBase {
   kind: 'report';
   epithet?: EpithetNaming;
+  story?: { unit: string; who: string; at: string; up: boolean }; // D-1103 point 1461: the week's tiny story: the merc (name, persona), where it worked, good or bad
   speakers: { unit: string; who: string; about: string; ties?: string; paper?: PaperRef }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
 }
 /** D-1187 (D-1103 points 764, 765): a paper headline's comment rides on the week report's call: the headline its line lands on (the log's

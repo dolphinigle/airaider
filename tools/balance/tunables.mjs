@@ -175,7 +175,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // ... until 2.0 is fine"; "can you make mine a bit lower and scriptorium a bit higher?"; "ok lets go with variant A"): a recipe's input
   // share is R80's quarter target x INPUT_SHARE_OF its input's maker x INPUT_SHARE_AT its own maker, never under INPUT_MIN of a unit a unit
   // made nor over one, so the merc company's Lv 21 workers sit at 1.0-1.1 a production building (recipes only; a toggle's draw is unchanged)
-  INPUT_SHARE_OF: { Farm: 0.8, Mine: 0.8, "Hunter's Lodge": 1.3, Kitchen: 1.2, 'Alchemy Lab': 0.85, 'Work Yard': 1.05, Workshop: 0.95, Scriptorium: 1.25 },
+  // D-1103 point 1458 (the designer: "actually just put to 1.0"): the Mine 1.0, its Hygiene coal item gone to privy paper (parchment)
+  INPUT_SHARE_OF: { Farm: 0.8, Mine: 1.0, "Hunter's Lodge": 1.3, Kitchen: 1.2, 'Alchemy Lab': 0.85, 'Work Yard': 1.05, Workshop: 0.95, Scriptorium: 1.25 },
   INPUT_SHARE_AT: { Kitchen: 0.85, 'Alchemy Lab': 1.15, Workshop: 1.05, Mine: 1.15, Scriptorium: 0.9 },
   INPUT_MIN: 0.1,
   RAW_VALUE: { gems: 4 },  // the designer (D-1046): "maybe id change gems base value to 4 (so that when mining it just produces less per tile)"; gems are made since D-1139, so no gathered good reads it

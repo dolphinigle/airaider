@@ -2337,9 +2337,9 @@
    },
    {
     "tier": 2,
-    "label": "Very hot bath",
+    "label": "Privy paper",
     "goods": [
-     "coal"
+     "parchment"
     ]
    },
    {
@@ -2639,9 +2639,9 @@
    },
    {
     "tier": 3,
-    "label": "Bookshelves",
+    "label": "Velvet drapes",
     "goods": [
-     "books"
+     "velvet"
     ]
    },
    {
@@ -2988,7 +2988,7 @@
     "runestones"
    ],
    "3": [
-    "velvet",
+    "books",
     "figurines",
     "glassware",
     "armaments",
@@ -5780,10 +5780,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Very hot bath",
+     "name": "Privy paper",
      "tier": 2,
      "consumes": [
-      "coal"
+      "parchment"
      ]
     },
     {
@@ -6201,10 +6201,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Bookshelves",
+     "name": "Velvet drapes",
      "tier": 3,
      "consumes": [
-      "books"
+      "velvet"
      ]
     },
     {

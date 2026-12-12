@@ -145,7 +145,7 @@ describe('D-1026, D-1103 point 1014: toggles are on buildings with workers only'
     // D-1103 point 982 (the designer: "isnt it a need building now?"): the Dormitory's toggles are Quarters need items, no output toggle;
     // point 1356: Plank bunks is Quarters' second T1 item, a T1 purchase
     expect(outs('Dormitory')).toEqual([]);
-    expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual([['Plank bunks', 1], ['Furniture', 2], ['Cushions', 3], ['Bookshelves', 3], ['Luxury furniture', 4], ['Armour stands', 4]]);
+    expect(treeOf('Dormitory').filter(n => n.kind === 'toggle' && n.item).map(n => [n.label, n.tier])).toEqual([['Plank bunks', 1], ['Furniture', 2], ['Cushions', 3], ['Velvet drapes', 3], ['Luxury furniture', 4], ['Armour stands', 4]]);
     for (const [name, def] of Object.entries(BUILDINGS)) {
       if (name === 'Dormitory') continue; // checked above (point 982)
       if (name === 'Captive Market' || name === 'Inn') { expect(outs(name), name).toEqual([]); continue; } // D-1103 point 1069: no toggles

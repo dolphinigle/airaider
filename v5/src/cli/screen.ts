@@ -127,6 +127,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...(r.blueprints ?? []).flatMap(b => { const w = blueprintNews(b); return [`  📐 ${w.title.toUpperCase()} ${w.headline}. ${w.lines.join(' ')}`]; }), // D-1103 point 1305: once a playthrough, at the top
       ...(innResult(s) ? [`  ${innResult(s)!.line}${innResult(s)!.came.map(t => ` [${ticketShown(t)}]`).join('')}`] : []), // the Inn's result (the designer's note)
       ...xpLines(s),
+      ...(r.story ? [`  📖 A story from the ${r.story.building}: ${r.story.text} (${r.story.up ? '+1' : '−1'} Morale next week)`] : []), // D-1103 point 1461
       ...sectionLines(s, r), // D-1180: the topic sections, each its facts then its comments ("Name: line"); D-0607: a held level-up marked "!"; D-1123: the relationship notices in The company
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
