@@ -388,4 +388,6 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0507](E-0507-preserve-coemgenus-otho-current-intimidation-art/) | Preserve Coemgenus Otho current intimidation art | playtest | done | Added Coemgenus’s exact Intimidation art as another shared work option with concept and inspiration retained. | 2026-12-12 |
 | [E-0508](E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/) | Improve first-attempt unit art layout measurement and export procedure | lab | running | Processing fixes and supervised recovery verified; quality holds remain and thrall bulk stays paused | 2026-12-12 |
 | [E-0509](E-0509-preserve-gustave-matley-current-thrall-art/) | Preserve Gustave Matley current thrall art | playtest | done | Added Gustave’s exact current field-tender art as another shared Nature option and retained its concept for inspiration. | 2026-12-12 |
+| [E-0510](E-0510-preserve-bako-amethyst-current-thrall-cook-art/) | Preserve Bako Amethyst current thrall cook art | playtest | done | Preserved Bako’s exact current cook art as another shared Cooking option and retained its look for inspiration. | 2026-12-12 |
+| [E-0511](E-0511-move-dia-scriost-from-the-summer-hold-to-quest-combat/) | Move Dia Scriost from the summer hold to quest combat | playtest | running |  | 2026-12-12 |
 <!-- index:end -->
