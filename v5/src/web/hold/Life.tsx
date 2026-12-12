@@ -34,6 +34,17 @@ function Sprite({ m, act }: { m: Merc; act: Act }) {
   const play = mercPlay(m, act), one = play ? null : mercImg(m, 'idle');
   return play ? <Frames play={play} alt="" className="hsp" fx={m} /> : one ? <><img className="hsp" src={one} alt="" /><SpriteFx m={m} /></> : null; // fx: its sprite effects (D-1103 point 1205)
 }
+/** D-1103 point 1449 (the designer: "the thrall is randomly switching between poses: damaged, rest, work, etc"): a Training Pit trainee's
+ *  pose, a new one every 1.5-3.5 s, never the same twice running. */
+const PIT_ACTS: Act[] = ['hurt', 'rest', 'work', 'serious', 'idle'];
+function PitSprite({ m }: { m: Merc }) {
+  const [act, setAct] = useState<Act>(() => PIT_ACTS[Math.floor(Math.random() * PIT_ACTS.length)]!);
+  useEffect(() => {
+    const h = window.setTimeout(() => setAct(a => { const xs = PIT_ACTS.filter(x => x !== a); return xs[Math.floor(Math.random() * xs.length)]!; }), 1500 + Math.random() * 2000);
+    return () => window.clearTimeout(h);
+  }, [act]);
+  return <span data-act={act}><Sprite m={m} act={act} /></span>;
+}
 const at = (x: number, feet: number): CSSProperties => ({ transform: `translate(${x}px, ${feet - MH * 0.985}px)` });
 
 type Trip = { id: string; path: Path; t0: number; kind: 'move' | 'out' | 'back' };
@@ -126,8 +137,8 @@ export function useLife({ s, fr, items, on, breaks, root }: { s: GameState; fr: 
   const posts = useMemo(() => !on ? null : <>
     {bodies.filter(b => !hidden.has(b.id)).map(b => {
       const m = mercs.get(b.id), sp = spotOf(b);
-      return m && <div key={b.id} className={`hmerc post${b.room === GATE ? '' : (b.pose === 'spar' ? b.flip : b.i % 2) ? ' flip' : ''}`} data-unit={b.id} data-pose={b.pose} style={at(sp.x, floorLine(fr, sp.floor) - POST)}>
-        <Sprite m={m} act={b.pose} />{b.away && (b.room === GATE ? <span className="hbub" aria-label="away on a loan">🤝</span> : <span className="hbub" aria-label="away on the quest">⚔</span>)}</div>;
+      return m && <div key={b.id} className={`hmerc post${b.room === GATE ? '' : (b.pose === 'spar' || b.pose === 'pit' || b.behind ? b.flip : b.i % 2) ? ' flip' : ''}`} data-unit={b.id} data-pose={b.pose} {...(b.behind ? { 'data-behind': b.behind } : {})} style={at(sp.x, floorLine(fr, sp.floor) - POST)}>
+        {b.pose === 'pit' ? <PitSprite m={m} /> : <Sprite m={m} act={b.pose} />}{b.away && (b.room === GATE ? <span className="hbub" aria-label="away on a loan">🤝</span> : <span className="hbub" aria-label="away on the quest">⚔</span>)}</div>;
     })}
     {brk?.phase === 'stay' && (() => {
       const m = mercs.get(brk.id), sp = roomSpot(brk.to);

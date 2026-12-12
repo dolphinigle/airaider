@@ -12,16 +12,19 @@ import { jobsOf } from '../../engine/base';
 import { BUILDINGS, DREADS, NEED_BUILDING } from '../../engine/data';
 
 export type Pt = [number, number];
-export type Pose = 'work' | 'rest' | 'leisure' | 'idle' | 'spar';
+export type Pose = 'work' | 'rest' | 'leisure' | 'idle' | 'spar' | 'pit'; // pit: D-1103 point 1449, a Training Pit trainee switching poses
 /** One merc drawn in a room: the room's first cell, its pose, and its place among the room's bodies (i of n). */
-export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean; thrall?: boolean; flip?: boolean }
+export interface Body { id: string; room: string; cell: Cell; pose: Pose; i: number; n: number; away: boolean; thrall?: boolean; flip?: boolean; behind?: string } // behind: D-1103 point 1448, the thrall a Torture Chamber worker stands behind
 
 export const SPEED = 80;                           // walkers, world units a second
 export const BREAK = { min: 20, max: 40, stay: 4 }; // seconds between breaks, and away on one
 
 const isMorale = (name: string): boolean => BUILDINGS[name]?.category === 'Morale';
 const isPrestige = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
-const WAR_ROOM = 'War Room', DORM = 'Dormitory', PRISON = 'Prison';
+const WAR_ROOM = 'War Room', DORM = 'Dormitory', PRISON = 'Prison', TORTURE_ROOM = 'Torture Chamber', PIT_ROOM = 'Training Pit';
+/** D-1103 point 1448 (the designer: "a torture chamber can have like 10 workers right? thats probably too crowded in the base sprites"): the
+ *  Torture Chamber's workers drawn at their posts; the rest stand behind a thrall each, at work there. */
+export const TORTURE_POSTS = 3;
 /** D-1103 point 1085: a thrall's rooms: its cell (the Prison) and the rooms serving its dreads (the Terror rooms). */
 const isTerror = (name: string): boolean => name === PRISON || (DREADS as readonly string[]).some(d => NEED_BUILDING[d as keyof typeof NEED_BUILDING] === name);
 
@@ -49,7 +52,7 @@ export function lifeOf(s: GameState): Body[] {
   /** D-1103 point 1160 (the designer: "merc in infirmary being cured should use their resting animation not working"): a patient rests in its bed */
   const jobPose = (id: string): Pose => (patient.has(id) ? 'rest' : 'work');
   const lounges = Object.keys(s.base.buildings).filter(n => isMorale(n) && built(n)).sort();
-  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number; thrall?: boolean; flip?: boolean }[] = [];
+  const at: { id: string; room: string; pose: Pose; away: boolean; rank: number; thrall?: boolean; flip?: boolean; behind?: string }[] = [];
   // D-1103 point 1104 (the designer: "training pit student should be animated in that building too", "same with training yard", "should
   // use their attacking poses for both trainer and trainee"): a running lesson's Trainer and trainee spar in its building, the trainee
   // after its Trainers and turned to face them
@@ -58,7 +61,10 @@ export function lifeOf(s: GameState): Body[] {
   const sparAt = (id: string, thrall?: boolean): boolean => {
     const x = spar.get(id);
     if (!x) return false;
-    at.push({ id, room: x.room, pose: 'spar', away: false, rank: x.trainee ? 0.5 : 0, ...(thrall ? { thrall: true } : {}), ...(x.trainee ? { flip: true } : {}) });
+    // D-1103 point 1449 (the designer: "training ground uses the attacking, good. training pit should use the merc work animation while the
+    // thrall is randomly switching between poses: damaged, rest, work, etc"): at the Pit the Trainer works and the trainee shifts poses
+    const pit = x.room === PIT_ROOM, pose: Pose = pit ? (x.trainee ? 'pit' : 'work') : 'spar';
+    at.push({ id, room: x.room, pose, away: false, rank: x.trainee ? 0.5 : 0, ...(thrall ? { thrall: true } : {}), ...(x.trainee ? { flip: true } : {}) });
     return true;
   };
   const terrorRooms = Object.keys(s.base.buildings).filter(n => isTerror(n) && built(n)).sort();
@@ -80,10 +86,23 @@ export function lifeOf(s: GameState): Body[] {
     if (room) at.push({ id: t.id, room, pose: room === PRISON ? 'rest' : 'idle', away: false, rank: 1, thrall: true });
   }
   for (const c of s.roster.pens ?? []) sparAt(c.id, true); // a captive trainee at the Pit (otherwise unseen in the pens)
+  // D-1103 point 1448: the Torture Chamber's workers past its first TORTURE_POSTS (in their Job's order) each stand behind a thrall at home,
+  // at work there (their work pose: a Thrall master's whip), one to a thrall, picked by hash for the week; with no thrall left, they lounge
+  const tc = s.base.buildings[TORTURE_ROOM], order = tc ? tc.jobs.flatMap(j => j.workers) : [];
+  const extra = at.filter(x => x.room === TORTURE_ROOM && x.pose === 'work').sort((a, b) => order.indexOf(a.id) - order.indexOf(b.id)).slice(TORTURE_POSTS);
+  if (extra.length) {
+    const free = at.filter(x => x.thrall && !x.away && x.room !== GATE && x.room !== TORTURE_ROOM && x.pose !== 'pit' && x.pose !== 'spar').map(x => x.id).sort((a, b) => hash(`${s.week}:${a}:whip`) - hash(`${s.week}:${b}:whip`));
+    for (const w of extra) {
+      const tid = free.shift(), tx = tid ? at.find(x => x.id === tid) : undefined;
+      if (tx) Object.assign(w, { room: tx.room, behind: tx.id, flip: true, rank: tx.rank });
+      else { const room = loungeOf(lounges, s.week, w.id); if (room) Object.assign(w, { room, pose: room === DORM ? 'rest' : 'leisure', rank: 1 }); else at.splice(at.indexOf(w), 1); }
+    }
+  }
   const out: Body[] = [];
   for (const room of new Set(at.map(x => x.room))) {
-    const here = at.filter(x => x.room === room).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
-    here.forEach((x, i) => out.push({ id: x.id, room, cell: room === GATE ? GATE_CELL : slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}) }));
+    const sorted = at.filter(x => x.room === room && !x.behind).sort((a, b) => a.rank - b.rank); // workers first, then the idle, then the squad
+    const here = sorted.flatMap(x => [x, ...at.filter(y => y.behind === x.id)]); // point 1448: a Torture Chamber worker right behind its thrall
+    here.forEach((x, i) => out.push({ id: x.id, room, cell: room === GATE ? GATE_CELL : slotOf(s, room)[0]!, pose: x.pose, i, n: here.length, away: x.away, ...(x.thrall ? { thrall: true } : {}), ...(x.flip ? { flip: true } : {}), ...(x.behind ? { behind: x.behind } : {}) }));
   }
   return out;
 }
