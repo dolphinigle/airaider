@@ -712,19 +712,6 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
         </div>
       </div>
       <MarketNews s={s} />
-      {(goods.length > 0 || decayed) && (
-        <div className="wr-ledger">
-          {goods.length > 0 && <span className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
-            <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={<GoodIcon good={x.g} />} n={signed(x.net)} tone={x.net > 0 ? 'ok' : 'bad'}
-              tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`, x.decayed > EPS && `decayed −${num(x.decayed)}`]} /></span>
-          ))}</span>}
-          {decayed && <span className="wr-decay" data-testid="report-decay" {...tip(['Decay', decayed])}>
-            <span className="wr-dlab"><span aria-hidden="true">🕸</span> decayed</span>
-            {decayGoods.map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={`−${num(n)}`} tone="bad" tip={[g, `decayed −${num(n)}`]} />)}
-            {infl > 0 && <Chip size="sm" icon="🪙" n={`−${num(infl)}`} text="inflation" tone="bad" tip={['Inflation', `−${num(infl)} gold`]} />}
-          </span>}
-        </div>
-      )}
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
       <InnResult s={s} />
       <div className="wr-pagebar">
@@ -746,6 +733,20 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
           <SkillXpBlock s={s} title="Skill XP this week" did={id => { const x = r.xp?.[id]; return x ? `${DID[x.did] ?? x.did}${x.at ? `: ${x.at}` : ''}` : ''; }} /> {/* D-1020 */}
         </>}
       </div>
+      {/* D-1103 point 1465 (the designer: "in the end of week, move the goods up/down to the bottom of the list"): under the pages */}
+      {(goods.length > 0 || decayed) && (
+        <div className="wr-ledger" data-testid="report-ledger">
+          {goods.length > 0 && <span className="wr-goods" data-testid="goods-net" {...tip(['Goods this week', 'each good\'s stock change'])}>{goods.map(x => (
+            <span key={x.g} data-good={x.g} data-net={x.net > 0 ? 'up' : 'down'}><Chip size="sm" icon={<GoodIcon good={x.g} />} n={signed(x.net)} tone={x.net > 0 ? 'ok' : 'bad'}
+              tip={[`${x.g} ${x.net > 0 ? '+' : '−'}${num(Math.abs(x.net))}`, x.quest > EPS && `from the quest +${num(x.quest)}`, x.made > EPS && `made +${num(x.made)}`, x.used > EPS && `used −${num(x.used)}`, x.decayed > EPS && `decayed −${num(x.decayed)}`]} /></span>
+          ))}</span>}
+          {decayed && <span className="wr-decay" data-testid="report-decay" {...tip(['Decay', decayed])}>
+            <span className="wr-dlab"><span aria-hidden="true">🕸</span> decayed</span>
+            {decayGoods.map(([g, n]) => <Chip key={g} size="sm" icon={<GoodIcon good={g} />} n={`−${num(n)}`} tone="bad" tip={[g, `decayed −${num(n)}`]} />)}
+            {infl > 0 && <Chip size="sm" icon="🪙" n={`−${num(infl)}`} text="inflation" tone="bad" tip={['Inflation', `−${num(infl)} gold`]} />}
+          </span>}
+        </div>
+      )}
       <Drawer open={moraleOpen} onClose={() => setMoraleOpen(false)} title="Morale" icon="🙂" testid="morale-list"><MoraleList s={s} /></Drawer>
       <Drawer open={notesOpen} onClose={() => setNotesOpen(false)} title="This week's notes" icon="📜" testid="report-notes-list"><div className="log wr-notes">{notes.map((l, i) => <div key={i}>{l}</div>)}</div></Drawer>
       <WeekPopups key={`${s.seed}:${r.week}`} s={s} pb={pb} />
