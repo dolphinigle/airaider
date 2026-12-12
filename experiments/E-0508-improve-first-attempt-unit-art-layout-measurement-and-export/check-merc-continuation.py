@@ -87,6 +87,14 @@ def main():
         assert waits == ['subscription access wait', *(['blocked on prerequisite'] * 4)]
     service = run.service_definition({'service_environment': {}}, 'offline')
     assert 'StartLimitIntervalSec=0' in service and 'RestartSec=60s' in service and 'Restart=on-failure' in service
+    reset = int(run.time()) + 900
+    meter = {'used_percent': 1, 'resets_at': reset, 'window_minutes': 10080, 'ordinary_usage_allowed': True}
+    with TemporaryDirectory() as temp, patch.object(run, 'RUN', Path(temp)):
+        for reading in (meter, {**meter, 'used_percent': 100}):
+            with patch.object(run.queue, 'read_snapshot', return_value=reading):
+                assert run.wait_for_weekly() == (None if reading['used_percent'] == 100 else meter)
+        wait = run.read(Path(temp) / 'official-wait.json')
+        assert wait == {'state': 'weekly quota wait', 'after': reset+60}
     print('Auth and four consecutive disk blockers recovered without any provider call or false completion.')
     print('Moderation isolated; next look continues. Crash preserves admitted roles and never resends ambiguity. Explicit stop persists.')
 

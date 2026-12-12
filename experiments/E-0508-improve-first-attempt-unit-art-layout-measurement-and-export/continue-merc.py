@@ -86,6 +86,15 @@ def systemd_options(env):
             *(f'--setenv={key}={value}' for key, value in env.items())]
 
 
+def weekly_window(observed):
+    reset = observed.get('resets_at')
+    if type(reset) is not int or reset <= time():
+        raise queue.quota.QuotaUnavailable(observed.get('error', 'No current official weekly reset was observed'))
+    if type(observed.get('ordinary_usage_allowed')) is not bool:
+        raise queue.quota.QuotaUnavailable('The weekly subscription access state was unavailable')
+    queue.account_window(observed, reset)
+
+
 def capture(review_commit):
     prior, pending, moderation, carry = archived()
     pilot.stopped_units()
@@ -111,7 +120,11 @@ def capture(review_commit):
     source[op] = sha256(operator).hexdigest()
     overrides[op] = operator
     meter = queue.read_snapshot()
-    queue.account_window(meter, prior['weekly_resets_at'])
+    try:
+        weekly_window(meter)
+    except (queue.quota.QuotaExhausted, queue.quota.QuotaUsageBlocked):
+        # Capture is image-free. The supervisor waits on provider access before any draw.
+        pass
     installed = {**checkpoint.remote_registry(checkpoint.remote_tip()), **read(pilot.REPO / checkpoint.REGISTRY)}
     media_tip = checkpoint.remote_tip(checkpoint.ASSET_REF, cwd=checkpoint.ASSET_REPO)
     media_paths = checkpoint.git('ls-tree', '-r', '--name-only', media_tip, '--', 'v6/merc-looks',
@@ -130,6 +143,7 @@ def capture(review_commit):
             'moderation': moderation, 'prior_terminal_sha256': OLD_END_SHA, 'pilot_evidence': pilot_evidence,
             'source_sha256': source, 'publication_sha256': publication, 'code_sha256': code,
             'renderer_index_sha256': base.render_hashes(('merc',)), 'preflight_quota': meter,
+            'prior_weekly_resets_at': prior['weekly_resets_at'],
             'service_environment': env, 'dependencies': dependencies, 'review_commit': review_commit,
             'new_source_ceiling': 2 * sum(key != PAIR for key in keys)}
     once(CAPTURE, plan)
@@ -328,17 +342,12 @@ def carry_after_reset():
 
 def wait_for_weekly():
     observed = queue.read_snapshot()
-    if 'error' in observed:
-        raise RuntimeError(observed['error'])
-    reset = observed['resets_at']
-    if observed['used_percent'] == 100:
-        if reset <= time():
-            raise RuntimeError('Weekly meter has not refreshed after its advertised reset')
-        producer.marker(RUN / 'official-wait.json', {'state': 'weekly quota wait', 'after': reset+60})
+    try:
+        weekly_window(observed)
+    except queue.quota.QuotaExhausted:
+        producer.marker(RUN / 'official-wait.json',
+                        {'state': 'weekly quota wait', 'after': observed['resets_at']+60})
         return None
-    queue.account_window(observed, reset)
-    if reset <= time():
-        raise RuntimeError('Weekly meter returned a past reset')
     return observed
 
 
