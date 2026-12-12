@@ -306,7 +306,7 @@ export function chatRequest(s: GameState, m: Merc, goOn = false): void {
   put(s, {
     id: `chat:${m.id}:${c.lines.length}`, kind: 'chat', ref: m.id, week: s.week,
     name: m.name, persona: m.thrall ? (m.persona ? `once ${m.persona.toLowerCase()}` : '') : m.persona ?? '', traits: m.traits.filter(x => x.kind === 'personality').map(x => x.name),
-    speech: m.speech ?? '', examples: voiceExamples(m), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
+    speech: m.speech ?? '', examples: voiceExamples(m), ...(m.backstory ? { bio: m.backstory } : {}), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
     ...(doing ? { doing } : {}), avatar: { name: av.name, ...(av.title ? { title: av.title } : {}) }, ...(c.context ? { context: c.context } : {}),
     lines: kept.map(l => ({ by: l.by, text: l.text })), ...(goOn ? { goOn: true } : {}), fallback: {},
   });

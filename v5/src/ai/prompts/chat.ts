@@ -19,6 +19,8 @@ export function chatPrompt(r: ChatReq): AiPrompt {
   const leader = r.thrall ? `${r.avatar.name}, your master and the company's leader` : `${r.avatar.name}, the company's leader`;
   const user = [
     `You are ${r.name}: ${about}.`,
+    // D-1103 point 1464 (the designer: "talk should get Bio though???" / "its an important description of who they are"): the bio, right under the name
+    ...(r.bio ? [`Who you are: ${r.bio.replace(/\.?$/, '.')}`] : []),
     ...(r.manner ? [`How ${me} speaks: ${r.manner}`] : r.speech ? [`How you talk: ${r.speech}.`] : []),
     ...(r.examples.length ? [`Things you have said, to show your voice only: ${r.examples.map(x => `"${x}"`).join(' ')}`] : []),
     ...(r.doing ? [`This week ${me} ${r.doing}.`] : []),

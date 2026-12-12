@@ -128,6 +128,7 @@ export interface EpithetNaming { unit: string; milestone: string; name: string; 
 export interface ChatReq extends ReqBase {
   kind: 'chat';
   name: string; persona: string; traits: string[]; speech: string; examples: string[];
+  bio?: string;                                     // D-1103 point 1464: its bio (Merc.backstory, the recruit card's), its life before the company
   thrall?: string; manner?: string;                 // a thrall's disposition (absent: a merc) and its ruled manner (THRALL_MANNER: the gagged only muffle)
   doing?: string;                                   // what it does this week, in words ("works at the Farm", "is hurt: a broken arm")
   avatar: { name: string; title?: string };         // who it talks with: the player's avatar

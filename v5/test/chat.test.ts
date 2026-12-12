@@ -109,3 +109,20 @@ describe('D-1103 point 1446: the talk with a unit', () => {
     expect(JSON.stringify(p.schema)).toContain('"shocked"');
   });
 });
+
+// D-1103 point 1464 (the designer: "talk should get Bio though???"): the unit's bio rides in the talk's prompt
+describe('D-1103 point 1464: the talk knows the unit\'s bio', () => {
+  it('a unit with a bio: the request carries it and the prompt states it; none: no line', () => {
+    let { s, id } = game();
+    s.roster.mercs.find(x => x.id === id)!.backstory = 'A former ferryman who lost his boat to a spring flood';
+    s = go(s, { t: 'chat', unit: id, text: 'Where are you from?' });
+    const r = req(s)!;
+    expect(r.bio).toBe('A former ferryman who lost his boat to a spring flood');
+    expect(promptFor(r).user).toContain('Who you are: A former ferryman who lost his boat to a spring flood.');
+    const g = game();
+    g.s.roster.mercs.find(x => x.id === g.id)!.backstory = ''; // an old card with no bio
+    g.s = go(g.s, { t: 'chat', unit: g.id, text: 'Hello.' });
+    expect(req(g.s)!.bio).toBeUndefined();
+    expect(promptFor(req(g.s)!).user).not.toContain('Who you are');
+  });
+});
