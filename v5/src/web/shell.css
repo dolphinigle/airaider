@@ -91,8 +91,6 @@ button.tb-block:hover { background: var(--dark-2); }
 /* with thralls (Terror and Control on the bar) below 1400 px: the season's week pips go (the date names the season and week; the calendar's tip keeps the rest) */
 @media (min-width: 701px) and (max-width: 1400px) { .gamebar.crowded .tb-pips { display: none; } }
 @media (min-width: 701px) and (max-width: 1300px) { .gamebar.crowded .tb-track { display: none; } .gamebar.crowded .tb-end { margin-left: auto; } } /* no room left for its name: no lone ♩ */
-/* D-1103 point 1440: the Market chip's word goes on a crowded bar (thralls held), its 🛒 and tooltip stay */
-@media (min-width: 701px) and (max-width: 1400px) { .gamebar.crowded [data-testid="market-chip"] .k-tx { display: none; } }
 
 /* the AI writing now: ✍ and a breathing ellipsis */
 .sh-busy { display: inline-flex; align-items: center; gap: 2px; font-family: "Game Emoji", var(--body); color: var(--gold-l); }
