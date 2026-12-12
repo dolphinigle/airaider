@@ -78,13 +78,11 @@ EOF
     if [[ -e "$candidate" ]]; then
         valid_png "$candidate" "$transparent" || exit 65
         mv -T -- "$candidate" "$work/$part.png"
-    elif rg -iq 'usage limit|rate limit|usage_limit|rate_limit|quota exceeded|credits exhausted|too many requests' \
-        "$work/$part-worker.txt" "$work/$part-worker.log"; then
+    elif grep -Eq ' ERROR codex_core::tools::router: error=image generation failed: http 429([[:space:]]|$)'         "$work/$part-worker.log"; then
         # The provider explicitly refused the request without producing an image.
         mv -T -- "$work/$part.attempt" "$work/$part.limit"
         exit 75
-    elif rg -iq 'moderation|content policy|safety refusal|blocked by.*policy' \
-        "$work/$part-worker.txt" "$work/$part-worker.log"; then
+    elif grep -Eq ' ERROR codex_core::tools::router: error=image generation failed: http 400.*moderation_blocked'         "$work/$part-worker.log"; then
         cp -- "$work/$part-worker.txt" "$work/$part.hold"
         [[ -s "$work/$part.hold" ]] || printf '%s\n' 'Provider moderation hold; see worker log.' >"$work/$part.hold"
         exit 65
