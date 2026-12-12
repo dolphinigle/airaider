@@ -219,7 +219,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // purchases a week by tier. D-1103 point 979, the designer: "pls fix T2, T3, and T4 so ithe bought per week is roughlY: T1 is perfect at 2.
   // T2 should be increased to 2 (its a bit too slow). T3 increased to 1.5, T4 to 1. so weeks in tier goal is roguhly, 50, then 60, then 100,
   // then 300-400 (this is the "endgame")" (was 2 / 1.5 / 1 / 0.5; point 673's 2 / 2 / 1.5 / 1 had been withdrawn by point 675)
-  PURCHASES: [2, 2, 1.5, 1],
+  // D-1103 point 1463 (the designer: "number of upgrades per week was set to be like 2 2 1.5 1 right? pls set it to just 2 everywhere.")
+  PURCHASES: [2, 2, 2, 2],
   SIDE_PEG: 0.5,                                             // side incomes = this x the weekly quest's whole surplus over its 1x part (D-1058); the designer: "for now peg side income to be half or a third of quest surplus", "side income should NEVER exceed quest surplus"
   PROGRESS_SHARE: 0.25,                                      // a check target only
   BOUGHT: 0.8,                                               // the share of a tier's purchases bought by its peak (Claude's)

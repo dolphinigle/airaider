@@ -501,7 +501,7 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Check:** `R35` (the progress never falls); the share is shown in the Core Balancing Table, not an indicator.
 - **Status:** holds (D-1100 point 22): the share is 33% at Lv 2 to 20% at Lv 6, 36% → 22% over T2, 26% → 17% over T3, 30% → 23% over T4.
 
-**R49. Purchases a week are 2 / 2 / 1.5 / 1 in T1-T4 (D-1103 point 979); a purchase's total price (gold + goods) = the progress a week ÷ purchases a week at its half-tier's middle week (R122; a worker slot at its tier's middle row); a tier step's the same at its tier's peak row (Lv 6 / 11 / 16; tier nodes run to T4, the postgame T5 upgrade is a T4.5 special at `cost.half`).** The goods are inside the price (a third, Claude's). The designer on the step: "in general, the T1->T2, T2->T3 etc upgrade that gives 10% ef should be priced between the two tier prices" and "it should be the final upgrade purchased for that" (D-1103 point 620): 3.4 / 15.6 / 49.7 WP at Lv 6 / 11 / 16 (`base.cost.tierStep` [1.1, 23] / [5.2, 104] / [16.6, 331]: WP of materials, gold). The T1 steps are 47 of T1's 123 purchases (`D.stepT1`); the stall mix and the opening simulation pay them at their price and materials.
+**R49. Purchases a week are 2 in every tier (D-1103 point 1463: "pls set it to just 2 everywhere"; point 979's 2 / 2 / 1.5 / 1 before); a purchase's total price (gold + goods) = the progress a week ÷ purchases a week at its half-tier's middle week (R122; a worker slot at its tier's middle row); a tier step's the same at its tier's peak row (Lv 6 / 11 / 16; tier nodes run to T4, the postgame T5 upgrade is a T4.5 special at `cost.half`).** The goods are inside the price (a third, Claude's). The designer on the step: "in general, the T1->T2, T2->T3 etc upgrade that gives 10% ef should be priced between the two tier prices" and "it should be the final upgrade purchased for that" (D-1103 point 620): 3.4 / 15.6 / 49.7 WP at Lv 6 / 11 / 16 (`base.cost.tierStep` [1.1, 23] / [5.2, 104] / [16.6, 331]: WP of materials, gold). The T1 steps are 47 of T1's 123 purchases (`D.stepT1`); the stall mix and the opening simulation pay them at their price and materials.
 - Designer: "pls fix T2, T3, and T4 so ithe bought per week is roughlY: T1 is perfect at 2. T2 should be increased to 2 (its a bit too slow). T3 increased to 1.5, T4 to 1. so weeks in tier goal is roguhly, 50, then 60, then 100, then 300-400 (this is the "endgame")" (D-1103 point 979); "so you SHOULD NOT decide number of weeks, insetad you should DECIDE the "number of purchases per week" in that table." / "(for the upgrade cost, rmb the price should INCLUDe material cost. for example, 33 gold can be 20 gold + 1 wood)" (2026-11-18).
 - **Reads:** Lv 3 / 9 / 14 / 19; the prices block.
 - **Check:** `R49` (`PURCHASES`; each tier's goods part + gold part = its price); `R122` the same by half.
@@ -2136,7 +2136,7 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `REWARD_CHECK_PASS` | 0.3 |
 | `ROUTE_SHARE` | 0.9 |
 | `ITEM_WP` | [0.333, 0.333, 1.3, 4.2] |
-| `PURCHASES` | [2, 2, 1.5, 1] |
+| `PURCHASES` | [2, 2, 2, 2] |
 | `SIDE_PEG` | 0.5 |
 | `PROGRESS_SHARE` | 0.25 |
 | `BOUGHT` | 0.8 |
@@ -2234,7 +2234,7 @@ Only what no ruling settles yet:
 40. *(settled: R38's room check reads from T2; the designer, 2026-12-09: "eh its fine, T1 usually thrall is very few / non existant"; D-1103 point 1276.)*
 41. *(settled: the reward table is re-placed on the ladder by the same rules (E-0406 rescale.mts) when the rungs change, D-1103 points 1278, 1334; the designer, 2026-12-09: "the reward table should just be re-scaled. the goal is there is it? for example, the "raise skill star" should coincide with tier changes")*
 42. *(settled: kept as the Hard game's squeeze; the designer, 2026-12-04: "ok i think its fine. difficlty settings should fix that i think." Lower settings ease it, FT-036; E-0445 has the numbers)*
-43. *(settled: the weeks are whatever the derivation gives at 2 / 2 / 1.5 / 1 a week; the designer, 2026-12-04: "49 75 133 207 is fine"; `PURCHASES` and `GRIND` stay)*
+43. *(settled, then moved by D-1103 point 1463 to 2 a week in every tier: "later weeks are NAUTRALLY longer anyways, due to more mercs = more decisions". Before: the weeks are whatever the derivation gives at 2 / 2 / 1.5 / 1 a week; the designer, 2026-12-04: "49 75 133 207 is fine"; `PURCHASES` and `GRIND` stay)*
 44. *(settled: R125's band 0.6-1.45, the Tailor 1.6-2.4, the Scriptorium 0.35-1.45; the designer, 2026-12-04, on the readings and the band: "the rest are fine".)*
 45. *(settled: no seeds, D-1103 point 1293.)*
 46. *(settled: "10 wood" read as 10 WP; the designer, 2026-12-04, on the readings and the band: "the rest are fine".)*

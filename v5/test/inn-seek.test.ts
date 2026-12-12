@@ -86,8 +86,18 @@ describe('the Inn\'s Wanted notice (D-0669, D-0690, D-0939)', () => {
     expect(workDoes(inn(false), 'Inn')!.join('\n')).not.toContain('Wanted notice');
     // the same rng: the named skill's lean added on top of the very leans dealt without it (a dealt lean on the skill gives way)
     const a = recruit(inn(true, 'Doctor'), 77).t, b = recruit(inn(true), 77).t;
-    expect(a.leans.filter(l => l.name !== 'Doctor')).toEqual(b.leans.filter(l => l.name !== 'Doctor'));
-    expect(a.leans).toContainEqual({ group: 'Skill', name: 'Doctor', star: minStar('Doctor'), strength: P.quest.innSeekStrength });
+    // D-1103 point 1325: the Wanted skill takes the place of the Unknown's guaranteed skill (one at random) at its star, else it is added from
+    // its lowest star (this test asserted "added on top" until the loot refit of point 1463 dealt this seed a guaranteed skill)
+    const sure = b.leans.filter(l => l.group === 'Skill' && l.strength === 'guaranteed' && l.name !== 'Doctor');
+    if (sure.length === 1) {
+      expect(a.leans.length).toBe(b.leans.length);
+      expect(a.leans).toContainEqual({ group: 'Skill', name: 'Doctor', star: Math.max(sure[0]!.star ?? 0, minStar('Doctor')), strength: P.quest.innSeekStrength });
+      expect(a.leans.filter(l => l.name !== 'Doctor')).toEqual(b.leans.filter(l => l !== sure[0] && l.name !== 'Doctor'));
+    } else {
+      expect(sure.length).toBe(0);
+      expect(a.leans.filter(l => l.name !== 'Doctor')).toEqual(b.leans.filter(l => l.name !== 'Doctor'));
+      expect(a.leans).toContainEqual({ group: 'Skill', name: 'Doctor', star: minStar('Doctor'), strength: P.quest.innSeekStrength });
+    }
   });
 
   it('D-0939 item 1: the named skill is a lean, not a guarantee: it misses sometimes and rolls its star from its lowest star up', () => {

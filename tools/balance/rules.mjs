@@ -187,7 +187,7 @@ export function checkRules(D, C, ops) {
   // R48: the progress grows (R35); its share of the company's week may dip inside a tier (D-1100 point 22: the Contracts Office, relic
   // forging and captive selling are progress "slots" too): shown in the Core Balancing Table, not an indicator
   // R49: purchases a week and one price a tier, goods inside
-  if (!eqJ(T.PURCHASES, [2, 2, 1.5, 1])) bad('R49', 'PURCHASES moved', 'PURCHASES'); // the designer's, D-1103 point 979 (was 2 / 1.5 / 1 / 0.5)
+  if (!eqJ(T.PURCHASES, [2, 2, 2, 2])) bad('R49', 'PURCHASES moved', 'PURCHASES'); // the designer's, D-1103 point 1463 (point 979: 2 / 2 / 1.5 / 1; was 2 / 1.5 / 1 / 0.5)
   D.cost.row.forEach(([g, gold], i) => { if (Math.abs(g * T.WP_TO_GOLD + gold - D.priceGold[i]) > 6) bad('R49', `T${i + 1}: goods ${g} WP + ${gold} gold is not the price ${D.priceGold[i]}`, 'derive.mjs prices'); });
   // R122 (D-1165, D-1103 points 661-669): the half-tiers. A half lasts as long as its purchases take (point 669): TX ends at the week where
   // the tier's TX purchases run out at their rate, the tier's weeks x tx / (tx + tx5); each half is priced at its middle week's row (row L
