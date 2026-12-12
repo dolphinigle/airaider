@@ -143,9 +143,9 @@
   },
   "catkin-man/intimidation-6": {
     "base": "img/units/shared/catkin-man/intimidation-6",
+    "canvas": "v3",
     "cm": 189,
     "drawnCm": 189,
-    "canvas": "v3",
     "source": "E-0512:m1066-mxkmsid0"
   },
   "catkin-man/leadership-1": {
@@ -446,9 +446,9 @@
   },
   "catkin-man/thrall-cooking-6": {
     "base": "img/units/shared/catkin-man/thrall-cooking-6",
+    "canvas": "v3",
     "cm": 186,
     "drawnCm": 186,
-    "canvas": "v3",
     "source": "E-0510:c1038-mxkm9qi7"
   },
   "catkin-man/two-handed-graceful-3": {
@@ -5650,6 +5650,14 @@
     "cm": 190,
     "drawnCm": 171.95450753084793,
     "source": "E-0450:orc-man/tailoring-4"
+  },
+  "orc-man/two-handed-graceful-4": {
+    "base": "img/units/shared/orc-man/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 188.55945654244175,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/two-handed-graceful-4"
   },
   "orc-man/two-handed-heavy-2": {
     "base": "img/units/shared/orc-man/two-handed-heavy-2",
