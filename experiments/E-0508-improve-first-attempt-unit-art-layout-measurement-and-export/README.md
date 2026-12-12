@@ -96,6 +96,13 @@ All four initial concurrent source calls then saved accepted native PNGs, with i
 
 This proves real concurrent image delivery and receipt-preserving handover, not a sustained twofold set-rate speedup. Measure new completed-set throughput and latency before revising the ETA. The live command is now `python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/parallel-merc.py status`.
 
+
+### Dec 12 progress audit, 16:39 UTC
+
+The four-worker service remained active with zero restarts. It had processed 33 sets: 11 verified and published, 16 sprite holds and six native holds. Four were active and 1,538 untouched; 1,542 candidates remained in the first pass. The source count was 73 native PNGs including two earlier carried images, with 27 combined reads. The shared weekly meter showed 3% used at 16:37:52 UTC.
+
+The first 46.5 minutes after handover completed twelve sets, about 15.5/hour, compared with the two-worker baseline of 15–16/hour. Thus the fast initial batch did not establish a sustained speedup. Twenty-eight successful post-handover source calls had median elapsed time 462 seconds versus 94 seconds earlier. These intervals include CLI orchestration, image generation and saving; the cause cannot be attributed to rendering or concurrency alone. Saved-log diagnosis across 41 baseline and 28 new successful roles found CLI session startup unchanged near half a second, native-PNG appearance moving from median 79 to 454 seconds after request, and receipt saving around eight seconds after the PNG existed. The extra delay is inside the subscription operation. Ephemeral logs lack sufficient timestamped tool-invocation events to distinguish model/tool waiting from rendering. raw/fresh-production-v6/source-latency-breakdown.json retains the evidence; no provider calls or runtime changes were made. Keep the first-pass estimate near four to five active days, plus quota waits; repairs and paused thralls remain excluded. The machine-readable audit is raw/fresh-production-v6/progress-2026-12-12T1638Z.json.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
