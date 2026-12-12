@@ -999,6 +999,11 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       if ((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) return err(ev, `${m.name} is the trainee here: stop the lesson first (a Trainer's week is teaching).`); // D-0405
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       if (j.kind === 'worker' && !workFits(s, m)) return err(ev, workBlock(s, m)); // D-1103 point 1031: only the manpower limit's worth works
+      // D-1103 point 1454 (the designer: "trainign pit trainer should remembe where they were before they were assigned there, and return once
+      // training done"): a unit put in a training building's Trainer place remembers the Job seat it leaves; any other move forgets it
+      const from = Object.values(s.base.buildings).flatMap(x => x.jobs.map((y, k) => ({ building: x.name, job: k, y }))).find(x => x.y.workers.includes(m.id));
+      if ((b.name === TRAINING || b.name === PIT) && cmd.job === 0) { if (from && from.building !== b.name && JOBS[from.building]?.[from.job]?.kind !== 'patient') m.backTo = { building: from.building, job: from.job }; }
+      else delete m.backTo;
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
       info(ev, j.kind === 'patient' ? `${m.name} rests in a bed at the ${b.name}${m.injuries.length ? `: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}.` : `${m.name} works as ${j.name} at ${b.name}.`); // D-0671: a bed, not a job
@@ -1006,6 +1011,7 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
     }
     case 'unassign': {
       const m = findUnit(s, cmd.unit);
+      if (m) delete m.backTo; // point 1454: a move by the player forgets the seat
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== cmd.unit);
       return info(ev, `${m?.name ?? cmd.unit} has no Job.`);
     }

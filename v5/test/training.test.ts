@@ -5,7 +5,7 @@ import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {
-  TRAINING, activeLessons, awayCost, endFinishedLessons, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, runHomeWork, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, unstaffedNeeds,
+  TRAINING, activeLessons, applyBaseCommand, awayCost, endFinishedLessons, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, runHomeWork, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, unstaffedNeeds,
 } from '../src/engine/base';
 import { baseLevel, improvisedAttack, lessonWeeks, weeklyXp } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -402,6 +402,36 @@ describe('D-1103 point 1054: any merc may be the Training Ground\'s Trainer', ()
     expect(ev.some(e => e.t === 'error')).toBe(false);
     s.screen = { name: 'training', id: st!.id } as typeof s.screen;
     expect(choices(s).some(c => c.cmd.t === 'lesson' && (c.cmd as { skill: string }).skill === 'Mining')).toBe(true);
+  });
+});
+
+// D-1103 point 1454 (the designer: "trainign pit trainer should remembe where they were before they were assigned there, and return once training done")
+describe('point 1454: a Trainer goes back to the Job seat it left', () => {
+  it('put in the Trainer place from a Job, it returns there when the lesson is done; a taken seat leaves it idle; a player move forgets it', () => {
+    const { s, trainer, student } = ground();
+    s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
+    const home = s.base.buildings['Work Yard']!, k = 0; // a start building
+    home.jobs[k]!.workers = [trainer.id];
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'assign', building: TRAINING, job: 0, unit: trainer.id }, ev);
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    expect(trainer.backTo).toEqual({ building: home.name, job: k });
+    expect(home.jobs[k]!.workers).not.toContain(trainer.id);
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 3 }];
+    student.skills.Cooking = { star: 4, level: 3, xp: 0 };
+    const lines = endFinishedLessons(s, [...s.base.lessons]);
+    expect(lines.some(l => l.startsWith(`${trainer.name} goes back to work`))).toBe(true);
+    expect(home.jobs[k]!.workers).toContain(trainer.id);
+    expect(trainer.backTo).toBeUndefined();
+    // again, its seat taken meanwhile: idle, and it says so
+    applyBaseCommand(s, { t: 'assign', building: TRAINING, job: 0, unit: trainer.id }, ev);
+    home.jobs[k]!.workers = Array.from({ length: 20 }, (_, i) => `x${i}`); // every seat taken
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 3 }];
+    expect(endFinishedLessons(s, [...s.base.lessons]).some(l => /is taken: idle now/.test(l))).toBe(true);
+    // a move by the player forgets the seat
+    applyBaseCommand(s, { t: 'assign', building: TRAINING, job: 0, unit: trainer.id }, ev);
+    applyBaseCommand(s, { t: 'unassign', unit: trainer.id }, ev);
+    expect(trainer.backTo).toBeUndefined();
   });
 });
 

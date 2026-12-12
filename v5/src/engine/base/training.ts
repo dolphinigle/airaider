@@ -29,7 +29,7 @@ import { manpowerWarn } from './manpower';
 import { thrallRequest } from '../text';
 import { err, findUnit, idNum, info, round1 } from '../util';
 import { loanedOut } from '../contracts/read';
-import { activeNodes, activeSlots, jobsOf } from './rules';
+import { activeNodes, activeSlots, canWork, jobsOf } from './rules';
 import { workerWp } from './wp';
 
 /**
@@ -268,6 +268,15 @@ export function endFinishedLessons(s: GameState, before: readonly Lesson[]): str
   for (const l of gone) for (const u of [l.trainer, l.student]) {
     if (now.some(x => x.trainer === u || x.student === u)) continue;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== u);
+    // D-1103 point 1454: a Trainer goes back to the Job seat it left for the Trainer place, when that seat is still there and free
+    const m = findUnit(s, u), to = m?.backTo, b = to ? s.base.buildings[to.building] : undefined, j = to ? JOBS[to.building]?.[to.job] : undefined;
+    if (m && to) {
+      delete m.backTo;
+      if (b && j && b.jobs[to.job] && canWork(m, j) && b.jobs[to.job]!.workers.length < activeSlots(activeNodes(s, b), to.job, b.name)) {
+        b.jobs[to.job]!.workers.push(m.id);
+        lines.push(`${m.name} goes back to work as ${j.name} at the ${b.name}.`);
+      } else lines.push(`${m.name}'s old place as ${j?.name ?? 'worker'} at the ${to.building} is taken: idle now.`);
+    }
   }
   return lines;
 }

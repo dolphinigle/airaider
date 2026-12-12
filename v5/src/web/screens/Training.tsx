@@ -105,15 +105,35 @@ function LessonCard({ s, cs, send, l }: Cs & { l: Lesson }) {
   );
 }
 
+/** D-1103 point 1455 (the designer: "training pit trainer / training grounds should have option to sort by skills"): a picker's sort, the
+ *  listed order (Default) or one skill's level, highest first; its skills are the ones the listed units hold. */
+function SkillSort({ ms, by, set }: { ms: Merc[]; by: SkillName | null; set: (k: SkillName | null) => void }) {
+  const skills = ALL_SKILLS.filter(k => ms.some(m => (m.skills[k]?.level ?? 0) > 0));
+  if (ms.length < 2 || !skills.length) return null;
+  return (
+    <div className="tg-sort" role="group" aria-label="Sort by a skill" data-testid="train-sort">
+      <span className="tg-sortl">Sort: <b>{by ?? 'Default'}</b></span>
+      <button type="button" className={`tg-sk all${by ? '' : ' on'}`} aria-pressed={!by} onClick={() => set(null)} {...tip(['Default order'])}>Default</button>
+      {skills.map(k => <button key={k} type="button" className={`tg-sk${k === by ? ' on' : ''}`} data-skill={k} aria-pressed={k === by} onClick={() => set(k === by ? null : k)} {...tip([`Sort by ${k}`, 'the highest level first'])}><SkillIcon skill={k} /></button>)}
+    </div>
+  );
+}
+const byLevel = <T extends { m: Merc }>(rows: T[], k: SkillName | null): T[] => (k ? [...rows].sort((a, b) => baseLevel(b.m, k) - baseLevel(a.m, k)) : rows);
+
 /** The trainees a free seat could take (the tn / pn choices), as faces. */
 function StudentPicker({ s, list, onPick }: { s: GameState; list: Choice[]; onPick: (c: Choice) => void }) {
-  const rows = list.map(c => ({ c, m: unitAt(s, (c.cmd as { id: string }).id) })).filter((x): x is { c: Choice; m: Merc } => !!x.m);
+  const [by, setBy] = useState<SkillName | null>(null);
+  const rows = byLevel(list.map(c => ({ c, m: unitAt(s, (c.cmd as { id: string }).id) })).filter((x): x is { c: Choice; m: Merc } => !!x.m), by);
   return (
-    <div className="tg-faces">{rows.map(({ c, m }) => (
-      <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, c.label], { named: true })} onClick={() => onPick(c)}>
-        <PortraitCard m={m} size="sm" />
-      </button>
-    ))}</div>
+    <>
+      <SkillSort ms={rows.map(r => r.m)} by={by} set={setBy} />
+      <div className="tg-faces">{rows.map(({ c, m }) => (
+        <button key={c.id} type="button" className="tg-face" data-testid="student-pick" {...tip([m.name, c.label], { named: true })} onClick={() => onPick(c)}>
+          <PortraitCard m={m} size="sm" />
+          {by && <span className="tg-lv"><SkillIcon skill={by} /> {baseLevel(m, by)}</span>}
+        </button>
+      ))}</div>
+    </>
   );
 }
 
@@ -182,17 +202,19 @@ function LessonPicker({ s, cs, send, building, picked, trainer }: Cs & { buildin
 
 /** The assign choices for an empty Trainer place: faces with the Job's skill level and work a week, the Job each leaves and the projected Prestige. */
 function TrainerPicker({ s, list, send, skill }: { s: GameState; list: Choice[]; send: (c: Choice) => void; skill: SkillName }) {
-  const away = new Set(awayIds(s));
+  const away = new Set(awayIds(s)), [by, setBy] = useState<SkillName | null>(null), shown = by ?? skill;
+  const rows = byLevel(list.map(c => ({ c, m: unitAt(s, (c.cmd as { unit: string }).unit) })).filter((x): x is { c: Choice; m: Merc } => !!x.m), by); // point 1455
   return (
-    <div className="tg-assign">{list.map(c => {
-      const cmd = c.cmd as { unit: string; building: string; job: number }, id = cmd.unit, m = unitAt(s, id), pv = c.preview as { level?: number; wp?: number } | undefined;
-      if (!m) return null;
+    <>
+    <SkillSort ms={rows.map(r => r.m)} by={by} set={setBy} />
+    <div className="tg-assign">{rows.map(({ c, m }) => {
+      const cmd = c.cmd as { unit: string; building: string; job: number }, id = cmd.unit, pv = c.preview as { level?: number; wp?: number } | undefined;
       const fx = assignEffect(s, id, cmd.building, cmd.job), from = fx.leaves ? s.base.buildings[fx.leaves] : undefined;
       return (
         <button key={c.id} type="button" className="tg-arow" data-testid="trainer-pick" {...tip([c.label], { named: true })} onClick={() => send(c)}>
           <PortraitCard m={m} size="xs" dim={away.has(id)} badges={away.has(id) ? [{ kind: 'away' }] : undefined} />
           <span className="tg-aname">{m.name}</span>
-          <Chip size="sm" icon={<SkillIcon skill={skill} />} n={baseLevel(m, skill)} />
+          <Chip size="sm" icon={<SkillIcon skill={shown} />} n={baseLevel(m, shown)} />
           {pv?.wp != null ? <Chip size="sm" icon="⚒" n={pv.wp} tip={['Work a week', `${pv.wp}`]} /> : <span />}
           {from ? <span className="tg-leave" data-testid="trainer-leaves" {...tip(['Leaves', from.name], { named: true })}>
             <span aria-hidden="true">⇠</span><img src={buildingImg(from.name, from.tier)} alt="" draggable={false} />
@@ -202,6 +224,7 @@ function TrainerPicker({ s, list, send, skill }: { s: GameState; list: Choice[];
         </button>
       );
     })}</div>
+    </>
   );
 }
 

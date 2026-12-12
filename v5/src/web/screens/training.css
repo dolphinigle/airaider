@@ -144,3 +144,12 @@
 .tg-tic.tg-big { display: grid; place-items: center; width: var(--face-sm, 48px); height: var(--face-sm, 48px); font-size: var(--i-lg, 28px); line-height: 1; }
 /* D-1244: a captive's conversion picks (make a thrall / win over) under the lesson picker */
 .tg-conv { display: flex; flex-direction: column; align-items: flex-start; gap: var(--s1); max-width: 260px; }
+
+/* D-1103 point 1455: the pickers' sort by a skill */
+.tg-sort { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; margin: 0 0 var(--s2); }
+.tg-sortl { font: 700 var(--t-xs)/1 var(--body); color: var(--muted); text-transform: uppercase; letter-spacing: .06em; margin-right: 2px; }
+.tg-sk { display: inline-grid; place-items: center; min-width: 34px; height: 32px; padding: 0 7px; border: 1px solid var(--edge); border-radius: var(--r-pill); background: var(--card); cursor: pointer; font: 700 var(--t-xs) var(--body); }
+.tg-sk.on { background: #f0cd6a; border-color: #8a6a1c; box-shadow: 0 0 0 2px #8a6a1c; } /* the active sort, plainly filled */
+.tg-sortl b { color: var(--ink); text-transform: none; letter-spacing: 0; }
+.tg-face { position: relative; }
+.tg-lv { position: absolute; left: 50%; bottom: -6px; transform: translateX(-50%); display: inline-flex; align-items: center; gap: 2px; padding: 0 5px; border-radius: var(--r-pill); background: var(--panel); border: 1px solid var(--edge); font: 800 var(--t-xs)/1.4 var(--mono); white-space: nowrap; }
