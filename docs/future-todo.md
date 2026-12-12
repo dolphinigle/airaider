@@ -870,3 +870,14 @@ So in v6 the player can open a conversation with any of their units (mercs, and 
 The designer, verbatim: "add todo for v7 (pls record v7 as AFTER early access); faction quest should have the quest giver appear at start of quest with ai dialogue".
 
 So in v7 a faction quest starts with its giver on the stage: the envoy who brought the card (DealFaction.envoy, "Sera, emissary of Elven Woods") appears at the quest's start and speaks to the squad through the AI, in the faction's voice (each faction's own letter style, `factions/deals.ts` HOOK), about the job ahead, and the squad answers. v5 already has the pieces: the envoy's name and title on the card, the faction's written voice, and the quest call that writes the squad's lines.
+
+## FT-099 — Gamify the events and the newspaper: more events, flavour names, an image each, a redesigned paper
+
+**Status:** open · **Reported:** 2026-12-12
+
+The designer, verbatim: "add todo to gamify event / newspaper: design more events, an event can have multiple names for flavor (eg +10% workyard can be from good forest, strong summer, etc). THEN, need to conceptualize an image for each. Later need to redesign the newspaper and make the news gamifeid and looks interestig with event images etc".
+
+In order:
+1. **More events, each with several flavour names.** Design more events (`docs/design/events.md`, the director's pool); one effect can come under several names dealt for flavour: "+10% Work Yard" as "A good forest", "A strong summer" and so on, so the same rule reads fresh week to week. The names are data (a list per event), picked by hash.
+2. **An image for each.** Conceptualize a picture for every event (and, where they differ enough, its flavour names): the concept first, for the designer's review, then the art pipeline (the image rules, AGENTS.md's art section).
+3. **Later: redesign the newspaper.** Make the week's paper gamified and good to look at (`ui-gamified-not-spreadsheet`): the events with their images, the news laid out as a real front page, not a list. A redesign: audit, a games survey and tabbed mocks first, the designer picks (the UI mock rule).
