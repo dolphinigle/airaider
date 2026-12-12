@@ -640,22 +640,26 @@ function blockedGoods(projected: GameState, name: string): BuildingKey['blocked'
 
 // ------------------------------------------------------------ Prestige on its bar to the next rung (ui-language.md section 6)
 
-export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; manpower: number; limit: number } // manpower: what it adds to the limit; limit: the manpower limit once paid (D-0815)
+export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; manpower: number; limit: number; standing?: string } // standing: D-1103 point 1452, the new standing paying it brings // manpower: what it adds to the limit; limit: the manpower limit once paid (D-0815)
 export interface PrestigeBar {
   open: boolean;              // libraryOpen: Prestige is shown at all
   held: number; inUse: number; free: number;
   projected: number;          // held after this week as planned (previewWeek's prestige.held)
   dims: { label: string; eff: number }[]; // the in-use entries the projection dims, with their efficiency
-  rungs: PrestigeRung[];      // the ladder from the last paid rung up to two past the next
+  rungs: PrestigeRung[];      // the last paid rung, the next, and the next two that bring a new standing (D-1103 point 1452; was two past the next)
   next: ReturnType<typeof nextRung>;
   grace: ReturnType<typeof graceView> & { coming: string | null }; // D-1103 point 612: the pool now ("grace 3/3") and the projected week's grace line (null: not short)
 }
 /** Prestige held, in use, free, the projection and the ladder's rungs around the next one (the top bar's track, the Prestige screen). */
 export function prestigeBar(s: GameState): PrestigeBar {
   const pp = projectWeek(s).projected.base.prestige, paid = rungsPaid(s), inUse = prestigeInUse(s), rungs: PrestigeRung[] = [];
-  for (let k = Math.max(0, paid - 1); k <= paid + 2; k++) {
-    const r = rungFor(s, k);
-    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k, s) });
+  // D-1103 point 1452 (the designer: "the prestige preview for future rewards in the prestige screen should display the ones that grant new
+  // prestige tiers instead"): past the next rung, the rungs ahead shown are the next two that raise the company's standing
+  const rises: number[] = [];
+  for (let k = paid + 1; rises.length < 2 && k < paid + 400; k++) if (standingAt(k + 1).index > standingAt(k).index) rises.push(k);
+  for (const k of [...new Set([Math.max(0, paid - 1), paid, ...rises])]) {
+    const r = rungFor(s, k), up = standingAt(k + 1).index > standingAt(k).index;
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k, s), ...(up ? { standing: standingAt(k + 1).name } : {}) });
   }
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,

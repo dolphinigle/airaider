@@ -116,3 +116,6 @@
 .fq-card.fac > .fq-new { right: 52px; }
 .fq-card:not(.fac) { padding-top: 12px; }
 .fq-card > .qb-tack { top: -13px; width: 24px; height: 24px; margin-left: -12px; }
+
+/* D-1103 point 1451: a conflict's side quest carries the conflict's mark, as its quest posters do (board.css .qb-flag.bad) */
+.fq-war { justify-self: start; display: inline-flex; align-items: center; gap: 5px; max-width: 100%; padding: 2px 10px; border-radius: 999px; background: #8e1f16; color: #fff; font: 800 var(--t-xs)/1.2 var(--body); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }

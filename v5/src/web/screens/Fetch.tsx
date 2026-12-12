@@ -8,7 +8,7 @@
 
 import { createContext, useContext, useState, type ReactNode } from 'react';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
-import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
+import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, questWar, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
 import { raceWord } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import { r1 } from '../look';
@@ -93,7 +93,8 @@ function FillPanel({ s, cs, send, f, onClose }: Cs & { f: Fetch; onClose: () => 
 }
 
 /** The ticket's frame: the tag, the client and its building, the weeks left and the reroll; under them what it wants over what it pays, and the fill beside both. */
-function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, done, want, pay, fill }: {
+function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, done, want, pay, fill, war }: {
+  war?: ReturnType<typeof questWar>; // D-1103 point 1451: a conflict's work, marked as the quest posters mark theirs
   f: Fetch; tag: ReactNode; tagTone?: string; client: string; source: string; left?: { n: number; tip: string[] }; reroll?: { c: Choice; icon: string }; send: ScreenProps['send'];
   ready: boolean; done?: string; want: ReactNode; pay: ReactNode; fill: ReactNode;
 }) {
@@ -106,6 +107,7 @@ function Ticket({ f, tag, tagTone, client, source, left, reroll, send, ready, do
       onKeyDown={e => { if (e.key === 'Enter' && e.target === e.currentTarget) openTicket(f.key); }}>
       {fresh && <span className="fq-new" data-testid="fetch-new" {...tip(['New this week', 'just dealt'])}>NEW</span>}{/* D-1103 point 1179 */}
       {fd ? <FactionRibbon d={fd} tipLines={[broughtBy(fd), `free favour when filled: ${favourWords(fd)}`]} /> : <Tack />}
+      {war && fd && <span className="fq-war" data-testid="fetch-conflict" {...tip([`${war.shape}: ${war.client.name} against ${war.foe.name}`, `taking ${war.client.name}'s side`, `filled: ${favourWords(fd)}`])}>⚔️ {war.shape} · vs {war.foe.name}</span>}{/* D-1103 point 1451 (the designer: "the side quests are missing the banner") */}
       <span className="fq-head">
         <span className={`fq-tag${tagTone ? ` ${tagTone}` : ''}`}>{tag}</span>
         <span className="fq-who" data-source={source} {...tip([client, `from the ${source}`], { named: true })}>{client}</span>
@@ -143,7 +145,7 @@ function OfferTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { o: Offer }> 
   const reroll = open ? cs.find(c => c.id === `cd${n}`) : undefined, pick = (key: 'unit' | 'relic', id: string): Choice | undefined => cs.find(c => c.cmd.t === 'offer' && c.cmd.offer === o.id && (c.cmd as Record<string, unknown>)[key] === id);
   const left = open && o.until != null ? { n: Math.max(1, o.until - s.week + 1), tip: ['Stands until', `week ${o.until}`] } : undefined;
   const drops = o.pay?.drops ?? [], tag = <span {...tip([k.name, k.rule])}><span className="fq-ic" aria-hidden="true">{k.icon}</span>{k.name}</span>;
-  const common = { f, tag, client: o.client, source: OFFICE, left, reroll: reroll ? { c: reroll, icon: '🎲' } : undefined, send, done: o.status === 'done' ? (o.result ?? 'Done') : undefined };
+  const common = { f, tag, client: o.client, source: OFFICE, left, reroll: reroll ? { c: reroll, icon: '🎲' } : undefined, send, done: o.status === 'done' ? (o.result ?? 'Done') : undefined, war: questWar(s, o.faction) };
   if (o.kind === 'supply') {
     const have = s.stock[o.good] ?? 0, accept = cs.find(c => c.id === `ca${n}`), short = have + 1e-9 < o.qty, gold = o.pay?.gold ?? o.price;
     return <Ticket {...common} ready={!!accept}
@@ -193,7 +195,7 @@ function RequestTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { r: BrokerR
   const fill = requestMatches(s, r).map(m => ({ m, c: cs.find(c => c.id === `hf${n}u${m.id.replace(/^\D+/, '')}`) })).filter(x => x.c), near = requestNear(s, r);
   const tag = <span {...tip([`${DIFF_NAME[r.difficulty] ?? r.difficulty} captive request, Lv ${r.level}`, 'A captive with every asked skill leaves the pens for good: its full worth and a bonus.'])}>
     {Array.from({ length: SKULLS[r.difficulty] ?? 1 }, (_, i) => <Skull key={i} on />)}<span>Broker</span></span>;
-  return <Ticket f={f} tag={tag} tagTone={`d-${r.difficulty}`} client={r.client} source={BROKER} send={send} ready={fill.length > 0}
+  return <Ticket f={f} tag={tag} tagTone={`d-${r.difficulty}`} client={r.client} source={BROKER} send={send} ready={fill.length > 0} war={questWar(s, r.faction)}
     left={{ n: weeks, tip: ['Weeks left', `${weeks}, through week ${r.until}`] }} reroll={reroll ? { c: reroll, icon: '↻' } : undefined}
     want={<><Obedience level={r.level} />{r.asks.map(a => <Chip key={a.skill} size="sm" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
       {r.trait && <Trait kind={r.trait.kind} value={r.trait.value} of={r.trait.kind} />}</>}

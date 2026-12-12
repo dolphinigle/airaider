@@ -59,9 +59,9 @@ function Rungs({ pb, max }: { pb: PrestigeBar; max: number }) {
   return (
     <span className="pr-rungs" aria-hidden="true">
       {pb.rungs.map(r => (
-        <span key={r.index} className={`pr-rung${r.paid ? ' paid' : ''}${r.at === pb.next.at ? ' next' : ''}${r.prize ? ' prize' : ''}`}
-          style={{ left: `${Math.min(100, (100 * r.at) / max)}%` }} {...tip([`${P_ICON} ${r.at}`, r.reward, `${manpowerWords(r.manpower)} (to ${mpText(r.limit)})`, r.paid ? 'paid' : r.prize ? '🎁 a big prize' : null])}>
-          <span className="pr-ricon">{r.icon}</span>
+        <span key={r.index} className={`pr-rung${r.paid ? ' paid' : ''}${r.at === pb.next.at ? ' next' : ''}${r.prize ? ' prize' : ''}${r.standing ? ' rise' : ''}`} data-testid={r.standing ? 'rung-rise' : undefined}
+          style={{ left: `${Math.min(100, (100 * r.at) / max)}%` }} {...tip([`${P_ICON} ${r.at}`, r.standing ? `🏅 a new standing: ${r.standing}` : null, r.reward, `${manpowerWords(r.manpower)} (to ${mpText(r.limit)})`, r.paid ? 'paid' : r.prize ? '🎁 a big prize' : null])}>
+          <span className="pr-ricon">{r.standing && !r.paid ? '🏅' : r.icon}</span>
           <span className="pr-rat">{r.at}</span>
         </span>
       ))}
@@ -168,7 +168,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
           <b className="pr-dia">{P_ICON}{g.at}</b><span>{g.reward}</span>
           <span className="pr-man" data-testid="next-rung-manpower">👥 {g.manpower > 0 ? `${manpowerWords(g.manpower)} (to ${mpText(g.limit)})` : nextManpowerText(ladderView(s).manpower) || 'no more manpower on the ladder'}</span>
           <span className="pr-left" {...tip(['To go', `now ${num(g.left)}`, `after this week ${num(after)}`])}>{after > 0 ? `${num(after)} to go after this week` : 'reached this week'}</span>
-          {g.next && <span className="pr-later" {...tip(['Next big prize', `${P_ICON}${g.next.at}: ${g.next.reward}`])}>🎁 {P_ICON}{g.next.at}</span>}
+          {(() => { const up = pb.rungs.find(r => r.standing && !r.paid); return up ? <span className="pr-later" data-testid="next-standing" {...tip(['Next standing', `${P_ICON}${up.at}: ${up.standing}`, up.reward])}>🏅 {up.standing} at {P_ICON}{up.at}</span> : null; })()}{/* D-1103 point 1452 (was the next big prize) */}
         </div>
       </Panel>
       <div className="pr-tiles" data-testid="prestige-sources">
