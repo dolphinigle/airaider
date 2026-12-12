@@ -203,7 +203,7 @@ def classify(key, work, role, inputs):
         return queue.terminal(key, work, 'source hold', role=role)
     log = (work / f'{role}-worker.log').read_text(errors='replace')
     if not receipt.SESSION.search(log) or re.search(
-            r'http 401|authentication failed|not logged in|No space left on device|command not found',
+            r'http 401\b|status(?: code)?[\s:=]+401\b|authentication failed|not logged in|No space left on device|command not found',
             log, flags=re.I):
         raise ValueError(f'{key}/{role}: subscription, filesystem or worker startup blocked; inspect retained worker log')
     return queue.terminal(key, work, 'ambiguous source hold', role=role, returncode=code)
