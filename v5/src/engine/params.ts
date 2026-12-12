@@ -389,10 +389,10 @@ export const P = {
   },
 
   // ------------------------------------------------------------ the hold (D-1200, D-1206; base/hold.ts)
-  // 5 columns, the ground and 5 floors up, 5 dug down (D-1103 point 1059; D-1206 had ~30 buildings on six floors); a slot costs
+  // 5 columns, the ground and 8 floors up, 8 dug down (D-1103 points 1059, 1439; D-1206 had ~30 buildings on six floors); a slot costs
   // `first` x its floors from the ground, mirrored up and down
   hold: {
-    cols: 5, low: -5, high: 5, // D-1103 point 1059 (the designer: "it should be five up five down i think"; there was no room for every building); was -3 / 3 (point 951)
+    cols: 5, low: -8, high: 8, // D-1103 point 1439 (the designer: "add three more upper floors and three more basement, still not enough space for all buildings"); was -5 / 5 (point 1059), -3 / 3 (point 951)
     first: 10,               // D-1103 point 1059 (the designer: "it should be 10 20 30 40 50 etc. toherwise thrall builds are at disadvatnage"): a slot costs this x its floors from the ground, up or down (was point 928's doubling)
     // D-1103 point 895: the Entrance's art tier (1-6) rises on the Prestige ladder, one tier at each step rung paid: the rung due when the
     // Core Balancing Table reaches T2, T3 and T4, T4's half boundary and Lv 21 (derived on paper since 2026-12-09, D-1103 point 1272)

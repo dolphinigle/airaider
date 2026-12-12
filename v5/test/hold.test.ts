@@ -63,7 +63,7 @@ describe('the hold (D-1200)', () => {
 
   it('prices 10 / 20 / 30 / 40 / 50 g by floors from the ground (point 1059), a listed choice that is refused short of gold', () => {
     expect([1, -1, 2, -2, -3, 4, -5, 5].map(floor => openPrice({ col: 0, floor }))).toEqual([10, 10, 20, 20, 30, 40, 50, 50]);
-    expect([P.hold.low, P.hold.high]).toEqual([-5, 5]); // point 1059: five floors down and five up
+    expect([P.hold.low, P.hold.high]).toEqual([-8, 8]); // point 1439: eight floors down and eight up (point 1059: five)
     const s = rich();
     s.screen = { name: 'base' };
     const c = choices(s).find(x => x.id === 'ho3_m1')!;
