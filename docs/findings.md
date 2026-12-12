@@ -263,6 +263,7 @@ Rules:
 - **Separate pose and vignette fields can expand shared splash concepts without changing sprite motions.** E-0501 authored all 6,410 rows with varied scenery, verified all 5,258 renderable prompt pairs, and retained every sheet prompt byte through the same renderer. Every look group has at least two settings; all existing images and mappings remain. (E-0501)
 - **Before one combined sprite read, replace tiny full-canvas thumbnails with source-bound common-scale clean crops and a dedicated invertible attack view.** Code fixtures preserve exact exports and old receipts without provider calls; clearer evidence stays inside the same vision request. (E-0508)
 - **A native cyan-to-magenta divider blend may key to opaque brown and look like clipped figure pixels.** Source-color, registered-guide and transparent-gap proofs isolated 3, 34 and 4 pixels in three saved sheets; all seven real-art or ambiguous negative fixtures still held. (E-0508)
+- **Receipt-based art recovery can isolate a proven provider refusal and preserve ambiguous attempts while continuing unrelated assets.** Saved-source regression reused both completed roles with zero provider calls; simulated authentication and four disk blockers recovered without false completion. Unattended systemd recovery uses unlimited restarts with a 60-second delay and honors an explicit stop. (E-0508)
 
 ## Doesn't work
 
