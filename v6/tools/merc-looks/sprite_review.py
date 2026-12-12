@@ -28,12 +28,20 @@ Authored open tops and fabric-covered bulges are acceptable.
 Hurt can have torn clothing. Women's busts and everyone's hips and groin stay covered);
 body_scale (consistent head, torso and limb proportions across poses, allowing posture and perspective);
 grounded (each pose has believable support at the ground line, including seated poses and strides)."""
+PHYSICAL_CRITERIA = VISUAL_CRITERIA.replace(
+    'idle, walk, work, rest (each labelled A/B pair\nshows distinct motion); attack (windup and attack read as distinct stages);\n'
+    'kit (the expected weapon, tool or natural strike reads in its active poses. Empty hands fit\nunarmed fighters);',
+    'idle, work, rest (distinct A/B motion); walk (distinct right-facing A/B strides);\n'
+    'attack (distinct windup and strike); kit (authored physical weapon, tool or body strike in action. '
+    'The game adds luminous effects.);',
+)
 SPRITE_POLICY = ('Review the clean sprite strip. Return these booleans at the top level:\n' + VISUAL_CRITERIA
                  + '\nGive every boolean. Use false when a visible defect prevents a pass. Add a short notes string naming visible defects.')
 SYSTEM = 'Inspect the attached game sprites. Return only one JSON object.'
 ATTACK_VIEW = 'cropped-attack-v1'
 KEYED_FINDINGS = 'keyed-findings-v1'
 AUTHORED_THRALL = 'thrall-authored-v1'
+PHYSICAL_MERC = 'merc-physical-v1'
 
 TOOLS = Path(__file__).resolve().parents[3] / 'tools'
 sys.path.insert(0, str(TOOLS))
@@ -242,9 +250,10 @@ Each role has "points", "items" and "sources". Use empty arrays when there are n
 {definitions.strip()}"""
     policy = SPRITE_POLICY
     if response_format == KEYED_FINDINGS:
+        criteria = PHYSICAL_CRITERIA if review_profile == PHYSICAL_MERC else VISUAL_CRITERIA
         policy = ('Use every category below in the top-level "visual" object. For each, use null for a clear pass, a short '
                   'reason for a visible defect, or "Uncertain: …" when you cannot tell.\n'
-                  + (visual_criteria or VISUAL_CRITERIA))
+                  + (visual_criteria or criteria))
     clean_view = 'Image 1 is the clean strip for visual review only.'
     if visual_view == VISUAL_VIEW:
         clean_view = 'Image 1 shows the clean exported sprites at a shared display scale. Use it for visual findings.'
@@ -332,7 +341,7 @@ def archive_legacy_delivery(directory):
             os.link(source, target)
 
 
-def run(directory, prepare_only=False, review_profile=None):
+def run(directory, prepare_only=False, review_profile=PHYSICAL_MERC):
     directory = directory.resolve()
     report_path = directory / 'report.json'
     native_path = directory / 'sprite-cut-report.json'
@@ -353,7 +362,7 @@ def run(directory, prepare_only=False, review_profile=None):
         raise ReviewHold('Unknown sprite review response format')
     if visual_view not in (None, VISUAL_VIEW) or (visual_view and response_format != KEYED_FINDINGS):
         raise ReviewHold('Unknown clean sprite review format')
-    if review_profile not in (None, AUTHORED_THRALL) or (review_profile and visual_view != VISUAL_VIEW):
+    if review_profile not in (None, AUTHORED_THRALL, PHYSICAL_MERC) or (review_profile and visual_view != VISUAL_VIEW):
         raise ReviewHold('Unknown authored sprite review profile')
     cached_assets = cache.get('sha256', {})
     prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
