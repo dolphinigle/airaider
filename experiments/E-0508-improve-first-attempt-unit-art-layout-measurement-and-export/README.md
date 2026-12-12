@@ -74,6 +74,13 @@ The enabled `airaider-e0508-merc-continuation-v5` service started Dec 12 at 14:1
 
 Own-user lingering was enabled (previously no) for logout durability. Do not promise blanket reboot recovery: the current handler treats graceful shutdown SIGTERM as a deliberate stop. Restore lingering after completion if other jobs do not need it.
 
+
+### Dec 12 progress audit, 15:35 UTC
+
+The supervised run remained active without restarts. Nineteen sets were processed: nine verified, six sprite holds and four native holds. Eight verified sets were pushed media-first to main; the ninth awaited the normal checkpoint. Two were in progress and 1,554 untouched. There were 39 native PNGs including the two retained originals, and 15 combined reads.
+
+The last hour completed 15 sets; the last 30 minutes completed eight. At 15 sets/hour, the 1,556 remaining candidates need about 104 active hours, roughly four to five days for the merc first pass. This excludes quota waits, held-art repairs and the paused thrall queue. The shared weekly meter showed 2% used at 15:35 UTC. This is an observed throughput estimate, not a completion guarantee or a claim that all sets pass. The dated machine-readable snapshot is raw/fresh-production-v5/progress-2026-12-12T1535Z.json.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
