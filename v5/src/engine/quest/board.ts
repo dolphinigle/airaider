@@ -602,6 +602,24 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   return [...(standing ? [...weekly, standing] : made), ...threats];
 }
 
+/**
+ * D-1103 point 1444 (the designer: "so i asked you whenever cold war / conflict breaks out, a related quest is guarnateed right? its
+ * missing?"): a conflict's opening card, added to this week's board when its work can't be an office offer (a Trade or Cold war with the
+ * Contracts Office unbuilt, dark, or dealing none of its kinds). A card of the week's first difficulty, made as makeBoard makes one.
+ */
+export function conflictCard(s: GameState, deal: DealPick): Quest {
+  const board = s.quest.board, d = weeklyDiffs(s)[0] ?? 'medium', squad = boardSquad(s, d === 'easy' ? squadSize(s) : 3);
+  const used = new Set(board.filter(q => q.place && !atHome(q)).map(q => questLocation(q).dir));
+  const q = makeQuest(s, d, cardSize(d, s), worldLevel(s, worldSquad(s)), squad, used, deal);
+  regionCards(s, [q], [...board, q], used);
+  Object.assign(q, questStamp(s, q));
+  fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad, offKinds(s));
+  Object.assign(q.place, questSky(s, q));
+  cardText(s, q, [...board, q]);
+  board.push(q);
+  return q;
+}
+
 /** D-1219 (FT-051): a debtor's raid is its faction's own forces (its faction type); Soldiers with no faction. */
 const debtFoe = (t: QuestThreat): string => factionFoeType(FACTION[t.faction ?? '']?.race ?? '')?.name ?? 'Soldiers';
 /**

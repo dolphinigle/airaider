@@ -362,14 +362,47 @@ describe('D-1103 point 1333: a conflict deals one of its works for sure in its o
       expect(got.length).toBeGreaterThanOrEqual(1);
       expect(got[0]!.kind).toBe('supply');
     }
-    // a Cold war at a tier-1 office (Supply only, no captive in the pens): nothing it could deal, so nothing guaranteed
+    // D-1103 point 1444: a Cold war at a tier-1 office (Supply only, no captive in the pens) can't be an offer: it is a quest card instead
     for (let seed = 1; seed <= 3; seed++) {
       const s = withFavour({ woods: 20, horde: 20 }, seed);
       s.base.buildings[OFFICE] = makeBuilding(OFFICE);
       s.factions!.relations = [ev('intelligence', s.week)];
       if (s.contracts) s.contracts.offers = [];
+      const before = s.quest.board.length;
       dealBoard(s, []);
       expect(s.contracts.offers.some(o => o.faction?.event === 'rOpen')).toBe(false);
+      expect(s.quest.board.length).toBe(before + 1);
+      expect(s.quest.board.filter(q => q.faction?.event === 'rOpen')).toHaveLength(1);
+    }
+  });
+  // D-1103 point 1444 (the designer: "so i asked you whenever cold war / conflict breaks out, a related quest is guarnateed right? its missing?")
+  it('point 1444: with no office, a Trade or Cold war deals a quest card; on a full office board, one place more; never twice', () => {
+    for (const kind of ['trade', 'intelligence'] as const) for (let seed = 1; seed <= 6; seed++) {
+      const s = withFavour({ woods: 2, horde: 2 }, seed);
+      delete s.base.buildings[OFFICE];
+      s.factions!.relations = [ev(kind, s.week)];
+      dealBoard(s, []);
+      const cards = s.quest.board.filter(q => q.faction?.event === 'rOpen');
+      expect(cards, `${kind} seed ${seed}`).toHaveLength(1);
+      expect(['woods', 'horde']).toContain(cards[0]!.faction!.id);
+      expect(cards[0]!.nodes.length).toBeGreaterThan(0);
+      // the office built the same week: the conflict's work is on the board already, so no second card (its offers roll the usual odds)
+      s.base.buildings[OFFICE] = makeBuilding(OFFICE);
+      dealBoard(s, []);
+      expect(s.quest.board.filter(q => q.faction?.event === 'rOpen')).toHaveLength(1);
+    }
+    // a full office board (its offers standing): the Trade war's offer comes as one place more
+    for (let seed = 1; seed <= 6; seed++) {
+      const s = withFavour({ woods: 20, horde: 20 }, seed);
+      s.base.buildings[OFFICE] = makeBuilding(OFFICE);
+      s.contracts.offers = [];
+      dealBoard(s, []);
+      const full = s.contracts.offers.length;
+      expect(full).toBeGreaterThan(0);
+      s.factions!.relations = [ev('trade', s.week)];
+      dealBoard(s, []);
+      expect(s.contracts.offers).toHaveLength(full + 1);
+      expect(s.contracts.offers.filter(o => o.faction?.event === 'rOpen')).toHaveLength(1);
     }
   });
 });

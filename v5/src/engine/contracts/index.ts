@@ -17,7 +17,7 @@ import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally, earnGold } from '../util';
 import { QUEST_GIVERS } from '../data/pools';
 import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
-import { worldLevel, worldSquad } from '../quest/board';
+import { conflictCard, worldLevel, worldSquad } from '../quest/board';
 import { baseLevel, laidUp, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { bark } from '../quest/dialogue';
@@ -84,6 +84,8 @@ const secondOffer = (s: GameState): number => { const b = s.base.buildings[OFFIC
 /** Offers on the board a week: the office's tier row (D-0644), and the Second Offer upgrade's one. */
 export const boardSize = (s: GameState): number => officeRow(officeTier(s)).offers + secondOffer(s);
 const KIND_NAME: Record<string, string> = { loan: 'Merc loans' };
+/** Every offer kind: a conflict's opening work is found whatever the office deals (point 1444), then placed by what it can. */
+const ALL_KINDS: readonly OfferKind[] = ['supply', 'loan', 'captive', 'relic'];
 /**
  * D-0644: what the office offers at a tier, in words for both UIs: "1 request a week · Supply of goods up to tier 1"; with
  * `from`, the kinds that tier adds over that one only ("... · Relic buyers · Captive buyers (once the pens stand)").
@@ -228,11 +230,17 @@ export function dealBoard(s: GameState, ev: GameEvent[]): void {
   // D-1103 point 1120: an open offer stands until filled, rerolled or its weeks run out (P.contracts.weeks); the places left get new ones
   const kept = (s.contracts?.offers ?? []).filter(o => o.status === 'open' && (o.until ?? s.week) >= s.week);
   s.contracts = { ...newContracts(), week: s.week, offers: closed ? [] : kept, closed: s.base.buildings[OFFICE] ? closed : '' };
-  if (closed || !s.base.buildings[OFFICE]) return;
+  // D-1103 point 1333: a Trade or Cold war starting this week deals one of its works for sure. Point 1444: always: an offer when the office
+  // can deal one of its kinds (on a full board, one place more this week), else a quest card on this week's board (conflictCard)
+  const dealt = new Set([...s.quest.board, ...s.contracts.offers].flatMap(x => (x.faction?.event ? [x.faction.event] : []))); // once a week: building the office deals again
+  const conflicts = openingDeals(s, 'offer', ALL_KINDS).filter(d => !dealt.has(d.event!.id));
+  if (closed || !s.base.buildings[OFFICE]) { for (const d of conflicts) conflictCard(s, d); return; }
   // D-0644: the kinds the office's tier deals (P.contracts.byTier)
   const pay = officePay(s), allowed = officeRow(officeTier(s)).kinds, kinds = Object.keys(P.contracts.kindWeights).filter(k => allowed.includes(k)) as OfferKind[];
-  const n = boardSize(s), fresh0 = s.contracts.offers.length;
-  const opening = openingDeals(s, 'offer', [...kinds, ...eventKinds(s)]); // D-1103 point 1333: a Trade or Cold war starting this week deals one of the new offers for sure
+  const fresh0 = s.contracts.offers.length, dealable = (d: DealPick): boolean => (relationSlot(d.event!).kinds ?? []).some(k => [...kinds, ...eventKinds(s)].includes(k));
+  const opening = conflicts.filter(dealable);
+  for (const d of conflicts.filter(d => !dealable(d))) conflictCard(s, d);
+  const n = Math.max(boardSize(s), fresh0 + opening.length);
   for (let i = fresh0; i < n; i++) {
     // D-1124 (D-1103 point 402): each offer first rolls faction-or-not; a relation event's offer is one of its kinds (trade a Supply or a relic
     // request, intelligence a loan or a captive sale; D-1137: the event's captive and relic kinds at any office tier, while the base holds one)
