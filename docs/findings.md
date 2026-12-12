@@ -264,6 +264,7 @@ Rules:
 - **Before one combined sprite read, replace tiny full-canvas thumbnails with source-bound common-scale clean crops and a dedicated invertible attack view.** Code fixtures preserve exact exports and old receipts without provider calls; clearer evidence stays inside the same vision request. (E-0508)
 - **A native cyan-to-magenta divider blend may key to opaque brown and look like clipped figure pixels.** Source-color, registered-guide and transparent-gap proofs isolated 3, 34 and 4 pixels in three saved sheets; all seven real-art or ambiguous negative fixtures still held. (E-0508)
 - **Receipt-based art recovery can isolate a proven provider refusal and preserve ambiguous attempts while continuing unrelated assets.** Saved-source regression reused both completed roles with zero provider calls; simulated authentication and four disk blockers recovered without false completion. Unattended systemd recovery uses unlimited restarts with a 60-second delay and honors an explicit stop. (E-0508)
+- **A versioned execution policy can scale one art queue from two to four disjoint workers while retaining its frozen art runtime and exact receipts.** Provider-free tests exercised four simultaneous shards and restart reuse; live handover saved both admitted old PNGs, disabled the old controller, and acquired four exclusive source slots. Throughput improvement still requires measurement. (E-0508)
 
 ## Doesn't work
 

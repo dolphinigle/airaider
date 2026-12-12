@@ -84,7 +84,15 @@ The last hour completed 15 sets; the last 30 minutes completed eight. At 15 sets
 
 ### Four-worker throughput trial
 
-The designer, verbatim: "can you do it in two parallel runs or something to speed it up?". The running queue already used two workers. D-1260 adopts a four-worker trial under one coordinator and publisher. Preserve the v5 art/runtime and every completed request or receipt; perform a versioned execution-policy handover after admitted work reaches a safe saved boundary. Extra workers own disjoint untouched IDs. No extra variants, rechecks, rerolls or paid API calls are added. Baseline throughput was fifteen processed sets/hour at 15:35 UTC; measure the new completed-set rate and latency before claiming an ETA improvement.
+The designer, verbatim: "can you do it in two parallel runs or something to speed it up?". The running queue already used two workers. D-1260 adopts a four-worker trial under one coordinator and publisher. Preserve the v5 art/runtime and every completed request or receipt; perform a versioned execution-policy handover after admitted work reaches a safe saved boundary. Extra workers own disjoint untouched IDs. No extra variants, rechecks, rerolls or paid API calls are added. Baseline throughput was fifteen processed sets/hour at 15:35 UTC and sixteen at 15:41 UTC. The source-call sample had median 94 seconds, p90 436 seconds and maximum 509 seconds, including CLI orchestration. raw/fresh-production-v5/two-worker-baseline.json retains the exact baseline.
+
+Code bf53e1dc0 added a small versioned execution wrapper. Zero-provider tests entered four simultaneous disjoint shards, processed twelve simulated fresh keys exactly once, reused a completed result/review unchanged on a second pass, and rejected an active old controller. Existing recovery tests also passed.
+
+Four-slot policy SHA `8d7d152cc777f25d510f9aac34afa6b026816106a4c91d6afcd80c290a7d7756` retains all 1,575 cohort IDs and the exact v5 art runtime/work. Drain started at 15:41:22 UTC. Both previously admitted PNGs were saved, including the slow Dual-wield sheet at 15:49:48. The old service exited and was disabled. The new service acquired the cohort and all four slot locks; handover SHA `188440e99bb5bd6fe2f82e475c321ebb97d79d70892f815eccfed3a1ac2580c3` seals the prior receipt inventory.
+
+The enabled v6 service started at 15:50:12 UTC, PID 3168800. At 15:51:12, all four source slots were active on distinct look IDs; raw/fresh-production-v6/parallel-launch-proof.json binds their requests. By 15:51:36, 22 sets were processed (nine verified, eight sprite holds, five native holds), four active and 1,549 untouched. The retained Dual-wield pair received its first read and remained held. No image or read was repeated. The ordinary-access meter was 2% used / 98% remaining.
+
+This proves four-way execution and receipt-preserving handover, not a twofold speedup. Measure new completed-set throughput and latency before revising the ETA. The live command is now `python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/parallel-merc.py status`.
 
 ## Verdict
 
@@ -95,7 +103,7 @@ Adopt the tested processing and supervision corrections. They remove proven avoi
 Monitor actual native/read/result receipts and media-first publication through the supervised merc queue. Read live counts with:
 
 ```sh
-python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/continue-merc.py status
+python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/parallel-merc.py status
 ```
 
 A live process or request proves launch only. Only verified media is installed. Keep existing holds and the 1,447 untouched thralls separate; any later source-design trial needs a bounded record and new image versions, never a second vision read on these images.
