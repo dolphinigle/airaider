@@ -1348,7 +1348,9 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
         if (cmd.memory !== undefined && Number.isFinite(cmd.memory)) { const [lo, hi] = P.ai.chatMemoryRange; c.memory = Math.round(Math.min(hi, Math.max(lo, cmd.memory))); }
         return;
       }
-      const text = cmd.text.replace(/\s+/g, ' ').trim().slice(0, P.ai.chatChars);
+      // D-1103 point 1456 (the designer: "the chat: allows to also write ACTIOn instead of dilaogue. e.g., \"touch his cheeks\""): a deed, stored between asterisks
+      const said = cmd.text.replace(/\s+/g, ' ').trim().slice(0, P.ai.chatChars), bare = said.replace(/^\*+|\*+$/g, '').trim();
+      const text = cmd.act && bare ? `*${bare}*` : said;
       s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id); // a newer line asks afresh
       // D-1103 point 1453 (the designer: "in chat should allow to enter with blank text, meaning just ask the other character to continue
       // talking / doing action"): an empty line stores nothing and asks the unit to go on

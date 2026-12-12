@@ -270,7 +270,7 @@ export type RosterCommand =
   | { t: 'lookWritten'; merc: string; edits: LookEdits }           // D-1103 point 1083: a Look only write's whole look, as the unit's look edits (no image; the art stays)
   // D-1103 point 1446: the talk with a unit (free text, outside choices like edit): the avatar says a line (the AI answers), the talk's
   // context and memory size are set, or the talk is cleared
-  | { t: 'chat'; unit: string; text: string }
+  | { t: 'chat'; unit: string; text: string; act?: boolean } // act: D-1103 point 1456, the avatar does it (stored between asterisks)
   | { t: 'chatSet'; unit: string; context?: string; memory?: number }
   | { t: 'chatClear'; unit: string };
 

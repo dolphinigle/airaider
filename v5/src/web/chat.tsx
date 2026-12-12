@@ -32,7 +32,7 @@ const Said = ({ text }: { text: string }) => <>{text.split(/(\*[^*]+\*)/g).map((
 function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (cmd: Command) => StepResult | null; aiOn: boolean }) {
   const c = m.chat, lines: ChatLine[] = c?.lines ?? [];
   const waiting = aiRequests(s).some(r => r.kind === 'chat' && r.ref === m.id);
-  const [text, setText] = useState(''), [opts, setOpts] = useState(false);
+  const [text, setText] = useState(''), [opts, setOpts] = useState(false), [doing, setDoing] = useState(false); // doing: D-1103 point 1456, Do instead of Say
   const [ctx, setCtx] = useState(c?.context ?? ''), [mem, setMem] = useState(c?.memory ?? P.ai.chatMemory);
   const end = useRef<HTMLDivElement>(null), box = useRef<HTMLTextAreaElement>(null);
   useEffect(() => { end.current?.scrollIntoView({ block: 'end' }); }, [lines.length, waiting]);
@@ -49,7 +49,7 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
   useEffect(() => { const h = window.setTimeout(keep, 500); return () => window.clearTimeout(h); }, [keep]);
   const keepNow = useRef(keep); keepNow.current = keep;
   useEffect(() => () => keepNow.current(), []); // on close
-  const say = (): void => { if (!aiOn || waiting) return; keep(); act({ t: 'chat', unit: m.id, text: text.trim() }); setText(''); }; // D-1103 point 1453: an empty line lets the unit go on
+  const say = (): void => { if (!aiOn || waiting) return; keep(); act({ t: 'chat', unit: m.id, text: text.trim(), ...(doing && text.trim() ? { act: true } : {}) }); setText(''); }; // D-1103 point 1453: an empty line lets the unit go on
   const [lo, hi] = P.ai.chatMemoryRange;
   return (
     <div className="ch" data-testid="chat" data-unit={m.id}>
@@ -82,10 +82,14 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
         <div ref={end} />
       </div>
       <div className="ch-say">
+        <span className="ch-mode" role="group" aria-label="Say or do" data-testid="chat-mode">
+          <button type="button" className={`btn small${doing ? '' : ' on'}`} aria-pressed={!doing} onClick={() => setDoing(false)} title="Say it: spoken words">💬 Say</button>
+          <button type="button" className={`btn small${doing ? ' on' : ''}`} aria-pressed={doing} data-testid="chat-do" onClick={() => setDoing(true)} title="Do it: an action, shown in italics">✋ Do</button>
+        </span>
         <textarea ref={box} rows={2} value={text} maxLength={P.ai.chatChars} data-testid="chat-input" disabled={!aiOn}
-          placeholder={aiOn ? `Talk to ${m.name.split(' ')[0]}… (Enter sends; empty: ${m.name.split(' ')[0]} goes on)` : 'The AI is off: switch it on in ⚙ Settings to talk.'}
+          placeholder={aiOn ? (doing ? `What you do… (e.g. touch ${m.name.split(' ')[0]}'s cheek)` : `Talk to ${m.name.split(' ')[0]}… (Enter sends; empty: ${m.name.split(' ')[0]} goes on)`) : 'The AI is off: switch it on in ⚙ Settings to talk.'}
           onChange={e => setText(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); say(); } }} />
-        <button type="button" className="btn go" data-testid="chat-send" disabled={!aiOn || waiting} onClick={say} title={text.trim() ? 'Say it' : 'Say nothing: let them go on'}>{text.trim() ? 'Say ▸' : 'Go on ▸'}</button>
+        <button type="button" className="btn go" data-testid="chat-send" disabled={!aiOn || waiting} onClick={say} title={text.trim() ? 'Say it' : 'Say nothing: let them go on'}>{text.trim() ? (doing ? 'Do ▸' : 'Say ▸') : 'Go on ▸'}</button>
       </div>
     </div>
   );

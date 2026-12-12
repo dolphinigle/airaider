@@ -60,6 +60,18 @@ describe('D-1103 point 1446: the talk with a unit', () => {
     expect(req(s)).toBeUndefined();
   });
 
+  // D-1103 point 1456 (the designer: "the chat: allows to also write ACTIOn instead of dilaogue. e.g., \"touch his cheeks\"")
+  it('the avatar can act: the deed is stored between asterisks and the prompt reads it as a deed', () => {
+    let { s, id } = game();
+    s = go(s, { t: 'chat', unit: id, text: ' touch his cheeks ', act: true });
+    expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines[0]!.text).toBe('*touch his cheeks*');
+    const p = promptFor(req(s)!).user;
+    expect(p).toContain('Words between asterisks are what someone does, not what they say.');
+    expect(p).toMatch(/says back to \S+'s last deed,/);
+    s = go(s, { t: 'chat', unit: id, text: '*already starred*', act: true });
+    expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines.at(-1)!.text).toBe('*already starred*');
+  });
+
   it('never with the avatar (the avatar is the one talking)', () => {
     const { s } = game(), av = s.roster.mercs.find(isAvatar)!;
     expect(step(s, { t: 'chat', unit: av.id, text: 'Hello me.' }).events.some(e => e.t === 'error')).toBe(true);
