@@ -23,7 +23,8 @@ import { needName } from '../data/content';
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, built: 78, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
-  request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, loan: 18, patient: 16,
+  request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
+  loan: 53, // D-1103 point 1438 (the designer: "add a new merc comment end of week: commenting on being sent on loans"): with the company's news, under a request finished (was 18, under the plain weeks, so it was rarely spoken)
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
   taste: 63, enjoy: 52, stall: 91, // D-1103 point 1409 (the designer: "the comment is high priority?"): a good first made, above a level-up, and pickNotes gives its maker a line of its own (point 1294: 58, under a skill up) // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
@@ -53,6 +54,12 @@ const rare = (star: number): boolean => star >= P.ai.rareStar;
 const findWords = (kind: Ticket['kind'], star: number, verb = kind === 'captive' ? 'took' : 'found'): string => {
   const g = grade(kind, star);
   return kind === 'captive' ? (g.startsWith('worth') ? `${verb} a captive ${g}` : `${verb} a ${g} captive`) : g.startsWith('a ') ? `${verb} ${g}, ${an(KIND_WORDS[kind])}` : `${verb} ${an(`${g} ${KIND_WORDS[kind]}`)}`;
+};
+/** D-1103 point 1438: a loaned merc's week, from its resolved offer: who it worked for, at what, and what it paid the company */
+const loanWhy = (s: GameState, m: Merc): string => {
+  const o = (s.contracts?.offers ?? []).find(x => x.kind === 'loan' && x.status === 'done' && x.unit === m.id);
+  if (!o || o.kind !== 'loan') return 'was sent out on loan for the week';
+  return `was sent out on loan to ${o.client} for the week, doing ${o.skill} work; the company was paid ${o.pay ? `${o.pay.gold} gold${o.pay.drops.length ? ' and goods' : ''}` : `${o.fee} gold`} for it`;
 };
 const an = (w: string): string => `${/^[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`;
 
@@ -111,7 +118,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
       if (now < was) own(m, 'demoted', 'lost a level: Morale fell too low to hold it'); }
     if (x && x.did !== 'quest') {
       const at = x.at ?? '';
-      own(m, x.did, x.did === 'lesson' ? `took a ${at} lesson` : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? 'was out on loan'
+      own(m, x.did, x.did === 'lesson' ? `took a ${at} lesson` : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? loanWhy(s, m)
         : x.did === 'idle' ? 'had no Job this week' : `worked at the ${at}`);
     }
   }
@@ -139,7 +146,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   const soon = Object.keys(r.used).filter(g => g !== out && (r.used[g] ?? 0) > 0 && (s.stock[g] ?? 0) > 1e-9 && (r.net?.[g] ?? 0) < -1e-9 && (s.stock[g] ?? 0) / -(r.net![g]!) <= 2).sort()[0];
   if (soon) raw.push({ kind: 'runout', why: `saw the ${soon} running low` /* D-1180: no count word for the AI ("a week or two"); the fact says when */, who: all });
   // D-0629: a request (contract) finished this week
-  const done = (s.contracts?.offers ?? []).find(o => o.status === 'done' && o.result);
+  const done = (s.contracts?.offers ?? []).find(o => o.status === 'done' && o.result && o.kind !== 'loan'); // a loan is its merc's own note
   if (done) raw.push({ kind: 'request', why: `saw the company finish a request for ${done.client}`, who: all });
   // D-0629: the week's event, its name and what it did (its flavour line, when it holds no number)
   const ev0 = activeDefs(s)[0];

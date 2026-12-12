@@ -315,7 +315,8 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', "I don't feel like talking.", 'Something has to change.'],
   cheered: ['Good week, all round.', 'I feel like singing.', "Life's not so bad.", 'Spirits are high!', 'I could get used to this.'],
   lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', "It's starting to make sense.", 'Again tomorrow.'],
-  loan: ['Weird, working for strangers.', 'They paid all right.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.'],
+  loan: ['Weird, working for strangers.', 'They paid all right.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.', // D-1103 point 1438
+    'Their food was worse than ours.', 'Nobody there knew my name.', 'I hope the coin was worth it.', 'Rented out like a mule.', 'Their foreman never stopped shouting.', 'A week of somebody else\'s chores.', 'Learned a trick or two over there.'],
   patient: ['The bed is soft at least.', "I'm healing.", 'Let me sleep.', 'Better every day.', 'The healer has cold hands.'],
   idle: ['Nothing to do again.', 'I counted the ceiling beams.', 'Give me a job.', 'A quiet week.', "I'm getting bored."],
   work: ['Honest work.', 'My back aches.', 'So much to do this week.', 'The work got done.', 'My hands are sore.'],

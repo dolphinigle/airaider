@@ -330,7 +330,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   seedNextMorale(s);                              // 0. D-1103 point 1088: the lessons read next week's Morale cap, projected from the plan before anything changes
   if (away.length && s.quest.run?.result) bankRun(s, ev); // 1. the quest's rewards banked (D-0305)
   const homeLines = homeComing(s, away, ev);      // 2. HP full, injuries stay (D-0305; D-1047: no Medicine draw)
-  const gone = [...away, ...loanedOut(s).filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
+  const loaned = loanedOut(s); // D-1103 point 1438: taken before resolveContracts closes the loans, so the report knows who went
+  const gone = [...away, ...loaned.filter(u => !away.includes(u))]; // the squad and the mercs on loan (D-0405): their Job slots idle
   liftDims(s, gone);                              // 3a. a restaffed shortfall lifts its dims (prestige.md Open details)
   const work: WorkLine[] = runHomeWork(s, away, ev, away.length ? s.quest.run?.upkeep : undefined); // 3. home work; D-0993: the pack's upkeep drawn first (D-0302, D-0320; runHomeWork adds the loans itself)
   recordFirstMade(s, work);                       // 3'. D-1103 point 1294: a good made the first time sells at the Market from next week
@@ -378,7 +379,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     morale: [...s.roster.mercs, ...s.roster.thralls].map(m => ({ unit: m.id, before: morale0.get(m.id) ?? 0, after: m.morale, level: supported(m) })),
     wages, treatment: work.reduce((a, w) => a + (w.fee ?? 0), 0), gold: { before: gold0, after: s.gold }, prestige: { held: s.base.prestige.held, inUse: prestigeInUse(s) },
     events: eventTitles(s),                         // D-0406: this week's events, named on the report
-    xp: reportXp(s, away, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
+    xp: reportXp(s, away, loaned, work, xp0, got, leveled, skillUps), // D-0540: each unit's XP this week and what it did; D-0544: its level-ups; D-0543: its skill-ups
     skillUps,
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
@@ -400,8 +401,8 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
  * the XP before step 7), the bar after the week's level-ups and the next level's need, the level-ups (D-0544: `leveled`, from → to),
  * and what it did (its work line, the quest, a loan, or idle). What the dialogue speaks of is week/notes.ts (D-0600).
  */
-function reportXp(s: GameState, away: string[], work: WorkLine[], xp0: Map<string, number>, got: Map<string, number>, leveled: Record<string, { from: number; to: number }>, ups: ReportSkillUp[]): Record<string, ReportXp> {
-  const run = away.length ? s.quest.run : null, loans = loanedOut(s), out: Record<string, ReportXp> = {};
+function reportXp(s: GameState, away: string[], loans: string[], work: WorkLine[], xp0: Map<string, number>, got: Map<string, number>, leveled: Record<string, { from: number; to: number }>, ups: ReportSkillUp[]): Record<string, ReportXp> {
+  const run = away.length ? s.quest.run : null, out: Record<string, ReportXp> = {};
   for (const m of allUnits(s)) {
     const bar = xpBar(m), before = xp0.get(m.id) ?? bar.xp, w = work.find(x => x.unit === m.id), lv = leveled[m.id];
     const did: ReportDid = away.includes(m.id) ? 'quest' : loans.includes(m.id) ? 'loan' : !w ? 'idle' : w.note === 'lesson' || w.note === 'convert' ? 'lesson' : w.note === 'patient' ? 'patient' : 'work';
