@@ -104,9 +104,15 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     if (healed && healed.t === 'injury' && !hurt) own(m, 'healed', `recovered from a ${healed.injury.toLowerCase()}`);
     if (up) own(m, 'skill', `got better at ${up.skill}`);
     if (m.joined === s.week) { // D-0630: and how talented the newcomer is; a rare talent met (not a starter) is the company's news too
-      const st = unitStar(m);
-      own(m, 'newcomer', `is new to the company this week, ${grade('recruit', st) === 'a rare talent' ? 'a rare talent' : grade('recruit', st)}`);
-      if (rare(st) && m.ticket) raw.push({ kind: 'rare', why: `saw ${m.name} join, a rare talent`, who: all.filter(id => id !== m.id), topic: 'company' });
+      const st = unitStar(m), conv = evs.find(e => (e.t === 'enthrall' || e.t === 'winOver') && e.unit === m.id);
+      const by = conv && (conv.t === 'enthrall' || conv.t === 'winOver') && conv.by && conv.by !== m.id && findUnit(s, conv.by) ? conv.by : undefined;
+      own(m, 'newcomer', conv?.t === 'enthrall' ? `was made a thrall this week, ${grade('captive', st)}` : `is new to the company this week, ${grade('recruit', st) === 'a rare talent' ? 'a rare talent' : grade('recruit', st)}`);
+      // D-1103 point 1457 (the designer: "merc should comment on a new rare thrall too (ie x broke a new thrall etc)"): a rare captive
+      // made a thrall (or won over) in the Pit is the company's news, its Trainer the one who speaks of it (else a hashed unit)
+      if (rare(st) && conv) raw.push({ kind: 'rare', topic: 'company', who: by ? [by] : all.filter(id => id !== m.id),
+        why: conv.t === 'enthrall' ? `${by ? 'broke' : 'saw'} ${m.name}, a captive ${grade('captive', st)}, ${by ? 'into a thrall' : 'broken into a thrall'} in the Training Pit`
+          : `${by ? 'won' : 'saw'} ${m.name}, a rare talent, ${by ? 'over' : 'won over'} to join the company as a merc` });
+      else if (rare(st) && m.ticket) raw.push({ kind: 'rare', why: `saw ${m.name} join, a rare talent`, who: all.filter(id => id !== m.id), topic: 'company' });
     }
     const short = hungerStatus(m)[0]?.need ?? m.unmet?.find(n => unmetShown(s, n)); // D-1103 point 758
     if (short) own(m, 'hungry', `went without ${short.toLowerCase()}`);
