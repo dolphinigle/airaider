@@ -135,6 +135,7 @@ export interface Merc {
   job?: WorkSkill;         // the work pose's trade: its best work skill once the recruit call's picks land, then fixed
   bulge?: boolean;         // men only, D-0838's shares; absent: none
   fur?: 'furry' | 'ears' | 'scales'; // kin men: wolfkin and catfolk furry or ears, dragonkin scales
+  chat?: UnitChat;         // D-1103 point 1446: the player's talk with this unit (the avatar speaks), its context and memory size
   title?: string;          // D-1103 point 914: the avatar's title, what everyone calls it ("Captain"; the scenario's default, the player's to rewrite)
   lore?: string;           // D-1216: the player's own lore line (no AI call; it steers the next regenerate)
   look?: UnitLook;         // D-1211: the look the last kept regenerate wrote (absent: never regenerated)
@@ -247,6 +248,11 @@ export interface RosterState {
 
 // ------------------------------------------------------------ commands (engine/roster)
 
+/** D-1103 point 1446: one line of a talk: the avatar's (`you`) or the unit's, with the face the AI picked for it. */
+export interface ChatLine { by: 'you' | 'unit'; text: string; face?: string; week: number }
+/** D-1103 point 1446: a unit's talk with the avatar: its lines (the last P.ai.chatKeep kept), the player's context, the memory size in tokens. */
+export interface UnitChat { lines: ChatLine[]; context?: string; memory?: number }
+
 export type RosterCommand =
   | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and thralls
   | { t: 'reveal'; ticket: string }                 // Meet / Identify, instant (D-0304); ticket 'all' reveals every Unknown at once
@@ -260,7 +266,12 @@ export type RosterCommand =
   | { t: 'epithet'; merc: string; milestone: string } // D-1103 point 1284: display this earned title (the player never renames one)
   | { t: 'artDrawn'; merc: string; look: UnitLook; art: ArtSet } // D-1215: a regenerate's result (the server's, async like aiText): waits as artNew
   | { t: 'artKeep'; merc: string; keep: 'new' | 'old' }           // the player's pick while artNew waits (Claude's proposal, unit-art.md section 3)
-  | { t: 'lookWritten'; merc: string; edits: LookEdits };          // D-1103 point 1083: a Look only write's whole look, as the unit's look edits (no image; the art stays)
+  | { t: 'lookWritten'; merc: string; edits: LookEdits }           // D-1103 point 1083: a Look only write's whole look, as the unit's look edits (no image; the art stays)
+  // D-1103 point 1446: the talk with a unit (free text, outside choices like edit): the avatar says a line (the AI answers), the talk's
+  // context and memory size are set, or the talk is cleared
+  | { t: 'chat'; unit: string; text: string }
+  | { t: 'chatSet'; unit: string; context?: string; memory?: number }
+  | { t: 'chatClear'; unit: string };
 
 export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }

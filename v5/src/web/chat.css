@@ -1,0 +1,25 @@
+/* D-1103 point 1446: the talk with a merc or a thrall (chat.tsx) */
+.ch { display: grid; gap: var(--s3); width: 100%; min-width: 0; box-sizing: border-box; }
+.ch > * { min-width: 0; }
+.ch-stage { display: flex; align-items: center; gap: var(--s3); }
+.ch-who { display: grid; flex: 1 1 auto; min-width: 0; }
+.ch-who b { font: 800 var(--t-lg) var(--display, var(--body)); }
+.ch-who span { font: 600 var(--t-sm) var(--body); color: var(--muted); }
+.ch-face { display: inline-grid; place-items: center; flex: none; overflow: hidden; border-radius: 12px; background: var(--sunk); border: 2px solid var(--edge); }
+.ch-face img { width: 100%; height: 100%; object-fit: cover; }
+.ch-face b { font: 800 var(--t-lg) var(--display, var(--body)); color: var(--muted); }
+.ch-face.big { width: 128px; height: 128px; border-radius: 16px; }
+.ch-face.small { width: 44px; height: 44px; border-radius: 50%; }
+.ch-opts { display: grid; gap: var(--s2); padding: var(--s2) var(--s3); border: 1px solid var(--edge); border-radius: var(--r); background: var(--card); }
+.ch-opts label { display: grid; gap: var(--s1); font: 600 var(--t-sm) var(--body); }
+.ch-opts textarea { font: 500 var(--t-sm) var(--body); padding: var(--s1) var(--s2); border-radius: var(--r); border: 1px solid var(--edge); resize: vertical; }
+.ch-log { display: grid; gap: var(--s2); align-content: start; max-height: 46vh; min-height: 160px; overflow-y: auto; padding: var(--s2); border-radius: var(--r); background: var(--sunk); }
+.ch-empty { margin: auto; color: var(--muted); font: 600 var(--t-sm) var(--body); }
+.ch-line { display: flex; align-items: flex-end; gap: var(--s2); }
+.ch-line.you { flex-direction: row-reverse; }
+.ch-bubble { margin: 0; max-width: 78%; padding: var(--s2) var(--s3); border-radius: 14px; background: var(--card); border: 1px solid var(--edge); font: 500 var(--t-md)/1.35 var(--body); white-space: pre-wrap; }
+.ch-line.you .ch-bubble { background: color-mix(in srgb, var(--gold-l, #e8c46a) 22%, var(--card)); }
+.ch-act { font-style: italic; color: var(--ink-2, var(--muted)); }
+.ch-act::before, .ch-act::after { content: "*"; opacity: .5; }
+.ch-say { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: var(--s2); align-items: end; }
+.ch-say textarea { font: 500 var(--t-md) var(--body); padding: var(--s2); border-radius: var(--r); border: 1px solid var(--edge); resize: none; }

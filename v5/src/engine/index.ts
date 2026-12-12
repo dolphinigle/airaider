@@ -149,7 +149,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', autoTiles: 'base', autoKey: 'base', autoFloor: 'base', autoPrio: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', bestFit: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
-  dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster', lookWritten: 'roster',
+  dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster', lookWritten: 'roster', chat: 'roster', chatSet: 'roster', chatClear: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', boardMix: 'quest', targetOff: 'quest', buyGoods: 'quest', sell: 'quest',
   aiText: 'text',
@@ -157,7 +157,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'chat', 'chatSet', 'chatClear', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {

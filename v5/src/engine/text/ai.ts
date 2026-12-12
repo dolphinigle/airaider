@@ -25,7 +25,7 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BarkOn, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
+  AbilityMod, AiRequest, BarkOn, ChatLine, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
 import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
@@ -281,6 +281,34 @@ export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text))
   put(s, {
     id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
     mods: x.mods.map(modWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
+  });
+}
+
+/**
+ * D-1103 point 1446 (the designer: "add a basic chat with merc/thrall feature ... you can add custom context to it as free text. it should
+ * have a memory size, i.e., how many tokens worth of last conversations to send to ai"; "use the AVATAR as the one talking"): the avatar
+ * just spoke to `m`; ask for its reply. The talk's lines go newest first until the memory size (tokens, about four characters each) is
+ * spent, the avatar's last line always.
+ */
+export function chatRequest(s: GameState, m: Merc): void {
+  const c = m.chat, av = s.roster.mercs.find(isAvatar);
+  if (!c?.lines.length || !av) return;
+  const budget = (c.memory ?? P.ai.chatMemory) * 4, kept: ChatLine[] = [];
+  let used = 0;
+  for (let i = c.lines.length - 1; i >= 0; i--) {
+    const l = c.lines[i]!, cost = l.text.length + 12; // its speaker's name and the line break
+    if (kept.length && used + cost > budget) break;
+    kept.unshift(l); used += cost;
+  }
+  const d = m.thrall ? dispositionOf(m) : '', job = Object.values(s.base.buildings).find(b => b.jobs.some(j => j.workers.includes(m.id)))?.name;
+  const hurt = m.injuries[0]?.name.toLowerCase();
+  const doing = [job ? `works at the ${job}` : '', hurt ? `is hurt: ${hurt}` : ''].filter(Boolean).join(', and ');
+  put(s, {
+    id: `chat:${m.id}:${c.lines.length}`, kind: 'chat', ref: m.id, week: s.week,
+    name: m.name, persona: m.thrall ? (m.persona ? `once ${m.persona.toLowerCase()}` : '') : m.persona ?? '', traits: m.traits.filter(x => x.kind === 'personality').map(x => x.name),
+    speech: m.speech ?? '', examples: voiceExamples(m), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
+    ...(doing ? { doing } : {}), avatar: { name: av.name, ...(av.title ? { title: av.title } : {}) }, ...(c.context ? { context: c.context } : {}),
+    lines: kept.map(l => ({ by: l.by, text: l.text })), fallback: {},
   });
 }
 
@@ -590,6 +618,12 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'moment': { f('line', line(out.line, 160, { min: 10 })); const w = req.places ? pickOne(out.where, req.places) : null; if (w) f('where', w); break; } // D-1127: one plain sentence; point 1297: its place
+    case 'chat': { // D-1103 point 1446: spoken words, an action between asterisks allowed; one of the four faces
+      const x = typeof out.text === 'string' ? out.text.replace(/\s+/g, ' ').trim().replace(/^["“”]+|["“”]+$/g, '') : '';
+      f('text', x.length >= 1 && x.length <= P.ai.chatChars && !/[{}<>[\]_#|`\\]/.test(x) ? x : null);
+      const face = pickOne(out.face, FACE_NAMES); if (face) f('face', face);
+      break;
+    }
     case 'theme': {
       f('title', nameOf(out.title, 28, 3));
       f('flavor', line(out.flavor, 150, { min: 8 }));
@@ -633,7 +667,16 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
     case 'report': return applyReport(s, req, ok);
     case 'moment': return applyMoment(s, req, ok);
     case 'thrall': return applyThrall(s, req, ok, ev);
+    case 'chat': return applyChat(s, req, ok);
   }
+}
+
+/** D-1103 point 1446: the unit's reply joins the talk, while the talk is still the one it answers (the id's length). */
+function applyChat(s: GameState, req: Req<'chat'>, ok: Record<string, unknown>): void {
+  const m = anyUnit(s, req.ref), c = m?.chat;
+  if (!c || typeof ok.text !== 'string' || `chat:${req.ref}:${c.lines.length}` !== req.id) return;
+  c.lines.push({ by: 'unit', text: ok.text, ...(typeof ok.face === 'string' ? { face: ok.face } : {}), week: s.week });
+  if (c.lines.length > P.ai.chatKeep) c.lines.splice(0, c.lines.length - P.ai.chatKeep);
 }
 
 /** Point 1388: a thrall's own lines land while its disposition is still the one they were written for (the pool stands for what failed). */
@@ -840,5 +883,6 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'report': return s.report?.week === Number(r.ref) || r.speakers.some(x => !!paperHead(s, x)); // D-1187: or a paper headline it writes for
     case 'moment': return !!s.events?.log?.some(x => x.id === 'moment' && x.week === Number(r.ref));
     case 'thrall': { const u = anyUnit(s, r.ref); return !!u && dispositionOf(u) === r.disposition && becomingThrall(s, u); } // point 1388
+    case 'chat': { const u = anyUnit(s, r.ref); return !!u?.chat && `chat:${r.ref}:${u.chat.lines.length}` === r.id; } // point 1446
   }
 }

@@ -6,6 +6,7 @@
 // every other listed choice in the ⋯ menu. Thralls use the same card (Terror for Morale). Numbers come from engine reads
 // (levelGate, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
+import { TalkButton } from '../chat';
 import { displayedEpithet, earnedEpithets, withEpithet } from '../../engine/names/epithets';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, Command, GameState, Merc, StepResult } from '../../engine/types';
@@ -593,6 +594,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
             <span className="mc-lvbadge" {...tip([`Level ${m.level}`, m.thrall ? 'thrall' : 'merc'])}>{m.level}</span>
             <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
             <Memories s={s} id={m.id} />
+            <TalkButton m={m} />{/* D-1103 point 1446 */}
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
           <div className="mc-voice">

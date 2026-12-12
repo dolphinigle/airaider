@@ -26,7 +26,7 @@ import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenth
 import { modFits } from '../fight/abilities';
 import { drawKind, marketPrice, newRelic, relicLine } from './relics';
 import { outsideValue, valueStar } from './value';
-import { backstoryLine, becomingThrall, recruitRequest, starText, thrallRequest, ticketLine, ticketPrefix } from '../text';
+import { backstoryLine, becomingThrall, chatRequest, recruitRequest, starText, thrallRequest, ticketLine, ticketPrefix } from '../text';
 import { dealName } from '../names';
 import { STRENGTH_WORD, pickRace, dealUnitLeans, leanResultsText, minStar, promiseLean, rollCurve, rollLeans, starWorth, ticketFlavor, ticketShown, ticketValue, unitTicketStar } from './tickets';
 
@@ -1336,6 +1336,26 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       return;
     }
     case 'starUp': return applyStarUp(s, cmd, ev); // D-0474
+    // D-1103 point 1446: the talk with a unit on the roster (a merc or a thrall; never the avatar, who is the player speaking)
+    case 'chat': case 'chatSet': case 'chatClear': {
+      const m = allUnits(s).find(u => u.id === cmd.unit);
+      if (!m) return err(ev, 'No such unit.');
+      if (isAvatar(m)) return err(ev, `${m.name} is you: talk with someone else.`);
+      const c = (m.chat ??= { lines: [] });
+      if (cmd.t === 'chatClear') { c.lines = []; s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id); return; }
+      if (cmd.t === 'chatSet') {
+        if (cmd.context !== undefined) { const x = cmd.context.trim().slice(0, 600); if (x) c.context = x; else delete c.context; }
+        if (cmd.memory !== undefined && Number.isFinite(cmd.memory)) { const [lo, hi] = P.ai.chatMemoryRange; c.memory = Math.round(Math.min(hi, Math.max(lo, cmd.memory))); }
+        return;
+      }
+      const text = cmd.text.replace(/\s+/g, ' ').trim().slice(0, P.ai.chatChars);
+      if (!text) return err(ev, 'Say something first.');
+      s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id); // a newer line asks afresh
+      c.lines.push({ by: 'you', text, week: s.week });
+      if (c.lines.length > P.ai.chatKeep) c.lines.splice(0, c.lines.length - P.ai.chatKeep);
+      chatRequest(s, m);
+      return;
+    }
     // D-1216: edits on any unit on the roster or in the pens; D-1215: the regenerate's art and the player's keep
     case 'epithet': {
       const m = rosterUnit(s, cmd.merc);

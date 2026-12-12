@@ -24,6 +24,7 @@ import { relicPrompt } from './prompts/relic';
 import { themePrompt } from './prompts/theme';
 import { reportPrompt } from './prompts/report';
 import { momentPrompt } from './prompts/moment';
+import { chatPrompt } from './prompts/chat';
 import { thrallPrompt } from './prompts/thrall';
 import { aiFacing, fromAi } from './prompts/common';
 
@@ -72,6 +73,7 @@ function built(reqs: AiRequest | readonly AiRequest[]): AiPrompt {
     case 'report': return reportPrompt(req);
     case 'moment': return momentPrompt(req);
     case 'thrall': return thrallPrompt(req);
+    case 'chat': return chatPrompt(req); // D-1103 point 1446
   }
 }
 

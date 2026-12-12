@@ -31,6 +31,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
+       cli chat <unit> [text...] [--context <text>] [--memory <tokens>] [--clear]   talk with a merc or thrall as your avatar (the AI answers)
        cli epithet <unit> <number>   display an earned epithet
        cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookVignette, lookHappy, ...: the card lists them; empty undoes); no AI call
@@ -261,6 +262,25 @@ async function main(): Promise<void> {
       s = await settled(r.state);
       save(path, s);
       console.log(renderScreen(s, textChoices(s)));
+      return;
+    }
+    case 'chat': { // D-1103 point 1446: the talk with a unit (text parity with the GUI's 💬 Talk): set its context or memory, clear it, say a line
+      s = load(path);
+      const [who, ...words] = rest, k = (who ?? '').toLowerCase();
+      const u = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === who || x.name.toLowerCase().startsWith(k) || x.name.toLowerCase().split(' ').includes(k));
+      if (!u) { console.log(`No unit "${who ?? ''}" on the roster.`); return; }
+      const cmds: Command[] = [
+        ...(flags.clear ? [{ t: 'chatClear', unit: u.id } as const] : []),
+        ...(flags.context !== undefined || flags.memory !== undefined ? [{ t: 'chatSet', unit: u.id, ...(flags.context !== undefined ? { context: flags.context } : {}), ...(flags.memory !== undefined ? { memory: Number(flags.memory) } : {}) } as const] : []),
+        ...(words.length ? [{ t: 'chat', unit: u.id, text: words.join(' ') } as const] : []),
+      ];
+      for (const c of cmds) { const r = step(s, c); for (const e of r.events) printEvent(e); s = r.state; }
+      s = await settled(s);
+      save(path, s);
+      const m = [...s.roster.mercs, ...s.roster.thralls].find(x => x.id === u.id), av = s.roster.mercs.find(x => x.traits.some(t => t.kind === 'avatar'));
+      if (m?.chat?.context) console.log(`(context: ${m.chat.context})`);
+      console.log(`(memory: ${m?.chat?.memory ?? P.ai.chatMemory} tokens)`);
+      for (const l of m?.chat?.lines.slice(-12) ?? []) console.log(`${l.by === 'you' ? av?.name ?? 'You' : m!.name}${l.face ? ` [${l.face}]` : ''}: ${l.text}`);
       return;
     }
     case 'epithet': {

@@ -136,6 +136,7 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 |---|---|---|---|---|
 | speech (tone words; D-1103 point 1399) | none (a label field) | `THRALL_TONE`, 30 dispositions (`roster/archetypes.ts`) | ✅ label | the reply also sets the speech examples (its greeting and first job line); offline, a greeting and a job line of the pool |
 | greeting, job, quest, thanks | `thrall-speech`, 30 dispositions × 4 moments × 20 (E-0496); two a moment dealt into the call by hash | the same pool, by hash of the unit and week (greeting: seed and unit); the card's bubble for the greeting | ✅ | grow to 100 a moment if the log audit finds copies (E-0498: 5 of 42 near-copies) |
+| chat reply (D-1103 point 1446) | none: the unit's own carried lines (`speechExamples`, a thrall's tone) as its voice, and a thrall's ruled manner | none: the talk needs the AI (the input says so) | 🟡 | v6 FT-097: a dealt pool of reply shapes per archetype × mood, if the log audit finds sameness |
 
 Not AI fields, already offline: quest card titles and hooks (`quest-cards.json`, 5,185, E-0470) and side-quest clients (`quest-givers.json`, E-0470).
 

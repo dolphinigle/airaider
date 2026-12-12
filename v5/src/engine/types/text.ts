@@ -3,7 +3,7 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
-export type AiKind = 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment' | 'thrall';
+export type AiKind = 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment' | 'thrall' | 'chat';
 
 interface ReqBase {
   id: string;              // `${kind}:${ref}`: one request per artifact (D-0309, single-shot)
@@ -119,7 +119,22 @@ export interface ThrallReq extends ReqBase {
 
 export interface EpithetNaming { unit: string; milestone: string; name: string; feat: string; detail: string }
 
-export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq | ThrallReq;
+/**
+ * D-1103 point 1446 (the designer: "add a basic chat with merc/thrall feature", the basic version of v6's FT-097): one reply to the avatar's
+ * last words. The id carries the talk's length, so a reply for a talk that moved on finds nothing. `lines`: the talk's last lines, as many as
+ * the unit's memory size holds (P.ai.chatMemory tokens, about four characters a token), the avatar's newest last.
+ */
+export interface ChatReq extends ReqBase {
+  kind: 'chat';
+  name: string; persona: string; traits: string[]; speech: string; examples: string[];
+  thrall?: string; manner?: string;                 // a thrall's disposition (absent: a merc) and its ruled manner (THRALL_MANNER: the gagged only muffle)
+  doing?: string;                                   // what it does this week, in words ("works at the Farm", "is hurt: a broken arm")
+  avatar: { name: string; title?: string };         // who it talks with: the player's avatar
+  context?: string;                                 // the player's free text for this talk
+  lines: { by: 'you' | 'unit'; text: string }[];
+}
+
+export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq | ThrallReq | ChatReq;
 
 export interface AiState { requests: AiRequest[] }
 
