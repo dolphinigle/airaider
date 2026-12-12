@@ -591,6 +591,14 @@
     "drawnCm": 169.0,
     "source": "E-0450:catkin-woman/doctor-3"
   },
+  "catkin-woman/draconic-4": {
+    "base": "img/units/shared/catkin-woman/draconic-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 167.99793867559907,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/draconic-4"
+  },
   "catkin-woman/elemental-magic-2": {
     "base": "img/units/shared/catkin-woman/elemental-magic-2",
     "canvas": "v3",
@@ -2900,6 +2908,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/polearm-2"
   },
+  "easterner-woman/polearm-4": {
+    "base": "img/units/shared/easterner-woman/polearm-4",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 162.86644951140065,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/polearm-4"
+  },
   "easterner-woman/ranged-1": {
     "base": "img/units/easterner-woman/bow",
     "canvas": "stock",
@@ -3541,6 +3557,14 @@
     "drawnCm": 178.0,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unarmed-3"
+  },
+  "elf-man/unorthodox-melee-2": {
+    "base": "img/units/shared/elf-man/unorthodox-melee-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 158.0005745475438,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/unorthodox-melee-2"
   },
   "elf-man/unorthodox-ranged-2": {
     "base": "img/units/shared/elf-man/unorthodox-ranged-2",
