@@ -128,6 +128,14 @@
     "drawnCm": 190.0,
     "source": "E-0450:catkin-man/firearm-2"
   },
+  "catkin-man/frost-magic-4": {
+    "base": "img/units/shared/catkin-man/frost-magic-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.99445471349352,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-man/frost-magic-4"
+  },
   "catkin-man/intimidation-1": {
     "base": "img/units/catkin-man/intimidation",
     "canvas": "stock",
@@ -2513,6 +2521,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/two-handed-heavy-2"
   },
+  "easterner-man/two-handed-heavy-4": {
+    "base": "img/units/shared/easterner-man/two-handed-heavy-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 153.60075618833815,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/two-handed-heavy-4"
+  },
   "easterner-man/unarmed-2": {
     "base": "img/units/shared/easterner-man/unarmed-2",
     "canvas": "v3",
@@ -2536,6 +2552,14 @@
     "drawnCm": 145.24903607457878,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/unorthodox-melee-3"
+  },
+  "easterner-man/unorthodox-melee-4": {
+    "base": "img/units/shared/easterner-man/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/unorthodox-melee-4"
   },
   "easterner-man/unorthodox-ranged-3": {
     "base": "img/units/shared/easterner-man/unorthodox-ranged-3",
@@ -2731,6 +2755,14 @@
     "drawnCm": 162.0,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/faith-3"
+  },
+  "easterner-woman/faith-4": {
+    "base": "img/units/shared/easterner-woman/faith-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 166.90457889535523,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/faith-4"
   },
   "easterner-woman/firearm-3": {
     "base": "img/units/shared/easterner-woman/firearm-3",
@@ -4896,6 +4928,14 @@
     "drawnCm": 170.0,
     "source": "E-0450:northerner-woman/leadership-5"
   },
+  "northerner-woman/lightning-magic-4": {
+    "base": "img/units/shared/northerner-woman/lightning-magic-4",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 146.11527470749988,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/lightning-magic-4"
+  },
   "northerner-woman/lore-1": {
     "base": "img/units/northerner-woman/lore",
     "canvas": "stock",
@@ -5272,6 +5312,14 @@
     "drawnCm": 173.55824858413007,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/blood-magic-2"
+  },
+  "orc-man/bow-4": {
+    "base": "img/units/shared/orc-man/bow-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 170.06802721088437,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/bow-4"
   },
   "orc-man/cooking-1": {
     "base": "img/units/orc-man/cooking",
@@ -6215,6 +6263,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/unorthodox-spirit-2"
   },
+  "orc-woman/unorthodox-spirit-4": {
+    "base": "img/units/shared/orc-woman/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 170.05884575932626,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/unorthodox-spirit-4"
+  },
   "orc-woman/weapon-and-shield-2": {
     "base": "img/units/shared/orc-woman/weapon-and-shield-2",
     "canvas": "v3",
@@ -6835,6 +6891,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/fire-magic-2"
   },
+  "southerner-woman/fire-magic-4": {
+    "base": "img/units/shared/southerner-woman/fire-magic-4",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 164.99804239610717,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/fire-magic-4"
+  },
   "southerner-woman/firearm-3": {
     "base": "img/units/shared/southerner-woman/firearm-3",
     "canvas": "v3",
@@ -7382,6 +7446,14 @@
     "drawnCm": 181.999063670412,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/dual-wield-3"
+  },
+  "westerner-man/elemental-magic-4": {
+    "base": "img/units/shared/westerner-man/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 172.5650775080433,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/elemental-magic-4"
   },
   "westerner-man/fae-3": {
     "base": "img/units/shared/westerner-man/fae-3",
@@ -9134,6 +9206,14 @@
     "drawnCm": 167.99845961297777,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/lightning-magic-2"
+  },
+  "wolfkin-woman/lightning-magic-4": {
+    "base": "img/units/shared/wolfkin-woman/lightning-magic-4",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 164.997956681651,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/lightning-magic-4"
   },
   "wolfkin-woman/lore-1": {
     "base": "img/units/wolfkin-woman/lore",
