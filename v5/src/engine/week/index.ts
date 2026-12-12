@@ -234,6 +234,7 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'board') out.push({ id: 'map', label: LABEL.map!, group: 'open', cmd: { t: 'open', screen: 'map' } }); // D-1125: the map shows the board's quests as pins
     if (sc === 'board' || sc === 'paper' || sc === 'conditions' || sc === 'calendar') for (const n of ['paper', 'conditions', 'calendar'] as const) if (n !== sc) out.push({ id: n, label: LABEL[n]!, group: 'open', cmd: { t: 'open', screen: n } }); // D-1126: from the board too, and from each other
     if (sc === 'board' && stallSelling(s)) out.push({ id: 'market', label: 'Market (buy the goods a battle item needs)', group: 'open', cmd: { t: 'open', screen: 'market' } }); // D-1103 point 1315
+    if (sc === 'base' && s.base.buildings.Market) out.push({ id: 'market', label: 'Market (buy and sell goods)', group: 'open', cmd: { t: 'open', screen: 'market' } }); // D-1103 point 1440: the GUI's top bar shortcut
     if (sc === 'board') out.push({ id: 'weekplan', label: 'Week plan: who does what this week', group: 'open', cmd: { t: 'open', screen: 'weekplan' } });
     // the Week plan's fix links: one open choice per warning that says where it is fixed (D-0405 slice B)
     if (sc === 'weekplan') weekPlan(s).warnings.forEach((w, i) => { if (w.fix) out.push({ id: `wf${i + 1}`, label: `${w.fix.label}: ${w.text}`, group: 'fix', cmd: { t: 'open', screen: w.fix.screen, ...(w.fix.id ? { id: w.fix.id } : {}) } }); });

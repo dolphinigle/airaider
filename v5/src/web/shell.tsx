@@ -232,7 +232,12 @@ function CaptivesChip({ s, onPens }: { s: GameState; onPens?: () => void }) {
   return <span data-testid="captives-chip"><Chip icon="⛓" n={`${n}/${cap}`} text="captives" short={n > cap} tip={lines} onClick={onPens} /></span>;
 }
 
-export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onTerror, onManpower, onPens, onLast, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onTerror?: () => void; onManpower?: () => void; onPens?: () => void; onLast?: () => void; week?: ReactNode }) {
+/** D-1103 point 1440 (the designer: "market should have a shortcut at the top bar"): once the Market stands, a click opens it (buy and sell). */
+function MarketChip({ onMarket }: { onMarket?: () => void }) {
+  return <span data-testid="market-chip" aria-label="Market"><Chip icon="🛒" text="Market" tip={['Market', 'buy and sell goods', onMarket ? 'click: open the Market' : null]} onClick={onMarket} /></span>;
+}
+
+export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, onTerror, onManpower, onPens, onMarket, onLast, week, lower, send }: { s: GameState; ai: GuiAi; aiBusy: number; onTitle: () => void; onLoad: (g: GameState) => void; lower?: Choice[]; send?: (c: Choice) => void; onPrestige?: () => void; onMorale?: () => void; onTerror?: () => void; onManpower?: () => void; onPens?: () => void; onMarket?: () => void; onLast?: () => void; week?: ReactNode }) {
   const b = topBar(s), pb = prestigeBar(s), all = levelSummary(s), live = s.phase === 'plan' || s.phase === 'run';
   // D-1103 point 1082: the level counts split, the mercs' on Morale, the thralls' on Terror
   const thrall = new Set(s.roster.thralls.map(m => m.id)), part = (on: boolean): LevelSummary => ({ ready: all.ready.filter(id => thrall.has(id) === on), blocked: all.blocked.filter(x => thrall.has(x.id) === on) });
@@ -260,6 +265,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       {s.roster.thralls.length > 0 && <TerrorBlock s={s} live={live} lv={tlv} onTerror={onTerror} />}
       {s.roster.thralls.length > 0 && <ControlChip s={s} />}
       {(s.base.buildings[PENS] || (s.roster.pens?.length ?? 0) > 0) && <CaptivesChip s={s} onPens={onPens} />}
+      {s.base.buildings.Market && <MarketChip onMarket={onMarket} />}
       <NowPlaying location="bar" />
       <span className="tb-end">
         {aiBusy > 0 && ai.mode !== 'off' && <span className="sh-busy" {...tip(['AI writing', `${aiBusy} waiting`])}>✍<span className="ai-dots" /></span>}

@@ -281,6 +281,7 @@ export function App() {
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} onLast={game.report ? () => setLastReport(x => !x) : undefined} /> : undefined} onLast={game.report && game.phase === 'plan' ? () => setLastReport(true) : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}
         onManpower={!showRun && (prestige || game.screen.name === 'prestige') ? () => { askLadder(); if (prestige) send(prestige); } : undefined}
         onPens={!showRun && game.phase === 'plan' && game.screen.name !== 'pens' ? () => act({ t: 'open', screen: 'pens' }) : undefined}
+        onMarket={!showRun && game.phase === 'plan' && game.screen.name !== 'market' ? () => act({ t: 'open', screen: 'market' }) : undefined}
         onMorale={!showRun && toNeeds ? () => { for (const c of topPath(gameRef.current ?? game, 'needs') ?? []) act(c.cmd); } : undefined}
         onTerror={!showRun && toTerror ? () => { for (const c of topPath(gameRef.current ?? game, 'terror') ?? []) act(c.cmd); } : undefined} />
       <main className={`stagewrap${showRun ? '' : ' withres'}${trayOn && !lastOn ? ' withtray' : ''}${!showRun && !lastOn && (game.screen.name === 'base' || game.screen.name === 'jobs') ? ' wide' : ''}`}>
