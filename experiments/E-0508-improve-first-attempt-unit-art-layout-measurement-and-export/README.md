@@ -6,7 +6,7 @@ status: running
 type: lab
 question: Can targeted generation layout and combined measurement fixes improve first-attempt unit art acceptance while retaining genuine defect checks?
 verdict: Processing fixes and supervised recovery verified; quality holds remain and thrall bulk stays paused
-decisions: [D-1258, D-1259]
+decisions: [D-1258, D-1259, D-1260]
 commit: 305317363
 ---
 
@@ -80,6 +80,11 @@ Own-user lingering was enabled (previously no) for logout durability. Do not pro
 The supervised run remained active without restarts. Nineteen sets were processed: nine verified, six sprite holds and four native holds. Eight verified sets were pushed media-first to main; the ninth awaited the normal checkpoint. Two were in progress and 1,554 untouched. There were 39 native PNGs including the two retained originals, and 15 combined reads.
 
 The last hour completed 15 sets; the last 30 minutes completed eight. At 15 sets/hour, the 1,556 remaining candidates need about 104 active hours, roughly four to five days for the merc first pass. This excludes quota waits, held-art repairs and the paused thrall queue. The shared weekly meter showed 2% used at 15:35 UTC. This is an observed throughput estimate, not a completion guarantee or a claim that all sets pass. The dated machine-readable snapshot is raw/fresh-production-v5/progress-2026-12-12T1535Z.json.
+
+
+### Four-worker throughput trial
+
+The designer, verbatim: "can you do it in two parallel runs or something to speed it up?". The running queue already used two workers. D-1260 adopts a four-worker trial under one coordinator and publisher. Preserve the v5 art/runtime and every completed request or receipt; perform a versioned execution-policy handover after admitted work reaches a safe saved boundary. Extra workers own disjoint untouched IDs. No extra variants, rechecks, rerolls or paid API calls are added. Baseline throughput was fifteen processed sets/hour at 15:35 UTC; measure the new completed-set rate and latency before claiming an ETA improvement.
 
 ## Verdict
 
