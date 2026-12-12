@@ -11,11 +11,25 @@
 .qp-track { color: var(--dark-ink); font-size: var(--t-sm); overflow-wrap: anywhere; user-select: text; }
 .qp-title h2 { margin: 0; font: 700 var(--t-lg)/1.1 var(--display); color: var(--dark-ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .qp-title small { color: var(--dark-muted); font-size: var(--t-xs); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-.qp-path { display: flex; align-items: flex-end; gap: 6px; flex: 1 1 auto; justify-content: center; min-width: 0; }
-.qp-stop { position: relative; display: grid; justify-items: center; padding-top: 18px; }
-.qp-stop.here::after { content: ""; position: absolute; bottom: -5px; width: 60%; height: 3px; border-radius: 2px; background: var(--gold-l); }
-.qp-squad { position: absolute; bottom: -8px; right: -14px; }
-.qp-squad .face { width: 26px; height: 26px; border-radius: 50%; border: 2px solid var(--gold-l); }
+/* D-1103 point 1441: the path a journey track across the free space: the room count, each room a stop named under it, the line between gold where cleared */
+.qp-path { display: flex; align-items: center; justify-content: center; gap: 0; flex: 1 1 0; min-width: 0; padding: 0 var(--s2); container: qpath / inline-size; }
+.qp-count { display: grid; justify-items: center; flex: none; margin-right: var(--s4); padding: 4px 12px; border-radius: var(--r-lg); background: rgba(20,14,8,.7); border: 1px solid var(--gold-l); }
+.qp-count small { font: 600 10px/1 var(--display); letter-spacing: .12em; text-transform: uppercase; color: var(--dark-muted); }
+.qp-count b { font: 800 24px/1 var(--mono); color: var(--gold-l); }
+.qp-count i { font-style: normal; font-size: 15px; color: var(--dark-muted); }
+.qp-link { flex: 1 1 24px; min-width: 10px; max-width: 160px; height: 4px; margin: 4px 4px 0; border-radius: 2px; background: repeating-linear-gradient(90deg, var(--dark-muted) 0 6px, transparent 6px 11px); opacity: .7; }
+.qp-link.done { background: var(--gold-l); opacity: 1; }
+.qp-link.now { background: linear-gradient(90deg, var(--gold-l), var(--gold-l) 50%, var(--dark-muted) 50%); }
+.qp-stop { position: relative; display: grid; justify-items: center; flex: none; padding: 20px 0 18px; }
+.qp-stop .k-nchip { --ns: 40px; }
+.qp-stop.here .k-nchip { --ns: 48px; }
+.qp-stop.s-ahead .k-nchip { opacity: .8; }
+.qp-sname { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); max-width: 110px; font: 700 var(--t-xs)/1.1 var(--body); color: var(--dark-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.qp-stop.here .qp-sname { color: var(--gold-l); }
+.qp-stop.s-done .qp-sname { color: var(--dark-ink); }
+@container qpath (max-width: 560px) { .qp-stop:not(.here) .qp-sname { display: none; } .qp-count { margin-right: var(--s2); padding: 3px 8px; } } /* a narrow path: the room here keeps its name, the rest their icons and tips */
+.qp-squad { position: absolute; bottom: 10px; right: -16px; }
+.qp-squad .face { width: 30px; height: 30px; border-radius: 50%; border: 2px solid var(--gold-l); }
 .qp-prize { position: absolute; top: 0; white-space: nowrap; font: 700 var(--t-xs)/1 var(--body); color: var(--gold-l); background: rgba(20,14,8,.85); border: 1px solid var(--gold-l); border-radius: var(--r-pill); padding: 2px 6px; max-width: 160px; overflow: hidden; text-overflow: ellipsis; }
 .qp-prize.lost { text-decoration: line-through; color: var(--dark-muted); border-color: var(--dark-muted); }
 .qp-ctl { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; justify-content: flex-end; }

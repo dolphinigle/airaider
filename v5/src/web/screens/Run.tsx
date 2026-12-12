@@ -18,7 +18,7 @@
 
 import { seasonAt } from '../../engine/calendar';
 import { setQuestCombat, setVictoryMusic } from '../audio/music';
-import { memo, useEffect, useRef, useState, type CSSProperties, type MouseEvent as ClickEvent } from 'react';
+import { Fragment, memo, useEffect, useRef, useState, type CSSProperties, type MouseEvent as ClickEvent } from 'react';
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
@@ -67,28 +67,37 @@ const PathBar = memo(function PathBar({ s, run, at, ended, lost }: { s: GameStat
   const fightsPlayed = q.nodes.slice(0, played).filter(n => n.kind === 'fight').length;
   const lostFight = run.fightsWon < fightsPlayed ? q.nodes.slice(0, played).map(n => n.kind).lastIndexOf('fight') : -1;
   let k = 0;
+  const total = q.nodes.length, room = Math.min(total, here + 1);
+  // D-1103 point 1441 (the designer: "the progress bar (rooms) at top should be better ui. lots of space there"): a journey track
+  // across the free space: the room count, then each room a larger stop with its name under it, joined by a line gold where cleared
   return (
     <span className="qp-path" data-testid="run-path" aria-label="The quest's path">
+      <span className="qp-count" data-testid="run-room" {...tip(['Rooms', `room ${room} of ${total}`])}><small>Room</small><b>{room}<i>/{total}</i></b></span>
       {q.nodes.map((n, i) => {
         const done = n.kind === 'check' ? run.checks?.find(c => c.node === i) : undefined;
         const endedHere = i === run.at - 1 && (run.result === 'wipe' || run.result === 'failed');
         const failed = i < played && (n.kind === 'fight' ? i === lostFight : done ? !done.pass : endedHere);
         const state: ChipState = failed ? 'failed' : i < played ? 'done' : !ended && i === at ? 'current' : 'ahead';
         let chip, prize: string | null = null;
-        if (n.kind === 'fight') chip = <NodeChip size="sm" state={state} icon={n.boss ? '☠' : '⚔'} mark={failed ? '✗' : undefined} tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', `${n.foes} foes`, n.gold ? `🪙 ${n.gold} when won` : null]} />;
-        else if (n.kind === 'treasure') chip = <NodeChip size="sm" state={state} icon="💰" tip={['💰 The hoard', `🪙 ${n.gold}`, ...n.drops.map(d => `🎁 ${dropWords(d)}`)]} />;
+        const name = n.kind === 'fight' ? (n.boss ? 'Boss' : 'Fight') : n.kind === 'treasure' ? 'Hoard' : n.skill; // a check by its skill (the place is long; it stays in the tip)
+        if (n.kind === 'fight') chip = <NodeChip size="md" state={state} icon={n.boss ? '☠' : '⚔'} mark={failed ? '✗' : undefined} tip={[n.boss ? `☠ Boss: ${q.bossName}` : '⚔ Fight', `${n.foes} foes`, n.gold ? `🪙 ${n.gold} when won` : null]} />;
+        else if (n.kind === 'treasure') chip = <NodeChip size="md" state={state} icon="💰" tip={['💰 The hoard', `🪙 ${n.gold}`, ...n.drops.map(d => `🎁 ${dropWords(d)}`)]} />;
         else {
           const c = preview[k]; k++;
           if (n.prize) prize = n.prize.kind === 'gold' ? `🪙 ${n.prize.amount}` : `🎁 ${dropWords(n.prize.drop)}`;
-          chip = <NodeChip size="sm" state={state} icon={<SkillIcon skill={n.skill} />} corner={n.prize ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
+          chip = <NodeChip size="md" state={state} icon={<SkillIcon skill={n.skill} />} corner={n.prize ? '🎁' : undefined} mark={failed ? '✗' : state !== 'done' && c?.failsQuest ? '☠' : undefined}
             tip={[`${SKILL_ICON[n.skill] ?? ''} ${n.place}: ${n.skill} check`, c?.unit ? `${c.name} ${pct(c.chance)}` : 'nobody in the squad has it', checkStakeText(n)]} />;
         }
         return (
-          <span key={i} className={`qp-stop${i === here ? ' here' : ''}`}>
-            {prize && <span className={`qp-prize${lost && n.kind === 'check' && n.prize ? ' lost' : ''}`} data-testid="run-prize">{prize}</span>}
-            {chip}
-            {i === here && front && <span className="qp-squad" aria-hidden="true"><Face m={front} /></span>}
-          </span>
+          <Fragment key={i}>
+            {i > 0 && <span className={`qp-link${i <= here && !(ended && i > played) ? ' done' : ''}${i === here && !ended ? ' now' : ''}`} aria-hidden="true" />}
+            <span className={`qp-stop s-${state}${i === here ? ' here' : ''}`}>
+              {prize && <span className={`qp-prize${lost && n.kind === 'check' && n.prize ? ' lost' : ''}`} data-testid="run-prize">{prize}</span>}
+              {chip}
+              {i === here && front && <span className="qp-squad" aria-hidden="true"><Face m={front} /></span>}
+              <span className="qp-sname">{name}</span>
+            </span>
+          </Fragment>
         );
       })}
     </span>
