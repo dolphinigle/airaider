@@ -214,15 +214,15 @@ function Board({ t, pickKey, pick }: { t: RTree; pickKey: string | null; pick: (
   );
 }
 
-export function Research({ s, cs, send }: ScreenProps) {
+/** The upgrade selector (the board, the picked node's side panel, the reveal): the upgrade screen's body, and embedded in a building's
+ *  card (D-1103 point 1445, the designer: "pls embed the upgrade selector in buildings directly"). `hero`: the upgrade screen's head. */
+export function UpgradeBoard({ s, cs, send, name, hero = false }: { s: GameState; cs: Choice[]; send: Send; name: string; hero?: boolean }) {
   const view = useResearchView(), narrow = useNarrow();
-  const name = s.screen.id ?? '';
   const tree = useMemo(() => buildingTree(s, name), [s, name]);
   const nodes = useMemo(() => treeNodes(tree), [tree]);
   // the pick: the viewer's, else Build on an unbuilt building, else the first buy that can be made now
   const picked = useMemo(() => nodes.find(n => pickId(n) === view.pick) ?? nodes.find(n => n.branch === 'build') ?? nodes.find(n => n.state === 'ready') ?? null, [nodes, view.pick]);
   const preview = useMemo(() => (picked ? previewBuy(s, picked) : null), [s, picked]);
-  const pb = prestigeBar(s);
   const [reveal, setReveal] = useState<{ img: string | null; text: string } | null>(null);
   const [sheet, setSheet] = useState(false);
   const last = useRef<{ key: string; branch: RNode['branch']; name: string } | null>(null);
@@ -250,17 +250,9 @@ export function Research({ s, cs, send }: ScreenProps) {
   }, [reveal]);
 
   const side = <SidePanel s={s} cs={cs} send={sendBuy} n={picked} t={tree} />;
-  const card = byId(cs, 'card');
   return (
-    <section className="screen research" data-testid="research">
-      <ScreenHead title={name} icon="🌳" cs={cs} send={send} right={
-        <div className="rs-top" data-testid="rs-top">
-          <Chip icon="◆" n={pb.free} text="free" size="sm" tone="prestige" tip={['Prestige', `${pb.free} free of ${pb.held} held · ${pb.inUse} in use`, `after this week ${pb.projected}`]} />
-          <InUse s={s} name={name} cs={cs} send={send} />
-          {card && <span data-testid="rs-card"><IconBtn icon="⋯" tip={[`${name}: card`]} c={card} send={send} /></span>}
-        </div>
-      } />
-      <Hero s={s} t={tree} preview={preview} />
+    <>
+      {hero && <Hero s={s} t={tree} preview={preview} />}
       <Board t={tree} pickKey={picked ? pickId(picked) : null} pick={pick} />
       {!narrow && side}
       {narrow && <Drawer open={sheet && !!picked} onClose={() => setSheet(false)} title={picked?.name ?? ''} testid="rs-sheet">{side}</Drawer>}
@@ -270,6 +262,22 @@ export function Research({ s, cs, send }: ScreenProps) {
           <span>{reveal.text}</span>
         </button>
       )}
+    </>
+  );
+}
+
+export function Research({ s, cs, send }: ScreenProps) {
+  const name = s.screen.id ?? '', pb = prestigeBar(s), card = byId(cs, 'card');
+  return (
+    <section className="screen research" data-testid="research">
+      <ScreenHead title={name} icon="🌳" cs={cs} send={send} right={
+        <div className="rs-top" data-testid="rs-top">
+          <Chip icon="◆" n={pb.free} text="free" size="sm" tone="prestige" tip={['Prestige', `${pb.free} free of ${pb.held} held · ${pb.inUse} in use`, `after this week ${pb.projected}`]} />
+          <InUse s={s} name={name} cs={cs} send={send} />
+          {card && <span data-testid="rs-card"><IconBtn icon="⋯" tip={[`${name}: card`]} c={card} send={send} /></span>}
+        </div>
+      } />
+      <UpgradeBoard s={s} cs={cs} send={send} name={name} hero />
       <Rest cs={cs} send={send} handled={['research', 'build', 'open', 'disable', 'enable', 'buy', 'buyAndUpgrade', 'boost', 'goldLevel']} />
     </section>
   );

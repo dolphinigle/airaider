@@ -309,7 +309,7 @@ export function baseChoices(s: GameState): Choice[] {
     // D-1192 (D-1103 points 778, 796): one building's own upgrade screen (its id): its build while it stands not, else its tree's buys,
     // its gold levels, its Prestige entries' switches and its card; Auto tiles on a production building's
     case 'research': return sc.id && BUILDINGS[sc.id] ? upgradeChoices(s, sc.id) : [];
-    case 'building': return sc.id && s.base.buildings[sc.id] ? [...buildingChoices(s, s.base.buildings[sc.id]!), ...(sc.id === PIT ? trainingChoices(s) : [])] : [];
+    case 'building': return sc.id && s.base.buildings[sc.id] ? cardChoices(s, sc.id, [...buildingChoices(s, s.base.buildings[sc.id]!), ...(sc.id === PIT ? trainingChoices(s) : [])]) : [];
     // D-1096 point 40: the Training Pit's lessons are set on the Pens (its trainees live there), with its Trainer places
     case 'pens': return s.base.buildings[PIT] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[PIT]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[PIT]!])] : trainingChoices(s);
     case 'jobs': return jobsChoices(s);
@@ -375,6 +375,22 @@ function upgradeChoices(s: GameState, name: string): Choice[] {
   const auto = autoChoices(s, name);
   return [...treeBuyChoices(s, name), ...boostChoices(s).filter(c => (c.cmd as { building: string }).building === name), ...goldLevelChoices(s).filter(c => (c.cmd as { building: string }).building === name),
     ...auto, ...entryChoices(s, e => e.building === name), { id: 'card', label: `Open ${name}'s card`, group: 'open', cmd: { t: 'open', screen: 'building', id: name } }];
+}
+
+/**
+ * D-1103 point 1445 (the designer: "pls embed the upgrade selector in buildings directly. also there should be a [bfeore] [next] buttons in
+ * building card to go to previous/nnext building"): a building's card lists its upgrade screen's choices (its tree's buys, gold levels,
+ * Prestige switches, Auto tiles) in place of its own mini tree's (up<n>, the same buy commands), and opens the building before and after
+ * it in the hold's order (bprev, bnext; round the ends).
+ */
+function cardChoices(s: GameState, name: string, own: Choice[]): Choice[] {
+  const up = upgradeChoices(s, name).filter(c => c.id !== 'card'), ids = new Set(up.map(c => c.id));
+  const order = holdOrder(s), i = order.indexOf(name), at = (d: number): string => order[(i + d + order.length) % order.length]!;
+  const walk: Choice[] = order.length > 1 ? [
+    { id: 'bprev', label: `Before: ${at(-1)}'s card`, group: 'open', cmd: { t: 'open', screen: 'building', id: at(-1) } },
+    { id: 'bnext', label: `Next: ${at(1)}'s card`, group: 'open', cmd: { t: 'open', screen: 'building', id: at(1) } },
+  ] : [];
+  return [...own.filter(c => !/^up\d+$/.test(c.id) && !ids.has(c.id)), ...up, ...walk];
 }
 
 /** The choice ids both UIs show for one building's buys (stable across buys: the building's ledger place, its research place, its

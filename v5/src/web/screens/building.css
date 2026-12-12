@@ -202,3 +202,7 @@
 /* D-1103 point 1421: a toggle's goods, each a small link to its card beside the switch */
 .bs-tw { display: inline-flex; align-items: center; gap: 2px; }
 .bs-tgood { padding: 0 5px; font-size: 13px; line-height: 18px; border-color: transparent; color: var(--ink-2, var(--ink)); }
+/* D-1103 point 1445: the card's Before / Next and its embedded upgrade selector */
+.bs-walk { display: inline-flex; gap: var(--s1); }
+.bs-walk .btn { max-width: 18ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.bs-upgrades { display: grid; gap: var(--s2); }

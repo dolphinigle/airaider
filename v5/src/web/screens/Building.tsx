@@ -21,7 +21,8 @@ import { JobSlots } from './JobSlots';
 import { CropCards, TileGrid } from './Tiles';
 import { EmbassyFloor } from './Embassy';
 import { GoodIcon, GoodLink } from '../GoodIcon';
-import { PlaceBuys, Rest, UnitRelic, Upgrades, unitOf, walkToRelics } from './parts';
+import { PlaceBuys, Rest, UnitRelic, unitOf, walkToRelics } from './parts';
+import { UpgradeBoard } from './Research';
 const walkMenu = (cs: Choice[], act: ScreenProps['act']): void => walkToRelics(cs, act);
 import type { ScreenProps } from './props';
 import './building.css';
@@ -346,8 +347,8 @@ function Theme({ s, name, send }: { s: GameState; name: string; send: Send }) {
 }
 
 /** The open choices the sheet draws itself (Back, 🌳 Upgrades, the Yard's Pens); the rest go to ⋯. */
-const SHOWN = ['back', 'research', 'pens'];
-const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'toggle', 'buyTile', 'assign', 'unassign', 'relicNotice', 'disable', 'enable', 'target', 'boardMix', 'makeUntil', 'autoTiles', 'autoKey', 'autoFloor', 'autoPrio', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
+const SHOWN = ['back', 'research', 'pens', 'bprev', 'bnext'];
+const HANDLED = ['combine', 'buy', 'buyAndUpgrade', 'boost', 'goldLevel', 'toggle', 'buyTile', 'assign', 'unassign', 'relicNotice', 'disable', 'enable', 'target', 'boardMix', 'makeUntil', 'autoTiles', 'autoKey', 'autoFloor', 'autoPrio', 'pitLesson', 'innSeek', 'kinTick', 'kinScope', 'kinStrength', 'passCaptive'];
 
 /** ⋯: the theme (with the AI on) and every listed choice the sheet draws nowhere else (Rest). */
 function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Choice[]; send: Send; aiOn: boolean }) {
@@ -363,6 +364,20 @@ function Menu({ s, name, cs, send, aiOn }: { s: GameState; name: string; cs: Cho
         {theme && <Theme s={s} name={name} send={send} />}
         <Rest cs={cs} send={c => { setOpen(false); send(c); }} handled={HANDLED} skip={SHOWN} open />
       </Popover>
+    </span>
+  );
+}
+
+/** D-1103 point 1445 (the designer: "there should be a [bfeore] [next] buttons in building card to go to previous/nnext building"): the
+ *  buildings before and after this one, in the hold's order (the engine's bprev, bnext). */
+function Walk({ cs, send }: { cs: Choice[]; send: Send }) {
+  const prev = byId(cs, 'bprev'), next = byId(cs, 'bnext');
+  if (!prev && !next) return null;
+  const name = (c: Choice): string => (c.cmd.t === 'open' ? c.cmd.id ?? '' : '');
+  return (
+    <span className="bs-walk" data-testid="building-walk">
+      {prev && <button type="button" className="btn small" data-testid="building-prev" {...tip(['Before', name(prev)], { named: true })} onClick={() => send(prev)}>◀ {name(prev)}</button>}
+      {next && <button type="button" className="btn small" data-testid="building-next" {...tip(['Next', name(next)], { named: true })} onClick={() => send(next)}>{name(next)} ▶</button>}
     </span>
   );
 }
@@ -453,7 +468,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
   return (
     <section className="screen bsheet" data-testid="building-card">
       <ScreenHead title={<span className="bs-title"><BuildingIcon name={name} tier={s.base.buildings[name]?.tier} />{name}</span>} cs={cs} send={send}
-        right={<><InUse s={s} name={name} cs={cs} send={send} /><Upgrades s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
+        right={<><Walk cs={cs} send={send} /><InUse s={s} name={name} cs={cs} send={send} /><Menu s={s} name={name} cs={cs} send={send} aiOn={aiOn} /></>} />
       <div className="bs-hero">
         <div className="bs-heroleft">
         <span className="bs-art bs-room" {...tip([name, b.theme?.title ?? null, def.base.text && !/^(Unlocks around tier|Keep from tier)/.test(def.base.text) ? def.base.text : null])}>{/* point 918: the room as the hold draws it */}{slotOf(s, name)[0] ? <RoomView s={s} name={name} /> : <Art name={name} tier={b.tier} />}</span>
@@ -481,6 +496,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
         {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>
+      <Panel className="bs-upgrades" testid="building-upgrades" icon="🌳" title={`${name}'s upgrades`}><UpgradeBoard s={s} cs={cs} send={send} name={name} /></Panel>{/* D-1103 point 1445 */}
     </section>
   );
 }
