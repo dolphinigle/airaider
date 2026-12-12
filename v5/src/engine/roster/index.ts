@@ -1123,7 +1123,7 @@ export function settleSkills(m: Merc, ev: GameEvent[]): void {
 }
 
 /** D-0298: the share of XP a level takes: full below the star cap, cut for the 1st, 2nd, 3rd+ level past it. */
-const skillRate = (star: number, lv: number): number => { const c = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? c.first * c.step ** past : 1; }; // point 1318: 0.2, 0.02, 0.002, 0.0002 …
+const skillRate = (star: number, lv: number): number => { const c = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? Math.max(c.min, c.first * c.step ** past) : 1; }; // point 1442: 0.3, 0.2, 0.133, 0.089 … down to 0.01
 
 /**
  * D-1158 (D-1103 point 644): a skill's level cap now: the lower of what Morale (Terror) lets it reach (skillTop) and its star's
@@ -1183,8 +1183,8 @@ export function lessonWeeks(m: Merc, skill: string, goal: number, xpPerWeek: num
 }
 
 /**
- * Skill XP (D-0298, D-0308). Past the star cap it falls steeply: ×0.2 toward the first level past it, ×0.02 the next, then ×0.002
- * (D-0298 sketch), so a skill gets one, rarely two, levels past its star. D-0390: the bar holds one level's worth at the skill's top
+ * Skill XP (D-0298, D-0308). Past the star cap it falls: ×0.3 toward the first level past it, ×0.2 the next, then two thirds
+ * each level more, never under ×0.01 (D-1103 point 1442); the XP a level needs past Lv 20 (skillXpNeed) stacks on it. D-0390: the bar holds one level's worth at the skill's top
  * and takes no more; a skill above what Morale (Terror) supports gains nothing until support catches up. D-1094 point 33:
  * a skill that passes every other raises the unit's level (syncLevel). `skill` may be OBEDIENCE (a captive's, D-1244).
  */

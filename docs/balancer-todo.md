@@ -4,6 +4,16 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+### BT-028 — The star cap's XP cut is gentler: skills climb further past their star (designer, 2026-12-12)
+
+**Priority:** medium · **Status:** open: the engine is changed, the paper is not · **Reported:** 2026-12-12 (D-1103 point 1442)
+
+Designer, verbatim:
+
+> pls change leveling xp penalty when overcap. so we have already the crazy multipliers past 21 right thats irrelveant of level cap? so i think for level cap lets do this: one level over is 0.3, two levels is 0.2, three levels is 0.1333 (basially cut it by 1/3 each time, to a minimum of 0.01)
+
+`P.roster.pastCapXp` is now { first 0.3, step 2/3, min 0.01 } (was 0.2 then x 0.1: 0.2, 0.02, 0.002). Levels 1-6 past the cap take x0.3 / 0.2 / 0.133 / 0.089 / 0.059 / 0.040, and x0.01 from the 10th on, where a skill used to get one, rarely two. The paper still reads the star cap as a near stop: balance.md's note that "the star cap (D-0298: a skill stops at 4 levels a star + 1) holds a Job skill under the merc's level for low-star workers" (D-1100 point 7), and a rule's Reads "Lv 16-17 (the star cap)". Re-derive on paper how many levels past the cap a worker reaches by tier (its Job's XP a week against the cut need), and what that does to the low-star workers' WP and to Skill Star-up's worth. `tools/balance/opening.mjs` already reads the new rate. No bench.
+
 ### BT-027 — The first Prestige building is the player's choice, not always the Library (2026-12-10)
 
 **Priority:** tomorrow, with BT-026 · **Status:** engine done 2026-12-11 (D-1103 point 1378); the paper's opening waits on the T1 walkthrough rebuild

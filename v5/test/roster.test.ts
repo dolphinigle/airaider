@@ -68,25 +68,25 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     expect(maxHp(m)).toBe(hp);
   });
 
-  it('M5: skill XP is cut to 20% for the first level past the star cap and 2% for the next', () => {
+  it('M5: skill XP is cut to 30% for the first level past the star cap, 20% for the next, a third less each level, never under 1%', () => {
     const m = game().roster.mercs[0]!, ev: GameEvent[] = [];
     m.level = 20; m.morale = 1e9;
     m.skills.Mining = { star: 1, level: 5, xp: 0 }; // 1★ cap 5
     gainSkillXp(m, 'Mining', 10, ev);
-    expect(m.skills.Mining!.xp).toBeCloseTo(2);
+    expect(m.skills.Mining!.xp).toBeCloseTo(3);
     m.skills.Mining = { star: 1, level: 6, xp: 0 };
     gainSkillXp(m, 'Mining', 10, ev);
-    expect(m.skills.Mining!.xp).toBeCloseTo(0.2);
+    expect(m.skills.Mining!.xp).toBeCloseTo(2);
     m.skills.Mining = { star: 1, level: 4, xp: 0 };
     gainSkillXp(m, 'Mining', 5, ev);
     expect(m.skills.Mining!.xp).toBe(5);
-    // a carry across the cap is cut too: 8 XP finishes level 4 → 5, the other 10 count at 20%
+    // a carry across the cap is cut too: 8 XP finishes level 4 → 5, the other 10 count at 30%
     m.skills.Mining = { star: 1, level: 4, xp: skillXpNeed(4) - 8 };
     gainSkillXp(m, 'Mining', 18, ev);
     expect(m.skills.Mining!.level).toBe(5);
     expect(m.skills.Mining!.xp).toBeCloseTo(10 * P.roster.pastCapXp.first);
-    // D-1103 point 1318 (the designer: "it should continue, so next is 0.0002"): each level further past the cap cuts ten times more
-    for (const [past, cut] of [[0, 0.2], [1, 0.02], [2, 0.002], [3, 0.0002], [4, 0.00002]] as const) {
+    // D-1103 point 1442 (the designer: "one level over is 0.3, two levels is 0.2, three levels is 0.1333 (basially cut it by 1/3 each time, to a minimum of 0.01)")
+    for (const [past, cut] of [[0, 0.3], [1, 0.2], [2, 0.4 / 3], [3, 0.8 / 9], [8, 0.3 * (2 / 3) ** 8], [9, 0.01], [20, 0.01]] as const) {
       m.skills.Mining = { star: 1, level: 5 + past, xp: 0 };
       gainSkillXp(m, 'Mining', 1, ev);
       expect(m.skills.Mining!.xp).toBeCloseTo(cut, 9);

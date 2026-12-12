@@ -614,7 +614,7 @@ export const P = {
     wagePerW: 0.3, // balance-numbers.md "misc": wages about 10% of progress at the T2 middle level; was 0.33
     wagePerLevel: 0, // balance-numbers.md "misc": the wage follows base work alone; was 0.06
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
-    pastCapXp: { first: 0.2, step: 0.1 }, // D-0298 sketch: the XP cut for the 1st level past the star cap, then x step each level more (D-1103 point 1318, the designer: "it should continue, so next is 0.0002"; was [0.2, 0.02, 0.002], the 3rd and on 0.002)
+    pastCapXp: { first: 0.3, step: 2 / 3, min: 0.01 }, // D-0298 sketch: the XP cut for the 1st level past the star cap, then x step each level more, never under min (D-1103 point 1442, the designer: "one level over is 0.3, two levels is 0.2, three levels is 0.1333 (basially cut it by 1/3 each time, to a minimum of 0.01)"; was 0.2 then x 0.1, point 1318)
     // D-1158 (D-1103 point 644, the designer: "there is the "expected week on that level" right? that should ONLy be true if the morale cap is
     // like only 1 away" / "skill elve cap (the minimum b/w morale cap and soft cap)" / "dont overdo it, but we want low lever skills to level
     // up fast"): Job and quest XP x1 at h <= 1, x (1 + perLevel x (h - 1)) above, at most max, h = the skill's level cap (min of Morale's and

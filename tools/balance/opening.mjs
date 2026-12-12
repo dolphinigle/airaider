@@ -50,7 +50,7 @@ function simulate1(x) {
   const haltAhead = w => { if (isHalt(w)) return 0; for (let d = 1; d <= cal.forecastWeeks; d++) if (isHalt(w + d)) { let n = 0; while (isHalt(w + d + n)) n++; return n; } return 0; };
   const FOOD = new Set(C.foodGoods ?? []), haltB = new Set(cal.haltBuildings);
   const cap = star => (star >= 5 ? T.MAX_LEVEL : Math.max(P.roster.starCap.floor, Math.round(P.roster.starCap.perStar * star + P.roster.starCap.plus)));
-  const rate = (star, lv) => { const past = lv - cap(star), c = P.roster.pastCapXp; return past >= 0 ? c.first * c.step ** past : 1; }; // D-1103 point 1318
+  const rate = (star, lv) => { const past = lv - cap(star), c = P.roster.pastCapXp; return past >= 0 ? Math.max(c.min, c.first * c.step ** past) : 1; }; // D-1103 points 1318, 1442
   const need = lv => C.skillXpNeed[lv - 1] ?? Infinity, lw = L => weeksAt(L);
   const support = m => { let s = 1; for (let L = 2; L < forLevel.length; L++) if (m + 1e-9 >= forLevel[L]) s = L; return s; };
   const p1 = specificShare(P), nth = Math.ceil(0.5 / p1 - 1e-9); // the recruit that brings a specific skill, on expectation
