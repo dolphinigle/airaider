@@ -35,6 +35,7 @@ import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './results.css';
 import { SkillIcon } from '../SkillIcon';
+import { MomentScene, momentBackdrop } from './MomentScene';
 import { SkillXpBlock } from './SkillXpBlock';
 
 /** The week's quest, as it ended (the engine's run result). */
@@ -370,16 +371,18 @@ function Say({ s, t, inline }: { s: GameState; t: ReportTalk; inline?: boolean }
 
 /** D-1103 point 1461: the week's tiny story of one base worker (report.story): its face, the story (the AI's, else the stock line), where it
  *  worked and its ±1 Morale next week. */
-function WeekStory({ s }: { s: GameState }) {
-  const card = useUnitCard(), st = s.report?.story, m = st ? unitById(s, st.unit) : undefined;
+function WeekStory({ s, speed }: { s: GameState; speed: number }) {
+  const st = s.report?.story, m = st ? unitById(s, st.unit) : undefined;
   if (!st || !m) return null;
+  // D-1103 point 1466 (the designer: "the "a story from xxx" should have a little animation like moments"): the moment's scene, the merc at
+  // work in its building's room, its bubble (♪ a good week, 💢 a bad one), then its reaction
   return (
     <div className={`wr-story ${st.up ? 'good' : 'bad'}`} data-testid="week-story" data-unit={st.unit} data-up={st.up}>
-      <span className="wr-sayface" data-card={st.unit} {...cardPress(() => card.openUnit(st.unit))}><Face m={m} name={m.name} big mood={st.up ? 'happy' : 'serious'} /></span>
+      <MomentScene units={[m]} good={st.up} marks={[st.up ? '♪' : '💢']} speed={speed} small work testid="week-story-scene" backdrop={momentBackdrop(s, st.building)} />
       <div className="wr-storyb">
         <span className="wr-storyh"><span aria-hidden="true">📖</span> A story from the {st.building}</span>
         <p>{st.text}</p>
-        <Chip size="sm" icon="🙂" n={st.up ? '+1' : '−1'} text="Morale next week" tone={st.up ? 'ok' : 'bad'} tip={[st.up ? 'A good week at work' : 'A bad week at work', `${m.name.split(' ')[0]}: ${st.up ? '+1' : '−1'} Morale through next week`]} />
+        <Chip size="sm" icon={st.up ? '🙂' : '🙁'} n={st.up ? '+1' : '−1'} text="Morale next week" tone={st.up ? 'ok' : 'bad'} tip={[st.up ? 'A good week at work' : 'A bad week at work', `${m.name.split(' ')[0]}: ${st.up ? '+1' : '−1'} Morale through next week`]} />
       </div>
     </div>
   );
@@ -604,7 +607,7 @@ const HEADICON: Record<string, string> = { win: '⚔', retreat: '↩', wipe: '�
  *  week's news, the base at work, the XP. */
 type Page = 'week' | 'base' | 'xp';
 
-export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps & { onClose?: () => void }) {
+export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: ScreenProps & { onClose?: () => void }) {
   const r = s.report, next = byId(cs, 'next');
   const [moraleOpen, setMoraleOpen] = useState(false);
   const [page, setPage] = useState<Page>('week');
@@ -723,7 +726,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose }: ScreenProps &
         <span className="wr-cta">{cta}</span>
       </div>
       <div className="wr-pagebody" key={on} data-page={on}>
-        {on === 'week' && <><WeekStory s={s} /><Sections s={s} /></>}
+        {on === 'week' && <><WeekStory s={s} speed={prefs.speed} /><Sections s={s} /></>}
         {on === 'base' && <>
           <WeekStrip s={s} />
           {byBuilding.size > 0 && <div className="wr-work" data-testid="work-tiles">{[...byBuilding].map(([b, lines]) => <WorkTile key={b} s={s} name={b} lines={lines} />)}</div>}

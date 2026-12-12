@@ -6,10 +6,20 @@
 // once ended); the pauses follow the quest player's speed setting; reduced motion shows the end at once. Never blocks the screen.
 
 import { useEffect, useState } from 'react';
-import type { Merc } from '../../engine/types';
+import type { GameState, Merc } from '../../engine/types';
+import { baseBiome, seasonAt } from '../../engine/index';
+import { entranceTier, holdImg, holdRoomSpec } from '../hold/art';
 import { Face, Sprite } from '../ui';
 import type { Act, Mood } from '../look';
 import './moment.css';
+
+/** D-1103 point 1297: a moment's backdrop: the room's art (front layer first), the fort's entrance and the season's view outdoors */
+export function momentBackdrop(s: GameState, room: string | null): string[] | undefined {
+  if (!room) return undefined;
+  if (room === 'outdoors') return [holdImg(`entrance/entrance-t${entranceTier(s)}`), holdImg(`pano/${baseBiome(s)}-s${seasonAt(s, s.week).index + 1}`)];
+  const r = holdRoomSpec(s, room);
+  return [r.src, ...(r.fallback ? [r.fallback] : [])];
+}
 
 /** one bubble's pause at 1× (the quest player's speed, 2× by default, divides it) */
 const BEAT_MS = 2200;
@@ -25,7 +35,9 @@ export const soloMark = (id: string): string => SOLO_MARKS[id.replace(/^solo\./,
  * 0 nobody speaks yet, then one bubble a step; at the last a pair reacts (a good moment: both cheer for a beat; a bad one: both stand
  * serious) and the scene holds.
  */
-export function MomentScene({ units, good, marks, speed = 1, testid, small, backdrop }: { units: Merc[]; good: boolean; marks: readonly string[]; speed?: number; testid?: string; small?: boolean; backdrop?: string[] }) {
+// D-1103 point 1466 (the designer: "the "a story from xxx" should have a little animation like moments"): `work`, a solo unit at its Job
+// (the week's story): it works until its bubble rises, then reacts as a pair does (a good week cheers for a beat, a bad one stands serious)
+export function MomentScene({ units, good, marks, speed = 1, testid, small, backdrop, work }: { units: Merc[]; good: boolean; marks: readonly string[]; speed?: number; testid?: string; small?: boolean; backdrop?: string[]; work?: boolean }) {
   const n = units.length, end = n + 1, [step, setStep] = useState(() => (reduced() ? end : 0));
   const key = units.map(u => u.id).join('|') + marks.join('');
   useEffect(() => { setStep(reduced() ? end : 0); }, [key]); // eslint-disable-line react-hooks/exhaustive-deps
@@ -36,7 +48,7 @@ export function MomentScene({ units, good, marks, speed = 1, testid, small, back
   }, [step, end, speed]);
   const done = step >= end;
   // the pair's reaction once both have spoken: a good moment cheers for one beat (step n), then both stand at ease; a bad one stays serious
-  const pose: Act = n > 1 && step >= n ? (good ? (step === n ? 'celebrate' : 'idle') : 'serious') : 'idle';
+  const pose: Act = (n > 1 || work) && step >= n ? (good ? (step === n ? 'celebrate' : 'idle') : 'serious') : work ? 'work' : 'idle';
   const click = (): void => { if (!done) setStep(end); else if (!reduced()) setStep(0); };
   return (
     <button type="button" className={`msc${small ? ' small' : ''}${n === 1 ? ' solo' : ''}${backdrop?.length ? ' room' : ''}`} data-testid={testid} data-step={done ? 'end' : String(step)}

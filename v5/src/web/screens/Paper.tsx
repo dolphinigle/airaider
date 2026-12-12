@@ -8,19 +8,11 @@ import type { ScreenProps } from './props';
 import type { GameState, Merc } from '../../engine/types';
 import type { MomentChange } from '../../engine/index';
 import { unitById, type Mood } from '../look';
-import { MomentScene, PAIR_MARKS, SaysLine, soloMark } from './MomentScene';
+import { MomentScene, PAIR_MARKS, SaysLine, momentBackdrop, soloMark } from './MomentScene';
 import { entranceTier, holdImg, holdRoomSpec } from '../hold/art';
 import { baseBiome, seasonAt, FACTION } from '../../engine/index';
 import { Banner } from './Embassy';
 
-/** D-1103 point 1297: the moment's backdrop layers, front first: a building's hold room (the open slot's picture behind it, if missing), or
- *  outdoors the Entrance over its biome's panorama this season; none on a quest. */
-function momentBackdrop(s: GameState, room: string | null): string[] | undefined {
-  if (!room) return undefined;
-  if (room === 'outdoors') return [holdImg(`entrance/entrance-t${entranceTier(s)}`), holdImg(`pano/${baseBiome(s)}-s${seasonAt(s, s.week).index + 1}`)];
-  const r = holdRoomSpec(s, room);
-  return [r.src, ...(r.fallback ? [r.fallback] : [])];
-}
 import type { PaperCondition, PaperItem } from '../../engine/events/paper';
 import type { EventChip } from '../../engine/events/banner';
 import { Chip, PortraitCard, useUnitCard } from '../kit';

@@ -420,8 +420,10 @@
 .wr-story { display: flex; align-items: center; gap: var(--s2); margin: 0 0 var(--s2); padding: var(--s2); border: 2px solid var(--edge); border-radius: var(--r); background: var(--card); }
 .wr-story.good { border-color: var(--ok); }
 .wr-story.bad { border-color: var(--bad); }
-.wr-story .face.big { width: var(--face-xs); height: var(--face-xs); border-radius: var(--r); }
 .wr-storyb { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
 .wr-storyb p { margin: 0; font-style: italic; }
 .wr-storyh { font-weight: 700; font-size: var(--t-sm); color: var(--muted); }
 .wr-storyb .chip { align-self: flex-start; }
+/* D-1103 point 1466: the story's scene, between the moment's small and full sizes */
+.wr-story .msc.small { --sh: 118px; --room: 140px; width: 230px; height: 175px; flex: none; margin: 0; }
+.wr-storyb p { font-size: var(--t-md); }
