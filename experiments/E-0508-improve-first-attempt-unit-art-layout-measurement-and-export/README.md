@@ -92,7 +92,9 @@ Four-slot policy SHA `8d7d152cc777f25d510f9aac34afa6b026816106a4c91d6afcd80c290a
 
 The enabled v6 service started at 15:50:12 UTC, PID 3168800. At 15:51:12, all four source slots were active on distinct look IDs; raw/fresh-production-v6/parallel-launch-proof.json binds their requests. By 15:51:36, 22 sets were processed (nine verified, eight sprite holds, five native holds), four active and 1,549 untouched. The retained Dual-wield pair received its first read and remained held. No image or read was repeated. The ordinary-access meter was 2% used / 98% remaining.
 
-This proves four-way execution and receipt-preserving handover, not a twofold speedup. Measure new completed-set throughput and latency before revising the ETA. The live command is now `python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/parallel-merc.py status`.
+All four initial concurrent source calls then saved accepted native PNGs, with individual elapsed times of 74.6, 76.2, 84.7 and 79.3 seconds. All four completed within 86.4 seconds of the first request. Three splashes advanced to their dependent sheets; the inherited Fae sheet advanced to its first code/vision check and remained held. Proof SHA `c7782255ada6d1d753a441a77e31b520d4b0609fdb3881a08e3916765f1cb1bc` in raw/fresh-production-v6/parallel-first-source-outcomes.json binds the exact successful outputs. These are four source images, not four completed merc sets.
+
+This proves real concurrent image delivery and receipt-preserving handover, not a sustained twofold set-rate speedup. Measure new completed-set throughput and latency before revising the ETA. The live command is now `python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/parallel-merc.py status`.
 
 ## Verdict
 
