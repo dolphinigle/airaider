@@ -99,7 +99,7 @@ export function convertProgress(s: GameState, l: Lesson): { done: number; total:
   const left = full ? 0 : f?.left ?? 0, total = done + left;
   const text = full ? `done, waiting: ${convertShort(s, to) || 'converts at End week'}`
     : f?.left == null ? `${done} week${done === 1 ? '' : 's'} in, stalled (${f?.refused ?? 'no captive'})`
-    : to === 'thrall' ? 'becomes a thrall when this lesson week runs' : `${done} of ${total} weeks`;
+    : to === 'thrall' ? 'becomes a thrall when this lesson week runs' : `${done} of ${total} weeks, ${left} left`; // D-1103 point 1467: the weeks left
   return { done, total, full, text };
 }
 

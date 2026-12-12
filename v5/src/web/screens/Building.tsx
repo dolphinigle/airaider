@@ -29,6 +29,7 @@ import './building.css';
 import './needs.css'; // the step bar (.nd-level), shared with the Needs screen's goods (D-1023)
 import { SkillIcon } from '../SkillIcon';
 import { reliquaryE } from '../../engine/roster/relics';
+import { CONVERT_ING, convertProgress, weeksText } from '../../engine/index';
 import { slotOf, combineView, combinatorOpen, decayRate, inventoryLine, starText, warehouseE, arsenalE, unlockedItems, BATTLE_ITEMS, SUPPLIES_NAME, activeNodes, toggleCap, toggleLevel, toggleShown, toggleText, toggleUnits, toggleWork, MIXES, boardMix, mixCards, mixOpen, mixText, mixUpgrade, mediumOpen } from '../../engine/index';
 import './inventory.css';
 import { RoomView } from '../hold/RoomView';
@@ -403,12 +404,19 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
     <Panel title="Lessons" icon="🎓" right={<>{pens && <ChoiceBtn c={pens} send={send} kind="small go">Pens ▸</ChoiceBtn>}<Chip size="sm" icon="✦" n={xp} text="/ wk" tone="xp" tip={['Skill XP this week', `${xp} from the Trainers' lessons`]} /></>} testid="pit-lessons">
       <div className="bs-crow">
         {trainee ? <PortraitCard m={trainee} size="sm" level={false} tip={[trainee.name, 'the trainee']} /> : <span className="note">No trainee: set one on the Pens</span>}
-        {ls.map(l => { const st = lessonStatus(s, l); return (
-          <span key={l.trainer} className="bs-seat" data-testid="pit-seat" {...tip([lessonLine(s, l)])}>
-            <span className="bs-seatsk">{l.skill === 'Obedience' ? '⛓' : <SkillIcon skill={l.skill} />}{st.level}→{l.target}</span>
-            {!st.teaching && <Badge kind="warn" tip={['Paused', st.reason]} />}
-          </span>
-        ); })}
+        {ls.map(l => {
+          // D-1103 point 1467 (the designer: "training pit preview of orders should indicate how many weeks left"): each order's weeks left;
+          // a conversion shows its own icon and progress (it has no skill level to reach)
+          const st = lessonStatus(s, l), p = l.convert ? convertProgress(s, l) : null;
+          const left = p ? (p.full ? '✓' : p.total - p.done > 0 ? `${p.total - p.done} wk` : '∞') : st.weeks == null ? '∞' : `${weeksText(st.weeks).replace(/ weeks?$/, '')} wk`;
+          return (
+            <span key={l.trainer} className="bs-seat" data-testid="pit-seat" {...tip([lessonLine(s, l)])}>
+              <span className="bs-seatsk">{p ? <>{l.convert === 'thrall' ? '⛓' : '🤝'} {CONVERT_ING[l.convert!]}</> : <>{l.skill === 'Obedience' ? '⛓' : <SkillIcon skill={l.skill} />}{st.level}→{l.target}</>}</span>
+              <span data-testid="pit-seat-weeks"><Chip size="sm" icon="⏳" n={left} tip={p ? ['Weeks left', p.text] : ['Weeks left', st.weeks == null ? 'no progress at this pace' : `${weeksText(st.weeks)} to Lv ${st.reach}`]} /></span>
+              {!st.teaching && <Badge kind="warn" tip={['Paused', st.reason]} />}
+            </span>
+          );
+        })}
       </div>
     </Panel>
   );
