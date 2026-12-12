@@ -18,6 +18,8 @@ The v5 browser game and v6 Godot music director read the same [catalog](../../ap
 
 Perigrine Grandeur was rejected by the designer as unsuitable hold music and replaced with Jason Shaw’s *Happy Ukulele* ([E-0490](../../../experiments/E-0490-replace-perigrine-grandeur-in-the-summer-hold-playlist/README.md), D-1103 point 1366). Keep it out of future additions.
 
+Dia Scriost belongs to quest combat, not the seasonal hold (D-1103 point 1460; [E-0511](../../../experiments/E-0511-move-dia-scriost-from-the-summer-hold-to-quest-combat/README.md)). Its summer slot uses RetroRoman City; the battle edition plays in stronghold / northern-jarldom. Keep this placement in future expansions.
+
 Previous removals are recorded in [E-0459](../../../experiments/E-0459-curate-melodic-hold-and-exploration-music-against-the-sparse/README.md) and [D-1252](../../../docs/decisions/D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) (Mr Lonogan). Check those records before reusing an absent cached source. [E-0489](../../../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/README.md) inventories every PeriTune work and distinguishes added tracks, existing works, musical exclusions and newer license restrictions.
 
 ## Connect the Godot client

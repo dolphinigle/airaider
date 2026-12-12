@@ -3485,16 +3485,16 @@
       "source_sha256": "84855c6a7ea5a7d72ae5d451a0ae8ea0afb102a8c7e410a2570e781f1e071320"
     },
     {
-      "id": "hold-peritune-dia-scriost",
-      "title": "Dia Scriost",
-      "source": "https://peritune.com/blog/2023/06/09/dia_scriost/",
-      "download": "https://peritune.com/music/Peritune_Dia_Scriost.mp3",
+      "id": "quest-peritune-retroroman-city",
+      "title": "RetroRoman City",
       "artist": "PeriTune",
       "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2021/07/20/retroroman_city/",
+      "download": "https://peritune.com/music/PerituneMaterial_RetroRoman_City.mp3",
+      "source_sha256": "96a649839e1237770d1e247d213c6e4652a51a0a56a090a8936a5680fac9ac3a",
       "seasons": [
         "summer"
-      ],
-      "source_sha256": "944c218e2b157563e57411e972460a75b305ed6597e4539729f6cb1016900266"
+      ]
     },
     {
       "id": "hold-peritune-exotic",
@@ -6655,7 +6655,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2021/07/20/retroroman_city/",
         "download": "https://peritune.com/music/PerituneMaterial_RetroRoman_City.mp3",
-        "source_sha256": "96a649839e1237770d1e247d213c6e4652a51a0a56a090a8936a5680fac9ac3a"
+        "source_sha256": "96a649839e1237770d1e247d213c6e4652a51a0a56a090a8936a5680fac9ac3a",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "quest-peritune-retroroman-battle",
@@ -9876,6 +9879,29 @@
         "download": "https://peritune.com/music/PerituneMaterial_Deep_Woods5.mp3",
         "source_sha256": "087a4d2803187d8e64e1d3c46504b1250e82a36276acfc47868d7fb2dc0fb7f5"
       }
+    },
+    {
+      "id": "stronghold-dia-scriost",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "quest-norur",
+        "title": "Norður",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/norur/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Nordur.mp3",
+        "source_sha256": "b2f4d8146981801081eb5ef425ac197638c22e6c34b817902edbfef7c79cd01e"
+      },
+      "battle": {
+        "id": "quest-peritune-dia-scriost",
+        "title": "Dia Scriost",
+        "source": "https://peritune.com/blog/2023/06/09/dia_scriost/",
+        "download": "https://peritune.com/music/Peritune_Dia_Scriost.mp3",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source_sha256": "944c218e2b157563e57411e972460a75b305ed6597e4539729f6cb1016900266",
+        "entry_seconds": 0
+      }
     }
   ],
   "routes": {
@@ -10162,7 +10188,7 @@
     "stronghold/inquisitors": "stronghold-06",
     "stronghold/insects": "peritune-score-creep",
     "stronghold/mermen": "stronghold-05",
-    "stronghold/northern-jarldom": "stronghold-04",
+    "stronghold/northern-jarldom": "stronghold-dia-scriost",
     "stronghold/orc-horde": "stronghold-06",
     "stronghold/plants": "stronghold-04",
     "stronghold/skeletons": "peritune-score-dark-moon",
