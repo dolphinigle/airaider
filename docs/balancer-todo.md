@@ -250,6 +250,8 @@ Designer, verbatim:
 
 The designer's lead: raise the Prestige prices of most purchases (`P.prestige.purchase`, written by the paper from the Prestige spent model; `tools/balance/derive.mjs` "prestige"). Start on paper (balance.md section 0): what Prestige the rows make a week at Lv 1-11 against what the half-tiers' purchases ask (D-1165 moved most upgrades into TX / TX.5 halves, which may have thinned the Prestige-priced purchases early), find the formula line that leaves it unspent, then fix the class. No bench.
 
+**Update 2026-12-12 (D-1103 point 1447):** the War Room, the Contracts Office and the Arsenal no longer cost Prestige (research, upgrades, gold levels), so less Prestige is spent early; the paper's Prestige spend model (`tools/balance/derive.mjs` "prestige") still counts their purchases.
+
 ### BT-023 — Housing becomes slots of beds: price bands every 12 beds (designer, 2026-12-01)
 
 **Priority:** medium · **Status:** open: the engine is built, the paper is not (D-1200; paper only) · **Reported:** 2026-12-01 (D-1103 point 830)

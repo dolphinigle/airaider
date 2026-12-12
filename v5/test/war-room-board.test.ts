@@ -52,8 +52,8 @@ describe('D-0804, D-0991: the weekly board and the War Room\'s Medium and Hard q
   it('the upgrades are War Room nodes: Medium quests at the tier-2 (E-0383: easy through T1, D-1100 point 26), Hard quests at the tier-3 and Nightmare quests at the tier-4 upgrade price (D-1006)', () => {
     const med = nodeDef('War Room', MEDIUM_NODE)!, hard = nodeDef('War Room', HARD_NODE)!, nm = nodeDef('War Room', NIGHTMARE_NODE)!;
     expect([med.tier, hard.tier, nm.tier]).toEqual([2, 3, 4]);
-    expect(nodeCost('War Room', med, 0)).toMatchObject({ prestige: P.prestige.purchase[1], gold: P.base.cost.half![2]![1] }); // the T2 price (D-1165: the harder boards are TX)
-    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: P.prestige.purchase[3], gold: P.base.cost.half![6]![1] }); // T4
+    expect(nodeCost('War Room', med, 0)).toMatchObject({ prestige: 0, gold: P.base.cost.half![2]![1] }); // D-1103 point 1447: no Prestige // the T2 price (D-1165: the harder boards are TX)
+    expect(nodeCost('War Room', nm, 0)).toMatchObject({ prestige: 0, gold: P.base.cost.half![6]![1] }); // T4
   });
 });
 

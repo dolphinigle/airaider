@@ -23,6 +23,11 @@ export const hasEff = (name: string): boolean => (!isHousing(name) || name === '
 // D-1122: the Embassy is a production building too (D-1103 point 351: its tiles make favour, a good), listed last in the ledger
 export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '') || name === EMBASSY;
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
+/** D-1103 point 1447 (the designer: "war room, contract office, arsenal should NOT cost prestige."): the quest and request buildings
+ *  that, like the Prestige buildings (point 1289), cost no Prestige: their research, build, upgrades and gold levels. */
+export const PRESTIGE_FREE: ReadonlySet<string> = new Set(['War Room', 'Contracts Office', 'Arsenal']);
+/** Point 1289, point 1447: a building whose every purchase holds no Prestige (the Prestige buildings and PRESTIGE_FREE). */
+export const costsNoPrestige = (name: string): boolean => isPrestigeBuilding(name) || PRESTIGE_FREE.has(name);
 /** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */
 export const WORK_ORDER: string[] = [
   ...LEDGER.buildings.filter(b => b.category === 'Gatherers'), ...LEDGER.buildings.filter(b => b.category === 'Workshops'),
@@ -344,7 +349,7 @@ const PEOPLE_BUILDINGS = new Set(['Inn', 'Training Ground', 'Training Pit']);
 export const holdsNoPrestige = (building: string): boolean => ['Morale', 'Captives'].includes(BUILDINGS[building]?.category ?? '') || PEOPLE_BUILDINGS.has(building);
 export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   const cost = nodeCostAt(building, n, copies);
-  return holdsNoPrestige(building) || isPrestigeBuilding(building) ? { ...cost, prestige: 0 } : cost; // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
+  return holdsNoPrestige(building) || costsNoPrestige(building) ? { ...cost, prestige: 0 } : cost; // point 1447: and PRESTIGE_FREE // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
 }
 function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;

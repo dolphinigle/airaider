@@ -1,6 +1,6 @@
 // Bugs found by playing the text UI (E-0039 playtest rounds): one test per fix.
 import { forCmd, forPick, toBoard } from './board';
-import { goodValue, isPrestigeBuilding, itemDrawShare } from '../src/engine/base/tree';
+import { costsNoPrestige, goodValue, isPrestigeBuilding, itemDrawShare } from '../src/engine/base/tree';
 import { describe, expect, it } from 'vitest';
 import { hardGame, openBeds, roomyHold } from './unlock-helpers';
 import { choices, dealtStar, injuryStarText, newGame, step } from '../src/engine';
@@ -53,7 +53,7 @@ describe('E-0039 playtest r2 fixes', () => {
     s.stock.wood = 50;
     const bd = choices(s).filter(c => c.cmd.t === 'build');
     expect(bd.length).toBeGreaterThan(0);
-    expect(bd.every(c => c.cmd.t === 'build' && isPrestigeBuilding(c.cmd.building) || /^Build .+ \(◆\d+ · /.test(c.label))).toBe(true); // D-1103 point 1289: a Prestige building costs no ◆
+    expect(bd.every(c => c.cmd.t === 'build' && costsNoPrestige(c.cmd.building) || /^Build .+ \(◆\d+ · /.test(c.label))).toBe(true); // D-1103 points 1289, 1447: a Prestige building (and the War Room, the office, the Arsenal) costs no ◆
   });
 });
 

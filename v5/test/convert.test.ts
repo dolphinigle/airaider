@@ -241,7 +241,7 @@ describe('D-1244: the auto-player', () => {
     const { s, t, c } = pit(2, 8);
     s.screen = { name: 'base' };
     s.quest.board = []; // D-1199: this week's quest settled (none), as the base screen stood before the hold opened the week
-    t.battle = []; // a home hand, not a fighter the quest needs
+    t.improvised = t.battle[0]; t.battle = []; // a home hand, not a fighter the quest needs (as every battle-less unit, it keeps an improvised attack: the board's power estimate reads it)
     s.base.buildings['Torture Chamber'] = makeBuilding('Torture Chamber');
     s.base.buildings['Torture Chamber']!.jobs[0]!.slots = 1; // a Thrall master place (Control before the first thrall)
     const t2 = s.roster.mercs[1]!; // a second Intimidation hand: the masters come first (E-0357), the other trains

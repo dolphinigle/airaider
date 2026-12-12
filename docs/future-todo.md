@@ -879,5 +879,6 @@ The designer, verbatim: "add todo to gamify event / newspaper: design more event
 
 In order:
 1. **More events, each with several flavour names.** Design more events (`docs/design/events.md`, the director's pool); one effect can come under several names dealt for flavour: "+10% Work Yard" as "A good forest", "A strong summer" and so on, so the same rule reads fresh week to week. The names are data (a list per event), picked by hash.
+   The designer, verbatim, later the same day: "btw add note: the event drawing thing should also include minor events, e.g., someone homesitkc etc, and its hould have WAY more variations". So the draw holds minor events too (small personal ones: a merc homesick, a letter from home, a feud), and far more variety across all of them.
 2. **An image for each.** Conceptualize a picture for every event (and, where they differ enough, its flavour names): the concept first, for the designer's review, then the art pipeline (the image rules, AGENTS.md's art section).
 3. **Later: redesign the newspaper.** Make the week's paper gamified and good to look at (`ui-gamified-not-spreadsheet`): the events with their images, the news laid out as a real front page, not a list. A redesign: audit, a games survey and tabbed mocks first, the designer picks (the UI mock rule).

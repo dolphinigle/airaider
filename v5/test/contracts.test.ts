@@ -64,11 +64,11 @@ describe('D-0405, D-0409: the office and the research gate', () => {
     const base = { ...s, screen: { name: 'base' as const }, gold: 500, stock: { wood: 50, clay: 50 } }; // D-1136: a Halls building pays wood and clay
     const b = choices(base).find(c => c.cmd.t === 'build' && c.cmd.building === OFFICE);
     expect(b).toBeDefined();
-    expect((b!.preview as { prestige: number }).prestige).toBeGreaterThan(0);
+    expect((b!.preview as { prestige: number }).prestige).toBe(0); // D-1103 point 1447: the office costs no Prestige, its research neither
     const t = step(base, b!.cmd).state;
     expect(t.base.research).toContain(OFFICE);
     expect(t.base.buildings[OFFICE]).toBeDefined();
-    expect(t.base.prestige.entries.some(e => e.kind === 'research' && e.building === OFFICE && e.cost > 0)).toBe(true);
+    expect(t.base.prestige.entries.some(e => e.kind === 'research' && e.building === OFFICE && e.cost > 0)).toBe(false); // point 1447: its research holds none
   });
 
   it('an unbuilt or dark office deals nothing and says why; a lit one deals the board (D-0508)', () => {

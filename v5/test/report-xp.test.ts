@@ -210,7 +210,8 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(talk.map(t => [t.unit, t.line, t.why])).toEqual(r.notes!.map(c => [c.unit, c.line, c.why]));
     for (const t of talk) expect(t.why.length).toBeGreaterThan(0);
     s.phase = 'report'; s.screen = { name: 'report' };
-    expect(renderScreen(s, textChoices(s))).toContain(`    ${s.roster.mercs.find(m => m.id === talk[0]!.unit)!.name}: “${talk[0]!.line}”`);
+    const esc = (x: string): string => x.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    expect(renderScreen(s, textChoices(s))).toMatch(new RegExp(`    (! )?${esc(`${s.roster.mercs.find(m => m.id === talk[0]!.unit)!.name}: “${talk[0]!.line}”`)}`)); // a held merc's line carries the warning mark (the fixture's week may hold one)
     r.bubbles = [{ unit: talk[0]!.unit, line: 'Bread again.', about: talk[0]!.why }];
     expect(reportTalk(r).map(t => [t.line, t.why])).toEqual([['Bread again.', talk[0]!.why], ...talk.slice(1).map(t => [t.line, t.why])]); // a missing AI line keeps the stock one
   });
@@ -280,7 +281,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(t.prestige![1]!.text).toMatch(/^Next: ◆ \d+, /);
     r.topics = t; s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
-    expect(text).toMatch(/ {2}⤒ LEVEL UPS \(\d+\)/); // D-1200: the fixture's company (the auto-player's week 3) may level more than one
+    expect(text).toMatch(/ {2}(! )?⤒ LEVEL UPS( \(\d+\))?/); // a held merc marks the heading (the fixture's week may hold one); D-1200: the fixture's company (the auto-player's week 3) may level more than one
     expect(text).toContain('  ◆ PRESTIGE (1)');
     expect(text).toContain(`    💤 ${b.name} has no Job this week.`);
   });
