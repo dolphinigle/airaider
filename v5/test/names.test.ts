@@ -180,19 +180,21 @@ describe('rare personal epithets', () => {
   it('remembers the first skill to cross each level, even before the first announcement', () => {
     const s = company(), m = s.roster.mercs[0]!;
     m.morale = 10000;
-    m.skills.Cooking = { level: 9, star: 4, xp: 0 };
-    gainSkillXp(m, 'Cooking', skillXpNeed(9), []);
-    expect(m.firstSkillAt?.[10]).toBe('Cooking');
-    m.skills.Doctor = { level: 20, star: 4, xp: 0 };
-    expect(epithetWeek(s)).toBeUndefined();
+    // D-1103 point 1450 (the designer: "should gain an epithet after reaching level 20 not 10 instead"): skill level 10 earns nothing now
+    m.skills.Doctor = { level: 10, star: 4, xp: 0 };
     s.week = m.joined + P.epithets.minWeeks;
-    expect(epithetWeek(s)?.line).toBe(`The company started calling ${m.name} ${earnedEpithets(m)[0]!.word}: reached Cooking level 10.`); // D-1103 point 1284: the pool's word at once
+    expect(epithetWeek(s)).toBeUndefined();
+    m.skills.Cooking = { level: 19, star: 5, xp: 0 }; // 5★: no star cap in the way
+    gainSkillXp(m, 'Cooking', skillXpNeed(19), []);
+    expect(m.firstSkillAt?.[20]).toBe('Cooking');
+    m.skills.Doctor = { level: 20, star: 4, xp: 0 }; // second to 20: the title is the first skill's
+    expect(epithetWeek(s)?.line).toBe(`The company started calling ${m.name} ${earnedEpithets(m)[0]!.word}: reached Cooking level 20.`); // D-1103 point 1284: the pool's word at once
     expect(epithetWeek(s)).toBeUndefined();
     s.week++;
-    expect(epithetWeek(s)?.line).toContain('Doctor level 20');
+    expect(epithetWeek(s)?.line).toContain(`${P.epithets.stars}★ Cooking`); // its 5★, a title of its own the week after
     s.week++;
-    expect(epithetWeek(s)).toBeUndefined();
-    expect(displayedEpithet(m)?.id).toBe('level-10');
+    expect(epithetWeek(s)).toBeUndefined(); // Doctor reached 20 second: no title
+    expect(displayedEpithet(m)?.id).toBe('level-20');
   });
 
   it('starts with one five-star skill per week, credits distinct skills, and waits ten full years for service', () => {
@@ -222,7 +224,7 @@ describe('rare personal epithets', () => {
     let s = company();
     const m = s.roster.mercs[0]!;
     m.backstory = 'A sailmaker who sews wounds.';
-    m.skills.Doctor = { star: 5, level: 10, xp: 0 };
+    m.skills.Doctor = { star: 5, level: 20, xp: 0 }; // point 1450: the skill title at level 20
     s.week = 10;
     const request = reportWithAward(s);
     const pooled = earnedEpithets(s.roster.mercs[0]!)[0]!;
@@ -245,7 +247,7 @@ describe('rare personal epithets', () => {
     s = epithetCmd(s, ['m1', '2'], line => output.push(line));
     expect(output.join(' ')).toContain(`Epithet 2 [displayed]: ${second.word}`);
     s = step(JSON.parse(JSON.stringify(s)), { t: 'aiText', id: late.id, out: { title: 'Red Thread' } }).state;
-    expect(displayedEpithet(s.roster.mercs[0]!)).toMatchObject({ word: 'Red Thread', why: 'reached Doctor level 10' });
+    expect(displayedEpithet(s.roster.mercs[0]!)).toMatchObject({ word: 'Red Thread', why: `has ${P.epithets.stars}★ Doctor` }); // point 1450: the level-20 title (rarer) comes first now, the 5★ one second
     expect(memoryText(s, s.chronicle!.filter(e => e.kind === 'epithet')[1]!)).toContain('Red Thread');
     expect(step(s, { t: 'epithet', merc: m.id, milestone: 'service' }).events[0]?.t).toBe('error');
   });
@@ -254,7 +256,7 @@ describe('rare personal epithets', () => {
     let s = company();
     const m = s.roster.mercs[0]!;
     m.epithet = { word: 'Old Hand', why: 'won 25 quests', rarity: 2, week: 8 };
-    m.skills.Cooking!.level = 10;
+    m.skills.Cooking!.level = 20; // point 1450
     s.week = 12;
     const req = reportWithAward(s);
     const word = earnedEpithets(s.roster.mercs[0]!)[1]!.word;

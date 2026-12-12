@@ -809,7 +809,7 @@ export const P = {
   // Rare personal epithets (design/mercs.md): flavor only, one company-wide announcement per week.
   epithets: {
     minWeeks: 8,             // none in a unit's first eight weeks with the company
-    levels: [10, 20],        // the first trained skill to reach each level
+    levels: [20],            // the first trained skill to reach each level; D-1103 point 1450 (the designer: "epithet: should gain an epithet after reaching level 20 not 10 instead", "reaching skill level 20*"): was [10, 20]
     stars: 5,                // once for each distinct skill
     serviceYears: 10,
     titleChars: 36,

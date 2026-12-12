@@ -56,7 +56,7 @@ interface Milestone { id: string; why: string; feat: string; rarity: number }
 function milestones(m: Merc, week: number, owned: EarnedEpithet[]): Milestone[] {
   const found: Milestone[] = [];
   const skills = Object.entries(m.skills);
-  for (const [i, level] of P.epithets.levels.entries()) {
+  for (const level of P.epithets.levels) {
     // A hire or an existing company can already meet a threshold at its first check.
     let skill = m.firstSkillAt?.[level];
     if (!skill) {
@@ -66,7 +66,8 @@ function milestones(m: Merc, week: number, owned: EarnedEpithet[]): Milestone[] 
     }
     // Announce the earlier level first if both titles have been waiting.
     if (found.length || owned.some(t => t.id === `level-${level}`)) continue;
-    found.push({ id: `level-${level}`, why: `reached ${skill} level ${level}`, feat: `${i ? 'mastered' : 'became accomplished at'} ${skill}`, rarity: i ? 8 : 4 });
+    const top = level >= 20; // point 1450: the level-20 title is the mastery one (the only one now; a level-10 title earned before stays)
+    found.push({ id: `level-${level}`, why: `reached ${skill} level ${level}`, feat: `${top ? 'mastered' : 'became accomplished at'} ${skill}`, rarity: top ? 8 : 4 });
   }
   for (const [skill, v] of skills) {
     if (v && v.star >= P.epithets.stars) found.push({ id: `star-${skill}`, why: `has ${P.epithets.stars}★ ${skill}`, feat: `has a legendary gift for ${skill}`, rarity: 6 });
