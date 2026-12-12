@@ -60,10 +60,28 @@ describe('D-1103 point 1446: the talk with a unit', () => {
     expect(req(s)).toBeUndefined();
   });
 
-  it('never with the avatar (the avatar is the one talking), never an empty line', () => {
-    const { s, id } = game(), av = s.roster.mercs.find(isAvatar)!;
+  it('never with the avatar (the avatar is the one talking)', () => {
+    const { s } = game(), av = s.roster.mercs.find(isAvatar)!;
     expect(step(s, { t: 'chat', unit: av.id, text: 'Hello me.' }).events.some(e => e.t === 'error')).toBe(true);
-    expect(step(s, { t: 'chat', unit: id, text: '   ' }).events.some(e => e.t === 'error')).toBe(true);
+  });
+
+  // D-1103 point 1453 (the designer: "in chat should allow to enter with blank text, meaning just ask the other character to continue talking / doing action")
+  it('an empty line stores nothing and asks the unit to go on (or to start the talk)', () => {
+    let { s, id } = game();
+    s = go(s, { t: 'chat', unit: id, text: '   ' });
+    expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines).toEqual([]);
+    let r = req(s)!;
+    expect(r).toMatchObject({ id: `chat:${id}:0`, goOn: true, lines: [] });
+    expect(promptFor(r).user).toMatch(/Nothing has been said yet\./);
+    expect(promptFor(r).user).toMatch(/says or does to start the talk/);
+    s = go(s, { t: 'aiText', id: r.id, out: { text: '*stretches and yawns* Quiet night.', face: 'neutral' } });
+    s = go(s, { t: 'chat', unit: id, text: '' });
+    r = req(s)!;
+    expect(r).toMatchObject({ id: `chat:${id}:1`, goOn: true });
+    expect(promptFor(r).user).toMatch(/says nothing now and waits/);
+    expect(promptFor(r).user).toMatch(/says or does next, going on from the talk/);
+    s = go(s, { t: 'aiText', id: r.id, out: { text: '*picks up a stone and skips it*', face: 'happy' } });
+    expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines.map(l => l.by)).toEqual(['unit', 'unit']);
   });
 
   it('the prompt: who the unit is, the avatar it talks with, the context, the talk, the reply and its face', () => {

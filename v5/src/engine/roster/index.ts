@@ -1349,11 +1349,11 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
         return;
       }
       const text = cmd.text.replace(/\s+/g, ' ').trim().slice(0, P.ai.chatChars);
-      if (!text) return err(ev, 'Say something first.');
       s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id); // a newer line asks afresh
-      c.lines.push({ by: 'you', text, week: s.week });
-      if (c.lines.length > P.ai.chatKeep) c.lines.splice(0, c.lines.length - P.ai.chatKeep);
-      chatRequest(s, m);
+      // D-1103 point 1453 (the designer: "in chat should allow to enter with blank text, meaning just ask the other character to continue
+      // talking / doing action"): an empty line stores nothing and asks the unit to go on
+      if (text) { c.lines.push({ by: 'you', text, week: s.week }); if (c.lines.length > P.ai.chatKeep) c.lines.splice(0, c.lines.length - P.ai.chatKeep); }
+      chatRequest(s, m, !text);
       return;
     }
     // D-1216: edits on any unit on the roster or in the pens; D-1215: the regenerate's art and the player's keep

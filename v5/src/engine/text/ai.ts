@@ -290,9 +290,9 @@ export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text))
  * just spoke to `m`; ask for its reply. The talk's lines go newest first until the memory size (tokens, about four characters each) is
  * spent, the avatar's last line always.
  */
-export function chatRequest(s: GameState, m: Merc): void {
+export function chatRequest(s: GameState, m: Merc, goOn = false): void {
   const c = m.chat, av = s.roster.mercs.find(isAvatar);
-  if (!c?.lines.length || !av) return;
+  if (!c || (!c.lines.length && !goOn) || !av) return;
   const budget = (c.memory ?? P.ai.chatMemory) * 4, kept: ChatLine[] = [];
   let used = 0;
   for (let i = c.lines.length - 1; i >= 0; i--) {
@@ -308,7 +308,7 @@ export function chatRequest(s: GameState, m: Merc): void {
     name: m.name, persona: m.thrall ? (m.persona ? `once ${m.persona.toLowerCase()}` : '') : m.persona ?? '', traits: m.traits.filter(x => x.kind === 'personality').map(x => x.name),
     speech: m.speech ?? '', examples: voiceExamples(m), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
     ...(doing ? { doing } : {}), avatar: { name: av.name, ...(av.title ? { title: av.title } : {}) }, ...(c.context ? { context: c.context } : {}),
-    lines: kept.map(l => ({ by: l.by, text: l.text })), fallback: {},
+    lines: kept.map(l => ({ by: l.by, text: l.text })), ...(goOn ? { goOn: true } : {}), fallback: {},
   });
 }
 

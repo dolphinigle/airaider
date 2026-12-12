@@ -49,7 +49,7 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
   useEffect(() => { const h = window.setTimeout(keep, 500); return () => window.clearTimeout(h); }, [keep]);
   const keepNow = useRef(keep); keepNow.current = keep;
   useEffect(() => () => keepNow.current(), []); // on close
-  const say = (): void => { const t = text.trim(); if (!t || !aiOn) return; keep(); act({ t: 'chat', unit: m.id, text: t }); setText(''); };
+  const say = (): void => { if (!aiOn || waiting) return; keep(); act({ t: 'chat', unit: m.id, text: text.trim() }); setText(''); }; // D-1103 point 1453: an empty line lets the unit go on
   const [lo, hi] = P.ai.chatMemoryRange;
   return (
     <div className="ch" data-testid="chat" data-unit={m.id}>
@@ -83,9 +83,9 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
       </div>
       <div className="ch-say">
         <textarea ref={box} rows={2} value={text} maxLength={P.ai.chatChars} data-testid="chat-input" disabled={!aiOn}
-          placeholder={aiOn ? `Talk to ${m.name.split(' ')[0]}… (Enter sends, Shift+Enter a new line)` : 'The AI is off: switch it on in ⚙ Settings to talk.'}
+          placeholder={aiOn ? `Talk to ${m.name.split(' ')[0]}… (Enter sends; empty: ${m.name.split(' ')[0]} goes on)` : 'The AI is off: switch it on in ⚙ Settings to talk.'}
           onChange={e => setText(e.target.value)} onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); say(); } }} />
-        <button type="button" className="btn go" data-testid="chat-send" disabled={!aiOn || !text.trim()} onClick={say}>Say ▸</button>
+        <button type="button" className="btn go" data-testid="chat-send" disabled={!aiOn || waiting} onClick={say} title={text.trim() ? 'Say it' : 'Say nothing: let them go on'}>{text.trim() ? 'Say ▸' : 'Go on ▸'}</button>
       </div>
     </div>
   );

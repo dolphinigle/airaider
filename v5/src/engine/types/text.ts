@@ -132,6 +132,7 @@ export interface ChatReq extends ReqBase {
   avatar: { name: string; title?: string };         // who it talks with: the player's avatar
   context?: string;                                 // the player's free text for this talk
   lines: { by: 'you' | 'unit'; text: string }[];
+  goOn?: boolean;                                   // D-1103 point 1453: the avatar said nothing: the unit goes on (says or does what comes next)
 }
 
 export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq | ThrallReq | ChatReq;

@@ -25,11 +25,13 @@ export function chatPrompt(r: ChatReq): AiPrompt {
     `You are talking with ${leader}${r.avatar.title ? `, whom everyone calls ${r.avatar.title}` : ''}.`,
     ...(r.context ? [`About this talk: ${r.context}`] : []),
     '',
-    'The talk so far:',
-    ...r.lines.map(l => `${l.by === 'you' ? lead : me}: ${l.text}`),
+    ...(r.lines.length ? ['The talk so far:', ...r.lines.map(l => `${l.by === 'you' ? lead : me}: ${l.text}`)] : [`Nothing has been said yet.`]),
+    ...(r.goOn ? [`${lead} says nothing now and waits for ${me}.`] : []), // D-1103 point 1453
     '',
     // a thrall's ruled manner (the gagged only muffle, the broken few words) stands in for the plain sentences
-    `text: what ${me} says back to ${lead}'s last words, ${r.manner ? `only in the way ${me} speaks, as said above (an action between asterisks is still written in plain words)` : `one to three short sentences of plain spoken words in ${me}'s own voice`}. Now and then, not every time, it holds one small action between asterisks: a gesture, or something ${me} does.`,
+    r.goOn // D-1103 point 1453: the avatar said nothing; the unit goes on, in words, a deed, or both
+      ? `text: what ${me} says or does ${r.lines.length ? 'next, going on from the talk' : 'to start the talk'}: ${r.manner ? `in the way ${me} speaks, as said above, ` : ''}one to three short sentences of spoken words, one small action between asterisks (something ${me} does), or both.`
+      : `text: what ${me} says back to ${lead}'s last words, ${r.manner ? `only in the way ${me} speaks, as said above (an action between asterisks is still written in plain words)` : `one to three short sentences of plain spoken words in ${me}'s own voice`}. Now and then, not every time, it holds one small action between asterisks: a gesture, or something ${me} does.`,
     `face: the face ${me} makes saying it.`,
   ].join('\n');
   return { name: 'chat', system: SYSTEM, user, schema: obj({ text: str, face: strEnum(FACES) }) };

@@ -31,7 +31,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli calib --seeds N --weeks N [--every 3] [--runs 40] [--node-runs 6] [--from S] [--set k=v]   shown odds against the real run (calibration bins)
        cli curve --seeds N --weeks N [--every 2] [--from S] [--set k=v]   the board's odds by week, squad size and difficulty (the fighter curve)
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
-       cli chat <unit> [text...] [--context <text>] [--memory <tokens>] [--clear]   talk with a merc or thrall as your avatar (the AI answers)
+       cli chat <unit> [text...] [--context <text>] [--memory <tokens>] [--clear] [--on]   talk with a merc or thrall as your avatar (the AI answers; --on: say nothing, they go on)
        cli epithet <unit> <number>   display an earned epithet
        cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookVignette, lookHappy, ...: the card lists them; empty undoes); no AI call
@@ -272,7 +272,7 @@ async function main(): Promise<void> {
       const cmds: Command[] = [
         ...(flags.clear ? [{ t: 'chatClear', unit: u.id } as const] : []),
         ...(flags.context !== undefined || flags.memory !== undefined ? [{ t: 'chatSet', unit: u.id, ...(flags.context !== undefined ? { context: flags.context } : {}), ...(flags.memory !== undefined ? { memory: Number(flags.memory) } : {}) } as const] : []),
-        ...(words.length ? [{ t: 'chat', unit: u.id, text: words.join(' ') } as const] : []),
+        ...(words.length || flags.on ? [{ t: 'chat', unit: u.id, text: words.join(' ') } as const] : []), // D-1103 point 1453: --on, an empty line
       ];
       for (const c of cmds) { const r = step(s, c); for (const e of r.events) printEvent(e); s = r.state; }
       s = await settled(s);
