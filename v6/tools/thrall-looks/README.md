@@ -21,7 +21,7 @@ The fresh production profile uses the inset layout and `thrall-gear-v1`. The wri
 
 The painted splash uses transparent output and includes four faces. Attach the prepared template first and its native splash second for the opaque sheet. The sheet carries the fourteen authored cell descriptions, the accepted sprite ink and effects lines, and the magenta Background line last. Retain the native results as `splash.png` and `sheet.png`, with prompt, reference and attempt receipts.
 
-Fresh collar descriptions vary between "loose" and neutral collar wording (D-1267). Use the catalog wording in the outfit, with the authored materials, restraint pieces and functional limits. The builder alternates the wording within groups. Saved inputs and retained art keep their original versions.
+Fresh collar descriptions vary between "loose" and neutral collar wording (D-1267). Both forms keep the collar at the collarbones with space at the throat (D-0863). Use the catalog wording in the outfit, with the authored materials, restraint pieces and functional limits. The builder alternates the wording within groups. Saved inputs and retained art keep their original versions.
 
 ## Check and review
 

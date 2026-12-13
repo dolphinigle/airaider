@@ -399,7 +399,9 @@ function varyCollarWording(groups) {
   for (const group of groups) {
     for (const look of group.looks) {
       if (look.origin !== 'new' || !look.restraint.worn.includes(lowFit)) continue;
-      const worn = look.restraint.worn.replace(lowFit, '');
+      const placement = useLoose ? ' low on the collarbones with space at the throat'
+        : ' resting on the collarbones with space at the throat';
+      const worn = look.restraint.worn.replace(lowFit, placement);
       look.restraint.worn = useLoose ? worn.replace(/^a (plain )?/, (_, plain = '') => `a ${plain}loose `) : worn;
       useLoose = !useLoose;
     }

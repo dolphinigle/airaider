@@ -22,7 +22,7 @@ Save the pre-change catalog as raw/before.json from `c1a4e8a7f`. Regenerate with
 
 All 857 freshly authored collared looks previously repeated "hanging low on the collarbones with clear space at the throat" in the main restraint description. The new table has 428 loose and 429 neutral descriptions. All 378 groups have a newly authored collar, and the 325 groups with multiple newly authored collars now contain both forms. Each group differs by at most one between variants.
 
-For example, "a plain loose collar of tan rough rawhide and separate brushed dark iron wrist manacles" retains the same equipment as its neutral form without "loose". All affected splash and sheet prompts are 10 or 11 words shorter. The full render comparison found no change outside the edited text. The mapping and previous stock and approved rows matched exactly. The v8 source and review runtime hashes for the bound files still match. This audit made zero provider calls or redraw requests.
+One table row reads "a plain loose collar of tan rough rawhide tied with cord low on the collarbones with space at the throat and separate dull riveted iron wrist manacles". Neutral rows still place the collar on the collarbones with space at the throat. The full-prompt audit verified that neutral light-collar splash and inset sheet prompts never say "loose collar". All affected splash and sheet prompts are one or two words shorter. The full render comparison found no change outside the edited text. The mapping and previous stock and approved rows matched exactly. The v8 source and review runtime hashes for the bound files still match. This audit made zero provider calls or redraw requests.
 
 ## Verdict
 

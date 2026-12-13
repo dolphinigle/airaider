@@ -22,8 +22,8 @@ for (const [id, next] of Object.entries(after)) {
     assert.deepEqual(next, previous, id);
     continue;
   }
-  const neutral = priorWorn.replace(lowFit, '');
-  const loose = neutral.replace(/^a (plain )?/, (_, plain = '') => `a ${plain}loose `);
+  const neutral = priorWorn.replace(lowFit, ' resting on the collarbones with space at the throat');
+  const loose = priorWorn.replace(lowFit, ' low on the collarbones with space at the throat').replace(/^a (plain )?/, (_, plain = '') => `a ${plain}loose `);
   const mode = next.restraint.worn === loose ? 'loose' : 'neutral';
   assert.equal(next.restraint.worn, mode === 'loose' ? loose : neutral);
   assert.deepEqual(next, { ...previous, restraint: { ...previous.restraint, worn: next.restraint.worn } }, id);
@@ -42,6 +42,9 @@ for (const [id, next] of Object.entries(after)) {
     const current = newRendered[role];
     assert(prior.includes(priorWorn), id);
     assert.equal(current, prior.replaceAll(priorWorn, next.restraint.worn), id);
+    if (mode === 'neutral' && next.restraint.weight === 'light') {
+      assert(!/\bloose collar\b/i.test(current), id);
+    }
     wordDeltas[role]!.add(words(current) - words(prior));
     writeFileSync(new URL(role + '.txt', directory), current + '\n');
   }
