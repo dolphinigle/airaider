@@ -42,6 +42,8 @@ import { factionPerson } from '../names';
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
 /** add or replace a request (one per artifact) */
+/** D-1103 point 1446: a talk reply's request id: the unit, the talk's length and (point 1545) its edits, so a reply lands only on the talk it answers. */
+const chatId = (unit: string, c: { lines: unknown[]; rev?: number }): string => `chat:${unit}:${c.lines.length}${c.rev ? `:${c.rev}` : ''}`;
 function put(s: GameState, r: AiRequest): void {
   const q = s.ai.requests, i = q.findIndex(x => x.id === r.id);
   if (i >= 0) q[i] = r; else q.push(r);
@@ -304,7 +306,7 @@ export function chatRequest(s: GameState, m: Merc, goOn = false): void {
   const hurt = m.injuries[0]?.name.toLowerCase();
   const doing = [job ? `works at the ${job}` : '', hurt ? `is hurt: ${hurt}` : ''].filter(Boolean).join(', and ');
   put(s, {
-    id: `chat:${m.id}:${c.lines.length}`, kind: 'chat', ref: m.id, week: s.week,
+    id: chatId(m.id, c), kind: 'chat', ref: m.id, week: s.week,
     name: m.name, persona: m.thrall ? (m.persona ? `once ${m.persona.toLowerCase()}` : '') : m.persona ?? '', traits: m.traits.filter(x => x.kind === 'personality').map(x => x.name),
     speech: m.speech ?? '', examples: voiceExamples(m), ...(m.backstory ? { bio: m.backstory } : {}), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
     ...(doing ? { doing } : {}), avatar: { name: av.name, ...(av.title ? { title: av.title } : {}) }, ...(c.context ? { context: c.context } : {}),
@@ -679,7 +681,7 @@ export function applyAiText(s: GameState, cmd: Extract<Command, { t: 'aiText' }>
 /** D-1103 point 1446: the unit's reply joins the talk, while the talk is still the one it answers (the id's length). */
 function applyChat(s: GameState, req: Req<'chat'>, ok: Record<string, unknown>): void {
   const m = anyUnit(s, req.ref), c = m?.chat;
-  if (!c || typeof ok.text !== 'string' || `chat:${req.ref}:${c.lines.length}` !== req.id) return;
+  if (!c || typeof ok.text !== 'string' || chatId(req.ref, c) !== req.id) return;
   c.lines.push({ by: 'unit', text: ok.text, ...(typeof ok.face === 'string' ? { face: ok.face } : {}), week: s.week });
   if (c.lines.length > P.ai.chatKeep) c.lines.splice(0, c.lines.length - P.ai.chatKeep);
 }
@@ -892,6 +894,6 @@ function alive(s: GameState, r: AiRequest): boolean {
     case 'report': return s.report?.week === Number(r.ref) || r.speakers.some(x => !!paperHead(s, x)); // D-1187: or a paper headline it writes for
     case 'moment': return !!s.events?.log?.some(x => x.id === 'moment' && x.week === Number(r.ref));
     case 'thrall': { const u = anyUnit(s, r.ref); return !!u && dispositionOf(u) === r.disposition && becomingThrall(s, u); } // point 1388
-    case 'chat': { const u = anyUnit(s, r.ref); return !!u?.chat && `chat:${r.ref}:${u.chat.lines.length}` === r.id; } // point 1446
+    case 'chat': { const u = anyUnit(s, r.ref); return !!u?.chat && chatId(r.ref, u.chat) === r.id; } // point 1446
   }
 }

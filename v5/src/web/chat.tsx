@@ -34,6 +34,9 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
   const waiting = aiRequests(s).some(r => r.kind === 'chat' && r.ref === m.id);
   const [text, setText] = useState(''), [opts, setOpts] = useState(false), [doing, setDoing] = useState(false); // doing: D-1103 point 1456, Do instead of Say
   const [ctx, setCtx] = useState(c?.context ?? ''), [mem, setMem] = useState(c?.memory ?? P.ai.chatMemory);
+  // D-1103 point 1545 (the designer: "in the chat, allow to edit/delete previous chats"): ✎ rewrites a line in place, 🗑 takes it out
+  const [editing, setEditing] = useState<number | null>(null), [draft, setDraft] = useState('');
+  const saveEdit = (): void => { if (editing == null) return; const x = draft.trim(); act(x ? { t: 'chatEdit', unit: m.id, at: editing, text: x } : { t: 'chatDelete', unit: m.id, at: editing }); setEditing(null); };
   const end = useRef<HTMLDivElement>(null), box = useRef<HTMLTextAreaElement>(null);
   useEffect(() => { end.current?.scrollIntoView({ block: 'end' }); }, [lines.length, waiting]);
   useEffect(() => { box.current?.focus(); }, []);
@@ -73,9 +76,19 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
       <div className="ch-log" data-testid="chat-log">
         {!lines.length && <p className="ch-empty">Say something to {m.name.split(' ')[0]}.</p>}
         {lines.map((l, i) => (
-          <div key={i} className={`ch-line ${l.by}`} data-by={l.by}>
+          <div key={i} className={`ch-line ${l.by}${editing === i ? ' editing' : ''}`} data-by={l.by} data-testid="chat-line">
             <Face m={l.by === 'you' ? av : m} face={l.face} size="small" />
-            <p className="ch-bubble"><Said text={l.text} /></p>
+            {editing === i ? (
+              <span className="ch-edit">
+                <textarea rows={3} value={draft} autoFocus data-testid="chat-edit-text" maxLength={l.by === 'you' ? P.ai.chatChars : P.ai.chatReplyChars} onChange={e => setDraft(e.target.value)}
+                  onKeyDown={e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); saveEdit(); } if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); setEditing(null); } }} />
+                <span className="row"><button type="button" className="btn small go" data-testid="chat-edit-save" onClick={saveEdit}>Save</button><button type="button" className="btn small" onClick={() => setEditing(null)}>Cancel</button></span>
+              </span>
+            ) : <p className="ch-bubble"><Said text={l.text} /></p>}
+            {editing !== i && <span className="ch-tools">
+              <button type="button" className="ch-tool" data-testid="chat-edit" title="Edit this line" aria-label="Edit this line" onClick={() => { setEditing(i); setDraft(l.text); }}>✎</button>
+              <button type="button" className="ch-tool" data-testid="chat-delete" title="Delete this line" aria-label="Delete this line" onClick={() => { if (editing != null && editing > i) setEditing(editing - 1); act({ t: 'chatDelete', unit: m.id, at: i }); }}>🗑</button>
+            </span>}
           </div>
         ))}
         {waiting && <div className="ch-line unit"><Face m={m} size="small" /><p className="ch-bubble ch-typing" data-testid="chat-typing"><span className="ai-dots" /></p></div>}

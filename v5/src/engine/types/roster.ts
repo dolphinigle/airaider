@@ -251,7 +251,7 @@ export interface RosterState {
 /** D-1103 point 1446: one line of a talk: the avatar's (`you`) or the unit's, with the face the AI picked for it. */
 export interface ChatLine { by: 'you' | 'unit'; text: string; face?: string; week: number }
 /** D-1103 point 1446: a unit's talk with the avatar: its lines (the last P.ai.chatKeep kept), the player's context, the memory size in tokens. */
-export interface UnitChat { lines: ChatLine[]; context?: string; memory?: number }
+export interface UnitChat { lines: ChatLine[]; context?: string; memory?: number; rev?: number } // rev: point 1545, bumped by each edit or delete (a reply's request id carries it)
 
 export type RosterCommand =
   | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and thralls
@@ -271,7 +271,9 @@ export type RosterCommand =
   // context and memory size are set, or the talk is cleared
   | { t: 'chat'; unit: string; text: string; act?: boolean } // act: D-1103 point 1456, the avatar does it (stored between asterisks)
   | { t: 'chatSet'; unit: string; context?: string; memory?: number }
-  | { t: 'chatClear'; unit: string };
+  | { t: 'chatClear'; unit: string }
+  | { t: 'chatEdit'; unit: string; at: number; text: string } // D-1103 point 1545: a talk's line rewritten (either side's)
+  | { t: 'chatDelete'; unit: string; at: number };            // D-1103 point 1545: a talk's line taken out
 
 export type RosterEvent =
   | { t: 'levelUp'; unit: string; level: number; text: string }

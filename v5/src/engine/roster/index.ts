@@ -1363,12 +1363,23 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
     }
     case 'starUp': return applyStarUp(s, cmd, ev); // D-0474
     // D-1103 point 1446: the talk with a unit on the roster (a merc or a thrall; never the avatar, who is the player speaking)
-    case 'chat': case 'chatSet': case 'chatClear': {
+    case 'chat': case 'chatSet': case 'chatClear': case 'chatEdit': case 'chatDelete': {
       const m = allUnits(s).find(u => u.id === cmd.unit);
       if (!m) return err(ev, 'No such unit.');
       if (isAvatar(m)) return err(ev, `${m.name} is you: talk with someone else.`);
       const c = (m.chat ??= { lines: [] });
-      if (cmd.t === 'chatClear') { c.lines = []; s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id); return; }
+      if (cmd.t === 'chatClear') { c.lines = []; c.rev = (c.rev ?? 0) + 1; s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id); return; }
+      // D-1103 point 1545 (the designer: "in the chat, allow to edit/delete previous chats"): any line, the player's or the unit's, rewritten
+      // or taken out; the talk the next reply reads is the edited one, so a reply still being written for the old talk is dropped
+      if (cmd.t === 'chatEdit' || cmd.t === 'chatDelete') {
+        const l = c.lines[cmd.at];
+        if (!l || !Number.isInteger(cmd.at)) return err(ev, 'No such line.');
+        if (cmd.t === 'chatDelete') c.lines.splice(cmd.at, 1);
+        else { const x = cmd.text.replace(/\s+/g, ' ').trim().slice(0, l.by === 'you' ? P.ai.chatChars : P.ai.chatReplyChars); if (!x) return err(ev, 'An empty line: delete it instead.'); l.text = x; }
+        c.rev = (c.rev ?? 0) + 1;
+        s.ai.requests = s.ai.requests.filter(r => r.kind !== 'chat' || r.ref !== m.id);
+        return;
+      }
       if (cmd.t === 'chatSet') {
         if (cmd.context !== undefined) { const x = cmd.context.trim().slice(0, 600); if (x) c.context = x; else delete c.context; }
         if (cmd.memory !== undefined && Number.isFinite(cmd.memory)) { const [lo, hi] = P.ai.chatMemoryRange; c.memory = Math.round(Math.min(hi, Math.max(lo, cmd.memory))); }

@@ -142,3 +142,32 @@ describe('D-1103 point 1464: the talk knows the unit\'s bio', () => {
     expect(t1.roster.mercs.find(x => x.id === id)!.chat!.lines.at(-1)!.text).toBe(long);
   });
 });
+
+// D-1103 point 1545 (the designer: "in the chat, allow to edit/delete previous chats")
+describe('D-1103 point 1545: editing and deleting a talk\'s lines', () => {
+  it('either side\'s line is rewritten or taken out; the next reply reads the edited talk; a reply for the old talk finds nothing', () => {
+    let { s, id } = game();
+    const m = () => s.roster.mercs.find(x => x.id === id)!;
+    s = go(s, { t: 'chat', unit: id, text: 'How was the road?' });
+    s = go(s, { t: 'aiText', id: req(s)!.id, out: { text: 'Long.', face: 'happy' } });
+    s = go(s, { t: 'chatEdit', unit: id, at: 1, text: '  Short, for once.  ' });
+    expect(m().chat!.lines[1]).toMatchObject({ by: 'unit', text: 'Short, for once.', face: 'happy' });
+    s = go(s, { t: 'chatEdit', unit: id, at: 0, text: 'How was the river?' });
+    s = go(s, { t: 'chat', unit: id, text: 'Good.' });
+    const old = req(s)!;
+    expect(old.lines.map(l => l.text)).toEqual(['How was the river?', 'Short, for once.', 'Good.']);
+    s = go(s, { t: 'chatDelete', unit: id, at: 2 }); // the line the reply was asked for: the reply is dropped
+    expect(req(s)).toBeUndefined();
+    expect(m().chat!.lines.map(l => l.text)).toEqual(['How was the river?', 'Short, for once.']);
+    s = go(s, { t: 'chat', unit: id, text: 'Good.' }); // the same length again: a new id all the same
+    expect(req(s)!.id).not.toBe(old.id);
+    s = step(s, { t: 'aiText', id: old.id, out: { text: 'Stale.', face: 'happy' } }).state;
+    expect(m().chat!.lines.map(l => l.text)).not.toContain('Stale.');
+  });
+  it('an empty edit or a missing line is refused', () => {
+    let { s, id } = game();
+    s = go(s, { t: 'chat', unit: id, text: 'Hi.' });
+    expect(step(s, { t: 'chatEdit', unit: id, at: 0, text: '  ' }).events.some(e => e.t === 'error')).toBe(true);
+    expect(step(s, { t: 'chatDelete', unit: id, at: 5 }).events.some(e => e.t === 'error')).toBe(true);
+  });
+});
