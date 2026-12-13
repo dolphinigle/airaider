@@ -392,6 +392,20 @@ function dealTableBulge(groups) {
   }
 }
 
+// D-1267. Deal wording after the look and restraint choices are complete.
+function varyCollarWording(groups) {
+  const lowFit = ' hanging low on the collarbones with clear space at the throat';
+  let useLoose = false;
+  for (const group of groups) {
+    for (const look of group.looks) {
+      if (look.origin !== 'new' || !look.restraint.worn.includes(lowFit)) continue;
+      const worn = look.restraint.worn.replace(lowFit, '');
+      look.restraint.worn = useLoose ? worn.replace(/^a (plain )?/, (_, plain = '') => `a ${plain}loose `) : worn;
+      useLoose = !useLoose;
+    }
+  }
+}
+
 function build() {
   const groups = [];
   const tables = {};
@@ -424,6 +438,7 @@ function build() {
       if (!stock || index !== 0) group.looks.push(createLook(group, index + 1, weight, group.looks, tables[group.raceGender], ordinals, leads[index]));
     });
   }
+  varyCollarWording(groups);
   dealTableBulge(groups);
   const restraintAssignments = mapDispositions(groups, shares);
   for (const group of groups) applyThrallSplashScene(group.looks);

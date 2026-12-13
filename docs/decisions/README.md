@@ -1119,4 +1119,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1263](D-1263-broker-s-hall-requests-random-asked-levels-up-to-the-prestig.md) | Broker's Hall requests: random asked levels up to the Prestige tier's top, pay as a Trainer's quest weeks less the quest's risk, deadlines 8 12 16 20 weeks by difficulty | accepted, amended by D-1264 | designer | 2026-12-13 |
 | [D-1264](D-1264-broker-s-hall-asked-levels-mostly-from-half-the-prestige-tie.md) | Broker's Hall: asked levels mostly from half the Prestige tier's top to the top, pay is the training work at the request's quest multiplier less the risk, deadlines keep the training weeks | accepted | designer | 2026-12-13 |
 | [D-1266](D-1266-future-offline-merc-and-thrall-visual-reviews-flag-clearly-v.md) | Future offline merc and thrall visual reviews flag clearly visible defects | accepted | designer | 2026-12-13 |
+| [D-1267](D-1267-fresh-offline-thrall-collar-descriptions-vary-the-loose-word.md) | Fresh offline thrall collar descriptions vary the loose wording | accepted | designer | 2026-12-13 |
 <!-- index:end -->
