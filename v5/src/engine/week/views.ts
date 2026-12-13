@@ -179,8 +179,8 @@ export function moraleParts(s: GameState, m: Merc): MoraleParts {
   // D-1063: the thrall's Terror is its needs and relic x Control / Defiance: the cut is its own row (setMorale's rounding stays in it)
   // D-1103 point 1291: then the whole (when above 0) x the Prestige held / in use while short: its cut is its own row
   const ps = prestigeShare(p.projected), unscaled = ps < 1 - EPS && total > 0 ? total / Math.max(ps, 1e-9) : total, prestige = Math.round((total - unscaled) * 100) / 100;
-  const control = u.thrall ? Math.min(0, Math.round((unscaled - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic) * 100) / 100) : 0;
-  const moodlets = u.thrall ? [] : moodletRows(u, p.projected.week); // D-1123: setMorale's moodlet term, row by row
+  const moodlets = moodletRows(u, p.projected.week); // D-1123: setMorale's moodlet term, row by row (point 1536: a thrall's Terror too)
+  const control = u.thrall ? Math.min(0, Math.round((unscaled - Object.values(u.needs).reduce((a, b) => a + b, 0) - relic - moodlets.reduce((a, x) => a + x.morale, 0)) * 100) / 100) : 0; // point 1536: its moodlets come after the share
   return { needs: { ...u.needs }, traits, relic, unmet, control, prestige, moodlets, own: traits.reduce((a, t) => a + t.v, 0) + relic + unmet.reduce((a, x) => a + x.v, 0) + control + prestige + moodlets.reduce((a, x) => a + x.morale, 0), total };
 }
 
@@ -301,7 +301,7 @@ export function moraleBreakdown(s: GameState, who: 'mercs' | 'thralls' = 'mercs'
   if (terror) rows.push({ kind: 'penalty', label: controlView(s).text, icon: '🔗', value: mean(ps.map(x => x.p.control)), low: [] }); // D-1063
   if (ps.some(x => x.p.prestige <= -0.005)) rows.push({ kind: 'penalty', label: 'Prestige short', icon: '◆', value: mean(ps.map(x => x.p.prestige)), low: [] }); // D-1103 point 1291
   const mood = (p: MoraleParts): number => p.moodlets.reduce((a, x) => a + x.morale, 0); // D-1123
-  if (!terror) rows.push({ kind: 'moodlet', label: 'Moodlets', icon: '☺', value: mean(ps.map(x => mood(x.p))), low: least(mood) });
+  if (!terror || ps.some(x => Math.abs(mood(x.p)) > 0.005)) rows.push({ kind: 'moodlet', label: 'Moodlets', icon: '☺', value: mean(ps.map(x => mood(x.p))), low: least(mood) }); // point 1536: the thralls' when they hold one
   const unmet = [...new Set(ps.flatMap(x => x.p.unmet.map(u => u.need)))];
   for (const need of unmet) {
     const v = (p: MoraleParts): number => p.unmet.find(u => u.need === need)?.v ?? 0;

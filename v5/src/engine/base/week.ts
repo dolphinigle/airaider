@@ -680,7 +680,7 @@ export function setMorale(s: GameState, ev: GameEvent[]): void {
       v += traitMoraleOf(m);
       v += unmetMorale(m).reduce((a, x) => a + x.v, 0);
       v += moodletMorale(m, s.week); // D-1123 (point 444): the Morale moodlets, one more term
-    } else v *= held;
+    } else { v *= held; v += moodletMorale(m, s.week); } // D-1103 point 1536: a thrall's moodlets (an event's Terror) on top, after the Control share
     if (v > 0) v *= pr;
     m.morale = Math.round(v * 100) / 100;
     const before = m.moraleLevel;
