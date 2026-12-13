@@ -643,7 +643,8 @@ export function cardText(s: GameState, q: Quest, board: readonly Quest[]): void 
 
 export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
   const world = worldLevel(s, worldSquad(s)), top: Difficulty = hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy';
-  const d: Difficulty = t.kind === 'escape' && top === 'hard' ? 'medium' : top;
+  // D-1103 point 1513 (the designer: "make 'raiders at the gate' at most medium difficulty"): the bandits' raid, as the escape, tops out at medium
+  const d: Difficulty = (t.kind === 'escape' || t.kind === 'raid') && top === 'hard' ? 'medium' : top;
   const squad = d === 'easy' ? boardSquad(s, squadSize(s)) : boardSquad(s, 3);
   const used = new Set(s.quest.board.filter(q => q.place && !atHome(q)).map(q => questLocation(q).dir));
   const q = makeQuest(s, d, cardSize(d, s), world, squad, used, null, t.kind === 'raid' ? { foe: 'Bandits' } : t.kind === 'debt' ? { foe: debtFoe(t) } : {});

@@ -12,6 +12,7 @@ import { holdRoomSpec, holdRoomSpecs } from '../src/web/hold/art';
 import { nodeRoom, questAssets } from '../src/web/quest/beats';
 import { questScene } from '../src/web/present/scene';
 import { renderScreen } from '../src/cli/screen';
+import { openHard } from './unlock-helpers';
 
 function ready(seed = 3, w = 12): GameState {
   const s = newGame({ seed });
@@ -39,6 +40,13 @@ describe('a raid on the base is fought in the hold (D-1103 points 887-888)', () 
     expect(roomName(q, last.room)).toBe(last.room); // the building's name
     // the foes stay the raid's own
     expect(q.foeType).toBe('Bandits');
+  });
+
+  it('point 1513: with hard quests open the bandits\' raid is at most medium; the debt collectors\' card keeps the top difficulty', () => {
+    const s = openHard(ready(7));
+    expect(threat(s, { kind: 'raid', due: s.week + 3 }).difficulty).toBe('medium');
+    expect(threat(s, { kind: 'debt', due: s.week + 3, faction: FACTIONS[0]!.id }).difficulty).toBe('hard');
+    expect(threat(ready(7), { kind: 'raid', due: 15 }).difficulty).toBe('easy'); // nothing open: still easy
   });
 
   it('the debt collectors\' card is at home too, its rooms the hold\'s; a hold of one room repeats it', () => {

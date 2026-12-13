@@ -234,7 +234,7 @@ export const P = {
     raidFromHeld: 73, // balance-numbers.md "events": R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153); was point 487's third rung
     raidEvery: [15, 21],     // D-1103 point 1257 (the designer: "raiders at the gate is a little too often. pls increase time btween it by 50%"): 1.5x point 515's 10-14 (was point 487's 6-8): then a raid every 15-21 weeks (rolled), on the bandits' own clock
     raidWeeks: 4,            // point 486: a raid's card is due in about 4 weeks (it stands this many weeks, its first one counted)
-    // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside); point
+    // point 501 (D-1131): a raid (and a debtor's) sits at the world level, at the board's top open difficulty (the nightmare aside), the bandits' raid at most medium (point 1513); point
     // 486's level above the world is dropped
     // left or lost, the raiders take this many times the raid's pay in gold, never units or buildings (was point 486's 2-3x, rolled); point
     // 515: all of it, into debt when the gold held is short (D-1127's "never into debt" dropped); D-1166 reverses it: never into debt, Raided at raidedShort instead
