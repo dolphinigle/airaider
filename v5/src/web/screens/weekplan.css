@@ -62,7 +62,29 @@
 .evi-go { align-self: center; }
 /* D-1103 point 1540: a list event's picture (wide, 3:2), or its placeholder panel until the picture is drawn */
 .evpic { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r); border: 2px solid var(--line); background: var(--card); }
-.evpic.small { width: 168px; flex: none; }
+.evpic-box { position: relative; container-type: inline-size; width: 100%; }
+.evpic-box.small { width: 168px; flex: none; }
+/* D-1103 point 1548: the cast on the picture's bottom left, no box: outlined sprites, a soft shadow at the feet, white outlined names */
+.evc { position: absolute; left: 3%; bottom: 3%; display: flex; align-items: flex-end; gap: 1.5cqw; cursor: pointer; }
+.evc-u { position: relative; display: grid; justify-items: center; }
+.evc-fig { position: relative; display: block; filter: drop-shadow(1.5px 0 0 #fff) drop-shadow(-1.5px 0 0 #fff) drop-shadow(0 1.5px 0 #fff) drop-shadow(0 -1.5px 0 #fff); }
+.evc-u::before { content: ''; position: absolute; left: 50%; bottom: 1.1em; width: 70%; height: 2.2cqw; transform: translateX(-50%); border-radius: 50%; background: radial-gradient(#0008, #0000 70%); }
+.evc-u.flip .evc-fig { transform: scaleX(-1); }
+.evc .spr { position: relative; display: block; --h: calc(30cqw * var(--k, 1)); height: var(--h); width: calc(var(--h) * 341 / 512); }
+.evc .spr img { position: absolute; left: 0; bottom: 0; height: 100%; width: auto; max-width: none; }
+.evc .sil { height: 25cqw; width: auto; }
+.evc-name { margin-top: 3px; font: 700 max(11px, 2.4cqw)/1.1 var(--body); color: #fff; text-shadow: 0 0 2px #000, 0 0 2px #000, 1px 1px 0 #000, -1px -1px 0 #000; }
+.evc-more { align-self: center; font: 700 max(12px, 2.6cqw)/1 var(--body); color: #fff; text-shadow: 0 0 2px #000, 1px 1px 0 #000, -1px -1px 0 #000; }
+/* each bubble types "…", then pops its mark and bobs; it fades as the beat ends (the next unit's rises) */
+.evc-b { position: absolute; bottom: calc(100% - 0.2em); left: 50%; z-index: 1; min-width: 30px; padding: 1px 9px; transform: translateX(-50%);
+  background: #fff; color: #1e1a15; border: 2px solid #1e1a15; border-radius: 14px; font: 700 max(13px, 2.8cqw)/1.4 var(--body); text-align: center; white-space: nowrap;
+  animation: evc-pop .25s ease-out both, evc-fade .3s ease-in 1.6s both; }
+.evc-b.said { animation: evc-bob .5s ease-in-out 2 alternate, evc-fade .3s ease-in 1.1s both; }
+.evc-b.bad { color: #8a1c12; }
+@keyframes evc-pop { from { opacity: 0; transform: translate(-50%, 6px) scale(.6); } to { opacity: 1; transform: translateX(-50%); } }
+@keyframes evc-bob { from { transform: translateX(-50%); } to { transform: translate(-50%, -4px); } }
+@keyframes evc-fade { to { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .evc-b, .evc-b.said { animation: none; } }
 .evpic.ph { display: grid; place-items: center; }
 .evpic.ph.good { background: radial-gradient(circle at 50% 40%, var(--ok-soft), var(--card) 75%); border-color: var(--ok); }
 .evpic.ph.bad { background: radial-gradient(circle at 50% 40%, var(--bad-soft), var(--card) 75%); border-color: var(--bad); }

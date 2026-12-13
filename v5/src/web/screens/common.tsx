@@ -5,6 +5,7 @@ import type { ScreenProps } from './props';
 import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, libraryOpen, step, workDoes, type EventBanner, type RecipeView } from '../../engine/index';
 import { GoodIcon, GoodLink, GoodOr } from '../GoodIcon';
 import { RewardPopup } from '../RewardPopup';
+import { EventCast } from './EventCast';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
 import { TraitArt } from '../TraitArt';
@@ -105,7 +106,7 @@ export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; 
     <Modal open={open && banner.length > 0} onClose={onClose} title={`Week ${s.week}`} icon="📅" narrow testid="event-intro">
       {banner.map(b => (
         <div key={b.id} className={`evintro ${b.tag === 'GOOD' ? 'good' : 'bad'}${b.pic ? ' pic' : ''}`} data-testid="event-intro-card">
-          {b.pic ? <EventPic pic={b.pic} good={b.tag === 'GOOD'} icon={eventIcon(b)} /> : <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>}
+          {b.pic ? <EventPic pic={b.pic} good={b.tag === 'GOOD'} icon={eventIcon(b)} cast={castOf(s, b.people)} /> : <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>}
           <h3 className="evi-title">{b.title}</h3>
           <p className="evi-flavor">{b.flavor}</p>
           <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={<GoodOr good={c.good} icon={c.icon} />} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
@@ -119,11 +120,17 @@ export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; 
 
 /** D-1103 point 1540: a list event's picture (public/img/events/<id>-t<take>.webp, E-0516's four takes), a placeholder panel in its
  *  tone with the event's icon until the picture is drawn (the designer: "use placeholder images, dont wait for the image gen"). */
-export function EventPic({ pic, good, icon, small }: { pic: string; good: boolean; icon: ReactNode; small?: boolean }) {
+export function EventPic({ pic, good, icon, small, cast }: { pic: string; good: boolean; icon: ReactNode; small?: boolean; cast?: Merc[] }) {
   const [missing, setMissing] = useState<string | null>(null);
-  if (missing === pic) return <div className={`evpic ph ${good ? 'good' : 'bad'}${small ? ' small' : ''}`} data-testid="event-pic" data-pic={pic} aria-hidden="true"><span className="evpic-ic">{icon}</span></div>;
-  return <img className={`evpic${small ? ' small' : ''}`} data-testid="event-pic" data-pic={pic} src={`img/events/${pic}.webp`} alt="" onError={() => setMissing(pic)} />;
+  const art = missing === pic
+    ? <div className={`evpic ph ${good ? 'good' : 'bad'}`} data-testid="event-pic" data-pic={pic} aria-hidden="true"><span className="evpic-ic">{icon}</span></div>
+    : <img className="evpic" data-testid="event-pic" data-pic={pic} src={`img/events/${pic}.webp`} alt="" onError={() => setMissing(pic)} />;
+  // D-1103 point 1548: a unit or life event's cast stands on the picture's bottom left (EventCast)
+  return <div className={`evpic-box${small ? ' small' : ''}`}>{art}{cast?.length ? <EventCast units={cast} good={good} /> : null}</div>;
 }
+/** An event's cast as units (its people's ids, on the roster or in the pens). */
+export const castOf = (s: GameState, ids: readonly string[] | undefined): Merc[] =>
+  (ids ?? []).map(id => [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])].find(m => m.id === id)).filter((m): m is Merc => !!m);
 
 // ------------------------------------------------------------ D-0603: the key event's popup
 
