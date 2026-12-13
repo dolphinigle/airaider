@@ -111,3 +111,17 @@ describe('D-1103 point 1541: the list\'s rows 4 and 9', () => {
     expect(useMult(s, g.need!, g.item!, null)).toBe(1);
   });
 });
+
+describe('D-1103 point 1547: a thrall\'s Obedience event gives Terror', () => {
+  it('a Terror moodlet sized by the star (3★: 10 points, 2 weeks); a negative event takes it away', () => {
+    const s = company(2, 20), [a, b] = s.roster.mercs as [Merc, Merc];
+    b.thrall = true; b.disposition = 'Fearful';
+    const p = fireList(s, LIST_BY_ID['MT-171']!, { A: a.id, B: b.id }, []);
+    expect(b.moodlets?.at(-1)).toMatchObject({ points: 10, weeks: 2 });
+    expect(p.gave).toMatch(/Terror \+10 points, 2 weeks/);
+    const c = company(2, 20), [a2, b2] = c.roster.mercs as [Merc, Merc];
+    b2.thrall = true; b2.disposition = 'Fearful';
+    fireList(c, LIST_BY_ID['MT-191']!, { A: a2.id, B: b2.id }, []);
+    expect(b2.moodlets?.at(-1)).toMatchObject({ points: -10, weeks: 2 });
+  });
+});

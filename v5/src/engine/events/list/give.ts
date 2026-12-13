@@ -398,8 +398,15 @@ const obedienceRow: Row = (s, e, g, b, c, ev) => {
   const us = whoOf(s, e, g, b, c), xp = Math.round(amount(s, g, g.xp9, wp => wp * P.base.wpToGold));
   if (!us.length) return NOT('nobody bound');
   return us.map(m => {
+    // D-1103 point 1547 (Claude's recommendation, the designer asked 2026-12-14): a thrall holds no Obedience, so its event gives Terror: a
+    // moodlet, its points by the star the way the 1★ Terror events' 2-3 are (2.5 x the star's value over 1★'s: 2★ 5, 3★ 10, 4★ 21), 2 weeks
+    if (m.thrall && !m.captive) {
+      const pts = Math.sign(xp || 1) * Math.round(2.5 * starShare(e.star) / starShare(1));
+      giveMoodlet(m, e.title, s.week, pts, 2);
+      return `${nameOf(m)}: Terror ${pts > 0 ? '+' : '−'}${Math.abs(pts)} points, 2 weeks`;
+    }
     const sk = m.captive ? skillStateOf(m, OBEDIENCE) : undefined;
-    if (!sk) return `${nameOf(m)}: no Obedience (${m.thrall ? 'a thrall holds none' : 'not a captive'}), not applied`;
+    if (!sk) return `${nameOf(m)}: no Obedience (not a captive), not applied`;
     if (xp >= 0) gainSkillXp(m, OBEDIENCE, xp, ev, 'pit'); else sk.xp = Math.max(0, sk.xp + xp);
     return `${nameOf(m)}: Obedience ${xp >= 0 ? '+' : '−'}${Math.abs(xp)} XP`;
   }).join('; ');
