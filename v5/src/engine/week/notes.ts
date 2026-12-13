@@ -8,7 +8,7 @@
 import { unmetShown } from './unmet';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, ReportTopic, Ticket, WeekReport } from '../types';
-import { hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
+import { CONVERT_ING, hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
 import { activeDefs, eventsOver } from '../events/read';
 import { seasonAt } from '../calendar';
 import { rungsPaid, standingAt } from '../base/ladder';
@@ -23,7 +23,7 @@ import { needName } from '../data/content';
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, eventOver: 64, event: 62, skill: 60, win: 55, loss: 55,
-  request: 54, newcomer: 50, trained: 48, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
+  request: 54, newcomer: 50, trained: 48, taught: 25, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
   loan: 53, // D-1103 point 1438 (the designer: "add a new merc comment end of week: commenting on being sent on loans"): with the company's news, under a request finished (was 18, under the plain weeks, so it was rarely spoken)
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
   built: 92, // D-1103 point 1443 (the designer: "new buildings built is a \"high priority\" comment on end of week"): above a good first made, and pickNotes gives it a speaker of its own (was 78, point 768)
@@ -42,7 +42,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
   newcomer: 'company', joined: 'company', joinedThrall: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
-  built: 'base', stall: 'base', event: 'base', eventOver: 'base', season: 'base', work: 'base', lesson: 'base', trained: 'base',
+  built: 'base', stall: 'base', event: 'base', eventOver: 'base', season: 'base', work: 'base', lesson: 'base', trained: 'base', taught: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
 // E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
@@ -56,6 +56,16 @@ const rare = (star: number): boolean => star >= P.ai.rareStar;
 const findWords = (kind: Ticket['kind'], star: number, verb = kind === 'captive' ? 'took' : 'found'): string => {
   const g = grade(kind, star);
   return kind === 'captive' ? (g.startsWith('worth') ? `${verb} a captive ${g}` : `${verb} a ${g} captive`) : g.startsWith('a ') ? `${verb} ${g}, ${an(KIND_WORDS[kind])}` : `${verb} ${an(`${g} ${KIND_WORDS[kind]}`)}`;
+};
+/** D-1103 point 1543 (the designer: "the trainer can comment to"): a Trainer's week, from its trainee's lesson line: the skill and how the
+ *  trainee did (a level reached, the lesson done), or the conversion it worked on; undefined when it trained nobody. Its own kind ('taught'). */
+const taughtWhy = (s: GameState, r: WeekReport, id: string): string | undefined => {
+  const w = r.work.find(x => x.trainer === id && (x.note === 'lesson' || x.note === 'convert'));
+  if (!w) return undefined;
+  const st = [...allUnits(s), ...(s.roster.pens ?? [])].find(u => u.id === w.unit), who = st?.name.split(' ')[0] ?? 'a trainee';
+  if (w.note === 'convert') { const l = (s.base.lessons ?? []).find(k => k.student === w.unit && k.convert); return l ? `worked on ${who}, a captive ${CONVERT_ING[l.convert!]}, at the ${w.building}` : `worked on ${who}, a captive, at the ${w.building}`; }
+  const sx = r.skillXp?.find(k => k.unit === w.unit && k.skill === w.skill), ended = !(s.base.lessons ?? []).some(l => l.student === w.unit && l.skill === w.skill);
+  return `taught ${who} ${w.skill} at the ${w.building}${sx && sx.level > sx.from ? `, and ${who} reached level ${sx.level}` : ''}${ended ? '; the lesson is done' : ''}`;
 };
 /** D-1103 point 1438: a loaned merc's week, from its resolved offer: who it worked for, at what, and what it paid the company */
 const loanWhy = (s: GameState, m: Merc): string => {
@@ -145,7 +155,9 @@ export function noteCandidates(s: GameState, r: WeekReport, away: string[], evs:
       const sx = x.did === 'lesson' ? r.skillXp?.find(k => k.unit === m.id && ((k.why.lesson ?? 0) > 0 || (k.why.pit ?? 0) > 0)) : undefined;
       const ended = !!sx && !(s.base.lessons ?? []).some(l => l.student === m.id && l.skill === sx.skill);
       const lb = r.work.find(w => w.unit === m.id && w.note === 'lesson')?.building ?? 'Training Ground'; // x.at is the lesson's skill
-      if (sx && (sx.level > sx.from || ended)) own(m, 'trained', `trained ${sx.skill} at the ${lb}${sx.level > sx.from ? ` and reached level ${sx.level}` : ''}${ended ? ', and the lesson is done' : ''}`);
+      const tw = x.did === 'work' ? taughtWhy(s, r, m.id) : undefined; // point 1543: a Trainer speaks of its trainee
+      if (tw) own(m, 'taught', tw);
+      else if (sx && (sx.level > sx.from || ended)) own(m, 'trained', `trained ${sx.skill} at the ${lb}${sx.level > sx.from ? ` and reached level ${sx.level}` : ''}${ended ? ', and the lesson is done' : ''}`);
       else own(m, x.did, x.did === 'lesson' ? (sx ? `took a ${sx.skill} lesson at the ${lb}, a little closer to level ${sx.level + 1}` : `took a ${at} lesson`) : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? loanWhy(s, m)
         : x.did === 'idle' ? 'had no Job this week' : `worked at the ${at}`);
     }

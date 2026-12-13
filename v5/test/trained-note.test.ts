@@ -36,6 +36,17 @@ describe('the trainee speaks of its lesson', () => {
     const n = noteCandidates(s, s.report!, [], []).find(x => x.who.includes(st.id) && x.kind === 'trained');
     expect(n?.why).toBe('trained Cooking at the Training Ground and reached level 2, and the lesson is done');
   });
+  // D-1103 point 1543 (the designer: "the trainer can comment to")
+  it('the Trainer speaks of its trainee: the skill taught, and the level reached and the lesson done', () => {
+    const { s, t, st } = ground(), first = st.name.split(' ')[0];
+    resolveWeek(s, [], []);
+    const n = noteCandidates(s, s.report!, [], []).find(x => x.who.includes(t.id) && x.kind === 'taught');
+    expect(n?.why).toBe(`taught ${first} Cooking at the Training Ground`);
+    s.report!.skillXp = s.report!.skillXp!.map(k => (k.unit === st.id ? { ...k, from: 1, level: 2 } : k));
+    s.base.lessons = [];
+    const m = noteCandidates(s, s.report!, [], []).find(x => x.who.includes(t.id) && x.kind === 'taught');
+    expect(m?.why).toBe(`taught ${first} Cooking at the Training Ground, and ${first} reached level 2; the lesson is done`);
+  });
   it('a thrall in the Training Pit speaks of its lesson too', () => {
     const { s, st } = ground();
     s.base.buildings['Training Pit'] = makeBuilding('Training Pit');
