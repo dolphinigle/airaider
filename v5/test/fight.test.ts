@@ -422,7 +422,10 @@ describe('combat.md: HP, injuries, wipes (with the quest run)', () => {
         if (!isFight) continue;
         const first = hitsOn(r.ev, id).find(h => !h.dodged);
         // E-0387: the last fight sits on the wipe edge, so an injury there is the design (R95); the carry is read on its first hit either way
-        if (fights++ > 0 && first) { expect(first.hp).toBeCloseTo(before - first.amount, -0.5); seen++; }
+        // the carried HP enters the fight capped at its max (a run's HP can sit over a max that fell, e.g. seed 2 after D-1103 point 1504
+        // moved the rng: 50 carried, 48 max); the fight's start reads the capped figure
+        const start = (r.ev.find(e => e.t === 'fightStart') as { units?: { id: string; hp: number }[] } | undefined)?.units?.find(u => u.id === id)?.hp ?? before;
+        if (fights++ > 0 && first) { expect(start).toBe(Math.min(before, start)); expect(first.hp).toBeCloseTo(start - first.amount, -0.5); seen++; }
       }
       for (let k = 0; k < 4 && s.phase !== 'plan'; k++) s = step(s, choices(s).find(c => c.id === 'next')!.cmd).state;
       for (const m of s.roster.mercs) expect(m.hp).toBe(maxHp(m));

@@ -262,7 +262,7 @@ describe('each faction\'s loot table (points 397-399, 426-430)', () => {
   });
   it('a pull from it names the faction\'s skills and its race', () => {
     const s = withEmbassy(11), got: string[] = [];
-    for (let i = 0; i < 40; i++) for (const d of factionLoot(s, 'woods', 1500, { difficulty: 'hard', level: 16 }).drops) {
+    for (let i = 0; i < 160; i++) for (const d of factionLoot(s, 'woods', 1500, { difficulty: 'hard', level: 16 }).drops) { // D-1103 point 1504: 40 pulls drew no specific item once tickets cost a token (the rng moved)
       if (d.kind === 'item' && d.item.form === 'specific') got.push(`${d.item.kind}:${d.item.skill}`);
       if (d.kind === 'ticket' && d.ticket.kind !== 'relic') expect(d.ticket.leans.some(l => l.kind === 'race' && l.name === 'elf')).toBe(true);
     }

@@ -1136,6 +1136,14 @@ innRows: [
     boxTopIr: 50, boxCap: 12,
     // D-1094 point 32 (captives.md): a recruit or captive ticket's value = base + perStar x (star - 1) gold, rounded
     ticketValue: { base: 10, perStar: 22.5 },
+    // D-1103 point 1504 (the designer: "pls change so the recruits start at 2* instead for loot. we want it to be valuable instead of
+    // worthless compared to inn"; "i think easy should give up to 3*. medium to 4*"; "medium average at 21 should be 3.5 hard 3.9.
+    // nightmare 4.3."; "i think token value is best"; "the key thing about them should be RARITY not value. 5* for example is a hIgh
+    // rarity low value item"): a recruit or captive ticket a pull deals costs a flat token from the budget, and its star is rolled as the
+    // Inn's (the best of n one-roll draws, P.roster.ticketOne) with n = `workers` x a Lv-L merc's WP / a Lv 1 merc's (L the source's
+    // level), plus `up`, within the floor and the difficulty's cap. The workers are Claude's, solved on paper so the Lv 21 means are the
+    // designer's (medium 3.5, hard 3.9, nightmare 4.3; nightmare a half star up so its low levels stay sane); easy 1 worker (no target).
+    unitTicket: { token: 10, floor: 2, rolls: { easy: { workers: 1, cap: 3, up: 0 }, medium: { workers: 1.54, cap: 4, up: 0 }, hard: { workers: 5.59, cap: 5, up: 0 }, nightmare: { workers: 3.82, cap: 5, up: 0.5 } } as Record<string, { workers: number; cap: number; up: number }> },
     skillXpScale: { specific: 3.353, random: 4.4745, generic: 2.4448 } as Record<string, number>, // D-1100 point 29: a Skill XP item's value (and XP) = the easy reward at its level x its form's scale; the scale makes each form's 4★ worth the lowest nightmare loot part at Lv 17, nightmare's first level (budget x (1 - COIN_SHARE.nightmare) x (1 - variance)), so every nightmare draw fits a 4★, never above the old x5 ("reduce": Random keeps x5) (R66; the paper's skillXpScale); was { specific: 3.3949, random: 4.4095, generic: 2.4567 }
     // D-1100 point 25, the designer: "i suggest lowering the 1* random/specific skill xp item to be half that.": a 1★ Random or Specific
     // Skill XP item's value (and its XP, which is its value) x this (45 gold, was 90)

@@ -527,7 +527,7 @@ function fillRewards(s: GameState, q: Quest, tilt: readonly string[], squad: Mer
   const half = Math.round(budget * goldShare(q.difficulty)), odds = difficultyOdds(q.difficulty);
   // D-1124 (D-1103 point 398): a faction quest pulls from its faction's own table, with the Favour row (point 399)
   const pull = q.faction && !q.threat ? factionLoot(s, q.faction.id, budget - half, { difficulty: q.difficulty, level: q.level, deal: true, lean: tilt, leanMult: leanMult(s), from: 'quest', off })
-    : loot(s, budget - half, { odds, gold: off.includes('gold') ? 0 : goldChance(q.difficulty), level: q.level, from: 'quest', lean: tilt, leanMult: leanMult(s), off: off.filter(k => k !== 'gold') }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
+    : loot(s, budget - half, { odds, gold: off.includes('gold') ? 0 : goldChance(q.difficulty), level: q.level, from: 'quest', difficulty: q.difficulty, lean: tilt, leanMult: leanMult(s), off: off.filter(k => k !== 'gold') }); // D-1100 point 28: its difficulty's Gold chance // D-1099 point 6: each ticked kind leans its own row
   q.targeted = tilt.length > 0;
   const drops = [...pull.drops];
   let left = Math.max(0, half + pull.gold), prize: CheckPrize | null = null;

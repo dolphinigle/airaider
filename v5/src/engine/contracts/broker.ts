@@ -172,7 +172,7 @@ export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest 
   const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp, L);
   const weeks = askWeeks(L, asks.map(a => a.level)), span = Math.ceil(weeks * P.broker.leeway - 1e-9);
   const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
-  const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
+  const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', difficulty: d, lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
   const id = newId(s, 'br'), dealt = rollDeal(s, 'offer', P.factionDeals.offers), faction = dealt ? stampDeal(s, dealt, id, budget, false) : undefined, client = sideClient(s, faction, id, clientOf(s, id)); // D-1103 point 1180 (the designer: "contract and broker requests, once you unlock embassy should start appearing from factions. same free \"favour\" bonus as well")
   const until = s.week + Math.max(1, span + hashPick(`${s.seed}:${id}:weeks`, [-1, 0, 1])) - 1; // D-1103 point 1172 (the designer: "side quest expiration should be a random -1 0 +1 duration"), by hash
   const r: CaptiveRequest = { id, dealt: s.week, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '', ...(faction ? { faction } : {}) };

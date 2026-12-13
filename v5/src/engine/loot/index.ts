@@ -17,10 +17,10 @@ import { RELIQUARY, goodValue } from '../base/tree';
 import { pensOpen } from '../roster/captives';
 import { promiseLean } from '../roster/tickets';
 import { valueStar } from '../roster/value';
-import { newTicket, prepareUnit } from '../roster';
+import { drawTicketStar, newTicket, prepareUnit } from '../roster';
 import { ticketLine } from '../text';
 import { giveItem, itemName, withSkill } from '../inventory';
-import { RARITY, boxIr, itemStars, itemValue, levelTier, lootTable, revealStars, tierOdds, unitTicketValue, type LootOption, type LootRow } from './table';
+import { RARITY, boxIr, itemStars, itemValue, levelTier, lootTable, revealStars, tierOdds, type LootOption, type LootRow } from './table';
 import { tally } from '../util';
 
 export * from './table';
@@ -31,6 +31,7 @@ export interface LootOpts {
   gold?: number;           // D-1100 point 28: the chance a draw is Gold (the source difficulty's goldChance; none on the ladder's boxes)
   level: number;           // the level its Unknowns are made at (a captive's, a relic's; a recruit is always Lv 1)
   from: Ticket['from'];    // where its Unknowns say they came from
+  difficulty?: string;     // D-1103 point 1504: the source's difficulty, which rolls its unit tickets' stars (a box with none: boxDifficulty)
   lean?: readonly string[]; // rows leaned (the War Room, D-1099 points 6, 17): each row's weight x leanMult
   off?: readonly string[];  // D-1103 point 1138: rows damped in every draw (the War Room's Do not drop): weight x P.loot.offMult (point 1116 had them out)
   leanMult?: number;       // the lean's multiplier (P.loot.leanMult; the War Room's super lean P.loot.superLeanMult)
@@ -79,7 +80,7 @@ function fit(o: LootOption, price: number, left: number, level: number): number 
     case 'gold': case 'relic': case 'box': return left >= 1 ? 0 : null;
     case 'favour': return left >= favourGold() * price ? 0 : null;
     case 'goods': return goodsAt(level, price, left).length ? 0 : null;
-    case 'recruit': case 'captive': { const c = unitTicketValue(o.star) * price; return c <= left ? c : null; }
+    case 'recruit': case 'captive': { const c = P.loot.unitTicket.token * price; return c <= left ? c : null; } // D-1103 point 1504: a token
     case 'item': {
       if (!o.budgetStar) { const c = itemValue(o.item) * price; return c <= left ? c : null; }
       const lo = itemValue({ ...o.item, star: itemStars(o.item.kind, o.item.form)[0]! }) * price;
@@ -93,8 +94,8 @@ function fit(o: LootOption, price: number, left: number, level: number): number 
  * deals draws at its source's odds (`o.odds`: a quest's or a request's difficulty table, D-1100 point 14: "an easy box stays Common or
  * Uncommon"); a box with no source difficulty (the Prestige ladder's) at the base odds at its star's increased rarity, capped at Mythic.
  */
-export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from'> & { odds?: readonly number[]; gold?: number }): Lootbox {
-  const inner = loot(s, worth, { odds: o.odds ?? tierOdds(P.loot.boxCap, boxIr(star)), gold: o.odds ? o.gold : 0, level: o.level, from: o.from, inBox: true }); // a source's box: its Gold chance too (D-1100 point 28)
+export function openBox(s: GameState, star: number, worth: number, o: Pick<LootOpts, 'level' | 'from' | 'difficulty'> & { odds?: readonly number[]; gold?: number }): Lootbox {
+  const inner = loot(s, worth, { odds: o.odds ?? tierOdds(P.loot.boxCap, boxIr(star)), gold: o.odds ? o.gold : 0, level: o.level, from: o.from, difficulty: o.difficulty ?? boxDifficulty(star), inBox: true }); // a source's box: its Gold chance too (D-1100 point 28)
   const best = Math.max(0, ...inner.drops.map(d => d.tier));
   return { star, worth: Math.round(worth), contents: inner.drops, gold: inner.gold, best };
 }
@@ -113,10 +114,13 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
     case 'recruit': case 'captive': {
       // a unit ticket's star is its leans' (roster unitTicketStar): one Guaranteed lean at the drawn star makes it that star (Claude's; a 1★ is plain)
       const race: Lean[] = opts.race ? [{ group: 'Trait', kind: 'race', name: opts.race, strength: 'guaranteed' }] : []; // D-1122: a faction's tickets are of its race
-      const t = newTicket(s, o.thing, o.star, opts.level, opts.from, [...(o.star >= 1.5 ? [promiseLean(r, o.star)] : []), ...race], false), v = unitTicketValue(o.star);
-      if (race.length) { t.star = o.star; t.text = ticketLine(s, t); } // the race lean is the faction's promise, not a star of its own
+      // D-1103 point 1504: the star is rolled by the source's difficulty and level (lootTicketStar), not read off the drawn tier; the drop
+      // shows the star's own rarity (its cell's tier: rarity, not value); it costs the flat token
+      const star = lootTicketStar(s, opts.difficulty ?? 'easy', opts.level), at = ticketTier(star);
+      const t = newTicket(s, o.thing, star, opts.level, opts.from, [...(star >= 1.5 ? [promiseLean(r, star)] : []), ...race], false), v = P.loot.unitTicket.token;
+      if (race.length) { t.star = star; t.text = ticketLine(s, t); } // the race lean is the faction's promise, not a star of its own
       if (opts.faction) t.faction = opts.faction; // D-1137
-      return { drop: { kind: 'ticket', ticket: t, value: Math.round(v * price), tier }, took: v * price, ends: false };
+      return { drop: { kind: 'ticket', ticket: t, value: Math.round(v * price), tier: at }, took: v * price, ends: false };
     }
     case 'favour': {
       // D-1124 (D-1103 point 399): converted from the budget, on top of the free bonus: whole favour points at favour's value (5 gold a
@@ -143,6 +147,18 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
     }
   }
 }
+
+/** D-1103 point 1504: a unit ticket's star from a pull: the Inn's best of n rolls (n = the difficulty's workers x a Lv-`level` merc's WP / a
+ *  Lv 1 merc's), plus its half-star step, within the floor and the difficulty's cap. */
+export function lootTicketStar(s: GameState, difficulty: string, level: number): number {
+  const u = P.loot.unitTicket, d = u.rolls[difficulty] ?? u.rolls.easy!, W = P.roster.mercWp;
+  const n = (d.workers * (W[Math.max(1, Math.min(W.length - 1, Math.round(level)))] ?? 1)) / (W[1] ?? 1);
+  return Math.min(d.cap, Math.max(u.floor, drawTicketStar(s, 'recruit', n) + d.up));
+}
+/** D-1103 point 1504 (Claude's): a box with no source difficulty (the Prestige ladder's) rolls its unit tickets as the difficulty its star reads as. */
+export const boxDifficulty = (star: number): string => (star >= 5 ? 'nightmare' : star >= 4 ? 'hard' : star >= 3 ? 'medium' : 'easy');
+/** A unit ticket's rarity tier: its star's cell on the recruit row (1★ Common+ .. 5★ Legendary+). */
+const ticketTier = (star: number): number => Math.round((star - 1) * 2 + 1);
 
 /** The pull (design/loot.md "The pull"): fills all of `budget`; the drops in the order drawn and the rest in gold. */
 export function loot(s: GameState, budget: number, opts: LootOpts): LootPull {

@@ -270,7 +270,7 @@ function stampPay(s: GameState, o: SupplyOffer, level: number): void {
     o.text = o.text.replace(`${o.price} gold`, payWords(o));
     return;
   }
-  const half = Math.round(o.price * goldShare('easy')), pull = loot(s, o.price - half, { odds: difficultyOdds('easy'), gold: goldChance('easy'), level, from: 'contract' }); // D-1100 point 28: a Supply reads easy's Gold chance
+  const half = Math.round(o.price * goldShare('easy')), pull = loot(s, o.price - half, { odds: difficultyOdds('easy'), gold: goldChance('easy'), level, from: 'contract', difficulty: 'easy' }); // D-1100 point 28: a Supply reads easy's Gold chance
   o.pay = { gold: half + pull.gold, drops: pull.drops };
   o.text = o.text.replace(`${o.price} gold`, payWords(o));
 }

@@ -106,7 +106,7 @@ const FAVOUR_ROW: LootRow = { row: 'favour', price: 1, weight: 1, unlock: 'alway
 export function factionLoot(s: GameState, id: string, budget: number, o: { difficulty: string; level: number; deal?: boolean; lean?: readonly string[]; leanMult?: number; from?: Ticket['from']; off?: readonly string[] }): LootPull {
   const f = FACTION[id]!;
   return loot(s, budget, {
-    odds: difficultyOdds(o.difficulty), gold: factionGoldChance(f, o.difficulty), level: o.level, from: o.from ?? 'faction', rows: [...factionLootRows(f), ...(o.deal ? [FAVOUR_ROW] : [])],
+    odds: difficultyOdds(o.difficulty), gold: factionGoldChance(f, o.difficulty), level: o.level, difficulty: o.difficulty, from: o.from ?? 'faction', rows: [...factionLootRows(f), ...(o.deal ? [FAVOUR_ROW] : [])],
     goods: Object.values(f.goods).flat(), race: f.race, faction: f.id, ...(o.deal ? { favour: favourKey(f) } : {}), ...(o.lean?.length ? { lean: o.lean, leanMult: o.leanMult } : {}), ...(o.off?.length ? { off: o.off.filter(k => k !== 'gold') } : {}),
     ...(o.off?.includes('gold') ? { gold: 0 } : {}),
   });

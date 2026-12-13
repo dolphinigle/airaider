@@ -245,7 +245,8 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     // D-1103 points 1378, 1380 (no forced Lore starter; the world level from the rungs' landing levels): the dice moved again
     // D-1103 point 1463 (purchases 2 a week in every tier: a shorter game, so the ticket rows refitted 7.56 / 1.46 / 52.6 / 1.33 to deal a
     // game's tickets over fewer quests): tickets take more of each pull (relics 79 → 118, recruits 27 → 48), items and goods less
-    expect(kinds).toEqual({ box: 8, favour: 36, goods: 23, recruit: 48, relic: 118, 'skillXp:generic': 1, 'skillXp:random': 9, 'skillXp:specific': 5 });
+    // D-1103 point 1504 (a pulled unit ticket costs a 10-gold token and rolls its star: the rng and the budget left moved): the kinds moved again
+    expect(kinds).toEqual({ box: 8, favour: 41, goods: 31, heal: 1, 'raise:specific': 2, recruit: 45, relic: 131, 'skillXp:generic': 2, 'skillXp:random': 6, 'skillXp:specific': 2 });
   });
   it('a won faction quest pays its free favour; a lost one pays none', () => {
     const s = withFavour({ woods: 40 }), q = makeBoard(s)[0]!;

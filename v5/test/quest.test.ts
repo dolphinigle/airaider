@@ -169,7 +169,11 @@ describe('the value budget (quests.md "The value budget")', () => {
         for (const n of q.nodes) if (n.kind === 'fight') expect(n.gold).toBeGreaterThanOrEqual(0);
         for (const d of questDrops(q)) {
           if (d.kind === 'goods') { goods++; expect(d.value).toBe(Math.round(d.qty * goodValue(d.good) * P.base.wpToGold * 0.8)); }
-          expect(d.tier).toBeLessThanOrEqual(2 * Math.max(...P.loot.odds[q.difficulty]!.map((x: number, i: number) => (x > 0 ? i : 0))) + 2); // the difficulty's top word caps the rarity (D-1100; Mythic's tiers end at 12)
+          // the difficulty's top word caps the rarity (D-1100; Mythic's tiers end at 12); a recruit or captive ticket shows its own star's
+          // rarity, rolled by the difficulty (D-1103 point 1504: easy up to 3 stars, Rare+), so it is capped by its star instead
+          const unit = d.kind === 'ticket' && d.ticket.kind !== 'relic';
+          if (unit) expect(d.ticket.star).toBeLessThanOrEqual(P.loot.unitTicket.rolls[q.difficulty]!.cap);
+          else expect(d.tier).toBeLessThanOrEqual(2 * Math.max(...P.loot.odds[q.difficulty]!.map((x: number, i: number) => (x > 0 ? i : 0))) + 2);
         }
       }
     }

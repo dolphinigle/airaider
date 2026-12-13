@@ -32,8 +32,8 @@ Each row is one self-contained loot type (no gold row: gold is its own tier, D-1
 | Row | Rarities (what the cell gives) | Amount | Price x | Weight | Drops from (D-1099 point 7) |
 |---|---|---|---|---|---|
 | Goods | cells at Common, Common+, Uncommon, Uncommon+ (point 16); the good is of the source level's tier (Lv 1-6 T1, 7-11 T2, 12-16 T3, 17+ T4), a tier lower when none fits the budget left (D-1103 point 1000) | all the budget left, whole units of one good; ends | 0.8 | 1 | the Uncommon and Uncommon+ cells once the source's level is in tier 2 and 3 (D-1100 point 21) |
-| Recruit ticket | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 22) | one ticket, value by star | 1.0 | 0.5 (point 38) | always |
-| Captive ticket | its star + half a tier, as a recruit's (D-1103 point 1115; was a whole tier): 1★ Common+ to 5★ Legendary+ | one ticket, value by star | 1.0 | 0.3 | the Prison stands |
+| Recruit ticket | its star + half a tier: 1★ Common+ to 5★ Legendary+ (point 22); since D-1103 point 1504 the drawn tier only decides that a ticket drops, its star is rolled by the source's difficulty (below) and the drop shows that star's rarity | one ticket, a token value (point 1504) | 1.0 | 0.5 (point 38) | always |
+| Captive ticket | as a recruit's (D-1103 points 1115, 1504) | one ticket, a token value (point 1504) | 1.0 | 0.3 | the Prison stands |
 | Relic ticket (D-1178; was the Material ticket) | its star + a tier (point 24) | all the budget left is its value; ends | 1.0 | 0.2 | always (D-1178: from week 1) |
 | Skill XP | random Uncommon, Uncommon+; specific Uncommon+, Rare; generic Rare, Rare+ (D-1097 point 33, point 28) | the highest star that fits | 1.0 | 1 | always |
 | Raise a skill | by star, 2½★ to 5★ (D-0972's rarities) | one item at that star | 1.0 | 1 | always |
@@ -49,7 +49,8 @@ Each row is one self-contained loot type (no gold row: gold is its own tier, D-1
 ## The values loot reads
 
 - **Items**: a level each, the value the easy quest's whole reward at that level (D-1097 points 8, 15): [currency.md](currency.md) "Values". Every item with several stars has half stars (point 25), a half star's level the rounded mean of its neighbours' (Claude's). Raises 2½★ to 5★ on the star cap's levels (D-1097 point 25); Skill XP's XP and value x5 (point 32); the starless items one fixed star (D-1097 point 20).
-- **Recruit and captive tickets**: 10 + 22.5 x (star - 1) gold, rounded ([captives.md](captives.md)).
+- **Recruit and captive tickets**: worth 10 + 22.5 x (star - 1) gold, rounded (a captive's price, [captives.md](captives.md)). **In a pull they cost a flat token** (D-1103 point 1504, the designer: "the key thing about them should be RARITY not value. 5* for example is a hIgh rarity low value item"): `P.loot.unitTicket.token` (10 gold) at every star, so a better ticket never squeezes the rest of the pull.
+- **A pulled unit ticket's star** (D-1103 point 1504): the Inn's best of n rolls (point 1499's one-roll table), n = the difficulty's workers x a Lv-L merc's WP / a Lv 1 merc's (L the source's level), plus its half-star step, floored at 2 stars and capped: easy 1 worker to 3★, medium 1.54 to 4★, hard 5.59 to 5★, nightmare 3.82 + ½★ to 5★. Means at Lv 21: 2.95 / 3.5 / 3.9 / 4.3 (the designer's 3.5, 3.9, 4.3). A Prestige-ladder box rolls as easy (1-2★), medium (3★), hard (4★), nightmare (5★).
 - **Relic tickets** (D-1178: were Material tickets): the budget sets the value, shown as Value stars ([relics.md](relics.md) "Built": `P.relic.valueRows`, from the paper's quest rewards).
 - **Goods**: their home value.
 
