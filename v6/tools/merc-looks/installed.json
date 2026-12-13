@@ -2671,6 +2671,14 @@
     "drawnCm": 167.29449634292325,
     "source": "E-0450:easterner-man/roguery-4"
   },
+  "easterner-man/single-weapon-4": {
+    "base": "img/units/shared/easterner-man/single-weapon-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/single-weapon-4"
+  },
   "easterner-man/smithing-1": {
     "base": "img/units/easterner-man/smithing",
     "canvas": "stock",
@@ -3467,6 +3475,14 @@
     "drawnCm": 156.06526365571057,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/unorthodox-magic-3"
+  },
+  "easterner-woman/unorthodox-magic-4": {
+    "base": "img/units/shared/easterner-woman/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 162,
+    "drawnCm": 152.41564417177915,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/unorthodox-magic-4"
   },
   "easterner-woman/unorthodox-melee-3": {
     "base": "img/units/shared/easterner-woman/unorthodox-melee-3",
@@ -5281,6 +5297,14 @@
     "cm": 180,
     "drawnCm": 180.0,
     "source": "E-0450:northerner-woman/crafting-2"
+  },
+  "northerner-woman/crossbow-4": {
+    "base": "img/units/shared/northerner-woman/crossbow-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 167.08437761069337,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/crossbow-4"
   },
   "northerner-woman/dark-magic-3": {
     "base": "img/units/shared/northerner-woman/dark-magic-3",
@@ -9302,6 +9326,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/blood-magic-3"
   },
+  "wolfkin-man/blood-magic-4": {
+    "base": "img/units/shared/wolfkin-man/blood-magic-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 164.38356164383563,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/blood-magic-4"
+  },
   "wolfkin-man/bow-3": {
     "base": "img/units/shared/wolfkin-man/bow-3",
     "canvas": "v3",
@@ -9928,6 +9960,14 @@
     "canvas": "stock",
     "cm": 166,
     "source": "E-0354:wolfkin-woman/crafting"
+  },
+  "wolfkin-woman/crossbow-4": {
+    "base": "img/units/shared/wolfkin-woman/crossbow-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.99793941891613,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/crossbow-4"
   },
   "wolfkin-woman/doctor-1": {
     "base": "img/units/wolfkin-woman/doctor",
