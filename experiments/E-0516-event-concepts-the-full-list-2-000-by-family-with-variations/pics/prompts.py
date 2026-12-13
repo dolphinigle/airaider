@@ -7,7 +7,17 @@ ev = {}
 import glob
 for p in glob.glob(os.path.join(here, '..', 'list', 'p*.jsonl')):
     for l in open(p, encoding='utf-8'): e = json.loads(l); ev[e['id']] = e
-T = [json.loads(l) for l in open(os.path.join(here, '..', 'takes', 'pilot.jsonl'), encoding='utf-8')]
+import sys as _s
+_TK = _s.argv[2] if len(_s.argv) > 2 else 'pilot'
+T = [json.loads(l) for l in open(os.path.join(here, '..', 'takes', f'{_TK}.jsonl'), encoding='utf-8')]
+# a take written before the looks were dealt (point 1507) takes its figures' looks from the deal, by role
+D = {json.loads(l)['concept']['id']: json.loads(l)['deal'] for l in open(os.path.join(here, '..', 'chunks', f'{_TK}.jsonl'), encoding='utf-8')}
+for e in T:
+    for t, dt in zip(e['takes'], D[e['id']]):
+        for f in t['figures']:
+            g = next((x for x in dt['figures'] if x['role'] == f['role']), None)
+            if g and g.get('look') and not f.get('look'): f['look'] = g['look']
+            if g and g.get('actor'): f['actor'] = g['actor']
 FRAME = "A wide landscape event illustration (3:2, wider than tall) for a fantasy mercenary-company management game, shown on the event's card: one clear moment, read at a glance."
 # point 1505 follow-up (the designer: "whats the difference between slice and middle? i cant tell?"): the three tones' people lines
 SLICE = "Every person is an ordinary adult with an everyday face and build, not glamorised: plain work clothes, aprons and cloaks, nothing revealing. A cosy, homely or funny everyday moment."
@@ -23,7 +33,17 @@ OUT = sys.argv[1] if len(sys.argv) > 1 else 'prompts'  # a folder under pics/
 os.makedirs(os.path.join(here, OUT), exist_ok=True)
 for n, e in enumerate(T):
     c = ev[e['id']]; t = e['takes'][n % 4]
-    who = '; '.join(f"{'a man' if f['gender']=='man' else 'a woman'}, {PEOPLES[f['people']]}, {BODY.get(f['body'], f['body'].lower())}: {f['expression']}; {f['pose']}" for f in t['figures'])
+    def person(f):
+        a = f.get('actor')
+        if not a:  # the first sample (before point 1508): people, body, a dealt look
+            return f"{'a man' if f['gender']=='man' else 'a woman'}, {PEOPLES[f['people']]}, {BODY.get(f['body'], f['body'].lower())}{', wearing ' + f['look'] if f.get('look') else ''}: {f['expression']}; {f['pose']}"
+        # point 1508: the actor from the Unit Art Roster: its look, skin, body, fur, what it wears here and its colours
+        bits = [PEOPLES[f['people']], a.get('heritage'), a.get('skin'), a.get('look'), BODY.get(a.get('body', '').capitalize(), a.get('body')) + ' build' if a.get('body') else None]
+        if a.get('furry') == 'furry': bits.append('a furry, animal-headed man (kemono)')
+        dress = f.get('wears') or a.get('clothing') or a.get('rags')
+        extra = '; '.join(x for x in [a.get('restraints'), a.get('keepsake')] if x) if a.get('rags') else ''
+        return f"{'a man' if f['gender']=='man' else 'a woman'}, " + ', '.join(b for b in bits if b) + f"; wearing {dress}" + (f" ({extra})" if extra else '') + (f"; colours {a['colors']}" if a.get('colors') else '') + f": {f['expression']}; {f['pose']}"
+    who = '; '.join(person(f) for f in t['figures'])
     men = {f['gender'] for f in t['figures']}
     only = ' Only men.' if men == {'man'} else ' Only women.' if men == {'woman'} else ' Men and women.'
     pic = re.sub(r'\s*\{[AB]\}', '', t['picture']).replace('  ', ' ')

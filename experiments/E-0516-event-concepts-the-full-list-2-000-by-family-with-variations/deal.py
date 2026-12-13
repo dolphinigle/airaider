@@ -1,7 +1,7 @@
 # E-0516 (D-1103 point 1505): deal each concept's four takes: the genders by its cast (point 1500's slots), and for each take a beat, a
 # framing and a light, and for each figure a people (orc women at half weight, point 1494), a body type (its gender's) and an archetype
 # (by gender); bodies by the game's quota (body-weights.json). Seeded per concept id, so a rerun deals the same. Writes chunks/cNN.jsonl (about 120 concepts each) for the writers.
-import json, glob, random, hashlib, os
+import json, glob, random, hashlib, os, re
 A = json.load(open('../../v5/src/engine/data/archetypes.json'))['archetypes']
 ARCH = {g: [a['name'] for a in A if a['gender'] in ('any', g)] for g in ('man', 'woman')}
 # the designer: "the body type should be from the game ideal distrubtion": each people and gender's art-table quota (roster/body.ts
@@ -12,6 +12,38 @@ BEATS = ['the start: just before the moment', 'the peak: the moment itself', 'th
 FRAMES = ['wide shot, the whole place', 'mid shot, waist up', 'close-up on the faces', 'over one figure\'s shoulder', 'low angle, looking up', 'high angle, looking down', 'side view, in profile', 'from behind the figures, toward what they face']
 LIGHTS = ['misty dawn', 'bright noon sun', 'golden late afternoon', 'red dusk', 'night, firelight', 'indoor lamplight or candlelight', 'moonlight', 'grey rain', 'falling snow', 'fog', 'storm light', 'overcast, flat grey']
 G = {'m': 'man', 'f': 'woman'}
+# point 1508 (the designer: "for outfits i think you should do same: check the table for mercs/thralls"; "yea for the actors / archetypes etc
+# i want u to make it like that table, varied etc. it has rules for the vairation thing too right"): every figure is an actor dealt from the
+# Unit Art Roster: a merc row of its people and gender (E-0354's 810 rows, built to quotas-v4 and the character-art rules), its clothing
+# family fitting the picture's tone; a thrall or captive a row of the thrall table (E-0359). The row brings its body, archetype family,
+# personality, clothing and colours; the expression and pose stay the writer's, for the moment. On its own stream (id + "actor").
+import glob as _g
+_X = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+_ART = {'catfolk': 'catkin'}
+MERC = {os.path.basename(p)[:-5]: json.load(open(p)) for p in _g.glob(os.path.join(_X, 'E-0354-*', 'table', '*.json'))}
+THRALL = {os.path.basename(p)[:-5]: json.load(open(p)) for p in _g.glob(os.path.join(_X, 'E-0359-*', 'table', '*.json'))}
+TONE = {'slice': {'non-revealing, plain', 'uniform, plain', 'military', 'armored', 'costume', 'non-revealing, body-hugging'},
+        'middle': {'non-revealing, body-hugging', 'uniform, body-hugging', 'skintight', 'military'},
+        'hot': {'revealing', 'skimpy', 'skintight'}}
+MERC_KEYS = ['name', 'heritage', 'skin', 'look', 'body', 'body_hair', 'furry', 'archetype_family', 'personality', 'clothing', 'colors']
+THRALL_KEYS = ['name', 'heritage', 'skin', 'look', 'body', 'body_hair', 'furry', 'archetype_family', 'temperament', 'personality', 'rags', 'restraints', 'keepsake', 'job_piece', 'colors']
+def actor(r, people, gender, tone, thrall):
+    t = f"{_ART.get(people, people)}-{gender}"
+    if thrall and THRALL.get(t):
+        row = r.choice(THRALL[t]); keys = THRALL_KEYS
+    else:
+        rows = MERC[t]; fit = [x for x in rows if x.get('clothing_family') in TONE[tone]] or rows
+        row = r.choice(fit); keys = MERC_KEYS
+    a = {k: row[k] for k in keys if row.get(k) not in (None, '', 'none')}
+    if 'colors' in a: a['colors'] = ', '.join(c[0] for c in a['colors']) if isinstance(a['colors'], list) else a['colors']
+    a['row'] = f"{'thrall' if keys is THRALL_KEYS else 'merc'}:{t}/{row.get('key')}"
+    return a
+def thrall_roles(cast):
+    out = set()
+    for part in re.split(r'\s*·\s*', cast):
+        m = re.match(r'\s*(\{[AB]\})\s*:\s*(.*)', part)
+        if m and re.search(r'thrall|captive', m.group(2), re.I): out.add(m.group(1))
+    return out
 def kind(cast):
     c = cast.lower()
     if '{b}' in c: return 'pair'
@@ -42,6 +74,11 @@ for e in ev:
         n_other = 1 if k != 'group' else 3
         for j in range(n_other): figs.append(figure(r, 'other' if k != 'group' else f'figure {j+1}', o, hot))
         takes.append({'take': i + 1, 'genders': label, 'beat': beats[i], 'framing': frames[i], 'light': lights[i], 'figures': figs})
+    ra = random.Random(int(hashlib.md5((e['id'] + 'actor').encode()).hexdigest()[:12], 16)); th = thrall_roles(e.get('cast', ''))
+    for t in takes:
+        for f in t['figures']:
+            f['actor'] = actor(ra, f['people'], f['gender'], e['picture'], f['role'] in th)
+            f['body'] = f['actor'].get('body', f['body']).capitalize(); f['archetype'] = f['actor'].get('archetype_family', f['archetype'])
     out.append({'concept': {x: e[x] for x in ('id', 'family', 'star', 'side', 'title', 'triggers', 'cast', 'effects', 'moment', 'picture')}, 'deal': takes})
 os.makedirs('chunks', exist_ok=True)
 N = 18; size = -(-len(out) // N)

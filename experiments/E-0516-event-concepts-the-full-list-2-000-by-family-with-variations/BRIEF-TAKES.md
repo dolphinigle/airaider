@@ -13,17 +13,23 @@ apporpriate. and most improtantly: VARIETY"; "also do vary the races involved in
 ## Your input
 Your chunk file (named in your task) holds one line per event: `concept` (its facts and its moment, written already) and `deal`: its four
 takes, each already dealt a **genders** line (who is a man or a woman), a **beat** (which part of the moment it shows), a **framing**, a
-**light**, and its **figures**, each with a role ({A}, {B}, "other" or "figure N"), a gender, a **people** (one of the nine: northerner,
-westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc), a **body** type and an **archetype** (a personality from the
-game's list: e.g. tsundere, gentle giant, deadpan snarker, nervous wreck, drunkard, ice queen).
+**light**, and its **figures**. Each figure has a role ({A}, {B}, "other" or "figure N"), a gender, a **people** (one of the nine:
+northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc) and an **actor**: a whole character row from the
+game's Unit Art Roster (point 1508: "for the actors / archetypes etc i want u to make it like that table"), a merc design (its name, look,
+skin, body, fur, archetype family, personality, clothing and colours, its clothing fitting the picture's tone) or, for a thrall or captive,
+a thrall design (its rags, restraints, keepsake and job piece). The table was built to the game's quotas and art rules, so the actors are
+already varied: keep them.
 
 ## What you write, for each take
-- **Keep every dealt value** (gender, people, body, archetype, beat, framing, light). Change one only when the concept fixes it: a
+- **Keep every dealt value** (gender, people, actor, beat, framing, light). The actor's look, body, fur and colours stay as written; its
+  clothing stays unless the place fixes the clothes (a bathhouse: towels; a river swim: wet or stripped to the waist; a feast: the same
+  clothes, no armour at supper), and its weapons and gear show only where the moment has them. Say the clothing as worn here in
+  `wears` (a short phrase from the actor's clothing, or its rags for a thrall). Change one only when the concept fixes it: a
   trigger or the cast names that unit's people, body or personality ("the orc", "a Hunk", "a Shy thrall": use that), or the light cannot
   happen there (indoors: show the dealt weather through a window or door; a winter event keeps snow, cold light or dusk, never summer sun).
   Wolfkin and catfolk are humans with wolf or cat ears and a tail (never furry women; furry men only as kemono); dragonkin have horns and
   some scales; elves pointed ears; orcs green skin and tusks; the four human peoples by their looks.
-- **expression** for each figure: specific and visible, coming from its archetype, the moment and the beat: "jaw set, eyes narrowed",
+- **expression** for each figure: specific and visible, coming from its actor's personality and archetype, the moment and the beat: "jaw set, eyes narrowed",
   "mouth open mid-shout", "biting her lip, looking away", "deadpan, one eyebrow up", "eyes shut, dead tired", "wide-eyed, startled",
   "smug half-lidded look", "tearful but holding it in", "scowling at the floor", "awed, mouth slightly open". **Smiles are rare, not banned:** at most
   two of an event's four takes may have a smiling, grinning or laughing {A} (or first figure), and across your whole chunk about 10-20%
@@ -46,7 +52,7 @@ game's list: e.g. tsundere, gentle giant, deadpan snarker, nervous wreck, drunka
 ## Output
 Append JSON Lines to `/home/irvan/airaider/4/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations/takes/<your chunk>.jsonl`,
 one line per event, in batches of about 15 events as you go (never hold everything to the end), in the chunk's order:
-{"id":"BU-118","takes":[{"take":1,"genders":"A a man, the others men","beat":"...","framing":"...","light":"...","place":"...","figures":[{"role":"{A}","gender":"man","people":"southerner","body":"Bear","archetype":"workaholic","expression":"...","pose":"..."}],"picture":"..."}, ...4 takes]}
+{"id":"BU-118","takes":[{"take":1,"genders":"A a man, the others men","beat":"...","framing":"...","light":"...","place":"...","figures":[{"role":"{A}","gender":"man","people":"southerner","row":"(the actor's row, copied)","wears":"...","expression":"...","pose":"..."}],"picture":"..."}, ...4 takes]}
 Every line valid JSON; every event of your chunk once, with exactly four takes. When done, run
 `python3 check_takes.py takes/<your chunk>.jsonl` in that folder, fix what it flags, and reply in under 120 words: events done, the
 smile share it printed, and anything you could not fit. Do not edit any other file.

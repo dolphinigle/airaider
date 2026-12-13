@@ -30,8 +30,9 @@ for p in files:
                 if fi == 0: lead_smiles += s; lead_exp[re.sub(r'[^a-z ]', '', (f.get('expression') or '').lower()).split(',')[0][:30]] += 1
                 df = next((x for x in dt['figures'] if x['role'] == f.get('role')), None)
                 if df:
-                    for k in ('people', 'body', 'archetype'):
-                        if f.get(k) != df[k]: changed[k] += 1
+                    if f.get('people') != df.get('people'): changed['people'] += 1
+                    if f.get('row') != df.get('actor', {}).get('row'): changed['actor row'] += 1
+                    if not f.get('wears'): probs.append(f'{i} take {t.get("take")}: a figure lacks wears')
         if lead_smiles > 2: probs.append(f'{i}: {lead_smiles} of 4 takes lead with a smile')
         if len(places) < 4: probs.append(f'{i}: places repeat')
 print(f'{n} events; {len(probs)} problems; smiling figures {smiles}/{figs} = {100*smiles/max(1,figs):.0f}%')
