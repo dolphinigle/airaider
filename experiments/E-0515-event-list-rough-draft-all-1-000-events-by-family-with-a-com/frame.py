@@ -16,7 +16,7 @@ EX = [
    ('Snow on the Wall', '{A} and the night watch stood on the wall catching flakes on their tongues until the supper bell rang.', 'dusk on the battlements; women laughing with their faces up to the snow, torches just lit'),
    ('The Snow Fort', 'By evening someone had built a snow fort by the gate, flags and all. {A} said it would hold till spring.', 'morning; a lopsided snow fort, people packing its walls, a pennant stuck on top'),
    ('Down the Ramp', '{A} found that a shield slides down the gate ramp very fast. Half the company had a go before the Cook made them stop.', 'close on a shield sledding down the ramp, riders yelling, a crowd at the bottom, low sun')],
-  'Its mirror, “The Long Cold”, is a 1★ bad: −2 Morale, everyone, a week.'),
+  ''),
  ('One unit', '1★ a trait or background at its work (±10% a week) or on its own (Morale) · 2-3★ skill and merc XP · 5★ Raise or Add a skill',
   'Dawn Drill', 2, 'good', 'hot',
   ['a Diligent merc', 'a Soldier, Knight or Mercenary (one slot, “A or B or C”)'], '{A}: the merc',
@@ -66,17 +66,17 @@ EX = [
    ('Fish in the Furrows', 'The flood left fish flapping in the furrows. The crew had them for lunch and planted after.', 'noon; workers picking fish out of flooded furrows, laughing'),
    ('Green by Sunday', 'By the end of the week the new rows were already green.', 'evening light over long green rows, one worker leaning on a hoe'),
    ('The Ox Stuck', 'The ox sank to its knees in the soft ground. The crew dug the rows by hand and still finished early.', 'an ox knee-deep in mud, workers with spades around it, clouds breaking')],
-  'When derived: no cast, so the four takes are four plain variations, picked by hash; their people follow the company’s mix. Its mirror, “The River Takes the Rows” (2★ bad, the Farm −100% a week), carries the answer line “The Farm is back next week; draw on stock or buy.”'),
+  'When derived: no cast, so the four takes are four plain variations, picked by hash; their people follow the company’s mix. Its mirror: “The River Takes the Rows” (2★ bad, the Farm −100% a week).'),
  ('Needs', '1★ a good’s use eased or drained (×0.9, ×1.1) · 2★ a need ×1.5 or eased · 3★ met free a week · 4★ two weeks · 5★ four',
   'The Salmon Run', 3, 'good', 'hot',
   ['autumn', 'the fort’s biome: riverlands or taiga'], 'everyone; {A} is any unit',
-  'the Food need met free for a week (row 7; 10.5% at Lv 9)',
-  'The salmon run up the river past the fort. The company eats fish all week, and the Food need is met free.',
+  'the Food need met free for a week (row 7; 10.5% at Lv 9) and +1 Morale, everyone, a week (row 36, 0 WP)',
+  'The salmon run up the river past the fort. The company eats fish all week and enjoys it: the Food need is met free, and everyone’s Morale lifts a little.',
   [('Waist Deep', 'Half the company stood waist-deep in the cold river all week, grabbing salmon with nets and bare hands.', 'morning river; shirtless men waist-deep, nets, leaping silver fish, spray'),
    ('On the Rocks', '{A} and the others lay on the flat rocks above the falls and speared the fish as they jumped.', 'noon sun; women in wet, rolled-up clothes balanced on rocks with spears, fish leaping at the falls'),
    ('Smoke on the Bank', 'The bank smelled of smoke all week. Every fire had a salmon over it.', 'dusk; a riverbank lined with fires and racks of fish, people eating with their fingers'),
    ('Too Many Fish', 'By the end of the week everyone was sick of salmon, and the food stores had not been touched.', 'close on the mess table heaped with fish, people groaning and laughing')],
-  'Rungs: “A Good Catch” (1★, Food use ×0.9 a week) and “The Great Run” (4★, two weeks free). Mirror: “Weevils in the Flour” (3★ bad, Food ×2 a week), answer line “It lasts one week: stock Food or buy before it bites.”'),
+  'Rungs: “A Good Catch” (1★, Food use ×0.9 a week) and “The Great Run” (4★, two weeks free). Mirror: “Weevils in the Flour” (3★ bad, Food ×2 a week).'),
  ('Items and potions', '2★ each battle item and Skill XP item by its own story · 3★ a potion below the tier’s star · 4★ at the tier’s own star',
   'Leftovers in the Pot', 3, 'good', 'mid',
   ['a Shaman or Witch', 'the Kitchen stands'], '{A}: the Shaman or Witch',
@@ -96,7 +96,7 @@ EX = [
    ('The Map on the Table', 'The envoy unrolled a war map on the supper table. {A} pointed out a road their scouts had missed.', 'a candlelit table; a woman envoy and a merc woman leaning over a map, plates pushed aside'),
    ('Banners at the Gate', 'The envoys rode in under banners with a cart of gifts for the hall.', 'morning; riders with banners at the gate, the company lining the wall'),
    ('A Dance After', 'After supper the envoys’ drummer played, and {A} danced with their captain.', 'a torchlit courtyard; a merc dancing with the envoys’ captain, a drummer, people clapping')],
-  'Its mirror, “Words at Supper” (a Proud merc insults the envoys, favour −), carries the answer line “Their next job wins it back.”'),
+  'Its mirror: “Words at Supper” (a Proud merc insults the envoys, favour −).'),
  ('Quests', '2★ the week’s quest pays ± by its outcome or difficulty · 3★ the next quest’s rewards · 4-5★ windfalls after Hard and Nightmare wins',
   'The Map in the Boot', 3, 'good', 'mid',
   ['the week’s quest won', 'at Hard or Nightmare'], '{A}: one of the squad',
@@ -124,11 +124,11 @@ def card(f, span, t, star, side, mood, trig, cast, eff, brief, takes, notes):
     nopeople = cast.startswith('none')
     one = cast.startswith('{A}: ') and '{B}' not in cast and 'everyone' not in cast
     h = [f'<div class="fx"><h3>{E(f)}</h3><p class="span">{E(span)}</p>',
-         f'<p class="ttl"><b>{E(t)}</b> <span class="st">{"★"*star}</span> <span class="{"gd" if side=="good" else "bd"}">{side}</span> · art: <b>{mood}</b></p>',
+         f'<p class="ttl"><b>{E(t)}</b> <span class="st">{"★"*star}</span> <span class="{"gd" if side=="good" else "bd"}">{side}</span> · picture: <b>{ {"slice":"slice of life","mid":"middle","hot":"hot"}[mood] }</b></p>',
          '<table class="kv"><tbody>',
          f'<tr><th>Triggers ({len(trig)})</th><td>{"<br>".join(E(x) for x in trig)}</td></tr>',
          f'<tr><th>Cast</th><td>{E(cast)}</td></tr>',
-         f'<tr><th>Effect</th><td>{E(eff)}</td></tr>',
+         f'<tr><th>Effects</th><td>{E(eff)}</td></tr>',
          f'<tr><th>The moment</th><td><i>{E(brief)}</i></td></tr></tbody></table>']
     if notes: h.append(f'<p class="note">{E(notes)}</p>')
     if not SAMPLE[0]: h.append('</div>'); return ''.join(h)
@@ -143,19 +143,19 @@ def card(f, span, t, star, side, mood, trig, cast, eff, brief, takes, notes):
 
 S = []
 S.append('<section id="s-frame" hidden><h1>How each event is designed: the framework</h1>')
-S.append('<p class="lede">Your ask: “pls give propose the framework for designing these events, e.g., what concepts, how to make varied, how many variations per event if any, then give example for each family”. Then your note: “rmb just the concepts from which we later derive image, ai instructions, etc” (point 1502). So the list holds <b>concepts</b>; the pictures, the AI’s instructions and the offline texts are made from each concept in a later pass. A proposal; the examples follow the rules you set (triggers, rewards by story, four pictures, art mood).</p>')
+S.append('<p class="lede">Your ask: “pls give propose the framework for designing these events, e.g., what concepts, how to make varied, how many variations per event if any, then give example for each family”. Then your note: “rmb just the concepts from which we later derive image, ai instructions, etc” (point 1502). So the list holds <b>concepts</b>; the pictures, the AI’s instructions and the offline texts are made from each concept in a later pass. Then (point 1503): “"answer line" is not needed, remove. guaranteed should be very small number. can have several effects form the reward list if it matches the event lore. wtf is "art mood"? mirror doesnt always exist”. A proposal; the examples follow the rules you set (triggers, rewards by story, four pictures, how hot the pictures are).</p>')
 
 S.append('<h2>1. What one event is: its concept</h2><p class="note">Every event on the list is one concept with these parts. Nothing else is written for the list.</p>')
 S.append('<div class="tw"><table class="kv wide"><tbody>' + ''.join(f'<tr><th>{a}</th><td>{b}</td></tr>' for a, b in [
  ('Family and star', 'One of the 11 families; the star its effect is worth (3 / 6 / 12 / 25 / 50% of the company’s week).'),
- ('Good or bad', 'About 60% of the value good. A bad event carries an <b>answer line</b>: what the player can do about it (D-0406).'),
- ('Rolled or guaranteed', 'Most are rolled each week. A <b>guaranteed</b> event names its cause (“the week after the Warehouse opens”) and still takes that week’s slot.'),
+ ('Good or bad', 'About 60% of the value good.'),
+ ('Rolled or guaranteed', 'Nearly all are rolled each week. <b>Guaranteed</b> events are very few, only the key milestones (my guess: 10-20 in the whole list). One names its cause (“the week after the Warehouse opens”) and still takes that week’s slot.'),
  ('Triggers', 'Up to three, each one condition read from game data: a unit’s traits, kin, a relation, the season, the fort’s biome (one or a pair), a building standing, a quest’s outcome. One slot may say “A or B”.'),
  ('Cast', 'Who it is about: none, one unit ({A}), a pair ({A} and {B}), or a group. A role with no trigger is any unit, picked by the engine.'),
- ('Effect', 'One row of the reward list at its star. The effect is shown as chips; the text never has to explain the numbers.'),
+ ('Effects', 'One or more rows of the reward list, as many as the story calls for (a salmon run feeds the company and cheers it). Their values add up to the event’s star. Shown as chips; the text never has to explain the numbers.'),
  ('The moment', 'A few plain sentences: what happens, why, and how it leads to the effect. “The first snow of the year falls on the fort and the company plays in it. Everyone gains a little Morale.”'),
- ('Art mood', 'Slice of life, middle or hot, picked by what the moment suits; about a third each over the list.'),
- ('Links', 'Its <b>rungs</b> (the same story bigger or smaller, at another star), its <b>mirror</b> (the bad twin) and a <b>chain</b> (a later event that remembers it), where it has them.'),
+ ('Picture: slice of life, middle or hot', 'How hot its pictures are drawn, your split from tab 7 (point 1494: “33% slice of life, 33% hot/sexy, 33% is middle ground”), picked by what the moment suits: a salmon run waist-deep in the river is hot, a stray dog slice of life.'),
+ ('Links', 'Its <b>rungs</b> (the same story bigger or smaller, at another star), its <b>mirror</b> (a bad twin, only where the story has one; most events have none) and a <b>chain</b> (a later event that remembers it), where it has them.'),
 ]) + '</tbody></table></div>')
 
 S.append('<h2>2. Derived later from each concept</h2><p class="note">A later pass makes these from the concept, by fixed rules, so the list stays light and the rules can change without rewriting it: the AI’s description (point 1500), the AI’s instructions at each showing, the four picture prompts and the four offline texts. The rules for the four takes:</p><ul class="note">'
@@ -176,13 +176,13 @@ S.append('<h2>3. How the list stays varied</h2><p class="note">Variety comes in 
 S.append('<h2>4. How many versions</h2><ul class="note">'
  '<li><b>Each event: one concept</b>, from which the derive pass makes one AI description and four takes (four pictures, four offline titles and lines). No separate concepts per race or biome: those are trigger slots (“riverlands or taiga”), and the AI and the sprites show the race.</li>'
  '<li><b>Rungs:</b> one story at two or three sizes, each its own concept at its own star, with its own four takes. These are where you asked for them: Needs from 1★ up, Unknowns and recruits from common to rare. Gifts use them too.</li>'
- '<li><b>Mirrors:</b> a good event may have a bad twin with the same trigger (High Water and The River Takes the Rows).</li>'
+ '<li><b>Mirrors:</b> only where the story has one, a good event may have a bad twin with the same trigger (High Water and The River Takes the Rows).</li>'
  '<li><b>My proposal:</b> rungs and mirrors make up at most a quarter of the list. Of 2,000 events, about 1,500 are then distinct moments.</li>'
  '<li><b>Cost:</b> 2,000 events are 8,000 pictures, about $64 at medium on the Batch API. 1-2★ pictures skip the per-image check. First the 2,000 concepts, written by agents a family at a time and checked by a script (at most three triggers, every trigger and effect from the lists, the duplicate check); you read them. Then the derive pass: the AI descriptions, 8,000 offline lines and the picture prompts.</li></ul>')
 
-S.append('<h2>5. Guaranteed events</h2><p class="note">They are on the list with the rest, marked with their cause, and written the same way: a concept. The engine already has one, “The Warehouse Opens” (a trader leaves a gift on the first shelf: an item, 3★). Others follow the same pattern: the week after a key building opens, the first thrall, the first year.</p>')
+S.append('<h2>5. Guaranteed events</h2><p class="note">Very few: only the key milestones. They are on the list with the rest, marked with their cause, and written the same way: a concept. The engine already has one, “The Warehouse Opens” (a trader leaves a gift on the first shelf: an item, 3★). Others follow the same pattern: the week after a key building opens, the first thrall, the first year.</p>')
 
-S.append('<h2>6. One concept a family</h2><p class="note">Values at a Lv 9 company. {A} and {B} are the cast’s names. Art mood: 3 slice of life, 5 middle, 3 hot here. The first card also shows, folded, what the derive pass would make from it.</p>')
+S.append('<h2>6. One concept a family</h2><p class="note">Values at a Lv 9 company. {A} and {B} are the cast’s names. Pictures: 3 slice of life, 5 middle, 3 hot here. The first card also shows, folded, what the derive pass would make from it.</p>')
 for x in EX: S.append(card(*x))
 S.append('</section>')
 SEC = ''.join(S)
