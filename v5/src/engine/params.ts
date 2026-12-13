@@ -615,10 +615,10 @@ export const P = {
     // D-1103 point 1499 (the designer: "inn and captive market needs a rework: quality instead of quantity -- each shoud only give at most one
     // ticket per week ... make it work like any other ubildings: WP is directly proportional to output ... level 1 leadership should output a
     // random 1* ticket on average ... the ticket obtained should be as if you roll 12 tickets and pick the rarest one"; then "4* at start should be
-    // 0.5%, 4.5% at 0.02, 5* at 0.005"): one roll's star odds, %, by star [star, %]; the ticket is the best of N rolls, N = the staff's WP x
+    // 0.5%, 4.5% at 0.02, 5* at 0.005"; then "ok incrase it slightly so that at 2 x lv 10 it should be 9% for 4*": 4 stars 0.613%): one roll's star odds, %, by star [star, %]; the ticket is the best of N rolls, N = the staff's WP x
     // the building's Effectiveness / a Lv 1 merc's WP (mercWp[1]). Claude's: 1 to 3.5 stars the loot table's base odds read as stars (the old
     // one roll at no increased rarity), 1 star the rest. Replaces ticketIrPerWp's increased rarity (D-1099 points 13 to 15) for the two buildings
-    ticketOne: [[1, 61.231], [1.5, 15.309], [2, 11.507], [2.5, 6.05], [3, 3.95], [3.5, 1.428], [4, 0.5], [4.5, 0.02], [5, 0.005]] as [number, number][],
+    ticketOne: [[1, 61.118], [1.5, 15.309], [2, 11.507], [2.5, 6.05], [3, 3.95], [3.5, 1.428], [4, 0.613], [4.5, 0.02], [5, 0.005]] as [number, number][],
     ticketIrPerWp: 0.117, // balance-numbers.md "loot": D-1099 points 13 to 15, D-1100 point 12: k = INN_IR_TOP (+450% at Lv 21: D-1099 point 15's +300% x 1.5, D-1103 point 1131) / (the Lv 21 row's base WP x the building's whole Effectiveness, 1 + EFF, 1 at 100%, D-1101 point 6; no toggles, D-1103 point 1069); was 0.156 at 6); // balance-numbers.md "loot": D-1099 points 13 to 15, D-1100 point 12: k = INN_IR_TOP (the designer's +300% at Lv 21) / (the Lv 21 row's base WP x the building's whole Effectiveness, 1 at 100%; D-1101 point 6; no toggles, D-1103 point 1069); was 0.056 (with toggles)
     mercWp: [0, 1, 1.52, 2.05, 2.6, 3.18, 3.85, 4.63, 5.52, 6.54, 7.7, 9, 10.42, 11.96, 13.71, 15.77, 18.27, 21.38, 25.08, 29.26, 33.8, 38.5] as number[], // balance-numbers.md "key-table": the key table's Merc WP by level, base x (1 + the row's Effectiveness) (D-1094 point 30; index 0 unused)
     // D-1094 point 30 (captives.md section 2, "Organic skill XP"): the key table's weeks at each level (index L; balance-numbers.md "time",

@@ -12,7 +12,8 @@ describe('point 1499: the Inn and the Captive Market give the best of N rolls', 
   it('one roll is the designer\'s table; N rolls match a brute-force best of N; the mean climbs with N', () => {
     const one = bestOfOdds(1), tot = P.roster.ticketOne.reduce((a, x) => a + x[1], 0);
     for (const [i, [st, p]] of one.entries()) { expect(st).toBe(P.roster.ticketOne[i]![0]); expect(p).toBeCloseTo(P.roster.ticketOne[i]![1] / tot, 9); }
-    expect(one.find(x => x[0] === 4)![1]).toBeCloseTo(0.005, 6);
+    expect(one.find(x => x[0] === 4)![1]).toBeCloseTo(0.00613, 6);
+    expect(bestOfOdds(15.4).find(x => x[0] === 4)![1]).toBeCloseTo(0.09, 3); // the designer: two Lv 10 workers (15.4 rolls) get 4 stars 9% of weeks
     expect(one.find(x => x[0] === 4.5)![1]).toBeCloseTo(0.0002, 7);
     expect(one.find(x => x[0] === 5)![1]).toBeCloseTo(0.00005, 8);
     // brute force: the best of 8 rolls, 40,000 times
