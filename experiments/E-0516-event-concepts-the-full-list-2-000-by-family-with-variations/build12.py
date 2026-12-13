@@ -1,0 +1,37 @@
+# E-0516 (point 1505): tab 12 of the events page: a sample of events with their four picture concepts (dealt figures, expressions, poses).
+# Usage: python3 build12.py BASE.html OUT.html TAKES.jsonl
+import json, glob, html, sys, re, collections
+E = html.escape
+base, out, tk = sys.argv[1:4]
+ev = {json.loads(l)['id']: json.loads(l) for p in glob.glob('list/p*.jsonl') for l in open(p, encoding='utf-8')}
+T = [json.loads(l) for l in open(tk, encoding='utf-8') if l.strip()]
+SMILE = re.compile(r'smil|grin|laugh|beam|chuckl|giggl|cheer|delight|joyful|happy|gleeful|smirk', re.I)
+figs = [f for e in T for t in e['takes'] for f in t['figures']]
+sm = sum(bool(SMILE.search(f['expression'])) for f in figs)
+peo = collections.Counter(f['people'] for f in figs)
+h = ['<section id="s-takes" hidden><h1>Picture concepts: a sample of 12 events</h1>',
+     '<p class="lede">Your notes: “i notice a trend, all the image expressions are samey. i think you want to add to the concept table the image concepts too for all 4 of each event. then do check theyre VARIED. not all smiling, etc”; “you can use our current system of archetypes to randomly assign two archetypes”; “same with body types”; “the body type should be from the game ideal distrubtion”; “show as artifact example first”.</p>',
+     '<p class="note">How each take is made: a script deals every figure a <b>people</b> (the nine, orc women at half weight), a <b>body type</b> (the game’s own mix for that people and gender, as a unit’s body is dealt) and an <b>archetype</b> (from the 152, by gender), and every take a <b>beat</b> (the start, the peak, the after, a quiet aside), a <b>framing</b> and a <b>light</b>. The genders follow the cast (point 1500). The writer then gives each figure an expression and a pose in character for that archetype and moment, and picks a different spot of the scene for each take. A trigger that fixes a unit (“the orc”) wins over the deal. The picture prompts are written from these later.</p>',
+     f'<div class="stats"><div><b>{len(T)}</b><span>events</span></div><div><b>{4*len(T)}</b><span>takes</span></div><div><b>{len(figs)}</b><span>figures</span></div><div><b>{round(100*sm/max(1,len(figs)))}%</b><span>smiling, grinning or laughing</span></div><div><b>{len(peo)}</b><span>peoples used</span></div></div>']
+for e in T:
+    c = ev[e['id']]
+    h.append(f'<div class="ev"><h3>{E(c["title"])} <span class="st">{"★"*c["star"]}</span> <span class="{"gd" if c["side"]=="good" else "bd"}">{c["side"]}</span> <small>· {E(c["family"])} · picture: {c["picture"]} · cast: {E(c["cast"])}</small></h3><p class="note"><i>{E(c["moment"])}</i></p><div class="tg">')
+    for t in e['takes']:
+        fs = ''.join(f'<li><b>{E(f["role"])}</b>: {E(f["gender"])}, {E(f["people"])}, {E(f["body"])}, <span class="ar">{E(f["archetype"])}</span><br><span class="ex">{E(f["expression"])}</span> · {E(f["pose"])}</li>' for f in t['figures'])
+        h.append(f'<div class="tk"><div class="hd">Take {t["take"]} · {E(t["genders"])}</div><div class="meta">{E(t["beat"])}<br>{E(t["framing"])} · {E(t["light"])}<br><b>{E(t["place"])}</b></div><p>{E(t["picture"])}</p><ul>{fs}</ul></div>')
+    h.append('</div></div>')
+h.append('</section>')
+CSS = ('<style>#s-takes .stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}#s-takes .stats div{border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:110px}#s-takes .stats b{display:block;font-size:22px}#s-takes .stats span{color:var(--mut);font-size:13px}'
+ '#s-takes .ev{border-top:1px solid var(--line);margin-top:22px}#s-takes h3 small{font:400 14px/1.4 inherit;color:var(--mut)}#s-takes .st{color:#e8c25a}#s-takes .gd{color:#8fd19e;font-size:15px}#s-takes .bd{color:#f08a80;font-size:15px}'
+ '#s-takes .tg{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:12px}#s-takes .tk{border:1px solid var(--line);border-radius:10px;padding:10px 12px;font-size:14px}#s-takes .hd{font-weight:700;margin-bottom:4px}'
+ '#s-takes .meta{color:var(--mut);font-size:13px;margin-bottom:6px}#s-takes .meta b{color:inherit}#s-takes ul{padding-left:16px;margin:6px 0 0}#s-takes li{margin:4px 0}#s-takes .ar{color:#c9b6ff}#s-takes .ex{color:#ffd59a}</style>')
+s = open(base, encoding='utf-8').read()
+OLD = "['concepts','frame','list','hot','samples','mocks2','mocks','rarity','value','draft'].includes(x)?x:'codex'"
+assert OLD in s and 's-takes' not in s
+s = s.replace('<nav><a href="#codex"', '<nav><a href="#takes" id="t-takes">12 · Picture concepts (sample)</a><a href="#codex"', 1)
+s = s.replace(OLD, "['codex','concepts','frame','list','hot','samples','mocks2','mocks','rarity','value','draft'].includes(x)?x:'takes'")
+s = s.replace("for(const k of ['codex',", "for(const k of ['takes','codex',", 1)
+s = s.replace('<section id="s-codex" hidden>', ''.join(h) + '<section id="s-codex" hidden>', 1)
+s = s.replace('</style><script>new MutationObserver', '</style>' + CSS + '<script>new MutationObserver', 1)
+assert "x:'takes'" in s
+open(out, 'w', encoding='utf-8').write(s); print('ok', len(T), 'smile', sm, '/', len(figs))

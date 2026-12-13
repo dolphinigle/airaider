@@ -1,11 +1,12 @@
 # E-0516 (D-1103 point 1505): deal each concept's four takes: the genders by its cast (point 1500's slots), and for each take a beat, a
 # framing and a light, and for each figure a people (orc women at half weight, point 1494), a body type (its gender's) and an archetype
-# (by gender). Seeded per concept id, so a rerun deals the same. Writes chunks/cNN.jsonl (about 120 concepts each) for the writers.
+# (by gender); bodies by the game's quota (body-weights.json). Seeded per concept id, so a rerun deals the same. Writes chunks/cNN.jsonl (about 120 concepts each) for the writers.
 import json, glob, random, hashlib, os
 A = json.load(open('../../v5/src/engine/data/archetypes.json'))['archetypes']
 ARCH = {g: [a['name'] for a in A if a['gender'] in ('any', g)] for g in ('man', 'woman')}
-BODY = {'man': ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Chubby', 'Lean', 'Mature'], 'woman': ['Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick', 'Chubby']}
-HOTBODY = {'man': ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Lean'], 'woman': ['Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick']}
+# the designer: "the body type should be from the game ideal distrubtion": each people and gender's art-table quota (roster/body.ts
+# bodyWeights, exported to body-weights.json), as a unit's body is dealt in the game
+BW = json.load(open('body-weights.json'))
 PEOPLES = ['northerner', 'westerner', 'easterner', 'southerner', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc']
 BEATS = ['the start: just before the moment', 'the peak: the moment itself', 'the after: what it left', 'a quiet aside: a close, small detail of it']
 FRAMES = ['wide shot, the whole place', 'mid shot, waist up', 'close-up on the faces', 'over one figure\'s shoulder', 'low angle, looking up', 'high angle, looking down', 'side view, in profile', 'from behind the figures, toward what they face']
@@ -25,7 +26,8 @@ def figure(r, role, g, hot):
     if g == 'x': g = r.choice('mf')
     gw = G[g]
     people = r.choices(PEOPLES, weights=[1]*8 + [0.5 if gw == 'woman' else 1])[0]
-    return {'role': role, 'gender': gw, 'people': people, 'body': r.choice((HOTBODY if hot else BODY)[gw]), 'archetype': r.choice(ARCH[gw])}
+    w = BW[f'{people}-{gw}']; body = r.choices(list(w), weights=list(w.values()))[0]
+    return {'role': role, 'gender': gw, 'people': people, 'body': body, 'archetype': r.choice(ARCH[gw])}
 ev = [json.loads(l) for p in sorted(glob.glob('list/p*.jsonl')) for l in open(p, encoding='utf-8') if l.strip()]
 out = []
 for e in ev:

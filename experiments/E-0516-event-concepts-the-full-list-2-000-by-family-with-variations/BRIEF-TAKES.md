@@ -25,9 +25,9 @@ game's list: e.g. tsundere, gentle giant, deadpan snarker, nervous wreck, drunka
   some scales; elves pointed ears; orcs green skin and tusks; the four human peoples by their looks.
 - **expression** for each figure: specific and visible, coming from its archetype, the moment and the beat: "jaw set, eyes narrowed",
   "mouth open mid-shout", "biting her lip, looking away", "deadpan, one eyebrow up", "eyes shut, dead tired", "wide-eyed, startled",
-  "smug half-lidded look", "tearful but holding it in", "scowling at the floor", "awed, mouth slightly open". **Smiles are rare:** at most
-  two of an event's four takes may have a smiling, grinning or laughing {A} (or first figure), and across your whole chunk no more than
-  a quarter of all figures smile, grin or laugh. A bad event's figures rarely smile at all (unless an archetype like sadist or smug fits).
+  "smug half-lidded look", "tearful but holding it in", "scowling at the floor", "awed, mouth slightly open". **Smiles are rare, not banned:** at most
+  two of an event's four takes may have a smiling, grinning or laughing {A} (or first figure), and across your whole chunk about 10-20%
+  of all figures smile, grin or laugh (a good event's peak may well show joy: proud, relieved, delighted, a quiet smile). A bad event's figures rarely smile at all (unless an archetype like sadist or smug fits).
 - **pose** for each figure: a body action, varied (crouching, mid-swing, slumped on a bench, pointing, hauling, arms crossed, turning away).
 - **place**: the spot in the scene this take shows; each of the four takes a different spot (the yard by the well, the kitchen doorway,
   the wall walk, the river bank...), all fitting the concept.
