@@ -13,7 +13,7 @@
 // the Merc loans, the Broker's Hall's captive requests), filled from home; beside a picked quest they are one tab that shows the whole board.
 
 import { useCallback, useLayoutEffect, useRef, useState, type CSSProperties, type ReactNode, type Ref, type RefObject } from 'react';
-import type { Choice, Difficulty, Drop, GameState, Merc, Quest, QuestNode } from '../../engine/types';
+import type { Choice, Difficulty, Drop, GameEvent, GameState, Merc, Quest, QuestNode, StepResult } from '../../engine/types';
 import { JOBS, typeLabel } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import {
@@ -23,8 +23,7 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
-import { onStall, stallCost } from '../../engine/index'; // D-1103 point 1315
-import { presetBasket } from './Market';
+import { choices, onStall, stallCost } from '../../engine/index'; // D-1103 point 1315
 import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, questWar, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
 import { KIND_ICON, MOD_ICON, TYPE_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
@@ -44,6 +43,8 @@ import { Coin, FactionRibbon, Loot, Seat, Skull, Tack, factionDark, factionPaper
 import { FetchStrip, FetchTab, FETCH_HANDLED, fetchQuests } from './Fetch';
 
 type Send = ScreenProps['send'];
+/** D-1103 point 1479: buy an item's missing goods at the stall right here, then pack it for its merc (no trip to the Market). */
+type BuyNow = (goods: Record<string, number>, pack: { unit: string; item: string }) => void;
 const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
 const DIFF_NAME: Record<Difficulty, string> = { easy: 'Easy', medium: 'Medium', hard: 'Hard', nightmare: 'Nightmare' };
 /** D-0804, D-0828: a standing nightmare's clock and its one try, written on the card (not hover-only). */
@@ -355,7 +356,7 @@ const ItemIcon = ({ id }: { id: string }) => <span className="qb-iic" aria-hidde
  * card's mods it counters or helps against (D-1001) and the win odds it would read; greyed with the reason when it cannot be packed.
  * Every pick is a listed packItem choice.
  */
-function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string; cs: Choice[]; send: Send }) {
+function ItemPicker({ s, q, id, cs, send, buy }: { s: GameState; q: Quest; id: string; cs: Choice[]; send: Send; buy?: BuyNow }) {
   const [at, setAt] = useState<HTMLElement | null>(null);
   const opts = itemOptions(s, id), cur = s.quest.plan.items?.[id], def = cur ? BATTLE_ITEM[cur] : undefined;
   if (!itemSlots(q)) return null;
@@ -391,7 +392,7 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
                 {o.helps.length > 0 && <span className="qb-itag helps" data-testid="item-helps">helps {o.helps.join(', ')}</span>}
                 {o.why && !buyable(s, o) && <span className="qb-iwhy">{o.why}</span>}
               </button>
-              <BuyChip s={s} o={o} go={byId(cs, 'market')} send={send} />
+              <BuyChip s={s} o={o} buy={buy} unit={id} done={() => setAt(null)} />
               </span>
             );
           })}
@@ -405,20 +406,21 @@ function ItemPicker({ s, q, id, cs, send }: { s: GameState; q: Quest; id: string
 const buyable = (s: GameState, o: ItemOption): boolean => { const gs = Object.keys(o.short); return gs.length > 0 && gs.every(g => onStall(s, g)); };
 /**
  * D-1103 point 1315 (the designer: "add a shortcut from quest menu to buy from market rss for cmbat items", then "should have much much
- * better ui"): under a short item's tile, one chip: 🛒, each missing good as its icon and count, the gold, "Buy". A press puts what it
- * lacks in the Market's basket and opens the Market.
+ * better ui"): under a short item's tile, one chip: 🛒, each missing good as its icon and count, the gold, "Buy". D-1103 point 1479 (the
+ * designer: "the "buy" from the battle items shortcut should immediately buy it there instead of going to market"): a press buys what it
+ * lacks at the stall and packs the item for the merc, on the spot.
  */
-function BuyChip({ s, o, go, send }: { s: GameState; o: ItemOption; go?: Choice; send: Send }) {
-  if (!go || !buyable(s, o)) return null;
-  const gs = Object.entries(o.short), gold = Math.round(gs.reduce((a, [g, n]) => a + stallCost(s, g, n), 0));
+function BuyChip({ s, o, buy, unit, done }: { s: GameState; o: ItemOption; buy?: BuyNow; unit: string; done: () => void }) {
+  if (!buy || !buyable(s, o)) return null;
+  const gs = Object.entries(o.short), gold = Math.round(gs.reduce((a, [g, n]) => a + stallCost(s, g, n), 0)), afford = s.gold >= gold;
   return (
     <button type="button" className="qb-ibuy" data-testid="item-market-buy" data-item={o.id}
-      {...tip([`Short for ${o.name}`, ...gs.map(([g, n]) => `${n} ${g}: you have ${Math.max(0, Math.floor((s.stock[g] ?? 0) * 10) / 10)}`), `about 🪙${gold} at the Market`, 'Puts them in the basket and opens the Market'])}
-      onClick={() => { presetBasket(Object.fromEntries(gs)); send(go); }}>
+      disabled={!afford} {...tip([`Short for ${o.name}`, ...gs.map(([g, n]) => `${n} ${g}: you have ${Math.max(0, Math.floor((s.stock[g] ?? 0) * 10) / 10)}`), `🪙${gold} at the Market's stall`, afford ? 'Buys them now and packs the item' : `short of gold (have ${s.gold})`])}
+      onClick={() => { buy(Object.fromEntries(gs), { unit, item: o.id }); done(); }}>
       <span className="qb-ibcart" aria-hidden="true">🛒</span>
       {gs.map(([g, n]) => <span key={g} className="qb-ibgood"><GoodIcon good={g} />×{n}</span>)}
       <span className="qb-ibgold">🪙{gold}</span>
-      <span className="qb-ibgo">Buy ▸</span>
+      <span className="qb-ibgo">Buy</span>
     </button>
   );
 }
@@ -437,7 +439,7 @@ function WeirdFit({ s, m, q }: { s: GameState; m: Merc; q: Quest }) {
 
 /** One squad slot: the face (a drop target for a tray card, D-0700; it drags to another slot or back to the tray; a click takes it
  *  out), the name, ⚔ Power, the merc's fit to the quest (Weak / Resist, each check skill's level) and its place passive. */
-function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: number; cs: Choice[]; send: Send; goes: Set<string> }) {
+function SquadSlot({ s, q, i, cs, send, goes, buy }: { s: GameState; q: Quest; i: number; cs: Choice[]; send: Send; goes: Set<string>; buy?: BuyNow }) {
   const d = useTrayDrag(), id = s.quest.plan.squad[i], m = id ? mercOf(s, id) : undefined;
   const at = { squad: i, unit: id }, mine = !!id && d.hold?.unit === id, st = mine ? null : d.state(at);
   const x = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'remove'), up = m && findChoice(cs, 'squad', c => c.unit === m.id && c.op === 'up');
@@ -458,7 +460,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
         tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : `at position ${i + 1}`}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
       {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}
       <span className="qb-sname">{m ? m.name.split(' ')[0] : i === 0 ? 'Front' : `Slot ${i + 1}`}</span>
-      {m && <ItemPicker s={s} q={q} id={m.id} cs={cs} send={send} />}
+      {m && <ItemPicker s={s} q={q} id={m.id} cs={cs} send={send} buy={buy} />}
       {m && <span className="qb-fit">
         <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />
         <span data-testid="squad-down"><Chip size="sm" icon="🩹" n={m.injuries.length} tone={m.injuries.length ? 'bad' : 'plain'} tip={['A down', downText(m, dealtStar(q)), ...m.injuries.map(injuryLabel)]} /></span>
@@ -475,7 +477,7 @@ function SquadSlot({ s, q, i, cs, send, goes }: { s: GameState; q: Quest; i: num
 }
 
 /** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
-function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: () => void }) {
+function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: () => void; buy?: BuyNow }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill');
   const est = plan.squad.length ? estimateQuest(s, q, plan.squad, undefined, packOf(s, q)) : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
@@ -487,7 +489,7 @@ function SquadPanel({ s, q, cs, send, onSend }: { s: GameState; q: Quest; cs: Ch
   return (
     <section className="qb-squad" data-testid="squad-bar">
       <span className="qb-slots">
-        {Array.from({ length: q.size }, (_, i) => <SquadSlot key={i} s={s} q={q} i={i} cs={cs} send={send} goes={goes} />)}
+        {Array.from({ length: q.size }, (_, i) => <SquadSlot key={i} s={s} q={q} i={i} cs={cs} send={send} goes={goes} buy={buy} />)}
         {next && next.size > q.size && <span className="qb-slot locked">
           <Slot state="locked" size="md" testid="squad-locked" tip={['Locked', `Squad size ${next.size} ${next.line}`]} />
           <span className="qb-lockwhy">{next.short}</span>
@@ -577,7 +579,18 @@ function useHole(world: RefObject<HTMLDivElement>, hole: RefObject<HTMLDivElemen
   return c;
 }
 
-export function Board({ s, cs, send }: ScreenProps) {
+export function Board({ s, cs, send, act, toast }: ScreenProps) {
+  // D-1103 point 1479: the battle item's Buy chip buys at the stall here (buyGoods takes any amount, outside the choices), then packs the item
+  const buyNow: BuyNow = (goods, pack) => {
+    const evs: GameEvent[] = [];
+    let last: StepResult | null = null;
+    for (const [good, qty] of Object.entries(goods)) { const r = act({ t: 'buyGoods', good, qty }); if (!r) break; evs.push(...r.events); last = r; }
+    if (last && !evs.some(e => e.t === 'error')) {
+      const c = choices(last.state).find(x => x.cmd.t === 'packItem' && x.cmd.unit === pack.unit && x.cmd.item === pack.item);
+      const r = c ? act(c.cmd) : null; if (r) { evs.push(...r.events); last = r; }
+    }
+    toast(evs, s, last?.state ?? null);
+  };
   const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
   const skip = byId(cs, 'skip'), wp = byId(cs, 'weekplan'), pick = (q: Quest) => findChoice(cs, 'selectQuest', x => x.quest === q.id);
   const brief = useRef<BriefingHandle>(null);
@@ -651,7 +664,7 @@ export function Board({ s, cs, send }: ScreenProps) {
             <>
               <div className="qb-main">
                 <Poster key={sel.id} s={s} q={sel} n={s.quest.board.indexOf(sel) + 1} picked wide send={send} brief={brief} hot={setHot} />
-                <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={onSend} />
+                <SquadPanel s={s} q={sel} cs={cs} send={send} onSend={onSend} buy={buyNow} />
               </div>
               <div className="qb-side">
                 <span className="qb-tabs">{s.quest.board.map((q, i) => (q.id === sel.id ? null : <QuestTab key={q.id} s={s} q={q} n={i + 1} c={pick(q)} send={send} hot={setHot} />))}

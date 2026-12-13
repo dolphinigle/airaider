@@ -1,6 +1,6 @@
-// GUI check, the battle items' Market chips (D-1103 point 1315, the designer: "should have much much better ui"): loads the save
-// `npx tsx test/gui/item-buy-save.ts <file>` writes, opens the first squad merc's item grid, shoots it, presses a short item's Buy chip and
-// checks the Market opens with that item's goods in the basket.
+// GUI check, the battle items' Buy chips (D-1103 point 1315, the designer: "should have much much better ui"; point 1479: "should
+// immediately buy it there instead of going to market"): loads the save `npx tsx test/gui/item-buy-save.ts <file>` writes, opens the first
+// squad merc's item grid, shoots it, presses a short item's Buy chip and checks it bought on the spot (no Market) and packed the item.
 //   AI_PROXY_PORT=1 npx vite --port 5199 --strictPort &   (then)   node test/gui/item-buy.mjs --save <file> [--out <dir>]
 import { chromium } from 'playwright';
 import { existsSync, mkdirSync, readFileSync, readdirSync } from 'node:fs';
@@ -45,10 +45,13 @@ const chips = list.locator('[data-testid="item-market-buy"]');
 check(await chips.count() > 0, `short items show a Buy chip (${await chips.count()})`);
 await list.screenshot({ path: join(OUT, 'item-buy-grid.png') }); console.log(join(OUT, 'item-buy-grid.png'));
 const item = await chips.first().getAttribute('data-item');
+const goldBefore = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save') ?? '{}')?.gold ?? null);
 await chips.first().click();
 await page.waitForTimeout(800);
-check(await page.locator('.mk-screen').count() === 1, 'the Market opens');
-await page.screenshot({ path: join(OUT, 'item-buy-market.png') }); console.log(join(OUT, 'item-buy-market.png'), item);
+check(await page.locator('.mk-screen').count() === 0, 'the Market does not open: the board stays');
+const label = await page.locator('[data-testid="item-open"]').first().getAttribute('aria-label');
+check(/'s item: /.test(label ?? ''), `the item is packed (${label})`);
+await page.screenshot({ path: join(OUT, 'item-buy-done.png') }); console.log(join(OUT, 'item-buy-done.png'), item, 'gold before', goldBefore);
 check(!errors.length, `no console errors (${errors.join(' | ')})`);
 await browser.close();
 process.exit(fails.length ? 1 : 0);

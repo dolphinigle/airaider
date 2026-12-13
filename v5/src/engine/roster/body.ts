@@ -82,7 +82,7 @@ export const NAME_MAX = 24;
 export const ABILITY_NAME_MAX = 32;
 export const LORE_MAX = 1200; // D-1103 point 1396 (the designer: "double the size of the free text for image generation agin (the image generation instructions)"): was 600 (point 1241: was 300)
 /** D-1103 point 1396: the bio's limit, kept at the old 600 when the image generation instructions doubled. */
-export const BIO_MAX = 600;
+export const BIO_MAX = 1200; // D-1103 point 1477 (the designer: "is the bio extension done? for example i tried editing just now and still hit by limit?"): a typed bio, doubled; was 600
 /** D-1103 point 1083: a written-look line's length (an outfit line with its fixed bulge phrase runs long). */
 export const LOOK_MAX = 600;
 /** D-1103 point 1397 (the designer: "art splash pose should be doubled too"): the splash pose line's length, twice a look line's. */
