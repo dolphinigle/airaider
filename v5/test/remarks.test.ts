@@ -40,7 +40,7 @@ describe('D-1103 point 1216: the squad matches', () => {
       const q = { ...run.quest, weak: attackType(a), resist: b && attackType(b) !== attackType(a) ? attackType(b) : null, mods: ['Thorns' as const], faction: { id: 'x', envoy: 'x', favour: {}, weird: { kind: 'skill' as const, skill: attackSkill(a) } } };
       const m2 = squadMatches(s, { ...run, quest: q }), first = (m: Merc): string => m.name.split(' ')[0]!;
       expect(m2).toContainEqual({ id: a.id, sure: true, about: expect.stringMatching(new RegExp(`weak to ${first(a)}'s`)) });
-      expect(m2).toContainEqual({ id: a.id, sure: true, about: expect.stringMatching(/^the client wants the fighting done with /) });
+      expect(m2).toContainEqual({ id: a.id, sure: true, about: expect.stringMatching(/^it is a weird quest: the client wants the fighting done with /) });
       if (q.resist) expect(m2).toContainEqual({ id: b!.id, sure: false, about: expect.stringMatching(new RegExp(`shrug off ${first(b!)}'s`)) });
       for (const m of mercs) {
         const thorns = matchups(fightMerc(s, m, maxHp(m)), q).find(c => c.trait === 'Thorns')!;

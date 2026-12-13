@@ -10,7 +10,7 @@ import { withEpithet } from '../../engine/names/epithets';
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, captivePrice, lessonsFor, improvisedSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
+import { P, awayIds, captivePrice, lessonsFor, improvisedSkill, fighterView, controlView, controlLine, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars, StarRow } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -165,7 +165,7 @@ export function Roster({ s, cs, send }: ScreenProps) {
         {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
         {chronicle && <button type="button" className="ro-fbtn" data-testid="chronicle-open" onClick={() => send(chronicle)}>📜 Chronicle</button>}
       </div>
-      {shown === ro.thralls && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control">🔗 {h.text}</p>; })()}
+      {shown === ro.thralls && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control">🔗 {controlLine(s)}</p>; })()}
       {shown === caps && waiting > 0 && <p className="note" data-testid="roster-waiting">🔒 {waiting} captive{waiting > 1 ? 's' : ''} waiting on the Unknowns screen: keep or sell {waiting > 1 ? 'them' : 'it'} there.</p>}
       {view === 'list'
         ? <div className="ro-list" data-testid="roster-list">{sort(shown).map(m => <Row key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}</div>

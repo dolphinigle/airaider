@@ -10,7 +10,7 @@
 import { P } from '../params';
 import { FACTION, FACTIONS, FACTION_OF_RACE, NO_FACTION, type FactionDef } from '../data/factions';
 import { raceLabel, raceWord } from '../data';
-import type { BlueprintGot, Choice, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
+import type { BlueprintGot, Choice, FactionGift, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
 import { chance, float, weighted } from '../rng';
 import { hash, tally, earnGold } from '../util';
 import { difficultyOdds, dropLabel, factionOnlyRows, goldChance, grantDrops, loot, lootTable, type LootPull, type LootRow } from '../loot';
@@ -227,20 +227,23 @@ function unitKind(s: GameState, f: FactionDef): 'recruit' | 'captive' {
  */
 export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: GameEvent[]): string {
   const st = factionsState(s), race = raceLabel(f.race);
-  let text: string, bp: BlueprintGot | undefined;
+  let text: string, bp: BlueprintGot | undefined, items: string[] = [];
   if (r.kind === 'pull') {
     const row = P.factions.value.find(v => v.step === r.step) ?? P.factions.value[0]!;
     const pull = factionLoot(s, f.id, r.need * P.base.wpToGold, { difficulty: row.difficulty, level: row.level });
     const gold = pull.gold + grantDrops(s, pull.drops, ev);
     earnGold(s, gold);
-    text = `${f.name} sends a gift (favour ${r.step}): ${[...pull.drops.map(dropLabel), ...(gold ? [`${gold} gold`] : [])].join(' + ') || 'nothing'}.`;
+    items = [...pull.drops.map(dropLabel), ...(gold ? [`${gold} gold`] : [])];
+    text = `${f.name} sends a gift (favour ${r.step}): ${items.join(' + ') || 'nothing'}.`;
   } else if (r.kind === 'race' && !hasBlueprint(s, raceBlueprint(f.race))) {
     st.blueprints.push(raceBlueprint(f.race));
     bp = { kind: 'race', faction: f.id, name: f.race };
+    items = [`the ${race} search blueprint`];
     text = `${f.name} sends the ${race} search blueprint: the Inn's and the ${CAPTIVE_MARKET}'s Kin notices can now tick ${race}.`; // point 1306: no upgrade to click
   } else if (r.kind === 't5' && !hasBlueprint(s, t5Blueprint(f.t5))) {
     st.blueprints.push(t5Blueprint(f.t5));
     bp = { kind: 't5', faction: f.id, name: f.t5 };
+    items = [`the ${f.t5} T5 blueprint`];
     text = `${f.name} sends the ${f.t5} T5 blueprint: its T5 upgrade (+${Math.round(P.factions.t5Mod * 100)}% Effectiveness) can be bought at tier 4.`;
   } else {
     const row = P.factions.free.find(v => v.step === r.step) ?? P.factions.free[0]!, star = r.star ?? row.star, kind = unitKind(s, f);
@@ -251,9 +254,11 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     s.roster.tickets.push(t);
     prepareUnit(s, t);
     tally(s, 'unknown');
+    items = [`a ${Math.floor(star)}${star % 1 ? '½' : ''}★ ${raceWord(f.race)} ${kind} Unknown`];
     text = `${f.name} sends a ${Math.floor(star)}${star % 1 ? '½' : ''}★ ${raceWord(f.race)} ${kind} Unknown (favour ${r.step}): it waits on Unknowns.`;
   }
-  ev.push({ t: 'info', text, ...(bp ? { blueprint: bp } : {}) }); // point 1305: a blueprint is the report's popup (once a playthrough)
+  const gk: FactionGift['kind'] = r.kind === 'pull' ? 'pull' : bp ? bp.kind : 'unit';
+  ev.push({ t: 'info', text, ...(bp ? { blueprint: bp } : {}), gift: { faction: f.id, kind: gk, items } }); // point 1528: the report's gift box // point 1305: a blueprint is the report's popup (once a playthrough)
   // D-1126 (points 468, 381): a lane's gift arrives as an event, news (a blueprint also the report's popup, point 1305), its star the prize's (a unit's star; a blueprint 3★, the T5 one 5★; a pull 1★ to its best piece's)
   const star = r.kind === 'unit' ? r.star ?? 1 : r.kind === 'race' ? 3 : r.kind === 't5' ? 5 : 1;
   postEvent(s, { id: `faction.gift.${r.kind}`, poster: 'factions', class: 'news', star, title: `A gift from ${f.name}`, line: text, good: true, faction: f.id });

@@ -198,6 +198,7 @@ export const P = {
     strong: 0.5,             // Output down/up, strong: ±50%
     huge: 1,                 // D-1103 point 478: −100% and +100% (3★); the 4½★ catastrophe −100% ...
     disasterWeeks: 4,        //   ... for 4 weeks (point 478)
+    overStar: 4,             // D-1103 point 1527 (the designer: "when a crazy even tis over, there should be a news about it plus merc commenting. eg most 4* and 5* events"): an event of this star or more whose condition ran more than a week is news the week it ends, with a comment
     drainMult: 2,            // Need Drain: the need's baskets draw ×2
     drainMild: 1.5,          // D-1103 point 946: the mild Need Drain, ×1.5 (the designer: "50% more")
     saveMild: 0.5,           // D-1103 point 946: the mild saving, ×0.5 (the designer: "instead of free drink, 50% less drink")

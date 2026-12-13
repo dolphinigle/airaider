@@ -242,6 +242,17 @@ describe('blueprints (points 368, 385, 399, 409)', () => {
     expect(t5.headline).toBe('The Library T5 upgrade');
     expect(t5.lines.join(' ')).toMatch(/\+10% Effectiveness.*tier 4/);
   });
+  it('D-1103 point 1528: every gift carries its faction, kind and pieces for the report\'s gift box (and the week collects them)', () => {
+    const s = withEmbassy(41), ev: Parameters<typeof deliverReward>[3] = [];
+    deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'race' }, ev);
+    deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'pull' }, ev);
+    deliverReward(s, FACTION.woods!, { step: 20, need: 12, fill: 12, kind: 'unit', star: 2 } as LaneReward, ev);
+    const gifts = ev.flatMap(e => (e.t === 'info' && e.gift ? [e.gift] : []));
+    expect(gifts.map(g => [g.faction, g.kind])).toEqual([['woods', 'race'], ['woods', 'pull'], ['woods', 'unit']]);
+    expect(gifts[0]!.items).toEqual(['the Elf search blueprint']);
+    expect(gifts[1]!.items.length).toBeGreaterThan(0);
+    expect(gifts[2]!.items[0]).toMatch(/^a 2★ .* Unknown$/);
+  });
 });
 
 describe('each faction\'s loot table (points 397-399, 426-430)', () => {

@@ -5,6 +5,7 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, controlView, decayText, itemMoment, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
+import { FACTION } from '../engine/data/factions';
 import { HOME_BACK, atHome, trainingResults, blueprintNews, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
 const wentTo = (s: GameState, id: string): string => { const run = s.quest.run, mine = !!run && run.quest.id === id, r = mine ? questRoute(s, run!.quest) : null; return r ? ` · the squad went to ${r.place.name}, ${r.where}, and back` : mine && atHome(run!.quest) ? ` · ${HOME_BACK.toLowerCase()}` : ''; }; // D-1103 point 887: a raid fought at home
@@ -124,6 +125,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       resultLine(s),
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})${wentTo(s, r.quest.quest)}` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
+      ...(r.gifts ?? []).map(g => `  🎁 A GIFT FROM ${(FACTION[g.faction]?.name ?? g.faction).toUpperCase()}: ${g.items.join(' + ') || 'nothing this time'}`), // D-1103 point 1528
       ...(r.blueprints ?? []).flatMap(b => { const w = blueprintNews(b); return [`  📐 ${w.title.toUpperCase()} ${w.headline}. ${w.lines.join(' ')}`]; }), // D-1103 point 1305: once a playthrough, at the top
       ...xpLines(s),
       ...trainingResults(s).map(x => `  🎓 ${x.building}: ${unitName(s, x.unit)}${x.kind === 'lesson' ? ` ${x.skill}${x.gained > 0 ? ` +${Math.round(x.gained)} XP` : ''} Lv ${x.to > x.from ? `${x.from} → ${x.to}` : x.to}` : ` ${x.what}`} with ${unitName(s, x.trainer)} · ${x.done ? '✓ ' : ''}${x.state}`), // D-1103 point 1523

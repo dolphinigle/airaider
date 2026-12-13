@@ -53,6 +53,23 @@ function spawners(s: GameState, week: number): { id: string; week: number }[] {
   return out;
 }
 
+/** D-1103 point 1527: the big events (P.events.overStar and up) whose conditions, after more than a week, end at `week`: the report's
+ *  news that each is over, with what is back to normal, and a voice on it (week/topics.ts, week/notes.ts). */
+export interface EventOver { name: string; good: boolean; weeks: number; back: string }
+export function eventsOver(s: GameState, week = s.week): EventOver[] {
+  const back = (e: CondEffect): string => {
+    switch (e.kind) {
+      case 'output': return `the ${e.building} works as before`;
+      case 'drain': case 'free': return `${e.need === 'ThrallFood' ? "the thralls' Food" : e.need} is back to normal`;
+      case 'quest': return e.region ? `the roads in ${REGION[e.region]?.name ?? e.region} are back to normal` : 'the roads are back to normal';
+      case 'marketClosed': return 'the Market opens again';
+      default: return 'things are back to normal';
+    }
+  };
+  return conditions(s, week).filter(c => c.to === week && c.to > c.from && (EVENT_BY_ID[c.id]?.star ?? 0) >= P.events.overStar)
+    .map(c => ({ name: c.name, good: c.good, weeks: c.to - c.from + 1, back: back(c.effect) }));
+}
+
 /** D-1126: every condition in force at `week` (default this week), buffs first, in a fixed order. Ahead of now: the announced ones. */
 export function conditions(s: GameState, week = s.week): ConditionView[] {
   const out: ConditionView[] = [], seen = new Map<string, ConditionView>();

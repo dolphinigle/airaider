@@ -444,3 +444,14 @@
 .wr-trlv b { color: var(--ok); font-size: var(--t-lg); }
 .wr-trstate { grid-area: state; color: var(--muted); font-size: var(--t-sm); }
 .wr-tr.done .wr-trstate { color: var(--ok); font-weight: 700; }
+/* D-1103 point 1528: the faction gifts this week, a loud box at the top (Report.tsx GiftNews), each in its faction's colours */
+.wr-gifts { position: relative; display: grid; gap: var(--s2); margin: var(--s3) 0; padding: var(--s3); border: 3px solid var(--gold); border-radius: var(--r-md, 10px); background: var(--card); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 25%, transparent); }
+.wr-gift { display: flex; align-items: center; gap: var(--s3); padding: var(--s2) var(--s3); border-radius: var(--r-sm, 8px); border-left: 8px solid var(--f0, var(--gold)); background: color-mix(in srgb, var(--fp, var(--card)) 55%, var(--card)); }
+.wr-gseal { width: 76px; height: 76px; flex: none; object-fit: contain; }
+.wr-gbody { display: grid; gap: 4px; min-width: 0; }
+.wr-gfrom { font: 700 var(--t-lg) var(--body); }
+.wr-gitems { display: flex; flex-wrap: wrap; gap: 6px; }
+.wr-gitem { padding: 2px 10px; border-radius: 999px; border: 1px solid var(--edge); background: var(--card); font-weight: 600; }
+.wr-gwhere { font-size: var(--t-sm); font-weight: 700; }
+.wr-gh { margin: 0; font: 800 var(--t-xl, 1.4rem) var(--body); color: var(--gold-d, #7a5300); animation: wr-gpop .5s ease-out; }
+@keyframes wr-gpop { from { transform: scale(.85); opacity: 0; } to { transform: none; opacity: 1; } }

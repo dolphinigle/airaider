@@ -9,7 +9,7 @@ import { unmetShown } from './unmet';
 import { P } from '../params';
 import type { GameEvent, GameState, Merc, NoteKind, ReportNote, ReportTopic, Ticket, WeekReport } from '../types';
 import { hungerStatus, moraleNeed, unitStar, xpBar } from '../roster';
-import { activeDefs } from '../events/read';
+import { activeDefs, eventsOver } from '../events/read';
 import { seasonAt } from '../calendar';
 import { rungsPaid, standingAt } from '../base/ladder';
 import { reportComment } from '../quest/dialogue';
@@ -22,7 +22,7 @@ import { needName } from '../data/content';
 /** How notable each kind is (higher first): a death or a leaving, a level-up, a held one, an injury, a Prestige rung, a find, a
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
-  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, event: 62, skill: 60, win: 55, loss: 55,
+  death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, eventOver: 64, event: 62, skill: 60, win: 55, loss: 55,
   request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
   loan: 53, // D-1103 point 1438 (the designer: "add a new merc comment end of week: commenting on being sent on loans"): with the company's news, under a request finished (was 18, under the plain weeks, so it was rarely spoken)
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
@@ -42,7 +42,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
   newcomer: 'company', joined: 'company', joinedThrall: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
-  built: 'base', stall: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
+  built: 'base', stall: 'base', event: 'base', eventOver: 'base', season: 'base', work: 'base', lesson: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
 // E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
@@ -167,6 +167,8 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
   // D-0629: the week's event, its name and what it did (its flavour line, when it holds no number)
   const ev0 = activeDefs(s)[0];
   if (ev0) raw.push({ kind: 'event', why: `lived through the week's event, ${ev0.title}${/\d/.test(ev0.flavor) ? '' : `: ${ev0.flavor.charAt(0).toLowerCase()}${ev0.flavor.slice(1).replace(/\.$/, '')}`}`, who: all });
+  // D-1103 point 1527: a big event over this week (P.events.overStar and up, after more than a week), commented like the week's event
+  for (const o of eventsOver(s, r.week)) raw.push({ kind: 'eventOver', why: `saw ${o.name} end after ${o.weeks} weeks (${o.good ? 'a good run, now over' : 'a hard time, now behind them'}): ${o.back}`, who: all });
   // D-0629: the season, only the week it starts or its last week (the third voice at most)
   const se = seasonAt(s, r.week);
   if (se.week === 1 || se.week === se.weeks) raw.push({ kind: 'season', why: se.week === 1 ? `saw ${se.name.toLowerCase()} come` : `saw ${se.name.toLowerCase()} nearly over`, who: all });

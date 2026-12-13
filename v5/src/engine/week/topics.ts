@@ -10,7 +10,7 @@ import type { GameEvent, GameState, Merc, ReportTopic, TopicFact, WeekReport } f
 import { ATTR_NAME, BUILDINGS, RUNG_GLYPH } from '../data';
 import { hungerStatus, injuryEffect, injuryFee, injuryLabel, injuryTenths, levelTable, unitStar } from '../roster';
 import { ticketShown } from '../roster/tickets';
-import { activeDefs } from '../events/read';
+import { activeDefs, eventsOver } from '../events/read';
 import { isHalt, seasonAt } from '../calendar';
 import { nextRung, rungsPaid, standingAt } from '../base/ladder';
 import { mpText } from '../base/manpower';
@@ -160,6 +160,8 @@ export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: Gam
   if (news.opened.length) add('base', { icon: '🏪', tone: 'good', text: `The Market now sells: ${news.opened.join(', ')}.`, kind: 'stall', short: 'new at the Market', parts: news.opened.map(g => ({ good: g, text: g })) });
   const ev0 = activeDefs(s)[0];
   if (ev0) add('base', { icon: '📣', text: `This week's event: ${ev0.title}. ${ev0.flavor}`, kind: 'event', short: ev0.title, more: ev0.flavor });
+  // D-1103 point 1527 (the designer: "when a crazy even tis over, there should be a news about it plus merc commenting"): a big event over
+  for (const o of eventsOver(s, r.week)) add('base', { icon: '🏁', tone: o.good ? 'warn' : 'good', text: `${o.name} is over after ${o.weeks} weeks: ${o.back}.`, kind: 'eventOver', short: `${o.name} is over` });
   const se = seasonAt(s, r.week);
   if (se.week === 1 || se.week === se.weeks) add('base', { icon: '🍂', text: se.week === 1 ? `${se.name} has begun.` : `${se.name} is nearly over.`, kind: 'season', short: se.week === 1 ? `${se.name} begins` : `${se.name} ends soon` });
   return out;

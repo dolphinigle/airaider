@@ -7,7 +7,7 @@
 // (dreadStatus), each opening its building, the Control line (the Torture Chamber) and the door to the pens (D-1063: the Prison's). Every press is a listed choice or a walk through listed choices.
 
 import type { Choice, Merc } from '../../engine/types';
-import { NEED_GLYPH, TORTURE, choices, controlView, dreadStatus, housingCap, levelGate, limitLines, penCap } from '../../engine/index';
+import { NEED_GLYPH, TORTURE, choices, controlView, controlLine, dreadStatus, housingCap, levelGate, limitLines, penCap } from '../../engine/index';
 import { BUILDINGS } from '../../engine/data';
 import { byId, findChoice } from '../look';
 import { walkToResearch } from '../researchView';
@@ -74,7 +74,7 @@ export function Housing({ s, cs, send, act }: ScreenProps) {
             tip={[d.name, `from the ${d.building}`, d.serving ? 'served' : d.built ? 'built, not serving (dark)' : 'not built', 'Terror caps each thrall\'s level as Morale does.']}
             onClick={() => (d.built ? openBuilding(cs, act, d.building) : toResearch(cs, act, d.building))} />;
         })}
-        {!dorm && (() => { const v = controlView(s); return <span data-testid="cells-control"><Chip icon="🔗" text={v.text} tone={v.share < 1 ? 'warn' : 'ok'}
+        {!dorm && (() => { const v = controlView(s); return <span data-testid="cells-control"><Chip icon="🔗" text={controlLine(s)} tone={v.share < 1 ? 'warn' : 'ok'}
           tip={['Control', `the ${TORTURE}'s Thrall masters' work against the thralls' Defiance`, 'short, every thrall\'s Terror falls in proportion']}
           onClick={() => (v.built ? openBuilding(cs, act, TORTURE) : toResearch(cs, act, TORTURE))} /></span>; })()}
         {!dorm && byId(cs, 'pens') && <button type="button" className="btn small" data-testid="cells-pens" onClick={() => send(byId(cs, 'pens')!)}

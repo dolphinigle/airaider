@@ -126,7 +126,9 @@ export interface Choice {
   preview?: Record<string, unknown>; // numbers the player sees first (cost, odds, Prestige after, dims …); computed by the engine
 }
 
-export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string; blueprint?: BlueprintGot }
+export interface CoreEvent { t: 'info' | 'error' | 'screen' | 'week' | 'event'; text: string; week?: number; event?: string; blueprint?: BlueprintGot; gift?: FactionGift }
+/** D-1103 point 1528 (the designer: "it should be obvious when a faction gift comes. right now i dont even know when one comes"): a faction's gift this week, its pieces in words (the report's gift box). */
+export interface FactionGift { faction: string; kind: 'pull' | 'unit' | 'race' | 't5'; items: string[] }
 /** D-1103 point 1305: a blueprint a faction sent this week (once a playthrough each): the report's popup. `name` the race or the building. */
 export interface BlueprintGot { kind: 'race' | 't5'; faction: string; name: string }
 /** Emitted in the order things happen; every event has a ready `text` line (CLI, log); the GUI animates from the fields. */
@@ -167,6 +169,7 @@ export interface WeekReport {
   combined?: { relic: string } | null;   // D-0968: the relic the Warehouse combined this week (the foresee copy's AI name, week/index.ts prepareWeek)
   rungs?: RungPaid[];                    // D-0593: the Prestige rungs paid this week, in order (the popup; the line stays in lines)
   blueprints?: BlueprintGot[];           // D-1103 point 1305: the blueprints the factions sent this week (a popup each; the line stays in lines)
+  gifts?: FactionGift[];                 // D-1103 point 1528: every faction gift this week (the report's gift box at the top)
   epithet?: EpithetNaming;  // this week’s award, named on the report call
   story?: WeekStory;                     // D-1103 point 1461: the week's tiny story of one base worker (week/index.ts weekStory; ±1 Morale next week)
   company?: string[];                    // D-1123: "In the company": the relationship notices posted since the last report (engine/relations)
@@ -198,6 +201,7 @@ export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' |
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'rare' // D-0629, D-0630
   | 'taste' | 'enjoy' // D-1103 point 1183: a need good served the first time; now and then, a good a merc uses
   | 'healed' // D-0642: an injury healed this week
+  | 'eventOver' // D-1103 point 1527: a big event over this week
   | 'joined' | 'joinedThrall' // D-1103 point 1517: a newcomer's own line the week it joined (a merc's, a thrall's)
   | 'stall' // D-1103 point 1294: a good made the first time, on the Market's stall from next week
   | 'escaped' // D-1103 point 1394: a captive or thrall got away for good this week
@@ -218,7 +222,7 @@ export interface TopicFact {
 }
 /** D-1184: what a report fact is about (the web draws each kind its own way; the text UI prints `text`). */
 export type FactKind = 'level' | 'held' | 'demoted' | 'skill' | 'rung' | 'box' | 'next' | 'quest' | 'found' | 'mvp' | 'hurt' | 'idle' | 'nothing' | 'patient'
-  | 'healed' | 'out' | 'unmet' | 'hunger' | 'runout' | 'swing' | 'joined' | 'left' | 'loan' | 'request' | 'bought' | 'notice' | 'built' | 'event' | 'season' | 'stall'; // D-1103 point 1294: goods new at the Market next week
+  | 'healed' | 'out' | 'unmet' | 'hunger' | 'runout' | 'swing' | 'joined' | 'left' | 'loan' | 'request' | 'bought' | 'notice' | 'built' | 'event' | 'season' | 'stall' | 'eventOver'; // D-1103 point 1294: goods new at the Market next week
 /** D-1184: one chip of a fact: a picture (an icon, a good's or a skill's), a word, a number, or a change `from → to`. */
 export interface FactPart { icon?: string; good?: string; skill?: string; text?: string; n?: number | string; from?: number | string; to?: number | string; tone?: 'good' | 'bad' | 'warn' }
 /** D-0540: a unit's merc XP this week (weeklyXp's `got`: 0 with the bar full or frozen), its bar before and after and the next level's need. */

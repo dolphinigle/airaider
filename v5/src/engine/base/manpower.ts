@@ -184,10 +184,24 @@ export const controlShare = (control: number, defiance: number): number => (defi
 /** The share the week applies: the Control this week's home work stored (s.base.control), else Control now with nobody away. */
 export const weekControlShare = (s: GameState): number => controlShare(s.base.control ?? controlNow(s, []), defianceSum(s));
 
+/**
+ * D-1103 point 1532 (the designer: "my torture chamber total Wp is 84, yet my control is 156?"; "im guessing its the toggles"; "thats bugged"):
+ * while planning, Control is read on the week as planned (week/views registers it: the projection's Torture Chamber work, its toggles run
+ * on the stock as the week will have it, the number its card shows and the week applies), not recounted on today's stock, which dropped
+ * the toggles whose goods the week makes first (+140% of Effectiveness gone from the shown Control). Null: no projection (controlNow).
+ */
+let planned: ((s: GameState) => number | null) | null = null, planning = false;
+export const setControlProjector = (f: (s: GameState) => number | null): void => { planned = f; };
+const plannedControl = (s: GameState): number | null => {
+  if (!planned || planning || s.phase !== 'plan') return null;
+  planning = true;
+  try { return planned(s); } catch { return null; } finally { planning = false; }
+};
+
 /** Control and Defiance now; Control from this week as planned (the masters home). */
 export interface ControlView { control: number; defiance: number; share: number; masters: number; thralls: number; built: boolean; text: string }
 /** "Control 23 / Defiance 36: Terror at 64%", both UIs (the Torture Chamber, the thralls' Terror list, End week, the plan warning). */
-export function controlView(s: GameState, control = controlNow(s)): ControlView {
+export function controlView(s: GameState, control = plannedControl(s) ?? controlNow(s)): ControlView {
   const defiance = defianceSum(s), share = controlShare(control, defiance), thralls = s.roster.thralls.length, built = !!s.base.buildings[TORTURE];
   const head = `Control ${figText(control)} / Defiance ${figText(defiance)}`;
   const text = !thralls ? `${head}: no thralls to hold` : `${head}: Terror at ${Math.round(share * 100)}%${built ? '' : ` (no ${TORTURE}: its Thrall masters give Control)`}`;

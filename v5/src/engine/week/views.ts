@@ -21,7 +21,7 @@ import { arsenalE, unlockedItems } from '../quest/items';
 import { needFree } from '../events/read';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BATTLE_ITEMS, BUILDINGS, DREADS, GOODS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
-import { controlView, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
+import { controlNow, controlView, setControlProjector, TORTURE as TORTURE_ROOM, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText, goodsMult } from '../base/wp';
@@ -59,6 +59,26 @@ function projectWeek(s: GameState): Projection {
 
 /** The state after this week as planned now (the projection's copy; a read, never stepped further). */
 export const projectedState = (s: GameState): GameState => projectWeek(s).projected;
+
+/**
+ * D-1103 point 1529 (the designer: "control and defiance should also show the next week values"): next week's Control and Defiance, read
+ * on this week as planned (projectedState: the thralls' level-ups and new thralls in their Defiance; the Thrall masters' work as staffed,
+ * nobody away); null off the plan phase. controlLine says it after today's: both UIs' Control lines.
+ */
+export interface ControlAhead { control: number; defiance: number; share: number }
+// point 1532: the shown Control while planning is the projection's (the week's toggles on the week's stock), as the card and the week
+setControlProjector(s => (s.base.buildings[TORTURE_ROOM] ? P.captives.controlPerWp * (projectWeek(s).projected.base.wp[TORTURE_ROOM]?.wp ?? 0) : 0));
+export function controlAhead(s: GameState): ControlAhead | null {
+  if (s.phase !== 'plan') return null;
+  // next week: the projected state read the same way (its own week as it will run: its toggles, its masters, its thralls' Defiance)
+  const p = projectedState(s), v = controlView(p);
+  return { control: v.control, defiance: v.defiance, share: v.share };
+}
+export function controlLine(s: GameState): string {
+  const v = controlView(s), a = controlAhead(s);
+  if (!a || (!v.thralls && !a.defiance)) return v.text;
+  return `${v.text}; next week Control ${figText(a.control)} / Defiance ${figText(a.defiance)}${a.defiance > 0 ? `: Terror at ${Math.round(a.share * 100)}%` : ''}`;
+}
 
 // ------------------------------------------------------------ an assign before it is pressed
 

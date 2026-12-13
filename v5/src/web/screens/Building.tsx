@@ -11,7 +11,7 @@ import type { BuildingState, Choice, GameState } from '../../engine/types';
 import type { BuildingKey } from '../../engine/index';
 import { BUILDINGS, raceLabel } from '../../engine/data';
 import { BuildingIcon } from '../BuildingIcon';
-import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, specialBonus, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen, EMBASSY
+import { OFFICE, P, PIT, PENS, RESOURCE_GLYPH, TORTURE, buildingFlows, controlView, controlLine, needName, officeLines, assignAdd, figText, workNote, buildingKey, goodGlyph, penCap, pitXp, lessonsOf, lessonStatus, lessonLine, buildingTree, skillGlyph, treeOf, prestigeFormula, workDoes, specialBonus, leanIcon, gendersWord, looksLines, ticketShown, CAPTIVE_MARKET, timesText, RELIQUARY, relicMenuOpen, EMBASSY
 } from '../../engine/index';
 
 import { KIND_ICON, buildingImg, byId, cap, findChoice } from '../look';
@@ -502,7 +502,7 @@ export function Building({ s, cs, send, act, aiOn }: ScreenProps) {
         {(name === 'Inn' || name === CAPTIVE_MARKET) && <WantedNotice s={s} name={name} cs={cs} send={send} />}
         {name === RELIQUARY && relicMenuOpen(s) && <Panel className="bs-office" testid="reliquary-menu"><p className="note">🏺 Give, swap, sell, use orbs and hunt mods on the Relic menu.</p><button type="button" className="btn small go" data-testid="reliquary-to-menu" onClick={() => walkMenu(cs, act)}>🏺 Relic menu ▸</button></Panel>}
         <Captives s={s} name={name} cs={cs} send={send} />
-        {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {h.text}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}
+        {name === TORTURE && (() => { const h = controlView(s); return <Panel className="bs-office" testid="control"><p className={h.share < 1 ? 'warnline' : 'note'}>🔗 {controlLine(s)}</p><p className="note">Control is {P.captives.controlPerWp} × the Thrall masters&apos; work here (their skill, this building&apos;s effectiveness and its switched-on goods). Each thrall&apos;s Defiance grows with its level; short of Control, every thrall&apos;s Terror falls in proportion.</p></Panel>; })()}
         {name === OFFICE && <Panel className="bs-office" testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">📜 {l}</p>)}</Panel>}
       </div>
       <Panel className="bs-upgrades" testid="building-upgrades" icon="🌳" title={`${name}'s upgrades`}><UpgradeBoard s={s} cs={cs} send={send} name={name} /></Panel>{/* D-1103 point 1445 */}

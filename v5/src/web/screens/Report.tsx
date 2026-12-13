@@ -16,6 +16,8 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
+import { FACTION } from '../../engine/data/factions';
+import { factionVars } from './boardBits';
 import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
@@ -109,6 +111,28 @@ function MarketNews({ s }: { s: GameState }) {
       <span className="wr-mk-flag" aria-hidden="true">✨ New goods</span>
       {row('First time produced', '(now available in the Market)', n.made, 'market-made', talk)}
       {row('The Market now sells', null, n.opened, 'market-opened')}
+    </section>
+  );
+}
+
+/** D-1103 point 1528 (the designer: "it should be obvious when a faction gift comes. right now i dont even know when one comes"): every
+ *  faction gift this week as its own loud box at the top of the report: the faction's seal, colours and name, and each piece it sent. */
+function GiftNews({ s }: { s: GameState }) {
+  const gifts = s.report?.gifts ?? [];
+  if (!gifts.length) return null;
+  return (
+    <section className="wr-gifts" data-testid="report-gifts" aria-label="Gifts from the factions">
+      <h3 className="wr-gh">🎁 {gifts.length > 1 ? `${gifts.length} gifts arrived from the factions!` : 'A gift arrived from a faction!'}</h3>
+      {gifts.map((g, i) => { const f = FACTION[g.faction]; return (
+        <div key={i} className="wr-gift" data-testid="report-gift" data-faction={g.faction} style={f ? factionVars(f) : undefined}>
+          {f && <img className="wr-gseal" src={`img/factions/seal-${f.id}.webp`} alt="" aria-hidden="true" draggable={false} />}
+          <span className="wr-gbody">
+            <b className="wr-gfrom">A gift from {f?.name ?? g.faction}</b>
+            <span className="wr-gitems">{g.items.length ? g.items.map((x, j) => <span key={j} className="wr-gitem">{x}</span>) : <span className="wr-gitem">nothing this time</span>}</span>
+            <small className="wr-gwhere">{g.kind === 'unit' ? 'it waits on Unknowns' : g.kind === 'pull' ? 'yours now: the stores, the Inventory or Unknowns' : 'a blueprint, kept for good'}</small>
+          </span>
+        </div>
+      ); })}
     </section>
   );
 }
@@ -726,6 +750,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
           {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={<MoraleArrow now={terrorNow - terrorD} after={terrorNow} />} tipLines={['Terror', 'the thralls\' mean']} />}
         </div>
       </div>
+      <GiftNews s={s} />
       <NewUnits s={s} />
       <TrainingBox s={s} />
       <MarketNews s={s} />

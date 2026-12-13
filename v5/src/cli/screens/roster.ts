@@ -5,7 +5,7 @@ import type { GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, ATTRS, bodyShown, isBattleSkill, traitKindLabel, type SkillName } from '../../engine/data';
 import { TEMPERAMENTS, levelWords, archetypeName, archetypeShown, dispositionOf, mainSkill, originText, voiceExamples } from '../../engine/index';
 import {
-  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlView, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
+  P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlLine, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
   relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   quartersText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
   healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText, artKey, artTable,
@@ -56,7 +56,7 @@ function moraleLines(s: GameState, m: Merc): string[] {
   return [
     `  ${ms.stat} after this week, where it comes from:`,
     ...ms.rows.map(r => `    ${r.icon} ${r.label} ${sg(r.value)}${tips(r) ? ` (${tips(r)})` : ''}`),
-    ...(m.thrall ? [`    Defiance ${r1(defianceOf(m))} (by its earned Lv ${m.level}; the thralls' Defiance against the Torture Chamber's Control: ${controlView(s).text})`] : []), // D-1063
+    ...(m.thrall ? [`    Defiance ${r1(defianceOf(m))} (by its earned Lv ${m.level}; the thralls' Defiance against the Torture Chamber's Control: ${controlLine(s)})`] : []), // D-1063
     `    Total ${moraleArrowText(ms.now, ms.total)} · supports ${levelWords(ms.support)}${ms.level >= P.roster.topLevel ? ' (top level)' : ms.need == null ? ` · Lv ${ms.level + 1} out of reach` : ` · Lv ${ms.level + 1} needs ${r1(ms.need)}${ms.short > 0 ? ` (${r1(ms.short)} short)` : ' ✓'}`}`,
   ];
 }
@@ -201,7 +201,7 @@ function slotLines(s: GameState, m: Merc): string[] {
 export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
   roster: s => [
     ...s.roster.mercs.map((m, i) => mercLine(s, m, i + 1)),
-    ...(s.roster.thralls.length ? ["Thralls:", `  ${controlView(s).text}`, ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []), // D-1063
+    ...(s.roster.thralls.length ? ["Thralls:", `  ${controlLine(s)}`, ...s.roster.thralls.map((m, i) => mercLine(s, m, i + 1))] : []), // D-1063
     ...(captivesHeld(s) ? [captivesHeld(s)] : []), // D-0438: the captives held, as the GUI's Roster
     // D-1103 point 771: the Roster's Captives tab: each captive in the pens and each one waiting on the Unknowns screen
     ...((s.roster.pens ?? []).length || s.roster.met.some(m => m.captive) ? ['Captives:', ...(s.roster.pens ?? []).map(c => `  ${c.name} ${starText(unitStar(c))} · Lv ${c.level} · in the pens`), ...s.roster.met.filter(m => m.captive).map(c => `  ${c.name} ${starText(unitStar(c))} · Lv ${c.level} · waiting on the Unknowns screen (keep or sell it there)`)] : []),

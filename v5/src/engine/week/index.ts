@@ -380,6 +380,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const skillUps = reportSkillUps(s, ev.slice(ev0)); // D-0543: the skills raised this week (work, lessons, quest use, loans)
   const skillXp = reportSkillXp(s, ev.slice(ev0), skillUps); // D-1020: every skill trained this week, its source and its bar
   const blueprints = ev.slice(ev0).flatMap(e => (e.t === 'info' && e.blueprint ? [e.blueprint] : []));
+  const gifts = ev.slice(ev0).flatMap(e => (e.t === 'info' && e.gift ? [e.gift] : [])); // D-1103 point 1528
   const report: WeekReport = {
     week: s.week,
     quest: run ? { quest: run.quest.id, title: run.quest.title, outcome: run.result ?? '' } : null,
@@ -391,7 +392,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     skillUps,
     skillXp,
     rungs: ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : [])), // D-0593: the rungs paid this week, for the popup
-    ...(blueprints.length ? { blueprints } : {}), // D-1103 point 1305: the blueprints sent this week, a popup each
+    ...(blueprints.length ? { blueprints } : {}), ...(gifts.length ? { gifts } : {}), // D-1103 point 1305: the blueprints sent this week, a popup each
     ...(award ? { epithet: award.naming } : {}),
     ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report; D-1186: an epithet's one line
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name

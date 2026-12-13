@@ -99,6 +99,7 @@ export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, noQuestThisW
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield } from './base';
+export { controlAhead, controlLine, type ControlAhead } from './week/views'; // D-1103 point 1529
 export { XP_WHY, QUEST_XP_RULE, skillXpGroups, skillXpText, skillXpView, xpPct } from './week/views';
 export type { SkillXpGroup, SkillXpView } from './week/views';
 export { homecoming, homeCardText, recapText, type HomeBadge, type HomeBadgeKind, type HomeCard } from './week/homecoming'; // D-1117

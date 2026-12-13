@@ -7,7 +7,7 @@ import { EMBASSY, levelWords, stallUnlock, buildingFlows, buildingFlowsText, emb
 import { payWords } from '../../engine/contracts';
 import { BATTLE_ITEMS, BUILDINGS, COMMON_SKILLS, DREADS, JOBS, LEDGER, NEED_BUILDING, NEEDS, decorName, needName } from '../../engine/data';
 import {
-  P, SHORTAGE_RULE, slotOf, TORTURE, controlView, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
+  P, SHORTAGE_RULE, slotOf, TORTURE, controlLine, defianceOf, limitLines, manpowerView, manpowerWords, mpText, prestigeBar, placeTier, placeName, placeShut, accessLock, accessView, hasAccess, needNotes, shortAfterWork, rationItems, activeNodes, activeTier, buildCost, buildable, nodeRecipes, recipeText, costText, dreadStatus, housingCap, idleUnits, libraryOpen, needServing,
   relicLine, reliquaryE, servedItems, shortOf, effLevelText, treeOf, heldRelicLine, holderOf, relicMenuState, RELIQUARY,
   unlockedGoods, prestigeBreakdown, prestigeFormula, workDoes, standingOf, previewWeek, goodsBreakdown, goodsCardText, NEED_OF, unmetMercs, moraleBreakdown, needToggles, futureNeedItems, moraleArrowText,
   OFFICE, officeLines, PIT, penCap, pitXp, skillCapWhy, teacherSkill, trainerPlaces, trainerPlacesLocked, traineeOf, lessonScreen,
@@ -239,7 +239,7 @@ const BUILDING: Render = s => {
   if (adds.length && adds[0]!.p.to != null) out.push(`  A free worker adds: ${adds.map(({ c, p }) => `${unitName(s, (c.cmd as { unit: string }).unit)} +${r1(p.wp ?? 0)} WP a week${lvOf((c.cmd as { unit: string }).unit)} (the building's work ${r1(p.from ?? 0)} → ${r1(p.to ?? 0)}) [${c.id}]`).join(' · ')}`);
   if (!b.jobs.length) out.push('  No Job: it runs on its effectiveness alone.');
   out.push(...placeBuyLines(s, b.name, cs));
-  if (b.name === TORTURE) out.push(`  ${controlView(s).text} (Control = ${P.captives.controlPerWp} x the Thrall masters' work here; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063
+  if (b.name === TORTURE) out.push(`  ${controlLine(s)} (Control = ${P.captives.controlPerWp} x the Thrall masters' work here; a thrall's Defiance grows with its level; short, every thrall's Terror falls in proportion)`); // D-1063
   out.push(...tileLines(s, b, cs));
   const toggles = treeOf(b.name).filter(n => n.kind === 'toggle' && act[n.id]), items = toggles.filter(n => n.item), outs = toggles.filter(n => !n.item);
   if (items.length) out.push(`  Toggles: ${items.map(n => `${n.label} ${b.toggles[n.id] !== false ? 'ON' : 'off'}${n.consumes ? ` (${n.consumes.join('/')})` : ''}`).join(' · ')}`);
@@ -336,7 +336,7 @@ const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
 
 /** E-0043 r8b: where Terror comes from, and what is missing (base's dreadStatus). */
 export const terrorLine = (s: GameState): string =>
-  `  Terror (caps each thrall's level as Morale does): ${dreadStatus(s).map(d => `${d.name} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (dark)' : 'not built'}`).join(' · ')} · ${controlView(s).text}`;
+  `  Terror (caps each thrall's level as Morale does): ${dreadStatus(s).map(d => `${d.name} from the ${d.building} ${d.serving ? 'served' : d.built ? 'built, not serving (dark)' : 'not built'}`).join(' · ')} · ${controlLine(s)}`;
 
 /**
  * The shortage warning before End week (base.md Open details "Shortage"): base's needsShort, this week's baskets and rations
@@ -372,7 +372,7 @@ const needsScreen = (who: 'mercs' | 'thralls'): Render => s => {
   const head = bd(who);
   if (head) out.push(head);
   if (who === 'mercs') out.push('Needs (mercs):', ...NEEDS.map(n => '  ' + line(n)));
-  else out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${controlView(s).text}`); // D-1063
+  else out.push('Dreads (thralls):', ...DREADS.map(n => '  ' + line(n)), `  ${controlLine(s)}`); // D-1063
   // D-1103 point 1392: every item the need buildings have, on / partial / off, and what each gives this week (the units' mean)
   const tg = needToggles(s, who);
   if (tg.length) out.push(`Items (${tg.filter(r => r.state === 'on').length} on, ${tg.filter(r => r.state === 'partial').length} partial, ${tg.filter(r => r.state === 'off').length} off):`,

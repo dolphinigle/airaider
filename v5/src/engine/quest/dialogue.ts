@@ -4,12 +4,13 @@ import type { BarkOn, EncounterDialogue, GameEvent, GameState, Merc, NodeFacts, 
 import { findUnit, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
-import { attackSkill, avatarTitle, dealtThrallLine, dispositionOf, isAvatar } from '../roster';
+import { attackSkill, avatarTitle, dealtThrallLine, dispositionOf, improvisedSkill, isAvatar } from '../roster';
 import { injuryWords, prizeWords } from './foresee';
 import { momentWords } from './moments';
 import { checkChance, checkItem, checker } from './run';
 import { factionTie, questWar } from '../factions/relations';
-import { estimateQuest } from '../fight';
+import { answersWeird, estimateQuest } from '../fight';
+import { raceLabel } from '../data/content';
 
 const bareName = (name: string): string => name.replace(/^The /, '');
 
@@ -327,6 +328,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   shortage: ["We're out of it. Now what?", 'Who used the last of it?', 'Nothing left in the store.', "We can't work like this.", 'Somebody needs to buy more.'],
   runout: ["We're running low.", "That won't last much longer.", 'Better buy more soon.', 'The store looks thin.', 'We should stock up.'],
   request: ['Job done for the client.', 'They paid on time, at least.', "That's the order filled.", "Good. That one's off the list.", 'Another customer happy.'],
+  eventOver: ['Back to normal, then.', 'Well, that is over.', 'That was quite a stretch.', 'Things can settle down now.', 'Feels strange now it is done.', 'Back to the usual, I suppose.'], // D-1103 point 1527
   event: ['What a week that was.', 'Did you hear what happened?', 'Strange week, this one.', 'Well, that was something.', 'Everyone was talking about it.'],
   season: ["The season's turning.", "Weather's changing again.", 'New season already?', 'Time goes fast here.', 'Feels different out there.'],
   escaped: ['They got away.', 'Somebody left a door open.', 'Gone, just like that.', 'We should have watched closer.', 'No sign of them anywhere.', 'One less mouth to feed, I suppose.'], // D-1103 point 1394
@@ -532,6 +534,28 @@ const INTRO_RISK: readonly (readonly string[])[] = [[],
   ['Odds are one of us gets hurt.', 'Watch yourselves. This could go badly.', "I'd bet on a few bruises at least.", 'Keep the bandages close.'],
   ["We're not all walking out of this one unhurt.", 'Get the bandages ready. We will need them.', "Somebody's going down on this job. Count on it.", 'This one is going to hurt. Brace yourselves.'],
 ];
+/** D-1103 point 1531 (the designer: "non combat mercs should comment when sent on quests. should comment specially when they are on a special
+ *  quest where they get buff from their skill (eg mining mod quest for mining mercs). similarly normal mercs should comment when they go on
+ *  those weird quests"; "i mean another comment possibility"): three more openers a squad merc may say. {skill} a skill, {people} a people. */
+// the designer, 2026-12-14: "for those should say its a weird quest" (the board's Weird mod)
+const INTRO_FITS = ["A weird quest, and it wants {skill}. That's my trade.", 'Weird job. {skill} work, so leave this one to me.', 'Finally, a weird quest that wants what I do best.', 'Weird one, this. It wants {skill}, and I know {skill}.'];
+const INTRO_FITS_RACE = ['A weird quest. They asked for {people} mercs. Good thing I came.', 'Weird job: {people} mercs wanted. That means me.', 'A weird one. They want {people} mercs, and here I am.'];
+const INTRO_MISFIT = ["Weird quest. They want {skill}, and that's not how I fight.", "A weird one. It wants {skill}. I'll do what I can.", 'Weird job, and not my kind. But here I am.', "A weird quest wanting {skill}? I'll have to manage without it."];
+const INTRO_MISFIT_RACE = ["Weird quest. They wanted {people} mercs. I'm not one, but I'm here.", "A weird one: {people} mercs wanted. I'm not, but I'll pull my weight.", 'Weird job. They asked for {people} mercs and got me instead.'];
+const INTRO_NOFIGHT = ["I'm no fighter. Stay in front of me.", "I'll fight with what I know. {skill} will have to do.", 'Me, on a quest? All right. Keep close.', "I usually just do {skill}. Let's hope that's enough."];
+/** the squad's special openers: a merc that answers the quest's weird mod, one that does not, a merc with no combat skill */
+export function specialIntros(s: GameState, run: Run, key: string): SpeechLine[] {
+  const w = run.quest.faction?.weird, out: SpeechLine[] = [];
+  for (const id of run.squad) {
+    const m = findUnit(s, id);
+    if (!m) continue;
+    const fill = (l: string, skill: string): string => l.replace(/\{skill\}/g, skill).replace(/\{people\}/g, w?.kind === 'race' ? raceLabel(w.race) : '');
+    if (w && answersWeird(m, w)) out.push({ speaker: id, text: fill(hashPick(`${key}:${id}:fits`, w.kind === 'skill' ? INTRO_FITS : INTRO_FITS_RACE), w.kind === 'skill' ? w.skill : '') });
+    else if (w) out.push({ speaker: id, text: fill(hashPick(`${key}:${id}:misfit`, w.kind === 'skill' ? INTRO_MISFIT : INTRO_MISFIT_RACE), w.kind === 'skill' ? w.skill : '') });
+    if (!m.battle.length && !(w && answersWeird(m, w))) out.push({ speaker: id, text: fill(hashPick(`${key}:${id}:nofight`, INTRO_NOFIGHT), improvisedSkill(m)) });
+  }
+  return out;
+}
 export function stockIntro(s: GameState, run: Run): SpeechLine[] {
   const place = run.quest.deal?.place ?? '', key = `${s.seed}:${run.quest.id}:intro`, sq = run.squad;
   const open = INTRO_OPEN.filter(l => place || !l.includes('{place}'));
@@ -539,11 +563,14 @@ export function stockIntro(s: GameState, run: Run): SpeechLine[] {
   // point 1330: a quest taking a side in a conflict opens on it (after a faction tie); point 1329: else on a risky job, half the time
   // (hashed), the opener is about the odds of getting hurt
   const war = tied?.tie ? null : questWar(s, run.quest.faction);
-  const risk = !tied?.tie && !war && hash(`${key}:risk`) % 2 === 0 ? riskTier(s, run).tier : 0;
+  // point 1531: else, on half the runs that have one (hashed), a squad merc's special opener (fits the weird mod, does not, or is no fighter)
+  const specials = !tied?.tie && !war ? specialIntros(s, run, key) : [], special = specials.length && hash(`${key}:special`) % 2 === 0 ? specials[hash(`${key}:which`) % specials.length]! : null;
+  const risk = !tied?.tie && !war && !special && hash(`${key}:risk`) % 2 === 0 ? riskTier(s, run).tier : 0;
   const first = sq[hash(key) % sq.length] ?? '';
   const out: SpeechLine[] = tied?.tie
     ? [{ speaker: tied.id, text: hashPick(`${key}:tie`, tied.tie.kind === 'own' ? INTRO_OWN : INTRO_RIVAL).replace('{client}', bareName(tied.tie.client.name)).replace('{people}', bareName(tied.tie.people.name)) }]
     : war ? [{ speaker: first, text: hashPick(`${key}:war`, INTRO_WAR).replace('{client}', bareName(war.client.name)).replace('{foe}', bareName(war.foe.name)).replace('{war}', war.shape.toLowerCase()) }]
+    : special ? [special]
     : [{ speaker: first, text: risk ? hashPick(`${key}:riskline`, INTRO_RISK[risk]!) : hashPick(`${key}:open`, open).replace('{place}', place) }];
   if (sq.length > 1) {
     const who = sq.filter(id => id !== out[0]!.speaker)[hash(`${key}:who`) % (sq.length - 1)]!, kit = !!run.items?.[who] && hash(`${key}:kit`) % 2 === 0;

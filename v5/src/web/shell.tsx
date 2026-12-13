@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
-import { DIFFICULTIES, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { DIFFICULTIES, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { NowPlaying, SoundControl } from './sound';
@@ -220,9 +220,11 @@ function ManpowerBlock({ s, onManpower }: { s: GameState; onManpower?: () => voi
 /** D-1244 (D-1103 point 1056: "pls display control at the top bar once you start having thralls"): Control against the thralls' Defiance
  *  (D-1063), shown once the company holds a thrall; red when Control is short (every thrall's Terror falls in proportion). */
 function ControlChip({ s }: { s: GameState }) {
-  const c = controlView(s), short = c.share < 1 - 1e-9;
-  return <span data-testid="control"><Chip icon="🔗" n={`${figText(c.control)} / ${figText(c.defiance)}`} tone="terror" short={short}
-    tip={['Control / Defiance', c.text, `the ${c.masters} Thrall master${c.masters === 1 ? '' : 's'} at the Torture Chamber against the ${c.thralls} thrall${c.thralls === 1 ? '\'s' : 's\''} Defiance (it grows with their level)`, short ? "short: every thrall's Terror falls in proportion" : 'held: the thralls\' Terror counts in full']} /></span>;
+  // D-1103 point 1529 (the designer: "control and defiance should also show the next week values"): next week's pair after today's, as planned
+  const c = controlView(s), a = controlAhead(s), short = c.share < 1 - 1e-9, next = a ? `${figText(a.control)} / ${figText(a.defiance)}` : null;
+  const now = `${figText(c.control)} / ${figText(c.defiance)}`;
+  return <span data-testid="control" data-next={next ?? undefined}><Chip icon="🔗" n={next && next !== now ? `${now} → ${next}` : now} tone="terror" short={short || (!!a && a.share < 1 - 1e-9)}
+    tip={['Control / Defiance', c.text, a && `after this week: Control ${figText(a.control)} / Defiance ${figText(a.defiance)}${a.defiance > 0 ? ` (Terror at ${Math.round(a.share * 100)}%)` : ''}`, `the ${c.masters} Thrall master${c.masters === 1 ? '' : 's'} at the Torture Chamber against the ${c.thralls} thrall${c.thralls === 1 ? '\'s' : 's\''} Defiance (it grows with their level)`, short ? "short: every thrall's Terror falls in proportion" : 'held: the thralls\' Terror counts in full']} /></span>;
 }
 
 /** D-1103 point 1063 (the designer: "add a shortcut for captive list in ttop bar"): captives held / pens, shown once the Prison's pens

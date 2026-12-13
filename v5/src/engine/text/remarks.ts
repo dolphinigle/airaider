@@ -11,7 +11,7 @@ import { raceLabel } from '../data/content';
 import { answersWeird, fightMerc, matchups, placeBonus } from '../fight';
 import { RISK_AT, checkOdds, riskTier } from '../quest/dialogue';
 import { checker } from '../quest/run';
-import { archetypeName, maxHp, unitArchetypes } from '../roster';
+import { archetypeName, attackSkill, improvisedSkill, maxHp, unitArchetypes } from '../roster';
 import type { GameState, Merc, Quest, Run } from '../types';
 import { findMerc, findUnit, hash } from '../util';
 import { hashDeal } from './atoms';
@@ -67,7 +67,12 @@ export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'i
   mercs.forEach((m, pos) => {
     const f = first(m);
     for (const k of skills) if (checker(mercs, k)?.id === m.id && checkOdds(s, run, k) === 'very likely') out.push({ id: m.id, about: `a step ahead needs ${k}, and ${f} is good at it`, sure: true });
-    if (w && answersWeird(m, w)) out.push({ id: m.id, about: w.kind === 'skill' ? `the client wants the fighting done with ${w.skill}, and that is how ${f} fights` : `the client wants ${raceLabel(w.race)} mercs, and ${f} is one`, sure: true });
+    if (w && answersWeird(m, w)) out.push({ id: m.id, about: w.kind === 'skill' ? `it is a weird quest: the client wants the fighting done with ${w.skill}, and that is how ${f} fights` : `it is a weird quest: the client wants ${raceLabel(w.race)} mercs, and ${f} is one`, sure: true });
+    // D-1103 point 1531 (the designer: "non combat mercs should comment when sent on quests ... similarly normal mercs should comment when they
+    // go on those weird quests"; "i mean another comment possibility"): two more remarks a merc may make: on a weird quest it does not answer,
+    // and, a merc with no combat skill, being sent to fight at all (it improvises with a work skill)
+    else if (w) out.push({ id: m.id, about: w.kind === 'skill' ? `it is a weird quest: the client wants the fighting done with ${w.skill}, but ${f} fights with ${attackSkill(m)}` : `it is a weird quest: the client wants ${raceLabel(w.race)} mercs, and ${f} is not one`, sure: false });
+    if (!m.battle.length && !(w && answersWeird(m, w))) out.push({ id: m.id, about: `${f} is no fighter, and fights with ${improvisedSkill(m)} as best ${f} can`, sure: false });
     // D-1103 point 1311 (the designer: "faction quests can also trigger specific comments from the mercs"): the client is the merc's own
     // people, or its people's foe in a conflict running now
     const tie = factionTie(s, m, q.faction?.id);
@@ -106,7 +111,7 @@ export function questOdd(s: GameState, q: Quest, squad: readonly string[], items
   const risk = riskTier(s, { quest: q, squad: [...squad], ...(items ? { items } : {}) }).tier; // D-1103 point 1329: the injury odds, over 20 / 50 / 90%
   return [
     risk ? `the odds say ${RISK[risk]} (someone goes down in over ${Math.round(RISK_AT[risk - 1]! * 100)}% of runs)` : '',
-    w && !answered ? `the client wants it done their way: ${w.kind === 'skill' ? `a merc who fights with ${w.skill} will shine` : `${raceLabel(w.race)} mercs will shine`}, the rest will struggle` : '',
+    w && !answered ? `it is a weird quest: the client wants it done their way: ${w.kind === 'skill' ? `a merc who fights with ${w.skill} will shine` : `${raceLabel(w.race)} mercs will shine`}, the rest will struggle` : '',
     q.elite ? ODD_ELITE[q.elite] ?? '' : '',
   ].filter(Boolean);
 }
