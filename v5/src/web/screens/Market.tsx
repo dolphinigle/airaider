@@ -12,7 +12,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameState, Ticket } from '../../engine/types';
-import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor, type StallFamilyView } from '../../engine/index';
+import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, winterShut, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor, type StallFamilyView } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { IconKey, TicketStar, starNum } from '../icons';
@@ -223,7 +223,7 @@ export function Market({ s, cs, send, act }: ScreenProps) {
       {(isHalt(s) || marketClosed(s) || marketClosing(s) > 0 || s.roster.tickets.length > 0 || s.roster.met.length > 0) && <div className="mk-head">
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
-          {marketClosed(s) && <Chip icon="🚫" text="Closed" tone="bad" tip={['Market Closed', 'a condition this week: no goods to buy']} />}
+          {marketClosed(s) && <Chip icon="🚫" text={winterShut(s) ? 'Closed for winter' : 'Closed'} tone="bad" tip={winterShut(s) ? ['Closed for winter', 'the Market sells nothing in winter (the Market\'s T4 Winter Stall keeps it open at double prices)'] : ['Market Closed', 'a condition this week: no goods to buy']} />}
           {!marketClosed(s) && marketClosing(s) > 0 && <Chip icon="⚠️" text={marketClosing(s) === 1 ? 'Closes next week' : `Closes in ${marketClosing(s)} weeks`} tone="bad" tip={['Market Closed ahead', 'the paper\'s rumour: no goods to buy that week', 'stock up now']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />

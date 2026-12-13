@@ -885,3 +885,11 @@ In order:
 
 - **Sprite prompts for v6 (D-1103 point 1058, step 2).** Next: trim the sheet, splash and look prompts (E-0462 `coldread/README.md`), the spec check that drops poses naming gear in other words, the key's despill, and the look writer's cold-read list (point 1093). Artifact https://claude.ai/artifact/1rQw2qMKZG5eoLmPHWqqXM.
 - **v6 music in the vertical slice.** When the production hold and quest scenes exist, attach the [music director](../v6/apps/game/music/music_director.tscn), wire Music volume and credits, playtest room ambience, voices and combat hits ([authoring guide](../v6/tools/music/README.md)).
+
+## FT-100 — A difficulty setting that opens the Market only on some weeks or seasons
+
+**Status:** open · **Reported:** 2026-12-13
+
+The designer, verbatim: "but do put it as an avenue to explore: a certain difficulty settings will make it so market only opens on certain weeks OR certain seasons (for example, can make market close on winters)".
+
+Since D-1103 point 1497 the Market shuts every winter on every difficulty (its T4 Winter Stall keeps it open at double prices). The avenue: a difficulty step (P.difficulty) that narrows the Market further, to certain weeks (a market day every N weeks, a travelling trader as in RimWorld's caravans) or certain seasons. Needs the balance paper's stall rows read by season first (balance.md R81's open line).

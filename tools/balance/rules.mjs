@@ -316,7 +316,7 @@ export function checkRules(D, C, ops) {
     if (!near(t1, lt.goodsBy[0], 1e-6)) bad('R80', `Lv ${L}: the pull's goods by name ${r2(t1)} are not its tier-1 goods ${r2(lt.goodsBy[0])}`, 'loot.mjs K.t1');
     for (const g of Object.keys(w.ledger.pull)) if (!near(w.ledger.pull[g] - (w.ledger.stall?.[g] ?? 0), (lt.t1?.[g] ?? 0) * q.dropF)) bad('R80', `Lv ${L}: the ledger credits ${r2(w.ledger.pull[g])} ${g}`, 'the opening ledger'); }
   // R81: the markup and a Supply's pay
-  if (!eqJ(T.GOODS_MARKUP, [1.5, 2, 3, 4]) || !eqJ(D.supplyMult, T.GOODS_MARKUP.map(m => (1 + m) / 2))) bad('R81', 'the markup or a Supply\'s pay moved', 'GOODS_MARKUP');
+  if (!eqJ(T.GOODS_MARKUP, [2, 3, 4, 5]) || !eqJ(D.supplyMult, T.SUPPLY_MULT) || !eqJ(T.SUPPLY_MULT, [1.25, 1.5, 2, 2.5])) bad('R81', 'the markup or a Supply\'s pay moved', 'GOODS_MARKUP'); // D-1103 point 1497
   // R82: the blocking prices
   if (W('base.tile.goldBase') !== 10 || W('base.tile.goldStep') !== 1 || !eqJ(W('base.slotCopyTiers'), [1, 1, 1, 2, 2, 3, 3, 4, 4])) bad('R82', 'a tile is not 10 + 1 a tile, or the slot copies are not T1 T1 T1 T2 T2 T3 T3 T4 T4', 'TILE_STEP_GOLD');
   // D-1100 point 21 (the rule after R83, "R84"): goods of tier T once the source's level is in tier T - 1

@@ -78,7 +78,7 @@ export function writes(D, C) {
     { path: 'quest.mult', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.mult])), cite: `${doc('quests')}: the difficulty's multiplier`, from: A },
     { path: 'quest.pack', value: Object.fromEntries(Object.entries(T.QUEST).map(([d, q]) => [d, q.pack])), cite: `${doc('quests')}: the balanced pack's item tiers`, from: A },
     { path: 'quest.itemWp', value: T.ITEM_WP, cite: `${doc('items')}: a battle item's goods in a merc's WP by tier, before the Arsenal's discount`, from: A },
-    { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025, D-1085: the Market's goods markup by tier`, from: A },
+    { path: 'quest.goodsMarkup', value: T.GOODS_MARKUP, cite: `D-1025, D-1085, D-1103 point 1497: the Market's goods markup by tier`, from: A },
     { path: 'quest.squadManpower', value: T.SQUAD_MANPOWER, cite: `${doc('key-table')}: the easy squad is 2 for good once the company's manpower in use reaches this (SQUAD_MANPOWER, D-1103 point 925; medium and harder ask 3, D-1105)` },
     // D-1103 point 1164: the office's second offer is its own upgrade (Second Offer, special, tier 2; the engine's boardSize adds it), so the
     // tier's base offers are OFFERS less the offer upgrades open by then, read from the content (was OFFERS whole: it wrote 2 from T2)
@@ -123,7 +123,7 @@ export function writes(D, C) {
     { path: 'threats.raidFromHeld', value: D.events.raidFromHeld, cite: `${doc('events')}: R114, the Prestige held on the table at Lv 6, the T1 peak (D-1103 point 637, D-1153)` },
     { path: 'threats.raidTake', value: T.RAID_TAKE, cite: `the designer's target (D-1103 point 638, D-1153): "losing a raid should be 2x its pay"` },
     { path: 'events.dreadFogRewards', value: D.events.dreadFogRewards, cite: `${doc('events')}: R117, rewards +(1 / dreadFogHp - 1): half HP is x 2 the threat (R101: HP x damage), so x 2 the pay a budget keeps the share (D-1129)` },
-    { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply pays halfway between a good's value and its stall price, (1 + the goods markup) / 2 by the good's tier (D-1085)`, from: A },
+    { path: 'contracts.supplyMult', value: D.supplyMult, cite: `${doc('office')}: a Supply's pay by the good's tier, pinned at 1.25 / 1.5 / 2 / 2.5 (D-1085's halfway to the old stall; D-1103 point 1497)`, from: A },
   ];
   return ops;
 }

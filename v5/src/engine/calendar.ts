@@ -58,7 +58,10 @@ export const haltsGood = (s: Pick<GameState, 'calendar' | 'week'>, building: str
   isHalt(s) && P.calendar.haltBuildings.includes(building) && FOOD_GOODS.has(good);
 
 /** D-0426: the Market's price factor for a good this week (food dearer in a halt week). */
-export const marketMult = (s: Pick<GameState, 'calendar' | 'week'>, good: string): number => (isHalt(s) && FOOD_GOODS.has(good) ? P.calendar.winterFoodMult : 1);
+/** A good's winter price factor: in a halt week the stall sells only with the Market's Winter Stall, at its mult on everything (D-1103 point
+ *  1497); before the winter shut (P.calendar.marketShut off) it was food x winterFoodMult (D-0426). */
+export const marketMult = (s: Pick<GameState, 'calendar' | 'week'>, good: string): number =>
+  (!isHalt(s) ? 1 : P.calendar.marketShut ? P.calendar.winterStall.mult : FOOD_GOODS.has(good) ? P.calendar.winterFoodMult : 1);
 
 export interface CalendarView {
   year: number; weekInYear: number; yearWeeks: number;

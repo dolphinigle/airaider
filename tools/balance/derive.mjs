@@ -1463,7 +1463,7 @@ function deriveOnce(C) {
   pr.waitMax = [1, 2, 3, 4].map(t => Math.max(0, ...[...D.walk, ...D.walks[2], ...D.walks[3], ...D.walks[4]].filter(w => tierOf(w.L) === t).map(w => w.wait / pr.purchase[t - 1]))); // the most purchases waiting on Prestige in a tier
 
   // ---------------------------------------------------------- 11. the Contracts Office, from the peg (pinned at each tier's middle level)
-  D.supplyMult = T.GOODS_MARKUP.map(m => (1 + m) / 2); // D-1085: halfway between a good's value and its stall price, by the good's tier
+  D.supplyMult = [...T.SUPPLY_MULT]; // D-1103 point 1497: pinned (D-1085's halfway between value and the old 1.5 / 2 / 3 / 4 stall)
   D.office = D.mid.map((r, i) => {
     const S = r.side / T.OFFERS[i], bundle = S / (D.supplyMult[i] - 1); // a good of the office's own tier
     return { tier: i + 1, L: r.L, side: r.side, offers: T.OFFERS[i], S, supplyWp: [r1(bundle * (1 - T.SUPPLY_SPREAD)), r1(bundle * (1 + T.SUPPLY_SPREAD))], loanFeeMult: r2((r.p + S) / r.base), buyerMult: r2(1 + S / D.priceWp[i]), targetEff: r3(r.eff) }; // D-1103 point 1014: no officeW (the office has no toggles)

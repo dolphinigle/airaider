@@ -229,13 +229,15 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   WP_TO_GOLD: 10,
 
   // ---- the Contracts Office (Claude's)
-  // SUPPLY_MULT (1.5) deleted, D-1085: a Supply pays halfway between a good's value and its stall price, (1 + GOODS_MARKUP) / 2 by the good's
-  // tier (Claude's rule: at T1's 1.5x markup a 1.5x Supply bought at the stall and sold at no loss), derive.mjs D.supplyMult
+  // D-1103 point 1497: a Supply's pay by the good's tier, pinned (the designer, on the markup's rise: Supply pay "Keep it"); it was derived
+  // as (1 + GOODS_MARKUP) / 2 (D-1085: halfway between a good's value and its stall price) from the old 1.5 / 2 / 3 / 4 markup
+  SUPPLY_MULT: [1.25, 1.5, 2, 2.5],
   OFFERS: [1, 2, 2, 2], SUPPLY_SPREAD: 1 / 3, // D-1103 point 1120: offers a week by tier (1, 2 from the office's tier 2; was 1 / 2 / 3 / 5): standing 5 weeks, each filled place refilled next week; a Supply bundle is the derived size x (1 -/+ the spread)
 
   // ---- the Market (designer, D-1025)
-  // D-1085, the designer: "fix market markup: T1 goods markup should be 1.5, T2 2x, T3 3x T4 4x." (was 2 / 3 / 4 / 5, D-1025)
-  GOODS_MARKUP: [1.5, 2, 3, 4],
+  // D-1103 point 1497, the designer (2026-12-13): "i think market should just be standardized: 2x 3x 4x 5x. and it should close on winters."
+  // (the Market made the game too easy: "this is like as if in rimworld you can just buy food whenever you need it"); was 1.5 / 2 / 3 / 4 (D-1085)
+  GOODS_MARKUP: [2, 3, 4, 5],
   // E-0382 step 4, round 2: QUEST_MATERIAL_CAP, QUEST_DISCOUNT (D-1088) and MATERIAL_WEEKS (D-1056) retired: the drop slots are gone (D-1097, D-1098)
 
   // ---- the Prestige ladder (designer: an outside bonus, "rewarded every few weeks")

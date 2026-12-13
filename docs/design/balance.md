@@ -725,9 +725,9 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Check:** `R80` (each written recipe's inputs at their values plus its work make its good's value a unit, within the rounding, and its work is positive: every recipe equally effective, no bonus; the loot model's goods by name sum to its tier-1 goods, kept apart, and the ledger credits that split at the drops' keep).
 - **Status:** holds (D-1103 point 977, E-0447; the paper's places, R10): at Lv 21 with every toggle on (R125: the production buildings' own and the Prestige buildings') every production building sits inside its band (17 places in all, R10), with jewelry at the Atelier, glassware at the Workshop, bombs and dye at the Alchemy Lab, rugs at the Atelier and lotions at the Apothecary (the goods block). The goods need exactly the producers and the squad's working share of each row (no bonus); Hard's 95% draw (point 975) is the cushion. E-0383, D-1139: the ledger credits the pull's ration goods and T1 materials as themselves (`K.t1` in `loot.mjs`, every tier-1 good by name); every one of the 113 goods valued by the rule (`data/balance.json`).
 
-**R81. The Market's goods markup is 1.5 / 2 / 3 / 4× by tier;** a Supply pays halfway to the stall, (1 + the markup) / 2 (Claude's rule, D-1085).
-- Designer: "fix market markup: T1 goods markup should be 1.5, T2 2x, T3 3x T4 4x." (D-1085).
-- **Reads:** `GOODS_MARKUP`; the office block.
+**R81. The Market's goods markup is 2 / 3 / 4 / 5× by tier, and the Market shuts in winter;** a Supply pays 1.25 / 1.5 / 2 / 2.5× by the good's tier (pinned: D-1085's halfway to the old stall).
+- Designer (D-1103 point 1497, 2026-12-13): "there is this core game issue right now where market makes the game too easy by allowing you to buy the rss you need all year round ... this is like as if in rimworld you can just buy food whenever you need it." / "i think market should just be standardized: 2x 3x 4x 5x. and it should close on winters." / Supply pay: "Keep it". Was 1.5 / 2 / 3 / 4 (D-1085).
+- **Reads:** `GOODS_MARKUP`, `SUPPLY_MULT`; the office block. **Open (balancer):** the paper's stall buys still run all year; the winter shut moves those buys into the autumn stock (balancer-todo).
 - **Check:** `R81`.
 - **Status:** holds.
 
@@ -2143,9 +2143,10 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `GOODS_SHARE` | 0.333 |
 | `UNLIMITED_COUNT` | 3 |
 | `WP_TO_GOLD` | 10 |
+| `SUPPLY_MULT` | [1.25, 1.5, 2, 2.5] |
 | `OFFERS` | [1, 2, 2, 2] |
 | `SUPPLY_SPREAD` | 0.333 |
-| `GOODS_MARKUP` | [1.5, 2, 3, 4] |
+| `GOODS_MARKUP` | [2, 3, 4, 5] |
 | `RUNG_WEEKS` | 3 |
 | `INN_IR_TOP` | 4.5 |
 | `COIN_SHARE` | {easy:0.7, medium:0.6, hard:0.5, nightmare:0.4} |

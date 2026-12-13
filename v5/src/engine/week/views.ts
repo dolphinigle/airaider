@@ -834,7 +834,7 @@ export function workDoes(s: GameState, name: string): string[] | null {
   // family's tier its own upgrade
   const fams = stallFamilies(s), open = fams.filter(f => f.open), shut = fams.filter(f => !f.open);
   return [
-    `Goods only, in any amount, at ${P.quest.goodsMarkup.map(x => `${x}x`).join(' / ')} their value by tier (food x${P.calendar.winterFoodMult} in winter). Each upgrade opens a family's goods of its tier.`,
+    `Goods only, in any amount, at ${P.quest.goodsMarkup.map(x => `${x}x`).join(' / ')} their value by tier (${P.calendar.marketShut ? `closed in winter; its T4 ${P.calendar.winterStall.label} sells then at x${P.calendar.winterStall.mult}` : `food x${P.calendar.winterFoodMult} in winter`}). Each upgrade opens a family's goods of its tier.`,
     `Open: ${open.map(f => `${f.family} T${f.tier}`).join(', ') || 'nothing (build the Market)'}.`,
     ...(shut.length ? [`Locked: ${shut.map(f => `${f.family} T${f.tier}`).join(', ')} (each opens with its own stall upgrade on the Market's research).`] : []),
   ];

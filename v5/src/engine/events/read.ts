@@ -11,6 +11,8 @@
 import { P } from '../params';
 import type { Condition, GameState, PastEvent, Quest } from '../types';
 import { isHalt, nextHalt } from '../calendar';
+import { activeNodes } from '../base/rules';
+import { WINTER_NODE } from '../base/tree';
 import { locationAt, type Location } from '../data/locations';
 import { FACTION } from '../data/factions';
 import { relationsOf, shapeName, KIND_DEALS } from '../factions/relations';
@@ -96,12 +98,19 @@ export function drainMult(s: GameState, need: string): number {
 }
 /** D-0406, D-1126: this need is met free this week (every item ON, no stock drawn). */
 export const needFree = (s: GameState, need: string): boolean => of(s, 'free').some(c => c.effect.need === need);
-/** D-1126 (point 478, was Washed-Out Road): the Market is closed this week: no stall, nothing to buy (sales of relics and Unknowns still go through). */
-export const marketClosed = (s: GameState): boolean => of(s, 'marketClosed').length > 0;
+/** D-1103 point 1497: the Market's Winter Stall stands (it sells in a halt week, at P.calendar.winterStall.mult). */
+export const winterStall = (s: GameState): boolean => { const b = s.base.buildings.Market; return !!b && !!activeNodes(s, b)[WINTER_NODE]; };
+/** D-1103 point 1497 (the designer: "it should close on winters"): the Market shuts in a halt (winter) week, unless its Winter Stall stands. */
+export const winterShut = (s: GameState, week = s.week): boolean => P.calendar.marketShut && isHalt(s, week) && !winterStall(s);
+/** D-1126 (point 478, was Washed-Out Road): the Market is closed this week: no stall, nothing to buy (sales of relics and Unknowns still go
+ *  through); point 1497: and in winter. */
+export const marketClosed = (s: GameState): boolean => of(s, 'marketClosed').length > 0 || winterShut(s);
 /** D-1103 point 1287 (the designer: "market closed event should ALWAYS have advance warning"): the weeks until the next rumoured Market
  *  Closed (1: next week), 0 when none is coming; the Market's screens show it beside the paper's Coming up. */
 export const marketClosing = (s: GameState): number => {
   const ins = (s.events?.ahead ?? []).filter(p => p.week > s.week && rumoured(p, s.week) && EVENT_BY_ID[p.id]?.condition?.effect.kind === 'marketClosed').map(p => p.week - s.week);
+  // point 1497: the winter shut, known from the calendar, said P.calendar.marketShutWarn weeks ahead
+  for (let k = 1; k <= P.calendar.marketShutWarn; k++) if (!winterShut(s) && winterShut(s, s.week + k)) { ins.push(k); break; }
   return ins.length ? Math.min(...ins) : 0;
 };
 

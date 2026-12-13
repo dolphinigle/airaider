@@ -218,6 +218,9 @@ function buildTree(name: string): NodeDef[] {
   // D-0790: the decay research, one repeatable node at the building's last tier
   // D-1103 point 1240: the Torture Chamber's Iron Locks, a T3 special: the escapes come further apart (events/director.ts escapeGapNow)
   if (name === P.threats.escapeLock.building) { const t = P.threats.escapeLock.tier; out.push({ id: ESCAPE_NODE, label: P.threats.escapeLock.label, kind: 'special', tier: t, parent: tierParent(t), max: 1 }); }
+  // D-1103 point 1497 (the designer: "add a T4 upgrade for market that makes it open on winter but everything is 2x more expensive"): the
+  // Market's one upgrade beside its tier steps (point 1294's "no upgrades except for direct tier upgrades" amended)
+  if (name === MARKET && P.calendar.marketShut) { const w = P.calendar.winterStall; out.push({ id: WINTER_NODE, label: w.label, kind: 'special', tier: w.tier, parent: tierParent(w.tier), max: 1 }); }
   if (name === P.base.decaySlow.building) out.push({ id: DECAY_NODE, label: P.base.decaySlow.label, kind: 'special', tier: 4, parent: 't4', max: P.base.decaySlow.levels, copyTiers: [4] });
   // D-1023: the supplies upgrade of tier 3 / 4 lets the building's switched-on goods be raised to that tier's step (their -/+ bars)
   for (let t = 3; t <= 4; t++) if (out.some(n => n.kind === 'toggle' && !n.item && n.tier < t)) out.push({ id: TOGGLE_LIFT(t), label: SUPPLIES_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
@@ -274,6 +277,7 @@ export const OWN_NAME = (t: number): string => `${['', 'Fine own', 'Lavish own']
 /** D-0790: the decay research node's id (in P.base.decaySlow.building's tree). */
 export const DECAY_NODE = 'special:decay';
 export const ESCAPE_NODE = 'special:locks'; // D-1103 point 1240
+export const WINTER_NODE = 'special:winter'; // D-1103 point 1497: the Market's Winter Stall
 export const nodeDef = (building: string, id: string): NodeDef | undefined => treeOf(building).find(n => n.id === id);
 
 /** D-0809 point 3: how far copy `copies` (0-based) of a room or cell node stands past the top tier's cap (0 within it; 1 the first past it). */

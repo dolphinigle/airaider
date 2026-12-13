@@ -7,7 +7,8 @@ import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, week
 import { makeBuilding, runHomeWork } from '../src/engine/base';
 import { applyRosterCommand, hungerStatus, hungerWeek, isAvatar, leavingMercs, rosterChoices, wage } from '../src/engine/roster';
 import { traitMoraleOf } from '../src/engine/base/week';
-import { stallCost, stallUnit } from '../src/engine/base';
+import { WINTER_NODE, buyWhy, stallCost, stallUnit } from '../src/engine/base';
+import { marketClosing, winterStall } from '../src/engine/events/read';
 import type { FedShares } from '../src/engine/base';
 import { fit } from '../src/engine/events/director';
 import { EVENT_BY_ID } from '../src/engine/events/data';
@@ -77,15 +78,23 @@ describe('D-0426: the calendar', () => {
     expect(made(9).vegetables ?? 0).toBe(0);
     expect(made(9).meal ?? 0).toBe(made(8).meal ?? 0); // a recipe from stock is no gathering
   });
-  it('the Market sells food at ×winterFoodMult in a winter week, other goods at their price', () => {
+  it('D-1103 point 1497: the Market shuts in a winter week, warned ahead; its T4 Winter Stall keeps it open at ×mult on every good', () => {
     const s = newGame({ seed: 2 });
     s.base.buildings.Market = makeBuilding('Market');
-    const price = (week: number, good: string): number => stallCost({ ...JSON.parse(JSON.stringify(s)), week }, good, 5); // D-1138: any amount; five units
-    const unit = (week: number, good: string): number => stallUnit({ ...JSON.parse(JSON.stringify(s)), week }, good);
-    expect(unit(9, 'vegetables')).toBeCloseTo(unit(8, 'vegetables') * P.calendar.winterFoodMult, 9);
-    // the price rounds once, on the winter unit (D-1103 point 977: five 0.379 WP units no longer price to a whole gold, so doubling the rounded price is off by one)
-    expect(price(9, 'vegetables')).toBe(Math.round(5 * unit(8, 'vegetables') * P.calendar.winterFoodMult));
-    expect(price(9, 'wood')).toBe(price(8, 'wood'));
+    const at = (week: number): GameState => ({ ...JSON.parse(JSON.stringify(s)), week });
+    const price = (week: number, good: string): number => stallCost(at(week), good, 5); // D-1138: any amount; five units
+    const unit = (week: number, good: string): number => stallUnit(at(week), good);
+    expect(isHalt(at(9))).toBe(true);
+    expect(buyWhy(at(9), 'vegetables', 1)).toBe('the Market is closed this week');
+    expect(buyWhy(at(8), 'vegetables', 1)).toBeNull();
+    expect(marketClosing(at(8))).toBe(1); // the calendar says it ahead (P.calendar.marketShutWarn)
+    expect(marketClosing(at(6))).toBe(3); expect(marketClosing(at(5))).toBe(0); // said from three weeks ahead
+    // the Winter Stall: open in winter, every good at the mult (food no extra)
+    s.base.buildings.Market!.tier = 4; s.base.buildings.Market!.nodes = { ...s.base.buildings.Market!.nodes, t2: 1, t3: 1, t4: 1, [WINTER_NODE]: 1 };
+    expect(winterStall(at(9))).toBe(true);
+    expect(buyWhy(at(9), 'vegetables', 1)).toBeNull();
+    for (const g of ['vegetables', 'wood']) expect(unit(9, g)).toBeCloseTo(unit(8, g) * P.calendar.winterStall.mult, 9);
+    expect(price(9, 'wood')).toBe(Math.round(5 * unit(8, 'wood') * P.calendar.winterStall.mult)); // the price rounds once, on the winter unit
   });
   it('events: in winter no output event lands on a halt building (no double halt); elsewhere and in autumn it may', () => {
     const s = newGame({ seed: 1 });

@@ -27,8 +27,9 @@ describe('D-1103 point 1294: the stall opens by the Market\'s tier and by what t
     expect(stallGoods(s)).toContain('wood');
     expect(stallFamilies(s).filter(f => f.open).every(f => f.tier === 1)).toBe(true);
   });
-  it('the Market\'s tree is its tier steps only: no stall upgrade, no T5, no gold levels', () => {
-    expect(treeOf('Market').map(n => n.kind)).toEqual(['tier', 'tier', 'tier']);
+  it('the Market\'s tree is its tier steps and the T4 Winter Stall (D-1103 point 1497): no stall upgrade, no T5, no gold levels', () => {
+    expect(treeOf('Market').map(n => [n.kind, n.tier])).toEqual([['tier', 2], ['tier', 3], ['tier', 4], ['special', 4]]);
+    expect(treeOf('Market')[3]!.label).toBe('Winter Stall');
   });
   it('a good sells from the week after it is first made; a higher tier\'s good only once the Market reaches its tier', () => {
     const s = market(), g = plainT1();

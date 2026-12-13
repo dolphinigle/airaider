@@ -478,7 +478,12 @@ export const P = {
     ],
     haltBuildings: ['Farm'], // D-0426; D-1103 point 1097 ("winter should only block farm food"): in a halt week the Farm makes none of its food goods (stock.ts's Food group); its other goods (flax), the Pasture, the Hunter's Lodge and the Kitchen's cooking from stock go on
     forecastWeeks: 4,        // D-0426 ("forecast from about week 5"): the top bar names the coming halt this many weeks ahead
-    winterFoodMult: 2,       // D-0426: the Market's food goods cost this many times their price in a halt week
+    winterFoodMult: 2,       // D-0426: the Market's food goods cost this many times their price in a halt week (moot since point 1497: the Market shuts in a halt week)
+    marketShut: true,        // D-1103 point 1497 (the designer: "it should close on winters", then "no i think you should implement closing market on winters"): the Market sells nothing in a halt (winter) week
+    marketShutWarn: 3,       // ... and says it shuts this many weeks ahead (Claude's: a season's length, so the autumn is the stocking season)
+    // D-1103 point 1497 (the designer: "add a T4 upgrade for market that makes it open on winter but everything is 2x more expensive"):
+    // the Market's T4 special; bought, the stall sells in a halt week at mult x every price (no extra food x2 on top)
+    winterStall: { label: 'Winter Stall', tier: 4, mult: 2 },
   },
 
   // ------------------------------------------------------------ Prestige and research (prestige.md, D-0292, D-0307; balance.md "Prestige")
@@ -923,7 +928,7 @@ innRows: [
     // full work, the skill rolled from its lowest star up as any skill lean); D-1068: the Captive Market's the same on its captives. The race
     // and gender leans are the Kin notices' (roster's KIN_STRENGTHS: 80 / 95 / 99%, P.tickets.strength)
     innSeekStrength: 'probably' as 'guaranteed' | 'likely' | 'probably' | 'maybe',
-    goodsMarkup: [1.5, 2, 3, 4] as number[], // D-1025, D-1085: the Market's goods markup by tier; was [2, 3, 4, 5]
+    goodsMarkup: [2, 3, 4, 5] as number[], // D-1025, D-1085, D-1103 point 1497 (the designer: "i think market should just be standardized: 2x 3x 4x 5x. and it should close on winters."); was [1.5, 2, 3, 4]
     // D-1103 point 1294: the goods the Market sells from the start, before the company makes them (the designer: "only water and vegetables
     // (because they cause mercs to leave if unfulfilled), and wood (partly because building materila)"; "which ones unlcok from start will be
     // depending on the scenario btw": a scenario sets its own); point 1357: hides ("hides should be a buyable good from start too since its
