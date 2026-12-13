@@ -13,7 +13,7 @@ import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, has
 import { jobsOf, materialUnits, nodeEffs, placeTier, prestigeCovers, prestigeShare } from '../base/rules';
 import { OWN_NODE, goodValue, inputUnits, isPrestigeBuilding, itemPoints, needItems, treeOf } from '../base/tree';
 import { uniqueBonus } from '../base/bonus';
-import { buildingTicketOdds, ticketIrs, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
+import { bestOfOdds, ticketRolls, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
 import { askTop, hallPay, payRule } from '../contracts';
@@ -817,14 +817,14 @@ export function workDoes(s: GameState, name: string): string[] | null {
     `No job. Built, it opens the Relic menu and the orbs. Its Effectiveness multiplies every held relic's mods: now ×${Math.round(reliquaryE(s) * 100) / 100} (+${Math.round(P.base.tierStepMod * 100)}% a tier step).`,
     `The hunt: pick a relic and a skill mod; it spends reroll orbs on that relic until the mod lands at the relic's star or more.`,
   ];
-  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1095, D-1099 points 13 to 15: a free ticket a staffed week; its staff's work x its Effectiveness raises the ticket's rarity
-    const kind = name === 'Inn' ? 'recruit' : 'captive', irs = ticketIrs(projectedState(s), name) /* D-1175: this week's plan, not last week's resolved work; D-1103 point 1251: one a worker */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
+  if (name === 'Inn' || name === CAPTIVE_MARKET) { // D-1103 point 1499: one ticket a staffed week, the best of N rolls, N = the staff's work x the Effectiveness over a Lv 1 merc's
+    const n = ticketRolls(projectedState(s), name) /* D-1175: this week's plan */, star = (k: number): string => `${Math.floor(k)}${k % 1 ? '½' : ''}★`;
     const pcx = (x: number): string => `${x >= 0.01 ? Math.round(x * 1000) / 10 : Math.round(x * 10000) / 100}%`;
     const job = name === 'Inn' ? 'Recruiter' : 'Trafficker';
     return [
-      name === 'Inn' ? `One recruit Unknown comes each week for each ${job} at work, free. Each ${job}'s own work times the Inn's Effectiveness raises the rarity of its Unknown: the star, never the count.`
-        : `One captive Unknown comes each week for each ${job} at work (once the pens stand), free. Each ${job}'s own work times its Effectiveness raises the rarity of its Unknown, never the count. Built, captives sell here for half their worth.`,
-      ...(irs.length ? irs.map((ir, i) => `${irs.length > 1 ? `${job} ${i + 1}: rarity` : 'Rarity'} +${pc0(ir)} this week, as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${buildingTicketOdds(kind, ir).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(' · ')}.`)
+      name === 'Inn' ? `One recruit Unknown a staffed week, free. Its star is the best of as many rolls as the ${job}s' work times the Inn's Effectiveness (a Lv 1 ${job}: one roll): more and better ${job}s, a rarer Unknown.`
+        : `One captive Unknown a staffed week (once the pens stand), free: the best of as many rolls as the ${job}s' work times its Effectiveness. Built, captives sell here for half their worth.`,
+      ...(n > 0 ? [`${Math.round(n * 10) / 10} rolls this week, as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${bestOfOdds(n).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(', ')}.`]
         : [`No ${job} at work this week: no Unknown.`]),
       ...looksLines(s, name),
     ];

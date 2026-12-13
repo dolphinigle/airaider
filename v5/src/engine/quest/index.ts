@@ -11,7 +11,7 @@ import { P } from '../params';
 import type { Choice, GameEvent, GameState, QuestCommand, QuestState } from '../types';
 import { allUnits, err, findUnit, idNum, tally } from '../util';
 import { power, restOfRun } from '../fight';
-import { dealtStar, downText, laidUp, captiveMarketTickets, ticketIrs, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
+import { dealtStar, downText, laidUp, captiveMarketTickets, lookFor, effLevelText, innSeek, innTicket, ticketShown, maxHp, pensOpen, newTicket, prepareUnit, sellables, sellThing } from '../roster';
 import { CAPTIVE_MARKET, awayCost, buildingOutput, buyGoods, buyWhy, resting, stallCost, stallGoods, stallUnit, workBlock, workFits } from '../base';
 import { starText } from '../text';
 import { isLoaned } from '../contracts/read';
@@ -234,9 +234,10 @@ export function nextWeekQuest(s: GameState, ev: GameEvent[]): void {
   ev.push({ t: 'board', text: `Week ${s.week}: ${s.quest.board.length} quests on the board.` });
   // D-1095: a staffed Inn (output last week) gives a recruit ticket; its Effectiveness raises the ticket's rarity (D-1099 point 5), never the count
   // D-1103 point 1251: one for each Recruiter at work (the T3 second place), each at the rarity its own work raises
+  // D-1103 point 1499: at most one a week, the best of the Inn's rolls (its staff's work x its Effectiveness)
   if (buildingOutput(s, 'Inn') > 0) {
-    for (const ir of ticketIrs(s, 'Inn')) for (let i = 0; i < P.quest.innRecruits; i++) {
-      const t = innTicket(s, ir), seek = innSeek(s); // D-0939: the notices' leans on every recruit, free
+    {
+      const t = innTicket(s), seek = innSeek(s); // D-0939: the notices' leans on every recruit, free
       s.roster.tickets.push(t);
       prepareUnit(s, t); // D-0721 part 3: the recruit rolled now (at the End week click when the week is prepared), its AI calls asked
       tally(s, 'unknown');

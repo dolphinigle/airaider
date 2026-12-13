@@ -4,6 +4,8 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+- **The Inn and the Captive Market (D-1103 point 1499):** one ticket a week, the best of N rolls (P.roster.ticketOne), unlimited workers. The paper's ticketIrPerWp (INN_IR_TOP) and R63's recruit and captive counts are stale: re-derive the recruit and captive inflow per week from one ticket at its best-of-N star.
+
 - **The Market's new markup and its winter shut (D-1103 point 1497):** GOODS_MARKUP is 2 / 3 / 4 / 5 (the designer's), so `--check`'s R47 now says the T1 walkthrough ends at −385 gold and T2 waits on gold at Lv 11. Re-derive the walkthrough's stall buys at the new markup, and read them by season: nothing sells in the halt weeks without the T4 Winter Stall (×2), so the autumn stocks the winter.
 
 ### BT-028 — The star cap's XP cut is gentler: skills climb further past their star (designer, 2026-12-12)

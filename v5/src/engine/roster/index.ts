@@ -807,12 +807,19 @@ export function buildingTicketOdds(kind: TicketKind, ir: number, given?: number[
   odds.forEach((p, tier) => { if (p > 0) { const st = starAt(tier); out.set(st, (out.get(st) ?? 0) + p); } });
   return [...out.entries()].sort((a, b) => a[0] - b[0]);
 }
-/** The mean star of those odds (the Research screen's key number for the Inn and the Captive Market). */
-export const meanTicketStar = (kind: TicketKind, ir: number): number => buildingTicketOdds(kind, ir).reduce((a, [st, p]) => a + st * p, 0);
+/** D-1103 point 1499: the best of n rolls of P.roster.ticketOne, as [star, chance] (closed form: P(best <= a star) = P(one roll <= it)^n;
+ *  n under 1 counts as 1, so a lone Lv 1 worker gets one plain roll). No rng. */
+export function bestOfOdds(n: number): [number, number][] {
+  const one = P.roster.ticketOne, tot = one.reduce((a, x) => a + x[1], 0), k = Math.max(1, n);
+  let cum = 0, prev = 0;
+  return one.map(([st, p]) => { cum += p / tot; const at = Math.pow(Math.min(1, cum), k), q = at - prev; prev = at; return [st, q] as [number, number]; });
+}
+/** The mean star of a building's ticket at n rolls (the Research screen's key number for the Inn and the Captive Market). */
+export const meanTicketStar = (_kind: TicketKind, n: number): number => bestOfOdds(n).reduce((a, [st, p]) => a + st * p, 0);
 /** D-1101 point 3: a ticket star drawn (one s.rng draw) at given rarity odds (an event's: its tier's top board difficulty). */
 export const drawStarAtOdds = (s: GameState, kind: 'recruit' | 'captive', odds: number[]): number => weighted(s.rng, buildingTicketOdds(kind, 0, odds), x => x[1])[0];
-/** A building's ticket star drawn (one s.rng draw) at its Effectiveness. */
-export const drawTicketStar = (s: GameState, kind: TicketKind, ir: number): number => weighted(s.rng, buildingTicketOdds(kind, ir), x => x[1])[0];
+/** D-1103 point 1499: a building's ticket star, the best of n rolls (one s.rng draw on the closed-form odds). */
+export const drawTicketStar = (s: GameState, _kind: TicketKind, n: number): number => weighted(s.rng, bestOfOdds(n), x => x[1])[0];
 /** D-1099 points 13 to 15: a building's ticket's increased rarity (0.5 = +50%) = P.roster.ticketIrPerWp x its staff's work before
  *  Effectiveness (the workers' W summed, the building's base WP) x its whole Effectiveness (D-1101 point 6: E, 1 at 100%; was its bonus E - 1,
  *  so an unimproved Inn gave +0%; the Prestige-short dimming in). */
@@ -820,6 +827,13 @@ export const ticketIr = (s: GameState, building: string): number => {
   if (!s.base.buildings[building]) return 0;
   const w = s.base.wp[building] ?? buildingWp(s, building);
   return P.roster.ticketIrPerWp * Math.max(0, w.wp); // the staff's base WP x the whole E, the Prestige-short dimming in (w.eff = E x its efficiency)
+};
+/** D-1103 point 1499: a building's rolls this week: its staff's work (base WP x its whole Effectiveness, the Prestige-short dimming in) over a
+ *  Lv 1 merc's WP; 0 with no building. Last week's resolved work, else the staff as planned. */
+export const ticketRolls = (s: GameState, building: string): number => {
+  if (!s.base.buildings[building]) return 0;
+  const w = s.base.wp[building] ?? buildingWp(s, building);
+  return Math.max(0, w.wp) / (P.roster.mercWp[1] ?? 1);
 };
 /**
  * D-1103 point 1251 (the designer: "inn should have a T3 upgrade that adds another worker slot -- it works in a special way: instead of
@@ -931,8 +945,8 @@ export const innLooks = (s: GameState): string[] => looksLines(s, 'Inn');
  * lean at that star making it that star (as a loot ticket, Claude's), the notices' leans on top (the Kin notice's are newTicket's, D-1068).
  * Made at the End week click on the prepared week (D-0721), so its leans are fixed there.
  */
-export function innTicket(s: GameState, ir = ticketIr(s, 'Inn')): Ticket { // point 1251: one a Recruiter, at its own rarity (ticketIrs)
-  const star = drawTicketStar(s, 'recruit', ir);
+export function innTicket(s: GameState, n = ticketRolls(s, 'Inn')): Ticket { // point 1499: one a week, the best of its rolls
+  const star = drawTicketStar(s, 'recruit', n);
   return newTicket(s, 'recruit', star, 1, 'inn', innLeans(s, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false);
 }
 /** D-1068: the Captive Market stands: it opens selling captives. */
@@ -942,13 +956,13 @@ export const captiveMarketOpen = (s: GameState): boolean => !!s.base.buildings[C
  * Captive Market's captive ticket, as the Inn's recruit (its Effectiveness the increased rarity), its Wanted notice's lean; only once the
  * pens stand (a captive needs a pen). The buy step is gone. null when it gives none.
  */
-export function captiveMarketTicket(s: GameState, ir = ticketIr(s, CAPTIVE_MARKET)): Ticket | null {
+export function captiveMarketTicket(s: GameState, n = ticketRolls(s, CAPTIVE_MARKET)): Ticket | null {
   if (buildingOutput(s, CAPTIVE_MARKET) <= 0 || !pensOpen(s)) return null;
-  const star = drawTicketStar(s, 'captive', ir);
+  const star = drawTicketStar(s, 'captive', n);
   return newTicket(s, 'captive', star, 1, 'captiveMarket', seekLeans(s, CAPTIVE_MARKET, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false);
 }
-/** Point 1251: the Captive Market's tickets this week, one a Trafficker at work, each at its own rarity (none before the pens). */
-export const captiveMarketTickets = (s: GameState): Ticket[] => (pensOpen(s) ? ticketIrs(s, CAPTIVE_MARKET).map(ir => captiveMarketTicket(s, ir)).filter((x): x is Ticket => !!x) : []);
+/** D-1103 point 1499: the Captive Market's ticket this week, at most one, the best of its rolls (none before the pens). */
+export const captiveMarketTickets = (s: GameState): Ticket[] => { const t = pensOpen(s) ? captiveMarketTicket(s) : null; return t ? [t] : []; };
 /** A star row's mean quality star (rowStar's draw read as its expectation, no rng): the Research screen's Inn and Market key number. */
 export function rowMeanStar(steps: number, rows: number[][] = P.quest.innRows): number {
   const row = starRow(steps, rows);

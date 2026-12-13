@@ -27,7 +27,7 @@ import { buildingKey, costView, levelGate, needScore, pitXp, previewMorale, pres
 import { OFFICE, officeText } from '../contracts/index';
 import { lessonFor } from '../base/training';
 import { awayNow, trainerOutput, trainersOf } from '../base/training';
-import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryE, ticketIrs, timesText } from '../roster/index';
+import { INN_SEEK_NODE, KIN_BUILDINGS, KIN_STRENGTHS, meanTicketStar, reliquaryE, ticketRolls, timesText } from '../roster/index';
 import { stallFamilies } from '../base/stall';
 import { liftLevel, MARKET } from '../base/tree';
 import { choices, step } from '../index';
@@ -96,15 +96,15 @@ export function keyInfo(name: string): KeyInfo {
 /** The word a percentage on this building is "of": its need ("+25% Food effectiveness"), "Prestige", or "output" (wp.ts ofWord). */
 const multWord = ofWord;
 
-/** D-1103 point 1251: the mean star over this week's tickets (one a worker; 1 with none, as before). */
-const meanStars = (kind: 'recruit' | 'captive', irs: number[]): number => (irs.length ? irs.reduce((a, ir) => a + meanTicketStar(kind, ir), 0) / irs.length : meanTicketStar(kind, 0));
+/** D-1103 point 1499: the mean star of this week's one ticket, the best of the building's rolls. */
+const meanStars = (kind: 'recruit' | 'captive', n: number): number => meanTicketStar(kind, n);
 /** A Quests building's key number this week as planned (the projection's output, read by the engine's own rules). */
 function serviceValue(s: GameState, name: string): number {
   const p = projectedState(s);
   switch (name) {
     case 'War Room': return Math.round(buildingEff(p, 'War Room') * 100);
-    case 'Inn': return r1(meanStars('recruit', ticketIrs(p, 'Inn'))); // D-1099 point 5: the ticket's mean star at its Effectiveness
-    case 'Captive Market': return r1(meanStars('captive', ticketIrs(p, 'Captive Market')));
+    case 'Inn': return r1(meanStars('recruit', ticketRolls(p, 'Inn'))); // D-1103 point 1499: the ticket's mean star, the best of its rolls
+    case 'Captive Market': return r1(meanStars('captive', ticketRolls(p, 'Captive Market')));
     case RELIQUARY: return Math.round((reliquaryE(p) - 1) * 100); // D-1236: staffless; its Effectiveness (1 + a tier step's) on every held relic's mods
     case 'Market': return stallFamilies(p).filter(f => f.open).reduce((a, f) => a + f.goods.length, 0); // D-1138: the goods kinds the stall sells
     case 'Training Ground': {

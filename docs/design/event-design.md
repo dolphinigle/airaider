@@ -4,7 +4,7 @@ The design of every event: what writes its words, how one is valued against the 
 
 ## The rulings (D-1261)
 
-- **Text:** the engine sets each event's facts (its triggers, effect chips and cast); the AI re-titles and re-flavors each event to fit its cast and moment (D-1103 point 1484, the designer: "just rmb AI will re-title and re-flavor the events as apporpriate"), steered by written pools ([samples.md](samples.md)). An event's written title and line are its seed and its AI-off text.
+- **Text:** the engine sets each event's facts (its triggers, effect chips and cast); the AI re-titles and re-flavors each event to fit its cast and moment (D-1103 point 1484, the designer: "just rmb AI will re-title and re-flavor the events as apporpriate"), steered by written pools ([samples.md](samples.md)). Each event carries (point 1500) a **generic description** the AI is given ("winter fun, everyone gains Morale") and **four offline titles and lines, one for each of its four pictures**, each a different take; with the AI off the shown picture's text shows.
 - **No choices.** Events never offer choices.
 - **Unit events, a new class:** very flexible, one unit or several, each with a rarity and an effect. The moment of the week goes; unit events take its job. Life events such as weddings, and faction conflicts, are events.
 - **About one a week:** an event on 96% of weeks from week 10, common ones often, rare ones rarely.

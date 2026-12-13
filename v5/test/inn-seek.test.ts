@@ -33,14 +33,14 @@ function recruit(s: GameState, seed: number) {
 }
 
 describe('D-1175: the Inn card reads the rarity from this week\'s plan', () => {
-  it('a Recruiter put on this week shows its rarity at once (last week\'s resolved work was empty)', () => {
+  it('a Recruiter put on this week shows its rolls at once (last week\'s resolved work was empty; D-1103 point 1499)', () => {
     const s = inn(false);
     s.base.wp = { ...s.base.wp, Inn: { base: 0, eff: 1, wp: 0, work: 0, parts: [] } as never }; // last week: nobody there
     const m = s.roster.mercs[0]!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== m.id);
     s.base.buildings.Inn!.jobs[0]!.workers = [m.id];
-    const line = workDoes(s, 'Inn')!.find(l => l.startsWith('Rarity'))!;
-    expect(line).toMatch(/^Rarity \+[1-9]\d*% this week/);
+    const line = workDoes(s, 'Inn')!.find(l => / rolls this week/.test(l))!;
+    expect(line).toMatch(/^[1-9][\d.]* rolls this week, as planned/);
   });
 });
 

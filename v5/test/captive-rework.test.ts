@@ -197,7 +197,7 @@ describe('the Inn\'s and the Captive Market\'s ticket by rarity (D-1095, D-1099 
       const o = buildingTicketOdds(kind, 0);
       expect(o.reduce((a, [, p]) => a + p, 0)).toBeCloseTo(1, 9);
       expect(o[0]![0]).toBe(1);
-      expect(meanTicketStar(kind, 1)).toBeGreaterThan(meanTicketStar(kind, 0));
+      expect(meanTicketStar(kind, 2)).toBeGreaterThan(meanTicketStar(kind, 1)); // D-1103 point 1499: the best of more rolls
     }
     // D-1103 point 1115: the captive row sits where the recruit row does (both 1★ at Common+): the same star odds
     expect(buildingTicketOdds('captive', 0)[0]![1]).toBeCloseTo(buildingTicketOdds('recruit', 0)[0]![1], 9);

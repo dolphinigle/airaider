@@ -33,7 +33,7 @@ describe('D-1068: the Captive Market', () => {
     expect(RESEARCH_NODES[CAPTIVE_MARKET]!.parents).toEqual(['Prison']);
     expect(buildTier(CAPTIVE_MARKET)).toBe(1); // D-1170 (D-1103 point 678): the captive buildings open at T1 (was 2)
     expect(buildCost(CAPTIVE_MARKET).gold).toBe(P.base.cost.half![0]![1]); // D-1165: a build is TX, here T1
-    expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Trafficker', skill: 'Leadership', max: 2, who: 'merc', kind: 'worker' }]);
+    expect(JOBS[CAPTIVE_MARKET]).toMatchObject([{ name: 'Trafficker', skill: 'Leadership', max: null, who: 'merc', kind: 'worker' }] /* D-1103 point 1499: unlimited */);
     const ids = treeOf(CAPTIVE_MARKET).map(n => n.id);
     for (const id of [INN_SEEK_NODE, KIN_NODE, 'special:Sharp notice', 'special:Exact notice']) expect(ids).toContain(id);
     expect(nodeCost(CAPTIVE_MARKET, treeOf(CAPTIVE_MARKET).find(n => n.id === KIN_NODE)!, 0).prestige).toBe(0);
@@ -63,16 +63,11 @@ describe('D-1068: the Captive Market', () => {
     expect((s.quest as unknown as Record<string, unknown>).captiveSale).toBeUndefined();
   });
 
-  it('D-1099 point 5: its Effectiveness is the ticket\'s increased rarity on the loot odds (the captive row: 1★ at Common+, 5★ from Legendary+, D-1103 point 1115), never more tickets', () => {
-    const mean = (ir: number): number => buildingTicketOdds('captive', ir).reduce((a, [st, p]) => a + st * p, 0);
-    const odds = buildingTicketOdds('captive', 0);
-    expect(odds.reduce((a, [, p]) => a + p, 0)).toBeCloseTo(1, 9);
-    expect(odds[0]![0]).toBe(1);
-    expect(odds.at(-1)![0]).toBeLessThanOrEqual(5);
-    expect(mean(2.5)).toBeGreaterThan(mean(0) + 0.05);
-    expect(meanTicketStar('captive', 1)).toBeCloseTo(mean(1), 9);
-    // D-1103 point 1115: the captive row sits where the recruit row does: the same mean star
-    expect(meanTicketStar('recruit', 0)).toBeCloseTo(meanTicketStar('captive', 0), 9);
+  it('D-1103 point 1499: its work makes the ticket the best of more rolls (the same odds as the Inn\'s), never more tickets', () => {
+    expect(meanTicketStar('captive', 8)).toBeGreaterThan(meanTicketStar('captive', 1) + 0.5);
+    expect(meanTicketStar('recruit', 8)).toBeCloseTo(meanTicketStar('captive', 8), 9);
+    // events still read a ticket's star off given loot odds (D-1101 point 3)
+    expect(buildingTicketOdds('captive', 0).reduce((a, [, p]) => a + p, 0)).toBeCloseTo(1, 9);
   });
 
   it('its Wanted notice leans its captives to the named skill; its Kin notice leans its own captives, or every captive Unknown', () => {

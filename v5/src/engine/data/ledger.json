@@ -6668,8 +6668,8 @@
     {
      "name": "Trafficker",
      "skill": "Leadership; mercs only",
-     "slots": 2,
-     "note": "slot 2 at T3"
+     "slots": null,
+     "note": "unlimited: their work sums into one ticket, the best of as many rolls"
     }
    ],
    "base": {
@@ -6880,13 +6880,13 @@
     {
      "name": "Recruiter",
      "skill": "Leadership; mercs only",
-     "slots": 2,
-     "note": "slot 2 at T3"
+     "slots": null,
+     "note": "unlimited: their work sums into one ticket, the best of as many rolls"
     }
    ],
    "base": {
     "goods": [],
-    "text": "a recruit Unknown a week for each Recruiter at work"
+    "text": "a recruit Unknown a week, the best of as many rolls as the Recruiters' work"
    },
    "opens": null,
    "upgrades": [
