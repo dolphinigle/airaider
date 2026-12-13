@@ -270,6 +270,7 @@ Rules:
 - **A world event's GPT banner at medium with a finished hold room as the style reference costs $0.016 and kept 7 of 8 on the first draw by a Haiku read; a small prop the event hinges on (a last medicine bottle) must be written big to read at card size** (E-0514)
 - **Six writers a family at a time, each starting from the rough list's events of its families with a written brief and a rule checker, wrote 2,159 event concepts with 43% marked variations and no rule breaks the checker finds** (E-0516)
 - **Event pictures through the Codex CLI's image tool on the ChatGPT plan read as good as the API's gpt-image at medium (blind Haiku: 7.8 / 8.1 / 8.0 against 7.8 / 8.2 / 8.0, fit / style / overall), 1536x1024 from a "wide landscape" prompt, about 55 s each, free but under a hidden cap** (E-0517)
+- **Event pictures: a short natural scene as the prompt, a dealt Unit Art Roster actor for the cast only, faces and body language over hand-work, few people in a clean frame, and richness from the place and the finish make the designer's best pictures; field-dump prompts, dealt framings, flat light, forced busy or quiet scenes and actors for every figure each made them worse** (E-0516)
 
 ## Doesn't work
 

@@ -76,6 +76,21 @@ Each event has four pictures; the cast's genders pick which one shows (point 150
 3. **Check:** `python3 check_takes.py` (0 problems; the smile share; what changed from the deal).
 4. **Show:** `python3 build12.py BASE.html OUT.html takes/<file>.jsonl`.
 
+## Picture principles (what the sample rounds taught; points 1505-1512)
+
+The designer judged five rounds of sample pictures (tab 12; E-0517's ten were the first bar). What makes a good event picture:
+
+1. **A short, natural scene is the prompt** (point 1509: "i think you overspecify the gears etc"). 50-90 words of prose, never a list of every figure's fields; the dealt fields only plan the variety and check it.
+2. **The cast gets a dealt actor; everyone else is loose** (points 1508, 1512: "for the ones with two casts, the detailed one looks best. but dont make the instructions TOO detailed"). {A} and {B} are drawn from the Unit Art Roster, named in the scene by two or three key details; onlookers are a people and a gender in a few words.
+3. **Faces and body language, not hand-work** (point 1512: "the onion cutting part is bad, but them talking in close up is good"). Two people talking, arguing, comforting, close up; a reaction; a gesture. A fiddly task with the hands is never the focus.
+4. **Few people, clean frame** (point 1512). At most three people in the main action, all fully in the frame; nothing piled in the foreground; a crowd only when the moment is one.
+5. **Rich means the place and the finish, not the headcount** (point 1512: "rich scene != lots of people", "its like high quality i guess?", "you can have high qulaity image with just 2 ppl"). Texture, depth, light, weather, atmosphere; a polished, high-quality illustration.
+6. **Busy only when the moment is** (point 1511: "it doesnt have to be busy all the time"). A quiet moment is a quiet picture.
+7. **Varied, not samey** (point 1505: "not all smiling"). Expressions from each figure's personality and the moment, smiles about 10-20%; four different moments and places an event; the peoples varied, orc women seldom (point 1494).
+8. **The tone line** (point 1507): slice = ordinary people, everyday moment; middle = hot people, ordinary moment, a little skin; hot = hot people, hot moment, varied looks (not all shirtless).
+9. **The beastfolk** (point 1509): wolfkin and cat-folk men are furry anthros, dragonkin men scaled dragon anthros; their women human with ears and a tail, or horns.
+10. **Don't over-constrain** (rounds 1, 3, 4): dealt framings, flat light, forced quiet asides, forced busy scenes and dealt actors for everyone each made the pictures worse. Add a rule only when a picture shows the need.
+
 ## Step 3: derive (to build)
 
 From each concept and its takes, the derive pass writes:

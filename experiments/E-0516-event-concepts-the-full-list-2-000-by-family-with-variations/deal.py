@@ -71,14 +71,19 @@ for e in ev:
         figs = []
         if a: figs.append(figure(r, '{A}', a, hot))
         if b: figs.append(figure(r, '{B}', b, hot))
-        n_other = 1 if k != 'group' else 3
+        n_other = 1 if k != 'group' else 2
         for j in range(n_other): figs.append(figure(r, 'other' if k != 'group' else f'figure {j+1}', o, hot))
         takes.append({'take': i + 1, 'genders': label, 'beat': beats[i], 'framing': frames[i], 'light': lights[i], 'figures': figs})
+    # point 1512 (the designer: "for the ones with two casts, the detailed one looks best. but dont make the instructions TOO detailed."):
+    # only the cast ({A}, {B}) gets an actor; every other figure is loose, a people and a gender, a few words in the scene
     ra = random.Random(int(hashlib.md5((e['id'] + 'actor').encode()).hexdigest()[:12], 16)); th = thrall_roles(e.get('cast', ''))
     for t in takes:
         for f in t['figures']:
-            f['actor'] = actor(ra, f['people'], f['gender'], e['picture'], f['role'] in th)
-            f['body'] = f['actor'].get('body', f['body']).capitalize(); f['archetype'] = f['actor'].get('archetype_family', f['archetype'])
+            if f['role'] in ('{A}', '{B}'):
+                f['actor'] = actor(ra, f['people'], f['gender'], e['picture'], f['role'] in th)
+                f['body'] = f['actor'].get('body', f['body']).capitalize(); f['archetype'] = f['actor'].get('archetype_family', f['archetype'])
+            else:
+                for k in ('body', 'archetype'): f.pop(k, None)
     out.append({'concept': {x: e[x] for x in ('id', 'family', 'star', 'side', 'title', 'triggers', 'cast', 'effects', 'moment', 'picture')}, 'deal': takes})
 os.makedirs('chunks', exist_ok=True)
 N = 18; size = -(-len(out) // N)

@@ -13,12 +13,12 @@ apporpriate. and most improtantly: VARIETY"; "also do vary the races involved in
 ## Your input
 Your chunk file (named in your task) holds one line per event: `concept` (its facts and its moment, written already) and `deal`: its four
 takes, each already dealt a **genders** line (who is a man or a woman), a **beat** (which part of the moment it shows), a **framing**, a
-**light**, and its **figures**. Each figure has a role ({A}, {B}, "other" or "figure N"), a gender, a **people** (one of the nine:
-northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc) and an **actor**: a whole character row from the
-game's Unit Art Roster (point 1508: "for the actors / archetypes etc i want u to make it like that table"), a merc design (its name, look,
-skin, body, fur, archetype family, personality, clothing and colours, its clothing fitting the picture's tone) or, for a thrall or captive,
-a thrall design (its rags, restraints, keepsake and job piece). The table was built to the game's quotas and art rules, so the actors are
-already varied: keep them.
+**light**, and its **figures**. Each figure has a role ({A}, {B}, "other" or "figure N"), a gender and a **people** (one of the nine:
+northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc). **The cast ({A}, {B}) also has an actor**: a
+character row from the game's Unit Art Roster (point 1508), a merc design (look, skin, body, fur, archetype, personality, clothing in
+the picture's tone) or, for a thrall or captive, a thrall design (rags, restraints, keepsake). Every other figure is loose: describe it in
+a few words of your own (point 1512: "for the ones with two casts, the detailed one looks best. but dont make the instructions TOO
+detailed").
 
 ## What you write, for each take
 - **Keep every dealt value** (gender, people, actor, beat, framing, light). The actor's look, body, fur and colours stay as written; its
@@ -41,11 +41,18 @@ already varied: keep them.
 - **pose** for each figure: a body action, varied (crouching, mid-swing, slumped on a bench, pointing, hauling, arms crossed, turning away).
 - **place**: the spot in the scene this take shows; each of the four takes a different spot (the yard by the well, the kitchen doorway,
   the wall walk, the river bank...), all fitting the concept.
+- **What reads well** (point 1512, the designer: "the onion cutting part is bad, but them talking in close up is good"): the main action
+  is people, their faces and body language: two people talking, arguing, laughing, comforting, close up; a reaction; a gesture. A fiddly
+  task with the hands (chopping, sewing, writing, tying, working a tool) is never the focus; it may sit in the background. Keep it clean:
+  at most three people in the main action, all fully in the frame, nothing piled in the foreground; a crowd only when the moment is one.
+- **Rich through the place, not through people** (the designer: "RICH scene is good, but rich scene != lots of people"): every scene
+  has texture, depth and atmosphere (the light and weather, steam or smoke, things on the shelves and walls, a view through a door or
+  window, an animal, the season showing), with the people few, large and clear.
 - **picture**: **the picture's prompt scene**, 50-90 words of natural prose, as a picture prompt that works (E-0517's, which the designer
   liked better than a long list: "its noticably less good than the codex one. i think you overspecify the gears etc?"). Weave in the
   place, the time and light, and for each figure: man or woman, its people as seen (cat ears and a tail, wolf ears, pointed elf ears,
-  small horns and scales, green orc skin, or the human's look), one or two details of its actor's look (hair, build), what it wears in
-  a few plain words, its expression and what it is doing. **Leave out** gear lists, colour names beyond one or two, body-type words
+  small horns and scales, green orc skin, or the human's look), for the cast two or three key details from its actor (hair, build, fur, an outfit in a phrase; never the whole row), for anyone else a few
+  words, then each one's expression and what it is doing. **Leave out** gear lists, colour names beyond one or two, body-type words
   ("bara", "musclegut"), camera jargon beyond a few words, and anything the picture does not need. End with "Only men.", "Only women." or
   "Men and women.". Two that worked:
   "Morning in a mercenary fort's brewery, sunlight slanting through steam: a broad, bearded southern man brewer with dark brown skin and
