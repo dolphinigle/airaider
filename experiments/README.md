@@ -402,4 +402,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0521](E-0521-preserve-peixiu-ye-current-mining-art/) | Preserve Peixiu Ye current mining art | playtest | done | Preserved Peixiu’s exact miner set as another shared option and retained the concept for future inspiration. | 2026-12-14 |
 | [E-0522](E-0522-preserve-caelis-moonspire-current-alchemy-art/) | Preserve Caelis Moonspire current alchemy art | playtest | done | Preserved Caelis’s exact alchemist set as another shared option and retained its concept for future inspiration. | 2026-12-14 |
 | [E-0523](E-0523-preserve-naelira-dawnpetal-current-artistry-art/) | Preserve Naelira Dawnpetal current artistry art | playtest | done | Preserved Naelira’s exact painter set as a compatible shared option and retained the concept for future inspiration. | 2026-12-14 |
+| [E-0524](E-0524-replace-journey-to-ascend-in-the-autumn-hold-playlist/) | Replace Journey To Ascend in the autumn hold playlist | playtest | running |  | 2026-12-14 |
 <!-- index:end -->

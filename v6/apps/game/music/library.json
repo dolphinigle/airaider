@@ -1862,16 +1862,16 @@
       "source_sha256": "827d23f3aeb68845003de58d2f6f31dfc7f86ea7d5ffe9e096f78a01d520bd11"
     },
     {
-      "id": "journey-to-ascend",
-      "title": "Journey To Ascend",
-      "artist": "Kevin MacLeod (incompetech.com)",
+      "id": "quest-one-bard-band",
+      "title": "One Bard Band",
+      "artist": "Alexander Nakarada",
       "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2200001",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Journey%20To%20Ascend.mp3",
+      "source": "https://creatorchords.com/music/one-bard-band/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/One_Bard_Band.mp3",
+      "source_sha256": "6f88ba13d4d060bf7b0c0e79be9b293c1e0efd5fe19387a28055ce682712efe1",
       "seasons": [
         "autumn"
-      ],
-      "source_sha256": "a889390acd76f310beec7ed952886012baca24478c15de63cbe2027d50217799"
+      ]
     },
     {
       "id": "hold-peritune-windmill-village",
@@ -6707,7 +6707,10 @@
         "license": "CC BY 4.0",
         "source": "https://creatorchords.com/music/one-bard-band/",
         "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/One_Bard_Band.mp3",
-        "source_sha256": "6f88ba13d4d060bf7b0c0e79be9b293c1e0efd5fe19387a28055ce682712efe1"
+        "source_sha256": "6f88ba13d4d060bf7b0c0e79be9b293c1e0efd5fe19387a28055ce682712efe1",
+        "seasons": [
+          "autumn"
+        ]
       },
       "battle": {
         "id": "quest-peritune-taishoroman-battle",
