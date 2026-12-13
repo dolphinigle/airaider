@@ -148,7 +148,7 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 20 | **An Unknown** (recruit, captive, relic) at star s | its loot value (R67, R86: the hardest open difficulty's odds) | the events block has it | today's free-ticket rows |
 | 22 | **A lootbox** at star s | its rung worth ÷ 10 (1★ 9 g … 5★ 2942 g) | — | the box rungs |
 | 23 | **A recruit joins** (Refugees) | the recruit ticket's value at easy's odds × count | the events block prices Refugees | |
-| 24 | **Favour ±f** with a faction | **no method**: a point of favour has no WP. The paper prices only a faction's deals a week (1.27 / 3.42 / 13.2 WP at Lv 11 / 16 / 21, R106) | flag | |
+| 24 | **Favour ±f** with a faction (the designer: "and negative/positive faction as possible reward", point 1488) | **no method yet, Claude to propose**: a point of favour has no WP. The paper prices only a faction's deals a week (1.27 / 3.42 / 13.2 WP at Lv 11 / 16 / 21, R106) | flag | |
 | 28 | **Upkeep or wages ±x%** | 0 on the table (the table ignores wages) | flag | the gold is real in play |
 | 31 | **Theft of stock** (x% of one good) | −x × the good's stock × its value | — | a stock row: the walkthrough's piles |
 | 32 | **Theft of gold** | −gold ÷ 10 | — | must keep D-0406's "never more than the player can act on" |
@@ -224,7 +224,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Gold** | rich, broke |
 | **Calendar** | the season, winter, spring, the new year, a holiday (A Holy Day today) |
 | **Region and world** | the base's biome; a region's danger or boon |
-| **Factions** | a faction's favour, a standing, in debt, at war or in a pact (six relation shapes) |
+| **Factions** | a faction's favour with the company, a standing, in debt; two factions' relation, each of the six shapes (War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance); a unit whose people's faction is in one (point 1488, the designer: "btw also add faction relationship as possible trigger too") |
 | **Captives and thralls** | held, how many, a conversion running, an escape |
 | **Chains** | an earlier event remembered in the chronicle (a feud that grows, a couple who marry) |
 
