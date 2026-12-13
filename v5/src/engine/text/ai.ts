@@ -28,7 +28,7 @@ import type {
   AbilityMod, AiRequest, BarkOn, ChatLine, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
-import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
+import { ART_PENDING, artKey, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
 import { blurb, tiesAmong } from '../relations';
@@ -751,6 +751,9 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
     const work = (ok.work as SkillName[] | undefined) ?? m.deal.picked.work, battle = (ok.battle as BattleSkill[] | undefined) ?? m.deal.picked.battle;
     if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
     m.job = bestSkill(m); // D-1211: the work pose's trade follows the picks that landed, then stays fixed
+    // D-1103 point 1495 (the designer: "sometimes thrall image is wrong? eg i just got a nature catkin but hes the mine wielding thrall
+    // image?"): a captive's picture was fixed as it was made (D-0911), before its picks landed; it follows the skills it ends with
+    if (m.art && (m.captive || m.thrall)) { const k = artKey({ ...m, art: undefined }); if (k) m.art = k; }
   }
   if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
   // D-1103 point 1041: the flavor of each own good that stands (the picks may have been kept from before the call)

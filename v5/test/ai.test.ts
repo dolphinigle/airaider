@@ -20,7 +20,7 @@ import { abilitiesRequest, checkReply } from '../src/engine/text';
 import { ELEMENT_STYLE, FOE_ABILITIES, LEDGER, isPassive, quartersPool, typeLabel } from '../src/engine/data';
 /** a legal mod pick from an offer: the plain mods first, then one passive and one Element (D-0294, D-1109) */
 const legal = (offer: string[], take: number): string[] => [...offer.filter(o => !o.startsWith('to ') && !isPassive(o)), ...offer.filter(isPassive).slice(0, 1), ...offer.filter(o => o.startsWith('to ')).slice(0, 1)].slice(0, take);
-import { bestSkill, improvisedSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
+import { artKey, bestSkill, improvisedSkill, newMerc, prepareUnit, rollBattleSkill, styleOf, styleTrait } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { questDrops } from '../src/engine/quest/board';
 
@@ -207,6 +207,16 @@ describe('the field checks (ui-ai.md checklist 17)', () => {
     expect(land({}).roster.mercs[1]!.quartersWhy).toBeUndefined();
   });
 
+  it('D-1103 point 1495: a captive hidden in its ticket takes its picks, and its picture follows the skills it ends with', () => {
+    for (const seed of [3, 5, 8, 13]) {
+      const s = hide(newGame({ seed }), { id: 'tc', kind: 'captive', star: 3, level: 1, leans: [], text: 'Stranger ★★★ (captive): x', from: 'inn', week: 1 });
+      const req = aiRequests(s).find(r => r.kind === 'recruit' && !r.fixed && r.ref === s.roster.hidden!.tc!.id);
+      if (!req || req.kind !== 'recruit') continue;
+      const out = fakeOut(promptFor(req).schema as Sc, '', true) as Record<string, unknown>;
+      const m = step(s, { t: 'aiText', id: req.id, out }).state.roster.hidden!.tc!;
+      expect(m.art).toBe(artKey({ ...m, art: undefined }));
+    }
+  });
   it('D-0466, D-0472 item 3: the AI\'s other picks never move a lean\'s battle skill: it keeps its skill and its fighting state', () => {
     let hits = 0;
     for (let seed = 1; seed <= 12; seed++) {
