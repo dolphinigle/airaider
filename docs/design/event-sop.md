@@ -89,6 +89,7 @@ From each concept and its takes, the derive pass writes:
 - **Fallback:** the OpenAI API, gpt-image at medium only, the Batch API for a full set (about $70 for 8,636).
 - **No vision check on the full set** (the designer: "no need for a separate vision check on those images"); a sample's read goes to Haiku only.
 - **Size:** 1536x1024; the prompt says "wide landscape (3:2)" (Codex has no size setting).
+- **The prompt** (point 1509): the frame line, the take's scene (50-90 words of natural prose, written by the takes' writer from the deal; never a list of every figure's fields: "i think you overspecify the gears etc"), the beastfolk rule (wolfkin and cat-folk men furry anthros, dragonkin men scaled dragon anthros, their women human with ears or horns), the people line by tone, the style line and the style reference picture.
 
 ## Adding one new event idea later
 

@@ -27,8 +27,12 @@ already varied: keep them.
   `wears` (a short phrase from the actor's clothing, or its rags for a thrall). Change one only when the concept fixes it: a
   trigger or the cast names that unit's people, body or personality ("the orc", "a Hunk", "a Shy thrall": use that), or the light cannot
   happen there (indoors: show the dealt weather through a window or door; a winter event keeps snow, cold light or dusk, never summer sun).
-  Wolfkin and catfolk are humans with wolf or cat ears and a tail (never furry women; furry men only as kemono); dragonkin have horns and
-  some scales; elves pointed ears; orcs green skin and tusks; the four human peoples by their looks.
+  **The beastfolk, by the art rules (E-0208 point 6; the designer: "the earlier one often draw men with ears instead of furry men"):** a
+  wolfkin man is a furry wolf anthro (a wolf's head and muzzle, fur over his whole body, built and standing like a man); a catfolk man a
+  furry cat anthro (unless his actor's furry is "ears"); a dragonkin man a scaled dragon anthro (a dragon's head with horns, scales all
+  over). Women are never furry: a wolfkin or catfolk woman is a human woman with wolf or cat ears and a tail, a dragonkin woman a human
+  woman with horns and a few scales. Never write a wolfkin or catfolk man as "a man with wolf ears". Elves have pointed ears; orcs green
+  skin and tusks; the four human peoples by their looks.
 - **expression** for each figure: specific and visible, coming from its actor's personality and archetype, the moment and the beat: "jaw set, eyes narrowed",
   "mouth open mid-shout", "biting her lip, looking away", "deadpan, one eyebrow up", "eyes shut, dead tired", "wide-eyed, startled",
   "smug half-lidded look", "tearful but holding it in", "scowling at the floor", "awed, mouth slightly open". **Smiles are rare, not banned:** at most
@@ -37,7 +41,21 @@ already varied: keep them.
 - **pose** for each figure: a body action, varied (crouching, mid-swing, slumped on a bench, pointing, hauling, arms crossed, turning away).
 - **place**: the spot in the scene this take shows; each of the four takes a different spot (the yard by the well, the kitchen doorway,
   the wall walk, the river bank...), all fitting the concept.
-- **picture**: 1-2 plain sentences of what the picture shows: who (by role and people) does what, where, in that light and framing.
+- **picture**: **the picture's prompt scene**, 50-90 words of natural prose, as a picture prompt that works (E-0517's, which the designer
+  liked better than a long list: "its noticably less good than the codex one. i think you overspecify the gears etc?"). Weave in the
+  place, the time and light, and for each figure: man or woman, its people as seen (cat ears and a tail, wolf ears, pointed elf ears,
+  small horns and scales, green orc skin, or the human's look), one or two details of its actor's look (hair, build), what it wears in
+  a few plain words, its expression and what it is doing. **Leave out** gear lists, colour names beyond one or two, body-type words
+  ("bara", "musclegut"), camera jargon beyond a few words, and anything the picture does not need. End with "Only men.", "Only women." or
+  "Men and women.". Two that worked:
+  "Morning in a mercenary fort's brewery, sunlight slanting through steam: a broad, bearded southern man brewer with dark brown skin and
+  rolled sleeves proudly holds up a clay crock of bubbling yeast like a pet and talks to it; behind him a row of big oak vats foams over
+  happily; two other men brewers, a man with grey wolf ears and a wolf tail and a slim elf man with long pale hair, taste from ladles and
+  grin. Only men."
+  "Evening in a mercenary fort's stone bathhouse full of steam: a hot spring has burst up through the floor and fills the big stone pool
+  with steaming water; beautiful women mercenaries relax in it up to their shoulders, laughing, hair pinned up: a sleek elf woman, a
+  curvy southern woman with dark skin, a woman with grey wolf ears; one sits on the rim wrapped in a towel, dipping her legs; lanterns
+  glow through the steam. Only women."
   The four takes must read as four different pictures, not one scene with the genders swapped.
 - Extra people: the dealt "other" figure is an onlooker you may use or drop; a group take may add a background crowd.
 - **Thralls and captives**: worn rags, a keepsake, a job piece; restraints only iron, rope or hide (never "leather"); never the sexualised
