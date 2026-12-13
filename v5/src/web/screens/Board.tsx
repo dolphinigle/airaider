@@ -451,11 +451,11 @@ function SquadSlot({ s, q, i, cs, send, goes, buy }: { s: GameState; q: Quest; i
     <span className="qb-slot">
       {i === 0 && <span className="qb-front" {...tip(['Front', 'takes the hits'])}>🛡</span>}
       {m ? <Slot state="filled" size="md" drop={at} unit={m.id} label={m.name} tip={[m.name, where, x ? 'click: take out · drag: move' : null]} testid="squad-slot"
-          lit={st?.lit} dim={st?.dim} over={st?.over} held={mine} onPointerDown={d.grab(m.id, 'squad')} onClick={click}>
+          lit={st?.lit} dim={st?.dim} held={mine} onPointerDown={d.grab(m.id, 'squad')} onClick={click}>
           <PortraitCard m={m} size="md" name={false} bars={{ hp: { hp: m.hp, max: maxHp(m) } }} />
         </Slot>
         : <Slot state="empty" size="md" drop={at} label={`Empty: ${where}`} tip={['Empty', 'click a card in the tray, or drag one here']} testid="squad-slot"
-          lit={st?.lit} dim={st?.dim} over={st?.over} onClick={click} />}
+          lit={st?.lit} dim={st?.dim} onClick={click} />}
       {m && place ? <span className="qb-place" data-testid="squad-place"><Chip size="sm" icon="⚔" delta={place}
         tip={['Place', `${place > 0 ? '+' : '−'}${Math.abs(place)}% damage ${i === 0 ? 'at the front' : `at position ${i + 1}`}`, `${attackOf(m)!.skill}: ${placeRule(attackOf(m)!.skill)}`]} /></span> : null}
       {up && <button type="button" className="qb-up" data-testid="squad-up" onClick={() => send(up)} {...tip(['Forward', up.label], { named: true })}>↑</button>}

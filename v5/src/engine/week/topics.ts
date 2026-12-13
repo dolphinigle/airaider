@@ -29,9 +29,10 @@ export const TOPICS: { topic: ReportTopic; icon: string; title: string }[] = [
   { topic: 'prestige', icon: '◆', title: 'Prestige' },
   { topic: 'quest', icon: '⚔', title: 'The quest' },
   { topic: 'work', icon: '⚒️', title: 'Work and rest' },
-  { topic: 'needs', icon: '🍞', title: 'Needs and stock' },
   { topic: 'company', icon: '👥', title: 'The company' },
   { topic: 'base', icon: '🏠', title: 'Around the base' },
+  // D-1103 point 1525 (the designer: "in end of week screen, neeeds etc should be placed at the bottom instead of above the company and around the base")
+  { topic: 'needs', icon: '🍞', title: 'Needs and stock' },
 ];
 
 const OUTCOME: Record<string, string> = { win: 'Won', retreat: 'Retreated from', wipe: 'Wiped out on', failed: 'Failed' };

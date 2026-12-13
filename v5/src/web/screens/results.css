@@ -432,3 +432,15 @@
 .wr-nu { display: inline-grid; justify-items: center; gap: 4px; }
 .wr-nu small { font: 700 var(--t-sm) var(--body); color: var(--ok); }
 .wr-nu small.th { color: var(--terror, var(--bad)); }
+/* D-1103 point 1523: the Training box (TrainingBox.tsx), each lesson's week at the Training Ground and the Pit */
+.wr-training { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: var(--s3); margin: var(--s3) 0; }
+.wr-trb { display: grid; gap: var(--s2); padding: var(--s3); border: 2px solid var(--edge); border-radius: var(--r-md, 10px); background: var(--card); align-content: start; }
+.wr-trh { margin: 0; font: 700 var(--t-lg) var(--body); }
+.wr-tr { display: grid; grid-template-columns: auto minmax(90px, auto) 1fr; grid-template-areas: 'face who what' 'face state state'; gap: 2px var(--s2); align-items: center; }
+.wr-tr > :first-child { grid-area: face; }
+.wr-trwho { grid-area: who; display: grid; }
+.wr-trwho small { color: var(--muted); font-size: var(--t-sm); }
+.wr-trwhat { grid-area: what; display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-weight: 600; }
+.wr-trlv b { color: var(--ok); font-size: var(--t-lg); }
+.wr-trstate { grid-area: state; color: var(--muted); font-size: var(--t-sm); }
+.wr-tr.done .wr-trstate { color: var(--ok); font-weight: 700; }

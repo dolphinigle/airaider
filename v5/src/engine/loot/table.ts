@@ -132,8 +132,9 @@ export function itemStars(kind: ItemKind, form?: ItemForm): number[] {
 }
 /** D-1097 points 8, 15: an item's gold value: the easy quest's whole reward at its level (D-1112: a healing potion's, its star's injury fee); a Skill XP item's x its form's P.loot.skillXpScale
  *  (D-1100 point 29: a form's 4★ is a nightmare quest's mean loot part at Lv 19; derived on paper); D-1100 point 25: a 1★ Random or
- *  Specific Skill XP item's x P.loot.skillXpOneStar (half). */
-export const itemValue = (it: Item): number => (it.kind === 'heal' ? injuryFee(it.star ?? 1) : it.kind === 'skillXp' ? Math.round(easyReward(itemLevel(it)) * (P.loot.skillXpScale[it.form ?? ''] ?? 5) * (oneStarHalf(it) ? P.loot.skillXpOneStar : 1)) : easyReward(itemLevel(it))); // whole gold (and XP)
+ *  Specific Skill XP item's x P.loot.skillXpOneStar (half). D-1103 point 1522 (the designer: "pls drastically reduce the gold values of reroll
+ *  orbs. like captive tickets, they are a RARITY item not a high value item"): an orb (reroll or exalt) is valued as a unit ticket of its star. */
+export const itemValue = (it: Item): number => (it.kind === 'heal' ? injuryFee(it.star ?? 1) : it.kind === 'reroll' || it.kind === 'exalt' ? unitTicketValue(it.star ?? 1) : it.kind === 'skillXp' ? Math.round(easyReward(itemLevel(it)) * (P.loot.skillXpScale[it.form ?? ''] ?? 5) * (oneStarHalf(it) ? P.loot.skillXpOneStar : 1)) : easyReward(itemLevel(it))); // whole gold (and XP)
 const oneStarHalf = (it: Item): boolean => (it.form === 'random' || it.form === 'specific') && (it.star ?? 1) === 1;
 /** D-1094 point 32: a recruit or captive ticket's value by its star: base + perStar x (star - 1), rounded. */
 export const unitTicketValue = (star: number): number => Math.round(P.loot.ticketValue.base + P.loot.ticketValue.perStar * (star - 1));

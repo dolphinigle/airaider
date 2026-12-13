@@ -3,7 +3,7 @@
 // listed in turn on a copy of the state (step is pure); a move the board does not list is refused with the engine's own words.
 
 import type { Choice, Command, GameEvent, GameState } from '../../engine/types';
-import { choices, clone, jobOf, step } from '../../engine/index';
+import { clone, jobChoiceFor, jobOf, step } from '../../engine/index';
 import { applyBaseCommand } from '../../engine/base';
 
 /** Where a face is dropped: a Job slot (its building, Job and the worker in it, if any), a squad slot (its index and the merc in it,
@@ -17,11 +17,6 @@ export const isSquadAt = (at: DropAt): at is SquadAt => at !== 'bench' && 'squad
 export type Plan = { ok: true; steps: Choice[]; note?: string } | { ok: false; why: string } | null;
 
 export const dropKey = (at: DropAt): string => (at === 'bench' ? 'bench' : isSquadAt(at) ? `squad|${at.squad}|${at.unit ?? ''}` : `${at.building}|${at.job}|${at.unit ?? ''}`);
-
-const sameCmd = (c: Command, cmd: Command): boolean => {
-  if (c.t !== cmd.t || !('unit' in c) || !('unit' in cmd) || c.unit !== cmd.unit) return false;
-  return c.t !== 'assign' || cmd.t !== 'assign' || (c.building === cmd.building && c.job === cmd.job);
-};
 
 /** The engine's own refusal of a command the Job board does not list (applied to a copy that is thrown away). */
 function refusal(s: GameState, cmd: Command): string {
@@ -55,14 +50,14 @@ export function planDrop(board: GameState, unit: string, to: DropAt): Plan {
   let sim = board;
   const steps: Choice[] = [];
   for (const cmd of cmds) {
-    const c = choices(sim).find(x => sameCmd(x.cmd, cmd));
+    const c = jobChoiceFor(sim, cmd); // D-1103 point 1526: this command's row alone (the whole list cost 3 s a pickup in a big company)
     if (!c) return { ok: false, why: refusal(sim, cmd) };
     steps.push(c);
-    sim = step(sim, c.cmd).state;
+    sim = step(sim, c.cmd, [c]).state; // listed: step's own check reads it, not the whole list
   }
   if (to === 'bench' || !to.unit || !from) return { ok: true, steps };
   const back: Command = { t: 'assign', unit: to.unit, building: from.building, job: from.job }; // the swap's other half
-  const c = choices(sim).find(x => sameCmd(x.cmd, back));
+  const c = jobChoiceFor(sim, back);
   if (c) return { ok: true, steps: [...steps, c] };
   const name = [...board.roster.mercs, ...board.roster.thralls].find(m => m.id === to.unit)?.name ?? to.unit;
   return { ok: true, steps, note: `${refusal(sim, back).replace(/\.$/, '')}, so ${name} goes idle.` };

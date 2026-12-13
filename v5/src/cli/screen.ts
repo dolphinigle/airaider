@@ -5,7 +5,7 @@
 import type { Choice, GameEvent, GameState } from '../engine/types';
 import { NEED_OF, P, controlView, decayText, itemMoment, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
-import { HOME_BACK, atHome, blueprintNews, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
+import { HOME_BACK, atHome, trainingResults, blueprintNews, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
 const wentTo = (s: GameState, id: string): string => { const run = s.quest.run, mine = !!run && run.quest.id === id, r = mine ? questRoute(s, run!.quest) : null; return r ? ` · the squad went to ${r.place.name}, ${r.where}, and back` : mine && atHome(run!.quest) ? ` · ${HOME_BACK.toLowerCase()}` : ''; }; // D-1103 point 887: a raid fought at home
 import { r1, skillXpLines, unitName, type Render } from './screens/common';
@@ -126,6 +126,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...(r.blueprints ?? []).flatMap(b => { const w = blueprintNews(b); return [`  📐 ${w.title.toUpperCase()} ${w.headline}. ${w.lines.join(' ')}`]; }), // D-1103 point 1305: once a playthrough, at the top
       ...xpLines(s),
+      ...trainingResults(s).map(x => `  🎓 ${x.building}: ${unitName(s, x.unit)}${x.kind === 'lesson' ? ` ${x.skill}${x.gained > 0 ? ` +${Math.round(x.gained)} XP` : ''} Lv ${x.to > x.from ? `${x.from} → ${x.to}` : x.to}` : ` ${x.what}`} with ${unitName(s, x.trainer)} · ${x.done ? '✓ ' : ''}${x.state}`), // D-1103 point 1523
       ...(r.story ? [`  📖 A story from the ${r.story.building}: ${r.story.text} (${r.story.up ? '+1' : '−1'} Morale next week)`] : []), // D-1103 point 1461
       ...sectionLines(s, r), // D-1180: the topic sections, each its facts then its comments ("Name: line"); D-0607: a held level-up marked "!"; D-1123: the relationship notices in The company
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),

@@ -495,3 +495,41 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
   back();
   info(ev, `${trainer.name} will teach ${student.name} ${cmd.skill} up to Lv ${cmd.target}${rep ? `; ${rep.replace(/^replaces/, 'that replaces')}` : ''}.`);
 }
+
+/**
+ * D-1103 point 1523 (the designer: "end of week screen should show training ground / pit result"): each lesson that ran last week (the
+ * report's 'lesson' and 'convert' work lines), read after the week: a skill lesson's XP and levels (the report's skillXp) and its state
+ * now (the weeks left, paused, or done when it ended); a conversion's progress, or what the captive became. Both UIs show these rows.
+ */
+export interface TrainingResult {
+  building: string; unit: string; trainer: string; kind: 'lesson' | 'convert'; skill?: string;
+  gained: number; from: number; to: number; what: string; state: string; done: boolean;
+}
+export function trainingResults(s: GameState): TrainingResult[] {
+  const r = s.report;
+  if (!r) return [];
+  const seen = new Set<string>(), out: TrainingResult[] = [];
+  for (const w of r.work) {
+    if (w.note !== 'lesson' && w.note !== 'convert') continue;
+    const key = `${w.building}:${w.unit}:${w.skill ?? ''}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    const base = { building: w.building, unit: w.unit, trainer: w.trainer ?? '' };
+    if (w.note === 'convert') {
+      const l = lessonsOf(s).find(x => x.student === w.unit && x.convert), m = unitAt(s, w.unit);
+      if (l) { const p = convertProgress(s, l); out.push({ ...base, kind: 'convert', gained: 0, from: 0, to: 0, what: CONVERT_ING[l.convert!], state: p.text, done: false }); continue; }
+      const now = !m ? 'conversion ended' : m.thrall ? 'now a thrall' : !m.captive ? 'won over: now a merc' : 'conversion ended';
+      out.push({ ...base, kind: 'convert', gained: 0, from: 0, to: 0, what: 'conversion', state: now, done: !!m && !m.captive });
+      continue;
+    }
+    const x = r.skillXp?.find(k => k.unit === w.unit && k.skill === w.skill), m = unitAt(s, w.unit);
+    const to = x?.level ?? (m && w.skill ? baseLevel(m, w.skill) : 0), from = x?.from ?? to;
+    const l = lessonsOf(s).find(k => k.student === w.unit && k.skill === w.skill && !k.convert);
+    let state: string, done = false;
+    if (!m) state = 'left the company';
+    else if (l) { const st = lessonStatus(s, l); state = st.teaching ? `${weeksText(st.weeks)} to Lv ${st.reach}` : `paused: ${st.reason}`; }
+    else { done = true; state = `done: reached Lv ${to}, both back at work`; }
+    out.push({ ...base, kind: 'lesson', skill: w.skill, gained: x?.gained ?? 0, from, to, what: w.skill ?? '', state, done });
+  }
+  return out;
+}

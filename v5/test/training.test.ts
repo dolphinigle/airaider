@@ -5,7 +5,7 @@ import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import {
-  TRAINING, activeLessons, applyBaseCommand, awayCost, endFinishedLessons, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, runHomeWork, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, unstaffedNeeds,
+  TRAINING, trainingResults, activeLessons, applyBaseCommand, awayCost, endFinishedLessons, evictUnit, lessonStatus, lessonSummary, makeBuilding, paceRule, runHomeWork, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, unstaffedNeeds,
 } from '../src/engine/base';
 import { baseLevel, improvisedAttack, lessonWeeks, weeklyXp } from '../src/engine/roster';
 import { resolveWeek } from '../src/engine/week';
@@ -460,3 +460,30 @@ describe('D-1103 point 1110: a finished lesson ends; point 1472: its Trainer and
     expect(s.base.lessons).toEqual([]);
   });
 });
+
+describe('D-1103 point 1523: the week\'s training results (the end-of-week screen and the text report)', () => {
+  it('a lesson that ran shows its XP, its levels and the weeks left; one that reached its goal shows done', () => {
+    const { s, student } = ground();
+    const s1 = teach(s, student), done = week(s1);
+    const rows = trainingResults(done);
+    expect(rows).toHaveLength(1);
+    const x = rows[0]!;
+    expect(x).toMatchObject({ building: TRAINING, unit: student.id, kind: 'lesson', skill: 'Cooking', done: false });
+    expect(x.gained).toBeGreaterThan(0);
+    expect(x.to).toBe(baseLevel(done.roster.mercs.find(m => m.id === student.id)!, 'Cooking'));
+    expect(x.state).toMatch(/to Lv \d|paused/);
+    expect(renderScreen({ ...done, screen: { name: 'report' } } as GameState, choices(done))).toContain(`🎓 ${TRAINING}: ${student.name} Cooking`);
+    // its goal reached this week (a hand-built report: the lesson ended, the bar rose a level): the row says done
+    const fin = JSON.parse(JSON.stringify(done)) as GameState;
+    fin.base.lessons = [];
+    fin.report!.skillXp = [{ unit: student.id, skill: 'Cooking', gained: 5, from: 1, level: 2, xp: 0, need: 10, why: { lesson: 1 } }];
+    const y = trainingResults(fin)[0]!;
+    expect(y).toMatchObject({ done: true, from: 1, to: 2, gained: 5 });
+    expect(y.state).toMatch(/^done: reached Lv 2/);
+  });
+  it('no lesson ran: no rows', () => {
+    const { s } = ground();
+    expect(trainingResults(week(s))).toEqual([]);
+  });
+});
+

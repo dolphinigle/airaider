@@ -403,14 +403,14 @@ button.k-slot:not(.s-filled):hover .k-slot-ic.plus { color: var(--gold); }
 .k-slot.held > * { opacity: .5; }
 .k-slot.lit { outline: 3px solid var(--ok); outline-offset: 2px; }
 .k-slot.lit:not(.s-filled) { border-color: var(--ok); background: var(--ok-soft); }
-.k-slot.lit.over { outline-width: 4px; box-shadow: 0 0 0 7px var(--ok-soft); }
+.k-slot.lit.over, .k-slot.lit[data-over] { outline-width: 4px; box-shadow: 0 0 0 7px var(--ok-soft); }
 .k-slot.dim { opacity: .4; cursor: not-allowed; }
 :is(.on-dark, .k-dark) .k-slot:not(.s-filled) { background: var(--dark-track); border-color: var(--edge); }
 :is(.on-dark, .k-dark) .k-slot.s-locked { border-color: var(--dark-2); }
 :is(.on-dark, .k-dark) .k-slot-ic.plus { color: var(--dark-muted); }
 :is(.on-dark, .k-dark) .k-slot.lit { outline-color: var(--hp-l); }
 :is(.on-dark, .k-dark) .k-slot.lit:not(.s-filled) { border-color: var(--hp-l); background: var(--dark-2); }
-:is(.on-dark, .k-dark) .k-slot.lit.over { box-shadow: 0 0 0 7px color-mix(in srgb, var(--hp-l) 30%, transparent); }
+:is(.on-dark, .k-dark) :is(.k-slot.lit.over, .k-slot.lit[data-over]) { box-shadow: 0 0 0 7px color-mix(in srgb, var(--hp-l) 30%, transparent); }
 @media (max-width: 700px) { .k-slot.xs { --pcs: 40px; } }
 
 /* ---------------------------------------------------------------- NodeCard */

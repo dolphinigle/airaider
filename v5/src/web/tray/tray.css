@@ -10,7 +10,7 @@
 .trayp { position: relative; width: var(--tray-w); box-sizing: border-box; display: grid; grid-template-columns: auto var(--tray-ctl); gap: var(--tray-pad); align-items: start;
   padding: var(--tray-pad); background: var(--panel); border: 1px solid var(--edge); border-radius: var(--r); box-shadow: var(--sh1); color: var(--ink); }
 .trayp.can { border-color: var(--ok); box-shadow: 0 0 0 2px var(--ok), var(--sh1); }
-.trayp.over { background: var(--ok-soft); }
+.trayp.over, .trayp.can[data-over] { background: var(--ok-soft); }
 
 /* the control strip: one button a row, icon over count; the sort shows its current key */
 .trayp-ctl { position: sticky; top: var(--res-top, 64px); display: grid; gap: 3px; }

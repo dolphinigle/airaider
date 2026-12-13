@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { LESSON_BUILDINGS, applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
+import { LESSON_BUILDINGS, applyBaseCommand, baseChoices, unitJobChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
@@ -58,9 +58,9 @@ export {
   ARCHETYPES, archetypeName, archetypeShown, TEMPERAMENTS, CAPTIVITY_DISPOSITIONS, GAGGED, dispositionOf, artTable, LORE_MAX, BIO_MAX, LOOK_MAX, lookMax, NAME_MAX, ABILITY_NAME_MAX, SHOWN_MAX, SAY_MAX, SAY_LINES, sayLines, bodyTypesFor, // D-1216, D-1103 point 1002: the player's edits (roster/body.ts, roster/archetypes.ts)
   attackOf, attackSkill, bestSkill, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillSplit, skillLevelCap, boostAt, supportLevel, supported, moraleNeed,
 } from './roster';
-export { LESSON_BUILDINGS, TRAINING, activeLessons, canLearnHere, capNote, inLesson, isTrainer, noTeacherWhy, previewOf, replacesText, teachersFor, trainerCandidates, type LessonPreview, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
+export { LESSON_BUILDINGS, TRAINING, trainingResults, activeLessons, canLearnHere, capNote, inLesson, isTrainer, noTeacherWhy, previewOf, replacesText, teachersFor, trainerCandidates, type LessonPreview, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export { bedWord } from './base'; // D-1103 point 936: the build menu's "Another Dormitory (+4 beds)"
-export type { LessonStatus } from './base';
+export type { LessonStatus, TrainingResult } from './base';
 export type { StarUpRow } from './roster';
 export type { RelicFor } from './roster/relics'; // D-1179: the Relic menu's read of a relic on a unit
 export type { FindView, PullCard, PullSkill, PullMod, PullTrait, PullSummary, PullBest, RevealStep } from './roster';
@@ -226,6 +226,14 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
 }
 
 /** Every legal command right now: the open screen's system choices first, navigation last. */
+/** D-1103 point 1526: the listed Job board choice for this `assign` or `unassign` (as choices(s) lists it), or undefined: worked out for
+ *  its unit alone (base unitJobChoices), so the drag plans a slot without listing the whole game. */
+export function jobChoiceFor(s: GameState, cmd: Command): Choice | undefined {
+  if ((cmd.t !== 'assign' && cmd.t !== 'unassign') || namesAny(cmd, escapingIds(s))) return undefined;
+  const key = cmdKey(cmd);
+  return unitJobChoices(s, cmd.unit, cmd.t === 'assign' ? cmd.building : undefined).find(c => c.cmd.t === cmd.t && cmdKey(c.cmd) === key);
+}
+
 export function choices(s: GameState): Choice[] {
   const away = escapingIds(s); // point 1080: nothing touches a unit on the run
   return [...questChoices(s), ...baseChoices(s), ...rosterChoices(s), ...contractsChoices(s), ...brokerChoices(s), ...inventoryChoices(s), ...factionsChoices(s), ...weekChoices(s)].filter(c => !namesAny(c.cmd, away)); // ids are unique across modules (test/engine.test.ts)

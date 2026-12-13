@@ -70,7 +70,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
         {seats.map((seat, i) => {
           const m = seat.unit, st = d.state(seat.at), ghost = !!held && !!fit && dropKey(fit.at) === dropKey(seat.at), gone = !!m && (away.has(m.id) || train.has(m.id));
           const face = (u: typeof m) => { const f = u ? mercFace(u) : null; return f ? <img src={f} alt="" draggable={false} /> : <span className="jc-ini">{u?.name.charAt(0)}</span>; };
-          const sc = ['jc-seat', m ? '' : 'open', st.lit ? 'lit' : '', st.dim ? 'dim' : '', st.over ? 'over' : '', ghost ? 'ghost' : '', m?.thrall ? 'thr' : '', gone ? 'gone' : '', m && d.hold?.unit === m.id ? 'held' : ''].filter(Boolean).join(' ');
+          const sc = ['jc-seat', m ? '' : 'open', st.lit ? 'lit' : '', st.dim ? 'dim' : '', ghost ? 'ghost' : '', m?.thrall ? 'thr' : '', gone ? 'gone' : '', m && d.hold?.unit === m.id ? 'held' : ''].filter(Boolean).join(' ');
           return (
             // point 934: a Job's open places share one drop key, so the React key adds the seat's place (a shared key left stale faces behind)
             <span key={m ? dropKey(seat.at) : `${dropKey(seat.at)}#${i}`} className={sc} data-testid={m ? 'job-worker' : 'job-open'} data-unit={m?.id} {...dropAttrs(d.mode?.kind === 'job' ? seat.at : null)}

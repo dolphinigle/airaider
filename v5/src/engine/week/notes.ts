@@ -198,7 +198,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
 }
 
 /** D-1180: the sections in screen order (week/topics.ts TOPICS has their titles); the notes come out in it, so the AI's speakers do too */
-const ORDER: ReportTopic[] = ['level', 'skill', 'prestige', 'quest', 'work', 'needs', 'company', 'base'];
+const ORDER: ReportTopic[] = ['level', 'skill', 'prestige', 'quest', 'work', 'company', 'base', 'needs']; // D-1103 point 1525: needs last
 
 /**
  * The speakers (D-1103 point 745: "keep around the same amount of dialogue aas before the refactor change where we group them. so its

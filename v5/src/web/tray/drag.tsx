@@ -22,14 +22,10 @@ export interface TrayDrag {
   mode: DropMode;
   /** each target's plan for the held unit (dropKey → plan; null: no change) */
   plans: Map<string, Plan> | null;
-  /** the target under the pointer (its dropKey) */
-  over: string | null;
-  /** a target's drag state while a unit is held: lit (legal), dim (refused), over */
-  state: (at: DropAt) => { lit: boolean; dim: boolean; over: boolean };
-  /** the refusal under the pointer, in the engine's words (the tray's strip writes it) */
-  overWhy: string | null;
-  /** what the drop under the pointer does besides (D-1103 point 816: the worker it sends to the bench) */
-  overNote: string | null;
+  /** a target's drag state while a unit is held: lit (legal), dim (refused). The target under the pointer is not here (D-1103 point
+   *  1524): the drag marks its element `data-over` straight in the DOM, and its words are useTrayOver's, so a drag over the board
+   *  re-renders nothing but the tray's strip */
+  state: (at: DropAt) => { lit: boolean; dim: boolean };
   /** the last drop's refusal, for a few seconds */
   refused: string | null;
   pick: (unit: string, from: HoldFrom) => void;
@@ -45,8 +41,13 @@ export interface TrayDrag {
 }
 
 const Ctx = createContext<TrayDrag | null>(null);
+/** D-1103 point 1526 (the designer: "dragging a unit from job layer in base is extremely laggy"): the target under the pointer, its key and
+ *  its words (the refusal, the note), in their own context: only the tray's strip reads it, so crossing a slot re-renders that alone. */
+export interface TrayOver { over: string | null; overWhy: string | null; overNote: string | null }
+const OverCtx = createContext<TrayOver>({ over: null, overWhy: null, overNote: null });
+export const useTrayOver = (): TrayOver => useContext(OverCtx);
 const NONE: TrayDrag = {
-  hold: null, mode: null, plans: null, over: null, overWhy: null, overNote: null, refused: null, state: () => ({ lit: false, dim: false, over: false }),
+  hold: null, mode: null, plans: null, refused: null, state: () => ({ lit: false, dim: false }),
   pick: () => undefined, put: () => undefined, drop: () => undefined, place: () => undefined, grab: () => () => undefined, squadClick: () => undefined,
 };
 export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
@@ -54,12 +55,16 @@ export const useTrayDrag = (): TrayDrag => useContext(Ctx) ?? NONE;
 /** The drop target under a point (the ghost lets the pointer through). D-1148: the whole stack under the point is read, so a part
  *  drawn over a slot (a tile's ▲N or corner badges on a narrow cell, a toast) does not swallow the drop; an overlay layer (a modal,
  *  a drawer) still ends the search, so nothing under a popup takes it. */
-function targetAt(x: number, y: number): DropAt | null {
+function dropEl(x: number, y: number): HTMLElement | null {
   let el: HTMLElement | null = null;
   for (const e of document.elementsFromPoint(x, y) as HTMLElement[]) {
     el = e.closest<HTMLElement>('[data-drop]');
     if (el || e.closest('.k-layer')) break;
   }
+  return el;
+}
+const targetAt = (x: number, y: number): DropAt | null => atOf(dropEl(x, y));
+function atOf(el: HTMLElement | null): DropAt | null {
   if (!el) return null;
   const d = el.dataset;
   if (d.drop === 'bench') return 'bench';
@@ -79,7 +84,13 @@ export function TrayDragProvider({ s, act, toast, children }: {
   const screenKey = `${s.phase}:${s.screen.name}:${s.screen.id ?? ''}:${s.quest.plan.quest ?? ''}`;
   const mode = useMemo(() => dropMode(s), [s]);
   const plans = useMemo(() => (hold && mode ? planAll(s, mode, hold.unit) : null), [hold?.unit, s, mode]); // eslint-disable-line react-hooks/exhaustive-deps
-  const put = useCallback(() => { setHold(null); setOver(null); }, []);
+  // point 1526: the element under the pointer carries `data-over` (its CSS lights it), set and cleared here, never by a render
+  const overEl = useRef<HTMLElement | null>(null);
+  const mark = useCallback((el: HTMLElement | null) => {
+    if (overEl.current === el) return;
+    overEl.current?.removeAttribute('data-over'); el?.setAttribute('data-over', ''); overEl.current = el;
+  }, []);
+  const put = useCallback(() => { setHold(null); setOver(null); mark(null); }, [mark]);
   useEffect(put, [screenKey, put]); // a new screen: nothing stays held
   useEffect(() => {
     if (!hold) return;
@@ -113,7 +124,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
   // a drop reads the state as it is then (a drag's release runs in a closure from its start)
   const dropRef = useRef<(at: DropAt, h: Hold) => void>(() => undefined);
   dropRef.current = (at, h) => {
-    setHold(null); setOver(null);
+    setHold(null); setOver(null); mark(null);
     const g = live.current, m = dropMode(g);
     if (!m) return;
     if (m.kind === 'squad') { if (at === 'bench' || isSquadAt(at)) run(planSquad(g, h.unit, at), []); return; }
@@ -135,8 +146,9 @@ export function TrayDragProvider({ s, act, toast, children }: {
       if (!dragging) { dragging = true; setHold({ unit, from, drag: true }); setRefused(null); sfx('pick-up'); }
       pos.current = { x: ev.clientX, y: ev.clientY };
       if (ghost.current) ghost.current.style.transform = `translate(${ev.clientX}px, ${ev.clientY}px)`;
-      const at = targetAt(ev.clientX, ev.clientY);
-      setOver(at ? dropKey(at) : null);
+      const el = dropEl(ev.clientX, ev.clientY), at = atOf(el);
+      mark(at ? el : null);
+      setOver(at ? dropKey(at) : null); // the same key: React skips it
     };
     const end = (ev: PointerEvent): void => {
       if (ev.pointerId !== id) return;
@@ -149,29 +161,30 @@ export function TrayDragProvider({ s, act, toast, children }: {
       setTimeout(() => { stop(); window.removeEventListener('pointerdown', stop, { capture: true }); }, 350);
       const at = ev.type === 'pointerup' ? targetAt(ev.clientX, ev.clientY) : null;
       if (at) dropRef.current(at, { unit, from, drag: true });
-      else { setHold(null); setOver(null); } // dropped nowhere: it snaps back
+      else { setHold(null); setOver(null); mark(null); } // dropped nowhere: it snaps back
     };
     window.addEventListener('pointermove', move); window.addEventListener('pointerup', end); window.addEventListener('pointercancel', end);
-  }, []);
+  }, [mark]);
 
   const state = useCallback((at: DropAt) => {
-    if (!hold || !plans) return { lit: false, dim: false, over: false };
-    const k = dropKey(at), p = plans.get(k);
-    return { lit: !!p && p.ok, dim: !!p && !p.ok, over: over === k };
-  }, [hold, plans, over]);
+    if (!hold || !plans) return { lit: false, dim: false };
+    const p = plans.get(dropKey(at));
+    return { lit: !!p && p.ok, dim: !!p && !p.ok };
+  }, [hold, plans]);
   const op = over && plans ? plans.get(over) : null;
   const overWhy = op && !op.ok ? op.why : null, overNote = op?.ok ? op.note ?? null : null;
+  const overV = useMemo<TrayOver>(() => ({ over, overWhy, overNote }), [over, overWhy, overNote]);
 
   const value = useMemo<TrayDrag>(() => ({
-    hold, mode, plans, over, state, overWhy, overNote, refused: refused?.why ?? null, put, drop, place, grab, squadClick,
+    hold, mode, plans, state, refused: refused?.why ?? null, put, drop, place, grab, squadClick,
     pick: (unit, from) => { setOver(null); setRefused(null); if (hold?.unit !== unit) sfx('pick-up'); setHold(h => (h?.unit === unit ? null : { unit, from, drag: false })); },
-  }), [hold, mode, plans, over, state, overWhy, overNote, refused, put, drop, place, grab, squadClick]);
+  }), [hold, mode, plans, state, refused, put, drop, place, grab, squadClick]);
 
   const m = hold?.drag ? unitById(s, hold.unit) : undefined;
   return (
-    <Ctx.Provider value={value}>
+    <Ctx.Provider value={value}><OverCtx.Provider value={overV}>
       {children}
       {m && <div className="dragghost tghost" ref={ghost} style={{ transform: `translate(${pos.current.x}px, ${pos.current.y}px)` }} aria-hidden><PortraitCard m={m} size="xs" level={false} /></div>}
-    </Ctx.Provider>
+    </OverCtx.Provider></Ctx.Provider>
   );
 }

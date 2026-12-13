@@ -16,7 +16,7 @@ import { NEED_GLYPH, RESOURCE_GLYPH, supported, buildingKey, effLevel, fightMerc
 import { findChoice } from '../look';
 import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
-import { useTrayDrag } from './drag';
+import { useTrayDrag, useTrayOver } from './drag';
 import { pickedQuest } from './drops';
 import { JobsSide, useJobsSide } from '../jobs/JobsSide';
 import './tray.css';
@@ -145,6 +145,13 @@ const FILTERS: { key: Filter; icon: string; label: string; none: string }[] = [
 ];
 
 /** The tray (App.tsx renders it after the stage on every planning screen). */
+/** The tray's strip: the refusal or the note under the pointer (D-1103 point 1526: its own component, the only one a drag's slot crossing
+ *  re-renders), else the last refusal, else the held unit's hint. */
+function TrayNote({ refused, moving }: { refused: string | null; moving: string }) {
+  const o = useTrayOver(), why = o.overWhy ?? refused, note = why ?? o.overNote ?? moving; // a refusal: under the pointer now, or the drop just refused
+  return note ? <div className={`tray-strip${why ? ' bad' : ''}`} role="status" aria-live="polite" data-testid="tray-note">{note}</div> : null;
+}
+
 export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const d = useTrayDrag(), side = useJobsSide(); // D-1103 point 917: on a jobs view, a held unit's or a picked building's panel
   const [filter, setFilter] = useState<Filter>('all');
@@ -181,8 +188,7 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const squad = new Set(s.quest.plan.squad);
   const heldM = d.hold ? units.find(m => m.id === d.hold!.unit) : undefined;
   const benchOk = !!d.hold && d.plans?.get('bench')?.ok === true;
-  const why = d.overWhy ?? d.refused; // a refusal: under the pointer now, or the drop just refused
-  const note = why ?? d.overNote ?? (heldM ? `Moving ${first(heldM)}: click a place (Esc)` : '');
+  const moving = heldM ? `Moving ${first(heldM)}: click a place (Esc)` : '';
 
   const sorts: { key: Sort; icon: string; label: string }[] = [
     { key: 'place', icon: '📍', label: 'Place' }, { key: 'power', icon: '⚔', label: q ? 'Fit' : 'Power' }, { key: 'level', icon: '⤒', label: 'Level' },
@@ -190,9 +196,9 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const at = sorts.findIndex(x => x.key === sort), cur = sorts[at]!, nextSort = sorts[(at + 1) % sorts.length]!;
   const none = FILTERS.find(f => f.key === active)!.none;
   return (
-    <aside className={`trayp${side ? ' jobs' : ''}${benchOk ? ' can' : ''}${benchOk && d.over === 'bench' ? ' over' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
+    <aside className={`trayp${side ? ' jobs' : ''}${benchOk ? ' can' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
       onClick={() => { if (d.hold) d.drop('bench'); }}>
-      {note && <div className={`tray-strip${why ? ' bad' : ''}`} role="status" aria-live="polite" data-testid="tray-note">{note}</div>}
+      <TrayNote refused={d.refused} moving={moving} />
       {side ? <JobsSide s={s} /> : <>
       <div className="trayp-grid" data-testid="tray-cards">
         {list.length ? list.map(m => (

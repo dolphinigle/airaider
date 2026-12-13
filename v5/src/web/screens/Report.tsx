@@ -37,6 +37,7 @@ import './results.css';
 import { SkillIcon } from '../SkillIcon';
 import { MomentScene, momentBackdrop } from './MomentScene';
 import { SkillXpBlock } from './SkillXpBlock';
+import { TrainingBox } from './TrainingBox';
 
 /** The week's quest, as it ended (the engine's run result). */
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'retreated', wipe: 'wiped out', failed: 'failed' };
@@ -726,6 +727,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
         </div>
       </div>
       <NewUnits s={s} />
+      <TrainingBox s={s} />
       <MarketNews s={s} />
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
       <div className="wr-pagebar">

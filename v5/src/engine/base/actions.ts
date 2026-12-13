@@ -597,6 +597,19 @@ function buildingChoices(s: GameState, b: BuildingState): Choice[] {
   return out;
 }
 
+/**
+ * D-1103 point 1526 (the designer: "dragging a unit from job layer in base is extremely laggy"): the Job board's rows for one unit,
+ * the same choices jobsChoices lists for it, worked out for that unit alone (and, given `building`, its assigns there alone): the
+ * drag plans each slot on these, not on the whole board's list (3 s a pickup with a 74-unit company).
+ */
+export function unitJobChoices(s: GameState, unit: string, building?: string): Choice[] {
+  if (s.phase !== 'plan' || s.screen.name !== 'jobs') return [];
+  const bs = holdOrder(s).map(n => s.base.buildings[n]!);
+  const working = new Set(bs.flatMap(b => b.jobs.flatMap(j => j.workers)));
+  const m = working.has(unit) ? undefined : allUnits(s).find(x => x.id === unit);
+  return [...(m ? bs.filter(b => !building || b.name === building).flatMap(b => assignFor(s, b, [m])) : []), ...unassignFor(s, bs).filter(c => c.cmd.t === 'unassign' && c.cmd.unit === unit)];
+}
+
 function jobsChoices(s: GameState): Choice[] {
   const bs = holdOrder(s).map(n => s.base.buildings[n]!);
   const working = new Set(bs.flatMap(b => b.jobs.flatMap(j => j.workers)));

@@ -236,11 +236,11 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     } as unknown as WeekReport;
     const xs = reportSections(r);
     expect(xs.map(x => [x.topic, x.facts.length, x.talk.map(t => t.line).join('')])).toEqual([
-      ['level', 1, 'L'], ['skill', 2, ''], ['quest', 0, 'Q'], ['needs', 1, ''], ['company', 0, 'R'], ['base', 0, 'W'],
+      ['level', 1, 'L'], ['skill', 2, ''], ['quest', 0, 'Q'], ['company', 0, 'R'], ['base', 0, 'W'], ['needs', 1, ''],
     ]);
-    expect(xs.map(x => x.key)).toEqual([1, 2, null, 1, null, null]);
-    expect(xs.map(x => x.title)).toEqual(['Level ups', 'Skill ups', 'The quest', 'Needs and stock', 'The company', 'Around the base']);
-    expect(TOPICS.map(t => t.topic)).toEqual(['level', 'skill', 'prestige', 'quest', 'work', 'needs', 'company', 'base']);
+    expect(xs.map(x => x.key)).toEqual([1, 2, null, null, null, 1]);
+    expect(xs.map(x => x.title)).toEqual(['Level ups', 'Skill ups', 'The quest', 'The company', 'Around the base', 'Needs and stock']);
+    expect(TOPICS.map(t => t.topic)).toEqual(['level', 'skill', 'prestige', 'quest', 'work', 'company', 'base', 'needs']); // D-1103 point 1525
   });
 
   it('the notes come out by section; as many as before the sections (D-1103 point 745): P.ai.reportMax at most, a unit once, a kind once (a big occasion\'s speakers aside)', () => {

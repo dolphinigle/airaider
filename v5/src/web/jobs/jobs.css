@@ -50,7 +50,7 @@
 .jc-lv.mx { background: #c96a12; color: #fff; } /* at its skill's cap */
 .jc-seat.lit { border: 3px solid #6fd08a; }
 .jc-seat.dim { opacity: .55; }
-.jc-seat.over { box-shadow: 0 0 0 3px var(--focus); }
+.jc-seat.over, .jc-seat[data-over] { box-shadow: 0 0 0 3px var(--focus); } /* D-1103 point 1526: the drag marks data-over */
 .jc-seat.ghost { border: 3px solid #6fd08a; background: var(--ok-soft); }
 .jc-seat.ghost > img { opacity: .7; }
 .jc-plus { position: absolute; right: -5px; top: -9px; z-index: 1; padding: 1px 5px; border-radius: 7px; background: var(--ok); color: #fff; font: 700 14px var(--mono); }
