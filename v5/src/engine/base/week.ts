@@ -487,6 +487,8 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
 }
 /** Units of each good a basket asks for: D-0927, each goods item the unit gets draws its own tier's X WP a week over the good's value
  *  (itemDrawShare, D-0791), whatever else is on, times the basket's multiplier (Need Drain); a thrall's dread items alike. */
+/** D-1103 point 1433: the share of its draws a basket takes this week: a thrall's dread basket at the Control share, every other whole. */
+const drawShare = (b: Basket, held: number): number => (b.unit.thrall && !b.ration ? held : 1);
 function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
@@ -507,17 +509,20 @@ export const SHORTAGE_RULE = 'a short good is shared out: each unit ticked for i
  * basket is in stock, so the merc's fed share is read on the goods it can eat (it scores nothing, as before; since D-0927 each item
  * draws its own X, so nothing moves onto the other goods); a basket whose consumed goods are all out keeps them (the need is out).
  * The Morale-only needs keep the out item where it is. Returns each good's covered part (1 = enough) and the demand.
+ * D-1103 point 1478: a basket's demand is what it will draw: a thrall's dread basket at the week's Control share (`held`, point 1433), so a
+ * good the thralls take none of (Control at 0%) is never "not enough", and the Market's week need (weekNeed) agrees with the flag.
  */
-function shareOut(s: GameState, bs: Basket[], have: (g: string) => number): { cover: Record<string, number>; demand: Record<string, number> } {
+function shareOut(s: GameState, bs: Basket[], have: (g: string) => number, held = 1): { cover: Record<string, number>; demand: Record<string, number> } {
   const out = (g: string | null): boolean => !!g && have(g) <= EPS;
   for (const b of bs) {
     if (b.free || !(LEAVE_NEEDS as readonly string[]).includes(b.need) || !b.items.some(i => i.good && isConsumed(i.good) && !out(i.good))) continue;
     b.items = b.items.filter(i => !out(i.good));
   }
   const demand: Record<string, number> = {};
-  for (const b of bs) for (const [g, n] of Object.entries(draws(b))) add(demand, g, n);
+  for (const b of bs) { const k = drawShare(b, held); for (const [g, n] of Object.entries(draws(b))) add(demand, g, n * k); }
   const cover: Record<string, number> = {};
-  for (const [g, n] of Object.entries(demand)) cover[g] = n > EPS ? Math.min(1, Math.max(0, have(g)) / n) : 1;
+  // point 1478: a good drawn at no share (Control at 0%) covers whole while any is in stock, none when out (its item scores nothing)
+  for (const [g, n] of Object.entries(demand)) cover[g] = n > EPS ? Math.min(1, Math.max(0, have(g)) / n) : have(g) > EPS ? 1 : 0;
   for (const b of bs) if (!b.free) for (const i of b.items) if (i.good) i.cover = cover[i.good] ?? 1;
   return { cover, demand };
 }
@@ -529,9 +534,9 @@ export function needsShort(s: GameState): { good: string; have: number; need: nu
   // this week's serving, as needServing: a need building that is up serves with or without a worker (D-0495; E-0351: the warning
   // had still asked for one and understated the draw; D-1063: the thralls' need buildings have no Job)
   const have = (g: string): number => Math.max(0, (s.stock[g] ?? 0) - (s.base.flows[g]?.drawn ?? 0));
-  const { cover, demand } = shareOut(s, baskets(s), have);
+  const { cover, demand } = shareOut(s, baskets(s), have, s.roster.thralls.length ? weekControlShare(s) : 1); // point 1478: at the thralls' draw share
   const r1 = (x: number): number => Math.round(x * 10) / 10, r2 = (x: number): number => Math.round(x * 100) / 100;
-  return Object.keys(cover).filter(g => cover[g]! < 1 - EPS).map(good => {
+  return Object.keys(cover).filter(g => cover[g]! < 1 - EPS && demand[g]! > EPS).map(good => {
     const h = have(good), need = demand[good]!, d = r1(h) === r1(need) ? r2 : r1; // "0.9 of 0.9" read as enough (playtest round 6): a second decimal tells them apart
     return { good, have: d(h), need: d(need), ...(s.base.flows[good]?.drawn ? { recipes: r1(s.base.flows[good]!.drawn!) } : {}) };
   });
@@ -549,9 +554,9 @@ export const noFed = (): FedShares => ({ Food: {}, Drink: {} });
  * toggles, baskets).
  */
 export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Record<string, number> {
-  const bs = baskets(s), { cover } = shareOut(s, bs, g => s.stock[g] ?? 0);
   const held = s.roster.thralls.length ? weekControlShare(s) : 1; // D-1103 point 1433: the thralls' draws are at this share (baskets)
-  for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
+  const bs = baskets(s), { cover, demand } = shareOut(s, bs, g => s.stock[g] ?? 0, held); // point 1478: shared out on what each basket draws
+  for (const [g, c] of Object.entries(cover)) if (c < 1 - EPS && (demand[g] ?? 0) > EPS) ev.push({ t: 'shortage', good: g, text: `Not enough ${g} for everyone: each gets ${Math.round(c * 100)}% of their share this week.` });
   for (const u of allUnits(s)) { u.needs = {}; u.needParts = {}; if (!u.thrall) u.unmet = Object.keys(P.morale.unmetPenalty); } // a need with no basket is unmet
   if (fed) for (const need of LEAVE_NEEDS) { fed[need] = {}; for (const m of s.roster.mercs) fed[need][m.id] = 0; }
   const lines = new Map<string, { good: string; amount: number; who: string; need: string; units: number; thrall: boolean; cover: number; wear: boolean }>();
@@ -559,8 +564,8 @@ export function consumeNeeds(s: GameState, ev: GameEvent[], fed?: FedShares): Re
     for (const [g, n] of Object.entries(draws(b))) {
       // D-1103 point 1433 (the designer: "if thrall terror is reduced because not enough control vs defiance ... their needs should also be
       // reduced proporitonally ... the 25 should be "refunded""): a thrall's dread goods leave the stock at the week's Control share (its
-      // Terror is that share of its scores, setMorale); a ration (its upkeep, no Terror) whole; the share-out and the scores read the whole basket
-      const k = b.unit.thrall && !b.ration ? held : 1;
+      // Terror is that share of its scores, setMorale); a ration (its upkeep, no Terror) whole; point 1478: the share-out reads the same share
+      const k = drawShare(b, held);
       const x = n * (cover[g] ?? 1) * k; s.stock[g] = Math.max(0, (s.stock[g] ?? 0) - x); flow(s, g, 'used', x); want(s, g, n * k);
       // D-0740: the need's line: its building, or the ration drawn while that building is not serving
       const who = b.ration ? 'Ration' : NEED_BUILDING[b.need as keyof typeof NEED_BUILDING], key = `${g}|${who}|${b.need}|${b.unit.thrall ? 't' : 'm'}`;

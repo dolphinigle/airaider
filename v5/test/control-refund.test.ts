@@ -31,4 +31,22 @@ describe('D-1103 point 1433: dread goods at the Control share', () => {
     // the score is untouched: the same dread scores either way (Terror is cut by the share in setMorale)
     expect(half.roster.thralls[0]!.needs).toEqual(full.roster.thralls[0]!.needs);
   });
+
+  // D-1103 point 1478 (the designer: "pls fix shortage buy all -- sometimes it doesnt buy toggle shortgse?"): the share-out reads what each
+  // basket draws, so a good the thralls take none of (no Control) is never short, and the flag agrees with the Market's week need
+  it('a dread good is short only against what the Control share draws', () => {
+    const none = withThrall(), half = withThrall(), full = withThrall(), d = defianceSum(full);
+    none.base.control = 0; half.base.control = d / 2; full.base.control = d * 10;
+    for (const s of [none, half, full]) { s.stock.herbs = 0; s.stock.rags = 0; }
+    const ev0: { t: string; good?: string }[] = [];
+    consumeNeeds(none, ev0 as never);
+    expect(ev0.filter(e => e.t === 'shortage' && /herbs|rags/.test(e.good ?? ''))).toEqual([]);
+    consumeNeeds(full, []);
+    const wantFull = full.base.flows.herbs?.wanted ?? 0;
+    expect(wantFull).toBeGreaterThan(0);
+    half.stock.herbs = wantFull / 2 + 1e-6; half.stock.rags = 999; // half Control draws half: half the stock is enough
+    const ev1: { t: string; good?: string }[] = [];
+    consumeNeeds(half, ev1 as never);
+    expect(ev1.filter(e => e.t === 'shortage' && e.good === 'herbs')).toEqual([]);
+  });
 });

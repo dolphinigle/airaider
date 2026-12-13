@@ -110,7 +110,9 @@ export function projectHome(s: GameState): HomeProjection {
   // D-1103 point 1018 (the designer: "the goods indicator on the left should indicate the ones that are NOT ENOUGH this week"): the
   // shortages (a toggle's joined by '/'), every input a recipe tile skipped for (base.starved) and every good the week uses up (a recipe that ran part-way)
   const usedUp = Object.entries(projected.base.flows).flatMap(([g, f]) => (f.used > 1e-9 && (projected.stock[g] ?? 0) <= 1e-6 ? [g] : []));
-  const notEnough = [...new Set([...shortages.flatMap(g => g.split('/')), ...Object.values(projected.base.starved ?? {}).flatMap(by => Object.values(by).flat()), ...usedUp])];
+  // D-1103 point 1478: a toggle's shortage ("a/b": it runs on the first of its goods in stock) flags its first good, the one the Market's
+  // week need (weekNeed) buys: the flag and "Add all" agree
+  const notEnough = [...new Set([...shortages.map(g => g.split('/')[0]!), ...Object.values(projected.base.starved ?? {}).flatMap(by => Object.values(by).flat()), ...usedUp])];
   return { projected, away, fed, wages, treatment, treatShort, ranEff, decay, shortages, notEnough };
 }
 
