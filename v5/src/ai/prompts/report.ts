@@ -39,7 +39,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     const ev = r.event;
     if (!lines.length) lines.push("The week ends at a mercenary company's base.");
     lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news card for the company: ${ev.about}`, `In it: ${ev.cast}.`, `The card's picture shows this scene: ${ev.line}`,
-      'eventTitle: a fresh title for that card, two to five words, naming nobody. eventLine: that scene as it happens, in your own words, one or two plain sentences, twenty to forty words, past tense, naming only the people in it; no numbers.',
+      `eventTitle: a new title for that card (not its old one), two to five words, naming nobody. eventLine: that scene as it happens, in your own words, one or two plain sentences, twenty to forty words, past tense, ${ev.names?.length ? `naming only ${ev.names.join(' and ')}` : 'naming nobody'}; no numbers.`, // the context-free read: "the people in it" was read two ways
       `Cards about other moments, for the style only: ${ev.samples.join(' / ')}`);
     fields.eventTitle = str;
     fields.eventLine = str;

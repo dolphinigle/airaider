@@ -8,6 +8,9 @@ import type { Choice, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { renderScreen, textChoices } from '../src/cli/screen';
 
+// D-1103 point 1551: this file's seeded games read the old director's events and the moment of the week (P.events.list off for it;
+// each test file runs in its own module scope)
+P.events.list = false;
 const go = (s: GameState, f: (c: Choice) => boolean): GameState => {
   s = forPick(s, f);
   const c = choices(s).find(f);

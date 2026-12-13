@@ -8,7 +8,7 @@ import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { LIST_EVENTS, type ListEvent } from '../src/engine/events/list';
 import { dealList, fireList, openList, pickTake } from '../src/engine/events/list/fire';
 import { DEAL_ROWS } from '../src/engine/events/list/give';
-import { drawEvents } from '../src/engine/events';
+import { POSTS, drawEvents } from '../src/engine/events';
 import { LIST_BY_ID, ROWS_NOT_BUILT } from '../src/engine/events/list';
 import { buildingWp } from '../src/engine/base/wp';
 import { useMult } from '../src/engine/events/read';
@@ -150,5 +150,15 @@ describe('D-1103 point 1549: on a prepared week the unit rows land on the real s
       expect(real.gold).toBe(g1); expect(JSON.stringify(real.roster)).toBe(r1);
     }
     expect(tried).toBeGreaterThan(0);
+  });
+});
+
+describe('D-1103 point 1551: no moment of the week with the list on', () => {
+  it('a played stretch posts no moment of the week; the relations still step', () => {
+    const s = company(4, 12);
+    const before = JSON.stringify(s.relations ?? {});
+    for (let i = 0; i < 6; i++) { resolveWeek(s, [], []); s.phase = 'report'; startNextWeek(s, []); }
+    expect((s.events.log ?? []).filter(p => p.id === POSTS.moment.id)).toEqual([]);
+    expect(JSON.stringify(s.relations ?? {})).not.toBe(before);
   });
 });

@@ -24,6 +24,9 @@ import { artKey, bestSkill, improvisedSkill, newMerc, prepareUnit, rollBattleSki
 import { seedRng } from '../src/engine/rng';
 import { questDrops } from '../src/engine/quest/board';
 
+// D-1103 point 1551: this file's seeded games read the old director's events and the moment of the week (P.events.list off for it;
+// each test file runs in its own module scope)
+P.events.list = false;
 type Sc = { type?: string; enum?: string[]; items?: Sc; maxItems?: number; properties?: Record<string, Sc> };
 const NAMES = ['Brann', 'Corla', 'Dessa', 'Edrin', 'Fask', 'Gorm', 'Hilde', 'Ivo', 'Jessa', 'Korrin', 'Lusk', 'Mareth', 'Nyla', 'Osk', 'Pell'];
 let nameAt = 0, lastName = '';
