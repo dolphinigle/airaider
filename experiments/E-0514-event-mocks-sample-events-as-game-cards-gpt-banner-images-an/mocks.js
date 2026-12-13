@@ -55,8 +55,8 @@ for(const b of document.querySelectorAll('.filt button'))b.addEventListener('cli
 // the moment scene: each unit loops its two frames; a bubble rises over each in turn; then the end pose (a good event cheers, a bad one stands serious)
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const MARK={good:['!','♪'],bad:['!?','!!']};
-for(const sc of [...grid.querySelectorAll('.scene'),...grid2.querySelectorAll('.scene')]){
-  const e=[...EV,...EV2].find(x=>x.id===sc.dataset.id),us=[...sc.querySelectorAll('.u')];let step=0,tick=0,timer=0,loopT=0;
+for(const sc of grid.querySelectorAll('.scene')){
+  const e=EV.find(x=>x.id===sc.dataset.id),us=[...sc.querySelectorAll('.u')];let step=0,tick=0,timer=0,loopT=0;
   for(const u of e.u)for(const p of [u[4],u[5],u[5]+'-b'])new Image().src=`a/${u[0]}-${p}.webp`;
   const draw=()=>{const end=step>e.u.length;us.forEach((el,i)=>{const u=e.u[i],img=el.querySelector('.fig');
     img.src=`a/${u[0]}-${end?u[4]:u[5]+(tick%2?'-b':'')}.webp`;
@@ -65,6 +65,24 @@ for(const sc of [...grid.querySelectorAll('.scene'),...grid2.querySelectorAll('.
   const run=()=>{clearTimeout(timer);clearInterval(loopT);step=reduced?e.u.length+1:0;tick=0;for(const b of sc.querySelectorAll('.bb'))b.remove();draw();
     if(reduced)return;loopT=setInterval(()=>{tick++;draw()},480);
     const next=()=>{step++;draw();if(step<=e.u.length)timer=setTimeout(next,1500);else clearInterval(loopT)};timer=setTimeout(next,700);};
+  sc.addEventListener('click',run);
+  new IntersectionObserver((en,ob)=>{if(en[0].isIntersecting){ob.disconnect();run()}}).observe(sc);
+}
+for(const b of document.querySelectorAll('.olt button'))b.addEventListener('click',()=>{for(const x of document.querySelectorAll('.olt button'))x.classList.toggle('on',x===b);grid2.classList.toggle('dark',b.dataset.o==='dark')});
+// tab 5's corner cast (the designer: "and animate their bubbles or something"): a bubble types "…", pops in with an overshoot, bobs,
+// and fades before the next unit's; after the last, the cast cheers (or stands serious), holds, and the moment plays again
+for(const sc of grid2.querySelectorAll('.scene')){
+  const e=EV2.find(x=>x.id===sc.dataset.id),us=[...sc.querySelectorAll('.u')];let ts=[],loopT=0,tick=0,endPose=false;
+  for(const u of e.u)for(const p of [u[4],u[5],u[5]+'-b'])new Image().src=`a/${u[0]}-${p}.webp`;
+  const pose=()=>us.forEach((el,i)=>{const u=e.u[i];el.querySelector('.fig').src=`a/${u[0]}-${endPose?u[4]:u[5]+(tick%2?'-b':'')}.webp`});
+  const later=(f,ms)=>ts.push(setTimeout(f,ms));
+  const bubble=i=>{const el=us[i],bb=document.createElement('span');bb.className='bb typing'+(e.good?'':' bad')+(e.u.length===1?' think':'');bb.textContent='…';el.prepend(bb);
+    later(()=>{bb.className=bb.className.replace(' typing','')+' said';bb.textContent=(e.good?MARK.good:MARK.bad)[i]??'…'},450);
+    later(()=>bb.classList.add('out'),2300);later(()=>bb.remove(),2600)};
+  const run=()=>{ts.forEach(clearTimeout);ts=[];clearInterval(loopT);for(const b of sc.querySelectorAll('.bb'))b.remove();endPose=reduced;tick=0;pose();
+    if(reduced)return;loopT=setInterval(()=>{tick++;pose()},480);
+    e.u.forEach((_,i)=>later(()=>bubble(i),600+i*2600));
+    const done=600+e.u.length*2600;later(()=>{endPose=true;pose()},done);later(()=>{endPose=false},done+2200);later(run,done+2800)};
   sc.addEventListener('click',run);
   new IntersectionObserver((en,ob)=>{if(en[0].isIntersecting){ob.disconnect();run()}}).observe(sc);
 }

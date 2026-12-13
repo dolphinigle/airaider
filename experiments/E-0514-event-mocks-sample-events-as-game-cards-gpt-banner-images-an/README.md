@@ -101,6 +101,15 @@ The designer rejected round 2's combination: "no thats not what i mean. what i m
   - Wedding, Clash of Faiths and Quiet Comfort are mixed, and Shaman's Brew is women only, each matching its cast.
   - **Kitchen Pride does not match.** It was drawn before the rule, with a mixed queue behind the orc cook. By the rule it should be men only (Brakka alone), and the redraw would pass the cap. The card says so in a mock note.
 
+**Follow-ups, same round** (the designer, verbatim: "the box is really ugly. can you try removing the box?", "maybe just give the characters outline", "and animate their bubbles or something"):
+- The corner's framed panel is gone. The sprites stand straight on the painting, a little larger (70% of the corner's height).
+- Each sprite has a light outline, three stacked `drop-shadow`s; the Light/Dark buttons above the cards switch it. Each also has a soft foot shadow and its name in white text with a black outline.
+- The bubbles animate. Each types "…" for 0.45 s, pops in with an overshoot, bobs, and fades at 2.3 s, before the next unit's starts at 2.6 s. The cast then cheers or stands serious, holds, and the moment loops. Under reduced motion it holds the end.
+- The timeline was checked in headless Chromium: typing, said, out, then the next unit's typing.
+- **Haiku:** the light outline was chosen over the dark one. On the dark lower corners of these paintings, the dark outline "merges with the dark crowd and ground shadow" (5/10 stand-out), and the light one scored 6-7/10. All names read and every bubble is visible.
+  - The corner covers no key action. It sits over minor props (bread and a table edge, a barrel, a shelf).
+  - Weakest: Quiet Comfort's light outline against the pale sheets.
+
 **Verdict.** A full painted picture with a small corner cast keeps the illustration the designer liked and still shows who it happened to. The cast decides the picture's gender version, so a picture is prompted only after its cast is set. Open: the corner's size and side per picture (it can cover the action), and whether the couple at a wedding should be drawn larger.
 
 ## Next

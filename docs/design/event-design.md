@@ -233,7 +233,10 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 
 **Presentation.**
 - **Every event shows a full GPT picture** (its banner card), with painted people acting the moment out. Unit events and life events like a wedding do too.
-- **Unit and life events add the cast in a corner.** The cast's real sprites play the moment in a small stage at the picture's bottom left: idle or work frames, a bubble each, a pose on the result. It reuses MomentScene's animation (web/MomentScene.tsx). A group event draws up to the corner's limit and names the rest.
+- **Unit and life events add the cast in a corner.** The cast's real sprites stand on the picture's bottom left and play the moment: idle or work frames, a bubble each, a pose on the result. It reuses MomentScene's animation (web/MomentScene.tsx). A group event draws up to the corner's limit and names the rest.
+  - **No box.** The sprites stand straight on the painting (the designer: "the box is really ugly. can you try removing the box?").
+  - **Outlined.** Each sprite has a light outline (the designer: "maybe just give the characters outline"), a soft shadow at its feet, and its name in white outlined text. A light outline read better than a dark one over the paintings' dark lower corners (E-0514).
+  - **Animated bubbles** (the designer: "and animate their bubbles or something"). Each bubble types "…", pops in, bobs and fades before the next unit's.
   - The designer's correction (2026-12-13): "no thats not what i mean. what i meant is the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left or something. the mercless one isnt very good".
   - So the earlier plans are rejected: sprites in a bare room (MomentScene's room backdrop), and sprites standing in a people-free painted backdrop (E-0514 round 2).
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
