@@ -150,6 +150,8 @@ describe('D-1121 people who are gone keep a card', () => {
     const t = after(s, x => { const ev: GameEvent[] = []; expect(sellThing(x, 'thrall', 'm3', ev)).toBe(false); sellThing(x, 'captive', 'm90', ev); return ev; });
     expect(t.roster.fallen.map(f => [f.id, f.cause, f.was])).toEqual([['m90', 'sold', 'captive']]);
     expect(texts(t).slice(-1)).toEqual(['1 sold 2: Bera Vos was sold.']);
+    // D-1103 point 1496 (the designer: "sold captive should not go to news btw unless its for side quest"): no paper notice for a plain sale
+    expect((t.events?.log ?? []).some(e => e.id === 'co.sold')).toBe(false);
     const met = newGame({ seed: 7 });
     met.roster.met.push({ ...clone(cap), id: 'm91' });
     met.base.buildings['Captive Market'] ??= clone(met.base.buildings['War Room']!);

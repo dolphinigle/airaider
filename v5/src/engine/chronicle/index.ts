@@ -141,8 +141,10 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
     for (const i of was.injuries) if (!u.injuries.some(x => x.kind === i.kind)) remember(s, { kind: 'healed', people: who(u.id), about: { ref: i.kind, name: i.name, star: i.star } });
   }
   const gone = (id: string): GoneCard | undefined => lastOf(s.roster.fallen, f => f.id === id && f.week === s.week);
-  const left = (c: GoneCard | undefined, kind: 'left' | 'sold', name?: string): void => {
-    if (c) notice(s, remember(s, { kind: c.cause === 'escaped' ? 'escaped' : kind, people: who(c.id), about: { ref: c.cause, star: c.star, ...(name ? { name } : {}) } }));
+  const left = (c: GoneCard | undefined, kind: 'left' | 'sold', name?: string, post = true): void => {
+    if (!c) return;
+    const e = remember(s, { kind: c.cause === 'escaped' ? 'escaped' : kind, people: who(c.id), about: { ref: c.cause, star: c.star, ...(name ? { name } : {}) } });
+    if (post) notice(s, e);
   };
   for (const e of ev) {
     switch (e.t) {
@@ -171,7 +173,9 @@ export function chronicleStep(input: GameState, s: GameState, ev: GameEvent[]): 
         break;
       }
       case 'dismiss': case 'leave': left(gone(e.unit), 'left'); break;
-      case 'sell': if (e.kind === 'thrall' || e.kind === 'captive') left(gone(e.id), 'sold'); break;
+      // D-1103 point 1496 (the designer: "sold captive should not go to news btw unless its for side quest"): a plain sale stays in the
+      // chronicle but is no paper notice; a sale to a Broker's Hall request (the 'contract' below) still is
+      case 'sell': if (e.kind === 'thrall' || e.kind === 'captive') left(gone(e.id), 'sold', undefined, false); break;
       case 'contract': if (e.kind === 'captive' && e.unit) left(gone(e.unit), 'sold', s.broker?.requests.find(r => r.id === e.offer)?.client); break;
       default: break;
     }
