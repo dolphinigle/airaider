@@ -112,6 +112,28 @@ A read-only saved-text audit at the exact 16:59 UTC cutoff covered 38 terminal l
 
 Sprite findings overlapped: eight motion, twelve gear/outfit, two silhouette/grounding and two standing-size failures. There were no schema or required-anchor failures. Some saved reasons still demanded a prohibited candle flame, rejected explicitly different right-facing strides, or asked for motion between authored static frames. This is evidence for further procedure work, not permission to clear the holds. raw/fresh-production-v6/hold-audit-2026-12-12T1659Z.json preserves the source text and classification. No image was attached, reread or generated for the audit.
 
+### Dec 13 audit of the second unattended stall
+
+The designer, verbatim: "can you ensure this dont happen agan" / "you keep wasting work like this." / "ok switched to astra. PLS act as coordinator only, making sure everything works fine."
+
+The enabled v6 controller remained active with zero systemd restarts, but the last terminal set was Westerner man Blood-magic-4 at Dec 12 17:38:39 UTC. The last request was Wolfkin man Draconic-4's splash at 17:37:33, admitted at 17:38:50. No subsequent production messages appeared in the journal through the Dec 13 06:50 UTC baseline, more than 13 hours later. The status and its scheduled 60-second retry showed the same local exception looping without a new source or terminal result.
+
+The blocked set was Orc man Spirit-nature-4. Its saved code log first showed `CutoutAlphaError` for the derived splash, then the strict exact-alpha repair rejected the export. Both native role receipts exist, and the set had not reached vision. The worker raised a generic prerequisite error, pausing its siblings. The next attempt started with this same pending set and failed again. A healthy systemd process and recent status timestamp therefore masked a stalled queue. The old exception log establishes an export validation failure.
+
+The baseline had 73 terminal looks (23 verified, 41 sprite holds, nine native holds), three unfinished claims and 1,499 untouched. It counted 151 native role receipts including carry-ins and 64 combined reads. The three unfinished claims retained five native roles: both roles each for Orc man Spirit-nature-4 and Orc woman Unorthodox-melee-4, and the splash for Wolfkin man Draconic-4. All 23 verified sets were in the Dec 12 17:36:24 UTC publication receipt. Media commit `3b2df89b8feaa4df3176ede707348f52332bdbca` was the assets remote main tip at the audit. Registry commit `fe82bd397e8bab53344f70906796e974671c7f3c` was present on the game remote main. Evidence: raw/dec13-second-unattended-failure-record-draft/baseline-{status,publication}.json and the saved Spirit-nature-4 sprite-code.log.
+
+Withdraw the historical four-to-five-active-day estimate as a current ETA. Re-estimate from sustained completed-set and publication counts after recovery, and account for quota waits separately.
+
+#### Recovery and independent monitoring
+
+Code `3fd926758` classifies only the proven per-look splash export failures at the existing native gate and keeps their originals. The frozen inputs, procedure and exact-match repair precondition remain bound. The recovery proof measured derived splash alpha 0–253 for Orc man Spirit-nature-4. It reached a native hold at 06:54:53 UTC without a vision request. Orc woman Unorthodox-melee-4 reused its two source roles and reached a sprite hold at 06:55:48 UTC on its first combined read. Wolfkin man Draconic-4 reused the admitted splash, drew its still-missing sheet, and reached a sprite hold at 06:57:01 UTC on its first combined read. The old v6 service was stopped and disabled before v7 started at 06:54:40 UTC. The handover records bind the same cohort, originals and receipt inventory.
+
+The v7 runner tracks durable progress and triggers its systemd watchdog after about 22 minutes without a claim, request, outcome, review or publication outside explicit waits. Systemd also provides a 25-minute heartbeat watchdog and a one-minute failure restart. In a disposable provider-free user service, real runner `watch()` triggered systemd through its notify socket. The journal proved one restart and final successful completion with a new invocation ID 2.672 seconds later. That smoke used shortened fixture timeouts. See raw/watchdog-trigger-smoke-20261213T065618Z/report.json and its retained journal. The production run has not needed a watchdog restart.
+
+Code `1fe6dc985` adds a separate user timer that inspects actual receipts every two minutes, including overdue source or review phases after 25 minutes and verified publication backlog or stalled receipt progress after 45 minutes. It records its state and attempts a desktop notification when an alert is due. The production monitor journal recorded `progressing` at 06:57:10 UTC. This verifies an independent live check, without asserting delivery of any desktop alert.
+
+At 06:58 UTC v7 reported 76 terminal looks (23 verified, 43 sprite holds, 10 native holds), four in progress and 1,495 untouched, with 156 native roles and 66 combined reads. The latest admission was Dragonkin woman Dual-wield-4’s sheet at 06:57:27 UTC. The earlier 23 published looks still matched the latest queue publication receipt, which remained dated Dec 12 17:36:24 UTC. No new verified look was pending at this audit. The monitor snapshot and updated queue status are retained with the baseline receipts.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
@@ -121,7 +143,8 @@ Adopt the tested processing and supervision corrections. They remove proven avoi
 Monitor actual native/read/result receipts and media-first publication through the supervised merc queue. Read live counts with:
 
 ```sh
-python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/parallel-merc.py status
+python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/progress-merc.py status
+TZ=UTC journalctl --user -u airaider-e0508-monitor.service -n 60 --no-pager
 ```
 
 A live process or request proves launch only. Only verified media is installed. Keep existing holds and the 1,447 untouched thralls separate; any later source-design trial needs a bounded record and new image versions, never a second vision read on these images.
