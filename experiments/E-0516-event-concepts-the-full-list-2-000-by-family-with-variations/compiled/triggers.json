@@ -1,0 +1,11019 @@
+{
+"the first week of winter": {
+"k": "calendar",
+"is": "firstWinter"
+},
+"the fort's biome: mountains or taiga": {
+"k": "biome",
+"any": [
+"mountains",
+"taiga"
+]
+},
+"winter": {
+"k": "season",
+"is": [
+"winter"
+]
+},
+"a southerner in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"southerner"
+]
+}
+]
+},
+"the fort's biome: tundra or taiga": {
+"k": "biome",
+"any": [
+"tundra",
+"taiga"
+]
+},
+"summer": {
+"k": "season",
+"is": [
+"summer"
+]
+},
+"the fort's biome: waterside or riverlands": {
+"k": "biome",
+"any": [
+"waterside",
+"riverlands"
+]
+},
+"the fort's biome: taiga or tundra": {
+"k": "biome",
+"any": [
+"taiga",
+"tundra"
+]
+},
+"the fort's biome: desert or savanna": {
+"k": "biome",
+"any": [
+"desert",
+"savanna"
+]
+},
+"a northerner in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"northerner"
+]
+}
+]
+},
+"the fort's biome: desert, savanna or jungle": {
+"k": "biome",
+"any": [
+"desert",
+"savanna",
+"jungle"
+]
+},
+"spring": {
+"k": "season",
+"is": [
+"spring"
+]
+},
+"the fort's biome: forest or riverlands": {
+"k": "biome",
+"any": [
+"forest",
+"riverlands"
+]
+},
+"an elf in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"elf"
+]
+}
+]
+},
+"the fort's biome: marsh or plains": {
+"k": "biome",
+"any": [
+"marsh",
+"plains"
+]
+},
+"the fort's biome: volcanic": {
+"k": "biome",
+"any": [
+"volcanic"
+]
+},
+"the Bathhouse stands": {
+"k": "building",
+"b": "Bathhouse"
+},
+"autumn": {
+"k": "season",
+"is": [
+"autumn"
+]
+},
+"the fort's biome: marsh": {
+"k": "biome",
+"any": [
+"marsh"
+]
+},
+"the fort's biome: waterside": {
+"k": "biome",
+"any": [
+"waterside"
+]
+},
+"the fort's biome: jungle": {
+"k": "biome",
+"any": [
+"jungle"
+]
+},
+"the fort's biome: savanna": {
+"k": "biome",
+"any": [
+"savanna"
+]
+},
+"the fort's biome: tundra or mountains": {
+"k": "biome",
+"any": [
+"tundra",
+"mountains"
+]
+},
+"the fort's biome: taiga or forest": {
+"k": "biome",
+"any": [
+"taiga",
+"forest"
+]
+},
+"a wolfkin in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"wolfkin"
+]
+}
+]
+},
+"the fort's biome: marsh or riverlands": {
+"k": "biome",
+"any": [
+"marsh",
+"riverlands"
+]
+},
+"the fort's biome: desert": {
+"k": "biome",
+"any": [
+"desert"
+]
+},
+"the fort's biome: mountains or hills": {
+"k": "biome",
+"any": [
+"mountains",
+"hills"
+]
+},
+"the fort's biome: savanna or marsh": {
+"k": "biome",
+"any": [
+"savanna",
+"marsh"
+]
+},
+"the fort's biome: plains or hills": {
+"k": "biome",
+"any": [
+"plains",
+"hills"
+]
+},
+"the fort's biome: riverlands or jungle": {
+"k": "biome",
+"any": [
+"riverlands",
+"jungle"
+]
+},
+"the Common Room stands": {
+"k": "building",
+"b": "Common Room"
+},
+"the fort's biome: plains or savanna": {
+"k": "biome",
+"any": [
+"plains",
+"savanna"
+]
+},
+"the fort's biome: forest": {
+"k": "biome",
+"any": [
+"forest"
+]
+},
+"the fort's biome: mountains or volcanic": {
+"k": "biome",
+"any": [
+"mountains",
+"volcanic"
+]
+},
+"the fort's biome: hills or plains": {
+"k": "biome",
+"any": [
+"hills",
+"plains"
+]
+},
+"the new year": {
+"k": "calendar",
+"is": "newYear"
+},
+"an easterner in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"easterner"
+]
+}
+]
+},
+"a holy day": {
+"k": "calendar",
+"is": "holyDay"
+},
+"the Shrine stands": {
+"k": "building",
+"b": "Shrine"
+},
+"a holy day of a people in the company": {
+"k": "calendar",
+"is": "holyDay"
+},
+"the Farm stands": {
+"k": "building",
+"b": "Farm"
+},
+"a westerner in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"westerner"
+]
+}
+]
+},
+"a catfolk in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"catfolk"
+]
+}
+]
+},
+"a dragonkin in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"dragonkin"
+]
+}
+]
+},
+"an orc in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+]
+},
+"gold: rich": {
+"k": "gold",
+"is": "rich"
+},
+"gold: broke": {
+"k": "gold",
+"is": "broke"
+},
+"the week's quest won at Hard or Nightmare": {
+"k": "quest",
+"is": "won",
+"diff": [
+"hard",
+"nightmare"
+]
+},
+"the week's quest lost": {
+"k": "quest",
+"is": "lost"
+},
+"a down on the week's quest": {
+"k": "quest",
+"is": "down"
+},
+"a Prestige standing reached this week": {
+"k": "prestige",
+"reached": true
+},
+"two factions at War": {
+"k": "factions",
+"shape": "War"
+},
+"two factions in a Trade alliance": {
+"k": "factions",
+"shape": "Trade alliance"
+},
+"the Market stands": {
+"k": "building",
+"b": "Market"
+},
+"two factions in a Cold war": {
+"k": "factions",
+"shape": "Cold war"
+},
+"captives held: 4 or more": {
+"k": "held",
+"what": "captive",
+"min": 4
+},
+"Hygiene met this week": {
+"k": "need",
+"need": "Hygiene",
+"is": "met"
+},
+"Hygiene short this week": {
+"k": "need",
+"need": "Hygiene",
+"is": "short"
+},
+"the Tavern stands": {
+"k": "building",
+"b": "Tavern"
+},
+"beer out of stock": {
+"k": "stock",
+"good": "beer",
+"is": "out"
+},
+"three or more level-ups this week": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"levelledUp": true
+}
+],
+"count": {
+"min": 3
+}
+},
+"three or more newcomers": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+],
+"count": {
+"min": 3
+}
+},
+"the region's danger high": {
+"k": "region",
+"is": "danger"
+},
+"Medicine short this week": {
+"k": "need",
+"need": "Medicine",
+"is": "short"
+},
+"Clothing met this week": {
+"k": "need",
+"need": "Clothing",
+"is": "met"
+},
+"Quarters short this week": {
+"k": "need",
+"need": "Quarters",
+"is": "short"
+},
+"Entertainment short this week": {
+"k": "need",
+"need": "Entertainment",
+"is": "short"
+},
+"the Common Room at tier 3": {
+"k": "building",
+"b": "Common Room",
+"tier": 3,
+"exact": true
+},
+"the Zoo stands": {
+"k": "building",
+"b": "Zoo"
+},
+"the Colosseum stands": {
+"k": "building",
+"b": "Colosseum"
+},
+"the Garden stands": {
+"k": "building",
+"b": "Garden"
+},
+"a big pile of sweets in the stores": {
+"k": "stock",
+"good": "sweets",
+"is": "pile"
+},
+"a Farmer by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer"
+]
+}
+]
+},
+"Food short this week": {
+"k": "need",
+"need": "Food",
+"is": "short"
+},
+"a Zealous unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Zealous"
+]
+}
+]
+},
+"two or more newcomers": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+],
+"count": {
+"min": 2
+}
+},
+"a Sailor by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor"
+]
+}
+]
+},
+"a Hunter by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Hunter"
+]
+}
+]
+},
+"a Soldier by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"the fort's biome: marsh or mountains": {
+"k": "biome",
+"any": [
+"marsh",
+"mountains"
+]
+},
+"the Mage Tower stands": {
+"k": "building",
+"b": "Mage Tower"
+},
+"the Inn stands": {
+"k": "building",
+"b": "Inn"
+},
+"the Orc Horde at War": {
+"k": "factions",
+"shape": "War",
+"a": "horde"
+},
+"the Elven Woods at War": {
+"k": "factions",
+"shape": "War",
+"a": "woods"
+},
+"the fort's biome: plains or riverlands": {
+"k": "biome",
+"any": [
+"plains",
+"riverlands"
+]
+},
+"a Laborer by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Laborer"
+]
+}
+]
+},
+"a Prestige standing: Known in the Valley or higher": {
+"k": "prestige",
+"min": "Known in the Valley"
+},
+"the fort's biome: riverlands or marsh": {
+"k": "biome",
+"any": [
+"riverlands",
+"marsh"
+]
+},
+"a Smith by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith"
+]
+}
+]
+},
+"the Smithy at tier 2 or higher": {
+"k": "building",
+"b": "Smithy",
+"tier": 2
+},
+"a Thief or Bandit by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief",
+"Bandit"
+]
+}
+]
+},
+"a Proud unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Proud"
+]
+}
+]
+},
+"a Fickle unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Fickle"
+]
+}
+]
+},
+"a unit a year in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"weeksIn": 52
+}
+]
+},
+"Food met this week": {
+"k": "need",
+"need": "Food",
+"is": "met"
+},
+"the Common Room's Games toggle on": {
+"k": "toggle",
+"b": "Common Room",
+"toggle": "Games"
+},
+"a Prestige standing: Talk of the Town or higher": {
+"k": "prestige",
+"min": "Talk of the Town"
+},
+"the fort's biome: desert or volcanic": {
+"k": "biome",
+"any": [
+"desert",
+"volcanic"
+]
+},
+"a Prestige standing: A Name in the Village or higher": {
+"k": "prestige",
+"min": "A Name in the Village"
+},
+"an Officer by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Officer"
+]
+}
+]
+},
+"Drink met this week": {
+"k": "need",
+"need": "Drink",
+"is": "met"
+},
+"the fort's biome: jungle or marsh": {
+"k": "biome",
+"any": [
+"jungle",
+"marsh"
+]
+},
+"the Tournament Grounds stand": {
+"k": "building",
+"b": "Tournament Grounds"
+},
+"the Mess Hall at tier 4": {
+"k": "building",
+"b": "Mess Hall",
+"tier": 4,
+"exact": true
+},
+"the fort's biome: hills or savanna": {
+"k": "biome",
+"any": [
+"hills",
+"savanna"
+]
+},
+"the Wolfkin Tribes in a Trade alliance": {
+"k": "factions",
+"shape": "Trade alliance",
+"a": "tribes"
+},
+"the Eastern Empire in a Cold war": {
+"k": "factions",
+"shape": "Cold war",
+"a": "empire"
+},
+"the week's quest won": {
+"k": "quest",
+"is": "won"
+},
+"a big pile of beer in the stores": {
+"k": "stock",
+"good": "beer",
+"is": "pile"
+},
+"the Torture Chamber stands": {
+"k": "building",
+"b": "Torture Chamber"
+},
+"a Kind unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Kind"
+]
+}
+]
+},
+"the Southern Isles in a Trade alliance": {
+"k": "factions",
+"shape": "Trade alliance",
+"a": "isles"
+},
+"the Training Ground stands": {
+"k": "building",
+"b": "Training Ground"
+},
+"a unit of each of those two peoples in the company": {
+"k": "group",
+"role": null,
+"units": [
+{
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"peopleOf": "{faction}"
+}
+]
+},
+{
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"peopleOf": "{other}"
+}
+]
+}
+]
+},
+"the Dormitory stands": {
+"k": "building",
+"b": "Dormitory"
+},
+"a Craven unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Craven"
+]
+}
+]
+},
+"the Smithy at tier 3 or higher": {
+"k": "building",
+"b": "Smithy",
+"tier": 3
+},
+"favour 40 or more with the Western Kingdom": {
+"k": "favour",
+"faction": "kingdom",
+"min": 40
+},
+"the Western Kingdom in a Trade war": {
+"k": "factions",
+"shape": "Trade war",
+"a": "kingdom"
+},
+"the fort's biome: forest or taiga": {
+"k": "biome",
+"any": [
+"forest",
+"taiga"
+]
+},
+"a Greedy unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Greedy"
+]
+}
+]
+},
+"a Deceitful unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+}
+]
+},
+"the fort's biome: marsh or jungle": {
+"k": "biome",
+"any": [
+"marsh",
+"jungle"
+]
+},
+"a big pile of moonshine in the stores": {
+"k": "stock",
+"good": "moonshine",
+"is": "pile"
+},
+"the Eastern Empire in a Trade alliance": {
+"k": "factions",
+"shape": "Trade alliance",
+"a": "empire"
+},
+"the Catfolk Bazaar in a Trade alliance": {
+"k": "factions",
+"shape": "Trade alliance",
+"a": "bazaar"
+},
+"the Shrine at tier 2 or higher": {
+"k": "building",
+"b": "Shrine",
+"tier": 2
+},
+"the fort's biome: tundra, taiga or mountains": {
+"k": "biome",
+"any": [
+"tundra",
+"taiga",
+"mountains"
+]
+},
+"two units who are Nemeses": {
+"k": "pair",
+"rel": [
+"Nemesis"
+]
+},
+"a Prestige standing: A Famed Company or higher": {
+"k": "prestige",
+"min": "A Famed Company"
+},
+"favour 160 or more with the Western Kingdom": {
+"k": "favour",
+"faction": "kingdom",
+"min": 160
+},
+"the week's quest won at Nightmare": {
+"k": "quest",
+"is": "won",
+"diff": [
+"nightmare"
+]
+},
+"an Officer or Knight by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Officer",
+"Knight"
+]
+}
+]
+},
+"a year in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"weeksIn": 52
+}
+]
+},
+"the Shrine at tier 3 or higher": {
+"k": "building",
+"b": "Shrine",
+"tier": 3
+},
+"the Bathhouse's Steam room toggle on": {
+"k": "toggle",
+"b": "Bathhouse",
+"toggle": "Steam room"
+},
+"favour 160 or more with the Dragon Throne": {
+"k": "favour",
+"faction": "throne",
+"min": 160
+},
+"the Guild Hall's Velvet Banners toggle on": {
+"k": "toggle",
+"b": "Guild Hall",
+"toggle": "Velvet Banners"
+},
+"the fort's biome: savanna or plains": {
+"k": "biome",
+"any": [
+"savanna",
+"plains"
+]
+},
+"the Hunter's Lodge at tier 3 or higher": {
+"k": "building",
+"b": "Hunter's Lodge",
+"tier": 3
+},
+"the Inn at tier 3 or higher": {
+"k": "building",
+"b": "Inn",
+"tier": 3
+},
+"a Prestige standing: Sung of in Taverns or higher": {
+"k": "prestige",
+"min": "Sung of in Taverns"
+},
+"Drink short this week": {
+"k": "need",
+"need": "Drink",
+"is": "short"
+},
+"a Freed Thrall by background in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Freed Thrall"
+]
+}
+]
+},
+"six or more thralls held": {
+"k": "held",
+"what": "thrall",
+"min": 6
+},
+"the Orc Horde and the Elven Woods at War": {
+"k": "factions",
+"shape": "War",
+"a": "horde",
+"b": "woods"
+},
+"the Farm's Fertilizing toggle on": {
+"k": "toggle",
+"b": "Farm",
+"toggle": "Fertilizing"
+},
+"the fort's biome: hills or tundra": {
+"k": "biome",
+"any": [
+"hills",
+"tundra"
+]
+},
+"the Pasture stands": {
+"k": "building",
+"b": "Pasture"
+},
+"the Pasture's Salt Lick toggle on": {
+"k": "toggle",
+"b": "Pasture",
+"toggle": "Salt Lick"
+},
+"the fort's biome: mountains or jungle": {
+"k": "biome",
+"any": [
+"mountains",
+"jungle"
+]
+},
+"the Pasture at tier 2 or higher": {
+"k": "building",
+"b": "Pasture",
+"tier": 2
+},
+"the Hunter's Lodge stands": {
+"k": "building",
+"b": "Hunter's Lodge"
+},
+"the Hunter's Lodge's Snares toggle on": {
+"k": "toggle",
+"b": "Hunter's Lodge",
+"toggle": "Snares"
+},
+"the fort's biome: riverlands or waterside": {
+"k": "biome",
+"any": [
+"riverlands",
+"waterside"
+]
+},
+"the Hunter's Lodge's Cage Traps toggle on": {
+"k": "toggle",
+"b": "Hunter's Lodge",
+"toggle": "Cage Traps"
+},
+"the Work Yard stands": {
+"k": "building",
+"b": "Work Yard"
+},
+"the Work Yard's Work Boots toggle on": {
+"k": "toggle",
+"b": "Work Yard",
+"toggle": "Work Boots"
+},
+"the Mine's Candles toggle on": {
+"k": "toggle",
+"b": "Mine",
+"toggle": "Candles"
+},
+"the Mine stands": {
+"k": "building",
+"b": "Mine"
+},
+"the Mine's Blasting toggle on": {
+"k": "toggle",
+"b": "Mine",
+"toggle": "Blasting"
+},
+"the Museum stands": {
+"k": "building",
+"b": "Museum"
+},
+"the Workshop stands": {
+"k": "building",
+"b": "Workshop"
+},
+"the Workshop's Blueprints toggle on": {
+"k": "toggle",
+"b": "Workshop",
+"toggle": "Blueprints"
+},
+"the Workshop's Iron Tools toggle on": {
+"k": "toggle",
+"b": "Workshop",
+"toggle": "Iron Tools"
+},
+"the Tailor stands": {
+"k": "building",
+"b": "Tailor"
+},
+"the Tailor's Dye Vats toggle on": {
+"k": "toggle",
+"b": "Tailor",
+"toggle": "Dye Vats"
+},
+"the Tailor's Fulling toggle on": {
+"k": "toggle",
+"b": "Tailor",
+"toggle": "Fulling"
+},
+"the Smithy stands": {
+"k": "building",
+"b": "Smithy"
+},
+"the Smithy's Coal Hearth toggle on": {
+"k": "toggle",
+"b": "Smithy",
+"toggle": "Coal Hearth"
+},
+"the Smithy's Smith's Gloves toggle on": {
+"k": "toggle",
+"b": "Smithy",
+"toggle": "Smith's Gloves"
+},
+"the Alchemy Lab's Crucibles toggle on": {
+"k": "toggle",
+"b": "Alchemy Lab",
+"toggle": "Crucibles"
+},
+"the Alchemy Lab stands": {
+"k": "building",
+"b": "Alchemy Lab"
+},
+"the Alchemy Lab's Catalysts toggle on": {
+"k": "toggle",
+"b": "Alchemy Lab",
+"toggle": "Catalysts"
+},
+"the fort's biome: jungle or forest": {
+"k": "biome",
+"any": [
+"jungle",
+"forest"
+]
+},
+"the Apothecary stands": {
+"k": "building",
+"b": "Apothecary"
+},
+"the Apothecary's Wooden Mortars toggle on": {
+"k": "toggle",
+"b": "Apothecary",
+"toggle": "Wooden Mortars"
+},
+"the Kitchen's Firewood toggle on": {
+"k": "toggle",
+"b": "Kitchen",
+"toggle": "Firewood"
+},
+"the Kitchen stands": {
+"k": "building",
+"b": "Kitchen"
+},
+"the Kitchen's Ice Cellar toggle on": {
+"k": "toggle",
+"b": "Kitchen",
+"toggle": "Ice Cellar"
+},
+"a big pile of grain in the stores": {
+"k": "stock",
+"good": "grain",
+"is": "pile"
+},
+"the Brewery's Priming Sugar toggle on": {
+"k": "toggle",
+"b": "Brewery",
+"toggle": "Priming Sugar"
+},
+"the Brewery stands": {
+"k": "building",
+"b": "Brewery"
+},
+"the Brewery's Bottling toggle on": {
+"k": "toggle",
+"b": "Brewery",
+"toggle": "Bottling"
+},
+"the Shrine's Prayer Scrolls toggle on": {
+"k": "toggle",
+"b": "Shrine",
+"toggle": "Prayer Scrolls"
+},
+"the Scriptorium stands": {
+"k": "building",
+"b": "Scriptorium"
+},
+"the fort's biome: volcanic or mountains": {
+"k": "biome",
+"any": [
+"volcanic",
+"mountains"
+]
+},
+"the Mage Tower's Gem Foci toggle on": {
+"k": "toggle",
+"b": "Mage Tower",
+"toggle": "Gem Foci"
+},
+"the Scriptorium's Candlelight toggle on": {
+"k": "toggle",
+"b": "Scriptorium",
+"toggle": "Candlelight"
+},
+"the Atelier stands": {
+"k": "building",
+"b": "Atelier"
+},
+"the Atelier's Pigments toggle on": {
+"k": "toggle",
+"b": "Atelier",
+"toggle": "Pigments"
+},
+"a Clumsy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+}
+]
+},
+"works at the Atelier": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Atelier"
+]
+}
+]
+},
+"a Very Handsome or Very Beautiful unit in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Very Handsome",
+"Very Beautiful"
+]
+}
+]
+},
+"the Mess Hall stands": {
+"k": "building",
+"b": "Mess Hall"
+},
+"the Tavern's Mead toggle on": {
+"k": "toggle",
+"b": "Tavern",
+"toggle": "Mead"
+},
+"the Bathhouse's Salt scrub toggle on": {
+"k": "toggle",
+"b": "Bathhouse",
+"toggle": "Salt scrub"
+},
+"the Laundry stands": {
+"k": "building",
+"b": "Laundry"
+},
+"the Infirmary stands": {
+"k": "building",
+"b": "Infirmary"
+},
+"the Dormitory's Plank bunks toggle on": {
+"k": "toggle",
+"b": "Dormitory",
+"toggle": "Plank bunks"
+},
+"the Laundry's Hats toggle on": {
+"k": "toggle",
+"b": "Laundry",
+"toggle": "Hats"
+},
+"the Port stands": {
+"k": "building",
+"b": "Port"
+},
+"the Library's Reading Room toggle on": {
+"k": "toggle",
+"b": "Library",
+"toggle": "Reading Room"
+},
+"the Salon stands": {
+"k": "building",
+"b": "Salon"
+},
+"the Armory's Oiling toggle on": {
+"k": "toggle",
+"b": "Armory",
+"toggle": "Oiling"
+},
+"the Farm at tier 2 or higher": {
+"k": "building",
+"b": "Farm",
+"tier": 2
+},
+"the fort's biome: jungle or riverlands": {
+"k": "biome",
+"any": [
+"jungle",
+"riverlands"
+]
+},
+"the fort's biome: savanna or desert": {
+"k": "biome",
+"any": [
+"savanna",
+"desert"
+]
+},
+"the fort's biome: desert or marsh": {
+"k": "biome",
+"any": [
+"desert",
+"marsh"
+]
+},
+"the Mine at tier 3 or higher": {
+"k": "building",
+"b": "Mine",
+"tier": 3
+},
+"the fort's biome: desert or waterside": {
+"k": "biome",
+"any": [
+"desert",
+"waterside"
+]
+},
+"a Patient unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Patient"
+]
+}
+]
+},
+"works at the Brewery": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Brewery"
+]
+}
+]
+},
+"a Gregarious unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Gregarious"
+]
+}
+]
+},
+"works at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a Lazy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+}
+]
+},
+"a Courtier by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Courtier"
+]
+}
+]
+},
+"works at the Tailor": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Tailor"
+]
+}
+]
+},
+"the Atelier at tier 2 or higher": {
+"k": "building",
+"b": "Atelier",
+"tier": 2
+},
+"a Fickle unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Fickle"
+]
+}
+]
+},
+"works at the Mage Tower": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mage Tower"
+]
+}
+]
+},
+"the Scriptorium at tier 2 or higher": {
+"k": "building",
+"b": "Scriptorium",
+"tier": 2
+},
+"the Apothecary at tier 2 or higher": {
+"k": "building",
+"b": "Apothecary",
+"tier": 2
+},
+"the Mage Tower at tier 2 or higher": {
+"k": "building",
+"b": "Mage Tower",
+"tier": 2
+},
+"a Clever unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clever"
+]
+}
+]
+},
+"works at the Alchemy Lab": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Alchemy Lab"
+]
+}
+]
+},
+"a Dim unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Dim"
+]
+}
+]
+},
+"works at the Apothecary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Apothecary"
+]
+}
+]
+},
+"the Tavern's Beer toggle on": {
+"k": "toggle",
+"b": "Tavern",
+"toggle": "Beer"
+},
+"the Common Room at tier 2 or higher": {
+"k": "building",
+"b": "Common Room",
+"tier": 2
+},
+"the Mess Hall's Meal toggle on": {
+"k": "toggle",
+"b": "Mess Hall",
+"toggle": "Meal"
+},
+"the Kitchen at tier 2 or higher": {
+"k": "building",
+"b": "Kitchen",
+"tier": 2
+},
+"the fort's biome: mountains": {
+"k": "biome",
+"any": [
+"mountains"
+]
+},
+"the Mine at tier 2 or higher": {
+"k": "building",
+"b": "Mine",
+"tier": 2
+},
+"the Kitchen at tier 4": {
+"k": "building",
+"b": "Kitchen",
+"tier": 4,
+"exact": true
+},
+"the Brewery's Lagering toggle on": {
+"k": "toggle",
+"b": "Brewery",
+"toggle": "Lagering"
+},
+"the fort's biome: riverlands": {
+"k": "biome",
+"any": [
+"riverlands"
+]
+},
+"the fort's biome: plains": {
+"k": "biome",
+"any": [
+"plains"
+]
+},
+"the Farm's Steel Ploughs toggle on": {
+"k": "toggle",
+"b": "Farm",
+"toggle": "Steel Ploughs"
+},
+"the Mine's Hoists toggle on": {
+"k": "toggle",
+"b": "Mine",
+"toggle": "Hoists"
+},
+"the Workshop's Lightning Lathes toggle on": {
+"k": "toggle",
+"b": "Workshop",
+"toggle": "Lightning Lathes"
+},
+"the Smithy's Fire Forge toggle on": {
+"k": "toggle",
+"b": "Smithy",
+"toggle": "Fire Forge"
+},
+"the Tailor's Mechanical Looms toggle on": {
+"k": "toggle",
+"b": "Tailor",
+"toggle": "Mechanical Looms"
+},
+"the Pasture's Blessed Herd toggle on": {
+"k": "toggle",
+"b": "Pasture",
+"toggle": "Blessed Herd"
+},
+"the Apothecary's Tinctures toggle on": {
+"k": "toggle",
+"b": "Apothecary",
+"toggle": "Tinctures"
+},
+"the Kitchen at tier 3 or higher": {
+"k": "building",
+"b": "Kitchen",
+"tier": 3
+},
+"the Atelier's Lapis Blue toggle on": {
+"k": "toggle",
+"b": "Atelier",
+"toggle": "Lapis Blue"
+},
+"the Mage Tower at tier 3 or higher": {
+"k": "building",
+"b": "Mage Tower",
+"tier": 3
+},
+"the Library's Copying toggle on": {
+"k": "toggle",
+"b": "Library",
+"toggle": "Copying"
+},
+"the Scriptorium at tier 3 or higher": {
+"k": "building",
+"b": "Scriptorium",
+"tier": 3
+},
+"the Hunter's Lodge at tier 2 or higher": {
+"k": "building",
+"b": "Hunter's Lodge",
+"tier": 2
+},
+"the Brewery at tier 3 or higher": {
+"k": "building",
+"b": "Brewery",
+"tier": 3
+},
+"the Mine at tier 4": {
+"k": "building",
+"b": "Mine",
+"tier": 4,
+"exact": true
+},
+"the Farm at tier 3 or higher": {
+"k": "building",
+"b": "Farm",
+"tier": 3
+},
+"the Tailor at tier 3 or higher": {
+"k": "building",
+"b": "Tailor",
+"tier": 3
+},
+"the fort's biome: desert, savanna or plains": {
+"k": "biome",
+"any": [
+"desert",
+"savanna",
+"plains"
+]
+},
+"the fort's biome: forest or hills": {
+"k": "biome",
+"any": [
+"forest",
+"hills"
+]
+},
+"the Workshop at tier 2 or higher": {
+"k": "building",
+"b": "Workshop",
+"tier": 2
+},
+"a Cook by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Cook"
+]
+}
+]
+},
+"a Greedy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Greedy"
+]
+}
+]
+},
+"a Muscular or Burly unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Bara",
+"Bear"
+]
+}
+]
+},
+"a Cooking skill at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Cooking"
+]
+}
+]
+},
+"a southerner": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"southerner"
+]
+}
+]
+},
+"a Smith by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith"
+]
+}
+]
+},
+"works at the Smithy": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Smithy"
+]
+}
+]
+},
+"a Hunk or Athletic unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Hunk",
+"Athletic"
+]
+}
+]
+},
+"a Reckless unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Reckless"
+]
+}
+]
+},
+"a Wrathful unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Wrathful"
+]
+}
+]
+},
+"a dragonkin": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"dragonkin"
+]
+}
+]
+},
+"a wolfkin": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"wolfkin"
+]
+}
+]
+},
+"a Farmer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer"
+]
+}
+]
+},
+"works at the Farm": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Farm"
+]
+}
+]
+},
+"a Strong unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Strong"
+]
+}
+]
+},
+"a Kind unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Kind"
+]
+}
+]
+},
+"works at the Pasture": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Pasture"
+]
+}
+]
+},
+"a Farmer or Freed Thrall by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer",
+"Freed Thrall"
+]
+}
+]
+},
+"a catfolk": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"catfolk"
+]
+}
+]
+},
+"works at the Hunter's Lodge": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Hunter's Lodge"
+]
+}
+]
+},
+"a Sharp-eyed unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mark": [
+"Sharp-eyed"
+]
+}
+]
+},
+"a Craven unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Craven"
+]
+}
+]
+},
+"a Shaman or Witch by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman",
+"Witch"
+]
+}
+]
+},
+"an Athletic unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Athletic"
+]
+}
+]
+},
+"works at the Work Yard": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Work Yard"
+]
+}
+]
+},
+"a Laborer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Laborer"
+]
+}
+]
+},
+"a Weak unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Weak"
+]
+}
+]
+},
+"a Stubborn unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Stubborn"
+]
+}
+]
+},
+"a Thug by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thug"
+]
+}
+]
+},
+"a Tough unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Tough"
+]
+}
+]
+},
+"works at the Mine": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mine"
+]
+}
+]
+},
+"an orc": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+]
+},
+"a Pessimist": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Pessimist"
+]
+}
+]
+},
+"a dragonkin or Short unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"any": [
+{
+"race": [
+"dragonkin"
+]
+},
+{
+"body": [
+"Short"
+]
+}
+]
+}
+]
+},
+"works at the Workshop": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Workshop"
+]
+}
+]
+},
+"a perfectionist (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"perfectionist"
+]
+}
+]
+},
+"a Diligent unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+}
+]
+},
+"a Sailor by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor"
+]
+}
+]
+},
+"an elf": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"elf"
+]
+}
+]
+},
+"a Very Beautiful or Very Handsome unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Very Beautiful",
+"Very Handsome"
+]
+}
+]
+},
+"a Noble by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Noble"
+]
+}
+]
+},
+"a Freed Thrall by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Freed Thrall"
+]
+}
+]
+},
+"a Quiet unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Quiet"
+]
+}
+]
+},
+"a Wizard or Scholar by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Wizard",
+"Scholar"
+]
+}
+]
+},
+"a Witch by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Witch"
+]
+}
+]
+},
+"a Physician by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Physician"
+]
+}
+]
+},
+"a Temperate unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Temperate"
+]
+}
+]
+},
+"a Deceitful unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+}
+]
+},
+"a drunkard (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"drunkard"
+]
+}
+]
+},
+"a Monk by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Monk"
+]
+}
+]
+},
+"a northerner": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"northerner"
+]
+}
+]
+},
+"a Priest by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Priest"
+]
+}
+]
+},
+"works at the Shrine": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Shrine"
+]
+}
+]
+},
+"a Zealous unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Zealous"
+]
+}
+]
+},
+"a Cynical unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Cynical"
+]
+}
+]
+},
+"a Lustful unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lustful"
+]
+}
+]
+},
+"a Scholar by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Scholar"
+]
+}
+]
+},
+"works at the Scriptorium": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Scriptorium"
+]
+}
+]
+},
+"an Entertainer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Entertainer"
+]
+}
+]
+},
+"a Proud unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Proud"
+]
+}
+]
+},
+"a Depressive unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Depressive"
+]
+}
+]
+},
+"a Very Handsome or Very Beautiful unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Very Handsome",
+"Very Beautiful"
+]
+}
+]
+},
+"works at the Mess Hall": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mess Hall"
+]
+}
+]
+},
+"works at the Tavern": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Tavern"
+]
+}
+]
+},
+"a Merchant by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Merchant"
+]
+}
+]
+},
+"works at the Bathhouse": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Bathhouse"
+]
+}
+]
+},
+"works at the Laundry": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Laundry"
+]
+}
+]
+},
+"a Burly or Beefy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Bear",
+"Musclegut"
+]
+}
+]
+},
+"works at the Infirmary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Infirmary"
+]
+}
+]
+},
+"works at the Common Room": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Common Room"
+]
+}
+]
+},
+"a showman (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"showman"
+]
+}
+]
+},
+"a gambler (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"gambler"
+]
+}
+]
+},
+"works at the Dormitory": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Dormitory"
+]
+}
+]
+},
+"a Cruel unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+}
+]
+},
+"works at the Torture Chamber": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Torture Chamber"
+]
+}
+]
+},
+"works at the Captive Market": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Captive Market"
+]
+}
+]
+},
+"an Honest unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Honest"
+]
+}
+]
+},
+"works at the Inn": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Inn"
+]
+}
+]
+},
+"a Scarred unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mark": [
+"Scarred"
+]
+}
+]
+},
+"a Soldier by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"works at the Training Ground": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Training Ground"
+]
+}
+]
+},
+"a Hunk or Muscular unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Hunk",
+"Bara"
+]
+}
+]
+},
+"works at the Training Pit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Training Pit"
+]
+}
+]
+},
+"a Calm unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Calm"
+]
+}
+]
+},
+"a Courtier or Noble by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Courtier",
+"Noble"
+]
+}
+]
+},
+"works at the Embassy": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Embassy"
+]
+}
+]
+},
+"a blunt (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"blunt"
+]
+}
+]
+},
+"a unit whose people's faction is at War": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"factionAt": [
+"War"
+]
+}
+]
+},
+"a nerd (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"nerd"
+]
+}
+]
+},
+"works at the Library": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Library"
+]
+}
+]
+},
+"a Defiant thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Defiant"
+]
+}
+]
+},
+"works at the Colosseum": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Colosseum"
+]
+}
+]
+},
+"a Fearful thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Fearful"
+]
+}
+]
+},
+"works at the Salon": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Salon"
+]
+}
+]
+},
+"a Hunter by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Hunter"
+]
+}
+]
+},
+"works at the Tournament Grounds": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Tournament Grounds"
+]
+}
+]
+},
+"works at the Museum": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Museum"
+]
+}
+]
+},
+"works at the Garden": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Garden"
+]
+}
+]
+},
+"works at the Zoo": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Zoo"
+]
+}
+]
+},
+"an Officer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Officer"
+]
+}
+]
+},
+"works at the Guild Hall": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Guild Hall"
+]
+}
+]
+},
+"a Soldier or Mercenary by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier",
+"Mercenary"
+]
+}
+]
+},
+"works at the Armory": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Armory"
+]
+}
+]
+},
+"works at the Port": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Port"
+]
+}
+]
+},
+"a newcomer (under 4 weeks)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"a Nature skill at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Nature"
+]
+}
+]
+},
+"Morale held at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"morale": "cap"
+}
+]
+},
+"a level-up this week": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"levelledUp": true
+}
+]
+},
+"an Earnest worker thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Earnest worker"
+]
+}
+]
+},
+"a Docile thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Docile"
+]
+}
+]
+},
+"a Masochistic thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Masochistic"
+]
+}
+]
+},
+"a Resentful thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Resentful"
+]
+}
+]
+},
+"a Perfectly trained thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Perfectly trained"
+]
+}
+]
+},
+"a Cheerful survivor thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Cheerful survivor"
+]
+}
+]
+},
+"a Schemer thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Schemer"
+]
+}
+]
+},
+"a Serene thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Serene"
+]
+}
+]
+},
+"a Blind loyalty thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Blind loyalty"
+]
+}
+]
+},
+"an Optimist": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Optimist"
+]
+}
+]
+},
+"a Sanguine unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Sanguine"
+]
+}
+]
+},
+"the only orc in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"orc"
+]
+},
+{
+"onlyRace": true
+}
+]
+},
+"12 weeks or more in": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"weeksIn": 12
+}
+]
+},
+"the only elf in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"elf"
+]
+},
+{
+"onlyRace": true
+}
+]
+},
+"a Muscular unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Bara"
+]
+}
+]
+},
+"a Voluptuous or Curvy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Voluptuous",
+"Curvy"
+]
+}
+]
+},
+"a Tall unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Tall"
+]
+}
+]
+},
+"a Brave unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Brave"
+]
+}
+]
+},
+"a Humble unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Humble"
+]
+}
+]
+},
+"the Holy Day": {
+"k": "calendar",
+"is": "holyDay"
+},
+"a Nimble unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Nimble"
+]
+}
+]
+},
+"a Frail unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Frail"
+]
+}
+]
+},
+"a Mature unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Mature"
+]
+}
+]
+},
+"a Hunk": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Hunk"
+]
+}
+]
+},
+"a Beefy or Chubby unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Musclegut",
+"Chubby"
+]
+}
+]
+},
+"a haunted veteran (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"haunted veteran"
+]
+}
+]
+},
+"a glutton or foodie (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"glutton",
+"foodie"
+]
+}
+]
+},
+"a grump or curmudgeon (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"grump",
+"curmudgeon"
+]
+}
+]
+},
+"the fort's biome: desert or mountains": {
+"k": "biome",
+"any": [
+"desert",
+"mountains"
+]
+},
+"captives held": {
+"k": "held",
+"what": "captive",
+"min": 1
+},
+"a 1★ merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"stars": {
+"min": 1,
+"max": 1
+}
+}
+]
+},
+"Lv 10 or higher": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"level": {
+"min": 10
+}
+}
+]
+},
+"lives in the Dormitory": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"room": "Dormitory"
+}
+]
+},
+"a Knight by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Knight"
+]
+}
+]
+},
+"an old hand (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"old hand"
+]
+}
+]
+},
+"two years in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"weeksIn": 104
+}
+]
+},
+"a Craven unit in the week's squad": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Craven"
+]
+},
+{
+"squad": true
+}
+]
+},
+"lives in a room whose Style matches its race": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"roomStyleMatch": true
+}
+]
+},
+"an easterner": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"easterner"
+]
+}
+]
+},
+"a Calm or Patient unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Calm",
+"Patient"
+]
+}
+]
+},
+"a westerner": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"westerner"
+]
+}
+]
+},
+"a Longing thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Longing"
+]
+}
+]
+},
+"a Captured noble thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Captured noble"
+]
+}
+]
+},
+"a Broken will thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Broken will"
+]
+}
+]
+},
+"a Brainwashed thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Brainwashed"
+]
+}
+]
+},
+"a Menacing thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Menacing"
+]
+}
+]
+},
+"works at the Work Yard or the Mine": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Work Yard",
+"Mine"
+]
+}
+]
+},
+"a Violent thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Violent"
+]
+}
+]
+},
+"a Content in slavery thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Content in slavery"
+]
+}
+]
+},
+"a Shy thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Shy"
+]
+}
+]
+},
+"a Resigned thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Resigned"
+]
+}
+]
+},
+"an Unruffled thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Unruffled"
+]
+}
+]
+},
+"a Dramatic thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Dramatic"
+]
+}
+]
+},
+"a Devoted thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Devoted"
+]
+}
+]
+},
+"a Charmer thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Charmer"
+]
+}
+]
+},
+"a Gagged obedient thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Gagged obedient"
+]
+}
+]
+},
+"a Gagged defiant thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Gagged defiant"
+]
+}
+]
+},
+"an Enduring thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Enduring"
+]
+}
+]
+},
+"works at the Farm or the Pasture": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Farm",
+"Pasture"
+]
+}
+]
+},
+"a Cold thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Cold"
+]
+}
+]
+},
+"a Sailor or Laborer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor",
+"Laborer"
+]
+}
+]
+},
+"an orc or Beefy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"any": [
+{
+"race": [
+"orc"
+]
+},
+{
+"bodyType": [
+"Musclegut"
+]
+}
+]
+}
+]
+},
+"a Strong or Burly unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"any": [
+{
+"body": [
+"Strong"
+]
+},
+{
+"bodyType": [
+"Bear"
+]
+}
+]
+}
+]
+},
+"a workaholic (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"workaholic"
+]
+}
+]
+},
+"a Soldier, Knight or Mercenary by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier",
+"Knight",
+"Mercenary"
+]
+}
+]
+},
+"a first kill this week": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"firstKill": true
+}
+]
+},
+"a Brave unit in the week's squad": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Brave"
+]
+},
+{
+"squad": true
+}
+]
+},
+"the Northern Jarldom at War": {
+"k": "factions",
+"shape": "War",
+"a": "jarldom"
+},
+"a Wrathful unit in the week's squad": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Wrathful"
+]
+},
+{
+"squad": true
+}
+]
+},
+"the fort's biome: jungle or savanna": {
+"k": "biome",
+"any": [
+"jungle",
+"savanna"
+]
+},
+"a Trainer at the Training Ground": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"job": "Trainer",
+"works": [
+"Training Ground"
+]
+}
+]
+},
+"a Thief by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief"
+]
+}
+]
+},
+"a Clever thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"body": [
+"Clever"
+]
+}
+]
+},
+"a Willing thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Willing"
+]
+}
+]
+},
+"in a lesson at the Training Pit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"lesson": "any",
+"at": "Training Pit"
+}
+]
+},
+"a Devoted or Earnest worker thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Devoted",
+"Earnest worker"
+]
+}
+]
+},
+"works at the Kitchen, Laundry or Dormitory": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Kitchen",
+"Laundry",
+"Dormitory"
+]
+}
+]
+},
+"an Obsessive thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Obsessive"
+]
+}
+]
+},
+"the Library stands": {
+"k": "building",
+"b": "Library"
+},
+"a Shaman by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman"
+]
+}
+]
+},
+"Prestige: Talk of the Town or higher": {
+"k": "prestige",
+"min": "Talk of the Town"
+},
+"a Wizard by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Wizard"
+]
+}
+]
+},
+"works at the Smithy or the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Smithy",
+"Kitchen"
+]
+}
+]
+},
+"back from a Merc loan this week": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"loan": "back"
+}
+]
+},
+"no Job this week": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"idle": true
+}
+]
+},
+"a Brave or Reckless unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Brave",
+"Reckless"
+]
+}
+]
+},
+"works at the Tavern or the Salon": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Tavern",
+"Salon"
+]
+}
+]
+},
+"works at the Scriptorium or the Library": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Scriptorium",
+"Library"
+]
+}
+]
+},
+"a Knight or Officer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Knight",
+"Officer"
+]
+}
+]
+},
+"a Temperate or Patient unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Temperate",
+"Patient"
+]
+}
+]
+},
+"a Gagged defiant or Violent thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Gagged defiant",
+"Violent"
+]
+}
+]
+},
+"works at the Mess Hall or the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mess Hall",
+"Kitchen"
+]
+}
+]
+},
+"works at the Dormitory or the Laundry": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Dormitory",
+"Laundry"
+]
+}
+]
+},
+"works at the Work Yard or the Farm": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Work Yard",
+"Farm"
+]
+}
+]
+},
+"a Trainer at the Training Ground or the Training Pit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"job": "Trainer",
+"works": [
+"Training Ground",
+"Training Pit"
+]
+}
+]
+},
+"a spoiled rich or snob (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"spoiled rich",
+"snob"
+]
+}
+]
+},
+"works at a production building": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"worksCategory": [
+"Gatherers",
+"Workshops"
+]
+}
+]
+},
+"the fort's biome: forest, jungle or taiga": {
+"k": "biome",
+"any": [
+"forest",
+"jungle",
+"taiga"
+]
+},
+"a Noble or Knight by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Noble",
+"Knight"
+]
+}
+]
+},
+"the Tournament Grounds or Training Ground stands": {
+"k": "building",
+"any": [
+"Tournament Grounds",
+"Training Ground"
+]
+},
+"a wolfkin or catfolk": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"wolfkin",
+"catfolk"
+]
+}
+]
+},
+"a Smith or Artisan by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith",
+"Artisan"
+]
+}
+]
+},
+"a Diligent or Earnest worker thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"any": [
+{
+"trait": [
+"Diligent"
+]
+},
+{
+"temperament": [
+"Earnest worker"
+]
+}
+]
+}
+]
+},
+"a Content in slavery or Enduring thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Content in slavery",
+"Enduring"
+]
+}
+]
+},
+"a Shaman or Priest by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman",
+"Priest"
+]
+}
+]
+},
+"in a lesson at the Training Ground": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"lesson": "any",
+"at": "Training Ground"
+}
+]
+},
+"off-screen kin: a letter from home": {
+"k": "kin",
+"tie": "offscreen"
+},
+"the week's quest lost at Nightmare": {
+"k": "quest",
+"is": "lost",
+"diff": [
+"nightmare"
+]
+},
+"a Craven or Pessimist unit in the week's squad": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"any": [
+{
+"trait": [
+"Craven"
+]
+},
+{
+"mood": [
+"Pessimist"
+]
+}
+]
+},
+{
+"squad": true
+}
+]
+},
+"a Deceitful or Greedy unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful",
+"Greedy"
+]
+}
+]
+},
+"works at the Workshop or the Smithy": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Workshop",
+"Smithy"
+]
+}
+]
+},
+"a Resentful or Defiant thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Resentful",
+"Defiant"
+]
+}
+]
+},
+"a narcissist or braggart (archetype)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"archetype": [
+"narcissist",
+"braggart"
+]
+}
+]
+},
+"the week's quest lost at Hard or Nightmare": {
+"k": "quest",
+"is": "lost",
+"diff": [
+"hard",
+"nightmare"
+]
+},
+"a Courtier or Entertainer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Courtier",
+"Entertainer"
+]
+}
+]
+},
+"works at the Tavern or the Inn": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Tavern",
+"Inn"
+]
+}
+]
+},
+"a Masochistic or Enduring thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Masochistic",
+"Enduring"
+]
+}
+]
+},
+"a Mercenary or Officer by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Mercenary",
+"Officer"
+]
+}
+]
+},
+"a Smithing, Crafting or Tailoring skill at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Smithing",
+"Crafting",
+"Tailoring"
+]
+}
+]
+},
+"works at the Smithy, Workshop or Tailor": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Smithy",
+"Workshop",
+"Tailor"
+]
+}
+]
+},
+"a Wizard or Witch by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Wizard",
+"Witch"
+]
+}
+]
+},
+"a Willing or Devoted thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Willing",
+"Devoted"
+]
+}
+]
+},
+"Prestige: A Trusted Company or higher": {
+"k": "prestige",
+"min": "A Trusted Company"
+},
+"a Defiant or Violent thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Defiant",
+"Violent"
+]
+}
+]
+},
+"works at the Smithy, Workshop or Alchemy Lab": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Smithy",
+"Workshop",
+"Alchemy Lab"
+]
+}
+]
+},
+"works at the Mess Hall, Kitchen or Tavern": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mess Hall",
+"Kitchen",
+"Tavern"
+]
+}
+]
+},
+"a Violent or Gagged defiant thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Violent",
+"Gagged defiant"
+]
+}
+]
+},
+"a merc downed on the week's quest": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"quest": "down"
+}
+]
+},
+"a Smithing skill at 4★ or more": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skill": {
+"name": [
+"Smithing"
+],
+"minStar": 4
+}
+}
+]
+},
+"the Orc Horde's favour with the company is high": {
+"k": "favour",
+"faction": "horde",
+"min": 40
+},
+"the Library at tier 2 or higher": {
+"k": "building",
+"b": "Library",
+"tier": 2
+},
+"the Eastern Empire's favour with the company is high": {
+"k": "favour",
+"faction": "empire",
+"min": 40
+},
+"the Western Kingdom's favour with the company is high": {
+"k": "favour",
+"faction": "kingdom",
+"min": 40
+},
+"an Artisan by background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Artisan"
+]
+}
+]
+},
+"a Leadership skill at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Leadership"
+]
+}
+]
+},
+"a Devoted or Blind loyalty thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Devoted",
+"Blind loyalty"
+]
+}
+]
+},
+"works at the Colosseum or the Training Pit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Colosseum",
+"Training Pit"
+]
+}
+]
+},
+"in a lesson whose Trainer is a thrall": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"lesson": "trainee",
+"trainerUnit": "thrall"
+}
+]
+},
+"a Greedy or Deceitful unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Greedy",
+"Deceitful"
+]
+}
+]
+},
+"works at the Armory, Guild Hall or Captive Market": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Armory",
+"Guild Hall",
+"Captive Market"
+]
+}
+]
+},
+"an orc or northerner": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"race": [
+"orc",
+"northerner"
+]
+}
+]
+},
+"a Resentful or Gagged defiant thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Resentful",
+"Gagged defiant"
+]
+}
+]
+},
+"works at the Library or the Scriptorium": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Library",
+"Scriptorium"
+]
+}
+]
+},
+"relation: Friends": {
+"k": "pair",
+"rel": [
+"Friend"
+]
+},
+"{B} a newcomer (under 4 weeks)": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"relation: Good friends": {
+"k": "pair",
+"rel": [
+"Good friend"
+]
+},
+"{A} Strong": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Strong"
+]
+}
+]
+},
+"relation: Best friends": {
+"k": "pair",
+"rel": [
+"Best friend"
+]
+},
+"{A} Fickle": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Fickle"
+]
+}
+]
+},
+"{A} Kind": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Kind"
+]
+}
+]
+},
+"{A} levelled up this week": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"levelledUp": true
+}
+]
+},
+"{A} a Scholar": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Scholar"
+]
+}
+]
+},
+"{A} a Scholar or Priest": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Scholar",
+"Priest"
+]
+}
+]
+},
+"{A} away on a Merc loan": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"loan": "away"
+}
+]
+},
+"{A} a Soldier": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"{A} a Soldier, Knight or Mercenary": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier",
+"Knight",
+"Mercenary"
+]
+}
+]
+},
+"{B} holds the Homesick moodlet": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"moodlet": "Homesick"
+}
+]
+},
+"{A} Deceitful": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+}
+]
+},
+"{A} Scarred": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"mark": [
+"Scarred"
+]
+}
+]
+},
+"{A} Clumsy": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+}
+]
+},
+"{A} an orc": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+]
+},
+"{B} an elf": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"elf"
+]
+}
+]
+},
+"{A} a wolfkin": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"wolfkin"
+]
+}
+]
+},
+"{B} a southerner": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"southerner"
+]
+}
+]
+},
+"{A}'s people's faction at War": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"factionAt": [
+"War"
+]
+}
+]
+},
+"{A}'s people's faction in a Trade war": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"factionAt": [
+"Trade war"
+]
+}
+]
+},
+"{A} a year in the company": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"weeksIn": 52
+}
+]
+},
+"{A} a Merchant": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Merchant"
+]
+}
+]
+},
+"{B} Quiet": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Quiet"
+]
+}
+]
+},
+"{A} Gregarious": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Gregarious"
+]
+}
+]
+},
+"{A} a Smith": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith"
+]
+}
+]
+},
+"{B} works at the Smithy": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Smithy"
+]
+}
+]
+},
+"{A} a Hunter": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Hunter"
+]
+}
+]
+},
+"{B} works at the Hunter's Lodge": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Hunter's Lodge"
+]
+}
+]
+},
+"{A} Diligent": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+}
+]
+},
+"{B} Diligent": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+}
+]
+},
+"{A} Proud": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Proud"
+]
+}
+]
+},
+"{B} Proud": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Proud"
+]
+}
+]
+},
+"{A} a Shaman": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman"
+]
+}
+]
+},
+"the fort's biome: forest or jungle": {
+"k": "biome",
+"any": [
+"forest",
+"jungle"
+]
+},
+"{B} a Thief": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief"
+]
+}
+]
+},
+"{A} a Courtier": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Courtier"
+]
+}
+]
+},
+"{A} a Sailor": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor"
+]
+}
+]
+},
+"{A} a Thief": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief"
+]
+}
+]
+},
+"{A} a Sailor or Mercenary": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor",
+"Mercenary"
+]
+}
+]
+},
+"{A} a northerner": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"northerner"
+]
+}
+]
+},
+"{A} Greedy": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Greedy"
+]
+}
+]
+},
+"{A} a Cook": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Cook"
+]
+}
+]
+},
+"{B} the only one of their people in the company (12+ weeks)": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"onlyRace": true
+},
+{
+"weeksIn": 12
+}
+]
+},
+"{A} Craven": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Craven"
+]
+}
+]
+},
+"{A} an Entertainer": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Entertainer"
+]
+}
+]
+},
+"{A} Reckless": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Reckless"
+]
+}
+]
+},
+"{A} Depressive": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Depressive"
+]
+}
+]
+},
+"{B} Deceitful": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+}
+]
+},
+"relation: Rivals": {
+"k": "pair",
+"rel": [
+"Rival"
+]
+},
+"{B} Strong": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Strong"
+]
+}
+]
+},
+"relation: Nemesis": {
+"k": "pair",
+"rel": [
+"Nemesis"
+]
+},
+"{A} Wrathful": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Wrathful"
+]
+}
+]
+},
+"{A} Sharp-eyed": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"mark": [
+"Sharp-eyed"
+]
+}
+]
+},
+"{A} works at the Work Yard": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Work Yard"
+]
+}
+]
+},
+"{A} a Physician": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Physician"
+]
+}
+]
+},
+"{B} a wolfkin or northerner": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"wolfkin",
+"northerner"
+]
+}
+]
+},
+"{A} works at the Hunter's Lodge": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Hunter's Lodge"
+]
+}
+]
+},
+"{A} works at the Farm": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Farm"
+]
+}
+]
+},
+"{B} Wrathful": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Wrathful"
+]
+}
+]
+},
+"relation: lovers": {
+"k": "pair",
+"rel": [
+"lovers"
+]
+},
+"{A} Quiet": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Quiet"
+]
+}
+]
+},
+"{A} a newcomer (under 4 weeks)": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"{A} Stubborn": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Stubborn"
+]
+}
+]
+},
+"{A} Lustful": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lustful"
+]
+}
+]
+},
+"{A} works at the Mine": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mine"
+]
+}
+]
+},
+"{A} Tall": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Tall"
+]
+}
+]
+},
+"{B} Short": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Short"
+]
+}
+]
+},
+"{A} in a lesson": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"lesson": "any"
+}
+]
+},
+"{A} Honest": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Honest"
+]
+}
+]
+},
+"the fort's biome: riverlands or hills": {
+"k": "biome",
+"any": [
+"riverlands",
+"hills"
+]
+},
+"{A} a catfolk": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"catfolk"
+]
+}
+]
+},
+"{A} Beefy or Burly": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Musclegut",
+"Bear"
+]
+}
+]
+},
+"{A} a Knight or Soldier": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Knight",
+"Soldier"
+]
+}
+]
+},
+"relation: engaged": {
+"k": "pair",
+"rel": [
+"engaged"
+]
+},
+"{A} an easterner": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"easterner"
+]
+}
+]
+},
+"{B} a westerner": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"westerner"
+]
+}
+]
+},
+"the fort's biome: forest, hills or taiga": {
+"k": "biome",
+"any": [
+"forest",
+"hills",
+"taiga"
+]
+},
+"{A} a Noble": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Noble"
+]
+}
+]
+},
+"relation: married": {
+"k": "pair",
+"rel": [
+"married"
+]
+},
+"{A} Lazy": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+}
+]
+},
+"{A} under 8 weeks married (a moodlet held: Got married)": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"moodlet": "Got married"
+}
+]
+},
+"{B} Stubborn": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Stubborn"
+]
+}
+]
+},
+"{A} Chubby or Thick": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Chubby",
+"Thick"
+]
+}
+]
+},
+"relation: exes": {
+"k": "pair",
+"rel": [
+"exes"
+]
+},
+"{A} holds the Heartbroken moodlet": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"moodlet": "Heartbroken"
+}
+]
+},
+"{A} has a lover": {
+"k": "pair",
+"role": "A",
+"rel": [
+"lovers"
+]
+},
+"{B} Honest": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Honest"
+]
+}
+]
+},
+"kin: a parent and their child": {
+"k": "kin",
+"tie": "parent"
+},
+"{B} Reckless": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Reckless"
+]
+}
+]
+},
+"{A} Cruel": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+}
+]
+},
+"{B} levelled up this week": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"levelledUp": true
+}
+]
+},
+"{B} in a lesson": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"lesson": "any"
+}
+]
+},
+"{A} at a skill's cap": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"skillCap": "any"
+}
+]
+},
+"kin: siblings": {
+"k": "kin",
+"tie": "sibling"
+},
+"{A} Brave": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Brave"
+]
+}
+]
+},
+"{B} Brave": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Brave"
+]
+}
+]
+},
+"{A} Clever": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clever"
+]
+}
+]
+},
+"kin: cousins": {
+"k": "kin",
+"tie": "cousin"
+},
+"kin: a grandparent and grandchild": {
+"k": "kin",
+"tie": "grandparent"
+},
+"kin: an uncle or aunt and a nephew or niece": {
+"k": "kin",
+"tie": "uncle"
+},
+"{A} a Thief or Assassin": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief",
+"Assassin"
+]
+}
+]
+},
+"{A} Zealous": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Zealous"
+]
+}
+]
+},
+"{B} Cynical": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Cynical"
+]
+}
+]
+},
+"{B} Zealous": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Zealous"
+]
+}
+]
+},
+"{B} Cruel": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+}
+]
+},
+"{B} Kind": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Kind"
+]
+}
+]
+},
+"{A} Calm": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Calm"
+]
+}
+]
+},
+"{B} Calm": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Calm"
+]
+}
+]
+},
+"{A} Humble": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Humble"
+]
+}
+]
+},
+"{B} Humble": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Humble"
+]
+}
+]
+},
+"{A} Patient": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Patient"
+]
+}
+]
+},
+"{A} a Soldier, Knight or Officer": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier",
+"Knight",
+"Officer"
+]
+}
+]
+},
+"the fort's biome: waterside, riverlands or marsh": {
+"k": "biome",
+"any": [
+"waterside",
+"riverlands",
+"marsh"
+]
+},
+"{B} Gregarious": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Gregarious"
+]
+}
+]
+},
+"{B} Fickle": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Fickle"
+]
+}
+]
+},
+"{A} Chaste": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Chaste"
+]
+}
+]
+},
+"{B} Lustful": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lustful"
+]
+}
+]
+},
+"{A} Temperate": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Temperate"
+]
+}
+]
+},
+"{B} Greedy": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Greedy"
+]
+}
+]
+},
+"{B} Lazy": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+}
+]
+},
+"{B} Craven": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Craven"
+]
+}
+]
+},
+"{A} Optimist": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Optimist"
+]
+}
+]
+},
+"{B} Pessimist": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Pessimist"
+]
+}
+]
+},
+"{A} Pessimist": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Pessimist"
+]
+}
+]
+},
+"{A} Sanguine": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Sanguine"
+]
+}
+]
+},
+"{B} Depressive": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Depressive"
+]
+}
+]
+},
+"{B} Weak": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Weak"
+]
+}
+]
+},
+"{B} Clumsy": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+}
+]
+},
+"{B} Dim": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Dim"
+]
+}
+]
+},
+"{A} Very Handsome or Very Beautiful": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Very Handsome",
+"Very Beautiful"
+]
+}
+]
+},
+"{B} Ugly or Very Ugly": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Ugly",
+"Very Ugly"
+]
+}
+]
+},
+"{B} Very Handsome or Very Beautiful": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Very Handsome",
+"Very Beautiful"
+]
+}
+]
+},
+"{A} a Hunk or Muscular": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Hunk",
+"Bara"
+]
+}
+]
+},
+"{B} a Hunk or Muscular": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Hunk",
+"Bara"
+]
+}
+]
+},
+"{A} Voluptuous or Curvy": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Voluptuous",
+"Curvy"
+]
+}
+]
+},
+"{B} Voluptuous or Curvy": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Voluptuous",
+"Curvy"
+]
+}
+]
+},
+"{B} Sharp-eyed": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"mark": [
+"Sharp-eyed"
+]
+}
+]
+},
+"{B} a Thug or Mercenary": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thug",
+"Mercenary"
+]
+}
+]
+},
+"{A} a Knight": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Knight"
+]
+}
+]
+},
+"{B} a Bandit": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Bandit"
+]
+}
+]
+},
+"{A} a Priest": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Priest"
+]
+}
+]
+},
+"{B} a Witch": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Witch"
+]
+}
+]
+},
+"{A} a Wizard": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Wizard"
+]
+}
+]
+},
+"{B} a Shaman": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman"
+]
+}
+]
+},
+"{B} a Freed Thrall": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Freed Thrall"
+]
+}
+]
+},
+"{A} an Officer": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Officer"
+]
+}
+]
+},
+"{B} a Soldier": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"{B} a catfolk": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"catfolk"
+]
+}
+]
+},
+"{B} a Hunter": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Hunter"
+]
+}
+]
+},
+"{A} an Assassin": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Assassin"
+]
+}
+]
+},
+"{B} a Physician": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Physician"
+]
+}
+]
+},
+"{A} an elf": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"elf"
+]
+}
+]
+},
+"{A} a dragonkin": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"race": [
+"dragonkin"
+]
+}
+]
+},
+"{B} a dragonkin": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"dragonkin"
+]
+}
+]
+},
+"{A} a Monk": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Monk"
+]
+}
+]
+},
+"{B} a Monk": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Monk"
+]
+}
+]
+},
+"{B} a Courtier": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Courtier"
+]
+}
+]
+},
+"{B} a Cook": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Cook"
+]
+}
+]
+},
+"{A} works at the Port": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Port"
+]
+}
+]
+},
+"{A} Tough": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Tough"
+]
+}
+]
+},
+"{B} Frail": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"body": [
+"Frail"
+]
+}
+]
+},
+"{A} an Artisan": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Artisan"
+]
+}
+]
+},
+"{B} a Sailor": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor"
+]
+}
+]
+},
+"{A} a Farmer": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer"
+]
+}
+]
+},
+"{B} a Farmer": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer"
+]
+}
+]
+},
+"the fort's biome: desert or jungle": {
+"k": "biome",
+"any": [
+"desert",
+"jungle"
+]
+},
+"{A} engaged to another": {
+"k": "pair",
+"role": "A",
+"rel": [
+"engaged"
+]
+},
+"{B} Beefy or Burly": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Musclegut",
+"Bear"
+]
+}
+]
+},
+"{A} a Witch": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Witch"
+]
+}
+]
+},
+"{B} an Assassin": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Assassin"
+]
+}
+]
+},
+"{B} a wolfkin newcomer (under 4 weeks)": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"wolfkin"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"{A} has Ranged at its cap": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Ranged"
+]
+}
+]
+},
+"{A} a Laborer": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Laborer"
+]
+}
+]
+},
+"{B} a Laborer": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Laborer"
+]
+}
+]
+},
+"{B} an orc": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+]
+},
+"{B} works at the Apothecary or Infirmary": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Apothecary",
+"Infirmary"
+]
+}
+]
+},
+"{B} a Soldier or Mercenary": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier",
+"Mercenary"
+]
+}
+]
+},
+"{B} a Smith": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith"
+]
+}
+]
+},
+"{A} works at the Smithy": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Smithy"
+]
+}
+]
+},
+"{A} works at the Kitchen": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"the fort's biome: plains, savanna or hills": {
+"k": "biome",
+"any": [
+"plains",
+"savanna",
+"hills"
+]
+},
+"{B} an easterner": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"race": [
+"easterner"
+]
+}
+]
+},
+"{B} of the people on the other side of that war": {
+"k": "unit",
+"role": "B",
+"unit": "unit",
+"has": [
+{
+"peopleOf": "warFoe"
+}
+]
+},
+"{A} works as a Trainer": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"job": "Trainer"
+}
+]
+},
+"a Kind merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Kind"
+]
+}
+]
+},
+"a Cruel merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+}
+]
+},
+"a Monk merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Monk"
+]
+}
+]
+},
+"a Wrathful merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Wrathful"
+]
+}
+]
+},
+"a Craven merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Craven"
+]
+}
+]
+},
+"a Freed Thrall merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Freed Thrall"
+]
+}
+]
+},
+"a Noble merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Noble"
+]
+}
+]
+},
+"a Lazy merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+}
+]
+},
+"a Greedy merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Greedy"
+]
+}
+]
+},
+"a Brave merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Brave"
+]
+}
+]
+},
+"a Humble merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Humble"
+]
+}
+]
+},
+"a Proud merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Proud"
+]
+}
+]
+},
+"a Gregarious merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Gregarious"
+]
+}
+]
+},
+"a Quiet merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Quiet"
+]
+}
+]
+},
+"a Very Handsome or Very Beautiful merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Very Handsome",
+"Very Beautiful"
+]
+}
+]
+},
+"a Diligent merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+}
+]
+},
+"an Officer merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Officer"
+]
+}
+]
+},
+"a Cynical merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Cynical"
+]
+}
+]
+},
+"an Entertainer merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Entertainer"
+]
+}
+]
+},
+"a Sailor merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Sailor"
+]
+}
+]
+},
+"two Devoted thralls": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Devoted"
+]
+}
+],
+"count": {
+"min": 2
+}
+},
+"two Defiant thralls": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Defiant"
+]
+}
+],
+"count": {
+"min": 2
+}
+},
+"two orc thralls": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+],
+"count": {
+"min": 2
+}
+},
+"two elf thralls": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"elf"
+]
+}
+],
+"count": {
+"min": 2
+}
+},
+"a merc and a captive held of one race": {
+"k": "group",
+"role": null,
+"units": [
+{
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": []
+},
+{
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"held": true
+}
+]
+}
+],
+"same": "race"
+},
+"a Physician merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Physician"
+]
+}
+]
+},
+"thralls held": {
+"k": "held",
+"what": "thrall",
+"min": 1
+},
+"an Assassin merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Assassin"
+]
+}
+]
+},
+"a Sharp-eyed merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"mark": [
+"Sharp-eyed"
+]
+}
+]
+},
+"a Witch merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Witch"
+]
+}
+]
+},
+"a newcomer merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"the Food need short this week": {
+"k": "need",
+"need": "Food",
+"is": "short"
+},
+"a merc and a thrall of one background": {
+"k": "group",
+"role": null,
+"units": [
+{
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": []
+},
+{
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": []
+}
+],
+"same": "background"
+},
+"a Soldier merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"a thrall with the Soldier background": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"a Thief merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Thief"
+]
+}
+]
+},
+"a Smith merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Smith"
+]
+}
+]
+},
+"a Muscular or Burly merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"bodyType": [
+"Bara",
+"Bear"
+]
+}
+]
+},
+"a Weak merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Weak"
+]
+}
+]
+},
+"an easterner merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"easterner"
+]
+}
+]
+},
+"an easterner thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"easterner"
+]
+}
+]
+},
+"a catfolk merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"catfolk"
+]
+}
+]
+},
+"a catfolk thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"catfolk"
+]
+}
+]
+},
+"a Shaman merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Shaman"
+]
+}
+]
+},
+"a Deceitful merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+}
+]
+},
+"the Medicine need short this week": {
+"k": "need",
+"need": "Medicine",
+"is": "short"
+},
+"a Depressive merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"mood": [
+"Depressive"
+]
+}
+]
+},
+"a Courtier merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Courtier"
+]
+}
+]
+},
+"a Priest merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Priest"
+]
+}
+]
+},
+"two Earnest worker thralls": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Earnest worker"
+]
+}
+],
+"count": {
+"min": 2
+}
+},
+"a Cook merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Cook"
+]
+}
+]
+},
+"a wolfkin merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"wolfkin"
+]
+}
+]
+},
+"a wolfkin thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"wolfkin"
+]
+}
+]
+},
+"a Hunk merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"bodyType": [
+"Hunk"
+]
+}
+]
+},
+"an Optimist merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"mood": [
+"Optimist"
+]
+}
+]
+},
+"a Sanguine merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"mood": [
+"Sanguine"
+]
+}
+]
+},
+"a Clumsy merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+}
+]
+},
+"a thrall works at the Laundry": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Laundry"
+]
+}
+]
+},
+"a thrall with the Cook background": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"background": [
+"Cook"
+]
+}
+]
+},
+"a thrall works at the Farm": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Farm"
+]
+}
+]
+},
+"a Zealous merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Zealous"
+]
+}
+]
+},
+"an Honest merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Honest"
+]
+}
+]
+},
+"a Dim merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Dim"
+]
+}
+]
+},
+"a Hunter merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Hunter"
+]
+}
+]
+},
+"a holiday": {
+"k": "calendar",
+"is": "holyDay"
+},
+"a Stubborn merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Stubborn"
+]
+}
+]
+},
+"a captive held": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"held": true
+}
+]
+},
+"a Defiant captive held": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"temperament": [
+"Defiant"
+]
+},
+{
+"held": true
+}
+]
+},
+"a Gentle giant merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"archetype": [
+"gentle giant"
+]
+}
+]
+},
+"two Shy thralls": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"temperament": [
+"Shy"
+]
+}
+],
+"count": {
+"min": 2
+}
+},
+"a Calm merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Calm"
+]
+}
+]
+},
+"a thrall new to the company (under 4 weeks)": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"4 or more captives held": {
+"k": "held",
+"what": "captive",
+"min": 4
+},
+"a Thug merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Thug"
+]
+}
+]
+},
+"a thrall works at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a thrall works at the Smithy": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Smithy"
+]
+}
+]
+},
+"a thrall works at the Infirmary": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Infirmary"
+]
+}
+]
+},
+"a conversion running": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"lesson": "conversion"
+}
+]
+},
+"a merc works at the Torture Chamber": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"works": [
+"Torture Chamber"
+]
+}
+]
+},
+"a thrall with Terror held at its cap": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"terror": "cap"
+}
+]
+},
+"a Scholar merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Scholar"
+]
+}
+]
+},
+"a Merchant merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Merchant"
+]
+}
+]
+},
+"a Knight merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Knight"
+]
+}
+]
+},
+"a Patient merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Patient"
+]
+}
+]
+},
+"a merc and a thrall with the Artisan background": {
+"k": "group",
+"role": null,
+"units": [
+{
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Artisan"
+]
+}
+]
+},
+{
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"background": [
+"Artisan"
+]
+}
+]
+}
+]
+},
+"a thrall with the Witch background": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"background": [
+"Witch"
+]
+}
+]
+},
+"a Muscular merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"bodyType": [
+"Bara"
+]
+}
+]
+},
+"a captive in a conversion lesson": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"lesson": "conversion"
+}
+]
+},
+"the captive is Defiant": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"temperament": [
+"Defiant"
+]
+}
+]
+},
+"a Lustful merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Lustful"
+]
+}
+]
+},
+"the captive is Longing": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"temperament": [
+"Longing"
+]
+}
+]
+},
+"a thrall works at the Hunter's Lodge": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Hunter's Lodge"
+]
+}
+]
+},
+"a Farmer merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Farmer"
+]
+}
+]
+},
+"a thrall works at the Pasture": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"works": [
+"Pasture"
+]
+}
+]
+},
+"an orc merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+]
+},
+"an orc thrall": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"orc"
+]
+}
+]
+},
+"the thrall a year in the company": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"weeksIn": 52
+}
+]
+},
+"the Training Pit at tier 2 or higher": {
+"k": "building",
+"b": "Training Pit",
+"tier": 2
+},
+"{A}'s Smithing at its cap": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Smithing"
+]
+}
+]
+},
+"a merc and a thrall whose peoples' factions are at War": {
+"k": "group",
+"role": null,
+"units": [
+{
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"factionAt": [
+"War"
+]
+}
+]
+},
+{
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"factionAt": [
+"War"
+]
+}
+]
+}
+]
+},
+"a Reckless merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Reckless"
+]
+}
+]
+},
+"a Schemer captive held": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"temperament": [
+"Schemer"
+]
+},
+{
+"held": true
+}
+]
+},
+"the captive is Violent": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"temperament": [
+"Violent"
+]
+}
+]
+},
+"the Thrall Mess stands": {
+"k": "building",
+"b": "Thrall Mess"
+},
+"the Entertainment need short this week": {
+"k": "need",
+"need": "Entertainment",
+"is": "short"
+},
+"a captive with the Witch background held": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"background": [
+"Witch"
+]
+},
+{
+"held": true
+}
+]
+},
+"a merc and a captive in a conversion lesson of one race": {
+"k": "group",
+"role": null,
+"units": [
+{
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": []
+},
+{
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"lesson": "conversion"
+}
+]
+}
+],
+"same": "race"
+},
+"a Prestige standing of Talk of the Town or higher": {
+"k": "prestige",
+"min": "Talk of the Town"
+},
+"the captive has the Soldier background": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"a Prestige standing of A Trusted Company or higher": {
+"k": "prestige",
+"min": "A Trusted Company"
+},
+"a thrall with the Scholar background": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"background": [
+"Scholar"
+]
+}
+]
+},
+"a Cruel merc works at the Prison": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+},
+{
+"works": [
+"Prison"
+]
+}
+]
+},
+"6 or more thralls held": {
+"k": "held",
+"what": "thrall",
+"min": 6
+},
+"a Cruel merc works at the Training Pit": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+},
+{
+"works": [
+"Training Pit"
+]
+}
+]
+},
+"the Prison stands": {
+"k": "building",
+"b": "Prison"
+},
+"the Work Yard at tier 2 or higher": {
+"k": "building",
+"b": "Work Yard",
+"tier": 2
+},
+"a Laborer merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Laborer"
+]
+}
+]
+},
+"{A} has a weapon skill at its cap": {
+"k": "unit",
+"role": "A",
+"unit": "unit",
+"has": [
+{
+"skillCap": "weapon"
+}
+]
+},
+"the fort's biome: desert, tundra or plains": {
+"k": "biome",
+"any": [
+"desert",
+"tundra",
+"plains"
+]
+},
+"the Embassy stands": {
+"k": "building",
+"b": "Embassy"
+},
+"a faction's favour with the company high": {
+"k": "favour",
+"faction": "any",
+"min": 40
+},
+"a Prestige standing of A Famed Company or higher": {
+"k": "prestige",
+"min": "A Famed Company"
+},
+"the company's favour high with one side of that war": {
+"k": "favour",
+"faction": "warSide",
+"min": 40
+},
+"a merc two years or more in the company": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"weeksIn": 104
+}
+]
+},
+"a dragonkin merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"dragonkin"
+]
+}
+]
+},
+"the Reliquary stands": {
+"k": "building",
+"b": "Reliquary"
+},
+"two factions in a Military alliance": {
+"k": "factions",
+"shape": "Military alliance"
+},
+"the Prison at tier 2 or higher": {
+"k": "building",
+"b": "Prison",
+"tier": 2
+},
+"a merc with a weapon skill at its cap": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"skillCap": "weapon"
+}
+]
+},
+"the Prison at tier 3 or higher": {
+"k": "building",
+"b": "Prison",
+"tier": 3
+},
+"a Prestige standing of A Respected Company or higher": {
+"k": "prestige",
+"min": "A Respected Company"
+},
+"a Soldier or Officer merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Soldier",
+"Officer"
+]
+}
+]
+},
+"a Priest or Monk merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Priest",
+"Monk"
+]
+}
+]
+},
+"the Reliquary at tier 2 or higher": {
+"k": "building",
+"b": "Reliquary",
+"tier": 2
+},
+"a Mercenary merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Mercenary"
+]
+}
+]
+},
+"a Prestige standing of Known in the Valley or higher": {
+"k": "prestige",
+"min": "Known in the Valley"
+},
+"the fort's biome: waterside or marsh": {
+"k": "biome",
+"any": [
+"waterside",
+"marsh"
+]
+},
+"the Tournament Grounds at tier 3 or higher": {
+"k": "building",
+"b": "Tournament Grounds",
+"tier": 3
+},
+"the Infirmary at tier 3 or higher": {
+"k": "building",
+"b": "Infirmary",
+"tier": 3
+},
+"an unopened relic Unknown held": {
+"k": "held",
+"what": "unopened relic Unknown",
+"min": 1
+},
+"a captive with the Bandit background held": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"background": [
+"Bandit"
+]
+},
+{
+"held": true
+}
+]
+},
+"the Dragon Throne's favour with the company low": {
+"k": "favour",
+"faction": "throne",
+"under": 20
+},
+"the newcomer works at the Mine": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Mine"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the Warehouse stands": {
+"k": "building",
+"b": "Warehouse"
+},
+"the newcomer is Deceitful": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the newcomer has the Thief or Assassin background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief",
+"Assassin"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the Northern Jarldom's favour with the company high": {
+"k": "favour",
+"faction": "jarldom",
+"min": 40
+},
+"the newcomer is Proud": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Proud"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the company's Morale low": {
+"k": "morale",
+"is": "low"
+},
+"the newcomer has the Thief background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the newcomer is 5★": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"stars": {
+"min": 5,
+"max": 5
+}
+},
+{
+"newcomer": true
+}
+]
+},
+"a captive of 5★ held": {
+"k": "held",
+"what": "captive",
+"min": 1,
+"star": {
+"min": 5,
+"max": 5
+}
+},
+"a captive of 4★ or higher held": {
+"k": "held",
+"what": "captive",
+"min": 1,
+"star": {
+"min": 4
+}
+},
+"the newcomer has the Soldier background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the newcomer's people's faction at War with another": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"factionAt": [
+"War"
+],
+"newcomer": true
+}
+]
+},
+"the Colosseum or the Tournament Grounds stands": {
+"k": "building",
+"any": [
+"Colosseum",
+"Tournament Grounds"
+]
+},
+"the newcomer is Gregarious": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Gregarious"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"the newcomer has the Bandit background": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Bandit"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"a Smith or Artisan merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"background": [
+"Smith",
+"Artisan"
+]
+}
+]
+},
+"a merc back from a Merc loan": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"loan": "back"
+}
+]
+},
+"the newcomer works at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"works": [
+"Kitchen"
+]
+},
+{
+"newcomer": true
+}
+]
+},
+"a Farmer (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer"
+]
+}
+]
+},
+"a Merchant (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Merchant"
+]
+}
+]
+},
+"the fort's biome: marsh or waterside": {
+"k": "biome",
+"any": [
+"marsh",
+"waterside"
+]
+},
+"the fort's biome: hills or mountains": {
+"k": "biome",
+"any": [
+"hills",
+"mountains"
+]
+},
+"a Thug (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thug"
+]
+}
+]
+},
+"a Hunter (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Hunter"
+]
+}
+]
+},
+"a Shaman (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman"
+]
+}
+]
+},
+"a Witch (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Witch"
+]
+}
+]
+},
+"a Laborer (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Laborer"
+]
+}
+]
+},
+"a Smith (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith"
+]
+}
+]
+},
+"a Sailor (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Sailor"
+]
+}
+]
+},
+"a Soldier (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Soldier"
+]
+}
+]
+},
+"an Apprentice (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Apprentice"
+]
+}
+]
+},
+"a Physician (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Physician"
+]
+}
+]
+},
+"off-screen kin: a unit with family back home": {
+"k": "kin",
+"tie": "offscreen"
+},
+"the fort's biome: savanna or jungle": {
+"k": "biome",
+"any": [
+"savanna",
+"jungle"
+]
+},
+"a Scholar (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Scholar"
+]
+}
+]
+},
+"a Thief (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Thief"
+]
+}
+]
+},
+"an Artisan (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Artisan"
+]
+}
+]
+},
+"an Entertainer (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Entertainer"
+]
+}
+]
+},
+"a Short unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Short"
+]
+}
+]
+},
+"a Wizard (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Wizard"
+]
+}
+]
+},
+"a Priest (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Priest"
+]
+}
+]
+},
+"an Officer (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Officer"
+]
+}
+]
+},
+"a newcomer in the company": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"a Monk (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Monk"
+]
+}
+]
+},
+"a Bandit (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Bandit"
+]
+}
+]
+},
+"the fort's biome: plains or waterside": {
+"k": "biome",
+"any": [
+"plains",
+"waterside"
+]
+},
+"a big pile of Grain": {
+"k": "stock",
+"good": "grain",
+"is": "pile"
+},
+"a big pile of Mushrooms": {
+"k": "stock",
+"good": "mushrooms",
+"is": "pile"
+},
+"a big pile of Cheese": {
+"k": "stock",
+"good": "cheese",
+"is": "pile"
+},
+"a big pile of Jerky": {
+"k": "stock",
+"good": "jerky",
+"is": "pile"
+},
+"a big pile of Juice": {
+"k": "stock",
+"good": "juice",
+"is": "pile"
+},
+"a Clumsy unit at the Brewery": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+},
+{
+"works": [
+"Brewery"
+]
+}
+]
+},
+"a big pile of Grog": {
+"k": "stock",
+"good": "grog",
+"is": "pile"
+},
+"a big pile of Woodenware": {
+"k": "stock",
+"good": "woodenware",
+"is": "pile"
+},
+"a big pile of Pottery": {
+"k": "stock",
+"good": "pottery",
+"is": "pile"
+},
+"a big pile of Candles": {
+"k": "stock",
+"good": "candles",
+"is": "pile"
+},
+"a big pile of Ink": {
+"k": "stock",
+"good": "ink",
+"is": "pile"
+},
+"a big pile of Leather": {
+"k": "stock",
+"good": "leather",
+"is": "pile"
+},
+"a big pile of Iron tools": {
+"k": "stock",
+"good": "iron tools",
+"is": "pile"
+},
+"a big pile of Rugs": {
+"k": "stock",
+"good": "rugs",
+"is": "pile"
+},
+"a big pile of Basic clothes": {
+"k": "stock",
+"good": "basic clothes",
+"is": "pile"
+},
+"a big pile of Sugar": {
+"k": "stock",
+"good": "sugar",
+"is": "pile"
+},
+"a Reckless unit at the Alchemy Lab": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Reckless"
+]
+},
+{
+"works": [
+"Alchemy Lab"
+]
+}
+]
+},
+"a big pile of Dye": {
+"k": "stock",
+"good": "dye",
+"is": "pile"
+},
+"a big pile of Incense": {
+"k": "stock",
+"good": "incense",
+"is": "pile"
+},
+"a big pile of Pipeweed": {
+"k": "stock",
+"good": "pipeweed",
+"is": "pile"
+},
+"a big pile of Games": {
+"k": "stock",
+"good": "games",
+"is": "pile"
+},
+"a Clumsy unit at the Workshop": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+},
+{
+"works": [
+"Workshop"
+]
+}
+]
+},
+"a big pile of Glassware": {
+"k": "stock",
+"good": "glassware",
+"is": "pile"
+},
+"a big pile of Preserved food": {
+"k": "stock",
+"good": "preserved food",
+"is": "pile"
+},
+"a big pile of Soap": {
+"k": "stock",
+"good": "soap",
+"is": "pile"
+},
+"a big pile of Sweet resin": {
+"k": "stock",
+"good": "sweet resin",
+"is": "pile"
+},
+"a big pile of Beer": {
+"k": "stock",
+"good": "beer",
+"is": "pile"
+},
+"a big pile of Hats": {
+"k": "stock",
+"good": "hats",
+"is": "pile"
+},
+"a Proud unit at the Brewery": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Proud"
+]
+},
+{
+"works": [
+"Brewery"
+]
+}
+]
+},
+"a big pile of Moonshine": {
+"k": "stock",
+"good": "moonshine",
+"is": "pile"
+},
+"the fort's biome: forest or plains": {
+"k": "biome",
+"any": [
+"forest",
+"plains"
+]
+},
+"a big pile of Fish": {
+"k": "stock",
+"good": "fish",
+"is": "pile"
+},
+"a big pile of Milk": {
+"k": "stock",
+"good": "milk",
+"is": "pile"
+},
+"a big pile of Roast": {
+"k": "stock",
+"good": "roast",
+"is": "pile"
+},
+"a big pile of Rope": {
+"k": "stock",
+"good": "rope",
+"is": "pile"
+},
+"a big pile of Honey": {
+"k": "stock",
+"good": "honey",
+"is": "pile"
+},
+"a big pile of Parchment": {
+"k": "stock",
+"good": "parchment",
+"is": "pile"
+},
+"a big pile of Oil": {
+"k": "stock",
+"good": "oil",
+"is": "pile"
+},
+"a big pile of Linen": {
+"k": "stock",
+"good": "linen",
+"is": "pile"
+},
+"a big pile of Furniture": {
+"k": "stock",
+"good": "furniture",
+"is": "pile"
+},
+"a big pile of Gems": {
+"k": "stock",
+"good": "gems",
+"is": "pile"
+},
+"a big pile of Lotions": {
+"k": "stock",
+"good": "lotions",
+"is": "pile"
+},
+"a big pile of Mead": {
+"k": "stock",
+"good": "mead",
+"is": "pile"
+},
+"the fort's biome: plains or marsh": {
+"k": "biome",
+"any": [
+"plains",
+"marsh"
+]
+},
+"a Cook (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Cook"
+]
+}
+]
+},
+"a Noble (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Noble"
+]
+}
+]
+},
+"a Laborer at the Work Yard": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Laborer"
+]
+},
+{
+"works": [
+"Work Yard"
+]
+}
+]
+},
+"a Diligent unit at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+},
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a faction's favour: the Eastern Empire friendly or better": {
+"k": "favour",
+"faction": "empire",
+"min": 40
+},
+"a faction's favour: the Southern Isles friendly or better": {
+"k": "favour",
+"faction": "isles",
+"min": 40
+},
+"a Muscular or Hunk unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Bara",
+"Hunk"
+]
+}
+]
+},
+"a Farmer at the Farm": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Farmer"
+]
+},
+{
+"works": [
+"Farm"
+]
+}
+]
+},
+"a faction's favour: the Dragon Throne friendly or better": {
+"k": "favour",
+"faction": "throne",
+"min": 40
+},
+"a faction's favour: the Catfolk Bazaar friendly or better": {
+"k": "favour",
+"faction": "bazaar",
+"min": 40
+},
+"Prestige: Known in the Valley or higher": {
+"k": "prestige",
+"min": "Known in the Valley"
+},
+"a Knight (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Knight"
+]
+}
+]
+},
+"a Patient unit at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Patient"
+]
+},
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a Smith at the Smithy": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Smith"
+]
+},
+{
+"works": [
+"Smithy"
+]
+}
+]
+},
+"Smithing at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Smithing"
+]
+}
+]
+},
+"a big pile of Wine": {
+"k": "stock",
+"good": "wine",
+"is": "pile"
+},
+"a big pile of Fine clothes": {
+"k": "stock",
+"good": "fine clothes",
+"is": "pile"
+},
+"a big pile of Armaments": {
+"k": "stock",
+"good": "armaments",
+"is": "pile"
+},
+"a Greedy unit at the Tavern": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Greedy"
+]
+},
+{
+"works": [
+"Tavern"
+]
+}
+]
+},
+"a Clumsy unit at the Tailor": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+},
+{
+"works": [
+"Tailor"
+]
+}
+]
+},
+"a big pile of Velvet": {
+"k": "stock",
+"good": "velvet",
+"is": "pile"
+},
+"a big pile of Books": {
+"k": "stock",
+"good": "books",
+"is": "pile"
+},
+"a Lazy unit at the Mess Hall": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+},
+{
+"works": [
+"Mess Hall"
+]
+}
+]
+},
+"a big pile of Lightning essence": {
+"k": "stock",
+"good": "lightning essence",
+"is": "pile"
+},
+"a big pile of Jewelry": {
+"k": "stock",
+"good": "jewelry",
+"is": "pile"
+},
+"a Depressive unit at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"mood": [
+"Depressive"
+]
+},
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a newcomer": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"newcomer": true
+}
+]
+},
+"a big pile of Cushions": {
+"k": "stock",
+"good": "cushions",
+"is": "pile"
+},
+"a big pile of Figurines": {
+"k": "stock",
+"good": "figurines",
+"is": "pile"
+},
+"a big pile of Tea": {
+"k": "stock",
+"good": "tea",
+"is": "pile"
+},
+"a Fickle unit at the Brewery": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Fickle"
+]
+},
+{
+"works": [
+"Brewery"
+]
+}
+]
+},
+"a big pile of Wool": {
+"k": "stock",
+"good": "wool",
+"is": "pile"
+},
+"a big pile of Fine art": {
+"k": "stock",
+"good": "fine art",
+"is": "pile"
+},
+"the Farm stands at tier 2 or higher": {
+"k": "building",
+"b": "Farm",
+"tier": 2
+},
+"the fort's biome: waterside or hills": {
+"k": "biome",
+"any": [
+"waterside",
+"hills"
+]
+},
+"a faction's favour: the Orc Horde friendly or better": {
+"k": "favour",
+"faction": "horde",
+"min": 40
+},
+"a Courtier (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Courtier"
+]
+}
+]
+},
+"a big pile of one good": {
+"k": "stock",
+"good": "any",
+"is": "pile"
+},
+"a big pile of Liqueur": {
+"k": "stock",
+"good": "liqueur",
+"is": "pile"
+},
+"a captive with the Noble background held": {
+"k": "unit",
+"role": null,
+"unit": "captive",
+"has": [
+{
+"background": [
+"Noble"
+]
+},
+{
+"held": true
+}
+]
+},
+"an engaged pair": {
+"k": "pair",
+"rel": [
+"engaged"
+]
+},
+"a Dim unit at the Market": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Dim"
+]
+},
+{
+"works": [
+"Market"
+]
+}
+]
+},
+"a big pile of Beasts": {
+"k": "stock",
+"good": "beasts",
+"is": "pile"
+},
+"the Mine stands at tier 2 or higher": {
+"k": "building",
+"b": "Mine",
+"tier": 2
+},
+"Prestige: A Respected Company or higher": {
+"k": "prestige",
+"min": "A Respected Company"
+},
+"the Farm stands at tier 3 or higher": {
+"k": "building",
+"b": "Farm",
+"tier": 3
+},
+"a wedding this week": {
+"k": "life",
+"is": "wedding"
+},
+"a unit with Melee at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": [
+"Melee"
+]
+}
+]
+},
+"a faction's favour: the Dragon Throne high": {
+"k": "favour",
+"faction": "throne",
+"min": 40
+},
+"the fort's biome: tundra": {
+"k": "biome",
+"any": [
+"tundra"
+]
+},
+"Prestige: A Famed Company or higher": {
+"k": "prestige",
+"min": "A Famed Company"
+},
+"a faction's favour: the Catfolk Bazaar below 0": {
+"k": "favour",
+"faction": "bazaar",
+"under": 0
+},
+"a faction's favour: the Wolfkin Tribes below 0": {
+"k": "favour",
+"faction": "tribes",
+"under": 0
+},
+"a big pile of Meat": {
+"k": "stock",
+"good": "meat",
+"is": "pile"
+},
+"a faction's favour: the Western Kingdom below 0": {
+"k": "favour",
+"faction": "kingdom",
+"under": 0
+},
+"the Arsenal stands": {
+"k": "building",
+"b": "Arsenal"
+},
+"an Assassin (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Assassin"
+]
+}
+]
+},
+"the Infirmary stands at tier 2 or higher": {
+"k": "building",
+"b": "Infirmary",
+"tier": 2
+},
+"a faction's favour: the Northern Jarldom friendly or better": {
+"k": "favour",
+"faction": "jarldom",
+"min": 40
+},
+"a big pile of Salt": {
+"k": "stock",
+"good": "salt",
+"is": "pile"
+},
+"a big pile of Bombs": {
+"k": "stock",
+"good": "bombs",
+"is": "pile"
+},
+"a Fickle unit at the Apothecary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Fickle"
+]
+},
+{
+"works": [
+"Apothecary"
+]
+}
+]
+},
+"a big pile of Poison": {
+"k": "stock",
+"good": "poison",
+"is": "pile"
+},
+"a big pile of Magic scrolls": {
+"k": "stock",
+"good": "magic scrolls",
+"is": "pile"
+},
+"a big pile of Frost essence": {
+"k": "stock",
+"good": "frost essence",
+"is": "pile"
+},
+"a Cynical unit at the Shrine": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Cynical"
+]
+},
+{
+"works": [
+"Shrine"
+]
+}
+]
+},
+"a big pile of Charms": {
+"k": "stock",
+"good": "charms",
+"is": "pile"
+},
+"a big pile of Hides": {
+"k": "stock",
+"good": "hides",
+"is": "pile"
+},
+"a Cook at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Cook"
+]
+},
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a Skill XP item held": {
+"k": "held",
+"what": "Skill XP item",
+"min": 1
+},
+"a Lazy unit at the Apothecary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+},
+{
+"works": [
+"Apothecary"
+]
+}
+]
+},
+"a big pile of Salve": {
+"k": "stock",
+"good": "salve",
+"is": "pile"
+},
+"a big pile of Dark essence": {
+"k": "stock",
+"good": "dark essence",
+"is": "pile"
+},
+"a Shaman or Witch (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Shaman",
+"Witch"
+]
+}
+]
+},
+"a unit with a weapon skill at its cap": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"skillCap": "weapon"
+}
+]
+},
+"a Clumsy unit at the Apothecary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+},
+{
+"works": [
+"Apothecary"
+]
+}
+]
+},
+"a Healing potion held": {
+"k": "held",
+"what": "Healing potion",
+"min": 1
+},
+"the Shrine stands at tier 2 or higher": {
+"k": "building",
+"b": "Shrine",
+"tier": 2
+},
+"a Clever unit at the Mage Tower": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"body": [
+"Clever"
+]
+},
+{
+"works": [
+"Mage Tower"
+]
+}
+]
+},
+"Lv 11 or higher": {
+"k": "companyLevel",
+"min": 11
+},
+"Lv 16 or higher": {
+"k": "companyLevel",
+"min": 16
+},
+"rivals": {
+"k": "pair",
+"rel": [
+"Rival"
+]
+},
+"the Medicine need short": {
+"k": "need",
+"need": "Medicine",
+"is": "short"
+},
+"a Beefy or Burly unit": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"bodyType": [
+"Musclegut",
+"Bear"
+]
+}
+]
+},
+"a Raise a skill item held": {
+"k": "held",
+"what": "Raise a skill",
+"min": 1
+},
+"the Library stands at tier 3 or higher": {
+"k": "building",
+"b": "Library",
+"tier": 3
+},
+"the fort’s biome: riverlands or taiga": {
+"k": "biome",
+"any": [
+"riverlands",
+"taiga"
+]
+},
+"a big pile of Bread": {
+"k": "stock",
+"good": "bread",
+"is": "pile"
+},
+"a Clumsy merc at the Kitchen": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+},
+{
+"works": [
+"Kitchen"
+]
+}
+]
+},
+"a big pile of Vegetables": {
+"k": "stock",
+"good": "vegetables",
+"is": "pile"
+},
+"the fort’s biome: marsh or jungle": {
+"k": "biome",
+"any": [
+"marsh",
+"jungle"
+]
+},
+"the fort’s biome: hills or riverlands": {
+"k": "biome",
+"any": [
+"hills",
+"riverlands"
+]
+},
+"the fort’s biome: tundra or taiga": {
+"k": "biome",
+"any": [
+"tundra",
+"taiga"
+]
+},
+"the fort’s biome: waterside": {
+"k": "biome",
+"any": [
+"waterside"
+]
+},
+"Prestige standing: A Respected Company or higher": {
+"k": "prestige",
+"min": "A Respected Company"
+},
+"a pair married this week": {
+"k": "life",
+"is": "wedding"
+},
+"the fort’s biome: waterside or riverlands": {
+"k": "biome",
+"any": [
+"waterside",
+"riverlands"
+]
+},
+"the fort’s biome: savanna or plains": {
+"k": "biome",
+"any": [
+"savanna",
+"plains"
+]
+},
+"the fort’s biome: jungle or riverlands": {
+"k": "biome",
+"any": [
+"jungle",
+"riverlands"
+]
+},
+"the fort’s biome: forest or plains": {
+"k": "biome",
+"any": [
+"forest",
+"plains"
+]
+},
+"the fort’s biome: mountains or tundra": {
+"k": "biome",
+"any": [
+"mountains",
+"tundra"
+]
+},
+"the fort’s biome: mountains or hills": {
+"k": "biome",
+"any": [
+"mountains",
+"hills"
+]
+},
+"the fort’s biome: desert or savanna": {
+"k": "biome",
+"any": [
+"desert",
+"savanna"
+]
+},
+"the fort’s biome: savanna or volcanic": {
+"k": "biome",
+"any": [
+"savanna",
+"volcanic"
+]
+},
+"Water running low": {
+"k": "stock",
+"good": "water",
+"is": "low"
+},
+"the fort’s biome: marsh or riverlands": {
+"k": "biome",
+"any": [
+"marsh",
+"riverlands"
+]
+},
+"the fort’s biome: volcanic": {
+"k": "biome",
+"any": [
+"volcanic"
+]
+},
+"a Clumsy merc at the Brewery": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Clumsy"
+]
+},
+{
+"works": [
+"Brewery"
+]
+}
+]
+},
+"a Lazy merc at the Brewery": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Lazy"
+]
+},
+{
+"works": [
+"Brewery"
+]
+}
+]
+},
+"gold rich": {
+"k": "gold",
+"is": "rich"
+},
+"Prestige standing: Talk of the Town or higher": {
+"k": "prestige",
+"min": "Talk of the Town"
+},
+"a northerner merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"northerner"
+]
+}
+]
+},
+"the fort’s biome: jungle or savanna": {
+"k": "biome",
+"any": [
+"jungle",
+"savanna"
+]
+},
+"the fort’s biome: hills or plains": {
+"k": "biome",
+"any": [
+"hills",
+"plains"
+]
+},
+"the fort’s biome: volcanic or mountains": {
+"k": "biome",
+"any": [
+"volcanic",
+"mountains"
+]
+},
+"the fort’s biome: volcanic or tundra": {
+"k": "biome",
+"any": [
+"volcanic",
+"tundra"
+]
+},
+"the fort’s biome: volcanic or desert": {
+"k": "biome",
+"any": [
+"volcanic",
+"desert"
+]
+},
+"the fort’s biome: desert or waterside": {
+"k": "biome",
+"any": [
+"desert",
+"waterside"
+]
+},
+"a Diligent merc at the Bathhouse": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+},
+{
+"works": [
+"Bathhouse"
+]
+}
+]
+},
+"the week’s quest won": {
+"k": "quest",
+"is": "won"
+},
+"at Hard or Nightmare": {
+"k": "quest",
+"is": "any",
+"diff": [
+"hard",
+"nightmare"
+]
+},
+"at Medium": {
+"k": "quest",
+"is": "any",
+"diff": [
+"medium"
+]
+},
+"Clothing short this week": {
+"k": "need",
+"need": "Clothing",
+"is": "short"
+},
+"a Muscular, Hunk or Burly merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"bodyType": [
+"Bara",
+"Hunk",
+"Bear"
+]
+}
+]
+},
+"a Beefy or Burly merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"bodyType": [
+"Musclegut",
+"Bear"
+]
+}
+]
+},
+"a Physician at the Infirmary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Physician"
+]
+},
+{
+"works": [
+"Infirmary"
+]
+}
+]
+},
+"a Frail merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Frail"
+]
+}
+]
+},
+"Diligent (the same unit)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+}
+]
+},
+"the fort’s biome: forest or jungle": {
+"k": "biome",
+"any": [
+"forest",
+"jungle"
+]
+},
+"the fort’s biome: forest or marsh": {
+"k": "biome",
+"any": [
+"forest",
+"marsh"
+]
+},
+"an Apprentice at the Infirmary": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Apprentice"
+]
+},
+{
+"works": [
+"Infirmary"
+]
+}
+]
+},
+"a Zealous merc at the Shrine": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Zealous"
+]
+},
+{
+"works": [
+"Shrine"
+]
+}
+]
+},
+"another Wrathful merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Wrathful"
+]
+},
+{
+"distinct": true
+}
+]
+},
+"five or more captives held": {
+"k": "held",
+"what": "captive",
+"min": 5
+},
+"a Strong merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Strong"
+]
+}
+]
+},
+"the Tournament Grounds stands": {
+"k": "building",
+"b": "Tournament Grounds"
+},
+"Prestige standing: A Famed Company or higher": {
+"k": "prestige",
+"min": "A Famed Company"
+},
+"the fort’s biome: waterside or jungle": {
+"k": "biome",
+"any": [
+"waterside",
+"jungle"
+]
+},
+"a Diligent merc at the Dormitory": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Diligent"
+]
+},
+{
+"works": [
+"Dormitory"
+]
+}
+]
+},
+"the fort’s biome: plains or waterside": {
+"k": "biome",
+"any": [
+"plains",
+"waterside"
+]
+},
+"the fort’s biome: riverlands or marsh": {
+"k": "biome",
+"any": [
+"riverlands",
+"marsh"
+]
+},
+"the fort’s biome: jungle or marsh": {
+"k": "biome",
+"any": [
+"jungle",
+"marsh"
+]
+},
+"the fort’s biome: taiga or tundra": {
+"k": "biome",
+"any": [
+"taiga",
+"tundra"
+]
+},
+"three or more thralls held": {
+"k": "held",
+"what": "thrall",
+"min": 3
+},
+"five or more thralls held": {
+"k": "held",
+"what": "thrall",
+"min": 5
+},
+"the fort’s biome: riverlands or waterside": {
+"k": "biome",
+"any": [
+"riverlands",
+"waterside"
+]
+},
+"a Cruel merc at the Discipline Yard": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Cruel"
+]
+},
+{
+"works": [
+"Discipline Yard"
+]
+}
+]
+},
+"a Kind merc at the Discipline Yard": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"trait": [
+"Kind"
+]
+},
+{
+"works": [
+"Discipline Yard"
+]
+}
+]
+},
+"the Captive Yard stands": {
+"k": "building",
+"b": "Captive Yard"
+},
+"a Freed Thrall (background)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"background": [
+"Freed Thrall"
+]
+}
+]
+},
+"a westerner merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"westerner"
+]
+}
+]
+},
+"an elf merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"elf"
+]
+}
+]
+},
+"Deceitful (the same unit)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"trait": [
+"Deceitful"
+]
+}
+]
+},
+"the Dragon Throne’s favour 10 or more": {
+"k": "favour",
+"faction": "throne",
+"min": 10
+},
+"a standout hit on the week’s quest by that merc": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"quest": "standout"
+}
+]
+},
+"{faction} in a Trade alliance with {other}": {
+"k": "factions",
+"shape": "Trade alliance",
+"a": "{faction}",
+"b": "{other}"
+},
+"{other}’s favour 40 or more": {
+"k": "favour",
+"faction": "{other}",
+"min": 40
+},
+"a southerner merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"race": [
+"southerner"
+]
+}
+]
+},
+"{faction}’s favour 10 or more": {
+"k": "favour",
+"faction": "{faction}",
+"min": 10
+},
+"a merc whose people’s faction is at War": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"factionAt": [
+"War"
+]
+}
+]
+},
+"{faction} at War with {other}": {
+"k": "factions",
+"shape": "War",
+"a": "{faction}",
+"b": "{other}"
+},
+"a merc of {other}’s people": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"peopleOf": "{other}"
+}
+]
+},
+"{faction} in a Cold war with {other}": {
+"k": "factions",
+"shape": "Cold war",
+"a": "{faction}",
+"b": "{other}"
+},
+"the Western Kingdom’s favour 10 or more": {
+"k": "favour",
+"faction": "kingdom",
+"min": 10
+},
+"{faction} in a Trade war with {other}": {
+"k": "factions",
+"shape": "Trade war",
+"a": "{faction}",
+"b": "{other}"
+},
+"an elf thrall held": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"elf"
+]
+},
+{
+"held": true
+}
+]
+},
+"the Elven Woods’ favour 10 or more": {
+"k": "favour",
+"faction": "woods",
+"min": 10
+},
+"a dragonkin thrall held": {
+"k": "unit",
+"role": null,
+"unit": "thrall",
+"has": [
+{
+"race": [
+"dragonkin"
+]
+},
+{
+"held": true
+}
+]
+},
+"the Catfolk Bazaar’s favour 10 or more": {
+"k": "favour",
+"faction": "bazaar",
+"min": 10
+},
+"the Elven Woods’ favour 20 or more": {
+"k": "favour",
+"faction": "woods",
+"min": 20
+},
+"{faction}’s favour 20 or more": {
+"k": "favour",
+"faction": "{faction}",
+"min": 20
+},
+"the Wolfkin Tribes’ favour 10 or more": {
+"k": "favour",
+"faction": "tribes",
+"min": 10
+},
+"the Southern Isles’ favour 20 or more": {
+"k": "favour",
+"faction": "isles",
+"min": 20
+},
+"the Eastern Empire’s favour 20 or more": {
+"k": "favour",
+"faction": "empire",
+"min": 20
+},
+"a Clever merc": {
+"k": "unit",
+"role": null,
+"unit": "merc",
+"has": [
+{
+"body": [
+"Clever"
+]
+}
+]
+},
+"the Dragon Throne’s favour 20 or more": {
+"k": "favour",
+"faction": "throne",
+"min": 20
+},
+"the Catfolk Bazaar’s favour 20 or more": {
+"k": "favour",
+"faction": "bazaar",
+"min": 20
+},
+"{faction} in a Military alliance with {other}": {
+"k": "factions",
+"shape": "Military alliance",
+"a": "{faction}",
+"b": "{other}"
+},
+"{faction} in an Intelligence alliance with {other}": {
+"k": "factions",
+"shape": "Intelligence alliance",
+"a": "{faction}",
+"b": "{other}"
+},
+"the Orc Horde’s favour 10 or more": {
+"k": "favour",
+"faction": "horde",
+"min": 10
+},
+"the Northern Jarldom’s favour 20 or more": {
+"k": "favour",
+"faction": "jarldom",
+"min": 20
+},
+"{faction}’s favour 40 or more": {
+"k": "favour",
+"faction": "{faction}",
+"min": 40
+},
+"the Northern Jarldom’s favour 10 or more": {
+"k": "favour",
+"faction": "jarldom",
+"min": 10
+},
+"the Orc Horde’s favour under 0 (in debt)": {
+"k": "favour",
+"faction": "horde",
+"under": 0
+},
+"the Wolfkin Tribes’ favour 20 or more": {
+"k": "favour",
+"faction": "tribes",
+"min": 20
+},
+"the Elven Woods’ favour 40 or more": {
+"k": "favour",
+"faction": "woods",
+"min": 40
+},
+"the Dragon Throne’s favour 80 or more": {
+"k": "favour",
+"faction": "throne",
+"min": 80
+},
+"the Eastern Empire’s favour 40 or more": {
+"k": "favour",
+"faction": "empire",
+"min": 40
+},
+"the Western Kingdom’s favour 40 or more": {
+"k": "favour",
+"faction": "kingdom",
+"min": 40
+},
+"a big pile of Iron": {
+"k": "stock",
+"good": "iron",
+"is": "pile"
+},
+"the Catfolk Bazaar in a Trade alliance with the Southern Isles": {
+"k": "factions",
+"shape": "Trade alliance",
+"a": "bazaar",
+"b": "isles"
+},
+"the Dragon Throne’s favour 160 or more": {
+"k": "favour",
+"faction": "throne",
+"min": 160
+},
+"the Wolfkin Tribes’ favour 40 or more": {
+"k": "favour",
+"faction": "tribes",
+"min": 40
+},
+"a year in the company (the same unit)": {
+"k": "unit",
+"role": null,
+"unit": "unit",
+"has": [
+{
+"weeksIn": 52
+}
+]
+},
+"the Eastern Empire’s favour 80 or more": {
+"k": "favour",
+"faction": "empire",
+"min": 80
+},
+"the Southern Isles’ favour 40 or more": {
+"k": "favour",
+"faction": "isles",
+"min": 40
+},
+"{faction}’s favour 80 or more": {
+"k": "favour",
+"faction": "{faction}",
+"min": 80
+},
+"the Northern Jarldom’s favour 80 or more": {
+"k": "favour",
+"faction": "jarldom",
+"min": 80
+},
+"the Elven Woods’ favour 160 or more": {
+"k": "favour",
+"faction": "woods",
+"min": 160
+},
+"the Orc Horde’s favour 80 or more": {
+"k": "favour",
+"faction": "horde",
+"min": 80
+},
+"the Orc Horde’s favour under 20": {
+"k": "favour",
+"faction": "horde",
+"under": 20
+},
+"the Western Kingdom’s favour under 10": {
+"k": "favour",
+"faction": "kingdom",
+"under": 10
+},
+"the Elven Woods’ favour under 0 (in debt)": {
+"k": "favour",
+"faction": "woods",
+"under": 0
+},
+"the Dragon Throne’s favour under 0 (in debt)": {
+"k": "favour",
+"faction": "throne",
+"under": 0
+},
+"the Northern Jarldom’s favour 320 or more": {
+"k": "favour",
+"faction": "jarldom",
+"min": 320
+},
+"the Western Kingdom’s favour 320 or more": {
+"k": "favour",
+"faction": "kingdom",
+"min": 320
+},
+"the Eastern Empire’s favour 320 or more": {
+"k": "favour",
+"faction": "empire",
+"min": 320
+},
+"{faction}’s favour 160 or more": {
+"k": "favour",
+"faction": "{faction}",
+"min": 160
+},
+"the Catfolk Bazaar’s favour 160 or more": {
+"k": "favour",
+"faction": "bazaar",
+"min": 160
+},
+"the Wolfkin Tribes’ favour 320 or more": {
+"k": "favour",
+"faction": "tribes",
+"min": 320
+},
+"the Orc Horde’s favour 160 or more": {
+"k": "favour",
+"faction": "horde",
+"min": 160
+},
+"the Southern Isles’ favour 160 or more": {
+"k": "favour",
+"faction": "isles",
+"min": 160
+},
+"favour 80 or more with both": {
+"k": "favour",
+"faction": "both",
+"min": 80
+},
+"the Dragon Throne’s favour 320 or more": {
+"k": "favour",
+"faction": "throne",
+"min": 320
+},
+"{faction}’s favour 640 or more": {
+"k": "favour",
+"faction": "{faction}",
+"min": 640
+},
+"the Western Kingdom’s favour under 0 (in debt)": {
+"k": "favour",
+"faction": "kingdom",
+"under": 0
+},
+"{other}’s favour 80 or more": {
+"k": "favour",
+"faction": "{other}",
+"min": 80
+},
+"{faction}’s favour under 10": {
+"k": "favour",
+"faction": "{faction}",
+"under": 10
+},
+"the Southern Isles’ favour under 0 (in debt)": {
+"k": "favour",
+"faction": "isles",
+"under": 0
+},
+"at Easy": {
+"k": "quest",
+"is": "any",
+"diff": [
+"easy"
+]
+},
+"the week’s quest lost": {
+"k": "quest",
+"is": "lost"
+},
+"a merc down on the week’s quest": {
+"k": "quest",
+"is": "down"
+},
+"no one down on the week’s quest": {
+"k": "quest",
+"is": "noDown"
+},
+"a standout hit on the week’s quest": {
+"k": "quest",
+"is": "standout"
+},
+"at Easy or Medium": {
+"k": "quest",
+"is": "any",
+"diff": [
+"easy",
+"medium"
+]
+},
+"at Hard": {
+"k": "quest",
+"is": "any",
+"diff": [
+"hard"
+]
+},
+"at Medium or Hard": {
+"k": "quest",
+"is": "any",
+"diff": [
+"medium",
+"hard"
+]
+},
+"at Nightmare": {
+"k": "quest",
+"is": "any",
+"diff": [
+"nightmare"
+]
+},
+"the Inn built": {
+"k": "building",
+"b": "Inn"
+},
+"the Warehouse built": {
+"k": "building",
+"b": "Warehouse"
+},
+"the Embassy built": {
+"k": "building",
+"b": "Embassy"
+},
+"the Prison built": {
+"k": "building",
+"b": "Prison"
+},
+"the Reliquary built": {
+"k": "building",
+"b": "Reliquary"
+},
+"the company’s first thrall (a conversion done)": {
+"k": "milestone",
+"is": "firstThrall"
+},
+"the company’s first year (its 52nd week)": {
+"k": "milestone",
+"is": "firstYear"
+},
+"the company’s first Hard quest won": {
+"k": "milestone",
+"is": "firstQuestWon",
+"diff": "hard"
+},
+"the company’s first Nightmare quest won": {
+"k": "milestone",
+"is": "firstQuestWon",
+"diff": "nightmare"
+},
+"Prestige standing Talk of the Town first reached": {
+"k": "prestige",
+"min": "Talk of the Town",
+"reached": true
+},
+"the company first holds ten mercs": {
+"k": "milestone",
+"is": "mercCount",
+"n": 10
+}
+}

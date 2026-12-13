@@ -709,5 +709,495 @@
   "tundra",
   "volcanic",
   "waterside"
- ]
+ ],
+ "toggles": {
+  "Library": [
+   "Copying",
+   "Reading Room",
+   "Arcane Archive"
+  ],
+  "Colosseum": [
+   "Arena Sand",
+   "Armed Bouts",
+   "Beast Fights"
+  ],
+  "Salon": [
+   "Gaming Tables",
+   "Wine Tastings",
+   "Perfumed Rooms"
+  ],
+  "Tournament Grounds": [
+   "Wagering Booths",
+   "Steel-Tipped Arrows",
+   "Champions' Mail"
+  ],
+  "Museum": [
+   "Sketches",
+   "Runestone Hall",
+   "Portrait Gallery"
+  ],
+  "Garden": [
+   "Compost",
+   "Statuary",
+   "Crystal Grotto"
+  ],
+  "Zoo": [
+   "Feeding",
+   "Enclosures",
+   "New Stock"
+  ],
+  "Guild Hall": [
+   "Carpets",
+   "Velvet Banners",
+   "Grand Hall"
+  ],
+  "Armory": [
+   "Oiling",
+   "Weapon Racks",
+   "Armour Fittings"
+  ],
+  "Port": [
+   "Sailor Charms",
+   "Salted Cargo",
+   "Tea Clippers"
+  ],
+  "Farm": [
+   "Fertilizing",
+   "Pesticides",
+   "Steel Ploughs"
+  ],
+  "Pasture": [
+   "Mash",
+   "Salt Lick",
+   "Blessed Herd"
+  ],
+  "Hunter's Lodge": [
+   "Snares",
+   "Cage Traps",
+   "Steel Traps"
+  ],
+  "Work Yard": [
+   "Work Boots",
+   "Work Gloves",
+   "Hobnailed Boots"
+  ],
+  "Mine": [
+   "Candles",
+   "Blasting",
+   "Hoists"
+  ],
+  "Workshop": [
+   "Blueprints",
+   "Iron Tools",
+   "Lightning Lathes"
+  ],
+  "Tailor": [
+   "Fulling",
+   "Dye Vats",
+   "Mechanical Looms"
+  ],
+  "Smithy": [
+   "Coal Hearth",
+   "Smith's Gloves",
+   "Fire Forge"
+  ],
+  "Alchemy Lab": [
+   "Crucibles",
+   "Glassware",
+   "Catalysts"
+  ],
+  "Apothecary": [
+   "Wooden Mortars",
+   "Tinctures",
+   "Blessed Remedies"
+  ],
+  "Kitchen": [
+   "Firewood",
+   "Crockery",
+   "Ice Cellar"
+  ],
+  "Brewery": [
+   "Priming Sugar",
+   "Bottling",
+   "Lagering"
+  ],
+  "Shrine": [
+   "Prayer Scrolls",
+   "Incense",
+   "Holy Unguents"
+  ],
+  "Mage Tower": [
+   "Scribed Sigils",
+   "Brewed Reagents",
+   "Gem Foci"
+  ],
+  "Scriptorium": [
+   "Candlelight",
+   "Book Clasps",
+   "Jeweled Covers"
+  ],
+  "Atelier": [
+   "Egg Tempera",
+   "Pigments",
+   "Lapis Blue"
+  ],
+  "Mess Hall": [
+   "Fruit",
+   "Meal",
+   "Meat",
+   "Bread",
+   "Jerky",
+   "Preserved food",
+   "Sweets",
+   "Feast",
+   "Roast"
+  ],
+  "Tavern": [
+   "Milk",
+   "Juice",
+   "Grog",
+   "Beer",
+   "Wine",
+   "Mead",
+   "Liqueur",
+   "Mulled wine",
+   "Iced drinks"
+  ],
+  "Bathhouse": [
+   "Salt scrub",
+   "Privy paper",
+   "Lye wash",
+   "Soap",
+   "Incense",
+   "Towels",
+   "Perfume",
+   "Lotions",
+   "Steam room"
+  ],
+  "Laundry": [
+   "Hats",
+   "Basic clothes",
+   "Boots",
+   "Cloak",
+   "Gloves",
+   "Buckles",
+   "Fine clothes",
+   "Fine boots",
+   "Jewelry"
+  ],
+  "Infirmary": [
+   "Bandages",
+   "Salve",
+   "Candles",
+   "Potion",
+   "Wound wash",
+   "Holy water",
+   "Medicines",
+   "Spirit essence",
+   "Prosthetics"
+  ],
+  "Common Room": [
+   "Games",
+   "Art",
+   "Pipeweed",
+   "Sweet resin",
+   "Reading nights",
+   "Figurines",
+   "Opium den",
+   "Fine art",
+   "Magicians"
+  ],
+  "Dormitory": [
+   "Plank bunks",
+   "Furniture",
+   "Cushions",
+   "Velvet drapes",
+   "Luxury furniture",
+   "Armour stands"
+  ],
+  "Torture Chamber": [
+   "Whips",
+   "Truth Serum",
+   "Shock"
+  ],
+  "Thrall Mess": [
+   "Gruel",
+   "Grog",
+   "Milk",
+   "Fish",
+   "Bread",
+   "Meat scraps",
+   "Cheese",
+   "Beer",
+   "Roast reward",
+   "Meal",
+   "Wine",
+   "Preserved food"
+  ],
+  "Discipline Yard": [
+   "Rope binds",
+   "Breaking stone",
+   "Scrubbing the yard",
+   "Ink marks",
+   "Irons",
+   "Venom",
+   "Cages",
+   "Cudgels",
+   "Steel irons",
+   "Beasts",
+   "Dark rites",
+   "Brands"
+  ],
+  "Captive Yard": [
+   "Candles",
+   "Cots",
+   "Sleeping rugs",
+   "Salve",
+   "Cushions",
+   "Potion",
+   "Chamber pots",
+   "Soap",
+   "Medicines",
+   "Cooling compresses",
+   "Cloak",
+   "Gloves"
+  ],
+  "Training Ground": [
+   "Sparring",
+   "Manuals",
+   "Armoured Drill"
+  ],
+  "Training Pit": [
+   "Leashes",
+   "Weapons Drill",
+   "Opium Haze"
+  ],
+  "Embassy": [
+   "Sealed Letters",
+   "Diplomatic Wine",
+   "Gifts of State"
+  ]
+ },
+ "questDifficulties": [
+  "easy",
+  "medium",
+  "hard",
+  "nightmare"
+ ],
+ "buildingCategory": {
+  "Library": "Prestige",
+  "Colosseum": "Prestige",
+  "Salon": "Prestige",
+  "Tournament Grounds": "Prestige",
+  "Museum": "Prestige",
+  "Garden": "Prestige",
+  "Zoo": "Prestige",
+  "Guild Hall": "Prestige",
+  "Armory": "Prestige",
+  "Port": "Prestige",
+  "Farm": "Gatherers",
+  "Pasture": "Gatherers",
+  "Hunter's Lodge": "Gatherers",
+  "Work Yard": "Gatherers",
+  "Mine": "Gatherers",
+  "Workshop": "Workshops",
+  "Tailor": "Workshops",
+  "Smithy": "Workshops",
+  "Alchemy Lab": "Workshops",
+  "Apothecary": "Workshops",
+  "Kitchen": "Workshops",
+  "Brewery": "Workshops",
+  "Shrine": "Workshops",
+  "Mage Tower": "Workshops",
+  "Scriptorium": "Workshops",
+  "Atelier": "Workshops",
+  "Mess Hall": "Morale",
+  "Tavern": "Morale",
+  "Bathhouse": "Morale",
+  "Laundry": "Morale",
+  "Infirmary": "Morale",
+  "Common Room": "Morale",
+  "Dormitory": "Morale",
+  "Prison": "Captives",
+  "Torture Chamber": "Captives",
+  "Thrall Mess": "Captives",
+  "Discipline Yard": "Captives",
+  "Captive Yard": "Captives",
+  "Captive Market": "Captives",
+  "Broker's Hall": "Captives",
+  "War Room": "Quest and other",
+  "Arsenal": "Quest and other",
+  "Inn": "Quest and other",
+  "Reliquary": "Quest and other",
+  "Training Ground": "Quest and other",
+  "Training Pit": "Quest and other",
+  "Market": "Quest and other",
+  "Contracts Office": "Quest and other",
+  "Warehouse": "Quest and other",
+  "Embassy": "Quest and other"
+ },
+ "moodlets": [
+  "With a friend",
+  "Beside a rival",
+  "My love",
+  "Fell in love",
+  "Got married",
+  "At the wedding",
+  "Dumped",
+  "Divorced",
+  "Broke it off",
+  "A friend is gone",
+  "Heartbroken",
+  "Family is gone",
+  "Kin in chains",
+  "Good riddance",
+  "Raided",
+  "Letter from Home",
+  "Bad News",
+  "Homesick",
+  "News from Home",
+  "Worried",
+  "Lights in the Sky",
+  "A Good Song",
+  "Warm Spell",
+  "Blossom Week",
+  "Holy Day",
+  "Grey Week",
+  "Howling Nights",
+  "Bad Dreams",
+  "Dread Hum",
+  "A good week at work",
+  "A bad week at work"
+ ],
+ "needItems": {
+  "Food": [
+   "Vegetables",
+   "Fruit",
+   "Meal",
+   "Meat",
+   "Bread",
+   "Jerky",
+   "Preserved food",
+   "Sweets",
+   "Feast",
+   "Roast"
+  ],
+  "Drink": [
+   "Water",
+   "Milk",
+   "Juice",
+   "Grog",
+   "Beer",
+   "Wine",
+   "Mead",
+   "Liqueur",
+   "Mulled wine",
+   "Iced drinks"
+  ],
+  "Hygiene": [
+   "Hot bath",
+   "Salt scrub",
+   "Privy paper",
+   "Lye wash",
+   "Soap",
+   "Incense",
+   "Towels",
+   "Perfume",
+   "Lotions",
+   "Steam room"
+  ],
+  "Clothing": [
+   "Linen",
+   "Hats",
+   "Basic clothes",
+   "Boots",
+   "Cloak",
+   "Gloves",
+   "Buckles",
+   "Fine clothes",
+   "Fine boots",
+   "Jewelry"
+  ],
+  "Medicine": [
+   "Herbs",
+   "Bandages",
+   "Salve",
+   "Candles",
+   "Potion",
+   "Wound wash",
+   "Holy water",
+   "Medicines",
+   "Spirit essence",
+   "Prosthetics"
+  ],
+  "Entertainment": [
+   "Smokeleaf",
+   "Games",
+   "Art",
+   "Pipeweed",
+   "Sweet resin",
+   "Reading nights",
+   "Figurines",
+   "Opium den",
+   "Fine art",
+   "Magicians"
+  ],
+  "Quarters": [
+   "Blankets",
+   "Plank bunks",
+   "Furniture",
+   "Cushions",
+   "Velvet drapes",
+   "Luxury furniture",
+   "Armour stands"
+  ],
+  "ThrallFood": [
+   "Raw vegetables",
+   "Water",
+   "Gruel",
+   "Grog",
+   "Milk",
+   "Fish",
+   "Bread",
+   "Meat scraps",
+   "Cheese",
+   "Beer",
+   "Roast reward",
+   "Meal",
+   "Wine",
+   "Preserved food"
+  ],
+  "Discipline": [
+   "Hauling wood",
+   "Scutching flax",
+   "Rope binds",
+   "Breaking stone",
+   "Scrubbing the yard",
+   "Ink marks",
+   "Irons",
+   "Venom",
+   "Cages",
+   "Cudgels",
+   "Steel irons",
+   "Beasts",
+   "Dark rites",
+   "Brands"
+  ],
+  "Wellbeing": [
+   "Herbs",
+   "Rags",
+   "Candles",
+   "Cots",
+   "Sleeping rugs",
+   "Salve",
+   "Cushions",
+   "Potion",
+   "Chamber pots",
+   "Soap",
+   "Medicines",
+   "Cooling compresses",
+   "Cloak",
+   "Gloves"
+  ]
+ }
 }
