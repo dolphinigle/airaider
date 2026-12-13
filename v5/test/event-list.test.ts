@@ -103,10 +103,10 @@ function rowEvent(pick: (g: ListGive) => boolean): { e: ListEvent; g: ListGive }
 }
 
 describe('the event list: effects', () => {
-  it('has a door for every row but a building\'s Effectiveness and one good\'s use', () => {
+  it('has a door for every row (D-1103 point 1541: rows 4 and 9 built)', () => {
     const g = giveCoverage();
-    expect(Object.keys(g.notBuilt).sort()).toEqual(['4', '9']);
-    expect(g.applied).toBe(g.rows - 25 - 36);
+    expect(g.notBuilt).toEqual({});
+    expect(g.applied).toBe(g.rows);
   });
   it('gold: the Lv 9 amount grown by the company', () => {
     const s = handBuilt(), { e, g } = rowEvent(x => x.row === 2 && (x.gold9 ?? 0) > 0), before = s.gold;
@@ -168,9 +168,11 @@ describe('the event list: effects', () => {
     expect(Number.isFinite(s.gold) && s.gold >= 0).toBe(true);
     expect(Object.values(s.stock).every(n => n >= 0)).toBe(true);
   }, 60_000);
-  it('a row with no door says so and changes nothing', () => {
-    const s = handBuilt(), { e } = rowEvent(x => x.row === 9), before = JSON.stringify(s);
-    expect(applyGive(s, e, {}, [])[0]).toContain('not applied');
+  it('a row that finds nothing to act on says so and changes nothing (row 4 on a building not built)', () => {
+    const s = handBuilt(), { e, g } = rowEvent(x => x.row === 4);
+    delete s.base.buildings[g.b!];
+    const before = JSON.stringify(s);
+    expect(applyGive(s, e, {}, []).find(l => l.includes(g.b!))).toContain('not applied');
     expect(JSON.stringify(s)).toBe(before);
   });
 });
