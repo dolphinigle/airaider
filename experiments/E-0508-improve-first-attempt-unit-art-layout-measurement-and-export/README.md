@@ -140,6 +140,18 @@ The designer asked, verbatim, "can you periodically (like every hour) check thin
 
 The first scheduled baseline at 07:11:56 UTC found 91 finished, 64 held, 27 passed, 25 published and 1,484 outstanding. The newest receipt was 07:11:48 UTC. The two-minute monitor was healthy and no alert was due. The next check was scheduled for 08:11:56 UTC. Eleven provider-free monitor tests and both hourly unit definitions passed. The hourly snapshot is in `~/.local/state/airaider/e0508-hourly.json`, the history is in the user journal, and the activation evidence is in `raw/hourly-monitor-baseline/`.
 
+### Dec 13 audit and visual threshold ruling
+
+The 15:20:03 UTC receipt snapshot covered 612 terminal looks of 1,575: 199 verified (32.5%) and 413 held (67.5%). Visual findings alone accounted for 290 holds (70.2% of holds), and another 15 had both visual findings and failed standing landmarks. Five failed standing landmarks alone. The other gates were attack coordinates (20), review format (10), native gates before vision (68) and source moderation (five). Motion, kit and outfit categories overlapped across 292 distinct looks. Forty-six visually held looks included explicit uncertainty, 45 of them about motion. These figures measure decisions recorded by the pipeline under the prior policy. The audit used saved receipts without opening images or invoking providers. Snapshot and recomputation are in raw/merc-failure-audit-20261213T152003Z/.
+
+The designer, verbatim: "ok make the flag less strict. flag only obviously incorrect stuffs like extra limbs etc." / "cliping etc should correctly be flagged. but minor pose issues dont bother just flag the ones that are really apparent". D-1266 adopts `obvious-defects-v1` for visual findings on eligible future merc and thrall first reads. The five visual categories cover obvious anatomy or impossible poses, clipping including clothing and held gear, missing or corrupted sprites, wrong character, and SFW violations. Minor pose, clothing and kit differences pass. Exact duplicates across distinct required actions still hold in code. Subtle A/B differences pass. Native and exact export, height, and FX/anchor checks still apply. The same combined Luna call yields the category-keyed map and all measurements. Existing holds and prior receipts stay intact with zero repeat reads.
+
+Code `9d0dc9612` ships the profile for both tools. The final zero-context reader confirmed the inputs and outputs of all rendered variants. Saved prompt word counts, old → new: merc normal 1,224 → 1,171, merc standing 1,367 → 1,289, thrall normal 1,325 → 1,174, thrall standing 1,462 → 1,293. Five normal or six standing attachments go into the same single first Luna-medium call. The saved fixtures preserved old receipts and native clipping holds, with zero provider calls. See raw/obvious-defects-review-v1/manifest.json.
+
+The v8 preflight verified matching 21-file deliveries and registry entries under old and new profiles, with original source and receipt hashes unchanged. Its fixture used one mock review, zero provider calls and zero remote writes. See raw/v8-production-preflight/proof.json. The v7 service was disabled after its saved handover and v8 started at 15:41:03 UTC with the same 1,575 IDs, four slots, and capture `17f909314ebb3dbda3ee6fdfa547340562d8edc1e4760b48969f02417c3a347c`. At the 15:43 UTC cutover audit, 631 historical results comprised 210 verified and 421 held, with four in progress and 940 untouched. Both systemd timers are enabled. The independent monitor reported progressing at 15:41:05 UTC, and the hourly timer established its v8 baseline at the same time.
+
+The last pre-cutover publication at 15:39:11 UTC included all 210 verified sets. Registry `c8c661942a7008ed000503eb4dd9336f2df56beb` was on code main and media `6ba054095838f33a369f6157c6e9e36827720a1f` was on assets main. The cutover counts contain no completed v8 result, so they do not estimate the new threshold’s pass rate.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
@@ -149,7 +161,7 @@ Adopt the tested processing and supervision corrections. They remove proven avoi
 Monitor actual native/read/result receipts and media-first publication through the supervised merc queue. Read live counts with:
 
 ```sh
-python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/progress-merc.py status
+python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/obvious-merc.py status
 TZ=UTC journalctl --user -u airaider-e0508-monitor.service -n 60 --no-pager
 TZ=UTC journalctl --user -u airaider-e0508-hourly.service -n 30 --no-pager
 ```
