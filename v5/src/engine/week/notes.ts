@@ -106,7 +106,12 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     if (m.joined === s.week) { // D-0630: and how talented the newcomer is; a rare talent met (not a starter) is the company's news too
       const st = unitStar(m), conv = evs.find(e => (e.t === 'enthrall' || e.t === 'winOver') && e.unit === m.id);
       const by = conv && (conv.t === 'enthrall' || conv.t === 'winOver') && conv.by && conv.by !== m.id && findUnit(s, conv.by) ? conv.by : undefined;
-      own(m, 'newcomer', conv?.t === 'enthrall' ? `was made a thrall this week, ${grade('captive', st)}` : `is new to the company this week, ${grade('recruit', st) === 'a rare talent' ? 'a rare talent' : grade('recruit', st)}`);
+      // D-1103 point 1493 (the designer: "new merc/thrall should allow mercs to comment"): the company speaks of its newcomer (its
+      // Trainer first for one made a thrall or won over, else another unit), not the newcomer of itself; a rare one met or converted is the 'rare' note below
+      const others = all.filter(id => id !== m.id), says = by ? [by, ...others.filter(id => id !== by)] : others;
+      const starter = r.week === 1 && !m.origin && !conv; // the starting company is not news (as the report's new-units panel)
+      if (!starter && !(rare(st) && (conv || m.ticket)) && says.length) raw.push({ kind: 'newcomer', topic: 'company', who: says,
+        why: conv?.t === 'enthrall' ? `saw ${m.name} made a thrall this week, ${grade('captive', st)}` : conv?.t === 'winOver' ? `saw ${m.name} won over to join the company as a merc, ${grade('recruit', st)}` : `saw ${m.name} join the company this week, ${grade('recruit', st)}` });
       // D-1103 point 1457 (the designer: "merc should comment on a new rare thrall too (ie x broke a new thrall etc)"): a rare captive
       // made a thrall (or won over) in the Pit is the company's news, its Trainer the one who speaks of it (else a hashed unit)
       if (rare(st) && conv) raw.push({ kind: 'rare', topic: 'company', who: by ? [by] : all.filter(id => id !== m.id),
@@ -216,7 +221,8 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
   // D-1103 point 1409 (the designer: "the comment is high priority?"): a good first made always gets its maker's line, as a held merc
   // does, outside the 2-3 other speakers (so it crowds out no other news); one a week
   // D-1103 point 1443: a new building the same (one a week, its speaker a hashed unit who saw it), before the good
-  for (const kind of ['built', 'stall'] as const) {
+  // point 1493: a newcomer too, so a new merc or thrall always gets a word from the company (one a week)
+  for (const kind of ['built', 'stall', 'newcomer'] as const) {
     const made = sorted.find(n => n.kind === kind), maker = made?.who.find(id => !used.has(id));
     if (made && maker && out.length < P.ai.reportMax) take(made, maker);
   }

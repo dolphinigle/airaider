@@ -306,7 +306,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   skill: ['Getting good at this.', "I'm getting faster at this.", "I'm finally getting it.", 'Did you see that?', 'I did better this week.'], // D-0543
   win: ['We earned this one.', 'Good work, all of you.', 'That went well.', 'I could use a drink.', 'Easy money.', 'Home, then.'],
   loss: ['We messed that one up.', 'Next time.', 'That could have gone better.', 'At least we got out.', 'I need a rest.', "We weren't ready."],
-  newcomer: ['Still finding my way around.', 'Nice place you have.', 'Where do I sleep again?', 'Everyone seems friendly enough.', 'So many new faces.'],
+  newcomer: ['A new face at supper.', 'Someone show the new one around.', 'Welcome aboard.', 'One more for the bunks.', 'Let us see what they can do.'], // D-1103 point 1493: the company speaks of its newcomer
   built: ['Look at the new place!', 'Smells of fresh timber.', 'The base keeps growing.', 'Good work on the building.', 'More room for all of us.'],
   raised: ['The place looks better already.', 'Good work on the building.', 'The base keeps growing.', 'That was worth the coin.', 'Bigger and better.'], // D-1103 point 768
   tie: ['Funny how people change.', 'Did you hear about us?', 'Things are different between us now.', 'I did not see that coming.', 'Some news of my own this week.'], // D-1103 point 769

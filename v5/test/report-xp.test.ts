@@ -327,7 +327,10 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     s.roster.tickets.push({ id: 'ti', kind: 'captive', star: 4.5, level: 3, leans: [], text: 'Stranger (captive): x', from: 'inn', week: s.report!.week });
     expect(one(s, 'rare')?.why).toBe('heard of a captive worth a fortune at the Inn');
     s = quietWeek(); const m = s.roster.mercs[0]!; m.joined = s.report!.week; // its voice not taken by another note (E-0383)
-    expect(one(s, 'newcomer')?.why).toMatch(/^is new to the company this week, (promising|talented|a rare talent)$/);
+    // D-1103 point 1493: another unit speaks of the newcomer, never the newcomer itself, and it always gets its line
+    const n = one(s, 'newcomer');
+    expect(n?.why).toMatch(new RegExp(`^saw ${m.name} join the company this week, (promising|talented|a rare talent)$`));
+    expect(n?.unit).not.toBe(m.id);
   });
   it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of (D-0782; D-1103 point 1184: a step inside one is not), a section\'s room at most (D-1180)', () => {
     expect(standingAt(0)).toMatchObject({ name: 'Nobodies', index: 0, height: 'one of the lowest' });
