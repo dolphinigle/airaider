@@ -206,6 +206,11 @@
 .tr-cbtn small { color: var(--muted); font-size: var(--t-xs); }
 .tr-cbtn.on { border: 2px solid var(--xp); }
 .tr-cic { font-size: 24px; line-height: 1; }
+/* D-1103 point 1514: a conversion row: its button, the Trainer picker (tap for the others), the list under them */
+.tr-crow { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2); }
+.tr-crow .tr-who { min-height: 52px; }
+.tr-crow .tr-list { flex-basis: 100%; }
+.tr-opt:disabled { opacity: .5; cursor: not-allowed; }
 .tr-rule { margin: 0; }
 .tr-open.on { border-color: var(--xp); color: var(--xp); }
 @media (max-width: 760px) { .tr-row { grid-template-columns: 1fr auto; } .tr-row .tr-who, .tr-row .tr-wk { grid-column: 1; } .tr-go { grid-column: 2; grid-row: 1 / span 3; } }

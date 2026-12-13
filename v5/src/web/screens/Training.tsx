@@ -17,7 +17,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import { ALL_SKILLS, type SkillName } from '../../engine/data';
 import {
-  CONVERT_ING, OBEDIENCE, PIT, TRAINING, baseLevel, canLearnHere, convertForecast, convertProgress, convertText, convertTrainer, jobOf, learnable, lessonLine, lessonStatus, lessonsOf,
+  CONVERT_ING, OBEDIENCE, PIT, TRAINING, baseLevel, canLearnHere, convertForecast, convertProgress, convertText, convertTrainer, convertTrainers, jobOf, learnable, lessonLine, lessonStatus, lessonsOf,
   noTeacherWhy, paceRule, previewOf, replacesText, skillBar, studentsOf, teacherSkill, teachersFor, traineeOf, trainerPlaces, trainerPlacesLocked, trainersOf, weeksText,
 } from '../../engine/index';
 import type { Command, Convert, GameState, Lesson, Merc, StepResult } from '../../engine/types';
@@ -104,26 +104,54 @@ function TrainRow({ s, act, building, m, k, running }: { s: GameState; act: Act;
   );
 }
 
-/** D-1244: a captive's conversions, each with the best Trainer for it and its weeks (or why not). */
+/** D-1244: a captive's conversions, each with the best Trainer for it and its weeks (or why not). D-1103 point 1514 (the designer: "i cant
+ *  swap trainer for convert to thrall"): the Trainer taps open the others who could give it, as a skill row's; a pick on a running
+ *  conversion swaps its Trainer and keeps its progress. */
 function ConvertRows({ s, act, m }: { s: GameState; act: Act; m: Merc }) {
   if (!m.captive || !s.base.buildings[PIT]) return null;
   const running = lessonsOf(s, PIT).find(l => l.student === m.id && l.convert);
   return (
     <div className="tr-conv" data-testid="train-convert">
-      {(['thrall', 'merc'] as const).map(to => {
-        const t = convertTrainer(s, to, m.id), f = t ? convertForecast(s, m, t, to) : null;
-        const why = !t ? (to === 'thrall' ? 'nobody free holds Intimidation' : 'nobody free holds Leadership') : f?.refused || '';
-        const on = running?.convert === to, rep = t ? replacesText(s, PIT, m.id, t.id, to) : '';
-        return (
-          <button key={to} type="button" className={`btn tr-cbtn${on ? ' on' : ''}`} disabled={!!why || on} data-testid={`train-${to}`}
-            onClick={() => t && act({ t: 'lesson', building: PIT, student: m.id, trainer: t.id, skill: f!.skill, target: 0, convert: to })}
-            {...tip([CONV_FACE[to], why || `${t!.name}: ${convertText(f!)}`, rep || null])}>
-            <span className="tr-cic" aria-hidden="true">{CONV_ICON[to]}</span>
-            <span><b>{to === 'thrall' ? 'Make a thrall' : 'Win over'}</b><small>{on ? CONVERT_ING[to] : why || `${t!.name.split(' ')[0]} · ${to === 'thrall' ? '1 wk' : `${f!.left} wk`}`}</small></span>
-          </button>
-        );
-      })}
+      {(['thrall', 'merc'] as const).map(to => <ConvertRow key={to} s={s} act={act} m={m} to={to} running={running?.convert === to ? running : undefined} />)}
     </div>
+  );
+}
+function ConvertRow({ s, act, m, to, running }: { s: GameState; act: Act; m: Merc; to: Convert; running?: Lesson }) {
+  const trainers = useMemo(() => convertTrainers(s, to, m.id), [s, to, m.id]);
+  const [tid, setTid] = useState<string | null>(null), [open, setOpen] = useState(false);
+  const t = trainers.find(x => x.id === (tid ?? running?.trainer)) ?? trainers[0], f = t ? convertForecast(s, m, t, to) : null;
+  const why = !t ? (to === 'thrall' ? 'nobody free holds Intimidation' : 'nobody free holds Leadership') : f?.refused || '';
+  const on = !!running && running.trainer === t?.id, swap = !!running && !on, rep = t && !swap ? replacesText(s, PIT, m.id, t.id, to) : '';
+  const go = (x: Merc): void => { const g = convertForecast(s, m, x, to); if (!g.refused) act({ t: 'lesson', building: PIT, student: m.id, trainer: x.id, skill: g.skill, target: 0, convert: to }); };
+  return (
+    <span className="tr-crow" data-testid={`convert-row-${to}`}>
+      <button type="button" className={`btn tr-cbtn${running ? ' on' : ''}`} disabled={!!why || on} data-testid={`train-${to}`}
+        onClick={() => t && go(t)}
+        {...tip([CONV_FACE[to], why || `${t!.name}: ${convertText(f!)}`, swap ? `swaps ${unitAt(s, running!.trainer)?.name ?? 'the Trainer'} for ${t!.name}; its progress is kept` : rep || null])}>
+        <span className="tr-cic" aria-hidden="true">{CONV_ICON[to]}</span>
+        <span><b>{swap ? `Swap to ${t!.name.split(' ')[0]}` : to === 'thrall' ? 'Make a thrall' : 'Win over'}</b><small>{on ? CONVERT_ING[to] : why || `${t!.name.split(' ')[0]} · ${to === 'thrall' ? '1 wk' : `${f!.left} wk`}`}</small></span>
+      </button>
+      {trainers.length > 1 && (
+        <button type="button" className={`tr-who${open ? ' open' : ''}`} data-testid={`convert-trainer-${to}`} aria-expanded={open} onClick={() => setOpen(o => !o)}
+          {...tip(['Trainer', t ? `${t.name}${seatOf(s, t.id) ? `: teaches from the ${seatOf(s, t.id)}, which idles` : ''}` : null, `tap: ${trainers.length - 1} more who could do it`])}>
+          {t && <PortraitCard m={t} size="xs" name={false} level={false} />}
+          <span className="tr-more" aria-hidden="true">▾</span>
+        </button>
+      )}
+      {open && trainers.length > 1 && (
+        <span className="tr-list" data-testid={`convert-trainers-${to}`}>{trainers.slice(0, 8).map(x => {
+          const g = convertForecast(s, m, x, to);
+          return (
+            <button key={x.id} type="button" className={`tr-opt${x.id === t?.id ? ' on' : ''}`} aria-pressed={x.id === t?.id} disabled={!!g.refused}
+              onClick={() => { setTid(x.id); setOpen(false); if (running && running.trainer !== x.id) go(x); }}
+              {...tip([x.name, g.refused || `${g.skill} · ${convertText(g)}`, seatOf(s, x.id) ? `its ${seatOf(s, x.id)} place idles` : 'idle now'])}>
+              <PortraitCard m={x} size="xs" name={false} level={false} />
+              <span><b>{x.name.split(' ')[0]}</b><small>{g.skill} Lv {baseLevel(x, g.skill as SkillName)} · {to === 'thrall' ? '1 wk' : `${g.left} wk`}</small></span>
+            </button>
+          );
+        })}</span>
+      )}
+    </span>
   );
 }
 

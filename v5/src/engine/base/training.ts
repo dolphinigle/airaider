@@ -31,7 +31,7 @@
 import { P } from '../params';
 import { ALL_SKILLS, JOBS, type SkillName } from '../data';
 import type { BaseCommand, Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
-import { CONVERT_ING, OBEDIENCE, baseLevel, laidUp, convertForecast, convertProgress, convertShort, convertText, convertTrainer, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
+import { CONVERT_ING, OBEDIENCE, baseLevel, laidUp, convertForecast, convertProgress, convertShort, convertText, convertTrainer, convertTrainers, lessonWeeks, skillCap, skillCapWhy, skillStateOf, teacherSkill } from '../roster';
 import { manpowerWarn } from './manpower';
 import { thrallRequest } from '../text';
 import { allUnits, err, findUnit, idNum, info, round1 } from '../util';
@@ -417,9 +417,10 @@ export function trainingChoices(s: GameState): Choice[] {
         });
       }
     }
-    if (building === PIT && picked.captive) for (const to of ['thrall', 'merc'] as const) { // D-1244: its conversion, a lesson of its own, with the best Trainer for it
-      const t = convertTrainer(s, to, picked.id);
-      if (t) out.push(...convertChoices(s, picked, t).filter(ch => (ch.cmd as { convert?: Convert }).convert === to));
+    // D-1244: its conversion, a lesson of its own; point 1514 (the designer: "i cant swap trainer for convert to thrall"): with every
+    // Trainer who could give it, best first (convertTrainers), so a running one's Trainer can be swapped (its progress kept)
+    if (building === PIT && picked.captive) for (const to of ['thrall', 'merc'] as const) {
+      for (const t of convertTrainers(s, to, picked.id)) out.push(...convertChoices(s, picked, t).filter(ch => (ch.cmd as { convert?: Convert }).convert === to));
     }
     return out;
   }
@@ -467,12 +468,13 @@ export function applyLessonCommand(s: GameState, cmd: Extract<BaseCommand, { t: 
   const scr = lessonScreen(cmd.building);
   const back = (): void => { if (s.screen.name === scr && s.screen.id) s.screen = { name: scr, ...(s.screen.from ? { from: s.screen.from } : {}) }; };
   // D-1244 (D-1103 point 1056): a captive's conversion, a Pit lesson of its own and, while it runs, the Pit's one lesson; the same
-  // conversion set again with the same Trainer keeps its progress
+  // conversion set again keeps its progress; point 1514: with another Trainer too (a Trainer swap, the designer: "i cant swap trainer for
+  // convert to thrall")
   if (cmd.convert) {
     if (cmd.building !== PIT || !student.captive) return err(ev, `Only a captive in the pens is made a thrall or won over, at the ${PIT}.`);
     const f = convertForecast(s, student, trainer, cmd.convert);
     if (f.refused) return err(ev, `${student.name}: ${f.refused}.`);
-    const prev = s.base.lessons.find(l => l.building === PIT && l.student === student.id && l.trainer === trainer.id && l.convert === cmd.convert);
+    const prev = s.base.lessons.find(l => l.building === PIT && l.student === student.id && l.convert === cmd.convert);
     s.base.lessons = [...s.base.lessons.filter(l => l.building !== PIT && l.trainer !== trainer.id),
       { building: PIT, student: student.id, trainer: trainer.id, skill: f.skill, target: 0, convert: cmd.convert, progress: prev?.progress ?? 0, weeks: prev?.weeks ?? 0 }];
     back();

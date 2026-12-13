@@ -8,7 +8,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { lessonsOf, makeBuilding } from '../src/engine/base';
 import {
-  PIT, YARD, captiveConvertHint, captiveStatus, convertForecast, convertSkill, convertWeeks, findCaptive, newMerc, resistance, sellables, unitStar,
+  PIT, YARD, captiveConvertHint, captiveStatus, convertForecast, convertSkill, convertTrainer, convertTrainers, convertWeeks, findCaptive, newMerc, resistance, sellables, unitStar,
 } from '../src/engine/roster';
 import { captiveSkillsText, heldXp, skillsXp, worthLevel, worthLevelText } from '../src/engine';
 import { resolveWeek } from '../src/engine/week';
@@ -204,6 +204,25 @@ describe('D-1244: win over as a merc', () => {
     expect(lessonsOf(s, PIT)).toEqual([]);
     s = play(s, convertOf(s, c, 'merc'));
     expect(lessonsOf(s, PIT)[0]).toMatchObject({ progress: 0, weeks: 0 });
+  });
+
+  it('point 1514: another Trainer swapped in keeps the progress; the picker lists every Trainer who could, best first', () => {
+    let { s, t, c } = pit(2, 1);
+    for (const k of Object.values(t.skills)) k!.level = Math.min(k!.level, 2); // a slow win-over (several weeks)
+    const u = s.roster.mercs[1]!;
+    u.skills.Leadership = { star: 3, level: 2, xp: 0 }; u.skills.Intimidation = { star: 3, level: 2, xp: 0 };
+    expect(convertTrainers(s, 'merc', c.id).map(m => m.id)).toEqual(expect.arrayContaining([t.id, u.id]));
+    expect(convertTrainers(s, 'merc', c.id)[0]!.id).toBe(convertTrainer(s, 'merc', c.id)!.id);
+    s = play(s, convertOf(s, c, 'merc'));
+    s = week(s).s;
+    const was = lessonsOf(s, PIT)[0]!;
+    expect(was.progress).toBeGreaterThan(0);
+    const other = was.trainer === t.id ? u : t;
+    s = play(s, pick(s, x => x.id === `pn${idNum(c.id)}`)); // its lesson menu: every Trainer who could, as the Train popup's picker
+    const ids = choices(s).map(x => x.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    s = play(s, pick(s, x => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === 'merc' && x.cmd.trainer === other.id));
+    expect(lessonsOf(s, PIT)).toEqual([{ ...was, trainer: other.id, skill: 'Leadership' }]);
   });
 
   it('a captive in a conversion still sells (its lesson goes with it)', () => {

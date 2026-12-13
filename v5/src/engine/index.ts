@@ -43,7 +43,7 @@ export {
   // D-1094, D-1096 (captives.md sections 1, 2): the skill XP table, the level as the top skill, Obedience
   OBEDIENCE, heldXp, lessonWeeksAt, mercWpAt, obedienceOf, organicXp, questWeeks, skillStateOf, skillXpNeed, skillXpTo, syncLevel, teacherSkill, convertSkill, topLevel, levelWords, topSkillOf, type TrainSkill,
   // D-1188, D-1244 (roster/convert.ts): a captive made a thrall or won over into a merc in its own Training Pit lesson; a thrall back to the pens
-  CONVERTS, CONVERT_ING, CONVERT_INTO, CONVERT_WORD, captiveConvertHint, captiveConvertNote, convertForecast, convertLesson, convertProgress, convertShort, convertText, convertTrainer, convertWarning, convertWeeks, convertWeeksLeft, resistance, type ConvertForecast,
+  CONVERTS, CONVERT_ING, CONVERT_INTO, CONVERT_WORD, captiveConvertHint, captiveConvertNote, convertForecast, convertLesson, convertProgress, convertShort, convertText, convertTrainer, convertTrainers, convertWarning, convertWeeks, convertWeeksLeft, resistance, type ConvertForecast,
   // D-0466, D-0464 (roster/tickets.ts): leans, strengths, the curve and floor, the computed ticket star, words for the chips; the unit star readout
   STRENGTHS, STRENGTH_WORD, curveText, leanChance, leanName, leanResultText, leanResultsText, leanText, leansText, plainTicketValue, starCurve, ticketShown,
   // X2 (E-0127): the icon registry's lean reads (data/icons.ts holds the glyphs), tooltips, the flavor line; the pull result and careful reveal (roster/pull.ts)

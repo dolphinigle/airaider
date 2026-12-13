@@ -88,9 +88,14 @@ export const convertLesson = (s: GameState, id: string): Lesson | undefined => l
  * Leadership work (the fewest weeks; point 1060). Ties by id.
  */
 export function convertTrainer(s: GameState, to: Convert = 'thrall', exclude?: string): Merc | undefined {
+  return convertTrainers(s, to, exclude)[0];
+}
+/** D-1103 point 1514 (the designer: "i cant swap trainer for convert to thrall"): every Trainer who could give the conversion, best first
+ *  (convertTrainer's order), for the Train popup's picker. */
+export function convertTrainers(s: GameState, to: Convert = 'thrall', exclude?: string): Merc[] {
   // D-1103 point 1472: any free merc teaches from its own seat (trainerCandidates), one at home before one away
   const score = (t: Merc): number => (to === 'thrall' ? baseLevel(t, 'Intimidation') : trainerOutput(s, t, 'Leadership', PIT)), away = new Set(awayNow(s));
-  return trainerCandidates(s, PIT, exclude).filter(t => !t.thrall && convertSkill(t, to)).sort((a, b) => Number(away.has(a.id)) - Number(away.has(b.id)) || score(b) - score(a) || a.id.localeCompare(b.id))[0];
+  return trainerCandidates(s, PIT, exclude).filter(t => !t.thrall && convertSkill(t, to)).sort((a, b) => Number(away.has(a.id)) - Number(away.has(b.id)) || score(b) - score(a) || a.id.localeCompare(b.id));
 }
 
 /** A conversion's progress in words: "2 of 4 weeks" (weeks worked, and the total at this week's pace); full: "done, waiting for a free cell". */
