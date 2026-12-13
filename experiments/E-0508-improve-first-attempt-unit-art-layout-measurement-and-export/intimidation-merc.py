@@ -20,11 +20,14 @@ read, digest, hashes, once = fresh.read, fresh.digest, fresh.hashes, fresh.once
 PREVIOUS, PREVIOUS_UNIT = fresh.RUN, fresh.UNIT + '.service'
 PREVIOUS_SHA = '17f909314ebb3dbda3ee6fdfa547340562d8edc1e4760b48969f02417c3a347c'
 OLD_SOURCE, REVIEW_RUNTIME = policy.RUNTIME, fresh.REVIEW_RUNTIME
-RUN = PREVIOUS.with_name('fresh-production-v9')
+UNARMED = PREVIOUS.with_name('fresh-production-v9')
+UNARMED_SHA = '72c0deb9b8008b8a14cbea9985a20c43bab6614d6739585859311e307fbd162c'
+RUN = PREVIOUS.with_name('fresh-production-v9-r2')
 CAPTURE, RUNTIME, INDEX = RUN / 'capture.json', RUN / 'runtime', RUN / 'extra-render-index.json'
 UNIT = 'airaider-e0508-merc-continuation-v9'
 SCRIPT = Path(__file__).resolve()
 CATALOG = str(pilot.tool_path('merc') / 'looks.json')
+ADDITIONS_COMMIT = 'b6ca3d1619a45a51f968191c4c3610f5477a6f27'
 RENDER_INDEX = base.render_index
 PER_RACE = 5
 
@@ -45,6 +48,15 @@ def priority_keys(before, revised):
                    or not revised[key].get('archetypes') or not revised[key].get('vignette') for key in keys)):
         raise ValueError('Expected five new Intimidation looks for each of the nine merc races')
     return [f'merc/{key}' for key in keys]
+
+
+def approved_priority(revised):
+    before = json.loads(fresh.committed_file(f'{ADDITIONS_COMMIT}^', CATALOG))
+    original_additions = json.loads(fresh.committed_file(ADDITIONS_COMMIT, CATALOG))
+    approved = priority_keys(before, original_additions)
+    if priority_keys(before, revised) != approved:
+        raise ValueError('The catalog fix changed the approved Intimidation IDs or their order')
+    return approved
 
 
 def inherited(require_live_publication=False):
@@ -94,11 +106,15 @@ def capture(revision):
     if not revision or len(revision) != 40 or subprocess.check_output(
             ['git', 'rev-parse', f'{revision}^{{commit}}'], cwd=pilot.REPO, text=True).strip() != revision:
         raise ValueError('Capture requires the full reviewed Intimidation catalog commit')
+    if (revision == ADDITIONS_COMMIT or subprocess.run(
+            ['git', 'merge-base', '--is-ancestor', ADDITIONS_COMMIT, revision], cwd=pilot.REPO).returncode
+            or digest(UNARMED / 'capture.json') != UNARMED_SHA or (UNARMED / 'handover.json').exists()):
+        raise ValueError('Use the revised catalog and preserve the original unarmed capture')
     catalog = fresh.committed_file(revision, CATALOG)
     if (pilot.REPO / CATALOG).read_bytes() != catalog:
         raise ValueError('The reviewed additive catalog must be on the live trunk before capture')
     revised = json.loads(catalog)
-    keys = priority_keys(json.loads(fresh.committed_file(f'{revision}^', CATALOG)), revised)
+    keys = approved_priority(revised)
     additive(read(OLD_SOURCE / CATALOG), revised)
     if set(keys) & set(old['keys']) or any(run.receipt.exists(run.WORK / key) for key in keys):
         raise ValueError('A priority look overlaps existing queue work')
@@ -123,6 +139,7 @@ def capture(revision):
             raise ValueError('The frozen source snapshot changed during capture')
         plan = {**old, 'keys': [*keys, *old['keys']], 'priority_keys': keys,
                 'source_sha256': source, 'catalog_commit': revision,
+                'additions_commit': ADDITIONS_COMMIT, 'unarmed_capture_sha256': UNARMED_SHA,
                 'extra_render_index_sha256': digest(replacement / INDEX.name),
                 'code_sha256': {**old['code_sha256'], name: digest(SCRIPT)},
                 'previous_capture_sha256': PREVIOUS_SHA, 'captured_at': trial.timestamp(),
@@ -141,8 +158,8 @@ def check_plan(expected, require_live_publication=True):
     if (digest(CAPTURE) != expected or plan['previous_capture_sha256'] != PREVIOUS_SHA
             or plan['review_profile'] != fresh.PROFILE or plan['slots'] != old['slots'] or plan['kind'] != 'merc'
             or plan['keys'] != [*added, *old['keys']] or len(set(plan['keys'])) != len(plan['keys'])
-            or added != priority_keys(json.loads(fresh.committed_file(f"{plan['catalog_commit']}^", CATALOG)),
-                                      read(RUNTIME / CATALOG))
+            or plan['additions_commit'] != ADDITIONS_COMMIT or plan['unarmed_capture_sha256'] != UNARMED_SHA
+            or added != approved_priority(read(RUNTIME / CATALOG))
             or digest(INDEX) != plan['extra_render_index_sha256']
             or [f"{row['kind']}/{row['id']}" for row in read(INDEX)] != added
             or sources != {**old['source_sha256'], CATALOG: digest(RUNTIME / CATALOG)}

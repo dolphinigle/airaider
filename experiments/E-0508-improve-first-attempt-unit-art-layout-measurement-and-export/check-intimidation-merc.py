@@ -1,6 +1,7 @@
 """Check additive merc catalog admission and scheduling without providers."""
 
 from importlib import import_module
+import json
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
@@ -33,6 +34,9 @@ def main():
     rejects(catalog, {key: row for key, row in revised.items() if key != missing})
     rejects(catalog, {**revised, missing: {**revised[missing], 'skill': 'Leadership'}})
     rejects(catalog, {**revised, missing: {**revised[missing], 'legacyKey': 'previously complete'}})
+    with patch.object(extra.fresh, 'committed_file', side_effect=[json.dumps(catalog), json.dumps(revised)]):
+        fixed = {**revised, missing: {**revised[missing], 'bodyDescription': 'A sentence with punctuation.'}}
+        assert extra.approved_priority(fixed) == keys
 
     old = extra.fresh.check_plan(extra.PREVIOUS_SHA)
     assert set(keys).isdisjoint(old['keys'])
