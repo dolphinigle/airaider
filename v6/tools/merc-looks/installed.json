@@ -212,6 +212,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/intimidation-7"
   },
+  "catkin-man/intimidation-8": {
+    "base": "img/units/shared/catkin-man/intimidation-8",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 181.48820326678762,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-man/intimidation-8"
+  },
   "catkin-man/leadership-1": {
     "base": "img/units/catkin-man/leadership",
     "canvas": "stock",
@@ -864,6 +872,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/intimidation-7"
   },
+  "catkin-woman/intimidation-8": {
+    "base": "img/units/shared/catkin-woman/intimidation-8",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 171.99723884031292,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/intimidation-8"
+  },
   "catkin-woman/leadership-1": {
     "base": "img/units/catkin-woman/leadership",
     "canvas": "stock",
@@ -1155,6 +1171,14 @@
     "cm": 167,
     "source": "E-0354:catkin-woman/tailoring"
   },
+  "catkin-woman/throwing-5": {
+    "base": "img/units/shared/catkin-woman/throwing-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 139.3214227175873,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/throwing-5"
+  },
   "catkin-woman/two-handed-graceful-4": {
     "base": "img/units/shared/catkin-woman/two-handed-graceful-4",
     "canvas": "v3",
@@ -1404,6 +1428,14 @@
     "drawnCm": 192.78606965174131,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/firearm-3"
+  },
+  "dragonkin-man/firearm-5": {
+    "base": "img/units/shared/dragonkin-man/firearm-5",
+    "canvas": "v3",
+    "cm": 198,
+    "drawnCm": 196.7275736932578,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/firearm-5"
   },
   "dragonkin-man/frost-magic-4": {
     "base": "img/units/shared/dragonkin-man/frost-magic-4",
@@ -1667,6 +1699,14 @@
     "canvas": "stock",
     "cm": 193,
     "source": "E-0354:dragonkin-man/unorthodox-spirit"
+  },
+  "dragonkin-man/spirit-nature-5": {
+    "base": "img/units/shared/dragonkin-man/spirit-nature-5",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 175.97087378640776,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/spirit-nature-5"
   },
   "dragonkin-man/survival-1": {
     "base": "img/units/dragonkin-man/survival",
@@ -2021,6 +2061,22 @@
     "cm": 179,
     "drawnCm": 179.0,
     "source": "E-0450:dragonkin-woman/intimidation-5"
+  },
+  "dragonkin-woman/intimidation-6": {
+    "base": "img/units/shared/dragonkin-woman/intimidation-6",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 155.50780366432934,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/intimidation-6"
+  },
+  "dragonkin-woman/intimidation-8": {
+    "base": "img/units/shared/dragonkin-woman/intimidation-8",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 184.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/intimidation-8"
   },
   "dragonkin-woman/leadership-1": {
     "base": "img/units/dragonkin-woman/leadership",
@@ -3999,6 +4055,14 @@
     "cm": 187,
     "source": "E-0354:elf-man/intimidation"
   },
+  "elf-man/intimidation-7": {
+    "base": "img/units/shared/elf-man/intimidation-7",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 184.13332501092316,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/intimidation-7"
+  },
   "elf-man/leadership-1": {
     "base": "img/units/elf-man/leadership",
     "canvas": "stock",
@@ -4578,6 +4642,22 @@
     "canvas": "stock",
     "cm": 174,
     "source": "E-0354:elf-woman/intimidation"
+  },
+  "elf-woman/intimidation-6": {
+    "base": "img/units/shared/elf-woman/intimidation-6",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 154.30072225869995,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/intimidation-6"
+  },
+  "elf-woman/intimidation-7": {
+    "base": "img/units/shared/elf-woman/intimidation-7",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 161.6139099420419,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/intimidation-7"
   },
   "elf-woman/leadership-1": {
     "base": "img/units/elf-woman/leadership",
@@ -6424,6 +6504,30 @@
     "cm": 198,
     "source": "E-0354:orc-man/intimidation"
   },
+  "orc-man/intimidation-6": {
+    "base": "img/units/shared/orc-man/intimidation-6",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 193.3558266286011,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/intimidation-6"
+  },
+  "orc-man/intimidation-7": {
+    "base": "img/units/shared/orc-man/intimidation-7",
+    "canvas": "v3",
+    "cm": 201,
+    "drawnCm": 176.42240564551696,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/intimidation-7"
+  },
+  "orc-man/intimidation-8": {
+    "base": "img/units/shared/orc-man/intimidation-8",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 180.19100246261033,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/intimidation-8"
+  },
   "orc-man/leadership-1": {
     "base": "img/units/orc-man/leadership",
     "canvas": "stock",
@@ -7003,6 +7107,22 @@
     "drawnCm": 168.0,
     "source": "E-0450:orc-woman/intimidation-4"
   },
+  "orc-woman/intimidation-6": {
+    "base": "img/units/shared/orc-woman/intimidation-6",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 169.68325791855202,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/intimidation-6"
+  },
+  "orc-woman/intimidation-7": {
+    "base": "img/units/shared/orc-woman/intimidation-7",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/intimidation-7"
+  },
   "orc-woman/leadership-1": {
     "base": "img/units/orc-woman/leadership",
     "canvas": "stock",
@@ -7167,6 +7287,14 @@
     "drawnCm": 170.79889807162536,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/polearm-2"
+  },
+  "orc-woman/polearm-5": {
+    "base": "img/units/shared/orc-woman/polearm-5",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 172.99969107198024,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/polearm-5"
   },
   "orc-woman/ranged-1": {
     "base": "img/units/orc-woman/bow",
@@ -8266,6 +8394,14 @@
     "drawnCm": 160.8147949611364,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/lightning-magic-4"
+  },
+  "southerner-woman/lightning-magic-5": {
+    "base": "img/units/shared/southerner-woman/lightning-magic-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/lightning-magic-5"
   },
   "southerner-woman/lore-1": {
     "base": "img/units/southerner-woman/lore",
