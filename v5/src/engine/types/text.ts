@@ -135,7 +135,9 @@ export interface ChatReq extends ReqBase {
   context?: string;                                 // the player's free text for this talk
   lines: { by: 'you' | 'unit'; text: string }[];
   goOn?: boolean;                                   // D-1103 point 1453: the avatar said nothing: the unit goes on (says or does what comes next)
+  shape?: ChatShape;                                // D-1103 point 1475: the reply's dealt shape (P.ai.chatShapes)
 }
+export type ChatShape = 'say' | 'long' | 'act' | 'actSay' | 'scene';
 
 export type AiRequest = RunReq | RecruitReq | AbilitiesReq | RelicReq | ThemeReq | ReportReq | MomentReq | ThrallReq | ChatReq;
 

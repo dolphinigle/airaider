@@ -79,15 +79,16 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
       // D-0625, D-0626: two short lines each for the three things the player does to them again and again
       'lines: what they say when given a job, sent on a quest, or given an item: two of each, three to seven words, plain, not about any one job, quest or item, as "Fine. I\'ll get started."',
     ]),
-    held ? 'bio: a short noun-phrase introduction beginning "A" or "An": their former trade and life, then how they came to be taken; it ends at the capture, saying nothing of how they feel now. Anyone else in it goes by a role (a captain, a brother), never a name.'
-      : 'bio: a short noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.', // D-1186: the engine names every person
+    held ? 'bio: a noun-phrase introduction beginning "A" or "An", one or two sentences: their former trade and life, then how they came to be taken; it ends at the capture, saying nothing of how they feel now. Anyone else in it goes by a role (a captain, a brother), never a name.'
+      : 'bio: a noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.', // D-1186: the engine names every person
     // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods ride this call, picks on each tier's fixed pool, after the bio (they follow from who the card is)
     ...(r.quarters ? [`quarters: what they would like to keep in their room, to suit who they are, even before they own it: ${r.quarters.n === 1 ? 'one good' : `${num(r.quarters.n)} different goods`} from each list.`, // the reader check: wants, not what a plain drifter owns
       ...Object.entries(r.quarters.pools).map(([t, pool]) => `- ${quartersKey(t)}: ${list(pool)}`),
       // D-1103 point 1041 (the designer: "give them flavor texts by ai. for example, say a merc wants iron tools for T3. can write as iron tools (carvers for hobby)")
       'quartersUse: under the same list names, for each good picked in quarters, why they want it or what they do with it, without naming the good: two to six plain words, as "for a woodcarving hobby" or "to remember a lost sister".'] : []),
-    ...(held ? ['The bio fits in a hundred forty characters.', ...(r.bioLike ? [`Another captive's bio, for its shape only (write this one's own, in new words): ${r.bioLike}`] : [])]
-      : ['Bio and speech fit in a hundred forty characters. Examples from other characters:', 'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
+    // D-1103 point 1476 (the designer: "also double bio possible size pls"): the bio's room doubled, 140 to 280 characters
+    ...(held ? ['The bio fits in two hundred eighty characters.', ...(r.bioLike ? [`Another captive's bio, for its shape only (write this one's own, in new words): ${r.bioLike}`] : [])]
+      : ['The bio fits in two hundred eighty characters, the speech in a hundred forty. Examples from other characters:', 'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
         ...cards.map(g => `Card line (${g.persona}): ${g.card}`)]),
   );
   Object.assign(props, { background: str, archetypes: arr(strEnum(r.archetypes.map(x => x.name)), 2, 1), persona: str, voice: strEnum(r.archetypes.map(x => x.name)), ...(held ? {} : { speech: str, speechExamples: arr(str, P.ai.speechExamples) }), bio: str, ...(r.quarters ? { quarters: obj(Object.fromEntries(Object.entries(r.quarters.pools).map(([t, pool]) => [quartersKey(t), arr(strEnum(pool), r.quarters!.n)]))), quartersUse: obj(Object.fromEntries(Object.keys(r.quarters.pools).map(t => [quartersKey(t), arr(str, r.quarters!.n)]))) } : {}), ...(held ? {} : { greeting: str, lines: obj({ job: arr(str, 2), quest: arr(str, 2), gift: arr(str, 2) }) }) });

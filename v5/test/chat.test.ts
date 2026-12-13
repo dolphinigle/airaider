@@ -67,7 +67,7 @@ describe('D-1103 point 1446: the talk with a unit', () => {
     expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines[0]!.text).toBe('*touch his cheeks*');
     const p = promptFor(req(s)!).user;
     expect(p).toContain('Words between asterisks are what someone does, not what they say.');
-    expect(p).toMatch(/says back to \S+'s last deed,/);
+    expect(p).toMatch(/back to \S+'s last deed/);
     s = go(s, { t: 'chat', unit: id, text: '*already starred*', act: true });
     expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines.at(-1)!.text).toBe('*already starred*');
   });
@@ -85,13 +85,13 @@ describe('D-1103 point 1446: the talk with a unit', () => {
     let r = req(s)!;
     expect(r).toMatchObject({ id: `chat:${id}:0`, goOn: true, lines: [] });
     expect(promptFor(r).user).toMatch(/Nothing has been said yet\./);
-    expect(promptFor(r).user).toMatch(/says or does to start the talk/);
+    expect(promptFor(r).user).toMatch(/to start the talk/);
     s = go(s, { t: 'aiText', id: r.id, out: { text: '*stretches and yawns* Quiet night.', face: 'neutral' } });
     s = go(s, { t: 'chat', unit: id, text: '' });
     r = req(s)!;
     expect(r).toMatchObject({ id: `chat:${id}:1`, goOn: true });
     expect(promptFor(r).user).toMatch(/says nothing now and waits/);
-    expect(promptFor(r).user).toMatch(/says or does next, going on from the talk/);
+    expect(promptFor(r).user).toMatch(/next, going on from the talk/);
     s = go(s, { t: 'aiText', id: r.id, out: { text: '*picks up a stone and skips it*', face: 'happy' } });
     expect(s.roster.mercs.find(x => x.id === id)!.chat!.lines.map(l => l.by)).toEqual(['unit', 'unit']);
   });
@@ -124,5 +124,33 @@ describe('D-1103 point 1464: the talk knows the unit\'s bio', () => {
     g.s = go(g.s, { t: 'chat', unit: g.id, text: 'Hello.' });
     expect(req(g.s)!.bio).toBeUndefined();
     expect(promptFor(req(g.s)!).user).not.toContain('Who you are');
+  });
+
+  // D-1103 point 1475 (the designer: "it doesnt always the other character replying, can also just the other character doing actions, etc.
+  // and can be longer, eg longer replies, or some narration"): each reply's shape is dealt by hash, and the prompt asks for that shape
+  it('deals a reply shape by hash (words, a longer answer, a deed alone, a deed then words, a narrated moment) and asks for it', () => {
+    let { s, id } = game();
+    const seen = new Set<string>();
+    for (let i = 0; i < 40; i++) {
+      s = go(s, { t: 'chat', unit: id, text: `line ${i}` });
+      const r = req(s)!;
+      expect(r.shape).toBeDefined();
+      seen.add(r.shape!);
+      s = go(s, { t: 'aiText', id: r.id, out: { text: 'Aye.', face: 'neutral' } });
+    }
+    expect([...seen].sort()).toEqual(['act', 'actSay', 'long', 'say', 'scene']);
+    const base = req(go(game().s, { t: 'chat', unit: game().id, text: 'Hello.' }))!;
+    const ask = (shape: string) => promptFor({ ...base, shape } as typeof base).user;
+    expect(ask('act')).toMatch(/no words this time, only a deed between asterisks/);
+    expect(ask('long')).toMatch(/four to six sentences/);
+    expect(ask('scene')).toMatch(/narration between asterisks/);
+    expect(ask('actSay')).toMatch(/first a deed between asterisks/);
+    expect(ask('say')).toMatch(/one to three short sentences/);
+    // a longer reply is kept (P.ai.chatReplyChars)
+    const long = 'I walked the salt road for nine winters. '.repeat(12).trim();
+    let t = go(game().s, { t: 'chat', unit: game().id, text: 'Tell me.' });
+    const r = req(t)!;
+    t = go(t, { t: 'aiText', id: r.id, out: { text: long, face: 'neutral' } });
+    expect(t.roster.mercs.find(x => x.id === r.ref)!.chat!.lines.at(-1)!.text).toBe(long);
   });
 });

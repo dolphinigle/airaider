@@ -1348,7 +1348,13 @@ innRows: [
     chatMemory: 1500,        // D-1103 point 1446: a talk's memory size by default, in tokens: its last lines up to this go with each reply's call (about four characters a token)
     chatMemoryRange: [200, 8000] as [number, number], // the memory sizes the player may set
     chatKeep: 400,           // a talk's lines kept on the unit (the save), the oldest dropped first
-    chatChars: 400,          // the longest line the avatar may say, and the reply's cap
+    chatChars: 400,          // the longest line the avatar may say
+    // D-1103 point 1475 (the designer: "pls make "talk with xxx" so its more flexible, it doesnt always the other character replying, can also
+    // just the other character doing actions, etc. and can be longer, eg longer replies, or some narration"): each reply's shape is dealt by
+    // hash, in these weights (Claude's): plain words, a longer answer, a deed alone, a deed then words, a short narrated moment then words
+    chatShapes: { say: 35, long: 15, act: 15, actSay: 15, scene: 20 } as Record<string, number>,
+    bioChars: 280,           // D-1103 point 1476 (the designer: "also double bio possible size pls"): an AI-written bio's cap; was 140, as the speech's
+    chatReplyChars: 1200,    // the reply's cap (a long answer or a narrated moment runs to about six sentences)
     dialogueWords: 10,       // D-0358, D-0548: short utterances; the prompts ask three to eight words, ten keeps a near miss
     dialogueChars: 60,       // D-0548
     quirkChance: 0.1,        // D-0548 (designer: "RARELY they should add speech quirks (engine triggered only)"): a recruit's chance of a dealt quirk

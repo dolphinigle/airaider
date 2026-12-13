@@ -25,7 +25,7 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BarkOn, ChatLine, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
+  AbilityMod, AiRequest, BarkOn, ChatLine, ChatShape, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
 import { ART_PENDING, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
@@ -302,13 +302,16 @@ export function chatRequest(s: GameState, m: Merc, goOn = false): void {
   }
   const d = m.thrall ? dispositionOf(m) : '', job = Object.values(s.base.buildings).find(b => b.jobs.some(j => j.workers.includes(m.id)))?.name;
   const hurt = m.injuries[0]?.name.toLowerCase();
+  // D-1103 point 1475: the reply's shape, dealt by hash (the unit, the talk's length) in P.ai.chatShapes' weights
+  const shapes = Object.entries(P.ai.chatShapes).flatMap(([k, w]) => Array<ChatShape>(Math.max(0, Math.round(w))).fill(k as ChatShape));
+  const shape = shapes.length ? hashPick(`${s.seed}:${m.id}:${c.lines.length}:chatShape`, shapes) : undefined;
   const doing = [job ? `works at the ${job}` : '', hurt ? `is hurt: ${hurt}` : ''].filter(Boolean).join(', and ');
   put(s, {
     id: `chat:${m.id}:${c.lines.length}`, kind: 'chat', ref: m.id, week: s.week,
     name: m.name, persona: m.thrall ? (m.persona ? `once ${m.persona.toLowerCase()}` : '') : m.persona ?? '', traits: m.traits.filter(x => x.kind === 'personality').map(x => x.name),
     speech: m.speech ?? '', examples: voiceExamples(m), ...(m.backstory ? { bio: m.backstory } : {}), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
     ...(doing ? { doing } : {}), avatar: { name: av.name, ...(av.title ? { title: av.title } : {}) }, ...(c.context ? { context: c.context } : {}),
-    lines: kept.map(l => ({ by: l.by, text: l.text })), ...(goOn ? { goOn: true } : {}), fallback: {},
+    lines: kept.map(l => ({ by: l.by, text: l.text })), ...(goOn ? { goOn: true } : {}), ...(shape ? { shape } : {}), fallback: {},
   });
 }
 
@@ -565,7 +568,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       // D-0785: the voice set: the one of its taken archetypes that leads how it talks (a taken list that failed its check: any of the six)
       f('voice', pickOne(out.voice, pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1) ?? req.archetypes.map(a => a.name)));
       f('persona', line(out.persona, P.ai.personaChars, { min: 4 })?.replace(/\.$/, '') ?? null);
-      f('bio', line(out.bio, 140, { min: 8 }));
+      f('bio', line(out.bio, P.ai.bioChars, { min: 8 })); // D-1103 point 1476: was 140
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
         // D-0548: keep each valid example (deduped); one is enough, none rejects the field
@@ -623,8 +626,9 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     }
     case 'moment': { f('line', line(out.line, 160, { min: 10 })); const w = req.places ? pickOne(out.where, req.places) : null; if (w) f('where', w); break; } // D-1127: one plain sentence; point 1297: its place
     case 'chat': { // D-1103 point 1446: spoken words, an action between asterisks allowed; one of the four faces
-      const x = typeof out.text === 'string' ? out.text.replace(/\s+/g, ' ').trim().replace(/^["“”]+|["“”]+$/g, '') : '';
-      f('text', x.length >= 1 && x.length <= P.ai.chatChars && !/[{}<>[\]_#|`\\]/.test(x) ? x : null);
+      // D-1103 point 1475: a narrated moment comes back as *narration* "words": the chat shows spoken text bare, so every double quote goes
+      const x = typeof out.text === 'string' ? out.text.replace(/["“”]/g, '').replace(/\s+/g, ' ').trim() : '';
+      f('text', x.length >= 1 && x.length <= P.ai.chatReplyChars && !/[{}<>[\]_#|`\\]/.test(x) ? x : null);
       const face = pickOne(out.face, FACE_NAMES); if (face) f('face', face);
       break;
     }

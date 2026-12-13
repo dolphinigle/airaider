@@ -12,6 +12,24 @@ import { FACES, SYSTEM, obj, str, strEnum } from './common';
 
 const first = (name: string): string => name.split(' ')[0]!;
 
+/**
+ * D-1103 point 1475 (the designer: "pls make "talk with xxx" so its more flexible, it doesnt always the other character replying, can also
+ * just the other character doing actions, etc. and can be longer, eg longer replies, or some narration"): the reply's dealt shape (the
+ * engine's hash, P.ai.chatShapes) in words. Deeds and narration go between asterisks (the chat shows them in italics). A ruled thrall manner
+ * keeps its way of speaking in every shape. No shape (an old request): plain words, now and then a deed.
+ */
+function what(r: ChatReq, me: string, lead: string): string {
+  const after = r.goOn ? (r.lines.length ? 'next, going on from the talk' : 'to start the talk') : `back to ${lead}'s last ${/^\*[^*]+\*$/.test(r.lines.at(-1)?.text ?? '') ? 'deed' : 'words'}`;
+  const voice = r.manner ? `only in the way ${me} speaks, as said above` : `in ${me}'s own voice`;
+  switch (r.shape) {
+    case 'long': return `what ${me} says ${after}: a longer answer this time, four to six sentences of spoken words ${voice}. ${me} tells something, explains, or follows a thought of their own. It may hold one action between asterisks.`;
+    case 'act': return `what ${me} does ${after}: no words this time, only a deed between asterisks, one or two sentences (a look, a gesture, something ${me} does with their hands or the things nearby).`;
+    case 'actSay': return `what ${me} does and says ${after}: first a deed between asterisks, one sentence, then a few spoken words ${voice}.`;
+    case 'scene': return `the moment ${r.goOn ? after : after.replace(/^back to/, 'after')}, told as a story: first two or three sentences of narration between asterisks (what ${me} does, what happens around the two of them, the place), then one or two sentences ${me} says ${voice}.`;
+    default: return `what ${me} says ${after}: one to three short sentences of spoken words ${voice}. Now and then, not every time, it holds one small action between asterisks: a gesture, or something ${me} does.`;
+  }
+}
+
 export function chatPrompt(r: ChatReq): AiPrompt {
   const me = first(r.name), lead = first(r.avatar.name);
   const role = r.thrall ? `a thrall (a slave the company holds and works), ${r.thrall}` : 'a mercenary of the company';
@@ -33,9 +51,7 @@ export function chatPrompt(r: ChatReq): AiPrompt {
     ...(r.goOn ? [`${lead} says nothing now and waits for ${me}.`] : []), // D-1103 point 1453
     '',
     // a thrall's ruled manner (the gagged only muffle, the broken few words) stands in for the plain sentences
-    r.goOn // D-1103 point 1453: the avatar said nothing; the unit goes on, in words, a deed, or both
-      ? `text: what ${me} says or does ${r.lines.length ? 'next, going on from the talk' : 'to start the talk'}: ${r.manner ? `in the way ${me} speaks, as said above, ` : ''}one to three short sentences of spoken words, one small action between asterisks (something ${me} does), or both.`
-      : `text: what ${me} says back to ${lead}'s last ${/^\*[^*]+\*$/.test(r.lines.at(-1)?.text ?? '') ? 'deed' : 'words'}, ${r.manner ? `only in the way ${me} speaks, as said above (an action between asterisks is still written in plain words)` : `one to three short sentences of plain spoken words in ${me}'s own voice`}. Now and then, not every time, it holds one small action between asterisks: a gesture, or something ${me} does.`,
+    `text: ${what(r, me, lead)}`,
     `face: the face ${me} makes saying it.`,
   ].join('\n');
   return { name: 'chat', system: SYSTEM, user, schema: obj({ text: str, face: strEnum(FACES) }) };
