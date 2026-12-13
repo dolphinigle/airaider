@@ -5,7 +5,7 @@ date: 2026-12-13
 status: done
 type: lab
 question: What do D-1261/D-1262 events look like as the player meets them (art, stars, why, effect, flavor), and can a cheap GPT banner carry a world event?
-verdict: Sixteen sample events mocked as game cards (tab 4); after the designer's correction, tab 5 shows unit and life events as a full painted picture matched to the cast's genders, with the cast's sprites in a corner stage; people-free backdrops were rejected; round 4 (tab 6) drafts fifteen sample events, three a star, each a full picture drawn to its cast; 47 medium calls, $0.765 of the raised $1 cap.
+verdict: Sixteen sample events mocked as game cards (tab 4); after the designer's correction, tab 5 shows unit and life events as a full painted picture matched to the cast's genders, with the cast's sprites in a corner stage; people-free backdrops were rejected; round 4 (tab 6) drafts fifteen sample events, three a star, each a full picture drawn to its cast; round 5 (tab 7) redraws nine of them as hot takes in new places and light; 56 medium calls, $0.913 of the raised $1 cap.
 decisions: [D-1261, D-1262]
 commit:
 ---
@@ -150,6 +150,19 @@ The designer: "ok ready for /compact. then i want you to draft like 15 sample ev
 **The designer's notes on the draft** (D-1103 points 1483, 1484): "for events, wdym "in one squad"?", then "the "both on this weeks' quest" is really difficult, dont do that for triggers.", "the "at one building" also really difficult, so if too specific it wont trigger", "also add to possibilities: relationship can also be trigger for events, eg father/son, good friends, rivals" and "just rmb AI will re-title and re-flavor the events as apporpriate". On place (point 1489): ""forest by the base" etc not good, its not usable. the only thing we have is fort biome." The two place triggers now read the fort's biome. And: ""it saved a village" unclear how to do this?": A Month of Thanks now reads the quest's difficulty and the season; the AI writes who sent thanks from the quest's own text. The six samples that put two units in one place now read what the units are; A Song by the Fire uses Good friends. Republished as 1797156199-9650 and after.
 
 **Verdict.** Ideas-first drafting fills every star from the existing reward list with no new rows. A picture drawn to its cast's version costs $0.016, and one in 16 needed a re-roll for gender. Open for the designer: the events themselves, and whether a bad event the player can dodge by acting on its rumour is still priced at its face value.
+
+## Round 5: a hot take on nine events (tab 7)
+
+The designer: "can you next xperiment with image variety, e.g. the ones you have are decent but can you also vary some with the hot/sexy guys/girls etc?" (and point 1486: "follow guidelines from merc too ... beautiful, and MAY feature hot men/women as apporpriate. and most improtantly: VARIETY").
+
+**Setup.** `gen.mjs r5-<id>`: nine tab-6 events drawn again with a PEOPLE_HOT line (the unit art's appeal rules: hot adults, bare chests, cleavage, slits; safe for work) and moved to another time, weather or place, to the same cast version. `haiku5.sh` asks haiku.sh's questions plus an appeal score. `build3.py` adds tab 7 ("7 · Hot variety", the page's new start): each first take beside its hot take.
+
+**Result.**
+- 9 calls, $0.148; **$0.913 in all**, 56 calls, under the $1 cap.
+- Haiku: all nine match, no text, no childlike figure. Appeal 6-8 of 10 (brawl and vault 8, hayloft 6). It flagged the hayloft for a bare male chest's nipples; my brief wrongly said "no nipples", and by the art rules (D-0907) only genitals fail SFW, so it was kept. Three have a merged wrist or hand at the grip (brawl, master, mud), minor at card size.
+- Published as 1797157876-1028.
+
+**Verdict.** The appeal line draws hot, SFW adults on the first try at the same price, and moving each take in time, weather or place makes the pair read as two moments. For the designer: whether the hot take becomes the default or one of an event's four versions.
 
 ## Next
 

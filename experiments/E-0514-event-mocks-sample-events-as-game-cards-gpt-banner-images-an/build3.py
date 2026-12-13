@@ -15,4 +15,8 @@ rep("pic:'ev-'+e.id","pic:e.id==='kitchen'?'r4-kitchen-m':'ev-'+e.id")
 rep("kitchen:['Men only','Brakka, a man','Mock note, not on the real card: this picture was drawn before the rule, so its cook is Brakka but the queue behind him is mixed. The men-only redraw would pass the $0.50 cap.']",
     "kitchen:['Men only','Brakka, a man (redrawn men only with the raised budget)']")
 rep('</body></html>',open('mocks3.js').read()+'</body></html>')
+# round 5: tab 7, the hot takes, the page's new start
+rep('<nav><a href="#samples" id="t-samples">','<nav><a href="#hot" id="t-hot">7 · Hot variety</a><a href="#samples" id="t-samples">')
+rep("h=['mocks2','mocks','rarity','value','draft'].includes(x)?x:'samples';for(const k of ['samples',","h=['samples','mocks2','mocks','rarity','value','draft'].includes(x)?x:'hot';for(const k of ['hot','samples',")
+rep('<section id="s-samples" hidden>',open('mocks4.html').read()+'<section id="s-samples" hidden>')
 open(sys.argv[2],'w').write(s)

@@ -891,5 +891,176 @@
   },
   "cost": 0.01641,
   "secs": 49
+ },
+ {
+  "at": "2026-12-13T10:19:37.915Z",
+  "tag": "r5-hayloft",
+  "usage": {
+   "input_tokens": 892,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 316
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1235
+  },
+  "cost": 0.01648,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T10:19:57.992Z",
+  "tag": "r5-brawl",
+  "usage": {
+   "input_tokens": 895,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 319
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1238
+  },
+  "cost": 0.01649,
+  "secs": 20
+ },
+ {
+  "at": "2026-12-13T10:20:15.444Z",
+  "tag": "r5-purse",
+  "usage": {
+   "input_tokens": 885,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 309
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1228
+  },
+  "cost": 0.01644,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T10:20:32.621Z",
+  "tag": "r5-swordmaster",
+  "usage": {
+   "input_tokens": 896,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 320
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1239
+  },
+  "cost": 0.0165,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T10:20:50.668Z",
+  "tag": "r5-master",
+  "usage": {
+   "input_tokens": 892,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 316
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1235
+  },
+  "cost": 0.01648,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T10:21:08.566Z",
+  "tag": "r5-mud",
+  "usage": {
+   "input_tokens": 902,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 326
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1245
+  },
+  "cost": 0.01653,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T10:21:25.213Z",
+  "tag": "r5-duet",
+  "usage": {
+   "input_tokens": 895,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 319
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1238
+  },
+  "cost": 0.01649,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T10:21:42.470Z",
+  "tag": "r5-feud",
+  "usage": {
+   "input_tokens": 896,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 320
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1239
+  },
+  "cost": 0.0165,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T10:21:59.089Z",
+  "tag": "r5-vault",
+  "usage": {
+   "input_tokens": 901,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 325
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1244
+  },
+  "cost": 0.01652,
+  "secs": 17
  }
 ]

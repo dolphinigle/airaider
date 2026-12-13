@@ -56,6 +56,22 @@ Object.assign(PROMPTS, {
   'r4-kitchen-m': 'In the warm kitchen of a mercenary fort: a big, burly green-skinned orc man cook in an apron proudly ladles stew from a huge steaming black pot over the hearth, while hungry men mercenaries of mixed peoples line up with wooden bowls; one at the front already scrapes his bowl clean and grins. Only men.',
 });
 
+// round 5 (the designer: "can you next xperiment with image variety, e.g. the ones you have are decent but can you also vary some with the
+// hot/sexy guys/girls etc?"; point 1486: the merc art rules, variety first): a second take on nine tab-6 events, drawn hot but SFW, each
+// in a new place, light or moment, to the same cast version as its first picture
+const PEOPLE_HOT = 'Every person is a grown adult in their twenties or thirties, drawn hot and very attractive like the characters of a popular modern gacha game: handsome, muscular men and beautiful, curvy women, with appealing outfits that show some skin (bare chests and arms on the men, cleavage, bare shoulders and thigh slits on the women) while staying safe for work: no nudity.';
+export const HOT = {
+  'r5-hayloft': 'A hot summer afternoon in a hay barn, golden light through the slats: a ruggedly handsome, broad-chested fair-haired western farmhand dozes on his back in the hay, his work shirt hanging open on a muscular, sun-tanned chest and abs, one arm behind his head, a straw hat over his eyes, a hen perched on his knee. Lazy and warm. Only the one man.',
+  'r5-brawl': 'Morning in a mercenary fort\'s mess hall: two gorgeous women grapple across a long table, a strong, curvy green-skinned orc woman in a fitted sleeveless top and a tall blonde western woman in a laced corset top, both laughing-furious, a bowl of porridge flying between them; other beautiful women mercenaries cheer from the benches. Playful slapstick, nobody hurt. Only women.',
+  'r5-purse': 'Dusk at a summer fair, lanterns and a bonfire: a huge, handsome bearded northern strongman, bare-chested with a broad hairy chest and big arms glistening with sweat, laughs and lifts a heavy leather purse of gold high, one boot on the log he tossed; a crowd of rugged, handsome men cheer and raise tankards. Only men.',
+  'r5-swordmaster': 'Rain on a mercenary fort\'s training yard at dawn: a strong, beautiful green-skinned orc swordswoman in a sleeveless leather top that bares her toned arms and midriff, hair loose and wet, lunges with her sword; an elegant, striking older swordswoman with silver hair and a high-slit travelling coat parries with a calm smile; watching women mercenaries shelter under the eaves. Only women.',
+  'r5-master': 'A hot noon on a mercenary fort\'s training ground: a tall, beautiful dragon girl knight with curved horns, a scaled tail and a fitted breastplate over a low-cut tunic stands behind a handsome, bare-chested young eastern man recruit with a toned, sweaty build, guiding his sword arm with her hand on his wrist; he blushes and concentrates. Bright sun, dust, practice dummies behind.',
+  'r5-mud': 'A muddy spring road under a fort after rain: hot, mud-splattered mercenaries, men and women, heave a wine merchant\'s barrel wagon out of the mud: a shirtless, muscular orc man straining at a wheel, a curvy woman with cat ears in a wet, clinging blouse laughing as mud sprays her, a handsome southern man with tanned brown skin pushing beside her; the plump merchant cheers from the box.',
+  'r5-duet': 'A warm night inside a fort\'s tavern hall, candlelight and a big hearth: a handsome cat-eared man with an open-collared shirt sings with his lute, and a beautiful, shy woman with grey wolf ears and a wolf tail, in an off-shoulder dress, sings beside him with her eyes half closed; the listening mercenaries, men and women, sway with mugs. Romantic and cosy.',
+  'r5-feud': 'A hot evening in a fort\'s work yard after a day of hauling timber: two handsome men stand nose to nose, shouting: a lean, toned eastern man in an open dark vest, bare chest beneath, and a tall, broad-shouldered elf man with long hair, his shirt off and slung on his shoulder; behind each a crowd of sweaty, shirtless men takes his side. No weapons drawn. Only men.',
+  'r5-vault': 'Night in a fort\'s stone vault: a beautiful elf priestess with long silver hair, in a flowing white gown with bare shoulders and a high slit, holds a candle up to a small iron chest on a shelf that gives off a sickly purple glow and smoky reaching wisps; her face uneasy, lit purple and gold. Through the doorway, women mercenaries sleep badly in their bunks. Eerie and beautiful, not horror. Only women.',
+};
+
 // round 2 (D-1103 point 1476): a unit event's backdrop, a place with no people, for the cast's sprites to stand on
 const STAGE = 'A backdrop for a game scene: the place only, with no people or animals in it anywhere, seen straight on from the front at eye level, like a stage set. The floor fills the whole bottom quarter of the picture, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, level, open floor, empty, with nothing standing or lying on it, running on past the bottom edge toward the viewer. Everything else stands at the back of that floor, its feet on the three-quarter line. Scale: a standing adult on the floor would be about half the picture\'s height, so the furniture is sized to match.';
 export const STAGES = {
@@ -78,10 +94,11 @@ export const VERSIONS = {
   'feast-f': PROMPTS_ROUND1 => PROMPTS_ROUND1.feast.replace('Adult mercenaries of mixed peoples (an orc, a catfolk woman, an elf, a dark-skinned southern man, a dragon-horned woman) crowd round cheering and passing plates, and a cook in an apron carries in a huge steaming pot.', 'Adult women, mercenaries of mixed peoples (an orc woman, a catfolk woman, an elf woman, a dark-skinned southern woman, a dragon-horned woman), crowd round cheering and passing plates, and a female cook in an apron carries in a huge steaming pot. Only women, no men.'),
 };
 
-const prompt = id => STAGES[id] ? [STAGE, STAGES[id], STYLE, STYLE_REF].join('\n\n')
+const prompt = id => HOT[id] ? [FRAME, HOT[id], PEOPLE_HOT, STYLE, STYLE_REF].join('\n\n')
+  : STAGES[id] ? [STAGE, STAGES[id], STYLE, STYLE_REF].join('\n\n')
   : VERSIONS[id] ? [FRAME, VERSIONS[id](PROMPTS), PEOPLE, STYLE, STYLE_REF].join('\n\n')
   : [FRAME, PROMPTS[id], PEOPLE, STYLE, STYLE_REF].join('\n\n');
-const ALL = { ...PROMPTS, ...STAGES, ...VERSIONS };
+const ALL = { ...PROMPTS, ...STAGES, ...VERSIONS, ...HOT };
 
 const costF = path.join(here, 'cost.json'), log = fs.existsSync(costF) ? JSON.parse(fs.readFileSync(costF, 'utf8')) : [];
 const spent = log.reduce((a, r) => a + r.cost, 0);
