@@ -279,7 +279,7 @@ export function App() {
   return (
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
     <GoodCardHost s={game}>{/* D-1103 point 1419: a good's card */}
-    <ChatHost s={game} act={act} aiOn={ai.mode !== 'off'}>{/* D-1103 point 1446: the talk with a unit */}
+    <ChatHost s={game} act={act} aiOn={ai.mode !== 'off'} grok={{ on: ai.chatGrok, ok: ai.grokOk, set: on => ai.setChatGrok(on) }}>{/* D-1103 point 1446: the talk with a unit */}
     <TrayDragProvider s={game} act={act} toast={toast}>
     <div className="app">
       <TopBar week={trayOn && endC ? <EndGroup s={game} end={endC} send={send} wait={aiWait} onLast={game.report ? () => setLastReport(x => !x) : undefined} /> : undefined} onLast={game.report && game.phase === 'plan' ? () => setLastReport(true) : undefined} s={showRun ? runBar.current ?? game : game} ai={ai} aiBusy={aiBusy} onTitle={() => setGame(null)} onLoad={resume} lower={cs.filter(c => c.cmd.t === 'difficulty')} send={send} onPrestige={!showRun && prestige ? () => send(prestige) : undefined}

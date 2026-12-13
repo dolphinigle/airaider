@@ -9,6 +9,7 @@ export interface AiReply {
   text: string; tokensIn: number; tokensOut: number;
   model?: string;              // the model that answered, when the transport reports it (the claude CLI names the exact Sonnet / Haiku)
   listUsd?: number;            // sonnet, haiku: the CLI's list-price total_cost_usd (for information; the subscription pays)
+  usd?: number;                // grok: xAI's own cost of the call (point 1546)
 }
 /** how a prompt reaches the model: Node calls OpenAI or the claude CLI (src/ai/node.ts), the browser posts to the local proxy (src/ai/proxy.ts) */
 export type Transport = (p: AiPrompt, model: string, provider: Provider) => Promise<AiReply>;

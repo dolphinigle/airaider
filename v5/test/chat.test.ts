@@ -171,3 +171,12 @@ describe('D-1103 point 1545: editing and deleting a talk\'s lines', () => {
     expect(step(s, { t: 'chatDelete', unit: id, at: 5 }).events.some(e => e.t === 'error')).toBe(true);
   });
 });
+
+// D-1103 point 1546 (the designer: "grok should ONLY be used for chat since its $$$" / "and only when requested")
+describe('D-1103 point 1546: Grok is the talk\'s only', () => {
+  it('is never a game-wide AI mode; it is a provider the proxy may serve', async () => {
+    const { AI_MODES, PROVIDERS } = await import('../src/ai');
+    expect(AI_MODES).not.toContain('grok');
+    expect(PROVIDERS.grok.model).toBe('grok-4.3');
+  });
+});

@@ -1406,6 +1406,8 @@ innRows: [
     model: 'gpt-6-luna',     // D-0124: every Luna text call, reasoning effort low
     effort: 'low',           // D-0124
     price: [0.1, 0.5],       // D-0124: USD per million input / output tokens (the call log's cost)
+    grokPrice: [1.25, 2.5],  // D-1103 point 1546: grok-4.3's list price per million in / out (xAI's models list, 2026-12-14); the log uses xAI's own cost when given
+    grokEffort: 'none',      // point 1546: the talk's Grok reasons not at all (low cost 4x as much a reply, 2026-12-14)
     parallel: 4,             // v4 (D-0322): calls in flight at once from settle; the claude queues cap Sonnet 2, Haiku 3, 4 processes
     timeoutMs: 60000,        // v4 (D-0322): a call that takes longer falls back
     styleDeal: 3,            // sketch: a room's Style deal (D-0299: its race's Style about half the time) and a theme's Style deal (D-0303)

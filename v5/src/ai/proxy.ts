@@ -9,7 +9,7 @@ export const proxyTransport = (base = '/ai'): Transport => async (prompt, model,
   const r = await fetch(`${base}/chat`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ prompt, model, provider }) });
   const j = await r.json() as Partial<AiReply> & { error?: string };
   if (!r.ok || typeof j.text !== 'string') throw new Error(j.error ?? `proxy ${r.status}`);
-  return { text: j.text, tokensIn: j.tokensIn ?? 0, tokensOut: j.tokensOut ?? 0, ...(j.model ? { model: j.model } : {}), ...(j.listUsd != null ? { listUsd: j.listUsd } : {}) };
+  return { text: j.text, tokensIn: j.tokensIn ?? 0, tokensOut: j.tokensOut ?? 0, ...(j.model ? { model: j.model } : {}), ...(j.listUsd != null ? { listUsd: j.listUsd } : {}), ...(j.usd != null ? { usd: j.usd } : {}) };
 };
 
 /** Which providers the proxy can serve (Luna API: a key; Claude/Codex: their CLI); all false when down. */
@@ -17,7 +17,7 @@ export async function proxyAlive(base = '/ai'): Promise<Record<Provider, boolean
   try {
     const r = await fetch(`${base}/ping`);
     const j = (await r.json()) as { ok?: boolean; providers?: Partial<Record<Provider, boolean>> };
-    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true, 'codex-luna': r.ok && j.providers?.['codex-luna'] === true, 'codex-sol': r.ok && j.providers?.['codex-sol'] === true };
+    return { luna: r.ok && (j.providers?.luna ?? j.ok === true), sonnet: r.ok && j.providers?.sonnet === true, haiku: r.ok && j.providers?.haiku === true, 'codex-luna': r.ok && j.providers?.['codex-luna'] === true, 'codex-sol': r.ok && j.providers?.['codex-sol'] === true, grok: r.ok && j.providers?.grok === true };
   } catch { return emptyProviders(); }
 }
 

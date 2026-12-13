@@ -29,7 +29,10 @@ function Face({ m, face, size }: { m: Merc; face?: string; size: 'big' | 'small'
 /** A line's words, an action between asterisks in italics (*scratches an ear*). */
 const Said = ({ text }: { text: string }) => <>{text.split(/(\*[^*]+\*)/g).map((p, i) => (/^\*[^*]+\*$/.test(p) ? <em key={i} className="ch-act">{p.slice(1, -1)}</em> : <span key={i}>{p}</span>))}</>;
 
-function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (cmd: Command) => StepResult | null; aiOn: boolean }) {
+/** D-1103 point 1546: the talk's Grok switch (on: this browser's talks ask Grok; off: the AI chosen in Settings) and whether the proxy holds its key. */
+export interface ChatGrok { on: boolean; ok: boolean; set: (on: boolean) => void }
+
+function Talk({ s, m, av, act, aiOn, grok }: { s: GameState; m: Merc; av: Merc; act: (cmd: Command) => StepResult | null; aiOn: boolean; grok?: ChatGrok }) {
   const c = m.chat, lines: ChatLine[] = c?.lines ?? [];
   const waiting = aiRequests(s).some(r => r.kind === 'chat' && r.ref === m.id);
   const [text, setText] = useState(''), [opts, setOpts] = useState(false), [doing, setDoing] = useState(false); // doing: D-1103 point 1456, Do instead of Say
@@ -59,6 +62,9 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
       <div className="ch-stage">
         <Face m={m} face={waiting ? undefined : last?.face} size="big" />
         <div className="ch-who"><b>{m.name}</b><span>{m.thrall ? 'thrall' : 'merc'} · talking with {av.name.split(' ')[0]}</span></div>
+        {grok && <button type="button" className={`btn small${grok.on ? ' on' : ''}`} data-testid="chat-grok" aria-pressed={grok.on} disabled={!grok.ok}
+          title={grok.ok ? (grok.on ? 'Replies come from Grok (paid per line, chat only). Click to use the AI chosen in Settings.' : 'Replies come from the AI chosen in Settings. Click to use Grok for this chat (paid per line).') : 'Grok needs XAI_API_KEY in the .env file'}
+          onClick={() => grok.set(!grok.on)}>{grok.on ? '⚡ Grok: on' : '⚡ Grok: off'}</button>}
         <button type="button" className={`btn small${opts ? ' on' : ''}`} data-testid="chat-opts" aria-pressed={opts} onClick={() => setOpts(o => !o)}>⚙ Context & memory</button>
       </div>
       {opts && (
@@ -109,7 +115,7 @@ function Talk({ s, m, av, act, aiOn }: { s: GameState; m: Merc; av: Merc; act: (
 }
 
 /** The talk's host, around the game's screens (App.tsx), as GoodCardHost: which unit's talk is open. */
-export function ChatHost({ s, act, aiOn, children }: { s: GameState; act: (cmd: Command) => StepResult | null; aiOn: boolean; children?: ReactNode }) {
+export function ChatHost({ s, act, aiOn, grok, children }: { s: GameState; act: (cmd: Command) => StepResult | null; aiOn: boolean; grok?: ChatGrok; children?: ReactNode }) {
   const [id, setId] = useState<string | null>(null);
   const api = useMemo<ChatApi>(() => ({ openChat: (u: string) => setId(u) }), []);
   const close = useCallback(() => setId(null), []);
@@ -119,7 +125,7 @@ export function ChatHost({ s, act, aiOn, children }: { s: GameState; act: (cmd: 
     <ChatContext.Provider value={api}>
       {children}
       <Modal open={!!m && !!av} onClose={close} title={m ? `Talk with ${m.name}` : ''} icon="💬" testid="chat-popup">
-        {m && av && <Talk key={m.id} s={s} m={m} av={av} act={act} aiOn={aiOn} />}
+        {m && av && <Talk key={m.id} s={s} m={m} av={av} act={act} aiOn={aiOn || !!grok?.on} grok={grok} />}
       </Modal>
     </ChatContext.Provider>
   );

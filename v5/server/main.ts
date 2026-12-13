@@ -24,6 +24,7 @@ import { P } from '../src/engine/params';
 import { callOpenai } from '../src/ai/openai';
 import { callClaude, claudeBin } from '../src/ai/claude';
 import { loadKey, logToFile, resetLog, tailLog } from '../src/ai/node';
+import { callXai } from '../src/ai/xai';
 import { callCodex, codexBin } from '../src/ai/codex';
 import { PROVIDERS, isClaudeProvider, isCodexProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
@@ -31,7 +32,7 @@ import type { ArtInput } from '../src/unitart/input';
 import { artReady, getJob, partFor, regenerate, SET_BASE, setWrittenLook, startJob, STEP_LABELS, type RegenOpts, type RegenPart } from './unitart';
 
 const PORT = Number(process.env.AI_PROXY_PORT ?? 3212);
-const key = loadKey(), claude = claudeBin(), codex = codexBin(), art = artReady(key, claude);
+const key = loadKey(), xai = loadKey('XAI_API_KEY'), claude = claudeBin(), codex = codexBin(), art = artReady(key, claude);
 
 const CRASHES = resolve(dirname(fileURLToPath(import.meta.url)), '../saves/crashes.jsonl');
 const body = (req: IncomingMessage, max = 2e6): Promise<string> => new Promise((ok, no) => {
@@ -43,12 +44,16 @@ const send = (res: ServerResponse, code: number, j: unknown): void => { res.writ
 
 createServer(async (req, res) => {
   try {
-    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude || !!codex, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude, 'codex-luna': !!codex, 'codex-sol': !!codex }, art });
+    if (req.method === 'GET' && req.url === '/ai/ping') return send(res, 200, { ok: !!key || !!claude || !!codex, model: P.ai.model, providers: { luna: !!key, sonnet: !!claude, haiku: !!claude, 'codex-luna': !!codex, 'codex-sol': !!codex, grok: !!xai }, art });
     if (req.method === 'POST' && req.url === '/ai/chat') {
       const { prompt, model, provider } = JSON.parse(await body(req)) as { prompt: AiPrompt; model?: string; provider?: string };
       if (isCodexProvider(provider)) {
         if (!codex) return send(res, 503, { error: 'no codex CLI (sign in with ChatGPT)' });
         return send(res, 200, await callCodex(prompt, provider, model ?? PROVIDERS[provider].model));
+      }
+      if (provider === 'grok') { // D-1103 point 1546: the talk's Grok, only when the player switched it on
+        if (!xai) return send(res, 503, { error: 'no XAI_API_KEY' });
+        return send(res, 200, await callXai(xai, prompt, model ?? PROVIDERS.grok.model));
       }
       if (isClaudeProvider(provider)) {
         if (!claude) return send(res, 503, { error: 'no claude CLI' });

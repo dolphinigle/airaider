@@ -6,6 +6,7 @@ import { appendFileSync, existsSync, mkdirSync, readFileSync, renameSync } from 
 import { homedir } from 'node:os';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { callXai } from './xai';
 import { callOpenai } from './openai';
 import { claudeBin, claudeTransport } from './claude';
 import { isClaudeProvider, isCodexProvider } from './providers';
@@ -16,11 +17,11 @@ export const V5_ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..')
 export const CALL_LOG = resolve(V5_ROOT, 'saves/ai-calls.jsonl');
 
 /** OPENAI_API_KEY from the environment, the repo's .env, or ~/.airaider/openai.env; null when none (everything runs on fallback text) */
-export function loadKey(): string | null {
-  if (process.env.OPENAI_API_KEY) return process.env.OPENAI_API_KEY;
+export function loadKey(name = 'OPENAI_API_KEY'): string | null {
+  if (process.env[name]) return process.env[name]!;
   for (const p of [resolve(V5_ROOT, '../.env'), resolve(V5_ROOT, '.env'), resolve(homedir(), '.airaider/openai.env')]) {
     try {
-      const m = readFileSync(p, 'utf8').match(/OPENAI_API_KEY\s*=\s*"?([^"\n]+)"?/);
+      const m = readFileSync(p, 'utf8').match(new RegExp(`^${name}\\s*=\\s*"?([^"\\n]+)"?`, 'm'));
       if (m) return m[1]!.trim();
     } catch { /* next */ }
   }
@@ -32,6 +33,7 @@ export const openaiTransport = (key: string): Transport => (p, model) => callOpe
 /** the Node transport for a provider, or why there is none (luna needs OPENAI_API_KEY, sonnet and haiku the claude CLI, logged in) */
 export function nodeTransport(provider: Provider): { transport: Transport } | { missing: string } {
   if (isCodexProvider(provider)) return codexBin() ? { transport: codexTransport(provider) } : { missing: 'no codex CLI found (sign in with ChatGPT)' };
+  if (provider === 'grok') { const k = loadKey('XAI_API_KEY'); return k ? { transport: (p, model) => callXai(k, p, model) } : { missing: 'no XAI_API_KEY found' }; } // point 1546
   if (isClaudeProvider(provider)) return claudeBin() ? { transport: claudeTransport(provider) } : { missing: 'no claude CLI found' };
   const key = loadKey();
   return key ? { transport: openaiTransport(key) } : { missing: 'no OPENAI_API_KEY found' };

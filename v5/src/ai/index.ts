@@ -33,7 +33,7 @@ export { PROVIDERS, DEFAULT_PROVIDER, isProvider } from './providers';
 
 /** ui-ai.md: off, or one of the providers */
 export type AiMode = 'off' | Provider;
-export const AI_MODES: AiMode[] = ['off', ...(Object.keys(PROVIDERS) as Provider[])];
+export const AI_MODES: AiMode[] = ['off', ...(Object.keys(PROVIDERS) as Provider[]).filter(p => p !== 'grok')]; // point 1546: Grok is the talk's toggle only
 
 /** every call this process made (the CLI's `ailog` reads the file log instead, across runs) */
 export const aiLog: AiCallRecord[] = [];
@@ -91,7 +91,7 @@ export async function aiCommands(reqs: readonly AiRequest[], opts: AiOptions): P
   const prompt = promptFor(reqs), t0 = Date.now(), many = reqs.length > 1;
   const rec: AiCallRecord = {
     at: new Date().toISOString(), kind: reqs[0]!.kind, id: reqs.map(r => r.id).join(' + '), provider, model, ms: 0, tokensIn: 0, tokensOut: 0,
-    cost: provider === 'luna' ? 0 : 'subscription', status: 'fallback', prompt: { system: prompt.system, user: prompt.user }, raw: '',
+    cost: provider === 'luna' || provider === 'grok' ? 0 : 'subscription', status: 'fallback', prompt: { system: prompt.system, user: prompt.user }, raw: '',
   };
   let outs: (Out | null)[] = reqs.map(() => null);
   try {
@@ -99,6 +99,7 @@ export async function aiCommands(reqs: readonly AiRequest[], opts: AiOptions): P
     Object.assign(rec, { raw: reply.text, tokensIn: reply.tokensIn, tokensOut: reply.tokensOut });
     if (reply.model) rec.model = reply.model;
     if (provider === 'luna') rec.cost = callCost(reply.tokensIn, reply.tokensOut);
+    if (provider === 'grok') rec.cost = reply.usd ?? (reply.tokensIn * P.ai.grokPrice[0]! + reply.tokensOut * P.ai.grokPrice[1]!) / 1e6; // point 1546: xAI's own figure
     if (reply.listUsd != null) rec.listUsd = reply.listUsd;
     const parsed: unknown = JSON.parse(reply.text);
     if (!parsed || typeof parsed !== 'object' || Array.isArray(parsed)) throw new Error('not a JSON object');
