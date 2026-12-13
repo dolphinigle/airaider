@@ -278,7 +278,24 @@ export function endFinishedLessons(s: GameState, before: readonly Lesson[]): str
       } else lines.push(`${m.name}'s old place as ${j?.name ?? 'worker'} at the ${to.building} is taken: idle now.`);
     }
   }
+  // D-1103 point 1469: a seat remembered by an unassign is for the Trainer place taken next; a unit in no Trainer place forgets it
+  for (const m of [...s.roster.mercs, ...s.roster.thralls]) if (m.backTo && !LESSON_BUILDINGS.some(n => s.base.buildings[n]?.jobs[0]?.workers.includes(m.id))) delete m.backTo;
   return lines;
+}
+
+/**
+ * D-1103 point 1469 (the designer: "trainer sometimes bugged: x not in place. is often shown at end of screen after shuffling"): a lesson
+ * whose Trainer left the building's Trainer place (moved to another Job or unassigned on the Job board) ends with the move, rather than
+ * waiting paused for a Trainer who is gone. A conversion's progress ends with it. Called after the Job board's assign and unassign.
+ */
+export function endLeftLessons(s: GameState, ev: GameEvent[]): void {
+  const left = lessonsOf(s).filter(l => !s.base.buildings[l.building]?.jobs[0]?.workers.includes(l.trainer));
+  if (!left.length) return;
+  s.base.lessons = lessonsOf(s).filter(l => !left.includes(l));
+  for (const l of left) {
+    const who = unitAt(s, l.student)?.name ?? 'the trainee', t = findUnit(s, l.trainer)?.name ?? 'The Trainer';
+    info(ev, `${t} left the ${l.building}'s Trainer place: ${l.convert ? `${l.convert === 'thrall' ? `making ${who} a thrall` : `winning ${who} over`} stops (its progress is lost)` : `${who}'s ${l.skill} lesson ends`}.`);
+  }
 }
 
 export function dropLessons(s: GameState, unit: string): void {

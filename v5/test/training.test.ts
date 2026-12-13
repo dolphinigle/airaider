@@ -435,6 +435,46 @@ describe('point 1454: a Trainer goes back to the Job seat it left', () => {
   });
 });
 
+// D-1103 point 1469 (the designer: "trainer sometimes bugged: x not in place. is often shown at end of screen after shuffling" / "putting
+// units into training grounds should "remember" their old place and return it when unassigned/ finished")
+describe('point 1469: a Trainer moved off its place ends its lesson; dragged in, it remembers its seat; unassigned, it goes back', () => {
+  const setUp = () => {
+    const g = ground();
+    g.s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
+    const home = g.s.base.buildings['Work Yard']!;
+    home.jobs[0]!.workers = [g.trainer.id];
+    return { ...g, home };
+  };
+  it('a drag on the Job board from a Job to the Trainer place keeps the seat it left; unassigned, it goes back and its lesson ends', async () => {
+    const { boardOf, planDrop } = await import('../src/web/screens/jobdrag');
+    const { s, trainer, student, home } = setUp();
+    let b = boardOf(s, pick(s, c => c.id === 'jobs'));
+    const p = planDrop(b, trainer.id, { building: TRAINING, job: 0 });
+    expect(p?.ok).toBe(true);
+    for (const c of (p as { steps: Choice[] }).steps) b = play(b, c);
+    const tr = b.roster.mercs.find(m => m.id === trainer.id)!;
+    expect(tr.backTo).toEqual({ building: home.name, job: 0 });
+    b.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
+    const r = step(b, { t: 'unassign', unit: trainer.id });
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(r.state.base.lessons).toEqual([]);
+    expect(r.state.base.buildings[home.name]!.jobs[0]!.workers).toContain(trainer.id);
+    expect(r.state.base.buildings[TRAINING]!.jobs[0]!.workers).not.toContain(trainer.id);
+    expect(r.events.map(e => ('text' in e ? e.text : '')).join(' ')).toMatch(/lesson ends.*goes back to work/);
+  });
+  it('a Trainer with a lesson moved to another Job: the lesson ends with the move, never left paused for a missing Trainer', () => {
+    const { s, trainer, student } = setUp();
+    s.base.buildings[TRAINING]!.jobs[0]!.workers = [trainer.id];
+    s.base.buildings['Work Yard']!.jobs[0]!.workers = [];
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
+    const ev: GameEvent[] = [];
+    applyBaseCommand(s, { t: 'assign', building: 'Work Yard', job: 0, unit: trainer.id }, ev);
+    expect(ev.filter(e => e.t === 'error')).toEqual([]);
+    expect(s.base.lessons).toEqual([]);
+    expect(trainer.backTo).toBeUndefined();
+  });
+});
+
 describe('D-1103 point 1110: a finished lesson ends; its Trainer and trainee go idle', () => {
   it('at its goal the lesson leaves, the Trainer leaves its seat and the trainee its home Job; a running lesson stays', () => {
     const { s, trainer, student } = ground();

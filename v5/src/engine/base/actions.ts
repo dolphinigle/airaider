@@ -20,7 +20,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsNoPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
-import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
+import { TRAINING, applyLessonCommand, awayNow, endLeftLessons, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { workBlock, workFits } from './manpower';
@@ -1007,12 +1007,27 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
       info(ev, j.kind === 'patient' ? `${m.name} rests in a bed at the ${b.name}${m.injuries.length ? `: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}.` : `${m.name} works as ${j.name} at ${b.name}.`); // D-0671: a bed, not a job
+      endLeftLessons(s, ev); // D-1103 point 1469: a Trainer moved off its Trainer place ends its lesson
       return bark(s, m, j.kind === 'patient' ? 'gift' : 'job', ev); // D-0625; D-0784 (designer): a Patient bed is thanked for, not taken as a job
     }
     case 'unassign': {
       const m = findUnit(s, cmd.unit);
-      if (m) delete m.backTo; // point 1454: a move by the player forgets the seat
+      // D-1103 point 1469 (the designer: "putting units into training grounds should "remember" their old place and return it when
+      // unassigned/ finished"): a Trainer taken off its Trainer place goes back to the seat it left for it (point 1454), when that seat
+      // is still there and free. A worker taken off its seat remembers it, so a Trainer place it takes next keeps it: the Job board's
+      // drag moves a unit as an unassign then an assign (the board lists assigns for idle units); any other assign forgets it, and an
+      // idle unit forgets it at the week's end (endFinishedLessons)
+      const left = m ? Object.values(s.base.buildings).flatMap(x => x.jobs.map((y, k) => ({ building: x.name, job: k, y }))).find(x => x.y.workers.includes(m.id)) : undefined;
+      const trainerSeat = !!left && (left.building === TRAINING || left.building === PIT) && left.job === 0;
+      const to = trainerSeat ? m?.backTo : undefined, tb = to ? s.base.buildings[to.building] : undefined, tj = to ? JOBS[to.building]?.[to.job] : undefined;
+      if (m) delete m.backTo;
+      if (m && left && !trainerSeat && left.building !== TRAINING && left.building !== PIT && JOBS[left.building]?.[left.job]?.kind !== 'patient') m.backTo = { building: left.building, job: left.job };
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== cmd.unit);
+      endLeftLessons(s, ev);
+      if (m && to && tb && tj && tb.jobs[to.job] && canWork(m, tj) && tb.jobs[to.job]!.workers.length < activeSlots(activeNodes(s, tb), to.job, tb.name)) {
+        tb.jobs[to.job]!.workers.push(m.id);
+        return info(ev, `${m.name} goes back to work as ${tj.name} at the ${tb.name}.`);
+      }
       return info(ev, `${m?.name ?? cmd.unit} has no Job.`);
     }
     case 'lesson': case 'endLesson': return applyLessonCommand(s, cmd, ev);
