@@ -322,7 +322,7 @@ function MercGate({ s, m, g, cs, send, act }: { s: GameState; m: Merc; g: LevelG
             ? (lv ? <button type="button" className="lv-go" onClick={() => send(lv)} {...tip(['Level up', `to Lv ${g.level + 1}`], { named: true })}><Badge kind="level" /> can level</button>
               : <button type="button" className="lv-go" data-testid="lv-open" onClick={() => (open ? send(open) : openMerc(m.id, cs, act))} {...tip(['Level up', `open the ${m.thrall ? 'thrall' : 'merc'} card`], { named: true })}><Badge kind="level" /> can level</button>)
             : g.blockedBy === 'morale' && g.need != null
-              ? <Chip size="sm" icon="🔒" n={`${num(g.morale)}/${num(g.need)}`} short tip={[`${stat} short`, g.xp.why ? gameWords(g.xp.why) : `Lv ${g.level + 1} needs ${num(g.need)}`]} />
+              ? <span className={`lv-held${g.xpFull ? ' full' : ''}`} data-testid="lv-held" {...tip([`${stat} short`, g.xp.why ? gameWords(g.xp.why) : `Lv ${g.level + 1} needs ${num(g.need)}`])}>🔒 {g.xpFull ? `Ready for Lv ${g.level + 1}: ` : ''}{stat} {num(g.morale)} / {num(g.need)}</span>
               : null}
         </div>
       </div>
@@ -359,6 +359,28 @@ function Thralls({ s, cs, send }: Pick<ScreenProps, 's' | 'cs' | 'send'>) {
   );
 }
 
+/** D-1103 point 1491 (the designer: "the needs/terror should clearly indicat emercs/thralls that can level up but cant because not enough
+ *  morale/terror"): at the top of the screen, every unit whose XP is full but whose Morale (a thrall's Terror) is short, its face and
+ *  what it has against what the next level needs; then the ones that can level now. */
+function HeldBanner({ s, gates, cs, send }: { s: GameState; gates: { m: Merc; g: LevelGate }[] } & Pick<ScreenProps, 'cs' | 'send'>) {
+  const held = gates.filter(x => x.g.blockedBy === 'morale' && x.g.xpFull && x.g.need != null), ready = gates.filter(x => x.g.ready);
+  if (!held.length && !ready.length) return null;
+  const face = (m: Merc, extra: string) => <PortraitCard m={m} size="xs" c={findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id)} send={send} tip={[m.name, extra]} />;
+  return (
+    <Panel className="lv-banner" testid="held-banner">
+      {held.length > 0 && <div className="lv-bheld">
+        <b className="lv-btitle">🔒 {held.length} can level up but {held[0]!.g.stat} is short</b>
+        <span className="lv-bfaces">{held.map(({ m, g }) => <span key={m.id} className="lv-bface" data-testid="held-unit">{face(m, `Lv ${g.level + 1} needs ${g.stat} ${num(g.need!)}, has ${num(g.morale)} (→ ${num(g.projected)} after this week)`)}
+          <small><b>{m.name.split(' ')[0]}</b> {num(g.morale)}/{num(g.need!)}</small></span>)}</span>
+      </div>}
+      {ready.length > 0 && <div className="lv-bready">
+        <b className="lv-btitle">▲ {ready.length} can level up now</b>
+        <span className="lv-bfaces">{ready.map(({ m, g }) => <span key={m.id} className="lv-bface" data-testid="ready-unit">{face(m, `can level to Lv ${g.level + 1}: open its card`)}<small><b>{m.name.split(' ')[0]}</b></small></span>)}</span>
+      </div>}
+    </Panel>
+  );
+}
+
 // ------------------------------------------------------------ the screens
 
 /** D-1103 point 1082 (the designer: "morale and terror sould be separate screens"): Morale ('needs': the mercs' breakdown, their need
@@ -377,6 +399,7 @@ function NeedsScreen({ s, cs, send, act, toast, who }: ScreenProps & { who: 'mer
   return (
     <section className={`screen needs-screen ${thralls ? 'terror-screen' : 'morale-screen'}`}>
       <ScreenHead title={thralls ? 'Terror' : 'Morale'} icon={thralls ? '⛓' : '🙂'} cs={cs} send={send} />
+      <HeldBanner s={s} gates={gates} cs={cs} send={send} />
       {units.length > 0 && <Panel className="mb-head" testid="morale-breakdown"><Breakdown b={moraleBreakdown(s, who)} /></Panel>}
       <Panel className="nd-row" testid="need-dials">
         {list.map(n => <NeedDial key={n} s={s} need={n} selected={n === tab} onOpen={() => openNeed(n)} />)}

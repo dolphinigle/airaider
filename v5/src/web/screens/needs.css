@@ -180,3 +180,14 @@ button.lv-go { cursor: pointer; }
 .nt-main { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: var(--s2); min-width: 0; padding: 0; border: 0; background: transparent; color: inherit; font: inherit; text-align: left; cursor: pointer; }
 .nt-goods .gc-link { padding: 0 2px; border-color: transparent; }
 .nt-goods .gc-link:hover { border-color: var(--ink); }
+/* D-1103 point 1491: who can level but waits on Morale (Terror), at the top of the screen and on each row */
+.lv-banner { display: grid; gap: var(--s2); border-color: var(--bad); }
+.lv-bheld, .lv-bready { display: grid; gap: var(--s1); }
+.lv-btitle { font: 700 var(--t-md) var(--body); }
+.lv-bheld .lv-btitle { color: var(--bad); }
+.lv-bready .lv-btitle { color: var(--gold); }
+.lv-bfaces { display: flex; flex-wrap: wrap; gap: var(--s2); }
+.lv-bface { display: inline-grid; justify-items: center; gap: 2px; }
+.lv-bface small { font: 600 var(--t-xs) var(--mono); white-space: nowrap; }
+.lv-held { display: inline-flex; align-items: center; gap: 4px; padding: 2px 8px; border-radius: var(--r-pill); border: 1px solid var(--bad); color: var(--bad); font: 700 var(--t-sm) var(--mono); background: var(--bad-soft, transparent); }
+.lv-held.full { background: var(--bad); color: #fff; }
