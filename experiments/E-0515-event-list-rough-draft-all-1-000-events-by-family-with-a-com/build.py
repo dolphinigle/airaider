@@ -35,9 +35,35 @@ h.append('<h3>What a company can see</h3><p class="note">Your ask: "have a table
 for name, c, t in er:
     h.append(f'<tr><td>{esc(name)}</td>' + ''.join(f'<td class="n">{c[s]} <small>({round(100*c[s]/max(1,stars[s]))}%)</small></td>' for s in range(1,6)) + f'<td class="n"><b>{t}</b> <small>({round(100*t/len(ev))}%)</small></td></tr>')
 h.append(f'</tbody></table></div><p class="note">Of the {len(ev)}: {eg["none"]} need nothing beyond units and seasons; {eg["building"]} need a building, {eg["biome"]} a biome, {eg["factions"]} a faction, {eg["thralls"]} thralls, {eg["captives"]} captives, {eg["prestige"]} a Prestige standing. Your note on this: "i think you want to double the event count, at least, because many are very specific, e.g., only on certain biomes": the next draft aims at 2,000 or more.</p>')
-h.append('<h3>By family</h3><div class="tw"><table class="sum"><thead><tr><th>★</th><th>Family</th><th>Events</th><th>Good</th><th>Slice / mid / hot</th></tr></thead><tbody>')
-for (s,f),v in sorted(fam.items(), key=lambda x:(x[0][0], x[0][1])):
-    h.append(f'<tr><td class="st">{"★"*s}</td><td>{esc(f)}</td><td class="n">{v["n"]}</td><td class="n">{round(100*v["good"]/v["n"])}%</td><td class="n">{v["art"]["slice"]} / {v["art"]["mid"]} / {v["art"]["hot"]}</td></tr>')
+# the families, each across the stars its effects reach (the designer: "the family should be per star. family can span multiple stars
+# depending what they do yea?"): the drafting parts' per-star families merged into one family a kind of moment
+FAM = [
+ ('The company: mood and work', 'Everyone (or a race, a building’s crew) feels the week: Morale at 1★; a whole group’s work for two weeks at 4-5★.', ['Company mood', 'Group work', 'Company work']),
+ ('One unit', 'One merc or thrall by what it is, at its work or on its own: Morale and a work ± at 1★, skill and merc XP at 2-5★.', ['One unit at work', "One unit's own moment", 'Unit and pair: work and skill', 'Growth', 'Big growth']),
+ ('Pairs and relationships', 'Two units by what they are: friends, rivals, lovers, kin, matching or clashing traits; a relation step, Morale, a work ±.', ['Relationships and kin', 'Traits together']),
+ ('Mercs and thralls', 'A merc and a thrall, or thralls among themselves: Terror, Morale, work.', ['Mercs and thralls']),
+ ('Gifts by story', 'A gift that explains itself: a few of one good at 1★, more and rarer goods at 2★, gold, big goods and lootboxes at 4-5★.', ['Small finds, one per good', 'Goods by story', 'Gold and big goods', 'Big gold, goods, lootbox']),
+ ('Buildings, seasons and biomes', 'A building’s output ± from its workers, the season or the fort’s biome.', ['Buildings', 'Season and biome']),
+ ('Needs', 'A need eased or drained at 2★, met free for a week at 3★, two weeks at 4★, four at 5★.', ['Needs']),
+ ('Items and potions', 'Each battle item and Skill XP item by its own story at 2★; Healing potions at 3-4★.', ['Items, one per item', 'Potions and items']),
+ ('Factions', 'Favour ± and the factions’ gifts, by favour, standing and their relations.', ['Factions']),
+ ('Quests', 'The week’s quest pays more or less by its outcome and difficulty.', ['Quests']),
+ ('Unknowns and recruits', 'A recruit, captive or relic Unknown at 4★; a recruit joining at 5★.', ['Unknowns', 'Unknowns and recruits']),
+]
+fam_of = {old: f for f, _, olds in FAM for old in olds}
+grid = collections.OrderedDict((f, collections.Counter()) for f, _, _ in FAM)
+for e in ev: grid[fam_of.get(e['family'], e['family'])][e['star']] += 1
+h.append('<h3>The families</h3><p class="note">Eleven families, each a kind of moment; its events sit at the star their effect is worth, so a family spans the stars it reaches (your note: "the family should be per star. family can span multiple stars depending what they do yea?"). Counts by star, and one event of each star it reaches (why · what it does).</p><div class="tw"><table class="sum"><thead><tr><th>Family</th><th>What it does</th>' + ''.join(f'<th class="n">{"★"*x}</th>' for x in range(1,6)) + '<th class="n">All</th></tr></thead><tbody>')
+for f, d, olds in FAM:
+    c = grid[f]
+    h.append(f'<tr><td><b>{esc(f)}</b></td><td>{esc(d)}</td>' + ''.join(f'<td class="n">{c[x] or ""}</td>' for x in range(1,6)) + f'<td class="n"><b>{sum(c.values())}</b></td></tr>')
+    exs = []
+    for x in range(1, 6):
+        xs = [e for e in ev if e['star'] == x and fam_of.get(e['family'], e['family']) == f]
+        if xs: exs.append(xs[len(xs) // 3])
+    h.append('<tr><td></td><td colspan="7"><small>' + '<br>'.join(f'{"★"*x["star"]} <i>{esc(x["title"])}</i>: {esc(" · ".join(x.get("triggers", [])))} → {esc(x.get("effect", ""))}' for x in exs) + '</small></td></tr>')
+h.append('</tbody></table></div>')
+h.append('<p class="note">The gaps are this draft\'s: it was written star by star, so pairs, mercs and thralls sit only at 1★, buildings start at 2★ and quests stop at 3★. The next draft (2,000 or more) plans each family across the stars that suit it: a pair\'s big week at 2-3★, a thrall\'s at 2-4★, a building\'s small week at 1★, a quest\'s windfall at 4-5★.</p>')
 h.append('</tbody></table></div><h3>By reward</h3><div class="tw"><table class="sum"><thead><tr><th>Reward row</th><th>Events</th></tr></thead><tbody>')
 for r,n in rows.most_common():
     h.append(f'<tr><td>{esc(str(r))} · {esc(ROW.get(r, "?") if isinstance(r,int) else "?")}</td><td class="n">{n}</td></tr>')
