@@ -10,9 +10,9 @@ import { withEpithet } from '../../engine/names/epithets';
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, improvisedSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
+import { P, awayIds, captivePrice, lessonsFor, improvisedSkill, fighterView, controlView, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
-import { SkillStars } from '../icons';
+import { SkillStars, StarRow } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
@@ -21,7 +21,8 @@ import { SkillIcon } from '../SkillIcon';
 
 type Send = ScreenProps['send'];
 type Key = 'level' | 'power' | 'morale' | 'star' | 'name';
-type Side = 'mercs' | 'thralls' | 'captives';
+type Side = 'all' | 'mercs' | 'thralls' | 'captives';
+type View = 'list' | 'cards';
 
 /** A merc's best work skills: by star, then trained level (show only). */
 export const bestWork = (m: Merc, n = 2): string[] =>
@@ -96,13 +97,44 @@ function Card({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; 
   );
 }
 
+/** D-1103 point 1490 (the designer: "there should be a unit menu you can filter by merc/captive/thrall etc and see at a glance"): one
+ *  unit a row: face (its card), name and kind, stars, level, where it is this week, its three best skills, its key numbers, and whether
+ *  it can level or waits on Morale (Terror). Every number is the engine's (as the card's). */
+function Row({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; cs: Choice[]; send: Send }) {
+  const open = findChoice(cs, 'open', c => c.screen === 'merc' && c.id === m.id), job = jobOf(s, m.id), lesson = lessonsFor(s, m.id)[0];
+  const kind = m.captive ? { icon: '🔒', word: 'Captive' } : m.thrall ? { icon: '⛓', word: 'Thrall' } : { icon: '🧑', word: 'Merc' };
+  const g = m.captive ? null : levelGate(s, m), held = !!g && g.blockedBy === 'morale' && g.xpFull;
+  const where = away ? '🚶 Away' : m.captive ? (lesson ? `🎯 ${lesson.convert ? (lesson.convert === 'thrall' ? 'Becoming a thrall' : 'Being won over') : lesson.skill}` : '🔒 Pens')
+    : lesson ? `🎯 ${lesson.skill}` : job ? `${job.building}${(JOBS[job.building]?.length ?? 0) > 1 ? ` · ${JOBS[job.building]?.[job.job]?.name}` : ''}` : '💤 No Job';
+  const skills = Object.entries(m.skills).sort((a, b) => b[1]!.star - a[1]!.star || b[1]!.level - a[1]!.level).slice(0, 3).map(([k]) => k);
+  return (
+    <div className={`ro-row${held ? ' held' : g?.ready ? ' ready' : ''}`} data-testid="roster-row" data-unit={m.id} data-kind={kind.word.toLowerCase()}>
+      <PortraitCard m={m} size="xs" c={open} send={send} dim={away} badges={badgesOf(s, m, away, '')} />
+      <span className="ro-rname"><b>{withEpithet(m)}</b><small>{kind.icon} {kind.word} · <StarRow n={unitStar(m)} size="xs" tip={false} /></small></span>
+      <span className="ro-rlv mono" {...tip(['Level', m.captive ? `Obedience ${m.obedience?.level ?? 1}` : `Lv ${m.level}`])}>{m.captive ? `⛓${m.obedience?.level ?? 1}` : `Lv ${m.level}`}</span>
+      <span className="ro-rwhere">{job && !away && !lesson && <span className="ro-job"><JobArt name={job.building} tier={s.base.buildings[job.building]?.tier ?? 1} /></span>}<span>{where}</span></span>
+      <span className="ro-rskills">{skills.map(k => { const sk = k as Parameters<typeof trainedLevel>[1]; return <Chip key={k} size="sm" icon={<SkillIcon skill={k} />} n={m.skills[sk]!.level} tip={[k, `${m.skills[sk]!.star}★ · Lv ${m.skills[sk]!.level}`]} />; })}</span>
+      <span className="ro-rstat">
+        {!m.thrall && !m.captive && <Chip size="sm" icon="⚔" n={power(s, m)} tip={['⚔ Power', 'abilities × damage × speed × HP']} />}
+        {g && <Chip size="sm" icon={g.stat === 'Morale' ? '🙂' : '⛓'} tone={m.thrall ? 'terror' : 'morale'} n={<MoraleArrow now={g.morale} after={g.projected} />} tip={[g.stat, `now ${num(g.morale)} → ${num(g.projected)} after this week`]} />}
+        {m.captive && <Chip size="sm" icon="💰" n={captivePrice(m)} tone="gold" tip={['Worth', `${captivePrice(m)} gold`]} />}
+      </span>
+      <span className="ro-rgate">{held
+        ? <Chip size="sm" icon="🔒" n={`${num(g!.morale)}/${num(g!.need!)}`} tone="warn" tip={[`Can level, but ${g!.stat} is short`, `Lv ${m.level + 1} needs ${g!.stat} ${num(g!.need!)}, has ${num(g!.morale)}`]} />
+        : g?.ready ? <Chip size="sm" icon="▲" text="can level" tone="ok" tip={['Can level up', 'open its card']} /> : null}</span>
+    </div>
+  );
+}
+
 const CAUSE: Record<string, { icon: string; word: string }> = {
   injury: { icon: '🪦', word: 'died' }, dismissed: { icon: '🚪', word: 'dismissed' }, hunger: { icon: '🚪', word: 'left: Food short' }, thirst: { icon: '🚪', word: 'left: Drink short' }, sold: { icon: '🪙', word: 'sold' },
 };
 
 export function Roster({ s, cs, send }: ScreenProps) {
   const [key, setKey] = useState<Key>('level');
-  const [side, setSide] = useState<Side>('mercs');
+  const [side, setSide] = useState<Side>('all');
+  const [view, setView] = useState<View>(() => (localStorage.getItem('airaider.v5.rosterView') === 'cards' ? 'cards' : 'list'));
+  const pickView = (v: View): void => { setView(v); try { localStorage.setItem('airaider.v5.rosterView', v); } catch { /* */ } };
   const [fallen, setFallen] = useState(false);
   const ro = s.roster, away = new Set(awayIds(s));
   const pens = findChoice(cs, 'open', c => c.screen === 'pens'), held = ro.pens?.length ?? 0;
@@ -112,8 +144,9 @@ export function Roster({ s, cs, send }: ScreenProps) {
   // D-1103 point 771 (the designer: "add a thrall menu under roster ... if so just captive menu"): the captives are a Roster tab of their own,
   // the pens' and the met ones waiting on the Unknowns screen
   const caps = [...(ro.pens ?? []), ...ro.met.filter(m => m.captive)], waiting = ro.met.filter(m => m.captive).length;
-  const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : side === 'captives' && caps.length ? caps : ro.mercs;
+  const shown = side === 'thralls' && ro.thralls.length ? ro.thralls : side === 'captives' && caps.length ? caps : side === 'mercs' ? ro.mercs : [...ro.mercs, ...ro.thralls, ...caps];
   const units = [
+    { key: 'all', icon: '👥', label: 'All', count: ro.mercs.length + ro.thralls.length + caps.length },
     { key: 'mercs', icon: '🧑', label: 'Mercs', count: ro.mercs.length },
     ...(ro.thralls.length ? [{ key: 'thralls', icon: '⛓', label: 'Thralls', count: ro.thralls.length }] : []),
     ...(caps.length || pens ? [{ key: 'captives', icon: '🔒', label: 'Captives', count: caps.length, tip: ['Captives', `${held} in the pens${waiting ? `, ${waiting} waiting on the Unknowns screen` : ''}`] }] : []),
@@ -126,16 +159,19 @@ export function Roster({ s, cs, send }: ScreenProps) {
     <section className="screen roster" data-testid="roster">
       <ScreenHead title="Roster" cs={cs} send={send} right={<Tabs items={sorts} value={key} onChange={k => setKey(k as Key)} />} />
       <div className="ro-bar">
-        <Tabs items={units} value={shown === ro.thralls ? 'thralls' : shown === caps ? 'captives' : 'mercs'} onChange={k => setSide(k as Side)} />
+        <Tabs items={units} value={shown === ro.thralls ? 'thralls' : shown === caps ? 'captives' : shown === ro.mercs ? 'mercs' : 'all'} onChange={k => setSide(k as Side)} />
+        <Tabs items={[{ key: 'list', icon: '☰', tip: ['List', 'one row a unit: everything at a glance'] }, { key: 'cards', icon: '▦', tip: ['Cards', 'a portrait card a unit'] }]} value={view} onChange={k => pickView(k as View)} />
         {shown === caps && pens && <button type="button" className="ro-fbtn" data-testid="roster-pens" onClick={() => send(pens)}>⛓ The pens ▸</button>}
         {ro.fallen.length > 0 && <button type="button" className="ro-fbtn" data-testid="fallen" onClick={() => setFallen(true)}>▸ Fallen ({ro.fallen.length})</button>}
         {chronicle && <button type="button" className="ro-fbtn" data-testid="chronicle-open" onClick={() => send(chronicle)}>📜 Chronicle</button>}
       </div>
       {shown === ro.thralls && (() => { const h = controlView(s); return <p className={h.share < 1 ? 'warnline' : 'note'} data-testid="thrall-control">🔗 {h.text}</p>; })()}
       {shown === caps && waiting > 0 && <p className="note" data-testid="roster-waiting">🔒 {waiting} captive{waiting > 1 ? 's' : ''} waiting on the Unknowns screen: keep or sell {waiting > 1 ? 'them' : 'it'} there.</p>}
-      <div className="ro-grid" data-testid="roster-cards">
-        {sort(shown).map(m => <Card key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}
-      </div>
+      {view === 'list'
+        ? <div className="ro-list" data-testid="roster-list">{sort(shown).map(m => <Row key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}</div>
+        : <div className="ro-grid" data-testid="roster-cards">
+          {sort(shown).map(m => <Card key={m.id} s={s} m={m} away={away.has(m.id)} cs={cs} send={send} />)}
+        </div>}
       <Drawer open={fallen} onClose={() => setFallen(false)} title="Fallen" icon="🪦" testid="fallen-drawer">
         <div className="ro-fallen">
           {[...ro.fallen].reverse().map(f => {

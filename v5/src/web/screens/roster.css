@@ -54,3 +54,22 @@
 }
 /* D-0542: the key row's ⚔ Power and 🙂 Morale now → after this week */
 .ro-key { display: inline-flex; flex-wrap: wrap; justify-content: center; gap: var(--s1); }
+/* D-1103 point 1490: the list view, one row a unit */
+.ro-list { display: grid; gap: 4px; }
+.ro-row { display: grid; grid-template-columns: var(--face-xs) minmax(0, 1.4fr) 52px minmax(0, 1.3fr) minmax(0, 1.4fr) 180px 96px; align-items: center; column-gap: var(--s3);
+  padding: 4px var(--s2); background: var(--card); border: 1px solid var(--edge); border-radius: var(--r-sm); min-width: 0; }
+.ro-row.held { border-color: var(--bad); box-shadow: inset 4px 0 0 var(--bad); }
+.ro-row.ready { border-color: var(--gold); box-shadow: inset 4px 0 0 var(--gold); }
+.ro-rname { display: grid; min-width: 0; }
+.ro-rname b { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ro-rname small { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); }
+.ro-rlv { font-weight: 700; }
+.ro-rwhere { display: inline-flex; align-items: center; gap: var(--s1); min-width: 0; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+.ro-rwhere .ro-job img { width: 28px; height: 28px; object-fit: contain; }
+.ro-rskills, .ro-rstat { display: flex; flex-wrap: wrap; gap: 4px; }
+@media (max-width: 760px) {
+  .ro-row { grid-template-columns: var(--face-xs) minmax(0, 1fr) auto; }
+  .ro-row .ro-rwhere, .ro-row .ro-rskills { grid-column: 2 / -1; }
+}
+.ro-row > .k-pc { position: relative; }
+.ro-rskills, .ro-rstat { flex-wrap: nowrap; overflow: hidden; }

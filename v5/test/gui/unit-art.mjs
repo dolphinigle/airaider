@@ -31,7 +31,7 @@ await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.a
 await ctx.route('**/ai/ping', r => r.fulfill(json({ ok: true, art: true })));
 await ctx.route('**/ai/art/start', r => r.fulfill(json({ job: 'j1' })));
 await ctx.route('**/ai/art/job*', r => r.fulfill(json(polls++ ? { step: 11, of: 11, label: 'Done', done: true, result: { look: LOOK, art: ART } } : { step: 3, of: 11, label: 'Drawing splash and faces', done: false })));
-await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); localStorage.setItem('airaider.v5.rosterView', 'cards'); /* point 1490: the Roster's card view */ } catch { /* */ } });
 const page = await ctx.newPage();
 const errors = [], fails = [];
 page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });

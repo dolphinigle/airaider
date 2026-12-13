@@ -23,7 +23,7 @@ let browser;
 try { browser = await chromium.launch(); } catch { browser = await chromium.launch({ executablePath: process.env.PW_CHROME ?? shell }); }
 const ctx = await browser.newContext({ viewport: { width: WIDTH, height: 900 } });
 await ctx.route(u => new globalThis.URL(u).pathname.startsWith('/ai/'), r => r.abort());
-await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); } catch { /* */ } });
+await ctx.addInitScript(() => { try { localStorage.setItem('airaider.v5.ai', 'off'); localStorage.setItem('airaider.v5.rosterView', 'cards'); /* point 1490: the Roster's card view */ } catch { /* */ } });
 const page = await ctx.newPage();
 const errors = [], fails = [];
 page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
