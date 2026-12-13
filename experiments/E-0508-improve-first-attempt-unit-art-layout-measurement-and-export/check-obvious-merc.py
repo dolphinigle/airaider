@@ -38,17 +38,28 @@ def main():
                 evidence.unlink()
             assert hold.call_count == len(fresh.REVIEW_ATTEMPTS) and reader.call_count == 1
 
-            stage(prepared, {'review_profile': 'physical-merc-v1'})
+            stage(prepared, {'review_profile': 'merc-physical-v1', 'response_format': 'keyed-findings-v1',
+                             'view_format': 'cropped-attack-v1'})
             original = prepared.read_bytes()
+            fresh.check_response(work)
             fresh.phase(work, 'sprite-code', ['legacy'])
             old_phase.assert_called_once_with(work, 'sprite-code', ['legacy'])
             assert prepared.read_bytes() == original
-            stage(prepared, {'review_profile': fresh.PROFILE})
+            stage(prepared, {'review_profile': fresh.PROFILE, 'response_format': fresh.RESPONSE,
+                             'view_format': 'cropped-attack-v1'})
+            fresh.check_response(work)
             stage(request, {'code_evidence_sha256': fresh.digest(prepared)})
             fresh.phase(work, 'sprite-review', ['ignored'])
             assert approved_phase.call_args.args[2] == [sys.executable, fresh.REVIEW_RUNTIME / fresh.REVIEW_FILE,
                                                         work, '--review-profile', fresh.PROFILE]
-            stage(prepared, {'review_profile': fresh.PROFILE, 'changed': True})
+            stage(prepared, {'review_profile': fresh.PROFILE, 'response_format': 'keyed-findings-v1',
+                             'view_format': 'cropped-attack-v1'})
+            try:
+                fresh.check_response(work)
+            except ValueError:
+                pass
+            else:
+                raise AssertionError('The new profile accepted the old response format')
             try:
                 fresh.phase(work, 'sprite-review', ['must not run'])
             except ValueError as error:

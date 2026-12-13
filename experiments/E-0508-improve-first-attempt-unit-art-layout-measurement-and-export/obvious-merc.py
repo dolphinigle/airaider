@@ -6,7 +6,6 @@ from hashlib import sha256
 from importlib import import_module
 import fcntl
 import json
-import os
 from pathlib import Path
 import shutil
 import subprocess
@@ -27,9 +26,11 @@ CAPTURE = RUN / 'capture.json'
 REVIEW_RUNTIME = RUN / 'runtime'
 REVIEW_FILE = str(pilot.tool_path('merc') / 'sprite_review.py')
 PROFILE = 'obvious-defects-v1'
+RESPONSE = 'obvious-findings-v1'
 UNIT = 'airaider-e0508-merc-continuation-v8'
 SLOTS = progress.SLOTS
 PILOT_REVIEW = pilot.review
+LEGACY_RESPONSE_CHECK = policy.base.followup.check_response
 REVIEW_ATTEMPTS = ('sprite-review-request.json', 'sprite-read.json', 'sprite-read-inflight.json',
                    'sprite-review.log', 'review.json')
 RETAINED = (*REVIEW_ATTEMPTS, 'result.json', 'pilot-result.json', 'sprite-prepared.json',
@@ -215,12 +216,21 @@ def phase(work, name, command):
     return progress.PHASE(work, name, command)
 
 
+def check_response(work):
+    staged = read(work / 'sprite-prepared.json')
+    if staged.get('review_profile') != PROFILE:
+        return LEGACY_RESPONSE_CHECK(work)
+    if staged.get('response_format') != RESPONSE or staged.get('view_format') != 'cropped-attack-v1':
+        raise ValueError('The fresh review requires the obvious-defect findings and attack crop')
+
+
 def configure():
     progress.configure()
     progress.RUN, progress.CAPTURE = RUN, CAPTURE
     policy.RUN, policy.CAPTURE, policy.UNIT = RUN, CAPTURE, UNIT
     policy.SCRIPT = SCRIPT
     policy.base.phase, pilot.review = phase, review
+    policy.base.followup.check_response = check_response
     policy.configure()
     run.check_plan = supervised_plan
 
