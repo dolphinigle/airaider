@@ -1,0 +1,43 @@
+// D-1103 point 1550 (event-design.md "The rulings"; the designer, point 1484: "just rmb AI will re-title and re-flavor the events as
+// apporpriate"): next week's list event rides on the week report's call; its AI title and line land on its post; with no reply the take's
+// own words stand.
+import { describe, expect, it } from 'vitest';
+import { choices, newGame, step } from '../src/engine';
+import { autoPick } from '../src/cli/policy';
+import { promptFor } from '../src/ai';
+import type { GameState, ReportReq } from '../src/engine/types';
+
+function atReport(seed: number): { s: GameState; r: ReportReq } {
+  let s = newGame({ seed });
+  for (let i = 0; i < 40000; i++) {
+    s = step(s, autoPick(s, choices(s))!.cmd).state;
+    const r = s.ai.requests.find((x): x is ReportReq => x.kind === 'report' && !!(x as ReportReq).event);
+    if (s.phase === 'report' && r) return { s, r };
+  }
+  throw new Error('no report with a list event');
+}
+
+describe('D-1103 point 1550: the list event re-titled on the report\'s call', () => {
+  it('asks with the moment, the cast and the picture\'s scene; samples name nobody; the reply lands on the post', () => {
+    let { s, r } = atReport(3);
+    const ev = r.event!, post = () => [...(s.events.log ?? []), ...(s.prep?.posted ?? [])].find(x => x.id === ev.id && x.week === ev.week)!;
+    expect(post().title).toBe(ev.title);
+    const user = promptFor(r).user;
+    expect(user).toContain(`The card's picture shows this scene: ${ev.line}`);
+    expect(user).toMatch(/eventTitle: .*eventLine: /);
+    for (const x of ev.samples) expect(x).not.toMatch(/\{[AB]\}/);
+    const out: Record<string, unknown> = { eventTitle: 'A Fresh Title', eventLine: 'Something new happened by the fire that night, and everyone there remembered it for a long while after.' };
+    r.speakers.forEach((_, i) => { out[`n${i + 1}`] = { text: 'Fine by me.', face: 'happy' }; });
+    s = step(s, { t: 'aiText', id: r.id, out }).state;
+    expect(post().title).toBe('A Fresh Title');
+    expect(post().line).toMatch(/^Something new happened/);
+  });
+  it('a line with a number is refused: the take\'s words stand', () => {
+    let { s, r } = atReport(3);
+    const ev = r.event!;
+    s = step(s, { t: 'aiText', id: r.id, out: { eventTitle: 'Two Titles', eventLine: 'They found 3 coins by the well and kept them all for the long winter that came after.' } }).state;
+    const p = [...(s.events.log ?? []), ...(s.prep?.posted ?? [])].find(x => x.id === ev.id && x.week === ev.week)!;
+    expect(p.title).toBe('Two Titles');
+    expect(p.line).toBe(ev.line);
+  });
+});

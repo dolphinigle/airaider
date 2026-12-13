@@ -33,6 +33,17 @@ export function reportPrompt(r: ReportReq): AiPrompt {
       `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
     fields.story = str;
   }
+  // D-1103 point 1550 (event-design.md, point 1484): next week's event card re-titled and re-flavored for its cast: its moment in words
+  // (the list's line with the cast named), the cast, and the card's three other takes as samples (style only)
+  if (r.event) {
+    const ev = r.event;
+    if (!lines.length) lines.push("The week ends at a mercenary company's base.");
+    lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news card for the company: ${ev.about}`, `In it: ${ev.cast}.`, `The card's picture shows this scene: ${ev.line}`,
+      'eventTitle: a fresh title for that card, two to five words, naming nobody. eventLine: that scene as it happens, in your own words, one or two plain sentences, twenty to forty words, past tense, naming only the people in it; no numbers.',
+      `Cards about other moments, for the style only: ${ev.samples.join(' / ')}`);
+    fields.eventTitle = str;
+    fields.eventLine = str;
+  }
   if (r.epithet) {
     const e = r.epithet;
     lines.push(`${e.name} ${e.feat}. ${e.detail}`.trim(), 'title: a short nickname the company would give this merc for that deed. Draw on their background.');

@@ -25,7 +25,7 @@ import {
   type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
-  AbilityMod, AiRequest, BarkOn, ChatLine, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
+  AbilityMod, AiRequest, BarkOn, ChatLine, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, ReportReq, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
 } from '../types';
 import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../util';
 import { ART_PENDING, artKey, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
@@ -38,6 +38,8 @@ import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
 import { displayedEpithet, earnedEpithets, nameEpithet } from '../names/epithets';
 import { factionPerson } from '../names';
+import { LIST_BY_ID } from '../events/list/when'; // D-1103 point 1550 (read at call time only)
+import { genderOf } from '../relations/kin';
 
 type Req<K extends AiRequest['kind']> = Extract<AiRequest, { kind: K }>;
 
@@ -337,7 +339,8 @@ export function reportRequest(s: GameState): void {
   const r = s.report;
   if (!r) return;
   const heads = paperHeads(s), epithet = r.epithet;
-  if (!r.notes?.length && !heads.length && !epithet && !r.story) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
+  const event = listEventAsk(s);
+  if (!r.notes?.length && !heads.length && !epithet && !r.story && !event) { s.ai.requests = s.ai.requests.filter(x => x.id !== `report:${r.week}`); return; }
   // D-0548: the speaker's tone in brackets; race, gender and trade stay out (the trade became the joke). A quirk (after the semicolon)
   // stays on one week in P.ai.quirkEvery, by hash, so it stays rare.
   const tone = (m: Merc | undefined): string => quirkSpeech(m?.speech ?? '', `${s.seed}:${r.week}:${m?.id ?? ''}:quirk`);
@@ -360,10 +363,31 @@ export function reportRequest(s: GameState): void {
   // D-1103 point 1461: the week's tiny story rides on this call too: the merc in words (name, persona, tone), where it worked, good or bad
   const sm = r.story ? findUnit(s, r.story.unit) : undefined;
   const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up } : undefined;
-  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}),
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length || event ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}), ...(event ? { event } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
 
+/**
+ * D-1103 point 1550 (event-design.md "The rulings": "the AI re-titles and re-flavors each event to fit its cast and moment"; the designer,
+ * point 1484: "just rmb AI will re-title and re-flavor the events as apporpriate"): next week's list event rides on the report's call, as
+ * its headline comment does (D-1187): its moment in words with the cast named (the list's `ai` line), the cast (name, a thrall's status,
+ * man or woman), its shown take as the fallback and its other three takes as samples (dealt examples, samples.md). The post is next week's
+ * (the prepared week's, else already this log's); none: nothing asked. The AI off: the take's own words stand.
+ */
+function listEventAsk(s: GameState): ReportReq['event'] | undefined {
+  const wk = s.week + 1, prep = s.prep?.week === wk ? s.prep.posted ?? [] : [];
+  const e = [...(s.events?.log ?? []), ...prep].find(x => x.paper === wk && x.pic);
+  const d = e && LIST_BY_ID[e.id];
+  if (!e || !d) return undefined;
+  const k = Number(e.pic!.split('-t').pop()) - 1, units = (e.people ?? []).map(id => anyUnit(s, id)).filter((m): m is Merc => !!m);
+  const named = (x: string): string => x.replace(/\{A\}/g, units[0]?.name ?? 'someone').replace(/\{B\}/g, units[1]?.name ?? 'someone');
+  const cast = units.length ? units.map(m => `${m.name}, ${m.captive ? 'a captive ' : m.thrall ? 'a thrall ' : ''}${genderOf(m) === 'woman' ? 'woman' : 'man'}`).join('; ') : 'the whole company, nobody named';
+  return { id: e.id, week: e.week, title: e.title, line: e.line, about: named(d.ai), cast, good: d.good,
+    // the other takes are drawn for other genders: their cast slots read as a man or a woman, so the samples name nobody and mislead no pronoun
+    samples: d.texts.map((t, i) => ({ t, g: d.takes[i] })).filter((_, i) => i !== k).map(({ t, g }) => { const w = (x: string): string => x
+      .replace(/\{(A|B)\}/g, (_, r: 'A' | 'B') => (g?.[r] === 'f' ? 'a woman' : 'a man')).replace(/(^|[.!?]\s+|["“]\s*)a (woman|man)\b/g, (_, p0: string, x: string) => `${p0}A ${x}`);
+      return `${w(t.t)}: ${w(t.l)}`; }) };
+}
 /** D-1103 point 1140 (the designer: "(and make note that they are thralls)"): a thrall speaker's status after its name; '' for a merc. */
 export const thrallWords = (m: Merc | undefined): string => (m?.thrall ? ', a thrall' : '');
 /** D-1103 point 1141 (a thrall's disposition "given to ai for flavor text things"): the speaker's tone in brackets, a thrall's
@@ -606,6 +630,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
     case 'report':
       if (req.epithet) f('title', nameOf(out.title, P.epithets.titleChars));
       if (req.story) f('story', line(out.story, P.ai.storyChars, { min: 8 })); // D-1103 point 1461
+      if (req.event) { f('eventTitle', line(out.eventTitle, P.ai.eventTitleChars, { min: 3 })); f('eventLine', line(out.eventLine, P.ai.eventLineChars, { min: 20 })); } // point 1550
       req.speakers.forEach((x, i) => { // D-0627: a line and a face (a bare string still reads as a line with no face)
         const v = out[`n${i + 1}`], o = typeof v === 'string' ? { text: v } : obj(v), text = shortUtterance(unlabel(o.text, [x.who.split(' (')[0]!]));
         const face = pickOne(o.face, FACE_NAMES);
@@ -869,6 +894,13 @@ function applyReport(s: GameState, req: Req<'report'>, ok: Record<string, unknow
     const v = ok[`n${i + 1}`] as { text: string; face?: string } | undefined, e = v && paperHead(s, x);
     if (e?.comment) e.comment = { unit: x.unit, line: v!.text, ...(v!.face ? { face: v!.face } : {}) };
   });
+  // D-1103 point 1550: the list event's AI title and line land on its post while it still holds the offline title it was asked with
+  // (after the comments above, which find their headline by that title)
+  if (req.event) {
+    const q = req.event, e = [...(s.events?.log ?? []), ...(s.prep?.posted ?? [])].find(x => x.id === q.id && x.week === q.week && x.title === q.title);
+    if (e && typeof ok.eventTitle === 'string') e.title = ok.eventTitle;
+    if (e && typeof ok.eventLine === 'string') e.line = ok.eventLine;
+  }
   if (s.report?.week !== Number(req.ref)) return;
   if (req.story && s.report.story?.unit === req.story.unit && typeof ok.story === 'string') s.report.story = { ...s.report.story, text: ok.story, ai: true }; // D-1103 point 1461
   s.report.bubbles = req.speakers.flatMap((x, i) => {
