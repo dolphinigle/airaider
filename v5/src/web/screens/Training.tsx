@@ -104,6 +104,47 @@ function TrainRow({ s, act, building, m, k, running }: { s: GameState; act: Act;
   );
 }
 
+/**
+ * D-1103 point 1514 (the designer: "i cant swap trainer for convert to thrall", again: "say i convert someone to thrall, i cant change the
+ * trainer????"): a conversion's Trainer picker, on the Pens card's buttons, the Train popup and the running conversion's card. Its face and
+ * ▾ open everyone who could give it, best first; on a running conversion a pick swaps its Trainer at once (progress kept), else it chooses
+ * the Trainer the conversion starts with (`onChoose`).
+ */
+export function ConvertTrainerPick({ s, act, c, to, chosen, onChoose }: { s: GameState; act: Act; c: Merc; to: Convert; chosen?: string | null; onChoose?: (id: string) => void }) {
+  const trainers = useMemo(() => convertTrainers(s, to, c.id), [s, to, c.id]);
+  const [open, setOpen] = useState(false);
+  const running = lessonsOf(s, PIT).find(l => l.student === c.id && l.convert === to);
+  const curId = running?.trainer ?? chosen ?? trainers[0]?.id, cur = curId ? unitAt(s, curId) : undefined;
+  if (!cur && !trainers.length) return null;
+  const pickIt = (x: Merc): void => {
+    setOpen(false);
+    if (running) { if (x.id !== running.trainer) { const g = convertForecast(s, c, x, to); if (!g.refused) act({ t: 'lesson', building: PIT, student: c.id, trainer: x.id, skill: g.skill, target: 0, convert: to }); } }
+    else onChoose?.(x.id);
+  };
+  return (
+    <span className="tr-cpick" data-testid={`convert-pick-${to}`}>
+      <button type="button" className={`tr-who${open ? ' open' : ''}`} data-testid={`convert-trainer-${to}`} aria-expanded={open} disabled={trainers.length < 2 && !!cur && trainers[0]?.id === cur.id}
+        onClick={() => setOpen(o => !o)} {...tip(['Trainer', cur ? `${cur.name}${seatOf(s, cur.id) ? `: teaches from the ${seatOf(s, cur.id)}, which idles` : ''}` : null, trainers.length > 1 ? `tap: change the Trainer (${trainers.length} could)` : 'nobody else could'])}>
+        {cur && <PortraitCard m={cur} size="xs" name={false} level={false} />}
+        <span className="tr-whon"><b>{cur ? cur.name.split(' ')[0] : '?'}</b><small>Lv {cur ? baseLevel(cur, to === 'thrall' ? 'Intimidation' : 'Leadership') : 0}</small></span>
+        {trainers.length > 1 && <span className="tr-more" aria-hidden="true">▾</span>}
+      </button>
+      {open && (
+        <span className="tr-list" data-testid={`convert-trainers-${to}`}>{trainers.slice(0, 10).map(x => {
+          const g = convertForecast(s, c, x, to);
+          return (
+            <button key={x.id} type="button" className={`tr-opt${x.id === cur?.id ? ' on' : ''}`} aria-pressed={x.id === cur?.id} disabled={!!g.refused}
+              onClick={() => pickIt(x)} {...tip([x.name, g.refused || `${g.skill} · ${convertText(g)}`, seatOf(s, x.id) ? `its ${seatOf(s, x.id)} place idles` : 'idle now'])}>
+              <PortraitCard m={x} size="xs" name={false} level={false} />
+              <span><b>{x.name.split(' ')[0]}</b><small>{g.skill} Lv {baseLevel(x, g.skill as SkillName)} · {to === 'thrall' ? '1 wk' : `${g.left} wk`}</small></span>
+            </button>
+          );
+        })}</span>
+      )}
+    </span>
+  );
+}
+
 /** D-1244: a captive's conversions, each with the best Trainer for it and its weeks (or why not). D-1103 point 1514 (the designer: "i cant
  *  swap trainer for convert to thrall"): the Trainer taps open the others who could give it, as a skill row's; a pick on a running
  *  conversion swaps its Trainer and keeps its progress. */
@@ -118,39 +159,19 @@ function ConvertRows({ s, act, m }: { s: GameState; act: Act; m: Merc }) {
 }
 function ConvertRow({ s, act, m, to, running }: { s: GameState; act: Act; m: Merc; to: Convert; running?: Lesson }) {
   const trainers = useMemo(() => convertTrainers(s, to, m.id), [s, to, m.id]);
-  const [tid, setTid] = useState<string | null>(null), [open, setOpen] = useState(false);
-  const t = trainers.find(x => x.id === (tid ?? running?.trainer)) ?? trainers[0], f = t ? convertForecast(s, m, t, to) : null;
+  const [tid, setTid] = useState<string | null>(null);
+  const t = running ? unitAt(s, running.trainer) : trainers.find(x => x.id === tid) ?? trainers[0], f = t ? convertForecast(s, m, t, to) : null;
   const why = !t ? (to === 'thrall' ? 'nobody free holds Intimidation' : 'nobody free holds Leadership') : f?.refused || '';
-  const on = !!running && running.trainer === t?.id, swap = !!running && !on, rep = t && !swap ? replacesText(s, PIT, m.id, t.id, to) : '';
-  const go = (x: Merc): void => { const g = convertForecast(s, m, x, to); if (!g.refused) act({ t: 'lesson', building: PIT, student: m.id, trainer: x.id, skill: g.skill, target: 0, convert: to }); };
+  const rep = t && !running ? replacesText(s, PIT, m.id, t.id, to) : '';
   return (
     <span className="tr-crow" data-testid={`convert-row-${to}`}>
-      <button type="button" className={`btn tr-cbtn${running ? ' on' : ''}`} disabled={!!why || on} data-testid={`train-${to}`}
-        onClick={() => t && go(t)}
-        {...tip([CONV_FACE[to], why || `${t!.name}: ${convertText(f!)}`, swap ? `swaps ${unitAt(s, running!.trainer)?.name ?? 'the Trainer'} for ${t!.name}; its progress is kept` : rep || null])}>
+      <button type="button" className={`btn tr-cbtn${running ? ' on' : ''}`} disabled={!!why || !!running} data-testid={`train-${to}`}
+        onClick={() => t && f && act({ t: 'lesson', building: PIT, student: m.id, trainer: t.id, skill: f.skill, target: 0, convert: to })}
+        {...tip([CONV_FACE[to], why || `${t!.name}: ${convertText(f!)}`, running ? 'running: tap the Trainer to change it (progress kept)' : rep || null])}>
         <span className="tr-cic" aria-hidden="true">{CONV_ICON[to]}</span>
-        <span><b>{swap ? `Swap to ${t!.name.split(' ')[0]}` : to === 'thrall' ? 'Make a thrall' : 'Win over'}</b><small>{on ? CONVERT_ING[to] : why || `${t!.name.split(' ')[0]} · ${to === 'thrall' ? '1 wk' : `${f!.left} wk`}`}</small></span>
+        <span><b>{to === 'thrall' ? 'Make a thrall' : 'Win over'}</b><small>{running ? CONVERT_ING[to] : why || `${to === 'thrall' ? '1 wk' : `${f!.left} wk`}`}</small></span>
       </button>
-      {trainers.length > 1 && (
-        <button type="button" className={`tr-who${open ? ' open' : ''}`} data-testid={`convert-trainer-${to}`} aria-expanded={open} onClick={() => setOpen(o => !o)}
-          {...tip(['Trainer', t ? `${t.name}${seatOf(s, t.id) ? `: teaches from the ${seatOf(s, t.id)}, which idles` : ''}` : null, `tap: ${trainers.length - 1} more who could do it`])}>
-          {t && <PortraitCard m={t} size="xs" name={false} level={false} />}
-          <span className="tr-more" aria-hidden="true">▾</span>
-        </button>
-      )}
-      {open && trainers.length > 1 && (
-        <span className="tr-list" data-testid={`convert-trainers-${to}`}>{trainers.slice(0, 8).map(x => {
-          const g = convertForecast(s, m, x, to);
-          return (
-            <button key={x.id} type="button" className={`tr-opt${x.id === t?.id ? ' on' : ''}`} aria-pressed={x.id === t?.id} disabled={!!g.refused}
-              onClick={() => { setTid(x.id); setOpen(false); if (running && running.trainer !== x.id) go(x); }}
-              {...tip([x.name, g.refused || `${g.skill} · ${convertText(g)}`, seatOf(s, x.id) ? `its ${seatOf(s, x.id)} place idles` : 'idle now'])}>
-              <PortraitCard m={x} size="xs" name={false} level={false} />
-              <span><b>{x.name.split(' ')[0]}</b><small>{g.skill} Lv {baseLevel(x, g.skill as SkillName)} · {to === 'thrall' ? '1 wk' : `${g.left} wk`}</small></span>
-            </button>
-          );
-        })}</span>
-      )}
+      <ConvertTrainerPick s={s} act={act} c={m} to={to} chosen={tid} onChoose={setTid} />
     </span>
   );
 }
@@ -193,7 +214,7 @@ export function TrainButton({ s, act, m, small }: { s: GameState; act: Act; m: M
 
 /** D-1244: a running conversion lesson: make a thrall / win over, the skill its Trainer works, the weeks done of the total, × stops it. */
 function ConvertCard({ s, act, l }: { s: GameState; act: Act; l: Lesson }) {
-  const to = l.convert!, st = lessonStatus(s, l), p = convertProgress(s, l);
+  const to = l.convert!, st = lessonStatus(s, l), p = convertProgress(s, l), c = unitAt(s, l.student);
   return (
     <span className={`tg-seat${st.teaching ? '' : ' paused'}`} data-testid="seat">
       <Slot state="filled" size="md" label={CONVERT_ING[to]} tip={[lessonLine(s, l).replace(/^[^:]+: /, '')]}>
@@ -204,6 +225,7 @@ function ConvertCard({ s, act, l }: { s: GameState; act: Act; l: Lesson }) {
           </span>
           <Gauge size="sm" tone="xp" value={p.full ? Math.max(1, p.total) : p.done} max={Math.max(1, p.total)} label={p.full ? 'done' : `${p.done}/${p.total} wk`} tip={[CONVERT_ING[to], p.text, `works ${l.skill}`]} />
           <span className="note small">{to === 'thrall' ? 'make a thrall' : 'win over'}</span>
+          {c && <ConvertTrainerPick s={s} act={act} c={c} to={to} />}
           <span className="tg-live">
             <Chip size="sm" icon={<SkillIcon skill={l.skill} />} n={num(st.wp)} text="work" tip={['The Trainer works', `${l.skill}: ${num(st.wp)} work a week${to === 'merc' ? " against the captive's Resistance" : ''}`]} />
             <Chip size="sm" icon="⏳" n={p.full ? '✓' : wk(st.weeks)} tip={['Weeks left', p.text]} />

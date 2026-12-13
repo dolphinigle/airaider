@@ -243,3 +243,8 @@
 .tr-tl { display: inline-grid; justify-items: center; line-height: 1; }
 .tr-tl small { color: var(--muted); font-size: var(--t-xs); }
 .tg-rail .tg-faces { grid-template-columns: repeat(auto-fill, minmax(104px, 1fr)); }
+/* D-1103 point 1514: a conversion's Trainer picker (Pens card, Train popup, running card): its list floats under it */
+.tr-cpick { position: relative; display: inline-flex; }
+.tr-cpick .tr-who { min-height: 32px; padding: 2px var(--s2); }
+.tr-cpick .tr-list { position: absolute; top: calc(100% + 4px); left: 0; z-index: 30; min-width: 260px; max-width: 420px; padding: var(--s2); border: 1px solid var(--edge); border-radius: var(--r); background: var(--panel); box-shadow: 0 6px 18px rgba(0,0,0,.45); }
+.pn-conv { display: inline-flex; align-items: center; gap: var(--s1); }

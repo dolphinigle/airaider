@@ -68,7 +68,15 @@ check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold fr
 // D-1244: Make a thrall on the first remaining captive (the weeks on the button) starts its conversion lesson at the Pit
 const mk = page.locator('[data-testid="captive"] [data-testid="convert-thrall"]').first();
 check(await mk.isEnabled(), 'Make a thrall is listed with its weeks');
-const mkTrainer = (await mk.getAttribute('data-trainer'))?.split(' ')[0]; // point 1487: the button carries the best Trainer for it
+const best = (await mk.getAttribute('data-trainer'))?.split(' ')[0]; // point 1487: the button carries the best Trainer for it
+// D-1103 point 1514 (the designer: "say i convert someone to thrall, i cant change the trainer????"): the Trainer beside it opens the others
+await click('[data-testid="captive"] >> nth=0 >> [data-testid="convert-trainer-thrall"]');
+const opts = page.locator('[data-testid="captive"] >> nth=0 >> [data-testid="convert-trainers-thrall"] .tr-opt');
+check(await opts.count() >= 2, `the Trainer picker lists the others who could (${await opts.count()})`);
+await shot('pens-convert-pick');
+await opts.nth(1).click();
+const mkTrainer = (await mk.getAttribute('data-trainer'))?.split(' ')[0];
+check(!!mkTrainer && mkTrainer !== best, `a picked Trainer replaces the best on the button (${best} -> ${mkTrainer})`);
 await mk.click();
 await page.waitForFunction(() => (JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall'));
 st = await state();
@@ -77,6 +85,13 @@ st = await state();
 await page.waitForSelector('[data-testid="seat-convert"]');
 check((await page.locator('[data-testid="seat-convert"]').first().textContent()).includes('make a thrall'), 'the conversion lesson\'s card says make a thrall');
 await shot('pens-convert');
+// a running conversion: the Trainer picker on its card swaps the Trainer at once
+{ const before = (await state()).base.lessons.find(x => x.convert === 'thrall').trainer;
+  await click('[data-testid="seat-convert"] >> nth=0 >> [data-testid="convert-trainer-thrall"]');
+  await click('[data-testid="seat-convert"] >> nth=0 >> [data-testid="convert-trainers-thrall"] .tr-opt:not(.on)');
+  await page.waitForFunction(b => (JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall' && l.trainer !== b), before);
+  check(true, 'the running conversion\'s Trainer swapped from its card');
+  await shot('pens-convert-swapped'); }
 
 // the captive's card and its way back to the Pens
 await click('[data-testid="captive-face"] >> nth=0');

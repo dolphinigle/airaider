@@ -148,6 +148,7 @@
 /* the overlay layer: pops, flights, the loot show (fixed, viewport px) */
 .qp-fx { position: fixed; inset: 0; z-index: 8; pointer-events: none; }
 .qp-pop { position: fixed; transform: translate(-50%, 0); font: 800 20px/1 var(--display); color: #fff; text-shadow: var(--outline); white-space: nowrap; }
+.qp-pop.xp { color: var(--xp-l); font-size: 18px; } /* D-1103 point 1516: a check's skill XP */
 .qp-pop.heal { color: var(--hp-l); } .qp-pop.bad { color: var(--hp-foe-l); font-size: 17px; } .qp-pop.ward { color: #9fd0ff; }
 .qp-pop.word { font: 800 15px/1 var(--mono); letter-spacing: .06em; color: #ffe8a3; background: rgba(10,12,18,.82); border: 1px solid #ffe8a3; border-radius: var(--r-pill); padding: 3px 9px; }
 /* D-1119: a battle item taking effect: icon and name over the carrier, bigger than a number */

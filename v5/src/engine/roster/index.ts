@@ -20,9 +20,9 @@ import {
   type WorkSkill, quartersPool,
 } from '../data';
 import type {
-  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, SkillXpWhy, Strength, Ticket, TicketKind, Trait, WorkLine, WornEffect,
+  AbilityMod, BattleSkillState, Choice, GameEvent, GameState, GoneCard, Lean, Merc, Relic, RosterCommand, RosterState, Run, SkillXpWhy, Strength, Ticket, TicketKind, Trait, WorkLine, WornEffect,
 } from '../types';
-import { allUnits, clamp, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths, earnGold } from '../util';
+import { allUnits, clamp, clone, err, findUnit, hash, idNum, newId, round1, signedTenths, tally, tenths, earnGold } from '../util';
 import { modFits } from '../fight/abilities';
 import { drawKind, marketPrice, newRelic, relicLine } from './relics';
 import { outsideValue, valueStar } from './value';
@@ -269,6 +269,18 @@ export function organicXp(level: number): number {
   return skillXpNeed(L) / Math.max(1e-9, wk[Math.min(wk.length - 1, L)] ?? 1);
 }
 /** D-1094 point 36c: a quest's skill XP in weeks of organic XP: its multiplier over the easy one's (today's per-difficulty share of the bar). */
+/** D-1103 point 1516 (the designer: "when doing skill checks, the XP gained should be shown/animated too (if any)"): the skill XP a check
+ *  in `skill` adds now, read the way weeklyXp pays it (a won quest: questWeeks x organicXp at the skill's level, split over the distinct
+ *  skills used so far, gainSkillXp's caps on a copy); 0 when the skill was already used on this run (its share is counted once) or can't
+ *  gain. A later skill used splits the quest's XP again, so the Reward's block holds the final number. Display only: no rule reads it. */
+export function checkSkillXp(m: Merc, run: Pick<Run, 'quest' | 'skillUse'>, skill: string): number {
+  const was = (run.skillUse[m.id] ?? []).map(u => u.replace(/^fight:/, ''));
+  if (was.includes(skill)) return 0;
+  const n = new Set([...was, skill]).size, copy = clone(m), ev: GameEvent[] = [];
+  gainSkillXp(copy, skill, questWeeks(run.quest.difficulty) * organicXp(m.skills[skill as SkillName]?.level ?? m.level) / n, ev, 'check', true);
+  const e = ev.find(x => x.t === 'skillXp') as { gained?: number } | undefined;
+  return Math.round(e?.gained ?? 0);
+}
 export const questWeeks = (difficulty: string): number => (P.quest.mult[difficulty] ?? P.quest.mult.easy!) / P.quest.mult.easy!;
 
 /** D-1103 point 1319: a supported level in words: "Lv 12", or "every level" once Morale (Terror) is past the table's last row. */

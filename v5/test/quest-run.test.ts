@@ -23,7 +23,7 @@ import { clone } from '../src/engine/util';
 import { advanceRun, checkChance, checkPreview, checker, startRun } from '../src/engine/quest';
 import { living } from '../src/engine/quest/run';
 import { chance } from '../src/engine/rng';
-import { dealtStar } from '../src/engine/roster';
+import { checkSkillXp, dealtStar } from '../src/engine/roster';
 import { renderScreen } from '../src/cli/screen';
 import { SKILL_ATTR } from '../src/engine/data/content';
 
@@ -157,6 +157,19 @@ describe('the run keeps each check as it resolved (the Reward screen\'s checks s
       seen = { pass: seen.pass || expected, fail: seen.fail || !expected };
     }
     expect(seen).toEqual({ pass: true, fail: true });
+  });
+
+  it('point 1516: a check carries the skill XP it adds now (checkSkillXp); a second check in the same skill adds none', () => {
+    const { s } = withCheck(3);
+    const run = s.quest.run!, m = checker(living(s, run), 'Nature')!;
+    if (!m.skills.Nature) m.skills.Nature = { star: 2, level: 2, xp: 0 };
+    const want = checkSkillXp(m, run, 'Nature');
+    expect(want).toBeGreaterThan(0);
+    const ev: import('../src/engine/types').GameEvent[] = [];
+    advanceRun(s, ev);
+    const e = ev.find(x => x.t === 'check');
+    expect(e && e.t === 'check' && e.xp).toBe(want);
+    expect(checkSkillXp(m, run, 'Nature')).toBe(0); // used once: its share is counted
   });
 
   it('a replay of the same seed and commands gives the same run, checks included; the Reward screen prints the Checks line', () => {

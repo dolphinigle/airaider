@@ -13,7 +13,7 @@ import { BATTLE_ITEM } from '../data';
 import { giveItem, itemLabel } from '../inventory';
 import { boxText, dropLabel, noteBox } from '../loot';
 import { answers, packAtDeparture, packCost } from './items';
-import { attrFrom10, dealtStar, effLevel, hasTrait, injure, injuryStarText, maxHp, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { attrFrom10, dealtStar, effLevel, hasTrait, injure, injuryStarText, maxHp, prepareUnit, pushFind, rareTicket, ticketShown, checkSkillXp } from '../roster';
 import { runAfterRequest, runRequest } from '../text';
 import { ensureDialogue, speakAfter, speakIntro, speakNode } from './dialogue';
 import { payFavour } from '../factions';
@@ -231,6 +231,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const alive = living(s, run), m = checker(alive, node.skill);
   if (!m) { run.result = 'wipe'; return; }
   const p = checkChance(m, node.skill, q.level, checkItem(run.items, m.id)), passed = chance(s.rng, p);
+  const xp = checkSkillXp(m, run, node.skill); // D-1103 point 1516: shown on the check (display only)
   (run.skillUse[m.id] ??= []).push(node.skill); // D-0298: the check's skill gains XP
   const prize = node.prize ? (node.prize.kind === 'gold' ? `${node.prize.amount} gold` : dropText(node.prize.drop)) : undefined;
   const hz = node.prize ? null : hazardOf(node), pc = (x: number): number => Math.round(x * 100);
@@ -283,7 +284,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   (run.facts ??= []).push({ index: idx, kind: 'check', ...(node.prize ? { prize: true } : {}), ...(hz ? { hazard: hz.kind } : {}), ...(injury ? { injury } : {}), skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
   const text = `${room ? `${room}, ` : ''}${node.place}${hz ? ` (${HAZARD_WORD[hz.kind]})` : ''}: ${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   run.log.push(text);
-  ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text, ...(map.length ? { item: map[0]!.item } : {}) });
+  ev.push({ t: 'check', skill: node.skill, unit: m.id, chance: p, passed, text, ...(map.length ? { item: map[0]!.item } : {}), ...(xp > 0 ? { xp } : {}) });
   speakAfter(s, run, idx, ev);
   if (node.prize && passed) { if (node.prize.kind === 'gold') run.banked.gold += node.prize.amount; else bankDrop(s, run, node.prize.drop, ev); }
 }

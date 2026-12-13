@@ -15,6 +15,7 @@ s.base.buildings[YARD] = makeBuilding(YARD);
 s.base.buildings.Prison ??= makeBuilding('Prison'); // D-1063: the pens are the Prison's
 s.base.buildings[PIT] = makeBuilding(PIT);
 trainer.skills.Intimidation = { star: 3, level: 4, xp: 0 };
+for (const m of s.roster.mercs.slice(1)) m.skills.Intimidation = { star: 2, level: 2, xp: 0 }; // D-1103 point 1514: other Trainers to pick
 trainer.level = 6; trainer.morale = 60; trainer.moraleLevel = 6;
 s.base.buildings[PIT]!.jobs[0]!.workers = [trainer.id];
 s.base.output[PIT] = 2;

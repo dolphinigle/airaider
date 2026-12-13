@@ -49,7 +49,7 @@ export type UiStep =
   | { t: 'gate'; label: string }                                     // a click before a fight or a claim, unless Auto (point 182)
   | { t: 'loot'; from: LootFrom; pieces: LootPiece[] }               // pops from its source, flies into the bag (point 177)
   | { t: 'lose'; piece: LootPiece }                                  // a lost prize, struck out in the bag and on the path (E-0394)
-  | { t: 'pop'; actor: string; text: string; tone: 'heal' | 'bad' | 'ward' | 'word' } // a number or a word over a unit
+  | { t: 'pop'; actor: string; text: string; tone: 'heal' | 'bad' | 'ward' | 'word' | 'xp' } // a number or a word over a unit
   | { t: 'item'; actor: string; icon: string; name: string; note: string } // D-1119: a battle item takes effect: its icon, name and what it did, big over its carrier
   | { t: 'cutin'; actor: string; move: string; el: string }          // a big moment's fast cut-in (point 183)
   | { t: 'sound'; name: SoundName; volume?: number }
@@ -498,6 +498,8 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         S({ t: 'wait', ms: 900 }); // the stake shows before the roll (point 13)
         S({ t: 'check', actor: e.unit, pass: e.passed, impact: impactOf(node.skill, person), ...(e.passed ? {} : { word: person ? 'not today' : 'it holds' }) });
         S({ t: 'wait', ms: 500 });
+        // D-1103 point 1516 (the designer: "when doing skill checks, the XP gained should be shown/animated too (if any)"): the skill XP it adds
+        if (e.xp) { U({ t: 'pop', actor: e.unit, text: `✦ +${e.xp} ${e.skill} XP`, tone: 'xp' }); }
         U({ t: 'check', view: null });
         // what it did, read from the run as it stands after (D-1114): HP lost or healed, an injury, the next fight's edge
         const hpA = after.quest.run?.hp ?? {}, hpB = run.hp;

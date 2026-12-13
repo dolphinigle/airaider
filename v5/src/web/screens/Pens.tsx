@@ -10,10 +10,11 @@
 // engine's (captivePrice, marketSale, pitXp, penCap, freePens, freeCells, openRequests, requestMatches, requestNear, convertForecast,
 // skillBar); every press a listed choice or a walk through listed ones. The CLI prints the same screen from `pensLines` (text parity).
 
+import { useState } from 'react';
 import type { BrokerRequest, Choice, Convert, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
-  PIT, PENS, lessonLine, lessonsOf, captiveConvertHint, captiveConvertNote, convertForecast, convertTrainer, captivePrice, captiveWants, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
+  PIT, PENS, lessonLine, lessonsOf, captiveConvertHint, captiveConvertNote, convertForecast, convertTrainer, convertTrainers, captivePrice, captiveWants, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
   pensOpen, pensWaiting, pitXp, requestAskText, worthLevel, requestMatches, requestNear, requestWeeksLeft, skillBar, skillXpNeed, starCap, traitGlyph,
 } from '../../engine/index';
 import { byId, findChoice } from '../look';
@@ -26,7 +27,7 @@ import type { ScreenProps } from './props';
 import './housing.css';
 import { SkillIcon } from '../SkillIcon';
 import { TraitArt } from '../TraitArt';
-import { LessonBench, TrainButton } from './Training';
+import { ConvertTrainerPick, LessonBench, TrainButton } from './Training';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const QUARTERS = 'Prison';
@@ -58,15 +59,21 @@ function ObedienceTile({ s, c }: { s: GameState; c: Merc }) {
  *  thrall doesnt select the trainer?"): it sent the first listed conversion choice, whichever Trainer that was, not the best one. */
 function ConvertButtons({ s, act, c }: { s: GameState; act: ScreenProps['act']; c: Merc }) {
   const running = lessonsFor(s, c.id).find(l => l.convert);
+  const [chosen, setChosen] = useState<Partial<Record<Convert, string>>>({}); // D-1103 point 1514: the Trainer picked for each
   const btn = (to: Convert) => {
-    const t = convertTrainer(s, to, c.id), f = t ? convertForecast(s, c, t, to) : null, on = running?.convert === to;
+    const list = convertTrainers(s, to, c.id), on = running?.convert === to;
+    const t = on ? list.find(x => x.id === running!.trainer) ?? convertTrainer(s, to, c.id) : list.find(x => x.id === chosen[to]) ?? list[0];
+    const f = t ? convertForecast(s, c, t, to) : null;
     const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? (to === 'thrall' ? `put a merc Trainer with Intimidation (any level) in the ${PIT}` : `put a merc Trainer with Leadership in the ${PIT}`) : f?.refused || '';
     return (
-      <button key={to} type="button" className="btn small" disabled={!!why || on} data-testid={`convert-${to}`}
-        onClick={() => t && f && act({ t: 'lesson', building: PIT, student: c.id, trainer: t.id, skill: f.skill, target: 0, convert: to })}
-        data-trainer={t && !why ? t.name : undefined} {...tip([to === 'thrall' ? 'Make a thrall' : 'Win over', why || (t && f ? `${t.name} teaches it: ${to === 'thrall' ? '1 week' : `${f.left} weeks`}` : null), on ? 'running now' : null])}>
-        {to === 'thrall' ? '⛓ Thrall' : '🤝 Win over'}{t && f && !why ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}
-      </button>
+      <span key={to} className="pn-conv">
+        <button type="button" className="btn small" disabled={!!why || on} data-testid={`convert-${to}`}
+          onClick={() => t && f && act({ t: 'lesson', building: PIT, student: c.id, trainer: t.id, skill: f.skill, target: 0, convert: to })}
+          data-trainer={t && !why ? t.name : undefined} {...tip([to === 'thrall' ? 'Make a thrall' : 'Win over', why || (t && f ? `${t.name} teaches it: ${to === 'thrall' ? '1 week' : `${f.left} weeks`}` : null), on ? 'running now: tap the Trainer to change it' : 'tap the Trainer beside it to choose another'])}>
+          {to === 'thrall' ? '⛓ Thrall' : '🤝 Win over'}{t && f && !why ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}
+        </button>
+        {s.base.buildings[PIT] && <ConvertTrainerPick s={s} act={act} c={c} to={to} chosen={chosen[to] ?? null} onChoose={id => setChosen(x => ({ ...x, [to]: id }))} />}
+      </span>
     );
   };
   return <>{btn('thrall')}{btn('merc')}</>;
