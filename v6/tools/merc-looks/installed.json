@@ -1972,6 +1972,14 @@
     "cm": 190,
     "source": "E-0354:dragonkin-man/roguery"
   },
+  "dragonkin-man/single-weapon-6": {
+    "base": "img/units/shared/dragonkin-man/single-weapon-6",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 182.30967498585528,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/single-weapon-6"
+  },
   "dragonkin-man/smithing-1": {
     "base": "img/units/dragonkin-man/smithing",
     "canvas": "stock",
@@ -2379,6 +2387,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/fae-5"
   },
+  "dragonkin-woman/fae-6": {
+    "base": "img/units/shared/dragonkin-woman/fae-6",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 156.82703495725198,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/fae-6"
+  },
   "dragonkin-woman/faith-4": {
     "base": "img/units/shared/dragonkin-woman/faith-4",
     "canvas": "v3",
@@ -2759,6 +2775,14 @@
     "drawnCm": 172.99936319252814,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/spirit-nature-4"
+  },
+  "dragonkin-woman/spirit-nature-6": {
+    "base": "img/units/shared/dragonkin-woman/spirit-nature-6",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 173.99658411614004,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/spirit-nature-6"
   },
   "dragonkin-woman/survival-1": {
     "base": "img/units/dragonkin-woman/survival",
@@ -3680,6 +3704,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/unorthodox-magic-5"
   },
+  "easterner-man/unorthodox-magic-6": {
+    "base": "img/units/shared/easterner-man/unorthodox-magic-6",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 152.93984366149314,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/unorthodox-magic-6"
+  },
   "easterner-man/unorthodox-melee-3": {
     "base": "img/units/shared/easterner-man/unorthodox-melee-3",
     "canvas": "v3",
@@ -3877,6 +3909,14 @@
     "cm": 161,
     "drawnCm": 161.0,
     "source": "E-0450:easterner-woman/crafting-4"
+  },
+  "easterner-woman/crossbow-6": {
+    "base": "img/units/shared/easterner-woman/crossbow-6",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 142.92878635907724,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/crossbow-6"
   },
   "easterner-woman/dark-magic-2": {
     "base": "img/units/shared/easterner-woman/dark-magic-2",
@@ -4808,6 +4848,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/holy-3"
   },
+  "elf-man/holy-6": {
+    "base": "img/units/shared/elf-man/holy-6",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 165.8724892936848,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/holy-6"
+  },
   "elf-man/intimidation-1": {
     "base": "img/units/elf-man/intimidation",
     "canvas": "stock",
@@ -5184,6 +5232,14 @@
     "drawnCm": 183.99776972400335,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unorthodox-magic-5"
+  },
+  "elf-man/unorthodox-magic-6": {
+    "base": "img/units/shared/elf-man/unorthodox-magic-6",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 183.09695419669845,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/unorthodox-magic-6"
   },
   "elf-man/unorthodox-melee-2": {
     "base": "img/units/shared/elf-man/unorthodox-melee-2",
@@ -6040,6 +6096,14 @@
     "drawnCm": 175.01734510165548,
     "source": "E-0450:northerner-man/athletics-4"
   },
+  "northerner-man/beast-form-6": {
+    "base": "img/units/shared/northerner-man/beast-form-6",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 159.51363390116174,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/beast-form-6"
+  },
   "northerner-man/blood-magic-2": {
     "base": "img/units/shared/northerner-man/blood-magic-2",
     "canvas": "v3",
@@ -6634,6 +6698,14 @@
     "drawnCm": 166.7778519012675,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/throwing-3"
+  },
+  "northerner-man/throwing-6": {
+    "base": "img/units/shared/northerner-man/throwing-6",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 179.22183037520955,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-man/throwing-6"
   },
   "northerner-man/two-handed-heavy-2": {
     "base": "img/units/shared/northerner-man/two-handed-heavy-2",
@@ -7408,6 +7480,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/two-handed-heavy-3"
   },
+  "northerner-woman/two-handed-heavy-6": {
+    "base": "img/units/shared/northerner-woman/two-handed-heavy-6",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 169.90798828941863,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/two-handed-heavy-6"
+  },
   "northerner-woman/unarmed-2": {
     "base": "img/units/shared/northerner-woman/unarmed-2",
     "canvas": "v3",
@@ -7600,6 +7680,14 @@
     "drawnCm": 170.23647393834347,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/crossbow-5"
+  },
+  "orc-man/crossbow-6": {
+    "base": "img/units/shared/orc-man/crossbow-6",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 186.67164457718872,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/crossbow-6"
   },
   "orc-man/dark-magic-5": {
     "base": "img/units/shared/orc-man/dark-magic-5",
@@ -10723,6 +10811,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/dual-wield-5"
   },
+  "westerner-man/dual-wield-6": {
+    "base": "img/units/shared/westerner-man/dual-wield-6",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 166.6949200429451,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/dual-wield-6"
+  },
   "westerner-man/elemental-magic-4": {
     "base": "img/units/shared/westerner-man/elemental-magic-4",
     "canvas": "v3",
@@ -11222,6 +11318,14 @@
     "drawnCm": 182,
     "source": "E-0509:c844-mxjf0lb9"
   },
+  "westerner-man/throwing-6": {
+    "base": "img/units/shared/westerner-man/throwing-6",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 163.9441993561464,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/throwing-6"
+  },
   "westerner-man/two-handed-graceful-5": {
     "base": "img/units/shared/westerner-man/two-handed-graceful-5",
     "canvas": "v3",
@@ -11333,6 +11437,14 @@
     "drawnCm": 183.0,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/weapon-and-shield-5"
+  },
+  "westerner-man/weapon-and-shield-6": {
+    "base": "img/units/shared/westerner-man/weapon-and-shield-6",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 177.99738064055245,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/weapon-and-shield-6"
   },
   "westerner-woman/alchemy-1": {
     "base": "img/units/westerner-woman/alchemy",
@@ -12354,6 +12466,14 @@
     "drawnCm": 160.98259003100404,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/firearm-5"
+  },
+  "wolfkin-man/firearm-6": {
+    "base": "img/units/shared/wolfkin-man/firearm-6",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/firearm-6"
   },
   "wolfkin-man/frost-magic-4": {
     "base": "img/units/shared/wolfkin-man/frost-magic-4",
@@ -13460,6 +13580,14 @@
     "drawnCm": 166.99604743083003,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/spirit-nature-3"
+  },
+  "wolfkin-woman/spirit-nature-6": {
+    "base": "img/units/shared/wolfkin-woman/spirit-nature-6",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 146.79497634969826,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/spirit-nature-6"
   },
   "wolfkin-woman/survival-1": {
     "base": "img/units/wolfkin-woman/survival",
