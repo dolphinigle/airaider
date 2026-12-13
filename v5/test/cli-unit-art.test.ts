@@ -8,7 +8,8 @@ import type { ArtSet, GameState, Merc, UnitLook } from '../src/engine/types';
 import { artCmd, editCmd, regenCmd, unitArg, type ArtTools } from '../src/cli/unitart';
 import type { RegenOpts } from '../server/unitart';
 import { renderScreen, textChoices } from '../src/cli/screen';
-import { artInput } from '../src/unitart/input';
+import { artInput, thrallTrade } from '../src/unitart/input';
+import { isBattleSkill, type SkillName } from '../src/engine/data';
 import { renderWrite } from '../src/unitart/write';
 import { dealSuggestions } from '../src/unitart/deal';
 
@@ -162,8 +163,14 @@ describe('D-1215: cli regen and art new|old', () => {
     expect(sp.r.roster.thralls[0]!.artNew?.art.splashOnly).toBeUndefined();
     const inputs = artInput(th);
     expect(inputs.thrall).toBe(true);
-    expect(inputs.weapon).toBeUndefined();
-    const d = dealSuggestions(inputs, 5), w = renderWrite(inputs, d);
+    // D-1103 point 1518: a thrall's trade is its top skill, a combat one too (then it carries its weapon, a gladiator's work pose)
+    expect(inputs.job).toBe(thrallTrade(th));
+    expect(!!inputs.weapon).toBe(isBattleSkill(inputs.job) && !!th.battle[0]);
+    for (const k of Object.keys(th.skills)) if (isBattleSkill(k)) delete th.skills[k as SkillName]; // the work-trade thrall from here on
+    th.battle = [];
+    const inputsW = artInput(th);
+    expect(inputsW.weapon).toBeUndefined();
+    const d = dealSuggestions(inputsW, 5), w = renderWrite(inputsW, d);
     // D-1103 point 1081: the trade's tool kit and gear, the undyed colours, a restraint weight; the thrall look in the writer
     expect(d.kit).toBe('tool');
     expect(d.restraint).toMatch(/^(none|light|middle|heavy)$/);

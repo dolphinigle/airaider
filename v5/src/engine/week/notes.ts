@@ -27,6 +27,7 @@ const NOTE_RANK: Record<NoteKind, number> = {
   loan: 53, // D-1103 point 1438 (the designer: "add a new merc comment end of week: commenting on being sent on loans"): with the company's news, under a request finished (was 18, under the plain weeks, so it was rarely spoken)
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
   built: 92, // D-1103 point 1443 (the designer: "new buildings built is a \"high priority\" comment on end of week"): above a good first made, and pickNotes gives it a speaker of its own (was 78, point 768)
+  joined: 89, joinedThrall: 89, // D-1103 point 1517 (the designer: "a merc/thrall should comment the week they joined", "in the \"new this week\" part"): the newcomer's own line, a speaker of its own (pickNotes)
   taste: 63, enjoy: 52, stall: 91, // D-1103 point 1409 (the designer: "the comment is high priority?"): a good first made, above a level-up, and pickNotes gives its maker a line of its own (point 1294: 58, under a skill up) // D-1103 point 1183: a new need good above the week's event (else it never got a speaker); a good enjoyed (dealt P.ai.enjoyShare of the weeks) above a newcomer
   idle: 12, work: 10, // D-0629, D-0630: shortage, runout, request, event, season (just above the plain weeks), rare; D-1103 point 768: a new
   // building with the big news (was 45, raised's now); point 769: a relationship notice low (tie)
@@ -40,7 +41,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   win: 'quest', loss: 'quest', hurt: 'quest', rich: 'quest', death: 'quest', ticket: 'quest', rare: 'quest',
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
-  newcomer: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
+  newcomer: 'company', joined: 'company', joinedThrall: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
   built: 'base', stall: 'base', event: 'base', season: 'base', work: 'base', lesson: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
@@ -110,6 +111,9 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
       // Trainer first for one made a thrall or won over, else another unit), not the newcomer of itself; a rare one met or converted is the 'rare' note below
       const others = all.filter(id => id !== m.id), says = by ? [by, ...others.filter(id => id !== by)] : others;
       const starter = r.week === 1 && !m.origin && !conv; // the starting company is not news (as the report's new-units panel)
+      // D-1103 point 1517: the newcomer speaks of itself, its line under its face in the report's New this week box
+      if (!starter) own(m, m.thrall ? 'joinedThrall' : 'joined', m.thrall ? (conv?.t === 'enthrall' ? `was made a thrall of the company this week${by ? ` by ${findUnit(s, by)!.name}` : ''}` : 'came to the company this week as a thrall')
+        : conv?.t === 'winOver' ? `was won over and joined the company this week as a merc${by ? `, by ${findUnit(s, by)!.name}` : ''}` : 'joined the company this week as a merc');
       if (!starter && !(rare(st) && (conv || m.ticket)) && says.length) raw.push({ kind: 'newcomer', topic: 'company', who: says,
         why: conv?.t === 'enthrall' ? `saw ${m.name} made a thrall this week, ${grade('captive', st)}` : conv?.t === 'winOver' ? `saw ${m.name} won over to join the company as a merc, ${grade('recruit', st)}` : `saw ${m.name} join the company this week, ${grade('recruit', st)}` });
       // D-1103 point 1457 (the designer: "merc should comment on a new rare thrall too (ie x broke a new thrall etc)"): a rare captive
@@ -234,6 +238,8 @@ function pickNotes(s: GameState, week: number, raw: Raw[]): { notes: ReportNote[
     for (const unit of big.who.filter(id => !used.has(id)).slice(0, Math.min(P.ai.bigSpeakers, P.ai.reportMax - out.length))) take(big, unit);
     others = 1;
   }
+  // D-1103 point 1517: every newcomer's own line (a few a week at most), outside the other speakers, after a big occasion's voices
+  for (const n of sorted.filter(x => x.kind === 'joined' || x.kind === 'joinedThrall').slice(0, P.ai.newcomerSpeakers)) if (!used.has(n.who[0]!) && out.length < P.ai.reportMax) take(n, n.who[0]!);
   for (const n of sorted) {
     if (out.length >= P.ai.reportMax || others >= max || (others >= min && NOTE_RANK[n.kind] <= PLAIN)) break;
     if (n.kind === 'held' || kinds.has(n.kind)) continue;

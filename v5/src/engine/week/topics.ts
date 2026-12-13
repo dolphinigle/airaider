@@ -189,7 +189,11 @@ export function sectionLines(s: GameState, r: WeekReport): string[] {
   // news ('stall' facts and their comments) is its own block, first, as the GUI's gold box under the banner
   const secs = reportSections(r), news = secs.flatMap(x => x.facts.filter(f => f.kind === 'stall')), said = secs.flatMap(x => x.talk.filter(t => t.about === 'stall'));
   const head = news.length ? ['  !! ✨ NEW GOODS', ...news.map(f => `    ${f.icon} ${f.text}`), ...said.map(t => `    ${nm(t.unit)}: “${t.line}”${t.face ? ` (${t.face})` : ''}`)] : [];
-  return [...head, ...secs.map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall'), talk: x.talk.filter(t => t.about !== 'stall') })).filter(x => x.facts.length + x.talk.length > 0).flatMap(x => [
+  // D-1103 point 1517: the week's newcomers (as the GUI's New this week box), their own lines and the company's words about them
+  const NEW = new Set(['joined', 'joinedThrall', 'newcomer']), fresh = allUnits(s).filter(m => m.joined === r.week && !(r.week === 1 && !m.origin));
+  const newSaid = fresh.length ? secs.flatMap(x => x.talk.filter(t => NEW.has(t.about ?? ''))).sort((a, b) => Number(a.about === 'newcomer') - Number(b.about === 'newcomer')) : [];
+  const newHead = fresh.length ? [`  ✨ NEW THIS WEEK: ${fresh.map(m => `${m.name} (${m.thrall ? 'thrall' : 'merc'})`).join(', ')}`, ...newSaid.map(t => `    ${nm(t.unit)}: “${t.line}”${t.face ? ` (${t.face})` : ''}`)] : [];
+  return [...head, ...newHead, ...secs.map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall'), talk: x.talk.filter(t => t.about !== 'stall' && !(fresh.length && NEW.has(t.about ?? ''))) })).filter(x => x.facts.length + x.talk.length > 0).flatMap(x => [
     `  ${x.warn ? '! ' : ''}${x.icon} ${x.title.toUpperCase()}${x.key ? ` (${x.key})` : ''}`,
     ...x.facts.map(f => `    ${f.tone === 'bad' ? '! ' : ''}${f.icon} ${f.text}`),
     ...x.talk.map(t => `    ${t.about === 'held' ? '! ' : ''}${nm(t.unit)}: “${t.line}”${t.face ? ` (${t.face})` : ''}`),

@@ -14,6 +14,7 @@ import { renderScreen, textChoices } from '../src/cli/screen';
 import { resolveWeek } from '../src/engine/week';
 import { clone } from '../src/engine/util';
 import { makeBuilding } from '../src/engine/base';
+import { sectionLines } from '../src/engine/week/topics';
 import type { GameEvent, GameState, Merc, TopicFact, WeekReport } from '../src/engine/types';
 import { autoPick } from '../src/cli/policy';
 
@@ -253,7 +254,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(notes.map(at)).toEqual([...notes.map(at)].sort((a, b) => a - b));
     expect(notes.length).toBeLessThanOrEqual(P.ai.reportMax);
     expect(new Set(notes.map(n => n.unit)).size).toBe(notes.length);
-    const big = notes.filter(n => n.kind === 'rung'), rest = notes.filter(n => n.kind !== 'rung' && n.kind !== 'held');
+    const big = notes.filter(n => n.kind === 'rung'), rest = notes.filter(n => n.kind !== 'rung' && n.kind !== 'held' && n.kind !== 'joined' && n.kind !== 'joinedThrall'); // point 1517: the newcomers' own lines are outside the others, as a held merc's
     expect(big.length).toBeGreaterThan(1); // the big occasion first, several voices
     expect(new Set(rest.map(n => n.kind)).size).toBe(rest.length);
     expect(rest.length).toBeLessThanOrEqual((P.ai.reportSpeakers as number[])[1]!);
@@ -331,6 +332,14 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     const n = one(s, 'newcomer');
     expect(n?.why).toMatch(new RegExp(`^saw ${m.name} join the company this week, (promising|talented|a rare talent)$`));
     expect(n?.unit).not.toBe(m.id);
+    // D-1103 point 1517: and the newcomer speaks of itself (its own line, a merc's), both in the text report's NEW THIS WEEK block
+    const own = one(s, 'joined');
+    expect(own).toMatchObject({ unit: m.id, why: 'joined the company this week as a merc' });
+    s.report!.notes = kinds(s, []);
+    const lines = sectionLines(s, s.report!), at = lines.findIndex(l => l.startsWith('  ✨ NEW THIS WEEK:'));
+    expect(at).toBeGreaterThanOrEqual(0);
+    expect(lines[at]).toContain(`${m.name} (merc)`);
+    expect(lines.slice(at + 1, at + 3).some(l => l.startsWith(`    ${m.name}: `))).toBe(true);
   });
   it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of (D-0782; D-1103 point 1184: a step inside one is not), a section\'s room at most (D-1180)', () => {
     expect(standingAt(0)).toMatchObject({ name: 'Nobodies', index: 0, height: 'one of the lowest' });

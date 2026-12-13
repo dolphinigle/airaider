@@ -49,10 +49,15 @@ const positive = (o: Record<string, number>) => Object.entries(o).filter(([, n])
 /** D-1103 point 1492 (the designer: "end of week OR new week (pls pick one that makes more sense) should clearly indicate new
  *  thralls/mercs"): the week's report, where the week's changes are read, opens with every unit that joined this week (hired, kept,
  *  made a thrall or won over: its `joined` is this week), its face, name and what it is now. */
+/** D-1103 point 1517 (the designer: "a merc/thrall should comment the week they joined", "in the \"new this week\" part"): the newcomers' own
+ *  lines and the company's words about them sit in this box, never in the week's sections */
+const NEW_TALK = new Set(['joined', 'joinedThrall', 'newcomer']);
+const newUnitsOf = (s: GameState): Merc[] => { const r = s.report!; return [...s.roster.mercs, ...s.roster.thralls].filter(m => m.joined === r.week && !(r.week === 1 && !m.origin)); }; // the starting company (no origin, week 1) is not news
 function NewUnits({ s }: { s: GameState }) {
-  const r = s.report!, isNew = (m: Merc): boolean => m.joined === r.week && !(r.week === 1 && !m.origin); // the starting company (no origin, week 1) is not news
-  const mercs = s.roster.mercs.filter(isNew), thralls = s.roster.thralls.filter(isNew);
+  const r = s.report!, fresh = newUnitsOf(s);
+  const mercs = fresh.filter(m => !m.thrall), thralls = fresh.filter(m => m.thrall);
   if (!mercs.length && !thralls.length) return null;
+  const said = reportSections(r).flatMap(x => x.talk).filter(t => NEW_TALK.has(t.about ?? '')).sort((a, b) => Number(a.about === 'newcomer') - Number(b.about === 'newcomer'));
   const one = (m: Merc) => <span key={m.id} className="wr-nu" data-testid="new-unit" data-kind={m.thrall ? 'thrall' : 'merc'}>
     <PortraitCard m={m} size="sm" stars tip={[m.name, m.thrall ? 'a new thrall this week' : 'a new merc this week']} />
     <small className={m.thrall ? 'th' : ''}>{m.thrall ? '⛓ New thrall' : '🧑 New merc'}</small></span>;
@@ -60,6 +65,7 @@ function NewUnits({ s }: { s: GameState }) {
     <div className="wr-newunits" data-testid="new-units">
       <b className="wr-nutitle">✨ New this week: {[mercs.length ? `${mercs.length} merc${mercs.length > 1 ? 's' : ''}` : '', thralls.length ? `${thralls.length} thrall${thralls.length > 1 ? 's' : ''}` : ''].filter(Boolean).join(' and ')}</b>
       <span className="wr-nufaces">{mercs.map(one)}{thralls.map(one)}</span>
+      {said.length > 0 && <div className="wr-talk" data-testid="new-units-talk">{said.map((t, j) => <Say key={`${t.unit}:${j}`} s={s} t={t} />)}</div>}
     </div>
   );
 }
@@ -325,10 +331,10 @@ function XpStrip({ s }: { s: GameState }) {
 }
 
 /** D-0590: the face for what the week was about. */
-const TALK_MOOD: Partial<Record<string, Mood>> = { escaped: 'serious', healed: 'happy', leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious',
+const TALK_MOOD: Partial<Record<string, Mood>> = { joined: 'happy', joinedThrall: 'serious', escaped: 'serious', healed: 'happy', leveled: 'happy', skill: 'happy', win: 'happy', hurt: 'shocked', loss: 'serious', hungry: 'serious', held: 'serious',
   shortage: 'serious', runout: 'serious', request: 'happy', rare: 'happy', death: 'serious' }; // D-0629, D-0630: the new kinds
 /** D-0638: a bubble's colour by what the line is about (the note's kind): green good news, red bad news, yellow commentary (the rest). */
-const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', skill: 'good', win: 'good', rung: 'good', rich: 'good', ticket: 'good', newcomer: 'good', built: 'good', cheered: 'good', rare: 'good', loan: 'good', healed: 'good',
+const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', skill: 'good', win: 'good', rung: 'good', rich: 'good', ticket: 'good', newcomer: 'good', joined: 'good', built: 'good', cheered: 'good', rare: 'good', loan: 'good', healed: 'good',
   held: 'bad', death: 'bad', left: 'bad', hurt: 'bad', loss: 'bad', hungry: 'bad', sank: 'bad', shortage: 'bad', runout: 'bad', escaped: 'bad' };
 /**
  * D-1180 (D-1103 point 714; the designer: "there are sections to level up, skill xp up, new prestige reached, and idle work etc. Mercs
@@ -469,12 +475,13 @@ function factBlocks(facts: TopicFact[]): ({ one: TopicFact } | { kind: FactKind;
 
 /** The week page's sections: the Market news is its own card (MarketNews, point 1299), its comments with it (point 1391); a section
  *  left with nothing by that goes. */
-function weekSections(r: NonNullable<GameState['report']>) {
-  return reportSections(r).map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall'), talk: x.talk.filter(t => t.about !== 'stall'), had: x.facts.length + x.talk.length }))
+function weekSections(s: GameState) {
+  const r = s.report!, boxed = newUnitsOf(s).length > 0; // point 1517: the newcomers' talk is in the New this week box when it shows
+  return reportSections(r).map(x => ({ ...x, facts: x.facts.filter(f => f.kind !== 'stall'), talk: x.talk.filter(t => t.about !== 'stall' && !(boxed && NEW_TALK.has(t.about ?? ''))), had: x.facts.length + x.talk.length }))
     .filter(x => x.facts.length + x.talk.length > 0 || x.had === 0);
 }
 function Sections({ s }: { s: GameState }) {
-  const secs = weekSections(s.report!);
+  const secs = weekSections(s);
   const first = secs.flatMap(x => x.talk)[0], fm = first ? unitById(s, first.unit) : undefined;
   useSpeakOnShow(fm, first ? faceKey((first.face as Mood | undefined) ?? TALK_MOOD[first.about ?? ''] ?? 'neutral') : null, `${s.report!.week}:${first?.unit}`); // D-0785
   if (!secs.length) return null;
@@ -671,7 +678,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
   const notes = lines.filter(l => newsIcon(l) == null);
 
   // D-1184: the pages, each with its count (the sections, the scenes, the units that gained XP); the week's page is red when a section is
-  const secs = weekSections(r), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp ?? {}).filter(x => x.got > 0 || x.leveled).length;
+  const secs = weekSections(s), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp ?? {}).filter(x => x.got > 0 || x.leveled).length;
   const pages: { key: Page; icon: string; label: string; count: number; warn?: boolean }[] = [
     { key: 'week', icon: '📜', label: 'The week', count: secs.length, warn: secs.some(x => x.warn) },
     ...(scenes || byBuilding.size ? [{ key: 'base' as Page, icon: '🏠', label: 'At the base', count: scenes || byBuilding.size }] : []),

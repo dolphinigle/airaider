@@ -69,7 +69,7 @@ function parts(m: ArtInput): Parts {
   const fl = furLine(m);
   const dealt = [
     `Body type for the art: ${BODY_GLOSS[m.body] ?? m.body}. Height: ${m.heightCm} cm.` + (fl ? ` Species look: ${fl}.` : ''),
-    `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`,
+    BATTLE_JOB[m.job] ? `Work trade: ${aiSkill(m.job)} (the work pose is ${BATTLE_JOB[m.job]}).` : `Work trade: ${aiSkill(m.job)} (the work pose is this trade's job).`, // D-1103 point 1518
   ];
   const bodyWeapon = style === 'Natural weapons' || style === 'Unarmed';
   const noun = companion ? 'the companion' : bodyWeapon ? `${his} ${weapon}` : weapon ? `the ${weapon}` : `${his} tool`;
@@ -151,7 +151,7 @@ const thrallHurt = (m: ArtInput): string => m.gender === 'man'
 function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; poses: string[]; bound: boolean } {
   // the pose write: the weight its drawn clothes show (a new deal's draw is not the look's)
   const man = m.gender === 'man', his = man ? 'his' : 'her', t = thrallTemperament(m), w = worn === undefined ? d.restraint ?? 'light' : /\b(collar|cuffs?|manacles?|chains?|rope|harness)\b/i.test(worn) ? 'light' : 'none';
-  const trade = aiSkill(m.job).toLowerCase();
+  const trade = BATTLE_KIT[m.job] ?? aiSkill(m.job).toLowerCase(); // point 1518: a combat thrall's kit is its arena, range, tower or shrine job's
   const tops = man ? 'a sleeveless tunic, a torn shirt, a bare chest, bandages' : 'a sleeveless tunic, a torn shirt, bandages, sackcloth';
   const temper = `A thrall: a captive kept to work, drawn like a RimWorld or Kenshi prisoner worker. Temperament: ${t || 'their own'}${DISPOSITION_GLOSS[t] ? ` (${DISPOSITION_GLOSS[t]})` : ''}, shown in the poses and faces.`;
   const prop = w === 'none' ? [] : ['Only the rest pose may chain the collar or a cuff to a ring in the floor.'];
@@ -165,6 +165,13 @@ function thrallLines(m: ArtInput, d: Deal, worn?: string): { look: string[]; pos
     poses: [temper, ...prop], bound: w !== 'none',
   };
 }
+
+/** D-1103 point 1518: a combat thrall's job, a gladiator's for every class (the designer: "for combat, its like gladiator"), and its work kit's word. */
+const BATTLE_JOB: Record<string, string> = { // the designer: "for combat, its like gladiator" / "for combat thralls": each class fights for show
+  Melee: "a gladiator's job: fighting for show on an arena's sand with its weapon", Ranged: "a gladiator's job: shooting for show in an arena or tournament ring",
+  Magic: "a gladiator's job: duelling for show in an arena with spells", Spirit: "a gladiator's job: fighting for show in an arena with spirit power",
+}
+const BATTLE_KIT: Record<string, string> = { Melee: 'arena', Ranged: 'arena', Magic: 'arena', Spirit: 'arena' };
 
 /** The writer's user message (SYSTEM is the system message). */
 export function renderWrite(m: ArtInput, d: Deal): { system: string; user: string } {

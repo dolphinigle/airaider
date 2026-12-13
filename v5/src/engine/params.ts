@@ -1407,6 +1407,7 @@ innRows: [
     reportSpeakers: [2, 3],  // D-0320: the report's speech bubbles, two or three speakers (min, max); D-0607: the held mercs speak on top; D-1103 point 745: back
     storyChars: 220,         // D-1103 point 1461: the week's tiny story, one or two short sentences
     reportMax: 6,            // D-0629: the most bubbles a report holds (held mercs included), a big week's cap; D-1103 point 745: back from D-1180's 12
+    newcomerSpeakers: 3,     // D-1103 point 1517: at most this many newcomers speak of themselves a week (each its own line in the New this week box)
     rareStar: 4,             // D-0630: a find, a newcomer or a found relic at this star or more is rare, something to talk about
     oddsBands: [0.85, 0.6, 0.4, 0.15], // D-1156 (D-1103 point 640): a check's pass chance at or over each floor reads as dialogue's ODDS_WORDS, in order; under the last, the last word
   },

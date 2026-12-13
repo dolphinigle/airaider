@@ -42,7 +42,7 @@ def thrall_roles(cast):
     out = set()
     for part in re.split(r'\s*·\s*', cast):
         m = re.match(r'\s*(\{[AB]\})\s*:\s*(.*)', part)
-        if m and re.search(r'thrall|captive', m.group(2), re.I): out.add(m.group(1))
+        if m and re.search(r'thrall|captive', m.group(2), re.I) and not re.search(r'master', m.group(2), re.I): out.add(m.group(1))
     return out
 def kind(cast):
     c = cast.lower()
@@ -72,7 +72,8 @@ for e in ev:
         if a: figs.append(figure(r, '{A}', a, hot))
         if b: figs.append(figure(r, '{B}', b, hot))
         n_other = 1 if k != 'group' else 2
-        for j in range(n_other): figs.append(figure(r, 'other' if k != 'group' else f'figure {j+1}', o, hot))
+        mix = r.sample('mf', 2) if o == 'x' and n_other == 2 else None  # "men and women": one of each, never two of one
+        for j in range(n_other): figs.append(figure(r, 'other' if k != 'group' else f'figure {j+1}', mix[j] if mix else o, hot))
         takes.append({'take': i + 1, 'genders': label, 'beat': beats[i], 'framing': frames[i], 'light': lights[i], 'figures': figs})
     # point 1512 (the designer: "for the ones with two casts, the detailed one looks best. but dont make the instructions TOO detailed."):
     # only the cast ({A}, {B}) gets an actor; every other figure is loose, a people and a gender, a few words in the scene

@@ -38,6 +38,7 @@ Copy the dealt row and add these fields:
 - `body_note`: required on human rows. It carries the skin on the bare body in a few words, and body hair only on a Northern man whose `body_hair` is standard or light. Optional elsewhere.
 - `rags`: the clothes, one sentence. Write it D-0861's way:
   - RimWorld or Kenshi prisoner rags in undyed tones (oatmeal, ash, sackcloth, faded grey, dun, bone). The tones vary a little between rows; there is no shared accent colour.
+  - The undyed tones are the rags' only (D-1103 point 1519, the designer: "do thralls have muted colors only? like for example for dragonkin, no green, red?"): the skin, fur, scales, hair and eyes keep the race's full, vivid range, as on the mercs (a dragonkin's emerald, crimson or gold scales, never "dull" or "faded" scales).
   - The rags are not locked to the race. They are touched by the person's background and job: a smith's scorched apron strip, a sailor's rolled trouser legs, a scribe's ink-stained sleeves.
   - They are worn, patched and frayed, but **whole: no tears, rips or slashes**. Tears belong to the hurt pose, and E-0358's scholar showed that a torn chest reads wrong in the splash.
   - **Follow `rags_cut`.**

@@ -3446,6 +3446,254 @@
     ],
     "count": 2
    }
+  ],
+  "Melee": [
+   {
+    "id": "arena-guard-up",
+    "name": "guard up in the arena",
+    "line": "Standing in a fighting stance on packed sand, the weapon raised in guard, the free hand out for balance, eyes on an opponent just out of frame. A: the guard held high, weight on the back foot / B: a quick step in, the weapon cutting forward",
+    "temperaments": [
+     "Defiant",
+     "Menacing",
+     "Cold",
+     "Dramatic"
+    ],
+    "count": 1
+   },
+   {
+    "id": "practice-post",
+    "name": "beating the practice post",
+    "line": "Standing beside one thick wooden practice post, the weapon swung at it, a sheen of sweat. A: the weapon drawn back over the shoulder / B: the weapon striking the post, splinters flying",
+    "temperaments": [
+     "Earnest worker",
+     "Enduring",
+     "Defiant",
+     "Docile"
+    ],
+    "count": 1
+   },
+   {
+    "id": "arena-salute",
+    "name": "saluting the stands",
+    "line": "Standing tall on the arena sand, the weapon lifted in a salute toward unseen stands, chest out. A: the weapon raised straight up / B: the weapon brought down across the chest, the head bowed",
+    "temperaments": [
+     "Dramatic",
+     "Proud",
+     "Serene",
+     "Docile"
+    ],
+    "count": 1
+   },
+   {
+    "id": "blade-check",
+    "name": "checking the edge between bouts",
+    "line": "Standing at ease on the sand, the weapon held across both hands, inspecting its edge with a thumb, a short rest between bouts. A: the edge tilted to the light / B: the weapon swung once, loosening the shoulder",
+    "temperaments": [
+     "Cold",
+     "Serene",
+     "Enduring",
+     "Earnest worker"
+    ],
+    "count": 1
+   },
+   {
+    "id": "wipe-brow",
+    "name": "catching breath after a bout",
+    "line": "Standing on the sand, the weapon point-down beside one foot, the free forearm wiping the brow, breathing hard. A: the brow wiped, head tipped back / B: the weapon hefted again, ready for the next",
+    "temperaments": [
+     "Enduring",
+     "Defiant",
+     "Docile",
+     "Earnest worker"
+    ],
+    "count": 1
+   }
+  ],
+  "Ranged": [
+   {
+    "id": "arena-draw",
+    "name": "drawing on a mark in the arena",
+    "line": "Standing side-on on arena sand, the ranged weapon raised toward a mark out of frame, one eye narrowed, the crowd's noise implied. A: the shot drawn back, aimed / B: the shot loosed, the arm following through",
+    "temperaments": [
+     "Cold",
+     "Serene",
+     "Earnest worker",
+     "Defiant"
+    ],
+    "count": 1
+   },
+   {
+    "id": "trick-shot",
+    "name": "a trick shot for the crowd",
+    "line": "Standing on the sand, turned half away, the ranged weapon swung up for a shot over the shoulder, a showman's grin or a cold stare. A: the weapon swung up / B: the shot loosed, the head turned to watch it fly",
+    "temperaments": [
+     "Dramatic",
+     "Proud",
+     "Charmer",
+     "Menacing"
+    ],
+    "count": 1
+   },
+   {
+    "id": "dodge-and-loose",
+    "name": "dodging and loosing",
+    "line": "Dropping into a crouch on the sand as if ducking a blow, the ranged weapon already raised to answer. A: crouched low, the weapon coming up / B: the shot loosed from the crouch",
+    "temperaments": [
+     "Defiant",
+     "Menacing",
+     "Enduring",
+     "Cold"
+    ],
+    "count": 1
+   },
+   {
+    "id": "bow-to-stands",
+    "name": "bowing to the stands",
+    "line": "Standing on the sand, the ranged weapon held out to one side, bowing toward unseen stands. A: the bow, head low / B: straightened, the weapon raised high",
+    "temperaments": [
+     "Dramatic",
+     "Proud",
+     "Docile",
+     "Serene"
+    ],
+    "count": 1
+   },
+   {
+    "id": "nock-ready",
+    "name": "ready at the gate",
+    "line": "Standing at an arena gate, a shot ready on the weapon, waiting for the signal, jaw set. A: the shot held ready, weight back / B: one step out onto the sand, the weapon raised",
+    "temperaments": [
+     "Enduring",
+     "Defiant",
+     "Docile",
+     "Earnest worker"
+    ],
+    "count": 1
+   }
+  ],
+  "Magic": [
+   {
+    "id": "arena-blast",
+    "name": "hurling a spell across the arena",
+    "line": "Standing in a wide stance on arena sand, one hand thrust out, a burst of light or fire gathering at the palm. A: the spell gathering at the palm / B: the spell hurled forward in a bright streak",
+    "temperaments": [
+     "Menacing",
+     "Defiant",
+     "Dramatic",
+     "Cold"
+    ],
+    "count": 1
+   },
+   {
+    "id": "ward-up",
+    "name": "throwing up a ward",
+    "line": "Braced on the sand, both hands raised, a shimmering ward of light in front, as if catching a blow. A: the hands raised, the ward flickering on / B: the ward flaring bright, the feet sliding back",
+    "temperaments": [
+     "Enduring",
+     "Defiant",
+     "Serene",
+     "Earnest worker"
+    ],
+    "count": 1
+   },
+   {
+    "id": "showy-orb",
+    "name": "juggling light for the crowd",
+    "line": "Standing tall on the sand, two small orbs of light circling the raised hands, a showy flourish. A: the orbs circling low / B: the orbs flung up high, arms wide",
+    "temperaments": [
+     "Dramatic",
+     "Proud",
+     "Charmer",
+     "Serene"
+    ],
+    "count": 1
+   },
+   {
+    "id": "gather-power",
+    "name": "gathering power before the bout",
+    "line": "Standing still on the sand, eyes closed, sparks and smoke curling up the arms. A: the head bowed, the glow faint / B: the eyes snapped open, the glow blazing",
+    "temperaments": [
+     "Cold",
+     "Serene",
+     "Menacing",
+     "Docile"
+    ],
+    "count": 1
+   },
+   {
+    "id": "bow-after-duel",
+    "name": "bowing after a duel",
+    "line": "Standing on the sand, smoke still curling from one hand, bowing toward unseen stands. A: the bow, the smoking hand low / B: straightened, the hand raised, a last spark",
+    "temperaments": [
+     "Dramatic",
+     "Proud",
+     "Docile",
+     "Enduring"
+    ],
+    "count": 1
+   }
+  ],
+  "Spirit": [
+   {
+    "id": "spirit-strike",
+    "name": "striking with spirit light",
+    "line": "Standing in a stance on arena sand, one hand thrust forward wreathed in soft pale light, the charm in the other. A: the light gathering / B: the light driven forward in a pale wave",
+    "temperaments": [
+     "Defiant",
+     "Menacing",
+     "Dramatic",
+     "Cold"
+    ],
+    "count": 1
+   },
+   {
+    "id": "calling-spirits",
+    "name": "calling the spirits",
+    "line": "Standing on the sand with both arms raised, pale wisps of light swirling around the body. A: the arms rising, the wisps faint / B: the arms high, the wisps flaring around",
+    "temperaments": [
+     "Serene",
+     "Dramatic",
+     "Proud",
+     "Cold"
+    ],
+    "count": 1
+   },
+   {
+    "id": "healing-glow",
+    "name": "mending between bouts",
+    "line": "Kneeling on one knee on the sand, one glowing hand pressed to the own side, catching breath. A: the hand on the side, the glow soft / B: standing again, the glow fading, ready",
+    "temperaments": [
+     "Enduring",
+     "Docile",
+     "Earnest worker",
+     "Serene"
+    ],
+    "count": 1
+   },
+   {
+    "id": "charm-raised",
+    "name": "raising the charm to the stands",
+    "line": "Standing tall on the sand, a carved spirit charm held up toward unseen stands, a soft glow around it. A: the charm lifting / B: the charm held high, the glow spreading",
+    "temperaments": [
+     "Proud",
+     "Dramatic",
+     "Docile",
+     "Serene"
+    ],
+    "count": 1
+   },
+   {
+    "id": "brace-for-blow",
+    "name": "bracing behind spirit light",
+    "line": "Braced on the sand, a forearm raised, a pale shield of light over it as if taking a blow. A: the arm raised, the light gathering / B: the light flaring, the feet sliding back",
+    "temperaments": [
+     "Enduring",
+     "Defiant",
+     "Earnest worker",
+     "Cold"
+    ],
+    "count": 1
+   }
   ]
  },
  "face-neutral": [

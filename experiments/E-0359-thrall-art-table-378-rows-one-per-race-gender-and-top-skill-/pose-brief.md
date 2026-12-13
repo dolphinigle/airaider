@@ -85,7 +85,7 @@ Hit from the right, a short step back as the chains allow. **The rags tear here 
 ## Work
 
 - **Work-skill row:** `work.trade` is the row's own skill. Do that trade's real job (E-0213 `work-redo/brief.md`).
-- **Combat-class row** (Melee, Ranged, Magic, Spirit): pick the work trade that fits its job piece and `before` line. The trade is one of the 17 work skills, named as in `deal.json` (e.g. "Crafting" for a Ranged thrall fletching shafts, "Alchemy" for a Magic thrall charging a flask). The job piece is the tool, or the one small object of the trade.
+- **Combat-class row** (Melee, Ranged, Magic, Spirit): the trade is the row's own class, fought as a gladiator for show (D-1103 point 1518, the designer: "now that ranged and melee has buildings, we want them used too", "for combat, its like gladiator"; was a work trade picked to fit the job piece): Melee on an arena's sand with its weapon, Ranged shooting in an arena or tournament ring, Magic duelling with spells, Spirit fighting with spirit light. The job piece is its weapon or focus.
 
 Name the tool and the object in both `a` and `b`.
 

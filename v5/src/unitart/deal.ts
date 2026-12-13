@@ -68,6 +68,7 @@ const UNORTHODOX: Record<string, [kit: string, key: string]> = {
   Melee: ['melee', 'melee'], Ranged: ['thrown', 'ranged'], Magic: ['caster', 'magic'], Spirit: ['caster', 'spirit'],
 };
 /** The pose archetypes' work key of a trade (v5 'Animal Handling' is 'Animal handling' there). */
+const BATTLE = ['Melee', 'Ranged', 'Magic', 'Spirit'];
 export const workKey = (trade: string): string => (trade === 'Animal Handling' ? 'Animal handling' : trade);
 
 export const temperaments = (input: Pick<ArtInput, 'archetypes'>): string[] => [...new Set(input.archetypes.map(a => TEMP[a] ?? 'any'))].sort();
@@ -117,6 +118,9 @@ const MIN_LAB = 30;
 export const THRALL_COLOURS = [
   { name: 'linen', hex: '#d8ccb0' }, { name: 'sackcloth', hex: '#b39d78' }, { name: 'ash grey', hex: '#8b8782' }, { name: 'dirt brown', hex: '#6b4e36' },
   { name: 'faded rust', hex: '#9a5c40' }, { name: 'bone', hex: '#e4dac4' }, { name: 'undyed wool', hex: '#cbbd9c' }, { name: 'moss drab', hex: '#6d6a4c' }, { name: 'soot', hex: '#3d3a37' },
+  // D-1103 point 1519 (the designer: "you can have dull colors on rags too, eg dull blue etc"): dull dyed tones beside the undyed ones
+  { name: 'dull blue', hex: '#5d6f86' }, { name: 'faded indigo', hex: '#4b4f72' }, { name: 'washed red', hex: '#8e4b48' }, { name: 'dull green', hex: '#5f7556' },
+  { name: 'faded plum', hex: '#6e5266' }, { name: 'washed teal', hex: '#4f7472' }, { name: 'dull ochre', hex: '#a08343' },
 ];
 export type Restraint = 'none' | 'light' | 'middle' | 'heavy';
 /** D-0863 with D-0864's four rows: each temperament's shares (none, light, middle, heavy, in %); Menacing takes Dangerous's (D-0865's name). */
@@ -155,7 +159,7 @@ export function dealSuggestions(input: ArtInput, seed: number): Deal {
     if (bar < 1) break;
   }
   // gear: the fight style's rows (a non-fighter: its trade's), its own gender's tables, its own table first
-  const key = input.battle.length && !input.thrall // D-1103 point 1081: a thrall's gear is its trade's tool
+  const key = input.battle.length && (!input.thrall || BATTLE.includes(input.job)) // D-1103 point 1081: a thrall's gear is its trade's tool; point 1518: a combat thrall's, its fight style's
     ? STYLE_KEY[input.styles[0] ?? ''] ?? `unorthodox-${UNORTHODOX[input.battle[0]!]?.[1] ?? 'melee'}`
     : input.job.toLowerCase().replace(/ /g, '-');
   const all = Object.entries(TABLES).flatMap(([t, rs]) => rs.filter(x => x.key === key).map(x => ({ ...x, _t: t })));

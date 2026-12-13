@@ -198,6 +198,7 @@ export type NoteKind = 'death' | 'left' | 'leveled' | 'held' | 'hurt' | 'rung' |
   | 'shortage' | 'runout' | 'request' | 'event' | 'season' | 'rare' // D-0629, D-0630
   | 'taste' | 'enjoy' // D-1103 point 1183: a need good served the first time; now and then, a good a merc uses
   | 'healed' // D-0642: an injury healed this week
+  | 'joined' | 'joinedThrall' // D-1103 point 1517: a newcomer's own line the week it joined (a merc's, a thrall's)
   | 'stall' // D-1103 point 1294: a good made the first time, on the Market's stall from next week
   | 'escaped' // D-1103 point 1394: a captive or thrall got away for good this week
   | 'raised' | 'tie'; // D-1103 point 768: a building raised a tier (a new one is 'built'); a relationship notice
