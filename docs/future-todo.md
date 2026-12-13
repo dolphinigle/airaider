@@ -893,3 +893,19 @@ In order:
 The designer, verbatim: "but do put it as an avenue to explore: a certain difficulty settings will make it so market only opens on certain weeks OR certain seasons (for example, can make market close on winters)".
 
 Since D-1103 point 1497 the Market shuts every winter on every difficulty (its T4 Winter Stall keeps it open at double prices). The avenue: a difficulty step (P.difficulty) that narrows the Market further, to certain weeks (a market day every N weeks, a travelling trader as in RimWorld's caravans) or certain seasons. Needs the balance paper's stall rows read by season first (balance.md R81's open line).
+
+## FT-101 — Quest flavor text far more varied
+
+**Status:** open · **Reported:** 2026-12-14
+
+The designer, verbatim: "add todo: the quest flavor text should be way, WAY more varied".
+
+The quest's flavor (its card hook, the run call's intro and room lines, the stock lines with the AI off) reads alike from quest to quest. The way in is the samples SOP (design/samples.md): find which fields repeat (the log audit of section 5 over the designer's ai-calls.jsonl, the top-ten share per field), then grow or key their dealt pools (per location type, foe, client, difficulty) so the AI's examples and the offline text differ each time, and cut any fixed example the prompts still carry.
+
+## FT-102 — Quest flavor text of its own for a quest from a conflict
+
+**Status:** open · **Reported:** 2026-12-14
+
+The designer, verbatim: "add todo: quest flavor text should also be different if the quest originates from a conflict".
+
+A faction quest dealt by a relation event (a war, a trade war, a cold war between two factions: D-1124, factions/relations.ts questWar) reads like any quest of its client. Its card hook, intro and lines should say what the conflict is and whose side the company takes (the quest-start comment already can, D-1103 point 1330), with their own pool keyed by the conflict's shape (war, trade war, cold war, alliance).
