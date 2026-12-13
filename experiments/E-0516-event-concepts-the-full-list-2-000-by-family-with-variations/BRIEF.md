@@ -49,8 +49,9 @@ Unknowns, Unknowns and recruits → **Unknowns and recruits**.
 7. **Mirror** (a bad twin of a good event, or the reverse) only where the story has one; most have none.
 8. **Guaranteed events are very few** (only part F's writer writes them; everyone else writes rolled events).
 9. **Picture: slice, middle or hot** (the designer's split: "33% slice of life, 33% hot/sexy, 33% is middle ground"), picked by
-   what the moment suits, about a third each over your part. Hot = attractive adults shown hot but safe for work (bare chests,
-   cleavage, a bathhouse, a sweaty brawl, a river swim); slice = everyday warmth; middle = in between. Adults only. Thralls and
+   what the moment suits, about a third each over your part. Hot = hot people in a hot moment, safe for work (bare chests,
+   cleavage, a bathhouse, a sweaty brawl, a river swim); slice = ordinary people in an everyday moment; middle = hot people in an
+   ordinary everyday moment (point 1507: "middle is basically, hot people but ordinary slice of life situations"). Adults only. Thralls and
    captives are never the sexualised one in a hot picture.
 10. **Variations (the designer's way to double the list).** About 40-45% of your concepts are variations of another of your concepts:
     the same idea retold for another trigger (another trait, background, race, biome pair, season, building, faction relation),

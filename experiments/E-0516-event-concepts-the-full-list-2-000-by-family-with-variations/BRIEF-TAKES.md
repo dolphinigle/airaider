@@ -36,8 +36,11 @@ game's list: e.g. tsundere, gentle giant, deadpan snarker, nervous wreck, drunka
 - Extra people: the dealt "other" figure is an onlooker you may use or drop; a group take may add a background crowd.
 - **Thralls and captives**: worn rags, a keepsake, a job piece; restraints only iron, rope or hide (never "leather"); never the sexualised
   one in a hot picture. **Unknowns and strangers who may join** (the Unknowns family): drawn from behind, far off or in shadow, face hidden.
-- **Hot pictures** (concept `picture: hot`): attractive adults drawn hot but safe for work (bare chests and arms on men; cleavage, bare
-  shoulders, thigh slits on women; no nudity). Adults only, never childlike, for every picture.
+- **The three picture tones** (point 1507; the concept's `picture`): **slice** = ordinary, unglamorised people in plain clothes in an
+  everyday moment; **middle** = hot people in an ordinary everyday moment, in flattering everyday outfits that show a little skin (short
+  sleeves, miniskirts, shorts, fitted tops, open collars; no bare chests, no deep cleavage); **hot** = hot people in a hot moment (bare
+  chests and arms on men; cleavage, bare shoulders, thigh slits on women; no nudity). Write each take's picture to its tone. Adults only,
+  never childlike, for every picture.
 - No writing, letters or numbers in any picture.
 
 ## Output

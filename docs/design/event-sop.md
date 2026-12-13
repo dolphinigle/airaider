@@ -42,8 +42,8 @@ A concept is the facts of an event and its moment in plain words. Nothing else i
 | Tone | The people | Clothes and skin | The feel |
 |---|---|---|---|
 | Slice of life | ordinary, everyday faces and builds, not glamorised | plain work clothes, aprons, cloaks; nothing revealing | cosy, homely or funny |
-| Middle | good-looking, confident poses, flattering light | fitted clothes, rolled sleeves, open collars, bare arms; no cleavage, no bare chests | a little glamour in an ordinary scene |
-| Hot | hot like a popular gacha game's cast | bare chests and arms on men; cleavage, bare shoulders, thigh slits on women; no nudity | sexy |
+| Middle | hot people in an ordinary moment (the designer: "middle should be subtle but still hot, e.g., short sleeves, miniskirts, things linke that"; "middle is basically, hot people but ordinary slice of life situations") | flattering everyday outfits: short sleeves, miniskirts, shorts, fitted tops, open collars; no bare chests, no deep cleavage | an everyday slice of life scene |
+| Hot | hot people in a hot moment, like a popular gacha game's cast | bare chests and arms on men; cleavage, bare shoulders, thigh slits on women; no nudity | a sexy situation: a bathhouse, a sweaty brawl, a river swim |
 
 **The 11 families** (a family is a kind of moment; it spans the stars its effects reach):
 
