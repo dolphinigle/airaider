@@ -240,11 +240,13 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
   - The designer's correction (2026-12-13): "no thats not what i mean. what i meant is the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left or something. the mercless one isnt very good".
   - So the earlier plans are rejected: sprites in a bare room (MomentScene's room backdrop), and sprites standing in a people-free painted backdrop (E-0514 round 2).
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
-- **Three versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."):
-  - a picture with people in it is drawn three times: **male only, female only and mixed genders**;
-  - a picture with no people in it gets **three plain variations** instead, picked by hash.
+- **Four versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."; then: "i think you want four versions, since some are asymmetric (eg merc vs thrall). so male merc vs female thrall"):
+  - a picture with people in it is drawn four times: **male only, female only, and the two mixed ones**: the event's first role male and its second female, and the other way round (a male merc with a female thrall; a female merc with a male thrall);
+  - for a symmetric event (two friends, a feast) the two mixed pictures are simply two variations of the mixed scene;
+  - a picture with no people in it gets **four plain variations** instead, picked by hash.
 - **The event's cast picks the version** (the designer: "yea so for example, say a wedding. then it should pick the genders that match"):
-  - a wedding of a man and a woman shows the mixed picture, of two men the male-only one, of two women the female-only one;
+  - a wedding of a man and a woman shows a mixed picture, of two men the male-only one, of two women the female-only one;
+  - an asymmetric event shows the mixed picture whose roles match: a male merc comforting a female thrall the "first role male" one, a female merc with a male thrall the other;
   - a one-unit event shows its unit's gender;
   - a company-wide event (a feast, a snowball fight) shows the company's mix (Claude's reading).
   - The picture is drawn to its cast's genders throughout, background figures included, so it never contradicts the sprites in its corner.
