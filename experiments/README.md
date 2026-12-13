@@ -400,4 +400,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0519](E-0519-audit-loose-and-neutral-collar-wording-in-the-offline-thrall/) | Audit loose and neutral collar wording in the offline thrall table | lab | done | Future prompts evenly vary collar wording while retaining all other authored fields | 2026-12-13 |
 | [E-0520](E-0520-preserve-ghorvak-bronzebrand-current-throwing-art/) | Preserve Ghorvak Bronzebrand current throwing art | playtest | done | Preserved the exact dragonkin axe-thrower set as a sixth shared Ranged thrall option and retained its concept. | 2026-12-13 |
 | [E-0521](E-0521-preserve-peixiu-ye-current-mining-art/) | Preserve Peixiu Ye current mining art | playtest | done | Preserved Peixiu’s exact miner set as another shared option and retained the concept for future inspiration. | 2026-12-14 |
+| [E-0522](E-0522-preserve-caelis-moonspire-current-alchemy-art/) | Preserve Caelis Moonspire current alchemy art | playtest | done | Preserved Caelis’s exact alchemist set as another shared option and retained its concept for future inspiration. | 2026-12-14 |
 <!-- index:end -->
