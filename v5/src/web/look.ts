@@ -3,7 +3,7 @@
 // engine's state, choices() or its read helpers.
 
 import type { Choice, Command, Foe, GameState, Merc } from '../engine/types';
-import { BATTLE_GLYPH, FACTIONS, SKILL_GLYPH, TYPE_GLYPH, artKey, favourKey, goodGlyph, manpowerWarn } from '../engine/index';
+import { BATTLE_GLYPH, FACTIONS, SKILL_GLYPH, TYPE_GLYPH, activeLessons, artKey, favourKey, goodGlyph, manpowerWarn } from '../engine/index';
 import { STAND_IN } from '../engine/data';
 import UNIT_ART from './unit-art.json';
 import { installedLook, installedLookByBase, type ArtUnit } from '../unitart/shared';
@@ -321,3 +321,10 @@ export function goodBg(good: string): string {
   for (const ch of good) h = (h * 31 + ch.charCodeAt(0)) % 360;
   return `hsl(${h} 42% 84%)`;
 }
+
+/** D-1103 point 1472 (the designer: "mercs/captives/thralls going on training ground / training pit should follow how they go on quests,
+ *  ie greyed out in their original workplaces"): each unit in a lesson that runs this week (trainee or Trainer), with its building: its
+ *  seat greys with a 🎯 badge, as a squad merc's does. */
+export const trainingAt = (s: GameState): Map<string, string> =>
+  new Map(activeLessons(s).flatMap(({ lesson: l }) => [[l.student, l.building], [l.trainer, l.building]] as [string, string][]));
+

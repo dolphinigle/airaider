@@ -135,7 +135,6 @@ export interface Merc {
   job?: WorkSkill;         // the work pose's trade: its best work skill once the recruit call's picks land, then fixed
   bulge?: boolean;         // men only, D-0838's shares; absent: none
   fur?: 'furry' | 'ears' | 'scales'; // kin men: wolfkin and catfolk furry or ears, dragonkin scales
-  backTo?: { building: string; job: number }; // D-1103 point 1454: the Job seat a Trainer left for its training building's Trainer place, its seat again when the lesson is done or it is unassigned; point 1469: an unassigned worker's seat, kept for the Trainer place it takes next (forgotten at the week's end)
   chat?: UnitChat;         // D-1103 point 1446: the player's talk with this unit (the avatar speaks), its context and memory size
   title?: string;          // D-1103 point 914: the avatar's title, what everyone calls it ("Captain"; the scenario's default, the player's to rewrite)
   lore?: string;           // D-1216: the player's own lore line (no AI call; it steers the next regenerate)

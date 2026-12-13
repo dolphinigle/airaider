@@ -53,7 +53,14 @@ export const unitArchetypes = (seed: number, m: Pick<Merc, 'id' | 'traits'>): De
   dealArchetypes(`${seed}:${m.id}`, m.traits.filter(t => t.kind === 'personality').map(t => t.name), m.traits.find(t => t.kind === 'gender')?.name ?? '');
 
 /** An archetype's own name from any name it goes by ("team mom" → "team mom/dad"); undefined when none matches. */
+const nameMemo = new Map<string, string | undefined>(); // D-1103 point 1471: every face drawn asked it (the lag), the tables never change
 export const archetypeName = (word: string): string | undefined => {
+  if (nameMemo.has(word)) return nameMemo.get(word);
+  const r = archetypeNameNow(word);
+  nameMemo.set(word, r);
+  return r;
+};
+const archetypeNameNow = (word: string): string | undefined => {
   const w = word.toLowerCase();
   return ARCHETYPES.find(a => a.name === w || Object.values(a.words ?? {}).includes(w))?.name
     ?? Object.entries(ARCHETYPE_SHOWN).find(([, v]) => v === w)?.[0]; // a plain name typed back (point 1142)
@@ -111,7 +118,7 @@ export const TEMPERAMENTS: readonly string[] = [...new Set([...ARCHETYPES.map(a 
 export const DISPOSITION_GLOSS: Readonly<Record<string, string>> = { Masochistic: 'glad of the hard work and proud of the collar', ...CAPTIVITY_DISPOSITIONS };
 /** D-1103 point 1141: a thrall's (or captive's) disposition: its stored one, else its first archetype's temperament ('' with none). */
 export const dispositionOf = (m: Pick<Merc, 'archetypes'> & { disposition?: string }): string =>
-  m.disposition ?? ARCHETYPES.find(a => a.name === archetypeName(m.archetypes?.[0] ?? ''))?.temperament ?? '';
+  m.disposition ?? BY_NAME.get(archetypeName(m.archetypes?.[0] ?? '') ?? '')?.temperament ?? '';
 
 /**
  * D-1103 point 1214 (E-0474; the designer: "create like 100-200 lines PER ARCHETYPE then engine can randomly give some it to the ai as

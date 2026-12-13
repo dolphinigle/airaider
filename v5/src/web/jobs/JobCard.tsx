@@ -9,7 +9,7 @@ import type { BuildingState, GameState } from '../../engine/types';
 import { JOBS } from '../../engine/data';
 import { BuildingIcon } from '../BuildingIcon';
 import { autoOn, awayIds, slotOf, tileWaste } from '../../engine/index';
-import { mercFace, unitById } from '../look';
+import { mercFace, trainingAt, unitById } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { SkillIcon } from '../SkillIcon';
 import { tip } from '../kit';
@@ -35,7 +35,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
   guard?: () => boolean;
 }) {
   const d = useTrayDrag(), pick = useJobsPick(), k = keyOf(s, b.name), key = keyNumber(k);
-  const held = d.mode?.kind === 'job' && d.hold ? unitById(s, d.hold.unit) : undefined, away = new Set(awayIds(s));
+  const held = d.mode?.kind === 'job' && d.hold ? unitById(s, d.hold.unit) : undefined, away = new Set(awayIds(s)), train = trainingAt(s); // D-1103 point 1472: a lesson's units grey as away
   const seats = seatsOf(s, b), skill = JOBS[b.name]?.find(j => j.kind === 'worker' && j.skill)?.skill ?? null;
   const cls = ['jc', look, key.bad ? 'bad' : '', held ? (fit ? (best ? 'best' : 'can') : 'dim') : '', pick.building === b.name ? 'sel' : ''].filter(Boolean).join(' ');
   const target = held ? cardTarget(s, b, fit) : null, waste = tileWaste(s, b.name); // point 931: the Rooms layer's "+ Tile" warning, on the card too
@@ -68,7 +68,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
       {why && !why.ok && <div className="jc-why" data-testid="job-why">{why.why}</div>}
       <div className="jc-seats" style={{ ['--seats' as string]: Math.max(1, seats.length) }}>
         {seats.map((seat, i) => {
-          const m = seat.unit, st = d.state(seat.at), ghost = !!held && !!fit && dropKey(fit.at) === dropKey(seat.at), gone = !!m && away.has(m.id);
+          const m = seat.unit, st = d.state(seat.at), ghost = !!held && !!fit && dropKey(fit.at) === dropKey(seat.at), gone = !!m && (away.has(m.id) || train.has(m.id));
           const face = (u: typeof m) => { const f = u ? mercFace(u) : null; return f ? <img src={f} alt="" draggable={false} /> : <span className="jc-ini">{u?.name.charAt(0)}</span>; };
           const sc = ['jc-seat', m ? '' : 'open', st.lit ? 'lit' : '', st.dim ? 'dim' : '', st.over ? 'over' : '', ghost ? 'ghost' : '', m?.thrall ? 'thr' : '', gone ? 'gone' : '', m && d.hold?.unit === m.id ? 'held' : ''].filter(Boolean).join(' ');
           return (
@@ -76,7 +76,7 @@ export function JobCard({ s, b, fit, best, look, guard }: {
             <span key={m ? dropKey(seat.at) : `${dropKey(seat.at)}#${i}`} className={sc} data-testid={m ? 'job-worker' : 'job-open'} data-unit={m?.id} {...dropAttrs(d.mode?.kind === 'job' ? seat.at : null)}
               onPointerDown={m && d.mode?.kind === 'job' && !gone ? d.grab(m.id, 'job') : undefined}
               onClick={e => { e.stopPropagation(); if (guard?.()) return; if (d.hold) d.drop(seat.at); else if (m && d.mode?.kind === 'job' && !gone) d.pick(m.id, 'job'); else pickBuilding(b.name); }}
-              {...tip(m ? [m.name, seat.skill ? `${seat.skill} ${seat.level ?? 0}${seat.capped ? ': at its cap' : ''}` : (JOBS[b.name]?.[seat.job]?.name ?? ''), gone ? 'Away this week' : 'click or drag to move'] : ['Open place', held ? '' : 'pick a face, then click here'])}>
+              {...tip(m ? [m.name, seat.skill ? `${seat.skill} ${seat.level ?? 0}${seat.capped ? ': at its cap' : ''}` : (JOBS[b.name]?.[seat.job]?.name ?? ''), m && train.has(m.id) ? `🎯 Training at the ${train.get(m.id)} this week: the place idles` : gone ? 'Away this week' : 'click or drag to move'] : ['Open place', held ? '' : 'pick a face, then click here'])}>
               {ghost ? face(held) : m ? face(m) : null}
               {ghost && fit ? <span className="jc-plus" data-testid="job-gain">+{f1(fit.gain)}</span> : null}
               {!ghost && m && seat.level != null && <span className={`jc-lv${seat.capped ? ' mx' : ''}`}>{seat.level}</span>}

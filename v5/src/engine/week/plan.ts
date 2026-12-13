@@ -43,14 +43,13 @@ export interface WeekPlan { rows: PlanRow[]; warnings: PlanWarning[]; counts: Re
 export function weekPlan(s: GameState): WeekPlan {
   const plan = s.quest.plan, quest = s.quest.board.find(q => q.id === plan.quest);
   const full = !!quest && plan.squad.length === quest.size, loans = loansOf(s), lessons = activeLessons(s);
-  const trainerIds = new Set(trainersOf(s).map(t => t.id));
   const rows: PlanRow[] = allUnits(s).map(m => {
     const base = { unit: m.id, name: m.name, thrall: m.thrall };
     if (plan.squad.includes(m.id)) return { ...base, kind: 'quest' as const, what: full ? `on the quest: ${quest!.title}` : `picked for ${quest?.title ?? 'the quest'} (squad ${plan.squad.length}/${quest?.size ?? '?'}: no quest unless it is filled)`, ...(full ? { note: 'home Job idles' } : {}) };
     const loan = loans.find(o => o.unit === m.id);
     if (loan) return { ...base, kind: 'loan' as const, what: `on loan to ${loan.client}: ${loan.skill}, ${loan.fee} gold + ${loan.xp} XP`, note: 'home Job idles' };
     const teaching = lessons.filter(x => x.lesson.trainer === m.id);
-    if (teaching.length) return { ...base, kind: 'teach' as const, what: `teaching ${teaching.map(x => `${findUnit(s, x.lesson.student)?.name ?? '?'} ${x.lesson.skill}`).join(', ')}` };
+    if (teaching.length) return { ...base, kind: 'teach' as const, what: `teaching ${teaching.map(x => `${findUnit(s, x.lesson.student)?.name ?? s.roster.pens?.find(c => c.id === x.lesson.student)?.name ?? '?'} ${x.lesson.convert ? (x.lesson.convert === 'thrall' ? '(making a thrall)' : '(winning over)') : x.lesson.skill}`).join(', ')} at the ${teaching[0]!.lesson.building}`, note: 'home Job idles' }; // D-1103 point 1472: from its own seat
     const learning = lessons.find(x => x.lesson.student === m.id);
     if (learning) return { ...base, kind: 'study' as const, what: `studying ${learning.lesson.skill} Lv ${learning.st.level} → ${learning.lesson.target} under ${findUnit(s, learning.lesson.trainer)?.name ?? '?'}`, note: 'home Job idles' };
     const home = jobOf(s, m.id), b = home ? s.base.buildings[home.building] : undefined, def = home ? JOBS[home.building]?.[home.job] : undefined;
@@ -63,7 +62,7 @@ export function weekPlan(s: GameState): WeekPlan {
       return { ...base, ...at, kind: 'work' as const, what: `working at ${home.building}/${def.name}`, ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
     }
     const paused = lessonsOf(s).filter(l => l.student === m.id || l.trainer === m.id).map(l => lessonStatus(s, l, undefined, false)).find(st => !st.teaching && !st.reason.startsWith('target reached'));
-    return { ...base, kind: 'idle' as const, what: trainerIds.has(m.id) ? 'trainer with no student' : 'no Job', ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
+    return { ...base, kind: 'idle' as const, what: 'no Job', ...(paused ? { note: `lesson paused: ${paused.reason}` } : {}) };
   });
 
   const warnings: PlanWarning[] = [];
@@ -96,12 +95,7 @@ export function weekPlan(s: GameState): WeekPlan {
     const st = lessonStatus(s, l, undefined, false);
     if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? s.roster.pens?.find(c => c.id === l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: lessonScreen(l.building), label: l.building === 'Training Pit' ? 'Pens' : 'Training Ground' }, kind: 'lesson', units: [l.student, l.trainer] });
   }
-  for (const b of ['Training Ground', 'Training Pit']) {
-    if (!s.base.buildings[b]) continue;
-    // a Trainer with no lesson while someone could learn from it (the building's trainee, or anyone while it has none)
-    const cur = traineeOf(s, b), open = trainersOf(s, b).filter(t => !lessonsOf(s, b).some(l => l.trainer === t.id) && studentsOf(s, b).some(m => (!cur || m.id === cur) && teachable(m, t, b).length));
-    if (open.length) warnings.push({ text: `${open.map(t => t.name).join(', ')} at the ${b} ${open.length > 1 ? 'teach' : 'teaches'} nobody, and someone could learn`, fix: { screen: lessonScreen(b), label: b === 'Training Pit' ? 'Pens' : 'Training Ground' }, kind: 'trainer', units: open.map(t => t.id) });
-  }
+  // D-1103 point 1472: a Trainer is always a lesson's (no Trainer seat), so none teaches nobody
   if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless it is filled`, fix: { screen: 'board', label: 'Quest board' }, kind: 'squad', units: [...plan.squad], n: plan.squad.length, of: quest.size });
   const office = s.base.buildings[OFFICE];
   if (office) {

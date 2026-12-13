@@ -7,6 +7,7 @@
 // (levelGate, moraleParts, xpBar, skillBar, power, fightMerc, attrText, attrEffects, starUpRows, costView, hungerStatus, captivePrice).
 
 import { TalkButton } from '../chat';
+import { TrainButton } from './Training';
 import { displayedEpithet, earnedEpithets, withEpithet } from '../../engine/names/epithets';
 import { useEffect, useRef, useState, type ReactNode } from 'react';
 import type { Choice, Command, GameState, Merc, StepResult } from '../../engine/types';
@@ -595,6 +596,7 @@ export function MercSheet({ s, cs, send, act, m }: Cs & { act: (cmd: Command) =>
             <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
             <Memories s={s} id={m.id} />
             <TalkButton m={m} />{/* D-1103 point 1446 */}
+            {!m.captive && <TrainButton s={s} act={act} m={m} small />}{/* D-1103 point 1472 */}
             {!m.thrall && <PowerEmblem s={s} m={m} />}
           </div>
           <div className="mc-voice">

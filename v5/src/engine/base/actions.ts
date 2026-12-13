@@ -20,7 +20,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsNoPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
-import { TRAINING, applyLessonCommand, awayNow, endLeftLessons, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
+import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
 import { workBlock, workFits } from './manpower';
@@ -311,9 +311,9 @@ export function baseChoices(s: GameState): Choice[] {
     case 'research': return sc.id && BUILDINGS[sc.id] ? upgradeChoices(s, sc.id) : [];
     case 'building': return sc.id && s.base.buildings[sc.id] ? cardChoices(s, sc.id, [...buildingChoices(s, s.base.buildings[sc.id]!), ...(sc.id === PIT ? trainingChoices(s) : [])]) : [];
     // D-1096 point 40: the Training Pit's lessons are set on the Pens (its trainees live there), with its Trainer places
-    case 'pens': return s.base.buildings[PIT] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[PIT]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[PIT]!])] : trainingChoices(s);
+    case 'pens': return trainingChoices(s); // D-1103 point 1472: no Trainer seats to assign
     case 'jobs': return jobsChoices(s);
-    case 'training': return s.base.buildings[TRAINING] && !s.screen.id ? [...trainingChoices(s), ...assignFor(s, s.base.buildings[TRAINING]!, allUnits(s)), ...unassignFor(s, [s.base.buildings[TRAINING]!])] : trainingChoices(s);
+    case 'training': return trainingChoices(s);
     // D-1179 (D-1103 point 703): every relic action happens on the Relic menu, once the Reliquary stands
     case 'relics': return relicChoices(s);
     case 'needs': return needsChoices(s, sc.id, 'needs');
@@ -479,6 +479,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
   // the building's work now and after the assign, read as the tile reads it: the squad's slots idle (D-0504, D-0505); toggles the stock covers count on both sides
   const out: Choice[] = [], ctx = wpCtx(s, awayNow(s)), staff = staffOf(s, b, ctx, act), w0 = buildingWp(s, b.name, { ctx, act, staff }), now = round1(w0.wp);
   jobsOf(b.name).forEach((j, k) => {
+    if ((b.name === TRAINING || b.name === PIT) && k === 0) return; // D-1103 point 1472: no seat in a Trainer place
     if (b.jobs[k]!.workers.length >= activeSlots(act, k, b.name)) return;
     const sim = (m: Merc): Wp | null => {
       if (j.kind !== 'worker' || ctx.gone.has(m.id) || ctx.taught.has(m.id)) return null; // a worker away or taught this week adds nothing
@@ -493,7 +494,7 @@ function assignFor(s: GameState, b: BuildingState, units: Merc[], act = activeNo
       return skips.length ? `the other tiles skip (${skips.join(', ')}): buy a tile or repaint` : 'no tile left for it: buy a tile';
     };
     const unusedText = (w: Wp | null): string => { const u = unused(w); return u > 0.05 ? `; ${u} WP of its work unused, ${why(w!)}` : ''; };
-    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && (j.kind !== 'worker' || workFits(s, m)) && !((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name))).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k) || starOf(s, y, b.name, k) - starOf(s, x, b.name, k)) // D-0859: a locked Warden stays
+    units.filter(m => canWork(m, j) && !b.jobs[k]!.workers.includes(m.id) && (j.kind !== 'worker' || workFits(s, m))).sort((x, y) => skillOf(s, y, b.name, k) - skillOf(s, x, b.name, k) || starOf(s, y, b.name, k) - starOf(s, x, b.name, k)) // D-0859: a locked Warden stays
       .forEach(m => { const w = sim(m); out.push({ id: `as${unitNo(s, m)}b${buildingNo(s, b.name)}${jobsOf(b.name).length > 1 ? `j${k + 1}` : ''}`, label: `Assign ${jobLabel(s, m, b.name, k)}${unusedText(w)}`, group: 'jobs', cmd: { t: 'assign', unit: m.id, building: b.name, job: k }, preview: { level: round1(skillOf(s, m, b.name, k)), star: starOf(s, m, b.name, k), wp: jobOutput(s, m.id, b.name, k), from: now, to: after(w), ...(unused(w) > 0.05 ? { unused: unused(w), unusedWhy: why(w!) } : {}) } }); });
   });
   return out;
@@ -996,38 +997,17 @@ export function applyBaseCommand(s: GameState, cmd: BaseCommand, ev: GameEvent[]
       const b = s.base.buildings[cmd.building], j = JOBS[cmd.building]?.[cmd.job], m = findUnit(s, cmd.unit);
       if (!b || !j || !m) return err(ev, 'No such Job or unit.');
       if (!canWork(m, j)) return err(ev, laidUp(m) && j.kind !== 'patient' ? `${m.name} is laid up (${P.roster.maxInjuries} injuries): only a Patient bed in the Infirmary.` : `${m.name} can't work as ${j.name}.`); // D-0298, D-0299; D-1103 point 1422
-      if ((b.name === TRAINING || b.name === PIT) && lessonsFor(s, m.id).some(l => l.building === b.name)) return err(ev, `${m.name} is the trainee here: stop the lesson first (a Trainer's week is teaching).`); // D-0405
+      if ((b.name === TRAINING || b.name === PIT) && cmd.job === 0) return err(ev, `Nobody sits in the ${b.name}'s Trainer places: start a lesson on its screen, and the Trainer teaches from its own seat.`); // D-1103 point 1472
       if (b.jobs[cmd.job]!.workers.filter(w => w !== m.id).length >= activeSlots(activeNodes(s, b), cmd.job, b.name)) return err(ev, `${j.name}: no free slot.`);
       if (j.kind === 'worker' && !workFits(s, m)) return err(ev, workBlock(s, m)); // D-1103 point 1031: only the manpower limit's worth works
-      // D-1103 point 1454 (the designer: "trainign pit trainer should remembe where they were before they were assigned there, and return once
-      // training done"): a unit put in a training building's Trainer place remembers the Job seat it leaves; any other move forgets it
-      const from = Object.values(s.base.buildings).flatMap(x => x.jobs.map((y, k) => ({ building: x.name, job: k, y }))).find(x => x.y.workers.includes(m.id));
-      if ((b.name === TRAINING || b.name === PIT) && cmd.job === 0) { if (from && from.building !== b.name && JOBS[from.building]?.[from.job]?.kind !== 'patient') m.backTo = { building: from.building, job: from.job }; }
-      else delete m.backTo;
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== m.id); // one Job each
       b.jobs[cmd.job]!.workers.push(m.id);
       info(ev, j.kind === 'patient' ? `${m.name} rests in a bed at the ${b.name}${m.injuries.length ? `: ${injuryLabel(worstInjury(m)!)}, ${healFeeText(s, m)}` : ''}.` : `${m.name} works as ${j.name} at ${b.name}.`); // D-0671: a bed, not a job
-      endLeftLessons(s, ev); // D-1103 point 1469: a Trainer moved off its Trainer place ends its lesson
       return bark(s, m, j.kind === 'patient' ? 'gift' : 'job', ev); // D-0625; D-0784 (designer): a Patient bed is thanked for, not taken as a job
     }
     case 'unassign': {
       const m = findUnit(s, cmd.unit);
-      // D-1103 point 1469 (the designer: "putting units into training grounds should "remember" their old place and return it when
-      // unassigned/ finished"): a Trainer taken off its Trainer place goes back to the seat it left for it (point 1454), when that seat
-      // is still there and free. A worker taken off its seat remembers it, so a Trainer place it takes next keeps it: the Job board's
-      // drag moves a unit as an unassign then an assign (the board lists assigns for idle units); any other assign forgets it, and an
-      // idle unit forgets it at the week's end (endFinishedLessons)
-      const left = m ? Object.values(s.base.buildings).flatMap(x => x.jobs.map((y, k) => ({ building: x.name, job: k, y }))).find(x => x.y.workers.includes(m.id)) : undefined;
-      const trainerSeat = !!left && (left.building === TRAINING || left.building === PIT) && left.job === 0;
-      const to = trainerSeat ? m?.backTo : undefined, tb = to ? s.base.buildings[to.building] : undefined, tj = to ? JOBS[to.building]?.[to.job] : undefined;
-      if (m) delete m.backTo;
-      if (m && left && !trainerSeat && left.building !== TRAINING && left.building !== PIT && JOBS[left.building]?.[left.job]?.kind !== 'patient') m.backTo = { building: left.building, job: left.job };
       for (const x of Object.values(s.base.buildings)) for (const y of x.jobs) y.workers = y.workers.filter(w => w !== cmd.unit);
-      endLeftLessons(s, ev);
-      if (m && to && tb && tj && tb.jobs[to.job] && canWork(m, tj) && tb.jobs[to.job]!.workers.length < activeSlots(activeNodes(s, tb), to.job, tb.name)) {
-        tb.jobs[to.job]!.workers.push(m.id);
-        return info(ev, `${m.name} goes back to work as ${tj.name} at the ${tb.name}.`);
-      }
       return info(ev, `${m?.name ?? cmd.unit} has no Job.`);
     }
     case 'lesson': case 'endLesson': return applyLessonCommand(s, cmd, ev);

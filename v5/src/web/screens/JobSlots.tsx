@@ -11,8 +11,8 @@ import { useState, type ReactNode } from 'react';
 import type { BuildingState, Choice, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS } from '../../engine/data';
-import { activeNodes, activeSlots, awayIds, placeTier, placeName, placeShut, effLevelText, healFee, injuryLabel, worstInjury, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
-import { findChoice, unitById } from '../look';
+import { LESSON_BUILDINGS, activeNodes, activeSlots, awayIds, placeTier, placeName, placeShut, effLevelText, healFee, injuryLabel, worstInjury, jobOf, jobOutput, jobWho, skillGlyph, starCap, trainedLevel, whoRefusedText } from '../../engine/index';
+import { findChoice, trainingAt, unitById } from '../look';
 import { StarRow, JobWhoIcons } from '../icons';
 import { Badge, Chip, Popover, PortraitCard, Slot, num, tip, type BadgeSpec } from '../kit';
 import { dropKey, type DropAt } from './jobdrag';
@@ -54,7 +54,7 @@ function darkTip(s: GameState, b: BuildingState, k: number): string[] {
  * One filled slot: the face (dimmed with 🥾 when away), the skill badge, the week's work under it, × on hover or after a tap (none while a tray face is held). `dark`:
  * the worker sits past the slots usable this week (activeSlots), so works nothing: dimmed, no work number.
  */
-function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameState; b: BuildingState; k: number; id: string; away: boolean; dark: boolean; cs: Choice[]; send: Send; compact?: boolean; hold?: SlotHold }) {
+function Worker({ s, b, k, id, away, training, dark, cs, send, compact, hold }: { s: GameState; b: BuildingState; k: number; id: string; away: boolean; training?: string; dark: boolean; cs: Choice[]; send: Send; compact?: boolean; hold?: SlotHold }) {
   const [open, setOpen] = useState(false);
   const m = unitById(s, id), j = JOBS[b.name]![k]!;
   const un = findChoice(cs, 'unassign', c => c.unit === id);
@@ -63,19 +63,19 @@ function Worker({ s, b, k, id, away, dark, cs, send, compact, hold }: { s: GameS
   const dt = dark ? darkTip(s, b, k) : [];
   // D-0662: a Patient's treatment fee, in the open under the face (red "can't pay" while gold is short of it)
   const fee = j.kind === 'patient' && m?.injuries.length ? healFee(m) : null, cant = fee != null && s.gold < fee;
-  const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, fee != null ? `Treatment ${fee} gold when healed${cant ? ": can't pay" : ''}` : null, away ? 'Away this week: the slot idles' : null, ...dt];
+  const lines = [m?.name ?? id, sk && m ? `${skillGlyph(sk)} ${sk} ${effLevelText(m, sk)}` : j.name, wp != null ? `${num(wp)} work a week` : null, fee != null ? `Treatment ${fee} gold when healed${cant ? ": can't pay" : ''}` : null, away ? 'Away this week: the slot idles' : null, training ? `🎯 Training at the ${training} this week: the slot idles` : null, ...dt];
   // The designer: "for workers assigned to workplace, add icon on their face card in the workplace if their skill on that is at or
   // exceeding their skill soft cap": the Job's skill at its star's cap (starCap), where it takes only a sliver of XP
   const st = sk && m ? m.skills[sk] : undefined, capped = j.kind === 'worker' && !!st && st.level >= starCap(st.star);
   const capTip = capped && sk && st ? [`${sk} is at its limit`, `Lv ${st.level}: a ${st.star}★ skill grows very slowly past Lv ${starCap(st.star)}`, 'another Job, or a lesson in another skill, would teach more'] : [];
-  const badges: BadgeSpec[] = dark ? [{ kind: 'lock', tip: dt }] : away ? [{ kind: 'away', tip: ['Away this week'] }] : capped ? [{ kind: 'capped', tip: capTip }] : [];
+  const badges: BadgeSpec[] = dark ? [{ kind: 'lock', tip: dt }] : away ? [{ kind: 'away', tip: ['Away this week'] }] : training ? [{ kind: 'training', tip: ['Training', `at the ${training} this week: the slot idles`] }] : capped ? [{ kind: 'capped', tip: capTip }] : [];
   if (capped) lines.push(...capTip.slice(0, 2));
   const at: DropAt = { building: b.name, job: k, unit: id }, size = compact ? 'xs' : 'sm';
   return (
     <span className={`jb-w${open ? ' open' : ''}${dark ? ' dark' : ''}`} data-testid="job-worker" data-unit={id}>
       <Slot state="filled" size={size} label={lines[0]!} tip={lines} drop={hold ? at : undefined} {...dropState(hold, at)}
         onClick={() => (hold?.unit ? hold.drop(at) : setOpen(o => !o))}>
-        {m ? <PortraitCard m={m} size={size} level={false} name={false} dim={away || dark} badges={badges} tip={lines} work={j.kind === 'worker' && sk ? (sk as SkillName) : undefined} /> : null}
+        {m ? <PortraitCard m={m} size={size} level={false} name={false} dim={away || !!training || dark} badges={badges} tip={lines} work={j.kind === 'worker' && sk ? (sk as SkillName) : undefined} /> : null}
         {sk && m && <SkillBadge skill={sk} level={trainedLevel(m, sk)} />}
       </Slot>
       {wp != null && !compact && <span className="jb-wp" {...tip(['Work a week', `${num(wp)}`])}>{num(wp)}</span>}
@@ -111,7 +111,7 @@ function Pick({ s, c, j, send, done }: { s: GameState; c: Choice; j: (typeof JOB
  * and the assign choices count); a worker past them is drawn dark.
  */
 function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: BuildingState; k: number; multi: boolean; cs: Choice[]; send: Send; compact?: boolean; hold?: SlotHold }) {
-  const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(awayIds(s));
+  const j = JOBS[b.name]![k]!, js = b.jobs[k]!, away = new Set(awayIds(s)), train = trainingAt(s); // D-1103 point 1472
   const assign = cs.filter(c => c.cmd.t === 'assign' && c.cmd.building === b.name && c.cmd.job === k);
   const [at, setAt] = useState<HTMLElement | null>(null);
   const usable = activeSlots(activeNodes(s, b), k, b.name);
@@ -129,7 +129,7 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
     <div className="jb-row" data-testid="job-row" data-job={k}>
       <span className="jb-job">{multi && <span className="jb-jname" {...tip([j.name, j.skill ? `${skillGlyph(j.skill)} ${j.skill}` : null, who.text])}><span className="jb-jic" aria-hidden="true">{jobIcon(b.name, k)}</span>{!compact && j.name}</span>}<JobWhoIcons j={j} small={compact} /></span>
       <span className="jb-slots">
-        {js.workers.slice(0, showW).map((id, i) => <Worker key={id} s={s} b={b} k={k} id={id} away={away.has(id)} dark={i >= usable} cs={cs} send={send} compact={compact} hold={hold} />)}
+        {js.workers.slice(0, showW).map((id, i) => <Worker key={id} s={s} b={b} k={k} id={id} away={away.has(id)} training={train.get(id)} dark={i >= usable} cs={cs} send={send} compact={compact} hold={hold} />)}
         {Array.from({ length: showF }, (_, i) => assign.length || hold?.unit
           ? <Slot key={`f${i}`} state="empty" size={size} label={assign.length ? `Assign ${j.name}` : nobody} testid="job-plus" drop={hold ? here : undefined} {...dropState(hold, here)}
             onClick={e => (hold?.unit ? hold.drop(here) : assign.length ? setAt(e.currentTarget) : undefined)} />
@@ -160,5 +160,6 @@ function JobRow({ s, b, k, multi, cs, send, compact, hold }: { s: GameState; b: 
 /** Every Job of a building as a row of Slots (`compact` and `hold`: the Job board's tiles and its idle tray). */
 export function JobSlots({ s, b, cs, send, compact, hold }: { s: GameState; b: BuildingState; cs: Choice[]; send: Send; compact?: boolean; hold?: SlotHold }) {
   const multi = (JOBS[b.name]?.length ?? 0) >= 2;
-  return <div className={`jb${compact ? ' compact' : ''}`} data-testid="job-slots">{b.jobs.map((_, k) => <JobRow key={k} s={s} b={b} k={k} multi={multi} cs={cs} send={send} compact={compact} hold={hold} />)}</div>;
+  // D-1103 point 1472: nobody sits in a lesson building's Trainer places (its lessons show its Trainers)
+  return <div className={`jb${compact ? ' compact' : ''}`} data-testid="job-slots">{b.jobs.map((_, k) => (LESSON_BUILDINGS as readonly string[]).includes(b.name) && k === 0 ? null : <JobRow key={k} s={s} b={b} k={k} multi={multi} cs={cs} send={send} compact={compact} hold={hold} />)}</div>;
 }

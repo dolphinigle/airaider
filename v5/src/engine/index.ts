@@ -6,7 +6,7 @@ import { seedRng } from './rng';
 import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
-import { applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
+import { LESSON_BUILDINGS, applyBaseCommand, baseChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
 import { applyRosterCommand, newRoster, rosterChoices, starters } from './roster';
 import { applyQuestCommand, latchSquad, makeBoard, newQuestState, questChoices } from './quest';
 import { BROKER, OFFICE, applyContractsCommand, brokerChoices, contractsChoices, dealBoard, dealBroker, newContracts } from './contracts';
@@ -58,7 +58,7 @@ export {
   ARCHETYPES, archetypeName, archetypeShown, TEMPERAMENTS, CAPTIVITY_DISPOSITIONS, GAGGED, dispositionOf, artTable, LORE_MAX, BIO_MAX, LOOK_MAX, lookMax, NAME_MAX, ABILITY_NAME_MAX, SHOWN_MAX, SAY_MAX, SAY_LINES, sayLines, bodyTypesFor, // D-1216, D-1103 point 1002: the player's edits (roster/body.ts, roster/archetypes.ts)
   attackOf, attackSkill, bestSkill, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, styleOf, styleText, ticketValue, topSkill, trainedLevel, baseLevel, lessonWeeks, skillCap, skillCapWhy, skillXpToReach, unitSummary, wage, ticketFrom, workingLevel, xpBar, skillBar, xpBoostText, skillXpBoost, skillHeadroom, skillSplit, skillLevelCap, boostAt, supportLevel, supported, moraleNeed,
 } from './roster';
-export { LESSON_BUILDINGS, TRAINING, activeLessons, capNote, isTrainer, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
+export { LESSON_BUILDINGS, TRAINING, activeLessons, canLearnHere, capNote, inLesson, isTrainer, noTeacherWhy, previewOf, replacesText, teachersFor, trainerCandidates, type LessonPreview, learnable, lessonFor, lessonLine, lessonNote, lessonScreen, lessonStatus, lessonsFor, lessonsOf, paceRule, studentsOf, teachable, trainerAt, trainerOutput, trainerPlaces, trainerPlacesLocked, trainersOf, traineeOf, weeksText } from './base';
 export { bedWord } from './base'; // D-1103 point 936: the build menu's "Another Dormitory (+4 beds)"
 export type { LessonStatus } from './base';
 export type { StarUpRow } from './roster';
@@ -157,7 +157,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'chat', 'chatSet', 'chatClear', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit']); // hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'chat', 'chatSet', 'chatClear', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit', 'lesson', 'endLesson']); // lesson, endLesson: D-1103 point 1472, any lesson the rules allow (base/training's handler checks it; the screens list the best); hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {
@@ -214,6 +214,7 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
     default: err(ev, `unrouted command ${cmd.t}`);
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
+  for (const n of LESSON_BUILDINGS) { const j = s.base.buildings[n]?.jobs[0]; if (j?.workers.length) j.workers = []; } // D-1103 point 1472: nobody sits in a Trainer place (an older save's seats)
   syncWorn(s); // D-1022, D-1179: a held relic's effect on its unit follows Relic.holder and the week (given, taken off, sold, its unit gone)
   settle(s, ev); // D-1103 point 1121: no unseating after a step (was syncIdle): End week waits while over the limit instead
   syncWorn(s);

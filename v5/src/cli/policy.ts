@@ -29,7 +29,7 @@ import { OPEN_SLOT, firstSlotFor, frontier, openPrice, parseCell, placeWhy } fro
 import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, housingCap, topUpFor, jobOf, libraryOpen, nodeState,
   power, prestigeFree, researchOpen, effLevel, worldSquad, treeOf, wage, NEED_OF, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
-  baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainersOf, traineeOf, teacherSkill, awayIds, OBEDIENCE,
+  baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainerCandidates, trainerPlaces, traineeOf, teacherSkill, awayIds, OBEDIENCE,
   BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
   thingPrice,
   rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
@@ -687,6 +687,8 @@ function walk(s: GameState, cs: Choice[], act: Act): Choice | undefined {
   if (act.cmd.t === 'paint') return { id: 'paint', label: `Paint ${act.cmd.building} tile ${act.cmd.tile + 1} ${act.cmd.good ?? 'empty'}`, cmd: act.cmd };
   // D-1200: a room's move is free and outside choices (any slot), from any plan screen
   if (act.cmd.t === 'move') return { id: 'move', label: `Move the room at ${act.cmd.from} to ${act.cmd.to}`, cmd: act.cmd };
+  // D-1103 point 1472: a lesson takes any Trainer and target the rules allow, outside choices (as the GUI's Train rows send it)
+  if (here.name === at.screen && (act.cmd.t === 'lesson' || act.cmd.t === 'endLesson')) return find(cs, act.cmd) ?? { id: 'lesson', label: `Lesson: ${JSON.stringify(act.cmd)}`, cmd: act.cmd };
   if (here.name === at.screen && (here.id ?? '') === (at.id ?? '')) return find(cs, act.cmd);
   if (at.screen === 'merc' && here.name === 'roster') return cs.find(c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === at.id);
   if (here.name === at.screen) { const tab = cs.find(c => c.cmd.t === 'open' && c.cmd.screen === at.screen && c.cmd.id === at.id); if (tab) return tab; } // a tab (Needs)
@@ -1334,7 +1336,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   const slots: Slot[] = [];
   for (const b of Object.values(s.base.buildings)) {
     const act = activeNodes(s, b); // dimmed slot copies don't count (prestige.md: a disabled upgrade goes dark)
-    b.jobs.forEach((_, k) => { for (let c = 0; c < activeSlots(act, k, b.name); c++) slots.push({ building: b.name, job: k, prio: slotPrio(s, b.name, k, c, x) }); });
+    b.jobs.forEach((_, k) => { if ((b.name === PIT || b.name === 'Training Ground') && k === 0) return; for (let c = 0; c < activeSlots(act, k, b.name); c++) slots.push({ building: b.name, job: k, prio: slotPrio(s, b.name, k, c, x) }); }); // D-1103 point 1472: nobody sits in a Trainer place
   }
   slots.sort((a, b) => b.prio - a.prio);
   const place = (patients: Merc[]): { out: Map<string, string>; prio: Map<string, number>; waiting: number } => {
@@ -1342,7 +1344,6 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
     let waiting = 0; // wanted slots someone at home could work, left empty because every such hand is placed higher
     const pk = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
     for (const m of patients) out.set(m.id, `Infirmary#${pk}`);
-    if (lock) { out.set(lock, `${PIT}#0`); prio.set(lock, 200); } // D-1188: a converting Trainer stays in its place
     // the home hands each slot could take (the squad's slots idle this week, D-0320: goers take no slot)
     const elig = slots.map(sl => units.filter(u => !away.has(u.id) && canWork(u, JOBS[sl.building]![sl.job]!) && !(sl.building === PIT && x.convert && need.has(u.id)))); // D-1188: a converting Trainer is never a fighter the quest needs
     slots.forEach((sl, i) => {
@@ -1439,12 +1440,14 @@ function lessonAct(s: GameState): Act | null {
     const st = lessonStatus(s, l);
     if (!st.teaching && deadLesson(st.reason)) { const a = listed(s, at, { t: 'endLesson', building: B, trainer: l.trainer }); if (a) return a; }
   }
-  const trainers = trainersOf(s, B).filter(t => !lessonsOf(s, B).some(l => l.trainer === t.id)), squad = new Set(awayIds(s));
-  if (!trainers.length) return null;
-  const trainerJobs = desiredJobs(s).want, cur = traineeOf(s, B);
+  if (lessonsOf(s, B).length >= trainerPlaces(s, B)) return null;
+  // D-1103 point 1472: a Trainer teaches from its own seat, which idles: a spare hand (no wanted seat), home, not a fighter the quest needs
+  const want = desiredJobs(s).want, squad = new Set(awayIds(s)), needs = squadNeeds(s), cur = traineeOf(s, B);
+  const spare = (t: Merc): boolean => !want.has(t.id) && !squad.has(t.id) && !needs.has(t.id) && !lessonsOf(s, B).some(l => l.trainer === t.id);
   let best: { student: Merc; trainer: Merc; skill: string; v: number } | null = null;
   for (const m of studentsOf(s, B)) {
-    if (cur ? m.id !== cur : squad.has(m.id) || keepHome(s, m) || trainerJobs.get(m.id)?.startsWith(`${B}#`)) continue;
+    if (cur ? m.id !== cur : squad.has(m.id) || keepHome(s, m)) continue;
+    const trainers = trainerCandidates(s, B, m.id).filter(spare);
     for (const t of trainers) for (const skill of teachable(m, t, B)) {
       const lv = baseLevel(m, skill), reach = Math.min(baseLevel(t, skill), skillCap(m, skill)); // Morale caps what a lesson can reach now
       const v = lessonWeight(s, m, skill) * (reach - lv) * (lv >= starCap(m.skills[skill as SkillName]!.star) ? 0.2 : 1);
@@ -1452,7 +1455,7 @@ function lessonAct(s: GameState): Act | null {
     }
   }
   if (!best || best.v < 1) return null;
-  return listed(s, { screen: 'training', id: best.student.id }, { t: 'lesson', building: B, student: best.student.id, trainer: best.trainer.id, skill: best.skill, target: baseLevel(best.trainer, best.skill) });
+  return { at: { screen: 'training' }, cmd: { t: 'lesson', building: B, student: best.student.id, trainer: best.trainer.id, skill: best.skill, target: baseLevel(best.trainer, teacherSkill(best.skill)) } }; // point 1472: any lesson the rules allow (the handler checks it)
 }
 
 // ------------------------------------------------------------ the Contracts Office board (D-0405)
@@ -1547,15 +1550,16 @@ function pitAct(s: GameState): Act | null {
   const plan = pitPlan(s), away = new Set(awayIds(s));
   if (!plan) return null;
   const cur = traineeOf(s, PIT), taught = new Set(lessonsOf(s, PIT).filter(l => l.student === plan.id).map(l => l.skill));
-  const free = trainersOf(s, PIT).filter(t => !away.has(t.id) && (cur !== plan.id || !lessonsOf(s, PIT).some(l => l.trainer === t.id)));
+  if (cur === plan.id && lessonsOf(s, PIT).length >= trainerPlaces(s, PIT)) return null;
+  const want = desiredJobs(s).want, needs = squadNeeds(s); // D-1103 point 1472: a spare hand teaches from its own seat
+  const free = trainerCandidates(s, PIT, plan.id).filter(t => !away.has(t.id) && !want.has(t.id) && !needs.has(t.id) && !lessonsOf(s, PIT).some(l => l.trainer === t.id));
   for (const t of free) for (const [k, target] of plan.wants) {
     if (taught.has(k) && cur === plan.id) continue;
     const c = s.roster.pens.find(x => x.id === plan.id)!, top = Math.min(target, baseLevel(t, teacherSkill(k)));
     if (top <= baseLevel(c, k)) continue;
     // a lesson the stop rule above would end at once (its skill capped, ...) is never started: it looped start / stop
     if (deadLesson(lessonStatus(s, { building: PIT, student: plan.id, trainer: t.id, skill: k as never, target: top }).reason)) continue;
-    const a = listed(s, { screen: 'pens', id: plan.id }, { t: 'lesson', building: PIT, student: plan.id, trainer: t.id, skill: k, target: top });
-    if (a) return a;
+    return { at: { screen: 'pens' }, cmd: { t: 'lesson', building: PIT, student: plan.id, trainer: t.id, skill: k, target: top } }; // point 1472: the handler checks it
   }
   return null;
 }
@@ -1606,7 +1610,7 @@ function squadNeeds(s: GameState): Set<string> {
 /** D-1188: the Trainer of the Pit's running conversion (kept home and in its place, as the old locked Warden, D-0859), or undefined. */
 function convertingTrainer(s: GameState): string | undefined {
   const l = lessonsOf(s, PIT).find(x => x.convert);
-  return l && trainersOf(s, PIT).some(t => t.id === l.trainer) ? l.trainer : undefined;
+  return l?.trainer;
 }
 /**
  * D-0857, D-1188: the conversions the company wants now, best first. Win over (a merc) while a room is free within the limit and some

@@ -158,14 +158,14 @@ describe('the Training Pit (D-1096 points 21 to 24, 40; captives.md section 3)',
     expect(x.roster.pens[0]!.obedience!.level).toBe(1);
   });
 
-  it('captives and thralls never learn Intimidation; a lesson pauses with no Trainer at work', () => {
+  it('captives and thralls never learn Intimidation; a lesson pauses with its Trainer gone', () => {
     const s = yard(), t = pit(s), c = pen(s, 2);
     c.skills.Intimidation = { star: 3, level: 1, xp: 0 };
     expect(teachable(c, t, PIT)).not.toContain('Intimidation');
     expect(teachable(c, t, PIT)).toContain(OBEDIENCE);
     s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target: 4 }];
-    s.base.buildings[PIT]!.jobs[0]!.workers = [];
-    expect(lessonStatus(s, s.base.lessons[0]!).reason).toMatch(/Trainer missing/);
+    s.base.lessons[0]!.trainer = 'm999'; // D-1103 point 1472: no Trainer seat; a lesson's Trainer gone
+    expect(lessonStatus(s, s.base.lessons[0]!).reason).toMatch(/left the company/);
     expect(week(s).s.roster.pens[0]!.obedience).toEqual(c.obedience);
   });
 });

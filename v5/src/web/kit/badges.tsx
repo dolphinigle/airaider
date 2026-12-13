@@ -9,6 +9,7 @@ export interface BadgeDef { glyph: string; name: string; tone: 'plain' | 'bad' |
 /** Every status badge: its glyph, its name (the tip's first line when the caller gives none) and its look. */
 export const BADGES = {
   away: { glyph: '🥾', name: 'Away', tone: 'plain' },            // on the quest or on loan (the face dims too)
+  training: { glyph: '🎯', name: 'Training', tone: 'plain' },     // D-1103 point 1472: in a running lesson (teaching or learning): its seat idles, the face dims, as away
   idle: { glyph: '💤', name: 'Idle', tone: 'plain' },            // no Job, or a building with nobody working
   hurt: { glyph: '🩹', name: 'Hurt', tone: 'bad' },              // + n injuries
   hungry: { glyph: '🍽', name: 'Hungry', tone: 'warn' },         // + the Food-short streak

@@ -9,7 +9,7 @@ import { allUnits } from '../util';
 import { skillLevel } from '../roster';
 import { needName, type SkillName } from '../data';
 import { loanedOut } from '../contracts/read';
-import { awayNow, taughtStudents } from './training';
+import { LESSON_BUILDINGS, awayNow, taughtStudents, teachingTrainers } from './training';
 import { activeNodes, activeSlots, activeTier, buildingModParts, hasWorkerJob, jobsOf, nodeEffs, sumMods, workJob, workerMods, workerW } from './rules';
 import { NEED_OF, TOGGLE_LIFT, goodValue, isDread, hasEff, isHousing, isPrestigeBuilding, isProduction, itemPoints, needItems, treeOf, type NodeDef } from './tree';
 import { outputMult } from '../events/read';
@@ -18,20 +18,24 @@ import { autoOn, autoPaint, boostMods, planTiles, type PlanWorker } from './tile
 
 const EPS = 1e-9;
 
-/** Who is away or taught this week (loans included): the Jobs they hold idle (D-0320, D-0405). */
-export interface WpCtx { gone: Set<string>; taught: Set<string> }
-/** `away`: the units leaving on the quest. A merc on a loan is away too, and a taught student's home Job idles. */
+/** Who is away or taught this week (loans included): the Jobs they hold idle (D-0320, D-0405). D-1103 point 1472: `taught` holds each
+ *  running lesson's trainee and Trainer (their seats idle), `teach` each lesson building's teaching Trainers (its staff). */
+export interface WpCtx { gone: Set<string>; taught: Set<string>; teach?: Record<string, string[]> }
+/** `away`: the units leaving on the quest. A merc on a loan is away too, and a lesson's units' home Jobs idle. */
 export function wpCtx(s: GameState, away: string[] = []): WpCtx {
   const all = [...away, ...loanedOut(s).filter(u => !away.includes(u))];
-  return { gone: new Set(all), taught: taughtStudents(s, all) };
+  return { gone: new Set(all), taught: taughtStudents(s, all), teach: teachingTrainers(s, all) };
 }
 
 /** The workers present in a building's worker Job and their power W × (1 + worker mods): the base the workers fill (D-0302). */
 export interface Staff { present: Merc[]; powers: number[]; raw: number }
 export function staffOf(s: GameState, b: BuildingState, ctx: WpCtx, act = activeNodes(s, b)): Staff {
   const jobs = jobsOf(b.name), wi = jobs.findIndex(j => j.kind === 'worker');
-  // present workers in the worker Job (the first `activeSlots` hold the usable slots)
-  const present = wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name)).map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && !ctx.taught.has(m.id));
+  // present workers in the worker Job (the first `activeSlots` hold the usable slots); D-1103 point 1472: a lesson building's are its
+  // teaching Trainers, who keep their own seats (nobody sits in its Trainer Job)
+  const lesson = (LESSON_BUILDINGS as readonly string[]).includes(b.name);
+  const ids = lesson ? (ctx.teach ?? teachingTrainers(s, [...ctx.gone]))[b.name] ?? [] : wi < 0 ? [] : b.jobs[wi]!.workers.slice(0, activeSlots(act, wi, b.name));
+  const present = wi < 0 ? [] : ids.map(id => allUnits(s).find(u => u.id === id)).filter((m): m is Merc => !!m && !ctx.gone.has(m.id) && (lesson || !ctx.taught.has(m.id)));
   const powers = present.map(m => { const j = workJob(s, b.name, jobs[wi]!, m); return workerW(m, j) * (1 + workerMods(m, j, b, s)); }); // a Trainer at its taught skill
   return { present, powers, raw: powers.reduce((a, x) => a + x, 0) };
 }

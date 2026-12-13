@@ -10,7 +10,7 @@ import type { Choice, GameState } from '../../engine/types';
 import { BuildingIcon } from '../BuildingIcon';
 import { awayIds, baseBiome, baseBiomeLine, buildingKey, buildingTree, cellKey, parseCell, eventBanner, inventoryLine, inventoryOpen, noQuestThisWeek, relicMenuOpen, relicMenuState, seasonAt, sectorOf, slotOf, tileWaste, type Cell } from '../../engine/index';
 import { GoodOr } from '../GoodIcon';
-import { byId, findChoice, mercFace, unitById } from '../look';
+import { byId, findChoice, mercFace, trainingAt, unitById } from '../look';
 import { Badge, Chip, IconBtn, Popover, PortraitCard, num, tip, type BadgeSpec } from '../kit';
 import { LibraryGuide } from '../screens/common';
 import { Rest } from '../screens/parts';
@@ -132,7 +132,7 @@ function RoomLabel({ s, cs, send, it, chibi, fx }: Pick<ScreenProps, 's' | 'cs' 
     {badges.map(x => <Badge key={x.kind} kind={x.kind} tip={x.tip} />)}</span>;
   const tier = it.tier ?? b.tier;
   if (chibi) {
-    const away = new Set(awayIds(s)), faces = b.jobs.flatMap(j => j.workers).map(id => unitById(s, id)).filter(m => !!m);
+    const away = new Set([...awayIds(s), ...trainingAt(s).keys()]), faces = b.jobs.flatMap(j => j.workers).map(id => unitById(s, id)).filter(m => !!m);
     return <div className="hlab chibi" data-building={name} data-cell={`${it.col},${it.floor}`} style={style}>
       {fx && <RaiseOverlay fx={fx} />}
       <span className="hcb">

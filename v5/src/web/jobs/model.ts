@@ -6,7 +6,7 @@
 import type { BuildingState, GameState, Merc } from '../../engine/types';
 import type { SkillName } from '../../engine/data/content';
 import { JOBS, RESOURCE_GLYPH } from '../../engine/data';
-import { GATHERERS, activeNodes, activeSlots, buildingKey, jobOutput, sectorOf, starCap, trainedLevel, type BuildingKey } from '../../engine/index';
+import { GATHERERS, LESSON_BUILDINGS, activeNodes, activeSlots, buildingKey, jobOutput, sectorOf, starCap, trainedLevel, type BuildingKey } from '../../engine/index';
 import { dropKey, type JobAt, type Plan } from '../screens/jobdrag';
 import { unitById } from '../look';
 
@@ -45,6 +45,7 @@ export interface Seat { at: JobAt; job: number; unit?: Merc; skill: SkillName | 
 export function seatsOf(s: GameState, b: BuildingState): Seat[] {
   const out: Seat[] = [];
   b.jobs.forEach((js, k) => {
+    if ((LESSON_BUILDINGS as readonly string[]).includes(b.name) && k === 0) return; // D-1103 point 1472: no Trainer seat
     const j = JOBS[b.name]?.[k], skill = (j?.skill ?? null) as SkillName | null;
     for (const id of js.workers) {
       const m = unitById(s, id), st = m && skill ? m.skills[skill] : undefined;

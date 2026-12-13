@@ -411,6 +411,7 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
           const left = p ? (p.full ? '✓' : p.total - p.done > 0 ? `${p.total - p.done} wk` : '∞') : st.weeks == null ? '∞' : `${weeksText(st.weeks).replace(/ weeks?$/, '')} wk`;
           return (
             <span key={l.trainer} className="bs-seat" data-testid="pit-seat" {...tip([lessonLine(s, l)])}>
+              {(() => { const t = s.roster.mercs.find(m => m.id === l.trainer) ?? s.roster.thralls.find(m => m.id === l.trainer); return t ? <PortraitCard m={t} size="xs" level={false} name={false} badges={[{ kind: 'training', tip: ['Trainer', `${t.name} teaches from its own place`] }]} /> : null; })()}
               <span className="bs-seatsk">{p ? <>{l.convert === 'thrall' ? '⛓' : '🤝'} {CONVERT_ING[l.convert!]}</> : <>{l.skill === 'Obedience' ? '⛓' : <SkillIcon skill={l.skill} />}{st.level}→{l.target}</>}</span>
               <span data-testid="pit-seat-weeks"><Chip size="sm" icon="⏳" n={left} tip={p ? ['Weeks left', p.text] : ['Weeks left', st.weeks == null ? 'no progress at this pace' : `${weeksText(st.weeks)} to Lv ${st.reach}`]} /></span>
               {!st.teaching && <Badge kind="warn" tip={['Paused', st.reason]} />}

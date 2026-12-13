@@ -23,8 +23,7 @@ function ground(seed = 5): { s: GameState; trainer: Merc; student: Merc; other: 
   for (const m of [trainer, student, other]) { m.level = 12; m.morale = 1e9; m.moraleLevel = 12; }
   trainer.skills.Cooking = { star: 4, level: 5, xp: 0 };
   student.skills.Cooking = { star: 4, level: 1, xp: 0 };
-  s.base.buildings[TRAINING]!.jobs[0]!.workers = [trainer.id];
-  return { s, trainer, student, other };
+  return { s, trainer, student, other }; // D-1103 point 1472: no Trainer seat; any free merc teaches from its own
 }
 const pick = (s: GameState, pred: (c: Choice) => boolean): Choice => { const c = choices(s).find(pred); if (!c) throw new Error('no such choice'); return c; };
 const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd); expect(r.events.filter(e => e.t === 'error')).toEqual([]); return r.state; };
@@ -32,13 +31,15 @@ const play = (s: GameState, c: Choice): GameState => { const r = step(s, c.cmd);
 function teach(s0: GameState, student: Merc): GameState {
   let s = play(s0, pick(s0, c => c.id === 'training'));
   s = play(s, pick(s, c => c.cmd.t === 'open' && c.cmd.id === student.id));
-  return play(s, pick(s, c => c.cmd.t === 'lesson'));
+  return play(s, pick(s, c => c.cmd.t === 'lesson' && c.cmd.skill === 'Cooking'));
 }
 const week = (s: GameState, away: string[] = []): GameState => { const c = JSON.parse(JSON.stringify(s)) as GameState; resolveWeek(c, away, []); return c; };
 
 describe('D-1096 point 40: the Trainer places', () => {
-  it('one Trainer place; the tier-3 "Trainer slot" upgrade opens a second on the same trainee; no lesson without a Trainer', () => {
-    const { s, trainer } = ground();
+  it('one Trainer place; the tier-3 "Trainer slot" upgrade opens a second on the same trainee; the Trainers are the lessons\'', () => {
+    const { s, trainer, student } = ground();
+    expect(trainersOf(s)).toEqual([]);
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
     expect(trainersOf(s).map(m => m.id)).toEqual([trainer.id]);
     expect(trainerPlaces(s, TRAINING)).toBe(1);
     expect(trainerPlacesLocked(s, TRAINING)).toBe(1);
@@ -47,8 +48,6 @@ describe('D-1096 point 40: the Trainer places', () => {
     b.nodes.t2 = 1; b.nodes.t3 = 1; b.tier = 3; b.nodes.slot0 = 1;
     expect(trainerPlaces(s, TRAINING)).toBe(2);
     expect(trainerPlacesLocked(s, TRAINING)).toBe(0);
-    b.jobs[0]!.workers = [];
-    expect(choices(s).filter(c => c.cmd.t === 'lesson')).toEqual([]);
   });
 
   it('the card: a Trainer Job of 2 places (the second at T3), no student-place upgrade, no Trainee Job (the Pit\'s too)', async () => {
@@ -78,7 +77,6 @@ describe('D-1096 point 40: the Trainer places', () => {
     const b = s.base.buildings[TRAINING]!;
     b.nodes.t2 = 1; b.nodes.t3 = 1; b.tier = 3; b.nodes.slot0 = 1;
     other.skills.Cooking = { star: 4, level: 5, xp: 0 };
-    b.jobs[0]!.workers = [trainer.id, other.id];
     s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }, { building: TRAINING, student: student.id, trainer: other.id, skill: 'Cooking', target: 5 }];
     expect(activeLessons(s).length).toBe(2);
     const lines = runHomeWork(s, [], []).filter(l => l.note === 'lesson');
@@ -91,10 +89,9 @@ describe('D-0405: programs', () => {
   it('the screen lists students, then skills with the trainer\'s level as the target and a preview of XP and weeks', () => {
     const { s, trainer, student } = ground();
     const s1 = play(s, pick(s, c => c.id === 'training'));
-    expect(choices(s1).some(c => c.id === 'tn2')).toBe(true); // the student; the trainer and the one with no shared skill are not offered
-    expect(choices(s1).some(c => c.id === 'tn1')).toBe(false);
+    expect(choices(s1).some(c => c.id === 'tn2')).toBe(true); // the student
     const s2 = play(s1, pick(s1, c => c.id === 'tn2'));
-    const opt = pick(s2, c => c.cmd.t === 'lesson');
+    const opt = pick(s2, c => c.cmd.t === 'lesson' && c.cmd.skill === 'Cooking');
     expect(opt.cmd).toMatchObject({ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 });
     const pv = opt.preview as { xpWeek: number; weeks: number; wp: number };
     expect(pv.xpWeek).toBeCloseTo(P.training.xpPerWp * trainerOutput(s, trainer, 'Cooking'), 0);
@@ -109,11 +106,11 @@ describe('D-0405: programs', () => {
     const { s, trainer, student } = ground();
     const s2 = play(s, pick(s, c => c.id === 'training')), s3 = play(s2, pick(s2, c => c.id === 'tn2'));
     const targets = (x: GameState): number[] => choices(x).filter(c => c.cmd.t === 'lesson' && c.cmd.skill === 'Cooking').map(c => (c.cmd as { target: number }).target);
-    expect(targets(s3)).toEqual([5, 4, 3, 2]); // every target from the trainer's level down to the next level (the trainer's level first)
+    expect(targets(s3)).toEqual([5]); // point 1472: the picker lists each Trainer at its top target (the target steps once it runs)
     expect(step(s3, { t: 'lesson', building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 6 }).events.some(e => e.t === 'error')).toBe(true);
     const lower = JSON.parse(JSON.stringify(s3)) as GameState;
     lower.roster.mercs[0]!.skills.Cooking!.level = 3; // BASE level only: attributes never count
-    expect(targets(lower)).toEqual([3, 2]);
+    expect(targets(lower)).toEqual([3]);
     lower.roster.mercs[0]!.skills.Cooking!.level = 1; // not above the student: nothing to teach
     expect(targets(lower)).toEqual([]);
   });
@@ -138,7 +135,8 @@ describe('D-0405: programs', () => {
     expect(s3.base.lessons.map(l => l.student)).toEqual([other.id]);
     const s4 = play(s3, pick(s3, c => c.id === 'tx1'));
     expect(s4.base.lessons).toEqual([]);
-    expect(trainersOf(s4).map(t => t.id)).toEqual([trainer.id]);
+    expect(trainersOf(s4)).toEqual([]); // point 1472: a Trainer is a lesson's
+    void trainer;
   });
 
   it('a student cannot be a trainer and a trainer cannot be a student; no teaching yourself', () => {
@@ -227,10 +225,8 @@ describe('D-0405: the week', () => {
     student.skills.Cooking!.level = 1;
     expect(lessonStatus(s, l).reason).toMatch(/skill capped at Lv 1/);
     student.level = 12; student.morale = 1e9;
-    s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
-    expect(lessonStatus(s, l).reason).toMatch(/Trainer missing/);
+    expect(lessonStatus(s, { ...l, trainer: 'm999' }).reason).toMatch(/left the company/);
     // a paused week: the student keeps its home Job, there is no lesson line, and the report says why
-    s.base.buildings[TRAINING]!.jobs[0]!.workers = [trainer.id];
     s.base.buildings['Work Yard']!.jobs[0]!.workers = [student.id];
     const done = week(s, [trainer.id]);
     expect(done.report!.work.some(w => w.note === 'lesson')).toBe(false);
@@ -260,8 +256,8 @@ describe('D-0405: the week', () => {
     const s0 = teach(s, student), s1 = play(s0, pick(s0, c => c.id === 'back'));
     expect(choices(s1).find(c => c.id === 'end')!.label).toMatch(/Lessons: 1 teaching/);
     const s2 = JSON.parse(JSON.stringify(s1)) as GameState;
-    s2.base.buildings[TRAINING]!.jobs[0]!.workers = [];
-    expect(choices(s2).find(c => c.id === 'end')!.label).toMatch(/1 paused \(.*Trainer missing/);
+    s2.base.lessons[0]!.trainer = 'm999';
+    expect(choices(s2).find(c => c.id === 'end')!.label).toMatch(/1 paused \(.*left the company/);
   });
 
   it('a unit that leaves (death, dismissal, sale) takes its programs with it', () => {
@@ -294,8 +290,8 @@ describe('D-0405: screens and saves', () => {
     expect(out).toContain(`${student.name}: Cooking Lv 1 → 5`);
     expect(out).toMatch(/XP a week · \d+ weeks? to Lv 5/);
     const gone = JSON.parse(JSON.stringify(s1)) as GameState;
-    gone.base.buildings[TRAINING]!.jobs[0]!.workers = [];
-    expect(renderScreen(gone, choices(gone))).toMatch(/PAUSED: Trainer missing/);
+    gone.base.lessons.push({ building: TRAINING, student: student.id, trainer: 'm999', skill: 'Cooking', target: 5 });
+    expect(renderScreen(gone, choices(gone))).toMatch(/PAUSED: the Trainer has left the company/);
   });
 
   it('the report line for a lesson names the skill, the trainer and the weeks left', () => {
@@ -386,9 +382,9 @@ describe('D-0405: a lesson and the home Job it idles', () => {
 
 
 describe('D-1103 point 1054: any merc may be the Training Ground\'s Trainer', () => {
-  it('a merc without Leadership takes the seat and teaches the skills it is better at', async () => {
+  it('a merc without Leadership teaches the skills it is better at (point 1472: from its own seat)', async () => {
     const { newGame, choices } = await import('../src/engine');
-    const { makeBuilding, applyBaseCommand, canWork } = await import('../src/engine/base');
+    const { makeBuilding, canWork } = await import('../src/engine/base');
     const { JOBS } = await import('../src/engine/data');
     const s = newGame({ seed: 3 }); s.phase = 'plan';
     s.base.buildings['Training Ground'] = makeBuilding('Training Ground');
@@ -397,86 +393,51 @@ describe('D-1103 point 1054: any merc may be the Training Ground\'s Trainer', ()
     t!.skills.Mining = { star: 2, level: 7, xp: 0 };
     st!.skills.Mining = { star: 2, level: 2, xp: 0 };
     expect(canWork(t!, JOBS['Training Ground']![0]!)).toBe(true);
-    const ev: { t: string }[] = [];
-    applyBaseCommand(s, { t: 'assign', building: 'Training Ground', job: 0, unit: t!.id }, ev as never);
-    expect(ev.some(e => e.t === 'error')).toBe(false);
     s.screen = { name: 'training', id: st!.id } as typeof s.screen;
-    expect(choices(s).some(c => c.cmd.t === 'lesson' && (c.cmd as { skill: string }).skill === 'Mining')).toBe(true);
+    expect(choices(s).some(c => c.cmd.t === 'lesson' && (c.cmd as { skill: string; trainer: string }).skill === 'Mining' && (c.cmd as { trainer: string }).trainer === t!.id)).toBe(true);
   });
 });
 
-// D-1103 point 1454 (the designer: "trainign pit trainer should remembe where they were before they were assigned there, and return once training done")
-describe('point 1454: a Trainer goes back to the Job seat it left', () => {
-  it('put in the Trainer place from a Job, it returns there when the lesson is done; a taken seat leaves it idle; a player move forgets it', () => {
+// D-1103 point 1472 (the designer: "mercs/captives/thralls going on training ground / training pit should follow how they go on quests, ie
+// greyed out in their original workplaces"): no Trainer seat; a lesson's units keep their seats, which idle while it runs
+describe('point 1472: training goes like a quest', () => {
+  it('the Trainer and the trainee keep their seats; both seats idle while the lesson runs; the building\'s work is its Trainer\'s', () => {
     const { s, trainer, student } = ground();
-    s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
-    const home = s.base.buildings['Work Yard']!, k = 0; // a start building
-    home.jobs[k]!.workers = [trainer.id];
-    const ev: GameEvent[] = [];
-    applyBaseCommand(s, { t: 'assign', building: TRAINING, job: 0, unit: trainer.id }, ev);
-    expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    expect(trainer.backTo).toEqual({ building: home.name, job: k });
-    expect(home.jobs[k]!.workers).not.toContain(trainer.id);
-    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 3 }];
-    student.skills.Cooking = { star: 4, level: 3, xp: 0 };
-    const lines = endFinishedLessons(s, [...s.base.lessons]);
-    expect(lines.some(l => l.startsWith(`${trainer.name} goes back to work`))).toBe(true);
-    expect(home.jobs[k]!.workers).toContain(trainer.id);
-    expect(trainer.backTo).toBeUndefined();
-    // again, its seat taken meanwhile: idle, and it says so
-    applyBaseCommand(s, { t: 'assign', building: TRAINING, job: 0, unit: trainer.id }, ev);
-    home.jobs[k]!.workers = Array.from({ length: 20 }, (_, i) => `x${i}`); // every seat taken
-    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 3 }];
-    expect(endFinishedLessons(s, [...s.base.lessons]).some(l => /is taken: idle now/.test(l))).toBe(true);
-    // a move by the player forgets the seat
-    applyBaseCommand(s, { t: 'assign', building: TRAINING, job: 0, unit: trainer.id }, ev);
-    applyBaseCommand(s, { t: 'unassign', unit: trainer.id }, ev);
-    expect(trainer.backTo).toBeUndefined();
-  });
-});
-
-// D-1103 point 1469 (the designer: "trainer sometimes bugged: x not in place. is often shown at end of screen after shuffling" / "putting
-// units into training grounds should "remember" their old place and return it when unassigned/ finished")
-describe('point 1469: a Trainer moved off its place ends its lesson; dragged in, it remembers its seat; unassigned, it goes back', () => {
-  const setUp = () => {
-    const g = ground();
-    g.s.base.buildings[TRAINING]!.jobs[0]!.workers = [];
-    const home = g.s.base.buildings['Work Yard']!;
-    home.jobs[0]!.workers = [g.trainer.id];
-    return { ...g, home };
-  };
-  it('a drag on the Job board from a Job to the Trainer place keeps the seat it left; unassigned, it goes back and its lesson ends', async () => {
-    const { boardOf, planDrop } = await import('../src/web/screens/jobdrag');
-    const { s, trainer, student, home } = setUp();
-    let b = boardOf(s, pick(s, c => c.id === 'jobs'));
-    const p = planDrop(b, trainer.id, { building: TRAINING, job: 0 });
-    expect(p?.ok).toBe(true);
-    for (const c of (p as { steps: Choice[] }).steps) b = play(b, c);
-    const tr = b.roster.mercs.find(m => m.id === trainer.id)!;
-    expect(tr.backTo).toEqual({ building: home.name, job: 0 });
-    b.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
-    const r = step(b, { t: 'unassign', unit: trainer.id });
-    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
-    expect(r.state.base.lessons).toEqual([]);
-    expect(r.state.base.buildings[home.name]!.jobs[0]!.workers).toContain(trainer.id);
-    expect(r.state.base.buildings[TRAINING]!.jobs[0]!.workers).not.toContain(trainer.id);
-    expect(r.events.map(e => ('text' in e ? e.text : '')).join(' ')).toMatch(/lesson ends.*goes back to work/);
-  });
-  it('a Trainer with a lesson moved to another Job: the lesson ends with the move, never left paused for a missing Trainer', () => {
-    const { s, trainer, student } = setUp();
-    s.base.buildings[TRAINING]!.jobs[0]!.workers = [trainer.id];
-    s.base.buildings['Work Yard']!.jobs[0]!.workers = [];
+    const wy = s.base.buildings['Work Yard']!;
+    wy.jobs[0]!.workers = [student.id, trainer.id];
     s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
-    const ev: GameEvent[] = [];
-    applyBaseCommand(s, { t: 'assign', building: 'Work Yard', job: 0, unit: trainer.id }, ev);
-    expect(ev.filter(e => e.t === 'error')).toEqual([]);
-    expect(s.base.lessons).toEqual([]);
-    expect(trainer.backTo).toBeUndefined();
+    const lines = runHomeWork(s, [], []);
+    expect(lines.some(l => l.building === 'Work Yard')).toBe(false); // both away from their seats this week
+    expect(lines.find(l => l.note === 'lesson')).toMatchObject({ unit: student.id, trainer: trainer.id });
+    expect(lines.filter(l => l.unit === trainer.id).map(l => l.building)).toEqual([TRAINING]);
+    expect(wy.jobs[0]!.workers).toEqual([student.id, trainer.id]); // nobody moved
+    // paused (the Trainer away): the seats work as usual
+    const away = runHomeWork(s, [trainer.id], []);
+    expect(away.some(l => l.building === 'Work Yard' && l.unit === student.id)).toBe(true);
+  });
+  it('nobody sits in a Trainer place; the lesson command takes any free Trainer from any screen and refuses a busy one', () => {
+    const { s, trainer, student, other } = ground();
+    expect(step(s, { t: 'assign', unit: trainer.id, building: TRAINING, job: 0 }).events.some(e => e.t === 'error')).toBe(true);
+    const r = step(s, { t: 'lesson', building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 4 });
+    expect(r.events.filter(e => e.t === 'error')).toEqual([]);
+    expect(r.state.base.lessons).toEqual([{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 4 }]);
+    // a trainee is never a Trainer elsewhere, and the Trainer cannot be a trainee meanwhile
+    r.state.base.buildings['Training Pit'] = makeBuilding('Training Pit');
+    expect(step(r.state, { t: 'lesson', building: TRAINING, student: trainer.id, trainer: other.id, skill: 'Cooking', target: 4 }).events.some(e => e.t === 'error')).toBe(true);
+    expect(step(r.state, { t: 'lesson', building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 9 }).events.some(e => e.t === 'error')).toBe(true); // past its own level
+  });
+  it('the places full, a new Trainer for the trainee takes the first one\'s place, and says so', () => {
+    const { s, trainer, student, other } = ground();
+    other.skills.Cooking = { star: 4, level: 4, xp: 0 };
+    s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
+    const r = step(s, { t: 'lesson', building: TRAINING, student: student.id, trainer: other.id, skill: 'Cooking', target: 4 });
+    expect(r.state.base.lessons.map(l => l.trainer)).toEqual([other.id]);
+    expect(r.events.map(e => ('text' in e ? e.text : '')).join(' ')).toMatch(new RegExp(`replaces ${trainer.name}'s lesson`));
   });
 });
 
-describe('D-1103 point 1110: a finished lesson ends; its Trainer and trainee go idle', () => {
-  it('at its goal the lesson leaves, the Trainer leaves its seat and the trainee its home Job; a running lesson stays', () => {
+describe('D-1103 point 1110: a finished lesson ends; point 1472: its Trainer and trainee are back at work in their seats', () => {
+  it('at its goal the lesson leaves and both keep their seats; a running lesson stays', () => {
     const { s, trainer, student } = ground();
     const home = Object.values(s.base.buildings).find(b => b.name !== TRAINING && b.jobs.length > 0)!;
     home.jobs[0]!.workers = [...home.jobs[0]!.workers.filter(w => w !== student.id), student.id];
@@ -486,15 +447,16 @@ describe('D-1103 point 1110: a finished lesson ends; its Trainer and trainee go 
     expect(s.base.lessons).toHaveLength(1);
     student.skills.Cooking = { star: 4, level: 3, xp: 0 };
     const lines = endFinishedLessons(s, before);
-    expect(lines[0]).toMatch(/Lesson done: .* reaches Cooking 3 .*both are idle now/);
+    expect(lines[0]).toMatch(/Lesson done: .* reaches Cooking 3 .*both are back at work next week/);
     expect(s.base.lessons).toEqual([]);
-    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) { expect(j.workers).not.toContain(trainer.id); expect(j.workers).not.toContain(student.id); }
+    expect(home.jobs[0]!.workers).toContain(student.id);
+    void trainer;
   });
   it('a Trainer below the target ends the lesson at its own level', () => {
     const { s, trainer, student } = ground();
     s.base.lessons = [{ building: TRAINING, student: student.id, trainer: trainer.id, skill: 'Cooking', target: 5 }];
     trainer.skills.Cooking = { star: 4, level: 4, xp: 0 }; student.skills.Cooking = { star: 4, level: 4, xp: 0 };
     expect(endFinishedLessons(s, [...s.base.lessons])).toHaveLength(1);
-    expect(s.base.buildings[TRAINING]!.jobs[0]!.workers).toEqual([]);
+    expect(s.base.lessons).toEqual([]);
   });
 });

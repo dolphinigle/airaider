@@ -91,7 +91,7 @@ describe('D-1244: make a thrall needs an Intimidation Trainer, at any level', ()
     expect(convertOf(one.s, one.c, 'thrall').id).toBe(`pp${idNum(one.c.id)}t${idNum(one.t.id)}th`);
     const none = pit(2, 0);
     expect(convertForecast(none.s, none.c, none.t, 'thrall').refused).toMatch(/holds no Intimidation \(making a thrall needs it, at any level\)/);
-    expect(choices(none.s).some(x => x.cmd.t === 'lesson' && x.cmd.convert === 'thrall')).toBe(false);
+    expect(choices(none.s).some(x => x.cmd.t === 'lesson' && x.cmd.convert === 'thrall' && x.cmd.trainer === none.t.id)).toBe(false); // point 1472: another merc may make one
     expect(choices(none.s).some(x => x.cmd.t === 'lesson' && x.cmd.convert === 'merc')).toBe(true);
     const r = step(none.s, { t: 'lesson', building: PIT, student: none.c.id, trainer: none.t.id, skill: 'Intimidation', target: 0, convert: 'thrall' });
     expect(r.events.some(e => e.t === 'error')).toBe(true);
@@ -288,7 +288,7 @@ describe('D-1103 point 1428: the Pit\'s toggles are not charged on a one-week ma
   it('make a thrall: no toggle work charged (no rope drawn); winning over: charged', async () => {
     const { toggleWork } = await import('../src/engine/base/wp');
     let { s, c } = pit(2, 6);
-    expect(toggleWork(s, PIT)).toBeGreaterThan(0); // a Trainer with no student yet: charged as before
+    expect(toggleWork(s, PIT)).toBe(0); // D-1103 point 1472: nobody teaching, nobody at work (no Trainer seat)
     const thr = play(s, convertOf(s, c, 'thrall'));
     expect(toggleWork(thr, PIT)).toBe(0);
     const win = play(s, convertOf(s, c, 'merc'));

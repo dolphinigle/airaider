@@ -26,9 +26,10 @@ describe('toggles take goods only from a staffed room (point 952)', () => {
   });
   it('a Trainer room with its Trainer at work draws them, and none while the Trainer is away', () => {
     const s = withInn(), m = s.roster.mercs[0]!;
-    s.base.buildings[B]!.jobs[0]!.slots = Math.max(1, s.base.buildings[B]!.jobs[0]!.slots);
-    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(u => u !== m.id);
-    s.base.buildings[B]!.jobs[0]!.workers = [m.id];
+    // D-1103 point 1472: its Trainer teaches a lesson (no Trainer seat)
+    const st = s.roster.mercs[1]!;
+    m.skills.Cooking = { star: 4, level: 6, xp: 0 }; st.skills.Cooking = { star: 4, level: 1, xp: 0 }; st.level = 12; st.morale = 1e9; st.moraleLevel = 12;
+    s.base.lessons = [{ building: B, student: st.id, trainer: m.id, skill: 'Cooking', target: 6 }];
     expect(drawn(structuredClone(s))).toBeGreaterThan(0);
     expect(drawn(structuredClone(s), [m.id])).toBe(0);
   });

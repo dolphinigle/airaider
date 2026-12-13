@@ -26,7 +26,7 @@ import type { ScreenProps } from './props';
 import './housing.css';
 import { SkillIcon } from '../SkillIcon';
 import { TraitArt } from '../TraitArt';
-import { LessonBench } from './Training';
+import { LessonBench, TrainButton } from './Training';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const QUARTERS = 'Prison';
@@ -65,7 +65,7 @@ function ConvertButtons({ s, cs, send, c }: Cs & { c: Merc }) {
   return <>{btn('thrall')}{btn('merc')}</>;
 }
 
-function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
+function CaptiveCard({ s, cs, send, act, c }: Cs & { act: ScreenProps['act']; c: Merc }) {
   const sell = findChoice(cs, 'sell', x => x.id === c.id), note = captiveConvertNote(s, c);
   const open = cs.find(x => x.cmd.t === 'open' && x.cmd.screen === 'merc' && x.cmd.id === c.id);
   const skills = ALL_SKILLS.filter(k => c.skills[k]).sort((a, b) => c.skills[b]!.star - c.skills[a]!.star || c.skills[b]!.level - c.skills[a]!.level);
@@ -86,6 +86,7 @@ function CaptiveCard({ s, cs, send, c }: Cs & { c: Merc }) {
           : <>
             <p className={note ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {note || captiveConvertHint(s, c)}</p>
             <span className="pn-acts">
+              <TrainButton s={s} act={act} m={c} />{/* D-1103 point 1472: each skill with its best Trainer and weeks, one tap */}
               <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label}>🪙{sale} Sell</ChoiceBtn>
               {!note && <ConvertButtons s={s} cs={cs} send={send} c={c} />}
             </span>
@@ -133,7 +134,7 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
       {pit && <LessonBench s={s} cs={cs} send={send} act={act} building={PIT} />}
       {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
       {ro.pens.length
-        ? <div className="pn-grid">{ro.pens.map(c => <CaptiveCard key={c.id} s={s} cs={cs} send={send} c={c} />)}</div>
+        ? <div className="pn-grid">{ro.pens.map(c => <CaptiveCard key={c.id} s={s} cs={cs} send={send} act={act} c={c} />)}</div>
         : <p className="note pn-empty">⛓ No captives yet: keep one on Unknowns</p>}
       {back.length > 0 && <div className="row" data-testid="to-pens"><span className="note">↩ Back to the pens (free, keeps its skills, traits and Obedience):</span>
         {back.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>↩ {s.roster.thralls.find(t => t.id === (c.cmd as { unit: string }).unit)?.name ?? '?'}</ChoiceBtn>)}</div>}

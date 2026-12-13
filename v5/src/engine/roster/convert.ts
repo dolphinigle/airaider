@@ -20,7 +20,7 @@ import { P } from '../params';
 import type { Choice, Convert, GameEvent, GameState, Lesson, Merc, WorkLine } from '../types';
 import { err, findUnit, idNum, round1, tally } from '../util';
 import { starText, thrallRequest } from '../text';
-import { dropLessons, evictUnit, freeCells, freeRooms, houseUnit, lessonsOf, manpowerWarn, trainerOutput, trainersOf } from '../base';
+import { awayNow, dropLessons, evictUnit, freeCells, freeRooms, houseUnit, lessonsOf, manpowerWarn, trainerCandidates, trainerOutput } from '../base';
 import { baseLevel, convertSkill, maxHp, topLevel, unitStar } from './index';
 import { PIT, findCaptive, freePens } from './captives';
 import { dispositionOf } from './archetypes';
@@ -88,8 +88,9 @@ export const convertLesson = (s: GameState, id: string): Lesson | undefined => l
  * Leadership work (the fewest weeks; point 1060). Ties by id.
  */
 export function convertTrainer(s: GameState, to: Convert = 'thrall', exclude?: string): Merc | undefined {
-  const score = (t: Merc): number => (to === 'thrall' ? baseLevel(t, 'Intimidation') : trainerOutput(s, t, 'Leadership', PIT));
-  return trainersOf(s, PIT).filter(t => t.id !== exclude && !t.thrall && convertSkill(t, to)).sort((a, b) => score(b) - score(a) || a.id.localeCompare(b.id))[0];
+  // D-1103 point 1472: any free merc teaches from its own seat (trainerCandidates), one at home before one away
+  const score = (t: Merc): number => (to === 'thrall' ? baseLevel(t, 'Intimidation') : trainerOutput(s, t, 'Leadership', PIT)), away = new Set(awayNow(s));
+  return trainerCandidates(s, PIT, exclude).filter(t => !t.thrall && convertSkill(t, to)).sort((a, b) => Number(away.has(a.id)) - Number(away.has(b.id)) || score(b) - score(a) || a.id.localeCompare(b.id))[0];
 }
 
 /** A conversion's progress in words: "2 of 4 weeks" (weeks worked, and the total at this week's pace); full: "done, waiting for a free cell". */

@@ -91,9 +91,7 @@ describe('the trainer output is workerWp (review fix 2)', () => {
     const s = rich();
     s.gold = 1e6;
     s.base.buildings[TRAINING] = makeBuilding(TRAINING);
-    const c = assigns(s, TRAINING)[0];
-    if (c) run(s, c.cmd as BaseCommand);
-    const m = s.roster.mercs.find(x => s.base.buildings[TRAINING]!.jobs[0]!.workers.includes(x.id))!;
+    const m = s.roster.mercs[0]!; // D-1103 point 1472: any merc teaches from its own seat (no Trainer seat to assign)
     expect(m).toBeDefined();
     expect(trainerOutput(s, m, 'Leadership')).toBe(workerWp(s, m, TRAINING, 0, 'Leadership'));
     s.base.buildings[TRAINING]!.eff = 0.5;

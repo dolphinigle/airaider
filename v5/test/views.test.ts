@@ -374,7 +374,7 @@ describe('week/views: an assign before it is pressed', () => {
     for (const j of s.base.buildings.Library!.jobs) j.workers = [];
     const m0 = s.roster.mercs[0]!;
     for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(w => w !== m0.id); // m0 holds no Job before the assign
-    for (const j of [JOBS.Library![0]!, JOBS['Training Ground']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
+    for (const j of [JOBS.Library![0]!, JOBS['Work Yard']![0]!]) if (j.skill && !canWork(m0, j)) m0.skills[j.skill as keyof typeof m0.skills] = { star: 3, level: 3, xp: 0 };
     const unit = m0.id, before = JSON.stringify(s);
     const gain = assignEffect(s, unit, 'Library', 0);
     expect(JSON.stringify(s)).toBe(before); // a read: the state is not changed
@@ -385,13 +385,13 @@ describe('week/views: an assign before it is pressed', () => {
     expect(gain.after).toBe(prestigeBar(s1).projected); // the top bar's ghost after the press
     expect(gain.prestige).toBe(gain.after - gain.held);
     expect(gain.prestige).toBeGreaterThan(0);
-    const loss = assignEffect(s1, unit, 'Training Ground', 0);
+    const loss = assignEffect(s1, unit, 'Work Yard', 0);
     expect(loss.leaves).toBe('Library');
     expect(loss.held).toBe(gain.after);
     expect(loss.prestige).toBeLessThan(0);
     // a refused assign (a unit that cannot work the Job) moves nobody
-    const no = [...s.roster.mercs, ...s.roster.thralls].find(m => !canWork(m, JOBS['Training Ground']![0]!));
-    if (no) expect(assignEffect(s, no.id, 'Training Ground', 0)).toEqual({ leaves: null, held: gain.held, after: gain.held, prestige: 0 });
+    const no = [...s.roster.mercs, ...s.roster.thralls].find(m => !canWork(m, JOBS['Work Yard']![0]!));
+    if (no) expect(assignEffect(s, no.id, 'Work Yard', 0)).toEqual({ leaves: null, held: gain.held, after: gain.held, prestige: 0 });
     // a unit with no Job leaves nothing
     const idle = s.roster.mercs.find(m => !Object.values(s.base.buildings).some(b => b.jobs.some(j => j.workers.includes(m.id))));
     if (idle) expect(assignEffect(s, idle.id, 'Training Ground', 0).leaves).toBeNull();
