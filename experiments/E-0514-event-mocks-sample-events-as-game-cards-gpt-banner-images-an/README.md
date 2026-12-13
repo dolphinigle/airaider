@@ -5,7 +5,7 @@ date: 2026-12-13
 status: done
 type: lab
 question: What do D-1261/D-1262 events look like as the player meets them (art, stars, why, effect, flavor), and can a cheap GPT banner carry a world event?
-verdict: Sixteen sample events across 1-5 stars mocked as game cards on the events artifact's tab 4; eight GPT banners at medium cost $0.146 in all ($0.016 each), seven kept on the first draw and one re-rolled; unit and life events reuse the moment scene's sprites in their room. For the designer's review.
+verdict: Sixteen sample events mocked as game cards (tab 4); round 2 (tab 5) puts unit and life events' sprites on a GPT picture of their place, and shows two world events in male, female and mixed versions; 25 medium calls, $0.408 of the $0.50 cap. For the designer's review.
 decisions: [D-1261, D-1262]
 commit:
 ---
@@ -54,8 +54,35 @@ The designer, 2026-12-13: "for events pls create mocks / samples of what the que
 
 The D-1261/D-1262 events read as game cards: the stars, why chips, effect chips and one flavor line carry an event at a glance. The moment scene's sprites in a room make the unit events feel like they happen at the fort. A GPT banner at medium costs $0.016 with a style reference, so a picture per world event is cheap: about $1.60 per 100 events direct, half that on Batch. For the designer: the look, the voice, and whether the 1★ Morale-only events earn a card each.
 
+## Round 2: a picture with the cast on it, and three versions
+
+The designer, on tab 4 (D-1103 point 1476): "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations. the ones that have custom iamges are great. the ones without are kinda meh. can you maybe combine them, e.g., have an image then the sprites on top or something? try mocking it". The three-version rule is in design/event-design.md's Presentation. Claude's reading: the engine shows the version that fits the units the event touches.
+
+**Setup.**
+- `gen.mjs bg-<place>`: each of the 8 unit and life events gets a people-free backdrop of its place and moment. The STAGE line asks for an empty floor across the bottom quarter, a stage-set view, and a scale where a standing adult is about half the picture. The event's props are at the back: the stew pot, the knocked-over candle, the crate of bent nails, the red potion, the one candle, the wedding garlands.
+- `gen.mjs snowball-m|snowball-f|feast-m|feast-f`: men-only and women-only versions of two of round 1's mixed banners.
+- Tab 5 ("5 · Picture with the cast", the page's new start) renders the same cards from tab 4's data (`EV2` in `mocks.js`). Each card shows the picture at 3:2 with the sprites standing at 15% from the bottom, 58% of its height, plus a soft contact shadow. Each scene's positions are chosen to keep the key prop clear.
+- `build.py` assembles the page.
+- `haiku-bg.sh` asks one Haiku read per backdrop: people, floor line, an empty bottom quarter, and a clear centre.
+
+**Result.**
+- **Spend:** 16 calls, $0.262 this round (8 backdrops, 4 versions, 4 re-rolls). **$0.408 in all**, 25 calls, under the $0.50 cap. Every call cost $0.016 and took 13 to 20 s.
+- **Backdrops:**
+  - 6 of 8 were keep on the first draw. Every one has no people and an empty bottom-quarter floor; its top edge sits at 0.58 to 0.66 of the height.
+  - Re-rolled: the shrine (a big hall, and its fallen candle read as a scroll) and the library (its table sat in the centre). The second shrine is still a wide hall.
+- **Versions:**
+  - feast-m and feast-f were keep. Haiku was least sure of gender for feast-m's catfolk and elf.
+  - snowball-m v1 was a re-roll: its cat-eared man read as a teen. v2 asks for "a tall, broad-shouldered grown man … with stubble", and Haiku had no childlike flag on it. It did ask for a re-roll because the wolf-headed man has "no clear male read"; that is the game's kemono man, so I kept it.
+  - snowball-f v1: Haiku called the cat- and wolf-eared women "furry girls". That is a misread: the rule bans furry girls, and ears on a human woman are allowed. Its orc woman read ambiguous, so v2 asks for "long hair and a clearly feminine figure"; v2 was keep. On the small side-by-side row, Haiku still took that orc woman for the men-only orc.
+- **Sprites on the pictures (Haiku screenshot reads):**
+  - The first pass had every foot on the painted floor and every name tag whole.
+  - It found Grell (wolfkin, smithy) too big for the room, Mio standing on the laundry's red chest, and Aldric hiding the library desk. After moving those three and adding a contact shadow, all 8 read as the right size, feet on the floor with a shadow, tags whole, and none hides the key prop.
+  - "Looks pasted on" scores 6-7 of 10 throughout: flat-lit sprites with hard outlines over soft painted light.
+
+**Verdict.** The combination reads better than a bare room: the event's own props tell the moment, and the cast still plays its scene. A backdrop is $0.016, so three variations a place is cheap. What's left is the sprites' lighting: a per-scene tint or rim light, and the scale read from the unit's height as the game's Sprite does. Those are engine work for the build.
+
 ## Next
 
-- The designer's review of tab 4.
+- The designer's review of tabs 4 and 5.
 - The faction war's value waits on a WP price for favour (row 24).
 - Small props, like the cough bottle, need to be big in the prompt to read at card size.

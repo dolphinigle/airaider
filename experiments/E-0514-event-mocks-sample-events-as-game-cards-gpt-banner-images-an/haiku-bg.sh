@@ -1,0 +1,5 @@
+#!/bin/bash
+# E-0514 round 2: one Haiku read a backdrop (D-1251). Usage: haiku-bg.sh <id> "<what it should show>"
+f=$(pwd)/raw/$1.jpg
+claude -p --model haiku --allowedTools "Read" -- "Read the image $f. It is a backdrop for a game scene; game character sprites will be pasted standing on its floor. It should show: $2
+Answer in JSON only: {\"shows\": \"one sentence\", \"matches\": true/false, \"people_or_animals\": \"none or what\", \"text_or_letters\": true/false, \"floor_top_y\": \"where the open floor begins, as a fraction of the height from the top (e.g. 0.72)\", \"bottom_quarter_empty_floor\": true/false (is the bottom quarter a flat open floor with nothing standing on it), \"objects_in_bottom_quarter\": \"none or what\", \"centre_clear_for_two_figures\": true/false (could two standing people about half the picture tall stand in the middle without covering the key prop), \"verdict\": \"keep\" or \"reroll\", \"why\": \"short\"}" < /dev/null 2>/dev/null | grep -v '^Permission\|^Warning' | tr -d '\140' | sed '/^json$/d'

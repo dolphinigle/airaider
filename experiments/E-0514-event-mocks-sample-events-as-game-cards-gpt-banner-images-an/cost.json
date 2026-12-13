@@ -169,5 +169,309 @@
   },
   "cost": 0.01621,
   "secs": 16
+ },
+ {
+  "at": "2026-12-13T08:36:02.008Z",
+  "tag": "bg-kitchen",
+  "usage": {
+   "input_tokens": 881,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 305
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1224
+  },
+  "cost": 0.01642,
+  "secs": 15
+ },
+ {
+  "at": "2026-12-13T08:36:18.245Z",
+  "tag": "bg-workyard",
+  "usage": {
+   "input_tokens": 881,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 305
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1224
+  },
+  "cost": 0.01642,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T08:36:33.509Z",
+  "tag": "bg-shrine",
+  "usage": {
+   "input_tokens": 875,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 299
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1218
+  },
+  "cost": 0.01639,
+  "secs": 15
+ },
+ {
+  "at": "2026-12-13T08:36:49.124Z",
+  "tag": "bg-laundry",
+  "usage": {
+   "input_tokens": 873,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 297
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1216
+  },
+  "cost": 0.01638,
+  "secs": 15
+ },
+ {
+  "at": "2026-12-13T08:37:07.069Z",
+  "tag": "bg-smithy",
+  "usage": {
+   "input_tokens": 884,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 308
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1227
+  },
+  "cost": 0.01644,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:37:25.110Z",
+  "tag": "bg-apothecary",
+  "usage": {
+   "input_tokens": 882,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 306
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1225
+  },
+  "cost": 0.01643,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:37:41.475Z",
+  "tag": "bg-library",
+  "usage": {
+   "input_tokens": 876,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 300
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1219
+  },
+  "cost": 0.0164,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T08:37:59.106Z",
+  "tag": "bg-wedding",
+  "usage": {
+   "input_tokens": 890,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 314
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1233
+  },
+  "cost": 0.01647,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:38:20.588Z",
+  "tag": "snowball-m",
+  "usage": {
+   "input_tokens": 866,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 290
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1209
+  },
+  "cost": 0.01635,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T08:38:38.459Z",
+  "tag": "snowball-f",
+  "usage": {
+   "input_tokens": 866,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 290
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1209
+  },
+  "cost": 0.01635,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:38:57.743Z",
+  "tag": "feast-m",
+  "usage": {
+   "input_tokens": 854,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 278
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1197
+  },
+  "cost": 0.01629,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T08:39:18.255Z",
+  "tag": "feast-f",
+  "usage": {
+   "input_tokens": 853,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 277
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1196
+  },
+  "cost": 0.01628,
+  "secs": 20
+ },
+ {
+  "at": "2026-12-13T08:39:41.752Z",
+  "tag": "bg-shrine",
+  "usage": {
+   "input_tokens": 918,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 342
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1261
+  },
+  "cost": 0.01661,
+  "secs": 13
+ },
+ {
+  "at": "2026-12-13T08:39:56.664Z",
+  "tag": "bg-library",
+  "usage": {
+   "input_tokens": 894,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 318
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1237
+  },
+  "cost": 0.01649,
+  "secs": 15
+ },
+ {
+  "at": "2026-12-13T08:40:43.501Z",
+  "tag": "snowball-m",
+  "usage": {
+   "input_tokens": 893,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 317
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1236
+  },
+  "cost": 0.01648,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:41:01.177Z",
+  "tag": "snowball-f",
+  "usage": {
+   "input_tokens": 874,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 298
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1217
+  },
+  "cost": 0.01639,
+  "secs": 17
  }
 ]

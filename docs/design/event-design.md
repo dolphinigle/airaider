@@ -235,3 +235,8 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 - **Economy, quest, calendar, faction and company-mood events** show the planned GPT image per event (its banner card).
 - **Unit events, and life events like a wedding,** show the cast as sprites on location. That is the existing MomentScene (web/MomentScene.tsx: one or two sprites in the building's room backdrop, bubbles, poses, a pose on the result), as the week's story scene does (point 1466). A group event draws up to the scene's limit and names the rest.
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
+- **Three versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."):
+  - a picture with people in it is drawn three times: **male only, female only and mixed genders**;
+  - a picture with no people in it gets **three plain variations** instead;
+  - **Claude's reading:** the engine shows the version that fits the units the event touches (all men, all women, or mixed; for a company-wide event, the company's own mix), and picks among the three plain variations by hash.
+- **The combined look, being mocked** (the designer: "the ones that have custom iamges are great. the ones without are kinda meh. can you maybe combine them, e.g., have an image then the sprites on top or something? try mocking it"): a unit or life event gets its own GPT picture of the place and moment as the backdrop, and the cast's sprites stand on its floor with their bubbles. Mock: E-0514, tab 5 of the events artifact.

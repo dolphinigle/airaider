@@ -22,7 +22,7 @@ const EV=[
 const BANDS=[3,6,12,25,50];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const stars=n=>n?'★'.repeat(n):'★ ?';
-const back=r=>r==='outdoors'?"url(a/entrance.webp), url(a/pano-spring.webp)":`url(a/room-${r}.webp)`;
+const back=(r,bg)=>bg?`url(img/${bg}.jpg)`:r==='outdoors'?"url(a/entrance.webp), url(a/pano-spring.webp)":`url(a/room-${r}.webp)`;
 const val=e=>{
   if(e.wp===null)return `<b>Value: to price.</b> ${esc(e.how)}. Its star waits on that.`;
   const pc=Math.abs(e.wp)/C*100;
@@ -33,11 +33,16 @@ const says=e=>e.say?`<div class="says"><img src="a/${e.say[0]}-face-${e.say[3]?'
 const inner=e=>`<div class="top"><span class="stars" aria-label="${e.st||'unpriced'} stars">${stars(e.st)}</span><span class="side">${e.good?'Good':'Bad'}</span><span class="kind">${esc(e.kind)}</span></div>
 <h3>${esc(e.t)}</h3><div class="row"><span class="lbl">Why</span>${chips(e.why)}</div><p class="flav">“${esc(e.line)}”</p>${says(e)}
 <div class="row"><span class="lbl">Effect</span>${chips(e.fx,e.good?'p':'n')}</div>${e.fc?`<p class="fc">${esc(e.fc)}</p>`:''}`;
-const art=e=>e.img?`<img src="img/${e.img}.jpg" alt="${esc(e.t)}" loading="lazy">`:`<button type="button" class="scene" data-id="${e.id}" style="background-image:${back(e.room)}" aria-label="Play the scene again">${e.u.map((u,i)=>`<span class="u${u[3]?' flip':''}${u[6]?' th':''}" style="left:${u[2]}%"><img class="fig" alt="${esc(u[1])}" src="a/${u[0]}-${u[5]}.webp"><span class="nm">${esc(u[1])}</span></span>`).join('')}</button>`;
+const art=e=>e.img?`<img src="img/${e.img}.jpg" alt="${esc(e.t)}" loading="lazy">`:`<button type="button" class="scene${e.bg?' pic':''}" data-id="${e.id}" style="background-image:${back(e.room,e.bg)}" aria-label="Play the scene again">${e.u.map((u,i)=>`<span class="u${u[3]?' flip':''}${u[6]?' th':''}" style="left:${u[2]}%${u[7]?`;height:${u[7]}%`:''}"><span class="sh"></span><img class="fig" alt="${esc(u[1])}" src="a/${u[0]}-${u[5]}.webp"><span class="nm">${esc(u[1])}</span></span>`).join('')}</button>`;
 const hero=EV.find(e=>e.id==='healer');
 document.getElementById('hero').innerHTML=`<div class="art"><img src="img/healer.jpg" alt="${esc(hero.t)}"></div><div class="body good"><div class="wk">Week 23 · This week's event</div>${inner(hero)}<button type="button" class="ok">Good news</button></div>`;
 const grid=document.getElementById('cards');
 grid.innerHTML=EV.map(e=>`<article class="ev ${e.good?'good':'bad'}" data-k="${e.k}" data-g="${e.good?'good':'bad'}"><div class="art">${art(e)}</div><div class="body">${inner(e)}</div><footer class="val">${val(e)} <i>${e.img?'GPT picture':'Sprites on location'}.</i></footer></article>`).join('');
+const card=e=>`<article class="ev c ${e.good?'good':'bad'}"><div class="art">${art(e)}</div><div class="body">${inner(e)}</div><footer class="val">${val(e)} <i>A GPT picture of the place, the cast's sprites on its floor.</i></footer></article>`;
+// tab 5 (D-1103 point 1476): the unit and life events on their own GPT picture of the place, the sprites standing on its floor
+const POS={kitchen:['bg-kitchen',[24]],brothers:['bg-workyard',[24,76]],faiths:['bg-shrine',[36,64]],comfort:['bg-laundry',[31,74]],nails:['bg-smithy',[72],50],brew:['bg-apothecary',[66]],lessons:['bg-library',[57,80]],wedding:['bg-wedding',[24,76]]};
+const EV2=EV.filter(e=>POS[e.id]).map(e=>({...e,id:e.id+'2',bg:POS[e.id][0],u:e.u.map((u,i)=>{const v=[...u];v[2]=POS[e.id][1][i];if(POS[e.id][2])v[7]=POS[e.id][2];return v})}));
+const grid2=document.getElementById('cards2');grid2.innerHTML=EV2.map(card).join('');
 for(const b of document.querySelectorAll('.filt button'))b.addEventListener('click',()=>{
   const f=b.dataset.f;for(const x of document.querySelectorAll('.filt button'))x.classList.toggle('on',x===b);
   for(const c of grid.children)c.hidden=!(f==='all'||c.dataset.k===f||c.dataset.g===f);
@@ -45,8 +50,8 @@ for(const b of document.querySelectorAll('.filt button'))b.addEventListener('cli
 // the moment scene: each unit loops its two frames; a bubble rises over each in turn; then the end pose (a good event cheers, a bad one stands serious)
 const reduced=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const MARK={good:['!','♪'],bad:['!?','!!']};
-for(const sc of grid.querySelectorAll('.scene')){
-  const e=EV.find(x=>x.id===sc.dataset.id),us=[...sc.querySelectorAll('.u')];let step=0,tick=0,timer=0,loopT=0;
+for(const sc of [...grid.querySelectorAll('.scene'),...grid2.querySelectorAll('.scene')]){
+  const e=[...EV,...EV2].find(x=>x.id===sc.dataset.id),us=[...sc.querySelectorAll('.u')];let step=0,tick=0,timer=0,loopT=0;
   for(const u of e.u)for(const p of [u[4],u[5],u[5]+'-b'])new Image().src=`a/${u[0]}-${p}.webp`;
   const draw=()=>{const end=step>e.u.length;us.forEach((el,i)=>{const u=e.u[i],img=el.querySelector('.fig');
     img.src=`a/${u[0]}-${end?u[4]:u[5]+(tick%2?'-b':'')}.webp`;

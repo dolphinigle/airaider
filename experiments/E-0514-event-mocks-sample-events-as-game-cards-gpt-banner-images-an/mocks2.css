@@ -1,0 +1,9 @@
+#s-mocks2{--pa:#f4efe4;--pi:#23201b;--pm:#645d52;--ok:#2e764d;--oks:#e1f0e6;--bad:#a3332b;--bads:#f6dcd8;--gl:#e8c25a;--edge:#8c8170;--hair:#d8d2c6}
+.ev.c .art{aspect-ratio:3/2}
+.scene.pic .u{bottom:15%;height:58%}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.three figure{margin:0;background:#f4efe4;border:2px solid #5b4a33;border-radius:10px;overflow:hidden}
+.three img{display:block;width:100%;aspect-ratio:3/2;object-fit:cover}
+.three figcaption{padding:6px 12px;color:#23201b;font-weight:700;font-size:15px}
+.ver{margin:18px 0 26px}.ver h3{margin:0 0 2px;font:700 24px/1.1 'Spectral SC',Georgia,serif;color:var(--gold)}
+.u .sh{position:absolute;bottom:-2.5%;left:0;height:7%;aspect-ratio:5/1;transform:translateX(-50%);background:radial-gradient(closest-side,#000a,#0000);pointer-events:none}
