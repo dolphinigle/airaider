@@ -126,31 +126,19 @@ describe('D-1103 point 1464: the talk knows the unit\'s bio', () => {
     expect(promptFor(req(g.s)!).user).not.toContain('Who you are');
   });
 
-  // D-1103 point 1475 (the designer: "it doesnt always the other character replying, can also just the other character doing actions, etc.
-  // and can be longer, eg longer replies, or some narration"): each reply's shape is dealt by hash, and the prompt asks for that shape
-  it('deals a reply shape by hash (words, a longer answer, a deed alone, a deed then words, a narrated moment) and asks for it', () => {
-    let { s, id } = game();
-    const seen = new Set<string>();
-    for (let i = 0; i < 40; i++) {
-      s = go(s, { t: 'chat', unit: id, text: `line ${i}` });
-      const r = req(s)!;
-      expect(r.shape).toBeDefined();
-      seen.add(r.shape!);
-      s = go(s, { t: 'aiText', id: r.id, out: { text: 'Aye.', face: 'neutral' } });
-    }
-    expect([...seen].sort()).toEqual(['act', 'actSay', 'long', 'say', 'scene']);
-    const base = req(go(game().s, { t: 'chat', unit: game().id, text: 'Hello.' }))!;
-    const ask = (shape: string) => promptFor({ ...base, shape } as typeof base).user;
-    expect(ask('act')).toMatch(/no words this time, only a deed between asterisks/);
-    expect(ask('long')).toMatch(/four to six sentences/);
-    expect(ask('scene')).toMatch(/narration between asterisks/);
-    expect(ask('actSay')).toMatch(/first a deed between asterisks/);
-    expect(ask('say')).toMatch(/one to three short sentences/);
-    // a longer reply is kept (P.ai.chatReplyChars)
+  // D-1103 point 1475 (the designer: "the shape should be up to the ai they should look at the previous context and just decide. it can be
+  // paragraph or one line, up to them"): the prompt offers every shape and leaves the choice to the model; a long reply is kept
+  it('leaves the reply\'s shape to the model (a line, a paragraph, a deed alone, narration) and keeps a long reply', () => {
+    const { s, id } = game();
+    const t0 = go(s, { t: 'chat', unit: id, text: 'Tell me.' }), r = req(t0)!;
+    expect(r).not.toHaveProperty('shape');
+    const p = promptFor(r).user;
+    expect(p).toMatch(/Its shape is \S+'s to choose/);
+    expect(p).toMatch(/one line, a few sentences, or a whole paragraph/);
+    expect(p).toMatch(/only a deed between asterisks with no words/);
+    expect(p).toMatch(/a short narration between asterisks/);
     const long = 'I walked the salt road for nine winters. '.repeat(12).trim();
-    let t = go(game().s, { t: 'chat', unit: game().id, text: 'Tell me.' });
-    const r = req(t)!;
-    t = go(t, { t: 'aiText', id: r.id, out: { text: long, face: 'neutral' } });
-    expect(t.roster.mercs.find(x => x.id === r.ref)!.chat!.lines.at(-1)!.text).toBe(long);
+    const t1 = go(t0, { t: 'aiText', id: r.id, out: { text: long, face: 'neutral' } });
+    expect(t1.roster.mercs.find(x => x.id === id)!.chat!.lines.at(-1)!.text).toBe(long);
   });
 });

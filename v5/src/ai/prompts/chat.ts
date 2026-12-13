@@ -14,20 +14,15 @@ const first = (name: string): string => name.split(' ')[0]!;
 
 /**
  * D-1103 point 1475 (the designer: "pls make "talk with xxx" so its more flexible, it doesnt always the other character replying, can also
- * just the other character doing actions, etc. and can be longer, eg longer replies, or some narration"): the reply's dealt shape (the
- * engine's hash, P.ai.chatShapes) in words. Deeds and narration go between asterisks (the chat shows them in italics). A ruled thrall manner
- * keeps its way of speaking in every shape. No shape (an old request): plain words, now and then a deed.
+ * just the other character doing actions, etc. and can be longer, eg longer replies, or some narration"; then: "reply should NOT get a random
+ * shape. the shape should be up to the ai they should look at the previous context and just decide. it can be paragraph or one line, up to
+ * them"): the reply's shape is the model's own choice, read from the talk. Deeds and narration go between asterisks (italics in the chat).
+ * A ruled thrall manner keeps its way of speaking whatever the shape.
  */
 function what(r: ChatReq, me: string, lead: string): string {
   const after = r.goOn ? (r.lines.length ? 'next, going on from the talk' : 'to start the talk') : `back to ${lead}'s last ${/^\*[^*]+\*$/.test(r.lines.at(-1)?.text ?? '') ? 'deed' : 'words'}`;
   const voice = r.manner ? `only in the way ${me} speaks, as said above` : `in ${me}'s own voice`;
-  switch (r.shape) {
-    case 'long': return `what ${me} says ${after}: a longer answer this time, four to six sentences of spoken words ${voice}. ${me} tells something, explains, or follows a thought of their own. It may hold one action between asterisks.`;
-    case 'act': return `what ${me} does ${after}: no words this time, only a deed between asterisks, one or two sentences (a look, a gesture, something ${me} does with their hands or the things nearby).`;
-    case 'actSay': return `what ${me} does and says ${after}: first a deed between asterisks, one sentence, then a few spoken words ${voice}.`;
-    case 'scene': return `the moment ${r.goOn ? after : after.replace(/^back to/, 'after')}, told as a story: first two or three sentences of narration between asterisks (what ${me} does, what happens around the two of them, the place), then one or two sentences ${me} says ${voice}.`;
-    default: return `what ${me} says ${after}: one to three short sentences of spoken words ${voice}. Now and then, not every time, it holds one small action between asterisks: a gesture, or something ${me} does.`;
-  }
+  return `what ${me} says or does ${after}, spoken words ${voice}. Its shape is ${me}'s to choose, as the talk and the moment call for it: one line, a few sentences, or a whole paragraph; or only a deed between asterisks with no words; or a short narration between asterisks (what ${me} does, what happens around the two of them) before or between the words.`;
 }
 
 export function chatPrompt(r: ChatReq): AiPrompt {
