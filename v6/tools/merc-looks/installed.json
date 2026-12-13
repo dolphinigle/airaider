@@ -670,6 +670,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/bow-4"
   },
+  "catkin-woman/bow-5": {
+    "base": "img/units/shared/catkin-woman/bow-5",
+    "canvas": "v3",
+    "cm": 162,
+    "drawnCm": 150.38784233022002,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/bow-5"
+  },
   "catkin-woman/cooking-1": {
     "base": "img/units/catkin-woman/cooking",
     "canvas": "stock",
@@ -818,6 +826,14 @@
     "drawnCm": 159.10898965791569,
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/holy-3"
+  },
+  "catkin-woman/holy-5": {
+    "base": "img/units/shared/catkin-woman/holy-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 154.6551190844417,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/holy-5"
   },
   "catkin-woman/intimidation-1": {
     "base": "img/units/catkin-woman/intimidation",
@@ -1647,6 +1663,14 @@
     "drawnCm": 170.84923962701043,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/two-handed-graceful-4"
+  },
+  "dragonkin-man/two-handed-graceful-5": {
+    "base": "img/units/shared/dragonkin-man/two-handed-graceful-5",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 178.26927725404883,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/two-handed-graceful-5"
   },
   "dragonkin-man/two-handed-heavy-2": {
     "base": "img/units/shared/dragonkin-man/two-handed-heavy-2",
@@ -2937,6 +2961,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/unorthodox-magic-4"
   },
+  "easterner-man/unorthodox-magic-5": {
+    "base": "img/units/shared/easterner-man/unorthodox-magic-5",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 161.98111135515046,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/unorthodox-magic-5"
+  },
   "easterner-man/unorthodox-melee-3": {
     "base": "img/units/shared/easterner-man/unorthodox-melee-3",
     "canvas": "v3",
@@ -3722,6 +3754,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/bow-4"
   },
+  "elf-man/bow-5": {
+    "base": "img/units/shared/elf-man/bow-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 173.07904310439864,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/bow-5"
+  },
   "elf-man/cooking-1": {
     "base": "img/units/elf-man/cooking",
     "canvas": "stock",
@@ -4179,6 +4219,14 @@
     "drawnCm": 178.0,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unarmed-3"
+  },
+  "elf-man/unorthodox-magic-5": {
+    "base": "img/units/shared/elf-man/unorthodox-magic-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 183.99776972400335,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/unorthodox-magic-5"
   },
   "elf-man/unorthodox-melee-2": {
     "base": "img/units/shared/elf-man/unorthodox-melee-2",
@@ -6163,6 +6211,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/dual-wield-3"
   },
+  "orc-man/dual-wield-5": {
+    "base": "img/units/shared/orc-man/dual-wield-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 182.70562627795002,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/dual-wield-5"
+  },
   "orc-man/elemental-magic-2": {
     "base": "img/units/shared/orc-man/elemental-magic-2",
     "canvas": "v3",
@@ -7875,6 +7931,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/dual-wield-4"
   },
+  "southerner-woman/dual-wield-5": {
+    "base": "img/units/shared/southerner-woman/dual-wield-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 158.48697765333617,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/dual-wield-5"
+  },
   "southerner-woman/elemental-magic-2": {
     "base": "img/units/shared/southerner-woman/elemental-magic-2",
     "canvas": "v3",
@@ -7890,6 +7954,14 @@
     "drawnCm": 163.13978942979256,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/elemental-magic-4"
+  },
+  "southerner-woman/fae-5": {
+    "base": "img/units/shared/southerner-woman/fae-5",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 170.99748533109806,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-woman/fae-5"
   },
   "southerner-woman/faith-3": {
     "base": "img/units/shared/southerner-woman/faith-3",
@@ -8527,6 +8599,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/dual-wield-3"
   },
+  "westerner-man/dual-wield-5": {
+    "base": "img/units/shared/westerner-man/dual-wield-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 176.25231910946198,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/dual-wield-5"
+  },
   "westerner-man/elemental-magic-4": {
     "base": "img/units/shared/westerner-man/elemental-magic-4",
     "canvas": "v3",
@@ -9033,6 +9113,14 @@
     "drawnCm": 165.78838297116468,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/weapon-and-shield-2"
+  },
+  "westerner-man/weapon-and-shield-5": {
+    "base": "img/units/shared/westerner-man/weapon-and-shield-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/weapon-and-shield-5"
   },
   "westerner-woman/alchemy-1": {
     "base": "img/units/westerner-woman/alchemy",
@@ -9636,6 +9724,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/unorthodox-melee-4"
   },
+  "westerner-woman/unorthodox-melee-5": {
+    "base": "img/units/shared/westerner-woman/unorthodox-melee-5",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 151.85260174124315,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/unorthodox-melee-5"
+  },
   "westerner-woman/unorthodox-ranged-2": {
     "base": "img/units/shared/westerner-woman/unorthodox-ranged-2",
     "canvas": "v3",
@@ -9807,6 +9903,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/dual-wield-2"
   },
+  "wolfkin-man/dual-wield-5": {
+    "base": "img/units/shared/wolfkin-man/dual-wield-5",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 173.63190037121305,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/dual-wield-5"
+  },
   "wolfkin-man/elemental-magic-2": {
     "base": "img/units/shared/wolfkin-man/elemental-magic-2",
     "canvas": "v3",
@@ -9838,6 +9942,14 @@
     "drawnCm": 161.20522891142508,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/fire-magic-4"
+  },
+  "wolfkin-man/firearm-5": {
+    "base": "img/units/shared/wolfkin-man/firearm-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 160.98259003100404,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/firearm-5"
   },
   "wolfkin-man/frost-magic-4": {
     "base": "img/units/shared/wolfkin-man/frost-magic-4",
