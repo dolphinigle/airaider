@@ -480,6 +480,7 @@ export const P = {
     forecastWeeks: 4,        // D-0426 ("forecast from about week 5"): the top bar names the coming halt this many weeks ahead
     winterFoodMult: 2,       // D-0426: the Market's food goods cost this many times their price in a halt week (moot since point 1497: the Market shuts in a halt week)
     marketShut: true,        // D-1103 point 1497 (the designer: "it should close on winters", then "no i think you should implement closing market on winters"): the Market sells nothing in a halt (winter) week
+    stockUpWeeks: 4,         // D-1103 point 1520 (the designer: "the week before winter and market close, also add a button to buy enough for winter at market", "restock for 4 weeks i think"): the Stock up button buys this many weeks of what the shut weeks use
     marketShutWarn: 3,       // ... and says it shuts this many weeks ahead (Claude's: a season's length, so the autumn is the stocking season)
     // D-1103 point 1497 (the designer: "add a T4 upgrade for market that makes it open on winter but everything is 2x more expensive"):
     // the Market's T4 special; bought, the stall sells in a halt week at mult x every price (no extra food x2 on top)

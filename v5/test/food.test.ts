@@ -3,7 +3,7 @@
 // forecast, the Market's winter price, events, the calendar's migration.
 import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
-import { P, calendarView, choices, isHalt, nextHalt, newGame, step, topBar, weekPlan } from '../src/engine';
+import { P, calendarView, choices, stockUpOrder, isHalt, nextHalt, newGame, step, topBar, weekPlan } from '../src/engine';
 import { makeBuilding, runHomeWork } from '../src/engine/base';
 import { applyRosterCommand, hungerStatus, hungerWeek, isAvatar, leavingMercs, rosterChoices, wage } from '../src/engine/roster';
 import { traitMoraleOf } from '../src/engine/base/week';
@@ -95,6 +95,25 @@ describe('D-0426: the calendar', () => {
     expect(buyWhy(at(9), 'vegetables', 1)).toBeNull();
     for (const g of ['vegetables', 'wood']) expect(unit(9, g)).toBeCloseTo(unit(8, g) * P.calendar.winterStall.mult, 9);
     expect(price(9, 'wood')).toBe(Math.round(5 * unit(8, 'wood') * P.calendar.winterStall.mult)); // the price rounds once, on the winter unit
+  });
+  it('D-1103 point 1520: before the Market shuts, Stock up buys stockUpWeeks of the shut weeks\' use (less what is held), one choice; none once shut or far off', () => {
+    const s = newGame({ seed: 2 });
+    s.base.buildings.Market = makeBuilding('Market');
+    s.phase = 'plan'; s.screen = { name: 'market', from: 'base' } as never; s.gold = 5000; s.stock = { vegetables: 2 }; // little held
+    const at = (week: number): GameState => ({ ...JSON.parse(JSON.stringify(s)), week });
+    expect(stockUpOrder(at(5))).toEqual({}); // not warned yet
+    expect(stockUpOrder(at(9))).toEqual({}); // shut
+    const w = at(8), o = stockUpOrder(w);
+    expect(Object.keys(o).length).toBeGreaterThan(0);
+    for (const [g, n] of Object.entries(o)) { expect(n).toBeGreaterThan(0); expect(buyWhy(w, g, 1)).toBeNull(); }
+    const c = choices(w).find(x => x.id === 'wst')!;
+    expect(c.cmd).toEqual({ t: 'buyGoodsMany', goods: o });
+    const r = step(w, c.cmd), after = r.state;
+    for (const [g, n] of Object.entries(o)) expect(after.stock[g] ?? 0).toBeCloseTo((w.stock[g] ?? 0) + n, 6);
+    expect(stockUpOrder(after)).toEqual({}); // stocked: nothing more to buy
+    const poor = at(8); poor.gold = 3; // short of gold: buys what it can, in order, never into debt
+    const p = step(poor, { t: 'buyGoodsMany', goods: o }).state;
+    expect(p.gold).toBeGreaterThanOrEqual(0);
   });
   it('events: in winter no output event lands on a halt building (no double halt); elsewhere and in autumn it may', () => {
     const s = newGame({ seed: 1 });

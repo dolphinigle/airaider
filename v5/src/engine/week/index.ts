@@ -12,7 +12,7 @@ import type { Choice, GameEvent, GameState, ReportDid, ReportSkillUp, ReportSkil
 import { weekNotes } from './notes';
 import { weekTopics } from './topics';
 import { weekStory } from './story';
-import { TRAINING, stallSelling, recordFirstMade, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
+import { TRAINING, stallSelling, stallGoods, stallCost, recordFirstMade, overWork, holdOrder, relicMenuOpen, terrorOpen, consumeNeeds, taughtStudents, decayWeek, figText, rationDraw, isConsumed, syncWorn, lessonNote, lessonSummary, endFinishedLessons, liftDims, libraryOpen, needsShort, graceLine, nextRung, noFed, rationItems, recountPrestige, prestigeInUse, runHomeWork, setMorale, unstaffedNeeds, type FedShares } from '../base';
 import { seedNextMorale } from '../base/training';
 import { PENS, PIT, supported, convertWeek, homeComing, hungerStatus, hungerWeek, maxHp, metWeekEnd, newWeekRoster, payWages, pensOpen, pruneHidden, skillBar, unitStar, weeklyXp, xpBar } from '../roster';
 import { BASIC_NEEDS, GOODS, JOBS, NEED_BUILDING, NEEDS, type LeaveNeed } from '../data';
@@ -21,7 +21,7 @@ import { unmetShown } from './unmet';
 export { unmetShown } from './unmet';
 import type { SkillName } from '../data/content';
 import { PRODUCERS, RATION_GOOD, rationUnlocked, madeAt, stockGroupOf, stockSummary, usedAt } from '../stock';
-import { needFree } from '../events/read';
+import { marketClosed, marketClosing, needFree } from '../events/read';
 import { difficultyChoices, needsMult, setDifficulty } from '../difficulty';
 import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
@@ -204,6 +204,10 @@ export function noQuestThisWeek(s: GameState): boolean {
 export function weekChoices(s: GameState): Choice[] {
   const out: Choice[] = [], sc = s.screen.name;
   if (s.phase === 'plan') {
+    if (sc === 'market') { // D-1103 point 1520: the Stock up button, while the Market is about to close
+      const o = stockUpOrder(s), gs = Object.entries(o), gold = gs.reduce((t, [g, n]) => t + stallCost(s, g, n), 0);
+      if (gs.length) out.push({ id: 'wst', label: `Stock up before the Market closes (${P.calendar.stockUpWeeks} weeks of use): ${gs.map(([g, n]) => `${n} ${g}`).join(', ')} for ${gold} gold${gold > s.gold ? ' (more than the gold held: buys what it can, in order)' : ''}`, group: 'buy', cmd: { t: 'buyGoodsMany', goods: o } });
+    }
     if (sc !== 'prestige') out.push({ id: 'prestige', label: 'Prestige sources', group: 'open', cmd: { t: 'open', screen: 'prestige' } });
     if (sc === 'base') {
       out.push(endChoice(s));
@@ -611,6 +615,19 @@ export interface StockGroupView { name: string; total: number; change: number; w
  * `used` stops at the stock held, so a short good read as its use only what was left (2 held, 10 wanted: "+1 wk" bought 2); here the
  * goods the week runs short of (notEnough) are topped up on one more projected copy and their `used` read there. Other goods: the preview's.
  */
+/**
+ * D-1103 point 1520 (the designer: "the week before winter and market close, also add a button to buy enough for winter at market",
+ * "restock for 4 weeks i think"): while the Market is about to close (marketClosing), the stall goods to buy for P.calendar.stockUpWeeks
+ * weeks of what the company would use in the first shut week (its own gathering halted then too), less what it holds now. Empty otherwise.
+ */
+export function stockUpOrder(s: GameState, weeks = P.calendar.stockUpWeeks): Record<string, number> {
+  const k = marketClosing(s), out: Record<string, number> = {};
+  if (marketClosed(s) || k <= 0) return out;
+  const c = { ...clone({ ...s, history: [] }), week: s.week + k }, need = weekNeed(c, previewWeek(c));
+  for (const g of stallGoods(s)) { const want = Math.ceil((need[g] ?? 0) * weeks - (s.stock[g] ?? 0) - 1e-9); if (want > 0) out[g] = want; }
+  return out;
+}
+
 export function weekNeed(s: GameState, expected: WeekPreview = previewWeek(s)): Record<string, number> {
   const short = expected.notEnough ?? [], by = new Map(expected.goods.map(x => [x.good, x])), out: Record<string, number> = {};
   for (const x of expected.goods) out[x.good] = Math.max(0, -x.net);

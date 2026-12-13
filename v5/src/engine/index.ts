@@ -95,7 +95,7 @@ export { checkChance, checkPreview, gateChance, packOf, restClear, shownSquad, g
 export { abilityLine, abilityView, type AbilityView, type ModView } from './fight';
 export { answersWeird, weirdMerc, attackType, estimateFight, estimateQuest, fightLine, healShare, questMaxHp, softens, fightMerc, fighterView, improvisedText, makeFoes, matchups, nextFight, oddsText, placeBonus, placeRule, power, squadPower, targetPower, quickQuest, restOfRun, ruleOf, partsOf, abilityCd, modFits, traitWants, answerOf, fightInput, modChips, modShort, modText, foeText, balancedMerc, effectiveness } from './fight';
 export type { FighterView, Matchup, ModChip } from './fight';
-export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, noQuestThisWeek, needNotes, prepPending, prestigeBreakdown, reportPending, revealPending, prestigeFormula, previewWeek, weekNeed, rationView, shortAfterWork, stockView, topBar, weekPlan } from './week';
+export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, noQuestThisWeek, needNotes, prepPending, prestigeBreakdown, reportPending, revealPending, prestigeFormula, previewWeek, weekNeed, stockUpOrder, rationView, shortAfterWork, stockView, topBar, weekPlan } from './week';
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield } from './base';
@@ -151,7 +151,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', bestFit: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster', lookWritten: 'roster', chat: 'roster', chatSet: 'roster', chatClear: 'roster',
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
-  target: 'quest', boardMix: 'quest', targetOff: 'quest', buyGoods: 'quest', sell: 'quest',
+  target: 'quest', boardMix: 'quest', targetOff: 'quest', buyGoods: 'quest', buyGoodsMany: 'quest', sell: 'quest',
   aiText: 'text',
   offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLean: 'contracts',
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',

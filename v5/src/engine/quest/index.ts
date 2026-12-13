@@ -216,6 +216,15 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
       ev.push({ t: 'info', text: `War Room: ${KIND_LABEL[cmd.kind]} ${cmd.on ? 'ticked' : 'unticked'} for next week's board.` });
       return;
     }
+    case 'buyGoodsMany': { // D-1103 point 1520: the Stock up order, in its order, each as many units as the gold still buys
+      let got = 0;
+      for (const [g, n] of Object.entries(cmd.goods)) {
+        const unit = stallUnit(s, g), q = Math.min(Math.floor(n), unit > 0 ? Math.floor(s.gold / unit + 1e-9) : 0);
+        if (q >= 1 && !buyWhy(s, g, q) && buyGoods(s, g, q, ev)) got++;
+      }
+      if (!got) err(ev, 'Nothing bought: the Market is closed, or there is not enough gold.');
+      return;
+    }
     case 'buyGoods': { const why = buyWhy(s, cmd.good, cmd.qty); if (why || !buyGoods(s, cmd.good, cmd.qty, ev)) err(ev, `Cannot buy ${cmd.qty} ${cmd.good}: ${why ?? 'no'}.`); return; } // D-1138
     case 'sell': if (!sellThing(s, cmd.kind, cmd.id, ev)) err(ev, 'That does not sell.'); return;
     default: err(ev, `quest: unknown command`);

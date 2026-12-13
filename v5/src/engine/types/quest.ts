@@ -245,6 +245,7 @@ export type QuestCommand =
   | { t: 'target'; kind: TargetKind; on: boolean } // War Room T2 (D-0305; D-0426 item 4: no relic; D-1099 point 6: a lean on its row)
   | { t: 'boardMix'; mix: Difficulty }            // D-1103 point 1244: the War Room's quests dealt from next week (a mix its upgrades opened)
   | { t: 'targetOff'; kind: TargetKind | null }     // D-1103 point 1116: War Room T2, the one kind the board's quests skip (null: none)
+  | { t: 'buyGoodsMany'; goods: Record<string, number> }        // D-1103 point 1520: the Stock up button's order, each good bought as far as the gold goes
   | { t: 'buyGoods'; good: string; qty: number }               // D-1138: any amount of a good on the stall (outside the choices: any qty)
   | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 

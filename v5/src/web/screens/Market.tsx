@@ -12,7 +12,7 @@
 
 import { useMemo, useState } from 'react';
 import type { GameState, Ticket } from '../../engine/types';
-import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, winterShut, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor, type StallFamilyView } from '../../engine/index';
+import { P, buyWhy, choices, isHalt, marketClosed, marketClosing, stockUpOrder, winterShut, marketMult, stallCost, stallFamilies, stallUnit, stockView, previewWeek, weekNeed, starColor, type StallFamilyView } from '../../engine/index';
 import { KIND_ICON, buildingImg, cap } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { IconKey, TicketStar, starNum } from '../icons';
@@ -214,6 +214,8 @@ export function Market({ s, cs, send, act }: ScreenProps) {
   const [fam, setFam] = useState<string>(firstAsked ?? (short.length ? SHORT : null) ?? firstShort ?? fams.find(f => f.open)?.family ?? fams[0]?.family ?? ''); // point 1340: Running short first when anything is
   const set = (g: string, n: number): void => setOrder(o => { const x = { ...o }; if (n > 0) x[g] = n; else delete x[g]; return x; });
   const mk = P.quest.goodsMarkup;
+  // D-1103 point 1520 (the designer: "the week before winter and market close, also add a button to buy enough for winter at market"): fills the order
+  const stockAll = useMemo(() => Object.entries(stockUpOrder(s)), [s]), stock = stockAll.length ? stockAll : null, stockGold = stockAll.reduce((t, [g, n]) => t + stallCost(s, g, n), 0);
   return (
     <section className="screen mk-screen">
       <ScreenHead title="Market" cs={cs} send={send}
@@ -224,6 +226,8 @@ export function Market({ s, cs, send, act }: ScreenProps) {
         <span className="mk-hl">
           {isHalt(s) && <span data-testid="market-winter"><Chip icon="❄️" text={`🍞 ×${num(P.calendar.winterFoodMult)}`} tone="warn" tip={['Winter', `food costs ×${num(P.calendar.winterFoodMult)} this week`, 'no food is gathered']} /></span>}
           {marketClosed(s) && <Chip icon="🚫" text={winterShut(s) ? 'Closed for winter' : 'Closed'} tone="bad" tip={winterShut(s) ? ['Closed for winter', 'the Market sells nothing in winter (the Market\'s T4 Winter Stall keeps it open at double prices)'] : ['Market Closed', 'a condition this week: no goods to buy']} />}
+          {stock && <button type="button" className="btn small go" data-testid="mk-stockup" onClick={() => setOrder(o => ({ ...o, ...Object.fromEntries(stock.map(([g, n]) => [g, Math.max(n, o[g] ?? 0)])) }))}
+            {...tip([`Stock up for ${P.calendar.stockUpWeeks} weeks`, `puts in the order what the shut weeks use, less what is held: ${stock.map(([g, n]) => `${n} ${g}`).join(', ')}`, `${stockGold} gold`])}>❄️ Stock up · {P.calendar.stockUpWeeks} wk</button>}
           {!marketClosed(s) && marketClosing(s) > 0 && <Chip icon="⚠️" text={marketClosing(s) === 1 ? 'Closes next week' : `Closes in ${marketClosing(s)} weeks`} tone="bad" tip={['Market Closed ahead', 'the paper\'s rumour: no goods to buy that week', 'stock up now']} />}
         </span>
         <Fan s={s} cs={cs} send={send} act={act} />
