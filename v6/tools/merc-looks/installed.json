@@ -1293,6 +1293,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/draconic-2"
   },
+  "dragonkin-man/draconic-5": {
+    "base": "img/units/shared/dragonkin-man/draconic-5",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 174.64922147889408,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/draconic-5"
+  },
   "dragonkin-man/dual-wield-3": {
     "base": "img/units/shared/dragonkin-man/dual-wield-3",
     "canvas": "v3",
@@ -2090,6 +2098,14 @@
     "cm": 178,
     "source": "E-0354:dragonkin-woman/roguery"
   },
+  "dragonkin-woman/single-weapon-5": {
+    "base": "img/units/shared/dragonkin-woman/single-weapon-5",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 156.8825910931174,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/single-weapon-5"
+  },
   "dragonkin-woman/smithing-1": {
     "base": "img/units/dragonkin-woman/smithing",
     "canvas": "stock",
@@ -2210,6 +2226,14 @@
     "drawnCm": 172.99812838282156,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/two-handed-graceful-3"
+  },
+  "dragonkin-woman/two-handed-graceful-5": {
+    "base": "img/units/shared/dragonkin-woman/two-handed-graceful-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 171.99956317571258,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/two-handed-graceful-5"
   },
   "dragonkin-woman/two-handed-heavy-2": {
     "base": "img/units/shared/dragonkin-woman/two-handed-heavy-2",
@@ -3746,6 +3770,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/firearm-4"
   },
+  "elf-man/firearm-5": {
+    "base": "img/units/shared/elf-man/firearm-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 183.03654526276605,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/firearm-5"
+  },
   "elf-man/frost-magic-3": {
     "base": "img/units/shared/elf-man/frost-magic-3",
     "canvas": "v3",
@@ -4670,6 +4702,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/two-handed-heavy-2"
   },
+  "elf-woman/two-handed-heavy-5": {
+    "base": "img/units/shared/elf-woman/two-handed-heavy-5",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 165.20420322825262,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/two-handed-heavy-5"
+  },
   "elf-woman/unorthodox-magic-2": {
     "base": "img/units/shared/elf-woman/unorthodox-magic-2",
     "canvas": "v3",
@@ -5400,6 +5440,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/beast-form-4"
   },
+  "northerner-woman/blood-magic-5": {
+    "base": "img/units/shared/northerner-woman/blood-magic-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 146.9970600587988,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/blood-magic-5"
+  },
   "northerner-woman/cooking-1": {
     "base": "img/units/northerner-woman/cooking",
     "canvas": "stock",
@@ -5441,6 +5489,14 @@
     "drawnCm": 156.797156744891,
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/dark-magic-3"
+  },
+  "northerner-woman/dark-magic-5": {
+    "base": "img/units/shared/northerner-woman/dark-magic-5",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 165.1891415670943,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/dark-magic-5"
   },
   "northerner-woman/doctor-1": {
     "base": "img/units/northerner-woman/doctor",
@@ -8326,6 +8382,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/bow-3"
   },
+  "westerner-man/bow-5": {
+    "base": "img/units/shared/westerner-man/bow-5",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 169.94299717649568,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/bow-5"
+  },
   "westerner-man/cooking-1": {
     "base": "img/units/westerner-man/cooking",
     "canvas": "stock",
@@ -8833,6 +8897,14 @@
     "drawnCm": 173.19016279875305,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/two-handed-heavy-3"
+  },
+  "westerner-man/two-handed-heavy-5": {
+    "base": "img/units/shared/westerner-man/two-handed-heavy-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 157.80384684094562,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/two-handed-heavy-5"
   },
   "westerner-man/unarmed-2": {
     "base": "img/units/shared/westerner-man/unarmed-2",
@@ -10721,6 +10793,14 @@
     "drawnCm": 160.0,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/unorthodox-melee-4"
+  },
+  "wolfkin-woman/unorthodox-melee-5": {
+    "base": "img/units/shared/wolfkin-woman/unorthodox-melee-5",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 150.39269202918734,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/unorthodox-melee-5"
   },
   "wolfkin-woman/unorthodox-ranged-4": {
     "base": "img/units/shared/wolfkin-woman/unorthodox-ranged-4",
