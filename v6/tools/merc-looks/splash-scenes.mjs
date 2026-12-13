@@ -135,8 +135,9 @@ function styleScene(look, id) {
 export function applyMercSplashScenes(looks) {
   const chosen = new Set();
   const staged = new Set();
-  const options = Object.entries(looks).sort(([a], [b]) => sceneOrder(a) - sceneOrder(b));
-  const eligible = options.filter(([, look]) => !look.legacyKey && !look.designerApproved);
+  const options = Object.entries(looks).filter(([, look]) => !look.workExpansion && !look.designerApproved)
+    .sort(([a], [b]) => sceneOrder(a) - sceneOrder(b));
+  const eligible = options.filter(([, look]) => !look.legacyKey);
   for (const [id, look] of eligible) {
     const group = id.replace(/-\d+$/, '');
     if (chosen.has(group)) continue;

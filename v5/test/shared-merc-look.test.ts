@@ -12,6 +12,18 @@ vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
       base: 'img/units/shared/westerner-man/intimidation-6', cm: 183, drawnCm: 183,
       canvas: 'v3', source: 'playtest:Coemgenus Otho',
     },
+    'northerner-man/intimidation-3': {
+      base: 'img/units/shared/northerner-man/intimidation-3', cm: 190,
+      canvas: 'v3', source: 'E-0450:test',
+    },
+    'northerner-man/intimidation-5': {
+      base: 'img/units/northerner-man/intimidation', cm: 191,
+      canvas: 'stock', source: 'E-0354:test',
+    },
+    'northerner-man/intimidation-6': {
+      base: 'img/units/shared/northerner-man/intimidation-6', cm: 189, drawnCm: 189,
+      canvas: 'v3', source: 'E-0518:test',
+    },
     'northerner-man/thrall-doctor-6': {
       base: 'img/units/shared/northerner-man/thrall-doctor-6',
       cm: 186,
@@ -70,6 +82,22 @@ describe('an installed shared merc look', () => {
     expect(mercSheetOf(intimidator)).toMatchObject({ base, drawnCm: 183 });
     expect(setBaseOf(intimidator)).toBe(base);
     expect(setBaseOf(intimidator, () => false)).toBe('img/units/westerner-man/intimidation');
+  });
+  it('uses the exact earlier work look until an Intimidation expansion is available', () => {
+    const intimidator: ArtUnit = {
+      traits: [{ kind: 'race', name: 'northerner' }, { kind: 'gender', name: 'man' }],
+      skills: { Intimidation: { star: 5, level: 1, xp: 0 } }, archetypes: ['old hand'],
+    };
+    const current = 'img/units/shared/northerner-man/intimidation-6';
+    expect(sharedLookId(intimidator)).toBe('northerner-man/intimidation-6');
+    expect(artBase(intimidator)).toBe(current);
+    expect(mercSheetOf(intimidator)).toMatchObject({ base: current, drawnCm: 189 });
+    expect(setBaseOf(intimidator, base => base !== current)).toBe('img/units/northerner-man/intimidation');
+    const pending = { ...intimidator, archetypes: ['showman'] };
+    const earlier = 'img/units/shared/northerner-man/intimidation-3';
+    expect(sharedLookId(pending)).toBe('northerner-man/intimidation-7');
+    expect(artBase(pending)).toBe(earlier);
+    expect(setBaseOf(pending, base => base !== earlier)).toBe('img/units/northerner-man/intimidation');
   });
   it('uses a disposition-matched approved thrall set and retains explicit private identities', () => {
     const base = 'img/units/shared/northerner-man/thrall-doctor-6';

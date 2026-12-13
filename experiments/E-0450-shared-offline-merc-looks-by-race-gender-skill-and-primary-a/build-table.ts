@@ -17,6 +17,7 @@ const stocks = join(root, 'v5/public/img/units');
 const json = (path: string) => JSON.parse(readFileSync(path, 'utf8'));
 const previousLooks: Record<string, any> = existsSync(join(destination, 'looks.json')) ? json(join(destination, 'looks.json')) : {};
 const approvedLooks = Object.entries(previousLooks).filter(([, look]) => look.designerApproved);
+const workExpansions = Object.entries(previousLooks).filter(([, look]) => look.workExpansion);
 const slug = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-');
 const hash = (text: string) => createHash('sha256').update(text).digest().readUInt32BE();
 const count = (values: string[]) => values.reduce((counts, value) => ({ ...counts, [value]: (counts[value] ?? 0) + 1 }), {} as Record<string, number>);
@@ -435,6 +436,11 @@ for (const [id, look] of approvedLooks) {
     assert(Object.hasOwn(aliases, name), `${id}: ineligible approved archetype ${name}`);
     aliases[name] = id;
   }
+}
+// Authored work expansions keep their own assignments and authored splash scenes.
+for (const [id, look] of workExpansions) {
+  assert(!looks[id], `${id}: work expansion collides with an existing concept`);
+  looks[id] = look;
 }
 writeFileSync(join(destination, 'mapping.json'), JSON.stringify(mapping, null, 2) + '\n');
 writeFileSync(join(destination, 'looks.json'), mercCatalogJson(looks));

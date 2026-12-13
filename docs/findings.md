@@ -272,6 +272,7 @@ Rules:
 - **Event pictures through the Codex CLI's image tool on the ChatGPT plan read as good as the API's gpt-image at medium (blind Haiku: 7.8 / 8.1 / 8.0 against 7.8 / 8.2 / 8.0, fit / style / overall), 1536x1024 from a "wide landscape" prompt, about 55 s each, free but under a hidden cap** (E-0517)
 - **Event pictures: a short natural scene as the prompt, a dealt Unit Art Roster actor for the cast only, faces and body language over hand-work, few people in a clean frame, and richness from the place and the finish make the designer's best pictures; field-dump prompts, dealt framings, flat light, forced busy or quiet scenes and actors for every figure each made them worse** (E-0516)
 - **Thrall collar descriptions can vary without changing restraint assignments or frozen receipts.** Deterministic alternation split 857 fresh catalog collars into 428 loose and 429 neutral, and exact prompt comparison isolated the wording in both renderings. (E-0519)
+- **Additive work-art assignments retain the exact original set until the new set is installed.** The 45 Intimidation additions have 450 assignments and all 92 earlier looks retain direct coverage. (E-0518)
 
 ## Doesn't work
 

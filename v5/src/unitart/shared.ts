@@ -4,6 +4,7 @@ import { artKey, fightingArt, mainSkill } from '../engine/roster';
 import { archetypeName, dispositionOf } from '../engine/roster/archetypes';
 import { hash } from '../engine/util';
 import mapping from '../../../v6/tools/merc-looks/mapping.json';
+import intimidationMapping from '../../../v6/tools/merc-looks/intimidation-mapping.json';
 import installed from '../../../v6/tools/merc-looks/installed.json';
 import styleMapping from '../../../v6/tools/merc-looks/style-mapping.json';
 import thrallMapping from '../../../v6/tools/thrall-looks/mapping.json';
@@ -20,6 +21,7 @@ export interface InstalledLook {
 }
 
 const MAP: Record<string, Record<string, Record<string, string>>> = mapping;
+const INTIMIDATION: Record<string, Record<string, { id: string; previous: string }>> = intimidationMapping;
 const INSTALLED: Record<string, InstalledLook> = installed as Record<string, InstalledLook>;
 declare const __AIRAIDER_MERC_LOOKS__: string[] | undefined;
 const available = typeof __AIRAIDER_MERC_LOOKS__ === 'undefined' ? undefined : new Set(__AIRAIDER_MERC_LOOKS__);
@@ -63,7 +65,12 @@ function sharedSelection(m: ArtUnit) {
   const table = key.split('/')[0]!;
   const primary = LOOK_AS[named] ?? named;
   const fight = fightingArt(m, skill);
-  if (!fight) return { id: MAP[table]?.[slug(skill)]?.[primary] };
+  if (!fight) {
+    const id = MAP[table]?.[slug(skill)]?.[primary];
+    const expansion = skill === 'Intimidation' ? INTIMIDATION[table]?.[primary] : undefined;
+    if (expansion && expansion.previous === id) return { id: expansion.id, old: id };
+    return { id };
+  }
   const { style } = fight;
   if (!style) return undefined;
   const styles = STYLE_MAP.tables[table]?.[slug(fight.skill)];
@@ -89,13 +96,13 @@ export function installedLook(m: ArtUnit | undefined, hasFiles = (_base: string)
     const look = id ? INSTALLED[id] : undefined;
     return look?.canvas === 'v3' && ((available && !available.has(look.base)) || !hasFiles(look.base)) ? undefined : look;
   };
-  // A null slot means this style's stock art. Keep the old assignment until its replacement is installed.
+  // A null slot means this style's stock art. New assignments fall back to their previous art.
   const { id, old, ids, index = 0 } = selection;
   if (id === null) return undefined;
   const planned = get(id);
-  if (planned || old === null || !ids) return planned;
+  if (planned || old === null) return planned;
   const previous = get(old);
-  if (previous) return previous;
+  if (previous || !ids) return previous;
   // Choose a stable alternate from the same race, gender, class and style.
   for (let offset = 1; offset < ids.length; offset++) {
     const candidate = get(ids[(index + offset) % ids.length]);
