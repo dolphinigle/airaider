@@ -1306,7 +1306,8 @@ innRows: [
     weirdChance: 0.5,
     weirdCheckLean: 0.75,    // D-1103 point 1122 (the designer: "quests with the specific skill mod (eg need animal handling) will lean its skill checks twoards that skill (eg 75% chance)"): each check of a quest whose weird mod needs a skill asks that skill with this chance
     weirdSquad: 0.6,
-    weirdAnswer: 4,
+    weirdAnswer: 4,          // a race mod's answer (its own people)
+    weirdAnswerSkill: 5,     // D-1103 point 1521 (the designer: "incrase the bonus from having a "correct" skill in skill mod quest (eg doctor in a doctor mod skill) to 5x from 4x. this does not apply to the race mods"): a skill mod's answer x5 (x3 net); was 4
     // D-1103 point 402: free favour on a win, outside the budget, as a share of the deal's value: a quest 10% of its budget (30% with a
     // weird mod, 20% on average), a request 10% of its surplus S
     bonus: { quest: 0.1, weird: 0.3, request: 0.1 },

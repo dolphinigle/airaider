@@ -104,12 +104,14 @@ export const answersWeird = (m: Merc, w: WeirdMod): boolean =>
   w.kind === 'skill' ? attackSkill(m) === w.skill : m.traits.some(t => t.kind === 'race' && t.name === w.race);
 /**
  * D-1124 (D-1103 points 402-407, 962): a merc's fight entry on a faction quest with a weird mod: the squad deals x P.factionDeals.weirdSquad
- * (40% less); a merc that answers it (its ability is built on the skill, or it is of the race) hits x weirdAnswer on top (x2.4 net).
+ * (40% less); a merc that answers it (its ability is built on the skill, or it is of the race) hits x weirdAnswerSkill (a skill mod, x3 net; point 1521) or x weirdAnswer (a race mod, x2.4 net) on top.
  * Its hit and damage a second scale as the Whetstone's do (R93).
  */
+/** D-1103 point 1521: how hard a merc that answers the mod hits on top of the squad's cut: a skill mod x5, a race mod x4. */
+export const weirdX = (w: WeirdMod): number => (w.kind === 'skill' ? P.factionDeals.weirdAnswerSkill : P.factionDeals.weirdAnswer);
 export function weirdMerc(m: Merc, f: FightMerc, w: WeirdMod | undefined): FightMerc {
   if (!w) return f;
-  const D = P.factionDeals, k = D.weirdSquad * (answersWeird(m, w) ? D.weirdAnswer : 1);
+  const D = P.factionDeals, k = D.weirdSquad * (answersWeird(m, w) ? weirdX(w) : 1);
   return { ...f, hit: Math.max(1, Math.round(f.hit * k)), dps: f.dps * k };
 }
 

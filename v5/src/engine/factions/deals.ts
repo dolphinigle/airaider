@@ -118,7 +118,7 @@ export function rollWeird(r: RngState, f: FactionDef): WeirdMod {
 export const weirdNeeds = (w: WeirdMod): string => `needs: ${w.kind === 'skill' ? w.skill : `${/^[aeiou]/i.test(raceWord(w.race)) ? 'an' : 'a'} ${raceWord(w.race)}`}`;
 /** The rule in words, both UIs. */
 export function weirdText(w: WeirdMod): string {
-  const D = P.factionDeals, pc = Math.round((1 - D.weirdSquad) * 100), x = D.weirdAnswer, net = Math.round(D.weirdSquad * D.weirdAnswer * 100) / 100;
+  const D = P.factionDeals, pc = Math.round((1 - D.weirdSquad) * 100), x = w.kind === 'skill' ? D.weirdAnswerSkill : D.weirdAnswer, net = Math.round(D.weirdSquad * x * 100) / 100;
   return w.kind === 'skill'
     ? `the squad deals ${pc}% less damage; a merc whose ability is built on ${w.skill} hits x${x} (x${net} in all)`
     : `the squad deals ${pc}% less damage; ${raceLabel(w.race)} mercs hit x${x} (x${net} in all) with their own skill`;

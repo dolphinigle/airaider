@@ -427,7 +427,7 @@ function BuyChip({ s, o, buy, unit, done }: { s: GameState; o: ItemOption; buy?:
 
 /** D-1103 point 953, the designer: "the need 'athletics' mod when staffed should indicate whtehrt the participating merc will deal less or
  *  more damage. in particular, only merc whose ability is BASED on athletics do that": a faction quest's weird mod (D-1124) on each squad
- *  member, its damage factor as the fight takes it (weirdMerc: the squad's x0.6, a merc whose ability is built on the skill x2.4 more,
+ *  member, its damage factor as the fight takes it (weirdMerc: the squad's x0.6, a merc whose ability is built on the skill x3 net (point 1521; a race x2.4),
  *  point 963): ▲ more or ▼ less. */
 function WeirdFit({ s, m, q }: { s: GameState; m: Merc; q: Quest }) {
   const w = q.faction!.weird!, f = fightMerc(s, m, m.hp), k = f.dps > 0 ? weirdMerc(m, f, w).dps / f.dps : 0, yes = answersWeird(m, w), more = k > 1;

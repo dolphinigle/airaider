@@ -110,18 +110,18 @@ describe('weird mods (D-1103 points 402-407)', () => {
     expect(weirdNeeds({ kind: 'race', race: 'elf' })).toBe('needs: an elf');
     expect(weirdNeeds({ kind: 'race', race: 'orc' })).toBe('needs: an orc');
   });
-  it('the squad deals x0.6; a merc that answers hits x4 on top (x2.4 net); a skill answer is an ability built on X', () => {
+  it('the squad deals x0.6; a merc that answers hits x4 on top for a race (x2.4 net), x5 for a skill (x3 net, point 1521); a skill answer is an ability built on X', () => {
     const s = newGame({ seed: 5 }), ms = s.roster.mercs.slice(0, 3), hp = Object.fromEntries(ms.map(m => [m.id, 100]));
     const plain = fightLine(s, ms, hp);
     const raceOf = (m: Merc): string => m.traits.find(t => t.kind === 'race')!.name;
     const race = raceOf(ms[0]!), w = { kind: 'race' as const, race };
     const weird = fightLine(s, ms, hp, undefined, undefined, w);
     ms.forEach((m, i) => expect(r3(weird[i]!.dps / plain[i]!.dps)).toBe(raceOf(m) === race ? 2.4 : 0.6));
-    // D-1103 point 963: a skill answer is a merc whose ability is built on X (x2.4); a merc that merely holds X takes the cut (x0.6)
+    // D-1103 point 963: a skill answer is a merc whose ability is built on X (x3, point 1521); a merc that merely holds X takes the cut (x0.6)
     ms.forEach(m => {
       const own = m.battle.length ? attackOf(m)!.skill : bestSkill(m), held = Object.keys(m.skills).find(k => k !== own && (m.skills as Record<string, unknown>)[k])!;
       const base = fightMerc(s, m, 100);
-      expect(r3(fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill: own })[0]!.dps / base.dps)).toBe(2.4);
+      expect(r3(fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill: own })[0]!.dps / base.dps)).toBe(3);
       expect(r3(fightLine(s, [m], hp, undefined, undefined, { kind: 'skill', skill: held })[0]!.dps / base.dps)).toBe(0.6);
     });
   });
