@@ -1,0 +1,7 @@
+[Unit]
+Description=Check durable Airaider merc queue progress
+
+[Service]
+Type=oneshot
+TimeoutStartSec=30s
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/monitor-merc.py %h/.config/airaider/e0508-monitor.json

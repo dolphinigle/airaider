@@ -1,0 +1,107 @@
+"""Provider-free tests of the independent E-0508 progress monitor."""
+
+from hashlib import sha256
+from importlib import import_module
+import json
+import os
+from pathlib import Path
+from tempfile import TemporaryDirectory
+import unittest
+from unittest.mock import patch
+
+
+monitor = import_module('monitor-merc')
+LOOKS = ('merc/test-man/firearm-1', 'merc/test-woman/firearm-1')
+NOW = 100_000
+
+
+def put(path, payload, at):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(json.dumps(payload))
+    os.utime(path, (at, at))
+    return path
+
+
+class MonitorTest(unittest.TestCase):
+    def setUp(self):
+        scratch = TemporaryDirectory()
+        self.addCleanup(scratch.cleanup)
+        self.root = Path(scratch.name)
+        self.work = self.root / 'shared-work'
+        self.run = self.root / 'capture'
+        capture = put(self.run / 'capture.json', {'keys': LOOKS}, NOW - 3600)
+        self.expected = sha256(capture.read_bytes()).hexdigest()
+        self.state_file = self.root / 'monitor.json'
+        self.config = {'capture': str(capture), 'capture_sha256': self.expected,
+                       'work': str(self.work), 'unit': 'merc-fixture.service', 'monitor_state': str(self.state_file)}
+        self.service = {'ActiveState': 'active', 'InvocationID': 'fixture', 'ExecStart': f'runner {self.expected}'}
+        self.service_mock = patch.object(monitor, 'service_state', return_value=self.service)
+        self.notify_mock = patch.object(monitor.subprocess, 'run')
+        self.mock_notify = self.notify_mock.start()
+        self.service_mock.start()
+        self.addCleanup(self.notify_mock.stop)
+        self.addCleanup(self.service_mock.stop)
+
+    def status(self, state, at=NOW, **fields):
+        put(self.run / 'status.json', {'state': state, **fields}, at)
+
+    def check(self, now=NOW, dry_run=True):
+        return monitor.check(self.config, now, dry_run)
+
+    def test_running_without_new_receipts_has_stalled_even_with_live_status(self):
+        self.status('running')
+        old = NOW - monitor.PROGRESS_TIMEOUT - 1
+        put(self.work / LOOKS[0] / 'result.json', {'stage': 'native hold'}, old)
+        result = self.check()
+        self.assertEqual(result['state'], 'progress')
+        self.assertTrue(result['alert_due'])
+        self.assertFalse(self.state_file.exists())
+        self.mock_notify.assert_not_called()
+
+    def test_overdue_source_surfaces_while_other_look_progresses(self):
+        self.status('running')
+        oldest = self.work / LOOKS[0] / 'splash-request.json'
+        put(oldest, {}, NOW - monitor.PHASE_TIMEOUT + 1)
+        put(self.work / LOOKS[1] / 'result.json', {'stage': 'sprite hold'}, NOW - 1)
+        self.assertEqual(self.check()['state'], 'progressing')
+        report = self.check(NOW + 2)
+        self.assertEqual(report['state'], 'phase')
+        self.assertIn(LOOKS[0], report['detail'])
+
+    def test_wait_deadline_expires_with_or_without_recent_status(self):
+        self.status('weekly quota wait', resumes_at=NOW + 30)
+        put(self.run / 'official-wait.json', {'after': NOW + 60}, NOW - 3600)
+        self.assertEqual(self.check()['state'], 'quota wait')
+        self.assertEqual(self.check(NOW + 61 + monitor.WAIT_GRACE)['state'], 'quota overdue')
+        (self.run / 'official-wait.json').unlink()
+        self.assertEqual(self.check()['state'], 'quota wait')
+
+    def test_repeated_prerequisite_status_alerts_once_per_interval(self):
+        put(self.work / LOOKS[0] / 'sheet-outcome.json', {}, NOW - 30)
+        for elapsed in (0, 120, 240, 360):
+            self.status('blocked on prerequisite', NOW + elapsed, next_retry_epoch=NOW + elapsed + 60)
+            report = self.check(NOW + elapsed, dry_run=False)
+            self.assertEqual(report['alert_due'], elapsed >= 240)
+        self.assertEqual(self.mock_notify.call_count, 1)
+        self.assertTrue(monitor.read(self.state_file)['last_notice']['sent'])
+
+    def test_complete_requires_publication_receipt_and_reports_backlog_separately(self):
+        self.status('running')
+        put(self.work / LOOKS[0] / 'result.json', {'stage': 'verified'}, NOW - 3500)
+        put(self.work / LOOKS[1] / 'result.json', {'stage': 'native hold'}, NOW - 1)
+        self.assertEqual(self.check()['state'], 'publication')
+        put(self.work / 'merc/publication.json', {'verified': [LOOKS[0].removeprefix('merc/')]}, NOW)
+        self.service['ActiveState'] = 'inactive'
+        self.assertEqual(self.check()['state'], 'complete')
+
+    def test_deliberate_stop_excludes_service_failure_and_mismatch_is_visible(self):
+        self.service['ActiveState'] = 'inactive'
+        self.assertEqual(self.check()['state'], 'service')
+        put(self.run / 'stop', {}, NOW)
+        self.assertEqual(self.check()['state'], 'stopped')
+        self.service['ExecStart'] = 'runner unrelated-capture'
+        self.assertEqual(self.check()['state'], 'binding')
+
+
+if __name__ == '__main__':
+    unittest.main()
