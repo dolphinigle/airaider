@@ -30,7 +30,7 @@ for e in T:
     h.append(f'<div class="ev"><h3>{E(c["title"])} <span class="st">{"★"*c["star"]}</span> <span class="{"gd" if c["side"]=="good" else "bd"}">{c["side"]}</span> <small>· {E(c["family"])} · picture: {c["picture"]} · cast: {E(c["cast"])}</small></h3><p class="note"><i>{E(c["moment"])}</i></p>' + (f'<div class="pg">{pics}</div>' if pics else '') + '<div class="tg">')
     for t in e['takes']:
         fs = ''.join(f'<li><b>{E(f["role"])}</b>: {E(f["gender"])}, {E(f["people"])}, ' + (f'{E(f.get("body",""))}, <span class="ar">{E(f.get("archetype",""))}</span>' if 'wears' not in f else (f'<span class="ar">{E(f["row"].split("/")[-1])}</span>, ' if f.get("row") else f'{E(f.get("body",""))}, <span class="ar">{E(f.get("archetype",""))}</span>, ') + f'wears {E(f.get("wears",""))}') + f'<br><span class="ex">{E(f["expression"])}</span> · {E(f["pose"])}</li>' for f in t['figures'])
-        h.append(f'<div class="tk"><div class="hd">Take {t["take"]} · {E(t["genders"])}</div><div class="meta">{E(t["beat"])}<br>{E(t["framing"])} · {E(t["light"])}<br><b>{E(t["place"])}</b></div><p>{E(t["picture"])}</p><ul>{fs}</ul></div>')
+        h.append(f'<div class="tk"><div class="hd">Take {t["take"]} · {E(t["genders"])}</div><div class="meta">{E(t["beat"])}<br>{E(t.get("framing", "") + " · " if t.get("framing") else "")}{E(t["light"])}<br><b>{E(t["place"])}</b></div><p>{E(t["picture"])}</p><ul>{fs}</ul></div>')
     h.append('</div></div>')
 h.append('</section>')
 CSS = ('<style>#s-takes .stats{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}#s-takes .stats div{border:1px solid var(--line);border-radius:10px;padding:8px 14px;min-width:110px}#s-takes .stats b{display:block;font-size:22px}#s-takes .stats span{color:var(--mut);font-size:13px}'

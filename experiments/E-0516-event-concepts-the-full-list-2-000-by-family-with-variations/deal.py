@@ -8,12 +8,11 @@ ARCH = {g: [a['name'] for a in A if a['gender'] in ('any', g)] for g in ('man', 
 # bodyWeights, exported to body-weights.json), as a unit's body is dealt in the game
 BW = json.load(open('body-weights.json'))
 PEOPLES = ['northerner', 'westerner', 'easterner', 'southerner', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc']
-# point 1510 (the designer: "the previous one was way richer etc", "the new ones feel flat/empty"): four lively moments, never a quiet aside
-BEATS = ['the build-up: the moment about to happen, everyone in motion', 'the peak: the moment itself', 'the twist: the surprise or the turn in it', 'the payoff: the result, everyone reacting']
+BEATS = ['the start: just before the moment', 'the peak: the moment itself', 'the after: what it left', 'a quiet aside: a close, small detail of it']
 FRAMES = ['wide shot, the whole place', 'mid shot, waist up', 'close-up on the faces', 'over one figure\'s shoulder', 'low angle, looking up', 'high angle, looking down', 'side view, in profile', 'from behind the figures, toward what they face']
-LIGHTS = ['misty golden dawn', 'bright noon sun', 'golden late afternoon', 'red dusk', 'night, firelight', 'warm lamplight or candlelight', 'blue moonlight and torches', 'rain with warm lit windows', 'falling snow and lanterns', 'storm light', 'sunbeams through dust or steam', 'festival lanterns at night']  # no flat grey or fog (point 1510)
+LIGHTS = ['misty dawn', 'bright noon sun', 'golden late afternoon', 'red dusk', 'night, firelight', 'indoor lamplight or candlelight', 'moonlight', 'grey rain', 'falling snow', 'fog', 'storm light', 'overcast, flat grey']
 G = {'m': 'man', 'f': 'woman'}
-# (unused since point 1510) point 1508 (the designer: "for outfits i think you should do same: check the table for mercs/thralls"; "yea for the actors / archetypes etc
+# point 1508 (the designer: "for outfits i think you should do same: check the table for mercs/thralls"; "yea for the actors / archetypes etc
 # i want u to make it like that table, varied etc. it has rules for the vairation thing too right"): every figure is an actor dealt from the
 # Unit Art Roster: a merc row of its people and gender (E-0354's 810 rows, built to quotas-v4 and the character-art rules), its clothing
 # family fitting the picture's tone; a thrall or captive a row of the thrall table (E-0359). The row brings its body, archetype family,
@@ -75,10 +74,11 @@ for e in ev:
         n_other = 1 if k != 'group' else 3
         for j in range(n_other): figs.append(figure(r, 'other' if k != 'group' else f'figure {j+1}', o, hot))
         takes.append({'take': i + 1, 'genders': label, 'beat': beats[i], 'framing': frames[i], 'light': lights[i], 'figures': figs})
-    # point 1510 (the designer: "still not as good as before. i think you dont want to deal a specific actor."): no actor rows and no
-    # dealt framing (the frame line sets the view, as E-0517's did); each figure keeps its people, a body type by the game's quota and an
-    # archetype, and the writer describes it in a few natural words
-    for t in takes: t.pop('framing', None)
+    ra = random.Random(int(hashlib.md5((e['id'] + 'actor').encode()).hexdigest()[:12], 16)); th = thrall_roles(e.get('cast', ''))
+    for t in takes:
+        for f in t['figures']:
+            f['actor'] = actor(ra, f['people'], f['gender'], e['picture'], f['role'] in th)
+            f['body'] = f['actor'].get('body', f['body']).capitalize(); f['archetype'] = f['actor'].get('archetype_family', f['archetype'])
     out.append({'concept': {x: e[x] for x in ('id', 'family', 'star', 'side', 'title', 'triggers', 'cast', 'effects', 'moment', 'picture')}, 'deal': takes})
 os.makedirs('chunks', exist_ok=True)
 N = 18; size = -(-len(out) // N)
