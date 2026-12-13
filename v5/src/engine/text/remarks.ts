@@ -16,6 +16,7 @@ import type { GameState, Merc, Quest, Run } from '../types';
 import { findMerc, findUnit, hash } from '../util';
 import { hashDeal } from './atoms';
 import { factionTie, questWar } from '../factions/relations';
+import { CONDITIONS, REGION } from '../events';
 
 /** a faction's name without its leading article ("the The Throne" never) */
 export const bare = (name: string): string => name.replace(/^The /, '');
@@ -23,7 +24,7 @@ export const bare = (name: string): string => name.replace(/^The /, '');
 /** a squad merc's match on the quest: who, what it is in words, and whether it suits them (sure) or works against them */
 export interface Match { id: string; about: string; sure: boolean; tie?: boolean } // tie: a faction tie (point 1311), dealt first
 /** a dealt remark: a merc's match with lines from its archetype's pool, or (no id) the quest's own odd term */
-export interface Remark { id?: string; about: string; sure?: boolean; like?: string[]; tie?: boolean }
+export interface Remark { id?: string; about: string; sure?: boolean; like?: string[]; tie?: boolean; cond?: boolean } // cond: a quest condition (point 1470), dealt first
 
 const POOL: Readonly<Record<string, { sure: readonly string[]; worried: readonly string[] }>> = pool;
 /** D-1103 point 1178: a damage type as the thing a merc brings */
@@ -82,6 +83,22 @@ export function squadMatches(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'i
   return out;
 }
 
+/**
+ * D-1103 point 1470 (the designer: "merc should comment when doing modded quests from events, eg blood moon, the +25% enemies from region
+ * mods"): each quest condition stamped on the card (Blood Moon, Dread Fog, a region's danger or boon; events/read.ts questStamp) as plain
+ * word of it, dealt first (dealRemarks), so the intro speaks of it. No numbers (stat words get copied into the lines, E-0468).
+ */
+export function condOdd(q: Pick<Quest, 'conds'>): string[] {
+  return (q.conds ?? []).flatMap(name => {
+    const c = Object.values(CONDITIONS).find(x => x.name === name), e = c?.effect;
+    if (!c || e?.kind !== 'quest') return [];
+    const parts = [e.foes ? `the foes are ${e.foes > 0 ? 'stronger' : 'weaker'}` : '', e.startHp != null ? 'the squad sets out worn thin before the first blow' : '',
+      e.rewards ? `the spoils are ${e.rewards > 0 ? 'richer' : 'poorer'}` : '', e.gold ? `the client pays ${e.gold > 0 ? 'more' : 'less'} gold` : ''].filter(Boolean);
+    const has = /[^s]s$/.test(c.name) ? 'have' : 'has';
+    return parts.length ? [`word is the ${c.name} ${has} come${e.region ? ` to ${REGION[e.region]?.name ?? 'those parts'}` : ''}: ${parts.join(', and ')}`] : [];
+  });
+}
+
 const RISK = ['', 'someone may well get hurt on this job', 'someone will more likely than not get hurt on this job', 'someone will almost surely get hurt on this job'];
 /** D-1103 point 1176: the quest's own odd terms (a faction's weird mod no squad merc answers, the foes' elite mod), as rumour or the client's wish */
 export function questOdd(s: GameState, q: Quest, squad: readonly string[], items?: Run['items']): string[] {
@@ -109,14 +126,15 @@ export function dealRemarks(s: GameState, run: Pick<Run, 'squad' | 'quest' | 'it
   const q = run.quest, key = `${s.seed}:${q.id}:${run.squad.join(',')}:remark`;
   // D-1103 point 1330: a quest taking a side in a conflict is a remark any merc may make, dealt first with the faction ties
   const war = questWar(s, q.faction);
-  const all: Remark[] = [...(war ? [{ about: `the job takes the ${bare(war.client.name)}'s side in their ${war.shape.toLowerCase()} with the ${bare(war.foe.name)}`, tie: true }] : []),
+  const all: Remark[] = [...condOdd(q).map(about => ({ about, cond: true })), // point 1470: the quest's conditions first
+    ...(war ? [{ about: `the job takes the ${bare(war.client.name)}'s side in their ${war.shape.toLowerCase()} with the ${bare(war.foe.name)}`, tie: true }] : []),
     ...questOdd(s, q, run.squad, run.items).map(about => ({ about })), ...squadMatches(s, run)];
-  const order = all.map(r => [r, hash(`${key}:${r.about}`)] as const).sort((a, b) => Number(!!b[0].tie) - Number(!!a[0].tie) || a[1] - b[1]).map(x => x[0]); // point 1311: a faction tie first
+  const order = all.map(r => [r, hash(`${key}:${r.about}`)] as const).sort((a, b) => Number(!!b[0].cond) - Number(!!a[0].cond) || Number(!!b[0].tie) - Number(!!a[0].tie) || a[1] - b[1]).map(x => x[0]); // point 1311: a faction tie first
   const n = run.squad.length > 1 && hash(`${key}:two`) % 2 === 0 ? 2 : 1, out: Remark[] = [];
   for (const r of order) if (out.length < n && !out.some(x => x.id === r.id)) out.push(r);
   return out.map(r => {
     const m = r.id ? findMerc(s, r.id) : undefined, p = m && poolOf(s, m);
-    const { tie: _t, ...rest } = r; // the prompt's remark carries no flag
+    const { tie: _t, cond: _c, ...rest } = r; // the prompt's remark carries no flag
     return p ? { ...rest, like: hashDeal(`${key}:${r.id}:like`, r.sure ? p.sure : p.worried, LIKE) } : rest;
   });
 }

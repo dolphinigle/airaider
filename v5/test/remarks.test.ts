@@ -193,3 +193,22 @@ describe('D-1103 point 1330: a quest taking a side in a conflict gets the mercs\
     expect(n).toBeGreaterThan(0);
   });
 });
+
+// D-1103 point 1470 (the designer: "merc should comment when doing modded quests from events, eg blood moon, the +25% enemies from region mods")
+describe('point 1470: a quest condition on the card is a remark, dealt first', () => {
+  it('Blood Moon, a region danger and a boon in plain words, no numbers; the deal puts it first', async () => {
+    const { condOdd } = await import('../src/engine/text/remarks');
+    expect(condOdd({ conds: ['Blood Moon'] })).toEqual(['word is the Blood Moon has come: the foes are stronger, and the spoils are richer']);
+    expect(condOdd({ conds: ['Blizzard'] })[0]).toBe('word is the Blizzard has come to the north: the foes are stronger, and the spoils are richer');
+    expect(condOdd({ conds: ['Thaw Roads'] })[0]).toBe('word is the Thaw Roads have come to the north: the client pays more gold');
+    expect(condOdd({ conds: ['Dread Fog'] })[0]).toMatch(/worn thin.*richer/);
+    expect(condOdd({ conds: ['Shaft Collapse', 'nope'] })).toEqual([]);
+    for (const seed of [1, 2, 3]) {
+      const s = depart(seed, 0), run = s.quest.run!;
+      const got = dealRemarks(s, { ...run, quest: { ...run.quest, conds: ['Blood Moon'] } });
+      expect(got[0]!.about).toMatch(/^word is the Blood Moon/);
+      expect(got[0]).not.toHaveProperty('cond');
+      expect(got.every(r => !/\d/.test(r.about) || !r.about.startsWith('word is the'))).toBe(true);
+    }
+  });
+});
