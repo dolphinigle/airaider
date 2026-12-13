@@ -25,7 +25,7 @@ export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
 /** D-1103 point 1447 (the designer: "war room, contract office, arsenal should NOT cost prestige."): the quest and request buildings
  *  that, like the Prestige buildings (point 1289), cost no Prestige: their research, build, upgrades and gold levels. */
-export const PRESTIGE_FREE: ReadonlySet<string> = new Set(['War Room', 'Contracts Office', 'Arsenal']);
+export const PRESTIGE_FREE: ReadonlySet<string> = new Set(['War Room', 'Contracts Office', 'Arsenal', 'Warehouse']); // point 1482 (the designer: "warehouse shouldnt cost prestige")
 /** Point 1289, point 1447: a building whose every purchase holds no Prestige (the Prestige buildings and PRESTIGE_FREE). */
 export const costsNoPrestige = (name: string): boolean => isPrestigeBuilding(name) || PRESTIGE_FREE.has(name);
 /** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */

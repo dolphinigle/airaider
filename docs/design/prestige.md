@@ -113,6 +113,7 @@ Click Prestige in the top bar during planning, or open Prestige from Base. The m
 - **No Disable (point 1291):** the designer, "Remove Disable": every upgrade bought stays on, and nothing refunds goods or gold (D-0307, D-0308).
 - **Prestige buildings hold no Prestige at all (D-1103 point 1289):** the designer, "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral". Building one (its research, paid with the build), its upgrades and its gold levels cost no ◆, and their entries count nothing in use, an older save's included; so going short can never stop the company from building or growing the buildings that make Prestige. (This replaces Claude's earlier reading that buying still counted them.)
 - **The War Room, the Contracts Office and the Arsenal hold no Prestige either (D-1103 point 1447):** the designer, "war room, contract office, arsenal should NOT cost prestige." The same rule as the Prestige buildings (`costsNoPrestige`, base/tree.ts `PRESTIGE_FREE`): their research, upgrades and gold levels cost no ◆, and their entries count nothing in use, an older save's included.
+- **The Warehouse holds none either (D-1103 point 1482):** the designer, "warehouse shouldnt cost prestige". It joins `PRESTIGE_FREE`.
 
 ## No reward for micromanagement
 

@@ -315,7 +315,7 @@ describe('the Base report\'s speech bubbles (ui-ai.md checklist 19, 21; D-0320)'
     expect(reqs.length).toBe(1);
     const req = reqs[0]!;
     if (req.kind !== 'report') throw new Error('no report request');
-    expect(req.speakers.map(x => [x.unit, x.about])).toEqual(s.report!.notes!.map(n => [n.unit, n.why])); // D-0600: the one list
+    expect(req.speakers.filter(x => !x.paper).map(x => [x.unit, x.about])).toEqual(s.report!.notes!.map(n => [n.unit, n.why])); // D-0600: the one list; D-1187: a headline's comment rides along as a paper speaker
     expect(req.speakers.length).toBeGreaterThanOrEqual(2);
     expect(req.speakers.length).toBeLessThanOrEqual(P.ai.reportMax);
     expect(new Set(req.speakers.map(x => `${x.unit}:${x.about}`)).size).toBe(req.speakers.length); // D-1180: a merc may speak twice, never twice of one thing
@@ -325,10 +325,10 @@ describe('the Base report\'s speech bubbles (ui-ai.md checklist 19, 21; D-0320)'
     if (req.kind !== 'report') throw new Error('no report request');
     const out = Object.fromEntries(req.speakers.map((_, i) => [`n${i + 1}`, i === 0 ? 'Lost 3 teeth out there.' : 'Bread was burnt again.']));
     const after = step(s, { t: 'aiText', id: req.id, out }).state;
-    expect(after.report!.bubbles).toEqual(req.speakers.slice(1).map(x => ({ unit: x.unit, line: 'Bread was burnt again.', about: x.about })));
+    expect(after.report!.bubbles).toEqual(req.speakers.slice(1).filter(x => !x.paper).map(x => ({ unit: x.unit, line: 'Bread was burnt again.', about: x.about }))); // D-1187: a paper speaker's line goes to its headline, not a bubble
     expect(after.rng).toEqual(s.rng);
     const next = step(s, choices(s).find(c => c.id === 'next')!.cmd).state;
-    expect(aiRequests(next).some(r => r.kind === 'report')).toBe(false);
+    expect(aiRequests(next).some(r => r.kind === 'report' && !r.speakers.some(x => !!x.paper))).toBe(false); // D-1187: one that writes a headline's comment stays for the paper
   });
 });
 

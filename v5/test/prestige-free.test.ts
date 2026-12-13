@@ -6,9 +6,11 @@ import { researchCost } from '../src/engine/base/actions';
 import { PRESTIGE_FREE, nodeCost, treeOf, goldLevelCost, costsNoPrestige } from '../src/engine/base/tree';
 import { prestigeInUse } from '../src/engine/base/rules';
 
-describe('point 1447: the War Room, Contracts Office and Arsenal cost no Prestige', () => {
+// Point 1482 (the designer: "warehouse shouldnt cost prestige"): the Warehouse joins them.
+describe('points 1447, 1482: the War Room, Contracts Office, Arsenal and Warehouse cost no Prestige', () => {
   it('research, every upgrade and gold level: 0 Prestige; another building still pays', () => {
     const s = newGame({ seed: 1 });
+    expect(PRESTIGE_FREE.has('Warehouse')).toBe(true);
     for (const b of PRESTIGE_FREE) {
       expect(costsNoPrestige(b)).toBe(true);
       expect(researchCost(s, b), b).toBe(0);

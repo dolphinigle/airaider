@@ -85,7 +85,7 @@ export const HABITS = {
   reliquaryWant: 80,      // D-1179: the Reliquary's research and build once a relic or a relic Unknown is owned (it opens the Relic menu), else reliquaryIdle
   reliquaryIdle: 30,
   warehouseWant: 60,      // D-0976: the Warehouse's research while consumables wait in the Inventory (else warehouseIdle): it opens them
-  warehouseIdle: 25,
+  warehouseIdle: 0,       // D-1103 point 1482: with the Warehouse free of Prestige (no longer gated by it), an empty one waited until an item comes in: at 25 it went up in week 1 on every seed with nothing to open, and took the wood and gold the Tavern needed (seed 6's mercs sat Morale-held at week 3)
   warehouseStep: 45,      // D-0968: the Warehouse's tier-2 step (◆3 and 150 gold) brings the plain decay rates back from x1.15: a sensible early buy
   combineWant: 50,        // D-0968: the Warehouse's steps to the Combinator and the Combinator itself while two loose relics fit no open slot
   attrSpread: 40,         // D-0966: the attribute trade on a unit whose highest and lowest rolled attributes stand this far apart (tenths)
