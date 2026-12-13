@@ -13,7 +13,7 @@
 import type { BrokerRequest, Choice, Convert, GameState, Merc } from '../../engine/types';
 import { ALL_SKILLS, raceLabel, type SkillName } from '../../engine/data';
 import {
-  PIT, PENS, captiveConvertHint, captiveConvertNote, convertForecast, convertTrainer, captivePrice, captiveWants, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
+  PIT, PENS, lessonLine, lessonsOf, captiveConvertHint, captiveConvertNote, convertForecast, convertTrainer, captivePrice, captiveWants, freeCells, freePens, lessonsFor, marketSale, openRequests, penCap, pensFull, pensLines,
   pensOpen, pensWaiting, pitXp, requestAskText, worthLevel, requestMatches, requestNear, requestWeeksLeft, skillBar, skillXpNeed, starCap, traitGlyph,
 } from '../../engine/index';
 import { byId, findChoice } from '../look';
@@ -53,17 +53,27 @@ function ObedienceTile({ s, c }: { s: GameState; c: Merc }) {
   );
 }
 
-/** D-1188, D-1244: the captive card's Make a thrall / Win over buttons: each starts its conversion lesson at the Pit with the best Trainer for it, weeks on it (or why not). */
-function ConvertButtons({ s, cs, send, c }: Cs & { c: Merc }) {
+/** D-1188, D-1244: the captive card's Make a thrall / Win over buttons: each starts its conversion lesson at the Pit with the best Trainer
+ *  for it (convertTrainer, as the Train popup's ConvertRows), weeks on it, or says why not. D-1103 point 1487 (the designer: "bug? making a
+ *  thrall doesnt select the trainer?"): it sent the first listed conversion choice, whichever Trainer that was, not the best one. */
+function ConvertButtons({ s, act, c }: { s: GameState; act: ScreenProps['act']; c: Merc }) {
+  const running = lessonsFor(s, c.id).find(l => l.convert);
   const btn = (to: Convert) => {
-    const t = convertTrainer(s, to, c.id);
-    const ch = cs.find((x): x is Choice => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.convert === to);
-    const f = t ? convertForecast(s, c, t, to) : null;
-    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? (to === 'thrall' ? `put a merc Trainer with Intimidation (any level) in the ${PIT}` : `put a merc Trainer with Leadership in the ${PIT}`) : f?.refused || undefined;
-    return <ChoiceBtn key={to} c={ch} send={send} kind="small" title={ch?.label} why={why}>{to === 'thrall' ? '⛓ Make a thrall' : '🤝 Win over'}{ch && f ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}</ChoiceBtn>;
+    const t = convertTrainer(s, to, c.id), f = t ? convertForecast(s, c, t, to) : null, on = running?.convert === to;
+    const why = !s.base.buildings[PIT] ? `build the ${PIT}` : !t ? (to === 'thrall' ? `put a merc Trainer with Intimidation (any level) in the ${PIT}` : `put a merc Trainer with Leadership in the ${PIT}`) : f?.refused || '';
+    return (
+      <button key={to} type="button" className="btn small" disabled={!!why || on} data-testid={`convert-${to}`}
+        onClick={() => t && f && act({ t: 'lesson', building: PIT, student: c.id, trainer: t.id, skill: f.skill, target: 0, convert: to })}
+        data-trainer={t && !why ? t.name : undefined} {...tip([to === 'thrall' ? 'Make a thrall' : 'Win over', why || (t && f ? `${t.name} teaches it: ${to === 'thrall' ? '1 week' : `${f.left} weeks`}` : null), on ? 'running now' : null])}>
+        {to === 'thrall' ? '⛓ Thrall' : '🤝 Win over'}{t && f && !why ? ` · ${to === 'thrall' ? '1 wk' : `${f.left} wk`}` : ''}
+      </button>
+    );
   };
   return <>{btn('thrall')}{btn('merc')}</>;
 }
+
+/** The Pit's one line: its running lessons, or that none runs. */
+const pitLine = (s: GameState): string => { const ls = lessonsOf(s, PIT); return ls.length ? ls.map(l => lessonLine(s, l)).join('; ') : 'no lesson this week: tap to pick one'; };
 
 function CaptiveCard({ s, cs, send, act, c }: Cs & { act: ScreenProps['act']; c: Merc }) {
   const sell = findChoice(cs, 'sell', x => x.id === c.id), note = captiveConvertNote(s, c);
@@ -74,7 +84,7 @@ function CaptiveCard({ s, cs, send, act, c }: Cs & { act: ScreenProps['act']; c:
   return (
     <div className="pn-card" data-testid="captive">
       <span className="pn-face">
-        <PortraitCard m={c} size="lg" stars c={open} send={send} testid="captive-face" tip={[c.name, `💰 worth ${price}`, ...captiveWants(s, c).map(w => `⚖️ ${w}`), 'Open its card']} />
+        <PortraitCard m={c} size="sm" stars c={open} send={send} testid="captive-face" tip={[c.name, `💰 worth ${price}`, ...captiveWants(s, c).map(w => `⚖️ ${w}`), 'Open its card']} />
       </span>
       <div className="pn-body">
         <span className="pn-who">{who.map(t => t.kind === 'race' ? <Chip key={t.name} size="sm" icon={<TraitArt kind={t.kind} name={t.name} />} text={raceLabel(t.name)} tip={[raceLabel(t.name), 'Race']} /> : <span key={t.name} className="pn-ti" {...tip([t.name, t.kind])}><TraitArt kind={t.kind} name={t.name} /></span>)}</span>
@@ -84,11 +94,12 @@ function CaptiveCard({ s, cs, send, act, c }: Cs & { act: ScreenProps['act']; c:
         {run // D-1103 point 1080: on the run, nothing can be done with it until its escape card is won
           ? <p className="warnline" data-testid="captive-escaping">🏃 On the run: win "{run.title}" on the board to catch {c.name}; left or lost, {c.name} is gone for good.</p>
           : <>
-            <p className={note ? 'warnline' : 'note'} data-testid="captive-convert">⛓ {note || captiveConvertHint(s, c)}</p>
-            <span className="pn-acts">
+            {note && <p className="warnline" data-testid="captive-convert">⛓ {note}</p>}
+            <span className="pn-acts">{/* point 1487 (the designer: "captive menu should be more compact"): the how-to line rides the ⓘ */}
+              {!note && <span className="pn-info" tabIndex={0} data-testid="captive-convert" {...tip(['Make a thrall or win over', captiveConvertHint(s, c)])}>ⓘ</span>}
               <TrainButton s={s} act={act} m={c} />{/* D-1103 point 1472: each skill with its best Trainer and weeks, one tap */}
               <ChoiceBtn c={sell} send={send} kind="small" title={sell?.label}>🪙{sale} Sell</ChoiceBtn>
-              {!note && <ConvertButtons s={s} cs={cs} send={send} c={c} />}
+              {!note && <ConvertButtons s={s} act={act} c={c} />}
             </span>
           </>}
       </div>
@@ -131,11 +142,13 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}
       </span>} />
-      {pit && <LessonBench s={s} cs={cs} send={send} act={act} building={PIT} />}
-      {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
+      {/* point 1487 (the designer: "i just want to see my list of captives and have to scroll down since you merge it with training
+          menu"): the captives first, then the Broker's requests, then the Training Pit's bench folded under its one line */}
       {ro.pens.length
         ? <div className="pn-grid">{ro.pens.map(c => <CaptiveCard key={c.id} s={s} cs={cs} send={send} act={act} c={c} />)}</div>
         : <p className="note pn-empty">⛓ No captives yet: keep one on Unknowns</p>}
+      {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
+      {pit && <details className="pn-pit" data-testid="pit-bench" open={lessonsOf(s, PIT).length > 0}><summary>🎯 {PIT}: {pitLine(s)}</summary><LessonBench s={s} cs={cs} send={send} act={act} building={PIT} /></details>}
       {back.length > 0 && <div className="row" data-testid="to-pens"><span className="note">↩ Back to the pens (free, keeps its skills, traits and Obedience):</span>
         {back.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>↩ {s.roster.thralls.find(t => t.id === (c.cmd as { unit: string }).unit)?.name ?? '?'}</ChoiceBtn>)}</div>}
       <Rest cs={cs} send={send} handled={['sell', 'lesson', 'endLesson', 'assign', 'unassign', 'toPens', 'open']} />

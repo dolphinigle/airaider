@@ -98,3 +98,17 @@
 /* D-0813: the three limits and what is used, written out (the screens that sell a room or a cell) */
 .hs-limits { margin: 0 0 var(--s2); padding: 0; list-style: none; display: flex; flex-wrap: wrap; gap: var(--s1) var(--s3); font-size: var(--t-sm); color: var(--ink); }
 .hs-limits li.warn { color: var(--warn); font-weight: 600; }
+/* D-1103 point 1487 (the designer: "captive menu should be more compact"): the captives first, smaller cards, the Pit's bench folded */
+.pn-grid { grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); }
+.pn-card { padding: var(--s2); gap: var(--s2); }
+.pn-pit { margin-top: var(--s3); border: 1px solid var(--edge); border-radius: var(--r-md, 8px); background: var(--card); }
+.pn-pit > summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; padding: var(--s2) var(--s3); font-weight: 600; }
+.pn-pit[open] > summary { border-bottom: 1px solid var(--hair); }
+.pn-pit > :not(summary) { margin: var(--s2) var(--s3) var(--s3); }
+.pn-grid { grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: var(--s2); }
+.pn-body { gap: var(--s1); }
+.pn-skills { gap: 2px; }
+.pn-sk { min-width: 34px; padding: 2px; gap: 0; }
+.pn-sk .pn-sic { font-size: var(--i-sm, 18px); }
+.pn-acts { gap: var(--s1); }
+.pn-acts .btn.small { padding: 2px 8px; min-height: 32px; }

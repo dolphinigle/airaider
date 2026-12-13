@@ -20,6 +20,7 @@ s.base.buildings[PIT]!.jobs[0]!.workers = [trainer.id];
 s.base.output[PIT] = 2;
 if (!s.base.buildings['Prison']) s.base.buildings['Prison'] = makeBuilding('Prison');
 s.base.buildings[BROKER] = makeBuilding(BROKER);
+s.base.buildings['Captive Market'] = makeBuilding('Captive Market'); // D-1068: captives sell once the Captive Market stands
 for (const [star, level] of [[1, 3], [2, 4], [3, 6]] as const) s.roster.pens.push(newMerc(s, { captive: true, leans: (star > 1 ? [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }] : []), dropLevel: level }));
 // as if trained at the Pit already: a skill above BASE 1 (and the Obedience every request asks at its level, D-1244), so a request on it can be filled now
 const [, two, three] = s.roster.pens as [Merc, Merc, Merc];

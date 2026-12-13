@@ -1,6 +1,6 @@
 // GUI check, the Pens (D-0428): loads a save with the Prison's pens (D-1063) holding three captives, the Training Pit with a Trainer,
 // a free cell, the Contracts Office with a Captive buyer a captive fills, and a captive Stranger met (made with
-// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson, a sale, D-1244: Make a thrall on a captive card starts its conversion lesson, a captive's card and back), the buyer
+// `npx tsx test/gui/pens-save.ts <path>`). Drives the Pens screen (a lesson from a card's 🎯 Train, a sale (the Captive Market stands), D-1244: Make a thrall on a captive card starts its conversion lesson, a captive's card and back), the buyer
 // on the Contracts screen, the keep on Unknowns, the Yard's and the Pit's cards, then phone width; screenshots to --out (default test/screens/).
 //   AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port $AIRAIDER_TEST_PORT --strictPort &   (then)   node test/gui/pens.mjs --save <path> [--out <dir>] [--url http://localhost:$AIRAIDER_TEST_PORT/]
 // The AI stays off (the proxy is blocked). Exits 1 on a console error or a step that did not happen.
@@ -48,13 +48,15 @@ let st = await state();
 const pens0 = st.roster.pens.length;
 check(pens0 === 3 && (await page.locator('[data-testid="captive"]').count()) === 3, 'three captive cards on the Pens screen');
 
-// a lesson: the first card's lesson Slot, its first skill in the picker
-await click('[data-testid="captive"] [data-testid="lesson"] .k-slot');
-await click('[data-testid="lesson-pop"] .pn-pick');
-await page.waitForSelector('[data-testid="lesson"]:not([data-on=""])');
-st = await state();
-check(st.roster.pens.some(c => c.pitSkill), 'a Pit lesson set from the card');
+// a lesson (D-1103 point 1472): the first card's 🎯 Train opens its Train rows; the first row's Train starts it with its best Trainer
+await click('[data-testid="captive"] >> nth=2 >> [data-testid="train-open"]'); // the third: one in a lesson is not for sale
+await page.waitForSelector('[data-testid="train-pop"] [data-testid="train-go"]');
+await click('[data-testid="train-pop"] [data-testid="train-go"] >> nth=0');
+await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).base.lessons ?? []).some(l => !l.convert));
+check(true, 'a Pit lesson set from the card');
 await shot('pens-lesson');
+await page.keyboard.press('Escape');
+await page.waitForSelector('[data-testid="train-pop"]', { state: 'detached' });
 
 // a sale: the first card's Sell (the weak 1-star captive)
 const gold0 = st.gold;
@@ -64,10 +66,14 @@ st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
 
 // D-1244: Make a thrall on the first remaining captive (the weeks on the button) starts its conversion lesson at the Pit
-const mk = page.locator('[data-testid="captive"] button:has-text("Make a thrall")').first();
+const mk = page.locator('[data-testid="captive"] [data-testid="convert-thrall"]').first();
 check(await mk.isEnabled(), 'Make a thrall is listed with its weeks');
+const mkTrainer = (await mk.getAttribute('data-trainer'))?.split(' ')[0]; // point 1487: the button carries the best Trainer for it
 await mk.click();
 await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall'));
+st = await state();
+{ const l = st.base.lessons.find(x => x.convert === 'thrall'), t = [...st.roster.mercs, ...st.roster.thralls].find(u => u.id === l.trainer);
+  check(!!mkTrainer && t?.name.split(' ')[0] === mkTrainer, `the conversion lesson takes the Trainer its button names (${mkTrainer}, got ${t?.name})`); }
 await page.waitForSelector('[data-testid="seat-convert"]');
 check((await page.locator('[data-testid="seat-convert"]').first().textContent()).includes('make a thrall'), 'the conversion lesson\'s card says make a thrall');
 await shot('pens-convert');
@@ -81,20 +87,7 @@ await click('[data-testid="captive-lesson"] button'); // the lesson Slot opens t
 await page.waitForSelector('[data-testid="pens"]');
 await toBase();
 
-// the Captive buyer on the Contracts screen: sell the captive that fills it
-await page.locator('.hroom[data-door="contracts"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
-await page.waitForSelector('[data-testid="offer"][data-kind="captive"]');
-await shot('contracts-buyers');
-const pick = page.locator('[data-testid="offer"][data-kind="captive"] [data-testid="buyer-fill"]').first();
-check(await pick.count() > 0, 'a Captive buyer lists the captive that fills it');
-if (await pick.count()) {
-  await pick.click();
-  await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).contracts.taken.captive ?? 0) === 1);
-  st = await state();
-  check(st.contracts.taken.captive === 1 && st.roster.pens.length === pens0 - 2, 'a captive sold to a Captive buyer');
-  await shot('contracts-sold');
-}
-await toBase();
+// (the Broker's Hall requests have their own check since D-1264: test/gui/fetch.mjs)
 
 // Unknowns: the met captive Stranger, kept into a pen
 await click('[data-door="unknowns"]');
@@ -103,7 +96,7 @@ await shot('unknowns-met');
 await click('button:has-text("Keep in pen")');
 await page.waitForFunction(() => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.met.length === 0);
 st = await state();
-check(st.roster.pens.length === pens0 - 1, 'the met captive kept into a pen');
+check(st.roster.pens.length === pens0, 'the met captive kept into a pen'); // one sold, one kept
 await toBase();
 
 // the Yard's card opens the Pens; the Pit's card lists the lessons
