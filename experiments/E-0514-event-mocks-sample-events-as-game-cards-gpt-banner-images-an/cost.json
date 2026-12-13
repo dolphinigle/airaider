@@ -473,5 +473,100 @@
   },
   "cost": 0.01639,
   "secs": 17
+ },
+ {
+  "at": "2026-12-13T09:15:23.113Z",
+  "tag": "ev-wedding",
+  "usage": {
+   "input_tokens": 842,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 266
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1185
+  },
+  "cost": 0.01623,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T09:15:40.175Z",
+  "tag": "ev-faiths",
+  "usage": {
+   "input_tokens": 846,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 270
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1189
+  },
+  "cost": 0.01625,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T09:15:56.782Z",
+  "tag": "ev-kitchen",
+  "usage": {
+   "input_tokens": 820,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 244
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1163
+  },
+  "cost": 0.01612,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T09:16:13.659Z",
+  "tag": "ev-comfort",
+  "usage": {
+   "input_tokens": 842,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 266
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1185
+  },
+  "cost": 0.01623,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T09:16:31.895Z",
+  "tag": "ev-brew",
+  "usage": {
+   "input_tokens": 828,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 252
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1171
+  },
+  "cost": 0.01616,
+  "secs": 18
  }
 ]

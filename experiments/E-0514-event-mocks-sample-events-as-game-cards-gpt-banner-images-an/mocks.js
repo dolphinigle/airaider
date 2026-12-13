@@ -38,10 +38,15 @@ const hero=EV.find(e=>e.id==='healer');
 document.getElementById('hero').innerHTML=`<div class="art"><img src="img/healer.jpg" alt="${esc(hero.t)}"></div><div class="body good"><div class="wk">Week 23 · This week's event</div>${inner(hero)}<button type="button" class="ok">Good news</button></div>`;
 const grid=document.getElementById('cards');
 grid.innerHTML=EV.map(e=>`<article class="ev ${e.good?'good':'bad'}" data-k="${e.k}" data-g="${e.good?'good':'bad'}"><div class="art">${art(e)}</div><div class="body">${inner(e)}</div><footer class="val">${val(e)} <i>${e.img?'GPT picture':'Sprites on location'}.</i></footer></article>`).join('');
-const card=e=>`<article class="ev c ${e.good?'good':'bad'}"><div class="art">${art(e)}</div><div class="body">${inner(e)}</div><footer class="val">${val(e)} <i>A GPT picture of the place, the cast's sprites on its floor.</i></footer></article>`;
-// tab 5 (D-1103 point 1476): the unit and life events on their own GPT picture of the place, the sprites standing on its floor
-const POS={kitchen:['bg-kitchen',[24]],brothers:['bg-workyard',[24,76]],faiths:['bg-shrine',[36,64]],comfort:['bg-laundry',[31,74]],nails:['bg-smithy',[72],50],brew:['bg-apothecary',[66]],lessons:['bg-library',[57,80]],wedding:['bg-wedding',[24,76]]};
-const EV2=EV.filter(e=>POS[e.id]).map(e=>({...e,id:e.id+'2',bg:POS[e.id][0],u:e.u.map((u,i)=>{const v=[...u];v[2]=POS[e.id][1][i];if(POS[e.id][2])v[7]=POS[e.id][2];return v})}));
+// tab 5, round 3 (the designer: "the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left"):
+// the event's full painted picture, and the cast's real sprites playing their moment in a small corner stage at the bottom left
+const FULL=['wedding','faiths','kitchen','comfort','brew'];
+// the cast picks the picture's version (the designer: "yea so for example, say a wedding. then it should pick the genders that match")
+const VER={wedding:['Mixed','Ursa, a woman, and Corin, a man'],faiths:['Mixed','Ilse, a woman, and Renko, a man'],kitchen:['Men only','Brakka, a man','Mock note, not on the real card: this picture was drawn before the rule, so its cook is Brakka but the queue behind him is mixed. The men-only redraw would pass the $0.50 cap.'],comfort:['Mixed','Mio, a woman, and Tano, a man'],brew:['Women only','Vessa, a woman']};
+const EV2=FULL.map(id=>EV.find(e=>e.id===id)).map(e=>({...e,id:e.id+'2',pic:'ev-'+e.id,u:e.u.map((u,i,a)=>{const v=[...u];v[2]=a.length===1?50:i?72:28;return v})}));
+const corner=e=>`<div class="pc"><img src="img/${e.pic}.jpg" alt="${esc(e.t)}" loading="lazy"><button type="button" class="scene corner${e.id==='comfort2'?' r':''}" data-id="${e.id}" aria-label="The cast: play the scene again">${e.u.map(u=>`<span class="u${u[3]?' flip':''}${u[6]?' th':''}" style="left:${u[2]}%"><span class="sh"></span><img class="fig" alt="${esc(u[1])}" src="a/${u[0]}-${u[5]}.webp"><span class="nm">${esc(u[1])}</span></span>`).join('')}</button></div>`;
+const verLine=e=>{const v=VER[e.id.replace(/2$/,'')];return v?`<p class="ver2"><b>Picture: ${esc(v[0])}</b>, to match ${esc(v[1])}.${v[2]?` <span class="warn">${esc(v[2])}</span>`:''}</p>`:''};
+const card=e=>`<article class="ev c ${e.good?'good':'bad'}"><div class="art">${corner(e)}</div><div class="body">${inner(e)}${verLine(e)}</div><footer class="val">${val(e)} <i>Full GPT picture; the cast's sprites in the corner.</i></footer></article>`;
 const grid2=document.getElementById('cards2');grid2.innerHTML=EV2.map(card).join('');
 for(const b of document.querySelectorAll('.filt button'))b.addEventListener('click',()=>{
   const f=b.dataset.f;for(const x of document.querySelectorAll('.filt button'))x.classList.toggle('on',x===b);

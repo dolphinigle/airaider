@@ -6,7 +6,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 const here = path.dirname(fileURLToPath(import.meta.url));
-const CAP = 0.47, EST = 0.03; // dollars: the designer's 0.5 for the whole experiment, less a margin; a call's top estimate (measured $0.016)
+const CAP = 0.50, EST = 0.017; // round 3: the designer's $0.50 cap itself, one measured call ($0.0163) of margin; // dollars: the designer's 0.5 for the whole experiment, less a margin; a call's top estimate (measured $0.016)
 
 const STYLE = 'Style: clean modern game illustration with crisp dark lineart, flat color blocks, soft cel shading, bright warm lighting and vivid saturated colors, cheerful like a modern anime mobile game. No text, letters or numbers anywhere.';
 const STYLE_REF = 'The attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading, palette and light). Take only the style from it, none of its content or layout.';
@@ -23,6 +23,16 @@ export const PROMPTS = {
   strongbox: 'The work yard of a mercenary fort in sunshine: two adult mercenaries digging a new trench have just uncovered an old iron-bound strongbox; its lid is open and gold coins spill out and glitter; one laughs and leans on her shovel, the other kneels and lifts a double handful of coins.',
   war: 'A battle seen from a little distance on a snowy hillside: on the left, northern warriors in furs with round painted shields and axes under a pale blue banner with a white wolf\'s head; on the right, western knights in plate armour on horseback under a red banner with a gold lion; the two lines crash together in the middle, snow and banners whipping in the wind, mountains behind. Heroic, not gory: no blood.',
 };
+
+// round 3 (the designer: "the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left"):
+// a unit or life event's full picture with painted people acting it out, its cast matching the sprites' peoples and genders
+Object.assign(PROMPTS, {
+  'ev-wedding': 'At the open timber gate of a mercenary fort dressed with garlands of white and pink flowers on a spring day: a green-skinned orc woman bride in a simple white-and-green dress with flowers in her braided hair and a tall fair-haired western man groom in a smart blue coat hold hands and laugh under an arch of flowers, while the company cheers around them, men and women of mixed peoples throwing petals, a feast table with a big cake behind.',
+  'ev-faiths': 'In a small candle-lit shrine room of a mercenary fort: a slim elf priestess in pale robes, a lit taper in her hand, turns from the altar candles and glares at an eastern man in a rogue\'s dark leather coat who leans on a pillar with his arms folded and a sly half-smile, asking his question; one candle has toppled over on the altar between them, a curl of smoke rising. Tense and a little comic, not grim.',
+  'ev-kitchen': 'In the warm kitchen of a mercenary fort: a big, burly green-skinned orc cook in an apron proudly ladles stew from a huge steaming black pot over the hearth, while hungry mercenaries of mixed peoples, men and women, line up with wooden bowls; one at the front already scrapes her bowl clean and grins.',
+  'ev-comfort': 'In a steamy laundry of a mercenary fort: a nervous dark-skinned southern man in plain, worn work clothes with a simple iron collar, a bonded servant, kneels on the floor to gather a spilled basket of wet white sheets; a kind woman with cat ears and a tail, in a healer\'s apron, kneels beside him and helps pick them up with a gentle, quiet smile; washtubs and hanging sheets behind. Warm and tender.',
+  'ev-brew': 'In the apothecary of a mercenary fort: a dragon-horned woman with a few scales on her cheeks and a scaled tail, in an alchemist\'s apron, lifts a round glass flask of glowing red healing potion out of a small bubbling cauldron, delighted, beside a pile of leftover roots and peelings on the worktable; jars and drying herbs all around.',
+});
 
 // round 2 (D-1103 point 1476): a unit event's backdrop, a place with no people, for the cast's sprites to stand on
 const STAGE = 'A backdrop for a game scene: the place only, with no people or animals in it anywhere, seen straight on from the front at eye level, like a stage set. The floor fills the whole bottom quarter of the picture, from three quarters of the way down to the very bottom edge and from the left edge to the right edge: one flat, level, open floor, empty, with nothing standing or lying on it, running on past the bottom edge toward the viewer. Everything else stands at the back of that floor, its feet on the three-quarter line. Scale: a standing adult on the floor would be about half the picture\'s height, so the furniture is sized to match.';

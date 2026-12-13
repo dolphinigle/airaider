@@ -5,7 +5,7 @@ date: 2026-12-13
 status: done
 type: lab
 question: What do D-1261/D-1262 events look like as the player meets them (art, stars, why, effect, flavor), and can a cheap GPT banner carry a world event?
-verdict: Sixteen sample events mocked as game cards (tab 4); round 2 (tab 5) puts unit and life events' sprites on a GPT picture of their place, and shows two world events in male, female and mixed versions; 25 medium calls, $0.408 of the $0.50 cap. For the designer's review.
+verdict: Sixteen sample events mocked as game cards (tab 4); after the designer's correction, tab 5 shows unit and life events as a full painted picture matched to the cast's genders, with the cast's sprites in a corner stage; people-free backdrops were rejected; 30 medium calls, $0.489 of the $0.50 cap.
 decisions: [D-1261, D-1262]
 commit:
 ---
@@ -81,8 +81,30 @@ The designer, on tab 4 (D-1103 point 1476): "add note for events: have three ver
 
 **Verdict.** The combination reads better than a bare room: the event's own props tell the moment, and the cast still plays its scene. A backdrop is $0.016, so three variations a place is cheap. What's left is the sprites' lighting: a per-scene tint or rim light, and the scale read from the unit's height as the game's Sprite does. Those are engine work for the build.
 
+## Round 3: the full picture, the cast in the corner
+
+The designer rejected round 2's combination: "no thats not what i mean. what i meant is the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left or something. the mercless one isnt very good". Then, on the versions: "yea so for example, say a wedding. then it should pick the genders that match". Both are in design/event-design.md's Presentation: every event, unit and life events included, shows a full GPT picture with painted people; the cast's sprites play the moment in a corner stage; and the event's cast picks the male, female or mixed version.
+
+**Setup.**
+- `gen.mjs ev-wedding|ev-faiths|ev-kitchen|ev-comfort|ev-brew`: five unit and life events, each a full picture whose people match its sprite cast's peoples and genders. The cast is the orc woman and the western man, the elf woman and the eastern man, the orc cook, the catfolk woman and the southern man, and the dragonkin woman.
+- On tab 5, each card's picture is 3:2. A framed corner stage (44% × 44%, bottom left; on the right for Quiet Comfort) runs the same sprite animation, and a "Picture:" line names the version and why. Round 2's backdrops sit in a collapsed "Rejected" note, and the three-version row stays.
+- `shot.mjs` takes the screenshots.
+
+**Result.**
+- **Spend:** 5 calls, $0.081. **$0.489 in all**, 30 calls, under the $0.50 cap. No redos were possible or needed.
+- **Pictures (Haiku):** all 5 were keep. Each matches its brief with no text, no childlike figure and no anatomy faults; the wedding couple's joined hands are a little tangled.
+- **Cards (Haiku screenshot reads):** after two fixes, the sprites read with no clipping and the tags are whole.
+  - The fixes: the pictures were first missing from the page, and the sprites' heads were clipped by the corner's top edge.
+  - The corner hides no key action on 4 cards. On Quiet Comfort it was moved to the right, where it still covers the cat-eared woman's lower body.
+  - At card size, the wedding reads as a crowd: the couple is not easy to pick out.
+- **Gender match:**
+  - Wedding, Clash of Faiths and Quiet Comfort are mixed, and Shaman's Brew is women only, each matching its cast.
+  - **Kitchen Pride does not match.** It was drawn before the rule, with a mixed queue behind the orc cook. By the rule it should be men only (Brakka alone), and the redraw would pass the cap. The card says so in a mock note.
+
+**Verdict.** A full painted picture with a small corner cast keeps the illustration the designer liked and still shows who it happened to. The cast decides the picture's gender version, so a picture is prompted only after its cast is set. Open: the corner's size and side per picture (it can cover the action), and whether the couple at a wedding should be drawn larger.
+
 ## Next
 
-- The designer's review of tabs 4 and 5.
+- The designer's review of tabs 4 and 5 (round 3).
 - The faction war's value waits on a WP price for favour (row 24).
 - Small props, like the cough bottle, need to be big in the prompt to read at card size.

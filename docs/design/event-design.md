@@ -232,11 +232,17 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 - its AI line rides the report call as every event's flavor does, so the moment's own call is saved.
 
 **Presentation.**
-- **Economy, quest, calendar, faction and company-mood events** show the planned GPT image per event (its banner card).
-- **Unit events, and life events like a wedding,** show the cast as sprites on location. That is the existing MomentScene (web/MomentScene.tsx: one or two sprites in the building's room backdrop, bubbles, poses, a pose on the result), as the week's story scene does (point 1466). A group event draws up to the scene's limit and names the rest.
+- **Every event shows a full GPT picture** (its banner card), with painted people acting the moment out. Unit events and life events like a wedding do too.
+- **Unit and life events add the cast in a corner.** The cast's real sprites play the moment in a small stage at the picture's bottom left: idle or work frames, a bubble each, a pose on the result. It reuses MomentScene's animation (web/MomentScene.tsx). A group event draws up to the corner's limit and names the rest.
+  - The designer's correction (2026-12-13): "no thats not what i mean. what i meant is the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left or something. the mercless one isnt very good".
+  - So the earlier plans are rejected: sprites in a bare room (MomentScene's room backdrop), and sprites standing in a people-free painted backdrop (E-0514 round 2).
 - The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
 - **Three versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."):
   - a picture with people in it is drawn three times: **male only, female only and mixed genders**;
-  - a picture with no people in it gets **three plain variations** instead;
-  - **Claude's reading:** the engine shows the version that fits the units the event touches (all men, all women, or mixed; for a company-wide event, the company's own mix), and picks among the three plain variations by hash.
-- **The combined look, being mocked** (the designer: "the ones that have custom iamges are great. the ones without are kinda meh. can you maybe combine them, e.g., have an image then the sprites on top or something? try mocking it"): a unit or life event gets its own GPT picture of the place and moment as the backdrop, and the cast's sprites stand on its floor with their bubbles. Mock: E-0514, tab 5 of the events artifact.
+  - a picture with no people in it gets **three plain variations** instead, picked by hash.
+- **The event's cast picks the version** (the designer: "yea so for example, say a wedding. then it should pick the genders that match"):
+  - a wedding of a man and a woman shows the mixed picture, of two men the male-only one, of two women the female-only one;
+  - a one-unit event shows its unit's gender;
+  - a company-wide event (a feast, a snowball fight) shows the company's mix (Claude's reading).
+  - The picture is drawn to its cast's genders throughout, background figures included, so it never contradicts the sprites in its corner.
+  - Mock: E-0514, tab 5 of the events artifact.
