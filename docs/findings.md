@@ -267,6 +267,7 @@ Rules:
 - **An independent receipt monitor can detect stopped work and delayed publication while the controller still reports active.** The Dec 13 isolated smoke proved a real systemd watchdog restart, and the live timer independently observed resumed queue activity. (E-0508)
 - **A versioned execution policy can scale one art queue from two to four disjoint workers while retaining its frozen art runtime and exact receipts.** Provider-free tests exercised four simultaneous shards and restart reuse; live handover saved both admitted old PNGs, disabled the old controller, and acquired four exclusive source slots. Throughput improvement still requires measurement. (E-0508)
 - **One licensed recording can serve hold and exploration through shared metadata and one master.** RetroRoman City replaces Dia Scriost at the summer hold while keeping its exploration assignment; Dia Scriost moves to a separately mastered combat edition and resumes between fights. Glimmering Woods similarly replaces Cold Morning at the winter hold while keeping its exploration assignment and existing master. (E-0511, E-0513)
+- **A world event's GPT banner at medium with a finished hold room as the style reference costs $0.016 and kept 7 of 8 on the first draw by a Haiku read; a small prop the event hinges on (a last medicine bottle) must be written big to read at card size** (E-0514)
 
 ## Doesn't work
 

@@ -1,0 +1,173 @@
+[
+ {
+  "at": "2026-12-13T08:22:45.754Z",
+  "tag": "healer",
+  "usage": {
+   "input_tokens": 826,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 250
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1169
+  },
+  "cost": 0.01615,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T08:23:06.807Z",
+  "tag": "snowball",
+  "usage": {
+   "input_tokens": 856,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 280
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1199
+  },
+  "cost": 0.0163,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:23:23.435Z",
+  "tag": "thieves",
+  "usage": {
+   "input_tokens": 831,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 255
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1174
+  },
+  "cost": 0.01617,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T08:23:42.690Z",
+  "tag": "feast",
+  "usage": {
+   "input_tokens": 842,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 266
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1185
+  },
+  "cost": 0.01623,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T08:23:59.969Z",
+  "tag": "cough",
+  "usage": {
+   "input_tokens": 826,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 250
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1169
+  },
+  "cost": 0.01615,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T08:24:17.932Z",
+  "tag": "rats",
+  "usage": {
+   "input_tokens": 812,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 236
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1155
+  },
+  "cost": 0.01608,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:24:33.748Z",
+  "tag": "strongbox",
+  "usage": {
+   "input_tokens": 812,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 236
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1155
+  },
+  "cost": 0.01608,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T08:24:53.343Z",
+  "tag": "war",
+  "usage": {
+   "input_tokens": 838,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 262
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1181
+  },
+  "cost": 0.01621,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T08:26:26.440Z",
+  "tag": "cough",
+  "usage": {
+   "input_tokens": 838,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 262
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1181
+  },
+  "cost": 0.01621,
+  "secs": 16
+ }
+]
