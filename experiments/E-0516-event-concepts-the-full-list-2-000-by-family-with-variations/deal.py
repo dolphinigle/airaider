@@ -1,0 +1,50 @@
+# E-0516 (D-1103 point 1505): deal each concept's four takes: the genders by its cast (point 1500's slots), and for each take a beat, a
+# framing and a light, and for each figure a people (orc women at half weight, point 1494), a body type (its gender's) and an archetype
+# (by gender). Seeded per concept id, so a rerun deals the same. Writes chunks/cNN.jsonl (about 120 concepts each) for the writers.
+import json, glob, random, hashlib, os
+A = json.load(open('../../v5/src/engine/data/archetypes.json'))['archetypes']
+ARCH = {g: [a['name'] for a in A if a['gender'] in ('any', g)] for g in ('man', 'woman')}
+BODY = {'man': ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Chubby', 'Lean', 'Mature'], 'woman': ['Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick', 'Chubby']}
+HOTBODY = {'man': ['Hunk', 'Bara', 'Musclegut', 'Bear', 'Lean'], 'woman': ['Slender', 'Curvy', 'Voluptuous', 'Athletic', 'Thick']}
+PEOPLES = ['northerner', 'westerner', 'easterner', 'southerner', 'wolfkin', 'catfolk', 'elf', 'dragonkin', 'orc']
+BEATS = ['the start: just before the moment', 'the peak: the moment itself', 'the after: what it left', 'a quiet aside: a close, small detail of it']
+FRAMES = ['wide shot, the whole place', 'mid shot, waist up', 'close-up on the faces', 'over one figure\'s shoulder', 'low angle, looking up', 'high angle, looking down', 'side view, in profile', 'from behind the figures, toward what they face']
+LIGHTS = ['misty dawn', 'bright noon sun', 'golden late afternoon', 'red dusk', 'night, firelight', 'indoor lamplight or candlelight', 'moonlight', 'grey rain', 'falling snow', 'fog', 'storm light', 'overcast, flat grey']
+G = {'m': 'man', 'f': 'woman'}
+def kind(cast):
+    c = cast.lower()
+    if '{b}' in c: return 'pair'
+    if c.startswith('{a}') : return 'one'
+    return 'group'
+SLOTS = {  # each take: (label, genders of A, B, and the others)
+  'pair':  [('men only: A man, B man', 'm', 'm', 'm'), ('women only: A woman, B woman', 'f', 'f', 'f'), ('A a man, B a woman', 'm', 'f', 'x'), ('A a woman, B a man', 'f', 'm', 'x')],
+  'one':   [('A a man, the others men', 'm', None, 'm'), ('A a woman, the others women', 'f', None, 'f'), ('A a man, the others women', 'm', None, 'f'), ('A a woman, the others men', 'f', None, 'm')],
+  'group': [('men only', None, None, 'm'), ('women only', None, None, 'f'), ('men and women', None, None, 'x'), ('men and women', None, None, 'x')],
+}
+def figure(r, role, g, hot):
+    if g == 'x': g = r.choice('mf')
+    gw = G[g]
+    people = r.choices(PEOPLES, weights=[1]*8 + [0.5 if gw == 'woman' else 1])[0]
+    return {'role': role, 'gender': gw, 'people': people, 'body': r.choice((HOTBODY if hot else BODY)[gw]), 'archetype': r.choice(ARCH[gw])}
+ev = [json.loads(l) for p in sorted(glob.glob('list/p*.jsonl')) for l in open(p, encoding='utf-8') if l.strip()]
+out = []
+for e in ev:
+    r = random.Random(int(hashlib.md5(e['id'].encode()).hexdigest()[:12], 16))
+    k, hot = kind(e.get('cast', '')), e['picture'] == 'hot'
+    beats = BEATS[:]; r.shuffle(beats); frames = r.sample(FRAMES, 4); lights = r.sample(LIGHTS, 4)
+    takes = []
+    for i, (label, a, b, o) in enumerate(SLOTS[k]):
+        figs = []
+        if a: figs.append(figure(r, '{A}', a, hot))
+        if b: figs.append(figure(r, '{B}', b, hot))
+        n_other = 1 if k != 'group' else 3
+        for j in range(n_other): figs.append(figure(r, 'other' if k != 'group' else f'figure {j+1}', o, hot))
+        takes.append({'take': i + 1, 'genders': label, 'beat': beats[i], 'framing': frames[i], 'light': lights[i], 'figures': figs})
+    out.append({'concept': {x: e[x] for x in ('id', 'family', 'star', 'side', 'title', 'triggers', 'cast', 'effects', 'moment', 'picture')}, 'deal': takes})
+os.makedirs('chunks', exist_ok=True)
+N = 18; size = -(-len(out) // N)
+for c in range(N):
+    with open(f'chunks/c{c+1:02d}.jsonl', 'w', encoding='utf-8') as f:
+        for x in out[c*size:(c+1)*size]: f.write(json.dumps(x, ensure_ascii=False) + '\n')
+print(len(out), 'concepts in', N, 'chunks of', size)
+print(json.dumps(out[0]['deal'][2], ensure_ascii=False))
