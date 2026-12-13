@@ -113,6 +113,14 @@
     "drawnCm": 178.14846841611143,
     "source": "E-0450:catkin-man/draconic-2"
   },
+  "catkin-man/draconic-4": {
+    "base": "img/units/shared/catkin-man/draconic-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 149.28500340474568,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-man/draconic-4"
+  },
   "catkin-man/elemental-magic-4": {
     "base": "img/units/shared/catkin-man/elemental-magic-4",
     "canvas": "v3",
@@ -2222,6 +2230,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/blood-magic-2"
   },
+  "easterner-man/blood-magic-4": {
+    "base": "img/units/shared/easterner-man/blood-magic-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 172.1124821267807,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/blood-magic-4"
+  },
   "easterner-man/bow-3": {
     "base": "img/units/shared/easterner-man/bow-3",
     "canvas": "v3",
@@ -2891,6 +2907,14 @@
     "drawnCm": 163.0,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/elemental-magic-3"
+  },
+  "easterner-woman/elemental-magic-4": {
+    "base": "img/units/shared/easterner-woman/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 162.2937516905599,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/elemental-magic-4"
   },
   "easterner-woman/fae-2": {
     "base": "img/units/shared/easterner-woman/fae-2",
@@ -5088,6 +5112,14 @@
     "drawnCm": 174.0,
     "source": "E-0450:northerner-woman/athletics-4"
   },
+  "northerner-woman/beast-form-4": {
+    "base": "img/units/shared/northerner-woman/beast-form-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 175.99916190875282,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/beast-form-4"
+  },
   "northerner-woman/cooking-1": {
     "base": "img/units/northerner-woman/cooking",
     "canvas": "stock",
@@ -5457,6 +5489,14 @@
     "cm": 169,
     "source": "E-0354:northerner-woman/unorthodox-spirit"
   },
+  "northerner-woman/spirit-nature-4": {
+    "base": "img/units/shared/northerner-woman/spirit-nature-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 167.7289500167729,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/spirit-nature-4"
+  },
   "northerner-woman/survival-1": {
     "base": "img/units/northerner-woman/survival",
     "canvas": "stock",
@@ -5682,6 +5722,14 @@
     "drawnCm": 156.4027370478983,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/faith-4"
+  },
+  "orc-man/firearm-4": {
+    "base": "img/units/shared/orc-man/firearm-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 169.3288931534684,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-man/firearm-4"
   },
   "orc-man/holy-3": {
     "base": "img/units/shared/orc-man/holy-3",
@@ -6199,6 +6247,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/fire-magic-2"
   },
+  "orc-woman/holy-4": {
+    "base": "img/units/shared/orc-woman/holy-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 178.4819639278557,
+    "portraitReview": "pending",
+    "source": "E-0450:orc-woman/holy-4"
+  },
   "orc-woman/intimidation-1": {
     "base": "img/units/orc-woman/intimidation",
     "canvas": "stock",
@@ -6714,6 +6770,22 @@
     "drawnCm": 156.1574497873028,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/draconic-2"
+  },
+  "southerner-man/draconic-4": {
+    "base": "img/units/shared/southerner-man/draconic-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 162.2015673409878,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/draconic-4"
+  },
+  "southerner-man/dual-wield-4": {
+    "base": "img/units/shared/southerner-man/dual-wield-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/dual-wield-4"
   },
   "southerner-man/elemental-magic-3": {
     "base": "img/units/shared/southerner-man/elemental-magic-3",
@@ -9031,6 +9103,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/fire-magic-4"
   },
+  "wolfkin-man/frost-magic-4": {
+    "base": "img/units/shared/wolfkin-man/frost-magic-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 166.23085543518863,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/frost-magic-4"
+  },
   "wolfkin-man/holy-2": {
     "base": "img/units/shared/wolfkin-man/holy-2",
     "canvas": "v3",
@@ -9343,6 +9423,14 @@
     "canvas": "stock",
     "cm": 193,
     "source": "E-0354:wolfkin-man/unorthodox-spirit"
+  },
+  "wolfkin-man/spirit-nature-4": {
+    "base": "img/units/shared/wolfkin-man/spirit-nature-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/spirit-nature-4"
   },
   "wolfkin-man/survival-1": {
     "base": "img/units/wolfkin-man/survival",
