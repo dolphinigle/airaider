@@ -394,6 +394,11 @@ export const P = {
     // manpower should be the main gate for people, not rooms. reason: otherwise it benefits the companies that are balanced between thralsl
     // and mercs" / "just make them like dig cost, scale linearly"): the k-th slot bought costs step x k gold, as a hold slot's dig (hold.first);
     // was gold [12, 50, 200, 400, 800, 1600, 10000, 20000]
+    // D-1103 point 1538 (the designer, 2026-12-10, point 1348: "i think we can drop the increase consumption toggle/upgrades since they are roughly
+    // equal alr"; 2026-12-14: "why does tavern still have \"second servings\" i thought we disabled that?" / "all still have second servings? i
+    // thought we disabled that since all needs are now equal?"): no Second / Fine / Lavish servings on any need building; every good is
+    // served at its own tier (base/week levelCap 1)
+    servings: false,
     housing: { beds: 4, band: 3, step: 10 },
   },
 
@@ -525,7 +530,7 @@ export const P = {
         [5200, 0], [5600, 0], [6000, 1], [6400, 0],
       ] as [number, number][],
       recruitRung: 2, // balance-numbers.md "prestige": D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week 3-4
-      firstStar: 4,            // D-1103 point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
+      firstStar: 5,            // D-1103 point 1537 (the designer: "change the first recruit ticket you get from 4* to 5* from the prestige tier rewrad"); was 4, point 327 (the designer: "the FIRST recruit ticket reward should be a 4*, after that it can decrease again. this is to make player get the early dopamine"); was 3 (D-0366)
       // D-0426 item 4: the n-th prize rung pays prizes[n % 3]. D-1027, D-1178: the first relic prize is a finished relic, the later ones a
       // relic Unknown at the prize's star. A captive pays a recruit while no pens stand (D-0428)
       prizes: ['relic', 'captive', 'recruit'] as ('relic' | 'captive' | 'recruit')[],

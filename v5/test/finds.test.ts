@@ -146,9 +146,9 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(finds(ev)).toEqual([]);
     const g = topBar(s).goal;
     expect(g).toMatchObject({ at: rungAt(1), prize: false, reward: rungFor(s, 1).text });
-    expect(g.next).toMatchObject({ at: rungAt(2), prize: true, reward: 'a 4★ recruit Unknown' }); // the recruit's rung pays no decoration (not a cycle prize)
+    expect(g.next).toMatchObject({ at: rungAt(2), prize: true, reward: 'a 5★ recruit Unknown' }); // the recruit's rung pays no decoration (not a cycle prize)
     expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`next ◆${rungAt(1)} (${rungAt(1) - s.base.prestige.held} to go): ${rungFor(s, 1).text}`);
-    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`prize at ◆${rungAt(2)}: a 4★ recruit Unknown`);
+    expect(renderScreen(s, choices(s)).split('\n')[0]).toContain(`prize at ◆${rungAt(2)}: a 5★ recruit Unknown`);
     s.base.prestige.rungs = 2;
     expect(topBar(s).goal).toMatchObject({ prize: true, next: null });
   });

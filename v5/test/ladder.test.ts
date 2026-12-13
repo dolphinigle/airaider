@@ -29,11 +29,11 @@ describe('D-0363: no Prestige for a standing base', () => {
 });
 
 describe('D-0367: the Prestige ladder', () => {
-  it('rungs rise with held; the first is a 4★ recruit Unknown (D-1103 point 327), then consumables (D-0976) with a prize every fourth rung (D-0426 item 4)', () => {
+  it('rungs rise with held; the first is a 5★ recruit Unknown (D-1103 point 1537; 4★ since point 327), then consumables (D-0976) with a prize every fourth rung (D-0426 item 4)', () => {
     const ks = Array.from({ length: 30 }, (_, k) => rung(k));
     for (let k = 1; k < ks.length; k++) expect(ks[k]!.at).toBeGreaterThan(ks[k - 1]!.at);
     const R = P.prestige.ladder.recruitRung; // D-1103 points 1362-1365: the 4★ recruit has its own rung (weeks 3-4), with the first +1
-    expect(ks[R]).toMatchObject({ at: P.prestige.ladder.rungs[R]![0], kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); expect(P.prestige.ladder.firstStar).toBe(4); // the rungs are a table (P.prestige.ladder.rungs)
+    expect(ks[R]).toMatchObject({ at: P.prestige.ladder.rungs[R]![0], kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); expect(P.prestige.ladder.firstStar).toBe(5); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
     expect(ks.slice(0, 11).map(r => r.kind)).toEqual(['item', 'box', 'recruit', 'item', 'relicUnknown', 'box', 'item', 'recruit', 'item', 'item', 'box']); // D-1103 points 1358-1365: the prizes on the main rungs (+1 manpower) and the recruit's, the consumables between // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));

@@ -214,7 +214,7 @@ function buildTree(name: string): NodeDef[] {
   // D-0929, D-0931: a need's (dread's) tier-N portions, clicked to unlock: its goods' spending levels go up to tier N (the Needs screen's bars)
   // D-1103 points 974, 981 (the designer: the raise "is too OP ... unlocked on tier higher"; level 4 "make it a T5 unlockable"): level 2 opens at
   // T3, level 3 at T4, so a tier's own goods come before more of the old ones; level 4 (Lavish servings) is the building's T5-slot upgrade, below
-  if (need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 3; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t + 1, parent: tierParent(t + 1), max: 1 });
+  if (P.base.servings && need && needItems(need).some(i => i.goods.length)) for (let t = 2; t <= 3; t++) out.push({ id: LIFT_NODE(t), label: PORTIONS_NAME(t), kind: 'special', tier: t + 1, parent: tierParent(t + 1), max: 1 });
   // D-0790: the decay research, one repeatable node at the building's last tier
   // D-1103 point 1240: the Torture Chamber's Iron Locks, a T3 special: the escapes come further apart (events/director.ts escapeGapNow)
   if (name === P.threats.escapeLock.building) { const t = P.threats.escapeLock.tier; out.push({ id: ESCAPE_NODE, label: P.threats.escapeLock.label, kind: 'special', tier: t, parent: tierParent(t), max: 1 }); }
@@ -232,7 +232,7 @@ function buildTree(name: string): NodeDef[] {
   // building (each building has a separate upgradd)" / "nah just put it in T5. we dont have a faction giving T5 morale building yet its fine"):
   // a need building's Lavish servings, a T5 upgrade behind the building's T5 blueprint like its T5 upgrade, lets its goods rise to tier 4's
   // portion; outside the balance table like the T5 upgrade
-  if (need && needItems(need).some(i => i.goods.length)) out.push({ id: LIFT_NODE(4), label: `${PORTIONS_NAME(4)} (T5)`, kind: 'special', tier: 4, parent: 't4', max: 1 });
+  if (P.base.servings && need && needItems(need).some(i => i.goods.length)) out.push({ id: LIFT_NODE(4), label: `${PORTIONS_NAME(4)} (T5)`, kind: 'special', tier: 4, parent: 't4', max: 1 });
   // D-1103 point 959: Quarters' own comforts, one a tier, after everything so every other node keeps its place
   if (need === 'Quarters') for (let t = 2; t <= 4; t++) out.push({ id: OWN_NODE(t), label: OWN_NAME(t), kind: 'special', tier: t, parent: tierParent(t), max: 1 });
   return out;
