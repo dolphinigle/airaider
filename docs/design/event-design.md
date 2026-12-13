@@ -223,7 +223,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | **Prestige** | a standing reached, a rung paid, the grace pool used |
 | **Gold** | rich, broke |
 | **Calendar** | the season, winter, spring, the new year, a holiday (A Holy Day today) |
-| **Region and world** | the base's biome; a region's danger or boon |
+| **Region and world** | the fort's biome, one or a pair ("the fort's biome: forest or taiga"); a region's danger or boon. Nothing finer about the fort's surroundings: the game holds only its biome (point 1489, the designer: ""forest by the base" etc not good, its not usable. the only thing we have is fort biome. fort biome can be used instead. can also be (biome is either A or B) if needed.") |
 | **Factions** | a faction's favour with the company, a standing, in debt; two factions' relation, each of the six shapes (War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance); a unit whose people's faction is in one (point 1488, the designer: "btw also add faction relationship as possible trigger too") |
 | **Captives and thralls** | held, how many, a conversion running, an escape |
 | **Chains** | an earlier event remembered in the chronicle (a feud that grows, a couple who marry) |

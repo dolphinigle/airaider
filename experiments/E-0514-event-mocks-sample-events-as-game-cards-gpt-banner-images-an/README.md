@@ -128,16 +128,16 @@ The designer: "ok ready for /compact. then i want you to draft like 15 sample ev
 | 1 | The Stray | good | unit | a Kind merc · at the Mess Hall | +2 Morale, everyone | 0 |
 | 1 | A Song by the Fire | good | pair | Good friends · one an Entertainer | Best friends; +2 Morale both | 0 |
 | 1 | Asleep in the Hay | bad | unit | a Lazy merc · at the Farm | −20% work, one merc, a week | −1.3 WP, 1.5% (avg 1.7%) |
-| 2 | Venison for the Pot | good | unit | a Hunter · a forest by the base | +25 Meat | +5.0 WP, 5.9% |
+| 2 | Venison for the Pot | good | unit | a Hunter · the fort's biome: forest or taiga | +25 Meat | +5.0 WP, 5.9% |
 | 2 | Six Years in a Collar | good | merc and thrall | a Freed Thrall merc · a Defiant thrall | conversion +1 week | +6.5 WP, 7.6% (avg 8.6%) |
 | 2 | Porridge Everywhere | bad | pair | a Wrathful merc · a Proud merc | Rivals; −40% work both, a week | −5.2 WP, 6.1% |
 | 3 | Stuck in the Mud | good | world | Spring | +50 Wine | +10.1 WP, 11.8% |
 | 3 | Up Before Dawn | good | pair | a Knight · a newcomer | +100 weapon XP | +10.6 WP, 12.4% |
-| 3 | The River Comes Over | bad | world | Spring · the Farm · a river by the base | the Farm makes nothing, 2 weeks (forecast) | −10.0 WP, 11.7% (avg 15.2%) |
+| 3 | The River Comes Over | bad | world | Spring · the Farm · the fort's biome: riverlands or marsh | the Farm makes nothing, 2 weeks (forecast) | −10.0 WP, 11.7% (avg 15.2%) |
 | 4 | The Strongman's Purse | good | unit | Strong · Proud · Summer | +214 gold | +21.4 WP, 25% |
 | 4 | The Lord's Levy | bad | faction | the lord at war · favour under Friendly | up to 2 weeks of Food from stock (forecast) | −17.9 WP, 21% |
 | 4 | Bad Sleep | bad | world | a relic Unknown held · a Zealous merc | −12% work, everyone, 2 weeks (forecast; answer: open or sell it) | −20.5 WP, 24% |
-| 5 | A Month of Thanks | good | quest | a quest won · it saved a village | Food free 4 weeks; +2 Morale | +35.9 WP, 42% (avg 40%) |
+| 5 | A Month of Thanks | good | quest | the week's quest won at Hard or harder · Autumn | Food free 4 weeks; +2 Morale | +35.9 WP, 42% (avg 40%) |
 | 5 | The Swordswoman at the Gate | good | unit | a Brave merc · a weapon skill at its cap | +850 merc XP | +42.9 WP, 50% |
 | 5 | The Yard Splits | bad | pair | Nemesis · both at home | −25% work, everyone, 2 weeks (forecast; answer: send one away that week) | −42.8 WP, 50% |
 
@@ -147,7 +147,7 @@ The designer: "ok ready for /compact. then i want you to draft like 15 sample ev
 - **Card reads:** with the cast on the left, it hid the key action on 3 of 12 cards (the dog, the stag, Oren). With those three moved to the right, none hides the action; all names whole, no overflow at 1100 or 400 px.
 - Published as version 1797155492-d97b.
 
-**The designer's notes on the draft** (D-1103 points 1483, 1484): "for events, wdym "in one squad"?", then "the "both on this weeks' quest" is really difficult, dont do that for triggers.", "the "at one building" also really difficult, so if too specific it wont trigger", "also add to possibilities: relationship can also be trigger for events, eg father/son, good friends, rivals" and "just rmb AI will re-title and re-flavor the events as apporpriate". The six samples that put two units in one place now read what the units are; A Song by the Fire uses Good friends. Republished as 1797156199-9650 and after.
+**The designer's notes on the draft** (D-1103 points 1483, 1484): "for events, wdym "in one squad"?", then "the "both on this weeks' quest" is really difficult, dont do that for triggers.", "the "at one building" also really difficult, so if too specific it wont trigger", "also add to possibilities: relationship can also be trigger for events, eg father/son, good friends, rivals" and "just rmb AI will re-title and re-flavor the events as apporpriate". On place (point 1489): ""forest by the base" etc not good, its not usable. the only thing we have is fort biome." The two place triggers now read the fort's biome. And: ""it saved a village" unclear how to do this?": A Month of Thanks now reads the quest's difficulty and the season; the AI writes who sent thanks from the quest's own text. The six samples that put two units in one place now read what the units are; A Song by the Fire uses Good friends. Republished as 1797156199-9650 and after.
 
 **Verdict.** Ideas-first drafting fills every star from the existing reward list with no new rows. A picture drawn to its cast's version costs $0.016, and one in 16 needed a re-roll for gender. Open for the designer: the events themselves, and whether a bad event the player can dodge by acting on its rumour is still priced at its face value.
 
