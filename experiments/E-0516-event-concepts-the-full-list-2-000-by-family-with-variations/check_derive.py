@@ -12,7 +12,7 @@ PEOPLES = r'\b(elf|elves|elven|orcs?|orcish|wolfkin|catfolk|cat-folk|dragonkin|n
 WATCH = r'\b(bites?|bit|stings?|howl(s|ed)?|ablaze|danc(ed|ing) (light|shadow)|swallow(ed)? by|little did|as if|like a)\b'
 SHE = r'\b(she|her|hers|herself)\b'; HE = r'\b(he|him|his|himself)\b'
 problems, notes = [], []
-words = lambda s: re.findall(r"[A-Za-z']+", s)
+words = lambda s: re.findall(r"[A-Za-z'][A-Za-z'-]*", s)
 def p(i, m): problems.append(f'{i}: {m}')
 ids = [d.get('id') for d in D]
 if ids != [c['id'] for c in C][:len(ids)]: p('file', 'ids not in the chunk order')
