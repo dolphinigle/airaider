@@ -72,7 +72,7 @@ await shot('card-room');
 // a click on an open slot opens the build menu for it
 await page.locator('.shead button:has-text("←")').first().click();
 await toHold(); await page.waitForTimeout(700);
-const open = await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); return Object.entries(s.base?.hold?.slots ?? s.state?.base?.hold?.slots ?? {}).filter(([, v]) => v === '').map(([k]) => k); });
+const open = await page.evaluate(() => { const s = JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')); return Object.entries(s.base?.hold?.slots ?? s.state?.base?.hold?.slots ?? {}).filter(([, v]) => v === '').map(([k]) => k); });
 console.log('open slots', JSON.stringify(open));
 if (open.length) {
   await page.locator(`.hworld > .hroom[data-cell="${open[0]}"]`).first().click(); await page.waitForTimeout(700);

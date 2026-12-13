@@ -26,7 +26,7 @@ const page = await ctx.newPage();
 page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load resource/.test(m.text())) errors.push(m.text()); });
 page.on('pageerror', e => errors.push(String(e)));
 const shot = async name => { const f = join(OUT, `jobs-${name}.png`); await page.screenshot({ path: f }); console.log(f); return f; };
-const save = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
+const save = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')));
 const jobOf = (s, u) => { for (const b of Object.values(s.base.buildings)) { const k = b.jobs.findIndex(j => j.workers.includes(u)); if (k >= 0) return `${b.name}#${k}`; } return null; };
 await page.goto(URL);
 await page.evaluate(x => { localStorage.setItem('airaider.v5.save', x); localStorage.removeItem('airaider.v5.prefs'); localStorage.removeItem('airaider.v5.jobzoom'); }, SAVE);

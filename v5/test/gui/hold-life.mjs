@@ -145,7 +145,7 @@ await page.fill('input.seed', '7');
 await page.keyboard.press('Escape');
 await page.locator('[data-testid="new-game"]').first().click();
 await settle();
-const scr = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).screen);
+const scr = await page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).screen);
 check(await page.locator('[data-testid="hold"]').count() === 1 && await page.locator('[data-testid="poster"]').count() === 0 && scr.name === 'base', `a new game opens on the hold (${JSON.stringify(scr)})`);
 check(await page.locator('[data-door="board"] button').count() === 1, 'the quest board is one door away');
 await shot('new-game');

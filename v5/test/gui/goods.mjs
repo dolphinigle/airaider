@@ -186,7 +186,7 @@ if (SHORT) {
 
 // 7. the board: the rows are plain (the Stock is not a step away), and it still renders
 await load('goods-base.json');
-await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'board' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
+await page.evaluate(() => { const s = JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')); s.screen = { name: 'board' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
 await click('button:has-text("Continue")');
 await settle('[data-testid="goods"]');

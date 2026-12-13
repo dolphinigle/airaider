@@ -154,7 +154,7 @@ check(out.width < stage.width, `zoomed out, the whole world shows (${Math.round(
 // point 949: one click opens the room (its own screen, else its card); no fly-in, the zoom is the player's
 await page.locator('.hroom[data-building="Market"]').click();
 await page.waitForFunction(() => !document.querySelector('[data-testid="hold"]'));
-const scr = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).screen.name);
+const scr = await page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).screen.name);
 check(scr === 'market', `a click opens the room's own screen (${scr})`);
 await page.locator('.shead button:has-text("←")').first().click(); await page.waitForSelector('[data-testid="hold"] .hroom');
 await page.locator('[data-testid="build-open"]').click();

@@ -30,7 +30,7 @@ page.on('pageerror', e => errors.push(String(e)));
 let n = 0;
 const shot = async name => { const f = join(OUT, `p${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: true }); console.log(f); };
 const click = sel => page.locator(sel).first().click();
-const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save') ?? '{}'));
+const state = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save') ?? '{}'));
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); };
 
@@ -52,7 +52,7 @@ check(pens0 === 3 && (await page.locator('[data-testid="captive"]').count()) ===
 await click('[data-testid="captive"] >> nth=2 >> [data-testid="train-open"]'); // the third: one in a lesson is not for sale
 await page.waitForSelector('[data-testid="train-pop"] [data-testid="train-go"]');
 await click('[data-testid="train-pop"] [data-testid="train-go"] >> nth=0');
-await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).base.lessons ?? []).some(l => !l.convert));
+await page.waitForFunction(() => (JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.lessons ?? []).some(l => !l.convert));
 check(true, 'a Pit lesson set from the card');
 await shot('pens-lesson');
 await page.keyboard.press('Escape');
@@ -61,7 +61,7 @@ await page.waitForSelector('[data-testid="train-pop"]', { state: 'detached' });
 // a sale: the first card's Sell (the weak 1-star captive)
 const gold0 = st.gold;
 await click('[data-testid="captive"] >> nth=0 >> button:has-text("Sell")');
-await page.waitForFunction(k => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.pens.length === k, pens0 - 1);
+await page.waitForFunction(k => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).roster.pens.length === k, pens0 - 1);
 st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
 
@@ -70,7 +70,7 @@ const mk = page.locator('[data-testid="captive"] [data-testid="convert-thrall"]'
 check(await mk.isEnabled(), 'Make a thrall is listed with its weeks');
 const mkTrainer = (await mk.getAttribute('data-trainer'))?.split(' ')[0]; // point 1487: the button carries the best Trainer for it
 await mk.click();
-await page.waitForFunction(() => (JSON.parse(localStorage.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall'));
+await page.waitForFunction(() => (JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall'));
 st = await state();
 { const l = st.base.lessons.find(x => x.convert === 'thrall'), t = [...st.roster.mercs, ...st.roster.thralls].find(u => u.id === l.trainer);
   check(!!mkTrainer && t?.name.split(' ')[0] === mkTrainer, `the conversion lesson takes the Trainer its button names (${mkTrainer}, got ${t?.name})`); }
@@ -94,7 +94,7 @@ await click('[data-door="unknowns"]');
 await page.waitForSelector('text=Just met');
 await shot('unknowns-met');
 await click('button:has-text("Keep in pen")');
-await page.waitForFunction(() => JSON.parse(localStorage.getItem('airaider.v5.save')).roster.met.length === 0);
+await page.waitForFunction(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).roster.met.length === 0);
 st = await state();
 check(st.roster.pens.length === pens0, 'the met captive kept into a pen'); // one sold, one kept
 await toBase();

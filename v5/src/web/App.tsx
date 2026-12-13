@@ -1,4 +1,4 @@
-// GUI shell (stage 7, D-0320, D-0322): start screen ⇄ the game. The state lives here, is saved to localStorage after every step,
+// GUI shell (stage 7, D-0320, D-0322): start screen ⇄ the game. The state lives here, is saved (IndexedDB, web/store.ts, D-1103 point 1515) after every step,
 // and every action is a choice from choices() sent through step() (D-0201). The quest run plays its events out before the
 // screen moves on (the engine is already on the Reward by then), like v4's fight ghost.
 
@@ -58,6 +58,7 @@ import { BoxReveals } from './BoxReveal';
 import { StandingUp } from './StandingUp';
 import { SpeechBubble } from './ui';
 import { clearRaised, noteRaised } from './raised';
+import { saveKV, onSaveStoreError } from './store'; // D-1103 point 1515: the saves in IndexedDB
 
 export const SAVE = 'airaider.v5.save';
 const PREFS = 'airaider.v5.prefs';
@@ -73,7 +74,7 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 /** The stored save as it was written (D-0449: no save migration; the designer: "ignore OLD SAVES"). */
 export function loadSave(): GameState | null {
   try {
-    const raw = localStorage.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
+    const raw = saveKV.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
     return g?.base?.hold?.chest ? g : null; // a save from before the hold and its decorations (D-1200) starts a new game
   } catch { return null; }
 }
@@ -127,15 +128,16 @@ export function App() {
   useEffect(() => store(PREFS, prefs), [prefs]);
   // the autosave (FT-060: the save slots are extra); a failed write says so once, until a write works again
   const autoFailed = useRef(false), lastWeek = useRef<{ seed: number; week: number } | null>(null);
+  useEffect(() => onSaveStoreError(e => { if (!autoFailed.current) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: `Autosave failed: ${e instanceof Error ? e.message : String(e)}. Export the save.` }); autoFailed.current = true; }), []);
   useEffect(() => {
     const was = gameRef.current;
     gameRef.current = game;
     if (!game) { lastWeek.current = null; return; }
     // D-1103 point 1288: a week's start (the same game's week went up) writes an autosave slot; loading a save or a new game does not
     const prev = lastWeek.current ?? (was ? { seed: was.seed, week: was.week } : null);
-    if (prev && prev.seed === game.seed && game.week === prev.week + 1) { const err = writeAuto(localStorage, game); if (err) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: `Week autosave failed: ${err}` }); }
+    if (prev && prev.seed === game.seed && game.week === prev.week + 1) { const err = writeAuto(saveKV, game); if (err) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: `Week autosave failed: ${err}` }); }
     lastWeek.current = { seed: game.seed, week: game.week };
-    try { localStorage.setItem(SAVE, JSON.stringify(game)); autoFailed.current = false; } catch (e) {
+    try { saveKV.setItem(SAVE, JSON.stringify(game)); autoFailed.current = false; } catch (e) {
       if (!autoFailed.current) pushToast({ icon: '⚠️', tone: 'bad', sound: 'deny', text: isQuota(e) ? 'Autosave failed: storage is full. Delete a save slot (⚙ Settings) or export the save.' : 'Autosave failed: this browser keeps no storage.' });
       autoFailed.current = true;
     }

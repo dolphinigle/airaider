@@ -43,13 +43,14 @@ async function settle(wait = '[data-testid="hold"]') {
   await page.waitForSelector(wait);
 }
 const barWeek = async () => Number(await page.locator('[data-testid="calendar"] .tb-med b').first().textContent());
-const autoWeek = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save') ?? 'null')?.week ?? null);
+const autoWeek = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save') ?? 'null')?.week ?? null);
 const settings = async () => { await click('[data-testid="settings-btn"] button'); await page.waitForSelector('[data-testid="save-slots"]'); };
 
 // the week-12 game as the autosave, no slots
 await page.goto(URL);
 await page.evaluate(s => { for (const k of Object.keys(localStorage)) if (k.startsWith('airaider.v5.slot.')) localStorage.removeItem(k); localStorage.setItem('airaider.v5.save', s); }, readFileSync(SAVE, 'utf8'));
 await page.reload();
+await page.waitForSelector('[data-testid="continue"]', { timeout: 5000 }).catch(() => {}); // the saves' store opens first (point 1515)
 check(await page.locator('[data-testid="continue"]').count() === 1, 'the title screen shows the autosave (Continue)');
 await click('button:has-text("Continue")');
 await settle();
@@ -91,7 +92,7 @@ check(/777/.test(await page.locator('[data-testid="topbar"]').innerText()), 'its
 // the title screen's Load game: lists slot 1 and loads it (no ask: no game in play)
 await settings();
 await click('[data-testid="settings"] button:has-text("Title screen")');
-await page.evaluate(() => { const g = JSON.parse(localStorage.getItem('airaider.v5.save')); g.week = 3; localStorage.setItem('airaider.v5.save', JSON.stringify(g)); });
+await page.evaluate(() => { const g = JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')); g.week = 3; localStorage.setItem('airaider.v5.save', JSON.stringify(g)); });
 await page.reload();
 await page.waitForSelector('[data-testid="load-game"]');
 await shot('title');
@@ -103,7 +104,7 @@ await click('[data-testid="slots"] [data-testid="slot-load-1"]');
 await settle();
 check(await barWeek() === 12, `the title screen's Load game loads slot 1: week 12 (${await barWeek()})`);
 
-// a full store: the clear message, the slot stays empty
+// D-1103 point 1515: the saves live in IndexedDB: localStorage full, a slot still saves, and a reload still finds it (and the live game)
 await settings();
 const filled = await page.evaluate(() => {
   const chunk = 'x'.repeat(256 * 1024); let i = 0;
@@ -112,19 +113,24 @@ const filled = await page.evaluate(() => {
   return i;
 });
 await click('[data-testid="slot-save-2"]');
-await page.waitForTimeout(200);
+await page.waitForTimeout(300);
 const msg = await page.locator('[data-testid="slot-msg"]').count() ? await page.locator('[data-testid="slot-msg"]').innerText() : '';
-check(/^⚠ Not enough storage for this save \(about \d+ KB\)/.test(msg), `a full store says so (${filled} chunks; "${msg}")`);
-check(/Empty/.test(await page.locator('[data-testid="slot-2"]').innerText()), 'slot 2 stays empty');
-await shot('quota');
+check(!/Not enough storage/.test(msg) && !/Empty/.test(await page.locator('[data-testid="slot-2"]').innerText()), `localStorage full (${filled} chunks), slot 2 still saves ("${msg}")`);
+await shot('full-local');
+await page.reload(); await page.waitForTimeout(800);
+check(await page.evaluate(() => window.__airaiderSaves.getItem('airaider.v5.slot.2') !== null && window.__airaiderSaves.getItem('airaider.v5.save') !== null), 'after a reload slot 2 and the live game are still there');
+check(await page.evaluate(() => localStorage.getItem('airaider.v5.save') === null), 'no save is left in localStorage');
 await page.evaluate(() => { for (const k of Object.keys(localStorage)) if (k.startsWith('zz.fill.')) localStorage.removeItem(k); });
+await page.reload(); await page.waitForSelector('[data-testid="continue"]');
+await click('button:has-text("Continue")'); await settle();
+await settings();
 
 // delete asks first; Yes empties the slot
 await click('[data-testid="slot-del-1"]');
 check(/Delete Week twelve run\?/.test(await page.locator('[data-testid="slot-1"]').innerText()), 'delete asks first');
 await click('[data-testid="slot-yes-1"]');
 check(/Empty/.test(await page.locator('[data-testid="slot-1"]').innerText()), 'slot 1 deleted');
-check(await page.evaluate(() => localStorage.getItem('airaider.v5.slot.1') === null && localStorage.getItem('airaider.v5.slot.1.meta') === null), 'its keys are gone');
+check(await page.evaluate(() => window.__airaiderSaves.getItem('airaider.v5.slot.1') === null && window.__airaiderSaves.getItem('airaider.v5.slot.1.meta') === null), 'its keys are gone');
 
 await browser.close();
 if (errors.length) console.log('CONSOLE ERRORS:\n' + errors.join('\n'));

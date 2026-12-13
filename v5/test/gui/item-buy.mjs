@@ -45,7 +45,7 @@ const chips = list.locator('[data-testid="item-market-buy"]');
 check(await chips.count() > 0, `short items show a Buy chip (${await chips.count()})`);
 await list.screenshot({ path: join(OUT, 'item-buy-grid.png') }); console.log(join(OUT, 'item-buy-grid.png'));
 const item = await chips.first().getAttribute('data-item');
-const goldBefore = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save') ?? '{}')?.gold ?? null);
+const goldBefore = await page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save') ?? '{}')?.gold ?? null);
 await chips.first().click();
 await page.waitForTimeout(800);
 check(await page.locator('.mk-screen').count() === 0, 'the Market does not open: the board stays');

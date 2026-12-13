@@ -29,7 +29,7 @@ page.on('pageerror', e => errors.push(String(e)));
 let n = 0;
 const shot = async name => { const f = join(OUT, `inn${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f, fullPage: true }); console.log(f); };
 const click = sel => page.locator(sel).first().click();
-const state = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save') ?? '{}'));
+const state = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save') ?? '{}'));
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const panel = () => page.locator('[data-testid="inn-seek"]').innerText();
 

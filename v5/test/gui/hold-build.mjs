@@ -47,7 +47,7 @@ await page.evaluate(x => { localStorage.setItem('airaider.v5.save', x); localSto
 await page.reload();
 await toHold();
 
-const save = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
+const save = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')));
 const seg = (g, v) => page.locator(`[data-testid="hold-${g}"] button[data-v="${v}"]`);
 const scaleOf = () => page.evaluate(() => Number(/scale\(([\d.e-]+)\)/.exec(document.querySelector('[data-testid="hold-world"]').style.transform)[1]));
 const boxOf = async sel => { const b = await page.locator(sel).first().boundingBox(); if (!b) throw new Error(`no box: ${sel}`); return b; };

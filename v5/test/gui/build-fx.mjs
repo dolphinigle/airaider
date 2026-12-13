@@ -73,7 +73,7 @@ const phase = (page, b) => page.locator(`.hlab[data-building="${b}"] [data-testi
   check(await buy.count() === 1, 'its screen offers the Library\'s second step');
   if (await buy.count()) {
     await buy.click(); await page.waitForTimeout(200);
-    const tier = await page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')).base.buildings.Library.tier);
+    const tier = await page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.buildings.Library.tier);
     check(tier === 2, 'the step is bought (Library at Tier 2)');
     await page.locator('.shead button:has-text("Back"), .shead button:has-text("←")').first().click();
     await page.waitForSelector('.hroom[data-building="Library"]');

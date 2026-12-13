@@ -37,7 +37,7 @@ await page.waitForSelector('[data-testid="hold"] .hroom');
 const begin = page.locator('.k-modal-layer button:has-text("Begin")');
 if (await begin.count()) { await begin.first().click(); await page.locator('.k-modal-layer').first().waitFor({ state: 'detached' }); }
 await page.waitForTimeout(600);
-const save = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
+const save = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')));
 
 // ------------------------------------------------------------------ the build menu's Dormitory builds another room
 let sv = await save();

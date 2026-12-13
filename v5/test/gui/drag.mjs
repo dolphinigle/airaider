@@ -57,7 +57,7 @@ const center = async loc => { await loc.scrollIntoViewIfNeeded(); const b = awai
 const lift = async loc => { const a = await center(loc); await page.mouse.move(a.x, a.y); await page.mouse.down(); await page.mouse.move(a.x + 12, a.y + 12, { steps: 3 }); await page.waitForTimeout(150); };
 const release = async loc => { const b = await center(loc); await page.mouse.move(b.x, b.y, { steps: 8 }); await page.waitForTimeout(80); await page.mouse.up(); await page.waitForTimeout(250); };
 const unitAt = loc => loc.getAttribute('data-u');
-const save = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
+const save = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')));
 const jobOf = (s, u) => { for (const b of Object.values(s.base.buildings)) { const k = b.jobs.findIndex(j => j.workers.includes(u)); if (k >= 0) return `${b.name}#${k}`; } return null; };
 /** The newest two toasts (the shell keeps up to six for five seconds; the page's own nodes are left alone). */
 const toasts = async () => (await page.locator('[data-testid="toasts"] .k-toast').allInnerTexts()).slice(-2).join(' | ');

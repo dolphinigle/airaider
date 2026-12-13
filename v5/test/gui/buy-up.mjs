@@ -32,7 +32,7 @@ page.on('console', m => { if (m.type() === 'error' && !/ai\/|Failed to load reso
 page.on('pageerror', e => errors.push(String(e)));
 let n = 0;
 const shot = async name => { const f = join(OUT, `buyup-${String(++n).padStart(2, '0')}-${name}.png`); await page.screenshot({ path: f }); console.log(f); };
-const save = () => page.evaluate(() => JSON.parse(localStorage.getItem('airaider.v5.save')));
+const save = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')));
 const load = async () => {
   await page.goto(URL);
   await page.evaluate(x => { localStorage.setItem('airaider.v5.save', x); localStorage.removeItem('airaider.v5.research'); }, SAVE);

@@ -81,7 +81,7 @@ check(goldBefore !== goldAfter, 'buying a step spends gold (the top bar changes)
 check(/rises to/.test(await page.locator('body').innerText()), 'the step lands (its toast)');
 await shot('merc-starup-bought');
 // the same list from the quest board's pinned inspector card (one component)
-await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'board' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
+await page.evaluate(() => { const s = JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')); s.screen = { name: 'board' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
 await page.locator('button:has-text("Continue")').first().click();
 await page.locator('button[data-testid="poster"]').first().click(); // pick a quest: the squad picker's tiles show

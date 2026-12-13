@@ -96,7 +96,7 @@ if (await tabs.count()) { await tabs.first().click(); await page.waitForTimeout(
 const rc = await page.locator('.k-pc').evaluateAll(es => es.map(e => [...e.classList].find(c => c.startsWith('rc-')) ?? ''));
 check(rc.length > 0 && rc.every(Boolean), `every portrait frame takes a rarity colour (${[...new Set(rc)].join(', ')})`);
 // the Arsenal's card
-await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'building', id: 'Arsenal', from: 'base' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
+await page.evaluate(() => { const s = JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')); s.screen = { name: 'building', id: 'Arsenal', from: 'base' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
 await cont();
 await page.waitForSelector('[data-testid="arsenal"]');
@@ -105,7 +105,7 @@ const aw = await page.evaluate(() => document.documentElement.scrollWidth);
 check(aw <= 1366 + 1, `the Arsenal card fits the width (${aw})`);
 await shot('arsenal');
 // the Unknowns shelf: rarity borders on tickets
-await page.evaluate(() => { const s = JSON.parse(localStorage.getItem('airaider.v5.save')); s.screen = { name: 'roster', from: 'base' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
+await page.evaluate(() => { const s = JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')); s.screen = { name: 'roster', from: 'base' }; localStorage.setItem('airaider.v5.save', JSON.stringify(s)); });
 await page.reload();
 await cont();
 await page.waitForTimeout(400);

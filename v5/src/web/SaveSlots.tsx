@@ -4,10 +4,11 @@
 import { useEffect, useRef, useState } from 'react';
 import type { GameState } from '../engine/types';
 import { Chip, pushToast } from './kit';
+import { saveKV } from './store';
 import { SLOTS, autosNewest, deleteSlot, listSlots, readAuto, readSlot, savedAtText, writeSlot, type KV, type SlotMeta } from './saves';
 import './saves.css';
 
-const store = (): KV | null => { try { return typeof localStorage === 'undefined' ? null : localStorage; } catch { return null; } };
+const store = (): KV | null => { try { return typeof localStorage === 'undefined' && typeof indexedDB === 'undefined' ? null : saveKV; } catch { return null; } }; // D-1103 point 1515: IndexedDB
 
 type Ask = { n: number; what: 'save' | 'load' | 'del' | 'auto' }; // auto: load autosave n
 
