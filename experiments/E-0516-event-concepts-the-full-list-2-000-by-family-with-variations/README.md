@@ -2,11 +2,11 @@
 id: E-0516
 title: Event concepts: the full list, 2,000+ by family, with variations
 date: 2026-12-13
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can the full event list, 2,000+ concepts by family across the stars with variations, be written to the design rules (points 1483-1503) and fill the rough draft's gaps?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Yes: 2,159 concepts (1,026 / 468 / 264 / 221 / 180), 43% variations, 62% good, pictures a third each, 0 rule problems by the checker; on tab 10 for the designer's read
+decisions: [D-1261]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -18,16 +18,30 @@ E-0515's rough list (1,027) was written star by star and left gaps (pairs, mercs
 
 ## Setup
 
-Exactly what was run, so someone else could rerun it: the build, scripts in this folder, prompts, models, seeds, sample size, judges.
+`BRIEF.md` (the writers' brief, verbatim) and `PARTS.md` (the six parts and their targets). Six background Opus agents, three at a time, each given the brief plus its part's lines, wrote `list/pA.jsonl` .. `pF.jsonl`, starting from E-0515's rough list for their families. `check.py` checks every concept (fields, at most three triggers, reward rows on the list, banned trigger words, variant parents, duplicate titles) and prints the counts. `build10.py` builds tab 10 of the events artifact (claude.ai/artifact/EDLhaFJEoCsA2x2Ky4Rm9a): the summary, the guaranteed events, the image cost and the filterable table.
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+2,159 concepts, 0 problems by `check.py`:
+
+| Family | 1★ | 2★ | 3★ | 4★ | 5★ | All |
+|---|---|---|---|---|---|---|
+| The company: mood and work | 92 | 20 | 21 | 30 | 25 | 188 |
+| One unit | 265 | 90 | 40 | 15 | 20 | 430 |
+| Pairs and relationships | 209 | 62 | 26 | 10 | 0 | 307 |
+| Mercs and thralls | 120 | 51 | 25 | 15 | 0 | 211 |
+| Gifts by story | 120 | 60 | 15 | 25 | 25 | 245 |
+| Buildings, seasons and biomes | 100 | 50 | 30 | 10 | 0 | 190 |
+| Needs | 60 | 33 | 28 | 25 | 20 | 166 |
+| Items and potions | 0 | 40 | 21 | 25 | 10 | 96 |
+| Factions | 20 | 20 | 21 | 20 | 20 | 101 |
+| Quests | 20 | 21 | 15 | 16 | 20 | 92 |
+| Unknowns and recruits | 20 | 21 | 22 | 30 | 40 | 133 |
+
+929 variations (43%: 432 rungs, 306 trigger, 191 mirrors); 62% good; pictures 754 slice, 767 middle, 638 hot (hot is lower in Mercs and thralls and Unknowns: a thrall or captive is never the hot one, an Unknown's look is never fixed); 11 guaranteed (the engine's four key events, the Reliquary, the first thrall, the first year, the first Hard and Nightmare wins, Talk of the Town, the tenth merc). Pictures: 8,636 (4 each), about $141 direct at this session's gpt-image medium price ($0.0163) or $70 on the Batch API; no vision check (the designer: "no need for a separate vision check on those images").
+
+The writers' open points (for the designer's read): a battle item is never stocked (D-0993), so its stories give its goods; the 2★ Skill XP items are sized as growing gifts, under a real item's worth; a potion a star under the tier's is worth about 9% at Lv 9, under the 3★ band; the row 16 items have fixed stars; thrall dreads priced as a merc need's week; "the tenth merc" and a lesson's Trainer being a thrall read data outside the written trigger list; the favour price (row 24) is still owed.
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
-
-## Next
-
-Optional. The follow-up it suggests.
+The full list can be written to the rules at this size with variations, and fills E-0515's gaps (every family spans the stars its effects reach; Needs from 1★; Unknowns at every star). Next: the designer reads tab 10; then the derive pass (AI descriptions, the four offline texts, the picture prompts) and the pictures on the Batch API.
