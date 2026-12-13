@@ -383,6 +383,7 @@ Rules:
 - **A provider refusal parser depended on rg absent from the systemd PATH, turning one moderation hold into a whole-queue stop.** Validate the exact service environment before draws; terminal per-asset refusals stay quarantined while unrelated untouched assets continue. Preserve ambiguous attempts without retry. (E-0508)
 - **A per-look export failure routed into a queue-wide prerequisite wait can stall endlessly while systemd and status timestamps look healthy.** The same strict alpha-repair exception blocked 1,499 untouched mercs for more than 13 hours. Measure progress from native admissions, terminal results and publication receipts. (E-0508)
 - **Order-sensitive strings can suppress a valid sprite-height review after JSON key sorting.** One saved merc report had the expected standing candidates, but serialized role order made eligible() return none, so its first Luna call never ran. Compare structured role/value evidence independent of key order; retain the original hold until the correction is tested. (E-0508)
+- **A rough event list written star by star leaves each family stuck at one or two stars (pairs only at 1★, quests stop at 3★); plan the list by family across the stars, and size it by eligibility, since a company sees only 57-87% of it** (E-0515)
 
 ## Open
 
