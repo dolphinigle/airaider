@@ -45,3 +45,14 @@ The writers' open points (for the designer's read): a battle item is never stock
 ## Verdict
 
 The full list can be written to the rules at this size with variations, and fills E-0515's gaps (every family spans the stars its effects reach; Needs from 1★; Unknowns at every star). Next: the designer reads tab 10; then the derive pass (AI descriptions, the four offline texts, the picture prompts) and the pictures on the Batch API.
+
+## Pictures: the full run
+
+D-1103 point 1540 (the designer: "do the image gen in the background and backfill them once done"). A placeholder-quality backfill: no per-image checks, no re-rolls.
+
+- **Prompts:** `python3 pics/prompts_all.py` writes `pics/prompts-all/<ID>-t<k>.txt` (8,628: the 2,157 events in `v5/src/engine/data/events-list.json`, four takes each; GI-142 and NE-063 were dropped) in the round-5 form (points 1511-1512): the frame, the take's scene from `takes/cNN.jsonl` verbatim, the beastfolk rule, the people line by tone, the style line, the style reference. k is the take's index + 1 in events-list.json's `takes` (checked against each take's genders), so the engine's `img/events/<ID>-t<k>.webp` is that take. `prompts-all/queue.txt` is the order: 1★ first to 5★, an event's four takes together. The folder is gitignored (rebuild it with the script).
+- **Run:** `pics/launch-all.sh [WORKERS]` (default 3) starts detached; each worker takes the next undrawn take, draws it with `draw.sh` (Codex on the ChatGPT plan, `PROMPTS=prompts-all`) into `pics/raw/<ID>.png` and converts it at once (`convert.py`) to `~/airaider/assets/v5/public/img/events/<ID>.webp` (1536x1024 kept, webp quality 90), which every working folder links (`tools/assets.txt`); every 200 new pictures the assets repo commits and pushes that folder. A draw starts only when the Codex draws on the machine (other sessions' peak over the last 2 minutes plus ours) stay at 3 or fewer (`MAX_TOTAL`); the subscription's cap (`limit-monitor.py` reads the refusal's reset) pauses every worker to the reset; under 12 GB free disk pauses too; a take that fails 3 times (not counting the cap) is left out (`pics/raw/fails/`).
+- **Watch:** `pics/launch-all.sh status`; the log is `pics/raw/launch-all.log`.
+- **Stop:** `touch pics/raw/launch-all.stop` (the workers finish their draw and quit), or `kill <PID>` with the first line of `pics/raw/launch-all.pid` (the launcher stops its workers and their draws).
+- **Resume:** run `pics/launch-all.sh` again: a take whose png or webp exists is skipped, a png with no webp is converted first.
+- The first round's sample pictures (unsuffixed names that would collide with the full run's ids) moved to `pics/raw/round1/`.
