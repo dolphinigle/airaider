@@ -36,6 +36,13 @@ The design of every event: what writes its words, how one is valued against the 
 - **A net of about 0.5–1.5%** needs 55–60% good, about today's 60%.
 - I recommend **60% good, a net of +1.5%**. Bad events still come often enough to matter. **Your call.**
 
+## How many events (D-1103 point 1481)
+
+- **Target: 500 / 200 / 100 / 100 / 100 events at 1★ to 5★, 1,000 in all** (the designer, 2026-12-13: "im thinking 500 200 100 100 100"). A playthrough (about 350 weeks, an event on 96% of weeks from week 10) shows about 330: 165 / 83 / 40 / 20 / 10, so one run sees about a third of the 1★ list and a tenth of the 5★ list, and almost never repeats one.
+- **Many events may give the same reward** (the designer: "its fimne for multiple events to give the same reward, as designed earlier"). An event's variety is its trigger, its cast, its words and its picture; its effect is a row of the reward list at its star, so a new event needs no tuning of its own.
+- **Repeats** (Claude's): no 1-2★ event again within about 20 weeks, no 3★ within about 50, a 4-5★ once a playthrough. About half of each star's list fits any company from week 10, so the early game draws from a wide list.
+- **Staging** (Claude's): the event system is built with a first batch of about 200 (100 / 40 / 20 / 20 / 20) to playtest how events feel and come; the rest fill to the target with the pool tool (about 100 a call, so a batch repeats nothing), with the designer reading a sample of each star. Pictures: four a event, 4,000 at the target, about $32 on the Batch API; 1-2★ skip the per-image check (art budget by visibility).
+
 ## Faction conflicts are events too
 
 The designer's note: "also note that conflict is also events".
