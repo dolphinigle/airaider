@@ -38,7 +38,7 @@ os.makedirs(os.path.join(here, OUT), exist_ok=True)
 for n, e in enumerate(T):
     c = ev[e['id']]; t = e['takes'][n % 4]
     pic = re.sub(r'\s*\{[AB]\}(?=[\s,.;:])', '', t['picture']).replace('  ', ' ')
-    if t['figures'] and 'row' in t['figures'][0]:  # point 1508 follow-up: the writer's scene is the prompt
+    if _TK not in ('pilot',) or not t.get('figures'):  # point 1508 follow-up: the writer's scene is the prompt
         scene = pic
     else:  # the first sample: the scene plus the dealt fields
         who = '; '.join(f"{'a man' if f['gender']=='man' else 'a woman'}, {(PEOPLES_MAN if f['gender']=='man' else {}).get(f['people'], PEOPLES[f['people']])}, {BODY.get(f['body'], f['body'].lower())}{', wearing ' + f['look'] if f.get('look') else ''}: {f['expression']}; {f['pose']}" for f in t['figures'])
