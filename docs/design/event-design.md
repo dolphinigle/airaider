@@ -1,6 +1,6 @@
 # Events: the full design (D-1261, D-1262)
 
-The design of every event: what writes its words, how one is valued against the economy, every reward and penalty with its value, and every trigger. [events.md](events.md) holds the earlier rules (D-0406: one-week bends, no permanent loss, an answer line) and the names; [balance.md](balance.md) section 3.14 the director's paper rows (R110-R116). Worked out with the designer on 2026-12-13 (the artifact "Events: full design draft", tabs 1-3). **Nothing here is built yet.** **How the events are made, and how to add an event or a family: [event-sop.md](event-sop.md).**
+The design of every event: what writes its words, how one is valued against the economy, every reward and penalty with its value, and every trigger. [events.md](events.md) holds the earlier rules (D-0406: one-week bends, no permanent loss, an answer line) and the names; [balance.md](balance.md) section 3.14 the director's paper rows (R110-R116). Worked out with the designer on 2026-12-13 (the artifact "Events: full design draft", tabs 1-3). **Built (D-1103 point 1540):** the list (2,157 events, `v5/src/engine/data/events-list.json`) rolls once a week behind `P.events.list` (events/list/fire.ts: when.ts reads the triggers, give.ts applies the effects); not yet built: effect rows 4 and 9, the AI re-title and re-flavor, the cast's sprites in the picture's corner, the pictures themselves (a placeholder panel shows). **How the events are made, and how to add an event or a family: [event-sop.md](event-sop.md).**
 
 ## The rulings (D-1261)
 

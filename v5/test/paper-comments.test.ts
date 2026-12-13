@@ -2,13 +2,16 @@
 // week click with nobody away, at the run's end with a squad), landing on the headline's comment; the template stands with the AI off.
 // And the paper's view data for the gamified screen (chips, the conditions' staff and stock, the notices as items).
 import { describe, expect, it } from 'vitest';
-import { aiRequests, choices, newGame, paperLines, paperView, prepPending, step } from '../src/engine';
+import { P, aiRequests, choices, newGame, paperLines, paperView, prepPending, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { makeBuilding } from '../src/engine/base';
 import { drawEvents } from '../src/engine/events';
 import { newsWords } from '../src/engine/text/ai';
 import { promptFor } from '../src/ai/index';
 import type { AiRequest, GameState } from '../src/engine/types';
+// D-1103 point 1540: this file tests the old director's roll (rumours, the mood roll, its pacing); the E-0516 list (P.events.list) is off
+// for it (each test file runs in its own module scope); the list's roll is test/event-list-fire.test.ts
+P.events.list = false;
 
 type ReportReq = Extract<AiRequest, { kind: 'report' }>;
 const reportReq = (s: GameState): ReportReq | undefined => aiRequests(s).find((r): r is ReportReq => r.kind === 'report' && r.ref === String(s.week));

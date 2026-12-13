@@ -29,6 +29,7 @@ const names = (xs: string[]): string => (xs.length <= 1 ? xs.join('') : `${xs.sl
 export interface PaperItem {
   id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string; face?: string };
   people?: string[]; // the units it names (D-1147: a solo moment's scene)
+  pic?: string; // D-1103 point 1540: a list event's picture key
   chips: EventChip[]; // D-1187: its facts as chips (the banner's: the effect and its weeks, what it gave; a solo moment's moodlet)
 }
 /** D-1187: `chips` the effect and the weeks left; `staff` and `stock` the answer's facts as data where it has them (a building's workers and
@@ -61,7 +62,7 @@ export interface PaperMoment { names: string[]; ids: string[]; good: boolean; li
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
   id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
   ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}), ...(e.people?.length ? { people: e.people } : {}),
-  chips: itemChips(s, e),
+  chips: itemChips(s, e), ...(e.pic ? { pic: e.pic } : {}),
 });
 /** D-1187: an item's chips: the banner's (a condition, a gift); a moodlet's (a solo moment's, a mood event's: its Morale points and weeks); a
  *  threat's (its camp on the board and its deadline, what it takes). */

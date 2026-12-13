@@ -72,7 +72,25 @@ describe('D-0603, D-1126: the milestones', () => {
 
   // D-1153 (D-1103 point 635): a milestone is the player's own doing, so it comes on top of the one random roll and before week 10 too
   // (was: week 3's scripted good event beside it, gone with the scripted weeks)
-  it('a milestone fires before week 10 with no random event; from week 10 it comes on top of at most one, never on its target', () => {
+  it('D-1103 point 1540 (the E-0516 list, P.events.list): a milestone takes the week\'s slot, so no list event comes beside it', () => {
+    for (let seed = 1; seed <= 10; seed++) {
+      const t = newGame({ seed });
+      t.week = 11;
+      t.base.buildings.Inn = makeBuilding('Inn');
+      nextWeek(t);
+      expect(keysIn(t)).toEqual(['key.inn']);
+      expect((t.events.log ?? []).filter(p => p.week === t.week && p.pic)).toEqual([]);
+    }
+  });
+
+  it('(the old director, P.events.list off) a milestone fires before week 10 with no random event; from week 10 it comes on top of at most one, never on its target', () => {
+    const was = P.events.list;
+    P.events.list = false;
+    try { oldDirector(); } finally { P.events.list = was; }
+  });
+});
+function oldDirector(): void {
+  {
     const s = newGame({ seed: 2 });
     s.week = 2;
     s.base.buildings.Inn = makeBuilding('Inn');
@@ -91,7 +109,9 @@ describe('D-0603, D-1126: the milestones', () => {
       if (ordinary(t).length) { both++; expect(EVENT_BY_ID[ordinary(t)[0]!]!.target).not.toBe('free:recruit'); }
     }
     expect(both).toBeGreaterThan(10);
-  });
+  }
+}
+describe('D-0603, D-1126: the milestones (2)', () => {
 
   it('an old save without keysDone, the Inn already standing: it fires at the next week start, once', () => {
     const s = newGame({ seed: 4 });

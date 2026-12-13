@@ -17,6 +17,8 @@ export interface EventBanner {
   target: { building?: string; need?: string; goods?: string[]; screen?: 'market' | 'unknowns' | 'board' | 'stock' | 'inventory' | 'factions' };
   /** The effects as icon chips for the GUI ('⚔️ Foes +25%', '🌾 Farm +10%', '🍺 ×2 use', '📅 1 wk'), from the same data as `effects`. */
   chips: EventChip[];
+  /** D-1103 point 1540: a list event's picture key (its id and take; img/events/<pic>.webp), and its cast */
+  pic?: string; people?: string[];
 }
 
 export interface EventChip { icon: string; good?: string; text: string; tone: 'good' | 'bad' } // good: the good the icon stands for (the GUI draws its picture, D-1103 point 632)
@@ -70,13 +72,18 @@ const condOf = (p: PostedEvent) => { const cid = p.conds?.[0]; return cid ? COND
 export function eventBanner(s: GameState): EventBanner[] {
   return (s.events?.log ?? []).filter(p => p.paper === s.week && p.class === 'headline').map(p => {
     const cd = condOf(p), e = cd?.effect;
-    const effects = [...(cd ? [`${effectText(cd.effect)}, ${cd.weeks === 1 ? 'this week' : `${cd.weeks} weeks`}.`] : []), ...(p.gave ? [p.gave] : [])];
-    return { id: p.id, tag: p.good === false ? 'BAD' as const : 'GOOD' as const, title: p.title, flavor: p.line, effects, target: targetOf(s, e, p.id), chips: postChips(s, p) };
+    const effects = [...(cd && !p.pic ? [`${effectText(cd.effect)}, ${cd.weeks === 1 ? 'this week' : `${cd.weeks} weeks`}.`] : []), ...(p.gave ? [p.gave] : [])]; // point 1540: a list event's gave says it all
+    return { id: p.id, tag: p.good === false ? 'BAD' as const : 'GOOD' as const, title: p.title, flavor: p.line, effects, target: targetOf(s, e, p.id), chips: postChips(s, p), ...(p.pic ? { pic: p.pic } : {}), ...(p.people?.length ? { people: p.people } : {}) };
   });
 }
 
 /** D-1187: any posted event's chips (the banner's: its condition's effect and weeks, or what it gave), for the paper's cards. */
-export const postChips = (s: GameState, p: PostedEvent): EventChip[] => { const cd = condOf(p); return chipsOf(s, cd?.effect, cd?.weeks ?? 1, p); };
+export const postChips = (s: GameState, p: PostedEvent): EventChip[] => {
+  // D-1103 point 1540: a list event may spawn several conditions (a group's work on each of its buildings): a chip each, the weeks once
+  if (p.pic) { const live = (s.events?.conds ?? []).filter(c => p.conds?.includes(c.id) && c.week === p.week);
+    const all = live.flatMap(c => { const d = CONDITIONS[c.id]; return d ? chipsOf(s, d.effect, c.to - c.week + 1, p) : []; }); return [...all.filter(c => c.icon !== '📅'), ...all.filter(c => c.icon === '📅').slice(0, 1)]; }
+  const cd = condOf(p); return chipsOf(s, cd?.effect, cd?.weeks ?? 1, p);
+};
 /** D-1187: a condition's effect as chips, `weeks` the weeks it has left (the paper's This week; a coming event's its length). */
 export const effectChips = (s: GameState, e: CondEffect, weeks: number, good: boolean): EventChip[] => chipsOf(s, e, weeks, { id: '', good } as PostedEvent);
 

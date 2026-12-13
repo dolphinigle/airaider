@@ -1,6 +1,6 @@
 // Screen chrome shared by every screen: the title row (the kit's ScreenHead: ← Back, the title, the right slot; a `crumb` shows
 // nothing, ui-language.md section 3), the Library guide and the week's event banner.
-import type { ReactNode } from 'react';
+import { useState, type ReactNode } from 'react';
 import type { ScreenProps } from './props';
 import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, libraryOpen, step, workDoes, type EventBanner, type RecipeView } from '../../engine/index';
 import { GoodIcon, GoodLink, GoodOr } from '../GoodIcon';
@@ -104,16 +104,25 @@ export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; 
   return (
     <Modal open={open && banner.length > 0} onClose={onClose} title={`Week ${s.week}`} icon="📅" narrow testid="event-intro">
       {banner.map(b => (
-        <div key={b.id} className={`evintro ${b.tag === 'GOOD' ? 'good' : 'bad'}`} data-testid="event-intro-card">
-          <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>
+        <div key={b.id} className={`evintro ${b.tag === 'GOOD' ? 'good' : 'bad'}${b.pic ? ' pic' : ''}`} data-testid="event-intro-card">
+          {b.pic ? <EventPic pic={b.pic} good={b.tag === 'GOOD'} icon={eventIcon(b)} /> : <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>}
           <h3 className="evi-title">{b.title}</h3>
           <p className="evi-flavor">{b.flavor}</p>
           <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={<GoodOr good={c.good} icon={c.icon} />} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
+          {b.pic && b.effects.length > 0 && <p className="evi-gave" data-testid="event-intro-gave">{b.effects.join(' ')}</p>}
         </div>
       ))}
       <button type="button" className="btn go evi-go" data-testid="event-intro-go" onClick={onClose}>Begin the week ▸</button>
     </Modal>
   );
+}
+
+/** D-1103 point 1540: a list event's picture (public/img/events/<id>-t<take>.webp, E-0516's four takes), a placeholder panel in its
+ *  tone with the event's icon until the picture is drawn (the designer: "use placeholder images, dont wait for the image gen"). */
+export function EventPic({ pic, good, icon, small }: { pic: string; good: boolean; icon: ReactNode; small?: boolean }) {
+  const [missing, setMissing] = useState<string | null>(null);
+  if (missing === pic) return <div className={`evpic ph ${good ? 'good' : 'bad'}${small ? ' small' : ''}`} data-testid="event-pic" data-pic={pic} aria-hidden="true"><span className="evpic-ic">{icon}</span></div>;
+  return <img className={`evpic${small ? ' small' : ''}`} data-testid="event-pic" data-pic={pic} src={`img/events/${pic}.webp`} alt="" onError={() => setMissing(pic)} />;
 }
 
 // ------------------------------------------------------------ D-0603: the key event's popup

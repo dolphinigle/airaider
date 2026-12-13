@@ -16,6 +16,9 @@ import { worldLevel, worldSquad } from '../src/engine/quest/board';
 import { effTarget } from '../src/engine/contracts';
 import { workW } from '../src/engine/params';
 import { LOCATIONS } from '../src/engine/data/locations';
+// D-1103 point 1540: this file tests the old director's roll (rumours, the mood roll, its pacing); the E-0516 list (P.events.list) is off
+// for it (each test file runs in its own module scope); the list's roll is test/event-list-fire.test.ts
+P.events.list = false;
 import { dateShort, dateText } from '../src/engine/calendar';
 import { postRelationshipNotice } from '../src/engine/relations';
 import { postRelation } from '../src/engine/factions/relations';

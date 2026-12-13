@@ -60,3 +60,13 @@
 .evi-flavor { margin: 0; font-style: italic; color: var(--ink); }
 .evintro .ev-chips { justify-content: center; }
 .evi-go { align-self: center; }
+/* D-1103 point 1540: a list event's picture (wide, 3:2), or its placeholder panel until the picture is drawn */
+.evpic { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r); border: 2px solid var(--line); background: var(--card); }
+.evpic.small { width: 168px; flex: none; }
+.evpic.ph { display: grid; place-items: center; }
+.evpic.ph.good { background: radial-gradient(circle at 50% 40%, var(--ok-soft), var(--card) 75%); border-color: var(--ok); }
+.evpic.ph.bad { background: radial-gradient(circle at 50% 40%, var(--bad-soft), var(--card) 75%); border-color: var(--bad); }
+.evpic-ic { font-size: 72px; line-height: 1; font-family: "Game Emoji", var(--body); opacity: 0.85; }
+.evpic.small .evpic-ic { font-size: 40px; }
+.evintro.pic { justify-items: stretch; }
+.evi-gave { margin: 0; font-size: var(--t-sm); color: var(--ink); }

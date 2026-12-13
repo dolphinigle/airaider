@@ -3,7 +3,7 @@
 
 import type { CSSProperties } from 'react';
 import { aheadView, conditions, effectText, eventBanner, nextThreat, paperView, yearView, type AheadCell, type ConditionView } from '../../engine/index';
-import { ScreenHead, eventPath } from './common';
+import { EventPic, ScreenHead, eventPath } from './common';
 import type { ScreenProps } from './props';
 import type { GameState, Merc } from '../../engine/types';
 import type { MomentChange } from '../../engine/index';
@@ -61,6 +61,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             return (
               <article key={k} className={`pp-card pp-head ${f.good === false ? 'bad' : 'good'}${k === 0 ? ' lead' : ''}`} data-testid="pp-headline" data-card={`head-${k}`} style={at()}>
                 <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h3>
+                {f.pic && <EventPic pic={f.pic} good={f.good !== false} icon={ICON_OF(f)} />}
                 <Chips chips={f.chips} />
                 <p className="pp-line">{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
                 {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}

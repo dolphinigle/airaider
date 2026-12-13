@@ -38,6 +38,7 @@ import { effectText } from './read';
 import { genderOf } from '../relations/kin';
 import { raceWord } from '../data';
 import { postEvent, pruneLog } from './post';
+import { listWeek } from './list/fire';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
 const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
@@ -268,6 +269,14 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
   st.active = [];
   const done = (st.keysDone ??= []), keys = KEY_EVENTS.filter(k => !done.includes(k.id) && !!s.base.buildings[k.milestone.built]);
   // D-0603: the milestones due this week take their targets first; D-1126: the director draws up to P.events.leadWeeks ahead
+  // D-1103 point 1540: with the E-0516 list on, its roll (events/list/fire.ts) replaces the director's draw, rumours and mood roll
+  if (E.list) {
+    st.ahead = [];
+    for (const d of keys) { happen(s, d, 'milestone', ev); done.push(d.id); }
+    listWeek(s, ev, keys.length > 0);
+    calendarWeek(s, ev);
+    return;
+  }
   const from = Math.max((st.drawn ?? 0) + 1, w);
   for (let wk = from; wk <= w + E.leadWeeks; wk++) drawWeek(s, wk, wk === w ? new Set(keys.map(k => k.target)) : new Set());
   st.drawn = Math.max(st.drawn ?? 0, w + E.leadWeeks);

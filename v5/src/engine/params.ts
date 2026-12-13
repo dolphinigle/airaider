@@ -155,6 +155,13 @@ export const P = {
     // kept in their ratio. The events the player's own doing causes (milestones, the calendar, threats, factions, relationships, moments)
     // are not this roll's and come on top. Replaces D-0406's scripted weeks 3 and 5, the two rolls, their "none" weight, the forced good
     // after three quiet weeks and D-1127's third (mood) roll.
+    // D-1103 point 1540 (D-1261, event-design.md "The values", "Settled", "Repeats"): the E-0516 list's weekly roll (events/list/fire.ts)
+    // replaces the director's draw: a star by listShares (the designer: "share of event: 50 25 12 6 3"; the rest, 4%, a quiet week: "an event
+    // on 96% of weeks"), listGood of them good (Claude's pick, "Settled": 60%), no event again within listRepeat weeks (1-2★ low, 3-5★ high)
+    list: true,
+    listShares: [0.5, 0.25, 0.12, 0.06, 0.03],
+    listGood: 0.6,
+    listRepeat: { low: 20, high: 50 },
     firstWeek: 10, // the designer's target (D-1103 point 635, D-1153): "events should only start from like week 10"
     noEventShare: 0.2, // the designer's target (D-1103 point 635, D-1153): "sometimes can be no events too (liek 20% of the time or something?)"
     sides: { bad: 0.3, good: 0.45, mood: 0.2 }, // D-0406's bad and good roll chances and D-1127's mood chance, now one pick's weights

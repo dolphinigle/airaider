@@ -1,0 +1,93 @@
+// engine/events/list/fire.ts: the E-0516 list's weekly roll (docs/design/event-design.md "The values", "How many events", "Settled"; D-1261),
+// behind P.events.list. It replaces the director's random roll (director.ts drawWeek, its rumours and its mood roll); the milestones, the
+// calendar's events, the threats, the factions' and the relationships' posts stay theirs.
+//
+// The roll, once a week from P.events.firstWeek, on the week's own dice (the seed and the week): a star by P.events.listShares (50/25/12/6/3
+// of the weeks; the rest, 4%, no event: "an event on 96% of weeks"), a side by P.events.listGood (60% good, the design's "Settled"), then an
+// event of that star and side that fits the company now (when.ts fits), not seen within P.events.listRepeat weeks (1-2★ 20, 3-5★ 50:
+// "How many events", Repeats). None fits: the other side, then a star lower. A guaranteed (key) event takes the week's slot (D-1103
+// point 1501): a milestone due this week means no roll. No rumour: the list's events come as surprises (Claude's reading; the rumours were
+// the old director's forecast). The event fires at the week's start, before the board, the Inn and the Market are made and before the
+// week's work, so its output, need and quest conditions are in force all week (give.ts applyGive).
+//
+// The card: the event's four takes each have a title and a line (derive/); the one shown is the take whose genders match the cast (the
+// design's "The event's cast picks the version"): A's and B's genders for a cast event, the company's mix for a company one; ties by hash.
+
+import { P } from '../../params';
+import type { GameEvent, GameState, Merc, PostedEvent } from '../../types';
+import { allUnits, hash } from '../../util';
+import { seedRng, float, chance } from '../../rng';
+import { genderOf } from '../../relations/kin';
+import { postEvent } from '../post';
+import { LIST_EVENTS, ListCtx, fits, type Binding, type ListEvent } from './when';
+import { ROWS_NOT_BUILT, applyGive } from './give';
+
+/** The list's events a star and side (the guaranteed ones out: they are the milestones'; so is one whose every effect row the game has no
+ *  door for yet, give.ts ROWS_NOT_BUILT, rows 4 and 9: it would fire with nothing). */
+const POOL: ReadonlyMap<string, readonly ListEvent[]> = (() => {
+  const m = new Map<string, ListEvent[]>();
+  for (const e of LIST_EVENTS) if (!e.key && e.give.some(g => !ROWS_NOT_BUILT[g.row])) { const k = `${e.star}:${e.good}`; (m.get(k) ?? m.set(k, []).get(k)!).push(e); }
+  return m;
+})();
+
+const unitOf = (s: GameState, id: string | undefined): Merc | undefined => (id ? [...allUnits(s), ...(s.roster.pens ?? [])].find(m => m.id === id) : undefined); // a captive in the pens too
+const g1 = (m: Merc | undefined): 'm' | 'f' | null => (!m ? null : genderOf(m) === 'woman' ? 'f' : 'm');
+
+/** The take shown: the one whose genders fit the cast best (A, B, else the company's mix), ties by hash. Returns its index (0-3). */
+export function pickTake(s: GameState, e: ListEvent, b: Binding): number {
+  const A = g1(unitOf(s, b.A)), B = g1(unitOf(s, b.B));
+  const gs = new Set(s.roster.mercs.map(m => g1(m)));
+  const mix = gs.size === 1 ? [...gs][0]! : 'mixed';
+  const score = (t: ListEvent['takes'][number]): number => {
+    let n = 0;
+    if (t.A && A) n += t.A === A ? 4 : -4;
+    if (t.B && B) n += t.B === B ? 4 : -4;
+    if (!A && !B) n += t.only === mix ? 2 : 0;
+    else if (!B && t.only !== 'mixed' && A && t.only !== A) n -= 1;
+    return n;
+  };
+  const scores = e.takes.map(score), best = Math.max(...scores);
+  const top = scores.map((x, i) => (x === best ? i : -1)).filter(i => i >= 0);
+  return top[hash(`${s.seed}:${s.week}:${e.id}:take`) % top.length] ?? 0;
+}
+
+/** The weeks within which an event of this star is not dealt again (event-design.md "Repeats"). */
+const repeatWeeks = (star: number): number => (star <= 2 ? P.events.listRepeat.low : P.events.listRepeat.high);
+
+/** Deal the week's event: the star, the side, then the first fitting event in a hashed order; null on a quiet week or when none fits. */
+export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
+  const E = P.events, rng = seedRng(hash(`${s.seed}:list:${s.week}`)), seen = s.events?.listPast ?? [];
+  let x = float(rng), star = 0;
+  for (let i = 0; i < E.listShares.length; i++) { x -= E.listShares[i]!; if (x < 0) { star = i + 1; break; } }
+  if (!star) return null;
+  const good = chance(rng, E.listGood), ctx = new ListCtx(s);
+  const recent = (e: ListEvent): boolean => seen.some(p => p.id === e.id && s.week - p.week < repeatWeeks(e.star));
+  for (let st = star; st >= 1; st--) for (const side of [good, !good]) {
+    const pool = [...(POOL.get(`${st}:${side}`) ?? [])].sort((a, b) => hash(`${s.seed}:${s.week}:${a.id}`) - hash(`${s.seed}:${s.week}:${b.id}`));
+    for (const e of pool) { if (recent(e)) continue; const b = fits(s, e, ctx); if (b) return { e, b }; }
+  }
+  return null;
+}
+
+/** Fire one list event now: its effects (applyGive), its post with the take's title and line, its picture key and its cast. */
+export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]): PostedEvent {
+  const before = new Set((s.events?.conds ?? []).map(c => `${c.id}:${c.target ?? ''}:${c.week}`));
+  const lines = applyGive(s, e, b, ev).map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
+  const conds = (s.events?.conds ?? []).filter(c => !before.has(`${c.id}:${c.target ?? ''}:${c.week}`)).map(c => c.id);
+  const k = pickTake(s, e, b), t0 = e.texts[k] ?? e.texts[0]!;
+  const nm = (x: string): string => x.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone'); // the take's cast slots
+  const t = { t: nm(t0.t), l: nm(t0.l) };
+  const people = [b.A, b.B].filter((x): x is string => !!x);
+  const st = (s.events ??= { active: [], past: [] });
+  (st.listPast ??= []).push({ id: e.id, week: s.week });
+  st.listPast = st.listPast.filter(p => s.week - p.week < P.events.listRepeat.high);
+  return postEvent(s, { id: e.id, poster: 'director', class: 'headline', star: e.star, title: t.t, line: t.l, good: e.good, start: true, pic: `${e.id}-t${k + 1}`,
+    ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' ') } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}) }, ev);
+}
+
+/** The week's start, the list's part (director.ts drawEvents with P.events.list): one roll from P.events.firstWeek, none when a milestone takes the slot. */
+export function listWeek(s: GameState, ev: GameEvent[], milestone: boolean): void {
+  if (milestone || s.week < P.events.firstWeek) return;
+  const d = dealList(s);
+  if (d) fireList(s, d.e, d.b, ev);
+}

@@ -1,5 +1,6 @@
 // D-1103 point 1533 (the designer: "add possible end of week comment: commenting on training pit / training ground results"): a trainee's
-// note says the lesson's result; a level reached or the lesson done is its own note ('trained').
+// note says the lesson's result; a level reached or the lesson done is its own note ('trained'). A thrall in the Training Pit too
+// (the designer: "thralls should be able to comment on their training in training pit, yea?").
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../src/engine';
 import { TRAINING, makeBuilding } from '../src/engine/base';
@@ -34,5 +35,14 @@ describe('the trainee speaks of its lesson', () => {
     s.base.lessons = [];
     const n = noteCandidates(s, s.report!, [], []).find(x => x.who.includes(st.id) && x.kind === 'trained');
     expect(n?.why).toBe('trained Cooking at the Training Ground and reached level 2, and the lesson is done');
+  });
+  it('a thrall in the Training Pit speaks of its lesson too', () => {
+    const { s, st } = ground();
+    s.base.buildings['Training Pit'] = makeBuilding('Training Pit');
+    st.thrall = true; st.disposition = 'Longing';
+    s.base.lessons = [{ ...s.base.lessons![0]!, building: 'Training Pit' }];
+    resolveWeek(s, [], []);
+    const n = noteCandidates(s, s.report!, [], []).find(x => x.who.includes(st.id) && x.kind === 'lesson');
+    expect(n?.why).toBe('took a Cooking lesson at the Training Pit, a little closer to level 2');
   });
 });
