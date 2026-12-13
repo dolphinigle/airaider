@@ -111,6 +111,8 @@ def with_thrall_policy(concept, operation):
     }[restraint['weight']]
 
     def prompt(spec, roles, types, scale_cases, image_count, **options):
+        if options.get('response_format') == sprite.OBVIOUS_FINDINGS:
+            return prompt_for(spec, roles, types, scale_cases, image_count, **options)
         if options.get('response_format') == sprite.KEYED_FINDINGS:
             expected = restraint.get('worn') or 'unbound'
             if options.get('visual_view') == sprite.VISUAL_VIEW:
@@ -144,13 +146,14 @@ def with_thrall_policy(concept, operation):
         sprite.VISUAL_CRITERIA = criteria
 
 
-def prepare(directory):
+def prepare(directory, review_profile=None):
     concept = prepare_binding(directory)
     if (directory / EVIDENCE).exists():
+        sprite.selected_profile(load(directory / 'sprite-prepared.json'), review_profile)
         return check_code_evidence(directory)
     png_modes(directory)
     result = with_thrall_policy(concept, lambda: sprite.run(directory, prepare_only=True,
-                                                          review_profile=sprite.AUTHORED_THRALL))
+                                                          review_profile=review_profile))
     if result:
         raise ValueError('The shared sprite preflight held')
     evidence = current_code_evidence(directory)
@@ -163,9 +166,14 @@ def verified(directory):
     check_code_evidence(directory)
     review = load(directory / 'review.json')
     receipt = load(directory / 'sprite-read.json')
-    if (review.get('restraint') is not True or review.get('effect_free') is not True
-            or receipt['prompt_sha256'] != digest(directory / 'sprite-review-prompt.txt')):
-        raise ValueError('Combined thrall restraint and effects review did not pass')
+    if review.get('review_profile') == sprite.OBVIOUS_DEFECTS:
+        visual_ok = (receipt.get('review_profile') == sprite.OBVIOUS_DEFECTS
+                     and review.get('response_format') == receipt.get('response_format') == sprite.OBVIOUS_FINDINGS
+                     and review.get('visual_ok') is True and review.get('visual_findings') == {})
+    else:
+        visual_ok = review.get('restraint') is True and review.get('effect_free') is True
+    if not visual_ok or receipt['prompt_sha256'] != digest(directory / 'sprite-review-prompt.txt'):
+        raise ValueError('Combined thrall visual review did not pass')
     entry, parts = verified_delivery(concept['id'], directory)
     return {'look': concept['id'], 'cm': entry['cm'], 'drawn_cm': entry['drawnCm'],
             'portraits': entry['portraitReview'], 'sha256': sprite.hashes(directory, [file.name for file in parts])}
@@ -175,15 +183,16 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('action', choices=('prepare', 'read', 'verify'))
     parser.add_argument('directory', type=Path)
+    parser.add_argument('--review-profile', choices=(sprite.OBVIOUS_DEFECTS, sprite.AUTHORED_THRALL))
     args = parser.parse_args()
     directory = args.directory.resolve(strict=True)
     try:
         if args.action == 'prepare':
-            print(json.dumps(prepare(directory)))
+            print(json.dumps(prepare(directory, args.review_profile)))
         elif args.action == 'read':
             evidence = check_code_evidence(directory)
             concept = prepare_binding(directory)
-            result = with_thrall_policy(concept, lambda: sprite.run(directory))
+            result = with_thrall_policy(concept, lambda: sprite.run(directory, review_profile=args.review_profile))
             if current_code_evidence(directory) != evidence:
                 raise ValueError('Read used different art or inputs from the code gate')
             return result

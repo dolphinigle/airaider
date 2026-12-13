@@ -54,9 +54,9 @@ def render(destination):
         work = destination / label
         copy_files(source, work, (*sprite.SOURCES, 'prepared.json'))
         if captive:
-            thrall.prepare(work)
+            thrall.prepare(work, sprite.AUTHORED_THRALL)
         else:
-            sprite.run(work, prepare_only=True)
+            sprite.run(work, prepare_only=True, review_profile=sprite.PHYSICAL_MERC)
         before = source / 'sprite-review-prompt.txt'
         after = work / 'sprite-review-prompt.txt'
         shutil.copyfile(before, work / 'before.txt')

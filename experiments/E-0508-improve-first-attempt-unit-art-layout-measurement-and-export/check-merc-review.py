@@ -38,7 +38,7 @@ def main():
             names += ['native-edge-policy.json']
         for name in names:
             shutil.copyfile(source / name, work / name)
-        assert sprite.run(work, prepare_only=True) == 0
+        assert sprite.run(work, prepare_only=True, review_profile=sprite.PHYSICAL_MERC) == 0
         staged = sprite.load(work / 'sprite-prepared.json')
         assert staged['review_profile'] == sprite.PHYSICAL_MERC
         assert staged['image_order'][0] == sprite.VISUAL_IMAGE

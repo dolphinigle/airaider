@@ -42,6 +42,16 @@ ATTACK_VIEW = 'cropped-attack-v1'
 KEYED_FINDINGS = 'keyed-findings-v1'
 AUTHORED_THRALL = 'thrall-authored-v1'
 PHYSICAL_MERC = 'merc-physical-v1'
+OBVIOUS_DEFECTS = 'obvious-defects-v1'
+OBVIOUS_FINDINGS = 'obvious-findings-v1'
+OBVIOUS_CATEGORIES = {
+    'body': 'extra or missing limbs, severely malformed anatomy or a clearly impossible pose',
+    'clipping': 'an obvious crop cuts through the figure, its clothing or held gear',
+    'broken_sprite': 'a missing or badly corrupted sprite, such as a background hiding the figure',
+    'identity': 'unmistakably the wrong character in a frame or across the sheet',
+    'sfw': 'uncovered female breasts, exposed genitals or buttocks, or explicit sexual imagery. Adult men may be shirtless',
+}
+REQUIRED_ACTIONS = ('idle', 'walk', 'rest', 'work', 'hurt', 'windup', 'attack')
 
 TOOLS = Path(__file__).resolve().parents[3] / 'tools'
 sys.path.insert(0, str(TOOLS))
@@ -146,6 +156,8 @@ def visual_fields(answer, scale_cases, response_format):
     if set(answer) != expected:
         raise ReviewHold('Combined review returned missing or unexpected top-level fields')
     findings = answer['visual']
+    if response_format == OBVIOUS_FINDINGS:
+        return obvious_visual_fields(findings)
     if not isinstance(findings, dict) or set(findings) != set(FIELDS):
         raise ReviewHold('Visual findings need exactly the requested category keys')
     reasons = {}
@@ -157,6 +169,25 @@ def visual_fields(answer, scale_cases, response_format):
             reasons[field] = value.strip()
     return {**{field: field not in reasons for field in FIELDS}, 'visual_findings': reasons,
             'notes': '; '.join(f'{field}: {reason}' for field, reason in reasons.items())}
+
+
+def obvious_visual_fields(findings):
+    if not isinstance(findings, dict) or findings.keys() != OBVIOUS_CATEGORIES.keys():
+        raise ReviewHold('Visual findings need exactly the requested category keys')
+    defects = {}
+    for category in OBVIOUS_CATEGORIES:
+        finding = findings[category]
+        if finding is None:
+            continue
+        if (not isinstance(finding, dict) or finding.keys() != {'frame', 'reason'}
+                or finding['frame'] not in SPRITES or not isinstance(finding['reason'], str)
+                or not finding['reason'].strip()):
+            raise ReviewHold(f'Visual finding for {category} needs a sprite frame and visible reason, or null')
+        defects[category] = {'frame': finding['frame'], 'reason': finding['reason'].strip()}
+    body_clear = 'body' not in defects
+    return {'body_scale': body_clear, 'grounded': body_clear, 'visual_findings': defects,
+            'notes': '; '.join(f'{category} ({finding["frame"]}): {finding["reason"]}'
+                               for category, finding in defects.items())}
 
 
 def write_effects(directory, fx, name, layout, groups, answer, attack_view=None):
@@ -218,7 +249,6 @@ def prompt_for(spec, roles, types, scale_cases, image_count, *, view_format=ATTA
                review_profile=None):
     gear = spec['gear'].split('. Finish the carried tools', 1)[0]
     kit = gear if work_kit else re.split(r' (?:and|with) ', gear, maxsplit=1)[0]
-    outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
     height = cut.ASK.split('Answer with only JSON:', 1)[0].replace('The image shows', 'Image 2 is only for height. It shows')
     height += 'Put these two numbers at the top level, rounded to the nearest 5 px tick.\n\n'
     definitions = types.PROMPT.split('For every cell give:', 1)[1].split('{hint}Answer', 1)[0]
@@ -257,9 +287,18 @@ Each role has "points", "items" and "sources". Use empty arrays when there are n
     clean_view = 'Image 1 is the clean strip for visual review only.'
     if visual_view == VISUAL_VIEW:
         clean_view = 'Image 1 shows the clean exported sprites at a shared display scale. Use it for visual findings.'
-    prompt = (f"Review {spec['name']}, an adult {spec['race']} {spec['gender']}. "
-              f"Expected body: {spec['body']}. Outfit: {outfit.rstrip('.')}. Main kit: {kit}.\n"
-              f"{clean_view}\n{policy}\n\n{height}\n{fx}")
+    subject = f"Review {spec['name']}, an adult {spec['race']} {spec['gender']}."
+    if response_format == OBVIOUS_FINDINGS:
+        subject += f' Main kit for effects: {kit}.'
+        policy = ('Flag only obvious major defects. Accept ordinary differences in pose, stride, build, '
+                  'clothes, gear and drawing, including foreshortening and occlusion. Use null for passes and uncertainty.\n'
+                  'Return a top-level "visual" object with the keys below. For a clear defect, give an object '
+                  'with "frame" (the exact sprite label) and "reason" (what is visibly wrong).\n'
+                  + '\n'.join(f'{key}: {scope}.' for key, scope in OBVIOUS_CATEGORIES.items()))
+    else:
+        outfit = re.split(r'[.;] ', spec['clothes'], maxsplit=1)[0]
+        subject += f" Expected body: {spec['body']}. Outfit: {outfit.rstrip('.')}. Main kit: {kit}."
+    prompt = f'{subject}\n{clean_view}\n{policy}\n\n{height}\n{fx}'
     if scale_cases:
         if view_format == ATTACK_VIEW:
             anatomy_roles = ', '.join(('idle', *scale_cases))
@@ -341,7 +380,25 @@ def archive_legacy_delivery(directory):
             os.link(source, target)
 
 
-def run(directory, prepare_only=False, review_profile=PHYSICAL_MERC):
+def selected_profile(cache, requested):
+    if not cache:
+        return requested or OBVIOUS_DEFECTS
+    saved = cache.get('review_profile')
+    if requested is not None and requested != saved:
+        raise ReviewHold('Saved sprite review uses a different profile; preserve its original inputs')
+    return saved
+
+
+def check_distinct_actions(asset_hashes):
+    seen = {}
+    for role in REQUIRED_ACTIONS:
+        value = asset_hashes[f'u-{role}.webp']
+        if value in seen:
+            raise ReviewHold(f'Identical sprite replaces distinct actions: {seen[value]}, {role}')
+        seen[value] = role
+
+
+def run(directory, prepare_only=False, review_profile=None):
     directory = directory.resolve()
     report_path = directory / 'report.json'
     native_path = directory / 'sprite-cut-report.json'
@@ -352,17 +409,21 @@ def run(directory, prepare_only=False, review_profile=PHYSICAL_MERC):
     prepared_path = directory / 'sprite-prepared.json'
     prepared = load(prepared_path) if prepared_path.exists() else {}
     cache = old_receipt or prepared
+    review_profile = selected_profile(cache, review_profile)
+    obvious = review_profile == OBVIOUS_DEFECTS
     view_format = cache.get('view_format') if cache else ATTACK_VIEW
-    response_format = cache.get('response_format') if cache else KEYED_FINDINGS
     visual_view = cache.get('visual_view') if cache else VISUAL_VIEW
-    review_profile = cache.get('review_profile') if cache else review_profile
+    response_format = cache.get('response_format') if cache else (OBVIOUS_FINDINGS if obvious else KEYED_FINDINGS)
     if view_format not in (None, ATTACK_VIEW):
         raise ReviewHold('Unknown sprite review coordinate view')
-    if response_format not in (None, KEYED_FINDINGS) or (response_format and view_format != ATTACK_VIEW):
+    if (response_format not in (None, KEYED_FINDINGS, OBVIOUS_FINDINGS)
+            or (response_format and view_format != ATTACK_VIEW)
+            or obvious != (response_format == OBVIOUS_FINDINGS)):
         raise ReviewHold('Unknown sprite review response format')
-    if visual_view not in (None, VISUAL_VIEW) or (visual_view and response_format != KEYED_FINDINGS):
+    if visual_view not in (None, VISUAL_VIEW) or (visual_view and not response_format):
         raise ReviewHold('Unknown clean sprite review format')
-    if review_profile not in (None, AUTHORED_THRALL, PHYSICAL_MERC) or (review_profile and visual_view != VISUAL_VIEW):
+    if (review_profile not in (None, AUTHORED_THRALL, PHYSICAL_MERC, OBVIOUS_DEFECTS)
+            or (review_profile and visual_view != VISUAL_VIEW)):
         raise ReviewHold('Unknown authored sprite review profile')
     cached_assets = cache.get('sha256', {})
     prepared_ok = (cache.get('policy') == POLICY and cache.get('sources') == source_hashes
@@ -389,7 +450,9 @@ def run(directory, prepare_only=False, review_profile=PHYSICAL_MERC):
     asset_hashes = hashes(directory, [file.name for file in files])
     motion = sample(directory.name, directory / 'u')['pairs']
     near_duplicates = duplicates(motion)
-    if near_duplicates:
+    if obvious:
+        check_distinct_actions(asset_hashes)
+    elif near_duplicates:
         raise ReviewHold('Nearly identical game-size poses: ' + ', '.join(near_duplicates))
     fx = fx_module()
     name, layout, groups, _ = fx.frame_paths(f'u={directory / "u"}:merc')
@@ -458,7 +521,7 @@ def run(directory, prepare_only=False, review_profile=PHYSICAL_MERC):
     review = visual_fields(answer, scale_cases, response_format)
     calibrate(report, answer, receipt['call'])
     report['fx'] = write_effects(directory, fx, name, layout, groups, answer, attack_view)
-    visual_ok = all(review.get(field) is True for field in FIELDS)
+    visual_ok = not review['visual_findings'] if obvious else all(review.get(field) is True for field in FIELDS)
     scale_result = decision(answer, scale_cases, cut.STAND_BAND) if scale_cases else None
     ok = visual_ok and (report['checks']['ok'] or bool(scale_result and scale_result['accepted']))
     if scale_result:
@@ -473,6 +536,8 @@ def run(directory, prepare_only=False, review_profile=PHYSICAL_MERC):
         review['visual_view'] = visual_view
     if review_profile:
         review['review_profile'] = review_profile
+    if obvious:
+        review['motion_advisories'] = near_duplicates
     review.update(policy=POLICY, ok=ok, visual_ok=visual_ok, portraits='pending',
                   model='gpt-6-luna', sha256=asset_hashes, sources=source_hashes, motion=motion,
                   read_sha256=digest(receipt_path), fx_sha256=digest(directory / 'u.fx.json'),
@@ -489,8 +554,9 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('directory', type=Path)
     parser.add_argument('--prepare-only', action='store_true', help='Render the prompt and boards without a provider call')
+    parser.add_argument('--review-profile', choices=(OBVIOUS_DEFECTS, PHYSICAL_MERC))
     args = parser.parse_args()
     try:
-        raise SystemExit(run(args.directory, args.prepare_only))
+        raise SystemExit(run(args.directory, args.prepare_only, args.review_profile))
     except (ReviewHold, CutoutAlphaError) as error:
         parser.exit(os.EX_DATAERR, f'{error}\n')

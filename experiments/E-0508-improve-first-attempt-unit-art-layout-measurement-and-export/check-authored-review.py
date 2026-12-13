@@ -43,7 +43,7 @@ def main():
         work.mkdir(parents=True)
         for name in (*sprite.SOURCES, 'prepared.json', 'native-edge-policy.json'):
             shutil.copyfile(source / name, work / name)
-        evidence = thrall.prepare(work)
+        evidence = thrall.prepare(work, sprite.AUTHORED_THRALL)
         prepared = sprite.load(work / 'sprite-prepared.json')
         assert prepared['review_profile'] == sprite.AUTHORED_THRALL
         assert prepared['image_order'][0] == sprite.VISUAL_IMAGE and len(prepared['image_order']) == 5
