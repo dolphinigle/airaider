@@ -47,6 +47,7 @@ export interface EventsState {
   conds?: Condition[];     // D-1126: the conditions other systems spawned (spawnCondition)
   log?: PostedEvent[];     // D-1126: the events posted (the paper's; trimmed to P.events.keepWeeks)
   raidNext?: number;       // D-1127: the bandits' raid clock, the week of the next raid (set once raids first run: the Prestige held at P.threats.raidFromHeld or a faction below 0 favour, D-1153)
+  listDue?: { id: string; week: number; b: { A?: string; B?: string; faction?: string; other?: string } }; // D-1103 point 1549: the list event dealt this week, its rows still to apply when the week opens
   listPast?: { id: string; week: number }[]; // D-1103 point 1540: the list's events dealt (its repeat rule), trimmed to P.events.listRepeat.high
   solo?: Record<string, number>; // D-1127: each merc's last solo moment's week (P.moments.soloGapWeeks)
 }

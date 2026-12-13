@@ -19,7 +19,7 @@ import { allUnits, hash } from '../../util';
 import { seedRng, float, chance } from '../../rng';
 import { genderOf } from '../../relations/kin';
 import { postEvent } from '../post';
-import { LIST_EVENTS, ListCtx, fits, type Binding, type ListEvent } from './when';
+import { LIST_BY_ID, LIST_EVENTS, ListCtx, fits, type Binding, type ListEvent } from './when';
 import { ROWS_NOT_BUILT, applyGive } from './give';
 
 /** The list's events a star and side (the guaranteed ones out: they are the milestones'; so is one whose every effect row the game has no
@@ -73,17 +73,32 @@ export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
 /** Fire one list event now: its effects (applyGive), its post with the take's title and line, its picture key and its cast. */
 export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]): PostedEvent {
   const before = new Set((s.events?.conds ?? []).map(c => `${c.id}:${c.target ?? ''}:${c.week}`));
-  const lines = applyGive(s, e, b, ev).map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
+  // point 1549: the rows the prepared week carries now; the rest when the week opens (openList), on the real state
+  const lines = applyGive(s, e, b, ev, 'deal').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
   const conds = (s.events?.conds ?? []).filter(c => !before.has(`${c.id}:${c.target ?? ''}:${c.week}`)).map(c => c.id);
   const k = pickTake(s, e, b), t0 = e.texts[k] ?? e.texts[0]!;
   const nm = (x: string): string => x.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone'); // the take's cast slots
   const t = { t: nm(t0.t), l: nm(t0.l) };
   const people = [b.A, b.B].filter((x): x is string => !!x);
   const st = (s.events ??= { active: [], past: [] });
+  st.listDue = { id: e.id, week: s.week, b };
   (st.listPast ??= []).push({ id: e.id, week: s.week });
   st.listPast = st.listPast.filter(p => s.week - p.week < P.events.listRepeat.high);
   return postEvent(s, { id: e.id, poster: 'director', class: 'headline', star: e.star, title: t.t, line: t.l, good: e.good, start: true, pic: `${e.id}-t${k + 1}`,
     ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' ') } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}) }, ev);
+}
+
+/** D-1103 point 1549: the week's list event's other rows, on the real state once the week has opened (week/index.ts startNextWeek, after a
+ *  prepared week is adopted or the week is dealt): their lines join the event's post. Once a week. */
+export function openList(s: GameState, ev: GameEvent[]): void {
+  const due = s.events?.listDue;
+  if (!due) return;
+  delete s.events.listDue;
+  const e = LIST_BY_ID[due.id];
+  if (!e || due.week !== s.week) return;
+  const lines = applyGive(s, e, due.b, ev, 'open').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
+  const post = (s.events.log ?? []).find(p => p.week === s.week && p.id === e.id && p.pic);
+  if (post && lines.length) post.gave = [post.gave, ...lines].filter(Boolean).join(' ');
 }
 
 /** The week's start, the list's part (director.ts drawEvents with P.events.list): one roll from P.events.firstWeek, none when a milestone takes the slot. */

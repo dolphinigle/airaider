@@ -463,9 +463,13 @@ export const ROWS_NOT_BUILT: Readonly<Record<number, string>> = {}; // point 154
  * Apply every effect row of a fired event, in order, through the game's systems; returns the report lines it wrote, one a row
  * ("<title>: <what it did>"). A row the game has no door for yet, or one that finds nothing to act on, gives a "not applied" line.
  */
-export function applyGive(s: GameState, e: ListEvent, binding: Binding, ev: GameEvent[]): string[] {
+/** D-1103 point 1549: the rows whose whole effect the prepared week carries (week/prep.ts: the events' conditions, the board, the tickets
+ *  and their hidden units): applied when the event is dealt, maybe on the prepared copy. Every other row (gold, a unit's XP, moodlets,
+ *  items, favour, a unit's escape) changes what the copy drops, so it is applied on the real state when the week opens. */
+export const DEAL_ROWS: ReadonlySet<number> = new Set([3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 20, 23]);
+export function applyGive(s: GameState, e: ListEvent, binding: Binding, ev: GameEvent[], phase: 'deal' | 'open' | 'all' = 'all'): string[] {
   const c = new ListCtx(s);
-  return e.give.map(g => {
+  return e.give.filter(g => phase === 'all' || DEAL_ROWS.has(g.row) === (phase === 'deal')).map(g => {
     const f = ROWS[g.row];
     const line = f ? f(s, e, g, binding, c, ev) : NOT(ROWS_NOT_BUILT[g.row] ?? `row ${g.row}`);
     return `${e.title}: ${line}`;

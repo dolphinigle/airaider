@@ -6,7 +6,9 @@ import { P, newGame } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { LIST_EVENTS, type ListEvent } from '../src/engine/events/list';
-import { dealList, fireList, pickTake } from '../src/engine/events/list/fire';
+import { dealList, fireList, openList, pickTake } from '../src/engine/events/list/fire';
+import { DEAL_ROWS } from '../src/engine/events/list/give';
+import { drawEvents } from '../src/engine/events';
 import { LIST_BY_ID, ROWS_NOT_BUILT } from '../src/engine/events/list';
 import { buildingWp } from '../src/engine/base/wp';
 import { useMult } from '../src/engine/events/read';
@@ -117,11 +119,36 @@ describe('D-1103 point 1547: a thrall\'s Obedience event gives Terror', () => {
     const s = company(2, 20), [a, b] = s.roster.mercs as [Merc, Merc];
     b.thrall = true; b.disposition = 'Fearful';
     const p = fireList(s, LIST_BY_ID['MT-171']!, { A: a.id, B: b.id }, []);
+    openList(s, []); // point 1549: a unit's rows land when the week opens
     expect(b.moodlets?.at(-1)).toMatchObject({ points: 10, weeks: 2 });
     expect(p.gave).toMatch(/Terror \+10 points, 2 weeks/);
     const c = company(2, 20), [a2, b2] = c.roster.mercs as [Merc, Merc];
     b2.thrall = true; b2.disposition = 'Fearful';
     fireList(c, LIST_BY_ID['MT-191']!, { A: a2.id, B: b2.id }, []);
+    openList(c, []);
     expect(b2.moodlets?.at(-1)).toMatchObject({ points: -10, weeks: 2 });
+  });
+});
+
+describe('D-1103 point 1549: on a prepared week the unit rows land on the real state', () => {
+  it('the copy deals and posts; its gold, unit and item rows wait for the week to open, then apply to the real state once', () => {
+    let tried = 0;
+    for (let seed = 1; seed <= 60 && tried < 3; seed++) {
+      const real = company(seed, 14), copy = structuredClone(real) as GameState;
+      drawEvents(copy, []); // the prepared copy's week start
+      const due = copy.events.listDue, e = due && LIST_BY_ID[due.id];
+      if (!e || !e.give.some(g => !DEAL_ROWS.has(g.row) && (g.row === 2 || g.row === 36 || g.row === 37))) continue;
+      tried++;
+      const units0 = JSON.stringify(copy.roster), gold0 = copy.gold;
+      real.events = copy.events; // adoptPrep takes the copy's events state and its posts
+      openList(real, []);
+      expect(JSON.stringify(copy.roster) === units0 && copy.gold === gold0).toBe(true); // the copy itself never changed for them
+      expect(JSON.stringify(real.roster) !== units0 || real.gold !== gold0).toBe(true);
+      expect(real.events.listDue).toBeUndefined();
+      const g1 = real.gold, r1 = JSON.stringify(real.roster);
+      openList(real, []); // once
+      expect(real.gold).toBe(g1); expect(JSON.stringify(real.roster)).toBe(r1);
+    }
+    expect(tried).toBeGreaterThan(0);
   });
 });
