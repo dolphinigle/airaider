@@ -26,7 +26,7 @@ EX = [
    ('Spear at Sunrise', '{A} ran spear drills on the wall walk every morning. By the end of the week she could do the whole set with her eyes shut.', 'sunrise on the wall walk; a woman mid-thrust with a spear, hair tied back, shirt damp with sweat, orange sky'),
    ('Water at the Post', '{A} drilled at dawn all week. One of the watch brought him a cup of water each morning and stayed to watch.', 'misty morning; a muscular man resting on his sword at the post, a woman of the watch handing him a cup'),
    ('Laps of the Wall', '{A} ran laps of the wall each morning before her drills. The gate guards started counting them out loud.', 'wide, first light; a woman running along the wall top, two yawning men at the gate below')],
-  'One unit, so its gender picks two of the four: a man shows take 1 or 3, a woman take 2 or 4 (the other gender appears as onlookers).'),
+  'When derived: one unit, so its gender picks two of the four takes: a man shows take 1 or 3, a woman take 2 or 4 (the other gender appears as onlookers).'),
  ('Pairs and relationships', '1★ a relation step and Morale (friends, rivals, lovers, kin, matching or clashing traits) · 2-3★ a pair’s skill XP or work week',
   'The Family Guard', 2, 'good', 'slice',
   ['kin: a parent and their child'], '{A}: the parent · {B}: the child',
@@ -36,7 +36,7 @@ EX = [
    ('Stories in the Ash', '{A} drew the old fights in the hearth ash with a stick, and {B} copied each step on the floor.', 'night by the common-room hearth; a mother sketching in the ash, her daughter copying the stance, firelight'),
    ('Down by the River', '{B} landed the move at last, down by the river, and {A} laughed so loud the washers looked up.', 'afternoon on the riverbank; a daughter knocking the blade from her father’s hand, washers on the far bank'),
    ('Flat on Her Back', 'On the last night {B} put {A} on the ground. She lay there grinning and said it was about time.', 'the training ground by lamplight; a mother flat on her back grinning, her son offering a hand')],
-  'An asymmetric pair: the four takes are father and son, mother and daughter, father and daughter, mother and son, so every pair the company holds has its own picture.'),
+  'When derived: an asymmetric pair, so the four takes are father and son, mother and daughter, father and daughter, mother and son, so every pair the company holds has its own picture.'),
  ('Mercs and thralls', '1★ Terror and Morale moments, a thrall’s small work week · 2-4★ Obedience, conversion progress, a thrall’s big week',
   'A Kind Word', 2, 'good', 'mid',
   ['a Kind merc', 'a Fearful thrall'], '{A}: the merc · {B}: the thrall',
@@ -66,7 +66,7 @@ EX = [
    ('Fish in the Furrows', 'The flood left fish flapping in the furrows. The crew had them for lunch and planted after.', 'noon; workers picking fish out of flooded furrows, laughing'),
    ('Green by Sunday', 'By the end of the week the new rows were already green.', 'evening light over long green rows, one worker leaning on a hoe'),
    ('The Ox Stuck', 'The ox sank to its knees in the soft ground. The crew dug the rows by hand and still finished early.', 'an ox knee-deep in mud, workers with spades around it, clouds breaking')],
-  'No cast, so the four takes are four plain variations, picked by hash; their people follow the company’s mix. Its mirror, “The River Takes the Rows” (2★ bad, the Farm −100% a week), carries the answer line “The Farm is back next week; draw on stock or buy.”'),
+  'When derived: no cast, so the four takes are four plain variations, picked by hash; their people follow the company’s mix. Its mirror, “The River Takes the Rows” (2★ bad, the Farm −100% a week), carries the answer line “The Farm is back next week; draw on stock or buy.”'),
  ('Needs', '1★ a good’s use eased or drained (×0.9, ×1.1) · 2★ a need ×1.5 or eased · 3★ met free a week · 4★ two weeks · 5★ four',
   'The Salmon Run', 3, 'good', 'hot',
   ['autumn', 'the fort’s biome: riverlands or taiga'], 'everyone; {A} is any unit',
@@ -116,9 +116,10 @@ EX = [
    ('The Mud Pit', '{A} wrestled the champion in the mud pit and won. The champion shook her hand and asked who was hiring.', 'a mud pit; two strong women locked in a hold, mud flying, the crowd cheering'),
    ('Fair and Square', 'The champion beat {A} fair and square, then asked if the company needed someone who could do that.', 'sawdust ring; a laughing male merc on his back, the champion’s back to us, arms raised'),
    ('Paid the Road Fee', '{A} won the purse off the champion, then paid the champion’s road fee to come along.', 'evening at the fair; a merc woman tossing a coin purse, a broad figure seen from behind shouldering a pack')],
-  'The stranger is shown from behind, far off or in the crowd, so the Unknown can open as anyone. Rungs: “A Drifter at Supper” (1★ recruit Unknown), “The Hero’s Debt” (5★, a recruit joins).'),
+  'When derived, the stranger is drawn from behind, far off or in the crowd, so the Unknown can open as anyone. Rungs: “A Drifter at Supper” (1★ recruit Unknown), “The Hero’s Debt” (5★, a recruit joins).'),
 ]
 
+SAMPLE = [True]
 def card(f, span, t, star, side, mood, trig, cast, eff, brief, takes, notes):
     nopeople = cast.startswith('none')
     one = cast.startswith('{A}: ') and '{B}' not in cast and 'everyone' not in cast
@@ -128,21 +129,23 @@ def card(f, span, t, star, side, mood, trig, cast, eff, brief, takes, notes):
          f'<tr><th>Triggers ({len(trig)})</th><td>{"<br>".join(E(x) for x in trig)}</td></tr>',
          f'<tr><th>Cast</th><td>{E(cast)}</td></tr>',
          f'<tr><th>Effect</th><td>{E(eff)}</td></tr>',
-         f'<tr><th>Brief (to the AI)</th><td><i>{E(brief)}</i></td></tr></tbody></table>',
+         f'<tr><th>The moment</th><td><i>{E(brief)}</i></td></tr></tbody></table>']
+    if notes: h.append(f'<p class="note">{E(notes)}</p>')
+    if not SAMPLE[0]: h.append('</div>'); return ''.join(h)
+    SAMPLE[0] = False
+    h += ['<details><summary>Derived later from this concept: its four takes (a sample of the derive pass, not part of the list)</summary>',
          '<div class="tw"><table class="tk stack"><thead><tr><th>Picture</th><th>Offline title</th><th>Offline line</th><th>What the picture shows</th></tr></thead><tbody>']
     for i, (tt, ln, pic) in enumerate(takes):
         slot = f'Take {i+1}' if nopeople else SLOTS[i]
         h.append(f'<tr><td class="sl">{E(slot)}</td><td><b>{E(tt)}</b></td><td>{E(ln)}</td><td><small>{E(pic)}</small></td></tr>')
-    h.append('</tbody></table></div>')
-    if notes: h.append(f'<p class="note">{E(notes)}</p>')
-    h.append('</div>')
+    h.append('</tbody></table></div></details></div>')
     return ''.join(h)
 
 S = []
 S.append('<section id="s-frame" hidden><h1>How each event is designed: the framework</h1>')
-S.append('<p class="lede">Your ask: “pls give propose the framework for designing these events, e.g., what concepts, how to make varied, how many variations per event if any, then give example for each family”. A proposal; the examples follow the rules you set (triggers, rewards by story, four pictures, art mood).</p>')
+S.append('<p class="lede">Your ask: “pls give propose the framework for designing these events, e.g., what concepts, how to make varied, how many variations per event if any, then give example for each family”. Then your note: “rmb just the concepts from which we later derive image, ai instructions, etc” (point 1502). So the list holds <b>concepts</b>; the pictures, the AI’s instructions and the offline texts are made from each concept in a later pass. A proposal; the examples follow the rules you set (triggers, rewards by story, four pictures, art mood).</p>')
 
-S.append('<h2>1. What one event is</h2><p class="note">Every event on the list is one record with these parts. The engine reads the facts; the AI and the pictures make it look new each time.</p>')
+S.append('<h2>1. What one event is: its concept</h2><p class="note">Every event on the list is one concept with these parts. Nothing else is written for the list.</p>')
 S.append('<div class="tw"><table class="kv wide"><tbody>' + ''.join(f'<tr><th>{a}</th><td>{b}</td></tr>' for a, b in [
  ('Family and star', 'One of the 11 families; the star its effect is worth (3 / 6 / 12 / 25 / 50% of the company’s week).'),
  ('Good or bad', 'About 60% of the value good. A bad event carries an <b>answer line</b>: what the player can do about it (D-0406).'),
@@ -150,37 +153,36 @@ S.append('<div class="tw"><table class="kv wide"><tbody>' + ''.join(f'<tr><th>{a
  ('Triggers', 'Up to three, each one condition read from game data: a unit’s traits, kin, a relation, the season, the fort’s biome (one or a pair), a building standing, a quest’s outcome. One slot may say “A or B”.'),
  ('Cast', 'Who it is about: none, one unit ({A}), a pair ({A} and {B}), or a group. A role with no trigger is any unit, picked by the engine.'),
  ('Effect', 'One row of the reward list at its star. The effect is shown as chips; the text never has to explain the numbers.'),
- ('Brief', 'One line for the AI: what happens, why, what it does. “The first snow falls and the company plays in it. Everyone gains a little Morale.”'),
- ('Four takes', 'Four pictures, each with its own offline title and line (below).'),
+ ('The moment', 'A few plain sentences: what happens, why, and how it leads to the effect. “The first snow of the year falls on the fort and the company plays in it. Everyone gains a little Morale.”'),
  ('Art mood', 'Slice of life, middle or hot, picked by what the moment suits; about a third each over the list.'),
  ('Links', 'Its <b>rungs</b> (the same story bigger or smaller, at another star), its <b>mirror</b> (the bad twin) and a <b>chain</b> (a later event that remembers it), where it has them.'),
 ]) + '</tbody></table></div>')
 
-S.append('<h2>2. The four takes</h2><ul class="note">'
+S.append('<h2>2. Derived later from each concept</h2><p class="note">A later pass makes these from the concept, by fixed rules, so the list stays light and the rules can change without rewriting it: the AI’s description (point 1500), the AI’s instructions at each showing, the four picture prompts and the four offline texts. The rules for the four takes:</p><ul class="note">'
  '<li><b>Four pictures, picked by the cast’s genders:</b> ♂ only, ♀ only, and the two mixed ones (role A ♂ with B ♀, A ♀ with B ♂). A one-unit event uses its unit’s gender and shows the other gender as onlookers, so a man gets take 1 or 3 and a woman take 2 or 4. A company-wide event shows the company’s mix. An event with no cast has four plain variations, picked by hash.</li>'
  '<li><b>Four takes, not four copies.</b> Each take is a different beat of the moment (the start, the peak, the after, a quiet aside) and differs from the others in at least two of: the beat, the place in the scene, the framing (wide, close, over the shoulder), the light (dawn, noon, dusk, night, lamplight, weather).</li>'
  '<li><b>Each take has its own offline text,</b> written to match its picture: a title of 2-4 words and a line of 1-2 plain sentences (15-35 words), the cast as {A} and {B}. It says what happened, in plain words; no clever lines.</li>'
- '<li><b>With the AI on,</b> the AI gets the brief, the cast (names, races, traits, relation) and the shown take’s title, line and picture description. It writes a new title and line for this cast that fits the picture. So the offline takes are also the AI’s examples.</li></ul>')
+ '<li><b>With the AI on,</b> the AI gets the AI description, the cast (names, races, traits, relation) and the shown take’s title, line and picture description. It writes a new title and line for this cast that fits the picture. So the offline takes are also the AI’s examples.</li></ul>')
 
 S.append('<h2>3. How the list stays varied</h2><p class="note">Variety comes in three layers.</p><ol class="note">'
- '<li><b>Across the list: ideas first.</b> Each event is a moment worth showing, not a slot to fill. To keep a family from repeating itself, the writers get a different <b>kind of moment</b> and <b>setting</b> for each event:'
+ '<li><b>Across the list (the concepts): ideas first.</b> Each concept is a moment worth showing, not a slot to fill. To keep a family from repeating itself, the writers get a different <b>kind of moment</b> and <b>setting</b> for each concept:'
  '<br><small>Kinds: a mishap, a win, a tender moment, a rivalry, a prank, a custom or ritual, a find, a lesson, a memory of home, a contest, a secret, a visitor, the weather, a scare, pride in work, a feast.<br>'
  'Settings: the yard, the wall walk, the gate, the kitchen hearth, the mess hall, the common room, the bathhouse, the stables, the cellar, the roof, the well, the river, the fields, the road, the market, the shrine, the training ground, the cells, a camp on the quest, a battlefield, the fair.<br>'
  'Tones: funny, warm, proud, tense, sad, hot.</small></li>'
  '<li><b>A duplicate check.</b> Two events in one family with the same kinds of trigger and the same effect row are flagged; one is rewritten or cut.</li>'
- '<li><b>Within an event:</b> the four takes above.</li>'
+ '<li><b>Within an event (derived):</b> the four takes above.</li>'
  '<li><b>At each showing:</b> the real cast (names, races, traits), the AI’s new title and line, and the cast’s sprites in the corner. The painted people beyond the cast come from all nine peoples, with orc women less often. A repeat waits 20 weeks at 1-2★ and 50 at 3-5★.</li></ol>')
 
 S.append('<h2>4. How many versions</h2><ul class="note">'
- '<li><b>Each event: one brief and four takes</b> (four pictures, four offline titles and lines). Nothing more: no separate copies per race or biome. Those are trigger slots (“riverlands or taiga”), and the AI and the sprites show the race.</li>'
- '<li><b>Rungs:</b> one story at two or three sizes, each its own event at its own star, with its own four takes. These are where you asked for them: Needs from 1★ up, Unknowns and recruits from common to rare. Gifts use them too.</li>'
+ '<li><b>Each event: one concept</b>, from which the derive pass makes one AI description and four takes (four pictures, four offline titles and lines). No separate concepts per race or biome: those are trigger slots (“riverlands or taiga”), and the AI and the sprites show the race.</li>'
+ '<li><b>Rungs:</b> one story at two or three sizes, each its own concept at its own star, with its own four takes. These are where you asked for them: Needs from 1★ up, Unknowns and recruits from common to rare. Gifts use them too.</li>'
  '<li><b>Mirrors:</b> a good event may have a bad twin with the same trigger (High Water and The River Takes the Rows).</li>'
  '<li><b>My proposal:</b> rungs and mirrors make up at most a quarter of the list. Of 2,000 events, about 1,500 are then distinct moments.</li>'
- '<li><b>Cost:</b> 2,000 events are 8,000 pictures, about $64 at medium on the Batch API. 1-2★ pictures skip the per-image check. The text is 2,000 briefs and 8,000 offline lines, written by agents a family at a time and checked by a script (at most three triggers, every trigger and effect from the lists, takes that differ, line lengths).</li></ul>')
+ '<li><b>Cost:</b> 2,000 events are 8,000 pictures, about $64 at medium on the Batch API. 1-2★ pictures skip the per-image check. First the 2,000 concepts, written by agents a family at a time and checked by a script (at most three triggers, every trigger and effect from the lists, the duplicate check); you read them. Then the derive pass: the AI descriptions, 8,000 offline lines and the picture prompts.</li></ul>')
 
-S.append('<h2>5. Guaranteed events</h2><p class="note">They are on the list with the rest, marked with their cause, and built the same way: a brief and four takes. The engine already has one, “The Warehouse Opens” (a trader leaves a gift on the first shelf: an item, 3★). Others follow the same pattern: the week after a key building opens, the first thrall, the first year.</p>')
+S.append('<h2>5. Guaranteed events</h2><p class="note">They are on the list with the rest, marked with their cause, and written the same way: a concept. The engine already has one, “The Warehouse Opens” (a trader leaves a gift on the first shelf: an item, 3★). Others follow the same pattern: the week after a key building opens, the first thrall, the first year.</p>')
 
-S.append('<h2>6. One example a family</h2><p class="note">Values at a Lv 9 company. {A} and {B} are the cast’s names. Art mood: 3 slice of life, 5 middle, 3 hot here.</p>')
+S.append('<h2>6. One concept a family</h2><p class="note">Values at a Lv 9 company. {A} and {B} are the cast’s names. Art mood: 3 slice of life, 5 middle, 3 hot here. The first card also shows, folded, what the derive pass would make from it.</p>')
 for x in EX: S.append(card(*x))
 S.append('</section>')
 SEC = ''.join(S)
