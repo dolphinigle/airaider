@@ -24,6 +24,8 @@ Cold Morning was rejected by the designer and replaced at the winter hold with P
 
 Journey To Ascend was rejected by the designer and replaced at the autumn hold with Alexander Nakarada’s *One Bard Band*, sharing its existing exploration recording ([E-0524](../../../experiments/E-0524-replace-journey-to-ascend-in-the-autumn-hold-playlist/README.md), D-1103 point 1542). Keep Journey To Ascend out of future additions.
 
+Moorland was rejected by the designer and replaced at the autumn hold with PeriTune’s *Minstrel*, sharing its existing exploration recording ([E-0525](../../../experiments/E-0525-replace-moorland-in-the-autumn-hold-playlist/README.md), D-1103 point 1544). Keep Moorland out of future additions.
+
 Previous removals are recorded in [E-0459](../../../experiments/E-0459-curate-melodic-hold-and-exploration-music-against-the-sparse/README.md) and [D-1252](../../../docs/decisions/D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) (Mr Lonogan). Check those records before reusing an absent cached source. [E-0489](../../../experiments/E-0489-complete-peritune-inventory-and-expand-seasonal-and-quest-mu/README.md) inventories every PeriTune work and distinguishes added tracks, existing works, musical exclusions and newer license restrictions.
 
 ## Connect the Godot client

@@ -576,16 +576,16 @@
       "source_sha256": "c2862369ae8ed2ae36468bf87f5a77bfa56b9944fd8ebd9703e99a8bc7a6e863"
     },
     {
-      "id": "moorland",
-      "title": "Moorland",
-      "artist": "Kevin MacLeod (incompetech.com)",
+      "id": "peritune-complete-minstrel",
+      "title": "Minstrel",
+      "artist": "PeriTune",
       "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200106",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Moorland.mp3",
+      "source": "https://peritune.com/blog/2015/12/01/minstrel/",
+      "download": "https://peritune.com/music/PerituneMaterial_Minstrel.mp3",
+      "source_sha256": "50175ff9bde33b33a50f351cc7ed5475c4df81a32d1181597dd27a623f6a3c12",
       "seasons": [
         "autumn"
-      ],
-      "source_sha256": "753b027e66385be415d4e399cb038aeb887675eb92003f5779d03b266db89d87"
+      ]
     },
     {
       "id": "carpe-diem",
@@ -8854,7 +8854,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2015/12/01/minstrel/",
         "download": "https://peritune.com/music/PerituneMaterial_Minstrel.mp3",
-        "source_sha256": "50175ff9bde33b33a50f351cc7ed5475c4df81a32d1181597dd27a623f6a3c12"
+        "source_sha256": "50175ff9bde33b33a50f351cc7ed5475c4df81a32d1181597dd27a623f6a3c12",
+        "seasons": [
+          "autumn"
+        ]
       },
       "battle": {
         "id": "peritune-complete-overworld",
