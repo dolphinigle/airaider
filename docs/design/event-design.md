@@ -244,6 +244,7 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
   - a picture with people in it is drawn four times: **male only, female only, and the two mixed ones**: the event's first role male and its second female, and the other way round (a male merc with a female thrall; a female merc with a male thrall);
   - for a symmetric event (two friends, a feast) the two mixed pictures are simply two variations of the mixed scene;
   - a picture with no people in it gets **four plain variations** instead, picked by hash.
+  - **The four are four different takes on the event, not one scene with the genders swapped** (the designer: "and do VARY them so its less boring, i.e., dont have them in the same "scenario" just different genders"): each version shows the moment its own way (another place in the scene, another moment of it, another framing or action), so the same event seen twice looks new. The picture prompt deals a different take for each version.
 - **The event's cast picks the version** (the designer: "yea so for example, say a wedding. then it should pick the genders that match"):
   - a wedding of a man and a woman shows a mixed picture, of two men the male-only one, of two women the female-only one;
   - an asymmetric event shows the mixed picture whose roles match: a male merc comforting a female thrall the "first role male" one, a female merc with a male thrall the other;
