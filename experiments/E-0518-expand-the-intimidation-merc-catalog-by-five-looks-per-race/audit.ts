@@ -10,6 +10,7 @@ type Look = {
   designerApproved?: boolean; workExpansion?: boolean; archetypes: string[]; archetypeCount: number;
   action: string; vignette: string; appearance: string; clothes: string; kit: string;
   splashScene: { kind: 'quiet' | 'work' | 'combat' };
+  palette: { name: string; hex: string }[];
 };
 type Mapping = Record<string, Record<string, Record<string, string>>>;
 type Overlay = Record<string, Record<string, { id: string; previous: string }>>;
@@ -71,12 +72,15 @@ for (const [id, look] of additions) {
   prepareLook(id, directory, false, true);
   const spec = read<{
     poses: { splash: string; work: { a: string; b: string } }; vignette: string;
-    _offlineArtLayout: string; furry: boolean | 'scales'; body: string; face: string;
+    _offlineArtLayout: string; furry: boolean | 'scales'; body: string; face: string; colors: [string, string][];
   }>(join(directory, 'spec.json'));
   assert.equal(spec._offlineArtLayout, INSET_LAYOUT);
   assert.equal(spec.poses.splash, look.action);
   assert.equal(spec.vignette, look.vignette);
   assert.notEqual(spec.poses.work.a, spec.poses.work.b);
+  assert.equal(look.palette.length, 3);
+  for (const { hex } of look.palette) assert.match(hex, /^#(?!807568)[a-f0-9]{6}$/i);
+  assert.deepEqual(spec.colors, look.palette.map(({ name, hex }) => [name, hex]));
   const kin = ['wolfkin', 'catkin', 'dragonkin'].includes(look.race);
   if (kin) {
     assert.match(spec.body, /tail/);
@@ -90,6 +94,12 @@ for (const [id, look] of additions) {
   const sheet = readFileSync(join(directory, 'sheet-prompt.txt'), 'utf8').trim();
   assert(splash.includes(look.vignette) && splash.includes(look.action));
   assert(!sheet.includes(look.vignette) && !sheet.includes(look.action));
+  assert.equal(splash.includes('Keep the setting compact behind the figure'), look.vignette.startsWith('a small '));
+  if (kin) {
+    const tail = { wolfkin: 'wolf', catkin: 'cat', dragonkin: 'dragon' }[look.race];
+    const pronoun = look.gender === 'woman' ? 'Her' : 'His';
+    assert(sheet.includes(`${pronoun} visible ${tail} tail shows clearly in every cell`), `${id}: Tail clause absorbed the body description`);
+  }
   assert.match(sheet.split('\n').at(-1)!, /^Background:.*#FF00FF/i);
   assert.match(sheet, /^Ink and paint:/m);
   assert.match(sheet, /^Effects:/m);
