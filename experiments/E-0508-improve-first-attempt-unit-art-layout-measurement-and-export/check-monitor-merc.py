@@ -11,6 +11,7 @@ from unittest.mock import patch
 
 
 monitor = import_module('monitor-merc')
+hourly = import_module('hourly-merc')
 LOOKS = ('merc/test-man/firearm-1', 'merc/test-woman/firearm-1')
 NOW = 100_000
 
@@ -72,9 +73,12 @@ class MonitorTest(unittest.TestCase):
         self.status('weekly quota wait', resumes_at=NOW + 30)
         put(self.run / 'official-wait.json', {'after': NOW + 60}, NOW - 3600)
         self.assertEqual(self.check()['state'], 'quota wait')
+        self.assertEqual(self.check(dry_run=False)['last_quota_wait_epoch'], NOW)
         self.assertEqual(self.check(NOW + 61 + monitor.WAIT_GRACE)['state'], 'quota overdue')
         (self.run / 'official-wait.json').unlink()
         self.assertEqual(self.check()['state'], 'quota wait')
+        self.status('running', NOW + 1)
+        self.assertEqual(self.check(NOW + 1, dry_run=False)['last_quota_wait_epoch'], NOW)
 
     def test_repeated_prerequisite_status_alerts_once_per_interval(self):
         put(self.work / LOOKS[0] / 'sheet-outcome.json', {}, NOW - 30)
@@ -84,6 +88,8 @@ class MonitorTest(unittest.TestCase):
             self.assertEqual(report['alert_due'], elapsed >= 240)
         self.assertEqual(self.mock_notify.call_count, 1)
         self.assertTrue(monitor.read(self.state_file)['last_notice']['sent'])
+        self.assertIsNone(monitor.send_notice(self.state_file, 0, NOW + 480, 'Hourly issue'))
+        self.assertEqual(self.mock_notify.call_count, 1)
 
     def test_complete_requires_publication_receipt_and_reports_backlog_separately(self):
         self.status('running')
@@ -101,6 +107,72 @@ class MonitorTest(unittest.TestCase):
         self.assertEqual(self.check()['state'], 'stopped')
         self.service['ExecStart'] = 'runner unrelated-capture'
         self.assertEqual(self.check()['state'], 'binding')
+
+
+class HourlyTest(unittest.TestCase):
+    def setUp(self):
+        self.previous = {'capture_sha256': 'cap', 'checked_epoch': NOW - 3600, 'queue_state': 'progressing',
+                         'totals': dict(zip(hourly.METRICS, (10, 6, 4, 4, 90))),
+                         'latest_receipt_epoch': NOW - 3700}
+        self.current = {'capture_sha256': 'cap', 'checked_epoch': NOW, 'state': 'progressing',
+                        'unit': 'merc-fixture.service', 'detail': 'Receipts are current.',
+                        'latest_receipt_epoch': NOW - 30, **dict(zip(hourly.METRICS, (14, 8, 6, 5, 86)))}
+        self.guard = {'capture_sha256': 'cap', 'unit': 'merc-fixture.service', 'checked_epoch': NOW - 30}
+
+    def compare(self, guard_active=True):
+        return hourly.compare(self.current, self.previous, self.guard, guard_active)
+
+    def test_elapsed_counts_and_same_capture_baseline(self):
+        report = self.compare()
+        self.assertEqual(report['delta'], dict(zip(hourly.METRICS, (4, 2, 2, 1, -4))))
+        self.assertEqual(report['interval_seconds'], 3600)
+        self.assertTrue(report['receipt_advanced'])
+        self.assertIsNone(report['notice_due'])
+        self.previous['capture_sha256'] = 'old-cap'
+        self.assertEqual(self.compare()['verdict'], 'baseline')
+        self.assertEqual(self.compare()['delta'], {})
+
+    def test_no_finished_looks_distinct_from_acute_stall_and_short_interval(self):
+        self.current.update(self.previous['totals'])
+        report = self.compare()
+        self.assertEqual(report['verdict'], 'no finished looks')
+        self.assertIsNotNone(report['notice_due'])
+        self.assertTrue(report['receipt_advanced'])
+        self.previous['checked_epoch'] = NOW - 600
+        self.assertEqual(self.compare()['verdict'], 'progressing')
+        self.current['state'] = 'progress'
+        self.assertEqual(self.compare()['verdict'], 'stalled')
+        self.assertIsNone(self.compare()['notice_due'])
+
+    def test_official_wait_and_first_check_after_it_suppress_no_finished_alert(self):
+        self.current.update(self.previous['totals'], state='quota wait', resume_epoch=NOW + 3600)
+        report = self.compare()
+        self.assertEqual(report['verdict'], 'quota wait')
+        self.assertEqual(report['resume_epoch'], NOW + 3600)
+        self.assertIsNone(report['notice_due'])
+        self.current['state'] = 'progressing'
+        self.previous['queue_state'] = 'quota wait'
+        self.assertEqual(self.compare()['verdict'], 'progressing')
+
+    def test_dead_or_stale_guard_is_detected_with_real_receipt_progress(self):
+        self.assertEqual(self.compare(guard_active=False)['verdict'], 'monitor stale or stopped')
+        self.guard['checked_epoch'] = NOW - hourly.GUARD_MAX_AGE - 1
+        report = self.compare()
+        self.assertEqual(report['verdict'], 'monitor stale or stopped')
+        self.assertIsNotNone(report['notice_due'])
+        self.assertTrue(report['receipt_advanced'])
+        self.current['state'] = 'complete'
+        self.assertIsNone(self.compare()['notice_due'])
+
+    def test_only_held_finishes_alert_after_a_full_active_hour(self):
+        self.current.update(finished=14, held=10, passed=4)
+        self.assertEqual(self.compare()['verdict'], 'only held looks')
+        self.assertIn('All 4', self.compare()['notice_due'])
+        self.guard['last_quota_wait_epoch'] = NOW - 1800
+        self.assertIsNone(self.compare()['notice_due'])
+        self.guard.pop('last_quota_wait_epoch')
+        self.current.update(finished=13, held=9)
+        self.assertIsNone(self.compare()['notice_due'])
 
 
 if __name__ == '__main__':

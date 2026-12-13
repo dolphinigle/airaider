@@ -134,6 +134,12 @@ Code `1fe6dc985` adds a separate user timer that inspects actual receipts every 
 
 At 06:58 UTC v7 reported 76 terminal looks (23 verified, 43 sprite holds, 10 native holds), four in progress and 1,495 untouched, with 156 native roles and 66 combined reads. The latest admission was Dragonkin woman Dual-wield-4’s sheet at 06:57:27 UTC. The earlier 23 published looks still matched the latest queue publication receipt, which remained dated Dec 12 17:36:24 UTC. No new verified look was pending at this audit. The monitor snapshot and updated queue status are retained with the baseline receipts.
 
+#### Hourly progress verification
+
+The designer asked, verbatim, "can you periodically (like every hour) check things are progressing". `airaider-e0508-hourly.timer` runs a receipt-only check each hour against the same capture as the two-minute monitor. It records finished, held, passed, published and outstanding looks, their deltas, the newest receipt and any official resume time. An active hour with no finishes, or at least four finishes that were all held with zero passes, is flagged. The hourly check also flags a stale or stopped two-minute monitor. Both services share one desktop alert cooldown.
+
+The first scheduled baseline at 07:11:56 UTC found 91 finished, 64 held, 27 passed, 25 published and 1,484 outstanding. The newest receipt was 07:11:48 UTC. The two-minute monitor was healthy and no alert was due. The next check was scheduled for 08:11:56 UTC. Eleven provider-free monitor tests and both hourly unit definitions passed. The hourly snapshot is in `~/.local/state/airaider/e0508-hourly.json`, the history is in the user journal, and the activation evidence is in `raw/hourly-monitor-baseline/`.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
@@ -145,6 +151,7 @@ Monitor actual native/read/result receipts and media-first publication through t
 ```sh
 python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/progress-merc.py status
 TZ=UTC journalctl --user -u airaider-e0508-monitor.service -n 60 --no-pager
+TZ=UTC journalctl --user -u airaider-e0508-hourly.service -n 30 --no-pager
 ```
 
 A live process or request proves launch only. Only verified media is installed. Keep existing holds and the 1,447 untouched thralls separate; any later source-design trial needs a bounded record and new image versions, never a second vision read on these images.

@@ -1,0 +1,10 @@
+[Unit]
+Description=Verify Airaider merc queue progress once per hour
+
+[Timer]
+OnActiveSec=5s
+OnUnitInactiveSec=1h
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

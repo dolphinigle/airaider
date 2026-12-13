@@ -2,6 +2,7 @@
 """Check durable merc queue receipts independently of its controller."""
 
 import argparse
+import fcntl
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -48,6 +49,7 @@ def receipts(work, keys):
     unpublished = []
     unfinished = 0
     pending = []
+    finished_count = held = passed = 0
     for key in keys:
         if not re.fullmatch(r'merc/[a-z0-9-]+/[a-z0-9-]+', key):
             raise ValueError('Invalid look ID in monitor capture')
@@ -57,9 +59,14 @@ def receipts(work, keys):
             finished = mtime(result)
             latest = max(latest, finished)
             stage = read(result).get('stage')
+            if stage == 'verified':
+                passed += 1
+            if stage and stage.endswith('hold'):
+                held += 1
             if stage == 'verified' and key not in published:
                 unpublished.append(finished)
             if stage and stage not in ROLES:
+                finished_count += 1
                 continue
         unfinished += 1
         for phase, request, outcome in (
@@ -73,7 +80,8 @@ def receipts(work, keys):
         code_started = mtime(look / 'sprite-code.log')
         if code_started and not (look / 'sprite-review-request.json').exists():
             pending.append((code_started, 'local sprite processing', key))
-    return {'latest_receipt_epoch': latest, 'unfinished': unfinished, 'published': len(published),
+    return {'latest_receipt_epoch': latest, 'finished': finished_count, 'held': held, 'passed': passed,
+            'unfinished': unfinished, 'published': len(published),
             'unpublished': len(unpublished), 'oldest_unpublished_epoch': min(unpublished, default=0),
             'last_publication_epoch': mtime(publication), 'pending': sorted(pending)}
 
@@ -85,11 +93,11 @@ def inspect(config, service, now):
     if sha256(data).hexdigest() != expected or expected not in service.get('ExecStart', ''):
         return 'binding', 'The capture and configured service do not match.', {}
     run = capture.parent
+    observed = receipts(Path(config['work']), json.loads(data)['keys'])
     if (run / 'stop').exists():
-        return 'stopped', 'Operator stop recorded.', {}
+        return 'stopped', 'Operator stop recorded.', observed
     status = read(run / 'status.json')
     state = status.get('state', 'starting')
-    observed = receipts(Path(config['work']), json.loads(data)['keys'])
     observed['runner_state'] = state
     if not observed['unfinished'] and not observed['unpublished']:
         return 'complete', 'First pass and verified-art publication have completed.', observed
@@ -98,6 +106,7 @@ def inspect(config, service, now):
     official = read(run / 'official-wait.json')
     if official or state in ('daily image quota wait', 'weekly quota wait'):
         deadline = official.get('after') or status.get('resumes_at')
+        observed['resume_epoch'] = deadline
         if deadline and now <= deadline + WAIT_GRACE:
             return 'quota wait', 'Waiting until the recorded subscription reset.', observed
         return 'quota overdue', 'The recorded subscription reset or resume deadline passed.', observed
@@ -129,6 +138,30 @@ def write_state(path, value):
     Path(scratch.name).replace(path)
 
 
+def send_notice(guard_path, prior_attempt, now, detail):
+    """Share one notification cooldown between the fast and hourly checks."""
+    notice_path = guard_path.with_suffix('.notice.json')
+    notice_path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    with notice_path.with_suffix('.lock').open('a') as lock:
+        try:
+            fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        except BlockingIOError:
+            return None
+        if now - max(prior_attempt, read(notice_path).get('at_epoch', 0)) < NOTICE_INTERVAL:
+            return None
+        notice = {'sent': False, 'at_epoch': now, 'detail': detail}
+        write_state(notice_path, notice)
+        try:
+            command = ['notify-send', '--app-name=Airaider', '--urgency=critical',
+                       'Merc art queue needs attention', detail]
+            subprocess.run(command, check=True, timeout=8, stdout=subprocess.DEVNULL)
+            notice['sent'] = True
+        except (OSError, subprocess.SubprocessError):
+            pass
+        write_state(notice_path, notice)
+        return notice
+
+
 def check(config, now, dry_run=False):
     unit, expected = config['unit'], config['capture_sha256']
     state_path = Path(config.get('monitor_state', STATE_PATH))
@@ -154,18 +187,17 @@ def check(config, now, dry_run=False):
               'state': state, 'detail': detail, 'checked_epoch': now, 'since_epoch': since,
               'alert_due': needs_notice, **observed}
     if not dry_run:
+        if state == 'quota wait':
+            report['last_quota_wait_epoch'] = now
+        elif previous.get('capture_sha256') == expected and previous.get('last_quota_wait_epoch'):
+            report['last_quota_wait_epoch'] = previous['last_quota_wait_epoch']
         report['last_notice_attempt_epoch'] = previous.get('last_notice_attempt_epoch', 0)
         report['last_notice'] = previous.get('last_notice')
-        if needs_notice and now - report['last_notice_attempt_epoch'] >= NOTICE_INTERVAL:
-            report['last_notice_attempt_epoch'] = now
-            write_state(state_path, report)
-            try:
-                command = ['notify-send', '--app-name=Airaider', '--urgency=critical',
-                           'Merc art queue needs attention', detail]
-                subprocess.run(command, check=True, timeout=8, stdout=subprocess.DEVNULL)
-                report['last_notice'] = {'sent': True, 'at_epoch': now, 'detail': detail}
-            except (OSError, subprocess.SubprocessError):
-                report['last_notice'] = {'sent': False, 'at_epoch': now, 'detail': detail}
+        if needs_notice:
+            notice = send_notice(state_path, report['last_notice_attempt_epoch'], now, detail)
+            if notice is not None:
+                report['last_notice'] = notice
+                report['last_notice_attempt_epoch'] = now
         write_state(state_path, report)
     return report
 
