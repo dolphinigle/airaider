@@ -390,7 +390,11 @@ export const P = {
     // it like: 12, 100, 200, 400, 800, 1600, 10k, 20k each after"; were cost.room x price 4, the first Dormitory one x 0.25 (point 929), and
     // past the top tier's 48 beds x2 a slot (D-0809 point 3, gone)); a slot's materials keep cost.room's share of its price. Point 937, the
     // designer: "second dormitory upgrade should be discounted by 50%. so 50 gold and 2.5 wood": the second slot bought 50 (was 100)
-    housing: { beds: 4, band: 3, gold: [12, 50, 200, 400, 800, 1600, 10000, 20000] },
+    // D-1103 point 1535 (the designer: "pls drastically reduce new dormitory/prison prices -- they should NOT scale. we have manpower now, so
+    // manpower should be the main gate for people, not rooms. reason: otherwise it benefits the companies that are balanced between thralsl
+    // and mercs" / "just make them like dig cost, scale linearly"): the k-th slot bought costs step x k gold, as a hold slot's dig (hold.first);
+    // was gold [12, 50, 200, 400, 800, 1600, 10000, 20000]
+    housing: { beds: 4, band: 3, step: 10 },
   },
 
   // ------------------------------------------------------------ the hold (D-1200, D-1206; base/hold.ts)

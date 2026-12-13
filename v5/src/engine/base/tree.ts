@@ -385,9 +385,9 @@ function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
       // D-1103 point 930 (the designer: "in general you should make so dorm prices go progressively up instead of on ladders"): room by
       // room; its materials still its tier's TX (nodeHalf). E-0357 (D-0854: the manpower limit is the gate, not the rooms): a room or cell
       // holds P.prestige.roomPrestige (rungs already raise the limit)
-      // D-1103 point 933: the designer's gold by the slot bought (P.base.housing.gold, the last for every further one); its materials
+      // D-1103 point 1535 (was point 933's gold ladder): step x the slot bought, linear as the dig (P.base.housing.step); its materials
       // keep cost.room's share of the price (that row's WP per gold)
-      const g = P.base.housing.gold, gold = g[Math.min(copies, g.length - 1)]!, row = c.room![Math.min(copies, c.room!.length - 1)]!;
+      const gold = P.base.housing.step * (copies + 1), row = c.room![Math.min(copies, c.room!.length - 1)]!; // point 1535: linear, as the dig
       return priced(building, [gold * row[0] / row[1], gold], h!, 1, pr.roomPrestige);
     }
     default: {

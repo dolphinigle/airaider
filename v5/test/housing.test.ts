@@ -58,8 +58,9 @@ describe('housing slots (D-1200)', () => {
   it('room k costs the designer\'s gold k (point 933); slot 4 needs T2 (bands of 3 slots); the cap is beds x band x tier', () => {
     const R = P.base.cost.room!;
     // D-1103 point 933 (the designer: "12, 100, 200, 400, 800, 1600, 10k, 20k each after"; point 937: the second at half, 50): the Dormitory and the Prison alike
-    for (const name of ['Dormitory', 'Prison']) expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 11].map(k => nodeCost(name, room, k).gold)).toEqual([12, 50, 200, 400, 800, 1600, 10000, 20000, 20000, 20000]);
-    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(50 * R[1]![0] / R[1]![1]); // the materials keep cost.room's share of the price
+    // D-1103 point 1535 (the designer: "just make them like dig cost, scale linearly"; "so its a \"token\" cost"): step x k, the k-th slot bought
+    for (const name of ['Dormitory', 'Prison']) expect([0, 1, 2, 3, 4, 5, 6, 7, 8, 11].map(k => nodeCost(name, room, k).gold)).toEqual([10, 20, 30, 40, 50, 60, 70, 80, 90, 120]);
+    expect(nodeCost('Dormitory', room, 1).wp).toBeCloseTo(20 * R[1]![0] / R[1]![1]); // the materials keep cost.room's share of the price
     expect(nodeCost('Dormitory', room, 1).materials).toEqual(nodeCost('Dormitory', room, 0).materials); // its tier's TX materials (both T1)
     const s = rich();
     run(s, { t: 'build', building: 'Library' });

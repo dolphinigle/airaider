@@ -260,10 +260,10 @@ describe('D-1103 point 1031: over the limit, only the limit\'s worth works; the 
 
 describe('D-0809 point 3: past the top tier the rooms and cells go on, at the last price (D-1103 point 933)', () => {
   for (const name of ['Dormitory', QUARTERS] as const) {
-    it(`${name}: no max; the copy past the cap costs the last price; it can be bought`, () => {
-      const n = treeOf(name).find(x => x.kind === 'room')!, L = n.copyTiers!.length, g = P.base.housing.gold;
+    it(`${name}: no max; the copy past the cap goes on at the linear price (D-1103 point 1535); it can be bought`, () => {
+      const n = treeOf(name).find(x => x.kind === 'room')!, L = n.copyTiers!.length, step = P.base.housing.step;
       expect(n.max).toBeNull();
-      expect([nodeCost(name, n, L).gold, nodeCost(name, n, L + 1).gold]).toEqual([g[g.length - 1], g[g.length - 1]]);
+      expect([nodeCost(name, n, L).gold, nodeCost(name, n, L + 1).gold]).toEqual([step * (L + 1), step * (L + 2)]);
       // a top-tier building with every room of the ladder: the next is on sale (no "maxed")
       const s = game();
       s.base.buildings.Library = makeBuilding('Library');
