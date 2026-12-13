@@ -1,5 +1,7 @@
 # Weekly events
 
+> **The full design (2026-12-13, D-1261, D-1262):** [event-design.md](event-design.md): AI flavor on authored facts, no choices, unit events, one event on 96% of weeks, each star valued against the Core Balancing Table, every reward and trigger. It supersedes the numbers below where they differ; nothing of it is built yet.
+
 Independent good and bad one-week conditions shown at the start of the week before planning, from about week 3 to 5, in the manner of Darkest Dungeon town events. **Accepted by D-0406; implemented 2026-11-07 (D-0417, `v5/src/engine/events/`, tests `test/events.test.ts`).** Research: E-0099, games list in [reference](../reference/weekly-events-games.md). Every number is a placeholder for the balancer.
 
 ## Rules (D-0406, D-0372, D-0368, D-0370)
