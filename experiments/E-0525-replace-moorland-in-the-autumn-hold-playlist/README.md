@@ -2,10 +2,10 @@
 id: E-0525
 title: Replace Moorland in the autumn hold playlist
 date: 2026-12-14
-status: running
+status: done
 type: playtest
 question: Can Minstrel replace the rejected Moorland while preserving the autumn pool size and quest assignments?
-verdict:
+verdict: Minstrel replaces Moorland with working autumn playback and unchanged quest assignments.
 decisions: [D-1103]
 ---
 
@@ -23,12 +23,12 @@ Replaced Moorland with Minstrel in the autumn hold. Spring/summer/autumn/winter 
 
 The reused master is 184.29 seconds, −19.0 LUFS, −8.6 dBTP, 48 kHz stereo Ogg Vorbis. Its SHA-256 is `299452539b01281fdf82f5fb72de5085cefdaf603bf74c60e84a9f0539f2066e`. The cached original source matches its catalog hash. `raw/master-check.json` retains measurements and counts. No master was re-encoded.
 
-Catalog validation and all six catalog unit tests pass. Production browser playback selects Minstrel for autumn, decodes its complete 184.290083-second duration and advances past two seconds with nonzero output (sample peak 0.02299). `raw/browser-playback.json` retains the receipt. Moorland is absent from the production recordings list. V5 typecheck and the affected music-resume test are pending.
+Catalog validation and all six catalog unit tests pass. Production browser playback selects Minstrel for autumn, decodes its complete 184.290083-second duration and advances past two seconds with nonzero output (sample peak 0.02299). `raw/browser-playback.json` retains the receipt. Moorland is absent from the production recordings list. V5 typecheck and the affected music-resume test (one test, after merging main) pass.
 
-Remove the rejected packaged master, retaining the source cache, asset history and `raw/moorland.original.ogg`. Portable credits are regenerated, and the authoring guide retains the rejection.
+Removed the rejected packaged master (assets commit `51e458fc`), retaining the source cache, asset history and `raw/moorland.original.ogg`. Portable credits are regenerated, and the authoring guide retains the rejection.
 
 No runtime code changed. No full suite, golden, play-through, bench or Godot export rerun; this checks the current v5 player and an existing shared master.
 
 ## Verdict
 
-Pending.
+Ship Minstrel as the autumn hold replacement. Preserve its quest use and keep Moorland excluded from future additions.
