@@ -568,5 +568,328 @@
   },
   "cost": 0.01616,
   "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:37:48.503Z",
+  "tag": "r4-dog",
+  "usage": {
+   "input_tokens": 846,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 270
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1189
+  },
+  "cost": 0.01625,
+  "secs": 20
+ },
+ {
+  "at": "2026-12-13T09:38:07.471Z",
+  "tag": "r4-duet",
+  "usage": {
+   "input_tokens": 846,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 270
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1189
+  },
+  "cost": 0.01625,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T09:38:23.981Z",
+  "tag": "r4-hayloft",
+  "usage": {
+   "input_tokens": 840,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 264
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1183
+  },
+  "cost": 0.01622,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T09:38:43.170Z",
+  "tag": "r4-venison",
+  "usage": {
+   "input_tokens": 836,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 260
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1179
+  },
+  "cost": 0.0162,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T09:39:01.727Z",
+  "tag": "r4-freed",
+  "usage": {
+   "input_tokens": 865,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 289
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1208
+  },
+  "cost": 0.01634,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:39:19.779Z",
+  "tag": "r4-brawl",
+  "usage": {
+   "input_tokens": 827,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 251
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1170
+  },
+  "cost": 0.01615,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:39:38.667Z",
+  "tag": "r4-mud",
+  "usage": {
+   "input_tokens": 835,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 259
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1178
+  },
+  "cost": 0.01619,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T09:39:55.671Z",
+  "tag": "r4-master",
+  "usage": {
+   "input_tokens": 833,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 257
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01618,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T09:40:12.741Z",
+  "tag": "r4-flood",
+  "usage": {
+   "input_tokens": 833,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 257
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01618,
+  "secs": 17
+ },
+ {
+  "at": "2026-12-13T09:40:28.954Z",
+  "tag": "r4-purse",
+  "usage": {
+   "input_tokens": 834,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 258
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1177
+  },
+  "cost": 0.01619,
+  "secs": 16
+ },
+ {
+  "at": "2026-12-13T09:40:47.135Z",
+  "tag": "r4-levy",
+  "usage": {
+   "input_tokens": 831,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 255
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1174
+  },
+  "cost": 0.01617,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:41:05.212Z",
+  "tag": "r4-vault",
+  "usage": {
+   "input_tokens": 843,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 267
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1186
+  },
+  "cost": 0.01623,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:41:24.673Z",
+  "tag": "r4-village",
+  "usage": {
+   "input_tokens": 840,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 264
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1183
+  },
+  "cost": 0.01622,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T09:41:44.214Z",
+  "tag": "r4-swordmaster",
+  "usage": {
+   "input_tokens": 833,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 257
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1176
+  },
+  "cost": 0.01618,
+  "secs": 19
+ },
+ {
+  "at": "2026-12-13T09:42:02.690Z",
+  "tag": "r4-feud",
+  "usage": {
+   "input_tokens": 834,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 258
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1177
+  },
+  "cost": 0.01619,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:42:20.777Z",
+  "tag": "r4-kitchen-m",
+  "usage": {
+   "input_tokens": 820,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 244
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1163
+  },
+  "cost": 0.01612,
+  "secs": 18
+ },
+ {
+  "at": "2026-12-13T09:44:17.344Z",
+  "tag": "r4-dog",
+  "usage": {
+   "input_tokens": 879,
+   "input_tokens_details": {
+    "image_tokens": 576,
+    "text_tokens": 303
+   },
+   "output_tokens": 343,
+   "output_tokens_details": {
+    "image_tokens": 343,
+    "text_tokens": 0
+   },
+   "total_tokens": 1222
+  },
+  "cost": 0.01641,
+  "secs": 49
  }
 ]

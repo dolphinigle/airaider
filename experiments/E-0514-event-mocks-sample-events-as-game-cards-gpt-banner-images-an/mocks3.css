@@ -1,0 +1,9 @@
+#s-samples{--pa:#f4efe4;--pi:#23201b;--pm:#645d52;--ok:#2e764d;--oks:#e1f0e6;--bad:#a3332b;--bads:#f6dcd8;--gl:#e8c25a;--edge:#8c8170;--hair:#d8d2c6}
+#s-samples .tw{overflow-x:auto;margin:14px 0 18px}
+#s-samples table.sum{border-collapse:collapse;width:100%;font-size:14px;min-width:820px}
+#s-samples .sum th,#s-samples .sum td{padding:7px 10px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+#s-samples .sum th{color:var(--mut);font-weight:600}
+#s-samples .sum td.st{color:var(--gl);white-space:nowrap}
+#s-samples .sum .n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+#s-samples .sum a{color:var(--ink);font-weight:700}
+#s-samples .sum .bd{color:#f08a80}

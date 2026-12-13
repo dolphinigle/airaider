@@ -5,7 +5,7 @@ date: 2026-12-13
 status: done
 type: lab
 question: What do D-1261/D-1262 events look like as the player meets them (art, stars, why, effect, flavor), and can a cheap GPT banner carry a world event?
-verdict: Sixteen sample events mocked as game cards (tab 4); after the designer's correction, tab 5 shows unit and life events as a full painted picture matched to the cast's genders, with the cast's sprites in a corner stage; people-free backdrops were rejected; 30 medium calls, $0.489 of the $0.50 cap.
+verdict: Sixteen sample events mocked as game cards (tab 4); after the designer's correction, tab 5 shows unit and life events as a full painted picture matched to the cast's genders, with the cast's sprites in a corner stage; people-free backdrops were rejected; round 4 (tab 6) drafts fifteen sample events, three a star, each a full picture drawn to its cast; 47 medium calls, $0.765 of the raised $1 cap.
 decisions: [D-1261, D-1262]
 commit:
 ---
@@ -112,8 +112,47 @@ The designer rejected round 2's combination: "no thats not what i mean. what i m
 
 **Verdict.** A full painted picture with a small corner cast keeps the illustration the designer liked and still shows who it happened to. The cast decides the picture's gender version, so a picture is prompted only after its cast is set. Open: the corner's size and side per picture (it can cover the action), and whether the couple at a wedding should be drawn larger.
 
+## Round 4: fifteen sample events, three a star
+
+The designer: "ok ready for /compact. then i want you to draft like 15 sample events, three per star." and "you can generate more images, i extend the limit from 0.5$ earlier to 1$".
+
+**Setup.**
+- Fifteen events written ideas first (design/event-design.md, "How many events"), none repeating tabs 4-5. Each uses a row already on the reward list at its star, at a Lv 9 company (C 85.5). Gifts grow with the company; flat effects are starred by their four-tier average. The data is `EV3` in `mocks3.js`; `build3.py` adds tab 6 ("6 · Fifteen samples", the page's new start) to the live page.
+- Pictures: `gen.mjs r4-<id>`, each prompt drawn to its cast's version (men only, women only, or mixed with the roles the right way round), each a different kind of take. The cast's sprites (`v5/public/img/units`) stand in the corner as on tab 5; the three world events have no cast. Kitchen Pride got its men-only redraw (`r4-kitchen-m`), now on tab 5.
+- Checks: `haiku4.sh` (one Haiku read a picture, the brief naming the version), and `shot4.mjs` screenshots read by Haiku for the corner covering the action.
+
+**Result.**
+
+| ★ | Event | Side | Kind | Why | Effect | Value at Lv 9 |
+|---|---|---|---|---|---|---|
+| 1 | The Stray | good | unit | a Kind merc · at the Mess Hall | +2 Morale, everyone | 0 |
+| 1 | A Song by the Fire | good | pair | Good friends · one an Entertainer | Best friends; +2 Morale both | 0 |
+| 1 | Asleep in the Hay | bad | unit | a Lazy merc · at the Farm | −20% work, one merc, a week | −1.3 WP, 1.5% (avg 1.7%) |
+| 2 | Venison for the Pot | good | unit | a Hunter · a forest by the base | +25 Meat | +5.0 WP, 5.9% |
+| 2 | Six Years in a Collar | good | merc and thrall | a Freed Thrall merc · a Defiant thrall | conversion +1 week | +6.5 WP, 7.6% (avg 8.6%) |
+| 2 | Porridge Everywhere | bad | pair | a Wrathful merc · a Proud merc | Rivals; −40% work both, a week | −5.2 WP, 6.1% |
+| 3 | Stuck in the Mud | good | world | Spring | +50 Wine | +10.1 WP, 11.8% |
+| 3 | Up Before Dawn | good | pair | a Knight · a newcomer | +100 weapon XP | +10.6 WP, 12.4% |
+| 3 | The River Comes Over | bad | world | Spring · the Farm · a river by the base | the Farm makes nothing, 2 weeks (forecast) | −10.0 WP, 11.7% (avg 15.2%) |
+| 4 | The Strongman's Purse | good | unit | Strong · Proud · Summer | +214 gold | +21.4 WP, 25% |
+| 4 | The Lord's Levy | bad | faction | the lord at war · favour under Friendly | up to 2 weeks of Food from stock (forecast) | −17.9 WP, 21% |
+| 4 | Bad Sleep | bad | world | a relic Unknown held · a Zealous merc | −12% work, everyone, 2 weeks (forecast; answer: open or sell it) | −20.5 WP, 24% |
+| 5 | A Month of Thanks | good | quest | a quest won · it saved a village | Food free 4 weeks; +2 Morale | +35.9 WP, 42% (avg 40%) |
+| 5 | The Swordswoman at the Gate | good | unit | a Brave merc · a weapon skill at its cap | +850 merc XP | +42.9 WP, 50% |
+| 5 | The Yard Splits | bad | pair | Nemesis · both at home | −25% work, everyone, 2 weeks (forecast; answer: send one away that week) | −42.8 WP, 50% |
+
+- Nine good and six bad; by value 58% good, near the 60% set. Every effect is an existing reward row; no new row was needed.
+- **Spend:** 17 calls this round (16 pictures and 1 re-roll), $0.276. **$0.765 in all**, 47 calls, under the $1 cap.
+- **Haiku picture reads:** 15 of 16 keep on the first draw. The Stray v1 was a re-roll: its orc woman and the cook read as men under "women only". v2 asked for "a clearly feminine face and figure" and was keep. Haiku again called the cat-eared woman a "furry girl"; ears on a human woman are allowed, so it was kept.
+- **Card reads:** with the cast on the left, it hid the key action on 3 of 12 cards (the dog, the stag, Oren). With those three moved to the right, none hides the action; all names whole, no overflow at 1100 or 400 px.
+- Published as version 1797155492-d97b.
+
+**The designer's notes on the draft** (D-1103 points 1483, 1484): "for events, wdym "in one squad"?", then "the "both on this weeks' quest" is really difficult, dont do that for triggers.", "the "at one building" also really difficult, so if too specific it wont trigger", "also add to possibilities: relationship can also be trigger for events, eg father/son, good friends, rivals" and "just rmb AI will re-title and re-flavor the events as apporpriate". The six samples that put two units in one place now read what the units are; A Song by the Fire uses Good friends. Republished as 1797156199-9650 and after.
+
+**Verdict.** Ideas-first drafting fills every star from the existing reward list with no new rows. A picture drawn to its cast's version costs $0.016, and one in 16 needed a re-roll for gender. Open for the designer: the events themselves, and whether a bad event the player can dodge by acting on its rumour is still priced at its face value.
+
 ## Next
 
-- The designer's review of tabs 4 and 5 (round 3).
+- The designer's review of tabs 4 to 6.
 - The faction war's value waits on a WP price for favour (row 24).
 - Small props, like the cough bottle, need to be big in the prompt to read at card size.

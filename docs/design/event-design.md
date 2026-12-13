@@ -4,7 +4,7 @@ The design of every event: what writes its words, how one is valued against the 
 
 ## The rulings (D-1261)
 
-- **Text:** the engine sets each event's facts (title, effect chips, the cast); the AI only adds flavor, steered by written pools ([samples.md](samples.md)); the pool line shows with the AI off.
+- **Text:** the engine sets each event's facts (its triggers, effect chips and cast); the AI re-titles and re-flavors each event to fit its cast and moment (D-1103 point 1484, the designer: "just rmb AI will re-title and re-flavor the events as apporpriate"), steered by written pools ([samples.md](samples.md)). An event's written title and line are its seed and its AI-off text.
 - **No choices.** Events never offer choices.
 - **Unit events, a new class:** very flexible, one unit or several, each with a rarity and an effect. The moment of the week goes; unit events take its job. Life events such as weddings, and faction conflicts, are events.
 - **About one a week:** an event on 96% of weeks from week 10, common ones often, rare ones rarely.
@@ -39,6 +39,7 @@ The design of every event: what writes its words, how one is valued against the 
 ## How many events (D-1103 point 1481)
 
 - **Target: 500 / 200 / 100 / 100 / 100 events at 1★ to 5★, 1,000 in all** (the designer, 2026-12-13: "im thinking 500 200 100 100 100"). A playthrough (about 350 weeks, an event on 96% of weeks from week 10) shows about 330: 165 / 83 / 40 / 20 / 10, so one run sees about a third of the 1★ list and a tenth of the 5★ list, and seldom repeats one.
+- **A reward comes through its own story, never a plain supply drop** (D-1103 point 1485, the designer on tab 6: "also the unique event per reward is a good idea instead of a simple "supply" event"): Meat comes as a hunter's stag, Wine as the barrels a stuck trader pays with, a potion as what a Shaman boils from leftovers. No "a supply cart arrives: +goods" event.
 - **Many events may give the same reward** (the designer: "its fimne for multiple events to give the same reward, as designed earlier"). An event's variety is its trigger, its cast, its words and its picture; its effect is a row of the reward list at its star, so a new event needs no tuning of its own.
 - **Repeats** (Claude's gaps; the designer: no "once per playthrough"): any event may come again, just not soon: no 1-2★ event again within about 20 weeks, no 3-5★ within about 50. With 100 events a rare star, a repeat there is already rare. About half of each star's list fits any company from week 10, so the early game draws from a wide list.
 - **How the list is written: ideas first, completeness second** (the designer, 2026-12-13: "the way you design events should be a combination of completeness and idea. i.e. dont force events by enforcing "must have event for X", but rather, "ooh, an event like X could be fun / make sense lets put it in""). Each event exists because it is a fun or fitting moment for this world (a cook proud of a stew, two zealots of rival gods at one shrine), never to fill a grid. The reward and trigger lists are a map for spotting gaps and sparking ideas, not a quota: a trigger or a reward with no event is fine, and no event is written just to cover a row.
@@ -166,7 +167,9 @@ D-0406's rules still bind the list: no permanent loss, nothing taken before the 
 **How triggers combine.** Your rule: "pls note pairs etc should be more flxexible. eg traits doesnt have to be clashing. but ing eneral keep to MAX three required trigger. for example: a clumsy merc at kitchen is 2 triggers."
 
 - **An event needs at most three triggers, in any mix.** Each one is a single condition from the lists below. "A Clumsy merc at the Kitchen" is 2: a body trait and a workplace.
-- **Pairs and groups are free combinations, not fixed kinds.** Two units with any traits (alike, different or clashing), any backgrounds, any races, or a merc and a thrall: each unit's condition counts as one trigger. "A Kind merc and a Fearful thrall at one building" is 3.
+- **Pairs and groups are free combinations, not fixed kinds.** Two units with any traits (alike, different or clashing), any backgrounds, any races, or a merc and a thrall: each unit's condition counts as one trigger. "A Kind merc and a Fearful thrall" is 2.
+- **A trigger must be easy to fit (D-1103 point 1483).** The designer, 2026-12-13: "the "both on this weeks' quest" is really difficult, dont do that for triggers." / "the "at one building" also really difficult, so if too specific it wont trigger". A pair or group trigger reads what the units **are** (traits, backgrounds, races, a merc and a thrall, a relationship, kin), never where two of them happen to be: no "both at one building", no "both on this week's quest". One unit's own place stays a fine trigger ("a Clumsy merc at the Kitchen").
+- **Relationships are triggers** (the designer: "relationship can also be trigger for events, eg father/son, good friends, rivals"): a pair's relation or kin is one trigger, often the best one, since the pair already shows it on their cards.
 - **Fewer triggers make a common event, more make a rare one.** The chance that a company has a fit comes from the even-spread rule (one trait of 24, one race of 9, one building's share).
 
 A good trigger is **visible**: the unit's card already shows it, a chip or a face. It also **explains itself**: one line says why it fired ("Brakka, a Cook, at the Kitchen"). Each one reads data the game has now.
@@ -194,7 +197,7 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 | Trigger | The data |
 |---|---|
 | **Workplace** | the building (48: production, Morale, Prestige, captive buildings) and its Job; its tier; a toggle on |
-| **On the quest** | in the squad; the quest's region, biome, weather, faction; the outcome (won, lost, a down, a standout hit) |
+| **On the quest** | one unit in the squad (never two together, point 1483); the quest's region, biome, weather, faction; the outcome (won, lost, a down, a standout hit) |
 | **Away** | on a Merc loan; in a lesson (trainee or Trainer) |
 | **Idle** | no Job this week |
 | **Living** | its room (Dormitory, Prison cell), its room's Style matching its race |
@@ -203,12 +206,11 @@ A good trigger is **visible**: the unit's card already shows it, a chip or a fac
 
 | Trigger | The data |
 |---|---|
-| **Relationship** | friends (Friend, Good friend, Best friend), rivals (Rival, Nemesis), lovers, engaged, married, exes (D-1123) |
-| **Kin** | parent, child, sibling on the family tree; off-screen kin (Letter from Home today) |
+| **Relationship** | friends (Friend, Good friend, Best friend), rivals (Rival, Nemesis), lovers, engaged, married, exes (D-1123); one trigger for the pair (point 1483: "good friends, rivals") |
+| **Kin** | parent, child, sibling on the family tree (a father and son both in the company: the designer's "father/son"); off-screen kin (Letter from Home today) |
 | **The same background or race** | two Soldiers, two elves, the only orcs |
 | **Traits together** (alike, different or clashing) | opposite ends of one personality pair (Zealous with Cynical), or two hot ones (two Wrathful, two Proud) |
-| **The same building** | two or more units at one workplace or on one quest |
-| **Merc and thrall** | a merc and a thrall at one building (Kind with Fearful, Cruel with Defiant, Freed Thrall with thralls) |
+| **Merc and thrall** | a merc and a thrall in the company (Kind with Fearful, Cruel with Defiant, Freed Thrall with a Defiant thrall); not tied to one building (point 1483) |
 | **A group** | everyone at a building, of a race, the squad, the newcomers |
 
 ### The company
