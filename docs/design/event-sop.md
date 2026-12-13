@@ -1,0 +1,137 @@
+# Events: how they are made (the SOP)
+
+The step-by-step way the event list, its picture concepts, its texts and its pictures are made, and how to add a new event or a whole new family later. The rules each step follows are in [event-design.md](event-design.md); this page is the procedure. The designer asked for it (2026-12-13): "pls add the SOP / procedure / link to this artifact as well as guide on if later i have an idea for a new family / event idea you know how to generate everything, including how to conceptualize / generalize etc".
+
+- **The events artifact** (every tab of the design): https://claude.ai/artifact/EDLhaFJEoCsA2x2Ky4Rm9a
+- **The work folder:** `experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations/` (on GitHub: https://github.com/dolphinigle/airaider/tree/main/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations)
+- **The rulings, in order:** D-1103 points 1481-1506 (the decision log's running list); D-1261, D-1262.
+
+## The pipeline at a glance
+
+| Step | What it makes | Tool (in the work folder) | Who | Status |
+|---|---|---|---|---|
+| 1. Concepts | one record an event: family, star, side, triggers, cast, effects, the moment, picture tone, rungs and mirror | `BRIEF.md` + a part's lines in `PARTS.md`, an Opus writer a part; `check.py` | writer agents, Claude checks | done: 2,159 (tab 10) |
+| 2. Picture concepts | four takes an event: genders, beat, framing, light, place, each figure's people, body, archetype, expression, pose | `deal.py` (deals), `BRIEF-TAKES.md` (writers), `check_takes.py` | a script deals, writer agents write | sample done (tab 12) |
+| 3. Derive | an event's AI description; four offline titles and lines, one a picture; the four picture prompts | `pics/prompts.py` is the picture-prompt start; the texts' brief is still to write | Claude + writer agents | to build |
+| 4. Pictures | four pictures an event, 1536x1024 | `pics/draw.sh` (one picture through Codex on the ChatGPT plan); E-0450's launcher for a long run | script | sample (tab 12) |
+| 5. Show | the artifact's tabs | `build10.py` (the concepts), `build12.py` (the picture concepts), E-0517 `build11.py` (pictures) | Claude | as needed |
+| 6. Engine | the event data the game reads, the director's roll, the banner | not built (D-1261) | Claude | to build |
+
+Every step ends with its checker passing and the designer reading a sample.
+
+## Step 1: the concept (what one event is)
+
+A concept is the facts of an event and its moment in plain words. Nothing else is written for the list (point 1502); pictures and texts come from it.
+
+| Field | What it holds | The rule |
+|---|---|---|
+| `id` | family code and a number (`PR-085`) | unique |
+| `family` | one of the 11 families (below) | |
+| `star` | 1-5, from the value of its effects | 3 / 6 / 12 / 25 / 50% of the company's week (event-design "The values") |
+| `side` | good or bad | about 60% of the value good |
+| `guaranteed` | null, or its cause ("the week after the Warehouse opens") | very few: key milestones only (point 1503) |
+| `triggers` | at most three conditions, each read from game data | event-design "Every trigger"; never two units in one place (point 1483); the fort's biome, one or a pair (point 1489); a quest's difficulty and outcome only |
+| `cast` | none, everyone, a group, {A}, or {A} and {B} | |
+| `effects` | one or more rows of the reward list, summed to the star | event-design "Every reward and penalty"; a reward through its own story, never a supply drop (point 1485); no answer line (point 1503) |
+| `moment` | 1-3 plain sentences: what happens, why, how it leads to the effects | the plain voice (samples.md: "who says that?") |
+| `picture` | slice, middle or hot | about a third each (point 1494); a thrall or captive is never the hot one; the three tones below |
+| `variant_of`, `variant` | the parent's id; trigger, rung or mirror | a variation is a full concept, its moment rewritten for its case |
+
+**The three picture tones** (Claude's lines, after the designer's "whats the difference between slice and middle? i cant tell?"; until then slice and middle shared one prompt line):
+
+| Tone | The people | Clothes and skin | The feel |
+|---|---|---|---|
+| Slice of life | ordinary, everyday faces and builds, not glamorised | plain work clothes, aprons, cloaks; nothing revealing | cosy, homely or funny |
+| Middle | good-looking, confident poses, flattering light | fitted clothes, rolled sleeves, open collars, bare arms; no cleavage, no bare chests | a little glamour in an ordinary scene |
+| Hot | hot like a popular gacha game's cast | bare chests and arms on men; cleavage, bare shoulders, thigh slits on women; no nudity | sexy |
+
+**The 11 families** (a family is a kind of moment; it spans the stars its effects reach):
+
+| Family | Code | What it is | Stars |
+|---|---|---|---|
+| The company: mood and work | CO | everyone, a people, a crew feels the week | Morale at 1★; a group's work at 2-5★ |
+| One unit | UN | one merc or thrall by what it is | 1★ small work and Morale; 2-3★ XP; 5★ a skill raised |
+| Pairs and relationships | PR | two mercs by their relation, kin or traits | 1★ a relation step; 2-4★ a pair's XP or work |
+| Mercs and thralls | MT | a merc and a thrall, or thralls together | 1★ Terror and Morale; 2-4★ Obedience, conversion |
+| Gifts by story | GI | a gift that explains itself | 1★ a few goods; 4-5★ gold, big goods, a lootbox |
+| Buildings, seasons and biomes | BU | a building's week from its crew, the season, the fort's biome | 1-4★ |
+| Needs | NE | a need eased or drained | 1★ one good's use; 3★ a need free a week; 5★ four weeks |
+| Items and potions | IT | an item or potion by its own story | 2-5★ |
+| Factions | FA | favour and the factions' relations | 1-5★ (favour's price still owed) |
+| Quests | QU | the week's quest pays more or less by its outcome | 1-5★ |
+| Unknowns and recruits | UK | an Unknown or a recruit by its own story | every star, common to rare |
+
+**How the list was written:** six Opus writers, three at a time, each given `BRIEF.md` and its part's lines from `PARTS.md` (its families, their targets by star, its starting stock from the rough list E-0515). Each appends JSON lines to `list/p<part>.jsonl` in batches of about 25. Then `python3 check.py` (0 problems needed) and `python3 build10.py BASE.html OUT.html` for tab 10.
+
+## Step 2: the picture concepts (four takes an event)
+
+Each event has four pictures; the cast's genders pick which one shows (point 1500). The four are different pictures, not one scene with the genders swapped, and they must be varied (point 1505: "not all smiling").
+
+1. **Deal** (`python3 deal.py`; seeded by the event id, so a rerun deals the same):
+   - the four takes' genders from the cast: a pair gets men only, women only, A a man with B a woman, A a woman with B a man; one unit gets A a man or a woman, with the others of either gender; everyone or a group gets men only, women only and two mixed;
+   - each take a **beat** (the start, the peak, the after, a quiet aside; shuffled), a **framing** and a **light** (four different of each);
+   - each figure a **people** (the nine; orc women at half weight, point 1494), a **body type** (the game's own quota for that people and gender, `body-weights.json`, exported from `v5/src/engine/roster/body.ts` bodyWeights) and an **archetype** (the 152 in `v5/src/engine/data/archetypes.json`, by gender).
+   - It writes `chunks/cNN.jsonl`, 18 chunks of 120 events.
+2. **Write** (an Opus writer a chunk, four at a time, given `BRIEF-TAKES.md`): keeps every dealt value unless the concept fixes it ("the orc", "a Shy thrall"), and gives each figure an expression and a pose in character for its archetype and the moment, each take a different place in the scene, and one or two sentences of what the picture shows. Smiles about 10-20% of figures, at most two smiling leads in an event's four takes. Output `takes/cNN.jsonl`.
+3. **Check:** `python3 check_takes.py` (0 problems; the smile share; what changed from the deal).
+4. **Show:** `python3 build12.py BASE.html OUT.html takes/<file>.jsonl`.
+
+## Step 3: derive (to build)
+
+From each concept and its takes, the derive pass writes:
+- **the AI description** (point 1500): one plain line for the game AI ("winter fun, everyone gains Morale");
+- **four offline titles and lines**, one for each take's picture, each a different telling (point 1500; the AI-off text, and the AI's dealt examples, samples.md);
+- **four picture prompts**: `pics/prompts.py` shows the form: E-0514's frame, the take's picture and figures (people, body, expression, pose), the people line (hot or not), the style line without "cheerful" (point 1505: it pushed every face to a smile), the style reference picture.
+
+## Step 4: the pictures
+
+- **Where:** the Codex CLI's image tool on the ChatGPT plan (E-0517: as good as the API at medium by a blind read; free, about 55 s a picture, three at a time; a hidden cap that resets after some hours, E-0439). `pics/draw.sh ID` draws one; for thousands, E-0450's `launch-production.sh` and `launch-limit-monitor.sh` (they wait out the cap and resume).
+- **Fallback:** the OpenAI API, gpt-image at medium only, the Batch API for a full set (about $70 for 8,636).
+- **No vision check on the full set** (the designer: "no need for a separate vision check on those images"); a sample's read goes to Haiku only.
+- **Size:** 1536x1024; the prompt says "wide landscape (3:2)" (Codex has no size setting).
+
+## Adding one new event idea later
+
+1. **Say the moment** in one line: what the player would see, and why it is fun or fitting in this world ("ideas first", event-design "How many events").
+2. **Pick its family** (the table above). If none fits, see "Adding a new family" below.
+3. **Fill the concept fields** (step 1's table):
+   - triggers from the trigger list, at most three, never two units in one place;
+   - its effects from the reward list, summed to a star by event-design's values at a Lv 9 company (C = 85.5 WP a week); a gift grows with the company, a flat effect is starred by its average over the four tiers;
+   - **a reward or trigger that is not on the lists is proposed to the designer first, with its value formula** (the designer's rule, event-design "The list is open").
+4. **Generalize it** (ask each, keep only the ones that make a real new moment):
+   - another trigger: the same idea for another trait, background, people, biome pair, season or building (a **trigger variation**);
+   - another size: the same story smaller or bigger at another star (a **rung**);
+   - the other side: its bad twin (a **mirror**), only where the story has one.
+   Each variation is its own concept with its moment rewritten.
+5. **Give it an id**: the family code and the next free number in its part file; append the line to that part's `list/p*.jsonl`.
+6. **Deal and write its takes:** rerun `deal.py` (deals are seeded by id, so old events keep theirs); write its four takes by `BRIEF-TAKES.md` (for one event Claude writes them directly); `check_takes.py`.
+7. **Derive, draw, show:** steps 3-5 for that event.
+8. **Check and commit:** `check.py`, `check_takes.py`, then commit with a D-1103 point if the designer ruled on it.
+
+## Adding a new family later (conceptualize, then generalize)
+
+1. **Name the kind of moment, not the reward.** A family is "what kind of thing happens" (two rivals, a building's week, a stranger at the gate). Write one sentence for what it is and three or four example moments you would like to see.
+2. **Set its scope:**
+   - **cast:** none, everyone, a group, one unit, a pair (a pair reads what the two are, never where they are);
+   - **triggers it uses:** which rows of the trigger list (traits, peoples, biomes, seasons, buildings, relations, factions, quest outcome);
+   - **effects it reaches:** which reward rows; their values give the **stars it spans** (a Morale-only family stays at 1★; a family that can give a need free a week reaches 3★);
+   - **its sides:** what its good and bad weeks look like, about 60% of the value good;
+   - **its picture tone:** which moments suit slice of life, middle or hot.
+3. **Find its axes of variation:** what can change while the idea stays (the trait, the people, the biome pair, the season, the building, the size). These make the trigger variations and the rungs.
+4. **Size it:** the more specific its triggers, the fewer companies see it (E-0515's eligibility: a company sees 57-87% of the list), so a narrow family needs more events. Set a target a star (the whole list is about 1,000 / 470 / 260 / 220 / 180 at 1-5★) and about 40-45% variations.
+5. **Write its part:** add a code, a line in `PARTS.md` (its families, targets by star, starting ideas) and the family to `FAMS` in `check.py` and `build10.py`; run a writer with `BRIEF.md` plus those lines; `check.py`.
+6. **Then the pipeline:** deal, takes, derive, pictures, show (steps 2-5).
+7. **Record:** a D-1103 point for the designer's ruling, the family in event-design.md and in this page's family table.
+
+## Commands
+
+```
+cd ~/airaider/4/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations
+python3 check.py                      # the concepts: counts and problems
+python3 deal.py                       # deal the takes (chunks/)
+python3 check_takes.py [takes/x.jsonl] # the takes: variety and problems
+python3 build10.py BASE.html OUT.html # tab 10: the concepts
+python3 build12.py BASE.html OUT.html takes/x.jsonl  # tab 12: picture concepts
+python3 pics/prompts.py && pics/draw.sh ID           # one picture through Codex
+```
+BASE.html is the artifact's live page (read it with the artifacts tools, or keep the last build in the scratchpad); publish the result with the artifacts tools.
