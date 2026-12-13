@@ -152,6 +152,14 @@ The v8 preflight verified matching 21-file deliveries and registry entries under
 
 The last pre-cutover publication at 15:39:11 UTC included all 210 verified sets. Registry `c8c661942a7008ed000503eb4dd9336f2df56beb` was on code main and media `6ba054095838f33a369f6157c6e9e36827720a1f` was on assets main. The cutover counts contain no completed v8 result, so they do not estimate the new threshold’s pass rate.
 
+### V8 first results and v9-r2 priority handover
+
+The complete v8 run verified 9 of 17 finished looks (53%), compared with 210 of 631 (33%) across the prior cohort. Six v8 holds stopped at native gates. The other two held on review measurements: the primary strike anchor missed the wide attack sprite for Easterner woman Single-weapon-5, and Catkin man Firearm-5’s leisure standing-height interval reached 111.9% of idle, above the 110% gate. All five visual categories returned clear or uncertain (null) in each of the eleven saved v8 reads. This small, non-random sample compares observed acceptance only.
+
+All nine v8 passes published by Dec 13 16:02:16 UTC. The publication proof verified 189 exact remote files and 9,063 prior artifact hashes. Media commit `bd837d5fa9cb0fcf275bb325eeedee0c663d1df4` and registry commit `b6b366c3924b33a4d28e004b4dbe39cc4b989e53` were on their respective main branches. See raw/v8-production-preflight/live-publication.json.
+
+The v9-r2 handover retains the original queue and adds the 45 Intimidation looks from E-0518/D-1265 as priority work. Preflight preserved 4,522 original catalog rows and validated 90 distinct rendered requests locally with zero provider calls. It bound the revised catalog at `931ad030e` to capture `7e2917feb4fc79becb172ce96902e5156c234aa6e9142a98db228064b032f2ae`. The independent monitor and hourly baseline followed the new capture. At 16:02:59 UTC the active controller logged its first priority request, Northerner man Intimidation-6’s splash. This receipt records a request. See raw/v9-production-proof/production-preflight.json and raw/fresh-production-v9-r2/.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
@@ -161,7 +169,7 @@ Adopt the tested processing and supervision corrections. They remove proven avoi
 Monitor actual native/read/result receipts and media-first publication through the supervised merc queue. Read live counts with:
 
 ```sh
-python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/obvious-merc.py status
+python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/intimidation-merc.py status
 TZ=UTC journalctl --user -u airaider-e0508-monitor.service -n 60 --no-pager
 TZ=UTC journalctl --user -u airaider-e0508-hourly.service -n 30 --no-pager
 ```
