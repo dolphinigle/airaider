@@ -62,6 +62,8 @@ function chipsOf(s: GameState, e: CondEffect | undefined, weeks: number, p: Post
     case 'quest': return [...(e.region ? [c('📍', `quests in ${REGION[e.region] ? `${REGION[e.region]!.name} (${REGION[e.region]!.biomes.join(', ')})` : e.region}`)] : []), ...(e.foes ? [c(FOES, `Foes ${pct(e.foes)}`)] : []), ...(e.startHp != null ? [c('❤️', `Start HP ${pct(e.startHp - 1)}`)] : []), ...(e.rewards ? [c('🎁', `Rewards ${pct(e.rewards)}`)] : []), ...(e.gold ? [c(RESOURCE_GLYPH.gold, `Gold ${pct(e.gold)}`)] : []), wk];
     case 'halt': return [c('❄️', `${e.buildings.join(', ')} food −100%`), c('🛒', `Market food ×${e.foodPrice}`), wk]; // D-1187: the gatherers named, the Market's price
     case 'work': return [c('📜', `+${e.deals} work a week`), wk]; // D-1187: a faction relation's extra work (the paper's This week)
+    case 'eff': return [c('⚙️', `${e.building} ${e.pts > 0 ? '+' : '−'}${Math.abs(e.pts)}% Eff.`), wk]; // point 1541
+    case 'use': return [c(NEED_GLYPH[e.need] ?? '📦', `${e.item} use ${pct(e.pct)}`), wk];
     default: return [];
   }
 }

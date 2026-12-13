@@ -120,6 +120,8 @@ export function conditionAnswer(s: GameState, c: ConditionView): string {
       return `${nb ? `Served by the ${nb}` : 'Its building is not built'}${goods.length ? `; stock ${stock(goods)}` : ''}.`;
     }
     case 'marketClosed': return 'Nothing to buy this week; relics and Unknowns still sell.';
+    case 'eff': { const b = s.base.buildings[e.building]; return b ? `Your ${e.building} works at this Effectiveness this week.` : `No ${e.building} built.`; } // point 1541
+    case 'use': { const g = servedItems(s, e.need).find(i => i.label.toLowerCase() === e.item.toLowerCase())?.goods ?? []; return `${e.item} in ${e.need}${g.length ? `; stock ${stock(g)}` : ''}.`; }
     case 'quest': {
       const qs = s.quest.board.filter(q => !e.region || questRegion(q) === e.region);
       if (!e.region) return `Every quest on the board (${qs.length}).`;

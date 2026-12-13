@@ -20,7 +20,9 @@ import { EVENT_BY_ID, ESCAPE } from '../data';
 import { earnGold, hash, tally } from '../../util';
 import { BUILDINGS, NEEDS, DREADS, isBattleSkill } from '../../data';
 import type { SkillName } from '../../data/content';
-import { goodValue, isProduction, jobOf, lessonStatus, lessonsOf, ownGoods } from '../../base';
+import { goodValue, jobOf, lessonStatus, lessonsOf, ownGoods } from '../../base';
+import { isProduction } from '../../base/tree';
+import EVENTS_JSON from '../../data/events-list.json'; // straight from tree (it imports no events): the registration below runs at load, before the base index is ready in a cycle
 import { staffOf, wpCtx } from '../../base/wp';
 import { OBEDIENCE, attackOf, bestSkill, convertForecast, drawStarAtOdds, gainSkillXp, innLeans, newTicket, prepareUnit, promiseLean, pushFind, rareTicket, skillStateOf, skillXpToReach, starCap, ticketShown, topSkillOf, trainedLevel, breakOut } from '../../roster';
 import { drawItem, giveItem, itemName } from '../../inventory';
@@ -80,9 +82,13 @@ for (const b of PROD) for (let k = -100; k <= 300; k++) if (k) reg(cond(outId(b,
 const freeId = (need: string): string => `list.free.${need}`;
 for (const n of [...NEEDS, ...DREADS]) reg(cond(freeId(n), `${n} met free`, true, { kind: 'free', need: n }));
 const drainId = (need: string, mult: number): string => `list.drain.${need}.${mult}`;
+const effId = (b: string, pts: number): string => `list.eff.${b}.${pts}`; // point 1541: row 4
+const useId = (g: ListGive): string => `list.use.${g.need}.${g.item}.${g.pct ?? 0}`; // point 1541: row 9
 const questId = (g: ListGive): string => `list.quest.${g.row}.${g.pct ?? 0}.${g.foes ?? 0}.${g.rewards ?? 0}`;
-for (const e of LIST_EVENTS) for (const g of e.give) {
+for (const e of EVENTS_JSON as unknown as ListEvent[]) for (const g of e.give) { // the JSON itself (a leaf): when.ts may not be ready at load in a cycle
   if (g.row === 8 && g.need && g.mult != null) reg(cond(drainId(g.need, g.mult), `${g.need} used ×${g.mult}`, g.mult < 1, { kind: 'drain', need: g.need, mult: g.mult }));
+  if (g.row === 4 && g.b && g.points) reg(cond(effId(g.b, g.points), `${g.b} Effectiveness ${g.points > 0 ? '+' : '−'}${Math.abs(g.points)}`, g.points > 0, { kind: 'eff', building: g.b, pts: g.points }));
+  if (g.row === 9 && g.need && g.item) reg(cond(useId(g), `${g.item} used ${pc(g.pct ?? 0)}`, (g.pct ?? 0) < 0, { kind: 'use', need: g.need, item: g.item, pct: g.pct ?? 0 }));
   if (g.row === 10) reg(cond(questId(g), `Quest gold ${pc(g.pct ?? 0)}`, (g.pct ?? 0) > 0, { kind: 'quest', gold: g.pct ?? 0 }));
   if (g.row === 11) reg(cond(questId(g), `Quest rewards ${pc(g.pct ?? 0)}`, (g.pct ?? 0) > 0, { kind: 'quest', rewards: g.pct ?? 0 }));
   if (g.row === 12) reg(cond(questId(g), `Quest foes ${pc(g.foes ?? 0)}, rewards ${pc(g.rewards ?? 0)}`, false, { kind: 'quest', foes: g.foes ?? 0, rewards: g.rewards ?? 0 }));
@@ -189,6 +195,19 @@ const workRow: Row = (s, e, g, b, c) => {
 };
 const freeRow: Row = (s, e, g) => { const w = g.weeks ?? 1; spawn(s, e, freeId(g.need ?? ''), w); return `${g.need} met free, ${wk(w)}`; };
 const drainRow: Row = (s, e, g) => { const w = g.weeks ?? 1; spawn(s, e, drainId(g.need ?? '', g.mult ?? 1), w); return `${g.need} used ×${g.mult}, ${wk(w)}`; };
+/** Row 4 (point 1541): a building's Effectiveness ±points for its weeks (base/rules.ts buildingModParts reads it). */
+const effRow: Row = (s, e, g) => {
+  if (!g.b || !g.points) return NOT('no building or points');
+  if (!s.base.buildings[g.b]) return NOT(`no ${g.b} stands`);
+  const w = g.weeks ?? 1; spawn(s, e, effId(g.b, g.points), w);
+  return `${g.b} Effectiveness ${g.points > 0 ? '+' : '−'}${Math.abs(g.points)}%, ${wk(w)}`;
+};
+/** Row 9 (point 1541): one item's draw in a need ±x% for its weeks (base/week.ts baskets reads it). */
+const useRow: Row = (s, e, g) => {
+  if (!g.need || !g.item) return NOT('no need or item');
+  const w = g.weeks ?? 1; spawn(s, e, useId(g), w);
+  return `${g.item} used ${pc(g.pct ?? 0)}, ${wk(w)}`;
+};
 const questRow: Row = (s, e, g) => {
   const next = g.week === 'next';
   spawn(s, e, questId(g), 1, s.week + (next ? 1 : 0));
@@ -426,15 +445,12 @@ const relRow: Row = (s, e, g, b) => {
 };
 
 const ROWS: Record<number, Row> = {
-  1: goodsRow, 31: goodsRow, 2: goldRow, 32: goldRow, 3: outputRow, 5: workRow, 6: workRow, 7: freeRow, 8: drainRow, 10: questRow, 11: questRow, 12: questRow,
+  1: goodsRow, 31: goodsRow, 2: goldRow, 32: goldRow, 3: outputRow, 4: effRow, 9: useRow, 5: workRow, 6: workRow, 7: freeRow, 8: drainRow, 10: questRow, 11: questRow, 12: questRow,
   14: potionRow, 15: skillItemRow, 16: itemRow, 17: skillXpRow, 18: mercXpRow, 19: lessonRow, 20: ticketRow, 22: boxRow, 23: recruitRow, 24: favourRow,
   33: escapeRow, 34: obedienceRow, 36: moodRow, 37: moodRow, 38: relRow,
 };
 /** The rows the game has no door for yet: their words. */
-export const ROWS_NOT_BUILT: Readonly<Record<number, string>> = {
-  4: "a building's Effectiveness ±points (no condition or mod a week reads it)",
-  9: "one good's use ±x% (the needs' baskets read a whole need's factor only)",
-};
+export const ROWS_NOT_BUILT: Readonly<Record<number, string>> = {}; // point 1541: rows 4 and 9 built
 
 /**
  * Apply every effect row of a fired event, in order, through the game's systems; returns the report lines it wrote, one a row

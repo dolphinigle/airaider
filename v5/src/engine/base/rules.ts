@@ -10,6 +10,7 @@ import { allUnits } from '../util';
 import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
 import { uniqueBonus } from './bonus';
+import { effParts } from '../events/read';
 import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsNoPrestige, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
@@ -201,6 +202,8 @@ export function buildingModParts(s: GameState, b: BuildingState, act: Record<str
     // D-1122 (D-1103 point 368): the T5 upgrade, bought behind its blueprint, +10% flat at its node's efficiency
     ...(act[T5_NODE] ? [{ label: 'T5 upgrade', value: P.factions.t5Mod * (ne[T5_NODE] ?? 1), source: 'its blueprint' }] : []),
     ...uniqueParts(s, b.name), // D-1103 point 1189: a Prestige building's unique bonus
+    // D-1103 point 1541: an event's Effectiveness ±points this week (the E-0516 list's row 4)
+    ...effParts(s, b.name).map(p => ({ label: p.name, value: p.pts / 100, source: 'an event, this week' })),
   ];
 }
 /** D-1103 point 1189: a Prestige building's unique bonus as an Effectiveness part (base/bonus.ts), what it reads in words. */

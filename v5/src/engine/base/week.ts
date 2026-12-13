@@ -7,7 +7,7 @@ import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEED
 import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
 import { allUnits, round1 } from '../util';
 import { injuryFee, injuryLabel, supported, worstInjury } from '../roster';
-import { drainMult, needFree, outputMult } from '../events/read';
+import { drainMult, needFree, outputMult, useMult } from '../events/read';
 import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971): the setting scales what a basket draws
 import { loanedOut } from '../contracts/read';
 import { haltsGood } from '../calendar';
@@ -442,7 +442,7 @@ export function joinAccess(s: GameState, unit: string, thrall: boolean): void {
 }
 
 // ration: a basic need drawn with no Morale (its building not serving: D-0451); eff: the item's node efficiency (D-0292)
-interface Basket { unit: Merc; need: string; items: { tier: number; own: number; good: string | null; cover: number; eff: number; label: string }[]; mult: number; free?: boolean; ration?: boolean }
+interface Basket { unit: Merc; need: string; items: { tier: number; own: number; good: string | null; cover: number; eff: number; label: string; use?: number }[]; mult: number; free?: boolean; ration?: boolean } // item use: point 1541, an event's factor on its draw
 
 /**
  * Each unit's baskets this week (D-0927: every item draws its own tier's X; was the split basket, D-0302); every item's cover starts whole (consumeNeeds shares a short
@@ -480,6 +480,7 @@ function baskets(s: GameState, serving: (s: GameState, need: string) => boolean 
           for (const g of u.quarters?.[i.tier] ?? []) if (hasAccess(s, u.id, g) && (free || (s.stock[g] ?? 0) > EPS))
             items.push({ tier: goodLevel(s, need, g, i.tier), own: i.tier, good: g, cover: 1, eff: ne[i.node!] ?? 1, label: g[0]!.toUpperCase() + g.slice(1) });
       } else for (const i of startItems(need).filter(x => x.goods.length)) items.push({ tier: 1, own: 1, good: i.goods[0]!, cover: 1, eff: 1, label: i.label });
+      for (const i of items) { const k = useMult(s, need, i.label, i.good); if (k !== 1) i.use = k; } // D-1103 point 1541: an event on one item's use (list row 9)
       out.push({ unit: u, need, items, mult: drainMult(s, need) * needsMult(s), ...(free ? { free } : {}), ...(served ? {} : { ration: true }) }); // D-0406: Need Drain draws ×2
     }
   }
@@ -493,7 +494,7 @@ function draws(b: Basket): Record<string, number> {
   if (b.free) return {}; // D-0406: met free, nothing drawn
   const out: Record<string, number> = {};
   const thrift = 1 - (b.unit.worn?.thrifty ?? 0); // D-1237: a Thrifty mod, fewer of its own goods drawn (the same items, the same Morale)
-  for (const i of b.items) if (i.good) add(out, i.good, thrift * b.mult * (b.ration ? rationDraw(i.good, b.need) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
+  for (const i of b.items) if (i.good) add(out, i.good, thrift * b.mult * (i.use ?? 1) * (b.ration ? rationDraw(i.good, b.need) : itemDrawShare(b.need, i.good, i.tier, i.own))); // D-1045: a ration draws the tier-1 item it stands in for, at the unit's level; an item its spending level's WP
   return out;
 }
 

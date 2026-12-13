@@ -7,6 +7,9 @@ import { makeBuilding } from '../src/engine/base';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { LIST_EVENTS, type ListEvent } from '../src/engine/events/list';
 import { dealList, fireList, pickTake } from '../src/engine/events/list/fire';
+import { LIST_BY_ID, ROWS_NOT_BUILT } from '../src/engine/events/list';
+import { buildingWp } from '../src/engine/base/wp';
+import { useMult } from '../src/engine/events/read';
 import { genderOf } from '../src/engine/relations/kin';
 import type { GameState, Merc } from '../src/engine/types';
 
@@ -82,5 +85,29 @@ describe('D-1103 point 1540: the list\'s weekly roll', () => {
     fireList(s, d.e, d.b, []);
     expect(s.events.listPast?.some(p => p.id === d.e.id)).toBe(true);
     for (let w = 31; w < 31 + P.events.listRepeat.low; w++) { s.week = w; expect(dealList(s)?.e.id).not.toBe(d.e.id); }
+  });
+});
+
+describe('D-1103 point 1541: the list\'s rows 4 and 9', () => {
+  it('every row is built now', () => { expect(ROWS_NOT_BUILT).toEqual({}); });
+
+  it('row 4: a building\'s Effectiveness ±points for its weeks, in its Effectiveness parts', () => {
+    const e = LIST_EVENTS.find(x => x.give.some(g => g.row === 4 && g.b === 'Tavern' && (g.points ?? 0) > 0))!, g = e.give.find(x => x.row === 4)!;
+    const s = company(2, 20), before = buildingWp(s, 'Tavern').eff;
+    const p = fireList(s, e, {}, []);
+    expect(buildingWp(s, 'Tavern').eff).toBeCloseTo(before + g.points! / 100);
+    expect(p.gave).toContain('Tavern Effectiveness +');
+    s.week += g.weeks ?? 1;
+    expect(buildingWp(s, 'Tavern').eff).toBeCloseTo(before);
+  });
+
+  it('row 9: one item\'s draw in its need ×(1 + pct) for its weeks, the other items untouched', () => {
+    const e = LIST_BY_ID['NE-014']!, g = e.give.find(x => x.row === 9)!; // Fruit lasts twice as long
+    const s = company(2, 20);
+    fireList(s, e, {}, []);
+    expect(useMult(s, g.need!, g.item!, null)).toBeCloseTo(1 + g.pct!);
+    expect(useMult(s, g.need!, 'Meal', null)).toBe(1);
+    s.week += g.weeks ?? 1;
+    expect(useMult(s, g.need!, g.item!, null)).toBe(1);
   });
 });

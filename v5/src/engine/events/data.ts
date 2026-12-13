@@ -26,7 +26,10 @@ export type CondEffect =
   | { kind: 'marketClosed' }
   | { kind: 'quest'; region?: string; foes?: number; rewards?: number; gold?: number; startHp?: number }
   | { kind: 'halt'; buildings: readonly string[]; foodPrice: number }
-  | { kind: 'work'; deals: number; what: string };
+  | { kind: 'work'; deals: number; what: string }
+  // D-1103 point 1541: the E-0516 list's rows 4 (a building's Effectiveness ±points) and 9 (one item's use ±x% in a need)
+  | { kind: 'eff'; building: string; pts: number }
+  | { kind: 'use'; need: string; item: string; pct: number };
 
 /** D-1126: a condition's row: its name (the player's), buff or debuff, what it changes and how many weeks it lasts when spawned. */
 export interface ConditionDef { id: string; name: string; good: boolean; effect: CondEffect; weeks: number }

@@ -63,6 +63,8 @@ export function eventsOver(s: GameState, week = s.week): EventOver[] {
       case 'drain': case 'free': return `${e.need === 'ThrallFood' ? "the thralls' Food" : e.need} is back to normal`;
       case 'quest': return e.region ? `the roads in ${REGION[e.region]?.name ?? e.region} are back to normal` : 'the roads are back to normal';
       case 'marketClosed': return 'the Market opens again';
+      case 'eff': return `the ${e.building} works as before`;
+      case 'use': return `${e.item} is used as before`;
       default: return 'things are back to normal';
     }
   };
@@ -104,6 +106,15 @@ const of = <K extends CondEffect['kind']>(s: GameState, kind: K, week = s.week):
 /** D-1126: the conditions on a production building's goods, each with its share (the "why": "Shaft Collapse −50%"); winter's food halt listed apart. */
 export function outputParts(s: GameState, building: string, week = s.week): { name: string; pct: number }[] {
   return of(s, 'output', week).filter(c => c.effect.building === building).map(c => ({ name: c.name, pct: c.effect.pct }));
+}
+/** D-1103 point 1541 (list row 4): the conditions on a building's Effectiveness this week, each its points ("Stuffy Rooms −10"). */
+export function effParts(s: GameState, building: string, week = s.week): { name: string; pts: number }[] {
+  return of(s, 'eff', week).filter(c => c.effect.building === building).map(c => ({ name: c.name, pts: c.effect.pts }));
+}
+/** D-1103 point 1541 (list row 9): the factor on one item's draw in a need this week (1 = none), matched by the item's label or good. */
+export function useMult(s: GameState, need: string, label: string, good: string | null, week = s.week): number {
+  const k = (x: string | null): string => (x ?? '').toLowerCase();
+  return Math.max(0, 1 + of(s, 'use', week).filter(c => c.effect.need === need && (k(c.effect.item) === k(label) || k(c.effect.item) === k(good))).reduce((a, c) => a + c.effect.pct, 0));
 }
 /** D-0406, D-1126: the factor on a production building's goods this week (1 = none): 1 + the conditions' shares added, never below 0. Work output (labour) is exempt. */
 export function outputMult(s: GameState, building: string, week = s.week): number {
@@ -192,6 +203,8 @@ export function effectText(e: CondEffect): string {
     }
     case 'halt': return `${e.buildings.join(', ')}: food goods −100%; the Market's food ×${e.foodPrice}`;
     case 'work': return `+${e.deals} of the two factions' work a week (${e.what})`;
+    case 'eff': return `${e.building} Effectiveness ${e.pts > 0 ? '+' : '−'}${Math.abs(e.pts)}%`;
+    case 'use': return `${e.item} used ${pc(e.pct)}`;
   }
 }
 const needWord = (n: string): string => (n === 'ThrallFood' ? "thralls' Food" : n === 'Discipline' || n === 'Wellbeing' ? `thralls' ${n}` : n);

@@ -24,7 +24,8 @@ import { ROWS_NOT_BUILT, applyGive } from './give';
 
 /** The list's events a star and side (the guaranteed ones out: they are the milestones'; so is one whose every effect row the game has no
  *  door for yet, give.ts ROWS_NOT_BUILT, rows 4 and 9: it would fire with nothing). */
-const POOL: ReadonlyMap<string, readonly ListEvent[]> = (() => {
+let pool0: Map<string, ListEvent[]> | null = null; // made on first use: at load the list may not be ready (an import cycle)
+const POOL = (): ReadonlyMap<string, readonly ListEvent[]> => pool0 ??= (() => {
   const m = new Map<string, ListEvent[]>();
   for (const e of LIST_EVENTS) if (!e.key && e.give.some(g => !ROWS_NOT_BUILT[g.row])) { const k = `${e.star}:${e.good}`; (m.get(k) ?? m.set(k, []).get(k)!).push(e); }
   return m;
@@ -63,7 +64,7 @@ export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
   const good = chance(rng, E.listGood), ctx = new ListCtx(s);
   const recent = (e: ListEvent): boolean => seen.some(p => p.id === e.id && s.week - p.week < repeatWeeks(e.star));
   for (let st = star; st >= 1; st--) for (const side of [good, !good]) {
-    const pool = [...(POOL.get(`${st}:${side}`) ?? [])].sort((a, b) => hash(`${s.seed}:${s.week}:${a.id}`) - hash(`${s.seed}:${s.week}:${b.id}`));
+    const pool = [...(POOL().get(`${st}:${side}`) ?? [])].sort((a, b) => hash(`${s.seed}:${s.week}:${a.id}`) - hash(`${s.seed}:${s.week}:${b.id}`));
     for (const e of pool) { if (recent(e)) continue; const b = fits(s, e, ctx); if (b) return { e, b }; }
   }
   return null;
