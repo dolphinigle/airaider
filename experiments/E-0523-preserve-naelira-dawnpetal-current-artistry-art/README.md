@@ -2,10 +2,10 @@
 id: E-0523
 title: Preserve Naelira Dawnpetal current artistry art
 date: 2026-12-14
-status: running
+status: done
 type: playtest
 question: Can Naelira’s selected elf painter set join the shared thrall options with exact art and written concept retained?
-verdict:
+verdict: Preserved Naelira’s exact painter set as a compatible shared option and retained the concept for future inspiration.
 decisions: [D-1103]
 ---
 
@@ -31,7 +31,7 @@ The written source art direction remains Earnest worker. The extra shared option
 
 `verify.py` checks exact source bytes/spec and confirms all earlier concepts, inspiration rows and unrelated disposition mappings match baseline `dc4408d35`. Only Elf woman / Artistry / Enduring selects the addition; all five earlier looks remain. The full builder retains the new approved record exactly. Its recomputation of 196 unrelated stock specifications was excluded to preserve shipped concepts; its candidate remains in `raw/rebuilt-looks.json`. Mapping and approved-addition audit changes contain only this new option.
 
-Production browser lookup selects the new shared base; all nineteen images decode, and effects/spec load (`raw/browser.json`, `raw/browser.png`). V5 typecheck passes; the affected shared-look/deal tests are pending. No engine suite, play-through, WP golden, bench, image generation or fresh vision read was run. No prompt text changed.
+Production browser lookup selects the new shared base; all nineteen images decode, and effects/spec load (`raw/browser.json`, `raw/browser.png`). V5 typecheck passes; after merging current main, all 20 affected tests (`shared-merc-look.test.ts`, `unitart/deal.test.ts`) pass. No engine suite, play-through, WP golden, bench, image generation or fresh vision read was run. No prompt text changed.
 
 D-1103 point 1539 records the selection under point 1369’s standing instruction.
 
