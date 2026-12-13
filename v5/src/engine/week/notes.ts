@@ -23,7 +23,7 @@ import { needName } from '../data/content';
  *  rich quest, a skill up, the quest's result, a newcomer, a building, a need gone short, a big Morale swing, then the plain weeks. */
 const NOTE_RANK: Record<NoteKind, number> = {
   death: 100, left: 95, leveled: 90, rare: 88, demoted: 86, held: 85, hurt: 80, rung: 75, healed: 72, ticket: 70, rich: 65, eventOver: 64, event: 62, skill: 60, win: 55, loss: 55,
-  request: 54, newcomer: 50, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
+  request: 54, newcomer: 50, trained: 48, raised: 45, shortage: 42, runout: 41, hungry: 40, sank: 36, cheered: 35, tie: 30, season: 21, lesson: 20, patient: 16,
   loan: 53, // D-1103 point 1438 (the designer: "add a new merc comment end of week: commenting on being sent on loans"): with the company's news, under a request finished (was 18, under the plain weeks, so it was rarely spoken)
   escaped: 94, // D-1103 point 1394: a captive or thrall got away, just under a merc leaving
   built: 92, // D-1103 point 1443 (the designer: "new buildings built is a \"high priority\" comment on end of week"): above a good first made, and pickNotes gives it a speaker of its own (was 78, point 768)
@@ -42,7 +42,7 @@ export const TOPIC_OF: Record<NoteKind, ReportTopic> = {
   idle: 'work', patient: 'work', healed: 'work',
   hungry: 'needs', shortage: 'needs', runout: 'needs', cheered: 'needs', sank: 'needs', taste: 'needs', enjoy: 'needs',
   newcomer: 'company', joined: 'company', joinedThrall: 'company', left: 'company', escaped: 'company', loan: 'company', request: 'company', tie: 'company', raised: 'base',
-  built: 'base', stall: 'base', event: 'base', eventOver: 'base', season: 'base', work: 'base', lesson: 'base',
+  built: 'base', stall: 'base', event: 'base', eventOver: 'base', season: 'base', work: 'base', lesson: 'base', trained: 'base',
 };
 const OUTCOME: Record<string, string> = { win: 'won', retreat: 'pulled back from', wipe: 'barely lived through', failed: 'failed' };
 // E-0218 G (the designer: "dont mention "ticket" on dialogues etc."): a find in the player's words; the relic as the Unknowns screen names it
@@ -66,11 +66,17 @@ const loanWhy = (s: GameState, m: Merc): string => {
 const an = (w: string): string => `${/^[aeiou]/i.test(w) ? 'an' : 'a'} ${w}`;
 
 /** a note before its speaker is chosen: one unit (its own week) or the units who may speak of it (the company's news), in hashed order */
-interface Raw { kind: NoteKind; why: string; who: string[]; big?: true; topic?: ReportTopic } // big: D-0629, a big occasion several speak of; topic: D-1180, when not TOPIC_OF its kind
+export interface Raw { kind: NoteKind; why: string; who: string[]; big?: true; topic?: ReportTopic } // big: D-0629, a big occasion several speak of; topic: D-1180, when not TOPIC_OF its kind
 
 /** The week's notes as resolveWeek has them (after the level-ups): `away` the squad, `evs` this week's resolution events. Sets
  *  r.heldMore: the held mercs past the P.ai.heldSpeakers who speak. */
 export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: GameEvent[]): ReportNote[] {
+  const { notes, heldMore } = pickNotes(s, r.week, noteCandidates(s, r, away, evs));
+  r.heldMore = heldMore;
+  return notes;
+}
+/** Every possible note of the week, before the pick (weekNotes): the tests read what a unit could say. */
+export function noteCandidates(s: GameState, r: WeekReport, away: string[], evs: GameEvent[]): Raw[] {
   const key = (x: string): number => hash(`${s.seed}:${r.week}:${x}:note`);
   const order = (ids: string[]): string[] => [...ids].sort((a, b) => key(a) - key(b) || (a < b ? -1 : 1));
   // D-1103 point 1140 (the designer: "(make thralls also able tocomment, eg on end of week)"): the thralls speak too, of their own week
@@ -134,7 +140,13 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
       if (now < was) own(m, 'demoted', 'lost a level: Morale fell too low to hold it'); }
     if (x && x.did !== 'quest') {
       const at = x.at ?? '';
-      own(m, x.did, x.did === 'lesson' ? `took a ${at} lesson` : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? loanWhy(s, m)
+      // D-1103 point 1533 (the designer: "add possible end of week comment: commenting on training pit / training ground results"): the
+      // lesson's result, its skill, XP and level; a level reached or the lesson finished is its own note ('trained', ranked above a lesson)
+      const sx = x.did === 'lesson' ? r.skillXp?.find(k => k.unit === m.id && ((k.why.lesson ?? 0) > 0 || (k.why.pit ?? 0) > 0)) : undefined;
+      const ended = !!sx && !(s.base.lessons ?? []).some(l => l.student === m.id && l.skill === sx.skill);
+      const lb = r.work.find(w => w.unit === m.id && w.note === 'lesson')?.building ?? 'Training Ground'; // x.at is the lesson's skill
+      if (sx && (sx.level > sx.from || ended)) own(m, 'trained', `trained ${sx.skill} at the ${lb}${sx.level > sx.from ? ` and reached level ${sx.level}` : ''}${ended ? ', and the lesson is done' : ''}`);
+      else own(m, x.did, x.did === 'lesson' ? (sx ? `took a ${sx.skill} lesson at the ${lb}, a little closer to level ${sx.level + 1}` : `took a ${at} lesson`) : x.did === 'patient' ? `rested in the ${at || 'sickbed'}` : x.did === 'loan' ? loanWhy(s, m)
         : x.did === 'idle' ? 'had no Job this week' : `worked at the ${at}`);
     }
   }
@@ -194,9 +206,7 @@ export function weekNotes(s: GameState, r: WeekReport, away: string[], evs: Game
     const id = got[0], items = id ? s.base.servedNow![id]! : [];
     if (id && items.length) { const it = items[hash(`${s.seed}:${r.week}:${id}:enjoy`) % items.length]!; raw.push({ kind: 'enjoy', why: `enjoyed the ${it.good} (${needName(it.need)}) this week`, who: [id] }); }
   }
-  const { notes, heldMore } = pickNotes(s, r.week, raw);
-  r.heldMore = heldMore;
-  return notes;
+  return raw;
 }
 
 /** D-1180: the sections in screen order (week/topics.ts TOPICS has their titles); the notes come out in it, so the AI's speakers do too */

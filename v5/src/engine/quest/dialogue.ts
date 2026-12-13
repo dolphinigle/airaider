@@ -318,6 +318,7 @@ const REPORT_LINES: Record<NoteKind, readonly string[]> = {
   demoted: ['I used to be better than this.', "I've lost my edge.", 'I can feel myself slipping.', 'This place is wearing me down.', 'I need a better week than this.'],
   sank: ['I feel low today.', 'Everything feels heavy.', 'Leave me be today.', "I don't feel like talking.", 'Something has to change.'],
   cheered: ['Good week, all round.', 'I feel like singing.', "Life's not so bad.", 'Spirits are high!', 'I could get used to this.'],
+  trained: ['All that practice paid off.', 'I finally got it.', 'Learned it the hard way, but I learned it.', 'My teacher says I can stop now.', 'Better than I was last week.', 'That lesson was worth it.'], // D-1103 point 1533
   lesson: ['I learned something today.', 'My teacher is hard on me.', 'Practice, practice.', "It's starting to make sense.", 'Again tomorrow.'],
   loan: ['Weird, working for strangers.', 'They paid all right.', 'Glad to be back.', 'They worked me hard out there.', 'Good to see home.', // D-1103 point 1438
     'Their food was worse than ours.', 'Nobody there knew my name.', 'I hope the coin was worth it.', 'Rented out like a mule.', 'Their foreman never stopped shouting.', 'A week of somebody else\'s chores.', 'Learned a trick or two over there.'],
