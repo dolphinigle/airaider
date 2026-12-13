@@ -288,16 +288,16 @@
       "source_sha256": "408515b6484f662701a031323187894edd56128cb81e5375aff43cd078891be1"
     },
     {
-      "id": "cold-morning",
-      "title": "Cold Morning",
-      "artist": "Jason Shaw",
+      "id": "quest-peritune-glimmering-woods",
+      "title": "Glimmering Woods",
+      "artist": "PeriTune",
       "license": "CC BY 4.0",
-      "source": "https://audionautix.com/free-music/acoustic",
-      "download": "https://audionautix.com/Music/ColdMorning.mp3",
+      "source": "https://peritune.com/blog/2022/05/25/glimmering_woods/",
+      "download": "https://peritune.com/music/PerituneMaterial_Glimmering_Woods.mp3",
+      "source_sha256": "a53516ffe52719e155c42701e3cc6e8b1f4af2baabb8879af0a3608bade24bc3",
       "seasons": [
         "winter"
-      ],
-      "source_sha256": "7fef315f78a79294be6e2d71fa8135b2d23a1bf5b8f80f5f97debedb72875459"
+      ]
     },
     {
       "id": "pagan-cross",
@@ -6102,7 +6102,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2022/05/25/glimmering_woods/",
         "download": "https://peritune.com/music/PerituneMaterial_Glimmering_Woods.mp3",
-        "source_sha256": "a53516ffe52719e155c42701e3cc6e8b1f4af2baabb8879af0a3608bade24bc3"
+        "source_sha256": "a53516ffe52719e155c42701e3cc6e8b1f4af2baabb8879af0a3608bade24bc3",
+        "seasons": [
+          "winter"
+        ]
       },
       "battle": {
         "id": "quest-peritune-prairie5",
