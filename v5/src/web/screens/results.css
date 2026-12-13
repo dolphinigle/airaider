@@ -427,3 +427,10 @@
 /* D-1103 point 1466: the story's scene, between the moment's small and full sizes */
 .wr-story .msc.small { --sh: 118px; --room: 140px; width: 230px; height: 175px; flex: none; margin: 0; }
 .wr-storyb p { font-size: var(--t-md); }
+/* D-1103 point 1492: the units new this week, at the top of the report */
+.wr-newunits { display: grid; gap: var(--s2); margin: var(--s3) 0; padding: var(--s3); border: 2px solid var(--gold); border-radius: var(--r-md, 10px); background: var(--card); box-shadow: 0 0 0 3px color-mix(in srgb, var(--gold) 25%, transparent); }
+.wr-nutitle { font: 700 var(--t-lg) var(--body); color: var(--gold); }
+.wr-nufaces { display: flex; flex-wrap: wrap; gap: var(--s3); }
+.wr-nu { display: inline-grid; justify-items: center; gap: 4px; }
+.wr-nu small { font: 700 var(--t-sm) var(--body); color: var(--ok); }
+.wr-nu small.th { color: var(--terror, var(--bad)); }

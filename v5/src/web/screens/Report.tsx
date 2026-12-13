@@ -46,6 +46,24 @@ const mean = (xs: number[]): number => (xs.length ? xs.reduce((a, b) => a + b, 0
 const positive = (o: Record<string, number>) => Object.entries(o).filter(([, n]) => n > EPS);
 
 /** What a Job that makes no goods did, as an icon chip with the line in its tip (the text UI's report says the same). */
+/** D-1103 point 1492 (the designer: "end of week OR new week (pls pick one that makes more sense) should clearly indicate new
+ *  thralls/mercs"): the week's report, where the week's changes are read, opens with every unit that joined this week (hired, kept,
+ *  made a thrall or won over: its `joined` is this week), its face, name and what it is now. */
+function NewUnits({ s }: { s: GameState }) {
+  const r = s.report!, isNew = (m: Merc): boolean => m.joined === r.week && !(r.week === 1 && !m.origin); // the starting company (no origin, week 1) is not news
+  const mercs = s.roster.mercs.filter(isNew), thralls = s.roster.thralls.filter(isNew);
+  if (!mercs.length && !thralls.length) return null;
+  const one = (m: Merc) => <span key={m.id} className="wr-nu" data-testid="new-unit" data-kind={m.thrall ? 'thrall' : 'merc'}>
+    <PortraitCard m={m} size="sm" stars tip={[m.name, m.thrall ? 'a new thrall this week' : 'a new merc this week']} />
+    <small className={m.thrall ? 'th' : ''}>{m.thrall ? '⛓ New thrall' : '🧑 New merc'}</small></span>;
+  return (
+    <div className="wr-newunits" data-testid="new-units">
+      <b className="wr-nutitle">✨ New this week: {[mercs.length ? `${mercs.length} merc${mercs.length > 1 ? 's' : ''}` : '', thralls.length ? `${thralls.length} thrall${thralls.length > 1 ? 's' : ''}` : ''].filter(Boolean).join(' and ')}</b>
+      <span className="wr-nufaces">{mercs.map(one)}{thralls.map(one)}</span>
+    </div>
+  );
+}
+
 function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; text?: string; tone?: Tone; tip: string[] } | null {
   if (w.note === 'patient') return { key: 'patient', icon: '🛌', tip: ['Patients', 'resting in the Infirmary (healing)'] };
   if (w.note === 'lesson') return { key: `lesson-${w.skill}`, icon: w.skill ? <SkillIcon skill={w.skill} /> : '🎓', tip: ['Lesson', `learns ${w.skill}`] }; // D-0405
@@ -714,6 +732,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
           {thrallRows.length > 0 && <Tile testid="tile-terror" icon="⛓" tone="terror" n={<MoraleArrow now={terrorNow - terrorD} after={terrorNow} />} tipLines={['Terror', 'the thralls\' mean']} />}
         </div>
       </div>
+      <NewUnits s={s} />
       <MarketNews s={s} />
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
       <InnResult s={s} />
