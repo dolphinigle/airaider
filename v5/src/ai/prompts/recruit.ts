@@ -86,7 +86,7 @@ export function recruitPrompt(r: RecruitReq, skip?: string): AiPrompt {
       ...Object.entries(r.quarters.pools).map(([t, pool]) => `- ${quartersKey(t)}: ${list(pool)}`),
       // D-1103 point 1041 (the designer: "give them flavor texts by ai. for example, say a merc wants iron tools for T3. can write as iron tools (carvers for hobby)")
       'quartersUse: under the same list names, for each good picked in quarters, why they want it or what they do with it, without naming the good: two to six plain words, as "for a woodcarving hobby" or "to remember a lost sister".'] : []),
-    // D-1103 point 1476 (the designer: "also double bio possible size pls"): the bio's room doubled, 140 to 280 characters
+    // D-1103 point 1477 (the designer: "also double bio possible size pls"): the bio's room doubled, 140 to 280 characters
     ...(held ? ['The bio fits in two hundred eighty characters.', ...(r.bioLike ? [`Another captive's bio, for its shape only (write this one's own, in new words): ${r.bioLike}`] : [])]
       : ['The bio fits in two hundred eighty characters, the speech in a hundred forty. Examples from other characters:', 'Bio: A border guide who led caravans and smugglers through the marshes for a price.',
         ...cards.map(g => `Card line (${g.persona}): ${g.card}`)]),

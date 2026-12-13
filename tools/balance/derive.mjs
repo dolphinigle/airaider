@@ -1675,10 +1675,13 @@ function deriveOnce(C) {
   // against a quester-week's (the weekly quest's expected surplus / its squad), the squad column's "about the same per WP" (captives.md)
   // round 3 (the audit): one lesson's weeks are the engine's lessonWeeksAt (P.training.lessonWeeks: 1 + 0.05 a level below Lv 11, 3 + 0.1 a
   // level from it), XP(L) = round(w(L) x xpPerWp x (WP(L) - WP(1))) as skillXpTo; the ask's weeks askWeeks (back to back below Lv 11)
+  // D-1264: a request's multiplier on its ask's work: the quest's of its difficulty (P.quest.mult) x (1 - the risk at its level's tier, P.broker.risk)
+  const reqMult = (d, L) => (C.P.quest.mult[d] ?? 1) * (1 - ((C.P.broker?.risk ?? [])[T.TIER_START.filter(x => L >= x).length - 1] ?? 0));
   const LW = C.P.training.lessonWeeks, wAt = L => (L < LW.at ? LW.low + LW.lowPerLevel * (L - 1) : LW.high + LW.highPerLevel * (L - LW.at)), xpPer = C.P.training.xpPerWp ?? 10;
-  lo.requests = [6, 11, 16, 21].map(L => { const w = wAt(L), xp = Math.round(w * xpPer * (P(L) - P(1))), askWp = (2 * xp) / xpPer, m = (C.P.broker?.mult ?? {}).easy ?? 1.75, r = row(L);
+  lo.requests = [6, 11, 16, 21].map(L => { const w = wAt(L), xp = Math.round(w * xpPer * (P(L) - P(1))), askWp = (2 * xp) / xpPer, m = reqMult('easy', L), r = row(L);
     // the Pit's Trainers: its second place opens at T3 (the ledger's "slot 2 at T3"; the engine's askWeeks), so one at Lv 11 (D-1103 point 1271)
-    const two = L >= T.TIER_START[2], budget = askWp * m * (1 + r.eff), weeks = two ? w : 2 * w, trainers = two ? 2 : 1, bonus = budget - askWp;
+    const two = L >= T.TIER_START[2], budget = askWp * m, // D-1264: the XP table holds the row's Effectiveness; the Hall on schedule adds none
+      weeks = two ? w : 2 * w, trainers = two ? 2 : 1, bonus = budget - askWp;
     return { L, xp, askWp, budget, gold: budget * T.WP_TO_GOLD, weeks, trainers, perTrainerWeek: bonus / (weeks * trainers), perQuester: r.wq.expected / r.squad }; });
   // the Inn's and the Captive Market's ticket IR (D-1099 points 13 to 15): IR = k x the staff's base WP x the whole Effectiveness (D-1101
   // point 6); k so a one-worker building at the Lv 21 row (base WP BASE(21), its whole Effectiveness with its toggles on) gives INN_IR_TOP
@@ -1706,7 +1709,6 @@ function deriveOnce(C) {
     const xpTo = l => (l <= 1 ? 0 : Math.round(wAt(l) * xpPer * (P(l) - P(1)))), second = C.P.broker?.secondSkill ?? 2 / 3;
     const askWp = (a, d) => { const two = Math.max(1, Math.round(second * a)); return (2 * xpTo(a) + (d !== 'easy' ? xpTo(two) : 0) + (d === 'nightmare' ? xpTo(a) : 0)) / xpPer; };
     const mE = L => 1 + EFF(L); // D-1103 point 1069: the Captive Market has no toggles (its whole Effectiveness, as the Inn's above)
-    const M0 = C.P.broker?.mult ?? { easy: 1.75, medium: 2, hard: 3, nightmare: 4 };
     lo.route = [2, 3, 4].map(t => {
       const L = T.TIER_MID[t - 1], r = row(L), d = ['medium', 'hard', 'nightmare'][t - 2], n = t >= 3 ? 2 : 1, pit = n * r.p;
       const ir = lo.ticketIrPerWp * BASE(L) * mE(L), odds = tierOdds(C.P.loot.base.map(x => x / 100), 12, ir), byStar = new Map();
@@ -1714,12 +1716,13 @@ function deriveOnce(C) {
       let room = 1, W = 0, used = 0; const taken = [];
       for (const [st, q] of [...byStar.entries()].sort((a, b) => b[0] - a[0])) { const a = Math.min(capOf(st), L), wp = askWp(a, d), lessons = { easy: 2, medium: 3, hard: 3, nightmare: 4 }[d], wk = Math.max(Math.ceil(lessons / n), wp / pit), k = Math.min(q, room / wk);
         if (k <= 0) continue; room -= k * wk; W += k * wp; used += k; taken.push({ star: st, a, q: r3(q), per: r3(k), wp: r1(wp) }); }
-      const target = T.ROUTE_SHARE * r.wq.expected, E = r.eff, mult = (target + r.p + W) / ((1 + E) * W);
-      const at = m => (m * (1 + E) - 1) * W - r.p;
-      return { t, L, d, trainers: n, ir: r2(ir), W: r2(W), captives: r3(used), pitUsed: r3(1 - room), quest: r1(r.wq.expected), target: r1(target), mult: Math.round(mult * 100) / 100, was: M0[d], atWas: r1(at(M0[d])), taken }; });
+      const target = T.ROUTE_SHARE * r.wq.expected, E = r.eff, mult = (target + r.p + W) / W;
+      const at = m => (m - 1) * W - r.p; // D-1264: the work W (its WP at the row's Merc WP) x the request's multiplier, the Hall on schedule
+      const now = reqMult(d, L); // D-1264: the pay as built (D-1173's solved mult kept as the reading it gave)
+      return { t, L, d, trainers: n, ir: r2(ir), W: r2(W), captives: r3(used), pitUsed: r3(1 - room), quest: r1(r.wq.expected), target: r1(target), mult: Math.round(mult * 100) / 100, now: Math.round(now * 100) / 100, atNow: r1(at(now)), share: r2(at(now) / r.wq.expected), taken }; });
     // the designer's multipliers stay (their ratios are the difficulties' order); the route's factor scales every request's budget, read on
     // the Hall's hardest open difficulty (Medium, Hard, Nightmare Requests: the tiers' tops), so a harder request always pays more
-    lo.routeScale = lo.route.map(x => Math.round((x.mult / x.was) * 100) / 100); }
+    }
   // D-1100 (the designer, verbatim: "the quest reward (and likely every other reward, eg reqeuest reward) should all be: "70% is gold, then 30%
   // is GIVEN to the loot engine" for easy, 60 50 40 for other difficulties"; "loot engine is correct that it should put ALL of its budget to
   // use. the FAULT is in the quest"): the card's gold part is COIN_SHARE itself, the designer's; the pull's own gold comes on top

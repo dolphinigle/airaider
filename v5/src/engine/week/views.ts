@@ -16,7 +16,7 @@ import { uniqueBonus } from '../base/bonus';
 import { buildingTicketOdds, ticketIrs, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
-import { askedLevel, payRule } from '../contracts';
+import { askTop, hallPay, payRule } from '../contracts';
 import { arsenalE, unlockedItems } from '../quest/items';
 import { needFree } from '../events/read';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
@@ -801,9 +801,9 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name === "Broker's Hall") return [ // D-1094 point 25
-    "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the asked training x the request's multiplier, at the asked level's pay, half in gold, half in loot.",
+    "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the training it asks, paid as if your Trainer had quested those weeks at the request's difficulty, less the quest's risk; half in gold, half in loot.", // D-1264
     // D-1103 point 1014: rowPay, no toggles
-    `Set the asked level on the requests screen (up to your best merc's level). Its Effectiveness +${pc0(buildingEff(s, name))} against the +${pc0(stepTarget(askedLevel(s)))} its tier steps should give at Lv ${askedLevel(s)}: ×${(rowPay(askedLevel(s), buildingEff(s, name)) / rowPay(askedLevel(s), stepTarget(askedLevel(s)))).toFixed(2)} on every new request.`,
+    `Requests ask up to Lv ${askTop(s)}, your Prestige tier's top. Its Effectiveness +${pc0(buildingEff(s, name))} against the +${pc0(stepTarget(askTop(s)))} its tier steps should give at Lv ${askTop(s)}: ×${hallPay(askTop(s), buildingEff(s, name)).toFixed(2)} on every new request.`,
   ];
   if (name === 'War Room') {
     return [ // D-1019

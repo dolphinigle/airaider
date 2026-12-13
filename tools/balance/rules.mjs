@@ -211,8 +211,9 @@ export function checkRules(D, C, ops) {
   { const bt = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1])); for (const b of D.buys) if (bt[b.building] && b.tier < bt[b.building]) bad('R52', `${b.building}'s ${b.what} counted at T${b.tier}`, 'derive.mjs buys'); }
   // R53: the office's offers from the peg
   D.office.forEach(o => { if (!near(o.S, o.side / T.OFFERS[o.tier - 1])) bad('R53', `T${o.tier}: an offer's S is not the side incomes / the offers`, 'derive.mjs office'); });
-  // R54: captive requests' multipliers
-  if (!eqJ(C.P.broker?.mult, { easy: 1.75, medium: 2, hard: 3, nightmare: 4 })) bad('R54', 'the Broker\'s Hall multipliers moved', 'P.broker.mult');
+  // R54 (D-1263, D-1264): a captive request pays its ask's work at the quest's multiplier less the quest's risk at its tier (5 / 20 / 30 / 30%)
+  if (!eqJ(C.P.broker?.risk, [0.05, 0.2, 0.3, 0.3])) bad('R54', `the Broker's Hall risk ${JSON.stringify(C.P.broker?.risk)}, D-1263's 5 / 20 / 30 / 30%`, 'P.broker.risk');
+  if (C.P.broker?.mult || C.P.broker?.scale) bad('R54', 'the Broker\'s Hall has its own multipliers again (D-1264: the quest\'s)', 'P.broker');
   // R56: the flat gold share
   if (!eqJ(W('loot.questGold'), T.COIN_SHARE) || !eqJ(T.COIN_SHARE, { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 })) bad('R56', 'questGold is not 70 / 60 / 50 / 40%', 'COIN_SHARE');
   if (!eqJ(C.P.loot.goldChance, { easy: 0.5, medium: 0.4, hard: 0.25, nightmare: 0.1 })) bad('R56', `the Gold chance ${JSON.stringify(C.P.loot.goldChance)}, the designer's 50 / 40 / 25 / 10%`, 'P.loot.goldChance');

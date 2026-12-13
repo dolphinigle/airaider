@@ -228,7 +228,7 @@ describe('D-0428: the text UI', () => {
     b.skills.Cooking = { star: 2, level: 1, xp: 0 };
     for (const c of others) delete c.skills.Cooking;
     const r: CaptiveRequest = { id: 'br952', kind: 'captive', status: 'open', difficulty: 'easy', level: 3, asks: [{ skill: 'Cooking', level: 3 }], trait: null, askXp: 2 * skillXpTo(3), budget: 40, weeks: 2, until: s.week + 3, pay: { gold: 20, drops: [] }, client: 'a spice merchant', text: 'a spice merchant wants a cook.' };
-    s.broker = { level: 3, requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+    s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
     s.roster.met.push(newMerc(s, { captive: true, dropLevel: 3 }));
     s = on(s, 'pens');
     const text = renderScreen(s, choices(s));

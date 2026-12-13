@@ -123,7 +123,7 @@ describe('D-1244: every captive request asks Obedience at its level ("just make 
     s.base.buildings[BROKER] = makeBuilding(BROKER);
     c.skills.Cooking = { star: 3, level: 3, xp: 0 };
     const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', difficulty: 'easy', level: 3, asks: [{ skill: 'Cooking', level: 3 }], trait: null, askXp: 2 * skillXpTo(3), budget: 40, weeks: 2, until: s.week + 3, pay: { gold: 20, drops: [] }, client: 'a cook', text: '' };
-    s.broker = { level: 3, requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+    s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
     expect(requestShort(r, c)).toEqual(['Obedience 1 → 3']);
     expect(requestMatches(s, r)).toEqual([]);
     expect(requestNear(s, r).map(x => x.id)).toEqual([c.id]);

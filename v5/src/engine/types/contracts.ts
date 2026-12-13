@@ -59,7 +59,6 @@ export type ContractsCommand =
   // the Broker's Hall (contracts/broker.ts)
   | { t: 'brokerFill'; request: string; unit: string }           // sell a captive from the pens to a request
   | { t: 'brokerReroll'; request: string }                       // pay P.broker.reroll gold: a new request comes next week
-  | { t: 'brokerLevel'; level: number }                          // the asked-level slider (new requests ask and pay at this row)
   | { t: 'brokerLean'; kind: string };                           // reward targeting (tier 2): tick or untick a loot row its requests lean to
 
 export type ContractsEvent = { t: 'contract'; offer: string; kind: OfferKind | 'captive' | 'relic'; gold: number; unit?: string; text: string }; // captive: a Broker's Hall sale, relic: a faction's (D-1137); unit: the captive sold (D-1121)
@@ -81,11 +80,11 @@ export interface CaptiveRequest {
   kind: 'captive';
   status: 'open' | 'done' | 'rerolled';
   difficulty: RequestDifficulty;
-  level: number;           // the slider's row L it asks and pays at (D-1096 point 53)
+  level: number;           // the rolled asked level L it asks and pays at (D-1096 point 53, D-1264)
   asks: BrokerAsk[];       // easy one skill at L; medium + a second at about 2/3 L; nightmare + a third (L, L, 2/3 L)
   trait: { kind: string; value: string } | null; // hard and nightmare: one trait (D-1094 point 28)
   askXp: number;           // the ask's training XP: Obedience to L and each asked skill from Lv 1, 1 gold an XP
-  budget: number;          // gold: askXp x P.broker.mult[difficulty] x (1 + the Hall's Effectiveness), when dealt
+  budget: number;          // gold: askXp x P.quest.mult[difficulty] x (1 - the risk at L) x rowPay (D-1264), when dealt
   weeks: number;           // the training weeks at its row (two lessons back to back below Lv 11, side by side from Lv 11)
   until: number;           // the last week it stands
   pay: { gold: number; drops: Drop[] }; // the budget: its gold share in gold, the rest a loot pull (stamped, D-1100)
@@ -96,7 +95,6 @@ export interface CaptiveRequest {
 }
 export type BrokerRequest = CaptiveRequest;
 export interface BrokerState {
-  level: number;           // the slider's asked level (P.broker.minLevel up to the highest merc level)
   requests: BrokerRequest[]; // the board, in place order; a request stands until filled, rerolled (gone next week) or out of weeks
   lean: string[];          // reward targeting: the loot rows its requests lean to (tier 2, as the War Room's)
   taken: { captive: number; gold: number }; // this week's sales, for the history line

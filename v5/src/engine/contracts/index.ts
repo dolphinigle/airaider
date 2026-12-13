@@ -375,7 +375,7 @@ const take = (s: GameState, kind: Offer['kind'], gold: number): void => { s.cont
 
 /** Apply a ContractsCommand (already checked against choices()). */
 export function applyContractsCommand(s: GameState, cmd: ContractsCommand, ev: GameEvent[]): void {
-  if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLevel' || cmd.t === 'brokerLean') return applyBrokerCommand(s, cmd, ev);
+  if (cmd.t === 'brokerFill' || cmd.t === 'brokerReroll' || cmd.t === 'brokerLean') return applyBrokerCommand(s, cmd, ev);
   const o = offerById(s, cmd.offer);
   if (!o) return err(ev, 'No such offer.');
   if (cmd.t === 'declineOffer') { // D-1103 point 1120: a reroll, the Broker's price

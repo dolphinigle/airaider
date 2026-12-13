@@ -27,7 +27,7 @@ function base(): { s: GameState; cap: string } {
   c.skills.Cooking = { ...c.skills.Cooking!, level: 11, xp: 0 }; c.obedience = { ...c.obedience!, level: 11 };
   s.roster.pens.push(c);
   const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', difficulty: 'easy', level: 11, asks: [{ skill: 'Cooking', level: 11 }], trait: null, askXp: 480, budget: 840, weeks: 3, until: 15, pay: { gold: 420, drops: [] }, client: 'a guild factor', text: 'x' };
-  s.broker = { level: 11, requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+  s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
   s.screen = { name: 'board' };
   return { s, cap: c.id };
 }

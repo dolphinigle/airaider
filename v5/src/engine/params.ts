@@ -77,17 +77,21 @@ export const P = {
   },
 
   // ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; captives.md section 4)
-  // A copy of the War Room's board (quest/board.ts): its requests stand for weeks, a reroll costs gold, the asked level follows the player's
-  // slider (up to the highest merc level). Each request asks and pays at the slider's key-table row (D-1096 point 53)
+  // A copy of the War Room's board (quest/board.ts): its requests stand for weeks and a reroll costs gold. D-1263, D-1264: each request rolls
+  // its asked level L (mostly from half the Prestige tier's top to the top), and pays the training work it asks (its XP, 1 gold an XP, the
+  // Trainer's WP) as if the Trainer had quested those weeks at the request's difficulty, less the quest's risk
   broker: {
-    mult: { easy: 1.75, medium: 2, hard: 3, nightmare: 4 } as Record<string, number>, // D-1094 point 31: the request multipliers (easy and medium mirror the quests', hard and nightmare higher)
-    // D-1173 (D-1103 points 685-686): every request's budget x this, read on the Hall's hardest open difficulty (Medium / Hard / Nightmare
-    // Requests, the tiers' tops), so the captive route earns ROUTE_SHARE of the weekly quest's surplus (the paper's walk, balance.md "loot")
-    scale: [1.71, 0.6, 0.38] as number[], // balance-numbers.md "loot": D-1173, the captive route's factor on every request (by the Hall's hardest open difficulty, T2 / T3 / T4): the route earns ROUTE_SHARE of the weekly quest's surplus (derive.mjs lo.route); was [1.72, 0.61, 0.39]
+    // D-1264 (the designer: "the asked levels should be random, mostly from half to max. below half is possible but rare"): the share of
+    // requests asked below half the Prestige tier's top level (Claude's 15%); the rest draw evenly from half to the top
+    lowShare: 0.15,
+    // D-1263 point 2 (the designer: "as if the trainer is on quest but with a penalty since this is "safe" where quests are risky"): the
+    // quest's risk at the asked level's tier T1-T4, the share of the tier's quests a squad loses (balance.md R42 / R88's winnable share);
+    // a request pays its work x P.quest.mult[its difficulty] x (1 - this) x rowPay
+    risk: [0.05, 0.2, 0.3, 0.3] as number[],
     secondSkill: 2 / 3,      // Claude's (D-1094 point 28, the designer's "ok that sounds good"): medium's second skill, and nightmare's third, at about 2/3 L (rounded, at least Lv 1)
     leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
     reroll: 10, // balance-numbers.md "loot": a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)
-    minLevel: 2,             // Claude's: the slider's lowest asked level (Lv 1 asks nothing: every skill starts there)
+    minLevel: 2,             // Claude's: the lowest asked level (Lv 1 asks nothing: every skill starts there)
   },
 
   // ------------------------------------------------------------ relics: value and qualities (D-1096, D-1178; design/relics.md)
@@ -1353,7 +1357,7 @@ innRows: [
     // just the other character doing actions, etc. and can be longer, eg longer replies, or some narration"): each reply's shape is dealt by
     // hash, in these weights (Claude's): plain words, a longer answer, a deed alone, a deed then words, a short narrated moment then words
     chatShapes: { say: 35, long: 15, act: 15, actSay: 15, scene: 20 } as Record<string, number>,
-    bioChars: 280,           // D-1103 point 1476 (the designer: "also double bio possible size pls"): an AI-written bio's cap; was 140, as the speech's
+    bioChars: 280,           // D-1103 point 1477 (the designer: "also double bio possible size pls"): an AI-written bio's cap; was 140, as the speech's
     chatReplyChars: 1200,    // the reply's cap (a long answer or a narrated moment runs to about six sentences)
     dialogueWords: 10,       // D-0358, D-0548: short utterances; the prompts ask three to eight words, ten keeps a near miss
     dialogueChars: 60,       // D-0548

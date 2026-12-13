@@ -8,7 +8,7 @@
 
 import { createContext, useContext, useState, type ReactNode } from 'react';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
-import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, questWar, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
+import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, questWar, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, askRisk, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
 import { raceWord } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import { r1 } from '../look';
@@ -199,7 +199,7 @@ function RequestTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { r: BrokerR
     left={{ n: weeks, tip: ['Weeks left', `${weeks}, through week ${r.until}`] }} reroll={reroll ? { c: reroll, icon: '↻' } : undefined}
     want={<><Obedience level={r.level} />{r.asks.map(a => <Chip key={a.skill} size="sm" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
       {r.trait && <Trait kind={r.trait.kind} value={r.trait.value} of={r.trait.kind} />}</>}
-    pay={<Pay gold={r.pay.gold} drops={r.pay.drops} lines={['Pays on the sale', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${Math.round(requestMult(s, r.difficulty) * 100) / 100})`]}
+    pay={<Pay gold={r.pay.gold} drops={r.pay.drops} lines={['Pays on the sale', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold, its training paid as a ${r.difficulty} quest's (x${Math.round(requestMult(r.difficulty, r.level) * 100) / 100}, less its ${Math.round(askRisk(r.level) * 100)}% risk)`]}
       worth="the captive's worth over the ask, in gold, when it is sold" />}
     fill={fill.length
       ? <span className="fq-faces">{fill.map(({ m, c }) => { const p = requestPay(r, m); return <PortraitCard key={m.id} m={m} size="xs" name={false} c={c} send={send} testid="fetch-sell"

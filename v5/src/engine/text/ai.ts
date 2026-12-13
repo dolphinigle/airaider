@@ -568,7 +568,7 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       // D-0785: the voice set: the one of its taken archetypes that leads how it talks (a taken list that failed its check: any of the six)
       f('voice', pickOne(out.voice, pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1) ?? req.archetypes.map(a => a.name)));
       f('persona', line(out.persona, P.ai.personaChars, { min: 4 })?.replace(/\.$/, '') ?? null);
-      f('bio', line(out.bio, P.ai.bioChars, { min: 8 })); // D-1103 point 1476: was 140
+      f('bio', line(out.bio, P.ai.bioChars, { min: 8 })); // D-1103 point 1477: was 140
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
         // D-0548: keep each valid example (deduped); one is enough, none rejects the field

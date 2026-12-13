@@ -2,9 +2,9 @@
 // two Trainers on one trainee, the captive price, the Broker's Hall's requests, and the Inn's and the Captive Market's tickets by rarity.
 import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
-import { rowPay } from '../src/engine/params';
+import { rowPay, stepTarget } from '../src/engine/params';
 import { buildingEff, buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
-import { BROKER, askLevels, askWeeks, askXpOf, askedLevel, brokerDiffs, dealBroker, lowerLevel, requestBudget, requestMatches, requestPay, sliderTop } from '../src/engine/contracts';
+import { BROKER, askLevels, askWeeks, askXpOf, askHalf, askRisk, askTop, hallPay, brokerDiffs, dealBroker, lowerLevel, requestBudget, requestMatches, requestMult, requestPay, rollAskedLevel } from '../src/engine/contracts';
 import { OBEDIENCE, PIT, buildingTicketOdds, ticketIr, captivePrice, gainSkillXp, marketSale, meanTicketStar, newMerc, skillXpNeed, skillXpTo, unitStar, weeklyXp } from '../src/engine/roster';
 import { clone, idNum } from '../src/engine/util';
 import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/engine/types';
@@ -95,36 +95,52 @@ describe('the captive price (D-1094 points 11, 13, 32 (4))', () => {
   });
 });
 
-/** A base with the Broker's Hall, the pens, a merc at Lv `top` and the slider at `level`. */
-function hall(top = 11, level = 11, seed = 5): GameState {
+/** A base with the Broker's Hall, the pens and a merc at Lv `top`. */
+function hall(top = 11, seed = 5): GameState {
   const { s } = pitBase(seed);
   s.base.buildings[BROKER] = makeBuilding(BROKER);
   const m = s.roster.mercs[2]!; m.skills.Nature = { ...m.skills.Nature!, level: top }; m.level = top;
-  s.broker = { level, requests: [], lean: [], taken: { captive: 0, gold: 0 } };
+  s.broker = { requests: [], lean: [], taken: { captive: 0, gold: 0 } };
   s.week = 10;
   return s;
 }
 
 describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', () => {
-  it('starts with two easy requests at the slider\'s level, priced and timed by the ask', () => {
+  it('starts with two easy requests at rolled levels, priced on the ask\'s training work as a quest of its difficulty less the risk (D-1264)', () => {
     const s = hall();
     expect(brokerDiffs(s)).toEqual(['easy', 'easy']);
-    expect(sliderTop(s)).toBe(11);
-    expect(askedLevel(s)).toBe(11);
+    expect(askTop(s)).toBe(P.quest.tierStart[1]! - 1); // no rung paid: T1, its top Lv 6
     dealBroker(s, []);
     const rs = s.broker!.requests as CaptiveRequest[];
-    expect(rs.map(r => [r.difficulty, r.level, r.asks.length])).toEqual([['easy', 11, 1], ['easy', 11, 1]]);
+    expect(rs.map(r => [r.difficulty, r.asks.length])).toEqual([['easy', 1], ['easy', 1]]);
     for (const r of rs) {
-      expect(r.asks[0]!.level).toBe(11);
+      expect(r.level).toBeGreaterThanOrEqual(P.broker.minLevel);
+      expect(r.level).toBeLessThanOrEqual(askTop(s));
+      expect(r.asks[0]!.level).toBe(r.level);
       expect(r.asks[0]!.skill).not.toBe('Intimidation');
-      expect(r.askXp).toBe(480); // Obedience to 11 and the skill to 11: 240 + 240
-      expect(r.budget).toBe(Math.round(480 * 1.75 * P.broker.scale[0]! * rowPay(11, buildingEff(s, BROKER)))); // D-1173: the route's factor (no Hard Requests yet: T2's); D-1103 point 1014: rowPay at the asked level
-      expect(r.weeks).toBeCloseTo(6); // w(11) = 3 a lesson, back to back: the Pit's second Trainer opens at T3 (Lv 12; D-1103 point 1271)
-      expect(Math.abs(r.until - (s.week + Math.ceil(6 * 1.75) - 1))).toBeLessThanOrEqual(1); // D-1103 point 1172: ±1 week
+      expect(r.askXp).toBe(askXpOf(r.level, [r.level])); // Obedience to L and the skill to L
+      expect(r.budget).toBe(Math.round(r.askXp * P.quest.mult.easy! * (1 - P.broker.risk[0]!) * hallPay(r.level, buildingEff(s, BROKER))));
+      expect(Math.abs(r.until - (s.week + Math.ceil(r.weeks * P.broker.leeway) - 1))).toBeLessThanOrEqual(1); // D-1103 point 1172: ±1 week
       expect(r.pay.gold + r.pay.drops.reduce((a, d) => a + d.value, 0)).toBeGreaterThan(0);
     }
-    expect(requestBudget({ ...s, base: { ...s.base, wp: {} } } as GameState, 'easy', 480)).toBeGreaterThanOrEqual(Math.round(840 * P.broker.scale[0]!)); // 840 at no Effectiveness, x the route's factor (D-1173)
-    expect(Math.round(askXpOf(11, askLevels('easy', 11)) * P.broker.mult.easy!)).toBe(840);
+    // harder pays more per XP of work (the quest multipliers' order), and the risk rises by tier
+    expect(requestMult('nightmare', 11)).toBeGreaterThan(requestMult('hard', 11));
+    expect(requestMult('hard', 11)).toBeGreaterThan(requestMult('medium', 11));
+    expect(requestMult('medium', 11)).toBeGreaterThan(requestMult('easy', 11));
+    expect(askRisk(3)).toBe(P.broker.risk[0]); expect(askRisk(11)).toBe(P.broker.risk[1]); expect(askRisk(21)).toBe(P.broker.risk[3]);
+    expect(requestBudget(s, 'medium', 480, 11)).toBe(Math.round(480 * P.quest.mult.medium! * (1 - P.broker.risk[1]!) * hallPay(11, buildingEff(s, BROKER))));
+    expect(hallPay(11, stepTarget(11))).toBeCloseTo(1); // on schedule the Hall adds nothing: the XP table holds the row's Effectiveness
+  });
+
+  it('rolls the asked level mostly from half the Prestige tier\'s top to the top, below half now and then (D-1264)', () => {
+    const s = hall();
+    const top = askTop(s), half = askHalf(s), n = 4000, seen = new Map<number, number>();
+    for (let i = 0; i < n; i++) { const L = rollAskedLevel(s); seen.set(L, (seen.get(L) ?? 0) + 1); }
+    expect(Math.min(...seen.keys())).toBe(P.broker.minLevel);
+    expect(Math.max(...seen.keys())).toBe(top);
+    const low = [...seen].filter(([L]) => L < half).reduce((a, [, k]) => a + k, 0) / n;
+    expect(low).toBeGreaterThan(P.broker.lowShare - 0.03);
+    expect(low).toBeLessThan(P.broker.lowShare + 0.03);
   });
 
   it('the difficulties stack (medium + 2/3 L, nightmare L, L, 2/3 L) and weeks are their lessons\' (one Trainer below T3: the second place opens at Lv 12, D-1103 point 1271)', () => {
@@ -158,7 +174,7 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
     expect(p.total).toBeGreaterThan(2 * marketSale(c)); // the request pays well above the Market's half
   });
 
-  it('a reroll costs 10 gold and a new request takes its place next week; the slider sets the next requests\' level', () => {
+  it('a reroll costs 10 gold and a new request takes its place next week; no asked-level slider (D-1264)', () => {
     let s: GameState = { ...hall(), screen: { name: 'contracts', from: 'base' } };
     s.gold = 100;
     dealBroker(s, []);
@@ -166,16 +182,12 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
     s = play(s, choices(s).find(x => x.id === 'hr1')!);
     expect(s.gold).toBe(100 - P.broker.reroll);
     expect(s.broker!.requests[0]!.status).toBe('rerolled');
-    const levels = choices(s).filter(x => x.cmd.t === 'brokerLevel').map(x => (x.cmd as { level: number }).level);
-    expect(levels).toEqual([2, 3, 4, 5, 6, 7, 8, 9, 10]); // P.broker.minLevel to the best merc's Lv 11, the current one left out
-    s = play(s, choices(s).find(x => x.id === 'hl5')!);
-    expect(s.broker!.level).toBe(5);
+    expect(choices(s).some(x => x.id.startsWith('hl'))).toBe(false);
     s.week++;
     dealBroker(s, []);
     const rs = s.broker!.requests;
     expect(rs).toHaveLength(2);
     expect(rs.some(r => r.id === first.id)).toBe(false);
-    expect(rs.filter(r => r.level === 5)).toHaveLength(1); // the new one at the slider's level; the other stands as dealt
   });
 });
 

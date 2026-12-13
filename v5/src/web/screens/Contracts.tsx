@@ -8,7 +8,7 @@
 // sells) or could train toward it, ↻ rerolls. Every number is the engine's (the stamped terms, officePay, loanCandidates, requestMatches,
 // requestNear, requestPay, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askedLevel, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, sliderTop, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
+import { OFFICE, BROKER, P, askRisk, askTop, askHalf, baseLevel, boardSize, brokerTargeting, closedReason, officeLines, loanCandidates, officePay, payRule, requestMatches, requestMult, requestNear, requestPay, requestShort, requestWeeksLeft, openRequests, traitGlyph, dropLabel, dropWords, brokerEff, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, r1 } from '../look';
@@ -144,7 +144,7 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
   const reroll = cs.find(c => c.id === `hr${n}`), weeks = requestWeeksLeft(s, r);
   const want = <><ObedienceAsk level={r.level} />{r.asks.map(a => <Chip key={a.skill} size="md" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
     {r.trait && <span className="ct-tic" {...tip([r.trait.kind === 'race' ? raceWord(r.trait.value) : r.trait.value, r.trait.kind])}><TraitArt kind={r.trait.kind} name={r.trait.value} /></span>}</>;
-  const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold (x${Math.round(requestMult(s, r.difficulty) * 100) / 100})`])}
+  const get = <>{gold(r.pay.gold, ['Pays', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold, its training paid as a ${r.difficulty} quest's (x${Math.round(requestMult(r.difficulty, r.level) * 100) / 100}, less its ${Math.round(askRisk(r.level) * 100)}% risk)`])}
     {r.pay.drops.map((d, i) => <Chip key={i} size="sm" icon={d.kind === 'goods' ? <GoodIcon good={d.good} /> : d.kind === 'box' ? '🎁' : d.kind === 'item' ? '🧪' : '🎴'} text={dropWords(d)} tip={['Loot', dropLabel(d)]} />)}
     <Chip size="sm" icon="➕" text="its worth" tip={["And the captive's worth", 'over the ask, in gold, when it is sold']} />
     <Pips n={Math.min(weeks, 12)} max={Math.min(12, Math.max(weeks, Math.ceil(r.weeks * P.broker.leeway)))} icon="⏳" tip={['Weeks left', `${weeks}, through week ${r.until}`]} /></>;
@@ -167,21 +167,15 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
   );
 }
 
-/** The Broker's Hall's part: the asked-level slider and its key number, the Effectiveness, the loot leans, the request cards. */
+/** The Broker's Hall's part: the asked levels' range (D-1264: rolled per request), the Effectiveness, the loot leans, the request cards. */
 function BrokerHall({ s, cs, send }: Cs) {
-  const at = askedLevel(s), top = sliderTop(s), min = P.broker.minLevel, eff = brokerEff(s), leans = cs.filter(c => c.cmd.t === 'brokerLean');
-  const easy = (l: number): number | undefined => (cs.find(c => c.id === `hl${l}`)?.preview as { budget?: number } | undefined)?.budget;
+  const top = askTop(s), half = askHalf(s), min = P.broker.minLevel, eff = brokerEff(s), leans = cs.filter(c => c.cmd.t === 'brokerLean');
   return (
     <div className="ct-hall" data-testid="broker">
       <h3 className="uh">⚖️ {BROKER} <Upgrades s={s} name={BROKER} cs={cs} send={send} label /></h3>
       <div className="ct-tiers">
-        <label className="ct-slider" {...tip(['Asked level', `new requests ask and pay at Lv ${at}`, `up to Lv ${top}, your best merc's level`])}>
-          <span>Asked level <b>{at}</b></span>
-          <input type="range" min={min} max={top} value={at} data-testid="broker-level" aria-label="Asked level"
-            onChange={e => { const c = cs.find(x => x.id === `hl${e.currentTarget.value}`); if (c) send(c); }} />
-        </label>
+        <Chip size="sm" icon="🎚️" n={`Lv ${half}-${top}`} tip={['Asked levels', `new requests ask mostly Lv ${half} to ${top}, sometimes as low as Lv ${min}`, `Lv ${top} is your Prestige tier's top: more Prestige, higher asks`]} />
         <Chip size="sm" icon="⚖️" n={`+${Math.round(eff * 100)}%`} tip={['Effectiveness', 'raises every new request\'s budget']} />
-        {easy(Math.min(top, at + 1)) != null && <Chip size="sm" icon="🪙" n={`Lv ${at + 1}: ${easy(at + 1)}`} tip={['An easy request one level up', `pays about ${easy(at + 1)} gold for the ask`]} />}
         <Chip size="sm" icon="↻" n={P.broker.reroll} tip={['A reroll', `${P.broker.reroll} gold: a new request next week`]} />
       </div>
       {brokerTargeting(s) && leans.length > 0 && <div className="row" data-testid="broker-leans">{leans.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind={(c.preview as { on?: boolean }).on ? 'small' : 'small go'} title={c.label}>{(c.cmd as { kind: string }).kind}</ChoiceBtn>)}</div>}
@@ -206,7 +200,7 @@ export function Contracts({ s, cs, send }: ScreenProps) {
         <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
       </>}
       {hall && <BrokerHall s={s} cs={cs} send={send} />}
-      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open', 'brokerFill', 'brokerReroll', 'brokerLevel', 'brokerLean']} />
+      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open', 'brokerFill', 'brokerReroll', 'brokerLean']} />
     </section>
   );
 }

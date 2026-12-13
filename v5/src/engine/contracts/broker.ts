@@ -1,32 +1,37 @@
 // engine/contracts/broker: the Broker's Hall, the captive requests' War Room (D-1094 points 25 to 35, D-1096 points 19, 22, 53, D-1097
 // point 14; design/captives.md section 4). A copy of the quest board (quest/board.ts) with three differences: a request stands several
-// weeks, a reroll costs gold, and the asked level L follows the player's slider (P.broker.minLevel up to the highest merc level).
+// weeks, a reroll costs gold, and each request rolls its asked level L (D-1263, D-1264: from P.broker.minLevel up to the company's Prestige
+// tier's top level, mostly from half the top up; below half P.broker.lowShare of the time).
 // - The board: two requests at the start; the Hall's ladder (Medium Requests T1, a request more at T2, Hard Requests T3, Nightmare Requests
 //   T4) changes the mix as the War Room's does (brokerDiffs). Captive requests are dealt only while the pens stand.
 // - A request (easy one skill at L; medium + a second at about 2/3 L; hard + one trait; nightmare + a third skill: L, L, 2/3 L) asks a
 //   captive holding each skill at its level and, every request, Obedience at L (D-1244: Obedience caps no skill, it is the requests' ask).
 //   Never Intimidation (D-1096 point 22). Easy and medium ask skills a captive in the pens holds
 //   (Nature and Athletics always); hard and nightmare any skill. Hard's trait is drawn from a captive in the pens, nightmare's freely.
-// - Its budget = the ask's training XP (Obedience to L and each asked skill, 1 gold an XP) x the difficulty's multiplier x (1 + the Hall's
-//   Effectiveness). It pays the captive's full price plus the bonus: the asked part at the budget, the rest of the captive at its price.
+// - Its budget = the ask's training XP (Obedience to L and each asked skill, 1 gold an XP: the Trainer's work, D-1094 point 30) x the quest
+//   multiplier of its difficulty (P.quest.mult) x (1 - the quest's risk at L's tier, P.broker.risk) x the Hall's Effectiveness over its
+//   tier steps at L (hallPay): the Trainer paid as if it had quested those weeks, less the risk (D-1263, D-1264). The XP table already
+//   prices the work at the row's Merc WP (its Effectiveness in), so the row's Effectiveness is not counted again (rowPay's 1 + effTarget). It pays the captive's full price plus the bonus: the asked part at the budget, the rest of the captive at its price.
 //   The budget is paid its difficulty's gold share in gold, the rest as loot (D-1100), stamped when dealt (D-1097 point 14; the preload rule); the rest of the captive's price is
 //   gold at the sale (Claude's). It stands its training weeks at its row x P.broker.leeway, rounded up.
 // - Reroll: P.broker.reroll gold, a new request in its place next week (D-1094 point 36b). Reward targeting (tier 2): the ticked loot rows
 //   lean the requests' loot, as the War Room's lean does (D-1099 point 6).
 // - D-1178 (D-1103 point 699): no relic request; the Hall deals captive requests only.
 // Choice ids (the 'contracts' screen, the one requests screen, D-1096 point 19): hf<n>u<captive id number> fill request n, hr<n> reroll,
-// hl<L> set the slider, ht<kind> tick a reward lean. Draws from s.rng only when it deals (the week's own stream, week/dealWeek).
+// ht<kind> tick a reward lean (D-1264: the asked-level slider went). Draws from s.rng only when it deals (the week's own stream, week/dealWeek).
 
-import { P, rowPay } from '../params';
+import { P, stepTarget } from '../params';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
 import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc, RequestDifficulty } from '../types';
-import { chance, pick, shuffle } from '../rng';
+import { chance, int, pick, shuffle } from '../rng';
 import { err, hashPick, idNum, newId, tally, earnGold } from '../util';
 import { activeNodes, buildingEff } from '../base';
 import { TARGET_KINDS } from '../quest/board';
 import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
-import { goldShare } from '../loot/table';
+import { goldShare, levelTier } from '../loot/table';
+import { worldFromRungs } from '../quest/board';
+import { rungsPaid } from '../base/ladder';
 import { clientOf, sideClient } from './index';
 import { broughtBy, dealFactionName, favourWords, payFavour, rollDeal, senderOf, stampDeal } from '../factions';
 
@@ -41,13 +46,23 @@ const runs = (s: GameState, id: string): boolean => { const b = s.base.buildings
 
 /** The Hall stands lit. */
 export const brokerOpen = (s: GameState): boolean => { const b = s.base.buildings[BROKER]; return !!b && b.eff > 0; };
-export const newBroker = (): BrokerState => ({ level: P.broker.minLevel, requests: [], lean: [], taken: { captive: 0, gold: 0 } });
+export const newBroker = (): BrokerState => ({ requests: [], lean: [], taken: { captive: 0, gold: 0 } });
 /** The open requests on the board, with their place number (the choice ids' n). */
 export const openRequests = (s: GameState): { r: BrokerRequest; n: number }[] => (s.broker?.requests ?? []).flatMap((r, i) => (r.status === 'open' ? [{ r, n: i + 1 }] : []));
-/** D-1094 point 26: the slider's top, the highest level among the mercs (never below P.broker.minLevel). */
-export const sliderTop = (s: GameState): number => Math.max(P.broker.minLevel, ...s.roster.mercs.map(m => m.level));
-/** The asked level new requests take: the slider, held to its range. */
-export const askedLevel = (s: GameState): number => Math.max(P.broker.minLevel, Math.min(sliderTop(s), s.broker?.level ?? P.broker.minLevel));
+/** D-1263: the asked levels' top, the top level of the company's Prestige tier (D-1126's tier of the world level its rungs reach;
+ *  P.quest.tierStart), never below P.broker.minLevel. */
+export const askTop = (s: GameState): number => {
+  const t = levelTier(Math.max(1, worldFromRungs(rungsPaid(s)))), next = P.quest.tierStart[t];
+  return Math.max(P.broker.minLevel, next ? next - 1 : P.roster.maxLevel);
+};
+/** D-1264's floor of the usual range: half the top, rounded up (never below P.broker.minLevel). */
+export const askHalf = (s: GameState): number => Math.max(P.broker.minLevel, Math.ceil(askTop(s) / 2));
+/** D-1264 (the designer: "the asked levels should be random, mostly from half to max. below half is possible but rare"): a new request's
+ *  asked level, evenly from half the top to the top; P.broker.lowShare of the time evenly below half (from P.broker.minLevel). */
+export function rollAskedLevel(s: GameState): number {
+  const top = askTop(s), half = askHalf(s), span = (a: number, b: number) => int(s.rng, a, b);
+  return half > P.broker.minLevel && chance(s.rng, P.broker.lowShare) ? span(P.broker.minLevel, half - 1) : span(half, top);
+}
 /** The Hall's Effectiveness (0.5 = +50%): what raises every new request's budget. */
 export const brokerEff = (s: GameState): number => buildingEff(s, BROKER);
 /** Reward targeting runs (the Hall's tier-2 upgrade, D-1094 point 25). */
@@ -81,13 +96,16 @@ export function askWeeks(L: number, levels: readonly number[]): number {
   const lessons = [L, ...levels].filter(l => l > 1).map(lessonWeeksAt);
   return lessons.reduce((a, w) => a + w, 0) / (L >= P.quest.tierStart[2]! ? 2 : 1);
 }
-/** D-1173: the route's factor on every request's budget, by the Hall's hardest open difficulty (P.broker.scale: Medium, Hard, Nightmare Requests). */
-export const brokerScale = (s: GameState): number => (P.broker.scale ?? [])[runs(s, BROKER_NIGHTMARE) ? 2 : runs(s, BROKER_HARD) ? 1 : 0] ?? 1;
-/** A difficulty's multiplier as it pays now: P.broker.mult x the route's factor (D-1173). */
-export const requestMult = (s: GameState, d: RequestDifficulty): number => (P.broker.mult[d] ?? 1) * brokerScale(s);
-/** D-1094 point 25: a request's budget in gold: the ask's XP x the difficulty's multiplier (D-1173: x the route's factor) x the Hall's pay factor
- *  at the asked level (D-1103 point 1014: rowPay, the row's Effectiveness target x the Hall's own over the tier steps; was x (1 + its Effectiveness)). */
-export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number, level = askedLevel(s)): number => Math.round(askXp * requestMult(s, d) * rowPay(level, buildingEff(s, BROKER)));
+/** D-1263 point 2: the quest's risk at a level's tier (P.broker.risk, T1-T4). */
+export const askRisk = (level: number): number => P.broker.risk[levelTier(level) - 1] ?? 0;
+/** D-1263, D-1264: a difficulty's multiplier on the ask's work at a level: the quest's (P.quest.mult) less the quest's risk at the level's tier. */
+export const requestMult = (d: RequestDifficulty, level: number): number => (P.quest.mult[d] ?? 1) * (1 - askRisk(level));
+/** D-1264 (D-1103 point 1014's rowPay without the row's own Effectiveness, which the XP table holds): the Hall's Effectiveness over what its
+ *  tier steps should give at the level; 1 on schedule. */
+export const hallPay = (level: number, eff: number): number => (1 + eff) / (1 + stepTarget(level));
+/** D-1094 point 25, D-1263, D-1264: a request's budget in gold: the ask's work (its XP, 1 gold an XP: a Trainer-week at the row's Merc WP
+ *  is worth a quester-week's WP) x requestMult x hallPay. D-1173's route factor went. */
+export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number, level: number): number => Math.round(askXp * requestMult(d, level) * hallPay(level, buildingEff(s, BROKER)));
 
 /** Does a captive hold a request's trait? */
 const holdsTrait = (c: Merc, t: CaptiveRequest['trait']): boolean => !t || c.traits.some(x => x.name === t.value && (t.kind === 'trait' || x.kind === t.kind));
@@ -147,9 +165,9 @@ function dealTrait(s: GameState, d: RequestDifficulty): CaptiveRequest['trait'] 
   return chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pickRace(s.rng) };
 }
 
-/** One captive request at the slider's level (its budget, weeks and pay stamped now). */
+/** One captive request at a rolled level (D-1264; its budget, weeks and pay stamped now). */
 export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest {
-  const L = askedLevel(s), levels = askLevels(d, L), skills = shuffle(s.rng, askable(s, d)).slice(0, levels.length);
+  const L = rollAskedLevel(s), levels = askLevels(d, L), skills = shuffle(s.rng, askable(s, d)).slice(0, levels.length);
   const asks: BrokerAsk[] = skills.map((skill, i) => ({ skill, level: levels[i]! }));
   const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp, L);
   const weeks = askWeeks(L, asks.map(a => a.level)), span = Math.ceil(weeks * P.broker.leeway - 1e-9);
@@ -201,19 +219,13 @@ export function brokerChoices(s: GameState): Choice[] {
     if (s.gold >= P.broker.reroll) out.push({ id: `hr${n}`, group: 'broker', cmd: { t: 'brokerReroll', request: r.id }, label: `Reroll request ${n} for ${P.broker.reroll} gold (a new ${r.difficulty} request comes next week)`, preview: { gold: P.broker.reroll } });
   }
   if (board) return out;
-  for (let L = P.broker.minLevel; L <= sliderTop(s); L++) {
-    if (L === askedLevel(s)) continue;
-    const easy = askXpOf(L, askLevels('easy', L)), budget = requestBudget(s, 'easy', easy, L);
-    out.push({ id: `hl${L}`, group: 'broker', cmd: { t: 'brokerLevel', level: L }, label: `Ask for Lv ${L} captives in new requests (an easy one pays about ${budget} gold and the captive's worth)`, preview: { level: L, budget } });
-  }
   if (brokerTargeting(s)) for (const k of TARGET_KINDS) out.push({ id: `ht${k}`, group: 'broker', cmd: { t: 'brokerLean', kind: k }, label: `${b.lean.includes(k) ? 'Stop leaning' : 'Lean'} new requests' loot toward ${k}`, preview: { on: !b.lean.includes(k) } });
   return out;
 }
 
 /** Apply a Broker's Hall command (already checked against choices()). */
-export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, { t: 'brokerFill' | 'brokerReroll' | 'brokerLevel' | 'brokerLean' }>, ev: GameEvent[]): void {
+export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, { t: 'brokerFill' | 'brokerReroll' | 'brokerLean' }>, ev: GameEvent[]): void {
   const b = (s.broker ??= newBroker());
-  if (cmd.t === 'brokerLevel') { b.level = cmd.level; ev.push({ t: 'info', text: `The ${BROKER} asks for Lv ${cmd.level} in its new requests.` }); return; }
   if (cmd.t === 'brokerLean') { b.lean = b.lean.includes(cmd.kind) ? b.lean.filter(k => k !== cmd.kind) : [...b.lean, cmd.kind]; ev.push({ t: 'info', text: `The ${BROKER}'s new requests lean toward: ${b.lean.join(', ') || 'nothing'}.` }); return; }
   const r = b.requests.find(x => x.id === cmd.request);
   if (!r || r.status !== 'open') return err(ev, 'No such open request.');
@@ -248,12 +260,12 @@ export function brokerLines(s: GameState): string[] {
   return captiveLines(s);
 }
 function captiveLines(s: GameState): string[] {
-  const out = [`${BROKER}: asked level Lv ${askedLevel(s)} (slider Lv ${P.broker.minLevel} to ${sliderTop(s)}: your best merc's level) · the Hall's Effectiveness +${Math.round(buildingEff(s, BROKER) * 100)}% raises every new budget${brokerTargeting(s) ? ` · loot leans: ${s.broker?.lean.join(', ') || 'none'}` : ''} · a reroll costs ${P.broker.reroll} gold`];
+  const out = [`${BROKER}: new requests ask Lv ${P.broker.minLevel} to ${askTop(s)} (your Prestige tier's top), mostly Lv ${askHalf(s)} and up · the Hall's Effectiveness +${Math.round(buildingEff(s, BROKER) * 100)}% raises every new budget${brokerTargeting(s) ? ` · loot leans: ${s.broker?.lean.join(', ') || 'none'}` : ''} · a reroll costs ${P.broker.reroll} gold`];
   if (!pensOpen(s)) out.push('  No requests: captive buyers come once the pens (the Prison) stand.');
   else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new requests.`);
   for (const { r, n } of openRequests(s)) {
     const fill = requestMatches(s, r), near = requestNear(s, r);
-    out.push(`  ${n}. ${r.dealt === s.week ? 'NEW ' : ''}[${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold at x${Math.round(requestMult(s, r.difficulty) * 100) / 100}) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
+    out.push(`  ${n}. ${r.dealt === s.week ? 'NEW ' : ''}[${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold: its training work x${Math.round(requestMult(r.difficulty, r.level) * 100) / 100}, a ${r.difficulty} quest's pay less its ${Math.round(askRisk(r.level) * 100)}% risk) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
       `     ${fill.length ? `Fills it: ${fill.map(c => c.name).join(', ')}.` : near.length ? `Train toward it at the Training Pit: ${near.map(c => c.name).join(', ')}.` : 'No captive here holds every asked skill yet.'}`,
       ...(r.faction ? [`       FACTION ${dealFactionName(r.faction)} · ${broughtBy(r.faction)} · free favour when filled: ${favourWords(r.faction)}`] : [])) // D-1103 point 1180;
   }

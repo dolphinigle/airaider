@@ -43,7 +43,7 @@ function buyer(s: GameState, skill: string, level: number): CaptiveRequest {
   s.base.buildings[BROKER] = makeBuilding(BROKER);
   const askXp = skillXpTo(level) * 2;
   const r: CaptiveRequest = { id: 'br900', kind: 'captive', status: 'open', difficulty: 'easy', level, asks: [{ skill, level }], trait: null, askXp, budget: Math.round(askXp * 1.75), weeks: 2, until: s.week + 4, pay: { gold: 50, drops: [] }, client: 'a collector', text: 'a buyer' };
-  s.broker = { level, requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+  s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
   return r;
 }
 /** Play the auto-player's picks (the week stays: End week stops it) until `want` picks a command; the picked commands. */

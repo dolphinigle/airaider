@@ -549,10 +549,10 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Check:** `R53` (an offer's S = the side incomes / the tier's offers).
 - **Status:** holds: T2's side incomes 8.8 WP a week over its 2 offers (one written in `contracts.byTier`, the other point 1164's Second Offer upgrade), S 4.4 an offer (T3 11.6, T4 41.3; the office block). The office has no toggles (D-1103 point 1014), so it has no toggle work to price.
 
-**R54. A captive request pays like a quest, with its own multipliers:** easy 1.75, medium 2, hard 3, nightmare 4.
-- Designer: "captive trainer "income" should be the same as quests" (D-1094 point 32); "hard multiplier should be higher then. maybe 3x. and nightmare 4x. (different from quests)." (D-1094 point 31).
-- **Reads:** the loot block's captive request table.
-- **Check:** `R54`.
+**R54. A captive request pays its ask's work as a quest of its difficulty, less the quest's risk:** the ask's XP (1 gold an XP, the Trainer's work at the row's Merc WP) x the quest multiplier x (1 - the risk at the asked level's tier, 5 / 20 / 30 / 30%) (D-1263, D-1264; the request's own multipliers 1.75 / 2 / 3 / 4 and D-1173's route factor went).
+- Designer: "captive trainer "income" should be the same as quests" (D-1094 point 32); "as if the trainer is on quest but with a penalty since this is "safe" where quests are risky" (D-1263); "pay worked out as a function of both the rolled difficulty and the trainer quest weeks. in general harder = more pay ... we price them according to the "work" done to train the captives" (D-1264).
+- **Reads:** the loot block's captive request table (derive.mjs `reqMult`).
+- **Check:** `R54` (the risk row; no Hall multipliers of its own).
 - **Status:** holds.
 
 **R55. Wages stay out of the table and small in the engine** (10% of progress at the T2 middle, Claude's).

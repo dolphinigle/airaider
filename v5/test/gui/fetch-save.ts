@@ -16,7 +16,7 @@ s.base.buildings.Prison = makeBuilding('Prison');
 s.base.buildings[PIT] = makeBuilding(PIT);
 s.base.buildings[BROKER] = makeBuilding(BROKER);
 for (const m of s.roster.mercs) { m.level = 9; m.skills.Cooking = { star: 3, level: 3, xp: 0 }; }
-s.broker = { level: 9, requests: [], lean: [], taken: { captive: 0, gold: 0 } };
+s.broker = { requests: [], lean: [], taken: { captive: 0, gold: 0 } };
 for (const star of [2, 3]) s.roster.pens.push(newMerc(s, { captive: true, leans: [{ group: 'Skill' as const, name: 'Smithing', star, strength: 'guaranteed' as const }], dropLevel: 3 }));
 s.stock = { wood: 60, planks: 30 };
 dealBoard(s, []);

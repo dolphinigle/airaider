@@ -30,7 +30,7 @@ import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, housingCap, topUpFor, jobOf, libraryOpen, nodeState,
   power, prestigeFree, researchOpen, effLevel, worldSquad, treeOf, wage, NEED_OF, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainerCandidates, trainerPlaces, traineeOf, teacherSkill, awayIds, OBEDIENCE,
-  BROKER, askedLevel, openRequests, requestMatches, requestNear, requestPay, sliderTop, captivePrice,
+  BROKER, openRequests, requestMatches, requestNear, requestPay, captivePrice,
   thingPrice,
   rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
   PIT, bestBase, pensOpen,
@@ -1566,8 +1566,8 @@ function pitAct(s: GameState): Act | null {
 
 /**
  * The Broker's Hall (D-1094 points 25 to 35), a sensible player: sell a captive that fills a request (it always pays more than its full
- * price, double the Market's); set the asked level to what its Trainers can teach (its best Intimidation, the Obedience asked, up to the
- * slider's top); reroll a request no captive in the pens could ever fill (none holds its skills), while the gold past the reserve pays.
+ * price, double the Market's); reroll a request no captive in the pens could ever fill (none holds its skills, or D-1264's rolled level is
+ * over what the mercs can teach: their best level), while the gold past the reserve pays.
  */
 function brokerAct(s: GameState): Act | null {
   if (!s.base.buildings[BROKER] || HABITS.ignoreOptional) return null;
@@ -1575,10 +1575,9 @@ function brokerAct(s: GameState): Act | null {
   let best: { cmd: Command; v: number } | null = null;
   for (const { r } of openRequests(s)) for (const c of requestMatches(s, r)) { const v = requestPay(r, c).total - captivePrice(c); if (!best || v > best.v) best = { cmd: { t: 'brokerFill', request: r.id, unit: c.id }, v }; }
   if (best) { const a = listed(s, at, best.cmd); if (a) return a; }
-  const teach = Math.max(P.broker.minLevel, ...s.roster.mercs.map(m => baseLevel(m, 'Intimidation'))), want = Math.min(sliderTop(s), teach);
-  if (askedLevel(s) !== want) { const a = listed(s, at, { t: 'brokerLevel', level: want }); if (a) return a; }
   if (s.roster.pens.length && s.gold - P.broker.reroll >= goldReserve(s)) {
-    const dead = openRequests(s).find(({ r }) => !requestMatches(s, r).length && !requestNear(s, r).length);
+    const teach = Math.max(0, ...s.roster.mercs.map(m => m.level));
+    const dead = openRequests(s).find(({ r }) => !requestMatches(s, r).length && (!requestNear(s, r).length || r.level > teach));
     if (dead) { const a = listed(s, at, { t: 'brokerReroll', request: dead.r.id }); if (a) return a; }
   }
   return null;
