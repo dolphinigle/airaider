@@ -99,7 +99,7 @@ export { goodsView, hungerPreview, idleUnits, mainScreen, mercRing, noQuestThisW
 export type { GoodLine, GoodsGroupView, HungerLine, RationView, StockGroupView, PlanFix, PlanKind, PlanRow, PlanWarnKind, PlanWarning, WeekPlan, WeekPreview } from './week';
 // ui-language.md sections 5, 6 and 9 (week/views.ts): the gauges' and costs' reads (the projection with Morale, the level gate, a building's key number, the Prestige track, a cost's chips, the Pit's XP)
 export { buildingWp, weekTiles, figText, raisesOf, raisesText, autoPaint, keysCheapFirst, lastGood, planTiles, recipeCost, recipesAt, tileGood, tileKey, tileKeys, tileLabel, tilePrice, tileRecipe, tileTotals, tileYield } from './base';
-export { innResult, XP_WHY, QUEST_XP_RULE, skillXpGroups, skillXpText, skillXpView, xpPct } from './week/views';
+export { XP_WHY, QUEST_XP_RULE, skillXpGroups, skillXpText, skillXpView, xpPct } from './week/views';
 export type { SkillXpGroup, SkillXpView } from './week/views';
 export { homecoming, homeCardText, recapText, type HomeBadge, type HomeBadgeKind, type HomeCard } from './week/homecoming'; // D-1117
 export { assignAdd, assignEffect, buildingKey, tileView, tileWaste, tileWastes, type TileWaste, workNote, workText, costView, levelGate, levelNote, levelGain, levelSummary, moraleBreakdown, moraleParts, needToggles, type NeedToggleRow, futureNeedItems, type FutureNeedRow, goodInfo, goodInfoText, type GoodInfo, moraleSources, needScore, pitXp, prestigeBar, ladderView, LADDER_AHEAD, MANPOWER_AHEAD, previewMorale, unmetMercs, workDoes, specialBonus, goodsBreakdown, buildingFlows, buildingFlowsText, type BuildingFlow, goodsCardText, flowFig, quartersPicks, quartersText } from './week/views';

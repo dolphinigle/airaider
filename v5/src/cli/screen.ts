@@ -3,7 +3,7 @@
 // (its agent's file); this file holds the header, the report (the week's own screen) and the merge.
 
 import type { Choice, GameEvent, GameState } from '../engine/types';
-import { NEED_OF, P, controlView, decayText, itemMoment, innResult, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
+import { NEED_OF, P, controlView, decayText, itemMoment, ticketShown, bannerLines, choices, goodsView, healFeeText, injuryLabel, worstInjury, isHalt, isPlaceNode, levelSummary, graceView, manpowerView, manpowerWords, moraleArrowText, mpText, nextManpowerText, prestigeBar, previewWeek, rationView, sectionLines, topBar, xpPct } from '../engine/index';
 import { BATTLE_ITEMS, BUILDINGS, JOBS } from '../engine/data';
 import { HOME_BACK, atHome, blueprintNews, calendarLines, conditionLines, factionLines, mapLines, nextThreat, paperLines, questRoute } from '../engine/index';
 /** D-1146: where the week's squad went (the report's quest line; the run stays on the state until next week's board). */
@@ -125,7 +125,6 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       `Week ${r.week} report${r.quest ? ` · quest: ${r.quest.title} (${r.quest.outcome})${wentTo(s, r.quest.quest)}` : ' · no quest'}`,
       ...(r.events?.length ? [`  Events this week: ${r.events.join(', ')}`] : []),
       ...(r.blueprints ?? []).flatMap(b => { const w = blueprintNews(b); return [`  📐 ${w.title.toUpperCase()} ${w.headline}. ${w.lines.join(' ')}`]; }), // D-1103 point 1305: once a playthrough, at the top
-      ...(innResult(s) ? [`  ${innResult(s)!.line}${innResult(s)!.came.map(t => ` [${ticketShown(t)}]`).join('')}`] : []), // the Inn's result (the designer's note)
       ...xpLines(s),
       ...(r.story ? [`  📖 A story from the ${r.story.building}: ${r.story.text} (${r.story.up ? '+1' : '−1'} Morale next week)`] : []), // D-1103 point 1461
       ...sectionLines(s, r), // D-1180: the topic sections, each its facts then its comments ("Name: line"); D-0607: a held level-up marked "!"; D-1123: the relationship notices in The company

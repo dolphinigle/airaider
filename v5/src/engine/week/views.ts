@@ -753,18 +753,6 @@ export const pitXp = (s: GameState): number => { const l = lessonsOf(s, 'Trainin
 /** a star as the odds lines write it: "1½★" */
 const starNum = (v: number): string => `${Math.floor(v)}${v % 1 ? '½' : ''}★`;
 
-/**
- * The Inn's result for the week just ended, for the report in both UIs (the designer, 2026-11-16: "end of week should also show inn
- * results right?"). With the preload (D-0721) the next week is prepared at the End week click, so the Unknown the Inn's work brought
- * already waits in s.prep while the report is read. null when no Inn stands or no week is prepared (then it shows at the week's start).
- */
-export function innResult(s: GameState): { came: GameState['roster']['tickets']; seek?: string; line: string } | null {
-  if (!s.base.buildings.Inn || !s.prep) return null;
-  const came = s.prep.tickets.filter(t => t.from === 'inn'), seek = innLookFor(s); // D-0939: what the notices look for
-  if (came.length) return { came, seek: seek || undefined, line: `The Inn${seek ? ` (looking for ${seek})` : ''} brought ${came.length === 1 ? 'a stranger' : `${came.length} strangers`}: meet them next week.` };
-  return { came, line: buildingOutput(s, 'Inn') > 0 ? 'The Inn: nobody came this week (the road was quiet).' : 'The Inn: nobody came. It needs someone working in it.' };
-}
-
 /** D-1103 point 1314 (the designer: "building menu on prestige buildings should tell what the special bonuses are"): a Prestige building's
  *  special (unique) bonus as the card shows it: the Effectiveness it adds now, its most, its share of the way (0 to 1), what it grows
  *  with and where that stands. Null for any other building. */

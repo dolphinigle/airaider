@@ -16,7 +16,7 @@ import { faceKey, useSpeakOnShow } from '../voice';
 import type { FactKind, FactPart, GameState, Merc, ReportSkillUp, RungPaid, TopicFact, WorkLine } from '../../engine/types';
 import type { ReportTalk } from '../../engine/quest/dialogue';
 import { BUILDINGS } from '../../engine/data';
-import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, innResult, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
+import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
 import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
@@ -79,20 +79,6 @@ function effectChip(s: GameState, w: WorkLine): { key: string; icon: ReactNode; 
   if (cat === 'Gatherers' || cat === 'Workshops') return { key: 'nothing', icon: '⚠', text: 'made nothing', tone: 'warn', tip: [w.building, 'no ticked good it can make now: see its card'] };
   const said = ({ Inn: 'recruits: Strangers at the Inn next week', Embassy: 'made no favour (set its tiles to the factions it lobbies: see its card)', 'Training Pit': 'trains the Trainees and the captives\' lessons', 'Contracts Office': 'raises what next week\'s offers pay' } as Record<string, string>)[w.building];
   return said ? { key: 'said', icon: '✓', tip: [w.building, said] } : null;
-}
-
-/** The Inn's result in the open (the designer: "end of week should also show inn results right?"): the Unknown its work brought,
- *  waiting for next week, or that nobody came and why. */
-function InnResult({ s }: { s: GameState }) {
-  const r = innResult(s);
-  if (!r) return null;
-  return (
-    <div className={`wr-new wr-inn${r.came.length ? ' ok' : ''}`} data-testid="report-inn">
-      <span aria-hidden="true">🍺</span>
-      <span>{r.line}</span>
-      {r.came.map(t => <TicketChips key={t.id} t={t} kindIcon={KIND_ICON[t.kind] ?? '❔'} />)}
-    </div>
-  );
 }
 
 /** D-1103 point 1299 (the designer: "new at market ... its tiny. should be its own card", "should be labeled as first time produced (now available
@@ -735,7 +721,6 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
       <NewUnits s={s} />
       <MarketNews s={s} />
       {news.length > 0 && <div className="wr-news" data-testid="report-news">{news.map((x, i) => <div key={i} className="wr-new"><span className="wr-newic" aria-hidden="true">{x.icon}</span><span>{x.l.replace(/ \(D-\d+\)/g, '')}</span></div>)}</div>}
-      <InnResult s={s} />
       <div className="wr-pagebar">
         <span className="wr-pages" role="tablist">{pages.map(p => (
           <button key={p.key} type="button" role="tab" aria-selected={p.key === on} className={`wr-page${p.key === on ? ' on' : ''}${p.warn ? ' warn' : ''}`} data-testid="wr-tab" data-tab={p.key} onClick={() => setPage(p.key)}>
