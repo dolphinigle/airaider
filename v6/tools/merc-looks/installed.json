@@ -1099,6 +1099,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/elemental-magic-3"
   },
+  "catkin-woman/elemental-magic-4": {
+    "base": "img/units/shared/catkin-woman/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 161.43678740793058,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/elemental-magic-4"
+  },
   "catkin-woman/fae-2": {
     "base": "img/units/shared/catkin-woman/fae-2",
     "canvas": "v3",
@@ -2366,6 +2374,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/two-handed-heavy-2"
   },
+  "dragonkin-man/two-handed-heavy-4": {
+    "base": "img/units/shared/dragonkin-man/two-handed-heavy-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/two-handed-heavy-4"
+  },
   "dragonkin-man/unarmed-3": {
     "base": "img/units/shared/dragonkin-man/unarmed-3",
     "canvas": "v3",
@@ -2605,6 +2621,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/dark-magic-3"
   },
+  "dragonkin-woman/dark-magic-4": {
+    "base": "img/units/shared/dragonkin-woman/dark-magic-4",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 176.99594046008121,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/dark-magic-4"
+  },
   "dragonkin-woman/doctor-1": {
     "base": "img/units/dragonkin-woman/doctor",
     "canvas": "stock",
@@ -2745,6 +2769,14 @@
     "drawnCm": 155.75515289964179,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/fire-magic-3"
+  },
+  "dragonkin-woman/fire-magic-4": {
+    "base": "img/units/shared/dragonkin-woman/fire-magic-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 176.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/fire-magic-4"
   },
   "dragonkin-woman/firearm-5": {
     "base": "img/units/shared/dragonkin-woman/firearm-5",
@@ -4279,6 +4311,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/unorthodox-spirit-3"
   },
+  "easterner-man/unorthodox-spirit-4": {
+    "base": "img/units/shared/easterner-man/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 163.35564103915266,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/unorthodox-spirit-4"
+  },
   "easterner-man/weapon-and-shield-2": {
     "base": "img/units/shared/easterner-man/weapon-and-shield-2",
     "canvas": "v3",
@@ -5113,6 +5153,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/two-handed-graceful-3"
   },
+  "easterner-woman/two-handed-graceful-4": {
+    "base": "img/units/shared/easterner-woman/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 164.51878256100906,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/two-handed-graceful-4"
+  },
   "easterner-woman/two-handed-heavy-2": {
     "base": "img/units/shared/easterner-woman/two-handed-heavy-2",
     "canvas": "v3",
@@ -5240,6 +5288,14 @@
     "drawnCm": 159.6932336666343,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/weapon-and-shield-3"
+  },
+  "easterner-woman/weapon-and-shield-4": {
+    "base": "img/units/shared/easterner-woman/weapon-and-shield-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 165.99569845033918,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/weapon-and-shield-4"
   },
   "elf-man/alchemy-1": {
     "base": "img/units/elf-man/alchemy",
@@ -5943,6 +5999,14 @@
     "drawnCm": 186.066373840898,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/two-handed-graceful-3"
+  },
+  "elf-man/two-handed-graceful-4": {
+    "base": "img/units/shared/elf-man/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 172.0818993175057,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/two-handed-graceful-4"
   },
   "elf-man/two-handed-heavy-4": {
     "base": "img/units/shared/elf-man/two-handed-heavy-4",
@@ -6904,6 +6968,14 @@
     "drawnCm": 141.7004048582996,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-melee-3"
+  },
+  "elf-woman/unorthodox-melee-4": {
+    "base": "img/units/shared/elf-woman/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 152.02267456841022,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/unorthodox-melee-4"
   },
   "elf-woman/unorthodox-ranged-2": {
     "base": "img/units/shared/elf-woman/unorthodox-ranged-2",
@@ -8114,6 +8186,14 @@
     "drawnCm": 172.9605073508216,
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/fire-magic-3"
+  },
+  "northerner-woman/fire-magic-4": {
+    "base": "img/units/shared/northerner-woman/fire-magic-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 159.59495900060537,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/fire-magic-4"
   },
   "northerner-woman/firearm-4": {
     "base": "img/units/shared/northerner-woman/firearm-4",
@@ -11208,6 +11288,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/throwing-3"
   },
+  "southerner-man/throwing-4": {
+    "base": "img/units/shared/southerner-man/throwing-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 169.79730446779158,
+    "portraitReview": "pending",
+    "source": "E-0450:southerner-man/throwing-4"
+  },
   "southerner-man/two-handed-graceful-2": {
     "base": "img/units/shared/southerner-man/two-handed-graceful-2",
     "canvas": "v3",
@@ -12396,6 +12484,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/crossbow-3"
   },
+  "westerner-man/crossbow-4": {
+    "base": "img/units/shared/westerner-man/crossbow-4",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 173.5625104977325,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/crossbow-4"
+  },
   "westerner-man/dark-magic-2": {
     "base": "img/units/shared/westerner-man/dark-magic-2",
     "canvas": "v3",
@@ -13124,6 +13220,14 @@
     "drawnCm": 178.84959326140887,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/unorthodox-ranged-3"
+  },
+  "westerner-man/unorthodox-ranged-4": {
+    "base": "img/units/shared/westerner-man/unorthodox-ranged-4",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 163.9738122409754,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/unorthodox-ranged-4"
   },
   "westerner-man/unorthodox-spirit-2": {
     "base": "img/units/shared/westerner-man/unorthodox-spirit-2",
@@ -15504,6 +15608,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/natural-weapons-3"
   },
+  "wolfkin-woman/natural-weapons-4": {
+    "base": "img/units/shared/wolfkin-woman/natural-weapons-4",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 153.16205533596838,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/natural-weapons-4"
+  },
   "wolfkin-woman/nature-1": {
     "base": "img/units/wolfkin-woman/nature",
     "canvas": "stock",
@@ -15733,6 +15845,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/two-handed-graceful-2"
   },
+  "wolfkin-woman/two-handed-graceful-4": {
+    "base": "img/units/shared/wolfkin-woman/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 161,
+    "drawnCm": 155.72212837837836,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/two-handed-graceful-4"
+  },
   "wolfkin-woman/two-handed-heavy-3": {
     "base": "img/units/shared/wolfkin-woman/two-handed-heavy-3",
     "canvas": "v3",
@@ -15868,6 +15988,14 @@
     "drawnCm": 143.11270125223615,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/unorthodox-spirit-3"
+  },
+  "wolfkin-woman/unorthodox-spirit-4": {
+    "base": "img/units/shared/wolfkin-woman/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 167.99959760575425,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/unorthodox-spirit-4"
   },
   "wolfkin-woman/weapon-and-shield-4": {
     "base": "img/units/shared/wolfkin-woman/weapon-and-shield-4",
