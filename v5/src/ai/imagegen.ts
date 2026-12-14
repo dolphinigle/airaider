@@ -1,0 +1,33 @@
+// D-1103 point 1559: the image AI as a setting, browser-safe (the settings' picks; src/ai/images.ts makes the calls, Node only).
+// The designer: "add another settings: image generator ai should be changeable. add: grok (both image gens, the cheaper and the standard
+// ones) and resolution, both via grok api key. ... also add: gpt low, gpt medium, gpt hight. default at gpt medium" (for the in-game image
+// gen). GPT: gpt-image at the picked quality (OpenAI key). Grok: xAI's grok-imagine-image ($0.02 an image) or grok-imagine-image-2.0
+// (standard, quality medium: $0.06 at 1k, $0.08 at 2k, xAI's /v1/image-generation-models table, 2026-12-14) at 1k or 2k (XAI_API_KEY).
+
+export const IMAGE_MODEL = 'gpt-image-2.5-sunburst';
+export type GptQuality = 'low' | 'medium' | 'high';
+export type GrokImageModel = 'grok-imagine-image' | 'grok-imagine-image-2.0';
+export type ImageGen = { provider: 'gpt'; quality: GptQuality } | { provider: 'grok'; model: GrokImageModel; resolution: '1k' | '2k' };
+export const DEFAULT_IMAGE_GEN: ImageGen = { provider: 'gpt', quality: 'medium' };
+/** The settings' picks, in order (a Grok pick's resolution is its own setting). */
+export const IMAGE_GEN_PICKS: { id: string; label: string; gen: (res: '1k' | '2k') => ImageGen }[] = [
+  { id: 'gpt-low', label: 'GPT low', gen: () => ({ provider: 'gpt', quality: 'low' }) },
+  { id: 'gpt-medium', label: 'GPT medium', gen: () => ({ provider: 'gpt', quality: 'medium' }) },
+  { id: 'gpt-high', label: 'GPT high', gen: () => ({ provider: 'gpt', quality: 'high' }) },
+  { id: 'grok', label: 'Grok Imagine', gen: res => ({ provider: 'grok', model: 'grok-imagine-image', resolution: res }) },
+  { id: 'grok-2', label: 'Grok Imagine 2.0', gen: res => ({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: res }) },
+];
+/** A request's image AI, checked (anything else: null). */
+export function parseImageGen(v: unknown): ImageGen | null {
+  const g = v as Partial<{ provider: string; quality: string; model: string; resolution: string }> | null;
+  if (!g || typeof g !== 'object') return null;
+  if (g.provider === 'gpt' && (g.quality === 'low' || g.quality === 'medium' || g.quality === 'high')) return { provider: 'gpt', quality: g.quality };
+  if (g.provider === 'grok' && (g.model === 'grok-imagine-image' || g.model === 'grok-imagine-image-2.0') && (g.resolution === '1k' || g.resolution === '2k'))
+    return { provider: 'grok', model: g.model, resolution: g.resolution };
+  return null;
+}
+export const imageGenModel = (g: ImageGen): string => (g.provider === 'gpt' ? `${IMAGE_MODEL} ${g.quality}` : `${g.model} ${g.resolution}`);
+/** xAI's price of one image (its models table; an edit's input image is billed too, its price unlisted: not counted). */
+export const grokImageUsd = (g: Extract<ImageGen, { provider: 'grok' }>): number =>
+  g.model === 'grok-imagine-image' ? 0.02 : g.resolution === '2k' ? 0.08 : 0.06;
+

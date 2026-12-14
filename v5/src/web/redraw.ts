@@ -3,6 +3,7 @@
 // then polls its job every 1.5 s; a finished job lands as an artDrawn command (the new art waits beside the old for Keep new / Keep old),
 // a failed one as a toast, nothing stored. Edits never come here: only the two Redraw buttons call the AI (D-1216, D-1103 point 915).
 
+import { imageGen } from './imagegen';
 import { useEffect, useState, useSyncExternalStore } from 'react';
 import type { ArtSet, Choice, LookEdits, Merc, UnitLook } from '../engine/types';
 import { artInput, canPose, setBaseOf } from '../unitart/input';
@@ -44,7 +45,7 @@ export async function startRedraw(m: Merc, week: number, send: (c: Choice) => vo
   let id: string;
   try {
     const current = m.artSet ? { art: m.artSet, ...(m.look ? { look: m.look } : {}) } : undefined, set = setBaseOf(m);
-    const r = await fetch(`${base}/art/start`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ input: artInput(m), part, ...(current ? { current } : {}), ...(set ? { set } : {}) }) });
+    const r = await fetch(`${base}/art/start`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ input: artInput(m), part, gen: imageGen(), ...(current ? { current } : {}), ...(set ? { set } : {}) }) }); // point 1559: the image AI picked
     const j = await r.json() as { job?: string; error?: string };
     if (!r.ok || !j.job) return fail(m.id, m.name, j.error ?? `the art server answered ${r.status}`);
     id = j.job;

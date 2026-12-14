@@ -28,8 +28,7 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSet, LookEdits, UnitLook } from '../src/engine/types';
 import type { AiCallRecord } from '../src/ai/types';
-import { IMAGE_MODEL } from '../src/ai/images';
-import { callOpenaiJson, editImage, generateImage, type Fetch } from '../src/ai/images';
+import { DEFAULT_IMAGE_GEN, callOpenaiJson, editImage, generateImage, grokEdit, grokGenerate, imageGenModel, type Fetch, type ImageGen } from '../src/ai/images';
 import { limiter } from '../src/ai/claude';
 import { build, buildPoses, type ArtSpec } from '../src/unitart/build';
 import { checkSpec } from '../src/unitart/check';
@@ -83,6 +82,8 @@ export interface RegenOpts {
   current?: { art: ArtSet; look?: UnitLook };    // the merc's kept art and look (the parts keep one half of it)
   set?: string;                                  // with no current art, the shared set the merc shows (SET_BASE): 'sprites' poses its look (point 923), 'look' keeps its sprites (point 927)
   log?: (r: AiCallRecord) => void;               // the AI log (the proxy and the CLI: logToFile)
+  gen?: ImageGen;                                // D-1103 point 1559: the image AI (default GPT medium)
+  xaiKey?: string;                               // its key when the image AI is Grok
 }
 interface Call { step: string; model: string; tokensIn: number; tokensOut: number; usd: number; seconds: number }
 
@@ -226,7 +227,19 @@ export function setWrittenLook(base: string): LookEdits | null {
   } catch { return null; }
 }
 
+const FIT_KEY_PY = resolve(HERE, 'unitart/fit_key.py');
+/** D-1103 point 1559: an xAI answer (JPEG, its own size) kept raw as <file>.raw, fitted to `size` as a png, the splash's magenta keyed. */
+function fitKey(run: string, raw: Buffer, file: string, size: string, key: boolean): Buffer {
+  const [w, h] = size.split('x'), src = join(run, `${file}.raw`), dst = join(run, file);
+  writeFileSync(src, raw);
+  const r = spawnSync('python3', [FIT_KEY_PY, src, dst, w!, h!, ...(key ? ['--key'] : [])], { encoding: 'utf8' });
+  if (r.status !== 0) throw new Error(`fitting the image failed: ${(r.stderr || r.error?.message || '').trim().slice(-200)}`);
+  return readFileSync(dst);
+}
+
 async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult> {
+  const gen = o.gen ?? DEFAULT_IMAGE_GEN, grok = gen.provider === 'grok' ? gen : null, bg = grok ? 'magenta' as const : 'clear' as const;
+  if (grok && !o.xaiKey) throw new Error('The Grok image AI needs XAI_API_KEY in the .env file');
   const f = o.fetch ?? fetch, t0 = Date.now(), dir = o.dir ?? artDir(), part = partFor(o.part);
   // point 923: a merc on the shared set art poses the set's look (its spec and pictures), when the GUI names the set; point 927: or keeps its sprites
   const keepsSprites = part === 'look' || part === 'splash'; // point 1044: the splash part keeps the sprites as the look part does
@@ -259,17 +272,19 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
   };
   const why = (e: unknown): string => (e instanceof Error ? e.message : String(e));
   /** One image call, logged; its png saved as `file`. */
+  const model = imageGenModel(gen), provider = grok ? 'grok' as const : 'openai' as const;
   const image = async (kind: string, label: string, prompt: string, size: string, go: () => ReturnType<typeof generateImage>, file: string): Promise<Buffer> => {
     const t = Date.now();
     try {
       const r = await go();
-      calls.push({ step: kind, model: IMAGE_MODEL, tokensIn: r.usage?.input_tokens ?? 0, tokensOut: r.usage?.output_tokens ?? 0, usd: r.usd, seconds: (Date.now() - t) / 1000 });
+      if (grok) r.png = fitKey(run, r.png, file, size, kind === 'splash'); // point 1559: xAI's JPEG fitted to the size asked; the splash's magenta keyed
+      calls.push({ step: kind, model, tokensIn: r.usage?.input_tokens ?? 0, tokensOut: r.usage?.output_tokens ?? 0, usd: r.usd, seconds: (Date.now() - t) / 1000 });
       writeFileSync(join(run, file), r.png);
-      log(`art-${kind}`, t, { provider: 'openai', model: IMAGE_MODEL, tokensIn: r.usage?.input_tokens ?? 0, tokensOut: r.usage?.output_tokens ?? 0, cost: r.usd,
+      log(`art-${kind}`, t, { provider, model, tokensIn: r.usage?.input_tokens ?? 0, tokensOut: r.usage?.output_tokens ?? 0, cost: r.usd,
         prompt: { system: '', user: prompt }, raw: `saved ${join(run, file)} (${size} png, ${r.png.length} bytes)` });
       return r.png;
     } catch (e) {
-      log(`art-${kind}`, t, { provider: 'openai', model: IMAGE_MODEL, status: 'fallback', error: why(e), prompt: { system: '', user: prompt } });
+      log(`art-${kind}`, t, { provider, model, status: 'fallback', error: why(e), prompt: { system: '', user: prompt } });
       throw new Error(`${label} could not be drawn (${why(e)})`);
     }
   };
@@ -327,7 +342,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       // a kept pose the check failed (the player's whip scene not naming the kit's "bullwhip") fell back to a dealt pose, a new one each redraw
       const checked = checkSpec(curSpec!, deal), drawn = applyLookEdits(curSpec!, input.edits);
       look = { ...cur!.look!, spec: drawn as unknown as Record<string, unknown> };
-      pSplash = splashPrompt(drawn);
+      pSplash = splashPrompt(drawn, false, undefined, bg);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
       save(run, 'look.json', { look, check: checked.check, deal });
     } else if (part === 'sheet') { // point 1258: no writer: the kept poses (with the player's edits) draw the sheet again
@@ -354,7 +369,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       const w = renderWrite(input, deal);
       const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec, deal);
       look = { ...b.look, spec: checked.spec as unknown as Record<string, unknown> };
-      pSplash = part === 'lookonly' ? '' : splashPrompt(checked.spec);
+      pSplash = part === 'lookonly' ? '' : splashPrompt(checked.spec, false, undefined, bg);
       prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n` + (pSplash ? `\n== splash\n${pSplash}\n` : '');
       save(run, 'look.json', { look, check: checked.check, deal });
     }
@@ -370,11 +385,11 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     if (poses) { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
     else {
       step('Drawing splash and faces');
-      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f), 'splash.png');
+      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => (grok ? grokGenerate(o.xaiKey!, grok, pSplash, '1:1', f) : generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.provider === 'gpt' ? gen.quality : undefined)), 'splash.png');
     }
     if (!keepsSprites) {
       step('Drawing the sprite sheet');
-      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque'), 'sheet.png');
+      await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => (grok ? grokEdit(o.xaiKey!, grok, pSheet, [readFileSync(TEMPLATE), splash], f) : editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque', gen.provider === 'gpt' ? gen.quality : undefined)), 'sheet.png');
     }
 
     const report = await runCut(run, input, o, step, keepsSprites ? 'splash' : 'sheet');

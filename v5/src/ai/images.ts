@@ -2,13 +2,14 @@
 //   callOpenaiJson  chat completions in JSON mode at a given reasoning effort (the look write: gpt-6-luna, medium; E-0429 write.py ask)
 //   generateImage   images/generations 1024x1024 (the splash and faces; E-0429 sep.mjs)
 //   editImage       images/edits on input images (the sprite sheet on the template; E-0429 sepsheet.mjs)
-// Images: gpt-image-2.5-sunburst at quality medium only, transparent background, png out; called direct, never batch (D-0581: in-game).
+// Images: gpt-image-2.5-sunburst at the picked quality (medium by default; D-1103 point 1559: or Grok, below), transparent background, png out; called direct, never batch (D-0581: in-game).
 // Prices as E-0429 logged them. `f` is the fetch to use (tests pass a stub; no OpenAI call runs in a unit test).
 
 import { OPENAI_URL } from './openai';
+import { IMAGE_MODEL, grokImageUsd, type GptQuality, type ImageGen } from './imagegen';
+export * from './imagegen';
 
-export const IMAGE_MODEL = 'gpt-image-2.5-sunburst';
-export const IMAGE_QUALITY = 'medium';
+export const IMAGE_QUALITY: GptQuality = 'medium'; // D-1103 point 1559: the default; the settings pick low, medium or high
 const IMAGES_URL = 'https://api.openai.com/v1/images';
 
 export type Fetch = typeof fetch;
@@ -61,18 +62,50 @@ async function imageReply(r: Response): Promise<{ png: Buffer; usage: ImageUsage
 }
 
 /** images/generations: one 1024x1024 transparent png at quality medium. */
-export function generateImage(key: string, prompt: string, f: Fetch = fetch, size = '1024x1024', timeoutMs = 180_000) {
+export function generateImage(key: string, prompt: string, f: Fetch = fetch, size = '1024x1024', timeoutMs = 180_000, quality: GptQuality = IMAGE_QUALITY) {
   return timed(timeoutMs, async signal => imageReply(await f(`${IMAGES_URL}/generations`, {
     method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
-    body: JSON.stringify({ model: IMAGE_MODEL, prompt, size, quality: IMAGE_QUALITY, n: 1, background: 'transparent', output_format: 'png' }),
+    body: JSON.stringify({ model: IMAGE_MODEL, prompt, size, quality, n: 1, background: 'transparent', output_format: 'png' }),
   })));
 }
 
 /** images/edits: the input pngs in order (the template first, then the look reference), one png at quality medium. The sprite sheet
  *  asks for 'opaque' (D-1103 point 1057, E-0462: transparent output makes the sheet's sprites soft; it is drawn on magenta and keyed). */
-export function editImage(key: string, prompt: string, images: Buffer[], size: string, f: Fetch = fetch, timeoutMs = 180_000, background: 'transparent' | 'opaque' = 'transparent') {
+export function editImage(key: string, prompt: string, images: Buffer[], size: string, f: Fetch = fetch, timeoutMs = 180_000, background: 'transparent' | 'opaque' = 'transparent', quality: GptQuality = IMAGE_QUALITY) {
   const fd = new FormData();
-  for (const [k, v] of Object.entries({ model: IMAGE_MODEL, prompt, size, quality: IMAGE_QUALITY, background, output_format: 'png' })) fd.append(k, v);
+  for (const [k, v] of Object.entries({ model: IMAGE_MODEL, prompt, size, quality, background, output_format: 'png' })) fd.append(k, v);
   images.forEach((b, i) => fd.append('image[]', new Blob([new Uint8Array(b)], { type: 'image/png' }), `image${i + 1}.png`));
   return timed(timeoutMs, async signal => imageReply(await f(`${IMAGES_URL}/edits`, { method: 'POST', signal, headers: { authorization: `Bearer ${key}` }, body: fd })));
+}
+
+// ------------------------------------------------------------ D-1103 point 1559: the Grok image calls (the setting: ./imagegen.ts)
+// xAI draws no transparent background and answers JPEG: the caller fits each answer to the size it asked and keys the magenta it asked for.
+
+const XAI_IMAGES_URL = 'https://api.x.ai/v1/images';
+type GrokReply = { data?: { b64_json?: string }[]; error?: string | { message?: string }; code?: string };
+async function grokReply(r: Response, g: Extract<ImageGen, { provider: 'grok' }>): Promise<{ png: Buffer; usage: ImageUsage | null; usd: number }> {
+  const j = await r.json() as GrokReply;
+  if (!r.ok) throw new Error(`xAI image ${r.status}: ${typeof j.error === 'string' ? j.error : j.error?.message ?? j.code ?? 'error'}`);
+  const b = j.data?.[0]?.b64_json;
+  if (!b) throw new Error('xAI image: no image in the answer');
+  return { png: Buffer.from(b, 'base64'), usage: null, usd: grokImageUsd(g) };
+}
+const grokBody = (g: Extract<ImageGen, { provider: 'grok' }>, prompt: string): Record<string, unknown> =>
+  ({ model: g.model, prompt, n: 1, response_format: 'b64_json', resolution: g.resolution, ...(g.model === 'grok-imagine-image-2.0' ? { quality: 'medium' } : {}) });
+/** xAI images/generations: one image at the aspect asked ('1:1' for the splash); the bytes are xAI's (JPEG), the caller fits them. */
+export function grokGenerate(key: string, g: Extract<ImageGen, { provider: 'grok' }>, prompt: string, aspect: string, f: Fetch = fetch, timeoutMs = 180_000) {
+  return timed(timeoutMs, async signal => grokReply(await f(`${XAI_IMAGES_URL}/generations`, {
+    method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
+    body: JSON.stringify({ ...grokBody(g, prompt), aspect_ratio: aspect }),
+  }), g));
+}
+/** xAI images/edits on the input pngs in order (JSON, base64 data URIs; up to five sources, the docs say, in the order sent; the output
+ *  takes the first input's aspect). One input goes as `image`, several as `images` (the docs show no REST example for several: to check
+ *  once the key has credit). */
+export function grokEdit(key: string, g: Extract<ImageGen, { provider: 'grok' }>, prompt: string, images: Buffer[], f: Fetch = fetch, timeoutMs = 180_000) {
+  const src = images.map(b => ({ url: `data:image/png;base64,${b.toString('base64')}`, type: 'image_url' }));
+  return timed(timeoutMs, async signal => grokReply(await f(`${XAI_IMAGES_URL}/edits`, {
+    method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
+    body: JSON.stringify({ ...grokBody(g, prompt), ...(src.length === 1 ? { image: src[0] } : { images: src }) }),
+  }), g));
 }

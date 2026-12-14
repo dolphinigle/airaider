@@ -17,6 +17,8 @@ import type { ScreenProps } from './screens/props';
 import { LeanChips, TicketLine, UnitIcons } from './icons';
 import { Stars } from './ui';
 import { AiLog } from './ai-log';
+import { IMAGE_GEN_PICKS } from '../ai/imagegen';
+import { imageGenPref, onImageGenPref, setImageGenPref } from './imagegen';
 import { SaveSlots } from './SaveSlots';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Modal, MoraleArrow, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
 import './shell.css';
@@ -31,6 +33,28 @@ const PICKS: { m: AiMode; label: string; missing: string }[] = [
   { m: 'codex-luna', label: 'Luna (Codex)', missing: 'the AI proxy found no codex CLI; install Codex and sign in with ChatGPT' },
   { m: 'codex-sol', label: 'Sol (Codex)', missing: 'the AI proxy found no codex CLI; install Codex and sign in with ChatGPT' },
 ];
+/** D-1103 point 1559 (the designer: "image generator ai should be changeable ... grok (both image gens, the cheaper and the standard ones) and
+ *  resolution ... gpt low, gpt medium, gpt hight. default at gpt medium"): the unit art redraw's image AI, and a Grok pick's resolution. */
+export function ImageMenu({ ai }: { ai: GuiAi }) {
+  const [p, setP] = useState(imageGenPref);
+  useEffect(() => onImageGenPref(() => setP(imageGenPref())), []);
+  const set = (x: typeof p): void => setImageGenPref(x);
+  const grokPick = p.pick.startsWith('grok'), can = (id: string): boolean => (id.startsWith('grok') ? ai.available.grok : true);
+  const NOTE: Record<string, string> = { 'gpt-low': 'OpenAI key, cheapest GPT', 'gpt-medium': 'OpenAI key, the default', 'gpt-high': 'OpenAI key, dearest', grok: 'XAI_API_KEY, $0.02 a picture', 'grok-2': 'XAI_API_KEY, $0.06 a picture at 1k, $0.08 at 2k' };
+  return (
+    <Panel icon="🎨" title="Image AI" testid="image-ai">
+      <span className="seg sh-seg" role="radiogroup" aria-label="Image AI">
+        {IMAGE_GEN_PICKS.map(x => <button key={x.id} type="button" role="radio" aria-checked={p.pick === x.id} aria-pressed={p.pick === x.id} disabled={!can(x.id)} data-pick={x.id}
+          {...tip([x.label, NOTE[x.id], !can(x.id) && 'Unavailable: the AI proxy has no XAI_API_KEY'], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
+      </span>
+      {grokPick && <span className="seg sh-seg" role="radiogroup" aria-label="Grok resolution">
+        {(['1k', '2k'] as const).map(r => <button key={r} type="button" role="radio" aria-checked={p.res === r} aria-pressed={p.res === r} data-res={r}
+          {...tip([`Grok at ${r}`, 'the picture is fitted to the game\'s size after'], { named: true })} onClick={() => set({ ...p, res: r })}>{r}</button>)}
+      </span>}
+      <p className="note">For redrawing a unit's art.{grokPick ? ' Grok draws no transparent background: it draws on magenta and the game cuts it out.' : ''}</p>
+    </Panel>
+  );
+}
 /** The AI writer's picks, the 🧾 AI log (as v4's) and, with no proxy, one ⚠ line. Rendered inside the ⚙ drawer and the start
  * screen's Options drawer. */
 export function AiMenu({ ai, busy }: { ai: GuiAi; busy?: number }) {
@@ -271,6 +295,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       <Drawer open={menu} onClose={close} title="Settings" icon="⚙" testid="settings">
         {onLast && <Panel icon="📜" title="Last week"><button type="button" className="btn small" data-testid="menu-last-report" onClick={() => { close(); onLast(); }}>📜 Reread the week {s.report?.week ?? ''} report</button></Panel>}{/* D-1103 point 1299: the last report, top of the menu */}
         <AiMenu ai={ai} busy={ai.mode !== 'off' ? aiBusy : 0} />
+        <ImageMenu ai={ai} />
         <Panel icon="🔊" title="Sound"><SoundControl /></Panel>
         <DifficultyPanel s={s} lower={lower ?? []} send={c => { close(); send?.(c); }} />
         <Panel icon="💾" title="Save slots" testid="slots-panel"><SaveSlots game={s} onLoad={g => { close(); onLoad(g); }} /></Panel>
@@ -553,6 +578,7 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
           </span>
         </Panel>
         <AiMenu ai={ai} />
+        <ImageMenu ai={ai} />
         <Panel icon="💾" title="Saves">
           <span className="row">
             {ok && <button type="button" className="btn small" onClick={() => exportSave(ok)}>💾 Export save</button>}

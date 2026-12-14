@@ -80,7 +80,10 @@ const hurtTears = (sp: ArtSpec) => sp.gender === 'man'
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
 /** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). */
-export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
+/** D-1103 point 1559: `bg` 'magenta' for an image AI with no transparent background (xAI's Grok): the splash and faces drawn on flat
+ *  magenta with a near-black outline, the vignette with a clean edge (no fade into the key colour), keyed after (unitart/fit_key.py). */
+export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: string, bg: 'clear' | 'magenta' = 'clear'): string {
+  const mag = bg === 'magenta';
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
   const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
   const margins = sp.posture
@@ -88,7 +91,8 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
     : 'about a tenth of the image height empty above the head and below the feet and clear space at both sides';
   const setting = sp.vignette?.trim().replace(/[.;]+$/, '') || DEFAULT_VIGNETTE;
   const compact = /^(?:a )?small\b/i.test(setting);
-  const framing = compact
+  const framing = mag ? (compact ? 'Keep the setting compact behind the figure, inside a clean soft-cornered edge.' : 'Fill most of the splash part behind the whole figure, inside a clean soft-cornered edge with plain magenta around it.')
+    : compact
     ? 'Keep the setting compact behind the figure and fade its outline to transparency.'
     : insetLayout ? 'Paint the setting across the interior behind the figure and taper it to full transparency before the clear margin.'
     : 'Fill nearly the entire splash part behind the whole figure, fading to transparency at a narrow outer rim.';
@@ -99,7 +103,7 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
     `Subject: ${subjectFull(sp, Boolean(equipment))}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
     insetLayout
-      ? 'Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a fully transparent margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.'
+      ? `Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a ${mag ? 'plain magenta' : 'fully transparent'} margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.`
       : 'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
     `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
     `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about ${insetLayout ? 'four fifths of the column' : '230 pixels'} wide, with clear empty gaps between them and no lines. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
@@ -110,7 +114,8 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
     RENDER,
     // D-1103 points 1400–1401 and D-1256: a separate setting with transparent edges.
     `Vignette: ${setting}. Paint this as a partial background behind the splash character. ${framing} Keep a softly irregular outline inside the left panel. The four faces have no scenery.`,
-    'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
+    mag ? 'Background: one plain, flat, pure magenta (#FF00FF) everywhere else; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits on it. The character and each portrait are enclosed by a continuous, bold, solid near-black outline that separates them from the magenta all the way round; nothing in the image uses magenta or near-magenta hot pink.'
+      : 'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
   ].join('\n');
 }
 
