@@ -273,6 +273,7 @@ Rules:
 - **Event pictures: a short natural scene as the prompt, a dealt Unit Art Roster actor for the cast only, faces and body language over hand-work, few people in a clean frame, and richness from the place and the finish make the designer's best pictures; field-dump prompts, dealt framings, flat light, forced busy or quiet scenes and actors for every figure each made them worse** (E-0516)
 - **Thrall collar descriptions can vary without changing restraint assignments or frozen receipts.** Deterministic alternation split 857 fresh catalog collars into 428 loose and 429 neutral, and exact prompt comparison isolated the wording in both renderings. (E-0519)
 - **Additive work-art assignments retain the exact original set until the new set is installed.** The 45 Intimidation additions have 450 assignments and all 92 earlier looks retain direct coverage. (E-0518)
+- **Event news lines in batches: one Opus call (thinking off) writes four plain news lines for each of 20 list events with no slot, digit or pronoun faults; the brief names the slots and asks four tellings that lead with different parts of the moment** (E-0527)
 
 ## Doesn't work
 

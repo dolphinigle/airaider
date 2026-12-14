@@ -7,6 +7,9 @@ import { autoPick } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
 import { listEventAsk } from '../src/engine/text/ai';
 import { FACTION } from '../src/engine/data/factions';
+import { LIST_BY_ID } from '../src/engine/events/list/when';
+import { newsLine } from '../src/engine/events/list/fire';
+import NEWS from '../src/engine/data/pools/event-news.json';
 import type { GameState, ReportReq } from '../src/engine/types';
 
 function atReport(seed: number): { s: GameState; r: ReportReq } {
@@ -20,14 +23,15 @@ function atReport(seed: number): { s: GameState; r: ReportReq } {
 }
 
 describe('D-1103 point 1550: the list event re-titled on the report\'s call', () => {
-  it('asks with the moment, the cast and the picture\'s scene; samples name nobody; the reply lands on the post', () => {
+  it('asks with the event\'s news (point 1564: never a take\'s picture line) and the cast; the reply lands on the post', () => {
     let { s, r } = atReport(3);
     const ev = r.event!, post = () => [...(s.events.log ?? []), ...(s.prep?.posted ?? [])].find(x => x.id === ev.id && x.week === ev.week)!;
     expect(post().title).toBe(ev.title);
     const user = promptFor(r).user;
-    expect(user).toContain(`The card's picture shows this scene: ${ev.line}`);
+    expect(user).toContain(`news for the company: ${ev.about}`);
+    expect(user).not.toMatch(/picture|scene/);
+    expect(LIST_BY_ID[ev.id]!.texts.map(x => x.l)).not.toContain(ev.line);
     expect(user).toMatch(/eventTitle: .*eventLine: /);
-    for (const x of ev.samples) expect(x).not.toMatch(/\{[AB]\}/);
     const out: Record<string, unknown> = { eventTitle: 'A Fresh Title', eventLine: 'Something new happened by the fire that night, and everyone there remembered it for a long while after.' };
     r.speakers.forEach((_, i) => { out[`n${i + 1}`] = { text: 'Fine by me.', face: 'happy' }; });
     s = step(s, { t: 'aiText', id: r.id, out }).state;
@@ -50,5 +54,16 @@ describe('D-1103 point 1550: the list event re-titled on the report\'s call', ()
     p.faction = 'jarldom';
     const about = listEventAsk(s)!.about;
     expect(about).toContain(`The faction: the Northern Jarldom. ${FACTION.jarldom!.story}`);
+  });
+  it('point 1564: the news is one of the event\'s written lines, dealt and filled; an unwritten event gives its description', () => {
+    const s = newGame({ seed: 5 }), m = s.roster.mercs[0]!, pool = NEWS as Record<string, string[]>;
+    const fill = (x: string): string => x.replace(/\{A\}/g, m.name);
+    const written = LIST_BY_ID['IT-062']!, line = newsLine(s, written, { A: m.id });
+    expect(pool['IT-062']!.map(fill)).toContain(line);
+    const two = LIST_BY_ID['PR-258']!, l2 = newsLine(s, two, { A: m.id, B: m.id, faction: 'jarldom', other: 'empire' });
+    expect(l2).not.toMatch(/\{/);
+    expect(l2).toMatch(/Northern Jarldom|Eastern Empire/);
+    const bare = Object.values(LIST_BY_ID).find(e => !pool[e.id] && e.ai.includes('{A}'))!;
+    expect(newsLine(s, bare, { A: m.id })).toBe(fill(bare.ai));
   });
 });

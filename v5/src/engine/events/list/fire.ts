@@ -15,7 +15,9 @@
 
 import { P } from '../../params';
 import type { GameEvent, GameState, Merc, PostedEvent } from '../../types';
-import { allUnits, hash } from '../../util';
+import { allUnits, hash, hashPick } from '../../util';
+import { FACTION } from '../../data/factions';
+import NEWS_JSON from '../../data/pools/event-news.json';
 import { seedRng, float, chance } from '../../rng';
 import { genderOf } from '../../relations/kin';
 import { postEvent } from '../post';
@@ -70,6 +72,19 @@ export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
   return null;
 }
 
+const NEWS = NEWS_JSON as Record<string, string[]>;
+const realm = (id: string | undefined): string => (id ? FACTION[id]?.name.replace(/^The /, 'the ') ?? 'a far realm' : 'a far realm');
+/** D-1103 point 1564 (the designer: "event descriptions should be rewritten, and each should have 3-4 possible descriptions and engine deals
+ *  randomly to the ai"): the event's news, one of its three or four written lines (data/pools/event-news.json, E-0527) dealt by hash, its
+ *  slots filled ({A} {B} the cast, {faction} {other} the realms); an event not written yet gives its one-line description. With the AI on
+ *  this is the AI's description of the event (text/ai.ts listEventAsk); with it off, the paper's text. */
+export function newsLine(s: GameState, e: ListEvent, b: Binding): string {
+  const xs = NEWS[e.id], raw = xs?.length ? hashPick(`${s.seed}:news:${e.id}:${s.week}`, xs) : e.ai;
+  const x = raw.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone')
+    .replace(/\{faction\}/g, realm(b.faction)).replace(/\{other\}/g, realm(b.other));
+  return x.replace(/(^|[.!?]\s+)(\p{Ll})/gu, (_, p: string, c: string) => p + c.toUpperCase()); // a realm opening a sentence
+}
+
 /** Fire one list event now: its effects (applyGive), its post with the take's title and line, its picture key and its cast. */
 export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]): PostedEvent {
   const before = new Set((s.events?.conds ?? []).map(c => `${c.id}:${c.target ?? ''}:${c.week}`));
@@ -78,7 +93,8 @@ export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]
   const conds = (s.events?.conds ?? []).filter(c => !before.has(`${c.id}:${c.target ?? ''}:${c.week}`)).map(c => c.id);
   const k = pickTake(s, e, b), t0 = e.texts[k] ?? e.texts[0]!;
   const nm = (x: string): string => x.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone'); // the take's cast slots
-  const t = { t: nm(t0.t), l: nm(t0.l) };
+  // D-1103 point 1564: the take's title, and the event's news (one of its written news lines, dealt), not the take's picture line
+  const t = { t: nm(t0.t), l: newsLine(s, e, b) };
   const people = [b.A, b.B].filter((x): x is string => !!x);
   const st = (s.events ??= { active: [], past: [] });
   st.listDue = { id: e.id, week: s.week, b };

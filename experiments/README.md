@@ -405,4 +405,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0524](E-0524-replace-journey-to-ascend-in-the-autumn-hold-playlist/) | Replace Journey To Ascend in the autumn hold playlist | playtest | done | One Bard Band replaces Journey To Ascend with working autumn playback and unchanged quest assignments. | 2026-12-14 |
 | [E-0525](E-0525-replace-moorland-in-the-autumn-hold-playlist/) | Replace Moorland in the autumn hold playlist | playtest | done | Minstrel replaces Moorland with working autumn playback and unchanged quest assignments. | 2026-12-14 |
 | [E-0526](E-0526-preserve-lavo-zedoary-current-mining-art/) | Preserve Lavo Zedoary current mining art | playtest | done | Preserved Lavo’s exact catfolk miner set as another shared option and retained its written concept for inspiration. | 2026-12-14 |
+| [E-0527](E-0527-event-news-lines-three-or-four-news-descriptions-an-event-th/) | Event news lines: three or four news descriptions an event, the AI's dealt description and the offline text | lab | running |  | 2026-12-14 |
 <!-- index:end -->

@@ -33,14 +33,13 @@ export function reportPrompt(r: ReportReq): AiPrompt {
       `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
     fields.story = str;
   }
-  // D-1103 point 1550 (event-design.md, point 1484): next week's event card re-titled and re-flavored for its cast: its moment in words
-  // (the list's line with the cast named), the cast, and the card's three other takes as samples (style only)
+  // D-1103 point 1550 (event-design.md, point 1484): next week's event card re-titled and re-told for its cast. Point 1564: the AI gets the
+  // event's news (one of its written news lines, dealt) and tells it as news, what happened and what it means; the picture is not described
   if (r.event) {
     const ev = r.event;
     if (!lines.length) lines.push("The week ends at a mercenary company's base.");
-    lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news card for the company: ${ev.about}`, `In it: ${ev.cast}.`, `The card's picture shows this scene: ${ev.line}`,
-      `eventTitle: a new title for that card (not its old one), two to five words, naming nobody. eventLine: that scene as it happens, in your own words, one or two plain sentences, twenty to forty words, past tense, ${ev.names?.length ? `naming only ${ev.names.join(' and ')}` : 'naming nobody'}; no numbers.`, // the context-free read: "the people in it" was read two ways
-      `Cards about other moments, for the style only: ${ev.samples.join(' / ')}`);
+    lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news for the company: ${ev.about}`, `In it: ${ev.cast}.`,
+      `eventTitle: a new title for that news (not its old one), two to five words, naming nobody. eventLine: that news in your own words, as the company's weekly paper tells it: what happened and what it means for the company, one or two plain sentences, fifteen to thirty-five words, past tense, ${ev.names?.length ? `naming only ${ev.names.join(' and ')}` : 'naming nobody'}; no numbers.`);
     fields.eventTitle = str;
     fields.eventLine = str;
   }

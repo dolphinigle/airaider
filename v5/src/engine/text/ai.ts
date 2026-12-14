@@ -377,19 +377,14 @@ export function reportRequest(s: GameState): void {
 export function listEventAsk(s: GameState): ReportReq['event'] | undefined {
   const wk = s.week + 1, prep = s.prep?.week === wk ? s.prep.posted ?? [] : [];
   const e = [...(s.events?.log ?? []), ...prep].find(x => x.paper === wk && x.pic);
-  const d = e && LIST_BY_ID[e.id];
-  if (!e || !d) return undefined;
-  const k = Number(e.pic!.split('-t').pop()) - 1, units = (e.people ?? []).map(id => anyUnit(s, id)).filter((m): m is Merc => !!m);
-  const named = (x: string): string => x.replace(/\{A\}/g, units[0]?.name ?? 'someone').replace(/\{B\}/g, units[1]?.name ?? 'someone');
+  if (!e || !LIST_BY_ID[e.id]) return undefined;
+  const units = (e.people ?? []).map(id => anyUnit(s, id)).filter((m): m is Merc => !!m);
   const cast = units.length ? units.map(m => `${m.name}, ${m.captive ? 'a captive ' : m.thrall ? 'a thrall ' : ''}${genderOf(m) === 'woman' ? 'woman' : 'man'}`).join('; ') : 'the whole company, nobody named';
-  // point 1552: a faction event names its faction (the list's lines say "the envoy's realm"); point 1553: and gives its story (the
-  // designer: "the faction name/lroe should be given tot he ai flavor maker instead" of rewriting the written lines)
+  // point 1552: a faction event names its faction; point 1553: and gives its story (the designer: "the faction name/lroe should be given
+  // tot he ai flavor maker instead"). D-1103 point 1564: the news is the post's line, one of the event's written news lines dealt by
+  // fire.ts newsLine (the designer: "each should have 3-4 possible descriptions and engine deals randomly to the ai"); no take's picture line
   const f = e.faction ? FACTION[e.faction] : undefined;
-  return { id: e.id, week: e.week, title: e.title, line: e.line, about: `${named(d.ai)}${f ? ` The faction: the ${f.name.replace(/^The /, '')}. ${f.story}` : ''}`, cast, ...(units.length ? { names: units.map(m => m.name) } : {}), good: d.good,
-    // the other takes are drawn for other genders: their cast slots read as a man or a woman, so the samples name nobody and mislead no pronoun
-    samples: d.texts.map((t, i) => ({ t, g: d.takes[i] })).filter((_, i) => i !== k).map(({ t, g }) => { const w = (x: string): string => x
-      .replace(/\{(A|B)\}/g, (_, r: 'A' | 'B') => (g?.[r] === 'f' ? 'a woman' : 'a man')).replace(/(^|[.!?]\s+|["“]\s*)a (woman|man)\b/g, (_, p0: string, x: string) => `${p0}A ${x}`);
-      return `${w(t.t)}: ${w(t.l)}`; }) };
+  return { id: e.id, week: e.week, title: e.title, line: e.line, about: `${e.line}${f ? ` The faction: the ${f.name.replace(/^The /, '')}. ${f.story}` : ''}`, cast, ...(units.length ? { names: units.map(m => m.name) } : {}), good: e.good !== false };
 }
 /** D-1103 point 1140 (the designer: "(and make note that they are thralls)"): a thrall speaker's status after its name; '' for a merc. */
 export const thrallWords = (m: Merc | undefined): string => (m?.thrall ? ', a thrall' : '');
