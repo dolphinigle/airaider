@@ -6,7 +6,7 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
-import { editImage, generateImage, grokEdit, grokGenerate, imageUsd, parseImageGen, textUsd, type Fetch } from '../src/ai/images';
+import { editImage, generateImage, grokEdit, grokGenerate, imageUsd, parseArtWriter, parseImageGen, textUsd, type Fetch } from '../src/ai/images';
 import { EventEmitter } from 'node:events';
 import { PassThrough } from 'node:stream';
 import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, setWrittenLook, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, type RegenResult } from '../server/unitart';
@@ -97,6 +97,13 @@ describe('D-1103 point 1559: the image AI picked', () => {
     expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' })).toEqual({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' });
     expect(parseImageGen({ provider: 'gpt', quality: 'ultra' })).toBeNull();
     expect(parseImageGen({ provider: 'grok', model: 'grok-9', resolution: '1k' })).toBeNull();
+  });
+});
+
+describe('D-1103 point 1560: the look and pose writer picked', () => {
+  it('a request\'s writer is checked', () => {
+    expect(['luna', 'sonnet', 'haiku', 'grok', 'grok-sub'].map(parseArtWriter)).toEqual(['luna', 'sonnet', 'haiku', 'grok', 'grok-sub']);
+    expect(parseArtWriter('codex-sol')).toBeNull();
   });
 });
 

@@ -28,6 +28,11 @@ import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSet, LookEdits, UnitLook } from '../src/engine/types';
 import type { AiCallRecord } from '../src/ai/types';
+import { callClaude } from '../src/ai/claude';
+import { callGrokCli } from '../src/ai/grokcli';
+import { PROVIDERS } from '../src/ai/providers';
+import { callXai } from '../src/ai/xai';
+import { DEFAULT_ART_WRITER, type ArtWriter } from '../src/ai/imagegen';
 import { DEFAULT_IMAGE_GEN, callOpenaiJson, editImage, generateImage, grokEdit, grokGenerate, imageGenModel, type Fetch, type ImageGen } from '../src/ai/images';
 import { limiter } from '../src/ai/claude';
 import { build, buildPoses, type ArtSpec } from '../src/unitart/build';
@@ -83,7 +88,8 @@ export interface RegenOpts {
   set?: string;                                  // with no current art, the shared set the merc shows (SET_BASE): 'sprites' poses its look (point 923), 'look' keeps its sprites (point 927)
   log?: (r: AiCallRecord) => void;               // the AI log (the proxy and the CLI: logToFile)
   gen?: ImageGen;                                // D-1103 point 1559: the image AI (default GPT medium)
-  xaiKey?: string;                               // its key when the image AI is Grok
+  xaiKey?: string;                               // its key when the image AI is Grok (or the writer)
+  writer?: ArtWriter;                            // D-1103 point 1560: the look and pose writer (default Luna)
 }
 interface Call { step: string; model: string; tokensIn: number; tokensOut: number; usd: number; seconds: number }
 
@@ -227,6 +233,24 @@ export function setWrittenLook(base: string): LookEdits | null {
   } catch { return null; }
 }
 
+/**
+ * D-1103 point 1560: one look or pose write on the picked writer, one JSON object back (single-shot: a reply that is not one fails the run).
+ * Luna through the OpenAI API (medium); Sonnet and Haiku through the claude CLI with an any-object schema; Grok through the xAI API in
+ * JSON-object mode at low reasoning; Grok (subscription) through the grok CLI (the object read out of its reply).
+ */
+async function writeJson(writer: ArtWriter, o: RegenOpts, w: { system: string; user: string }, f: Fetch):
+  Promise<{ json: Record<string, unknown>; text: string; tokensIn: number; tokensOut: number; usd: number; model?: string }> {
+  if (writer === 'luna') return callOpenaiJson(o.key, w.system, w.user, { model: WRITE_CALL.model, effort: WRITE_CALL.reasoning_effort }, f);
+  const p = { name: 'art_write', system: w.system, user: w.user, schema: { type: 'object' } }, long = 180_000;
+  const r = writer === 'grok' ? await callXai(o.xaiKey!, p, PROVIDERS.grok.model, long, { object: true, effort: 'low' })
+    : writer === 'grok-sub' ? await callGrokCli(p, PROVIDERS['grok-sub'].model, long)
+    : await callClaude(p, writer, PROVIDERS[writer].model, long);
+  let json: unknown;
+  try { json = JSON.parse(r.text); } catch { json = null; }
+  if (!json || typeof json !== 'object' || Array.isArray(json)) throw new Error('not a JSON object');
+  return { json: json as Record<string, unknown>, text: r.text, tokensIn: r.tokensIn, tokensOut: r.tokensOut, usd: r.usd ?? 0, ...(r.model ? { model: r.model } : {}) };
+}
+
 const FIT_KEY_PY = resolve(HERE, 'unitart/fit_key.py');
 /** D-1103 point 1559: an xAI answer (JPEG, its own size) kept raw as <file>.raw, fitted to `size` as a png, the splash's magenta keyed. */
 function fitKey(run: string, raw: Buffer, file: string, size: string, key: boolean): Buffer {
@@ -289,16 +313,18 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     }
   };
   /** The writer call (the look, or the poses), logged. */
+  const writer = o.writer ?? DEFAULT_ART_WRITER;
+  if ((writer === 'grok') && !o.xaiKey) throw new Error('The Grok writer needs XAI_API_KEY in the .env file');
   const write = async (kind: string, w: { system: string; user: string }, label: string): Promise<Record<string, unknown>> => {
-    const t = Date.now();
+    const t = Date.now(), wModel = writer === 'luna' ? WRITE_CALL.model : writer === 'grok' ? PROVIDERS.grok.model : PROVIDERS[writer].model;
     try {
-      const ans = await callOpenaiJson(o.key, w.system, w.user, { model: WRITE_CALL.model, effort: WRITE_CALL.reasoning_effort }, f);
-      calls.push({ step: kind, model: WRITE_CALL.model, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, usd: ans.usd, seconds: (Date.now() - t) / 1000 });
-      log(`art-${kind}`, t, { provider: 'luna', model: WRITE_CALL.model, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, cost: ans.usd, prompt: w, raw: ans.text });
+      const ans = await writeJson(writer, o, w, f);
+      calls.push({ step: kind, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, usd: ans.usd, seconds: (Date.now() - t) / 1000 });
+      log(`art-${kind}`, t, { provider: writer, model: ans.model ?? wModel, tokensIn: ans.tokensIn, tokensOut: ans.tokensOut, cost: writer === 'luna' || writer === 'grok' ? ans.usd : 'subscription', prompt: w, raw: ans.text });
       save(run, 'answer.json', ans.json);
       return ans.json;
     } catch (e) {
-      log(`art-${kind}`, t, { provider: 'luna', model: WRITE_CALL.model, status: 'fallback', error: why(e), prompt: w });
+      log(`art-${kind}`, t, { provider: writer, model: wModel, status: 'fallback', error: why(e), prompt: w });
       throw new Error(`${label} gave no usable answer (${why(e)})`);
     }
   };

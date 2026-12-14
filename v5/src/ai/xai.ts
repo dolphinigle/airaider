@@ -9,11 +9,12 @@ import type { AiPrompt, AiReply } from './types';
 export const XAI_URL = 'https://api.x.ai/v1/chat/completions';
 
 /** POST one prompt to xAI with a key (the proxy; never the browser). tokensOut counts the reasoning too; usd is xAI's cost_in_usd_ticks (1e-10 USD). */
-export async function callXai(key: string, p: AiPrompt, model: string, timeoutMs = P.ai.timeoutMs): Promise<AiReply> {
+/** D-1103 point 1560: `o.object` asks for any JSON object (json_object: the unit art's look and pose writer has no schema), `o.effort` its reasoning. */
+export async function callXai(key: string, p: AiPrompt, model: string, timeoutMs = P.ai.timeoutMs, o: { object?: boolean; effort?: string } = {}): Promise<AiReply> {
   const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), timeoutMs);
   try {
-    const body = { model, reasoning_effort: P.ai.grokEffort, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }],
-      response_format: { type: 'json_schema', json_schema: { name: p.name, strict: true, schema: p.schema } } };
+    const body = { model, reasoning_effort: o.effort ?? P.ai.grokEffort, messages: [{ role: 'system', content: p.system }, { role: 'user', content: p.user }],
+      response_format: o.object ? { type: 'json_object' } : { type: 'json_schema', json_schema: { name: p.name, strict: true, schema: p.schema } } };
     const r = await fetch(XAI_URL, { method: 'POST', headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` }, body: JSON.stringify(body), signal: ctl.signal });
     const j = await r.json() as { choices?: { message?: { content?: string; refusal?: string } }[]; usage?: { prompt_tokens?: number; completion_tokens?: number; completion_tokens_details?: { reasoning_tokens?: number }; cost_in_usd_ticks?: number }; error?: string | { message?: string }; model?: string };
     if (!r.ok) throw new Error(`xAI ${r.status}: ${typeof j.error === 'string' ? j.error : j.error?.message ?? 'error'}`);

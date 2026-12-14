@@ -26,7 +26,7 @@ import { callClaude, claudeBin } from '../src/ai/claude';
 import { loadKey, logToFile, resetLog, tailLog } from '../src/ai/node';
 import { callXai } from '../src/ai/xai';
 import { callGrokCli, grokBin } from '../src/ai/grokcli';
-import { DEFAULT_IMAGE_GEN, parseImageGen } from '../src/ai/imagegen';
+import { DEFAULT_ART_WRITER, DEFAULT_IMAGE_GEN, parseArtWriter, parseImageGen } from '../src/ai/imagegen';
 import { callCodex, codexBin } from '../src/ai/codex';
 import { PROVIDERS, isClaudeProvider, isCodexProvider, isProvider } from '../src/ai/providers';
 import type { AiCallRecord, AiPrompt } from '../src/ai/types';
@@ -70,7 +70,12 @@ createServer(async (req, res) => {
       return send(res, 200, await callOpenai(key, prompt, model ?? P.ai.model));
     }
     if (req.method === 'POST' && req.url === '/ai/art/start') { // D-1215: the unit art regenerate
-      const { input, part, current, set, gen: genRaw } = JSON.parse(await body(req)) as { input?: ArtInput; part?: RegenPart; current?: RegenOpts['current']; set?: unknown; gen?: unknown };
+      const { input, part, current, set, gen: genRaw, writer: wRaw } = JSON.parse(await body(req)) as { input?: ArtInput; part?: RegenPart; current?: RegenOpts['current']; set?: unknown; gen?: unknown; writer?: unknown };
+      const writer = wRaw == null ? DEFAULT_ART_WRITER : parseArtWriter(wRaw); // D-1103 point 1560: the look and pose writer picked in the settings
+      if (!writer) return send(res, 400, { error: 'unknown look writer' });
+      if (writer === 'grok' && !xai) return send(res, 503, { error: 'The Grok writer needs XAI_API_KEY in the .env file' });
+      if ((writer === 'sonnet' || writer === 'haiku') && !claude) return send(res, 503, { error: 'The Claude writer needs the claude CLI' });
+      if (writer === 'grok-sub' && !grokCli) return send(res, 503, { error: 'The Grok (subscription) writer needs the grok CLI' });
       const gen = genRaw == null ? DEFAULT_IMAGE_GEN : parseImageGen(genRaw); // D-1103 point 1559: the image AI picked in the settings
       if (!gen) return send(res, 400, { error: 'unknown image AI' });
       if (gen.provider === 'grok' && !xai) return send(res, 503, { error: 'The Grok image AI needs XAI_API_KEY in the .env file' });
@@ -78,7 +83,7 @@ createServer(async (req, res) => {
       if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || !(input.heightCm > 0 && input.heightCm < 1000) || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
       if (part != null && !(part in STEP_LABELS)) return send(res, 400, { error: `unknown part ${String(part)}` });
       const cur = current?.art && typeof current.art.base === 'string' ? current : undefined, shared = typeof set === 'string' && SET_BASE.test(set) ? set : undefined;
-      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, gen, ...(xai ? { xaiKey: xai } : {}), onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part)].length) });
+      return send(res, 200, { job: startJob(onStep => regenerate(input, { key, gen, writer, ...(xai ? { xaiKey: xai } : {}), onStep, log: logToFile, ...(part ? { part } : {}), ...(cur ? { current: cur } : {}), ...(shared ? { set: shared } : {}) }), Date.now(), STEP_LABELS[partFor(part)].length) });
     }
     if (req.method === 'GET' && req.url?.split('?')[0] === '/ai/art/look') { // D-1103 point 1044: the written look a shared art was drawn from, for the merc card
       const set = new URL(req.url, 'http://x').searchParams.get('set') ?? '';
