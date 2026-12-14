@@ -909,3 +909,12 @@ The quest's flavor (its card hook, the run call's intro and room lines, the stoc
 The designer, verbatim: "add todo: quest flavor text should also be different if the quest originates from a conflict".
 
 A faction quest dealt by a relation event (a war, a trade war, a cold war between two factions: D-1124, factions/relations.ts questWar) reads like any quest of its client. Its card hook, intro and lines should say what the conflict is and whose side the company takes (the quest-start comment already can, D-1103 point 1330), with their own pool keyed by the conflict's shape (war, trade war, cold war, alliance).
+
+## FT-103 — Grok experiments, once the xAI key has credit: its pictures (magenta vs transparent, splash and sprites) and grok-4.3 vs the newest Grok on structured answers
+
+**Status:** waiting (the xAI key has no credit: every call answers 403 spending-limit) · **Reported:** 2026-12-14
+
+The designer, verbatim: "add a todo after i put some $ into groke: experiment with the image generator (in particular transparent background / magenta, same for sprites), and experiment with 4.3 vs latest grok in say structured formats".
+
+1. **Pictures** (D-1103 points 1559-1560: the Art AI setting's Grok Imagine and Grok Imagine 2.0): xAI documents no transparent background and answers JPEG, so the splash is drawn on magenta and keyed (`server/unitart/fit_key.py`) and the sheet keyed by cut.py. Test both models at 1k and 2k on a few mercs: whether any wording gets a real transparent background, how clean the magenta key is on JPEG (fringe, despill, the vignette's edge), the sprite sheet on the template (the several-image edit's REST shape is undocumented: `images` as sent), and the cut's code checks and Haiku reads against GPT medium. An experiment record (`rec.mjs experiment`), samples to the designer.
+2. **Text**: grok-4.3 (the chat's and the API writer's, the cheapest) against the newest Grok (grok-4.7 on the API; grok-4.5 and 4.6 are listed too) on the game's structured prompts: the chat (strict JSON schema), the unit art's look and pose write (any JSON object), a quest or report prompt; per model the share that parses and passes the engine's checks, the voice, the time and xAI's cost (`cost_in_usd_ticks`), at reasoning none and low.

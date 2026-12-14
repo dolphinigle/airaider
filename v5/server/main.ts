@@ -76,6 +76,7 @@ createServer(async (req, res) => {
       if (writer === 'grok' && !xai) return send(res, 503, { error: 'The Grok writer needs XAI_API_KEY in the .env file' });
       if ((writer === 'sonnet' || writer === 'haiku') && !claude) return send(res, 503, { error: 'The Claude writer needs the claude CLI' });
       if (writer === 'grok-sub' && !grokCli) return send(res, 503, { error: 'The Grok (subscription) writer needs the grok CLI' });
+      if ((writer === 'codex-luna' || writer === 'codex-sol') && !codex) return send(res, 503, { error: 'The Codex writer needs the codex CLI' });
       const gen = genRaw == null ? DEFAULT_IMAGE_GEN : parseImageGen(genRaw); // D-1103 point 1559: the image AI picked in the settings
       if (!gen) return send(res, 400, { error: 'unknown image AI' });
       if (gen.provider === 'grok' && !xai) return send(res, 503, { error: 'The Grok image AI needs XAI_API_KEY in the .env file' });

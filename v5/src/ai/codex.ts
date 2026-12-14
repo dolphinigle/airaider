@@ -15,6 +15,7 @@ export function codexBin(): string | null {
   return null;
 }
 
+/** `schema` '': no --output-schema (D-1103 point 1562: the unit art writer's any-object answer; OpenAI's structured output needs every object's properties). */
 export function codexArgs(provider: CodexProvider, schema: string, instructions: string, model = PROVIDERS[provider].model): string[] {
   return [
     'exec', '--ignore-user-config', '--ignore-rules', '--ephemeral', '--skip-git-repo-check', '--sandbox', 'read-only',
@@ -22,7 +23,7 @@ export function codexArgs(provider: CodexProvider, schema: string, instructions:
     '-c', 'forced_login_method="chatgpt"', '-c', 'model_provider="openai"', '-c', 'web_search="disabled"',
     '-c', `model_reasoning_effort=${JSON.stringify(PROVIDERS[provider].effort)}`,
     '-c', `model_instructions_file=${JSON.stringify(instructions)}`,
-    '--model', model, '--output-schema', schema, '--json', '-',
+    '--model', model, ...(schema ? ['--output-schema', schema] : []), '--json', '-',
   ];
 }
 
@@ -39,7 +40,8 @@ export function parseCodexOutput(stdout: string): AiReply {
     }
   }
   if (!completed) throw new Error(`codex: ${failure ?? 'no completed turn'}`.slice(0, 300));
-  const out: unknown = JSON.parse(text);
+  const a = text.indexOf('{'), b = text.lastIndexOf('}'); // a free answer (no schema) may wrap its object in a fence
+  const out: unknown = JSON.parse(a >= 0 && b > a ? text.slice(a, b + 1) : text);
   if (!out || typeof out !== 'object' || Array.isArray(out)) throw new Error('codex: no structured output');
   return { text: JSON.stringify(out), tokensIn, tokensOut };
 }
@@ -51,11 +53,12 @@ export async function callCodex(p: AiPrompt, provider: CodexProvider, model = PR
   if (!bin) throw new Error('codex: CLI not found (install Codex and sign in with ChatGPT)');
   return queue(() => new Promise((ok, no) => {
     const dir = mkdtempSync(join(tmpdir(), 'airaider-codex-')), schema = join(dir, 'schema.json'), instructions = join(dir, 'instructions.txt');
-    writeFileSync(schema, JSON.stringify(p.schema));
+    const loose = !(p.schema as { properties?: unknown }).properties; // point 1562: an any-object prompt asks without a schema
+    if (!loose) writeFileSync(schema, JSON.stringify(p.schema));
     writeFileSync(instructions, p.system); // Replace the coding-agent preamble with this artifact's existing game prompt.
     const env = { ...process.env };
     delete env.OPENAI_API_KEY; delete env.CODEX_API_KEY; delete env.OPENAI_BASE_URL;
-    const child = spawn(bin, codexArgs(provider, schema, instructions, model), { cwd: dir, env, stdio: ['pipe', 'pipe', 'pipe'] });
+    const child = spawn(bin, codexArgs(provider, loose ? '' : schema, instructions, model), { cwd: dir, env, stdio: ['pipe', 'pipe', 'pipe'] });
     let out = '', err = '', done = false;
     const finish = (f: () => void): void => {
       if (done) return;

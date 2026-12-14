@@ -102,8 +102,9 @@ describe('D-1103 point 1559: the image AI picked', () => {
 
 describe('D-1103 point 1560: the look and pose writer picked', () => {
   it('a request\'s writer is checked', () => {
-    expect(['luna', 'sonnet', 'haiku', 'grok', 'grok-sub'].map(parseArtWriter)).toEqual(['luna', 'sonnet', 'haiku', 'grok', 'grok-sub']);
-    expect(parseArtWriter('codex-sol')).toBeNull();
+    const all = ['luna', 'sonnet', 'haiku', 'codex-luna', 'codex-sol', 'grok', 'grok-sub'];
+    expect(all.map(parseArtWriter)).toEqual(all);
+    expect(parseArtWriter('off')).toBeNull();
   });
 });
 

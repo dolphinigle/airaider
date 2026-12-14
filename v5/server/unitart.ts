@@ -30,6 +30,7 @@ import type { ArtSet, LookEdits, UnitLook } from '../src/engine/types';
 import type { AiCallRecord } from '../src/ai/types';
 import { callClaude } from '../src/ai/claude';
 import { callGrokCli } from '../src/ai/grokcli';
+import { callCodex } from '../src/ai/codex';
 import { PROVIDERS } from '../src/ai/providers';
 import { callXai } from '../src/ai/xai';
 import { DEFAULT_ART_WRITER, type ArtWriter } from '../src/ai/imagegen';
@@ -244,6 +245,7 @@ async function writeJson(writer: ArtWriter, o: RegenOpts, w: { system: string; u
   const p = { name: 'art_write', system: w.system, user: w.user, schema: { type: 'object' } }, long = 180_000;
   const r = writer === 'grok' ? await callXai(o.xaiKey!, p, PROVIDERS.grok.model, long, { object: true, effort: 'low' })
     : writer === 'grok-sub' ? await callGrokCli(p, PROVIDERS['grok-sub'].model, long)
+    : writer === 'codex-luna' || writer === 'codex-sol' ? await callCodex(p, writer, PROVIDERS[writer].model, long) // point 1562: no schema, the object read out of its answer
     : await callClaude(p, writer, PROVIDERS[writer].model, long);
   let json: unknown;
   try { json = JSON.parse(r.text); } catch { json = null; }

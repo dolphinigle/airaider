@@ -37,13 +37,16 @@ export const grokImageUsd = (g: Extract<ImageGen, { provider: 'grok' }>): number
 // answers one JSON object (no schema; build.ts reads it): Luna is gpt-6-luna at medium through the OpenAI API (the default, E-0429's);
 // Sonnet and Haiku through the claude CLI (the subscription); Grok is grok-4.3 at low reasoning through the xAI API (XAI_API_KEY); Grok
 // (subscription) through the grok CLI.
-export type ArtWriter = 'luna' | 'sonnet' | 'haiku' | 'grok' | 'grok-sub';
+// D-1103 point 1562 (the designer: "it should provide the same option as ai writer PLUS groks"): the AI writer's five, then the two Groks
+export type ArtWriter = 'luna' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok' | 'grok-sub';
 export const DEFAULT_ART_WRITER: ArtWriter = 'luna';
 export const ART_WRITER_PICKS: { id: ArtWriter; label: string; note: string }[] = [
   { id: 'luna', label: 'Luna', note: 'gpt-6-luna, OpenAI key, about $0.002 a write' },
   { id: 'sonnet', label: 'Sonnet', note: 'the claude CLI, your Claude subscription' },
   { id: 'haiku', label: 'Haiku', note: 'the claude CLI, your Claude subscription' },
-  { id: 'grok', label: 'Grok', note: 'grok-4.3, XAI_API_KEY, paid per write' },
-  { id: 'grok-sub', label: 'Grok (subscription)', note: 'the grok CLI, your Grok plan; slow' },
+  { id: 'codex-luna', label: 'Luna (Codex)', note: 'the codex CLI, your ChatGPT plan' },
+  { id: 'codex-sol', label: 'Sol (Codex)', note: 'the codex CLI, your ChatGPT plan' },
+  { id: 'grok', label: 'Grok', note: 'grok-4.3 (xAI\'s cheapest), XAI_API_KEY, paid per write' },
+  { id: 'grok-sub', label: 'Grok (subscription)', note: 'grok-4.7 (the grok CLI\'s only model), your Grok plan; slow' },
 ];
 export const parseArtWriter = (v: unknown): ArtWriter | null => (ART_WRITER_PICKS.some(p => p.id === v) ? v as ArtWriter : null);
