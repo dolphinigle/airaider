@@ -7,6 +7,7 @@ import { homedir } from 'node:os';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { callXai } from './xai';
+import { callGrokCli, grokBin } from './grokcli';
 import { callOpenai } from './openai';
 import { claudeBin, claudeTransport } from './claude';
 import { isClaudeProvider, isCodexProvider } from './providers';
@@ -34,6 +35,7 @@ export const openaiTransport = (key: string): Transport => (p, model) => callOpe
 export function nodeTransport(provider: Provider): { transport: Transport } | { missing: string } {
   if (isCodexProvider(provider)) return codexBin() ? { transport: codexTransport(provider) } : { missing: 'no codex CLI found (sign in with ChatGPT)' };
   if (provider === 'grok') { const k = loadKey('XAI_API_KEY'); return k ? { transport: (p, model) => callXai(k, p, model) } : { missing: 'no XAI_API_KEY found' }; } // point 1546
+  if (provider === 'grok-sub') return grokBin() ? { transport: (p, model) => callGrokCli(p, model) } : { missing: 'no grok CLI found' }; // point 1554
   if (isClaudeProvider(provider)) return claudeBin() ? { transport: claudeTransport(provider) } : { missing: 'no claude CLI found' };
   const key = loadKey();
   return key ? { transport: openaiTransport(key) } : { missing: 'no OPENAI_API_KEY found' };

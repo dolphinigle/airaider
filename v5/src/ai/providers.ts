@@ -6,7 +6,7 @@
 
 import { P } from '../engine/params';
 
-export type Provider = 'luna' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok'; // grok: point 1546, the chat's only, when asked
+export type Provider = 'luna' | 'sonnet' | 'haiku' | 'codex-luna' | 'codex-sol' | 'grok' | 'grok-sub'; // grok: point 1546, the chat's only, when asked; grok-sub: point 1554, the same on the Grok CLI's subscription
 export type ClaudeProvider = 'sonnet' | 'haiku';
 export type CodexProvider = 'codex-luna' | 'codex-sol';
 // parallel: the claude providers' own queue (D-0211: Sonnet 2; D-0275: Haiku is light, 3); CLAUDE_PARALLEL caps them together
@@ -17,10 +17,12 @@ export const PROVIDERS: Record<Provider, { label: string; model: string; effort?
   'codex-luna': { label: 'Luna (Codex)', model: 'gpt-6-luna', effort: 'low', parallel: 2 },
   'codex-sol': { label: 'Sol (Codex)', model: 'gpt-6.1-sol', effort: 'low', parallel: 2 },
   grok: { label: 'Grok', model: 'grok-4.3', effort: 'none' }, // point 1546: never a game-wide mode (AI_MODES leaves it out), only the talk's toggle
+  'grok-sub': { label: 'Grok (subscription)', model: 'grok-4.7' }, // point 1554: the talk's toggle only; the grok CLI (src/ai/grokcli.ts)
 };
 export const DEFAULT_PROVIDER: Provider = 'luna';
 export const CLAUDE_PARALLEL = 4; // at most 4 claude processes on the machine at once, whatever the provider (a 4-core machine); the rest wait
 export const isProvider = (v: unknown): v is Provider => typeof v === 'string' && Object.hasOwn(PROVIDERS, v);
 export const isClaudeProvider = (v: unknown): v is ClaudeProvider => v === 'sonnet' || v === 'haiku';
 export const isCodexProvider = (v: unknown): v is CodexProvider => v === 'codex-luna' || v === 'codex-sol';
-export const emptyProviders = (): Record<Provider, boolean> => ({ luna: false, sonnet: false, haiku: false, 'codex-luna': false, 'codex-sol': false, grok: false });
+export const emptyProviders = (): Record<Provider, boolean> => ({ luna: false, sonnet: false, haiku: false, 'codex-luna': false, 'codex-sol': false, grok: false, 'grok-sub': false });
+export const isGrokProvider = (v: unknown): v is 'grok' | 'grok-sub' => v === 'grok' || v === 'grok-sub';

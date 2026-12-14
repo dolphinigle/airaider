@@ -180,3 +180,23 @@ describe('D-1103 point 1546: Grok is the talk\'s only', () => {
     expect(PROVIDERS.grok.model).toBe('grok-4.3');
   });
 });
+
+// D-1103 point 1554 (the designer: "can you giving chat an option to also use the grok sub intsead of grok api")
+describe('D-1103 point 1554: the talk\'s Grok on the subscription (the grok CLI)', () => {
+  it('is never a game-wide AI mode either', async () => {
+    const { AI_MODES } = await import('../src/ai');
+    expect(AI_MODES).not.toContain('grok-sub');
+  });
+  it('puts the system prompt, the user part and the schema in one message; reads the reply\'s JSON object', async () => {
+    const { grokCliArgs, parseGrokCliOutput } = await import('../src/ai/grokcli');
+    const args = grokCliArgs({ name: 'chat', system: 'SYS', user: 'USER', schema: { type: 'object' } });
+    const msg = args[args.indexOf('-p') + 1]!;
+    expect(msg.indexOf('SYS')).toBeLessThan(msg.indexOf('USER'));
+    expect(msg).toContain('{"type":"object"}');
+    expect(args).toContain('--verbatim');
+    const r = parseGrokCliOutput(JSON.stringify({ type: 'result', result: 'Here:\n```json\n{"text": "Aye.", "face": "happy"}\n```', usage: { inputTokens: 10, cacheReadTokens: 5, outputTokens: 3, reasoningTokens: 2 }, modelUsage: { 'grok-4.7': {} } }));
+    expect(JSON.parse(r.text)).toEqual({ text: 'Aye.', face: 'happy' });
+    expect([r.tokensIn, r.tokensOut, r.model]).toEqual([15, 5, 'grok-4.7']);
+    expect(() => parseGrokCliOutput(JSON.stringify({ type: 'error', message: 'no plan' }))).toThrow(/no plan/);
+  });
+});

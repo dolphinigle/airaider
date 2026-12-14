@@ -29,8 +29,16 @@ function Face({ m, face, size }: { m: Merc; face?: string; size: 'big' | 'small'
 /** A line's words, an action between asterisks in italics (*scratches an ear*). */
 const Said = ({ text }: { text: string }) => <>{text.split(/(\*[^*]+\*)/g).map((p, i) => (/^\*[^*]+\*$/.test(p) ? <em key={i} className="ch-act">{p.slice(1, -1)}</em> : <span key={i}>{p}</span>))}</>;
 
-/** D-1103 point 1546: the talk's Grok switch (on: this browser's talks ask Grok; off: the AI chosen in Settings) and whether the proxy holds its key. */
-export interface ChatGrok { on: boolean; ok: boolean; set: (on: boolean) => void }
+/** D-1103 point 1546: the talk's Grok switch (on: this browser's talks ask Grok; off: the AI chosen in Settings) and what the proxy can
+ *  serve; point 1554: Grok through the xAI API (paid per line) or the grok CLI on the subscription. */
+export interface ChatGrok { pick: 'off' | 'api' | 'sub'; api: boolean; sub: boolean; set: (p: 'off' | 'api' | 'sub') => void }
+const GROK_LABEL = { off: '⚡ Grok: off', api: '⚡ Grok: API', sub: '⚡ Grok: subscription' } as const;
+const GROK_SAYS = { off: 'Replies come from the AI chosen in Settings.', api: 'Replies come from Grok through the xAI API (paid per line, chat only).', sub: 'Replies come from Grok on your Grok subscription, through the grok CLI (chat only; about 15 s a line).' } as const;
+/** the next pick on a click: off, API, subscription, off, skipping what the proxy cannot serve */
+function nextGrok(g: ChatGrok): ChatGrok['pick'] {
+  const order = (['off', 'api', 'sub'] as const).filter(p => p === 'off' || g[p]);
+  return order[(order.indexOf(g.pick) + 1) % order.length] ?? 'off';
+}
 
 function Talk({ s, m, av, act, aiOn, grok }: { s: GameState; m: Merc; av: Merc; act: (cmd: Command) => StepResult | null; aiOn: boolean; grok?: ChatGrok }) {
   const c = m.chat, lines: ChatLine[] = c?.lines ?? [];
@@ -62,9 +70,9 @@ function Talk({ s, m, av, act, aiOn, grok }: { s: GameState; m: Merc; av: Merc; 
       <div className="ch-stage">
         <Face m={m} face={waiting ? undefined : last?.face} size="big" />
         <div className="ch-who"><b>{m.name}</b><span>{m.thrall ? 'thrall' : 'merc'} · talking with {av.name.split(' ')[0]}</span></div>
-        {grok && <button type="button" className={`btn small${grok.on ? ' on' : ''}`} data-testid="chat-grok" aria-pressed={grok.on} disabled={!grok.ok}
-          title={grok.ok ? (grok.on ? 'Replies come from Grok (paid per line, chat only). Click to use the AI chosen in Settings.' : 'Replies come from the AI chosen in Settings. Click to use Grok for this chat (paid per line).') : 'Grok needs XAI_API_KEY in the .env file'}
-          onClick={() => grok.set(!grok.on)}>{grok.on ? '⚡ Grok: on' : '⚡ Grok: off'}</button>}
+        {grok && <button type="button" className={`btn small${grok.pick !== 'off' ? ' on' : ''}`} data-testid="chat-grok" data-pick={grok.pick} aria-pressed={grok.pick !== 'off'} disabled={!grok.api && !grok.sub}
+          title={grok.api || grok.sub ? `${GROK_SAYS[grok.pick]} Click for: ${GROK_LABEL[nextGrok(grok)].slice(2)}.` : 'Grok needs XAI_API_KEY in the .env file, or the grok CLI installed and logged in'}
+          onClick={() => grok.set(nextGrok(grok))}>{GROK_LABEL[grok.pick]}</button>}
         <button type="button" className={`btn small${opts ? ' on' : ''}`} data-testid="chat-opts" aria-pressed={opts} onClick={() => setOpts(o => !o)}>⚙ Context & memory</button>
       </div>
       {opts && (
@@ -125,7 +133,7 @@ export function ChatHost({ s, act, aiOn, grok, children }: { s: GameState; act: 
     <ChatContext.Provider value={api}>
       {children}
       <Modal open={!!m && !!av} onClose={close} title={m ? `Talk with ${m.name}` : ''} icon="💬" testid="chat-popup">
-        {m && av && <Talk key={m.id} s={s} m={m} av={av} act={act} aiOn={aiOn || !!grok?.on} grok={grok} />}
+        {m && av && <Talk key={m.id} s={s} m={m} av={av} act={act} aiOn={aiOn || (!!grok && grok.pick !== 'off')} grok={grok} />}
       </Modal>
     </ChatContext.Provider>
   );

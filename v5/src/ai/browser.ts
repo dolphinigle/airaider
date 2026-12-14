@@ -13,12 +13,14 @@
 import { aiRequests } from '../engine/index';
 import type { Command, GameState } from '../engine/types';
 import { aiCommands, callGroups } from './index';
-import { DEFAULT_PROVIDER, emptyProviders, isProvider, type Provider } from './providers';
+import { DEFAULT_PROVIDER, emptyProviders, isGrokProvider, isProvider, type Provider } from './providers';
 import { proxyAlive, proxyHistory, proxyLog, proxyResetLog, proxyTransport } from './proxy';
 import type { AiCallRecord } from './types';
 
 const PREF = 'airaider.v5.ai';
-const GROK = 'airaider.v5.chatGrok'; // D-1103 point 1546: the talk on Grok, per browser, off until switched on
+const GROK = 'airaider.v5.chatGrok'; // D-1103 point 1546: the talk on Grok, per browser, off until switched on; point 1554: 'api' (the old 'on') or 'sub'
+/** the talk's Grok: off, the xAI API (paid per line) or the grok CLI on the subscription */
+export type ChatGrokPick = 'off' | 'api' | 'sub';
 const SESSION = 'airaider.v5.aiSession'; // sessionStorage: this tab's session start
 export type AiMode = 'off' | Provider;
 /** a call in flight: the requests it answers (their ids), who answers, since when (ISO) */
@@ -30,9 +32,9 @@ export interface GuiAi {
   readonly available: Record<Provider, boolean>; // what the proxy can serve (Luna API: a key; Claude/Codex: their CLI)
   readonly any: boolean;             // the proxy can serve some provider
   setMode(m: AiMode): void;
-  readonly chatGrok: boolean;        // point 1546: the talk asks Grok (switched on in the talk, and the proxy holds XAI_API_KEY)
-  readonly grokOk: boolean;          // the proxy holds the xAI key
-  setChatGrok(on: boolean): void;
+  readonly chatGrok: ChatGrokPick;   // point 1546: the talk asks Grok (switched on in the talk, and the proxy can serve that one); 1554: API or subscription
+  readonly grokOk: { api: boolean; sub: boolean }; // the proxy holds the xAI key / finds the grok CLI
+  setChatGrok(p: ChatGrokPick): void;
   feed(state: GameState): void;      // start a call for every waiting group whose requests are not already in flight
   ready: Promise<void>;              // resolves once the proxy was pinged
   readonly running: readonly AiRunning[]; // the calls in flight, oldest first
@@ -57,11 +59,11 @@ function sessionStart(): string {
 export function createGuiAi(apply: (cmd: Extract<Command, { t: 'aiText' }>) => void, o: { base?: string; onChange?: () => void } = {}): GuiAi {
   const base = o.base ?? '/ai', inFlight = new Map<string, AiRunning>(), busy = new Set<string>(), since = sessionStart();
   let logged = 0;
-  let available: Record<Provider, boolean> = emptyProviders(), pref: AiMode | null = null, last: GameState | null = null, grokPref = false;
-  try { grokPref = localStorage.getItem(GROK) === 'on'; } catch { /* no storage */ }
+  let available: Record<Provider, boolean> = emptyProviders(), pref: AiMode | null = null, last: GameState | null = null, grokPref: ChatGrokPick = 'off';
+  try { const g = localStorage.getItem(GROK); grokPref = g === 'on' || g === 'api' ? 'api' : g === 'sub' ? 'sub' : 'off'; } catch { /* no storage */ }
   try {
     const v = localStorage.getItem(PREF);
-    pref = v === 'off' ? 'off' : isProvider(v) && v !== 'grok' ? v : null;
+    pref = v === 'off' ? 'off' : isProvider(v) && !isGrokProvider(v) ? v : null;
   } catch { /* no storage */ }
   const transport = proxyTransport(base), post = proxyLog(base);
   const onCall = (rec: AiCallRecord): void => { void post(rec).then(() => { logged++; o.onChange?.(); }); };
@@ -69,20 +71,20 @@ export function createGuiAi(apply: (cmd: Extract<Command, { t: 'aiText' }>) => v
   const api: GuiAi = {
     get mode() { const m = pref ?? fallbackPick(); return m !== 'off' && available[m] ? m : 'off'; },
     get enabled() { return api.mode !== 'off'; },
-    get chatGrok() { return grokPref && available.grok; },
-    get grokOk() { return available.grok; },
-    setChatGrok(on) { grokPref = on; try { localStorage.setItem(GROK, on ? 'on' : 'off'); } catch { /* ignore */ } o.onChange?.(); if (last) api.feed(last); },
+    get chatGrok() { return grokPref === 'api' && available.grok ? 'api' : grokPref === 'sub' && available['grok-sub'] ? 'sub' : 'off'; },
+    get grokOk() { return { api: available.grok, sub: available['grok-sub'] }; },
+    setChatGrok(p) { grokPref = p; try { localStorage.setItem(GROK, p); } catch { /* ignore */ } o.onChange?.(); if (last) api.feed(last); },
     get available() { return available; },
     get any() { return Object.values(available).some(Boolean); },
     setMode(m) { pref = m; try { localStorage.setItem(PREF, m); } catch { /* ignore */ } o.onChange?.(); if (m !== 'off' && last) api.feed(last); },
     feed(state) {
       last = state;
       const mode = api.mode, grok = api.chatGrok;
-      if (mode === 'off' && !grok) return;
+      if (mode === 'off' && grok === 'off') return;
       // point 1546: a talk's reply goes to Grok when the talk's toggle is on; nothing else ever does (and with the AI off, only the talk runs)
       const groups = callGroups(aiRequests(state).filter(r => !busy.has(r.id) && (mode !== 'off' || r.kind === 'chat')));
       for (const g of groups) {
-        const provider: Provider = grok && g[0]!.kind === 'chat' ? 'grok' : mode as Provider;
+        const provider: Provider = grok !== 'off' && g[0]!.kind === 'chat' ? (grok === 'sub' ? 'grok-sub' : 'grok') : mode as Provider;
         const opts = { transport, onCall, provider };
         const id = g.map(r => r.id).join(' + ');
         for (const r of g) busy.add(r.id);

@@ -33,7 +33,7 @@ export { PROVIDERS, DEFAULT_PROVIDER, isProvider } from './providers';
 
 /** ui-ai.md: off, or one of the providers */
 export type AiMode = 'off' | Provider;
-export const AI_MODES: AiMode[] = ['off', ...(Object.keys(PROVIDERS) as Provider[]).filter(p => p !== 'grok')]; // point 1546: Grok is the talk's toggle only
+export const AI_MODES: AiMode[] = ['off', ...(Object.keys(PROVIDERS) as Provider[]).filter(p => p !== 'grok' && p !== 'grok-sub')]; // points 1546, 1554: Grok is the talk's toggle only
 
 /** every call this process made (the CLI's `ailog` reads the file log instead, across runs) */
 export const aiLog: AiCallRecord[] = [];
