@@ -23,6 +23,7 @@ import {
   BATTLE_ITEM, eliteLine, itemLabel, itemOptions, itemSlots, itemText, arsenalOpen, packOf, RARITY_COLOR, LOOT_RARITY, dropLabel, dropWords, type ItemOption,
   dealtStar, downCostText, downText, injuryLabel, injuryStarText, baseCell, questRoute, wonPlaces, atHome, HOME_LINE,
 } from '../../engine/index';
+import { useEstimate } from '../estimate';
 import { choices, onStall, stallCost } from '../../engine/index'; // D-1103 point 1315
 import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, questWar, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
 import { dueText, threatLine } from '../../engine/events'; // D-1127
@@ -196,7 +197,7 @@ function stakeShort(n: Extract<QuestNode, { kind: 'check' }>): { text: string; t
 const oddsTone = (p: number): 'ok' | 'warn' | 'bad' => (p >= 0.8 ? 'ok' : p >= 0.5 ? 'warn' : 'bad');
 /** The picked quest's route as drawn stops: each fight's foe and its odds, each check's skill, who takes it, its odds and its stake, the treasure. */
 function Route({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
-  const est = estimateQuest(s, q, sq, undefined, packOf(s, q)), checks = checkPreview(s, q, sq, packOf(s, q));
+  const est = useEstimate(s, q, sq, packOf(s, q))!, checks = checkPreview(s, q, sq, packOf(s, q));
   let f = 0, c = 0;
   return (
     <ol className="qb-route" data-testid="path">
@@ -232,7 +233,7 @@ function Route({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
 /** D-1103 point 966 (the designer: "it should show the checks and the probabilities at first glance"): the route on the poster at rest, one
  *  small stop a node with its odds under it: a fight's foe, a check's skill (who takes it, the stake in its tip), the treasure. */
 function MiniRoute({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
-  const est = estimateQuest(s, q, sq, undefined, packOf(s, q)), checks = checkPreview(s, q, sq, packOf(s, q));
+  const est = useEstimate(s, q, sq, packOf(s, q))!, checks = checkPreview(s, q, sq, packOf(s, q));
   let f = 0, c = 0;
   return (
     <span className="qb-mroute" data-testid="path">
@@ -256,7 +257,7 @@ function MiniRoute({ s, q, sq }: { s: GameState; q: Quest; sq: string[] }) {
  *  injuries to expect, the reward and the squad's seats. Picked (wide): the live briefing stage, the hook, Weak / Resist and the mods,
  *  the reward, then the route. */
 function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { s: GameState; q: Quest; n: number; picked: boolean; c?: Choice; send: Send; wide?: boolean; brief?: Ref<BriefingHandle>; hot?: (id: string | null) => void; mine?: boolean; onOpen?: () => void }) {
-  const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
+  const sq = squadFor(s, q), est = useEstimate(s, q, sq, packOf(s, q))!, gate = gateChance(s, q, sq);
   const v = verdict(est.win), ko = knocked(est), who = first(s, sq), sims = est.sims?.of ? `from ${est.sims.of} test fights` : null;
   const fac = factionOf(q.faction), fd = fac ? q.faction : undefined;
   // D-1103 point 1199 (E-0469 direction A): the ribbon names the faction, so the line under the title names only who brought it
@@ -318,7 +319,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
 
 /** A shrunk poster while another quest is picked: its skulls, title, gold and loot, and its win seal; a press picks it. */
 function QuestTab({ s, q, n, c, send, hot }: { s: GameState; q: Quest; n: number; c?: Choice; send: Send; hot: (id: string | null) => void }) {
-  const sq = squadFor(s, q), est = estimateQuest(s, q, sq, undefined, packOf(s, q)), gate = gateChance(s, q, sq);
+  const sq = squadFor(s, q), est = useEstimate(s, q, sq, packOf(s, q))!, gate = gateChance(s, q, sq);
   return (
     <button type="button" className={`qb-qtab${q.faction && factionOf(q.faction) ? ' fac' : ''}${factionDark(q.faction) ? ' dark' : ''}`} style={factionPaper(q.faction)} data-testid="quest-tab" data-diff={q.difficulty} data-qid={q.id} disabled={!c} onClick={() => c && send(c)}
       onMouseEnter={() => hot(q.id)} onMouseLeave={() => hot(null)} onFocus={() => hot(q.id)} onBlur={() => hot(null)} {...tip([q.title, c?.label ?? 'not enough mercs free'], { named: true })}>
@@ -379,14 +380,14 @@ function ItemPicker({ s, q, id, cs, send, buy }: { s: GameState; q: Quest; id: s
             <span className="qb-icost">{cur ? 'leave it home' : 'nothing packed'}</span>
           </button>
           {opts.map(o => {
-            const c = pickOf(o), odds = o.ok && !o.picked ? estimateQuest(s, q, sq, undefined, { ...items, [id]: o.id }).win : null;
+            const c = pickOf(o);
             return (
               <span key={o.id} className="qb-icell">
               <button type="button" className={`qb-iopt${o.picked ? ' picked' : ''}${o.ok ? '' : ' dim'}`} data-testid="item-opt" data-item={o.id} disabled={!c}
                 onClick={() => pick(c)}>
                 <span className="qb-isq"><ItemIcon id={o.id} /></span>
                 <span className="qb-iname">{o.name}{o.picked ? ' ✓' : ''}</span>
-                <span className="qb-icost">{o.costText}{odds != null ? ` → ${pct(odds)}` : ''}</span>
+                <span className="qb-icost">{o.costText}{o.ok && !o.picked ? <OptOdds s={s} q={q} sq={sq} items={{ ...items, [id]: o.id }} /> : null}</span>
                 <span className="qb-itext">{o.text}</span>
                 {o.counters.length > 0 && <span className="qb-itag counters" data-testid="item-counters">counters {o.counters.join(', ')}</span>}
                 {o.helps.length > 0 && <span className="qb-itag helps" data-testid="item-helps">helps {o.helps.join(', ')}</span>}
@@ -476,10 +477,16 @@ function SquadSlot({ s, q, i, cs, send, goes, buy }: { s: GameState; q: Quest; i
   );
 }
 
+/** An item option's win odds with it packed, worked out after the picker shows (D-1103 point 1570): nothing until it is in. */
+function OptOdds({ s, q, sq, items }: { s: GameState; q: Quest; sq: string[]; items: Record<string, string> }) {
+  const e = useEstimate(s, q, sq, items, true);
+  return e ? <>{` → ${pct(e.win)}`}</> : null;
+}
+
 /** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
 function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: () => void; buy?: BuyNow }) {
   const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill');
-  const est = plan.squad.length ? estimateQuest(s, q, plan.squad, undefined, packOf(s, q)) : null;
+  const est0 = useEstimate(s, q, plan.squad, packOf(s, q), !plan.squad.length), est = plan.squad.length ? est0 : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
   const away = pv?.away ?? (plan.squad.length ? awayCost(s, plan.squad) : null);
   const mult = plan.squad.length ? (pv?.goldMult ?? goldMult(plan.squad.map(id => mercOf(s, id)).filter((m): m is Merc => !!m))) : null;

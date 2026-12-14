@@ -1084,7 +1084,7 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1227](D-1227-the-production-ai-server-two-boxes-managed-postgres-sync-tex.md) | "The production AI server: Cloud Run and a small Cloud SQL, sync text and queued art, a metered credit ledger" | proposed | designer | 2026-12-02 |
 | [D-1228](D-1228-enemy-art-is-drawn-on-the-codex-cli-image-tool-every-boss-s-.md) | Enemy art is drawn on the Codex CLI image tool: every boss's splash and sheet, the first 22 types redrawn on the v76 setup, the 13 new types' locations | accepted, amended by D-1231 | designer | 2026-12-02 |
 | [D-1229](D-1229-personal-epithets-commemorate-rare-skill-and-service-milesto.md) | Personal epithets commemorate rare skill and service milestones | accepted | designer | 2026-12-03 |
-| [D-1230](D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) | v6 production architecture and the Ubuntu renderer choice | accepted | codex | 2026-12-03 |
+| [D-1230](D-1230-v6-production-architecture-and-the-ubuntu-renderer-choice.md) | v6 production architecture and the Ubuntu renderer choice | accepted, amended by D-1268 | codex | 2026-12-03 |
 | [D-1231](D-1231-codex-owns-game-art-and-uses-luna-for-vision-normal-elite-an.md) | Codex owns game art and uses Luna for vision across all enemy ranks | accepted, amended by D-1251, D-1257 | designer | 2026-12-03 |
 | [D-1232](D-1232-godot-4-net-is-the-confirmed-engine-for-the-v6-steam-client.md) | Godot 4 .NET is the confirmed engine for the v6 Steam client | accepted | designer | 2026-12-03 |
 | [D-1233](D-1233-one-hold-melody-through-four-seasons-and-a-battle-cue-per-lo.md) | One hold melody through four seasons and a battle cue per location type | accepted, amended by D-1240 | designer | 2026-12-04 |
@@ -1121,4 +1121,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1265](D-1265-add-five-shared-intimidation-merc-looks-per-race.md) | Add five shared Intimidation merc looks per race | accepted | designer | 2026-12-13 |
 | [D-1266](D-1266-future-offline-merc-and-thrall-visual-reviews-flag-clearly-v.md) | Future offline merc and thrall visual reviews flag clearly visible defects | accepted | designer | 2026-12-13 |
 | [D-1267](D-1267-fresh-offline-thrall-collar-descriptions-vary-the-loose-word.md) | Fresh offline thrall collar descriptions vary the loose wording | accepted | designer | 2026-12-13 |
+| [D-1268](D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) | v6 has no perceptible lag: a responsiveness budget and the engine rules that keep it | accepted | designer | 2026-12-14 |
 <!-- index:end -->

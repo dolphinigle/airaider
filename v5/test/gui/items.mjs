@@ -34,6 +34,7 @@ await page.reload();
 const cont = async () => {
   await page.locator('button:has-text("Continue")').first().click();
   await page.waitForTimeout(600);
+  if (await page.locator('[data-testid="paper"]').count()) { await page.locator('.shead button:has-text("←")').first().click(); await page.waitForTimeout(300); } // D-1103 point 1558: the week's paper opens first
   const begin = page.locator('.k-modal-layer button:has-text("Begin the week")'); // the week's event banner
   if (await begin.count()) { await begin.first().click(); await page.waitForTimeout(300); }
 };
