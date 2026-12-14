@@ -186,6 +186,14 @@ Integration `8f7b38f1c` and `7dc71c6a8` passed 16 provider-free monitoring tests
 
 Both live timers ran on their recovery-enabled paths at Dec 14 04:11:24 UTC. The unchanged v10 invocation (PID 892345, zero restarts) showed 1,210 terminal looks and 638 published, with eight verified awaiting publication and 410 unfinished. Both timers observed progress, so the live guard took no recovery action. Deployment evidence is in raw/active-recovery-monitor/.
 
+### Dec 14 daily image quota receipts disagreed by one second
+
+Three validated 429 image quota refusals arrived at 05:36:05–05:36:21 UTC. Southerner man Unorthodox-magic-6 splash and Catkin woman Natural-weapons-6 sheet reported reset epoch 1797258403. Easterner woman Unorthodox-spirit-6 splash reported 1797258402. All three saved worker logs matched the exit-75 outcome hashes. The controller required identical reset epochs, so it reported a prerequisite failure and restarted instead of entering its normal quota wait. The watchdog first fired at 06:00:32 UTC. The independent monitor reported the repeated wait and withheld recovery because no local source remedy was proven.
+
+The last pre-wait publication at 05:38:16 UTC left 1,312 terminal looks: 724 published and 588 held. Another 308 remained, including three daily quota waits and 305 untouched. Conservative resume uses the latest proven reset plus the existing 60-second grace period, epoch 1797258463 (14:27:43 UTC / 21:27:43 WIB Dec 14). The refused roles and already admitted sources stay bound to their receipts.
+
+The reconciled marker was written at 11:12:21 UTC with SHA-256 `9b7c77840b0d2b2acd3ad2cf27ef66c47e326bb36e5e0f8b89185e53cfe32111`. V10 entered explicit daily quota wait at 11:13:07 UTC, and the independent monitor confirmed the same resume epoch at 11:14:03 UTC. The marker preserves the admitted Catkin splash while its sheet waits for reset. See raw/v10-daily-window-reconciliation.json. Actual post-reset progress is pending.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
