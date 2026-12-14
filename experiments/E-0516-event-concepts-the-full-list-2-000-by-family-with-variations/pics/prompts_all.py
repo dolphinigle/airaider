@@ -3,7 +3,7 @@
 # round-5 form the designer accepted (points 1511-1512, prompts.py as it wrote prompts-c/): the frame, the take's scene verbatim, the
 # beastfolk rule, the people line by tone, the style line, the style reference. File: prompts-all/<ID>-t<k>.txt, k = the take's index
 # + 1 in events-list.json's `takes` (the engine's img/events/<ID>-t<k>.webp); the takes files keep that order (checked below).
-# Also writes prompts-all/queue.txt: every prompt id, 1★ first to 5★, an event's four takes together.
+# Also writes prompts-all/queue.txt: every prompt id: each event's first take (1★ first to 5★), then the other takes (D-1103 point 1561).
 import glob, json, os, re, sys
 here = os.path.dirname(os.path.abspath(__file__))
 root = os.path.abspath(os.path.join(here, '..', '..', '..'))
@@ -46,6 +46,9 @@ for i in sorted(EL, key=lambda i: (EL[i]['star'], i)):
         pid = f'{i}-t{k}'
         open(os.path.join(OUT, pid + '.txt'), 'w', encoding='utf-8').write('\n\n'.join([FRAME, scene, BEAST_RULE, PEOPLE[el['tone']], STYLE, STYLE_REF]) + '\n')
         queue.append(pid); n += 1
+# D-1103 point 1561 (the designer: "instead of generating 1*, then 2* etc, generate ONE image per event first. then once done, youc an
+# genereate the remaining 3 per image"): every event's first take first (1★ to 5★), then every event's other takes (same order)
+queue = [q for q in queue if q.endswith('-t1')] + [q for q in queue if not q.endswith('-t1')]
 open(os.path.join(OUT, 'queue.txt'), 'w').write('\n'.join(queue) + '\n')
 print(f'{n} prompts in {OUT} ({len(EL)} events; skipped, not in events-list.json: {", ".join(skipped)})')
 print(f'gender lines off the engine\'s take record: {len(bad)}', *bad[:10], sep='\n  ')

@@ -5,7 +5,7 @@
 #   launch-all.sh status     progress, pause, PIDs
 # Stop: `touch raw/launch-all.stop` (the workers finish their draw and quit), or `kill <PID>` with the first line of raw/launch-all.pid
 # (the launcher stops its workers and their draws). Log: raw/launch-all.log.
-# Queue: prompts-all/queue.txt (prompts_all.py), 1★ first to 5★, an event's four takes together. Each draw is draw.sh (Codex on the
+# Queue: prompts-all/queue.txt (prompts_all.py): each event's first take (1★ to 5★), then the other takes (D-1103 point 1561). Each draw is draw.sh (Codex on the
 # ChatGPT plan, PROMPTS=prompts-all); each png is converted at once (convert.py) to ~/airaider/assets/v5/public/img/events/<ID>.webp,
 # which every working folder links (tools/assets.txt). Every BATCH new pictures, the assets repo commits and pushes that folder only.
 # Gate: a draw starts only when the Codex draws running on this machine (other sessions' at their peak over the last 2 minutes, plus
