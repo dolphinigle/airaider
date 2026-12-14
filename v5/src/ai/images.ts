@@ -2,11 +2,11 @@
 //   callOpenaiJson  chat completions in JSON mode at a given reasoning effort (the look write: gpt-6-luna, medium; E-0429 write.py ask)
 //   generateImage   images/generations 1024x1024 (the splash and faces; E-0429 sep.mjs)
 //   editImage       images/edits on input images (the sprite sheet on the template; E-0429 sepsheet.mjs)
-// Images: gpt-image-2.5-sunburst at the picked quality (medium by default; D-1103 point 1559: or Grok, below), transparent background, png out; called direct, never batch (D-0581: in-game).
+// Images: gpt-image-2.5-sunburst at the picked quality (medium by default; D-1103 point 1559), transparent background, png out; called direct, never batch (D-0581: in-game).
 // Prices as E-0429 logged them. `f` is the fetch to use (tests pass a stub; no OpenAI call runs in a unit test).
 
 import { OPENAI_URL } from './openai';
-import { IMAGE_MODEL, grokImageUsd, type GptQuality, type ImageGen } from './imagegen';
+import { IMAGE_MODEL, type GptQuality } from './imagegen';
 export * from './imagegen';
 
 export const IMAGE_QUALITY: GptQuality = 'medium'; // D-1103 point 1559: the default; the settings pick low, medium or high
@@ -78,38 +78,3 @@ export function editImage(key: string, prompt: string, images: Buffer[], size: s
   return timed(timeoutMs, async signal => imageReply(await f(`${IMAGES_URL}/edits`, { method: 'POST', signal, headers: { authorization: `Bearer ${key}` }, body: fd })));
 }
 
-// ------------------------------------------------------------ D-1103 point 1559: the Grok image calls (the setting: ./imagegen.ts)
-// xAI draws no transparent background and answers JPEG: the caller fits each answer to the size it asked and keys the magenta it asked for.
-
-const XAI_IMAGES_URL = 'https://api.x.ai/v1/images';
-type GrokReply = { data?: { b64_json?: string }[]; error?: string | { message?: string }; code?: string; usage?: { cost_in_usd_ticks?: number } };
-async function grokReply(r: Response, g: Extract<ImageGen, { provider: 'grok' }>): Promise<{ png: Buffer; usage: ImageUsage | null; usd: number }> {
-  const j = await r.json() as GrokReply;
-  if (!r.ok) throw new Error(`xAI image ${r.status}: ${typeof j.error === 'string' ? j.error : j.error?.message ?? j.code ?? 'error'}`);
-  const b = j.data?.[0]?.b64_json;
-  if (!b) throw new Error('xAI image: no image in the answer');
-  // E-0528: xAI's own cost (1 tick = $1e-10) includes an edit's per-input charge; the table price when it is missing
-  const ticks = j.usage?.cost_in_usd_ticks;
-  return { png: Buffer.from(b, 'base64'), usage: null, usd: typeof ticks === 'number' && ticks > 0 ? +(ticks / 1e10).toFixed(5) : grokImageUsd(g) };
-}
-/** E-0528: Grok Imagine 2.0 at medium takes 89-125 s a picture, one test over 180 s: Grok calls wait up to 6 minutes. */
-const GROK_TIMEOUT_MS = 360_000;
-const grokBody = (g: Extract<ImageGen, { provider: 'grok' }>, prompt: string): Record<string, unknown> =>
-  ({ model: g.model, prompt, n: 1, response_format: 'b64_json', resolution: g.resolution, ...(g.model === 'grok-imagine-image-2.0' ? { quality: g.quality ?? 'medium' } : {}) });
-/** xAI images/generations: one image at the aspect asked ('1:1' for the splash); the bytes are xAI's (JPEG), the caller fits them. */
-export function grokGenerate(key: string, g: Extract<ImageGen, { provider: 'grok' }>, prompt: string, aspect: string, f: Fetch = fetch, timeoutMs = GROK_TIMEOUT_MS) {
-  return timed(timeoutMs, async signal => grokReply(await f(`${XAI_IMAGES_URL}/generations`, {
-    method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
-    body: JSON.stringify({ ...grokBody(g, prompt), aspect_ratio: aspect }),
-  }), g), 'xAI');
-}
-/** xAI images/edits on the input pngs in order (JSON, base64 data URIs; up to five sources, the docs say, in the order sent; the output
- *  takes the first input's aspect). One input goes as `image`, several as `images` (E-0528: works, the template and the splash; xAI adds
- *  $0.01 an input on 2.0, priced from its answer's cost). */
-export function grokEdit(key: string, g: Extract<ImageGen, { provider: 'grok' }>, prompt: string, images: Buffer[], f: Fetch = fetch, timeoutMs = GROK_TIMEOUT_MS) {
-  const src = images.map(b => ({ url: `data:image/png;base64,${b.toString('base64')}`, type: 'image_url' }));
-  return timed(timeoutMs, async signal => grokReply(await f(`${XAI_IMAGES_URL}/edits`, {
-    method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
-    body: JSON.stringify({ ...grokBody(g, prompt), ...(src.length === 1 ? { image: src[0] } : { images: src }) }),
-  }), g), 'xAI');
-}

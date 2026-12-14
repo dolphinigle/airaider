@@ -34,28 +34,21 @@ const PICKS: { m: AiMode; label: string; missing: string }[] = [
   { m: 'codex-sol', label: 'Sol (Codex)', missing: 'the AI proxy found no codex CLI; install Codex and sign in with ChatGPT' },
 ];
 /** D-1103 point 1559 (the designer: "image generator ai should be changeable ... grok (both image gens, the cheaper and the standard ones) and
- *  resolution ... gpt low, gpt medium, gpt hight. default at gpt medium"): the unit art redraw's image AI, and a Grok pick's resolution. */
+ *  resolution ... gpt low, gpt medium, gpt hight. default at gpt medium"): the unit art redraw's image AI (point 1569: GPT only). */
 export function ImageMenu({ ai }: { ai: GuiAi }) {
   const [p, setP] = useState(imageGenPref), [w, setW] = useState(artWriter);
   useEffect(() => onImageGenPref(() => { setP(imageGenPref()); setW(artWriter()); }), []);
   // point 1560: the look and pose writer (the claude CLI also reads the art, so it is always there when the redraw runs)
   const canW = (id: string): boolean => (id === 'grok' ? ai.available.grok : id === 'grok-sub' ? ai.available['grok-sub'] : id === 'sonnet' || id === 'haiku' ? ai.available.sonnet : id === 'codex-luna' || id === 'codex-sol' ? ai.available['codex-luna'] : true);
   const set = (x: typeof p): void => setImageGenPref(x);
-  const grokPick = p.pick.startsWith('grok'), can = (id: string): boolean => (id.startsWith('grok') ? ai.available.grok : true);
-  const NOTE: Record<string, string> = { 'gpt-low': 'OpenAI key, cheapest GPT', 'gpt-medium': 'OpenAI key, the default', 'gpt-high': 'OpenAI key, dearest', grok: 'XAI_API_KEY, $0.02 a picture', 'grok-2-low': 'XAI_API_KEY, $0.04 a picture at 1k, $0.06 at 2k', 'grok-2': 'XAI_API_KEY, $0.06 a picture at 1k, $0.08 at 2k' };
+  const NOTE: Record<string, string> = { 'gpt-low': 'OpenAI key, cheapest GPT', 'gpt-medium': 'OpenAI key, the default', 'gpt-high': 'OpenAI key, dearest' };
   return (
     <Panel icon="🎨" title="Art AI" testid="image-ai">
       <span className="note">Pictures drawn by</span>
       <span className="seg sh-seg" role="radiogroup" aria-label="Image AI">
-        {IMAGE_GEN_PICKS.map(x => <button key={x.id} type="button" role="radio" aria-checked={p.pick === x.id} aria-pressed={p.pick === x.id} disabled={!can(x.id)} data-pick={x.id}
-          {...tip([x.label, NOTE[x.id], !can(x.id) && 'Unavailable: the AI proxy has no XAI_API_KEY'], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
+        {IMAGE_GEN_PICKS.map(x => <button key={x.id} type="button" role="radio" aria-checked={p.pick === x.id} aria-pressed={p.pick === x.id} data-pick={x.id}
+          {...tip([x.label, NOTE[x.id]], { named: true })} onClick={() => set({ ...p, pick: x.id })}>{x.label}</button>)}
       </span>
-      {grokPick && <span className="note">Grok resolution</span>}
-      {grokPick && <span className="seg sh-seg" role="radiogroup" aria-label="Grok resolution">
-        {(['1k', '2k'] as const).map(r => <button key={r} type="button" role="radio" aria-checked={p.res === r} aria-pressed={p.res === r} data-res={r}
-          {...tip([`Grok at ${r}`, 'the picture is fitted to the game\'s size after'], { named: true })} onClick={() => set({ ...p, res: r })}>{r}</button>)}
-      </span>}
-      {grokPick && <p className="note">Grok draws no transparent background: it draws on magenta and the game cuts it out.</p>}
       <span className="note">Look and poses written by</span>
       <span className="seg sh-seg" role="radiogroup" aria-label="Look and pose writer" data-testid="art-writer">
         {ART_WRITER_PICKS.map(x => <button key={x.id} type="button" role="radio" aria-checked={w === x.id} aria-pressed={w === x.id} disabled={!canW(x.id)} data-writer={x.id}

@@ -6,7 +6,7 @@ import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSy
 import { tmpdir } from 'node:os';
 import { join, resolve } from 'node:path';
 import { afterAll, describe, expect, it } from 'vitest';
-import { editImage, generateImage, grokEdit, grokGenerate, imageUsd, parseArtWriter, parseImageGen, textUsd, type Fetch } from '../src/ai/images';
+import { editImage, generateImage, imageUsd, parseArtWriter, parseImageGen, textUsd, type Fetch } from '../src/ai/images';
 import { EventEmitter } from 'node:events';
 import { PassThrough } from 'node:stream';
 import { getJob, isSplashFlag, partFor, pruneJobs, regenerate, setLook, setSprites, setWrittenLook, SHEET_FILES, SPLASH_FILES, startJob, STEP_LABELS, type RegenResult } from '../server/unitart';
@@ -76,30 +76,10 @@ describe('D-1103 point 1559: the image AI picked', () => {
     await editImage(KEY, 'p', [Buffer.from('T')], '1280x1008', f, undefined, 'opaque', 'low');
     expect((asked[1]!.body as FormData).get('quality')).toBe('low');
   });
-  it('Grok: xAI\'s JSON bodies, base64 back, its price an image', async () => {
-    const { f, asked } = stubFetch('{}', Buffer.from('a'), Buffer.from('b'));
-    const cheap = { provider: 'grok', model: 'grok-imagine-image', resolution: '1k' } as const, std = { provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' } as const;
-    const r = await grokGenerate('xai-test', cheap, 'a prompt', '1:1', f);
-    expect(asked[0]!.url).toBe('https://api.x.ai/v1/images/generations');
-    expect(JSON.parse(asked[0]!.body as string)).toEqual({ model: 'grok-imagine-image', prompt: 'a prompt', n: 1, response_format: 'b64_json', resolution: '1k', aspect_ratio: '1:1' });
-    expect([r.png.toString(), r.usd]).toEqual(['a', 0.02]);
-    const e = await grokEdit('xai-test', std, 'p', [Buffer.from('T'), Buffer.from('S')], f);
-    const body = JSON.parse(asked[1]!.body as string);
-    expect(asked[1]!.url).toBe('https://api.x.ai/v1/images/edits');
-    expect(body).toMatchObject({ model: 'grok-imagine-image-2.0', quality: 'medium', resolution: '2k', response_format: 'b64_json' });
-    expect(body.images.map((x: { url: string }) => Buffer.from(x.url.split(',')[1]!, 'base64').toString())).toEqual(['T', 'S']);
-    expect(e.usd).toBe(0.08);
-    // point 1566: 2.0 at low: its quality sent, its price
-    const low = { ...std, resolution: '1k', quality: 'low' } as const, l = await grokGenerate('xai-test', low, 'p', '1:1', f);
-    expect(JSON.parse(asked[2]!.body as string)).toMatchObject({ quality: 'low', resolution: '1k' });
-    expect(l.usd).toBeCloseTo(0.04);
-    const err = (async () => reply({ code: 'personal-team-blocked:spending-limit', error: 'You have run out of credits' }, 403)) as unknown as Fetch;
-    await expect(grokGenerate('xai-test', cheap, 'p', '1:1', err)).rejects.toThrow(/403: You have run out of credits/);
-  });
   it('a request\'s pick is checked', () => {
     expect(parseImageGen({ provider: 'gpt', quality: 'high' })).toEqual({ provider: 'gpt', quality: 'high' });
-    expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' })).toEqual({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k', quality: 'medium' });
-    expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '1k', quality: 'low' })).toEqual({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '1k', quality: 'low' });
+    // D-1103 point 1569: Grok pictures removed: a Grok pick is refused
+    expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '1k', quality: 'low' })).toBeNull();
     expect(parseImageGen({ provider: 'gpt', quality: 'ultra' })).toBeNull();
     expect(parseImageGen({ provider: 'grok', model: 'grok-9', resolution: '1k' })).toBeNull();
   });

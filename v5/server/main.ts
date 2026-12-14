@@ -79,7 +79,6 @@ createServer(async (req, res) => {
       if ((writer === 'codex-luna' || writer === 'codex-sol') && !codex) return send(res, 503, { error: 'The Codex writer needs the codex CLI' });
       const gen = genRaw == null ? DEFAULT_IMAGE_GEN : parseImageGen(genRaw); // D-1103 point 1559: the image AI picked in the settings
       if (!gen) return send(res, 400, { error: 'unknown image AI' });
-      if (gen.provider === 'grok' && !xai) return send(res, 503, { error: 'The Grok image AI needs XAI_API_KEY in the .env file' });
       if (!art || !key) return send(res, 503, { error: 'The art regenerate needs the OpenAI key, the claude CLI and python3 on the server' });
       if (!input || typeof input.id !== 'string' || typeof input.heightCm !== 'number' || !(input.heightCm > 0 && input.heightCm < 1000) || typeof input.race !== 'string') return send(res, 400, { error: 'no unit given' });
       if (part != null && !(part in STEP_LABELS)) return send(res, 400, { error: `unknown part ${String(part)}` });

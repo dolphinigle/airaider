@@ -2,14 +2,14 @@
 import { DEFAULT_ART_WRITER, DEFAULT_IMAGE_GEN, IMAGE_GEN_PICKS, parseArtWriter, type ArtWriter, type ImageGen } from '../ai/imagegen';
 
 const KEY = 'airaider.v5.imageGen';
-export interface ImageGenPref { pick: string; res: '1k' | '2k' }
-const DEFAULT_PREF: ImageGenPref = { pick: 'gpt-medium', res: '1k' };
+export interface ImageGenPref { pick: string }
+const DEFAULT_PREF: ImageGenPref = { pick: 'gpt-medium' }; // D-1103 point 1569: an old Grok pick reads as the default
 const listeners = new Set<() => void>();
 
 export function imageGenPref(): ImageGenPref {
   try {
     const v = JSON.parse(localStorage.getItem(KEY) ?? 'null') as Partial<ImageGenPref> | null;
-    if (v && IMAGE_GEN_PICKS.some(p => p.id === v.pick)) return { pick: v.pick!, res: v.res === '2k' ? '2k' : '1k' };
+    if (v && IMAGE_GEN_PICKS.some(p => p.id === v.pick)) return { pick: v.pick! };
   } catch { /* no storage, or a bad value */ }
   return DEFAULT_PREF;
 }
@@ -21,7 +21,7 @@ export const onImageGenPref = (f: () => void): (() => void) => { listeners.add(f
 /** The image AI a redraw asks for: the pick, else GPT medium. */
 export function imageGen(): ImageGen {
   const p = imageGenPref();
-  return IMAGE_GEN_PICKS.find(x => x.id === p.pick)?.gen(p.res) ?? DEFAULT_IMAGE_GEN;
+  return IMAGE_GEN_PICKS.find(x => x.id === p.pick)?.gen() ?? DEFAULT_IMAGE_GEN;
 }
 
 // D-1103 point 1560: the look and pose writer picked in the settings, per browser
