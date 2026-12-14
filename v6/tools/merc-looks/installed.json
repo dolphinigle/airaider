@@ -685,9 +685,9 @@
   },
   "catkin-man/thrall-mining-6": {
     "base": "img/units/shared/catkin-man/thrall-mining-6",
+    "canvas": "v3",
     "cm": 179,
     "drawnCm": 179,
-    "canvas": "v3",
     "source": "E-0526:c1618-mxnb847v"
   },
   "catkin-man/throwing-4": {
@@ -14663,6 +14663,14 @@
     "drawnCm": 148.58619490135663,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/holy-5"
+  },
+  "wolfkin-woman/holy-6": {
+    "base": "img/units/shared/wolfkin-woman/holy-6",
+    "canvas": "v3",
+    "cm": 161,
+    "drawnCm": 144.59313951699738,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-woman/holy-6"
   },
   "wolfkin-woman/intimidation-1": {
     "base": "img/units/wolfkin-woman/intimidation",
