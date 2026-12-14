@@ -58,13 +58,13 @@ export const SET_BASE = /^img\/units\/(shared\/)?([a-z]+-(?:man|woman))\/([a-z0-
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the redraw's parts (each button's); point 1242: the whole ('full', splash and sheet at once) is gone. */
 export type RegenPart = 'look' | 'lookonly' | 'sprites' | 'splash' | 'poseonly' | 'sheet'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay; 'lookonly': point 1083, the writer alone; 'poseonly', 'sheet': point 1258, the same two for the poses
-const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Checking the images', 'Reading effects'];
+const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Reading effects']; // D-1103 point 1567: no image check
 /** Each part's step labels, in order (cut.py's are relayed from its STEP lines). */
 export const STEP_LABELS: Record<RegenPart, string[]> = {
-  look: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
+  look: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Keeping the sprites', 'Saving'],
   lookonly: ['Choosing ideas', 'Writing the look', 'Saving'],
   sprites: ['Choosing ideas', 'Writing the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
-  splash: ['Choosing ideas', 'Reading the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Checking the images', 'Keeping the sprites', 'Saving'],
+  splash: ['Choosing ideas', 'Reading the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Keeping the sprites', 'Saving'],
   poseonly: ['Choosing ideas', 'Writing the poses', 'Saving'],
   sheet: ['Choosing ideas', 'Reading the poses', 'Drawing the sprite sheet', ...CUT_ALL, 'Saving'],
 };
@@ -420,19 +420,27 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       await image('sheet', 'The sprite sheet', pSheet, SHEET_SIZE, () => (grok ? grokEdit(o.xaiKey!, grok, pSheet, [readFileSync(TEMPLATE), splash], f) : editImage(o.key, pSheet, [readFileSync(TEMPLATE), splash], SHEET_SIZE, f, undefined, 'opaque', gen.provider === 'gpt' ? gen.quality : undefined)), 'sheet.png');
     }
 
-    const report = await runCut(run, input, o, step, keepsSprites ? 'splash' : 'sheet');
+    // D-1103 point 1567 (the designer: "once image is done should always proceed" / "we dont want to waste players' tokens then it
+    // fails"): a new sheet the cut cannot use leaves the old sprites (or the shared ones) shown, with a flag, and the new splash and look are saved
+    let report: Record<string, any>, lost = false;
+    try { report = await runCut(run, input, o, step, keepsSprites ? 'splash' : 'sheet'); }
+    catch (e) {
+      if (keepsSprites) throw e;
+      lost = true; report = { checks: { flags: [`The new sprite sheet could not be cut (${why(e)}): the old sprites stay; redraw the sprites to try again`] } };
+    }
     logReads(report);
     if (keepsSprites) { step('Keeping the sprites'); if (setSp) copySetSprites(setSp.prefix, run); else if (ownSprites) copyRun(from, run, SHEET_FILES); } // point 1242: else the shared ones stay shown
+    if (lost && ownSprites && from) { try { copyRun(from, run, SHEET_FILES); } catch { /* the old folder lacks them: the shared ones show */ } }
 
     step('Saving');
     const usd = +calls.reduce((s, c) => s + c.usd, 0).toFixed(5);
     const mine: string[] = Array.isArray(report.checks?.flags) ? report.checks.flags as string[] : [];
     // a part keeps the other half's flags from the current set
-    const kept = (cur?.art?.checks?.flags ?? []).filter(x => (keepsSprites ? !isSplashFlag(x) : isSplashFlag(x)));
+    const kept = (cur?.art?.checks?.flags ?? []).filter(x => (keepsSprites || lost ? !isSplashFlag(x) : isSplashFlag(x)));
     const flags = [...mine, ...kept];
     const art: ArtSet = {
-      base: `img/gen/${name}/u`, drawnCm: setSp ? setSp.cm : keepsSprites && ownSprites ? cur!.art!.drawnCm : input.heightCm, week: 0,
-      checks: { ok: !flags.length, flags }, costUsd: usd, ...(splashOnly ? { splashOnly: true as const } : {}),
+      base: `img/gen/${name}/u`, drawnCm: setSp ? setSp.cm : (keepsSprites || lost) && ownSprites ? cur!.art!.drawnCm : input.heightCm, week: 0,
+      checks: { ok: !flags.length, flags }, costUsd: usd, ...(splashOnly || (lost && !ownSprites) ? { splashOnly: true as const } : {}),
     };
     runLog({ ok: true, art, readSource: report.read?.source, haikuListUsd: report.cost?.haiku_list_usd ?? 0, ...(from || fromSet ? { kept: from || fromSet } : {}) });
     return { look, art, run, part, ...(typeof report.read?.source === 'string' ? { readSource: report.read.source as string } : {}) };

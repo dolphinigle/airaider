@@ -11,12 +11,12 @@ and u-overlay.jpg (tools/fx-read.py), report.json.
   --no-ai   no claude CLI call: the height read falls back to the idle's alpha box (or UNITART_READ), no image check
   --no-fx   no effects read (tools/fx-read.py calls Haiku itself)
   --part faces   only the four faces cut again from splash.png (D-1103 point 940: older runs' faces, no other file touched).
-  --part splash  the splash and faces only (D-1103 point 915's "Redraw look and splash"): cut, code checks and the splash image check;
+  --part splash  the splash and faces only (D-1103 point 915's "Redraw look and splash"): cut and code checks;
                  needs only splash.png. --part sheet: the sprite frames only ("Redraw poses and sprites"): needs only sheet.png, the
                  splash and faces webps are the caller's. Default all.
   UNITART_READ=<json file>  a canned height read ({"answer_raw": "..."} or {"skull_top", "feet_bottom"}) in place of the Haiku call
 Each Haiku call's prompt, model, tokens and time go into the report (read.call, haiku.<part>.call) for the AI log.
-Prints "STEP <n> <label>" (n 1-6) as it goes. Exits 0 with a report; non-zero only when an image is missing or no cells are found."""
+Prints "STEP <n> <label>" (n 1-5) as it goes. Exits 0 with a report; non-zero only when an image is missing or no cells are found."""
 import base64, io, json, os, re, shutil, subprocess, sys, tempfile, time
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -352,11 +352,9 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
             if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (256, 256)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
         step(2, 'Checking')
         flags += splash_flags(splash)
-        step(3, 'Checking the images')
-        hk = {'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)}
-        for x in hk['splash'].get('no', []): flags.append(f'Image check (splash): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
-        report['haiku'] = hk; report['checks'] = {'splash': splash, 'ok': not flags, 'flags': flags}
-        report['cost'] = {'haiku_list_usd': round(hk['splash'].get('cli_cost_usd', 0), 5)}
+        # D-1103 point 1567 (the designer: "art check: remove"): no Haiku image check; the code checks above stand
+        report['haiku'] = {}; report['checks'] = {'splash': splash, 'ok': not flags, 'flags': flags}
+        report['cost'] = {'haiku_list_usd': 0}
         json.dump(report, open(os.path.join(rundir, 'report.json'), 'w'), indent=1, default=float)
         return
 
@@ -442,33 +440,22 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     checks['canvas_clip'] = clip; checks['scale'] = round(s, 4)
     if clip: flags.append('Cut off at the frame edge in the game: ' + ', '.join(clip))
 
-    step(5, 'Checking the images')
-    if advisory_raw:
-        # Offline review.py reads the exact delivered sprite and portrait exports.
-        hk = {'offline': {'skipped': True}}
-    else:
-        frs = []
-        for n in NAMES:
-            if n not in canv: continue
-            a = np.asarray(canv[n])[..., 3] > 20; xs = np.where(a.any(0))[0]
-            fim = canv[n].crop((max(0, xs.min() - 12), 0, min(canv[n].width, xs.max() + 13), CH)); frs.append(fim.resize((round(fim.width * 0.75), round(CH * 0.75)), Image.LANCZOS))
-        strip = Image.new('RGBA', (sum(f.width for f in frs) + 16 * (len(frs) - 1), round(CH * 0.75))); x = 0
-        for f in frs: strip.paste(f, (x, 0)); x += f.width + 16
-        hk = {**({'splash': ask_checks([(on_grey(Image.open(sp_path)), 'image/png')], SPLASH_Q, no_ai)} if part == 'all' else {}),
-              'sheet': ask_checks([(on_grey(Image.open(sheet_seen)), 'image/png'), (on_grey(strip), 'image/png')], SHEET_Q, no_ai)}
-        for k, v in hk.items():
-            for x in v.get('no', []):
-                flags.append(f'Image check ({k}): not {x["label"]}' + (f': {x["why"]}' if x['why'] else ''))
+    # D-1103 point 1567 (the designer: "same with the sprite art check, its not useful for the in-game one"): no Haiku image check
+    hk = {}
     report['haiku'] = hk
 
-    step(6, 'Reading effects')
+    step(5, 'Reading effects')
     if no_fx or no_ai: report['fx'] = {'skipped': True}
     else:
         spec = f'u={os.path.join(rundir, "u")}:merc' + (f'|{hint}' if hint else '')
         t0 = time.time()
-        p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900,
-                           env={k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')})  # Haiku on the login, as haiku()
+        # point 1567 (the designer: "if they fail, eg content moderated whatever, then just skip them, assume it is working. for fx,
+        # assume not fx"): a failed or timed-out read leaves no u.fx.json, and the stage then draws no effects
+        try: p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900,
+                                env={k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')})  # Haiku on the login, as haiku()
+        except Exception as e: p = subprocess.CompletedProcess([], 1, '', f'the effects read failed: {e}')
         fxp = os.path.join(rundir, 'u.fx.json'); ms = int((time.time() - t0) * 1000)
+        if p.returncode != 0 and os.path.exists(fxp): os.remove(fxp)
         if p.returncode == 0 and os.path.exists(fxp):
             fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0), 'ms': ms}
         else: report['fx'] = {'error': (p.stderr or p.stdout)[-300:], 'ms': ms}
