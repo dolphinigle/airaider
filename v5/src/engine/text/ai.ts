@@ -374,7 +374,7 @@ export function reportRequest(s: GameState): void {
  * man or woman), its shown take as the fallback and its other three takes as samples (dealt examples, samples.md). The post is next week's
  * (the prepared week's, else already this log's); none: nothing asked. The AI off: the take's own words stand.
  */
-function listEventAsk(s: GameState): ReportReq['event'] | undefined {
+export function listEventAsk(s: GameState): ReportReq['event'] | undefined {
   const wk = s.week + 1, prep = s.prep?.week === wk ? s.prep.posted ?? [] : [];
   const e = [...(s.events?.log ?? []), ...prep].find(x => x.paper === wk && x.pic);
   const d = e && LIST_BY_ID[e.id];
@@ -382,8 +382,10 @@ function listEventAsk(s: GameState): ReportReq['event'] | undefined {
   const k = Number(e.pic!.split('-t').pop()) - 1, units = (e.people ?? []).map(id => anyUnit(s, id)).filter((m): m is Merc => !!m);
   const named = (x: string): string => x.replace(/\{A\}/g, units[0]?.name ?? 'someone').replace(/\{B\}/g, units[1]?.name ?? 'someone');
   const cast = units.length ? units.map(m => `${m.name}, ${m.captive ? 'a captive ' : m.thrall ? 'a thrall ' : ''}${genderOf(m) === 'woman' ? 'woman' : 'man'}`).join('; ') : 'the whole company, nobody named';
-  const fac = e.faction ? FACTION[e.faction]?.name : undefined; // point 1552: a faction event names its faction (the list's lines say "the envoy's realm")
-  return { id: e.id, week: e.week, title: e.title, line: e.line, about: `${named(d.ai)}${fac ? ` The faction: ${fac}.` : ''}`, cast, ...(units.length ? { names: units.map(m => m.name) } : {}), good: d.good,
+  // point 1552: a faction event names its faction (the list's lines say "the envoy's realm"); point 1553: and gives its story (the
+  // designer: "the faction name/lroe should be given tot he ai flavor maker instead" of rewriting the written lines)
+  const f = e.faction ? FACTION[e.faction] : undefined;
+  return { id: e.id, week: e.week, title: e.title, line: e.line, about: `${named(d.ai)}${f ? ` The faction: the ${f.name.replace(/^The /, '')}. ${f.story}` : ''}`, cast, ...(units.length ? { names: units.map(m => m.name) } : {}), good: d.good,
     // the other takes are drawn for other genders: their cast slots read as a man or a woman, so the samples name nobody and mislead no pronoun
     samples: d.texts.map((t, i) => ({ t, g: d.takes[i] })).filter((_, i) => i !== k).map(({ t, g }) => { const w = (x: string): string => x
       .replace(/\{(A|B)\}/g, (_, r: 'A' | 'B') => (g?.[r] === 'f' ? 'a woman' : 'a man')).replace(/(^|[.!?]\s+|["“]\s*)a (woman|man)\b/g, (_, p0: string, x: string) => `${p0}A ${x}`);

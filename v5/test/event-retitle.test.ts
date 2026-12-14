@@ -5,6 +5,8 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import { autoPick } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
+import { listEventAsk } from '../src/engine/text/ai';
+import { FACTION } from '../src/engine/data/factions';
 import type { GameState, ReportReq } from '../src/engine/types';
 
 function atReport(seed: number): { s: GameState; r: ReportReq } {
@@ -39,5 +41,14 @@ describe('D-1103 point 1550: the list event re-titled on the report\'s call', ()
     const p = [...(s.events.log ?? []), ...(s.prep?.posted ?? [])].find(x => x.id === ev.id && x.week === ev.week)!;
     expect(p.title).toBe('Two Titles');
     expect(p.line).toBe(ev.line);
+  });
+  it('point 1553: a faction event gives the AI its faction\'s name and story', () => {
+    const { s } = atReport(3);
+    const ev = listEventAsk(s)!;
+    expect(ev.about).not.toContain('The faction:');
+    const p = [...(s.events.log ?? []), ...(s.prep?.posted ?? [])].find(x => x.id === ev.id && x.week === ev.week)!;
+    p.faction = 'jarldom';
+    const about = listEventAsk(s)!.about;
+    expect(about).toContain(`The faction: the Northern Jarldom. ${FACTION.jarldom!.story}`);
   });
 });
