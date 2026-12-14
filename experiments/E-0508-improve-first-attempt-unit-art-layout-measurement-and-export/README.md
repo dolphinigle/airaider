@@ -160,6 +160,20 @@ All nine v8 passes published by Dec 13 16:02:16 UTC. The publication proof verif
 
 The v9-r2 handover retains the original queue and adds the 45 Intimidation looks from E-0518/D-1265 as priority work. Preflight preserved 4,522 original catalog rows and validated 90 distinct rendered requests locally with zero provider calls. It bound the revised catalog at `931ad030e` to capture `7e2917feb4fc79becb172ce96902e5156c234aa6e9142a98db228064b032f2ae`. The independent monitor and hourly baseline followed the new capture. At 16:02:59 UTC the active controller logged its first priority request, Northerner man Intimidation-6’s splash. This receipt records a request. See raw/v9-production-proof/production-preflight.json and raw/fresh-production-v9-r2/.
 
+### Dec 14 v9 watchdog restart loop
+
+At 03:37 UTC Dec 14 (10:37 WIB), v9-r2 was active in a prerequisite wait with nine watchdog restarts and no new terminal look since Catkin man Holy-6 at Dec 13 23:54:27 UTC. The last native admission was Southerner woman Spirit-nature-6’s sheet at 23:55:45 UTC. The last publication receipt at 23:58:25 UTC contained all 635 verified looks and bound media commit `e10557c68bd48bfb9ea57703bf34a85e7ce72c44` and registry commit `2429d9e7da9490f03a953dc5d86fa2306465d6dc`.
+
+The four-worker cohort had 1,188 terminal looks: 635 verified, 417 sprite holds, 124 native holds, five provider holds, five ambiguous source holds and two source holds. Four claims were unfinished and 428 untouched. The 45 Intimidation looks were already terminal, with 28 published.
+
+A saved exit-65 outcome for Easterner man Blood-magic-6’s splash at Dec 13 23:33:20 UTC bound a structured output moderation refusal. The classifier accepted only input moderations. Its fallback interpreted an incidental missing `python` command as a startup failure despite the successful `python3` fallback and later structured provider outcome. Replaying the saved attempt therefore repeatedly paused the cohort on the same prerequisite. The monitor recorded a successful desktop notification send at 00:01:31 UTC. The first watchdog fired at 00:20:41 UTC, then the ninth restart ran at 03:27:12 UTC. These protections detected and reported the stall, while replay still encountered the same classification error.
+
+The saved output refusal was quarantined using its exact evidence, and v9 advanced again before handover. Its next three verified sets published media-first at 03:55:11 UTC. All 63 remote delivery files were verified, and the sealed refusal result plus its six underlying files still matched the recorded hashes. Publication bound media `97f1649c7f54e824c510e4e7192e0af7c4fa0107` and registry `5e58ed2339b3c5030d1aaee52cdb6d60b161a8e8` on their respective main branches. See raw/v10-source-recovery-publication.json.
+
+Code `22ee46664` classifies durable completed attempts before checking current access. Structured input and output moderation become per-look provider holds. Unknown completed failures hold locally. Fresh-launch or usage-access failures can pause new issuance, with one controlled startup probe and explicit waits when access is still unavailable. The provider-free `check-durable-source-merc.py` regression reproduced the exact old exception before checking that replay strictly retained the same evidence and called no draw. It also covered prior input moderation, nested startup wording, a changed evidence hash, a valid daily reset and a malformed quota look-alike, a single startup probe, access-signature changes after authentication failure, and a failed live meter.
+
+V9 was disabled before v10 started on Dec 14 at 03:57:19 UTC (10:57 WIB). Capture `02aa0850a4edc3c37c7f557bab927396a2fa3b8922c7f61109dc0f8df684e3a6` and handover `889805627445d77f8f974a54ebe7fc454f88cb991446b35333439c46a747a370` retained all 1,620 IDs, the source and review runtime digests, review policy, and additional render index. Both monitor timers rebound. Their 03:57:19 UTC baseline was 1,195 terminal, with 638 published and 557 held. The v10 journal recorded its own first terminal result, Northerner woman Firearm-6 verified at 03:58:07 UTC. At the 03:58:10 UTC audit v10 had zero restarts and four unfinished claims, with 420 untouched. A fresh source request had been saved. See raw/fresh-production-v10/ and raw/dec14-v9-stall-record-draft/ for the handover and progress proof.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
@@ -169,7 +183,7 @@ Adopt the tested processing and supervision corrections. They remove proven avoi
 Monitor actual native/read/result receipts and media-first publication through the supervised merc queue. Read live counts with:
 
 ```sh
-python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/intimidation-merc.py status
+python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/durable-source-merc.py status
 TZ=UTC journalctl --user -u airaider-e0508-monitor.service -n 60 --no-pager
 TZ=UTC journalctl --user -u airaider-e0508-hourly.service -n 30 --no-pager
 ```
