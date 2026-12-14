@@ -1259,6 +1259,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/lightning-magic-2"
   },
+  "catkin-woman/lightning-magic-3": {
+    "base": "img/units/shared/catkin-woman/lightning-magic-3",
+    "canvas": "v3",
+    "cm": 162,
+    "drawnCm": 157.1642729338943,
+    "portraitReview": "pending",
+    "source": "E-0450:catkin-woman/lightning-magic-3"
+  },
   "catkin-woman/lore-1": {
     "base": "img/units/catkin-woman/lore",
     "canvas": "stock",
@@ -2318,6 +2326,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/throwing-3"
   },
+  "dragonkin-man/throwing-4": {
+    "base": "img/units/shared/dragonkin-man/throwing-4",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 185.2515836022469,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-man/throwing-4"
+  },
   "dragonkin-man/two-handed-graceful-4": {
     "base": "img/units/shared/dragonkin-man/two-handed-graceful-4",
     "canvas": "v3",
@@ -2810,6 +2826,14 @@
     "canvas": "stock",
     "cm": 175,
     "source": "E-0354:dragonkin-woman/leadership"
+  },
+  "dragonkin-woman/lightning-magic-3": {
+    "base": "img/units/shared/dragonkin-woman/lightning-magic-3",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0450:dragonkin-woman/lightning-magic-3"
   },
   "dragonkin-woman/lore-1": {
     "base": "img/units/dragonkin-woman/lore",
@@ -3506,6 +3530,14 @@
     "drawnCm": 164.4547028274668,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/draconic-3"
+  },
+  "easterner-man/draconic-4": {
+    "base": "img/units/shared/easterner-man/draconic-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 165.54190459710443,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-man/draconic-4"
   },
   "easterner-man/dual-wield-5": {
     "base": "img/units/shared/easterner-man/dual-wield-5",
@@ -4437,6 +4469,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/dark-magic-3"
   },
+  "easterner-woman/dark-magic-4": {
+    "base": "img/units/shared/easterner-woman/dark-magic-4",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 162.99833887043192,
+    "portraitReview": "pending",
+    "source": "E-0450:easterner-woman/dark-magic-4"
+  },
   "easterner-woman/doctor-1": {
     "base": "img/units/easterner-woman/doctor",
     "canvas": "stock",
@@ -5263,6 +5303,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/beast-form-3"
   },
+  "elf-man/beast-form-4": {
+    "base": "img/units/shared/elf-man/beast-form-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/beast-form-4"
+  },
   "elf-man/blood-magic-5": {
     "base": "img/units/shared/elf-man/blood-magic-5",
     "canvas": "v3",
@@ -5422,6 +5470,14 @@
     "drawnCm": 184.0,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/elemental-magic-3"
+  },
+  "elf-man/elemental-magic-4": {
+    "base": "img/units/shared/elf-man/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 188.10404099370822,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/elemental-magic-4"
   },
   "elf-man/fae-2": {
     "base": "img/units/shared/elf-man/fae-2",
@@ -5976,6 +6032,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unorthodox-ranged-3"
   },
+  "elf-man/unorthodox-ranged-4": {
+    "base": "img/units/shared/elf-man/unorthodox-ranged-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 155.92821418064136,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/unorthodox-ranged-4"
+  },
   "elf-man/unorthodox-spirit-2": {
     "base": "img/units/shared/elf-man/unorthodox-spirit-2",
     "canvas": "v3",
@@ -5991,6 +6055,14 @@
     "drawnCm": 179.99754269566284,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unorthodox-spirit-3"
+  },
+  "elf-man/weapon-and-shield-2": {
+    "base": "img/units/shared/elf-man/weapon-and-shield-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 171.8311472592932,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-man/weapon-and-shield-2"
   },
   "elf-man/weapon-and-shield-3": {
     "base": "img/units/shared/elf-man/weapon-and-shield-3",
@@ -6217,6 +6289,14 @@
     "drawnCm": 166.7778519012675,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/dual-wield-3"
+  },
+  "elf-woman/dual-wield-4": {
+    "base": "img/units/shared/elf-woman/dual-wield-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "portraitReview": "pending",
+    "source": "E-0450:elf-woman/dual-wield-4"
   },
   "elf-woman/elemental-magic-4": {
     "base": "img/units/shared/elf-woman/elemental-magic-4",
@@ -8075,6 +8155,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/frost-magic-3"
   },
+  "northerner-woman/frost-magic-4": {
+    "base": "img/units/shared/northerner-woman/frost-magic-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/frost-magic-4"
+  },
   "northerner-woman/holy-4": {
     "base": "img/units/shared/northerner-woman/holy-4",
     "canvas": "v3",
@@ -8341,6 +8429,14 @@
     "canvas": "stock",
     "cm": 171,
     "source": "E-0354:northerner-woman/roguery"
+  },
+  "northerner-woman/single-weapon-2": {
+    "base": "img/units/shared/northerner-woman/single-weapon-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 169.89354073583763,
+    "portraitReview": "pending",
+    "source": "E-0450:northerner-woman/single-weapon-2"
   },
   "northerner-woman/single-weapon-3": {
     "base": "img/units/shared/northerner-woman/single-weapon-3",
@@ -12418,6 +12514,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/fae-3"
   },
+  "westerner-man/fae-4": {
+    "base": "img/units/shared/westerner-man/fae-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.9974519342136,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/fae-4"
+  },
   "westerner-man/fire-magic-3": {
     "base": "img/units/shared/westerner-man/fire-magic-3",
     "canvas": "v3",
@@ -12803,6 +12907,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/single-weapon-3"
   },
+  "westerner-man/single-weapon-4": {
+    "base": "img/units/shared/westerner-man/single-weapon-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 178.502773658483,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-man/single-weapon-4"
+  },
   "westerner-man/smithing-1": {
     "base": "img/units/westerner-man/smithing",
     "canvas": "stock",
@@ -13095,6 +13207,14 @@
     "drawnCm": 168.0,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/animal-companion-2"
+  },
+  "westerner-woman/animal-companion-4": {
+    "base": "img/units/shared/westerner-woman/animal-companion-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 165.9179089238309,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/animal-companion-4"
   },
   "westerner-woman/animal-handling-1": {
     "base": "img/units/westerner-woman/animal-handling",
@@ -13879,6 +13999,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/unorthodox-magic-3"
   },
+  "westerner-woman/unorthodox-magic-4": {
+    "base": "img/units/shared/westerner-woman/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 163.61086583909002,
+    "portraitReview": "pending",
+    "source": "E-0450:westerner-woman/unorthodox-magic-4"
+  },
   "westerner-woman/unorthodox-melee-4": {
     "base": "img/units/shared/westerner-woman/unorthodox-melee-4",
     "canvas": "v3",
@@ -14124,6 +14252,14 @@
     "drawnCm": 151.89728304482404,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/dark-magic-3"
+  },
+  "wolfkin-man/dark-magic-4": {
+    "base": "img/units/shared/wolfkin-man/dark-magic-4",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 181.85124568103294,
+    "portraitReview": "pending",
+    "source": "E-0450:wolfkin-man/dark-magic-4"
   },
   "wolfkin-man/doctor-1": {
     "base": "img/units/wolfkin-man/doctor",
