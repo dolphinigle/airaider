@@ -43,8 +43,15 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
   return (
     <section className="screen paper pp2" data-testid="paper">
       <ScreenHead title="The week's paper" icon="📰" cs={cs} send={send} right={<span className="note">{v.date} · week {v.week}</span>} />
+      <div className="pp-ahead" data-testid="paper-ahead">{/* D-1147 (D-1103 point 618): the paper starts with the coming 12 weeks, drawn */}
+        <AheadStrip cells={aheadView(s)} />
+      </div>
+      {/* D-1103 point 777 ("TABS in front paper is bad. can you make them not tabs if possible? just make world small or something"): one page,
+          the front page and the company in the main column, the world small beside it */}
+      <div className="pp-cols">
+      <div className="pp-body pp-main" data-page="front">
       {/* D-1103 point 1558 (the designer: "fold it into the newspaper so the image can be entire page or something" / "so no more separate
-          event notif popup"): the week's list event leads the paper, its picture across the whole page, its effects as chips with pictures */}
+          event notif popup"): the week's list event leads the paper under the calendar (the designer: "the newspaper top bar should still be calendar"), at the top of the wide left column, the week's conditions and what is coming beside it ("make the newspaper two columns, with the left column wide"), its picture across the whole page, its effects as chips with pictures */}
       {heroes.map((f, k) => {
         const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b);
         return (
@@ -60,13 +67,6 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
           </article>
         );
       })}
-      <div className="pp-ahead" data-testid="paper-ahead">{/* D-1147 (D-1103 point 618): the paper starts with the coming 12 weeks, drawn */}
-        <AheadStrip cells={aheadView(s)} />
-      </div>
-      {/* D-1103 point 777 ("TABS in front paper is bad. can you make them not tabs if possible? just make world small or something"): one page,
-          the front page and the company in the main column, the world small beside it */}
-      <div className="pp-cols">
-      <div className="pp-body pp-main" data-page="front">
         {<>
           {v.review && <div className="pp-card pp-review" data-testid="paper-review" data-card="review" style={at()}>
             <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">🎉</span>Year {v.review.year} in review</h3>

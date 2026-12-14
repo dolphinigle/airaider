@@ -114,5 +114,5 @@
 .pp-hero.bad .pp-ct { color: var(--bad); }
 .pp-hero .evpic-box { width: min(100%, calc(70vh * 1.5)); justify-self: center; }
 .pp-hero-foot { display: flex; flex-wrap: wrap; align-items: center; gap: var(--s2) var(--s3); }
-.pp-hero-line { flex: 1 1 320px; margin: 0; font-size: var(--t-lg); font-style: italic; color: var(--ink); }
+.pp-hero-line { flex: 1 1 100%; margin: 0; font-size: var(--t-lg); font-style: italic; color: var(--ink); }
 .pp-hero .pp-star { font-size: var(--t-xl); color: var(--brass, #b8860b); }
