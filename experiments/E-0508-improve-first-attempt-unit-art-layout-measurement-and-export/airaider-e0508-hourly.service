@@ -3,5 +3,5 @@ Description=Report hourly Airaider merc queue receipt deltas
 
 [Service]
 Type=oneshot
-TimeoutStartSec=30s
-ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/hourly-merc.py %h/.config/airaider/e0508-monitor.json
+TimeoutStartSec=45s
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/hourly-merc.py %h/.config/airaider/e0508-monitor.json --recover

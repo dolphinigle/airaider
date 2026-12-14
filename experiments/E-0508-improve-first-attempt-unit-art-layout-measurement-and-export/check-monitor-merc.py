@@ -12,6 +12,7 @@ from unittest.mock import patch
 
 monitor = import_module('monitor-merc')
 hourly = import_module('hourly-merc')
+recovery = import_module('monitor-merc-recovery')
 LOOKS = ('merc/test-man/firearm-1', 'merc/test-woman/firearm-1')
 NOW = 100_000
 
@@ -108,6 +109,44 @@ class MonitorTest(unittest.TestCase):
         self.service['ExecStart'] = 'runner unrelated-capture'
         self.assertEqual(self.check()['state'], 'binding')
 
+    def test_fast_guard_uses_results_not_retry_writes_or_new_invocations(self):
+        self.status('blocked on prerequisite', next_retry_epoch=NOW + 60)
+        put(self.work / LOOKS[0] / 'splash-request.json', {}, NOW - 3)
+        put(self.work / LOOKS[0] / 'splash-outcome.json', {'returncode': 76}, NOW - 1)
+        config_path = self.root / 'monitor-config.json'
+        with patch.object(recovery, 'recover', return_value={
+            'action': 'withheld', 'reason': 'The retained reason cannot be resolved safely.', 'attempted': False,
+        }) as repair:
+            first = recovery.check(self.config, NOW, recovery_config=config_path)
+            self.assertEqual(first['latest_progress_epoch'], 0)
+            self.assertEqual(first['recovery']['action'], 'withheld')
+            self.service['InvocationID'] = 'changed-but-no-work'
+            self.status('progress restart wait', NOW + 120, next_retry_epoch=NOW + 180)
+            following = recovery.check(self.config, NOW + 120, recovery_config=config_path)
+            self.assertEqual(following['latest_progress_epoch'], 0)
+            self.assertEqual(repair.call_count, 2)
+            self.assertEqual(self.mock_notify.call_count, 1)
+
+    def test_inactive_queue_waiting_on_official_reset_never_calls_helper(self):
+        self.service['ActiveState'] = 'inactive'
+        put(self.run / 'official-wait.json', {'after': NOW + 3600}, NOW)
+        with patch.object(recovery, 'recover') as repair:
+            self.assertEqual(recovery.check(self.config, NOW, recovery_config=self.root / 'config')['state'], 'quota wait')
+            repair.assert_not_called()
+
+    def test_restart_request_requires_a_later_durable_receipt(self):
+        self.status('blocked on prerequisite')
+        with patch.object(recovery, 'recover', return_value={
+            'action': 'restart requested', 'reason': 'Bound fixture action.', 'attempted': True,
+        }):
+            first = recovery.check(self.config, NOW, recovery_config=self.root / 'config')
+        self.assertNotIn('progress_observed_epoch', first['last_recovery'])
+        self.status('running', NOW + 5)
+        self.service['InvocationID'] = 'restart-alone'
+        self.assertNotIn('progress_observed_epoch', recovery.check(self.config, NOW + 6)['last_recovery'])
+        put(self.work / LOOKS[0] / 'result.json', {'stage': 'native hold'}, NOW + 10)
+        self.assertEqual(recovery.check(self.config, NOW + 12)['last_recovery']['progress_observed_epoch'], NOW + 10)
+
 
 class HourlyTest(unittest.TestCase):
     def setUp(self):
@@ -173,6 +212,47 @@ class HourlyTest(unittest.TestCase):
         self.guard.pop('last_quota_wait_epoch')
         self.current.update(finished=13, held=9)
         self.assertIsNone(self.compare()['notice_due'])
+
+    def test_observed_v9_retry_hour_invokes_and_records_recovery_hook(self):
+        # The actual Dec 14 00:03 and 01:03 UTC entries had these identical totals and last receipt.
+        self.current.update(state='retry', alert_due=False, latest_progress_epoch=NOW - 3900)
+        totals = dict(zip(hourly.METRICS, (1188, 553, 635, 635, 432)))
+        self.current.update(totals)
+        self.previous.update(totals=totals, latest_progress_epoch=NOW - 3900, queue_state='retry')
+        with TemporaryDirectory() as directory:
+            base = Path(directory)
+            guard = put(base / 'guard.json', self.guard, NOW)
+            hourly_state = put(base / 'hour.json', self.previous, NOW)
+            config = {'monitor_state': str(guard), 'hourly_state': str(hourly_state)}
+            result = {'action': 'withheld', 'reason': 'Unrecognized source failure.', 'attempted': False}
+            with (patch.object(recovery, 'check', return_value=self.current),
+                  patch.object(monitor, 'service_state', return_value={'ActiveState': 'active'}),
+                  patch.object(recovery, 'recover', return_value=result) as hook,
+                  patch.object(monitor, 'send_notice') as notice):
+                notice.return_value = None
+                report = hourly.check(config, NOW, recovery_config=base / 'config.json')
+                hook.assert_called_once_with(base / 'config.json')
+                self.assertIn('Unrecognized source failure', notice.call_args.args[-1])
+            self.assertTrue(report['no_finished'])
+            self.assertFalse(report['receipt_advanced'])
+            self.assertEqual(report['queue_state'], 'retry')
+            self.assertEqual(monitor.read(hourly_state)['recovery'], result)
+
+    def test_stale_guard_runs_local_repair_hook_and_keeps_queue_untouched_when_progressing(self):
+        with TemporaryDirectory() as directory:
+            base = Path(directory)
+            config = {'monitor_state': str(base / 'guard.json'), 'hourly_state': str(base / 'hour.json')}
+            with (patch.object(recovery, 'check', return_value=self.current),
+                  patch.object(monitor, 'service_state', return_value={'ActiveState': 'inactive'}),
+                  patch.object(hourly, 'repair_guard', return_value={
+                      'action': 'guard check requested', 'reason': 'Awaiting a fresh check.',
+                  }) as repair,
+                  patch.object(recovery, 'recover') as queue,
+                  patch.object(monitor, 'send_notice', return_value=None)):
+                report = hourly.check(config, NOW, recovery_config=base / 'config.json')
+                repair.assert_called_once()
+                queue.assert_not_called()
+            self.assertEqual(report['guard_action']['action'], 'guard check requested')
 
 
 if __name__ == '__main__':
