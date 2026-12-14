@@ -1,4 +1,4 @@
-"""D-1215, D-1214, D-1213 (docs/design/unit-art.md section 4 steps 6-9): one regenerate's cut, code checks and reads, run by
+"""D-1215, D-1214, D-1213 (docs/design/unit-art.md section 4 steps 6-9): one regenerate's cut, code checks and read, run by
 server/unitart.ts as a subprocess (the prototype only: the real game ports this off Python). A port of E-0429's free.py (cells_of, the
 figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands, edges, ok, square, splash_gaps without its dead scipy code).
 
@@ -7,16 +7,18 @@ figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands
 Reads <rundir>/splash.png (the splash and four faces, 1024x1024) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
 2.2773 px a cm, the lowest figure row on y 501; a part with nothing drawn gets a blank file and a flag), idle-ruler.jpg, u.fx.json
-and u-overlay.jpg (tools/fx-read.py), report.json.
-  --no-ai   no claude CLI call: the height read falls back to the idle's alpha box (or UNITART_READ), no image check
-  --no-fx   no effects read (tools/fx-read.py calls Haiku itself)
+and u-overlay.jpg (tools/fx-read.py's checks and writer), report.json.
+D-1103 point 1568: ONE vision call reads the height (the idle on its ruler) and the effects (tools/fx-read.py's montages of the
+frames); a failed, refused or unreadable call is no failure (point 1567): the height from the idle's outline, no u.fx.json (no effects).
+  --no-ai   no vision call: the height falls back to the idle's alpha box (or UNITART_READ), no effects
+  --no-fx   no effects read: the one call reads the height only
   --part faces   only the four faces cut again from splash.png (D-1103 point 940: older runs' faces, no other file touched).
-  --part splash  the splash and faces only (D-1103 point 915's "Redraw look and splash"): cut and code checks;
+  --part splash  the splash and faces only (D-1103 point 915's "Redraw look and splash"): cut and code checks, no AI call;
                  needs only splash.png. --part sheet: the sprite frames only ("Redraw poses and sprites"): needs only sheet.png, the
                  splash and faces webps are the caller's. Default all.
-  UNITART_READ=<json file>  a canned height read ({"answer_raw": "..."} or {"skull_top", "feet_bottom"}) in place of the Haiku call
-Each Haiku call's prompt, model, tokens and time go into the report (read.call, haiku.<part>.call) for the AI log.
-Prints "STEP <n> <label>" (n 1-5) as it goes. Exits 0 with a report; non-zero only when an image is missing or no cells are found."""
+  UNITART_READ=<json file>  a canned height read ({"answer_raw": "..."} or {"skull_top", "feet_bottom"}) in place of the height part
+The call's prompt, model, tokens and time go into the report (read.call) for the AI log.
+Prints "STEP <n> <label>" (n 1-4) as it goes. Exits 0 with a report; non-zero only when an image is missing or no cells are found."""
 import base64, io, json, os, re, shutil, subprocess, sys, tempfile, time
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont
@@ -210,7 +212,8 @@ def haiku(images, text, system, meta=None):
     t0 = time.time()
     if meta is not None: meta.update({'system': system, 'user': text, 'model': 'haiku', 'images': len(images), 'tokens_in': 0, 'tokens_out': 0, 'ms': 0})
     msg = {'type': 'user', 'message': {'role': 'user', 'content': [
-        *[{'type': 'image', 'source': {'type': 'base64', 'media_type': mt, 'data': base64.b64encode(b).decode()}} for b, mt in images], {'type': 'text', 'text': text}]}}
+        *[x for im in images for x in ([{'type': 'text', 'text': im[2]}] if len(im) > 2 and im[2] else []) + [{'type': 'image', 'source': {'type': 'base64', 'media_type': im[1], 'data': base64.b64encode(im[0]).decode()}}]],
+        {'type': 'text', 'text': text}]}}  # point 1568: an image may carry a label, sent just before it
     env = {k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')}
     out = subprocess.run([claude_bin() or 'claude', '-p', '--model', 'haiku', '--input-format', 'stream-json', '--output-format', 'stream-json', '--verbose', '--tools', '',
                           '--strict-mcp-config', '--disable-slash-commands', '--no-session-persistence', '--system-prompt', system],
@@ -228,7 +231,7 @@ def haiku(images, text, system, meta=None):
 
 def vision(images, text, system, meta):
     if use_luna():
-        return read_luna_bytes(images, text, system, meta), 0
+        return read_luna_bytes([im[:2] for im in images], text, system, meta), 0
     return haiku(images, text, system, meta)
 
 
@@ -326,6 +329,130 @@ def write_lossless_pose(image, filename):
     image.save(filename, 'WEBP', lossless=True, exact=True)
 
 
+def fx_module():
+    """tools/fx-read.py as a module (its file name has a dash): its montage, prompt, code checks, derive and write_read (point 1568)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location('fx_read', os.path.join(REPO, 'tools', 'fx-read.py'))
+    m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); return m
+
+
+def scale_for(figs, requested, fit_canvas):
+    """The frames' one scale on the game canvas (the requested one, or less so no frame clips, point 1377) and each frame's placement."""
+    s, placement = requested, {}
+    for n, (c, f) in figs.items():
+        ys, xs = np.where(f)
+        g = int(ys.max())
+        fh = g - int(ys.min())
+        bandm = f[max(0, int(g - 0.85 * fh)):max(1, int(g - 0.55 * fh))]
+        if n == 'attack': bandm = bandm[:, :bandm.shape[1] // 2]
+        bx = np.where(bandm)[1]
+        ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
+        placement[n] = (g, ax)
+        if fit_canvas:  # D-1103 point 1377 (FT-096): the idle origin and ground kept, the largest common scale that clips no frame
+            width = 2 * CW if n == 'attack' else CW
+            s = min(s, (CW / 2 - 5) / max(1, ax - xs.min()),
+                    (width - CW / 2 - 5) / max(1, xs.max() - ax + 1),
+                    (GROUND - 5) / max(1, g - ys.min()))
+    return s, requested, placement
+
+
+def render(figs, placement, s):
+    """Each frame on its game canvas at scale s: the anchor (x CW/2, the feet on GROUND) fixed."""
+    canv = {}
+    for n, (c, f) in figs.items():
+        g, ax = placement[n]
+        c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0)
+        img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
+        cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s))); canv[n] = cv
+    return canv
+
+
+def scale_cell(cell, size, k):
+    """One cell of the effects read, its fractions moved from the canvas drawn at scale s0 to the one at s0 * k: every point about the
+    anchor (x CW/2, y GROUND), a glow's radius and a source's size times k (point 1568)."""
+    if abs(k - 1) < 1e-6: return cell
+    W, H = size
+    X = lambda x: (CW / 2 + (float(x) * W - CW / 2) * k) / W
+    Y = lambda y: (GROUND + (float(y) * H - GROUND) * k) / H
+    num = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool)
+    pt = lambda v: [X(v[0]), Y(v[1])] if isinstance(v, list) and len(v) == 2 and all(num(x) for x in v) else v
+    out = {**cell, 'points': {n: pt(v) for n, v in (cell.get('points') or {}).items()}}
+    items = []
+    for it in cell.get('items') or []:
+        if not isinstance(it, dict): continue
+        q = {n: pt(v) for n, v in it.items()}
+        if isinstance(it.get('glow'), list):
+            q['glow'] = [[X(c[0]), Y(c[1]), float(c[2]) * k] if isinstance(c, list) and len(c) == 3 and all(num(x) for x in c) else c for c in it['glow']]
+        items.append(q)
+    out['items'] = items
+    srcs = []
+    for sr in cell.get('sources') or []:
+        if not isinstance(sr, dict): continue
+        try: srcs.append({**sr, 'x': X(sr['x']), 'y': Y(sr['y']), 'w': float(sr.get('w', 0)) * k, 'h': float(sr.get('h', 0)) * k})
+        except (KeyError, TypeError, ValueError): pass
+    out['sources'] = srcs
+    return out
+
+
+def read_both(idle_rgba, fi, cm, rundir, no_ai, fx, figs, place0, s0, hint):
+    """Point 1568: ONE vision call, the height (image 1: the idle on its ruler, ASK) and, with `fx`, the effects (the next images:
+    tools/fx-read.py's montages of the frames on the game canvas at the outline's scale s0, its PROMPT), answered as one JSON object.
+    Returns (the height read as height_read gives it, the effects' cells by role or None, why there are none). A failed, refused or
+    unreadable call is no failure (point 1567): the height falls back to the idle's outline and there are no effects."""
+    rp = os.path.join(rundir, 'idle-ruler.jpg'); ruler(idle_rgba, rp)
+    r = {'alpha_top_px': fi['alpha_top'], 'alpha_bottom_px': fi['alpha_bottom'], 'wide_top_px': wide_top(idle_rgba[..., 3] > 0, HEAD_WIDE * fi['alpha_height_px']),
+         'height_cm': cm, 'cli_cost_usd': 0}
+    canned = os.environ.get('UNITART_READ'); height_raw = None
+    if canned:
+        d = json.load(open(canned)); height_raw = d['answer_raw'] if 'answer_raw' in d else json.dumps(d); r['from'] = 'fixture'
+    ask_h = not canned and not no_ai
+    if not ask_h and fx is None: return evaluate_height_read(r, height_raw, source='haiku'), None, None
+    images, roles, groups = [], [], []
+    if ask_h: images.append((open(rp, 'rb').read(), 'image/jpeg', 'Image 1, for task 1 (the height): the idle frame on its ruler.'))
+    if fx is not None:
+        canv = render(figs, place0, s0)
+        with tempfile.TemporaryDirectory(prefix='unitart-fx-') as work:
+            for g in fx.LAYOUTS['merc']:
+                grp = []
+                for role in g:
+                    if role in canv: canv[role].save(os.path.join(work, f'{role}.png')); grp.append((role, os.path.join(work, f'{role}.png')))
+                if not grp: continue
+                mp = os.path.join(work, f'm{len(groups)}.jpg'); fx.montage(grp, mp)
+                images.append((open(mp, 'rb').read(), 'image/jpeg', f'Image {len(images) + 1}, for the effects read: the cells {", ".join(x for x, _ in grp)}.'))
+                roles += [x for x, _ in grp]; groups.append(grp)
+    first_fx = 2 if ask_h else 1
+    n_img = len(images)
+    which = lambda a, b: f'image {a}' if a == b else (f'images {a} and {b}' if b == a + 1 else f'images {a} to {b}')
+    parts, example = [], {}
+    if ask_h:
+        parts.append('Task 1, the height (image 1). ' + ASK.split('\nAnswer with only JSON')[0].replace('The image shows', 'Image 1 shows', 1))
+        example['height'] = {'skull_top': 0, 'feet_bottom': 0}
+    if fx is not None and groups:
+        P = fx.PROMPT.format(n=len(roles), names=', '.join(roles), types=', '.join(f'{k} ({v})' for k, v in fx.TYPES.items()), hint=f'What this character is: {hint}\n\n' if hint else '')
+        body, ans = P.split('Answer with only JSON: ', 1)
+        body = body.replace('This image shows', f'{which(first_fx, n_img).capitalize()} show' + ('s' if first_fx == n_img else ''), 1)
+        parts.append(f'Task {len(parts) + 1}, the effects read ({which(first_fx, n_img)}). ' + body.strip())
+        example['cells'] = json.loads(ans)['cells']
+    text = (f'You get {n_img} image{"s" if n_img > 1 else ""} of ONE character sprite from a 2D side-view fantasy game. ' if n_img > 1 else '') + '\n\n'.join(parts) \
+        + '\n\nAnswer with only JSON, one object: ' + json.dumps(example)
+    r['call'] = {}; raw = None; err = None
+    try: raw, r['cli_cost_usd'] = vision(images, text, ASK_SYSTEM, r['call'])
+    except Exception as e: err = str(e)[:200]; r['error'] = err
+    a = first_json(raw) if raw else None
+    if ask_h:
+        h = a.get('height') if isinstance(a, dict) and isinstance(a.get('height'), dict) else (a if isinstance(a, dict) and 'skull_top' in a else None)
+        height_raw = json.dumps(h) if h else raw
+    out = evaluate_height_read(r, height_raw, source='luna' if use_luna() and not canned else 'haiku')
+    out['answer'] = raw  # the whole answer, for the AI log
+    cells = None
+    if fx is not None:
+        cl = a.get('cells') if isinstance(a, dict) else None
+        if isinstance(cl, list) and cl: cells = {c.get('cell'): c for c in cl if isinstance(c, dict)}
+        elif not err: err = 'no effects in the answer'
+    return out, cells, err
+
+
+
 def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, advisory_raw=False,
          pose_writer=write_lossless_pose, standing_roles=STAND):
     args = sys.argv[1:]
@@ -398,71 +525,58 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     off = {n: v for n, v in stand.items() if not STAND_BAND[0] <= v <= STAND_BAND[1]}
     if off: flags.append('Standing frames differ in size from the idle: ' + ', '.join(f'{n} {v}%' for n, v in off.items()))
 
-    step(3, 'Reading height')
+    # D-1103 point 1568 (the designer: "for sprite, height checking and fx checking only ... you use TWO CALLS for that???? it
+    # should be in one call"): ONE vision call reads the height (the idle on its ruler) and the effects (the frames in tools/fx-read.py's
+    # montages, drawn on the game canvas at the outline's scale); the effects' points move to the final scale after (scale_cell)
+    step(3, 'Reading height and effects')
     idle = figs['idle'][0].copy(); idle[..., 3] = np.where(figs['idle'][1], idle[..., 3], 0)
-    read = height_read(idle, fi, cm, rundir, no_ai); report['read'] = read
+    fx = None if (no_fx or no_ai) else fx_module()
+    s0, _, place0 = scale_for(figs, PPC_CANVAS * cm / max(1, fi['alpha_bottom'] - fi['alpha_top']), fit_canvas)
+    read, cells, fx_err = read_both(idle, fi, cm, rundir, no_ai, fx, figs, place0, s0, hint)
+    report['read'] = read
     ppc = read['px_per_cm']
     if ppc <= 0: print('the height read gave no scale', file=sys.stderr); sys.exit(5)
 
     step(4, 'Scaling the frames')
-    requested_scale = PPC_CANVAS / ppc
-    s = requested_scale
-    clip, canv, placement = [], {}, {}
-    for n, (c, f) in figs.items():
-        ys, xs = np.where(f)
-        g = int(ys.max())
-        fh = g - int(ys.min())
-        bandm = f[max(0, int(g - 0.85 * fh)):max(1, int(g - 0.55 * fh))]
-        if n == 'attack': bandm = bandm[:, :bandm.shape[1] // 2]
-        bx = np.where(bandm)[1]
-        ax = float(np.median(bx)) if len(bx) else c.shape[1] / 2
-        placement[n] = (g, ax)
-        if fit_canvas:  # D-1103 point 1377 (FT-096): on by default, so the game's own cut never clips either
-            # Preserve the idle origin and ground exactly, using the largest
-            # common scale that avoids a clipped silhouette in any frame.
-            width = 2 * CW if n == 'attack' else CW
-            s = min(s, (CW / 2 - 5) / max(1, ax - xs.min()),
-                    (width - CW / 2 - 5) / max(1, xs.max() - ax + 1),
-                    (GROUND - 5) / max(1, g - ys.min()))
+    s, requested_scale, placement = scale_for(figs, PPC_CANVAS / ppc, fit_canvas)
     if fit_canvas:
         report['canvas_fit'] = {'requested_scale': requested_scale, 'scale': s,
                                 'drawn_cm': cm * (s / requested_scale), 'fitted': bool(s < requested_scale)}
-    for n, (c, f) in figs.items():
-        g, ax = placement[n]
-        c = c.copy(); c[..., 3] = np.where(f, c[..., 3], 0)
-        img = Image.fromarray(c, 'RGBA'); img = img.resize((max(1, round(img.width * s)), max(1, round(img.height * s))), Image.LANCZOS)
-        cv = Image.new('RGBA', (2 * CW if n == 'attack' else CW, CH)); cv.paste(img, (round(CW / 2 - ax * s), round(GROUND - g * s)))
-        pose_writer(cv, os.path.join(rundir, f'u-{n}.webp')); canv[n] = cv
+    clip, canv = [], render(figs, placement, s)
+    for n, cv in canv.items():
+        pose_writer(cv, os.path.join(rundir, f'u-{n}.webp'))
         ce = edges(np.asarray(cv)[..., 3] > 40); frames[n]['canvas_edges_px'] = ce
         if any(v > TOUCH_PX for v in ce.values()): clip.append(n)
     for n, (w, h) in [(n, (2 * CW if n == 'attack' else CW, CH)) for n in NAMES if n not in canv] + [(k, (256, 256)) for k in FACES] + [('splash', (256, 256))]:
         if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (w, h)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
     checks['canvas_clip'] = clip; checks['scale'] = round(s, 4)
     if clip: flags.append('Cut off at the frame edge in the game: ' + ', '.join(clip))
+    report['haiku'] = {}  # point 1567: no image checks
 
-    # D-1103 point 1567 (the designer: "same with the sprite art check, its not useful for the in-game one"): no Haiku image check
-    hk = {}
-    report['haiku'] = hk
-
-    step(5, 'Reading effects')
-    if no_fx or no_ai: report['fx'] = {'skipped': True}
+    # the effects (point 1567: a failed read means no effects, never a failed redraw): the read's points, moved from the outline's scale to
+    # the final one, through fx-read's own code checks, derive and write_read; no answer leaves no u.fx.json
+    fxp = os.path.join(rundir, 'u.fx.json')
+    if fx is None: report['fx'] = {'skipped': True}
+    elif cells is None:
+        if os.path.exists(fxp): os.remove(fxp)
+        report['fx'] = {'error': fx_err or 'no effects in the answer'}
     else:
-        spec = f'u={os.path.join(rundir, "u")}:merc' + (f'|{hint}' if hint else '')
-        t0 = time.time()
-        # point 1567 (the designer: "if they fail, eg content moderated whatever, then just skip them, assume it is working. for fx,
-        # assume not fx"): a failed or timed-out read leaves no u.fx.json, and the stage then draws no effects
-        try: p = subprocess.run(['python3', os.path.join(REPO, 'tools', 'fx-read.py'), rundir, spec], capture_output=True, text=True, cwd=REPO, timeout=900,
-                                env={k: v for k, v in os.environ.items() if k not in ('ANTHROPIC_API_KEY', 'OPENAI_API_KEY')})  # Haiku on the login, as haiku()
-        except Exception as e: p = subprocess.CompletedProcess([], 1, '', f'the effects read failed: {e}')
-        fxp = os.path.join(rundir, 'u.fx.json'); ms = int((time.time() - t0) * 1000)
-        if p.returncode != 0 and os.path.exists(fxp): os.remove(fxp)
-        if p.returncode == 0 and os.path.exists(fxp):
-            fx = json.load(open(fxp)); report['fx'] = {'ok': fx['checks']['ok'], 'flags': fx['checks']['flags'], 'cli_cost_usd': fx.get('cost', 0), 'ms': ms}
-        else: report['fx'] = {'error': (p.stderr or p.stdout)[-300:], 'ms': ms}
-        if use_luna(): report['fx']['model'] = LUNA_MODEL
+        try:
+            k, fr, fl = s / s0, {}, []
+            for g in fx.LAYOUTS['merc']:
+                for r in g:
+                    path = os.path.join(rundir, f'u-{r}.webp')
+                    if r not in canv: continue
+                    if r not in cells: fl.append(f'{r}: not answered'); continue
+                    f, f2 = fx.check(r, path, scale_cell(cells[r], canv[r].size, k)); f['_path'] = path; fr[r] = f; fl += f2
+            fx.write_read('u', 'merc', rundir, fr, fl, 0)
+            report['fx'] = {'ok': not fl, 'flags': fl, 'merged': True, **({'model': LUNA_MODEL} if use_luna() else {})}
+        except Exception as e:
+            if os.path.exists(fxp): os.remove(fxp)
+            report['fx'] = {'error': f'the effects could not be placed: {e}'[:300]}
 
     checks['ok'] = not flags; checks['flags'] = flags; report['checks'] = checks
-    report['cost'] = {'haiku_list_usd': round(read.get('cli_cost_usd', 0) + sum(v.get('cli_cost_usd', 0) for v in hk.values()) + (report['fx'].get('cli_cost_usd') or 0), 5)}
+    report['cost'] = {'haiku_list_usd': round(read.get('cli_cost_usd', 0), 5)}
     json.dump(report, open(os.path.join(rundir, 'report.json'), 'w'), indent=1, default=float)
 
 

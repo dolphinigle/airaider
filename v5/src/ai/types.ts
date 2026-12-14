@@ -17,7 +17,7 @@ export type Transport = (p: AiPrompt, model: string, provider: Provider) => Prom
 /** one call, as logged (in memory and in saves/ai-calls.jsonl): enough to read the prose later */
 export interface AiCallRecord {
   at: string;                  // ISO time (the orchestrator stamps it; the engine never sees time)
-  kind: string;                // quest, run, recruit, abilities, relic, theme, report, moment; the unit art redraw's art-look, art-poses, art-splash, art-sheet, art-read, art-check, art-fx
+  kind: string;                // quest, run, recruit, abilities, relic, theme, report, moment; the unit art redraw's art-look, art-poses, art-splash, art-sheet, art-read (its one height and effects read, D-1103 point 1568)
   id: string;                  // the request id
   provider?: Provider | 'openai'; // Luna API, Claude or Codex (D-0336) (absent in logs from before D-0211: luna); 'openai': the image API (the unit art redraw, D-1103 point 915)
   model: string;

@@ -1,7 +1,7 @@
 // D-1215 (docs/design/unit-art.md sections 4-6): one in-game unit art regenerate, end to end, Node only (the proxy server and the CLI).
 //   1 the suggestion deal, 2 the look write (gpt-6-luna medium, JSON mode; build, then the spec check's fallbacks), 3 the splash and faces
-//   (images/generations), 4 the sprite sheet (images/edits on t-v76-mag.png with the splash, opaque on magenta, keyed by cut.py), 5-10 cut.py (the cut, code checks, the Haiku
-//   height read, the frames on the game canvas, one Haiku check read per image, tools/fx-read.py), 11 saving.
+//   (images/generations), 4 the sprite sheet (images/edits on t-v76-mag.png with the splash, opaque on magenta, keyed by cut.py), 5-8 cut.py (the cut, code checks, ONE Haiku
+//   read of the height and the effects (point 1568), the frames on the game canvas), 9 saving.
 // Single-shot: no re-rolls, no retries (an invalid look answer or a failed image call ends the run with a plain error; nothing is kept).
 // Each run writes a new folder <dir>/<mercId>-<base36 time>/ (served as img/gen/<run>/): the 19 webps, u.fx.json, the raw splash.png and
 // sheet.png, prompts.txt, answer.json, look.json, report.json and run.json (each call's model, tokens and cost). Nothing goes to saves/.
@@ -20,7 +20,7 @@
 //   'sheet'   point 1258: no writer: the sprite sheet from the current splash and the kept poses with the player's edits (as 'splash' is
 //             to the look); the splash and faces stay
 // Every call (the writer, each image, cut.py's Haiku reads) also goes to the AI log as an AiCallRecord (o.log: the proxy and the CLI
-// pass logToFile; kinds art-look, art-poses, art-splash, art-sheet, art-read, art-check, art-fx).
+// pass logToFile; kinds art-look, art-poses, art-splash, art-sheet, art-read: the one height and effects read).
 
 import { spawn as nodeSpawn, spawnSync } from 'node:child_process';
 import { copyFileSync, existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
@@ -58,7 +58,7 @@ export const SET_BASE = /^img\/units\/(shared\/)?([a-z]+-(?:man|woman))\/([a-z0-
 export const artDir = (): string => process.env.UNIT_ART_DIR ?? resolve(HERE, '../public/img/gen');
 /** D-1103 point 915: the redraw's parts (each button's); point 1242: the whole ('full', splash and sheet at once) is gone. */
 export type RegenPart = 'look' | 'lookonly' | 'sprites' | 'splash' | 'poseonly' | 'sheet'; // 'splash': D-1103 point 1044, the splash and faces from the kept written look (the player's edits on it), no writer; the sprites stay; 'lookonly': point 1083, the writer alone; 'poseonly', 'sheet': point 1258, the same two for the poses
-const CUT_ALL = ['Cutting', 'Checking', 'Reading height', 'Scaling the frames', 'Reading effects']; // D-1103 point 1567: no image check
+const CUT_ALL = ['Cutting', 'Checking', 'Reading height and effects', 'Scaling the frames']; // D-1103 point 1567: no image check; point 1568: one read
 /** Each part's step labels, in order (cut.py's are relayed from its STEP lines). */
 export const STEP_LABELS: Record<RegenPart, string[]> = {
   look: ['Choosing ideas', 'Writing the look', 'Drawing splash and faces', 'Cutting', 'Checking', 'Keeping the sprites', 'Saving'],
@@ -330,31 +330,17 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       throw new Error(`${label} gave no usable answer (${why(e)})`);
     }
   };
-  /** Log cut.py's vision calls for the height, image checks and effects. */
+  /** Log cut.py's one vision call (D-1103 point 1568: the height and the effects read together, kind art-read). */
   const logReads = (rep: Record<string, any>): void => {
-    const sub = (c: Record<string, any>, usd: unknown) => ({ provider: c.model === 'gpt-6-luna' ? 'codex-luna' as const : 'haiku' as const,
-      model: String(c.model ?? 'haiku'), tokensIn: Number(c.tokens_in) || 0,
-      tokensOut: Number(c.tokens_out) || 0, cost: 'subscription' as const, listUsd: Number(usd) || 0 });
-    const at = (c: Record<string, any>) => Date.now() - (Number(c.ms) || 0);
-    const rd = rep.read as Record<string, any> | undefined;
-    if (rd?.call) {
-      const err = rd.error ?? (rd.source === 'alpha' ? rd.why_alpha : undefined);
-      log('art-read', at(rd.call), { ...sub(rd.call, rd.cli_cost_usd), ms: Number(rd.call.ms) || 0, prompt: { system: String(rd.call.system ?? ''), user: `${rd.call.user ?? ''}\n\n(image: ${join(run, 'idle-ruler.jpg')})` },
-        raw: String(rd.answer ?? ''), ...(err ? { status: 'fallback' as const, error: `${err}; the height came from the figure's outline` } : {}) });
-    }
-    for (const [k, h] of Object.entries((rep.haiku ?? {}) as Record<string, Record<string, any>>)) {
-      if (!h?.call) continue;
-      const err = h.error ?? (h.unparsed ? 'no usable answer' : undefined);
-      log('art-check', at(h.call), { ...sub(h.call, h.cli_cost_usd), id: `${name} ${k}`, ms: Number(h.call.ms) || 0,
-        prompt: { system: String(h.call.system ?? ''), user: `${h.call.user ?? ''}\n\n(images: ${h.call.images ?? 0}, the ${k === 'sheet' ? 'sheet.png and the cut frames' : 'splash.png'} on grey)` },
-        raw: String(h.answer ?? ''), ...(err ? { status: 'fallback' as const, error: String(err) } : {}) });
-    }
-    const fx = rep.fx as Record<string, any> | undefined;
-    if (fx && !fx.skipped) {
-      log('art-fx', Date.now() - (Number(fx.ms) || 0), { ...sub(fx, fx.cli_cost_usd), ms: Number(fx.ms) || 0,
-        prompt: { system: '', user: `tools/fx-read.py on ${join(run, 'u')}-*.webp (its own prompts; the read is ${join(run, 'u.fx.json')})` },
-        raw: fx.error ? '' : JSON.stringify({ ok: fx.ok, flags: fx.flags }), ...(fx.error ? { status: 'fallback' as const, error: String(fx.error).slice(-200) } : {}) });
-    }
+    const c = (rep.read as Record<string, any> | undefined)?.call as Record<string, any> | undefined;
+    if (!c) return;
+    const rd = rep.read as Record<string, any>, fx = rep.fx as Record<string, any> | undefined;
+    const errs = [rd.error ?? (rd.source === 'alpha' ? `${rd.why_alpha}; the height came from the figure's outline` : undefined),
+      fx?.error ? `${fx.error}; no effects` : undefined].filter(Boolean) as string[];
+    log('art-read', Date.now() - (Number(c.ms) || 0), { provider: c.model === 'gpt-6-luna' ? 'codex-luna' as const : 'haiku' as const, model: String(c.model ?? 'haiku'),
+      tokensIn: Number(c.tokens_in) || 0, tokensOut: Number(c.tokens_out) || 0, cost: 'subscription' as const, listUsd: Number(rd.cli_cost_usd) || 0, ms: Number(c.ms) || 0,
+      prompt: { system: String(c.system ?? ''), user: `${c.user ?? ''}\n\n(images: ${c.images ?? 1}, ${join(run, 'idle-ruler.jpg')} then the frames' montages)` },
+      raw: String(rd.answer ?? ''), ...(errs.length ? { status: 'fallback' as const, error: errs.join('; ') } : {}) });
   };
   try {
     step(STEP_LABELS[part][0]!);

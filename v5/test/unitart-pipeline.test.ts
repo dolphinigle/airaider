@@ -438,17 +438,10 @@ print(json.dumps(cut.height_read(a, fi, 180.0, sys.argv[2], False)))`;
   });
 });
 
-describe('D-1103 point 915: cut.py\'s Haiku calls in the AI log (a stub cut: no python, no Haiku)', () => {
-  it('the height read, the two image checks and the effects read each log a row; a read that fell back is a fallback row', async () => {
+describe('D-1103 point 1568: cut.py\'s one height and effects read in the AI log (a stub cut: no python, no Haiku)', () => {
+  const call = { system: 'You locate.', user: 'Task 1, the height. Task 2, the effects read.', model: 'claude-haiku-5', images: 3, tokens_in: 4200, tokens_out: 900, ms: 21000 };
+  const regen = async (report: Record<string, unknown>) => {
     const dir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(dir);
-    const call = (user: string, images: number) => ({ system: 'You check.', user, model: 'claude-haiku-5', images, tokens_in: 1200, tokens_out: 80, ms: 4000 });
-    const report = {
-      read: { source: 'alpha', why_alpha: 'the read is too far from the figure', answer: '{"skull_top": 5, "feet_bottom": 9}', cli_cost_usd: 0.002, call: call('Give two ruler readings', 1) },
-      haiku: { splash: { answer: '{"answers": []}', cli_cost_usd: 0.003, no: [], call: call('splash questions', 1) },
-        sheet: { error: 'timeout', call: call('sheet questions', 2) } },
-      fx: { ok: true, flags: [], cli_cost_usd: 0.004, ms: 9000 },
-      checks: { ok: true, flags: [] }, cost: { haiku_list_usd: 0.009 },
-    };
     const spawn = ((_cmd: string, _args: string[], o: { cwd: string }) => {
       const child = Object.assign(new EventEmitter(), { stdout: new PassThrough(), stderr: new PassThrough() });
       setTimeout(() => { writeFileSync(join(o.cwd, 'report.json'), JSON.stringify(report)); child.stdout.write('STEP 1 Cutting\n'); child.emit('close', 0); }, 5);
@@ -457,16 +450,21 @@ describe('D-1103 point 915: cut.py\'s Haiku calls in the AI log (a stub cut: no 
     const { f } = stubFetch(JSON.stringify({}), Buffer.from('s'), Buffer.from('h'));
     const logged: AiCallRecord[] = [];
     const r = await regenerate({ ...e0429InputLite, id: 'm7' }, { key: KEY, dir, fetch: f, spawn, seed: 1, log: x => logged.push(x) });
-    const name = r.run.split('/').pop()!;
-    expect(logged.map(x => [x.kind, x.id, x.status])).toEqual([['art-look', name, 'ok'], ['art-splash', name, 'ok'], // point 1242: a first draw draws no sheet
-      ['art-read', name, 'fallback'], ['art-check', `${name} splash`, 'ok'], ['art-check', `${name} sheet`, 'fallback'], ['art-fx', name, 'ok']]);
-    const read = logged[2]!;
-    expect(read).toMatchObject({ provider: 'haiku', model: 'claude-haiku-5', cost: 'subscription', listUsd: 0.002, tokensIn: 1200, tokensOut: 80, ms: 4000,
-      raw: report.read.answer, error: "the read is too far from the figure; the height came from the figure's outline" });
-    expect(read.prompt.system).toBe('You check.');
-    expect(read.prompt.user).toContain('Give two ruler readings');
-    expect(logged[4]!.error).toBe('timeout');
-    expect(logged[5]).toMatchObject({ cost: 'subscription', listUsd: 0.004, ms: 9000, raw: '{"ok":true,"flags":[]}' });
+    return { logged, name: r.run.split('/').pop()! };
+  };
+  it('one art-read row for the one call, its prompt and its whole answer; no image check or separate effects rows', async () => {
+    const answer = '{"height": {"skull_top": 40, "feet_bottom": 480}, "cells": []}';
+    const { logged, name } = await regen({ read: { source: 'haiku', answer, cli_cost_usd: 0.004, call }, haiku: {}, fx: { ok: true, flags: [], merged: true },
+      checks: { ok: true, flags: [] }, cost: { haiku_list_usd: 0.004 } });
+    expect(logged.map(x => [x.kind, x.id, x.status])).toEqual([['art-look', name, 'ok'], ['art-splash', name, 'ok'], ['art-read', name, 'ok']]);
+    expect(logged[2]).toMatchObject({ provider: 'haiku', model: 'claude-haiku-5', cost: 'subscription', listUsd: 0.004, tokensIn: 4200, tokensOut: 900, ms: 21000, raw: answer });
+    expect(logged[2]!.prompt.user).toContain('Task 2, the effects read.');
+  });
+  it('a failed call is a fallback row, and the redraw still finishes (point 1567): the height from the outline, no effects', async () => {
+    const { logged, name } = await regen({ read: { source: 'alpha', why_alpha: 'no read', error: 'refused', answer: null, call }, haiku: {}, fx: { error: 'refused' },
+      checks: { ok: true, flags: [] }, cost: { haiku_list_usd: 0 } });
+    expect(logged.map(x => [x.kind, x.id, x.status])).toEqual([['art-look', name, 'ok'], ['art-splash', name, 'ok'], ['art-read', name, 'fallback']]);
+    expect(logged[2]!.error).toBe('refused; refused; no effects');
   });
 });
 
