@@ -141,6 +141,9 @@ export interface TilePlan {
   made: Record<string, number>;  // units made a good
   drawn: Record<string, number>; // inputs drawn
   auto: boolean;           // painted by the Auto planner this week
+  /** D-1103 point 1571: on Auto, each good the planner wanted before the one it painted but passed over for a recipe input
+   *  out of stock, with those inputs (tiles.ts autoPaint): the week's starved goods, as a painted tile skipped for inputs is */
+  wanted?: Record<string, string[]>;
 }
 
 /** D-1189: a good's who-draws-it mode on the Needs screen. */

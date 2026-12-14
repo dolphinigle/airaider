@@ -81,7 +81,8 @@ export const goodsMult = (s: GameState, name: string): number => outputMult(s, n
 function tilePlan(s: GameState, b: BuildingState, st: Staff, E: number): TilePlan {
   const workers = planWorkers(st, b.name), scale = b.eff * goodsMult(s, b.name), eff = E * scale, auto = autoOn(s, b);
   const boost = Object.fromEntries(Object.entries(boostMods(s, b)).map(([g, v]) => [g, v * scale]));
-  return planTiles(s, b, { goods: auto ? autoPaint(s, b, { workers, eff, boost }).tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
+  const ap = auto ? autoPaint(s, b, { workers, eff, boost }) : null, plan = planTiles(s, b, { goods: ap ? ap.tiles : b.tiles, workers, eff, boost, auto }); // D-0549: Auto paints, then the same plan
+  return ap && Object.keys(ap.wanted).length ? { ...plan, wanted: ap.wanted } : plan; // D-1103 point 1571: what Auto passed over for a short input
 }
 
 /**

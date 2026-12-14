@@ -129,6 +129,12 @@ function applyTiles(s: GameState, b: BuildingState, plan: TilePlan): { made: Rec
   const made: Record<string, number> = {}, starved: Record<string, string[]> = {};
   if (plan.auto) b.tiles = plan.tiles.map(r => r.key); // the Auto planner's paint stays on the tiles (Manual picks up from it)
   const tiles: Record<string, number> = {}, hands: Record<string, Set<string>> = {};
+  // D-1103 point 1571: a good Auto passed over for an input out of stock is starved for it, as a painted tile skipped for inputs is
+  for (const [g, needs] of Object.entries(plan.wanted ?? {})) {
+    if (starved[g]) continue;
+    starved[g] = needs;
+    for (const x of needs) flowLine(s, x, 0, b.name, `used to make ${g}`, `${g} not made: not enough ${needs.join(' or ')}`);
+  }
   for (const r of plan.tiles) {
     if (!r.good) continue;
     if (r.state === 'skip' && r.why === 'input' && !starved[r.good]) {

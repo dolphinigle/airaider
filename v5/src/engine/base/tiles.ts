@@ -191,13 +191,25 @@ export function planTiles(s: GameState, b: BuildingState, x: PlanInput): TilePla
  * D-1103 point 1224: never a recipe tile unchecked here (b.autoOff; a tile it leaves holding one is emptied, so no tile makes it); with
  * Auto tiles II, the goods below their lower limit go first, the highest priority first (then the lowest stock).
  */
-export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'goods'> & { goods?: string[] }): { tiles: (string | null)[]; reach: number } {
+export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'goods'> & { goods?: string[] }): { tiles: (string | null)[]; reach: number; wanted: Record<string, string[]> } {
   const unlocked = unlockedGoods(s, b), goods = (x.goods ?? unlocked).filter(g => unlocked.includes(g) && !haltsGood(s, b.name, g));
   const keep = (cur: string | null): string | null => (cur && !autoKeyOn(b, cur) ? null : cur);
   const targets = b.targets ?? {}, stock: Record<string, number> = { ...s.stock }, ws = pool(x.workers);
   let reach = 0, rest = x.workers.reduce((a, w) => a + w.power, 0); // the running sum as D-0549 kept it (the same floats with no gate)
   const leftFor = (g: string): number => { const able = ws.filter(o => meetsGate(o.w, tileGate(b.name, g))); return able.length === ws.length ? rest : able.reduce((a, o) => a + o.left, 0); };
   const keyFor = (g: string): string | undefined => keysCheapFirst(b.name, g).find(k => autoKeyOn(b, k) && (tileRecipe(b.name, k) ?? []).every(i => (stock[i] ?? 0) > EPS));
+  // D-1103 point 1571 (the designer: "salt shortage often not included in the button to buy all shortage" / "its missing from
+  // shorage altogether"): a good Auto would paint first but cannot, its every allowed recipe short of an input, is starved for those inputs
+  // as a painted tile skipped for inputs is (base.starved: the stock rail's marks, the week's notEnough, the Market's Add all). Only inputs the
+  // company knows (held now or used last week): an input it never had is no shortage, only a recipe it has not set up
+  const known = (i: string): boolean => i in s.stock || ((s.base.lastFlows ?? s.base.flows)?.[i]?.used ?? 0) > EPS;
+  const shortFor = (g: string): string[] | null => {
+    const keys = keysCheapFirst(b.name, g).filter(k => autoKeyOn(b, k));
+    if (!keys.length || keyFor(g)) return null;
+    const short = (tileRecipe(b.name, keys[0]!) ?? []).filter(i => (stock[i] ?? 0) <= EPS);
+    return short.length && short.every(known) ? short : null;
+  };
+  const wanted: Record<string, string[]> = {};
   // D-1103 point 1227 (the designer: "auto tile production doesnt take into account consumption?"): Auto reads a good by the stock left after
   // a week of its use (last week's, s.base.flows), not the stock alone: the lowest-first order, the lower limit and the make-until target
   // point 1232 (the designer: "in my game it still tries to make hats over linen thats sitting at 1 linen"): a short good's use stopped at
@@ -207,9 +219,16 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
   const low = (g: string): boolean => left(g) < autoFloor(b, g) - EPS;
   const tiles = b.tiles.map(cur => {
     if (rest <= EPS) return keep(cur);
-    const ok = goods.filter(g => (targets[g] == null || left(g) < targets[g]! - EPS) && !!keyFor(g) && leftFor(g) > EPS);
+    const can = goods.filter(g => (targets[g] == null || left(g) < targets[g]! - EPS) && leftFor(g) > EPS), ok = can.filter(g => !!keyFor(g));
     const urgent = ok.filter(low), pick = urgent.length ? urgent : ok;
-    const g = pick.sort((p, q) => (urgent.length ? autoPrio(b, q) - autoPrio(b, p) : 0) || left(p) - left(q))[0];
+    const order = (p: string, q: string): number => (urgent.length ? autoPrio(b, q) - autoPrio(b, p) : 0) || left(p) - left(q);
+    const g = pick.sort(order)[0];
+    // the goods ranked before the pick (or any, with no pick) that only an out-of-stock input keeps off this tile
+    for (const w of can.filter(c => !keyFor(c) && (!urgent.length || low(c))).sort(order)) {
+      if (g && order(w, g) >= 0) break;
+      const short = shortFor(w);
+      if (short && !wanted[w]) wanted[w] = short;
+    }
     if (!g) return keep(cur);
     reach++;
     const key = keyFor(g)!, recipe = tileRecipe(b.name, key) ?? [];
@@ -223,5 +242,5 @@ export function autoPaint(s: GameState, b: BuildingState, x: Omit<PlanInput, 'go
     for (const i of recipe) stock[i] = (stock[i] ?? 0) - fill * pf * sh(i);
     return key;
   });
-  return { tiles, reach };
+  return { tiles, reach, wanted };
 }
