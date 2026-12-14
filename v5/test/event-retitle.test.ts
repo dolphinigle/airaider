@@ -62,8 +62,13 @@ describe('D-1103 point 1550: the list event re-titled on the report\'s call', ()
     expect(pool['IT-062']!.map(fill)).toContain(line);
     const two = LIST_BY_ID['PR-258']!, l2 = newsLine(s, two, { A: m.id, B: m.id, faction: 'jarldom', other: 'empire' });
     expect(l2).not.toMatch(/\{/);
-    expect(l2).toMatch(/Northern Jarldom|Eastern Empire/);
-    const bare = Object.values(LIST_BY_ID).find(e => !pool[e.id] && e.ai.includes('{A}'))!;
-    expect(newsLine(s, bare, { A: m.id })).toBe(fill(bare.ai));
+    const realms = (x: string): string => x.replace(/\{[AB]\}/g, m.name).replace(/\{faction\}/g, 'the Northern Jarldom').replace(/\{other\}/g, 'the Eastern Empire')
+      .replace(/(^|[.!?]\s+)(\p{Ll})/gu, (_, p0: string, c: string) => p0 + c.toUpperCase());
+    expect(pool['PR-258']!.map(realms)).toContain(l2);
+    // every list event has its news now (E-0527); one taken out of the pool falls back to its one-line description
+    const bare = LIST_BY_ID['IT-062']!, kept = pool['IT-062']!;
+    delete pool['IT-062'];
+    try { expect(newsLine(s, bare, { A: m.id })).toBe(fill(bare.ai)); } finally { pool['IT-062'] = kept; }
+    expect(Object.keys(pool)).toHaveLength(Object.keys(LIST_BY_ID).length);
   });
 });

@@ -2,10 +2,10 @@
 id: E-0527
 title: Event news lines: three or four news descriptions an event, the AI's dealt description and the offline text
 date: 2026-12-14
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Can one Opus call write three or four distinct, plain news lines for 20 list events at a time, fit to ship as the paper's text and the AI's dealt description?
-verdict:
+verdict: Opus with thinking off wrote four plain news texts for each of the 2,157 list events, 20 a call, every one passing the code checks; they are the paper's text and the AI's dealt description
 decisions: [D-1103]
 commit:
 ---
@@ -23,6 +23,8 @@ The designer (D-1103 point 1564): the paper showed a take's picture line ("one f
 
 **Pilot (2026-12-14):** 20 events, 80 lines, 0 code-check problems, one call. Samples in `samples/pilot.json`, for example IT-081 "Drunk on a Dare": "Someone bet that {A} would not drink the company's Healing potion. {A} did, felt nothing, and the Inventory lost a potion the squads may badly need." The four lines of an event lead with different parts (the deed, the cause, a detail, the result). Waiting on the designer's read before the full run (2,137 events, about 107 calls).
 
+**Full run (2026-12-15, after the designer read the pilot: "ok"):** `news.py all --jobs 2`, 108 calls of 20 events, about 1.5 hours on the subscription; 2,157 of 2,157 events, four texts each (8,628), 0 refused by the code checks once a pair cast named under {B} alone ("the two sellswords") was allowed its {A}, as the engine binds both. Merged into `v5/src/engine/data/pools/event-news.json` (1.3 MB). Random samples: "The orcs took on all comers at a wrestling night in the yard. Most challengers ended up in the dirt, and the whole company had a good evening." / "{A} spent the week tending the envoy's lame horse with poultices and rest until it walked sound again. The envoy rode home pleased, and {faction} thinks better of the company now."
+
 ## Verdict
 
-(after the full run)
+One Opus call (thinking off) per 20 events writes the event news at ship quality with no code-check faults; every list event now has four news texts, dealt one a firing as the paper's text (AI off) and the AI's description (AI on).

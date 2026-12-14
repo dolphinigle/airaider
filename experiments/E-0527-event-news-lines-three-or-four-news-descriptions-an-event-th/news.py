@@ -39,7 +39,9 @@ GENDER = re.compile(r"\b(he|she|him|her|his|hers|himself|herself)\b", re.I)
 def problems(e, lines):
     out = []
     f, o = slots(e)
-    allowed = {'{A}', '{B}'} & {f'{{{k}}}' for k in (e['cast'] if e['cast'] != 'all' else {})} | ({'{faction}'} if f else set()) | ({'{other}'} if o else set())
+    keys = set(e['cast']) if e['cast'] != 'all' else set()
+    if 'B' in keys: keys.add('A')  # a pair cast named under B alone ("the two sellswords"): the engine binds A and B
+    allowed = {'{A}', '{B}'} & {f'{{{k}}}' for k in keys} | ({'{faction}'} if f else set()) | ({'{other}'} if o else set())
     if not 3 <= len(lines) <= 4: out.append(f'{len(lines)} lines')
     for l in lines:
         w = len(l.split())
