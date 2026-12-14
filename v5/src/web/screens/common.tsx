@@ -6,11 +6,12 @@ import { KEY_EVENTS, RESOURCE_GLYPH, choices, eventBanner, libraryOpen, step, wo
 import { GoodIcon, GoodLink, GoodOr } from '../GoodIcon';
 import { RewardPopup } from '../RewardPopup';
 import { EventCast } from './EventCast';
+import { PanZoom } from '../zoom';
 import type { Choice, GameEvent, GameState, Merc, ScreenName } from '../../engine/types';
 import { traitGlyph } from '../../engine/data';
 import { TraitArt } from '../TraitArt';
 import { ChoiceBtn } from '../ui';
-import { Chip, Modal, tip } from '../kit';
+import { Chip, tip } from '../kit';
 import './weekplan.css';
 import './building.css';
 export { ScreenHead } from '../kit/frames';
@@ -88,45 +89,22 @@ const calm = (line: string): string => line
   .replace(/\s*\([^()]*(?:already count|shows it)[^()]*\)/g, '')
   .replace(/\s*(?:The work itself, and any craft, is not changed|All of it ends with the week|Your own toggles return next week|Selling works as always)\./g, '')
   .trim();
-const effectTip = (b: EventBanner): string[] => [b.title, ...b.effects.map(calm)];
 /** The banner's Go: the listed open choice of its target screen, else of its building's card (none when this screen lists neither). */
 function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
   const open = (f: (cmd: { screen: string; id?: string }) => boolean) => cs.find(c => c.cmd.t === 'open' && f(c.cmd as { screen: string; id?: string }));
   return (b.target.screen ? open(x => x.screen === b.target.screen) : undefined) ?? (b.target.building ? open(x => x.screen === 'building' && x.id === b.target.building) : undefined);
 }
 
-/**
- * D-0547: the week's events announced as one centred card when the week starts (Darkest Dungeon's event card): per event its big
- * icon, the title, the flavour, the effect chips and the answer lines, stacked; one 'Begin the week ▸' (Esc or outside also close).
- * The shell decides when it shows (once per week, on the first plan screen); the week's Paper keeps them after (D-1150).
- */
-export function EventIntro({ s, open, onClose }: { s: GameState; open: boolean; onClose: () => void }) {
-  const banner = eventBanner(s); // D-1126 (point 468): all the week's headlines share this one popup, the milestones' too
-  return (
-    <Modal open={open && banner.length > 0} onClose={onClose} title={`Week ${s.week}`} icon="📅" narrow testid="event-intro">
-      {banner.map(b => (
-        <div key={b.id} className={`evintro ${b.tag === 'GOOD' ? 'good' : 'bad'}${b.pic ? ' pic' : ''}`} data-testid="event-intro-card">
-          {b.pic ? <EventPic pic={b.pic} good={b.tag === 'GOOD'} icon={eventIcon(b)} cast={castOf(s, b.people)} /> : <span className="evi-art" aria-hidden="true">{eventIcon(b)}</span>}
-          <h3 className="evi-title">{b.title}</h3>
-          <p className="evi-flavor">{b.flavor}</p>
-          <span className="ev-chips">{b.chips.map((c, i) => <Chip key={i} size="sm" icon={<GoodOr good={c.good} icon={c.icon} />} text={c.text} tone={c.tone === 'good' ? 'ok' : 'bad'} tip={effectTip(b)} />)}</span>
-          {b.pic && b.effects.length > 0 && <p className="evi-gave" data-testid="event-intro-gave">{b.effects.join(' ')}</p>}
-        </div>
-      ))}
-      <button type="button" className="btn go evi-go" data-testid="event-intro-go" onClick={onClose}>Begin the week ▸</button>
-    </Modal>
-  );
-}
-
 /** D-1103 point 1540: a list event's picture (public/img/events/<id>-t<take>.webp, E-0516's four takes), a placeholder panel in its
  *  tone with the event's icon until the picture is drawn (the designer: "use placeholder images, dont wait for the image gen"). */
 export function EventPic({ pic, good, icon, small, cast }: { pic: string; good: boolean; icon: ReactNode; small?: boolean; cast?: Merc[] }) {
-  const [missing, setMissing] = useState<string | null>(null);
+  const [missing, setMissing] = useState<string | null>(null), [zoom, setZoom] = useState(false), src = `img/events/${pic}.webp`;
+  // D-1103 point 1558 (the designer: "should allow event image to be clicked and zoomed around too"): a drawn picture opens in PanZoom
   const art = missing === pic
     ? <div className={`evpic ph ${good ? 'good' : 'bad'}`} data-testid="event-pic" data-pic={pic} aria-hidden="true"><span className="evpic-ic">{icon}</span></div>
-    : <img className="evpic" data-testid="event-pic" data-pic={pic} src={`img/events/${pic}.webp`} alt="" onError={() => setMissing(pic)} />;
+    : <img className="evpic zoomable" data-testid="event-pic" data-pic={pic} src={src} alt="The event's picture: click to zoom" onError={() => setMissing(pic)} onClick={() => setZoom(true)} />;
   // D-1103 point 1548: a unit or life event's cast stands on the picture's bottom left (EventCast)
-  return <div className={`evpic-box${small ? ' small' : ''}`}>{art}{cast?.length ? <EventCast units={cast} good={good} /> : null}</div>;
+  return <div className={`evpic-box${small ? ' small' : ''}`}>{art}{cast?.length ? <EventCast units={cast} good={good} /> : null}<PanZoom src={zoom && missing !== pic ? src : null} alt="The event's picture" onClose={() => setZoom(false)} /></div>;
 }
 /** An event's cast as units (its people's ids, on the roster or in the pens). */
 export const castOf = (s: GameState, ids: readonly string[] | undefined): Merc[] =>

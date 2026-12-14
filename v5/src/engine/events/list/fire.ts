@@ -85,7 +85,7 @@ export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]
   (st.listPast ??= []).push({ id: e.id, week: s.week });
   st.listPast = st.listPast.filter(p => s.week - p.week < P.events.listRepeat.high);
   return postEvent(s, { id: e.id, poster: 'director', class: 'headline', star: e.star, title: t.t, line: t.l, good: e.good, start: true, pic: `${e.id}-t${k + 1}`,
-    ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' ') } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}) }, ev);
+    ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' '), gaves: lines } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}) }, ev);
 }
 
 /** D-1103 point 1549: the week's list event's other rows, on the real state once the week has opened (week/index.ts startNextWeek, after a
@@ -98,7 +98,7 @@ export function openList(s: GameState, ev: GameEvent[]): void {
   if (!e || due.week !== s.week) return;
   const lines = applyGive(s, e, due.b, ev, 'open').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
   const post = (s.events.log ?? []).find(p => p.week === s.week && p.id === e.id && p.pic);
-  if (post && lines.length) post.gave = [post.gave, ...lines].filter(Boolean).join(' ');
+  if (post && lines.length) { post.gave = [post.gave, ...lines].filter(Boolean).join(' '); post.gaves = [...(post.gaves ?? []), ...lines]; }
 }
 
 /** The week's start, the list's part (director.ts drawEvents with P.events.list): one roll from P.events.firstWeek, none when a milestone takes the slot. */

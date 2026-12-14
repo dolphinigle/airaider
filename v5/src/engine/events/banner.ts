@@ -2,7 +2,7 @@
 // one popup, then the paper), one entry per headline of this week's paper, for both UIs: tag, title, the line, effect lines (the plain
 // numbers of the conditions it spawned and what it gave) and the target to highlight. D-0597: no advice lines. Pure reads of the state.
 
-import { BUILDINGS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, goodGlyph } from '../data';
+import { BUILDINGS, GOODS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, goodGlyph } from '../data';
 import type { GameState, PostedEvent } from '../types';
 import { servedItems, unlockedGoods } from '../base';
 import { EVENT_BY_ID, REGION, WINTER, type CondEffect } from './data';
@@ -82,10 +82,27 @@ export function eventBanner(s: GameState): EventBanner[] {
 /** D-1187: any posted event's chips (the banner's: its condition's effect and weeks, or what it gave), for the paper's cards. */
 export const postChips = (s: GameState, p: PostedEvent): EventChip[] => {
   // D-1103 point 1540: a list event may spawn several conditions (a group's work on each of its buildings): a chip each, the weeks once
-  if (p.pic) { const live = (s.events?.conds ?? []).filter(c => p.conds?.includes(c.id) && c.week === p.week);
-    const all = live.flatMap(c => { const d = CONDITIONS[c.id]; return d ? chipsOf(s, d.effect, c.to - c.week + 1, p) : []; }); return [...all.filter(c => c.icon !== '📅'), ...all.filter(c => c.icon === '📅').slice(0, 1)]; }
+  if (p.pic) { const gave = gaveChips(p), live = (s.events?.conds ?? []).filter(c => p.conds?.includes(c.id) && c.week === p.week);
+    const all = live.flatMap(c => { const d = CONDITIONS[c.id]; return d ? chipsOf(s, d.effect, c.to - c.week + 1, p) : []; }); return [...gave, ...all.filter(c => c.icon !== '📅'), ...all.filter(c => c.icon === '📅').slice(0, 1)]; }
   const cd = condOf(p); return chipsOf(s, cd?.effect, cd?.weeks ?? 1, p);
 };
+/**
+ * D-1103 point 1558 (the designer: "event effect should be images, e.g., +129 [herbs] etc"): a list event's effect rows as chips: each
+ * good it gave or took its picture and the amount ("+129" by the Herbs), gold its coin and the amount, any other row its words.
+ */
+export function gaveChips(p: PostedEvent): EventChip[] {
+  const tone = (t: string): EventChip['tone'] => (/^[−-]|^lost\b/.test(t) ? 'bad' : /^\+|^free\b/.test(t) ? 'good' : p.good === false ? 'bad' : 'good');
+  return (p.gaves ?? []).flatMap(line => {
+    const stores = /^(.+) \(the stores\)$/.exec(line);
+    if (stores) return stores[1]!.split(', ').map(part => {
+      const m = /^([+−-][\d.]+) (.+)$/.exec(part);
+      return m && GOODS[m[2]!] ? { icon: goodGlyph(m[2]!), good: m[2]!, text: m[1]!, tone: tone(m[1]!) } : { icon: '📦', text: part, tone: tone(part) };
+    });
+    const gold = /^([+−-]\d+) gold\b(.*)$/.exec(line);
+    if (gold) return [{ icon: RESOURCE_GLYPH.gold, text: `${gold[1]}${gold[2] ? gold[2] : ''}`, tone: tone(gold[1]!) }];
+    return [{ icon: tone(line) === 'bad' ? '⚠️' : '🎁', text: line.charAt(0).toUpperCase() + line.slice(1), tone: tone(line) }];
+  });
+}
 /** D-1187: a condition's effect as chips, `weeks` the weeks it has left (the paper's This week; a coming event's its length). */
 export const effectChips = (s: GameState, e: CondEffect, weeks: number, good: boolean): EventChip[] => chipsOf(s, e, weeks, { id: '', good } as PostedEvent);
 

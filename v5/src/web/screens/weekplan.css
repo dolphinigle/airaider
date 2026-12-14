@@ -50,16 +50,6 @@
   .wp-lfaces { gap: var(--s1); }
 }
 
-/* ------------------------------------------------------------ D-0547: the start-of-week event card (the kit Modal; it fades in, reduced motion off) */
-.evintro { display: grid; justify-items: center; gap: var(--s2); padding: var(--s3); text-align: center;
-  background: var(--card); border: 2px solid var(--warn); border-radius: var(--r-lg); }
-.evintro.good { border-color: var(--ok); background: var(--ok-soft); }
-.evintro.bad { border-color: var(--bad); background: var(--bad-soft); }
-.evi-art { font-size: 64px; line-height: 1.1; font-family: "Game Emoji", var(--body); }
-.evi-title { margin: 0; font: 700 var(--t-lg)/1.2 var(--display); color: var(--ink); }
-.evi-flavor { margin: 0; font-style: italic; color: var(--ink); }
-.evintro .ev-chips { justify-content: center; }
-.evi-go { align-self: center; }
 /* D-1103 point 1540: a list event's picture (wide, 3:2), or its placeholder panel until the picture is drawn */
 .evpic { display: block; width: 100%; aspect-ratio: 3 / 2; object-fit: cover; border-radius: var(--r); border: 2px solid var(--line); background: var(--card); }
 .evpic-box { position: relative; container-type: inline-size; width: 100%; }
@@ -90,5 +80,4 @@
 .evpic.ph.bad { background: radial-gradient(circle at 50% 40%, var(--bad-soft), var(--card) 75%); border-color: var(--bad); }
 .evpic-ic { font-size: 72px; line-height: 1; font-family: "Game Emoji", var(--body); opacity: 0.85; }
 .evpic.small .evpic-ic { font-size: 40px; }
-.evintro.pic { justify-items: stretch; }
-.evi-gave { margin: 0; font-size: var(--t-sm); color: var(--ink); }
+.evpic.zoomable { cursor: zoom-in; }

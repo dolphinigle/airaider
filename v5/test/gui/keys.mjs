@@ -39,12 +39,8 @@ const load = async (file, w, h) => {
 // banner on the screens any more)
 for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
   await load('keys-inn.json', w, h);
-  const intro = page.locator('[data-testid="event-intro"]');
-  await intro.waitFor();
-  await page.waitForTimeout(600);
-  check(/The Inn Opens/.test(await intro.innerText()), 'the week popup names The Inn Opens');
-  await shot(`key-inn-popup-${tag}`);
-  await page.locator('[data-testid="event-intro-go"]').click();
+  // D-1103 point 1558: no headline popup; the week opens on the Paper
+  check(await page.locator('[data-testid="event-intro"]').count() === 0, 'no headline popup');
   await page.waitForSelector('[data-testid="paper-front"]');
   check(/The Inn Opens/.test(await page.locator('[data-testid="paper-front"]').innerText()), 'the Paper shows The Inn Opens');
   check(await page.locator('[data-testid="event-banner"], [data-testid="event-pills"]').count() === 0, 'no event banner on the screen');
@@ -53,8 +49,6 @@ for (const [w, h, tag] of [[1366, 900, 'desk'], [400, 800, 'phone']]) {
 
 // D-0603, D-1150: an event's Go ▸ (the banner's, before) is on the Paper and leads to its answer's screen
 await load('keys-market.json', 1366, 900);
-await page.locator('[data-testid="event-intro"]').waitFor();
-await page.locator('[data-testid="event-intro-go"]').click();
 await page.waitForSelector('[data-testid="paper-front"]');
 const mgo = page.locator('[data-testid="paper-front"] [data-testid="paper-go"]').first();
 check(await mgo.count() === 1, 'the Paper offers the event\'s Go ▸');

@@ -34,7 +34,7 @@ const cardPress = (open: () => void) => ({ style: { cursor: 'pointer' }, onClick
  * with faces and chips; every fact the text UI prints is still on its page (the conditions' answers as faces and goods).
  */
 export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
-  const v = paperView(s), speed = prefs.speed, banner = eventBanner(s);
+  const v = paperView(s), speed = prefs.speed, banner = eventBanner(s), heroes = v.front.filter(f => f.pic), rest = v.front.filter(f => !f.pic);
   // D-1147: a moment's units for its scene (a merc who has since left has no sprite: the line alone stands)
   const units = (ids: string[] | undefined): Merc[] => (ids ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const pair = v.moment && v.moment.ids.length === 2 ? units(v.moment.ids) : [];
@@ -43,6 +43,23 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
   return (
     <section className="screen paper pp2" data-testid="paper">
       <ScreenHead title="The week's paper" icon="📰" cs={cs} send={send} right={<span className="note">{v.date} · week {v.week}</span>} />
+      {/* D-1103 point 1558 (the designer: "fold it into the newspaper so the image can be entire page or something" / "so no more separate
+          event notif popup"): the week's list event leads the paper, its picture across the whole page, its effects as chips with pictures */}
+      {heroes.map((f, k) => {
+        const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b);
+        return (
+          <article key={`hero-${k}`} className={`pp-hero ${f.good === false ? 'bad' : 'good'}`} data-testid="pp-headline" data-hero="1" data-card={`hero-${k}`} style={at()}>
+            <h2 className="pp-hero-t"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h2>
+            <EventPic pic={f.pic!} good={f.good !== false} icon={ICON_OF(f)} cast={castOf(s, f.people)} />
+            <div className="pp-hero-foot">
+              <p className="pp-hero-line">{f.line}</p>
+              <Chips chips={f.chips} size="md" />
+              {path && <button type="button" className="btn go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button>}
+            </div>
+            {f.comment && <Says s={s} c={f.comment} good={f.good !== false} />}
+          </article>
+        );
+      })}
       <div className="pp-ahead" data-testid="paper-ahead">{/* D-1147 (D-1103 point 618): the paper starts with the coming 12 weeks, drawn */}
         <AheadStrip cells={aheadView(s)} />
       </div>
@@ -56,12 +73,11 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             {v.review.lines.length ? <ul className="pp-rows">{v.review.lines.map((l, k) => <li key={k} className="pp-row"><span className="pp-line">{l}</span></li>)}</ul> : <p className="note">A quiet year.</p>}
           </div>}
           {!v.front.length && !v.news.length && <p className="pp-quiet" data-testid="paper-front">📰 A quiet week: no headlines.</p>}
-          {v.front.length > 0 && <div className="pp-heads" data-testid="paper-front">{v.front.map((f, k) => {
+          {rest.length > 0 && <div className="pp-heads" data-testid="paper-front">{rest.map((f, k) => {
             const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b);
             return (
               <article key={k} className={`pp-card pp-head ${f.good === false ? 'bad' : 'good'}${k === 0 ? ' lead' : ''}`} data-testid="pp-headline" data-card={`head-${k}`} style={at()}>
                 <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h3>
-                {f.pic && <EventPic pic={f.pic} good={f.good !== false} icon={ICON_OF(f)} cast={castOf(s, f.people)} />}
                 <Chips chips={f.chips} />
                 <p className="pp-line">{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
                 {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
@@ -135,8 +151,8 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
 }
 
 /** D-1187: an item's chips (the engine's EventChip: a good's picture, else its icon; the tone its colour). */
-export function Chips({ chips }: { chips: EventChip[] }) {
-  return chips.length ? <span className="pp-chips">{chips.map((c, k) => <Chip key={k} size="sm" icon={c.good ? <GoodIcon good={c.good} /> : c.icon} text={c.text} tone={c.tone === 'bad' ? 'bad' : 'ok'} />)}</span> : null;
+export function Chips({ chips, size = 'sm' }: { chips: EventChip[]; size?: 'sm' | 'md' }) {
+  return chips.length ? <span className="pp-chips">{chips.map((c, k) => <Chip key={k} size={size} icon={c.good ? <GoodIcon good={c.good} /> : c.icon} text={c.text} tone={c.tone === 'bad' ? 'bad' : 'ok'} />)}</span> : null;
 }
 
 /** D-1187: a condition in force: ▲/▼ and its name, the effect and weeks left as chips, its answer as faces (who works it) and goods (the

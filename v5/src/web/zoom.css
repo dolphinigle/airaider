@@ -23,3 +23,12 @@
 /* point 967: a picture alone (a foe's splash), zoomed */
 .sz.sz-only { padding: var(--s3); cursor: zoom-out; }
 .sz-only .sz-art img { max-height: calc(100dvh - 2 * var(--s4) - 2 * var(--s3)); }
+/* point 1558: a picture over the window, zoomed (wheel, click, − / +) and moved about (drag) */
+.pz { position: relative; display: grid; grid-template-rows: 1fr auto; gap: var(--s2); width: calc(100vw - 2 * var(--s4)); height: calc(100dvh - 2 * var(--s4)); outline: none; }
+.pz-stage { position: relative; overflow: hidden; min-height: 0; border-radius: var(--r-lg); cursor: zoom-in; touch-action: none; user-select: none; }
+.pz-stage.in { cursor: grab; }
+.pz-stage.in:active { cursor: grabbing; }
+.pz-stage img { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: contain; transform-origin: center; transition: transform .12s ease-out; }
+.pz-bar { display: flex; justify-content: center; align-items: center; gap: var(--s2); }
+.pz-k { min-width: 4.5ch; text-align: center; font-weight: 700; color: #fff; text-shadow: 0 1px 2px #000; }
+@media (prefers-reduced-motion: reduce) { .pz-stage img { transition: none; } }

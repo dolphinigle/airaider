@@ -8,7 +8,7 @@ import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
-import { aiRequests, atHome, questLocation, choices, eventBanner, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
+import { aiRequests, atHome, questLocation, choices, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
@@ -53,7 +53,6 @@ import { Gallery } from './kit/Gallery';
 import { UnitCardHost } from './unitcard';
 import { GoodCardHost } from './goodcard';
 import { ChatHost } from './chat';
-import { EventIntro } from './screens/common';
 import { BoxReveals } from './BoxReveal';
 import { StandingUp } from './StandingUp';
 import { SpeechBubble } from './ui';
@@ -228,7 +227,8 @@ export function App() {
   // D-0547: the week the event card was put away for (the shell's own state, not the save: a reload shows it again)
   const [introDone, setIntroDone] = useState('');
   const introKey = game ? `${game.seed}:${game.week}` : '';
-  // D-1126 (point 468): the week's paper opens after the one headline popup (once a week; straight away on a week with no headline)
+  // D-1126 (point 468): the week's paper opens once a week, by itself; point 1558 (the designer: "so no more separate event notif popup"):
+  // the headlines' popup is gone, the paper carries them
   const closeIntro = useCallback(() => {
     setIntroDone(introKey);
     const g = gameRef.current, door = g && g.phase === 'plan' ? choices(g).find(c => c.cmd.t === 'open' && c.cmd.screen === 'paper') : undefined;
@@ -274,7 +274,7 @@ export function App() {
   const trayOn = !showRun && game.phase === 'plan', endC = cs.find(c => c.id === 'end');
   const lastOn = lastReport && trayOn && !!game.report; // D-1103 point 1296: last week's report, read only, over the screen
   const weekOpen = !showRun && !pull && game.phase === 'plan';
-  quietRef.current = weekOpen && introDone !== introKey && !eventBanner(game).length; // D-1126: no headline: the paper opens by itself
+  quietRef.current = weekOpen && introDone !== introKey; // point 1558: every week the paper opens by itself (no headline popup)
   const View = SCREENS[game.screen.name];
   return (
     <UnitCardHost s={showRun ? runBar.current ?? game : game} act={act} send={send}>
@@ -306,7 +306,6 @@ export function App() {
       {!showRun && !pull && <StandingUp s={game} />}{/* D-1103 point 1185: a new standing's celebration, once */}
 
       {asking && weekOpen && <EndWeekConfirm s={game} cs={cs} send={send} act={act} onConfirm={confirmEnd} onClose={closeAsk} />}
-      <EventIntro s={game} open={weekOpen && introDone !== introKey} onClose={closeIntro} />{/* D-0547, D-1126: all the week's headlines (the milestones' too) in one popup, once a week; then the paper */}
       <TipLayer />
     </div>
     </TrayDragProvider>
