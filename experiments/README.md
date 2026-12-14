@@ -404,4 +404,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0523](E-0523-preserve-naelira-dawnpetal-current-artistry-art/) | Preserve Naelira Dawnpetal current artistry art | playtest | done | Preserved Naelira’s exact painter set as a compatible shared option and retained the concept for future inspiration. | 2026-12-14 |
 | [E-0524](E-0524-replace-journey-to-ascend-in-the-autumn-hold-playlist/) | Replace Journey To Ascend in the autumn hold playlist | playtest | done | One Bard Band replaces Journey To Ascend with working autumn playback and unchanged quest assignments. | 2026-12-14 |
 | [E-0525](E-0525-replace-moorland-in-the-autumn-hold-playlist/) | Replace Moorland in the autumn hold playlist | playtest | done | Minstrel replaces Moorland with working autumn playback and unchanged quest assignments. | 2026-12-14 |
+| [E-0526](E-0526-preserve-lavo-zedoary-current-mining-art/) | Preserve Lavo Zedoary current mining art | playtest | running |  | 2026-12-14 |
 <!-- index:end -->
