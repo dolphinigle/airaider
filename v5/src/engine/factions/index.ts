@@ -334,7 +334,7 @@ export function factionLines(s: GameState): string[] {
     `Favour is made at the ${EMBASSY} (${1 / F.favourWp} for each ⚒ work, each tile set to the faction it lobbies) and decays each week, more the higher it stands; the gift fills by what that decay is worth. Below 0 it is a debt that never recovers on its own.`,
     `Steps ${F.ladder.join(' · ')}: quests open at ${F.questsAt}; gifts at ${F.value.map(v => v.step).join(' / ')}, units at ${F.free.map(v => v.step).join(' / ')}.`,
     // D-1124: the faction-or-not roll and the free favour, in words
-    `Work: each quest card (${pct(dealOdds(s, 'quest'))} now, ${pct((D.perWeek * D.questShare) / D.cards)} at the cap) and each Contracts Office offer (${pct(dealOdds(s, 'offer'))}, ${pct((D.perWeek * (1 - D.questShare)) / D.offers)} at the cap) may be a faction's; a faction gets 1 share of them from ${F.questsAt}, +1 at ${D.weightSteps.join(', ')}. A won faction quest pays ${pct(D.bonus.quest)} of its budget as free favour (${pct(D.bonus.weird)} with a weird mod), a request ${pct(D.bonus.request)} of its surplus.`,
+    `Work: each quest card (${pct(dealOdds(s, 'quest'))} now, ${pct(D.cardOdds)} at the cap) and each Contracts Office offer (${pct(dealOdds(s, 'offer'))}, ${pct((D.perWeek * (1 - D.questShare)) / D.offers)} at the cap) may be a faction's; a faction gets 1 share of them from ${F.questsAt}, +1 at ${D.weightSteps.join(', ')}. A won faction quest pays ${pct(D.bonus.quest)} of its budget as free favour (${pct(D.bonus.weird)} with a weird mod), a request ${pct(D.bonus.request)} of its surplus.`,
     ...relationLines(s),
   ];
   FACTIONS.forEach((f, i) => {

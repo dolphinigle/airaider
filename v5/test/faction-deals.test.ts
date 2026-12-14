@@ -45,26 +45,22 @@ describe('the faction-or-not roll (D-1103 points 402, 405, 407)', () => {
     const s = withFavour({ woods: 9.9, horde: 10, isles: 40, throne: 160, kingdom: 640, empire: 1000 });
     expect(['woods', 'horde', 'isles', 'throne', 'kingdom', 'empire'].map(id => dealWeight(s, id))).toEqual([0, 1, 2, 3, 4, 4]);
   });
-  it('reaches about one deal a week at the cap (0.17 a card, 0.11 an offer), scaled by the weights below it', () => {
+  it('point 1556: a quest card is a faction one 1 in 4 at the cap (an offer 0.11), scaled by the weights below it', () => {
     const cap = withFavour({ empire: 1000 });
-    expect(r3(dealOdds(cap, 'quest'))).toBe(0.167);
+    expect(r3(dealOdds(cap, 'quest'))).toBe(0.25);
     expect(r3(dealOdds(cap, 'offer'))).toBe(0.111);
-    expect(r3(4 * dealOdds(cap, 'quest') + 3 * dealOdds(cap, 'offer'))).toBe(1);
     const four = withFavour({ woods: 10, horde: 10, isles: 10, throne: 10 });
-    expect(r3(dealOdds(four, 'quest'))).toBe(0.167); // four at 10 reach the cap too (point 407)
+    expect(r3(dealOdds(four, 'quest'))).toBe(0.25); // four at 10 reach the cap too (point 407)
     const one = withFavour({ woods: 10 });
-    expect(r3(dealOdds(one, 'quest'))).toBe(0.042);  // a quarter of the cap
+    expect(r3(dealOdds(one, 'quest'))).toBe(0.063);  // a quarter of the cap
     const over = withFavour({ empire: 1000, woods: 1000 });
-    expect(r3(dealOdds(over, 'quest'))).toBe(0.167); // capped
+    expect(r3(dealOdds(over, 'quest'))).toBe(0.25); // capped
   });
-  it('point 1555: the quest share spreads over the week\'s own cards: about two thirds of a faction quest a week on 3, 4 or 5', () => {
-    const cap = withFavour({ empire: 1000 });
-    for (const n of [3, 4, 5]) expect(r3(n * dealOdds(cap, 'quest', n))).toBe(0.667);
-  });
+
   it('at a fixed seed: 1200 card rolls with one faction at 1000 and seven at 10 give it about 4 / 11 of the deals', () => {
     const s = withFavour({ empire: 1000, jarldom: 10, kingdom: 10, isles: 10, tribes: 10, bazaar: 10, woods: 10, throne: 10 });
     const t = tallyRolls(s, 'quest', 1200, 4);
-    expect(t).toEqual({ empire: 67, bazaar: 27, isles: 19, jarldom: 19, kingdom: 19, throne: 16, tribes: 17, woods: 19 });
+    expect(t).toEqual({ empire: 112, bazaar: 39, isles: 31, jarldom: 27, kingdom: 30, throne: 21, tribes: 27, woods: 26 }); // point 1556: 313 of 1200 (1 in 4)
     // 203 deals of 1200 (0.17 a card); the empire's 67 of 203 = 0.33, about its 4 / 11
   });
   it('deals nothing before the Embassy or below 10, and draws nothing then (a game without factions plays as before)', () => {
@@ -174,7 +170,7 @@ describe('relation events (D-1103 points 387-393, 488)', () => {
     s.factions!.relations = [{ id: 'rel1', a: 'woods', b: 'horde', kind: 'military', stance: 'conflict', announced: 3, starts: 7, ends: 16 }];
     // the plain odds (2 factions at 10: half the cap) plus the event's 0.5 over 4 cards
     const t = tallyRolls(s, 'quest', 1200, 4);
-    expect(t).toEqual({ woods: 119, horde: 131 }); // 250 of 1200: 0.083 (half the cap) + 0.125 (0.5 over 4 cards) a card
+    expect(t).toEqual({ woods: 154, horde: 159 }); // 313 of 1200: 0.125 (half the cap, point 1556) + 0.125 (0.5 over 4 cards) a card
     expect(runningRelations(s).length).toBe(1);
     // a military event adds nothing to the office's offers
     const o = tallyRolls(s, 'offer', 1200, 3);
@@ -220,7 +216,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     const ordinary = ENEMY_TYPES.filter(t => !t.faction).length, share = (ENEMY_TYPES.length - ordinary) * P.quest.factionFoeWeight;
     expect(P.quest.factionFoeWeight).toBe(0.1);
     expect(share / (ordinary + share)).toBeCloseTo(0.032, 3); // nine at a tenth each: about a third of one ordinary type's share, 3% of the cards
-    expect([rest.length, rest.filter(q => ENEMY_TYPE[q.foeType]!.faction).length]).toEqual([136, 3]); // golden on these seeds (3% of 136: about 4.4; point 1555 moved it from 145)
+    expect([rest.length, rest.filter(q => ENEMY_TYPE[q.foeType]!.faction).length]).toEqual([143, 3]); // golden on these seeds (3% of 143: about 4.3; point 1556 moved it)
   });
   it('a faction pull: its own table with the Favour row at Common, the budget left at 5 gold a point', () => {
     const s = withFavour({ woods: 40 }), kinds: Record<string, number> = {};

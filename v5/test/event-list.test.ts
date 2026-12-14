@@ -176,3 +176,18 @@ describe('the event list: effects', () => {
     expect(JSON.stringify(s)).toBe(before);
   });
 });
+
+// D-1103 point 1557 (the designer: "things like "fine clothes -100%" etc shouldnt appear until the corresponding goods is actually being used")
+describe('D-1103 point 1557: an event on one named thing fits only while it is in play', () => {
+  it('a good-use event needs the good used last week; a building\'s event needs the building', async () => {
+    const { landsOn } = await import('../src/engine/events/list/when');
+    const s = newGame({ seed: 5 });
+    const use = LIST_EVENTS.find(e => e.give.some(g => g.row === 9))!, item = use.give.find(g => g.row === 9)!.item!;
+    s.report = { ...(s.report ?? {}), used: {} } as GameState['report'];
+    expect(landsOn(s, use)).toBe(false);
+    s.report!.used![item] = 2;
+    expect(landsOn(s, use)).toBe(true);
+    const eff = LIST_EVENTS.find(e => e.give.some(g => g.row === 4 && g.b && !s.base.buildings[g.b]))!;
+    expect(landsOn(s, eff)).toBe(false);
+  });
+});

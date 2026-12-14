@@ -1313,6 +1313,7 @@ innRows: [
     perWeek: 1,
     questShare: 2 / 3,
     cards: 4,
+    cardOdds: 1 / 4,         // D-1103 point 1556 (the designer: "faction quest is target 1/4" / "1/4 chance for each"): a quest card's faction odds at the cap, on any board (was perWeek x questShare / cards, 1/6)
     offers: 3,
     cap: 4,
     // D-1103 point 405 (Claude's reading of "each jump in maintenance": the value steps): weight 1 from favour 10, +1 at each of these, 4 at the top

@@ -458,6 +458,7 @@ const pickBy = <T>(key: string, xs: readonly T[]): T | undefined => (xs.length ?
 export function fitWhy(s: GameState, e: ListEvent, c: ListCtx = new ListCtx(s)): { binding: Binding | null; unsupported: string[] } {
   const unsupported = unsupportedOf(e);
   if (unsupported.length) return { binding: null, unsupported };
+  if (!landsOn(s, e)) return { binding: null, unsupported };
   const used = slotsUsed(e), fs = FACTIONS.map(f => f.id), key = `${s.seed}:${s.week}:${e.id}`;
   const slotSets: Slots[] = [];
   for (const f of used.faction ? fs : [undefined]) for (const o of used.other ? fs.filter(x => x !== f) : [undefined]) slotSets.push({ ...(f ? { faction: f } : {}), ...(o ? { other: o } : {}) });
@@ -465,6 +466,18 @@ export function fitWhy(s: GameState, e: ListEvent, c: ListCtx = new ListCtx(s)):
   const ok = slotSets.filter(sl => casts(c, e, sl, true).length > 0), sl = pickBy(`${key}:slots`, ok);
   if (!sl) return { binding: null, unsupported };
   return { binding: pickBy(key, casts(c, e, sl, false)) ?? null, unsupported };
+}
+
+/**
+ * D-1103 point 1557 (the designer: "things like "fine clothes -100%" etc shouldnt appear until the corresponding goods is actually being
+ * used"): an event whose effect acts on one named thing fits only while that thing is in play: a good's use (row 9) only when the company
+ * used that good last week (the report's `used`), a named building's Effectiveness or goods (rows 4, 3) only while it stands.
+ */
+export function landsOn(s: GameState, e: ListEvent): boolean {
+  return e.give.every(g =>
+    g.row === 9 ? !!g.item && (s.report?.used?.[g.item] ?? 0) > EPS
+    : (g.row === 4 || g.row === 3) && g.b && g.b !== 'workplaceOfA' ? !!s.base.buildings[g.b]
+    : true);
 }
 
 /** Whether event `e` can fire now, with its cast bound ({ A?, B? } unit ids and the faction slots it filled), or null. Picks among the
