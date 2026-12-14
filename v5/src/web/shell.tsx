@@ -42,7 +42,7 @@ export function ImageMenu({ ai }: { ai: GuiAi }) {
   const canW = (id: string): boolean => (id === 'grok' ? ai.available.grok : id === 'grok-sub' ? ai.available['grok-sub'] : id === 'sonnet' || id === 'haiku' ? ai.available.sonnet : id === 'codex-luna' || id === 'codex-sol' ? ai.available['codex-luna'] : true);
   const set = (x: typeof p): void => setImageGenPref(x);
   const grokPick = p.pick.startsWith('grok'), can = (id: string): boolean => (id.startsWith('grok') ? ai.available.grok : true);
-  const NOTE: Record<string, string> = { 'gpt-low': 'OpenAI key, cheapest GPT', 'gpt-medium': 'OpenAI key, the default', 'gpt-high': 'OpenAI key, dearest', grok: 'XAI_API_KEY, $0.02 a picture', 'grok-2': 'XAI_API_KEY, $0.06 a picture at 1k, $0.08 at 2k' };
+  const NOTE: Record<string, string> = { 'gpt-low': 'OpenAI key, cheapest GPT', 'gpt-medium': 'OpenAI key, the default', 'gpt-high': 'OpenAI key, dearest', grok: 'XAI_API_KEY, $0.02 a picture', 'grok-2-low': 'XAI_API_KEY, $0.04 a picture at 1k, $0.06 at 2k', 'grok-2': 'XAI_API_KEY, $0.06 a picture at 1k, $0.08 at 2k' };
   return (
     <Panel icon="🎨" title="Art AI" testid="image-ai">
       <span className="note">Pictures drawn by</span>

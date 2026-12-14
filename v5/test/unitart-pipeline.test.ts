@@ -89,12 +89,17 @@ describe('D-1103 point 1559: the image AI picked', () => {
     expect(body).toMatchObject({ model: 'grok-imagine-image-2.0', quality: 'medium', resolution: '2k', response_format: 'b64_json' });
     expect(body.images.map((x: { url: string }) => Buffer.from(x.url.split(',')[1]!, 'base64').toString())).toEqual(['T', 'S']);
     expect(e.usd).toBe(0.08);
+    // point 1566: 2.0 at low: its quality sent, its price
+    const low = { ...std, resolution: '1k', quality: 'low' } as const, l = await grokGenerate('xai-test', low, 'p', '1:1', f);
+    expect(JSON.parse(asked[2]!.body as string)).toMatchObject({ quality: 'low', resolution: '1k' });
+    expect(l.usd).toBeCloseTo(0.04);
     const err = (async () => reply({ code: 'personal-team-blocked:spending-limit', error: 'You have run out of credits' }, 403)) as unknown as Fetch;
     await expect(grokGenerate('xai-test', cheap, 'p', '1:1', err)).rejects.toThrow(/403: You have run out of credits/);
   });
   it('a request\'s pick is checked', () => {
     expect(parseImageGen({ provider: 'gpt', quality: 'high' })).toEqual({ provider: 'gpt', quality: 'high' });
-    expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' })).toEqual({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' });
+    expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k' })).toEqual({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '2k', quality: 'medium' });
+    expect(parseImageGen({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '1k', quality: 'low' })).toEqual({ provider: 'grok', model: 'grok-imagine-image-2.0', resolution: '1k', quality: 'low' });
     expect(parseImageGen({ provider: 'gpt', quality: 'ultra' })).toBeNull();
     expect(parseImageGen({ provider: 'grok', model: 'grok-9', resolution: '1k' })).toBeNull();
   });

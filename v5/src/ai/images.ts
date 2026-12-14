@@ -91,7 +91,7 @@ async function grokReply(r: Response, g: Extract<ImageGen, { provider: 'grok' }>
   return { png: Buffer.from(b, 'base64'), usage: null, usd: grokImageUsd(g) };
 }
 const grokBody = (g: Extract<ImageGen, { provider: 'grok' }>, prompt: string): Record<string, unknown> =>
-  ({ model: g.model, prompt, n: 1, response_format: 'b64_json', resolution: g.resolution, ...(g.model === 'grok-imagine-image-2.0' ? { quality: 'medium' } : {}) });
+  ({ model: g.model, prompt, n: 1, response_format: 'b64_json', resolution: g.resolution, ...(g.model === 'grok-imagine-image-2.0' ? { quality: g.quality ?? 'medium' } : {}) });
 /** xAI images/generations: one image at the aspect asked ('1:1' for the splash); the bytes are xAI's (JPEG), the caller fits them. */
 export function grokGenerate(key: string, g: Extract<ImageGen, { provider: 'grok' }>, prompt: string, aspect: string, f: Fetch = fetch, timeoutMs = 180_000) {
   return timed(timeoutMs, async signal => grokReply(await f(`${XAI_IMAGES_URL}/generations`, {
