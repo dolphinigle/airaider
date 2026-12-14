@@ -10,7 +10,7 @@ import { choices } from '../../engine/index';
 import { unitById } from '../look';
 import { PortraitCard } from '../kit';
 import { dropKey, isSquadAt, planDrop, type DropAt, type Plan } from '../screens/jobdrag';
-import { dropMode, planAll, planSquad, planSquadClick, type DropMode } from './drops';
+import { dropMode, planAll, planSquad, planSquadClick, walk, type DropMode } from './drops';
 import { sfx } from '../sound';
 
 export type HoldFrom = 'tray' | 'job' | 'squad';
@@ -129,7 +129,7 @@ export function TrayDragProvider({ s, act, toast, children }: {
     if (!m) return;
     if (m.kind === 'squad') { if (at === 'bench' || isSquadAt(at)) run(planSquad(g, h.unit, at), []); return; }
     if (isSquadAt(at)) return;
-    run(planAll(g, m, h.unit).get(dropKey(at)) ?? null, m.route.map(c => c.cmd), board => planDrop(board, h.unit, at));
+    run(planDrop(walk(g, m.route), h.unit, at), m.route.map(c => c.cmd), board => planDrop(board, h.unit, at)); // the drop's own place alone (D-1103 point 1565: it planned every place again)
   };
   const drop = useCallback((at: DropAt) => { if (hold) dropRef.current(at, hold); }, [hold]);
   const place = useCallback((unit: string, at: DropAt) => dropRef.current(at, { unit, from: 'job', drag: false }), []);

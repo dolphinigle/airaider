@@ -184,7 +184,8 @@ export function TipLayer() {
     };
     const hide = () => { on = null; tip.hidden = true; clearTimeout(timer); };
     const of = (t: EventTarget | null): HTMLElement | null => (t instanceof Element ? (t.closest('[data-tip]') as HTMLElement | null) : null);
-    const over = (e: MouseEvent) => { if (Date.now() - lastTouch < 900) return; const el = of(e.target); if (el === on) return; if (el && el.dataset.tip) show(el); else hide(); };
+    // a press held (a drag of a unit or a pan): no tips, each one a forced layout under the moving pointer (D-1103 point 1565)
+    const over = (e: MouseEvent) => { if (Date.now() - lastTouch < 900) return; if (e.buttons) { if (on) hide(); return; } const el = of(e.target); if (el === on) return; if (el && el.dataset.tip) show(el); else hide(); };
     const focusIn = (e: FocusEvent) => { const el = of(e.target); if (el && el === e.target && el.dataset.tip) show(el, Date.now() - lastTouch < 900); };
     const focusOut = (e: FocusEvent) => { if (on && on === e.target) hide(); };
     const down = (e: PointerEvent) => {

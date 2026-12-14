@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import { choices, jobOf, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { boardOf, legalDrops, planDrop } from '../src/web/screens/jobdrag';
+import { dropMode, jobTargets, planAll } from '../src/web/tray/drops';
 import type { GameState } from '../src/engine/types';
 
 /** A new game on the Base with a Farm, a Library and a Mess Hall, each starting merc in the first building the board lists for
@@ -74,5 +75,34 @@ describe('D-0485: a drop is the Job board\'s choices', () => {
       expect(lit.get(`${t.building}|${t.job}|${t.unit ?? ''}`)).toBe(p ? p.ok : null);
       if (p?.ok) { let x = b; for (const c of p.steps) { expect(choices(x).some(y => y.id === c.id)).toBe(true); x = step(x, c.cmd).state; } }
     }
+  });
+  // D-1103 point 1565: a pick-up plans on light copies (the Jobs' lists and the roster), not a whole-game step a place; the plans must be
+  // the ones the Job board gives when every command is stepped in full (the old way, kept here as the reference)
+  it('a pick-up\'s plans equal the Job board stepped in full, every unit and every place', () => {
+    const s = base(), b = board(s);
+    const full = (unit: string, to: Exclude<Parameters<typeof planDrop>[2], { squad: number }>): unknown => {
+      const from = jobOf(b, unit), cmds: Parameters<typeof step>[1][] = [];
+      if (to === 'bench') { if (!from) return null; cmds.push({ t: 'unassign', unit }); } else {
+        if (to.unit === unit || (from && from.building === to.building && from.job === to.job)) return null;
+        if (from) cmds.push({ t: 'unassign', unit });
+        if (to.unit) cmds.push({ t: 'unassign', unit: to.unit });
+        cmds.push({ t: 'assign', unit, building: to.building, job: to.job });
+      }
+      let sim = b; const steps = [];
+      for (const cmd of cmds) { const c = choices(sim).find(x => JSON.stringify(x.cmd) === JSON.stringify(cmd)); if (!c) return 'refused'; steps.push(c); sim = step(sim, c.cmd).state; }
+      if (to === 'bench' || !to.unit || !from) return steps.map(c => [c.id, c.preview ?? null]);
+      const back = choices(sim).find(x => x.cmd.t === 'assign' && x.cmd.unit === to.unit && x.cmd.building === from.building && x.cmd.job === from.job);
+      return [...steps, ...(back ? [back] : [])].map(c => [c.id, c.preview ?? null]);
+    };
+    const mode = dropMode(s); let n = 0;
+    for (const m of [...s.roster.mercs, ...s.roster.thralls]) {
+      const plans = planAll(s, mode, m.id);
+      for (const at of jobTargets(b)) {
+        if (at !== 'bench' && 'squad' in at) continue;
+        const p = plans.get(at === 'bench' ? 'bench' : `${at.building}|${at.job}|${at.unit ?? ''}`);
+        expect(p == null ? null : p.ok ? p.steps.map(c => [c.id, c.preview ?? null]) : 'refused').toEqual(full(m.id, at)); n++;
+      }
+    }
+    expect(n).toBeGreaterThan(10);
   });
 });

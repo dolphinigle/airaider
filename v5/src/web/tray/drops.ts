@@ -5,7 +5,7 @@
 
 import type { Choice, Command, GameState } from '../../engine/types';
 import { choices, step } from '../../engine/index';
-import { dropKey, planDrop, type DropAt, type Plan, type SquadAt } from '../screens/jobdrag';
+import { dropCtx, dropKey, planDrop, type DropAt, type Plan, type SquadAt } from '../screens/jobdrag';
 
 /** The listed doors from the open screen to the Job board ([] when it is open), stepped on copies; null when none is listed here.
  *  Phase 1: the Job board itself and the Base (its `jobs` door). */
@@ -17,7 +17,7 @@ export function jobsRoute(s: GameState): Choice[] | null {
 }
 
 /** The state at the end of a route (each step on a copy). */
-export const walk = (s: GameState, route: Choice[]): GameState => route.reduce((g, c) => step(g, c.cmd).state, s);
+export const walk = (s: GameState, route: Choice[]): GameState => route.reduce((g, c) => step(g, c.cmd, [c]).state, s); // each a listed choice: step reads it, not the whole list (D-1103 point 1565)
 
 /** Every Job drop target: each Job's free slot and each worker in it (a swap), then the bench (the tray). */
 export function jobTargets(s: GameState): DropAt[] {
@@ -118,7 +118,7 @@ export function planAll(s: GameState, mode: DropMode, unit: string): Map<string,
     for (const at of squadTargets(s)) out.set(dropKey(at), planSquad(s, unit, at as SquadAt | 'bench'));
     return out;
   }
-  const board = walk(s, mode.route);
-  for (const at of jobTargets(board)) { const k = dropKey(at); if (!out.has(k)) out.set(k, planDrop(board, unit, at)); }
+  const board = walk(s, mode.route), ctx = dropCtx(board, unit);
+  for (const at of jobTargets(board)) { const k = dropKey(at); if (!out.has(k)) out.set(k, planDrop(board, unit, at, ctx)); }
   return out;
 }
