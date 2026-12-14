@@ -99,7 +99,7 @@ def check(config, now, dry_run=False, recovery_config=None):
         current['last_quota_wait_epoch'] = previous['last_quota_wait_epoch']
     last_recovery = previous.get('last_recovery') if bound else None
     advanced = current.get('latest_progress_epoch', 0)
-    if last_recovery and advanced > last_recovery['requested_epoch']:
+    if last_recovery and advanced > last_recovery['observe_after_epoch']:
         last_recovery = {**last_recovery, 'progress_observed_epoch':
                          last_recovery.get('progress_observed_epoch', advanced)}
     current['last_recovery'] = last_recovery
@@ -111,7 +111,8 @@ def check(config, now, dry_run=False, recovery_config=None):
             current['recovery'] = recover(recovery_config)
             detail = recovery_detail(detail, current['recovery'])
             if current['recovery']['attempted']:
-                current['last_recovery'] = {**current['recovery'], 'requested_epoch': now}
+                current['last_recovery'] = {**current['recovery'], 'requested_epoch': now,
+                                            'observe_after_epoch': time()}
         monitor.write_state(path, current)
         notice = monitor.send_notice(path, current['last_notice_attempt_epoch'], now, detail)
         if notice is not None:

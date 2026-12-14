@@ -136,15 +136,16 @@ class MonitorTest(unittest.TestCase):
 
     def test_restart_request_requires_a_later_durable_receipt(self):
         self.status('blocked on prerequisite')
-        with patch.object(recovery, 'recover', return_value={
-            'action': 'restart requested', 'reason': 'Bound fixture action.', 'attempted': True,
-        }):
+        with (patch.object(recovery, 'recover', return_value={
+                  'action': 'restart requested', 'reason': 'Bound fixture action.', 'attempted': True,
+              }), patch.object(recovery, 'time', return_value=NOW + 2)):
             first = recovery.check(self.config, NOW, recovery_config=self.root / 'config')
         self.assertNotIn('progress_observed_epoch', first['last_recovery'])
         self.status('running', NOW + 5)
         self.service['InvocationID'] = 'restart-alone'
+        put(self.work / LOOKS[0] / 'result.json', {'stage': 'native hold'}, NOW + 1)
         self.assertNotIn('progress_observed_epoch', recovery.check(self.config, NOW + 6)['last_recovery'])
-        put(self.work / LOOKS[0] / 'result.json', {'stage': 'native hold'}, NOW + 10)
+        put(self.work / LOOKS[1] / 'result.json', {'stage': 'native hold'}, NOW + 10)
         self.assertEqual(recovery.check(self.config, NOW + 12)['last_recovery']['progress_observed_epoch'], NOW + 10)
 
 
