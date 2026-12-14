@@ -98,11 +98,15 @@ function goChoice(b: EventBanner, cs: Choice[]): Choice | undefined {
 /** D-1103 point 1540: a list event's picture (public/img/events/<id>-t<take>.webp, E-0516's four takes), a placeholder panel in its
  *  tone with the event's icon until the picture is drawn (the designer: "use placeholder images, dont wait for the image gen"). */
 export function EventPic({ pic, good, icon, small, cast }: { pic: string; good: boolean; icon: ReactNode; small?: boolean; cast?: Merc[] }) {
-  const [missing, setMissing] = useState<string | null>(null), [zoom, setZoom] = useState(false), src = `img/events/${pic}.webp`;
+  // D-1103 point 1561 (one picture an event first): a take not drawn yet shows the event's other takes' pictures, t1 first, then the placeholder
+  const tries = [pic, ...[1, 2, 3, 4].map(k => pic.replace(/-t\d$/, `-t${k}`)).filter(x => x !== pic)];
+  const [at, setAt] = useState<{ pic: string; k: number }>({ pic, k: 0 }), k = at.pic === pic ? at.k : 0, missing = k >= tries.length ? pic : null;
+  const [zoom, setZoom] = useState(false), src = `img/events/${tries[Math.min(k, tries.length - 1)]}.webp`;
+  const setMissing = (_: string): void => setAt({ pic, k: k + 1 });
   // D-1103 point 1558 (the designer: "should allow event image to be clicked and zoomed around too"): a drawn picture opens in PanZoom
   const art = missing === pic
     ? <div className={`evpic ph ${good ? 'good' : 'bad'}`} data-testid="event-pic" data-pic={pic} aria-hidden="true"><span className="evpic-ic">{icon}</span></div>
-    : <img className="evpic zoomable" data-testid="event-pic" data-pic={pic} src={src} alt="The event's picture: click to zoom" onError={() => setMissing(pic)} onClick={() => setZoom(true)} />;
+    : <img key={src} className="evpic zoomable" data-testid="event-pic" data-pic={pic} src={src} alt="The event's picture: click to zoom" onError={() => setMissing(pic)} onClick={() => setZoom(true)} />;
   // D-1103 point 1548: a unit or life event's cast stands on the picture's bottom left (EventCast)
   return <div className={`evpic-box${small ? ' small' : ''}`}>{art}{cast?.length ? <EventCast units={cast} good={good} /> : null}<PanZoom src={zoom && missing !== pic ? src : null} alt="The event's picture" onClose={() => setZoom(false)} /></div>;
 }
