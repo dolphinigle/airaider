@@ -174,6 +174,18 @@ Code `22ee46664` classifies durable completed attempts before checking current a
 
 V9 was disabled before v10 started on Dec 14 at 03:57:19 UTC (10:57 WIB). Capture `02aa0850a4edc3c37c7f557bab927396a2fa3b8922c7f61109dc0f8df684e3a6` and handover `889805627445d77f8f974a54ebe7fc454f88cb991446b35333439c46a747a370` retained all 1,620 IDs, the source and review runtime digests, review policy, and additional render index. Both monitor timers rebound. Their 03:57:19 UTC baseline was 1,195 terminal, with 638 published and 557 held. The v10 journal recorded its own first terminal result, Northerner woman Firearm-6 verified at 03:58:07 UTC. At the 03:58:10 UTC audit v10 had zero restarts and four unfinished claims, with 420 untouched. A fresh source request had been saved. See raw/fresh-production-v10/ and raw/dec14-v9-stall-record-draft/ for the handover and progress proof.
 
+### Independent bounded recovery guard
+
+The designer, verbatim: "umm, didnt i tell u not to stall? have an hourly check or smth?"
+
+The Dec 14 v9 loop confirmed that a watchdog restart and a desktop alert can leave the queue in the same saved failure. The independent two-minute guard evaluates durable activity from successful source outcomes, review receipts, terminal looks and publication. A changing retry deadline, status timestamp, invocation ID or failed attempt does not advance this clock. The hourly report independently compares finished and published totals, and can request a fresh check from the existing enabled guard timer when its receipt is missing or stale.
+
+The guard uses a capture-bound local recovery helper. An inactive controller may receive one start request if the exact enabled unit is drained, unfinished or unpublished work remains, and the 30-minute cooldown and receipt history allow it. A repeated active prerequisite wait can receive a per-look quarantine only when the exact saved source outcome proves a local hold, has no conflicting source or review evidence, and at least five minutes have passed without durable progress. The same failure must recur across observations at least two minutes apart. The helper checks again under the existing locks. Deliberate stops, official waits and unresolved access or integrity waits stay protected. Any successful local action describes what it requested or recorded. New durable activity confirms queue recovery.
+
+Integration `8f7b38f1c` and `7dc71c6a8` passed 16 provider-free monitoring tests. They include replay of the actual v9 01:03 UTC stuck interval, a rotating invocation and retry deadline with no durable progress, a stale guard, and an inactive official wait. Helper `251d4cf01` quarantined the exact archived refusal once in scratch, retained its evidence hashes, and exercised held locks, invocation changes and quota deadlines. In a disposable enabled user unit it requested and verified one real systemd start and blocked a second without new progress. This fixture made zero provider calls.
+
+Both live timers ran on their recovery-enabled paths at Dec 14 04:11:24 UTC. The unchanged v10 invocation (PID 892345, zero restarts) showed 1,210 terminal looks and 638 published, with eight verified awaiting publication and 410 unfinished. Both timers observed progress, so the live guard took no recovery action. Deployment evidence is in raw/active-recovery-monitor/.
+
 ## Verdict
 
 Adopt the tested processing and supervision corrections. They remove proven avoidable failures while preserving quality gates, original evidence and the one-call budget. The small pilot did not prove reliable thrall restraint generation; thrall bulk remains paused. A completed first-attempt queue is distinct from all art passing or being installed.
