@@ -1,0 +1,12 @@
+grok-4.3 omit 'Blue' reason 190 usd 0.00059185 ERR 
+grok-4.3 none 'Blue.' reason 0 usd 0.00010935 ERR 
+grok-4.3 minimal 'Blue' reason 189 usd 0.00058935 ERR 
+grok-4.3 low 'Blue' reason 235 usd 0.00070435 ERR 
+grok-4.3 medium 'Blue' reason 272 usd 0.00079685 ERR 
+grok-4.3 high 'Blue' reason 151 usd 0.00048685 ERR 
+grok-4.7 omit 'Blue.' reason 51 usd 0.001034 ERR 
+grok-4.7 none '' reason None usd 0.0 ERR This model does not support `reasoning_effort` value `none`.
+grok-4.7 minimal 'Blue.' reason 30 usd 0.000908 ERR 
+grok-4.7 low 'Blue.' reason 32 usd 0.00092 ERR 
+grok-4.7 medium 'Blue.' reason 40 usd 0.000968 ERR 
+grok-4.7 high 'Blue.' reason 42 usd 0.00098 ERR 

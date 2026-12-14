@@ -1,0 +1,11 @@
+```json
+{
+  "cells": "14 separate poses, each in its own cell (5 in row 1, 5 in row 2, 4 in row 3; the bottom-right cell is wide). Every cell holds one figure. No empty cells. No poses merged across cells, though the cell-14 halberd thrust reaches close to the right edge and the cell-1 and cell-3 halberd tips nearly touch the top edge.",
+  "same_character": "4/5. Face, cream muzzle, amber eyes, ear tufts, helm and baby-blue armour are consistent with B in nearly every cell. Drift: cell 7 is shirtless with no breastplate, showing bare chest and torn navy trousers. Cell 13 holds a plain purple-wrapped staff rather than the halberd-style spear. Cell 3 holds a book, which the brief does not mention.",
+  "poses_match": "3/5, provisional. The brief's pose list is truncated after 'the sash's hea...', so I cannot check the sheet against the full list. Against the 14 cells visible, the count matches. Likely mismatches: cell 7 (shirtless, not in the armour) and cell 13 (wrong weapon).",
+  "full_body": "Yes, with tight margins. Every figure sits inside its cell from head to feet. Feet in cells 11, 13 and 14 and cell 1 come within about 5px of the bottom edge. The cell-1 and cell-3 halberd tips touch the top edge.",
+  "background": "Clean. The background is flat magenta, the cyan separators are intact, and each figure has a dark outline that should key out well. Minor: the outlines are thin in places, and the shirtless cell 7 has more fur-edge noise against the magenta.",
+  "anatomy": "Minor issues, hard to judge at this resolution. Cell 13 has an awkward arm and hand reaching across the body. Cell 9 and cell 14 have hand grips on the shaft that are hard to read. Cell 7's shirtless torso and arms are stylised, not anatomically clear. Faces are consistent and readable. Hands and feet are mostly acceptable.",
+  "quality": "3/5. Usable as a base, but not clean enough to cut straight into game sprites: cell 7 changes the outfit, cell 13 swaps the weapon, the feet and weapon tips crowd the cell edges, and the brief's pose list is missing, so I could not confirm the poses against it."
+}
+```

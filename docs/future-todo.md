@@ -912,7 +912,7 @@ A faction quest dealt by a relation event (a war, a trade war, a cold war betwee
 
 ## FT-103 — Grok experiments, once the xAI key has credit: its pictures (magenta vs transparent, splash and sprites) and grok-4.3 vs the newest Grok on structured answers
 
-**Status:** waiting (the xAI key has no credit: every call answers 403 spending-limit) · **Reported:** 2026-12-14
+**Status:** done (E-0528, 2026-12-14) · **Reported:** 2026-12-14
 
 The designer, verbatim: "add a todo after i put some $ into groke: experiment with the image generator (in particular transparent background / magenta, same for sprites), and experiment with 4.3 vs latest grok in say structured formats".
 

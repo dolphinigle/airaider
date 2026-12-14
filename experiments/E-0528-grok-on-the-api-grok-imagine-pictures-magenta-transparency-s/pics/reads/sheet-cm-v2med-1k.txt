@@ -1,0 +1,13 @@
+```json
+{
+  "cells": "14 grid cells (row 1: 5, row 2: 5, row 3: 3 plus 1 wide cell), and 15 figures. No empty cells. The wide bottom-right cell holds two poses side by side (a wind-up and a forward thrust), so one cell is not one pose. Row 1 cells 4 and 5 (kneeling, halberd on the ground) look almost identical. No overlaps across cell borders.",
+  "same_character": "4/5. Face, lynx ear tufts, cheek ruffs, amber eyes, cream muzzle, navy sash and navy trousers, and the blue-shafted halberd with white tassel all carry over. Drift: the reference breastplate has a white crest emblem that the sheet omits, the helm and face read slightly differently in the kneeling and sawing poses, and the body proportions shift between cells (some figures look shorter or slimmer).",
+  "poses_match": "3/5, not fully checkable. The brief's pose list is cut off ('the sash's hea...') and the only pose it names explicitly is the wide attack cell, so I could not check the full list. Against the visible content: the wide attack cell shows the reach, and the sheet covers standing, walking, lunging, kneeling and working poses. Its one clear failure is the wide cell, which holds two poses instead of one. Row 1 cells 4 and 5 are close to duplicates.",
+  "full_body": "Mostly yes. Every figure sits inside its cell with feet and helm visible. Edge contact (no cut-off, but very tight): row 2 cell 1 spear tip almost touches the right cyan line, and row 3 cell 3 spear tip nearly reaches its right edge. Kneeling figures in row 1 cells 4 and 5 are cropped at the thighs by the pose, which is expected.",
+  "background": "minor. The magenta is flat and the cyan separators are clean. Figures have dark outlines, though some thin edges (the halberd and the tassel) are faint. Each figure casts a darker purple ground shadow at its feet, which may leave a fringe when keyed out.",
+  "anatomy": "Hands are the main fault: mitten-like and merged with the shaft in several poses (row 1 cell 2, row 3 cell 4 left figure). Stretched or disjointed arms in the raised-halberd lunge (row 2 cell 2) and the crouch (row 2 cell 1). The knee and leg joints in row 2 cell 1 look unclear. Faces are clean and consistent in all cells.",
+  "quality": "3/5. The character reads well and holds together across the sheet, with a usable silhouette and clean background. Still, the 14-cell and 15-figure mismatch, the merged wide cell, the hand and limb faults, uneven figure scale and the probable props not named in the brief mean each cell needs cleanup before it goes into the game."
+}
+```
+
+Both images loaded: sheet A (the 14-cell sprite grid) and splash B (the reference portrait with four faces). The pose list in the brief is truncated, so `poses_match` is a partial judgement.

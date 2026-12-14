@@ -1,0 +1,38 @@
+[
+ {
+  "pair": "chat-1",
+  "pick": "B",
+  "model": "grok-4.7",
+  "why": "B: It answers the captain's question with a little warmth and character, like a laid-back mercenary, and still uses plain words with no numbers."
+ },
+ {
+  "pair": "chat-2",
+  "pick": "A",
+  "model": "grok-4.3",
+  "why": "A: Its reply is a short, in-character line, but \"Two weeks\" is a number written in words, which the instructions forbid. Only an answer that avoids numbers meets the spec."
+ },
+ {
+  "pair": "chat-3",
+  "pick": "B",
+  "model": "grok-4.7",
+  "why": "B: It gives the player more to respond to, ties the backstory to the character's wish for steady pay, and its \"serious\" face fits the tone."
+ },
+ {
+  "pair": "look-1",
+  "pick": "A",
+  "model": "grok-4.7",
+  "why": "A: Its custom look and adapted poses suit a fallen priest, while B copies idea text verbatim and lists green that its outfit never uses."
+ },
+ {
+  "pair": "look-2",
+  "pick": "A",
+  "model": "grok-4.7",
+  "why": "A: Its self-written sailor outfit and dock vignette fit her lore, its colours match the clothes, and its lines meet the length rules. B's indigo mantle clashes with its colours, its rest line is under 15 words, and its body text is over 25."
+ },
+ {
+  "pair": "look-3",
+  "pick": "B",
+  "model": "grok-4.7",
+  "why": "B: its outfit, tool and tears agree (sleeves, sash, axe), while A's strapless ballet bodice contradicts its torn sleeves, the gloves in victory, and the wrench it never carries."
+ }
+]

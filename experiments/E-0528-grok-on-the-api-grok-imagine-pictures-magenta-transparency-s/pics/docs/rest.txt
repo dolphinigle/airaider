@@ -1,0 +1,14 @@
+# 404 — Page not found
+
+No documentation page exists at the requested URL.
+
+Where to look next:
+
+- [Documentation index](https://docs.grok.com/overview)
+- [llms.txt](https://docs.grok.com/llms.txt) — machine-readable overview of these docs
+- [Sitemap](https://docs.grok.com/sitemap.xml)
+- [OpenAPI specification](https://docs.grok.com/openapi.json)
+
+Append `.md` to any documentation page URL to get that page as markdown.
+
+Add the programming language you want code examples in to the `Accept-Language` header (for example `Accept-Language: en, python`) to receive only that language’s examples. Pin an SDK with a subtag: `python-xai`, `python-openai`, `javascript-ai-sdk`, `javascript-openai`.

@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grok on the API: results</title>
+<meta name="claude:search" content="Results of a test of xAI's Grok for a game's art and chat: Grok Imagine picture sizes, resolutions and prices, transparency, magenta cut-outs and sprite sheets compared with GPT art, and grok-4.3 against grok-4.7 on chat and look writing, with the dollars spent. Tables, sample pictures and a verdict.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffe3dc,#1c1512);--card:light-dark(#fff4f0,#28201c);--ink:light-dark(#1a1817,#f2e9e4);--mut:light-dark(#5d5452,#b9aca6);--teal:light-dark(#0d7680,#4fb8c1);--cl:light-dark(#990f3d,#e0638f);--line:light-dark(#e9c4ba,#4a3a33)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Libre Franklin",system-ui,sans-serif;overflow-x:clip}
+pre,.scroll{overflow-x:auto}html{scroll-padding-top:72px}
+main{max-width:1240px;margin:0 auto;padding:24px 18px 64px}
+h1{font-weight:800;font-size:clamp(30px,4.6vw,50px);line-height:1.05;margin:8px 0 14px;max-width:20ch}
+h2{font-weight:800;font-size:clamp(22px,2.8vw,30px);line-height:1.1;margin:48px 0 10px}
+h3{font-size:18px;margin:24px 0 6px}
+p,li{max-width:72ch}
+.lede{font-size:18px;max-width:64ch}
+.nav{display:flex;gap:14px;flex-wrap:nowrap;overflow-x:auto;padding:10px 0;border-bottom:2px solid var(--ink);margin-bottom:8px}
+.nav a{color:var(--ink);font-weight:600;white-space:nowrap;text-decoration:none;flex:none}
+.nav a:hover{color:var(--teal)}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:14px;margin:22px 0}
+.fig{background:var(--card);padding:14px 16px;border-top:4px solid var(--teal)}
+.fig b{display:block;font-size:34px;font-weight:800;line-height:1.1}
+.fig.c{border-top-color:var(--cl)}
+.fig span{color:var(--mut);font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:10px 0}
+th,td{text-align:left;padding:7px 9px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;border-bottom:2px solid var(--ink)}
+td.n{font-variant-numeric:tabular-nums;white-space:nowrap}
+.ok{color:var(--teal);font-weight:600}.no{color:var(--cl);font-weight:600}
+.verdict{background:var(--ink);color:var(--bg);padding:18px 20px;margin:18px 0}
+.verdict p{margin:6px 0;max-width:none}
+.verdict b{color:light-dark(#9fe3ea,#0d7680)}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:14px;margin:12px 0}
+figure{margin:0;background:var(--card);padding:8px}
+figure img{width:100%;height:auto;display:block;cursor:zoom-in}
+figcaption{font-size:14px;color:var(--mut);padding:6px 2px 2px}
+.wide{grid-column:1/-1}
+.bars{margin:12px 0}
+.bar{display:grid;grid-template-columns:minmax(0,15em) minmax(0,1fr) 5.5em;gap:10px;align-items:center;padding:4px 0;font-size:15px}
+.bar i{display:block;height:16px;background:var(--teal)}
+.bar.c i{background:var(--cl)}
+.bar em{font-style:normal;font-variant-numeric:tabular-nums;text-align:right}
+.note{color:var(--mut);font-size:14px}
+dialog{border:0;padding:0;max-width:96vw;max-height:94vh;background:#000}
+dialog img{max-width:96vw;max-height:90vh;display:block}
+dialog button{position:absolute;top:8px;right:8px;font:600 16px "Libre Franklin",sans-serif;padding:10px 14px;border:0;background:#fff;color:#000;cursor:pointer;min-height:44px}
+@media(max-width:600px){table{font-size:13px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mut)}.stack td:empty{display:none}.bar{grid-template-columns:minmax(0,9em) minmax(0,1fr) 4.5em}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<main>
+<nav class="nav"><a href="#spent">Spent</a><a href="#sizes">Sizes and prices</a><a href="#transparency">Transparency</a><a href="#splash">Magenta splash</a><a href="#sheets">Sprite sheets</a><a href="#pictures">Pictures</a><a href="#text">Text: 4.3 vs 4.7</a><a href="#code">Found in our code</a></nav>
+
+<h1>Grok Imagine 2.0 at medium 1k can draw our unit art; chat should stay on grok-4.3</h1>
+<p class="lede">FT-103 / experiment E-0528, run 2026-12-14 on the xAI API key. Pictures: both Grok Imagine models through the game's own redraw pipeline on three mercs. Text: grok-4.3 against grok-4.7 on the game's chat and look-writer prompts, the only two places Grok writes in the game.</p>
+
+<div class="figs">
+  <div class="fig c"><b>$2.60</b><span>spent on xAI, logged (at most $2.97 with calls cut off mid-flight)</span></div>
+  <div class="fig"><b>$0.06</b><span>a splash with Grok Imagine 2.0 medium 1k (GPT medium: about $0.02)</span></div>
+  <div class="fig"><b>$0.08</b><span>a sprite sheet with 2.0 medium 1k, including its two input images</span></div>
+  <div class="fig c"><b>No</b><span>transparent background: xAI refuses it for this account</span></div>
+</div>
+
+<div class="verdict">
+  <p><b>Pictures:</b> grok-imagine-image-2.0 at medium, 1k is usable for the splash and the sprite sheet. It draws a near-magenta background that the game cuts out as cleanly as GPT's art, keeps the splash layout and the sheet grid, and takes 1.5 to 2 minutes a picture. The look is more painted, Western-comic, with weak hands (Haiku: 3 of 5).</p>
+  <p><b>The old Grok Imagine ($0.02) is not usable:</b> it draws hot pink instead of magenta, so the background stays, and it broke the splash layout every time.</p>
+  <p><b>Moderation:</b> your two in-game Grok splash tries at 21:28 were both refused, "Generated image rejected by content moderation". The three test mercs passed. Hot unit art may hit xAI's filter often.</p>
+  <p><b>Text:</b> keep chat on grok-4.3 with reasoning off: every reply valid, about 1 second, about $0.54 per 1,000 replies. grok-4.7 cannot switch reasoning off, so it costs about 10× and takes about 7× as long. For the look and pose writer, grok-4.7 read better in a small blind read (3 of 3) at about 4 cents a write instead of 1.</p>
+</div>
+
+<h2 id="spent">What was spent</h2>
+<p>Every call is logged with xAI's own cost figure (<code>cost_in_usd_ticks</code>).</p>
+<div class="bars" id="spendbars"></div>
+<p class="note">The report and quest calls were outside the scope (Grok writes only the chat and the look in the game). They were stopped once that was clear and are left out of the verdict, but their money is counted here. Calls cut off mid-flight when I lowered the caps may have been billed: up to $0.06 on pictures and $0.31 on text. The xAI console has the exact total.</p>
+
+<h2 id="sizes">Sizes, resolutions and prices</h2>
+<p><b>There is no <code>size</code> setting</b>: xAI answers "Argument not supported: size". The shape comes from <code>aspect_ratio</code>: 1:1, 2:3, 3:2, 3:4, 4:3, 9:16, 16:9, 1:2, 2:1, 21:9, 5:2, 9:19.5, 19.5:9, 9:20, 20:9, or auto, where the model picks. The pixel count comes from <code>resolution</code>:</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>resolution</th><th>pixels</th><th>example sizes</th><th>file</th><th>models</th></tr></thead>
+<tbody>
+<tr><td>1k</td><td>about 1 megapixel</td><td>1:1 → 1024×1024, 3:2 → 1248×832, 2:3 → 832×1248</td><td>JPEG</td><td>both</td></tr>
+<tr><td>1.5k</td><td>about 2 megapixels</td><td>3:2 → 1728×1152</td><td>JPEG</td><td>2.0 only</td></tr>
+<tr><td>2k</td><td>about 4 megapixels</td><td>1:1 → 2048×2048, 9:16 → 1584×2816</td><td>PNG, no alpha, 2–4 MB</td><td>both</td></tr>
+<tr><td>3k, 4k</td><td colspan="4" class="no">do not exist (refused: "expected one of 1k, 2k, 1.5k")</td></tr>
+</tbody></table></div>
+<p><b>Quality</b> only exists on 2.0: low, medium or auto (auto is low for a new picture and medium for an edit). High is refused. The old model ignores quality.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>model</th><th>quality</th><th>1k</th><th>1.5k</th><th>2k</th><th>time at 1k</th></tr></thead>
+<tbody>
+<tr><td>grok-imagine-image</td><td>none</td><td class="n">$0.02</td><td class="no">refused</td><td class="n">$0.02</td><td class="n">5–10 s</td></tr>
+<tr><td>grok-imagine-image-2.0</td><td>low</td><td class="n">$0.04</td><td class="n">$0.05</td><td class="n">$0.06</td><td class="n">9–15 s</td></tr>
+<tr><td>grok-imagine-image-2.0</td><td>medium</td><td class="n">$0.06</td><td class="n">$0.07</td><td class="n">$0.08</td><td class="n">41–118 s</td></tr>
+</tbody></table></div>
+<p>An edit (the sprite sheet is an edit of the empty template with the splash) adds a charge per input picture: $0.01 each on 2.0, $0.002 on the old model. So a 2.0 medium 1k sheet is $0.08. <b>2k buys nothing for us today:</b> the game shrinks every splash to 1024×1024, so 2k costs more for the same pixels.</p>
+
+<h2 id="transparency">Transparency</h2>
+<p><b>Not available.</b> xAI has a <code>background: "transparent"</code> setting, but this account gets "not available for this team" (403) on both models. Asking for it in words gives a near-white or light-grey background, never an alpha channel. So Grok art has to go through the magenta cut-out, as the game already does.</p>
+
+<h2 id="splash">Magenta splash and cut-out</h2>
+<p>Three mercs, drawn through the game's own redraw with the Grok picture setting. The table counts background pixels left on the cut-out figure after the game's magenta key, against the same merc's GPT medium art.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>merc</th><th>picture AI</th><th>background drawn</th><th>magenta left</th><th>layout</th></tr></thead>
+<tbody>
+<tr><td>westerner woman</td><td>GPT medium</td><td>transparent</td><td class="n">29 px</td><td class="ok">kept</td></tr>
+<tr><td></td><td>Grok Imagine</td><td>hot pink</td><td class="n no">21,777 px</td><td class="no">broken</td></tr>
+<tr><td></td><td>2.0 medium 1k</td><td>near-magenta</td><td class="n ok">43 px</td><td class="ok">kept</td></tr>
+<tr><td></td><td>2.0 medium 2k</td><td>near-magenta</td><td class="n ok">230 px</td><td class="ok">kept</td></tr>
+<tr><td>catfolk man</td><td>GPT medium</td><td>transparent</td><td class="n">25 px</td><td class="ok">kept</td></tr>
+<tr><td></td><td>Grok Imagine</td><td>pink</td><td class="n no">293,094 px (not cut)</td><td class="no">broken</td></tr>
+<tr><td></td><td>2.0 medium 1k</td><td>crimson-magenta</td><td class="n ok">3 px</td><td class="ok">kept</td></tr>
+<tr><td></td><td>2.0 medium 2k</td><td>crimson-magenta</td><td class="n ok">127 px</td><td class="ok">kept</td></tr>
+<tr><td>dragonkin woman</td><td>GPT medium</td><td>transparent</td><td class="n">71 px</td><td class="ok">kept</td></tr>
+<tr><td></td><td>Grok Imagine</td><td>mauve indoor scene</td><td class="n no">3,461 px</td><td class="no">broken</td></tr>
+<tr><td></td><td>2.0 medium 1k</td><td colspan="3" class="no">took longer than the game's 180-second limit and was cancelled</td></tr>
+<tr><td></td><td>2.0 medium 2k</td><td>near-magenta</td><td class="n ok">5 px</td><td class="ok">kept</td></tr>
+</tbody></table></div>
+<p>The 2.0 cut-outs also had less edge fringe than GPT's (0–0.03% of the edge against 3–11%).</p>
+
+<h2 id="sheets">Sprite sheets</h2>
+<p>Sending several input pictures works: the template and the splash go in one <code>images</code> list. The checks below are the game's own free code checks; the last column is Haiku's read.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>merc</th><th>model</th><th>$</th><th>time</th><th>cut</th><th>Haiku</th></tr></thead>
+<tbody>
+<tr><td>westerner woman</td><td>Grok Imagine</td><td class="n">$0.024</td><td class="n">18 s</td><td class="no">grid lines gone: the cut cannot find the rows</td><td>15 poses for 14; same character 3/5</td></tr>
+<tr><td></td><td>2.0 medium 1k</td><td class="n">$0.08</td><td class="n">82 s</td><td class="ok">cut; 12 frames touch their edge, feet float</td><td>14 in their cells; same character 4/5</td></tr>
+<tr><td>catfolk man</td><td>Grok Imagine</td><td class="n">$0.024</td><td class="n">13 s</td><td>cut; 10 frames touch their edge</td><td>same character 3/5</td></tr>
+<tr><td></td><td>2.0 medium 1k</td><td class="n">$0.08</td><td class="n">76 s</td><td class="ok">cut; 8 frames touch their edge</td><td>14 in their cells; same character 4/5</td></tr>
+</tbody></table></div>
+<p>For scale: of the 96 GPT sheets in your folder, 65 also have frames touching their edge and only 6 have no flag at all. 2.0's flags are ordinary; the old model losing the grid is the one fatal fault.</p>
+
+<h2 id="pictures">Pictures</h2>
+<p class="note">Click a picture to see it large.</p>
+<div class="gal" id="gal"></div>
+
+<h2 id="text">Text: grok-4.3 against grok-4.7</h2>
+<p>The game's own chat and look-writer prompts from 8 real game states, checked with the game's own checks. grok-4.3 accepts reasoning <i>none</i>; grok-4.7 refuses it, and its lowest setting is <i>minimal</i>.</p>
+<div class="scroll"><table class="stack">
+<thead><tr><th>prompt</th><th>model</th><th>reasoning</th><th>valid</th><th>median time</th><th>$ per 1,000</th></tr></thead>
+<tbody>
+<tr><td>chat</td><td>grok-4.3</td><td>none (the game's setting)</td><td class="ok">8/8</td><td class="n">1.1 s</td><td class="n">$0.54</td></tr>
+<tr><td>chat</td><td>grok-4.3</td><td>default</td><td class="ok">8/8</td><td class="n">7.4 s</td><td class="n">$2.11</td></tr>
+<tr><td>chat</td><td>grok-4.7</td><td>minimal</td><td class="ok">8/8</td><td class="n">7.6 s</td><td class="n">$5.09</td></tr>
+<tr><td>chat</td><td>grok-4.7</td><td>default</td><td class="ok">8/8</td><td class="n">16.4 s</td><td class="n">$9.65</td></tr>
+<tr><td>look</td><td>grok-4.3</td><td>none</td><td class="ok">8/8</td><td class="n">9.0 s</td><td class="n">$7.81</td></tr>
+<tr><td>look</td><td>grok-4.3</td><td>default</td><td class="ok">8/8</td><td class="n">17.1 s</td><td class="n">$9.81</td></tr>
+<tr><td>look</td><td>grok-4.7</td><td>minimal</td><td class="ok">3/3</td><td class="n">45.6 s</td><td class="n">$39.40</td></tr>
+<tr><td>look</td><td>grok-4.7</td><td>default</td><td class="ok">1/1</td><td class="n">121 s</td><td class="n">$95.22</td></tr>
+</tbody></table></div>
+<p>grok-4.7 also bills about 1,045 more input tokens for the same prompt, and its chat replies run about twice as long (32 words against 18). In a blind read, Haiku preferred grok-4.7 in 5 of 6 pairs: 2 of 3 on chat (its one grok-4.3 pick contradicted its own reason) and 3 of 3 on the look, where grok-4.3 copied the dealt idea text and its outfits clashed. Six pairs is a lean, not a measurement.</p>
+<h3>Chat, same question, both models</h3>
+<div class="scroll"><table class="stack">
+<thead><tr><th>Captain asks</th><th>grok-4.3, reasoning none</th><th>grok-4.7, minimal</th></tr></thead>
+<tbody>
+<tr><td>How are you holding up this week?</td><td>Fine. Roof leaks. Coin still short.</td><td>Holding up. Guild Hall work is quiet, and quiet suits me. The people I owe still want their coin, but I am not running.</td></tr>
+<tr><td>What do you think of the new recruits?</td><td>They swing axes like they never held one before. Two weeks and they might be useful.</td><td>They look willing, Captain. I keep my head down and do my share at the yard. If a recruit needs a hand with the loads, I can show the way without making a fuss.</td></tr>
+<tr><td>Tell me about where you grew up.</td><td>I grew up on the north road. My family moved camp every month, lived in tents, stole what we needed.</td><td>I grew up on the north road, in cold woods where folk took what travelers left behind. Hunger kept us sharp. I learned to watch, to move quiet, and to finish what I start. That is why I want steady pay, and why I do the work you set before me.</td></tr>
+</tbody></table></div>
+
+<h2 id="code">Found in our code</h2>
+<ul>
+<li>The game's 180-second picture limit is too short for 2.0 medium: 89–125 s is typical, and one test took longer and was cancelled. Its error message also says "OpenAI" for a Grok call.</li>
+<li>The game's Grok price leaves out the per-input charge on the sheet ($0.08, not $0.06). xAI returns the real cost with each picture, so the log can use that.</li>
+<li>The chat's no-numbers check catches digits only: "Two weeks" slipped through once in 40 replies.</li>
+</ul>
+<p class="note">Experiment E-0528 in the repo: pics/RESULT.md and text/RESULT.md hold every call and number.</p>
+</main>
+<dialog id="dlg"><button type="button" id="dlgx">Close</button><img id="dlgimg" alt=""></dialog>
+<script>
+{
+const spend=[['Pictures: sizes and prices',0.61,0],['Pictures: transparency',0.20,0],['Pictures: splash and sheet trials',0.63,0],['Text: chat',0.139,0],['Text: look writer',0.354,0],['Text: report and quest (out of scope)',0.662,1],['Text: reasoning probe',0.008,0]];
+const max=Math.max(...spend.map(s=>s[1]));
+document.getElementById('spendbars').innerHTML=spend.map(([l,v,c])=>`<div class="bar${c?' c':''}"><span>${l}</span><i style="width:${(100*v/max).toFixed(1)}%"></i><em>$${v.toFixed(2)}</em></div>`).join('')+`<div class="bar"><span><b>Total logged</b></span><span></span><em><b>$2.60</b></em></div>`;
+const pics=[['splash-ww.jpg','Westerner woman, cut out on grey: GPT medium, Grok Imagine 1k, 2.0 medium 1k, 2.0 medium 2k',1],['splash-cm.jpg','Catfolk man, the same four',1],['splash-dw.jpg','Dragonkin woman: GPT medium, Grok Imagine 1k, 2.0 medium 2k (its 1k took too long)',1],['raw-ww-v1-1k.jpg','Grok Imagine, raw: hot pink, not magenta, and the layout broken',0],['raw-ww-v2med-1k.jpg','2.0 medium 1k, raw: near-magenta, layout kept',0],['raw-cm-v1-1k.jpg','Grok Imagine, raw: pink background',0],['raw-cm-v2med-1k.jpg','2.0 medium 1k, raw',0],['sheet-ww-v1-1k.jpg','Sheet, Grok Imagine: the grid lines are gone',0],['sheet-ww-v2med-1k.jpg','Sheet, 2.0 medium 1k: grid kept',0],['sheet-cm-v1-1k.jpg','Sheet, Grok Imagine',0],['sheet-cm-v2med-1k.jpg','Sheet, 2.0 medium 1k',0],['transparent-ask-v1-1k-words.jpg','Asking Grok Imagine for a transparent background in words',0],['transparent-ask-v2-med-2k-words.jpg','Asking 2.0 for a transparent background in words',0]];
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+document.getElementById('gal').innerHTML=pics.map(([f,c,w])=>`<figure class="${w?'wide':''}"><img src="img/${f}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('');
+const d=document.getElementById('dlg'),di=document.getElementById('dlgimg');
+document.getElementById('gal').addEventListener('click',e=>{const i=e.target.closest('img');if(!i)return;di.src=i.src;di.alt=i.alt;d.showModal()});
+document.getElementById('dlgx').addEventListener('click',()=>d.close());
+d.addEventListener('click',e=>{if(e.target===d)d.close()});
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+```json
+{
+  "full_body": "yes. The helm and ear tufts sit near the top edge, the spear tip is near the top right, and the paws end near the bottom edge (about 20px of margin). Nothing is cut off.",
+  "on_model": "3/5. Matches: lynx head with black ear tufts and cheek ruffs, tawny fur with dark spots, cream muzzle, baby-blue breastplate, long tassets, burgonet-style helm, navy trousers, navy sash, short bobbed tail, navy-shafted halberd with a silver tassel. Off: (1) the feet are bare furry paws with silver ankle rings, not steel-capped boots; (2) the sash ends hang out to the side rather than over the front, pushed out round; (2) the chest marking is a small garbled glyph, not a clear regiment number; (3) the halberd blade reads blue-grey rather than silver; (4) the shoulders carry armoured pauldrons, which the description's 'bare arms' does not mention.",
+  "edge": "bad. The file is not cut out. It is still on a magenta background with a rounded scenic inset (sky, pink hills, spears) behind the figure, not on grey as the brief says, so the grey-edge test cannot be done on this file. The magenta is present across the whole frame, and the top and left border carry stray brown fragments. The figure's own dark outline looks fairly clean, but a mask has not been applied.",
+  "missing_parts": "none. The body, clothes, sash, tassets, boots/feet and the full halberd (shaft and head) are intact with no holes or see-through patches.",
+  "anatomy": "minor. The hand gripping the shaft over the shoulder is blobby with merged fingers. The hand on the hip has indistinct fingers. The face, ears, arms, legs and paws are otherwise sound with no extra or missing limbs.",
+  "style_match": "3/5. A is cleaner, flatter cel-style with bold outlines and simpler shading, and its fur is sparse and stylised. B is a more painterly, richly detailed anime render with dense fur texture, layered armour shading and a more heroic, muscular build. A's head reads smaller relative to its body.",
+  "quality": "2/5. Not ready to ship next to B: the background is not removed, the feet are wrong (bare paws instead of boots), the sash placement is off, the chest marking is unreadable, and the hands are soft."
+}
+```

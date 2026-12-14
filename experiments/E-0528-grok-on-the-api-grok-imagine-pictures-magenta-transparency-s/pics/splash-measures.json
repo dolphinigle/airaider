@@ -1,0 +1,589 @@
+[
+ {
+  "merc": "ww",
+  "gen": "v1-1k",
+  "run": "ww-mxncvsta",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: There are two vertical cyan lines, one near x=620 and another near the right edge around x=985, not one.",
+   "Image check (splash): not faces square: Each face portrait is roughly 305 pixels wide by 220 pixels tall, so it is wider than it is tall."
+  ],
+  "secs": 25.108,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.734,
+   "magenta_left_px": 128831,
+   "fringe_px": 0,
+   "edge_px": 41822,
+   "fringe_share": 0.0,
+   "soft_edge": 0.515,
+   "enclosed_gaps": 25,
+   "largest_gap_px": 269,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "1024x1024",
+   "raw_format": "JPEG",
+   "bg_mean": [
+    252,
+    58,
+    161
+   ],
+   "bg_spread_mean": 5.4,
+   "bg_spread_p99": 8.3
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.492,
+   "magenta_left_px": 1489,
+   "fringe_px": 0,
+   "edge_px": 21568,
+   "fringe_share": 0.0,
+   "soft_edge": 0.837,
+   "enclosed_gaps": 27,
+   "largest_gap_px": 2838,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "618x1024",
+   "figure_share": 0.703,
+   "magenta_left_px": 21777,
+   "fringe_px": 0,
+   "edge_px": 23815,
+   "fringe_share": 0.0,
+   "soft_edge": 0.548,
+   "enclosed_gaps": 16,
+   "largest_gap_px": 267,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "ww",
+  "gen": "v2med-1k",
+  "run": "ww-mxncwc7g",
+  "flags": [],
+  "secs": 132.367,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.568,
+   "magenta_left_px": 119,
+   "fringe_px": 3,
+   "edge_px": 11896,
+   "fringe_share": 0.0003,
+   "soft_edge": 0.797,
+   "enclosed_gaps": 1,
+   "largest_gap_px": 47,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "1024x1024",
+   "raw_format": "JPEG",
+   "bg_mean": [
+    245,
+    5,
+    202
+   ],
+   "bg_spread_mean": 3.7,
+   "bg_spread_p99": 9.1
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.572,
+   "magenta_left_px": 228,
+   "fringe_px": 3,
+   "edge_px": 11613,
+   "fringe_share": 0.0003,
+   "soft_edge": 0.915,
+   "enclosed_gaps": 2,
+   "largest_gap_px": 50,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "578x931",
+   "figure_share": 0.78,
+   "magenta_left_px": 43,
+   "fringe_px": 0,
+   "edge_px": 3156,
+   "fringe_share": 0.0,
+   "soft_edge": 0.797,
+   "enclosed_gaps": 0,
+   "largest_gap_px": 0,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "ww",
+  "gen": "v2med-2k",
+  "run": "ww-mxncz6d2",
+  "flags": [],
+  "secs": 138.516,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.607,
+   "magenta_left_px": 823,
+   "fringe_px": 1,
+   "edge_px": 16813,
+   "fringe_share": 0.0001,
+   "soft_edge": 0.771,
+   "enclosed_gaps": 7,
+   "largest_gap_px": 102,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "2048x2048",
+   "raw_format": "PNG",
+   "bg_mean": [
+    251,
+    1,
+    183
+   ],
+   "bg_spread_mean": 5.3,
+   "bg_spread_p99": 13.2
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.613,
+   "magenta_left_px": 3935,
+   "fringe_px": 0,
+   "edge_px": 16076,
+   "fringe_share": 0.0,
+   "soft_edge": 0.798,
+   "enclosed_gaps": 7,
+   "largest_gap_px": 97,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "610x1001",
+   "figure_share": 0.764,
+   "magenta_left_px": 230,
+   "fringe_px": 2,
+   "edge_px": 6916,
+   "fringe_share": 0.0003,
+   "soft_edge": 0.814,
+   "enclosed_gaps": 7,
+   "largest_gap_px": 102,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "cm",
+  "gen": "v1-1k",
+  "run": "cm-mxnd259k",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: The cyan divider is a single vertical line, but a rounded light-blue sky panel frames the splash figure and a dashed brown border runs along the top and left edges.",
+   "Image check (splash): not faces square: Each face portrait is roughly 335 pixels wide by about 230 pixels tall, so it is wider than it is tall."
+  ],
+  "secs": 24.369,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.989,
+   "magenta_left_px": 517144,
+   "fringe_px": 5,
+   "edge_px": 11935,
+   "fringe_share": 0.0004,
+   "soft_edge": 0.155,
+   "enclosed_gaps": 53,
+   "largest_gap_px": 90,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "1024x1024",
+   "raw_format": "JPEG",
+   "bg_mean": [
+    253,
+    85,
+    183
+   ],
+   "bg_spread_mean": 3.9,
+   "bg_spread_p99": 8.3
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.47,
+   "magenta_left_px": 19058,
+   "fringe_px": 0,
+   "edge_px": 19218,
+   "fringe_share": 0.0,
+   "soft_edge": 0.51,
+   "enclosed_gaps": 55,
+   "largest_gap_px": 527,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "635x1024",
+   "figure_share": 0.989,
+   "magenta_left_px": 293094,
+   "fringe_px": 4,
+   "edge_px": 6161,
+   "fringe_share": 0.0006,
+   "soft_edge": 0.121,
+   "enclosed_gaps": 32,
+   "largest_gap_px": 89,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "cm",
+  "gen": "v2med-1k",
+  "run": "cm-mxnd2o39",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not faces whole: The ear tips of the top face reach the image's top edge, so the head and hair are not fully clear of the edge."
+  ],
+  "secs": 110.99,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.999,
+   "magenta_left_px": 26,
+   "fringe_px": 0,
+   "edge_px": 1616,
+   "fringe_share": 0.0,
+   "soft_edge": 0.183,
+   "enclosed_gaps": 4,
+   "largest_gap_px": 118,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "1024x1024",
+   "raw_format": "JPEG",
+   "bg_mean": [
+    218,
+    3,
+    117
+   ],
+   "bg_spread_mean": 6.5,
+   "bg_spread_p99": 35.2
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.614,
+   "magenta_left_px": 0,
+   "fringe_px": 0,
+   "edge_px": 12563,
+   "fringe_share": 0.0,
+   "soft_edge": 0.715,
+   "enclosed_gaps": 9,
+   "largest_gap_px": 5820,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "683x1024",
+   "figure_share": 0.999,
+   "magenta_left_px": 3,
+   "fringe_px": 0,
+   "edge_px": 1334,
+   "fringe_share": 0.0,
+   "soft_edge": 0.207,
+   "enclosed_gaps": 4,
+   "largest_gap_px": 118,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "cm",
+  "gen": "v2med-2k",
+  "run": "cm-mxnd51qy",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: The divider between the splash art and the faces column is a thin dark grey line rather than cyan, and the background is magenta, not grey.",
+   "Image check (splash): not faces whole: The ear tips of the top face reach the top edge of the image."
+  ],
+  "secs": 104.422,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.997,
+   "magenta_left_px": 345,
+   "fringe_px": 1,
+   "edge_px": 5637,
+   "fringe_share": 0.0002,
+   "soft_edge": 0.346,
+   "enclosed_gaps": 21,
+   "largest_gap_px": 207,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "2048x2048",
+   "raw_format": "PNG",
+   "bg_mean": [
+    211,
+    21,
+    120
+   ],
+   "bg_spread_mean": 6.7,
+   "bg_spread_p99": 16.0
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.621,
+   "magenta_left_px": 4,
+   "fringe_px": 0,
+   "edge_px": 13324,
+   "fringe_share": 0.0,
+   "soft_edge": 0.734,
+   "enclosed_gaps": 6,
+   "largest_gap_px": 1168,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "683x1024",
+   "figure_share": 0.998,
+   "magenta_left_px": 127,
+   "fringe_px": 0,
+   "edge_px": 1674,
+   "fringe_share": 0.0,
+   "soft_edge": 0.534,
+   "enclosed_gaps": 0,
+   "largest_gap_px": 0,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "dw",
+  "gen": "v1-1k",
+  "run": "dw-mxnd7ace",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: There is one cyan vertical line, but the splash art sits in a pink rounded frame and each face sits in a black-outlined box, which breaks the no-border, no-box rule.",
+   "Image check (splash): not faces square: Each face portrait is about 310 pixels wide by 220 pixels tall, so it is landscape rather than square.",
+   "Image check (splash): not faces whole: The horns on the face portraits reach up to the top edge of their frames, so the head is not fully clear of the edges.",
+   "Image check (splash): not splash clear of edges: The tip of the raised sword extends to the top edge of the image."
+  ],
+  "secs": 22.815,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.999,
+   "magenta_left_px": 90662,
+   "fringe_px": 2,
+   "edge_px": 1924,
+   "fringe_share": 0.001,
+   "soft_edge": 0.305,
+   "enclosed_gaps": 11,
+   "largest_gap_px": 170,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "1024x1024",
+   "raw_format": "JPEG",
+   "bg_mean": [
+    154,
+    52,
+    112
+   ],
+   "bg_spread_mean": 5.8,
+   "bg_spread_p99": 15.0
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.653,
+   "magenta_left_px": 171311,
+   "fringe_px": 13,
+   "edge_px": 19037,
+   "fringe_share": 0.0007,
+   "soft_edge": 0.744,
+   "enclosed_gaps": 20,
+   "largest_gap_px": 72585,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "586x1024",
+   "figure_share": 0.999,
+   "magenta_left_px": 3461,
+   "fringe_px": 2,
+   "edge_px": 969,
+   "fringe_share": 0.0021,
+   "soft_edge": 0.076,
+   "enclosed_gaps": 2,
+   "largest_gap_px": 49,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ },
+ {
+  "merc": "dw",
+  "gen": "v2med-1k",
+  "part": "splash",
+  "error": "Error: The splash and faces could not be drawn (OpenAI: timed out after 180 s)"
+ },
+ {
+  "merc": "dw",
+  "gen": "v2med-2k",
+  "run": "dw-mxndbmwy",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked"
+  ],
+  "secs": 121.727,
+  "game_key": {
+   "size": "1024x1024",
+   "figure_share": 0.547,
+   "magenta_left_px": 12,
+   "fringe_px": 0,
+   "edge_px": 12813,
+   "fringe_share": 0.0,
+   "soft_edge": 0.582,
+   "enclosed_gaps": 39,
+   "largest_gap_px": 129,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "raw": {
+   "raw_size": "2048x2048",
+   "raw_format": "PNG",
+   "bg_mean": [
+    253,
+    3,
+    240
+   ],
+   "bg_spread_mean": 7.8,
+   "bg_spread_p99": 17.7
+  },
+  "rekey": {
+   "size": "1024x1024",
+   "figure_share": 0.547,
+   "magenta_left_px": 12,
+   "fringe_px": 0,
+   "edge_px": 12822,
+   "fringe_share": 0.0,
+   "soft_edge": 0.589,
+   "enclosed_gaps": 40,
+   "largest_gap_px": 126,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  },
+  "cut": {
+   "size": "750x1024",
+   "figure_share": 0.642,
+   "magenta_left_px": 5,
+   "fringe_px": 0,
+   "edge_px": 9837,
+   "fringe_share": 0.0,
+   "soft_edge": 0.512,
+   "enclosed_gaps": 20,
+   "largest_gap_px": 95,
+   "touches": [
+    "top",
+    "bottom",
+    "left",
+    "right"
+   ]
+  }
+ }
+]

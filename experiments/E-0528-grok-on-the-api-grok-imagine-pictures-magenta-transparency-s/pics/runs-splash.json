@@ -1,0 +1,101 @@
+[
+ {
+  "merc": "ww",
+  "gen": "v1-1k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/ww-mxncvsta",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: There are two vertical cyan lines, one near x=620 and another near the right edge around x=985, not one.",
+   "Image check (splash): not faces square: Each face portrait is roughly 305 pixels wide by 220 pixels tall, so it is wider than it is tall."
+  ],
+  "secs": 25.108
+ },
+ {
+  "merc": "ww",
+  "gen": "v2med-1k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/ww-mxncwc7g",
+  "flags": [],
+  "secs": 132.367
+ },
+ {
+  "merc": "ww",
+  "gen": "v2med-2k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/ww-mxncz6d2",
+  "flags": [],
+  "secs": 138.516
+ },
+ {
+  "merc": "cm",
+  "gen": "v1-1k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/cm-mxnd259k",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: The cyan divider is a single vertical line, but a rounded light-blue sky panel frames the splash figure and a dashed brown border runs along the top and left edges.",
+   "Image check (splash): not faces square: Each face portrait is roughly 335 pixels wide by about 230 pixels tall, so it is wider than it is tall."
+  ],
+  "secs": 24.369
+ },
+ {
+  "merc": "cm",
+  "gen": "v2med-1k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/cm-mxnd2o39",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not faces whole: The ear tips of the top face reach the image's top edge, so the head and hair are not fully clear of the edge."
+  ],
+  "secs": 110.99
+ },
+ {
+  "merc": "cm",
+  "gen": "v2med-2k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/cm-mxnd51qy",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: The divider between the splash art and the faces column is a thin dark grey line rather than cyan, and the background is magenta, not grey.",
+   "Image check (splash): not faces whole: The ear tips of the top face reach the top edge of the image."
+  ],
+  "secs": 104.422
+ },
+ {
+  "merc": "dw",
+  "gen": "v1-1k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/dw-mxnd7ace",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: There is one cyan vertical line, but the splash art sits in a pink rounded frame and each face sits in a black-outlined box, which breaks the no-border, no-box rule.",
+   "Image check (splash): not faces square: Each face portrait is about 310 pixels wide by 220 pixels tall, so it is landscape rather than square.",
+   "Image check (splash): not faces whole: The horns on the face portraits reach up to the top edge of their frames, so the head is not fully clear of the edges.",
+   "Image check (splash): not splash clear of edges: The tip of the raised sword extends to the top edge of the image."
+  ],
+  "secs": 22.815
+ },
+ {
+  "merc": "dw",
+  "gen": "v2med-1k",
+  "part": "splash",
+  "error": "Error: The splash and faces could not be drawn (OpenAI: timed out after 180 s)"
+ },
+ {
+  "merc": "dw",
+  "gen": "v2med-2k",
+  "part": "splash",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/dw-mxndbmwy",
+  "flags": [
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked"
+  ],
+  "secs": 121.727
+ }
+]

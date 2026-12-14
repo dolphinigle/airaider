@@ -1,0 +1,58 @@
+[
+ {
+  "merc": "ww",
+  "gen": "v1-1k",
+  "part": "sheet",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/ww-mxndggk5",
+  "flags": [
+   "Some frames touch their edge: leisure, rest-b, serious, hurt, celebrate, work, work-b, walk, windup",
+   "The sheet has 0 row lines, 2 expected (a stray line or a missing one)",
+   "Image check (sheet): not separators only: No cyan lines appear anywhere on the sheet; the cells sit on plain grey with no separators.",
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: There are two vertical cyan lines, one near x=620 and another near the right edge around x=985, not one.",
+   "Image check (splash): not faces square: Each face portrait is roughly 305 pixels wide by 220 pixels tall, so it is wider than it is tall."
+  ],
+  "secs": 44.966
+ },
+ {
+  "merc": "ww",
+  "gen": "v2med-1k",
+  "part": "sheet",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/ww-mxndhfj4",
+  "flags": [
+   "Some frames touch their edge: idle, leisure, rest-b, serious, hurt, celebrate, work, work-b, walk, walk-b, windup, attack",
+   "Image check (sheet): not feet on the ground: Feet sit consistently about 10 to 20 pixels above each cell's bottom edge rather than on it."
+  ],
+  "secs": 109.777
+ },
+ {
+  "merc": "cm",
+  "gen": "v1-1k",
+  "part": "sheet",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/cm-mxndjs90",
+  "flags": [
+   "Some frames touch their edge: idle, idle-b, serious, hurt, celebrate, work, work-b, walk, walk-b, attack",
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not one cyan line only: The cyan divider is a single vertical line, but a rounded light-blue sky panel frames the splash figure and a dashed brown border runs along the top and left edges.",
+   "Image check (splash): not faces square: Each face portrait is roughly 335 pixels wide by about 230 pixels tall, so it is wider than it is tall."
+  ],
+  "secs": 40.68
+ },
+ {
+  "merc": "cm",
+  "gen": "v2med-1k",
+  "part": "sheet",
+  "run": "/home/irvan/airaider/4/experiments/E-0528-grok-on-the-api-grok-imagine-pictures-magenta-transparency-s/pics/raw/runs/cm-mxndknnd",
+  "flags": [
+   "Some frames touch their edge: idle, idle-b, leisure, rest, serious, work, walk, attack",
+   "Standing frames differ in size from the idle: celebrate 89.6%, work-b 84.4%, walk-b 89.0%",
+   "Image check (sheet): not feet on the ground: Most figures' feet sit roughly 15 to 30 pixels above their cell's bottom cyan line rather than on it.",
+   "The splash touches its edge or the line",
+   "Some faces touch an edge: neutral, happy, serious, shocked",
+   "Image check (splash): not faces whole: The ear tips of the top face reach the image's top edge, so the head and hair are not fully clear of the edge."
+  ],
+  "secs": 107.052
+ }
+]
