@@ -57,6 +57,10 @@ describe('the faction-or-not roll (D-1103 points 402, 405, 407)', () => {
     const over = withFavour({ empire: 1000, woods: 1000 });
     expect(r3(dealOdds(over, 'quest'))).toBe(0.167); // capped
   });
+  it('point 1555: the quest share spreads over the week\'s own cards: about two thirds of a faction quest a week on 3, 4 or 5', () => {
+    const cap = withFavour({ empire: 1000 });
+    for (const n of [3, 4, 5]) expect(r3(n * dealOdds(cap, 'quest', n))).toBe(0.667);
+  });
   it('at a fixed seed: 1200 card rolls with one faction at 1000 and seven at 10 give it about 4 / 11 of the deals', () => {
     const s = withFavour({ empire: 1000, jarldom: 10, kingdom: 10, isles: 10, tribes: 10, bazaar: 10, woods: 10, throne: 10 });
     const t = tallyRolls(s, 'quest', 1200, 4);
@@ -216,7 +220,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
     const ordinary = ENEMY_TYPES.filter(t => !t.faction).length, share = (ENEMY_TYPES.length - ordinary) * P.quest.factionFoeWeight;
     expect(P.quest.factionFoeWeight).toBe(0.1);
     expect(share / (ordinary + share)).toBeCloseTo(0.032, 3); // nine at a tenth each: about a third of one ordinary type's share, 3% of the cards
-    expect([rest.length, rest.filter(q => ENEMY_TYPE[q.foeType]!.faction).length]).toEqual([145, 3]); // golden on these seeds (3% of 145: about 4.6)
+    expect([rest.length, rest.filter(q => ENEMY_TYPE[q.foeType]!.faction).length]).toEqual([136, 3]); // golden on these seeds (3% of 136: about 4.4; point 1555 moved it from 145)
   });
   it('a faction pull: its own table with the Favour row at Common, the budget left at 5 gold a point', () => {
     const s = withFavour({ woods: 40 }), kinds: Record<string, number> = {};

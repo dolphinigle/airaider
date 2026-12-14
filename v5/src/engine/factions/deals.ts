@@ -24,10 +24,12 @@ export const dealingFactions = (s: GameState): FactionDef[] => FACTIONS.filter(f
 /**
  * D-1103 points 402, 407: the odds a quest card (or a Contracts Office offer) is a faction one, outside relation events: at the cap about
  * one faction deal a week, quests to requests 2 : 1 over the page's 4 cards and 3 offers; below the cap x (the weights' sum) / cap.
+ * Point 1555: a quest card's odds spread the week's quest share over the week's own cards (`n`: 3 to 5 by the War Room and the mix; was
+ * always the page's 4, so a 3-card board dealt a quarter fewer); with no `n`, the page's 4 (the Embassy card's figure).
  */
-export function dealOdds(s: GameState, slot: 'quest' | 'offer'): number {
+export function dealOdds(s: GameState, slot: 'quest' | 'offer', n?: number): number {
   const D = P.factionDeals, sum = dealingFactions(s).reduce((a, f) => a + dealWeight(s, f.id), 0);
-  const per = slot === 'quest' ? (D.perWeek * D.questShare) / D.cards : (D.perWeek * (1 - D.questShare)) / D.offers;
+  const per = slot === 'quest' ? (D.perWeek * D.questShare) / Math.max(1, n ?? D.cards) : (D.perWeek * (1 - D.questShare)) / D.offers;
   return per * Math.min(1, sum / D.cap);
 }
 /**
@@ -53,7 +55,7 @@ export interface DealPick { faction: FactionDef; event?: RelationEvent }
  * none of whose kinds it can deal adds nothing). No draw at all when nothing can be dealt, so a game with no faction past 10 plays as before.
  */
 export function rollDeal(s: GameState, slot: 'quest' | 'offer', n: number, kinds: readonly string[] = []): DealPick | null {
-  const open = dealingFactions(s), base = dealOdds(s, slot), per = Math.min(1, P.factionDeals.relation.deals / Math.max(1, n));
+  const open = dealingFactions(s), base = dealOdds(s, slot, slot === 'quest' ? n : undefined), per = Math.min(1, P.factionDeals.relation.deals / Math.max(1, n));
   const evs = runningRelations(s).flatMap(e => {
     const at = relationSlot(e), sides = eventSides(s, e);
     return at.slot === slot && (!at.kinds || at.kinds.some(k => kinds.includes(k))) && sides.length ? [{ e, sides }] : [];
