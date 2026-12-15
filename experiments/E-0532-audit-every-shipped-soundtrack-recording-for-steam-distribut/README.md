@@ -2,11 +2,11 @@
 id: E-0532
 title: Audit every shipped soundtrack recording for Steam distribution permissions
 date: 2026-12-15
-status: running
+status: done
 type: research
 question: Does every shipped recording have evidence of permission for paid Steam distribution, mastering and the public asset repository?
-verdict: Paid game use is supported for all 789 recordings; 391 PeriTune recordings predate the custom terms. Reconcile four CC0 labels and add public asset attribution before calling distribution complete.
-decisions: []
+verdict: All 789 recordings support paid Steam-game use; all 391 PeriTune recordings retain older CC BY grants. Corrected four CC0 labels and public asset credits; final release packaging remains to check.
+decisions: [D-1103]
 commit: da868f7b6
 ---
 
@@ -14,7 +14,7 @@ commit: da868f7b6
 
 The designer, verbatim: "can you double check (in the background agent) that all the songs we use have correct perms for steam? in particular peritune." E-0489 held newer PeriTune works because open audio distribution conflicts with newer custom terms. E-0531 showed why musical fit cannot stand in for distribution permission. This checks actual recordings, source grants, versions and notices, without changing game or media.
 
-The evidence audit is complete; status remains running until the coordinator integrates its findings and attribution corrections.
+The evidence audit and attribution corrections are complete (D-1103 point 1585). The source snapshot below is retained as audited; the remediation section records subsequent changes.
 
 ## Setup
 
@@ -64,13 +64,19 @@ Other source groups:
 
 ## Corrections and remaining release conditions
 
-1. **Four stale license labels.** These track and album pages now explicitly offer CC0, whereas the catalog says CC BY 4.0: `hold-bartmann-blessed-return`, `hold-bartmann-running-through-the-fields`, `hold-bartmann-back-on-the-wagon`, `hold-bartmann-heart-of-the-old-country`. The more permissive grant supports commercial game use; reconcile metadata and regenerate credits, rather than remove the music or buy a license. [Album](https://freemusicarchive.org/music/John_Bartmann/western-skies/).
-2. **Public asset attribution.** The assets repository contains the 789 masters but only a generic root README; it has no local music credit/license manifest. Add the matching per-recording notices beside the media and link them clearly from that README. Code-repo credits do not make a detached media checkout self-describing. This affects attribution handling, not whether a paid game license exists.
+1. **Four stale license labels, corrected below.** These track and album pages now explicitly offer CC0, whereas the catalog says CC BY 4.0: `hold-bartmann-blessed-return`, `hold-bartmann-running-through-the-fields`, `hold-bartmann-back-on-the-wagon`, `hold-bartmann-heart-of-the-old-country`. The more permissive grant supports commercial game use; reconcile metadata and regenerate credits, rather than remove the music or buy a license. [Album](https://freemusicarchive.org/music/John_Bartmann/western-skies/).
+2. **Public asset attribution, corrected below.** The assets repository contains the 789 masters but only a generic root README; it has no local music credit/license manifest. Add the matching per-recording notices beside the media and link them clearly from that README. Code-repo credits do not make a detached media checkout self-describing. This affects attribution handling, not whether a paid game license exists.
 3. **Publisher wording versus the CC grant.** Audionautix, Scott Buckley and Silverman Sound grant CC BY 4.0 but also use prose discouraging isolated music redistribution. Their 86 selected tracks explicitly support paid-game BGM; do not call public standalone music mirroring separately resolved merely because game use is free. Preserve each exact CC grant and distinguish game media distribution from a standalone listening service. No publisher has been contacted and no exception assumed. [Audionautix](https://audionautix.com/), [Scott Buckley](https://www.scottbuckley.com.au/library/using-this-music/), [Silverman Sound](https://www.silvermansound.com/licenses).
 4. **Steam release conditions.** Ship the correct credit/license/change notices and make the credits accessible. Preserve recipients' third-party CC rights in the final EULA and avoid DRM that restricts those audio rights. A paid sale itself is permitted; the actual release package remains to be checked when it exists. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
 
 Matthew Pablo's current services page discusses commissioned/commercial licensing, while all eight selected older OGA asset pages themselves still explicitly offer CC BY 3.0. We retain those exact asset-specific grants and the requested composer/site credit; a redesigned general services page is not evidence that an older CC grant vanished. The same principle distinguishes PeriTune's newer catalog from its older CC works.
 
+## Remediation (2026-12-16)
+
+Changed the four Bartmann catalog licenses to CC0 1.0 and regenerated the production credits. Updated the four corresponding Ogg license tags by stream copy, with identical decoded float PCM SHA-256 values before/after for each recording. Added the same 789-recording CREDITS.txt beside the music in the assets repository and linked it from that repository’s root README. Original source hashes, audio samples, track choices, seasonal assignments and quest routes are unchanged. remediation.json preserves the verification receipts.
+
+Validation: catalog validation, only the four expected license-field differences, generated credit equality across both repositories, four embedded license tags and four exact decoded PCM matches. The full 789-master loudness scan and game suites were not repeated for license metadata and document changes. The initial local tag probe could not run because ffprobe is absent; the successful check uses ffmpeg’s metadata output and decoder.
+
 ## Verdict
 
-**The shipped PeriTune selection has the right free commercial license basis.** All 789 recordings have source evidence supporting paid Steam-game use. Correct four stale labels and public asset notices, retain the publisher-wording caveat, and check the eventual release's credits/EULA/DRM before declaring the complete distribution cleared. No recording or master was changed by this audit.
+**The shipped PeriTune selection has the right free commercial license basis.** All 789 recordings have source evidence supporting paid Steam-game use. Four stale labels and public asset notices are corrected. Retain the publisher-wording caveat and check the eventual release’s credits/EULA/DRM before declaring the complete distribution cleared. No musical content or selection changed; only four embedded license tags changed in the masters.

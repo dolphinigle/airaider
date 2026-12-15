@@ -1,0 +1,33 @@
+{
+  "catalog_changes": [
+    {
+      "id": "hold-bartmann-blessed-return",
+      "decoded_pcm_sha256": "82a53df70e55f1b319abe16b332e12d07df57c6ad4145b9493945951e7294b1f",
+      "pcm_unchanged": true,
+      "new_license": "CC0 1.0"
+    },
+    {
+      "id": "hold-bartmann-running-through-the-fields",
+      "decoded_pcm_sha256": "82f59e81744d8586c49c7c842d760dce9c2fa9778ed886694716fdb025a77abe",
+      "pcm_unchanged": true,
+      "new_license": "CC0 1.0"
+    },
+    {
+      "id": "hold-bartmann-back-on-the-wagon",
+      "decoded_pcm_sha256": "fafb3167b60d228a9c43cdf7e9378c132c2ae0f70bfddff6cad879000965ad77",
+      "pcm_unchanged": true,
+      "new_license": "CC0 1.0"
+    },
+    {
+      "id": "hold-bartmann-heart-of-the-old-country",
+      "decoded_pcm_sha256": "9f8f19f81056ce769afc94f2ce7d39336c184f3308365c835e83deeed0a9f9a3",
+      "pcm_unchanged": true,
+      "new_license": "CC0 1.0"
+    }
+  ],
+  "asset_credits_sha256": "ce03d6bd3f948560dc70abda23756c1ae263d64025e3e865e94b173cd8862370",
+  "credit_recordings": 789,
+  "audio_remastered": false,
+  "verification": "Catalog validation, exact generated credits, four Ogg license tags and decoded PCM hashes; full audio/loudness suite not rerun for metadata-only changes.",
+  "assets_commit": "d1f6587ac"
+}

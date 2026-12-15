@@ -35,7 +35,7 @@ The existing private Page was corrected in place, read back against the complete
 
 ## Verdict
 
-The licensing correction is published. Audition the two MusMus folk pieces first, with PeriTune as the benchmark, then the two YouFulca samples. Selection remains proposed and no replacements are installed. The separate requested background audit of all shipped recordings is pending; this proposal is not that audit.
+The licensing correction is published. Audition the two MusMus folk pieces first, with PeriTune as the benchmark, then the two YouFulca samples. Selection remains proposed and no replacements are installed. The separate requested background audit is E-0532: all 789 shipped recordings have paid-game source grants, with the recorded attribution corrections and release conditions. This listening proposal is not that audit.
 
 ## Archived initial recommendation
 
