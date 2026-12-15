@@ -198,7 +198,7 @@ describe('the board and the office (D-1103 points 397-402)', () => {
         hook: `To the honoured captain, greetings. Her Radiance wonders, humbly, whether you might look into the plants near ${questPlace(s, f[0]!)}.` },
       { d: 'easy', f: 'isles', favour: { isles: 0.4 }, foot: 'Brought by Atmojo, trade captain of Southern Isles', weird: null,
         hook: `Ahoy, friend! There be ensorcelled thralls at ${questPlace(s, f[1]!)}, and the Prince wants ’em gone. What say ye?` },
-      { d: 'easy', f: 'horde', favour: { horde: 1.3 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: { kind: 'skill', skill: 'Intimidation' },
+      { d: 'easy', f: 'horde', favour: { horde: 0.4 }, foot: 'Brought by Gulvluz, slave trader of Orc Horde', weird: null, // D-1103 point 1588: weird mods at 30%, this card none
         hook: `Oi! Warchief got a job. Mermen at ${questPlace(s, f[2]!)}. Go smash ’em.` },
     ]); // Lv 1 easy cards: tiny budgets, so tenths of a point (10%; 30% with a weird mod)
   });
@@ -307,7 +307,7 @@ describe('D-1103 point 1122: a quest whose weird mod needs a skill leans its che
         for (const n of q.nodes) if (n.kind === 'check') { all++; if (n.skill === need) hit++; }
       }
     }
-    expect(all).toBeGreaterThan(40);
+    expect(all).toBeGreaterThan(25); // D-1103 point 1588: weird mods at 30% (was half), so fewer such checks
     expect(hit / all).toBeGreaterThan(0.65);
     expect(hit / all).toBeLessThan(0.9);
   });

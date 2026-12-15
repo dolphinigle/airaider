@@ -122,9 +122,10 @@ export const weirdNeeds = (w: WeirdMod): string => `needs: ${w.kind === 'skill' 
 /** The rule in words, both UIs. */
 export function weirdText(w: WeirdMod): string {
   const D = P.factionDeals, pc = Math.round((1 - D.weirdSquad) * 100), x = w.kind === 'skill' ? D.weirdAnswerSkill : D.weirdAnswer, net = Math.round(D.weirdSquad * x * 100) / 100;
+  const pay = Math.round((D.weirdPay - 1) * 100), paid = pay ? `; pays +${pay}% reward` : ''; // D-1103 point 1588
   return w.kind === 'skill'
-    ? `the squad deals ${pc}% less damage; a merc whose ability is built on ${w.skill} hits x${x} (x${net} in all)`
-    : `the squad deals ${pc}% less damage; ${raceLabel(w.race)} mercs hit x${x} (x${net} in all) with their own skill`;
+    ? `the squad deals ${pc}% less damage; a merc whose ability is built on ${w.skill} hits x${x} (x${net} in all)${paid}`
+    : `the squad deals ${pc}% less damage; ${raceLabel(w.race)} mercs hit x${x} (x${net} in all) with their own skill${paid}`;
 }
 
 // ------------------------------------------------------------ the free favour (points 402, 489)
@@ -193,7 +194,7 @@ export function factionHook(f: FactionDef, foes: string, place: string): string 
 }
 
 /**
- * Stamp a deal's faction: the envoy (hashed; the AI renames it), a quest's weird mod at P.factionDeals.weirdChance (point 402: half),
+ * Stamp a deal's faction: the envoy (hashed; the AI renames it), a quest's weird mod at P.factionDeals.weirdChance (point 402: half; point 1588: 30%),
  * and the free favour on `gold` (a quest's budget, a request's surplus). `quest`: false for a request (10%, no weird mod).
  */
 export function stampDeal(s: GameState, d: DealPick, key: string, gold: number, quest: boolean): DealFaction {

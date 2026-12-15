@@ -4,6 +4,7 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+- **Weird mods on 30% of faction quests, paying +20% (D-1103 point 1588, 2026-12-16).** `P.factionDeals.weirdChance` 0.3 (was 0.5) and `weirdPay` 1.2 (the quest's gold and loot, rewardBudget). R107's quest favour averages 0.7 x 10% + 0.3 x 30% = 16% of the budget (the paper's 20% assumed half), and R113/R114's debtor card carries the mod 30% of the time; re-derive what reads those shares.
 - **`node tools/balance-table.mjs --check` crashes before any rule runs (seen 2026-12-15, D-1103 point 1577).** `tools/balance/opening.mjs:102` reads `H.gold.length` with `H.gold` undefined (in `simulate1`, called from derive.mjs:1346); it fails the same on main without that day's edits. Fix it before the next balance pass: R126 (the free lane's derived units) is written but could not be run.
 - **The Inn and the Captive Market (D-1103 point 1499):** one ticket a week, the best of N rolls (P.roster.ticketOne), unlimited workers. The paper's ticketIrPerWp (INN_IR_TOP) and R63's recruit and captive counts are stale: re-derive the recruit and captive inflow per week from one ticket at its best-of-N star.
 

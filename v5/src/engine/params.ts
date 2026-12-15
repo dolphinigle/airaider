@@ -1324,9 +1324,12 @@ innRows: [
     // D-1103 point 405 (Claude's reading of "each jump in maintenance": the value steps): weight 1 from favour 10, +1 at each of these, 4 at the top
     weightSteps: [40, 160, 640] as number[],
     lean: 5,                 // D-1103 point 429: every roll a faction deal makes (a check's skill, a loan's skill, a Supply's good, the weird mod's answer) weighs its favoured rows x5
-    // D-1103 points 402-404, 407: half of all faction quests carry a weird mod, on any difficulty, on top of every other mod: the squad deals
+    // D-1103 points 402-404, 407: a share of faction quests (weirdChance; half until point 1588) carry a weird mod, on any difficulty, on top of every other mod: the squad deals
     // x0.6 (40% less) and a merc with its answer X hits x4 on top (x2.4 net); X one of the 17 non-battle skills or a race (26 versions)
-    weirdChance: 0.5,
+    // D-1103 point 1588 (the designer: "the "need skill X" quests should be a rarer, i think now is like 50% chance right? make it 30%, and
+    // increase the reward by 20%."): 30% of faction quests (was half); its reward x weirdPay (the quest's gold and loot, rewardBudget)
+    weirdChance: 0.3,
+    weirdPay: 1.2,
     weirdCheckLean: 0.75,    // D-1103 point 1122 (the designer: "quests with the specific skill mod (eg need animal handling) will lean its skill checks twoards that skill (eg 75% chance)"): each check of a quest whose weird mod needs a skill asks that skill with this chance
     weirdSquad: 0.6,
     weirdAnswer: 4,          // a race mod's answer (its own people)

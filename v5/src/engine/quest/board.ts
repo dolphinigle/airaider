@@ -499,7 +499,7 @@ function makeQuest(s: GameState, difficulty: Difficulty, size: 1 | 2 | 3, baseLe
     title: '', hook: '', foeNames: [], bossName: '', targeted: false,
   };
   if (difficulty === 'nightmare') quest.elite = pick(r, ELITE_MODS); // D-0981, D-0982: one elite mod, the nightmare's only
-  if (dealt) quest.faction = stampDeal(s, dealt, id, budget, true); // D-1124: the faction, its envoy, a weird mod half the time, the free favour
+  if (dealt) quest.faction = stampDeal(s, dealt, id, budget, true); // D-1124: the faction, its envoy, a weird mod at P.factionDeals.weirdChance (point 1588: 30%), the free favour
   Object.assign(quest, questText(s, quest), questFoes(s, quest));
   const fac = factionOf(quest.faction);
   if (fac) quest.hook = factionHook(fac, quest.foeType, questPlace(s, quest)); // D-1124: the envoy's words (the template fallback; the AI writes its own)
@@ -685,8 +685,9 @@ export function lockedPlaces(s: GameState): LockedPlace[] {
   return out;
 }
 
-/** The reward's budget as paid (fillRewards): the card's budget × a danger's rewards +N% (D-1126) × the quest's one roll (R96, D-1103 point 628). */
-export const rewardBudget = (q: Quest): number => Math.round(q.budget * (q.rewardMult ?? 1) * (q.foeRoll ?? 1));
+/** The reward's budget as paid (fillRewards): the card's budget × a danger's rewards +N% (D-1126) × the quest's one roll (R96, D-1103 point 628)
+ *  × a faction quest's weird mod pay (D-1103 point 1588: P.factionDeals.weirdPay). */
+export const rewardBudget = (q: Quest): number => Math.round(q.budget * (q.rewardMult ?? 1) * (q.foeRoll ?? 1) * (q.faction?.weird ? P.factionDeals.weirdPay : 1));
 /** A quest's loot pieces in line order: the reward check's prize first, then the treasure's (both UIs' drop chips, the card call's lines). */
 export const questDrops = (q: Quest): Drop[] =>
   q.nodes.flatMap(n => (n.kind === 'check' ? (n.prize?.kind === 'drop' ? [n.prize.drop] : []) : n.kind === 'treasure' ? n.drops : []));
