@@ -1986,6 +1986,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-ranged-2"
   },
+  "catkin-woman/thrall-ranged-3": {
+    "base": "img/units/shared/catkin-woman/thrall-ranged-3",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 157.0,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-woman/thrall-ranged-3"
+  },
   "catkin-woman/thrall-survival-2": {
     "base": "img/units/shared/catkin-woman/thrall-survival-2",
     "canvas": "v3",
@@ -3976,6 +3984,14 @@
     "drawnCm": 159.03307888040712,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-negotiation-2"
+  },
+  "dragonkin-woman/thrall-negotiation-3": {
+    "base": "img/units/shared/dragonkin-woman/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 157.81308511207405,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-negotiation-3"
   },
   "dragonkin-woman/thrall-ranged-2": {
     "base": "img/units/shared/dragonkin-woman/thrall-ranged-2",
@@ -6353,6 +6369,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-ranged-2"
   },
+  "easterner-woman/thrall-ranged-3": {
+    "base": "img/units/shared/easterner-woman/thrall-ranged-3",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 167.0,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-woman/thrall-ranged-3"
+  },
   "easterner-woman/thrall-spirit-2": {
     "base": "img/units/shared/easterner-woman/thrall-spirit-2",
     "canvas": "v3",
@@ -8600,6 +8624,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-negotiation-2"
   },
+  "elf-woman/thrall-negotiation-3": {
+    "base": "img/units/shared/elf-woman/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 168.99633363886343,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-negotiation-3"
+  },
   "elf-woman/thrall-ranged-2": {
     "base": "img/units/shared/elf-woman/thrall-ranged-2",
     "canvas": "v3",
@@ -9720,6 +9752,22 @@
     "drawnCm": 183.40348767288035,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-negotiation-2"
+  },
+  "northerner-man/thrall-negotiation-3": {
+    "base": "img/units/shared/northerner-man/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 165.3707786932807,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-negotiation-3"
+  },
+  "northerner-man/thrall-ranged-3": {
+    "base": "img/units/shared/northerner-man/thrall-ranged-3",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 170.05805430129595,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-ranged-3"
   },
   "northerner-man/thrall-roguery-2": {
     "base": "img/units/shared/northerner-man/thrall-roguery-2",
@@ -12921,6 +12969,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-negotiation-2"
   },
+  "orc-woman/thrall-negotiation-3": {
+    "base": "img/units/shared/orc-woman/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 167.56756756756755,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-negotiation-3"
+  },
   "orc-woman/thrall-roguery-2": {
     "base": "img/units/shared/orc-woman/thrall-roguery-2",
     "canvas": "v3",
@@ -14078,6 +14134,14 @@
     "drawnCm": 174.91691446562885,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-melee-3"
+  },
+  "southerner-man/thrall-mining-3": {
+    "base": "img/units/shared/southerner-man/thrall-mining-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 176.21908943841,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-man/thrall-mining-3"
   },
   "southerner-man/thrall-negotiation-2": {
     "base": "img/units/shared/southerner-man/thrall-negotiation-2",
@@ -15243,6 +15307,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-woman/thrall-melee-3"
   },
+  "southerner-woman/thrall-mining-3": {
+    "base": "img/units/shared/southerner-woman/thrall-mining-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 155.4243083618278,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-mining-3"
+  },
   "southerner-woman/thrall-nature-2": {
     "base": "img/units/shared/southerner-woman/thrall-nature-2",
     "canvas": "v3",
@@ -16380,6 +16452,14 @@
     "drawnCm": 164.13011041480155,
     "portraitReview": "pending",
     "source": "E-0506:westerner-man/thrall-nature-2"
+  },
+  "westerner-man/thrall-nature-3": {
+    "base": "img/units/shared/westerner-man/thrall-nature-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 169.07709915721568,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-man/thrall-nature-3"
   },
   "westerner-man/thrall-nature-6": {
     "base": "img/units/shared/westerner-man/thrall-nature-6",
@@ -17534,6 +17614,14 @@
     "portraitReview": "pending",
     "source": "E-0506:westerner-woman/thrall-nature-2"
   },
+  "westerner-woman/thrall-negotiation-3": {
+    "base": "img/units/shared/westerner-woman/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.99668837620047,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-woman/thrall-negotiation-3"
+  },
   "westerner-woman/thrall-ranged-2": {
     "base": "img/units/shared/westerner-woman/thrall-ranged-2",
     "canvas": "v3",
@@ -18668,6 +18756,14 @@
     "drawnCm": 165.66528612261567,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-man/thrall-melee-2"
+  },
+  "wolfkin-man/thrall-mining-3": {
+    "base": "img/units/shared/wolfkin-man/thrall-mining-3",
+    "canvas": "v3",
+    "cm": 195,
+    "drawnCm": 175.15179822512846,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-man/thrall-mining-3"
   },
   "wolfkin-man/thrall-nature-2": {
     "base": "img/units/shared/wolfkin-man/thrall-nature-2",
