@@ -3697,6 +3697,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-ranged-2"
   },
+  "dragonkin-woman/thrall-roguery-2": {
+    "base": "img/units/shared/dragonkin-woman/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 165.94589158201748,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-roguery-2"
+  },
   "dragonkin-woman/throwing-3": {
     "base": "img/units/shared/dragonkin-woman/throwing-3",
     "canvas": "v3",
@@ -6856,6 +6864,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-nature-2"
   },
+  "elf-man/thrall-roguery-2": {
+    "base": "img/units/shared/elf-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 184.9979180298614,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-man/thrall-roguery-2"
+  },
   "elf-man/throwing-3": {
     "base": "img/units/shared/elf-man/throwing-3",
     "canvas": "v3",
@@ -7945,6 +7961,22 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-ranged-2"
   },
+  "elf-woman/thrall-roguery-2": {
+    "base": "img/units/shared/elf-woman/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 161.32501613250162,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-roguery-2"
+  },
+  "elf-woman/thrall-smithing-2": {
+    "base": "img/units/shared/elf-woman/thrall-smithing-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 176.9962859795729,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-smithing-2"
+  },
   "elf-woman/throwing-5": {
     "base": "img/units/shared/elf-woman/throwing-5",
     "canvas": "v3",
@@ -8921,6 +8953,14 @@
     "drawnCm": 183.40348767288035,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-negotiation-2"
+  },
+  "northerner-man/thrall-roguery-2": {
+    "base": "img/units/shared/northerner-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 160.62823487417452,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-roguery-2"
   },
   "northerner-man/throwing-3": {
     "base": "img/units/shared/northerner-man/throwing-3",
@@ -10870,6 +10910,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-ranged-2"
   },
+  "orc-man/thrall-roguery-2": {
+    "base": "img/units/shared/orc-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 182.9537568607659,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-man/thrall-roguery-2"
+  },
   "orc-man/throwing-5": {
     "base": "img/units/shared/orc-man/throwing-5",
     "canvas": "v3",
@@ -11849,6 +11897,14 @@
     "drawnCm": 157.1219591482906,
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-negotiation-2"
+  },
+  "orc-woman/thrall-roguery-2": {
+    "base": "img/units/shared/orc-woman/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 156.26775769973858,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-roguery-2"
   },
   "orc-woman/throwing-5": {
     "base": "img/units/shared/orc-woman/throwing-5",
@@ -12903,6 +12959,14 @@
     "drawnCm": 181.0,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-ranged-2"
+  },
+  "southerner-man/thrall-roguery-2": {
+    "base": "img/units/shared/southerner-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 183.10392726354334,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-man/thrall-roguery-2"
   },
   "southerner-man/thrall-smithing-4": {
     "base": "img/units/shared/southerner-man/thrall-smithing-4",
@@ -13972,6 +14036,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-woman/thrall-ranged-2"
   },
+  "southerner-woman/thrall-roguery-2": {
+    "base": "img/units/shared/southerner-woman/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 162.93721485987402,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-roguery-2"
+  },
   "southerner-woman/throwing-5": {
     "base": "img/units/shared/southerner-woman/throwing-5",
     "canvas": "v3",
@@ -15020,6 +15092,14 @@
     "drawnCm": 153.171552138395,
     "portraitReview": "pending",
     "source": "E-0506:westerner-man/thrall-ranged-2"
+  },
+  "westerner-man/thrall-roguery-2": {
+    "base": "img/units/shared/westerner-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 177.20213931310008,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-man/thrall-roguery-2"
   },
   "westerner-man/throwing-6": {
     "base": "img/units/shared/westerner-man/throwing-6",
@@ -16078,6 +16158,14 @@
     "drawnCm": 165.68178052686807,
     "portraitReview": "pending",
     "source": "E-0506:westerner-woman/thrall-ranged-2"
+  },
+  "westerner-woman/thrall-roguery-2": {
+    "base": "img/units/shared/westerner-woman/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 167.43874532566835,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-woman/thrall-roguery-2"
   },
   "westerner-woman/throwing-3": {
     "base": "img/units/shared/westerner-woman/throwing-3",
@@ -17141,6 +17229,14 @@
     "drawnCm": 173.01038062283737,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-man/thrall-negotiation-2"
+  },
+  "wolfkin-man/thrall-roguery-2": {
+    "base": "img/units/shared/wolfkin-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 164.4286105782406,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-man/thrall-roguery-2"
   },
   "wolfkin-man/throwing-3": {
     "base": "img/units/shared/wolfkin-man/throwing-3",
