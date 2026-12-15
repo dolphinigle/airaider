@@ -41,3 +41,5 @@ The designer on round 1's six pilots (artifact, https://claude.ai/artifact/Ae5oK
 ## Round 3 (2026-12-16): all 25 events, mid-attack
 
 "yup those are a lot better. then left ones in particular are better. ok ill trust u go ahead" (D-1103 point 1601). `raids3.py` holds the 25 events and their 100 takes (title, news line, scene); `build3.py` checks them (15-35 words a line, 50-95 a scene, adults only, no fort in a scene, no title twice) and writes the engine's data and `prompts3/`; `draw3.sh` draws them two at a time on the subscription and converts each to `~/airaider/assets/v5/public/img/events/RA-*.webp` (log `raw-3/draw-3.log`; run it again to resume). Ten takes are round 2's pictures. Round 1's `raids.py`, `build.py`, `prompts/` and round 2's `prompts-r2/` are history.
+
+**Done 2026-12-16 03:38:** 100 of 100 drawn and in the game, none failed or refused; not looked at one by one (the designer's rule for event pictures), pushed to the assets repo.
