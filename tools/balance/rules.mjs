@@ -352,6 +352,11 @@ export function checkRules(D, C, ops) {
     F.workers.forEach((n, i) => { if (C.P.factions.value.some(v => v.step === F.ladder[i]) && (n < 1 - 1e-6 || n > 1.1 + 0.01)) bad('R106', `step ${F.ladder[i]}: its decay takes ${r2(n)} Embassy workers at its row (1 to 1.1)`, 'factions.decay'); });
     if (!eqJ(dec, F.curve)) bad('R106', `params.ts's factions.decayCurve ${JSON.stringify(dec)} is not the derivation's ${JSON.stringify(F.curve)}`, 'balance-apply (factions.decayCurve)');
     C.P.factions.free.forEach((r, i) => { if (!near(r.share, Math.round(F.free[i].upkeep * 1000) / 1000, 1e-6)) bad('R106', `the free step ${r.step}'s share ${r.share} is not its ${F.free0} worker at Lv ${r.level}, ${r2(F.free[i].upkeep)} (D-1103 point 1239)`, 'P.factions.free'); });
+  // R126 (D-1103 point 1577, the designer: "ok do record this should be derived"): a faction's free unit rolls the Inn's best of n, n DERIVED
+  // as the Inn's (work / a Lv 1 merc's WP) from the step's favour in WP x freeBonus (the engine's factions/index.ts freeRolls); no written n or star
+  { const fr = C.P.factions;
+    if (fr.free.some(r => 'rolls' in r || 'star' in r)) bad('R126', 'a free step carries a written rolls or star: its n is derived (factions/index.ts freeRolls)', 'P.factions.free');
+    if (fr.freeBonus !== 1.2) bad('R126', `the free lane's bonus is ${fr.freeBonus}, not the designer's 1.2`, 'P.factions.freeBonus'); }
   // R107 (D-1103 point 402): quest favour is free, outside the budget: 10% of a quest's budget, 30% with a weird mod, a request 10% of its S;
   // one faction's share of the faction deals at the cap pays at least the free lane's 0.1 worker at Lv 11 / 16 / 21 (point 382's "the extra 0.1")
     const B = C.P.factionDeals.bonus; if (B.quest !== 0.1 || B.weird !== 0.3 || B.request !== 0.1) bad('R107', 'quest favour is not the designer\'s 10% / 30% / 10%', 'P.factionDeals.bonus');

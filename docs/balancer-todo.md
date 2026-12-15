@@ -4,6 +4,7 @@ Open designer feedback from the current v5 playtest. Keep this list curated as m
 
 ## Open
 
+- **`node tools/balance-table.mjs --check` crashes before any rule runs (seen 2026-12-15, D-1103 point 1577).** `tools/balance/opening.mjs:102` reads `H.gold.length` with `H.gold` undefined (in `simulate1`, called from derive.mjs:1346); it fails the same on main without that day's edits. Fix it before the next balance pass: R126 (the free lane's derived units) is written but could not be run.
 - **The Inn and the Captive Market (D-1103 point 1499):** one ticket a week, the best of N rolls (P.roster.ticketOne), unlimited workers. The paper's ticketIrPerWp (INN_IR_TOP) and R63's recruit and captive counts are stale: re-derive the recruit and captive inflow per week from one ticket at its best-of-N star.
 
 - **The Market's new markup and its winter shut (D-1103 point 1497):** GOODS_MARKUP is 2 / 3 / 4 / 5 (the designer's), so `--check`'s R47 now says the T1 walkthrough ends at −385 gold and T2 waits on gold at Lv 11. Re-derive the walkthrough's stall buys at the new markup, and read them by season: nothing sells in the halt weeks without the T4 Winter Stall (×2), so the autumn stocks the winter.
