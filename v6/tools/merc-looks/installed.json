@@ -723,6 +723,14 @@
     "drawnCm": 186,
     "source": "E-0510:c1038-mxkm9qi7"
   },
+  "catkin-man/thrall-crafting-2": {
+    "base": "img/units/shared/catkin-man/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 162.22677595628417,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-man/thrall-crafting-2"
+  },
   "catkin-man/thrall-mining-6": {
     "base": "img/units/shared/catkin-man/thrall-mining-6",
     "canvas": "v3",
@@ -1705,6 +1713,14 @@
     "drawnCm": 164.16766991353836,
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-cooking-2"
+  },
+  "catkin-woman/thrall-crafting-2": {
+    "base": "img/units/shared/catkin-woman/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 148.34478450968143,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-woman/thrall-crafting-2"
   },
   "catkin-woman/throwing-5": {
     "base": "img/units/shared/catkin-woman/throwing-5",
@@ -3480,6 +3496,14 @@
     "drawnCm": 160.9415078207514,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-athletics-2"
+  },
+  "dragonkin-woman/thrall-crafting-2": {
+    "base": "img/units/shared/dragonkin-woman/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 175.99910318928315,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-crafting-2"
   },
   "dragonkin-woman/throwing-3": {
     "base": "img/units/shared/dragonkin-woman/throwing-3",
@@ -6480,6 +6504,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-cooking-2"
   },
+  "elf-man/thrall-crafting-2": {
+    "base": "img/units/shared/elf-man/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 186.14801977020346,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-man/thrall-crafting-2"
+  },
   "elf-man/throwing-3": {
     "base": "img/units/shared/elf-man/throwing-3",
     "canvas": "v3",
@@ -7489,6 +7521,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-athletics-2"
   },
+  "elf-woman/thrall-crafting-2": {
+    "base": "img/units/shared/elf-woman/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 164.76274165202108,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-crafting-2"
+  },
   "elf-woman/thrall-mining-3": {
     "base": "img/units/shared/elf-woman/thrall-mining-3",
     "canvas": "v3",
@@ -8394,6 +8434,14 @@
     "cm": 183,
     "drawnCm": 169.19267017811012,
     "source": "E-0450:northerner-man/tailoring-5"
+  },
+  "northerner-man/thrall-crafting-2": {
+    "base": "img/units/shared/northerner-man/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 185.6665428889714,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-crafting-2"
   },
   "northerner-man/thrall-doctor-6": {
     "base": "img/units/shared/northerner-man/thrall-doctor-6",
@@ -9342,6 +9390,14 @@
     "drawnCm": 168.62605391283694,
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-cooking-2"
+  },
+  "northerner-woman/thrall-crafting-2": {
+    "base": "img/units/shared/northerner-woman/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 176.99638903687918,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-woman/thrall-crafting-2"
   },
   "northerner-woman/throwing-3": {
     "base": "img/units/shared/northerner-woman/throwing-3",
@@ -13156,6 +13212,22 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-woman/thrall-athletics-2"
   },
+  "southerner-woman/thrall-cooking-2": {
+    "base": "img/units/shared/southerner-woman/thrall-cooking-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 160.5926246350168,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-cooking-2"
+  },
+  "southerner-woman/thrall-crafting-2": {
+    "base": "img/units/shared/southerner-woman/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 171.0,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-crafting-2"
+  },
   "southerner-woman/throwing-5": {
     "base": "img/units/shared/southerner-woman/throwing-5",
     "canvas": "v3",
@@ -14125,6 +14197,14 @@
     "drawnCm": 161.37398420840296,
     "portraitReview": "pending",
     "source": "E-0506:westerner-man/thrall-athletics-2"
+  },
+  "westerner-man/thrall-crafting-2": {
+    "base": "img/units/shared/westerner-man/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-man/thrall-crafting-2"
   },
   "westerner-man/thrall-doctor-4": {
     "base": "img/units/shared/westerner-man/thrall-doctor-4",
@@ -16142,6 +16222,14 @@
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-man/thrall-athletics-2"
   },
+  "wolfkin-man/thrall-crafting-2": {
+    "base": "img/units/shared/wolfkin-man/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 172.12189616252823,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-man/thrall-crafting-2"
+  },
   "wolfkin-man/throwing-3": {
     "base": "img/units/shared/wolfkin-man/throwing-3",
     "canvas": "v3",
@@ -17100,6 +17188,14 @@
     "drawnCm": 171.0,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-woman/thrall-artistry-2"
+  },
+  "wolfkin-woman/thrall-crafting-2": {
+    "base": "img/units/shared/wolfkin-woman/thrall-crafting-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-woman/thrall-crafting-2"
   },
   "wolfkin-woman/throwing-3": {
     "base": "img/units/shared/wolfkin-woman/throwing-3",
