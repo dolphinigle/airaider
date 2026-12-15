@@ -1,14 +1,17 @@
 """Private Backblaze B2 transport for the art archive."""
 
-from contextlib import contextmanager
+from base64 import b64encode
+from contextlib import closing, contextmanager
 import fcntl
 import getpass
+import http.client
 import ipaddress
 import json
 import os
 from pathlib import Path
 import re
 import shutil
+import ssl
 import stat
 import subprocess
 from tempfile import NamedTemporaryFile, TemporaryDirectory
@@ -29,7 +32,7 @@ def config_path():
 def endpoint(value):
     match = ENDPOINT.fullmatch(value)
     if match is None:
-        raise RuntimeError('Enter the regional Backblaze S3 endpoint from the bucket details.')
+        raise RuntimeError('The B2 settings do not contain a valid regional Backblaze S3 endpoint.')
     region = match[1]
     return f'https://s3.{region}.backblazeb2.com', region
 
@@ -98,19 +101,66 @@ def credentials(config):
     try:
         url, region = endpoint(config['endpoint'])
         bucket = bucket_name(config['bucket'])
-        key_id = config['key_id']
-        key = config['key']
-        if ('region' in config and config['region'] != region
-                or not re.fullmatch(r'[A-Za-z0-9]{8,128}', key_id)
-                or not re.fullmatch(r'[A-Za-z0-9+/=_-]{12,256}', key)):
-            raise RuntimeError('The B2 region or application key settings are invalid.')
+        key_id, key = validate_key(config['key_id'], config['key'])
+        if 'region' in config and config['region'] != region:
+            raise RuntimeError('The configured B2 region differs from the S3 endpoint.')
     except (KeyError, TypeError):
         raise RuntimeError('The B2 configuration is incomplete or invalid.') from None
     return dict(endpoint=url, region=region, bucket=bucket, key_id=key_id, key=key)
 
 
-def setup():
-    """Save B2 connection settings locally without contacting B2."""
+def validate_key(key_id, key):
+    if (not re.fullmatch(r'[A-Za-z0-9]{8,128}', key_id)
+            or not re.fullmatch(r'[A-Za-z0-9+/=_-]{12,256}', key)):
+        raise RuntimeError('Check the application key ID and application key from Backblaze.')
+    return key_id, key
+
+
+def discover(key_id, key, expected_bucket):
+    key_id, key = validate_key(key_id, key)
+    basic = b64encode(f'{key_id}:{key}'.encode('ascii')).decode('ascii')
+    try:
+        context = ssl.SSLContext(ssl.PROTOCOL_TLS_CLIENT)
+        context.load_default_certs()
+        with closing(http.client.HTTPSConnection('api.backblazeb2.com', timeout=15, context=context)) as connection:
+            connection.request('GET', '/b2api/v4/b2_authorize_account',
+                               headers={'Authorization': f'Basic {basic}', 'Accept': 'application/json'})
+            response = connection.getresponse()
+            if response.status in (401, 403):
+                raise RuntimeError('Backblaze rejected the key. Check the application key ID and application key.')
+            if response.status != 200:
+                raise RuntimeError('Backblaze could not authorize the key. Try again shortly.')
+            data = response.read(65537)
+        if len(data) > 65536:
+            raise ValueError
+        storage = json.loads(data)['apiInfo']['storageApi']
+        allowed = storage['allowed']
+        buckets = allowed.get('buckets')
+        if not isinstance(buckets, list) or len(buckets) != 1 or not buckets[0].get('name'):
+            raise RuntimeError('Create a Backblaze application key restricted to one dedicated archive bucket.')
+        bucket = bucket_name(buckets[0]['name'])
+        if expected_bucket is not None and bucket != expected_bucket:
+            raise RuntimeError('The key belongs to a different bucket. Use the application key for the archive bucket.')
+        capabilities = allowed['capabilities']
+        if not isinstance(capabilities, list) or not {'listFiles', 'readFiles', 'writeFiles'} <= set(capabilities):
+            raise RuntimeError('Use a Backblaze Read and Write key with permission to list the archive files.')
+        if 'listAllBucketNames' in capabilities:
+            raise RuntimeError('Create a bucket-restricted key with List All Bucket Names off.')
+        prefix = allowed.get('namePrefix')
+        if prefix is not None and (not isinstance(prefix, str) or not PREFIX.startswith(prefix)):
+            raise RuntimeError('This key cannot access the archive prefix. Set the file name prefix to airaider-art/.')
+        config = credentials(dict(bucket=bucket, endpoint=storage['s3ApiUrl'], key_id=key_id, key=key))
+        return config, bool(prefix)
+    except (OSError, http.client.HTTPException):
+        raise RuntimeError('Could not securely reach Backblaze to authorize the key. Check the connection and try again.') from None
+    except (AttributeError, ValueError, KeyError, TypeError):
+        raise RuntimeError('Backblaze returned incomplete archive settings. Check the bucket and key restrictions.') from None
+
+
+def setup(*, expected_bucket=None):
+    """Discover B2 connection settings from a bucket-scoped application key."""
+    if expected_bucket is not None:
+        expected_bucket = bucket_name(expected_bucket)
     path = config_path()
     try:
         path.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
@@ -122,13 +172,13 @@ def setup():
                     return False
             print('Use a private bucket and a Read and Write application key for that bucket only. '
                   'Set its file name prefix to airaider-art/ and leave List All Bucket Names off.')
-            bucket = bucket_name(input('Backblaze bucket name: ').strip())
-            url, region = endpoint(input('Backblaze S3 endpoint: ').strip())
             with warnings.catch_warnings():
                 warnings.simplefilter('error', getpass.GetPassWarning)
                 key_id = getpass.getpass('Backblaze application key ID: ').strip()
                 key = getpass.getpass('Backblaze application key: ').strip()
-            config = credentials(dict(bucket=bucket, endpoint=url, region=region, key_id=key_id, key=key))
+            config, scoped_prefix = discover(key_id, key, expected_bucket)
+            if not scoped_prefix:
+                print('Warning: this key can access every file in the dedicated archive bucket.')
             with NamedTemporaryFile(mode='w', dir=path.parent, encoding='utf-8', delete=False) as stream:
                 staged = Path(stream.name)
                 try:

@@ -27,7 +27,7 @@ The second command substitutes a disposable local CLI executable for the network
 
 ## Result
 
-The 12 tests passed. They include mixed merc and thrall receipts, held and incomplete pairs, changed sources, link rejection, corrupted downloads, unsafe restore paths, duplicate content, CLI isolation and setup. The Catkin man Animal Companion 4 splash and sheet total 5,932,016 bytes. Both matched the originals byte for byte after recovery from the simulated store. This is an offline fixture digest only.
+The 15 tests passed, including automatic bucket and endpoint discovery from simulated Backblaze authorization, wrong-bucket rejection and hidden credential entry. They include mixed merc and thrall receipts, held and incomplete pairs, changed sources, link rejection, corrupted downloads, unsafe restore paths, duplicate content, CLI isolation and setup. The Catkin man Animal Companion 4 splash and sheet total 5,932,016 bytes. Both matched the originals byte for byte after recovery from the simulated store. This is an offline fixture digest only.
 
 `2ff3c965b00533545d7d9acc9a1882813a456ae009468c54c181a06afb6c7ffd`
 

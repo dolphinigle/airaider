@@ -1,5 +1,6 @@
-"""Provider-free checks using a disposable CLI executable."""
+"""Provider-free checks using a disposable CLI and mocked B2 authorization."""
 
+from base64 import b64decode
 from contextlib import redirect_stdout
 import getpass
 from io import StringIO
@@ -17,6 +18,16 @@ import b2
 CONFIG = {'endpoint': 's3.us-west-004.backblazeb2.com', 'bucket': 'private-art.store',
           'key_id': 'FakeKeyId004', 'key': 'FakeKeyForOfflineTestsOnly'}
 KEY = b2.PREFIX + 'packs/test-001.tar.zst'
+
+
+def authorization(**restrictions):
+    return {'apiInfo': {'storageApi': {'s3ApiUrl': 'https://' + CONFIG['endpoint'], 'allowed': {
+        'buckets': [{'name': CONFIG['bucket'], 'id': 'bucket-id'}],
+        'capabilities': ['listBuckets', 'listFiles', 'readFiles', 'writeFiles'],
+        'namePrefix': 'airaider-art/', **restrictions,
+    }}}, 'authorizationToken': 'discard-this-fixture-token'}
+
+
 FAKE = r'''#!/usr/bin/python3
 import json, os, sys
 from pathlib import Path
@@ -140,20 +151,35 @@ class B2Test(unittest.TestCase):
                 self.store().put(key, self.source)
         self.assertEqual(self.calls(), ['list-objects-v2'] * 2)
 
-    def test_setup_does_not_call_cli_or_overwrite_without_confirmation(self):
+    def test_setup_discovers_bucket_without_calling_cli_or_overwriting_without_confirmation(self):
         original = self.config.read_bytes()
         with (patch('builtins.input', return_value='no'), patch.object(b2.getpass, 'getpass') as secret,
-              patch.object(b2.subprocess, 'run') as run):
+              patch.object(b2.subprocess, 'run') as run, patch.object(b2.http.client, 'HTTPSConnection') as connect):
             self.assertFalse(b2.setup())
             secret.assert_not_called()
             run.assert_not_called()
+            connect.assert_not_called()
         self.assertEqual(self.config.read_bytes(), original)
-        with (patch('builtins.input', side_effect=['yes', CONFIG['bucket'], CONFIG['endpoint']]),
+        with (patch('builtins.input', side_effect=['yes']) as prompt,
               patch.object(b2.getpass, 'getpass', side_effect=[CONFIG['key_id'], CONFIG['key']]),
+              patch.object(b2.http.client, 'HTTPSConnection') as connect,
               patch.object(b2.subprocess, 'run') as run, redirect_stdout(StringIO()) as output):
-            self.assertTrue(b2.setup())
+            connection = connect.return_value
+            connection.getresponse.return_value.status = 200
+            connection.getresponse.return_value.read.return_value = json.dumps(authorization()).encode()
+            self.assertTrue(b2.setup(expected_bucket=CONFIG['bucket']))
             run.assert_not_called()
+            prompt.assert_called_once()
+            self.assertEqual(connect.call_args.args, ('api.backblazeb2.com',))
+            self.assertEqual(connect.call_args.kwargs['timeout'], 15)
+            self.assertTrue(connect.call_args.kwargs['context'].check_hostname)
+            request = connection.request.call_args
+            self.assertEqual(request.args, ('GET', '/b2api/v4/b2_authorize_account'))
+            basic = request.kwargs['headers']['Authorization'].removeprefix('Basic ')
+            self.assertEqual(b64decode(basic).decode(), f"{CONFIG['key_id']}:{CONFIG['key']}")
+            connection.close.assert_called_once()
         self.assertNotIn(CONFIG['key'], output.getvalue())
+        self.assertNotIn('discard-this-fixture-token', self.config.read_text())
         self.assertEqual(self.config.stat().st_mode & 0o777, 0o600)
         self.assertEqual(b2.Store(aws=self.cli).config['region'], 'us-west-004')
 
@@ -161,7 +187,7 @@ class B2Test(unittest.TestCase):
         self.config.unlink()
         def no_terminal(_):
             warnings.warn('simulated no terminal', getpass.GetPassWarning)
-        with (patch('builtins.input', side_effect=[CONFIG['bucket'], CONFIG['endpoint']]),
+        with (patch('builtins.input', side_effect=AssertionError('unexpected visible credential prompt')),
               patch.object(b2.getpass, 'getpass', side_effect=no_terminal), redirect_stdout(StringIO())):
             with self.assertRaisesRegex(RuntimeError, 'requires a terminal'):
                 b2.setup()
@@ -172,6 +198,53 @@ class B2Test(unittest.TestCase):
         with self.assertRaises(RuntimeError):
             b2.setup()
         self.assertFalse(self.calls())
+
+    def test_setup_refuses_overbroad_or_unusable_keys(self):
+        self.config.unlink()
+        cases = [
+            ({'buckets': None}, 'one dedicated archive bucket'),
+            ({'buckets': [{'name': CONFIG['bucket']}, {'name': 'unrelated-bucket'}]}, 'one dedicated archive bucket'),
+            ({'buckets': [{'name': 'different-bucket'}]}, 'different bucket'),
+            ({'capabilities': ['listFiles', 'readFiles']}, 'Read and Write'),
+            ({'capabilities': ['listFiles', 'readFiles', 'writeFiles', 'listAllBucketNames']}, 'List All Bucket Names off'),
+            ({'namePrefix': 'some-other-folder/'}, 'cannot access the archive prefix'),
+        ]
+        for restriction, message in cases:
+            with (self.subTest(restriction=restriction), patch.object(b2.http.client, 'HTTPSConnection') as connect,
+                  patch.object(b2.getpass, 'getpass', side_effect=[CONFIG['key_id'], CONFIG['key']]),
+                  redirect_stdout(StringIO())):
+                result = connect.return_value.getresponse.return_value
+                result.status = 200
+                result.read.return_value = json.dumps(authorization(**restriction)).encode()
+                with self.assertRaisesRegex(RuntimeError, message):
+                    b2.setup(expected_bucket=CONFIG['bucket'])
+                self.assertFalse(self.config.exists())
+
+    def test_setup_warns_on_unprefixed_key_for_one_dedicated_bucket(self):
+        self.config.unlink()
+        with (patch.object(b2.http.client, 'HTTPSConnection') as connect,
+              patch.object(b2.getpass, 'getpass', side_effect=[CONFIG['key_id'], CONFIG['key']]),
+              redirect_stdout(StringIO()) as output):
+            response = connect.return_value.getresponse.return_value
+            response.status = 200
+            response.read.return_value = json.dumps(authorization(namePrefix=None)).encode()
+            self.assertTrue(b2.setup())
+        self.assertIn('Warning:', output.getvalue())
+
+    def test_setup_handles_bad_credentials_and_refuses_redirects_without_exposing_response(self):
+        self.config.unlink()
+        for status, reason in ((401, 'rejected the key'), (302, 'could not authorize')):
+            with (patch.object(b2.http.client, 'HTTPSConnection') as connect,
+                  patch.object(b2.getpass, 'getpass', side_effect=[CONFIG['key_id'], CONFIG['key']]),
+                  redirect_stdout(StringIO())):
+                connection = connect.return_value
+                connection.getresponse.return_value.status = status
+                with self.assertRaisesRegex(RuntimeError, reason):
+                    b2.setup()
+                connect.assert_called_once()
+                connection.request.assert_called_once()
+                connection.getresponse.return_value.read.assert_not_called()
+                self.assertFalse(self.config.exists())
 
     def test_config_fails_closed_on_bad_endpoint_or_permissions(self):
         for bad in ('http://s3.us-west-004.backblazeb2.com', 'https://s3.us-west-004.backblazeb2.com.evil.test',

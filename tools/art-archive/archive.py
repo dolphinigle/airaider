@@ -359,7 +359,8 @@ def nonnegative(value):
 def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest='action', required=True)
-    commands.add_parser('setup', help='Configure the archive store')
+    setup_parser = commands.add_parser('setup', help='Get the bucket and endpoint from Backblaze')
+    setup_parser.add_argument('--bucket', help='Require this exact bucket name when checking the application key')
     plan_parser = commands.add_parser('plan', help='Plan an archive without cloud access')
     plan_parser.add_argument('root', type=Path)
     plan_parser.add_argument('--out', type=Path, required=True)
@@ -379,7 +380,10 @@ def main(argv=None):
             import b2
 
             if args.action == 'setup':
-                b2.setup()
+                if args.bucket:
+                    b2.setup(expected_bucket=args.bucket)
+                else:
+                    b2.setup()
                 return 0
             store = b2.Store()
             if args.action == 'list':
