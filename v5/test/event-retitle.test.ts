@@ -38,6 +38,13 @@ describe('D-1103 point 1550: the list event re-titled on the report\'s call', ()
     expect(post().title).toBe('A Fresh Title');
     expect(post().line).toMatch(/^Something new happened/);
   });
+  it('point 1575: a thrall or captive in the cast gets a line on what that means; a merc-only cast none', () => {
+    const { r } = atReport(3), base = r.event!;
+    const ask = (cast: string) => promptFor({ ...r, event: { ...base, cast } } as ReportReq).user;
+    expect(ask('Ana, a thrall woman')).toMatch(/A thrall is owned by the company.*Tell what they did as something they could do in that place\./);
+    expect(ask('Bo, a captive man')).toMatch(/A captive is locked in the pens/);
+    expect(ask('Cy, a man')).not.toMatch(/A thrall is owned|A captive is locked/);
+  });
   it('a line with a number is refused: the take\'s words stand', () => {
     let { s, r } = atReport(3);
     const ev = r.event!;

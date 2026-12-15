@@ -38,7 +38,10 @@ export function reportPrompt(r: ReportReq): AiPrompt {
   if (r.event) {
     const ev = r.event;
     if (!lines.length) lines.push("The week ends at a mercenary company's base.");
-    lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news for the company: ${ev.about}`, `In it: ${ev.cast}.`,
+    // D-1103 point 1575 (the designer, on a thrall cast as the merc who "sold the companys stores to town fence": "i think just need to
+    // clarify to the ai storyteller / flavor maker"): a thrall or captive in the cast gets one line on what that means
+    const held = [/\ba thrall\b/.test(ev.cast) ? 'A thrall is owned by the company: unpaid, working under watch, never trusted with its goods or posts.' : '', /\ba captive\b/.test(ev.cast) ? 'A captive is locked in the pens, waiting to be sold or put to work.' : ''].filter(Boolean);
+    lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news for the company: ${ev.about}`, `In it: ${ev.cast}.`, ...(held.length ? [`${held.join(' ')} Tell what they did as something they could do in that place.`] : []),
       `eventTitle: a new title for that news (not its old one), two to five words, naming nobody. eventLine: that news in your own words, as the company's weekly paper tells it: what happened and what it means for the company, one or two plain sentences, fifteen to thirty-five words, past tense, ${ev.names?.length ? `naming only ${ev.names.join(' and ')}` : 'naming nobody'}; no numbers.`);
     fields.eventTitle = str;
     fields.eventLine = str;
