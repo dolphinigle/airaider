@@ -20,6 +20,7 @@ OFFLINE = REPO / 'v6/tools/merc-looks'
 DRAW = next((REPO / 'experiments').glob('E-0450-*/draw-pair.sh'))
 PILOT = next((REPO / 'experiments').glob('E-0508-*')) / 'raw/fresh-thrall-pilot-v1'
 REAL = PILOT / 'work/thrall/westerner-man/thrall-doctor-4'
+V2_LORE = PILOT.with_name('fresh-thrall-production-v2') / 'work/thrall/easterner-man/thrall-lore-3'
 POLICY = 'opaque-panel-v1'
 FIELD = '_offlineSplashDelivery'
 sys.path.insert(0, str(OFFLINE))
@@ -69,6 +70,17 @@ class Splash(unittest.TestCase):
         return subprocess.run([sys.executable, '-B', str(script), str(self.work), '174',
                                '--part', part, '--no-ai'], capture_output=True, text=True, timeout=90)
 
+    def intake(self):
+        marker = self.work / 'unexpected-provider'
+        forbidden = self.work / 'forbidden'
+        forbidden.write_text('#!/bin/sh\ntouch "$MY_TEST_PROVIDER_MARKER"\nexit 1\n')
+        forbidden.chmod(0o700)
+        cmd = ['bash', '-c', DRAW.read_text(), str(DRAW), str(self.work), 'splash']
+        env = {**os.environ, 'CODEX_BIN': str(forbidden), 'MY_TEST_PROVIDER_MARKER': str(marker)}
+        result = subprocess.run(cmd, env=env, capture_output=True, text=True, timeout=20)
+        self.assertFalse(marker.exists())
+        return result
+
     def make_exports(self):
         for role in install.SPRITES:
             size = (1280 if role == 'attack' else 640, 512)
@@ -92,17 +104,77 @@ class Splash(unittest.TestCase):
         self.assertEqual(report['splash_delivery']['crop'], [0, 0, 324, 448])
         self.assertEqual(report['splash_delivery']['separator_px'], [324, 329])
         self.assertEqual(report['splash_delivery']['native_sha256'], source_sha)
+        self.assertNotIn('opacity_normalization', report['splash_delivery'])
         self.assertEqual(report['splash_delivery']['delivery_sha256'], sha256(self.out.read_bytes()).hexdigest())
         self.assertEqual(sha256(self.png.read_bytes()).hexdigest(), source_sha)
 
-    def test_strict_mode_rejects_one_nonopaque_native_pixel(self):
+    def test_strict_mode_rejects_one_hole_in_the_native_panel(self):
         self.spec()
-        self.rgba[0, 19, 3] = 254
+        self.rgba[0, 19, 3] = 234
         self.write_png()
         result = self.cut()
         self.assertNotEqual(result.returncode, 0)
         self.assertIn('entire native left splash panel', result.stderr)
         self.assertFalse(self.out.exists())
+
+    def test_near_opaque_scene_preserves_rgb_and_near_opaque_faces_keep_alpha(self):
+        self.spec()
+        self.rgba[:, :324, 3] = 252
+        self.rgba[34, 110, 3] = 236
+        faces = self.rgba[:, 330:, 3]
+        faces[faces == 0] = 13
+        faces[faces == 255] = 250
+        self.write_png()
+        result = self.cut()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        with Image.open(self.out) as image:
+            data = np.asarray(image.convert('RGBA'))
+        self.assertTrue(np.array_equal(data[..., :3], self.rgba[:, :324, :3]))
+        self.assertTrue(np.all(data[..., 3] == 255))
+        report = json.loads((self.work / 'report.json').read_text())
+        self.assertEqual(report['splash_delivery']['opacity_normalization'],
+                         {'policy': 'covered-panel-alpha-v1', 'native_alpha_range': [236, 252],
+                          'pixels_changed': 324 * 448})
+        for name in install.PORTRAITS[1:]:
+            with Image.open(self.work / f'u-{name}.webp') as face:
+                self.assertEqual(face.getchannel('A').getextrema(), (0, 255))
+
+    def test_coherent_fade_is_rejected_even_above_per_pixel_floor(self):
+        self.rgba[:, :324, 3] = 252
+        self.rgba[0, :324, 3] = 246
+        with self.assertRaisesRegex(ValueError, 'without a fade or hole'):
+            panel.layout(self.rgba)
+
+    def test_saved_v2_lore_candidate_uses_exact_admitted_rgb(self):
+        source = V2_LORE / 'splash.candidate.png'
+        if not source.is_file():
+            self.skipTest('Saved V2 Lore candidate unavailable')
+        outcome = json.loads((V2_LORE / 'splash-outcome.json').read_text())
+        native_sha = outcome['sha256'][source.name]
+        self.assertEqual(panel.sha(source), native_sha)
+        self.png.unlink()
+        shutil.copyfile(source, self.work / source.name)
+        for name in ('spec.json', 'splash-prompt.txt', 'sheet-prompt.txt', 'template.png'):
+            shutil.copyfile(V2_LORE / name, self.work / name)
+        intake = self.intake()
+        self.assertEqual(intake.returncode, 0, intake.stderr)
+        self.assertEqual(panel.sha(self.png), native_sha)
+        result = self.cut()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        report = json.loads((self.work / 'report.json').read_text())
+        proof = report['splash_delivery']
+        self.assertEqual(proof['native_sha256'], native_sha)
+        self.assertEqual(proof['opacity_normalization']['native_alpha_range'], [236, 253])
+        self.assertEqual(proof['opacity_normalization']['pixels_changed'], 1061670)
+        with Image.open(self.out) as image:
+            output = np.asarray(image.convert('RGBA'))
+        self.assertEqual(tuple(output.shape), (1290, 823, 4))
+        self.assertTrue(np.array_equal(output[..., :3], panel.raster(source)[:, :823, :3]))
+        self.assertTrue(np.all(output[..., 3] == 255))
+        for name in install.PORTRAITS[1:]:
+            with Image.open(self.work / f'u-{name}.webp') as face:
+                self.assertEqual(face.getchannel('A').getextrema(), (0, 255))
+        self.assertEqual(panel.sha(source), native_sha)
 
     def test_an_empty_opaque_fill_is_not_a_painting(self):
         self.rgba[:, :324] = [94, 84, 64, 255]
@@ -119,7 +191,7 @@ class Splash(unittest.TestCase):
             panel.layout(self.rgba)
 
     def test_subopaque_background_between_faces_fails(self):
-        self.rgba[91:123, 330:, 3] = 12
+        self.rgba[91:123, 330:, 3] = 30
         with self.assertRaisesRegex(ValueError, 'four distinct portraits'):
             panel.layout(self.rgba)
 
@@ -175,21 +247,13 @@ class Splash(unittest.TestCase):
         self.spec()
         for file in ('splash-prompt.txt', 'sheet-prompt.txt', 'template.png'):
             (self.work / file).write_bytes(b'prepared')
-        marker = self.work / 'unexpected-provider'
-        forbidden = self.work / 'forbidden'
-        forbidden.write_text('#!/bin/sh\ntouch "$MY_TEST_PROVIDER_MARKER"\nexit 1\n')
-        forbidden.chmod(0o700)
-        cmd = ['bash', '-c', DRAW.read_text(), str(DRAW), str(self.work), 'splash']
-        args = {'env': {**os.environ, 'CODEX_BIN': str(forbidden), 'MY_TEST_PROVIDER_MARKER': str(marker)},
-                'capture_output': True, 'text': True, 'timeout': 20}
-        good = subprocess.run(cmd, **args)
+        good = self.intake()
         self.assertEqual(good.returncode, 0, good.stderr)
         self.rgba[0, 1, 3] = 0
         self.write_png()
-        bad = subprocess.run(cmd, **args)
+        bad = self.intake()
         self.assertEqual(bad.returncode, 65, bad.stderr)
         self.assertIn('entire native left splash panel', bad.stderr)
-        self.assertFalse(marker.exists())
 
     def test_painted_shared_reference_has_no_synthetic_alpha_margins(self):
         self.spec(live=True)

@@ -29,7 +29,8 @@ sys.path.insert(0, os.path.join(REPO, 'tools'))
 from art_vision import MODEL as LUNA_MODEL, read_luna_bytes, use_luna
 # This file is also imported by the offline cutter via its installed path.
 sys.path.insert(0, HERE)
-from splash_panel import OPAQUE_PANEL, layout as panel_layout, proof as panel_proof, raster as panel_raster, run_mode as splash_mode
+from splash_panel import (OPAQUE_PANEL, SOLID_ALPHA, layout as panel_layout, painted_crop,
+                          proof as panel_proof, raster as panel_raster, run_mode as splash_mode)
 sys.path.pop(0)
 FACES = ['face', 'face-happy', 'face-serious', 'face-shocked']
 NAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack']
@@ -142,7 +143,7 @@ def splash_gaps(im, rundir, mode=None):
     L = fig[:, :v0]; e = edges(L); ys, xs = np.where(L)
     if mode == OPAQUE_PANEL:
         res['splash'] = {'pass': True, 'crop': geometry['crop']}
-        save(im[:, :v0], os.path.join(rundir, 'u-splash.webp'))
+        save(painted_crop(im, geometry), os.path.join(rundir, 'u-splash.webp'))
     elif not len(ys): res['splash'] = {'pass': False, 'missing': True}
     else:
         res['splash'] = {'edges_px': e, 'pass': ok(e) and e['bottom'] <= TOUCH_PX,
@@ -196,7 +197,12 @@ def faces_of(src, R, res, rundir, known=None):
         w, h = int(xx.max() - xx.min() + 1), int(yy.max() - yy.min() + 1)
         res['faces'][FACES[k]] = {'box_w_h': [w, h], 'edges_px': e, 'rows': [int(y0), int(y1)],
                                   'pass': e['top'] <= TOUCH_PX and e['right'] <= TOUCH_PX and e['separator'] <= TOUCH_PX and (k == 3 or e['bottom'] <= TOUCH_PX)}
-        save(square(src, m), os.path.join(rundir, f'u-{FACES[k]}.webp'))
+        portrait = square(src, m)
+        if res.get('delivery') == OPAQUE_PANEL and portrait[..., 3].max() < 255:
+            portrait = portrait.copy()
+            opacity = portrait[..., 3]
+            opacity[opacity >= SOLID_ALPHA] = 255
+        save(portrait, os.path.join(rundir, f'u-{FACES[k]}.webp'))
 
 
 def cells_of(im):

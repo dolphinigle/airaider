@@ -9,6 +9,10 @@ from PIL import Image
 
 FIELD = '_offlineSplashDelivery'
 OPAQUE_PANEL = 'opaque-panel-v1'
+PANEL_MIN_ALPHA = 235
+SOLID_ALPHA = 248
+MIN_SOLID_AXIS_FRACTION = .98
+FACE_BACKGROUND_ALPHA = 20
 
 
 def delivery_mode(spec):
@@ -68,23 +72,35 @@ def layout(rgba):
         right += 1
     if joined[left - 1] or joined[right]:
         raise ValueError('Cannot separate the splash divider fringe from the adjacent painting')
-    if (a[:, :left] != 255).any():
-        raise ValueError('The entire native left splash panel must already be fully opaque')
+    window = a[:, :left]
+    solid = window >= SOLID_ALPHA
+    # Small alpha drift is common even on painted RGB. Any deep hole, or
+    # a row or column with substantial low coverage, still fails natively.
+    if ((window < PANEL_MIN_ALPHA).any() or (solid.mean(0) < MIN_SOLID_AXIS_FRACTION).any()
+            or (solid.mean(1) < MIN_SOLID_AXIS_FRACTION).any()):
+        raise ValueError('The entire native left splash panel needs near-opaque coverage without a fade or hole')
     painting = rgba[:, :left, :3]
     if not (painting != painting[0, 0]).any():
         raise ValueError('The opaque left splash panel contains only a solid colour')
     faces = a[:, right:]
-    if not (faces == 0).any() or not (faces == 255).any():
-        raise ValueError('The native faces column needs real transparency and opaque portrait pixels')
+    background = faces <= FACE_BACKGROUND_ALPHA
+    if not background.any() or not (faces >= SOLID_ALPHA).any():
+        raise ValueError('The native faces column needs real transparency and covered portrait pixels')
     bands = ranges((faces > 40).any(1))
     if (len(bands) != 4 or any(end - start < max(8, round(height * .05)) for start, end in bands)
-            or any(np.count_nonzero(faces[start:end] == 0) < .05 * faces[start:end].size
-                   or not (faces[start:end] == 255).any() for start, end in bands)
-            or any(not (faces[before[1]:after[0]] == 0).all(1).any()
-                   for before, after in zip(bands, bands[1:]))):
+            or any(background[start:end].mean() < .05 or not (faces[start:end] >= SOLID_ALPHA).any()
+                   for start, end in bands)
+            or any(not background[before[1]:after[0]].all(1).any() for before, after in zip(bands, bands[1:]))):
         raise ValueError('The native faces column needs four distinct portraits separated by transparent rows')
     return {'native_size': [width, height], 'crop': [0, 0, left, height], 'separator_px': [left, right - 1],
             'faces_bands': [[int(top), int(bottom) - 1] for top, bottom in bands]}
+
+
+def painted_crop(rgba, geometry):
+    left, top, right, bottom = geometry['crop']
+    crop = rgba[top:bottom, left:right].copy()
+    crop[..., 3] = 255
+    return crop
 
 
 def validate_native(path):
@@ -104,7 +120,12 @@ def proof(native, artwork):
         if result.format != 'WEBP':
             raise ValueError('The painted splash must be delivered as WebP')
         actual = np.asarray(result.convert('RGBA'))
-    if not np.array_equal(actual, rgba[top:bottom, left:right]):
+    if not np.array_equal(actual, painted_crop(rgba, geometry)):
         raise ValueError('The painted splash differs from the exact opaque native panel')
-    return {'policy': OPAQUE_PANEL, **geometry, 'native_sha256': sha(native),
-            'delivery_sha256': sha(artwork)}
+    evidence = {'policy': OPAQUE_PANEL, **geometry, 'native_sha256': sha(native), 'delivery_sha256': sha(artwork)}
+    alpha = rgba[top:bottom, left:right, 3]
+    changed = int(np.count_nonzero(alpha != 255))
+    if changed:
+        evidence['opacity_normalization'] = {'policy': 'covered-panel-alpha-v1',
+            'native_alpha_range': [int(alpha.min()), int(alpha.max())], 'pixels_changed': changed}
+    return evidence
