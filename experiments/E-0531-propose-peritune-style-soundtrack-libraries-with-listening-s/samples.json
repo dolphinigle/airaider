@@ -47,6 +47,14 @@
       "role": "Excluded from current workflow: modification and redistribution restrictions",
       "condition": "Only the free BGM materials page is eligible, with Hagali credit. Albums are separate. The current terms prohibit music modification, file redistribution, direct download links and input into AI systems; hold implementation until the intended handling fits those terms.",
       "status": "excluded-from-main-shortlist"
+    },
+    {
+      "name": "Alexander Nakarada",
+      "url": "https://creatorchords.com/music/",
+      "terms": "https://creatorchords.com/music/marked/",
+      "role": "Unused Celtic/fantasy pieces offered with CC BY grants",
+      "condition": "Marked, Kind Celtic Loop and Frost each explicitly offer free CC BY 4.0 with attribution; paid prices are alternatives for credit-free use.",
+      "status": "audition"
     }
   ],
   "samples": [
@@ -56,9 +64,10 @@
       "url": "https://www.youtube.com/watch?v=fAuOfhlpyhg",
       "notes": "https://musmus.main.jp/music_game_04.html",
       "duration": "1:15",
-      "role": "Livelier base / festival",
-      "reason": "Fiddle, accordion, flute and guitar; a compact Irish/Celtic arrangement. Closest instrument match to the reference.",
-      "judge": "Is its energy right for everyday work, or should it be reserved for lively moments? It is a short loop."
+      "role": "Base · spring/summer",
+      "reason": "Fiddle, accordion, flute and guitar; Irish/Celtic folk.",
+      "judge": "My first lively-base audition; check that its short loop stays comfortable.",
+      "license": "Custom free commercial BGM; credit; no standalone asset redistribution"
     },
     {
       "library": "MusMus",
@@ -67,9 +76,86 @@
       "url": "https://www.youtube.com/watch?v=ZwHzjZdQJcs",
       "notes": "https://musmus.main.jp/music_img1_07.html",
       "duration": "2:24",
-      "role": "Autumn base / farmstead",
-      "reason": "A village ensemble of guitar, violin, accordion, trumpet and tuba with piano.",
-      "judge": "Does the ensemble feel like people at work and rest? Check that the piano sits comfortably in it."
+      "role": "Base · autumn",
+      "reason": "Village ensemble with guitar, violin, accordion, trumpet, tuba and piano.",
+      "judge": "My first farmstead audition; judge the ensemble rather than rejecting its piano part alone.",
+      "license": "Custom free commercial BGM; credit; no standalone asset redistribution"
+    },
+    {
+      "library": "Alexander Nakarada",
+      "title": "Marked",
+      "url": "https://creatorchords.com/music/marked/",
+      "duration": "2:32",
+      "role": "Base · spring/summer",
+      "reason": "Publisher tags Celtic, medieval, fantasy and folk.",
+      "judge": "First new CC BY candidate; check whether the 150 BPM arrangement suits daily work.",
+      "license": "CC BY 4.0"
+    },
+    {
+      "library": "YouFulca",
+      "title": "Take a Rest",
+      "url": "https://youfulca.com/2022/08/13/town_take-a-rest/",
+      "duration": "See player",
+      "role": "Base · quieter spring/winter",
+      "reason": "Written for peaceful towns, mountain villages and everyday life.",
+      "judge": "First calmer-base audition; needs enough motion beneath the work sounds.",
+      "license": "Custom free commercial game BGM; credit requested; no standalone asset redistribution"
+    },
+    {
+      "library": "YouFulca",
+      "title": "Country Life",
+      "original": "田舎暮らし",
+      "url": "https://youfulca.com/2022/08/13/village/",
+      "duration": "See player",
+      "role": "Base · spring/autumn",
+      "reason": "Mountain village, farmstead and rural daily life.",
+      "judge": "Compare the pastoral feel directly with Bustling Village.",
+      "license": "Custom free commercial game BGM; credit requested; no standalone asset redistribution"
+    },
+    {
+      "library": "YouFulca",
+      "title": "Nostalgia of the Wheat Fields",
+      "original": "小麦畑のノスタルジア",
+      "url": "https://youfulca.com/2022/08/13/town_nostalgia/",
+      "duration": "See player",
+      "role": "Base · autumn",
+      "reason": "Acoustic guitar and harmonica in a rural-town arrangement.",
+      "judge": "Keep only if its nostalgia stays warm rather than making autumn mournful.",
+      "license": "Custom free commercial game BGM; credit requested; no standalone asset redistribution"
+    },
+    {
+      "library": "MusMus",
+      "title": "Town at Supper",
+      "original": "夕餉の街並み",
+      "url": "https://www.youtube.com/watch?v=Hn4Czfdmf5o",
+      "notes": "https://musmus.main.jp/bgm_11.html",
+      "duration": "1:23",
+      "role": "Base · winter/evening",
+      "reason": "A gentle orchestral fantasy-town cue.",
+      "judge": "Try for warmth in winter; check the short repeat and avoid a sleepy working base.",
+      "license": "Custom free commercial BGM; credit; no standalone asset redistribution"
+    },
+    {
+      "library": "Alexander Nakarada",
+      "title": "Kind Celtic Loop",
+      "url": "https://creatorchords.com/music/kind-celtic-loop/",
+      "duration": "1:27",
+      "role": "Base · quieter winter candidate",
+      "reason": "Publisher tags relaxed Celtic, fantasy, folk and ambient.",
+      "judge": "Second new CC BY base audition; reject if too sparse or repetitive under play.",
+      "license": "CC BY 4.0"
+    },
+    {
+      "library": "MusMus",
+      "title": "Guiding Forest",
+      "original": "導の森",
+      "url": "https://www.youtube.com/watch?v=KtlHHC9vXas",
+      "notes": "https://musmus.main.jp/bgm_11.html",
+      "duration": "2:31",
+      "role": "Quest · forest / tribal ruins",
+      "reason": "Flute, acoustic guitar and drums; a mysterious folk cue.",
+      "judge": "Try as melodic exploration with a distinct forest identity.",
+      "license": "Custom free commercial BGM; credit; no standalone asset redistribution"
     },
     {
       "library": "YouFulca",
@@ -77,9 +163,10 @@
       "original": "目抜き通りの魔法屋さん",
       "url": "https://youfulca.com/2022/08/13/life_magic-shop/",
       "duration": "See player",
-      "role": "Town / market / lighter base candidate",
-      "reason": "The composer explicitly suggests town and shopping scenes.",
-      "judge": "Does its comic character belong in the hold, or only in a town quest?"
+      "role": "Quest · market / magic shop",
+      "reason": "Town and shopping music with a comic character.",
+      "judge": "Keep for a specific town scene if it is too comic for the everyday base.",
+      "license": "Custom free commercial game BGM; credit requested; no standalone asset redistribution"
     },
     {
       "library": "YouFulca",
@@ -87,9 +174,20 @@
       "original": "遥か東の王国で",
       "url": "https://youfulca.com/2022/08/13/town_far-east-kingdom/",
       "duration": "See player",
-      "role": "Eastern settlement quest",
-      "reason": "An oriental fantasy kingdom theme; a regional alternative to using one generic base style everywhere.",
-      "judge": "Use as a site identity if the setting feels right."
+      "role": "Quest · eastern settlement",
+      "reason": "An oriental fantasy-kingdom theme.",
+      "judge": "Use regional character to distinguish settlements.",
+      "license": "Custom free commercial game BGM; credit requested; no standalone asset redistribution"
+    },
+    {
+      "library": "Alexander Nakarada",
+      "title": "Frost",
+      "url": "https://creatorchords.com/music/frost/",
+      "duration": "4:19",
+      "role": "Quest · cold wilderness / northern ruins",
+      "reason": "Publisher tags Celtic, medieval, folk, ambient and tense.",
+      "judge": "Audition for travel tension; not my choice for routine winter work.",
+      "license": "CC BY 4.0"
     }
   ],
   "archived_samples": [
@@ -160,5 +258,24 @@
       "archived_reason": "Removed from the main free-commercial shortlist after licensing correction, D-1103 point 1582."
     }
   ],
-  "distribution_note": "MusMus and YouFulca allow free paid-game BGM but not standalone music-asset redistribution. Do not publish their raw downloads in the public asset repository."
+  "distribution_note": "MusMus and YouFulca allow free paid-game BGM but not standalone music-asset redistribution. Do not publish their raw downloads in the public asset repository.",
+  "proposed_reuse": [
+    {
+      "replaces": "quest-serpentine-trek",
+      "placement": "sanctum-01 exploration",
+      "title": "Holy Place",
+      "source": "https://peritune.com/blog/2019/04/05/holy_place/",
+      "existing_id": "peritune-complete-holy-place",
+      "status": "proposed; retain battle track"
+    },
+    {
+      "replaces": "quest-darkling",
+      "placement": "caves-undercity-02 exploration",
+      "title": "Labyrinth",
+      "source": "https://peritune.com/blog/2015/11/01/labyrinth/",
+      "existing_id": "peritune-complete-labyrinth",
+      "status": "proposed; retain battle track"
+    }
+  ],
+  "checked_catalog": "origin/main at 2026-12-16; 789 distinct recordings"
 }
