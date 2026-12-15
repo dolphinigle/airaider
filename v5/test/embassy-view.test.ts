@@ -65,7 +65,7 @@ describe('embassyView (the Embassy page)', () => {
     expect(said(2)).toBe('Gift: medium quest loot · More of their quests');
     expect(r.steps[2]!.gives[0]!.tip).toBe('A medium quest\'s loot, worth about 720 gold: about every 8 weeks here, sooner the more favour you hold.'); // D-1103 point 1239
     expect(r.steps.map(x => Math.round(x.gift))).toEqual([0, 0, 9, 12, 18, 24, 39, 46]); // the decay's worth less the unit share (D-1103 points 1348-1355: 160's decay 38, was 19 / 25)
-    expect(said(1)).toMatch(/^2½–4★ (recruit|captive) · Blueprint: Elf search$/); // D-1103 points 1572, 1574: the rolled band (the best of 18 rolls)
+    expect(said(1)).toMatch(/^2–3½★ (recruit|captive) · Blueprint: Elf search$/); // D-1103 points 1572, 1574, 1577: the rolled band (the best of 12 rolls)
     expect(r.steps[1]!.gives[0]!.tip).toMatch(/every 12 weeks/);
     expect(said(7)).toMatch(/4–4½★ (recruit|captive) · Blueprint: Library T5/);
     expect(r.steps.map(x => x.gives.map(g => `${g.text} ${g.tip}`).join(' ')).join(' ')).not.toMatch(/WP|lane|share/);

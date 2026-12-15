@@ -13,7 +13,7 @@ import { GOODS, RACES } from '../src/engine/data';
 import { bestStarOdds, lootTable, factionOnlyRows } from '../src/engine/loot';
 import { goodFamily, stallGoods } from '../src/engine/base';
 import {
-  EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, giftRate, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
+  EMBASSY, FACTION, FACTIONS, freeRolls, T5_NODE, addFavour, decayAt, deliverReward, giftRate, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
   blueprintNews, embassyView, isFavourKey, originOf, raceBlueprint, stepAt, t5Blueprint,
 } from '../src/engine/factions';
 
@@ -153,7 +153,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     expect(v.need).toBeGreaterThanOrEqual(72 * 0.9); // D-1132: 8 weeks of the row's Merc WP at Lv 11, 9 (D-1128 had 60)
     expect(v.need).toBeLessThanOrEqual(72 * 1.1);
     // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then a unit in 12 weeks, its star rolled as an easy
-    // quest's unit ticket at Lv 6 (D-1103 points 1572, 1574: the best of 18 rolls, averaging 3★; was the step's fixed 2½★ in 10½ weeks)
+    // quest's unit ticket at Lv 6 (D-1103 points 1572, 1574, 1577: the best of 12 rolls; was the step's fixed 2½★ in 10½ weeks)
     expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 12, fill: 4, kind: 'unit', star: 3.5 });
   });
 });
@@ -167,24 +167,23 @@ describe('the free lane (points 383, 399, 428-430)', () => {
     expect(lines).toEqual([
       'week 12: Elven Woods sends the Elf search blueprint: the Inn\'s and the Captive Market\'s Kin notices can now tick Elf.',
       'week 24: Elven Woods sends a 2★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1103 point 1572: 12 weeks after the blueprint, rolled (points 1572, 1574; the floor 2★ one time in 10) (was the fixed 2½★, or 3★ in 16½ weeks)
-      'week 36: Elven Woods sends a 3★ elf recruit Unknown (favour 20): it waits on Unknowns.',
+      'week 36: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.',
     ]);
     const t = s.roster.tickets.at(-1)!;
-    expect(t.star).toBe(3); // the step's average (D-1103 point 1574)
+    expect(t.star).toBe(2.5); // the best of 12 rolls (D-1103 point 1577)
     expect(t.from).toBe('faction');
     expect(t.leans.some(l => l.kind === 'race' && l.name === 'elf' && l.strength === 'guaranteed')).toBe(true);
     expect(s.factions!.blueprints).toEqual([raceBlueprint('elf')]);
   });
-  it('a unit takes 12 weeks; its star is the Inn\'s best of the row\'s rolls: averages 3.0 / 3.5 / 4.0 / 4.13, 4½★ and 5★ rare (D-1103 points 1572, 1574, 1576)', () => {
+  it('a unit takes 12 weeks; its star is the Inn\'s best of n, n the step\'s favour in WP x 1.2: 12 / 48 / 192 / 600 (D-1103 points 1572, 1574, 1576, 1577)', () => {
     expect(P.factions.freeWeeks).toEqual({ unit: 12, blueprint: 12 });
-    const want = [3.0, 3.5, 4.0, 4.13]; // the designer: "average should be 3.0, 3.5, 4.0 and 4.2"; 1000 at 1,000 rolls (point 1576)
+    expect(P.factions.free.map(r => freeRolls(r.step))).toEqual([12, 48, 192, 600]); // 20 favour = 10 WP, x 1.2 (point 1577)
     const at = (o: [number, number][], x: number) => o.filter(([st]) => st >= x).reduce((a, [, p]) => a + p, 0);
-    P.factions.free.forEach((row, i) => {
-      const odds = bestStarOdds(row.rolls, 0, 5), mean = odds.reduce((a, [x, p]) => a + x * p, 0);
-      expect(Math.abs(mean - want[i]!)).toBeLessThan(0.015);
+    P.factions.free.forEach(row => {
+      const odds = bestStarOdds(freeRolls(row.step), 0, 5), mean = odds.reduce((a, [x, p]) => a + x * p, 0);
       expect(at(odds, 4.5)).toBeLessThan(0.25); // "the 4.5* chance is way too high": rare, if above the Inn's
-      if (row.step >= 80) expect(at(odds, 4.5)).toBeGreaterThan(0.01); // "80 should have a hcance of 4.5"
-      if (row.step >= 320) { expect(at(odds, 5)).toBeGreaterThan(0.01); expect(at(odds, 5)).toBeLessThan(0.06); } // "320 and 1000 should have a chance for 5*"
+      if (row.step >= 80) expect(at(odds, 4.5)).toBeGreaterThan(0.005); // "80 should have a hcance of 4.5"
+      if (row.step >= 320) { expect(at(odds, 5)).toBeGreaterThan(0.005); expect(at(odds, 5)).toBeLessThan(0.06); } // "320 and 1000 should have a chance for 5*"
       // the stars the lane sends follow those odds
       const s = withEmbassy(7), got: number[] = [];
       for (let k = 0; k < 2000; k++) {

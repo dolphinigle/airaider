@@ -1276,19 +1276,20 @@ innRows: [
     ] as { step: number; wp: number; difficulty: string; level: number }[],
     valueWeeks: 8,           // D-1103 point 382: a value reward is 8 weeks of its step's WP
     // D-1103 points 383, 429-430: the free lane (20 / 80 / 320 / 1000) counts weeks: a unit of the faction's race, or a blueprint. Lv as
-    // the value lane's rows. D-1103 points 1572, 1574, 1576: the unit's star is the Inn's: the best of `rolls` one-roll draws (point
-    // 1499's table, P.roster.ticketOne), floor 2★. The designer: "80 should have a hcance of 4.5. 320 and 1000 should have a chance for 5*.
-    // just both rare. the 4.5* chance is way too high. pls check the chances on inn and it should basically mimic that"; "actually 4.5
-    // chance might be ok to be higher here than inn". `rolls` Claude's, for the designer's earlier averages ("average should be 3.0, 3.5,
-    // 4.0 and 4.2"): 18, 58 and 377 give 3.0 / 3.5 / 4.0; 1000 gives 4.13 (4.2 would take 1,500 rolls, 5★ 7%). Was a fixed 2½ / 3 / 3½ /
-    // 4★, half a star above one time in 4 at 16½ weeks for 10½; a unit takes 12 weeks, the old mix's mean (the designer: "Keep 12 weeks")
+    // the value lane's rows. D-1103 points 1572, 1574, 1576, 1577: the unit's star is the Inn's: the best of n one-roll draws (point 1499's
+    // table, P.roster.ticketOne), floor 2★, n DERIVED as the Inn's (work / a Lv 1 merc's WP) from the step's favour in WP x freeBonus
+    // (factions/index.ts freeRolls; the designer: "i think you should compute based on the WP what is the "based on x", ie derive it. for
+    // example, the 20 favor one is after 10 WP i think? so its 10 wp worth of best of x?"; "multiply it slightly by 1.2x for extra bonus to
+    // give an extra oomph for this"): 20 / 80 / 320 / 1000 favour = 10 / 40 / 160 / 500 WP, x 1.2 = the best of 12 / 48 / 192 / 600.
+    // Was a fixed 2½ / 3 / 3½ / 4★ (points 428-430); a unit takes 12 weeks, the old mix's mean (the designer: "Keep 12 weeks")
     free: [
-      { step: 20, rolls: 18, level: 6, share: 0.385 },
-      { step: 80, rolls: 58, level: 11, share: 0.9 },
-      { step: 320, rolls: 377, level: 16, share: 1.87 },
-      { step: 1000, rolls: 1000, level: 21, share: 3.85 },
-    ] as { step: number; rolls: number; level: number; share: number }[], // share: D-1103 point 1239, the unit lane's part of the decay in WP a week (0.1 of an Embassy worker at its row, balance-numbers.md "factions"); the gift lane fills by the rest
+      { step: 20, level: 6, share: 0.385 },
+      { step: 80, level: 11, share: 0.9 },
+      { step: 320, level: 16, share: 1.87 },
+      { step: 1000, level: 21, share: 3.85 },
+    ] as { step: number; level: number; share: number }[], // share: D-1103 point 1239, the unit lane's part of the decay in WP a week (0.1 of an Embassy worker at its row, balance-numbers.md "factions"); the gift lane fills by the rest
     freeWeeks: { unit: 12, blueprint: 12 },
+    freeBonus: 1.2,          // D-1103 point 1577 (the designer: "multiply it slightly by 1.2x for extra bonus"): a free unit's rolls = its step's favour in WP x this
     headStart: 0.5,          // D-1103 point 1299 (the designer: "to motivate players for embassy, all the tracks should at start of game start at 50% filled"): each lane's first reward starts this full
     // D-1103 points 428-429: recruit : captive 2 : 1 (the designer's "captives half of the recruits"), its loot lean 5 (Recruit lean 5 : 1,
     // Captive lean 2 : 5); with no pens always a recruit

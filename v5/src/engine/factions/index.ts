@@ -374,11 +374,13 @@ export interface EmbassyRow {
 export interface EmbassyView { rows: EmbassyRow[]; gain: number; envoys: number; rules: string[]; dangers: string[] }
 
 const half = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
-/** D-1103 points 1572, 1574, 1576: a free unit's star, the Inn's best of the row's `rolls` one-roll draws, floor 2★. */
-const freeStar = (s: GameState, row: { rolls: number }): number => rollBestStar(s, row.rolls, 0, 5);
+/** D-1103 point 1577: a free step's rolls, derived as the Inn's (work / a Lv 1 merc's WP): the step's favour in WP x P.factions.freeBonus. */
+export const freeRolls = (step: number): number => (step * P.factions.favourWp * P.factions.freeBonus) / (P.roster.mercWp[1] ?? 1);
+/** D-1103 points 1572, 1574, 1576, 1577: a free unit's star, the Inn's best of its step's freeRolls one-roll draws, floor 2★. */
+const freeStar = (s: GameState, row: { step: number }): number => rollBestStar(s, freeRolls(row.step), 0, 5);
 /** D-1103 point 1572: a free-lane row's unit stars: the band of stars at 10% or more ("3–4★") and every star's chance in words. */
-function freeBand(row: { rolls: number }): { text: string; odds: string } {
-  const o = bestStarOdds(row.rolls, 0, 5), likely = o.filter(x => x[1] >= 0.1).map(x => x[0]);
+function freeBand(row: { step: number }): { text: string; odds: string } {
+  const o = bestStarOdds(freeRolls(row.step), 0, 5), likely = o.filter(x => x[1] >= 0.1).map(x => x[0]);
   const lo = Math.min(...likely), hi = Math.max(...likely), st = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
   const pct = (p: number): string => { if (p >= 0.05) return `${Math.round(p * 100)}%`; const n = 1 / p, k = 10 ** Math.max(0, Math.floor(Math.log10(n)) - 1); return `1 in ${(Math.round(n / k) * k).toLocaleString('en-US')}`; }; // rare stars as "1 in 250" (no decimals on the Embassy)
   return { text: lo === hi ? `${st(lo)}★` : `${st(lo)}–${st(hi)}★`, odds: o.filter(x => x[1] >= 0.0005).map(([x, p]) => `${st(x)}★ ${pct(p)}`).join(', ') };

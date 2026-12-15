@@ -370,15 +370,15 @@ footer { border-top: 1px solid var(--line); padding-top: 14px; font-size: 13.5px
 
   <h3>The free lane: units of its race, and two blueprints</h3>
   <div class="scroll"><table>
-    <thead><tr><th>Step</th><th>The unit's star (the Inn's best of n rolls)</th><th>Weeks</th></tr></thead>
+    <thead><tr><th>Step</th><th>The unit's star (the Inn's best of n rolls, n = the step's favour in WP x 1.2)</th><th>Weeks</th></tr></thead>
     <tbody>
-      <tr><td><b>20</b></td><td>best of 18, average 3.0: 2★ 10%, 2½★ 23%, 3★ 36%, 3½★ 20%, 4★ 10%, 4½★ 1 in 280, 5★ 1 in 1,100</td><td rowspan="4"><b>12 weeks</b> a unit (the old 10½ / 16½ mix's mean; the designer: "Keep 12 weeks")</td></tr>
-      <tr><td><b>80</b></td><td>best of 58, average 3.5: 2½★ 3%, 3★ 27%, 3½★ 39%, 4★ 30%, 4½★ 1 in 87, 5★ 1 in 350</td></tr>
-      <tr><td><b>320</b></td><td>best of 377, average 4.0: 3½★ 9%, 4★ 82%, 4½★ 7%, 5★ 1 in 54</td></tr>
-      <tr><td><b>1000</b></td><td>best of 1,000, average 4.13: 4★ 78%, 4½★ 17%, 5★ 1 in 21</td></tr>
+      <tr><td><b>20</b></td><td>10 WP x 1.2 = best of 12, average 2.8: 2★ 21%, 2½★ 26%, 3★ 30%, 3½★ 15%, 4★ 7%, 4½★ 1 in 420, 5★ 1 in 1,700</td><td rowspan="4"><b>12 weeks</b> a unit (the old 10½ / 16½ mix's mean; the designer: "Keep 12 weeks")</td></tr>
+      <tr><td><b>80</b></td><td>40 WP x 1.2 = best of 48, average 3.4: 2½★ 5%, 3★ 32%, 3½★ 37%, 4★ 25%, 4½★ 1 in 100, 5★ 1 in 420</td></tr>
+      <tr><td><b>320</b></td><td>160 WP x 1.2 = best of 192, average 3.9: 3★ 2%, 3½★ 27%, 4★ 66%, 4½★ 1 in 27, 5★ 1 in 100</td></tr>
+      <tr><td><b>1000</b></td><td>500 WP x 1.2 = best of 600, average 4.1: 3½★ 2%, 4★ 84%, 4½★ 11%, 5★ 1 in 34</td></tr>
     </tbody>
   </table></div>
-  <p><b>D-1103 points 1572, 1574, 1576:</b> a free unit's star is the Inn's (point 1499: the best of n one-roll draws, the same one-roll table), floor 2★, each step with its own n. The designer: "80 should have a hcance of 4.5. 320 and 1000 should have a chance for 5*. just both rare. the 4.5* chance is way too high. pls check the chances on inn and it should basically mimic that"; "actually 4.5 chance might be ok to be higher here than inn". The n are Claude's, for the designer's averages ("average should be 3.0, 3.5, 4.0 and 4.2"); 1000 stops at 4.13 (4.2 would take 1,500 rolls and 5★ 1 in 14). This replaces points 428-430's "the free lane never deals a 5★". It was a fixed 2½ / 3 / 3½ / 4★, half a star above one time in 4 at 16½ weeks for 10½. With the value lane's 8 weeks a faction at the top sends a reward about every 4.8 weeks. A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 5; with no pens, always a recruit.</p>
+  <p><b>D-1103 points 1572, 1574, 1576, 1577:</b> a free unit's star is the Inn's (point 1499: the best of n one-roll draws, the same one-roll table), floor 2★, n derived as the Inn's is (work / a Lv 1 merc's WP): the step's favour in WP (a favour point is 0.5 WP) x 1.2. The designer: "i think you should compute based on the WP what is the "based on x", ie derive it. for example, the 20 favor one is after 10 WP i think? so its 10 wp worth of best of x?"; "multiply it slightly by 1.2x for extra bonus to give an extra oomph for this"; "because unlike inns, here youc ant chase skills (but gender leans etc still work from in)". 4½★ and 5★ stay rare (point 1576: "just both rare"). The Inn's Kin notice set to every recruit still leans a faction's units' gender (the faction's race stands). It was a fixed 2½ / 3 / 3½ / 4★, half a star above one time in 4 at 16½ weeks for 10½. With the value lane's 8 weeks a faction at the top sends a reward about every 4.8 weeks. A unit is a recruit or a captive ticket of its race, recruits weighing 2 and captives 1 (the designer's "captives half of the recruits"), its loot lean weighing 5; with no pens, always a recruit.</p>
   <div class="scroll"><table id="laneFree"></table></div>
   <div class="scroll"><table>
     <thead><tr><th>One-time row</th><th>When</th><th>Chance</th></tr></thead>
