@@ -5,7 +5,7 @@ date: 2026-12-15
 status: done
 type: research
 question: Which other libraries offer the closest usable fantasy RPG music to the designer’s PeriTune benchmark?
-verdict: Published five-library proposal with ten official listening samples; H/MIX and selected MusMus folk pieces lead the base shortlist.
+verdict: Corrected free-commercial shortlist to four MusMus/YouFulca samples; retained PeriTune CC BY reference and separated custom distribution terms.
 decisions: [D-1103]
 ---
 
@@ -19,18 +19,24 @@ Review original publisher catalog and license pages for H/MIX Gallery, Hagali, O
 
 ## Result
 
-The [GPT Page](https://chatgpt.com/space/page_5e7d2ce87cf481918d6c4fa51a5d621b) contains five libraries, ten proposed listening samples and three already-shipped PeriTune references. Its native text is preserved in proposal.md; samples.json lists titles, official audition/source links, durations where the publisher supplies them, proposed roles and current license conditions. page.json preserves the returned Page identity and verification result.
+The corrected [GPT Page](https://chatgpt.com/space/page_5e7d2ce87cf481918d6c4fa51a5d621b) retains three already-shipped PeriTune references and four proposed samples: MusMus’s Harvest!! and Seven Farmers, then YouFulca’s The Magic Shop on Main Street and In a Kingdom Far to the East. The designer’s licensing correction is recorded in D-1103 point 1582. Free use in a paid commercial game is required; no paid license is proposed.
 
-Recommend H/MIX Gallery for the main fantasy palette, MusMus’s selected folk pieces for the working base, YouFulca for town/regional and combat needs, OpenTracks as a composer-specific supplement, and Hagali only as an optional source. The first listening sequence is Shepherd’s Evening, Harvest!!, Days and Seven Farmers. These are proposed scene fits from original publisher descriptions and instrumentation, not a claimed listening or blind-review result.
+PeriTune’s official terms and dated transition notice explicitly retain CC BY 4.0 for releases through February 2026. These can be used commercially with the required attribution and notices. Releases from March 2026 use custom terms: commercial BGM remains possible, but paid-game bundling requires protection against direct extraction and standalone redistribution is prohibited; paid WAV distribution has further restrictions. Do not apply the new restrictions retroactively to older CC grants, or call every new PeriTune release cleared by credit alone.
 
-Current source checks matter: H/MIX distinguishes free personal/doujin paid-game use from other commercial uses; its Standard project pack is listed at ¥7,480 for one project/all tracks within Standard scope. MusMus allows commercial BGM with credit and normal production edits. YouFulca allows commercial game use and edits, but RPG Maker-only and Touhou materials have separate limits. DOVA-SYNDROME is now OpenTracks; its current game-use page allows commercial games and specifies protection/terms conditions for embedded music. Hagali’s free materials page is separate from albums; the current terms prohibit modification, music-file redistribution, direct file links and AI input.
+MusMus explicitly permits free personal/corporate commercial BGM with credit and production cuts/loops/fades/sound-quality changes. YouFulca permits paid commercial games and production edits; select original unrestricted assets, excluding RPG Maker-only materials and Touhou arrangements. Both use custom terms, not CC BY. Their permission for game BGM does not permit publishing raw music assets in the public asset repository. Any later installation needs compliant production handling; no change to the current supported license list or tooling is made here.
 
-Samples remain on official audition pages/videos. No restricted music was mirrored, uploaded, modified or supplied to an AI audio reader. The two MusMus video links are copied from the composer’s own catalog; the browser text tool could not render YouTube, so publisher catalog links are retained beside them. Hagali’s sample points to the official materials page with exact navigation to Archive / 兵士の町, rather than a prohibited direct MP3 link.
+H/MIX is removed from the main recommendation because its free personal/doujin allowance is classification-dependent and other commercial games have paid tiers. OpenTracks is outside the first shortlist: paid-game use can be free but site/author and extraction/reuse conditions apply. Hagali’s free-materials catalog is not paid-only, but modification/redistribution restrictions make it unsuitable for the current workflow. Do not confuse free commercial use with unrestricted asset redistribution.
 
-Page creation succeeded in the personal root without changing sharing. Readback matched the complete draft, confirmed all ten candidate links, three references and six section headings. All four tables were changed to normal layout with automatic widths and verified by a fresh read. No rendered Page preview is exposed in the current tools; actual reader playback and subjective fit remain for the designer. No runtime catalog, media, source prompt or game code changed; no license was bought and no game checks were needed.
+Current primary sources were rechecked on 2026-12-15: [PeriTune terms](https://peritune.com/about/), [transition notice](https://peritune.com/blog/2026/03/01/terms-update/), [MusMus](https://musmus.main.jp/info.html), [YouFulca](https://youfulca.com/kiyaku_jp/), [H/MIX](https://www.hmix.net/terms.html), [OpenTracks game use](https://opentracks.com/help/articles/game_trpg/), and [Hagali materials/terms](https://hagall.info/musica/).
+
+Samples remain official audition links. No restricted audio was mirrored, modified, uploaded or sent to an AI audio reader. The scene suggestions remain based on publisher descriptions and instrumentation, not a claimed listening result. proposal.md mirrors the saved Page; samples.json keeps only the current four auditions in its active list and preserves removed candidates separately.
+
+The existing private Page was corrected in place, read back against the complete intended Markdown, and all five tables verified as normal layout with automatic widths (sequence 3). No rendered Page/player preview is exposed by the tools; playback and subjective fit remain unverified. No soundtrack assets, catalog entries or game code changed.
 
 ## Verdict
 
-The research and listening proposal are published; the music choices remain proposals for the designer. Review the first four samples before a bulk selection. No replacements are installed.
+The licensing correction is published. Audition the two MusMus folk pieces first, with PeriTune as the benchmark, then the two YouFulca samples. Selection remains proposed and no replacements are installed. The separate requested background audit of all shipped recordings is pending; this proposal is not that audit.
 
-D-1103 point 1580 records the requested proposal and its review boundary.
+## Archived initial recommendation
+
+The initial sequence-1 proposal led with H/MIX and offered ten samples across five libraries. Although it mentioned individual licensing caveats, its main recommendation mixed tonal suitability with conditional/paid commercial eligibility. The designer challenged that framing. It is superseded by the corrected shortlist above; the six removed sample records are preserved in samples.json under archived_samples.

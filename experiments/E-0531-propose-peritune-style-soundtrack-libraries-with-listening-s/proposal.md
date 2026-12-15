@@ -1,6 +1,8 @@
-Start with **H/MIX Gallery** for the main fantasy palette, **MusMus’s folk pieces** for the working base, and **YouFulca** for towns and regional quests. Use **OpenTracks** to fill specific gaps. Keep **Hagali** as a selective option because its current material-use conditions are narrower.
+# Airaider music library proposal
 
-This proposes a direction for replacing the 122 Kevin MacLeod recordings. Fit comes before count. The candidates below are for your listening review; no songs have been installed or removed.
+**PeriTune remains the gold standard.** Its older CC BY 4.0 catalog is free for a paid Steam game with attribution. For additional music, start by auditioning **MusMus’s folk pieces** and **YouFulca’s original game music**: both explicitly allow free commercial-game BGM use under their own terms. No paid license is proposed.
+
+This is a listening proposal for replacing the 122 Kevin MacLeod recordings, with fit before count. I corrected the original shortlist: it led with H/MIX despite its conditional commercial licensing. Free commercial-game use and permission to redistribute raw music assets are checked separately. No game music has changed.
 
 # Hear the reference first
 
@@ -14,48 +16,48 @@ These three PeriTune pieces already ship in the game. They are comparison refere
 
 # My proposed first listen
 
-Compare **Shepherd’s Evening → Harvest!! → Days → Seven Farmers** with the PeriTune references. That short sequence should tell us whether the new direction works before selecting dozens of tracks. The scene assignments below are my proposals, grounded in the composers’ descriptions; you judge the sound.
+Compare **Harvest!! → Seven Farmers**, then the two YouFulca samples, against the PeriTune references. The suggested scenes come from publisher descriptions and instrumentation; the final sound judgment awaits your listening read.
 
 | Sample | Length | Try it for | What to listen for |
 | --- | --- | --- | --- |
-| [Shepherd’s Evening](https://www.hmix.net/music/n122-en.html) · 羊飼いの夕餉 · H/MIX | 2:23 | Autumn base / evening | The publisher describes warm pastoral Celtic/medieval village music. My first base audition. Does the melody give the rooms life while staying comfortable under work sounds? |
-| [Harvest!!](https://www.youtube.com/watch?v=fAuOfhlpyhg) · MusMus · [track notes](https://musmus.main.jp/music_game_04.html) | 1:15 | Livelier base / festival | Fiddle, accordion, flute and guitar; a compact Irish/Celtic arrangement. Closest instrument match to the reference. Is its energy right for everyday work, or should it be reserved for lively moments? It is a short loop. |
-| [Days](https://www.hmix.net/music/n114-en.html) · H/MIX | 3:45 | Spring base / daily life | The publisher places its gentle melody in morning, village and town scenes. Does it retain enough movement for a working hold? |
-| [Seven Farmers](https://www.youtube.com/watch?v=ZwHzjZdQJcs) · ７人の農夫 · MusMus · [track notes](https://musmus.main.jp/music_img1_07.html) | 2:24 | Autumn base / farmstead | A village ensemble of guitar, violin, accordion, trumpet and tuba with piano. Does the ensemble feel like people at work and rest? Check that the piano sits comfortably in it. |
-| [Hello from the Frontier](https://www.hmix.net/music/n146-en.html) · 辺境でこんにちは · H/MIX | 1:33 | Summer base / light daily life | A Celtic frontier-village cue, described by its composer as gentle and comic. Useful warmth, or too cute for Airaider? |
+| [Harvest!!](https://www.youtube.com/watch?v=fAuOfhlpyhg) · MusMus · [track notes](https://musmus.main.jp/music_game_04.html) | 1:15 | Livelier base / festival | Fiddle, accordion, flute and guitar; an Irish/Celtic ensemble. Does its energy suit everyday work? It is a short loop. |
+| [Seven Farmers](https://www.youtube.com/watch?v=ZwHzjZdQJcs) · ７人の農夫 · MusMus · [track notes](https://musmus.main.jp/music_img1_07.html) | 2:24 | Autumn base / farmstead | Guitar, violin, accordion, trumpet and tuba with piano. Judge the village character and whether the piano blends comfortably into the ensemble. |
 
-Samples open the publishers’ own players or official listening videos. They stay on the original sites because several libraries restrict mirroring tracks and standalone listening compilations.
+Samples link to official players or official listening videos. These are audition links; production audio must come from the publisher’s authorized downloads.
 
 # Other samples to compare
 
-| Sample | Length | Proposed role | What to judge |
-| --- | --- | --- | --- |
-| [The Magic Shop on Main Street](https://youfulca.com/2022/08/13/life_magic-shop/) · 目抜き通りの魔法屋さん · YouFulca | See player | Town / market / lighter base candidate | The composer explicitly suggests town and shopping scenes. Does its comic character belong in the hold, or only in a town quest? |
-| [In a Kingdom Far to the East](https://youfulca.com/2022/08/13/town_far-east-kingdom/) · 遥か東の王国で · YouFulca | See player | Eastern settlement quest | An oriental fantasy kingdom theme; a regional alternative to using one generic base style everywhere. Use as a site identity if the setting feels right. |
-| [Toyokaido](https://opentracks.com/en/bgm/detail/14721) · 東洋街道 · OpenTracks / Keisuke Ito | 1:54 | Settlement / travel candidate | Celtic and Tsugaru shamisen colors, guitar and flute in a compound-meter arrangement. Does the folk blend fit our settlements and walking scenes? |
-| [Chicken Parade](https://opentracks.com/en/bgm/detail/6041) · OpenTracks / MFP / Marron Fields Production | 1:53 | Lively daily life candidate | Cheerful country music with Celtic elements. Listen to track 1, which retains its banjo and flute melodies. Is it too slapstick or too fast for the regular base? Keep the lead-bearing original. |
-| [Soldiers’ Town](https://hagall.info/musica/) · 兵士の町 · Hagali | See source | Optional town/quest audition | On the official materials page, open Archive and choose 兵士の町. The album catalog is not the free materials catalog. Hear as an optional source, not as a bulk replacement commitment. Licensing handling needs a separate fit check. |
-
-# Which libraries I would use
-
-| Library | Place in Airaider | Game-use condition |
+| Sample | Proposed role | What to judge |
 | --- | --- | --- |
-| [H/MIX Gallery](https://www.hmix.net/music-library-en.html) | First choice for a coherent fantasy base palette | Free for personal/doujin game releases, including paid releases. Other commercial uses have paid tiers; the Standard project pack is listed at ¥7,480 for one project/all tracks. [Terms](https://www.hmix.net/terms.html). |
-| [MusMus](https://musmus.main.jp/music_game.html) | First choice for selected folk and working-village pieces | Free commercial BGM with MusMus credit. Cutting, looping and level adjustment are permitted; keep the music within a game rather than redistribute it as music. [Terms](https://musmus.main.jp/info.html). |
-| [YouFulca](https://youfulca.com/music_assets/?scene=life-place) | Second source for town character, regional quests and battle | Commercial game use and production edits are allowed. Select original unrestricted tracks; RPG Maker-only materials and Touhou arrangements have separate limits. [Terms](https://youfulca.com/kiyaku_jp/). |
-| [OpenTracks, formerly DOVA-SYNDROME](https://opentracks.com/) | Targeted gap filling by composer | Commercial game BGM is allowed under the site and creator terms. Protect embedded music from reuse; the game-use guide specifies conditions when extraction protection is impractical. Some account/download features now require registration. [Terms](https://opentracks.com/help/articles/game_trpg/). |
-| [Hagali](https://hagall.info/musica/) | Optional fantasy color for specific quest settings | Only the free BGM materials page is eligible, with Hagali credit. Albums are separate. The current terms prohibit music modification, file redistribution, direct download links and input into AI systems; hold implementation until the intended handling fits those terms. [Terms](https://hagall.info/musica/). |
+| [The Magic Shop on Main Street](https://youfulca.com/2022/08/13/life_magic-shop/) · 目抜き通りの魔法屋さん · YouFulca | Town / market / lighter base candidate | The composer suggests town and shopping scenes. Does its comic character suit the hold or a town quest? |
+| [In a Kingdom Far to the East](https://youfulca.com/2022/08/13/town_far-east-kingdom/) · 遥か東の王国で · YouFulca | Eastern settlement quest | Compare its regional fantasy character with our settlement scenes. Audition as a site theme rather than general base music. |
 
-H/MIX’s personal/doujin allowance may cover an individually produced paid game; its commercial Standard project pack is an alternative when that classification does not apply. The listed pack covers one project within Standard uses, not every possible commercial use. I have not purchased a license.
+# Free options for a paid Steam game
+
+| Source | Free commercial-game use | Conditions that matter |
+| --- | --- | --- |
+| **PeriTune: tracks published through February 2026** | **Yes, CC BY 4.0**, with attribution. | Keep the author, source and license credit and identify edits. This is the license basis of our existing selection. Older CC permissions continue. [Official terms](https://peritune.com/about/), [dated change notice](https://peritune.com/blog/2026/03/01/terms-update/). |
+| **MusMus: official free BGM downloads** | **Yes**, personal or corporate, commercial or noncommercial, with MusMus credit. | Custom license, not CC BY. Cuts, loops, fades and sound-quality adjustment are allowed; distributing the tracks as music assets is prohibited. [Terms](https://musmus.main.jp/info.html). |
+| **YouFulca: original unrestricted materials** | **Yes**, including paid commercial games and any game engine. Credit is requested where possible; we will credit. | Custom license, not CC BY. Production edits are allowed. Exclude RPG Maker-only materials and Touhou arrangements. No standalone asset redistribution. [Terms](https://youfulca.com/kiyaku_jp/). |
+
+# Removed from the main recommendation
+
+| Source | Accurate position |
+| --- | --- |
+| **H/MIX** | Personal/doujin works can be sold without a license fee, but other commercial games use paid tiers. I should not have assumed our classification or led the free shortlist with it. [Terms](https://www.hmix.net/terms.html). |
+| **OpenTracks / DOVA-SYNDROME** | Paid-game BGM use can be free, but author terms and rules for music extraction/reuse also apply. Keep outside this first shortlist; it is not a blanket raw-asset redistribution license. [Game-use guide](https://opentracks.com/help/articles/game_trpg/). |
+| **Hagali** | The designated materials can be free commercial BGM with credit, but restrictions on modification and redistribution make this a poor match for our current workflow. Removed from the usable shortlist, not classified as paid-only. [Materials and terms](https://hagall.info/musica/). |
+
+**Newer PeriTune tracks:** releases from March 2026 use custom terms. Free-format commercial BGM use remains possible, but paid-game bundling requires measures against direct extraction; standalone redistribution is prohibited. Paid WAV downloads have separate bundling restrictions. Attribution alone is therefore not the full permission for newer releases. [Current terms](https://peritune.com/about/).
 
 # Proposed selection
 
-Build the replacement base set around the H/MIX and MusMus samples you like, then add YouFulca’s fitting town pieces. Keep the region-specific and comic tracks in suitable places rather than treating every fantasy cue as everyday base music. Use OpenTracks by selected composer and arrangement; its broad catalog is a search source, not a single consistent sound.
+Keep the existing cleared PeriTune foundation. For new material, start with the two MusMus folk samples, then YouFulca’s town and regional themes. Advance only the tracks you like. These are two additional free-commercial sources to audition, not a promise that their whole catalogs fit or supply 122 fresh replacements.
 
-Keep the earlier minimum seasonal coverage while prioritizing a stronger pool over preserving today’s totals. The two Kevin MacLeod exploration slots need their own scene-matched choices. Hagali is optional, and I would not make it the foundation of this replacement pass.
+Maintain the earlier minimum seasonal coverage while prioritizing fit over today’s totals. The two Kevin MacLeod quest-exploration slots need their own scene-matched replacements. No H/MIX purchase or licensing assumption is part of this proposal.
 
 # Before a song enters the game
 
-Record the track’s source and current terms, preserve its original file and required credit, then check its game-volume playback and loop/entrance. Publisher BGM permission does not automatically permit distributing the music as a separate asset library. The production copies must follow each selected publisher’s terms.
+Record each exact track’s source, license, credit and permitted edits. CC BY tracks can stay in the public asset repository with their required notices. MusMus and YouFulca need production handling that follows their custom terms; do not put their raw downloads into that public music collection. Check playback volume and loops before installation. Free Steam-game use does not by itself authorize a public soundtrack or asset download.
 
-**For your read:** mark each sample **keep**, **maybe**, or **wrong tone**. The most useful first judgment is whether the first four candidates belong beside PeriTune’s village music.
+**For your read:** mark the four remaining samples **keep**, **maybe**, or **wrong tone**. Start with **Harvest!!** and **Seven Farmers** beside PeriTune’s village music.

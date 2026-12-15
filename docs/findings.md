@@ -279,6 +279,8 @@ Rules:
 
 ## Doesn't work
 
+- **A tonal shortlist is not a cleared game-use recommendation.** Leading E-0531 with H/MIX mixed conditional/paid commercial licensing into a free-Steam proposal despite caveats. Check exact paid-game, edit and asset-distribution permissions before recommending a source as usable. (E-0531)
+
 - **A gray composite can be mistaken for opaque paint in a cheap vignette read.** Both E-0502 combined reads held the edge fade, although native perimeter alpha was at most12/255 and both cuts passed. Keep raw alpha measurements beside the visual result and retain the disagreement without another vision call or automatic redraw. (E-0502)
 
 - **A quota-read timeout does not establish an exhausted subscription.** E-0499 stopped with zero draws when app-server initialization exceeded 20 seconds; a 58-second read then showed 71% weekly allowance remaining. Separate bounded initialization and meter deadlines, preserve unknown status, and require a current valid meter before resuming. (E-0499)
@@ -457,4 +459,4 @@ Rules:
 - **A tile ground named by its old phrase is redrawn differently each run; to match a building's existing tiles, name the floor as drawn.** 'brass-studded stone floor' gave gold diamond studs on the E-0210 essence tiles and round brass studs on E-0379's magic scrolls and E-0466's mana and runestones, so the Mage Tower now shows two floors (E-0466, E-0210, E-0379)
 - **Shared thrall looks require separate disposition-eligibility and catalog restraint-share audits.** E-0495 confirms 378 groups, 30 dispositions and 11340 assignments; five looks per group is proposed. The accepted roughly 16 percent heavy authored-look target differs from per-disposition mapping weights, so universal restraint buckets must not be assumed. Full-table fit and image yield await a pilot. (E-0495)
 - **Unit-event sprites standing in a people-free GPT backdrop of the place were rejected by the designer ("the mercless one isnt very good"); a full painted picture of the moment, with the cast's sprites in a small corner stage, is the look** (E-0514)
-- **Can H/MIX and selected MusMus folk pieces supply the new base palette?** Ten official listening samples across five libraries are proposed against three PeriTune references; actual scene fit awaits the designer’s listening read. (E-0531)
+- **Can selected MusMus and YouFulca pieces extend the PeriTune palette?** Four official samples remain after the free-commercial licensing correction; sound fit awaits the designer’s listening read. Their custom terms also need distribution handling beyond the existing public CC asset collection. (E-0531)
