@@ -2,30 +2,30 @@
  {
   "id": "RA-001",
   "raiders": "Bandits",
-  "tone": "middle",
-  "ai": "Bandits gather at the fort gate at dusk and shout for the company to open up.",
+  "tone": "hot",
+  "ai": "Bandits burn a farm at night and ride on toward the fort.",
   "news": [
-   "A band of outlaws was seen on the road at dusk, heading for the fort gate with torches and drawn blades.",
-   "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next.",
-   "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month.",
-   "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds."
+   "Bandits burned the Hollin farm to the ground last night and danced in the yard while the barn came down. They rode off in our direction.",
+   "Bandit women set the hayloft at Miller's Rise alight for sport and raced each other out through the flames. The glow could be seen for miles.",
+   "The Aldens fought the bandits off their own doorstep with a pitchfork, and lost. They got away with their lives and a blanket.",
+   "The old windmill on Crow Hill burned like a torch last night, its sails still turning. The bandits used the light to rob the houses below."
   ],
   "texts": [
    {
-    "t": "Torches on the Road",
-    "l": "A band of outlaws was seen on the road at dusk, heading for the fort gate with torches and drawn blades."
+    "t": "The Burning Farm",
+    "l": "Bandits burned the Hollin farm to the ground last night and danced in the yard while the barn came down. They rode off in our direction."
    },
    {
-    "t": "The Gate Watch",
-    "l": "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next."
+    "t": "The Hayloft",
+    "l": "Bandit women set the hayloft at Miller's Rise alight for sport and raced each other out through the flames. The glow could be seen for miles."
    },
    {
-    "t": "Shouts at Dusk",
-    "l": "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month."
+    "t": "Out of the Smoke",
+    "l": "The Aldens fought the bandits off their own doorstep with a pitchfork, and lost. They got away with their lives and a blanket."
    },
    {
-    "t": "Counting Sentries",
-    "l": "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds."
+    "t": "The Windmill Burns",
+    "l": "The old windmill on Crow Hill burned like a torch last night, its sails still turning. The bandits used the light to rob the houses below."
    }
   ],
   "takes": [
@@ -54,30 +54,30 @@
  {
   "id": "RA-002",
   "raiders": "Bandits",
-  "tone": "middle",
-  "ai": "Bandit archers send arrows over the walls at night to test the defenders.",
+  "tone": "hot",
+  "ai": "Bandits stop travellers on the road and take everything.",
   "news": [
-   "Arrows came over the wall after midnight and stuck in the yard; the bandits in the trees are testing who is awake.",
-   "Someone in the woods shot a fire arrow into the stable roof last night. The bandits want the company to know they are close.",
-   "The night watch found bandit arrows in the gate planks this morning, each with a rag tied to it saying the fort will burn.",
-   "Bandit archers have been loosing at the wall from the tree line, and the sentries now keep their heads low."
+   "A tree came down across the north road, and the bandits came down right behind it. The wagon drivers were left standing in their socks.",
+   "The wool merchant met two bandit sisters at the ford, both with crossbows. She says they were very polite, and that they took the horses too.",
+   "A gang of bandits stopped the mail coach in the old forest and took everything but the wheels. The driver says they asked the way to our fort.",
+   "The night coach to Harrow was run down by riders with torches. They did not even stop the horses before they climbed aboard."
   ],
   "texts": [
    {
-    "t": "Arrows After Midnight",
-    "l": "Arrows came over the wall after midnight and stuck in the yard; the bandits in the trees are testing who is awake."
+    "t": "The Fallen Tree",
+    "l": "A tree came down across the north road, and the bandits came down right behind it. The wagon drivers were left standing in their socks."
    },
    {
-    "t": "Fire on the Stable",
-    "l": "Someone in the woods shot a fire arrow into the stable roof last night. The bandits want the company to know they are close."
+    "t": "Two Crossbows",
+    "l": "The wool merchant met two bandit sisters at the ford, both with crossbows. She says they were very polite, and that they took the horses too."
    },
    {
-    "t": "Rags on the Gate",
-    "l": "The night watch found bandit arrows in the gate planks this morning, each with a rag tied to it saying the fort will burn."
+    "t": "The Forest Road",
+    "l": "A gang of bandits stopped the mail coach in the old forest and took everything but the wheels. The driver says they asked the way to our fort."
    },
    {
-    "t": "The Tree Line",
-    "l": "Bandit archers have been loosing at the wall from the tree line, and the sentries now keep their heads low."
+    "t": "The Night Coach",
+    "l": "The night coach to Harrow was run down by riders with torches. They did not even stop the horses before they climbed aboard."
    }
   ],
   "takes": [
@@ -107,29 +107,29 @@
   "id": "RA-003",
   "raiders": "Bandits",
   "tone": "hot",
-  "ai": "A bandit chief rides up to the gate and demands a toll from the company.",
+  "ai": "Bandits wreck a roadside tavern.",
   "news": [
-   "A bandit chief rode up to the gate in broad daylight and demanded half the fort's stores, or he would take them himself.",
-   "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up.",
-   "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down.",
-   "A bandit chief and his guards stood at the gate for an hour, laughing, telling the sentries what they would take."
+   "Bandits smashed up the Three Geese because the landlord asked them to pay. Not a chair was left, and not a drop of beer.",
+   "A gang of bandit women took over the Red Lantern for a night. They danced on the tables, broke the tables, then set fire to the tables.",
+   "The cook at the Old Mill Inn held the kitchen against the bandits for as long as the pots lasted. Then she ran out of pots.",
+   "Bandits tied ropes to the Crooked Boot and pulled the front off it with a team of oxen. They wanted to see if it could be done."
   ],
   "texts": [
    {
-    "t": "The Chief's Toll",
-    "l": "A bandit chief rode up to the gate in broad daylight and demanded half the fort's stores, or he would take them himself."
+    "t": "Through the Window",
+    "l": "Bandits smashed up the Three Geese because the landlord asked them to pay. Not a chair was left, and not a drop of beer."
    },
    {
-    "t": "Half the Stores",
-    "l": "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up."
+    "t": "On the Tables",
+    "l": "A gang of bandit women took over the Red Lantern for a night. They danced on the tables, broke the tables, then set fire to the tables."
    },
    {
-    "t": "The Messenger",
-    "l": "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down."
+    "t": "The Kitchen Fight",
+    "l": "The cook at the Old Mill Inn held the kitchen against the bandits for as long as the pots lasted. Then she ran out of pots."
    },
    {
-    "t": "Laughing at the Gate",
-    "l": "A bandit chief and his guards stood at the gate for an hour, laughing, telling the sentries what they would take."
+    "t": "Roof and All",
+    "l": "Bandits tied ropes to the Crooked Boot and pulled the front off it with a team of oxen. They wanted to see if it could be done."
    }
   ],
   "takes": [
@@ -158,30 +158,30 @@
  {
   "id": "RA-004",
   "raiders": "Bandits",
-  "tone": "middle",
-  "ai": "Bandits drag a battering ram toward the gate in the rain.",
+  "tone": "hot",
+  "ai": "River bandits board and plunder the boats.",
   "news": [
-   "Bandits cut down a pine in the woods and are dragging it toward the fort, likely to use as a ram on the gate.",
-   "In the rain last night the sentries heard axes in the woods and saw outlaws lashing logs together near the road.",
-   "The scouts found a bandit camp in the gully with a crude ram and ladders, and more outlaws arriving every day.",
-   "Bandits have been shoring up the old road to the gate, and the captain thinks they mean to roll something heavy up it."
+   "River bandits took the grain barge at Stillwater in broad daylight. The bargemen swam for it, and the grain went the other way.",
+   "Bandits were waiting on the ferry when it reached mid-river, dressed as pilgrims. Everyone on board got off poorer, and wet.",
+   "The bandits cut every boat at Lower Quay loose in the night and robbed them one by one as they drifted past.",
+   "Bandits climbed the Marrow mill wheel to get at the toll boat below. The toll keeper hit two of them with the cash box before they got it."
   ],
   "texts": [
    {
-    "t": "The Pine Ram",
-    "l": "Bandits cut down a pine in the woods and are dragging it toward the fort, likely to use as a ram on the gate."
+    "t": "Boarders",
+    "l": "River bandits took the grain barge at Stillwater in broad daylight. The bargemen swam for it, and the grain went the other way."
    },
    {
-    "t": "Axes in the Woods",
-    "l": "In the rain last night the sentries heard axes in the woods and saw outlaws lashing logs together near the road."
+    "t": "The Ferry",
+    "l": "Bandits were waiting on the ferry when it reached mid-river, dressed as pilgrims. Everyone on board got off poorer, and wet."
    },
    {
-    "t": "The Gully Camp",
-    "l": "The scouts found a bandit camp in the gully with a crude ram and ladders, and more outlaws arriving every day."
+    "t": "Cut Loose",
+    "l": "The bandits cut every boat at Lower Quay loose in the night and robbed them one by one as they drifted past."
    },
    {
-    "t": "The Old Road",
-    "l": "Bandits have been shoring up the old road to the gate, and the captain thinks they mean to roll something heavy up it."
+    "t": "The Wheelboat",
+    "l": "Bandits climbed the Marrow mill wheel to get at the toll boat below. The toll keeper hit two of them with the cash box before they got it."
    }
   ],
   "takes": [
@@ -210,30 +210,30 @@
  {
   "id": "RA-005",
   "raiders": "Bandits",
-  "tone": "slice",
-  "ai": "Bandits sneak along the river to the fort's back wall.",
+  "tone": "hot",
+  "ai": "Bandits loot a small town.",
   "news": [
-   "Fishermen saw bandits poling rafts down the river at night, toward the stretch where the fort's back wall meets the water.",
-   "Muddy footprints led from the river to the back wall this morning. The bandits are looking for the weakest spot.",
-   "A boy from the village said the outlaws asked him how deep the moat is on the river side, and paid him a copper.",
-   "Bandits have been seen washing and watering their horses at the river ford, closer to the fort every day."
+   "Bandits rode straight through market day at Thornby and grabbed whatever they could reach. One of them rode off with a whole pig.",
+   "Bandit women emptied the silk shop at Vell in the time it takes to boil an egg. They left wearing most of it.",
+   "The sexton rang the alarm until the bandits cut the bell rope. Then they threw down the bell.",
+   "The bandits took Little Fenn house by house and tore the doors off to carry the loot on. The town sleeps behind blankets now."
   ],
   "texts": [
    {
-    "t": "Rafts at Night",
-    "l": "Fishermen saw bandits poling rafts down the river at night, toward the stretch where the fort's back wall meets the water."
+    "t": "Market Day",
+    "l": "Bandits rode straight through market day at Thornby and grabbed whatever they could reach. One of them rode off with a whole pig."
    },
    {
-    "t": "Footprints",
-    "l": "Muddy footprints led from the river to the back wall this morning. The bandits are looking for the weakest spot."
+    "t": "The Silk Shop",
+    "l": "Bandit women emptied the silk shop at Vell in the time it takes to boil an egg. They left wearing most of it."
    },
    {
-    "t": "The Village Boy",
-    "l": "A boy from the village said the outlaws asked him how deep the moat is on the river side, and paid him a copper."
+    "t": "The Bell Tower",
+    "l": "The sexton rang the alarm until the bandits cut the bell rope. Then they threw down the bell."
    },
    {
-    "t": "Horses at the Ford",
-    "l": "Bandits have been seen washing and watering their horses at the river ford, closer to the fort every day."
+    "t": "Doors Off",
+    "l": "The bandits took Little Fenn house by house and tore the doors off to carry the loot on. The town sleeps behind blankets now."
    }
   ],
   "takes": [
@@ -263,29 +263,29 @@
   "id": "RA-006",
   "raiders": "Slavers",
   "tone": "middle",
-  "ai": "Slavers with nets and hounds come for the fort, hoping to carry off its people.",
+  "ai": "Slavers fall on a fishing village with nets.",
   "news": [
-   "Slavers with cages on their wagons were seen on the north road, and their hounds have been sniffing at the fort's ditch.",
-   "A slaver caravan stopped a mile off. Its master sent word that he would buy the company's people, or take them.",
-   "Slave-takers were seen practising with weighted nets in the meadow, in full view of the walls.",
-   "The hounds of a slaver band bayed under the walls all night, and nobody in the fort slept much."
+   "The men of Tarrow Bay barred themselves in the boathouse when the slavers landed. The slavers brought axes, and took their time.",
+   "Slaver women came in with the morning tide and took the jetty first, so that no boat could leave. Very few did.",
+   "Slavers fell on the fishing village at Reed Bay before sunrise, nets in hand. Those who got away say the cages still had room.",
+   "One boat got out of Saltmere when the slavers came. The people on it rowed all night to bring the warning."
   ],
   "texts": [
    {
-    "t": "Cages on the Road",
-    "l": "Slavers with cages on their wagons were seen on the north road, and their hounds have been sniffing at the fort's ditch."
+    "t": "The Boathouse",
+    "l": "The men of Tarrow Bay barred themselves in the boathouse when the slavers landed. The slavers brought axes, and took their time."
    },
    {
-    "t": "The Offer",
-    "l": "A slaver caravan stopped a mile off. Its master sent word that he would buy the company's people, or take them."
+    "t": "On the Jetty",
+    "l": "Slaver women came in with the morning tide and took the jetty first, so that no boat could leave. Very few did."
    },
    {
-    "t": "Nets in the Meadow",
-    "l": "Slave-takers were seen practising with weighted nets in the meadow, in full view of the walls."
+    "t": "Nets at Dawn",
+    "l": "Slavers fell on the fishing village at Reed Bay before sunrise, nets in hand. Those who got away say the cages still had room."
    },
    {
-    "t": "Hounds Under the Wall",
-    "l": "The hounds of a slaver band bayed under the walls all night, and nobody in the fort slept much."
+    "t": "The Last Boat",
+    "l": "One boat got out of Saltmere when the slavers came. The people on it rowed all night to bring the warning."
    }
   ],
   "takes": [
@@ -315,29 +315,29 @@
   "id": "RA-007",
   "raiders": "Slavers",
   "tone": "middle",
-  "ai": "Slavers drive chained warrior thralls ahead of them to the fort gate.",
+  "ai": "Slavers strike travellers in the snowy mountains.",
   "news": [
-   "Slavers marched a line of chained fighters up to the gate and made them stand there in the sun, as a warning.",
-   "The slave-takers have armed their own thralls with clubs and mean to send them at the walls first.",
-   "A chained fighter in the slavers' line called out to the sentries for help, and was beaten for it.",
-   "Slavers paraded their chained warriors along the ditch, laughing, while the company watched from the walls."
+   "Slavers started a snowslide to stop the salt caravan, then dug out the drivers one by one. The salt they left where it lay.",
+   "Slavers brought six cage wagons over the high pass in the snow, all of them empty. Nobody drags empty cages over a mountain without a plan.",
+   "Slavers chased a wedding party out onto Glass Lake. The ice held the guests, and did not hold the slavers' wagon.",
+   "Four goatherds held the hut at Wind Gap against twenty slavers until their firewood ran out. Nobody has seen them since."
   ],
   "texts": [
    {
-    "t": "In the Sun",
-    "l": "Slavers marched a line of chained fighters up to the gate and made them stand there in the sun, as a warning."
+    "t": "The Snowslide",
+    "l": "Slavers started a snowslide to stop the salt caravan, then dug out the drivers one by one. The salt they left where it lay."
    },
    {
-    "t": "Clubs for the Thralls",
-    "l": "The slave-takers have armed their own thralls with clubs and mean to send them at the walls first."
+    "t": "The Cage Wagons",
+    "l": "Slavers brought six cage wagons over the high pass in the snow, all of them empty. Nobody drags empty cages over a mountain without a plan."
    },
    {
-    "t": "A Call for Help",
-    "l": "A chained fighter in the slavers' line called out to the sentries for help, and was beaten for it."
+    "t": "The Frozen Lake",
+    "l": "Slavers chased a wedding party out onto Glass Lake. The ice held the guests, and did not hold the slavers' wagon."
    },
    {
-    "t": "The Parade",
-    "l": "Slavers paraded their chained warriors along the ditch, laughing, while the company watched from the walls."
+    "t": "The Mountain Hut",
+    "l": "Four goatherds held the hut at Wind Gap against twenty slavers until their firewood ran out. Nobody has seen them since."
    }
   ],
   "takes": [
@@ -366,30 +366,30 @@
  {
   "id": "RA-008",
   "raiders": "Slavers",
-  "tone": "slice",
-  "ai": "Slavers try to buy the fort's thralls cheap, then threaten to take them.",
+  "tone": "middle",
+  "ai": "Slavers hunt people through the wilds with hounds and nets.",
   "news": [
-   "A slaver came to the gate asking to buy the fort's thralls at a low price, and left swearing when he was turned away.",
-   "Slave-takers have been asking the villagers how many people sleep in the fort, and where the cells are.",
-   "A slaver's clerk left a price list at the gate, with a note that the price goes down to nothing if they come in.",
-   "Slavers bought the old barn by the road and are fitting it with chains. Everyone knows what it is for."
+   "Slavers with hounds have been driving the reed cutters deeper into the marsh. At night you can hear the dogs from the road.",
+   "A slaver and her dogs kept a honey gatherer up an oak for two days. She came down when the company patrol passed, not before.",
+   "The slavers had the woodcutters trapped on the gorge bridge, until one of the woodcutters cut it.",
+   "All night the slavers beat the woods with torches and drums, driving everyone toward the nets. The villagers of Ashwick went the other way."
   ],
   "texts": [
    {
-    "t": "Turned Away",
-    "l": "A slaver came to the gate asking to buy the fort's thralls at a low price, and left swearing when he was turned away."
+    "t": "The Marsh",
+    "l": "Slavers with hounds have been driving the reed cutters deeper into the marsh. At night you can hear the dogs from the road."
    },
    {
-    "t": "Questions in the Village",
-    "l": "Slave-takers have been asking the villagers how many people sleep in the fort, and where the cells are."
+    "t": "Up the Tree",
+    "l": "A slaver and her dogs kept a honey gatherer up an oak for two days. She came down when the company patrol passed, not before."
    },
    {
-    "t": "The Price List",
-    "l": "A slaver's clerk left a price list at the gate, with a note that the price goes down to nothing if they come in."
+    "t": "The Rope Bridge",
+    "l": "The slavers had the woodcutters trapped on the gorge bridge, until one of the woodcutters cut it."
    },
    {
-    "t": "The Barn by the Road",
-    "l": "Slavers bought the old barn by the road and are fitting it with chains. Everyone knows what it is for."
+    "t": "Torches in the Wood",
+    "l": "All night the slavers beat the woods with torches and drums, driving everyone toward the nets. The villagers of Ashwick went the other way."
    }
   ],
   "takes": [
@@ -418,30 +418,30 @@
  {
   "id": "RA-009",
   "raiders": "Slavers",
-  "tone": "middle",
-  "ai": "Slavers lay snares and nets on the paths around the fort.",
+  "tone": "hot",
+  "ai": "Slavers ride down a caravan in the dry lands.",
   "news": [
-   "A sentry stepped into a hidden snare on the path to the well; the slavers have been laying traps around the fort.",
-   "Nets were found strung between the trees on the woodcutters' path. The slave-takers are waiting for stragglers.",
-   "Slavers set a pit with a net over it on the river path, and nearly caught the company's water carrier.",
-   "The slaver band has been watching who leaves the fort alone, and when, and the captain has doubled the patrols."
+   "Slavers rode out of a dust storm and into the spice caravan before anyone could draw a sword. The dust hid how few of them there were.",
+   "The slavers were waiting at the only well for a day's ride. They let the caravan drink first.",
+   "The caravan tried to outrun the slavers across the flats. It was a good race, until the camels got tired.",
+   "The spice traders made a stand in the old temple. The slavers pulled it down around them, one pillar at a time."
   ],
   "texts": [
    {
-    "t": "The Snare",
-    "l": "A sentry stepped into a hidden snare on the path to the well; the slavers have been laying traps around the fort."
+    "t": "Out of the Dust",
+    "l": "Slavers rode out of a dust storm and into the spice caravan before anyone could draw a sword. The dust hid how few of them there were."
    },
    {
-    "t": "Nets in the Trees",
-    "l": "Nets were found strung between the trees on the woodcutters' path. The slave-takers are waiting for stragglers."
+    "t": "The Oasis",
+    "l": "The slavers were waiting at the only well for a day's ride. They let the caravan drink first."
    },
    {
-    "t": "The Pit",
-    "l": "Slavers set a pit with a net over it on the river path, and nearly caught the company's water carrier."
+    "t": "Running Camels",
+    "l": "The caravan tried to outrun the slavers across the flats. It was a good race, until the camels got tired."
    },
    {
-    "t": "Watching the Gate",
-    "l": "The slaver band has been watching who leaves the fort alone, and when, and the captain has doubled the patrols."
+    "t": "The Ruined Temple",
+    "l": "The spice traders made a stand in the old temple. The slavers pulled it down around them, one pillar at a time."
    }
   ],
   "takes": [
@@ -470,30 +470,30 @@
  {
   "id": "RA-010",
   "raiders": "Slavers",
-  "tone": "hot",
-  "ai": "A slaver warband storms toward the walls with chains and ladders.",
+  "tone": "middle",
+  "ai": "Slavers storm a village in the middle of its festival.",
   "news": [
-   "The slaver band has brought ladders and grappling hooks to the edge of the woods. Their attack will not wait long.",
-   "Slavers lit fires all along the treeline last night and beat on their shields until dawn.",
-   "The slaver captain swore at the gate that every soul in the fort would wear his chains by the next new moon.",
-   "More slave wagons joined the band outside. They have brought far more chains than a small raid would need."
+   "Slavers walked into the harvest wrestling at Dunmore and asked who had won. They wanted the strongest ones.",
+   "The slavers used the maypole ribbons to tie people up. The women of Elder Green have sworn never to dance around one again.",
+   "The lantern festival at Two Rivers ended when the slavers swam in under the lights. People thought they were part of the show.",
+   "Half the dancers at the winter masquerade turned out to be slavers. They took their masks off at midnight."
   ],
   "texts": [
    {
-    "t": "Ladders and Hooks",
-    "l": "The slaver band has brought ladders and grappling hooks to the edge of the woods. Their attack will not wait long."
+    "t": "The Wrestling Ring",
+    "l": "Slavers walked into the harvest wrestling at Dunmore and asked who had won. They wanted the strongest ones."
    },
    {
-    "t": "Fires and Shields",
-    "l": "Slavers lit fires all along the treeline last night and beat on their shields until dawn."
+    "t": "Under the Maypole",
+    "l": "The slavers used the maypole ribbons to tie people up. The women of Elder Green have sworn never to dance around one again."
    },
    {
-    "t": "Chains by the New Moon",
-    "l": "The slaver captain swore at the gate that every soul in the fort would wear his chains by the next new moon."
+    "t": "The Lantern Boats",
+    "l": "The lantern festival at Two Rivers ended when the slavers swam in under the lights. People thought they were part of the show."
    },
    {
-    "t": "More Wagons",
-    "l": "More slave wagons joined the band outside. They have brought far more chains than a small raid would need."
+    "t": "Masks Off",
+    "l": "Half the dancers at the winter masquerade turned out to be slavers. They took their masks off at midnight."
    }
   ],
   "takes": [
@@ -522,30 +522,30 @@
  {
   "id": "RA-011",
   "raiders": "Soldiers",
-  "tone": "middle",
-  "ai": "A drilled company of soldiers without a banner marches on the fort.",
+  "tone": "hot",
+  "ai": "Raiding soldiers break a defended bridge and take the road.",
   "news": [
-   "A company of soldiers with no banner marched out of the hills in step and made camp in sight of the walls.",
-   "Deserters from some lord's army have turned to raiding, and their sergeants are drilling them below the fort.",
-   "A shield line of hard-faced soldiers was seen on the road. Nobody knows who pays them, but they are headed here.",
-   "Soldiers set up a proper camp with ditches and pickets a mile off. These are not bandits; they know their work."
+   "A company of raiding soldiers broke the town militia on the stone bridge in one charge. They have no banner, and the road from there leads here.",
+   "Two soldier women swam the river in full gear and dropped the drawbridge from the inside. The rest of them simply walked across.",
+   "The soldiers went under the bridge while the militia watched the top of it. By the time anyone looked down it was over.",
+   "The smith's daughter held the middle of Harl Bridge alone while the town ran. The soldiers saluted her afterward, and took the town."
   ],
   "texts": [
    {
-    "t": "No Banner",
-    "l": "A company of soldiers with no banner marched out of the hills in step and made camp in sight of the walls."
+    "t": "The Bridge",
+    "l": "A company of raiding soldiers broke the town militia on the stone bridge in one charge. They have no banner, and the road from there leads here."
    },
    {
-    "t": "Drilled Below the Walls",
-    "l": "Deserters from some lord's army have turned to raiding, and their sergeants are drilling them below the fort."
+    "t": "The Drawbridge",
+    "l": "Two soldier women swam the river in full gear and dropped the drawbridge from the inside. The rest of them simply walked across."
    },
    {
-    "t": "The Shield Line",
-    "l": "A shield line of hard-faced soldiers was seen on the road. Nobody knows who pays them, but they are headed here."
+    "t": "Under the Arch",
+    "l": "The soldiers went under the bridge while the militia watched the top of it. By the time anyone looked down it was over."
    },
    {
-    "t": "A Proper Camp",
-    "l": "Soldiers set up a proper camp with ditches and pickets a mile off. These are not bandits; they know their work."
+    "t": "Holding the Middle",
+    "l": "The smith's daughter held the middle of Harl Bridge alone while the town ran. The soldiers saluted her afterward, and took the town."
    }
   ],
   "takes": [
@@ -574,30 +574,30 @@
  {
   "id": "RA-012",
   "raiders": "Soldiers",
-  "tone": "slice",
-  "ai": "A soldiers' chaplain comes to the gate to read the terms of surrender.",
+  "tone": "middle",
+  "ai": "Raiding soldiers sack a town and its stores.",
   "news": [
-   "A chaplain from the soldiers' camp came to the gate with a scroll and read out terms for the fort's surrender.",
-   "The soldiers sent a priest under a white flag to offer the company a choice: leave with their arms, or fight.",
-   "A soldier chaplain blessed the troops outside in full view of the walls, then pointed his staff at the fort.",
-   "The soldiers' chaplain asked to speak with the captain, and left saying he would pray for the fort's dead."
+   "The soldiers emptied the town granary at Westing in good order, with a sergeant counting the sacks. They burned what they could not carry.",
+   "The soldiers broke into the town armoury at Kelm before breakfast. They came out better dressed than they went in.",
+   "The soldiers ate the mayor of Brindle's dinner while they robbed his house. They told his wife the goose was dry.",
+   "A cart of burning straw took down the gate at Millford, and the soldiers came in behind it through the smoke."
   ],
   "texts": [
    {
-    "t": "The Terms",
-    "l": "A chaplain from the soldiers' camp came to the gate with a scroll and read out terms for the fort's surrender."
+    "t": "The Granary",
+    "l": "The soldiers emptied the town granary at Westing in good order, with a sergeant counting the sacks. They burned what they could not carry."
    },
    {
-    "t": "Under a White Flag",
-    "l": "The soldiers sent a priest under a white flag to offer the company a choice: leave with their arms, or fight."
+    "t": "The Armoury",
+    "l": "The soldiers broke into the town armoury at Kelm before breakfast. They came out better dressed than they went in."
    },
    {
-    "t": "The Blessing",
-    "l": "A soldier chaplain blessed the troops outside in full view of the walls, then pointed his staff at the fort."
+    "t": "The Mayor's Table",
+    "l": "The soldiers ate the mayor of Brindle's dinner while they robbed his house. They told his wife the goose was dry."
    },
    {
-    "t": "A Prayer for the Dead",
-    "l": "The soldiers' chaplain asked to speak with the captain, and left saying he would pray for the fort's dead."
+    "t": "The Town Gate",
+    "l": "A cart of burning straw took down the gate at Millford, and the soldiers came in behind it through the smoke."
    }
   ],
   "takes": [
@@ -627,29 +627,29 @@
   "id": "RA-013",
   "raiders": "Soldiers",
   "tone": "middle",
-  "ai": "Soldier crossbowmen pick off anyone who shows themselves on the walls.",
+  "ai": "Raiding soldiers bring up siege engines and smash what stands in the way.",
   "news": [
-   "Crossbow bolts came over the wall all afternoon. The soldiers outside have good aim and a lot of patience.",
-   "A soldier crossbowman hit the flagpole on the gate tower from the field. The sentries keep their heads down now.",
-   "The soldiers built a wooden screen in the field and their crossbowmen shoot from behind it at anyone on the wall.",
-   "The cook found a crossbow bolt in the soup pot this morning, shot clean over the wall from the soldiers' line."
+   "The soldiers have a ram with an iron boar's head, and have been using it on every door from here to the coast. It has not been beaten yet.",
+   "The women on the soldiers' catapult have been betting on what they can hit. Yesterday it was the church roof at Penn.",
+   "A siege tower crossed the valley at Corrin in the fog, and nobody believed the lookout until it was against the wall.",
+   "The soldiers got tired of waiting for the gate and went through the bakery instead. The baker was still inside."
   ],
   "texts": [
    {
-    "t": "Heads Down",
-    "l": "Crossbow bolts came over the wall all afternoon. The soldiers outside have good aim and a lot of patience."
+    "t": "The Ram",
+    "l": "The soldiers have a ram with an iron boar's head, and have been using it on every door from here to the coast. It has not been beaten yet."
    },
    {
-    "t": "The Flagpole",
-    "l": "A soldier crossbowman hit the flagpole on the gate tower from the field. The sentries keep their heads down now."
+    "t": "The Catapult",
+    "l": "The women on the soldiers' catapult have been betting on what they can hit. Yesterday it was the church roof at Penn."
    },
    {
-    "t": "Behind the Screen",
-    "l": "The soldiers built a wooden screen in the field and their crossbowmen shoot from behind it at anyone on the wall."
+    "t": "The Tower",
+    "l": "A siege tower crossed the valley at Corrin in the fog, and nobody believed the lookout until it was against the wall."
    },
    {
-    "t": "Bolt in the Soup",
-    "l": "The cook found a crossbow bolt in the soup pot this morning, shot clean over the wall from the soldiers' line."
+    "t": "Through the Wall",
+    "l": "The soldiers got tired of waiting for the gate and went through the bakery instead. The baker was still inside."
    }
   ],
   "takes": [
@@ -679,29 +679,29 @@
   "id": "RA-014",
   "raiders": "Soldiers",
   "tone": "hot",
-  "ai": "Soldiers dig trenches toward the walls to undermine the fort.",
+  "ai": "Raiding soldiers strike at night.",
   "news": [
-   "The soldiers outside have started digging. Their trench creeps a little closer to the walls every night.",
-   "Sappers from the soldiers' camp were seen hauling props and spades toward the corner tower.",
-   "The ground near the east wall shook last night. The soldiers are tunnelling, and the captain is worried.",
-   "The soldiers dig in shifts, day and night, stripped to the waist in the heat, and their trench grows by the hour."
+   "The soldiers came over the rooftops at Gale while the watch was looking at the road. They did not wake a single dog.",
+   "Deserters turned raiders are camped two valleys over, drinking and sharpening swords. Their captain was seen pointing at our hills.",
+   "The soldiers turned every horse in Barrow loose at midnight and rode through the middle of them. Nobody could tell who was who.",
+   "The soldiers put out the light at Grim Head and lit their own a mile down the coast. Two ships believed it."
   ],
   "texts": [
    {
-    "t": "The Trench",
-    "l": "The soldiers outside have started digging. Their trench creeps a little closer to the walls every night."
+    "t": "Over the Rooftops",
+    "l": "The soldiers came over the rooftops at Gale while the watch was looking at the road. They did not wake a single dog."
    },
    {
-    "t": "Props and Spades",
-    "l": "Sappers from the soldiers' camp were seen hauling props and spades toward the corner tower."
+    "t": "Camp at Night",
+    "l": "Deserters turned raiders are camped two valleys over, drinking and sharpening swords. Their captain was seen pointing at our hills."
    },
    {
-    "t": "The Shaking Ground",
-    "l": "The ground near the east wall shook last night. The soldiers are tunnelling, and the captain is worried."
+    "t": "The Horse Lines",
+    "l": "The soldiers turned every horse in Barrow loose at midnight and rode through the middle of them. Nobody could tell who was who."
    },
    {
-    "t": "Day and Night",
-    "l": "The soldiers dig in shifts, day and night, stripped to the waist in the heat, and their trench grows by the hour."
+    "t": "The Lighthouse",
+    "l": "The soldiers put out the light at Grim Head and lit their own a mile down the coast. Two ships believed it."
    }
   ],
   "takes": [
@@ -731,29 +731,29 @@
   "id": "RA-015",
   "raiders": "Soldiers",
   "tone": "middle",
-  "ai": "A sergeant of the raiding soldiers challenges the company's best to single combat.",
+  "ai": "Raiding soldiers ride through the harvest.",
   "news": [
-   "A soldier sergeant walked up to the gate alone and challenged the company's best fighter to a duel at dawn.",
-   "The raiding soldiers' champion stands in the field every morning, shield up, calling for someone to face him.",
-   "A soldier woman with two swords challenged any merc in the fort to come out and fight her, then sat down to wait.",
-   "The soldiers outside cheer their champion every morning, and the company is getting tired of hearing it."
+   "Raiding soldiers rode through the last standing wheat at Orrin, four abreast. The reapers hid in what was left.",
+   "Soldier women charged through the orchards at Sollen with the apples still on the trees. The pickers threw the apples back.",
+   "The soldiers drank the new wine at Castell straight from the treading vats, with the treaders still in them.",
+   "The farmers of Holm fought the soldiers with flails in the threshing barn. It went better than anyone expected, for a while."
   ],
   "texts": [
    {
-    "t": "The Challenge",
-    "l": "A soldier sergeant walked up to the gate alone and challenged the company's best fighter to a duel at dawn."
+    "t": "The Wheat Field",
+    "l": "Raiding soldiers rode through the last standing wheat at Orrin, four abreast. The reapers hid in what was left."
    },
    {
-    "t": "Shield Up",
-    "l": "The raiding soldiers' champion stands in the field every morning, shield up, calling for someone to face him."
+    "t": "The Orchard Charge",
+    "l": "Soldier women charged through the orchards at Sollen with the apples still on the trees. The pickers threw the apples back."
    },
    {
-    "t": "Two Swords",
-    "l": "A soldier woman with two swords challenged any merc in the fort to come out and fight her, then sat down to wait."
+    "t": "The Vintage",
+    "l": "The soldiers drank the new wine at Castell straight from the treading vats, with the treaders still in them."
    },
    {
-    "t": "The Cheering",
-    "l": "The soldiers outside cheer their champion every morning, and the company is getting tired of hearing it."
+    "t": "The Threshing Barn",
+    "l": "The farmers of Holm fought the soldiers with flails in the threshing barn. It went better than anyone expected, for a while."
    }
   ],
   "takes": [
@@ -783,29 +783,29 @@
   "id": "RA-016",
   "raiders": "Tribesmen",
   "tone": "hot",
-  "ai": "Tribal warriors with spears and war paint gather on the hills around the fort.",
+  "ai": "Hill tribes storm down out of the high country.",
   "news": [
-   "Tribal warriors in war paint lined the hilltops at sunrise and beat their spears on their shields.",
-   "A tribe from the far hills has come down to raid. Their drums have been going since last night.",
-   "Tribesmen were seen painting their faces at the stream below the fort, and singing war songs.",
-   "Warriors of a hill tribe circled the fort on foot all day, staying just out of bowshot, looking for a way in."
+   "The tribes came down the scree at Broken Tooth standing up, riding the stones like a wave. The miners dropped their picks and ran.",
+   "The spear sisters of the high tribes broke the toll post at Stag Pass before the keepers had their boots on. They kept the boots.",
+   "Hill tribes came down on the shepherds of the east slope, hundreds of spears all at once. The shepherds ran, and the spears kept coming.",
+   "The tribes cut the timber stacks loose above Pine Hollow and ran down behind the rolling logs. There was not much sawmill left to raid."
   ],
   "texts": [
    {
-    "t": "Hilltop Spears",
-    "l": "Tribal warriors in war paint lined the hilltops at sunrise and beat their spears on their shields."
+    "t": "The Scree Slope",
+    "l": "The tribes came down the scree at Broken Tooth standing up, riding the stones like a wave. The miners dropped their picks and ran."
    },
    {
-    "t": "The Drums",
-    "l": "A tribe from the far hills has come down to raid. Their drums have been going since last night."
+    "t": "The Spear Sisters",
+    "l": "The spear sisters of the high tribes broke the toll post at Stag Pass before the keepers had their boots on. They kept the boots."
    },
    {
-    "t": "War Paint at the Stream",
-    "l": "Tribesmen were seen painting their faces at the stream below the fort, and singing war songs."
+    "t": "Down the Hill",
+    "l": "Hill tribes came down on the shepherds of the east slope, hundreds of spears all at once. The shepherds ran, and the spears kept coming."
    },
    {
-    "t": "Circling",
-    "l": "Warriors of a hill tribe circled the fort on foot all day, staying just out of bowshot, looking for a way in."
+    "t": "The Logs",
+    "l": "The tribes cut the timber stacks loose above Pine Hollow and ran down behind the rolling logs. There was not much sawmill left to raid."
    }
   ],
   "takes": [
@@ -834,30 +834,30 @@
  {
   "id": "RA-017",
   "raiders": "Tribesmen",
-  "tone": "slice",
-  "ai": "A tribal shaman curses the fort from a stone circle on the hill.",
+  "tone": "hot",
+  "ai": "The tribes light a war fire and attack by its light.",
   "news": [
-   "A tribal shaman stood in the old stone circle on the hill and cursed the fort until his voice gave out.",
-   "Someone hung bundles of feathers and bones on the fort's gate in the night. The tribesmen's shaman left them.",
-   "The tribe's shaman burned something foul-smelling upwind of the fort, and the smoke drifted over the walls all day.",
-   "An old shaman woman of the hill tribe walked right up to the ditch, spat into it and walked away without a word."
+   "The tribes send runners ahead with burning spears now. By the time you see the second light, the first one is in your roof.",
+   "The women of the Ember tribe drum on the ruins until the ash stops falling, and then they go on to the next place.",
+   "The tribes lit a war fire on Bald Hill and danced around it until morning. The old folk say it burns only when a raid has been chosen.",
+   "The tribes rolled burning wheels down into Fairwater, one after another, and cheered for each one that hit something."
   ],
   "texts": [
    {
-    "t": "The Curse",
-    "l": "A tribal shaman stood in the old stone circle on the hill and cursed the fort until his voice gave out."
+    "t": "Fire Runners",
+    "l": "The tribes send runners ahead with burning spears now. By the time you see the second light, the first one is in your roof."
    },
    {
-    "t": "Bones on the Gate",
-    "l": "Someone hung bundles of feathers and bones on the fort's gate in the night. The tribesmen's shaman left them."
+    "t": "Ash and Drums",
+    "l": "The women of the Ember tribe drum on the ruins until the ash stops falling, and then they go on to the next place."
    },
    {
-    "t": "Foul Smoke",
-    "l": "The tribe's shaman burned something foul-smelling upwind of the fort, and the smoke drifted over the walls all day."
+    "t": "The War Fire",
+    "l": "The tribes lit a war fire on Bald Hill and danced around it until morning. The old folk say it burns only when a raid has been chosen."
    },
    {
-    "t": "Spat in the Ditch",
-    "l": "An old shaman woman of the hill tribe walked right up to the ditch, spat into it and walked away without a word."
+    "t": "The Burning Wheel",
+    "l": "The tribes rolled burning wheels down into Fairwater, one after another, and cheered for each one that hit something."
    }
   ],
   "takes": [
@@ -886,30 +886,30 @@
  {
   "id": "RA-018",
   "raiders": "Tribesmen",
-  "tone": "middle",
-  "ai": "Tribesmen with war hounds raid the fort's fields and herds.",
+  "tone": "hot",
+  "ai": "Tribes come down the river in canoes.",
   "news": [
-   "Tribesmen and their war hounds ran through the fort's fields at dawn, scattering the goats and trampling the rows.",
-   "The hill tribe's war hounds killed two of the fort's sheep in the night and left the rest bleating at the gate.",
-   "Tribal raiders drove off part of the herd and taunted the company from the far side of the river.",
-   "The farmhands came running in from the fields when the tribesmen's hounds came over the hill."
+   "The tribes paddled down out of the morning mist without a sound. The washing at Lower Ford was still on the line, and so was the man hanging it.",
+   "The river tribe shot the Howling Rapids to get round the guard post. The guards had always said it could not be done.",
+   "The tribes ran their canoes straight up the beach at Osier and were in the village before the bows stopped moving.",
+   "The fishermen stretched a chain across the river to stop the tribes. The tribes tied their canoes to it and climbed."
   ],
   "texts": [
    {
-    "t": "Through the Fields",
-    "l": "Tribesmen and their war hounds ran through the fort's fields at dawn, scattering the goats and trampling the rows."
+    "t": "Out of the Mist",
+    "l": "The tribes paddled down out of the morning mist without a sound. The washing at Lower Ford was still on the line, and so was the man hanging it."
    },
    {
-    "t": "Sheep at the Gate",
-    "l": "The hill tribe's war hounds killed two of the fort's sheep in the night and left the rest bleating at the gate."
+    "t": "The Rapids",
+    "l": "The river tribe shot the Howling Rapids to get round the guard post. The guards had always said it could not be done."
    },
    {
-    "t": "Across the River",
-    "l": "Tribal raiders drove off part of the herd and taunted the company from the far side of the river."
+    "t": "Landing Party",
+    "l": "The tribes ran their canoes straight up the beach at Osier and were in the village before the bows stopped moving."
    },
    {
-    "t": "Running In",
-    "l": "The farmhands came running in from the fields when the tribesmen's hounds came over the hill."
+    "t": "The Chain Across",
+    "l": "The fishermen stretched a chain across the river to stop the tribes. The tribes tied their canoes to it and climbed."
    }
   ],
   "takes": [
@@ -939,29 +939,29 @@
   "id": "RA-019",
   "raiders": "Tribesmen",
   "tone": "hot",
-  "ai": "Tribal javelin throwers harass the fort's walls in quick raids.",
+  "ai": "The tribes attack out of a storm.",
   "news": [
-   "Tribal javelin throwers ran up to the walls, threw, and were gone before the sentries could answer.",
-   "A javelin hit the gate tower's shutter this morning, thrown from farther away than anyone thought a man could throw.",
-   "Tribal raiders slipped up to the walls at dusk and left javelins stuck in the gate, a dare to come out.",
-   "The tribe's best throwers practise in the meadow below, and their javelins land closer to the walls each day."
+   "The storm broke over Hask just as the tribes did. The shaman out in front was laughing at the lightning.",
+   "The tribes climbed the sea cliff at Morne in the middle of the gale. The nuns had thought that side was safe.",
+   "It hailed stones as big as eggs when the tribes hit the horse fair. They had brought shields. Nobody else had.",
+   "The river burst its banks at Wend, and the tribes came in with the water. They took the boats people were trying to leave in."
   ],
   "texts": [
    {
-    "t": "Throw and Run",
-    "l": "Tribal javelin throwers ran up to the walls, threw, and were gone before the sentries could answer."
+    "t": "Thunder",
+    "l": "The storm broke over Hask just as the tribes did. The shaman out in front was laughing at the lightning."
    },
    {
-    "t": "The Shutter",
-    "l": "A javelin hit the gate tower's shutter this morning, thrown from farther away than anyone thought a man could throw."
+    "t": "The Sea Cliff",
+    "l": "The tribes climbed the sea cliff at Morne in the middle of the gale. The nuns had thought that side was safe."
    },
    {
-    "t": "Stuck in the Gate",
-    "l": "Tribal raiders slipped up to the walls at dusk and left javelins stuck in the gate, a dare to come out."
+    "t": "Hail",
+    "l": "It hailed stones as big as eggs when the tribes hit the horse fair. They had brought shields. Nobody else had."
    },
    {
-    "t": "Practice in the Meadow",
-    "l": "The tribe's best throwers practise in the meadow below, and their javelins land closer to the walls each day."
+    "t": "Into the Flood",
+    "l": "The river burst its banks at Wend, and the tribes came in with the water. They took the boats people were trying to leave in."
    }
   ],
   "takes": [
@@ -991,29 +991,29 @@
   "id": "RA-020",
   "raiders": "Tribesmen",
   "tone": "middle",
-  "ai": "A tribal war chief comes to the fort to demand tribute in cattle and iron.",
+  "ai": "The tribes raid the herds.",
   "news": [
-   "A tribal war chief came to the gate on foot and demanded cattle and iron as tribute, or his warriors would take both.",
-   "The hill tribe sent an envoy with a painted spear. The captain was told it means war unless tribute is paid.",
-   "A war chief of the tribes sat at the edge of the ditch all morning, waiting for the captain to come out and bargain.",
-   "The tribesmen say the fort sits on their old hunting ground, and they want it back, or paid for."
+   "The tribes drove the whole Barley herd through Barley itself. It was the quickest way out, they said.",
+   "Two women of the tribes stole four hundred goats from Upper Steading, and were heard arguing about whose idea it had been all the way up the hill.",
+   "The tribes took the best horses of the spring drive right out of the river, with the drovers still holding the ropes.",
+   "The tribes broke into the shearing barn at Fold and drove the sheep off half shorn. You can tell ours by the haircuts."
   ],
   "texts": [
    {
-    "t": "Tribute",
-    "l": "A tribal war chief came to the gate on foot and demanded cattle and iron as tribute, or his warriors would take both."
+    "t": "Stampede",
+    "l": "The tribes drove the whole Barley herd through Barley itself. It was the quickest way out, they said."
    },
    {
-    "t": "The Painted Spear",
-    "l": "The hill tribe sent an envoy with a painted spear. The captain was told it means war unless tribute is paid."
+    "t": "The Goat Thieves",
+    "l": "Two women of the tribes stole four hundred goats from Upper Steading, and were heard arguing about whose idea it had been all the way up the hill."
    },
    {
-    "t": "Waiting at the Ditch",
-    "l": "A war chief of the tribes sat at the edge of the ditch all morning, waiting for the captain to come out and bargain."
+    "t": "Horses at the River",
+    "l": "The tribes took the best horses of the spring drive right out of the river, with the drovers still holding the ropes."
    },
    {
-    "t": "Old Hunting Ground",
-    "l": "The tribesmen say the fort sits on their old hunting ground, and they want it back, or paid for."
+    "t": "The Wool Barn",
+    "l": "The tribes broke into the shearing barn at Fold and drove the sheep off half shorn. You can tell ours by the haircuts."
    }
   ],
   "takes": [
@@ -1043,29 +1043,29 @@
   "id": "RA-021",
   "raiders": "Beasts",
   "tone": "slice",
-  "ai": "A wolf pack circles the fort in the winter nights.",
+  "ai": "A hungry wolf pack runs through the settlements.",
   "news": [
-   "A wolf pack has been circling the fort at night. Their howling keeps the whole yard awake.",
-   "Wolf tracks ring the fort in the snow this morning, all of them leading back to the same patch of woods.",
-   "A huge grey wolf, bigger than the rest, was seen sitting on the ridge watching the gate at dusk.",
-   "The wolves took a goat from the pen in the night, and the dogs have not stopped barking since."
+   "The wolves came up the main street of Garrick at midnight, and the night watchman spent until dawn on top of the pump.",
+   "Wolves chased the midwife's sledge all the way from Pell. She drove, and her sister threw the sausages.",
+   "A wolf pack ran straight through the market at Oxley in the middle of the day. Whatever is driving them out of the hills, they are hungry and coming this way.",
+   "Wolves got into the hall at Tamsin on a singing night. The choir finished the song from up in the rafters."
   ],
   "texts": [
    {
-    "t": "Howling",
-    "l": "A wolf pack has been circling the fort at night. Their howling keeps the whole yard awake."
+    "t": "The Night Watch",
+    "l": "The wolves came up the main street of Garrick at midnight, and the night watchman spent until dawn on top of the pump."
    },
    {
-    "t": "Tracks in the Snow",
-    "l": "Wolf tracks ring the fort in the snow this morning, all of them leading back to the same patch of woods."
+    "t": "The Sledge",
+    "l": "Wolves chased the midwife's sledge all the way from Pell. She drove, and her sister threw the sausages."
    },
    {
-    "t": "The Grey One",
-    "l": "A huge grey wolf, bigger than the rest, was seen sitting on the ridge watching the gate at dusk."
+    "t": "Wolves in the Market",
+    "l": "A wolf pack ran straight through the market at Oxley in the middle of the day. Whatever is driving them out of the hills, they are hungry and coming this way."
    },
    {
-    "t": "The Empty Pen",
-    "l": "The wolves took a goat from the pen in the night, and the dogs have not stopped barking since."
+    "t": "Choir Practice",
+    "l": "Wolves got into the hall at Tamsin on a singing night. The choir finished the song from up in the rafters."
    }
   ],
   "takes": [
@@ -1094,30 +1094,30 @@
  {
   "id": "RA-022",
   "raiders": "Beasts",
-  "tone": "middle",
-  "ai": "A great bear smashes at the fort's stores in the night.",
+  "tone": "slice",
+  "ai": "A monstrous boar smashes its way across the country.",
   "news": [
-   "A great bear came over the low wall by the stores last night and broke open three barrels before it was chased off.",
-   "Bear claw marks were found on the storehouse door this morning, higher than a tall man can reach.",
-   "A mother bear and her cubs have been raiding the fort's honey and the berry patch outside the walls.",
-   "The sentries saw a bear the size of a cart walking the treeline at dusk, sniffing toward the fort."
+   "The big tusker went through the bathhouse at Stell without using the door, on either side. The men inside have asked us not to laugh.",
+   "The boar has been seen wearing Widow Anning's best tablecloth. It went through four gardens to get it, and nobody plans to ask for it back.",
+   "A boar the size of a cart tore through the vineyards at harvest and chased the pickers up the trees. It left a trail pointing our way.",
+   "The boar does not pay tolls. It does not use the bridge, either, so much as take it along."
   ],
   "texts": [
    {
-    "t": "The Barrels",
-    "l": "A great bear came over the low wall by the stores last night and broke open three barrels before it was chased off."
+    "t": "The Bathhouse Wall",
+    "l": "The big tusker went through the bathhouse at Stell without using the door, on either side. The men inside have asked us not to laugh."
    },
    {
-    "t": "Claw Marks",
-    "l": "Bear claw marks were found on the storehouse door this morning, higher than a tall man can reach."
+    "t": "The Laundry",
+    "l": "The boar has been seen wearing Widow Anning's best tablecloth. It went through four gardens to get it, and nobody plans to ask for it back."
    },
    {
-    "t": "Honey Thieves",
-    "l": "A mother bear and her cubs have been raiding the fort's honey and the berry patch outside the walls."
+    "t": "The Big Tusker",
+    "l": "A boar the size of a cart tore through the vineyards at harvest and chased the pickers up the trees. It left a trail pointing our way."
    },
    {
-    "t": "At the Treeline",
-    "l": "The sentries saw a bear the size of a cart walking the treeline at dusk, sniffing toward the fort."
+    "t": "The Bridge Toll",
+    "l": "The boar does not pay tolls. It does not use the bridge, either, so much as take it along."
    }
   ],
   "takes": [
@@ -1147,29 +1147,29 @@
   "id": "RA-023",
   "raiders": "Beasts",
   "tone": "slice",
-  "ai": "Wild boars tear up the fort's fields and charge anyone who comes near.",
+  "ai": "A giant bear tears its way into houses and stores.",
   "news": [
-   "A herd of wild boars tore up the vegetable rows outside the walls and charged the farmhand who tried to chase them.",
-   "A great tusked boar has made the fort's field its own, and nobody wants to go out and argue with it.",
-   "The boars rooted under the fence in the night and ate half the turnips before dawn.",
-   "Boars have been seen crossing the ford toward the fort every evening, the big one leading."
+   "A bear took the door off the mill at Tarn and ate everything that had flour in it. The miller was in the hopper the whole time.",
+   "The bear came to the honey fair at Lowen and won every prize, including the ones that were for cheese.",
+   "A bear has been through six kitchens between here and Moss End. It is getting better at latches.",
+   "The bear swam out to the Osk ferry and got on. Everyone else got off."
   ],
   "texts": [
    {
-    "t": "The Charge",
-    "l": "A herd of wild boars tore up the vegetable rows outside the walls and charged the farmhand who tried to chase them."
+    "t": "The Windmill Door",
+    "l": "A bear took the door off the mill at Tarn and ate everything that had flour in it. The miller was in the hopper the whole time."
    },
    {
-    "t": "The Big Tusker",
-    "l": "A great tusked boar has made the fort's field its own, and nobody wants to go out and argue with it."
+    "t": "The Honey Fair",
+    "l": "The bear came to the honey fair at Lowen and won every prize, including the ones that were for cheese."
    },
    {
-    "t": "Under the Fence",
-    "l": "The boars rooted under the fence in the night and ate half the turnips before dawn."
+    "t": "In the Kitchen Again",
+    "l": "A bear has been through six kitchens between here and Moss End. It is getting better at latches."
    },
    {
-    "t": "Crossing the Ford",
-    "l": "Boars have been seen crossing the ford toward the fort every evening, the big one leading."
+    "t": "The Ferry Bear",
+    "l": "The bear swam out to the Osk ferry and got on. Everyone else got off."
    }
   ],
   "takes": [
@@ -1199,29 +1199,29 @@
   "id": "RA-024",
   "raiders": "Beasts",
   "tone": "middle",
-  "ai": "A pack leader drives hungry beasts against the fort in a hard winter.",
+  "ai": "A white wolf leads the beasts of the mountains down in the hard winter.",
   "news": [
-   "The winter is hard in the hills, and the beasts are hungry. Wolves and boars have been seen together near the walls.",
-   "A white wolf leads the pack now, and the beasts move like an army under it, closer to the fort every night.",
-   "Something big has the animals of the hills on the move, and they are all coming down toward the fort.",
-   "The hunters came back early: every trail in the woods leads toward the fort, and the beasts are thick on them."
+   "Every trapper in the north tells the same story now: a white wolf as tall as a horse, and everything with teeth running behind it.",
+   "Two furriers hid from the pack in an ice cave at Sorrow Peak. It turned out to be where the pack lives.",
+   "The beasts came down the pass road in the middle of a blizzard, wolves and bears side by side. The road wardens are still counting each other.",
+   "The beasts have taken the mill at Cold Ford. Smoke still comes out of the chimney, and nobody can explain it."
   ],
   "texts": [
    {
-    "t": "Hungry Winter",
-    "l": "The winter is hard in the hills, and the beasts are hungry. Wolves and boars have been seen together near the walls."
-   },
-   {
     "t": "The White Wolf",
-    "l": "A white wolf leads the pack now, and the beasts move like an army under it, closer to the fort every night."
+    "l": "Every trapper in the north tells the same story now: a white wolf as tall as a horse, and everything with teeth running behind it."
    },
    {
-    "t": "On the Move",
-    "l": "Something big has the animals of the hills on the move, and they are all coming down toward the fort."
+    "t": "The Ice Cave",
+    "l": "Two furriers hid from the pack in an ice cave at Sorrow Peak. It turned out to be where the pack lives."
    },
    {
-    "t": "The Hunters Return",
-    "l": "The hunters came back early: every trail in the woods leads toward the fort, and the beasts are thick on them."
+    "t": "The Mountain Gate",
+    "l": "The beasts came down the pass road in the middle of a blizzard, wolves and bears side by side. The road wardens are still counting each other."
+   },
+   {
+    "t": "The Frozen Mill",
+    "l": "The beasts have taken the mill at Cold Ford. Smoke still comes out of the chimney, and nobody can explain it."
    }
   ],
   "takes": [
@@ -1250,30 +1250,30 @@
  {
   "id": "RA-025",
   "raiders": "Beasts",
-  "tone": "hot",
-  "ai": "A savage beast-pack attacks the fort at the height of summer.",
+  "tone": "middle",
+  "ai": "Maddened beasts overrun a camp in the wilds.",
   "news": [
-   "In the summer heat a pack of mad beasts came out of the marsh and threw itself at the fort's gate.",
-   "A boar and a bear were seen fighting in the field below the walls, and the winner turned toward the fort.",
-   "Beasts gone wild in the drought have been attacking anything that moves near the fort's well.",
-   "The heat has driven the animals of the hills mad, and they come at the walls in the middle of the day."
+   "The hunters at Deep Vale went out after one bear. The forest sent back everything it had.",
+   "The herb women of Larch were bathing when the wildcats came down to the pool. They saved the herbs and one towel.",
+   "The streams are dry in the hills, and the beasts have gone mad with it. Anyone carrying water had better carry a spear too.",
+   "A hundred stags ran through the charcoal camp at Hern with their heads down. Nothing was chasing them that anyone could see."
   ],
   "texts": [
    {
-    "t": "At the Gate",
-    "l": "In the summer heat a pack of mad beasts came out of the marsh and threw itself at the fort's gate."
+    "t": "The Hunting Camp",
+    "l": "The hunters at Deep Vale went out after one bear. The forest sent back everything it had."
    },
    {
-    "t": "The Fight Below",
-    "l": "A boar and a bear were seen fighting in the field below the walls, and the winner turned toward the fort."
+    "t": "The Bathing Pool",
+    "l": "The herb women of Larch were bathing when the wildcats came down to the pool. They saved the herbs and one towel."
    },
    {
-    "t": "At the Well",
-    "l": "Beasts gone wild in the drought have been attacking anything that moves near the fort's well."
+    "t": "The Summer Drought",
+    "l": "The streams are dry in the hills, and the beasts have gone mad with it. Anyone carrying water had better carry a spear too."
    },
    {
-    "t": "Midday Attack",
-    "l": "The heat has driven the animals of the hills mad, and they come at the walls in the middle of the day."
+    "t": "Charge of the Stags",
+    "l": "A hundred stags ran through the charcoal camp at Hern with their heads down. Nothing was chasing them that anyone could see."
    }
   ],
   "takes": [
