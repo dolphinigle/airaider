@@ -6,10 +6,16 @@
   "reference_count": 3,
   "verified_all_sample_links": true,
   "render_preview_available": false,
-  "sequence": 4,
+  "sequence": 5,
   "license_correction": "D-1103 point 1582",
   "additional_library_count": 3,
   "base_candidate_count": 8,
   "quest_candidate_count": 4,
-  "reuse_count": 2
+  "reuse_count": 2,
+  "library_priority": [
+    "MusMus",
+    "YouFulca",
+    "CreatorChords / Alexander Nakarada"
+  ],
+  "library_comparison_verified": true
 }

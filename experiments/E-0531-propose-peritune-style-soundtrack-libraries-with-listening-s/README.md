@@ -19,6 +19,8 @@ Review original publisher catalog and license pages for H/MIX Gallery, Hagali, O
 
 ## Result
 
+The designer clarified that the recommendation should lead with **libraries**, not individual songs (D-1103 point 1590). The Page now begins with a ranked comparison: MusMus for selected base/village folk, YouFulca for broader RPG scenes and battles, and CreatorChords / Alexander Nakarada as a supporting existing source. First new library: MusMus; if adding two, pair it with YouFulca. Sample tracks remain illustrations of that direction. The whole catalogs are not treated as uniformly fitting or cleared by one generic label.
+
 The expanded [GPT Page](https://chatgpt.com/space/page_5e7d2ce87cf481918d6c4fa51a5d621b) now proposes **12 new recordings: eight base candidates and four quest candidates**, retaining three PeriTune references. All twelve are absent from the current catalog by their original source pages; MusMus and YouFulca have no shipped artist entries. D-1103 point 1587 records the return to music selection after E-0532's completed permissions audit. No game music is changed by this proposal.
 
 The first base audition is **Harvest!! → Seven Farmers → Marked → Take a Rest**. Further base auditions are Country Life, Nostalgia of the Wheat Fields, Town at Supper and Kind Celtic Loop. Quest auditions are Guiding Forest, The Magic Shop on Main Street, In a Kingdom Far to the East and Frost. English names for Japanese-only titles are descriptive translations; originals remain beside them. All scene/season assignments are recommendations from publisher descriptions, instrumentation and tags, awaiting the designer's listening read.
@@ -31,7 +33,7 @@ For the two MacLeod exploration slots, propose the already-shipped PeriTune Holy
 
 Primary source checks on 2026-12-16: [MusMus catalog](https://musmus.main.jp/bgm_11.html), [Seven Farmers catalog](https://musmus.main.jp/music_img1_07.html), [MusMus terms](https://musmus.main.jp/info.html), [YouFulca terms](https://youfulca.com/kiyaku_jp/), each YouFulca source in samples.json, and [Marked](https://creatorchords.com/music/marked/), [Kind Celtic Loop](https://creatorchords.com/music/kind-celtic-loop/), [Frost](https://creatorchords.com/music/frost/). Existing PeriTune proposals use [Holy Place](https://peritune.com/blog/2019/04/05/holy_place/) and [Labyrinth](https://peritune.com/blog/2015/11/01/labyrinth/).
 
-Samples remain official audition links; no audio was mirrored, altered or supplied to an AI reader. MusMus video URLs were extracted from the relevant official title sections; YouTube playback was not available to the browser text tool, so source catalog links remain beside them. Page sequence 4 was read back against the complete intended text; all twelve sample links and the five automatically sized normal-layout tables were confirmed. No rendered Page/player preview is exposed, so actual playback and subjective fit remain unverified.
+Samples remain official audition links; no audio was mirrored, altered or supplied to an AI reader. MusMus video URLs were extracted from the relevant official title sections; YouTube playback was not available to the browser text tool, so source catalog links remain beside them. Page sequence 5, including the added library comparison, was read back against the complete intended text; all twelve sample links and the six automatically sized normal-layout tables were confirmed. No rendered Page/player preview is exposed, so actual playback and subjective fit remain unverified.
 
 ## Verdict
 

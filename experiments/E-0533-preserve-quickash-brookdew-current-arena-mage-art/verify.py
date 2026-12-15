@@ -1,6 +1,7 @@
 """Verify the selected exact copy and additive catalog change against its recorded baseline."""
 import hashlib
 import json
+import os
 from pathlib import Path
 import subprocess
 
@@ -9,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 BASELINE = '0ec1a955b'
 LOOK = 'elf-man/thrall-magic-6'
 SOURCE = Path.home() / 'airaider-assets/gen/c1773-mxoynohy'
-TARGET = Path('/tmp/airaider-quickash-assets/v6/merc-looks') / LOOK
+TARGET = Path(os.environ.get('AIRAIDER_PROMOTION_ASSETS', str(Path.home() / 'airaider/assets/v6/merc-looks'))) / LOOK
 read = lambda path: json.loads(path.read_text())
 def before(path):
     return json.loads(subprocess.check_output(['git', 'show', BASELINE + ':' + path], cwd=ROOT))

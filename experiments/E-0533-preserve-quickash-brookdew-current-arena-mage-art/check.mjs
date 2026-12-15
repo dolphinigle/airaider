@@ -11,8 +11,9 @@ try {
   const receipt = await page.evaluate(async () => {
     const { artBase, mercFace, mercPlay } = await import('/src/web/look.ts');
     const { sharedLookId } = await import('/src/unitart/shared.ts');
-    const unit = { traits: [{ kind: 'race', name: 'elf' }, { kind: 'gender', name: 'man' }], skills: { Elemental: { star: 5, level: 1, xp: 0 } }, archetypes: ['humble', 'deceitful'], disposition: 'Schemer', thrall: true, art: 'elf-man/thrall-magic', heightCm: 183 };
+    const unit = { traits: [{ kind: 'race', name: 'elf' }, { kind: 'gender', name: 'man' }, { kind: 'style', name: 'Elemental', skill: 'Magic' }], skills: { Magic: { star: 5, level: 1, xp: 0 } }, archetypes: ['humble', 'deceitful'], disposition: 'Schemer', thrall: true, art: 'elf-man/thrall-magic', heightCm: 183 };
     const id = sharedLookId(unit), base = artBase(unit);
+    if (id !== 'elf-man/thrall-magic-6' || base !== 'img/units/shared/elf-man/thrall-magic-6') throw Error(JSON.stringify({id,base}));
     const suffixes = ['splash', 'face', 'face-happy', 'face-serious', 'face-shocked', 'idle', 'idle-b', 'walk', 'walk-b', 'rest', 'rest-b', 'work', 'work-b', 'leisure', 'serious', 'celebrate', 'hurt', 'windup', 'attack'];
     const images = [];
     for (const suffix of suffixes) {

@@ -1,6 +1,14 @@
 # Airaider music library proposal
 
-**Keep PeriTune as the foundation.** For new base music, my first choices to audition are **Harvest!!**, **Seven Farmers**, **Marked** and **Take a Rest**. They cover lively folk, rural ensemble, medieval folk and a calmer village. Add selected MusMus and YouFulca pieces alongside unused Alexander Nakarada tracks offered under free CC BY licenses.
+**My recommendation is to add MusMus and YouFulca as the two new libraries.** Keep PeriTune as the main musical identity. Use CreatorChords / Alexander Nakarada as a supporting source already represented in the game.
+
+| Priority | Library | Why I would use it | Limits |
+| --- | --- | --- | --- |
+| 1 | **[MusMus](https://musmus.main.jp/music_game.html)** | First place I would search for the base replacements: selected folk ensembles, rural daily life, villages and gentle fantasy. | Its whole catalog also includes jazz, modern music and electronic cues; select the matching part. Free commercial BGM with credit under [custom terms](https://musmus.main.jp/info.html). |
+| 2 | **[YouFulca](https://youfulca.com/music_assets/)**, formerly Wingless Seraph | Broader JRPG coverage: towns, countryside, regional settlements, exploration and battles. My next library for expanding the world’s music. | Select original unrestricted materials; exclude RPG Maker-only assets and Touhou arrangements. Free commercial-game use under [custom terms](https://youfulca.com/kiyaku_jp/). |
+| 3 | **[CreatorChords / Alexander Nakarada](https://creatorchords.com/music/?genre=Celtic)** | Celtic and medieval folk as a supporting palette. Familiar alongside our existing Nakarada pieces. | Already used in our game, so it is a further search within an existing source. Confirm each exact work’s free CC BY grant; paid credit-free tiers are alternatives. Some catalog music is much heavier or more cinematic. |
+
+**If choosing one new library, I would start with MusMus for the base. If adding two, pair it with YouFulca for broader RPG scenes.** This is my ranking of where to curate next, not an endorsement of every track in either catalog. The samples below illustrate those library choices.
 
 This shortlist proposes **12 new recordings: eight base candidates and four quest candidates**, plus two existing PeriTune recordings to reuse in the Kevin MacLeod quest slots. All 12 are absent from the current catalog. It is an audition batch toward replacing the 122 MacLeod recordings and expanding the soundtrack; no tracks have been installed.
 
