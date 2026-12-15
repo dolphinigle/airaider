@@ -5,7 +5,7 @@ date: 2026-12-15
 status: done
 type: lab
 question: Does the current obvious-defects procedure yield a good enough eight-look thrall pilot to reopen bulk production?
-verdict: Eight attempts finished, five archived and four eligible to install. Add a retained-key gate before bulk review.
+verdict: Eight sets drawn, five archived, four installed and verified. Bulk uses a new background check before vision.
 decisions: [D-1270]
 commit:
 ---
@@ -28,12 +28,12 @@ The service started Dec 15 at 10:02:44 UTC (17:02:44 WIB). Source requests ran f
 | Dragonkin man Crafting-2 | Sprite hold. Work B measured 84.1% of idle in the native report and its standing landmarks did not clear the gate. | Held |
 | Orc woman Artistry-3 | Native hold. Celebrate touched its cell edge, so the look stopped before vision. | Held |
 | Easterner man Tailoring-3 | Sprite hold. The saved response was invalid JSON. | Held |
-| Elf woman Mining-3 | Verified and archived | Eligible |
-| Westerner man Doctor-4 | Verified and archived | Eligible |
-| Wolfkin woman Alchemy-5 | Verified and archived | Eligible |
-| Southerner man Smithing-4 | Verified and archived | Eligible |
+| Elf woman Mining-3 | Verified and archived | Installed |
+| Westerner man Doctor-4 | Verified and archived | Installed |
+| Wolfkin woman Alchemy-5 | Verified and archived | Installed |
+| Southerner man Smithing-4 | Verified and archived | Installed |
 
-Six usable responses had no obvious-defect flags. Portrait and splash visual review remain pending. The production receipt records five archived deliveries of 21 files each. Four qualify for installation. No installation receipt was present at filing. Capture SHA-256 `3e78a9a8f4d483e1828a71dcc283ce34e967449b4afa3165e272aedcc5f3d261`, the terminal receipt, exact archived deliveries and combined review evidence are under E-0508/raw/fresh-thrall-pilot-v1/.
+Six usable responses had no obvious-defect flags. Portrait and splash visual review remain pending. The production receipt records five archived deliveries of 21 files each. Four installed on Dec 15 at 17:15:25 WIB with media commit `bccdf194455b578c98361e8d8bcf604da3a53542` and registry commit `e8a2bf9fa9146c86dfcc97b9bd80f50d02e4ef72`. All 84 runtime files matched their delivery hashes. The game selected the correct IDs and installed bases for all 11 mapped disposition entries. Capture SHA-256 `3e78a9a8f4d483e1828a71dcc283ce34e967449b4afa3165e272aedcc5f3d261`, the terminal receipt, exact archived deliveries and combined review evidence are under E-0508/raw/fresh-thrall-pilot-v1/.
 
 The post-run code audit covered 112 sprite exports from all eight looks. Catkin Leisure alone had strict retained-key hits: 515 fully opaque pixels by the E-0462 detector. The native replay found a corresponding 405-pixel component bounded by a dark ring that the pocket keyer skipped at its 400-pixel cap. The broad hue signal also appeared in unrelated exports. A scratch, in-memory cap probe cleared the leisure residue with changes confined to that native cell. The probe supplies evidence for a gate and did not change the source, deliveries or reviews. See [audit_pilot_magenta.py](audit_pilot_magenta.py) and raw/magenta-residual-audit/.
 
@@ -47,13 +47,24 @@ python3 -B experiments/E-0530-*/audit_pilot_magenta.py \
 
 ## Verdict
 
-Proceed under D-1270 once a strict retained-key code gate protects new sprite exports before their first combined review and publication. Keep ambiguous patches on hold. Preserve the Catkin source and archived receipt, exclude its delivery from game installation, and keep the other three holds. This pilot authorizes no repeat review and records no bulk launch.
+Proceed under D-1270. The four installed sets cover four different trades and both the middle and heavy categories of gear. The early holds came from separate size, edge and response checks. The new production gate checks final sprite exports for retained background before their first combined review. Its chosen threshold is 64 connected pixels with alpha at least 250 matching the strict E-0462 detector. Replaying all 112 sprites caught only the Catkin Leisure defect. Keep ambiguous patches on hold. Preserve the Catkin source and archived receipt, exclude its delivery from game installation, and keep the other three holds. This pilot authorizes no repeat review and records no bulk launch.
 
 ## Handoff between services
 
 E-0508's new pilot uses `airaider-e0508-thrall-pilot-v1.service` with the capture, status and work directory under `raw/fresh-thrall-pilot-v1/`. E-0506's verified-index.json is a receipt for archived media. The playable set needs a second step through [install_thralls.py](install_thralls.py). Save its cumulative publication result at `work/installation.json` with verified IDs, media_commit and registry_commit. Use that path as the independent monitor's installation setting. The archive, installation and monitor must agree on the same cohort.
 
-The first candidate list exposed combat rows with unrelated work trades. Use eight noncombat trade rows for the pilot. Check the four combat groups against D-1103 points 1518 and 1519 before preparing their fresh bulk inputs. Preserve the original captures and all prior art.
+The bulk service `airaider-e0508-thrall-production-v1.service` started at 17:14:57 WIB. The frozen inputs and status are in E-0508/raw/fresh-thrall-production-v1. Capture `905dcb747cfbaa7dc76ac50f27845d331cec03f91d775bc038c31e9ff2ec11d4` binds 1,439 untouched IDs disjoint from the eight trial IDs, catalog revision `804bfb8816cf331c8690c4c3d7ac4226df539c5b`, four disjoint slots, the obvious-defects review and the retained background check. Subscription ceiling for bulk is 2,878 source calls and 1,439 first combined reads, with zero paid API calls. Use [thrall-rollout.py](../E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/thrall-rollout.py) for this frozen procedure. Keep every source and receipt. The trial and production trees are separate.
+
+The two-minute monitor, hourly report and [game publisher](publish-thralls.py) all use `~/.config/airaider/e0530-thrall-monitor.json`. The runner reports the archive count. Check `work/installation.json` for actual installed IDs and both Git commits. The game publisher batches 12 verified looks and flushes the remainder at completion. A resumed session can read the current evidence from the project root.
+
+```sh
+systemctl --user show airaider-e0508-thrall-production-v1.service -p ActiveState -p NRestarts
+journalctl --user -u airaider-e0508-thrall-production-v1.service -u airaider-e0530-thrall-publisher.service -n 12 --no-pager
+head -22 ~/.local/state/airaider/e0530-thrall-fast.json
+head -22 ~/.local/state/airaider/e0530-thrall-hourly.json
+```
+
+Continue the existing controller. A source or review with an uncertain outcome stays held. Wait for an official quota reset when recorded. A new controller must be disjoint from all admitted work. At completion follow [the art archive handoff](../../tools/art-archive/README.md).
 
 ## Catalog correction for future combat sets
 
