@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for E-0530 thrall sets ready to install
+
+[Timer]
+OnActiveSec=11s
+OnUnitInactiveSec=2min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

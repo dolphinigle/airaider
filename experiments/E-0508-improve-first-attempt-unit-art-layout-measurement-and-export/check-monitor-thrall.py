@@ -141,6 +141,31 @@ class ThrallMonitorTest(unittest.TestCase):
             thrall.repair_guard()
             self.assertEqual(run.call_args.args[0][-2:], [thrall.GUARD_TIMER, thrall.GUARD_SERVICE])
 
+    def test_monitor_reports_confirmed_exclusions_without_rewriting_passing_results(self):
+        bare = LOOKS[0].removeprefix('thrall/')
+        put(self.first / 'result.json', {'stage': 'verified', 'look': LOOKS[0]}, NOW - 70)
+        originals = {}
+        for role in ('splash', 'sheet'):
+            name = f'{role}.png'
+            put(self.first / name, {'fixture': role}, NOW - 100)
+            originals[name] = sha256((self.first / name).read_bytes()).hexdigest()
+            put(self.first / f'{role}-outcome.json', {'returncode': 0, 'sha256': {name: originals[name]}}, NOW - 99)
+        export = self.first / 'u-idle.webp'
+        put(export, {'fixture': 'export'}, NOW - 80)
+        exports = {export.name: sha256(export.read_bytes()).hexdigest()}
+        put(self.work / 'verified-index.json', {bare: {'mediaCommit': 'c' * 40, 'sha256': exports}}, NOW - 50)
+        put(self.work / 'installation-exclusions.json', {'capture_sha256': self.config['capture_sha256'],
+            'confirmed_by': 'codex', 'excluded': {bare: {'reason': 'Fixture defect',
+            'original_sha256': originals, 'export_sha256': exports}}}, NOW)
+        report = thrall.check(self.config, 'fast', NOW, True)
+        self.assertEqual((report['passed'], report['archived'], report['excluded'], report['eligible']), (1, 1, 1, 0))
+        self.assertEqual(report['excluded_looks'], [bare])
+        self.assertEqual(thrall.monitor.read(self.first / 'result.json')['stage'], 'verified')
+        put(export, {'fixture': 'changed'}, NOW + 1)
+        report = thrall.check(self.config, 'fast', NOW + 1, True)
+        self.assertEqual(report['state'], 'invalid export audit')
+        self.assertIsNone(report['eligible'])
+
 
 if __name__ == '__main__':
     unittest.main()

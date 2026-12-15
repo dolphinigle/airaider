@@ -9,10 +9,13 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import sys
 from time import time
 
 
 monitor = import_module('monitor-merc')
+sys.path.append(str(next(Path(__file__).resolve().parent.parent.glob('E-0530-*'))))
+audit = import_module('audit_thralls')
 LOOK_ID = re.compile(r'thrall/[a-z0-9-]+/[a-z0-9-]+')
 SHA256 = re.compile(r'[0-9a-f]{64}')
 COMMIT = re.compile(r'[0-9a-f]{40}')
@@ -26,7 +29,8 @@ WAIT_STATES = ('daily image quota wait', 'weekly quota wait')
 RETRY_STATES = ('blocked on prerequisite', 'subscription access wait', 'process restart wait',
                 'progress restart wait', 'integrity wait', 'authentication wait')
 QUIET = ('complete', 'stopped', 'quota wait')
-METRICS = ('finished', 'held', 'passed', 'archived', 'published', 'remaining', 'native_roles', 'vision_reads')
+METRICS = ('finished', 'held', 'passed', 'archived', 'published', 'excluded', 'eligible',
+           'remaining', 'native_roles', 'vision_reads')
 
 
 def receipt_progress(work: Path, keys, installation=None):
@@ -92,7 +96,7 @@ def receipt_progress(work: Path, keys, installation=None):
             elif local:
                 in_flight.append((local, key, 'local sprite processing'))
     return {'finished': finished, 'held': held, 'passed': passed, 'archived': len(archived & verified),
-            'published': len(published & verified),
+            'published': len(published & verified), 'published_looks': sorted(published & verified),
             'remaining': len(keys) - finished, 'native_roles': native_roles, 'vision_reads': vision_reads,
             'latest_receipt_epoch': latest, 'latest_publication_epoch': last_publication,
             'latest_archive_epoch': latest_archive, 'oldest_unarchived_epoch': min(unarchived, default=0),
@@ -145,7 +149,8 @@ def observe(config, capture, plan, service, now):
         return {'state': 'binding', 'detail': 'The running command does not match the thrall capture.'}
     run = capture.parent
     installation = Path(config['installation']) if 'installation' in config else None
-    progress = receipt_progress(Path(plan['work']), plan['keys'], installation)
+    work = Path(plan['work'])
+    progress = receipt_progress(work, plan['keys'], installation)
     status = monitor.read(run / 'status.json')
     final = monitor.read(run / 'finished.json')
     sealed = final and (final.get('capture_sha256') == expected and final.get('state') == 'complete'
@@ -158,6 +163,24 @@ def observe(config, capture, plan, service, now):
         service.get('ActiveState'), sealed, armed_at, now)
     if final and not sealed and state not in ('stopped', 'quota wait'):
         state, detail = 'invalid final receipt', 'The runner final receipt does not match the bound thrall outcomes.'
+    installed = {key.removeprefix('thrall/') for key in progress.pop('published_looks')}
+    valid_audit = True
+    try:
+        audit_sha, excluded = audit.inspect(work, expected, plan['keys'], monitor.read(work / 'verified-index.json'))
+    except (OSError, ValueError, TypeError, KeyError, AttributeError):
+        audit_sha, excluded = None, {}
+        valid_audit = False
+        if state not in ('stopped', 'quota wait'):
+            state, detail = 'invalid export audit', 'Could not validate the supplemental thrall export exclusions.'
+    installed_excluded = sorted(installed & excluded.keys())
+    if installed_excluded:
+        state, detail = 'installed exclusion conflict', 'A confirmed defect affects an already installed thrall set.'
+    if not audit_sha and plan['pilot'] and state == 'complete':
+        detail += ' The human-confirmed export audit is pending.'
+    progress.update(excluded=len(excluded) if valid_audit else None,
+                    eligible=progress['passed'] - len(excluded) if valid_audit else None,
+                    excluded_looks=sorted(excluded), installed_excluded=installed_excluded,
+                    audit_sha256=audit_sha, audit_valid=valid_audit)
     return {'state': state, 'detail': detail, 'resume_epoch': resume, 'runner_state': status.get('state'),
             'unit': plan['unit'], 'pilot': plan['pilot'],
             'progress_anchor_epoch': max(armed_at, progress['latest_receipt_epoch']), **progress}
@@ -166,7 +189,8 @@ def observe(config, capture, plan, service, now):
 def hourly_report(current, previous, guard, guard_active):
     now = current['checked_epoch']
     for_capture = previous.get('capture_sha256') == current['capture_sha256']
-    delta = {key: current[key] - previous[key] for key in METRICS if for_capture and key in current and key in previous}
+    delta = {key: current[key] - previous[key] for key in METRICS
+             if for_capture and type(current.get(key)) is int and type(previous.get(key)) is int}
     elapsed = now - previous['checked_epoch'] if delta else None
     guarded = (guard_active and guard.get('capture_sha256') == current['capture_sha256']
                and -10 <= now - guard.get('checked_epoch', 0) <= GUARD_MAX_AGE)

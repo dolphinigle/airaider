@@ -396,6 +396,7 @@ Rules:
 - **A stricter visual threshold can dominate an art queue’s held results.** In 612 completed mercs, visual findings were the sole gate for 290 of 413 holds and accompanied failed standing landmarks on 15 more. The receipt audit measured old decisions rather than a pixel-verified defect rate. The designer narrowed future visual flags to clearly visible defects. (E-0508)
 - **Order-sensitive strings can suppress a valid sprite-height review after JSON key sorting.** One saved merc report had the expected standing candidates, but serialized role order made eligible() return none, so its first Luna call never ran. Compare structured role/value evidence independent of key order; retain the original hold until the correction is tested. (E-0508)
 - **A rough event list written star by star leaves each family stuck at one or two stars (pairs only at 1★, quests stop at 3★); plan the list by family across the stars, and size it by eligibility, since a company sees only 57-87% of it** (E-0515)
+- **An obvious-defects sprite review can miss an opaque retained magenta pocket.** The E-0530 pilot had one strict hit across 112 exported sprites, from a native component that exceeded the keyer cap. Keep a strict retained-key gate before the first combined review and preserve prior receipts. (E-0530)
 
 ## Open
 

@@ -1,0 +1,12 @@
+[Unit]
+Description=Install verified E-0530 thrall deliveries
+ConditionPathExists=%h/.config/airaider/e0530-thrall-monitor.json
+
+[Service]
+Type=oneshot
+WorkingDirectory=%h/airaider/2
+TimeoutStartSec=15min
+TimeoutStopSec=20s
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+UnsetEnvironment=OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID PYTHONPATH PYTHONHOME
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0530-test-eight-fresh-thrall-looks-before-resuming-offline-produc/publish-thralls.py %h/.config/airaider/e0530-thrall-monitor.json
