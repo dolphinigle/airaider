@@ -98,3 +98,15 @@
   background: #ff9f1a; box-shadow: 0 0 0 1px var(--dark); pointer-events: none; z-index: 2; }
 @keyframes tc-idle { 50% { box-shadow: 0 0 0 1px var(--dark), 0 0 0 3px #ff9f1a, 0 0 10px 3px rgb(255 159 26 / .55); } }
 @media (prefers-reduced-motion: reduce) { .tcard[data-idle]:not(.held):not(.squad) .k-pc-face { animation: none; } }
+
+/* D-1103 point 1591: the sort menu floats to the left of the controls, over the board (the panel keeps its width) */
+.trayp-ctl { z-index: 5; }
+.tray-sortm { position: absolute; right: calc(100% + 6px); top: 0; z-index: 40; width: 232px; padding: 6px; display: grid; gap: 6px;
+  background: var(--card); border: 1px solid var(--gold); border-radius: var(--r); box-shadow: 0 6px 18px rgba(0,0,0,.35); }
+.tray-sortm-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 4px; }
+.tray-sortm-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 4px; }
+.tray-sortm-b { min-height: 32px; border: 1px solid var(--edge); border-radius: var(--r); background: var(--paper, transparent); font-size: 18px; cursor: pointer; color: var(--ink); }
+.tray-sortm-b.wide { font: 600 var(--t-xs)/1.1 var(--sans, inherit); }
+.tray-sortm-b:hover { border-color: var(--gold); }
+.tray-sortm-b.on { background: var(--dark); border-color: var(--dark); color: var(--dark-ink); }
+.tray-sortm-b:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }

@@ -9,11 +9,12 @@
 // What is held, or a refusal in the engine's words, floats in a strip beside the panel. The whole panel takes a drop (unassign, out
 // of the squad). Display only: every press is a listed choice (tray/drag.tsx, tray/drops.ts), every number the engine's.
 
-import { useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
+import { useEffect, useMemo, useState, type KeyboardEvent as ReactKeyboardEvent, type MouseEvent as ReactMouseEvent } from 'react';
 import type { Choice, GameState, Merc, Quest } from '../../engine/types';
 import type { HungerLine, PlanRow } from '../../engine/index';
 import { NEED_GLYPH, RESOURCE_GLYPH, supported, buildingKey, effLevel, fightMerc, goodGlyph, injuryLabel, levelSummary, matchups, maxHp, power, weekPlan } from '../../engine/index';
-import { findChoice } from '../look';
+import { SKILL_ICON, findChoice } from '../look';
+import { ALL_SKILLS, type SkillName } from '../../engine/data';
 import { ChoiceBtn } from '../ui';
 import { Chip, PortraitCard, num, tip, useUnitCard } from '../kit';
 import { useTrayDrag, useTrayOver } from './drag';
@@ -23,7 +24,11 @@ import './tray.css';
 
 type Send = (c: Choice) => void;
 type Filter = 'all' | 'idle' | 'hurt' | 'level' | 'thralls';
-type Sort = 'place' | 'power' | 'level';
+// D-1103 point 1591 (the designer: "for the merc list on the right add a way to sort, e.g., by skill etc. make sure the ui isnt enlarged,
+// so probably a filter / sort button that when click expands or somethg"): a skill sort, `skill:<name>`, picked from the sort button's menu
+type Sort = 'place' | 'power' | 'level' | `skill:${SkillName}`;
+const skillOf = (k: Sort): SkillName | null => (k.startsWith('skill:') ? (k.slice(6) as SkillName) : null);
+const skillLv = (m: Merc, k: SkillName): number => (m.skills[k] ? effLevel(m, k) : 0); // the level it works or fights at (D-0346), 0 without it
 
 /** The fit sort (display only, the quest board's old picker): has the quest's Weak type, then the summed levels of its check skills. */
 export function fitScore(s: GameState, m: Merc, q: Quest): number {
@@ -113,8 +118,9 @@ function Card({ s, m, f, q, inSquad, sortKey }: { s: GameState; m: Merc; f: Card
   // on a 64 px photo only a few characters fit beside the level: the icon alone for a workplace and the number alone for power; the
   // words ("⚔ 42", "🥕 Farm") show from the 112 px photo up (tray.css)
   const rk = f.row?.kind, bld = (rk === 'work' || rk === 'rest') ? f.row?.building ?? (rk === 'rest' ? 'Infirmary' : '') : '';
-  const keyIc = sortKey === 'power' ? (m.thrall ? '⛓' : '⚔') : sortKey === 'level' ? '' : bld ? buildingKey(s, bld).icon : '';
-  const keyTx = sortKey === 'power' ? (m.thrall ? '' : num(power(s, m))) : sortKey === 'level' ? '' // the level is always at the top right
+  const sk = skillOf(sortKey); // a skill sort shows that skill's level (point 1591)
+  const keyIc = sk ? SKILL_ICON[sk] ?? '' : sortKey === 'power' ? (m.thrall ? '⛓' : '⚔') : sortKey === 'level' ? '' : bld ? buildingKey(s, bld).icon : '';
+  const keyTx = sk ? (m.skills[sk] ? num(Math.round(skillLv(m, sk) * 10) / 10) : '–') : sortKey === 'power' ? (m.thrall ? '' : num(power(s, m))) : sortKey === 'level' ? '' // the level is always at the top right
     : rk === 'idle' ? 'Idle' : bld ? bld : rk === 'teach' ? 'Teach' : rk === 'study' ? 'Study' : rk === 'quest' ? 'Quest' : rk === 'loan' ? 'Loan' : '';
   const keyWide = sortKey === 'place' && !!bld; // a workplace's name: only where the photo is wide enough
   const lines = [m.thrall ? `⛓ ${m.name}` : m.name, `Level ${m.level} of ${supported(m)} its ${m.thrall ? 'Terror' : 'Morale'} supports · ❤ ${num(m.hp)}/${num(maxHp(m))}${q && !m.thrall ? ` · ⚔ ${num(power(s, m))}` : ''}`,
@@ -183,6 +189,8 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
     const ia = facts.rows.get(a.id)?.kind === 'idle', ib = facts.rows.get(b.id)?.kind === 'idle';
     if (ia !== ib) return ia ? -1 : 1; // D-1103 point 1098, the designer: "idle mercs should be at the top" (every sort)
     if (sort === 'level') return b.level - a.level || pw.get(b.id)! - pw.get(a.id)!;
+    const sk = skillOf(sort);
+    if (sk) return skillLv(b, sk) - skillLv(a, sk) || (b.skills[sk]?.star ?? 0) - (a.skills[sk]?.star ?? 0) || pw.get(b.id)! - pw.get(a.id)!;
     return (q ? (fit.get(b.id) ?? 0) - (fit.get(a.id) ?? 0) : 0) || pw.get(b.id)! - pw.get(a.id)!;
   });
   const squad = new Set(s.quest.plan.squad);
@@ -193,7 +201,15 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
   const sorts: { key: Sort; icon: string; label: string }[] = [
     { key: 'place', icon: '📍', label: 'Place' }, { key: 'power', icon: '⚔', label: q ? 'Fit' : 'Power' }, { key: 'level', icon: '⤒', label: 'Level' },
   ];
-  const at = sorts.findIndex(x => x.key === sort), cur = sorts[at]!, nextSort = sorts[(at + 1) % sorts.length]!;
+  const cs0 = skillOf(sort), cur = cs0 ? { key: sort, icon: SKILL_ICON[cs0] ?? '★', label: cs0 } : sorts.find(x => x.key === sort)!;
+  const [menu, setMenu] = useState(false);
+  const pickSort = (k: Sort): void => { setSort(k); setMenu(false); };
+  useEffect(() => { // a click anywhere else, or Escape, closes the menu
+    if (!menu) return;
+    const close = (): void => setMenu(false), key = (e: KeyboardEvent): void => { if (e.key === 'Escape') setMenu(false); };
+    window.addEventListener('click', close); window.addEventListener('keydown', key);
+    return () => { window.removeEventListener('click', close); window.removeEventListener('keydown', key); };
+  }, [menu]);
   const none = FILTERS.find(f => f.key === active)!.none;
   return (
     <aside className={`trayp${side ? ' jobs' : ''}${benchOk ? ' can' : ''}`} data-drop="bench" data-testid="tray" aria-label="Mercs"
@@ -211,8 +227,15 @@ export function Tray({ s, cs }: { s: GameState; cs: Choice[] }) {
         {shownFilters.map(f => <button key={f.key} type="button" className={`tray-b${active === f.key ? ' on' : ''}`} aria-pressed={active === f.key} data-testid={`tray-f-${f.key}`}
           aria-label={`${f.label}: ${units.filter(is[f.key]).length}`} {...tip([f.label, 'show only these'])}
           onClick={e => { e.stopPropagation(); setFilter(f.key); }}><span className={f.key === 'all' ? 'tray-all' : 'tray-ic'} aria-hidden="true">{f.icon}</span><b>{units.filter(is[f.key]).length}</b></button>)}
-        <button type="button" className="tray-b tray-sort" data-testid="tray-sort" aria-label={`Sort: ${cur.label}, next ${nextSort.label}`} {...tip(['Sort', `now ${cur.label}; click for ${nextSort.label}`])}
-          onClick={e => { e.stopPropagation(); setSort(nextSort.key); }}><span className="tray-ic" aria-hidden="true">{cur.icon}</span><span className="tray-sl">{cur.label}</span></button>
+        <button type="button" className={`tray-b tray-sort${menu ? ' on' : ''}`} data-testid="tray-sort" aria-label={`Sort: ${cur.label}; open the sort menu`} aria-expanded={menu} {...tip(['Sort', `now ${cur.label}; click to pick a sort`])}
+          onClick={e => { e.stopPropagation(); setMenu(x => !x); }}><span className="tray-ic" aria-hidden="true">{cur.icon}</span><span className="tray-sl">{cur.label}</span></button>
+        {/* point 1591: the sort menu floats beside the panel (the tray keeps its size): Place, Power (Fit), Level, then every skill */}
+        {menu && <div className="tray-sortm" data-testid="tray-sortm" role="menu" aria-label="Sort by" onClick={e => e.stopPropagation()} onKeyDown={e => { if (e.key === 'Escape') setMenu(false); }}>
+          <div className="tray-sortm-row">{sorts.map(x => <button key={x.key} type="button" role="menuitemradio" aria-checked={sort === x.key} className={`tray-sortm-b wide${sort === x.key ? ' on' : ''}`} data-testid={`tray-sort-${x.key}`}
+            onClick={() => pickSort(x.key)}><span aria-hidden="true">{x.icon}</span> {x.label}</button>)}</div>
+          <div className="tray-sortm-grid">{ALL_SKILLS.map(k => { const key: Sort = `skill:${k}`; return <button key={k} type="button" role="menuitemradio" aria-checked={sort === key} aria-label={k}
+            className={`tray-sortm-b${sort === key ? ' on' : ''}`} data-testid={`tray-sort-skill-${k}`} {...tip([k, 'sort by its level'])} onClick={() => pickSort(key)}><span aria-hidden="true">{SKILL_ICON[k] ?? '★'}</span></button>; })}</div>
+        </div>}
       </div></>}
     </aside>
   );
