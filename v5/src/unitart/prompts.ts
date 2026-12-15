@@ -8,9 +8,10 @@ import { colourText as colorText, DEFAULT_FACES, DEFAULT_VIGNETTE } from './edit
 
 /** Call 1: images/generations, no template. */
 /** D-1103 point 1599 (the designer: "i think just make splash arts into full arts now, no longer transparency stuffs", "we want it to be high
- *  quality"): an opaque square, the splash a finished 1152x1536 (3:4) illustration at left, four 384 px faces on flat magenta at right. Was
- *  1024x1024, transparent, the splash's setting fading out: the transparent output draws softer (E-0462 measured it on the sheets). */
-export const SPLASH_SIZE = '1536x1536';
+ *  quality"): an opaque 1024 square, the splash a finished 768x1024 (3:4) illustration at left, four 256 px faces on flat magenta at right.
+ *  Was transparent, the splash's setting fading out: the transparent output draws softer (E-0462 measured it on the sheets). Point 1600: the size
+ *  stays 1024x1024 ("high quality means no blurs from art style", not resolution). */
+export const SPLASH_SIZE = '1024x1024';
 /** Call 2: images/edits on the template (separators and stand-ins, one file for every unit), with call 1's image as the look reference. */
 export const SHEET_SIZE = '1280x1008';
 /** t-v76.png with its clear px made flat magenta (#FF00FF; E-0462 t-K-mag.png): the sheet is drawn opaque on magenta (D-1103 point 1057). */
@@ -110,10 +111,10 @@ function fullSplashPrompt(sp: ArtSpec): string {
     `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a finished full-scene splash illustration on the left and four face portraits of the same character in a column on the right.`,
     `Subject: ${subjectFull(sp, false)}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
-    'Layout: the image is 1536 by 1536 pixels. The only cyan (#00FFFF) line in it is ONE thin straight vertical separator line running from the top edge to the bottom edge, exactly three quarters of the way across. Left of it, the splash fills its whole part (1152 pixels wide, 1536 tall) like a finished poster. Right of it is the faces column (384 pixels wide). Nothing crosses the separator line.',
+    'Layout: the image is 1024 by 1024 pixels. The only cyan (#00FFFF) line in it is ONE thin straight vertical separator line running from the top edge to the bottom edge, exactly three quarters of the way across. Left of it, the splash fills its whole part (768 pixels wide, 1024 tall) like a finished poster. Right of it is the faces column (256 pixels wide). Nothing crosses the separator line.',
     `Splash: at full-body distance with the camera near chest height, the character is the large, clear centre of the picture. Show the whole figure from hair, ears or horns to soles, standing a little back in the scene: a clear band of the setting, about a tenth of the picture, lies above the highest point of the figure (raised hands and weapons included) and another of open ground lies below the feet. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the splash. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
     `Scene: ${setting}. The splash is set in this place, a complete background behind and around the character, with ground under the feet. ${SCENE_INK}`,
-    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 320 pixels wide in the middle of the column, the shoulders ending inside it, with clear plain magenta on all four sides of every portrait and no lines between them. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
+    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 215 pixels wide in the middle of the column, the shoulders ending inside it, with clear plain magenta on all four sides of every portrait and no lines between them. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
     cap(layers(sp)),
     NO_TEXT,

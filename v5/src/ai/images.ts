@@ -1,6 +1,6 @@
 // D-1215 (docs/design/unit-art.md sections 4-6): the regenerate's three OpenAI calls, Node only (the key never reaches the browser).
 //   callOpenaiJson  chat completions in JSON mode at a given reasoning effort (the look write: gpt-6-luna, medium; E-0429 write.py ask)
-//   generateImage   images/generations 1536x1536, opaque (the splash and faces; E-0429 sep.mjs, D-1103 point 1599)
+//   generateImage   images/generations 1024x1024, opaque (the splash and faces; E-0429 sep.mjs, D-1103 point 1599)
 //   editImage       images/edits on input images (the sprite sheet on the template; E-0429 sepsheet.mjs)
 // Images: gpt-image-2.5-sunburst at the picked quality (medium by default; D-1103 point 1559), transparent background, png out; called direct, never batch (D-0581: in-game).
 // Prices as E-0429 logged them. `f` is the fetch to use (tests pass a stub; no OpenAI call runs in a unit test).
@@ -63,7 +63,7 @@ async function imageReply(r: Response): Promise<{ png: Buffer; usage: ImageUsage
 
 /** images/generations: one 1024x1024 transparent png at quality medium. */
 /** D-1103 point 1599: the game asks for 'opaque' (the splash a full illustration, the faces on magenta): transparent output draws softer. */
-export function generateImage(key: string, prompt: string, f: Fetch = fetch, size = '1024x1024', timeoutMs = 300_000, quality: GptQuality = IMAGE_QUALITY, background: 'transparent' | 'opaque' = 'transparent') {
+export function generateImage(key: string, prompt: string, f: Fetch = fetch, size = '1024x1024', timeoutMs = 180_000, quality: GptQuality = IMAGE_QUALITY, background: 'transparent' | 'opaque' = 'transparent') {
   return timed(timeoutMs, async signal => imageReply(await f(`${IMAGES_URL}/generations`, {
     method: 'POST', signal, headers: { 'content-type': 'application/json', authorization: `Bearer ${key}` },
     body: JSON.stringify({ model: IMAGE_MODEL, prompt, size, quality, n: 1, background, output_format: 'png' }),

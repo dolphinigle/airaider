@@ -4,7 +4,7 @@ figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands
 
   python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>] [--part all|splash|sheet]
 
-Reads <rundir>/splash.png (the splash and four faces; opaque 1536x1536 since D-1103 point 1599, transparent 1024x1024 before) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
+Reads <rundir>/splash.png (the splash and four faces; 1024x1024, opaque since D-1103 point 1599, transparent before) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
 2.2773 px a cm, the lowest figure row on y 501; a part with nothing drawn gets a blank file and a flag), idle-ruler.jpg, u.fx.json
 and u-overlay.jpg (tools/fx-read.py's checks and writer), report.json.

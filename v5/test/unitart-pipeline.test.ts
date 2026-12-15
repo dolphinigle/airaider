@@ -188,7 +188,7 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(steps.map(s => s[2])).toEqual(STEP_LABELS.look);
     expect(steps.map(s => s[0])).toEqual(STEP_LABELS.look.map((_, i) => i + 1));
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']); // no sheet call
-    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'opaque', size: '1536x1536' }); // D-1103 point 1599: a full illustration
+    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'opaque', size: '1024x1024' }); // D-1103 point 1599: a full illustration
     const chat = JSON.parse(asked[0]!.body as string);
     expect(chat).toMatchObject({ model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } });
     expect(logged.map(x => x.kind)).toEqual(['art-look', 'art-splash']);
