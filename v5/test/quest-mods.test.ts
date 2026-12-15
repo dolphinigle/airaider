@@ -195,7 +195,7 @@ describe('D-1006: the War Room ladder; D-1001: easy cards carry items; D-1002: t
   it('an easy card takes items like any other', () => {
     const s = mediumGame(6), e = s.quest.board.find(q => q.difficulty === 'easy')!;
     const a = (s.base.buildings[P.items.building] = makeBuilding(P.items.building));
-    a.nodes['special:Bandages'] = 1; s.stock.herbs = 99;
+    a.nodes['special:Climbing rope'] = 1; s.stock.rope = 99; // D-1103 point 1583
     s.quest.plan = { quest: e.id, squad: [s.roster.mercs[0]!.id] };
     expect(answers(s, e, BATTLE_ITEMS[0]!)).toBeDefined();
     expect(P.items.easySlots).toBe(true);

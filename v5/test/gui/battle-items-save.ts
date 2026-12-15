@@ -1,6 +1,6 @@
 // Writes the game test/gui/battle-items.mjs plays (D-1119: battle items show when they act): seed 4's week 1 on the quest board, the War
 // Room open to hard quests, the Arsenal built with every T1-T3 item unlocked and its goods in stock, the medium card at quest level 1, the
-// squad filled, Bandages on the first merc and a Healing draught on the second (that merc at 45% HP, so the draught fires early).
+// squad filled, a Climbing rope (D-1103 point 1583; was the Bandages) on the first merc and a Healing draught on the second (that merc at 45% HP, so the draught fires early).
 //   npx tsx test/gui/battle-items-save.ts <dir> [seed]  →  <dir>/battle-items.json
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -28,7 +28,7 @@ q.level = 1;
 s = step(s, { t: 'selectQuest', quest: q.id }).state;
 s = step(s, { t: 'fillSquad' }).state;
 const [m1, m2] = s.quest.plan.squad;
-for (const [unit, item] of [[m1, 'bandages'], [m2, 'draught']] as const) if (unit) s = step(s, { t: 'packItem', unit, item }).state;
+for (const [unit, item] of [[m1, 'rope'], [m2, 'draught']] as const) if (unit) s = step(s, { t: 'packItem', unit, item }).state;
 const d = s.roster.mercs.find(m => m.id === m2);
 if (d) d.hp = Math.round(maxHp(d) * 0.45);
 writeFileSync(join(dir, 'battle-items.json'), JSON.stringify(s));

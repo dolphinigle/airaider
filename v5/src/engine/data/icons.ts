@@ -91,7 +91,7 @@ export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '�
  * T2 items and the T4 ones their own; a T3 family its good's (coatings poison, charms, ward scrolls magic scrolls, bombs).
  */
 const ITEM_OWN: Record<string, string> = {
-  bandages: '🩹', whetstone: '🪨', jack: '🦺', map: '🗺️', draught: '🧪', salts: '🧂',
+  rope: '🪢', whetstone: '🪨', jack: '🦺', map: '🗺️', draught: '🧪', salts: '🧂',
   'turn-undead': '☀️', melting: '🔥', incense: '🪔', smoke: '💨',
 };
 const ITEM_FAMILY: Record<string, string> = { poison: '☠️', charms: '🧿', 'magic scrolls': '📜', bombs: '💣' };

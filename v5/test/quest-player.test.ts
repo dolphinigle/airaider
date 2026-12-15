@@ -231,7 +231,7 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
 
   it('the Healing draught and Smelling salts pop on their carrier with the stage\'s look, their sound and a log line naming them', () => {
     const seen: Record<string, number> = { draught: 0, salts: 0 };
-    for (const seed of SEEDS) for (const p of packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] })) {
+    for (const seed of SEEDS) for (const p of packed(seed, 2, ['rope', 'draught', 'salts'], { hp: [null, 12, 1] })) {
       const heals = p.events.filter((e): e is Extract<GameEvent, { t: 'heal' }> => e.t === 'heal' && !!e.cause);
       const steps = itemSteps(p.items), stage = looks(p.items), u = uis(p.items);
       for (const e of heals) {
@@ -250,11 +250,11 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
     expect(seen.draught).toBeGreaterThan(0); expect(seen.salts).toBeGreaterThan(0);
   });
 
-  it('the draught and salts fire once a quest; the Bandages never heal (D-1103 point 1407)', () => {
+  it('the draught and salts fire once a quest; the Climbing rope never heals (D-1103 point 1583; it replaced the Bandages)', () => {
     for (const seed of SEEDS) {
-      const all = packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] }).flatMap(p => p.events);
+      const all = packed(seed, 2, ['rope', 'draught', 'salts'], { hp: [null, 12, 1] }).flatMap(p => p.events);
       for (const c of ['draught', 'salts']) expect(all.filter(e => e.t === 'heal' && e.cause === c).length).toBeLessThanOrEqual(1);
-      expect(all.some(e => e.t === 'heal' && e.cause === 'bandages')).toBe(false);
+      expect(all.some(e => e.t === 'heal' && e.cause === 'rope')).toBe(false);
     }
   });
 
@@ -311,7 +311,7 @@ describe('the quest player shows battle items as they act (D-1119)', () => {
 
   it('the text UI prints a line for each item moment too (text-UI parity)', () => {
     const lines: string[] = [];
-    for (const seed of SEEDS) for (const p of packed(seed, 2, ['bandages', 'draught', 'salts'], { hp: [null, 12, 1] })) for (const e of p.events) lines.push(...itemLines(e));
+    for (const seed of SEEDS) for (const p of packed(seed, 2, ['rope', 'draught', 'salts'], { hp: [null, 12, 1] })) for (const e of p.events) lines.push(...itemLines(e));
     expect(lines.some(l => l.includes('🧪 Healing draught'))).toBe(true);
     expect(lines.some(l => l.includes('🧂 Smelling salts') && l.includes('stands back up'))).toBe(true);
     const passive: string[] = [];

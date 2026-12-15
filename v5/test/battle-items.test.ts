@@ -14,7 +14,7 @@ import { runFight } from '../src/engine/fight/sim';
 import { fightLine, healShare, questMaxHp, softens } from '../src/engine/fight';
 import { cardSize, makeBoard, weeklyDiffs } from '../src/engine/quest/board';
 import { arsenalE, canPack, itemCost, itemOptions, itemSlots, packCost, unlockedItems } from '../src/engine/quest/items';
-import { checkChance, checkItem, hurtOne } from '../src/engine/quest/run';
+import { checkChance, checkItem } from '../src/engine/quest/run';
 import { dealtStar } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
 import { openHard, openMedium, openNightmare } from './unlock-helpers';
@@ -155,17 +155,17 @@ describe('D-0978: the Arsenal', () => {
     expect(nodeCost('Arsenal', nodeDef('Arsenal', 'special:Bombs')!, 0).gold).toBeGreaterThan(0);
   });
   it('one upgrade a T1, T2 or T4 item, one a whole T3 group; only bought upgrades unlock, and the Whetstone comes with the building', () => {
-    const s = arsenal(newGame({ seed: 2 }), 3, ['Bandages', 'Bombs']);
+    const s = arsenal(newGame({ seed: 2 }), 3, ['Climbing rope', 'Bombs']);
     // D-1103 point 788: the Whetstone is unlocked with the Arsenal, no upgrade
-    expect(unlockedItems(s).map(d => d.id)).toEqual(['bandages', 'whetstone', 'bomb-physical', 'bomb-spirit', 'bomb-chaos']); // R99: Shrapnel, Spirit, Dark
+    expect(unlockedItems(s).map(d => d.id)).toEqual(['rope', 'whetstone', 'bomb-physical', 'bomb-spirit', 'bomb-chaos']); // R99: Shrapnel, Spirit, Dark
     expect(unlockedItems(newGame({ seed: 2 }))).toEqual([]); // no Arsenal, no items
   });
   it('its E divides each item\'s goods (x 1/E), as the Warehouse\'s does', () => {
-    const s = arsenal(newGame({ seed: 2 }), 1, ['Bandages']), q = { wp: 10 } as Quest, d = BATTLE_ITEM.bandages!; // D-1019: an item's upkeep is its tier's share of a merc's WP on the card
-    const one = itemCost(s, q, d).herbs!; // D-1006: Bandages take herbs
-    expect(one).toBeCloseTo(Math.ceil((P.quest.itemWp[d.tier - 1]! * 10) / goodValue('herbs') * 10) / 10);
+    const s = arsenal(newGame({ seed: 2 }), 1, ['Climbing rope']), q = { wp: 10 } as Quest, d = BATTLE_ITEM.rope!; // D-1019: an item's upkeep is its tier's share of a merc's WP on the card
+    const one = itemCost(s, q, d).rope!; // D-1103 point 1583: the Climbing rope takes rope
+    expect(one).toBeCloseTo(Math.ceil((P.quest.itemWp[d.tier - 1]! * 10) / goodValue('rope') * 10) / 10);
     arsenal(s, 4, []);
-    expect(itemCost(s, q, d).herbs!).toBeLessThan(one);
+    expect(itemCost(s, q, d).rope!).toBeLessThan(one);
     // a T4 softener splits its share between its essence and its other good (D-1003: Coating: Melting)
     expect(Object.keys(itemCost(s, q, BATTLE_ITEM.melting!))).toEqual(['fire essence', 'poison']);
   });
@@ -174,33 +174,33 @@ describe('D-0978: the Arsenal', () => {
 describe('D-0993: battle items are picked on the quest screen; their upkeep comes out of the week\'s stock', () => {
   it('a medium quest lists a squad merc\'s pickable items; D-1001: an easy quest has item slots too', () => {
     let { s, q } = picked();
-    arsenal(s, 1, ['Bandages']);
-    s.stock.herbs = 50;
+    arsenal(s, 1, ['Climbing rope']);
+    s.stock.rope = 50;
     const n = s.roster.mercs.findIndex(m => m.id === s.quest.plan.squad[0]) + 1;
     expect(choices(s).map(c => c.id)).toContain(`it${n}k1`);
-    expect(itemOptions(s, s.quest.plan.squad[0]!)[0]).toMatchObject({ id: 'bandages', ok: true });
+    expect(itemOptions(s, s.quest.plan.squad[0]!)[0]).toMatchObject({ id: 'rope', ok: true });
     expect(q.difficulty).toBe('medium');
     const e = s.quest.board.find(x => x.difficulty === 'easy')!;
     s = go(s, { t: 'selectQuest', quest: e.id });
     if (!s.quest.plan.squad.length) s = go(s, { t: 'squad', unit: s.roster.mercs[0]!.id, op: 'add' });
     expect(itemSlots(e)).toBe(true);
-    expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.item === 'bandages')).toBe(true);
+    expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.item === 'rope')).toBe(true);
   });
   it('an item the stock cannot cover is not listed and reads why (greyed); the pack counts the other mercs\' picks first', () => {
     let { s, q } = picked();
-    arsenal(s, 1, ['Bandages']);
+    arsenal(s, 1, ['Padded jack']); // a T1 item two mercs may both carry (one Climbing rope a quest, D-1103 point 1583)
     const [a, b] = s.quest.plan.squad as [string, string];
-    const need = itemCost(s, q, BATTLE_ITEM.bandages!).herbs!;
-    s.stock.herbs = need * 1.5; // one pack's worth, not two
-    expect(canPack(s, q, a, BATTLE_ITEM.bandages!).ok).toBe(true);
-    s = go(s, { t: 'packItem', unit: a, item: 'bandages' });
-    const o = itemOptions(s, b).find(x => x.id === 'bandages')!;
+    const need = itemCost(s, q, BATTLE_ITEM.jack!).hides!;
+    s.stock.hides = need * 1.5; // one pack's worth, not two
+    expect(canPack(s, q, a, BATTLE_ITEM.jack!).ok).toBe(true);
+    s = go(s, { t: 'packItem', unit: a, item: 'jack' });
+    const o = itemOptions(s, b).find(x => x.id === 'jack')!;
     expect(o.ok).toBe(false);
-    expect(o.why).toMatch(/needs .* herbs, you have/);
-    expect(o.short).toEqual({ herbs: Math.ceil(need - need * 0.5 - 1e-9) }); // D-1103 point 1315: what it lacks, whole units, for the Market shortcut
-    expect(itemOptions(s, a).find(x => x.id === 'bandages')!.short).toEqual({}); // packed: nothing lacking
-    expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.unit === b && c.cmd.item === 'bandages')).toBe(false);
-    expect(step(s, { t: 'packItem', unit: b, item: 'bandages' }).events.some(e => e.t === 'error')).toBe(true);
+    expect(o.why).toMatch(/needs .* hides, you have/);
+    expect(o.short).toEqual({ hides: Math.ceil(need - need * 0.5 - 1e-9) }); // D-1103 point 1315: what it lacks, whole units, for the Market shortcut
+    expect(itemOptions(s, a).find(x => x.id === 'jack')!.short).toEqual({}); // packed: nothing lacking
+    expect(choices(s).some(c => c.cmd.t === 'packItem' && c.cmd.unit === b && c.cmd.item === 'jack')).toBe(false);
+    expect(step(s, { t: 'packItem', unit: b, item: 'jack' }).events.some(e => e.t === 'error')).toBe(true);
   });
   it('the week the quest is sent, the pack\'s upkeep is drawn from the stock (shown in the forecast first)', () => {
     let { s, q } = picked();
@@ -249,7 +249,7 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
   });
   it('class items go to their class only; a merc with no combat skill carries anyone-items only', () => {
     const { s } = picked();
-    arsenal(s, 3, ['Bandages', 'Bombs', 'Poisons', 'Blessings']);
+    arsenal(s, 3, ['Climbing rope', 'Bombs', 'Poisons', 'Blessings']);
     for (const g of ['herbs', 'bombs', 'poison', 'charms']) s.stock[g] = 999;
     for (const id of s.quest.plan.squad) {
       const m = s.roster.mercs.find(x => x.id === id)!, cls = m.battle[0]?.skill;
@@ -268,19 +268,6 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier si
     expect(questMaxHp(m, 'jack')).toBe(Math.round(bare.maxHp * (1 + P.items.jack)));
     expect([P.items.whetstone, P.items.jack]).toEqual([0.15, 0.15]); // point 321
   });
-  it('Bandages (D-1103 point 1407): an injury its carrier takes is half a star lighter, a 1★ one kept off; no heal; others take the quest\'s star', () => {
-    expect(P.items.bandages).toBe(0.5);
-    expect(healShare('bandages', 2, true)).toBe(P.fight.healAfterFight); // no heal any more
-    for (const budget of [5000, 1]) { // a quest dealing a star above 1★, and one dealing 1★ (Lv 1-2)
-      const s = newGame({ seed: 3 }), [a, b] = s.roster.mercs as [Merc, Merc], ev: GameEvent[] = [];
-      const run = { quest: { budget, difficulty: 'hard' }, items: { [a.id]: 'bandages' } } as unknown as Run, star = dealtStar(run.quest);
-      const h = hurtOne(s, run, a.id, ev), plain = hurtOne(s, run, b.id, ev);
-      expect(h.eased).toBe(true); expect(plain.eased).toBe(false); expect(run.eased?.[a.id]).toBe(true);
-      expect(b.injuries.at(-1)!.star).toBe(star);
-      if (star > 1) { expect(a.injuries.at(-1)!.star).toBe(star - 0.5); expect(ev.find(e => e.t === 'injury' && e.unit === a.id)).toMatchObject({ cause: 'bandages' }); }
-      else { expect(a.injuries).toHaveLength(0); expect(h.inj).toBe(''); expect(ev.find(e => e.t === 'injury' && e.unit === a.id)).toMatchObject({ injury: '', cause: 'bandages' }); }
-    }
-  });
   it('the Map: x 2 on every squad check\'s chance while any squad merc carries it, at most the clamp\'s top (D-1103 point 1079)', () => {
     const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;
     m.skills.Lore = { star: 2, level: 10, xp: 0 };
@@ -289,9 +276,26 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier si
     expect(checkChance(m, 'Lore', 40, 'map')).toBeCloseTo(Math.min(Q.checkClamp[1]!, at(effLevel(m, 'Lore') * 12 / 40) * 2), 9);
     expect(P.items.map).toBe(1); // point 1079
     // the whole team: a merc without the Map reads it when another squad merc carries it
-    expect(checkItem({ other: 'map', [m.id]: 'whetstone' }, m.id)).toBe('map');
-    expect(checkItem({ [m.id]: 'whetstone' }, m.id)).toBe('whetstone');
-    expect(checkItem(undefined, m.id)).toBeUndefined();
+    expect(checkItem({ other: 'map', [m.id]: 'whetstone' }, m.id)).toEqual(['whetstone', 'map']);
+    expect(checkChance(m, 'Lore', 40, checkItem({ other: 'map', [m.id]: 'whetstone' }, m.id))).toBeCloseTo(checkChance(m, 'Lore', 40, 'map'), 9);
+    expect(checkItem({ [m.id]: 'whetstone' }, m.id)).toEqual(['whetstone']);
+    expect(checkItem(undefined, m.id)).toEqual([]);
+  });
+  it('the Climbing rope (D-1103 point 1583): +25 points flat on every squad check, before the Map doubles it; one rope a quest', () => {
+    const m = newGame({ seed: 3 }).roster.mercs[0]!, Q = P.quest;
+    m.skills.Lore = { star: 2, level: 10, xp: 0 };
+    expect(P.items.rope).toBe(0.25);
+    expect(BATTLE_ITEM.rope).toMatchObject({ tier: 1, who: 'any', goods: ['rope'], unlock: 'Climbing rope', effect: 'rope' });
+    const base = (ql: number): number => checkChance(m, 'Lore', ql), lv = Array.from({ length: 400 }, (_, i) => i + 1).find(l => base(l) > 0.15 && base(l) < 0.35)!;
+    expect(lv).toBeDefined();
+    const b = base(lv);
+    expect(checkChance(m, 'Lore', lv, 'rope')).toBeCloseTo(Math.min(Q.checkClamp[1]!, b + 0.25), 9); // e.g. 30% -> 55%
+    expect(checkChance(m, 'Lore', lv, ['rope', 'map'])).toBeCloseTo(Math.min(Q.checkClamp[1]!, (b + 0.25) * 2), 9); // 20% -> 90%
+    // a second rope adds nothing: the check reads one (any squad merc's), and a second can't be packed
+    expect(checkItem({ x: 'rope', y: 'rope', [m.id]: 'rope' }, m.id)).toEqual(['rope']);
+    expect(checkChance(m, 'Lore', lv, checkItem({ other: 'rope' }, m.id))).toBeCloseTo(checkChance(m, 'Lore', lv, 'rope'), 9); // the whole team
+    // at the top: (high + 25) x 2 stops at the clamp
+    expect(checkChance(m, 'Lore', 1, ['rope', 'map'])).toBe(Q.checkClamp[1]);
   });
   it('Smelling salts stand the carrier up once at 10% HP, no injury; the Healing draught heals 10% once below 50%', () => {
     const big = foe('f', { hp: 5000, maxHp: 5000, hit: 60, timer: 1 });

@@ -1,6 +1,6 @@
-// GUI check (D-1119): battle items show when they act. Loads the save test/gui/battle-items-save.ts writes (Bandages and a Healing draught
+// GUI check (D-1119): battle items show when they act. Loads the save test/gui/battle-items-save.ts writes (a Climbing rope and a Healing draught
 // packed, the draught's carrier at 45% HP), sends the squad and watches the run: each packed item on its merc's card in the squad strip,
-// the draught's pop over its carrier in the first fight, the Bandages' pop at the patch-up between the fights, both named in the log.
+// the draught's pop over its carrier in the first fight, named in the log (D-1103 point 1583: the Bandages and their patch-up pop are gone).
 //   npx tsx test/gui/battle-items-save.ts <dir>; AI_PROXY_PORT=$AIRAIDER_PROXY_PORT npx vite --port 5196 --strictPort &; node test/gui/battle-items.mjs --url http://localhost:5196/ --save <dir>/battle-items.json [--out dir]
 // The AI stays off (the /ai/ requests are aborted and the AI set off). A few screenshots only. Exits 1 on a failed check or a console error.
 import { chromium } from 'playwright';
@@ -50,7 +50,7 @@ await page.evaluate(() => {
     .observe(document.body, { childList: true, subtree: true });
 });
 const cards = await page.locator('[data-testid="run-merc-item"]').allInnerTexts();
-check(cards.some(t => /Bandages/.test(t)) && cards.some(t => /Healing draught/.test(t)), `each packed item shows on its merc's card (${cards.join(' | ')})`);
+check(cards.some(t => /Climbing rope/.test(t)) && cards.some(t => /Healing draught/.test(t)), `each packed item shows on its merc's card (${cards.join(' | ')})`);
 /** an item's moment: pause on its pop (the overlay animations hold), a screenshot, the log read while its line is fresh, then resume */
 const moment = async (name, file) => {
   const ok = await seen(`.qp-ipop:has-text("${name}")`, 120000);
@@ -71,9 +71,6 @@ const moment = async (name, file) => {
 const draught = await moment('Healing draught', '1-draught');
 check(draught.ok, 'the Healing draught pops over its carrier when it fires');
 check(/🧪 Healing draught/.test(draught.log), 'the log names the draught');
-const bandages = await moment('Bandages', '2-bandages');
-check(bandages.ok, 'the Bandages pop at the patch-up between the fights');
-check(/🩹 Bandages: .* \+\d+ HP more on the patch-up/.test(bandages.log), 'the log names the Bandages and their part of the heal');
 const used = await page.locator('[data-testid="run-merc-item"].used').allInnerTexts();
 check(used.some(t => /Healing draught/.test(t)), `the used draught is struck out on the card (${used.join(' | ')})`);
 const ended = await seen('[data-testid="run-end"]');

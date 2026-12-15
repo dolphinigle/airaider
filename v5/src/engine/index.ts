@@ -23,6 +23,7 @@ export { DIFFICULTIES, difficultyLine, difficultyName, difficultyOf, lowerDiffic
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
 export { MEDICINE_GOODS, RATION_GOOD, rationUnlocked, madeAt, medicineOut, stockSummary, usedAt } from './stock';
+export { fixSave } from './save'; // D-1103 point 1583: a loaded save's renamed ids (the Bandages became the Climbing rope)
 export { FOOD_GOODS, calendarView, dateShort, dateText, haltsGood, isHalt, marketMult, nextHalt, seasonAt, seasonKey, seasonLabel, yearOf, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)

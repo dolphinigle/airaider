@@ -73,8 +73,9 @@ export function canPack(s: GameState, q: Quest, unit: string, d: BattleItemDef, 
   if (!unlockedItems(s).includes(d)) return { ok: false, why: arsenalOpen(s) ? `unlock it at the Arsenal (${d.unlock})` : 'build the Arsenal', cost };
   if (!m || !canCarry(m, d)) return { ok: false, why: `${d.who} mercs only`, cost };
   // D-1103 point 1072 (the designer: "map should not stack btw, only one map can be brought per quest")
-  const mapBy = d.effect === 'map' ? Object.entries(items).find(([u, id]) => u !== unit && BATTLE_ITEM[id]?.effect === 'map')?.[0] : undefined;
-  if (mapBy) return { ok: false, why: `one Map a quest: ${findUnit(s, mapBy)?.name ?? 'another merc'} carries it`, cost };
+  // D-1103 point 1583: the Climbing rope too ("not stackable with itself")
+  const mapBy = d.effect === 'map' || d.effect === 'rope' ? Object.entries(items).find(([u, id]) => u !== unit && BATTLE_ITEM[id]?.effect === d.effect)?.[0] : undefined;
+  if (mapBy) return { ok: false, why: `one ${d.name} a quest: ${findUnit(s, mapBy)?.name ?? 'another merc'} carries it`, cost };
   const others = packCost(s, q, Object.fromEntries(Object.entries(items).filter(([u]) => u !== unit)));
   const short = Object.entries(cost).filter(([g, n]) => (s.stock[g] ?? 0) - (others[g] ?? 0) < n - EPS);
   if (short.length) return { ok: false, short: Object.fromEntries(short.map(([g, n]) => [g, Math.ceil(n - Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) - EPS)])), why: short.map(([g, n]) => `needs ${n} ${g}, you have ${Math.round(Math.max(0, (s.stock[g] ?? 0) - (others[g] ?? 0)) * 10) / 10}${madeAt(g) ? ` (from ${madeAt(g)})` : ''}`).join('; '), cost };
@@ -98,7 +99,7 @@ export function answers(s: GameState, q: Quest, d: BattleItemDef, unit?: string)
   if (d.effect === 'soften' && q.elite === d.elite) counters.push(q.elite!);
   const fights = q.nodes.filter(n => n.kind === 'fight').length, gate = q.nodes.some(n => n.kind === 'check' && n.ends);
   if ((d.effect === 'jack' || d.effect === 'draught') && fights >= 3) helps.push('long quest');
-  if (d.effect === 'map' && gate) helps.push('risky check');
+  if ((d.effect === 'map' || d.effect === 'rope') && gate) helps.push('risky check');
   if (d.effect === 'salts') { const m = unit ? findUnit(s, unit) : undefined; if (m && m.injuries.length === P.roster.maxInjuries - 1) helps.push('next down lays it up'); } // D-1103 point 1422
   return { counters, helps };
 }
@@ -188,7 +189,7 @@ export function itemMoment(id: string, who = '', o: { amount?: number; boost?: n
   if (!d) return '';
   const w = who ? `${who} ` : '';
   switch (d.effect) {
-    case 'bandages': return `${itemTag(id)}: ${w}takes a lighter injury`; // D-1103 point 1407
+    case 'rope': return `${itemTag(id)}: +${Math.round(P.items.rope * 100)}% on this check`; // D-1103 point 1583
     case 'draught': return `${itemTag(id)}: ${w}+${o.amount ?? 0} HP`;
     case 'salts': return `${itemTag(id)}: ${w}stands back up, no injury`;
     case 'map': return `${itemTag(id)}: ${who ? `${who}'s level` : 'level'} +${Math.round(P.items.map * 100)}% on this check`;

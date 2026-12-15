@@ -13,8 +13,9 @@ describe('D-1103 point 1419: a good\'s detail', () => {
     expect(fruit.users.some(u => u.kind === 'need' && u.need === 'Food')).toBe(true);
     // D-1103 point 1430: a building's toggle that draws it (rope: the Training Pit's Leashes)
     expect(goodInfo(s, 'rope').users.some(u => u.kind === 'toggle' && u.label === 'Leashes' && u.building === 'Training Pit')).toBe(true);
-    const herbs = goodInfo(s, 'herbs');
-    expect(herbs.users.some(u => u.kind === 'item' && u.label === 'Bandages')).toBe(true);
+    // D-1103 point 1583: the Climbing rope (an Arsenal item) draws rope; the Bandages on herbs are gone
+    expect(goodInfo(s, 'rope').users.some(u => u.kind === 'item' && u.label === 'Climbing rope')).toBe(true);
+    expect(goodInfo(s, 'herbs').users.some(u => u.kind === 'item')).toBe(false);
     // every recipe that takes a good is listed under that good
     for (const [g, d] of Object.entries(GOODS)) for (const src of d.sources) for (const r of src.recipes) for (const input of r)
       expect(goodInfo(s, input).users.some(u => u.kind === 'recipe' && u.makes === g && u.building === src.building)).toBe(true);

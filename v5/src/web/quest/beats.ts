@@ -447,13 +447,12 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       case 'heal': {
         if (fight.dead.has(e.unit) && e.hp > 0) { fight.dead.delete(e.unit); memo.down.delete(e.unit); S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp), dead: false }); }
         else S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) });
-        const by = e.cause ? BATTLE_ITEM[e.cause] : undefined, boost = by?.effect === 'bandages' ? e.boost ?? 0 : 0;
-        // D-1119: the item's own pop carries a draught's heal; a patch-up shows its plain part and the Bandages' part apart
-        if (by?.effect !== 'draught' && by?.effect !== 'salts' && shown(e.amount - boost)) U({ t: 'pop', actor: e.unit, text: `+${shown(e.amount - boost)}`, tone: 'heal' });
+        const by = e.cause ? BATTLE_ITEM[e.cause] : undefined;
+        // D-1119: the item's own pop carries a draught's heal
+        if (by?.effect !== 'draught' && by?.effect !== 'salts' && shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `+${shown(e.amount)}`, tone: 'heal' });
         log(e.text, 'good');
         if (by?.effect === 'draught') showItem(e.unit, by.id, 'heal', `+${round(e.amount)} HP`, itemMoment(by.id, nameOf(e.unit), { amount: round(e.amount) }));
         else if (by?.effect === 'salts') showItem(e.unit, by.id, 'rise', 'back up, no injury', itemMoment(by.id, nameOf(e.unit)));
-        else if (by && boost > 0) showItem(e.unit, by.id, 'heal', `+${boost} HP`, itemMoment(by.id, nameOf(e.unit), { boost }));
         break;
       }
       case 'hurt': S({ t: 'status', actor: e.unit, set: {}, hp: round(e.hp) }); if (shown(e.amount)) U({ t: 'pop', actor: e.unit, text: `−${shown(e.amount)}`, tone: 'bad' }); log(e.text); break;
@@ -495,6 +494,8 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
         const person = questLocation(q).curios.find(c => c.slug === nodeCurio(q, idx))?.form === 'person';
         U({ t: 'check', view });
         if (map) showItem(e.unit, map.id, 'buff', `+${pc(P.items.map)}% level`, itemMoment(map.id, m?.name ?? e.unit)); // D-1119: the Map adds its level
+        const rope = e.item && BATTLE_ITEM[e.item]?.effect === 'rope' ? BATTLE_ITEM[e.item]! : undefined; // D-1103 point 1583: the Climbing rope's flat bonus
+        if (rope) showItem(e.unit, rope.id, 'buff', `+${pc(P.items.rope)}% chance`, itemMoment(rope.id, m?.name ?? e.unit));
         S({ t: 'wait', ms: 900 }); // the stake shows before the roll (point 13)
         S({ t: 'check', actor: e.unit, pass: e.passed, impact: impactOf(node.skill, person), ...(e.passed ? {} : { word: person ? 'not today' : 'it holds' }) });
         S({ t: 'wait', ms: 500 });
@@ -523,8 +524,6 @@ export function planNode({ before, after, events, foes, memo }: NodeCtx): NodePl
       }
       case 'injury':
         if (e.injury) { U({ t: 'pop', actor: e.unit, text: '🩹', tone: 'bad' }); log(e.text, 'bad'); }
-        // D-1103 point 1407: the Bandages' pop on a lighter injury, or on one kept off
-        if (e.cause) showItem(e.unit, e.cause, 'heal', e.injury ? 'half a star lighter' : 'only a scratch', e.injury ? itemMoment(e.cause, nameOf(e.unit)) : e.text);
         break;
       case 'info': {
         if (node.kind === 'treasure' && !opened) { opened = true; claim(); S({ t: 'curio', curio: memo.hoard!, state: 'open' }); for (const c of ends?.at.slice(1) ?? []) S({ t: 'curio', curio: c.curio, state: 'open' }); U({ t: 'sound', name: 'chest' }); }

@@ -1371,7 +1371,7 @@ innRows: [
     easySlots: true,         // D-1001: easy quests may carry items (nothing forbids it; they are easy, so the player rarely bothers)
     // R93 (E-0387, derived: the fight rests on HP × damage, so +10% of either is +10%, read at medium, the pack's difficulty, 2 fights):
     // D-1103 point 321 (the designer: "battle items should be slightly stronger in power. instead of 10/20/30 make it 15/25/35."): T1-T2 +15%, T3 +25%, T4 +35%
-    bandages: 0.5,           //   D-1103 point 1407 (the designer: "lighter injury is a good idea. reduce injury severity by half a star"): an injury its carrier takes on the quest (a down, a Wound check) is this many stars lighter; a 1★ one none. Was a heal: +25% of max HP over the quest's between-fight heals (point 1250), mostly capped away
+    rope: 0.25,              // D-1103 point 1583 (the designer: "a FLAT +25% skill check bonus, not stackable with itself but stackable with map. (so with both map and this it gives +50% plus double what the original skill check is)"): every squad check's chance + this while a squad merc carries a Climbing rope, before the Map's x (1 + map); replaces the Bandages' half star (point 1407)
     whetstone: 0.15,         //   +15% damage all quest (was 10%, 25% before)
     jack: 0.15,              //   +15% max HP all quest (was 10%, 25% before)
     map: 1,                  // D-1103 point 1079 (the designer: "map should be +100% chance for ALL mercs in the team, not just the holder"): every squad check's chance × (1 + this) while a squad merc carries a Map (one a quest, point 1072), at most the clamp's top; was +50% on its carrier's checks (point 1071), +15% on the level (point 321)

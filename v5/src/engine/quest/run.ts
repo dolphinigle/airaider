@@ -35,12 +35,20 @@ export function goldMult(mercs: Merc[]): number {
  * quests.md Open details "Check odds" (Claude's reading, E-0039 r6): pass = checkAt + checkSlope × (level ÷ quest level − 1),
  * clamped 1–99% (D-1103 point 790; was 5–95%). The Map: its carrier's level × (1 + P.items.map) (E-0387 build spec section 7: +10%, the T1 / T2 rule).
  */
-/** D-1103 point 1079: the item a check reads for merc `id`: a Map when any squad merc carries one (it helps the whole team), else its own. */
-export const checkItem = (items: Record<string, string> | undefined, id: string): string | undefined =>
-  (Object.values(items ?? {}).some(x => BATTLE_ITEM[x]?.effect === 'map') ? 'map' : items?.[id]);
-export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string): number {
-  const q = P.quest, map = item && BATTLE_ITEM[item]?.effect === 'map' ? 1 + P.items.map : 1; // D-1103 point 1071: the map lifts the chance, not the level
-  return clamp(map * clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!), q.checkClamp[0]!, q.checkClamp[1]!);
+/** D-1103 points 1079, 1583: the items a check reads for merc `id`: its own, and a Map or a Climbing rope any squad merc carries (each
+ *  helps the whole team, one of each a quest). */
+export const checkItem = (items: Record<string, string> | undefined, id: string): string[] => {
+  const xs = Object.values(items ?? {}), out = items?.[id] ? [items[id]!] : [];
+  for (const k of ['map', 'rope'] as const) { const x = xs.find(v => BATTLE_ITEM[v]?.effect === k); if (x && !out.includes(x)) out.push(x); }
+  return out;
+};
+/** D-1103 point 1583 (the designer: "a FLAT +25% skill check bonus, not stackable with itself but stackable with map. (so with both map
+ *  and this it gives +50% plus double what the original skill check is)"): the chance is (the clamped base + P.items.rope with a Climbing
+ *  rope) x (1 + P.items.map) with a Map (point 1071: the map lifts the chance, not the level), clamped again. */
+export function checkChance(m: Merc, skill: SkillName, questLevel: number, item?: string | readonly string[]): number {
+  const q = P.quest, ids = item == null ? [] : typeof item === 'string' ? [item] : item, has = (k: string): boolean => ids.some(x => BATTLE_ITEM[x]?.effect === k);
+  const base = clamp(q.checkAt + q.checkSlope * (effLevel(m, skill) / Math.max(1, questLevel) - 1), q.checkClamp[0]!, q.checkClamp[1]!);
+  return clamp((base + (has('rope') ? P.items.rope : 0)) * (has('map') ? 1 + P.items.map : 1), q.checkClamp[0]!, q.checkClamp[1]!);
 }
 
 /** D-0305, D-0308, D-0324: the engine sends the squad's merc with the highest D-0325 level (the best odds at any quest level), then squad order. */
@@ -115,19 +123,16 @@ function playFight(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   const facts = fightFacts(idx, res, Object.fromEntries(mercs.map(m => [m.id, m.maxHp])), foes.find(f => f.boss)?.id);
   const moment = dealMoment(moments(res, foes.find(f => f.boss)?.id), `${s.seed}:${q.id}:${idx}:moment`); // D-1103 point 1155
   if (moment) facts.moment = moment;
-  const eased: string[] = []; // D-1103 point 1407: the Bandages that lightened a down's injury this fight
   for (const m of res.mercs) {
     run.hp[m.id] = m.downed ? 1 : m.hp; // D-0305: back at 1 HP in the next fight
     if (m.spent) (run.spent ??= {})[m.id] = true; // a once-a-quest item used up
     if (!m.downed) continue;
-    const name = findUnit(s, m.id)?.name ?? m.id, h = hurtOne(s, run, m.id, ev), inj = h.inj;
-    if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}${h.eased ? ' (the Bandages: half a star lighter)' : ''}.`); }
-    else if (h.eased) run.log.push(`${name} goes down: only a scratch, the Bandages hold.`);
-    if (h.eased) eased.push(m.id);
+    const name = findUnit(s, m.id)?.name ?? m.id, inj = hurtOne(s, run, m.id, ev);
+    if (inj) { (run.injuries[m.id] ??= []).push(inj); run.log.push(`${name} goes down: ${inj}.`); }
     facts.down!.push({ unit: m.id, injury: inj });
   }
   addTally(run, res);
-  const fired = [...itemsFired(res, run.items), ...eased.map(u => ({ unit: u, item: run.items![u]! }))];
+  const fired = itemsFired(res, run.items);
   if (fired.length) facts.items = fired;
   (run.facts ??= []).push(facts);
   // D-0561 item 11: a fight trains the skill each merc fought with: its class skill, or a no-skill merc's best skill at the
@@ -193,19 +198,10 @@ function fightFacts(index: number, res: FightResult, maxHp: Record<string, numbe
  * The packed battle items that took effect in a fight, by carrier (NodeFacts.items, flavor only; read off the result, no rng): a
  * once-a-quest item used up (Healing draught, Smelling salts), an attack item's shot (bombs, scrolls), a poison's damage on a foe.
  */
-/**
- * D-1103 point 1407 (the designer: "lighter injury is a good idea. reduce injury severity by half a star"): an injury on a quest (a down, a
- * Wound check's fail) at the quest's star (dealtStar), half a star lighter on a merc carrying Bandages (P.items.bandages); a 1★ one is kept
- * off (a scratch, no injury). `eased`: the Bandages worked.
- */
-export function hurtOne(s: GameState, run: Run, id: string, ev: GameEvent[]): { inj: string; eased: boolean } {
-  const star = dealtStar(run.quest), item = run.items?.[id], eased = !!item && BATTLE_ITEM[item]?.effect === 'bandages';
-  if (!eased) return { inj: injure(s, id, star, ev), eased };
-  (run.eased ??= {})[id] = true;
-  const lighter = star - P.items.bandages;
-  if (lighter >= 1) { const n0 = ev.length, inj = injure(s, id, lighter, ev), e = ev.slice(n0).find(x => x.t === 'injury'); if (e?.t === 'injury') e.cause = item; return { inj, eased }; }
-  ev.push({ t: 'injury', unit: id, injury: '', cause: item, text: `${findUnit(s, id)?.name ?? id} is only scratched: the Bandages keep a ${injuryStarText(star)} injury off.` });
-  return { inj: '', eased };
+/** An injury on a quest (a down, a Wound check's fail) at the quest's star (dealtStar). D-1103 point 1583: the Bandages that made it half a
+ *  star lighter (point 1407) are gone, replaced by the Climbing rope. */
+export function hurtOne(s: GameState, run: Run, id: string, ev: GameEvent[]): string {
+  return injure(s, id, dealtStar(run.quest), ev);
 }
 
 function itemsFired(res: FightResult, items: Record<string, string> | undefined): { unit: string; item: string }[] {
@@ -242,10 +238,9 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
   else if (hz!.kind === 'wound') {
     if (passed) what = 'nobody is hurt';
     else {
-      const h = hurtOne(s, run, m.id, ev);
-      injury = h.inj;
+      injury = hurtOne(s, run, m.id, ev);
       if (injury) (run.injuries[m.id] ??= []).push(injury);
-      what = injury ? `${m.name} is injured: ${injury}${h.eased ? ' (the Bandages: half a star lighter)' : ''}` : h.eased ? `${m.name} is only scratched: the Bandages hold` : `${m.name} is injured: hurt`;
+      what = injury ? `${m.name} is injured: ${injury}` : `${m.name} is injured: hurt`;
     }
   } else if (hz!.kind === 'injure') {
     if (passed) what = 'nobody is hurt';
@@ -280,7 +275,7 @@ function playCheck(s: GameState, run: Run, idx: number, ev: GameEvent[]): void {
     ...(hz ? { hazard: hz.kind, ...(hz.kind !== 'gate' && hz.kind !== 'wound' ? { h: hz.h } : {}), effect: what } : {}),
     ...(healed != null ? { healed } : {}), ...(buff != null ? { buff } : {}), ...(injury ? { injury } : {}),
   });
-  const map = run.items?.[m.id] && BATTLE_ITEM[run.items[m.id]!]?.effect === 'map' ? [{ unit: m.id, item: run.items[m.id]! }] : []; // the Map, on its carrier's check
+  const own = run.items?.[m.id], map = own && (BATTLE_ITEM[own]?.effect === 'map' || BATTLE_ITEM[own]?.effect === 'rope') ? [{ unit: m.id, item: own }] : []; // the Map or the Climbing rope (point 1583), on its carrier's check
   (run.facts ??= []).push({ index: idx, kind: 'check', ...(node.prize ? { prize: true } : {}), ...(hz ? { hazard: hz.kind } : {}), ...(injury ? { injury } : {}), skill: node.skill, actor: m.id, passed, ends: run.result === 'failed', ...(map.length ? { items: map } : {}) }); // D-0599
   const text = `${room ? `${room}, ` : ''}${node.place}${hz ? ` (${HAZARD_WORD[hz.kind]})` : ''}: ${m.name} ${passed ? 'passes' : 'fails'} the ${node.skill} check (${Math.round(p * 100)}%): ${what}.`;
   run.log.push(text);

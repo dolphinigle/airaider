@@ -8,7 +8,7 @@ import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
-import { aiRequests, atHome, questLocation, choices, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
+import { aiRequests, atHome, questLocation, choices, fixSave, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
@@ -74,7 +74,7 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 export function loadSave(): GameState | null {
   try {
     const raw = saveKV.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
-    return g?.base?.hold?.chest ? g : null; // a save from before the hold and its decorations (D-1200) starts a new game
+    return g?.base?.hold?.chest ? fixSave(g) : null; // D-1103 point 1583: renamed ids brought up; a save from before the hold and its decorations (D-1200) starts a new game
   } catch { return null; }
 }
 

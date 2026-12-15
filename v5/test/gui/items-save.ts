@@ -1,6 +1,6 @@
 // Writes the game test/gui/items.mjs loads (the quest rework: battle items on the quest board, the Arsenal card, rarity borders):
 //   npx tsx test/gui/items-save.ts <dir>  →  <dir>/items.json: seed 4 played by the auto-player to week 40, then on the quest board with the
-//   Arsenal built at tier 3 (every T1-T3 upgrade bought), its goods in stock but one (herbs short: Bandages greyed), the War Room's ladder
+//   Arsenal built at tier 3 (every T1-T3 upgrade bought), its goods in stock but one (rope short: the Climbing rope greyed, D-1103 point 1583), the War Room's ladder
 //   and the nightmare open, the medium quest picked with a full squad and one item packed.
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
@@ -20,7 +20,7 @@ for (const d of BATTLE_ITEMS) if (d.tier <= 3) a.nodes[`special:${d.unlock}`] = 
 const w = s.base.buildings['War Room']!;
 w.tier = 4; Object.assign(w.nodes, { t2: 1, t3: 1, t4: 1, 'special:Medium quests': 1, 'special:Hard quests': 1, 'special:Nightmare quests': 1 });
 for (const g of new Set(BATTLE_ITEMS.flatMap(d => d.goods))) s.stock[g] = 60;
-s.stock.herbs = 0; // Bandages short (D-1006: herbs): greyed with the reason
+s.stock.rope = 0; // the Climbing rope short (D-1103 point 1583: rope): greyed with the reason
 s.quest.board = makeBoard(s);
 s.quest.plan = { quest: null, squad: [] };
 const q = s.quest.board.find(x => x.difficulty === 'medium') ?? s.quest.board.find(x => x.difficulty === 'hard')!;

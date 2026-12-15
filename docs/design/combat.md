@@ -96,7 +96,7 @@ Battle mods are the quest's traits, not a foe's: the AI picks them from an even-
 | Mirrored | the same for Magic and Spirit hits | Null ward (Melee and Ranged) |
 | Volatile | a slain foe bursts on the front merc for 10 / 20 / 40 / 80 / 160% of its max HP | Numbing Poison (Padded jack) |
 | Ethereal | take 30 / 50 / 70 / 85 / 95% less Physical damage | Soulbane Poison (elemental damage) |
-| Venomous | hits poison a merc for 2 / 4 / 8 / 16 / 32% of its max HP a second (3 s) | Purifying incense (Healing draught, Bandages) |
+| Venomous | hits poison a merc for 2 / 4 / 8 / 16 / 32% of its max HP a second (3 s) | Purifying incense (Healing draught) |
 | Ambush | the squad at half speed for the first 3 / 5 / 8 / 12 / 20 s | Vigil charm (Padded jack, Smelling salts) |
 | Swarm | 5 foes, the first a Guardian with 2 / 3 / 5 / 8 / 12x a foe's HP, the damage dealers behind it | the Bombs and Explosion hit every foe |
 | Single target | 1 foe holding the whole strength (no star) | Arcana, Whetstone, Healing draught |

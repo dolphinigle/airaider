@@ -2251,7 +2251,7 @@ export function packFor(s: GameState, q: GameState['quest']['board'][number], sq
     }
     return out;
   };
-  const general = ['whetstone', 'jack', 'draught', 'bandages'];
+  const general = ['whetstone', 'jack', 'draught', 'rope']; // D-1103 point 1583: the Climbing rope replaces the Bandages
   const starts = [{ ...items },
     fill((m, ts) => ts.find(x => x.effect !== 'soften' && answers(s, q, x, m.id).counters.length) ?? ts.find(x => x.effect !== 'soften' && answers(s, q, x, m.id).helps.length) ?? ts.find(x => general.includes(x.id))),
     fill((_m, ts) => general.map(g => ts.find(x => x.id === g)).find(Boolean))];

@@ -51,8 +51,8 @@ const opts = page.locator('[data-testid="item-opt"]');
 check(await opts.count() > 0, `the picker lists the unlocked items (${await opts.count()})`);
 check(await page.locator('[data-testid="item-list"] [data-testid="item-clear"]').count() === 1, 'the picker offers None');
 check(await page.locator('[data-testid="item-list"] [data-testid="item-opt"] .qb-iic').count() === await opts.count(), 'every item tile has its icon');
-const greyed = page.locator('[data-testid="item-opt"][data-item="bandages"]');
-check(await greyed.count() === 1 && await greyed.isDisabled() && /needs .* herbs/.test(await greyed.innerText()), 'Bandages greyed, the herbs shortfall written on it');
+const greyed = page.locator('[data-testid="item-opt"][data-item="rope"]');
+check(await greyed.count() === 1 && await greyed.isDisabled() && /needs .* rope/.test(await greyed.innerText()), 'the Climbing rope greyed, the rope shortfall written on it');
 check(/→ \d+%/.test(await page.locator('[data-testid="item-list"]').innerText()), 'a pickable item shows the odds it would read');
 await page.waitForTimeout(300); // the picker's fade-in
 await shot('board-picker');
