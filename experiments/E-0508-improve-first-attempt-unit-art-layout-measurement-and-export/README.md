@@ -192,7 +192,13 @@ Three validated 429 image quota refusals arrived at 05:36:05–05:36:21 UTC. Sou
 
 The last pre-wait publication at 05:38:16 UTC left 1,312 terminal looks: 724 published and 588 held. Another 308 remained, including three daily quota waits and 305 untouched. Conservative resume uses the latest proven reset plus the existing 60-second grace period, epoch 1797258463 (14:27:43 UTC / 21:27:43 WIB Dec 14). The refused roles and already admitted sources stay bound to their receipts.
 
-The reconciled marker was written at 11:12:21 UTC with SHA-256 `9b7c77840b0d2b2acd3ad2cf27ef66c47e326bb36e5e0f8b89185e53cfe32111`. V10 entered explicit daily quota wait at 11:13:07 UTC, and the independent monitor confirmed the same resume epoch at 11:14:03 UTC. The marker preserves the admitted Catkin splash while its sheet waits for reset. See raw/v10-daily-window-reconciliation.json. Actual post-reset progress is pending.
+The reconciled marker was written at 11:12:21 UTC with SHA-256 `9b7c77840b0d2b2acd3ad2cf27ef66c47e326bb36e5e0f8b89185e53cfe32111`. V10 entered explicit daily quota wait at 11:13:07 UTC, and the independent monitor confirmed the same resume epoch at 11:14:03 UTC. The marker preserves the admitted Catkin splash while its sheet waits for reset. See raw/v10-daily-window-reconciliation.json. After the reset, v10 recorded a verified look at 14:33:13 UTC. The guard hardening in `ef7a9f322` replayed the saved quota mismatch and validated the wait and carry behavior without provider calls.
+
+### Merc first pass complete
+
+V10 completed all 1,620 merc first attempts on Dec 15 at 02:10:24 WIB (Dec 14 19:10:24 UTC). Of these, 958 were verified and published, and 662 remained held. Every captured merc has a terminal result. The final publication receipt binds media `a0f1d36e08b0c159dc4cbff1a54de336e4d33446` and registry `bb3cc916c453fbe3537146b853ca6989559e5220` on their respective remote main branches. The hourly monitor independently reported 1,620 finished, 958 published and zero unfinished at 19:19:16 UTC.
+
+The hourly monitor covered the merc cohort only. There is no active thrall production queue. The separate handoff for the 1,447 untouched thralls remains outstanding.
 
 ## Verdict
 
@@ -200,12 +206,4 @@ Adopt the tested processing and supervision corrections. They remove proven avoi
 
 ## Next
 
-Monitor actual native/read/result receipts and media-first publication through the supervised merc queue. Read live counts with:
-
-```sh
-python3 experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/durable-source-merc.py status
-TZ=UTC journalctl --user -u airaider-e0508-monitor.service -n 60 --no-pager
-TZ=UTC journalctl --user -u airaider-e0508-hourly.service -n 30 --no-pager
-```
-
-A live process or request proves launch only. Only verified media is installed. Keep existing holds and the 1,447 untouched thralls separate; any later source-design trial needs a bounded record and new image versions, never a second vision read on these images.
+Keep completed merc receipts and held art available for audit. The outstanding thrall handoff needs its own launch and monitoring. Any later source-design trial needs a bounded record and a new image version.
