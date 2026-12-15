@@ -99,7 +99,7 @@ export function attrEffects(m: Merc, a: Attr): { own: number; skills: number } {
   return { own: per[a] * d, skills: P.roster.skillAttr * d };
 }
 
-/** D-0298: soft star cap on the trained level: 4 a star plus 1, floor 5; 5★ none. */
+/** D-0298: soft star cap on the trained level: 2 a star plus 10 (1★ 12 ... 4½★ 19; D-1103 point 1596, was 4 a star plus 1); 5★ none. */
 export function starCap(star: number): number {
   const c = P.roster.starCap;
   return star >= 5 ? P.roster.topLevel : Math.max(c.floor, Math.round(c.perStar * star + c.plus)); // point 1319: 5★ has no star cap (the soft cap past Lv 20 is its brake)
@@ -1149,7 +1149,7 @@ export function settleSkills(m: Merc, ev: GameEvent[]): void {
 }
 
 /** D-0298: the share of XP a level takes: full below the star cap, cut for the 1st, 2nd, 3rd+ level past it. */
-const skillRate = (star: number, lv: number): number => { const c = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? Math.max(c.min, c.first * c.step ** past) : 1; }; // point 1442: 0.3, 0.2, 0.133, 0.089 … down to 0.01
+const skillRate = (star: number, lv: number): number => { const c = P.roster.pastCapXp, past = lv - starCap(star); return past >= 0 ? c[Math.min(past, c.length - 1)]! : 1; }; // point 1597: 0.1, 0.03, 0.01, 0.003, then 0.001
 
 /**
  * D-1158 (D-1103 point 644): a skill's level cap now: the lower of what Morale (Terror) lets it reach (skillTop) and its star's
@@ -1209,8 +1209,8 @@ export function lessonWeeks(m: Merc, skill: string, goal: number, xpPerWeek: num
 }
 
 /**
- * Skill XP (D-0298, D-0308). Past the star cap it falls: ×0.3 toward the first level past it, ×0.2 the next, then two thirds
- * each level more, never under ×0.01 (D-1103 point 1442); the XP a level needs past Lv 20 (skillXpNeed) stacks on it. D-0390: the bar holds one level's worth at the skill's top
+ * Skill XP (D-0298, D-0308). Past the star cap it falls: ×0.1 toward the first level past it, then ×0.03, ×0.01, ×0.003, and ×0.001
+ * from the fifth on (D-1103 point 1597); the XP a level needs past Lv 20 (skillXpNeed) stacks on it. D-0390: the bar holds one level's worth at the skill's top
  * and takes no more; a skill above what Morale (Terror) supports gains nothing until support catches up. D-1094 point 33:
  * a skill that passes every other raises the unit's level (syncLevel). `skill` may be OBEDIENCE (a captive's, D-1244).
  */

@@ -361,7 +361,7 @@ export const P = {
       // D-0552 (the designer: "add minimum skill requirement for some goods"), redone by D-1164 (the designer: "just redo the level
       // requirements from scratch"): the Job skill level a good's tiles need, by the good's tier (T1-T4): none at T1 (so a fresh worker
       // levels on it); D-1167 (D-1103 point 671): the designer's numbers, T2 3, T3 6, T4 10 (were D-1164's tier-before peaks 6, 11, 16);
-      // under the star cap (4 a star + 1: 5, 9, 13) every star reaches T2, 1.5★ and up T3, 2.5★ and up T4 (tunables SKILL_GATE)
+      // under the star cap every star reaches T4 since D-1103 point 1596 (2 a star + 10: 1★ 12; was 4 a star + 1: T3 from 1.5★, T4 from 2.5★) (tunables SKILL_GATE)
       gateByTier: [1, 3, 6, 10],
       // D-1103 point 1224 (the designer: "ok autotile should be a building's own upgrades, each costing 100 unlocked at T2. another autotile is
       // unlocked at T4"): each production building's own Auto tiles (at its tier 2: the Manual/Auto switch and the recipe checklist) and
@@ -648,14 +648,20 @@ export const P = {
     wagePerW: 0.29, // balance-numbers.md "misc": wages about 10% of progress at the T2 middle level; was 0.3
     wagePerLevel: 0, // balance-numbers.md "misc": the wage follows base work alone; was 0.06
     traitWage: { Temperate: -0.2, Greedy: 0.2 } as Record<string, number>, // D-0298
-    pastCapXp: { first: 0.3, step: 2 / 3, min: 0.01 }, // D-0298 sketch: the XP cut for the 1st level past the star cap, then x step each level more, never under min (D-1103 point 1442, the designer: "one level over is 0.3, two levels is 0.2, three levels is 0.1333 (basially cut it by 1/3 each time, to a minimum of 0.01)"; was 0.2 then x 0.1, point 1318)
+// D-1103 point 1597 (the designer, with point 1596's higher caps: "with this change do make the skill xp penatly for over level harshers. 1
+    // level above is 0.1x, two levels is 0.03, three levels is 0.01, four and above is 0.003", then "four is 0.003, five and above is 0.001"):
+    // the XP cut on the 1st, 2nd ... level past the star cap, the last for every level more; was point 1442's 0.3 x 2/3 a level, never under 0.01
+    pastCapXp: [0.1, 0.03, 0.01, 0.003, 0.001] as number[],
     // D-1158 (D-1103 point 644, the designer: "there is the "expected week on that level" right? that should ONLy be true if the morale cap is
     // like only 1 away" / "skill elve cap (the minimum b/w morale cap and soft cap)" / "dont overdo it, but we want low lever skills to level
     // up fast"): Job and quest XP x1 at h <= 1, x (1 + perLevel x (h - 1)) above, at most max, h = the skill's level cap (min of Morale's and
     // its star's soft cap) less its level. CLAUDE'S numbers, flagged, not derived: max 2.5 keeps a boosted week of work under a week of a
     // lesson by a Trainer one level up at every level (Lv 1: 12.5 against 15 XP; Lv 2: 8.8 against 20.5; Lv 4+: a fifth or less)
     xpHeadroom: { perLevel: 1, max: 3 }, // D-1103 point 1013 (the designer: "ok so just switch 0.5 per level to 1.0 per level with a x3 cap"): x2 two levels under, x3 from three (was 0.5, x2.5)
-    starCap: { perStar: 4, plus: 1, floor: 5 }, // D-0298: 4 levels a star plus 1, floor 5 (5★ none)
+    // D-1103 point 1596 (the designer: "pls change so level cap is slightly higher: ..., 3.5* is 17, 4* is 18, 4.5* is 19"; "i think it should just be
+    // linear, so 1* is around 10?"; on Claude's 2 x star + 10: "yea 12, 13, 14, ... is good. having it too low didnt feel good"): 2 levels a
+    // star plus 10 (1★ 12 ... 4½★ 19; 5★ none); was D-0298's 4 a star plus 1, floor 5 (1★ 5 ... 4½★ 19)
+    starCap: { perStar: 2, plus: 10, floor: 5 },
     // D-0457: every attribute (rolled, race and trait shifts, injuries, the relic's) is stored in whole tenths (a 10 is 100); formulas
     // read (tenths - 100) / 10 transiently (roster attrFrom10). attrOdds: D-0298's (v4's) bell curve over the whole values, in tenths
     attrOdds: [[50, 0.1], [60, 1], [70, 5], [80, 14], [90, 19], [100, 21.8], [110, 19], [120, 14], [130, 5], [140, 1], [150, 0.1]] as [number, number][],

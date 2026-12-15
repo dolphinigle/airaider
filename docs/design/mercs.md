@@ -40,7 +40,7 @@ A star will rise only through a very rare endgame item, not built yet (FT-010), 
 No unit is a dead end (D-0468 item 3: "Skill Star-up (D-0308) and training give a path for any unit"). D-0308 had deferred it to after v5 ("defer postgame"); D-0468 (designer, 2026-11-08) makes it the lever that keeps a unit worth keeping, and D-0464 left its price open within the frame "gold and goods, not Prestige, each step dearer".
 - **Any held skill of a merc or thrall rises ½★ a step, up to 5★,** once the **Library** stands (D-0474, Claude's reading: learning, on every player's path, not the semi-optional Training Pit). Captives in the pens have none (they are stock, D-0428).
 - **The cost is gold and goods, never Prestige, each step dearer:** gold 80 for the step to 1½★, ×1.6 each half star above (2,147 g to 5★); goods 4 WP for the first, ×1.6 the same way, paid in the base's cost-rung materials of the target's tier (1½–2★ wood, 2½–3★ wood, 3½–4★ planks or stone, 4½–5★ iron or clay). Placeholders for the balancer (BT-012). Nothing refunds it (D-0308 Q28).
-- **The skill keeps its level and XP;** the new star lifts its soft cap (4 levels a star plus 1) and its XP rate past the cap, and its worth (the sale price of a thrall or captive is built from the skills' stars). The unit's star, a readout of its best skill star, follows (D-0464 item 2). A combat skill's move, mods and style stay as dealt.
+- **The skill keeps its level and XP;** the new star lifts its soft cap (2 levels a star plus 10) and its XP rate past the cap, and its worth (the sale price of a thrall or captive is built from the skills' stars). The unit's star, a readout of its best skill star, follows (D-0464 item 2). A combat skill's move, mods and style stay as dealt.
 - **Both UIs:** the merc card lists each skill below 5★ with its next star and cost ("Raise Doctor to 3★: 16.4 WP of wood · 328 g"), the buy when it can be paid, otherwise what is short.
 
 ### Morale below the level's need
@@ -79,8 +79,8 @@ Built: the Food ladder (D-0426, D-0439), and the Drink ladder, the count from ga
   | 3★ | Alchemy | |
 
 - **Skill stars run 1★–5★ in half steps.** An unstarred common skill sits at 1★; a starred skill is 1½★ or more (D-0291, D-0298).
-- **Star caps on the trained level (soft):** 4 levels a star plus 1, floor 5: 1★ 5, 1½★ 7, 2★ 9, 2½★ 11, 3★ 13, 3½★ 15, 4★ 17, 4½★ 19, 5★ none. A skill's trained level grows past its star cap only slowly, and its usable part never exceeds what Morale supports (D-0291, D-0298, D-0389).
-- **Past the star cap, skill XP falls:** ×0.3 for the first level past it, ×0.2 for the next, ×0.133, ×0.089 and on, two thirds each level more, never under ×0.01 (D-0298; D-1103 point 1442, was a tenth each level from ×0.2, point 1318). This is the star's cap only; the XP a level needs past Lv 20 (its own multipliers) applies on top, whatever the star.
+- **Star caps on the trained level (soft):** 2 levels a star plus 10: 1★ 12, 1½★ 13, 2★ 14, 2½★ 15, 3★ 16, 3½★ 17, 4★ 18, 4½★ 19, 5★ none (D-1103 point 1596, "having it too low didnt feel good"; was 4 a star plus 1, 1★ 5). A skill's trained level grows past its star cap only slowly, and its usable part never exceeds what Morale supports (D-0291, D-0298, D-0389).
+- **Past the star cap, skill XP falls:** ×0.1 for the first level past it, then ×0.03, ×0.01, ×0.003, and ×0.001 from the fifth on (D-1103 point 1597; was ×0.3 and two thirds each level more, never under ×0.01, point 1442). This is the star's cap only; the XP a level needs past Lv 20 (its own multipliers) applies on top, whatever the star.
 - **Lv 20 is the soft cap; there is no top level (D-1103 point 1319):** from Lv 20 on, each level's XP is the 19 → 20 bar ×3, ×9, ×27 … (100, 300, 900, 2,700), so Lv 22 and on are possible but unlikely. A worker's weekly XP stays the Lv 20 rate past it. Morale past the table's last row supports every level ("supports every level"). `P.roster.maxLevel` (21) stays the key table's last row.
 - **A skill's XP bar holds one level of overflow,** like the merc's: full for the next level, it stops there until Morale supports the level (D-0390).
 - **Effective skill level = trained level (whole, from XP).** Every formula that reads a skill level (attack damage, work output, check odds) takes it × the attribute's factor above, unrounded (D-0325, D-0332). The star and Morale-support caps apply to the trained level (D-0298, D-0389). Requirements (Contracts Office asks, training goals) read the BASE trained level before the attribute (D-0389, D-0428). A room or cell relic's Skill quality adds +0.4 working level a star ([forge.md](forge.md), D-1022).
@@ -288,8 +288,8 @@ None.
 2. With a full XP bar, a merc levels up at End week, after the week's wages, only if its Morale meets the next level's need (D-0544); while blocked, the bar holds one level of overflow and takes no more, and earned XP is never lost (D-0298, D-0308, D-0390). The same holds for every skill's bar.
 3. A merc whose Morale supports a lower level L works at effective level L: HP and every skill's usable level are capped at L; its real level, XP and wage are unchanged, and the cap lifts when Morale recovers (D-0298, D-0390).
 4. Merc XP comes from quests, home work and training; skill XP only from using that skill or being taught it (D-0298, D-0308, D-0405).
-5. A skill's XP gain is cut to 20% for the first level past its star cap and to 2% for the next (D-0298).
-6. Star caps follow the table: 1★ 5, 2★ 9, 3★ 13, 4★ 17, 5★ none (D-0298).
+5. A skill's XP gain is cut to 10% for the first level past its star cap, then 3%, 1%, 0.3%, and 0.1% from the fifth on (D-0298, D-1103 point 1597).
+6. Star caps follow the table: 1★ 12, 2★ 14, 3★ 16, 4★ 18, 5★ none (D-0298, D-1103 point 1596).
 7. Effective skill level = trained level, read by every formula × its attribute factor; caps touch the trained level; requirements read the BASE trained level (D-0298, D-0389, D-0427).
 7a. Wages use the real level, never the effective level or a skill (D-0389, D-0390).
 8. Every merc has Nature, Athletics and Survival at 1★ or more (D-1046); a specific skill appears only with a star of 1½★ or more (D-0298).

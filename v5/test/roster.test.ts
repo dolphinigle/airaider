@@ -68,34 +68,27 @@ describe('mercs.md checklist: levels, XP and Morale', () => {
     expect(maxHp(m)).toBe(hp);
   });
 
-  it('M5: skill XP is cut to 30% for the first level past the star cap, 20% for the next, a third less each level, never under 1%', () => {
-    const m = game().roster.mercs[0]!, ev: GameEvent[] = [];
+  it('M5: skill XP past the star cap is cut to 10% on the first level over, then 3%, 1%, 0.3%, and 0.1% from the fifth on (D-1103 point 1597)', () => {
+    const m = game().roster.mercs[0]!, ev: GameEvent[] = [], cap = starCap(1); // 1★ cap 12 (point 1596)
     m.level = 20; m.morale = 1e9;
-    m.skills.Mining = { star: 1, level: 5, xp: 0 }; // 1★ cap 5
-    gainSkillXp(m, 'Mining', 10, ev);
-    expect(m.skills.Mining!.xp).toBeCloseTo(3);
-    m.skills.Mining = { star: 1, level: 6, xp: 0 };
-    gainSkillXp(m, 'Mining', 10, ev);
-    expect(m.skills.Mining!.xp).toBeCloseTo(2);
-    m.skills.Mining = { star: 1, level: 4, xp: 0 };
+    m.skills.Mining = { star: 1, level: cap - 1, xp: 0 };
     gainSkillXp(m, 'Mining', 5, ev);
     expect(m.skills.Mining!.xp).toBe(5);
-    // a carry across the cap is cut too: 8 XP finishes level 4 → 5, the other 10 count at 30%
-    m.skills.Mining = { star: 1, level: 4, xp: skillXpNeed(4) - 8 };
+    // a carry across the cap is cut too: 8 XP finishes the level below the cap, the other 10 count at 10%
+    m.skills.Mining = { star: 1, level: cap - 1, xp: skillXpNeed(cap - 1) - 8 };
     gainSkillXp(m, 'Mining', 18, ev);
-    expect(m.skills.Mining!.level).toBe(5);
-    expect(m.skills.Mining!.xp).toBeCloseTo(10 * P.roster.pastCapXp.first);
-    // D-1103 point 1442 (the designer: "one level over is 0.3, two levels is 0.2, three levels is 0.1333 (basially cut it by 1/3 each time, to a minimum of 0.01)")
-    for (const [past, cut] of [[0, 0.3], [1, 0.2], [2, 0.4 / 3], [3, 0.8 / 9], [8, 0.3 * (2 / 3) ** 8], [9, 0.01], [20, 0.01]] as const) {
-      m.skills.Mining = { star: 1, level: 5 + past, xp: 0 };
+    expect(m.skills.Mining!.level).toBe(cap);
+    expect(m.skills.Mining!.xp).toBeCloseTo(1);
+    // the designer: "1 level above is 0.1x, two levels is 0.03, three levels is 0.01", "four is 0.003, five and above is 0.001"
+    for (const [past, cut] of [[0, 0.1], [1, 0.03], [2, 0.01], [3, 0.003], [4, 0.001], [7, 0.001]] as const) {
+      m.skills.Mining = { star: 1, level: cap + past, xp: 0 };
       gainSkillXp(m, 'Mining', 1, ev);
       expect(m.skills.Mining!.xp).toBeCloseTo(cut, 9);
     }
   });
 
-  it.skip('M6: star caps follow the table', () => {
-    expect([1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5].map(starCap)).toEqual([5, 7, 9, 11, 13, 15, 17, 19]);
-    expect(starCap(5)).toBe(20);
+  it('star caps: 2 levels a star plus 10, 5★ none (D-1103 point 1596)', () => {
+    expect([1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5].map(starCap)).toEqual([12, 13, 14, 15, 16, 17, 18, 19]);
   });
 
   it('M7: effective level = the trained level after its caps (D-0427: no kit decimals)', () => {

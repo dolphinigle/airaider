@@ -182,11 +182,11 @@ describe('D-0405: the week', () => {
     expect(student.skills.Cooking).toMatchObject({ level: 5, xp: 0 });
   });
 
-  it('the star soft cap cuts lesson XP to 20% past it (a 1 star skill at Lv 5)', () => {
+  it('the star soft cap cuts lesson XP past it (a 1 star skill at Lv 12; D-1103 points 1596, 1597)', () => {
     const { s, student } = ground();
-    student.skills.Cooking = { star: 1, level: 5, xp: 0 };
-    weeklyXp(s, [{ unit: student.id, building: TRAINING, job: 'Student', wp: 1, made: {}, note: 'lesson', skill: 'Cooking', target: 8 }], false, []);
-    expect(student.skills.Cooking!.xp).toBeCloseTo(P.training.xpPerWp * P.roster.pastCapXp.first, 6);
+    student.skills.Cooking = { star: 1, level: 12, xp: 0 };
+    weeklyXp(s, [{ unit: student.id, building: TRAINING, job: 'Student', wp: 1, made: {}, note: 'lesson', skill: 'Cooking', target: 15 }], false, []);
+    expect(student.skills.Cooking!.xp).toBeCloseTo(P.training.xpPerWp * P.roster.pastCapXp[0]!, 6);
   });
 
   it('the preview weeks match the weeks the real rules take', () => {

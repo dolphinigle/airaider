@@ -423,10 +423,10 @@ describe('skill XP by source (D-1020)', () => {
   it('past the star cap the gain is slowed, not stopped', () => {
     const s = clone(s0), m = s.roster.mercs[0]!, k = (Object.keys(m.skills) as SkillName[])[0]!, sk = m.skills[k]!;
     m.level = 20; m.morale = 99; s.base.buildings['Mess Hall'] = makeBuilding('Mess Hall');
-    sk.star = 1; sk.level = 10; sk.xp = 0;
+    sk.star = 1; sk.level = 13; sk.xp = 0; // 1★ cap 12 (D-1103 point 1596)
     const ev: GameEvent[] = [];
     gainSkillXp(m, k, 10, ev, 'work');
     const e = ofKind(ev, 'skillXp')[0]!;
-    if (supportLevel(m) > 10) { expect(e.slowed).toBe(true); expect(e.gained).toBeGreaterThan(0); expect(e.gained).toBeLessThan(10); expect(e.stop).toBeUndefined(); }
+    if (supportLevel(m) > 13) { expect(e.slowed).toBe(true); expect(e.gained).toBeGreaterThan(0); expect(e.gained).toBeLessThan(10); expect(e.stop).toBeUndefined(); }
   });
 });

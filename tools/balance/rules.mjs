@@ -88,7 +88,7 @@ export function checkRules(D, C, ops) {
   // R21: the split has no trait source
   for (const s of D.eff.split) if (Object.keys(s).some(k => /trait/i.test(k))) bad('R21', `Lv ${s.L}: a trait in the split`, 'derive.mjs');
   // R22: 4★ workers carry skill = level to Lv 16-17; Lv 21 needs 5★
-  { const cap = st => C.P.roster.starCap.perStar * st + C.P.roster.starCap.plus; if (!(cap(4) >= 16 && cap(4) < 21 && cap(5) >= 21)) bad('R22', `a 4★ skill caps at ${cap(4)}, a 5★ at ${cap(5)}`, 'roster.starCap'); }
+  { const cap = st => (st >= 5 ? T.MAX_LEVEL : C.P.roster.starCap.perStar * st + C.P.roster.starCap.plus); if (!(cap(4) >= 16 && cap(4) < 21 && cap(5) >= 21)) bad('R22', `a 4★ skill caps at ${cap(4)}, a 5★ at ${cap(5)}`, 'roster.starCap'); }
   // R23: Lv 1 no progression, eased at Lv 2
   if (row(1).gap !== 0 || !(row(2).gap > 0)) bad('R23', 'Lv 1 has progression, or Lv 2 none', 'the Lv 2 row');
   // R24: a surplus under 0 only at Lv 1-2; from the written opening no good and no gold goes under 0 on the T1 ledgers

@@ -58,12 +58,12 @@ describe('D-1158: XP faster far under the skill\'s level cap', () => {
   });
 
   it('the star soft cap is in the level cap: at or past it x1, the cut alone', () => {
-    const cap = starCap(1); // 1★: Lv 5
+    const cap = starCap(1); // 1★: Lv 12 (D-1103 point 1596)
     const at = merc(cap, cap + 4, 1).m;
     expect(skillLevelCap(at, 'Mining')).toBe(cap);
     expect(skillXpBoost(at, 'Mining')).toBe(1);
     gainSkillXp(at, 'Mining', 10, [], 'work', true);
-    expect(mining(at).xp).toBeCloseTo(10 * P.roster.pastCapXp.first, 9);
+    expect(mining(at).xp).toBeCloseTo(10 * P.roster.pastCapXp[0]!, 9);
     // under it the star cap, not Morale, sets the headroom
     expect(skillHeadroom(merc(cap - 3, cap + 4, 1).m, 'Mining')).toBe(3);
   });

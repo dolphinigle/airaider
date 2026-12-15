@@ -258,10 +258,10 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - **Check:** `R21` (no trait source in the split).
 - **Status:** holds.
 
-**R22. The worker star goal is 4★; the table keeps Job skill = the merc's level.** 4★ workers (cap Lv 17) carry a base to Lv 16-17; going on to Lv 21 needs 5★ workers, and finding them is the endgame.
+**R22. The worker star goal is 4★; the table keeps Job skill = the merc's level.** 4★ workers (cap Lv 18, D-1103 point 1596; was 17) carry a base to Lv 16-18; going on to Lv 21 needs 5★ workers, and finding them is the endgame.
 - Designer: "the key table is fine. the goal is 4* worker, pls update. so that reaching level 16-17, then trying to get to 21 is part of the "endgame"." (D-1100 point 7); "yes so midgame/late you need to find better workers is part of the design" (D-0937).
-- **Reads:** Lv 16-17 (the star cap, D-0298: 4 levels a star + 1).
-- **Check:** `R22` (a 4★ skill caps at Lv 17, a 5★ at 21; printed in the indicators' "Left open").
+- **Reads:** Lv 16-18 (the star cap, D-1103 point 1596: 2 levels a star + 10; was 4 a star + 1).
+- **Check:** `R22` (a 4★ skill caps at Lv 18, a 5★ at 21; printed in the indicators' "Left open").
 - **Status:** holds.
 
 ### 3.3 The opening
@@ -1040,7 +1040,7 @@ Left open, a rule and not a number:
 - The T1 walkthrough's ledger and the opening simulation are rebuilt later (D-1103 point 1355, the designer: "walkthrough is going to be rebuilt pls just rmb"; deferred 2026-12-10 to save tokens): their flags (R25's rations, R47's T1 gold, R118) wait for it.
 - T2: 17.4 relics come (loot 16.4 + the ladder 1; the Reliquary's 0 at the anchor's star or above sit outside, D-1103 point 710) against the 28.5 the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)
 - T4: 63.1 relics come (loot 57.1 + the ladder 6; the Reliquary's 0 at the anchor's star or above sit outside, D-1103 point 710) against the 57 the anchors give the mercs (one each, D-1179; accepted, D-1099 point 24)
-- The star cap (D-0298: a skill stops at 4 levels a star + 1) holds a Job skill under the merc's level for low-star workers: skill = level needs 2.5★ at Lv 11, 3.8★ at Lv 16, 5★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-17, and 5★ workers for Lv 18-21 are the endgame's find.
+- The star cap (D-1103 point 1596: a skill slows hard past 2 levels a star + 10; was 4 a star + 1) holds a Job skill under the merc's level for low-star workers: skill = level needs 1★ at Lv 11, 3★ at Lv 16, 5★ at Lv 21. By design (D-1100 point 7): 4★ workers carry the table to Lv 16-18, and 5★ workers for Lv 18-21 are the endgame's find.
 - Quarters' per-merc picks (D-1103 point 540: "optional extras"; 1 a tier at T2-T4 from pools of 20 / 20 / 16) sit outside the options and the walkthrough, so every threshold is reached without them; a merc's pick drawn is Morale over its row, like a room relic's.
 - A Prestige building's unique bonus (up to 30% Effectiveness, D-1103 points 1188, 1189) is half in the table: +15% at T4 only (none at Lv 16, the whole at Lv 21, as the gold levels), taken out of the Prestige buildings' gold levels (55% -> 40% at Lv 21), so their Effectiveness row holds; its other half, and a relic's star in Prestige, sit outside the table, as the ladder's prizes do.
 <!-- balance:indicators:end -->
