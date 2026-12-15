@@ -89,3 +89,6 @@ v5/public/img/events
 # E-0516's full picture run (D-1103 point 1540): the drawn PNGs and the generated prompts (pics/prompts_all.py rebuilds them)
 experiments/E-0516-*/pics/raw/
 experiments/E-0516-*/pics/prompts-all/
+
+# E-0534: the samples page as built (pictures from E-0516 raw)
+experiments/E-0534-*/artifact/out/

@@ -33,3 +33,7 @@ Pending the designer's read of the pilot.
 ## Next
 
 The designer reads the six pilot pictures and a few texts; then draw the other 94 takes (one at a time beside E-0516's run, or queued into it).
+
+## Round 2 (2026-12-16): the raiders themselves, not the gate
+
+The designer on round 1's six pilots (artifact, https://claude.ai/artifact/Ae5oKVYatqWzwKDUreoEHs): "for raiders at the gate, the direction feels wrong. do NOT always show the fort, vary it. for example, say a bandit attacking. can just make an art of the bandits rampaging. things like that" / "pls redo the artifact". `round2.py` holds one idea a line for all 25 events (a different place each: a farm, a forest road, a bay, a pass, a bridge, a market, a vineyard ...) and ten written out and drawn (`prompts-r2/`, two a raider type, E-0516's `draw.sh` on the subscription): the raiders in the act, the news saying what they did and that they are coming. Haiku's look: no mistake on a main figure; three have a small castle or walled town far off. Same artifact link, replaced (`artifact/build.py`). **Waiting on the designer's word** before the other 15 events, the four takes each and the engine's data; the game still carries round 1's texts.
