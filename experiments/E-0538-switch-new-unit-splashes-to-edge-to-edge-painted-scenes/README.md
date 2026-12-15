@@ -21,3 +21,35 @@ D-1273. Prepare new merc and thrall prompts and compare the sprite prompts to th
 ## Result
 
 The first controller stopped cleanly on Dec 16 at 01:26:53 WIB. Its 1,439 keys had 494 splash requests including three sets still in progress, leaving 945 fresh splashes. The 491 terminal sets included 338 archived sets, of which 336 were installed. Preserve the two pending installs and the full first-pass evidence.
+
+The handover carried all 494 started sets under their original hashes. The new runtime kept the catalog and unchanged helper files pinned. Source revision `23561d5b8` supplies the shared prompts and preparation, admission worker, cutter, export and delivery checks. The subscription ceiling remaining at handoff was 945 new splash requests, 948 sheets and at most one combined Luna-medium request per new sheet. Paid API ceiling $0. Existing art and old prepared inputs carry no style redraw.
+
+## Checks
+
+- Typecheck and 35 focused v5 tests passed. Catalog audits rendered 3,794 merc and 1,513 thrall designs. All eight before/after sprite prompts matched byte for byte. Reopening two historical preparations retained all 11 file hashes. Fresh merc and thrall preparations recorded `opaque-panel-v1`.
+- One zero-context subscription Luna text review identified the two regions, divider, figure, roles of the portraits and writer fields. The final instructions clarify the reference edge for the divider and the space for a tail. The exact texts, review and catalog reports live under raw.
+- Splash word counts in the eight comparisons changed from 683 to 627 and 664 to 615 for live, 681 to 621 and 663 to 627 for mercs, and 745 to 689, 727 to 695, 716 to 684 and 758 to 732 for thralls. The writer user prompts changed from 2,864 to 2,851 for mercs and 2,795 to 2,782 for thralls. Both system prompts stayed at 21 words.
+- Thirteen source and cut tests passed, including exact native pixels, a transparent-pixel defect, solid fill, distinct portrait cutouts and a saved sprite sheet. Existing merc and thrall deliveries still verified, 21 files each. Seven handover tests passed. The 29 offline E-0536 tests passed, including new-splash recovery and preserved references for sheet replacements.
+
+## First handover
+
+The successor started on Dec 16 at 01:36:19 WIB with four workers. The capture SHA-256 is `51562b27e7c6f244b5cd5276f730dc2091026b051927d1f4479dfe9c5101b5db`. Keep v1 stopped and disabled. The run directory is `experiments/E-0508-*/raw/fresh-thrall-production-v2`. The original inputs, installation proof and monitor binding remain available for comparison. The three carried sprite jobs reached one verified result and two holds. The E-0530 pilot remains separate. This service stopped cleanly on Dec 16 at 01:41:10 WIB.
+
+## Coverage correction
+
+The first two new scenes covered the entire left panel but the generator returned slightly translucent colors. The Easterner man Lore-3 panel measured 823 × 1,290 with alpha 236–253. The Northerner man Lore-3 panel measured 829 × 1,312 with alpha 247–254. Both had median alpha 252 and neither had a single fully transparent pixel. The original strict test rejected both before requesting a sheet. The request and response evidence remains in the v2 tree.
+
+For a fully painted scene, require at least 235 alpha everywhere, and at least 98% of each row and column at 248 or higher. These are engineering tolerances selected from the two retained sources. Reject a genuine fade or gap. Preserve every RGB value and set only the delivered panel's opacity to 255. Record the original range, count of changed pixels, native hash and exported hash. The face split tolerates background noise up to 20 alpha between heads. Keep the four portraits transparent. The tests exercise both a hole and a continuous fade.
+
+## Running service
+
+From the repository root, check the receipts and the live service.
+
+```sh
+head -40 ~/.local/state/airaider/e0530-thrall-fast.json
+systemctl --user show airaider-e0508-thrall-production-v3.service -p ActiveState -p NRestarts
+journalctl --user -u airaider-e0508-thrall-production-v3.service -u airaider-e0530-thrall-publisher.service -n 12 --no-pager
+python3 -B experiments/E-0536-*/controller.py status
+```
+
+The one-time handover used `cutover.py seal`, then `capture` at the approved revision with the required overlays and v5/src/unitart/write.ts. The exact path list is in capture.json under overlay. The `verify` command prepared the first untouched Lore look in scratch. After disabling v1, `start` and `rebind` used the same capture digest. The old work and service must stay drained. For a restart keep the enabled successor and its existing receipts.

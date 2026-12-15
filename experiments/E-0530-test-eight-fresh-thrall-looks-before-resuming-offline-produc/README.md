@@ -51,6 +51,8 @@ Proceed under D-1270. The four installed sets cover four different trades and bo
 
 ## Handoff between services
 
+**Dec 16 update.** D-1273 and [E-0538](../E-0538-switch-new-unit-splashes-to-edge-to-edge-painted-scenes/README.md) supersede the bulk v1 service. Keep v1 stopped and disabled. The publisher and monitors now follow the same cohort under v2.
+
 E-0508's new pilot uses `airaider-e0508-thrall-pilot-v1.service` with the capture, status and work directory under `raw/fresh-thrall-pilot-v1/`. E-0506's verified-index.json is a receipt for archived media. The playable set needs a second step through [install_thralls.py](install_thralls.py). Save its cumulative publication result at `work/installation.json` with verified IDs, media_commit and registry_commit. Use that path as the independent monitor's installation setting. The archive, installation and monitor must agree on the same cohort.
 
 The bulk service `airaider-e0508-thrall-production-v1.service` started at 17:14:57 WIB. The frozen inputs and status are in E-0508/raw/fresh-thrall-production-v1. Capture `905dcb747cfbaa7dc76ac50f27845d331cec03f91d775bc038c31e9ff2ec11d4` binds 1,439 untouched IDs disjoint from the eight trial IDs, catalog revision `804bfb8816cf331c8690c4c3d7ac4226df539c5b`, four disjoint slots, the obvious-defects review and the retained background check. Subscription ceiling for bulk is 2,878 source calls and 1,439 first combined reads, with zero paid API calls. Use [thrall-rollout.py](../E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/thrall-rollout.py) for this frozen procedure. Keep every source and receipt. The trial and production trees are separate.
@@ -60,8 +62,8 @@ The first two automated batches reached main in registry commits `8bbee0bd9` and
 The two-minute monitor, hourly report and [game publisher](publish-thralls.py) all use `~/.config/airaider/e0530-thrall-monitor.json`. The runner reports the archive count. Check `work/installation.json` for actual installed IDs and both Git commits. The game publisher batches 12 verified looks and flushes the remainder at completion. A resumed session can read the current evidence from the project root.
 
 ```sh
-systemctl --user show airaider-e0508-thrall-production-v1.service -p ActiveState -p NRestarts
-journalctl --user -u airaider-e0508-thrall-production-v1.service -u airaider-e0530-thrall-publisher.service -n 12 --no-pager
+systemctl --user show airaider-e0508-thrall-production-v2.service -p ActiveState -p NRestarts
+journalctl --user -u airaider-e0508-thrall-production-v2.service -u airaider-e0530-thrall-publisher.service -n 12 --no-pager
 head -22 ~/.local/state/airaider/e0530-thrall-fast.json
 head -22 ~/.local/state/airaider/e0530-thrall-hourly.json
 ```
