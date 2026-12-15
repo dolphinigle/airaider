@@ -626,19 +626,29 @@ export interface StockGroupView { name: string; total: number; change: number; w
 export function stockUpOrder(s: GameState, weeks = P.calendar.stockUpWeeks): Record<string, number> {
   const k = marketClosing(s), out: Record<string, number> = {};
   if (marketClosed(s) || k <= 0) return out;
-  const c = { ...clone({ ...s, history: [] }), week: s.week + k }, need = weekNeed(c, previewWeek(c));
+  const c = { ...clone({ ...s, history: [] }), week: s.week + k }, need = weekNeed(c, previewWeek(c), false);
   for (const g of stallGoods(s)) { const want = Math.ceil((need[g] ?? 0) * weeks - (s.stock[g] ?? 0) - 1e-9); if (want > 0) out[g] = want; }
   return out;
 }
 
-export function weekNeed(s: GameState, expected: WeekPreview = previewWeek(s)): Record<string, number> {
+/** `atDraw` (D-1103 point 1581, the Market's Cover and Running short): a short good's need is at least what its draws lack at the time (a
+ *  one-time top-up); off for a weekly rate (stockUpOrder's weeks of use). */
+export function weekNeed(s: GameState, expected: WeekPreview = previewWeek(s), atDraw = true): Record<string, number> {
   const short = expected.notEnough ?? [], by = new Map(expected.goods.map(x => [x.good, x])), out: Record<string, number> = {};
   for (const x of expected.goods) out[x.good] = Math.max(0, -x.net);
   if (!short.length) return out;
   const c = clone({ ...s, history: [] });
   for (const g of short) c.stock[g] = (c.stock[g] ?? 0) + 1e4;
-  const flows = projectHome(c).projected.base.flows;
-  for (const g of short) { const x = by.get(g); out[g] = Math.max(out[g] ?? 0, (flows[g]?.used ?? 0) - (x?.made ?? 0) + (x?.decayed ?? 0)); }
+  const proj = projectHome(c).projected, flows = proj.base.flows;
+  for (const g of short) {
+    // D-1103 point 1581 (the designer: boots "clearly noted as out in the end of week screen" but missing from the Market's Running
+    // short): a good drawn before the week makes it (the Work Yard, a gatherer, draws boots before the Tailor makes them) is short at the
+    // draw though the week's net is up; walking the week's lines in order from the stock held, its lowest point is what the draws lack
+    let run = s.stock[g] ?? 0, low = run;
+    for (const l of proj.base.flowLines ?? []) if (l.good === g) { run += l.amount; low = Math.min(low, run); }
+    const x = by.get(g);
+    out[g] = Math.max(out[g] ?? 0, (flows[g]?.used ?? 0) - (x?.made ?? 0) + (x?.decayed ?? 0), atDraw ? (s.stock[g] ?? 0) + Math.max(0, -low) : 0);
+  }
   return out;
 }
 
