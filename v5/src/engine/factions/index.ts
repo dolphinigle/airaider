@@ -13,7 +13,7 @@ import { raceLabel, raceWord } from '../data';
 import type { BlueprintGot, Choice, FactionGift, FactionsState, GameEvent, GameState, LaneReward, LaneState, Lean, Merc, Ticket } from '../types';
 import { chance, float, weighted } from '../rng';
 import { hash, tally, earnGold } from '../util';
-import { difficultyOdds, dropLabel, factionOnlyRows, goldChance, grantDrops, loot, lootTable, lootTicketOdds, lootTicketStar, type LootPull, type LootRow } from '../loot';
+import { bestStarOdds, difficultyOdds, dropLabel, factionOnlyRows, goldChance, grantDrops, loot, lootTable, rollBestStar, type LootPull, type LootRow } from '../loot';
 import { newTicket, prepareUnit } from '../roster';
 import { promiseLean } from '../roster/tickets';
 import { pensOpen } from '../roster/captives';
@@ -123,7 +123,7 @@ function startValue(s: GameState, step: number): LaneReward {
   return { step, need: row.wp * P.factions.valueWeeks * (1 + (float(s.rng) * 2 - 1) * P.loot.variance), fill: 0, kind: 'pull' };
 }
 /** A free reward, rolled at its start and hidden: the race search blueprint (90% while not owned), at the top step the T5 blueprint
- *  (90% while not owned), else a unit, its star rolled as loot's unit tickets at the row's difficulty and level (D-1103 point 1572). */
+ *  (90% while not owned), else a unit, its star rolled by the row (D-1103 points 1572, 1574). */
 function startFree(s: GameState, f: FactionDef, step: number): LaneReward {
   const r = s.rng, F = P.factions, top = F.free.at(-1)!.step;
   if (!hasBlueprint(s, raceBlueprint(f.race)) && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 'race' };
@@ -374,11 +374,12 @@ export interface EmbassyRow {
 export interface EmbassyView { rows: EmbassyRow[]; gain: number; envoys: number; rules: string[]; dangers: string[] }
 
 const half = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
-/** D-1103 point 1572: a free unit's star, loot's unit-ticket roll at its row's difficulty and level, never above P.factions.freeCap (4½★). */
-const freeStar = (s: GameState, row: { difficulty: string; level: number }): number => Math.min(P.factions.freeCap, lootTicketStar(s, row.difficulty, row.level));
+/** D-1103 points 1572, 1574: a free unit's star, the Inn's best of the row's `rolls` one-roll draws plus its `up`, floor 2★, never above
+ *  P.factions.freeCap (4½★). */
+const freeStar = (s: GameState, row: { rolls: number; up: number }): number => rollBestStar(s, row.rolls, row.up, P.factions.freeCap);
 /** D-1103 point 1572: a free-lane row's unit stars: the band of stars at 10% or more ("3–4★") and every star's chance in words. */
-function freeBand(row: { difficulty: string; level: number }): { text: string; odds: string } {
-  const o = lootTicketOdds(row.difficulty, row.level, P.factions.freeCap), likely = o.filter(x => x[1] >= 0.1).map(x => x[0]);
+function freeBand(row: { rolls: number; up: number }): { text: string; odds: string } {
+  const o = bestStarOdds(row.rolls, row.up, P.factions.freeCap), likely = o.filter(x => x[1] >= 0.1).map(x => x[0]);
   const lo = Math.min(...likely), hi = Math.max(...likely), st = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
   const pct = (p: number): string => (p < 0.01 ? '<1%' : `${Math.round(p * 100)}%`);
   return { text: lo === hi ? `${st(lo)}★` : `${st(lo)}–${st(hi)}★`, odds: o.filter(x => x[1] >= 0.0005).map(([x, p]) => `${st(x)}★ ${pct(p)}`).join(', ') };
@@ -405,7 +406,7 @@ function stepGives(s: GameState, f: FactionDef | null, at: number): EmbassyGive[
   if (fr) {
     const kind = f?.lean === 'Captive ticket' ? 'captive' : 'recruit';
     const band = freeBand(fr);
-    out.push({ icon: '🧑', text: `${band.text} ${kind}`, tip: `One ${f ? `${raceWord(f.race)} unit` : 'unit of their race'} about every ${half(F.freeWeeks.unit)} weeks. Its star is rolled like ${fr.difficulty} quest loot: ${band.odds}. A recruit, or a captive once the pens are open.` });
+    out.push({ icon: '🧑', text: `${band.text} ${kind}`, tip: `One ${f ? `${raceWord(f.race)} unit` : 'unit of their race'} about every ${half(F.freeWeeks.unit)} weeks. Its star: ${band.odds}. A recruit, or a captive once the pens are open.` });
     if (at === F.free[0]!.step && (!f || !hasBlueprint(s, raceBlueprint(f.race)))) out.push({ icon: '📐', text: `Blueprint: ${f ? raceLabel(f.race) : 'their race\'s'} search`, tip: `Likely their first gift here. It lets the Inn's and the ${CAPTIVE_MARKET}'s Kin notices pick ${race}.` });
     if (at === F.free.at(-1)!.step && (!f || !hasBlueprint(s, t5Blueprint(f.t5)))) out.push({ icon: '📐', text: `Blueprint: ${f ? f.t5 : 'their'} T5`, tip: `Likely their first gift here: the T5 upgrade (+${Math.round(F.t5Mod * 100)}% Effectiveness), bought at tier 4.` });
   }

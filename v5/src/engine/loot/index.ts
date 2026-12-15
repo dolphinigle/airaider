@@ -154,12 +154,20 @@ export function lootTicketStar(s: GameState, difficulty: string, level: number):
   const { d, n } = ticketRolls(difficulty, level);
   return Math.min(d.cap, Math.max(P.loot.unitTicket.floor, drawTicketStar(s, 'recruit', n) + d.up));
 }
-/** lootTicketStar's odds, [star, chance] from the lowest star, any star above `cap` counted at it (D-1103 point 1572: the Embassy's free lane shows them). */
+/** lootTicketStar's odds, [star, chance] from the lowest star, any star above `cap` counted at it. */
 export function lootTicketOdds(difficulty: string, level: number, cap = 5): [number, number][] {
-  const { d, n } = ticketRolls(difficulty, level), out = new Map<number, number>();
-  for (const [st, p] of bestOfOdds(n)) { const x = Math.min(cap, d.cap, Math.max(P.loot.unitTicket.floor, st + d.up)); out.set(x, (out.get(x) ?? 0) + p); }
+  const { d, n } = ticketRolls(difficulty, level);
+  return bestStarOdds(n, d.up, Math.min(cap, d.cap));
+}
+/** The best of n one-roll draws plus `up`, floored at P.loot.unitTicket.floor and capped: [star, chance] from the lowest star
+ *  (D-1103 point 1574: a faction's free unit rolls this way with its own n). */
+export function bestStarOdds(n: number, up: number, cap: number): [number, number][] {
+  const out = new Map<number, number>();
+  for (const [st, p] of bestOfOdds(n)) { const x = Math.min(cap, Math.max(P.loot.unitTicket.floor, st + up)); out.set(x, (out.get(x) ?? 0) + p); }
   return [...out].sort((a, b) => a[0] - b[0]);
 }
+/** One draw of bestStarOdds (one rng draw). */
+export const rollBestStar = (s: GameState, n: number, up: number, cap: number): number => Math.min(cap, Math.max(P.loot.unitTicket.floor, drawTicketStar(s, 'recruit', n) + up));
 function ticketRolls(difficulty: string, level: number): { d: { workers: number; cap: number; up: number }; n: number } {
   const u = P.loot.unitTicket, d = u.rolls[difficulty] ?? u.rolls.easy!, W = P.roster.mercWp;
   return { d, n: (d.workers * (W[Math.max(1, Math.min(W.length - 1, Math.round(level)))] ?? 1)) / (W[1] ?? 1) };

@@ -1276,17 +1276,18 @@ innRows: [
     ] as { step: number; wp: number; difficulty: string; level: number }[],
     valueWeeks: 8,           // D-1103 point 382: a value reward is 8 weeks of its step's WP
     // D-1103 points 383, 429-430: the free lane (20 / 80 / 320 / 1000) counts weeks: a unit of the faction's race, or a blueprint. Lv as
-    // the value lane's rows. D-1103 point 1572: the unit's star is rolled as loot's unit tickets are (point 1504, loot lootTicketStar) at
-    // the row's difficulty and level (was a fixed 2½ / 3 / 3½ / 4★, half a star above one time in 4 at 16½ weeks for 10½); a unit takes 12
-    // weeks, the old mix's mean (0.75 x 10½ + 0.25 x 16½), so the lane's pace holds
+    // the value lane's rows. D-1103 points 1572, 1574: the unit's star is the Inn's best of `rolls` one-roll draws (point 1499) plus `up`,
+    // floor 2★, capped at freeCap; the designer: "average should be 3.0, 3.5, 4.0 and 4.2" (Claude solved rolls and up for those means;
+    // a half-star up at 320 and 1000 as nightmare loot's). Was a fixed 2½ / 3 / 3½ / 4★, half a star above one time in 4 at 16½ weeks
+    // for 10½; a unit takes 12 weeks, the old mix's mean (0.75 x 10½ + 0.25 x 16½), so the lane's pace holds (the designer: "Keep 12 weeks")
     free: [
-      { step: 20, difficulty: 'easy', level: 6, share: 0.385 },
-      { step: 80, difficulty: 'medium', level: 11, share: 0.9 },
-      { step: 320, difficulty: 'hard', level: 16, share: 1.87 },
-      { step: 1000, difficulty: 'nightmare', level: 21, share: 3.85 },
-    ] as { step: number; difficulty: string; level: number; share: number }[], // share: D-1103 point 1239, the unit lane's part of the decay in WP a week (0.1 of an Embassy worker at its row, balance-numbers.md "factions"); the gift lane fills by the rest
+      { step: 20, rolls: 18, up: 0, level: 6, share: 0.385 },
+      { step: 80, rolls: 58.1, up: 0, level: 11, share: 0.9 },
+      { step: 320, rolls: 59.3, up: 0.5, level: 16, share: 1.87 },
+      { step: 1000, rolls: 109.3, up: 0.5, level: 21, share: 3.85 },
+    ] as { step: number; rolls: number; up: number; level: number; share: number }[], // share: D-1103 point 1239, the unit lane's part of the decay in WP a week (0.1 of an Embassy worker at its row, balance-numbers.md "factions"); the gift lane fills by the rest
     freeWeeks: { unit: 12, blueprint: 12 },
-    freeCap: 4.5,            // D-1103 points 428-430 (the designer's "5★ stays very rare"): the free lane never deals a 5★; its rolled star (point 1572) stops at 4½★
+    freeCap: 4.5,            // D-1103 points 428-430 (the designer's "5★ stays very rare"): the free lane never deals a 5★; its rolled star (points 1572, 1574) stops at 4½★
     headStart: 0.5,          // D-1103 point 1299 (the designer: "to motivate players for embassy, all the tracks should at start of game start at 50% filled"): each lane's first reward starts this full
     // D-1103 points 428-429: recruit : captive 2 : 1 (the designer's "captives half of the recruits"), its loot lean 5 (Recruit lean 5 : 1,
     // Captive lean 2 : 5); with no pens always a recruit
