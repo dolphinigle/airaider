@@ -54,6 +54,8 @@ func run() -> void:
         check(ResourceLoader.exists("res://music/audio/%s.ogg" % track.id), "Unpackaged: " + track.id)
         if track.has("credit_note"):
             check(credits.contains(track.credit_note), "Missing work-specific credit: " + track.title)
+        if track.has("license_url"):
+            check(credits.contains(track.license_url) and printed.contains(track.license_url), "Wrong license URL: " + track.title)
         check(credits.contains(track.title) and credits.contains(track.source) and printed.contains(track.title), "Missing credit: " + track.title)
 
     var site: String = ""

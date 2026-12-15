@@ -112,6 +112,7 @@ class GameOnlyLicenses(unittest.TestCase):
     def test_custom_publisher_cannot_be_relabelled_as_cc(self):
         track = self.add_recording()
         track["license"] = "CC BY 4.0"
+        track["license_url"] = prepare.CC_LICENSES[track["license"]]
         with self.assertRaisesRegex(ValueError, "publisher's game-only terms"):
             prepare.validate_catalog(self.library)
 
@@ -140,6 +141,13 @@ class GameOnlyLicenses(unittest.TestCase):
         track = self.library["hold"][0]
         self.assertEqual(prepare.master_directory(track), prepare.AUDIO)
         self.assertEqual(prepare.release_credits(self.library), (prepare.MUSIC / "CREDITS.txt").read_text())
+
+    def test_explicit_cc_link_cannot_disagree_with_its_grant(self):
+        for value in ("https://example.com/incorrect-license", None):
+            with self.subTest(value=value):
+                self.library["hold"][0]["license_url"] = value
+                with self.assertRaisesRegex(ValueError, "CC license_url mismatch"):
+                    prepare.validate_catalog(self.library)
 
     def test_source_cache_preserves_original_ogg_extensions(self):
         with tempfile.TemporaryDirectory() as directory:

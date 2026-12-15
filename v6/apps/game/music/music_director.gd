@@ -192,9 +192,11 @@ func credits() -> String:
         if credited.has(track.id):
             continue
         credited[track.id] = true
-        var license_url := "https://creativecommons.org/licenses/by/%s/" % str(track.license).get_slice(" ", 2)
-        if track.license == "CC0 1.0":
-            license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
+        var license_url := str(track.get("license_url", ""))
+        if license_url.is_empty():
+            license_url = "https://creativecommons.org/licenses/by/%s/" % str(track.license).get_slice(" ", 2)
+            if track.license == "CC0 1.0":
+                license_url = "https://creativecommons.org/publicdomain/zero/1.0/"
         var publisher: Dictionary = LIBRARY.data.credits.get(track.artist, {})
         var credit := "" if publisher.is_empty() else "\n%s · %s" % [publisher.label, publisher.url]
         if track.has("credit_note"):

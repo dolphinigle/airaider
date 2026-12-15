@@ -70,6 +70,8 @@ def recording_license(track, publisher):
     source_host = urlsplit(track["source"]).hostname
     download_host = urlsplit(track["download"]).hostname
     if name in CC_LICENSES:
+        if "license_url" in track and track["license_url"] != CC_LICENSES[name]:
+            raise ValueError(f"CC license_url mismatch for {track['id']}")
         if any(source_host in terms["hosts"] or download_host in terms["download_hosts"]
                for terms in CUSTOM_LICENSES.values()):
             raise ValueError(f"Use the publisher's game-only terms for {track['id']}")

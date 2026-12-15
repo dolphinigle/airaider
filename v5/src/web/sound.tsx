@@ -204,7 +204,7 @@ export function SoundControl() {
         <ul>{recordings.map(t => <li key={t.id}>
           <a href={t.source} target="_blank" rel="noreferrer">{t.title}</a> — {t.artist}{library.credits[t.artist] && <> · <a href={library.credits[t.artist]!.url}
             target="_blank" rel="noreferrer">{library.credits[t.artist]!.label}</a></>} · <a
-            href={t.license === 'CC0 1.0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : 'https://creativecommons.org/licenses/by/' + t.license.split(' ').at(-1) + '/'}
+            href={t.license_url ?? (t.license === 'CC0 1.0' ? 'https://creativecommons.org/publicdomain/zero/1.0/' : 'https://creativecommons.org/licenses/by/' + t.license.split(' ').at(-1) + '/')}
             target="_blank" rel="noreferrer">{t.license}</a>{t.credit_note && <> · {t.credit_note}</>}
         </li>)}</ul>
       </details>

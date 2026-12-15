@@ -3,7 +3,7 @@ import catalog from '../../../../v6/apps/game/music/library.json';
 import { output } from './player';
 
 interface Recording {
-  id: string; title: string; artist: string; license: string; source: string; entry_seconds?: number; credit_note?: string;
+  id: string; title: string; artist: string; license: string; license_url?: string; source: string; entry_seconds?: number; credit_note?: string;
 }
 interface Pair { id: string; terrain: string; exploration: Recording; battle: Recording }
 interface Catalog {
