@@ -25,8 +25,8 @@ HERE = Path(__file__).resolve().parent
 REPO = HERE.parents[1]
 RUN = (HERE / 'raw/recovery-v1').resolve()
 UNIT = 'airaider-e0536-recovery.service'
-THRALL_UNIT = 'airaider-e0508-thrall-production-v3.service'
-THRALL_CAPTURE = '5d257ea3f2ea267d766d5093737ad0cd658d91ce35dc495eba09e9f472aaa93e'
+THRALL_UNIT = 'airaider-e0508-thrall-production-v4.service'
+THRALL_CAPTURE = '4273f672ec757d903f642be05eb7f2401d5838354be36e1eae62d8ae594c819c'
 THRALL_TOTAL = 1439
 SLOTS = (0, 1, 2, 3)
 RESERVE = 2 * 1024**3 + len(SLOTS) * 8 * 1024**2
@@ -42,7 +42,7 @@ def exp(number):
     return next((REPO / 'experiments').glob(f'E-{number}-*'))
 
 
-THRALL = (exp('0508') / 'raw/fresh-thrall-production-v3').resolve()
+THRALL = (exp('0508') / 'raw/fresh-thrall-production-v4').resolve()
 COHORT_LOCK = exp('0450') / 'raw/draws/cohort.lock'
 
 

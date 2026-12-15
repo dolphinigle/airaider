@@ -51,7 +51,7 @@ Proceed under D-1270. The four installed sets cover four different trades and bo
 
 ## Handoff between services
 
-**Dec 16 update.** D-1273 and [E-0538](../E-0538-switch-new-unit-splashes-to-edge-to-edge-painted-scenes/README.md) supersede the bulk v1 and v2 services. Keep both stopped and disabled. The publisher and monitors now follow the same cohort under v3.
+**Dec 16 update.** D-1273 and [E-0538](../E-0538-switch-new-unit-splashes-to-edge-to-edge-painted-scenes/README.md) supersede the bulk v1 through v3 services. Keep all three stopped and disabled. The publisher and monitors now follow the same cohort under v4.
 
 E-0508's new pilot uses `airaider-e0508-thrall-pilot-v1.service` with the capture, status and work directory under `raw/fresh-thrall-pilot-v1/`. E-0506's verified-index.json is a receipt for archived media. The playable set needs a second step through [install_thralls.py](install_thralls.py). Save its cumulative publication result at `work/installation.json` with verified IDs, media_commit and registry_commit. Use that path as the independent monitor's installation setting. The archive, installation and monitor must agree on the same cohort.
 
@@ -62,8 +62,8 @@ The first two automated batches reached main in registry commits `8bbee0bd9` and
 The two-minute monitor, hourly report and [game publisher](publish-thralls.py) all use `~/.config/airaider/e0530-thrall-monitor.json`. The runner reports the archive count. Check `work/installation.json` for actual installed IDs and both Git commits. The game publisher batches 12 verified looks and flushes the remainder at completion. A resumed session can read the current evidence from the project root.
 
 ```sh
-systemctl --user show airaider-e0508-thrall-production-v3.service -p ActiveState -p NRestarts
-journalctl --user -u airaider-e0508-thrall-production-v3.service -u airaider-e0530-thrall-publisher.service -n 12 --no-pager
+systemctl --user show airaider-e0508-thrall-production-v4.service -p ActiveState -p NRestarts
+journalctl --user -u airaider-e0508-thrall-production-v4.service -u airaider-e0530-thrall-publisher.service -n 12 --no-pager
 head -22 ~/.local/state/airaider/e0530-thrall-fast.json
 head -22 ~/.local/state/airaider/e0530-thrall-hourly.json
 ```
