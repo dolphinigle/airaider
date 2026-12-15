@@ -15,7 +15,7 @@ export const DEFAULT_FACES = {
   serious: 'a hard stare, the brows lowered, the jaw set',
   shocked: 'eyes wide, the mouth open in a gasp, a big sweat drop on the brow, a flush across the cheeks',
 };
-/** D-1103 point 1401: the splash's vignette when the look names none (an older look): what the splash prompt draws then. */
+/** D-1103 point 1401 (a full background since point 1599): the splash's scene when the look names none (an older look): what the splash prompt draws then. */
 export const DEFAULT_VIGNETTE = 'where they are (the place the pose names, else a place that fits them), up to the room they are in';
 const MOOD_KEYS = ['neutral', 'happy', 'serious', 'shocked'] as const;
 const PLAIN_KEYS = ['name', 'body', 'face', 'expression', 'personality', 'details', 'clothes', 'gear', 'vignette'] as const; // vignette: D-1103 point 1401
@@ -23,7 +23,7 @@ const PLAIN_KEYS = ['name', 'body', 'face', 'expression', 'personality', 'detail
 /** The look lines in the card's order: each key, its edit field and its label. */
 export const LOOK_ROWS: readonly { key: LookKey; field: LookField; label: string }[] = ([
   ['name', 'Concept'], ['body', 'Body'], ['face', 'Face'], ['expression', 'Expression'], ['personality', 'Personality'], ['details', 'Details'],
-  ['clothes', 'Clothes'], ['gear', 'Gear'], ['colours', 'Colours'], ['pose', 'Splash pose'], ['vignette', 'Splash vignette'],
+  ['clothes', 'Clothes'], ['gear', 'Gear'], ['colours', 'Colours'], ['pose', 'Splash pose'], ['vignette', 'Splash scene'],
   ['neutral', 'Calm face'], ['happy', 'Happy face'], ['serious', 'Serious face'], ['shocked', 'Shocked face'],
 ] as const).map(([key, label]) => ({ key, field: `look${key.charAt(0).toUpperCase()}${key.slice(1)}` as LookField, label }));
 

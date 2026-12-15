@@ -249,7 +249,7 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
 const LOOK_KEY: Record<LookField, LookKey> = { lookName: 'name', lookBody: 'body', lookFace: 'face', lookExpression: 'expression', lookPersonality: 'personality', lookDetails: 'details',
   lookClothes: 'clothes', lookGear: 'gear', lookColours: 'colours', lookPose: 'pose', lookVignette: 'vignette', lookNeutral: 'neutral', lookHappy: 'happy', lookSerious: 'serious', lookShocked: 'shocked' };
 const LOOK_WORD: Record<LookKey, string> = { name: 'concept', body: 'body', face: 'face', expression: 'expression', personality: 'personality', details: 'details',
-  clothes: 'clothes', gear: 'gear', colours: 'colours', pose: 'splash pose', vignette: 'splash vignette', neutral: 'calm face', happy: 'happy face', serious: 'serious face', shocked: 'shocked face' };
+  clothes: 'clothes', gear: 'gear', colours: 'colours', pose: 'splash pose', vignette: 'splash scene', neutral: 'calm face', happy: 'happy face', serious: 'serious face', shocked: 'shocked face' };
 /** D-1103 point 1258: each sprite pose line as an event names it. */
 const POSE_WORD: Record<PoseKey, string> = { poseIdle: 'idle', poseLeisure: 'leisure', poseRest: 'rest', poseRestA: 'rest A', poseRestB: 'rest B', poseSerious: 'serious',
   poseHurt: 'hurt', poseVictory: 'victory', poseWork: 'work', poseWorkA: 'work A', poseWorkB: 'work B', poseWalk: 'walk', poseWindup: 'wind-up', poseAttack: 'attack' };

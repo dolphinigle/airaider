@@ -7,7 +7,10 @@ import { aiSkill } from '../ai/prompts/common';
 import { colourText as colorText, DEFAULT_FACES, DEFAULT_VIGNETTE } from './edits';
 
 /** Call 1: images/generations, no template. */
-export const SPLASH_SIZE = '1024x1024';
+/** D-1103 point 1599 (the designer: "i think just make splash arts into full arts now, no longer transparency stuffs", "we want it to be high
+ *  quality"): an opaque square, the splash a finished 1152x1536 (3:4) illustration at left, four 384 px faces on flat magenta at right. Was
+ *  1024x1024, transparent, the splash's setting fading out: the transparent output draws softer (E-0462 measured it on the sheets). */
+export const SPLASH_SIZE = '1536x1536';
 /** Call 2: images/edits on the template (separators and stand-ins, one file for every unit), with call 1's image as the look reference. */
 export const SHEET_SIZE = '1280x1008';
 /** t-v76.png with its clear px made flat magenta (#FF00FF; E-0462 t-K-mag.png): the sheet is drawn opaque on magenta (D-1103 point 1057). */
@@ -95,8 +98,35 @@ function fullSplashSetting(vignette: string | undefined): string {
 export const OPAQUE_SPLASH = 'opaque-panel-v1';
 export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
 
-/** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). */
+const SCENE_INK = 'Draw the scene in the same finish as the character: the same crisp dark lineart, flat color blocks, hard-edged cel shadows and saturated color, every object in sharp focus from the foreground to the far wall or horizon, and solid, fully painted color reaching all the way to the top, bottom and left edges of the image and to the cyan line.';
+const FACES_MAGENTA = 'Background: the faces column, everything right of the cyan line, is one plain, flat, pure magenta (#FF00FF) behind the four portraits, and each portrait is enclosed by a continuous, bold, solid near-black outline that separates it from the magenta all the way round; the character, the clothes and the items use no magenta (#FF00FF) and no near-magenta hot pink.';
+
+/** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on magenta right of it. */
+function fullSplashPrompt(sp: ArtSpec): string {
+  const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
+  const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
+  const setting = fullSplashSetting(sp.vignette);
+  return [
+    `Use: one character's art for a Japanese anime mobile gacha game${kemono(sp)}: a finished full-scene splash illustration on the left and four face portraits of the same character in a column on the right.`,
+    `Subject: ${subjectFull(sp, false)}. ${ADULT}`,
+    ...(sp.furry === 'scales' ? [SCALES] : []),
+    'Layout: the image is 1536 by 1536 pixels. The only cyan (#00FFFF) line in it is ONE thin straight vertical separator line running from the top edge to the bottom edge, exactly three quarters of the way across. Left of it, the splash fills its whole part (1152 pixels wide, 1536 tall) like a finished poster. Right of it is the faces column (384 pixels wide). Nothing crosses the separator line.',
+    `Splash: at full-body distance with the camera near chest height, the character is the large, clear centre of the picture. Show the whole figure from hair, ears or horns to soles, standing a little back in the scene: a clear band of the setting, about a tenth of the picture, lies above the highest point of the figure (raised hands and weapons included) and another of open ground lies below the feet. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the splash. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
+    `Scene: ${setting}. The splash is set in this place, a complete background behind and around the character, with ground under the feet. ${SCENE_INK}`,
+    `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 320 pixels wide in the middle of the column, the shoulders ending inside it, with clear plain magenta on all four sides of every portrait and no lines between them. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
+    ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
+    cap(layers(sp)),
+    NO_TEXT,
+    STYLE,
+    RENDER,
+    FACES_MAGENTA, // AGENTS.md: a keyed background line goes last
+  ].join('\n');
+}
+
+/** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). The game draws
+ *  fullSplashPrompt (point 1599); the bulk tools (v6/tools) the layouts below, marked OPAQUE_SPLASH (D-1273) or, prepared before it, the cut-out. */
 export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
+  if (!insetLayout && !equipment && !sp._offlineSplashDelivery) return fullSplashPrompt(sp);
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
   const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
   const full = sp._offlineSplashDelivery === OPAQUE_SPLASH;
@@ -143,7 +173,7 @@ export function sheetPrompt(sp: ArtSpec, insetLayout = false, equipment?: string
   return [
     insetLayout
       ? `The first input shows the exact layout, scale and floor position for each pose. Replace each stand-in with the named pose. The burst marks reach only. The second input is the ${equipment ? '' : 'approved '}splash and faces: match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} ${equipment ? 'build and colors. Draw the written outfit, restraints and carried kit. Use the materials and props named in each pose.' : 'build, outfit, colors and gear. Use the scene props named in each pose.'}`
-      : `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input shows the splash (left of cyan) and four faces (right). Match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and worn or carried gear. Draw scene props only where the cell names them.`,
+      : `The first input image is the empty sprite sheet at half size, a rough layout guide: scale it up to fill the image and draw the sprites into it, keeping its thin cyan separator lines exactly where they are. Each cell holds a plain stand-in figure that shows the size, where the feet go and, in the wide cell, how far the attack reaches (its burst shape only marks that reach): replace it with the character in that cell's pose, and leave no stand-in and no burst. The second input shows the splash (left of cyan) and four faces (right): take only the character from it, none of its scenery. Match the character's face, ${sp.furry === 'scales' ? 'scales,' : 'hair, fur or skin,'} build, outfit, colors and worn or carried gear. Draw scene props only where the cell names them.`,
     equipment ? 'Use: fourteen full-body anime game sprites of one adult.'
       : `Use: one character's art sheet for a Japanese anime mobile gacha game${kemono(sp)}: fourteen animation sprites for a side-view auto-battler and a colony base.`,
     ...(equipment ? [equipment] : []),

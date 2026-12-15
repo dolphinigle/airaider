@@ -41,7 +41,7 @@ import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
 import type { InstalledLook } from '../src/unitart/shared';
-import { noBulge, OPAQUE_SPLASH, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
 import { applyLookEdits, lookText, poseText } from '../src/unitart/edits';
 import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
@@ -343,7 +343,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       // kept look's and its edit is cleared), the player's edits on it; the check only reports, its fallbacks and tidy never touch it. They did:
       // a kept pose the check failed (the player's whip scene not naming the kit's "bullwhip") fell back to a dealt pose, a new one each redraw
       const checked = checkSpec(curSpec!, deal);
-      const drawn: ArtSpec = { ...applyLookEdits(curSpec!, input.edits), _offlineSplashDelivery: OPAQUE_SPLASH };
+      const drawn: ArtSpec = { ...applyLookEdits(curSpec!, input.edits), _offlineSplashDelivery: undefined }; // point 1599: a shared look's bulk layout mark never rules the game's own draw
       look = { ...cur!.look!, spec: drawn as unknown as Record<string, unknown> };
       pSplash = splashPrompt(drawn);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
@@ -371,7 +371,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     } else {
       const w = renderWrite(input, deal);
       const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec, deal);
-      const spec: ArtSpec = part === 'lookonly' ? checked.spec : { ...checked.spec, _offlineSplashDelivery: OPAQUE_SPLASH };
+      const spec: ArtSpec = checked.spec;
       look = { ...b.look, spec: spec as unknown as Record<string, unknown> };
       pSplash = part === 'lookonly' ? '' : splashPrompt(spec);
       prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n` + (pSplash ? `\n== splash\n${pSplash}\n` : '');
@@ -389,7 +389,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     if (poses) { if (fromSet) setSplash(fromSet, run); else copyRun(from, run, SPLASH_FILES); splash = readFileSync(join(run, 'splash.png')); }
     else {
       step('Drawing splash and faces');
-      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.quality), 'splash.png');
+      splash = await image('splash', 'The splash and faces', pSplash, SPLASH_SIZE, () => generateImage(o.key, pSplash, f, SPLASH_SIZE, undefined, gen.quality, 'opaque'), 'splash.png');
     }
     if (!keepsSprites) {
       step('Drawing the sprite sheet');

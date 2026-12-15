@@ -36,7 +36,7 @@ const PRE1057: [string, string][] = [
 ];
 const pre1057 = (p: string): string => PRE1057.reduce((s, [now, then]) => { expect(s).toContain(now); return s.replace(now, then); }, p).split('\n')
   .filter(l => !l.startsWith('Effects: ')).map(l => l.startsWith('Background: ') ? 'Background: transparent in every cell; the image holds only the cyan separator lines, the figures, their tools and small effects.' : l).join('\n');
-const splashLayoutStyle = (p: string): string => p.split('\n').filter(line => !/^(Splash|Vignette|Background):/.test(line)).join('\n');
+const splashLayoutStyle = (p: string): string => p.split('\n').filter(line => /^(Subject|Scales|In the splash|Writing|Style|Rendering)/.test(line)).join('\n'); // D-1103 point 1599: the layout, the scene and the faces' magenta are the full illustration's own
 const withoutReference = (p: string): string => p.replace(/ The second input[^\n]*/, '');
 
 describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
@@ -66,28 +66,22 @@ describe('the writer prompt', () => {
   });
 });
 
-it('keeps authored splash scenery in its own transparent vignette', () => {
+it('D-1103 point 1599: the splash is a full illustration, its scene solid to the edges in the character\'s own finish, the faces on magenta', () => {
   const original = drawn('veylan');
-  const posed: ArtSpec = {
-    ...original,
-    posture: 'kneeling',
-    vignette: 'a small forge vignette with a rack of swords',
-    poses: { ...original.poses, splash: 'kneels beside the anvil and hammers a blade' },
-  };
-  const splash = splashPrompt(posed), sheet = sheetPrompt(posed);
-  expect(splash).toContain(posed.poses.splash);
-  expect(splash.split('\n').find(line => line.startsWith('Vignette:'))).toContain(posed.vignette);
-  expect(splash.split('\n').find(line => line.startsWith('Splash:'))).not.toContain(posed.vignette);
-  expect(splash).toContain('Keep the setting compact');
-  expect(splash).toContain('extra headroom to keep natural adult scale');
+  const posed: ArtSpec = { ...original, posture: 'kneeling', vignette: 'a small forge with a rack of swords', poses: { ...original.poses, splash: 'kneels beside the anvil and hammers a blade' } };
+  const splash = splashPrompt(posed), sheet = sheetPrompt(posed), line = (k: string) => splash.split('\n').find(l => l.startsWith(k))!;
+  expect(line('Splash:')).toContain(posed.poses.splash);
+  expect(line('Scene:')).toContain(posed.vignette);
+  expect(line('Splash:')).not.toContain(posed.vignette);
+  expect(line('Scene:')).toMatch(/same crisp dark lineart.*sharp focus.*all the way to the top, bottom and left edges/);
+  for (const k of ['Use:', 'Layout:', 'Splash:', 'Scene:', 'Background:']) expect(line(k)).not.toMatch(/transparent|fade|fading|vignette|soft/i); // the words that drew a blurry, half-clear background
   expect(splashPrompt(original)).toContain('the place the pose names, else a place that fits them');
-  expect(splashPrompt(original)).toContain('Fill nearly the entire splash part');
-  expect(splash).toContain('The four faces have no scenery.');
-  expect(splash).not.toContain('Ink and paint:');
-  expect(splash.split('\n').at(-1)).toMatch(/^Background: fully transparent .*vignette/);
+  expect(splash.split('\n').at(-1)).toMatch(/^Background: the faces column.*#FF00FF/);
   expect(sheet).toBe(sheetPrompt(original));
-  expect(sheet).toContain('Draw scene props only where the cell names them.');
+  expect(sheet).toContain('take only the character from it, none of its scenery');
   expect(sheet.split('\n').at(-1)).toContain('#FF00FF');
+  // a look prepared for the bulk tools before D-1273 keeps its cut-out layout
+  expect(splashPrompt(posed, true)).toMatch(/Vignette: a small forge.*\n.*Background: fully transparent/);
 });
 
 it('paints the new left panel edge to edge and keeps the faces transparent', () => {

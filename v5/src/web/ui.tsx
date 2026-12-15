@@ -9,7 +9,7 @@ import { tip, type TipLines } from './kit/tip';
 import { useUnitCard } from './kit/portrait';
 import { useSpeakOnShow, type VoiceKey } from './voice';
 import { SpriteFx } from './stage/SpriteFx';
-import { BATTLE_CM, SKILL_ICON, V3_K, foeFrames, foePlay, frameClass, initials, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm, stillPose, type Act, type Mood, type Pose } from './look';
+import { BATTLE_CM, SKILL_ICON, V3_K, foeFrames, foePlay, frameClass, initials, isV3, mercFace, mercImg, mercPlay, sheetCm, shownCm, stillPose, type Act, type Mood, type Pose, markFull } from './look';
 
 export type Send = (c: Choice) => void;
 
@@ -56,7 +56,7 @@ export function Splash({ m, name, className, pose }: { m?: Merc; name: string; c
   } : {};
   return (
     <div className={`${className} splash${zoom ? ' zoomable' : ''}`} {...press}>
-      {src ? <img src={src} alt={`${name}, splash art`} style={{ height: '100%' }} />
+      {src ? <img src={src} alt={`${name}, splash art`} style={{ height: '100%' }} onLoad={markFull} />
         : <Silhouette name={name} tone={m?.thrall ? 'cap' : 'merc'} pose={pose} />}
     </div>
   );

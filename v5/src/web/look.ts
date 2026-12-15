@@ -77,6 +77,20 @@ export const mercImg = (m: ArtUnit | undefined, pose: Pose | 'face' | 'splash'):
   const b = pose === 'splash' || pose.startsWith('face') ? artBase(m) : spriteBase(m);
   return b ? `${b}-${pose}.webp` : null;
 };
+/** D-1103 point 1599: a splash's onLoad: marks a full illustration (solid to the rim: the game's redraws and the bulk art since D-1273) with
+ *  data-full, so the panels fill with it and the blended places fade its borders (styles.css); a cut-out, clear at its rim, shows as before. */
+export const markFull = (e: { currentTarget: HTMLImageElement }): void => {
+  const img = e.currentTarget, n = 8, c = document.createElement('canvas');
+  c.width = c.height = n;
+  let full = false;
+  try {
+    const g = c.getContext('2d')!;
+    g.drawImage(img, 0, 0, n, n);
+    const a = g.getImageData(0, 0, n, n).data;
+    full = Array.from({ length: n * n }, (_, i) => i).every(i => (i % n && i % n < n - 1 && i >= n && i < n * (n - 1)) || a[i * 4 + 3]! >= 250);
+  } catch { /* no canvas: shown as a cut-out */ }
+  img.toggleAttribute('data-full', full);
+};
 /** V3 frames stand at one scale: a 220 cm canvas shown as tall as an old 192 cm unit's sprite box × 417/501 (the old figure share), so a
  * merc's drawn height reads true next to the old art and the foes. */
 export const V3_K = (417 * 220) / (192 * 501);

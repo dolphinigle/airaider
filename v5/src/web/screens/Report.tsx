@@ -19,7 +19,7 @@ import { BUILDINGS } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import { factionVars } from './boardBits';
 import { NEED_OF, P, blueprintNews, injuryTenths, moraleNeed, RESOURCE_GLYPH, RUNG_GLYPH, decayText, hungerStatus, isHalt, levelGain, levelNote, levelSummary, mpText, prestigeBar, stallNews, reportSections, rungsPaid, standingAt, questRoute, atHome, HOME_BACK, xpPct, type PrestigeBar } from '../../engine/index';
-import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood } from '../look';
+import { KIND_ICON, SKILL_ICON, buildingImg, byId, cap, goodIcon, mercImg, mercPlay, r1, unitById, type Act, type Mood, markFull } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { TicketChips } from '../icons';
 import { TypeIcon } from '../TypeIcon';
@@ -576,7 +576,7 @@ function LevelCard({ s, m, lv, skills }: { s: GameState; m: Merc; lv?: { from: n
   const rows: [string, string, [number, number]][] = !g ? [] : [['❤', 'HP', g.hp], ...(m.thrall ? [] : [['⚔', 'Power', g.power], ['🪙', 'Wage', g.wage]] as [string, string, [number, number]][])];
   return (
     <figure className="rwp-unit" data-testid="levelup-unit" data-unit={m.id} style={{ margin: 0 }}>
-      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img src={src} alt={`${m.name}, splash art`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
+      <span className="rwp-ufig"><span className="rwp-rays" aria-hidden="true" />{src ? <img onLoad={markFull} src={src} alt={`${m.name}, splash art`} /> : <Silhouette name={m.name} tone={m.thrall ? 'cap' : 'merc'} pose="celebrate" />}</span>
       <b className="rwp-uname">{m.name}</b>
       {lv && <span className="rwp-ulv"><span className="from">Lv {lv.from}</span>→<span className="to">Lv {lv.to}</span></span>}
       <span className="rwp-ugain">

@@ -22,7 +22,7 @@ import { Fragment, memo, useEffect, useRef, useState, type CSSProperties, type M
 import type { Foe, GameState, Merc, Run as RunT } from '../../engine/types';
 import { BATTLE_ITEM, itemGlyph, typeLabel } from '../../engine/data';
 import { aiRequests, checkPreview, checkStakeText, choices, downCostText, dropWords, nextFight, placeText, restClear } from '../../engine/index';
-import { SKILL_ICON, byId, cap, mercImg, pct, squadUnit } from '../look';
+import { SKILL_ICON, byId, cap, mercImg, pct, squadUnit, markFull } from '../look';
 import { GoodOr } from '../GoodIcon';
 import { Face } from '../ui';
 import { CountUp, Drawer, Gauge, IconBtn, NodeChip, Ring, Tabs, tip, useUnitCard, type ChipState } from '../kit';
@@ -520,7 +520,7 @@ export function Run({ s, act, prefs, setPrefs, hold, reportWriting, aiOn }: Scre
       {check && <CheckPanel v={check} roll={roll} merc={mercs.find(m => m.id === check.unit)} />}
       {cut && (
         <div key={cut.key} className="qp-cutin" aria-hidden="true" style={{ ['--cd' as string]: `${CUTIN_MS / prefs.speed}ms` }}>
-          <img src={mercImg(cutMerc, 'splash') ?? mercImg(cutMerc, 'face') ?? ''} alt="" />
+          <img onLoad={markFull} src={mercImg(cutMerc, 'splash') ?? mercImg(cutMerc, 'face') ?? ''} alt="" />
           <span className="qp-ct"><small>{cutMerc?.name ?? ''}</small><b>{cut.move}</b></span>
         </div>
       )}

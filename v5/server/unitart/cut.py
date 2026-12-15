@@ -4,7 +4,7 @@ figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands
 
   python3 cut.py <rundir> <heightCm> [--no-ai] [--no-fx] [--hint <text>] [--part all|splash|sheet]
 
-Reads <rundir>/splash.png (the splash and four faces, 1024x1024) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
+Reads <rundir>/splash.png (the splash and four faces; opaque 1536x1536 since D-1103 point 1599, transparent 1024x1024 before) and <rundir>/sheet.png (the 14 frames, 1280x1008, drawn on t-v76.png).
 Writes into <rundir>: u-splash.webp, u-face{,-happy,-serious,-shocked}.webp (256x256), u-<frame>.webp (640x512, the attack 1280x512;
 2.2773 px a cm, the lowest figure row on y 501; a part with nothing drawn gets a blank file and a flag), idle-ruler.jpg, u.fx.json
 and u-overlay.jpg (tools/fx-read.py's checks and writer), report.json.
@@ -149,11 +149,40 @@ def splash_gaps(im, rundir, mode=None):
                          'margins_px': {'top': int(ys.min()), 'bottom': int(H - 1 - ys.max()), 'left': int(xs.min()), 'right_to_separator': int(v0 - 1 - xs.max())}}
         p = 8; y0, y1, x0, x1 = max(0, ys.min() - p), ys.max() + p + 1, max(0, xs.min() - p), min(v0, xs.max() + p + 1)
         crop = im[y0:y1, x0:x1].copy(); crop[..., 3] = np.where(fig[y0:y1, x0:x1], crop[..., 3], 0); save(crop, os.path.join(rundir, 'u-splash.webp'))
-    R = fig[:, v1 + 1:]
-    fb = [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'empty-row gaps'
-    if mode == OPAQUE_PANEL:
-        R, fb = a[:, v1 + 1:], geometry['faces_bands']
-    elif len(fb) != 4:
+    if mode == OPAQUE_PANEL: faces_of(im[:, v1 + 1:], a[:, v1 + 1:], res, rundir, geometry['faces_bands'])
+    else: faces_of(im[:, v1 + 1:], fig[:, v1 + 1:], res, rundir)
+    return res
+
+
+def splash_full(im, rundir):
+    """D-1103 point 1599: an opaque splash.png: the full illustration left of the one separator (nearest three quarters across; none drawn:
+    a split there), saved whole, 2 px of the line's soft edge and of the image's own rim off; the faces keyed off their magenta column."""
+    H, W = im.shape[:2]; cy = masks(im)[0]; want = 0.75 * W
+    # a thin band: a blue sky is cyan too, over many columns; nor does a sky at the image's rim mean a drawn border, so none is looked for
+    vb = [b for b in bands(np.where(cy.mean(0) > 0.8)[0]) if 0.6 * W < b[0] < 0.9 * W and b[1] - b[0] < 0.015 * W]
+    res = {'size': [W, H], 'border_cyan_pct': {}, 'separators_found': len(vb)}
+    if vb: v0, v1 = min(vb, key=lambda b: abs((b[0] + b[1]) / 2 - want)); res['separator'] = 'drawn' if len(vb) == 1 else 'nearest of several'
+    else: v0, v1 = round(want), round(want) - 1; res['separator'] = 'none drawn: split at three quarters'
+    res['separator_px'] = [int(v0), int(v1)]
+    art = im[2:H - 2, 2:max(3, v0 - 2), :3]
+    res['splash'] = {'full': True, 'pass': True, 'box_w_h': [int(art.shape[1]), int(art.shape[0])]}
+    Image.fromarray(art, 'RGB').save(os.path.join(rundir, 'u-splash.webp'), 'WEBP', quality=95, method=6)
+    sys.path.insert(0, HERE); from magenta_key import key_sheet
+    col, res['key'] = key_sheet(im[:, min(W - 1, v1 + 3):, :3])
+    faces_of(col, (col[..., 3] > 40) & ~masks(col)[0], res, rundir)
+    return res
+
+
+def splash_cut(im, rundir):
+    """A splash.png by its kind: opaque (point 1599), else the transparent layout drawn before it and by the bulk tools."""
+    return splash_full(im, rundir) if int(im[..., 3].min()) == 255 else splash_gaps(im, rundir)
+
+
+def faces_of(src, R, res, rundir, known=None):
+    """The four stacked faces of the column `src` (RGBA) with figure mask `R`, each into its square; `known`: their rows, already registered."""
+    H = src.shape[0]
+    fb = known or [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'empty-row gaps'
+    if len(fb) != 4:
         prof = R.sum(1); cand = []
         for k in range(1, 4):  # the thinnest row near each quarter
             lo, hi = int(H * (k / 4 - 0.08)), int(H * (k / 4 + 0.08)); cand.append(lo + int(np.argmin(prof[lo:hi])))
@@ -167,8 +196,7 @@ def splash_gaps(im, rundir, mode=None):
         w, h = int(xx.max() - xx.min() + 1), int(yy.max() - yy.min() + 1)
         res['faces'][FACES[k]] = {'box_w_h': [w, h], 'edges_px': e, 'rows': [int(y0), int(y1)],
                                   'pass': e['top'] <= TOUCH_PX and e['right'] <= TOUCH_PX and e['separator'] <= TOUCH_PX and (k == 3 or e['bottom'] <= TOUCH_PX)}
-        save(square(im[:, v1 + 1:], m), os.path.join(rundir, f'u-{FACES[k]}.webp'))
-    return res
+        save(square(src, m), os.path.join(rundir, f'u-{FACES[k]}.webp'))
 
 
 def cells_of(im):
@@ -484,7 +512,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     def cut_splash(destination, data=None):
         if data is None:
             data = panel_raster(sp_path) if mode == OPAQUE_PANEL else np.asarray(Image.open(sp_path).convert('RGBA'))
-        result = splash_gaps(data, destination, mode)
+        result = splash_gaps(data, destination, mode) if mode == OPAQUE_PANEL else splash_cut(data, destination)
         if mode == OPAQUE_PANEL:
             report['splash_delivery'] = panel_proof(sp_path, os.path.join(destination, 'u-splash.webp'))
         return result

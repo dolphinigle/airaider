@@ -217,6 +217,14 @@ img.cell { -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000
 .splash.zoomable { cursor: zoom-in; }
 .splash.zoomable:focus-visible { outline: 3px solid var(--focus); outline-offset: -3px; }
 .splash img { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); width: auto; max-width: none; }
+/* D-1103 point 1599: a full illustration fills its panel, edge to edge */
+.splash img[data-full] { inset: 0; left: 0; transform: none; width: 100%; object-fit: cover; object-position: 50% 50%; }
+/* where a full illustration must blend into the screen (the cut-in, the level-up), its edges fade here, never in the drawing (the designer:
+   "for things where we need partial transparency (eg for displaying it for combat skills), we just programmatically make the borders fade") */
+.qp-cutin img[data-full], .rwp-ufig img[data-full] { --fx: 14%; --fy: 9%; filter: none;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 var(--fx), #000 calc(100% - var(--fx)), transparent), linear-gradient(transparent, #000 var(--fy), #000 calc(100% - var(--fy)), transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 var(--fx), #000 calc(100% - var(--fx)), transparent), linear-gradient(transparent, #000 var(--fy), #000 calc(100% - var(--fy)), transparent);
+  -webkit-mask-composite: source-in; mask-composite: intersect; }
 .splash .sil { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); height: 86%; width: auto; }
 .metsplash { width: 100%; aspect-ratio: 3 / 4; }
 .metsplash { border-radius: 8px; background: radial-gradient(circle at 50% 40%, var(--brass-soft), var(--bg)); }

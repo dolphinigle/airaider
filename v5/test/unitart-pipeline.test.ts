@@ -109,6 +109,31 @@ describe('the job store', () => {
   });
 });
 
+describe.skipIf(spawnSync('python3', ['-c', 'import numpy, PIL, scipy'], { timeout: 20_000 }).status !== 0)('D-1103 point 1599: the cut of a full splash', () => {
+  it('an opaque splash.png: the illustration left of the line whole and solid (a blue sky is no line), the four faces keyed off the magenta', () => {
+    const d = mkdtempSync(join(tmpdir(), 'fullsplash-')); tmp.push(d);
+    const make = `
+from PIL import Image, ImageDraw
+im = Image.new('RGB', (1536, 1536), (255, 0, 255)); g = ImageDraw.Draw(im)
+g.rectangle((0, 0, 1151, 1535), fill=(90, 200, 250)); g.rectangle((0, 1000, 1151, 1535), fill=(70, 120, 50)); g.rectangle((500, 300, 650, 1400), fill=(120, 60, 40))
+g.rectangle((1150, 0, 1153, 1535), fill=(0, 255, 255))
+for k in range(4): g.ellipse((1230, 30 + 384 * k, 1480, 350 + 384 * k), fill=(200, 160, 130), outline=(15, 15, 15), width=6)
+im.save(r'${join(d, 'splash.png')}')`;
+    expect(spawnSync('python3', ['-c', make]).status).toBe(0);
+    expect(spawnSync('python3', [resolve(__dirname, '../server/unitart/cut.py'), d, '180', '--no-ai', '--no-fx', '--part', 'splash']).status).toBe(0);
+    const rep = JSON.parse(readFileSync(join(d, 'report.json'), 'utf8'));
+    expect(rep.checks.flags).toEqual([]);
+    expect(rep.checks.splash.splash).toMatchObject({ full: true, pass: true });
+    const look = spawnSync('python3', ['-c', `
+from PIL import Image
+s = Image.open(r'${join(d, 'u-splash.webp')}'); f = Image.open(r'${join(d, 'u-face.webp')}').convert('RGBA')
+print(s.mode, s.size[0], s.size[1], f.size[0], f.getpixel((2, 2))[3], f.getpixel((128, 128))[3])`], { encoding: 'utf8' }).stdout.trim().split(' ');
+    expect(look[0]).toBe('RGB'); // solid: no clear px
+    expect(Number(look[1])).toBeGreaterThan(1140); expect(Number(look[1])).toBeLessThan(1152); expect(look[2]).toBe('1532');
+    expect(look.slice(3)).toEqual(['256', '0', '255']);
+  }, 60_000);
+});
+
 /** A merc's facts with no E-0429 files (the stub-cut test runs in any checkout). */
 const e0429InputLite = {
   id: 'm7', name: 'Testa', race: 'westerner', gender: 'woman', background: 'Sellsword', weapon: 'longsword', styles: ['Two-handed'], battle: ['Melee'],
@@ -134,7 +159,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const fixture = spawnSync('python3', ['-c', `
 import sys
 from PIL import Image, ImageDraw
-image = Image.new('RGBA', (1024, 1024))
+image = Image.new('RGB', (1024, 1024), (255, 0, 255))
 draw = ImageDraw.Draw(image)
 draw.rectangle((0, 0, 767, 1023), fill=(82, 65, 47, 255))
 draw.rectangle((0, 640, 767, 1023), fill=(119, 90, 63, 255))
@@ -163,7 +188,7 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(steps.map(s => s[2])).toEqual(STEP_LABELS.look);
     expect(steps.map(s => s[0])).toEqual(STEP_LABELS.look.map((_, i) => i + 1));
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']); // no sheet call
-    expect(JSON.parse(asked[1]!.body as string).background).toBe('transparent');
+    expect(JSON.parse(asked[1]!.body as string)).toMatchObject({ background: 'opaque', size: '1536x1536' }); // D-1103 point 1599: a full illustration
     const chat = JSON.parse(asked[0]!.body as string);
     expect(chat).toMatchObject({ model: 'gpt-6-luna', reasoning_effort: 'medium', response_format: { type: 'json_object' } });
     expect(logged.map(x => x.kind)).toEqual(['art-look', 'art-splash']);
@@ -181,8 +206,8 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(prompts).not.toContain('== sheet');
     const rep = JSON.parse(readFileSync(join(run, 'report.json'), 'utf8'));
     expect(rep.checks.splash.faces_split.how).toBe('empty-row gaps');
-    expect(r.look.spec?._offlineSplashDelivery).toBe('opaque-panel-v1');
-    expect(rep.splash_delivery).toMatchObject({ policy: 'opaque-panel-v1', crop: [0, 0, 768, 1024] });
+    expect(r.look.spec?._offlineSplashDelivery).toBeUndefined(); // D-1103 point 1599: the game's own layout, not the bulk one's (D-1273)
+    expect(rep.checks.splash.splash).toMatchObject({ full: true, pass: true });
     expect(r.art!.checks.flags).toEqual(rep.checks.flags);
     const log = JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'));
     expect(log).toMatchObject({ part: 'look', ok: true });
@@ -198,13 +223,14 @@ image.save(sys.stdout.buffer, 'PNG')
     expect(readdirSync(join(dir, s2.run.split('/').pop()!)).filter(x => x.endsWith('.webp'))).toHaveLength(5);
   }, 180_000);
 
-  it('holds a transparent left panel on a new splash even though the legacy fixture still cuts separately', async () => {
-    const failedDir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(failedDir);
-    const { f, asked } = stubFetch(answer(), readFileSync(resolve(RAW!, 'sep/firoz-v76.png')), sheet());
-    await expect(regenerate(input, { key: KEY, dir: failedDir, fetch: f, seed: 42, ...cut }))
-      .rejects.toThrow(/The cut failed: .*opaque/);
-    expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']);
-  });
+  it('D-1103 points 1567, 1599: a splash drawn with clear parts after all is still cut and saved: a paid picture never ends the redraw', async () => {
+    const oddDir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(oddDir);
+    const { f } = stubFetch(answer(), readFileSync(resolve(RAW!, 'sep/firoz-v76.png')), sheet());
+    const r = await regenerate(input, { key: KEY, dir: oddDir, fetch: f, seed: 42, ...cut });
+    expect(r.art).toBeTruthy();
+    expect(readdirSync(r.run).filter(x => x.endsWith('.webp'))).toHaveLength(5);
+  }, 120_000);
+
 
   it('then poses and sprites on the splash-only set: the sheet from its splash, the 19 webps on the game canvas, a whole set', async () => {
     expect(first).toBeDefined();
@@ -214,7 +240,6 @@ image.save(sys.stdout.buffer, 'PNG')
     const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 44, part: 'sprites', current: { art: first!.art!, look: first!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
     full = r;
     expect(r.part).toBe('sprites');
-    expect(r.look.spec?._offlineSplashDelivery).toBe('opaque-panel-v1');
     expect(steps).toEqual(STEP_LABELS.sprites);
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'edits']);
     // D-1103 point 1057: the sheet is drawn opaque on the magenta template, from the kept splash
