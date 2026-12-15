@@ -7,6 +7,7 @@ import { adaptOutfit, deriveAppearance, mountKeepsake, oldLifeLabel, restraintFo
 import { roles, writePoses } from './poses.mjs';
 import { work } from './work.mjs';
 import { applyThrallSplashScene } from './splash-scenes.mjs';
+import { applyCombatArena } from './combat-arena.mjs';
 
 const home = dirname(fileURLToPath(import.meta.url));
 const root = resolve(home, '../../..');
@@ -16,6 +17,7 @@ const legacy = directory('E-0359');
 const experiment = directory('E-0497');
 const read = path => JSON.parse(readFileSync(path, 'utf8'));
 const ideas = read(join(root, 'v5/src/engine/data/pools/thrall-looks.json'));
+const retainedStockPalettes = read(join(home, 'retained-stock-palettes.json'));
 const legacyRevisions = read(join(legacy, 'redo-heavy.json'));
 const stockRegistry = read(join(root, 'v5/src/web/unit-art.json')).v3;
 const hash = value => createHash('sha256').update(value).digest().readUInt32BE();
@@ -122,6 +124,9 @@ function stockLook(group) {
     ? (row.pieces?.[0] || '').replace(/^an? /, '') || 'retained heavy set'
     : weight === 'middle' ? 'collar and manacles' : weight === 'light' ? 'retained light set' : 'none';
   const id = key + '-1';
+  // The reference table can revise palette proposals without recoloring retained art.
+  const colors = retainedStockPalettes[id];
+  if (!colors) throw new Error('Missing historical stock palette ' + id);
   const clothes = line(archived.clothes.replace(/;\s*(?:restraints:.*|no restraints)\s*$/i, ''));
   const legacyKey = key;
   const poses = {
@@ -141,7 +146,7 @@ function stockLook(group) {
     spec: {
       name: archived.name, race: row.race, gender: row.gender, skill: row.skill,
       furry: row.furry === 'scales' ? 'scales' : archived.furry, body: archived.body, face: archived.face,
-      details: archived.details, clothes, gear: archived.gear, colors: row.colors,
+      details: archived.details, clothes, gear: archived.gear, colors,
       persona: archived.persona, personality: archived.personality, expression: archived.expression, height_cm: archived.height_cm,
       ...(archived.posture ? { posture: archived.posture } : {}), faces: archived.faces,
       _sheet: { body: row.body, bulge: row.bulge === 'large' ? 'large' : 'none', body_hair: row.body_hair ?? 'no', look_family: row.archetype_family },
@@ -450,6 +455,8 @@ function build() {
     groups: Object.fromEntries(groups.map(group => [group.key, { looks: group.looks.map(look => look.id), dispositions: group.dispositions }])),
   };
   const varieties = audit(groups, looks, mapping, restraintAssignments, tables);
+  // Apply the versioned arena art after the original authorship and disposition audit.
+  for (const look of Object.values(looks)) applyCombatArena(look);
   // Approved live sets extend the audited five; rebuilding never redraws or replaces their source specs.
   const approved = existsSync(join(home, 'looks.json'))
     ? Object.entries(read(join(home, 'looks.json'))).filter(([, look]) => look.designerApproved) : [];

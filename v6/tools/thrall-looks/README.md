@@ -10,6 +10,8 @@ Designer-picked live art can add a shared option after the five authored looks. 
 
 The catalog stores `splash` for the character's pose and `vignette` for their surroundings. Work and combat actions appear alongside the existing personal poses. The scenery varies from a few small objects to broad painted fragments with a transparent rim. Vignette proposals on retained stock and pilot looks carry no change to their original specs, images or receipts. Build and check the catalog with `node v6/tools/thrall-looks/build-table.mjs` and `--check`; E-0501's audit exports both splash columns and retained-art status.
 
+For the 283 untouched combat looks in the arena correction, the top combat skill supplies the gladiator work poses and carried equipment (D-1103 points 1518–1519). The arena vignette belongs to the splash. Dull dyes apply to the rags, and skin, fur and scales retain their vivid natural colors. The builder applies the fixed cohort after auditing the original assignments and before adding approved live art. Stock swatches come from the retained palette record so proposal-table recolors carry forward only to future art.
+
 ## Prepare and inspect
 
 Run from the repository root. Give every fresh look and its replacements separate work directories.
