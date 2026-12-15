@@ -1682,6 +1682,14 @@
     "cm": 167,
     "source": "E-0354:catkin-woman/tailoring"
   },
+  "catkin-woman/thrall-athletics-2": {
+    "base": "img/units/shared/catkin-woman/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 145.0,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-woman/thrall-athletics-2"
+  },
   "catkin-woman/throwing-5": {
     "base": "img/units/shared/catkin-woman/throwing-5",
     "canvas": "v3",
@@ -2478,6 +2486,14 @@
     "canvas": "stock",
     "cm": 199,
     "source": "E-0354:dragonkin-man/tailoring"
+  },
+  "dragonkin-man/thrall-athletics-2": {
+    "base": "img/units/shared/dragonkin-man/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 195,
+    "drawnCm": 175.07848345810189,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-man/thrall-athletics-2"
   },
   "dragonkin-man/thrall-ranged-6": {
     "base": "img/units/shared/dragonkin-man/thrall-ranged-6",
@@ -3440,6 +3456,14 @@
     "cm": 172,
     "drawnCm": 172.0,
     "source": "E-0450:dragonkin-woman/tailoring-4"
+  },
+  "dragonkin-woman/thrall-athletics-2": {
+    "base": "img/units/shared/dragonkin-woman/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 160.9415078207514,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-athletics-2"
   },
   "dragonkin-woman/throwing-3": {
     "base": "img/units/shared/dragonkin-woman/throwing-3",
@@ -4422,6 +4446,14 @@
     "canvas": "stock",
     "cm": 180,
     "source": "E-0354:easterner-man/tailoring"
+  },
+  "easterner-man/thrall-athletics-2": {
+    "base": "img/units/shared/easterner-man/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 173.21743512219703,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-man/thrall-athletics-2"
   },
   "easterner-man/throwing-5": {
     "base": "img/units/shared/easterner-man/throwing-5",
@@ -5457,6 +5489,14 @@
     "cm": 168,
     "drawnCm": 168.0,
     "source": "E-0450:easterner-woman/tailoring-4"
+  },
+  "easterner-woman/thrall-athletics-2": {
+    "base": "img/units/shared/easterner-woman/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 166.99688649872627,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-woman/thrall-athletics-2"
   },
   "easterner-woman/thrall-mining-6": {
     "base": "img/units/shared/easterner-woman/thrall-mining-6",
@@ -7401,6 +7441,14 @@
     "drawnCm": 177,
     "source": "E-0523:c1536-mxm7alby"
   },
+  "elf-woman/thrall-athletics-2": {
+    "base": "img/units/shared/elf-woman/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 158.447857720291,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-athletics-2"
+  },
   "elf-woman/thrall-mining-3": {
     "base": "img/units/shared/elf-woman/thrall-mining-3",
     "canvas": "v3",
@@ -9239,6 +9287,14 @@
     "drawnCm": 180.0,
     "source": "E-0450:northerner-woman/tailoring-4"
   },
+  "northerner-woman/thrall-athletics-2": {
+    "base": "img/units/shared/northerner-woman/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 162.41676140977748,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-woman/thrall-athletics-2"
+  },
   "northerner-woman/throwing-3": {
     "base": "img/units/shared/northerner-woman/throwing-3",
     "canvas": "v3",
@@ -10117,6 +10173,14 @@
     "cm": 190,
     "drawnCm": 171.95450753084793,
     "source": "E-0450:orc-man/tailoring-4"
+  },
+  "orc-man/thrall-athletics-2": {
+    "base": "img/units/shared/orc-man/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 196.0,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-man/thrall-athletics-2"
   },
   "orc-man/throwing-5": {
     "base": "img/units/shared/orc-man/throwing-5",
@@ -11033,6 +11097,22 @@
     "canvas": "stock",
     "cm": 173,
     "source": "E-0354:orc-woman/tailoring"
+  },
+  "orc-woman/thrall-artistry-2": {
+    "base": "img/units/shared/orc-woman/thrall-artistry-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 151.42337976983646,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-artistry-2"
+  },
+  "orc-woman/thrall-athletics-2": {
+    "base": "img/units/shared/orc-woman/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 168.93967317852318,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-athletics-2"
   },
   "orc-woman/throwing-5": {
     "base": "img/units/shared/orc-woman/throwing-5",
@@ -12007,6 +12087,14 @@
     "canvas": "stock",
     "cm": 175,
     "source": "E-0354:southerner-man/tailoring"
+  },
+  "southerner-man/thrall-artistry-2": {
+    "base": "img/units/shared/southerner-man/thrall-artistry-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 161.02133532693085,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-man/thrall-artistry-2"
   },
   "southerner-man/thrall-smithing-4": {
     "base": "img/units/shared/southerner-man/thrall-smithing-4",
@@ -12995,6 +13083,14 @@
     "cm": 176,
     "drawnCm": 176.0,
     "source": "E-0450:southerner-woman/tailoring-2"
+  },
+  "southerner-woman/thrall-artistry-2": {
+    "base": "img/units/shared/southerner-woman/thrall-artistry-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 171.0,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-artistry-2"
   },
   "southerner-woman/throwing-5": {
     "base": "img/units/shared/southerner-woman/throwing-5",
