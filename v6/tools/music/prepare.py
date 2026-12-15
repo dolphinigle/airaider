@@ -24,6 +24,24 @@ SEASONS = ("spring", "summer", "autumn", "winter")
 STEMS = ("Acoustic_Guitar_Left", "Acoustic_Guitar_Right", "Lead_Guitar_A", "Lead_Guitar_B")
 # Original performances in the same order as STEMS. See E-0444 for the approved excerpt.
 QUARTET_SPRING = (1, .52, .46, 0)
+CC_LICENSES = {
+    "CC BY 3.0": "https://creativecommons.org/licenses/by/3.0/",
+    "CC BY 4.0": "https://creativecommons.org/licenses/by/4.0/",
+    "CC0 1.0": "https://creativecommons.org/publicdomain/zero/1.0/",
+}
+CUSTOM_LICENSES = {
+    "MusMus free BGM terms": {
+        "artist": "MusMus", "url": "https://musmus.main.jp/info.html",
+        "hosts": {"musmus.main.jp"}, "download_hosts": {"musmus.main.jp"},
+        "credit_names": ("musmus",),
+    },
+    "YouFulca free game-music terms": {
+        "artist": "YouFulca", "url": "https://youfulca.com/kiyaku_jp/",
+        "hosts": {"youfulca.com", "www.youfulca.com"},
+        "download_hosts": {"youfulca.com", "www.youfulca.com", "wingless-seraph.net", "www.wingless-seraph.net"},
+        "credit_names": ("youfulca", "ユーフルカ"),
+    },
+}
 
 
 def digest(path):
@@ -44,6 +62,40 @@ def all_tracks(catalog):
             continue
         seen[track["id"]] = track
         yield track
+
+
+def recording_license(track, publisher):
+    """Keep exact publisher grants separate from the reusable CC recordings."""
+    name = track["license"]
+    source_host = urlsplit(track["source"]).hostname
+    download_host = urlsplit(track["download"]).hostname
+    if name in CC_LICENSES:
+        if any(source_host in terms["hosts"] or download_host in terms["download_hosts"]
+               for terms in CUSTOM_LICENSES.values()):
+            raise ValueError(f"Use the publisher's game-only terms for {track['id']}")
+        return CC_LICENSES[name]
+    terms = CUSTOM_LICENSES.get(name)
+    if terms is None:
+        raise ValueError(f"Add terms and credit handling for {name}")
+    if track.get("license_url") != terms["url"] or track.get("distribution") != "game-only":
+        raise ValueError(f"Exact license_url and game-only distribution required for {track['id']}")
+    if (track["artist"] != terms["artist"] or source_host not in terms["hosts"]
+            or download_host not in terms["download_hosts"]
+            or urlsplit(publisher["url"]).hostname not in terms["hosts"]
+            or not any(label in publisher["label"].casefold() for label in terms["credit_names"])):
+        raise ValueError(f"Custom license publisher/source mismatch for {track['id']}")
+    return terms["url"]
+
+
+def master_directory(track, output=None):
+    """A game-only master needs a deliberate destination outside the code checkout."""
+    if track["license"] in CUSTOM_LICENSES or track.get("distribution") == "game-only":
+        if output is None:
+            raise ValueError(f"Game-only music requires an explicit private --output: {track['id']}")
+        resolved = Path(output).resolve()
+        if resolved == ROOT.resolve() or ROOT.resolve() in resolved.parents:
+            raise ValueError(f"Game-only output must be outside the code checkout: {resolved}")
+    return AUDIO if output is None else Path(output)
 
 
 def validate_catalog(catalog):
@@ -70,8 +122,7 @@ def validate_catalog(catalog):
             t[k].startswith("https://") for k in ("source", "download")
         ) or not re.fullmatch(r"[a-f0-9]{64}", t["source_sha256"]):
             raise ValueError(f"Missing provenance for {t['id']}")
-        if t["license"] not in ("CC BY 3.0", "CC BY 4.0", "CC0 1.0"):
-            raise ValueError(f"Add terms and credit handling for {t['license']}")
+        recording_license(t, catalog["credits"][t["artist"]])
         if "stem_mix" in t and (t["id"], t["stem_mix"]) != ("guitar-quartet", "spring"):
             raise ValueError("A new stem mix needs its own recipe")
         if "source_start_seconds" in t and not (math.isfinite(t["source_start_seconds"]) and t["source_start_seconds"] >= 0):
@@ -118,8 +169,9 @@ def load_catalog():
 
 def get_source(track, cache):
     cache.mkdir(parents=True, exist_ok=True)
+    suffix = Path(urlsplit(track["download"]).path).suffix.lower()
     ext = ".zip" if track.get("stem_mix") or track.get("archive_member") else (
-        ".wav" if urlsplit(track["download"]).path.lower().endswith(".wav") else ".mp3")
+        suffix if suffix in {".wav", ".ogg", ".oga"} else ".mp3")
     path = cache / (track["id"] + ext)
     if not path.is_file():
         # Buckley's library serves downloads to identified clients.
@@ -173,11 +225,12 @@ def quartet_source(archive, temp):
     return master
 
 
-def master(track, cache, *, battle=False):
+def master(track, cache, *, battle=False, output=None):
+    audio = master_directory(track, output)
     source = get_source(track, cache)
-    AUDIO.mkdir(parents=True, exist_ok=True)
-    output = AUDIO / (track["id"] + ".ogg")
-    with tempfile.TemporaryDirectory(dir=AUDIO) as tmp:
+    audio.mkdir(parents=True, exist_ok=True)
+    output = audio / (track["id"] + ".ogg")
+    with tempfile.TemporaryDirectory(dir=audio) as tmp:
         temp = Path(tmp)
         original = source
         if track.get("stem_mix"):
@@ -270,8 +323,7 @@ def release_credits(catalog):
              "The spring Guitar Quartet also rebalances the original guitar stems.", ""]
     for t in sorted(all_tracks(catalog), key=lambda t: (t["artist"], t["title"])):
         publisher = catalog["credits"][t["artist"]]
-        license_url = ("https://creativecommons.org/publicdomain/zero/1.0/" if t["license"] == "CC0 1.0"
-                       else "https://creativecommons.org/licenses/by/" + t["license"].split()[-1] + "/")
+        license_url = recording_license(t, publisher)
         lines.extend([f"Music: {t['title']} by {t['artist']}", f"{publisher['label']} — {publisher['url']}",
                       f"Licensed under {t['license']} — {license_url}", t["source"]])
         if t.get("credit_note"):
@@ -304,9 +356,10 @@ if __name__ == "__main__":
     parser.add_argument("action", choices=("master", "check", "routes", "credits"))
     parser.add_argument("ids", nargs="*")
     parser.add_argument("--cache", type=Path, default=CACHE)
-    parser.add_argument("--output", type=Path, default=AUDIO, help="Audio directory; use an unwatched staging directory for a batch")
+    parser.add_argument("--output", type=Path, help="Audio directory; game-only licenses require explicit private output outside the code checkout")
     args = parser.parse_intermixed_args()
-    AUDIO = args.output
+    if args.output is not None:
+        AUDIO = args.output
     library = load_catalog()
     if args.action == "check":
         check(library)
@@ -321,4 +374,4 @@ if __name__ == "__main__":
         tracks = {t["id"]: t for t in all_tracks(library)}
         battles = {pair["battle"]["id"] for pair in library["quest"]}
         for track_id in args.ids or tracks:
-            master(tracks[track_id], args.cache, battle=track_id in battles)
+            master(tracks[track_id], args.cache, battle=track_id in battles, output=args.output)

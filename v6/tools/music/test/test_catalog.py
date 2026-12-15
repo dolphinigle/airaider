@@ -1,8 +1,11 @@
 """Shared quest recordings keep one master/credit and consistent provenance."""
 import copy
+import hashlib
 import importlib.util
 from pathlib import Path
+import tempfile
 import unittest
+from unittest.mock import patch
 
 spec = importlib.util.spec_from_file_location("prepare", Path(__file__).resolve().parents[1] / "prepare.py")
 prepare = importlib.util.module_from_spec(spec)
@@ -53,6 +56,102 @@ class SharedRecordings(unittest.TestCase):
                 modified["hold"][0]["source_start_seconds"] = value
                 with self.assertRaisesRegex(ValueError, "Invalid source trim"):
                     prepare.validate_catalog(modified)
+
+
+class GameOnlyLicenses(unittest.TestCase):
+    def setUp(self):
+        self.library = prepare.load_catalog()
+
+    def add_recording(self, artist="MusMus"):
+        if artist == "MusMus":
+            source, download = "https://musmus.main.jp/bgm_11.html", "https://musmus.main.jp/music/test.ogg"
+            license_name, terms = "MusMus free BGM terms", "https://musmus.main.jp/info.html"
+            publisher = {"label": "フリーBGM・音楽素材MusMus", "url": "https://musmus.main.jp/"}
+        else:
+            source, download = "https://youfulca.com/2022/08/13/village/", "https://youfulca.com/music/test.mp3"
+            license_name, terms = "YouFulca free game-music terms", "https://youfulca.com/kiyaku_jp/"
+            publisher = {"label": "音楽：ユーフルカ / YouFulca", "url": "https://youfulca.com/"}
+        track = {"id": "test-game-only", "title": "Test game-only recording", "artist": artist,
+                 "source": source, "download": download, "source_sha256": "f" * 64,
+                 "license": license_name, "license_url": terms, "distribution": "game-only", "seasons": ["spring"]}
+        self.library["hold"].append(track)
+        self.library["credits"][artist] = publisher
+        return track
+
+    def test_custom_grants_validate_and_keep_their_actual_credit_links(self):
+        for artist in ("MusMus", "YouFulca"):
+            with self.subTest(artist=artist):
+                self.library = prepare.load_catalog()
+                track = self.add_recording(artist)
+                prepare.validate_catalog(self.library)
+                credits = prepare.release_credits(self.library)
+                self.assertIn(f"Licensed under {track['license']} — {track['license_url']}", credits)
+                self.assertNotIn("creativecommons.org/licenses/by/terms/", credits)
+
+    def test_exact_terms_and_game_only_distribution_are_required(self):
+        track = self.add_recording()
+        for field, value in (("license_url", "https://example.com/terms"), ("distribution", "public")):
+            with self.subTest(field=field):
+                changed = copy.deepcopy(self.library)
+                changed["hold"][-1][field] = value
+                with self.assertRaisesRegex(ValueError, "Exact license_url and game-only"):
+                    prepare.validate_catalog(changed)
+
+    def test_custom_license_is_bound_to_the_original_publisher(self):
+        self.add_recording()
+        for field, value in (("source", "https://mirror.example/work"), ("download", "https://mirror.example/track.ogg")):
+            with self.subTest(field=field):
+                changed = copy.deepcopy(self.library)
+                changed["hold"][-1][field] = value
+                with self.assertRaisesRegex(ValueError, "publisher/source mismatch"):
+                    prepare.validate_catalog(changed)
+        self.library["credits"]["MusMus"]["url"] = "https://another-publisher.example/"
+        with self.assertRaisesRegex(ValueError, "publisher/source mismatch"):
+            prepare.validate_catalog(self.library)
+
+    def test_custom_publisher_cannot_be_relabelled_as_cc(self):
+        track = self.add_recording()
+        track["license"] = "CC BY 4.0"
+        with self.assertRaisesRegex(ValueError, "publisher's game-only terms"):
+            prepare.validate_catalog(self.library)
+
+    def test_default_game_only_master_fails_before_any_source_download(self):
+        track = self.add_recording()
+        with patch.object(prepare, "get_source", side_effect=AssertionError("Unexpected source access")):
+            with self.assertRaisesRegex(ValueError, "explicit private --output"):
+                prepare.master(track, Path("unused-cache"))
+
+    def test_explicit_private_output_is_allowed_but_code_checkout_is_not(self):
+        track = self.add_recording()
+        # The publishing workflow verifies this repository's private visibility.
+        media = Path.home() / "airaider/assets/v6/apps/game/music/audio"
+        self.assertEqual(prepare.master_directory(track, media), media)
+        with tempfile.TemporaryDirectory() as directory:
+            private = Path(directory) / "masters"
+            self.assertEqual(prepare.master_directory(track, private), private)
+            alias = Path(directory) / "code-alias"
+            alias.symlink_to(prepare.ROOT, target_is_directory=True)
+            for destination in (prepare.ROOT / "music", alias / "music"):
+                with self.subTest(destination=destination):
+                    with self.assertRaisesRegex(ValueError, "outside the code checkout"):
+                        prepare.master_directory(track, destination)
+
+    def test_existing_cc_output_and_credit_bytes_are_unchanged(self):
+        track = self.library["hold"][0]
+        self.assertEqual(prepare.master_directory(track), prepare.AUDIO)
+        self.assertEqual(prepare.release_credits(self.library), (prepare.MUSIC / "CREDITS.txt").read_text())
+
+    def test_source_cache_preserves_original_ogg_extensions(self):
+        with tempfile.TemporaryDirectory() as directory:
+            cache = Path(directory)
+            content = b"source-cache-test"
+            for suffix in (".ogg", ".oga"):
+                track = {"id": "test-cache" + suffix.replace(".", "-"),
+                         "download": "https://musmus.main.jp/music/test" + suffix,
+                         "source_sha256": hashlib.sha256(content).hexdigest()}
+                source = cache / (track["id"] + suffix)
+                source.write_bytes(content)
+                self.assertEqual(prepare.get_source(track, cache), source)
 
 
 if __name__ == "__main__":
