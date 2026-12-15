@@ -2543,6 +2543,22 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-athletics-2"
   },
+  "dragonkin-man/thrall-intimidation-2": {
+    "base": "img/units/shared/dragonkin-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 194.74380790319532,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-man/thrall-intimidation-2"
+  },
+  "dragonkin-man/thrall-leadership-2": {
+    "base": "img/units/shared/dragonkin-man/thrall-leadership-2",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 179.8985490149817,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-man/thrall-leadership-2"
+  },
   "dragonkin-man/thrall-ranged-6": {
     "base": "img/units/shared/dragonkin-man/thrall-ranged-6",
     "canvas": "v3",
@@ -4518,6 +4534,14 @@
     "drawnCm": 173.86843005358566,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-cooking-2"
+  },
+  "easterner-man/thrall-intimidation-2": {
+    "base": "img/units/shared/easterner-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 172.32314971668907,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-man/thrall-intimidation-2"
   },
   "easterner-man/throwing-5": {
     "base": "img/units/shared/easterner-man/throwing-5",
@@ -6544,6 +6568,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-doctor-2"
   },
+  "elf-man/thrall-intimidation-2": {
+    "base": "img/units/shared/elf-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 186.0,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-man/thrall-intimidation-2"
+  },
   "elf-man/throwing-3": {
     "base": "img/units/shared/elf-man/throwing-3",
     "canvas": "v3",
@@ -7569,6 +7601,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-doctor-2"
   },
+  "elf-woman/thrall-intimidation-2": {
+    "base": "img/units/shared/elf-woman/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 147.81391006690527,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-intimidation-2"
+  },
   "elf-woman/thrall-mining-3": {
     "base": "img/units/shared/elf-woman/thrall-mining-3",
     "canvas": "v3",
@@ -8497,6 +8537,14 @@
     "cm": 186,
     "drawnCm": 186,
     "source": "E-0504:c451-mxj44y9z"
+  },
+  "northerner-man/thrall-intimidation-2": {
+    "base": "img/units/shared/northerner-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 173.4906315058987,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-intimidation-2"
   },
   "northerner-man/throwing-3": {
     "base": "img/units/shared/northerner-man/throwing-3",
@@ -9455,6 +9503,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-doctor-2"
   },
+  "northerner-woman/thrall-intimidation-2": {
+    "base": "img/units/shared/northerner-woman/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 163.50046714419184,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-woman/thrall-intimidation-2"
+  },
   "northerner-woman/throwing-3": {
     "base": "img/units/shared/northerner-woman/throwing-3",
     "canvas": "v3",
@@ -10349,6 +10405,14 @@
     "drawnCm": 178.12499999999997,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-doctor-2"
+  },
+  "orc-man/thrall-intimidation-2": {
+    "base": "img/units/shared/orc-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 178.7912538835805,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-man/thrall-intimidation-2"
   },
   "orc-man/throwing-5": {
     "base": "img/units/shared/orc-man/throwing-5",
@@ -11281,6 +11345,14 @@
     "drawnCm": 168.93967317852318,
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-athletics-2"
+  },
+  "orc-woman/thrall-intimidation-2": {
+    "base": "img/units/shared/orc-woman/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-intimidation-2"
   },
   "orc-woman/throwing-5": {
     "base": "img/units/shared/orc-woman/throwing-5",
@@ -12279,6 +12351,14 @@
     "drawnCm": 168.43667922804613,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-doctor-2"
+  },
+  "southerner-man/thrall-intimidation-2": {
+    "base": "img/units/shared/southerner-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 181.31530424093424,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-man/thrall-intimidation-2"
   },
   "southerner-man/thrall-smithing-4": {
     "base": "img/units/shared/southerner-man/thrall-smithing-4",
@@ -16326,6 +16406,14 @@
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-man/thrall-doctor-2"
   },
+  "wolfkin-man/thrall-intimidation-2": {
+    "base": "img/units/shared/wolfkin-man/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 182.90452383855626,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-man/thrall-intimidation-2"
+  },
   "wolfkin-man/throwing-3": {
     "base": "img/units/shared/wolfkin-man/throwing-3",
     "canvas": "v3",
@@ -17292,6 +17380,14 @@
     "drawnCm": 168.0,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-woman/thrall-crafting-2"
+  },
+  "wolfkin-woman/thrall-intimidation-2": {
+    "base": "img/units/shared/wolfkin-woman/thrall-intimidation-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 162.1477937267411,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-woman/thrall-intimidation-2"
   },
   "wolfkin-woman/throwing-3": {
     "base": "img/units/shared/wolfkin-woman/throwing-3",
