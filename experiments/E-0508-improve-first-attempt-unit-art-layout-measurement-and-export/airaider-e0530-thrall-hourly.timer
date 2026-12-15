@@ -1,0 +1,11 @@
+[Unit]
+Description=Report hourly E-0530 thrall queue receipt deltas
+
+[Timer]
+Unit=airaider-e0530-thrall-monitor@hourly.service
+OnActiveSec=7s
+OnUnitInactiveSec=1h
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

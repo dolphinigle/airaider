@@ -1,0 +1,11 @@
+[Unit]
+Description=Check E-0530 thrall queue receipts every two minutes
+
+[Timer]
+Unit=airaider-e0530-thrall-monitor@fast.service
+OnActiveSec=5s
+OnUnitInactiveSec=2min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

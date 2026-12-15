@@ -25,3 +25,9 @@ Pending the eight actual pilot outcomes. Record admissions, combined review rece
 ## Verdict
 
 Pending. If the pilot looks good, continue through up to 1,439 additional untouched looks under the same policy.
+
+## Handoff between services
+
+E-0508's new pilot uses `airaider-e0508-thrall-pilot-v1.service` with the capture, status and work directory under `raw/fresh-thrall-pilot-v1/`. E-0506's verified-index.json is a receipt for archived media. The playable set needs a second step through [install_thralls.py](install_thralls.py). Save its cumulative publication result at `work/installation.json` with verified IDs, media_commit and registry_commit. Use that path as the independent monitor's installation setting. The archive, installation and monitor must agree on the same cohort.
+
+The first candidate list exposed combat rows with unrelated work trades. Use eight noncombat trade rows for the pilot. Check the four combat groups against D-1103 points 1518 and 1519 before preparing their fresh bulk inputs. Preserve the original captures and all prior art.

@@ -1,0 +1,8 @@
+[Unit]
+Description=Check E-0530 thrall queue receipts (%i)
+ConditionPathExists=%h/.config/airaider/e0530-thrall-monitor.json
+
+[Service]
+Type=oneshot
+TimeoutStartSec=40s
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0508-improve-first-attempt-unit-art-layout-measurement-and-export/monitor-thrall.py %i %h/.config/airaider/e0530-thrall-monitor.json
