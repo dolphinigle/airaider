@@ -747,6 +747,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-lore-2"
   },
+  "catkin-man/thrall-melee-2": {
+    "base": "img/units/shared/catkin-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 176.32378472222223,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-man/thrall-melee-2"
+  },
   "catkin-man/thrall-mining-6": {
     "base": "img/units/shared/catkin-man/thrall-mining-6",
     "canvas": "v3",
@@ -2591,6 +2599,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-leadership-2"
   },
+  "dragonkin-man/thrall-melee-2": {
+    "base": "img/units/shared/dragonkin-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 190.99826889786496,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-man/thrall-melee-2"
+  },
   "dragonkin-man/thrall-ranged-6": {
     "base": "img/units/shared/dragonkin-man/thrall-ranged-6",
     "canvas": "v3",
@@ -3576,6 +3592,14 @@
     "drawnCm": 174.25650557620816,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-lore-2"
+  },
+  "dragonkin-woman/thrall-melee-2": {
+    "base": "img/units/shared/dragonkin-woman/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 162.15419389710578,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-melee-2"
   },
   "dragonkin-woman/throwing-3": {
     "base": "img/units/shared/dragonkin-woman/throwing-3",
@@ -5674,6 +5698,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-magic-2"
   },
+  "easterner-woman/thrall-melee-2": {
+    "base": "img/units/shared/easterner-woman/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 149.54389113204726,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-woman/thrall-melee-2"
+  },
   "easterner-woman/thrall-mining-6": {
     "base": "img/units/shared/easterner-woman/thrall-mining-6",
     "canvas": "v3",
@@ -6663,6 +6695,14 @@
     "drawnCm": 166.2133575098217,
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-magic-2"
+  },
+  "elf-man/thrall-melee-2": {
+    "base": "img/units/shared/elf-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 174.43888824281893,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-man/thrall-melee-2"
   },
   "elf-man/throwing-3": {
     "base": "img/units/shared/elf-man/throwing-3",
@@ -7705,6 +7745,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-leadership-2"
   },
+  "elf-woman/thrall-melee-2": {
+    "base": "img/units/shared/elf-woman/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-melee-2"
+  },
   "elf-woman/thrall-mining-3": {
     "base": "img/units/shared/elf-woman/thrall-mining-3",
     "canvas": "v3",
@@ -8665,6 +8713,14 @@
     "drawnCm": 170.7544240918969,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-magic-2"
+  },
+  "northerner-man/thrall-melee-2": {
+    "base": "img/units/shared/northerner-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 172.18991701010555,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-melee-2"
   },
   "northerner-man/throwing-3": {
     "base": "img/units/shared/northerner-man/throwing-3",
@@ -9646,6 +9702,14 @@
     "drawnCm": 173.72247166987387,
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-magic-2"
+  },
+  "northerner-woman/thrall-melee-2": {
+    "base": "img/units/shared/northerner-woman/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 173.87879128917902,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-woman/thrall-melee-2"
   },
   "northerner-woman/throwing-3": {
     "base": "img/units/shared/northerner-woman/throwing-3",
@@ -12560,6 +12624,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-magic-2"
   },
+  "southerner-man/thrall-melee-2": {
+    "base": "img/units/shared/southerner-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 173.4681876984594,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-man/thrall-melee-2"
+  },
   "southerner-man/thrall-smithing-4": {
     "base": "img/units/shared/southerner-man/thrall-smithing-4",
     "canvas": "v3",
@@ -13595,6 +13667,14 @@
     "drawnCm": 171.14495978093447,
     "portraitReview": "pending",
     "source": "E-0506:southerner-woman/thrall-magic-2"
+  },
+  "southerner-woman/thrall-melee-2": {
+    "base": "img/units/shared/southerner-woman/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 163.98405570412228,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-melee-2"
   },
   "southerner-woman/throwing-5": {
     "base": "img/units/shared/southerner-woman/throwing-5",
@@ -15647,6 +15727,14 @@
     "portraitReview": "pending",
     "source": "E-0506:westerner-woman/thrall-magic-2"
   },
+  "westerner-woman/thrall-melee-2": {
+    "base": "img/units/shared/westerner-woman/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 144.41760319294195,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-woman/thrall-melee-2"
+  },
   "westerner-woman/throwing-3": {
     "base": "img/units/shared/westerner-woman/throwing-3",
     "canvas": "v3",
@@ -17676,6 +17764,14 @@
     "drawnCm": 154.54358128992376,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-woman/thrall-lore-2"
+  },
+  "wolfkin-woman/thrall-magic-2": {
+    "base": "img/units/shared/wolfkin-woman/thrall-magic-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 153.8539144471348,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-woman/thrall-magic-2"
   },
   "wolfkin-woman/throwing-3": {
     "base": "img/units/shared/wolfkin-woman/throwing-3",
