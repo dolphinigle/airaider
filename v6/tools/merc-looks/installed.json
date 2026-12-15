@@ -724,6 +724,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-artistry-3"
   },
+  "catkin-man/thrall-athletics-3": {
+    "base": "img/units/shared/catkin-man/thrall-athletics-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 170.12313674659754,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-man/thrall-athletics-3"
+  },
   "catkin-man/thrall-cooking-2": {
     "base": "img/units/shared/catkin-man/thrall-cooking-2",
     "canvas": "v3",
@@ -2727,6 +2735,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-animal-handling-3"
   },
+  "dragonkin-man/thrall-artistry-3": {
+    "base": "img/units/shared/dragonkin-man/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 183.0706218195358,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-man/thrall-artistry-3"
+  },
   "dragonkin-man/thrall-athletics-2": {
     "base": "img/units/shared/dragonkin-man/thrall-athletics-2",
     "canvas": "v3",
@@ -3752,6 +3768,14 @@
     "drawnCm": 159.6933886937081,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-animal-handling-3"
+  },
+  "dragonkin-woman/thrall-artistry-3": {
+    "base": "img/units/shared/dragonkin-woman/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 156.88522881267588,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-artistry-3"
   },
   "dragonkin-woman/thrall-athletics-2": {
     "base": "img/units/shared/dragonkin-woman/thrall-athletics-2",
@@ -4822,6 +4846,14 @@
     "drawnCm": 178.99553959334995,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-alchemy-3"
+  },
+  "easterner-man/thrall-artistry-3": {
+    "base": "img/units/shared/easterner-man/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 173.68146818734442,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-man/thrall-artistry-3"
   },
   "easterner-man/thrall-athletics-2": {
     "base": "img/units/shared/easterner-man/thrall-athletics-2",
@@ -9147,6 +9179,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-animal-handling-3"
   },
+  "northerner-man/thrall-artistry-3": {
+    "base": "img/units/shared/northerner-man/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 164.1850195323558,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-artistry-3"
+  },
   "northerner-man/thrall-crafting-2": {
     "base": "img/units/shared/northerner-man/thrall-crafting-2",
     "canvas": "v3",
@@ -10183,6 +10223,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-alchemy-3"
   },
+  "northerner-woman/thrall-animal-handling-3": {
+    "base": "img/units/shared/northerner-woman/thrall-animal-handling-3",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 166.4229159312119,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-woman/thrall-animal-handling-3"
+  },
   "northerner-woman/thrall-athletics-2": {
     "base": "img/units/shared/northerner-woman/thrall-athletics-2",
     "canvas": "v3",
@@ -11165,6 +11213,14 @@
     "drawnCm": 165.73621772505234,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-animal-handling-3"
+  },
+  "orc-man/thrall-artistry-3": {
+    "base": "img/units/shared/orc-man/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 180.57060310581437,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-man/thrall-artistry-3"
   },
   "orc-man/thrall-athletics-2": {
     "base": "img/units/shared/orc-man/thrall-athletics-2",
@@ -14388,6 +14444,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-woman/thrall-alchemy-3"
   },
+  "southerner-woman/thrall-animal-handling-3": {
+    "base": "img/units/shared/southerner-woman/thrall-animal-handling-3",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 163.0,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-animal-handling-3"
+  },
   "southerner-woman/thrall-artistry-2": {
     "base": "img/units/shared/southerner-woman/thrall-artistry-2",
     "canvas": "v3",
@@ -15477,6 +15541,14 @@
     "drawnCm": 179.0,
     "portraitReview": "pending",
     "source": "E-0506:westerner-man/thrall-animal-handling-3"
+  },
+  "westerner-man/thrall-artistry-3": {
+    "base": "img/units/shared/westerner-man/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 169.80811682798438,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-man/thrall-artistry-3"
   },
   "westerner-man/thrall-athletics-2": {
     "base": "img/units/shared/westerner-man/thrall-athletics-2",
@@ -16614,6 +16686,14 @@
     "drawnCm": 169.8387879441419,
     "portraitReview": "pending",
     "source": "E-0506:westerner-woman/thrall-artistry-2"
+  },
+  "westerner-woman/thrall-artistry-3": {
+    "base": "img/units/shared/westerner-woman/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 170.44514314082411,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-woman/thrall-artistry-3"
   },
   "westerner-woman/thrall-doctor-2": {
     "base": "img/units/shared/westerner-woman/thrall-doctor-2",
@@ -18757,6 +18837,14 @@
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-woman/thrall-artistry-2"
   },
+  "wolfkin-woman/thrall-artistry-3": {
+    "base": "img/units/shared/wolfkin-woman/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 151.30882130428205,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-woman/thrall-artistry-3"
+  },
   "wolfkin-woman/thrall-crafting-2": {
     "base": "img/units/shared/wolfkin-woman/thrall-crafting-2",
     "canvas": "v3",
@@ -18828,6 +18916,14 @@
     "drawnCm": 143.78689268957166,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-woman/thrall-spirit-2"
+  },
+  "wolfkin-woman/thrall-survival-2": {
+    "base": "img/units/shared/wolfkin-woman/thrall-survival-2",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 171.99758599879303,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-woman/thrall-survival-2"
   },
   "wolfkin-woman/throwing-3": {
     "base": "img/units/shared/wolfkin-woman/throwing-3",
