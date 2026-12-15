@@ -21,6 +21,7 @@ DRAW = next((REPO / 'experiments').glob('E-0450-*/draw-pair.sh'))
 PILOT = next((REPO / 'experiments').glob('E-0508-*')) / 'raw/fresh-thrall-pilot-v1'
 REAL = PILOT / 'work/thrall/westerner-man/thrall-doctor-4'
 V2_LORE = PILOT.with_name('fresh-thrall-production-v2') / 'work/thrall/easterner-man/thrall-lore-3'
+V3_MAGIC = PILOT.with_name('fresh-thrall-production-v3') / 'work/thrall/easterner-woman/thrall-magic-3'
 POLICY = 'opaque-panel-v1'
 FIELD = '_offlineSplashDelivery'
 sys.path.insert(0, str(OFFLINE))
@@ -141,9 +142,81 @@ class Splash(unittest.TestCase):
 
     def test_coherent_fade_is_rejected_even_above_per_pixel_floor(self):
         self.rgba[:, :324, 3] = 252
-        self.rgba[0, :324, 3] = 246
+        self.rgba[0, :324, 3] = 236
         with self.assertRaisesRegex(ValueError, 'without a fade or hole'):
             panel.layout(self.rgba)
+
+    def test_minor_panel_alpha_drift_does_not_reject_a_painting(self):
+        self.rgba[:, :324, 3] = 252
+        self.rgba[0, :27, 3] = 244
+        self.assertEqual(panel.layout(self.rgba)['crop'], [0, 0, 324, 448])
+
+    def fringe(self, column=330, width=2, color=(24, 156, 149, 60)):
+        # Weak, divider-colored pixels span the three otherwise transparent gaps.
+        for i in range(3):
+            bottom = 14 + i * 109 + 77
+            self.rgba[bottom:bottom + 32, column:column + width] = color
+
+    def test_native_divider_fringe_does_not_hide_a_clipped_portrait(self):
+        self.spec()
+        self.fringe()
+        self.rgba[26:49, 330:332] = [17, 187, 197, 251]  # real, solid contact must stay in the figure
+        self.write_png()
+        source = panel.sha(self.png)
+        result = self.cut()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        report = json.loads((self.work / 'report.json').read_text())
+        geometry = report['splash_delivery']
+        self.assertEqual(geometry['separator_px'], [324, 329])
+        self.assertEqual(geometry['portrait_divider_fringe'],
+            {'policy': 'registered-cyan-fringe-v1', 'columns_px': [330, 331], 'pixels_cleared': 192})
+        self.assertEqual(geometry['faces_bands'], [[14, 90], [123, 199], [232, 308], [341, 417]])
+        face = report['checks']['splash']['faces']['face']
+        self.assertFalse(face['pass'])
+        self.assertEqual(face['edges_px']['separator'], 46)
+        self.assertEqual(report['checks']['flags'], ['Some faces touch an edge: neutral'])
+        self.assertEqual(panel.sha(self.png), source)
+
+    def test_we_do_not_clear_non_guide_pixels_or_pixels_beyond_the_rail(self):
+        for column, color in ((330, (174, 40, 17, 60)), (332, (24, 156, 149, 60))):
+            with self.subTest(column=column):
+                self.rgba = synthetic()
+                self.fringe(column, 1, color)
+                with self.assertRaisesRegex(ValueError, 'four distinct portraits'):
+                    panel.layout(self.rgba)
+
+    def test_saved_v3_portraits_preserve_exact_crop_despite_both_false_rejects(self):
+        source = V3_MAGIC / 'splash.candidate.png'
+        if not source.is_file():
+            self.skipTest('Saved V3 Magic candidate unavailable')
+        receipt = json.loads((V3_MAGIC / 'splash-outcome.json').read_text())
+        expected = receipt['sha256'][source.name]
+        self.assertEqual(panel.sha(source), expected)
+        shutil.copyfile(source, self.png)
+        shutil.copyfile(V3_MAGIC / 'spec.json', self.work / 'spec.json')
+        result = self.cut()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        proof = panel.proof(self.png, self.out)
+        report = json.loads((self.work / 'report.json').read_text())
+        self.assertEqual(proof, report['splash_delivery'])
+        self.assertEqual(proof['native_sha256'], expected)
+        self.assertEqual(proof['crop'], [0, 0, 820, 1312])
+        self.assertEqual(proof['portrait_divider_fringe']['columns_px'], [828, 829])
+        self.assertEqual(proof['opacity_normalization']['native_alpha_range'], [244, 254])
+        self.assertEqual(panel.sha(source), expected)
+
+    def test_opaque_live_alternate_retains_its_magenta_face_path(self):
+        self.spec(None, live=True)
+        right = self.rgba[:, 330:]
+        right[right[..., 3] == 0, :3] = [255, 0, 255]
+        self.rgba[..., 3] = 255
+        self.write_png()
+        result = self.cut()
+        self.assertEqual(result.returncode, 0, result.stderr)
+        report = json.loads((self.work / 'report.json').read_text())
+        self.assertTrue(report['checks']['splash']['splash']['full'])
+        self.assertIn('key', report['checks']['splash'])
+        self.assertNotIn('splash_delivery', report)
 
     def test_saved_v2_lore_candidate_uses_exact_admitted_rgb(self):
         source = V2_LORE / 'splash.candidate.png'

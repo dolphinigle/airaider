@@ -10,9 +10,12 @@ from PIL import Image
 FIELD = '_offlineSplashDelivery'
 OPAQUE_PANEL = 'opaque-panel-v1'
 PANEL_MIN_ALPHA = 235
+PANEL_COVERED_ALPHA = 240
+MIN_COVERED_AXIS_FRACTION = .95
 SOLID_ALPHA = 248
-MIN_SOLID_AXIS_FRACTION = .98
 FACE_BACKGROUND_ALPHA = 20
+PORTRAIT_FRINGE_COLUMNS = 2
+PORTRAIT_FRINGE_MAX_ALPHA = 96
 
 
 def delivery_mode(spec):
@@ -49,6 +52,35 @@ def ranges(mask):
     return list(zip(np.flatnonzero(edges == 1), np.flatnonzero(edges == -1), strict=True))
 
 
+def guide_tone(r, g, b):
+    return (g >= 80) & (b >= 95) & (g - r >= 22) & (b - r >= 22) & (abs(g - b) <= 95)
+
+
+def portrait_fringe(faces):
+    r, g, b, a = np.moveaxis(faces[:, :PORTRAIT_FRINGE_COLUMNS].astype(np.int16), -1, 0)
+    return (a > FACE_BACKGROUND_ALPHA) & (a <= PORTRAIT_FRINGE_MAX_ALPHA) & guide_tone(r, g, b)
+
+
+def portrait_foreground(faces, mask_fringe=False):
+    foreground = faces[..., 3] > 40
+    if mask_fringe:
+        foreground[:, :PORTRAIT_FRINGE_COLUMNS] &= ~portrait_fringe(faces)
+    return foreground
+
+
+def portrait_bands(alpha):
+    background = alpha <= FACE_BACKGROUND_ALPHA
+    if not background.any() or not (alpha >= SOLID_ALPHA).any():
+        raise ValueError('The native faces column needs real transparency and covered portrait pixels')
+    bands = ranges((alpha > 40).any(1))
+    if (len(bands) != 4 or any(end - start < max(8, round(alpha.shape[0] * .05)) for start, end in bands)
+            or any(background[start:end].mean() < .05 or not (alpha[start:end] >= SOLID_ALPHA).any()
+                   for start, end in bands)
+            or any(not background[before[1]:after[0]].all(1).any() for before, after in zip(bands, bands[1:]))):
+        raise ValueError('The native faces column needs four distinct portraits separated by transparent rows')
+    return [[int(top), int(bottom) - 1] for top, bottom in bands]
+
+
 def layout(rgba):
     """Find the authored divider and validate the original opacity of both panels."""
     height, width = rgba.shape[:2]
@@ -63,7 +95,7 @@ def layout(rgba):
     start, end = candidates[0]
     # Only a long colour-continuous blend adjacent to the registered line
     # joins its crop bounds. The painting itself is neither keyed nor trimmed.
-    near = (g >= 80) & (b >= 95) & (g - r >= 22) & (b - r >= 22) & (abs(g - b) <= 95) & (a > 40)
+    near = guide_tone(r, g, b) & (a > 40)
     joined = near.mean(0) >= .70
     left, right = int(start), int(end)
     while left > start - 3 and joined[left - 1]:
@@ -73,27 +105,33 @@ def layout(rgba):
     if joined[left - 1] or joined[right]:
         raise ValueError('Cannot separate the splash divider fringe from the adjacent painting')
     window = a[:, :left]
-    solid = window >= SOLID_ALPHA
-    # Small alpha drift is common even on painted RGB. Any deep hole, or
-    # a row or column with substantial low coverage, still fails natively.
-    if ((window < PANEL_MIN_ALPHA).any() or (solid.mean(0) < MIN_SOLID_AXIS_FRACTION).any()
-            or (solid.mean(1) < MIN_SOLID_AXIS_FRACTION).any()):
+    covered = window >= PANEL_COVERED_ALPHA
+    # The whole native scene needs coverage. Small quantization and
+    # antialiasing deviations can coexist with a fully painted row or column.
+    if ((window < PANEL_MIN_ALPHA).any() or (covered.mean(0) < MIN_COVERED_AXIS_FRACTION).any()
+            or (covered.mean(1) < MIN_COVERED_AXIS_FRACTION).any()):
         raise ValueError('The entire native left splash panel needs near-opaque coverage without a fade or hole')
     painting = rgba[:, :left, :3]
     if not (painting != painting[0, 0]).any():
         raise ValueError('The opaque left splash panel contains only a solid colour')
-    faces = a[:, right:]
-    background = faces <= FACE_BACKGROUND_ALPHA
-    if not background.any() or not (faces >= SOLID_ALPHA).any():
-        raise ValueError('The native faces column needs real transparency and covered portrait pixels')
-    bands = ranges((faces > 40).any(1))
-    if (len(bands) != 4 or any(end - start < max(8, round(height * .05)) for start, end in bands)
-            or any(background[start:end].mean() < .05 or not (faces[start:end] >= SOLID_ALPHA).any()
-                   for start, end in bands)
-            or any(not background[before[1]:after[0]].all(1).any() for before, after in zip(bands, bands[1:]))):
-        raise ValueError('The native faces column needs four distinct portraits separated by transparent rows')
-    return {'native_size': [width, height], 'crop': [0, 0, left, height], 'separator_px': [left, right - 1],
-            'faces_bands': [[int(top), int(bottom) - 1] for top, bottom in bands]}
+    geometry = {'native_size': [width, height], 'crop': [0, 0, left, height],
+                'separator_px': [left, right - 1]}
+    faces = rgba[:, right:]
+    try:
+        geometry['faces_bands'] = portrait_bands(faces[..., 3])
+    except ValueError:
+        fringe = portrait_fringe(faces)
+        if not fringe.any():
+            raise
+        # Change neither the divider nor the portrait crop coordinate. Only
+        # the weak, guide-colored halo at the registered seam is cleared.
+        alpha = faces[..., 3].copy()
+        rail = alpha[:, :PORTRAIT_FRINGE_COLUMNS]
+        rail[fringe] = 0
+        geometry['faces_bands'] = portrait_bands(alpha)
+        geometry['portrait_divider_fringe'] = {'policy': 'registered-cyan-fringe-v1',
+            'columns_px': [right, right + fringe.shape[1] - 1], 'pixels_cleared': int(fringe.sum())}
+    return geometry
 
 
 def painted_crop(rgba, geometry):

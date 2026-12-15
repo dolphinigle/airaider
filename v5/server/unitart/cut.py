@@ -29,7 +29,7 @@ sys.path.insert(0, os.path.join(REPO, 'tools'))
 from art_vision import MODEL as LUNA_MODEL, read_luna_bytes, use_luna
 # This file is also imported by the offline cutter via its installed path.
 sys.path.insert(0, HERE)
-from splash_panel import (OPAQUE_PANEL, SOLID_ALPHA, layout as panel_layout, painted_crop,
+from splash_panel import (OPAQUE_PANEL, SOLID_ALPHA, layout as panel_layout, painted_crop, portrait_foreground,
                           proof as panel_proof, raster as panel_raster, run_mode as splash_mode)
 sys.path.pop(0)
 FACES = ['face', 'face-happy', 'face-serious', 'face-shocked']
@@ -150,8 +150,12 @@ def splash_gaps(im, rundir, mode=None):
                          'margins_px': {'top': int(ys.min()), 'bottom': int(H - 1 - ys.max()), 'left': int(xs.min()), 'right_to_separator': int(v0 - 1 - xs.max())}}
         p = 8; y0, y1, x0, x1 = max(0, ys.min() - p), ys.max() + p + 1, max(0, xs.min() - p), min(v0, xs.max() + p + 1)
         crop = im[y0:y1, x0:x1].copy(); crop[..., 3] = np.where(fig[y0:y1, x0:x1], crop[..., 3], 0); save(crop, os.path.join(rundir, 'u-splash.webp'))
-    if mode == OPAQUE_PANEL: faces_of(im[:, v1 + 1:], a[:, v1 + 1:], res, rundir, geometry['faces_bands'])
-    else: faces_of(im[:, v1 + 1:], fig[:, v1 + 1:], res, rundir)
+    portraits = im[:, v1 + 1:]
+    if mode == OPAQUE_PANEL:
+        foreground = portrait_foreground(portraits, 'portrait_divider_fringe' in geometry)
+        faces_of(portraits, foreground, res, rundir, geometry['faces_bands'])
+    else:
+        faces_of(portraits, fig[:, v1 + 1:], res, rundir)
     return res
 
 
