@@ -56,4 +56,4 @@ export interface EventsState {
 
 /** D-1127 (D-1103 points 481-487): a threat card's facts: what it is, its deadline (the last week it stands, also Quest.stands), the debtor's
  *  faction or the escaping unit (its name kept: the card outlives a sale). */
-export interface QuestThreat { kind: 'raid' | 'debt' | 'escape'; due: number; faction?: string; unit?: string; name?: string }
+export interface QuestThreat { kind: 'raid' | 'debt' | 'escape'; due: number; faction?: string; unit?: string; name?: string; raiders?: string } // raiders: D-1103 point 1594, a raid's foe type

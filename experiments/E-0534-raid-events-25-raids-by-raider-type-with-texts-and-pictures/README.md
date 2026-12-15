@@ -1,0 +1,35 @@
+---
+id: E-0534
+title: raid events: 25 raids by raider type with texts and pictures
+date: 2026-12-16
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: Do 25 written raid events, five for each raider type with four pictures each, give the raid a picture and enough variety?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer, verbatim: "raiders by the gate should be an event, with its own image. it should have LOTS of variations depending on which enemy raids your fort. only neutral enemies with no weakness can raid your fort. i want about 20-30 events for this, eg say theres 6 factions eligible, then 5 each" (D-1103 point 1594). The raid was one fixed headline ("Raiders Sighted", always Bandits) with no picture. Does a raid event a raider type (five each), drawn in E-0516's event style, read as varied and fit the raid?
+
+## Setup
+
+- **Raiders:** the foe types with no Resist and no Weak in `v5/src/engine/data/foes.json`: Bandits, Slavers, Soldiers, Tribesmen, Beasts. Unknown has none listed but is dealt a pair each quest and borrows other types' sheets, so it is out (Claude's reading; 5 types, so 25 events, not 30).
+- **Texts:** `raids.py` (written by Claude in the samples.md plain voice): each event a picture tone, the AI's one-line description, four news lines (E-0527's form: past tense, 15-35 words, no numbers) and four takes in the castless order of point 1586 (men only, women only, mixed, mixed), each a title and a scene.
+- **Build:** `python3 build.py` writes `v5/src/engine/data/raid-events.json` (the engine's) and `prompts/<ID>-t<k>.txt` (E-0516's prompt form, its lines read verbatim from E-0516 `pics/prompts_all.py`: frame, scene + gender line, beastfolk rule, people line by tone, style, style reference). Its check: five events a type, four news lines of 15-35 words with no digits, scenes of 25-90 words.
+- **Pictures:** E-0516's `pics/draw.sh` (Codex on the ChatGPT plan, the style reference attached) with `PROMPTS=../../E-0534-…/prompts`, then E-0516 `pics/convert.py` to `~/airaider/assets/v5/public/img/events/<ID>.webp`. Pilot: one picture a raider type plus one (RA-001-t1 Bandits, RA-007-t3 Slavers, RA-011-t2 Soldiers, RA-016-t1 Tribesmen, RA-022-t3 Beasts, RA-014-t4 Soldiers); the other 94 after the designer reads the pilot.
+- **Engine:** `v5/src/engine/events/raids.ts` (the raiders by hash of the seed and week; the headline: an event of theirs by hash, its take by point 1586's rule, a news line by hash, a Why line); `events/threats.ts` threatStart and announce; `quest/board.ts` makeThreatQuest fights the raiders. `test/raid-events.test.ts`.
+
+## Result
+
+Pilot drawn: 6 of 6 pictures, 1536x1024 (418-505 KB webp). Not yet read by the designer.
+
+## Verdict
+
+Pending the designer's read of the pilot.
+
+## Next
+
+The designer reads the six pilot pictures and a few texts; then draw the other 94 takes (one at a time beside E-0516's run, or queued into it).

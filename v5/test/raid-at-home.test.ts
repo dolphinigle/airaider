@@ -30,7 +30,7 @@ describe('a raid on the base is fought in the hold (D-1103 points 887-888)', () 
     const s = ready(); threatStart(s, []);
     const q = s.quest.board.find(x => x.threat?.kind === 'raid')!;
     expect(atHome(q)).toBe(true);
-    expect([q.title, q.hook.startsWith('Bandits are coming to raid the fort.')]).toEqual(['Raiders at the gates', true]);
+    expect([/ at the gates$/.test(q.title), / are coming to raid the fort\. /.test(q.hook)]).toEqual([true, true]); // D-1103 point 1594: the raiders' words
     expect(questRoute(s, q)).toBeNull(); // no map pin, no route
     expect(placeText(q)).toMatch(/^The hold \(at home\), /);
     const rooms = built(s);
@@ -39,7 +39,7 @@ describe('a raid on the base is fought in the hold (D-1103 points 887-888)', () 
     expect(chest.room).toBe(last.room);
     expect(roomName(q, last.room)).toBe(last.room); // the building's name
     // the foes stay the raid's own
-    expect(q.foeType).toBe('Bandits');
+    expect(q.foeType).toBe(q.threat!.raiders); // D-1103 point 1594: one of the five raider types
   });
 
   it('point 1513: with hard quests open the bandits\' raid is at most medium; the debt collectors\' card keeps the top difficulty', () => {

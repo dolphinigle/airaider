@@ -1,0 +1,1302 @@
+[
+ {
+  "id": "RA-001",
+  "raiders": "Bandits",
+  "tone": "middle",
+  "ai": "Bandits gather at the fort gate at dusk and shout for the company to open up.",
+  "news": [
+   "A band of outlaws was seen on the road at dusk, heading for the fort gate with torches and drawn blades.",
+   "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month.",
+   "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds.",
+   "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next."
+  ],
+  "texts": [
+   {
+    "t": "Torches on the Road",
+    "l": "A band of outlaws was seen on the road at dusk, heading for the fort gate with torches and drawn blades."
+   },
+   {
+    "t": "The Gate Watch",
+    "l": "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month."
+   },
+   {
+    "t": "Shouts at Dusk",
+    "l": "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds."
+   },
+   {
+    "t": "Counting Sentries",
+    "l": "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-002",
+  "raiders": "Bandits",
+  "tone": "middle",
+  "ai": "Bandit archers send arrows over the walls at night to test the defenders.",
+  "news": [
+   "Arrows came over the wall after midnight and stuck in the yard; the bandits in the trees are testing who is awake.",
+   "Someone in the woods shot a fire arrow into the stable roof last night. The bandits want the company to know they are close.",
+   "The night watch found bandit arrows in the gate planks this morning, each with a rag tied to it saying the fort will burn.",
+   "Bandit archers have been loosing at the wall from the tree line, and the sentries now keep their heads low."
+  ],
+  "texts": [
+   {
+    "t": "Arrows After Midnight",
+    "l": "Arrows came over the wall after midnight and stuck in the yard; the bandits in the trees are testing who is awake."
+   },
+   {
+    "t": "Fire on the Stable",
+    "l": "Someone in the woods shot a fire arrow into the stable roof last night. The bandits want the company to know they are close."
+   },
+   {
+    "t": "Rags on the Gate",
+    "l": "The night watch found bandit arrows in the gate planks this morning, each with a rag tied to it saying the fort will burn."
+   },
+   {
+    "t": "The Tree Line",
+    "l": "Bandit archers have been loosing at the wall from the tree line, and the sentries now keep their heads low."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-003",
+  "raiders": "Bandits",
+  "tone": "hot",
+  "ai": "A bandit chief rides up to the gate and demands a toll from the company.",
+  "news": [
+   "A bandit chief rode up to the gate in broad daylight and demanded half the fort's stores, or he would take them himself.",
+   "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down.",
+   "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up.",
+   "A bandit chief and his guards stood at the gate for an hour, laughing, telling the sentries what they would take."
+  ],
+  "texts": [
+   {
+    "t": "The Chief's Toll",
+    "l": "A bandit chief rode up to the gate in broad daylight and demanded half the fort's stores, or he would take them himself."
+   },
+   {
+    "t": "Half the Stores",
+    "l": "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down."
+   },
+   {
+    "t": "The Messenger",
+    "l": "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up."
+   },
+   {
+    "t": "Laughing at the Gate",
+    "l": "A bandit chief and his guards stood at the gate for an hour, laughing, telling the sentries what they would take."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-004",
+  "raiders": "Bandits",
+  "tone": "middle",
+  "ai": "Bandits drag a battering ram toward the gate in the rain.",
+  "news": [
+   "Bandits cut down a pine in the woods and are dragging it toward the fort, likely to use as a ram on the gate.",
+   "In the rain last night the sentries heard axes in the woods and saw outlaws lashing logs together near the road.",
+   "The scouts found a bandit camp in the gully with a crude ram and ladders, and more outlaws arriving every day.",
+   "Bandits have been shoring up the old road to the gate, and the captain thinks they mean to roll something heavy up it."
+  ],
+  "texts": [
+   {
+    "t": "The Pine Ram",
+    "l": "Bandits cut down a pine in the woods and are dragging it toward the fort, likely to use as a ram on the gate."
+   },
+   {
+    "t": "Axes in the Woods",
+    "l": "In the rain last night the sentries heard axes in the woods and saw outlaws lashing logs together near the road."
+   },
+   {
+    "t": "The Gully Camp",
+    "l": "The scouts found a bandit camp in the gully with a crude ram and ladders, and more outlaws arriving every day."
+   },
+   {
+    "t": "The Old Road",
+    "l": "Bandits have been shoring up the old road to the gate, and the captain thinks they mean to roll something heavy up it."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-005",
+  "raiders": "Bandits",
+  "tone": "slice",
+  "ai": "Bandits sneak along the river to the fort's back wall.",
+  "news": [
+   "Fishermen saw bandits poling rafts down the river at night, toward the stretch where the fort's back wall meets the water.",
+   "Muddy footprints led from the river to the back wall this morning. The bandits are looking for the weakest spot.",
+   "A boy from the village said the outlaws asked him how deep the moat is on the river side, and paid him a copper.",
+   "Bandits have been seen washing and watering their horses at the river ford, closer to the fort every day."
+  ],
+  "texts": [
+   {
+    "t": "Rafts at Night",
+    "l": "Fishermen saw bandits poling rafts down the river at night, toward the stretch where the fort's back wall meets the water."
+   },
+   {
+    "t": "Footprints",
+    "l": "Muddy footprints led from the river to the back wall this morning. The bandits are looking for the weakest spot."
+   },
+   {
+    "t": "The Village Boy",
+    "l": "A boy from the village said the outlaws asked him how deep the moat is on the river side, and paid him a copper."
+   },
+   {
+    "t": "Horses at the Ford",
+    "l": "Bandits have been seen washing and watering their horses at the river ford, closer to the fort every day."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-006",
+  "raiders": "Slavers",
+  "tone": "middle",
+  "ai": "Slavers with nets and hounds come for the fort, hoping to carry off its people.",
+  "news": [
+   "Slavers with cages on their wagons were seen on the north road, and their hounds have been sniffing at the fort's ditch.",
+   "A slaver caravan stopped a mile off. Its master sent word that he would buy the company's people, or take them.",
+   "Slave-takers were seen practising with weighted nets in the meadow, in full view of the walls.",
+   "The hounds of a slaver band bayed under the walls all night, and nobody in the fort slept much."
+  ],
+  "texts": [
+   {
+    "t": "Cages on the Road",
+    "l": "Slavers with cages on their wagons were seen on the north road, and their hounds have been sniffing at the fort's ditch."
+   },
+   {
+    "t": "The Offer",
+    "l": "A slaver caravan stopped a mile off. Its master sent word that he would buy the company's people, or take them."
+   },
+   {
+    "t": "Nets in the Meadow",
+    "l": "Slave-takers were seen practising with weighted nets in the meadow, in full view of the walls."
+   },
+   {
+    "t": "Hounds Under the Wall",
+    "l": "The hounds of a slaver band bayed under the walls all night, and nobody in the fort slept much."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-007",
+  "raiders": "Slavers",
+  "tone": "middle",
+  "ai": "Slavers drive chained warrior thralls ahead of them to the fort gate.",
+  "news": [
+   "Slavers marched a line of chained fighters up to the gate and made them stand there in the sun, as a warning.",
+   "The slave-takers have armed their own thralls with clubs and mean to send them at the walls first.",
+   "A chained fighter in the slavers' line called out to the sentries for help, and was beaten for it.",
+   "Slavers paraded their chained warriors along the ditch, laughing, while the company watched from the walls."
+  ],
+  "texts": [
+   {
+    "t": "In the Sun",
+    "l": "Slavers marched a line of chained fighters up to the gate and made them stand there in the sun, as a warning."
+   },
+   {
+    "t": "Clubs for the Thralls",
+    "l": "The slave-takers have armed their own thralls with clubs and mean to send them at the walls first."
+   },
+   {
+    "t": "A Call for Help",
+    "l": "A chained fighter in the slavers' line called out to the sentries for help, and was beaten for it."
+   },
+   {
+    "t": "The Parade",
+    "l": "Slavers paraded their chained warriors along the ditch, laughing, while the company watched from the walls."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-008",
+  "raiders": "Slavers",
+  "tone": "slice",
+  "ai": "Slavers try to buy the fort's thralls cheap, then threaten to take them.",
+  "news": [
+   "A slaver came to the gate asking to buy the fort's thralls at a low price, and left swearing when he was turned away.",
+   "Slave-takers have been asking the villagers how many people sleep in the fort, and where the cells are.",
+   "A slaver's clerk left a price list at the gate, with a note that the price goes down to nothing if they come in.",
+   "Slavers bought the old barn by the road and are fitting it with chains. Everyone knows what it is for."
+  ],
+  "texts": [
+   {
+    "t": "Turned Away",
+    "l": "A slaver came to the gate asking to buy the fort's thralls at a low price, and left swearing when he was turned away."
+   },
+   {
+    "t": "Questions in the Village",
+    "l": "Slave-takers have been asking the villagers how many people sleep in the fort, and where the cells are."
+   },
+   {
+    "t": "The Price List",
+    "l": "A slaver's clerk left a price list at the gate, with a note that the price goes down to nothing if they come in."
+   },
+   {
+    "t": "The Barn by the Road",
+    "l": "Slavers bought the old barn by the road and are fitting it with chains. Everyone knows what it is for."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-009",
+  "raiders": "Slavers",
+  "tone": "middle",
+  "ai": "Slavers lay snares and nets on the paths around the fort.",
+  "news": [
+   "A sentry stepped into a hidden snare on the path to the well; the slavers have been laying traps around the fort.",
+   "Nets were found strung between the trees on the woodcutters' path. The slave-takers are waiting for stragglers.",
+   "Slavers set a pit with a net over it on the river path, and nearly caught the company's water carrier.",
+   "The slaver band has been watching who leaves the fort alone, and when, and the captain has doubled the patrols."
+  ],
+  "texts": [
+   {
+    "t": "The Snare",
+    "l": "A sentry stepped into a hidden snare on the path to the well; the slavers have been laying traps around the fort."
+   },
+   {
+    "t": "Nets in the Trees",
+    "l": "Nets were found strung between the trees on the woodcutters' path. The slave-takers are waiting for stragglers."
+   },
+   {
+    "t": "The Pit",
+    "l": "Slavers set a pit with a net over it on the river path, and nearly caught the company's water carrier."
+   },
+   {
+    "t": "Watching the Gate",
+    "l": "The slaver band has been watching who leaves the fort alone, and when, and the captain has doubled the patrols."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-010",
+  "raiders": "Slavers",
+  "tone": "hot",
+  "ai": "A slaver warband storms toward the walls with chains and ladders.",
+  "news": [
+   "The slaver band has brought ladders and grappling hooks to the edge of the woods. Their attack will not wait long.",
+   "Slavers lit fires all along the treeline last night and beat on their shields until dawn.",
+   "The slaver captain swore at the gate that every soul in the fort would wear his chains by the next new moon.",
+   "More slave wagons joined the band outside. They have brought far more chains than a small raid would need."
+  ],
+  "texts": [
+   {
+    "t": "Ladders and Hooks",
+    "l": "The slaver band has brought ladders and grappling hooks to the edge of the woods. Their attack will not wait long."
+   },
+   {
+    "t": "Fires and Shields",
+    "l": "Slavers lit fires all along the treeline last night and beat on their shields until dawn."
+   },
+   {
+    "t": "Chains by the New Moon",
+    "l": "The slaver captain swore at the gate that every soul in the fort would wear his chains by the next new moon."
+   },
+   {
+    "t": "More Wagons",
+    "l": "More slave wagons joined the band outside. They have brought far more chains than a small raid would need."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-011",
+  "raiders": "Soldiers",
+  "tone": "middle",
+  "ai": "A drilled company of soldiers without a banner marches on the fort.",
+  "news": [
+   "A company of soldiers with no banner marched out of the hills in step and made camp in sight of the walls.",
+   "Deserters from some lord's army have turned to raiding, and their sergeants are drilling them below the fort.",
+   "A shield line of hard-faced soldiers was seen on the road. Nobody knows who pays them, but they are headed here.",
+   "Soldiers set up a proper camp with ditches and pickets a mile off. These are not bandits; they know their work."
+  ],
+  "texts": [
+   {
+    "t": "No Banner",
+    "l": "A company of soldiers with no banner marched out of the hills in step and made camp in sight of the walls."
+   },
+   {
+    "t": "Drilled Below the Walls",
+    "l": "Deserters from some lord's army have turned to raiding, and their sergeants are drilling them below the fort."
+   },
+   {
+    "t": "The Shield Line",
+    "l": "A shield line of hard-faced soldiers was seen on the road. Nobody knows who pays them, but they are headed here."
+   },
+   {
+    "t": "A Proper Camp",
+    "l": "Soldiers set up a proper camp with ditches and pickets a mile off. These are not bandits; they know their work."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-012",
+  "raiders": "Soldiers",
+  "tone": "slice",
+  "ai": "A soldiers' chaplain comes to the gate to read the terms of surrender.",
+  "news": [
+   "A chaplain from the soldiers' camp came to the gate with a scroll and read out terms for the fort's surrender.",
+   "The soldiers sent a priest under a white flag to offer the company a choice: leave with their arms, or fight.",
+   "A soldier chaplain blessed the troops outside in full view of the walls, then pointed his staff at the fort.",
+   "The soldiers' chaplain asked to speak with the captain, and left saying he would pray for the fort's dead."
+  ],
+  "texts": [
+   {
+    "t": "The Terms",
+    "l": "A chaplain from the soldiers' camp came to the gate with a scroll and read out terms for the fort's surrender."
+   },
+   {
+    "t": "Under a White Flag",
+    "l": "The soldiers sent a priest under a white flag to offer the company a choice: leave with their arms, or fight."
+   },
+   {
+    "t": "The Blessing",
+    "l": "A soldier chaplain blessed the troops outside in full view of the walls, then pointed his staff at the fort."
+   },
+   {
+    "t": "A Prayer for the Dead",
+    "l": "The soldiers' chaplain asked to speak with the captain, and left saying he would pray for the fort's dead."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-013",
+  "raiders": "Soldiers",
+  "tone": "middle",
+  "ai": "Soldier crossbowmen pick off anyone who shows themselves on the walls.",
+  "news": [
+   "Crossbow bolts came over the wall all afternoon. The soldiers outside have good aim and a lot of patience.",
+   "A soldier crossbowman hit the flagpole on the gate tower from the field. The sentries keep their heads down now.",
+   "The soldiers built a wooden screen in the field and their crossbowmen shoot from behind it at anyone on the wall.",
+   "The cook found a crossbow bolt in the soup pot this morning, shot clean over the wall from the soldiers' line."
+  ],
+  "texts": [
+   {
+    "t": "Heads Down",
+    "l": "Crossbow bolts came over the wall all afternoon. The soldiers outside have good aim and a lot of patience."
+   },
+   {
+    "t": "The Flagpole",
+    "l": "A soldier crossbowman hit the flagpole on the gate tower from the field. The sentries keep their heads down now."
+   },
+   {
+    "t": "Behind the Screen",
+    "l": "The soldiers built a wooden screen in the field and their crossbowmen shoot from behind it at anyone on the wall."
+   },
+   {
+    "t": "Bolt in the Soup",
+    "l": "The cook found a crossbow bolt in the soup pot this morning, shot clean over the wall from the soldiers' line."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-014",
+  "raiders": "Soldiers",
+  "tone": "hot",
+  "ai": "Soldiers dig trenches toward the walls to undermine the fort.",
+  "news": [
+   "The soldiers outside have started digging. Their trench creeps a little closer to the walls every night.",
+   "Sappers from the soldiers' camp were seen hauling props and spades toward the corner tower.",
+   "The ground near the east wall shook last night. The soldiers are tunnelling, and the captain is worried.",
+   "The soldiers dig in shifts, day and night, stripped to the waist in the heat, and their trench grows by the hour."
+  ],
+  "texts": [
+   {
+    "t": "The Trench",
+    "l": "The soldiers outside have started digging. Their trench creeps a little closer to the walls every night."
+   },
+   {
+    "t": "Props and Spades",
+    "l": "Sappers from the soldiers' camp were seen hauling props and spades toward the corner tower."
+   },
+   {
+    "t": "The Shaking Ground",
+    "l": "The ground near the east wall shook last night. The soldiers are tunnelling, and the captain is worried."
+   },
+   {
+    "t": "Day and Night",
+    "l": "The soldiers dig in shifts, day and night, stripped to the waist in the heat, and their trench grows by the hour."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-015",
+  "raiders": "Soldiers",
+  "tone": "middle",
+  "ai": "A sergeant of the raiding soldiers challenges the company's best to single combat.",
+  "news": [
+   "A soldier sergeant walked up to the gate alone and challenged the company's best fighter to a duel at dawn.",
+   "The raiding soldiers' champion stands in the field every morning, shield up, calling for someone to face him.",
+   "A soldier woman with two swords challenged any merc in the fort to come out and fight her, then sat down to wait.",
+   "The soldiers outside cheer their champion every morning, and the company is getting tired of hearing it."
+  ],
+  "texts": [
+   {
+    "t": "The Challenge",
+    "l": "A soldier sergeant walked up to the gate alone and challenged the company's best fighter to a duel at dawn."
+   },
+   {
+    "t": "Shield Up",
+    "l": "The raiding soldiers' champion stands in the field every morning, shield up, calling for someone to face him."
+   },
+   {
+    "t": "Two Swords",
+    "l": "A soldier woman with two swords challenged any merc in the fort to come out and fight her, then sat down to wait."
+   },
+   {
+    "t": "The Cheering",
+    "l": "The soldiers outside cheer their champion every morning, and the company is getting tired of hearing it."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-016",
+  "raiders": "Tribesmen",
+  "tone": "hot",
+  "ai": "Tribal warriors with spears and war paint gather on the hills around the fort.",
+  "news": [
+   "Tribal warriors in war paint lined the hilltops at sunrise and beat their spears on their shields.",
+   "A tribe from the far hills has come down to raid. Their drums have been going since last night.",
+   "Tribesmen were seen painting their faces at the stream below the fort, and singing war songs.",
+   "Warriors of a hill tribe circled the fort on foot all day, staying just out of bowshot, looking for a way in."
+  ],
+  "texts": [
+   {
+    "t": "Hilltop Spears",
+    "l": "Tribal warriors in war paint lined the hilltops at sunrise and beat their spears on their shields."
+   },
+   {
+    "t": "The Drums",
+    "l": "A tribe from the far hills has come down to raid. Their drums have been going since last night."
+   },
+   {
+    "t": "War Paint at the Stream",
+    "l": "Tribesmen were seen painting their faces at the stream below the fort, and singing war songs."
+   },
+   {
+    "t": "Circling",
+    "l": "Warriors of a hill tribe circled the fort on foot all day, staying just out of bowshot, looking for a way in."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-017",
+  "raiders": "Tribesmen",
+  "tone": "slice",
+  "ai": "A tribal shaman curses the fort from a stone circle on the hill.",
+  "news": [
+   "A tribal shaman stood in the old stone circle on the hill and cursed the fort until his voice gave out.",
+   "Someone hung bundles of feathers and bones on the fort's gate in the night. The tribesmen's shaman left them.",
+   "The tribe's shaman burned something foul-smelling upwind of the fort, and the smoke drifted over the walls all day.",
+   "An old shaman woman of the hill tribe walked right up to the ditch, spat into it and walked away without a word."
+  ],
+  "texts": [
+   {
+    "t": "The Curse",
+    "l": "A tribal shaman stood in the old stone circle on the hill and cursed the fort until his voice gave out."
+   },
+   {
+    "t": "Bones on the Gate",
+    "l": "Someone hung bundles of feathers and bones on the fort's gate in the night. The tribesmen's shaman left them."
+   },
+   {
+    "t": "Foul Smoke",
+    "l": "The tribe's shaman burned something foul-smelling upwind of the fort, and the smoke drifted over the walls all day."
+   },
+   {
+    "t": "Spat in the Ditch",
+    "l": "An old shaman woman of the hill tribe walked right up to the ditch, spat into it and walked away without a word."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-018",
+  "raiders": "Tribesmen",
+  "tone": "middle",
+  "ai": "Tribesmen with war hounds raid the fort's fields and herds.",
+  "news": [
+   "Tribesmen and their war hounds ran through the fort's fields at dawn, scattering the goats and trampling the rows.",
+   "The hill tribe's war hounds killed two of the fort's sheep in the night and left the rest bleating at the gate.",
+   "Tribal raiders drove off part of the herd and taunted the company from the far side of the river.",
+   "The farmhands came running in from the fields when the tribesmen's hounds came over the hill."
+  ],
+  "texts": [
+   {
+    "t": "Through the Fields",
+    "l": "Tribesmen and their war hounds ran through the fort's fields at dawn, scattering the goats and trampling the rows."
+   },
+   {
+    "t": "Sheep at the Gate",
+    "l": "The hill tribe's war hounds killed two of the fort's sheep in the night and left the rest bleating at the gate."
+   },
+   {
+    "t": "Across the River",
+    "l": "Tribal raiders drove off part of the herd and taunted the company from the far side of the river."
+   },
+   {
+    "t": "Running In",
+    "l": "The farmhands came running in from the fields when the tribesmen's hounds came over the hill."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-019",
+  "raiders": "Tribesmen",
+  "tone": "hot",
+  "ai": "Tribal javelin throwers harass the fort's walls in quick raids.",
+  "news": [
+   "Tribal javelin throwers ran up to the walls, threw, and were gone before the sentries could answer.",
+   "A javelin hit the gate tower's shutter this morning, thrown from farther away than anyone thought a man could throw.",
+   "Tribal raiders slipped up to the walls at dusk and left javelins stuck in the gate, a dare to come out.",
+   "The tribe's best throwers practise in the meadow below, and their javelins land closer to the walls each day."
+  ],
+  "texts": [
+   {
+    "t": "Throw and Run",
+    "l": "Tribal javelin throwers ran up to the walls, threw, and were gone before the sentries could answer."
+   },
+   {
+    "t": "The Shutter",
+    "l": "A javelin hit the gate tower's shutter this morning, thrown from farther away than anyone thought a man could throw."
+   },
+   {
+    "t": "Stuck in the Gate",
+    "l": "Tribal raiders slipped up to the walls at dusk and left javelins stuck in the gate, a dare to come out."
+   },
+   {
+    "t": "Practice in the Meadow",
+    "l": "The tribe's best throwers practise in the meadow below, and their javelins land closer to the walls each day."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-020",
+  "raiders": "Tribesmen",
+  "tone": "middle",
+  "ai": "A tribal war chief comes to the fort to demand tribute in cattle and iron.",
+  "news": [
+   "A tribal war chief came to the gate on foot and demanded cattle and iron as tribute, or his warriors would take both.",
+   "The hill tribe sent an envoy with a painted spear. The captain was told it means war unless tribute is paid.",
+   "A war chief of the tribes sat at the edge of the ditch all morning, waiting for the captain to come out and bargain.",
+   "The tribesmen say the fort sits on their old hunting ground, and they want it back, or paid for."
+  ],
+  "texts": [
+   {
+    "t": "Tribute",
+    "l": "A tribal war chief came to the gate on foot and demanded cattle and iron as tribute, or his warriors would take both."
+   },
+   {
+    "t": "The Painted Spear",
+    "l": "The hill tribe sent an envoy with a painted spear. The captain was told it means war unless tribute is paid."
+   },
+   {
+    "t": "Waiting at the Ditch",
+    "l": "A war chief of the tribes sat at the edge of the ditch all morning, waiting for the captain to come out and bargain."
+   },
+   {
+    "t": "Old Hunting Ground",
+    "l": "The tribesmen say the fort sits on their old hunting ground, and they want it back, or paid for."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-021",
+  "raiders": "Beasts",
+  "tone": "slice",
+  "ai": "A wolf pack circles the fort in the winter nights.",
+  "news": [
+   "A wolf pack has been circling the fort at night. Their howling keeps the whole yard awake.",
+   "Wolf tracks ring the fort in the snow this morning, all of them leading back to the same patch of woods.",
+   "A huge grey wolf, bigger than the rest, was seen sitting on the ridge watching the gate at dusk.",
+   "The wolves took a goat from the pen in the night, and the dogs have not stopped barking since."
+  ],
+  "texts": [
+   {
+    "t": "Howling",
+    "l": "A wolf pack has been circling the fort at night. Their howling keeps the whole yard awake."
+   },
+   {
+    "t": "Tracks in the Snow",
+    "l": "Wolf tracks ring the fort in the snow this morning, all of them leading back to the same patch of woods."
+   },
+   {
+    "t": "The Grey One",
+    "l": "A huge grey wolf, bigger than the rest, was seen sitting on the ridge watching the gate at dusk."
+   },
+   {
+    "t": "The Empty Pen",
+    "l": "The wolves took a goat from the pen in the night, and the dogs have not stopped barking since."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-022",
+  "raiders": "Beasts",
+  "tone": "middle",
+  "ai": "A great bear smashes at the fort's stores in the night.",
+  "news": [
+   "A great bear came over the low wall by the stores last night and broke open three barrels before it was chased off.",
+   "Bear claw marks were found on the storehouse door this morning, higher than a tall man can reach.",
+   "A mother bear and her cubs have been raiding the fort's honey and the berry patch outside the walls.",
+   "The sentries saw a bear the size of a cart walking the treeline at dusk, sniffing toward the fort."
+  ],
+  "texts": [
+   {
+    "t": "The Barrels",
+    "l": "A great bear came over the low wall by the stores last night and broke open three barrels before it was chased off."
+   },
+   {
+    "t": "Claw Marks",
+    "l": "Bear claw marks were found on the storehouse door this morning, higher than a tall man can reach."
+   },
+   {
+    "t": "Honey Thieves",
+    "l": "A mother bear and her cubs have been raiding the fort's honey and the berry patch outside the walls."
+   },
+   {
+    "t": "At the Treeline",
+    "l": "The sentries saw a bear the size of a cart walking the treeline at dusk, sniffing toward the fort."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-023",
+  "raiders": "Beasts",
+  "tone": "slice",
+  "ai": "Wild boars tear up the fort's fields and charge anyone who comes near.",
+  "news": [
+   "A herd of wild boars tore up the vegetable rows outside the walls and charged the farmhand who tried to chase them.",
+   "A great tusked boar has made the fort's field its own, and nobody wants to go out and argue with it.",
+   "The boars rooted under the fence in the night and ate half the turnips before dawn.",
+   "Boars have been seen crossing the ford toward the fort every evening, the big one leading."
+  ],
+  "texts": [
+   {
+    "t": "The Charge",
+    "l": "A herd of wild boars tore up the vegetable rows outside the walls and charged the farmhand who tried to chase them."
+   },
+   {
+    "t": "The Big Tusker",
+    "l": "A great tusked boar has made the fort's field its own, and nobody wants to go out and argue with it."
+   },
+   {
+    "t": "Under the Fence",
+    "l": "The boars rooted under the fence in the night and ate half the turnips before dawn."
+   },
+   {
+    "t": "Crossing the Ford",
+    "l": "Boars have been seen crossing the ford toward the fort every evening, the big one leading."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-024",
+  "raiders": "Beasts",
+  "tone": "middle",
+  "ai": "A pack leader drives hungry beasts against the fort in a hard winter.",
+  "news": [
+   "The winter is hard in the hills, and the beasts are hungry. Wolves and boars have been seen together near the walls.",
+   "A white wolf leads the pack now, and the beasts move like an army under it, closer to the fort every night.",
+   "Something big has the animals of the hills on the move, and they are all coming down toward the fort.",
+   "The hunters came back early: every trail in the woods leads toward the fort, and the beasts are thick on them."
+  ],
+  "texts": [
+   {
+    "t": "Hungry Winter",
+    "l": "The winter is hard in the hills, and the beasts are hungry. Wolves and boars have been seen together near the walls."
+   },
+   {
+    "t": "The White Wolf",
+    "l": "A white wolf leads the pack now, and the beasts move like an army under it, closer to the fort every night."
+   },
+   {
+    "t": "On the Move",
+    "l": "Something big has the animals of the hills on the move, and they are all coming down toward the fort."
+   },
+   {
+    "t": "The Hunters Return",
+    "l": "The hunters came back early: every trail in the woods leads toward the fort, and the beasts are thick on them."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ },
+ {
+  "id": "RA-025",
+  "raiders": "Beasts",
+  "tone": "hot",
+  "ai": "A savage beast-pack attacks the fort at the height of summer.",
+  "news": [
+   "In the summer heat a pack of mad beasts came out of the marsh and threw itself at the fort's gate.",
+   "A boar and a bear were seen fighting in the field below the walls, and the winner turned toward the fort.",
+   "Beasts gone wild in the drought have been attacking anything that moves near the fort's well.",
+   "The heat has driven the animals of the hills mad, and they come at the walls in the middle of the day."
+  ],
+  "texts": [
+   {
+    "t": "At the Gate",
+    "l": "In the summer heat a pack of mad beasts came out of the marsh and threw itself at the fort's gate."
+   },
+   {
+    "t": "The Fight Below",
+    "l": "A boar and a bear were seen fighting in the field below the walls, and the winner turned toward the fort."
+   },
+   {
+    "t": "At the Well",
+    "l": "Beasts gone wild in the drought have been attacking anything that moves near the fort's well."
+   },
+   {
+    "t": "Midday Attack",
+    "l": "The heat has driven the animals of the hills mad, and they come at the walls in the middle of the day."
+   }
+  ],
+  "takes": [
+   {
+    "A": null,
+    "B": null,
+    "only": "m"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "f"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   },
+   {
+    "A": null,
+    "B": null,
+    "only": "mixed"
+   }
+  ]
+ }
+]

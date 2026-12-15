@@ -28,6 +28,7 @@ import { momentPlace, momentRequest } from '../text/ai';
 import { dateShort } from '../calendar';
 import { postEvent } from './post';
 import { ESCAPE, EVENT_BY_ID, POSTS, SOLO } from './data';
+import { RAIDER_WORDS, raidHeadline, raidersFor } from './raids';
 
 const nameOf = (s: GameState, id: string): string => findUnit(s, id)?.name ?? id; // D-1103 point 1373: a thrall's name too
 const first = (name: string): string => name.split(' ')[0]!;
@@ -59,7 +60,7 @@ export function threatLine(s: GameState, q: Quest): string {
  *  raid (the bandits' or a debtor's) attacks the fort and is fought in the hold, so its words name no place on the map. */
 function threatText(s: GameState, q: Quest): { title: string; hook: string } {
   const t = q.threat!, place = questLocation(q).name.replace(/^The /, 'the '), by = `by ${dateShort(s, t.due)}`;
-  if (t.kind === 'raid') return { title: 'Raiders at the gates', hook: `Bandits are coming to raid the fort. Fight them off in the hold ${by}.` };
+  if (t.kind === 'raid') { const w = RAIDER_WORDS[t.raiders ?? 'Bandits'] ?? RAIDER_WORDS.Bandits!; return { title: `${w.title} at the gates`, hook: `${w.who} are coming to raid the fort. Fight them off in the hold ${by}.` }; } // D-1103 point 1594
   if (t.kind === 'debt') { const f = FACTION[t.faction!]!; return { title: `${POSTS.debt.title} of ${f.name} at the gates`, hook: `${f.name} has sent soldiers to the fort to collect what the company owes. Fight them off in the hold ${by}.` }; }
   return { title: `${EVENT_BY_ID[ESCAPE]!.title}: ${t.name}`, hook: `${t.name} broke out and is hiding at ${place}. Catch them ${by}, or they are gone for good.` };
 }
@@ -80,7 +81,7 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
   // the held read is rungsReached's (base/ladder.ts: the company's capacity with everyone home)
   const prestige = Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0), raids = prestige >= T.raidFromHeld || FACTIONS.some(f => favour(s, f.id) < 0);
   if (raids && st.raidNext == null) st.raidNext = w;
-  if (raids && st.raidNext != null && w >= st.raidNext) { specs.push({ kind: 'raid', due: due(T.raidWeeks) }); st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!); }
+  if (raids && st.raidNext != null && w >= st.raidNext) { specs.push({ kind: 'raid', due: due(T.raidWeeks), raiders: raidersFor(s) }); st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!); }
   for (const f of factionsInDebt(s)) {
     if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(s.rng, T.debtChance)) specs.push({ kind: 'debt', due: due(T.raidWeeks), faction: f.id });
   }
@@ -105,8 +106,13 @@ function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
     return;
   }
   const f = t.faction ? FACTION[t.faction] : undefined, P_ = t.kind === 'raid' ? POSTS.raid : POSTS.debt;
-  const line = t.kind === 'raid' ? `Bandits are coming to raid the fort, to be fought in the hold. Their attack is on the board ("${q.title}"), ${stakes}.`
-    : `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
+  if (t.kind === 'raid') {
+    // D-1103 point 1594: the raid's headline is one of its raiders' raid events: its title, a news line, its picture, what drew it
+    const h = raidHeadline(s, t.raiders ?? 'Bandits'), line = `${h.news} Their attack is on the board ("${q.title}"), ${stakes}.`;
+    postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: h.title, line, good: false, start: true, deals: [q.id], pic: h.pic, ...(h.why ? { why: h.why } : {}) }, ev);
+    return;
+  }
+  const line = `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
   postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id } : {}) }, ev);
 }
 
