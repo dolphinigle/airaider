@@ -1,0 +1,142 @@
+{
+  "libraries": [
+    {
+      "name": "H/MIX Gallery",
+      "url": "https://www.hmix.net/music-library-en.html",
+      "terms": "https://www.hmix.net/terms.html",
+      "role": "First choice for a coherent fantasy base palette",
+      "condition": "Free for personal/doujin game releases, including paid releases. Other commercial uses have paid tiers; the Standard project pack is listed at ¥7,480 for one project/all tracks."
+    },
+    {
+      "name": "MusMus",
+      "url": "https://musmus.main.jp/music_game.html",
+      "terms": "https://musmus.main.jp/info.html",
+      "role": "First choice for selected folk and working-village pieces",
+      "condition": "Free commercial BGM with MusMus credit. Cutting, looping and level adjustment are permitted; keep the music within a game rather than redistribute it as music."
+    },
+    {
+      "name": "YouFulca",
+      "url": "https://youfulca.com/music_assets/?scene=life-place",
+      "terms": "https://youfulca.com/kiyaku_jp/",
+      "role": "Second source for town character, regional quests and battle",
+      "condition": "Commercial game use and production edits are allowed. Select original unrestricted tracks; RPG Maker-only materials and Touhou arrangements have separate limits."
+    },
+    {
+      "name": "OpenTracks, formerly DOVA-SYNDROME",
+      "url": "https://opentracks.com/",
+      "terms": "https://opentracks.com/help/articles/game_trpg/",
+      "role": "Targeted gap filling by composer",
+      "condition": "Commercial game BGM is allowed under the site and creator terms. Protect embedded music from reuse; the game-use guide specifies conditions when extraction protection is impractical. Some account/download features now require registration."
+    },
+    {
+      "name": "Hagali",
+      "url": "https://hagall.info/musica/",
+      "terms": "https://hagall.info/musica/",
+      "role": "Optional fantasy color for specific quest settings",
+      "condition": "Only the free BGM materials page is eligible, with Hagali credit. Albums are separate. The current terms prohibit music modification, file redistribution, direct download links and input into AI systems; hold implementation until the intended handling fits those terms."
+    }
+  ],
+  "samples": [
+    {
+      "library": "H/MIX",
+      "title": "Shepherd’s Evening",
+      "original": "羊飼いの夕餉",
+      "url": "https://www.hmix.net/music/n122-en.html",
+      "duration": "2:23",
+      "role": "Autumn base / evening",
+      "reason": "The publisher describes warm pastoral Celtic/medieval village music. My first base audition.",
+      "judge": "Does the melody give the rooms life while staying comfortable under work sounds?"
+    },
+    {
+      "library": "MusMus",
+      "title": "Harvest!!",
+      "url": "https://www.youtube.com/watch?v=fAuOfhlpyhg",
+      "notes": "https://musmus.main.jp/music_game_04.html",
+      "duration": "1:15",
+      "role": "Livelier base / festival",
+      "reason": "Fiddle, accordion, flute and guitar; a compact Irish/Celtic arrangement. Closest instrument match to the reference.",
+      "judge": "Is its energy right for everyday work, or should it be reserved for lively moments? It is a short loop."
+    },
+    {
+      "library": "H/MIX",
+      "title": "Days",
+      "url": "https://www.hmix.net/music/n114-en.html",
+      "duration": "3:45",
+      "role": "Spring base / daily life",
+      "reason": "The publisher places its gentle melody in morning, village and town scenes.",
+      "judge": "Does it retain enough movement for a working hold?"
+    },
+    {
+      "library": "MusMus",
+      "title": "Seven Farmers",
+      "original": "７人の農夫",
+      "url": "https://www.youtube.com/watch?v=ZwHzjZdQJcs",
+      "notes": "https://musmus.main.jp/music_img1_07.html",
+      "duration": "2:24",
+      "role": "Autumn base / farmstead",
+      "reason": "A village ensemble of guitar, violin, accordion, trumpet and tuba with piano.",
+      "judge": "Does the ensemble feel like people at work and rest? Check that the piano sits comfortably in it."
+    },
+    {
+      "library": "H/MIX",
+      "title": "Hello from the Frontier",
+      "original": "辺境でこんにちは",
+      "url": "https://www.hmix.net/music/n146-en.html",
+      "duration": "1:33",
+      "role": "Summer base / light daily life",
+      "reason": "A Celtic frontier-village cue, described by its composer as gentle and comic.",
+      "judge": "Useful warmth, or too cute for Airaider?"
+    },
+    {
+      "library": "YouFulca",
+      "title": "The Magic Shop on Main Street",
+      "original": "目抜き通りの魔法屋さん",
+      "url": "https://youfulca.com/2022/08/13/life_magic-shop/",
+      "duration": "See player",
+      "role": "Town / market / lighter base candidate",
+      "reason": "The composer explicitly suggests town and shopping scenes.",
+      "judge": "Does its comic character belong in the hold, or only in a town quest?"
+    },
+    {
+      "library": "YouFulca",
+      "title": "In a Kingdom Far to the East",
+      "original": "遥か東の王国で",
+      "url": "https://youfulca.com/2022/08/13/town_far-east-kingdom/",
+      "duration": "See player",
+      "role": "Eastern settlement quest",
+      "reason": "An oriental fantasy kingdom theme; a regional alternative to using one generic base style everywhere.",
+      "judge": "Use as a site identity if the setting feels right."
+    },
+    {
+      "library": "OpenTracks",
+      "title": "Toyokaido",
+      "original": "東洋街道",
+      "artist": "Keisuke Ito",
+      "url": "https://opentracks.com/en/bgm/detail/14721",
+      "duration": "1:54",
+      "role": "Settlement / travel candidate",
+      "reason": "Celtic and Tsugaru shamisen colors, guitar and flute in a compound-meter arrangement.",
+      "judge": "Does the folk blend fit our settlements and walking scenes?"
+    },
+    {
+      "library": "OpenTracks",
+      "title": "Chicken Parade",
+      "artist": "MFP / Marron Fields Production",
+      "url": "https://opentracks.com/en/bgm/detail/6041",
+      "duration": "1:53",
+      "role": "Lively daily life candidate",
+      "reason": "Cheerful country music with Celtic elements. Listen to track 1, which retains its banjo and flute melodies.",
+      "judge": "Is it too slapstick or too fast for the regular base? Keep the lead-bearing original."
+    },
+    {
+      "library": "Hagali",
+      "title": "Soldiers’ Town",
+      "original": "兵士の町",
+      "url": "https://hagall.info/musica/",
+      "duration": "See source",
+      "role": "Optional town/quest audition",
+      "reason": "On the official materials page, open Archive and choose 兵士の町. The album catalog is not the free materials catalog.",
+      "judge": "Hear as an optional source, not as a bulk replacement commitment. Licensing handling needs a separate fit check."
+    }
+  ]
+}
