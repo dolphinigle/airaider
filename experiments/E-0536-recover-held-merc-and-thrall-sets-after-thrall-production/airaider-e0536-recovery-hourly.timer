@@ -1,0 +1,10 @@
+[Unit]
+Description=Check E-0536 recovery progress hourly
+
+[Timer]
+OnActiveSec=12s
+OnUnitInactiveSec=1h
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target

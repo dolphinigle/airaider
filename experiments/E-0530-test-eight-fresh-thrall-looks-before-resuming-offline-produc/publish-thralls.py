@@ -3,6 +3,7 @@
 
 import argparse
 import fcntl
+from functools import partial
 from hashlib import sha256
 from importlib import util
 import json
@@ -148,6 +149,8 @@ def load(path, name):
 def install(work, runtime, plan, pending):
     os.environ['PATH'] = plan['service_environment']['PATH']
     checkpoint = load(CHECKPOINT, 'e0530_checkpoint')
+    # Cold repository scans on the shared drive can exceed five minutes.
+    checkpoint.run = partial(checkpoint.run, timeout=1200)
     publisher = load(INSTALLER, 'e0530_install_thralls')
     # The installer takes E-0450's same watch.lock as the runner's media writer.
     return publisher.publish(work, sorted(pending), checkpoint, runtime=runtime)

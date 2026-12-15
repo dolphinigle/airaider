@@ -22,4 +22,29 @@ Keep all deliveries and request history in a separate work tree under raw/recove
 
 ## Result
 
-Waiting for the first pass and its final installation. No recovery draws during preparation.
+As of Dec 16, the two recovery timers are enabled and the real gate stayed closed while the first pass ran. Zero recovery draws or reviews during setup. The inventory reconciled 662 holds to the 1,620 merc results and 958 published IDs. Eleven provider holds and six ambiguous requests remain protected. All 17 Intimidation additions and four pilot cases selected only a sheet replacement in the offline routing check. Replaying a verifiable delivery can still avoid the new draw. The four Intimidation cases with a completed response but no final review were one malformed answer and three anchor failures.
+
+Twenty-seven offline tests passed across controller (8), worker (11), saved review evidence (3) and publisher (5). Both the previously verified Catkin man Intimidation-7 and thrall Mining-3 deliveries passed the publication check for all 21 files each. A live recovery and its first game publication still await the thrall handoff.
+
+## Running the handoff
+
+Two user timers are enabled on the art PC. The gate checks every three minutes. It requires the exact 1,439 terminal thrall results, matching archive and game-install receipts, and a drained first-pass service. The recovery controller then checks the same evidence under the shared cohort lock, freezes the inventory and runtime and uses four disjoint slots. It starts the Intimidation group first. It uses the first pass's subscription environment. An official quota wait, low disk or an access problem pauses the queue. A deliberate stop is durable. The hourly timer tracks completed and published sets independently.
+
+From this directory, inspect the handoff without starting any worker.
+
+```sh
+python3 -B controller.py status
+systemctl --user list-timers 'airaider-e0536*' --no-pager
+systemctl --user show airaider-e0536-recovery.service -p ActiveState -p MainPID -p NRestarts
+journalctl --user -u airaider-e0536-recovery.service -n 8 --no-pager
+```
+
+The gate timer and hourly check live in the five `airaider-e0536-*` files in this directory. Install the definitions under `~/.config/systemd/user/`, reload the user manager, then enable only the two timers. Leave a running service intact. The existing E-0530 checks have a local `receipt-scan.conf` drop-in extending TimeoutStartSec to 15 minutes after disk contention outlasted the 40-second limit. Both checks subsequently completed. For a fresh installation on the same hard drive, keep that timeout for the E-0530 monitor template too.
+
+Recovery writes only to `raw/recovery-v1` and the approved publication destinations. The frozen roster is in capture.json and its digest is in capture-seal.json. Read work/installation.json for verified IDs and the two Git revisions. The publisher verifies file hashes and pushes the game media before the registry. Existing game files, the excluded pilot archive and original review records stay intact. Check finished.json and the cumulative installation receipt together at completion. Report any remaining holds. Follow the [archive handoff](../../tools/art-archive/README.md) for a completed cohort and use a separate plan for each run.
+
+## Offline checks
+
+Run `python3 -B` with each of check-controller.py, check-worker.py, check-review-evidence.py and check-publish.py. The tests use isolated fixtures or original read-only evidence on the art PC. Use `python3 -B inventory.py` to reconcile the original holds. A full inventory scan can take minutes on this disk.
+
+The offline checks cover handoff and quota waits, disjoint worker slots, crash recovery, preserving original art, replay without a provider, binding a completed response even when the answer was malformed, identical-sheet rejection, and cumulative game publication. A response that failed parsing or anchor validation is evidence that a call happened. It cannot approve a delivery. A fresh sheet may get its own first read. An ambiguous request or provider refusal stays isolated.

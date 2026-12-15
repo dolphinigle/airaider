@@ -1,0 +1,7 @@
+[Unit]
+Description=Wait for the verified E-0530 thrall handoff
+
+[Service]
+Type=oneshot
+TimeoutStartSec=15min
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0536-recover-held-merc-and-thrall-sets-after-thrall-production/controller.py gate

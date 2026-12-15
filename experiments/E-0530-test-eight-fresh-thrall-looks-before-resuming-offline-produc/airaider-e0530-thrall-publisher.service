@@ -5,7 +5,7 @@ ConditionPathExists=%h/.config/airaider/e0530-thrall-monitor.json
 [Service]
 Type=oneshot
 WorkingDirectory=%h/airaider/2
-TimeoutStartSec=15min
+TimeoutStartSec=45min
 TimeoutStopSec=20s
 Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 UnsetEnvironment=OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID PYTHONPATH PYTHONHOME

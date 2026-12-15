@@ -1,0 +1,10 @@
+[Unit]
+Description=Check for the verified E-0530 thrall handoff
+
+[Timer]
+OnActiveSec=10s
+OnUnitInactiveSec=3min
+AccuracySec=10s
+
+[Install]
+WantedBy=timers.target
