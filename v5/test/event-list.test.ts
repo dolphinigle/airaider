@@ -85,6 +85,8 @@ describe('the event list: conditions', () => {
   });
   it('fills the faction slots from a running war and binds the merc of the other side\'s people (FA-013)', () => {
     const s = handBuilt();
+    expect(fits(s, LIST_BY_ID['FA-013']!)).toBeNull(); // D-1103 point 1579: a faction event waits for the Embassy
+    s.base.buildings.Embassy = makeBuilding('Embassy');
     expect(fits(s, LIST_BY_ID['FA-013']!)).toEqual({ faction: 'jarldom', other: 'kingdom', A: s.roster.mercs[1]!.id });
   });
   it('picks among the fits by hash: the same week gives the same cast, and the pick moves with the week', () => {

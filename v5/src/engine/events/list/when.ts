@@ -24,7 +24,7 @@ import { archetypeName, attackOf, dispositionOf, hasTrait, starCap, trainedLevel
 import { familyOf, isCouple, kinTie, pairOf } from '../../relations';
 import { raceOf } from '../../relations/kin';
 import { moodletPoints } from '../../relations/moodlets';
-import { FACTIONS, FACTION, FACTION_OF_RACE, favour, originOf, relationsOf, shapeName } from '../../factions';
+import { FACTIONS, FACTION, FACTION_OF_RACE, factionsOpen, favour, originOf, relationsOf, shapeName } from '../../factions';
 import { worldLevel, worldSquad } from '../../quest/board';
 import { conditions } from '../read';
 import type { SkillName } from '../../data/content';
@@ -459,6 +459,7 @@ export function fitWhy(s: GameState, e: ListEvent, c: ListCtx = new ListCtx(s)):
   const unsupported = unsupportedOf(e);
   if (unsupported.length) return { binding: null, unsupported };
   if (!landsOn(s, e)) return { binding: null, unsupported };
+  if (factionEvent(e) && !factionsOpen(s)) return { binding: null, unsupported }; // D-1103 point 1579
   const used = slotsUsed(e), fs = FACTIONS.map(f => f.id), key = `${s.seed}:${s.week}:${e.id}`;
   const slotSets: Slots[] = [];
   for (const f of used.faction ? fs : [undefined]) for (const o of used.other ? fs.filter(x => x !== f) : [undefined]) slotSets.push({ ...(f ? { faction: f } : {}), ...(o ? { other: o } : {}) });
@@ -466,6 +467,20 @@ export function fitWhy(s: GameState, e: ListEvent, c: ListCtx = new ListCtx(s)):
   const ok = slotSets.filter(sl => casts(c, e, sl, true).length > 0), sl = pickBy(`${key}:slots`, ok);
   if (!sl) return { binding: null, unsupported };
   return { binding: pickBy(key, casts(c, e, sl, false)) ?? null, unsupported };
+}
+
+/** D-1103 point 1579 (the designer: "i think you need to gate faction events behind embassy built"): an event about the factions (the
+ *  Factions family; a faction's favour or the factions' relations read; a unit's people's faction at war; a faction slot; a favour change
+ *  given) fits only once the Embassy stands. */
+const FACTION_EVENT = new Map<string, boolean>();
+export function factionEvent(e: ListEvent): boolean {
+  let x = FACTION_EVENT.get(e.id);
+  if (x == null) {
+    const j = JSON.stringify(e.when);
+    x = e.fam === 'Factions' || e.when.some(c => c.k === 'favour' || c.k === 'factions') || /"factionAt"|"peopleOf":"warFoe"/.test(j) || /\{faction\}|\{other\}/.test(JSON.stringify([e.when, e.give])) || e.give.some(g => g.row === 24);
+    FACTION_EVENT.set(e.id, x);
+  }
+  return x;
 }
 
 /**
