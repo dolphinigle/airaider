@@ -10,7 +10,7 @@ import { buildingModParts, activeNodes } from '../src/engine/base/rules';
 import { goodValue } from '../src/engine/base/tree';
 import { tileYield } from '../src/engine/base/tiles';
 import { GOODS, RACES } from '../src/engine/data';
-import { lootTable, factionOnlyRows } from '../src/engine/loot';
+import { lootTable, lootTicketOdds, factionOnlyRows } from '../src/engine/loot';
 import { goodFamily, stallGoods } from '../src/engine/base';
 import {
   EMBASSY, FACTION, FACTIONS, T5_NODE, addFavour, decayAt, deliverReward, giftRate, factionGoldChance, factionLoot, factionLootRows, factionWeek, favour, favourKey,
@@ -152,32 +152,47 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     expect(v.step).toBe(40);
     expect(v.need).toBeGreaterThanOrEqual(72 * 0.9); // D-1132: 8 weeks of the row's Merc WP at Lv 11, 9 (D-1128 had 60)
     expect(v.need).toBeLessThanOrEqual(72 * 1.1);
-    // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then the step's own star, 2½★ in 10½ weeks (D-1103 points
-    // 972/977: the re-derived goods' values moved the seed's draws, so the one-in-4 better half star (3★ in 16½ weeks) is not rolled here)
-    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 10.5, fill: 4, kind: 'unit', star: 2.5 });
+    // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then a unit in 12 weeks, its star rolled as an easy
+    // quest's unit ticket at Lv 6 (D-1103 point 1572; was the step's fixed 2½★ in 10½ weeks)
+    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 12, fill: 4, kind: 'unit', star: 3 });
   });
 });
 
 describe('the free lane (points 383, 399, 428-430)', () => {
-  it('counts weeks: the race blueprint first (90% while not owned), then a unit of the race at the step\'s star, half a star above one time in 4 (slower)', () => {
+  it('counts weeks: the race blueprint first (90% while not owned), then a unit of the race every 12 weeks, its star rolled (D-1103 point 1572)', () => {
     const s = withEmbassy(5), lines: string[] = [];
     begun(s, 'woods');
     s.stock[favourKey('woods')] = 20;
     for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', holdAdd(20)).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([
       'week 12: Elven Woods sends the Elf search blueprint: the Inn\'s and the Captive Market\'s Kin notices can now tick Elf.',
-      'week 29: Elven Woods sends a 3★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1237: the RNG stream moved; the one-in-4 better half star (3★ in 16½ weeks after the blueprint; was 2½★ at weeks 23 and 33)
-      'week 39: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // 10 weeks on: the ½ week left over carried
+      'week 24: Elven Woods sends a 2★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1103 point 1572: 12 weeks after the blueprint, rolled as an easy quest's ticket at Lv 6 (was the fixed 2½★, or 3★ in 16½ weeks)
+      'week 36: Elven Woods sends a 2★ elf recruit Unknown (favour 20): it waits on Unknowns.',
     ]);
     const t = s.roster.tickets.at(-1)!;
-    expect(t.star).toBe(2.5); // the usual star at 20
+    expect(t.star).toBe(2); // easy's floor, its likeliest star
     expect(t.from).toBe('faction');
     expect(t.leans.some(l => l.kind === 'race' && l.name === 'elf' && l.strength === 'guaranteed')).toBe(true);
     expect(s.factions!.blueprints).toEqual([raceBlueprint('elf')]);
   });
-  it('a usual unit takes 10½ weeks, the better 16½ (Claude\'s split of the 12-week average)', () => {
-    expect(P.factions.freeWeeks).toEqual({ usual: 10.5, better: 16.5, blueprint: 12 });
-    expect(P.factions.free.map(f => f.star)).toEqual([2.5, 3, 3.5, 4]);
+  it('a unit takes 12 weeks (the old 10½ / 16½ mix\'s mean); its star is loot\'s unit-ticket roll at the row\'s difficulty and level (D-1103 point 1572)', () => {
+    expect(P.factions.freeWeeks).toEqual({ unit: 12, blueprint: 12 });
+    expect(P.factions.free.map(f => [f.step, f.difficulty, f.level])).toEqual([[20, 'easy', 6], [80, 'medium', 11], [320, 'hard', 16], [1000, 'nightmare', 21]]);
+    // the stars the lane sends follow lootTicketOdds: n units at each row, the mean within 0.05 of the odds' mean, every star in the odds
+    for (const row of P.factions.free) {
+      const s = withEmbassy(7), odds = lootTicketOdds(row.difficulty, row.level, P.factions.freeCap), mean = odds.reduce((a, [x, p]) => a + x * p, 0), got: number[] = [];
+      for (let i = 0; i < 2000; i++) {
+        const ev: Parameters<typeof deliverReward>[3] = [];
+        deliverReward(s, FACTION.woods!, { step: row.step, need: 12, fill: 12, kind: 'unit' } as LaneReward, ev);
+        got.push(s.roster.tickets.pop()!.star);
+      }
+      expect(got.every(x => odds.some(([st]) => st === x) && x <= 4.5)).toBe(true); // points 428-430: never a 5★
+      expect(Math.abs(got.reduce((a, x) => a + x, 0) / got.length - mean)).toBeLessThan(0.05);
+    }
+    // the Lv 21 nightmare row: 4★ or better most of the time, never 5★ (the designer's "5★ stays very rare", points 428-430)
+    const top = lootTicketOdds('nightmare', 21, P.factions.freeCap), at = (x: number) => top.filter(([st]) => st >= x).reduce((a, [, p]) => a + p, 0);
+    expect(at(4)).toBeGreaterThan(0.9);
+    expect(at(5)).toBe(0);
   });
 });
 

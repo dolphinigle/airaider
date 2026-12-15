@@ -17,7 +17,7 @@ import { RELIQUARY, goodValue } from '../base/tree';
 import { pensOpen } from '../roster/captives';
 import { promiseLean } from '../roster/tickets';
 import { valueStar } from '../roster/value';
-import { drawTicketStar, newTicket, prepareUnit } from '../roster';
+import { bestOfOdds, drawTicketStar, newTicket, prepareUnit } from '../roster';
 import { ticketLine } from '../text';
 import { giveItem, itemName, withSkill } from '../inventory';
 import { RARITY, boxIr, itemStars, itemValue, levelTier, lootTable, revealStars, tierOdds, type LootOption, type LootRow } from './table';
@@ -151,9 +151,18 @@ function make(s: GameState, row: LootRow, o: LootOption, tier: number, left: num
 /** D-1103 point 1504: a unit ticket's star from a pull: the Inn's best of n rolls (n = the difficulty's workers x a Lv-`level` merc's WP / a
  *  Lv 1 merc's), plus its half-star step, within the floor and the difficulty's cap. */
 export function lootTicketStar(s: GameState, difficulty: string, level: number): number {
+  const { d, n } = ticketRolls(difficulty, level);
+  return Math.min(d.cap, Math.max(P.loot.unitTicket.floor, drawTicketStar(s, 'recruit', n) + d.up));
+}
+/** lootTicketStar's odds, [star, chance] from the lowest star, any star above `cap` counted at it (D-1103 point 1572: the Embassy's free lane shows them). */
+export function lootTicketOdds(difficulty: string, level: number, cap = 5): [number, number][] {
+  const { d, n } = ticketRolls(difficulty, level), out = new Map<number, number>();
+  for (const [st, p] of bestOfOdds(n)) { const x = Math.min(cap, d.cap, Math.max(P.loot.unitTicket.floor, st + d.up)); out.set(x, (out.get(x) ?? 0) + p); }
+  return [...out].sort((a, b) => a[0] - b[0]);
+}
+function ticketRolls(difficulty: string, level: number): { d: { workers: number; cap: number; up: number }; n: number } {
   const u = P.loot.unitTicket, d = u.rolls[difficulty] ?? u.rolls.easy!, W = P.roster.mercWp;
-  const n = (d.workers * (W[Math.max(1, Math.min(W.length - 1, Math.round(level)))] ?? 1)) / (W[1] ?? 1);
-  return Math.min(d.cap, Math.max(u.floor, drawTicketStar(s, 'recruit', n) + d.up));
+  return { d, n: (d.workers * (W[Math.max(1, Math.min(W.length - 1, Math.round(level)))] ?? 1)) / (W[1] ?? 1) };
 }
 /** D-1103 point 1504 (Claude's): a box with no source difficulty (the Prestige ladder's) rolls its unit tickets as the difficulty its star reads as. */
 export const boxDifficulty = (star: number): string => (star >= 5 ? 'nightmare' : star >= 4 ? 'hard' : star >= 3 ? 'medium' : 'easy');
