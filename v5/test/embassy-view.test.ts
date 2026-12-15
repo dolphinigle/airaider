@@ -67,7 +67,7 @@ describe('embassyView (the Embassy page)', () => {
     expect(r.steps.map(x => Math.round(x.gift))).toEqual([0, 0, 9, 12, 18, 24, 39, 46]); // the decay's worth less the unit share (D-1103 points 1348-1355: 160's decay 38, was 19 / 25)
     expect(said(1)).toMatch(/^2½–4★ (recruit|captive) · Blueprint: Elf search$/); // D-1103 points 1572, 1574: the rolled band (the best of 18 rolls)
     expect(r.steps[1]!.gives[0]!.tip).toMatch(/every 12 weeks/);
-    expect(said(7)).toMatch(/3½–4½★ (recruit|captive) · Blueprint: Library T5/);
+    expect(said(7)).toMatch(/4–4½★ (recruit|captive) · Blueprint: Library T5/);
     expect(r.steps.map(x => x.gives.map(g => `${g.text} ${g.tip}`).join(' ')).join(' ')).not.toMatch(/WP|lane|share/);
     s.factions!.blueprints.push(raceBlueprint('elf'));
     expect(row(s, 'woods').steps[1]!.gives.map(g => g.text).join(' ')).not.toMatch(/search/);

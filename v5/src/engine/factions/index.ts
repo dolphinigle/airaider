@@ -123,7 +123,7 @@ function startValue(s: GameState, step: number): LaneReward {
   return { step, need: row.wp * P.factions.valueWeeks * (1 + (float(s.rng) * 2 - 1) * P.loot.variance), fill: 0, kind: 'pull' };
 }
 /** A free reward, rolled at its start and hidden: the race search blueprint (90% while not owned), at the top step the T5 blueprint
- *  (90% while not owned), else a unit, its star rolled by the row (D-1103 points 1572, 1574). */
+ *  (90% while not owned), else a unit, its star the Inn's best of the row's rolls (D-1103 points 1572, 1574, 1576). */
 function startFree(s: GameState, f: FactionDef, step: number): LaneReward {
   const r = s.rng, F = P.factions, top = F.free.at(-1)!.step;
   if (!hasBlueprint(s, raceBlueprint(f.race)) && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 'race' };
@@ -374,14 +374,13 @@ export interface EmbassyRow {
 export interface EmbassyView { rows: EmbassyRow[]; gain: number; envoys: number; rules: string[]; dangers: string[] }
 
 const half = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
-/** D-1103 points 1572, 1574: a free unit's star, the Inn's best of the row's `rolls` one-roll draws plus its `up`, floor 2★, never above
- *  P.factions.freeCap (4½★). */
-const freeStar = (s: GameState, row: { rolls: number; up: number }): number => rollBestStar(s, row.rolls, row.up, P.factions.freeCap);
+/** D-1103 points 1572, 1574, 1576: a free unit's star, the Inn's best of the row's `rolls` one-roll draws, floor 2★. */
+const freeStar = (s: GameState, row: { rolls: number }): number => rollBestStar(s, row.rolls, 0, 5);
 /** D-1103 point 1572: a free-lane row's unit stars: the band of stars at 10% or more ("3–4★") and every star's chance in words. */
-function freeBand(row: { rolls: number; up: number }): { text: string; odds: string } {
-  const o = bestStarOdds(row.rolls, row.up, P.factions.freeCap), likely = o.filter(x => x[1] >= 0.1).map(x => x[0]);
+function freeBand(row: { rolls: number }): { text: string; odds: string } {
+  const o = bestStarOdds(row.rolls, 0, 5), likely = o.filter(x => x[1] >= 0.1).map(x => x[0]);
   const lo = Math.min(...likely), hi = Math.max(...likely), st = (x: number): string => `${Math.floor(x)}${x % 1 ? '½' : ''}`;
-  const pct = (p: number): string => (p < 0.01 ? '<1%' : `${Math.round(p * 100)}%`);
+  const pct = (p: number): string => { if (p >= 0.05) return `${Math.round(p * 100)}%`; const n = 1 / p, k = 10 ** Math.max(0, Math.floor(Math.log10(n)) - 1); return `1 in ${(Math.round(n / k) * k).toLocaleString('en-US')}`; }; // rare stars as "1 in 250" (no decimals on the Embassy)
   return { text: lo === hi ? `${st(lo)}★` : `${st(lo)}–${st(hi)}★`, odds: o.filter(x => x[1] >= 0.0005).map(([x, p]) => `${st(x)}★ ${pct(p)}`).join(', ') };
 }
 /** Favour as the page shows it: whole, rounded down (44.5 shows 44, so "needs +36" still adds up to 80; −12.3 shows −13). */

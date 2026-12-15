@@ -41,6 +41,9 @@ detailed").
 - **pose** for each figure: a body action, varied (crouching, mid-swing, slumped on a bench, pointing, hauling, arms crossed, turning away).
 - **place**: the spot in the scene this take shows; each of the four takes a different spot (the yard by the well, the kitchen doorway,
   the wall walk, the river bank...), all fitting the concept.
+  **Vary the locations** (the designer, 2026-12-15, on the full run: "seems like there is lack of variety in locations"): reach across the
+  event's whole setting (rooms, yard, walls, road, river, town, fields, camp; by season and biome) so the four takes and a family's events
+  do not keep to the same few rooms. For the next redraw; no redraw now.
 - **What reads well** (point 1512, the designer: "the onion cutting part is bad, but them talking in close up is good"): the main action
   is people, their faces and body language: two people talking, arguing, laughing, comforting, close up; a reaction; a gesture. A fiddly
   task with the hands (chopping, sewing, writing, tying, working a tool) is never the focus; it may sit in the background. Keep it clean:
