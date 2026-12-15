@@ -19,6 +19,7 @@ Sources: D-0467 (facts are data, icons first), D-0491 (no "Tier N", roleplaying 
 8. **The engine owns numbers.** Components display. They never compute a rule. Data comes from state, a choice's `preview`, or an engine read helper. If a number is missing, add a read helper to the engine; never write the formula in the GUI.
 9. **Parity.** Every GUI action sends a listed choice, so the CLI can do it too. The CLI prints the same facts as text. `Rest` stays the last fallback on every screen, so nothing the engine lists becomes unreachable.
 10. **Phone works.** At 420px nothing scrolls sideways, and every action is reachable.
+11. **Built for the endgame company (v6, [D-1271](../decisions/D-1271-v6-screens-are-designed-for-the-endgame-company-up-to-50-mer.md)).** Every screen that shows units is designed and mocked at 50 units, mercs and thralls together, as well as at the opening's few: group, filter and summarise rather than lengthen a list.
 
 ## 2. Tokens (`v5/src/web/tokens.css`)
 

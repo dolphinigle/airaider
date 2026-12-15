@@ -1124,4 +1124,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1268](D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) | v6 has no perceptible lag: a responsiveness budget and the engine rules that keep it | accepted | designer | 2026-12-14 |
 | [D-1269](D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) | Archive completed offline unit art originals in private Backblaze B2 storage | accepted | codex | 2026-12-15 |
 | [D-1270](D-1270-resume-offline-thrall-production-after-a-passing-obvious-def.md) | Resume offline thrall production after a passing obvious-defects pilot | accepted | designer | 2026-12-15 |
+| [D-1271](D-1271-v6-screens-are-designed-for-the-endgame-company-up-to-50-mer.md) | v6 screens are designed for the endgame company: up to 50 mercs and thralls combined | accepted | designer | 2026-12-15 |
 <!-- index:end -->
