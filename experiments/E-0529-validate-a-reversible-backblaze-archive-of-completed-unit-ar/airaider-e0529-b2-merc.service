@@ -1,0 +1,18 @@
+[Unit]
+Description=Upload the pinned E-0508 merc originals to the private art archive
+Wants=network-online.target
+After=network-online.target
+StartLimitIntervalSec=30min
+StartLimitBurst=5
+
+[Service]
+Type=exec
+WorkingDirectory=%h/airaider-data/art-archive/e0508-merc/runtime
+ExecStart=/usr/bin/python3 -B %h/airaider-data/art-archive/e0508-merc/runtime/transfer.py
+UMask=0077
+Restart=on-failure
+RestartSec=120s
+RestartPreventExitStatus=2
+
+[Install]
+WantedBy=default.target

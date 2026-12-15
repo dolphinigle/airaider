@@ -21,7 +21,10 @@ import warnings
 PREFIX = 'airaider-art/v1/'
 CLI_PATH = '/usr/local/bin:/usr/bin:/bin'
 MAX_UPLOAD = 5 * 1024 ** 3
-NOT_FOUND = 'An error occurred (404) when calling the HeadObject operation: Not Found'
+NOT_FOUND = {
+    'An error occurred (404) when calling the HeadObject operation: Not Found',
+    'An error occurred (404) when calling the HeadObject operation (reached max retries: 0): Not Found',
+}
 ENDPOINT = re.compile(r'(?:https://)?s3\.([a-z]{2}-(?:[a-z]+-)+[0-9]{3})\.backblazeb2\.com')
 
 
@@ -216,6 +219,7 @@ class Store:
         self.aws = aws or shutil.which('aws', path=CLI_PATH)
         if not self.aws:
             raise RuntimeError('AWS CLI v2 is required for the Backblaze B2 connection.')
+        self._private_verified = False
 
     def _run(self, operation, *arguments):
         config = self.config
@@ -240,6 +244,29 @@ class Store:
         except (OSError, subprocess.SubprocessError):
             raise RuntimeError('The isolated Backblaze B2 transfer could not complete.') from None
 
+    def verify_private(self) -> None:
+        """Require an owner-only bucket ACL before any upload."""
+        if self._private_verified:
+            return
+        response = self._run('get-bucket-acl')
+        if response.returncode != 0:
+            raise RuntimeError('B2 could not verify the bucket ACL. Uploads require a private bucket.')
+        try:
+            acl = json.loads(response.stdout)
+            owner = acl['Owner']['ID']
+            grants = acl['Grants']
+            if (not isinstance(owner, str) or not owner or owner.strip() != owner
+                    or not isinstance(grants, list) or len(grants) != 1):
+                raise ValueError
+            grant = grants[0]
+            grantee = grant['Grantee']
+            if (grant['Permission'] != 'FULL_CONTROL' or grantee['Type'] != 'CanonicalUser'
+                    or grantee['ID'] != owner):
+                raise ValueError
+        except (ValueError, TypeError, KeyError):
+            raise RuntimeError('B2 uploads require a private bucket with an owner-only ACL.') from None
+        self._private_verified = True
+
     def put(self, key: str, source: Path) -> bool:
         """Upload on a definite 404, or return False when the key already exists."""
         checked_key(key)
@@ -249,10 +276,11 @@ class Store:
             if not stat.S_ISREG(info.st_mode) or info.st_size > MAX_UPLOAD:
                 raise RuntimeError('B2 upload requires a regular file of at most 5 GiB.')
             with local_lock(self.path):
+                self.verify_private()
                 response = self._run('head-object', '--key', key)
                 if response.returncode == 0:
                     return False
-                if response.returncode != 254 or response.stderr.strip() != NOT_FOUND:
+                if response.returncode != 254 or response.stderr.strip() not in NOT_FOUND:
                     raise RuntimeError('B2 HEAD did not confirm an absent object. Check connectivity and key scope.')
                 response = self._run('put-object', '--key', key, '--body', str(source))
                 if response.returncode != 0:
@@ -282,6 +310,9 @@ class Store:
         response = self._run('list-objects-v2', '--prefix', prefix)
         if response.returncode != 0:
             raise RuntimeError('The B2 object listing failed. Check the bucket and key prefix scope.')
+        # AWS CLI 2.7 prints no JSON at all for an empty paginated B2 prefix.
+        if not response.stdout.strip():
+            return
         try:
             document = json.loads(response.stdout)
             rows = document.get('Contents', [])

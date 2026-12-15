@@ -57,6 +57,12 @@ assert 'amazonaws' not in json.dumps(model)
 op = argv[argv.index('s3api') + 1]
 with (root / 'calls').open('a') as output:
     output.write(op + '\n')
+if op == 'get-bucket-acl':
+    print(state.get('acl_output', json.dumps(state.get('acl', {
+        'Owner': {'ID': 'owner'},
+        'Grants': [{'Grantee': {'Type': 'CanonicalUser', 'ID': 'owner'}, 'Permission': 'FULL_CONTROL'}],
+    }))))
+    sys.exit(state.get('acl_exit', 0))
 if op == 'head-object':
     if (root / 'object').exists():
         sys.exit(0)
@@ -72,6 +78,8 @@ elif op == 'get-object':
         print('FakeKeyForOfflineTestsOnly', file=sys.stderr)
         sys.exit(254)
 elif op == 'list-objects-v2':
+    if state.get('empty'):
+        sys.exit(0)
     assert argv[argv.index('--prefix') + 1].startswith('airaider-art/v1/')
     print(json.dumps(state.get('listing', {})))
 else:
@@ -115,8 +123,12 @@ class B2Test(unittest.TestCase):
             self.assertTrue(store.put(KEY, self.source))
             self.source.write_bytes(b'different contents')
             self.assertFalse(store.put(KEY, self.source))
-        self.assertEqual(self.calls(), ['head-object', 'put-object', 'head-object'])
+        self.assertEqual(self.calls(), ['get-bucket-acl', 'head-object', 'put-object', 'head-object'])
         self.assertEqual((self.root / 'object').read_bytes(), b'archive contents')
+
+    def test_explicit_single_attempt_head_404(self):
+        self.response(head='An error occurred (404) when calling the HeadObject operation (reached max retries: 0): Not Found')
+        self.assertTrue(self.store().put(KEY, self.source))
 
     def test_ambiguous_head_never_uploads_or_exposes_stderr(self):
         for response in ({'head': '403 Forbidden FakeKeyForOfflineTestsOnly'},
@@ -125,7 +137,30 @@ class B2Test(unittest.TestCase):
             with self.assertRaisesRegex(RuntimeError, 'did not confirm') as failure:
                 self.store().put(KEY, self.source)
             self.assertNotIn(CONFIG['key'], str(failure.exception))
-        self.assertEqual(self.calls(), ['head-object'] * 3)
+        self.assertEqual(self.calls(), ['get-bucket-acl', 'head-object'] * 3)
+
+    def test_acl_check_rejects_public_unreadable_and_malformed_buckets_before_transfer(self):
+        canonical = {'Grantee': {'Type': 'CanonicalUser', 'ID': 'owner'}, 'Permission': 'FULL_CONTROL'}
+        public = {'Grantee': {'Type': 'Group', 'URI': 'http://acs.amazonaws.com/groups/global/AllUsers'},
+                  'Permission': 'READ'}
+        wrong_owner = {'Grantee': {'Type': 'CanonicalUser', 'ID': 'other-owner'}, 'Permission': 'FULL_CONTROL'}
+        cases = [{'acl_exit': 254}, {'acl_output': 'unexpected'}, {'acl': {}},
+                 {'acl': {'Owner': {'ID': 'owner'}, 'Grants': []}},
+                 {'acl': {'Owner': {'ID': 'owner'}, 'Grants': [canonical, public]}},
+                 {'acl': {'Owner': {'ID': 'owner'}, 'Grants': [wrong_owner]}}]
+        for response in cases:
+            with self.subTest(response=response):
+                self.response(**response)
+                with self.assertRaisesRegex(RuntimeError, 'private bucket'):
+                    self.store().put(KEY, self.source)
+        self.assertEqual(self.calls(), ['get-bucket-acl'] * len(cases))
+
+    def test_verified_acl_is_cached_only_for_the_store_that_checked_it(self):
+        store = self.store()
+        store.verify_private()
+        store.verify_private()
+        self.store().verify_private()
+        self.assertEqual(self.calls(), ['get-bucket-acl', 'get-bucket-acl'])
 
     def test_download_only_publishes_new_path_after_success(self):
         target = self.root / 'destination'
@@ -139,6 +174,10 @@ class B2Test(unittest.TestCase):
         with self.assertRaisesRegex(RuntimeError, 'already exists'):
             self.store().get(KEY, target)
         self.assertEqual(self.calls(), ['get-object', 'get-object'])
+
+    def test_empty_paginated_prefix_has_no_stdout(self):
+        self.response(empty=True)
+        self.assertEqual(list(self.store().keys(b2.PREFIX + 'manifests/')), [])
 
     def test_list_validates_prefix_and_download_keys(self):
         self.response(listing={'Contents': [{'Key': KEY}]})

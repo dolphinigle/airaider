@@ -2,6 +2,7 @@
 
 import argparse
 from contextlib import ExitStack, contextmanager
+import fcntl
 import hashlib
 import json
 import os
@@ -11,6 +12,7 @@ import shutil
 import stat
 import sys
 from tempfile import TemporaryDirectory
+from uuid import uuid4
 
 NAMESPACE = 'airaider-art/v1/'
 OBJECTS = NAMESPACE + 'objects/'
@@ -247,37 +249,117 @@ def manifest_key(checksum):
     return f'{MANIFESTS}{checksum}.json'
 
 
-def upload(store, local, progress=None):
+def private(info):
+    return info.st_uid == os.getuid() and info.st_mode & 0o077 == 0
+
+
+def save_progress(parent, state):
+    name = f'.verified-{uuid4().hex}.tmp'
+    fd = os.open(name, os.O_WRONLY | os.O_CREAT | os.O_EXCL, 0o600, dir_fd=parent)
+    try:
+        with os.fdopen(fd, 'wb') as out:
+            out.write(encoded(state))
+            out.flush()
+            os.fsync(out.fileno())
+        os.replace(name, 'verified.json', src_dir_fd=parent, dst_dir_fd=parent)
+        os.fsync(parent)
+    finally:
+        try:
+            os.unlink(name, dir_fd=parent)
+        except FileNotFoundError:
+            pass
+
+
+@contextmanager
+def upload_progress(path, store, manifest_sha, checksums):
+    if path is None:
+        yield set(), None
+        return
+    destination = {name: store.config.get(name) for name in ('bucket', 'endpoint')}
+    if any(not isinstance(value, str) or not value for value in destination.values()):
+        raise ValueError('A resumed upload requires a known bucket and endpoint')
+    binding = {'version': 1, 'manifest_sha256': manifest_sha, 'destination': destination}
+    path = path.expanduser()
+    created = False
+    try:
+        path.mkdir(mode=0o700)
+        created = True
+    except FileExistsError:
+        pass
+    with directory(path) as parent:
+        if not private(os.fstat(parent)):
+            raise ValueError('The resume directory must be private and owned by this user')
+        if created:
+            with directory(path.parent.resolve(strict=True)) as containing:
+                os.fsync(containing)
+        flags = os.O_RDWR | os.O_CREAT | os.O_NOFOLLOW | os.O_NONBLOCK
+        with os.fdopen(os.open('upload.lock', flags, 0o600, dir_fd=parent), 'r+b') as lock:
+            info = os.fstat(lock.fileno())
+            if not stat.S_ISREG(info.st_mode) or not private(info):
+                raise ValueError('The resume lock must be a private, owned regular file')
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError:
+                raise RuntimeError('Another upload is using this resume directory') from None
+
+            def save(verified):
+                save_progress(parent, {**binding, 'verified': sorted(verified)})
+
+            try:
+                with regular('verified.json', parent) as saved:
+                    if not private(os.fstat(saved.fileno())):
+                        raise ValueError('Upload progress must be private and owned by this user')
+                    state = json.load(saved, object_pairs_hook=unique_object)
+            except FileNotFoundError:
+                verified = set()
+                save(verified)
+            else:
+                if (not isinstance(state, dict) or set(state) != {*binding, 'verified'}
+                        or type(state['version']) is not int
+                        or any(state[name] != value for name, value in binding.items())):
+                    raise ValueError('The resume directory belongs to a different manifest, bucket, or endpoint')
+                prior = state['verified']
+                if (not isinstance(prior, list) or any(not valid_sha(item) or item not in checksums for item in prior)
+                        or len(set(prior)) != len(prior)):
+                    raise ValueError('The resume directory contains invalid verified progress')
+                verified = set(prior)
+            yield verified, save
+
+
+def upload(store, local, progress=None, *, resume_dir=None):
     portable = manifest(local)
     if 'root' not in local or not portable['files']:
         raise ValueError('Upload requires a nonempty local plan with its source root')
     root = source_root(Path(local['root']))
-    verified = set()
-    for index, entry in enumerate(portable['files'], 1):
-        checksum = entry['sha256']
-        if checksum in verified:
-            snapshot(root, entry, None)
-        else:
-            with TemporaryDirectory(prefix='art-archive-upload-') as temp:
-                source, fetched = Path(temp) / 'source.png', Path(temp) / 'fetched.png'
-                snapshot(root, entry, source)
-                store.put(OBJECTS + checksum, source)
-                store.get(OBJECTS + checksum, fetched)
-                verify_image(fetched, entry)
-            verified.add(checksum)
-        if progress:
-            progress(index, len(portable['files']))
     data = encoded(portable)
-    checksum = hashlib.sha256(data).hexdigest()
-    with TemporaryDirectory(prefix='art-archive-manifest-') as temp:
-        source, fetched = Path(temp) / 'manifest.json', Path(temp) / 'fetched.json'
-        source.write_bytes(data)
-        store.put(manifest_key(checksum), source)
-        store.get(manifest_key(checksum), fetched)
-        with regular(fetched) as handle:
-            if handle.read(len(data) + 1) != data:
-                raise ValueError('Remote manifest does not match the verified manifest bytes')
-    return {'digest': checksum, 'files': len(portable['files']), 'objects': len(verified)}
+    manifest_sha = hashlib.sha256(data).hexdigest()
+    checksums = {entry['sha256'] for entry in portable['files']}
+    with upload_progress(resume_dir, store, manifest_sha, checksums) as (verified, save):
+        for index, entry in enumerate(portable['files'], 1):
+            checksum = entry['sha256']
+            if checksum in verified:
+                snapshot(root, entry, None)
+            else:
+                with TemporaryDirectory(prefix='art-archive-upload-') as temp:
+                    source, fetched = Path(temp) / 'source.png', Path(temp) / 'fetched.png'
+                    snapshot(root, entry, source)
+                    store.put(OBJECTS + checksum, source)
+                    store.get(OBJECTS + checksum, fetched)
+                    verify_image(fetched, entry)
+                verified.add(checksum)
+                if save is not None:
+                    save(verified)
+            if progress:
+                progress(index, len(portable['files']))
+        with TemporaryDirectory(prefix='art-archive-manifest-') as temp:
+            source, fetched = Path(temp) / 'manifest.json', Path(temp) / 'fetched.json'
+            source.write_bytes(data)
+            store.put(manifest_key(manifest_sha), source)
+            store.get(manifest_key(manifest_sha), fetched)
+            with regular(fetched) as handle:
+                if handle.read(len(data) + 1) != data:
+                    raise ValueError('Remote manifest does not match the verified manifest bytes')
+    return {'digest': manifest_sha, 'files': len(portable['files']), 'objects': len(verified)}
 
 
 def load_restore_manifest(store, reference):
@@ -299,8 +381,13 @@ def load_restore_manifest(store, reference):
         return portable
 
 
-def restore(store, reference, destination, progress=None):
+def restore(store, reference, destination, progress=None, *, look=None):
     portable = load_restore_manifest(store, reference)
+    if look is not None:
+        portable['files'] = [entry for entry in portable['files']
+                             if entry['path'].rsplit('/', 1)[0] == look]
+        if not portable['files']:
+            raise ValueError('No archived originals match this exact look path')
     if not portable['files']:
         raise ValueError('Restore requires a nonempty manifest')
     destination = destination.expanduser()
@@ -365,10 +452,13 @@ def main(argv=None):
     plan_parser.add_argument('root', type=Path)
     plan_parser.add_argument('--out', type=Path, required=True)
     plan_parser.add_argument('--limit', type=nonnegative, help='Maximum number of eligible looks')
-    commands.add_parser('upload', help='Upload and verify a planned archive').add_argument('manifest', type=Path)
+    upload_parser = commands.add_parser('upload', help='Upload and verify a planned archive')
+    upload_parser.add_argument('manifest', type=Path)
+    upload_parser.add_argument('--resume-dir', type=Path, help='Keep verified objects in a private per-run directory')
     commands.add_parser('list', help='List committed archive digests')
     restore_parser = commands.add_parser('restore', help='Restore from a local manifest or a remote digest')
     restore_parser.add_argument('manifest')
+    restore_parser.add_argument('--look', help='Recover just one exact path, e.g. merc/catkin-man/animal-companion-4')
     restore_parser.add_argument('--to', type=Path, required=True)
     args = parser.parse_args(argv)
     try:
@@ -391,9 +481,9 @@ def main(argv=None):
                     print(digest)
                 return 0
             if args.action == 'upload':
-                result = upload(store, read_json(args.manifest.expanduser()), progress)
+                result = upload(store, read_json(args.manifest.expanduser()), progress, resume_dir=args.resume_dir)
             else:
-                result = restore(store, args.manifest, args.to, progress)
+                result = restore(store, args.manifest, args.to, progress, look=args.look)
     except (OSError, ValueError, RuntimeError) as error:
         print(f'Art archive failed. {error}', file=sys.stderr)
         return 1

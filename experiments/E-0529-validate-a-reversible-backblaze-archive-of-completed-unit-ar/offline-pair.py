@@ -16,6 +16,11 @@ from pathlib import Path
 args = sys.argv[1:]
 base = Path(__file__).parent / 'objects'
 operation = args[args.index('s3api') + 1]
+if operation == 'get-bucket-acl':
+    print(json.dumps({'Owner': {'ID': 'owner'}, 'Grants': [
+        {'Grantee': {'Type': 'CanonicalUser', 'ID': 'owner'}, 'Permission': 'FULL_CONTROL'},
+    ]}))
+    sys.exit(0)
 if operation == 'list-objects-v2':
     print(json.dumps({'Contents': [{'Key': str(f.relative_to(base))} for f in base.rglob('*.json')]}))
     sys.exit(0)

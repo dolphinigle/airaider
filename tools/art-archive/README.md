@@ -2,7 +2,30 @@
 
 [D-1269](../../docs/decisions/D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) keeps exact, uncut source PNGs recoverable outside the game. The game reads published WebPs in `airaider-assets`. Building and playing require no cloud credentials. A completed run can include holds. Archiving an image does not approve it for play.
 
-## One-time setup on the art machine
+## Access from any current checkout on this PC
+
+The project uses private Backblaze B2 bucket `airaider`, endpoint `https://s3.us-east-005.backblazeb2.com`, prefix `airaider-art/v1/`. The tool automatically loads the art machine owner's shared configuration from `~/.config/airaider/art-b2.json`. Leave the configuration file closed. No additional setup is needed in other clones under this user.
+
+Run the following from a current checkout to list verified manifest IDs. Each line identifies one complete archive. An in-progress transfer has no manifest until its objects have been checked.
+
+```bash
+python3 tools/art-archive/archive.py list
+```
+
+To confirm read access end to end, restore the two-file E-0529 live trial into a fresh private directory. This uses about 6 MB. The tool verifies both downloads. The expected originals are `merc/catkin-man/animal-companion-4/{splash,sheet}.png`. The full cohort has a different manifest ID.
+
+```bash
+trial=2ff3c965b00533545d7d9acc9a1882813a456ae009468c54c181a06afb6c7ffd
+check=$(mktemp -d)
+python3 tools/art-archive/archive.py restore "$trial" --to "$check/art"
+printf 'Restored under %s\n' "$check/art"
+```
+
+The verified manifest ID belongs in the experiment record. Compare it to the one listed by the tool. For the E-0508 bulk run check `~/airaider-data/art-archive/e0508-merc/completed.json` and the [E-0529 record](../../experiments/E-0529-validate-a-reversible-backblaze-archive-of-completed-unit-ar/README.md). A partial progress file is insufficient proof of completion. Never start a second writer if the service is active.
+
+If the grant has expired, the file is absent on a new machine, or access is denied, report the specific issue. The owner can run the setup command below locally with a new restricted key. Never request the key in chat. Do not substitute the machine's AWS account. The game itself needs no Backblaze access.
+
+## Setup for a new machine or a replacement key
 
 1. Create a [private B2 bucket](https://www.backblaze.com/docs/cloud-storage-create-and-manage-buckets) dedicated to this project. Use lowercase letters, numbers and hyphens for the name. The project bucket is `airaider`. Setup discovers the S3 endpoint automatically. Leave automatic deletion of current files off.
 2. Create a [standard application key](https://www.backblaze.com/docs/cloud-storage-application-keys) scoped to just that bucket, **Read and Write**, file name prefix `airaider-art/` including the trailing slash. Leave **Allow List All Bucket Names** off. Store the key ID and the one-time application key in a password manager. The web console's write permission can also allow deletion. Protect this credential.
@@ -40,12 +63,19 @@ Use an absent destination for each restore. Compare the returned files with the 
 
 ```bash
 python3 "$archive" plan "$work" --out "$plans/all.json"
-python3 "$archive" upload "$plans/all.json"
+python3 "$archive" upload "$plans/all.json" --resume-dir "$plans/progress"
 ```
 
-The tool keys the original bytes by SHA-256 and reads them back before committing the remote manifest. On interruption, rerun the same upload with the same unchanged plan. Stop on mismatches, missing credentials, or authorization errors. Never overwrite an unexpected object, retry a generation, or call a vision model to recover a missing file.
+The tool keys the original bytes by SHA-256 and reads them back before committing the remote manifest. On interruption, rerun the same command with the unchanged plan and progress directory. The progress file binds already verified objects to the archive, bucket and endpoint. A resumed upload still checks local originals. For the managed E-0508 upload use the existing service instead of launching a second command. Stop on mismatches, missing credentials, or authorization errors. Never overwrite an unexpected object, retry a generation, or call a vision model to recover a missing file.
 
 ## Restore and space reclamation
+
+For a single look, provide its exact path from the cohort. This downloads only the verified manifest and that look's archived PNGs. For example, use the trial ID above or the completed full archive ID.
+
+```bash
+one=$(mktemp -d)
+python3 tools/art-archive/archive.py restore "$trial" --look merc/catkin-man/animal-companion-4 --to "$one/art"
+```
 
 Record the cohort, manifest digest, counts, verified bytes and restore-test result in the experiment handover. Local plans contain the source root. The portable remote index contains relative paths, sizes and hashes. Record the verified digest separately so another machine can select and verify the right archive.
 
