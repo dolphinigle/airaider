@@ -38,22 +38,40 @@ const POOL = (): ReadonlyMap<string, readonly ListEvent[]> => pool0 ??= (() => {
 const unitOf = (s: GameState, id: string | undefined): Merc | undefined => (id ? [...allUnits(s), ...(s.roster.pens ?? [])].find(m => m.id === id) : undefined); // a captive in the pens too
 const g1 = (m: Merc | undefined): 'm' | 'f' | null => (!m ? null : genderOf(m) === 'woman' ? 'f' : 'm');
 
-/** The take shown: the one whose genders fit the cast best (A, B, else the company's mix), ties by hash. Returns its index (0-3). */
+/**
+ * The take shown (0-3): the one whose genders fit the cast. A cast event reads A's and B's genders. D-1103 point 1586 (the designer: "for
+ * those without, it should randomly draw two mercs/thralls from the roster, and use the image based on the randomly drawn merc/thrall, e.g.,
+ * male-male, male-female, female-male, and female-famele"): an event with no cast draws two units of the company (mercs and thralls, by
+ * hash), and their genders pick the take: men only, women only, or the first or second mixed take for man-woman and woman-man; an event
+ * with A alone draws one other unit for the rest of the scene (its gender against A's: A's own-gender take, or the mixed one).
+ */
 export function pickTake(s: GameState, e: ListEvent, b: Binding): number {
-  const A = g1(unitOf(s, b.A)), B = g1(unitOf(s, b.B));
-  const gs = new Set(s.roster.mercs.map(m => g1(m)));
-  const mix = gs.size === 1 ? [...gs][0]! : 'mixed';
+  const A = g1(unitOf(s, b.A)), B = g1(unitOf(s, b.B)), key = `${s.seed}:${s.week}:${e.id}:take`;
+  const pool = allUnits(s).filter(m => m.id !== b.A && m.id !== b.B), draw = (k: string, not?: Merc): 'm' | 'f' | null => {
+    const xs = pool.filter(m => m !== not);
+    return xs.length ? g1(xs[hash(`${key}:${k}`) % xs.length]) : null;
+  };
+  const at = (pred: (t: ListEvent['takes'][number]) => boolean, nth = 0): number => e.takes.map((t, i) => (pred(t) ? i : -1)).filter(i => i >= 0)[nth] ?? -1;
+  if (!A && !B) {
+    const i1 = pool.length ? hash(`${key}:1`) % pool.length : -1, u1 = pool[i1], x = g1(u1), y = draw('2', u1) ?? x;
+    if (x && y) {
+      const k = x === y ? at(t => !t.A && !t.B && t.only === x) : at(t => !t.A && !t.B && t.only === 'mixed', x === 'm' ? 0 : 1);
+      if (k >= 0) return k;
+    }
+  } else if (A && !B && !e.takes.some(t => t.B)) {
+    const o = draw('other');
+    if (o) { const k = at(t => t.A === A && (o === A ? t.only === A : t.only === 'mixed')); if (k >= 0) return k; }
+  }
   const score = (t: ListEvent['takes'][number]): number => {
     let n = 0;
     if (t.A && A) n += t.A === A ? 4 : -4;
     if (t.B && B) n += t.B === B ? 4 : -4;
-    if (!A && !B) n += t.only === mix ? 2 : 0;
     else if (!B && t.only !== 'mixed' && A && t.only !== A) n -= 1;
     return n;
   };
   const scores = e.takes.map(score), best = Math.max(...scores);
   const top = scores.map((x, i) => (x === best ? i : -1)).filter(i => i >= 0);
-  return top[hash(`${s.seed}:${s.week}:${e.id}:take`) % top.length] ?? 0;
+  return top[hash(key) % top.length] ?? 0;
 }
 
 /** The weeks within which an event of this star is not dealt again (event-design.md "Repeats"). */

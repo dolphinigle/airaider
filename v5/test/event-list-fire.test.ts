@@ -81,6 +81,21 @@ describe('D-1103 point 1540: the list\'s weekly roll', () => {
     expect(e.takes[k]!.A).toBe(genderOf(a) === 'woman' ? 'f' : 'm');
   });
 
+  it('D-1103 point 1586: an event with no cast draws two units of the company; their genders pick the take (men, women, man-woman, woman-man)', () => {
+    const s = company(4, 20), e = LIST_EVENTS.find(x => x.cast === 'all' && x.takes.filter(t => t.only === 'mixed').length === 2) as ListEvent;
+    const base = s.roster.mercs[0]!;
+    const set = (men: boolean[]) => { // a company of exactly these genders (copies of one merc, new ids), no thralls
+      s.roster.mercs = men.map((man, i) => { const m = JSON.parse(JSON.stringify(base)) as Merc; m.id = `gx${i}`; m.traits.find(x => x.kind === 'gender')!.name = man ? 'man' : 'woman'; return m; });
+      s.roster.thralls = [];
+    };
+    const seen = (): Set<string> => { const out = new Set<string>(); for (let w = 1; w <= 200; w++) { s.week = w; out.add(`t${pickTake(s, e, {}) + 1}`); } return out; };
+    set([true, true, true]);
+    expect([...seen()]).toEqual(['t' + (e.takes.findIndex(t => t.only === 'm') + 1)]); // an all-men company: always the men's take
+    set([false, false]);
+    expect([...seen()]).toEqual(['t' + (e.takes.findIndex(t => t.only === 'f') + 1)]);
+    set([true, false, true, false]);
+    expect(seen().size).toBe(4); // a mixed company: all four, man-man, woman-woman, man-woman and woman-man
+  });
   it('an event fired is not dealt again within its repeat weeks', () => {
     const s = company(9, 30);
     const d = dealList(s)!;
