@@ -1119,10 +1119,11 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1263](D-1263-broker-s-hall-requests-random-asked-levels-up-to-the-prestig.md) | Broker's Hall requests: random asked levels up to the Prestige tier's top, pay as a Trainer's quest weeks less the quest's risk, deadlines 8 12 16 20 weeks by difficulty | accepted, amended by D-1264 | designer | 2026-12-13 |
 | [D-1264](D-1264-broker-s-hall-asked-levels-mostly-from-half-the-prestige-tie.md) | Broker's Hall: asked levels mostly from half the Prestige tier's top to the top, pay is the training work at the request's quest multiplier less the risk, deadlines keep the training weeks | accepted | designer | 2026-12-13 |
 | [D-1265](D-1265-add-five-shared-intimidation-merc-looks-per-race.md) | Add five shared Intimidation merc looks per race | accepted | designer | 2026-12-13 |
-| [D-1266](D-1266-future-offline-merc-and-thrall-visual-reviews-flag-clearly-v.md) | Future offline merc and thrall visual reviews flag clearly visible defects | accepted | designer | 2026-12-13 |
+| [D-1266](D-1266-future-offline-merc-and-thrall-visual-reviews-flag-clearly-v.md) | Future offline merc and thrall visual reviews flag clearly visible defects | accepted, amended by D-1272 | designer | 2026-12-13 |
 | [D-1267](D-1267-fresh-offline-thrall-collar-descriptions-vary-the-loose-word.md) | Fresh offline thrall collar descriptions vary the loose wording | accepted | designer | 2026-12-13 |
 | [D-1268](D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) | v6 has no perceptible lag: a responsiveness budget and the engine rules that keep it | accepted | designer | 2026-12-14 |
 | [D-1269](D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) | Archive completed offline unit art originals in private Backblaze B2 storage | accepted | codex | 2026-12-15 |
-| [D-1270](D-1270-resume-offline-thrall-production-after-a-passing-obvious-def.md) | Resume offline thrall production after a passing obvious-defects pilot | accepted | designer | 2026-12-15 |
+| [D-1270](D-1270-resume-offline-thrall-production-after-a-passing-obvious-def.md) | Resume offline thrall production after a passing obvious-defects pilot | accepted, amended by D-1272 | designer | 2026-12-15 |
 | [D-1271](D-1271-v6-screens-are-designed-for-the-endgame-company-up-to-50-mer.md) | v6 screens are designed for the endgame company: up to 50 mercs and thralls combined | accepted | designer | 2026-12-15 |
+| [D-1272](D-1272-recover-held-offline-unit-art-after-the-thrall-first-pass.md) | Recover held offline unit art after the thrall first pass | accepted | designer | 2026-12-16 |
 <!-- index:end -->
