@@ -6,9 +6,9 @@
   "ai": "Bandits gather at the fort gate at dusk and shout for the company to open up.",
   "news": [
    "A band of outlaws was seen on the road at dusk, heading for the fort gate with torches and drawn blades.",
+   "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next.",
    "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month.",
-   "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds.",
-   "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next."
+   "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds."
   ],
   "texts": [
    {
@@ -17,15 +17,15 @@
    },
    {
     "t": "The Gate Watch",
-    "l": "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month."
+    "l": "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next."
    },
    {
     "t": "Shouts at Dusk",
-    "l": "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds."
+    "l": "Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month."
    },
    {
     "t": "Counting Sentries",
-    "l": "A rider brought word that the bandits who robbed the valley farms have turned toward the fort next."
+    "l": "The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds."
    }
   ],
   "takes": [
@@ -110,8 +110,8 @@
   "ai": "A bandit chief rides up to the gate and demands a toll from the company.",
   "news": [
    "A bandit chief rode up to the gate in broad daylight and demanded half the fort's stores, or he would take them himself.",
-   "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down.",
    "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up.",
+   "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down.",
    "A bandit chief and his guards stood at the gate for an hour, laughing, telling the sentries what they would take."
   ],
   "texts": [
@@ -121,11 +121,11 @@
    },
    {
     "t": "Half the Stores",
-    "l": "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down."
+    "l": "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up."
    },
    {
     "t": "The Messenger",
-    "l": "Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up."
+    "l": "The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down."
    },
    {
     "t": "Laughing at the Gate",

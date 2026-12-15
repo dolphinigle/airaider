@@ -3,7 +3,7 @@
 # events for this, eg say theres 6 factions eligible, then 5 each"). The raiders: the foe types with no Resist and no Weak (data/foes.json:
 # Bandits, Slavers, Soldiers, Tribesmen, Beasts; Unknown is dealt a pair each quest, so it is out). Five events a type, 25 in all.
 #
-# Each event: id RA-NNN, its raiders, a picture tone, the AI's one-line description, four news lines (the paper's text, dealt by hash,
+# Each event: id RA-NNN, its raiders, a picture tone, the AI's one-line description, four news lines (the paper's text, one a take in the takes' order, point 1598,
 # E-0527's form: past tense, plain, 15-35 words, no numbers) and four takes in the castless order of point 1586 (men only, women only,
 # then two mixed), each a title and a scene (the picture prompt's scene, 50-90 words; the defenders are the company, loose: a people and a
 # gender; the raiders as their type's look). The engine reads v5/src/engine/data/raid-events.json; build.py writes it and the prompts.
@@ -11,9 +11,9 @@ RAIDS = [
   # ---------------------------------------------------------------- Bandits: outlaws of every people (cutthroats, archers, thugs)
   dict(id='RA-001', raiders='Bandits', tone='middle', ai='Bandits gather at the fort gate at dusk and shout for the company to open up.',
        news=['A band of outlaws was seen on the road at dusk, heading for the fort gate with torches and drawn blades.',
+             'A rider brought word that the bandits who robbed the valley farms have turned toward the fort next.',
              'Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month.',
-             'The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds.',
-             'A rider brought word that the bandits who robbed the valley farms have turned toward the fort next.'],
+             'The gate watch spotted outlaws on the ridge, counting the sentries and pointing at the store sheds.'],
        takes=[('Torches on the Road', 'Dusk on the dirt road outside a mercenary fort\'s timber gate: a line of torch-carrying outlaws in mismatched leather and stolen mail walks up the road, a scarred human leader in front grinning; on the gate tower two company men, a bearded northerner and a wolfkin anthro, lean on the rail watching them come, one reaching for a horn.'),
               ('The Gate Watch', 'Evening light at the fort gate: two company women stand in the open wicket, an elf with a bow half-drawn and a southerner with a spear, staring down the road at a ragged band of outlaw women with torches stopping just out of bowshot, their leader in a red scarf lifting a hand in a mocking wave.'),
               ('Shouts at Dusk', 'Seen from the wall walk at sunset: a company catfolk woman and a human man crouch behind the palisade, looking over the points at bandits gathered in the field below around a cart, one outlaw standing on it shouting up at the walls with his sword raised.'),
@@ -29,8 +29,8 @@ RAIDS = [
               ('The Tree Line', 'Moonlit forest edge outside the fort: three bandits crouch in the bracken with longbows, an elf outlaw woman drawing to her cheek, a burly human man beside her holding a bundle of arrows, the fort\'s lit wall small across the dark field.')]),
   dict(id='RA-003', raiders='Bandits', tone='hot', ai='A bandit chief rides up to the gate and demands a toll from the company.',
        news=['A bandit chief rode up to the gate in broad daylight and demanded half the fort\'s stores, or he would take them himself.',
-             'The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down.',
              'Bandits stopped the supply cart on the road and sent the driver back with one message for the captain: pay up.',
+             'The outlaw who calls himself the Lord of the Road sent a messenger: pay his toll or see the walls come down.',
              'A bandit chief and his guards stood at the gate for an hour, laughing, telling the sentries what they would take.'],
        takes=[('The Chief\'s Toll', 'Bright noon at a mercenary fort\'s open gate: a muscular bandit chief on a black horse, shirt open over a scarred chest and a gold earring, grins down at two company men blocking the gateway, a tall southerner with crossed arms and a stocky northerner with an axe on his shoulder, both unimpressed.'),
               ('Half the Stores', 'Sunny afternoon at the gate: a striking bandit queen in a leather corset and long coat sits on a cart, boots up, smiling as she names her price to a company woman captain in a sleeveless jerkin who stares back with her hand on her sword hilt.'),

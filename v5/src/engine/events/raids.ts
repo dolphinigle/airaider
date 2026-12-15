@@ -3,7 +3,7 @@
 // events for this, eg say theres 6 factions eligible, then 5 each"). A raid's raiders are one of the foe types with no Resist and no Weak
 // (data/foes.json: Bandits, Slavers, Soldiers, Tribesmen, Beasts; Unknown is dealt a pair each quest, so it is out), picked by hash of the
 // seed and the week (each equally likely; Claude's). Its headline is one of its raiders' five raid events (data/raid-events.json, E-0534):
-// the take's title and picture (the castless take rule, point 1586), one of the event's four news lines (dealt by hash, as E-0527's), the
+// the take's title and picture (the castless take rule, point 1586), its own news line (point 1598), the
 // card's stakes, and a Why line naming what drew the raid. These events are never dealt by the weekly list (they are not in the list).
 
 import type { GameState } from '../types';
@@ -38,9 +38,10 @@ export function raidWhy(s: GameState): string {
   return f ? `${f.name}'s favour below 0` : '';
 }
 
-/** The raid's headline: one of its raiders' events (by hash), the take (point 1586's castless rule), its title, news line and picture key. */
+/** The raid's headline: one of its raiders' events (by hash), the take (point 1586's castless rule), and that take's title, news line and picture
+ *  (D-1103 point 1598: the line was dealt apart from the title, so "Honey Thieves" could head the line on the barrels). */
 export function raidHeadline(s: GameState, raiders: string): { id: string; title: string; news: string; pic: string; why: string } {
   const xs = RAID_EVENTS.filter(e => e.raiders === raiders), e = xs[hash(`${s.seed}:raid:${raiders}:${s.week}`) % xs.length]!;
   const k = pickTake(s, e as unknown as ListEvent, {});
-  return { id: e.id, title: e.texts[k]?.t ?? e.texts[0]!.t, news: hashPick(`${s.seed}:raidnews:${e.id}:${s.week}`, e.news), pic: `${e.id}-t${k + 1}`, why: raidWhy(s) };
+  return { id: e.id, title: e.texts[k]?.t ?? e.texts[0]!.t, news: e.news[k] ?? e.news[0]!, pic: `${e.id}-t${k + 1}`, why: raidWhy(s) };
 }
