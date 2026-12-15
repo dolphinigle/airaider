@@ -7,7 +7,7 @@ import subprocess
 
 ROOT = Path(__file__).resolve().parents[2]
 HERE = Path(__file__).resolve().parent
-BASELINE = '3e21e9d3d'
+BASELINE = '6ee2d7804'
 LOOK = 'wolfkin-man/thrall-survival-6'
 SOURCE = Path.home() / 'airaider-assets/gen/c1893-mxoznl1t'
 TARGET = Path(os.environ.get('AIRAIDER_PROMOTION_ASSETS', str(Path.home() / 'airaider/assets/v6/merc-looks'))) / LOOK
