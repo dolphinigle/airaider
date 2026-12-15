@@ -19,6 +19,7 @@ import {
 } from './rules';
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
+import { BUILDING_NAMES_DATA } from '../data/names';
 import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsNoPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
@@ -100,6 +101,7 @@ export function nodeState(s: GameState, b: BuildingState, n: NodeDef, act = acti
   let blocked: string | null = null, gate: string | null = null;
   if (n.max != null && copies >= n.max) blocked = 'maxed';
   else if (n.parent !== 'b' && !act[n.parent]) blocked = `needs ${treeOf(b.name).find(x => x.id === n.parent)?.label ?? n.parent}`;
+  else if (n.after && !act[n.after]) { const p = treeOf(b.name).find(x => x.id === n.after); blocked = `needs ${(p && (BUILDING_NAMES_DATA[b.name]?.items?.[p.label] ?? p.label)) ?? n.after} first`; } // D-1103 point 1584
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'patient' && !act[BEDS_NODE]) blocked = 'needs Patient beds'; // D-0799: a second bed after the first
   else if (n.kind === 'slot' && JOBS[b.name]?.[n.job!]?.kind === 'worker' && hasPlaceNode(b.name) && !act[PLACE_NODE]) blocked = `needs ${placeName(b.name)}`; // D-1016: a second place after the first
   else if (needTier(n, copies) > activeTier(act)) blocked = `opens at T${needTier(n, copies)}`;

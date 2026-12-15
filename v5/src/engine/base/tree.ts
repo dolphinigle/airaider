@@ -133,6 +133,7 @@ export interface NodeDef {
   good?: string;           // yield
   consumes?: string[];     // toggle (alternatives; every ledger toggle but the Barber lists one)
   item?: string;           // a need or dread item: the need it serves
+  after?: string;          // D-1103 point 1584: the node it improves on, bought first (buying only: a save's owned copy stays lit)
 }
 
 const slug = (kind: string, name: string): string => `${kind}:${name}`;
@@ -164,8 +165,29 @@ const TREES = new Map<string, NodeDef[]>();
 /** The tree, built once per building (data only; callers treat it as read-only). */
 export function treeOf(name: string): NodeDef[] {
   let t = TREES.get(name);
-  if (!t) { t = buildTree(name); TREES.set(name, t); }
+  if (!t) { t = chained(buildTree(name)); TREES.set(name, t); }
   return t;
+}
+/**
+ * D-1103 point 1584 (the designer: "ensure the "master hunters" upgrade is only buyable after keen spotter, keen spoter after catch list
+ * (smae for other similar "upgrades" like this)"): an upgrade that raises an earlier one of its building is bought only after it. Each
+ * chain's nodes that the building has, in order; a node's `after` is the one before it there.
+ */
+const CHAINS = (): readonly (readonly string[])[] => [
+  [KIN_NODE, SHARP_NODE, EXACT_NODE], // the Inn's and the Captive Market's Kin notices: Likely, Very likely, Near sure
+  ['special:Medium Requests', 'special:Hard Requests', 'special:Nightmare Requests'], // the Broker's Hall
+  ['special:Medium quests', 'special:Hard quests', 'special:Nightmare quests'], // the War Room
+  ['special:Reward targeting', 'special:Strong lean', 'special:Super lean'], // the War Room's lean
+  [TOGGLE_LIFT(3), TOGGLE_LIFT(4)], // the supplies steps
+  [LIFT_NODE(2), LIFT_NODE(3), LIFT_NODE(4)], // the servings steps
+  [OWN_NODE(2), OWN_NODE(3), OWN_NODE(4)], // Quarters' own comforts
+];
+function chained(out: NodeDef[]): NodeDef[] {
+  for (const c of CHAINS()) {
+    const have = c.map(id => out.find(n => n.id === id)).filter((n): n is NodeDef => !!n);
+    for (let i = 1; i < have.length; i++) have[i]!.after = have[i - 1]!.id;
+  }
+  return out;
 }
 function buildTree(name: string): NodeDef[] {
   const def = BUILDINGS[name];
