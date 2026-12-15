@@ -1107,9 +1107,9 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1251](D-1251-every-generated-art-asset-gets-one-combined-vision-call-for-.md) | Every generated art asset gets one combined vision call for metadata and quality | accepted | designer | 2026-12-10 |
 | [D-1252](D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) | Expand the soundtrack with every fitting PeriTune recording and replace Mr Lonogan | accepted | designer | 2026-12-10 |
 | [D-1253](D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) | Five shared thrall looks per race gender and skill mapped across thirty dispositions | accepted | designer | 2026-12-11 |
-| [D-1254](D-1254-unit-splashes-mix-work-action-combat-action-and-quieter-pose.md) | Unit splashes mix work action combat action and quieter poses while preserving existing art | accepted, amended by D-1255 | designer | 2026-12-11 |
-| [D-1255](D-1255-most-shared-splash-concepts-include-varied-vignettes-while-e.md) | Most shared splash concepts include varied vignettes while existing images stay unchanged | accepted, amended by D-1256 | designer | 2026-12-11 |
-| [D-1256](D-1256-splash-tables-keep-pose-and-vignette-in-separate-columns-wit.md) | Splash tables keep pose and vignette in separate columns with larger painted settings | accepted | designer | 2026-12-11 |
+| [D-1254](D-1254-unit-splashes-mix-work-action-combat-action-and-quieter-pose.md) | Unit splashes mix work action combat action and quieter poses while preserving existing art | accepted, amended by D-1255, D-1273 | designer | 2026-12-11 |
+| [D-1255](D-1255-most-shared-splash-concepts-include-varied-vignettes-while-e.md) | Most shared splash concepts include varied vignettes while existing images stay unchanged | accepted, amended by D-1256, D-1273 | designer | 2026-12-11 |
+| [D-1256](D-1256-splash-tables-keep-pose-and-vignette-in-separate-columns-wit.md) | Splash tables keep pose and vignette in separate columns with larger painted settings | accepted, amended by D-1273 | designer | 2026-12-11 |
 | [D-1257](D-1257-elite-enemies-have-independently-authored-concepts-within-th.md) | Elite enemies have independently authored concepts within their type and archetype | accepted | designer | 2026-12-11 |
 | [D-1258](D-1258-fresh-offline-unit-art-uses-inset-layouts-and-one-source-bou.md) | Fresh offline unit art uses inset layouts and one source-bound combined review | accepted, amended by D-1259, D-1266 | codex | 2026-12-12 |
 | [D-1259](D-1259-unattended-art-queues-recover-automatically-and-quarantine-i.md) | Unattended art queues recover automatically and quarantine individual failed assets | accepted, amended by D-1260, D-1270 | codex | 2026-12-12 |
@@ -1123,7 +1123,8 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1267](D-1267-fresh-offline-thrall-collar-descriptions-vary-the-loose-word.md) | Fresh offline thrall collar descriptions vary the loose wording | accepted | designer | 2026-12-13 |
 | [D-1268](D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) | v6 has no perceptible lag: a responsiveness budget and the engine rules that keep it | accepted | designer | 2026-12-14 |
 | [D-1269](D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) | Archive completed offline unit art originals in private Backblaze B2 storage | accepted | codex | 2026-12-15 |
-| [D-1270](D-1270-resume-offline-thrall-production-after-a-passing-obvious-def.md) | Resume offline thrall production after a passing obvious-defects pilot | accepted, amended by D-1272 | designer | 2026-12-15 |
+| [D-1270](D-1270-resume-offline-thrall-production-after-a-passing-obvious-def.md) | Resume offline thrall production after a passing obvious-defects pilot | accepted, amended by D-1272, D-1273 | designer | 2026-12-15 |
 | [D-1271](D-1271-v6-screens-are-designed-for-the-endgame-company-up-to-50-mer.md) | v6 screens are designed for the endgame company: up to 50 mercs and thralls combined | accepted | designer | 2026-12-15 |
-| [D-1272](D-1272-recover-held-offline-unit-art-after-the-thrall-first-pass.md) | Recover held offline unit art after the thrall first pass | accepted | designer | 2026-12-16 |
+| [D-1272](D-1272-recover-held-offline-unit-art-after-the-thrall-first-pass.md) | Recover held offline unit art after the thrall first pass | accepted, amended by D-1273 | designer | 2026-12-16 |
+| [D-1273](D-1273-fill-new-merc-and-thrall-splashes-with-full-painted-scenes.md) | Fill new merc and thrall splashes with full painted scenes | accepted | designer | 2026-12-16 |
 <!-- index:end -->

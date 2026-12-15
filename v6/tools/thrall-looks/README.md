@@ -8,7 +8,7 @@ Designer-picked live art can add a shared option after the five authored looks. 
 
 ## Splash concept columns
 
-The catalog stores `splash` for the character's pose and `vignette` for their surroundings. Work and combat actions appear alongside the existing personal poses. The scenery varies from a few small objects to broad painted fragments with a transparent rim. Vignette proposals on retained stock and pilot looks carry no change to their original specs, images or receipts. Build and check the catalog with `node v6/tools/thrall-looks/build-table.mjs` and `--check`; E-0501's audit exports both splash columns and retained-art status.
+The catalog stores `splash` for the character's pose and `vignette` for their surroundings. Work and combat actions appear alongside the existing personal poses. D-1273 uses the objects and setting to paint a complete opaque scene to all edges of the splash panel. Vignette proposals on retained stock and pilot looks carry no change to their original specs, images or receipts. Build and check the catalog with `node v6/tools/thrall-looks/build-table.mjs` and `--check`; E-0501's audit exports both splash columns and retained-art status.
 
 For the 283 untouched combat looks in the arena correction, the top combat skill supplies the gladiator work poses and carried equipment (D-1103 points 1518–1519). The arena vignette belongs to the splash. Dull dyes apply to the rags, and skin, fur and scales retain their vivid natural colors. The builder applies the fixed cohort after auditing the original assignments and before adding approved live art. Stock swatches come from the retained palette record so proposal-table recolors carry forward only to future art.
 
@@ -23,7 +23,7 @@ v5/node_modules/.bin/tsx v6/tools/thrall-looks/prepare.ts LOOK_ID WORK_DIR --ins
 
 The fresh production profile uses the inset layout and `thrall-gear-v1`. The written outfit, carried kit and restraints govern the sheet. The preparer writes the full splash and sheet prompts, authored concept, resolved spec, original-size template, SHA-256 manifest and word counts. A rerun verifies that directory's exact prepared inputs and returns. For a stock row, use the original set and source named in its record. Frozen jobs keep their original preparation profile and exact prepared bytes.
 
-The painted splash uses transparent output and includes four faces. Attach the prepared template first and its native splash second for the opaque sheet. The sheet carries the fourteen authored cell descriptions, the accepted sprite ink and effects lines, and the magenta Background line last. Retain the native results as `splash.png` and `sheet.png`, with prompt, reference and attempt receipts.
+The new splash fills the entire left panel with opaque scenery. The combined source uses transparent output for the four face cutouts only. Attach the prepared template first and its native splash second for the opaque sheet. The sheet carries the fourteen authored cell descriptions, the accepted sprite ink and effects lines, and the magenta Background line last. Retain the native results as `splash.png` and `sheet.png`, with prompt, reference and attempt receipts.
 
 Fresh collar descriptions vary between "loose" and neutral collar wording (D-1267). Both forms keep the collar at the collarbones with space at the throat (D-0863). Use the catalog wording in the outfit, with the authored materials, restraint pieces and functional limits. The builder alternates the wording within groups. Saved inputs and retained art keep their original versions.
 

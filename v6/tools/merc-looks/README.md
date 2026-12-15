@@ -16,7 +16,7 @@ Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin
 
 ## Splash concept columns
 
-Each `looks.json` row has its authored splash pose in `action` and a separate `vignette` with the place and objects around the figure. Most vignettes use a painted room or outdoor fragment that reaches close to the splash edge and fades to transparency. The short `a small …` proposals use a compact setting. Optional `splashScene` metadata records a revised work or combat phase and framing posture. The preparer passes the two columns to `poses.splash` and `vignette`; the sprite cells continue to use their own pose and gear fields.
+Each `looks.json` row has its authored splash pose in `action` and a separate `vignette` with the place and objects around the figure. D-1273 uses this field to paint a complete opaque scene to the edges of the splash panel. A small prop or setting can anchor the scene. Optional `splashScene` metadata records a revised work or combat phase and framing posture. The preparer passes the two columns to `poses.splash` and `vignette`; the sprite cells continue to use their own pose and gear fields.
 
 All vignette descriptions are proposals for future fresh art, including stock, published, and designer-approved looks. Keep those exact source images and prepared specs. The table-only regeneration command `node v6/tools/merc-looks/build-splashes.mjs` updates the concept file without changing mappings, scheduling image requests, or replacing an export. Add `--check` to verify a deterministic rebuild. E-0501's `audit-scenes.py` builds the full table CSV and per-ID provenance report.
 
@@ -28,7 +28,7 @@ Run from the repository root. Use a fresh versioned work directory for each appr
 v5/node_modules/.bin/tsx v6/tools/merc-looks/prepare.ts LOOK_ID WORK_DIR --inset-layout
 ```
 
-Use the prepared prompts verbatim. Draw the painted splash with transparency enabled and retain the native `splash.png`. For the opaque magenta sprite sheet, attach `template.png` first and the exact native `splash.png` second. Retain the original `sheet.png`, prepared inputs, ordered reference hashes and both source receipts. E-0450's `draw-pair.sh` runs each source role on the Codex subscription.
+Use the prepared prompts verbatim. Draw a fully opaque scene across the splash panel. Enable transparency on the combined image for the four portraits only. Retain the native `splash.png`. For the opaque magenta sprite sheet, attach `template.png` first and the exact native `splash.png` second. Retain the original `sheet.png`, prepared inputs, ordered reference hashes and both source receipts. E-0450's `draw-pair.sh` runs each source role on the Codex subscription.
 
 After the sheet is admitted and its hash matches the successful source outcome, save `native-edge-policy.json` in the same work directory. The fresh production controller writes this marker automatically. For a manual approved run with a saved outcome, the following command creates it once.
 
