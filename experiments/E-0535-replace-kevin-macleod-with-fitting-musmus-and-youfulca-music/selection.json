@@ -1,0 +1,2041 @@
+{
+  "basis": "Publisher descriptions, original sources and metadata; new music fit remains for play feedback, not claimed human listening.",
+  "tracks": [
+    {
+      "recording": {
+        "id": "youfulca-town-nostalgia",
+        "title": "Nostalgia of the Wheat Fields",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_nostalgia/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2823&asset=85ef69f5569269c09f409e474bf52b77b3da6c9d2e6a7ccea89ed47db09182c7",
+        "source_sha256": "2dd3e78f81e44bdaed238cacdb6338a30d7fce14cebdc4eb09c46197c4fbc7e0",
+        "archive_member": "Nostalgia_loop/Nostalgia_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "seasons": [
+          "autumn"
+        ],
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村】小麦畑のノスタルジア."
+      },
+      "role": "base",
+      "reason": "Acoustic guitar and harmonica in a rural town; keep warmth rather than mournful autumn.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Nostalgia_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "1d84572d127d76184afde5eccec38c0f81b35938c1e63629e25700b2073f67e8",
+        "loop": {
+          "LOOPSTART": 315795,
+          "LOOPLENGTH": 3984524
+        },
+        "instrumentation": [
+          "acoustic guitar",
+          "harmonica"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-cave",
+        "title": "Dark Ancient Cave",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_cave/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2978&asset=e3008e0559c8886bea4f9f01a08796c26c60ce146ca0d8b102633fb4651bbe16",
+        "source_sha256": "601706c4741bbae18a51152f575020dce39675feb730f3c509f2b1d9fb6090b3",
+        "archive_member": "Dungeon-Cave_loop/Dungeon-Cave_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 29.22877551020408,
+        "clip_seconds": 101.82532879818594,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】暗黒の古代洞窟. Selected composer-authored loop body from 29.228776s for 101.825329s; original source retained."
+      },
+      "role": "quest-caves-undercity",
+      "reason": "General cave and early-dungeon exploration; useful direct underground source.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Dungeon-Cave_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "8fca4f96a3a56e9819a988a1f1bbb4432d225e3c3644ef6e0cd307933589c488",
+        "loop": {
+          "LOOPSTART": 1288989,
+          "LOOPLENGTH": 4490497
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-memoria",
+        "title": "Memories of a Heros Battle",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_memoria/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3424&asset=15e180b25bebcdce93f873de956431d227c2518e2876afa3433efb519bb6a42a",
+        "source_sha256": "911f4c409a8be5cc0b5d8e0f6ed0734bd534e23daab094f68a62a9e3d5e244b9",
+        "archive_member": "Battle-memoria_loop/Battle-memoria_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.202721088435374,
+        "clip_seconds": 57.60004535147392,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】とある勇者の戦いの記憶. Selected composer-authored loop body from 6.202721s for 57.600045s; original source retained."
+      },
+      "role": "battle-orchestral-jrpg",
+      "reason": "Trumpet-led standard battle; short loop around a minute, strong fixed opening.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-memoria_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "b79a52078a44bb9ea14cc56c5c60032e9443bb3c2fce7f00bbe9954bcdaef553",
+        "loop": {
+          "LOOPSTART": 273540,
+          "LOOPLENGTH": 2540162
+        },
+        "instrumentation": [
+          "trumpet (description)",
+          "violin (tag)"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-town-far-east-kingdom",
+        "title": "In a Kingdom Far to the East",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_far-east-kingdom/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2817&asset=fc9a2069826d4ca8cab79862f5390830f0e460cbf9849083e3af713ab32a8bb9",
+        "source_sha256": "83260426685060aac9a67b83dd8a1e9fbf504ab7c50a033570f60702263873e6",
+        "archive_member": "far-east-kingdom_loop/far-east-kingdom_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 5.750181405895692,
+        "clip_seconds": 107.29244897959184,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村】遥か東の王国で. Selected composer-authored loop body from 5.750181s for 107.292449s; original source retained."
+      },
+      "role": "quest-eastern-settlement",
+      "reason": "Regional oriental-fantasy kingdom identity; this is an original, not a Touhou arrangement.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/far-east-kingdom_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "c3c2e679180053af82b91f2a12bed6cd684d8eefa546f5a72fadbb6cda0f6923",
+        "loop": {
+          "LOOPSTART": 253583,
+          "LOOPLENGTH": 4731597
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-ghost-dance",
+        "title": "Ghost Dance",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_ghost-dance/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2984&asset=4896f4fe7b82f41ce9597cabb6fc675c70cbf6e4a5641e58ed0bc6a1a0eeb973",
+        "source_sha256": "618f9a10dd8671329b9b2b8abfe03f0bd6acc0701c6199731986f84689e8b9eb",
+        "archive_member": "ghost-dance_loop/ghost-dance_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 8.033832199546485,
+        "clip_seconds": 87.27342403628118,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】ゴースト・ダンス. Selected composer-authored loop body from 8.033832s for 87.273424s; original source retained."
+      },
+      "role": "quest-gothic-stronghold",
+      "reason": "Violin/piano haunted mansion or old castle; reserve for that setting.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/ghost-dance_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "fa57643dd66492382f7b827592a3d462587a1e803ab08be5087335dca86eb8b4",
+        "loop": {
+          "LOOPSTART": 354292,
+          "LOOPLENGTH": 3848758
+        },
+        "instrumentation": [
+          "violin",
+          "piano"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-mysty-valley",
+        "title": "Misty Valley",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_mysty-valley/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2952&asset=4bf92e21208a73c5e44e505d3d9ecdbbab6d408b53dbee5672acb0ff95d038c1",
+        "source_sha256": "adb973becd69076d8e13f34b983431d7210f9a1269db96165bb3239db4ab2764",
+        "archive_member": "Mysty-Valley_loop/Mysty-Valley_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 4.783015873015873,
+        "clip_seconds": 114.29598639455783,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】霧隠れの谷. Selected composer-authored loop body from 4.783016s for 114.295986s; original source retained."
+      },
+      "role": "quest-valley-ruins",
+      "reason": "Mysterious mist-covered valley and a forgotten city.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Mysty-Valley_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "fa91b01065875a24a9b8726cb0cb388e28a9012c0c2abd5f2314ee241fff0cf3",
+        "loop": {
+          "LOOPSTART": 210931,
+          "LOOPLENGTH": 5040453
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-seald-door",
+        "title": "The Unsealed Door",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_seald-door/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2945&asset=66566c7e6893c2d92a3bc4ad6f7b0d8132554be40c3e23bf652d74266078f1db",
+        "source_sha256": "dbe5c78449aaed215b0d35a5b499c5e45394e4421a762c0832a5b5e0dbea50cb",
+        "archive_member": "sealed_room_loop/sealed_room_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 5.785396825396825,
+        "clip_seconds": 99.56789115646258,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】開かれし封印の扉. Selected composer-authored loop body from 5.785397s for 99.567891s; original source retained."
+      },
+      "role": "quest-ancient-sanctum",
+      "reason": "Inner chamber of ancient ruins; mysterious preserved old world.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/sealed_room_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "3af351ad8528c1ef1fd887f1d60f3d237113e1d6d324c82727066f496287b953",
+        "loop": {
+          "LOOPSTART": 255136,
+          "LOOPLENGTH": 4390944
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-the-abysswalker",
+        "title": "The Abysswalker",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_the-abysswalker/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3543&asset=46c5e70504accb2660d43ca89252b96ee536eb51951dec95312336a2b385f202",
+        "source_sha256": "d53105f6ec3aaea7b730dcb225f571b92839bb6c1ce9316a5a65fa29d6b0b0cc",
+        "archive_member": "Battle-Abysswalker_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.812789115646258,
+        "clip_seconds": 104.82725623582766,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】The Abysswalker. Selected composer-authored loop body from 6.812789s for 104.827256s; original source retained."
+      },
+      "role": "battle-violin-jrpg",
+      "reason": "Violin-led battle; composer says electric guitar is unobtrusive, avoiding a heavy-metal identity.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-Abysswalker_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "a09a580e5644a83b297c0407bc6fa9bc49a8fc12d1741c4395486960a3e49b49",
+        "loop": {
+          "LOOPSTART": 300444,
+          "LOOPLENGTH": 4622882
+        },
+        "instrumentation": [
+          "violin",
+          "subdued electric guitar"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-undersea-palace",
+        "title": "Undersea Palace",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_undersea-palace/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2938&asset=14d94b24800886189e4e77f6e8c396a38ebdb1bd99cf8da3790d686c28a260c3",
+        "source_sha256": "0b35c0df930800dedd981a134d927a0bede7230e4cd72f99e4ce41154e06c8ec",
+        "archive_member": "Undersea-palace_loop/Undersea-palace_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 9.287437641723356,
+        "clip_seconds": 100.57142857142857,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】Undersea Palace. Selected composer-authored loop body from 9.287438s for 100.571429s; original source retained."
+      },
+      "role": "quest-waterside-ruins",
+      "reason": "Solemn underwater civilization/temple; choose music-only version, not added water SFX.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Undersea-palace_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "6bfb11534bb7a85cba275c473eb433d301e74c653a3396e2e01081625d6ac1bb",
+        "loop": {
+          "LOOPSTART": 409576,
+          "LOOPLENGTH": 4435200
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-boss-holy-beast",
+        "title": "Trial of the Divine Beast",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/boss_holy-beast/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3172&asset=552ae03765511ee0c4a49b130732838ceba62ebd90c90e29d30a99d7eb70fa83",
+        "source_sha256": "103a22f2a1abaa25090dc57a9439a693a4d1a828dd6a3855029f143bc4f21440",
+        "archive_member": "Battle-HolyBeast_loop/Battle-HolyBeast_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 7.204807256235828,
+        "clip_seconds": 93.08761904761904,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】神獣の試練. Selected composer-authored loop body from 7.204807s for 93.087619s; original source retained."
+      },
+      "role": "battle-boss-orchestral",
+      "reason": "Intense orchestral boss cue with a strong SaGa-style melody; use bosses, not calm travel.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-HolyBeast_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "ad87f4505ab48ba3ff24d5b2872f3c1ab74e944242e2c0cbfa9f08d4b163f02b",
+        "loop": {
+          "LOOPSTART": 317732,
+          "LOOPLENGTH": 4105164
+        },
+        "instrumentation": [
+          "orchestra"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-life-magic-shop",
+        "title": "The Magic Shop on Main Street",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/life_magic-shop/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2790&asset=7cae5f0865720e45777e3236778cdb1eb65009e7204782615c4c9c6e0bc74c5a",
+        "source_sha256": "5b5445963eabaaaf2d81d4d12fb1fcbdcc16d0589ec0f833542fd0e408438127",
+        "archive_member": "magic-shop_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 8.517868480725623,
+        "clip_seconds": 82.05124716553289,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【日常】目抜き通りの魔法屋さん. Selected composer-authored loop body from 8.517868s for 82.051247s; original source retained."
+      },
+      "role": "quest-market",
+      "reason": "Comic town/shopping cue; keep in a market scene if too comic for the base.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/magic-shop_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "7f73f023558989dbd555f3276a876368c62b26a47c41577517b08da9309a5b21",
+        "loop": {
+          "LOOPSTART": 375638,
+          "LOOPLENGTH": 3618460
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-yamatodamashii",
+        "title": "Legendary Yamato Spirit",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_yamatodamashii/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3394&asset=9e28cf3d27dfdc7ea07822ef36e61824263db35336e74957beaf723c43b81cbc",
+        "source_sha256": "f7c0264bc656c795f6246287defaa1883bde6ef2818e62c57b418b93f955e042",
+        "archive_member": "Battle-YAMATO_loop/Battle-YAMATO_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 9.805215419501133,
+        "clip_seconds": 83.19777777777777,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】伝説のヤマトダマシイ！. Selected composer-authored loop body from 9.805215s for 83.197778s; original source retained."
+      },
+      "role": "battle-eastern",
+      "reason": "Shamisen, shakuhachi and guitar; regional eastern battle identity.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-YAMATO_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "919a6c1987041c58669799e8a7af65233d56f9826279799823bf5cc47be96383",
+        "loop": {
+          "LOOPSTART": 432410,
+          "LOOPLENGTH": 3669022
+        },
+        "instrumentation": [
+          "shamisen",
+          "shakuhachi",
+          "electric guitar"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-village",
+        "title": "Country Life",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/village/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2772&asset=25e6fa24e73e4bca936880d680717e43067eaa35930ee7e1f5bf6f5c7871b053",
+        "source_sha256": "0059dc0bba36f650014d257551cbdaea28730a150a0ba090ff77946be3089c5a",
+        "archive_member": "village_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "seasons": [
+          "spring"
+        ],
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】田舎暮らし."
+      },
+      "role": "base",
+      "reason": "Rural mountain village and farmstead; strong scene match for the hold.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/village_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "be3b07cd46d3fd1bc1291890fbb06f612e8697211c76a6f59e0777788d21580d",
+        "loop": {
+          "LOOPSTART": 271692,
+          "LOOPLENGTH": 3247365
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-town-take-a-rest",
+        "title": "Take a Rest",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_take-a-rest/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2765&asset=fc95fc1353c08e1114aaa3efd3ae91777f6f932b9dc2a8200baf1d5f998b2557",
+        "source_sha256": "6f8ad022b06296a74921c7a566d59d9de920538a2254aa2de5cfc5f069aef34c",
+        "archive_member": "Take-a-Rest_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "seasons": [
+          "spring"
+        ],
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】Take a Rest."
+      },
+      "role": "base",
+      "reason": "Peaceful mountain-village daily life; verify it retains a working pulse.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Take-a-Rest_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "31dfa6d893aeaecd885515329141f5650ae761239bfaac570513539698cb5dee",
+        "loop": {
+          "LOOPSTART": 273612,
+          "LOOPLENGTH": 3175218
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-town-shopping-district",
+        "title": "Bustling Shopping District",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_shopping-district/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2780&asset=b768b240c6f2288b5f2ddadf30b2461440e1696172cc3b08d77267f7b230b6a4",
+        "source_sha256": "27d1d5ccfd987f02a76d650482d50fa91636b61bd5cd566e1e2b2f2fc9f3f89c",
+        "archive_member": "shopping-district_loop/shopping-district_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "seasons": [
+          "summer"
+        ],
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】にぎやか商店街."
+      },
+      "role": "base",
+      "reason": "Active market/castle town; use the everyday working energy.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/shopping-district_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "d2be10c3c340787e85c885afc1e270b3cad507c44c78af54333659d32214230e",
+        "loop": {
+          "LOOPSTART": 225525,
+          "LOOPLENGTH": 3528041
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-the-sacred-place",
+        "title": "The Sacred Place",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_the-sacred-place/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2929&asset=014001771f67eb41dc0e7c59049287df18f3e645f438b6e3c149f2124a7efa50",
+        "source_sha256": "8bd6d5f29d8e12f4fb4300a2760a3c8240a5e63dee0b0fc67f960a09bd84901c",
+        "archive_member": "The-sacred-place_loop/The-sacred-place_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 18.154671201814057,
+        "clip_seconds": 95.99430839002268,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】The Sacred Place. Selected composer-authored loop body from 18.154671s for 95.994308s; original source retained."
+      },
+      "role": "quest-sanctum",
+      "reason": "Mystical holy places and mysterious dungeons.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/The-sacred-place_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "06fe74c23d547a5c1e07952a52ebb652ee88e133cbcf12a956a9cd7a19314f23",
+        "loop": {
+          "LOOPSTART": 800621,
+          "LOOPLENGTH": 4233349
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-dungeon-primal-prayer",
+        "title": "Primal Prayer",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_primal-prayer/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2921&asset=40685e76390b48b4dadb13bb253a29b9a8f15b4e284f51c982f92e25ceee0f88",
+        "source_sha256": "a548978742601683c3018bfad2a798f5dbd9199afcbadb18d6bc82f7d4d10c3a",
+        "archive_member": "Primal-Prayer_loop/Primal-Prayer_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 29.27190476190476,
+        "clip_seconds": 108.00020408163266,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】Primal Prayer. Selected composer-authored loop body from 29.271905s for 108.000204s; original source retained."
+      },
+      "role": "quest-forest-ruins",
+      "reason": "Ethnic orchestral sacred-forest/ancient-ruins cue; strongest setting-based exploration choice.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Primal-Prayer_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "5525f7a87cf3ae46eadfcd66748fb819606032a318b19752e24ecf932c3df6db",
+        "loop": {
+          "LOOPSTART": 1290891,
+          "LOOPLENGTH": 4762809
+        },
+        "instrumentation": [
+          "orchestra",
+          "ethnic arrangement"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-conflict",
+        "title": "Conflict",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_conflict/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3525&asset=1ca222dfaacd8eddf605b363a99e7028f6804706afc29f88773cbdbac548b481",
+        "source_sha256": "010f8c91ecc206435c680a259d3e1196ff6008b36f83703ff2cf924483dff165",
+        "archive_member": "Battle-Conflict_loop/Battle-Conflict_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.3920181405895695,
+        "clip_seconds": 83.99396825396825,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Conflict. Selected composer-authored loop body from 6.392018s for 83.993968s; original source retained."
+      },
+      "role": "battle-orchestral-jrpg",
+      "reason": "Orchestral normal battle / serious tactical RPG cue.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-Conflict_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "ab0e27367a4acfd360a62ed322e1966383b3f2f456a24bb20b278302ee67eb25",
+        "loop": {
+          "LOOPSTART": 281888,
+          "LOOPLENGTH": 3704134
+        },
+        "instrumentation": [
+          "orchestra"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-stage-the-ancient-cry",
+        "title": "The Ancient Cry",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/stage_the-ancient-cry/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2887&asset=69683336214d1f2aa2626cce99658db85d131789cb6d042925d11b659dcacc26",
+        "source_sha256": "58f132d40b34515a918d7724b47839c806346222c299e3a8dfa5e079d816a43f",
+        "archive_member": "The-ancient-cry_loop/The-ancient-cry_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 23.243990929705216,
+        "clip_seconds": 77.78918367346938,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】The Ancient Cry. Selected composer-authored loop body from 23.243991s for 77.789184s; original source retained."
+      },
+      "role": "quest-caves-ruins-tower",
+      "reason": "Active cave, ancient-ruins or wizard-tower exploration.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/the-ancient-cry_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "ee5fa6a921dce83cd3fb79a9a979a04b05cd0385b6b27cf86674064831dd4f16",
+        "loop": {
+          "LOOPSTART": 1025060,
+          "LOOPLENGTH": 3430503
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-staqge-illusion-field",
+        "title": "Illusion Field",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/staqge_illusion-field/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2899&asset=ae6176d4ffb83dc810a7560e49ee308e1bce3dbe985db8f9df173eb2163aca3c",
+        "source_sha256": "c68e95b1c46a744434dd9e3963a75a98ac11a2ce44b076473cb769b051e0602e",
+        "archive_member": "Illusion-Field_loop/Illusion-Field_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 16.048367346938775,
+        "clip_seconds": 91.99984126984127,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】Illusion Field. Selected composer-authored loop body from 16.048367s for 91.999841s; original source retained."
+      },
+      "role": "quest-fae-forest",
+      "reason": "Active fairy valley/dream forest stage cue.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Illusion-Field_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "0191f5ff8af78504ccdbe8265b73516621046dc7934a4ab4fccaa08a6db943a1",
+        "loop": {
+          "LOOPSTART": 707733,
+          "LOOPLENGTH": 4057193
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-town-snowy",
+        "title": "Snowy Town",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/12/town_snowy/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2749&asset=5f25a2b3284961b2a066e9adf848879e9be7ad9cd573687ed681f4b5f41474a8",
+        "source_sha256": "5fddd94b6524c54e87ec34c575e974f3e34f6887afbc468fbd15c3fe164a06e0",
+        "archive_member": "winter-snow_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "seasons": [
+          "winter"
+        ],
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】雪の降る町."
+      },
+      "role": "base",
+      "reason": "Composer explicitly emphasizes winter fun over loneliness; holiday color needs a play read.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/winter-snow_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "6f8519c832ced05024a1c263b46f7853525e4fd855365fb45862dd8395ae56a9",
+        "loop": {
+          "LOOPSTART": 714607,
+          "LOOPLENGTH": 4445093
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-stage-frozen-air",
+        "title": "Frozen Air",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/stage_frozen-air/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2905&asset=36cdf37525c2b7257d84752796989c23ac0a2603f13052fa13d5fdca73f597a0",
+        "source_sha256": "7146de86d3c27a8328705e514fc934cf16b25880b70aca8b50958c9d271f965d",
+        "archive_member": "Frozen-Air_loop/Frozen-Air_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 12.028798185941042,
+        "clip_seconds": 84.00018140589569,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】Frozen Air. Selected composer-authored loop body from 12.028798s for 84.000181s; original source retained."
+      },
+      "role": "quest-cold-wilderness",
+      "reason": "Active ice-valley/snow-forest stage music; not quiet winter-base music.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Frozen-Air_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "865d7a58174886d624b488a6d347a52c661914fb5976670d7b5f205c348b95b8",
+        "loop": {
+          "LOOPSTART": 530470,
+          "LOOPLENGTH": 3704408
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-encounter",
+        "title": "Encounter",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_encounter/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3386&asset=a1d83885c9b0c2e3439736edf8685d09814f2d3d137e4e709f7edc3f22d86f04",
+        "source_sha256": "5d4de39b15831ec3dd668cbb072d65d400b1a674e841efbc1d87e9bb57df2f5a",
+        "archive_member": "Encounter_loop/Encounter_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.528616780045351,
+        "clip_seconds": 76.4332426303855,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Encounter. Selected composer-authored loop body from 6.528617s for 76.433243s; original source retained."
+      },
+      "role": "battle-acoustic-jrpg",
+      "reason": "Acoustic piano/guitar/violin battle ensemble; strongest companion to fantasy exploration.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Encounter_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "be27b155b6dc1bcf0f7e5e30791470a589a8a91d9f3373965428ef2c252c23db",
+        "loop": {
+          "LOOPSTART": 287912,
+          "LOOPLENGTH": 3370706
+        },
+        "instrumentation": [
+          "piano",
+          "acoustic guitar",
+          "violin"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-town-waanderers-city",
+        "title": "Wanderers City",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_waanderers-city/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2836&asset=7442b5a61dbc8311ea445bb63246d8b97636f65f393fb4db904fb95fa485a476",
+        "source_sha256": "3a9f4b2cc187cc588ac1b86897e1ed462a7882fa4f94be775117589f8da51889",
+        "archive_member": "Wanderers-City_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 8.156598639455781,
+        "clip_seconds": 102.00009070294784,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村】放浪者の街. Selected composer-authored loop body from 8.156599s for 102.000091s; original source retained."
+      },
+      "role": "quest-desert-settlement",
+      "reason": "Acoustic-guitar travelers town beyond desert/valley; wistful color stays out of regular base.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Wanderers-City_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "14d8dd3d9fa3ed6144fc8ac2f64a8b2b2925829de6a7355d99e3d270bd6aeca7",
+        "loop": {
+          "LOOPSTART": 359706,
+          "LOOPLENGTH": 4498204
+        },
+        "instrumentation": [
+          "acoustic guitar"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-stage-wild-road",
+        "title": "Wild Road",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/stage_wild-road/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2895&asset=32e8a0b0c5979cd6b3c45c09b707b92c9e729f686839c90c4fbce6d4e3444f70",
+        "source_sha256": "636cbf90697e0eefc9b7f82eb10ffdf78a9129d5306f1c8c5f4750bb690f1714",
+        "archive_member": "wild-road_loop/wild-road_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 7.311020408163265,
+        "clip_seconds": 78.21879818594104,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】Wild Road. Selected composer-authored loop body from 7.311020s for 78.218798s; original source retained."
+      },
+      "role": "quest-road-wilderness",
+      "reason": "Rugged mountain paths and animal trails.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/wild-road_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "583a83c03327a72ea3e920ec90f3cb7d74dd6082a93fe8ce5240460f036aaf37",
+        "loop": {
+          "LOOPSTART": 322416,
+          "LOOPLENGTH": 3449449
+        },
+        "instrumentation": [],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-defeat-the-evil",
+        "title": "Defeat the Evil",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_defeat-the-evil/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3475&asset=cea1d196bfdba3310623870d808312f5c7156dc9d0abc100a3e9bad773a38a49",
+        "source_sha256": "c5a4560db00f52909ee18acd2e4165b062529f9fac7a6641d884846fa916b145",
+        "archive_member": "Battle-Defeat_loop/Battle-Defeat_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.983038548752835,
+        "clip_seconds": 79.05879818594104,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Defeat The Evil. Selected composer-authored loop body from 6.983039s for 79.058798s; original source retained."
+      },
+      "role": "battle-rock-jrpg",
+      "reason": "Ordinary RPG guitar battle with violin/flute in interludes.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-Defeat_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "41b50dee4fec407505c533d729b96fe14cd7ccbaeb55a1ebb0c2ccef534896e1",
+        "loop": {
+          "LOOPSTART": 307952,
+          "LOOPLENGTH": 3486493
+        },
+        "instrumentation": [
+          "electric guitar",
+          "violin",
+          "flute"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "youfulca-battle-madaminu",
+        "title": "Oath to an Unseen Tomorrow",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_madaminu/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3458&asset=80a17a8c0875a0b5ce0dcd5915f978664d333f75be2f309ecf32691736c551b6",
+        "source_sha256": "9e8e881c8985f54fcbfd3006dccac676e0c578f26ae5cf6ebf0037f829fbe346",
+        "archive_member": "Battle-madaminu_loop/Battle-madaminu_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 5.434172335600907,
+        "clip_seconds": 83.5525850340136,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】まだ見ぬ明日への誓い. Selected composer-authored loop body from 5.434172s for 83.552585s; original source retained."
+      },
+      "role": "battle-violin-jrpg",
+      "reason": "Fast violin battle with less melancholy than the related Ariadne cue.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/youfulca/downloads/Battle-madaminu_loop.zip",
+      "source_metadata": {
+        "archive_audio_sha256": "3dcacb3bd4207eb56f5f8c3631276a5ccc3a77a0592f7ff96c006b10c4ba62d7",
+        "loop": {
+          "LOOPSTART": 239647,
+          "LOOPLENGTH": 3684669
+        },
+        "instrumentation": [
+          "violin"
+        ],
+        "terms_sha256": "91ee184b040a0eb1955c10cd1c181e64cbf250e5694de6c0dd0de4de739a7378"
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-093",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_11.html#BGM-093",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-093.ogg",
+        "source_sha256": "906498d052225b02dce24cd70e87c942f371181a4b7f03eeb97419ed8ebe52bf",
+        "title": "Harvest!!",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "summer"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: Harvest!!."
+      },
+      "role": "base",
+      "reason": "Fiddle/accordion/flute/guitar Celtic village festival; strongest lively-base match.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-093.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 1433246,
+          "end_samples": 2735770,
+          "length_samples": 1302524,
+          "sample_rate": 44100,
+          "start_seconds": 32.499909297052156,
+          "end_seconds": 62.035600907029476,
+          "length_seconds": 29.535691609977324
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "1433246"
+          ],
+          "LOOPEND": [
+            "2735770"
+          ],
+          "LOOPLENGTH": [
+            "1302524"
+          ],
+          "TITLE": [
+            "Harvest!!"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-093 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "フィドル",
+          "アコーディオン",
+          "フルート",
+          "ギター"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-019",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_19.html#BGM-019",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-019.ogg",
+        "source_sha256": "c7bb656610509ae54356c656fa5cbc5aca3a014c494f5f177cb86d88303861b3",
+        "title": "Seven Farmers",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "autumn"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ７人の農夫."
+      },
+      "role": "base",
+      "reason": "Guitar, violin, accordion, brass/tuba and piano form a pastoral village ensemble; piano is one ensemble part.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-019.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 0,
+          "end_samples": 6958080,
+          "length_samples": 6958080,
+          "sample_rate": 48000,
+          "start_seconds": 0.0,
+          "end_seconds": 144.96,
+          "length_seconds": 144.96
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "0"
+          ],
+          "LOOPEND": [
+            "6958080"
+          ],
+          "LOOPLENGTH": [
+            "6958080"
+          ],
+          "TITLE": [
+            "７人の農夫"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-019 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "アコースティックギター",
+          "アコースティックピアノ",
+          "トランペット",
+          "バイオリン",
+          "チューバ",
+          "アコーディオン"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-048",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_16.html#BGM-048",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-048.ogg",
+        "source_sha256": "e27d9d9366f2135533d7638d51bf869cc4b9623067ff9db08fdb817bdcad125c",
+        "title": "Village Festival",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "autumn"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 村祭."
+      },
+      "role": "base",
+      "reason": "The Seven Farmers ensemble returns with fiddle, bandoneon, flute, guitar and percussion; explicit village/Irish festival cue.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-048.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 0,
+          "end_samples": 4114944,
+          "length_samples": 4114944,
+          "sample_rate": 44100,
+          "start_seconds": 0.0,
+          "end_seconds": 93.30938775510204,
+          "length_seconds": 93.30938775510204
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "0"
+          ],
+          "LOOPEND": [
+            "4114944"
+          ],
+          "LOOPLENGTH": [
+            "4114944"
+          ],
+          "TITLE": [
+            "村祭"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-048 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "アコースティックピアノ",
+          "アコースティックギター",
+          "バンドネオン",
+          "フィドル",
+          "笛",
+          "パーカッション"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-078",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_13.html#BGM-078",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-078.ogg",
+        "source_sha256": "7262c7c6c5e5473b2d1838f32c873aae9f324a2be1b944ed15dfc0fc3fecd626",
+        "title": "Beneath the Cobblestones",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "spring"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 石畳の下で."
+      },
+      "role": "base",
+      "reason": "Small woodwind-and-string ensemble written for an old stone town; daily activity rather than solo classical piano.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-078.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 1554528,
+          "end_samples": 3605866,
+          "length_samples": 2051338,
+          "sample_rate": 44100,
+          "start_seconds": 35.25006802721089,
+          "end_seconds": 81.76566893424037,
+          "length_seconds": 46.51560090702948
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "1554528"
+          ],
+          "LOOPEND": [
+            "3605866"
+          ],
+          "LOOPLENGTH": [
+            "2051338"
+          ],
+          "TITLE": [
+            "石畳の下で"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-078 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "フルート",
+          "クラリネット",
+          "オーボエ",
+          "ファゴット",
+          "ストリングス"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-097",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_11.html#BGM-097",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-097.ogg",
+        "source_sha256": "da2fa1aa6dc5fc8039fccc16a1e8cd38005de961b28a8afea5107a4e350c806d",
+        "title": "Town at Supper",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "winter"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 夕餉の街並み."
+      },
+      "role": "base",
+      "reason": "Gentle organic orchestral town cue for warm evening rooms; short repeat needs playback check.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-097.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 0,
+          "end_samples": 3661056,
+          "length_samples": 3661056,
+          "sample_rate": 44100,
+          "start_seconds": 0.0,
+          "end_seconds": 83.01714285714286,
+          "length_seconds": 83.01714285714286
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "0"
+          ],
+          "LOOPEND": [
+            "3661056"
+          ],
+          "LOOPLENGTH": [
+            "3661056"
+          ],
+          "TITLE": [
+            "夕餉の街並み"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-097 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "管弦楽器"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-072",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_13.html#BGM-072",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-072.ogg",
+        "source_sha256": "404994e59c85ed0dabd1d56f99820acaa24d8a66b11e368a5557896b9da3d316",
+        "title": "Peaceful Hammock",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "summer"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 平和のハンモック."
+      },
+      "role": "base",
+      "reason": "Recorder, acoustic guitar and percussion; summer camp/village and peace. Calm accompaniment has a folk pulse.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-072.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 14679,
+          "end_samples": 7733027,
+          "length_samples": 7718348,
+          "sample_rate": 44100,
+          "start_seconds": 0.33285714285714285,
+          "end_seconds": 175.35208616780045,
+          "length_seconds": 175.01922902494331
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "14679"
+          ],
+          "LOOPEND": [
+            "7733027"
+          ],
+          "LOOPLENGTH": [
+            "7718348"
+          ],
+          "TITLE": [
+            "平和のハンモック"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-072 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "リコーダー",
+          "アコースティックギター",
+          "パーカッション"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-006",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_20.html#BGM-006",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-006.ogg",
+        "source_sha256": "d8504687860d04512c749c0dd9a4025c54b997c9bf2fcc25c8053fbb6d998bc3",
+        "title": "Snow and Children",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "winter"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 雪と子供."
+      },
+      "role": "base",
+      "reason": "Music-box lead with clarinet, electric piano and strings; winter village ensemble rather than a solo piano cue. Reject in play if too toy-like.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-006.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 143293,
+          "end_samples": 1756094,
+          "length_samples": 1612801,
+          "sample_rate": 44100,
+          "start_seconds": 3.2492743764172336,
+          "end_seconds": 39.82072562358277,
+          "length_seconds": 36.571451247165534
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "143293"
+          ],
+          "LOOPEND": [
+            "1756094"
+          ],
+          "LOOPLENGTH": [
+            "1612801"
+          ],
+          "TITLE": [
+            "雪と子供"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-006 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "オルゴール",
+          "クラリネット",
+          "エレクトリックピアノ",
+          "ストリングス"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-162",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_04.html#BGM-162",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-162.ogg",
+        "source_sha256": "c61e87b71364042c2800e57250cfd700476a8701ded17809c4bd5f1d7b1bdbc5",
+        "title": "A Short Break",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "seasons": [
+          "spring"
+        ],
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ひとやすみ."
+      },
+      "role": "base",
+      "reason": "Mid-tempo acoustic guitar described as light activity/garden work. Lower-priority base pick: keep only if the guitar texture remains active enough.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-162.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 1622909,
+          "end_samples": 4798313,
+          "length_samples": 3175404,
+          "sample_rate": 44100,
+          "start_seconds": 36.800657596371884,
+          "end_seconds": 108.80528344671202,
+          "length_seconds": 72.00462585034013
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "1622909"
+          ],
+          "LOOPEND": [
+            "4798313"
+          ],
+          "LOOPLENGTH": [
+            "3175404"
+          ],
+          "TITLE": [
+            "ひとやすみ"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-162 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "アコースティックギター"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-094",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_11.html#BGM-094",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-094.ogg",
+        "source_sha256": "038818537e9afa391297adc6635f03f16e9606522d2ce83340b625fa5e41a323",
+        "title": "Guiding Forest",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 1.749047619047619,
+        "clip_seconds": 143.40160997732426,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 導の森. Selected composer-authored loop body from 1.749048s for 143.401610s; original source retained."
+      },
+      "role": "exploration",
+      "reason": "Flute, guitar and drums with mysterious/tribal character; clear setting for forest exploration.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-094.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 77133,
+          "end_samples": 6401144,
+          "length_samples": 6324011,
+          "sample_rate": 44100,
+          "start_seconds": 1.749047619047619,
+          "end_seconds": 145.15065759637187,
+          "length_seconds": 143.40160997732426
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "77133"
+          ],
+          "LOOPEND": [
+            "6401144"
+          ],
+          "LOOPLENGTH": [
+            "6324011"
+          ],
+          "TITLE": [
+            "導の森"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-094 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "笛",
+          "アコースティックギター",
+          "太鼓"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-158",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_05.html#BGM-158",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-158.ogg",
+        "source_sha256": "faf1b996253066b5a21e511368f4d90743848b07b67825a0ba32468158e9f090",
+        "title": "To the Hidden Fairy Village",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 13.100566893424036,
+        "clip_seconds": 86.0,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 妖精の隠れ里へ. Selected composer-authored loop body from 13.100567s for 86.000000s; original source retained."
+      },
+      "role": "exploration",
+      "reason": "Mid-tempo orchestral night forest, moon, secret-land and exploration imagery; a wider fantasy excursion.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-158.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 577735,
+          "end_samples": 4370335,
+          "length_samples": 3792600,
+          "sample_rate": 44100,
+          "start_seconds": 13.100566893424036,
+          "end_seconds": 99.10056689342403,
+          "length_seconds": 86.0
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "577735"
+          ],
+          "LOOPEND": [
+            "4370335"
+          ],
+          "LOOPLENGTH": [
+            "3792600"
+          ],
+          "TITLE": [
+            "妖精の隠れ里へ"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-158 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "管弦楽器"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-065",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_14.html#BGM-065",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-065.ogg",
+        "source_sha256": "291445d950d447bed860c0dbef208b89da2fa05308010b021bbe8f161c8cedbc",
+        "title": "Cabal Hills",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 15.150385487528345,
+        "clip_seconds": 38.40816326530612,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: カバルの丘. Selected composer-authored loop body from 15.150385s for 38.408163s; original source retained."
+      },
+      "role": "exploration",
+      "reason": "Andean flute/guitar/percussion for wind, highlands and field travel. Short and lively.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-065.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 668132,
+          "end_samples": 2361932,
+          "length_samples": 1693800,
+          "sample_rate": 44100,
+          "start_seconds": 15.150385487528345,
+          "end_seconds": 53.55854875283447,
+          "length_seconds": 38.40816326530612
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "668132"
+          ],
+          "LOOPEND": [
+            "2361932"
+          ],
+          "LOOPLENGTH": [
+            "1693800"
+          ],
+          "TITLE": [
+            "カバルの丘"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-065 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "アコースティックギター",
+          "笛",
+          "パーカッション"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-040",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_17.html#BGM-040",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-040.ogg",
+        "source_sha256": "7e4ced00e42f95341694297ced5528b98ca68249a5af1d0448d2a180fe009bfc",
+        "title": "People of the Grasslands",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 13.99952380952381,
+        "clip_seconds": 118.85716553287982,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 草原の民. Selected composer-authored loop body from 13.999524s for 118.857166s; original source retained."
+      },
+      "role": "exploration",
+      "reason": "Fast guitar/percussion, flute, xylophone and strings carry a prairie/hunting melody; use travel rather than base.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-040.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 617379,
+          "end_samples": 5858980,
+          "length_samples": 5241601,
+          "sample_rate": 44100,
+          "start_seconds": 13.99952380952381,
+          "end_seconds": 132.85668934240363,
+          "length_seconds": 118.85716553287982
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "617379"
+          ],
+          "LOOPEND": [
+            "5858980"
+          ],
+          "LOOPLENGTH": [
+            "5241601"
+          ],
+          "TITLE": [
+            "草原の民"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-040 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "アコースティックギター",
+          "エレクトリックベース",
+          "ストリングス",
+          "笛",
+          "ボンゴ",
+          "コンガ",
+          "シロフォン",
+          "パーカッション"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-069",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_14.html#BGM-069",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-069.ogg",
+        "source_sha256": "173f510fb2f299e6d1bef4a338f39ae15c850de20093b3316496bb7e612d6e01",
+        "title": "Hakugin",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 22.649750566893424,
+        "clip_seconds": 139.9998185941043,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ハクギン. Selected composer-authored loop body from 22.649751s for 139.999819s; original source retained."
+      },
+      "role": "battle",
+      "reason": "Publisher describes a conventional RPG battle cue; electric guitars/bass/drums with strings and synth. Combat-only.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-069.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 998854,
+          "end_samples": 7172846,
+          "length_samples": 6173992,
+          "sample_rate": 44100,
+          "start_seconds": 22.649750566893424,
+          "end_seconds": 162.64956916099774,
+          "length_seconds": 139.9998185941043
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "998854"
+          ],
+          "LOOPEND": [
+            "7172846"
+          ],
+          "LOOPLENGTH": [
+            "6173992"
+          ],
+          "TITLE": [
+            "ハクギン"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-069 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "エレクトリックギター",
+          "エレクトリックベース",
+          "ドラムス",
+          "ストリングス",
+          "シンセサイザー"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "musmus-bgm-170",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_03.html#BGM-170",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-170.ogg",
+        "source_sha256": "d0d5937af8aaccf44372ebd37cbbd09227e4e3bf9eef8b4a282edb672a2d5bbc",
+        "title": "Ex Gainer",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 15.048503401360545,
+        "clip_seconds": 178.60621315192745,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: イクスゲイナー. Selected composer-authored loop body from 15.048503s for 178.606213s; original source retained."
+      },
+      "role": "battle",
+      "reason": "Publisher labels regular battles; guitar-led JRPG rock, electric bass and drums. Combat-only, against the approved melodic fight reference.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/musmus/originals/MusMus-BGM-170.ogg",
+      "source_metadata": {
+        "loop": {
+          "start_samples": 663639,
+          "end_samples": 8540173,
+          "length_samples": 7876534,
+          "sample_rate": 44100,
+          "start_seconds": 15.048503401360545,
+          "end_seconds": 193.65471655328798,
+          "length_seconds": 178.60621315192745
+        },
+        "tags": {
+          "ENCODER": [
+            "Lavc63.1.102 libvorbis"
+          ],
+          "LOOPSTART": [
+            "663639"
+          ],
+          "LOOPEND": [
+            "8540173"
+          ],
+          "LOOPLENGTH": [
+            "7876534"
+          ],
+          "TITLE": [
+            "イクスゲイナー"
+          ],
+          "ARTIST": [
+            "MusMus"
+          ],
+          "COPYRIGHT": [
+            "(C) MusMus https://musmus.main.jp/"
+          ],
+          "CONTACT": [
+            "https://musmus.main.jp/"
+          ],
+          "LICENSE": [
+            "https://musmus.main.jp/info.html"
+          ],
+          "DESCRIPTION": [
+            "MusMus BGM-170 loop version. Terms: https://musmus.main.jp/info.html"
+          ]
+        },
+        "instrumentation": [
+          "エレクトリックギター",
+          "エレクトリックベース",
+          "ドラムス"
+        ]
+      }
+    },
+    {
+      "recording": {
+        "id": "nakarada-marked",
+        "title": "Marked",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/marked/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Marked.mp3",
+        "source_sha256": "fe4ff59cfa4d1bf5a93f8529d14a2c6529bbb5a6ae7fc94bb0ca4f1d5c2679f3",
+        "seasons": [
+          "spring"
+        ],
+        "credit_note": "Music: Marked by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+      },
+      "role": "base",
+      "reason": "Selected unused Celtic/medieval source in E-0531; Frost remains cold-region exploration.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada/marked.mp3"
+    },
+    {
+      "recording": {
+        "id": "nakarada-kind-celtic-loop",
+        "title": "Kind Celtic Loop",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/kind-celtic-loop/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Kind_Celtic_Loop.mp3",
+        "source_sha256": "f7a1826ade63aacd80102da513494f0bda685cd0cc931a0703f5f73961cb4344",
+        "seasons": [
+          "winter"
+        ],
+        "credit_note": "Music: Kind Celtic Loop by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+      },
+      "role": "base",
+      "reason": "Selected unused Celtic/medieval source in E-0531; Frost remains cold-region exploration.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada/kind-celtic-loop.mp3"
+    },
+    {
+      "recording": {
+        "id": "nakarada-frost",
+        "title": "Frost",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/frost/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Frost.mp3",
+        "source_sha256": "1751fb00bd3eff6b5dd7643365e456442d6b65a2c73b0637eb93eb656ca6a417",
+        "credit_note": "Music: Frost by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+      },
+      "role": "quest",
+      "reason": "Selected unused Celtic/medieval source in E-0531; Frost remains cold-region exploration.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada/frost.mp3"
+    },
+    {
+      "recording": {
+        "title": "Farm",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://creatorchords.com/music/farm/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Farm.mp3",
+        "source_sha256": "58be4cb9fd81e3b761ec3582221dcc9a74947c11b63e4fb30d7270b4dce10440",
+        "credit_note": "Music: Farm by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+        "id": "nakarada-farm",
+        "seasons": [
+          "spring"
+        ]
+      },
+      "role": "base",
+      "reason": "Relaxed rural fantasy folk; farm and village work.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada-extra/originals/farm.mp3",
+      "source_metadata": {
+        "genres": [
+          "Fantasy",
+          "Ambient",
+          "Folk",
+          "Cinematic"
+        ],
+        "moods": [
+          "relaxed",
+          "neutral",
+          "neutral"
+        ],
+        "html_sha256": "52f5c345a2cee728b241ad350a0f56b8ce4d9201030a4aaa5e0388fcb00c7f4c",
+        "basis": "Official primary-page genre and mood metadata; not auditioned and audio not supplied to AI."
+      }
+    },
+    {
+      "recording": {
+        "title": "Planning",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://creatorchords.com/music/planning/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Planning.mp3",
+        "source_sha256": "5fd9cfcaafde14ac8b98582a2f78fae1114d50e1db0eeb1fd9a10d569f47ffc6",
+        "credit_note": "Music: Planning by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+        "id": "nakarada-planning",
+        "seasons": [
+          "winter"
+        ]
+      },
+      "role": "base",
+      "reason": "Relaxed neutral fantasy folk; quiet working base.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada-extra/originals/planning.mp3",
+      "source_metadata": {
+        "genres": [
+          "Fantasy",
+          "Ambient",
+          "Folk",
+          "Cinematic"
+        ],
+        "moods": [
+          "relaxed",
+          "neutral",
+          "neutral"
+        ],
+        "html_sha256": "43572b167b12a4a1b50cc2bf3afc248aa94444eea54b74e2352d4c4366bbb21f",
+        "basis": "Official primary-page genre and mood metadata; not auditioned and audio not supplied to AI."
+      }
+    },
+    {
+      "recording": {
+        "title": "Tranquil Fields (Peaceful - Loop Ready)",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://creatorchords.com/music/tranquil-fields-peaceful-loop-ready/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Tranquil_Fields_Peaceful_-_Loop_Ready.mp3",
+        "source_sha256": "389cc7cb588f43603e5c466fd72d0157af6347a29fe6e98557593d321c4ac2ad",
+        "credit_note": "Music: Tranquil Fields (Peaceful - Loop Ready) by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+        "id": "nakarada-tranquil-fields-peaceful-loop-ready",
+        "seasons": [
+          "winter"
+        ]
+      },
+      "role": "base",
+      "reason": "Relaxed neutral Celtic fantasy loop; quiet working base.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada-extra/originals/tranquil-fields-peaceful-loop-ready.mp3",
+      "source_metadata": {
+        "genres": [
+          "Celtic",
+          "Loop",
+          "Fantasy"
+        ],
+        "moods": [
+          "neutral",
+          "relaxed",
+          "neutral"
+        ],
+        "html_sha256": "22702eba91fc0856cd58056ae1d934a754459435b9a61c48cd02ddea632fbb6e",
+        "basis": "Official primary-page genre and mood metadata; not auditioned and audio not supplied to AI."
+      }
+    },
+    {
+      "recording": {
+        "title": "Adventure",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://creatorchords.com/music/adventure/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Adventure_-_320bit.mp3",
+        "source_sha256": "7f0822aa0f6007cf49c26e871aa0619b872233d03a877c448729354eb4e2bf71",
+        "credit_note": "Music: Adventure by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+        "id": "nakarada-adventure",
+        "seasons": [
+          "summer"
+        ]
+      },
+      "role": "base",
+      "reason": "Celtic medieval energy; original composition. Dramatic tag makes this a livelier optional base addition.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada-extra/originals/adventure.mp3",
+      "source_metadata": {
+        "genres": [
+          "Celtic",
+          "Medieval"
+        ],
+        "moods": [
+          "exciting",
+          "dramatic",
+          "neutral"
+        ],
+        "html_sha256": "876687da398f78122a421880361fadb4ce124c0d3b519eb6930cb1eac8ca950c",
+        "basis": "Official primary-page genre and mood metadata; not auditioned and audio not supplied to AI."
+      }
+    },
+    {
+      "recording": {
+        "title": "Adventure Awaits",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://creatorchords.com/music/adventure-awaits/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Adventure_Awaits.mp3",
+        "source_sha256": "137ca730a1caebad4e322728ad741aa5a7fab7101a5a77fe4a724eb8c8ac4b3f",
+        "credit_note": "Music: Adventure Awaits by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+        "id": "nakarada-adventure-awaits",
+        "seasons": [
+          "spring"
+        ]
+      },
+      "role": "base",
+      "reason": "Relaxed Celtic medieval fantasy with mild mystery; optional quiet base addition.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada-extra/originals/adventure-awaits.mp3",
+      "source_metadata": {
+        "genres": [
+          "Celtic",
+          "Medieval",
+          "Fantasy"
+        ],
+        "moods": [
+          "relaxed",
+          "mysterious",
+          "neutral"
+        ],
+        "html_sha256": "6d6ecb4d9b04ab2d99ae44c6330ab8e2d4375a6bcfb22ca3c5151d492d846b12",
+        "basis": "Official primary-page genre and mood metadata; not auditioned and audio not supplied to AI."
+      }
+    },
+    {
+      "recording": {
+        "title": "The Longest Journey",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source": "https://creatorchords.com/music/the-longest-journey/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/The_Longest_Journey.mp3",
+        "source_sha256": "cb9ef72b123f09aa328fcd948d5308ffc0acd4d1ec091934c11bff072a18541e",
+        "credit_note": "Music: The Longest Journey by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+        "id": "nakarada-the-longest-journey",
+        "seasons": [
+          "autumn"
+        ]
+      },
+      "role": "base",
+      "reason": "Long Celtic medieval fantasy piece tagged relaxed and exciting; travelling-bard base variety.",
+      "source_path": "/home/irvan/airaider-data/music-replacement/nakarada-extra/originals/the-longest-journey.mp3",
+      "source_metadata": {
+        "genres": [
+          "Fantasy",
+          "Celtic",
+          "Medieval"
+        ],
+        "moods": [
+          "relaxed",
+          "exciting",
+          "neutral"
+        ],
+        "html_sha256": "5b612d058382e39f5066c4f000b3759fde96718f5e1d81ded0a56d42c54d4ba5",
+        "basis": "Official primary-page genre and mood metadata; not auditioned and audio not supplied to AI."
+      }
+    }
+  ],
+  "pending_musmus": [
+    "Saraswati (official ads/download gate did not deliver original)"
+  ],
+  "reserve_musmus": [
+    "The Embracing Earth (22.55s authored loop; not installed in this batch)"
+  ]
+}

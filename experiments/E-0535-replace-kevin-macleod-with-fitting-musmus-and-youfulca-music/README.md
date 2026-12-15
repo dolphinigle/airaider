@@ -21,7 +21,14 @@ Independent catalog curation runs under airaider-data/music-replacement/{musmus,
 
 ## Result
 
-Pending.
+Private candidate assembled: 50 new originals (14 MusMus, 27 YouFulca, nine Nakarada), 21 new hold recordings, 14 existing exploration recordings reused at the hold, and 19 new quest scores assigned to existing named sites. All122 MacLeod recordings are absent. Candidate totals are717 distinct recordings and379 hold recordings, with spring102/summer101/autumn88/winter88. The older100-per-season requirement needs an explicit designer ruling before publication; the fit-first question is pending asynchronously. No live music has changed yet.
+
+MusMus originals were obtained by genuine publisher download buttons in ordinary headed Chrome with displayed ads, after the headless route received no-fill notices. Original hashes and author tags remain private. Saraswati’s original remains genuinely unavailable and is not installed; Embracing Earth is retained as a downloaded reserve because its authored loop body is22.55s. No mirrors, streaming extraction, ad-state spoofing or music-model analysis were used.
+
+All50 selected originals were hash-verified and mastered to48kHz stereo Vorbis in private staging. Hold pieces retain complete recordings. The28 custom exploration/battle records use sample-accurate author loop bodies through existing trim fields. New regular/exploration target−19LUFS, combat−14LUFS; all50 completed mastering/true-peak/format/duration checks, and all10 newbattle entrances pass. The master receipts are raw/masters.json. Full candidate decode/check and exported playback remain in progress.
+
+The exact primary terms are explicit per game-only recording; both v5 Settings and Godot credit renderers now honor license_url. The asset repository’s actual current visibility is private (gh repo view), correcting the earlier public-repository assumption. Verify this again at publication. New media stays within game-only terms; no public asset upload is authorized.
+
 
 ## Verdict
 
