@@ -1,5 +1,7 @@
 # Offline merc art
 
+After production, follow the [private source archive handoff](../../../tools/art-archive/README.md) for completed sets, including holds. Restore original PNGs before a replay.
+
 `mapping.json` maps the race and gender, top skill, and canonical primary archetype to one look ID. The race keys use the art spelling `catkin`, and skill keys use lowercase with hyphens. `looks.json` contains the concept and its source references. The E-0450 table builder generates both files. `installed.json` lists verified sets that can be used in the game. Asset bases are relative to the public asset root.
 
 Combat uses `style-mapping.json` to share six slots per race, gender and fighting style within the unit's actual combat class. Each style row stores the six concept IDs, the current archetype assignment digits and the original three-slot assignment digits. A null ID points to the style's stock set. Pending art can show a compatible installed look from the same style. The archived E-0450 combat rows and E-0473 concepts keep their source identities.

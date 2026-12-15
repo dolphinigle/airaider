@@ -1,5 +1,7 @@
 # Offline thrall art
 
+After production, follow the [private source archive handoff](../../../tools/art-archive/README.md) for completed sets, including holds. Restore original PNGs before a replay.
+
 [D-1253](../../../docs/decisions/D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) gives each race, gender and top skill five shared looks. Combat classes share their looks across styles. The disposition table maps all thirty dispositions, including the Dangerous → Violent alias. [Schema](schema.md) documents the written concept, fourteen poses, restraints and stock source references. [E-0497](../../../experiments/E-0497-five-shared-thrall-concepts-and-pose-tables-with-thirty-disp/README.md) covers the table audit and pilot.
 
 Designer-picked live art can add a shared option after the five authored looks. Retain its exact art and spec, add its record to `looks.json` with `designerApproved: true` and `approvedDispositions`, and register delivered files in `../merc-looks/installed.json`. The builder preserves these additions after auditing the original five; it validates their disposition/restraint eligibility and keeps every original option. The runtime uses only the selected disposition's installed set, falling back to the existing stock art when it is unavailable. Preserve the look in the live inspiration pool as well (D-1103 point 1369).

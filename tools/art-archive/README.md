@@ -1,0 +1,61 @@
+# Offline art archive
+
+[D-1269](../../docs/decisions/D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) keeps exact, uncut source PNGs recoverable outside the game. The game reads published WebPs in `airaider-assets`. Building and playing require no cloud credentials. A completed run can include holds. Archiving an image does not approve it for play.
+
+## One-time setup on the art machine
+
+1. Create a [private B2 bucket](https://www.backblaze.com/docs/cloud-storage-create-and-manage-buckets) dedicated to this project. Use lowercase letters, numbers and hyphens for the name. Keep the bucket name and **Endpoint**. Leave automatic deletion of current files off.
+2. Create a [standard application key](https://www.backblaze.com/docs/cloud-storage-application-keys) scoped to just that bucket, **Read and Write**, file name prefix `airaider-art/` including the trailing slash. Leave **Allow List All Bucket Names** off. Store the key ID and the one-time application key in a password manager. The web console's write permission can also allow deletion. Protect this credential.
+3. From the checkout run `python3 tools/art-archive/archive.py setup` in a private terminal. Enter the settings at the prompts. Never put keys in chat, command arguments, environment files in the checkout or logs. The machine-local configuration is `~/.config/airaider/art-b2.json` with mode 0600. Never print this file. Setup saves the configuration locally. A restore trial tests actual access.
+
+Use Python 3.10+ on Linux and AWS CLI v2. The tool runs the CLI against the B2 S3 endpoint with isolated credentials. Never use the default AWS profile, change global settings or use a generic sync command. Stay under `airaider-art/v1/`. There is no remote delete operation. Use a single archive writer across hosts. The installed CLI checks existence before writing and cannot atomically exclude a competing writer.
+
+## Each art handoff
+
+At the end of each unit-art batch, report which jobs are terminal, publication and hold counts, eligible original count, archive status and remaining disk space. Check the task's authorization before transferring art externally. Report any pending cloud step with the cohort path in the local board. Keep working on unrelated approved tasks if the archive is unavailable. Never infer publication, archival or permission to delete from a finished queue.
+
+Use a completed, idle cohort with E-0508-style source receipts. A plan reads only local files. New queues should produce the same role outcomes and terminal records. Other layouts, including older enemies and locations, need an explicit, tested mapping from admitted sources to their hashes before transfer. Never recurse over raw trees for upload. Keep logs, reference material, templates, prompts, specs, receipts, and generated review boards local. Keep the exact published game copies in the assets repo.
+
+Run from the project root. For the completed E-0508 mercs use the inherited v5 work directory, even though controller v10 completed it. For the next cohort replace the work path and choose a new archive directory per run.
+
+```bash
+archive=tools/art-archive/archive.py
+work=$(realpath experiments/E-0508-*/raw/fresh-production-v5/work)
+plans="$HOME/airaider-data/art-archive/e0508-merc"
+mkdir -p -m 700 "$plans"
+python3 "$archive" plan "$work" --limit 1 --out "$plans/trial.json"
+```
+
+Plan outputs are create-only. If a plan already exists, check the root and use the saved plan when it still matches the job. Inspect the trial plan for a receipt-matched source. With authorization, test the entire path first.
+
+```bash
+python3 "$archive" upload "$plans/trial.json"
+python3 "$archive" list
+# Copy the returned manifest digest, then test discovery without the local plan.
+read -r -p "Trial manifest digest " trial_digest
+python3 "$archive" restore "$trial_digest" --to "$plans/trial-restored"
+```
+
+Use an absent destination for each restore. Compare the returned files with the originals by relative path and SHA-256. Once verified, plan the whole cohort. Reconcile counts, held items and bytes against the run before uploading.
+
+```bash
+python3 "$archive" plan "$work" --out "$plans/all.json"
+python3 "$archive" upload "$plans/all.json"
+```
+
+The tool keys the original bytes by SHA-256 and reads them back before committing the remote manifest. On interruption, rerun the same upload with the same unchanged plan. Stop on mismatches, missing credentials, or authorization errors. Never overwrite an unexpected object, retry a generation, or call a vision model to recover a missing file.
+
+## Restore and space reclamation
+
+Record the cohort, manifest digest, counts, verified bytes and restore-test result in the experiment handover. Local plans contain the source root. The portable remote index contains relative paths, sizes and hashes. Record the verified digest separately so another machine can select and verify the right archive.
+
+```bash
+python3 tools/art-archive/archive.py list
+mkdir -p -m 700 "$HOME/airaider-data/recovery"
+read -r -p "Verified manifest digest " digest
+python3 tools/art-archive/archive.py restore "$digest" --to "$HOME/airaider-data/recovery/$digest"
+```
+
+A restore stages PNGs in a fresh tree. For replay, match each original to the recorded role hash and return it to the original relative path under the correct work root. Never overwrite conflicting files. Keep the original receipts and other inputs, including the splash used as the reference for the sheet. Preserve all holds and the one-read rule.
+
+**Uploading leaves local files in place.** To reclaim space, separately agree on the exact scope. First confirm a completed, inactive cohort, a verified remote manifest, a successful independent restore, matching current local hashes and recoverability of any hardlinked originals. Stop if any active worker or recovery process needs the files. Shared raw storage affects every clone. Only count actual free-space change. Never remove cache trees, receipts, held evidence, or game files as a shortcut. An off-machine original with no remaining local copy would be the only copy. Decide whether to retain a second backup before eviction.

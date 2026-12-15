@@ -1122,4 +1122,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1266](D-1266-future-offline-merc-and-thrall-visual-reviews-flag-clearly-v.md) | Future offline merc and thrall visual reviews flag clearly visible defects | accepted | designer | 2026-12-13 |
 | [D-1267](D-1267-fresh-offline-thrall-collar-descriptions-vary-the-loose-word.md) | Fresh offline thrall collar descriptions vary the loose wording | accepted | designer | 2026-12-13 |
 | [D-1268](D-1268-v6-has-no-perceptible-lag-a-responsiveness-budget-and-the-en.md) | v6 has no perceptible lag: a responsiveness budget and the engine rules that keep it | accepted | designer | 2026-12-14 |
+| [D-1269](D-1269-archive-completed-offline-unit-art-originals-in-private-back.md) | Archive completed offline unit art originals in private Backblaze B2 storage | accepted | codex | 2026-12-15 |
 <!-- index:end -->
