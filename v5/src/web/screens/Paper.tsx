@@ -60,6 +60,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             <EventPic pic={f.pic!} good={f.good !== false} icon={ICON_OF(f)} cast={castOf(s, f.people)} />
             <div className="pp-hero-foot">
               <p className="pp-hero-line">{f.line}</p>
+              {f.why && <p className="pp-why" data-testid="paper-why"><b>Why:</b> {f.why}</p>}
               <Chips chips={f.chips} size="md" />
               {path && <button type="button" className="btn go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button>}
             </div>
@@ -80,6 +81,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
                 <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h3>
                 <Chips chips={f.chips} />
                 <p className="pp-line">{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
+                {f.why && <p className="pp-why" data-testid="paper-why"><b>Why:</b> {f.why}</p>}
                 {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
                 {path && <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button>}
                 {f.comment && <Says s={s} c={f.comment} good={f.good !== false} />}
@@ -94,7 +96,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
                 <li key={k} className={`pp-tile ${n.good === false ? 'bad' : 'good'}`} data-testid="paper-news">
                   {/* D-1147: a solo moment shows its merc with a thought bubble */}
                   {one.length ? <MomentScene units={one} good={n.good !== false} marks={[soloMark(n.id)]} speed={speed} small testid="paper-solo-scene" /> : <span className="pp-tic" aria-hidden="true">{ICON_OF(n)}</span>}
-                  <span className="pp-tbody"><b className="pp-tt">{n.title}</b><Chips chips={n.chips} /><span className="pp-line">{n.line}{n.gave && !n.id.startsWith('solo.') ? ` ${n.gave}` : ''}</span></span>
+                  <span className="pp-tbody"><b className="pp-tt">{n.title}</b><Chips chips={n.chips} /><span className="pp-line">{n.line}{n.gave && !n.id.startsWith('solo.') ? ` ${n.gave}` : ''}</span>{n.why && <span className="pp-why" data-testid="paper-why"><b>Why:</b> {n.why}</span>}</span>
                 </li>
               );
             })}</ul>

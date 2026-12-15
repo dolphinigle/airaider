@@ -42,6 +42,8 @@ E-0515's rough list (1,027) was written star by star and left gaps (pairs, mercs
 
 The writers' open points (for the designer's read): a battle item is never stocked (D-0993), so its stories give its goods; the 2★ Skill XP items are sized as growing gifts, under a real item's worth; a potion a star under the tier's is worth about 9% at Lv 9, under the 3★ band; the row 16 items have fixed stars; thrall dreads priced as a merc need's week; "the tenth merc" and a lesson's Trainer being a thrall read data outside the written trigger list; the favour price (row 24) is still owed.
 
+- **The triggers in game (D-1103 point 1573):** `why.py` copies each event's authored `triggers` (list/, derive/) verbatim to `v5/src/engine/data/pools/event-why.json`; the engine fills the cast and realms (fire.ts `whyLine`) and the paper prints them under the event's line as "Why: …".
+
 ## Verdict
 
 The full list can be written to the rules at this size with variations, and fills E-0515's gaps (every family spans the stars its effects reach; Needs from 1★; Unknowns at every star). Next: the designer reads tab 10; then the derive pass (AI descriptions, the four offline texts, the picture prompts) and the pictures on the Batch API.

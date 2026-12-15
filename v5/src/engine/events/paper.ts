@@ -30,6 +30,7 @@ export interface PaperItem {
   id: string; title: string; line: string; star: number; good?: boolean; gave?: string; comment?: { unit: string; name: string; line: string; face?: string };
   people?: string[]; // the units it names (D-1147: a solo moment's scene)
   pic?: string; // D-1103 point 1540: a list event's picture key
+  why?: string; // D-1103 point 1573: what made it fire, in words ('winter · Ana is a southerner')
   chips: EventChip[]; // D-1187: its facts as chips (the banner's: the effect and its weeks, what it gave; a solo moment's moodlet)
 }
 /** D-1187: `chips` the effect and the weeks left; `staff` and `stock` the answer's facts as data where it has them (a building's workers and
@@ -62,7 +63,7 @@ export interface PaperMoment { names: string[]; ids: string[]; good: boolean; li
 const item = (s: GameState, e: PostedEvent): PaperItem => ({
   id: e.id, title: e.title, line: e.line, star: e.star, ...(e.good != null ? { good: e.good } : {}), ...(e.gave ? { gave: e.gave } : {}),
   ...(e.comment ? { comment: { ...e.comment, name: nameOf(s, e.comment.unit) } } : {}), ...(e.people?.length ? { people: e.people } : {}),
-  chips: itemChips(s, e), ...(e.pic ? { pic: e.pic } : {}),
+  chips: itemChips(s, e), ...(e.pic ? { pic: e.pic } : {}), ...(e.why ? { why: e.why } : {}),
 });
 /** D-1187: an item's chips: the banner's (a condition, a gift); a moodlet's (a solo moment's, a mood event's: its Morale points and weeks); a
  *  threat's (its camp on the board and its deadline, what it takes). */
@@ -218,9 +219,10 @@ export function paperLines(s: GameState): string[] {
   if (!v.front.length && !v.news.length) out.push('  A quiet week: no headlines.');
   for (const f of v.front) {
     out.push(`  ${f.good === false ? '[BAD]' : '[GOOD]'} ${f.title} ${STAR(f.star)}: ${f.line}${f.gave ? ` ${f.gave}` : ''}`);
+    if (f.why) out.push(`    Why: ${f.why}`); // D-1103 point 1573
     if (f.comment) out.push(`    ${f.comment.name}: "${f.comment.line}"`);
   }
-  for (const n of v.news) out.push(`  News: ${n.title}: ${n.line}${n.gave ? ` ${n.gave}` : ''}`);
+  for (const n of v.news) out.push(`  News: ${n.title}: ${n.line}${n.gave ? ` ${n.gave}` : ''}`, ...(n.why ? [`    Why: ${n.why}`] : []));
   out.push('', 'THIS WEEK (the conditions in force)');
   if (!v.thisWeek.length) out.push('  No conditions in force.');
   for (const c of v.thisWeek) out.push(`  ${c.good ? '+' : '-'} ${c.name}: ${c.text} (${c.left}; from ${c.source})`, `      ${c.answer}`);

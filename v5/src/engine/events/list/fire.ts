@@ -18,8 +18,10 @@ import type { GameEvent, GameState, Merc, PostedEvent } from '../../types';
 import { allUnits, hash, hashPick } from '../../util';
 import { FACTION } from '../../data/factions';
 import NEWS_JSON from '../../data/pools/event-news.json';
+import WHY_JSON from '../../data/pools/event-why.json';
 import { seedRng, float, chance } from '../../rng';
 import { genderOf } from '../../relations/kin';
+import { baseBiome } from '../../world/map';
 import { postEvent } from '../post';
 import { LIST_BY_ID, LIST_EVENTS, ListCtx, fits, type Binding, type ListEvent } from './when';
 import { ROWS_NOT_BUILT, applyGive } from './give';
@@ -85,6 +87,21 @@ export function newsLine(s: GameState, e: ListEvent, b: Binding): string {
   return x.replace(/(^|[.!?]\s+)(\p{Ll})/gu, (_, p: string, c: string) => p + c.toUpperCase()); // a realm opening a sentence
 }
 
+const WHY = WHY_JSON as Record<string, string[]>;
+/** D-1103 point 1573 (the designer: "for events, you need to also say the requirements, if any, of that. e.g., "smart merc in library"
+ *  etc. its fun for player to know what tirggers it."): what made the event fire, its authored trigger phrases (data/pools/event-why.json,
+ *  E-0516 why.py) with the cast and the realms filled: "{A} Clever" reads "Ana is Clever", "{A} works at the Farm" "Ana works at the Farm";
+ *  "the fort's biome: marsh or plains" names the fort's own.
+ *  Joined with " · "; '' for an event with none. */
+export function whyLine(s: GameState, e: Pick<ListEvent, 'id'>, b: Binding): string {
+  const who = (r: 'A' | 'B'): string => unitOf(s, b[r])?.name ?? 'someone', bio = baseBiome(s);
+  return (WHY[e.id] ?? []).map(x => x
+    .replace(/^the fort's biome: (.+)$/, (all, xs: string) => (xs.split(/,? or |, /).includes(bio) ? `the fort's biome: ${bio}` : all)) // the one it is
+    .replace(/^\{([AB])\}( ?)(.*)$/u, (_, r: 'A' | 'B', sp: string, rest: string) => `${who(r)}${!sp || /^(works|has|holds|levelled)\b/.test(rest) ? '' : rest.startsWith('a year in') ? ' has been' : ' is'}${sp}${rest}`)
+    .replace(/\{A\}/g, who('A')).replace(/\{B\}/g, who('B')).replace(/\{faction\}/g, realm(b.faction)).replace(/\{other\}/g, realm(b.other)))
+    .join(' · ');
+}
+
 /** Fire one list event now: its effects (applyGive), its post with the take's title and line, its picture key and its cast. */
 export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]): PostedEvent {
   const before = new Set((s.events?.conds ?? []).map(c => `${c.id}:${c.target ?? ''}:${c.week}`));
@@ -95,13 +112,13 @@ export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]
   const nm = (x: string): string => x.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone'); // the take's cast slots
   // D-1103 point 1564: the take's title, and the event's news (one of its written news lines, dealt), not the take's picture line
   const t = { t: nm(t0.t), l: newsLine(s, e, b) };
-  const people = [b.A, b.B].filter((x): x is string => !!x);
+  const people = [b.A, b.B].filter((x): x is string => !!x), why = whyLine(s, e, b);
   const st = (s.events ??= { active: [], past: [] });
   st.listDue = { id: e.id, week: s.week, b };
   (st.listPast ??= []).push({ id: e.id, week: s.week });
   st.listPast = st.listPast.filter(p => s.week - p.week < P.events.listRepeat.high);
   return postEvent(s, { id: e.id, poster: 'director', class: 'headline', star: e.star, title: t.t, line: t.l, good: e.good, start: true, pic: `${e.id}-t${k + 1}`,
-    ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' '), gaves: lines } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}) }, ev);
+    ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' '), gaves: lines } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}), ...(why ? { why } : {}) }, ev);
 }
 
 /** D-1103 point 1549: the week's list event's other rows, on the real state once the week has opened (week/index.ts startNextWeek, after a

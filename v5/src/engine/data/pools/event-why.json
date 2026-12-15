@@ -1,0 +1,8691 @@
+{
+"BU-001": [
+"spring",
+"the Farm stands"
+],
+"BU-002": [
+"spring",
+"the Farm stands",
+"the fort's biome: plains or hills"
+],
+"BU-003": [
+"summer",
+"the Farm's Fertilizing toggle on"
+],
+"BU-004": [
+"the Farm stands",
+"the fort's biome: hills or tundra"
+],
+"BU-005": [
+"summer",
+"the fort's biome: jungle",
+"the Farm stands"
+],
+"BU-006": [
+"summer",
+"the fort's biome: tundra or taiga",
+"the Farm stands"
+],
+"BU-007": [
+"spring",
+"the Pasture stands"
+],
+"BU-008": [
+"the Pasture stands"
+],
+"BU-009": [
+"the Pasture's Salt Lick toggle on"
+],
+"BU-010": [
+"summer",
+"the fort's biome: hills or tundra",
+"the Pasture stands"
+],
+"BU-011": [
+"the fort's biome: mountains or jungle",
+"the Pasture stands"
+],
+"BU-012": [
+"spring",
+"the Pasture at tier 2 or higher"
+],
+"BU-013": [
+"winter",
+"the Hunter's Lodge stands"
+],
+"BU-014": [
+"autumn",
+"the Hunter's Lodge's Snares toggle on"
+],
+"BU-015": [
+"autumn",
+"the fort's biome: forest or taiga",
+"the Hunter's Lodge stands"
+],
+"BU-016": [
+"summer",
+"the fort's biome: riverlands or waterside",
+"the Hunter's Lodge stands"
+],
+"BU-017": [
+"the Hunter's Lodge's Cage Traps toggle on",
+"the fort's biome: forest or taiga"
+],
+"BU-018": [
+"the Colosseum stands",
+"the Hunter's Lodge stands"
+],
+"BU-019": [
+"summer",
+"the fort's biome: savanna",
+"the Hunter's Lodge stands"
+],
+"BU-020": [
+"summer",
+"the Work Yard stands"
+],
+"BU-021": [
+"spring",
+"the Work Yard's Work Boots toggle on"
+],
+"BU-022": [
+"autumn",
+"the fort's biome: waterside",
+"the Work Yard stands"
+],
+"BU-023": [
+"the fort's biome: savanna",
+"the Work Yard stands"
+],
+"BU-024": [
+"winter",
+"the fort's biome: tundra or taiga",
+"the Work Yard stands"
+],
+"BU-025": [
+"the fort's biome: desert",
+"the Work Yard stands"
+],
+"BU-026": [
+"the fort's biome: marsh",
+"the Work Yard stands"
+],
+"BU-027": [
+"the Mine's Candles toggle on"
+],
+"BU-028": [
+"spring",
+"the Mine stands"
+],
+"BU-029": [
+"the fort's biome: volcanic",
+"the Mine stands"
+],
+"BU-030": [
+"the fort's biome: forest",
+"the Mine stands"
+],
+"BU-031": [
+"the Mine's Blasting toggle on"
+],
+"BU-032": [
+"the Mine's Blasting toggle on",
+"summer"
+],
+"BU-033": [
+"the Mine stands",
+"the Museum stands"
+],
+"BU-034": [
+"autumn",
+"the Workshop stands"
+],
+"BU-035": [
+"spring",
+"the fort's biome: marsh or jungle",
+"the Workshop stands"
+],
+"BU-036": [
+"the Workshop's Blueprints toggle on"
+],
+"BU-037": [
+"the Workshop's Iron Tools toggle on"
+],
+"BU-038": [
+"autumn",
+"the Tailor stands"
+],
+"BU-039": [
+"summer",
+"the Tailor stands"
+],
+"BU-040": [
+"the Tailor's Dye Vats toggle on"
+],
+"BU-041": [
+"the Tailor's Fulling toggle on",
+"summer"
+],
+"BU-042": [
+"winter",
+"the Smithy stands"
+],
+"BU-043": [
+"summer",
+"the fort's biome: desert or volcanic",
+"the Smithy stands"
+],
+"BU-044": [
+"the Smithy's Coal Hearth toggle on"
+],
+"BU-045": [
+"the Smithy stands"
+],
+"BU-046": [
+"the Smithy's Smith's Gloves toggle on"
+],
+"BU-047": [
+"the Alchemy Lab's Crucibles toggle on"
+],
+"BU-048": [
+"summer",
+"the Alchemy Lab stands"
+],
+"BU-049": [
+"the Alchemy Lab's Catalysts toggle on"
+],
+"BU-050": [
+"spring",
+"the fort's biome: jungle or forest",
+"the Apothecary stands"
+],
+"BU-051": [
+"the Apothecary's Wooden Mortars toggle on"
+],
+"BU-052": [
+"autumn",
+"the fort's biome: marsh or riverlands",
+"the Apothecary stands"
+],
+"BU-053": [
+"winter",
+"the Kitchen's Firewood toggle on"
+],
+"BU-054": [
+"autumn",
+"the Kitchen stands"
+],
+"BU-055": [
+"summer",
+"the Kitchen's Ice Cellar toggle on"
+],
+"BU-056": [
+"the Kitchen stands",
+"a big pile of grain in the stores"
+],
+"BU-057": [
+"the Brewery's Priming Sugar toggle on"
+],
+"BU-058": [
+"summer",
+"the Brewery stands"
+],
+"BU-059": [
+"spring",
+"the Brewery stands"
+],
+"BU-060": [
+"summer",
+"the Brewery's Bottling toggle on"
+],
+"BU-061": [
+"spring",
+"the Shrine stands"
+],
+"BU-062": [
+"summer",
+"the Shrine stands"
+],
+"BU-063": [
+"a holy day",
+"the Shrine stands"
+],
+"BU-064": [
+"the Shrine's Prayer Scrolls toggle on",
+"the Scriptorium stands"
+],
+"BU-065": [
+"the fort's biome: volcanic or mountains",
+"the Mage Tower stands"
+],
+"BU-066": [
+"summer",
+"the Mage Tower stands"
+],
+"BU-067": [
+"autumn",
+"the Mage Tower stands"
+],
+"BU-068": [
+"the Mage Tower's Gem Foci toggle on"
+],
+"BU-069": [
+"summer",
+"the Scriptorium stands"
+],
+"BU-070": [
+"autumn",
+"the fort's biome: marsh or jungle",
+"the Scriptorium stands"
+],
+"BU-071": [
+"winter",
+"the Scriptorium's Candlelight toggle on"
+],
+"BU-072": [
+"winter",
+"the fort's biome: tundra or taiga",
+"the Scriptorium stands"
+],
+"BU-073": [
+"spring",
+"the Atelier stands"
+],
+"BU-074": [
+"the Atelier's Pigments toggle on"
+],
+"BU-075": [
+"a Clumsy unit",
+"works at the Atelier"
+],
+"BU-076": [
+"the Atelier stands",
+"a Very Handsome or Very Beautiful unit in the company"
+],
+"BU-077": [
+"autumn",
+"the Mess Hall stands"
+],
+"BU-078": [
+"the Tavern's Mead toggle on"
+],
+"BU-079": [
+"winter",
+"the Bathhouse's Salt scrub toggle on"
+],
+"BU-080": [
+"winter",
+"the Bathhouse stands"
+],
+"BU-081": [
+"spring",
+"the Laundry stands"
+],
+"BU-082": [
+"autumn",
+"the fort's biome: marsh or riverlands",
+"the Laundry stands"
+],
+"BU-083": [
+"the Infirmary stands",
+"the Laundry stands"
+],
+"BU-084": [
+"the Common Room's Games toggle on"
+],
+"BU-085": [
+"winter",
+"the Dormitory stands"
+],
+"BU-086": [
+"spring",
+"the Dormitory's Plank bunks toggle on"
+],
+"BU-087": [
+"summer",
+"the Dormitory stands"
+],
+"BU-088": [
+"summer",
+"the Mess Hall stands"
+],
+"BU-089": [
+"summer",
+"the Tavern stands"
+],
+"BU-090": [
+"the Tavern stands"
+],
+"BU-091": [
+"spring",
+"the Infirmary stands"
+],
+"BU-092": [
+"winter",
+"the Common Room stands"
+],
+"BU-093": [
+"summer",
+"the Bathhouse stands"
+],
+"BU-094": [
+"summer",
+"the Laundry's Hats toggle on"
+],
+"BU-095": [
+"the Port stands",
+"the Workshop stands"
+],
+"BU-096": [
+"the Library's Reading Room toggle on",
+"the Apothecary stands"
+],
+"BU-097": [
+"the Zoo stands",
+"the Farm stands",
+"spring"
+],
+"BU-098": [
+"the Salon stands",
+"the Tailor stands"
+],
+"BU-099": [
+"the Armory's Oiling toggle on",
+"the Smithy stands"
+],
+"BU-100": [
+"the Tournament Grounds stand",
+"the Workshop stands"
+],
+"BU-101": [
+"spring",
+"the fort's biome: riverlands or waterside",
+"the Farm stands"
+],
+"BU-102": [
+"spring",
+"the fort's biome: riverlands or marsh",
+"the Farm stands"
+],
+"BU-103": [
+"summer",
+"the Farm's Fertilizing toggle on",
+"the Farm at tier 2 or higher"
+],
+"BU-104": [
+"summer",
+"the fort's biome: jungle or riverlands",
+"the Farm stands"
+],
+"BU-105": [
+"summer",
+"the fort's biome: savanna or desert",
+"the Farm stands"
+],
+"BU-106": [
+"spring",
+"the fort's biome: forest or taiga",
+"the Hunter's Lodge stands"
+],
+"BU-107": [
+"winter",
+"the fort's biome: plains or riverlands",
+"the Hunter's Lodge stands"
+],
+"BU-108": [
+"spring",
+"the Pasture stands"
+],
+"BU-109": [
+"spring",
+"the fort's biome: marsh or riverlands",
+"the Pasture stands"
+],
+"BU-110": [
+"summer",
+"the fort's biome: desert or marsh",
+"the Work Yard stands"
+],
+"BU-111": [
+"winter",
+"the fort's biome: tundra or taiga",
+"the Work Yard stands"
+],
+"BU-112": [
+"the Mine's Blasting toggle on",
+"the Mine at tier 3 or higher"
+],
+"BU-113": [
+"the Mine at tier 3 or higher",
+"the fort's biome: mountains or hills"
+],
+"BU-114": [
+"summer",
+"the fort's biome: desert or waterside",
+"the Mine stands"
+],
+"BU-115": [
+"autumn",
+"the Hunter's Lodge's Snares toggle on",
+"the fort's biome: savanna or plains"
+],
+"BU-116": [
+"two factions at War",
+"the Smithy stands"
+],
+"BU-117": [
+"winter",
+"the Smithy at tier 2 or higher"
+],
+"BU-118": [
+"a Patient unit",
+"works at the Brewery"
+],
+"BU-119": [
+"summer",
+"the fort's biome: desert, savanna or jungle",
+"the Brewery stands"
+],
+"BU-120": [
+"a Gregarious unit",
+"works at the Kitchen"
+],
+"BU-121": [
+"autumn",
+"a Lazy unit",
+"works at the Kitchen"
+],
+"BU-122": [
+"the Salon stands",
+"a Courtier by background",
+"works at the Tailor"
+],
+"BU-123": [
+"the Atelier at tier 2 or higher",
+"a Very Handsome or Very Beautiful unit in the company"
+],
+"BU-124": [
+"a holy day",
+"the Shrine at tier 2 or higher"
+],
+"BU-125": [
+"a Fickle unit",
+"works at the Mage Tower"
+],
+"BU-126": [
+"summer",
+"the Scriptorium at tier 2 or higher"
+],
+"BU-127": [
+"autumn",
+"the fort's biome: marsh or jungle",
+"the Scriptorium's Candlelight toggle on"
+],
+"BU-128": [
+"spring",
+"the fort's biome: jungle or forest",
+"the Apothecary at tier 2 or higher"
+],
+"BU-129": [
+"autumn",
+"the fort's biome: forest or taiga",
+"the Workshop stands"
+],
+"BU-130": [
+"the fort's biome: volcanic or mountains",
+"the Mage Tower at tier 2 or higher"
+],
+"BU-131": [
+"a Clever unit",
+"works at the Alchemy Lab"
+],
+"BU-132": [
+"a Dim unit",
+"works at the Apothecary"
+],
+"BU-133": [
+"the Workshop stands",
+"the fort's biome: jungle or marsh"
+],
+"BU-134": [
+"the fort's biome: volcanic",
+"the Bathhouse stands"
+],
+"BU-135": [
+"spring",
+"the fort's biome: marsh or riverlands",
+"the Laundry stands"
+],
+"BU-136": [
+"autumn",
+"the Tavern's Beer toggle on"
+],
+"BU-137": [
+"autumn",
+"the fort's biome: riverlands or marsh",
+"the Dormitory stands"
+],
+"BU-138": [
+"winter",
+"the Infirmary stands"
+],
+"BU-139": [
+"winter",
+"the Common Room at tier 2 or higher"
+],
+"BU-140": [
+"the Mess Hall's Meal toggle on",
+"the Kitchen at tier 2 or higher"
+],
+"BU-141": [
+"summer",
+"the fort's biome: jungle",
+"the Farm stands"
+],
+"BU-142": [
+"summer",
+"the fort's biome: hills or tundra",
+"the Pasture at tier 2 or higher"
+],
+"BU-143": [
+"the fort's biome: mountains",
+"the Mine stands"
+],
+"BU-144": [
+"the fort's biome: forest",
+"the Mine at tier 2 or higher"
+],
+"BU-145": [
+"autumn",
+"the fort's biome: waterside or riverlands",
+"the Hunter's Lodge stands"
+],
+"BU-146": [
+"summer",
+"the fort's biome: savanna",
+"the Work Yard stands"
+],
+"BU-147": [
+"summer",
+"the fort's biome: jungle",
+"the Pasture stands"
+],
+"BU-148": [
+"summer",
+"the fort's biome: desert or volcanic",
+"the Farm stands"
+],
+"BU-149": [
+"summer",
+"the Kitchen's Ice Cellar toggle on",
+"the Kitchen at tier 4"
+],
+"BU-150": [
+"winter",
+"the Brewery's Lagering toggle on"
+],
+"BU-151": [
+"autumn",
+"the fort's biome: plains or riverlands",
+"the Farm stands"
+],
+"BU-152": [
+"spring",
+"the fort's biome: mountains or hills",
+"the Mine stands"
+],
+"BU-153": [
+"summer",
+"the fort's biome: tundra or taiga"
+],
+"BU-154": [
+"spring",
+"the fort's biome: hills or plains",
+"the Farm stands"
+],
+"BU-155": [
+"summer",
+"the fort's biome: savanna or desert"
+],
+"BU-156": [
+"spring",
+"the fort's biome: mountains or hills",
+"the Mine stands"
+],
+"BU-157": [
+"the fort's biome: volcanic"
+],
+"BU-158": [
+"summer",
+"the fort's biome: jungle"
+],
+"BU-159": [
+"spring",
+"the fort's biome: tundra or taiga"
+],
+"BU-160": [
+"autumn",
+"the fort's biome: forest",
+"the Hunter's Lodge stands"
+],
+"BU-161": [
+"spring",
+"the fort's biome: riverlands",
+"the Farm at tier 2 or higher"
+],
+"BU-162": [
+"spring",
+"the fort's biome: riverlands or waterside"
+],
+"BU-163": [
+"spring",
+"the fort's biome: jungle or marsh"
+],
+"BU-164": [
+"the fort's biome: desert"
+],
+"BU-165": [
+"winter",
+"the fort's biome: mountains or hills",
+"the Smithy stands"
+],
+"BU-166": [
+"summer",
+"the fort's biome: plains"
+],
+"BU-167": [
+"spring",
+"the Farm's Steel Ploughs toggle on"
+],
+"BU-168": [
+"the Mine's Hoists toggle on"
+],
+"BU-169": [
+"the Workshop's Lightning Lathes toggle on"
+],
+"BU-170": [
+"the Smithy's Fire Forge toggle on"
+],
+"BU-171": [
+"the Tailor's Mechanical Looms toggle on"
+],
+"BU-172": [
+"spring",
+"the Pasture's Blessed Herd toggle on"
+],
+"BU-173": [
+"summer",
+"the Apothecary's Tinctures toggle on"
+],
+"BU-174": [
+"winter",
+"the Kitchen at tier 3 or higher"
+],
+"BU-175": [
+"the Atelier's Lapis Blue toggle on",
+"two factions in a Trade alliance"
+],
+"BU-176": [
+"spring",
+"the Shrine at tier 2 or higher"
+],
+"BU-177": [
+"winter",
+"the Mage Tower at tier 3 or higher"
+],
+"BU-178": [
+"autumn",
+"the fort's biome: marsh or riverlands",
+"the Brewery stands"
+],
+"BU-179": [
+"the Library's Copying toggle on",
+"the Scriptorium at tier 3 or higher"
+],
+"BU-180": [
+"autumn",
+"the Hunter's Lodge at tier 2 or higher",
+"the Tailor stands"
+],
+"BU-181": [
+"autumn",
+"the Brewery at tier 3 or higher",
+"the fort's biome: hills or plains"
+],
+"BU-182": [
+"the Mine at tier 4",
+"the fort's biome: mountains or volcanic"
+],
+"BU-183": [
+"summer",
+"the fort's biome: jungle or riverlands",
+"the Farm at tier 3 or higher"
+],
+"BU-184": [
+"autumn",
+"the fort's biome: savanna or plains",
+"the Hunter's Lodge at tier 3 or higher"
+],
+"BU-185": [
+"the Tailor at tier 3 or higher",
+"favour 160 or more with the Western Kingdom"
+],
+"BU-186": [
+"two factions at War",
+"the Smithy at tier 3 or higher"
+],
+"BU-187": [
+"summer",
+"the fort's biome: desert, savanna or plains",
+"the Farm stands"
+],
+"BU-188": [
+"the Pasture at tier 2 or higher",
+"Medicine short this week"
+],
+"BU-189": [
+"the Mine at tier 3 or higher",
+"the fort's biome: forest or hills"
+],
+"BU-190": [
+"the fort's biome: jungle or marsh",
+"the Workshop at tier 2 or higher"
+],
+"CO-001": [
+"the first week of winter",
+"the fort's biome: mountains or taiga"
+],
+"CO-002": [
+"winter",
+"a southerner in the company",
+"the fort's biome: tundra or taiga"
+],
+"CO-003": [
+"summer",
+"the fort's biome: waterside or riverlands"
+],
+"CO-004": [
+"winter",
+"the fort's biome: taiga or tundra"
+],
+"CO-005": [
+"summer",
+"the fort's biome: desert or savanna"
+],
+"CO-006": [
+"summer",
+"a northerner in the company",
+"the fort's biome: desert, savanna or jungle"
+],
+"CO-007": [
+"spring",
+"the fort's biome: forest or riverlands"
+],
+"CO-008": [
+"spring",
+"an elf in the company"
+],
+"CO-009": [
+"spring",
+"the fort's biome: marsh or plains"
+],
+"CO-010": [
+"the fort's biome: volcanic"
+],
+"CO-011": [
+"winter",
+"the fort's biome: volcanic"
+],
+"CO-012": [
+"winter",
+"the Bathhouse stands"
+],
+"CO-013": [
+"autumn",
+"the fort's biome: marsh"
+],
+"CO-014": [
+"autumn",
+"the fort's biome: waterside"
+],
+"CO-015": [
+"summer",
+"the fort's biome: jungle"
+],
+"CO-016": [
+"spring",
+"the fort's biome: savanna"
+],
+"CO-017": [
+"winter",
+"the fort's biome: tundra or mountains"
+],
+"CO-018": [
+"winter",
+"the fort's biome: taiga or forest"
+],
+"CO-019": [
+"winter",
+"a wolfkin in the company",
+"the fort's biome: taiga or forest"
+],
+"CO-020": [
+"summer",
+"the fort's biome: marsh or riverlands"
+],
+"CO-021": [
+"the fort's biome: desert"
+],
+"CO-022": [
+"summer",
+"the fort's biome: mountains or hills"
+],
+"CO-023": [
+"summer",
+"the fort's biome: savanna or marsh"
+],
+"CO-024": [
+"summer",
+"the fort's biome: plains or hills"
+],
+"CO-025": [
+"autumn",
+"the fort's biome: waterside"
+],
+"CO-026": [
+"autumn",
+"the fort's biome: riverlands or jungle"
+],
+"CO-027": [
+"winter",
+"the Common Room stands",
+"the fort's biome: tundra or mountains"
+],
+"CO-028": [
+"autumn",
+"the fort's biome: plains or savanna"
+],
+"CO-029": [
+"the fort's biome: desert or savanna"
+],
+"CO-030": [
+"autumn",
+"the fort's biome: forest"
+],
+"CO-031": [
+"autumn"
+],
+"CO-032": [
+"the fort's biome: mountains or volcanic"
+],
+"CO-033": [
+"spring",
+"the fort's biome: hills or plains"
+],
+"CO-034": [
+"spring",
+"the fort's biome: tundra or taiga"
+],
+"CO-035": [
+"the new year"
+],
+"CO-036": [
+"the new year",
+"an easterner in the company"
+],
+"CO-037": [
+"a holy day",
+"the Shrine stands"
+],
+"CO-038": [
+"a holy day of a people in the company"
+],
+"CO-039": [
+"autumn",
+"the Farm stands"
+],
+"CO-040": [
+"spring",
+"the Farm stands"
+],
+"CO-041": [
+"summer",
+"a westerner in the company"
+],
+"CO-042": [
+"autumn",
+"a southerner in the company"
+],
+"CO-043": [
+"winter",
+"a northerner in the company"
+],
+"CO-044": [
+"autumn",
+"a wolfkin in the company"
+],
+"CO-045": [
+"summer",
+"a catfolk in the company"
+],
+"CO-046": [
+"winter",
+"a dragonkin in the company"
+],
+"CO-047": [
+"winter",
+"a dragonkin in the company",
+"the fort's biome: volcanic"
+],
+"CO-048": [
+"autumn",
+"an orc in the company"
+],
+"CO-049": [
+"autumn",
+"an elf in the company"
+],
+"CO-050": [
+"gold: rich"
+],
+"CO-051": [
+"gold: broke"
+],
+"CO-052": [
+"the week's quest won at Hard or Nightmare"
+],
+"CO-053": [
+"the week's quest lost"
+],
+"CO-054": [
+"a down on the week's quest"
+],
+"CO-055": [
+"a Prestige standing reached this week"
+],
+"CO-056": [
+"two factions at War"
+],
+"CO-057": [
+"two factions at War",
+"the fort's biome: plains or hills"
+],
+"CO-058": [
+"two factions in a Trade alliance",
+"the Market stands"
+],
+"CO-059": [
+"two factions in a Cold war"
+],
+"CO-060": [
+"captives held: 4 or more"
+],
+"CO-061": [
+"the Bathhouse stands",
+"Hygiene met this week"
+],
+"CO-062": [
+"Hygiene short this week"
+],
+"CO-063": [
+"the Tavern stands",
+"beer out of stock"
+],
+"CO-064": [
+"three or more level-ups this week"
+],
+"CO-065": [
+"three or more newcomers"
+],
+"CO-066": [
+"the region's danger high"
+],
+"CO-067": [
+"winter",
+"Medicine short this week"
+],
+"CO-068": [
+"winter",
+"Clothing met this week"
+],
+"CO-069": [
+"winter",
+"Quarters short this week"
+],
+"CO-070": [
+"winter",
+"Entertainment short this week"
+],
+"CO-071": [
+"summer",
+"the Tavern stands"
+],
+"CO-072": [
+"the Common Room at tier 3"
+],
+"CO-073": [
+"the Zoo stands"
+],
+"CO-074": [
+"summer",
+"the Colosseum stands"
+],
+"CO-075": [
+"spring",
+"the Garden stands"
+],
+"CO-076": [
+"a big pile of sweets in the stores"
+],
+"CO-077": [
+"winter",
+"a northerner in the company"
+],
+"CO-078": [
+"winter",
+"a dragonkin in the company",
+"the fort's biome: tundra or taiga"
+],
+"CO-079": [
+"spring",
+"a Farmer by background in the company"
+],
+"CO-080": [
+"summer"
+],
+"CO-081": [
+"autumn"
+],
+"CO-082": [
+"autumn",
+"Food short this week"
+],
+"CO-083": [
+"a holy day",
+"a Zealous unit in the company"
+],
+"CO-084": [
+"two or more newcomers"
+],
+"CO-085": [
+"a Sailor by background in the company",
+"the fort's biome: waterside"
+],
+"CO-086": [
+"autumn",
+"a Hunter by background in the company"
+],
+"CO-087": [
+"two factions at War",
+"a Soldier by background in the company"
+],
+"CO-088": [
+"the fort's biome: marsh or mountains"
+],
+"CO-089": [
+"the Mage Tower stands"
+],
+"CO-090": [
+"the Inn stands"
+],
+"CO-091": [
+"the Orc Horde at War",
+"an orc in the company"
+],
+"CO-092": [
+"the Elven Woods at War",
+"an elf in the company"
+],
+"CO-093": [
+"autumn",
+"the fort's biome: plains or riverlands"
+],
+"CO-094": [
+"summer",
+"a Laborer by background in the company"
+],
+"CO-095": [
+"summer",
+"a Prestige standing: Known in the Valley or higher"
+],
+"CO-096": [
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"CO-097": [
+"two factions at War"
+],
+"CO-098": [
+"spring",
+"the fort's biome: riverlands or marsh"
+],
+"CO-099": [
+"spring",
+"the fort's biome: plains or hills"
+],
+"CO-100": [
+"winter",
+"Medicine short this week"
+],
+"CO-101": [
+"a Smith by background in the company",
+"the Smithy at tier 2 or higher"
+],
+"CO-102": [
+"a Thief or Bandit by background in the company",
+"the region's danger high"
+],
+"CO-103": [
+"a Prestige standing reached this week",
+"a Proud unit in the company"
+],
+"CO-104": [
+"the Common Room stands",
+"a Fickle unit in the company"
+],
+"CO-105": [
+"spring"
+],
+"CO-106": [
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"CO-107": [
+"three or more newcomers"
+],
+"CO-108": [
+"two or more newcomers",
+"a unit a year in the company"
+],
+"CO-109": [
+"a holy day",
+"a Zealous unit in the company"
+],
+"CO-110": [
+"winter",
+"a northerner in the company",
+"the fort's biome: tundra or taiga"
+],
+"CO-111": [
+"spring",
+"Food met this week"
+],
+"CO-112": [
+"the Common Room's Games toggle on"
+],
+"CO-113": [
+"a Prestige standing: Talk of the Town or higher",
+"gold: rich"
+],
+"CO-114": [
+"summer",
+"a dragonkin in the company",
+"the fort's biome: desert or volcanic"
+],
+"CO-115": [
+"summer",
+"a northerner in the company",
+"the fort's biome: desert, savanna or jungle"
+],
+"CO-116": [
+"summer",
+"a Prestige standing: A Name in the Village or higher"
+],
+"CO-117": [
+"an Officer by background in the company"
+],
+"CO-118": [
+"gold: rich",
+"a Prestige standing: Talk of the Town or higher"
+],
+"CO-119": [
+"summer",
+"the Tavern stands"
+],
+"CO-120": [
+"spring",
+"Food met this week",
+"Drink met this week"
+],
+"CO-121": [
+"winter",
+"Food short this week"
+],
+"CO-122": [
+"summer",
+"an elf in the company"
+],
+"CO-123": [
+"summer",
+"a catfolk in the company",
+"the fort's biome: jungle or marsh"
+],
+"CO-124": [
+"summer",
+"the Tournament Grounds stand"
+],
+"CO-125": [
+"the Mess Hall at tier 4"
+],
+"CO-126": [
+"autumn",
+"the fort's biome: hills or savanna"
+],
+"CO-127": [
+"the Wolfkin Tribes in a Trade alliance",
+"a wolfkin in the company"
+],
+"CO-128": [
+"the Eastern Empire in a Cold war",
+"an easterner in the company"
+],
+"CO-129": [
+"summer"
+],
+"CO-130": [
+"a Prestige standing reached this week",
+"the week's quest won"
+],
+"CO-131": [
+"summer",
+"an elf in the company",
+"the fort's biome: forest or riverlands"
+],
+"CO-132": [
+"the Orc Horde at War",
+"an orc in the company",
+"the week's quest won"
+],
+"CO-133": [
+"the Elven Woods at War",
+"an elf in the company",
+"autumn"
+],
+"CO-134": [
+"spring",
+"Food met this week",
+"Hygiene met this week"
+],
+"CO-135": [
+"a Proud unit in the company",
+"a Prestige standing: Talk of the Town or higher"
+],
+"CO-136": [
+"a big pile of beer in the stores",
+"the Tavern stands"
+],
+"CO-137": [
+"the Torture Chamber stands",
+"a Kind unit in the company"
+],
+"CO-138": [
+"autumn",
+"a southerner in the company",
+"the Southern Isles in a Trade alliance"
+],
+"CO-139": [
+"summer",
+"Drink met this week"
+],
+"CO-140": [
+"an Officer by background in the company",
+"the Training Ground stands"
+],
+"CO-141": [
+"two factions in a Trade alliance",
+"a unit of each of those two peoples in the company"
+],
+"CO-142": [
+"two factions at War",
+"a unit of each of those two peoples in the company"
+],
+"CO-143": [
+"the Dormitory stands",
+"a Craven unit in the company"
+],
+"CO-144": [
+"winter",
+"a Zealous unit in the company"
+],
+"CO-145": [
+"winter",
+"a Zealous unit in the company",
+"the week's quest lost"
+],
+"CO-146": [
+"autumn",
+"the fort's biome: marsh or riverlands"
+],
+"CO-147": [
+"two factions at War",
+"the Smithy at tier 3 or higher"
+],
+"CO-148": [
+"a westerner in the company",
+"favour 40 or more with the Western Kingdom"
+],
+"CO-149": [
+"a westerner in the company",
+"the Western Kingdom in a Trade war"
+],
+"CO-150": [
+"autumn",
+"a wolfkin in the company",
+"the fort's biome: forest or taiga"
+],
+"CO-151": [
+"gold: broke",
+"a Greedy unit in the company"
+],
+"CO-152": [
+"a Deceitful unit in the company",
+"three or more newcomers"
+],
+"CO-153": [
+"summer",
+"Hygiene short this week",
+"the fort's biome: marsh or jungle"
+],
+"CO-154": [
+"a big pile of moonshine in the stores"
+],
+"CO-155": [
+"the new year",
+"an easterner in the company",
+"the Eastern Empire in a Trade alliance"
+],
+"CO-156": [
+"a catfolk in the company",
+"the Catfolk Bazaar in a Trade alliance"
+],
+"CO-157": [
+"the new year",
+"gold: rich"
+],
+"CO-158": [
+"a holy day",
+"the Shrine at tier 2 or higher"
+],
+"CO-159": [
+"autumn",
+"the fort's biome: tundra, taiga or mountains"
+],
+"CO-160": [
+"two units who are Nemeses",
+"the Colosseum stands"
+],
+"CO-161": [
+"the new year",
+"Food met this week",
+"Drink met this week"
+],
+"CO-162": [
+"a Prestige standing: A Famed Company or higher",
+"favour 160 or more with the Western Kingdom"
+],
+"CO-163": [
+"the week's quest won at Nightmare"
+],
+"CO-164": [
+"summer",
+"Food met this week",
+"the fort's biome: plains or hills"
+],
+"CO-165": [
+"an Officer or Knight by background",
+"a year in the company"
+],
+"CO-166": [
+"a holy day",
+"the Shrine at tier 3 or higher",
+"a Zealous unit in the company"
+],
+"CO-167": [
+"spring",
+"the fort's biome: tundra or taiga"
+],
+"CO-168": [
+"winter",
+"the Bathhouse's Steam room toggle on"
+],
+"CO-169": [
+"autumn",
+"favour 160 or more with the Dragon Throne"
+],
+"CO-170": [
+"three or more level-ups this week",
+"a Prestige standing: Known in the Valley or higher"
+],
+"CO-171": [
+"spring",
+"a Prestige standing reached this week"
+],
+"CO-172": [
+"the Guild Hall's Velvet Banners toggle on",
+"a Prestige standing reached this week"
+],
+"CO-173": [
+"autumn",
+"the fort's biome: savanna or plains",
+"the Hunter's Lodge at tier 3 or higher"
+],
+"CO-174": [
+"the Inn at tier 3 or higher",
+"a Prestige standing: Sung of in Taverns or higher"
+],
+"CO-175": [
+"summer",
+"Food met this week",
+"Hygiene met this week"
+],
+"CO-176": [
+"gold: broke",
+"a Greedy unit in the company"
+],
+"CO-177": [
+"winter",
+"Medicine short this week",
+"Hygiene short this week"
+],
+"CO-178": [
+"summer",
+"Drink short this week",
+"the fort's biome: desert, savanna or jungle"
+],
+"CO-179": [
+"a Freed Thrall by background in the company",
+"six or more thralls held"
+],
+"CO-180": [
+"an orc in the company",
+"an elf in the company",
+"the Orc Horde and the Elven Woods at War"
+],
+"CO-181": [
+"two factions at War",
+"a unit of each of those two peoples in the company",
+"the week's quest lost"
+],
+"CO-182": [
+"winter",
+"Entertainment short this week",
+"Food short this week"
+],
+"CO-183": [
+"winter",
+"the Dormitory stands"
+],
+"CO-184": [
+"summer",
+"Hygiene short this week",
+"Medicine short this week"
+],
+"CO-185": [
+"the region's danger high",
+"a Craven unit in the company",
+"the week's quest lost"
+],
+"FA-001": [
+"a westerner merc",
+"a Noble (background)"
+],
+"FA-002": [
+"an easterner merc",
+"an Artisan (background)"
+],
+"FA-003": [
+"a northerner merc",
+"winter"
+],
+"FA-004": [
+"a wolfkin merc",
+"autumn"
+],
+"FA-005": [
+"an elf merc",
+"spring"
+],
+"FA-006": [
+"a catfolk merc",
+"Deceitful (the same unit)"
+],
+"FA-007": [
+"an Honest merc",
+"the Dragon Throne’s favour 10 or more"
+],
+"FA-008": [
+"an orc merc",
+"a standout hit on the week’s quest by that merc"
+],
+"FA-009": [
+"{faction} in a Trade alliance with {other}",
+"{other}’s favour 40 or more"
+],
+"FA-010": [
+"a southerner merc",
+"the Port stands"
+],
+"FA-011": [
+"a Farmer (background)",
+"{faction}’s favour 10 or more"
+],
+"FA-012": [
+"a merc whose people’s faction is at War"
+],
+"FA-013": [
+"{faction} at War with {other}",
+"a merc of {other}’s people"
+],
+"FA-014": [
+"{faction} in a Cold war with {other}",
+"a merc of {other}’s people"
+],
+"FA-015": [
+"a Wrathful merc",
+"the Western Kingdom’s favour 10 or more"
+],
+"FA-016": [
+"{faction} in a Trade war with {other}",
+"{other}’s favour 40 or more"
+],
+"FA-017": [
+"an elf thrall held",
+"the Elven Woods’ favour 10 or more"
+],
+"FA-018": [
+"a dragonkin thrall held",
+"the Dragon Throne’s favour 10 or more"
+],
+"FA-019": [
+"a Greedy merc",
+"the Catfolk Bazaar’s favour 10 or more"
+],
+"FA-020": [
+"a Cynical merc",
+"the Elven Woods’ favour 20 or more"
+],
+"FA-021": [
+"a Knight (background)",
+"{faction}’s favour 20 or more"
+],
+"FA-022": [
+"winter",
+"the Wolfkin Tribes’ favour 10 or more"
+],
+"FA-023": [
+"a Gregarious merc",
+"the Southern Isles’ favour 20 or more"
+],
+"FA-024": [
+"a Calm merc",
+"the Eastern Empire’s favour 20 or more"
+],
+"FA-025": [
+"a Clever merc",
+"the Elven Woods’ favour 20 or more"
+],
+"FA-026": [
+"a Merchant (background)",
+"the Dragon Throne’s favour 20 or more"
+],
+"FA-027": [
+"a Thief (background)",
+"the Catfolk Bazaar’s favour 20 or more"
+],
+"FA-028": [
+"{faction} at War with {other}",
+"a Kind merc"
+],
+"FA-029": [
+"{faction} in a Military alliance with {other}",
+"the Smithy stands"
+],
+"FA-030": [
+"{faction} in an Intelligence alliance with {other}",
+"a Scholar (background)"
+],
+"FA-031": [
+"a Cruel merc",
+"the Orc Horde’s favour 10 or more"
+],
+"FA-032": [
+"a Strong merc",
+"the Northern Jarldom’s favour 20 or more"
+],
+"FA-033": [
+"a Proud merc",
+"{faction}’s favour 40 or more"
+],
+"FA-034": [
+"a Hunter (background)",
+"the Wolfkin Tribes’ favour 10 or more"
+],
+"FA-035": [
+"an orc merc",
+"the Northern Jarldom’s favour 10 or more"
+],
+"FA-036": [
+"{faction} in an Intelligence alliance with {other}",
+"a Deceitful merc"
+],
+"FA-037": [
+"{faction} in a Trade war with {other}"
+],
+"FA-038": [
+"a merc whose people’s faction is at War",
+"a Brave merc"
+],
+"FA-039": [
+"a Clumsy merc",
+"{faction}’s favour 20 or more"
+],
+"FA-040": [
+"the Orc Horde’s favour under 0 (in debt)"
+],
+"FA-041": [
+"{faction}’s favour 40 or more",
+"{faction} at War with {other}"
+],
+"FA-042": [
+"the Northern Jarldom’s favour 20 or more",
+"winter"
+],
+"FA-043": [
+"the Catfolk Bazaar’s favour 20 or more",
+"a catfolk merc"
+],
+"FA-044": [
+"the Wolfkin Tribes’ favour 20 or more",
+"autumn"
+],
+"FA-045": [
+"the Elven Woods’ favour 40 or more",
+"an elf merc"
+],
+"FA-046": [
+"the Orc Horde’s favour 10 or more",
+"an orc merc"
+],
+"FA-047": [
+"a merc whose people’s faction is at War",
+"the week’s quest won"
+],
+"FA-048": [
+"the Dragon Throne’s favour 80 or more"
+],
+"FA-049": [
+"the Eastern Empire’s favour 40 or more",
+"the Infirmary stands"
+],
+"FA-050": [
+"the Southern Isles’ favour 20 or more",
+"the Port stands"
+],
+"FA-051": [
+"{faction} in a Trade alliance with {other}"
+],
+"FA-052": [
+"the Western Kingdom’s favour 40 or more",
+"a Knight (background)"
+],
+"FA-053": [
+"{faction} at War with {other}",
+"a merc of {other}’s people"
+],
+"FA-054": [
+"{faction} in a Trade war with {other}",
+"the week’s quest won"
+],
+"FA-055": [
+"the Orc Horde’s favour under 0 (in debt)",
+"gold rich"
+],
+"FA-056": [
+"{faction} in a Cold war with {other}",
+"a Deceitful merc"
+],
+"FA-057": [
+"{faction} in a Military alliance with {other}",
+"a big pile of Iron"
+],
+"FA-058": [
+"the Elven Woods’ favour 40 or more",
+"a Cruel merc"
+],
+"FA-059": [
+"the Western Kingdom’s favour 40 or more",
+"a Proud merc"
+],
+"FA-060": [
+"the Southern Isles’ favour 20 or more",
+"a Thief (background)"
+],
+"FA-061": [
+"{faction} in a Military alliance with {other}",
+"the Embassy stands"
+],
+"FA-062": [
+"the Catfolk Bazaar in a Trade alliance with the Southern Isles",
+"a catfolk merc"
+],
+"FA-063": [
+"the Dragon Throne’s favour 160 or more",
+"the week’s quest won"
+],
+"FA-064": [
+"the Wolfkin Tribes’ favour 40 or more",
+"a wolfkin merc",
+"a year in the company (the same unit)"
+],
+"FA-065": [
+"the Eastern Empire’s favour 80 or more",
+"a Scholar (background)"
+],
+"FA-066": [
+"{faction} at War with {other}",
+"{faction}’s favour 40 or more"
+],
+"FA-067": [
+"the Southern Isles’ favour 40 or more",
+"the fort’s biome: waterside",
+"the Port stands"
+],
+"FA-068": [
+"the Embassy stands",
+"{faction}’s favour 80 or more"
+],
+"FA-069": [
+"the Western Kingdom’s favour 40 or more",
+"summer"
+],
+"FA-070": [
+"the Northern Jarldom’s favour 80 or more",
+"a northerner merc"
+],
+"FA-071": [
+"the Elven Woods’ favour 160 or more",
+"the Farm stands"
+],
+"FA-072": [
+"the Orc Horde’s favour 80 or more",
+"the Training Ground stands"
+],
+"FA-073": [
+"{faction} in a Trade war with {other}",
+"{other}’s favour 40 or more"
+],
+"FA-074": [
+"the Orc Horde at War",
+"the Orc Horde’s favour under 20"
+],
+"FA-075": [
+"{faction} in an Intelligence alliance with {other}",
+"an Assassin (background)"
+],
+"FA-076": [
+"the Western Kingdom’s favour under 10",
+"gold rich"
+],
+"FA-077": [
+"the Elven Woods’ favour under 0 (in debt)",
+"an elf merc"
+],
+"FA-078": [
+"the Dragon Throne’s favour under 0 (in debt)",
+"a big pile of Iron"
+],
+"FA-079": [
+"{faction} at War with {other}",
+"the Farm stands"
+],
+"FA-080": [
+"the Eastern Empire’s favour 40 or more",
+"a Lustful merc"
+],
+"FA-081": [
+"the Northern Jarldom’s favour 320 or more"
+],
+"FA-082": [
+"the Western Kingdom’s favour 320 or more"
+],
+"FA-083": [
+"the Eastern Empire’s favour 320 or more"
+],
+"FA-084": [
+"{faction} at War with {other}",
+"{faction}’s favour 160 or more",
+"the week’s quest won"
+],
+"FA-085": [
+"the Elven Woods’ favour 160 or more"
+],
+"FA-086": [
+"the Catfolk Bazaar’s favour 160 or more"
+],
+"FA-087": [
+"the Wolfkin Tribes’ favour 320 or more"
+],
+"FA-088": [
+"the Orc Horde at War",
+"the Orc Horde’s favour 160 or more"
+],
+"FA-089": [
+"the Southern Isles’ favour 160 or more",
+"the fort’s biome: waterside"
+],
+"FA-090": [
+"{faction} in a Trade alliance with {other}",
+"favour 80 or more with both"
+],
+"FA-091": [
+"the Dragon Throne’s favour 320 or more"
+],
+"FA-092": [
+"the Embassy stands",
+"{faction}’s favour 640 or more"
+],
+"FA-093": [
+"the Western Kingdom’s favour under 0 (in debt)",
+"Prestige standing: Talk of the Town or higher"
+],
+"FA-094": [
+"the Orc Horde’s favour under 0 (in debt)",
+"the Farm stands"
+],
+"FA-095": [
+"{faction} in a Trade war with {other}",
+"the Market stands"
+],
+"FA-096": [
+"{faction} in a Cold war with {other}",
+"{other}’s favour 80 or more"
+],
+"FA-097": [
+"the Dragon Throne’s favour under 0 (in debt)",
+"gold rich"
+],
+"FA-098": [
+"{faction} in a Military alliance with {other}",
+"{faction}’s favour under 10"
+],
+"FA-099": [
+"{faction} at War with {other}",
+"{faction}’s favour 160 or more"
+],
+"FA-100": [
+"the Southern Isles’ favour under 0 (in debt)",
+"the Port stands"
+],
+"GI-001": [
+"autumn",
+"the fort's biome: plains or riverlands"
+],
+"GI-002": [
+"autumn",
+"a Farmer (background)"
+],
+"GI-003": [
+"summer",
+"the fort's biome: hills or plains"
+],
+"GI-004": [
+"autumn",
+"the fort's biome: jungle or savanna"
+],
+"GI-005": [
+"autumn",
+"the fort's biome: forest or hills"
+],
+"GI-006": [
+"spring",
+"a Kind unit"
+],
+"GI-007": [
+"spring",
+"an elf"
+],
+"GI-008": [
+"a Merchant (background)"
+],
+"GI-009": [
+"spring",
+"the Pasture stands"
+],
+"GI-010": [
+"spring",
+"the fort's biome: marsh or waterside"
+],
+"GI-011": [
+"the fort's biome: hills or mountains"
+],
+"GI-012": [
+"spring",
+"the fort's biome: hills or plains"
+],
+"GI-013": [
+"a Thug (background)"
+],
+"GI-014": [
+"winter",
+"a Hunter (background)"
+],
+"GI-015": [
+"a Shaman (background)"
+],
+"GI-016": [
+"a Witch (background)"
+],
+"GI-017": [
+"a Patient unit",
+"the fort's biome: waterside or marsh"
+],
+"GI-018": [
+"winter",
+"a northerner"
+],
+"GI-019": [
+"summer",
+"the fort's biome: forest or jungle"
+],
+"GI-020": [
+"winter",
+"the fort's biome: waterside"
+],
+"GI-021": [
+"spring",
+"the fort's biome: riverlands or marsh"
+],
+"GI-022": [
+"a Laborer (background)"
+],
+"GI-023": [
+"a Smith (background)",
+"the fort's biome: mountains or volcanic"
+],
+"GI-024": [
+"a dragonkin"
+],
+"GI-025": [
+"winter"
+],
+"GI-026": [
+"autumn",
+"the fort's biome: waterside"
+],
+"GI-027": [
+"a Hunter (background)",
+"the fort's biome: desert or savanna"
+],
+"GI-028": [
+"summer",
+"a southerner"
+],
+"GI-029": [
+"autumn",
+"a Strong unit"
+],
+"GI-030": [
+"a Sailor (background)"
+],
+"GI-031": [
+"a Gregarious unit"
+],
+"GI-032": [
+"a Soldier (background)",
+"the fort's biome: plains or savanna"
+],
+"GI-033": [
+"an Apprentice (background)",
+"the fort's biome: hills or savanna"
+],
+"GI-034": [
+"a Physician (background)"
+],
+"GI-035": [
+"off-screen kin: a unit with family back home"
+],
+"GI-036": [
+"summer",
+"a Brave unit"
+],
+"GI-037": [
+"a Hunter (background)",
+"the fort's biome: savanna or jungle"
+],
+"GI-038": [
+"the week's quest won"
+],
+"GI-039": [
+"a Scholar (background)"
+],
+"GI-040": [
+"a Thief (background)"
+],
+"GI-041": [
+"an Artisan (background)"
+],
+"GI-042": [
+"an Artisan (background)",
+"the Bathhouse stands"
+],
+"GI-043": [
+"winter",
+"a Strong unit"
+],
+"GI-044": [
+"a Laborer (background)",
+"the fort's biome: riverlands or hills"
+],
+"GI-045": [
+"summer"
+],
+"GI-046": [
+"an Entertainer (background)"
+],
+"GI-047": [
+"a Short unit"
+],
+"GI-048": [
+"summer",
+"a Diligent unit"
+],
+"GI-049": [
+"spring",
+"the fort's biome: plains or riverlands"
+],
+"GI-050": [
+"a Wizard (background)",
+"the Mage Tower stands"
+],
+"GI-051": [
+"spring",
+"a Priest (background)"
+],
+"GI-052": [
+"the fort's biome: desert"
+],
+"GI-053": [
+"spring",
+"the fort's biome: jungle or riverlands"
+],
+"GI-054": [
+"autumn",
+"the fort's biome: forest or taiga"
+],
+"GI-055": [
+"an orc"
+],
+"GI-056": [
+"a Quiet unit"
+],
+"GI-057": [
+"an Officer (background)",
+"a newcomer in the company"
+],
+"GI-058": [
+"a westerner"
+],
+"GI-059": [
+"summer",
+"the Inn stands"
+],
+"GI-060": [
+"a southerner",
+"the fort's biome: savanna or jungle"
+],
+"GI-061": [
+"autumn",
+"the Brewery stands"
+],
+"GI-062": [
+"a Laborer (background)",
+"the fort's biome: riverlands or waterside"
+],
+"GI-063": [
+"a Monk (background)"
+],
+"GI-064": [
+"the new year",
+"an easterner"
+],
+"GI-065": [
+"autumn",
+"an Apprentice (background)"
+],
+"GI-066": [
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"GI-067": [
+"a Proud unit"
+],
+"GI-068": [
+"a catfolk"
+],
+"GI-069": [
+"autumn",
+"a Hunter (background)"
+],
+"GI-070": [
+"a wolfkin",
+"the fort's biome: forest or taiga"
+],
+"GI-071": [
+"a Bandit (background)",
+"the fort's biome: forest or hills"
+],
+"GI-072": [
+"an orc",
+"winter"
+],
+"GI-073": [
+"autumn",
+"the fort's biome: plains or waterside"
+],
+"GI-074": [
+"a Farmer (background)"
+],
+"GI-075": [
+"a Nimble unit"
+],
+"GI-076": [
+"a Gregarious unit",
+"spring"
+],
+"GI-077": [
+"autumn",
+"a big pile of Grain"
+],
+"GI-078": [
+"summer",
+"a big pile of Mushrooms"
+],
+"GI-079": [
+"a Greedy unit",
+"a big pile of Cheese"
+],
+"GI-080": [
+"spring",
+"a big pile of Jerky"
+],
+"GI-081": [
+"summer",
+"a big pile of Juice"
+],
+"GI-082": [
+"a Clumsy unit at the Brewery",
+"a big pile of Grog"
+],
+"GI-083": [
+"winter",
+"a big pile of Woodenware"
+],
+"GI-084": [
+"spring",
+"a big pile of Pottery"
+],
+"GI-085": [
+"the fort's biome: desert or savanna",
+"a big pile of Candles"
+],
+"GI-086": [
+"winter",
+"a big pile of Ink"
+],
+"GI-087": [
+"the fort's biome: marsh or jungle",
+"a big pile of Leather"
+],
+"GI-088": [
+"spring",
+"a big pile of Iron tools"
+],
+"GI-089": [
+"summer",
+"a big pile of Rugs"
+],
+"GI-090": [
+"autumn",
+"a big pile of Basic clothes"
+],
+"GI-091": [
+"the fort's biome: jungle or savanna",
+"a big pile of Sugar"
+],
+"GI-092": [
+"a Reckless unit at the Alchemy Lab",
+"a big pile of Dye"
+],
+"GI-093": [
+"the fort's biome: marsh or waterside",
+"a big pile of Incense"
+],
+"GI-094": [
+"a Gregarious unit",
+"a big pile of Pipeweed"
+],
+"GI-095": [
+"a Reckless unit",
+"a big pile of Games"
+],
+"GI-096": [
+"a Clumsy unit at the Workshop",
+"a big pile of Glassware"
+],
+"GI-097": [
+"winter",
+"a big pile of Preserved food"
+],
+"GI-098": [
+"a Very Handsome or Very Beautiful unit",
+"a big pile of Soap"
+],
+"GI-099": [
+"a Thief (background)",
+"a big pile of Sweet resin"
+],
+"GI-100": [
+"a Lazy unit",
+"a big pile of Beer"
+],
+"GI-101": [
+"the fort's biome: hills or mountains",
+"a big pile of Hats"
+],
+"GI-102": [
+"a Proud unit at the Brewery",
+"a big pile of Moonshine"
+],
+"GI-103": [
+"the Pasture stands",
+"the fort's biome: forest or plains"
+],
+"GI-104": [
+"the fort's biome: waterside",
+"a big pile of Fish"
+],
+"GI-105": [
+"spring",
+"the fort's biome: riverlands or marsh"
+],
+"GI-106": [
+"summer",
+"a big pile of Milk"
+],
+"GI-107": [
+"a Kind unit",
+"a big pile of Roast"
+],
+"GI-108": [
+"the fort's biome: riverlands or waterside",
+"a big pile of Rope"
+],
+"GI-109": [
+"the fort's biome: forest or taiga",
+"a big pile of Honey"
+],
+"GI-110": [
+"a Fickle unit",
+"a big pile of Parchment"
+],
+"GI-111": [
+"a Zealous unit",
+"a holiday"
+],
+"GI-112": [
+"a Weak unit",
+"a big pile of Oil"
+],
+"GI-113": [
+"autumn",
+"a big pile of Linen"
+],
+"GI-114": [
+"the fort's biome: jungle or savanna",
+"a big pile of Furniture"
+],
+"GI-115": [
+"a Kind unit",
+"a big pile of Gems"
+],
+"GI-116": [
+"autumn",
+"gold: rich"
+],
+"GI-117": [
+"a Wrathful unit"
+],
+"GI-118": [
+"a Dim unit"
+],
+"GI-119": [
+"summer",
+"the fort's biome: desert or savanna",
+"a big pile of Lotions"
+],
+"GI-120": [
+"a Lustful unit",
+"a big pile of Mead"
+],
+"GI-121": [
+"spring",
+"the fort's biome: plains or marsh"
+],
+"GI-122": [
+"a Cook (background)",
+"the Kitchen stands"
+],
+"GI-123": [
+"a Noble (background)",
+"winter"
+],
+"GI-124": [
+"a Laborer at the Work Yard"
+],
+"GI-125": [
+"an Entertainer (background)",
+"the Common Room stands"
+],
+"GI-126": [
+"summer",
+"a Diligent unit at the Kitchen"
+],
+"GI-127": [
+"a Hunter (background)",
+"the fort's biome: plains or savanna"
+],
+"GI-128": [
+"spring",
+"the Pasture stands"
+],
+"GI-129": [
+"an easterner",
+"a faction's favour: the Eastern Empire friendly or better"
+],
+"GI-130": [
+"a southerner",
+"a faction's favour: the Southern Isles friendly or better"
+],
+"GI-131": [
+"a Monk (background)",
+"autumn"
+],
+"GI-132": [
+"an orc",
+"the fort's biome: mountains or hills"
+],
+"GI-133": [
+"the Atelier stands",
+"a Very Handsome or Very Beautiful unit"
+],
+"GI-134": [
+"the Atelier stands",
+"a Muscular or Hunk unit"
+],
+"GI-135": [
+"a Physician (background)",
+"the Infirmary stands"
+],
+"GI-136": [
+"a Scholar (background)",
+"the Library stands"
+],
+"GI-137": [
+"an elf",
+"the fort's biome: forest or jungle"
+],
+"GI-138": [
+"a Farmer at the Farm",
+"the fort's biome: tundra or taiga"
+],
+"GI-139": [
+"a dragonkin",
+"a faction's favour: the Dragon Throne friendly or better"
+],
+"GI-140": [
+"a Thief (background)",
+"a faction's favour: the Catfolk Bazaar friendly or better"
+],
+"GI-141": [
+"a Gregarious unit",
+"the Tavern stands"
+],
+"GI-143": [
+"summer",
+"Prestige: Known in the Valley or higher"
+],
+"GI-144": [
+"a Witch (background)",
+"the fort's biome: desert or savanna"
+],
+"GI-145": [
+"a Knight (background)",
+"a year in the company"
+],
+"GI-146": [
+"a Shaman (background)",
+"a Shy thrall"
+],
+"GI-147": [
+"a Priest (background)",
+"the Shrine stands"
+],
+"GI-148": [
+"the Bathhouse stands",
+"summer"
+],
+"GI-149": [
+"autumn",
+"a Patient unit at the Kitchen"
+],
+"GI-150": [
+"an Apprentice (background)",
+"the Mage Tower stands"
+],
+"GI-151": [
+"a Smith at the Smithy",
+"Smithing at its cap"
+],
+"GI-152": [
+"a Hunter (background)",
+"the fort's biome: forest or jungle"
+],
+"GI-153": [
+"a Sharp-eyed unit"
+],
+"GI-154": [
+"winter",
+"a Zealous unit"
+],
+"GI-155": [
+"a Nimble unit"
+],
+"GI-156": [
+"summer",
+"the Mage Tower stands"
+],
+"GI-157": [
+"the new year"
+],
+"GI-158": [
+"autumn",
+"a catfolk"
+],
+"GI-159": [
+"a southerner",
+"the fort's biome: waterside"
+],
+"GI-160": [
+"spring",
+"the fort's biome: riverlands or marsh",
+"a big pile of Wine"
+],
+"GI-161": [
+"summer",
+"a big pile of Fine clothes"
+],
+"GI-162": [
+"the fort's biome: waterside or marsh",
+"a big pile of Armaments"
+],
+"GI-163": [
+"a Greedy unit at the Tavern",
+"a big pile of Mead"
+],
+"GI-164": [
+"a Clumsy unit at the Tailor",
+"a big pile of Velvet"
+],
+"GI-165": [
+"summer",
+"a big pile of Cheese"
+],
+"GI-166": [
+"the fort's biome: jungle or riverlands",
+"a big pile of Books"
+],
+"GI-167": [
+"a Lazy unit at the Mess Hall",
+"a big pile of Jerky"
+],
+"GI-168": [
+"summer",
+"a big pile of Lightning essence"
+],
+"GI-169": [
+"a Schemer thrall",
+"a big pile of Jewelry"
+],
+"GI-170": [
+"a Depressive unit at the Kitchen",
+"a big pile of Roast"
+],
+"GI-171": [
+"the fort's biome: desert or volcanic",
+"a big pile of Soap"
+],
+"GI-172": [
+"a Bandit (background)",
+"a newcomer"
+],
+"GI-173": [
+"the fort's biome: marsh or jungle",
+"a big pile of Cushions"
+],
+"GI-174": [
+"winter",
+"the fort's biome: tundra or mountains"
+],
+"GI-175": [
+"a Zealous unit",
+"a big pile of Figurines"
+],
+"GI-176": [
+"the Market stands",
+"gold: rich"
+],
+"GI-177": [
+"the Port stands",
+"a big pile of Tea"
+],
+"GI-178": [
+"a Fickle unit at the Brewery",
+"a big pile of Beer"
+],
+"GI-179": [
+"spring",
+"a big pile of Wool"
+],
+"GI-180": [
+"winter",
+"a big pile of Fine art"
+],
+"GI-181": [
+"autumn",
+"the fort's biome: waterside"
+],
+"GI-182": [
+"winter",
+"a Soldier (background)"
+],
+"GI-183": [
+"autumn",
+"the Farm stands at tier 2 or higher"
+],
+"GI-184": [
+"a Thief (background)",
+"the fort's biome: waterside or hills"
+],
+"GI-185": [
+"summer",
+"Prestige: Talk of the Town or higher"
+],
+"GI-186": [
+"winter",
+"the fort's biome: mountains or taiga"
+],
+"GI-187": [
+"an orc",
+"a faction's favour: the Orc Horde friendly or better"
+],
+"GI-188": [
+"summer",
+"the fort's biome: waterside"
+],
+"GI-189": [
+"autumn",
+"a Courtier (background)"
+],
+"GI-190": [
+"summer",
+"a big pile of one good"
+],
+"GI-191": [
+"the Market stands",
+"the fort's biome: hills or mountains"
+],
+"GI-192": [
+"the Inn stands",
+"gold: rich"
+],
+"GI-193": [
+"the fort's biome: jungle or marsh",
+"summer"
+],
+"GI-194": [
+"summer",
+"the fort's biome: savanna or desert"
+],
+"GI-195": [
+"a Deceitful unit",
+"a big pile of Liqueur"
+],
+"GI-196": [
+"a captive with the Noble background held"
+],
+"GI-197": [
+"an engaged pair"
+],
+"GI-198": [
+"winter",
+"a Tough unit"
+],
+"GI-199": [
+"autumn",
+"the fort's biome: waterside"
+],
+"GI-200": [
+"spring",
+"the Garden stands"
+],
+"GI-201": [
+"a Bandit (background)",
+"a year in the company"
+],
+"GI-202": [
+"a Merchant (background)",
+"Prestige: A Trusted Company or higher"
+],
+"GI-203": [
+"the Pasture stands",
+"the fort's biome: plains or savanna"
+],
+"GI-204": [
+"the Warehouse stands",
+"a Laborer (background)"
+],
+"GI-205": [
+"the Tournament Grounds stand",
+"a Proud unit"
+],
+"GI-206": [
+"a Brave unit",
+"the fort's biome: forest or taiga"
+],
+"GI-207": [
+"a Farmer (background)",
+"the fort's biome: marsh"
+],
+"GI-208": [
+"a Sharp-eyed unit",
+"the fort's biome: mountains or hills"
+],
+"GI-209": [
+"the Mine stands"
+],
+"GI-210": [
+"a Scholar (background)",
+"the fort's biome: desert"
+],
+"GI-211": [
+"gold: rich",
+"a Deceitful unit"
+],
+"GI-212": [
+"summer",
+"a big pile of one good",
+"the fort's biome: desert or savanna"
+],
+"GI-213": [
+"a Dim unit at the Market",
+"gold: rich"
+],
+"GI-214": [
+"spring",
+"a big pile of Wine"
+],
+"GI-215": [
+"summer",
+"a big pile of Linen"
+],
+"GI-216": [
+"a Reckless unit",
+"gold: rich"
+],
+"GI-217": [
+"winter",
+"the fort's biome: tundra or taiga",
+"a big pile of Beasts"
+],
+"GI-218": [
+"autumn",
+"a big pile of Grain"
+],
+"GI-219": [
+"gold: rich",
+"the fort's biome: hills or mountains"
+],
+"GI-220": [
+"spring",
+"the Warehouse stands",
+"the fort's biome: riverlands or waterside"
+],
+"GI-221": [
+"a Sailor (background)",
+"the fort's biome: waterside",
+"two years in the company"
+],
+"GI-222": [
+"the Mine stands at tier 2 or higher",
+"the fort's biome: mountains or hills"
+],
+"GI-223": [
+"a Courtier (background)",
+"Prestige: A Respected Company or higher"
+],
+"GI-224": [
+"autumn",
+"the Farm stands at tier 3 or higher"
+],
+"GI-225": [
+"a Hunter (background)",
+"the fort's biome: desert or savanna"
+],
+"GI-226": [
+"a wedding this week",
+"Prestige: Talk of the Town or higher"
+],
+"GI-227": [
+"a Noble (background)",
+"a year in the company"
+],
+"GI-228": [
+"the Tournament Grounds stand",
+"a unit with Melee at its cap"
+],
+"GI-229": [
+"a Deceitful unit",
+"a year in the company"
+],
+"GI-230": [
+"a dragonkin",
+"a faction's favour: the Dragon Throne high"
+],
+"GI-231": [
+"a Scholar (background)",
+"the fort's biome: jungle"
+],
+"GI-232": [
+"spring",
+"the fort's biome: tundra"
+],
+"GI-233": [
+"a Sharp-eyed unit",
+"the Mine stands"
+],
+"GI-234": [
+"a Knight (background)",
+"Prestige: A Famed Company or higher"
+],
+"GI-235": [
+"a Bandit (background)",
+"the fort's biome: hills or mountains"
+],
+"GI-236": [
+"spring",
+"the fort's biome: riverlands or waterside",
+"a big pile of one good"
+],
+"GI-237": [
+"a Merchant (background)",
+"gold: rich"
+],
+"GI-238": [
+"a faction's favour: the Catfolk Bazaar below 0",
+"gold: rich"
+],
+"GI-239": [
+"a Thug (background)",
+"the Inn stands"
+],
+"GI-240": [
+"the fort's biome: mountains or volcanic",
+"a big pile of one good"
+],
+"GI-241": [
+"a faction's favour: the Wolfkin Tribes below 0",
+"a big pile of Meat"
+],
+"GI-242": [
+"a Greedy unit",
+"gold: rich"
+],
+"GI-243": [
+"the Port stands",
+"a big pile of one good"
+],
+"GI-244": [
+"summer",
+"the fort's biome: savanna or desert"
+],
+"GI-245": [
+"a faction's favour: the Western Kingdom below 0",
+"gold: rich"
+],
+"GU-001": [
+"the Inn built"
+],
+"GU-002": [
+"the Warehouse built"
+],
+"GU-003": [
+"the Embassy built"
+],
+"GU-004": [
+"the Prison built"
+],
+"GU-005": [
+"the Reliquary built"
+],
+"GU-006": [
+"the company’s first thrall (a conversion done)"
+],
+"GU-007": [
+"the company’s first year (its 52nd week)"
+],
+"GU-008": [
+"the company’s first Hard quest won"
+],
+"GU-009": [
+"the company’s first Nightmare quest won"
+],
+"GU-010": [
+"Prestige standing Talk of the Town first reached"
+],
+"GU-011": [
+"the company first holds ten mercs"
+],
+"IT-001": [
+"a Kind unit",
+"the Arsenal stands"
+],
+"IT-002": [
+"a Smith (background)",
+"the Arsenal stands"
+],
+"IT-003": [
+"winter",
+"a Hunter (background)"
+],
+"IT-004": [
+"a Scholar (background)"
+],
+"IT-005": [
+"a Monk (background)"
+],
+"IT-006": [
+"the fort's biome: volcanic",
+"the Bathhouse stands"
+],
+"IT-007": [
+"an Assassin (background)",
+"the fort's biome: jungle or marsh"
+],
+"IT-008": [
+"a Clever unit",
+"the fort's biome: hills or mountains"
+],
+"IT-009": [
+"a Witch (background)",
+"autumn"
+],
+"IT-010": [
+"an elf",
+"the fort's biome: forest or jungle"
+],
+"IT-011": [
+"a westerner",
+"the Shrine stands"
+],
+"IT-012": [
+"a Zealous unit",
+"the new year"
+],
+"IT-013": [
+"a Wizard (background)",
+"the Smithy stands"
+],
+"IT-014": [
+"a northerner",
+"winter"
+],
+"IT-015": [
+"a Sailor (background)",
+"summer"
+],
+"IT-016": [
+"an orc",
+"the Smithy stands"
+],
+"IT-017": [
+"an easterner",
+"the Shrine stands"
+],
+"IT-018": [
+"the new year"
+],
+"IT-019": [
+"a Priest (background)",
+"autumn"
+],
+"IT-020": [
+"a dragonkin",
+"the fort's biome: volcanic"
+],
+"IT-021": [
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"IT-022": [
+"a faction's favour: the Catfolk Bazaar friendly or better"
+],
+"IT-023": [
+"a Cook (background)",
+"a year in the company"
+],
+"IT-024": [
+"a Physician (background)",
+"the Infirmary stands at tier 2 or higher"
+],
+"IT-025": [
+"a Courtier (background)",
+"the Salon stands"
+],
+"IT-026": [
+"the new year",
+"the Library stands"
+],
+"IT-027": [
+"an Officer (background)",
+"a faction's favour: the Northern Jarldom friendly or better"
+],
+"IT-028": [
+"spring",
+"the fort's biome: marsh or jungle"
+],
+"IT-029": [
+"the fort's biome: waterside or marsh",
+"a big pile of Salt"
+],
+"IT-030": [
+"a Reckless unit at the Alchemy Lab",
+"a big pile of Bombs"
+],
+"IT-031": [
+"a Fickle unit at the Apothecary",
+"a big pile of Poison"
+],
+"IT-032": [
+"autumn",
+"a big pile of Magic scrolls"
+],
+"IT-033": [
+"summer",
+"a big pile of Frost essence"
+],
+"IT-034": [
+"a Cynical unit at the Shrine",
+"a big pile of Charms"
+],
+"IT-035": [
+"spring",
+"a big pile of Hides"
+],
+"IT-036": [
+"a Cook at the Kitchen",
+"a big pile of Parchment"
+],
+"IT-037": [
+"a Skill XP item held",
+"a Clumsy unit"
+],
+"IT-038": [
+"a Skill XP item held",
+"a Deceitful unit"
+],
+"IT-039": [
+"a Lazy unit at the Apothecary",
+"a big pile of Salve"
+],
+"IT-040": [
+"a newcomer",
+"a big pile of Dark essence"
+],
+"IT-041": [
+"a Shaman or Witch (background)",
+"the Kitchen stands"
+],
+"IT-042": [
+"an orc",
+"winter"
+],
+"IT-043": [
+"gold: broke",
+"the Inn stands"
+],
+"IT-044": [
+"spring",
+"the Work Yard stands"
+],
+"IT-045": [
+"a Physician (background)",
+"the Infirmary stands"
+],
+"IT-046": [
+"a Strong unit",
+"the fort's biome: marsh"
+],
+"IT-047": [
+"a Zealous unit",
+"the fort's biome: mountains or hills"
+],
+"IT-048": [
+"a Deceitful unit",
+"the Tavern stands"
+],
+"IT-049": [
+"an engaged pair"
+],
+"IT-050": [
+"a unit with a weapon skill at its cap",
+"Prestige: A Trusted Company or higher"
+],
+"IT-051": [
+"a Scholar (background)",
+"a year in the company"
+],
+"IT-052": [
+"a Calm unit",
+"spring"
+],
+"IT-053": [
+"a Clumsy unit at the Apothecary",
+"a Healing potion held"
+],
+"IT-054": [
+"a Thief (background)",
+"a newcomer",
+"a Healing potion held"
+],
+"IT-055": [
+"summer",
+"a Healing potion held"
+],
+"IT-056": [
+"a Dim unit",
+"a Healing potion held"
+],
+"IT-057": [
+"a Kind unit",
+"a Healing potion held"
+],
+"IT-058": [
+"the fort's biome: riverlands",
+"a Healing potion held"
+],
+"IT-059": [
+"a Skill XP item held",
+"the fort's biome: marsh or jungle"
+],
+"IT-060": [
+"a Hunter (background)",
+"a Healing potion held"
+],
+"IT-061": [
+"an Apprentice (background)",
+"a newcomer"
+],
+"IT-062": [
+"a dragonkin",
+"winter",
+"the Alchemy Lab stands"
+],
+"IT-063": [
+"a Zealous unit",
+"the Shrine stands at tier 2 or higher"
+],
+"IT-064": [
+"a Proud unit",
+"summer"
+],
+"IT-065": [
+"a Sailor (background)",
+"the fort's biome: waterside"
+],
+"IT-066": [
+"a Clever unit at the Mage Tower"
+],
+"IT-067": [
+"a Reckless unit",
+"the Tavern stands"
+],
+"IT-068": [
+"a wolfkin",
+"the fort's biome: forest or taiga"
+],
+"IT-069": [
+"a Quiet unit",
+"the fort's biome: mountains or hills",
+"Lv 11 or higher"
+],
+"IT-070": [
+"a Knight (background)",
+"Lv 11 or higher"
+],
+"IT-071": [
+"a Monk (background)",
+"Lv 11 or higher"
+],
+"IT-072": [
+"two years in the company",
+"Lv 11 or higher"
+],
+"IT-073": [
+"the Workshop stands",
+"Lv 16 or higher"
+],
+"IT-074": [
+"a Patient unit",
+"Lv 16 or higher"
+],
+"IT-075": [
+"a catfolk",
+"Lv 11 or higher"
+],
+"IT-076": [
+"rivals",
+"a Healing potion held"
+],
+"IT-077": [
+"winter",
+"the Medicine need short",
+"a Healing potion held"
+],
+"IT-078": [
+"a Greedy unit",
+"gold: broke",
+"a Healing potion held"
+],
+"IT-079": [
+"the Library stands",
+"a Skill XP item held"
+],
+"IT-080": [
+"winter",
+"the fort's biome: tundra or taiga",
+"a Healing potion held"
+],
+"IT-081": [
+"a Reckless unit",
+"a Healing potion held"
+],
+"IT-082": [
+"the fort's biome: hills or mountains",
+"a Healing potion held"
+],
+"IT-083": [
+"a Zealous unit",
+"a holiday",
+"a Healing potion held"
+],
+"IT-084": [
+"a Beefy or Burly unit",
+"a Healing potion held"
+],
+"IT-085": [
+"winter",
+"the Library stands",
+"a Raise a skill item held"
+],
+"IT-086": [
+"an elf",
+"spring",
+"the fort's biome: forest"
+],
+"IT-087": [
+"a year in the company",
+"Lv 11 or higher"
+],
+"IT-088": [
+"a unit with a weapon skill at its cap",
+"Lv 16 or higher"
+],
+"IT-089": [
+"a dragonkin",
+"the fort's biome: volcanic"
+],
+"IT-090": [
+"a Priest (background)",
+"Prestige: A Famed Company or higher"
+],
+"IT-091": [
+"a Wizard (background)",
+"the Library stands at tier 3 or higher"
+],
+"IT-092": [
+"Prestige: A Famed Company or higher",
+"a Healing potion held"
+],
+"IT-093": [
+"the fort's biome: mountains or volcanic",
+"a Healing potion held"
+],
+"IT-094": [
+"a Zealous unit",
+"a Raise a skill item held"
+],
+"IT-095": [
+"a Dim unit at the Market",
+"a Healing potion held"
+],
+"MT-001": [
+"a Kind merc",
+"a Fearful thrall"
+],
+"MT-002": [
+"a Cruel merc",
+"a Docile thrall"
+],
+"MT-003": [
+"a Monk merc",
+"a Fearful thrall"
+],
+"MT-004": [
+"a Wrathful merc",
+"a Fearful thrall"
+],
+"MT-005": [
+"a Kind merc",
+"a Broken will thrall"
+],
+"MT-006": [
+"a Cruel merc",
+"a Defiant thrall"
+],
+"MT-007": [
+"a Craven merc",
+"a Defiant thrall"
+],
+"MT-008": [
+"a Freed Thrall merc",
+"a Longing thrall"
+],
+"MT-009": [
+"a Freed Thrall merc",
+"a Defiant thrall"
+],
+"MT-010": [
+"a Freed Thrall merc",
+"the Torture Chamber stands"
+],
+"MT-011": [
+"a Noble merc",
+"a Captured noble thrall"
+],
+"MT-012": [
+"a Masochistic thrall",
+"works at the Mine"
+],
+"MT-013": [
+"a Lazy merc",
+"an Earnest worker thrall"
+],
+"MT-014": [
+"a Greedy merc",
+"a Schemer thrall"
+],
+"MT-015": [
+"a Craven merc",
+"a Menacing thrall"
+],
+"MT-016": [
+"a Brave merc",
+"a Violent thrall"
+],
+"MT-017": [
+"a Kind merc",
+"a Devoted thrall"
+],
+"MT-018": [
+"a Humble merc",
+"a Devoted thrall"
+],
+"MT-019": [
+"a Cheerful survivor thrall",
+"spring"
+],
+"MT-020": [
+"a Proud merc",
+"a Resentful thrall"
+],
+"MT-021": [
+"a Gregarious merc",
+"a Shy thrall"
+],
+"MT-022": [
+"a Quiet merc",
+"a Shy thrall"
+],
+"MT-023": [
+"a Wrathful merc",
+"a Serene thrall"
+],
+"MT-024": [
+"a Dramatic thrall",
+"works at the Laundry"
+],
+"MT-025": [
+"an Obsessive thrall",
+"a Very Handsome or Very Beautiful merc"
+],
+"MT-026": [
+"a Kind merc",
+"a Cold thrall"
+],
+"MT-027": [
+"a Diligent merc",
+"an Enduring thrall"
+],
+"MT-028": [
+"a Gagged defiant thrall"
+],
+"MT-029": [
+"a Gregarious merc",
+"a Gagged obedient thrall"
+],
+"MT-030": [
+"an Officer merc",
+"a Perfectly trained thrall"
+],
+"MT-031": [
+"a Freed Thrall merc",
+"a Content in slavery thrall"
+],
+"MT-032": [
+"a Cynical merc",
+"a Brainwashed thrall"
+],
+"MT-033": [
+"a Blind loyalty thrall",
+"gold: broke"
+],
+"MT-034": [
+"a Longing thrall",
+"winter"
+],
+"MT-035": [
+"an Entertainer merc",
+"a Longing thrall"
+],
+"MT-036": [
+"a Sailor merc",
+"a Longing thrall"
+],
+"MT-037": [
+"two Devoted thralls"
+],
+"MT-038": [
+"two Defiant thralls"
+],
+"MT-039": [
+"a Schemer thrall",
+"a Docile thrall"
+],
+"MT-040": [
+"a Cheerful survivor thrall",
+"a Broken will thrall"
+],
+"MT-041": [
+"a Menacing thrall",
+"a Fearful thrall"
+],
+"MT-042": [
+"a Serene thrall",
+"a Violent thrall"
+],
+"MT-043": [
+"a Captured noble thrall",
+"an Earnest worker thrall"
+],
+"MT-044": [
+"two orc thralls"
+],
+"MT-045": [
+"two elf thralls"
+],
+"MT-046": [
+"a Charmer thrall",
+"a Shy thrall"
+],
+"MT-047": [
+"a Cruel merc",
+"works at the Torture Chamber"
+],
+"MT-048": [
+"a Kind merc",
+"works at the Torture Chamber"
+],
+"MT-049": [
+"a merc and a captive held of one race"
+],
+"MT-050": [
+"a Physician merc",
+"thralls held"
+],
+"MT-051": [
+"a Cruel merc",
+"a Masochistic thrall"
+],
+"MT-052": [
+"an Assassin merc",
+"a Schemer thrall"
+],
+"MT-053": [
+"a Sharp-eyed merc",
+"a Schemer thrall"
+],
+"MT-054": [
+"a Witch merc",
+"a Menacing thrall"
+],
+"MT-055": [
+"a newcomer merc",
+"a Docile thrall"
+],
+"MT-056": [
+"a Content in slavery thrall",
+"a year in the company"
+],
+"MT-057": [
+"a Proud merc",
+"a Masochistic thrall"
+],
+"MT-058": [
+"a Resigned thrall",
+"the Food need short this week"
+],
+"MT-059": [
+"a merc and a thrall of one background"
+],
+"MT-060": [
+"a Soldier merc",
+"a thrall with the Soldier background"
+],
+"MT-061": [
+"a Thief merc",
+"a Schemer thrall"
+],
+"MT-062": [
+"winter",
+"the fort's biome: tundra or taiga",
+"thralls held"
+],
+"MT-063": [
+"winter",
+"a Kind merc",
+"thralls held"
+],
+"MT-064": [
+"a Gregarious merc",
+"a Cheerful survivor thrall"
+],
+"MT-065": [
+"a Smith merc",
+"an Earnest worker thrall"
+],
+"MT-066": [
+"a Muscular or Burly merc",
+"a Defiant thrall"
+],
+"MT-067": [
+"a Weak merc",
+"a Defiant thrall"
+],
+"MT-068": [
+"an easterner merc",
+"an easterner thrall"
+],
+"MT-069": [
+"a catfolk merc",
+"a catfolk thrall"
+],
+"MT-070": [
+"a Humble merc",
+"an Enduring thrall"
+],
+"MT-071": [
+"a Lazy merc",
+"a Perfectly trained thrall"
+],
+"MT-072": [
+"a Shaman merc",
+"a Serene thrall"
+],
+"MT-073": [
+"a Witch merc",
+"a Resentful thrall"
+],
+"MT-074": [
+"a Deceitful merc",
+"a Fearful thrall"
+],
+"MT-075": [
+"a Greedy merc",
+"an Enduring thrall"
+],
+"MT-076": [
+"the Medicine need short this week",
+"thralls held"
+],
+"MT-077": [
+"a Charmer thrall",
+"summer"
+],
+"MT-078": [
+"a Wrathful merc",
+"a Gagged defiant thrall"
+],
+"MT-079": [
+"a Depressive merc",
+"a Cheerful survivor thrall"
+],
+"MT-080": [
+"a Courtier merc",
+"a Captured noble thrall"
+],
+"MT-081": [
+"an Enduring thrall",
+"works at the Farm",
+"summer"
+],
+"MT-082": [
+"a Dramatic thrall",
+"works at the Kitchen"
+],
+"MT-083": [
+"a Craven merc",
+"a Violent thrall"
+],
+"MT-084": [
+"a Proud merc",
+"a Captured noble thrall"
+],
+"MT-085": [
+"a Priest merc",
+"a Broken will thrall"
+],
+"MT-086": [
+"a Cheerful survivor thrall",
+"a Fearful thrall"
+],
+"MT-087": [
+"a Resentful thrall",
+"a Content in slavery thrall"
+],
+"MT-088": [
+"two Earnest worker thralls"
+],
+"MT-089": [
+"a Proud merc",
+"an Earnest worker thrall"
+],
+"MT-090": [
+"a Cook merc",
+"an Earnest worker thrall"
+],
+"MT-091": [
+"a Greedy merc",
+"a Resigned thrall"
+],
+"MT-092": [
+"a wolfkin merc",
+"a wolfkin thrall"
+],
+"MT-093": [
+"summer",
+"the fort's biome: desert or savanna",
+"a Kind merc"
+],
+"MT-094": [
+"summer",
+"the fort's biome: desert or volcanic",
+"thralls held"
+],
+"MT-095": [
+"a Hunk merc",
+"a Shy thrall",
+"summer"
+],
+"MT-096": [
+"a Depressive merc",
+"a Resigned thrall"
+],
+"MT-097": [
+"an Optimist merc",
+"a Resigned thrall"
+],
+"MT-098": [
+"a Sanguine merc",
+"a Gagged defiant thrall"
+],
+"MT-099": [
+"a Very Handsome or Very Beautiful merc",
+"a Perfectly trained thrall"
+],
+"MT-100": [
+"a Clumsy merc",
+"a thrall works at the Laundry"
+],
+"MT-101": [
+"a Wrathful merc",
+"a Menacing thrall"
+],
+"MT-102": [
+"a Resentful thrall",
+"works at the Kitchen",
+"a Cruel merc"
+],
+"MT-103": [
+"a Serene thrall",
+"works at the Pasture"
+],
+"MT-104": [
+"a thrall with the Cook background",
+"works at the Kitchen"
+],
+"MT-105": [
+"a Shy thrall",
+"works at the Scriptorium"
+],
+"MT-106": [
+"a thrall works at the Farm",
+"summer"
+],
+"MT-107": [
+"a Zealous merc",
+"a Docile thrall"
+],
+"MT-108": [
+"an Honest merc",
+"a Longing thrall"
+],
+"MT-109": [
+"a Schemer thrall",
+"a Dim merc"
+],
+"MT-110": [
+"a Hunter merc",
+"a Serene thrall"
+],
+"MT-111": [
+"a holiday",
+"a Gregarious merc",
+"thralls held"
+],
+"MT-112": [
+"a Stubborn merc",
+"a Defiant thrall"
+],
+"MT-113": [
+"a Gregarious merc",
+"a captive held"
+],
+"MT-114": [
+"a Defiant captive held",
+"a Kind merc"
+],
+"MT-115": [
+"a Gentle giant merc",
+"a Fearful thrall"
+],
+"MT-116": [
+"two Shy thralls"
+],
+"MT-117": [
+"a Menacing thrall",
+"a Violent thrall"
+],
+"MT-118": [
+"a Calm merc",
+"a thrall new to the company (under 4 weeks)"
+],
+"MT-119": [
+"a Devoted thrall",
+"the Bathhouse stands"
+],
+"MT-120": [
+"an Officer merc",
+"4 or more captives held"
+],
+"MT-121": [
+"a Kind merc",
+"a Fearful thrall"
+],
+"MT-122": [
+"a Cruel merc",
+"a Defiant thrall"
+],
+"MT-123": [
+"a Thug merc",
+"captives held"
+],
+"MT-124": [
+"a Priest merc",
+"captives held"
+],
+"MT-125": [
+"a Cook merc",
+"a thrall works at the Kitchen"
+],
+"MT-126": [
+"a Smith merc",
+"a thrall works at the Smithy"
+],
+"MT-127": [
+"a Physician merc",
+"a thrall works at the Infirmary"
+],
+"MT-128": [
+"a Freed Thrall merc",
+"a conversion running"
+],
+"MT-129": [
+"a Gregarious merc",
+"a conversion running"
+],
+"MT-130": [
+"a merc works at the Torture Chamber",
+"a thrall with Terror held at its cap"
+],
+"MT-131": [
+"a Scholar merc",
+"an Earnest worker thrall"
+],
+"MT-132": [
+"a Masochistic or Enduring thrall",
+"works at the Mine"
+],
+"MT-133": [
+"a Shaman merc",
+"a Serene thrall"
+],
+"MT-134": [
+"a Merchant merc",
+"a Charmer thrall"
+],
+"MT-135": [
+"a Knight merc",
+"a Captured noble thrall"
+],
+"MT-136": [
+"a Brave merc",
+"a Violent thrall"
+],
+"MT-137": [
+"a Freed Thrall merc",
+"a Longing thrall"
+],
+"MT-138": [
+"a Willing thrall",
+"a Patient merc"
+],
+"MT-139": [
+"a Blind loyalty thrall",
+"a year in the company"
+],
+"MT-140": [
+"a merc and a thrall with the Artisan background"
+],
+"MT-141": [
+"a Witch merc",
+"a thrall with the Witch background"
+],
+"MT-142": [
+"a Knight merc",
+"a thrall with the Soldier background"
+],
+"MT-143": [
+"a Muscular merc",
+"an Earnest worker thrall",
+"autumn"
+],
+"MT-144": [
+"a Gregarious merc",
+"a captive held"
+],
+"MT-145": [
+"two Devoted thralls"
+],
+"MT-146": [
+"a Greedy merc",
+"a Schemer thrall"
+],
+"MT-147": [
+"a Menacing thrall",
+"a Violent thrall"
+],
+"MT-148": [
+"a Proud merc",
+"a Resentful thrall"
+],
+"MT-149": [
+"a captive in a conversion lesson",
+"the captive is Defiant"
+],
+"MT-150": [
+"a Kind merc",
+"a Masochistic thrall"
+],
+"MT-151": [
+"an Obsessive thrall",
+"a Very Handsome or Very Beautiful merc"
+],
+"MT-152": [
+"a Lustful merc",
+"a Charmer thrall"
+],
+"MT-153": [
+"a Cruel merc",
+"a Broken will thrall"
+],
+"MT-154": [
+"a Dim merc",
+"a Schemer thrall"
+],
+"MT-155": [
+"a Wrathful merc",
+"a Fearful thrall"
+],
+"MT-156": [
+"a Freed Thrall merc",
+"the Torture Chamber stands",
+"thralls held"
+],
+"MT-157": [
+"a Craven merc",
+"a Menacing thrall"
+],
+"MT-158": [
+"two Defiant thralls"
+],
+"MT-159": [
+"a Gagged defiant thrall",
+"works at the Work Yard"
+],
+"MT-160": [
+"a Lazy merc",
+"works at the Torture Chamber"
+],
+"MT-161": [
+"a Wrathful merc",
+"captives held"
+],
+"MT-162": [
+"a captive in a conversion lesson",
+"the captive is Longing",
+"spring"
+],
+"MT-163": [
+"a Patient merc",
+"a conversion running"
+],
+"MT-164": [
+"a Hunter merc",
+"a thrall works at the Hunter's Lodge"
+],
+"MT-165": [
+"a Farmer merc",
+"a thrall works at the Pasture"
+],
+"MT-166": [
+"an orc merc",
+"an orc thrall"
+],
+"MT-167": [
+"an Honest merc",
+"a Resentful thrall"
+],
+"MT-168": [
+"an Entertainer merc",
+"a conversion running"
+],
+"MT-169": [
+"an Officer merc",
+"a Perfectly trained thrall"
+],
+"MT-170": [
+"a Kind merc",
+"a Violent thrall"
+],
+"MT-171": [
+"a Kind merc",
+"a Fearful thrall",
+"the thrall a year in the company"
+],
+"MT-172": [
+"a Freed Thrall merc",
+"a captive in a conversion lesson",
+"the Training Pit at tier 2 or higher"
+],
+"MT-173": [
+"a Smith merc",
+"{A}'s Smithing at its cap",
+"a thrall works at the Smithy"
+],
+"MT-174": [
+"a Scholar merc",
+"an Earnest worker thrall",
+"winter"
+],
+"MT-175": [
+"a Priest merc",
+"a holiday",
+"captives held"
+],
+"MT-176": [
+"a Noble merc",
+"a Captured noble thrall"
+],
+"MT-177": [
+"a Masochistic or Enduring thrall",
+"works at the Mine",
+"the Mine at tier 2 or higher"
+],
+"MT-178": [
+"a merc and a thrall whose peoples' factions are at War"
+],
+"MT-179": [
+"a Devoted thrall",
+"a Reckless merc"
+],
+"MT-180": [
+"a Cook merc",
+"a thrall works at the Kitchen",
+"a holiday"
+],
+"MT-181": [
+"a Sharp-eyed merc",
+"a Schemer captive held"
+],
+"MT-182": [
+"a Monk merc",
+"a captive in a conversion lesson",
+"the captive is Violent"
+],
+"MT-183": [
+"a Soldier merc",
+"a thrall with the Soldier background",
+"the Work Yard stands"
+],
+"MT-184": [
+"a Serene thrall",
+"works at the Garden",
+"spring"
+],
+"MT-185": [
+"a Hunter merc",
+"a thrall works at the Hunter's Lodge",
+"autumn"
+],
+"MT-186": [
+"a Schemer captive held",
+"a Lazy merc"
+],
+"MT-187": [
+"a Clumsy merc",
+"captives held"
+],
+"MT-188": [
+"a Menacing thrall",
+"a Violent thrall",
+"the Thrall Mess stands"
+],
+"MT-189": [
+"a Cruel merc",
+"a captive in a conversion lesson"
+],
+"MT-190": [
+"a Longing thrall",
+"winter",
+"the Entertainment need short this week"
+],
+"MT-191": [
+"a merc and a thrall whose peoples' factions are at War",
+"a Wrathful merc"
+],
+"MT-192": [
+"a Greedy merc",
+"a Schemer thrall",
+"gold: rich"
+],
+"MT-193": [
+"a captive with the Witch background held",
+"a Craven merc"
+],
+"MT-194": [
+"a Wrathful merc",
+"a Fearful thrall"
+],
+"MT-195": [
+"a Depressive merc",
+"a Resigned thrall",
+"winter"
+],
+"MT-196": [
+"a merc and a captive in a conversion lesson of one race"
+],
+"MT-197": [
+"a Blind loyalty thrall",
+"a Prestige standing of Talk of the Town or higher"
+],
+"MT-198": [
+"a Physician merc",
+"a thrall works at the Infirmary",
+"the Medicine need short this week"
+],
+"MT-199": [
+"an Earnest worker thrall",
+"works at the Farm",
+"autumn"
+],
+"MT-200": [
+"an Officer merc",
+"a captive in a conversion lesson",
+"the captive has the Soldier background"
+],
+"MT-201": [
+"a Knight merc",
+"a Captured noble thrall",
+"a Prestige standing of A Trusted Company or higher"
+],
+"MT-202": [
+"a Devoted thrall",
+"a Reckless merc",
+"summer"
+],
+"MT-203": [
+"a thrall with the Scholar background",
+"works at the Scriptorium"
+],
+"MT-204": [
+"a merc and a thrall with the Artisan background",
+"the Workshop at tier 2 or higher"
+],
+"MT-205": [
+"4 or more captives held",
+"a Cruel merc works at the Prison"
+],
+"MT-206": [
+"a Proud merc",
+"a Captured noble thrall"
+],
+"MT-207": [
+"two Defiant thralls",
+"winter",
+"6 or more thralls held"
+],
+"MT-208": [
+"a Violent thrall",
+"a Wrathful merc"
+],
+"MT-209": [
+"a Cruel merc works at the Training Pit",
+"a captive in a conversion lesson"
+],
+"MT-210": [
+"a captive with the Witch background held",
+"a Craven merc"
+],
+"NE-001": [
+"autumn",
+"the fort’s biome: riverlands or taiga"
+],
+"NE-002": [
+"autumn",
+"the fort’s biome: riverlands or taiga"
+],
+"NE-003": [
+"autumn",
+"the fort’s biome: riverlands or taiga",
+"a Hunter (background)"
+],
+"NE-004": [
+"summer",
+"a big pile of Bread"
+],
+"NE-005": [
+"a Cook (background)",
+"winter"
+],
+"NE-006": [
+"a Clumsy merc at the Kitchen"
+],
+"NE-007": [
+"a holy day",
+"a Priest (background)"
+],
+"NE-008": [
+"a holy day",
+"a Gregarious merc"
+],
+"NE-009": [
+"autumn",
+"the Farm stands"
+],
+"NE-010": [
+"a big pile of Vegetables"
+],
+"NE-011": [
+"autumn",
+"the Farm stands",
+"the fort’s biome: marsh or jungle"
+],
+"NE-012": [
+"autumn",
+"the fort’s biome: marsh or jungle"
+],
+"NE-013": [
+"autumn",
+"the fort’s biome: hills or riverlands"
+],
+"NE-014": [
+"autumn",
+"the fort’s biome: hills or riverlands"
+],
+"NE-015": [
+"winter",
+"the fort’s biome: tundra or taiga"
+],
+"NE-016": [
+"winter",
+"the fort’s biome: tundra or taiga"
+],
+"NE-017": [
+"spring",
+"the fort’s biome: waterside"
+],
+"NE-018": [
+"spring",
+"the fort’s biome: waterside",
+"a Sailor (background)"
+],
+"NE-019": [
+"the new year",
+"Prestige standing: A Respected Company or higher"
+],
+"NE-020": [
+"a pair married this week",
+"the Kitchen stands"
+],
+"NE-021": [
+"a pair married this week"
+],
+"NE-022": [
+"a Zealous merc",
+"the Shrine stands"
+],
+"NE-023": [
+"a Greedy merc"
+],
+"NE-024": [
+"the fort’s biome: waterside or riverlands",
+"a Patient merc"
+],
+"NE-025": [
+"autumn",
+"the fort’s biome: waterside"
+],
+"NE-026": [
+"summer",
+"the fort’s biome: savanna or plains"
+],
+"NE-027": [
+"summer",
+"the fort’s biome: savanna or plains",
+"the Farm stands"
+],
+"NE-028": [
+"spring",
+"the fort’s biome: jungle or riverlands"
+],
+"NE-029": [
+"spring",
+"the fort’s biome: forest or plains"
+],
+"NE-030": [
+"spring",
+"the fort’s biome: mountains or tundra"
+],
+"NE-031": [
+"a Shaman (background)",
+"the fort’s biome: mountains or hills"
+],
+"NE-032": [
+"summer",
+"the fort’s biome: desert or savanna"
+],
+"NE-033": [
+"summer",
+"the fort’s biome: savanna or volcanic"
+],
+"NE-034": [
+"summer",
+"the fort’s biome: desert or savanna",
+"Water running low"
+],
+"NE-035": [
+"summer",
+"the fort’s biome: marsh or jungle"
+],
+"NE-036": [
+"summer",
+"the fort’s biome: marsh or riverlands"
+],
+"NE-037": [
+"the fort’s biome: volcanic"
+],
+"NE-038": [
+"a Laborer at the Work Yard"
+],
+"NE-039": [
+"a Clumsy merc at the Brewery"
+],
+"NE-040": [
+"a Lazy merc at the Brewery"
+],
+"NE-041": [
+"a Noble (background)",
+"gold rich"
+],
+"NE-042": [
+"a Sharp-eyed merc",
+"Prestige standing: Talk of the Town or higher"
+],
+"NE-043": [
+"spring",
+"the Pasture stands"
+],
+"NE-044": [
+"a northerner merc",
+"winter"
+],
+"NE-045": [
+"an orc merc",
+"a northerner merc"
+],
+"NE-046": [
+"a Sailor (background)"
+],
+"NE-047": [
+"summer",
+"the fort’s biome: jungle or savanna"
+],
+"NE-048": [
+"summer",
+"a Lazy merc"
+],
+"NE-049": [
+"autumn",
+"the Market stands"
+],
+"NE-050": [
+"autumn",
+"the fort’s biome: hills or plains",
+"the Brewery stands"
+],
+"NE-051": [
+"summer",
+"the fort’s biome: waterside or riverlands"
+],
+"NE-052": [
+"spring",
+"the fort’s biome: waterside or riverlands"
+],
+"NE-053": [
+"winter",
+"the Bathhouse stands"
+],
+"NE-054": [
+"winter",
+"a northerner merc"
+],
+"NE-055": [
+"winter",
+"the Bathhouse stands"
+],
+"NE-056": [
+"the fort’s biome: volcanic or mountains",
+"the Bathhouse stands"
+],
+"NE-057": [
+"winter",
+"the fort’s biome: volcanic or tundra"
+],
+"NE-058": [
+"the fort’s biome: volcanic or desert",
+"the Work Yard stands"
+],
+"NE-059": [
+"spring",
+"the fort’s biome: marsh or riverlands"
+],
+"NE-060": [
+"spring",
+"the fort’s biome: marsh or riverlands",
+"the Pasture stands"
+],
+"NE-061": [
+"a newcomer",
+"the Dormitory stands"
+],
+"NE-062": [
+"summer",
+"the Pasture stands",
+"the Zoo stands"
+],
+"NE-064": [
+"a wolfkin merc",
+"spring"
+],
+"NE-065": [
+"a Courtier (background)"
+],
+"NE-066": [
+"a Deceitful merc"
+],
+"NE-067": [
+"summer",
+"a Diligent merc at the Bathhouse"
+],
+"NE-068": [
+"a Very Handsome or Very Beautiful merc"
+],
+"NE-069": [
+"winter",
+"an Artisan (background)"
+],
+"NE-070": [
+"a Noble (background)",
+"a year in the company"
+],
+"NE-071": [
+"a Courtier (background)",
+"a year in the company"
+],
+"NE-072": [
+"a Physician (background)",
+"spring"
+],
+"NE-073": [
+"a Merchant (background)",
+"gold rich"
+],
+"NE-074": [
+"the week’s quest won",
+"at Hard or Nightmare"
+],
+"NE-075": [
+"the week’s quest won",
+"at Medium"
+],
+"NE-076": [
+"winter",
+"the fort’s biome: tundra or taiga"
+],
+"NE-077": [
+"winter",
+"the fort’s biome: mountains or tundra",
+"Clothing short this week"
+],
+"NE-078": [
+"winter",
+"the fort’s biome: mountains or hills"
+],
+"NE-079": [
+"two factions at War",
+"the Tailor stands"
+],
+"NE-080": [
+"autumn",
+"the fort’s biome: jungle or riverlands"
+],
+"NE-081": [
+"the fort’s biome: jungle or savanna"
+],
+"NE-082": [
+"summer",
+"the fort’s biome: savanna or plains"
+],
+"NE-083": [
+"a Proud merc"
+],
+"NE-084": [
+"a newcomer"
+],
+"NE-085": [
+"a Muscular, Hunk or Burly merc"
+],
+"NE-086": [
+"a Beefy or Burly merc"
+],
+"NE-087": [
+"winter",
+"a Kind merc"
+],
+"NE-088": [
+"spring",
+"a Physician at the Infirmary"
+],
+"NE-089": [
+"winter",
+"a Frail merc"
+],
+"NE-090": [
+"autumn",
+"a Frail merc"
+],
+"NE-091": [
+"winter",
+"the Infirmary stands"
+],
+"NE-092": [
+"a Priest (background)",
+"the Shrine at tier 2 or higher"
+],
+"NE-093": [
+"the Infirmary at tier 3 or higher",
+"a Physician (background)"
+],
+"NE-094": [
+"spring",
+"the fort’s biome: marsh or riverlands"
+],
+"NE-095": [
+"summer",
+"the fort’s biome: marsh or jungle"
+],
+"NE-096": [
+"a Physician (background)",
+"Diligent (the same unit)"
+],
+"NE-097": [
+"summer",
+"the Garden stands"
+],
+"NE-098": [
+"spring",
+"the fort’s biome: forest or jungle"
+],
+"NE-099": [
+"a Shaman or Witch (background)",
+"the fort’s biome: forest or marsh"
+],
+"NE-100": [
+"a Farmer (background)",
+"spring"
+],
+"NE-101": [
+"an Apprentice at the Infirmary"
+],
+"NE-102": [
+"winter",
+"the Infirmary stands"
+],
+"NE-103": [
+"a Zealous merc at the Shrine"
+],
+"NE-104": [
+"a Wrathful merc",
+"another Wrathful merc"
+],
+"NE-105": [
+"spring",
+"a captive held"
+],
+"NE-106": [
+"spring",
+"five or more captives held"
+],
+"NE-107": [
+"spring",
+"a newcomer"
+],
+"NE-108": [
+"winter",
+"an Entertainer (background)"
+],
+"NE-109": [
+"winter",
+"a Scholar (background)"
+],
+"NE-110": [
+"winter",
+"the fort’s biome: tundra or taiga"
+],
+"NE-111": [
+"winter",
+"Entertainment short this week"
+],
+"NE-112": [
+"summer",
+"an Entertainer (background)"
+],
+"NE-113": [
+"winter",
+"an Entertainer (background)",
+"a year in the company"
+],
+"NE-114": [
+"an Entertainer (background)"
+],
+"NE-115": [
+"a Strong merc",
+"the Training Ground stands"
+],
+"NE-116": [
+"spring",
+"a Strong merc"
+],
+"NE-117": [
+"autumn",
+"the Farm stands"
+],
+"NE-118": [
+"summer",
+"Prestige standing: Talk of the Town or higher"
+],
+"NE-119": [
+"summer",
+"the Tournament Grounds stands"
+],
+"NE-120": [
+"summer",
+"Prestige standing: A Famed Company or higher"
+],
+"NE-121": [
+"autumn",
+"the fort’s biome: waterside or jungle"
+],
+"NE-122": [
+"a Thief (background)"
+],
+"NE-123": [
+"a Gregarious merc"
+],
+"NE-124": [
+"an easterner merc",
+"spring"
+],
+"NE-125": [
+"a northerner merc",
+"winter"
+],
+"NE-126": [
+"an orc merc",
+"summer"
+],
+"NE-127": [
+"a dragonkin merc"
+],
+"NE-128": [
+"autumn",
+"a Calm merc"
+],
+"NE-129": [
+"summer",
+"the fort’s biome: savanna or plains"
+],
+"NE-130": [
+"a Diligent merc at the Dormitory"
+],
+"NE-131": [
+"summer",
+"the Dormitory stands"
+],
+"NE-132": [
+"the fort’s biome: waterside or riverlands",
+"a Sailor (background)"
+],
+"NE-133": [
+"the Pasture stands",
+"a Farmer (background)"
+],
+"NE-134": [
+"autumn",
+"the fort’s biome: plains or waterside"
+],
+"NE-135": [
+"spring",
+"the fort’s biome: riverlands or marsh",
+"the Dormitory stands"
+],
+"NE-136": [
+"a Noble (background)",
+"the Dormitory stands"
+],
+"NE-137": [
+"autumn",
+"an Artisan (background)"
+],
+"NE-138": [
+"autumn",
+"the fort’s biome: jungle or marsh",
+"the Dormitory stands"
+],
+"NE-139": [
+"winter",
+"a Hunter (background)"
+],
+"NE-140": [
+"winter",
+"a Hunter (background)",
+"the fort’s biome: taiga or tundra"
+],
+"NE-141": [
+"a Reckless merc"
+],
+"NE-142": [
+"a catfolk merc"
+],
+"NE-143": [
+"spring",
+"three or more thralls held"
+],
+"NE-144": [
+"spring",
+"the Garden stands",
+"three or more thralls held"
+],
+"NE-145": [
+"autumn",
+"the Farm stands",
+"five or more thralls held"
+],
+"NE-146": [
+"an Earnest worker thrall",
+"the Thrall Mess stands"
+],
+"NE-147": [
+"summer",
+"the Thrall Mess stands"
+],
+"NE-148": [
+"the fort’s biome: riverlands or waterside",
+"a Content in slavery thrall"
+],
+"NE-149": [
+"a Docile thrall"
+],
+"NE-150": [
+"a Perfectly trained thrall",
+"five or more thralls held"
+],
+"NE-151": [
+"a Schemer thrall"
+],
+"NE-152": [
+"a Menacing thrall",
+"five or more thralls held"
+],
+"NE-153": [
+"a Defiant thrall",
+"a Violent thrall"
+],
+"NE-154": [
+"a Cruel merc at the Discipline Yard"
+],
+"NE-155": [
+"a Kind merc at the Discipline Yard"
+],
+"NE-156": [
+"a Physician (background)",
+"three or more thralls held"
+],
+"NE-157": [
+"summer",
+"the Captive Yard stands"
+],
+"NE-158": [
+"spring",
+"five or more thralls held"
+],
+"NE-159": [
+"spring",
+"five or more thralls held",
+"the fort’s biome: marsh or jungle"
+],
+"NE-160": [
+"winter",
+"a Kind merc"
+],
+"NE-161": [
+"autumn",
+"a Freed Thrall (background)"
+],
+"NE-162": [
+"a Defiant thrall"
+],
+"NE-163": [
+"a Knight (background)"
+],
+"NE-164": [
+"a Smith at the Smithy"
+],
+"NE-165": [
+"an easterner merc",
+"autumn"
+],
+"NE-166": [
+"a Monk (background)",
+"spring"
+],
+"PR-001": [
+"relation: Friends",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-002": [
+"relation: Friends",
+"winter"
+],
+"PR-003": [
+"relation: Friends",
+"summer",
+"the fort's biome: desert or savanna"
+],
+"PR-004": [
+"relation: Good friends",
+"the fort's biome: waterside or riverlands"
+],
+"PR-005": [
+"relation: Good friends",
+"the fort's biome: volcanic or mountains"
+],
+"PR-006": [
+"relation: Good friends",
+"{A} Strong"
+],
+"PR-007": [
+"relation: Best friends",
+"{A} Fickle"
+],
+"PR-008": [
+"relation: Best friends",
+"{A} Kind"
+],
+"PR-009": [
+"relation: Friends",
+"{A} levelled up this week"
+],
+"PR-010": [
+"relation: Good friends",
+"{A} a Scholar"
+],
+"PR-011": [
+"relation: Good friends",
+"{A} a Scholar or Priest",
+"winter"
+],
+"PR-012": [
+"relation: Best friends",
+"{A} away on a Merc loan"
+],
+"PR-013": [
+"relation: Good friends",
+"{A} a Soldier"
+],
+"PR-014": [
+"relation: Best friends",
+"{A} a Soldier, Knight or Mercenary",
+"summer"
+],
+"PR-015": [
+"relation: Best friends",
+"Food short this week"
+],
+"PR-016": [
+"relation: Friends",
+"{B} holds the Homesick moodlet"
+],
+"PR-017": [
+"relation: Good friends",
+"{A} Deceitful"
+],
+"PR-018": [
+"relation: Best friends",
+"{A} Scarred"
+],
+"PR-019": [
+"relation: Friends",
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"PR-020": [
+"relation: Friends",
+"{A} Clumsy"
+],
+"PR-021": [
+"relation: Friends",
+"{A} an orc",
+"{B} an elf"
+],
+"PR-022": [
+"relation: Friends",
+"{A} a wolfkin",
+"{B} a southerner"
+],
+"PR-023": [
+"relation: Best friends",
+"the week's quest lost"
+],
+"PR-024": [
+"relation: Good friends",
+"{A}'s people's faction at War"
+],
+"PR-025": [
+"relation: Good friends",
+"{A}'s people's faction in a Trade war"
+],
+"PR-026": [
+"relation: Best friends",
+"{A} a year in the company"
+],
+"PR-027": [
+"relation: Friends",
+"{A} a Merchant",
+"{B} Quiet"
+],
+"PR-028": [
+"relation: Friends",
+"{A} a year in the company",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-029": [
+"relation: Best friends",
+"summer"
+],
+"PR-030": [
+"relation: Best friends",
+"{A} Gregarious"
+],
+"PR-031": [
+"relation: Good friends",
+"{A} a Smith",
+"{B} works at the Smithy"
+],
+"PR-032": [
+"relation: Good friends",
+"{A} a Hunter",
+"{B} works at the Hunter's Lodge"
+],
+"PR-033": [
+"relation: Best friends",
+"{A} Diligent",
+"{B} Diligent"
+],
+"PR-034": [
+"relation: Best friends",
+"{A} Proud",
+"{B} Proud"
+],
+"PR-035": [
+"relation: Friends",
+"{A} a Shaman",
+"the fort's biome: forest or jungle"
+],
+"PR-036": [
+"relation: Friends",
+"autumn",
+"the fort's biome: forest or taiga"
+],
+"PR-037": [
+"relation: Good friends",
+"{A} a Merchant",
+"{B} a Thief"
+],
+"PR-038": [
+"relation: Friends",
+"{A} a Courtier"
+],
+"PR-039": [
+"relation: Good friends",
+"the fort's biome: plains or hills"
+],
+"PR-040": [
+"relation: Friends",
+"{A} a Sailor",
+"the fort's biome: waterside or riverlands"
+],
+"PR-041": [
+"relation: Good friends",
+"{A} a Thief"
+],
+"PR-042": [
+"relation: Best friends",
+"{A} a Sailor or Mercenary"
+],
+"PR-043": [
+"relation: Best friends",
+"{A} a northerner"
+],
+"PR-044": [
+"relation: Good friends",
+"{A} Greedy"
+],
+"PR-045": [
+"relation: Friends",
+"{A} a Cook",
+"{B} the only one of their people in the company (12+ weeks)"
+],
+"PR-046": [
+"relation: Friends",
+"{A} Craven"
+],
+"PR-047": [
+"relation: Friends",
+"{A} an Entertainer"
+],
+"PR-048": [
+"relation: Good friends",
+"{A} Reckless"
+],
+"PR-049": [
+"relation: Friends",
+"{A} Depressive"
+],
+"PR-050": [
+"relation: Friends",
+"{A} Greedy",
+"{B} Deceitful"
+],
+"PR-051": [
+"relation: Rivals",
+"winter"
+],
+"PR-052": [
+"relation: Rivals",
+"winter",
+"the fort's biome: tundra or mountains"
+],
+"PR-053": [
+"relation: Rivals",
+"{A} a Cook"
+],
+"PR-054": [
+"relation: Rivals",
+"{A} Strong",
+"{B} Strong"
+],
+"PR-055": [
+"relation: Rivals",
+"{A} levelled up this week"
+],
+"PR-056": [
+"relation: Rivals",
+"{A} levelled up this week"
+],
+"PR-057": [
+"relation: Rivals",
+"{A} a Thief"
+],
+"PR-058": [
+"relation: Nemesis"
+],
+"PR-059": [
+"relation: Nemesis",
+"{A} Wrathful"
+],
+"PR-060": [
+"relation: Rivals",
+"summer"
+],
+"PR-061": [
+"relation: Rivals",
+"{A} Deceitful"
+],
+"PR-062": [
+"relation: Rivals",
+"{A} Sharp-eyed"
+],
+"PR-063": [
+"relation: Nemesis",
+"gold: broke"
+],
+"PR-064": [
+"relation: Rivals",
+"{A} an Entertainer"
+],
+"PR-065": [
+"relation: Rivals",
+"{A} works at the Work Yard"
+],
+"PR-066": [
+"relation: Nemesis",
+"{A} a Physician"
+],
+"PR-067": [
+"relation: Rivals",
+"{A} Reckless"
+],
+"PR-068": [
+"relation: Rivals",
+"{B} a wolfkin or northerner"
+],
+"PR-069": [
+"relation: Rivals"
+],
+"PR-070": [
+"relation: Rivals",
+"the new year"
+],
+"PR-071": [
+"relation: Nemesis"
+],
+"PR-072": [
+"relation: Rivals",
+"{A} works at the Hunter's Lodge"
+],
+"PR-073": [
+"relation: Rivals",
+"{A} works at the Farm"
+],
+"PR-074": [
+"relation: Nemesis",
+"{A} Wrathful",
+"{B} Wrathful"
+],
+"PR-075": [
+"relation: Rivals",
+"{A} Proud"
+],
+"PR-076": [
+"relation: Nemesis",
+"{A} Deceitful"
+],
+"PR-077": [
+"relation: Rivals",
+"{A} Gregarious"
+],
+"PR-078": [
+"relation: lovers",
+"summer"
+],
+"PR-079": [
+"relation: lovers",
+"winter"
+],
+"PR-080": [
+"relation: lovers",
+"{A} Quiet"
+],
+"PR-081": [
+"relation: lovers",
+"{A} a newcomer (under 4 weeks)"
+],
+"PR-082": [
+"relation: lovers",
+"{A} Diligent"
+],
+"PR-083": [
+"relation: lovers",
+"{A} Stubborn"
+],
+"PR-084": [
+"relation: lovers",
+"{A} Lustful"
+],
+"PR-085": [
+"relation: lovers",
+"{A} an Entertainer"
+],
+"PR-086": [
+"relation: lovers",
+"{A} works at the Mine"
+],
+"PR-087": [
+"relation: lovers",
+"{A} Tall",
+"{B} Short"
+],
+"PR-088": [
+"relation: lovers",
+"spring"
+],
+"PR-089": [
+"relation: lovers",
+"autumn"
+],
+"PR-090": [
+"relation: lovers",
+"{A} a Courtier"
+],
+"PR-091": [
+"relation: lovers",
+"the Garden stands"
+],
+"PR-092": [
+"relation: lovers",
+"{A} in a lesson"
+],
+"PR-093": [
+"relation: lovers",
+"{A} Gregarious"
+],
+"PR-094": [
+"relation: lovers",
+"{A} Honest"
+],
+"PR-095": [
+"relation: lovers",
+"{A} Gregarious"
+],
+"PR-096": [
+"relation: lovers",
+"{A} Proud"
+],
+"PR-097": [
+"relation: lovers",
+"{A} Proud",
+"{B} Proud"
+],
+"PR-098": [
+"relation: lovers",
+"{A} a Hunter"
+],
+"PR-099": [
+"relation: lovers",
+"{A} Wrathful"
+],
+"PR-100": [
+"relation: lovers",
+"the fort's biome: riverlands or hills"
+],
+"PR-101": [
+"relation: lovers",
+"{A} Fickle"
+],
+"PR-102": [
+"relation: lovers",
+"{A} a wolfkin"
+],
+"PR-103": [
+"relation: lovers",
+"{A} a catfolk"
+],
+"PR-104": [
+"relation: lovers",
+"{A} Beefy or Burly"
+],
+"PR-105": [
+"relation: lovers",
+"{A} a Knight or Soldier"
+],
+"PR-106": [
+"relation: engaged",
+"{A} Gregarious"
+],
+"PR-107": [
+"relation: engaged",
+"spring"
+],
+"PR-108": [
+"relation: engaged",
+"{A} Diligent"
+],
+"PR-109": [
+"relation: engaged",
+"{A} Craven"
+],
+"PR-110": [
+"relation: engaged",
+"the Tailor stands"
+],
+"PR-111": [
+"relation: engaged",
+"{A} Fickle"
+],
+"PR-112": [
+"relation: engaged",
+"{A} an easterner",
+"{B} a westerner"
+],
+"PR-113": [
+"relation: engaged"
+],
+"PR-114": [
+"relation: engaged",
+"{A} a Hunter",
+"the fort's biome: forest, hills or taiga"
+],
+"PR-115": [
+"relation: engaged",
+"{A} a Noble"
+],
+"PR-116": [
+"relation: engaged",
+"{A} a Merchant"
+],
+"PR-117": [
+"relation: married",
+"{A} a Cook"
+],
+"PR-118": [
+"relation: married",
+"{A} Lazy"
+],
+"PR-119": [
+"relation: married",
+"{A} a year in the company"
+],
+"PR-120": [
+"relation: married",
+"the Bathhouse stands"
+],
+"PR-121": [
+"relation: married",
+"{A} away on a Merc loan"
+],
+"PR-122": [
+"relation: married",
+"{A} levelled up this week"
+],
+"PR-123": [
+"relation: married",
+"{A} Wrathful"
+],
+"PR-124": [
+"relation: married",
+"gold: rich"
+],
+"PR-125": [
+"relation: married",
+"the Garden stands"
+],
+"PR-126": [
+"relation: married",
+"{A} under 8 weeks married (a moodlet held: Got married)"
+],
+"PR-127": [
+"relation: married",
+"{A} a Physician"
+],
+"PR-128": [
+"relation: married",
+"{A} Diligent"
+],
+"PR-129": [
+"relation: married",
+"{A} Stubborn",
+"{B} Stubborn"
+],
+"PR-130": [
+"relation: married",
+"{A} Chubby or Thick"
+],
+"PR-131": [
+"relation: exes",
+"{A} holds the Heartbroken moodlet"
+],
+"PR-132": [
+"relation: exes",
+"{A} has a lover"
+],
+"PR-133": [
+"relation: exes",
+"winter"
+],
+"PR-134": [
+"relation: exes",
+"{A} Proud"
+],
+"PR-135": [
+"relation: exes"
+],
+"PR-136": [
+"relation: exes",
+"{A} Lustful"
+],
+"PR-137": [
+"relation: exes"
+],
+"PR-138": [
+"relation: exes",
+"{A} Diligent"
+],
+"PR-139": [
+"relation: exes",
+"{A} Wrathful",
+"{B} Honest"
+],
+"PR-140": [
+"relation: exes",
+"{A} Kind"
+],
+"PR-141": [
+"kin: a parent and their child"
+],
+"PR-142": [
+"kin: a parent and their child",
+"{A} a Cook"
+],
+"PR-143": [
+"kin: a parent and their child",
+"{A} a Smith"
+],
+"PR-144": [
+"kin: a parent and their child",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-145": [
+"kin: a parent and their child",
+"{B} Reckless"
+],
+"PR-146": [
+"kin: a parent and their child",
+"{A} Proud"
+],
+"PR-147": [
+"kin: a parent and their child",
+"autumn"
+],
+"PR-148": [
+"kin: a parent and their child",
+"{A} Cruel"
+],
+"PR-149": [
+"kin: a parent and their child",
+"{B} levelled up this week"
+],
+"PR-150": [
+"kin: a parent and their child",
+"{A} Gregarious"
+],
+"PR-151": [
+"kin: a parent and their child",
+"{B} in a lesson"
+],
+"PR-152": [
+"kin: a parent and their child",
+"{A} at a skill's cap"
+],
+"PR-153": [
+"kin: a parent and their child",
+"{A} Stubborn",
+"{B} Stubborn"
+],
+"PR-154": [
+"kin: a parent and their child",
+"{A} Greedy"
+],
+"PR-155": [
+"kin: siblings",
+"{A} Greedy"
+],
+"PR-156": [
+"kin: siblings",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-157": [
+"kin: siblings",
+"{A} Proud",
+"{B} Proud"
+],
+"PR-158": [
+"kin: siblings",
+"winter"
+],
+"PR-159": [
+"kin: siblings",
+"{A} Wrathful"
+],
+"PR-160": [
+"kin: siblings",
+"{A} Lazy"
+],
+"PR-161": [
+"kin: siblings",
+"autumn",
+"the fort's biome: plains or hills"
+],
+"PR-162": [
+"kin: siblings"
+],
+"PR-163": [
+"kin: siblings",
+"{A} Brave",
+"{B} Brave"
+],
+"PR-164": [
+"kin: siblings",
+"{A} Clever"
+],
+"PR-165": [
+"kin: siblings",
+"{A} Deceitful"
+],
+"PR-166": [
+"kin: siblings",
+"{A} Lustful"
+],
+"PR-167": [
+"kin: cousins",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-168": [
+"kin: cousins",
+"relation: Rivals"
+],
+"PR-169": [
+"kin: a grandparent and grandchild"
+],
+"PR-170": [
+"kin: a grandparent and grandchild",
+"{B} levelled up this week"
+],
+"PR-171": [
+"kin: an uncle or aunt and a nephew or niece",
+"spring"
+],
+"PR-172": [
+"kin: an uncle or aunt and a nephew or niece",
+"{A} a Physician"
+],
+"PR-173": [
+"kin: an uncle or aunt and a nephew or niece",
+"{A} a Thief or Assassin"
+],
+"PR-174": [
+"kin: a grandparent and grandchild",
+"{A} Stubborn"
+],
+"PR-175": [
+"kin: cousins",
+"{A} an orc"
+],
+"PR-176": [
+"{A} Proud",
+"{B} Proud"
+],
+"PR-177": [
+"{A} Zealous",
+"{B} Cynical"
+],
+"PR-178": [
+"{A} Zealous",
+"{B} Cynical",
+"winter"
+],
+"PR-179": [
+"{A} Zealous",
+"{B} Zealous"
+],
+"PR-180": [
+"{A} Kind",
+"{B} Cruel"
+],
+"PR-181": [
+"{A} Kind",
+"{B} Kind"
+],
+"PR-182": [
+"{A} Calm",
+"{B} Wrathful"
+],
+"PR-183": [
+"{A} Wrathful",
+"{B} Wrathful"
+],
+"PR-184": [
+"{A} Calm",
+"{B} Calm"
+],
+"PR-185": [
+"{A} Humble",
+"{B} Proud"
+],
+"PR-186": [
+"{A} Humble",
+"{B} Humble"
+],
+"PR-187": [
+"{A} Patient",
+"{B} Reckless"
+],
+"PR-188": [
+"{A} Patient",
+"{B} Reckless",
+"{A} a Soldier, Knight or Officer"
+],
+"PR-189": [
+"{A} Reckless",
+"{B} Reckless"
+],
+"PR-190": [
+"{A} Gregarious",
+"{B} Quiet"
+],
+"PR-191": [
+"{A} Quiet",
+"{B} Quiet",
+"the fort's biome: waterside, riverlands or marsh"
+],
+"PR-192": [
+"{A} Gregarious",
+"{B} Gregarious"
+],
+"PR-193": [
+"{A} Stubborn",
+"{B} Fickle"
+],
+"PR-194": [
+"{A} Stubborn",
+"{B} Stubborn"
+],
+"PR-195": [
+"{A} Chaste",
+"{B} Lustful"
+],
+"PR-196": [
+"{A} Lustful",
+"{B} Lustful"
+],
+"PR-197": [
+"{A} Honest",
+"{B} Deceitful"
+],
+"PR-198": [
+"{A} Honest",
+"{B} Honest"
+],
+"PR-199": [
+"{A} Deceitful",
+"{B} Deceitful"
+],
+"PR-200": [
+"{A} Temperate",
+"{B} Greedy"
+],
+"PR-201": [
+"{A} Greedy",
+"{B} Greedy"
+],
+"PR-202": [
+"{A} Diligent",
+"{B} Lazy"
+],
+"PR-203": [
+"{A} Diligent",
+"{B} Diligent"
+],
+"PR-204": [
+"{A} Lazy",
+"{B} Lazy"
+],
+"PR-205": [
+"{A} Brave",
+"{B} Craven"
+],
+"PR-206": [
+"{A} Brave",
+"{B} Brave",
+"the fort's biome: forest or taiga"
+],
+"PR-207": [
+"{A} Craven",
+"{B} Craven"
+],
+"PR-208": [
+"{A} Optimist",
+"{B} Pessimist"
+],
+"PR-209": [
+"{A} Pessimist",
+"{B} Pessimist",
+"autumn"
+],
+"PR-210": [
+"{A} Sanguine",
+"{B} Depressive"
+],
+"PR-211": [
+"{A} Depressive",
+"{B} Depressive"
+],
+"PR-212": [
+"{A} Strong",
+"{B} Weak"
+],
+"PR-213": [
+"{A} Clumsy",
+"{B} Clumsy"
+],
+"PR-214": [
+"{A} Clever",
+"{B} Dim"
+],
+"PR-215": [
+"{A} Clever",
+"{B} Dim",
+"winter"
+],
+"PR-216": [
+"{A} Very Handsome or Very Beautiful",
+"{B} Ugly or Very Ugly"
+],
+"PR-217": [
+"{A} Very Handsome or Very Beautiful",
+"{B} Very Handsome or Very Beautiful"
+],
+"PR-218": [
+"{A} a Hunk or Muscular",
+"{B} a Hunk or Muscular",
+"{A} works at the Work Yard"
+],
+"PR-219": [
+"{A} Voluptuous or Curvy",
+"{B} Voluptuous or Curvy",
+"the Bathhouse stands"
+],
+"PR-220": [
+"{A} Tall",
+"{B} Short"
+],
+"PR-221": [
+"{A} Sharp-eyed",
+"{B} Sharp-eyed"
+],
+"PR-222": [
+"{A} Strong",
+"{B} Strong"
+],
+"PR-223": [
+"{A} Strong",
+"{B} Strong",
+"summer"
+],
+"PR-224": [
+"{A} Greedy",
+"{B} Deceitful"
+],
+"PR-225": [
+"{A} Lustful",
+"{B} Very Handsome or Very Beautiful",
+"the Bathhouse stands"
+],
+"PR-226": [
+"{A} Calm",
+"{B} Wrathful",
+"{B} a Thug or Mercenary"
+],
+"PR-227": [
+"{A} Diligent",
+"{B} Lazy",
+"summer"
+],
+"PR-228": [
+"{A} Craven",
+"{B} Pessimist"
+],
+"PR-229": [
+"{A} Clever",
+"{B} Diligent"
+],
+"PR-230": [
+"{A} Honest",
+"{B} Deceitful",
+"{B} levelled up this week"
+],
+"PR-231": [
+"{A} Diligent",
+"{B} Diligent",
+"spring"
+],
+"PR-232": [
+"relation: Nemesis",
+"{A} Wrathful",
+"{A} Cruel"
+],
+"PR-233": [
+"{A} a Knight",
+"{B} a Bandit"
+],
+"PR-234": [
+"{A} a Priest",
+"{B} a Witch"
+],
+"PR-235": [
+"{A} a Wizard",
+"{B} a Shaman"
+],
+"PR-236": [
+"{A} a Noble",
+"{B} a Freed Thrall"
+],
+"PR-237": [
+"{A} an Officer",
+"{B} a Soldier"
+],
+"PR-238": [
+"{A} a wolfkin",
+"{B} a catfolk"
+],
+"PR-239": [
+"{A} a Cook",
+"{B} a Hunter"
+],
+"PR-240": [
+"{A} an Assassin",
+"{B} a Physician"
+],
+"PR-241": [
+"{A} an elf",
+"{B} an elf",
+"autumn"
+],
+"PR-242": [
+"{A} a dragonkin",
+"{B} a dragonkin",
+"summer"
+],
+"PR-243": [
+"{A} a dragonkin",
+"{B} a dragonkin",
+"spring"
+],
+"PR-244": [
+"{A} a Monk",
+"{B} a Monk"
+],
+"PR-245": [
+"{A} a Courtier",
+"{B} a Courtier"
+],
+"PR-246": [
+"{A} a Cook",
+"{B} a Cook"
+],
+"PR-247": [
+"relation: Rivals",
+"{A} works at the Port"
+],
+"PR-248": [
+"{A} a catfolk",
+"{B} a catfolk"
+],
+"PR-249": [
+"relation: lovers",
+"{A} a dragonkin"
+],
+"PR-250": [
+"relation: Rivals",
+"{A} a year in the company"
+],
+"PR-251": [
+"kin: siblings",
+"Drink short this week"
+],
+"PR-252": [
+"relation: lovers",
+"{B} holds the Homesick moodlet"
+],
+"PR-253": [
+"{A} Tough",
+"{B} Frail"
+],
+"PR-254": [
+"relation: Friends",
+"{A} an Artisan"
+],
+"PR-255": [
+"{A} Kind",
+"{B} Craven"
+],
+"PR-256": [
+"{A} a Sailor",
+"{B} a Sailor",
+"the fort's biome: desert or savanna"
+],
+"PR-257": [
+"{A} a Farmer",
+"{B} a Farmer",
+"the fort's biome: tundra or taiga"
+],
+"PR-258": [
+"kin: siblings",
+"summer",
+"the fort's biome: desert or savanna"
+],
+"PR-259": [
+"relation: Rivals",
+"summer",
+"the fort's biome: desert or jungle"
+],
+"PR-260": [
+"relation: married",
+"{A} Stubborn"
+],
+"PR-261": [
+"kin: siblings",
+"{A} Reckless",
+"winter"
+],
+"PR-262": [
+"kin: siblings",
+"{A} levelled up this week"
+],
+"PR-263": [
+"relation: Nemesis",
+"the week's quest lost"
+],
+"PR-264": [
+"relation: exes",
+"{A} Cruel"
+],
+"PR-265": [
+"relation: exes",
+"{A} engaged to another"
+],
+"PR-266": [
+"{A} Beefy or Burly",
+"{B} Beefy or Burly"
+],
+"PR-267": [
+"{A} a catfolk",
+"{B} a catfolk",
+"summer"
+],
+"PR-268": [
+"{A} a Witch",
+"{B} a Witch"
+],
+"PR-269": [
+"{A} a dragonkin",
+"{B} Craven"
+],
+"PR-270": [
+"{A} an Assassin",
+"{B} an Assassin"
+],
+"PR-271": [
+"{A} a Hunter",
+"{B} a wolfkin newcomer (under 4 weeks)"
+],
+"PR-272": [
+"relation: Friends",
+"{A} a Scholar",
+"{B} a Freed Thrall"
+],
+"PR-273": [
+"{A} has Ranged at its cap",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-274": [
+"{A} a Laborer",
+"{B} a Laborer"
+],
+"PR-275": [
+"{A} an orc",
+"{B} an orc",
+"autumn"
+],
+"PR-276": [
+"{A} a Cook",
+"{B} a Hunter",
+"autumn"
+],
+"PR-277": [
+"{A} an Assassin",
+"{B} a Physician",
+"{B} works at the Apothecary or Infirmary"
+],
+"PR-278": [
+"{A} a Physician",
+"{B} a Soldier or Mercenary"
+],
+"PR-279": [
+"kin: siblings",
+"{A} a Noble"
+],
+"PR-280": [
+"{A} a Smith",
+"{B} a Smith",
+"{A} works at the Smithy"
+],
+"PR-281": [
+"{A} a Cook",
+"{B} a Cook",
+"{A} works at the Kitchen"
+],
+"PR-282": [
+"relation: Rivals",
+"{A} a Knight"
+],
+"PR-283": [
+"relation: lovers",
+"{A} a wolfkin",
+"{A} works at the Hunter's Lodge"
+],
+"PR-284": [
+"relation: engaged",
+"{A} Craven",
+"{A} Pessimist"
+],
+"PR-285": [
+"kin: siblings",
+"{A} Proud",
+"{A} Strong"
+],
+"PR-286": [
+"{A} a wolfkin",
+"{B} a catfolk",
+"relation: Rivals"
+],
+"PR-287": [
+"{A} Deceitful",
+"{B} Deceitful",
+"gold: rich"
+],
+"PR-288": [
+"relation: Friends",
+"{A} Reckless",
+"{B} a newcomer (under 4 weeks)"
+],
+"PR-289": [
+"relation: lovers",
+"spring",
+"the fort's biome: plains, savanna or hills"
+],
+"PR-290": [
+"{A} an easterner",
+"{B} an easterner",
+"winter"
+],
+"PR-291": [
+"{A}'s people's faction at War",
+"{B} of the people on the other side of that war"
+],
+"PR-292": [
+"relation: lovers",
+"the fort's biome: mountains or volcanic"
+],
+"PR-293": [
+"kin: siblings",
+"{A} Diligent"
+],
+"PR-294": [
+"{A} Clever",
+"{B} Strong"
+],
+"PR-295": [
+"{A} a Soldier",
+"{B} a Soldier",
+"{A} a year in the company"
+],
+"PR-296": [
+"kin: a grandparent and grandchild",
+"{B} in a lesson"
+],
+"PR-297": [
+"relation: Rivals",
+"{A} works at the Mine"
+],
+"PR-298": [
+"relation: married",
+"{A} an Artisan"
+],
+"PR-299": [
+"kin: siblings",
+"{A} at a skill's cap"
+],
+"PR-300": [
+"relation: engaged",
+"{A} Fickle",
+"{B} Proud"
+],
+"PR-301": [
+"kin: a parent and their child",
+"{B} in a lesson",
+"{A} Proud"
+],
+"PR-302": [
+"relation: Rivals",
+"{A} works as a Trainer",
+"{B} in a lesson"
+],
+"PR-303": [
+"kin: siblings",
+"{A} Wrathful",
+"{B} Wrathful"
+],
+"PR-304": [
+"relation: exes",
+"{A} Wrathful",
+"{B} Lustful"
+],
+"PR-305": [
+"relation: engaged",
+"{A} Greedy",
+"gold: rich"
+],
+"PR-306": [
+"kin: siblings",
+"{A} a Merchant"
+],
+"PR-307": [
+"{A} an orc",
+"{B} an orc"
+],
+"QU-001": [
+"the week’s quest won",
+"at Easy"
+],
+"QU-002": [
+"the week’s quest won",
+"at Medium"
+],
+"QU-003": [
+"the week’s quest lost"
+],
+"QU-004": [
+"the week’s quest lost",
+"at Hard or Nightmare"
+],
+"QU-005": [
+"a merc down on the week’s quest"
+],
+"QU-006": [
+"the week’s quest won",
+"no one down on the week’s quest"
+],
+"QU-007": [
+"a standout hit on the week’s quest"
+],
+"QU-008": [
+"a standout hit on the week’s quest"
+],
+"QU-009": [
+"the week’s quest won",
+"at Easy or Medium"
+],
+"QU-010": [
+"the week’s quest won",
+"at Easy"
+],
+"QU-011": [
+"the week’s quest won",
+"a merc down on the week’s quest"
+],
+"QU-012": [
+"a standout hit on the week’s quest",
+"at Medium"
+],
+"QU-013": [
+"the week’s quest won",
+"a standout hit on the week’s quest"
+],
+"QU-014": [
+"the week’s quest won",
+"at Easy"
+],
+"QU-015": [
+"the week’s quest won",
+"at Medium"
+],
+"QU-016": [
+"the week’s quest won"
+],
+"QU-017": [
+"the week’s quest lost"
+],
+"QU-018": [
+"the week’s quest lost",
+"at Easy"
+],
+"QU-019": [
+"a merc down on the week’s quest"
+],
+"QU-020": [
+"the week’s quest won",
+"at Hard or Nightmare"
+],
+"QU-021": [
+"the week’s quest won",
+"no one down on the week’s quest"
+],
+"QU-022": [
+"the week’s quest won",
+"at Medium"
+],
+"QU-023": [
+"the week’s quest won",
+"at Hard"
+],
+"QU-024": [
+"the week’s quest won",
+"at Hard or Nightmare"
+],
+"QU-025": [
+"the week’s quest won",
+"at Easy",
+"no one down on the week’s quest"
+],
+"QU-026": [
+"the week’s quest won",
+"at Medium or Hard"
+],
+"QU-027": [
+"the week’s quest won",
+"at Hard"
+],
+"QU-028": [
+"the week’s quest won",
+"a merc down on the week’s quest"
+],
+"QU-029": [
+"the week’s quest won",
+"at Medium"
+],
+"QU-030": [
+"the week’s quest won",
+"at Hard"
+],
+"QU-031": [
+"the week’s quest won",
+"at Easy or Medium"
+],
+"QU-032": [
+"the week’s quest lost",
+"at Medium or Hard"
+],
+"QU-033": [
+"the week’s quest won",
+"at Hard or Nightmare"
+],
+"QU-034": [
+"the week’s quest won",
+"at Medium"
+],
+"QU-035": [
+"the week’s quest won",
+"a merc down on the week’s quest"
+],
+"QU-036": [
+"the week’s quest won",
+"at Medium or Hard"
+],
+"QU-037": [
+"the week’s quest lost",
+"at Hard or Nightmare"
+],
+"QU-038": [
+"the week’s quest lost",
+"at Medium"
+],
+"QU-039": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-040": [
+"the week’s quest won",
+"at Nightmare"
+],
+"QU-041": [
+"the week’s quest won",
+"at Hard or Nightmare"
+],
+"QU-042": [
+"the week’s quest won",
+"at Medium",
+"no one down on the week’s quest"
+],
+"QU-043": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Medium or Hard"
+],
+"QU-044": [
+"the week’s quest lost",
+"at Hard or Nightmare"
+],
+"QU-045": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Hard"
+],
+"QU-046": [
+"the week’s quest won",
+"at Medium or Hard"
+],
+"QU-047": [
+"the week’s quest won",
+"at Hard"
+],
+"QU-048": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Nightmare"
+],
+"QU-049": [
+"the week’s quest won",
+"at Easy",
+"no one down on the week’s quest"
+],
+"QU-050": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Easy or Medium"
+],
+"QU-051": [
+"the week’s quest won",
+"at Easy"
+],
+"QU-052": [
+"the week’s quest lost",
+"a merc down on the week’s quest"
+],
+"QU-053": [
+"the week’s quest lost",
+"at Hard"
+],
+"QU-054": [
+"the week’s quest won",
+"at Nightmare"
+],
+"QU-055": [
+"the week’s quest won",
+"at Hard"
+],
+"QU-056": [
+"the week’s quest won",
+"at Nightmare"
+],
+"QU-057": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-058": [
+"the week’s quest lost",
+"at Nightmare"
+],
+"QU-059": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-060": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Hard"
+],
+"QU-061": [
+"the week’s quest won",
+"at Nightmare"
+],
+"QU-062": [
+"the week’s quest won",
+"a standout hit on the week’s quest"
+],
+"QU-063": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-064": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Medium"
+],
+"QU-065": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-066": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Nightmare"
+],
+"QU-067": [
+"the week’s quest lost",
+"at Nightmare"
+],
+"QU-068": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-069": [
+"the week’s quest won",
+"at Medium",
+"a merc down on the week’s quest"
+],
+"QU-070": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Medium"
+],
+"QU-071": [
+"the week’s quest won",
+"at Nightmare"
+],
+"QU-072": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Nightmare"
+],
+"QU-073": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-074": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Nightmare"
+],
+"QU-075": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Hard"
+],
+"QU-076": [
+"the week’s quest won",
+"at Nightmare"
+],
+"QU-077": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Hard"
+],
+"QU-078": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Nightmare"
+],
+"QU-079": [
+"the week’s quest won",
+"a merc down on the week’s quest",
+"at Hard"
+],
+"QU-080": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Hard or Nightmare"
+],
+"QU-081": [
+"the week’s quest won",
+"at Hard or Nightmare",
+"no one down on the week’s quest"
+],
+"QU-082": [
+"the week’s quest lost",
+"a standout hit on the week’s quest",
+"at Nightmare"
+],
+"QU-083": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Nightmare"
+],
+"QU-084": [
+"the week’s quest won",
+"at Hard or Nightmare"
+],
+"QU-085": [
+"the week’s quest won",
+"a standout hit on the week’s quest",
+"at Nightmare"
+],
+"QU-086": [
+"the week’s quest won",
+"at Nightmare",
+"a merc down on the week’s quest"
+],
+"QU-087": [
+"the week’s quest won",
+"at Hard",
+"a merc down on the week’s quest"
+],
+"QU-088": [
+"the week’s quest won",
+"no one down on the week’s quest",
+"at Hard"
+],
+"QU-089": [
+"the week’s quest lost",
+"at Nightmare"
+],
+"QU-090": [
+"the week’s quest won",
+"at Medium or Hard",
+"a standout hit on the week’s quest"
+],
+"UK-001": [
+"winter",
+"a Kind merc"
+],
+"UK-002": [
+"two factions at War"
+],
+"UK-003": [
+"the Prison stands",
+"autumn"
+],
+"UK-004": [
+"the Market stands",
+"a Merchant merc"
+],
+"UK-005": [
+"autumn",
+"the fort's biome: waterside"
+],
+"UK-006": [
+"the Work Yard at tier 2 or higher",
+"a Laborer merc"
+],
+"UK-007": [
+"a Brave merc",
+"{A} has a weapon skill at its cap"
+],
+"UK-008": [
+"spring",
+"a Prestige standing of Talk of the Town or higher"
+],
+"UK-009": [
+"winter",
+"the fort's biome: desert, tundra or plains"
+],
+"UK-010": [
+"a Witch merc",
+"a year in the company"
+],
+"UK-011": [
+"a Sharp-eyed merc",
+"the Prison stands"
+],
+"UK-012": [
+"a Shaman merc",
+"the fort's biome: forest or jungle"
+],
+"UK-013": [
+"summer",
+"the fort's biome: marsh"
+],
+"UK-014": [
+"the week's quest won at Hard or Nightmare",
+"the Prison stands"
+],
+"UK-015": [
+"the Colosseum stands",
+"the Prison stands"
+],
+"UK-016": [
+"the Library at tier 2 or higher",
+"a Scholar merc"
+],
+"UK-017": [
+"winter",
+"the fort's biome: forest or taiga",
+"a Hunter merc"
+],
+"UK-018": [
+"the Port stands",
+"the Prison stands"
+],
+"UK-019": [
+"the Embassy stands",
+"a faction's favour with the company high"
+],
+"UK-020": [
+"a Prestige standing of A Famed Company or higher"
+],
+"UK-021": [
+"two factions at War",
+"the company's favour high with one side of that war"
+],
+"UK-022": [
+"the fort's biome: waterside",
+"the Port stands"
+],
+"UK-023": [
+"a merc two years or more in the company"
+],
+"UK-024": [
+"the Colosseum stands",
+"a Prestige standing of Talk of the Town or higher"
+],
+"UK-025": [
+"the fort's biome: volcanic or mountains",
+"a dragonkin merc"
+],
+"UK-026": [
+"the week's quest won at Nightmare",
+"the Prison stands"
+],
+"UK-027": [
+"a Scholar merc",
+"the Reliquary stands"
+],
+"UK-028": [
+"a Knight merc",
+"a year in the company"
+],
+"UK-029": [
+"the Mage Tower at tier 3 or higher"
+],
+"UK-030": [
+"a Priest merc",
+"the Shrine stands"
+],
+"UK-031": [
+"spring",
+"the fort's biome: tundra or taiga"
+],
+"UK-032": [
+"two factions in a Military alliance",
+"the Prison at tier 2 or higher"
+],
+"UK-033": [
+"a merc with a weapon skill at its cap",
+"a year in the company"
+],
+"UK-034": [
+"the week's quest won at Nightmare"
+],
+"UK-035": [
+"the Prison at tier 3 or higher",
+"a Prestige standing of A Respected Company or higher"
+],
+"UK-036": [
+"the new year",
+"the Reliquary stands"
+],
+"UK-037": [
+"a Soldier or Officer merc",
+"two years in the company"
+],
+"UK-038": [
+"a Priest or Monk merc",
+"the Reliquary at tier 2 or higher"
+],
+"UK-039": [
+"a Mercenary merc",
+"a Prestige standing of Known in the Valley or higher"
+],
+"UK-040": [
+"summer",
+"the fort's biome: waterside or marsh",
+"a Sailor merc"
+],
+"UK-041": [
+"the week's quest won at Hard or Nightmare",
+"the Prison at tier 2 or higher"
+],
+"UK-042": [
+"the Tournament Grounds at tier 3 or higher"
+],
+"UK-043": [
+"a Monk merc",
+"the fort's biome: mountains or hills"
+],
+"UK-044": [
+"the Medicine need short this week",
+"the Infirmary at tier 3 or higher"
+],
+"UK-045": [
+"an unopened relic Unknown held",
+"the Pasture stands"
+],
+"UK-046": [
+"a captive with the Bandit background held",
+"gold: rich"
+],
+"UK-047": [
+"an unopened relic Unknown held",
+"the Mage Tower stands"
+],
+"UK-048": [
+"an unopened relic Unknown held",
+"the Dragon Throne's favour with the company low"
+],
+"UK-049": [
+"a newcomer (under 4 weeks)",
+"gold: rich"
+],
+"UK-050": [
+"an unopened relic Unknown held",
+"the Dormitory stands"
+],
+"UK-051": [
+"a newcomer (under 4 weeks)",
+"two factions at War"
+],
+"UK-052": [
+"a newcomer (under 4 weeks)",
+"the newcomer works at the Mine"
+],
+"UK-053": [
+"an unopened relic Unknown held",
+"the Warehouse stands"
+],
+"UK-054": [
+"a captive held",
+"the Medicine need short this week"
+],
+"UK-055": [
+"a newcomer (under 4 weeks)",
+"the newcomer is Deceitful"
+],
+"UK-056": [
+"a newcomer (under 4 weeks)",
+"the newcomer has the Thief or Assassin background",
+"gold: rich"
+],
+"UK-057": [
+"a newcomer (under 4 weeks)",
+"spring"
+],
+"UK-058": [
+"an unopened relic Unknown held",
+"the Northern Jarldom's favour with the company high"
+],
+"UK-059": [
+"a newcomer (under 4 weeks)",
+"the newcomer is Proud",
+"the company's Morale low"
+],
+"UK-060": [
+"an unopened relic Unknown held",
+"the Warehouse stands"
+],
+"UK-061": [
+"a newcomer (under 4 weeks)",
+"the newcomer has the Thief background",
+"the Market stands"
+],
+"UK-062": [
+"an unopened relic Unknown held",
+"the Reliquary stands"
+],
+"UK-063": [
+"a newcomer (under 4 weeks)",
+"the newcomer is 5★",
+"gold: rich"
+],
+"UK-064": [
+"the fort's biome: waterside",
+"the Port stands",
+"the Food need short this week"
+],
+"UK-065": [
+"a captive of 5★ held"
+],
+"UK-066": [
+"an unopened relic Unknown held",
+"summer"
+],
+"UK-067": [
+"a captive of 4★ or higher held",
+"two factions in a Military alliance"
+],
+"UK-068": [
+"a newcomer (under 4 weeks)",
+"the newcomer has the Soldier background",
+"two factions at War"
+],
+"UK-069": [
+"an unopened relic Unknown held",
+"a Zealous merc"
+],
+"UK-070": [
+"a newcomer (under 4 weeks)",
+"the newcomer's people's faction at War with another"
+],
+"UK-071": [
+"summer",
+"the Colosseum or the Tournament Grounds stands"
+],
+"UK-072": [
+"a Sharp-eyed merc",
+"the Prison stands",
+"the Market stands"
+],
+"UK-073": [
+"spring",
+"the fort's biome: plains or hills",
+"the Farm stands"
+],
+"UK-074": [
+"the Shrine stands",
+"a Zealous merc"
+],
+"UK-075": [
+"a Prestige standing of Known in the Valley or higher",
+"a merc with a weapon skill at its cap"
+],
+"UK-076": [
+"summer",
+"the fort's biome: jungle or marsh"
+],
+"UK-077": [
+"the fort's biome: volcanic or mountains",
+"a dragonkin merc"
+],
+"UK-078": [
+"the Mage Tower stands"
+],
+"UK-079": [
+"the week's quest won",
+"the Prison stands"
+],
+"UK-080": [
+"the Infirmary stands",
+"the Medicine need short this week"
+],
+"UK-081": [
+"the Inn stands"
+],
+"UK-082": [
+"spring",
+"the fort's biome: riverlands or waterside"
+],
+"UK-083": [
+"the Port stands",
+"the Prison stands"
+],
+"UK-084": [
+"an unopened relic Unknown held",
+"a Craven merc"
+],
+"UK-085": [
+"a newcomer (under 4 weeks)",
+"the Tavern stands"
+],
+"UK-086": [
+"a captive with the Bandit background held"
+],
+"UK-087": [
+"winter",
+"the Inn stands"
+],
+"UK-088": [
+"a newcomer (under 4 weeks)",
+"spring"
+],
+"UK-089": [
+"an unopened relic Unknown held",
+"the Mage Tower stands"
+],
+"UK-090": [
+"a newcomer (under 4 weeks)",
+"the newcomer is Deceitful"
+],
+"UK-091": [
+"a Hunter merc",
+"the fort's biome: forest or taiga"
+],
+"UK-092": [
+"two factions at War",
+"autumn"
+],
+"UK-093": [
+"the Prison stands",
+"the Pasture stands"
+],
+"UK-094": [
+"summer",
+"the fort's biome: desert or savanna"
+],
+"UK-095": [
+"the Bathhouse stands"
+],
+"UK-096": [
+"the Work Yard stands",
+"a Laborer merc"
+],
+"UK-097": [
+"the Colosseum stands",
+"the Prison stands"
+],
+"UK-098": [
+"the fort's biome: mountains or hills"
+],
+"UK-099": [
+"the fort's biome: riverlands",
+"the Prison stands"
+],
+"UK-100": [
+"spring",
+"the fort's biome: tundra or taiga"
+],
+"UK-101": [
+"autumn",
+"a Merchant merc",
+"the Market stands"
+],
+"UK-102": [
+"a Knight merc"
+],
+"UK-103": [
+"the Tavern stands",
+"an Entertainer merc"
+],
+"UK-104": [
+"a newcomer (under 4 weeks)",
+"the newcomer has the Thief background"
+],
+"UK-105": [
+"a newcomer (under 4 weeks)",
+"winter"
+],
+"UK-106": [
+"an unopened relic Unknown held",
+"the Pasture stands"
+],
+"UK-107": [
+"an unopened relic Unknown held",
+"the Warehouse stands"
+],
+"UK-108": [
+"a newcomer (under 4 weeks)",
+"the newcomer is Gregarious"
+],
+"UK-109": [
+"a newcomer (under 4 weeks)",
+"the newcomer has the Bandit background"
+],
+"UK-110": [
+"a captive with the Bandit background held",
+"the Warehouse stands"
+],
+"UK-111": [
+"a Gregarious merc"
+],
+"UK-112": [
+"autumn",
+"a Kind merc"
+],
+"UK-113": [
+"a Merchant merc"
+],
+"UK-114": [
+"a Hunter merc",
+"the Prison stands"
+],
+"UK-115": [
+"a Smith or Artisan merc"
+],
+"UK-116": [
+"summer",
+"the fort's biome: riverlands or waterside"
+],
+"UK-117": [
+"autumn",
+"the Farm stands"
+],
+"UK-118": [
+"the Tavern stands",
+"the Prison stands",
+"a Thug merc"
+],
+"UK-119": [
+"a merc back from a Merc loan"
+],
+"UK-120": [
+"a Priest merc"
+],
+"UK-121": [
+"a Sharp-eyed merc",
+"the Prison stands"
+],
+"UK-122": [
+"the week's quest won"
+],
+"UK-123": [
+"spring",
+"the fort's biome: riverlands or waterside"
+],
+"UK-124": [
+"a Gregarious merc"
+],
+"UK-125": [
+"a newcomer (under 4 weeks)"
+],
+"UK-126": [
+"an unopened relic Unknown held"
+],
+"UK-127": [
+"a newcomer (under 4 weeks)",
+"the Tavern stands"
+],
+"UK-128": [
+"a newcomer (under 4 weeks)",
+"the newcomer works at the Kitchen"
+],
+"UK-129": [
+"a newcomer (under 4 weeks)"
+],
+"UK-130": [
+"a newcomer (under 4 weeks)",
+"a Proud merc"
+],
+"UN-001": [
+"a Clumsy unit",
+"works at the Kitchen"
+],
+"UN-002": [
+"a Cook by background",
+"works at the Kitchen"
+],
+"UN-003": [
+"a Greedy unit",
+"works at the Kitchen"
+],
+"UN-004": [
+"a Muscular or Burly unit",
+"works at the Kitchen"
+],
+"UN-005": [
+"a Cooking skill at its cap",
+"works at the Kitchen"
+],
+"UN-006": [
+"a southerner",
+"works at the Kitchen"
+],
+"UN-007": [
+"a Smith by background",
+"works at the Smithy"
+],
+"UN-008": [
+"a Hunk or Athletic unit",
+"works at the Smithy"
+],
+"UN-009": [
+"a Reckless unit",
+"works at the Smithy"
+],
+"UN-010": [
+"a Wrathful unit",
+"works at the Smithy"
+],
+"UN-011": [
+"a dragonkin",
+"works at the Smithy"
+],
+"UN-012": [
+"a wolfkin",
+"works at the Smithy",
+"summer"
+],
+"UN-013": [
+"a Farmer by background",
+"works at the Farm"
+],
+"UN-014": [
+"a Patient unit",
+"works at the Farm"
+],
+"UN-015": [
+"a Strong unit",
+"works at the Farm"
+],
+"UN-016": [
+"a Dim unit",
+"works at the Farm"
+],
+"UN-017": [
+"a Kind unit",
+"works at the Pasture"
+],
+"UN-018": [
+"a Lazy unit",
+"works at the Pasture"
+],
+"UN-019": [
+"a wolfkin",
+"works at the Pasture"
+],
+"UN-020": [
+"a Farmer or Freed Thrall by background",
+"works at the Pasture"
+],
+"UN-021": [
+"a catfolk",
+"works at the Pasture"
+],
+"UN-022": [
+"a Patient unit",
+"works at the Hunter's Lodge"
+],
+"UN-023": [
+"a Sharp-eyed unit",
+"works at the Hunter's Lodge",
+"the fort's biome: waterside or riverlands"
+],
+"UN-024": [
+"a Craven unit",
+"works at the Hunter's Lodge"
+],
+"UN-025": [
+"a Gregarious unit",
+"works at the Hunter's Lodge"
+],
+"UN-026": [
+"a Shaman or Witch by background",
+"works at the Hunter's Lodge"
+],
+"UN-027": [
+"a wolfkin",
+"works at the Hunter's Lodge"
+],
+"UN-028": [
+"an Athletic unit",
+"works at the Work Yard"
+],
+"UN-029": [
+"a Laborer by background",
+"works at the Work Yard"
+],
+"UN-030": [
+"a Weak unit",
+"works at the Work Yard"
+],
+"UN-031": [
+"a Stubborn unit",
+"works at the Work Yard"
+],
+"UN-032": [
+"a Thug by background",
+"works at the Work Yard"
+],
+"UN-033": [
+"a Tough unit",
+"works at the Mine"
+],
+"UN-034": [
+"a Craven unit",
+"works at the Mine"
+],
+"UN-035": [
+"a Gregarious unit",
+"works at the Mine"
+],
+"UN-036": [
+"an orc",
+"works at the Mine"
+],
+"UN-037": [
+"a Pessimist",
+"works at the Mine"
+],
+"UN-038": [
+"a dragonkin or Short unit",
+"works at the Mine"
+],
+"UN-039": [
+"a Wrathful unit",
+"works at the Workshop"
+],
+"UN-040": [
+"a Clumsy unit",
+"works at the Workshop"
+],
+"UN-041": [
+"a perfectionist (archetype)",
+"works at the Workshop"
+],
+"UN-042": [
+"a Diligent unit",
+"works at the Workshop"
+],
+"UN-043": [
+"a Sailor by background",
+"works at the Workshop"
+],
+"UN-044": [
+"an elf",
+"works at the Workshop"
+],
+"UN-045": [
+"a Very Beautiful or Very Handsome unit",
+"works at the Tailor"
+],
+"UN-046": [
+"a Noble by background",
+"works at the Tailor"
+],
+"UN-047": [
+"a Clumsy unit",
+"works at the Tailor"
+],
+"UN-048": [
+"a Patient unit",
+"works at the Tailor"
+],
+"UN-049": [
+"a Freed Thrall by background",
+"works at the Tailor"
+],
+"UN-050": [
+"a Quiet unit",
+"works at the Tailor"
+],
+"UN-051": [
+"a Wizard or Scholar by background",
+"works at the Alchemy Lab"
+],
+"UN-052": [
+"a Reckless unit",
+"works at the Alchemy Lab"
+],
+"UN-053": [
+"a Clever unit",
+"works at the Alchemy Lab"
+],
+"UN-054": [
+"a Fickle unit",
+"works at the Alchemy Lab"
+],
+"UN-055": [
+"a Witch by background",
+"works at the Alchemy Lab"
+],
+"UN-056": [
+"a Physician by background",
+"works at the Apothecary"
+],
+"UN-057": [
+"a Lazy unit",
+"works at the Apothecary"
+],
+"UN-058": [
+"a Temperate unit",
+"works at the Apothecary"
+],
+"UN-059": [
+"a Deceitful unit",
+"works at the Apothecary"
+],
+"UN-060": [
+"a drunkard (archetype)",
+"works at the Brewery"
+],
+"UN-061": [
+"a Monk by background",
+"works at the Brewery"
+],
+"UN-062": [
+"a Greedy unit",
+"works at the Brewery"
+],
+"UN-063": [
+"a southerner",
+"works at the Brewery"
+],
+"UN-064": [
+"a northerner",
+"works at the Brewery",
+"winter"
+],
+"UN-065": [
+"a Priest by background",
+"works at the Shrine"
+],
+"UN-066": [
+"a Zealous unit",
+"works at the Shrine"
+],
+"UN-067": [
+"a Cynical unit",
+"works at the Shrine"
+],
+"UN-068": [
+"a Lustful unit",
+"works at the Shrine"
+],
+"UN-069": [
+"a Zealous unit",
+"works at the Mage Tower"
+],
+"UN-070": [
+"a Dim unit",
+"works at the Mage Tower"
+],
+"UN-071": [
+"an elf",
+"works at the Mage Tower"
+],
+"UN-072": [
+"a Reckless unit",
+"works at the Mage Tower"
+],
+"UN-073": [
+"a Scholar by background",
+"works at the Scriptorium"
+],
+"UN-074": [
+"a Clumsy unit",
+"works at the Scriptorium"
+],
+"UN-075": [
+"a Quiet unit",
+"works at the Scriptorium"
+],
+"UN-076": [
+"a Courtier by background",
+"works at the Scriptorium"
+],
+"UN-077": [
+"a Gregarious unit",
+"works at the Scriptorium"
+],
+"UN-078": [
+"an Entertainer by background",
+"works at the Atelier"
+],
+"UN-079": [
+"a Proud unit",
+"works at the Atelier"
+],
+"UN-080": [
+"a Depressive unit",
+"works at the Atelier"
+],
+"UN-081": [
+"a Cynical unit",
+"works at the Atelier"
+],
+"UN-082": [
+"a Very Handsome or Very Beautiful unit",
+"works at the Atelier"
+],
+"UN-083": [
+"a Kind unit",
+"works at the Mess Hall"
+],
+"UN-084": [
+"a Clumsy unit",
+"works at the Mess Hall"
+],
+"UN-085": [
+"a Gregarious unit",
+"works at the Mess Hall"
+],
+"UN-086": [
+"a Very Beautiful or Very Handsome unit",
+"works at the Tavern"
+],
+"UN-087": [
+"a Wrathful unit",
+"works at the Tavern"
+],
+"UN-088": [
+"a Merchant by background",
+"works at the Tavern"
+],
+"UN-089": [
+"a Strong unit",
+"works at the Bathhouse"
+],
+"UN-090": [
+"a Lazy unit",
+"works at the Bathhouse"
+],
+"UN-091": [
+"a Physician by background",
+"works at the Bathhouse"
+],
+"UN-092": [
+"a catfolk",
+"works at the Bathhouse"
+],
+"UN-093": [
+"a Diligent unit",
+"works at the Laundry"
+],
+"UN-094": [
+"a Reckless unit",
+"works at the Laundry"
+],
+"UN-095": [
+"a Burly or Beefy unit",
+"works at the Laundry"
+],
+"UN-096": [
+"a Physician by background",
+"works at the Infirmary"
+],
+"UN-097": [
+"a Craven unit",
+"works at the Infirmary"
+],
+"UN-098": [
+"a Witch by background",
+"works at the Infirmary"
+],
+"UN-099": [
+"an Entertainer by background",
+"works at the Common Room"
+],
+"UN-100": [
+"a Quiet unit",
+"works at the Common Room"
+],
+"UN-101": [
+"a showman (archetype)",
+"works at the Common Room"
+],
+"UN-102": [
+"a gambler (archetype)",
+"works at the Common Room"
+],
+"UN-103": [
+"a Diligent unit",
+"works at the Dormitory"
+],
+"UN-104": [
+"a Lazy unit",
+"works at the Dormitory"
+],
+"UN-105": [
+"a Cruel unit",
+"works at the Torture Chamber"
+],
+"UN-106": [
+"a Kind unit",
+"works at the Torture Chamber"
+],
+"UN-107": [
+"a Merchant by background",
+"works at the Captive Market"
+],
+"UN-108": [
+"an Honest unit",
+"works at the Captive Market"
+],
+"UN-109": [
+"a Very Handsome or Very Beautiful unit",
+"works at the Inn"
+],
+"UN-110": [
+"a Scarred unit",
+"works at the Inn"
+],
+"UN-111": [
+"a Gregarious unit",
+"works at the Inn"
+],
+"UN-112": [
+"a Soldier by background",
+"works at the Training Ground"
+],
+"UN-113": [
+"a Wrathful unit",
+"works at the Training Ground"
+],
+"UN-114": [
+"a Patient unit",
+"works at the Training Ground"
+],
+"UN-115": [
+"a Hunk or Muscular unit",
+"works at the Training Pit"
+],
+"UN-116": [
+"a Calm unit",
+"works at the Training Pit"
+],
+"UN-117": [
+"a Courtier or Noble by background",
+"works at the Embassy"
+],
+"UN-118": [
+"a blunt (archetype)",
+"works at the Embassy"
+],
+"UN-119": [
+"a unit whose people's faction is at War",
+"works at the Embassy"
+],
+"UN-120": [
+"a nerd (archetype)",
+"works at the Library"
+],
+"UN-121": [
+"a Defiant thrall",
+"works at the Colosseum"
+],
+"UN-122": [
+"a Fearful thrall",
+"works at the Colosseum"
+],
+"UN-123": [
+"a Noble by background",
+"works at the Salon"
+],
+"UN-124": [
+"a Dim unit",
+"works at the Salon"
+],
+"UN-125": [
+"a Hunter by background",
+"works at the Tournament Grounds"
+],
+"UN-126": [
+"a Clumsy unit",
+"works at the Museum"
+],
+"UN-127": [
+"a Scholar by background",
+"works at the Museum"
+],
+"UN-128": [
+"an elf",
+"works at the Garden"
+],
+"UN-129": [
+"an Athletic unit",
+"works at the Garden",
+"summer"
+],
+"UN-130": [
+"a wolfkin",
+"works at the Zoo"
+],
+"UN-131": [
+"a Kind unit",
+"works at the Zoo"
+],
+"UN-132": [
+"an Officer by background",
+"works at the Guild Hall"
+],
+"UN-133": [
+"a Soldier or Mercenary by background",
+"works at the Armory"
+],
+"UN-134": [
+"a Sailor by background",
+"works at the Port"
+],
+"UN-135": [
+"a Craven unit",
+"works at the Port"
+],
+"UN-136": [
+"a newcomer (under 4 weeks)",
+"works at the Smithy"
+],
+"UN-137": [
+"a Nature skill at its cap",
+"works at the Farm"
+],
+"UN-138": [
+"Morale held at its cap",
+"works at the Mine"
+],
+"UN-139": [
+"a level-up this week",
+"works at the Workshop"
+],
+"UN-140": [
+"an Earnest worker thrall",
+"works at the Laundry"
+],
+"UN-141": [
+"a Docile thrall",
+"works at the Dormitory"
+],
+"UN-142": [
+"a Masochistic thrall",
+"works at the Work Yard"
+],
+"UN-143": [
+"a Resentful thrall",
+"works at the Farm"
+],
+"UN-144": [
+"a Defiant thrall",
+"works at the Kitchen"
+],
+"UN-145": [
+"a Perfectly trained thrall",
+"works at the Tailor"
+],
+"UN-146": [
+"a Cheerful survivor thrall",
+"works at the Bathhouse"
+],
+"UN-147": [
+"a Schemer thrall",
+"works at the Work Yard"
+],
+"UN-148": [
+"a Serene thrall",
+"works at the Pasture"
+],
+"UN-149": [
+"a Fearful thrall",
+"works at the Mine"
+],
+"UN-150": [
+"a Blind loyalty thrall",
+"works at the Kitchen"
+],
+"UN-151": [
+"an Optimist"
+],
+"UN-152": [
+"a Depressive unit",
+"winter"
+],
+"UN-153": [
+"a Depressive unit",
+"spring"
+],
+"UN-154": [
+"a Pessimist",
+"the week's quest won at Hard or Nightmare"
+],
+"UN-155": [
+"a Sanguine unit",
+"the week's quest lost"
+],
+"UN-156": [
+"a year in the company"
+],
+"UN-157": [
+"a newcomer (under 4 weeks)"
+],
+"UN-158": [
+"the only orc in the company",
+"12 weeks or more in"
+],
+"UN-159": [
+"the only elf in the company",
+"12 weeks or more in"
+],
+"UN-160": [
+"a Farmer by background",
+"autumn"
+],
+"UN-161": [
+"a Noble by background"
+],
+"UN-162": [
+"a Proud unit",
+"a level-up this week"
+],
+"UN-163": [
+"a Very Handsome or Very Beautiful unit",
+"a Proud unit"
+],
+"UN-164": [
+"a Muscular unit",
+"a Proud unit"
+],
+"UN-165": [
+"a Voluptuous or Curvy unit"
+],
+"UN-166": [
+"a Tall unit"
+],
+"UN-167": [
+"a Scarred unit",
+"a Gregarious unit"
+],
+"UN-168": [
+"a Lustful unit"
+],
+"UN-169": [
+"a Wrathful unit"
+],
+"UN-170": [
+"a Calm unit",
+"the fort's biome: waterside or riverlands"
+],
+"UN-171": [
+"a Brave unit"
+],
+"UN-172": [
+"a Craven unit"
+],
+"UN-173": [
+"a Humble unit"
+],
+"UN-174": [
+"a Proud unit"
+],
+"UN-175": [
+"a Patient unit"
+],
+"UN-176": [
+"a Reckless unit",
+"summer"
+],
+"UN-177": [
+"a Quiet unit"
+],
+"UN-178": [
+"a Kind unit"
+],
+"UN-179": [
+"a Cruel unit"
+],
+"UN-180": [
+"a Stubborn unit"
+],
+"UN-181": [
+"a Fickle unit"
+],
+"UN-182": [
+"a Zealous unit",
+"the Holy Day"
+],
+"UN-183": [
+"a Cynical unit",
+"the Holy Day"
+],
+"UN-184": [
+"an Honest unit"
+],
+"UN-185": [
+"a Deceitful unit"
+],
+"UN-186": [
+"a Greedy unit",
+"gold: broke"
+],
+"UN-187": [
+"a Diligent unit",
+"spring"
+],
+"UN-188": [
+"a Lazy unit",
+"summer"
+],
+"UN-189": [
+"a Strong unit"
+],
+"UN-190": [
+"a Weak unit"
+],
+"UN-191": [
+"a Nimble unit"
+],
+"UN-192": [
+"a Clever unit"
+],
+"UN-193": [
+"a Dim unit"
+],
+"UN-194": [
+"a Tough unit",
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"UN-195": [
+"a Frail unit",
+"winter"
+],
+"UN-196": [
+"an Athletic unit"
+],
+"UN-197": [
+"a Mature unit"
+],
+"UN-198": [
+"a Hunk",
+"summer"
+],
+"UN-199": [
+"a Beefy or Chubby unit"
+],
+"UN-200": [
+"a haunted veteran (archetype)",
+"the week's quest lost"
+],
+"UN-201": [
+"a drunkard (archetype)"
+],
+"UN-202": [
+"a glutton or foodie (archetype)"
+],
+"UN-203": [
+"a grump or curmudgeon (archetype)"
+],
+"UN-204": [
+"a Sailor by background",
+"the fort's biome: waterside"
+],
+"UN-205": [
+"a Sailor by background",
+"the fort's biome: desert or mountains"
+],
+"UN-206": [
+"a Freed Thrall by background",
+"captives held"
+],
+"UN-207": [
+"a Noble by background",
+"gold: broke"
+],
+"UN-208": [
+"a Monk by background"
+],
+"UN-209": [
+"a 1★ merc",
+"Lv 10 or higher"
+],
+"UN-210": [
+"a catfolk",
+"spring"
+],
+"UN-211": [
+"an elf",
+"lives in the Dormitory"
+],
+"UN-212": [
+"a Knight by background"
+],
+"UN-213": [
+"a Pessimist",
+"autumn"
+],
+"UN-214": [
+"an old hand (archetype)",
+"two years in the company"
+],
+"UN-215": [
+"a Craven unit in the week's squad",
+"the week's quest won at Hard or Nightmare"
+],
+"UN-216": [
+"lives in a room whose Style matches its race"
+],
+"UN-217": [
+"a northerner",
+"the fort's biome: desert, savanna or jungle"
+],
+"UN-218": [
+"a northerner",
+"the first week of winter"
+],
+"UN-219": [
+"a dragonkin",
+"the fort's biome: desert or volcanic"
+],
+"UN-220": [
+"a dragonkin",
+"winter"
+],
+"UN-221": [
+"a wolfkin",
+"the fort's biome: forest or taiga"
+],
+"UN-222": [
+"an easterner",
+"a Calm or Patient unit"
+],
+"UN-223": [
+"a westerner",
+"the new year"
+],
+"UN-224": [
+"an orc",
+"the week's quest won"
+],
+"UN-225": [
+"a catfolk",
+"autumn",
+"the fort's biome: marsh or riverlands"
+],
+"UN-226": [
+"a Longing thrall",
+"spring"
+],
+"UN-227": [
+"a Schemer thrall"
+],
+"UN-228": [
+"a Defiant thrall",
+"the Torture Chamber stands"
+],
+"UN-229": [
+"a Fearful thrall"
+],
+"UN-230": [
+"a Captured noble thrall"
+],
+"UN-231": [
+"a Broken will thrall"
+],
+"UN-232": [
+"a Brainwashed thrall"
+],
+"UN-233": [
+"a Menacing thrall"
+],
+"UN-234": [
+"a Masochistic thrall",
+"works at the Work Yard or the Mine"
+],
+"UN-235": [
+"a Violent thrall"
+],
+"UN-236": [
+"a Content in slavery thrall",
+"winter"
+],
+"UN-237": [
+"a Shy thrall"
+],
+"UN-238": [
+"a Longing thrall",
+"the fort's biome: plains or savanna"
+],
+"UN-239": [
+"a Blind loyalty thrall"
+],
+"UN-240": [
+"a Defiant thrall"
+],
+"UN-241": [
+"a Resigned thrall"
+],
+"UN-242": [
+"a Schemer thrall",
+"captives held"
+],
+"UN-243": [
+"an Unruffled thrall"
+],
+"UN-244": [
+"a Dramatic thrall"
+],
+"UN-245": [
+"a Devoted thrall"
+],
+"UN-246": [
+"a Charmer thrall"
+],
+"UN-247": [
+"a Gagged obedient thrall"
+],
+"UN-248": [
+"a Gagged defiant thrall"
+],
+"UN-249": [
+"an Enduring thrall",
+"works at the Farm or the Pasture"
+],
+"UN-250": [
+"a Cold thrall"
+],
+"UN-251": [
+"a Sailor or Laborer by background",
+"works at the Hunter's Lodge",
+"the fort's biome: waterside"
+],
+"UN-252": [
+"a Cook by background",
+"works at the Kitchen",
+"summer"
+],
+"UN-253": [
+"a Tough unit",
+"works at the Farm",
+"the fort's biome: marsh or riverlands"
+],
+"UN-254": [
+"a northerner",
+"works at the Farm",
+"summer"
+],
+"UN-255": [
+"an orc or Beefy unit",
+"works at the Work Yard"
+],
+"UN-256": [
+"a dragonkin",
+"works at the Kitchen"
+],
+"UN-257": [
+"a catfolk",
+"works at the Hunter's Lodge"
+],
+"UN-258": [
+"a Lazy unit",
+"works at the Pasture"
+],
+"UN-259": [
+"a Proud unit",
+"works at the Tournament Grounds"
+],
+"UN-260": [
+"a Reckless unit",
+"works at the Port",
+"summer"
+],
+"UN-261": [
+"a Strong or Burly unit",
+"works at the Laundry",
+"spring"
+],
+"UN-262": [
+"a Hunk or Muscular unit",
+"works at the Pasture"
+],
+"UN-263": [
+"a Kind unit",
+"works at the Bathhouse",
+"winter"
+],
+"UN-264": [
+"a Fickle unit",
+"works at the Mine"
+],
+"UN-265": [
+"a workaholic (archetype)",
+"works at the Smithy"
+],
+"UN-266": [
+"a Diligent unit",
+"a Soldier, Knight or Mercenary by background"
+],
+"UN-267": [
+"a Diligent unit",
+"a newcomer (under 4 weeks)"
+],
+"UN-268": [
+"a Cook by background",
+"works at the Kitchen",
+"the Kitchen at tier 2 or higher"
+],
+"UN-269": [
+"a first kill this week",
+"a Craven unit"
+],
+"UN-270": [
+"the week's quest lost",
+"a Brave unit in the week's squad"
+],
+"UN-271": [
+"a Sharp-eyed unit",
+"works at the Mine"
+],
+"UN-272": [
+"a Strong unit",
+"works at the Work Yard"
+],
+"UN-273": [
+"an Optimist",
+"Morale held at its cap"
+],
+"UN-274": [
+"a Witch by background",
+"works at the Apothecary"
+],
+"UN-275": [
+"a Greedy unit",
+"the new year"
+],
+"UN-276": [
+"a northerner",
+"the Northern Jarldom at War"
+],
+"UN-277": [
+"a Depressive unit",
+"winter"
+],
+"UN-278": [
+"a Reckless unit",
+"works at the Smithy"
+],
+"UN-279": [
+"a Proud unit",
+"a level-up this week"
+],
+"UN-280": [
+"the week's quest lost",
+"a Wrathful unit in the week's squad"
+],
+"UN-281": [
+"a Lazy unit",
+"summer",
+"the fort's biome: jungle or savanna"
+],
+"UN-282": [
+"a Stubborn unit",
+"a Trainer at the Training Ground"
+],
+"UN-283": [
+"a catfolk",
+"winter",
+"the fort's biome: tundra or taiga"
+],
+"UN-284": [
+"a Knight by background",
+"a Trainer at the Training Ground"
+],
+"UN-285": [
+"a Hunter by background",
+"autumn"
+],
+"UN-286": [
+"a Smith by background",
+"the Smithy stands"
+],
+"UN-287": [
+"a Thief by background",
+"the Tavern stands"
+],
+"UN-288": [
+"a Patient unit",
+"the Zoo stands"
+],
+"UN-289": [
+"a Brave unit",
+"the fort's biome: mountains or hills"
+],
+"UN-290": [
+"a Priest by background",
+"winter"
+],
+"UN-291": [
+"a Soldier by background",
+"a Trainer at the Training Ground"
+],
+"UN-292": [
+"a Clever thrall",
+"works at the Smithy"
+],
+"UN-293": [
+"a Willing thrall",
+"in a lesson at the Training Pit"
+],
+"UN-294": [
+"a Resentful thrall",
+"in a lesson at the Training Pit"
+],
+"UN-295": [
+"a Devoted or Earnest worker thrall",
+"works at the Kitchen, Laundry or Dormitory"
+],
+"UN-296": [
+"a Violent thrall",
+"works at the Work Yard or the Mine"
+],
+"UN-297": [
+"a Masochistic thrall",
+"works at the Mine"
+],
+"UN-298": [
+"an Obsessive thrall",
+"works at the Workshop"
+],
+"UN-299": [
+"a Cheerful survivor thrall",
+"works at the Pasture"
+],
+"UN-300": [
+"a Fearful thrall",
+"the Torture Chamber stands"
+],
+"UN-301": [
+"a Scholar by background",
+"the Library stands"
+],
+"UN-302": [
+"a Shaman by background",
+"spring"
+],
+"UN-303": [
+"a Cook by background",
+"Prestige: Talk of the Town or higher"
+],
+"UN-304": [
+"a Reckless unit",
+"summer"
+],
+"UN-305": [
+"a Wizard by background",
+"a level-up this week"
+],
+"UN-306": [
+"an Athletic unit",
+"winter"
+],
+"UN-307": [
+"an Entertainer by background",
+"autumn"
+],
+"UN-308": [
+"a Merchant by background",
+"the Market stands"
+],
+"UN-309": [
+"a Kind unit",
+"autumn"
+],
+"UN-310": [
+"a grump or curmudgeon (archetype)",
+"winter"
+],
+"UN-311": [
+"a Lustful unit",
+"spring"
+],
+"UN-312": [
+"a gambler (archetype)",
+"gold: broke"
+],
+"UN-313": [
+"a southerner",
+"winter",
+"the fort's biome: tundra, taiga or mountains"
+],
+"UN-314": [
+"a Frail unit",
+"works at the Smithy or the Kitchen"
+],
+"UN-315": [
+"a Dim unit",
+"works at the Brewery"
+],
+"UN-316": [
+"back from a Merc loan this week"
+],
+"UN-317": [
+"back from a Merc loan this week",
+"a Proud unit"
+],
+"UN-318": [
+"no Job this week",
+"a Diligent unit"
+],
+"UN-319": [
+"no Job this week",
+"a Brave or Reckless unit"
+],
+"UN-320": [
+"an elf",
+"works at the Garden"
+],
+"UN-321": [
+"an orc",
+"works at the Smithy"
+],
+"UN-322": [
+"a catfolk",
+"works at the Tavern or the Salon"
+],
+"UN-323": [
+"a wolfkin",
+"works at the Hunter's Lodge"
+],
+"UN-324": [
+"an easterner",
+"works at the Scriptorium or the Library"
+],
+"UN-325": [
+"a southerner",
+"the fort's biome: waterside"
+],
+"UN-326": [
+"a westerner",
+"a Knight or Officer by background"
+],
+"UN-327": [
+"a dragonkin",
+"a Gregarious unit"
+],
+"UN-328": [
+"a dragonkin",
+"spring"
+],
+"UN-329": [
+"a wolfkin",
+"autumn"
+],
+"UN-330": [
+"an elf",
+"lives in the Dormitory",
+"summer"
+],
+"UN-331": [
+"a northerner",
+"a Proud unit"
+],
+"UN-332": [
+"a westerner",
+"the fort's biome: jungle or marsh"
+],
+"UN-333": [
+"an orc",
+"a Wrathful unit"
+],
+"UN-334": [
+"a Diligent unit",
+"works at the Farm",
+"autumn"
+],
+"UN-335": [
+"a Hunter by background",
+"works at the Hunter's Lodge",
+"winter"
+],
+"UN-336": [
+"a Laborer by background",
+"works at the Work Yard",
+"summer"
+],
+"UN-337": [
+"a Temperate or Patient unit",
+"works at the Alchemy Lab"
+],
+"UN-338": [
+"a Lazy unit",
+"works at the Farm",
+"winter"
+],
+"UN-339": [
+"a Clumsy unit",
+"works at the Alchemy Lab"
+],
+"UN-340": [
+"a Brave unit",
+"works at the Mine"
+],
+"UN-341": [
+"a Defiant thrall",
+"works at the Colosseum"
+],
+"UN-342": [
+"a Shy thrall",
+"works at the Tailor"
+],
+"UN-343": [
+"a Gagged defiant or Violent thrall",
+"works at the Mess Hall or the Kitchen"
+],
+"UN-344": [
+"a Captured noble thrall",
+"works at the Salon"
+],
+"UN-345": [
+"a Brainwashed thrall",
+"works at the Dormitory or the Laundry"
+],
+"UN-346": [
+"a Clever thrall",
+"the Library stands"
+],
+"UN-347": [
+"a Schemer thrall",
+"works at the Work Yard or the Farm"
+],
+"UN-348": [
+"a Brave unit",
+"a level-up this week"
+],
+"UN-349": [
+"a northerner",
+"a Tough unit"
+],
+"UN-350": [
+"a Patient unit",
+"works at the Shrine"
+],
+"UN-351": [
+"a Courtier by background",
+"a Trainer at the Training Ground"
+],
+"UN-352": [
+"a Lustful unit",
+"a Trainer at the Training Ground or the Training Pit"
+],
+"UN-353": [
+"a Quiet unit",
+"works at the Armory"
+],
+"UN-354": [
+"a spoiled rich or snob (archetype)",
+"gold: rich"
+],
+"UN-355": [
+"a Kind unit",
+"works at the Kitchen",
+"winter"
+],
+"UN-356": [
+"a Soldier by background",
+"a year in the company"
+],
+"UN-357": [
+"a Proud unit",
+"Lv 10 or higher"
+],
+"UN-358": [
+"a workaholic (archetype)",
+"works at a production building",
+"Morale held at its cap"
+],
+"UN-359": [
+"an Entertainer by background",
+"works at the Common Room",
+"the new year"
+],
+"UN-360": [
+"a Shaman by background",
+"the fort's biome: forest, jungle or taiga"
+],
+"UN-361": [
+"a Noble or Knight by background",
+"the Tournament Grounds or Training Ground stands"
+],
+"UN-362": [
+"a wolfkin or catfolk",
+"works at the Pasture",
+"spring"
+],
+"UN-363": [
+"a Sailor by background",
+"the Port stands"
+],
+"UN-364": [
+"a Physician by background",
+"works at the Infirmary"
+],
+"UN-365": [
+"a dragonkin",
+"a Smith or Artisan by background"
+],
+"UN-366": [
+"an easterner",
+"a Clever unit"
+],
+"UN-367": [
+"a Diligent or Earnest worker thrall",
+"works at the Smithy"
+],
+"UN-368": [
+"a Content in slavery or Enduring thrall",
+"works at the Farm",
+"summer"
+],
+"UN-369": [
+"a Shaman or Priest by background",
+"the Shrine stands"
+],
+"UN-370": [
+"a Clever unit",
+"the Library stands",
+"winter"
+],
+"UN-371": [
+"a Sharp-eyed unit",
+"works at the Mine",
+"the fort's biome: mountains or hills"
+],
+"UN-372": [
+"a Farmer by background",
+"works at the Kitchen",
+"autumn"
+],
+"UN-373": [
+"a Wrathful unit",
+"a Trainer at the Training Ground or the Training Pit"
+],
+"UN-374": [
+"a Clumsy unit",
+"in a lesson at the Training Ground"
+],
+"UN-375": [
+"a Proud unit",
+"in a lesson at the Training Ground"
+],
+"UN-376": [
+"a Frail unit",
+"the fort's biome: marsh or jungle",
+"summer"
+],
+"UN-377": [
+"off-screen kin: a letter from home",
+"a Gregarious unit"
+],
+"UN-378": [
+"the week's quest lost at Nightmare",
+"a Craven or Pessimist unit in the week's squad"
+],
+"UN-379": [
+"a Reckless unit",
+"works at the Kitchen"
+],
+"UN-380": [
+"a Lazy unit",
+"works at the Mess Hall or the Kitchen",
+"summer"
+],
+"UN-381": [
+"a Deceitful or Greedy unit",
+"works at the Workshop or the Smithy"
+],
+"UN-382": [
+"a Craven unit in the week's squad",
+"the week's quest lost"
+],
+"UN-383": [
+"a haunted veteran (archetype)",
+"winter"
+],
+"UN-384": [
+"a Resentful or Defiant thrall",
+"works at a production building",
+"winter"
+],
+"UN-385": [
+"a Gagged defiant or Violent thrall",
+"in a lesson at the Training Pit"
+],
+"UN-386": [
+"a narcissist or braggart (archetype)",
+"a level-up this week"
+],
+"UN-387": [
+"a Very Handsome or Very Beautiful unit",
+"works at the Bathhouse",
+"winter"
+],
+"UN-388": [
+"a Stubborn unit",
+"the week's quest lost at Hard or Nightmare"
+],
+"UN-389": [
+"a Brave unit",
+"the Training Ground stands"
+],
+"UN-390": [
+"a Hunter by background",
+"works at the Hunter's Lodge",
+"autumn"
+],
+"UN-391": [
+"a Courtier or Entertainer by background",
+"works at the Tailor"
+],
+"UN-392": [
+"a Merchant by background",
+"works at the Tavern or the Inn",
+"summer"
+],
+"UN-393": [
+"a Kind unit",
+"works at the Infirmary",
+"winter"
+],
+"UN-394": [
+"a Patient unit",
+"a Trainer at the Training Ground",
+"winter"
+],
+"UN-395": [
+"a Masochistic or Enduring thrall",
+"in a lesson at the Training Pit"
+],
+"UN-396": [
+"a Mercenary or Officer by background",
+"Lv 10 or higher"
+],
+"UN-397": [
+"a Smithing, Crafting or Tailoring skill at its cap",
+"works at the Smithy, Workshop or Tailor"
+],
+"UN-398": [
+"a Farmer by background",
+"works at the Farm",
+"autumn"
+],
+"UN-399": [
+"a Brave unit",
+"Lv 10 or higher",
+"the Training Ground stands"
+],
+"UN-400": [
+"a Wizard or Witch by background",
+"works at the Mage Tower"
+],
+"UN-401": [
+"a Willing or Devoted thrall",
+"in a lesson at the Training Pit"
+],
+"UN-402": [
+"a Cook by background",
+"works at the Kitchen",
+"Prestige: A Trusted Company or higher"
+],
+"UN-403": [
+"a Defiant or Violent thrall",
+"works at the Colosseum"
+],
+"UN-404": [
+"a Patient unit",
+"a Trainer at the Training Ground",
+"Lv 10 or higher"
+],
+"UN-405": [
+"a Depressive unit",
+"winter",
+"12 weeks or more in"
+],
+"UN-406": [
+"a Fickle unit",
+"a Trainer at the Training Ground or the Training Pit"
+],
+"UN-407": [
+"a Reckless unit",
+"works at the Smithy, Workshop or Alchemy Lab"
+],
+"UN-408": [
+"a gambler (archetype)",
+"works at the Mess Hall, Kitchen or Tavern"
+],
+"UN-409": [
+"a unit whose people's faction is at War",
+"12 weeks or more in"
+],
+"UN-410": [
+"a Violent or Gagged defiant thrall",
+"works at the Farm or the Pasture"
+],
+"UN-411": [
+"a Shaman by background",
+"the fort's biome: mountains or hills"
+],
+"UN-412": [
+"a Wizard by background",
+"the Mage Tower at tier 3 or higher"
+],
+"UN-413": [
+"a Hunter by background",
+"autumn",
+"the fort's biome: forest or taiga"
+],
+"UN-414": [
+"a merc downed on the week's quest",
+"a Craven unit"
+],
+"UN-415": [
+"a Smith by background",
+"a Smithing skill at 4★ or more",
+"winter"
+],
+"UN-416": [
+"an orc",
+"the Orc Horde's favour with the company is high"
+],
+"UN-417": [
+"a Clever unit",
+"winter",
+"the Library at tier 2 or higher"
+],
+"UN-418": [
+"a Cook by background",
+"the Eastern Empire's favour with the company is high"
+],
+"UN-419": [
+"an Officer by background",
+"the Western Kingdom's favour with the company is high"
+],
+"UN-420": [
+"an Artisan by background",
+"works at the Workshop",
+"spring"
+],
+"UN-421": [
+"a Trainer at the Training Ground",
+"a Leadership skill at its cap"
+],
+"UN-422": [
+"a Devoted or Blind loyalty thrall",
+"Lv 10 or higher",
+"works at the Colosseum or the Training Pit"
+],
+"UN-423": [
+"a Deceitful unit",
+"a Trainer at the Training Ground"
+],
+"UN-424": [
+"a Depressive unit",
+"winter",
+"a year in the company"
+],
+"UN-425": [
+"a Reckless unit",
+"works at the Kitchen",
+"winter"
+],
+"UN-426": [
+"a Proud unit",
+"in a lesson whose Trainer is a thrall"
+],
+"UN-427": [
+"a Greedy or Deceitful unit",
+"works at the Armory, Guild Hall or Captive Market"
+],
+"UN-428": [
+"an orc or northerner",
+"a Wrathful unit"
+],
+"UN-429": [
+"a Resentful or Gagged defiant thrall",
+"works at a production building",
+"a year in the company"
+],
+"UN-430": [
+"a Clumsy unit",
+"works at the Library or the Scriptorium"
+]
+}
