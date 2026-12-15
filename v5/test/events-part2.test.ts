@@ -49,7 +49,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     // at the world level (D-1131, point 501), paid as the time's ordinary card ("about the same rewards"): its budget is the world level's
     const easy = s.quest.board.find(x => !x.threat && x.difficulty === 'easy')!;
     expect(q.budget).toBe(easy.budget);
-    expect(posts(s, /^threat\.raid$/).map(e => [e.class, e.star, e.title, e.deals])).toEqual([['headline', 3, 'Shouts at Dusk', [q.id]]]);
+    expect(posts(s, /^threat\.raid$/).map(e => [e.class, e.star, e.title, e.deals])).toEqual([['headline', 3, 'Out of the Smoke', [q.id]]]);
     expect(threatLine(s, q)).toBe(RAID_LINE);
     // on the paper's Coming up and the calendar: its deadline
     expect(paperView(s).coming.filter(c => c.title.startsWith('Deadline')).map(c => [c.week, c.bad])).toEqual([[15, true]]);
@@ -375,8 +375,8 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
     const board = renderScreen(s, []);
     expect(board).toContain(RAID_LINE);
     // D-1147 (point 618): the paper opens with the coming 12 weeks, this week's headline on it and the deadline on its due week
-    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: Shouts at Dusk ★★★ · W13 · W14 · W15 (Summer) Deadline: Bandits at the gates ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
-    expect(paperLines(s).slice(2).filter(l => /Shouts at Dusk|Deadline/.test(l))).toEqual(RAID_PAPER);
+    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: Out of the Smoke ★★★ · W13 · W14 · W15 (Summer) Deadline: Bandits at the gates ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
+    expect(paperLines(s).slice(2).filter(l => /Out of the Smoke|Deadline/.test(l))).toEqual(RAID_PAPER);
   });
 });
 
@@ -395,7 +395,7 @@ const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a 
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2–3½★ unit of their people every 12 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
   // D-1103 point 887: a raid is fought at home, in the hold (was "Raiders' camp at the mill town", a LOCATION on the map); D-1103 point 1594: its headline is one of its raiders' raid events (was "Raiders Sighted: Bandits are coming to raid the fort, to be fought in the hold.")
-  `  [BAD] Shouts at Dusk ★★★: Bandits camped in sight of the walls last night and shouted that the fort would be theirs by the end of the month. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
+  `  [BAD] Out of the Smoke ★★★: The Aldens fought the bandits off their own doorstep with a pitchfork, and lost. They got away with their lives and a blanket. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
   `  Y2 Summer 1 (in 3 weeks): Deadline: Bandits at the gates: if left or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)`,
 ];
 const COMPANY_NOTICES: string[] = [
