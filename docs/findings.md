@@ -278,6 +278,7 @@ Rules:
 - **Event news lines in batches: one Opus call (thinking off) writes four plain news lines for each of 20 list events with no slot, digit or pronoun faults; the brief names the slots and asks four tellings that lead with different parts of the moment** (E-0527)
 - **Grok Imagine 2.0 at medium 1k draws a near-magenta the game's key cuts as cleanly as GPT's art and keeps the splash and sheet layout; v1 draws hot pink and breaks the layout; xAI gives no transparency to this account and refused hot unit art by moderation in play** (E-0528)
 - **A portable SHA-256 manifest recovered the original splash and sheet byte for byte from a simulated archive.** Count single-link storage separately when estimating the space a local eviction could reclaim. (E-0529)
+- **A full painted splash can arrive with near-opaque alpha across the whole picture.** Both first Lore scenes had median alpha 252. Checking complete row and column coverage before setting the exported panel to 255 preserved every RGB value and four separate portrait cutouts. Keep the original PNG and reject real holes or fades. (E-0538)
 
 ## Doesn't work
 

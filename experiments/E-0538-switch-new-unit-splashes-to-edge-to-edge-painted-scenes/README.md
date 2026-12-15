@@ -41,6 +41,16 @@ The first two new scenes covered the entire left panel but the generator returne
 
 For a fully painted scene, require at least 235 alpha everywhere, and at least 98% of each row and column at 248 or higher. These are engineering tolerances selected from the two retained sources. Reject a genuine fade or gap. Preserve every RGB value and set only the delivered panel's opacity to 255. Record the original range, count of changed pixels, native hash and exported hash. The face split tolerates background noise up to 20 alpha between heads. Keep the four portraits transparent. The tests exercise both a hole and a continuous fade.
 
+We reran both saved sources through the shared cutter without a provider. Both exported with alpha 255 everywhere, exact native RGB and all four portraits spanning alpha 0 to 255. All 32 pipeline and parity tests passed after merging D-1103 point 1599. The in-game redraw uses a separate opaque request and a keyed portrait column. The bulk tools keep the combined image transparent around the faces. Both deliver opaque splash illustrations.
+
+## Production check
+
+The v3 service started Dec 16 at 01:45:35 WIB, revision `6c4c80c4f`, capture `5d257ea3f2ea267d766d5093737ad0cd658d91ce35dc495eba09e9f472aaa93e`. Its run is `experiments/E-0508-*/raw/fresh-thrall-production-v3`. Keep both predecessors disabled. All four slots issued new work. The first full set, Easterner man Lore-3, passed the single combined read and reached media archive commit `78814d2486a43971f5829bd3304758960adaf186`. The real installer’s read-only delivery check verified all 21 files. The corresponding registry installation waits for a batch.
+
+The v3 handover preserved 496 original completed attempts including two source holds. It admitted both Lore panels offline from their exact candidate bytes. The original two failures, request hashes and candidates remain intact in v2 and under `predecessor/splash-admissions`. The separate v3 admission uses the same native hash. Four regression tests cover this handover. The working totals were 494 terminal sets, 339 archived passes, 336 game installations, two sets awaiting their sheets and 943 untouched sets. The pilot's four installations are separate.
+
+V3 stopped at 01:48:35 WIB. All six subsequent combined sources were held. In several the narrow right fringe of the cyan guide connected otherwise separate portraits. For example, the Westerner woman Lore-3 column had gap minima of 45, 36 and 37 alpha when counting the fringe. Two pixels beyond the guide the minima were 4, 3 and 4. Other sources had broadly opaque portrait backgrounds. These require a genuine hold. None of the six held sources reached a sheet or vision request.
+
 ## Running service
 
 From the repository root, check the receipts and the live service.
@@ -52,4 +62,4 @@ journalctl --user -u airaider-e0508-thrall-production-v3.service -u airaider-e05
 python3 -B experiments/E-0536-*/controller.py status
 ```
 
-The one-time handover used `cutover.py seal`, then `capture` at the approved revision with the required overlays and v5/src/unitart/write.ts. The exact path list is in capture.json under overlay. The `verify` command prepared the first untouched Lore look in scratch. After disabling v1, `start` and `rebind` used the same capture digest. The old work and service must stay drained. For a restart keep the enabled successor and its existing receipts.
+The initial handover to v2 used `cutover.py seal`, then `capture` at the approved revision with the required overlays and v5/src/unitart/write.ts. The exact path list is in capture.json under overlay. The `verify` command prepared the first untouched Lore look in scratch. After disabling v1, `start` and `rebind` used the same capture digest. For v3, `cutover-v3.py` used the same sequence with only v5/server/unitart/cut.py and v5/server/unitart/splash_panel.py overlaid. Both old services must stay drained. For a restart keep the enabled successor and its existing receipts.

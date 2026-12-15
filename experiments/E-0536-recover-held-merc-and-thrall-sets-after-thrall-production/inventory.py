@@ -8,11 +8,11 @@ HERE = Path(__file__).resolve().parent
 RAW = next(HERE.parent.glob("E-0508-*/raw")).resolve()
 MERC = RAW / "fresh-production-v5/work"
 PILOT = RAW / "fresh-thrall-pilot-v1"
-BULK = RAW / "fresh-thrall-production-v2"
+BULK = RAW / "fresh-thrall-production-v3"
 COOKING = "thrall/catkin-woman/thrall-cooking-5"
 MERC_SHA = "02aa0850a4edc3c37c7f557bab927396a2fa3b8922c7f61109dc0f8df684e3a6"
 PILOT_SHA = "3e78a9a8f4d483e1828a71dcc283ce34e967449b4afa3165e272aedcc5f3d261"
-BULK_SHA = "51562b27e7c6f244b5cd5276f730dc2091026b051927d1f4479dfe9c5101b5db"
+BULK_SHA = "5d257ea3f2ea267d766d5093737ad0cd658d91ce35dc495eba09e9f472aaa93e"
 EXCLUSION_SHA = "1838204457ecc0aedceee304f4927e4b2d86c5d185a230d5b34cd218143a929f"
 
 

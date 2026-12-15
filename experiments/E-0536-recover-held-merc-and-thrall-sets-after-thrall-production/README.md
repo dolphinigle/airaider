@@ -26,7 +26,7 @@ As of Dec 16, the two recovery timers are enabled and the real gate stayed close
 
 Twenty-nine offline tests passed across controller (8), worker (13), saved review evidence (3) and publisher (5). Both the previously verified Catkin man Intimidation-7 and thrall Mining-3 deliveries passed the publication check for all 21 files each. A live recovery and its first game publication still await the thrall handoff.
 
-D-1273 and E-0538 switched both the handoff gate and inventory to the exact v2 thrall capture. The gate remains closed during the first pass. Recovery reuses a valid old splash and its original inputs for a sheet replacement. Only a job requiring a new splash gets a freshly prepared painted scene. Its new hashes and original input hashes are recorded separately. The worker tests cover both paths, including full-scene preparation for both kinds of unit.
+D-1273 and E-0538 switched both the handoff gate and inventory to the exact v3 thrall capture. The gate remains closed during the first pass. Recovery reuses a valid old splash and its original inputs for a sheet replacement. Only a job requiring a new splash gets a freshly prepared painted scene. Its new hashes and original input hashes are recorded separately. The worker tests cover both paths, including full-scene preparation for both kinds of unit.
 
 ## Running the handoff
 
