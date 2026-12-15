@@ -2,6 +2,12 @@
 
 The v5 browser game and v6 Godot music director read the same [catalog](../../apps/game/music/library.json). Each season has at least 100 base recordings, each terrain at least ten quest scores, and the library includes two victory fanfares. There is no upper count limit. The final [Ogg Vorbis masters](../../apps/game/music/audio) work offline.
 
+## Musical reference
+
+PeriTune is the gold standard for the game (D-1103 point 1578). For the hold, compare the melodic village arrangements of *Bustling Village* and *Harvest Festival*, and the quieter seasonal arrangement of *Snowy Day4*. Choose a recognizable lead, warm accompaniment and a working pulse that sits under the room sounds. Folk and fantasy RPG ensembles are the direction; piano can be part of an arrangement when the complete piece fits that reference. Judge the audible scene fit, not only instrument tags or an artist’s name.
+
+The designer requested removal of every Kevin MacLeod recording and prioritized fit over preserving today’s counts. Do not add further MacLeod recordings. Keep the existing coverage requirements while selecting a smaller replacement pool. E-0489 already accounts for 476 PeriTune works: 390 used, 64 excluded for scene fit and 22 held under the newer distribution terms. This is not a reserve of 122 unused suitable tracks. Newer releases need a fresh source/terms check. Source other composers against the same PeriTune references and bring a small listening shortlist before a bulk selection. Already shipped works must be identified as reuse, not new discoveries.
+
 ## Ask an AI to extend the soundtrack
 
 > Add three full-length instrumental recordings to autumn at the hold. Follow v6/tools/music/README.md. Pick a warm lead tune with a steady accompaniment that sits under room sounds. For autumn compare *Bustling Village* and *Harvest Festival* in the shipped catalog. For a winter request, use PeriTune’s *Snowy Day4* as the reference. Check the catalog and previous playtest removals for duplicates. Verify commercial game distribution and editing rights on the artist’s site. Add the source hash, attribution and offline masters. Report the titles, lengths and checks.
