@@ -12,12 +12,19 @@ esac
 exec 9>>"$work/draw.lock"
 flock -n 9 || exit 75
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID
+unitart_dir=$(realpath "$(dirname "$0")/../../v5/server/unitart")
 
 valid_png() {
-    python3 - "$1" "$2" <<'PY'
+    python3 - "$1" "$2" "$3" "$work" "$unitart_dir" <<'PY'
 from PIL import Image
 import sys
 try:
+    if sys.argv[3] == 'splash':
+        sys.path.insert(0, sys.argv[5])
+        from splash_panel import OPAQUE_PANEL, run_mode, validate_native
+        if run_mode(sys.argv[4]) == OPAQUE_PANEL:
+            validate_native(sys.argv[1])
+            sys.exit(0)
     with Image.open(sys.argv[1]) as image:
         image.load()
         if image.format != 'PNG':
@@ -41,7 +48,7 @@ PY
 
 cd "$work"
 if [[ "${parts[*]}" == sheet ]]; then
-    valid_png "$work/splash.png" true || exit 65
+    valid_png "$work/splash.png" true splash || exit 65
 fi
 for part in "${parts[@]}"; do
     transparent=true
@@ -49,12 +56,12 @@ for part in "${parts[@]}"; do
         transparent=false
     fi
     if [[ -e "$work/$part.png" ]]; then
-        valid_png "$work/$part.png" "$transparent" || exit 65
+        valid_png "$work/$part.png" "$transparent" "$part" || exit 65
         continue
     fi
     candidate="$work/$part.candidate.png"
     if [[ -e "$candidate" ]]; then
-        valid_png "$candidate" "$transparent" || exit 65
+        valid_png "$candidate" "$transparent" "$part" || exit 65
         mv -T -- "$candidate" "$work/$part.png"
         continue
     fi
@@ -76,7 +83,7 @@ EOF
         -c 'model_reasoning_effort="low"' -c 'forced_login_method="chatgpt"' -c 'model_provider="openai"' \
         -s danger-full-access "${refs[@]}" -- "$brief" < /dev/null >"$work/$part-worker.txt" 2>"$work/$part-worker.log" || true
     if [[ -e "$candidate" ]]; then
-        valid_png "$candidate" "$transparent" || exit 65
+        valid_png "$candidate" "$transparent" "$part" || exit 65
         mv -T -- "$candidate" "$work/$part.png"
     elif grep -Eq ' ERROR codex_core::tools::router: error=image generation failed: http 429([[:space:]]|$)'         "$work/$part-worker.log"; then
         # The provider explicitly refused the request without producing an image.

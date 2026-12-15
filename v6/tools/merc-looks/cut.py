@@ -70,7 +70,11 @@ def registered_cells(im):
     return cells, rows, lines, horizontal, cut.border(cyan)
 
 
-def source_image(path):
+def source_image(path, *, mode=None):
+    if mode == cut.OPAQUE_PANEL:
+        im = cut.panel_raster(path)
+        geometry = cut.panel_layout(im)
+        return im, {'delivery': mode, 'native_panel': geometry, 'low_alpha_pixels_cleared': 0}
     with Image.open(path) as source:
         if 'A' not in source.getbands():
             raise ValueError(f'{path.name} needs an alpha channel')
@@ -551,7 +555,7 @@ def main():
                    'request_sha256': sha256(request_bytes).hexdigest()}
     report_path.unlink(missing_ok=True)
     try:
-        splash, splash_alpha = source_image(directory / 'splash.png')
+        splash, splash_alpha = source_image(directory / 'splash.png', mode=cut.splash_mode(directory))
         sheet, sheet_alpha = sheet_image(sheet_path)
     except ValueError as error:
         if args.sprite_review:

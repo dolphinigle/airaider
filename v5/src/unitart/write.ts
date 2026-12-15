@@ -115,7 +115,7 @@ function poseRules(m: ArtInput, p: Parts, full: boolean): string[] {
     // D-1254, D-1256 and points 1400–1401: action and setting are separate.
     ...(full ? [
       `splash: pick mid-work, mid-attack, or a quiet moment. Show the whole body and clear face. For work, catch ${his} trade mid-motion, tool and task in view, with the reaction on ${his} face.`,
-      'vignette: describe the place and two or three things there, 8 to 20 words. For work, show the workplace and finished work. Usually choose a broad painted setting. A compact one starts with "a small".',
+      'vignette: name the setting and two or three painted details, 8 to 20 words. For work, show the workplace and finished work.',
     ] : []),
     'attack and windup are one pair: choose the attack first (the body on the left, the strike or shot reaching right, shown by the pose and the weapon alone: the game draws every spell and effect), then a windup in the same stance with the weapon or casting hand drawn back upright or across the body.',
     'rest: a compact sitting, kneeling, leaning or standing rest about as wide as standing; frame A and frame B are one small change each (a sip, then a sigh). In a skirt: seiza or legs folded to one side.',

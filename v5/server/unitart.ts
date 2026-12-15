@@ -41,7 +41,7 @@ import { checkSpec } from '../src/unitart/check';
 import { dealSuggestions } from '../src/unitart/deal';
 import type { ArtInput } from '../src/unitart/input';
 import type { InstalledLook } from '../src/unitart/shared';
-import { noBulge, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
+import { noBulge, OPAQUE_SPLASH, SHEET_SIZE, SHEET_TEMPLATE, SPLASH_SIZE, sheetPrompt, splashPrompt } from '../src/unitart/prompts';
 import { applyLookEdits, lookText, poseText } from '../src/unitart/edits';
 import { BULGE, renderPoses, renderWrite, WRITE_CALL } from '../src/unitart/write';
 
@@ -342,7 +342,8 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       // never recreate the spslash look / just trust the player"): the kept look is drawn exactly as written (an edited line, once drawn, is the
       // kept look's and its edit is cleared), the player's edits on it; the check only reports, its fallbacks and tidy never touch it. They did:
       // a kept pose the check failed (the player's whip scene not naming the kit's "bullwhip") fell back to a dealt pose, a new one each redraw
-      const checked = checkSpec(curSpec!, deal), drawn = applyLookEdits(curSpec!, input.edits);
+      const checked = checkSpec(curSpec!, deal);
+      const drawn: ArtSpec = { ...applyLookEdits(curSpec!, input.edits), _offlineSplashDelivery: OPAQUE_SPLASH };
       look = { ...cur!.look!, spec: drawn as unknown as Record<string, unknown> };
       pSplash = splashPrompt(drawn);
       prompts = `== splash (the kept look${input.edits ? ', the player\'s edits on it' : ''})\n${pSplash}\n`;
@@ -362,7 +363,7 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
       const cl = cur!.look!.look, w = renderPoses(input, deal, { look: cl.look, clothes: cl.clothes, gear: cl.gear, body: curSpec!.body });
       const b = buildPoses(input, deal, await write('poses', w, 'The pose writer'), cur!.look!), checked = checkSpec(b.spec, deal);
       // the splash and faces are drawn already: the check's fallbacks never change them
-      const spec: ArtSpec = { ...checked.spec, poses: { ...checked.spec.poses, splash: curSpec!.poses.splash }, faces: curSpec!.faces };
+      const spec: ArtSpec = { ...checked.spec, poses: { ...checked.spec.poses, splash: curSpec!.poses.splash }, faces: curSpec!.faces, _offlineSplashDelivery: curSpec!._offlineSplashDelivery };
       look = { ...b.look, spec: spec as unknown as Record<string, unknown> };
       pSheet = sheetPrompt(spec);
       prompts = `== poses (system)\n${w.system}\n\n== poses (user)\n${w.user}\n\n== sheet\n${pSheet}\n`;
@@ -370,8 +371,9 @@ async function regenerateNow(input: ArtInput, o: RegenOpts): Promise<RegenResult
     } else {
       const w = renderWrite(input, deal);
       const b = build(input, deal, await write('look', w, 'The look writer')), checked = checkSpec(b.spec, deal);
-      look = { ...b.look, spec: checked.spec as unknown as Record<string, unknown> };
-      pSplash = part === 'lookonly' ? '' : splashPrompt(checked.spec);
+      const spec: ArtSpec = part === 'lookonly' ? checked.spec : { ...checked.spec, _offlineSplashDelivery: OPAQUE_SPLASH };
+      look = { ...b.look, spec: spec as unknown as Record<string, unknown> };
+      pSplash = part === 'lookonly' ? '' : splashPrompt(spec);
       prompts = `== look (system)\n${w.system}\n\n== look (user)\n${w.user}\n` + (pSplash ? `\n== splash\n${pSplash}\n` : '');
       save(run, 'look.json', { look, check: checked.check, deal });
     }

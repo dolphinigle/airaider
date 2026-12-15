@@ -18,7 +18,8 @@ export type ArtSpec = {
   body: string; face: string; details: string; clothes: string; gear: string; colors: [string, string][];
   thrall?: true; // D-1103 point 1519: its colours are the rags' only (the body keeps its own)
   persona: string; personality: string; expression: string; height_cm: number; posture?: 'kneeling' | 'crouching' | 'sitting';
-  vignette?: string; // D-1103 point 1401: the splash's partial background, where they are (the writer's, the player's to rewrite); none: the prompt's generic one
+  vignette?: string; // Authored splash setting, independently editable from the pose.
+  _offlineSplashDelivery?: 'opaque-panel-v1';
   faces: Partial<Record<Mood, string>>;
   poses: {
     splash: string; idle: string; walk?: string; windup?: string; // walk: D-1103 point 1371, the player's own walk (none: the stock step and passing)

@@ -1,6 +1,6 @@
-// D-1215 (docs/design/unit-art.md sections 4-7): the regenerate's side-effecting pipeline with every OpenAI call stubbed: E-0429's Luna
-// answer and its two v76 images (Firoz) as the canned replies, the real cut.py with a canned height read (E-0429's Haiku read), no effects
-// read and no Haiku check (--no-ai, --no-fx). Also the job store, the prices and the image calls' request shapes.
+// D-1215: regenerate with stubbed OpenAI calls, E-0429's writer answer and sheet, and a synthetic full-art splash.
+// The real cutter uses a canned height read and skips all provider calls (--no-ai, --no-fx).
+// Also covers the job store, prices, and image request shapes.
 import { spawnSync } from 'node:child_process';
 import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
@@ -130,7 +130,25 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
   // the whole set (point 1242: a first draw, then its poses and sprites): the parts below start from it as the merc's current art
   let dir = '', full: RegenResult | undefined;
   const answer = () => JSON.stringify(JSON.parse(readFileSync(resolve(RAW!, 'luna/firoz.json'), 'utf8')).answer);
-  const images = () => [readFileSync(resolve(RAW!, 'sep/firoz-v76.png')), readFileSync(resolve(RAW!, 'art/firoz-v76-sheet.png'))] as const;
+  const paintedSplash = () => {
+    const fixture = spawnSync('python3', ['-c', `
+import sys
+from PIL import Image, ImageDraw
+image = Image.new('RGBA', (1024, 1024))
+draw = ImageDraw.Draw(image)
+draw.rectangle((0, 0, 767, 1023), fill=(82, 65, 47, 255))
+draw.rectangle((0, 640, 767, 1023), fill=(119, 90, 63, 255))
+draw.ellipse((260, 84, 506, 911), fill=(165, 104, 71, 255))
+draw.rectangle((768, 0, 771, 1023), fill=(0, 255, 255, 255))
+for top in (36, 292, 548, 804):
+    draw.ellipse((800, top, 988, top + 188), fill=(150, 100, 82, 255))
+image.save(sys.stdout.buffer, 'PNG')
+`]);
+    if (fixture.status !== 0) throw new Error(fixture.stderr.toString());
+    return fixture.stdout;
+  };
+  const sheet = () => readFileSync(resolve(RAW!, 'art/firoz-v76-sheet.png'));
+  const images = () => [paintedSplash(), sheet()] as const;
   const cut = { cutFlags: ['--no-ai', '--no-fx'], env: { ...process.env, UNITART_READ: FIXTURE } };
 
   // D-1103 point 1242: a first draw is the look and splash only (splash-only set); 'sprites' then draws the sheet from that splash
@@ -163,6 +181,8 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(prompts).not.toContain('== sheet');
     const rep = JSON.parse(readFileSync(join(run, 'report.json'), 'utf8'));
     expect(rep.checks.splash.faces_split.how).toBe('empty-row gaps');
+    expect(r.look.spec?._offlineSplashDelivery).toBe('opaque-panel-v1');
+    expect(rep.splash_delivery).toMatchObject({ policy: 'opaque-panel-v1', crop: [0, 0, 768, 1024] });
     expect(r.art!.checks.flags).toEqual(rep.checks.flags);
     const log = JSON.parse(readFileSync(join(run, 'run.json'), 'utf8'));
     expect(log).toMatchObject({ part: 'look', ok: true });
@@ -178,6 +198,14 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     expect(readdirSync(join(dir, s2.run.split('/').pop()!)).filter(x => x.endsWith('.webp'))).toHaveLength(5);
   }, 180_000);
 
+  it('holds a transparent left panel on a new splash even though the legacy fixture still cuts separately', async () => {
+    const failedDir = mkdtempSync(join(tmpdir(), 'unitart-')); tmp.push(failedDir);
+    const { f, asked } = stubFetch(answer(), readFileSync(resolve(RAW!, 'sep/firoz-v76.png')), sheet());
+    await expect(regenerate(input, { key: KEY, dir: failedDir, fetch: f, seed: 42, ...cut }))
+      .rejects.toThrow(/The cut failed: .*opaque/);
+    expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'generations']);
+  });
+
   it('then poses and sprites on the splash-only set: the sheet from its splash, the 19 webps on the game canvas, a whole set', async () => {
     expect(first).toBeDefined();
     const old = join(dir, first!.run.split('/').pop()!);
@@ -186,6 +214,7 @@ describe.skipIf(!RAW || !py)('one regenerate, every call stubbed (E-0429 Firoz v
     const r = await regenerate(input, { key: KEY, dir, fetch: f, seed: 44, part: 'sprites', current: { art: first!.art!, look: first!.look }, onStep: (_n, _of, l) => steps.push(l), log: x => logged.push(x), ...cut });
     full = r;
     expect(r.part).toBe('sprites');
+    expect(r.look.spec?._offlineSplashDelivery).toBe('opaque-panel-v1');
     expect(steps).toEqual(STEP_LABELS.sprites);
     expect(asked.map(a => a.url.split('/').pop())).toEqual(['completions', 'edits']);
     // D-1103 point 1057: the sheet is drawn opaque on the magenta template, from the kept splash

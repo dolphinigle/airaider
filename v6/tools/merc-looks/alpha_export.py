@@ -9,7 +9,7 @@ import numpy as np
 from PIL import Image
 
 from cut import cut, source_image
-from install import CutoutAlphaError, PORTRAITS, SPRITES, digest, replace_json, validate_images
+from install import CutoutAlphaError, PORTRAITS, SPRITES, digest, replace_json, splash_delivery, validate_images
 
 REPO = Path(__file__).resolve().parents[3]
 EXPORTS = tuple(f'u-{role}.webp' for role in (*SPRITES, *PORTRAITS))
@@ -41,6 +41,8 @@ def encode_exact(path, pixels):
 
 
 def canonicalize_alpha(prefix):
+    if splash_delivery(prefix) is not None:
+        raise CutoutAlphaError('A painted splash must retain the native panel exactly')
     directory = prefix.parent
     target = directory / 'u-splash.webp'
     source = directory / 'splash.png'
@@ -87,7 +89,7 @@ def validate_with_alpha(prefix):
     try:
         return validate_images(prefix)
     except CutoutAlphaError as error:
-        if not str(error).startswith(f'{prefix}-splash.webp:'):
+        if splash_delivery(prefix) is not None or not str(error).startswith(f'{prefix}-splash.webp:'):
             raise
         canonicalize_alpha(prefix)
         return validate_images(prefix)

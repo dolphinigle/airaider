@@ -278,7 +278,9 @@ def choose_roles(source, binding, previous):
         if log.is_file() and not log.is_symlink():
             note += '\n' + log.read_text(errors='replace')[-2000:]
         if re.search(r'\b(?:splash crop alpha range|splash(?:\.png)? needs|cannot split splash|splash crop needs|'
-                     r'derived export does not match the exact left crop of the native splash)\b', note, re.I):
+                     r'painted splash|native left splash panel|native faces column|cyan splash divider|'
+                     r'cannot separate the splash divider|derived export does not match the exact left crop '
+                     r'of the native splash)\b', note, re.I):
             return ('splash', 'sheet'), None
         return ('sheet',), None
     if stage == 'sprite hold':
@@ -308,6 +310,23 @@ def choose_roles(source, binding, previous):
     return (), 'recovery evidence hold'
 
 
+def prepare_full_splash(directory, key):
+    """Freeze a new full-scene job only when the splash itself needs replacement."""
+    kind, bare = key.split('/', 1)
+    option = '--inset-thrall-gear' if kind == 'thrall' else '--inset-layout'
+    pilot.command(RUNTIME / 'v5/node_modules/.bin/tsx', (RUNTIME / pilot.tool_path(kind) / 'prepare.ts').resolve(strict=True),
+                  bare, directory, option, capture_output=True)
+    inputs = receipt.hashes(directory, receipt.PREPARED)
+    marker = directory / 'prepared.json'
+    manifest = read(marker, {})
+    if (read(directory / 'spec.json').get('_offlineSplashDelivery') != 'opaque-panel-v1'
+            or read(directory / 'concept.json')['id'] != bare
+            or kind == 'thrall' and (manifest.get('id') != bare or manifest.get('sha256') != inputs)):
+        raise ValueError(f'{key}: full-scene preparation is incomplete')
+    producer.marker(marker, {**manifest, 'look': key, 'prepared_sha256': inputs})
+    return receipt.prepared(directory, key)
+
+
 def initialize(source, work, kind, binding, weekly):
     work.parent.mkdir(parents=True, exist_ok=True)
     previous = read(source / 'result.json')
@@ -326,10 +345,14 @@ def initialize(source, work, kind, binding, weekly):
             return {'stage': 'waiting'}
         fresh = scratch / 'fresh' / work.name
         fresh.mkdir(parents=True)
-        copy_bound(source, fresh, baseline)
-        if selected and 'splash' not in selected:
-            copy_native(source, fresh, 'splash', binding['prepared_sha256'])
-        once(fresh / 'recovery.json', {**binding, 'mode': 'replacement',
+        if 'splash' in selected:
+            inputs = prepare_full_splash(fresh, binding['key'])
+        else:
+            copy_bound(source, fresh, baseline)
+            inputs = binding['prepared_sha256']
+            if selected:
+                copy_native(source, fresh, 'splash', inputs)
+        once(fresh / 'recovery.json', {**binding, 'mode': 'replacement', 'draw_inputs': inputs,
                                       'draw_roles': list(selected), 'terminal_stage': hold})
         fresh.rename(work)
         if hold:
@@ -427,8 +450,11 @@ def process(job, work, slot, weekly):
             if result := initialize(source, work, kind, binding, weekly):
                 return result
         admitted = read(work / 'recovery.json')
+        inputs = receipt.prepared(work, key)
+        new_splash = 'splash' in admitted['draw_roles']
         if (any(admitted.get(k) != v for k, v in binding.items())
-                or receipt.prepared(work, key) != binding['prepared_sha256']):
+                or inputs != (admitted.get('draw_inputs') if new_splash else binding['prepared_sha256'])
+                or new_splash and read(work / 'spec.json').get('_offlineSplashDelivery') != 'opaque-panel-v1'):
             raise ValueError(f'{key}: recovery work differs from the original receipt binding')
         if receipt.exists(work / 'result.json'):
             result = read(work / 'result.json')
@@ -446,7 +472,6 @@ def process(job, work, slot, weekly):
         selected, _ = choose_roles(source, binding, read(source / 'result.json'))
         if draw_roles not in (['sheet'], ['splash', 'sheet']) or tuple(draw_roles) != selected:
             raise ValueError(f'{key}: no bound replacement roles')
-        inputs = binding['prepared_sha256']
         if 'splash' not in draw_roles and receipt.completed(work, 'splash', inputs) != binding['original_native']['splash']:
             raise ValueError(f'{key}: retained splash differs from its admitted original')
         if source_access_wait():
@@ -456,7 +481,7 @@ def process(job, work, slot, weekly):
                 return {'stage': stage} if stage == 'waiting' else read(work / 'result.json')
             if role == 'splash' and receipt.completed(work, role, inputs) == binding['original_native'].get(role):
                 return terminal(work, 'source hold', role=role, reason='Replacement splash is byte-identical to original')
-        return review(kind, key, work, binding, weekly)
+        return review(kind, key, work, {**binding, 'prepared_sha256': inputs}, weekly)
 
 
 def offline(action, runtime, kind, work):

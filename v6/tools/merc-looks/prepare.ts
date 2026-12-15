@@ -4,6 +4,7 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
+import { OPAQUE_SPLASH } from '../../../v5/src/unitart/prompts';
 import { BULGE } from '../../../v5/src/unitart/write';
 
 const LOWER = /\b(trousers|breeches|pants|loincloth|breechclout|fundoshi|britches|leggings|shorts|chaps)\b/i;
@@ -474,6 +475,7 @@ export function prepareLook(id: string, dir: string, preview = false, inset = fa
   }
   const spec: OfflineSpec = { ...specFor(id, look), _offlinePoseDelivery: 'webp-q95-v1' };
   if (preview) spec._offlineSheetStyle = CONCISE_SHEET_STYLE;
+  else if (!look.legacyKey) spec._offlineSplashDelivery = OPAQUE_SPLASH;
   if (inset) spec._offlineArtLayout = INSET_LAYOUT;
   writePrompts(spec, directory);
   writeFileSync(resolve(directory, 'concept.json'), JSON.stringify({ id, ...look }, null, 2) + '\n');
@@ -494,7 +496,7 @@ function main() {
     const designs = Object.entries(looks).filter(([, look]) => !look.legacyKey);
     const unique = new Map<string, Set<string>>();
     for (const [key, look] of designs) {
-      const spec = specFor(key, look);
+      const spec = { ...specFor(key, look), _offlineSplashDelivery: OPAQUE_SPLASH } as const;
       const prompts = offlinePrompts(spec);
       if (spec._sheet.bulge === 'large' && (!prompts.splash.includes('whose crotch area bulges') || prompts.sheet.includes('whose crotch area bulges'))) {
         throw new Error(`Splash-only tailoring instruction failed: ${key}`);

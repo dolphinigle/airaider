@@ -79,13 +79,31 @@ const hurtTears = (sp: ArtSpec) => sp.gender === 'man'
   : 'sexy but safe for work: a few rips on the sleeves, the outer layer (coat, cloak, cape, sash) and the stockings or trouser legs below the knee, scuffs on the boots; the top stays whole, opaque and in place over the bust, and the skirt or dress, the shorts, leggings or underskirt under it, and any trousers stay whole and opaque from the waist to the knee';
 const cap = (s: string) => s.charAt(0).toUpperCase() + s.slice(1);
 
+// Historical catalog descriptions named fragments or fades to stage cut-out splashes.
+// Keep their place and prop details and let the current panel layout supply the framing.
+function fullSplashSetting(vignette: string | undefined): string {
+  return vignette?.trim()
+    .replace(/^a small vignette of |^a (?:small|wide) fragment of /i, '')
+    .replace(/^a small (.+?) vignette with /i, 'a $1 with ')
+    .replace(/\b(?:fragment|vignette) (?=with |behind )/gi, '')
+    .replace(/\s+fading out (?:before|around)\s+/gi, ' beside ')
+    .replace(/,?\s+fading at the sides\b/gi, '')
+    .replace(/[.;]+$/, '')
+    || DEFAULT_VIGNETTE;
+}
+
+export const OPAQUE_SPLASH = 'opaque-panel-v1';
+export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
+
 /** Call 1: the splash on the left of one cyan line, four square faces stacked with gaps on its right (D-1213). */
 export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: string): string {
   const f = { ...DEFAULT_FACES, ...(sp.faces ?? {}) };
   const muzzle = sp.furry === true ? ', so the muzzle\'s length shows clearly' : sp.furry === 'scales' ? ', so the snout\'s length shows clearly' : '';
+  const full = sp._offlineSplashDelivery === OPAQUE_SPLASH;
   const margins = sp.posture
     ? 'clear space below and beside the pose and extra headroom to keep natural adult scale'
-    : 'about a tenth of the image height empty above the head and below the feet and clear space at both sides';
+    : full ? 'painted space around the figure, including above the head and below the feet'
+      : 'about a tenth of the image height empty above the head and below the feet and clear space at both sides';
   const setting = sp.vignette?.trim().replace(/[.;]+$/, '') || DEFAULT_VIGNETTE;
   const compact = /^(?:a )?small\b/i.test(setting);
   const framing = compact
@@ -98,7 +116,9 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
     ...(equipment ? [equipment] : []),
     `Subject: ${subjectFull(sp, Boolean(equipment))}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
-    insetLayout
+    full
+      ? `Layout: one thin cyan (#00FFFF) vertical separator runs from top to bottom, ${insetLayout ? 'three quarters of the way from the left edge' : '256 pixels from the right edge'}. Full-body splash at left, four faces at right. Fit the whole figure, including any tail, and gear inside the left panel. The scene reaches the separator and the three outer edges of its panel.`
+      : insetLayout
       ? `Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a fully transparent margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.`
       : 'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',
     `Splash: at full-body distance with the camera near chest height, show the whole figure from hair, ears or horns to soles. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the left panel, with ${margins}. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
@@ -108,9 +128,10 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
     NO_TEXT,
     STYLE,
     RENDER,
-    // D-1103 points 1400–1401 and D-1256: a separate setting with transparent edges.
-    `Vignette: ${setting}. Paint this as a partial background behind the splash character. ${framing} Keep a softly irregular outline inside the left panel. The four faces have no scenery.`,
-    'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
+    // Keep the historical cut-out layout for unmarked, already prepared looks.
+    full ? `Setting: ${fullSplashSetting(sp.vignette)}. Extend the setting across the full left panel behind the complete figure. The four portraits have no scenery.`
+      : `Vignette: ${setting}. Paint this as a partial background behind the splash character. ${framing} Keep a softly irregular outline inside the left panel. The four faces have no scenery.`,
+    full ? FULL_SPLASH_BACKGROUND : 'Background: fully transparent everywhere; the image holds only the separator line, the character, what they hold, their effects, the splash\'s vignette and the four portraits.',
   ].join('\n');
 }
 

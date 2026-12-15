@@ -27,6 +27,10 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.normpath(os.path.join(HERE, '..', '..', '..'))
 sys.path.insert(0, os.path.join(REPO, 'tools'))
 from art_vision import MODEL as LUNA_MODEL, read_luna_bytes, use_luna
+# This file is also imported by the offline cutter via its installed path.
+sys.path.insert(0, HERE)
+from splash_panel import OPAQUE_PANEL, layout as panel_layout, proof as panel_proof, raster as panel_raster, run_mode as splash_mode
+sys.path.pop(0)
 FACES = ['face', 'face-happy', 'face-serious', 'face-shocked']
 NAMES = ['idle', 'idle-b', 'leisure', 'rest', 'rest-b', 'serious', 'hurt', 'celebrate', 'work', 'work-b', 'walk', 'walk-b', 'windup', 'attack']
 STAND = ['idle-b', 'leisure', 'serious', 'celebrate', 'work', 'work-b', 'walk', 'walk-b']  # E-0211's standing cells, the idle's peers
@@ -121,18 +125,25 @@ def square(img, m, side_px=256):
     return np.asarray(Image.fromarray(sq, 'RGBA').resize((side_px, side_px), Image.LANCZOS))
 
 
-def splash_gaps(im, rundir):
+def splash_gaps(im, rundir, mode=None):
     """D-1213: one vertical separator; the splash left of it (its alpha box), the faces right of it split by empty-row gaps, or at the
     thinnest row near each quarter when they touch. Not exactly one separator: the band nearest x = W - 256, else a split at x = 768."""
     H, W = im.shape[:2]; cy, line, a = masks(im)
     vb = [b for b in bands(np.where(cy.mean(0) > 0.5)[0]) if 0.55 * W < b[0] < 0.9 * W]
     res = {'size': [W, H], 'border_cyan_pct': border(cy), 'separators_found': len(vb)}
-    if vb: v0, v1 = min(vb, key=lambda b: abs((b[0] + b[1]) / 2 - (W - 256))); res['separator'] = 'drawn' if len(vb) == 1 else 'nearest of several'
+    if mode == OPAQUE_PANEL:
+        geometry = panel_layout(im)
+        v0, v1 = geometry['separator_px']
+        res.update(delivery=mode, separator='registered', separators_found=1)
+    elif vb: v0, v1 = min(vb, key=lambda b: abs((b[0] + b[1]) / 2 - (W - 256))); res['separator'] = 'drawn' if len(vb) == 1 else 'nearest of several'
     else: v0, v1 = 768, 767; res['separator'] = 'none drawn: split at x 768'
     res['separator_px'] = [int(v0), int(v1)]
     near = np.zeros_like(cy); near[:, max(0, v0 - 6):v1 + 7] = True; fig = a & ~(line & near)
     L = fig[:, :v0]; e = edges(L); ys, xs = np.where(L)
-    if not len(ys): res['splash'] = {'pass': False, 'missing': True}
+    if mode == OPAQUE_PANEL:
+        res['splash'] = {'pass': True, 'crop': geometry['crop']}
+        save(im[:, :v0], os.path.join(rundir, 'u-splash.webp'))
+    elif not len(ys): res['splash'] = {'pass': False, 'missing': True}
     else:
         res['splash'] = {'edges_px': e, 'pass': ok(e) and e['bottom'] <= TOUCH_PX,
                          'margins_px': {'top': int(ys.min()), 'bottom': int(H - 1 - ys.max()), 'left': int(xs.min()), 'right_to_separator': int(v0 - 1 - xs.max())}}
@@ -140,7 +151,9 @@ def splash_gaps(im, rundir):
         crop = im[y0:y1, x0:x1].copy(); crop[..., 3] = np.where(fig[y0:y1, x0:x1], crop[..., 3], 0); save(crop, os.path.join(rundir, 'u-splash.webp'))
     R = fig[:, v1 + 1:]
     fb = [b for b in bands(np.where(R.any(1))[0]) if b[1] - b[0] > 40]; how = 'empty-row gaps'
-    if len(fb) != 4:
+    if mode == OPAQUE_PANEL:
+        R, fb = a[:, v1 + 1:], geometry['faces_bands']
+    elif len(fb) != 4:
         prof = R.sum(1); cand = []
         for k in range(1, 4):  # the thinnest row near each quarter
             lo, hi = int(H * (k / 4 - 0.08)), int(H * (k / 4 + 0.08)); cand.append(lo + int(np.argmin(prof[lo:hi])))
@@ -320,7 +333,8 @@ def splash_flags(splash):
     if not splash['splash'].get('pass') and not splash['splash'].get('missing'): flags.append('The splash touches its edge or the line')
     badf = [k.replace('face-', '') if k != 'face' else 'neutral' for k, v in splash['faces'].items() if not v.get('pass') and not v.get('missing')]
     if badf: flags.append('Some faces touch an edge: ' + ', '.join(badf))
-    sb = {k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT}
+    sb = {k: v for k, v in splash['border_cyan_pct'].items() if v > BORDER_PCT
+          and splash.get('delivery') != OPAQUE_PANEL}
     if sb: flags.append('A cyan line runs along an outer edge of the splash: ' + ', '.join(f'{k} {v}%' for k, v in sb.items()))
     return flags
 
@@ -465,16 +479,26 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     for p in ([sp_path] if part != 'sheet' else []) + ([sh_path] if part not in ('splash', 'faces') else []):
         if not os.path.exists(p): print(f'missing {os.path.basename(p)}', file=sys.stderr); sys.exit(3)
     flags = []; report = {'height_cm': cm, 'part': part}
+    mode = splash_mode(rundir) if part != 'sheet' else None
+
+    def cut_splash(destination, data=None):
+        if data is None:
+            data = panel_raster(sp_path) if mode == OPAQUE_PANEL else np.asarray(Image.open(sp_path).convert('RGBA'))
+        result = splash_gaps(data, destination, mode)
+        if mode == OPAQUE_PANEL:
+            report['splash_delivery'] = panel_proof(sp_path, os.path.join(destination, 'u-splash.webp'))
+        return result
 
     if part == 'faces':  # D-1103 point 940: the four faces cut again from a run's kept splash.png, nothing else written
-        tmp = tempfile.mkdtemp(); splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), tmp)
-        for n in FACES:
-            if os.path.exists(os.path.join(tmp, f'u-{n}.webp')): shutil.copy(os.path.join(tmp, f'u-{n}.webp'), os.path.join(rundir, f'u-{n}.webp'))
-        shutil.rmtree(tmp); return
+        with tempfile.TemporaryDirectory() as tmp:
+            cut_splash(tmp)
+            for n in FACES:
+                if os.path.exists(os.path.join(tmp, f'u-{n}.webp')): shutil.copy(os.path.join(tmp, f'u-{n}.webp'), os.path.join(rundir, f'u-{n}.webp'))
+        return
 
     if part == 'splash':  # the splash and faces only: cut, code checks, the image check
         step(1, 'Cutting')
-        splash = splash_gaps(np.asarray(Image.open(sp_path).convert('RGBA')), rundir)
+        splash = cut_splash(rundir)
         for n in ['splash'] + FACES:
             if not os.path.exists(os.path.join(rundir, f'u-{n}.webp')): Image.new('RGBA', (256, 256)).save(os.path.join(rundir, f'u-{n}.webp'), 'WEBP', lossless=True, exact=True)
         step(2, 'Checking')
@@ -488,8 +512,7 @@ def main(sheet_rgba=None, splash_rgba=None, frame_fits=None, fit_canvas=True, ad
     step(1, 'Cutting')
     splash = None
     if part == 'all':
-        splash_source = np.asarray(Image.open(sp_path).convert('RGBA')) if splash_rgba is None else splash_rgba
-        splash = splash_gaps(splash_source, rundir)
+        splash = cut_splash(rundir, splash_rgba)
     im = np.asarray(Image.open(sh_path).convert('RGBA')) if sheet_rgba is None else sheet_rgba
     sheet_seen = sh_path
     if sheet_rgba is None and int(im[..., 3].min()) == 255:  # D-1245: an opaque sheet drawn on magenta is keyed first (art drawn before has alpha)

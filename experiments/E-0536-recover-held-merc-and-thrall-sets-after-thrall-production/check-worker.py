@@ -62,6 +62,39 @@ class Worker(unittest.TestCase):
         worker.once(work / f'{role}-outcome.json', {'at': worker.trial.timestamp(), 'returncode': 0,
                     'sha256': {content.name: worker.digest(content)}})
 
+    def test_native_panel_failure_needs_a_new_splash_but_sheet_failure_does_not(self):
+        job = {'stage': 'native hold', 'original_roles': dict(splash='admitted', sheet='admitted')}
+        for reason in ('The entire native left splash panel must already be fully opaque',
+                       'The native faces column needs four distinct portraits separated by transparent rows'):
+            self.assertEqual(worker.choose_roles(self.root, job, {'reason': reason}), (('splash', 'sheet'), None))
+        self.assertEqual(worker.choose_roles(self.root, job, {'reason': 'clipped gear'}), (('sheet',), None))
+
+    def test_new_splash_uses_fresh_preparation_and_preserves_original_inputs(self):
+        self.require_case(CLIP)
+        job = self.card(CLIP)
+        target = self.destination(CLIP)
+        original = worker.receipt.prepared(Path(job['source']), CLIP)
+        for name in ('v5', 'v6'):
+            (self.runtime / name).unlink()
+            (self.runtime / name).symlink_to(worker.pilot.REPO / name)
+        with patch.object(worker, 'choose_roles', return_value=(('splash', 'sheet'), None)), patch.object(
+                worker, 'draw_once', return_value='waiting') as draw:
+            result = worker.process(job, target, 0, 2**40)
+            self.assertEqual(result['stage'], 'waiting')
+            self.assertEqual(draw.call_args.args[2], 'splash')
+            prep = worker.receipt.prepared(target, CLIP)
+            self.assertEqual(draw.call_args.args[3], prep)
+            self.assertNotEqual(prep['splash-prompt.txt'], original['splash-prompt.txt'])
+            self.assertEqual(prep['sheet-prompt.txt'], original['sheet-prompt.txt'])
+            self.assertEqual(worker.read(target / 'spec.json')['_offlineSplashDelivery'], 'opaque-panel-v1')
+            self.assertEqual(worker.read(target / 'recovery.json')['prepared_sha256'], original)
+            self.assertEqual(worker.receipt.prepared(Path(job['source']), CLIP), original)
+        with TemporaryDirectory() as temp:
+            path = Path(temp) / 'merc'
+            inputs = worker.prepare_full_splash(path, 'merc/northerner-woman/intimidation-6')
+            self.assertEqual(inputs, worker.receipt.prepared(path, 'merc/northerner-woman/intimidation-6'))
+            self.assertEqual(worker.read(path / 'spec.json')['_offlineSplashDelivery'], 'opaque-panel-v1')
+
     def test_native_hold_reuses_exact_splash_and_only_requests_sheet(self):
         self.require_case(CLIP)
         job = self.card(CLIP)

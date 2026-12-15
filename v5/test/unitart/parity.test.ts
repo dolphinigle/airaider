@@ -4,7 +4,7 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import type { ArtSpec } from '../../src/unitart/build';
 import type { Deal } from '../../src/unitart/deal';
-import { sheetPrompt, splashPrompt } from '../../src/unitart/prompts';
+import { OPAQUE_SPLASH, sheetPrompt, splashPrompt } from '../../src/unitart/prompts';
 import { tidy } from '../../src/unitart/tidy';
 import { renderWrite } from '../../src/unitart/write';
 import { e0429Input, json, RAW } from './helpers';
@@ -88,4 +88,23 @@ it('keeps authored splash scenery in its own transparent vignette', () => {
   expect(sheet).toBe(sheetPrompt(original));
   expect(sheet).toContain('Draw scene props only where the cell names them.');
   expect(sheet.split('\n').at(-1)).toContain('#FF00FF');
+});
+
+it('paints the new left panel edge to edge and keeps the faces transparent', () => {
+  const original = drawn('veylan');
+  const spec: ArtSpec = {
+    ...original,
+    _offlineSplashDelivery: OPAQUE_SPLASH,
+    vignette: 'a small vignette of soot-dark hearth stones fading out around the anvil feet',
+  };
+  for (const inset of [false, true]) {
+    const splash = splashPrompt(spec, inset);
+    expect(splash).toContain('Setting: soot-dark hearth stones beside the anvil feet.');
+    expect(splash).toContain('The scene reaches the separator and the three outer edges');
+    expect(splash).toContain('show the whole figure from hair, ears or horns to soles');
+    expect(splash).toContain('The four portraits have no scenery.');
+    expect(splash).not.toMatch(/fading out|partial background|transparent margin|transparent everywhere|Ink and paint:/i);
+    expect(splash.split('\n').at(-1)).toMatch(/^Background: opaque .* Transparent space .* portraits on the right/);
+    expect(sheetPrompt(spec, inset)).toBe(sheetPrompt(original, inset));
+  }
 });

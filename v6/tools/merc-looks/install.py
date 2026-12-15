@@ -3,6 +3,7 @@ import argparse
 import errno
 import fcntl
 import hashlib
+import importlib.util
 import math
 import os
 import json
@@ -34,21 +35,49 @@ class CutoutAlphaError(ValueError):
     """A delivered cutout fails the required transparent/opaque alpha range."""
 
 
+panel_path = REPO / 'v5/server/unitart/splash_panel.py'
+panel_module = importlib.util.spec_from_file_location('unitart_splash_panel', panel_path)
+splash_panel = importlib.util.module_from_spec(panel_module)
+panel_module.loader.exec_module(splash_panel)
+
+
+def splash_delivery(prefix):
+    spec = prefix.parent / 'spec.json' if prefix.name == 'u' else prefix.with_suffix('.spec.json')
+    return splash_panel.delivery_mode(load(spec)) if spec.is_file() else None
+
+
+def verify_painted_splash(prefix):
+    directory = prefix.parent
+    try:
+        report = load(directory / 'report.json')
+        proof = splash_panel.proof(directory / 'splash.png', Path(f'{prefix}-splash.webp'))
+    except (OSError, ValueError) as error:
+        raise CutoutAlphaError(str(error)) from error
+    if report.get('splash_delivery') != proof:
+        raise CutoutAlphaError('The exact native painted splash proof changed after cutting')
+
+
 def validate_images(prefix, *, pixels=True):
     files = []
     dimensions = {}
+    mode = splash_delivery(prefix)
     for role in (*SPRITES, *PORTRAITS):
         image = Path(f'{prefix}-{role}.webp')
         with Image.open(image) as decoded:
             expected = (1280 if role == 'attack' else 640, 512)
             if role in SPRITES and decoded.size != expected:
                 raise ValueError(f'{image}: expected {expected}, found {decoded.size}')
-            if decoded.format != 'WEBP' or 'A' not in decoded.getbands():
-                raise ValueError(f'{image}: expected an alpha WebP')
-            if pixels and decoded.getchannel('A').getextrema() != (0, 255):
+            painted = role == 'splash' and mode == splash_panel.OPAQUE_PANEL
+            if decoded.format != 'WEBP' or not painted and 'A' not in decoded.getbands():
+                raise ValueError(f'{image}: expected a WebP' if painted else f'{image}: expected an alpha WebP')
+            if pixels and painted and decoded.convert('RGBA').getchannel('A').getextrema() != (255, 255):
+                raise CutoutAlphaError(f'{image}: painted splash must be fully opaque')
+            if pixels and not painted and decoded.getchannel('A').getextrema() != (0, 255):
                 raise CutoutAlphaError(f'{image}: missing transparent or opaque pixels')
             dimensions[role] = list(decoded.size)
         files.append(image)
+    if pixels and mode == splash_panel.OPAQUE_PANEL:
+        verify_painted_splash(prefix)
     return files, dimensions
 
 

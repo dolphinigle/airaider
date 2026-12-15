@@ -3,7 +3,7 @@ import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSy
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { ArtSpec } from '../../../v5/src/unitart/build';
-import { noBulge } from '../../../v5/src/unitart/prompts';
+import { FULL_SPLASH_BACKGROUND, noBulge, OPAQUE_SPLASH } from '../../../v5/src/unitart/prompts';
 import { INSET_LAYOUT, kitDescription, layoutTemplate, offlinePrompts, primaryKit, spriteKitText, type OfflinePromptSpec, type SplashScene } from '../merc-looks/prompts';
 
 const ROWS = [
@@ -123,11 +123,12 @@ function kinSkin(look: Look) {
   return '';
 }
 
-export function render(look: Look, profile: Profile = false) {
+export function render(look: Look, profile: Profile = false, fullSplash = look.origin === 'new') {
   const explicitGear = profile === THRALL_GEAR;
   const spec: OfflinePromptSpec & ReturnType<typeof specFor> & { _offlineThrallPrompt?: typeof THRALL_GEAR } = {
     ...specFor(look), ...(profile ? { _offlineArtLayout: INSET_LAYOUT } : {}),
     ...(explicitGear ? { _offlineThrallPrompt: THRALL_GEAR } : {}),
+    ...(fullSplash ? { _offlineSplashDelivery: OPAQUE_SPLASH } : {}),
   };
   const live = offlinePrompts(spec, explicitGear ? { splash: equipmentFor(look, false), sheet: equipmentFor(look, true) } : undefined);
   // Heavy sets keep their per-cell parts under D-0913.
@@ -170,11 +171,17 @@ export function render(look: Look, profile: Profile = false) {
   let splash = live.splash;
   if (skin) splash = splash.replace('\nLayout:', `\n${skin}\nLayout:`);
   if (!spec.posture && /\b(crouch\w*|kneel\w*|seated|sit(?:s|ting)?|squat\w*|low over one heel)\b/i.test(look.splash)) {
-    splash = splash.replace('about a tenth of the image height empty above the head and below the feet',
-      'about a tenth of the image height clear below the feet, with more room above the head to keep the low pose at natural adult scale');
+    splash = fullSplash
+      ? splash.replace('painted space around the figure, including above the head and below the feet',
+        'painted space below the feet and beside the figure, with extra headroom for the low pose at natural adult scale')
+      : splash.replace('about a tenth of the image height empty above the head and below the feet',
+        'about a tenth of the image height clear below the feet, with more room above the head to keep the low pose at natural adult scale');
   }
   const prompts = { splash, sheet: lines.join('\n') };
-  if (prompts.splash.includes('Ink and paint:') || !live.splash.split('\n').at(-1)?.startsWith('Background: fully transparent') ||
+  const background = splash.split('\n').at(-1);
+  const expectedBackground = fullSplash ? background === FULL_SPLASH_BACKGROUND
+    : background?.startsWith('Background: fully transparent');
+  if (prompts.splash.includes('Ink and paint:') || !expectedBackground ||
       !lines.at(-3)?.startsWith('Ink and paint:') || !lines.at(-2)?.startsWith('Effects:') ||
       !lines.at(-1)?.startsWith('Background: every cell\'s background is one plain, flat, pure magenta (#FF00FF)')) {
     throw new Error('The shared splash or opaque sheet rendering policy changed');
