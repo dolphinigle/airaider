@@ -802,6 +802,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-roguery-2"
   },
+  "catkin-man/thrall-spirit-2": {
+    "base": "img/units/shared/catkin-man/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 189.0,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-man/thrall-spirit-2"
+  },
   "catkin-man/throwing-4": {
     "base": "img/units/shared/catkin-man/throwing-4",
     "canvas": "v3",
@@ -3713,6 +3721,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-roguery-2"
   },
+  "dragonkin-woman/thrall-spirit-2": {
+    "base": "img/units/shared/dragonkin-woman/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 164.86582458276263,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-spirit-2"
+  },
   "dragonkin-woman/throwing-3": {
     "base": "img/units/shared/dragonkin-woman/throwing-3",
     "canvas": "v3",
@@ -4758,6 +4774,22 @@
     "drawnCm": 171.31411101154393,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-smithing-2"
+  },
+  "easterner-man/thrall-spirit-2": {
+    "base": "img/units/shared/easterner-man/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 180.31681833501852,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-man/thrall-spirit-2"
+  },
+  "easterner-man/thrall-survival-2": {
+    "base": "img/units/shared/easterner-man/thrall-survival-2",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-man/thrall-survival-2"
   },
   "easterner-man/throwing-5": {
     "base": "img/units/shared/easterner-man/throwing-5",
@@ -5872,6 +5904,14 @@
     "drawnCm": 160.0,
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-ranged-2"
+  },
+  "easterner-woman/thrall-spirit-2": {
+    "base": "img/units/shared/easterner-woman/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 157.87875721080863,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-woman/thrall-spirit-2"
   },
   "easterner-woman/throwing-6": {
     "base": "img/units/shared/easterner-woman/throwing-6",
@@ -8009,6 +8049,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-smithing-2"
   },
+  "elf-woman/thrall-spirit-2": {
+    "base": "img/units/shared/elf-woman/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 164.16766991353836,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-spirit-2"
+  },
   "elf-woman/throwing-5": {
     "base": "img/units/shared/elf-woman/throwing-5",
     "canvas": "v3",
@@ -9001,6 +9049,14 @@
     "drawnCm": 183.7109614206981,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-smithing-2"
+  },
+  "northerner-man/thrall-spirit-2": {
+    "base": "img/units/shared/northerner-man/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 179.2817524791305,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-spirit-2"
   },
   "northerner-man/throwing-3": {
     "base": "img/units/shared/northerner-man/throwing-3",
@@ -10007,6 +10063,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-smithing-2"
   },
+  "northerner-woman/thrall-spirit-2": {
+    "base": "img/units/shared/northerner-woman/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 170.45454545454547,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-woman/thrall-spirit-2"
+  },
   "northerner-woman/throwing-3": {
     "base": "img/units/shared/northerner-woman/throwing-3",
     "canvas": "v3",
@@ -10965,6 +11029,14 @@
     "drawnCm": 182.9537568607659,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-roguery-2"
+  },
+  "orc-man/thrall-spirit-2": {
+    "base": "img/units/shared/orc-man/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 189.5505927763992,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-man/thrall-spirit-2"
   },
   "orc-man/throwing-5": {
     "base": "img/units/shared/orc-man/throwing-5",
@@ -11961,6 +12033,14 @@
     "drawnCm": 165.88551266522722,
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-smithing-2"
+  },
+  "orc-woman/thrall-spirit-2": {
+    "base": "img/units/shared/orc-woman/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 168.997668997669,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-spirit-2"
   },
   "orc-woman/throwing-5": {
     "base": "img/units/shared/orc-woman/throwing-5",
@@ -14116,6 +14196,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-woman/thrall-smithing-2"
   },
+  "southerner-woman/thrall-spirit-2": {
+    "base": "img/units/shared/southerner-woman/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-woman/thrall-spirit-2"
+  },
   "southerner-woman/throwing-5": {
     "base": "img/units/shared/southerner-woman/throwing-5",
     "canvas": "v3",
@@ -15180,6 +15268,14 @@
     "drawnCm": 182.3486506199854,
     "portraitReview": "pending",
     "source": "E-0506:westerner-man/thrall-smithing-2"
+  },
+  "westerner-man/thrall-spirit-2": {
+    "base": "img/units/shared/westerner-man/thrall-spirit-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 172.0747295968535,
+    "portraitReview": "pending",
+    "source": "E-0506:westerner-man/thrall-spirit-2"
   },
   "westerner-man/throwing-6": {
     "base": "img/units/shared/westerner-man/throwing-6",
