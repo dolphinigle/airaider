@@ -9,6 +9,7 @@ import catalog from '../v6/tools/merc-looks/installed.json';
 const sharedLooks = Object.values(catalog as Record<string, { base: string; canvas: string }>)
   .filter(({ base, canvas }) => canvas === 'v3' &&
     existsSync(fileURLToPath(new URL(`./public/${base}.spec.json`, import.meta.url))) &&
+    existsSync(fileURLToPath(new URL(`./public/${base}-splash.webp`, import.meta.url))) &&
     existsSync(fileURLToPath(new URL(`./public/${base}-idle.webp`, import.meta.url))))
   .map(({ base }) => base);
 
