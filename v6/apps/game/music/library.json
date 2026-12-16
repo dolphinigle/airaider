@@ -12,10 +12,6 @@
       "label": "Silverman Sound",
       "url": "https://www.silvermansound.com/"
     },
-    "Kevin MacLeod (incompetech.com)": {
-      "label": "incompetech.com",
-      "url": "https://incompetech.com/"
-    },
     "Alexander Nakarada": {
       "label": "CreatorChords",
       "url": "https://creatorchords.com/"
@@ -175,6 +171,14 @@
     "Marcus Rasseli": {
       "label": "Marcus Rasseli",
       "url": "https://opengameart.org/content/the-battle"
+    },
+    "MusMus": {
+      "label": "フリーBGM・音楽素材MusMus / BGM:MusMus",
+      "url": "https://musmus.main.jp/"
+    },
+    "YouFulca": {
+      "label": "音楽：ユーフルカ / YouFulca",
+      "url": "https://youfulca.com/"
     }
   },
   "hold": [
@@ -420,162 +424,6 @@
       "source_sha256": "fcd965bdbca10d6665767d9b4a064df40bd69cb00857eed7a7c3dc6da9b6bae1"
     },
     {
-      "id": "morning",
-      "title": "Morning",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300003",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Morning.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "25a18be2e8b47ee75c336d9e27ac709bf71f0409806d696ab49ea2bddc113d80"
-    },
-    {
-      "id": "thatched-villagers",
-      "title": "Thatched Villagers",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100720",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Thatched%20Villagers.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "148094b997a55e6ff8506d063720bc852830d9761f6c9c1d6ab7aea284754ca0"
-    },
-    {
-      "id": "village-consort",
-      "title": "Village Consort",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700007",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Village%20Consort.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "53861c78cb4c788f83b563d47fb4fa73bf4c66a8786d61215750738d856a8fd2"
-    },
-    {
-      "id": "achaidh-cheide",
-      "title": "Achaidh Cheide",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100340",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Achaidh%20Cheide.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "414f949be0390135d637791a278350a5e1149456633e03faa8cc6b2249743c32"
-    },
-    {
-      "id": "on-my-way",
-      "title": "On My Way",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600062",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20My%20Way.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "4e5c1789ecd9ee44fa05fb81f38bf7e240b5b86b3647fd46557497d192eca259"
-    },
-    {
-      "id": "clear-waters",
-      "title": "Clear Waters",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100290",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Clear%20Waters.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "a9b4a309aa57ae3084535a79a20a783290ad293836623a3c3c0c3b48775be0ff"
-    },
-    {
-      "id": "fireflies-and-stardust",
-      "title": "Fireflies and Stardust",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600061",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fireflies%20and%20Stardust.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "28d557e8d15ed9e39d55bebb1b9e3b2c40d1d3dc94f0ccec71618a194e64f7dc"
-    },
-    {
-      "id": "fiddles-mcginty",
-      "title": "Fiddles McGinty",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400051",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fiddles%20McGinty.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "d495bc3428d9458d499a32ea1e5938c7db57a86c759409e22f83f9db965c0e94"
-    },
-    {
-      "id": "galway",
-      "title": "Galway",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700016",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Galway.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "c9297696fd870634c066ac0c6866b9fb5bfef05e878e9be9f0cc47b2f4b1f83d"
-    },
-    {
-      "id": "folk-round",
-      "title": "Folk Round",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100357",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Folk%20Round.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "b4e6aa7d67bb05a269b6f916662355358b6e849d29b81f5185f211a31fdb8051"
-    },
-    {
-      "id": "the-britons",
-      "title": "The Britons",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2600004",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Britons.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "00e766ef7a2635b1e7c116bfff794cb3485c17730ec26c114a9b3fb21d7a837d"
-    },
-    {
-      "id": "kings-of-tara",
-      "title": "Kings of Tara",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500071",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Kings%20of%20Tara.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "c949779e8022532fb61c8b81293f8ba75800d8c1f5f96caab2caa2654ab92582"
-    },
-    {
-      "id": "midnight-tale",
-      "title": "Midnight Tale",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900004",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Midnight%20Tale.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "c2862369ae8ed2ae36468bf87f5a77bfa56b9944fd8ebd9703e99a8bc7a6e863"
-    },
-    {
       "id": "peritune-complete-minstrel",
       "title": "Minstrel",
       "artist": "PeriTune",
@@ -586,54 +434,6 @@
       "seasons": [
         "autumn"
       ]
-    },
-    {
-      "id": "carpe-diem",
-      "title": "Carpe Diem",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600023",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carpe%20Diem.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "b6be2c037058349a3e53eb4410e079835ce6ef69f937e890fcb94548c55712ae"
-    },
-    {
-      "id": "suonatore-di-liuto",
-      "title": "Suonatore di Liuto",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400023",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Suonatore%20di%20Liuto.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "4818a52a5605300abed84bae967fb8e25af7eabd6f5b3c56cc7e1cfebfa96b44"
-    },
-    {
-      "id": "skye-cuillin",
-      "title": "Skye Cuillin",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100346",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Skye%20Cuillin.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "9edd236cfe08d0a339f2e6e096689d2940ae633a05855dd106cc2eba295dd367"
-    },
-    {
-      "id": "industrious-ferret",
-      "title": "Industrious Ferret",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700067",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Industrious%20Ferret.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "6b9b9977d195b08b643fd42ad6166ccce92d31de5362e1a579a6106384ab00f9"
     },
     {
       "id": "hold-peritune-laid-back2",
@@ -658,55 +458,6 @@
         "winter"
       ],
       "source_sha256": "bb567f2593636a3cc7949afc3db3d6473164621b0b33e35790023f525a4c9aa8"
-    },
-    {
-      "id": "the-other-side-of-the-door",
-      "title": "The Other Side of the Door",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100744",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Other%20Side%20of%20the%20Door.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "83b7771150c98ce895ac5dde478017c275be0cd8ed33017e0409e1418a82fcc1"
-    },
-    {
-      "id": "americana",
-      "title": "Americana",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200092",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Americana.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "664880bb7368b8b85e362a5dae28338de4e4741205991a0817ceeaabe7366153"
-    },
-    {
-      "id": "leaving-home",
-      "title": "Leaving Home",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900002",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Leaving%20Home.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "974dfdf897d6eb781091a784f946825ccf4181c5354c2ee84b235dfab7e9f0af"
-    },
-    {
-      "id": "ranz-des-vaches",
-      "title": "Ranz des Vaches",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100676",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ranz%20des%20Vaches.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "f0516f87f8419c934ef72ed28d2872a4db7028213de5b6a1a185a80fec1a9407",
-      "credit_note": "Music from Gioachino Rossini’s William Tell overture, arranged by Kevin MacLeod."
     },
     {
       "id": "second-nature",
@@ -1202,162 +953,6 @@
       "source_sha256": "7ee00010c283f512fe9f8631f7fc8fcfc7afbd04435cfe6a56b7b585c57e99e6"
     },
     {
-      "id": "brightly-fancy",
-      "title": "Brightly Fancy",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100883",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brightly%20Fancy.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "227c42fdd3a9553b3b678f5a27f25ada4783b73d0be5cdbeb6755ef04b247d14"
-    },
-    {
-      "id": "court-of-the-queen",
-      "title": "Court of the Queen",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100728",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Court%20of%20the%20Queen.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "ff1d075bcd1c79205f529aea0b6280335ee11e7f8628aac2068492708a59cf4c"
-    },
-    {
-      "id": "guzheng-city",
-      "title": "Guzheng City",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100001",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Guzheng%20City.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "7d117a43cad22ff05b32340f2bd331368c48342f503eab85b1e5c403043d4be6"
-    },
-    {
-      "id": "hidden-wonders",
-      "title": "Hidden Wonders",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700006",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Wonders.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "e70bdc46c8e72dc48cf88debb8a4b2b219824f2bc0314246790a1ad08d85879f"
-    },
-    {
-      "id": "teller-of-the-tales",
-      "title": "Teller of the Tales",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400020",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teller%20of%20the%20Tales.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "320b37a09fc37ec5962c975563541bee9bcbf1208b0181789248780286f4c1d4"
-    },
-    {
-      "id": "miri-s-magic-dance",
-      "title": "Miri's Magic Dance",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100157",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Miris%20Magic%20Dance.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "913442955316f8b833aaf07c1870fae587d9bf0b667253c29d7d70b39d34d9c2"
-    },
-    {
-      "id": "carefree",
-      "title": "Carefree",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400037",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Carefree.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "8433b770a630d9b1594fd484442c677907ece899a4d149954cd2e74fd733e311"
-    },
-    {
-      "id": "wholesome",
-      "title": "Wholesome",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900022",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Wholesome.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "9eadc79a1a2cb68cd63be1432ebf8f8ae3387cb9d2e85f9b8dbc74ba5a96b231"
-    },
-    {
-      "id": "ascending-the-vale",
-      "title": "Ascending the Vale",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600064",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ascending%20the%20Vale.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "a0ab3aae9a942d797c381df8d914dfef453e7e455c1c6333d1916d59ba005353"
-    },
-    {
-      "id": "magic-forest",
-      "title": "Magic Forest",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600044",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Magic%20Forest.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "0e8f92a3dfb5e71398502478d6d3be14b705b0dfc0afabccf5831bc741592f55"
-    },
-    {
-      "id": "enchanted-valley",
-      "title": "Enchanted Valley",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200093",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Enchanted%20Valley.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "a8db733238ff78fb6a38f1ec802d52efe4cfb7487d4c5a63e50479a8df81eaf9"
-    },
-    {
-      "id": "spring-thaw",
-      "title": "Spring Thaw",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100652",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Spring%20Thaw.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "aa5e9825628f2f6f4dd306609109aee3adb6a35849c6ab2b9ce5830c38c3663f"
-    },
-    {
-      "id": "willow-and-the-light",
-      "title": "Willow and the Light",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100591",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Willow%20and%20the%20Light.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "4916ba695c95e49e46e1c8e7bfeef402aac552554fc584fbb1a826e038e1e524"
-    },
-    {
       "id": "hold-peritune-breeze3",
       "title": "Breeze3",
       "artist": "PeriTune",
@@ -1368,30 +963,6 @@
         "spring"
       ],
       "source_sha256": "ba78c651cd31ae9215cbeea74cd252b403e103ea9d6e5f517c037dbf4557046c"
-    },
-    {
-      "id": "fairytale-waltz",
-      "title": "Fairytale Waltz",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100232",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fairytale%20Waltz.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "d92096ef844e9e25d1d3d796f2f4c6b21d2e684af15c9d959699b17d3c96e834"
-    },
-    {
-      "id": "angel-share",
-      "title": "Angel Share",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700021",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angel%20Share.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "280cb6b9c2a802291dae277e506e98ec10aef206a2bca588a14a0d2886f803bc"
     },
     {
       "id": "hold-peritune-pastorale",
@@ -1406,90 +977,6 @@
       "source_sha256": "75084639383fc26760d1db82482861a4a7f3d60614a8aa7d709fe7d88a791ad7"
     },
     {
-      "id": "bicycle",
-      "title": "Bicycle",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100870",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bicycle.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "ce282acb37bb38a314dd869ee3b8088d4edca5b1ec098086efc6b461324b983b"
-    },
-    {
-      "id": "enchanted-journey",
-      "title": "Enchanted Journey",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100799",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Enchanted%20Journey.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "9ada17171c3f3b4034ca390e3bd01bd9af0bb8625659a8e5f1fbbb8756c7f750"
-    },
-    {
-      "id": "the-forest-and-the-trees",
-      "title": "The Forest and the Trees",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100766",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Forest%20and%20the%20Trees.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "63d952caead40f792b1a4afdab023b049bef80075659580d1029ad46823c60fc"
-    },
-    {
-      "id": "cattails",
-      "title": "Cattails",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100743",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cattails.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "38719e899341a2e5f687d2de99b7059510b6468b9096ae70aba0a4cc0d9ebe87"
-    },
-    {
-      "id": "feather-waltz",
-      "title": "Feather Waltz",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100658",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Feather%20Waltz.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "ba1b9e25664f87a7bddb6036bc4046cf5364a65239ebb70b8eb96f17949ee216"
-    },
-    {
-      "id": "village-dawn",
-      "title": "Village Dawn",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100025",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Village%20Dawn.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "1c0ac8593613f78ac75a47b585d06166d86287db627ec8c15b3652e334ef0102"
-    },
-    {
-      "id": "minstrel-guild",
-      "title": "Minstrel Guild",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200098",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Minstrel%20Guild.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "0e44ecffff5baff646b8ab3ae1a9588dd7d7230454b77c96393dce7eff4a643d"
-    },
-    {
       "id": "hold-peritune-pastorale2",
       "title": "Pastorale2",
       "artist": "PeriTune",
@@ -1500,18 +987,6 @@
         "spring"
       ],
       "source_sha256": "0299b7329ce40d1c476751eac0bc9cb8553b1f7333595c1e234ce9f907fdaf3b"
-    },
-    {
-      "id": "cherry-blossom",
-      "title": "Cherry Blossom",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100382",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Cherry%20Blossom.mp3",
-      "seasons": [
-        "spring"
-      ],
-      "source_sha256": "d35265b4e1d2cb016e5c42c013e1c30c29227175253bc33e637ca83960e9f107"
     },
     {
       "id": "hold-peritune-laid-back3",
@@ -1526,102 +1001,6 @@
       "source_sha256": "b290a0e90841fe9aae9a00b0f9d1a98271dc2dc96ae5dea7c97dc100ae86850b"
     },
     {
-      "id": "river-valley-breakdown",
-      "title": "River Valley Breakdown",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300032",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/River%20Valley%20Breakdown.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "deba6055f648dd050853c13b8e5ee20ac8ab6c9c96fbd9df9ad10d20f6d737c7"
-    },
-    {
-      "id": "bama-country",
-      "title": "Bama Country",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100359",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bama%20Country.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "aa9336421148cf25707da80431cb371e5e020ebe5a00dde151977d94839f5bde"
-    },
-    {
-      "id": "still-pickin",
-      "title": "Still Pickin",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900033",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Still%20Pickin.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "12e9061971fb64798468d54c27b3a0b762bda15a8898b8b5b7ee9efa706f5db3"
-    },
-    {
-      "id": "club-seamus",
-      "title": "Club Seamus",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800012",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Club%20Seamus.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "1244d89dba7c7a40527ed7f5c29136e1e42283442a2924e2bdf63106c2f06586"
-    },
-    {
-      "id": "lord-of-the-land",
-      "title": "Lord of the Land",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400022",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lord%20of%20the%20Land.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "47ce185fdc1f2e5514566307d652d6cb62a06bed47ea730e28214d3cedc2f948"
-    },
-    {
-      "id": "master-of-the-feast",
-      "title": "Master of the Feast",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400019",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Master%20of%20the%20Feast.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "7d8c1e5ebfd4c842718fa7c6bd81e8804cd0e743fe1496936f526dd514e65409"
-    },
-    {
-      "id": "bushwick-tarantella",
-      "title": "Bushwick Tarantella",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300002",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Bushwick%20Tarantella.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "9e64103ba5d6de264f83f416e2fce4a56d01ee00f1b9c1b39d7b94e9a7ed7e4b"
-    },
-    {
-      "id": "angevin",
-      "title": "Angevin",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200110",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Angevin.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "425f5febc62aee69761f16eae09158c35fd922a72c0fe8165af51c3a1f8818bf"
-    },
-    {
       "id": "hold-peritune-breeze",
       "title": "Breeze",
       "artist": "PeriTune",
@@ -1632,30 +1011,6 @@
         "summer"
       ],
       "source_sha256": "62f55c8c251315f8dedcfae434487dcb9e4b32c896acfb881597722e9f70b28d"
-    },
-    {
-      "id": "chanter",
-      "title": "Chanter",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100571",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Chanter.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "f95e20ef1d2752e6bc2eb9d3fab5cde59444a7c0c3a9f2ff7172eca10c7d1b2c"
-    },
-    {
-      "id": "celtic-impulse",
-      "title": "Celtic Impulse",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100297",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Celtic%20Impulse.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "25db9b02ceb9875234f323cc89d38dcdbff2f0bb232d1dd0f662aa9ca5eddd8f"
     },
     {
       "id": "happy-ukulele",
@@ -1682,66 +1037,6 @@
       "source_sha256": "493644de046efcea10947ff650ad93082097df906026ec91ef9385ae27066a32"
     },
     {
-      "id": "summer-day",
-      "title": "Summer Day",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200083",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Summer%20Day.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "a4b62ce9ea564f511b0f06ea21098907463d1ce6b5a2afe076ae0b2cd328b030"
-    },
-    {
-      "id": "porch-swing-days-slower",
-      "title": "Porch Swing Days - slower",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100715",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Porch%20Swing%20Days%20-%20slower.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "f1d2c17ccbbee215561d5930343d8211f0bc34d2d8eee7125214cd2b028963ba"
-    },
-    {
-      "id": "sardana",
-      "title": "Sardana",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400055",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sardana.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "2de923a476a69bb95e48d107ee1f389b0c5ebe870355ebed5f203f4a0da1020a"
-    },
-    {
-      "id": "pennsylvania-rose",
-      "title": "Pennsylvania Rose",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100116",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pennsylvania%20Rose.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "f70f4c1d1f6ca1e764fc4d97609682282775556f893f5229c0f03b931dac0204"
-    },
-    {
-      "id": "devonshire-waltz-moderato",
-      "title": "Devonshire Waltz Moderato",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100016",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Devonshire%20Waltz%20Moderato.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "b33dd8253d5825b9df5964651800930d34f889d248540b59fd09ae865d8ea3e8"
-    },
-    {
       "id": "hold-peritune-sea-breeze",
       "title": "Sea Breeze",
       "artist": "PeriTune",
@@ -1766,42 +1061,6 @@
       "source_sha256": "7bcf476308db0974d19fa34d117cd5c93cc142d712117bf971a7bddbfb0fe6db"
     },
     {
-      "id": "montauk-point",
-      "title": "Montauk Point",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400013",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Montauk%20Point.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "bba425149807011f6a9cfd1db38bb06cab3d0e82e8a1d9ecaf280f71e5fc2b1b"
-    },
-    {
-      "id": "hidden-past",
-      "title": "Hidden Past",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600030",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Hidden%20Past.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "ffe6e898e8744d759f7f1cfebb401287b8aeb8686aa9a757de680f8012f02e24"
-    },
-    {
-      "id": "drankin-song",
-      "title": "Drankin Song",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500021",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Drankin%20Song.mp3",
-      "seasons": [
-        "summer"
-      ],
-      "source_sha256": "2de1f0e417049b6fc46e3c7bd3e4cf20de5383a059e90a0756053b4fc3338d3a"
-    },
-    {
       "id": "hold-peritune-holiday4",
       "title": "Holiday4",
       "artist": "PeriTune",
@@ -1814,18 +1073,6 @@
       "source_sha256": "1d69e1f3efafc805f37d2cb24ab22ed1c0b9535b36aa8b1a1974e803e32bac88"
     },
     {
-      "id": "gypsy-shoegazer-no-voices",
-      "title": "Gypsy Shoegazer No Voices",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200074",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Gypsy%20Shoegazer%20No%20Voices.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "5f9cdc85b7f130b126671169136dd74f2d574a2709ecf8182e3c24d1746f0b2c"
-    },
-    {
       "id": "hold-medieval-exploration",
       "title": "Medieval Exploration",
       "artist": "RandomMind",
@@ -1836,18 +1083,6 @@
         "autumn"
       ],
       "source_sha256": "7e412350d4f4a777981285ca36b1c1a30feb7e5e255d7774ce61480e99daa8d9"
-    },
-    {
-      "id": "ishikari-lore",
-      "title": "Ishikari Lore",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100192",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ishikari%20Lore.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "2ae7e32d371f839c507f44397473942a9fbaffcea4c1ac1f94331fdf70a2b581"
     },
     {
       "id": "hold-peritune-nostalgic-jig",
@@ -1886,42 +1121,6 @@
       "source_sha256": "b3d3dd499098aa39dd631298c528f4849efeddcaaf2273de98c9fec561f7c3c6"
     },
     {
-      "id": "evening",
-      "title": "Evening",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2300002",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Evening.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "45e91c3a804bab0a27f54323a34b3a404cfb172ccace169518384afdb51c311a"
-    },
-    {
-      "id": "senbazuru",
-      "title": "Senbazuru",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100821",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Senbazuru.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "354a4ed1a0f908a916096bdf59e61532437c2e6ab8df543ef7d8feb27dd2d4e7"
-    },
-    {
-      "id": "eastern-thought",
-      "title": "Eastern Thought",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100682",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Eastern%20Thought.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "5daab860de26f2c47701958a21dcbe6c6283a7955863e72fe9ca5a536d6d552d"
-    },
-    {
       "id": "hold-peritune-overworld-folk",
       "title": "OverWorld Folk",
       "artist": "PeriTune",
@@ -1932,54 +1131,6 @@
         "autumn"
       ],
       "source_sha256": "6ca4d1883bd10886119bed3cb96c5e45e788af5630b2fa86c745fbdd7a716801"
-    },
-    {
-      "id": "living-voyage",
-      "title": "Living Voyage",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100594",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Living%20Voyage.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "d54a931079aadf2abaa3032c3c6d92e7f94e78824f82757dfb8e7deec9763c9e"
-    },
-    {
-      "id": "errigal",
-      "title": "Errigal",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100239",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Errigal.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "cb5add4ac79e6b1acc4ca8747abffe176121f0d1655d2321ade5524b54961678"
-    },
-    {
-      "id": "morgana-rides",
-      "title": "Morgana Rides",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1800010",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Morgana%20Rides.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "88c482f0433da8eea78ca831cf62369b573c09b620ceb1cb48bff40a6f6d275f"
-    },
-    {
-      "id": "fretless",
-      "title": "Fretless",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500074",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Fretless.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "e3e640d27169941829ca5b63e3f65412e9c3829d991925be3abae3fc9b6664db"
     },
     {
       "id": "hold-peritune-harvest3",
@@ -1994,30 +1145,6 @@
       "source_sha256": "f8b79bf4369c7c08221354ace24c8053886b7205423cbe07502db691b13810e7"
     },
     {
-      "id": "water-lily",
-      "title": "Water Lily",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400035",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Water%20Lily.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "b8c4f3b03a50af34c01a3f3b986a3d411f56a6c0c9a5b00807ccb5d83c74e8c6"
-    },
-    {
-      "id": "long-road-ahead",
-      "title": "Long Road Ahead",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100588",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Long%20Road%20Ahead.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "91997574f6b18918a6e93e543c42b047ae7179d2643b2a4d706e5338ad75eef7"
-    },
-    {
       "id": "hold-peritune-bustling-village",
       "title": "Bustling Village",
       "artist": "PeriTune",
@@ -2028,66 +1155,6 @@
         "autumn"
       ],
       "source_sha256": "1e7f20acf540f1562add9ddbef5c9e02d020f71a362bb47191222d3b939ea06f"
-    },
-    {
-      "id": "lasting-hope",
-      "title": "Lasting Hope",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100178",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lasting%20Hope.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "baf3af8010570060927286de4e0b969c25f34e3444574812d36eedc57eb0f862"
-    },
-    {
-      "id": "pippin-the-hunchback",
-      "title": "Pippin the Hunchback",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1400005",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Pippin%20the%20Hunchback.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "9cec8fe9f934f2e50f8137484e2456691e26fee31815ff851df8a9660f94f539"
-    },
-    {
-      "id": "autumn-day",
-      "title": "Autumn Day",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100765",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Autumn%20Day.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "74b766d726f2292cb229b2961ea914c320285af382aaeb001579298384d7ae01"
-    },
-    {
-      "id": "windswept",
-      "title": "Windswept",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100757",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Windswept.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "0d7445201046bf536e9982c56a8b068d3c4bda18d01817edc6610b4a6a46e706"
-    },
-    {
-      "id": "when-the-wind-blows",
-      "title": "When The Wind Blows",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100717",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/When%20The%20Wind%20Blows.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "b131f7aabeb1799c6f1926aee4f52f38dba6a64453f50832ef2207870a7a5f6f"
     },
     {
       "id": "hold-peritune-harvest-festival",
@@ -2114,18 +1181,6 @@
       "source_sha256": "abf1c2eb916fdd5e451bcdc14bca544ec097d6cb045e40074f6867976d70c831"
     },
     {
-      "id": "sovereign-quarter",
-      "title": "Sovereign Quarter",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100454",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sovereign%20Quarter.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "d540076ae6e3aa9e74f40801c1adf9b081e423de9330ec3f8876d06f84820039"
-    },
-    {
       "id": "hold-peritune-harvest5",
       "title": "Harvest5",
       "artist": "PeriTune",
@@ -2150,66 +1205,6 @@
       "source_sha256": "a35690585eb65aae2663c081e7b0a44ce33d662e221aec35a433b49315a608df"
     },
     {
-      "id": "sapphire-isle",
-      "title": "Sapphire Isle",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100087",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sapphire%20Isle.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "bfd591ef7f89e0101675e3766fccacb1bc326eecc94d89dce914bf9a9cb577cb"
-    },
-    {
-      "id": "string-impromptu-number-1",
-      "title": "String Impromptu Number 1",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300004",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/String%20Impromptu%20Number%201.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "source_sha256": "ef3867bf115a62f54fff88bdcc59d22e44197e5acc505174b04e6087964dda9b"
-    },
-    {
-      "id": "on-the-shore",
-      "title": "On the Shore",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200016",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/On%20the%20Shore.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "b34b9e6b013162cec2ad40f09cea83c6301f4acb016e716910a29b3fdae0a42b"
-    },
-    {
-      "id": "the-snow-queen",
-      "title": "The Snow Queen",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100872",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/The%20Snow%20Queen.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "398cce8918f0951874cbee2cba0fffb2e818169b2fd6a903b2cfa893d3f3ed6a"
-    },
-    {
-      "id": "march-of-the-spoons",
-      "title": "March of the Spoons",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700008",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/March%20of%20the%20Spoons.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "ba8ea9fb20b692b0d4960bd5d0cacf5b41e8a9ed3d2514cbac96a01ef69e072e"
-    },
-    {
       "id": "hold-peritune-holiday3",
       "title": "Holiday3",
       "artist": "PeriTune",
@@ -2220,30 +1215,6 @@
         "winter"
       ],
       "source_sha256": "b2ddb057aa03d3bb1827bf4d270559fb3767a9f4c2fe060c88a25ceac4b8a946"
-    },
-    {
-      "id": "private-reflection",
-      "title": "Private Reflection",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100587",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Private%20Reflection.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "fc8aa81f59749ee96ea096fadb104ff74fdc18b35e2790f543bfa82f0e0cee02"
-    },
-    {
-      "id": "frost-waltz",
-      "title": "Frost Waltz",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100516",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frost%20Waltz.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "560f932189551c8a009a671da25d8b51cf2067df85fcac35731ea6ac0c7d6cd3"
     },
     {
       "id": "hold-peritune-snowy-village",
@@ -2258,30 +1229,6 @@
       "source_sha256": "e61957b0307d0a4e9370be12e19e4e2f24d0e9a85da58c6eb3192ddbd072b934"
     },
     {
-      "id": "serene",
-      "title": "Serene",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100082",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Serene.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "cda04d0989c9d5eff1704d8c9f8361b1559c21e4f4ecd7c1515a13778c2d4e36"
-    },
-    {
-      "id": "trio-for-piano-cello-and-clarinet",
-      "title": "Trio for Piano, Cello, and Clarinet",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100033",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Trio%20for%20Piano%2C%20Cello%2C%20and%20Clarinet.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "9fed5efd8b4aa7dcebafe5a35ab11e9830ad1f4bce120daaa362154c45fadd02"
-    },
-    {
       "id": "hold-peritune-holiday2",
       "title": "Holiday2",
       "artist": "PeriTune",
@@ -2292,18 +1239,6 @@
         "winter"
       ],
       "source_sha256": "5d13a691615447f2dcea7c07cbed00568166a44a6083c83a3a429cc4296d6784"
-    },
-    {
-      "id": "brittle-rille",
-      "title": "Brittle Rille",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1200047",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brittle%20Rille.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "f7f3edc48893ea364473410164403cd1350e50164a4d71a1d8fe52c9f498bb50"
     },
     {
       "id": "hold-peritune-poema2",
@@ -2330,18 +1265,6 @@
       "source_sha256": "67987fe142130c91070b579b37aac0e0548af58f784b8a91fb5448164b46fe8d"
     },
     {
-      "id": "luminous-rain",
-      "title": "Luminous Rain",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100169",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Luminous%20Rain.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "73825cc2c4aba34e200e99a6a737ab792f683bbd875f643ca5b00016349a0a24"
-    },
-    {
       "id": "hold-peritune-holiday",
       "title": "Holiday",
       "artist": "PeriTune",
@@ -2366,30 +1289,6 @@
       "source_sha256": "ac12b7209dba42e68cc855d6309dba70d16478492536ce6aea1f75d825de52ee"
     },
     {
-      "id": "winter-chimes",
-      "title": "Winter Chimes",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100009",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Winter%20Chimes.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "6da723be4bd74022156915a53c95536e87f75ccde375578871496588c414dc4a"
-    },
-    {
-      "id": "darkest-child",
-      "title": "Darkest Child",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100783",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkest%20Child.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "7591bd67ba227c2a3ffd97a6751c66e0b56d543ba91a6a2699a765191c880518"
-    },
-    {
       "id": "hold-peritune-holy-place3",
       "title": "Holy Place3",
       "artist": "PeriTune",
@@ -2400,42 +1299,6 @@
         "winter"
       ],
       "source_sha256": "399b3d04ccd7fe9013c6a6b19bb7a901e8e8ea1fe61965f3ae28967f38210cbb"
-    },
-    {
-      "id": "virtutes-instrumenti",
-      "title": "Virtutes Instrumenti",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100801",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Virtutes%20Instrumenti.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "46e4569b5f515917e5a879f52f1db1a83b5ea912d26f0b67f7779027a39ce670"
-    },
-    {
-      "id": "teddy-bear-waltz",
-      "title": "Teddy Bear Waltz",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700064",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Teddy%20Bear%20Waltz.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "ebfef0e97d06cf6d53feb290465d7c15541536b87dcc58f9c41b44afa8d130fc"
-    },
-    {
-      "id": "simple-duet",
-      "title": "Simple Duet",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100074",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Simple%20Duet.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "58aae7996c4f651d69edfdee3e8ec8722ddab023c52ff767143de609600736dd"
     },
     {
       "id": "hold-peritune-breeze4",
@@ -2474,30 +1337,6 @@
       "source_sha256": "77a89b020965d2f5af1d60ac060ba441def8eb006bece3524cd7943cc81a0b7f"
     },
     {
-      "id": "at-rest",
-      "title": "At Rest",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100748",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/At%20Rest.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "ec30f84d2acd6ddaefbb16246b050ba89e26e7396a2d48d7e0d0eccaff51f141"
-    },
-    {
-      "id": "lost-frontier",
-      "title": "Lost Frontier",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300039",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lost%20Frontier.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "aa26ceb895a64387c5ba8565c4a23045caf10725c1dacb7a17b5d3d28240991c"
-    },
-    {
       "id": "hold-peritune-teatime",
       "title": "Teatime",
       "artist": "PeriTune",
@@ -2510,18 +1349,6 @@
       "source_sha256": "9ef36f87cd7dfb2d10fb6b9b58207b7552f85dc83692aca37b31ce479567008e"
     },
     {
-      "id": "soporific",
-      "title": "Soporific",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100582",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Soporific.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "2e1a387e5733c8aecbe2616c9d991dfafd9bba6bdf29d87d40ae5ffa4504e738"
-    },
-    {
       "id": "hold-peritune-harvest6",
       "title": "Harvest6",
       "artist": "PeriTune",
@@ -2532,30 +1359,6 @@
         "winter"
       ],
       "source_sha256": "27e8d90c90019bebc328c007b33266ad9daf79c7d9228d794c1104fb5fd45814"
-    },
-    {
-      "id": "heartwarming",
-      "title": "Heartwarming",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100207",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Heartwarming.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "a621a943ab940567f4136060e0f1f0637038b8a03c10ff8926f956e1b2ef34e7"
-    },
-    {
-      "id": "love-song",
-      "title": "Love Song",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "license": "CC BY 4.0",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100170",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Love%20Song.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "source_sha256": "854bfe64ee5f79bb7b9264617880089dfca52178d9ce9cf89794cee1d4f87100"
     },
     {
       "id": "hold-peritune-breeze2",
@@ -3821,18 +2624,6 @@
       "credit_note": "'Wonderful' by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au"
     },
     {
-      "id": "hold-starting-out-waltz-vivace",
-      "title": "Starting Out Waltz Vivace",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN2100024",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Starting%20Out%20Waltz%20Vivace.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "2f438a2f8cf7e15c8737a3876a82d1fa4b4bcf0f680bfaeb4a59cd9afc494bc0"
-    },
-    {
       "id": "hold-holy-place2",
       "title": "Holy Place2",
       "artist": "PeriTune",
@@ -3843,44 +2634,6 @@
       "source": "https://peritune.com/blog/2019/04/23/holy_place2/",
       "download": "https://peritune.com/music/PerituneMaterial_Holy_Place2.mp3",
       "source_sha256": "2d448b315e3c5454e4e2e0a2825b06fe137d030b2b2a458d3ba0c11c57dab348"
-    },
-    {
-      "id": "hold-aquarium",
-      "title": "Aquarium",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900026",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Aquarium.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "credit_note": "Aquarium from The Carnival of the Animals, composed by Camille Saint-Saëns and arranged by Kevin MacLeod.",
-      "source_sha256": "1f52f8d577c4ff6cc56c9acef25793c1d15c614dd2625f48772a9f4f63e8583d"
-    },
-    {
-      "id": "hold-ashton-manor",
-      "title": "Ashton Manor",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1300043",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Ashton%20Manor.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "95ce83d7fd5dbec0c472ed043d5e20cd1a5c03fefcb7a151e017ddbdc4f5bbaa"
-    },
-    {
-      "id": "hold-divertimento-k131",
-      "title": "Divertimento K131",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100533",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Divertimento%20K131.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "credit_note": "Wolfgang Amadeus Mozart’s Divertimento K. 131, arranged by Kevin MacLeod.",
-      "source_sha256": "ee64a4ef7dff03ae4699dbc5ee4f2853e771f45e635c7eb5a90dc3870ef31d1d"
     },
     {
       "id": "hold-the-boars-head-carol",
@@ -3894,116 +2647,6 @@
       "license": "CC BY 4.0",
       "credit_note": "Performed on synthesizer by Elyvilon. Mixed and mastered by Tristan Feilla in collaboration with Mark Stewart and Barrow Hoard Records.",
       "source_sha256": "4e7e50def00cd5e51d17d5114eceb750f2bf772e8bfb27b1c5d001bc2d15ac31"
-    },
-    {
-      "id": "hold-nothing-broken",
-      "title": "Nothing Broken",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100509",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nothing%20Broken.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "7f56e49a263e3a91736d65c8341f079f49907a7af9023fb011ab038162f4053d"
-    },
-    {
-      "id": "hold-brandenburg-concerto-no-4-in-g-movement-i-allegro-bwv-1049",
-      "title": "Brandenburg Concerto No. 4 in G, Movement I (Allegro), BWV 1049",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100303",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Brandenburg%20No4-1%20BWV1049.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "credit_note": "Johann Sebastian Bach, Brandenburg Concerto No. 4 in G, BWV 1049, performed by Kevin MacLeod. Recording copyright 2005.",
-      "source_sha256": "1a184c1c94c5f8295579da8a98317839527d3710362e40cf06c0eaa8fb508ef7"
-    },
-    {
-      "id": "hold-sheep-may-safely-graze-bwv-208",
-      "title": "Sheep May Safely Graze - BWV 208",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100079",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Sheep%20May%20Safely%20Graze%20-%20BWV%20208.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "credit_note": "Johann Sebastian Bach, BWV 208, arranged by Kevin MacLeod. Recording copyright 2004.",
-      "source_sha256": "323ac35136038f8a5d7f4c1036d6b742d43718fca6d2cecd84b23285cf913ca6"
-    },
-    {
-      "id": "hold-mischief-maker",
-      "title": "Mischief Maker",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700009",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Mischief%20Maker.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "efc8109e080430f026b77dbbe2031e223e861fe195357cd113b15b14d948fb1f"
-    },
-    {
-      "id": "hold-shenyang",
-      "title": "Shenyang",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1600066",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Shenyang.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "1cf2e0f57f820d82e9066ba4dca076735aedd512bc1909fdaa2e0065bd866786"
-    },
-    {
-      "id": "hold-meanwhile-in-bavaria",
-      "title": "Meanwhile in Bavaria",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1500057",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Meanwhile%20in%20Bavaria.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "6e2a85a67d3b469e3cb2d3830c3ce69caea2344da46de2760f1d83d58b061c43"
-    },
-    {
-      "id": "hold-tango-de-manzana",
-      "title": "Tango de Manzana",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100404",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Tango%20de%20Manzana.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "2a26c442ae7e09e2023618c514795518887109591960b5072024bc483c7e9634"
-    },
-    {
-      "id": "hold-double-polka",
-      "title": "Double Polka",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100253",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Double%20Polka.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "01d344ae057d9f3ab553a8d3bee497fad3237de3d125011ddd8e28345423bfc4"
-    },
-    {
-      "id": "hold-four-beers-polka",
-      "title": "Four Beers' Polka",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100225",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Four%20Beers%20Polka.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "98c02099456dae508533ecba2673267d600c9f0fe65a1cb52343daf94fb41eef"
     },
     {
       "id": "hold-jonathan-shaw-a-tale-of-peace",
@@ -4308,90 +2951,6 @@
       "license": "CC BY 4.0",
       "credit_note": "'Frankincense and Myrrh' by Scott Buckley - released under CC-BY 4.0. www.scottbuckley.com.au",
       "source_sha256": "378c3617660c4ca5e904274003a3c10ffd85cd28b604054c4e459244997f9da3"
-    },
-    {
-      "id": "hold-royal-coupling",
-      "title": "Royal Coupling",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1900054",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Royal%20Coupling.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "893735fa4e3b0f275a642f5660d3c42402c9ba7bc4d3b2ff9df5c35a2616bbbb"
-    },
-    {
-      "id": "hold-lachaim",
-      "title": "Lachaim",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100412",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Lachaim.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "9e2fafd739d3a55fbdd86eaea88581420b2f3e5728044d4bdf8845be34e69272"
-    },
-    {
-      "id": "hold-finding-movement",
-      "title": "Finding Movement",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100693",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Finding%20Movement.mp3",
-      "seasons": [
-        "autumn"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "b8621ea5d156839f3e1b349b6bfd904fdd35c33bf36867cba0e2bdf0307f4019"
-    },
-    {
-      "id": "hold-crinoline-dreams",
-      "title": "Crinoline Dreams",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700073",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Crinoline%20Dreams.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "471b2f6128040bcd373802a4ad8a1bf7324bfa0fec9e71b0c8f381dc0331246d"
-    },
-    {
-      "id": "hold-nouvelle-noel",
-      "title": "Nouvelle Noel",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700072",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Nouvelle%20Noel.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "f65bcaaffa386f4b719bc3cfc8c89e5ac19804f2fdeb94940559790c4645bff7"
-    },
-    {
-      "id": "hold-dreamy-flashback",
-      "title": "Dreamy Flashback",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100532",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Dreamy%20Flashback.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "e63abdb9bcadadb48945760a06ccd56f7fe17207a940729cb9bc806bac636473"
-    },
-    {
-      "id": "hold-frozen-star",
-      "title": "Frozen Star",
-      "artist": "Kevin MacLeod (incompetech.com)",
-      "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100356",
-      "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Frozen%20Star.mp3",
-      "seasons": [
-        "winter"
-      ],
-      "license": "CC BY 4.0",
-      "source_sha256": "28c7532b808086046f02164807cbcad659db614686f2a49a78d87516fa4d3236"
     },
     {
       "id": "hold-medieval-town",
@@ -5836,6 +4395,487 @@
       "seasons": [
         "winter"
       ]
+    },
+    {
+      "id": "youfulca-town-nostalgia",
+      "title": "Nostalgia of the Wheat Fields",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/13/town_nostalgia/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2823&asset=85ef69f5569269c09f409e474bf52b77b3da6c9d2e6a7ccea89ed47db09182c7",
+      "source_sha256": "2dd3e78f81e44bdaed238cacdb6338a30d7fce14cebdc4eb09c46197c4fbc7e0",
+      "archive_member": "Nostalgia_loop/Nostalgia_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "seasons": [
+        "autumn"
+      ],
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村】小麦畑のノスタルジア."
+    },
+    {
+      "id": "youfulca-village",
+      "title": "Country Life",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/13/village/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2772&asset=25e6fa24e73e4bca936880d680717e43067eaa35930ee7e1f5bf6f5c7871b053",
+      "source_sha256": "0059dc0bba36f650014d257551cbdaea28730a150a0ba090ff77946be3089c5a",
+      "archive_member": "village_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "seasons": [
+        "spring"
+      ],
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】田舎暮らし."
+    },
+    {
+      "id": "youfulca-town-take-a-rest",
+      "title": "Take a Rest",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/13/town_take-a-rest/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2765&asset=fc95fc1353c08e1114aaa3efd3ae91777f6f932b9dc2a8200baf1d5f998b2557",
+      "source_sha256": "6f8ad022b06296a74921c7a566d59d9de920538a2254aa2de5cfc5f069aef34c",
+      "archive_member": "Take-a-Rest_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "seasons": [
+        "spring"
+      ],
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】Take a Rest."
+    },
+    {
+      "id": "youfulca-town-shopping-district",
+      "title": "Bustling Shopping District",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/13/town_shopping-district/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2780&asset=b768b240c6f2288b5f2ddadf30b2461440e1696172cc3b08d77267f7b230b6a4",
+      "source_sha256": "27d1d5ccfd987f02a76d650482d50fa91636b61bd5cd566e1e2b2f2fc9f3f89c",
+      "archive_member": "shopping-district_loop/shopping-district_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "seasons": [
+        "summer"
+      ],
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】にぎやか商店街."
+    },
+    {
+      "id": "youfulca-town-snowy",
+      "title": "Snowy Town",
+      "artist": "YouFulca",
+      "source": "https://youfulca.com/2022/08/12/town_snowy/",
+      "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2749&asset=5f25a2b3284961b2a066e9adf848879e9be7ad9cd573687ed681f4b5f41474a8",
+      "source_sha256": "5fddd94b6524c54e87ec34c575e974f3e34f6887afbc468fbd15c3fe164a06e0",
+      "archive_member": "winter-snow_loop.ogg",
+      "license": "YouFulca free game-music terms",
+      "license_url": "https://youfulca.com/kiyaku_jp/",
+      "distribution": "game-only",
+      "seasons": [
+        "winter"
+      ],
+      "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村 】雪の降る町."
+    },
+    {
+      "id": "musmus-bgm-093",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_11.html#BGM-093",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-093.ogg",
+      "source_sha256": "906498d052225b02dce24cd70e87c942f371181a4b7f03eeb97419ed8ebe52bf",
+      "title": "Harvest!!",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "summer"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: Harvest!!."
+    },
+    {
+      "id": "musmus-bgm-019",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_19.html#BGM-019",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-019.ogg",
+      "source_sha256": "c7bb656610509ae54356c656fa5cbc5aca3a014c494f5f177cb86d88303861b3",
+      "title": "Seven Farmers",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "autumn"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ７人の農夫."
+    },
+    {
+      "id": "musmus-bgm-048",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_16.html#BGM-048",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-048.ogg",
+      "source_sha256": "e27d9d9366f2135533d7638d51bf869cc4b9623067ff9db08fdb817bdcad125c",
+      "title": "Village Festival",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "autumn"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 村祭."
+    },
+    {
+      "id": "musmus-bgm-078",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_13.html#BGM-078",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-078.ogg",
+      "source_sha256": "7262c7c6c5e5473b2d1838f32c873aae9f324a2be1b944ed15dfc0fc3fecd626",
+      "title": "Beneath the Cobblestones",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "spring"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 石畳の下で."
+    },
+    {
+      "id": "musmus-bgm-097",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_11.html#BGM-097",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-097.ogg",
+      "source_sha256": "da2fa1aa6dc5fc8039fccc16a1e8cd38005de961b28a8afea5107a4e350c806d",
+      "title": "Town at Supper",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "winter"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 夕餉の街並み."
+    },
+    {
+      "id": "musmus-bgm-072",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_13.html#BGM-072",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-072.ogg",
+      "source_sha256": "404994e59c85ed0dabd1d56f99820acaa24d8a66b11e368a5557896b9da3d316",
+      "title": "Peaceful Hammock",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "summer"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 平和のハンモック."
+    },
+    {
+      "id": "musmus-bgm-006",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_20.html#BGM-006",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-006.ogg",
+      "source_sha256": "d8504687860d04512c749c0dd9a4025c54b997c9bf2fcc25c8053fbb6d998bc3",
+      "title": "Snow and Children",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "winter"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 雪と子供."
+    },
+    {
+      "id": "musmus-bgm-162",
+      "artist": "MusMus",
+      "source": "https://musmus.main.jp/bgm_04.html#BGM-162",
+      "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-162.ogg",
+      "source_sha256": "c61e87b71364042c2800e57250cfd700476a8701ded17809c4bd5f1d7b1bdbc5",
+      "title": "A Short Break",
+      "license": "MusMus free BGM terms",
+      "license_url": "https://musmus.main.jp/info.html",
+      "distribution": "game-only",
+      "seasons": [
+        "spring"
+      ],
+      "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ひとやすみ."
+    },
+    {
+      "id": "nakarada-marked",
+      "title": "Marked",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/marked/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Marked.mp3",
+      "source_sha256": "fe4ff59cfa4d1bf5a93f8529d14a2c6529bbb5a6ae7fc94bb0ca4f1d5c2679f3",
+      "seasons": [
+        "spring"
+      ],
+      "credit_note": "Music: Marked by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "id": "nakarada-kind-celtic-loop",
+      "title": "Kind Celtic Loop",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/kind-celtic-loop/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Kind_Celtic_Loop.mp3",
+      "source_sha256": "f7a1826ade63aacd80102da513494f0bda685cd0cc931a0703f5f73961cb4344",
+      "seasons": [
+        "winter"
+      ],
+      "credit_note": "Music: Kind Celtic Loop by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+    },
+    {
+      "title": "Farm",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://creatorchords.com/music/farm/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Farm.mp3",
+      "source_sha256": "58be4cb9fd81e3b761ec3582221dcc9a74947c11b63e4fb30d7270b4dce10440",
+      "credit_note": "Music: Farm by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+      "id": "nakarada-farm",
+      "seasons": [
+        "spring"
+      ]
+    },
+    {
+      "title": "Planning",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://creatorchords.com/music/planning/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Planning.mp3",
+      "source_sha256": "5fd9cfcaafde14ac8b98582a2f78fae1114d50e1db0eeb1fd9a10d569f47ffc6",
+      "credit_note": "Music: Planning by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+      "id": "nakarada-planning",
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "title": "Tranquil Fields (Peaceful - Loop Ready)",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://creatorchords.com/music/tranquil-fields-peaceful-loop-ready/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Tranquil_Fields_Peaceful_-_Loop_Ready.mp3",
+      "source_sha256": "389cc7cb588f43603e5c466fd72d0157af6347a29fe6e98557593d321c4ac2ad",
+      "credit_note": "Music: Tranquil Fields (Peaceful - Loop Ready) by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+      "id": "nakarada-tranquil-fields-peaceful-loop-ready",
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "title": "Adventure",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://creatorchords.com/music/adventure/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Adventure_-_320bit.mp3",
+      "source_sha256": "7f0822aa0f6007cf49c26e871aa0619b872233d03a877c448729354eb4e2bf71",
+      "credit_note": "Music: Adventure by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+      "id": "nakarada-adventure",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "title": "Adventure Awaits",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://creatorchords.com/music/adventure-awaits/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Adventure_Awaits.mp3",
+      "source_sha256": "137ca730a1caebad4e322728ad741aa5a7fab7101a5a77fe4a724eb8c8ac4b3f",
+      "credit_note": "Music: Adventure Awaits by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+      "id": "nakarada-adventure-awaits",
+      "seasons": [
+        "spring"
+      ]
+    },
+    {
+      "title": "The Longest Journey",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://creatorchords.com/music/the-longest-journey/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/The_Longest_Journey.mp3",
+      "source_sha256": "cb9ef72b123f09aa328fcd948d5308ffc0acd4d1ec091934c11bff072a18541e",
+      "credit_note": "Music: The Longest Journey by Alexander Nakarada (https://creatorchords.com)\nLicensed under Creative Commons Attribution 4.0 International (CC BY 4.0)\nhttps://creativecommons.org/licenses/by/4.0/",
+      "id": "nakarada-the-longest-journey",
+      "seasons": [
+        "autumn"
+      ]
+    },
+    {
+      "id": "quest-land-ho",
+      "title": "Land Ho",
+      "artist": "Alexander Nakarada",
+      "license": "CC BY 4.0",
+      "source": "https://creatorchords.com/music/land-ho/",
+      "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Land_Ho.mp3",
+      "source_sha256": "f7d4c0ecaafd5328a59599710e2f572f12c53142133036b77af1116f13ac538d",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "quest-peritune-world-op2",
+      "title": "World OP2",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2020/10/09/world_op2/",
+      "download": "https://peritune.com/music/PerituneMaterial_World_OP2.mp3",
+      "source_sha256": "811948788d53ea7adfe64393d23d182bde62d93eb9af67b57175a3636e4cce58",
+      "seasons": [
+        "autumn"
+      ]
+    },
+    {
+      "id": "quest-peritune-zephyr-fields",
+      "title": "Zephyr Fields",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2024/01/20/zephyr_fields/",
+      "download": "https://peritune.com/music/Peritune_Zephyr_Fields.mp3",
+      "source_sha256": "06559cfd34a14b765340a66b21899ef1df5710e4acf64c2bae5877ab54988def",
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "quest-peritune-elysium",
+      "title": "Elysium",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2022/06/17/elysium/",
+      "download": "https://peritune.com/music/PerituneMaterial_Elysium.mp3",
+      "source_sha256": "92f78d0947f3bd3bc9df90b87d58fe1704c0627c79dd4be3ac241d70d8baecd6",
+      "seasons": [
+        "winter"
+      ]
+    },
+    {
+      "id": "peritune-complete-legacy-ruins",
+      "title": "Legacy Ruins",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2019/06/18/legacy_ruins/",
+      "download": "https://peritune.com/music/PerituneMaterial_Legacy_Ruins.mp3",
+      "source_sha256": "20bc9fb573edbba79a6dbfe67b504221d00227ea6887ebacd29c4c477f06e135",
+      "seasons": [
+        "spring"
+      ]
+    },
+    {
+      "id": "peritune-complete-wonder3",
+      "title": "Wonder3",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2015/09/12/wonder3/",
+      "download": "https://peritune.com/music/PerituneMaterial_Wonder3.mp3",
+      "source_sha256": "0215b0216403fabbced11bcf6d718345e8092fda1182268fdcc1939820866223",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "quest-peritune-moonlit-dancer",
+      "title": "Moonlit Dancer",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2023/12/21/moonlit_dancer/",
+      "download": "https://peritune.com/music/Peritune_Moonlit_Dancer.mp3",
+      "source_sha256": "3dd744ca957fcc72deaafe205f8a31ac55b8e8306cdf1e4cb868697bdb485964",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "peritune-complete-lost-place",
+      "title": "Lost Place",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2015/11/09/lost-place/",
+      "download": "https://peritune.com/music/PerituneMaterial_Lost_place.mp3",
+      "source_sha256": "23f2bf6ce598c87e244f5ae3faa6fe17368c653a3c5af3009d8100b60d942b2e",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "peritune-complete-lost-place2",
+      "title": "Lost Place2",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2016/02/07/lost-place2/",
+      "download": "https://peritune.com/music/PerituneMaterial_Lost_place2.mp3",
+      "source_sha256": "97b3b1f105e7046b4e1cb7d8e921550b45f97db70f3f2fd843e296be6e6fe624",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "peritune-complete-lost-place6",
+      "title": "Lost Place6",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2020/08/05/lost_place6/",
+      "download": "https://peritune.com/music/PerituneMaterial_Lost_place6.mp3",
+      "source_sha256": "09143bc2f65003cb16c4bf80028aa8aa3820c612e29e7b5346acdb827def65ea",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "quest-peritune-desert5",
+      "title": "Desert5",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2020/12/02/desert5/",
+      "download": "https://peritune.com/music/PerituneMaterial_Desert5.mp3",
+      "source_sha256": "b45c3fdcdb0d0b10e358d22927eeb797626c6f5f91801e1cb6922b903d7a3a69",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "quest-peritune-desert6",
+      "title": "Desert6",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2021/12/14/desert6/",
+      "download": "https://peritune.com/music/PerituneMaterial_Desert6.mp3",
+      "source_sha256": "c7ff286e3b930e9019089949ee45cde5745f945329865781397f623d71e65c83",
+      "seasons": [
+        "summer"
+      ]
+    },
+    {
+      "id": "peritune-complete-songs-tsumugukiseki-offvocal",
+      "title": "Tsumugu Kiseki (Instrumental)",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2020/12/17/songs_tsumugukiseki/",
+      "download": "https://peritune.com/music/PerituneMaterial_Songs_TsumuguKiseki.zip",
+      "source_sha256": "dad961743d65116ad73391d9c122e8b23e97f9147f0f59f538b349be6874f2ff",
+      "source_start_seconds": 7.35,
+      "credit_note": "Music : PeriTune　Vocal Library : Sinsy Yoko\nOpening count-in removed.",
+      "archive_member": "PerituneMaterial_Songs_TsumuguKiseki_offvocal.mp3",
+      "seasons": [
+        "autumn"
+      ]
+    },
+    {
+      "id": "peritune-complete-holy-place",
+      "title": "Holy Place",
+      "artist": "PeriTune",
+      "license": "CC BY 4.0",
+      "source": "https://peritune.com/blog/2019/04/05/holy_place/",
+      "download": "https://peritune.com/music/PerituneMaterial_Holy_Place.mp3",
+      "source_sha256": "c9f32cf68b9f1657214e44d1c63cd3aa1b10ed514756697c630aad516dc0b93b",
+      "seasons": [
+        "winter"
+      ]
     }
   ],
   "quest": [
@@ -5941,7 +4981,10 @@
         "license": "CC BY 4.0",
         "source": "https://creatorchords.com/music/land-ho/",
         "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Land_Ho.mp3",
-        "source_sha256": "f7d4c0ecaafd5328a59599710e2f572f12c53142133036b77af1116f13ac538d"
+        "source_sha256": "f7d4c0ecaafd5328a59599710e2f572f12c53142133036b77af1116f13ac538d",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "quest-peritune-swift-strike",
@@ -5958,13 +5001,16 @@
       "id": "sanctum-01",
       "terrain": "sanctum",
       "exploration": {
-        "id": "quest-serpentine-trek",
-        "title": "Serpentine Trek",
-        "artist": "Kevin MacLeod (incompetech.com)",
+        "id": "peritune-complete-holy-place",
+        "title": "Holy Place",
+        "artist": "PeriTune",
         "license": "CC BY 4.0",
-        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1100428",
-        "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Serpentine%20Trek.mp3",
-        "source_sha256": "87d58b4d42552bfb8c2162322c0b2999eb0ab8fd2cd0e43b0a01b80fda2a6307"
+        "source": "https://peritune.com/blog/2019/04/05/holy_place/",
+        "download": "https://peritune.com/music/PerituneMaterial_Holy_Place.mp3",
+        "source_sha256": "c9f32cf68b9f1657214e44d1c63cd3aa1b10ed514756697c630aad516dc0b93b",
+        "seasons": [
+          "winter"
+        ]
       },
       "battle": {
         "id": "quest-peritune-epicbattle-deity",
@@ -6033,7 +5079,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2022/06/17/elysium/",
         "download": "https://peritune.com/music/PerituneMaterial_Elysium.mp3",
-        "source_sha256": "92f78d0947f3bd3bc9df90b87d58fe1704c0627c79dd4be3ac241d70d8baecd6"
+        "source_sha256": "92f78d0947f3bd3bc9df90b87d58fe1704c0627c79dd4be3ac241d70d8baecd6",
+        "seasons": [
+          "winter"
+        ]
       },
       "battle": {
         "id": "quest-peritune-sword-flash",
@@ -6244,7 +5293,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2024/01/20/zephyr_fields/",
         "download": "https://peritune.com/music/Peritune_Zephyr_Fields.mp3",
-        "source_sha256": "06559cfd34a14b765340a66b21899ef1df5710e4acf64c2bae5877ab54988def"
+        "source_sha256": "06559cfd34a14b765340a66b21899ef1df5710e4acf64c2bae5877ab54988def",
+        "seasons": [
+          "winter"
+        ]
       },
       "battle": {
         "id": "quest-peritune-fight",
@@ -6330,13 +5382,13 @@
       "id": "caves-undercity-02",
       "terrain": "caves-undercity",
       "exploration": {
-        "id": "quest-darkling",
-        "title": "Darkling",
-        "artist": "Kevin MacLeod (incompetech.com)",
+        "id": "peritune-complete-labyrinth",
+        "title": "Labyrinth",
+        "artist": "PeriTune",
         "license": "CC BY 4.0",
-        "source": "https://incompetech.com/music/royalty-free/index.html?isrc=USUAN1700050",
-        "download": "https://incompetech.com/music/royalty-free/mp3-royaltyfree/Darkling.mp3",
-        "source_sha256": "71fcef204297b7cdbfd85b287687ab32cba65f08dd4d2f66299a041f370ac945"
+        "source": "https://peritune.com/blog/2015/11/01/labyrinth/",
+        "download": "https://peritune.com/music/PerituneMaterial_Labyrinth.mp3",
+        "source_sha256": "ae3680982513ea701f2ca53ce0056037ac37e28d91259d9716248cb004d16d91"
       },
       "battle": {
         "id": "quest-peritune-havoc",
@@ -6451,7 +5503,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2021/12/14/desert6/",
         "download": "https://peritune.com/music/PerituneMaterial_Desert6.mp3",
-        "source_sha256": "c7ff286e3b930e9019089949ee45cde5745f945329865781397f623d71e65c83"
+        "source_sha256": "c7ff286e3b930e9019089949ee45cde5745f945329865781397f623d71e65c83",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "quest-sandstorm",
@@ -6474,7 +5529,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2020/12/02/desert5/",
         "download": "https://peritune.com/music/PerituneMaterial_Desert5.mp3",
-        "source_sha256": "b45c3fdcdb0d0b10e358d22927eeb797626c6f5f91801e1cb6922b903d7a3a69"
+        "source_sha256": "b45c3fdcdb0d0b10e358d22927eeb797626c6f5f91801e1cb6922b903d7a3a69",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "quest-peritune-battlefield3",
@@ -6612,7 +5670,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2020/10/09/world_op2/",
         "download": "https://peritune.com/music/PerituneMaterial_World_OP2.mp3",
-        "source_sha256": "811948788d53ea7adfe64393d23d182bde62d93eb9af67b57175a3636e4cce58"
+        "source_sha256": "811948788d53ea7adfe64393d23d182bde62d93eb9af67b57175a3636e4cce58",
+        "seasons": [
+          "autumn"
+        ]
       },
       "battle": {
         "id": "quest-peritune-battlefield",
@@ -6965,7 +6026,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2023/12/21/moonlit_dancer/",
         "download": "https://peritune.com/music/Peritune_Moonlit_Dancer.mp3",
-        "source_sha256": "3dd744ca957fcc72deaafe205f8a31ac55b8e8306cdf1e4cb868697bdb485964"
+        "source_sha256": "3dd744ca957fcc72deaafe205f8a31ac55b8e8306cdf1e4cb868697bdb485964",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "quest-peritune-rapid5",
@@ -8545,7 +7609,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2015/11/09/lost-place/",
         "download": "https://peritune.com/music/PerituneMaterial_Lost_place.mp3",
-        "source_sha256": "23f2bf6ce598c87e244f5ae3faa6fe17368c653a3c5af3009d8100b60d942b2e"
+        "source_sha256": "23f2bf6ce598c87e244f5ae3faa6fe17368c653a3c5af3009d8100b60d942b2e",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "peritune-complete-strategy",
@@ -8567,7 +7634,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2016/02/07/lost-place2/",
         "download": "https://peritune.com/music/PerituneMaterial_Lost_place2.mp3",
-        "source_sha256": "97b3b1f105e7046b4e1cb7d8e921550b45f97db70f3f2fd843e296be6e6fe624"
+        "source_sha256": "97b3b1f105e7046b4e1cb7d8e921550b45f97db70f3f2fd843e296be6e6fe624",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "peritune-complete-raid3",
@@ -8721,7 +7791,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2015/09/12/wonder3/",
         "download": "https://peritune.com/music/PerituneMaterial_Wonder3.mp3",
-        "source_sha256": "0215b0216403fabbced11bcf6d718345e8092fda1182268fdcc1939820866223"
+        "source_sha256": "0215b0216403fabbced11bcf6d718345e8092fda1182268fdcc1939820866223",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "peritune-complete-minstrel2",
@@ -8743,7 +7816,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2019/06/18/legacy_ruins/",
         "download": "https://peritune.com/music/PerituneMaterial_Legacy_Ruins.mp3",
-        "source_sha256": "20bc9fb573edbba79a6dbfe67b504221d00227ea6887ebacd29c4c477f06e135"
+        "source_sha256": "20bc9fb573edbba79a6dbfe67b504221d00227ea6887ebacd29c4c477f06e135",
+        "seasons": [
+          "spring"
+        ]
       },
       "battle": {
         "id": "peritune-complete-strategy2",
@@ -8831,7 +7907,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2020/08/05/lost_place6/",
         "download": "https://peritune.com/music/PerituneMaterial_Lost_place6.mp3",
-        "source_sha256": "09143bc2f65003cb16c4bf80028aa8aa3820c612e29e7b5346acdb827def65ea"
+        "source_sha256": "09143bc2f65003cb16c4bf80028aa8aa3820c612e29e7b5346acdb827def65ea",
+        "seasons": [
+          "summer"
+        ]
       },
       "battle": {
         "id": "peritune-complete-valiant",
@@ -8879,7 +7958,10 @@
         "license": "CC BY 4.0",
         "source": "https://peritune.com/blog/2019/04/05/holy_place/",
         "download": "https://peritune.com/music/PerituneMaterial_Holy_Place.mp3",
-        "source_sha256": "c9f32cf68b9f1657214e44d1c63cd3aa1b10ed514756697c630aad516dc0b93b"
+        "source_sha256": "c9f32cf68b9f1657214e44d1c63cd3aa1b10ed514756697c630aad516dc0b93b",
+        "seasons": [
+          "winter"
+        ]
       },
       "battle": {
         "id": "peritune-complete-scene-tragic",
@@ -9414,7 +8496,10 @@
         "source_sha256": "dad961743d65116ad73391d9c122e8b23e97f9147f0f59f538b349be6874f2ff",
         "source_start_seconds": 7.35,
         "credit_note": "Music : PeriTune　Vocal Library : Sinsy Yoko\nOpening count-in removed.",
-        "archive_member": "PerituneMaterial_Songs_TsumuguKiseki_offvocal.mp3"
+        "archive_member": "PerituneMaterial_Songs_TsumuguKiseki_offvocal.mp3",
+        "seasons": [
+          "autumn"
+        ]
       },
       "battle": {
         "id": "peritune-complete-prairie",
@@ -9911,6 +8996,610 @@
         "source_sha256": "944c218e2b157563e57411e972460a75b305ed6597e4539729f6cb1016900266",
         "entry_seconds": 0
       }
+    },
+    {
+      "id": "score-youfulca-dungeon-cave",
+      "terrain": "caves-undercity",
+      "exploration": {
+        "id": "youfulca-dungeon-cave",
+        "title": "Dark Ancient Cave",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_cave/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2978&asset=e3008e0559c8886bea4f9f01a08796c26c60ce146ca0d8b102633fb4651bbe16",
+        "source_sha256": "601706c4741bbae18a51152f575020dce39675feb730f3c509f2b1d9fb6090b3",
+        "archive_member": "Dungeon-Cave_loop/Dungeon-Cave_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 29.22877551020408,
+        "clip_seconds": 101.82532879818594,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】暗黒の古代洞窟. Selected composer-authored loop body from 29.228776s for 101.825329s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-the-abysswalker",
+        "title": "The Abysswalker",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_the-abysswalker/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3543&asset=46c5e70504accb2660d43ca89252b96ee536eb51951dec95312336a2b385f202",
+        "source_sha256": "d53105f6ec3aaea7b730dcb225f571b92839bb6c1ce9316a5a65fa29d6b0b0cc",
+        "archive_member": "Battle-Abysswalker_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.812789115646258,
+        "clip_seconds": 104.82725623582766,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】The Abysswalker. Selected composer-authored loop body from 6.812789s for 104.827256s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-town-far-east-kingdom",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "youfulca-town-far-east-kingdom",
+        "title": "In a Kingdom Far to the East",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_far-east-kingdom/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2817&asset=fc9a2069826d4ca8cab79862f5390830f0e460cbf9849083e3af713ab32a8bb9",
+        "source_sha256": "83260426685060aac9a67b83dd8a1e9fbf504ab7c50a033570f60702263873e6",
+        "archive_member": "far-east-kingdom_loop/far-east-kingdom_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 5.750181405895692,
+        "clip_seconds": 107.29244897959184,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村】遥か東の王国で. Selected composer-authored loop body from 5.750181s for 107.292449s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-yamatodamashii",
+        "title": "Legendary Yamato Spirit",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_yamatodamashii/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3394&asset=9e28cf3d27dfdc7ea07822ef36e61824263db35336e74957beaf723c43b81cbc",
+        "source_sha256": "f7c0264bc656c795f6246287defaa1883bde6ef2818e62c57b418b93f955e042",
+        "archive_member": "Battle-YAMATO_loop/Battle-YAMATO_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 9.805215419501133,
+        "clip_seconds": 83.19777777777777,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】伝説のヤマトダマシイ！. Selected composer-authored loop body from 9.805215s for 83.197778s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-dungeon-ghost-dance",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "youfulca-dungeon-ghost-dance",
+        "title": "Ghost Dance",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_ghost-dance/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2984&asset=4896f4fe7b82f41ce9597cabb6fc675c70cbf6e4a5641e58ed0bc6a1a0eeb973",
+        "source_sha256": "618f9a10dd8671329b9b2b8abfe03f0bd6acc0701c6199731986f84689e8b9eb",
+        "archive_member": "ghost-dance_loop/ghost-dance_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 8.033832199546485,
+        "clip_seconds": 87.27342403628118,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】ゴースト・ダンス. Selected composer-authored loop body from 8.033832s for 87.273424s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-defeat-the-evil",
+        "title": "Defeat the Evil",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_defeat-the-evil/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3475&asset=cea1d196bfdba3310623870d808312f5c7156dc9d0abc100a3e9bad773a38a49",
+        "source_sha256": "c5a4560db00f52909ee18acd2e4165b062529f9fac7a6641d884846fa916b145",
+        "archive_member": "Battle-Defeat_loop/Battle-Defeat_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.983038548752835,
+        "clip_seconds": 79.05879818594104,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Defeat The Evil. Selected composer-authored loop body from 6.983039s for 79.058798s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-dungeon-mysty-valley",
+      "terrain": "ruins",
+      "exploration": {
+        "id": "youfulca-dungeon-mysty-valley",
+        "title": "Misty Valley",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_mysty-valley/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2952&asset=4bf92e21208a73c5e44e505d3d9ecdbbab6d408b53dbee5672acb0ff95d038c1",
+        "source_sha256": "adb973becd69076d8e13f34b983431d7210f9a1269db96165bb3239db4ab2764",
+        "archive_member": "Mysty-Valley_loop/Mysty-Valley_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 4.783015873015873,
+        "clip_seconds": 114.29598639455783,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】霧隠れの谷. Selected composer-authored loop body from 4.783016s for 114.295986s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-conflict",
+        "title": "Conflict",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_conflict/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3525&asset=1ca222dfaacd8eddf605b363a99e7028f6804706afc29f88773cbdbac548b481",
+        "source_sha256": "010f8c91ecc206435c680a259d3e1196ff6008b36f83703ff2cf924483dff165",
+        "archive_member": "Battle-Conflict_loop/Battle-Conflict_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.3920181405895695,
+        "clip_seconds": 83.99396825396825,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Conflict. Selected composer-authored loop body from 6.392018s for 83.993968s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-dungeon-seald-door",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "youfulca-dungeon-seald-door",
+        "title": "The Unsealed Door",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_seald-door/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2945&asset=66566c7e6893c2d92a3bc4ad6f7b0d8132554be40c3e23bf652d74266078f1db",
+        "source_sha256": "dbe5c78449aaed215b0d35a5b499c5e45394e4421a762c0832a5b5e0dbea50cb",
+        "archive_member": "sealed_room_loop/sealed_room_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 5.785396825396825,
+        "clip_seconds": 99.56789115646258,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】開かれし封印の扉. Selected composer-authored loop body from 5.785397s for 99.567891s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-conflict",
+        "title": "Conflict",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_conflict/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3525&asset=1ca222dfaacd8eddf605b363a99e7028f6804706afc29f88773cbdbac548b481",
+        "source_sha256": "010f8c91ecc206435c680a259d3e1196ff6008b36f83703ff2cf924483dff165",
+        "archive_member": "Battle-Conflict_loop/Battle-Conflict_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.3920181405895695,
+        "clip_seconds": 83.99396825396825,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Conflict. Selected composer-authored loop body from 6.392018s for 83.993968s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-dungeon-undersea-palace",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "youfulca-dungeon-undersea-palace",
+        "title": "Undersea Palace",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_undersea-palace/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2938&asset=14d94b24800886189e4e77f6e8c396a38ebdb1bd99cf8da3790d686c28a260c3",
+        "source_sha256": "0b35c0df930800dedd981a134d927a0bede7230e4cd72f99e4ce41154e06c8ec",
+        "archive_member": "Undersea-palace_loop/Undersea-palace_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 9.287437641723356,
+        "clip_seconds": 100.57142857142857,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】Undersea Palace. Selected composer-authored loop body from 9.287438s for 100.571429s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-memoria",
+        "title": "Memories of a Heros Battle",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_memoria/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3424&asset=15e180b25bebcdce93f873de956431d227c2518e2876afa3433efb519bb6a42a",
+        "source_sha256": "911f4c409a8be5cc0b5d8e0f6ed0734bd534e23daab094f68a62a9e3d5e244b9",
+        "archive_member": "Battle-memoria_loop/Battle-memoria_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.202721088435374,
+        "clip_seconds": 57.60004535147392,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】とある勇者の戦いの記憶. Selected composer-authored loop body from 6.202721s for 57.600045s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-life-magic-shop",
+      "terrain": "settlement",
+      "exploration": {
+        "id": "youfulca-life-magic-shop",
+        "title": "The Magic Shop on Main Street",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/life_magic-shop/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2790&asset=7cae5f0865720e45777e3236778cdb1eb65009e7204782615c4c9c6e0bc74c5a",
+        "source_sha256": "5b5445963eabaaaf2d81d4d12fb1fcbdcc16d0589ec0f833542fd0e408438127",
+        "archive_member": "magic-shop_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 8.517868480725623,
+        "clip_seconds": 82.05124716553289,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【日常】目抜き通りの魔法屋さん. Selected composer-authored loop body from 8.517868s for 82.051247s; original source retained."
+      },
+      "battle": {
+        "id": "quest-peritune-magic-skirmish",
+        "title": "Magic Skirmish",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2024/09/27/magic_skirmish/",
+        "download": "https://peritune.com/music/Peritune_Magic_Skirmish.mp3",
+        "source_sha256": "ea4bedacbb59bda8e3a8fb66c7ec592f3109b35fb7ddf680ad5f3b578145a880",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "score-youfulca-dungeon-the-sacred-place",
+      "terrain": "sanctum",
+      "exploration": {
+        "id": "youfulca-dungeon-the-sacred-place",
+        "title": "The Sacred Place",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_the-sacred-place/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2929&asset=014001771f67eb41dc0e7c59049287df18f3e645f438b6e3c149f2124a7efa50",
+        "source_sha256": "8bd6d5f29d8e12f4fb4300a2760a3c8240a5e63dee0b0fc67f960a09bd84901c",
+        "archive_member": "The-sacred-place_loop/The-sacred-place_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 18.154671201814057,
+        "clip_seconds": 95.99430839002268,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】The Sacred Place. Selected composer-authored loop body from 18.154671s for 95.994308s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-boss-holy-beast",
+        "title": "Trial of the Divine Beast",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/boss_holy-beast/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3172&asset=552ae03765511ee0c4a49b130732838ceba62ebd90c90e29d30a99d7eb70fa83",
+        "source_sha256": "103a22f2a1abaa25090dc57a9439a693a4d1a828dd6a3855029f143bc4f21440",
+        "archive_member": "Battle-HolyBeast_loop/Battle-HolyBeast_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 7.204807256235828,
+        "clip_seconds": 93.08761904761904,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ボス戦】神獣の試練. Selected composer-authored loop body from 7.204807s for 93.087619s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-dungeon-primal-prayer",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "youfulca-dungeon-primal-prayer",
+        "title": "Primal Prayer",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/dungeon_primal-prayer/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2921&asset=40685e76390b48b4dadb13bb253a29b9a8f15b4e284f51c982f92e25ceee0f88",
+        "source_sha256": "a548978742601683c3018bfad2a798f5dbd9199afcbadb18d6bc82f7d4d10c3a",
+        "archive_member": "Primal-Prayer_loop/Primal-Prayer_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 29.27190476190476,
+        "clip_seconds": 108.00020408163266,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ダンジョン】Primal Prayer. Selected composer-authored loop body from 29.271905s for 108.000204s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-encounter",
+        "title": "Encounter",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_encounter/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3386&asset=a1d83885c9b0c2e3439736edf8685d09814f2d3d137e4e709f7edc3f22d86f04",
+        "source_sha256": "5d4de39b15831ec3dd668cbb072d65d400b1a674e841efbc1d87e9bb57df2f5a",
+        "archive_member": "Encounter_loop/Encounter_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.528616780045351,
+        "clip_seconds": 76.4332426303855,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Encounter. Selected composer-authored loop body from 6.528617s for 76.433243s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-stage-the-ancient-cry",
+      "terrain": "stronghold",
+      "exploration": {
+        "id": "youfulca-stage-the-ancient-cry",
+        "title": "The Ancient Cry",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/stage_the-ancient-cry/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2887&asset=69683336214d1f2aa2626cce99658db85d131789cb6d042925d11b659dcacc26",
+        "source_sha256": "58f132d40b34515a918d7724b47839c806346222c299e3a8dfa5e079d816a43f",
+        "archive_member": "The-ancient-cry_loop/The-ancient-cry_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 23.243990929705216,
+        "clip_seconds": 77.78918367346938,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】The Ancient Cry. Selected composer-authored loop body from 23.243991s for 77.789184s; original source retained."
+      },
+      "battle": {
+        "id": "quest-peritune-dramatic2",
+        "title": "Dramatic2",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2015/06/23/dramatic2/",
+        "download": "https://peritune.com/music/PerituneMaterial_Dramatic2.mp3",
+        "source_sha256": "182cc5b19cb103ee32b23cec98bb37033673754d190d1f597dba90bcbd26b099",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "score-youfulca-staqge-illusion-field",
+      "terrain": "otherworld",
+      "exploration": {
+        "id": "youfulca-staqge-illusion-field",
+        "title": "Illusion Field",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/staqge_illusion-field/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2899&asset=ae6176d4ffb83dc810a7560e49ee308e1bce3dbe985db8f9df173eb2163aca3c",
+        "source_sha256": "c68e95b1c46a744434dd9e3963a75a98ac11a2ce44b076473cb769b051e0602e",
+        "archive_member": "Illusion-Field_loop/Illusion-Field_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 16.048367346938775,
+        "clip_seconds": 91.99984126984127,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】Illusion Field. Selected composer-authored loop body from 16.048367s for 91.999841s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-madaminu",
+        "title": "Oath to an Unseen Tomorrow",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_madaminu/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3458&asset=80a17a8c0875a0b5ce0dcd5915f978664d333f75be2f309ecf32691736c551b6",
+        "source_sha256": "9e8e881c8985f54fcbfd3006dccac676e0c578f26ae5cf6ebf0037f829fbe346",
+        "archive_member": "Battle-madaminu_loop/Battle-madaminu_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 5.434172335600907,
+        "clip_seconds": 83.5525850340136,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】まだ見ぬ明日への誓い. Selected composer-authored loop body from 5.434172s for 83.552585s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-stage-frozen-air",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "youfulca-stage-frozen-air",
+        "title": "Frozen Air",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/stage_frozen-air/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2905&asset=36cdf37525c2b7257d84752796989c23ac0a2603f13052fa13d5fdca73f597a0",
+        "source_sha256": "7146de86d3c27a8328705e514fc934cf16b25880b70aca8b50958c9d271f965d",
+        "archive_member": "Frozen-Air_loop/Frozen-Air_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 12.028798185941042,
+        "clip_seconds": 84.00018140589569,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】Frozen Air. Selected composer-authored loop body from 12.028798s for 84.000181s; original source retained."
+      },
+      "battle": {
+        "id": "musmus-bgm-069",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_14.html#BGM-069",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-069.ogg",
+        "source_sha256": "173f510fb2f299e6d1bef4a338f39ae15c850de20093b3316496bb7e612d6e01",
+        "title": "Hakugin",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 22.649750566893424,
+        "clip_seconds": 139.9998185941043,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: ハクギン. Selected composer-authored loop body from 22.649751s for 139.999819s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-town-waanderers-city",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "youfulca-town-waanderers-city",
+        "title": "Wanderers City",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/town_waanderers-city/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2836&asset=7442b5a61dbc8311ea445bb63246d8b97636f65f393fb4db904fb95fa485a476",
+        "source_sha256": "3a9f4b2cc187cc588ac1b86897e1ed462a7882fa4f94be775117589f8da51889",
+        "archive_member": "Wanderers-City_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 8.156598639455781,
+        "clip_seconds": 102.00009070294784,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【町・村】放浪者の街. Selected composer-authored loop body from 8.156599s for 102.000091s; original source retained."
+      },
+      "battle": {
+        "id": "youfulca-battle-encounter",
+        "title": "Encounter",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/14/battle_encounter/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=3386&asset=a1d83885c9b0c2e3439736edf8685d09814f2d3d137e4e709f7edc3f22d86f04",
+        "source_sha256": "5d4de39b15831ec3dd668cbb072d65d400b1a674e841efbc1d87e9bb57df2f5a",
+        "archive_member": "Encounter_loop/Encounter_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 6.528616780045351,
+        "clip_seconds": 76.4332426303855,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【通常戦闘】Encounter. Selected composer-authored loop body from 6.528617s for 76.433243s; original source retained."
+      }
+    },
+    {
+      "id": "score-youfulca-stage-wild-road",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "youfulca-stage-wild-road",
+        "title": "Wild Road",
+        "artist": "YouFulca",
+        "source": "https://youfulca.com/2022/08/13/stage_wild-road/",
+        "download": "https://youfulca.com/wp-admin/admin-post.php?action=yf_download&song=2895&asset=32e8a0b0c5979cd6b3c45c09b707b92c9e729f686839c90c4fbce6d4e3444f70",
+        "source_sha256": "636cbf90697e0eefc9b7f82eb10ffdf78a9129d5306f1c8c5f4750bb690f1714",
+        "archive_member": "wild-road_loop/wild-road_loop.ogg",
+        "license": "YouFulca free game-music terms",
+        "license_url": "https://youfulca.com/kiyaku_jp/",
+        "distribution": "game-only",
+        "source_start_seconds": 7.311020408163265,
+        "clip_seconds": 78.21879818594104,
+        "credit_note": "音楽：ユーフルカ https://youfulca.com/ — Original title: 【ステージ】Wild Road. Selected composer-authored loop body from 7.311020s for 78.218798s; original source retained."
+      },
+      "battle": {
+        "id": "musmus-bgm-170",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_03.html#BGM-170",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-170.ogg",
+        "source_sha256": "d0d5937af8aaccf44372ebd37cbbd09227e4e3bf9eef8b4a282edb672a2d5bbc",
+        "title": "Ex Gainer",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 15.048503401360545,
+        "clip_seconds": 178.60621315192745,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: イクスゲイナー. Selected composer-authored loop body from 15.048503s for 178.606213s; original source retained."
+      }
+    },
+    {
+      "id": "score-musmus-bgm-094",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "musmus-bgm-094",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_11.html#BGM-094",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-094.ogg",
+        "source_sha256": "038818537e9afa391297adc6635f03f16e9606522d2ce83340b625fa5e41a323",
+        "title": "Guiding Forest",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 1.749047619047619,
+        "clip_seconds": 143.40160997732426,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 導の森. Selected composer-authored loop body from 1.749048s for 143.401610s; original source retained."
+      },
+      "battle": {
+        "id": "quest-peritune-prairie5",
+        "title": "Prairie5",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2020/04/29/prairie5/",
+        "download": "https://peritune.com/music/PerituneMaterial_Prairie5.mp3",
+        "source_sha256": "c67047d38e13a5b617a6ad55784a12843d827acc75c703c9ed0679d1c7383197",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "score-musmus-bgm-158",
+      "terrain": "wilderness",
+      "exploration": {
+        "id": "musmus-bgm-158",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_05.html#BGM-158",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-158.ogg",
+        "source_sha256": "faf1b996253066b5a21e511368f4d90743848b07b67825a0ba32468158e9f090",
+        "title": "To the Hidden Fairy Village",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 13.100566893424036,
+        "clip_seconds": 86.0,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 妖精の隠れ里へ. Selected composer-authored loop body from 13.100567s for 86.000000s; original source retained."
+      },
+      "battle": {
+        "id": "quest-peritune-dark-fairies",
+        "title": "Dark_Fairies",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2024/08/07/dark_fairies/",
+        "download": "https://peritune.com/music/Peritune_Dark_Fairies.mp3",
+        "source_sha256": "72ca2e90acfce3e9f60a5c1e849e3f9fc59b36fa57b9cc796b280e82ad31bf1c",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "score-musmus-bgm-065",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "musmus-bgm-065",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_14.html#BGM-065",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-065.ogg",
+        "source_sha256": "291445d950d447bed860c0dbef208b89da2fa05308010b021bbe8f161c8cedbc",
+        "title": "Cabal Hills",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 15.150385487528345,
+        "clip_seconds": 38.40816326530612,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: カバルの丘. Selected composer-authored loop body from 15.150385s for 38.408163s; original source retained."
+      },
+      "battle": {
+        "id": "quest-peritune-fight",
+        "title": "Fight",
+        "artist": "PeriTune",
+        "license": "CC BY 4.0",
+        "source": "https://peritune.com/blog/2015/05/04/fight1/",
+        "download": "https://peritune.com/music/PerituneMaterial_Fight.mp3",
+        "source_sha256": "e67a2e0b11a1b3c58d18cf74c7f2e183d05c60d11c1c1d34281911bf6edd4c2a",
+        "entry_seconds": 0.0
+      }
+    },
+    {
+      "id": "score-musmus-bgm-040",
+      "terrain": "wastes",
+      "exploration": {
+        "id": "musmus-bgm-040",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_17.html#BGM-040",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-040.ogg",
+        "source_sha256": "7e4ced00e42f95341694297ced5528b98ca68249a5af1d0448d2a180fe009bfc",
+        "title": "People of the Grasslands",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 13.99952380952381,
+        "clip_seconds": 118.85716553287982,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: 草原の民. Selected composer-authored loop body from 13.999524s for 118.857166s; original source retained."
+      },
+      "battle": {
+        "id": "musmus-bgm-170",
+        "artist": "MusMus",
+        "source": "https://musmus.main.jp/bgm_03.html#BGM-170",
+        "download": "https://musmus.main.jp/music/ogg/MusMus-BGM-170.ogg",
+        "source_sha256": "d0d5937af8aaccf44372ebd37cbbd09227e4e3bf9eef8b4a282edb672a2d5bbc",
+        "title": "Ex Gainer",
+        "license": "MusMus free BGM terms",
+        "license_url": "https://musmus.main.jp/info.html",
+        "distribution": "game-only",
+        "source_start_seconds": 15.048503401360545,
+        "clip_seconds": 178.60621315192745,
+        "credit_note": "BGM:MusMus — (C) MusMus https://musmus.main.jp/ — Original title: イクスゲイナー. Selected composer-authored loop body from 15.048503s for 178.606213s; original source retained."
+      }
+    },
+    {
+      "id": "score-nakarada-frost",
+      "terrain": "mountains-frozen-north",
+      "exploration": {
+        "id": "nakarada-frost",
+        "title": "Frost",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/frost/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/data/mp3s/Frost.mp3",
+        "source_sha256": "1751fb00bd3eff6b5dd7643365e456442d6b65a2c73b0637eb93eb656ca6a417",
+        "credit_note": "Music: Frost by Alexander Nakarada (https://creatorchords.com). Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0) https://creativecommons.org/licenses/by/4.0/"
+      },
+      "battle": {
+        "id": "quest-riders-of-ragnarok",
+        "title": "Riders of Ragnarok",
+        "artist": "Alexander Nakarada",
+        "license": "CC BY 4.0",
+        "source": "https://creatorchords.com/music/riders-of-ragnarok/",
+        "download": "https://d19p7hqu4j8vx0.cloudfront.net/media/media/Riders_of_Ragnarok.mp3",
+        "entry_seconds": 0.0,
+        "source_sha256": "ae35364f5d45c09543c8be316d0390e41a86597206becdbec69e68640809394e"
+      }
     }
   ],
   "routes": {
@@ -9927,7 +9616,7 @@
     "wilderness/bandits": "wilderness-01",
     "wilderness/beasts": "peritune-score-deep-woods2",
     "wilderness/catfolk-bazaar": "wilderness-07",
-    "wilderness/celestials": "wilderness-02",
+    "wilderness/celestials": "score-musmus-bgm-158",
     "wilderness/constructs": "wilderness-04",
     "wilderness/cultists": "peritune-score-moonforest",
     "wilderness/demons": "wilderness-08",
@@ -9936,7 +9625,7 @@
     "wilderness/dragons": "wilderness-09",
     "wilderness/eastern-empire": "wilderness-08",
     "wilderness/eldritch": "wilderness-02",
-    "wilderness/elven-woods": "wilderness-09",
+    "wilderness/elven-woods": "score-youfulca-dungeon-primal-prayer",
     "wilderness/ensorcelled-thralls": "wilderness-05",
     "wilderness/gargoyles": "wilderness-04",
     "wilderness/ghosts": "wilderness-10",
@@ -9955,12 +9644,12 @@
     "wilderness/southern-isles": "wilderness-03",
     "wilderness/spirits": "peritune-score-lost-in-the-woods",
     "wilderness/tribesmen": "peritune-score-deep-woods3",
-    "wilderness/unknown": "wilderness-06",
+    "wilderness/unknown": "score-musmus-bgm-094",
     "wilderness/vampires": "peritune-score-wonder5",
     "wilderness/western-kingdom": "wilderness-04",
     "wilderness/wolfkin-tribes": "wilderness-01",
     "wilderness/zombies": "wilderness-05",
-    "mountains-frozen-north/bandits": "mountains-frozen-north-07",
+    "mountains-frozen-north/bandits": "score-youfulca-stage-wild-road",
     "mountains-frozen-north/beasts": "peritune-score-deep-valley2",
     "mountains-frozen-north/catfolk-bazaar": "mountains-frozen-north-01",
     "mountains-frozen-north/celestials": "mountains-frozen-north-09",
@@ -9975,14 +9664,14 @@
     "mountains-frozen-north/elven-woods": "mountains-frozen-north-05",
     "mountains-frozen-north/ensorcelled-thralls": "mountains-frozen-north-02",
     "mountains-frozen-north/gargoyles": "mountains-frozen-north-03",
-    "mountains-frozen-north/ghosts": "mountains-frozen-north-05",
+    "mountains-frozen-north/ghosts": "score-nakarada-frost",
     "mountains-frozen-north/golems": "mountains-frozen-north-10",
     "mountains-frozen-north/greenskins": "mountains-frozen-north-06",
     "mountains-frozen-north/inquisitors": "mountains-frozen-north-04",
     "mountains-frozen-north/insects": "mountains-frozen-north-08",
     "mountains-frozen-north/mermen": "mountains-frozen-north-04",
-    "mountains-frozen-north/northern-jarldom": "mountains-frozen-north-06",
-    "mountains-frozen-north/orc-horde": "mountains-frozen-north-07",
+    "mountains-frozen-north/northern-jarldom": "score-youfulca-stage-frozen-air",
+    "mountains-frozen-north/orc-horde": "score-musmus-bgm-065",
     "mountains-frozen-north/plants": "mountains-frozen-north-08",
     "mountains-frozen-north/skeletons": "mountains-frozen-north-09",
     "mountains-frozen-north/slavers": "mountains-frozen-north-01",
@@ -10027,7 +9716,7 @@
     "caves-undercity/southern-isles": "caves-undercity-05",
     "caves-undercity/spirits": "caves-undercity-05",
     "caves-undercity/tribesmen": "peritune-score-lost-place",
-    "caves-undercity/unknown": "caves-undercity-01",
+    "caves-undercity/unknown": "score-youfulca-dungeon-cave",
     "caves-undercity/vampires": "peritune-score-labyrinth",
     "caves-undercity/western-kingdom": "caves-undercity-03",
     "caves-undercity/wolfkin-tribes": "caves-undercity-01",
@@ -10070,7 +9759,7 @@
     "waterside/zombies": "waterside-10",
     "wastes/bandits": "peritune-score-desert3",
     "wastes/beasts": "wastes-05",
-    "wastes/catfolk-bazaar": "wastes-07",
+    "wastes/catfolk-bazaar": "score-youfulca-town-waanderers-city",
     "wastes/celestials": "wastes-01",
     "wastes/constructs": "wastes-01",
     "wastes/cultists": "wastes-04",
@@ -10085,7 +9774,7 @@
     "wastes/gargoyles": "wastes-09",
     "wastes/ghosts": "wastes-03",
     "wastes/golems": "wastes-10",
-    "wastes/greenskins": "wastes-02",
+    "wastes/greenskins": "score-musmus-bgm-040",
     "wastes/inquisitors": "wastes-03",
     "wastes/insects": "wastes-09",
     "wastes/mermen": "peritune-score-desert2",
@@ -10115,7 +9804,7 @@
     "ruins/dragon-throne": "ruins-10",
     "ruins/dragons": "ruins-05",
     "ruins/eastern-empire": "ruins-06",
-    "ruins/eldritch": "ruins-06",
+    "ruins/eldritch": "score-youfulca-dungeon-mysty-valley",
     "ruins/elven-woods": "ruins-07",
     "ruins/ensorcelled-thralls": "ruins-04",
     "ruins/gargoyles": "ruins-05",
@@ -10142,7 +9831,7 @@
     "ruins/zombies": "ruins-07",
     "settlement/bandits": "peritune-score-wacky-witnes",
     "settlement/beasts": "settlement-09",
-    "settlement/catfolk-bazaar": "settlement-07",
+    "settlement/catfolk-bazaar": "score-youfulca-life-magic-shop",
     "settlement/celestials": "settlement-04",
     "settlement/constructs": "peritune-score-silent-shadows",
     "settlement/cultists": "settlement-10",
@@ -10150,7 +9839,7 @@
     "settlement/devils": "settlement-04",
     "settlement/dragon-throne": "settlement-05",
     "settlement/dragons": "settlement-04",
-    "settlement/eastern-empire": "settlement-10",
+    "settlement/eastern-empire": "score-youfulca-town-far-east-kingdom",
     "settlement/eldritch": "settlement-05",
     "settlement/elven-woods": "settlement-09",
     "settlement/ensorcelled-thralls": "settlement-01",
@@ -10190,8 +9879,8 @@
     "stronghold/eldritch": "stronghold-01",
     "stronghold/elven-woods": "stronghold-04",
     "stronghold/ensorcelled-thralls": "stronghold-02",
-    "stronghold/gargoyles": "stronghold-08",
-    "stronghold/ghosts": "stronghold-10",
+    "stronghold/gargoyles": "score-youfulca-stage-the-ancient-cry",
+    "stronghold/ghosts": "score-youfulca-dungeon-ghost-dance",
     "stronghold/golems": "stronghold-08",
     "stronghold/greenskins": "stronghold-03",
     "stronghold/inquisitors": "stronghold-06",
@@ -10213,7 +9902,7 @@
     "stronghold/wolfkin-tribes": "stronghold-09",
     "stronghold/zombies": "stronghold-01",
     "sanctum/bandits": "sanctum-05",
-    "sanctum/beasts": "sanctum-10",
+    "sanctum/beasts": "score-youfulca-dungeon-the-sacred-place",
     "sanctum/catfolk-bazaar": "sanctum-08",
     "sanctum/celestials": "sanctum-06",
     "sanctum/constructs": "peritune-score-pray",
@@ -10228,11 +9917,11 @@
     "sanctum/ensorcelled-thralls": "sanctum-02",
     "sanctum/gargoyles": "sanctum-04",
     "sanctum/ghosts": "sanctum-03",
-    "sanctum/golems": "sanctum-07",
+    "sanctum/golems": "score-youfulca-dungeon-seald-door",
     "sanctum/greenskins": "sanctum-09",
     "sanctum/inquisitors": "peritune-score-pray-organ",
     "sanctum/insects": "sanctum-01",
-    "sanctum/mermen": "sanctum-04",
+    "sanctum/mermen": "score-youfulca-dungeon-undersea-palace",
     "sanctum/northern-jarldom": "sanctum-05",
     "sanctum/orc-horde": "sanctum-05",
     "sanctum/plants": "sanctum-03",
@@ -10260,7 +9949,7 @@
     "otherworld/dragons": "otherworld-06",
     "otherworld/eastern-empire": "otherworld-09",
     "otherworld/eldritch": "peritune-score-nightmare",
-    "otherworld/elven-woods": "otherworld-03",
+    "otherworld/elven-woods": "score-youfulca-staqge-illusion-field",
     "otherworld/ensorcelled-thralls": "otherworld-09",
     "otherworld/gargoyles": "otherworld-08",
     "otherworld/ghosts": "otherworld-04",

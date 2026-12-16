@@ -1100,12 +1100,12 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1243](D-1243-the-bio-is-editable-on-the-merc-card.md) | The bio is editable on the merc card | accepted | designer | 2026-12-05 |
 | [D-1244](D-1244-thralls-lose-obedience-a-captive-s-conversion-is-its-own-training-pit-lesson.md) | "Thralls lose Obedience; a captive's conversion is its own Training Pit lesson; Obedience stays for captive selling, capping no skill" | accepted | designer | 2026-12-05 |
 | [D-1245](D-1245-the-live-sprite-sheet-is-drawn-opaque-on-a-magenta-template-.md) | The live sprite sheet is drawn opaque on a magenta template with a black outline and no effects, and cut.py keys it; the splash stays transparent | accepted | designer | 2026-12-05 |
-| [D-1246](D-1246-double-the-seasonal-base-rotation-and-location-quest-scores.md) | Double the seasonal base rotation and location quest scores | accepted, amended by D-1252 | designer | 2026-12-06 |
+| [D-1246](D-1246-double-the-seasonal-base-rotation-and-location-quest-scores.md) | Double the seasonal base rotation and location quest scores | accepted, amended by D-1252, D-1274 | designer | 2026-12-06 |
 | [D-1247](D-1247-game-media-lives-in-its-own-repo-airaider-assets-cloned-once.md) | Game media lives in its own repo airaider-assets, cloned once at ~/airaider/assets and linked into every folder | accepted | designer | 2026-12-06 |
 | [D-1249](D-1249-nature-is-a-con-skill.md) | Nature is a CON skill | accepted | designer | 2026-12-09 |
 | [D-1250](D-1250-combat-mercs-share-six-looks-per-race-gender-and-fighting-st.md) | Combat mercs share six looks per race gender and fighting style with older art kept for later redraw | accepted | designer | 2026-12-10 |
 | [D-1251](D-1251-every-generated-art-asset-gets-one-combined-vision-call-for-.md) | Every generated art asset gets one combined vision call for metadata and quality | accepted | designer | 2026-12-10 |
-| [D-1252](D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) | Expand the soundtrack with every fitting PeriTune recording and replace Mr Lonogan | accepted | designer | 2026-12-10 |
+| [D-1252](D-1252-expand-the-soundtrack-with-every-fitting-peritune-recording-.md) | Expand the soundtrack with every fitting PeriTune recording and replace Mr Lonogan | accepted, amended by D-1274 | designer | 2026-12-10 |
 | [D-1253](D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) | Five shared thrall looks per race gender and skill mapped across thirty dispositions | accepted | designer | 2026-12-11 |
 | [D-1254](D-1254-unit-splashes-mix-work-action-combat-action-and-quieter-pose.md) | Unit splashes mix work action combat action and quieter poses while preserving existing art | accepted, amended by D-1255, D-1273 | designer | 2026-12-11 |
 | [D-1255](D-1255-most-shared-splash-concepts-include-varied-vignettes-while-e.md) | Most shared splash concepts include varied vignettes while existing images stay unchanged | accepted, amended by D-1256, D-1273 | designer | 2026-12-11 |
@@ -1127,4 +1127,5 @@ New record: `node tools/rec.mjs decision "Title"`. The table below is generated 
 | [D-1271](D-1271-v6-screens-are-designed-for-the-endgame-company-up-to-50-mer.md) | v6 screens are designed for the endgame company: up to 50 mercs and thralls combined | accepted | designer | 2026-12-15 |
 | [D-1272](D-1272-recover-held-offline-unit-art-after-the-thrall-first-pass.md) | Recover held offline unit art after the thrall first pass | accepted, amended by D-1273 | designer | 2026-12-16 |
 | [D-1273](D-1273-fill-new-merc-and-thrall-splashes-with-full-painted-scenes.md) | Fill new merc and thrall splashes with full painted scenes | accepted | designer | 2026-12-16 |
+| [D-1274](D-1274-prioritize-soundtrack-fit-over-a-fixed-seasonal-minimum.md) | Prioritize soundtrack fit over a fixed seasonal minimum | accepted | designer | 2026-12-16 |
 <!-- index:end -->

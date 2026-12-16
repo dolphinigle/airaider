@@ -138,7 +138,7 @@ def validate_catalog(catalog):
     for t in catalog["hold"]:
         season, = t["seasons"]
         counts[season] += 1
-    if min(counts.values()) < 100:
+    if not all(counts.values()):
         raise ValueError(f"Seasonal coverage: {counts}")
     roster = json.loads((ROOT / "docs/design/location-coverage.json").read_text())
     terrains = {t["slug"] for t in roster["locationTypes"]}

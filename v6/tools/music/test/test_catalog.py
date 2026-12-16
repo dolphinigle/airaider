@@ -58,6 +58,32 @@ class SharedRecordings(unittest.TestCase):
                     prepare.validate_catalog(modified)
 
 
+class SeasonalCoverage(unittest.TestCase):
+    def seasonal_subset(self, count):
+        library = prepare.load_catalog()
+        library["hold"] = [track for season in prepare.SEASONS
+                           for track in [t for t in library["hold"] if t["seasons"] == [season]][:count]]
+        return library
+
+    def test_eighty_eight_recordings_per_season_are_accepted(self):
+        library = self.seasonal_subset(88)
+        self.assertEqual(len(library["hold"]), 352)
+        prepare.validate_catalog(library)
+
+    def test_nonempty_seasons_have_no_replacement_count_floor(self):
+        library = self.seasonal_subset(1)
+        self.assertEqual(len(library["hold"]), 4)
+        prepare.validate_catalog(library)
+
+    def test_an_empty_season_is_rejected(self):
+        for season in prepare.SEASONS:
+            with self.subTest(season=season):
+                library = self.seasonal_subset(1)
+                library["hold"] = [t for t in library["hold"] if t["seasons"] != [season]]
+                with self.assertRaisesRegex(ValueError, "Seasonal coverage"):
+                    prepare.validate_catalog(library)
+
+
 class GameOnlyLicenses(unittest.TestCase):
     def setUp(self):
         self.library = prepare.load_catalog()
