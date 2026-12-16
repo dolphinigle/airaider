@@ -12,6 +12,10 @@ for f in sorted(glob.glob(H + '/texts-*.txt')):
         w = len(l.split()); id_ = f"TI-{REG[reg]}-{tier:02d}{'abc'[n[reg, tier] - 1]}"
         if not 18 <= w <= 45: bad.append((id_, w))
         if re.search(r'\d|—|–', t + l) or '{' in (t + l).replace('{tier}', ''): bad.append((id_, 'chars'))
+        # the gift's kind by tier (README; test/must-events.test.ts): a relic or potion tier names it (D-1103 point 1611)
+        if tier in (4, 6, 7, 9, 11, 12, 14, 16, 17, 19, 20) and 'relic' not in l: bad.append((id_, 'no relic'))
+        if tier == 2 and not re.search('potion|brew', l): bad.append((id_, 'no potion'))
+        if re.search('silver and|treasure', l) and 'relic' not in l: bad.append((id_, 'wrong gift'))
         out.append({'id': id_, 'region': reg, 'tier': tier, 't': t, 'l': l})
 dup = [t for t, c in collections.Counter(e['t'] for e in out).items() if c > 1]
 miss = [(r, t) for r in REG for t in range(2, 21) if n[r, t] < 2]

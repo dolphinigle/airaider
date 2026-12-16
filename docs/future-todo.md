@@ -922,3 +922,7 @@ The designer, verbatim: "add a todo after i put some $ into groke: experiment wi
 ## FT-104 — The late game's Prestige tiers (21-30) and their events
 
 The designer (2026-12-16, D-1103 points 1603, 1604), verbatim: "tiers 21-30 are for the (not yet designed) late game" / "for 21-30 just igve them numbered names, e.g., Legends Tier 1, Legends Tier 2, etc." / "Have like 2-3 random options per region per prestige tier up to and including prestige 20. 21 - 30 just leave out for now and as future todo." Owed with the late game: the Core Balancing Table's rows 22-30, the Prestige each tier starts at (`P.prestige.lockedTiers` become `standings`), the foes' level table past Lv 25, and the tiers' events (21-30, 2-3 a region). Tier 21 is reachable today and has no event of its own.
+
+## FT-105 — v6: every Prestige tier has its own image
+
+The designer (2026-12-16), verbatim: "add todo for v6 -> prestie tigers should have images. but v6" (Prestige tiers; not in v5). Owed in v6: one picture a tier, Unknown to Legendary and the Legends tiers, shown where the tier is (the tier-up, the Prestige screen, the ladder). The names say how famous the company is (D-1103 point 1608), so the pictures should show that fame grow.

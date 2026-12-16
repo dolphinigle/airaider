@@ -345,7 +345,7 @@ function Act({ c, send, kind, testid, why, tipLines, children }: { c?: Choice; s
 // ------------------------------------------------------------ the squad panel
 
 /** The commands the board draws itself (posters, the squad panel); every other listed choice stays in Rest. */
-const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'confirmPlan', 'skipQuest', 'packItem', ...FETCH_HANDLED]; // D-1103 point 1139: and the fetch quests' presses
+const HANDLED = ['selectQuest', 'squad', 'fillSquad', 'clearSquad', 'confirmPlan', 'skipQuest', 'packItem', ...FETCH_HANDLED]; // D-1103 point 1139: and the fetch quests' presses
 
 /** A battle item's icon: the good it is made of (a two-good item shows both). */
 const ItemIcon = ({ id }: { id: string }) => <span className="qb-iic" aria-hidden="true">{(BATTLE_ITEM[id]?.goods ?? []).map(g => <GoodIcon key={g} good={g} />)}</span>;
@@ -485,7 +485,7 @@ function OptOdds({ s, q, sq, items }: { s: GameState; q: Quest; sq: string[]; it
 
 /** The squad panel under the picked poster: the slots front to back, the win Ring, the gold, the warnings, then the three verbs. */
 function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; cs: Choice[]; send: Send; onSend?: () => void; buy?: BuyNow }) {
-  const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill');
+  const plan = s.quest.plan, ok = byId(cs, 'ok'), fill = byId(cs, 'fill'), clear = byId(cs, 'clear');
   const est0 = useEstimate(s, q, plan.squad, packOf(s, q), !plan.squad.length), est = plan.squad.length ? est0 : null;
   const pv = ok?.preview as { goldMult?: number; gold?: number; away?: ReturnType<typeof awayCost> } | undefined;
   const away = pv?.away ?? (plan.squad.length ? awayCost(s, plan.squad) : null);
@@ -525,6 +525,7 @@ function SquadPanel({ s, q, cs, send, onSend, buy }: { s: GameState; q: Quest; c
         </span>
         <span className="qb-verbs">
           {fill && <Act c={fill} send={send} kind="small" testid="squad-fill">Auto-pick</Act>}
+          {clear && <Act c={clear} send={send} kind="small" testid="squad-clear">Clear</Act>}
           {/* D-1117, D-1146: Send plays the send-off on the briefing stage while the squad walks out on the map behind, then sends the listed choice */}
           <Act c={ok} send={c => (onSend ? onSend() : send(c))} kind="go big" testid="squad-send" why={`Pick ${q.size - plan.squad.length} more`}>Send the squad</Act>
         </span>
@@ -604,7 +605,7 @@ export function Board({ s, cs, send, act, toast }: ScreenProps) {
   const mapC = byId(cs, 'map');
   const t = s.quest.target, targetOn = targetingOpen(s) && t.kinds.length > 0, wv = worldView(s), locked = lockedPlaces(s);
   // what the screen shows itself (the tray holds the unit card); the rest of the list stays reachable in Rest
-  const shown = new Set(['weekplan', 'skip', 'ok', 'fill', 'map']);
+  const shown = new Set(['weekplan', 'skip', 'ok', 'fill', 'clear', 'map']);
   for (const c of cs) if (c.cmd.t === 'open' && c.cmd.screen === 'merc') shown.add(c.id); // level-up stays in Rest (the tray's photos carry no buttons)
 
   // D-1146: the map behind the cards. Each card's number is its place on the board, the same on its pin.

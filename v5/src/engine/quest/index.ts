@@ -107,6 +107,7 @@ export function questChoices(s: GameState): Choice[] {
       out.push({ id: 'ok', label: `Send ${plan.squad.map(id => findUnit(s, id)?.name).join(', ')} on ${sel.title}, then go to the base${notes.length ? ` (${notes.join('; ')})` : ''}`, cmd: { t: 'confirmPlan' }, preview: { goldMult: mult, gold: Math.round(questGold(sel) * mult), away } });
     }
     if (sel && plan.squad.length < sel.size && goers(s).length >= sel.size) out.push({ id: 'fill', label: 'Fill the squad', group: 'squad', cmd: { t: 'fillSquad' } });
+    if (sel && plan.squad.length) out.push({ id: 'clear', label: 'Clear the squad', group: 'squad', cmd: { t: 'clearSquad' } }); // D-1103 point 1609
     q.board.forEach((x, i) => {
       if (x.id !== plan.quest && goers(s).length >= x.size) out.push({ id: `q${i + 1}`, label: `Pick ${x.difficulty}: ${x.title} (Lv ${x.level}, squad ${x.size}, reward ${rewardText(x)})`, group: 'quest', cmd: { t: 'selectQuest', quest: x.id }, preview: { budget: x.budget, gold: questGold(x), nodes: x.nodes.length } });
     });
@@ -188,6 +189,7 @@ export function applyQuestCommand(s: GameState, cmd: QuestCommand, ev: GameEvent
       while (plan.squad.length < size && free.length) { const m = free.shift()!; if (workFits(s, m)) plan.squad.push(m.id); } // item slots start empty; point 1031: within the manpower limit
       return;
     }
+    case 'clearSquad': plan.squad = []; trimPack(s); return; // point 1609: their battle items go back, as with Remove
     case 'packItem': applyPack(s, cmd.unit, cmd.item, ev); return;
     case 'confirmPlan': { // D-1117: the send-off (point 182): the front merc's shout and SENT, in words for the text UI
       s.screen = { name: 'base' };

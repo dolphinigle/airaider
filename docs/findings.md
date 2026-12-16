@@ -279,6 +279,7 @@ Rules:
 - **Grok Imagine 2.0 at medium 1k draws a near-magenta the game's key cuts as cleanly as GPT's art and keeps the splash and sheet layout; v1 draws hot pink and breaks the layout; xAI gives no transparency to this account and refused hot unit art by moderation in play** (E-0528)
 - **A portable SHA-256 manifest recovered the original splash and sheet byte for byte from a simulated archive.** Count single-link storage separately when estimating the space a local eviction could reclaim. (E-0529)
 - **A full painted splash can arrive with near-opaque alpha across the whole picture.** Both first Lore scenes had median alpha 252. Checking complete row and column coverage before setting the exported panel to 255 preserved every RGB value and four separate portrait cutouts. Keep the original PNG and reject real holes or fades. (E-0538)
+- **A stock unit look is replaced in one go by rewriting its spec row.** Rewrite the row in E-0354's specs, run the game's own regenerate (splash, then sheet) on it, copy the files over the stock set: about $0.07 and five minutes, no re-roll (E-0540)
 
 ## Doesn't work
 

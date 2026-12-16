@@ -2,7 +2,7 @@
 import { choices, step } from '../src/engine';
 import type { Choice, Command, GameState } from '../src/engine/types';
 
-const BOARD_CMDS = new Set<Command['t']>(['selectQuest', 'squad', 'fillSquad', 'skipQuest', 'confirmPlan', 'packItem']);
+const BOARD_CMDS = new Set<Command['t']>(['selectQuest', 'squad', 'fillSquad', 'clearSquad', 'skipQuest', 'confirmPlan', 'packItem']);
 /** The board opened from the base screen (anywhere else: as it is). */
 export const toBoard = (s: GameState): GameState => (s.phase === 'plan' && s.screen.name === 'base' ? step(s, { t: 'open', screen: 'board' }).state : s);
 /** The state to play `cmd` on: the board opened first for a board command. */

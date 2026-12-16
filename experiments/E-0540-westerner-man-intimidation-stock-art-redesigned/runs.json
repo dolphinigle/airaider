@@ -1,0 +1,17 @@
+{
+ "splash": "/home/irvan/airaider/4/experiments/E-0540-westerner-man-intimidation-stock-art-redesigned/raw/runs/wmi-mxq07ukn",
+ "sheet": "/home/irvan/airaider/4/experiments/E-0540-westerner-man-intimidation-stock-art-redesigned/raw/runs/wmi-mxq08cng",
+ "art": {
+  "base": "img/gen/wmi-mxq08cng/u",
+  "drawnCm": 184,
+  "week": 0,
+  "checks": {
+   "ok": false,
+   "flags": [
+    "Some frames touch their edge: idle",
+    "Some faces touch an edge: neutral, happy, serious, shocked"
+   ]
+  },
+  "costUsd": 0.03609
+ }
+}

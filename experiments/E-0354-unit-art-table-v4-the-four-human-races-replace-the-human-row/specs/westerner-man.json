@@ -3135,78 +3135,77 @@
   "_sheet": {
    "skill": "Intimidation",
    "class": "Work",
-   "body": "hunk",
-   "archetype_family": "strict disciplinarian",
-   "twist": "cashiered drill sergeant who still wears his torn regimental coat and drills anyone who stands still long enough",
-   "clothing_family": "military",
-   "clothing_subtype": "ragged",
+   "body": "athletic",
+   "archetype_family": "charming rogue",
+   "twist": "a debt collector so polite that people pay before he asks twice",
+   "clothing_family": "courtly",
+   "clothing_subtype": "loosened",
    "furry": "none",
    "work": "intimidation",
    "heritage": "european",
    "skin": "fair",
-   "look": "a European face: a shaved head, a heavy black stubble jaw, fair skin, calm grey eyes, a broken high-bridged nose, deep-set eyes",
-   "body_note": "fair-skinned tattooed chest and abs",
+   "look": "a European face: swept-back chestnut hair with one loose lock, half-lidded green eyes, sharp cheekbones, a clean jaw, fair skin",
+   "body_note": "fair-skinned bare chest and abs",
    "dress": "western",
    "bulge": "none"
   },
-  "name": "European cashiered drill sergeant",
+  "name": "European silk-voiced debt collector",
   "race": "westerner",
   "gender": "man",
   "skill": "Intimidation",
   "furry": false,
-  "body": "a big hunk build: broad shoulders, a broad chest, cut abs, strong arms and long legs, fair skin on his tattooed chest and abs",
-  "face": "a European face: a broken high-bridged nose, deep-set grey eyes, a shaved head, a heavy black stubble jaw, fair skin, a hard weathered mature face",
-  "details": "a torn-off rank stripe stitched back on crooked, a regimental tattoo over his heart",
-  "clothes": "a black regimental coat with the sleeves torn off and the buttons ripped away, hanging open over his tattooed chest and abs, tarnished brass epaulettes, a blood-red sash, tight black leather pants, iron-studded black boots",
-  "gear": "a sergeant's rattan cane and a heavy iron chain",
+  "body": "a tall athletic build: broad shoulders, a defined chest, cut abs, a narrow waist, strong forearms and long legs, fair skin",
+  "face": "a European face: a straight nose, sharp cheekbones, half-lidded green eyes under dark brows, swept-back chestnut hair with one loose lock over the forehead, a clean strong jaw, fair skin, a handsome mature face",
+  "details": "gold signet rings on both hands, a thin gold chain at his collarbone",
+  "clothes": "a black silk shirt open to the waist over his bare chest and abs, its sleeves rolled to the elbows, a fitted burgundy brocade waistcoat hanging open, close-fitting charcoal trousers with a gold-buckled belt, tall polished black boots",
+  "gear": "a black walking stick with a heavy silver wolf-head knob",
   "colors": [
    [
-    "regiment black",
+    "burgundy",
+    "#7a1f2e"
+   ],
+   [
+    "jet black",
     "#16141a"
    ],
    [
-    "bruise plum",
-    "#5a2a4a"
-   ],
-   [
-    "tarnished brass",
-    "#9a7a3a"
+    "warm gold",
+    "#c9a24a"
    ]
   ],
-  "persona": "Strict drill sergeant",
-  "personality": "loud, rigid, relentless; drills the company even in his sleep",
-  "expression": "a red-faced bellowing scowl",
+  "persona": "Charming debt collector",
+  "personality": "calm, amused, courteous; never raises his voice and never needs to",
+  "expression": "a slow, knowing half-smile with cold eyes",
   "height_cm": 184,
   "faces": {
-   "neutral": "a hard, flat glare",
-   "happy": "a grudging, gruff half-smile",
-   "serious": "a red-faced bellow, the jaw jutting",
-   "shocked": "indignant: the face flushed purple, the eyes bulging, a vein throbbing at the temple"
+   "neutral": "a cool, half-lidded look with a faint smile",
+   "happy": "a warm, crooked grin",
+   "serious": "the smile gone, a cold level stare",
+   "shocked": "both brows up, the lips parted, caught off guard"
   },
   "poses": {
-   "splash": "standing at rigid attention on spread boots, the rattan cane tucked under one arm, the iron chain coiled in the other fist, bellowing an order at the viewer, red in the face",
-   "idle": "feet apart at parade rest, the rattan cane tucked under his left arm, the iron chain hanging coiled from his right fist, a hard glare to the right",
-   "windup": "feet set wide, the iron chain drawn back beside his head in his right fist, the rattan cane tucked under his left arm",
-   "attack": "a long lashing chain strike to the right on a forward step, the iron chain cracking out straight at full reach, the rattan cane under his other arm",
-   "hurt": "rocked back on his heels, the iron chain up before his face, a furious bellow, the coat torn further at the chest and shoulders, one trouser leg ripped, the cane under his arm",
-   "victory": "standing at attention with his heels together, tapping the rattan cane twice against his boot, the iron chain coiled at his hip, a curt dismissing nod",
-   "serious": "leaning forward on spread boots, the rattan cane pointed out to the right at arm's length, the iron chain coiled in his other fist, jaw jutting, a glare that could peel paint",
-   "leisure": "sitting on his heels, the iron chain coiled before his knees, the cane under his arm, spit-shining one boot toe with a rag, a fierce frown of focus",
+   "splash": "leaning back against the edge of a heavy desk in a dark panelled counting room, ankles crossed, the walking stick held across his thighs in both hands, his head tilted, looking straight at the viewer with a slow knowing half-smile",
+   "idle": "standing relaxed with his weight on one leg, the walking stick planted before him under his right hand, the other hand on his hip, a faint smile to the right",
+   "windup": "one foot forward, the walking stick swung back over his right shoulder in both hands, the silver knob high behind his head, eyes cold",
+   "attack": "a hard level swing to the right on a long forward step, the walking stick at full reach, the silver knob leading",
+   "hurt": "bent at the waist and stepping back, one arm across his ribs, the walking stick braced on the ground, teeth set, the shirt and waistcoat torn open off one shoulder",
+   "victory": "standing tall, the walking stick resting on his shoulder, the other hand sweeping the loose lock back, a satisfied grin",
+   "serious": "leaning forward with both hands stacked on the knob of the planted walking stick, chin low, a cold level stare to the right",
+   "leisure": "standing easy with the walking stick tucked under one arm, flipping a gold coin off his thumb, watching it with a lazy smile",
    "rest": {
-    "pose": "standing at attention with his heels together, the iron chain coiled at his hip and the rattan cane under his arm, asleep on his feet",
-    "a": "the eyes shut, chin up, a soft snore",
-    "b": "jolting awake, one hand snapping up in a salute to nobody"
+    "pose": "sitting on the ground with one knee up, the walking stick laid across his lap, one arm on the raised knee",
+    "a": "the eyes closed, the chin on his chest",
+    "b": "one eye open, a small smile"
    },
    "work": {
     "trade": "Intimidation",
-    "pose": "standing with his feet apart, the iron chain coiled at his hip, beating a marching cadence on his open palm with the rattan cane, bellowing",
-    "a": "the rattan cane raised at chest height, the mouth wide on a count",
-    "b": "the rattan cane smacked into his palm, a bellowed count"
+    "pose": "standing close and leaning in, tapping the silver knob of the walking stick into his open palm, smiling without warmth",
+    "a": "the knob lifted at chest height, the palm open",
+    "b": "the knob resting in the closed palm, the head tilted"
    }
   },
   "_kit": [
-   "chain",
-   "cane"
+   "walking stick"
   ]
  },
  "lore": {

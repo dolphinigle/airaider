@@ -238,6 +238,7 @@ export type QuestCommand =
   | { t: 'squad'; unit: string; op: 'add' | 'remove' | 'up' }   // squad picker, in order
   | { t: 'packItem'; unit: string; item: string | null }        // D-0993: a squad merc's battle item (null: the empty slot)
   | { t: 'fillSquad' }
+  | { t: 'clearSquad' }                                        // D-1103 point 1609: the whole squad back to its Jobs
   | { t: 'confirmPlan' }                                        // board → base grid with this quest and squad
   | { t: 'skipQuest' }                                          // D-0305: no quest; board → base grid
   | { t: 'go' } | { t: 'goAll' }                                // run: the next node / every node (ui-ai.md Open details)

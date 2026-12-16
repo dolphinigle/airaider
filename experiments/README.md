@@ -418,4 +418,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0537](E-0537-preserve-kislolf-rustlope-current-hideworker-art/) | Preserve Kislolf Rustlope current hideworker art | playtest | done | Preserved Kislolf’s exact wolfkin hideworker set as another Survival/Menacing option with its concept available for inspiration. | 2026-12-16 |
 | [E-0538](E-0538-switch-new-unit-splashes-to-edge-to-edge-painted-scenes/) | Switch new unit splashes to edge to edge painted scenes | lab | done | Six of eight saved sources delivered full-color opaque scenes and transparent portraits. The first complete set passed the game installer checks. | 2026-12-16 |
 | [E-0539](E-0539-prestige-tier-events-texts-and-pictures-by-region-and-tier/) | prestige tier events: texts and pictures by region and tier | lab | running |  | 2026-12-16 |
+| [E-0540](E-0540-westerner-man-intimidation-stock-art-redesigned/) | westerner man Intimidation stock art redesigned | lab | done | A charming debt collector replaces the bellowing drill sergeant, drawn in one go by the game's own tool ($0.07); waiting on the designer's eye. | 2026-12-16 |
 <!-- index:end -->
