@@ -18319,6 +18319,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/southerner-man/unorthodox-spirit-4"
   },
+  "southerner-man/unorthodox-spirit-5": {
+    "base": "img/units/shared/southerner-man/unorthodox-spirit-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 165.24879123569374,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unorthodox-spirit-5"
+  },
   "southerner-man/weapon-and-shield-4": {
     "base": "img/units/shared/southerner-man/weapon-and-shield-4",
     "canvas": "v3",
@@ -18405,6 +18413,14 @@
     "drawnCm": 161.39948976935491,
     "portraitReview": "pending",
     "source": "E-0536:merc/southerner-woman/beast-form-4"
+  },
+  "southerner-woman/blood-magic-4": {
+    "base": "img/units/shared/southerner-woman/blood-magic-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 165.9994662396584,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/blood-magic-4"
   },
   "southerner-woman/blood-magic-6": {
     "base": "img/units/shared/southerner-woman/blood-magic-6",
@@ -18503,6 +18519,14 @@
     "drawnCm": 167.0,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/dark-magic-5"
+  },
+  "southerner-woman/dark-magic-6": {
+    "base": "img/units/shared/southerner-woman/dark-magic-6",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 155.27159802474165,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/dark-magic-6"
   },
   "southerner-woman/doctor-1": {
     "base": "img/units/southerner-woman/doctor",
@@ -19005,6 +19029,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/polearm-3"
   },
+  "southerner-woman/polearm-4": {
+    "base": "img/units/shared/southerner-woman/polearm-4",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 143.25127334465193,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/polearm-4"
+  },
   "southerner-woman/polearm-5": {
     "base": "img/units/shared/southerner-woman/polearm-5",
     "canvas": "v3",
@@ -19072,6 +19104,14 @@
     "drawnCm": 159.9370739381227,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/single-weapon-3"
+  },
+  "southerner-woman/single-weapon-4": {
+    "base": "img/units/shared/southerner-woman/single-weapon-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 167.17496893708346,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/single-weapon-4"
   },
   "southerner-woman/single-weapon-5": {
     "base": "img/units/shared/southerner-woman/single-weapon-5",
@@ -19571,6 +19611,22 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/two-handed-heavy-3"
   },
+  "southerner-woman/two-handed-heavy-4": {
+    "base": "img/units/shared/southerner-woman/two-handed-heavy-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 139.67981089502524,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/two-handed-heavy-4"
+  },
+  "southerner-woman/two-handed-heavy-5": {
+    "base": "img/units/shared/southerner-woman/two-handed-heavy-5",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 156.23344984641457,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/two-handed-heavy-5"
+  },
   "southerner-woman/two-handed-heavy-6": {
     "base": "img/units/shared/southerner-woman/two-handed-heavy-6",
     "canvas": "v3",
@@ -19586,6 +19642,14 @@
     "drawnCm": 160.51364365971108,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/unarmed-2"
+  },
+  "southerner-woman/unarmed-4": {
+    "base": "img/units/shared/southerner-woman/unarmed-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 165.5867530597552,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/unarmed-4"
   },
   "southerner-woman/unarmed-5": {
     "base": "img/units/shared/southerner-woman/unarmed-5",
@@ -19659,6 +19723,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/unorthodox-ranged-5"
   },
+  "southerner-woman/unorthodox-ranged-6": {
+    "base": "img/units/shared/southerner-woman/unorthodox-ranged-6",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 149.03895569945524,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/unorthodox-ranged-6"
+  },
   "southerner-woman/unorthodox-spirit-2": {
     "base": "img/units/shared/southerner-woman/unorthodox-spirit-2",
     "canvas": "v3",
@@ -19712,6 +19784,22 @@
     "drawnCm": 182.47101065395256,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/animal-companion-2"
+  },
+  "westerner-man/animal-companion-4": {
+    "base": "img/units/shared/westerner-man/animal-companion-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 181.82884626664318,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/animal-companion-4"
+  },
+  "westerner-man/animal-companion-5": {
+    "base": "img/units/shared/westerner-man/animal-companion-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 155.87114651887774,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/animal-companion-5"
   },
   "westerner-man/animal-companion-6": {
     "base": "img/units/shared/westerner-man/animal-companion-6",
@@ -19767,6 +19855,14 @@
     "drawnCm": 167.0226165051202,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/blood-magic-2"
+  },
+  "westerner-man/blood-magic-4": {
+    "base": "img/units/shared/westerner-man/blood-magic-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 179.99640007199855,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/blood-magic-4"
   },
   "westerner-man/blood-magic-5": {
     "base": "img/units/shared/westerner-man/blood-magic-5",
