@@ -3839,6 +3839,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-lore-3"
   },
+  "dragonkin-man/thrall-lore-4": {
+    "base": "img/units/shared/dragonkin-man/thrall-lore-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-lore-4"
+  },
   "dragonkin-man/thrall-lore-5": {
     "base": "img/units/shared/dragonkin-man/thrall-lore-5",
     "canvas": "v3",
@@ -3847,6 +3855,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-lore-5"
   },
+  "dragonkin-man/thrall-magic-5": {
+    "base": "img/units/shared/dragonkin-man/thrall-magic-5",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 195.99977076050206,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-magic-5"
+  },
   "dragonkin-man/thrall-melee-2": {
     "base": "img/units/shared/dragonkin-man/thrall-melee-2",
     "canvas": "v3",
@@ -3854,6 +3870,22 @@
     "drawnCm": 190.99826889786496,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-melee-2"
+  },
+  "dragonkin-man/thrall-melee-3": {
+    "base": "img/units/shared/dragonkin-man/thrall-melee-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 175.10700983934626,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-melee-3"
+  },
+  "dragonkin-man/thrall-mining-3": {
+    "base": "img/units/shared/dragonkin-man/thrall-mining-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 172.82711713218487,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-mining-3"
   },
   "dragonkin-man/thrall-mining-5": {
     "base": "img/units/shared/dragonkin-man/thrall-mining-5",
@@ -3870,6 +3902,22 @@
     "drawnCm": 170.47184170471843,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-nature-4"
+  },
+  "dragonkin-man/thrall-negotiation-3": {
+    "base": "img/units/shared/dragonkin-man/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 176.84443216358108,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-negotiation-3"
+  },
+  "dragonkin-man/thrall-negotiation-4": {
+    "base": "img/units/shared/dragonkin-man/thrall-negotiation-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 171.8296224588577,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-negotiation-4"
   },
   "dragonkin-man/thrall-ranged-2": {
     "base": "img/units/shared/dragonkin-man/thrall-ranged-2",
@@ -3910,6 +3958,22 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-roguery-5"
   },
+  "dragonkin-man/thrall-smithing-2": {
+    "base": "img/units/shared/dragonkin-man/thrall-smithing-2",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 177.74617845716318,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-smithing-2"
+  },
+  "dragonkin-man/thrall-smithing-4": {
+    "base": "img/units/shared/dragonkin-man/thrall-smithing-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 193.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-smithing-4"
+  },
   "dragonkin-man/thrall-spirit-2": {
     "base": "img/units/shared/dragonkin-man/thrall-spirit-2",
     "canvas": "v3",
@@ -3941,6 +4005,22 @@
     "drawnCm": 178.68842694621478,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-man/thrall-survival-2"
+  },
+  "dragonkin-man/thrall-survival-3": {
+    "base": "img/units/shared/dragonkin-man/thrall-survival-3",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 167.29046160825678,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-survival-3"
+  },
+  "dragonkin-man/thrall-tailoring-2": {
+    "base": "img/units/shared/dragonkin-man/thrall-tailoring-2",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 171.939477303989,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-man/thrall-tailoring-2"
   },
   "dragonkin-man/thrall-tailoring-3": {
     "base": "img/units/shared/dragonkin-man/thrall-tailoring-3",
@@ -5081,6 +5161,14 @@
     "drawnCm": 172.0,
     "source": "E-0450:dragonkin-woman/tailoring-4"
   },
+  "dragonkin-woman/thrall-alchemy-5": {
+    "base": "img/units/shared/dragonkin-woman/thrall-alchemy-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 148.3679525222552,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-woman/thrall-alchemy-5"
+  },
   "dragonkin-woman/thrall-animal-handling-3": {
     "base": "img/units/shared/dragonkin-woman/thrall-animal-handling-3",
     "canvas": "v3",
@@ -5112,6 +5200,14 @@
     "drawnCm": 160.9415078207514,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-athletics-2"
+  },
+  "dragonkin-woman/thrall-athletics-3": {
+    "base": "img/units/shared/dragonkin-woman/thrall-athletics-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 155.89274579089584,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-woman/thrall-athletics-3"
   },
   "dragonkin-woman/thrall-athletics-4": {
     "base": "img/units/shared/dragonkin-woman/thrall-athletics-4",
