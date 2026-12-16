@@ -2854,6 +2854,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/dark-magic-2"
   },
+  "dragonkin-man/dark-magic-4": {
+    "base": "img/units/shared/dragonkin-man/dark-magic-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 163.07692307692307,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/dark-magic-4"
+  },
   "dragonkin-man/dark-magic-6": {
     "base": "img/units/shared/dragonkin-man/dark-magic-6",
     "canvas": "v3",
@@ -2900,6 +2908,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/dual-wield-3"
   },
+  "dragonkin-man/dual-wield-5": {
+    "base": "img/units/shared/dragonkin-man/dual-wield-5",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 196.99874396773984,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/dual-wield-5"
+  },
   "dragonkin-man/dual-wield-6": {
     "base": "img/units/shared/dragonkin-man/dual-wield-6",
     "canvas": "v3",
@@ -2931,6 +2947,14 @@
     "drawnCm": 181.3647698934482,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/elemental-magic-6"
+  },
+  "dragonkin-man/fae-4": {
+    "base": "img/units/shared/dragonkin-man/fae-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 173.49063150589868,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/fae-4"
   },
   "dragonkin-man/fae-5": {
     "base": "img/units/shared/dragonkin-man/fae-5",
@@ -2988,6 +3012,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/firearm-3"
   },
+  "dragonkin-man/firearm-4": {
+    "base": "img/units/shared/dragonkin-man/firearm-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 191.99801808497463,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/firearm-4"
+  },
   "dragonkin-man/firearm-5": {
     "base": "img/units/shared/dragonkin-man/firearm-5",
     "canvas": "v3",
@@ -3019,6 +3051,30 @@
     "drawnCm": 184.99609586161327,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/frost-magic-5"
+  },
+  "dragonkin-man/frost-magic-6": {
+    "base": "img/units/shared/dragonkin-man/frost-magic-6",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 188.0626464422247,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/frost-magic-6"
+  },
+  "dragonkin-man/holy-4": {
+    "base": "img/units/shared/dragonkin-man/holy-4",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 199.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/holy-4"
+  },
+  "dragonkin-man/holy-6": {
+    "base": "img/units/shared/dragonkin-man/holy-6",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 186.7466117044532,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/holy-6"
   },
   "dragonkin-man/intimidation-1": {
     "base": "img/units/dragonkin-man/intimidation",
@@ -3231,6 +3287,14 @@
     "cm": 184,
     "source": "E-0354:dragonkin-man/negotiation"
   },
+  "dragonkin-man/polearm-3": {
+    "base": "img/units/shared/dragonkin-man/polearm-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 165.09303738059742,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/polearm-3"
+  },
   "dragonkin-man/polearm-5": {
     "base": "img/units/shared/dragonkin-man/polearm-5",
     "canvas": "v3",
@@ -3274,6 +3338,22 @@
     "canvas": "stock",
     "cm": 190,
     "source": "E-0354:dragonkin-man/roguery"
+  },
+  "dragonkin-man/single-weapon-4": {
+    "base": "img/units/shared/dragonkin-man/single-weapon-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/single-weapon-4"
+  },
+  "dragonkin-man/single-weapon-5": {
+    "base": "img/units/shared/dragonkin-man/single-weapon-5",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 176.36684303350972,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/single-weapon-5"
   },
   "dragonkin-man/single-weapon-6": {
     "base": "img/units/shared/dragonkin-man/single-weapon-6",
@@ -3685,6 +3765,22 @@
     "drawnCm": 175.21765317855775,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unarmed-3"
+  },
+  "dragonkin-man/unarmed-5": {
+    "base": "img/units/shared/dragonkin-man/unarmed-5",
+    "canvas": "v3",
+    "cm": 198,
+    "drawnCm": 180.2924014947879,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/unarmed-5"
+  },
+  "dragonkin-man/unarmed-6": {
+    "base": "img/units/shared/dragonkin-man/unarmed-6",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 196.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/unarmed-6"
   },
   "dragonkin-man/unorthodox-magic-2": {
     "base": "img/units/shared/dragonkin-man/unorthodox-magic-2",
