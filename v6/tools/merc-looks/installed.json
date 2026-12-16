@@ -14795,6 +14795,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/spirit-nature-2"
   },
+  "orc-man/spirit-nature-4": {
+    "base": "img/units/shared/orc-man/spirit-nature-4",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 161.65728655250868,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/spirit-nature-4"
+  },
   "orc-man/spirit-nature-6": {
     "base": "img/units/shared/orc-man/spirit-nature-6",
     "canvas": "v3",
@@ -15325,6 +15333,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/unarmed-3"
   },
+  "orc-man/unarmed-4": {
+    "base": "img/units/shared/orc-man/unarmed-4",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 181.34558423502386,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/unarmed-4"
+  },
   "orc-man/unarmed-6": {
     "base": "img/units/shared/orc-man/unarmed-6",
     "canvas": "v3",
@@ -15372,6 +15388,14 @@
     "drawnCm": 170.20162346163914,
     "portraitReview": "pending",
     "source": "E-0536:merc/orc-man/unorthodox-melee-5"
+  },
+  "orc-man/unorthodox-melee-6": {
+    "base": "img/units/shared/orc-man/unorthodox-melee-6",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 196.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/unorthodox-melee-6"
   },
   "orc-man/unorthodox-ranged-4": {
     "base": "img/units/shared/orc-man/unorthodox-ranged-4",
@@ -15522,6 +15546,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/beast-form-3"
   },
+  "orc-woman/beast-form-4": {
+    "base": "img/units/shared/orc-woman/beast-form-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/beast-form-4"
+  },
   "orc-woman/beast-form-5": {
     "base": "img/units/shared/orc-woman/beast-form-5",
     "canvas": "v3",
@@ -15643,6 +15675,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/dark-magic-3"
   },
+  "orc-woman/dark-magic-4": {
+    "base": "img/units/shared/orc-woman/dark-magic-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 175.79841781423968,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/dark-magic-4"
+  },
   "orc-woman/dark-magic-5": {
     "base": "img/units/shared/orc-woman/dark-magic-5",
     "canvas": "v3",
@@ -15681,6 +15721,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/draconic-6"
   },
+  "orc-woman/dual-wield-4": {
+    "base": "img/units/shared/orc-woman/dual-wield-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 150.2157950787512,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/dual-wield-4"
+  },
   "orc-woman/dual-wield-5": {
     "base": "img/units/shared/orc-woman/dual-wield-5",
     "canvas": "v3",
@@ -15705,6 +15753,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/elemental-magic-3"
   },
+  "orc-woman/elemental-magic-5": {
+    "base": "img/units/shared/orc-woman/elemental-magic-5",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 157.8722037889329,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/elemental-magic-5"
+  },
   "orc-woman/elemental-magic-6": {
     "base": "img/units/shared/orc-woman/elemental-magic-6",
     "canvas": "v3",
@@ -15712,6 +15768,14 @@
     "drawnCm": 178.99478425794217,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/elemental-magic-6"
+  },
+  "orc-woman/fae-5": {
+    "base": "img/units/shared/orc-woman/fae-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 183.9958340565874,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/fae-5"
   },
   "orc-woman/faith-4": {
     "base": "img/units/shared/orc-woman/faith-4",
@@ -15745,6 +15809,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/fire-magic-2"
   },
+  "orc-woman/fire-magic-4": {
+    "base": "img/units/shared/orc-woman/fire-magic-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 161.24624214266194,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/fire-magic-4"
+  },
   "orc-woman/fire-magic-5": {
     "base": "img/units/shared/orc-woman/fire-magic-5",
     "canvas": "v3",
@@ -15768,6 +15840,22 @@
     "drawnCm": 169.878430747996,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/firearm-5"
+  },
+  "orc-woman/firearm-6": {
+    "base": "img/units/shared/orc-woman/firearm-6",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 178.2866256550467,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/firearm-6"
+  },
+  "orc-woman/frost-magic-4": {
+    "base": "img/units/shared/orc-woman/frost-magic-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 172.8110599078341,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/frost-magic-4"
   },
   "orc-woman/frost-magic-6": {
     "base": "img/units/shared/orc-woman/frost-magic-6",
@@ -16018,6 +16106,14 @@
     "drawnCm": 170.79889807162536,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/polearm-2"
+  },
+  "orc-woman/polearm-4": {
+    "base": "img/units/shared/orc-woman/polearm-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 152.3100355390083,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/polearm-4"
   },
   "orc-woman/polearm-5": {
     "base": "img/units/shared/orc-woman/polearm-5",
