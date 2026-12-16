@@ -14028,6 +14028,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/orc-man/animal-companion-5"
   },
+  "orc-man/animal-companion-6": {
+    "base": "img/units/shared/orc-man/animal-companion-6",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 193.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/animal-companion-6"
+  },
   "orc-man/animal-handling-1": {
     "base": "img/units/orc-man/animal-handling",
     "canvas": "stock",
@@ -14325,6 +14333,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/faith-6"
   },
+  "orc-man/fire-magic-4": {
+    "base": "img/units/shared/orc-man/fire-magic-4",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 198.3119467508406,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/fire-magic-4"
+  },
   "orc-man/fire-magic-5": {
     "base": "img/units/shared/orc-man/fire-magic-5",
     "canvas": "v3",
@@ -14357,6 +14373,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/firearm-5"
   },
+  "orc-man/frost-magic-4": {
+    "base": "img/units/shared/orc-man/frost-magic-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 187.42601604629755,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/frost-magic-4"
+  },
   "orc-man/frost-magic-5": {
     "base": "img/units/shared/orc-man/frost-magic-5",
     "canvas": "v3",
@@ -14388,6 +14412,14 @@
     "drawnCm": 161.66010228675563,
     "portraitReview": "pending",
     "source": "E-0536:merc/orc-man/holy-4"
+  },
+  "orc-man/holy-5": {
+    "base": "img/units/shared/orc-man/holy-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 182.5986673500769,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/holy-5"
   },
   "orc-man/holy-6": {
     "base": "img/units/shared/orc-man/holy-6",
@@ -14608,6 +14640,14 @@
     "drawnCm": 170.6387577498436,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/polearm-2"
+  },
+  "orc-man/polearm-4": {
+    "base": "img/units/shared/orc-man/polearm-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 190.4145077720207,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/polearm-4"
   },
   "orc-man/polearm-6": {
     "base": "img/units/shared/orc-man/polearm-6",
@@ -15189,6 +15229,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-tailoring-5"
   },
+  "orc-man/throwing-4": {
+    "base": "img/units/shared/orc-man/throwing-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 177.28435247616835,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/throwing-4"
+  },
   "orc-man/throwing-5": {
     "base": "img/units/shared/orc-man/throwing-5",
     "canvas": "v3",
@@ -15212,6 +15260,14 @@
     "drawnCm": 188.55945654244175,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/two-handed-graceful-4"
+  },
+  "orc-man/two-handed-graceful-5": {
+    "base": "img/units/shared/orc-man/two-handed-graceful-5",
+    "canvas": "v3",
+    "cm": 195,
+    "drawnCm": 189.85712446904364,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/two-handed-graceful-5"
   },
   "orc-man/two-handed-graceful-6": {
     "base": "img/units/shared/orc-man/two-handed-graceful-6",
@@ -15300,6 +15356,30 @@
     "drawnCm": 180.36433595863645,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/unorthodox-magic-6"
+  },
+  "orc-man/unorthodox-melee-4": {
+    "base": "img/units/shared/orc-man/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 158.31292191887212,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/unorthodox-melee-4"
+  },
+  "orc-man/unorthodox-melee-5": {
+    "base": "img/units/shared/orc-man/unorthodox-melee-5",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 170.20162346163914,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/unorthodox-melee-5"
+  },
+  "orc-man/unorthodox-ranged-4": {
+    "base": "img/units/shared/orc-man/unorthodox-ranged-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 182.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/unorthodox-ranged-4"
   },
   "orc-man/unorthodox-ranged-5": {
     "base": "img/units/shared/orc-man/unorthodox-ranged-5",
@@ -15458,6 +15538,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/beast-form-6"
   },
+  "orc-woman/blood-magic-4": {
+    "base": "img/units/shared/orc-woman/blood-magic-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 174.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/blood-magic-4"
+  },
   "orc-woman/blood-magic-5": {
     "base": "img/units/shared/orc-woman/blood-magic-5",
     "canvas": "v3",
@@ -15554,6 +15642,14 @@
     "drawnCm": 166.9536181979444,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/dark-magic-3"
+  },
+  "orc-woman/dark-magic-5": {
+    "base": "img/units/shared/orc-woman/dark-magic-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 178.18181818181822,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/dark-magic-5"
   },
   "orc-woman/doctor-1": {
     "base": "img/units/orc-woman/doctor",
