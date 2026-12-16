@@ -930,3 +930,7 @@ The designer (2026-12-16), verbatim: "add todo for v6 -> prestie tigers should h
 ## FT-106 — v6: the weather at the base too, seen and heard
 
 The designer (2026-12-16), verbatim: "add todo for v6: weather in base too (background/sound)". Owed in v6: the week's weather shows on the base's background (rain, snow, fog, a storm's light) and is heard there, as it is on the quests.
+
+## FT-107 — Before v6: random skill names for the offline version
+
+The designer (2026-12-16), verbatim: "add todo for before v6 to generate random skill names for the offline version". To do before v6 starts. What exists: with the AI off a move's name is two dealt parts, a front word from the merc's personality or the move's mod and an action word for its skill, style and move (E-0479, `v5/src/engine/names/moves.ts`, "Furious Rank Breaker"); `data/pools/move-names.json` (87 keys, 8,492 whole names by move and personality) is written and unwired. Owed: check that every skill, style and move has enough names that a whole offline game does not repeat them, read them for quality, and fill the gaps.
