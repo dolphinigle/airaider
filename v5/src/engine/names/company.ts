@@ -16,10 +16,10 @@ const IDEAS = [
 export const companyIdea = (n: number): string => IDEAS[hash(`company:${n}`) % IDEAS.length]!;
 /** A typed name made safe to show and to put in a prompt: one line, no markup or quotes, cut to the limit; '' when nothing is left. */
 export const cleanCompany = (x: string): string => x.replace(/[{}<>[\]*_#|`"\\]/g, '').replace(/\s+/g, ' ').trim().slice(0, COMPANY_NAME_MAX).trim();
-/** The company's name (a save from before names: its seed's idea). */
-export const companyName = (s: Pick<GameState, 'companyName' | 'seed'>): string => s.companyName ?? companyIdea(s.seed);
+/** The company's name. */
+export const companyName = (s: Pick<GameState, 'companyName'>): string => s.companyName;
 /** The name for an AI call, as a spread: left out when it holds a digit (a reply with a digit is refused, text/ai.ts line). */
-export const companyForAi = (s: Pick<GameState, 'companyName' | 'seed'>): { company?: string } => { const n = companyName(s); return /\d/.test(n) ? {} : { company: n }; };
+export const companyForAi = (s: Pick<GameState, 'companyName'>): { company?: string } => { const n = companyName(s); return /\d/.test(n) ? {} : { company: n }; };
 
 export function nameCompany(s: GameState, name: string, ev: GameEvent[]): void {
   const n = cleanCompany(name);

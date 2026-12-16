@@ -138,7 +138,7 @@ function EpithetLine({ m, send }: { m: Merc; send: Send }) {
 }
 
 /** D-0344 and ui-language.md 4 (AI lines): the Bio, then the Persona, as one italic muted line cut to one line; the tip holds the
- * whole Bio and Persona. Nothing when the unit has none (older saves). D-0598: the merc's own words are the card's speech bubble. */
+ * whole Bio and Persona. Nothing when the unit has none. D-0598: the merc's own words are the card's speech bubble. */
 function Bio({ m, send }: { m: Merc; send?: Send }) {
   const line = [m.backstory, m.persona && !/[.!?]$/.test(m.persona) ? `${m.persona}.` : m.persona].filter(Boolean).join(' '); // D-0619: the Persona is a phrase, a full stop joins it
   if (!line) return null;

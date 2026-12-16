@@ -9,12 +9,10 @@ import type { ChatReq, ReportReq } from '../src/engine/types';
 const rename = (s: GameState, name: string) => step(s, { t: 'nameCompany', name });
 
 describe('company name', () => {
-  it('takes the picked name, else the seed\'s idea; an older save reads the idea', () => {
+  it('takes the picked name, else the seed\'s idea', () => {
     expect(companyName(newGame({ seed: 3, company: '  The  Grey Owls ' }))).toBe('The Grey Owls');
     const s = newGame({ seed: 3, company: ' ' });
     expect(s.companyName).toBe(companyIdea(3));
-    delete s.companyName;
-    expect(companyName(s)).toBe(companyIdea(3));
   });
   it('the name changes nothing else in a new game', () => {
     const { companyName: _a, ...a } = newGame({ seed: 3, company: 'The Grey Owls' }), { companyName: _b, ...b } = newGame({ seed: 3 });

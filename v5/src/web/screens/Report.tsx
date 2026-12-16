@@ -370,7 +370,7 @@ const TALK_TONE: Partial<Record<string, 'good' | 'bad'>> = { leveled: 'good', sk
  * fact is drawn from its data (TopicFact's kind, units, good, short label and parts), not written out: the unit's face, a short bold
  * label and chips (a skill's or good's picture, `from → to`). Many facts of one kind (skill-ups, Morale swings, no Job, out of stock)
  * stand as one tray of small tiles. A merc comments on its own fact as a bubble under that fact's row (its face the mood's); the rest
- * of the comments stand under the facts. A fact without data (an old save's report) is its sentence, as before.
+ * of the comments stand under the facts.
  */
 const TRAY: Partial<Record<FactKind, { icon: string; label: string }>> = {
   skill: { icon: '📈', label: '' }, swing: { icon: '🙂', label: 'Morale' }, idle: { icon: '💤', label: 'no Job' }, out: { icon: '⚠', label: 'Ran out' },
@@ -427,15 +427,6 @@ function WeekStory({ s, speed }: { s: GameState; speed: number }) {
  *  label and the chips, the longer line small, then its unit's comment. */
 function FactRow({ s, f, say }: { s: GameState; f: TopicFact; say?: ReportTalk }) {
   const card = useUnitCard(), m = f.unit ? unitById(s, f.unit) : undefined;
-  if (!f.kind) { // an old save's report: the sentence
-    return (
-      <li className={`wr-fact2${factTone(f)}`} data-testid="topic-fact" data-unit={f.unit}>
-        <span className="wr-fic" aria-hidden="true">{f.skill ? <SkillIcon skill={f.skill} /> : f.icon}</span>
-        {m && <span className="wr-fface" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} /></span>}
-        <span className="wr-ftext">{f.text}</span>
-      </li>
-    );
-  }
   const many = (f.units ?? []).map(id => unitById(s, id)).filter((x): x is Merc => !!x);
   const pic = m ? (say ? <Face m={m} name={m.name} big mood={(say.face as Mood | undefined) ?? TALK_MOOD[say.about ?? ''] ?? 'neutral'} /> : <PortraitCard m={m} size="xs" level={false} />)
     : f.good ? <span className="wr-fgood"><GoodIcon good={f.good} /></span>
@@ -662,11 +653,11 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
   // 🪙 the week's own change (the report's gold as the week resolved, as the CLI's result line), its parts in the tip
   const run = r.quest && s.quest.run?.quest.id === r.quest.quest ? s.quest.run : null;
   const questGold = run ? run.paid ?? run.banked.gold : 0;
-  const goldD = r.gold ? r.gold.after - r.gold.before : null;
-  const treat = r.treatment ?? 0; // D-0662: treatment fees paid
+  const goldD = r.gold.after - r.gold.before;
+  const treat = r.treatment; // D-0662: treatment fees paid
   const infl = r.decay?.gold ?? 0; // D-0790: the week's inflation
   const rest = goldD == null ? 0 : goldD - questGold + r.wages + treat + infl;
-  const goldTip = ['Gold this week', r.gold && `🪙 ${r.gold.before} → ${r.gold.after}`, run && `quest +${num(questGold)}`, `wages −${num(r.wages)}`, treat > 0 && `treatment −${num(treat)}`,
+  const goldTip = ['Gold this week', `🪙 ${r.gold.before} → ${r.gold.after}`, run && `quest +${num(questGold)}`, `wages −${num(r.wages)}`, treat > 0 && `treatment −${num(treat)}`,
     infl > 0 && `inflation −${num(infl)}`, Math.abs(rest) >= 0.5 && `loans and the rest ${rest > 0 ? '+' : '−'}${num(Math.abs(rest))}`];
 
   // ◆ Prestige held with its change and the gauge (in use hatched, free bright, the next rung as the tick)
@@ -684,10 +675,10 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
   const terrorNow = mean(thrallRows.map(x => x.after)), terrorD = terrorNow - mean(thrallRows.map(x => x.before));
 
   // goods: one chip per good with its overall change this week (the engine's stock before and after: the quest's goods, made,
-  // used; an old save's report has made − used), the losses first
+  // used), the losses first
   const brought = run?.banked.goods ?? {};
-  const goods = [...new Set([...Object.keys(r.net ?? {}), ...Object.keys(r.made), ...Object.keys(r.used)])]
-    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, quest: brought[g] ?? 0, decayed: r.decay?.goods[g] ?? 0, net: r.net ? r.net[g] ?? 0 : (r.made[g] ?? 0) - (r.used[g] ?? 0) }))
+  const goods = [...new Set([...Object.keys(r.net), ...Object.keys(r.made), ...Object.keys(r.used)])]
+    .map(g => ({ g, made: r.made[g] ?? 0, used: r.used[g] ?? 0, quest: brought[g] ?? 0, decayed: r.decay?.goods[g] ?? 0, net: r.net[g] ?? 0 }))
     .filter(x => Math.abs(x.net) >= EPS && (x.made > EPS || x.used > EPS || x.quest > EPS)).sort((a, b) => a.net - b.net); // D-0790: decay alone is the line below
   const decayed = decayText(r.decay), decayGoods = Object.entries(r.decay?.goods ?? {}).filter(([, n]) => n >= EPS).sort((a, b) => b[1] - a[1]);
 
@@ -704,7 +695,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
   const notes = lines.filter(l => newsIcon(l) == null);
 
   // D-1184: the pages, each with its count (the sections, the scenes, the units that gained XP); the week's page is red when a section is
-  const secs = weekSections(s), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp ?? {}).filter(x => x.got > 0 || x.leveled).length;
+  const secs = weekSections(s), scenes = weekScenes(s).length, xpUnits = Object.values(r.xp).filter(x => x.got > 0 || x.leveled).length;
   const pages: { key: Page; icon: string; label: string; count: number; warn?: boolean }[] = [
     { key: 'week', icon: '📜', label: 'The week', count: secs.length, warn: secs.some(x => x.warn) },
     ...(scenes || byBuilding.size ? [{ key: 'base' as Page, icon: '🏠', label: 'At the base', count: scenes || byBuilding.size }] : []),
@@ -717,7 +708,7 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
     <section className="screen wr">
       <ScreenHead title={`Week ${r.week}`} cs={cs} send={send}
         right={<span className="wr-headr">
-          {r.events?.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}
+          {r.events.map(e => <Chip key={e} size="sm" icon="📣" text={e} tip={['This week\'s event', e]} />)}
           {notes.length > 0 && <button type="button" className="btn small wr-notesbtn" data-testid="report-notes" aria-expanded={notesOpen} onClick={() => setNotesOpen(true)} {...tip(['This week\'s notes', `${notes.length} lines`])}>📜 {notes.length}</button>}
         </span>} />
       <div className="wr-top">
@@ -734,8 +725,8 @@ export function Report({ s, cs, send, aiWait, prepping, onClose, prefs }: Screen
           </div>
         )}
         <div className="wr-tiles" data-testid="result-tiles">
-          <Tile testid="tile-gold" icon="🪙" tone="gold" n={r.gold ? <Tally from={r.gold.before} to={r.gold.after} /> : num(s.gold)} delta={goldD ?? undefined} tipLines={goldTip}>
-            {r.gold && <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}</span>}
+          <Tile testid="tile-gold" icon="🪙" tone="gold" n={<Tally from={r.gold.before} to={r.gold.after} />} delta={goldD} tipLines={goldTip}>
+            <span className="wr-tsub mono" data-testid="gold-was">was {num(r.gold.before)}</span>
           </Tile>
           <Tile testid="tile-prestige" icon={P_ICON} tone="prestige" n={num(held)} delta={presD} tipLines={presTip}>
             {pb.open && <Gauge size="md" tone="prestige" value={held} max={pmax} target={{ at: pb.next.at, icon: pb.next.prize ? '🎁' : undefined }}

@@ -112,10 +112,6 @@ export const srcRung = (k: number): number => plan().src[k] ?? k;
 /** Where the table's rung j's reward is paid. */
 export const paidAt = (j: number): number => { const k = plan().src.indexOf(j); return k < 0 ? j : k; };
 
-/** The tiers whose events count as done on a save from before them, at `paid` rungs: every tier it has (the designer: "just ignore all the
- *  previous events triggered by prestige tiers, only queue new ones"). */
-export const tiersDoneAt = (paid: number): number => standingAt(paid).index + 1;
-
 /** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {
   const r: Rung = { ...rungBase(srcRung(k)), index: k, at: rungAt(k) }, from = plan().extras.get(k);
@@ -181,12 +177,8 @@ const withRungSkill = (s: GameState, k: number, it: Item): Item => (it.kind === 
 
 /** A loop guard past the whole table (was 200, under the table's 280 rungs: the last manpower rungs never paid; D-1101's audit). */
 const RUNG_GUARD = (): number => P.prestige.ladder.rungs.length + 1000;
-/** Rungs already paid (a save from before the ladder counts those at or under its held level as paid, silently). */
-export function rungsPaid(s: GameState): number {
-  const p = s.base.prestige;
-  if (p.rungs == null) { let k = 0; while (rungAt(k) <= p.held && k < RUNG_GUARD()) k++; return k; }
-  return p.rungs;
-}
+/** Rungs already paid. */
+export const rungsPaid = (s: GameState): number => s.base.prestige.rungs;
 
 /** D-1076 (designer: "if prestige fell under the threshold for manpower, then manpower should decrease accordingly. otherwise player
  *  can just "rush high" then return down. the prizes can stay though."): the rungs whose manpower counts now: paid and still reached
@@ -230,13 +222,12 @@ export function boxRung(i: number): BoxRung | null {
   if (!b) return null;
   return { index: i, at: b.at ?? Math.round((rungAt(b.after) + rungAt(b.after + 1)) / 2), star: b.star, worth: b.worth, text: `a ${starNum(b.star)} lootbox (worth ${b.worth} gold)` }; // D-1101: `at` the paper's held at its level's reach
 }
-export const boxesPaid = (s: GameState): number => s.base.prestige.boxes ?? 0;
+export const boxesPaid = (s: GameState): number => s.base.prestige.boxes;
 /** Every box rung, paid or not (the Ladder view). */
 export const boxRungs = (): BoxRung[] => P.prestige.ladder.boxes.map((_, i) => boxRung(i)!);
 /** Pay every box rung held now reaches: its box opened on the spot (D-1099 point 8), its contents to the base, its rest in gold. */
-function claimBoxes(s: GameState, ev: GameEvent[], lines: string[], old: boolean): void {
+function claimBoxes(s: GameState, ev: GameEvent[], lines: string[]): void {
   const p = s.base.prestige;
-  if (old && p.boxes == null) p.boxes = boxRungs().filter(b => b.at <= p.held).length; // an older save: the box rungs its held passed, silently (as rungsPaid)
   for (let b = boxRung(boxesPaid(s)); b && b.at <= p.held; b = boxRung(boxesPaid(s))) {
     p.boxes = b.index + 1;
     const box = openBox(s, b.star, b.worth, { level: prizeLevel(rungsPaid(s)), from: 'prestige' });
@@ -318,14 +309,13 @@ export function payRung(s: GameState, k: number, ev: GameEvent[]): { reward: str
 
 /** Step 3b, after the recount: pay every rung held now reaches (a big jump pays each rung it crosses, in order). */
 export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
-  const p = s.base.prestige, lines: string[] = [], old = p.rungs == null;
+  const p = s.base.prestige, lines: string[] = [];
   let k = rungsPaid(s);
-  (s.events ??= { active: [], past: [] }).tiersDone ??= tiersDoneAt(k);
   while (rungAt(k) <= p.held && k < RUNG_GUARD()) {
     const r = rungFor(s, k);
-    (p.paidLog ??= [])[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
+    p.paidLog[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
     // D-1103 point 1604: the rung a new tier starts on keeps its reward for the tier's event (events/tiers.ts), queued for the weeks ahead
-    const later = standingAt(k + 1).index + 1 > s.events.tiersDone!;
+    const later = standingAt(k + 1).index + 1 > s.events.tiersDone;
     const { where, paid } = later ? { where: ' (it comes with the new tier\'s event)', paid: { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s), later: true as const, detail: 'it comes with the new tier\'s event' } } : payRung(s, k, ev);
     const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k, s) * 100) / 100}.`; // D-0815
     lines.push(text);
@@ -333,6 +323,6 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     k++;
   }
   p.rungs = k;
-  claimBoxes(s, ev, lines, old);
+  claimBoxes(s, ev, lines);
   return lines;
 }

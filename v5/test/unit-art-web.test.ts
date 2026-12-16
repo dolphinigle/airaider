@@ -61,8 +61,6 @@ describe('D-1211: the shown height', () => {
     const m = merc(), own = { ...m, artSet: ART };
     expect(shownCm(m)).toBe(m.heightCm);
     expect(sheetCm(own)).toBe(190);
-    const old = { ...m }; delete old.heightCm;
-    expect(shownCm(old)).toBe(sheetCm(old)); // an old save without a height looks as before
   });
   it('a height edit changes the shown height and the stage sheet at once (same pictures, new cm)', () => {
     let s = newGame({ seed: 4 });

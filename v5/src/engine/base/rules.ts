@@ -36,7 +36,7 @@ export const prestigeShare = (s: GameState): number => {
   const use = prestigeInUse(s), held = s.base.prestige.held;
   return s.base.prestige.grace?.on || held >= use - 1e-9 ? 1 : use > 1e-9 ? Math.max(0, held) / use : 1;
 };
-export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (shielded(e) ? 0 : e.cost), 0); // point 1289: a Prestige building's entries hold none (an older save's too); point 1291: no Disable, every entry counts
+export const prestigeInUse = (s: GameState): number => s.base.prestige.entries.reduce((a, e) => a + (shielded(e) ? 0 : e.cost), 0); // point 1289: a Prestige building's entries hold none; point 1291: no Disable, every entry counts
 export const prestigeFree = (s: GameState): number => s.base.prestige.held - prestigeInUse(s);
 /** D-1101 point 7 (the designer: "lack of prestige should not prevent options taht cost 0 presiget such as laborer place"): free Prestige
  *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */

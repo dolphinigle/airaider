@@ -82,17 +82,6 @@ describe('D-0367: the Prestige ladder', () => {
     expect(rungsPaid(s)).toBe(5);
   });
 
-  it('an older save without the count pays nothing for the rungs its held already passed, silently', () => {
-    const s = newGame({ seed: 3 });
-    s.base.prestige.held = rung(5).at + 1;
-    delete s.base.prestige.rungs; delete s.base.prestige.boxes; // neither count (D-1099 point 4: the box rungs' too)
-    let k = 0; while (rung(k).at <= s.base.prestige.held) k++; // the rungs its held passed (two rungs may share a level, E-0380's table)
-    expect(rungsPaid(s)).toBe(k);
-    expect(pay(s)).toEqual([]);
-    s.base.prestige.held = rung(k).at; // the next rung up (and a box rung below it, if one sits between: D-1099 point 4)
-    expect(pay(s).filter(x => x.includes(`Prestige ${rung(k).at} reached`))).toHaveLength(1); // D-1103 point 1278: rung 6 is a lootbox itself now, so the rung's own line is counted
-  });
-
   /* E-0376 (D-1045): pins the old opening's auto-player timing */ it.skip('a staffed Library alone never pays the first rung in week 1 (E-0260: its starting Scribe holds 31 to 32 against 33); the auto-player earns it with its own buys within 10 weeks', () => {
     let s = newGame({ seed: 1 });
     const lines: string[] = [];

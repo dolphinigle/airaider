@@ -224,7 +224,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
   });
 
   it('the sections: each comment sits in its note\'s topic under that topic\'s facts, in screen order; a section with facts and no comment still shows, one with neither is left out', () => {
-    const fact = (text: string): TopicFact => ({ icon: '•', text });
+    const fact = (text: string): TopicFact => ({ icon: '•', text, kind: 'level' });
     const r = { week: 1, bubbles: [],
       notes: [
         { unit: 'a', kind: 'leveled', why: 'levelled up', rank: 90, line: 'L', topic: 'level' },

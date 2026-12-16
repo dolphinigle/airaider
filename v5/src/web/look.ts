@@ -263,18 +263,18 @@ export const unitById = (s: GameState, id: string): Merc | undefined => [...s.ro
 
 /** Every tiled building's pictures (its goods, plus 'empty' and, a building that halts its food in winter, 'winter'). */
 const TILE_ART: Record<string, string[]> = {
-  Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'smokeleaf', 'empty', 'winter'],
-  Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'eggs', 'empty', 'winter'],
+  Farm: ['vegetables', 'flax', 'grain', 'fruit', 'flowers', 'smokeleaf', 'mandrake', 'empty', 'winter'], // the T4 goods' tiles (mandrake to fine armaments): E-0541
+  Pasture: ['milk', 'meat', 'wool', 'honey', 'fertilizer', 'beasts', 'eggs', 'bones', 'silk', 'empty', 'winter'],
   "Hunter's Lodge": ['herbs', 'hides', 'fish', 'mushrooms', 'beasts', 'empty', 'winter'],
-  'Work Yard': ['wood', 'water', 'sand', 'clay', 'bricks', 'empty'],
+  'Work Yard': ['wood', 'water', 'sand', 'clay', 'bricks', 'hardwood', 'empty'],
   Mine: ['coal', 'stone', 'ore', 'gems', 'salt', 'empty'],
   Workshop: ['woodenware', 'rope', 'planks', 'games', 'parchment', 'practice weapons', 'clay', 'salt', 'furniture', 'cushions', 'luxury furniture', 'empty'],
   Tailor: ['linen', 'leather', 'basic clothes', 'boots', 'bandages', 'cloak', 'buckles', 'fine clothes', 'fine boots', 'gloves', 'rags', 'hats', 'rugs', 'winterwear', 'velvet', 'empty'],
-  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'armour', 'machinery', 'empty'],
-  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'lye', 'lotions', 'empty'],
-  Apothecary: ['bandages', 'salve', 'potion', 'poison', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'lotions', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM); poison its own (E-0379)
+  Smithy: ['iron', 'steel', 'iron tools', 'steel tools', 'glassware', 'cages', 'jewelry', 'armaments', 'fine armaments', 'armour', 'machinery', 'empty'],
+  'Alchemy Lab': ['oil', 'soap', 'salve', 'moonshine', 'potion', 'dye', 'ink', 'medicines', 'liqueur', 'fragrance', 'lye', 'lotions', 'acid', 'growth serum', 'empty'],
+  Apothecary: ['bandages', 'salve', 'potion', 'medicines', 'tea', 'pipeweed', 'sweet resin', 'opium', 'lotions', 'empty'], // D-1070: its pictures are the ones drawn where these goods were made (TILE_FROM)
   Kitchen: ['gruel', 'juice', 'bread', 'cheese', 'meal', 'tea', 'beer', 'wine', 'feast', 'sweets', 'roast', 'soup', 'sugar', 'jerky', 'preserved food', 'empty'],
-  Shrine: ['charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],
+  Shrine: ['honey', 'charms', 'spirit essence', 'candles', 'incense', 'holy water', 'empty'],
   'Mage Tower': ['mana', 'runestones', 'magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence', 'empty'], // D-0574; D-1103 point 583: strong fertilizer removed; point 1133: the Laboratory renamed; mana and runestones drawn in E-0466
 };
 /** A tile's top view of the plot (or station), spaces as hyphens; null for a picture not drawn (the GUI draws the good's icon on its ground). */
@@ -282,7 +282,7 @@ const TILE_ART: Record<string, string[]> = {
 /** D-1136: the new workshops (Brewery, Scriptorium, Atelier) are drawn with the pictures of the goods they took over, until their own art. */
 const TILE_FROM: Record<string, Record<string, string>> = {
   Apothecary: { bandages: 'Tailor', salve: 'Alchemy Lab', potion: 'Alchemy Lab', medicines: 'Alchemy Lab', tea: 'Kitchen', lotions: 'Alchemy Lab', empty: 'Alchemy Lab' }, // lotions: point 977's move kept its picture
-  "Hunter's Lodge": { beasts: 'Pasture' }, // D-1103 point 1128: poison is the Apothecary's own // E-0415: a good that moved keeps the picture drawn where it was made
+  "Hunter's Lodge": { beasts: 'Pasture' }, Shrine: { honey: 'Pasture' }, // E-0415: a good that moved keeps the picture drawn where it was made
   Brewery: { juice: 'Kitchen', beer: 'Kitchen', wine: 'Kitchen', moonshine: 'Alchemy Lab', liqueur: 'Alchemy Lab', empty: 'Kitchen' },
   Scriptorium: { parchment: 'Workshop', ink: 'Alchemy Lab', empty: 'Workshop' },
   Atelier: { games: 'Workshop', pottery: 'Workshop', rugs: 'Tailor', jewelry: 'Smithy', empty: 'Workshop' }, // D-1103 point 1134: pottery from the Workshop
@@ -305,10 +305,11 @@ export const factionOfGood = (good: string) => FAVOUR_OF.get(good);
 /** E-0441 (the designer, 2026-12-04: "for tiles that have multiple recipes, pls make each recipe image different"): every recipe key of a good
  *  with several recipes in its building (tiles.ts tileKey, "milk/grain") has its own picture, `<building>-<good>--<inputs>.jpg`. */
 const RECIPE_ART: Record<string, string[]> = {
-  Pasture: ['milk/vegetables', 'milk/grain', 'meat/vegetables', 'meat/grain', 'wool/vegetables', 'wool/grain'],
+  Pasture: ['milk/vegetables', 'milk/grain', 'meat/vegetables', 'meat/grain', 'wool/vegetables', 'wool/grain', 'bones/vegetables', 'bones/grain'],
   Tailor: ['basic clothes/linen', 'basic clothes/wool', 'hats/grain', 'hats/wool', 'cloak/wool+oil', 'cloak/velvet'],
   Smithy: ['iron/ore+wood', 'iron/ore+coal'],
-  'Alchemy Lab': ['oil/fish', 'oil/flax', 'dye/flowers+lye', 'dye/mushrooms+lye'], // D-1103 point 1128: poison moved to the Apothecary (its good picture)
+  'Alchemy Lab': ['oil/fish', 'oil/flax', 'dye/flowers+lye', 'dye/mushrooms+lye', 'acid/flowers+moonshine', 'acid/mushrooms+moonshine'],
+  Atelier: ['figurines/stone+dye', 'figurines/bones+dye'],
   Kitchen: ['gruel/grain+water', 'gruel/vegetables+water', 'soup/fish+water', 'soup/mushrooms+water', 'meal/vegetables+eggs+fish', 'meal/vegetables+mushrooms+fish',
     'meal/vegetables+eggs+mushrooms', 'meal/eggs+fish+mushrooms', 'preserved food/fish+salt+pottery', 'preserved food/vegetables+salt+pottery',
     'feast/meal+soup+jerky', 'feast/meal+soup+preserved food'],

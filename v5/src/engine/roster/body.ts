@@ -185,7 +185,6 @@ export function applyEdit(m: Merc, field: EditField, value: string, ev: GameEven
       const xs = sayLines(v);
       if (xs.length > SAY_LINES || xs.some(x => x.length > SAY_MAX)) return err(ev, `Speech samples: at most ${SAY_LINES}, each at most ${SAY_MAX} letters.`);
       if (xs.length) m.speechExamples = xs; else delete m.speechExamples;
-      delete m.speechExample;
       return info(ev, xs.length ? `${m.name}'s speech samples saved.` : `${m.name}'s speech samples cleared.`);
     }
     case 'speech': case 'persona': case 'greeting': {

@@ -4,7 +4,7 @@
 // (name, week, gold, mercs, when saved), so the list reads without parsing whole games.
 
 import type { GameState } from '../engine/types';
-import { fixSave } from '../engine/save'; // D-1103 point 1583: a loaded save's renamed ids
+import { SAVE_VERSION } from '../engine/types/core';
 
 export const SLOTS = 5;
 const KEY = 'airaider.v5.slot.';
@@ -16,10 +16,10 @@ export interface KV { getItem(k: string): string | null; setItem(k: string, v: s
 
 export interface SlotMeta { n: number; name: string; week: number; gold: number; mercs: number; seed: number; savedAt: number }
 
-/** A v5 save with the hold (D-1200: an older save starts a new game; D-0449: no migration). */
+/** A save of this build's version (no migration: another version's is not loaded). */
 export const isSave = (g: unknown): g is GameState => {
   const s = g as GameState | null;
-  return !!s && s.v === 5 && !!s.roster && !!s.base?.hold?.chest;
+  return !!s && s.v === SAVE_VERSION;
 };
 
 export const slotName = (n: number, name: string): string => name.trim().slice(0, 40) || `Slot ${n}`;
@@ -45,7 +45,7 @@ export function listSlots(kv: KV): (SlotMeta | null)[] {
 /** A slot's game, or null when the slot is empty or its save is not a v5 save. */
 export function readSlot(kv: KV, n: number): GameState | null {
   if (!validSlot(n)) return null;
-  try { const raw = kv.getItem(slotKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? fixSave(g) : null; } catch { return null; }
+  try { const raw = kv.getItem(slotKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? g : null; } catch { return null; }
 }
 
 /** A full store: the browsers' names and codes for it, and a full disk for the text UI's files. */
@@ -104,7 +104,7 @@ export function listAutos(kv: KV): (SlotMeta | null)[] {
 export const autosNewest = (kv: KV): SlotMeta[] => listAutos(kv).filter((m): m is SlotMeta => !!m).sort((a, b) => b.savedAt - a.savedAt);
 export function readAuto(kv: KV, n: number): GameState | null {
   if (!(Number.isInteger(n) && n >= 1 && n <= AUTOS)) return null;
-  try { const raw = kv.getItem(autoKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? fixSave(g) : null; } catch { return null; }
+  try { const raw = kv.getItem(autoKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? g : null; } catch { return null; }
 }
 /** A week's start: the game goes to an empty autosave slot, else over the oldest, so the last AUTOS weeks are kept. */
 export function writeAuto(kv: KV, g: GameState, now = Date.now()): string | null {

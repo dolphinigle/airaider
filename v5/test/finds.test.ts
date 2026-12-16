@@ -1,7 +1,7 @@
 // D-0426 item 4: rare, gated drops with a reveal, and the Prestige carrot ladder. Gating (no captive without the pens; D-1178: relic
 // Unknowns from week 1), the drop mix over seeds (loose bounds: drops are mostly gold and goods, a captive common once the pens stand),
 // the ladder's cycle (small rungs, prizes at known milestones, a gated prize's fallback),
-// the reveal moments (`find` events) in both UIs, the War Room without a relic target, and the old save's migration.
+// the reveal moments (`find` events) in both UIs, and the War Room without a relic target.
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds, openHard } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';

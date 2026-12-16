@@ -39,8 +39,11 @@ export type WeekPhase = 'plan' | 'run' | 'reward' | 'report';
 
 // ------------------------------------------------------------ the state (the save)
 
+/** Raised when a save of the build before can no longer be played: there is no migration, the old save is simply not loaded. 6: the T4 goods. */
+export const SAVE_VERSION = 6;
+
 export interface GameState {
-  v: 5;
+  v: typeof SAVE_VERSION;
   seed: number;
   rng: RngState;           // the one seeded RNG (rng.ts); AI replies never draw from it (ui-ai.md)
   week: number;            // 1-based; advances when a week resolves (loop.md step 8)
@@ -56,7 +59,7 @@ export interface GameState {
   events: EventsState;     // D-0406: this week's events and the recent ones (the director, engine/events)
   contracts: ContractsState; // D-0405: the Contracts Office board (engine/contracts)
   broker?: BrokerState;    // D-1094 point 25: the Broker's Hall's requests and its slider (engine/contracts/broker); absent until it is built
-  companyName?: string;    // the company's name, the player's (engine/names/company); absent in older saves: read it with companyName(s)
+  companyName: string;     // the company's name, the player's (engine/names/company)
   difficulty?: GameDifficulty; // FT-036 (D-1103 point 971): absent = Hard
   calendar: CalendarState; // D-0426: the year's seasons (engine/calendar.ts)
   report: WeekReport | null; // the last resolved week, shown on the Base report
@@ -153,16 +156,16 @@ export interface WeekReport {
   work: WorkLine[];
   made: Record<string, number>;          // goods made, all buildings
   used: Record<string, number>;          // goods consumed (needs, dreads, toggles, recipes)
-  net?: Record<string, number>;          // each good's stock change over the week's resolution: the quest's goods, made, used, decayed (absent on an old save's report)
+  net: Record<string, number>;           // each good's stock change over the week's resolution: the quest's goods, made, used, decayed
   decay?: { goods: Record<string, number>; gold: number }; // D-0790: what the week's decay took (in `net` and in the gold before / after already)
   morale: { unit: string; before: number; after: number; level: number }[]; // Morale/Terror and the level it supports
   wages: number;
-  treatment?: number;                    // D-0662: the treatment fees paid this week (absent on an old save's report)
-  gold?: { before: number; after: number }; // gold as the week resolves and after it (absent on an old save's report)
+  treatment: number;                     // D-0662: the treatment fees paid this week
+  gold: { before: number; after: number }; // gold as the week resolves and after it
   prestige: { held: number; inUse: number };
   lines: string[];                       // anything else worth a line (level-ups ready, deaths, Inn recruits …)
-  events?: string[];                     // D-0406: the titles of this week's events (absent on an old save's report)
-  xp?: Record<string, ReportXp>;         // D-0540: each merc's and thrall's week, by unit id (absent on an old save's report)
+  events: string[];                      // D-0406: the titles of this week's events
+  xp: Record<string, ReportXp>;          // D-0540: each merc's and thrall's week, by unit id
   notes?: ReportNote[];                  // D-0600, D-1180: the week's speakers, each in its topic section (week/notes.ts; flavor only, D-0467)
   topics?: Partial<Record<ReportTopic, TopicFact[]>>; // D-1180: what happened this week, by topic, written out (week/topics.ts): each section's facts, shown above its comments
   heldMore?: string[];                   // D-0607: the held mercs past the two who speak (unit ids): one compact red line under the dialogue
@@ -222,7 +225,7 @@ export type ReportTopic = 'level' | 'skill' | 'prestige' | 'quest' | 'work' | 'n
  *  (an icon or a good's or skill's picture, a word, a number or `from → to`), and `more`, a longer line the card shows small. */
 export interface TopicFact {
   icon: string; text: string; tone?: 'good' | 'bad' | 'warn'; unit?: string; skill?: string;
-  kind?: FactKind; units?: string[]; good?: string; building?: string; short?: string; parts?: FactPart[]; more?: string;
+  kind: FactKind; units?: string[]; good?: string; building?: string; short?: string; parts?: FactPart[]; more?: string;
 }
 /** D-1184: what a report fact is about (the web draws each kind its own way; the text UI prints `text`). */
 export type FactKind = 'level' | 'held' | 'demoted' | 'skill' | 'rung' | 'box' | 'next' | 'quest' | 'found' | 'mvp' | 'hurt' | 'idle' | 'nothing' | 'patient'
@@ -277,7 +280,7 @@ export interface WeekLog {
   treatment?: number;      // D-0662: treatment fees paid this week
   quest: { difficulty: string; level: number; outcome: string; gold?: number; items?: number; right?: number; elite?: string } | null; // gold: what the quest paid home (D-0600: a rich quest beats the last few); items, right: the pack and how many of it answered the card (D-0993); elite: a nightmare's mod
   tally: Tally;            // the week's progress events (balance.md §2)
-  events?: string[];       // D-0406: the ids of this week's events (absent on an old save's line)
+  events: string[];        // D-0406: the ids of this week's events
   contracts?: { supply: number; loan: number; gold: number }; // D-0405: the Contracts Office's takings this week (absent: none, or an old line)
   broker?: { captive: number; gold: number }; // D-1094 point 25: the Broker's Hall's sales this week (absent: none); D-1178: captives only
 }

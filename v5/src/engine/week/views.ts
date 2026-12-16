@@ -694,7 +694,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
 export interface LadderRow {
   index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean;
   state: 'paid' | 'next' | 'ahead';
-  week: number | null;     // a paid rung: the week it paid (null on an older save that kept no record)
+  week: number | null;     // a paid rung: the week it paid (null: not paid yet)
   left: number;            // Prestige held still needs to reach it (0 once paid)
   manpower: number; limit: number; // what it adds to the manpower limit, and the limit once it is paid (D-0815)
   standing: string | null; tier: number | null; // tier: D-1103 point 1603, the Prestige tier that standing is (its quests' level)
@@ -716,8 +716,7 @@ export const LADDER_AHEAD = 12;
 export const MANPOWER_AHEAD = 3;
 /** Both UIs' Ladder view (the Prestige screen's ladder, `show ladder`): the ladder's own data, read; no rule of its own. */
 export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
-  const held = s.base.prestige.held, paid = rungsPaid(s), log = s.base.prestige.paidLog ?? [], mp = nextManpower(s);
-  const firstWeek = (at: number): number | null => s.history.find(h => h.prestigeHeld >= at)?.week ?? null; // an older save's fallback
+  const held = s.base.prestige.held, paid = rungsPaid(s), log = s.base.prestige.paidLog, mp = nextManpower(s);
   const last = Math.max(paid + ahead, mp ? mp.index : 0);
   const rows: LadderRow[] = [];
   for (let k = 0; k <= last; k++) {
@@ -725,7 +724,7 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
     rows.push({
       index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, prize: r.prize,
       reward: done ? log[k]?.reward ?? rungReward(r) : rungReward(r, k === paid), // a gated prize's note with the next rung only (as nextRung)
-      state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? firstWeek(r.at) : null,
+      state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? null : null,
       left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k, s),
       standing: after.index !== before.index ? after.name : null, tier: after.index !== before.index ? after.index + 1 : null,
     });

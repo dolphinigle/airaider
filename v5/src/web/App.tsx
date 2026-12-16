@@ -8,7 +8,7 @@ import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
-import { aiRequests, atHome, questLocation, choices, fixSave, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
+import { aiRequests, atHome, questLocation, choices, SAVE_VERSION, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
@@ -70,11 +70,11 @@ const PREP_WAIT_MS = 12000;
 
 export const load = <T,>(k: string): T | null => { try { const s = localStorage.getItem(k); return s ? (JSON.parse(s) as T) : null; } catch { return null; } };
 const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* storage off: play on */ } };
-/** The stored save as it was written (D-0449: no save migration; the designer: "ignore OLD SAVES"). */
+/** The stored save, when this build wrote it: no save migration, another version's save starts a new game. */
 export function loadSave(): GameState | null {
   try {
     const raw = saveKV.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
-    return g?.base?.hold?.chest ? fixSave(g) : null; // D-1103 point 1583: renamed ids brought up; a save from before the hold and its decorations (D-1200) starts a new game
+    return g?.v === SAVE_VERSION ? g : null;
   } catch { return null; }
 }
 

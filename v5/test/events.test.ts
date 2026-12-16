@@ -230,7 +230,7 @@ describe('D-0406, D-1126: the director (drawn ahead, the pacing kept)', () => {
   });
   it("point 1287: a coming Market Closed is warned on the Market's own screens, never only in the paper", () => {
     const m = mid(1, 40);
-    m.events = { active: [], past: [], ahead: [{ week: 41, id: 'market.closed', target: 'market', good: false }] };
+    m.events = { ...m.events, active: [], past: [], ahead: [{ week: 41, id: 'market.closed', target: 'market', good: false }] };
     expect(marketClosing(m)).toBe(1);
     m.events.ahead = [{ week: 42, id: 'market.closed', target: 'market', good: false }];
     expect(marketClosing(m)).toBe(0); // its rumour is one week ahead: not out yet

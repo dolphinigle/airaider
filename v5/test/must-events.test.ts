@@ -74,18 +74,6 @@ describe('the must-happen events queue', () => {
     expect(n(s)).toBe(n0 + 1);
   });
 
-  it('an older save: no events for the tiers it has, only for new ones', () => {
-    const s = newGame({ seed: 3 });
-    s.week = 12;
-    reach(s, 8);
-    s.events.queue = undefined; s.events.tiersDone = undefined; // as a save from before the queue
-    nextWeek(s);
-    expect(must(s)).toEqual([]);
-    reach(s, 9);
-    nextWeek(s);
-    expect(must(s)).toEqual(['tier.9']);
-  });
-
   it('every written tier event is of a region of the map and a tier 2 to 20, its id its own', () => {
     for (const e of TIER_EVENTS) { expect(REGIONS).toContain(e.region); expect(e.tier).toBeGreaterThanOrEqual(2); expect(e.tier).toBeLessThanOrEqual(20); }
     expect(new Set(TIER_EVENTS.map(e => e.id)).size).toBe(TIER_EVENTS.length);

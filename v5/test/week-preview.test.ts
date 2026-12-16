@@ -60,21 +60,6 @@ describe('expected weekly home results (D-0350)', () => {
     }
     expect(p.sources.find(x => x.name === 'Library')!.details.some(d => d.name === 'Librarian work')).toBe(true);
   });
-  it('D-0354: old saves recover complete building snapshots but leave ambiguous current detail unavailable', () => {
-    const s = newGame({ seed: 1 });
-    delete s.base.prestige.sourceDetails;
-    expect(prestigeBreakdown(s).sources.find(x => x.name === 'Buildings standing')!.details.every(d => d.now === 3)).toBe(true);
-    s.base.buildings.Library = makeBuilding('Library');
-    const before = JSON.stringify(s);
-    const old = prestigeBreakdown(s).sources.find(x => x.name === 'Buildings standing')!;
-    expect(old.now).toBe(9);
-    expect(old.details.every(d => d.now === null)).toBe(true);
-    expect(old.details.find(d => d.name === 'Library')!.expected).toBe(3);
-    expect(JSON.stringify(s)).toBe(before);
-    s.screen = { name: 'base' };
-    const updated = step(s, { t: 'endWeek' }).state;
-    expect(prestigeBreakdown(updated).sources.find(x => x.name === 'Buildings standing')!.details.every(d => d.now === 3)).toBe(true);
-  });
   it('matches actual resolution, including wood produced and consumed by recipes, and preserves the save', () => {
     const s = fixture(), before = JSON.stringify(s), e = previewWeek(s);
     expect(JSON.stringify(s)).toBe(before);

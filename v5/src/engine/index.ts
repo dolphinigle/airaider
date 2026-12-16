@@ -3,7 +3,7 @@
 
 import { P } from './params';
 import { seedRng } from './rng';
-import type { Choice, Command, CommandTag, GameEvent, GameState, NewGameOpts, StepResult } from './types';
+import { SAVE_VERSION, type Choice, type Command, type CommandTag, type GameEvent, type GameState, type NewGameOpts, type StepResult } from './types';
 import { clone, cmdKey, err } from './util';
 import { applyWeekCommand, settle, weekChoices } from './week';
 import { LESSON_BUILDINGS, applyBaseCommand, baseChoices, unitJobChoices, hasEff, houseUnit, isHousing, newBase, recountPrestige, syncWorn } from './base';
@@ -25,7 +25,6 @@ export { DIFFICULTIES, difficultyLine, difficultyName, difficultyOf, lowerDiffic
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
 export { MEDICINE_GOODS, RATION_GOOD, rationUnlocked, madeAt, medicineOut, stockSummary, usedAt } from './stock';
-export { fixSave } from './save'; // D-1103 point 1583: a loaded save's renamed ids (the Bandages became the Climbing rope)
 export { FOOD_GOODS, calendarView, dateShort, dateText, haltsGood, isHalt, marketMult, nextHalt, seasonAt, seasonKey, seasonLabel, yearOf, yearWeek } from './calendar';
 export type { CalendarView } from './calendar';
 // read helpers for the UIs (they never compute rules themselves)
@@ -166,8 +165,8 @@ const OUTSIDE_CHOICES = new Set<CommandTag>(['nameCompany', 'aiText', 'theme', '
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {
   const s: GameState = {
-    v: 5, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'base' }, // D-1199: the hold is the main screen; the quest board is one door away
-    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
+    v: SAVE_VERSION, seed: opts.seed, rng: seedRng(opts.seed), week: 1, phase: 'plan', screen: { name: 'base' }, // D-1199: the hold is the main screen; the quest board is one door away
+    gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [], queue: [], tiersDone: 1 }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
     report: null, history: [], tally: {}, nextId: 1,
     ...(opts.difficulty && opts.difficulty !== 'hard' ? { difficulty: opts.difficulty } : {}), // FT-036 (D-1103 point 971)
     companyName: cleanCompany(opts.company ?? '') || companyIdea(opts.seed), // before the starters: their calls are made below
@@ -219,7 +218,6 @@ export function step(input: GameState, cmd: Command, listed?: Choice[]): StepRes
     default: err(ev, `unrouted command ${cmd.t}`);
   }
   if (ev.some(e => e.t === 'error')) return { state: input, events: ev }; // a module refused: nothing changes
-  for (const n of LESSON_BUILDINGS) { const j = s.base.buildings[n]?.jobs[0]; if (j?.workers.length) j.workers = []; } // D-1103 point 1472: nobody sits in a Trainer place (an older save's seats)
   syncWorn(s); // D-1022, D-1179: a held relic's effect on its unit follows Relic.holder and the week (given, taken off, sold, its unit gone)
   settle(s, ev); // D-1103 point 1121: no unseating after a step (was syncIdle): End week waits while over the limit instead
   syncWorn(s);

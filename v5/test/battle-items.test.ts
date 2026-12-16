@@ -50,14 +50,14 @@ const fight = (o: Partial<FightInput>): FightInput => ({ level: 5, mercs: [plain
 
 describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () => {
   // D-1136: rewritten to the real game's goods (the Production Chains page's PLAN, D-1103 points 563-589): the v5 recipes are gone
-  it('bombs (the Alchemy Lab since D-1103 point 1132, pottery + coal + fertilizer), poison (the Apothecary since point 1128; flowers or mushrooms + moonshine), magic scrolls (the Mage Tower, parchment + ink + mana, point 1133) are tier-3 goods with values', () => {
+  it('bombs (the Alchemy Lab since D-1103 point 1132, pottery + coal + fertilizer), acid (the Alchemy Lab, D-1103 point 1620; flowers or mushrooms + moonshine), magic scrolls (the Mage Tower, parchment + ink + mana, point 1133) are tier-3 goods with values', () => {
     expect(GOODS.bombs).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['pottery', 'coal', 'fertilizer']] }] }); // D-1103 point 977: moved from the Workshop; point 1132: to the Alchemy Lab
-    expect(GOODS.poison).toMatchObject({ tier: 3, sources: [{ building: 'Apothecary', recipes: [['flowers', 'moonshine'], ['mushrooms', 'moonshine']] }] });
+    expect(GOODS.acid).toMatchObject({ tier: 3, sources: [{ building: 'Alchemy Lab', recipes: [['flowers', 'moonshine'], ['mushrooms', 'moonshine']] }] });
     expect(GOODS['magic scrolls']).toMatchObject({ tier: 3, sources: [{ building: 'Mage Tower', recipes: [['parchment', 'ink', 'mana']] }] });
     // more than a gathered unit at its standard unit (value a unit / unit size): its inputs and work (data/balance.json; E-0376 shrank the units)
-    for (const g of ['bombs', 'poison', 'magic scrolls']) expect(goodValue(g) / (balanceJson.goods as Record<string, { size: number }>)[g]!.size).toBeGreaterThan(1);
+    for (const g of ['bombs', 'acid', 'magic scrolls']) expect(goodValue(g) / (balanceJson.goods as Record<string, { size: number }>)[g]!.size).toBeGreaterThan(1);
   });
-  it('the Mage Tower (the Laboratory renamed, D-1103 points 1132-1133) opens at tier 1 with mana; runestones T2, magic scrolls T3, the essences T4, every one drawing mana; toggles Scribed Sigils, Brewed Reagents, Gem Foci', () => {
+  it('the Mage Tower (the Laboratory renamed, D-1103 points 1132-1133) opens at tier 1 with mana; runestones T2, magic scrolls T3, the essences T4, every one drawing mana; toggles Scribed Sigils, Brewed Reagents, Spellbooks', () => {
     const lab = BUILDINGS['Mage Tower']!;
     expect(buildTier('Mage Tower')).toBe(1);
     expect(lab.base.goods).toEqual(['mana']);
@@ -66,14 +66,14 @@ describe('D-0989, D-0992, D-0993: the new goods and the goods page changes', () 
     expect(lab.upgrades.filter(u => u.kind === 'yield').map(u => [u.good, u.tier])).toEqual([['runestones', 2], ['magic scrolls', 3], ['lightning essence', 4], ['frost essence', 4], ['fire essence', 4], ['dark essence', 4]]);
     for (const e of ['lightning essence', 'frost essence', 'fire essence', 'dark essence', 'spirit essence', 'potion']) expect(GOODS[e]!.sources[0]!.recipes[0]).toContain('mana');
     expect(GOODS['frost essence']!.sources[0]!.recipes).toEqual([['gems', 'runestones', 'mana']]); // point 1136
-    expect(lab.upgrades.filter(u => u.kind === 'toggle').map(u => [u.name, u.tier, u.kind === 'toggle' ? u.consumes : []])).toEqual([['Scribed Sigils', 2, ['ink']], ['Brewed Reagents', 3, ['potion']], ['Gem Foci', 4, ['gems']]]); // D-1136: DEFAULT.toggles
+    expect(lab.upgrades.filter(u => u.kind === 'toggle').map(u => [u.name, u.tier, u.kind === 'toggle' ? u.consumes : []])).toEqual([['Scribed Sigils', 2, ['ink']], ['Brewed Reagents', 3, ['potion']], ['Spellbooks', 4, ['tomes']]]); // D-1136: DEFAULT.toggles
   });
-  it('the Mine has Blasting (bombs, T3) in place of Iron Tools; the Torture Chamber has Venom (poison) in place of Practice weapons in Discipline tier 3', () => {
+  it('the Mine has Blasting (bombs, T3) in place of Iron Tools; Discipline tier 3 has Acid burns (acid) in place of Practice weapons', () => {
     const mine = BUILDINGS.Mine!.upgrades.filter(u => u.kind === 'toggle').map(u => u.name);
-    expect(mine).toEqual(['Candles', 'Blasting', 'Hoists']); // D-1136: DEFAULT.toggles
+    expect(mine).toEqual(['Grog Rations', 'Blasting', 'Hoists']); // D-1136: DEFAULT.toggles
     expect(BUILDINGS.Mine!.upgrades.find(u => u.name === 'Blasting')).toMatchObject({ tier: 3, consumes: ['bombs'] });
     const d3 = LEDGER.dreads.Discipline!.filter(i => i.tier === 3).map(i => i.label);
-    expect(d3).toContain('Venom');
+    expect(d3).toContain('Acid burns');
     expect(d3).not.toContain('Practice weapons');
   });
 });
@@ -87,14 +87,14 @@ describe('D-1009: charms, the Shrine at tier 3, Talismans, Salt Lick', () => {
     expect(goodValue('charms')).toBeGreaterThan(0);
     expect(GOODS['spirit essence']).toMatchObject({ tier: 4, sources: [{ building: 'Shrine', recipes: [['holy water', 'incense', 'mana']] }] });
   });
-  it('the Shrine opens at tier 1 with honey; charms a tier-2 yield, spirit essence a tier-4 one; its toggles Prayer Scrolls (parchment), Incense (sweet resin), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
+  it('the Shrine opens at tier 1 with honey; charms a tier-2 yield, spirit essence a tier-4 one; its toggles Vestments (basic clothes), Incense (sweet resin), Holy Unguents (D-1103 point 1125: no toggle draws its own good)', () => {
     const shrine = BUILDINGS.Shrine!;
-    // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's; D-1103 point 1356: honey its base good, charms a T2 yield, the T2 toggle Prayer Scrolls (was charms; Honey Offerings)
+    // D-1136: the Shrine opens at T1 (D-1103 point 548), its goods and toggles the page's; D-1103 point 1356: honey its base good, charms a T2 yield, the T2 toggle Vestments (D-1103 point 1620)
     expect(buildTier('Shrine')).toBe(1);
     expect(shrine.base.goods).toEqual(['honey']);
     expect(shrine.upgrades.filter(u => u.kind === 'yield').map(u => [u.name, u.tier])).toEqual([['charms', 2], ['candles', 2], ['incense', 3], ['holy water', 3], ['spirit essence', 4]]);
-    expect(toggles('Shrine')).toEqual([['Prayer Scrolls', 2, ['parchment']], ['Incense', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
-    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Prayer Scrolls', 2], ['Incense', 3], ['Holy Unguents', 4]]);
+    expect(toggles('Shrine')).toEqual([['Vestments', 2, ['basic clothes']], ['Incense', 3, ['sweet resin']], ['Holy Unguents', 4, ['lotions']]]);
+    expect(treeOf('Shrine').filter(n => n.kind === 'toggle').map(n => [n.label, n.tier])).toEqual([['Vestments', 2], ['Incense', 3], ['Holy Unguents', 4]]);
   });
   it.skip('the Museum\'s tier-3 toggle is Talismans (charms); the Pasture\'s Salt Lick is tier 3', () => {
     expect(toggles('Museum')).toEqual([['Draping', 2, ['linen']], ['Talismans', 3, ['charms']], ['Vitrines', 4, ['glassware']]]);
@@ -167,7 +167,7 @@ describe('D-0978: the Arsenal', () => {
     arsenal(s, 4, []);
     expect(itemCost(s, q, d).rope!).toBeLessThan(one);
     // a T4 softener splits its share between its essence and its other good (D-1003: Coating: Melting)
-    expect(Object.keys(itemCost(s, q, BATTLE_ITEM.melting!))).toEqual(['fire essence', 'poison']);
+    expect(Object.keys(itemCost(s, q, BATTLE_ITEM.melting!))).toEqual(['fire essence', 'acid']);
   });
 });
 
@@ -249,8 +249,8 @@ describe('D-0993: battle items are picked on the quest screen; their upkeep come
   });
   it('class items go to their class only; a merc with no combat skill carries anyone-items only', () => {
     const { s } = picked();
-    arsenal(s, 3, ['Climbing rope', 'Bombs', 'Poisons', 'Blessings']);
-    for (const g of ['herbs', 'bombs', 'poison', 'charms']) s.stock[g] = 999;
+    arsenal(s, 3, ['Climbing rope', 'Bombs', 'Coatings', 'Blessings']);
+    for (const g of ['herbs', 'bombs', 'acid', 'charms']) s.stock[g] = 999;
     for (const id of s.quest.plan.squad) {
       const m = s.roster.mercs.find(x => x.id === id)!, cls = m.battle[0]?.skill;
       for (const o of itemOptions(s, id)) expect(o.who === 'any' || o.who === cls).toBe(true);
@@ -312,7 +312,7 @@ describe('D-0983, R93: the items in the fight (T1 / T2 at +15% on the carrier si
   it('R99: the T3 counters on their goods (coatings, charms, ward scrolls, bombs); the old poisons, Purifying incense, Explosion, Arcana and the element bombs gone', () => {
     const t3 = BATTLE_ITEMS.filter(d => d.tier === 3);
     expect(t3.map(d => [d.who, d.goods[0], d.unlock])).toEqual([
-      ...Array(3).fill(['Melee', 'poison', 'Poisons']), ...Array(3).fill(['Spirit', 'charms', 'Blessings']),
+      ...Array(3).fill(['Melee', 'acid', 'Coatings']), ...Array(3).fill(['Spirit', 'charms', 'Blessings']),
       ...Array(3).fill(['Magic', 'magic scrolls', 'Scrolls']), ...Array(3).fill(['Ranged', 'bombs', 'Bombs'])]);
     for (const id of ['paralytic', 'numbing', 'purifying', 'explosion', 'arcana', 'bomb-fire', 'bomb-frost', 'bomb-lightning']) expect(BATTLE_ITEM[id], id).toBeUndefined();
     // a bomb packed on a quest without its skin does nothing

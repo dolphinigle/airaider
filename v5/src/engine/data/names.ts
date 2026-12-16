@@ -129,7 +129,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     steps: [s('Work Yard', 'Logs to haul and a man to watch.'), s('Drill Ground', 'Whistles, lines, and no talking.'), s('Iron Yard', 'Every thrall knows the sound of the gate.')],
     items: {
       'Hauling wood': 'Hauling Wood', 'Scutching flax': 'Scutching Flax', 'Rope binds': 'Rope Binds', 'Breaking stone': 'Breaking Stone', 'Scrubbing the yard': 'Scrubbing the Yard', 'Leather straps': 'Leather Straps',
-      Irons: 'Iron Irons', Venom: 'Venom Needles', Cages: 'Hanging Cages', Cudgels: 'Cudgels', 'Steel irons': 'Steel Irons', Beasts: 'The Pit Beasts', 'Dark rites': 'Dark Rites', Brands: 'Branding Irons',
+      Irons: 'Iron Irons', 'Acid burns': 'Acid Burns', Cages: 'Hanging Cages', Cudgels: 'Cudgels', 'Steel irons': 'Steel Irons', Beasts: 'The Pit Beasts', 'Dark rites': 'Dark Rites', Brands: 'Branding Irons',
     },
   },
   'Captive Yard': {
@@ -147,12 +147,12 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   },
   // ---------------------------------------------------------------- Production: Gatherers
   Farm: {
-    icon: '🌾', role: 'Farmers grow vegetables here, and flax, grain, fruit, flowers and smokeleaf.', build: 'Turn the first furrow.', noun: 'crops', gold: 'Richer Harvest', verb: 'grows',
+    icon: '🌾', role: 'Farmers grow vegetables here, and flax, grain, fruit, flowers and smokeleaf, and at the end mandrake.', build: 'Turn the first furrow.', noun: 'crops', gold: 'Richer Harvest', verb: 'grows',
     steps: [s('Homestead', 'A barn, a cart and a fence.'), s('Orchard Farm', 'Rows of trees beside the fields.'), s('Great Estate', 'Fields as far as the eye can see.')],
     items: { Watering: 'Watering', Fertilizing: 'Manure Carts', 'Rich Soil': 'Rich Soil' },
   },
   Pasture: {
-    icon: '🐄', role: 'Herders keep goats and hens here, and later meat, wool, honey and manure.', build: 'Fence a meadow.', noun: 'herds', gold: 'Fatter Herds', verb: 'raises',
+    icon: '🐄', role: 'Herders keep goats and hens here, and later meat, wool, honey, manure, bones and silk.', build: 'Fence a meadow.', noun: 'herds', gold: 'Fatter Herds', verb: 'raises',
     steps: [s('Paddock', 'A shelter for the herd.'), s('Ranch', 'Barns, a dairy, a smokehouse.'), s('Grand Ranch', 'Herds that darken the hills.')],
     items: { 'Animal Treats': 'Animal Treats', 'Salt Lick': 'Salt Lick', 'Blessed Herd': 'Blessed Herd' },
   },
@@ -162,9 +162,9 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Snares: 'Snares', 'Cage Traps': 'Cage Traps', 'Hunting Hounds': 'Hunting Hounds' },
   },
   'Work Yard': {
-    icon: '🪓', role: 'Laborers cut wood here, and draw water, dig sand and clay and fire bricks.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
+    icon: '🪓', role: 'Laborers cut wood here, and draw water, dig sand and clay, fire bricks and fell hardwood.', build: 'Clear a yard.', gold: 'Sharper Axes', verb: 'draws',
     steps: [s('Timber Sheds', 'Dry wood stacks faster.'), s('Lumber Camp', 'Saw pits and a log slide.'), s('Great Lumber Yard', "Cranes, carts and a foreman's bell.")],
-    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Work Boots': 'Work Boots', 'Work Gloves': 'Work Gloves', 'Hobnailed Boots': 'Hobnailed Boots' },
+    items: { 'yield:water': 'Dig a Well', 'yield:sand': 'Sand Pit', 'yield:clay': 'Clay Pit', 'Work Boots': 'Work Boots', 'Hobnailed Boots': 'Hobnailed Boots' },
   },
   Mine: {
     icon: '⛏️', role: 'Miners quarry stone here, and later ore, salt, coal and gems.', build: 'Sink the first shaft.', gold: 'Deeper Shafts', verb: 'digs',
@@ -183,20 +183,20 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
     items: { Fulling: 'Fulling', 'Iron Needles': 'Iron Needles', 'Steel Needles': 'Steel Needles' },
   },
   Smithy: {
-    icon: '⚒️', role: 'Smiths make iron, steel, tools and armour here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
+    icon: '⚒️', role: 'Smiths make iron, steel, tools, arms and armour here.', build: 'An anvil and a fire.', gold: 'Hotter Fire', verb: 'smelts',
     steps: [s('Smithy Yard', 'Bellows and a quench tub.'), s('Foundry', 'Molten iron in clay moulds.'), s('Master Smithy', 'Steel that sings when struck.')],
     card: 'Metal from Foundry', items: { "Smith's Gloves": "Smith's Gloves", 'Coal Hearth': 'Coal Hearth', 'Fire Forge': 'Fire Forge' },
   },
   'Alchemy Lab': {
-    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, bombs, dyes and perfume.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
+    icon: '⚗️', role: 'Alchemists press oil here, and later lye, soap, bombs, dyes, acid, perfume and growth serum.', build: 'A still and a shelf of jars.', gold: 'Purer Reagents', verb: 'brews',
     steps: [s('Still Room', 'A copper still and a shelf of jars.'), s('Distillery', 'Copper coils and a steady flame.'), s('Arcane Lab', 'Smoke of every colour.')],
     items: { 'Coal Burner': 'Coal Burner', Glassware: 'Glass Retorts', Catalysts: 'Catalysts' },
   },
   // D-1070: the Doctor skill's workshop, split from the Alchemy Lab, the Tailor and the Kitchen (Claude's words, for the designer to review in play)
   Apothecary: {
-    icon: '🩹', role: 'Apothecaries roll bandages here, and later salves, potions, poisons and medicines.', build: 'A counter, a mortar and a drawer of herbs.', gold: 'Steadier Hands', verb: 'prepares',
+    icon: '🩹', role: 'Apothecaries roll bandages here, and later salves, potions and medicines.', build: 'A counter, a mortar and a drawer of herbs.', gold: 'Steadier Hands', verb: 'prepares',
     steps: [s('Herb Shop', 'Bundles drying from the rafters.'), s('Dispensary', 'Labelled jars to the ceiling.'), s('Physic House', 'A remedy for everything, and a dose for anyone.')],
-    items: { 'Wooden Mortars': 'Wooden Mortars', Tinctures: 'Tinctures', 'Blessed Remedies': 'Blessed Remedies' },
+    items: { 'Wooden Mortars': 'Wooden Mortars', Tinctures: 'Tinctures' },
   },
   Kitchen: {
     icon: '🍳', role: 'Cooks make gruel here, and later soup, bread, cheese, meals and feasts.', build: 'A pot over a fire.', gold: 'Bigger Pots', verb: 'cooks',
@@ -211,7 +211,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Mage Tower': { // D-1103 points 1132-1133: the Laboratory renamed, opening at T1 with mana
     icon: '🔮', role: 'Mages draw mana here, and later carve runestones, ink magic scrolls and draw the element essences: lightning, frost, fire and dark.', // D-0574: the one Magic building
     build: 'A stone ring over a ley-line well.', gold: 'Deeper Wells', verb: 'draws',
-    items: { 'Scribed Sigils': 'Scribed Sigils', 'Brewed Reagents': 'Brewed Reagents', 'Gem Foci': 'Gem Foci' },
+    items: { 'Scribed Sigils': 'Scribed Sigils', 'Brewed Reagents': 'Brewed Reagents' },
     steps: [s('Rune Hall', 'Chalk circles and humming stones.'), s('Spire', 'Scrolls stacked to the rafters.'), s('Storm Spire', 'It hums all night.')],
   },
   // D-1103 points 553, 558-562 (D-1136): the three new workshops (names Claude's for the designer to review in play)
@@ -261,7 +261,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   'Tournament Grounds': { // D-1103 point 1191, 1193; the Armory is back beside it (point 1268)
     icon: '🏹', gold: 'Finer Targets', role: 'Marksmen shoot for prizes while the gentry watch and wager.', build: 'A straw butt and a chalk line.',
     steps: [s('Shooting Field', 'Straw targets in a row.'), s('Tourney Lists', 'Pennants and a stand for the gentry.'), s('Royal Tournament', 'Contests the whole realm talks of.')],
-    items: { 'Wagering Booths': 'Wagering Booths', 'Steel-Tipped Arrows': 'Steel-Tipped Arrows', "Champions' Mail": "Champions' Mail" },
+    items: { 'Steel-Tipped Arrows': 'Steel-Tipped Arrows' },
   },
   Salon: {
     icon: '🍷', gold: 'Finer Wine', role: 'Courtiers entertain the nobility here.', build: 'Two chairs and a decanter.',
@@ -276,7 +276,7 @@ export const BUILDING_NAMES_DATA: Record<string, BuildingNames> = {
   Colosseum: {
     icon: '🏟️', gold: 'Grander Games', role: 'Gladiators fight for the crowd here.', build: 'A sand ring and some benches.',
     steps: [s('Arena', 'Tiered seats round the sand.'), s('Amphitheatre', 'Ten thousand voices at once.'), s('Grand Colosseum', 'The whole city comes to watch.')],
-    items: { Cutmen: 'Cutmen', 'Armed Bouts': 'Armed Bouts', 'Beast Fights': 'Beast Fights' },
+    items: { Cutmen: 'Cutmen' },
   },
   // ---------------------------------------------------------------- Quests
   'War Room': {

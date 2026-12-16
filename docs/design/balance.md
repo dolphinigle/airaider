@@ -243,7 +243,7 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 - Designer: "pls rmb to try and match the tier to the goods, BUT, it is okay forlower tier goods to fill higher tier ones. pls keep the core principles: believability too" (D-1103 point 591); the default company's toggles are ruled (point 596: "it looks good now").
 - **Reads:** the toggles block (DEFAULT's toggles, one a tier T2-T4).
 - **Check:** `R19` (no toggle draws a good of a higher tier than its own).
-- **Status:** holds (D-1139): 17 of the toggles block's 90 draw a lower-tier good (point 591). The Farm's T3 toggle draws poison as Pesticides (D-1103 point 1350; laid over the engine's content on paper, `tools/balance/proposed.mjs`). The Embassy's are DEFAULT's too (point 596): Sealed Letters (ink, T2), Diplomatic Wine (wine, T3), Gifts of State (jewelry, T4), each its own tier.
+- **Status:** holds (D-1139): 17 of the toggles block's 90 draw a lower-tier good (point 591). The Farm's T3 toggle draws acid as Weed Killer (D-1103 point 1620; was poison as Pesticides, point 1350; laid over the engine's content on paper, `tools/balance/proposed.mjs`). The Embassy's are DEFAULT's too (point 596): Sealed Letters (ink, T2), Diplomatic Wine (wine, T3), Gifts of State (jewelry, T4), each its own tier.
 
 **R20. Gold levels open only in T4, +10% each, each next ×1.5 in gold;** off production a level also holds Prestige (one system, D-1018). 55% by Lv 21 (the designer's 30 and 25 points more; D-1103 point 1348).
 - Designer: "(1) gold levels should only appear in T4." (2026-11-18); "gold upgrades should be +10% each." (D-1023).

@@ -1,6 +1,6 @@
 // D-0428, D-1094 to D-1096: captives are free stock in the pens that train at the Training Pit (Obedience first), sell at the Captive
 // Market for half their price, fill a Broker's Hall request (test/captive-rework.test.ts), or are broken or won over by the Yard's Warden (test/ward.test.ts). Captive Unknowns only
-// once the pens stand; no captive ever holds a Job; old saves load (a met captive Stranger becomes a captive).
+// once the pens stand; no captive ever holds a Job (a met captive Stranger becomes a captive).
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from '../src/engine/data';
@@ -45,7 +45,6 @@ function pit(s: GameState): Merc {
   const t = s.roster.mercs[0]!;
   t.skills.Intimidation = { star: 3, level: 4, xp: 0 };
   t.level = 6; t.morale = 1e9; t.moraleLevel = 6;
-  s.base.buildings[PIT]!.jobs[0]!.workers = [t.id];
   return t;
 }
 

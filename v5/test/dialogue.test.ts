@@ -103,10 +103,8 @@ describe('D-0358 sparse dialogue', () => {
 
   it('validates speech profile fields independently with reactions as examples', () => {
     const s = newGame({ seed: 7 }), req = aiRequests(s).find(r => r.kind === 'recruit')!;
-    const checked = checkReply(req, { speech: '', speechExample: 'Ouch!' });
+    const checked = checkReply(req, { speech: '' });
     expect(checked.ok.speech).toBe('');
-    expect(checked.ok.speechExample).toBe('Ouch!');
-    expect(checkReply(req, { speechExample: 'I took 5 damage.' }).bad).toContain('speechExample');
     // D-0619: a Persona may run to P.ai.personaChars (a short phrase), one character more fails; a closing full stop is dropped
     const persona = (n: number): string => 'Genki femme fatale'.padEnd(n, 'a');
     expect(checkReply(req, { persona: persona(P.ai.personaChars) }).ok.persona).toBe(persona(P.ai.personaChars));
@@ -160,7 +158,7 @@ describe('D-0358 sparse dialogue', () => {
     expect(a.rng).toEqual(rng);
     const m = clone(a.roster.mercs[1]!); // D-1103 point 914: not the avatar (its own card has no line)
     m.traits = [...m.traits.filter(t => t.kind !== 'personality'), { kind: 'personality', name: 'Lustful' }];
-    delete m.speechExamples; delete m.speechExample;
+    delete m.speechExamples;
     expect(['Hey cutie, checking up on me?', "Back again? I don't mind."]).toContain(mercCardLine(a, m));
     m.speechExamples = ['Boss! You came.', 'Soup again.'];
     expect(mercCardLine(a, m)).toBe('Boss! You came.');           // the recruit call's first example is the card line
@@ -439,7 +437,7 @@ describe('E-0218 F, D-0627: a spoken line loses a copied label; the report reply
   });
   it('the report check keeps the line and a known face, reads a bare string as a line with no face, and the report shows the face', () => {
     const s = newGame({ seed: 3 });
-    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, net: {}, treatment: 0, gold: { before: 0, after: 0 }, events: [], xp: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       notes: s.roster.mercs.slice(0, 3).map(m => ({ unit: m.id, kind: 'idle' as const, why: 'had nothing to do', rank: 1, line: 'A quiet week.' })) };
     s.ai.requests = []; reportRequest(s);
     const req = s.ai.requests.find(r => r.kind === 'report')!, who = s.roster.mercs[0]!.name;

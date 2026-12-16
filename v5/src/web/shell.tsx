@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
-import { DIFFICULTIES, companyName, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { DIFFICULTIES, SAVE_VERSION, companyName, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { NowPlaying, SoundControl } from './sound';
@@ -89,9 +89,9 @@ function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => vo
   void file.text().then(t => {
     try {
       const g = JSON.parse(t) as GameState;
-      if (g?.v !== 5 || !g.roster || !g.quest || !g.base?.hold) throw new Error('not a save'); // D-1200: a save from before the hold is refused
-      ok(g); // D-0449: no save migration (the designer: "ignore OLD SAVES")
-    } catch { bad('That file is not an airaider v5 save.'); }
+      if (g?.v !== SAVE_VERSION) throw new Error('not a save');
+      ok(g);
+    } catch { bad('That file is not a save of this version of airaider.'); }
   });
 }
 /** A hidden file input and the button that opens it. */
@@ -545,7 +545,7 @@ function DifficultyPanel({ s, lower, send }: { s: GameState; lower: Choice[]; se
 // ------------------------------------------------------------ the start screen
 
 export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number, difficulty: GameDifficulty, company: string) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
-  const saved = loadSave(), ok = saved?.v === 5 ? saved : null;
+  const ok = loadSave();
   const [msg, setMsg] = useState(''); // an imported file that is not a save
   const [opts, setOpts] = useState(false), [pick, setPick] = useState(false), [slots, setSlots] = useState(false), [diff, setDiff] = useState<GameDifficulty>(prefs.difficulty ?? 'hard'), [company, setCompany] = useState(randomCompany);
   const top = ok ? [...ok.roster.mercs].sort((a, b) => b.level - a.level || unitStar(b) - unitStar(a)).slice(0, 3) : [];

@@ -183,14 +183,14 @@ export interface Run {
   skillUse: Record<string, string[]>; // skills used per merc (skill XP, D-0298)
   log: string[];           // the run's lines (text UI log)
   result: RunResult | null;
-  dialogue?: Record<string, EncounterDialogue>; // D-0358: selected nodes; optional for older saves
+  dialogue?: Record<string, EncounterDialogue>; // D-0358: selected nodes
   facts?: NodeFacts[];     // D-0599: each node's facts as it played (flavor only)
   foreseen?: Foreseen;     // D-0599: the run as foreseen at departure (the second run call's input); absent on the foreseeing copy
   paid?: number | null;    // gold paid home at banking, after the wipe cut, squad CHA and Temperate/Greedy (D-0298); the Reward screen
   // the gold's steps at banking (the Reward screen's tip): paid = banked.gold × omens (Favourable Omens, D-0406) × cha (the squad's CHA
   // and traits, D-0298); the drops come home whole, as dealt
   payout?: { cha: number; omens: number };
-  checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary); optional for older saves
+  checks?: CheckResult[];  // each check as it resolved, in node order (the Reward screen's summary)
   intro?: SpeechLine[]; // D-1075: the squad's words on the quest as it sets out (the run call's; absent: the stock lines)
   comments?: Record<string, RewardComment>; // the departure call's Reward line per merc (designer 2026-11-09, D-0599); absent: the hashed stock line (rewardComment)
   items?: Record<string, string>; // D-0977, D-0993: the battle items packed at departure (merc id -> item id), their upkeep paid that week

@@ -389,7 +389,7 @@ describe('E-0042 playtest round 7 fixes', () => {
     const { renderScreen } = await import('../src/cli/screen');
     const s = newGame({ seed: 107 }), m = s.roster.mercs[0]!;
     s.phase = 'report'; s.screen = { name: 'report' };
-    s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+    s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, net: {}, treatment: 0, gold: { before: 0, after: 0 }, events: [], xp: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       work: [{ unit: m.id, building: 'Smithy', job: 'Smith', wp: 1, made: {} }, { unit: m.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }] };
     const out = renderScreen(s, []);
     expect(out).toMatch(/\(Smithy\): 1 WP → made nothing/); // a single-Job building names no Job (2026-11-09)
@@ -420,7 +420,7 @@ describe('E-0043 playtest round 9 fixes', () => {
     const { renderScreen } = await import('../src/cli/screen');
     const s = newGame({ seed: 109 }), [a, b] = s.roster.mercs;
     s.phase = 'report'; s.screen = { name: 'report' };
-    s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+    s.report = { week: 1, quest: null, bubbles: [], made: {}, used: {}, net: {}, treatment: 0, gold: { before: 0, after: 0 }, events: [], xp: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       work: [{ unit: a!.id, building: 'Training Ground', job: 'Trainer', wp: 1, made: {} }, { unit: b!.id, building: 'Training Ground', job: 'Student', wp: 1, made: {}, note: 'lesson', skill: 'Cooking' }] };
     const out = renderScreen(s, []);
     expect(out).toMatch(/Trainer @ Training Ground\): 1 WP → teaches its students/);

@@ -131,7 +131,7 @@ export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]
   // D-1103 point 1564: the take's title, and the event's news (one of its written news lines, dealt), not the take's picture line
   const t = { t: nm(t0.t), l: newsLine(s, e, b) };
   const people = [b.A, b.B].filter((x): x is string => !!x), why = whyLine(s, e, b);
-  const st = (s.events ??= { active: [], past: [] });
+  const st = s.events;
   st.listDue = { id: e.id, week: s.week, b };
   (st.listPast ??= []).push({ id: e.id, week: s.week });
   st.listPast = st.listPast.filter(p => s.week - p.week < P.events.listRepeat.high);

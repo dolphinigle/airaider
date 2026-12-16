@@ -28,7 +28,7 @@ export interface PostInput {
   why?: string;
 }
 
-const log = (s: GameState): PostedEvent[] => ((s.events ??= { active: [], past: [] }).log ??= []);
+const log = (s: GameState): PostedEvent[] => (s.events.log ??= []);
 
 /** D-1126: post one event. Returns the entry; `ev` gets its line (as the old weekly events did) when given. */
 export function postEvent(s: GameState, x: PostInput, ev?: GameEvent[]): PostedEvent {

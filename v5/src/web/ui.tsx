@@ -27,7 +27,7 @@ export function Face({ m, name, away, big, title, mood }: { m?: Merc; name?: str
   return src && bad !== src ? <img className={cls} src={src} alt={n} {...t} onError={() => setBad(src)} /> : <span className={cls} role="img" {...t}>{initials(n)}</span>;
 }
 
-/** D-0344: unlabelled Bio, then Persona. Older saves can have only Bio. */
+/** D-0344: unlabelled Bio, then Persona. */
 export function Profile({ m }: { m: Merc }) {
   return <div className="profile">
     {m.backstory && <p className="flav">{m.backstory}</p>}

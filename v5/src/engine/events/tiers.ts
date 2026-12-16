@@ -15,7 +15,7 @@
 import { P } from '../params';
 import type { GameEvent, GameState } from '../types';
 import { hashPick } from '../util';
-import { payRung, rungAt, rungsPaid, standingAt, tiersDoneAt } from '../base/ladder';
+import { payRung, rungAt, rungsPaid, standingAt } from '../base/ladder';
 import { giftItem, giveItem, itemLabel } from '../inventory';
 import { baseCell, regionOf, type Region } from '../world/map';
 import TIER_JSON from '../data/tier-events.json';
@@ -28,14 +28,14 @@ const TIER = /^tier\.(\d+)$/;
 
 /** Put what came due since last week at the queue's end: the milestones whose building stands, then the tiers reached, lowest first. */
 export function queueMust(s: GameState): void {
-  const st = s.events, q = (st.queue ??= []), done = (st.keysDone ??= []), tier = standingAt(rungsPaid(s)).index + 1;
+  const st = s.events, q = st.queue, done = st.keysDone, tier = standingAt(rungsPaid(s)).index + 1;
   for (const k of KEY_EVENTS) if (!done.includes(k.id) && !q.includes(k.id) && s.base.buildings[k.milestone.built]) q.push(k.id);
-  for (let n = (st.tiersDone ??= tiersDoneAt(rungsPaid(s))) + 1; n <= tier; n++) q.push(`tier.${n}`);
+  for (let n = st.tiersDone + 1; n <= tier; n++) q.push(`tier.${n}`);
   st.tiersDone = Math.max(st.tiersDone, tier);
 }
 
 /** The week's must-happen event, off the queue's front (undefined: none waits). */
-export const nextMust = (s: GameState): string | undefined => s.events.queue?.shift();
+export const nextMust = (s: GameState): string | undefined => s.events.queue.shift();
 export const tierOfEvent = (id: string): number | null => { const m = TIER.exec(id); return m ? Number(m[1]) : null; };
 
 /** The fort's region and the event written for it at tier `n` (undefined: none yet). */

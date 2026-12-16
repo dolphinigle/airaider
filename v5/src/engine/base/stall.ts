@@ -119,7 +119,7 @@ export function buyTopUp(s: GameState, t: StallTopUp, forWhat: string, ev: GameE
  * report's line and its comment, week/topics.ts and notes.ts). Point 1299: the first week announces too.
  */
 export function recordFirstMade(s: GameState, work: WorkLine[]): void {
-  const fm = (s.base.firstMade ??= {}); // point 1299: a game's first week announces too (no old-save guard: no save compatibility yet)
+  const fm = (s.base.firstMade ??= {}); // point 1299: a game's first week announces too
   s.base.newOnStall = [];
   for (const [g, f] of Object.entries(s.base.flows)) {
     if (!(f.made > 1e-9) || fm[g] != null) continue;

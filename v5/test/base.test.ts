@@ -160,7 +160,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect(s.base.buildings.Smithy!.tiles).toEqual(['iron/ore+wood', 'iron/ore+wood']); // D-0549, D-0555: P.base.tile.start (2) tiles, painted with its starting good (D-1136: BLD's iron)
     expect(s.base.buildings.Farm!.tiles).toEqual(['vegetables', 'vegetables']);
     const ys = treeOf('Farm').filter(n => n.kind === 'yield');
-    expect(ys.map(n => [n.good, n.tier])).toEqual([['grain', 1], ['flax', 1], ['fruit', 1], ['flowers', 1], ['smokeleaf', 1]]); // D-1136: the whole Farm is T1 (point 567)
+    expect(ys.map(n => [n.good, n.tier])).toEqual([['grain', 1], ['flax', 1], ['fruit', 1], ['flowers', 1], ['smokeleaf', 1], ['mandrake', 4]]); // D-1136: the Farm's T1 goods (point 567); mandrake D-1103 point 1620
   });
   it('D-0349: building the Inn includes its Recruiter slot at T1; D-1103 point 1499: more, as any unlimited Job', () => {
     const s = rich(), inn = s.base.buildings.Inn!, m = s.roster.mercs.find(m => m.skills.Leadership)!;

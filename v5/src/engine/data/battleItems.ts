@@ -38,9 +38,9 @@ export interface BattleItemDef {
   text: string;
 }
 
-/** Enemy Mods section 4: a Melee coating (on poison goods, as Coating: Melting): its mod off, +25% to the foes with it. */
+/** Enemy Mods section 4: a Melee coating (on acid, as Coating: Melting): its mod off, +25% to the foes with it. */
 const coating = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Melee', goods: ['acid'], unlock: 'Poisons', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +25% damage to them`,
+  id, name, tier: 3, who: 'Melee', goods: ['acid'], unlock: 'Coatings', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +25% damage to them`,
 });
 /** A Spirit charm (on charms, D-1009): its mod off, +25% to the foes with it. */
 const charm = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({

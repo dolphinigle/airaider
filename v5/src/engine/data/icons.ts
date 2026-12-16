@@ -64,9 +64,10 @@ export const GOOD_GLYPH: Record<string, string> = {
   potion: '🧪', medicines: '💊', liqueur: '🍸', ink: '🖋️', meal: '🍲', feast: '🍗', bread: '🍞', cheese: '🧀', sweets: '🍬', juice: '🧃', tea: '🫖',
   beer: '🍻', wine: '🍷', gruel: '🍚', 'frost essence': '❄️', 'spirit essence': '💫', 'dark essence': '🌑', 'fire essence': '🔥', 'lightning essence': '⚡',
   mushrooms: '🍄', gloves: '🧤', fragrance: '💐', roast: '🥩', // D-0871, D-0885, D-0888, D-0895
-  bombs: '💣', poison: '☠️', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-0989, D-1009
+  bombs: '💣', acid: '🧫', 'magic scrolls': '📃', charms: '🧿', // D-0985, D-0989, D-1009
   // D-1136: the goods rework's new goods
   smokeleaf: '🍂', eggs: '🥚', bricks: '🧱', furniture: '🪑', cushions: '🛋️', 'luxury furniture': '🛏️', rags: '🩲', hats: '👒', rugs: '🧶', winterwear: '🧣', velvet: '🟪', armaments: '⚔️', armour: '🛡️', machinery: '⚙️', lye: '🪣', lotions: '🫧', pipeweed: '🚬', 'sweet resin': '🟠', opium: '💭', soup: '🥣', sugar: '🍭', jerky: '🥓', 'preserved food': '🥫', grog: '🍹', mead: '🍶', 'mulled wine': '♨️', incense: '🪔', candles: '🕯️', 'holy water': '⛲', books: '📚', figurines: '🗿', tomes: '📕', mana: '💠', runestones: '🔯', art: '🖼️', 'fine art': '🖌️',
+  bones: '🦴', 'growth serum': '🌟', mandrake: '🪴', silk: '🎀', hardwood: '🌳', 'fine armaments': '🏹', // D-1103 point 1620: the T4 goods
 };
 export const goodGlyph = (good: string): string => GOOD_GLYPH[good] ?? '📦';
 /** The six needs and the two dreads (the GUI's Needs screen table). */
@@ -88,13 +89,13 @@ export const buildingGlyph = (name: string): string => BUILDING_GLYPH[name] ?? '
 export const RUNG_GLYPH: Record<string, string> = { recruit: '🧑', captive: '⛓️', relic: '🏺', relicUnknown: '🏺', gold: '🪙', item: '🧪', box: '🎁' }; // D-0976: a consumable rung
 /**
  * D-1119: a battle item's glyph (data/battleItems ids): the quest player's item pop and squad strip, the text UI's item lines. The T1 and
- * T2 items and the T4 ones their own; a T3 family its good's (coatings poison, charms, ward scrolls magic scrolls, bombs).
+ * T2 items and the T4 ones their own; a T3 family its good's (coatings acid, charms, ward scrolls magic scrolls, bombs).
  */
 const ITEM_OWN: Record<string, string> = {
   rope: '🪢', whetstone: '🪨', jack: '🦺', map: '🗺️', draught: '🧪', salts: '🧂',
   'turn-undead': '☀️', melting: '🔥', incense: '🪔', smoke: '💨',
 };
-const ITEM_FAMILY: Record<string, string> = { poison: '☠️', charms: '🧿', 'magic scrolls': '📜', bombs: '💣' };
+const ITEM_FAMILY: Record<string, string> = { acid: '🧫', charms: '🧿', 'magic scrolls': '📜', bombs: '💣' };
 export const itemGlyph = (id: string): string => ITEM_OWN[id] ?? ITEM_FAMILY[BATTLE_ITEM[id]?.goods[0] ?? ''] ?? '🎒';
 
 /** The icon tile's group (its border colour and shape in the GUI): skill (blue circle), battle (red circle), trait (rose rounded square), found quality (teal square), relic Type (brass dashed square), base star (gold double ring). */

@@ -102,8 +102,7 @@ export interface Merc {
   barks?: Partial<Record<BarkOn, string[]>>; // D-0625, D-0626: two lines each for being given a job, sent on a quest, given a relic (the recruit call); absent or empty: the stock lines
   greeting?: string;       // D-0594: its first words to the leader on meeting (the recruit call); absent: the stock line (dialogue's greetingOf)
   playerLines?: ('greeting' | BarkOn)[]; // D-1103 point 1388: the greeting and bark kinds the player wrote (point 1259's edits): an AI reply never overwrites them and a thrall's disposition change keeps them
-  speechExample?: string;  // legacy saves/queued replies; retained until a new pair is generated
-  persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); optional for older saves
+  persona?: string;        // D-0339, D-0618: the archetypes and maybe one word ("Tsundere ice queen with a good heart"); absent until the recruit call lands
   archetypes?: string[];   // D-0619: the one or two dealt archetypes the Persona took (the AI's, else the first dealt)
   artArch?: string;        // D-1103 point 1202: the archetype its picture was picked by, fixed at the start (its first archetype when the Persona lands; an edit keeps it)
   /** D-1103 point 1141 (the designer: "thrall disposition (eg obedient, etc, see the thrall table) should be stored and given to ai for
@@ -112,9 +111,9 @@ export interface Merc {
   disposition?: string;
   thrallVoice?: string;    // D-1103 point 1402: a thrall's voice set, by the disposition whose set it speaks with (the player's pick); absent: its disposition's
   voice?: string;          // D-0785: the dealt archetype whose voice set they speak with (the recruit AI's pick); absent: the first of `archetypes`
-  backstory: string;       // D-0341: short life-so-far bio (older saves keep their original text)
+  backstory: string;       // D-0341: short life-so-far bio
   joined: number;          // week hired or kept
-  metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); absent on an old save: counts from now
+  metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); met Strangers only
   origin?: { from: Ticket['from']; week: number; where?: string; faction?: string }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
   ticket: string | null;   // the ticket it was revealed from (its text line)
   leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
@@ -129,7 +128,7 @@ export interface Merc {
   quarters?: Record<string, string[]>;
   quartersWhy?: Record<string, string>;
   lookEdits?: LookEdits; // D-1103 points 1044, 1083: the player's rewrite of the written look (or a Look only write), drawn by the next splash or sprites redraw; a kept redraw clears it // D-1103 point 1041: the recruit call's few words on each own Quarters good ("carvers for a woodcarving hobby"); flavor only
-  // D-1211, D-1216 (design/unit-art.md section 2): the art deal at recruit (roster dealBody, hashed: no s.rng draw), stored; absent on older saves
+  // D-1211, D-1216 (design/unit-art.md section 2): the art deal at recruit (roster dealBody, hashed: no s.rng draw), stored
   body?: string;           // the art table's body word (hunk, bara, curvy, ...): also its Body type trait
   heightCm?: number;       // a height of the table's rows with that body; the player may edit it (clamped to the table's range)
   job?: WorkSkill;         // the work pose's trade: its best work skill once the recruit call's picks land, then fixed

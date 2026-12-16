@@ -63,12 +63,12 @@ describe('a toggle\'s steps (D-1023) and its draw on the base work (D-1024)', ()
     expect([2, 3, 4].map(t => Math.round(toggleShown(t) * 100))).toEqual([50, 70, 90]);
     expect(toggleText({ consumes: ['water'] }, 2)).toBe('+50% effectiveness, costs water worth 25% of its work before effectiveness'); // D-1103 point 711
     const s = rich();
-    buy(s, 'Farm', 't2', 't3', 't4', 'toggle:Fertilizing', 'toggle:Pesticides', 'toggle:Steel Ploughs');
+    buy(s, 'Farm', 't2', 't3', 't4', 'toggle:Fertilizing', 'toggle:Weed Killer', 'toggle:Growth Serum');
     const b = s.base.buildings.Farm!, act = activeNodes(s, b), node = (id: string) => treeOf('Farm').find(n => n.id === id)!;
     expect(toggleCap(act)).toBe(0);
-    expect(['toggle:Fertilizing', 'toggle:Pesticides', 'toggle:Steel Ploughs'].map(id => toggleLevel(b, node(id), act))).toEqual([2, 3, 4]);
+    expect(['toggle:Fertilizing', 'toggle:Weed Killer', 'toggle:Growth Serum'].map(id => toggleLevel(b, node(id), act))).toEqual([2, 3, 4]);
     // each running at its own tier's step: 50 + 70 + 90 shown (D-1103 points 711, 1348), on top of the three steps
-    for (const g of ['fertilizer', 'poison', 'steel tools']) s.stock[g] = 1e4; // D-1136: the Farm's toggles are the page's (Fertilizing, Pesticides, Steel Ploughs; D-1103 point 1356: Pesticides was Straw Hats)
+    for (const g of ['fertilizer', 'acid', 'growth serum']) s.stock[g] = 1e4; // D-1136: the Farm's toggles are the page's (Fertilizing, Weed Killer, Growth Serum; D-1103 point 1620)
     expect(E(s, 'Farm')).toBeCloseTo(1 + 0.3 + 0.5 + 0.7 + 0.9);
   });
   it('the supplies upgrade of a tier unlocks that step on every switched-on good of the building; − and + move a step; past the cap is refused', () => {

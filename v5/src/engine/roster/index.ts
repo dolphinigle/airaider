@@ -224,7 +224,7 @@ export function convertSkill(t: Pick<Merc, 'skills'>, to: 'thrall' | 'merc'): Sk
   const k: SkillName = to === 'thrall' ? 'Intimidation' : 'Leadership';
   return t.skills[k] ? k : null;
 }
-/** A unit's state in a trained skill: its skill, or a captive's Obedience (D-1244: a thrall has none; an old save's leftover is ignored). */
+/** A unit's state in a trained skill: its skill, or a captive's Obedience (D-1244: a thrall has none). */
 export const skillStateOf = (m: Pick<Merc, 'skills' | 'obedience' | 'captive'>, skill: string): Merc['skills'][SkillName] =>
   (skill === OBEDIENCE ? (m.captive ? m.obedience : undefined) : m.skills[skill as SkillName]);
 /** D-1244: a captive's Obedience level (0 for a thrall or a merc): what a captive request asks at its level. */
@@ -1561,11 +1561,10 @@ export const metLastWeek = (s: GameState, m: Merc): number => s.week + metWeeksL
 
 /**
  * D-0605 (designer: "unhired recruits should have a timer"): resolveWeek's step for the met Strangers: one whose wait is up leaves
- * (removed as a pass, nothing else held), with the report line. An old save's met Stranger starts its wait now.
+ * (removed as a pass, nothing else held), with the report line.
  */
 export function metWeekEnd(s: GameState, ev: GameEvent[]): string[] {
   const lines: string[] = [], ro = s.roster;
-  for (const m of ro.met) m.metWeek ??= s.week;
   for (const m of ro.met.filter(x => metWeeksLeft(s, x) <= 0)) {
     ro.met = ro.met.filter(x => x.id !== m.id);
     const line = `${m.name} LEFT: nobody ${m.captive ? 'kept' : 'hired'} them.`;

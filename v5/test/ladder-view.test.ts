@@ -60,17 +60,6 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
     expect(v.standing).toBe(standingAt(4).name);
   });
 
-  it('an older save with no paid record reads the week from the history and the reward from the ladder', () => {
-    const s = newGame({ seed: 1 });
-    s.base.prestige.held = rungAt(1);
-    pay(s);
-    delete s.base.prestige.paidLog;
-    s.history = [{ week: 2, prestigeHeld: rungAt(0) - 1 }, { week: 3, prestigeHeld: rungAt(0) }, { week: 4, prestigeHeld: rungAt(1) }] as GameState['history'];
-    const v = ladderView(s);
-    expect(v.rows[0]).toMatchObject({ week: 3, reward: rungFor(s, 0).text });
-    expect(v.rows[1]).toMatchObject({ week: 4 });
-  });
-
   it('the rows reach the next rung that adds manpower even when it is more than LADDER_AHEAD rungs up', () => {
     // D-1103 point 1358: the rungs follow the manpower steps (2 or 3 sub rungs between), so no such gap is left today; the rule stands for a ladder that has one
     let k = 0;

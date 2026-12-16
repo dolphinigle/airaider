@@ -36,7 +36,7 @@ export const CONDITIONS: Record<string, ConditionDef> = Object.fromEntries([
  * off their events). The same condition (id and target) again refreshes it: the newer span stands.
  */
 export function spawnCondition(s: GameState, id: string, weeks: number, opts: { target?: string; source?: string; week?: number } = {}): Condition {
-  const ev = (s.events ??= { active: [], past: [] }), w = opts.week ?? s.week;
+  const ev = s.events, w = opts.week ?? s.week;
   const c: Condition = { id, week: w, to: w + Math.max(1, weeks) - 1, ...(opts.target ? { target: opts.target } : {}), ...(opts.source ? { source: opts.source } : {}) };
   ev.conds = [...(ev.conds ?? []).filter(x => !(x.id === id && x.target === opts.target)), c];
   return c;

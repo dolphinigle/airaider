@@ -31,7 +31,7 @@ describe('D-1159: each spoken line comes with its face', () => {
     expect(bs.properties.intro!.items.properties.face!.enum).toEqual([...FACES]);
     for (const i of after.speaking) expect(as.properties[`n${i + 1}`]!.properties.after!.items.properties.face!.enum).toEqual([...FACES]);
     for (const id of after.after!.alive) expect(as.properties.reward!.properties[id]!.properties.face!.enum).toEqual([...FACES]);
-    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, net: {}, treatment: 0, gold: { before: 0, after: 0 }, events: [], xp: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       notes: s.roster.mercs.slice(0, 2).map(m => ({ unit: m.id, kind: 'idle' as const, why: 'had nothing to do', rank: 1, line: 'A quiet week.' })) };
     s.ai.requests = s.ai.requests.filter(r => r.kind !== 'report'); reportRequest(s);
     const rs = reportPrompt(s.ai.requests.find(r => r.kind === 'report') as never).schema as S;
@@ -71,7 +71,7 @@ describe('D-1159 (D-1103 point 651): a merc does not recite its ties', () => {
   const week = (whys: string[]) => {
     const s = newGame({ seed: 3 }), [a, b] = s.roster.mercs;
     s.relations!.pairs[pairKey(a!.id, b!.id)] = { a: a!.id < b!.id ? a!.id : b!.id, b: a!.id < b!.id ? b!.id : a!.id, ops: [], status: 1 }; // friends
-    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
+    s.report = { week: 1, quest: null, bubbles: [], work: [], made: {}, used: {}, net: {}, treatment: 0, gold: { before: 0, after: 0 }, events: [], xp: {}, morale: [], wages: 0, prestige: { held: 0, inUse: 0 }, lines: [],
       notes: [a!, b!].map((m, i) => ({ unit: m.id, kind: 'shortage' as const, why: whys[i]!.replace('{b}', b!.name).replace('{a}', a!.name), rank: 1, line: 'Hm.' })) };
     s.ai.requests = []; reportRequest(s);
     const req = s.ai.requests.find(r => r.kind === 'report') as ReportReq;

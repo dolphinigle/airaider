@@ -79,11 +79,11 @@ export interface PrestigeState {
   held: number;            // the level the base holds, recomputed at End week (D-0292, D-0300); buys check free = held − in use
   homeHeld?: number;       // D-1076, D-1103 point 609: the held the staff would hold with everyone home (the recount's projection); the manpower limit reads it
   entries: PrestigeEntry[];
-  sourceDetails?: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount; optional on old saves
+  sourceDetails: Record<string, PrestigeDetail[]>; // D-0354: itemized snapshot from the same recount
   sources: Record<string, number>; // last count by source ('relics', 'Library' …; D-0606: no 'upgrades'), for the bar's tooltip
-  rungs?: number;          // D-0367: ladder rungs paid so far (engine/base/ladder.ts); absent on an older save, counted from held then
-  boxes?: number;          // D-1099 point 4: the ladder's box rungs paid so far (P.prestige.ladder.boxes, in order); absent: none
-  paidLog?: { week: number; reward: string }[]; // each rung paid, by its place on the ladder: the week it paid and what (the Ladder view); absent on an older save
+  rungs: number;           // D-0367: ladder rungs paid so far (engine/base/ladder.ts)
+  boxes: number;           // D-1099 point 4: the ladder's box rungs paid so far (P.prestige.ladder.boxes, in order)
+  paidLog: { week: number; reward: string }[]; // each rung paid, by its place on the ladder: the week it paid and what (the Ladder view)
   grace?: PrestigeGrace;   // D-1103 point 612: the Prestige grace pool (base/week.ts graceWeek); absent: full, nothing read yet
 }
 
@@ -180,12 +180,12 @@ export interface BaseState {
   /** D-0453: last week's goods made per building (building → good → units), set by runHomeWork: the boosts' payback reads it. */
   made: Record<string, Record<string, number>>;
   /** Per building, the ticked goods produce skipped last week for short inputs (below target, WP left when tried), each with the
-   * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection (absent in an older save). */
+   * inputs short then, set by runHomeWork: the Building card's '⚠ needs' badge reads it off the projection. */
   starved?: Record<string, Record<string, string[]>>;
   /** D-1063: the Control the Torture Chamber's Thrall masters gave this week (controlPerWp x its work points), set by runHomeWork; setMorale reads the thralls' share. */
   control?: number;
   /** D-0740: last week's goods flows line by line (who made or used a good, and how), written wherever `flows` is, so a good's
-   * lines sum to its made (+) and used (−); a line with `short` is something that went without (absent in an older save). */
+   * lines sum to its made (+) and used (−); a line with `short` is something that went without. */
   flowLines?: FlowLine[];
 }
 /** D-0740: one line of a good's week: +made / −used, the building (or the ration) that did it, how in a short plain phrase, and

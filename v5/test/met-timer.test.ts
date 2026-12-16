@@ -58,15 +58,13 @@ describe('D-0605: the timer on a met Stranger', () => {
     expect(s.report!.lines.some(l => / LEFT: nobody/.test(l))).toBe(false);
   });
 
-  it('met after the week resolved (the report still this week\'s): its wait starts next week; an old save\'s counts from now', () => {
+  it('met after the week resolved (the report still this week\'s): its wait starts next week', () => {
     let s = newGame({ seed: 7 });
     resolveWeek(s, [], []);
     s.phase = 'plan'; s.screen = { name: 'unknowns', from: 'base' }; // D-1102 point 6: the Unknowns open on their screen only
     s.roster.tickets = [newTicket(s, 'recruit', 1, 1, 'inn')];
     s = step(s, { t: 'reveal', ticket: s.roster.tickets[0]!.id }).state;
     expect(s.roster.met[0]!.metWeek).toBe(s.week + 1);
-    const o = s.roster.met[0]!;
-    delete o.metWeek;
-    expect(metWeeksLeft(s, o)).toBe(P.roster.metWeeks - 1);
+    expect(metWeeksLeft(s, s.roster.met[0]!)).toBe(P.roster.metWeeks);
   });
 });

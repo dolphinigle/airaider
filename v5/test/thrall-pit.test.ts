@@ -48,15 +48,6 @@ describe('D-1244: no Obedience on mercs or thralls, and it caps nothing', () => 
     expect(newMerc(s, { captive: true }).obedience).toMatchObject({ level: 1 });
   });
 
-  it('a thrall\'s skills are held by Terror alone; an old save\'s leftover Obedience on a thrall is ignored (no cap, no lesson)', () => {
-    const { th } = base();
-    th.obedience = { star: 2, level: 1, xp: 0 }; // an old save's leftover
-    th.skills.Cooking = { star: 3, level: 5, xp: 0 };
-    expect(trainedLevel(th, 'Cooking')).toBe(5);
-    expect(skillCap(th, 'Cooking')).toBeGreaterThan(1);
-    expect(learnable(th, PIT)).not.toContain(OBEDIENCE);
-  });
-
   it('a captive\'s Obedience caps none of its skills', () => {
     const { c } = base();
     c.skills.Cooking = { star: 3, level: 7, xp: 0 };

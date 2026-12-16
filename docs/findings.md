@@ -280,6 +280,7 @@ Rules:
 - **A portable SHA-256 manifest recovered the original splash and sheet byte for byte from a simulated archive.** Count single-link storage separately when estimating the space a local eviction could reclaim. (E-0529)
 - **A full painted splash can arrive with near-opaque alpha across the whole picture.** Both first Lore scenes had median alpha 252. Checking complete row and column coverage before setting the exported panel to 255 preserved every RGB value and four separate portrait cutouts. Keep the original PNG and reject real holes or fades. (E-0538)
 - **A stock unit look is replaced in one go by rewriting its spec row.** Rewrite the row in E-0354's specs, run the game's own regenerate (splash, then sheet) on it, copy the files over the stock set: about $0.07 and five minutes, no re-roll (E-0540)
+- **The goods icon and tile sheet prompts carry to new goods unchanged.** Five medium 2x2 sheets drew 7 icons and 11 tiles for $0.075, all passing code cuts and a Haiku look (E-0541)
 
 ## Doesn't work
 

@@ -57,7 +57,7 @@ export function newBase(): BaseState {
   P.start.buildings.forEach(b => { buildings[b] = makeBuilding(b); });
   return {
     buildings, hold: newHold(P.start.buildings), research: [...START_RESEARCH],
-    lessons: [], prestige: { held: 0, entries: [], sources: {}, grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, starved: {},
+    lessons: [], prestige: { held: 0, entries: [], sources: {}, sourceDetails: {}, rungs: 0, boxes: 0, paidLog: [], grace: { left: P.prestige.grace.weeks, week: 0, on: false } }, noAccess: {}, flows: {}, output: {}, wp: {}, made: {}, starved: {},
   };
 }
 

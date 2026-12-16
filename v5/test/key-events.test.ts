@@ -113,20 +113,6 @@ function oldDirector(): void {
     expect(both).toBeGreaterThan(10);
   }
 }
-describe('D-0603, D-1126: the milestones (2)', () => {
-
-  it('an old save without keysDone, the Inn already standing: it fires at the next week start, once', () => {
-    const s = newGame({ seed: 4 });
-    s.week = 30;
-    s.base.buildings.Inn = makeBuilding('Inn');
-    delete s.events.keysDone;
-    nextWeek(s);
-    expect(keysIn(s)).toEqual(['key.inn']);
-    nextWeek(s);
-    expect(keysIn(s)).toEqual([]);
-  });
-});
-
 describe('D-1103 point 1218: The Prison Opens', () => {
   it('the week after the Prison first stands, one 1★ captive Unknown arrives free, once', () => {
     const s = newGame({ seed: 3 });

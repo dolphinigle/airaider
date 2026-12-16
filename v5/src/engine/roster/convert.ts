@@ -220,7 +220,7 @@ export function applyToPens(s: GameState, cmd: { t: 'toPens'; unit: string }, ev
   if (relic) { relic.holder = null; delete relic.given; }
   ro.thralls = ro.thralls.filter(x => x.id !== t.id);
   Object.assign(t, { thrall: false, captive: true, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
-  t.obedience = { star: unitStar(t), level: 1, xp: 0 }; // D-1244: fresh (an old save's thrall may still carry one)
+  t.obedience = { star: unitStar(t), level: 1, xp: 0 }; // D-1244: fresh
   t.hp = maxHp(t);
   ro.pens.push(t);
   tally(s, 'toPens');

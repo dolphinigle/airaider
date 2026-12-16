@@ -187,14 +187,6 @@ describe('the run keeps each check as it resolved (the Reward screen\'s checks s
     expect(renderScreen(a, choices(a))).toContain(`Checks: Sucking bog: 🌿 Nature ${name} ${Math.round(c.chance * 100)}% ${c.pass ? 'passed' : 'failed'}`);
   });
 
-  it('an old save\'s run with no checks field still renders the Reward screen', () => {
-    const { s } = run2(45);
-    delete s.quest.run!.checks;
-    fight.script = [];
-    const r = step(s, choices(s).find(x => x.id === 'goall')!.cmd).state;
-    expect(r.quest.run!.checks).toBeUndefined();
-    expect(renderScreen(r, choices(r))).not.toContain('Checks:');
-  });
 });
 
 describe('restClear: the rest-of-quest odds both run screens show (the fights left times the quest-ending checks ahead)', () => {

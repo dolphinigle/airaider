@@ -81,11 +81,11 @@ const plus = (d: number): string => `${d > 0 ? '+' : d < 0 ? '−' : '±'}${Math
 /**
  * The report's first line (the GUI's result strip): gold with the week's change (the report's gold as the week resolved, so the
  * planning's buys are not counted), Prestige and the mercs' mean Morale with their change (the week's history lines), and how many
- * can level now (levelSummary). An old save's report, or a week with no line before it, prints the totals alone.
+ * can level now (levelSummary). A week with no line before it prints the totals alone.
  */
 function resultLine(s: GameState): string {
   const r = s.report!, h = s.history.find(x => x.week === r.week), was = s.history.find(x => x.week === r.week - 1);
-  const gold = r.gold ? `gold ${plus(r.gold.after - r.gold.before)}` : `gold ${s.gold}`; // the week's own change, as the report's Gold line
+  const gold = `gold ${plus(r.gold.after - r.gold.before)}`; // the week's own change, as the report's Gold line
   const pres = `◆ ${r.prestige.held}${was ? ` (${plus(r.prestige.held - was.prestigeHeld)})` : ''}`;
   const morale = h ? `Morale ${r1(h.moraleAvg)}${was ? arrow(h.moraleAvg - was.moraleAvg) : ''}` : '';
   return `Result: ${[gold, pres, morale, `${levelSummary(s).ready.length} can level`].filter(Boolean).join(' · ')}`;
@@ -99,7 +99,6 @@ function resultLine(s: GameState): string {
 const DID: Record<string, string> = { quest: 'quest', work: 'worked', lesson: 'lesson', patient: 'patient', loan: 'on loan', idle: 'no Job' };
 function xpLines(s: GameState): string[] {
   const r = s.report!, xp = r.xp;
-  if (!xp) return [];
   const ups = r.skillUps ?? [];
   const rows = [...s.roster.mercs, ...s.roster.thralls].flatMap(m => {
     const x = xp[m.id];
@@ -134,7 +133,7 @@ const WEEK_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
       ...r.work.map(w => `  ${unitName(s, w.unit)} (${roles(w.building) > 1 ? `${w.job} @ ${w.building}` : w.building}): ${r1(w.wp)} WP → ${Object.entries(w.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || effectOf(s, w.building, w)}`),
       `  Made: ${Object.entries(r.made).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'} · Used: ${Object.entries(r.used).map(([g, n]) => `${r1(n)} ${g}`).join(', ') || 'nothing'}`,
       ...(decayText(r.decay) ? [`  ${decayText(r.decay)}`] : []), // D-0790
-      ...(r.net ? [`  Stock this week: ${Object.entries(r.net).filter(([g, n]) => Math.abs(n) >= 0.05 && Math.abs(n + (r.decay?.goods[g] ?? 0)) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`] : []),
+      `  Stock this week: ${Object.entries(r.net).filter(([g, n]) => Math.abs(n) >= 0.05 && Math.abs(n + (r.decay?.goods[g] ?? 0)) >= 0.05).sort((a, b) => a[1] - b[1]).map(([g, n]) => `${g} ${n > 0 ? '+' : '−'}${r1(Math.abs(n))}`).join(', ') || 'no change'}`,
       `  Morale: ${r.morale.map(m => `${unitName(s, m.unit)} ${moraleArrowText(m.before, m.after)} (Lv${m.level})`).join(', ')}`,
       `  Wages ${r.wages}${r.treatment ? ` · Treatment ${r.treatment}` : ''} · Prestige ${r.prestige.held} (${r.prestige.inUse} in use, ${r.prestige.held - r.prestige.inUse} free)`,
       ...r.lines.filter(l => !/^Prestige \d+ reached: /.test(l) && !/ LEFT: \w+ was short /.test(l)).map(l => '  ' + l), // D-1180: a rung paid is the Prestige section, a hunger leave The company's

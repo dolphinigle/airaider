@@ -11,7 +11,7 @@ const DIS = 'out.farm.down.disaster';
 function game(ago: number): GameState {
   const s = newGame({ seed: 3 });
   s.phase = 'plan'; s.screen = { name: 'base' }; s.week = 20;
-  s.events = { active: [], past: [{ id: DIS, week: s.week - ago } as never] };
+  s.events = { ...s.events, active: [], past: [{ id: DIS, week: s.week - ago } as never] };
   return s;
 }
 
@@ -29,7 +29,7 @@ describe('a big event over', () => {
   });
   it('not before its last week, and never for a one-week or small event', () => {
     expect(eventsOver(game(1))).toEqual([]);
-    const s = newGame({ seed: 3 }); s.week = 20; s.events = { active: [], past: [{ id: 'out.farm.down.strong', week: 19 } as never] };
+    const s = newGame({ seed: 3 }); s.week = 20; s.events = { ...s.events, active: [], past: [{ id: 'out.farm.down.strong', week: 19 } as never] };
     expect(eventsOver(s)).toEqual([]);
   });
 });

@@ -99,6 +99,5 @@ export const moraleArrowText = (now: number, after: number): string => {
 export const sum = (xs: number[]): number => xs.reduce((a, b) => a + b, 0);
 export const clamp = (x: number, lo: number, hi: number): number => Math.max(lo, Math.min(hi, x));
 
-/** D-0361: new pairs, with the original single example retained for old saves. Treat as read-only. */
-export const voiceExamples = (m: Pick<Merc, 'speechExamples' | 'speechExample'>): string[] =>
-  m.speechExamples?.length ? m.speechExamples : m.speechExample ? [m.speechExample] : [];
+/** D-0361: a unit's two short remarks. Treat as read-only. */
+export const voiceExamples = (m: Pick<Merc, 'speechExamples'>): string[] => m.speechExamples ?? [];

@@ -264,14 +264,14 @@ function calendarWeek(s: GameState, ev: GameEvent[]): void {
  * by week's `startNextWeek` after the week number advances, before the board is made.
  */
 export function drawEvents(s: GameState, ev: GameEvent[]): void {
-  const E = P.events, w = s.week, st = (s.events ??= { active: [], past: [] });
+  const E = P.events, w = s.week, st = s.events;
   st.past = st.past.filter(p => w - p.week < E.keepWeeks);
   if (st.conds) st.conds = st.conds.filter(c => c.to >= w);
   pruneLog(s);
   st.active = [];
   // D-1103 point 1604: the must-happen events queue (tiers.ts): one a week, the rest wait their turn
   queueMust(s);
-  const done = st.keysDone!, must = nextMust(s), keys = KEY_EVENTS.filter(k => k.id === must);
+  const done = st.keysDone, must = nextMust(s), keys = KEY_EVENTS.filter(k => k.id === must);
   if (must && !keys.length) postTier(s, must, ev);
   // D-0603: the milestones due this week take their targets first; D-1126: the director draws up to P.events.leadWeeks ahead
   // D-1103 point 1540: with the E-0516 list on, its roll (events/list/fire.ts) replaces the director's draw, rumours and mood roll

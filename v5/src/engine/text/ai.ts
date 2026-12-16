@@ -450,7 +450,6 @@ export function thrallRequest(s: GameState, m: Merc): void {
   // tone words and speech examples are its disposition's, from the pool now (the AI-off text) and from this call's reply when it lands
   m.speech = THRALL_TONE[d] ?? 'plain';
   m.speechExamples = thrallVoiceLines(key, d);
-  delete m.speechExample;
   put(s, {
     id, kind: 'thrall', ref: m.id, week: s.week + 1, disposition: d, gloss, ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}),
     like: { greeting: like('greeting'), job: like('job'), quest: like('quest'), gift: like('gift') },
@@ -599,7 +598,6 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
           .filter((x, i, a) => a.findIndex(y => y.toLowerCase() === x.toLowerCase()) === i).slice(0, P.ai.speechExamples);
         f('speechExamples', xs.length ? xs : null);
       }
-      if ('speechExample' in out) f('speechExample', out.speechExample === '' ? '' : shortUtterance(out.speechExample));
       if ('greeting' in out) f('greeting', greetingUtterance(unlabel(out.greeting, [req.name]))); // D-0594; D-0622, D-1186: the name is dealt and handed over
       if ('lines' in out) { // D-0625, D-0626: each kept line a short utterance; a kind with none keeps the stock lines
         const o = obj(out.lines), kept: Record<string, string[]> = {};
@@ -789,7 +787,6 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (typeof ok.voice === 'string') m.voice = ok.voice; // D-0785
   if (typeof ok.speech === 'string') m.speech = req.quirk ? `${ok.speech.split(';')[0]!.trim() || 'plain'}; ${req.quirk}` : ok.speech; // D-0548: tone words; quirk
   if (Array.isArray(ok.speechExamples)) m.speechExamples = ok.speechExamples as string[];
-  if (typeof ok.speechExample === 'string') m.speechExample = ok.speechExample;
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
   if (typeof ok.greeting === 'string' && !playerLine(m, 'greeting')) m.greeting = ok.greeting; // D-0594; D-1103 point 1388: an edited one stays
   if (ok.lines && !m.captive && !m.thrall) m.barks = { ...(m.barks ?? {}), ...Object.fromEntries(Object.entries(ok.lines as Record<string, string[]>).filter(([on]) => !playerLine(m, on as BarkOn))) }; // D-0625, D-0626; point 1388
