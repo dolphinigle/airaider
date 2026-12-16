@@ -72,6 +72,10 @@ Continue the existing controller. A source or review with an uncertain outcome s
 
 The Dec 16 cold Git tree scan hit the five-minute command limit before the registry commit. The installer now gives local checkpoint commands 20 minutes by default and the user unit 45 minutes for the whole batch. Keep the normal receipt checks and retries. E-0536 uses the same local command allowance. A media push alone does not prove game installation.
 
+## Bulk result
+
+The E-0538 v4 capture completed on Dec 16. Its finished receipt records 1,439 looks and 2,407 source requests. All 676 verified looks were installed in addition to the four pilot installations. The remaining 763 comprise 470 source holds, one ambiguous source, 88 native holds and 204 sprite holds. Each of the 880 eligible sheets had one Luna request. The other 559 looks had none. Keep the original evidence for E-0536.
+
 ## Catalog correction for future combat sets
 
 D-1103 points 1518 and 1519 already gave combat thralls arena work and scoped dull colors to their rags. The shared offline builder had still selected unrelated work. The four combat candidates in the initial draft roster were replaced before drawing. The frozen pilot uses cooking, crafting, artistry, tailoring, mining, medicine, alchemy and smithing, with eight races, four women, four men and two of each of the four gear weights.

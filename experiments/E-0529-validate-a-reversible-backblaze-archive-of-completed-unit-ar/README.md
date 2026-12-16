@@ -78,4 +78,4 @@ The 10 isolated eviction tests and 22 archive tests passed. The live local prefl
 
 ## Verdict
 
-Private B2 recovery works for the live trial. Full-run coverage requires its own verified manifest and completion receipt.
+On Dec 16 the full merc archive completed. B2 lists manifest `e52cf34a0c9b684bd64b02c6e2fe3bacd3afa07e5a2eddd86e6a1bfd6ef702dc` for 3,209 verified PNGs (8,569,838,062 bytes). The cleanup restored and hash-checked both Catkin man Animal Companion 6 originals from that manifest. At 18:49 WIB it removed 1,448 published single-link originals, freeing 3,864,563,712 allocated bytes. It retained 468 linked originals, all 1,293 held files and the game media. See `~/airaider-data/art-archive/e0508-merc/{completed,eviction}.json`. The thrall and recovery cohorts are separate.
