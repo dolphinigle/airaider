@@ -8,7 +8,7 @@ import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungAt, rungFo
 import {
   COMBINE_NODE, RARITY, combineCost, combineView, combineWeek, drawItem, giftItem, giveItem, inventoryOpen, inventoryView, itemKey, itemTargets, itemTier, rarityWord, xpOf,
 } from '../src/engine/inventory';
-import { newInjury, newTicket, prepareUnit, prizeRelic } from '../src/engine/roster';
+import { bestSkill, newInjury, newTicket, prepareUnit, prizeRelic } from '../src/engine/roster';
 import { drawEvents } from '../src/engine/events/director';
 import { seedRng } from '../src/engine/rng';
 import type { GameEvent, GameState, Item, Merc } from '../src/engine/types';
@@ -151,6 +151,7 @@ describe('each consumable (D-0972, D-0973, the artifact)', () => {
     }
     const t = warehouse(); const w = merc(t, 1);
     w.battle = []; for (const k of ['Melee', 'Ranged', 'Magic', 'Spirit'] as const) delete w.skills[k];
+    w.main = bestSkill(w); // a work skill leads
     const r = use(t, { kind: 'addSkill', form: 'martial', star: 2 }, x => x.target.unit === w.id), after = merc(r.s, 1);
     // D-1103 point 1019: a plain add: its main skill (a work one) still sets its attack, improvised
     const k = (['Melee', 'Ranged', 'Magic', 'Spirit'] as const).find(x => after.skills[x])!;

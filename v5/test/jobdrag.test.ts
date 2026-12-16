@@ -8,8 +8,8 @@ import type { GameState } from '../src/engine/types';
 
 /** A new game on the Base with a Farm, a Library and a Mess Hall, each starting merc in the first building the board lists for
  *  them that no one works yet (a new game starts with no Jobs and the Work Yard alone). */
-const base = (): GameState => {
-  let s = newGame({ seed: 19 }); s.phase = 'plan'; s.screen = { name: 'jobs', from: 'base' }; // D-1103 point 1200: the main-skill tie moved the starters: seed 19 (was 8); point 1019: the starters moved (a work main skill rolls no fight): seed 8 (was 6); D-1237: the starters moved again (no wanted Type): seed 6 (was 1); D-1179: the starters moved with the RNG stream (no room wants): seed 1 (was 23); D-1109 moved the starters' deal: a seed whose starters can both swap and be refused
+const base = (seed = 19): GameState => {
+  let s = newGame({ seed }); s.phase = 'plan'; s.screen = { name: 'jobs', from: 'base' }; // D-1103 point 1200: the main-skill tie moved the starters: seed 19 (was 8); point 1019: the starters moved (a work main skill rolls no fight): seed 8 (was 6); D-1237: the starters moved again (no wanted Type): seed 6 (was 1); D-1179: the starters moved with the RNG stream (no room wants): seed 1 (was 23); D-1109 moved the starters' deal: a seed whose starters can both swap and be refused
   for (const n of ['Farm', 'Library', 'Mess Hall']) s.base.buildings[n] = makeBuilding(n);
   const used = new Set<string>();
   for (const m of s.roster.mercs) {
@@ -32,12 +32,13 @@ describe('D-0485: a drop is the Job board\'s choices', () => {
     expect(planDrop(run(b, p.steps), w.id, 'bench')).toBeNull(); // on the bench already
   });
   it('onto another worker: a swap when both may work there; D-1103 point 816: the worker to the bench, named, when only the unit may; else the engine\'s reason', () => {
-    const s = base(), b = board(s), workers = s.roster.mercs.filter(m => jobOf(s, m.id));
+    let swapped = 0, bumped = 0, refused = 0;
+    for (let seed = 1; seed <= 30; seed++) { // D-1103 point 1628: over several companies, no one seed holds all three
+    const s = base(seed), b = board(s), workers = s.roster.mercs.filter(m => jobOf(s, m.id));
     const may = (m: { id: string }, j: { building: string; job: number }): boolean => {
       const x = run(b, [{ cmd: { t: 'unassign', unit: m.id } }]); // the slot's worker gone: may m take that Job?
       return choices(x).some(c => c.cmd.t === 'assign' && c.cmd.unit === m.id && c.cmd.building === j.building && c.cmd.job === j.job);
     };
-    let swapped = 0, bumped = 0, refused = 0;
     for (const x of workers) for (const y of workers) {
       const jx = jobOf(b, x.id)!, jy = jobOf(b, y.id)!;
       if (x === y || (jx.building === jy.building && jx.job === jy.job)) continue;
@@ -53,6 +54,7 @@ describe('D-0485: a drop is the Job board\'s choices', () => {
         expect(p.note).toMatch(new RegExp(`^${y.name} can't work as .+, so ${y.name} goes idle\\.$`));
         bumped++;
       } else { expect(jobOf(after, y.id)).toEqual(jx); swapped++; }
+    }
     }
     expect(swapped).toBeGreaterThan(0); expect(bumped).toBeGreaterThan(0); expect(refused).toBeGreaterThan(0);
   });

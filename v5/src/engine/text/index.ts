@@ -73,7 +73,7 @@ const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' 
 const KIND_WORD: Record<Ticket['kind'], string> = { recruit: 'Stranger (recruit)', captive: 'Stranger (captive)', relic: 'Unidentified relic' };
 // D-0304: the reveal never contradicts the line, so a Stranger is a person and an Unidentified item a thing. D-0467: a ticket with no
 // Guaranteed lean gets a plain noun that names no trait, skill, background, race, gender, Type or quality (test/pull.test.ts checks)
-export const PEOPLE = ['a drifter', 'a traveller', 'a wanderer', 'a newcomer'];
+export const PEOPLE = ['a drifter', 'a traveller', 'a passer-by', 'a newcomer'];
 export const THINGS = ['a wrapped parcel', 'a strange bundle', 'a dented crate', 'a sealed sack'];
 
 // D-0466, D-0467: the templates' flavor for a ticket's leans (the E-0127 mock's; the AI writes its own on the quest card call).

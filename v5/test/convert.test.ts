@@ -200,7 +200,7 @@ describe('D-1244: win over as a merc', () => {
     const l = lessonsOf(s, PIT)[0]!;
     expect(l.weeks).toBe(1);
     expect(l.progress).toBeGreaterThan(0);
-    s = play(s, pick(s, x => x.id === `px${idNum(t.id)}`));
+    s = play(s, pick(s, x => x.id === `px${idNum(l.trainer)}`));
     expect(lessonsOf(s, PIT)).toEqual([]);
     s = play(s, convertOf(s, c, 'merc'));
     expect(lessonsOf(s, PIT)[0]).toMatchObject({ progress: 0, weeks: 0 });

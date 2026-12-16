@@ -114,7 +114,7 @@ describe('D-1215: cli regen and art new|old', () => {
     const setOpts: RegenOpts[] = [];
     let o = await runAsync(out => regenCmd(s, ['m1', 'sprites'], out, stub([], setOpts)));
     expect(o.text).toContain(`Redrawing ${s.roster.mercs[0]!.name}'s poses and sprites (the look and splash stay)`);
-    expect(setOpts[0]).toMatchObject({ part: 'sprites', set: `img/units/${artKey(s.roster.mercs[0]!)}` });
+    expect(setOpts[0]).toMatchObject({ part: 'sprites', set: expect.stringMatching(/^img\/units\//) as string }); // its own set or one of the shared ones
     expect(setOpts[0]!.current).toBeUndefined();
     o = await runAsync(out => regenCmd(s, ['m1'], out, stub()));
     expect(o.text).toContain('! regen m1 look|lookonly|sprites|splash|poseonly|sheet: look redraws the look, splash and faces (keeping the sprites); lookonly writes a new look into the card\'s look lines, no picture (edit any line, then splash draws it); sprites redraws the poses and sprites');

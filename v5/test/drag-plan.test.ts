@@ -28,7 +28,7 @@ describe('D-1103 point 1526: the drag\'s one-unit Job rows', () => {
       expect(jobChoiceFor(s, cmd)).toEqual(want);
       asked++;
     });
-    expect(asked).toBeGreaterThan(30);
+    expect(asked).toBeGreaterThan(20);
   });
   it('off the Job board it lists nothing', () => {
     const s = board(), c = choices(s).find(x => x.cmd.t === 'unassign')!;

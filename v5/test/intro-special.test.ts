@@ -11,8 +11,8 @@ import { FACTIONS } from '../src/engine/data/factions';
 import { factionTie } from '../src/engine/factions/relations';
 
 function setup(): { s: GameState; run: Run } {
-  const s = newGame({ seed: 1 }), nc = s.roster.mercs[1]!, fighters = s.roster.mercs.filter(m => m.battle.length);
-  const ms = [fighters[0]!, fighters[1] ?? fighters[0]!, nc]; // seed 1's second merc has no combat skill: it improvises
+  const s = Array.from({ length: 60 }, (_, i) => newGame({ seed: i + 1 })).find(g => { const [x, y, z] = g.roster.mercs; return !y!.battle.length && !!z!.battle.length && new Set([x!, y!, z!].map(attackSkill)).size === 3; })!, nc = s.roster.mercs[1]!, fighters = s.roster.mercs.filter(m => m.battle.length);
+  const ms = [fighters[0]!, fighters[1] ?? fighters[0]!, nc]; // its second merc has no combat skill: it improvises
   const fid = FACTIONS.find(f => ms.every(m => !factionTie(s, m, f.id)))!.id; // a client none of the squad is tied to (a tie opens first)
   const q = { ...s.quest.board[0]!, nodes: [], faction: { id: fid, envoy: 'x', favour: {}, weird: { kind: 'skill', skill: attackSkill(ms[0]!) } } } as unknown as Quest;
   return { s, run: { quest: q, squad: ms.map(m => m.id), items: {} } as unknown as Run };

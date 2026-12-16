@@ -18,6 +18,7 @@ function run(s: GameState, cmd: BaseCommand): void {
 function rich(): GameState {
   const s = roomyHold(newGame({ seed: 2 }));
   s.phase = 'plan';
+  s.roster.mercs[0]!.skills.Lore ??= { star: 2, level: 1, xp: 0 }; // someone for the Library
   s.gold = 1e6;
   for (const g of ['wood', 'planks', 'stone', 'hides', 'iron', 'clay', 'bricks', 'furniture', 'glassware', 'steel', 'rugs', 'velvet', 'machinery', 'luxury furniture']) s.stock[g] = 1e3; // D-1103 points 619, 622: hides for the Halls T2 step
   run(s, { t: 'build', building: 'Library' });

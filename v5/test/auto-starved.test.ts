@@ -21,6 +21,7 @@ function kitchen(tiles: (string | null)[], extra: Record<string, number>): GameS
   b.tiles = tiles;
   if (tiles.every(t => t == null)) { b.auto = true; b.autoLv = 1; }
   const cook = s.roster.mercs.find(m => !Object.values(s.base.buildings).some(x => x.jobs.some(j => j.workers.includes(m.id))))!;
+  cook.skills.Cooking ??= { star: 2, level: 1, xp: 0 };
   b.jobs[0]!.workers = [cook.id];
   const made = ['soup', 'meal', 'bread', 'cheese', 'preserved food', 'feast', 'roast', 'sweets', 'sugar'];
   Object.assign(s.stock, { meat: 50, milk: 50, herbs: 50, mushrooms: 50, fish: 50, pottery: 50, vegetables: 50, grain: 50, water: 50, honey: 50, eggs: 50, fruit: 50 },

@@ -6,7 +6,7 @@ import { makeBuilding } from '../src/engine/base';
 import { newTicket, prepareUnit } from '../src/engine/roster';
 
 const foundOf = (s: ReturnType<typeof newGame>, id: string): string =>
-  (s.ai.requests.find(x => x.kind === 'recruit' && x.ref === s.roster.hidden![id]!.id) as unknown as { found: string }).found;
+  (s.ai.requests.find(x => x.kind === 'recruit' && x.ref === s.roster.hidden![id]!.id) as unknown as { met: string }).met;
 
 describe('D-1103 point 1236: where an Unknown was found', () => {
   it("a quest's Unknown names its place in the recruit call; the Inn's says the Inn", () => {
