@@ -6543,6 +6543,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-tailoring-4"
   },
+  "easterner-man/throwing-4": {
+    "base": "img/units/shared/easterner-man/throwing-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 171.27553562531142,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/throwing-4"
+  },
   "easterner-man/throwing-5": {
     "base": "img/units/shared/easterner-man/throwing-5",
     "canvas": "v3",
@@ -6558,6 +6566,14 @@
     "drawnCm": 171.64341761115955,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/throwing-6"
+  },
+  "easterner-man/two-handed-graceful-4": {
+    "base": "img/units/shared/easterner-man/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 181.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/two-handed-graceful-4"
   },
   "easterner-man/two-handed-graceful-5": {
     "base": "img/units/shared/easterner-man/two-handed-graceful-5",
@@ -6759,6 +6775,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/weapon-and-shield-2"
   },
+  "easterner-man/weapon-and-shield-4": {
+    "base": "img/units/shared/easterner-man/weapon-and-shield-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 163.30085460780577,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/weapon-and-shield-4"
+  },
   "easterner-man/weapon-and-shield-5": {
     "base": "img/units/shared/easterner-man/weapon-and-shield-5",
     "canvas": "v3",
@@ -6787,6 +6811,14 @@
     "cm": 160,
     "drawnCm": 160.0,
     "source": "E-0450:easterner-woman/alchemy-2"
+  },
+  "easterner-woman/animal-companion-5": {
+    "base": "img/units/shared/easterner-woman/animal-companion-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 144.7891805887033,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/animal-companion-5"
   },
   "easterner-woman/animal-companion-6": {
     "base": "img/units/shared/easterner-woman/animal-companion-6",
@@ -6843,6 +6875,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/beast-form-3"
   },
+  "easterner-woman/beast-form-4": {
+    "base": "img/units/shared/easterner-woman/beast-form-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 144.5480826924126,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/beast-form-4"
+  },
   "easterner-woman/beast-form-5": {
     "base": "img/units/shared/easterner-woman/beast-form-5",
     "canvas": "v3",
@@ -6859,6 +6899,22 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/beast-form-6"
   },
+  "easterner-woman/blood-magic-4": {
+    "base": "img/units/shared/easterner-woman/blood-magic-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 164.98299406061219,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/blood-magic-4"
+  },
+  "easterner-woman/blood-magic-5": {
+    "base": "img/units/shared/easterner-woman/blood-magic-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 160.37364245118454,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/blood-magic-5"
+  },
   "easterner-woman/blood-magic-6": {
     "base": "img/units/shared/easterner-woman/blood-magic-6",
     "canvas": "v3",
@@ -6874,6 +6930,14 @@
     "drawnCm": 143.45732144686957,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/bow-2"
+  },
+  "easterner-woman/bow-4": {
+    "base": "img/units/shared/easterner-woman/bow-4",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 143.29158290809752,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/bow-4"
   },
   "easterner-woman/bow-5": {
     "base": "img/units/shared/easterner-woman/bow-5",
@@ -6916,6 +6980,22 @@
     "cm": 161,
     "drawnCm": 161.0,
     "source": "E-0450:easterner-woman/crafting-4"
+  },
+  "easterner-woman/crossbow-4": {
+    "base": "img/units/shared/easterner-woman/crossbow-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 165.77659101023585,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/crossbow-4"
+  },
+  "easterner-woman/crossbow-5": {
+    "base": "img/units/shared/easterner-woman/crossbow-5",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 162.06279328527887,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/crossbow-5"
   },
   "easterner-woman/crossbow-6": {
     "base": "img/units/shared/easterner-woman/crossbow-6",
@@ -7018,6 +7098,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/dual-wield-2"
   },
+  "easterner-woman/dual-wield-4": {
+    "base": "img/units/shared/easterner-woman/dual-wield-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 158.0949557828171,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/dual-wield-4"
+  },
   "easterner-woman/dual-wield-6": {
     "base": "img/units/shared/easterner-woman/dual-wield-6",
     "canvas": "v3",
@@ -7057,6 +7145,14 @@
     "drawnCm": 151.74506828528075,
     "portraitReview": "pending",
     "source": "E-0450:easterner-woman/elemental-magic-5"
+  },
+  "easterner-woman/elemental-magic-6": {
+    "base": "img/units/shared/easterner-woman/elemental-magic-6",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 148.83204681903032,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/elemental-magic-6"
   },
   "easterner-woman/fae-2": {
     "base": "img/units/shared/easterner-woman/fae-2",
