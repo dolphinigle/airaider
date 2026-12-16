@@ -5,7 +5,7 @@ date: 2026-12-16
 status: done
 type: lab
 question: Do dealt story seeds make a recruit's bio a short, interesting origin story instead of a job description?
-verdict: Yes on Haiku; a turning point plus how the skill was found, with one dealt sample, reads as a story in 14 of 14 real recruits. Waiting on the designer.
+verdict: Deal one situation with blanks filled from lists and a trade; the recruit call writes a hidden one-line gist, then a plain bio from it (Haiku, 26 of 26 one clear situation). Waiting on the designer.
 decisions: []
 commit: f36f83389
 ---
@@ -26,9 +26,15 @@ Round 1 (three seeds): stories at once, but the seeds read as a list, their word
 
 The same log, other texts: job, quest and gift replies' ten most common answers are 27%, 19% and 30% of all ("Fine. I'll get started." is the prompt's own example, 32 of 404); "faint" in 34 of 55 relic lines; 51 of 128 worker stories are a dropped, spilled, loose or crooked thing; "thank" in 28% of moments.
 
+Later rounds, on the designer's feedback (2026-12-16): "having a FIXED STRUCTURE is bad"; "too much cliches. i think the WRITING to be plainer"; "Noble who got duped into a land that never exists and now jobless"; "its like a hidden bio" / "the ai writes it TOGETHER with the visible bio" / "dont have multiple calls"; "bios are written as if they are already joined the comapny"; "we ant 1,000,000,000 combinations at least"; "the writing is good, the one liner needs to be fixed".
+
+- Rounds 3-5 (`trial3.py` to `trial5.py`): whole ideas written ahead per background read well, but the pool repeats. Asking for "a plain summary, as a game wiki would write it" gave the plain register the designer called good.
+- Round 6 (`trial6.py`, `parts.json`): three loose keywords gave one-liners that list ("saw the sea, left his stepfather's house, and never gives up").
+- Round 7 (`trial7.py`, `frames.json`; `samples-situations-a.txt`, `-b.txt`): a situation with blanks ("won {thing} from {person} in a bet and had no idea what to do with it") plus a dealt trade (`trades.json`, 1000 a background). 26 of 26 one-liners are one situation. Faults: a thing too big for the verb ("ran off with an island"), a captive's bio sometimes without how he was taken. 46 frames with small lists already fill 12,044 ways, 337 million with the 27,941 trades; 500 frames with lists of 300, 300, 100 and 100 give about 12 billion a background.
+
 ## Verdict
 
-Deal a turning point and a way the skill was found, ask for one causal story, show one sample from a pool. The dealt seeds carry the interest; the single fixed example was the cause of the sameness.
+Deal one situation with blanks and a trade; the same recruit call writes a hidden one-line gist first, then the visible bio from it, as a plain wiki summary of someone already in the company.
 
 ## Next
 
