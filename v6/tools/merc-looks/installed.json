@@ -9639,6 +9639,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/elf-man/unarmed-4"
   },
+  "elf-man/unarmed-5": {
+    "base": "img/units/shared/elf-man/unarmed-5",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 168.9284306548792,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/unarmed-5"
+  },
   "elf-man/unarmed-6": {
     "base": "img/units/shared/elf-man/unarmed-6",
     "canvas": "v3",
@@ -9678,6 +9686,14 @@
     "drawnCm": 158.0005745475438,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unorthodox-melee-2"
+  },
+  "elf-man/unorthodox-melee-4": {
+    "base": "img/units/shared/elf-man/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 175.09962564907622,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/unorthodox-melee-4"
   },
   "elf-man/unorthodox-melee-5": {
     "base": "img/units/shared/elf-man/unorthodox-melee-5",
@@ -9828,6 +9844,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/elf-woman/animal-companion-4"
   },
+  "elf-woman/animal-companion-6": {
+    "base": "img/units/shared/elf-woman/animal-companion-6",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 152.07131620346092,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/animal-companion-6"
+  },
   "elf-woman/animal-handling-1": {
     "base": "img/units/elf-woman/animal-handling",
     "canvas": "stock",
@@ -9881,6 +9905,14 @@
     "drawnCm": 177.99855117458344,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/beast-form-2"
+  },
+  "elf-woman/beast-form-4": {
+    "base": "img/units/shared/elf-woman/beast-form-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 169.54805714603367,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/beast-form-4"
   },
   "elf-woman/beast-form-5": {
     "base": "img/units/shared/elf-woman/beast-form-5",
@@ -10009,6 +10041,22 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/draconic-3"
   },
+  "elf-woman/draconic-4": {
+    "base": "img/units/shared/elf-woman/draconic-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 164.07788230146576,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/draconic-4"
+  },
+  "elf-woman/draconic-5": {
+    "base": "img/units/shared/elf-woman/draconic-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 172.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/draconic-5"
+  },
   "elf-woman/draconic-6": {
     "base": "img/units/shared/elf-woman/draconic-6",
     "canvas": "v3",
@@ -10040,6 +10088,14 @@
     "drawnCm": 174.0,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/dual-wield-4"
+  },
+  "elf-woman/dual-wield-5": {
+    "base": "img/units/shared/elf-woman/dual-wield-5",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 151.9458369941599,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/dual-wield-5"
   },
   "elf-woman/dual-wield-6": {
     "base": "img/units/shared/elf-woman/dual-wield-6",
@@ -10073,6 +10129,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/elemental-magic-6"
   },
+  "elf-woman/fae-4": {
+    "base": "img/units/shared/elf-woman/fae-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.9955116696589,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/fae-4"
+  },
   "elf-woman/fae-6": {
     "base": "img/units/shared/elf-woman/fae-6",
     "canvas": "v3",
@@ -10088,6 +10152,14 @@
     "drawnCm": 161.91537930668366,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/faith-2"
+  },
+  "elf-woman/faith-4": {
+    "base": "img/units/shared/elf-woman/faith-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 169.99793941891613,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/faith-4"
   },
   "elf-woman/faith-5": {
     "base": "img/units/shared/elf-woman/faith-5",
@@ -10184,6 +10256,14 @@
     "drawnCm": 165.39774218955105,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/holy-3"
+  },
+  "elf-woman/holy-4": {
+    "base": "img/units/shared/elf-woman/holy-4",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 170.999422299249,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/holy-4"
   },
   "elf-woman/holy-5": {
     "base": "img/units/shared/elf-woman/holy-5",
@@ -10469,6 +10549,14 @@
     "drawnCm": 169.0,
     "source": "E-0450:elf-woman/roguery-5"
   },
+  "elf-woman/single-weapon-4": {
+    "base": "img/units/shared/elf-woman/single-weapon-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 168.9989235737352,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/single-weapon-4"
+  },
   "elf-woman/single-weapon-5": {
     "base": "img/units/shared/elf-woman/single-weapon-5",
     "canvas": "v3",
@@ -10548,6 +10636,14 @@
     "drawnCm": 156.4781973711663,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/spirit-nature-4"
+  },
+  "elf-woman/spirit-nature-5": {
+    "base": "img/units/shared/elf-woman/spirit-nature-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 144.559094760979,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/spirit-nature-5"
   },
   "elf-woman/spirit-nature-6": {
     "base": "img/units/shared/elf-woman/spirit-nature-6",
