@@ -3822,6 +3822,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-melee-3"
   },
+  "dragonkin-man/unorthodox-melee-4": {
+    "base": "img/units/shared/dragonkin-man/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 171.94933226342636,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/unorthodox-melee-4"
+  },
   "dragonkin-man/unorthodox-melee-6": {
     "base": "img/units/shared/dragonkin-man/unorthodox-melee-6",
     "canvas": "v3",
@@ -3845,6 +3853,14 @@
     "drawnCm": 182.61286073524133,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-ranged-3"
+  },
+  "dragonkin-man/unorthodox-ranged-4": {
+    "base": "img/units/shared/dragonkin-man/unorthodox-ranged-4",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 171.18145233947982,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/unorthodox-ranged-4"
   },
   "dragonkin-man/unorthodox-ranged-5": {
     "base": "img/units/shared/dragonkin-man/unorthodox-ranged-5",
@@ -3894,6 +3910,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-man/unorthodox-spirit-6"
   },
+  "dragonkin-man/weapon-and-shield-4": {
+    "base": "img/units/shared/dragonkin-man/weapon-and-shield-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 169.9106067330248,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/weapon-and-shield-4"
+  },
   "dragonkin-man/weapon-and-shield-6": {
     "base": "img/units/shared/dragonkin-man/weapon-and-shield-6",
     "canvas": "v3",
@@ -3915,6 +3939,14 @@
     "drawnCm": 172.0,
     "source": "E-0450:dragonkin-woman/alchemy-4"
   },
+  "dragonkin-woman/animal-companion-4": {
+    "base": "img/units/shared/dragonkin-woman/animal-companion-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 178.99761336515513,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/animal-companion-4"
+  },
   "dragonkin-woman/animal-companion-5": {
     "base": "img/units/shared/dragonkin-woman/animal-companion-5",
     "canvas": "v3",
@@ -3922,6 +3954,14 @@
     "drawnCm": 151.18667275216796,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/animal-companion-5"
+  },
+  "dragonkin-woman/animal-companion-6": {
+    "base": "img/units/shared/dragonkin-woman/animal-companion-6",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/animal-companion-6"
   },
   "dragonkin-woman/animal-handling-1": {
     "base": "img/units/dragonkin-woman/animal-handling",
@@ -3954,6 +3994,14 @@
     "cm": 175,
     "drawnCm": 175.0,
     "source": "E-0450:dragonkin-woman/athletics-5"
+  },
+  "dragonkin-woman/blood-magic-4": {
+    "base": "img/units/shared/dragonkin-woman/blood-magic-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 163.54291054462388,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/blood-magic-4"
   },
   "dragonkin-woman/blood-magic-6": {
     "base": "img/units/shared/dragonkin-woman/blood-magic-6",
@@ -4081,6 +4129,22 @@
     "drawnCm": 173.0,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/draconic-3"
+  },
+  "dragonkin-woman/draconic-4": {
+    "base": "img/units/shared/dragonkin-woman/draconic-4",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 172.99621250895692,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/draconic-4"
+  },
+  "dragonkin-woman/draconic-5": {
+    "base": "img/units/shared/dragonkin-woman/draconic-5",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 149.07376959333553,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/draconic-5"
   },
   "dragonkin-woman/draconic-6": {
     "base": "img/units/shared/dragonkin-woman/draconic-6",
@@ -4210,6 +4274,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/fire-magic-5"
   },
+  "dragonkin-woman/firearm-4": {
+    "base": "img/units/shared/dragonkin-woman/firearm-4",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 172.99756639509047,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/firearm-4"
+  },
   "dragonkin-woman/firearm-5": {
     "base": "img/units/shared/dragonkin-woman/firearm-5",
     "canvas": "v3",
@@ -4226,6 +4298,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/frost-magic-4"
   },
+  "dragonkin-woman/frost-magic-6": {
+    "base": "img/units/shared/dragonkin-woman/frost-magic-6",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 151.75274419545752,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/frost-magic-6"
+  },
   "dragonkin-woman/holy-3": {
     "base": "img/units/shared/dragonkin-woman/holy-3",
     "canvas": "v3",
@@ -4233,6 +4313,14 @@
     "drawnCm": 175.0,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/holy-3"
+  },
+  "dragonkin-woman/holy-4": {
+    "base": "img/units/shared/dragonkin-woman/holy-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 178.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/holy-4"
   },
   "dragonkin-woman/holy-6": {
     "base": "img/units/shared/dragonkin-woman/holy-6",
@@ -4448,6 +4536,14 @@
     "drawnCm": 163.8848267863446,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/natural-weapons-2"
+  },
+  "dragonkin-woman/natural-weapons-5": {
+    "base": "img/units/shared/dragonkin-woman/natural-weapons-5",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/natural-weapons-5"
   },
   "dragonkin-woman/natural-weapons-6": {
     "base": "img/units/shared/dragonkin-woman/natural-weapons-6",
