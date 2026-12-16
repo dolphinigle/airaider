@@ -42,6 +42,10 @@ export function spawnCondition(s: GameState, id: string, weeks: number, opts: { 
   return c;
 }
 
+/** D-1103 point 1631 (the designer: "when you trigger a multi week event, it should not have an event on the next week" / "eg say it triggers a
+ *  3 week event, then it can have event 2 weeks after but not directly the week after"): an event of last week spawned a condition that runs on. */
+export const longBefore = (s: GameState): boolean => (s.events.conds ?? []).some(c => c.week === s.week - 1 && c.to >= s.week);
+
 /** A director event's rumour is out by `now` (posted as far ahead as its forecast). */
 export const rumoured = (p: Pick<PastEvent, 'id' | 'week'>, now: number): boolean => { const d = EVENT_BY_ID[p.id]; return !!d && d.forecast > 0 && p.week - d.forecast <= now; };
 

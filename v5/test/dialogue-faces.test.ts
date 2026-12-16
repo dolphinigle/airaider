@@ -84,7 +84,7 @@ describe('D-1159 (D-1103 point 651): a merc does not recite its ties', () => {
     const named = week(['saw {b} leave the company', 'saw the company run out of vegetables']);
     expect(named.req.speakers[0]!.ties).toBe(`friend of ${named.b.name}`);
     expect(named.req.speakers[1]!.ties).toBeUndefined();
-    expect(named.p.user).toContain(`who saw ${named.b.name} leave the company. Background: friend of ${named.b.name}.`);
+    expect(named.p.user).toContain(`who saw ${named.b.name} leave the company. ${named.req.speakers[0]!.who.split(' ')[0]} ${named.req.speakers[0]!.take}. Background: friend of ${named.b.name}.`);
     expect(named.p.user).toContain(TIES);
   });
   it('the run call words a squadmate tie as background, with the one sentence, and none without a tie', () => {

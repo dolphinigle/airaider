@@ -283,6 +283,7 @@ Rules:
 - **The goods icon and tile sheet prompts carry to new goods unchanged.** Five medium 2x2 sheets drew 7 icons and 11 tiles for $0.075, all passing code cuts and a Haiku look (E-0541)
 - **The event picture batch works for a small set too.** 33 pictures came back in under an hour for $0.28, none refused (E-0542)
 - **To seed AI-written life stories, deal the unit's own rolled facts (trade, two traits, one skill) around a loose theme of three vague parts ("took the blame; a stranger; secret"), never keywords alone, fixed story beats or whole ready situations.** Keywords alone became a list, dealt beats a stitched drama, ready situations did not fit the person; a fourth part or a sentence-long part is quoted back. Ask for a hidden one-line gist first, then the bio from it in the same call, "as a game wiki would write it" for plain words. The same theme made moments, relic lines and worker stories particular. (E-0543)
+- **E-0384's icon recipe (3x3, transparent background, cut on alpha) still gives readable trait icons in one pass.** Ten background icons for $0.03, every object named by a cheap reader at 32 px. (E-0546)
 
 ## Doesn't work
 

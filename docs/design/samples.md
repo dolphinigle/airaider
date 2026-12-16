@@ -69,6 +69,10 @@ Art pools (thrall looks, expressions, work poses) carry the unit-art rules: `ART
 
 A new archetype, background, foe type, fighting style, good, relic kind, location type, temperament or trade gets its own lines in every pool keyed by that kind, before it ships. Add it to its data file (`archetypes.json`, `content.ts`, `foes.json`, `locations.json`, `ledger.json`); the specs read their keys from there. Then, from `v5`, for each pool the registry keys by that kind: `npx tsx ../tools/pools.mts write <pool> '^<key>$' --nothink`, read it with `show <pool> 20 '^<key>$'`, and `merge <pool>`. `list` shows every pool with a key unwritten. A key with no lines deals nothing and shows nothing offline.
 
+## 4c. Seeding a story (E-0543, D-1103 point 1628)
+
+For a text that tells what happened to someone, deal **who they are** (the facts the engine rolled) and **a loose theme of three vague parts** (what happened; who or what it involved; how it turned out), each from its own list of 500, and ask for a one-line summary before the text in the same call. Loose keywords alone came back as a list, fixed story beats as a stitched drama, and whole ready-made situations did not fit the person; a fourth part, or a part that is a whole sentence, is quoted back. "As a game wiki would write it" gives plain words.
+
 ## 5. Measuring
 
 - **Lab** (per change): the live call on Haiku (never OpenAI), 36 cases, single-shot; per field: a copy (70% or more of its words in the dealt line), a motif carried (a content word shared with the dealt line), a figurative word (bite, sting, howl, whisper…), first-word spread. Targets: copies under 5%, motifs under 10%.
@@ -85,9 +89,9 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 | greeting | `greetings.json`, 152 archetypes × ~160 (E-0474) | OPENER × HOOK template (8 × 42) | ✅ / 🟡 | offline: deal from `greetings.json` by the voice |
 | speechExamples[1] remark | `small-talk.json`, 152 archetypes × 75-100, one dealt beside each archetype (E-0477; was 8 fixed) | none | ✅ | offline: deal by the voice |
 | speechExamples[0] card line | `gold-samples.json`, 30 personas, one dealt from another persona | CARD pool, 25 traits × 2-3 | 🟡 | a "leader drops by" pool per archetype, ~100, beside the remark |
-| lines.job / quest / gift | one fixed "Fine. I'll get started." | BARK, 4 voices × 3 × 3 | ❌ | pool per archetype × kind, ~50 each; **the engine deals a line each time, no AI** (generic by design; the call shrinks) |
-| bio | one fixed bio | template: race, background, place, turn | ❌ | pool per background group (~30), with `{race}` `{place}` slots; dealt one as example |
-| bio, a captive or thrall (D-1103 point 1399) | `captive-bios.json`, 28 backgrounds × 100 (E-0500), one dealt | the same pool, by hash | ✅ | its card writes no voice (speech, examples, greeting, lines, quirk): the thrall call does |
+| lines.job / quest / gift | `merc-replies.json`, 152 archetypes × 3 × 20 (E-0543), one dealt beside each archetype | the same pool, by the voice (`barkOf`) | ✅ | |
+| background, trade, gist (hidden), bio (D-1103 point 1628, E-0543) | who the unit is (best skills, traits, the background offered with three trades each from `trades.json`, 38 × 700-1000) around a loose theme (`themes.json`, 500 × 500 × 500), and on three units in four three quirks to choose from (`quirks-small.json`, `quirks.json`: 222 kinds of person or oddity) | the old template: race, background, place, turn | ✅ / ❌ | a pool of whole bios for the offline game (v6); `bios.json` is in the old plain style |
+| bio, a captive or thrall (D-1103 points 1399, 1628) | as a merc's, and it tells how they were captured | `captive-bios.json`, 28 backgrounds × 100 (E-0500), by hash; the ten new backgrounds fall back to the template | ✅ / 🟡 | its card writes no voice (speech, examples, greeting, lines, quirk): the thrall call does; write the ten |
 | persona, speech | fixed labels | archetype name; none | ✅ labels (copy under 1%) | keep; offline speech from the archetype's talk cue |
 | quartersUse | two fixed | none | 🟡 | pool per good (~10 each), offline shown beside the good |
 
@@ -117,10 +121,10 @@ Every AI-written field the player sees, by call. **E-0478 wrote the pools propos
 
 | Call / field | Pool now | Offline now | Status | Proposal |
 |---|---|---|---|---|
-| moment line | one fixed ("Bryn burned the stew again…") | 6 templates | ❌ | pool of ~100 two-person moments with `{a}` `{b}` `{at}` slots, by tone (good, bad, plain) |
+| moment line | a loose theme (`themes.json`) and each one's hidden gist (D-1103 point 1628) | 6 templates | 🟡 | offline: `moments.json` (six keys × 100, written, unwired) |
 | abilities weapon | one fixed per class | none (the style alone) | ❌ | pool per fighting style (~30), offline shown as the weapon |
 | abilities name | tone rule only | the generic move name | ❌ | pool per move × manner (humble, proud, cruel), ~10 each |
-| relic kind, name, line | none | adjective + subtype; the ticket line | ❌ | pool per subtype: ~20 names and ~20 lines |
+| relic kind, name, line | the line: its past, around a loose theme (D-1103 point 1628) | adjective + subtype; the ticket line | 🟡 | pool per subtype: ~20 names and ~20 lines (`relic-lines.json` written, unwired) |
 | theme title, flavor | none (the player's own theme) | the Job name; none | n/a | keep: it rewrites the player's text, no offline pool needed |
 
 ### art (the Redraw writer; `unitart/write.ts`)

@@ -10,7 +10,7 @@ The design of every event: what writes its words, how one is valued against the 
 - **Concept fields** (point 1503, the designer: "\"answer line\" is not needed, remove. guaranteed should be very small number. can have several effects form the reward list if it matches the event lore. wtf is \"art mood\"? mirror doesnt always exist"): **no answer line** (this replaces events.md's answer line for these events); **guaranteed events are very few**, only the key milestones; an event may carry **several effects** from the reward list when its story calls for them, their values summed to its star; a **mirror** (bad twin) exists only where the story has one. How hot its pictures are (slice of life, middle or hot; point 1494) is one field of the concept.
 - **No choices.** Events never offer choices.
 - **Unit events, a new class:** very flexible, one unit or several, each with a rarity and an effect. The moment of the week goes; unit events take its job. Life events such as weddings, and faction conflicts, are events.
-- **About one a week:** an event on 96% of weeks from week 10, common ones often, rare ones rarely.
+- **About one a week:** an event on 96% of weeks from Prestige tier 4 (D-1103 point 1631; was week 10), none the week after an event that lasts several weeks; common ones often, rare ones rarely. Only mercs and thralls take part, never a captive (point 1632).
 - **Presentation:** most events show the planned GPT image; unit and life events show the cast as sprites on location (web/MomentScene.tsx).
 - **Balance:** the net of all events is a small positive, valued as WP against the Core Balancing Table row; a strong rare good event is cancelled by a strong rare bad one; Morale counts 0 WP (temporary).
 

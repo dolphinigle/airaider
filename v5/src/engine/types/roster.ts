@@ -112,6 +112,7 @@ export interface Merc {
   thrallVoice?: string;    // D-1103 point 1402: a thrall's voice set, by the disposition whose set it speaks with (the player's pick); absent: its disposition's
   voice?: string;          // D-0785: the dealt archetype whose voice set they speak with (the recruit AI's pick); absent: the first of `archetypes`
   backstory: string;       // D-0341: short life-so-far bio
+  gist?: string;           // D-1103 point 1628 (the designer: "so its like a \"hidden bio\""): its story in one line, written with the bio, never shown; later calls read it
   joined: number;          // week hired or kept
   metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); met Strangers only
   origin?: { from: Ticket['from']; week: number; where?: string; faction?: string; story?: string }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
@@ -120,7 +121,7 @@ export interface Merc {
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
   hunger?: number;         // D-0426: Food-short weeks in a row (absent or 0: fed last week); a merc leaves at P.food.leaveAt; mercs only
   thirst?: number;         // D-0449: Drink-short weeks in a row, the same ladder as hunger
-  deal?: MercDeal;         // D-0298, D-0304: what the reveal dealt; the AI picks from it, the engine's picks stand without
+  offer?: string[];        // D-1103 point 1628: the backgrounds offered to its recruit call, the first the engine's own pick
   orientation?: Orientation; // D-1123 (point 436): rolled with the traits (hashed); absent reads Straight
   moodlets?: Moodlet[];    // D-1123 (point 434): its Morale moodlets (engine/relations/moodlets); mercs
   /** D-1103 points 538-540, 594-595 (D-1136): its own Quarters goods, `picks` a tier at T2-T4 from the tier's fixed pool, optional extras
@@ -166,15 +167,6 @@ export interface UnitLook {
  * `thrifty` the share of its goods it no longer draws.
  */
 export interface WornEffect { relic: string; skills: Partial<Record<SkillName, number>>; attrs: Partial<Record<Attr, number>>; work?: Record<string, number>; damage?: number; hp?: number; morale?: number; thrifty?: number }
-
-/** D-0298 steps 3–6, D-0299: the reveal's rolls and deals, kept so the AI's picks rebuild the skills without the game's rng. */
-export interface MercDeal {
-  wild: SkillName | null;  // the wild skill (outside the deal); null when the ticket's skill leans took every non-battle slot (D-0466)
-  work: SkillName[]; workN: number;     // non-battle deal, and how many the merc takes from it
-  battle: BattleSkill[]; battleN: number; // battle deal, and how many
-  workStars: number[]; battleStars: number[]; // the free slots' rolled stars (the wild's first), handed to the picks; a lean's skill keeps its own (D-0466: outside the deal)
-  picked: { work: SkillName[]; battle: BattleSkill[] }; // the picks standing now (the engine's, or the AI's once its reply lands)
-}
 
 /** D-1178: a relic Unknown reveals a finished relic (was D-0427's Material). */
 export type TicketKind = 'recruit' | 'captive' | 'relic';

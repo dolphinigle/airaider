@@ -46,23 +46,23 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
     const s = threeWeeks(false, planned);
     const [weekOne, weekTwo, weekThree] = planned as [Quest, Quest, Quest];
     expect(texts(s)).toEqual([
-      '1 joined 7: Garlak Flintshank joined the company: a 4½★ founder.',
-      // D-1237: the RNG stream moved again (newMerc deals no wanted Type): Awaz at 3★ (was 2½★), the third founder Plancina Latinius (was Bruzzog Coalripper)
-      '1 joined 4: Awaz Matini joined the company: a 3★ founder.', // D-1179: the RNG stream moved (no room wants): the second founder
-      '1 joined 2: Plancina Latinius joined the company: a 2★ founder.',
+      '1 joined 6: Garlak Flintshank joined the company: a 4★ founder.', // D-1103 point 1628: the stream moved (skills before backgrounds); week 2 lost with a wound
+      // D-1237: the RNG stream moved again (newMerc deals no wanted Type): Tibbi at 3★ (was 2½★), the third founder Velir Silversong (was Bruzzog Coalripper)
+      '1 joined 4: Tibbi Pongee joined the company: a 3★ founder.', // D-1179: the RNG stream moved (no room wants): the second founder
+      '1 joined 2: Velir Silversong joined the company: a 2★ founder.',
       // D-1127 (point 492): each week's moment of the week is a memory, and a solo moment (news) writes its event memory
       // D-1136: the seed's board moved with the goods rework (the first quest's place)
-      '1 moment 0: Garlak said something that stung Awaz around the fort.',
+      '1 moment 0: Garlak and Velir argued around the fort.',
       // D-1219: the enemy deal's weights (the 36 types) moved the seed's quests: week 3 a win at the blank (was lost at the taken temple)
       `1 quest_won 0: Garlak Flintshank won the quest "${weekOne.title}" at ${placeText(weekOne)}, on easy.`,
       `1 first 10: The company's first quest won: Garlak Flintshank at ${placeText(weekOne)}.`,
-      '2 event 2: An Old Comrade: An old comrade from Western Kingdom sends Plancina Latinius word from home.',
-      '2 moment 0: Garlak said something that stung Awaz around the fort.',
-      `2 quest_won 0: Garlak Flintshank won the quest "${weekTwo.title}" at ${placeText(weekTwo)}, on easy.`,
+      '2 event 2: An Old Comrade: An old comrade from Elven Woods sends Velir Silversong word from home.',
+      '2 moment 0: Garlak said something that stung Tibbi around the fort.',
+      `2 injured 0: Garlak Flintshank was hurt: Bad Cough (1★) at ${placeText(weekTwo)}.`,
+      `2 quest_lost 0: Garlak Flintshank lost the quest "${weekTwo.title}" at ${placeText(weekTwo)}, on easy.`,
       // D-1153 (D-1103 point 635): no random event before week 10, so week 3's scripted good event (Dry Logs) is gone
-      '3 tie 2: Garlak Flintshank and Awaz Matini became rivals (a bad time at the base).', // D-1237: their moods moved with the stream
       '3 event 2: An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home.',
-      '3 moment 0: Garlak and Awaz argued around the fort.',
+      "3 moment 0: Tibbi and Velir got in each other's way around the fort.",
       `3 quest_won 0: Garlak Flintshank won the quest "${weekThree.title}" at ${placeText(weekThree)}, on easy.`,
     ]);
     const first = s.chronicle![5]!;
@@ -77,22 +77,22 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
     const weekThree = planned[2]!;
     const firstWin = `The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}.`;
     expect(memoryRows(s, 'm1').reverse().map(r => `${r.when} | ${r.text} | ${r.word} | ${r.n}`)).toEqual([
-      'Y1 Spr | Garlak Flintshank joined the company: a 4½★ founder. | Epic+ | 1',
-      'Y1 Spr | Garlak said something that stung Awaz around the fort. | Common | 1', // D-1127: the moments of the week (a moment never folds)
-      'Y1 Spr | Won 2 quests. | Common | 2',
+      'Y1 Spr | Garlak Flintshank joined the company: a 4★ founder. | Epic | 1',
+      'Y1 Spr | Garlak and Velir argued around the fort. | Common | 1', // D-1127: the moments of the week (a moment never folds)
+      `Y1 Spr | Garlak Flintshank won the quest "${planned[0]!.title}" at ${placeText(planned[0]!)}, on easy. | Common | 1`,
       `Y1 Spr | ${firstWin} | Mythic | 1`,
-      'Y1 Spr | Garlak said something that stung Awaz around the fort. | Common | 1',
+      'Y1 Spr | Garlak said something that stung Tibbi around the fort. | Common | 1',
       // D-1153 (point 635): week 3's Dry Logs gone (no random event before week 10)
-      'Y1 Sum | Garlak Flintshank and Awaz Matini became rivals (a bad time at the base). | Uncommon | 1', // D-1237: the stream moved
+      `Y1 Spr | Garlak Flintshank was hurt: Bad Cough (1★) at ${placeText(planned[1]!)}. | Common | 1`,
+      `Y1 Spr | Garlak Flintshank lost the quest "${planned[1]!.title}" at ${placeText(planned[1]!)}, on easy. | Common | 1`,
       'Y1 Sum | An Old Comrade: An old comrade from Orc Horde sends Garlak Flintshank word from home. | Uncommon | 1', // D-1127: a solo moment
-      'Y1 Sum | Garlak and Awaz argued around the fort. | Common | 1',
       `Y1 Sum | Garlak Flintshank won the quest "${weekThree.title}" at ${placeText(weekThree)}, on easy. | Common | 1`, // D-1219: week 3 won (was hurt and lost)
     ]);
-    // Awaz Matini never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week
-    expect(memoryRows(s, 'm2').reverse().map(r => r.text)).toEqual(['Awaz Matini joined the company: a 3★ founder.', 'Garlak said something that stung Awaz around the fort.', firstWin,
-      'Garlak said something that stung Awaz around the fort.', 'Garlak Flintshank and Awaz Matini became rivals (a bad time at the base).', 'Garlak and Awaz argued around the fort.']); // D-1237: the stream moved
+    // Tibbi Pongee never went: only its joining and, as one of the whole company, the first win and (D-1126) the week's event; D-1127: its moments of the week
+    expect(memoryRows(s, 'm2').reverse().map(r => r.text)).toEqual(['Tibbi Pongee joined the company: a 3★ founder.', firstWin,
+      'Garlak said something that stung Tibbi around the fort.', "Tibbi and Velir got in each other's way around the fort."]); // D-1237: the stream moved
     const v = chronicleView(s);
-    expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic+', 'Rare', 'Mythic']]]); // D-1237: Awaz joins at 3★ (Rare)
+    expect(v.seasons.map(x => [x.when, x.rows.map(r => r.word)])).toEqual([['Y1 Spr', ['Epic', 'Rare', 'Mythic']]]); // D-1237: Tibbi joins at 3★ (Rare)
     expect([v.shown, v.total]).toEqual([3, 13]); // D-1237: the rivals' tie; // D-1127: the moments; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
   });
 
@@ -107,11 +107,11 @@ describe('D-1121 the chronicle: entries written as things happen', () => {
     won(4, ['m1']);
     // game weeks 1-2 are Spring (week 1 is the year's week 2, P.calendar.startAt), 3-5 Summer
     expect(memoryRows(s, 'm1').reverse().map(r => `${r.when} | ${r.text} | ${r.n}`)).toEqual([
-      'Y1 Spr | Won 2 quests, with Awaz Matini and Plancina Latinius. | 2', // D-1237: the third founder moved
+      'Y1 Spr | Won 2 quests, with Tibbi Pongee and Velir Silversong. | 2', // D-1237: the third founder moved
       'Y1 Spr | Garlak Flintshank was hurt: Twisted Ankle (1★). | 1',
-      'Y1 Sum | Won 2 quests, with Awaz Matini. | 2',
+      'Y1 Sum | Won 2 quests, with Tibbi Pongee. | 2',
     ]);
-    expect(memoryRows(s, 'm3').reverse().map(r => r.text)).toEqual(['Garlak Flintshank and Plancina Latinius won the quest "Q2", on easy.']);
+    expect(memoryRows(s, 'm3').reverse().map(r => r.text)).toEqual(['Garlak Flintshank and Velir Silversong won the quest "Q2", on easy.']);
   });
 });
 
@@ -124,9 +124,9 @@ describe('D-1121 the filter by person (point 465: one long list, a merc\'s memor
     remember(s, { kind: 'moment', all: true, line: 'The company sang at the harvest fair.', rarity: 4 });
     expect(memoriesOf(s, 'm1').map(e => e.kind)).toEqual(['joined', 'tie', 'moment']);
     expect(memoriesOf(s, 'm3').map(e => e.kind)).toEqual(['joined', 'captured', 'moment']);
-    expect(sharedMemories(s, 'm1', 'm2').map(e => memoryText(s, e))).toEqual(['Garlak Flintshank and Awaz Matini became friends.', 'The company sang at the harvest fair.']);
+    expect(sharedMemories(s, 'm1', 'm2').map(e => memoryText(s, e))).toEqual(['Garlak Flintshank and Tibbi Pongee became friends.', 'The company sang at the harvest fair.']);
     expect(sharedMemories(s, 'm1', 'm3').map(e => e.kind)).toEqual(['moment']);
-    expect(s.chronicle!.map(e => e.rarity)).toEqual([7, 4, 2, 2, 0, 4]); // D-1237: the second founder joined at 3★, the third at 2★; D-1179: the second founder joined at 2½★ (was 2); tie: P.memories.tieTier; captured by its star (none given: 1★ Common)
+    expect(s.chronicle!.map(e => e.rarity)).toEqual([6, 4, 2, 2, 0, 4]); // D-1237: the second founder joined at 3★, the third at 2★; D-1179: the second founder joined at 2½★ (was 2); tie: P.memories.tieTier; captured by its star (none given: 1★ Common)
   });
 });
 
@@ -135,12 +135,12 @@ describe('D-1121 people who are gone keep a card', () => {
     let s = threeWeeks();
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm2');
     s = go(s, c => c.cmd.t === 'dismiss');
-    expect(s.roster.fallen).toEqual([{ id: 'm2', name: 'Awaz Matini', week: 4, cause: 'dismissed', was: 'merc', race: s.roster.fallen[0]!.race, art: s.roster.fallen[0]!.art, star: 3, joined: 1 }]); // D-1237: was 2½★; D-1179: was star 2
+    expect(s.roster.fallen).toEqual([{ id: 'm2', name: 'Tibbi Pongee', week: 4, cause: 'dismissed', was: 'merc', race: s.roster.fallen[0]!.race, art: s.roster.fallen[0]!.art, star: 3, joined: 1 }]); // D-1237: was 2½★; D-1179: was star 2
     expect(s.roster.fallen[0]!.race).toBeTruthy();
     expect(s.roster.fallen[0]!.art).toMatch(/\//);
-    expect(texts(s).at(-1)).toBe('4 left 4: Awaz Matini left the company: dismissed.'); // D-1237: a 3★ merc (was 2½★, rarity 3); D-1179: a 2½★ merc (was 2★, rarity 2)
-    expect(memoryRows(s, 'm2').reverse().map(r => r.text)[0]).toBe('Awaz Matini joined the company: a 3★ founder.');
-    expect(chronicleView(s).memorial.map(c => `${c.name} ${c.was}: ${c.how}, ${c.when} (${c.weeks} weeks)`)).toEqual(['Awaz Matini merc: dismissed, Y1 Sum (3 weeks)']);
+    expect(texts(s).at(-1)).toBe('4 left 4: Tibbi Pongee left the company: dismissed.'); // D-1237: a 3★ merc (was 2½★, rarity 3); D-1179: a 2½★ merc (was 2★, rarity 2)
+    expect(memoryRows(s, 'm2').reverse().map(r => r.text)[0]).toBe('Tibbi Pongee joined the company: a 3★ founder.');
+    expect(chronicleView(s).memorial.map(c => `${c.name} ${c.was}: ${c.how}, ${c.when} (${c.weeks} weeks)`)).toEqual(['Tibbi Pongee merc: dismissed, Y1 Sum (3 weeks)']);
   });
 
   it('a sold captive from the pens keeps a card and gets a sold entry (D-1103 point 1234: a thrall no longer sells); a met captive never joined, so no card', () => {
@@ -178,7 +178,7 @@ describe('D-1121 the writers read what changed and the events', () => {
     t.phase = 'plan';
     const k = Object.keys(t.roster.mercs[1]!.skills)[0]!;
     const u = after(t, x => { x.roster.mercs[0]!.injuries = []; x.roster.mercs[1]!.skills[k as 'Melee']!.star = 3; return []; });
-    expect(texts(u).slice(-2)).toEqual(['3 healed 2: Garlak Flintshank recovered from Broken Arm (2★).', `3 skill_star 4: Awaz Matini's ${k} reached 3★.`]);
+    expect(texts(u).slice(-2)).toEqual(['3 healed 2: Garlak Flintshank recovered from Broken Arm (2★).', `3 skill_star 4: Tibbi Pongee's ${k} reached 3★.`]);
     // a thrall keeps memories: the same writers read the thralls
     const th = clone(u);
     th.roster.thralls.push({ ...th.roster.mercs.pop()!, thrall: true });
@@ -225,13 +225,13 @@ describe('D-1121 both screens in the text game', () => {
     expect(textChoices(s).some(c => c.id === 'chronicle')).toBe(true);
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
-    expect(chron).toMatch(/Chronicle: the story of .+, Rare and up \(3 of 13 entries/); // D-1237: Awaz joins at 3★, the rivals' tie; D-1219: week 3 won, no wound
+    expect(chron).toMatch(/Chronicle: the story of .+, Rare and up \(3 of 13 entries/); // D-1237: Tibbi joins at 3★, the rivals' tie; D-1219: week 3 won, no wound
     expect(chron).toContain(`    The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}. (Mythic)`);
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');
     s = go(s, c => c.cmd.t === 'open' && c.cmd.screen === 'merc' && c.cmd.id === 'm1');
     const card = renderScreen(s, textChoices(s));
-    expect(card).toContain('  Memories (10; the Common ones folded by season):'); // D-1237: the rivals' tie and a second moment; D-1127: its two moments of the week and a solo moment; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
-    expect(card).toContain('    Y1 Spr  Won 2 quests. (Common)');
+    expect(card).toContain('  Memories (9):'); // D-1237: the rivals' tie and a second moment; D-1127: its two moments of the week and a solo moment; D-1153 (point 635): week 3's event gone; D-1219: week 3 won, no wound
+    expect(card).toContain('    Y1 Spr  Garlak and Velir argued around the fort. (Common)');
   });
 });

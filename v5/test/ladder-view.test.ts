@@ -52,7 +52,10 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
     expect(v.paid).toBe(4);
     for (let k = 0; k < 4; k++) {
       expect(v.rows[k]).toMatchObject({ state: 'paid', week: 5, left: 0 });
-      expect(lines[k]).toContain(`Prestige ${rungAt(k)} reached: ${v.rows[k]!.reward}`);
+      // point 1630: a new tier's rung names the tier, its event brings the reward
+      const r = v.rows[k]!;
+      expect(lines[k]).toContain(r.tier ? `Prestige ${rungAt(k)} reached: tier ${r.tier}, ${r.standing}.` : `Prestige ${rungAt(k)} reached: ${r.reward}`);
+      if (r.tier) expect(r.reward).toContain("brought by the tier's event");
     }
     expect(v.rows[4]).toMatchObject({ state: 'next', left: rungAt(4) - rungAt(3) });
     expect(v.rows.length).toBeGreaterThanOrEqual(4 + LADDER_AHEAD + 1);

@@ -441,4 +441,51 @@ const thrallSpeech: PoolSpec = {
   check: (x: string, key: string) => !THRALL_GENDERED.test(x) && !NOT_THRALL.test(x) && (MUFFLED.has(key) ? MUFFLE(x) : !MUFFLE(x)),
 };
 
-export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech, captiveBios];
+// ------------------------------------------------------------ D-1103 point 1628 (E-0543): the bios' loose themes, the quirks, and what a merc says to a job, a quest or a gift
+
+const E0543 = 'E-0543-recruit-bios-from-dealt-story-seeds';
+/** a theme is one of each, joined: 500 x 500 x 400 = 100 million (the designer: "we want 100,000,000"; vague: "for example 'betrayed', 'deception' etc") */
+const THEME: Record<string, [number, [number, number], string]> = {
+  what: [500, [1, 4], 'What happened to someone or what they did, kept vague, so a writer can make any story of it: one to four words, all in lower case, as "betrayed", "lied", "won too much", "kept a secret", "took the blame", "mistaken for someone else", "refused an order", "got lucky". Cover every kind of turn a life takes: good and bad luck, right and wrong, work, love, family, money, health, crime, pride, fear, kindness, foolishness, talent, travel, small things and large.'],
+  who: [500, [1, 4], 'Who or what a story involves, kept general, so a writer can fit it to any trade and place: one to four words, all in lower case, with "a", "the" or "their" where it reads naturally, as "a parent", "an old rival", "the law", "a whole village", "a customer", "an animal", "a borrowed tool", "a bad road". About two thirds are people and groups of every station, the rest are animals, things, places and forces. General, never an odd or joking detail.'],
+  end: [400, [1, 2], 'How a story turned out or how it sits with someone, one or two words, all in lower case, as "badly", "well", "unsettled", "secret", "costly", "regret", "worth it", "unfair", "ongoing", "misunderstood", "quickly forgotten". Plain common words only, nothing rare.'],
+};
+const themes: PoolSpec = {
+  name: 'themes', kind: 'short', exp: E0543, out: `${OUT}/themes.json`, size: 500, over: 1.3,
+  keys: () => Object.entries(THEME).map(([key, [, , brief]]) => ({ key, brief })),
+  system: [SHIP, 'Each list holds one part of a loose story theme. The game deals one part from each of three lists at random (what happened, who or what it involved, how it turned out) and a writer makes a life story from them, so every part must sit beside any other.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(k.key === 'end' ? 520 : n, 'of these')}`,
+  words: [1, 5], chars: 34, check: (x: string) => LOWER(x) && !/\b(he|she|his|her|him)\b/i.test(x),
+};
+
+const ARCHES = json<{ archetypes: { name: string; what: string; talk?: string }[] }>(`${DATA}/archetypes.json`).archetypes;
+/** what TV Tropes and All The Tropes file people's oddities under (E-0543 tropes.json, read by a browsing Sonnet) */
+const TROPES = ((): { topic: string; what: string }[] => { try { return json<{ topic: string; what: string }[]>(`experiments/${E0543}/tropes.json`); } catch { return []; } })();
+const QUIRK = (small: boolean): PoolSpec => ({
+  name: small ? 'quirks-small' : 'quirks', kind: 'short', exp: E0543, out: `${OUT}/${small ? 'quirks-small' : 'quirks'}.json`, size: small ? 45 : 19, over: 1.3, // kept past the 10,000 asked: repeats between keys drop at the merge (E-0543 dedupe.py)
+  keys: () => [...ARCHES.map(a => ({ key: a.name, brief: `The kind of person: ${a.name}: ${a.what}` })), ...TROPES.map(t => ({ key: `trope: ${t.topic}`, brief: `The kind of oddity: ${t.topic}: ${t.what}` }))],
+  system: [SHIP, 'A mercenary\'s bio sometimes mentions a quirk. You write the quirks the writer picks from.', small
+    ? 'Small everyday quirks, two to six words each, all in lower case, as "prone to yawns", "hums while working", "hates wet socks", "eats apples whole": a little habit, like, dislike, or way of moving, eating, sleeping, sitting, talking or working. Real things real people do, seen by anyone who shares a camp with them.'
+    : 'Bigger quirks, eight to eighteen words each, all in lower case, each starting with a verb, as "thinks anyone could swing a greatsword as well, when it is simply a rare gift" or "gives money to anyone who asks, then wonders where it went": a wrong idea about their own talent, a blind spot, or a way of treating people, which the rest of the company has noticed.',
+  small ? 'Hundreds of other lists exist beside this one, so the common ones are taken: boots on in bed, counting coins or anything twice, back to the wall, checking doors or straps, whittling, humming, whistling, cracking knuckles, tapping fingers, biting nails, eating apples whole, knife in the boot, up before dawn. Write the ones nobody else would think of, still ordinary.' : 'Hundreds of other lists exist beside this one: leave the obvious ones for this kind to them, and write the ones nobody else would think of, still believable.',
+  'Plain words and a plain fact, never cute, poetic, gross or a joke. It fits a man or a woman of any people (no beards, no he, she, his or her; say "their" only where needed), in a world of inns, roads, camps and villages. The kind given sets the direction; a quirk must also make sense on someone who is not that kind, so never name the kind.', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, small ? 'small quirks' : 'bigger quirks')}`,
+  words: small ? [2, 7] : [6, 20], chars: small ? 44 : 125, check: (x: string) => LOWER(x) && !/\b(he|she|his|her|him|beard|moustache|mustache|skirt)\b/i.test(x),
+});
+
+const REPLY_KINDS: Record<string, string> = {
+  job: 'the leader gives them a job at the fort (cooking, mining, sewing, anything): they take it',
+  quest: 'the leader puts them on the squad for a quest: they say they are coming',
+  gift: 'the leader hands them something to carry or keep: they take it',
+};
+const mercReplies: PoolSpec = {
+  name: 'merc-replies', kind: 'everyday', exp: E0543, out: `${OUT}/merc-replies.json`, size: 60, over: 1.35,
+  keys: () => ARCHES.map(a => ({ key: a.name, brief: `The kind of person: ${a.name}: ${a.what}${a.talk ? ` How they talk: ${a.talk}.` : ''}` })),
+  system: [SHIP, 'Write what a hired mercenary of the kind given says to the company\'s leader at three moments, a third of the lines each:', Object.entries(REPLY_KINDS).map(([k, d]) => `${k}: ${d}`).join('\n'), SPEAK,
+    'Three to nine words a line. Each fits any job, quest or item, so it names none. The kind of person shows in how they take it: pleased, bored, sulking, boasting, worried, brisk. Safe for work.',
+    'Write each line as the moment, a bar, then the line: "job | Fine. Where do you want me?".', SET].join('\n\n'),
+  user: (k, n) => `${k.brief}\n\n${lines(n, `lines, about ${Math.round(n / 3)} for each moment (job, quest, gift)`)}`,
+  words: [1, 11], chars: 64, spoken: true, tags: () => Object.keys(REPLY_KINDS),
+};
+
+export const POOLS: PoolSpec[] = [foeNames, weapons, moveNames, epithets, trades, quartersUses, relicNames, bossNames, checkLines, placeLines, paperComments, moments, relicLines, bios, thrallLooks, expressions, workPoses, bossDescriptors, moveModifiers, moveActions, relicPrefixes, relicSuffixes, relicObjects, thrallSpeech, captiveBios, themes, QUIRK(true), QUIRK(false), mercReplies];

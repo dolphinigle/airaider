@@ -71,16 +71,17 @@ describe('D-0721 part 3: a ticket\'s recruit exists before the reveal', () => {
     return { s, t };
   };
   const recruitReq = (s: GameState, id: string) => aiRequests(s).find(r => r.id === `recruit:${id}`) as RecruitReq;
-  /** a reply that picks other skills than the engine did */
+  /** a reply that takes another background than the engine did */
   const repick = (r: RecruitReq): Record<string, unknown> => ({
-    work: [...r.work.deal].reverse().slice(0, r.work.n), battle: [...r.battle.deal].reverse().slice(0, r.battle.n), name: 'Nessa Vane', bio: 'She came in with the salt carts and stayed.',
+    background: r.offer.at(-1)!.name, name: 'Nessa Vane', bio: 'She came in with the salt carts and stayed.',
   });
 
-  it('the reveal shows the prepared recruit and draws nothing; an answer before it sets its skills', () => {
+  it('the reveal shows the prepared recruit and draws nothing; an answer before it sets its background', () => {
     const { s, t } = held(11), m0 = s.roster.hidden![t.id]!, r = recruitReq(s, m0.id);
     expect(r).toBeTruthy(); // asked when the ticket was made, not at the click
     const out = repick(r), s1 = go(s, { t: 'aiText', id: r.id, out }), hid = s1.roster.hidden![t.id]!;
-    if (r.work.n && !r.work.deal.slice(0, r.work.n).every(k => (out.work as string[]).includes(k))) expect(hid.skills).not.toEqual(m0.skills);
+    expect(hid.skills).toEqual(m0.skills); // D-1103 point 1628: the engine's
+    expect(hid.traits.find(x => x.kind === 'background')!.name).toBe(out.background);
     expect(hid.name).toBe(m0.name); // D-1186: the engine's name stands (a name in the reply is ignored)
     const ab = aiRequests(s1).find(x => x.kind === 'abilities' && x.ref === hid.id);
     if (hid.battle.length || hid.improvised) expect(ab && [ab.kind === 'abilities' && ab.skill, ab.week]).toEqual([(hid.battle[0] ?? hid.improvised)!.skill, r.week]); // then its fight call, as long-lived

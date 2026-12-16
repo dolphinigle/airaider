@@ -242,7 +242,7 @@ describe('D-0358 sparse dialogue', () => {
     for (let seed = 1; seed <= 20; seed++) for (const r of aiRequests(newGame({ seed }))) {
       if (r.kind !== 'recruit') continue;
       const user = recruitPrompt(r).user, mine = new Set(r.archetypes.flatMap(a => forms(a.name)));
-      const c = GOLD_SAMPLES.filter(x => x.card && user.includes(`Card line (${x.persona}): ${x.card}`));
+      const c = GOLD_SAMPLES.filter(x => x.card && user.includes(`(${x.persona}), to show the style only: ${x.card}`));
       expect(c.length).toBe(1);
       expect(user).not.toMatch(/^Greeting \(/m);
       for (const x of c) expect(x.archetypes.some(a => mine.has(a))).toBe(false);
@@ -280,7 +280,7 @@ describe('D-0358 sparse dialogue', () => {
     }
     expect(lines.size).toBeGreaterThanOrEqual(150); // 20 games x 3 starters x 6 archetypes, nearly all different
     const s = newGame({ seed: 3 }), c = { ...s.roster.mercs[0]!, captive: true };
-    s.ai.requests = []; recruitRequest(s, c, false);
+    s.ai.requests = []; recruitRequest(s, c);
     const cr = aiRequests(s)[0]!;
     if (cr.kind !== 'recruit') throw new Error('recruit');
     expect(cr.archetypes.every(a => a.greet === undefined)).toBe(true);
@@ -296,7 +296,7 @@ describe('D-0358 sparse dialogue', () => {
     expect(named / total).toBeGreaterThan(0.35);
     expect(named / total).toBeLessThan(0.65);
     const s = newGame({ seed: 3 }), c = { ...s.roster.mercs[0]!, captive: true };
-    s.ai.requests = []; recruitRequest(s, c, false);
+    s.ai.requests = []; recruitRequest(s, c);
     const cr = aiRequests(s)[0]!;
     expect(cr.kind === 'recruit' && cr.named).toBeUndefined();
   });
@@ -306,7 +306,7 @@ describe('D-0358 sparse dialogue', () => {
       for (let seed = 1; seed <= 100; seed++) {
         const s = newGame({ seed }), rng = [...s.rng];
         for (const r of aiRequests(s)) if (r.kind === 'recruit') { total++; if (r.quirk) { dealt++; expect(QUIRKS).toContain(r.quirk); } }
-        s.ai.requests = []; recruitRequest(s, s.roster.mercs[0]!, true);
+        s.ai.requests = []; recruitRequest(s, s.roster.mercs[0]!);
         expect((aiRequests(newGame({ seed })).find(r => r.ref === s.roster.mercs[0]!.id) as { quirk?: string }).quirk).toBe((aiRequests(s)[0] as { quirk?: string }).quirk);
         expect(s.rng).toEqual(rng);
       }
@@ -381,7 +381,7 @@ describe('D-0625, D-0626: a merc\'s lines for a job, a quest and a gift', () => 
     expect(barkOf(s, m, 'quest')).toBe(barkOf(clone(s), m, 'quest'));
     const req = aiRequests(s).find(r => r.kind === 'recruit')!;
     if (req.kind !== 'recruit') throw new Error('no recruit');
-    expect(recruitPrompt(req).user).toMatch(/^lines: what they say when given a job, sent on a quest, or given an item/m);
+    expect(recruitPrompt(req).user).toMatch(/^lines: what they say when given a job, sent on a quest, or given a gift/m);
     expect(recruitPrompt({ ...req, captive: true }).user).not.toMatch(/^lines:/m);
   });
   it('the three commands say the line as an event: a job slot, a squad pick and a relic placed in the merc\'s room', () => {

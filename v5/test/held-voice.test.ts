@@ -39,21 +39,18 @@ describe('D-1103 point 1399: a held unit is carded as a captive, with no voice',
     expect(m.backstory).toMatch(/ from .+; /);
   });
 
-  it('the card call says they are a prisoner, asks a bio ending at the capture with a dealt captive bio, and no speech, examples or quirk', () => {
+  it('the card call says they are a prisoner, asks a bio that tells how they were taken, and no speech, examples or quirk', () => {
     const { s, c } = pit();
-    c.deal ??= { wild: null, work: [], workN: 0, battle: [], battleN: 0, workStars: [], battleStars: [], picked: { work: [], battle: [] } };
     c.origin = { from: 'prestige', week: 1 }; // the designer's "came seeking the company's fame": a held one is given, never comes
-    recruitRequest(s, c, false);
+    recruitRequest(s, c);
     const r = aiRequests(s).find((x): x is RecruitReq => x.kind === 'recruit' && x.ref === c.id)!;
-    expect(r.found).toContain('given to the company as a prize for its fame');
-    expect(r.found).not.toContain('came for');
+    expect(r.met).toContain('given to the company as a prize for its fame');
+    expect(r.met).not.toContain('came for');
     expect(r.quirk).toBeUndefined();
-    expect(BIOS[traitOf(c, 'background')]).toContain(r.bioLike);
     const p = recruitPrompt(r), keys = Object.keys((p.schema as { properties: Record<string, unknown> }).properties);
     expect(p.user).toContain("A captive's card:");
-    expect(p.user).toContain('now a prisoner of a mercenary company');
-    expect(p.user).toContain('it ends at the capture');
-    expect(p.user).toContain(r.bioLike!);
+    expect(p.user).toContain('a prisoner of a mercenary company');
+    expect(p.user).toContain('the story tells how');
     expect(p.user).not.toMatch(/speech|border guide|greeting/i);
     expect(keys).not.toContain('speech');
     expect(keys).not.toContain('speechExamples');

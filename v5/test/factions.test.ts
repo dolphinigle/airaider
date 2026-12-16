@@ -145,8 +145,8 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     const gifts = lines.filter(l => l.includes('sends a gift'));
     expect(gifts).toEqual([
       // D-1136: the seed's draws moved with the goods rework (the goods pool and the faction goods by goodsFrom)
-      'week 8: Elven Woods sends a gift (favour 40): 450 ink (Common) + 1 gold.', // D-1103 point 1348: one goods size, ink a 0.201 WP unit (was 1.239), so the same worth is more ink (was 73 ink); D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
-      'week 16: Elven Woods sends a gift (favour 40): 743 gold.', // D-1103 point 1239: 9.115 a week at 40 (the decay's 19 x 0.5 less the unit share 0.385; was 9), so the second gift lands by week 16
+      'week 8: Elven Woods sends a gift (favour 40): Random skill XP 2★ (Uncommon) + 104 practice weapons (Common) + 1 gold.', // D-1103 point 1348: one goods size, ink a 0.201 WP unit (was 1.239), so the same worth is more ink (was 73 ink); D-1103 point 1000: goods at the source level's tier (T2 here), the same worth (was 238 juice + 3 gold); D-1237: the RNG stream moved (no wanted Type, no relic leans), was 230 vegetables + 2 gold, then a Healing potion 3½★ + 219 gold at week 16; D-1103 points 972/977: the goods' values and the loot weights re-derived, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1212: the RNG stream moved (two fewer body axes), so the pulls moved (was Lore XP 2★ + 69 gold, then 46 pottery + 3 gold); D-1185: the board draws no Resist star, so the pulls moved (was 678 gold, then Ranged XP 2★ + 94 gold); D-1179: the weights refitted moved the pulls (was Lore XP 2★ + 97 gold, then 46 pottery + 3 gold); point 399: its own Skill XP at Uncommon; D-1139: the Skill XP scale fell (3.24), so more of the pull is gold (was 147)
+      'week 16: Elven Woods sends a gift (favour 40): 679 gold.', // D-1103 point 1239: 9.115 a week at 40 (the decay's 19 x 0.5 less the unit share 0.385; was 9), so the second gift lands by week 16
     ]);
     const v = s.factions!.lanes.woods!.value.cur!;
     expect(v.step).toBe(40);
@@ -154,7 +154,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
     expect(v.need).toBeLessThanOrEqual(72 * 1.1);
     // the free lane ran beside it (40 is past 20): the race blueprint at week 12, then a unit in 12 weeks, its star rolled as an easy
     // quest's unit ticket at Lv 6 (D-1103 points 1572, 1574, 1577: the best of 12 rolls; was the step's fixed 2½★ in 10½ weeks)
-    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 12, fill: 4, kind: 'unit', star: 3.5 });
+    expect(s.factions!.lanes.woods!.free.cur).toEqual({ step: 20, need: 12, fill: 4, kind: 'unit', star: 2.5 });
   });
 });
 
@@ -166,11 +166,11 @@ describe('the free lane (points 383, 399, 428-430)', () => {
     for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', holdAdd(20)).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([
       'week 12: Elven Woods sends the Elf search blueprint: the Inn\'s and the Captive Market\'s Kin notices can now tick Elf.',
-      'week 24: Elven Woods sends a 2★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1103 point 1572: 12 weeks after the blueprint, rolled (points 1572, 1574; the floor 2★ one time in 10) (was the fixed 2½★, or 3★ in 16½ weeks)
-      'week 36: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.',
+      'week 24: Elven Woods sends a 2½★ elf recruit Unknown (favour 20): it waits on Unknowns.', // D-1103 point 1572: 12 weeks after the blueprint, rolled (points 1572, 1574; the floor 2★ one time in 10) (was the fixed 2½★, or 3★ in 16½ weeks)
+      'week 36: Elven Woods sends a 3½★ elf recruit Unknown (favour 20): it waits on Unknowns.',
     ]);
     const t = s.roster.tickets.at(-1)!;
-    expect(t.star).toBe(2.5); // the best of 12 rolls (D-1103 point 1577)
+    expect(t.star).toBe(3.5); // the best of 12 rolls (D-1103 point 1577)
     expect(t.from).toBe('faction');
     expect(t.leans.some(l => l.kind === 'race' && l.name === 'elf' && l.strength === 'guaranteed')).toBe(true);
     expect(s.factions!.blueprints).toEqual([raceBlueprint('elf')]);

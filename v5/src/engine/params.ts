@@ -162,7 +162,8 @@ export const P = {
     listShares: [0.5, 0.25, 0.12, 0.06, 0.03],
     listGood: 0.6,
     listRepeat: { low: 20, high: 50 },
-    firstWeek: 10, // the designer's target (D-1103 point 635, D-1153): "events should only start from like week 10"
+    fromTier: 4, // D-1103 point 1631 (the designer: "events should only trigger starting prestige 4/5" / "(the random ones i mean)"): the E-0516 list's roll starts once this Prestige tier has been reached
+    firstWeek: 10, // the old director's (P.events.list off): the designer's target (D-1103 point 635, D-1153): "events should only start from like week 10"
     noEventShare: 0.2, // the designer's target (D-1103 point 635, D-1153): "sometimes can be no events too (liek 20% of the time or something?)"
     sides: { bad: 0.3, good: 0.45, mood: 0.2 }, // D-0406's bad and good roll chances and D-1127's mood chance, now one pick's weights
     spacing: { badGapWeeks: 2 }, // D-0406: at least 2 weeks between bad events (company mood's never counted, D-1127);
@@ -170,6 +171,7 @@ export const P = {
     cooldownWeeks: 8,        // D-0406: an event dealt within this many weeks has its weight cut ...
     cooldownCut: 0.1,        //   ... to this factor
     targetRepeatWeeks: 4,    // D-0406: no event on the same target (a building, a need, the quest, the Market ...) within this many weeks
+    castSpeaks: 0.75,        // D-1103 point 1629 (Claude's number): how often a merc or thrall in an event is the one who comments on it
     keepWeeks: 12,           // sketch: how many weeks of past events the state keeps (the director's and the posted ones)
     // D-1126 (point 468: the forecast): the director draws this many weeks ahead, the longest forecast (the 4½★ catastrophes' 2), so every
     // rumour can be posted as far ahead as its event's forecast and always comes true
@@ -673,10 +675,13 @@ export const P = {
     skillAttr: 0.05,         // D-0346 (D-0325, D-0332): a skill's level × (1 + 0.05 × (its attribute − 10)), everywhere
     intSkill: 0.01,          // D-0334 (was D-0298's INT ±1% merc XP): every non-battle skill works at × (1 + 0.01 × (INT − 10)), on top of skillAttr
     battleCount: [50, 35, 15], // D-0585: 0 / 1 / 2 combat skills (only the higher star fights; was 50 / 50 for 0 / 1, D-0561 item 3)
-    classWeight: { Melee: 1, Ranged: 1, Magic: 1, Spirit: 1 } as Record<string, number>, // D-0561 item 3: the class is rolled evenly (× the background skew)
+    classWeight: { Melee: 1, Ranged: 1, Magic: 1, Spirit: 1 } as Record<string, number>, // D-0561 item 3: the class is rolled evenly 
     starredCount: [[2, 5], [3, 55], [4, 37], [5, 2.7], [6, 0.29], [7, 0.01]] as [number, number][], // D-0345: 3.3831 slots on average; D-0585: each combat skill takes one
-    dealFactor: 2,           // D-0298: deal ≈ 2 × the remaining count
-    backgroundSkew: 1.5,     // mercs.md Open details: a background's skills ×1.5 in the deal
+    // D-1103 point 1628: the background follows the skills (roster/backgrounds.ts). Claude's: twoSkillBackground
+    backgroundOffer: 4,      // backgrounds offered to the recruit call
+    offBackground: 0.1,      // the designer: "it should still be possible to get off background, just make it like 10% now"
+    twoSkillBackground: 4,   // a background that suits two of its top skills is this much likelier
+    storySkills: 3, storyStars: 1, // the designer: "deal the highest skill, the any skill thats within 1 star from it", three at most
     bodyCount: [70, 27, 3],  // D-0298 sketch: 0 / 1 / 2 body traits
     markChance: 0.4,         // D-0298
     personalityCount: [25, 50, 25], // D-0298 sketch: 1 / 2 / 3
@@ -1402,7 +1407,10 @@ innRows: [
     chatMemoryRange: [200, 8000] as [number, number], // the memory sizes the player may set
     chatKeep: 400,           // a talk's lines kept on the unit (the save), the oldest dropped first
     chatChars: 400,          // the longest line the avatar may say
-    bioChars: 280,           // D-1103 point 1477 (the designer: "also double bio possible size pls"): an AI-written bio's cap; was 140, as the speech's
+    bioChars: 480,           // D-1103 point 1628: an AI-written bio's cap (thirty to sixty words asked); was 280 (point 1477)
+    gistChars: 220,          // point 1628: its hidden one-line summary
+    tradeChars: 30,          // point 1628: the exact former trade
+    bioQuirk: [0.5, 0.25] as [number, number], // the designer: "25% chance of quirks, 25% of no quirk, 50% of small quirk": small, bigger
     chatReplyChars: 1200,    // D-1103 point 1475: the reply's cap (the AI picks its shape: a line, a paragraph, a deed, narration)
     dialogueWords: 10,       // D-0358, D-0548: short utterances; the prompts ask three to eight words, ten keeps a near miss
     dialogueChars: 60,       // D-0548

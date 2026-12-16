@@ -147,7 +147,7 @@ describe('D-1186: the AI is handed names, never writes them', () => {
     for (const race of ['northerner', 'elf', 'orc']) {
       const m = newMerc(s, { leans: raceLean(race) });
       s.ai.requests = [];
-      recruitRequest(s, m, false);
+      recruitRequest(s, m);
       const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
       expect((req as { name: string }).name).toBe(m.name);
       const p = promptFor(req);

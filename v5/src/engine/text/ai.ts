@@ -22,7 +22,7 @@ import { foeLook } from '../data/foeLooks';
 import { seedRng } from '../rng';
 import {
   ALL_SKILLS, BATTLE_SKILLS, BODY_AXES, BUILDINGS, ABILITY_WORDS, RELIC_SUBTYPES, CLASS_RULE, ELEMENT_STYLE, FOE_ABILITIES, isBattleSkill, isPassive, COMMON_SKILLS, JOBS, MARKS, MOODS, PERSONALITY_PAIRS, RACE_STYLES, ATTR_NAME, RELIC_MOD, STYLES, raceForAi, typeLabel, LEDGER, quartersPool,
-  type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
+  BACKGROUND_RENAMED, type BattleMod, type BattleSkill, type DamageType, type Race, type SkillName,
 } from '../data';
 import type {
   AbilityMod, AiRequest, BarkOn, ChatLine, Foe, ReportNote, RunReq, BattleSkillState, BuildingState, Command, GameEvent, GameState, Interaction, Lean, MomentReq, Merc, ReportReq, PostedEvent, Quest, QuestDeal, Relic, RelicMod, Run, Ticket,
@@ -31,8 +31,10 @@ import { allUnits, findMerc, findUnit, hash, hashPick, voiceExamples } from '../
 import { ART_PENDING, artKey, avatarTitle, dealtGreeting, dealtRemark, dealtThrallLine, dealtThrallLines, dispositionOf, playerLine, THRALL_MANNER, THRALL_TONE, thrallSpeechGloss, thrallVoiceLines, isAvatar, attackOf, bestSkill, handStars, improvisedAttack, improvisedSkill, rollCombat, mainTieKey, styleOf, topSkill, unitArchetypes } from '../roster';
 import { ATOMS, GOALS, QUIRKS, hashDeal } from './atoms';
 import { dealRemarks } from './remarks';
+import { dealtQuirks, dealtReply, dealtTake, dealtTheme, dealtTrades } from './story';
+import { storySkills } from '../roster/backgrounds';
 import { blurb, tiesAmong } from '../relations';
-import { bossGender, bossWord, captiveBioLike, questPlace, ticketPrefix } from './index';
+import { bossGender, bossWord, questPlace, ticketPrefix } from './index';
 import { pooledMoveName } from '../names/moves';
 import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
@@ -193,39 +195,52 @@ const QUARTERS_KEY: Record<string, string> = { 2: 'simple', 3: 'fine', 4: 'rich'
 export const quartersKey = (t: number | string): string => QUARTERS_KEY[String(t)] ?? `tier${t}`;
 const quartersAnswer = (q: Record<string, string[]>): Record<string, string[]> => Object.fromEntries(QUARTERS_TIERS.map(t => [quartersKey(t), [...(q[t] ?? [])]]));
 
-/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter (fixed: the engine's skill picks stand, as v4's). */
-export function recruitRequest(s: GameState, m: Merc, fixed: boolean): void {
-  const d = m.deal;
-  if (!d) return;
-  const key = `${s.seed}:${m.id}`;
-  // D-0548: a rare speech quirk, hashed (no gameplay rng)
-  const held = !!(m.captive || m.thrall), quirk = !held && hash(`${key}:quirk`) % 100 < P.ai.quirkChance * 100 ? hashPick(`${key}:quirkPick`, QUIRKS) : undefined; // point 1399: a held unit's voice is the thrall call's
-  const bioLike = held ? captiveBioLike(s, m.id, traitOf(m, 'background')) : '';
-  // D-0466: the leans that applied are given facts (never in a deal); the AI writes flavor around them
-  const known = [...ALL_SKILLS.filter(k => !isBattleSkill(k) && m.skills[k] && (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k)), ...(d.wild ? [d.wild] : [])];
-  const fights = BATTLE_SKILLS.filter(k => m.skills[k]).filter(k => (m.leans ?? []).some(l => l.hit && l.group === 'Skill' && l.name === k));
-  // D-0641 (the designer: a greeting said "I mend things" with no such skill): the greeting starts from a skill the unit HAS, dealt here:
-  // the highest-star one among the card's given facts (a starter's skills are all fixed: among all of them); a tie goes to the first listed
-  const pool = fixed ? [...new Set([...fights, ...known, ...d.picked.battle, ...d.picked.work])] : [...fights, ...known];
-  const does = pool.filter(k => m.skills[k as SkillName]).sort((a, b) => (m.skills[b as SkillName]?.star ?? 0) - (m.skills[a as SkillName]?.star ?? 0))[0];
+/** A star as how good someone is, in words (the model never sees a number). */
+const gradeWord = (star: number): string => (star >= 4.5 ? 'extremely gifted' : star >= 3.5 ? 'very good' : star >= 2.5 ? 'good' : 'average');
+/** D-0298, D-0304, D-0309: a met Stranger (roster's reveal) or a starter. D-1103 point 1628: its best skills, every trait, the backgrounds
+ *  offered, a loose theme and maybe a quirk; one call writes the trade, the hidden gist, the bio and (a merc's) voice. */
+export function recruitRequest(s: GameState, m: Merc): void {
+  if (!m.offer) return;
+  const key = `${s.seed}:${m.id}`, held = !!(m.captive || m.thrall);
+  // D-0548: a rare speech quirk, hashed (no gameplay rng); point 1399: a held unit's voice is the thrall call's
+  const quirk = !held && hash(`${key}:quirk`) % 100 < P.ai.quirkChance * 100 ? hashPick(`${key}:quirkPick`, QUIRKS) : undefined;
+  const bioQuirk = dealtQuirks(key), ON: BarkOn[] = ['job', 'quest', 'gift'];
   put(s, {
-    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, fixed, ...(avatarTitle(s) && !isAvatar(m) ? { leader: avatarTitle(s) } : {}), ...(m.captive ? { captive: true as const } : {}),
-    race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'), background: traitOf(m, 'background'),
+    id: `recruit:${m.id}`, kind: 'recruit', ref: m.id, week: s.week, thrall: m.thrall, ...(avatarTitle(s) && !isAvatar(m) ? { leader: avatarTitle(s) } : {}), ...(m.captive ? { captive: true as const } : {}),
+    race: raceForAi(traitOf(m, 'race')), gender: traitOf(m, 'gender'),
     traits: m.traits.filter(t => ['body', 'build', 'mark', 'personality'].includes(t.kind)).map(t => t.name), // D-0624: mood traits stay off (mechanics; they drew doom lines); D-1212: the Body type rides along
-    found: [m.ticket ? foundWords(m.ticket) : '', metWords(m.origin, held)].filter(Boolean).join(', '), // D-1103 point 1236: and where
-    known, fights, ...(does && !m.captive ? { does } : {}),
-    work: fixed ? { deal: d.picked.work, n: 0 } : { deal: d.work, n: d.workN },
-    battle: fixed ? { deal: d.picked.battle, n: 0 } : { deal: d.battle, n: d.battleN },
-    name: m.name, atom: hashPick(`${key}:atom`, ATOMS), ...(quirk ? { quirk } : {}), ...(bioLike ? { bioLike } : {}), // D-1186: the dealt name, whole
+    nature: m.traits.filter(t => ['personality', 'body', 'mark', 'mood'].includes(t.kind)).map(t => t.name),
+    met: metWords(m.origin, held), // D-1103 point 1236; point 1628: the Unknown's hints (a skill's or a race's) stay out, they read as the story
+    skills: storySkills(m).map(k => ({ name: k, grade: gradeWord(m.skills[k]!.star) })),
+    offer: m.offer.map(b => ({ name: b, like: dealtTrades(key, b) })), theme: dealtTheme(key), ...(bioQuirk ? { bioQuirk } : {}),
+    name: m.name, ...(quirk ? { quirk } : {}), // D-1186: the dealt name, whole
     // D-0619; D-1103 point 1214 (E-0474): a merc's call is dealt one greeting from each archetype's written pool, hashed (a captive has no greeting, D-0613);
-    // point 1281 (E-0477): and one everyday remark from its small-talk pool
-    archetypes: unitArchetypes(s.seed, m).map(a => (m.captive ? a : { ...a, greet: dealtGreeting(key, a.name), remark: dealtRemark(key, a.name) })),
+    // point 1281 (E-0477): one everyday remark from its small-talk pool; point 1628: and one reply to a job, a quest or a gift
+    archetypes: unitArchetypes(s.seed, m).map(a => { const on = hashPick(`${key}:on:${a.name}`, ON); return m.captive ? a : { ...a, greet: dealtGreeting(key, a.name), remark: dealtRemark(key, a.name), reply: { on, line: dealtReply(key, a.name, on) } }; }),
     // D-0614, D-0622: a merc's greeting is dealt whether it gives the name (about half); a captive has no greeting (D-0613)
     ...(m.captive ? {} : { named: hash(`${key}:named`) % 2 === 0 }),
     // D-1145 (D-1103 point 613): a merc's own Quarters goods ride this call (no call of their own); a captive keeps its seeded deal (its room is a cell)
     ...(m.captive || m.thrall || !m.quarters ? {} : { quarters: { n: LEDGER.quarters.picks, pools: Object.fromEntries(QUARTERS_TIERS.map(t => [String(t), quartersPool(t)])) } }),
-    fallback: { persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), work: d.picked.work, battle: d.picked.battle, ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
+    fallback: { background: m.offer[0], persona: m.persona ?? '', archetypes: m.archetypes ?? [], voice: m.voice ?? m.archetypes?.[0] ?? '', speech: m.speech ?? '', speechExamples: voiceExamples(m), bio: m.backstory, greeting: greetingOf(s, m), ...(m.quarters ? { quarters: quartersAnswer(m.quarters) } : {}) },
   });
+}
+
+/** D-1103 point 1628 (the designer: "make sure it doesnt break saves (the renames)"): a save from before the background rework, mended once
+ *  as it loads: the two renamed backgrounds, and a recruit call still waiting asked again in its new shape. */
+export function mendBackgrounds(s: GameState): GameState {
+  const hidden = [...Object.values(s.roster.hidden ?? {}), ...Object.values(s.prep?.hidden ?? {})], all = [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? []), ...s.roster.met, ...hidden];
+  for (const m of all) for (const t of m.traits) if (t.kind === 'background') t.name = BACKGROUND_RENAMED[t.name] ?? t.name;
+  for (const r of s.ai.requests.filter(x => x.kind === 'recruit' && !x.offer)) {
+    const m = all.find(x => x.id === r.ref);
+    s.ai.requests = s.ai.requests.filter(x => x !== r);
+    if (m) { m.offer = [traitOf(m, 'background')]; recruitRequest(s, m); }
+  }
+  // the other waiting calls get the theme and feeling they are written with now
+  for (const r of s.ai.requests) {
+    if (r.kind === 'moment' || r.kind === 'relic') r.theme ??= dealtTheme(r.id);
+    if (r.kind === 'report') { if (r.story) r.story.theme ??= dealtTheme(r.id); r.speakers.forEach((x, i) => { x.take ??= dealtTake(`${r.id}:${i}`); }); }
+  }
+  return s;
 }
 
 /** D-0335: the abilities call's merc: race, gender and personality traits (no trade or backstory; other calls keep theirs). */
@@ -285,7 +300,7 @@ const modWords = (m: RelicMod): string => {
  */
 export function relicRequest(s: GameState, x: Relic, found = foundWords(x.text)): void {
   put(s, {
-    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found, type: x.type.toLowerCase(), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
+    id: `relic:${x.id}`, kind: 'relic', ref: x.id, week: s.week, found, type: x.type.toLowerCase(), theme: dealtTheme(`${s.seed}:relic:${x.id}`), kinds: (RELIC_SUBTYPES[x.type] ?? []).map(k => k.toLowerCase()),
     mods: x.mods.map(modWords), fallback: { kind: (x.subtype ?? '').toLowerCase(), name: x.name, line: x.text },
   });
 }
@@ -354,17 +369,17 @@ export function reportRequest(s: GameState): void {
   };
   const notes = r.notes ?? [], speakers: Req<'report'>['speakers'] = notes.map(n => {
     const m = findUnit(s, n.unit), ties = tiesAmong(s, n.unit, notes.filter(x => x !== n && names(n, x)).map(x => x.unit)).join('; ');
-    return { unit: n.unit, who: `${m?.name ?? n.unit}${m && isAvatar(m) && m.title ? `, the company's leader, called ${m.title}` : ''}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: n.why, ...(ties ? { ties } : {}) }; // D-1103 point 914: the avatar's title in `who`
+    return { unit: n.unit, who: `${m?.name ?? n.unit}${m && isAvatar(m) && m.title ? `, the company's leader, called ${m.title}` : ''}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: n.why, take: dealtTake(`${s.seed}:${r.week}:${n.unit}:${n.why}`), ...(ties ? { ties } : {}) }; // D-1103 point 914: the avatar's title in `who`
   });
   // D-1187 (D-1103 points 764, 765): the next paper's headline comments ride on this call (no call of their own): each headline's speaker
   // (post.ts picked it) with the news in words; the request then lives through the paper's week, so a late reply still lands
   for (const e of heads) {
     const m = findUnit(s, e.comment!.unit);
-    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: newsWords(e), paper: { id: e.id, week: e.week, title: e.title } });
+    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: `${newsWords(e)}${e.people?.includes(e.comment!.unit) ? '; it happened to them' : ''}`, take: dealtTake(`${s.seed}:${r.week}:${e.id}:${e.comment!.unit}`), paper: { id: e.id, week: e.week, title: e.title } });
   }
   // D-1103 point 1461: the week's tiny story rides on this call too: the merc in words (name, persona, tone), where it worked, good or bad
   const sm = r.story ? findUnit(s, r.story.unit) : undefined;
-  const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up } : undefined;
+  const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up, theme: dealtTheme(`${s.seed}:story:${r.week}`), ...(sm.gist ? { gist: sm.gist } : {}) } : undefined;
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length || event ? s.week + 1 : s.week, ...companyForAi(s), speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}), ...(event ? { event } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
@@ -428,9 +443,9 @@ export function momentRequest(s: GameState, i: Interaction, fallback: string): v
   if (!a || !b) return;
   // a thrall's persona says it is a thrall, its disposition and who it was (the quest call's "once a ...", point 1399)
   const persona = (x: Merc): string => (x.thrall ? (x.persona ? `once ${x.persona.toLowerCase()}` : '') : x.persona ?? '');
-  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: persona(x), ...(x.thrall ? { thrall: dispositionOf(x).toLowerCase() } : {}), traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(isAvatar(x) && x.title ? { leader: x.title } : {}), ...(displayedEpithet(x)?.word ? { epithet: displayedEpithet(x)!.word } : {}) }); // D-1103 point 914; point 1284: the epithet
+  const who = (x: Merc, y: Merc): MomentReq['pair'][number] => ({ name: x.name, persona: persona(x), ...(x.thrall ? { thrall: dispositionOf(x).toLowerCase() } : {}), traits: x.traits.filter(t => t.kind === 'personality').map(t => t.name), examples: voiceExamples(x), tie: blurb(s, x.id, y.id), ...(x.gist ? { gist: x.gist } : {}), ...(isAvatar(x) && x.title ? { leader: x.title } : {}), ...(displayedEpithet(x)?.word ? { epithet: displayedEpithet(x)!.word } : {}) }); // D-1103 point 914; point 1284: the epithet
   const places = i.where === 'quest' ? undefined : [...Object.keys(s.base.buildings), 'outdoors']; // point 1297: the writer sets it at the fort (a dozen words)
-  put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, place: places ? 'at the fort' : momentPlace(i), ...(places ? { places } : {}), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
+  put(s, { id: `moment:${s.week}`, kind: 'moment', ref: String(s.week), week: s.week + 1, good: i.good, theme: dealtTheme(`${s.seed}:moment:${s.week}`), place: places ? 'at the fort' : momentPlace(i), ...(places ? { places } : {}), pair: [who(a, b), who(b, a)], fallback: { line: fallback } });
 }
 
 /**
@@ -581,15 +596,15 @@ export function checkReply(req: AiRequest, out: Record<string, unknown>): Checke
       break;
     }
     case 'recruit': {
-      if (req.work.n) f('work', pickN(out.work, req.work.deal, req.work.n));
-      if (req.battle.n) f('battle', pickN(out.battle, req.battle.deal, req.battle.n));
+      f('background', pickOne(out.background, req.offer.map(b => b.name))); // D-1103 point 1628: one of the offer, then the exact trade
+      f('trade', nameOf(out.trade, P.ai.tradeChars));
       if (req.quarters) { ok.quarters = quartersPicked(req, out.quarters, bad); const why = quartersUse(out.quarters, out.quartersUse, ok.quarters as Record<string, string[]>); if (Object.keys(why).length) ok.quartersWhy = why; }
-      f('background', nameOf(out.background, 24));
       // D-0619: one or two of the dealt six; the Persona one short line (a closing full stop dropped: it is a phrase)
       f('archetypes', pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1));
       // D-0785: the voice set: the one of its taken archetypes that leads how it talks (a taken list that failed its check: any of the six)
       f('voice', pickOne(out.voice, pickN(out.archetypes, req.archetypes.map(a => a.name), 2, 1) ?? req.archetypes.map(a => a.name)));
       f('persona', line(out.persona, P.ai.personaChars, { min: 4 })?.replace(/\.$/, '') ?? null);
+      f('gist', line(out.gist, P.ai.gistChars, { min: 8 })); // point 1628: hidden
       f('bio', line(out.bio, P.ai.bioChars, { min: 8 })); // D-1103 point 1477: was 140
       if ('speech' in out) f('speech', out.speech === '' ? '' : line(out.speech, 140, { min: 3 }));
       if ('speechExamples' in out) {
@@ -772,14 +787,6 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   const m = anyUnit(s, req.ref);
   if (!m) return;
   const open = picksOpen(s, m), hidden = hiddenUnit(s, m.id) === m;
-  if (open && !req.fixed && m.deal) {
-    const work = (ok.work as SkillName[] | undefined) ?? m.deal.picked.work, battle = (ok.battle as BattleSkill[] | undefined) ?? m.deal.picked.battle;
-    if (!sameSet(work, m.deal.picked.work) || !sameSet(battle, m.deal.picked.battle)) repick(s, m, work, battle); // the engine's own picks: nothing moves
-    m.job = bestSkill(m); // D-1211: the work pose's trade follows the picks that landed, then stays fixed
-    // D-1103 point 1495 (the designer: "sometimes thrall image is wrong? eg i just got a nature catkin but hes the mine wielding thrall
-    // image?"): a captive's picture was fixed as it was made (D-0911), before its picks landed; it follows the skills it ends with
-    if (m.art && (m.captive || m.thrall)) { const k = artKey({ ...m, art: undefined }); if (k) m.art = k; }
-  }
   if (open && ok.quarters && m.quarters && !m.captive && !m.thrall) m.quarters = ok.quarters as Record<string, string[]>; // D-1145: its own Quarters goods (picks: only while not shown)
   // D-1103 point 1041: the flavor of each own good that stands (the picks may have been kept from before the call)
   if (ok.quartersWhy && m.quarters && !m.captive && !m.thrall) { const have = new Set(Object.values(m.quarters).flat()), w = Object.fromEntries(Object.entries(ok.quartersWhy as Record<string, string>).filter(([g]) => have.has(g))); if (Object.keys(w).length) m.quartersWhy = w; }
@@ -791,38 +798,17 @@ function applyRecruit(s: GameState, req: Req<'recruit'>, ok: Record<string, unkn
   if (typeof ok.bio === 'string') m.backstory = ok.bio;
   if (typeof ok.greeting === 'string' && !playerLine(m, 'greeting')) m.greeting = ok.greeting; // D-0594; D-1103 point 1388: an edited one stays
   if (ok.lines && !m.captive && !m.thrall) m.barks = { ...(m.barks ?? {}), ...Object.fromEntries(Object.entries(ok.lines as Record<string, string[]>).filter(([on]) => !playerLine(m, on as BarkOn))) }; // D-0625, D-0626; point 1388
+  if (typeof ok.gist === 'string') m.gist = ok.gist;
+  // D-1103 point 1628: the background the model took from the offer, and the exact trade it is shown as (flavour: no rule reads a pick)
   const bg = m.traits.find(t => t.kind === 'background');
-  if (bg && typeof ok.background === 'string' && ok.background.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.background;
+  if (bg && typeof ok.background === 'string') bg.name = ok.background;
+  if (bg && typeof ok.trade === 'string' && ok.trade.toLowerCase() !== bg.name.toLowerCase()) bg.skin = ok.trade;
   if (!hidden) say(ev, `${m.name}${bg?.skin ? `, once a ${bg.skin.toLowerCase()}` : ''}: ${m.backstory}`); // a hidden recruit is news only at its reveal
   const b = attackOf(m); // D-0561 item 8: then the merc's fight call, now that its class and name stand (D-0631: an improvised attack's too)
   // D-0721: asked for a recruit not hired yet (hidden: its picks land; met: its names and text only) and a starter before the first End week.
   // D-1103 point 1367 (the designer: "i recruited him, but the abilities ai isnt called? ie the abilities isnt named?"): also for a unit
   // already shown when this reply lands (a ticket opened before its card came back): its names and text only, as for a met one
   if (b) abilitiesRequest(s, m, b, Math.max(s.week, req.week));
-}
-
-/** D-0298 step 6 on the AI's picks: the old picks go, the new ones take the rolled stars (handed by a local rng, never s.rng). */
-function repick(s: GameState, m: Merc, work: SkillName[], battle: BattleSkill[]): void {
-  const d = m.deal!, r = seedRng(hash(`${s.seed}:${m.id}:picks`));
-  for (const k of d.picked.work) {
-    if ((COMMON_SKILLS as readonly string[]).includes(k)) m.skills[k] = { star: 1, level: 1, xp: 0 }; else delete m.skills[k];
-  }
-  for (const k of d.picked.battle) delete m.skills[k];
-  const background = m.traits.find(t => t.kind === 'background')?.name ?? '';
-  const ws = [...(d.wild ? [d.wild] : []), ...work]; // D-0466: a lean's skill is outside the picks and stays
-  handStars(r, ws, d.workStars.slice(0, ws.length)).forEach((st, i) => { m.skills[ws[i]!] = { star: st, level: 1, xp: 0 }; });
-  const bs = handStars(r, battle, d.battleStars);
-  battle.forEach((b, i) => { m.skills[b] = { star: bs[i]!, level: 1, xp: 0 }; });
-  // D-0466, D-0472 item 3: a lean's battle skill stays, state and all; D-0585: the higher star fights, each combat skill keeps a style trait
-  const leanB = BATTLE_SKILLS.filter(k => m.skills[k] && !battle.includes(k));
-  m.main = topSkill(m, ART_PENDING, mainTieKey(s.seed, m.id)) ?? undefined; // D-1103 points 1019, 1200: the main skill moves with the picks until they land, then stays; a tie at the top star, one at random
-  if (!m.main) delete m.main;
-  const c = rollCombat(r, m.skills, [...leanB, ...battle], background, m.traits.find(t => t.kind === 'race')?.name ?? '', m, m.main ?? null);
-  m.battle = c.battle;
-  m.traits = [...m.traits.filter(t => t.kind !== 'style'), ...c.styles];
-  d.picked = { work: [...work], battle: [...battle] };
-  const imp = improvisedAttack(s.seed, m); // D-0631: dealt again from the picked skills (hashed: the same deal while its class and star stand)
-  if (imp) m.improvised = imp; else delete m.improvised;
 }
 
 function applyAbilities(s: GameState, req: Req<'abilities'>, ok: Record<string, unknown>, ev: GameEvent[]): void {

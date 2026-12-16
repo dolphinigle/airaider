@@ -8,12 +8,12 @@ import { redrawGame } from './redraw';
 import { sfx } from './sound';
 import { setGameMusic, setVictoryMusic } from './audio/music';
 import { seasonAt } from '../engine/calendar';
-import { aiRequests, atHome, questLocation, choices, SAVE_VERSION, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
+import { aiRequests, atHome, questLocation, choices, newGame, prepPending, reportPending, revealPending, step } from '../engine/index';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState, ScreenName, StepResult } from '../engine/types';
 import { createGuiAi } from '../ai/browser';
 import { ResourcePanel, TopBar, StartScreen, stepToasts } from './shell';
 import { ToastLayer, pushToast } from './kit';
-import { isQuota, writeAuto } from './saves';
+import { asSave, isQuota, writeAuto } from './saves';
 import { Board } from './screens/Board';
 import { Hold, type HoldView } from './hold/Hold';
 import { markWeekEnd } from './hold/life';
@@ -73,8 +73,8 @@ const store = (k: string, v: unknown): void => { try { localStorage.setItem(k, J
 /** The stored save, when this build wrote it: no save migration, another version's save starts a new game. */
 export function loadSave(): GameState | null {
   try {
-    const raw = saveKV.getItem(SAVE), g = raw ? (JSON.parse(raw) as GameState) : null;
-    return g?.v === SAVE_VERSION ? g : null;
+    const raw = saveKV.getItem(SAVE);
+    return raw ? asSave(JSON.parse(raw)) : null;
   } catch { return null; }
 }
 

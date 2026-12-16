@@ -2,7 +2,7 @@
 // behind P.events.list. It replaces the director's random roll (director.ts drawWeek, its rumours and its mood roll); the milestones, the
 // calendar's events, the threats, the factions' and the relationships' posts stay theirs.
 //
-// The roll, once a week from P.events.firstWeek, on the week's own dice (the seed and the week): a star by P.events.listShares (50/25/12/6/3
+// The roll, once a week from Prestige tier P.events.fromTier, on the week's own dice (the seed and the week): a star by P.events.listShares (50/25/12/6/3
 // of the weeks; the rest, 4%, no event: "an event on 96% of weeks"), a side by P.events.listGood (60% good, the design's "Settled"), then an
 // event of that star and side that fits the company now (when.ts fits), not seen within P.events.listRepeat weeks (1-2★ 20, 3-5★ 50:
 // "How many events", Repeats). None fits: the other side, then a star lower. A guaranteed (key) event takes the week's slot (D-1103
@@ -23,15 +23,22 @@ import { seedRng, float, chance } from '../../rng';
 import { genderOf } from '../../relations/kin';
 import { baseBiome } from '../../world/map';
 import { postEvent } from '../post';
-import { LIST_BY_ID, LIST_EVENTS, ListCtx, fits, type Binding, type ListEvent } from './when';
+import { longBefore } from '../read';
+import { LIST_BY_ID, LIST_EVENTS, ListCtx, fits, type Binding, type ListCond, type ListEvent } from './when';
 import { ROWS_NOT_BUILT, applyGive } from './give';
 
 /** The list's events a star and side (the guaranteed ones out: they are the milestones'; so is one whose every effect row the game has no
  *  door for yet, give.ts ROWS_NOT_BUILT, rows 4 and 9: it would fire with nothing). */
+/** D-1103 point 1632 (the designer: "captives should NOT be involved in events, etc" / "only thralls and mercs"): an event that casts a captive or is
+ *  about the ones held. One that brings a new captive as its gift stays. */
+export const onCaptives = (e: ListEvent): boolean => {
+  const on = (c: ListCond): boolean => (c.k === 'unit' && c.unit === 'captive') || (c.k === 'held' && String(c.what).includes('captive')) || (c.units ?? []).some(on);
+  return e.when.some(on);
+};
 let pool0: Map<string, ListEvent[]> | null = null; // made on first use: at load the list may not be ready (an import cycle)
 const POOL = (): ReadonlyMap<string, readonly ListEvent[]> => pool0 ??= (() => {
   const m = new Map<string, ListEvent[]>();
-  for (const e of LIST_EVENTS) if (!e.key && e.give.some(g => !ROWS_NOT_BUILT[g.row])) { const k = `${e.star}:${e.good}`; (m.get(k) ?? m.set(k, []).get(k)!).push(e); }
+  for (const e of LIST_EVENTS) if (!e.key && !onCaptives(e) && e.give.some(g => !ROWS_NOT_BUILT[g.row])) { const k = `${e.star}:${e.good}`; (m.get(k) ?? m.set(k, []).get(k)!).push(e); }
   return m;
 })();
 
@@ -153,9 +160,10 @@ export function openList(s: GameState, ev: GameEvent[]): void {
   if (post && lines.length) { post.gave = [post.gave, ...lines].filter(Boolean).join(' '); post.gaves = [...(post.gaves ?? []), ...lines]; }
 }
 
-/** The week's start, the list's part (director.ts drawEvents with P.events.list): one roll from P.events.firstWeek, none when a milestone takes the slot. */
+/** The week's start, the list's part (director.ts drawEvents with P.events.list): one roll from Prestige tier P.events.fromTier (the
+ *  highest reached), none when a milestone takes the slot or the week after a long event (longBefore). */
 export function listWeek(s: GameState, ev: GameEvent[], milestone: boolean): void {
-  if (milestone || s.week < P.events.firstWeek) return;
+  if (milestone || s.events.tiersDone < P.events.fromTier || longBefore(s)) return;
   const d = dealList(s);
   if (d) fireList(s, d.e, d.b, ev);
 }

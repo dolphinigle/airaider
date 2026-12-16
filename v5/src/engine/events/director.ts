@@ -34,7 +34,7 @@ import { raceOf } from '../relations/kin';
 import { isHalt, seasonAt, yearOf, yearWeek } from '../calendar';
 import { memoryText } from '../chronicle';
 import { CALENDAR_EVENTS, POSTS, EVENTS, EVENT_BY_ID, INVENTORY_HELP, KEY_EVENTS, WINTER, moodText, type EventDef, type EventKey } from './data';
-import { effectText } from './read';
+import { effectText, longBefore } from './read';
 import { genderOf } from '../relations/kin';
 import { raceWord } from '../data';
 import { keyTelling, winterTelling } from './fixed';
@@ -274,9 +274,9 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
   if (st.conds) st.conds = st.conds.filter(c => c.to >= w);
   pruneLog(s);
   st.active = [];
-  // D-1103 point 1604: the must-happen events queue (tiers.ts): one a week, the rest wait their turn
+  // D-1103 point 1604: the must-happen events queue (tiers.ts): one a week, the rest wait their turn; point 1631: none the week after a long event
   queueMust(s);
-  const done = st.keysDone, must = nextMust(s), keys = KEY_EVENTS.filter(k => k.id === must);
+  const done = st.keysDone, must = longBefore(s) ? undefined : nextMust(s), keys = KEY_EVENTS.filter(k => k.id === must);
   if (must && !keys.length) postTier(s, must, ev);
   // D-0603: the milestones due this week take their targets first; D-1126: the director draws up to P.events.leadWeeks ahead
   // D-1103 point 1540: with the E-0516 list on, its roll (events/list/fire.ts) replaces the director's draw, rumours and mood roll

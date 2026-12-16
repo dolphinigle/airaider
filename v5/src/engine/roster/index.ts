@@ -6,8 +6,8 @@
 // (roster, merc, unknowns, and the reveals on reward), ids from its prefixes (ARCHITECTURE.md "Choice ids").
 //
 // One picker for every reveal (D-0304): the engine rolls the numbers (the ticket's leans first, D-0466; counts; stars on the one
-// fixed curve, a lean that applies a floor, D-0464), adds one wild pick, deals about 2 × the
-// rest, and picks from the deal. With the AI off the engine's own pick from the deal stands. A unit's star is a readout of its
+// fixed curve, a lean that applies a floor, D-0464), adds one wild pick and rolls the rest,
+// then offers backgrounds that suit the best skills (D-1103 point 1628): the AI picks one, the engine's first stands without. A unit's star is a readout of its
 // best skill star, display and flavor only (D-0464 item 2): no rule reads it (unitStar).
 
 import { editEpithet, recordSkillMilestone } from '../names/epithets';
@@ -37,6 +37,7 @@ export * from './injury';
 export * from './hunger';
 export * from './finds';
 export * from './tickets';
+export * from './backgrounds';
 export * from './pull';
 export * from './starup';
 export * from './archetypes';
@@ -46,6 +47,7 @@ import { ART_RACE, applyArtDrawn, applyArtKeep, applyBodyDeal, applyEdit, applyL
 import { dispositionOf, fallbackPersona, unitArchetypes } from './archetypes';
 import { applyStarUp, starUpChoices } from './starup';
 import { pushFind, rareReveal } from './finds';
+import { offerBackgrounds, starredSkills, storySkills } from './backgrounds';
 import { injuryFee, injuryLabel, injuryStarText, injuryTenths, landInjury, laidUp } from './injury';
 import { marketMult } from '../calendar';
 import { RARITY, lootTable, tierOdds } from '../loot/table';
@@ -404,15 +406,12 @@ const leanTo = <T extends string>(r: RngState, xs: readonly T[], fav: readonly s
 const leanSome = <T extends readonly string[]>(r: RngState, xs: readonly T[], n: number, fav: readonly string[] | undefined): T[] =>
   fav ? weightedSome(r, xs, n, g => (g.some(x => fav.includes(x)) ? P.factions.leanWeight : 1)) : pickSome(r, xs, n);
 
-/**
- * D-0298 step 5: deal up to n skills from the pool, plain random with the background's skills ×1.5 (mercs.md Open details),
- * holding no more minimum-star skills than there are rolled stars that meet them (`taken` already counts against that).
- */
-function dealSkills(r: RngState, pool: readonly SkillName[], n: number, stars: number[], skew: readonly SkillName[], taken: SkillName[] = []): SkillName[] {
-  const left = pool.slice(), out: SkillName[] = [];
-  while (out.length < n && left.length) {
-    const x = weighted(r, left, k => (skew.includes(k) ? P.roster.backgroundSkew : 1));
-    left.splice(left.indexOf(x), 1);
+/** D-0298 step 5: up to n skills of the pool, plain random, holding no more minimum-star skills than there are rolled stars that meet them
+ *  (`taken` already counts against that). */
+function dealSkills(r: RngState, pool: readonly SkillName[], n: number, stars: number[], taken: SkillName[] = []): SkillName[] {
+  const out: SkillName[] = [];
+  for (const x of shuffle(r, pool)) {
+    if (out.length >= n) break;
     const held = [...taken, ...out];
     if ([2, 3].some(t => minStar(x) >= t && held.filter(k => minStar(k) >= t).length >= stars.filter(st => st >= t).length)) continue;
     out.push(x);
@@ -420,16 +419,9 @@ function dealSkills(r: RngState, pool: readonly SkillName[], n: number, stars: n
   return out;
 }
 
-/** D-0561 item 3: deal up to n combat classes, each by its P.roster.classWeight (even) × the background's skew; no hold-back: handStars raises a pick to its minimum star. */
-function dealClasses(r: RngState, n: number, skew: readonly SkillName[], taken: SkillName[]): BattleSkill[] {
-  const left = BATTLE_SKILLS.filter(k => !taken.includes(k)), out: BattleSkill[] = [];
-  while (out.length < n && left.length) {
-    const x = weighted(r, left, k => (P.roster.classWeight[k] ?? 1) * (skew.includes(k) ? P.roster.backgroundSkew : 1));
-    left.splice(left.indexOf(x), 1);
-    out.push(x);
-  }
-  return out;
-}
+/** D-0561 item 3: n combat classes, each by its P.roster.classWeight (even); no hold-back: handStars raises a pick to its minimum star. */
+const dealClasses = (r: RngState, n: number, taken: SkillName[]): BattleSkill[] =>
+  weightedSome(r, BATTLE_SKILLS.filter(k => !taken.includes(k)), n, k => P.roster.classWeight[k] ?? 1);
 
 /** D-0298 step 6: the rolled stars go to the picks at random, swapped only where a minimum isn't met; one still short is raised to it. */
 export function handStars(r: RngState, picks: SkillName[], stars: number[]): number[] {
@@ -592,8 +584,8 @@ export function rollAttr(r: RngState): number {
  * 0 / 1 / 2 (P.roster.battleCount; at least the battle-skill leans that applied); 2 starred count (D-0585: a slot each combat skill); the skill leans that
  * applied take their slots first (a slot is added where they outnumber them), each star on the one curve with the stars below the
  * lean removed (a floor, D-0466 item 3); 3 every other slot's star on the one fixed curve (D-0464 item 1); 4 one wild non-battle
- * skill; 5 the deal (2 × the rest, background ×1.5, minimum stars held back); 6 the engine picks the rest from the deal and hands
- * out the stars. A race, gender or body lean that applied sets that trait.
+ * skill; 5 the rest at random (minimum stars held back); 6 the combat classes, and the stars handed out. D-1103 point 1628: the engine
+ * rolls every skill, then offers backgrounds that suit the best ones (backgrounds.ts). A race, gender or body lean that applied sets that trait.
  */
 export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   // D-0428: a captive is made as a thrall-to-be (its `c` id, a thrall's wanted relic Type), so the upgrade keeps it whole
@@ -602,8 +594,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const leans = rollLeans(r, opts.leans ?? []), hit = leans.filter(l => l.hit);                             // D-0466: the leans first
   const trait = (k: string): string | undefined => hit.find(l => l.group === 'Trait' && l.kind === k)?.name;
   const attrs = Object.fromEntries(ATTRS.map(a => [a, rollAttr(r)])) as Record<Attr, number>;
-  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS), background = leanTo(r, Object.keys(BACKGROUNDS), opts.favour?.backgrounds); // D-1137
-  const skew = BACKGROUNDS[background] ?? [];
+  const race = (trait('race') as Race | undefined) ?? pickRace(r), gender = trait('gender') ?? pick(r, GENDERS);
   const lw = hit.filter(l => l.group === 'Skill' && isWorkSkill(l.name)).map(l => l.name as WorkSkill);
   const lb = hit.filter(l => l.group === 'Skill' && isBattleSkill(l.name)).map(l => l.name as BattleSkill).slice(0, 2); // D-0585: 0, 1 or 2 combat skills
   const leanFloor = (k: SkillName): number => Math.max(hit.find(l => l.group === 'Skill' && l.name === k)?.star ?? 1.5, minStar(k));
@@ -617,10 +608,8 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const battleStars = Array.from({ length: nBattle - lb.length }, () => rollCurve(r));
   const taken: SkillName[] = [...lw, ...lb];
   const wild = freeN ? pick(r, WORK_SKILLS.filter(k => !taken.includes(k))) : null;                         // 4
-  const workDeal = dealSkills(r, WORK_SKILLS.filter(k => k !== wild && !taken.includes(k)), p.dealFactor * restN, workStars, skew, wild ? [wild] : []); // 5
-  const battleDeal = dealClasses(r, p.dealFactor * (nBattle - lb.length), skew, taken);
-  const work = [...(wild ? [wild] : []), ...pickSome(r, workDeal, restN)];                                   // 6
-  const picked = pickSome(r, battleDeal, nBattle - lb.length) as BattleSkill[], battle = [...lb, ...picked];
+  const work = [...(wild ? [wild] : []), ...dealSkills(r, WORK_SKILLS.filter(k => k !== wild && !taken.includes(k)), restN, workStars, wild ? [wild] : [])]; // 5
+  const picked = dealClasses(r, nBattle - lb.length, taken), battle = [...lb, ...picked];                   // 6
 
   const skills: Merc['skills'] = {};
   for (const c of COMMON_SKILLS) skills[c] = { star: 1, level: 1, xp: 0 };                                    // D-0298: every merc, 1★
@@ -631,6 +620,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
   const body = hit.filter(l => l.group === 'Trait' && l.kind === 'body').map(l => l.name);
   // the draws keep their order: abilities, then traits (D-1179: no room wants)
   const main = topSkill({ skills }, ART_PENDING, mainTieKey(s.seed, id)); // D-1103 points 1019, 1200 (a tie at the top star: one at random): the main skill, the art's (the AI's picks may move it before they land)
+  const offer = offerBackgrounds(r, storySkills({ skills, ...(main ? { main } : {}) }), starredSkills({ skills }), opts.favour?.backgrounds), background = offer[0]!; // D-1103 point 1628: the background follows the skills; D-1137's lean
   const combat = rollCombat(r, skills, battle, background, race, undefined, main), battleStates = combat.battle, traits = rollTraits(r, race, gender, background, body, opts.favour?.traits);
 
   const dealt = dealName(s, id, race, gender); // D-1186: the engine deals the name (its own seeded stream, no s.rng draw)
@@ -643,12 +633,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     quarters: dealQuarters(s.seed, id), // D-1136: its own Quarters goods, hashed
     // the result never claims a skill the unit lacks (a third battle lean on an old ticket finds no slot: no)
     ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
-    // ui-ai.md: the deals stay on the merc, so the reveal call picks from them (engine/text/ai.ts)
-    // D-0466: a lean's skill is outside the deal (a given fact), so the AI's picks never move it
-    deal: {
-      wild, work: workDeal, workN: work.length - (wild ? 1 : 0), battle: battleDeal as BattleSkill[], battleN: picked.length, workStars, battleStars,
-      picked: { work: work.slice(wild ? 1 : 0), battle: [...picked] },
-    },
+    offer, // point 1628: the recruit call picks its background from these (text/ai.ts)
   };
   if (opts.captive) m.obedience = { star: unitStar(m), level: 1, xp: 0 }; // D-1096 point 21: a captive's Obedience starts at Lv 1 (Claude's: at the unit's star); D-1244: a request asks it
   const imp = improvisedAttack(s.seed, m); // D-0631: no combat skill: an improvised attack (hashed, no s.rng draw)
@@ -1009,7 +994,7 @@ export function prepareUnit(s: GameState, t: Ticket): void {
   if (t.kind === 'relic' || s.roster.hidden?.[t.id]) return;
   const m = ticketUnit(s, t);
   (s.roster.hidden ??= {})[t.id] = m;
-  recruitRequest(s, m, false);
+  recruitRequest(s, m);
 }
 
 /** D-0721 part 3: the hidden recruits whose ticket is gone (revealed, sold, a drop never reached) leave with the week. */
@@ -1036,7 +1021,7 @@ function reveal(s: GameState, t: Ticket, ev: GameEvent[], no: number): void {
     m.origin = ticketOrigin(t); // D-1121: where it came from (the chronicle's joined and captured entries)
     m.metWeek = s.report?.week === s.week ? s.week + 1 : s.week; // D-0605: met after this week resolved (the Reward, the report): its wait starts next week
     ro.met.push(m);
-    if (!ready) recruitRequest(s, m, false); // ui-ai.md: one reveal call per ticket (asked at the reveal: its facts frozen from now, D-0721)
+    if (!ready) recruitRequest(s, m); // ui-ai.md: one reveal call per ticket (asked at the reveal: its facts frozen from now, D-0721)
     star = unitStar(m);
     result = `${m.name} ${starText(star)}: ${unitSummary(m)} · leans ${leanResultsText(m.leans)}`;
   } else {

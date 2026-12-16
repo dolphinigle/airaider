@@ -175,7 +175,7 @@ export function newGame(opts: NewGameOpts): GameState {
   s.roster.mercs = starters(s);
   dealFactionPeople(s, FACTIONS); // D-1186: each faction's one leader and one envoy for the game (engine-named, no s.rng draw)
   for (const m of s.roster.mercs) houseUnit(s, m.id, false);
-  for (const m of s.roster.mercs) recruitRequest(s, m, true); // ui-ai.md Open details: starters get the reveal call (their skills fixed)
+  for (const m of s.roster.mercs) recruitRequest(s, m); // ui-ai.md Open details: starters get the reveal call
   recountPrestige(s, []); // D-0292: the starting base's small sources (prestige.md Open details)
   s.quest.board = makeBoard(s);
   rememberFounders(s); // D-1121: the chronicle opens with the founders joining

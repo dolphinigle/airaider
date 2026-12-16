@@ -34,7 +34,7 @@ describe('D-1103 point 914: the avatar has a title', () => {
     const s = newGame({ seed: 4 }), av = s.roster.mercs[0]!, other = s.roster.mercs[1]!;
     s.ai.requests = [];
     const r = newMerc(s, {});
-    recruitRequest(s, r, false);
+    recruitRequest(s, r);
     const rec = aiRequests(s).find(x => x.kind === 'recruit')!;
     expect(rec).toMatchObject({ leader: 'Captain' });
     expect(promptFor(rec).user).toMatch(/Everyone calls the leader Captain/);

@@ -83,12 +83,15 @@ function commentLine(e: PostedEvent): string {
   if (d?.give) return `More hands, or more to sell. I'll take it.`;
   return e.good === false ? `That's bad news. Let's be ready for it.` : `Good news for once.`;
 }
-/** The speaker: a merc or thrall (D-1103 point 1140) at the building the event bends when one works there, else one picked by a hash (no dice). */
+/** The speaker: a merc or thrall (D-1103 point 1140) at the building the event bends when one works there, else one picked by a hash (no dice).
+ *  D-1103 point 1629 (the designer: "when an event involves mercs/thralls, they should have ahigher chance of commetning on that event"): one of
+ *  the event's own people on P.events.castSpeaks of them. */
 function comment(s: GameState, e: PostedEvent): { unit: string; line: string } | null {
   const ms = allUnits(s);
   if (!ms.length) return null;
   const eff = EVENT_BY_ID[e.id]?.condition?.effect;
   const at = eff?.kind === 'output' ? (s.base.buildings[eff.building]?.jobs ?? []).flatMap(j => j.workers).filter(id => ms.some(m => m.id === id)) : [];
-  const pool = at.length ? at : ms.map(m => m.id);
+  const cast = (e.people ?? []).filter(id => ms.some(m => m.id === id)), own = cast.length && (hash(`${s.seed}:${e.week}:${e.id}:cast`) % 100) / 100 < P.events.castSpeaks;
+  const pool = own ? cast : at.length ? at : ms.map(m => m.id);
   return { unit: pool[hash(`${s.seed}:${e.week}:${e.id}:comment`) % pool.length]!, line: commentLine(e) };
 }

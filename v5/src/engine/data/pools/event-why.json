@@ -1531,7 +1531,7 @@
 ],
 "FA-002": [
 "an easterner merc",
-"an Artisan (background)"
+"a Craftsman (background)"
 ],
 "FA-003": [
 "a northerner merc",
@@ -2039,7 +2039,7 @@
 "the fort's biome: hills or savanna"
 ],
 "GI-034": [
-"a Physician (background)"
+"a Healer (background)"
 ],
 "GI-035": [
 "off-screen kin: a unit with family back home"
@@ -2062,10 +2062,10 @@
 "a Thief (background)"
 ],
 "GI-041": [
-"an Artisan (background)"
+"a Craftsman (background)"
 ],
 "GI-042": [
-"an Artisan (background)",
+"a Craftsman (background)",
 "the Bathhouse stands"
 ],
 "GI-043": [
@@ -2423,7 +2423,7 @@
 "a Muscular or Hunk unit"
 ],
 "GI-135": [
-"a Physician (background)",
+"a Healer (background)",
 "the Infirmary stands"
 ],
 "GI-136": [
@@ -2984,7 +2984,7 @@
 "a year in the company"
 ],
 "IT-024": [
-"a Physician (background)",
+"a Healer (background)",
 "the Infirmary stands at tier 2 or higher"
 ],
 "IT-025": [
@@ -3068,7 +3068,7 @@
 "the Work Yard stands"
 ],
 "IT-045": [
-"a Physician (background)",
+"a Healer (background)",
 "the Infirmary stands"
 ],
 "IT-046": [
@@ -3469,7 +3469,7 @@
 "a merc and a captive held of one race"
 ],
 "MT-050": [
-"a Physician merc",
+"a Healer merc",
 "thralls held"
 ],
 "MT-051": [
@@ -3782,7 +3782,7 @@
 "a thrall works at the Smithy"
 ],
 "MT-127": [
-"a Physician merc",
+"a Healer merc",
 "a thrall works at the Infirmary"
 ],
 "MT-128": [
@@ -3834,7 +3834,7 @@
 "a year in the company"
 ],
 "MT-140": [
-"a merc and a thrall with the Artisan background"
+"a merc and a thrall with the Craftsman background"
 ],
 "MT-141": [
 "a Witch merc",
@@ -4079,7 +4079,7 @@
 "Prestige tier 8 or higher"
 ],
 "MT-198": [
-"a Physician merc",
+"a Healer merc",
 "a thrall works at the Infirmary",
 "the Medicine need short this week"
 ],
@@ -4108,7 +4108,7 @@
 "works at the Scriptorium"
 ],
 "MT-204": [
-"a merc and a thrall with the Artisan background",
+"a merc and a thrall with the Craftsman background",
 "the Workshop at tier 2 or higher"
 ],
 "MT-205": [
@@ -4402,7 +4402,7 @@
 ],
 "NE-069": [
 "winter",
-"an Artisan (background)"
+"a Craftsman (background)"
 ],
 "NE-070": [
 "a Noble (background)",
@@ -4413,7 +4413,7 @@
 "a year in the company"
 ],
 "NE-072": [
-"a Physician (background)",
+"a Healer (background)",
 "spring"
 ],
 "NE-073": [
@@ -4474,7 +4474,7 @@
 ],
 "NE-088": [
 "spring",
-"a Physician at the Infirmary"
+"a Healer at the Infirmary"
 ],
 "NE-089": [
 "winter",
@@ -4494,7 +4494,7 @@
 ],
 "NE-093": [
 "the Infirmary at tier 3 or higher",
-"a Physician (background)"
+"a Healer (background)"
 ],
 "NE-094": [
 "spring",
@@ -4505,7 +4505,7 @@
 "the fort’s biome: marsh or jungle"
 ],
 "NE-096": [
-"a Physician (background)",
+"a Healer (background)",
 "Diligent (the same unit)"
 ],
 "NE-097": [
@@ -4665,7 +4665,7 @@
 ],
 "NE-137": [
 "autumn",
-"an Artisan (background)"
+"a Craftsman (background)"
 ],
 "NE-138": [
 "autumn",
@@ -4738,7 +4738,7 @@
 "a Kind merc at the Discipline Yard"
 ],
 "NE-156": [
-"a Physician (background)",
+"a Healer (background)",
 "three or more thralls held"
 ],
 "NE-157": [
@@ -5060,7 +5060,7 @@
 ],
 "PR-066": [
 "relation: Nemesis",
-"{A} a Physician"
+"{A} a Healer"
 ],
 "PR-067": [
 "relation: Rivals",
@@ -5306,7 +5306,7 @@
 ],
 "PR-127": [
 "relation: married",
-"{A} a Physician"
+"{A} a Healer"
 ],
 "PR-128": [
 "relation: married",
@@ -5487,7 +5487,7 @@
 ],
 "PR-172": [
 "kin: an uncle or aunt and a nephew or niece",
-"{A} a Physician"
+"{A} a Healer"
 ],
 "PR-173": [
 "kin: an uncle or aunt and a nephew or niece",
@@ -5774,7 +5774,7 @@
 ],
 "PR-240": [
 "{A} an Assassin",
-"{B} a Physician"
+"{B} a Healer"
 ],
 "PR-241": [
 "{A} an elf",
@@ -5833,7 +5833,7 @@
 ],
 "PR-254": [
 "relation: Friends",
-"{A} an Artisan"
+"{A} a Craftsman"
 ],
 "PR-255": [
 "{A} Kind",
@@ -5934,11 +5934,11 @@
 ],
 "PR-277": [
 "{A} an Assassin",
-"{B} a Physician",
+"{B} a Healer",
 "{B} works at the Apothecary or Infirmary"
 ],
 "PR-278": [
-"{A} a Physician",
+"{A} a Healer",
 "{B} a Soldier or Mercenary"
 ],
 "PR-279": [
@@ -6030,7 +6030,7 @@
 ],
 "PR-298": [
 "relation: married",
-"{A} an Artisan"
+"{A} a Craftsman"
 ],
 "PR-299": [
 "kin: siblings",
@@ -6914,7 +6914,7 @@
 "the Prison stands"
 ],
 "UK-115": [
-"a Smith or Artisan merc"
+"a Smith or Craftsman merc"
 ],
 "UK-116": [
 "summer",
@@ -7193,7 +7193,7 @@
 "works at the Alchemy Lab"
 ],
 "UN-056": [
-"a Physician by background",
+"a Healer by background",
 "works at the Apothecary"
 ],
 "UN-057": [
@@ -7334,7 +7334,7 @@
 "works at the Bathhouse"
 ],
 "UN-091": [
-"a Physician by background",
+"a Healer by background",
 "works at the Bathhouse"
 ],
 "UN-092": [
@@ -7354,7 +7354,7 @@
 "works at the Laundry"
 ],
 "UN-096": [
-"a Physician by background",
+"a Healer by background",
 "works at the Infirmary"
 ],
 "UN-097": [
@@ -8396,12 +8396,12 @@
 "the Port stands"
 ],
 "UN-364": [
-"a Physician by background",
+"a Healer by background",
 "works at the Infirmary"
 ],
 "UN-365": [
 "a dragonkin",
-"a Smith or Artisan by background"
+"a Smith or Craftsman by background"
 ],
 "UN-366": [
 "an easterner",
@@ -8640,7 +8640,7 @@
 "the Western Kingdom's favour with the company is high"
 ],
 "UN-420": [
-"an Artisan by background",
+"a Craftsman by background",
 "works at the Workshop",
 "spring"
 ],

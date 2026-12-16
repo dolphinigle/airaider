@@ -1,7 +1,7 @@
 // D-1103 point 1604 (the designer: "there should be an event for each prestige upgrade", "If player upgrades two or more prestige at the same
 // time, these events should fire in sequence for the weeks ("queued")", "in general some events can be queued, the mandatory ones").
 import { describe, expect, it } from 'vitest';
-import { P, eventBanner, newGame, prestigeTierOf, rung, rungManpower, tierAt } from '../src/engine';
+import { P, eventBanner, newGame, prestigeTierOf, rung, rungAt, rungManpower, tierAt } from '../src/engine';
 import { claimRungs, makeBuilding } from '../src/engine/base';
 import { openMust, TIER_EVENTS } from '../src/engine/events/tiers';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
@@ -52,12 +52,15 @@ describe('the must-happen events queue', () => {
     expect(s.roster.tickets.filter(t => t.from === 'prestige').length).toBe(before);
     nextWeek(s); nextWeek(s);
     expect(must(s)).toEqual(['tier.3']);
-    const got = s.roster.tickets.filter(t => t.from === 'prestige');
+    // D-1103 point 1630: the Unknown says it came with the event (its title and story), never with Prestige
+    expect(s.roster.tickets.filter(t => t.from === 'prestige').length).toBe(before);
+    const got = s.roster.tickets.filter(t => t.from === 'event'), post = s.events.log!.find(p => p.id === 'tier.3')!;
+    expect(got.map(t => [t.where, t.story])).toEqual([[post.title, post.line]]);
     expect(got.map(t => [t.kind, t.star])).toEqual([['recruit', P.prestige.ladder.firstStar]]);
     const b = eventBanner(s).find(x => x.id === 'tier.3')!;
     expect(b.effects.join(' ')).toContain('5★ recruit Unknown');
     openMust(s, []); // once only
-    expect(s.roster.tickets.filter(t => t.from === 'prestige').length).toBe(got.length);
+    expect(s.roster.tickets.filter(t => t.from === 'event').length).toBe(got.length);
   });
 
   it('from tier 3 on, every tier starts on a big prize', () => {
@@ -78,4 +81,14 @@ describe('the must-happen events queue', () => {
     for (const e of TIER_EVENTS) { expect(REGIONS).toContain(e.region); expect(e.tier).toBeGreaterThanOrEqual(2); expect(e.tier).toBeLessThanOrEqual(20); }
     expect(new Set(TIER_EVENTS.map(e => e.id)).size).toBe(TIER_EVENTS.length);
   });
+});
+
+it('D-1103 point 1630: a jump over several rungs holds back only the new tiers\' first rungs; the others pay at once', () => {
+  const s = newGame({ seed: 3 });
+  s.week = 5;
+  const ev: GameEvent[] = [], starts = P.prestige.standings.map(([k]) => k - 1), n = P.prestige.standings[3]![0] + 2; // past tier 4's first rung
+  s.base.prestige.held = rungAt(n - 1);
+  claimRungs(s, ev);
+  const paid = ev.flatMap(e => (e.t === 'prestige' && e.rung ? [e.rung] : []));
+  paid.forEach((r, k) => expect(!!r.later, `rung ${k}`).toBe(starts.includes(k)));
 });

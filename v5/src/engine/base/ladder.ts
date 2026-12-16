@@ -9,7 +9,7 @@
 
 import { P } from '../params';
 import type { GameEvent, GameState, RungPaid } from '../types';
-import { newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
+import { fromEvent, newTicket, pensOpen, prepareUnit, prizeRelic, promiseLean, pushFind, starNum, ticketShown } from '../roster';
 import { hash, tally, earnGold } from '../util';
 import { giveItem, inventoryOpen, isOrb, itemLabel, withSkill } from '../inventory';
 import { parseItem } from '../loot/table';
@@ -264,9 +264,10 @@ const prizeLevel = (rungs: number): number => standingAt(rungs).index + 1;
 
 /**
  * Pay rung k's reward (its box, gold, consumable, relic or Unknown, its extras and decoration): what it paid for the popup, where it went in
- * words. claimRungs pays a rung as Prestige reaches it; D-1103 point 1604: the rung a new tier starts on pays with the tier's event.
+ * words. claimRungs pays a rung as Prestige reaches it; D-1103 point 1604: the rung a new tier starts on pays with the tier's event (`told`:
+ * its title and story; point 1630, the designer: "the events bring the reward, not the prestige itself": its Unknown came with that event).
  */
-export function payRung(s: GameState, k: number, ev: GameEvent[]): { reward: string; where: string; paid: RungPaid } {
+export function payRung(s: GameState, k: number, ev: GameEvent[], told?: { t: string; l: string }): { reward: string; where: string; paid: RungPaid } {
   const r = rungFor(s, k);
   let where = '', find: (() => void) | null = null;
   const paid: RungPaid = { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s) }; // D-0593: the popup's display; D-0815: the new manpower limit
@@ -294,7 +295,7 @@ export function payRung(s: GameState, k: number, ev: GameEvent[]): { reward: str
     // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
     // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's. D-1027: a relic Unknown carries no promised lean
     const relic = r.kind === 'relicUnknown', t = newTicket(s, relic ? 'relic' : r.kind as 'recruit' | 'captive', r.star, prizeLevel(k + 1), 'prestige', relic ? [] : [promiseLean(s.rng, r.star)]);
-    s.roster.tickets.push(t);
+    s.roster.tickets.push(told ? fromEvent(t, told) : t);
     prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
     tally(s, 'unknown');
     where = ' (see Unknowns)';
@@ -315,9 +316,10 @@ export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
     const r = rungFor(s, k);
     p.paidLog[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
     // D-1103 point 1604: the rung a new tier starts on keeps its reward for the tier's event (events/tiers.ts), queued for the weeks ahead
-    const later = standingAt(k + 1).index + 1 > s.events.tiersDone;
-    const { where, paid } = later ? { where: ' (it comes with the new tier\'s event)', paid: { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s), later: true as const, detail: 'it comes with the new tier\'s event' } } : payRung(s, k, ev);
-    const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k, s) * 100) / 100}.`; // D-0815
+    // (point 1630: only that rung; the next ones of a jump were held back too, and no event ever paid them)
+    const later = standingAt(k + 1).index > standingAt(k).index && standingAt(k + 1).index + 1 > s.events.tiersDone;
+    const { where, paid } = later ? { where: '', paid: { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s), later: true as const, detail: 'its event brings the reward' } } : payRung(s, k, ev);
+    const text = `Prestige ${r.at} reached: ${later ? `tier ${standingAt(k + 1).index + 1}, ${standingAt(k + 1).name}. Word is getting around; its event brings the reward` : `${r.text}${where}${decorText(r)}`}. The manpower limit rises to ${Math.round(limitAfter(k, s) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
     k++;

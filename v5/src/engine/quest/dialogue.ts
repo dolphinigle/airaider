@@ -5,6 +5,7 @@ import { findUnit, hash, hashPick, voiceExamples } from '../util';
 import { BATTLE_ITEM, type SkillName } from '../data';
 import { answers } from './items';
 import { attackSkill, avatarTitle, dealtThrallLine, dispositionOf, improvisedSkill, isAvatar } from '../roster';
+import { dealtReply } from '../text/story';
 import { injuryWords, prizeWords } from './foresee';
 import { momentWords } from './moments';
 import { checkChance, checkItem, checker } from './run';
@@ -480,6 +481,7 @@ export function barkOf(s: Pick<GameState, 'week'>, m: Merc, on: BarkOn): string 
   if (m.captive) return '';
   const own = m.barks?.[on]?.filter(Boolean), t = tellingOf(m), key = `${m.id}:${s.week}:${on}`;
   if (m.thrall && !own?.length) return dealtThrallLine(key, dispositionOf(m), on);
+  if (!own?.length) { const x = dealtReply(key, m.voice ?? m.archetypes?.[0] ?? '', on); if (x) return x; } // D-1103 point 1628: the AI off, its personality's written lines
   return hashPick(key, own?.length ? own : BARK[t === 'plain' ? 'dry' : VOICE[t] ?? 'dry'][on]);
 }
 /** D-0625, D-0626: the merc says it as the player acts (the Jobs screen, the squad picker, a relic placed); the text UI prints the line.

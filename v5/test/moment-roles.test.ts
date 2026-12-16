@@ -6,7 +6,7 @@ import type { MomentReq } from '../src/engine/types';
 
 const merc = { name: 'Ana Vey', persona: 'Devout daredevil', traits: ['Brave'], examples: ['Let us go.'], tie: 'friend' };
 const thrall = { name: 'Bors Kale', persona: 'once a dockside bruiser', traits: ['Wrathful'], examples: ['Yes, master.'], tie: '', thrall: 'defiant' };
-const ask = (pair: MomentReq['pair']): string => momentPrompt({ id: 'moment:5', kind: 'moment', ref: '5', week: 6, good: false, place: 'at the fort', pair, fallback: { line: 'x' } } as MomentReq).user;
+const ask = (pair: MomentReq['pair']): string => momentPrompt({ id: 'moment:5', kind: 'moment', ref: '5', week: 6, good: false, place: 'at the fort', theme: 'betrayed; a friend; badly', pair, fallback: { line: 'x' } } as MomentReq).user;
 
 describe('D-1103 point 1429: the moment call knows mercs from thralls', () => {
   it('two mercs: two mercenaries, each "a mercenary"', () => {

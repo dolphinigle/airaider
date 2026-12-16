@@ -726,7 +726,7 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
     const r = rungFor(s, k), done = k < paid, before = standingAt(k), after = standingAt(k + 1);
     rows.push({
       index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, prize: r.prize,
-      reward: done ? log[k]?.reward ?? rungReward(r) : rungReward(r, k === paid), // a gated prize's note with the next rung only (as nextRung)
+      reward: `${done ? log[k]?.reward ?? rungReward(r) : rungReward(r, k === paid)}${after.index !== before.index ? ', brought by the tier\'s event' : ''}`, // point 1630; a gated prize's note with the next rung only (as nextRung)
       state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? null : null,
       left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k, s),
       standing: after.index !== before.index ? after.name : null, tier: after.index !== before.index ? after.index + 1 : null,

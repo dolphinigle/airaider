@@ -75,7 +75,7 @@ describe('D-1068: the Captive Market', () => {
     const cm = s.base.buildings[CAPTIVE_MARKET]!;
     cm.nodes[INN_SEEK_NODE] = 1;
     let r = play(s, 'sk' + (choices(s).find(c => c.cmd.t === 'innSeek' && c.cmd.skill === 'Cooking')!.id.slice(2)));
-    expect(captiveMarketTicket(r)!.leans).toContainEqual({ group: 'Skill', name: 'Cooking', star: minStar('Cooking'), strength: P.quest.innSeekStrength });
+    expect(captiveMarketTicket(r)!.leans).toContainEqual(expect.objectContaining({ group: 'Skill', name: 'Cooking', strength: P.quest.innSeekStrength })); // its star the ticket's
     r.base.buildings[CAPTIVE_MARKET]!.nodes.t2 = 1;
     r.base.buildings[CAPTIVE_MARKET]!.nodes[KIN_NODE] = 1;
     r = play(r, 'gd1');

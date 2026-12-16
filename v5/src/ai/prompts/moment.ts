@@ -11,7 +11,7 @@ function who(m: MomentReq['pair'][number]): string {
   // D-1103 point 1429 (the designer: "when thralls are in moments make sure the ai nknow theyre thralls/mercs"): each one's place first
   const role = m.thrall ? `a thrall, ${m.thrall}` : 'a mercenary';
   const about = [role, m.persona, m.traits.join(', ')].filter(Boolean).join('; '), says = m.examples.map(x => `"${x}"`).join(' ');
-  return `${m.name}: ${about}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; the others call ${m.name.split(' ')[0]} ${m.leader}.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}.` : ''}${m.tie ? ` To the other: ${m.tie}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
+  return `${m.name}: ${about}.${m.leader ? ` ${m.name.split(' ')[0]} leads the company; the others call ${m.name.split(' ')[0]} ${m.leader}.` : ''}${m.epithet ? ` The company calls them ${m.name.split(' ')[0]} ${m.epithet}.` : ''}${m.gist ? ` Their past: ${m.gist.replace(/[.\s]+$/, '')}.` : ''}${m.tie ? ` To the other: ${m.tie}.` : ''}${says ? ` Says things like: ${says}` : ''}`;
 }
 
 const first = (name: string): string => name.split(' ')[0]!;
@@ -33,8 +33,7 @@ export function momentPrompt(r: MomentReq): AiPrompt {
     '',
     // the zero-context reader check (D-1127): the first names given (a name like "Xiu Li" is unclear), the example's use said plainly
     ...(r.places ? [`where: where at the fort it happened, one of: ${r.places.join(', ')}.`] : []), // D-1103 point 1297: a building's room or outdoors
-    `line: one plain sentence, ten to twenty words, telling what happened between them there, in the past tense, naming them ${r.pair.map(m => m.name.split(' ')[0]).join(' and ')}. It fits who they are.`,
-    'An example from another company, to match its length and plainness only: Bryn burned the stew again, and Tomas ate it anyway.',
+    `line: one plain sentence, ten to twenty words, telling one particular thing that happened between them there, in the past tense, naming them ${r.pair.map(m => m.name.split(' ')[0]).join(' and ')}. It fits who they are, around this loose theme, in your own words: ${r.theme}.`, // D-1103 point 1628: a dealt theme in place of one fixed example (28% of moments thanked someone)
   ].join('\n');
   return { name: 'moment', system: SYSTEM, user, schema: obj({ ...(r.places ? { where: strEnum(r.places) } : {}), line: str }) };
 }

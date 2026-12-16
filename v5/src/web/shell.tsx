@@ -5,7 +5,8 @@
 
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
-import { DIFFICULTIES, SAVE_VERSION, companyName, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { asSave } from './saves';
+import { DIFFICULTIES, companyName, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { NowPlaying, SoundControl } from './sound';
@@ -88,8 +89,8 @@ export function exportSave(g: GameState): void {
 function readSave(file: File, ok: (g: GameState) => void, bad: (m: string) => void): void {
   void file.text().then(t => {
     try {
-      const g = JSON.parse(t) as GameState;
-      if (g?.v !== SAVE_VERSION) throw new Error('not a save');
+      const g = asSave(JSON.parse(t));
+      if (!g) throw new Error('not a save');
       ok(g);
     } catch { bad('That file is not a save of this version of airaider.'); }
   });

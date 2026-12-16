@@ -8,6 +8,7 @@ import { P, choices, newGame, step } from '../src/engine';
 import {
   dealUnitLeans, leanText, levelStarCap, newRelic, newMerc, newTicket, rollCurve, rollLeans, starCurve,
   ticketValue, unitStar, unitTicketStar,
+  storySkills,
 } from '../src/engine/roster';
 import { claimRungs, makeBuilding, rungAt, rungFor } from '../src/engine/base';
 import { autoPick } from '../src/cli/policy';
@@ -162,18 +163,16 @@ describe('D-0466: every ticket\'s leans appear in the reveal as given (engine fi
       }
     }
   });
-  it('the AI is given the leans that applied as facts: the reveal call\'s known skills and fighting styles, outside its deal', () => {
+  it('the AI is given its best skills as facts', () => {
     const s = newGame({ seed: 14 });
     const m = newMerc(s, { leans: [G('Doctor', 3), G('Ranged', 3)] });
     s.roster.met.push(m);
     s.ai.requests = [];
-    recruitRequest(s, m, false);
+    recruitRequest(s, m);
     const req = s.ai.requests.find(r => r.kind === 'recruit')!;
     if (req.kind !== 'recruit') throw new Error('no request');
-    expect(req.known).toContain('Doctor');
-    expect(req.fights).toEqual(['Ranged']);
-    expect(req.work.deal).not.toContain('Doctor');
-    expect(req.battle.deal).not.toContain('Ranged');
+    expect(req.skills.map(k => k.name)).toEqual(storySkills(m)); // D-1103 point 1628: its best skills, the main one first
+    expect(req.skills[0]!.name).toBe(m.main);
   });
 });
 

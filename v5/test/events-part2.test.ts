@@ -49,7 +49,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     // at the world level (D-1131, point 501), paid as the time's ordinary card ("about the same rewards"): its budget is the world level's
     const easy = s.quest.board.find(x => !x.threat && x.difficulty === 'easy')!;
     expect(q.budget).toBe(easy.budget);
-    expect(posts(s, /^threat\.raid$/).map(e => [e.class, e.star, e.title, e.deals])).toEqual([['headline', 3, 'Out of the Smoke', [q.id]]]);
+    expect(posts(s, /^threat\.raid$/).map(e => [e.class, e.star, e.title, e.deals])).toEqual([['headline', 3, 'The Hayloft', [q.id]]]);
     expect(threatLine(s, q)).toBe(RAID_LINE);
     // on the paper's Coming up and the calendar: its deadline
     expect(paperView(s).coming.filter(c => c.title.startsWith('Deadline')).map(c => [c.week, c.bad])).toEqual([[15, true]]);
@@ -375,8 +375,8 @@ describe('D-1127 text-playable: the threat card on the board and the paper', () 
     const board = renderScreen(s, []);
     expect(board).toContain(RAID_LINE);
     // D-1147 (point 618): the paper opens with the coming 12 weeks, this week's headline on it and the deadline on its due week
-    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: Out of the Smoke ★★★ · W13 · W14 · W15 (Summer) Deadline: Bandits at the gates ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
-    expect(paperLines(s).slice(2).filter(l => /Out of the Smoke|Deadline/.test(l))).toEqual(RAID_PAPER);
+    expect(paperLines(s)[1]).toBe("NEXT 12 WEEKS: W12 (Spring) now: The Hayloft ★★★ · W13 · W14 · W15 (Summer) Deadline: Bandits at the gates ★★★ · W16 · W17 · W18 (Autumn) · W19 · W20 · W21 (Winter) Winter Comes ★★ · W22 · W23");
+    expect(paperLines(s).slice(2).filter(l => /The Hayloft|Deadline/.test(l))).toEqual(RAID_PAPER);
   });
 });
 
@@ -389,17 +389,17 @@ const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Ra
 const DEBT_COUNTS = [360, 24, 7]; // D-1103 point 1588: 7 with the weird mod at 30% (was 10 at half). 24 cards in 360 weeks (26 before point 1257's raid clock moved the shared stream's rolls) (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 10 with the weird mod (11 before D-1103 points 972/977 re-derived the goods' values, which moved the board's rolls; 13 before D-1185's board drew no Resist star)
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];
-const MOMENT_LINE = 'Bion and Thruk worked well together at the Farm.'; // D-1212: the RNG stream moved (two fewer body axes): the third starter (was Nymphidia); D-1186: the engine's names (was Hugh and Isabel); D-1179 before it
-const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Bion Albucius and Thruk Scarclub, outdoors at the fort)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
+const MOMENT_LINE = 'Bion and Nijika worked well together at the Farm.'; // D-1212: the RNG stream moved (two fewer body axes): the third starter (was Nymphidia); D-1186: the engine's names (was Hugh and Isabel); D-1179 before it
+const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Bion Albucius and Nijika Fueki, outdoors at the fort)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
 const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2–3½★ unit of their people every 12 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
   // D-1103 point 887: a raid is fought at home, in the hold (was "Raiders' camp at the mill town", a LOCATION on the map); D-1103 point 1594: its headline is one of its raiders' raid events (was "Raiders Sighted: Bandits are coming to raid the fort, to be fought in the hold.")
-  `  [BAD] Out of the Smoke ★★★: The Aldens fought the bandits off their own doorstep with a pitchfork, and lost. They got away with their lives and a blanket. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
+  `  [BAD] The Hayloft ★★★: Bandit women set the hayloft at Miller's Rise alight for sport and raced each other out through the flames. The glow could be seen for miles. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,
   `  Y2 Summer 1 (in 3 weeks): Deadline: Bandits at the gates: if left or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)`,
 ];
 const COMPANY_NOTICES: string[] = [
-  "co.skill_star notice 2 p2: Garlak Flintshank's Nature reached 2★.",
-  'co.joined notice 3 p2: Awaz Matini joined the company: a 3★ recruit.', // D-1237: the RNG stream moved (newMerc deals no wanted Type; was 2½★); D-1179 before it (was Xiu Li, 2★)
+  "co.skill_star notice 1.5 p2: Garlak Flintshank's Nature reached 1½★.",
+  'co.joined notice 3 p2: Tibbi Pongee joined the company: a 3★ recruit.', // D-1237: the RNG stream moved (newMerc deals no wanted Type; was 2½★); D-1179 before it (was Xiu Li, 2★)
 ];
-const COMPANY_PAPER: string[] = ["★★ Garlak Flintshank's Nature reached 2★.", '★★★ Awaz Matini joined the company: a 3★ recruit.']; // D-1237: was 2½★; D-1179: was Xiu Li, 2★
+const COMPANY_PAPER: string[] = ["★½ Garlak Flintshank's Nature reached 1½★.", '★★★ Tibbi Pongee joined the company: a 3★ recruit.']; // D-1237: was 2½★; D-1179: was Xiu Li, 2★

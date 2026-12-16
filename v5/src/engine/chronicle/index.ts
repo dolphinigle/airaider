@@ -37,7 +37,7 @@ export interface MemoryKind { text: string[]; rarity: MemoryRarityRule; rule: st
 export const MEMORY_KINDS: Record<string, MemoryKind> = {
   joined: {
     text: ['{who} joined the company: a {star} {how}[, won over by {with}].'], rarity: 'star', rule: "the recruit's star (5★ Legendary)",
-    how: { start: 'founder', inn: 'recruit from the Inn', quest: 'recruit found on a quest', market: 'recruit from the Market', prestige: 'recruit from a Prestige prize', contract: 'recruit from a contract', pens: 'captive', '*': 'recruit' },
+    how: { start: 'founder', inn: 'recruit from the Inn', quest: 'recruit found on a quest', market: 'recruit from the Market', event: 'recruit who came with an event', faction: 'recruit sent by a faction', prestige: 'recruit from a Prestige prize', contract: 'recruit from a contract', pens: 'captive', '*': 'recruit' },
   },
   enthralled: { text: ['{who} became a thrall[, broken by {with}].'], rarity: 'star', rule: "the unit's star" },
   captured: { text: ['{with} captured {who}[ at {place}].', '{who} was taken into the pens.'], rarity: 'star', rule: "the captive's star" },

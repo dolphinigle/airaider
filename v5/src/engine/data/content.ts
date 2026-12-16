@@ -86,22 +86,27 @@ export const RACE_ATTRS: Record<Race, Partial<Record<Attr, number>>> = {
 export const GENDERS = ['man', 'woman'] as const;
 
 /**
- * D-0298: the 25 backgrounds (D-1071: 28, Freed Thrall, Shaman, Courtier) and the skills each skews (×P.roster.backgroundSkew in the deal; a combat skill skews the class
+ * D-0298: the 25 backgrounds (D-1071: 28, Freed Thrall, Shaman, Courtier) and the skills each skews (D-1103 point 1628: the skills are rolled first now, the background offered by them; a combat skill skews the class
  * deal). D-0561 item 2: the old battle skills mapped to their class (Two-handed, Polearm, Weapon and Shield, Dual Wield, Single
  * Weapon, Unarmed, Berserk → Melee; Shooting, Throwing → Ranged; the four Magics → Magic; Holy Magic, Animal Companion → Spirit).
  */
 export const BACKGROUNDS: Record<string, SkillName[]> = {
-  Soldier: ['Melee', 'Leadership'], Farmer: ['Nature', 'Animal Handling', 'Cooking'], Hunter: ['Ranged', 'Survival', 'Animal Handling'],
-  Thief: ['Melee', 'Roguery'], Sailor: ['Melee', 'Athletics'], Laborer: ['Melee', 'Athletics', 'Mining'], Thug: ['Melee', 'Intimidation'],
-  Bandit: ['Ranged', 'Intimidation', 'Survival'], Merchant: ['Negotiation', 'Roguery'], Entertainer: ['Artistry', 'Ranged', 'Negotiation'],
-  Cook: ['Cooking', 'Crafting'], Mercenary: ['Melee', 'Intimidation'], Monk: ['Melee', 'Lore', 'Nature'], Priest: ['Spirit', 'Doctor', 'Lore'],
-  Apprentice: ['Magic', 'Lore'], Smith: ['Melee', 'Smithing', 'Mining'], Physician: ['Doctor', 'Alchemy'],
-  Scholar: ['Lore', 'Alchemy'], Artisan: ['Crafting', 'Tailoring'], Officer: ['Leadership', 'Melee'], Knight: ['Melee', 'Leadership'],
-  Noble: ['Melee', 'Leadership', 'Negotiation'], Assassin: ['Roguery', 'Alchemy', 'Ranged'], Witch: ['Magic', 'Alchemy'],
-  Wizard: ['Magic', 'Lore'],
-  // D-1071 (designer): the world's dark side and its tribes; flavor like the rest (a Shaman covers herbalists, so it skews Doctor)
-  'Freed Thrall': ['Athletics', 'Intimidation', 'Survival'], Shaman: ['Spirit', 'Nature', 'Doctor'], Courtier: ['Roguery', 'Artistry', 'Negotiation'],
+  // D-1103 point 1628 (the designer's list, 2026-12-16): the skills a background suits, rolled first; it is then offered by them (roster offerBackgrounds)
+  Soldier: ['Melee', 'Ranged'], Officer: ['Leadership', 'Melee'], Knight: ['Melee', 'Leadership', 'Animal Handling'], Mercenary: ['Melee', 'Ranged', 'Intimidation'],
+  Fighter: ['Melee', 'Athletics', 'Ranged'], Jailer: ['Intimidation', 'Leadership'], Thug: ['Intimidation', 'Melee'], Bandit: ['Intimidation', 'Ranged', 'Survival'],
+  Thief: ['Roguery', 'Athletics'], Assassin: ['Roguery', 'Alchemy', 'Ranged'],
+  Farmer: ['Nature', 'Animal Handling', 'Cooking'], Hunter: ['Ranged', 'Survival', 'Animal Handling'], Nomad: ['Animal Handling', 'Survival', 'Nature'],
+  Wanderer: ['Survival', 'Lore'], Sailor: ['Athletics', 'Survival'],
+  Laborer: ['Athletics', 'Mining'], 'Freed Thrall': ['Athletics', 'Mining', 'Cooking'], Smith: ['Smithing', 'Mining'], Craftsman: ['Crafting', 'Smithing', 'Tailoring'],
+  Engineer: ['Crafting', 'Smithing', 'Mining', 'Tailoring'], Tailor: ['Tailoring', 'Artistry'], Cook: ['Cooking', 'Alchemy'], Attendant: ['Cooking', 'Tailoring', 'Negotiation'],
+  Merchant: ['Negotiation', 'Roguery'],
+  Scholar: ['Lore', 'Alchemy'], Scientist: ['Alchemy', 'Lore', 'Doctor', 'Crafting', 'Smithing'], Healer: ['Doctor', 'Alchemy', 'Spirit'], Apprentice: ['Magic', 'Lore', 'Spirit'],
+  Wizard: ['Magic', 'Lore'], Witch: ['Magic', 'Alchemy', 'Spirit'], Priest: ['Spirit', 'Doctor', 'Lore'], Monk: ['Spirit', 'Melee'], Shaman: ['Spirit', 'Nature', 'Doctor', 'Magic'],
+  Noble: ['Leadership', 'Negotiation', 'Melee'], Official: ['Leadership', 'Negotiation', 'Lore'], Courtier: ['Negotiation', 'Roguery', 'Artistry'],
+  Entertainer: ['Artistry', 'Athletics', 'Animal Handling'], Artist: ['Artistry', 'Crafting', 'Tailoring'],
 };
+/** D-1103 point 1628 (the designer: "make sure it doesnt break saves (the renames)"): the backgrounds renamed, read when a save loads (web/saves.ts). */
+export const BACKGROUND_RENAMED: Readonly<Record<string, string>> = { Artisan: 'Craftsman', Physician: 'Healer' };
 /** D-0561 item 2: the 15 old battle skills and the class each became (data that still names one maps through here: the magic workshops' Jobs). */
 export const OLD_SKILL_CLASS: Record<string, BattleSkill> = {
   'Two-handed': 'Melee', Polearm: 'Melee', 'Weapon and Shield': 'Melee', 'Dual Wield': 'Melee', 'Single Weapon': 'Melee', Unarmed: 'Melee', Berserk: 'Melee',

@@ -3,6 +3,8 @@
 // every field against the request (picks on their deal, short lines, no digits, no markup) and keeps the fallback for a bad one.
 // Inputs are words only: the model never sees a number (D-0278).
 
+import type { BarkOn } from './core';
+
 export type AiKind = 'run' | 'recruit' | 'abilities' | 'relic' | 'theme' | 'report' | 'moment' | 'thrall' | 'chat';
 
 interface ReqBase {
@@ -35,24 +37,25 @@ export interface RunReq extends ReqBase {
   after?: { facts: string[]; end: string; alive: string[]; talk?: Record<string, string> }; // talk: D-1072, each merc's dealt Reward topic in words
 }
 
-/** A met recruit or captive (a captive ticket's Stranger, D-0428; `thrall` false for both now), or a starter (fixed: the engine's skill picks stand) (D-0298, D-0304, D-0309). */
+/** A met recruit or captive (a captive ticket's Stranger, D-0428), or a starter (D-0298, D-0304, D-0309). D-1103 point 1628: the engine
+ *  rolls every skill; the model picks the background from the offer, then writes the trade, the hidden gist and the bio. */
 export interface RecruitReq extends ReqBase {
   kind: 'recruit';
-  thrall: boolean; fixed: boolean;
+  thrall: boolean;
   captive?: true;                                // D-0594: a captive ticket's Stranger (its greeting is a captive's)
-  race: string; gender: string; background: string; traits: string[]; found: string;
-  known: string[];                               // D-0466: given facts outside the deal: the skill leans that applied, then the wild skill
-  fights: string[];                              // D-0466: the battle-skill leans that applied (given, outside the deal)
-  work: { deal: string[]; n: number };           // non-battle skills: pick n
-  battle: { deal: string[]; n: number };         // battle skills: pick n (0: none)
+  race: string; gender: string; traits: string[];
+  nature: string[];                              // the traits its story may use: personality, body, mark and mood (no Body type)
+  met: string;                                   // D-1103 points 1236, 1624: how it came to the company, in words
+  skills: { name: string; grade: string }[];     // point 1628: storySkills, the best first, each with how good it is in words
+  offer: { name: string; like: string[] }[];     // point 1628: the backgrounds to pick from, each with example trades
+  theme: string;                                 // point 1628: the loose theme its story is built around
+  bioQuirk?: { small: boolean; like: string[] }; // point 1628: the quirk its bio tells, three to choose from
   quarters?: { n: number; pools: Record<string, string[]> }; // D-1145 (D-1103 points 538-540, 594-595, 613): its own Quarters goods, pick n a tier from each tier's pool (keys "2"-"4"); absent for a captive
   leader?: string;                               // D-1103 point 914: the avatar's title, what the company calls the leader the recruit talks to
-  name: string; atom: string;                    // D-1186: the person's dealt name, given whole (the AI never writes or completes it); a dealt word for the backstory
-  bioLike?: string;                              // D-1103 point 1399: a held unit's example bio, dealt from its background's captive bios (E-0500)
+  name: string;                                  // D-1186: the person's dealt name, given whole (the AI never writes or completes it)
   quirk?: string;                                // D-0548: a rare dealt speech quirk (QUIRKS), stored after the tone words in speech
-  archetypes: { name: string; what: string; trait: string; talk: string; greet?: string; remark?: string }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5); greet: D-1103 point 1214, a merc's first greeting dealt from that archetype's pool (E-0474); remark: point 1281, an everyday remark from its small-talk pool (E-0477)
+  archetypes: { name: string; what: string; trait: string; talk: string; greet?: string; remark?: string; reply?: { on: BarkOn; line: string } }[]; // D-0619: the six dealt archetypes (roster/archetypes.ts), each with its meaning, the trait that dealt it and how it talks (E-0215 round 5); greet, remark, reply: a line dealt from its pools
   named?: boolean;                               // D-0614, D-0622: whether its greeting gives its first name (about half); absent for a captive
-  does?: string;                                 // D-0641: the skill its greeting starts from: the highest-star skill the card gives as a fact (a starter: of all its skills), so the line matches what the unit can do
 }
 
 /**
@@ -75,7 +78,7 @@ export interface AbilitiesReq extends ReqBase {
 /** D-1178: a relic just revealed: `found` its Unknown's words, `kinds` its Type's subtypes, the model picks one as `kind` (the fallback's
  *  `kind` the hashed one), names it and writes a flavor line. The engine made every other pick. */
 // D-1181: a Reliquary relic's crafter (maker), one of its memories in words and the relic sacrificed as its material (its name and Type)
-export interface RelicReq extends ReqBase { kind: 'relic'; found: string; type: string; kinds: string[]; mods: string[] } // D-1237: mods, the relic's mods in plain words
+export interface RelicReq extends ReqBase { kind: 'relic'; found: string; type: string; kinds: string[]; mods: string[]; theme: string } // D-1237: mods, the relic's mods in plain words
 
 /** A building theme (D-0303, D-0308): the Job's title and flavor, 0–2 wanted traits (D-1179: no relic slot's Style). */
 export interface ThemeReq extends ReqBase {
@@ -92,8 +95,8 @@ export interface ReportReq extends ReqBase {
   /** D-1103 point 1550: next week's list event, re-titled and re-flavored for its cast (event-design.md, point 1484): the post (id, week,
    *  its offline title), the moment in words with the cast named, the cast, good or bad, the shown take as the fallback and its other takes as samples */
   event?: { id: string; week: number; title: string; line: string; about: string; cast: string; names?: string[]; good: boolean };
-  story?: { unit: string; who: string; at: string; up: boolean }; // D-1103 point 1461: the week's tiny story: the merc (name, persona), where it worked, good or bad
-  speakers: { unit: string; who: string; about: string; ties?: string; paper?: PaperRef }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
+  story?: { unit: string; who: string; at: string; up: boolean; theme: string; gist?: string }; // D-1103 point 1461: the week's tiny story: the merc (name, persona), where it worked, good or bad
+  speakers: { unit: string; who: string; about: string; take: string; ties?: string; paper?: PaperRef }[]; // ties: D-1123's blurb for each other speaker with family or a status // who: name, race, gender, background; about: the week's event in words
 }
 /** D-1187 (D-1103 points 764, 765): a paper headline's comment rides on the week report's call: the headline its line lands on (the log's
  *  id, week and title), found in the log or in the prepared week's posts. */
@@ -105,9 +108,9 @@ export interface PaperRef { id: string; week: number; title: string }
  */
 export interface MomentReq extends ReqBase {
   kind: 'moment';
-  good: boolean; place: string;
+  good: boolean; place: string; theme: string; // theme: D-1103 point 1628, what it was about, loosely
   places?: string[]; // point 1297: a moment at home: the built buildings and 'outdoors', the writer picks `where` (its room in the scene)
-  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string; leader?: string; epithet?: string; thrall?: string }[]; // D-1103 point 914: `leader`, the avatar's title; point 1284: `epithet`, the displayed one; point 1429: `thrall`, a thrall's disposition (absent: a merc)
+  pair: { name: string; persona: string; traits: string[]; examples: string[]; tie: string; gist?: string; leader?: string; epithet?: string; thrall?: string }[]; // gist: point 1628, its past in one line; D-1103 point 914: `leader`, the avatar's title; point 1284: `epithet`, the displayed one; point 1429: `thrall`, a thrall's disposition (absent: a merc)
 }
 
 /**

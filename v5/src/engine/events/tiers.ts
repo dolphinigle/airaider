@@ -60,10 +60,10 @@ export function openMust(s: GameState, ev: GameEvent[]): void {
   delete s.events.mustDue;
   if (due.week !== s.week) return;
   const n = tierOfEvent(due.id);
-  let gave = '';
-  if (n != null) { const p = payRung(s, P.prestige.standings[n - 1]![0] - 1, ev); gave = `Gift: ${p.reward}${p.where}.`; }
-  else { const it = giftItem(s); giveItem(s, it); gave = `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970: the Warehouse's
   const post = (s.events.log ?? []).find(p => p.paper === s.week && p.id === due.id), act = s.events.active.find(a => a.id === due.id);
+  let gave = '';
+  if (n != null) { const p = payRung(s, P.prestige.standings[n - 1]![0] - 1, ev, post ? { t: post.title, l: post.line } : undefined); gave = `Gift: ${p.reward}${p.where}.`; }
+  else { const it = giftItem(s); giveItem(s, it); gave = `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970: the Warehouse's
   if (post) post.gave = gave;
   if (act) act.note = gave;
 }

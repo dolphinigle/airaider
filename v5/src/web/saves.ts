@@ -5,6 +5,7 @@
 
 import type { GameState } from '../engine/types';
 import { SAVE_VERSION } from '../engine/types/core';
+import { mendBackgrounds } from '../engine/text/ai';
 
 export const SLOTS = 5;
 const KEY = 'airaider.v5.slot.';
@@ -21,6 +22,9 @@ export const isSave = (g: unknown): g is GameState => {
   const s = g as GameState | null;
   return !!s && s.v === SAVE_VERSION;
 };
+
+/** A read save as a game, or null. D-1103 point 1628: a save from before the background rework is mended as it loads (the renames). */
+export const asSave = (g: unknown): GameState | null => (isSave(g) ? mendBackgrounds(g) : null);
 
 export const slotName = (n: number, name: string): string => name.trim().slice(0, 40) || `Slot ${n}`;
 
@@ -45,7 +49,7 @@ export function listSlots(kv: KV): (SlotMeta | null)[] {
 /** A slot's game, or null when the slot is empty or its save is not a v5 save. */
 export function readSlot(kv: KV, n: number): GameState | null {
   if (!validSlot(n)) return null;
-  try { const raw = kv.getItem(slotKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? g : null; } catch { return null; }
+  try { const raw = kv.getItem(slotKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return asSave(g); } catch { return null; }
 }
 
 /** A full store: the browsers' names and codes for it, and a full disk for the text UI's files. */
@@ -104,7 +108,7 @@ export function listAutos(kv: KV): (SlotMeta | null)[] {
 export const autosNewest = (kv: KV): SlotMeta[] => listAutos(kv).filter((m): m is SlotMeta => !!m).sort((a, b) => b.savedAt - a.savedAt);
 export function readAuto(kv: KV, n: number): GameState | null {
   if (!(Number.isInteger(n) && n >= 1 && n <= AUTOS)) return null;
-  try { const raw = kv.getItem(autoKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return isSave(g) ? g : null; } catch { return null; }
+  try { const raw = kv.getItem(autoKey(n)), g: unknown = raw ? JSON.parse(raw) : null; return asSave(g); } catch { return null; }
 }
 /** A week's start: the game goes to an empty autosave slot, else over the oldest, so the last AUTOS weeks are kept. */
 export function writeAuto(kv: KV, g: GameState, now = Date.now()): string | null {

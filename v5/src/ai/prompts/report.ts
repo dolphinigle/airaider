@@ -10,7 +10,7 @@ import { FACES, SYSTEM, TIES, obj, str, strEnum } from './common';
 export function reportPrompt(r: ReportReq): AiPrompt {
   const ends = r.company ? `The week ends at the base of ${r.company}, a mercenary company.` : "The week ends at a mercenary company's base.";
   const lines = r.speakers.length ? [
-    `${ends} Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.`, // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
+    `${ends} Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets and with the feeling after it.`, // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
     // D-0548: a dealt quirk rides after a semicolon in the tone, on one week in P.ai.quirkEvery; the sentence shows only then
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their remark.'] : []),
     // D-0629: a big occasion several speak of (the same line after their names); the clause shows only that week
@@ -21,7 +21,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     'text: the spoken words only. face: the one that fits the remark.',
     'Sample lines from another company, to show the style only: We earned this one. / Pay me first, Hale!', // D-1180: the verifier read "for the level only" as the level-up
     '',
-    ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}.${x.ties ? ` Background: ${x.ties}.` : ''}`), // D-1123, D-1159: a tie to a speaker the subject names, as background
+    ...r.speakers.map((x, i) => `n${i + 1}: ${x.who}, who ${x.about}. ${x.who.split(/[ ,(]/)[0]} ${x.take}.${x.ties ? ` Background: ${x.ties}.` : ''}`), // D-1123, D-1159: a tie to a speaker the subject names, as background
   ] : [];
   const fields = Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, obj({ text: str, face: strEnum(FACES) })]));
   // D-1103 point 1461 (the designer: "a random base worker and give it a tiny story with tiny effect ... (eg x baked some delicious cookies
@@ -30,8 +30,8 @@ export function reportPrompt(r: ReportReq): AiPrompt {
   if (r.story) {
     const st = r.story, first = st.who.split(/[ ,(]/)[0];
     if (!lines.length) lines.push(ends);
-    lines.push('', `${st.who} worked at the ${st.at} this week.`,
-      `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
+    lines.push('', `${st.who} worked at the ${st.at} this week.${st.gist ? ` Their past: ${st.gist.replace(/[.\s]+$/, '')}.` : ''}`,
+      `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. It is built around this loose theme, in your own words: ${st.theme}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
     fields.story = str;
   }
   // D-1103 point 1550 (event-design.md, point 1484): next week's event card re-titled and re-told for its cast. Point 1564: the AI gets the

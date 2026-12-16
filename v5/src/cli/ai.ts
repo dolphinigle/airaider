@@ -75,7 +75,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const x = clone(s), m = newMerc(x, { leans, battle: 1, ticket: 'Stranger (recruit) ★★: a drifter from the salt marsh' });
   x.roster.met.push(m);
   x.ai.requests = [];
-  recruitRequest(x, m, false); // the reveal's own hook (roster's reveal calls it the same way)
+  recruitRequest(x, m); // the reveal's own hook (roster's reveal calls it the same way)
   const atk = m.battle[0] ?? m.improvised; if (atk) abilitiesRequest(x, m, atk); // D-1103 point 1200: a tie at the top star may make Doctor the main skill (an improvised attack)
   // D-1178: a relic revealed from its Unknown (the reveal's own hook, roster's newRelic: rolled, then its relic call)
   newRelic(x, 2, 100, 'Unidentified relic ★★: a bundle of oily hides');
@@ -84,7 +84,7 @@ export function sampleEntries(seed: number): [string, AiRequest][] {
   const y = clone(s), c = newMerc(y, { captive: true, leans: [{ group: 'Skill', name: 'Roguery', star: 2, strength: 'guaranteed' }], dropLevel: 4, ticket: 'Stranger (captive) ★★: a chained smuggler from the river docks' });
   y.roster.met.push(c);
   y.ai.requests = [];
-  recruitRequest(y, c, false);
+  recruitRequest(y, c);
   const capReq = y.ai.requests.find(r => r.kind === 'recruit');
   // D-1103 point 1388: that captive made a thrall (Defiant), its own lines asked; and a Brainwashed one, the designer's manner line on it
   const thrallOf = (d: string): AiRequest | undefined => {

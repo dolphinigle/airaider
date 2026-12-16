@@ -6,7 +6,7 @@ import { P, newGame } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { LIST_EVENTS, type ListEvent } from '../src/engine/events/list';
-import { dealList, fireList, openList, pickTake } from '../src/engine/events/list/fire';
+import { listWeek, onCaptives, dealList, fireList, openList, pickTake } from '../src/engine/events/list/fire';
 import { DEAL_ROWS } from '../src/engine/events/list/give';
 import { POSTS, drawEvents } from '../src/engine/events';
 import { LIST_BY_ID, ROWS_NOT_BUILT } from '../src/engine/events/list';
@@ -44,10 +44,11 @@ describe('D-1103 point 1540: the list\'s weekly roll', () => {
     expect(stars[1]! + stars[2]!).toBeGreaterThan(110);
   });
 
-  it('fires at the week\'s start from week 10: one headline with its picture key, its cast named, no rumour', () => {
+  it('fires at the week\'s start from Prestige tier 4 (D-1103 point 1631): one headline with its picture key, its cast named, no rumour', () => {
     let fired = 0;
     for (let seed = 1; seed <= 12; seed++) {
       const s = company(seed, 11);
+      s.events.tiersDone = P.events.fromTier;
       resolveWeek(s, [], []);
       s.phase = 'report';
       startNextWeek(s, []);
@@ -66,12 +67,30 @@ describe('D-1103 point 1540: the list\'s weekly roll', () => {
     expect(fired).toBeGreaterThan(8);
   });
 
-  it('none before week 10', () => {
-    const s = company(3, 5);
-    resolveWeek(s, [], []);
-    s.phase = 'report';
-    startNextWeek(s, []);
-    expect((s.events.log ?? []).filter(p => p.pic)).toEqual([]);
+  it('D-1103 point 1631: none before Prestige tier 4, however late the week', () => {
+    for (let seed = 1; seed <= 8; seed++) {
+      const s = company(seed, 30);
+      s.events.tiersDone = P.events.fromTier - 1;
+      listWeek(s, [], false);
+      expect((s.events.log ?? []).filter(p => p.pic)).toEqual([]);
+    }
+  });
+
+  it('D-1103 point 1631: the week after a long event has none; two weeks after it can', () => {
+    let after = 0;
+    for (let seed = 1; seed <= 12; seed++) {
+      const s = company(seed, 20);
+      s.events.tiersDone = P.events.fromTier;
+      const posts = (): number => (s.events.log ?? []).filter(p => p.pic).length;
+      s.week = 21;
+      s.events.conds = [{ id: 'x', week: 20, to: 22 }]; // last week's event runs three weeks
+      listWeek(s, [], false);
+      expect(posts()).toBe(0);
+      s.week = 22;
+      listWeek(s, [], false);
+      after += posts();
+    }
+    expect(after).toBeGreaterThan(0);
   });
 
   it('the take matches the cast: a woman A gets a take whose A is a woman, a man a man\'s', () => {
@@ -149,7 +168,8 @@ describe('D-1103 point 1549: on a prepared week the unit rows land on the real s
   it('the copy deals and posts; its gold, unit and item rows wait for the week to open, then apply to the real state once', () => {
     let tried = 0;
     for (let seed = 1; seed <= 60 && tried < 3; seed++) {
-      const real = company(seed, 14), copy = structuredClone(real) as GameState;
+      const real = company(seed, 14); real.events.tiersDone = P.events.fromTier;
+      const copy = structuredClone(real) as GameState;
       drawEvents(copy, []); // the prepared copy's week start
       const due = copy.events.listDue, e = due && LIST_BY_ID[due.id];
       if (!e || !e.give.some(g => !DEAL_ROWS.has(g.row) && (g.row === 2 || g.row === 36 || g.row === 37))) continue;
@@ -185,4 +205,11 @@ describe('D-1103 point 1558: a list event\'s effects as chips with pictures', ()
     const chips = gaveChips({ id: 'x', week: 1, title: 'x', line: 'x', star: 1, good: true, gaves: ['+129 herbs, −3 wood (the stores)', '+50 gold', 'lost: a Healing potion'] } as never);
     expect(chips.map(c => [c.good ?? c.icon, c.text, c.tone])).toEqual([['herbs', '+129', 'good'], ['wood', '−3', 'bad'], [chips[2]!.icon, '+50', 'good'], ['⚠️', 'Lost: a Healing potion', 'bad']]);
   });
+});
+
+it('D-1103 point 1632: no event casts a captive or is about the ones held; one may still bring a new captive', () => {
+  const left = LIST_EVENTS.filter(e => !onCaptives(e)), gone = LIST_EVENTS.filter(onCaptives);
+  expect(gone.length).toBe(39);
+  expect(JSON.stringify(left.map(e => e.when))).not.toContain('"captive"');
+  expect(left.some(e => e.give.some(g => g.ticket === 'captive'))).toBe(true);
 });

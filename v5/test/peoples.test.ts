@@ -81,18 +81,18 @@ describe('D-0818: the four human peoples', () => {
     const card = (race: string): string => {
       const m = newMerc(s, { leans: [{ group: 'Trait', kind: 'race', name: race, strength: 'guaranteed' }] });
       s.ai.requests = [];
-      recruitRequest(s, m, false);
+      recruitRequest(s, m);
       const req = aiRequests(s).find(r => r.kind === 'recruit' && r.ref === m.id)!;
       const user = promptFor(req).user;
       expect(user).not.toMatch(/northern human|western human|eastern human|southern human|northerner|westerner|easterner|southerner/i);
       expect(user).not.toMatch(/\b(afric\w*|arab|arabian|muslim|islamic)\b/i); // no real-world region for the southern, no religious cue (the Arabesque Style is no race cue)
       return user.split('\n').find(l => l.startsWith("A character's card"))!;
     };
-    expect(card('easterner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, an East Asian human (man|woman), once/);
-    expect(card('northerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Nordic or Slavic human (man|woman), once/);
-    expect(card('westerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a European or Greco-Roman human (man|woman), once/);
-    expect(card('southerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Persian, Polynesian or island human (man|woman), once/);
-    expect(card('wolfkin')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a wolfkin (man|woman), once/);
+    expect(card('easterner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, an East Asian human (man|woman)\./);
+    expect(card('northerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Nordic or Slavic human (man|woman)\./);
+    expect(card('westerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a European or Greco-Roman human (man|woman)\./);
+    expect(card('southerner')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a Persian, Polynesian or island human (man|woman)\./);
+    expect(card('wolfkin')).toMatch(/^A character's card: [A-Z][a-z]+ [A-Z][a-z-]+, a wolfkin (man|woman)\./);
     expect(Object.values(RACE_NAMES).map(x => `${x.shown} ${x.ai}`).join(' ')).not.toMatch(/\b(afric\w*|black)\b/i);
   });
 });

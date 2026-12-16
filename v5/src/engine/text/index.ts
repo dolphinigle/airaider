@@ -123,12 +123,6 @@ const TURNS = ['left after a bad season', 'is looking for steady pay', 'owes mon
 
 /** D-1103 point 1399 (E-0500): the captive bios for a background: a held unit's old trade and how it was taken, ending at the capture. */
 const CAPTIVE_BIO: Readonly<Record<string, readonly string[]>> = CAPTIVE_BIOS;
-/** Point 1399: the card call's example bio for a held unit (another line than its AI-off bio); '' with no pool for the background. */
-export const captiveBioLike = (s: Pick<GameState, 'seed'>, id: string, background: string): string => {
-  const pool = CAPTIVE_BIO[background];
-  return pool?.length ? hashPick(`${s.seed}:${id}:biolike`, pool) : '';
-};
-
 /** A very short backstory for a revealed merc or thrall (D-0309), from its background and race. Point 1399: a held one (a captive or a
  *  thrall) deals its background's captive bio (E-0500), the template only for a background with none. */
 export function backstoryLine(s: GameState, id: string, background: string, race: string, thrall: boolean): string {
