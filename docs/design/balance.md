@@ -1714,9 +1714,9 @@ The sources and their sizes (R17-R20), the relic star table and the anchors (R72
 | Map | T2 | 0.33 | 9 | 2.18 | 22 | 10.82 parchment |
 | Healing draught | T2 | 0.33 | 9 | 2.18 | 22 | 10.82 salve |
 | Smelling salts | T2 | 0.33 | 9 | 2.18 | 22 | 10.82 salt |
-| Coating: Venom | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 poison |
-| Coating: Corrosive | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 poison |
-| Coating: Soulbane | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 poison |
+| Coating: Venom | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 acid |
+| Coating: Corrosive | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 acid |
+| Coating: Soulbane | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 acid |
 | Withering rite | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 charms |
 | Null ward | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 charms |
 | Vigil charm | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 charms |
@@ -1727,7 +1727,7 @@ The sources and their sizes (R17-R20), the relic star table and the anchors (R72
 | Spirit Bomb | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 bombs |
 | Dark Bomb | T3 | 1.30 | 14 | 17.82 | 178 | 88.46 bombs |
 | Turn undead scroll | T4 | 4.20 | 19 | 122.91 | 1229 | 305.08 spirit essence + 305.08 magic scrolls |
-| Coating: Melting | T4 | 4.20 | 19 | 122.91 | 1229 | 305.08 fire essence + 305.08 poison |
+| Coating: Melting | T4 | 4.20 | 19 | 122.91 | 1229 | 305.08 fire essence + 305.08 acid |
 | Chilling incense | T4 | 4.20 | 19 | 122.91 | 1229 | 305.08 frost essence + 305.08 fragrance |
 | Blinding smoke | T4 | 4.20 | 19 | 122.91 | 1229 | 305.08 dark essence + 305.08 bombs |
 <!-- balance:items:end -->
@@ -1745,113 +1745,119 @@ R79, R80.
 | fruit | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Farm: gathered → 0.2014 |
 | flowers | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Farm: gathered → 0.2014 |
 | smokeleaf | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Farm: gathered → 0.2014 |
+| mandrake | T4 | 1.453 | T4 unit | 0.201 | 2.0 | - | - | Farm: 0.1247 growth serum → 0.1763 |
 | eggs | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Pasture: gathered → 0.2014 |
-| milk | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Pasture: 0.16 vegetables → 0.1692; Pasture: 0.16 grain → 0.1692 |
-| meat | T2 | 1.250 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Pasture: 0.16 vegetables → 0.1692; Pasture: 0.16 grain → 0.1692 |
-| wool | T2 | 1.250 | T2 item (pinned) | 0.201 | 2.0 | T3 | 1 | Pasture: 0.16 vegetables → 0.1692; Pasture: 0.16 grain → 0.1692 |
+| milk | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Pasture: 0.17 vegetables → 0.1672; Pasture: 0.17 grain → 0.1672 |
+| meat | T2 | 1.250 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Pasture: 0.17 vegetables → 0.1672; Pasture: 0.17 grain → 0.1672 |
+| wool | T2 | 1.250 | T2 item (pinned) | 0.201 | 2.0 | T3 | 1 | Pasture: 0.17 vegetables → 0.1672; Pasture: 0.17 grain → 0.1672 |
 | fertilizer | T2 | 1 | T1 unit | 0.201 | 2.0 | - | - | Pasture: gathered → 0.2014 |
+| bones | T2 | 1.250 | T2 unit | 0.201 | 2.0 | - | - | Pasture: 0.17 vegetables → 0.1672; Pasture: 0.17 grain → 0.1672 |
+| silk | T4 | 1.734 | T4 unit | 0.201 | 2.0 | - | - | Pasture: 0.1225 fruit + 0.1899 soap → 0.1385 |
 | hides | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Hunter's Lodge: gathered → 0.2014 |
 | herbs | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Hunter's Lodge: gathered → 0.2014 |
 | fish | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Hunter's Lodge: gathered → 0.2014 |
 | mushrooms | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Hunter's Lodge: gathered → 0.2014 |
-| beasts | T4 | 1.742 | T4 item (pinned) | 0.201 | 2.0 | T4 dread | 1.27 | Hunter's Lodge: 0.2466 cages + 0.1794 meat → 0.1156 |
+| beasts | T4 | 1.742 | T4 item (pinned) | 0.201 | 2.0 | T4 dread | 1.27 | Hunter's Lodge: 0.3946 cages + 0.1076 meat → 0.1003 |
 | wood | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 (build material) | 1 | Work Yard: gathered → 0.2014 |
 | water | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Work Yard: gathered → 0.2014 |
 | sand | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Work Yard: gathered → 0.2014 |
 | clay | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Work Yard: gathered → 0.2014 |
-| bricks | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Work Yard: 0.175 clay + 0.1333 coal → 0.1393 |
+| bricks | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Work Yard: 0.175 clay + 0.1667 coal → 0.1326 |
+| hardwood | T4 | 1.430 | T4 unit | 0.201 | 2.0 | - | - | Work Yard: 0.4809 steel tools → 0.1046 |
 | stone | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T2 dread (build material) | 1.27 | Mine: gathered → 0.2014 |
 | ore | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Mine: gathered → 0.2014 |
-| coal | T2 | 1 | T1 item (pinned) | 0.201 | 2.0 | T2 | 1 | Mine: gathered → 0.2014 |
+| coal | T2 | 1 | T1 unit | 0.201 | 2.0 | - | - | Mine: gathered → 0.2014 |
 | salt | T1 | 1 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Mine: gathered → 0.2014 |
-| gems | T4 | 1.703 | T4 unit | 0.201 | 2.0 | - | - | Mine: 0.135 stone + 0.2601 bombs → 0.1218 |
+| gems | T4 | 1.703 | T4 unit | 0.201 | 2.0 | - | - | Mine: 0.1688 stone + 0.1224 bombs → 0.1428 |
 | woodenware | T2 | 1.250 | T2 unit | 0.201 | 2.0 | - | - | Workshop: 0.2205 wood → 0.157 |
 | planks | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T1 (build material) | 1 | Workshop: 0.2205 wood → 0.157 |
-| rope | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Workshop: 0.168 flax → 0.1676 |
+| rope | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Workshop: 0.105 flax → 0.1803 |
 | furniture | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 (build material) | 1 | Workshop: 0.2375 planks → 0.1536 |
 | practice weapons | T2 | 1.625 | T2 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Workshop: 0.1918 planks + 0.2019 leather → 0.1221 |
-| cushions | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Workshop: 0.2019 linen + 0.2019 wool → 0.1201 |
-| luxury furniture | T4 | 2.164 | T4 item (pinned) | 0.201 | 2.0 | T4 (build material) | 1 | Workshop: 0.1512 furniture + 0.1873 cushions + 0.2085 velvet → 0.0913 |
-| glassware | T3 | 1.875 | T3 unit | 0.201 | 2.0 | - | - | Workshop: 0.147 sand + 0.1785 lye + 0.112 coal → 0.1133 |
-| linen | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Tailor: 0.16 flax → 0.1692 |
+| cushions | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Workshop: 0.2019 linen + 0.1212 wool → 0.1364 |
+| luxury furniture | T4 | 2.193 | T4 item (pinned) | 0.201 | 2.0 | T4 (build material) | 1 | Workshop: 0.1797 hardwood + 0.1848 cushions + 0.2057 velvet → 0.0866 |
+| glassware | T3 | 1.875 | T3 unit | 0.201 | 2.0 | - | - | Workshop: 0.147 sand + 0.1 lye + 0.14 coal → 0.1235 |
+| linen | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Tailor: 0.1 flax → 0.1813 |
 | rags | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T1 dread | 1.27 | Tailor: 0.26 hides → 0.1491 |
 | leather | T1 | 1.250 | T1 unit | 0.201 | 2.0 | - | - | Tailor: 0.26 hides → 0.1491 |
-| basic clothes | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Tailor: 0.2381 linen → 0.1535; Tailor: 0.2381 wool → 0.1535 |
+| basic clothes | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Tailor: 0.2381 linen → 0.1535; Tailor: 0.1429 wool → 0.1727 |
 | boots | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Tailor: 0.2381 leather → 0.1535 |
-| hats | T1 | 1.313 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Tailor: 0.1524 grain → 0.1707; Tailor: 0.2381 wool → 0.1535 |
-| buckles | T3 | 1.688 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Tailor: 0.1852 leather + 0.2222 iron → 0.1194 |
-| cloak | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Tailor: 0.1923 wool + 0.1635 oil → 0.1298; Tailor: 0.2644 velvet → 0.1482 |
-| gloves | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Tailor: 0.1923 leather + 0.1923 wool → 0.124 |
-| velvet | T3 | 1.719 | T3 unit | 0.201 | 2.0 | - | - | Tailor: 0.1818 linen + 0.2009 dye → 0.1243 |
-| fine clothes | T4 | 1.992 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Tailor: 0.2157 velvet + 0.1569 linen + 0.1631 hides → 0.0935 |
-| fine boots | T4 | 2.141 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Tailor: 0.146 leather + 0.1971 buckles + 0.1613 dye → 0.0998 |
-| iron | T1 | 1.500 | T1 unit | 0.201 | 2.0 | - | - | Smithy: 0.1333 ore + 0.175 wood → 0.1393; Smithy: 0.1333 ore + 0.1333 coal → 0.1477 |
-| iron tools | T2 | 1.688 | T2 item (pinned) | 0.201 | 2.0 | T3 dread (durable) | 1.27 | Smithy: 0.2222 iron + 0.1759 planks → 0.1212 |
-| cages | T3 | 1.719 | T3 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Smithy: 0.2364 steel + 0.1727 rope → 0.119 |
-| armaments | T3 | 2 | T3 unit | 0.201 | 2.0 | - | - | Smithy: 0.1875 iron + 0.1484 planks + 0.1563 leather → 0.1023 |
-| steel | T3 | 1.625 | T3 unit | 0.201 | 2.0 | - | - | Smithy: 0.2308 iron + 0.1231 coal → 0.1301 |
-| steel tools | T4 | 1.719 | T4 item (pinned) | 0.201 | 2.0 | T4 dread (durable) | 1.27 | Smithy: 0.2364 steel + 0.1727 planks → 0.119 |
-| armour | T4 | 2.141 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Smithy: 0.1898 steel + 0.146 linen + 0.1971 buckles → 0.0941 |
-| machinery | T4 | 2.031 | T4 item (pinned) | 0.201 | 2.0 | T4 (build material) | 1 | Smithy: 0.2 steel + 0.1462 rope + 0.1308 oil → 0.1054 |
-| oil | T1 | 1.250 | T1 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.299 fish → 0.1412; Alchemy Lab: 0.184 flax → 0.1644 |
-| lye | T2 | 1.500 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Alchemy Lab: 0.2012 wood + 0.2012 water → 0.1204 |
-| soap | T3 | 1.938 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Alchemy Lab: 0.1577 oil + 0.1892 lye + 0.1187 flowers → 0.1076 |
-| fragrance | T4 | 2.133 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Alchemy Lab: 0.1078 flowers + 0.2233 moonshine + 0.2401 glassware → 0.0864 |
-| bombs | T3 | 1.813 | T3 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.1983 pottery + 0.1269 coal + 0.1586 fertilizer → 0.104 |
-| dye | T3 | 1.625 | T3 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.1415 flowers + 0.2256 lye → 0.1275; Alchemy Lab: 0.23 mushrooms + 0.2256 lye → 0.1097 |
-| lotions | T4 | 2.328 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Apothecary: 0.1342 milk + 0.1342 honey + 0.1141 oil + 0.1678 salve → 0.0906 |
+| hats | T1 | 1.313 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Tailor: 0.1 grain → 0.1813; Tailor: 0.1429 wool → 0.1727 |
+| buckles | T3 | 1.688 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Tailor: 0.1852 leather + 0.3556 iron → 0.0925 |
+| cloak | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Tailor: 0.1154 wool + 0.1 oil → 0.158; Tailor: 0.2644 velvet → 0.1482 |
+| gloves | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Tailor: 0.1923 leather + 0.1154 wool → 0.1395 |
+| velvet | T3 | 1.719 | T3 item (pinned) | 0.201 | 2.0 | T3 (build material) | 1 | Tailor: 0.1818 linen + 0.1 dye → 0.1447 |
+| fine clothes | T4 | 1.996 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Tailor: 0.1303 silk + 0.1566 linen + 0.1628 hides → 0.1109 |
+| fine boots | T4 | 2.141 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Tailor: 0.146 leather + 0.1971 buckles + 0.1 dye → 0.1122 |
+| iron | T1 | 1.500 | T1 unit | 0.201 | 2.0 | - | - | Smithy: 0.1417 ore + 0.1488 wood → 0.1429; Smithy: 0.1417 ore + 0.1417 coal → 0.1444 |
+| iron tools | T2 | 1.688 | T2 item (pinned) | 0.201 | 2.0 | T3 dread (durable) | 1.27 | Smithy: 0.3022 iron + 0.1495 planks → 0.1104 |
+| cages | T3 | 1.719 | T3 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Smithy: 0.3215 steel + 0.1468 rope → 0.1071 |
+| armaments | T3 | 2 | T3 unit | 0.201 | 2.0 | - | - | Smithy: 0.255 iron + 0.1262 planks + 0.1328 leather → 0.0979 |
+| steel | T3 | 1.625 | T3 unit | 0.201 | 2.0 | - | - | Smithy: 0.3138 iron + 0.1308 coal → 0.1119 |
+| steel tools | T4 | 1.719 | T4 item (pinned) | 0.201 | 2.0 | T4 dread (durable) | 1.27 | Smithy: 0.3215 steel + 0.1468 planks → 0.1071 |
+| armour | T4 | 2.141 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Smithy: 0.2581 steel + 0.1241 linen + 0.1675 buckles → 0.0907 |
+| machinery | T4 | 2.031 | T4 item (pinned) | 0.201 | 2.0 | T4 (build material) | 1 | Smithy: 0.272 steel + 0.1242 rope + 0.1 oil → 0.1015 |
+| fine armaments | T4 | 2.264 | T4 unit | 0.201 | 2.0 | - | - | Smithy: 0.3004 armaments + 0.2441 steel + 0.1409 hardwood → 0.0634 |
+| oil | T1 | 1.250 | T1 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.403 fish → 0.1203; Alchemy Lab: 0.155 flax → 0.1702 |
+| lye | T2 | 1.500 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Alchemy Lab: 0.2713 wood + 0.2713 water → 0.0921 |
+| soap | T3 | 1.938 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Alchemy Lab: 0.1 oil + 0.12 lye + 0.1 flowers → 0.137 |
+| fragrance | T4 | 2.133 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Alchemy Lab: 0.1 flowers + 0.2407 moonshine + 0.3236 glassware → 0.0676 |
+| bombs | T3 | 1.813 | T3 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.3741 pottery + 0.2138 coal + 0.1283 fertilizer → 0.0572 |
+| dye | T3 | 1.625 | T3 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.1192 flowers + 0.1431 lye → 0.1486; Alchemy Lab: 0.31 mushrooms + 0.1431 lye → 0.1102 |
+| acid | T3 | 1.664 | T3 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Alchemy Lab: 0.1164 flowers + 0.3085 moonshine → 0.1158; Alchemy Lab: 0.3027 mushrooms + 0.3085 moonshine → 0.0783 |
+| growth serum | T4 | 1.813 | T4 unit | 0.201 | 2.0 | - | - | Alchemy Lab: 0.1283 fertilizer + 0.1603 bones + 0.4276 mana → 0.0572 |
+| lotions | T4 | 2.328 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Apothecary: 0.1 milk + 0.2013 honey + 0.1 oil + 0.1678 salve → 0.0868 |
 | bandages | T1 | 1.313 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Apothecary: 0.2381 linen → 0.1535 |
-| salve | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Apothecary: 0.208 herbs + 0.17 oil → 0.1253 |
-| pipeweed | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Apothecary: 0.128 smokeleaf + 0.19 woodenware → 0.1374 |
-| potion | T3 | 1.969 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Apothecary: 0.1651 herbs + 0.127 mana + 0.2262 glassware → 0.097 |
-| sweet resin | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Apothecary: 0.128 smokeleaf + 0.2 honey → 0.1354 |
-| medicines | T4 | 2.211 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Apothecary: 0.1484 bandages + 0.1767 salve + 0.2226 potion → 0.0911 |
-| tea | T4 | 2.188 | T4 unit | 0.201 | 2.0 | - | - | Apothecary: 0.1 flowers + 0.1714 sugar + 0.1429 honey + 0.1429 milk → 0.0892 |
+| salve | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Apothecary: 0.208 herbs + 0.1 oil → 0.1394 |
+| pipeweed | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Apothecary: 0.1 smokeleaf + 0.19 woodenware → 0.143 |
+| potion | T3 | 1.969 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Apothecary: 0.1651 herbs + 0.254 mana + 0.2262 glassware → 0.0714 |
+| sweet resin | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Apothecary: 0.1 smokeleaf + 0.3 honey → 0.1209 |
+| medicines | T4 | 2.133 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Apothecary: 0.1538 bandages + 0.1 bones + 0.2308 potion → 0.1038 |
+| tea | T4 | 2.188 | T4 unit | 0.201 | 2.0 | - | - | Apothecary: 0.1 flowers + 0.1286 sugar + 0.2143 honey + 0.1 milk → 0.0921 |
 | opium | T4 | 2.109 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Apothecary: 0.1852 sweet resin + 0.2111 glassware + 0.1 flowers → 0.1015 |
-| poison | T3 | 1.664 | T3 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Apothecary: 0.1202 flowers + 0.2488 moonshine → 0.1271; Apothecary: 0.1953 mushrooms + 0.2488 moonshine → 0.112 |
-| gruel | T1 | 1.500 | T1 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Kitchen: 0.1133 grain + 0.1488 water → 0.1486; Kitchen: 0.1133 vegetables + 0.1488 water → 0.1486 |
-| soup | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Kitchen: 0.1842 fish + 0.1488 water → 0.1344; Kitchen: 0.1842 mushrooms + 0.1488 water → 0.1344 |
-| sugar | T2 | 1.250 | T2 unit | 0.201 | 2.0 | - | - | Kitchen: 0.136 vegetables → 0.174 |
-| meal | T2 | 1.750 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Kitchen: 0.1 vegetables + 0.1214 eggs + 0.1579 fish → 0.125; Kitchen: 0.1 vegetables + 0.1579 mushrooms + 0.1579 fish → 0.1177; Kitchen: 0.1 vegetables + 0.1214 eggs + 0.1579 mushrooms → 0.125; Kitchen: 0.1214 eggs + 0.1579 fish + 0.1579 mushrooms → 0.1134 |
-| bread | T3 | 1.500 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Kitchen: 0.1133 grain + 0.1417 eggs → 0.1501 |
-| cheese | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Kitchen: 0.17 milk + 0.1088 salt → 0.1453 |
-| jerky | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Kitchen: 0.17 meat + 0.1088 salt → 0.1453 |
-| preserved food | T3 | 1.813 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Kitchen: 0.1524 fish + 0.1 salt + 0.1466 pottery → 0.1211; Kitchen: 0.1 vegetables + 0.1 salt + 0.1466 pottery → 0.1316 |
-| feast | T4 | 2.266 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Kitchen: 0.197 meal + 0.1688 soup + 0.1759 jerky → 0.0923; Kitchen: 0.197 meal + 0.1688 soup + 0.204 preserved food → 0.0867 |
-| roast | T4 | 2.063 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Kitchen: 0.1288 meat + 0.1 salt + 0.1339 herbs + 0.1339 mushrooms → 0.1014 |
-| sweets | T4 | 2.328 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Kitchen: 0.1643 bread + 0.1711 cheese + 0.1369 sugar + 0.1 fruit → 0.0862 |
-| juice | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T2 | 1 | Brewery: 0.16 fruit → 0.1692 |
-| grog | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Brewery: 0.24 sugar + 0.168 water → 0.1193 |
-| mead | T2 | 1.625 | T2 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.1923 honey + 0.1827 woodenware → 0.1259 |
-| beer | T3 | 1.813 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.1103 grain + 0.1793 herbs + 0.1638 woodenware → 0.1101 |
-| wine | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.128 fruit + 0.19 woodenware → 0.1374 |
-| moonshine | T3 | 1.656 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.2358 grog + 0.1208 coal → 0.1296; Brewery: 0.2453 mead + 0.1208 coal → 0.1277 |
-| mulled wine | T4 | 1.953 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Brewery: 0.2 wine + 0.16 honey + 0.1664 herbs → 0.0954 |
-| liqueur | T4 | 2.039 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Brewery: 0.2031 moonshine + 0.1533 juice + 0.1839 sugar → 0.0926 |
-| honey | T1 | 1.250 | T1 unit | 0.201 | 2.0 | - | - | Shrine: 0.16 flowers → 0.1692 |
-| charms | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Shrine: 0.175 wood + 0.2167 herbs → 0.1225 |
-| incense | T3 | 1.641 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Shrine: 0.2381 sweet resin + 0.1981 herbs → 0.1136 |
-| candles | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Shrine: 0.2381 honey → 0.1535 |
-| holy water | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Shrine: 0.1615 water + 0.2308 charms → 0.1224 |
-| spirit essence | T4 | 2.066 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Shrine: 0.1966 holy water + 0.1985 incense + 0.121 mana → 0.0975 |
+| gruel | T1 | 1.500 | T1 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Kitchen: 0.1 grain + 0.175 water → 0.146; Kitchen: 0.1 vegetables + 0.175 water → 0.146 |
+| soup | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Kitchen: 0.2167 fish + 0.175 water → 0.1225; Kitchen: 0.2167 mushrooms + 0.175 water → 0.1225 |
+| sugar | T2 | 1.250 | T2 unit | 0.201 | 2.0 | - | - | Kitchen: 0.1 vegetables → 0.1813 |
+| meal | T2 | 1.750 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Kitchen: 0.1 vegetables + 0.1 eggs + 0.1857 fish → 0.1237; Kitchen: 0.1 vegetables + 0.1857 mushrooms + 0.1857 fish → 0.1065; Kitchen: 0.1 vegetables + 0.1 eggs + 0.1857 mushrooms → 0.1237; Kitchen: 0.1 eggs + 0.1857 fish + 0.1857 mushrooms → 0.1065 |
+| bread | T3 | 1.500 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Kitchen: 0.1 grain + 0.1 eggs → 0.1611 |
+| cheese | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 dread | 1.27 | Kitchen: 0.12 milk + 0.16 salt → 0.145 |
+| jerky | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Kitchen: 0.12 meat + 0.16 salt → 0.145 |
+| preserved food | T3 | 1.813 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Kitchen: 0.1793 fish + 0.1379 salt + 0.2414 pottery → 0.0889; Kitchen: 0.1 vegetables + 0.1379 salt + 0.2414 pottery → 0.1049 |
+| feast | T4 | 2.266 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Kitchen: 0.1738 meal + 0.149 soup + 0.1552 jerky → 0.1052; Kitchen: 0.1738 meal + 0.149 soup + 0.18 preserved food → 0.1002 |
+| roast | T4 | 2.063 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Kitchen: 0.1 meat + 0.1212 salt + 0.1576 herbs + 0.1576 mushrooms → 0.0934 |
+| sweets | T4 | 2.328 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Kitchen: 0.145 bread + 0.151 cheese + 0.1208 sugar + 0.1 fruit → 0.0973 |
+| juice | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T2 | 1 | Brewery: 0.12 fruit → 0.1773 |
+| grog | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Brewery: 0.216 sugar + 0.2016 water → 0.1173 |
+| mead | T2 | 1.625 | T2 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.3462 honey + 0.2192 woodenware → 0.0875 |
+| beer | T3 | 1.813 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.1 grain + 0.2152 herbs + 0.1966 woodenware → 0.0983 |
+| wine | T3 | 1.563 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.1 fruit + 0.228 woodenware → 0.1354 |
+| moonshine | T3 | 1.656 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Brewery: 0.2264 grog + 0.1811 coal → 0.1194; Brewery: 0.2355 mead + 0.1811 coal → 0.1175 |
+| mulled wine | T4 | 1.953 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Brewery: 0.192 wine + 0.288 honey + 0.1997 herbs → 0.0645 |
+| liqueur | T4 | 2.039 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Brewery: 0.1949 moonshine + 0.1471 juice + 0.1655 sugar → 0.0992 |
+| honey | T1 | 1.250 | T1 unit | 0.201 | 2.0 | - | - | Shrine: 0.1 flowers → 0.1813 |
+| charms | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Shrine: 0.14 wood + 0.1733 herbs → 0.1383 |
+| incense | T3 | 1.641 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Shrine: 0.1905 sweet resin + 0.1585 herbs → 0.1311 |
+| candles | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Shrine: 0.2857 honey → 0.1439 |
+| holy water | T3 | 1.625 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Shrine: 0.1292 water + 0.2769 charms → 0.1196 |
+| spirit essence | T4 | 2.066 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Shrine: 0.2359 holy water + 0.2382 incense + 0.1936 mana → 0.0669 |
 | mana | T1 | 1 | T1 unit | 0.201 | 2.0 | - | - | Mage Tower: gathered → 0.2014 |
-| runestones | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Mage Tower: 0.1333 stone + 0.1667 mana → 0.141 |
-| magic scrolls | T3 | 1.953 | T3 unit | 0.201 | 2.0 | - | - | Mage Tower: 0.2 parchment + 0.25 ink + 0.128 mana → 0.085 |
-| lightning essence | T4 | 2.227 | T4 unit | 0.201 | 2.0 | - | - | Mage Tower: 0.2281 machinery + 0.2 glassware + 0.1123 mana → 0.0926 |
-| frost essence | T4 | 2.051 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Mage Tower: 0.1661 gems + 0.1829 runestones + 0.1219 mana → 0.1066 |
-| fire essence | T4 | 2.117 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Mage Tower: 0.1819 bombs + 0.1956 moonshine + 0.1181 mana → 0.1016 |
-| dark essence | T4 | 2.193 | T4 item (pinned) | 0.201 | 2.0 | T4 dread | 1.27 | Mage Tower: 0.1897 poison + 0.2404 opium + 0.114 mana → 0.0918 |
-| parchment | T1 | 1.250 | T1 unit | 0.201 | 2.0 | - | - | Scriptorium: 0.234 hides → 0.1543; Scriptorium: 0.144 flax → 0.1724 |
-| ink | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Scriptorium: 0.1152 coal + 0.153 oil → 0.1474 |
-| books | T3 | 2.016 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Scriptorium: 0.1744 parchment + 0.218 ink + 0.1395 leather → 0.0943 |
-| tomes | T4 | 2.398 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Scriptorium: 0.2364 books + 0.1832 magic scrolls + 0.1524 holy water → 0.0862 |
-| jewelry | T4 | 1.801 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Atelier: 0.1892 gems + 0.2082 runestones → 0.1214 |
-| games | T1 | 1.563 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Atelier: 0.25 parchment + 0.168 wood → 0.1172 |
-| rugs | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 dread (build material) | 1.27 | Atelier: 0.2381 wool → 0.1535 |
-| figurines | T3 | 1.656 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Atelier: 0.1208 stone + 0.2085 dye → 0.1351 |
-| art | T2 | 1.703 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Atelier: 0.2294 parchment + 0.2867 ink → 0.0975 |
-| fine art | T4 | 2.148 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Atelier: 0.2 velvet + 0.1607 dye + 0.1236 oil → 0.1039 |
-| pottery | T2 | 1.250 | T2 item (pinned) | 0.201 | 2.0 | T3 dread (durable) | 1.27 | Atelier: 0.21 clay → 0.1591 |
+| runestones | T2 | 1.500 | T2 unit | 0.201 | 2.0 | - | - | Mage Tower: 0.15 stone + 0.3 mana → 0.1108 |
+| magic scrolls | T3 | 1.953 | T3 unit | 0.201 | 2.0 | - | - | Mage Tower: 0.2304 parchment + 0.288 ink + 0.2304 mana → 0.0506 |
+| lightning essence | T4 | 2.227 | T4 unit | 0.201 | 2.0 | - | - | Mage Tower: 0.3284 machinery + 0.18 glassware + 0.2021 mana → 0.0583 |
+| frost essence | T4 | 2.051 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Mage Tower: 0.1869 gems + 0.3291 runestones + 0.2194 mana → 0.0533 |
+| fire essence | T4 | 2.117 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Mage Tower: 0.1 bombs + 0.1408 moonshine + 0.2125 mana → 0.1101 |
+| dark essence | T4 | 2.141 | T4 item (pinned) | 0.201 | 2.0 | T4 dread | 1.27 | Mage Tower: 0.1 mandrake + 0.2217 opium + 0.2102 mana → 0.0943 |
+| parchment | T1 | 1.250 | T1 item (pinned) | 0.201 | 2.0 | T2 | 1 | Scriptorium: 0.156 hides → 0.17; Scriptorium: 0.1 flax → 0.1813 |
+| ink | T2 | 1.563 | T2 item (pinned) | 0.201 | 2.0 | T2 dread | 1.27 | Scriptorium: 0.1 coal + 0.1 oil → 0.1611 |
+| books | T3 | 2.016 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Scriptorium: 0.1488 parchment + 0.186 ink + 0.1 leather → 0.1139 |
+| tomes | T4 | 2.398 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Scriptorium: 0.2017 books + 0.2443 magic scrolls + 0.1524 holy water → 0.0809 |
+| jewelry | T4 | 1.801 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Atelier: 0.1892 gems + 0.3332 runestones → 0.0962 |
+| games | T1 | 1.563 | T1 item (pinned) | 0.201 | 2.0 | T1 | 1 | Atelier: 0.256 parchment + 0.1344 wood → 0.1228 |
+| rugs | T2 | 1.313 | T2 item (pinned) | 0.201 | 2.0 | T2 dread (build material) | 1.27 | Atelier: 0.1143 wool → 0.1784 |
+| figurines | T3 | 1.719 | T3 item (pinned) | 0.201 | 2.0 | T3 | 1 | Atelier: 0.1164 stone + 0.1 dye → 0.1578; Atelier: 0.1 bones + 0.1 dye → 0.1611 |
+| art | T2 | 1.703 | T2 item (pinned) | 0.201 | 2.0 | T2 | 1 | Atelier: 0.2349 parchment + 0.2936 ink → 0.095 |
+| fine art | T4 | 2.152 | T4 item (pinned) | 0.201 | 2.0 | T4 | 1 | Atelier: 0.1 silk + 0.1 dye + 0.1 oil → 0.141 |
+| pottery | T2 | 1.250 | T2 item (pinned) | 0.201 | 2.0 | T3 dread (durable) | 1.27 | Atelier: 0.168 clay → 0.1676 |
 <!-- balance:goods:end -->
 
 ### Toggle draws
@@ -1865,14 +1871,14 @@ R18, R19.
 | Library | Reading Room | T3 | books (T3) | 7.5 | - | 13.03 | 22.34 |
 | Library | Arcane Archive | T4 | tomes (T4) | 10 | - | - | 22.34 |
 | Colosseum | Arena Sand | T2 | sand (T1) | 5 | 6.21 | 13.03 | 22.34 |
-| Colosseum | Armed Bouts | T3 | armaments (T3) | 7.5 | - | 13.03 | 22.34 |
-| Colosseum | Beast Fights | T4 | beasts (T4) | 10 | - | - | 22.34 |
+| Colosseum | Beer Stands | T3 | beer (T3) | 7.5 | - | 13.03 | 22.34 |
+| Colosseum | Arena Surgeons | T4 | medicines (T4) | 10 | - | - | 22.34 |
 | Salon | Gaming Tables | T2 | games (T1) | 5 | 6.21 | 13.03 | 22.34 |
 | Salon | Wine Tastings | T3 | wine (T3) | 7.5 | - | 13.03 | 22.34 |
 | Salon | Perfumed Rooms | T4 | fragrance (T4) | 10 | - | - | 22.34 |
-| Tournament Grounds | Wagering Booths | T2 | games (T1) | 5 | 6.21 | 13.03 | 22.34 |
+| Tournament Grounds | Mead Tents | T2 | mead (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Tournament Grounds | Steel-Tipped Arrows | T3 | steel (T3) | 7.5 | - | 13.03 | 22.34 |
-| Tournament Grounds | Champions' Mail | T4 | armour (T4) | 10 | - | - | 22.34 |
+| Tournament Grounds | Champions' Arms | T4 | fine armaments (T4) | 10 | - | - | 22.34 |
 | Museum | Sketches | T2 | art (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Museum | Runestone Hall | T3 | runestones (T2) | 7.5 | - | 13.03 | 22.34 |
 | Museum | Portrait Gallery | T4 | fine art (T4) | 10 | - | - | 22.34 |
@@ -1892,8 +1898,8 @@ R18, R19.
 | Port | Salted Cargo | T3 | preserved food (T3) | 7.5 | - | 13.03 | 22.34 |
 | Port | Tea Clippers | T4 | tea (T4) | 10 | - | - | 22.34 |
 | Farm | Fertilizing | T2 | fertilizer (T2) | 5 | 6.21 | 13.03 | 22.34 |
-| Farm | Pesticides | T3 | poison (T3) | 7.5 | - | 13.03 | 22.34 |
-| Farm | Steel Ploughs | T4 | steel tools (T4) | 10 | - | - | 22.34 |
+| Farm | Weed Killer | T3 | acid (T3) | 7.5 | - | 13.03 | 22.34 |
+| Farm | Growth Serum | T4 | growth serum (T4) | 10 | - | - | 22.34 |
 | Pasture | Mash | T2 | gruel (T1) | 5 | 6.21 | 13.03 | 22.34 |
 | Pasture | Salt Lick | T3 | salt (T1) | 7.5 | - | 13.03 | 22.34 |
 | Pasture | Blessed Herd | T4 | spirit essence (T4) | 10 | - | - | 22.34 |
@@ -1901,38 +1907,38 @@ R18, R19.
 | Hunter's Lodge | Cage Traps | T3 | cages (T3) | 7.5 | - | 13.03 | 22.34 |
 | Hunter's Lodge | Steel Traps | T4 | steel tools (T4) | 10 | - | - | 22.34 |
 | Work Yard | Work Boots | T2 | boots (T2) | 5 | 6.21 | 13.03 | 22.34 |
-| Work Yard | Work Gloves | T3 | gloves (T3) | 7.5 | - | 13.03 | 22.34 |
+| Work Yard | Work Cloaks | T3 | cloak (T3) | 7.5 | - | 13.03 | 22.34 |
 | Work Yard | Hobnailed Boots | T4 | fine boots (T4) | 10 | - | - | 22.34 |
-| Mine | Candles | T2 | candles (T2) | 5 | 6.21 | 13.03 | 22.34 |
+| Mine | Grog Rations | T2 | grog (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Mine | Blasting | T3 | bombs (T3) | 7.5 | - | 13.03 | 22.34 |
 | Mine | Hoists | T4 | machinery (T4) | 10 | - | - | 22.34 |
 | Workshop | Blueprints | T2 | parchment (T1) | 5 | 6.21 | 13.03 | 22.34 |
 | Workshop | Iron Tools | T3 | iron tools (T2) | 7.5 | - | 13.03 | 22.34 |
 | Workshop | Lightning Lathes | T4 | lightning essence (T4) | 10 | - | - | 22.34 |
 | Tailor | Fulling | T2 | lye (T2) | 5 | 6.21 | 13.03 | 22.34 |
-| Tailor | Dye Vats | T3 | dye (T3) | 7.5 | - | 13.03 | 22.34 |
-| Tailor | Mechanical Looms | T4 | machinery (T4) | 10 | - | - | 22.34 |
+| Tailor | Scouring | T3 | soap (T3) | 7.5 | - | 13.03 | 22.34 |
+| Tailor | Silk Weaving | T4 | silk (T4) | 10 | - | - | 22.34 |
 | Smithy | Coal Hearth | T2 | coal (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Smithy | Smith's Gloves | T3 | gloves (T3) | 7.5 | - | 13.03 | 22.34 |
 | Smithy | Fire Forge | T4 | fire essence (T4) | 10 | - | - | 22.34 |
-| Alchemy Lab | Crucibles | T2 | pottery (T2) | 5 | 6.21 | 13.03 | 22.34 |
+| Alchemy Lab | Wax Seals | T2 | honey (T1) | 5 | 6.21 | 13.03 | 22.34 |
 | Alchemy Lab | Glassware | T3 | glassware (T3) | 7.5 | - | 13.03 | 22.34 |
 | Alchemy Lab | Catalysts | T4 | dark essence (T4) | 10 | - | - | 22.34 |
 | Apothecary | Wooden Mortars | T2 | woodenware (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Apothecary | Tinctures | T3 | moonshine (T3) | 7.5 | - | 13.03 | 22.34 |
-| Apothecary | Blessed Remedies | T4 | spirit essence (T4) | 10 | - | - | 22.34 |
+| Apothecary | Mandrake Root | T4 | mandrake (T4) | 10 | - | - | 22.34 |
 | Kitchen | Firewood | T2 | wood (T1) | 5 | 6.21 | 13.03 | 22.34 |
 | Kitchen | Crockery | T3 | pottery (T2) | 7.5 | - | 13.03 | 22.34 |
 | Kitchen | Ice Cellar | T4 | frost essence (T4) | 10 | - | - | 22.34 |
 | Brewery | Priming Sugar | T2 | sugar (T2) | 5 | 6.21 | 13.03 | 22.34 |
-| Brewery | Bottling | T3 | glassware (T3) | 7.5 | - | 13.03 | 22.34 |
-| Brewery | Lagering | T4 | frost essence (T4) | 10 | - | - | 22.34 |
-| Shrine | Prayer Scrolls | T2 | parchment (T1) | 5 | 6.21 | 13.03 | 22.34 |
+| Brewery | Bread Starter | T3 | bread (T3) | 7.5 | - | 13.03 | 22.34 |
+| Brewery | Aged Casks | T4 | hardwood (T4) | 10 | - | - | 22.34 |
+| Shrine | Vestments | T2 | basic clothes (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Shrine | Incense | T3 | sweet resin (T3) | 7.5 | - | 13.03 | 22.34 |
 | Shrine | Holy Unguents | T4 | lotions (T4) | 10 | - | - | 22.34 |
 | Mage Tower | Scribed Sigils | T2 | ink (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Mage Tower | Brewed Reagents | T3 | potion (T3) | 7.5 | - | 13.03 | 22.34 |
-| Mage Tower | Gem Foci | T4 | gems (T4) | 10 | - | - | 22.34 |
+| Mage Tower | Spellbooks | T4 | tomes (T4) | 10 | - | - | 22.34 |
 | Scriptorium | Candlelight | T2 | candles (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Scriptorium | Book Clasps | T3 | buckles (T3) | 7.5 | - | 13.03 | 22.34 |
 | Scriptorium | Jeweled Covers | T4 | jewelry (T4) | 10 | - | - | 22.34 |
@@ -1940,7 +1946,7 @@ R18, R19.
 | Atelier | Pigments | T3 | dye (T3) | 7.5 | - | 13.03 | 22.34 |
 | Atelier | Lapis Blue | T4 | gems (T4) | 10 | - | - | 22.34 |
 | Torture Chamber | Whips | T2 | leather (T1) | 5 | 6.21 | 13.03 | 22.34 |
-| Torture Chamber | Truth Serum | T3 | poison (T3) | 7.5 | - | 13.03 | 22.34 |
+| Torture Chamber | Acid Drip | T3 | acid (T3) | 7.5 | - | 13.03 | 22.34 |
 | Torture Chamber | Shock | T4 | lightning essence (T4) | 10 | - | - | 22.34 |
 | Training Ground | Sparring | T2 | practice weapons (T2) | 5 | 6.21 | 13.03 | 22.34 |
 | Training Ground | Manuals | T3 | books (T3) | 7.5 | - | 13.03 | 22.34 |
@@ -2137,8 +2143,8 @@ Wages, tiles, training, an injury's treatment and the minor numbers.
 | `ROOM_RELIC_SHARE` | 0.05 |
 | `PRODUCTION_BONUS` | 0 |
 | `RECIPE_YIELD` | 4 |
-| `INPUT_SHARE_OF` | {Farm:0.8, Mine:1, Hunter's Lodge:1.3, Kitchen:1.2, Alchemy Lab:0.85, Work Yard:1.05, Workshop:0.95, Scriptorium:1.25} |
-| `INPUT_SHARE_AT` | {Kitchen:0.85, Alchemy Lab:1.15, Workshop:1.05, Mine:1.15, Scriptorium:0.9} |
+| `INPUT_SHARE_OF` | {Farm:0.5, Pasture:0.6, Mine:1, Hunter's Lodge:1.3, Kitchen:0.9, Alchemy Lab:0.4, Work Yard:1.05, Workshop:0.95, Scriptorium:1.6, Smithy:1.6, Mage Tower:2, Atelier:1.4, Shrine:1.5, Brewery:0.8} |
+| `INPUT_SHARE_AT` | {Alchemy Lab:1.55, Workshop:1.05, Mine:1.15, Scriptorium:0.6, Pasture:1.7, Mage Tower:0.9, Atelier:0.8, Brewery:1.2, Shrine:0.8, Smithy:0.85} |
 | `INPUT_MIN` | 0.1 |
 | `RAW_VALUE` | {gems:4} |
 | `DRAW_MIN` | 0.1 |
