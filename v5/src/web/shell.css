@@ -165,7 +165,7 @@ button.tb-block:hover { background: var(--dark-2); }
 .rp-goods .rp-group button.rp-ghead { background: color-mix(in srgb, var(--gc, transparent) 24%, var(--panel)); min-height: 28px; padding-left: 3px; }
 .rp-goods .rp-group button.rp-ghead:hover { background: color-mix(in srgb, var(--gc, transparent) 38%, var(--panel)); }
 .rp-ghead .rp-ic { font-size: 20px; }
-.rp-ghead .rp-n { font-size: var(--t-md); }
+.rp-ghead .rp-n { font-size: var(--t-md); letter-spacing: -.7px; } /* point 1609: four digits fit the column */
 .rp-group.open > .rp-list { border-left: 0; margin-left: 0; }
 .rp-goods .rp-group .rp-line { grid-template-columns: minmax(0, 1fr); } /* the band fills to its right edge: no empty end cell beside the arrow */
 .rp-goods .rp-group .rp-end { display: none; }
