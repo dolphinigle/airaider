@@ -17341,6 +17341,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/holy-4"
   },
+  "southerner-man/holy-5": {
+    "base": "img/units/shared/southerner-man/holy-5",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 181.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/holy-5"
+  },
   "southerner-man/holy-6": {
     "base": "img/units/shared/southerner-man/holy-6",
     "canvas": "v3",
@@ -18127,6 +18135,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/two-handed-graceful-5"
   },
+  "southerner-man/two-handed-graceful-6": {
+    "base": "img/units/shared/southerner-man/two-handed-graceful-6",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 169.2047377326565,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/two-handed-graceful-6"
+  },
   "southerner-man/two-handed-heavy-2": {
     "base": "img/units/shared/southerner-man/two-handed-heavy-2",
     "canvas": "v3",
@@ -18142,6 +18158,14 @@
     "drawnCm": 161.40313122074568,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/two-handed-heavy-3"
+  },
+  "southerner-man/two-handed-heavy-4": {
+    "base": "img/units/shared/southerner-man/two-handed-heavy-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 181.36751103319025,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/two-handed-heavy-4"
   },
   "southerner-man/two-handed-heavy-5": {
     "base": "img/units/shared/southerner-man/two-handed-heavy-5",
@@ -18183,6 +18207,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/unarmed-6"
   },
+  "southerner-man/unorthodox-magic-4": {
+    "base": "img/units/shared/southerner-man/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unorthodox-magic-4"
+  },
   "southerner-man/unorthodox-magic-5": {
     "base": "img/units/shared/southerner-man/unorthodox-magic-5",
     "canvas": "v3",
@@ -18214,6 +18246,14 @@
     "drawnCm": 167.01579573118948,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/unorthodox-melee-3"
+  },
+  "southerner-man/unorthodox-melee-4": {
+    "base": "img/units/shared/southerner-man/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 173.04901194596403,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unorthodox-melee-4"
   },
   "southerner-man/unorthodox-melee-5": {
     "base": "img/units/shared/southerner-man/unorthodox-melee-5",
@@ -18287,6 +18327,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/weapon-and-shield-4"
   },
+  "southerner-man/weapon-and-shield-5": {
+    "base": "img/units/shared/southerner-man/weapon-and-shield-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 160.65767556821237,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/weapon-and-shield-5"
+  },
   "southerner-man/weapon-and-shield-6": {
     "base": "img/units/shared/southerner-man/weapon-and-shield-6",
     "canvas": "v3",
@@ -18350,6 +18398,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/beast-form-3"
   },
+  "southerner-woman/beast-form-4": {
+    "base": "img/units/shared/southerner-woman/beast-form-4",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 161.39948976935491,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/beast-form-4"
+  },
   "southerner-woman/blood-magic-6": {
     "base": "img/units/shared/southerner-woman/blood-magic-6",
     "canvas": "v3",
@@ -18357,6 +18413,14 @@
     "drawnCm": 164.16766991353836,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/blood-magic-6"
+  },
+  "southerner-woman/bow-4": {
+    "base": "img/units/shared/southerner-woman/bow-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 142.2144076123494,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/bow-4"
   },
   "southerner-woman/bow-5": {
     "base": "img/units/shared/southerner-woman/bow-5",
@@ -18525,6 +18589,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/elemental-magic-5"
   },
+  "southerner-woman/elemental-magic-6": {
+    "base": "img/units/shared/southerner-woman/elemental-magic-6",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 165.9994662396584,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/elemental-magic-6"
+  },
   "southerner-woman/fae-5": {
     "base": "img/units/shared/southerner-woman/fae-5",
     "canvas": "v3",
@@ -18620,6 +18692,22 @@
     "drawnCm": 165.67983051768158,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/frost-magic-3"
+  },
+  "southerner-woman/frost-magic-4": {
+    "base": "img/units/shared/southerner-woman/frost-magic-4",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 160.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/frost-magic-4"
+  },
+  "southerner-woman/frost-magic-5": {
+    "base": "img/units/shared/southerner-woman/frost-magic-5",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 164.79276895943562,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/frost-magic-5"
   },
   "southerner-woman/frost-magic-6": {
     "base": "img/units/shared/southerner-woman/frost-magic-6",
@@ -19466,6 +19554,14 @@
     "drawnCm": 165.23289970625262,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/two-handed-graceful-3"
+  },
+  "southerner-woman/two-handed-graceful-5": {
+    "base": "img/units/shared/southerner-woman/two-handed-graceful-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 145.43339150668996,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/two-handed-graceful-5"
   },
   "southerner-woman/two-handed-heavy-3": {
     "base": "img/units/shared/southerner-woman/two-handed-heavy-3",
