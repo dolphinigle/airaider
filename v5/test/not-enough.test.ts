@@ -71,3 +71,14 @@ describe('D-1103 point 1049: the Market\'s "+1 wk" reads what the week would tak
     for (const x of er.goods) expect(nr[x.good]).toBeCloseTo(Math.max(0, -x.net));
   });
 });
+
+it('D-1103 point 1626: a short good\'s need never counts the decay of the units lent to find it (the designer: "249 gold for water just now where i actually only need ilike 20")', async () => {
+  const { weekNeed } = await import('../src/engine/week/index');
+  const s = newGame({ seed: 3 });
+  s.stock.water = 1;
+  const e = previewWeek(s);
+  expect(e.notEnough).toContain('water');
+  const need = weekNeed(s, e).water!;
+  expect(need).toBeGreaterThan(1);
+  expect(need).toBeLessThan(30); // the opening's three mercs; it read 60 with the lent units' decay
+});

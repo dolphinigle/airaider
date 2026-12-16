@@ -649,7 +649,8 @@ export function weekNeed(s: GameState, expected: WeekPreview = previewWeek(s), a
     // short): a good drawn before the week makes it (the Work Yard, a gatherer, draws boots before the Tailor makes them) is short at the
     // draw though the week's net is up; walking the week's lines in order from the stock held, its lowest point is what the draws lack
     let run = s.stock[g] ?? 0, low = run;
-    for (const l of proj.base.flowLines ?? []) if (l.good === g) { run += l.amount; low = Math.min(low, run); }
+    // point 1626: never the Decay line, a share of the 10,000 lent above (a fresh game read 50 units of need from it, more as decay grows)
+    for (const l of proj.base.flowLines ?? []) if (l.good === g && l.who !== 'Decay') { run += l.amount; low = Math.min(low, run); }
     const x = by.get(g);
     out[g] = Math.max(out[g] ?? 0, (flows[g]?.used ?? 0) - (x?.made ?? 0) + (x?.decayed ?? 0), atDraw ? (s.stock[g] ?? 0) + Math.max(0, -low) : 0);
   }
