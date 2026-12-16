@@ -20257,6 +20257,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/westerner-man/firearm-4"
   },
+  "westerner-man/firearm-5": {
+    "base": "img/units/shared/westerner-man/firearm-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/firearm-5"
+  },
   "westerner-man/firearm-6": {
     "base": "img/units/shared/westerner-man/firearm-6",
     "canvas": "v3",
@@ -21036,6 +21044,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/westerner-man/throwing-4"
   },
+  "westerner-man/throwing-5": {
+    "base": "img/units/shared/westerner-man/throwing-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 165.37711889433584,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/throwing-5"
+  },
   "westerner-man/throwing-6": {
     "base": "img/units/shared/westerner-man/throwing-6",
     "canvas": "v3",
@@ -21067,6 +21083,14 @@
     "drawnCm": 157.80384684094562,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/two-handed-heavy-5"
+  },
+  "westerner-man/two-handed-heavy-6": {
+    "base": "img/units/shared/westerner-man/two-handed-heavy-6",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 173.21705889380004,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/two-handed-heavy-6"
   },
   "westerner-man/unarmed-2": {
     "base": "img/units/shared/westerner-man/unarmed-2",
@@ -21156,6 +21180,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/unorthodox-melee-5"
   },
+  "westerner-man/unorthodox-ranged-2": {
+    "base": "img/units/shared/westerner-man/unorthodox-ranged-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/unorthodox-ranged-2"
+  },
   "westerner-man/unorthodox-ranged-3": {
     "base": "img/units/shared/westerner-man/unorthodox-ranged-3",
     "canvas": "v3",
@@ -21179,6 +21211,14 @@
     "drawnCm": 179.9548587811871,
     "portraitReview": "pending",
     "source": "E-0450:westerner-man/unorthodox-ranged-5"
+  },
+  "westerner-man/unorthodox-ranged-6": {
+    "base": "img/units/shared/westerner-man/unorthodox-ranged-6",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 168.8048615800135,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-man/unorthodox-ranged-6"
   },
   "westerner-man/unorthodox-spirit-2": {
     "base": "img/units/shared/westerner-man/unorthodox-spirit-2",
@@ -21271,6 +21311,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/animal-companion-2"
   },
+  "westerner-woman/animal-companion-3": {
+    "base": "img/units/shared/westerner-woman/animal-companion-3",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 141.62898176216268,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/animal-companion-3"
+  },
   "westerner-woman/animal-companion-4": {
     "base": "img/units/shared/westerner-woman/animal-companion-4",
     "canvas": "v3",
@@ -21355,6 +21403,14 @@
     "drawnCm": 154.14532346803264,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/beast-form-2"
+  },
+  "westerner-woman/beast-form-4": {
+    "base": "img/units/shared/westerner-woman/beast-form-4",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 168.01458024831985,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/beast-form-4"
   },
   "westerner-woman/beast-form-5": {
     "base": "img/units/shared/westerner-woman/beast-form-5",
@@ -21453,6 +21509,22 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/crossbow-3"
   },
+  "westerner-woman/crossbow-4": {
+    "base": "img/units/shared/westerner-woman/crossbow-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 168.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/crossbow-4"
+  },
+  "westerner-woman/crossbow-5": {
+    "base": "img/units/shared/westerner-woman/crossbow-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 166.9466610667787,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/crossbow-5"
+  },
   "westerner-woman/crossbow-6": {
     "base": "img/units/shared/westerner-woman/crossbow-6",
     "canvas": "v3",
@@ -21490,6 +21562,14 @@
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/draconic-3"
   },
+  "westerner-woman/draconic-4": {
+    "base": "img/units/shared/westerner-woman/draconic-4",
+    "canvas": "v3",
+    "cm": 161,
+    "drawnCm": 150.0428693912546,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/draconic-4"
+  },
   "westerner-woman/draconic-5": {
     "base": "img/units/shared/westerner-woman/draconic-5",
     "canvas": "v3",
@@ -21505,6 +21585,14 @@
     "drawnCm": 153.89272919925324,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/draconic-6"
+  },
+  "westerner-woman/dual-wield-4": {
+    "base": "img/units/shared/westerner-woman/dual-wield-4",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 166.01854621597369,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/dual-wield-4"
   },
   "westerner-woman/dual-wield-5": {
     "base": "img/units/shared/westerner-woman/dual-wield-5",
@@ -21649,6 +21737,14 @@
     "drawnCm": 158.1137309292649,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/frost-magic-4"
+  },
+  "westerner-woman/frost-magic-5": {
+    "base": "img/units/shared/westerner-woman/frost-magic-5",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 140.9061348363321,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/frost-magic-5"
   },
   "westerner-woman/holy-2": {
     "base": "img/units/shared/westerner-woman/holy-2",
