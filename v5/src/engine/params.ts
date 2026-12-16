@@ -588,10 +588,12 @@ export const P = {
       ] as [number, string][],
       prizeStar: 3, prizeStarStep: 0.5, prizeStarMax: 4, // D-0426 ("HIGH STAR TICKETS are rare and exciting"): a prize's star (a unit ticket's promised Guaranteed skill lean, D-0472 item 8; a relic's or a relic ticket's); +½★ each full round of the prizes, up to 4★
     },
-    // D-0629 (the designer: "for prestige one do comment on WHAT prestige tier it is up. if its unnamed you should name them"): the
-    // company's standing by rungs paid, lowest to highest: [rungs paid at least, name]. Bands from the ladder's pace (E-0260's
-    // note: about 25 rungs by week 60 and 37 to 39 by week 120), so the last is reached near the end of a long game. Tuned in play.
-    standings: [[0, 'Nobodies'], [3, 'Hired Swords'], [8, 'A Name in the Village'], [17, 'Known in the Valley'], [26, 'Talk of the Town'], [38, 'A Trusted Company'], [50, 'A Respected Company'], [59, 'A Famed Company'], [71, 'Sung of in Taverns'], [77, 'Renowned Across the Realm'], [83, 'Feared and Honoured'], [89, 'Legends'], [95, 'Living Legends'], [98, 'Legends of the Age']] as [number, string][], // balance-numbers.md "prestige": D-1103 points 1358, 1364: the start, a change on the first recruit's rung, and one on the first main rung paid at or after Lv 4 / 6 / 8 / 10 / 12 / 14 / 16 / 17 / 18 / 19 / 20 / 21
+    // D-1103 point 1603 (the designer: "make hte game have 25-30 prestige tiers then, each tier correspond to new enemy level", "prestige
+    // should be the difficulty cotrol"): the Prestige tiers, [rungs paid at least, name]: tier N makes the quests Lv N (quest/board.ts
+    // worldLevel), each starting on the first rung whose landing level on the paper rounds to N (tier 3 on the first recruit's rung, so it
+    // does not share tier 2's). The names are the scenario's ("prestige tier names are scenario dependant"). Was 14 standings (D-0629)
+    standings: [[0, 'Strays'], [1, 'Vagabonds'], [3, 'Hirelings'], [5, 'Sellswords'], [9, 'Sworn Blades'], [14, 'Free Company'], [18, 'Proven Company'], [24, 'Veteran Company'], [29, 'Iron Company'], [35, 'Silver Company'], [40, 'Golden Company'], [46, 'Wardens'], [51, 'Vanguard'], [56, 'Champions'], [62, 'Conquerors'], [67, 'Warlords'], [73, 'Kingmakers'], [79, 'Titans'], [85, 'Paragons'], [91, 'Immortals'], [97, 'Legends Tier 1']] as [number, string][], // balance-numbers.md "prestige": D-1103 point 1603: tier N's first rung
+    lockedTiers: ['Legends Tier 2', 'Legends Tier 3', 'Legends Tier 4', 'Legends Tier 5', 'Legends Tier 6', 'Legends Tier 7', 'Legends Tier 8', 'Legends Tier 9', 'Legends Tier 10'], // the late game's, shown locked: "tiers 21-30 are for the (not yet designed) late game"
     // D-1103 point 1189 (the designer: "i think you can increase their shares from 20% to 30%. pls add half of this into the core balancing
     // table and make note of it"): a Prestige building's unique bonus is Effectiveness, bonusEff x its share (0 to 1, against the most at
     // the end of the game: base/bonus.ts); the Guild Hall's and the Colosseum's shares split the roster, so each scales to bonusPairEff
@@ -887,14 +889,7 @@ export const P = {
     // and hard = 2 fights, nightmare = 3 fights."): easy 1 fight (the boss) + 1 check before it, medium 2 + 2, hard 2 + 1, nightmare 3 + 1;
     // each quest's enemyBudget (the whole quest's foe, D-0604) unchanged, split over its fights
     // E-0387 (R88, R101): the line's length moved: the fights a quest are P.foes.fights, its checks P.quest.checkCount (was length: { fights, checks })
-    // D-0507 item 1, D-0520, D-0521: the world level (the board's level) = round(worldByRung[rungs paid - 1], worldBase before any; D-1103 point 1380), clamped
-    // to [the board squad's fighting level − worldClampDown, + worldClampUp] and to 1..25 (E-0175: rungs grow about linearly while the
-    // squad's level flattens after week 60; a level over the squad costs 50-90 points of played-out odds, one under costs only pay, so
-    // the clamp is asymmetric: the easy card never sits above the squad's level)
-    worldBase: 1, // balance-numbers.md "misc": the world level before any rung is paid; then worldByRung, never under the squad's level; was 5
-    worldByRung: [2.68, 2.98, 3.2, 3.41, 3.63, 3.9, 4.14, 4.35, 4.56, 4.77, 5.02, 5.22, 5.46, 5.7, 5.94, 6.13, 6.3, 6.51, 6.71, 6.91, 7.1, 7.29, 7.48, 7.67, 7.86, 8.04, 8.21, 8.38, 8.57, 8.76, 8.94, 9.11, 9.28, 9.46, 9.64, 9.85, 10.04, 10.2, 10.37, 10.55, 10.74, 10.94, 11.11, 11.28, 11.47, 11.66, 11.85, 12.05, 12.23, 12.41, 12.6, 12.79, 12.98, 13.16, 13.35, 13.54, 13.73, 13.93, 14.1, 14.28, 14.47, 14.65, 14.85, 15.04, 15.2, 15.38, 15.56, 15.74, 15.94, 16.1, 16.25, 16.42, 16.59, 16.76, 16.94, 17.1, 17.25, 17.42, 17.59, 17.75, 17.94, 18.1, 18.25, 18.42, 18.58, 18.75, 18.93, 19.1, 19.25, 19.42, 19.59, 19.75, 19.93, 20.09, 20.25, 20.42, 20.58, 20.75, 20.92, 21, 21, 21, 21, 21] as number[], // balance-numbers.md "misc": the world level after k rungs paid, the table's level where the paper pays rung k (D-1103 point 1380)
-    worldClampDown: 0, // balance-numbers.md "quests": the budget is read at the squad's level, never under it; was 1
-    worldClampUp: 1,
+    // D-1103 point 1603: the quests' level is the Prestige tier (P.prestige.standings); worldByRung and the clamp to the squad's level are gone
     // R88 (D-1103 point 51, the designer: "drop level offset"; E-0387 build spec section 9): every card at the world level (the squad's); the
     // difficulty lives in the foe generator and the pack (R93). Was levelOffset { easy −1, medium 0, hard +1, nightmare +1 } (D-0520, D-0804)
     // E-0387 (R100): the enemy budget, the boss share, the squad-size threat and the foe count are gone: the foe generator (P.foes) derives every fight

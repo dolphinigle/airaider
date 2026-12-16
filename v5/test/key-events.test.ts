@@ -96,8 +96,10 @@ function oldDirector(): void {
     s.base.buildings.Inn = makeBuilding('Inn');
     s.base.buildings.Warehouse = makeBuilding('Warehouse');
     nextWeek(s);
-    expect(keysIn(s).sort()).toEqual(['key.inn', 'key.warehouse']);
+    expect(keysIn(s)).toEqual(['key.inn']); // D-1103 point 1604: one a week, the next waits its turn
     expect(ordinary(s)).toEqual([]);
+    nextWeek(s);
+    expect(keysIn(s)).toEqual(['key.warehouse']);
     let both = 0;
     for (let seed = 1; seed <= 30; seed++) {
       const t = newGame({ seed });

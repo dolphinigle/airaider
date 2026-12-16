@@ -27,6 +27,7 @@ import { calendarView, type CalendarView } from '../calendar';
 import { bankRun, nextWeekQuest, planUpkeep, startRun } from '../quest';
 import { reportRequest } from '../text';
 import { openList } from '../events/list/fire';
+import { openMust } from '../events/tiers';
 import { drawEvents, eventTitles, eventsWeek, moodWeek, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
@@ -479,6 +480,7 @@ export function startNextWeek(s: GameState, ev: GameEvent[]): void {
   turnWeek(s);
   if (p?.week === s.week) adoptPrep(s, p, ev); else dealWeek(s, ev);
   openList(s, ev);                                // D-1103 point 1549: the week's list event's rows the prepared copy would drop, on the real state
+  openMust(s, ev);                                // D-1103 point 1604: the must-happen event's gift, on the real state
   rememberStart(s);                               // D-1126: the memories of the events the week's start posted (once, on the real state)
   s.phase = 'plan';
   s.screen = { name: 'base' };                    // D-1199: the week opens on the hold

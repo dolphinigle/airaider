@@ -6,7 +6,7 @@ import { describe, expect, it } from 'vitest';
 import { aiRequests, lockedPlaces, newGame, P, questBudget, questWp, step, weeksLeft } from '../src/engine/index';
 import type { Command, GameState, Quest, Run } from '../src/engine/types';
 import { clone } from '../src/engine/util';
-import { makeBoard, worldLevel, squadSize } from '../src/engine/quest/board';
+import { makeBoard, worldLevel } from '../src/engine/quest/board';
 import { openHard, openMedium, openNightmare } from './unlock-helpers';
 import { nodeCost, nodeDef } from '../src/engine/base/tree';
 import { HARD_NODE, MEDIUM_NODE, NIGHTMARE_NODE } from '../src/engine/quest/board';
@@ -63,7 +63,7 @@ describe('D-0804: the standing nightmare', () => {
     s.quest.skipped = 2; // D-0750 eases the weekly cards, not the nightmare
     const b = makeBoard(s), n = b.find(q => q.difficulty === 'nightmare')!, h = b.find(q => q.difficulty === 'hard')!;
     expect(b.map(q => q.difficulty)).toEqual(['easy', 'medium', 'hard', 'hard', 'nightmare']);
-    const world = worldLevel(s, squadSize(s));
+    const world = worldLevel(s);
     expect(n.level).toBe(Math.max(1, world)); // R88: no level offset
     expect(n.eased).toBeUndefined();
     expect(h.eased).toBe(world - Math.max(1, world - 2));

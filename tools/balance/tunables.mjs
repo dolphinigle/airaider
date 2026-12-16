@@ -251,13 +251,8 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
   // week 3-4"): the weeks the first recruit's own rung is paid in; its span (the main rungs around the Prestige held midway) takes one more sub rung
   RECRUIT_WEEKS: [3, 4],
-  // D-1103 point 1358 (the designer: "the prestige name changes should happen like 12 times, e.g., first at level 4, then 6, 8 10, 12,
-  // 14, 16, 17, 18, 19, 20, 21"): the standings' changes, each on the first main rung paid at or after the level's reach
-  STANDING_LEVELS: [4, 6, 8, 10, 12, 14, 16, 17, 18, 19, 20, 21],
-  // D-0629's ten names, four added (Claude's, to rename at will) for the 14 standings: the start, the first recruit's rung (D-1103 point
-  // 1364, the designer: "no it SHOULD give a new title is what im saying") and the 12 changes
-  STANDING_NAMES: ['Nobodies', 'Hired Swords', 'A Name in the Village', 'Known in the Valley', 'Talk of the Town', 'A Trusted Company', 'A Respected Company', 'A Famed Company',
-    'Sung of in Taverns', 'Renowned Across the Realm', 'Feared and Honoured', 'Legends', 'Living Legends', 'Legends of the Age'],
+  // D-1103 point 1603: the Prestige tiers' names, one a level (the scenario's)
+  STANDING_NAMES: ['Strays', 'Vagabonds', 'Hirelings', 'Sellswords', 'Sworn Blades', 'Free Company', 'Proven Company', 'Veteran Company', 'Iron Company', 'Silver Company', 'Golden Company', 'Wardens', 'Vanguard', 'Champions', 'Conquerors', 'Warlords', 'Kingmakers', 'Titans', 'Paragons', 'Immortals', 'Legends Tier 1'],
   // D-1099 point 15, the designer: "we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21": the Inn's
   // and the Captive Market's ticket IR at the Lv 21 row (staff of the row's base WP, the no-toggle buildings' Effectiveness); k derived
   INN_IR_TOP: 4.5, // D-1103 point 1131 (the designer: "so it is still increased but by 50% instead of 100%"): the first value 3 x 1.5; point 1114 had doubled it to 6

@@ -25,7 +25,7 @@ import { familyOf, isCouple, kinTie, pairOf } from '../../relations';
 import { raceOf } from '../../relations/kin';
 import { moodletPoints } from '../../relations/moodlets';
 import { FACTIONS, FACTION, FACTION_OF_RACE, factionsOpen, favour, originOf, relationsOf, shapeName } from '../../factions';
-import { worldLevel, worldSquad } from '../../quest/board';
+import { worldLevel } from '../../quest/board';
 import { conditions } from '../read';
 import type { SkillName } from '../../data/content';
 
@@ -128,7 +128,7 @@ export class ListCtx {
   }
   /** The week's wages: the last report's, else what the mercs ask now. */
   get wages(): number { return this.m('wages', () => this.s.report?.wages || this.mercs.reduce((a, x) => a + wage(x), 0)); }
-  get level(): number { return this.m('level', () => worldLevel(this.s, worldSquad(this.s))); }
+  get level(): number { return this.m('level', () => worldLevel(this.s)); }
   /** The running faction relations (D-1124's six shapes). */
   get running(): { a: string; b: string; shape: string }[] {
     return this.m('running', () => relationsOf(this.s).filter(e => e.starts <= this.s.week && this.s.week <= e.ends).map(e => ({ a: e.a, b: e.b, shape: shapeName(e) })));
@@ -251,7 +251,8 @@ function stockIs(c: ListCtx, good: string, is: string): boolean {
   return flow > EPS && have >= PILE_WEEKS * flow - EPS;
 }
 const stockGoods = (c: ListCtx): string[] => Object.keys(c.s.stock);
-const standingIndex = (name: string): number => P.prestige.standings.findIndex(x => x[1] === name);
+/** How long a Prestige tier counts as new to the list's events (Claude's). */
+const NEW_TIER_WEEKS = 4;
 const hasDiff = (x: ListCond, d: string): boolean => !x.diff || (Array.isArray(x.diff) ? x.diff.includes(d) : x.diff === d);
 
 function company(c: ListCtx, x: ListCond, sl: Slots, e: ListEvent): boolean {
@@ -298,10 +299,10 @@ function company(c: ListCtx, x: ListCond, sl: Slots, e: ListEvent): boolean {
     }
     case 'stock': { const is = isArr(x.is)[0] ?? ''; return x.good === 'any' ? stockGoods(c).some(g => stockIs(c, g, is)) : stockIs(c, x.good ?? '', is); }
     case 'prestige': {
-      const now = standingOf(s), min = typeof x.min === 'string' ? standingIndex(x.min) : -1;
+      const now = standingOf(s), min = typeof x.min === 'number' ? x.min - 1 : -1; // D-1103 point 1603: a tier's number
       if (!x.reached) return now.index >= min;
-      const paid = s.report?.rungs?.length ?? 0, was = standingAt(Math.max(0, rungsPaid(s) - paid));
-      return now.index > was.index && (min < 0 || (now.index >= min && was.index < min));
+      // D-1103 point 1604: a tier's own event takes its week's slot, so "reached" reads the tier events of the last weeks
+      return (s.events?.log ?? []).some(p => { const n = /^tier\.(\d+)$/.exec(p.id); return !!n && s.week - p.week <= NEW_TIER_WEEKS && (min < 0 || Number(n[1]) - 1 === min); });
     }
     case 'quest': {
       const q = c.quest, is = isArr(x.is)[0];

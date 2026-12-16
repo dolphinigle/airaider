@@ -5,7 +5,6 @@ import { describe, expect, it } from 'vitest';
 import { P, endWeekSummary, newGame, step } from '../src/engine';
 import type { Command, GameState } from '../src/engine/types';
 import { worldLevel } from '../src/engine/quest/board';
-import { squadSize } from '../src/engine/quest/board';
 import { openMedium } from './unlock-helpers';
 
 const go = (s: GameState, ...cmds: Command[]): GameState => { for (const c of cmds) { const r = step(forCmd(s, c), c); if (r.events.some(e => e.t === 'error')) throw new Error(JSON.stringify(r.events)); s = r.state; } return s; };
@@ -18,7 +17,7 @@ describe('D-1102 point 8: skipping the quest no longer eases the threat', () => 
     s = go(s, { t: 'skipQuest' }, { t: 'endWeek' });
     const p = med(s.prep!.board);
     expect(p.eased).toBeUndefined();
-    expect(p.level).toBe(Math.max(1, worldLevel(s, squadSize(s)))); // R88: every card at the world level (no level offset)
+    expect(p.level).toBe(Math.max(1, worldLevel(s))); // R88: every card at the world level (no level offset)
   });
 
   it('the End week summary has no easing line', () => {

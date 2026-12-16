@@ -7,7 +7,7 @@ import { rungsPaid, standingAt } from '../src/engine/base/ladder';
 describe('point 1452: the Prestige bar previews the next new standings', () => {
   it('the last paid, the next, then the next two rungs that bring a new standing, each named', () => {
     const s = newGame({ seed: 4 }), bar = prestigeBar(s), paid = rungsPaid(s);
-    const rises = bar.rungs.filter(r => r.standing);
+    const rises = bar.rungs.filter(r => r.standing && r.index > paid); // the next rung may start a tier itself (tier 2's is the first rung)
     expect(rises.length).toBe(2);
     for (const r of rises) {
       expect(r.index).toBeGreaterThan(paid);

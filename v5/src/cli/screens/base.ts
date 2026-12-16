@@ -443,11 +443,11 @@ const STOCK: Render = s => {
  * "👥 +2 → limit 9"; the company's standings as headers where they change.
  */
 export function ladderLines(s: GameState): string[] {
-  const v = ladderView(s), mp = v.manpower, out = [`The ladder (standing: ${v.standing})`, v.summary,
+  const v = ladderView(s), mp = v.manpower, out = [`The ladder (Prestige tier ${v.tier}: ${v.standing})`, v.summary, `🛡 ${v.tierText}`,
     mp ? `👥 New manpower at ◆${mp.at}: +${mpText(mp.adds)}, limit ${mpText(v.limit)} → ${mpText(mp.limit)} (${r1(mp.left)} Prestige to go, ${mp.rungs === 1 ? 'the next rung' : `${mp.rungs} rungs up`})` : `👥 No rung left on the ladder adds manpower (limit ${mpText(v.limit)})`];
   for (const r of v.rows) {
     if (r.state === 'next') out.push(`  ● ◆${r1(v.held)} held now · 🏅 ${v.standing}`);
-    if (r.standing) out.push(`  🏅 ${r.standing}${r.state === 'paid' ? '' : ` (at ◆${r.at})`}`);
+    if (r.standing) out.push(`  🏅 Tier ${r.tier}: ${r.standing} · quests Lv ${r.tier}${r.state === 'paid' ? '' : ` (at ◆${r.at})`}`);
     const mark = r.state === 'paid' ? '✓' : r.state === 'next' ? '▶' : '·';
     const when = r.state === 'paid' ? (r.week != null ? `paid week ${r.week}` : 'paid') : `${r1(r.left)} to go`;
     out.push(`    ${mark} ◆${r.at} ${r.prize ? '🎁 ' : ''}${r.reward}${r.manpower > 0 ? ` · 👥 +${mpText(r.manpower)} → limit ${mpText(r.limit)}` : ''} · ${when}`);
@@ -455,6 +455,7 @@ export function ladderLines(s: GameState): string[] {
     const nextAt = v.rows[v.rows.indexOf(r) + 1]?.at ?? Infinity;
     for (const b of v.boxes.filter(x => x.at > r.at && x.at < nextAt)) out.push(`    ${b.paid ? '✓' : '·'} ◆${b.at} 🎁 ${b.text}${b.paid ? ' · paid' : ` · ${r1(Math.max(0, b.at - v.held))} to go`}`);
   }
+  if (v.locked) out.push(`  🔒 Tiers ${v.locked.from} to ${v.locked.to} (${v.locked.first} to ${v.locked.last}): the late game, not open yet`); // D-1103 point 1603
   return out;
 }
 
@@ -463,7 +464,7 @@ const PRESTIGE: Render = (s, view) => {
   const p = prestigeBreakdown(s);
   return [
     'Prestige sources',
-    `Standing: ${standingOf(s).name}, ${standingOf(s).height}`, // D-0629
+    `Prestige tier ${standingOf(s).index + 1}: ${standingOf(s).name}, ${standingOf(s).height}. Quests are made at Lv ${standingOf(s).index + 1}.`, // D-0629, D-1103 point 1603
     `Held ${p.held} · in use ${p.inUse} · free ${p.free} · expected after this week ${p.expected}`,
     `${manpowerView(s).text} (${manpowerView(s).breakdown})`,
     ...(libraryOpen(s) ? [] : ['Build a Prestige building (any) to use Prestige for research and upgrades.']),

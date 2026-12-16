@@ -235,7 +235,7 @@ export type BaseCommand =
 
 /** D-0593: a Prestige rung paid this week, for the report's popup (display only): its level, what it paid in words, a big prize or not,
  * its kind and star, the good (goods), the relic's Type (relic) and where to find it now in words. */
-export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string; limit?: number; decor?: number } // limit: the manpower limit after it (D-0815); decor: the decoration a prize also paid (D-1200)
+export interface RungPaid { at: number; reward: string; prize: boolean; kind: string; star: number; good?: string; type?: string; detail?: string; limit?: number; decor?: number; later?: true } // later: D-1103 point 1604, its reward comes with the new tier's event // limit: the manpower limit after it (D-0815); decor: the decoration a prize also paid (D-1200)
 
 export type BaseEvent =
   | { t: 'built' | 'upgraded' | 'researched' | 'disabled' | 'enabled'; building: string; node?: string; text: string }

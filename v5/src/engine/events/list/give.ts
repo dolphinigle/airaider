@@ -32,7 +32,7 @@ import { FACTION, addFavour } from '../../factions';
 import { giveMoodlet } from '../../relations/moodlets';
 import { opinion, pairKey, pairOf, postRelationshipNotice } from '../../relations';
 import { raceOf, rel } from '../../relations/kin';
-import { hardOpen, makeThreatQuest, mediumOpen, nightmareOpen, questLocation, worldLevel, worldSquad } from '../../quest/board';
+import { makeThreatQuest, questLocation, worldLevel } from '../../quest/board';
 import { dateShort } from '../../calendar';
 import type { Item, ItemForm } from '../../types/inventory';
 import { LIST_EVENTS, ListCtx, peopleFaction, type Binding, type ListEvent, type ListGive } from './when';
@@ -56,7 +56,7 @@ export function companyWeekAt(level: number): number {
   return Math.exp(Math.log(c0) + ((Math.log(c1) - Math.log(c0)) * (L - l0)) / (l1 - l0));
 }
 /** The company's level the growing amounts read: the board's world level (the director's Windfall Cart's). */
-export const companyLevel = (s: GameState): number => worldLevel(s, worldSquad(s));
+export const companyLevel = (s: GameState): number => worldLevel(s);
 /** The company's week in WP now. */
 export const companyWeek = (s: GameState): number => companyWeekAt(companyLevel(s));
 /** A Lv 9 amount's factor now (1 at Lv 9). */
@@ -328,12 +328,11 @@ const lessonRow: Row = (s, e, g, b, c, ev) => {
   else sk.xp = Math.max(0, sk.xp - xp); // a lost week: the bar's XP, never a level (D-0406: no permanent loss)
   return `${nameOf(st)}'s ${l.skill} lesson ${n > 0 ? '+' : '−'}${Math.abs(n)} week${Math.abs(n) === 1 ? '' : 's'} (${r1(xp)} XP)`;
 };
-const median = (xs: number[]): number => { const a = xs.slice().sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)]! : 1; };
 /** A free Unknown, as the director's dealNow gives one: a recruit at the Inn's, a relic or a captive at the Market's, its star given. */
 function freeTicket(s: GameState, kind: 'recruit' | 'relic' | 'captive', star: number, ev: GameEvent[]): string {
   const t: Ticket = kind === 'recruit'
     ? newTicket(s, 'recruit', star, 1, 'inn', innLeans(s, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false)
-    : newTicket(s, kind, star, median(s.roster.mercs.map(m => m.level)), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');
+    : newTicket(s, kind, star, companyLevel(s), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');
   s.roster.tickets.push(t);
   prepareUnit(s, t);
   tally(s, 'unknown');
@@ -348,7 +347,7 @@ const ticketRow: Row = (s, _e, g, _b, _c, ev) => {
  *  difficulty the board deals now (D-1101 point 3). The band is the event's value, not the recruit's star. Joining outright and the kin
  *  tie are not built: an Unknown instead. */
 const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
-const hardestOdds = (s: GameState): number[] => difficultyOdds(DIFFS[nightmareOpen(s) ? 3 : hardOpen(s) ? 2 : mediumOpen(s) ? 1 : 0]);
+const hardestOdds = (s: GameState): number[] => difficultyOdds(DIFFS[levelTier(companyLevel(s)) - 1]!); // D-1103 point 1605: the Prestige tier's stage (was the board's hardest open difficulty)
 const recruitRow: Row = (s, _e, g, _b, _c, ev) => {
   const n = Math.max(1, g.count ?? 1), got = Array.from({ length: n }, () => freeTicket(s, 'recruit', drawStarAtOdds(s, 'recruit', hardestOdds(s)), ev));
   return `free recruit Unknown${n > 1 ? 's' : ''}: ${got.join('; ')} (see Unknowns)${g.band != null || g.kin ? ` (not built: "joins outright"${g.kin ? ' and the kin tie' : ''}; an Unknown instead)` : ''}`;

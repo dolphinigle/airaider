@@ -85,9 +85,9 @@ export function weekTopics(s: GameState, r: WeekReport, away: string[], evs: Gam
     const g = e.rung;
     if (!g) { add('prestige', { icon: '🎁', tone: 'good', text: `◆ ${e.text.replace(/^Prestige /, '')}`, kind: 'box' }); continue; } // a box rung: its own line
     const k = paid - (rungs.length - 1 - i++), st = standingAt(k), fresh = st.index > standingAt(k - 1).index;
-    const parts = [fresh ? `a new standing, ${st.name}` : `still ${st.name}`, g.limit != null ? `the manpower limit rises to ${mpText(g.limit)}` : '', `reward: ${g.reward}${g.detail ? ` (${g.detail})` : ''}`].filter(Boolean);
+    const parts = [fresh ? `Prestige tier ${st.index + 1}, ${st.name}: quests are now Lv ${st.index + 1}` : `still ${st.name}`, g.limit != null ? `the manpower limit rises to ${mpText(g.limit)}` : '', `reward: ${g.reward}${g.detail ? ` (${g.detail})` : ''}`].filter(Boolean);
     add('prestige', { icon: g.prize ? '🎁' : '◆', tone: 'good', text: `◆ ${g.at} reached: ${parts.join('; ')}`, kind: 'rung', short: `◆ ${g.at}`,
-      parts: [{ icon: '🏅', text: fresh ? `new: ${st.name}` : st.name, tone: fresh ? 'good' : undefined }, ...(g.limit != null ? [{ icon: '👥', n: mpText(g.limit) }] : []),
+      parts: [{ icon: '🏅', text: fresh ? `tier ${st.index + 1}: ${st.name}` : st.name, tone: fresh ? 'good' : undefined }, ...(g.limit != null ? [{ icon: '👥', n: mpText(g.limit) }] : []),
         { icon: g.prize ? '🎁' : RUNG_GLYPH[g.kind] ?? '🎁', text: g.reward }], more: g.detail });
   }
   if (miles.length) { const nx = nextRung(s); add('prestige', { icon: '▸', text: `Next: ◆ ${nx.at}, ${nx.reward} (${round1(nx.left)} to go)`, kind: 'next', short: `Next ◆ ${nx.at}`, parts: [{ text: nx.reward }, { icon: '◆', n: round1(nx.left), text: 'to go' }] }); }

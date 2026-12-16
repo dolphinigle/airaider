@@ -6,7 +6,7 @@
 
 import type { BuildingState, FlowLine, GameEvent, GameState, Merc, ReportSkillXp, SkillXpWhy, TileRow, WpPart } from '../types';
 import { P, rowPay, stepTarget } from '../params';
-import { worldLevel, worldSquad } from '../quest/board';
+import { worldLevel } from '../quest/board';
 import { stallFamilies } from '../base/stall';
 import { setMoraleProjector } from '../base/training';
 import { goodLevel, holdOrder, boxRungs, boxesPaid, CAPTIVE_MARKET, NEED_OF, hasWorkerJob, warehouseE, activeNodes, activeTier, applyBaseCommand, hasAccess, servedItems, jobOf, activeSlots, buildingEff, buildingOutput, buildingWp, isHousing, isProduction, libraryOpen, limitAfter, rungAt, rungManpower, needServing, nextRung, prestigeFree, prestigeInUse, rungFor, rungReward, rungsPaid, relicMorale, RELIQUARY, graceLine, graceView, setMorale, unmetMorale, traitPointOf, taughtStudents, unlockedGoods, lessonsOf, lessonStatus, type Cost, type RungKind, type RungView } from '../base';
@@ -22,7 +22,7 @@ import { needFree } from '../events/read';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
 import { BATTLE_ITEMS, BUILDINGS, DREADS, GOODS, NEEDS, NEED_BUILDING, NEED_GLYPH, RESOURCE_GLYPH, RUNG_GLYPH, TRAIT_KIND_GLYPH, goodGlyph, needName, traitGlyph, type SkillName } from '../data';
 import { controlNow, controlView, setControlProjector, TORTURE as TORTURE_ROOM, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
-import { standingAt } from '../base/ladder';
+import { standingAt, standingOf, tierAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
 import { figText, goodsMult } from '../base/wp';
 import { biomeWhy } from '../world/map';
@@ -660,7 +660,7 @@ function blockedGoods(projected: GameState, name: string): BuildingKey['blocked'
 
 // ------------------------------------------------------------ Prestige on its bar to the next rung (ui-language.md section 6)
 
-export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; manpower: number; limit: number; standing?: string } // standing: D-1103 point 1452, the new standing paying it brings // manpower: what it adds to the limit; limit: the manpower limit once paid (D-0815)
+export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; manpower: number; limit: number; standing?: string; tier?: number } // standing: D-1103 point 1452, the new standing paying it brings // manpower: what it adds to the limit; limit: the manpower limit once paid (D-0815)
 export interface PrestigeBar {
   open: boolean;              // libraryOpen: Prestige is shown at all
   held: number; inUse: number; free: number;
@@ -679,7 +679,7 @@ export function prestigeBar(s: GameState): PrestigeBar {
   for (let k = paid + 1; rises.length < 2 && k < paid + 400; k++) if (standingAt(k + 1).index > standingAt(k).index) rises.push(k);
   for (const k of [...new Set([Math.max(0, paid - 1), paid, ...rises])]) {
     const r = rungFor(s, k), up = standingAt(k + 1).index > standingAt(k).index;
-    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k, s), ...(up ? { standing: standingAt(k + 1).name } : {}) });
+    rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k, s), ...(up ? { standing: standingAt(k + 1).name, tier: standingAt(k + 1).index + 1 } : {}) });
   }
   return {
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
@@ -697,10 +697,12 @@ export interface LadderRow {
   week: number | null;     // a paid rung: the week it paid (null on an older save that kept no record)
   left: number;            // Prestige held still needs to reach it (0 once paid)
   manpower: number; limit: number; // what it adds to the manpower limit, and the limit once it is paid (D-0815)
-  standing: string | null;
+  standing: string | null; tier: number | null; // tier: D-1103 point 1603, the Prestige tier that standing is (its quests' level)
 }
 export interface LadderView {
   held: number; paid: number; standing: string;
+  tier: number; nextTier: { tier: number; name: string; at: number; left: number } | null; tierText: string; // D-1103 point 1603: the tier now (the quests' level), the next one (null on the last open one), both in words
+  locked: { from: number; to: number; first: string; last: string } | null; // the late game's tiers, shown locked
   used: number; limit: number;   // manpower used and the limit now
   manpower: ManpowerNext | null; // the next rung that adds manpower; null when none is left
   manpowerLater: { at: number; limit: number }[]; // D-1101 point 1: the manpower rungs after it (up to MANPOWER_AHEAD − 1): where, and the limit then
@@ -725,7 +727,7 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
       reward: done ? log[k]?.reward ?? rungReward(r) : rungReward(r, k === paid), // a gated prize's note with the next rung only (as nextRung)
       state: done ? 'paid' : k === paid ? 'next' : 'ahead', week: done ? log[k]?.week ?? firstWeek(r.at) : null,
       left: done ? 0 : Math.max(0, r.at - held), manpower: rungManpower(k), limit: limitAfter(k, s),
-      standing: after.index !== before.index ? after.name : null,
+      standing: after.index !== before.index ? after.name : null, tier: after.index !== before.index ? after.index + 1 : null,
     });
   }
   const next = rows[paid]!;
@@ -735,7 +737,12 @@ export function ladderView(s: GameState, ahead = LADDER_AHEAD): LadderView {
   const later = manpowerLater.map(x => `${mpText(x.limit)} at ◆${x.at}`).join(', ');
   const summary = `Prestige held ◆${n1(held)} · next rung ◆${next.at} (${n1(next.left)} to go) · ${mp ? `next manpower: +${mpText(mp.adds)} at ◆${mp.at} (limit → ${mpText(mp.limit)})${later ? `, then ${later}` : ''}` : 'no more manpower on the ladder'}`;
   const boxes = boxRungs().map(b => ({ at: b.at, text: b.text, paid: b.index < boxesPaid(s) }));
-  return { held, paid, standing: standingAt(paid).name, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, manpowerLater, rows, boxes, summary };
+  // D-1103 point 1603: the tier held now is the quests' level
+  const now = standingOf(s), tier = now.index + 1, T = P.prestige.standings, L = P.prestige.lockedTiers, up = tierAt(tier + 1), best = standingAt(paid).index + 1;
+  const nextTier = up == null ? null : { tier: tier + 1, name: T[tier]![1], at: up, left: Math.max(0, up - held) };
+  const tierText = `Tier ${tier}, ${now.name}: quests are Lv ${tier}${best > tier ? ` (Prestige fell from tier ${best})` : ''}${nextTier ? ` · tier ${nextTier.tier}, ${nextTier.name}, at ◆${nextTier.at} (${n1(nextTier.left)} to go): quests Lv ${nextTier.tier}` : ''}`;
+  const locked = L.length ? { from: T.length + 1, to: T.length + L.length, first: L[0]!, last: L[L.length - 1]! } : null;
+  return { held, paid, standing: now.name, tier, nextTier, tierText, locked, used: manpowerUsed(s), limit: manpowerLimit(s), manpower: mp, manpowerLater, rows, boxes, summary };
 }
 
 // ------------------------------------------------------------ a cost as chips (ui-language.md section 3 "Cost")
@@ -811,13 +818,13 @@ export function workDoes(s: GameState, name: string): string[] | null {
   if (name === "Broker's Hall") return [ // D-1094 point 25
     "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the training it asks, paid as if your Trainer had quested those weeks at the request's difficulty, less the quest's risk; half in gold, half in loot.", // D-1264
     // D-1103 point 1014: rowPay, no toggles
-    `Requests ask up to Lv ${askTop(s)}, your Prestige tier's top. Its Effectiveness +${pc0(buildingEff(s, name))} against the +${pc0(stepTarget(askTop(s)))} its tier steps should give at Lv ${askTop(s)}: ×${hallPay(askTop(s), buildingEff(s, name)).toFixed(2)} on every new request.`,
+    `Requests ask up to Lv ${askTop(s)}, your Prestige tier. Its Effectiveness +${pc0(buildingEff(s, name))} against the +${pc0(stepTarget(askTop(s)))} its tier steps should give at Lv ${askTop(s)}: ×${hallPay(askTop(s), buildingEff(s, name)).toFixed(2)} on every new request.`,
   ];
   if (name === 'War Room') {
     return [ // D-1019
       "The War Room's Effectiveness raises what every quest pays, never how many are offered.",
       // D-1103 point 1014: rowPay: the level's Effectiveness, x the War Room's own over the tier steps the level expects
-      (() => { const L = worldLevel(s, worldSquad(s)), e = buildingEff(s, name), t = stepTarget(L);
+      (() => { const L = worldLevel(s), e = buildingEff(s, name), t = stepTarget(L);
         return `A quest pays for its squad's work at the quest's level, and for the items a fitting pack takes, scaled by the War Room against the tier steps that level expects. Now at Threat Lv ${L}: its +${pc0(e)} against +${pc0(t)}, ×${(rowPay(L, e) / rowPay(L, t)).toFixed(2)} on next week's quests.`; })(),
     ];
   }

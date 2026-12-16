@@ -122,7 +122,7 @@ export const QUEST_SCREENS: Partial<Record<GameState['screen']['name'], Render>>
   board: s => {
     const plan = s.quest.plan, sel = s.quest.board.find(q => q.id === plan.quest);
     const wv = worldView(s); // D-0521: the board's world level, the line the GUI's shield chip shows
-    const out = [...(wv ? [`🛡 ${wv.line} (the land's threat grows with your Prestige; quests are set to it)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
+    const out = [...(wv ? [`🛡 ${wv.line} (your Prestige tier sets the quests' level)`] : []), ...s.quest.board.flatMap((q, i) => questCard(s, q, i, q.id === plan.quest))];
     for (const l of lockedPlaces(s)) out.push(`  ${l.next ? 'NEXT WEEK' : 'LOCKED'} ${l.title}: ${l.line}`); // D-0804: the places the War Room's upgrades open
     out.push(...fetchLines(s)); // D-1103 point 1139: the fetch quests (the Contracts Office's and the Broker's Hall's asks), as on the GUI's board
     const ms = plan.squad.map(id => s.roster.mercs.find(m => m.id === id)!).filter(Boolean);

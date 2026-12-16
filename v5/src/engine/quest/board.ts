@@ -14,7 +14,7 @@ import { FACTION, embassyDeal, envoyName, factionHook, factionLoot, factionOf, l
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
-import { activeNodes, buildingEff, holdOrder, manpowerUsed, mpText, rungsPaid, treeOf } from '../base';
+import { activeNodes, buildingEff, holdOrder, manpowerUsed, mpText, prestigeTierOf, tierAt, treeOf } from '../base';
 import { conditionRegions, questRegion, questSky, questStamp } from '../events/read';
 import { regionOfBiome } from '../events/data';
 import { difficultyOdds, dropWords, loot } from '../loot';
@@ -377,8 +377,7 @@ export const hazardOf = (n: Extract<QuestNode, { kind: 'check' }>): { kind: Haza
 const strengthAt = (level: number): number => levelValue(level, 'mercHp') * levelValue(level, 'mercDps');
 
 /**
- * quests.md Open details: the level of the strongest squad of the card's size (by Power, then level; D-0521: it only clamps the
- * world level, worldLevel), as the level whose
+ * quests.md Open details: the level of the strongest squad of the card's size (by Power, then level; shown only, D-1103 point 1603), as the level whose
  * strength is the squad's mean strength (E-0039 r7: the plain mean of levels let a weak third fighter pull the board two
  * levels below the top two, and squad 3 made the game easy, playtest 5; foes are sized per member, so the board matches
  * the squad's total strength). A merc's fighting level is its best battle skill's ability level (trained, its
@@ -394,39 +393,20 @@ export function squadLevel(s: GameState, size: number): number {
   return Math.round(lo);
 }
 
-/** D-0507 item 1, D-0520, D-0521: the world level before the clamp, from the base's progress (Prestige rungs paid). */
-/** D-1103 point 1380: the world level after `rungs` paid: the table's level where the paper pays that rung (P.quest.worldByRung), the
- *  base before any; past the list, its last. */
-export const worldFromRungs = (rungs: number): number => {
-  const W = P.quest.worldByRung;
-  return rungs <= 0 || !W.length ? P.quest.worldBase : Math.round(W[Math.min(rungs, W.length) - 1]!);
-};
+/** D-1103 point 1603 (the designer: "prestige should be the difficulty cotrol"): the quests' level is the Prestige tier held now, whatever the
+ *  squad fights at (was clamped to the squad's fighting level, D-0521). */
+export const worldLevel = (s: GameState): number => Math.min(P.fight.table.length, prestigeTierOf(s));
 
 /**
- * D-0507 item 1, D-0520, D-0521 (quests.md "Quest level"): the board's world level: the base's progress (worldFromRungs), clamped to
- * the board squad's fighting level (squadLevel, used only here) less P.quest.worldClampDown and plus worldClampUp, and to the level table.
+ * Read helper (the board's level line, both UIs; D-0521): the level the board's cards were made at, the board squad's fighting level now,
+ * and the next tier's level and Prestige (null on the last open tier).
  */
-export function worldLevel(s: GameState, size: number): number {
-  const band = squadLevel(s, size), raw = worldFromRungs(rungsPaid(s));
-  return Math.max(1, Math.min(P.fight.table.length, band + P.quest.worldClampUp, Math.max(band - P.quest.worldClampDown, raw)));
-}
-
-/**
- * Read helper (the board's threat line, both UIs; D-0521): the board's world level (its medium card's level as dealt), the board
- * squad's fighting level now, and the rungs until the world rises (projected from worldFromRungs; null while the clamp holds it).
- */
-export function worldView(s: GameState): { threat: number; full: number; band: number; risesIn: number | null; line: string } | null {
-  // D-0991: a board of three easy cards reads the threat off an easy card (R88: every card at the world level)
+export function worldView(s: GameState): { threat: number; band: number; next: { level: number; at: number } | null; line: string } | null {
+  // D-0991: a board of three easy cards reads the level off an easy card (R88: every card at the world level)
   const med = s.quest.board.find(q => q.difficulty === 'medium') ?? s.quest.board.find(q => q.difficulty === 'hard') ?? s.quest.board.find(q => q.difficulty === 'easy');
   if (!med) return null;
-  // `threat` the level the board's quests are made at; `full` the world level before D-0750's easing (they differ after skipped weeks)
-  const threat = Math.max(1, med.level), full = threat + (med.eased ?? 0), rungs = rungsPaid(s), weeks = s.quest.skipped ?? 0;
-  let risesIn: number | null = null;
-  if (worldFromRungs(rungs) === full) { let n = 1; while (worldFromRungs(rungs + n) <= full && n < 100) n++; risesIn = n; }
-  const band = squadLevel(s, med.size);
-  const lv = med.eased ? `Threat Lv ${full}, eased to Lv ${threat}: no quest for ${weeks} week${weeks === 1 ? '' : 's'}` : `Threat Lv ${threat}`;
-  const line = `${lv} · your band Lv ${band} · ${risesIn == null ? 'held to your band' : `rises in ${risesIn} rung${risesIn === 1 ? '' : 's'}`}`;
-  return { threat, full, band, risesIn, line };
+  const threat = med.level, band = squadLevel(s, med.size), tier = prestigeTierOf(s), at = tierAt(tier + 1), next = at == null ? null : { level: tier + 1, at };
+  return { threat, band, next, line: `Quests Lv ${threat} · your squad fights at Lv ${band}${next ? ` · Lv ${next.level} at ◆${next.at}` : ''}` };
 }
 
 
@@ -562,13 +542,13 @@ function standingNightmare(s: GameState, last: Run | null): Quest | null {
 
 /**
  * Roll the week's board (D-0305, D-0804): easy and medium, the hard with the War Room's Hard quests upgrade, at the world level
- * (D-0521: the base's Prestige rungs, clamped to the board squad's fighting level), the War Room's Effectiveness (the budget, D-1019) and the target as it
+ * (D-1103 point 1603: the Prestige tier), the War Room's Effectiveness (the budget, D-1019) and the target as it
  * stands now. A standing nightmare (standingNightmare) is carried as it is, its facts and AI card untouched; with none and the
  * Nightmare quests upgrade running a new one is dealt at this week's world level (never eased, D-0750) and stands
  * P.quest.nightmareWeeks weeks. `last`: the run of the week that just ended (null on the first board, or with no quest sent).
  */
 export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
-  const size = worldSquad(s), world = worldLevel(s, size), squad = boardSquad(s, 3);
+  const size = worldSquad(s), world = worldLevel(s), squad = boardSquad(s, 3);
   // D-1102 point 8 (the designer: "remove the \"level of quest go down by 1\" when you do nothing. you can control the level if too high by
   // reducing prestige enough."): the board is made at the world level; a week with no quest sent no longer eases it (was D-0750)
   const level = world;
@@ -610,7 +590,7 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
 export function conflictCard(s: GameState, deal: DealPick): Quest {
   const board = s.quest.board, d = weeklyDiffs(s)[0] ?? 'medium', squad = boardSquad(s, d === 'easy' ? squadSize(s) : 3);
   const used = new Set(board.filter(q => q.place && !atHome(q)).map(q => questLocation(q).dir));
-  const q = makeQuest(s, d, cardSize(d, s), worldLevel(s, worldSquad(s)), squad, used, deal);
+  const q = makeQuest(s, d, cardSize(d, s), worldLevel(s), squad, used, deal);
   regionCards(s, [q], [...board, q], used);
   Object.assign(q, questStamp(s, q));
   fillRewards(s, q, targetingOpen(s) ? s.quest.target.kinds : [], squad, offKinds(s));
@@ -642,7 +622,7 @@ export function cardText(s: GameState, q: Quest, board: readonly Quest[]): void 
 }
 
 export function makeThreatQuest(s: GameState, t: QuestThreat): Quest {
-  const world = worldLevel(s, worldSquad(s)), top: Difficulty = hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy';
+  const world = worldLevel(s), top: Difficulty = hardOpen(s) ? 'hard' : mediumOpen(s) ? 'medium' : 'easy';
   // D-1103 point 1513 (the designer: "make 'raiders at the gate' at most medium difficulty"): the bandits' raid, as the escape, tops out at medium
   const d: Difficulty = (t.kind === 'escape' || t.kind === 'raid') && top === 'hard' ? 'medium' : top;
   const squad = d === 'easy' ? boardSquad(s, squadSize(s)) : boardSquad(s, 3);

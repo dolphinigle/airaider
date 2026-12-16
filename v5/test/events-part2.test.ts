@@ -10,7 +10,7 @@ import { makeBuilding } from '../src/engine/base';
 import { EMBASSY, FACTIONS, favourKey, standingWeek } from '../src/engine/factions';
 import { ESCAPE, EVENT_BY_ID, drawEvents, eventsWeek, fit, paperLines, paperView, raidTake, threatLine, threatStart } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
-import { worldLevel, worldSquad } from '../src/engine/quest/board';
+import { worldLevel } from '../src/engine/quest/board';
 import { moodletRows, opinion, postRelationshipNotice } from '../src/engine/relations';
 import { genderOf, raceOf } from '../src/engine/relations/kin';
 import { aiRequests } from '../src/engine/text';
@@ -44,7 +44,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     threatStart(s, ev);
     const q = s.quest.board.find(x => x.threat)!;
     expect(q.threat).toEqual({ kind: 'raid', due: 15, raiders: 'Bandits' }); // D-1103 point 1594: the raiders by hash
-    expect([q.stands, q.difficulty, q.foeType, q.level, worldLevel(s, worldSquad(s))]).toEqual([15, 'easy', 'Bandits', q.level, q.level]);
+    expect([q.stands, q.difficulty, q.foeType, q.level, worldLevel(s)]).toEqual([15, 'easy', 'Bandits', q.level, q.level]);
     expect(s.events.raidNext).toBe(RAID_NEXT);
     // at the world level (D-1131, point 501), paid as the time's ordinary card ("about the same rewards"): its budget is the world level's
     const easy = s.quest.board.find(x => !x.threat && x.difficulty === 'easy')!;
@@ -172,7 +172,7 @@ describe('D-1127 threats: the escape attempt (points 482, 487)', () => {
     threatStart(s, []);
     const q = s.quest.board.find(x => x.threat)!;
     expect(q.threat).toEqual({ kind: 'escape', due: 22, unit: 'c9', name: 'Varo Kett' });
-    expect([q.title, q.difficulty, q.level]).toEqual(['Escape Attempt: Varo Kett', 'easy', worldLevel(s, worldSquad(s))]);
+    expect([q.title, q.difficulty, q.level]).toEqual(['Escape Attempt: Varo Kett', 'easy', worldLevel(s)]);
     expect(s.events.log!.find(e => e.id === ESCAPE)!.deals).toEqual([q.id]);
     expect(fit(s, d)).toBe(0); // one escape card at a time
     s.week = 22; const ev: GameEvent[] = [];

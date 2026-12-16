@@ -647,7 +647,7 @@ export function Board({ s, cs, send, act, toast }: ScreenProps) {
     <section className="screen qb-screen">
       <ScreenHead title="Quest board" icon="⚔️" cs={cs} send={send} right={<>
         {wv && <span data-testid="world-chip"><Chip icon="🛡" text={wv.line} tone={wv.band >= wv.threat ? 'ok' : 'warn'}
-          tip={['Threat', "The land's threat grows with your Prestige; quests are set to it."]} /></span>}
+          tip={['Quest level', 'Your Prestige tier sets it: tier 8, quests Lv 8', 'Too hard? Less Prestige held means easier quests']} /></span>}
         {targetOn && <span data-testid="target-chip"><Chip icon="🎯" text={t.kinds.map(k => KIND_ICON[k] ?? (k === 'gold' ? '🪙' : k === 'goods' ? '📦' : k)).join(' ')}
           tip={['War Room target', `next week's loot leans to: ${t.kinds.join(', ') || 'none'}`, 'set it on the War Room\'s card']} /></span>}
         {wp && <Act c={wp} send={send} kind="small" testid="weekplan">Week plan</Act>}

@@ -606,7 +606,8 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
   const leveled = ups.filter(u => u.lv).length;
   const bps = r.blueprints ?? []; // D-1103 point 1305: a blueprint is once a playthrough: its own loud popup
   const n = rungs.length + bps.length + (ups.length ? 1 : 0);
-  const [i, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
+  const [i0, setI] = useState(() => { const v = readSeen(); return v && v.seed === s.seed && v.week === r.week ? v.done : 0; });
+  let i = i0; while (i < rungs.length && rungs[i]!.later) i++; // D-1103 point 1604: a new tier's rung has its own celebration (StandingUp), its gift with its event
   if (i >= n || unseenBoxes(s) > 0) return null; // D-1099: the week's lootbox reveals first
   const close = () => { saveSeen({ seed: s.seed, week: r.week, done: i + 1 }); setI(i + 1); };
   const j = i;
@@ -616,7 +617,7 @@ function WeekPopups({ s, pb }: { s: GameState; pb: PrestigeBar }) {
     return (
       <RewardPopup key={i} open onClose={close} testid="rung-popup" loud={g.prize} sound="success" button={g.prize ? 'Wonderful!' : 'Nice!'}
         title={<>{P_ICON} Prestige {num(g.at)} reached</>} art={<RungArt r={g} />} headline={g.reward}
-        lines={[<span key="st" className="rwp-line" data-testid="rung-standing">🏅 {fresh ? `A new standing: ${st.name}!` : st.name}</span>, g.prize ? '🎁 A big prize' : null, g.detail ?? null, g.limit != null ? <span key="mp" className="rwp-line" data-testid="rung-manpower">👥 The manpower limit rises to {mpText(g.limit)}</span> : null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
+        lines={[<span key="st" className="rwp-line" data-testid="rung-standing">🏅 {fresh ? `Prestige tier ${st.index + 1}: ${st.name}! Quests are now Lv ${st.index + 1}` : st.name}</span>, g.prize ? '🎁 A big prize' : null, g.detail ?? null, g.limit != null ? <span key="mp" className="rwp-line" data-testid="rung-manpower">👥 The manpower limit rises to {mpText(g.limit)}</span> : null, after ? <span className="rwp-line next" data-testid="rung-next">next: {P_ICON} {num(after.at)}: {after.reward}</span> : null]} />
     );
   }
   if (j < rungs.length + bps.length) {

@@ -1,7 +1,7 @@
 // The captive rework (D-1094 to D-1096, D-1099 point 5; design/captives.md sections 1 to 5): the skill XP table, the level as the top skill,
 // two Trainers on one trainee, the captive price, the Broker's Hall's requests, and the Inn's and the Captive Market's tickets by rarity.
 import { describe, expect, it } from 'vitest';
-import { P, choices, newGame, step } from '../src/engine';
+import { tierAt, P, choices, newGame, step } from '../src/engine';
 import { rowPay, stepTarget } from '../src/engine/params';
 import { buildingEff, buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
 import { BROKER, askLevels, askWeeks, askXpOf, askHalf, askRisk, askTop, hallPay, brokerDiffs, dealBroker, lowerLevel, requestBudget, requestMatches, requestMult, requestPay, rollAskedLevel } from '../src/engine/contracts';
@@ -109,7 +109,7 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
   it('starts with two easy requests at rolled levels, priced on the ask\'s training work as a quest of its difficulty less the risk (D-1264)', () => {
     const s = hall();
     expect(brokerDiffs(s)).toEqual(['easy', 'easy']);
-    expect(askTop(s)).toBe(P.quest.tierStart[1]! - 1); // no rung paid: T1, its top Lv 6
+    expect(askTop(s)).toBe(Math.max(P.broker.minLevel, 1)); // D-1103 point 1605: the Prestige tier (no rung paid: tier 1), never under the least asked
     dealBroker(s, []);
     const rs = s.broker!.requests as CaptiveRequest[];
     expect(rs.map(r => [r.difficulty, r.asks.length])).toEqual([['easy', 1], ['easy', 1]]);
@@ -134,6 +134,8 @@ describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', (
 
   it('rolls the asked level mostly from half the Prestige tier\'s top to the top, below half now and then (D-1264)', () => {
     const s = hall();
+    s.base.prestige.rungs = P.prestige.standings[11]![0]; s.base.prestige.held = s.base.prestige.homeHeld = tierAt(12)!; // tier 12
+    expect(askTop(s)).toBe(12);
     const top = askTop(s), half = askHalf(s), n = 4000, seen = new Map<number, number>();
     for (let i = 0; i < n; i++) { const L = rollAskedLevel(s); seen.set(L, (seen.get(L) ?? 0) + 1); }
     expect(Math.min(...seen.keys())).toBe(P.broker.minLevel);

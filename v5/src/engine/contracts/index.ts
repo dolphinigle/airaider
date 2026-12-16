@@ -17,7 +17,7 @@ import { chance, int, pick, weighted } from '../rng';
 import { err, findMerc, hashPick, idNum, newId, round1, tally, earnGold } from '../util';
 import { QUEST_GIVERS } from '../data/pools';
 import { activeNodes, activeTier, workBlock, workFits, buildingEff, dropLessons, goodValue, holderOf, homeJobsOf, lessonsOf, ownGoods, resting, unlockedGoods } from '../base';
-import { conflictCard, worldLevel, worldSquad } from '../quest/board';
+import { conflictCard, worldLevel } from '../quest/board';
 import { baseLevel, laidUp, captivePrice, gainSkillXp, goneCard, obedienceOf, organicXp, pensOpen, thingPrice } from '../roster';
 import { OFFICE, loansOf, offerById } from './read';
 import { bark } from '../quest/dialogue';
@@ -62,7 +62,7 @@ export { effTarget, stepTarget } from '../params';
 export interface OfficePay { level: number; eff: number; target: number; wp: number; gold: number }
 export function officePay(s: GameState): OfficePay {
   // D-1103 point 1014: the target is the row's tier steps (the office has no toggles): the surplus is the table's at its Effectiveness row
-  const c = P.contracts, level = worldLevel(s, worldSquad(s)), eff = buildingEff(s, OFFICE), target = stepTarget(level);
+  const c = P.contracts, level = worldLevel(s), eff = buildingEff(s, OFFICE), target = stepTarget(level);
   const wp = (c.surplusWp[Math.min(c.surplusWp.length, Math.max(1, level)) - 1] ?? 0) * (1 + eff) / (1 + target);
   return { level, eff, target, wp, gold: Math.round(wp * P.base.wpToGold) };
 }

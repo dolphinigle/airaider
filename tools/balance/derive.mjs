@@ -1078,7 +1078,11 @@ function deriveOnce(C) {
     // moment with the manpower); a level past the last main rung (Lv 21: the limit tops out at Lv 20) on the last main rung
     // P.prestige.standings counts rungs PAID (base/ladder.ts standingAt), so a change on rung k reads k + 1
     // D-1103 point 1364 (the designer: "no it SHOULD give a new title is what im saying"): the first recruit's rung gives a title too
-    pr.standingRungs = [0, pr.recruitRung + 1, ...T.STANDING_LEVELS.map(L => { const k = pr.tableMains.find(k => pr.rungPay[k] + 1e-9 >= D.reach[L - 1]); return (k ?? pr.tableMains.at(-1)) + 1; })];
+    // D-1103 point 1603: tier N (the quests' level) starts on the first rung whose landing level (the table's level where the paper pays it,
+    // between two levels by the week; point 1380) rounds to N; tier 2 on rung 0, tier 3 on the first recruit's rung (both would land on rung 0)
+    pr.landing = pr.rungPay.map(w => { if (w == null || !(w < D.reach[T.MAX_LEVEL - 1])) return T.MAX_LEVEL;
+      const i = Math.max(0, D.reach.findLastIndex(x => x <= w + 1e-9)); return r2(Math.min(T.MAX_LEVEL, i + 1 + (w - D.reach[i]) / ((D.reach[i + 1] ?? Infinity) - D.reach[i]))); });
+    pr.standingRungs = [0, 1, pr.recruitRung + 1, ...LEVELS.slice(3).map(L => pr.landing.findIndex(x => Math.round(x) >= L) + 1)];
     // D-1103 point 895 (the designer: "use the core balancing table to find the step points"): the Entrance's art tier steps at the rung due
     // when the table reaches T2, T3 and T4 (their first rows), T4's half boundary (HS) and the cap (Lv 21): the first rung priced at or over
     // the Prestige held there (the engine's entranceTier: a step once more rungs are paid than its index). Derived since the audit
@@ -1532,12 +1536,6 @@ function deriveOnce(C) {
     injuryBill: LEVELS.map(L => { const d = weeklyDiff(L), q = quest(d, L), gold = q.budget * T.WP_TO_GOLD, star = dealtStar(injuryFees, d, gold), fee = injuryFees[(star - 1) * 2]; return { L, d, star, fee, reward: Math.round(gold), ofReward: fee / gold, ofProfit: fee / (q.win * T.WP_TO_GOLD) }; }),
     innRowPerOutput: 1, // the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)
     forgeNeed: (() => { const lo = BASE(3), hi = BASE(15) * (1 + 3 * T.OLD_FORGE_MODS.tierStep + 3 * T.OLD_FORGE_MODS.upgrade); return [0, 1, 2, 3, 4].map(i => r1(lo * (hi / lo) ** (i / 4))); })(), // its own written method: 1★ a skill-3 Forger in a bare Forge, 5★ a skill-15 one with every step and upgrade
-    // D-1103 point 1380 (BT-026; D-0521: "the sizes are the balancer's"): the world level after k rungs paid is the table's level where the
-    // paper pays rung k (its week on the level reach, between two levels by the week), so the board follows the table however the rungs
-    // are spaced (the old even spread, (MAX_LEVEL - 1) / rungs a rung, lagged mid-game once the rungs followed the manpower steps); a rung
-    // the table never pays (T5's beyond rungs) reads MAX_LEVEL
-    worldByRung: pr.rungs.map((_, k) => { const w = pr.rungPay[k]; if (w == null || !(w < D.reach[T.MAX_LEVEL - 1])) return T.MAX_LEVEL;
-      const i = Math.max(0, D.reach.findLastIndex(x => x <= w + 1e-9)); return r2(Math.min(T.MAX_LEVEL, i + 1 + (w - D.reach[i]) / ((D.reach[i + 1] ?? Infinity) - D.reach[i]))); }),
     traitScale: mo.oldPoint,
   };
   // E-0380: from Lv 3: the Lv 1-2 rows' wages are paid by the opening's gold (counted on its gold ledger, the starting gold its lowest point;
@@ -1816,8 +1814,8 @@ function deriveOnce(C) {
     // (P.threats.raidWeeks, the week dealt counted), so the mean gap is 1 / p + (raidWeeks - 1) for a card left to its deadline: p = 1 / (18 - 3)
     const DEBT_WEEKS = T.DEBT_RAID_WEEKS, debtChance = 1 / (DEBT_WEEKS - (TH.raidWeeks - 1));
     // the pools a week: the types past their gates, the escape once captives are held (the Prison's tier), the rarer tickets at their Prestige
-    // tier (the world level from the rungs paid: P.quest.worldByRung, point 1380), Market Closed never in a halt week (3 of 12)
-    const rungFor = tier => { if (T.TIER_START[tier - 1] <= C.P.quest.worldBase) return 0; const k = D.misc.worldByRung.findIndex(x => Math.round(x) >= T.TIER_START[tier - 1]); return k < 0 ? 2000 : k + 1; }; // point 1380: the engine's worldFromRungs
+    // tier (P.prestige.standings, point 1603), Market Closed never in a halt week (3 of 12)
+    const rungFor = tier => { return D.prestige.standingRungs[T.TIER_START[tier - 1] - 1] ?? 2000; }; // point 1603: the Prestige tier is the quests' level
     const tierWeek = t => (rungFor(t) ? D.prestige.rungPay[rungFor(t) - 1] ?? Infinity : 0);
     const pool = (week, good) => { const W = good ? goodW : badW, G = good ? gateW.good : gateW.bad, out = {};
       for (const [k, w] of Object.entries(W)) { if (k === 'moodBad' || k === 'moodGood' || week < (G[k] ?? 0)) continue;

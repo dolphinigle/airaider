@@ -51,6 +51,9 @@ export interface EventsState {
   raidNext?: number;       // D-1127: the bandits' raid clock, the week of the next raid (set once raids first run: the Prestige held at P.threats.raidFromHeld or a faction below 0 favour, D-1153)
   listDue?: { id: string; week: number; b: { A?: string; B?: string; faction?: string; other?: string } }; // D-1103 point 1549: the list event dealt this week, its rows still to apply when the week opens
   listPast?: { id: string; week: number }[]; // D-1103 point 1540: the list's events dealt (its repeat rule), trimmed to P.events.listRepeat.high
+  queue?: string[];        // D-1103 point 1604: the must-happen events waiting, first first ('key.inn', 'tier.8'); one fires a week
+  tiersDone?: number;      // ... the highest Prestige tier whose event is queued or done (absent on an old save: the tier it stands at)
+  mustDue?: { id: string; week: number }; // ... this week's, its gift still to give when the week opens
   solo?: Record<string, number>; // D-1127: each merc's last solo moment's week (P.moments.soloGapWeeks)
 }
 

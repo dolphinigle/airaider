@@ -12,7 +12,7 @@ import {
   REGIONS, postEvent, questRegion, questStamp, spawnCondition, startHpShare, yearView,
 } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
-import { worldLevel, worldSquad } from '../src/engine/quest/board';
+import { worldLevel } from '../src/engine/quest/board';
 import { effTarget } from '../src/engine/contracts';
 import { workW } from '../src/engine/params';
 import { LOCATIONS } from '../src/engine/data/locations';
@@ -471,7 +471,7 @@ describe('D-1131 (D-1103 point 505): the Windfall Cart pays one or two mercs\' W
       s.quest.pair = true; // D-1103 point 925: a company this far on has filled 5 manpower once (its easy squad is 2)
       s.rng = seedRng(7);
       // D-1136: the cart's good is one of the base's own goods (ownGoods: every line's build materials since FT-048), read off its note
-      const note = dealNow(s, EVENT_BY_ID['free.goods']!, [])!, L = worldLevel(s, worldSquad(s)), merc = workW(L) * (1 + effTarget(L));
+      const note = dealNow(s, EVENT_BY_ID['free.goods']!, [])!, L = worldLevel(s), merc = workW(L) * (1 + effTarget(L));
       const [, qty, good] = /^(\d+) (.+) added to the stock\.$/.exec(note)!;
       const share = (Number(qty) * goodValue(good!)) / merc;
       expect(share, `Lv ${lv}`).toBeGreaterThanOrEqual(1 - 0.5 / merc); expect(share, `Lv ${lv}`).toBeLessThanOrEqual(2 + 0.5 / merc);

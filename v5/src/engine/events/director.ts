@@ -21,11 +21,11 @@ import { NEED_BUILDING } from '../data';
 import { FACTION_OF_RACE } from '../data/factions';
 import type { GameEvent, GameState, PastEvent, Ticket } from '../types';
 import { ESCAPE_NODE, activeNodes, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
-import { rungsPaid } from '../base/ladder';
+import { prestigeTierOf } from '../base/ladder';
 import { drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { freePens } from '../roster/captives';
 import { difficultyOdds, levelTier } from '../loot/table';
-import { hardOpen, mediumOpen, nightmareOpen, worldFromRungs, worldLevel, worldSquad } from '../quest/board';
+import { worldLevel } from '../quest/board';
 import { effTarget } from '../contracts';
 import { hash, tally } from '../util';
 import { giftItem, giveItem, itemLabel } from '../inventory';
@@ -39,13 +39,15 @@ import { genderOf } from '../relations/kin';
 import { raceWord } from '../data';
 import { postEvent, pruneLog } from './post';
 import { listWeek } from './list/fire';
+import { nextMust, postTier, queueMust } from './tiers';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
 const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
-/** The board's hardest open difficulty, as an index of DIFFS (D-1101 point 3: an event's free ticket's star odds). */
-const hardest = (s: GameState): number => (nightmareOpen(s) ? 3 : hardOpen(s) ? 2 : mediumOpen(s) ? 1 : 0);
+/** The difficulty whose star odds an event's free Unknown draws at, as an index of DIFFS: the stage of the Prestige tier (T1 easy to T4
+ *  nightmare; D-1103 point 1605: Prestige drives every reward; was the board's hardest open difficulty, D-1101 point 3). */
+const hardest = (s: GameState): number => prestigeTier(s) - 1;
 /** D-1126 (point 478): the company's Prestige tier, the tier (P.quest.tierStart) of the world level its Prestige rungs reach. */
-export const prestigeTier = (s: GameState): number => levelTier(Math.max(1, worldFromRungs(rungsPaid(s))));
+export const prestigeTier = (s: GameState): number => levelTier(prestigeTierOf(s));
 const roomFree = (s: GameState): boolean => !joinBlock(s, 'merc') && manpowerFits(s, 'merc'); // D-0813, D-0839: a free room under the manpower limit
 
 /**
@@ -145,8 +147,6 @@ function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
   s.rng = main;
 }
 
-const median = (xs: number[]): number => { const a = xs.slice().sort((x, y) => x - y); return a.length ? a[Math.floor(a.length / 2)]! : 1; };
-
 /**
  * What an event gives, when it happens (the conditions are read off it all its weeks, events/read.ts). Returns the note shown with the
  * event. Every Unknown an event gives free goes through `free`, so a rare one (rareTicket: D-0442 item 5) lands in `finds` and gets its
@@ -162,13 +162,13 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
     if (rareTicket(t)) finds.push(t);
     return ticketShown(t);
   };
-  // D-1101 point 3: an event's free Unknown draws its star at the rarity odds of the hardest quest the board deals now (easy in T1); D-1126
+  // D-1101 point 3: an event's free Unknown draws its star at the rarity odds of the Prestige tier's stage (easy in T1); D-1126
   // (point 478): a rarer version that many difficulties higher, up to the nightmare's
   const oddsAt = (step: number): number[] => difficultyOdds(DIFFS[Math.min(DIFFS.length - 1, hardest(s) + step)]!);
   const recruit = (odds: number[]): Ticket => { const star = drawStarAtOdds(s, 'recruit', odds); return newTicket(s, 'recruit', star, 1, 'inn', innLeans(s, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false); };
   const other = (kind: 'relic' | 'captive', odds: number[]): Ticket => {
     const star = drawStarAtOdds(s, kind === 'captive' ? 'captive' : 'recruit', odds);
-    return newTicket(s, kind, star, median(s.roster.mercs.map(m => m.level)), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');
+    return newTicket(s, kind, star, prestigeTierOf(s), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');
   };
   const recruits = (n: number, odds: number[]): string => { const got = Array.from({ length: n }, () => free(recruit(odds))); return n === 1 ? `Free recruit: ${got[0]} (see Unknowns).` : `${n} free recruits: ${got.join('; ')} (see Unknowns).`; };
   switch (g.kind) {
@@ -178,7 +178,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
       return `Free ${g.ticket} Unknown: ${free(other(g.ticket, odds))} (see Unknowns).`;
     }
     case 'recruits': return recruits(g.n, oddsAt(0)); // D-0603: the Inn's opening gives two
-    case 'captive': return `Free captive Unknown: ${free(newTicket(s, 'captive', g.star, median(s.roster.mercs.map(m => m.level)), 'market', [], false))} (see Unknowns).`; // D-1103 point 1218: the Prison's opening
+    case 'captive': return `Free captive Unknown: ${free(newTicket(s, 'captive', g.star, prestigeTierOf(s), 'market', [], false))} (see Unknowns).`; // D-1103 point 1218: the Prison's opening
     case 'refugees': return recruits(int(s.rng, E.refugees[0]!, E.refugees[1]!), difficultyOdds('easy')); // "low-star": the easy quests' odds
     case 'item': { const it = giftItem(s); giveItem(s, it); return `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970
     case 'goods': {
@@ -186,7 +186,7 @@ export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | un
       // base WP x (1 + the row's Effectiveness) at the board's world level (the level the quests and the Contracts Office read)
       const own = [...ownGoods(s)], good = own.length ? pick(s.rng, own) : 'wood';
       const share = E.windfallMercs[0]! + (E.windfallMercs[1]! - E.windfallMercs[0]!) * float(s.rng);
-      const level = worldLevel(s, worldSquad(s)), wp = share * workW(level) * (1 + effTarget(level));
+      const level = worldLevel(s), wp = share * workW(level) * (1 + effTarget(level));
       const qty = Math.max(1, Math.round(wp / (goodValue(good) || 1))); // D-1103 point 977: no floor on a unit's WP (a T1 unit is 0.379 WP now)
       s.stock[good] = (s.stock[good] ?? 0) + qty;
       return `${qty} ${good} added to the stock.`;
@@ -217,7 +217,9 @@ function moodPick(s: GameState, d: EventDef): { who?: string; note: string } {
 
 /** One event happens now (a director's or a milestone's): what it gives, this week's `active`, and its post (a headline). */
 function happen(s: GameState, d: EventDef, poster: 'director' | 'milestone', ev: GameEvent[]): void {
-  const found: Ticket[] = [], mood = d.mood ? moodPick(s, d) : null, note = mood?.note ?? dealNow(s, d, found);
+  const later = d.give?.kind === 'item'; // D-1103 point 1604: a consumable is given when the week opens (tiers.ts openMust): the prepared copy's Inventory is dropped
+  if (later) s.events.mustDue = { id: d.id, week: s.week };
+  const found: Ticket[] = [], mood = d.mood ? moodPick(s, d) : null, note = mood?.note ?? (later ? undefined : dealNow(s, d, found));
   s.events.active.push({ id: d.id, week: s.week, ...(note ? { note } : {}), ...(mood?.who ? { who: mood.who } : {}) });
   const c = d.condition;
   postEvent(s, { id: d.id, poster, class: d.class, star: d.star, title: d.title, line: d.flavor, good: d.good, start: true,
@@ -267,13 +269,16 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
   if (st.conds) st.conds = st.conds.filter(c => c.to >= w);
   pruneLog(s);
   st.active = [];
-  const done = (st.keysDone ??= []), keys = KEY_EVENTS.filter(k => !done.includes(k.id) && !!s.base.buildings[k.milestone.built]);
+  // D-1103 point 1604: the must-happen events queue (tiers.ts): one a week, the rest wait their turn
+  queueMust(s);
+  const done = st.keysDone!, must = nextMust(s), keys = KEY_EVENTS.filter(k => k.id === must);
+  if (must && !keys.length) postTier(s, must, ev);
   // D-0603: the milestones due this week take their targets first; D-1126: the director draws up to P.events.leadWeeks ahead
   // D-1103 point 1540: with the E-0516 list on, its roll (events/list/fire.ts) replaces the director's draw, rumours and mood roll
   if (E.list) {
     st.ahead = [];
     for (const d of keys) { happen(s, d, 'milestone', ev); done.push(d.id); }
-    listWeek(s, ev, keys.length > 0);
+    listWeek(s, ev, !!must);
     calendarWeek(s, ev);
     return;
   }

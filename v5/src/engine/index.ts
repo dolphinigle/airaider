@@ -71,7 +71,7 @@ export { ATTR_GLYPH, BASE_GLYPH, BATTLE_GLYPH, ELEMENT_GLYPH, GENDER_GLYPH, ICON
 export type { IconShape } from './data';
 export { HAZARD_FAMILY, HAZARD_KINDS, HAZARD_WORD, LOCATIONS, LOCATION_TYPES, PRIZE_HOLDS, WEATHER_LABEL, locationOf, type Curio, type HazardKind, type Location, type LocationType, type PrizeHold, type Room, type RoomCover, type RoomHost } from './data';
 export { graceLine, graceShort, graceView } from './base'; // D-1103 point 612: the Prestige grace pool
-export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungReward, rungManpower, rungsPaid, standingAt, standingOf } from './base';
+export { limitAfter, manpowerWords, nextRung, rung, rungAt, rungFor, rungReward, rungManpower, rungsPaid, prestigeTierOf, standingAt, standingOf, tierAt } from './base';
 export { DECAY_NODE, warehouseE, decayFactor, decayLevels, decayRate, decayText, goldDecay, goodDecay } from './base'; // D-0790
 export { CAPTIVE_MARKET, KIN_NODE, SHARP_NODE, EXACT_NODE, KIN_NODES } from './base'; // D-1068
 export { RELIQUARY, canHoldRelic, holderOf, relicChoices, relicHolders, relicMenuOpen, terrorOpen, relicMorale, relicOf, relicsInUse, relicWorks, takeOffPreview, thrallRelicsOpen, worksFrom } from './base'; // D-1179

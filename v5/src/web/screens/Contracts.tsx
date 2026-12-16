@@ -174,7 +174,7 @@ function BrokerHall({ s, cs, send }: Cs) {
     <div className="ct-hall" data-testid="broker">
       <h3 className="uh">⚖️ {BROKER} <Upgrades s={s} name={BROKER} cs={cs} send={send} label /></h3>
       <div className="ct-tiers">
-        <Chip size="sm" icon="🎚️" n={`Lv ${half}-${top}`} tip={['Asked levels', `new requests ask mostly Lv ${half} to ${top}, sometimes as low as Lv ${min}`, `Lv ${top} is your Prestige tier's top: more Prestige, higher asks`]} />
+        <Chip size="sm" icon="🎚️" n={`Lv ${half}-${top}`} tip={['Asked levels', `new requests ask mostly Lv ${half} to ${top}, sometimes as low as Lv ${min}`, `Lv ${top} is your Prestige tier: a higher tier, higher asks`]} />
         <Chip size="sm" icon="⚖️" n={`+${Math.round(eff * 100)}%`} tip={['Effectiveness', 'raises every new request\'s budget']} />
         <Chip size="sm" icon="↻" n={P.broker.reroll} tip={['A reroll', `${P.broker.reroll} gold: a new request next week`]} />
       </div>

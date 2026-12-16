@@ -25,8 +25,8 @@ function planAt(week: number): GameState {
   return s;
 }
 
-/** D-1103 points 1358, 1364: the rungs paid at a standing change (the third standing, after Nobodies and Hired Swords) */
-const NEW = P.prestige.standings[2]![0];
+/** D-1103 points 1358, 1364: the rungs paid at a standing change (tier 4, D-1103 point 1603) */
+const NEW = P.prestige.standings[3]![0];
 
 describe('report XP (D-0540)', () => {
   const s0 = planAt(3);
@@ -278,7 +278,7 @@ describe('the report\'s talk in topic sections (D-0590, D-0600, D-1180)', () => 
     expect(t.prestige![0]!.parts).toContainEqual({ icon: '👥', n: '7' });
     expect(t.prestige![1]).toMatchObject({ kind: 'next' });
     for (const f of Object.values(t).flat()) expect(f.kind, f.text).toBeTruthy();
-    expect(t.prestige![0]!.text).toBe(`◆ 120 reached: a new standing, ${standingAt(NEW).name}; the manpower limit rises to 7; reward: a 2★ box`);
+    expect(t.prestige![0]!.text).toBe(`◆ 120 reached: Prestige tier 4, ${standingAt(NEW).name}: quests are now Lv 4; the manpower limit rises to 7; reward: a 2★ box`);
     expect(t.prestige![1]!.text).toMatch(/^Next: ◆ \d+, /);
     r.topics = t; s.phase = 'report'; s.screen = { name: 'report' };
     const text = renderScreen(s, textChoices(s));
@@ -342,9 +342,9 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(lines.slice(at + 1, at + 3).some(l => l.startsWith(`    ${m.name}: `))).toBe(true);
   });
   it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of (D-0782; D-1103 point 1184: a step inside one is not), a section\'s room at most (D-1180)', () => {
-    expect(standingAt(0)).toMatchObject({ name: 'Nobodies', index: 0, height: 'one of the lowest' });
-    expect(standingAt(NEW).name).toBe('A Name in the Village'); // D-1103 points 1358, 1364: Hired Swords at the recruit's rung, then this
-    expect(standingAt(100)).toMatchObject({ name: 'Legends of the Age', height: 'among the highest' });
+    expect(standingAt(0)).toMatchObject({ name: 'Strays', index: 0, height: 'one of the lowest' });
+    expect(standingAt(NEW).name).toBe('Sellswords'); // D-1103 point 1603: tier 4
+    expect(standingAt(100)).toMatchObject({ name: 'Legends Tier 1', height: 'among the highest' });
     const s = plainWeek();
     while (s.roster.mercs.length < 7) s.roster.mercs.push({ ...clone(s.roster.mercs[0]!), id: `mx${s.roster.mercs.length}` });
     s.base.prestige.rungs = NEW;

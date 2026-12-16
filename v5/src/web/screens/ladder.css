@@ -17,6 +17,8 @@
 .ld-ic { font-family: "Game Emoji", var(--body); }
 .ld-reward { flex: 1 1 10em; min-width: 0; overflow-wrap: anywhere; }
 .ld-mp { padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--ok-soft); border: 1px solid var(--ok); color: var(--ok); font-weight: 700; white-space: nowrap; }
+.ld-ql { padding: 0 var(--s2); border-radius: var(--r-pill); background: var(--warn-soft); border: 1px solid var(--warn); color: var(--ink); font: 700 var(--t-xs) var(--body); white-space: nowrap; }
+.ld-mpnext.ld-tier { border-color: var(--warn); background: var(--warn-soft); }
 .ld-when { color: var(--muted); font-family: var(--mono); font-size: var(--t-xs); white-space: nowrap; }
 .ld-row.paid { color: var(--muted); }
 .ld-row.paid .ld-mark { color: var(--ok); }

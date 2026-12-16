@@ -71,8 +71,31 @@ export const rungReward = (r: Rung, note = false): string => `${r.text}${note &&
 /** D-1200 (Claude's): the n-th cycle prize (0-based) also pays decoration n + 1, in catalogue order, while the catalogue lasts: no balance number moves. */
 const withDecor = (r: Rung, n: number): Rung => (n < DECOR.length ? { ...r, decor: n + 1 } : r);
 
+/**
+ * D-1103 point 1604: each tier's event brings its tier's big prize: the rung a tier starts on and the first prize rung of that tier swap
+ * rewards (none moves more than a few rungs; tier 2 has no prize rung). The manpower stays on its rung.
+ */
+const swaps = (): Map<number, number> => {
+  const m = new Map<number, number>(), T = P.prestige.standings, big = (j: number): boolean => isMainRung(j) || isRecruitRung(j);
+  for (let i = 1; i < T.length; i++) {
+    const a = T[i]![0] - 1, end = T[i + 1] ? T[i + 1]![0] - 1 : P.prestige.ladder.rungs.length;
+    for (let j = a; j < end; j++) if (big(j)) { if (j !== a) { m.set(a, j); m.set(j, a); } break; }
+  }
+  return m;
+};
+let swapOf: Map<number, number> | null = null, swapFrom: unknown = null;
+const srcRung = (k: number): number => { if (!swapOf || swapFrom !== P.prestige.standings) { swapOf = swaps(); swapFrom = P.prestige.standings; } return swapOf.get(k) ?? k; };
+
+/** The tiers whose events count as done on a save from before them (point 1604), at `paid` rungs: every tier it has, but the last one when its
+ *  big prize (now its event's) was still ahead. */
+export const tiersDoneAt = (paid: number): number => { const i = standingAt(paid).index; return i > 0 && srcRung(P.prestige.standings[i]![0] - 1) >= paid ? i : i + 1; };
+
 /** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {
+  const j = srcRung(k), r = rungAs(j);
+  return j === k ? r : { ...r, index: k, at: rungAt(k) };
+}
+function rungAs(k: number): Rung {
   const r = rungBase(k);
   if (!r.prize) return r;
   // D-1103 point 1358: a main rung also pays its big extra, when the table names one (a skill raise at a star cap's cusp, a rare copy)
@@ -112,7 +135,7 @@ function rungBase(k: number): Rung {
 export function firstRelicRung(): number {
   const L = P.prestige.ladder;
   if (!L.prizes.includes('relic')) return -1;
-  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && !isRecruitRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return k;
+  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && !isRecruitRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return srcRung(k);
   return -1;
 }
 
@@ -159,8 +182,8 @@ export function rungsReached(s: GameState): number {
   return k;
 }
 
-/** D-0629: the company's standing at `rungs` rungs paid: its name, its place (0 the lowest) and how high it is in words (no digits:
- *  the report prompt says it). The names and bands are P.prestige.standings. */
+/** D-0629, D-1103 point 1603: the company's Prestige tier at `rungs` rungs: its name, its place (0 the lowest: tier 1) and how high it is in
+ *  words (no digits: the report prompt says it). The names and bands are P.prestige.standings. */
 export interface Standing { name: string; index: number; height: string }
 export function standingAt(rungs: number): Standing {
   const t = P.prestige.standings;
@@ -169,7 +192,12 @@ export function standingAt(rungs: number): Standing {
   const q = i / Math.max(1, t.length - 1);
   return { name: t[i]![1], index: i, height: q < 0.25 ? 'one of the lowest' : q < 0.55 ? 'a middling one' : q < 0.8 ? 'a high one' : 'among the highest' };
 }
-export const standingOf = (s: GameState): Standing => standingAt(rungsPaid(s));
+/** D-1103 point 1603: the tier the Prestige held reaches now (rungsReached): it falls when Prestige does ("you can control the level if too high by reducing prestige"). */
+export const standingOf = (s: GameState): Standing => standingAt(rungsReached(s));
+/** D-1103 point 1603: the Prestige tier now, 1 the lowest: the level the quests are made at. */
+export const prestigeTierOf = (s: GameState): number => standingOf(s).index + 1;
+/** The Prestige held at which tier `n` starts (0 for tier 1; null past the last open one). */
+export const tierAt = (n: number): number | null => { const x = P.prestige.standings[n - 1]; return !x ? null : x[0] ? rungAt(x[0] - 1) : 0; };
 
 // ------------------------------------------------------------ the box rungs (D-1099 point 4)
 
@@ -189,7 +217,7 @@ function claimBoxes(s: GameState, ev: GameEvent[], lines: string[], old: boolean
   if (old && p.boxes == null) p.boxes = boxRungs().filter(b => b.at <= p.held).length; // an older save: the box rungs its held passed, silently (as rungsPaid)
   for (let b = boxRung(boxesPaid(s)); b && b.at <= p.held; b = boxRung(boxesPaid(s))) {
     p.boxes = b.index + 1;
-    const box = openBox(s, b.star, b.worth, { level: medianLevel(s), from: 'prestige' });
+    const box = openBox(s, b.star, b.worth, { level: prizeLevel(rungsPaid(s)), from: 'prestige' });
     box.prestige = { at: b.at, standing: standingOf(s).name }; // D-1102 point 9: its reveal opens with the milestone, as a rung's popup
     const text = `Prestige ${b.at} reached: ${b.text}, opened.`;
     lines.push(text);
@@ -218,55 +246,68 @@ export function nextRung(s: GameState): RungView & { held: number; next: RungVie
   return { ...view(r), held, next: r.prize ? null : view(rungFor(s, j)) };
 }
 
-/** The roster's median level: a prize ticket's and relic's level. */
-const medianLevel = (s: GameState): number => { const xs = s.roster.mercs.map(m => m.level).sort((a, b) => a - b); return xs.length ? xs[Math.floor(xs.length / 2)]! : 1; };
+/** A prize's level at `rungs` rungs paid: the Prestige tier it brings (D-1103 point 1605; was the roster's median level). */
+const prizeLevel = (rungs: number): number => standingAt(rungs).index + 1;
+
+/**
+ * Pay rung k's reward (its box, gold, consumable, relic or Unknown, its extras and decoration): what it paid for the popup, where it went in
+ * words. claimRungs pays a rung as Prestige reaches it; D-1103 point 1604: the rung a new tier starts on pays with the tier's event.
+ */
+export function payRung(s: GameState, k: number, ev: GameEvent[]): { reward: string; where: string; paid: RungPaid } {
+  const r = rungFor(s, k);
+  let where = '', find: (() => void) | null = null;
+  const paid: RungPaid = { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s) }; // D-0593: the popup's display; D-0815: the new manpower limit
+  if (r.kind === 'box') {
+    // D-1099 points 8, 25: opened on the spot, its contents to the base, its gold paid
+    const box = openBox(s, r.star, r.worth ?? 0, { level: prizeLevel(k + 1), from: 'prestige' });
+    earnGold(s, grantDrops(s, [{ kind: 'box', box, value: r.worth ?? 0, tier: Math.max(0, Math.round((r.star - 1) * 2) + 1) }], ev));
+    paid.detail = 'opened at once';
+  } else if (r.kind === 'gold') {
+    earnGold(s, r.amount); // D-1103 point 333
+    paid.detail = 'added to your gold';
+  } else if (r.kind === 'item') {
+    giveItem(s, r.item!);
+    const orb = isOrb(r.item!), open = orb ? !!s.base.buildings[RELIQUARY] : inventoryOpen(s); // D-1237: an orb is used on the Relic menu
+    where = open ? (orb ? ' (see Relics)' : ' (see Inventory)') : orb ? ` (kept until you build the ${RELIQUARY})` : ' (kept until you build a Warehouse)';
+    paid.detail = open ? (orb ? 'use it on the Relic menu' : 'use it from the Inventory') : orb ? `kept until you build the ${RELIQUARY}` : 'kept until you build a Warehouse';
+  } else if (r.kind === 'relic') {
+    // D-1027, D-1237: a relic prize is a finished relic at the prize star, its mods rolled
+    const x = prizeRelic(s, r.star, prizeLevel(k + 1));
+    const go = s.base.buildings[RELIQUARY] ? 'give it on the Relic menu' : `it waits in the stock until the ${RELIQUARY} opens the Relic menu`;
+    where = ` (see Stock): ${x.name}, a ${x.type}`;
+    Object.assign(paid, { type: x.type, detail: `${x.name}, a ${x.type}: ${go}` });
+    find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type}: ${go}.`);
+  } else {
+    // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
+    // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's. D-1027: a relic Unknown carries no promised lean
+    const relic = r.kind === 'relicUnknown', t = newTicket(s, relic ? 'relic' : r.kind as 'recruit' | 'captive', r.star, prizeLevel(k + 1), 'prestige', relic ? [] : [promiseLean(s.rng, r.star)]);
+    s.roster.tickets.push(t);
+    prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
+    tally(s, 'unknown');
+    where = ' (see Unknowns)';
+    paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
+    if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
+  }
+  for (const x of r.extra ?? []) giveItem(s, x); // D-1103 point 1358: the main rung's raise or rare copy, to the Inventory
+  if (r.decor) { s.base.hold.chest.push(r.decor); paid.decor = r.decor; paid.detail = `${paid.detail}; ${decorName(r.decor)} waits in the chest: place it in the hold`; } // D-1200
+  find?.();
+  return { reward: rungReward(r), where, paid };
+}
 
 /** Step 3b, after the recount: pay every rung held now reaches (a big jump pays each rung it crosses, in order). */
 export function claimRungs(s: GameState, ev: GameEvent[]): string[] {
   const p = s.base.prestige, lines: string[] = [], old = p.rungs == null;
   let k = rungsPaid(s);
+  (s.events ??= { active: [], past: [] }).tiersDone ??= tiersDoneAt(k);
   while (rungAt(k) <= p.held && k < RUNG_GUARD()) {
     const r = rungFor(s, k);
-    let where = '', find: (() => void) | null = null;
-    const paid: RungPaid = { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s) }; // D-0593: the popup's display; D-0815: the new manpower limit
-    if (r.kind === 'box') {
-      // D-1099 points 8, 25: opened on the spot, its contents to the base, its gold paid
-      const box = openBox(s, r.star, r.worth ?? 0, { level: medianLevel(s), from: 'prestige' });
-      earnGold(s, grantDrops(s, [{ kind: 'box', box, value: r.worth ?? 0, tier: Math.max(0, Math.round((r.star - 1) * 2) + 1) }], ev));
-      paid.detail = 'opened at once';
-    } else if (r.kind === 'gold') {
-      earnGold(s, r.amount); // D-1103 point 333
-      paid.detail = 'added to your gold';
-    } else if (r.kind === 'item') {
-      giveItem(s, r.item!);
-      const orb = isOrb(r.item!), open = orb ? !!s.base.buildings[RELIQUARY] : inventoryOpen(s); // D-1237: an orb is used on the Relic menu
-      where = open ? (orb ? ' (see Relics)' : ' (see Inventory)') : orb ? ` (kept until you build the ${RELIQUARY})` : ' (kept until you build a Warehouse)';
-      paid.detail = open ? (orb ? 'use it on the Relic menu' : 'use it from the Inventory') : orb ? `kept until you build the ${RELIQUARY}` : 'kept until you build a Warehouse';
-    } else if (r.kind === 'relic') {
-      // D-1027, D-1237: a relic prize is a finished relic at the prize star, its mods rolled
-      const x = prizeRelic(s, r.star, medianLevel(s));
-      const go = s.base.buildings[RELIQUARY] ? 'give it on the Relic menu' : `it waits in the stock until the ${RELIQUARY} opens the Relic menu`;
-      where = ` (see Stock): ${x.name}, a ${x.type}`;
-      Object.assign(paid, { type: x.type, detail: `${x.name}, a ${x.type}: ${go}` });
-      find = () => pushFind(ev, 'prize', 'relic', r.star, x.id, `${x.name}, a ${x.type}: ${go}.`);
-    } else {
-      // roster's promiseLean (Claude's reading of D-0464 item 3 with D-0466): a "3★ recruit" prize carries a Guaranteed 3★ skill lean, so its
-      // computed star is at least the rung's; the rest of its leans are dealt at that quality as any ticket's. D-1027: a relic Unknown carries no promised lean
-      const relic = r.kind === 'relicUnknown', t = newTicket(s, relic ? 'relic' : r.kind as 'recruit' | 'captive', r.star, medianLevel(s), 'prestige', relic ? [] : [promiseLean(s.rng, r.star)]);
-      s.roster.tickets.push(t);
-      prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
-      tally(s, 'unknown');
-      where = ' (see Unknowns)';
-      paid.detail = `Lv ${t.level}: reveal it on Unknowns`;
-      if (r.prize) find = () => pushFind(ev, 'prize', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}): reveal it on Unknowns.`);
-    }
-    for (const x of r.extra ?? []) giveItem(s, x); // D-1103 point 1358: the main rung's raise or rare copy, to the Inventory
-    if (r.decor) { s.base.hold.chest.push(r.decor); paid.decor = r.decor; paid.detail = `${paid.detail}; ${decorName(r.decor)} waits in the chest: place it in the hold`; } // D-1200
     (p.paidLog ??= [])[k] = { week: s.week, reward: rungReward(r) }; // the Ladder view's past rungs: the week and what it paid
+    // D-1103 point 1604: the rung a new tier starts on keeps its reward for the tier's event (events/tiers.ts), queued for the weeks ahead
+    const later = standingAt(k + 1).index + 1 > s.events.tiersDone!;
+    const { where, paid } = later ? { where: ' (it comes with the new tier\'s event)', paid: { at: r.at, reward: rungReward(r), prize: r.prize, kind: r.kind, star: r.star, limit: limitAfter(k, s), later: true as const, detail: 'it comes with the new tier\'s event' } } : payRung(s, k, ev);
     const text = `Prestige ${r.at} reached: ${r.text}${where}${decorText(r)}. The manpower limit rises to ${Math.round(limitAfter(k, s) * 100) / 100}.`; // D-0815
     lines.push(text);
     ev.push({ t: 'prestige', held: p.held, inUse: 0, milestone: true, text, rung: paid });
-    find?.();
     k++;
   }
   p.rungs = k;

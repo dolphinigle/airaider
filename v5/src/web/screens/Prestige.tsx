@@ -60,7 +60,7 @@ function Rungs({ pb, max }: { pb: PrestigeBar; max: number }) {
     <span className="pr-rungs" aria-hidden="true">
       {pb.rungs.map(r => (
         <span key={r.index} className={`pr-rung${r.paid ? ' paid' : ''}${r.at === pb.next.at ? ' next' : ''}${r.prize ? ' prize' : ''}${r.standing ? ' rise' : ''}`} data-testid={r.standing ? 'rung-rise' : undefined}
-          style={{ left: `${Math.min(100, (100 * r.at) / max)}%` }} {...tip([`${P_ICON} ${r.at}`, r.standing ? `🏅 a new standing: ${r.standing}` : null, r.reward, `${manpowerWords(r.manpower)} (to ${mpText(r.limit)})`, r.paid ? 'paid' : r.prize ? '🎁 a big prize' : null])}>
+          style={{ left: `${Math.min(100, (100 * r.at) / max)}%` }} {...tip([`${P_ICON} ${r.at}`, r.standing ? `🏅 tier ${r.tier}, ${r.standing}: quests Lv ${r.tier}` : null, r.reward, `${manpowerWords(r.manpower)} (to ${mpText(r.limit)})`, r.paid ? 'paid' : r.prize ? '🎁 a big prize' : null])}>
           <span className="pr-ricon">{r.standing && !r.paid ? '🏅' : r.icon}</span>
           <span className="pr-rat">{r.at}</span>
         </span>
@@ -109,8 +109,8 @@ function Ladder({ s }: { s: GameState }) {
     if (r.index < hidden) continue;
     if (r.state === 'next') items.push(
       <li key="held" className="ld-held" data-testid="ladder-held"><span className="ld-mark" aria-hidden="true">●</span>
-        <b className="ld-at"><span className="pr-dia" aria-hidden="true">{P_ICON}</span>{num(v.held)}</b><span>held now · 🏅 {v.standing}</span></li>);
-    if (r.standing) items.push(<li key={`st${r.index}`} className={`ld-stand ${r.state}`}>🏅 {r.standing}{r.state === 'paid' ? '' : ` at ${P_ICON}${r.at}`}</li>);
+        <b className="ld-at"><span className="pr-dia" aria-hidden="true">{P_ICON}</span>{num(v.held)}</b><span>held now · 🏅 Tier {v.tier} · {v.standing}</span></li>);
+    if (r.standing) items.push(<li key={`st${r.index}`} className={`ld-stand ${r.state}`} data-testid="ladder-tier">🏅 Tier {r.tier} · {r.standing}{r.state === 'paid' ? '' : ` at ${P_ICON}${r.at}`} <span className="ld-ql">⚔️ Quests Lv {r.tier}</span></li>);
     items.push(<LadderLine key={r.index} r={r} />);
     // D-1099 point 4: a box rung between this rung and the next
     const nextAt = v.rows[v.rows.indexOf(r) + 1]?.at ?? Infinity;
@@ -122,13 +122,14 @@ function Ladder({ s }: { s: GameState }) {
       </li>);
   }
   return (
-    <Panel className="ld" icon="🪜" title="The ladder" testid="ladder" right={<span className="ld-standing">🏅 {v.standing}</span>}>
+    <Panel className="ld" icon="🪜" title="The ladder" testid="ladder" right={<span className="ld-standing">🏅 Tier {v.tier} · {v.standing}</span>}>
       <p className="ld-sum" data-testid="ladder-summary">{v.summary}</p>
+      <p className="ld-mpnext ld-tier" data-testid="ladder-tier-now">⚔️ {v.tierText}</p>{/* D-1103 point 1603 (the designer: "DO indicate in the prestige ladder whenever quest level increases") */}
       <p className={`ld-mpnext${mp ? '' : ' none'}`} data-testid="ladder-manpower">
         {mp ? <>👥 New manpower at <b>{P_ICON}{mp.at}</b>: +{mpText(mp.adds)}, limit {mpText(v.limit)} → {mpText(mp.limit)} · {num(mp.left)} Prestige to go{mp.rungs > 1 ? `, ${mp.rungs} rungs up` : ', the next rung'}{v.manpowerLater.length > 0 && <> · then limit {v.manpowerLater.map(x => `${mpText(x.limit)} at ${P_ICON}${x.at}`).join(', ')}</>}</> : <>👥 No rung left on the ladder adds manpower (limit {mpText(v.limit)})</>}
       </p>
       {hidden > 0 && <button type="button" className="btn small ld-more" data-testid="ladder-earlier" onClick={() => setAll(true)}>Show {hidden} earlier rung{hidden === 1 ? '' : 's'} paid</button>}
-      <ol className="ld-list">{items}</ol>
+      <ol className="ld-list">{items}{v.locked && <li className="ld-stand ahead" data-testid="ladder-locked">🔒 Tiers {v.locked.from} to {v.locked.to} · the late game, not open yet</li>}</ol>
     </Panel>
   );
 }
@@ -151,7 +152,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
       <ScreenHead title="Prestige" icon={P_ICON} cs={cs} send={send} />
       <Panel className="pr-head" testid="prestige-track">
         <div className="pr-top">
-          <span className="pr-standing" data-testid="prestige-standing" {...tip(['Standing', standingOf(s).height])} tabIndex={0}>🏅 {standingOf(s).name}</span>{/* D-0629 */}
+          <span className="pr-standing" data-testid="prestige-standing" {...tip(['Prestige tier', standingOf(s).height, `quests are made at Lv ${standingOf(s).index + 1}`])} tabIndex={0}>🏅 Tier {standingOf(s).index + 1} · {standingOf(s).name} · ⚔️ Quests Lv {standingOf(s).index + 1}</span>{/* D-0629, D-1103 point 1603 */}
           {(pb.open || pb.held > 0 || pb.projected > 0) ? <span className="pr-proj" data-testid="prestige-projected" {...tip(keyTip)} tabIndex={0}><span className="pr-dia" aria-hidden="true">{P_ICON}</span><Delta from={pb.held} to={pb.projected} /></span> : <span />}
           <span className={`pr-key${short ? ' neg' : ''}`} data-testid="prestige-free" tabIndex={0} {...tip(keyTip)}>
             <span className="pr-dia" aria-hidden="true">{P_ICON}</span><b>{num(pb.open ? pb.free : pb.held)}</b>{pb.open && <span className="pr-word">{short ? 'short' : 'free'}</span>}
@@ -168,7 +169,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
           <b className="pr-dia">{P_ICON}{g.at}</b><span>{g.reward}</span>
           <span className="pr-man" data-testid="next-rung-manpower">👥 {g.manpower > 0 ? `${manpowerWords(g.manpower)} (to ${mpText(g.limit)})` : nextManpowerText(ladderView(s).manpower) || 'no more manpower on the ladder'}</span>
           <span className="pr-left" {...tip(['To go', `now ${num(g.left)}`, `after this week ${num(after)}`])}>{after > 0 ? `${num(after)} to go after this week` : 'reached this week'}</span>
-          {(() => { const up = pb.rungs.find(r => r.standing && !r.paid); return up ? <span className="pr-later" data-testid="next-standing" {...tip(['Next standing', `${P_ICON}${up.at}: ${up.standing}`, up.reward])}>🏅 {up.standing} at {P_ICON}{up.at}</span> : null; })()}{/* D-1103 point 1452 (was the next big prize) */}
+          {(() => { const up = pb.rungs.find(r => r.standing && !r.paid); return up ? <span className="pr-later" data-testid="next-standing" {...tip([`Tier ${up.tier}: ${up.standing}`, `at ${P_ICON}${up.at}`, `quests rise to Lv ${up.tier}`, up.reward])}>🏅 Tier {up.tier} at {P_ICON}{up.at}: quests Lv {up.tier}</span> : null; })()}{/* D-1103 point 1452 (was the next big prize) */}
         </div>
       </Panel>
       <div className="pr-tiles" data-testid="prestige-sources">

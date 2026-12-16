@@ -30,8 +30,7 @@ import { TARGET_KINDS } from '../quest/board';
 import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
 import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
 import { goldShare, levelTier } from '../loot/table';
-import { worldFromRungs } from '../quest/board';
-import { rungsPaid } from '../base/ladder';
+import { prestigeTierOf } from '../base/ladder';
 import { clientOf, sideClient } from './index';
 import { broughtBy, dealFactionName, favourWords, payFavour, rollDeal, senderOf, stampDeal } from '../factions';
 
@@ -49,12 +48,9 @@ export const brokerOpen = (s: GameState): boolean => { const b = s.base.building
 export const newBroker = (): BrokerState => ({ requests: [], lean: [], taken: { captive: 0, gold: 0 } });
 /** The open requests on the board, with their place number (the choice ids' n). */
 export const openRequests = (s: GameState): { r: BrokerRequest; n: number }[] => (s.broker?.requests ?? []).flatMap((r, i) => (r.status === 'open' ? [{ r, n: i + 1 }] : []));
-/** D-1263: the asked levels' top, the top level of the company's Prestige tier (D-1126's tier of the world level its rungs reach;
- *  P.quest.tierStart), never below P.broker.minLevel. */
-export const askTop = (s: GameState): number => {
-  const t = levelTier(Math.max(1, worldFromRungs(rungsPaid(s)))), next = P.quest.tierStart[t];
-  return Math.max(P.broker.minLevel, next ? next - 1 : P.roster.maxLevel);
-};
+/** The asked levels' top: the Prestige tier, the level the quests are made at (D-1103 point 1605; was the top level of the tier's stage,
+ *  D-1263), never below P.broker.minLevel. */
+export const askTop = (s: GameState): number => Math.max(P.broker.minLevel, prestigeTierOf(s));
 /** D-1264's floor of the usual range: half the top, rounded up (never below P.broker.minLevel). */
 export const askHalf = (s: GameState): number => Math.max(P.broker.minLevel, Math.ceil(askTop(s) / 2));
 /** D-1264 (the designer: "the asked levels should be random, mostly from half to max. below half is possible but rare"): a new request's
@@ -260,7 +256,7 @@ export function brokerLines(s: GameState): string[] {
   return captiveLines(s);
 }
 function captiveLines(s: GameState): string[] {
-  const out = [`${BROKER}: new requests ask Lv ${P.broker.minLevel} to ${askTop(s)} (your Prestige tier's top), mostly Lv ${askHalf(s)} and up · the Hall's Effectiveness +${Math.round(buildingEff(s, BROKER) * 100)}% raises every new budget${brokerTargeting(s) ? ` · loot leans: ${s.broker?.lean.join(', ') || 'none'}` : ''} · a reroll costs ${P.broker.reroll} gold`];
+  const out = [`${BROKER}: new requests ask Lv ${P.broker.minLevel} to ${askTop(s)} (your Prestige tier), mostly Lv ${askHalf(s)} and up · the Hall's Effectiveness +${Math.round(buildingEff(s, BROKER) * 100)}% raises every new budget${brokerTargeting(s) ? ` · loot leans: ${s.broker?.lean.join(', ') || 'none'}` : ''} · a reroll costs ${P.broker.reroll} gold`];
   if (!pensOpen(s)) out.push('  No requests: captive buyers come once the pens (the Prison) stand.');
   else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new requests.`);
   for (const { r, n } of openRequests(s)) {

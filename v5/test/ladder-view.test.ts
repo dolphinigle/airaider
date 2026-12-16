@@ -2,7 +2,8 @@
 // tiers youve unlocked", "and make it clear when you can get new manpower"): ladderView (both UIs), nextManpower, the text UI's
 // `show ladder` and the manpower hints.
 import { describe, expect, it } from 'vitest';
-import { LADDER_AHEAD, MANPOWER_AHEAD, P, ladderView, limitLines, manpowerLimit, manpowerView, newGame, nextManpower, nextManpowerText, rungAt, rungFor, rungManpower, standingAt } from '../src/engine';
+import { LADDER_AHEAD, MANPOWER_AHEAD, P, ladderView, limitLines, manpowerLimit, manpowerView, newGame, nextManpower, nextManpowerText, rungAt, rungFor, rungManpower, prestigeTierOf, standingAt, tierAt } from '../src/engine';
+import { makeBoard, worldLevel } from '../src/engine/quest/board';
 import { claimRungs, isMainRung, isRecruitRung } from '../src/engine/base';
 import type { GameEvent, GameState } from '../src/engine/types';
 import { header, renderScreen } from '../src/cli/screen';
@@ -38,7 +39,7 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
       expect(r.limit).toBeCloseTo(P.prestige.manpower.base + Array.from({ length: r.index + 1 }, (_, k) => rungManpower(k)).reduce((a, b) => a + b, 0));
       expect(r.standing).toBe(standingAt(r.index + 1).index !== standingAt(r.index).index ? standingAt(r.index + 1).name : null);
     }
-    expect(v.rows[P.prestige.ladder.recruitRung]!.standing).toBe(P.prestige.standings[1]![1]); // D-1103 point 1364: the first recruit's rung makes the company "Hired Swords"
+    expect(v.rows[P.prestige.ladder.recruitRung]!.standing).toBe(P.prestige.standings[2]![1]); // D-1103 point 1603: the first recruit's rung is tier 3's
   });
 
   it('paid rungs: ✓ with the week each paid and what it paid (the paid record), the next rung after them', () => {
@@ -85,6 +86,28 @@ describe('ladderView: every rung paid, Prestige held, the rungs ahead', () => {
   });
 });
 
+describe('D-1103 point 1603: the Prestige tier is the quests\' level', () => {
+  it('every tier starts where its level lands, one a level; the board is made at the tier held, whatever the squad fights at, and falls with Prestige', () => {
+    const T = P.prestige.standings;
+    expect(T).toHaveLength(21);
+    expect(T.length + P.prestige.lockedTiers.length).toBe(30);
+    for (let i = 1; i < T.length; i++) expect(T[i]![0]).toBeGreaterThan(T[i - 1]![0]);
+    const s = newGame({ seed: 1 });
+    expect([prestigeTierOf(s), worldLevel(s)]).toEqual([1, 1]);
+    s.base.prestige.held = tierAt(18)!;
+    pay(s);
+    expect([prestigeTierOf(s), worldLevel(s)]).toEqual([18, 18]); // Lv 1 starters: no clamp
+    expect(makeBoard(s).map(q => q.level)).toEqual(makeBoard(s).map(() => 18));
+    const v = ladderView(s);
+    expect(v.nextTier).toMatchObject({ tier: 19, at: tierAt(19) });
+    expect(v.rows.find(r => r.tier === 19)).toMatchObject({ at: tierAt(19), standing: T[18]![1] });
+    expect(v.locked).toMatchObject({ from: 22, to: 30 });
+    s.base.prestige.held = tierAt(10)!; s.base.prestige.homeHeld = undefined;
+    expect(worldLevel(s)).toBe(10);
+    expect(ladderView(s).tierText).toContain('Prestige fell from tier 18');
+  });
+});
+
 describe('new manpower named wherever manpower shows', () => {
   it('manpowerView.next is the next rung that adds manpower (not merely the next rung); limitLines and the text header name it', () => {
     const s = newGame({ seed: 1 });
@@ -114,7 +137,7 @@ describe('text UI: `show ladder` and the Prestige screen', () => {
     pay(s);
     s.screen = { name: 'prestige' } as GameState['screen'];
     const v = ladderView(s), out = renderScreen(s, [], ['ladder']), mp = v.manpower!;
-    expect(out).toContain(`The ladder (standing: ${v.standing})`);
+    expect(out).toContain(`The ladder (Prestige tier ${v.tier}: ${v.standing})`);
     expect(out).toContain(v.summary);
     expect(out).toContain(`👥 New manpower at ◆${mp.at}: +${mp.adds}, limit ${v.limit} → ${mp.limit}`);
     const R = P.prestige.ladder.recruitRung; // D-1103 point 1365: the first prize paid is the recruit's rung, with the first +1
@@ -122,7 +145,7 @@ describe('text UI: `show ladder` and the Prestige screen', () => {
     expect(out).toContain(`  ● ◆${rungAt(K)} held now · 🏅 ${v.standing}`);
     expect(out).toContain(`    ▶ ◆${rungAt(K + 1)} ${v.rows[K + 1]!.reward} · ${rungAt(K + 1) - rungAt(K)} to go`);
     expect(out).toContain(`    · ◆${mp.at} ${v.rows[mp.index]!.prize ? '🎁 ' : ''}${v.rows[mp.index]!.reward} · 👥 +${mp.adds} → limit ${mp.limit} · ${mp.left} to go`);
-    for (const r of v.rows.filter(x => x.standing)) expect(out).toContain(`  🏅 ${r.standing}`);
+    for (const r of v.rows.filter(x => x.standing)) expect(out).toContain(`  🏅 Tier ${r.tier}: ${r.standing} · quests Lv ${r.tier}`);
     expect(out).not.toContain('Prestige sources');      // `show ladder` prints the ladder alone
     expect(renderScreen(s, [])).toContain(v.summary);   // the whole Prestige screen carries it too
   });

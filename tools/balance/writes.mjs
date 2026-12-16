@@ -57,7 +57,7 @@ export function writes(D, C) {
     { path: 'prestige.buildingMaxW', value: r2(D.prestige.buildingMax / T.POINTS_PER_WP), cite: `${doc('prestige')}: a staffed Prestige building's work at Lv ${T.MAX_LEVEL} with every source (the unique bonus's scale)`, from: A },
     { path: 'prestige.ladder.rungs', value: D.prestige.rungs, perLine: 10, cite: `${doc('prestige')}: D-1103 point 1358: [Prestige held, manpower]: a main rung (+1) at each +1 of the key table's manpower at the Prestige held then (convex), ${T.SUB_RUNGS} sub rungs evenly between; no gap shrinks`, from: A },
     { path: 'prestige.ladder.recruitRung', value: D.prestige.recruitRung, cite: `${doc('prestige')}: D-1103 point 1362: the first recruit's own rung (the firstStar recruit Unknown), paid in week ${T.RECRUIT_WEEKS.join('-')}` },
-    { path: 'prestige.standings', value: D.prestige.standingRungs.map((k, i) => [k, T.STANDING_NAMES[i]]), cite: `${doc('prestige')}: D-1103 points 1358, 1364: the start, a change on the first recruit's rung, and one on the first main rung paid at or after Lv ${T.STANDING_LEVELS.join(' / ')}` },
+    { path: 'prestige.standings', value: D.prestige.standingRungs.map((k, i) => [k, T.STANDING_NAMES[i]]), cite: `${doc('prestige')}: D-1103 point 1603: tier N's first rung` },
     { path: 'prestige.manpower.base', value: D.prestige.manpowerBase, cite: `${doc('prestige')}: the Lv 1 row's manpower`, from: A },
     { path: 'prestige.purchase', value: h, cite: `${doc('time')}: the Prestige any Prestige-holding purchase of a tier holds (research by its build tier, a capped slot by its copy's tier)` },
     // ---- mercs
@@ -101,9 +101,6 @@ export function writes(D, C) {
     { path: 'roster.ticketIrPerWp', value: D.loot.ticketIrPerWp, cite: `${doc('loot')}: D-1099 points 13 to 15, D-1100 point 12: k = INN_IR_TOP (+${Math.round(T.INN_IR_TOP * 100)}% at Lv 21: D-1099 point 15's +300% x 1.5, D-1103 point 1131) / (the Lv 21 row's base WP x the building's whole Effectiveness, 1 + EFF, 1 at 100%, D-1101 point 6; no toggles, D-1103 point 1069)` },
     { path: 'broker.reroll', value: D.loot.reroll, cite: `${doc('loot')}: a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)` },
     { path: 'quest.innRowPerOutput', value: D.misc.innRowPerOutput, cite: `the designer (D-0668): "1star should be gone by wp 4, 1.5 by wp 8": one row a point of work (D-1057)` },
-    { path: 'quest.worldBase', value: 1, cite: `${doc('misc')}: the world level before any rung is paid; then worldByRung, never under the squad's level` },
-    { path: 'quest.worldByRung', value: D.misc.worldByRung, cite: `${doc('misc')}: the world level after k rungs paid, the table's level where the paper pays rung k (D-1103 point 1380)` },
-    { path: 'quest.worldClampDown', value: 0, cite: `${doc('quests')}: the budget is read at the squad's level, never under it` },
     { path: 'contracts.surplusWp', value: D.surplusWp, cite: `${doc('office')}: S an offer by the board's level: SIDE_PEG x the weekly quest's whole surplus over its 1x part / the tier's offers (D-1058)`, from: A },
     { path: 'contracts.stepTarget', value: D.stepTarget, cite: `${doc('key-table')}: the tier steps row (D-1103 point 1014: a worker-less building's Effectiveness)`, from: A },
     { path: 'contracts.effTarget', value: D.effTarget, cite: `${doc('key-table')}: the Effectiveness row`, from: A },

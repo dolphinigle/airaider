@@ -69,22 +69,6 @@ describe('the board (quests.md "The board")', () => {
     expect(s.report?.quest).toBeNull();
   });
 
-  it.skip('levels are set from the world level (D-0521, D-0522: 5 + rungs / 5, clamped to the squad -1..+1 (E-0371: was -2); cards -1 / 0 / +1)', () => {
-    const s = openHard(newGame({ seed: 6 })); // D-0804: the hard card on
-    levelUp(s, 8);
-    for (const u of s.roster.mercs) for (const x of ATTRS) u.attrs[x] += 100 - attrTenths(u, x); // D-0332: attributes at 10, so the squad fights at Lv 8
-    const levels = (rungs: number): number[] => { s.base.prestige.rungs = rungs; return makeBoard(s).map(q => q.level); };
-    expect(levels(0)).toEqual([6, 7, 8]);   // world 5, held at the squad - 1 (a strong squad on a poor base: a surer, poorer board)
-    expect(levels(15)).toEqual([7, 8, 9]);  // world 8 inside the clamp
-    expect(levels(20)).toEqual([8, 9, 10]); // world 9: the squad + 1, the top of the clamp (the easy card at the squad's level)
-    expect(levels(40)).toEqual([8, 9, 10]); // world 13, held at the squad + 1
-    s.base.prestige.rungs = 15;
-    s.quest.board = makeBoard(s);
-    expect(worldView(s)).toEqual({ threat: 8, full: 8, band: 8, risesIn: 3, line: 'Threat Lv 8 · your band Lv 8 · rises in 3 rungs' }); // 18 rungs: round(8.6) = 9
-    s.base.prestige.rungs = 40;
-    s.quest.board = makeBoard(s);
-    expect(worldView(s)?.risesIn).toBeNull();
-  });
 });
 
 /** D-0604: the foe HP a whole quest holds, mods and events left out (its enemy budget at its card's level). */
