@@ -66,7 +66,7 @@ function simulate1(x) {
   // ---- the base
   const standing = new Set(['Dormitory', 'Work Yard', 'War Room']), researched = new Set(['Dormitory', 'Work Yard', 'Library', 'War Room']), yields = new Set();
   const tiles = { 'Work Yard': P.base.tile.start ?? 2 }, tilesBought = {};
-  const H = P.base.housing; let slots = 0; // D-1200: the Dormitory's hold slots of H.beds, the first with the build; slot k at H.gold[k] (point 933)
+  const H = P.base.housing; let slots = 0; // D-1200: the Dormitory's hold slots of H.beds, the first with the build; the k-th bought at H.step x k gold (point 1535; was point 933's list)
   let rooms = H.beds, gold = gold0, held = 0, inUse = 0, bought = 0, limitAdd = 0, paidRungs = 0, tickets = 0, grace = P.prestige.grace?.weeks ?? 0, graceSpent = 0, innNext = 0;
   const st = { ...stock0 }, lo = {}, out = [];
   const goodsOf = b => ({ 'Work Yard': ['wood', ...(yields.has('water') ? ['water'] : []), ...(yields.has('clay') ? ['clay'] : [])], Farm: ['vegetables', ...(yields.has('flax') ? ['flax'] : [])], "Hunter's Lodge": ['herbs'], Tailor: yields.has('flax') ? ['linen'] : [] })[b] ?? [];
@@ -99,7 +99,7 @@ function simulate1(x) {
     tickets += innNext; innNext = 0;
     while (tickets > 0 && mercs.length < limit) {
       if (mercs.length >= rooms) { // a slot of beds at the designer's gold, its goods part cost.room's share of it (the engine's nodeCost 'room')
-        const g = H.gold[Math.min(slots, H.gold.length - 1)], rc = roomCost[Math.min(slots, roomCost.length - 1)], f = rc && rc[1] ? (rc[0] / rc[1]) * g / priceT1[0] : 1;
+        const g = H.step * (slots + 1), rc = roomCost[Math.min(slots, roomCost.length - 1)], f = rc && rc[1] ? (rc[0] / rc[1]) * g / priceT1[0] : 1;
         rooms += H.beds; slots++; bought++; pool[0]--; pay(g, Object.fromEntries(Object.entries(matsFor('Dormitory')).map(([k, v]) => [k, v * f])), w); acts.push(`room slot ${slots + 1} (${rooms} beds)`); }
       tickets--; const m = recruit(w); acts.push(`hire ${m.id}${Object.keys(m.sk).filter(k => !['Nature', 'Athletics'].includes(k)).map(k => ` (${k})`).join('')} → ${m.job}`); }
     // ---- purchases: the named plan first, then the tree's other T1 purchases, at the tree's rate (D.treePer, R51) and the engine's gates
