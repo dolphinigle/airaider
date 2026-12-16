@@ -20,7 +20,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { BUILDING_NAMES_DATA } from '../data/names';
-import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsNoPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsNoPrestige, upgradesNoPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -206,7 +206,7 @@ export function goldLevelView(s: GameState): GoldLevelView[] {
   for (const name of BUILDING_NAMES) {
     const b = s.base.buildings[name];
     if (!b || !hasGoldBranch(name)) continue;
-    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels, !costsNoPrestige(name)); // point 1289, point 1447
+    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels, !upgradesNoPrestige(name)); // points 1289, 1447, 1634
     const sh = shortOf(s, cost);
     const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
     out.push({ building: name, levels, cap, cost, blocked, id: goldLevelId(name) });

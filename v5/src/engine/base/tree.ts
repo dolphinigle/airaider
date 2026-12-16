@@ -373,9 +373,11 @@ export function buildCost(name: string): Cost {
  *  trade buildings) still costs Prestige. */
 const PEOPLE_BUILDINGS = new Set(['Inn', 'Training Ground', 'Training Pit']);
 export const holdsNoPrestige = (building: string): boolean => ['Morale', 'Captives'].includes(BUILDINGS[building]?.category ?? '') || PEOPLE_BUILDINGS.has(building);
+/** Points 1267, 1447, 1634: past its build a building of these costs no Prestige: upgrades, places, items and gold levels alike. */
+export const upgradesNoPrestige = (building: string): boolean => holdsNoPrestige(building) || costsNoPrestige(building);
 export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   const cost = nodeCostAt(building, n, copies);
-  return holdsNoPrestige(building) || costsNoPrestige(building) ? { ...cost, prestige: 0 } : cost; // point 1447: and PRESTIGE_FREE // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
+  return upgradesNoPrestige(building) ? { ...cost, prestige: 0 } : cost; // point 1447: and PRESTIGE_FREE // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
 }
 function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;
