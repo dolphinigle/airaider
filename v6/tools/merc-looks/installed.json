@@ -2737,6 +2737,22 @@
     "drawnCm": 192.0,
     "source": "E-0450:dragonkin-man/intimidation-2"
   },
+  "dragonkin-man/intimidation-6": {
+    "base": "img/units/shared/dragonkin-man/intimidation-6",
+    "canvas": "v3",
+    "cm": 198,
+    "drawnCm": 197.9936642027455,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/intimidation-6"
+  },
+  "dragonkin-man/intimidation-7": {
+    "base": "img/units/shared/dragonkin-man/intimidation-7",
+    "canvas": "v3",
+    "cm": 205,
+    "drawnCm": 182.36699786190414,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-man/intimidation-7"
+  },
   "dragonkin-man/leadership-1": {
     "base": "img/units/dragonkin-man/leadership",
     "canvas": "stock",
@@ -3868,6 +3884,14 @@
     "drawnCm": 155.50780366432934,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/intimidation-6"
+  },
+  "dragonkin-woman/intimidation-7": {
+    "base": "img/units/shared/dragonkin-woman/intimidation-7",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/intimidation-7"
   },
   "dragonkin-woman/intimidation-8": {
     "base": "img/units/shared/dragonkin-woman/intimidation-8",
@@ -5110,6 +5134,14 @@
     "cm": 179,
     "drawnCm": 179.0,
     "source": "E-0450:easterner-man/intimidation-3"
+  },
+  "easterner-man/intimidation-6": {
+    "base": "img/units/shared/easterner-man/intimidation-6",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 183.99810066476732,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/intimidation-6"
   },
   "easterner-man/intimidation-7": {
     "base": "img/units/shared/easterner-man/intimidation-7",
@@ -6494,6 +6526,14 @@
     "drawnCm": 166.0,
     "source": "E-0450:easterner-woman/intimidation-4"
   },
+  "easterner-woman/intimidation-6": {
+    "base": "img/units/shared/easterner-woman/intimidation-6",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 159.94366763907053,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-woman/intimidation-6"
+  },
   "easterner-woman/intimidation-7": {
     "base": "img/units/shared/easterner-woman/intimidation-7",
     "canvas": "v3",
@@ -7756,6 +7796,14 @@
     "drawnCm": 184.13332501092316,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/intimidation-7"
+  },
+  "elf-man/intimidation-8": {
+    "base": "img/units/shared/elf-man/intimidation-8",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 157.10220535926015,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/intimidation-8"
   },
   "elf-man/leadership-1": {
     "base": "img/units/elf-man/leadership",
@@ -11525,6 +11573,22 @@
     "cm": 175,
     "drawnCm": 175.0,
     "source": "E-0450:northerner-woman/intimidation-4"
+  },
+  "northerner-woman/intimidation-6": {
+    "base": "img/units/shared/northerner-woman/intimidation-6",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 151.22007102760912,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/intimidation-6"
+  },
+  "northerner-woman/intimidation-7": {
+    "base": "img/units/shared/northerner-woman/intimidation-7",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 167.84350040513948,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/intimidation-7"
   },
   "northerner-woman/leadership-1": {
     "base": "img/units/northerner-woman/leadership",
@@ -16570,6 +16634,14 @@
     "drawnCm": 162.0,
     "source": "E-0450:southerner-woman/intimidation-5"
   },
+  "southerner-woman/intimidation-6": {
+    "base": "img/units/shared/southerner-woman/intimidation-6",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 166.84607104413348,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/intimidation-6"
+  },
   "southerner-woman/intimidation-7": {
     "base": "img/units/shared/southerner-woman/intimidation-7",
     "canvas": "v3",
@@ -16577,6 +16649,14 @@
     "drawnCm": 164.5940014630578,
     "portraitReview": "pending",
     "source": "E-0450:southerner-woman/intimidation-7"
+  },
+  "southerner-woman/intimidation-8": {
+    "base": "img/units/shared/southerner-woman/intimidation-8",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 178.99478425794217,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/intimidation-8"
   },
   "southerner-woman/leadership-1": {
     "base": "img/units/southerner-woman/leadership",
@@ -19189,6 +19269,14 @@
     "drawnCm": 175.0,
     "portraitReview": "pending",
     "source": "E-0450:westerner-woman/intimidation-6"
+  },
+  "westerner-woman/intimidation-8": {
+    "base": "img/units/shared/westerner-woman/intimidation-8",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 167.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/westerner-woman/intimidation-8"
   },
   "westerner-woman/leadership-1": {
     "base": "img/units/westerner-woman/leadership",
