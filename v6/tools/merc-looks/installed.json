@@ -10233,6 +10233,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/frost-magic-3"
   },
+  "elf-woman/frost-magic-4": {
+    "base": "img/units/shared/elf-woman/frost-magic-4",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 171.291538198013,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/frost-magic-4"
+  },
   "elf-woman/frost-magic-5": {
     "base": "img/units/shared/elf-woman/frost-magic-5",
     "canvas": "v3",
@@ -10315,6 +10323,14 @@
     "drawnCm": 157.9446140886596,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/lightning-magic-2"
+  },
+  "elf-woman/lightning-magic-4": {
+    "base": "img/units/shared/elf-woman/lightning-magic-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 162.12232866617538,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/lightning-magic-4"
   },
   "elf-woman/lightning-magic-5": {
     "base": "img/units/shared/elf-woman/lightning-magic-5",
@@ -10952,6 +10968,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/throwing-5"
   },
+  "elf-woman/throwing-6": {
+    "base": "img/units/shared/elf-woman/throwing-6",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 173.23016514609077,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/throwing-6"
+  },
   "elf-woman/two-handed-graceful-4": {
     "base": "img/units/shared/elf-woman/two-handed-graceful-4",
     "canvas": "v3",
@@ -10992,6 +11016,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/two-handed-heavy-5"
   },
+  "elf-woman/unarmed-4": {
+    "base": "img/units/shared/elf-woman/unarmed-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 152.72803876132295,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/unarmed-4"
+  },
   "elf-woman/unarmed-6": {
     "base": "img/units/shared/elf-woman/unarmed-6",
     "canvas": "v3",
@@ -11015,6 +11047,14 @@
     "drawnCm": 173.99628357452556,
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-magic-3"
+  },
+  "elf-woman/unorthodox-magic-4": {
+    "base": "img/units/shared/elf-woman/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 154.57543281121187,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/unorthodox-magic-4"
   },
   "elf-woman/unorthodox-magic-6": {
     "base": "img/units/shared/elf-woman/unorthodox-magic-6",
@@ -11120,6 +11160,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-woman/unorthodox-spirit-3"
   },
+  "elf-woman/unorthodox-spirit-4": {
+    "base": "img/units/shared/elf-woman/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 160.1236817403788,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-woman/unorthodox-spirit-4"
+  },
   "elf-woman/unorthodox-spirit-6": {
     "base": "img/units/shared/elf-woman/unorthodox-spirit-6",
     "canvas": "v3",
@@ -11190,6 +11238,22 @@
     "drawnCm": 175.01734510165548,
     "source": "E-0450:northerner-man/athletics-4"
   },
+  "northerner-man/beast-form-4": {
+    "base": "img/units/shared/northerner-man/beast-form-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 181.42882636369043,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/beast-form-4"
+  },
+  "northerner-man/beast-form-5": {
+    "base": "img/units/shared/northerner-man/beast-form-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 178.70123576447784,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/beast-form-5"
+  },
   "northerner-man/beast-form-6": {
     "base": "img/units/shared/northerner-man/beast-form-6",
     "canvas": "v3",
@@ -11205,6 +11269,14 @@
     "drawnCm": 161.4133943769443,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/blood-magic-2"
+  },
+  "northerner-man/blood-magic-4": {
+    "base": "img/units/shared/northerner-man/blood-magic-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 179.67889642381033,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/blood-magic-4"
   },
   "northerner-man/blood-magic-6": {
     "base": "img/units/shared/northerner-man/blood-magic-6",
@@ -11248,6 +11320,14 @@
     "drawnCm": 184.7589047734432,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/crossbow-3"
+  },
+  "northerner-man/crossbow-4": {
+    "base": "img/units/shared/northerner-man/crossbow-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 184.84073471285745,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/crossbow-4"
   },
   "northerner-man/crossbow-5": {
     "base": "img/units/shared/northerner-man/crossbow-5",
@@ -11366,6 +11446,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/elemental-magic-5"
   },
+  "northerner-man/fae-4": {
+    "base": "img/units/shared/northerner-man/fae-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 154.58204514962378,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/fae-4"
+  },
   "northerner-man/fae-5": {
     "base": "img/units/shared/northerner-man/fae-5",
     "canvas": "v3",
@@ -11397,6 +11485,14 @@
     "drawnCm": 181.00984439504606,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/fire-magic-3"
+  },
+  "northerner-man/fire-magic-4": {
+    "base": "img/units/shared/northerner-man/fire-magic-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 177.0296291695136,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/fire-magic-4"
   },
   "northerner-man/fire-magic-6": {
     "base": "img/units/shared/northerner-man/fire-magic-6",
