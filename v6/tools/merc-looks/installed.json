@@ -11510,6 +11510,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/fae-5"
   },
+  "northerner-man/fae-6": {
+    "base": "img/units/shared/northerner-man/fae-6",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 172.5586867611631,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/fae-6"
+  },
   "northerner-man/faith-4": {
     "base": "img/units/shared/northerner-man/faith-4",
     "canvas": "v3",
@@ -11557,6 +11565,14 @@
     "drawnCm": 177.0296291695136,
     "portraitReview": "pending",
     "source": "E-0536:merc/northerner-man/fire-magic-4"
+  },
+  "northerner-man/fire-magic-5": {
+    "base": "img/units/shared/northerner-man/fire-magic-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 182.24836935669524,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/fire-magic-5"
   },
   "northerner-man/fire-magic-6": {
     "base": "img/units/shared/northerner-man/fire-magic-6",
@@ -11689,6 +11705,14 @@
     "drawnCm": 169.2524682651622,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/lightning-magic-2"
+  },
+  "northerner-man/lightning-magic-4": {
+    "base": "img/units/shared/northerner-man/lightning-magic-4",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 158.3223802126897,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/lightning-magic-4"
   },
   "northerner-man/lightning-magic-6": {
     "base": "img/units/shared/northerner-man/lightning-magic-6",
@@ -11913,6 +11937,14 @@
     "drawnCm": 167.55651482449164,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/single-weapon-3"
+  },
+  "northerner-man/single-weapon-4": {
+    "base": "img/units/shared/northerner-man/single-weapon-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 173.33025190663278,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/single-weapon-4"
   },
   "northerner-man/single-weapon-5": {
     "base": "img/units/shared/northerner-man/single-weapon-5",
@@ -12377,6 +12409,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/throwing-3"
   },
+  "northerner-man/throwing-5": {
+    "base": "img/units/shared/northerner-man/throwing-5",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 184.9954805664357,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/throwing-5"
+  },
   "northerner-man/throwing-6": {
     "base": "img/units/shared/northerner-man/throwing-6",
     "canvas": "v3",
@@ -12384,6 +12424,14 @@
     "drawnCm": 179.22183037520955,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/throwing-6"
+  },
+  "northerner-man/two-handed-graceful-4": {
+    "base": "img/units/shared/northerner-man/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 178.15085452020048,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/two-handed-graceful-4"
   },
   "northerner-man/two-handed-graceful-5": {
     "base": "img/units/shared/northerner-man/two-handed-graceful-5",
@@ -12416,6 +12464,14 @@
     "drawnCm": 182.0,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/two-handed-heavy-4"
+  },
+  "northerner-man/unarmed-4": {
+    "base": "img/units/shared/northerner-man/unarmed-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 183.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/unarmed-4"
   },
   "northerner-man/unarmed-6": {
     "base": "img/units/shared/northerner-man/unarmed-6",
@@ -12489,6 +12545,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/unorthodox-ranged-2"
   },
+  "northerner-man/unorthodox-ranged-4": {
+    "base": "img/units/shared/northerner-man/unorthodox-ranged-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 161.2046058458813,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/unorthodox-ranged-4"
+  },
   "northerner-man/unorthodox-ranged-5": {
     "base": "img/units/shared/northerner-man/unorthodox-ranged-5",
     "canvas": "v3",
@@ -12512,6 +12576,22 @@
     "drawnCm": 178.2242384964355,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/unorthodox-spirit-3"
+  },
+  "northerner-man/unorthodox-spirit-4": {
+    "base": "img/units/shared/northerner-man/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 160.4468742571904,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/unorthodox-spirit-4"
+  },
+  "northerner-man/unorthodox-spirit-5": {
+    "base": "img/units/shared/northerner-man/unorthodox-spirit-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 185.73777480056026,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/unorthodox-spirit-5"
   },
   "northerner-man/unorthodox-spirit-6": {
     "base": "img/units/shared/northerner-man/unorthodox-spirit-6",
@@ -12549,6 +12629,14 @@
     "cm": 176,
     "drawnCm": 176.0,
     "source": "E-0450:northerner-woman/alchemy-3"
+  },
+  "northerner-woman/animal-companion-6": {
+    "base": "img/units/shared/northerner-woman/animal-companion-6",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 147.4768059205234,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/animal-companion-6"
   },
   "northerner-woman/animal-handling-1": {
     "base": "img/units/northerner-woman/animal-handling",
@@ -12753,6 +12841,14 @@
     "drawnCm": 155.40220197018382,
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/dual-wield-3"
+  },
+  "northerner-woman/dual-wield-4": {
+    "base": "img/units/shared/northerner-woman/dual-wield-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 168.44121457946034,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/dual-wield-4"
   },
   "northerner-woman/dual-wield-5": {
     "base": "img/units/shared/northerner-woman/dual-wield-5",
