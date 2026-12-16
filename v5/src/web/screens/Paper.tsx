@@ -34,7 +34,7 @@ const cardPress = (open: () => void) => ({ style: { cursor: 'pointer' }, onClick
  * with faces and chips; every fact the text UI prints is still on its page (the conditions' answers as faces and goods).
  */
 export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
-  const v = paperView(s), speed = prefs.speed, banner = eventBanner(s), heroes = v.front.filter(f => f.pic), rest = v.front.filter(f => !f.pic);
+  const v = paperView(s), speed = prefs.speed, banner = eventBanner(s), heroes = v.front.filter(f => f.pic).sort((a, b) => b.star - a.star), rest = v.front.filter(f => !f.pic);
   // D-1147: a moment's units for its scene (a merc who has since left has no sprite: the line alone stands)
   const units = (ids: string[] | undefined): Merc[] => (ids ?? []).map(id => unitById(s, id)).filter((m): m is Merc => !!m);
   const pair = v.moment && v.moment.ids.length === 2 ? units(v.moment.ids) : [];
@@ -55,7 +55,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
       {heroes.map((f, k) => {
         const b = banner.find(x => x.id === f.id), path = b && eventPath(s, b);
         return (
-          <article key={`hero-${k}`} className={`pp-hero ${f.good === false ? 'bad' : 'good'}`} data-testid="pp-headline" data-hero="1" data-card={`hero-${k}`} style={at()}>
+          <article key={`hero-${k}`} className={`pp-hero st${Math.min(5, Math.max(1, Math.floor(f.star)))} ${f.good === false ? 'bad' : 'good'}`} /* point 1638: its size by its stars */ data-testid="pp-headline" data-hero="1" data-card={`hero-${k}`} style={at()}>
             <h2 className="pp-hero-t"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h2>
             <EventPic pic={f.pic!} good={f.good !== false} icon={ICON_OF(f)} cast={castOf(s, f.people)} />
             <div className="pp-hero-foot">
