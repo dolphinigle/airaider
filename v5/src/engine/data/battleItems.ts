@@ -40,7 +40,7 @@ export interface BattleItemDef {
 
 /** Enemy Mods section 4: a Melee coating (on poison goods, as Coating: Melting): its mod off, +25% to the foes with it. */
 const coating = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
-  id, name, tier: 3, who: 'Melee', goods: ['poison'], unlock: 'Poisons', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +25% damage to them`,
+  id, name, tier: 3, who: 'Melee', goods: ['acid'], unlock: 'Poisons', effect: 'counter', mod, text: `the whole squad, all quest: ${off}; +25% damage to them`,
 });
 /** A Spirit charm (on charms, D-1009): its mod off, +25% to the foes with it. */
 const charm = (id: string, name: string, mod: BattleMod, off: string): BattleItemDef => ({
@@ -82,7 +82,7 @@ export const BATTLE_ITEMS: BattleItemDef[] = [
   bomb('Physical', 'Shrapnel Bomb', 'Iron-skinned'), bomb('Spirit', 'Spirit Bomb', 'Hex-skinned'), bomb('Chaos', 'Dark Bomb', 'Radiant-skinned'),
   // T4: mitigate the nightmare's elite mod to × 1.35, the squad deals +82% to its foes (section 5); D-1003: the Ironclad one Coating: Melting
   { id: 'turn-undead', name: 'Turn undead scroll', tier: 4, who: 'Magic', goods: ['spirit essence', 'magic scrolls'], unlock: 'Turn undead scroll', effect: 'soften', elite: 'Undying', text: 'Undying foes rise again at 35% HP, not 100%; +82% damage to them' },
-  { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'poison'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 26% less damage, not half; +82% damage to them' },
+  { id: 'melting', name: 'Coating: Melting', tier: 4, who: 'Melee', goods: ['fire essence', 'acid'], unlock: 'Coating: Melting', effect: 'soften', elite: 'Ironclad', text: 'Ironclad foes take 26% less damage, not half; +82% damage to them' },
   { id: 'incense', name: 'Chilling incense', tier: 4, who: 'Spirit', goods: ['frost essence', 'fragrance'], unlock: 'Chilling incense', effect: 'soften', elite: 'Frenzied', text: 'Frenzied foes attack 35% faster, not twice as fast; +82% damage to them' },
   { id: 'smoke', name: 'Blinding smoke', tier: 4, who: 'Ranged', goods: ['dark essence', 'bombs'], unlock: 'Blinding smoke', effect: 'soften', elite: 'Herculean', text: 'Herculean foes deal 35% more damage, not double; +82% damage to them' },
 ];

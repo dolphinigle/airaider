@@ -89,6 +89,24 @@
    ]
   },
   {
+   "name": "mandrake",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Farm",
+     "gathered": true,
+     "recipes": [
+      [
+       "growth serum"
+      ]
+     ],
+     "note": "a screaming root that only grows on the serum",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "eggs",
    "tier": 1,
    "raw": true,
@@ -178,6 +196,46 @@
      "gathered": true,
      "recipes": [],
      "note": "the herd's manure",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "bones",
+   "tier": 2,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "vegetables"
+      ],
+      [
+       "grain"
+      ]
+     ],
+     "note": "from the slaughtered herd",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "silk",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Pasture",
+     "gathered": true,
+     "recipes": [
+      [
+       "fruit",
+       "soap"
+      ]
+     ],
+     "note": "silkworms raised on mulberries, the cocoons boiled clean in soap",
      "flagged": false
     }
    ]
@@ -330,6 +388,24 @@
       ]
      ],
      "note": "fired hard in a coal kiln; a T2 building material",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "hardwood",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Work Yard",
+     "gathered": true,
+     "recipes": [
+      [
+       "steel tools"
+      ]
+     ],
+     "note": "ancient trees that only steel can fell",
      "flagged": false
     }
    ]
@@ -529,12 +605,12 @@
      "gathered": false,
      "recipes": [
       [
-       "furniture",
+       "hardwood",
        "cushions",
        "velvet"
       ]
      ],
-     "note": "upholstered in velvet: furniture two tiers up",
+     "note": "carved hardwood upholstered in velvet: furniture two tiers up",
      "flagged": false
     }
    ]
@@ -782,12 +858,12 @@
      "gathered": false,
      "recipes": [
       [
-       "velvet",
+       "silk",
        "linen",
        "hides"
       ]
      ],
-     "note": "a velvet doublet, a linen shirt, fur trim: basic clothes two tiers up",
+     "note": "a silk doublet, a linen shirt, fur trim: basic clothes two tiers up",
      "flagged": false
     }
    ]
@@ -972,6 +1048,26 @@
    ]
   },
   {
+   "name": "fine armaments",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Smithy",
+     "gathered": false,
+     "recipes": [
+      [
+       "armaments",
+       "steel",
+       "hardwood"
+      ]
+     ],
+     "note": "steel blades on hardwood hafts and bows: armaments a tier up",
+     "flagged": false
+    }
+   ]
+  },
+  {
    "name": "oil",
    "tier": 1,
    "raw": false,
@@ -1090,6 +1186,49 @@
       ]
      ],
      "note": "lye fixes the colour",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "acid",
+   "tier": 3,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "flowers",
+       "moonshine"
+      ],
+      [
+       "mushrooms",
+       "moonshine"
+      ]
+     ],
+     "note": "caustic blossoms or toadstools distilled in moonshine",
+     "flagged": false
+    }
+   ]
+  },
+  {
+   "name": "growth serum",
+   "tier": 4,
+   "raw": false,
+   "sources": [
+    {
+     "building": "Alchemy Lab",
+     "gathered": false,
+     "recipes": [
+      [
+       "fertilizer",
+       "bones",
+       "mana"
+      ]
+     ],
+     "note": "manure and bone meal quickened with mana",
      "flagged": false
     }
    ]
@@ -1221,11 +1360,11 @@
      "recipes": [
       [
        "bandages",
-       "salve",
+       "bones",
        "potion"
       ]
      ],
-     "note": "the physician's kit",
+     "note": "the physician's kit: dressings, bone splints and a draught",
      "flagged": false
     }
    ]
@@ -1268,29 +1407,6 @@
       ]
      ],
      "note": "poppy milk in the resin, smoked from a glass lamp in the den",
-     "flagged": false
-    }
-   ]
-  },
-  {
-   "name": "poison",
-   "tier": 3,
-   "raw": false,
-   "sources": [
-    {
-     "building": "Apothecary",
-     "gathered": false,
-     "recipes": [
-      [
-       "flowers",
-       "moonshine"
-      ],
-      [
-       "mushrooms",
-       "moonshine"
-      ]
-     ],
-     "note": "nightshade or toadstool steeped in moonshine",
      "flagged": false
     }
    ]
@@ -1952,12 +2068,12 @@
      "gathered": false,
      "recipes": [
       [
-       "poison",
+       "mandrake",
        "opium",
        "mana"
       ]
      ],
-     "note": "mana steeped in poison and a poppy dream",
+     "note": "mana steeped in mandrake and a poppy dream",
      "flagged": false
     }
    ]
@@ -2110,9 +2226,13 @@
       [
        "stone",
        "dye"
+      ],
+      [
+       "bones",
+       "dye"
       ]
      ],
-     "note": "carved stone, painted",
+     "note": "carved stone or bone, painted",
      "flagged": false
     }
    ]
@@ -2146,12 +2266,12 @@
      "gathered": false,
      "recipes": [
       [
-       "velvet",
+       "silk",
        "dye",
        "oil"
       ]
      ],
-     "note": "an oil painting on velvet: art two tiers up",
+     "note": "painted in oils on silk",
      "flagged": false
     }
    ]
@@ -2813,9 +2933,9 @@
    },
    {
     "tier": 3,
-    "label": "Venom",
+    "label": "Acid burns",
     "goods": [
-     "poison"
+     "acid"
     ]
    },
    {
@@ -2985,7 +3105,8 @@
     "pipeweed",
     "mead",
     "mana",
-    "runestones"
+    "runestones",
+    "bones"
    ],
    "3": [
     "books",
@@ -3003,7 +3124,7 @@
     "holy water",
     "potion",
     "cages",
-    "poison",
+    "acid",
     "bombs",
     "dye",
     "iron tools",
@@ -3025,7 +3146,12 @@
     "steel tools",
     "medicines",
     "magic scrolls",
-    "tomes"
+    "tomes",
+    "silk",
+    "hardwood",
+    "mandrake",
+    "growth serum",
+    "fine armaments"
    ]
   }
  },
@@ -3057,14 +3183,14 @@
   {
    "building": "Colosseum",
    "tier": 3,
-   "label": "Armed Bouts",
-   "good": "armaments"
+   "label": "Beer Stands",
+   "good": "beer"
   },
   {
    "building": "Colosseum",
    "tier": 4,
-   "label": "Beast Fights",
-   "good": "beasts"
+   "label": "Arena Surgeons",
+   "good": "medicines"
   },
   {
    "building": "Salon",
@@ -3087,8 +3213,8 @@
   {
    "building": "Tournament Grounds",
    "tier": 2,
-   "label": "Wagering Booths",
-   "good": "games"
+   "label": "Mead Tents",
+   "good": "mead"
   },
   {
    "building": "Tournament Grounds",
@@ -3099,8 +3225,8 @@
   {
    "building": "Tournament Grounds",
    "tier": 4,
-   "label": "Champions' Mail",
-   "good": "armour"
+   "label": "Champions' Arms",
+   "good": "fine armaments"
   },
   {
    "building": "Museum",
@@ -3219,14 +3345,14 @@
   {
    "building": "Farm",
    "tier": 3,
-   "label": "Pesticides",
-   "good": "poison"
+   "label": "Weed Killer",
+   "good": "acid"
   },
   {
    "building": "Farm",
    "tier": 4,
-   "label": "Steel Ploughs",
-   "good": "steel tools"
+   "label": "Growth Serum",
+   "good": "growth serum"
   },
   {
    "building": "Pasture",
@@ -3273,8 +3399,8 @@
   {
    "building": "Work Yard",
    "tier": 3,
-   "label": "Work Gloves",
-   "good": "gloves"
+   "label": "Work Cloaks",
+   "good": "cloak"
   },
   {
    "building": "Work Yard",
@@ -3285,8 +3411,8 @@
   {
    "building": "Mine",
    "tier": 2,
-   "label": "Candles",
-   "good": "candles"
+   "label": "Grog Rations",
+   "good": "grog"
   },
   {
    "building": "Mine",
@@ -3327,14 +3453,14 @@
   {
    "building": "Tailor",
    "tier": 3,
-   "label": "Dye Vats",
-   "good": "dye"
+   "label": "Scouring",
+   "good": "soap"
   },
   {
    "building": "Tailor",
    "tier": 4,
-   "label": "Mechanical Looms",
-   "good": "machinery"
+   "label": "Silk Weaving",
+   "good": "silk"
   },
   {
    "building": "Smithy",
@@ -3357,8 +3483,8 @@
   {
    "building": "Alchemy Lab",
    "tier": 2,
-   "label": "Crucibles",
-   "good": "pottery"
+   "label": "Wax Seals",
+   "good": "honey"
   },
   {
    "building": "Alchemy Lab",
@@ -3387,8 +3513,8 @@
   {
    "building": "Apothecary",
    "tier": 4,
-   "label": "Blessed Remedies",
-   "good": "spirit essence"
+   "label": "Mandrake Root",
+   "good": "mandrake"
   },
   {
    "building": "Kitchen",
@@ -3417,20 +3543,20 @@
   {
    "building": "Brewery",
    "tier": 3,
-   "label": "Bottling",
-   "good": "glassware"
+   "label": "Bread Starter",
+   "good": "bread"
   },
   {
    "building": "Brewery",
    "tier": 4,
-   "label": "Lagering",
-   "good": "frost essence"
+   "label": "Aged Casks",
+   "good": "hardwood"
   },
   {
    "building": "Shrine",
    "tier": 2,
-   "label": "Prayer Scrolls",
-   "good": "parchment"
+   "label": "Vestments",
+   "good": "basic clothes"
   },
   {
    "building": "Shrine",
@@ -3459,8 +3585,8 @@
   {
    "building": "Mage Tower",
    "tier": 4,
-   "label": "Gem Foci",
-   "good": "gems"
+   "label": "Spellbooks",
+   "good": "tomes"
   },
   {
    "building": "Scriptorium",
@@ -3507,8 +3633,8 @@
   {
    "building": "Torture Chamber",
    "tier": 3,
-   "label": "Truth Serum",
-   "good": "poison"
+   "label": "Acid Drip",
+   "good": "acid"
   },
   {
    "building": "Torture Chamber",
@@ -3816,18 +3942,18 @@
     },
     {
      "kind": "toggle",
-     "name": "Armed Bouts",
+     "name": "Beer Stands",
      "tier": 3,
      "consumes": [
-      "armaments"
+      "beer"
      ]
     },
     {
      "kind": "toggle",
-     "name": "Beast Fights",
+     "name": "Arena Surgeons",
      "tier": 4,
      "consumes": [
-      "beasts"
+      "medicines"
      ]
     }
    ],
@@ -3900,10 +4026,10 @@
    "upgrades": [
     {
      "kind": "toggle",
-     "name": "Wagering Booths",
+     "name": "Mead Tents",
      "tier": 2,
      "consumes": [
-      "games"
+      "mead"
      ]
     },
     {
@@ -3916,10 +4042,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Champions' Mail",
+     "name": "Champions' Arms",
      "tier": 4,
      "consumes": [
-      "armour"
+      "fine armaments"
      ]
     }
    ],
@@ -4262,18 +4388,24 @@
     },
     {
      "kind": "toggle",
-     "name": "Pesticides",
+     "name": "Weed Killer",
      "tier": 3,
      "consumes": [
-      "poison"
+      "acid"
      ]
     },
     {
+     "kind": "yield",
+     "name": "mandrake",
+     "tier": 4,
+     "good": "mandrake"
+    },
+    {
      "kind": "toggle",
-     "name": "Steel Ploughs",
+     "name": "Growth Serum",
      "tier": 4,
      "consumes": [
-      "steel tools"
+      "growth serum"
      ]
     }
    ],
@@ -4325,6 +4457,12 @@
      "good": "fertilizer"
     },
     {
+     "kind": "yield",
+     "name": "bones",
+     "tier": 2,
+     "good": "bones"
+    },
+    {
      "kind": "toggle",
      "name": "Mash",
      "tier": 2,
@@ -4339,6 +4477,12 @@
      "consumes": [
       "salt"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "silk",
+     "tier": 4,
+     "good": "silk"
     },
     {
      "kind": "toggle",
@@ -4478,11 +4622,17 @@
     },
     {
      "kind": "toggle",
-     "name": "Work Gloves",
+     "name": "Work Cloaks",
      "tier": 3,
      "consumes": [
-      "gloves"
+      "cloak"
      ]
+    },
+    {
+     "kind": "yield",
+     "name": "hardwood",
+     "tier": 4,
+     "good": "hardwood"
     },
     {
      "kind": "toggle",
@@ -4536,10 +4686,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Candles",
+     "name": "Grog Rations",
      "tier": 2,
      "consumes": [
-      "candles"
+      "grog"
      ]
     },
     {
@@ -4748,10 +4898,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Dye Vats",
+     "name": "Scouring",
      "tier": 3,
      "consumes": [
-      "dye"
+      "soap"
      ]
     },
     {
@@ -4768,10 +4918,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Mechanical Looms",
+     "name": "Silk Weaving",
      "tier": 4,
      "consumes": [
-      "machinery"
+      "silk"
      ]
     }
    ],
@@ -4857,6 +5007,12 @@
      "good": "machinery"
     },
     {
+     "kind": "yield",
+     "name": "fine armaments",
+     "tier": 4,
+     "good": "fine armaments"
+    },
+    {
      "kind": "toggle",
      "name": "Fire Forge",
      "tier": 4,
@@ -4896,10 +5052,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Crucibles",
+     "name": "Wax Seals",
      "tier": 2,
      "consumes": [
-      "pottery"
+      "honey"
      ]
     },
     {
@@ -4921,6 +5077,12 @@
      "good": "dye"
     },
     {
+     "kind": "yield",
+     "name": "acid",
+     "tier": 3,
+     "good": "acid"
+    },
+    {
      "kind": "toggle",
      "name": "Glassware",
      "tier": 3,
@@ -4933,6 +5095,12 @@
      "name": "fragrance",
      "tier": 4,
      "good": "fragrance"
+    },
+    {
+     "kind": "yield",
+     "name": "growth serum",
+     "tier": 4,
+     "good": "growth serum"
     },
     {
      "kind": "toggle",
@@ -4999,12 +5167,6 @@
      "good": "sweet resin"
     },
     {
-     "kind": "yield",
-     "name": "poison",
-     "tier": 3,
-     "good": "poison"
-    },
-    {
      "kind": "toggle",
      "name": "Tinctures",
      "tier": 3,
@@ -5038,10 +5200,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Blessed Remedies",
+     "name": "Mandrake Root",
      "tier": 4,
      "consumes": [
-      "spirit essence"
+      "mandrake"
      ]
     }
    ],
@@ -5216,10 +5378,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Bottling",
+     "name": "Bread Starter",
      "tier": 3,
      "consumes": [
-      "glassware"
+      "bread"
      ]
     },
     {
@@ -5236,10 +5398,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Lagering",
+     "name": "Aged Casks",
      "tier": 4,
      "consumes": [
-      "frost essence"
+      "hardwood"
      ]
     }
    ],
@@ -5280,10 +5442,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Prayer Scrolls",
+     "name": "Vestments",
      "tier": 2,
      "consumes": [
-      "parchment"
+      "basic clothes"
      ]
     },
     {
@@ -5398,10 +5560,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Gem Foci",
+     "name": "Spellbooks",
      "tier": 4,
      "consumes": [
-      "gems"
+      "tomes"
      ]
     }
    ],
@@ -6300,10 +6462,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Truth Serum",
+     "name": "Acid Drip",
      "tier": 3,
      "consumes": [
-      "poison"
+      "acid"
      ]
     },
     {
@@ -6488,10 +6650,10 @@
     },
     {
      "kind": "toggle",
-     "name": "Venom",
+     "name": "Acid burns",
      "tier": 3,
      "consumes": [
-      "poison"
+      "acid"
      ]
     },
     {
@@ -6668,8 +6830,8 @@
     {
      "name": "Trafficker",
      "skill": "Leadership; mercs only",
-     "slots": null,
-     "note": "unlimited: their work sums into one ticket, the best of as many rolls"
+     "slots": 2,
+     "note": "slot 2 at T3"
     }
    ],
    "base": {
@@ -6880,13 +7042,13 @@
     {
      "name": "Recruiter",
      "skill": "Leadership; mercs only",
-     "slots": null,
-     "note": "unlimited: their work sums into one ticket, the best of as many rolls"
+     "slots": 2,
+     "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "a recruit Unknown a week, the best of as many rolls as the Recruiters' work"
+    "text": "a recruit Unknown a week for each Recruiter at work"
    },
    "opens": null,
    "upgrades": [
