@@ -2,6 +2,7 @@
 // imports data and params only, so the base (wp.ts) can read the biome effect without a cycle. The scenario's map is static
 // (data/worldmap.ts); a game's MapState only says where the base settled and which LOCATION moved for it.
 
+import { companyName } from '../names/company';
 import { P } from '../params';
 import { BIOMES, FACTION_HOMES, MAP_BIO, MAP_H, MAP_OWNER, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, homeAt, type Biome } from '../data/worldmap';
 import { locationAt } from '../data/locations';
@@ -146,7 +147,7 @@ export function placeOf(s: GameState, id: string): MapPlace | null {
   const home = homeAt(id), loc = home ? null : locationAt(id), cell = placeCell(s, id);
   if ((!home && !loc && id !== 'base') || cell == null) return null;
   const biome: Biome = home ? home.biome : loc ? (loc.biome as Biome) : baseBiome(s);
-  return { id, name: home ? home.name : loc ? loc.name : 'The company\'s base', biome, biomeName: BIOMES[biome].name, region: regionOf(cell), cell };
+  return { id, name: home ? home.name : loc ? loc.name : `The base of ${companyName(s)}`, biome, biomeName: BIOMES[biome].name, region: regionOf(cell), cell };
 }
 
 /** D-1125: each painted land tile within P.worldMap.landRadius of a home, the nearest home's faction id; null elsewhere. */

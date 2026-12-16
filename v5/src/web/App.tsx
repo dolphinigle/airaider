@@ -234,7 +234,7 @@ export function App() {
     const g = gameRef.current, door = g && g.phase === 'plan' ? choices(g).find(c => c.cmd.t === 'open' && c.cmd.screen === 'paper') : undefined;
     if (door) sendNow(door);
   }, [introKey, sendNow]);
-  const begin = (seed: number, difficulty: GameDifficulty = 'hard'): void => { clearRaised(); setRunHold(false); setGame(newGame({ seed, difficulty })); setPrefs(p => ({ ...p, seed, difficulty })); }; // FT-036 (D-1103 point 971)
+  const begin = (seed: number, difficulty: GameDifficulty = 'hard', company = ''): void => { clearRaised(); setRunHold(false); setGame(newGame({ seed, difficulty, company })); setPrefs(p => ({ ...p, seed, difficulty })); }; // FT-036 (D-1103 point 971)
   const resume = (g: GameState): void => { clearRaised(); setRunHold(false); setGame(g); };
 
   const quietRef = useRef(false);

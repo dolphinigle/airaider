@@ -225,7 +225,7 @@ describe('D-1121 both screens in the text game', () => {
     expect(textChoices(s).some(c => c.id === 'chronicle')).toBe(true);
     s = go(s, c => c.id === 'chronicle');
     const chron = renderScreen(s, textChoices(s));
-    expect(chron).toContain("Chronicle: the company's story, Rare and up (3 of 13 entries"); // D-1237: Awaz joins at 3★, the rivals' tie; D-1219: week 3 won, no wound
+    expect(chron).toMatch(/Chronicle: the story of .+, Rare and up \(3 of 13 entries/); // D-1237: Awaz joins at 3★, the rivals' tie; D-1219: week 3 won, no wound
     expect(chron).toContain(`    The company's first quest won: Garlak Flintshank at ${placeText(planned[0]!)}. (Mythic)`);
     expect(chron).toContain('Memorial (0):');
     s = go(s, c => c.cmd.t === 'back');

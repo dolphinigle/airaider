@@ -15,6 +15,7 @@ interface ReqBase {
 /** A quest run (D-0309): lines in the order the run shows them. */
 export interface RunReq extends ReqBase {
   kind: 'run';
+  company?: string;                              // the company's name (names/company companyForAi)
   title: string; hook: string; foeType: string; place: string;
   weather?: string;    // D-1114: the quest's one weather in words ("rain"), absent when clear
   // D-1103 points 1176, 1178, 1216 (E-0475): one or two dealt remarks: the quest's odd terms (no id), or a squad merc's match on the quest
@@ -86,6 +87,7 @@ export interface ThemeReq extends ReqBase {
 /** The Base report's speech bubbles (D-0320): two or three speakers the engine picked, each with what they react to. */
 export interface ReportReq extends ReqBase {
   kind: 'report';
+  company?: string;                              // the company's name (names/company companyForAi)
   epithet?: EpithetNaming;
   /** D-1103 point 1550: next week's list event, re-titled and re-flavored for its cast (event-design.md, point 1484): the post (id, week,
    *  its offline title), the moment in words with the cast named, the cast, good or bad, the shown take as the fallback and its other takes as samples */
@@ -130,6 +132,7 @@ export interface EpithetNaming { unit: string; milestone: string; name: string; 
  */
 export interface ChatReq extends ReqBase {
   kind: 'chat';
+  company?: string;                              // the company's name (names/company companyForAi)
   name: string; persona: string; traits: string[]; speech: string; examples: string[];
   bio?: string;                                     // D-1103 point 1464: its bio (Merc.backstory, the recruit card's), its life before the company
   thrall?: string; manner?: string;                 // a thrall's disposition (absent: a merc) and its ruled manner (THRALL_MANNER: the gagged only muffle)

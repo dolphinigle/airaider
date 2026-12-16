@@ -8,8 +8,9 @@ import { FACES, SYSTEM, TIES, obj, str, strEnum } from './common';
 
 /** D-0627: each speaker's reply is its text, then its face (E-0218 samples/faces.md: either order varied the faces; after had no rejected line) */
 export function reportPrompt(r: ReportReq): AiPrompt {
+  const ends = r.company ? `The week ends at the base of ${r.company}, a mercenary company.` : "The week ends at a mercenary company's base.";
   const lines = r.speakers.length ? [
-    "The week ends at a mercenary company's base. Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.", // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
+    `${ends} Each speaker below says one plain remark, three to eight words, about the entry after their name, in the tone in brackets.`, // D-1180: each remark shows in its own topic section (the context-free verifier: "their own entry", not "what their line says")
     // D-0548: a dealt quirk rides after a semicolon in the tone, on one week in P.ai.quirkEvery; the sentence shows only then
     ...(r.speakers.some(x => /\(.*;.*\)/.test(x.who)) ? ['A habit after a semicolon in the brackets: that speaker uses it in their remark.'] : []),
     // D-0629: a big occasion several speak of (the same line after their names); the clause shows only that week
@@ -28,7 +29,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
   // its Job's building and whether it went well, the engine's
   if (r.story) {
     const st = r.story, first = st.who.split(/[ ,(]/)[0];
-    if (!lines.length) lines.push("The week ends at a mercenary company's base.");
+    if (!lines.length) lines.push(ends);
     lines.push('', `${st.who} worked at the ${st.at} this week.`,
       `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
     fields.story = str;
@@ -37,7 +38,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
   // event's news (one of its written news lines, dealt) and tells it as news, what happened and what it means; the picture is not described
   if (r.event) {
     const ev = r.event;
-    if (!lines.length) lines.push("The week ends at a mercenary company's base.");
+    if (!lines.length) lines.push(ends);
     // D-1103 point 1575 (the designer, on a thrall cast as the merc who "sold the companys stores to town fence": "i think just need to
     // clarify to the ai storyteller / flavor maker"): a thrall or captive in the cast gets one line on what that means
     const held = [/\ba thrall\b/.test(ev.cast) ? 'A thrall is owned by the company: unpaid, working under watch, never trusted with its goods or posts.' : '', /\ba captive\b/.test(ev.cast) ? 'A captive is locked in the pens, waiting to be sold or put to work.' : ''].filter(Boolean);

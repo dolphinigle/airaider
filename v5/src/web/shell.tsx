@@ -5,7 +5,7 @@
 
 import { Fragment, useEffect, useRef, useState, type CSSProperties, type Dispatch, type ReactNode, type SetStateAction } from 'react';
 import type { Choice, GameDifficulty, GameEvent, GameState } from '../engine/types';
-import { DIFFICULTIES, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
+import { DIFFICULTIES, companyName, NEED_GLYPH, buildingGlyph, P, PENS, penCap, choices, controlView, controlAhead, figText, difficultyName, difficultyOf, lowerDifficulties, findView, nextThreat, goodsView, levelGate, levelSummary, mainScreen, manpowerView, manpowerWords, mpText, nextManpowerText, prestigeBar, previewMorale, previewWeek, rationView, stockView, ticketNo, topBar, unitStar, type CalendarView, type FindView, type GoodLine, type LevelSummary, type PrestigeBar } from '../engine/index';
 import type { GuiAi, AiMode } from '../ai/browser';
 import { loadSave, type Prefs } from './App';
 import { NowPlaying, SoundControl } from './sound';
@@ -20,6 +20,7 @@ import { AiLog } from './ai-log';
 import { ART_WRITER_PICKS, IMAGE_GEN_PICKS } from '../ai/imagegen';
 import { artWriter, imageGenPref, onImageGenPref, setArtWriter, setImageGenPref } from './imagegen';
 import { SaveSlots } from './SaveSlots';
+import { CompanyField, CompanyName, randomCompany } from './CompanyName';
 import { Badge, Chip, CountUp, Drawer, Gauge, IconBtn, Modal, MoraleArrow, Panel, PortraitCard, num, pushToast, signed, tip, useNarrow, type Tone } from './kit';
 import './shell.css';
 
@@ -298,6 +299,7 @@ export function TopBar({ s, ai, aiBusy, onTitle, onLoad, onPrestige, onMorale, o
       </span>
       <Drawer open={menu} onClose={close} title="Settings" icon="⚙" testid="settings">
         {onLast && <Panel icon="📜" title="Last week"><button type="button" className="btn small" data-testid="menu-last-report" onClick={() => { close(); onLast(); }}>📜 Reread the week {s.report?.week ?? ''} report</button></Panel>}{/* D-1103 point 1299: the last report, top of the menu */}
+        <Panel icon="🏰" title="Company"><CompanyName s={s} send={send} /></Panel>
         <AiMenu ai={ai} busy={ai.mode !== 'off' ? aiBusy : 0} />
         <ImageMenu ai={ai} />
         <Panel icon="🔊" title="Sound"><SoundControl /></Panel>
@@ -542,17 +544,17 @@ function DifficultyPanel({ s, lower, send }: { s: GameState; lower: Choice[]; se
 
 // ------------------------------------------------------------ the start screen
 
-export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number, difficulty: GameDifficulty) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
+export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs: Prefs; setPrefs: Dispatch<SetStateAction<Prefs>>; onBegin: (seed: number, difficulty: GameDifficulty, company: string) => void; onResume: (g: GameState) => void; ai: GuiAi }) {
   const saved = loadSave(), ok = saved?.v === 5 ? saved : null;
   const [msg, setMsg] = useState(''); // an imported file that is not a save
-  const [opts, setOpts] = useState(false), [pick, setPick] = useState(false), [slots, setSlots] = useState(false), [diff, setDiff] = useState<GameDifficulty>(prefs.difficulty ?? 'hard');
+  const [opts, setOpts] = useState(false), [pick, setPick] = useState(false), [slots, setSlots] = useState(false), [diff, setDiff] = useState<GameDifficulty>(prefs.difficulty ?? 'hard'), [company, setCompany] = useState(randomCompany);
   const top = ok ? [...ok.roster.mercs].sort((a, b) => b.level - a.level || unitStar(b) - unitStar(a)).slice(0, 3) : [];
   return (
     <div className="start">
       <div className="start-box">
         <h1 className="title"><span className="title-mark" aria-hidden="true">⚔</span> airaider</h1>
         {ok && (
-          <Panel className="start-continue" testid="continue" title="Autosave" icon="⟳">
+          <Panel className="start-continue" testid="continue" title={companyName(ok)} icon="⟳">
             <span className="sc-faces">{top.map(m => <PortraitCard key={m.id} m={m} size="xs" />)}</span>
             <span className="sc-chips">
               <Chip icon="📅" n={ok.week} tip={['Week']} />
@@ -569,11 +571,12 @@ export function StartScreen({ prefs, setPrefs, onBegin, onResume, ai }: { prefs:
         </span>
         {msg && <p className="note bad">{msg}</p>}
       </div>
-      {/* FT-036 (D-1103 point 971): a new company picks its difficulty first */}
-      <Modal open={pick} onClose={() => setPick(false)} title="Choose the difficulty" icon="💀" wide testid="diff-pick">
+      {/* a new company picks its name and (FT-036, D-1103 point 971) its difficulty first; an emptied name takes the seed's idea */}
+      <Modal open={pick} onClose={() => setPick(false)} title="New company" icon="🏰" wide testid="diff-pick">
+        <label className="row center"><b>Company name</b><CompanyField value={company} onChange={setCompany} /></label>
         <span className="diffrow diffpick">{DIFFICULTIES.map(d => <DiffCard key={d} d={d} picked={d === diff} onPick={() => setDiff(d)} testid={`diff-${d}`} />)}</span>
         <p className="note">Easier settings only change how many goods the needs use: Morale and Terror still count the same. You can lower it later, never raise it.</p>
-        <span className="row center"><button type="button" className="btn go big" data-testid="diff-begin" onClick={() => { setPick(false); onBegin(prefs.seed, diff); }}>Begin on {difficultyName(diff)}</button></span>
+        <span className="row center"><button type="button" className="btn go big" data-testid="diff-begin" onClick={() => { setPick(false); onBegin(prefs.seed, diff, company); }}>Begin on {difficultyName(diff)}</button></span>
       </Modal>
       {/* FT-060: the save slots (saving is in the game's ⚙ Settings) */}
       <Modal open={slots} onClose={() => setSlots(false)} title="Load game" icon="📂" testid="slots"><div className="start-slots"><SaveSlots onLoad={g => { setSlots(false); onResume(g); }} /></div></Modal>

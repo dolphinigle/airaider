@@ -2,7 +2,7 @@
 // have a memory size" / "ai should pick which expression to use. for the character, use the AVATAR as the one talking"): the avatar says a
 // line, the engine asks the AI for the unit's reply (its last lines up to the memory size), the reply lands with its face.
 import { describe, expect, it } from 'vitest';
-import { P, newGame, step } from '../src/engine';
+import { P, companyName, newGame, step } from '../src/engine';
 import { isAvatar } from '../src/engine/roster';
 import { promptFor } from '../src/ai';
 import type { ChatReq, GameState } from '../src/engine/types';
@@ -102,7 +102,7 @@ describe('D-1103 point 1446: the talk with a unit', () => {
     s = go(s, { t: 'chat', unit: id, text: 'You owe me a drink.' });
     const p = promptFor(req(s)!), av = s.roster.mercs.find(isAvatar)!, m = s.roster.mercs.find(x => x.id === id)!;
     expect(p.user).toContain(`You are ${m.name}: a mercenary of the company`);
-    expect(p.user).toContain(`You are talking with ${av.name}, the company's leader`);
+    expect(p.user).toContain(`You are talking with ${av.name}, the leader of ${companyName(s)}, a mercenary company`);
     expect(p.user).toContain('About this talk: They lost a bet to you yesterday.');
     expect(p.user).toContain(`${av.name.split(' ')[0]}: You owe me a drink.`);
     expect(p.user).toMatch(/face: the face/);

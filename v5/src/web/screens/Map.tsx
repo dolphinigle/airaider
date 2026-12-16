@@ -8,8 +8,7 @@
 // walk (a full-screen overlay played after the send-off, in sequence): the walk now plays on the map behind the screen, nothing waits on it.
 
 import { useEffect, useLayoutEffect, useMemo, useRef, useState, type MouseEvent, type ReactNode, type RefObject } from 'react';
-import { FACTIONS, FACTION_LAND, MAP_H, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, cellX, cellY, homeAt, mapView, ownerAt, placeOf, territoryCells, type MapView } from '../../engine/index';
-import { locationAt } from '../../engine/data';
+import { FACTIONS, FACTION_LAND, MAP_H, MAP_SUBDIVISION, MAP_W, PAINT_H, PAINT_W, cellX, cellY, mapView, ownerAt, placeOf, territoryCells, type MapView } from '../../engine/index';
 import type { GameState, Merc } from '../../engine/types';
 import { foeTypeImg, mercFace, mercPlay } from '../look';
 import { ScreenHead } from './common';
@@ -41,7 +40,6 @@ function outline(cells: readonly number[]): string {
 /** The faction lands' tint, one rect per painted tile (built once: the lands are fixed in v5). */
 const LAND_RECTS = FACTION_LAND.flatMap((f, tile) => (f ? [{ tile, f }] : []));
 /** The name a territory shows on hover. */
-const nameOf = (id: string): string => (id === 'base' ? "The company's base" : homeAt(id)?.name ?? locationAt(id)?.name ?? id);
 
 /** The screen pixels a box of `view.w` cells spans across an element (ResizeObserver; 0 until measured). */
 export function useWidth(el: RefObject<Element | null>): number {
@@ -170,7 +168,7 @@ export function WorldMap({ s, cs, send }: ScreenProps) {
       <ScreenHead title="World map" icon="🗺️" cs={cs} send={send} right={<span className="wm-base" data-testid="map-biome">{v.base.line}</span>} />
       <div className="wm-frame">
         <MapLayer v={v} k={k} pins={pins} wonMarks={false} svgRef={box} onMove={onMove} onLeave={() => setHover(null)}
-          hover={hp && hover ? { cells: hover !== 'base' ? territoryCells(s, hover) : [], label: `${nameOf(hover)} · ${hp.biomeName}`, cell: hp.cell } : null} />
+          hover={hp && hover ? { cells: hover !== 'base' ? territoryCells(s, hover) : [], label: `${hp.name} · ${hp.biomeName}`, cell: hp.cell } : null} />
       </div>
       <p className="note wm-foot">
         {v.base.line}, at the {v.base.region}{v.moved ? `; the base took the only cell of ${v.moved.name}, which moved next door` : ''}.

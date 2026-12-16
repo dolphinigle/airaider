@@ -4,7 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { DIFFICULTIES, P, choices, fixSave, goodInfo, goodInfoText, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
+import { DIFFICULTIES, companyName, P, choices, fixSave, goodInfo, goodInfoText, difficultyLine, difficultyOf, inventoryView, newGame, pullCards, pullOrRevealText, stallGoods, step } from '../engine/index';
 import { BUILDING_NAMES, GOODS } from '../engine/data';
 import type { Choice, Command, GameDifficulty, GameEvent, GameState } from '../engine/types';
 import { autoPick, setIgnoreOptional } from './policy';
@@ -21,7 +21,7 @@ import { SLOTS, autosNewest, deleteSlot, listSlots, readAuto, readSlot, slotLine
 
 const ROOT = resolve(dirname(fileURLToPath(import.meta.url)), '../..');
 const DEFAULT_SAVE = resolve(ROOT, 'saves/cli.json');
-const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save path]      start a seeded game (FT-036: Hard the default; Normal and Easy draw 75% / 50% of the needs' goods and add +1 / +2 to the manpower limit)
+const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--company "name"] [--save path]      start a seeded game (FT-036: Hard the default; Normal and Easy draw 75% / 50% of the needs' goods and add +1 / +2 to the manpower limit)
        cli show [screen] [--json]            the open screen, or open a screen by name (jobs, needs …); --json: the whole state
        cli show ladder                       the Prestige ladder: rungs paid, Prestige held, the rungs ahead and the manpower each adds
        cli show research <building> · cli show research look <id>   a building's own upgrade screen (built or not: its build first), one node in full; the build menu is on the Base screen (show base)
@@ -33,6 +33,7 @@ const USAGE = `usage: cli new [--seed N] [--difficulty hard|normal|easy] [--save
        cli theme <building> <text...>        theme a building (free text; the AI writes the rest)
        cli chat <unit> [text...] [--context <text>] [--memory <tokens>] [--clear] [--on]   talk with a merc or thrall as your avatar (the AI answers; --on: say nothing, they go on)
        cli epithet <unit> <number>   display an earned epithet
+       cli company [name...]                 show or change the company's name
        cli edit <unit> name|ability|height|archetype|lore|look<Line> <text...>   change a unit's name, its ability's name, height (cm), archetype (one or two, comma-separated), lore (empty clears it)
                                              or a line of its written look (lookName, lookBody, lookClothes, lookPose, lookVignette, lookHappy, ...: the card lists them; empty undoes); no AI call
                                              a thrall's or captive's disposition: edit th1 disposition Docile (one of the thrall table's 20)
@@ -192,9 +193,9 @@ async function main(): Promise<void> {
     case 'new':
       { const d = String(flags.difficulty ?? 'hard') as GameDifficulty;
         if (!DIFFICULTIES.includes(d)) throw new Error(`--difficulty is one of ${DIFFICULTIES.join(', ')}`);
-        s = await settled(newGame({ seed: Number(flags.seed ?? 1), difficulty: d })); }
+        s = await settled(newGame({ seed: Number(flags.seed ?? 1), difficulty: d, company: String(flags.company ?? '') })); }
       save(path, s);
-      console.log(`seed ${s.seed} · ${difficultyLine(difficultyOf(s))}`);
+      console.log(`${companyName(s)} · seed ${s.seed} · ${difficultyLine(difficultyOf(s))}`);
       console.log(renderScreen(s, textChoices(s)));
       return;
     case 'show': {
@@ -286,6 +287,16 @@ async function main(): Promise<void> {
     case 'epithet': {
       s = epithetCmd(load(path), rest, console.log);
       save(path, s);
+      return;
+    }
+    case 'company': { // the company's name (the GUI's ✏️ on the Prestige screen and in the Settings)
+      s = load(path);
+      if (rest.length) {
+        const r = step(s, { t: 'nameCompany', name: rest.join(' ') }), bad = r.events.find(e => e.t === 'error');
+        if (bad) throw new Error((bad as { text: string }).text);
+        s = r.state; save(path, s);
+      }
+      console.log(companyName(s));
       return;
     }
     case 'edit': case 'regen': case 'art': { // D-1215, D-1216: the unit art (text parity with the merc card's pencils, the two Redraw buttons (D-1103 point 915), Keep new / Keep old)

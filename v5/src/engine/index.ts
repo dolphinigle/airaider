@@ -15,10 +15,12 @@ import { applyInventoryCommand, inventoryChoices, newInventory } from './invento
 import { FACTIONS, factionsChoices } from './factions';
 import { chronicleStep, rememberFounders } from './chronicle';
 import { dealFactionPeople } from './names';
+import { cleanCompany, companyIdea } from './names/company';
 import { newRelations, relationsStep, seedPairs } from './relations';
 import { settleBase } from './world/map';
 
 export * from './types';
+export { COMPANY_NAME_MAX, cleanCompany, companyIdea, companyName } from './names/company';
 export { DIFFICULTIES, difficultyLine, difficultyName, difficultyOf, lowerDifficulties, needsMult } from './difficulty'; // FT-036 (D-1103 point 971)
 export { P, levelRow, levelValue, workW } from './params';
 export { clone, moraleArrow, moraleArrowText, signedTenths, tenths, voiceExamples, type ArrowParts } from './util';
@@ -148,7 +150,7 @@ export type { EndWeekGood, EndWeekLane, EndWeekSummary } from './week/summary';
 
 /** Which module applies each command tag. Exhaustive: a new tag fails typecheck until it is routed. */
 const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 'contracts' | 'inventory' | 'factions'> = {
-  open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week',
+  open: 'week', back: 'week', endWeek: 'week', continue: 'week', difficulty: 'week', nameCompany: 'week',
   build: 'base', buy: 'base', buyAndUpgrade: 'base', boost: 'base', goldLevel: 'base', research: 'base', disable: 'base', enable: 'base', toggle: 'base', toggleLevel: 'base', level: 'base', innSeek: 'base', kinTick: 'base', kinScope: 'base', kinStrength: 'base', paint: 'base', buyTile: 'base', tileMode: 'base', autoTiles: 'base', autoKey: 'base', autoFloor: 'base', autoPrio: 'base', assign: 'base', unassign: 'base',
   lesson: 'base', endLesson: 'base', access: 'base', accessMode: 'base', accessRecruits: 'base', giveRelic: 'base', takeRelic: 'base', bestFit: 'base', theme: 'base', makeUntil: 'base', openSlot: 'base', move: 'base', stair: 'base', decor: 'base',
   dismiss: 'roster', reveal: 'roster', hire: 'roster', keep: 'roster', pass: 'roster', toPens: 'roster', starUp: 'roster', edit: 'roster', epithet: 'roster', artDrawn: 'roster', artKeep: 'roster', lookWritten: 'roster', chat: 'roster', chatSet: 'roster', chatClear: 'roster', chatEdit: 'roster', chatDelete: 'roster',
@@ -159,7 +161,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */
-const OUTSIDE_CHOICES = new Set<CommandTag>(['aiText', 'theme', 'chat', 'chatSet', 'chatClear', 'chatEdit', 'chatDelete', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit', 'lesson', 'endLesson']); // lesson, endLesson: D-1103 point 1472, any lesson the rules allow (base/training's handler checks it; the screens list the best); hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
+const OUTSIDE_CHOICES = new Set<CommandTag>(['nameCompany', 'aiText', 'theme', 'chat', 'chatSet', 'chatClear', 'chatEdit', 'chatDelete', 'makeUntil', 'autoFloor', 'move', 'stair', 'decor', 'paint', 'buyGoods', 'edit', 'epithet', 'artDrawn', 'lookWritten', 'hunt', 'giveRelic', 'bestFit', 'lesson', 'endLesson']); // lesson, endLesson: D-1103 point 1472, any lesson the rules allow (base/training's handler checks it; the screens list the best); hunt: D-1237, any skill mod at any star (the handler checks it; the Relic menu lists the relic's own star) // free text (D-1216's edits); the regenerate's art (D-1215); D-0324's make-until target, D-1200's room move, stair slide and decoration spot and D-0549's tile paint take any number (any slot, any spot, any tile, any good)
 
 /** loop.md "The opening" (D-0298, D-0307, D-0309): the starting base, 3 starters (2 fighters), gold and goods, the first board. */
 export function newGame(opts: NewGameOpts): GameState {
@@ -168,6 +170,7 @@ export function newGame(opts: NewGameOpts): GameState {
     gold: P.start.gold, stock: { ...P.start.stock }, base: newBase(), roster: newRoster(), quest: newQuestState(), ai: { requests: [] }, events: { active: [], past: [], keysDone: [] }, contracts: newContracts(), calendar: { startAt: P.calendar.startAt }, inv: newInventory(),
     report: null, history: [], tally: {}, nextId: 1,
     ...(opts.difficulty && opts.difficulty !== 'hard' ? { difficulty: opts.difficulty } : {}), // FT-036 (D-1103 point 971)
+    companyName: cleanCompany(opts.company ?? '') || companyIdea(opts.seed), // before the starters: their calls are made below
     map: settleBase(opts.seed), // D-1125: the base's random spot on the world map (hashed from the seed, no s.rng draw)
   };
   s.roster.mercs = starters(s);

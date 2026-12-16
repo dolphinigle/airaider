@@ -93,6 +93,7 @@ export function useOverlay(open: boolean, onClose: () => void, box: RefObject<HT
     const raf = requestAnimationFrame(enter);
     const key = (e: KeyboardEvent) => {
       if (!top()) return;
+      if (e.key === 'Escape' && e.target instanceof Element && e.target.closest('[data-esc="own"]')) return; // a field whose Esc cancels its own edit
       if (e.key === 'Escape') { e.preventDefault(); e.stopPropagation(); close.current(); return; }
       if (e.key !== 'Tab' || !box.current) return;
       const list = items();

@@ -9,6 +9,7 @@ import { RESOURCE_GLYPH, ladderView, manpowerWords, mpText, nextManpowerText, pr
 import { buildingImg, findChoice } from '../look';
 import { Badge, Chip, Delta, Gauge, Panel, num, tip } from '../kit';
 import { ScreenHead } from './common';
+import { CompanyName } from '../CompanyName';
 import { Rest } from './parts';
 import type { ScreenProps } from './props';
 import './needs.css';
@@ -149,7 +150,7 @@ export function Prestige({ s, cs, send }: ScreenProps) {
   ];
   return (
     <section className="screen prestige-screen">
-      <ScreenHead title="Prestige" icon={P_ICON} cs={cs} send={send} />
+      <ScreenHead title="Prestige" icon={P_ICON} cs={cs} send={send} right={<CompanyName s={s} send={send} />} />
       <Panel className="pr-head" testid="prestige-track">
         <div className="pr-top">
           <span className="pr-standing" data-testid="prestige-standing" {...tip(['Prestige tier', standingOf(s).height, `quests are made at Lv ${standingOf(s).index + 1}`])} tabIndex={0}>🏅 Tier {standingOf(s).index + 1} · {standingOf(s).name} · ⚔️ Quests Lv {standingOf(s).index + 1}</span>{/* D-0629, D-1103 point 1603 */}

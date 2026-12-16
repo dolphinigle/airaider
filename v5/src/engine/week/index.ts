@@ -40,6 +40,7 @@ import { combineWeek, inventoryOpen } from '../inventory';
 import { factionWeek, factionsOpen, isFavourKey, relationWeek, standingWeek } from '../factions';
 import { relationsWeek } from '../relations';
 import { epithetWeek } from '../names/epithets';
+import { nameCompany } from '../names/company';
 
 /** The room screens with their rooms (the hold's SCREEN_OF): each links to its rooms' upgrade screens (D-1192, D-1103 point 950). */
 const ROOM_SCREEN: Partial<Record<ScreenName, string[]>> = { dorm: ['Dormitory'], cells: [PENS], market: ['Market'], training: [TRAINING], contracts: [OFFICE, BROKER], pens: [PIT] };
@@ -264,6 +265,7 @@ export function applyWeekCommand(s: GameState, cmd: WeekCommand, ev: GameEvent[]
     }
     case 'back': s.screen = { name: mainScreen(s) }; return;
     case 'endWeek': endWeek(s, ev); return;
+    case 'nameCompany': nameCompany(s, cmd.name, ev); return;
     case 'difficulty': if (s.phase === 'plan') setDifficulty(s, cmd.to, ev); return; // FT-036 (D-1103 point 971)
     case 'continue':
       if (s.phase === 'reward') { s.phase = 'report'; s.screen = { name: 'report' }; }

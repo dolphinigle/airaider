@@ -26,7 +26,7 @@ lines: what they say when given a job, sent on a quest, or given an item: two of
 bio: a noun-phrase introduction beginning "A" or "An", rooted in their former trade and life so far; anyone else in it goes by a role (a mentor, a captain), never a name.
 quarters: what they would like to keep in their room, to suit who they are, even before they own it: one good from each list.
 - simple: rugs, wool, linen, pottery, woodenware, flowers, fruit, parchment, ink, games, charms, art, hats, boots, practice weapons, leather, pipeweed, mead, mana, runestones
-- fine: velvet, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
+- fine: books, figurines, glassware, armaments, cloak, gloves, buckles, incense, soap, wine, moonshine, sweet resin, holy water, potion, cages, poison, bombs, dye, iron tools, honey
 - rich: fine art, jewelry, gems, fine clothes, fine boots, fragrance, lotions, liqueur, tea, sweets, opium, beasts, steel tools, medicines, magic scrolls, tomes
 quartersUse: under the same list names, for each good picked in quarters, why they want it or what they do with it, without naming the good: two to six plain words, as "for a woodcarving hobby" or "to remember a lost sister".
 The bio fits in two hundred eighty characters, the speech in a hundred forty. Examples from other characters:
@@ -142,7 +142,7 @@ Card line (Stoic himbo): Fed the horses. Should I feed them again?
      "items": {
       "type": "string",
       "enum": [
-       "velvet",
+       "books",
        "figurines",
        "glassware",
        "armaments",

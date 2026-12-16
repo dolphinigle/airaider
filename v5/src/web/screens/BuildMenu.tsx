@@ -6,7 +6,7 @@ import { useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
 import type { Choice } from '../../engine/types';
 import { BUILDINGS, DREADS, JOBS } from '../../engine/data';
 import { GoodIcon } from '../GoodIcon';
-import { NEED_GLYPH, NEED_OF, P, bedWord, RESOURCE_GLYPH, needName, nodeRecipes, placeWhy, recipeText, buildMenu, type BuildCard, type BuildSector, type Cell, namesOf } from '../../engine/index';
+import { companyName, NEED_GLYPH, NEED_OF, P, bedWord, RESOURCE_GLYPH, needName, nodeRecipes, placeWhy, recipeText, buildMenu, type BuildCard, type BuildSector, type Cell, namesOf } from '../../engine/index';
 import { buildingImg, byId, findChoice } from '../look';
 import { Chip, Cost, Modal, tip, useNarrow } from '../kit';
 import { ChoiceBtn } from '../ui';
@@ -187,7 +187,7 @@ export function BuildMenu({ s, cs, send, open, at: slot, onClose, onPick }: Pick
           {sectors.map(x => { const l = label.get(x.name)!; return (
             <span key={x.name} className="bt-sector" data-lane={x.name} style={{ left: `${l.x}%`, top: `${l.y}%`, ['--tone' as string]: SECTOR_TONE[x.name] }}><span aria-hidden="true">{x.icon}</span> {x.label}</span>
           ); })}
-          <span className="bt-hub" {...tip(['Your company', `${built} buildings stand`])}><b>🏰</b><small>{built} built</small></span>
+          <span className="bt-hub" {...tip([companyName(s), `${built} buildings stand`])}><b>🏰</b><small>{built} built</small></span>
           {cards.map(x => { const a = at.get(x.c.building)!; return node(x, { left: `${a.x}%`, top: `${a.y}%` }); })}
         </div>
       )}

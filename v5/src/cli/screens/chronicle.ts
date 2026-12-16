@@ -2,7 +2,7 @@
 // (the whole list by season, Rare and up, then the memorial of everyone gone). The engine words every row; this file only lays them out.
 
 import type { GameState } from '../../engine/types';
-import { P, RARITY, chronicleView, memoryRows, starText, type MemoryRow } from '../../engine/index';
+import { P, companyName, RARITY, chronicleView, memoryRows, starText, type MemoryRow } from '../../engine/index';
 import type { Render } from './common';
 
 const rowLine = (r: MemoryRow, when = true): string => `${when ? `${r.when.padEnd(7)} ` : ''}${r.text} (${r.word})`;
@@ -19,7 +19,7 @@ export const CHRONICLE_SCREENS: Partial<Record<GameState['screen']['name'], Rend
   chronicle: s => {
     const v = chronicleView(s);
     return [
-      `Chronicle: the company's story, ${RARITY[P.memories.chronicleFrom]} and up (${v.shown} of ${v.total} entries; a unit's card holds all of its own)`,
+      `Chronicle: the story of ${companyName(s)}, ${RARITY[P.memories.chronicleFrom]} and up (${v.shown} of ${v.total} entries; a unit's card holds all of its own)`,
       ...(v.seasons.length ? v.seasons.flatMap(x => [`  ${x.when}`, ...x.rows.map(r => `    ${rowLine(r, false)}`)]) : ['  Nothing worth the chronicle yet.']),
       '',
       `Memorial (${v.memorial.length}):`,

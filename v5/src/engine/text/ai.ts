@@ -38,6 +38,7 @@ import { FACTION } from '../data/factions';
 import { envoyTitle } from '../factions/deals';
 import { displayedEpithet, earnedEpithets, nameEpithet } from '../names/epithets';
 import { factionPerson } from '../names';
+import { companyForAi } from '../names/company';
 import { LIST_BY_ID } from '../events/list/when'; // D-1103 point 1550 (read at call time only)
 import { genderOf } from '../relations/kin';
 
@@ -159,7 +160,7 @@ export function quirkSpeech(speech: string, key: string): string {
 function runReq(s: GameState, run: Run, quirk = false): RunReq {
   const q = run.quest, d = q.deal, remarks = dealRemarks(s, run);
   return {
-    id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week,
+    id: `run:${q.id}`, kind: 'run', ref: q.id, week: s.week, ...companyForAi(s),
     // E-0468 audit class 8: a raid is fought at the fort (its rooms are the hold's), and the card's due date stays the card's
     title: q.title, hook: q.hook.replace(/ by Y\d+ \w+ \d+/, ''), foeType: q.foeType, place: atHome(q) ? "the company's own fort" : d?.place ?? '', foes: q.foeNames, boss: q.bossName, ...(bossGender(q) ? { bossIs: bossGender(q) } : {}), // FT-074
     ...(q.place && q.place.weather !== 'clear' ? { weather: weatherWord(q.place.weather) } : {}), // D-1114: the one weather, named when not clear
@@ -308,7 +309,7 @@ export function chatRequest(s: GameState, m: Merc, goOn = false): void {
   const hurt = m.injuries[0]?.name.toLowerCase();
   const doing = [job ? `works at the ${job}` : '', hurt ? `is hurt: ${hurt}` : ''].filter(Boolean).join(', and ');
   put(s, {
-    id: chatId(m.id, c), kind: 'chat', ref: m.id, week: s.week,
+    id: chatId(m.id, c), kind: 'chat', ref: m.id, week: s.week, ...companyForAi(s),
     name: m.name, persona: m.thrall ? (m.persona ? `once ${m.persona.toLowerCase()}` : '') : m.persona ?? '', traits: m.traits.filter(x => x.kind === 'personality').map(x => x.name),
     speech: m.speech ?? '', examples: voiceExamples(m), ...(m.backstory ? { bio: m.backstory } : {}), ...(m.thrall ? { thrall: d.toLowerCase(), ...(THRALL_MANNER[d] ? { manner: THRALL_MANNER[d] } : {}) } : {}),
     ...(doing ? { doing } : {}), avatar: { name: av.name, ...(av.title ? { title: av.title } : {}) }, ...(c.context ? { context: c.context } : {}),
@@ -363,7 +364,7 @@ export function reportRequest(s: GameState): void {
   // D-1103 point 1461: the week's tiny story rides on this call too: the merc in words (name, persona, tone), where it worked, good or bad
   const sm = r.story ? findUnit(s, r.story.unit) : undefined;
   const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up } : undefined;
-  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length || event ? s.week + 1 : s.week, speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}), ...(event ? { event } : {}),
+  put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length || event ? s.week + 1 : s.week, ...companyForAi(s), speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}), ...(event ? { event } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
 

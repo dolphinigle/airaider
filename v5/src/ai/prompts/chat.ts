@@ -29,7 +29,8 @@ export function chatPrompt(r: ChatReq): AiPrompt {
   const me = first(r.name), lead = first(r.avatar.name);
   const role = r.thrall ? `a thrall (a slave the company holds and works), ${r.thrall}` : 'a mercenary of the company';
   const about = [role, r.persona, r.traits.join(', ')].filter(Boolean).join('; ');
-  const leader = r.thrall ? `${r.avatar.name}, your master and the company's leader` : `${r.avatar.name}, the company's leader`;
+  const leads = r.company ? `the leader of ${r.company}, a mercenary company` : "the company's leader";
+  const leader = `${r.avatar.name}, ${r.thrall ? 'your master and ' : ''}${leads}`;
   const user = [
     `You are ${r.name}: ${about}.`,
     // D-1103 point 1464 (the designer: "talk should get Bio though???" / "its an important description of who they are"): the bio, right under the name
