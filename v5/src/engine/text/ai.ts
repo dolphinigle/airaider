@@ -377,8 +377,8 @@ export function reportRequest(s: GameState): void {
  */
 export function listEventAsk(s: GameState): ReportReq['event'] | undefined {
   const wk = s.week + 1, prep = s.prep?.week === wk ? s.prep.posted ?? [] : [];
-  const e = [...(s.events?.log ?? []), ...prep].find(x => x.paper === wk && x.pic);
-  if (!e || !LIST_BY_ID[e.id]) return undefined;
+  const e = [...(s.events?.log ?? []), ...prep].find(x => x.paper === wk && x.pic && LIST_BY_ID[x.id]); // point 1621: winter and the openings have pictures too
+  if (!e) return undefined;
   const units = (e.people ?? []).map(id => anyUnit(s, id)).filter((m): m is Merc => !!m);
   const cast = units.length ? units.map(m => `${m.name}, ${m.captive ? 'a captive ' : m.thrall ? 'a thrall ' : ''}${genderOf(m) === 'woman' ? 'woman' : 'man'}`).join('; ') : 'the whole company, nobody named';
   // point 1552: a faction event names its faction; point 1553: and gives its story (the designer: "the faction name/lroe should be given

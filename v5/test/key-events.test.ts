@@ -6,9 +6,12 @@ import { P, bannerLines, choices, eventBanner, newGame } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { EVENT_BY_ID, KEY_EVENTS } from '../src/engine/events';
 import { favour } from '../src/engine/factions';
+import { drawEvents } from '../src/engine/events/director';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState } from '../src/engine/types';
+import { FIXED_EVENTS, keyTelling, winterTelling } from '../src/engine/events/fixed';
+import { KEY_EVENTS as KEYS } from '../src/engine/events/data';
 
 /** Resolve this week (nobody away) and start the next, as leaving the report does. */
 function nextWeek(s: GameState, ev: GameEvent[] = []): GameState {
@@ -42,12 +45,14 @@ describe('D-0603, D-1126: the milestones', () => {
     expect(s.events.keysDone).toContain('key.inn');
     expect(ev.some(e => e.t === 'event' && e.event === 'key.inn')).toBe(true);
     // the popup, the text UI, the paper and the report show it like a drawn event
+    const told = keyTelling(s, 'key.inn')!; // D-1103 point 1621: this game's telling
+    expect(eventBanner(s).find(b => b.id === 'key.inn')!).toMatchObject({ title: told.t, pic: `${told.id}-t1` });
     expect(eventBanner(s).find(b => b.id === 'key.inn')!.chips[0]!.text).toBe('+2 recruits');
-    expect(bannerLines(s).some(l => l.startsWith('[GOOD] The Inn Opens:'))).toBe(true);
-    expect(text(s)).toContain('The Inn Opens');
+    expect(bannerLines(s).some(l => l.startsWith(`[GOOD] ${told.t}:`))).toBe(true);
+    expect(text(s)).toContain(told.t);
     expect(s.chronicle!.some(e => e.kind === 'event' && e.about?.ref === 'key.inn' && e.rarity === 4)).toBe(true); // its memory: 3★ is Rare (D-1121 starTier)
     resolveWeek(s, [], []);
-    expect(s.report!.events).toContain('The Inn Opens');
+    expect(s.report!.events).toContain('The Inn Opens'); // the report's chip names the event itself
     // never again: later weeks, or the Inn torn down and built again
     s.phase = 'report'; startNextWeek(s, []);
     expect(keysIn(s)).toEqual([]);
@@ -79,7 +84,7 @@ describe('D-0603, D-1126: the milestones', () => {
       t.base.buildings.Inn = makeBuilding('Inn');
       nextWeek(t);
       expect(keysIn(t)).toEqual(['key.inn']);
-      expect((t.events.log ?? []).filter(p => p.week === t.week && p.pic)).toEqual([]);
+      expect((t.events.log ?? []).filter(p => p.week === t.week && p.poster === 'director')).toEqual([]);
     }
   });
 
@@ -126,5 +131,31 @@ describe('D-1103 point 1218: The Prison Opens', () => {
     expect(s.events.active.find(a => a.id === 'key.prison')!.note).toMatch(/^Free captive Unknown: .+ \(see Unknowns\)\.$/);
     expect(eventBanner(s).find(b => b.id === 'key.prison')!.chips[0]!.text).toBe('+1 captive');
     for (let i = 0; i < 3; i++) { nextWeek(s); expect(keysIn(s)).not.toContain('key.prison'); }
+  });
+});
+
+describe('D-1103 point 1621: the fixed events are told several ways', () => {
+  it('each opening has four tellings, games differ, one game keeps its own; the Embassy names its faction, the Warehouse explains the Inventory', () => {
+    for (const k of KEYS) {
+      expect(FIXED_EVENTS[k.id]).toHaveLength(4);
+      const seen = new Set(Array.from({ length: 40 }, (_, i) => keyTelling(newGame({ seed: i + 1 }), k.id)!.id));
+      expect(seen.size).toBe(4);
+      const s = newGame({ seed: 3 });
+      s.week = 8;
+      s.base.buildings[k.milestone.built] = makeBuilding(k.milestone.built);
+      nextWeek(s);
+      const e = s.events.log!.find(p => p.id === k.id)!;
+      expect(e.title).toBe(keyTelling(s, k.id)!.t);
+      expect(e.line).not.toContain('{');
+      if (k.id === 'key.warehouse') expect(e.line).toContain('The Inventory holds your consumables now');
+      if (k.id === 'key.embassy') expect(e.line).toContain(/^(.+) favour/.exec(e.gave!)![1]!);
+    }
+  });
+  it('winter is a news item with its own picture; none comes again until all eight were shown', () => {
+    const s = newGame({ seed: 5 }), ids: string[] = [];
+    for (let y = 0; y < 8; y++) { s.week = 9 + y * P.calendar.yearWeeks; ids.push(winterTelling(s).id); }
+    expect(new Set(ids).size).toBe(8);
+    s.week = 9; drawEvents(s, []);
+    expect(s.events.log!.find(e => e.id === 'cal.winter')).toMatchObject({ class: 'news', title: winterTelling(s).t, pic: `${winterTelling(s).id}-t1` });
   });
 });

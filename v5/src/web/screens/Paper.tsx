@@ -95,7 +95,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
               return (
                 <li key={k} className={`pp-tile ${n.good === false ? 'bad' : 'good'}`} data-testid="paper-news">
                   {/* D-1147: a solo moment shows its merc with a thought bubble */}
-                  {one.length ? <MomentScene units={one} good={n.good !== false} marks={[soloMark(n.id)]} speed={speed} small testid="paper-solo-scene" /> : <span className="pp-tic" aria-hidden="true">{ICON_OF(n)}</span>}
+                  {one.length ? <MomentScene units={one} good={n.good !== false} marks={[soloMark(n.id)]} speed={speed} small testid="paper-solo-scene" /> : n.pic ? <EventPic pic={n.pic} good={n.good !== false} icon={ICON_OF(n)} small /> : <span className="pp-tic" aria-hidden="true">{ICON_OF(n)}</span>}
                   <span className="pp-tbody"><b className="pp-tt">{n.title}</b><Chips chips={n.chips} /><span className="pp-line">{n.line}{n.gave && !n.id.startsWith('solo.') ? ` ${n.gave}` : ''}</span>{n.why && <span className="pp-why" data-testid="paper-why"><b>Why:</b> {n.why}</span>}</span>
                 </li>
               );

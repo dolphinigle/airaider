@@ -57,6 +57,10 @@ button.tb-block:hover { background: var(--dark-2); }
 .tb-mpover { font-weight: 800; }
 .tb-pnum { display: flex; align-items: baseline; gap: var(--s1); white-space: nowrap; line-height: 1.1; }
 .tb-pres .tb-ic { color: var(--prestige-l); font-family: var(--mono); }
+/* D-1103 point 1622: the Prestige tier, a pointed plate with its number */
+.tb-tier { align-self: center; display: inline-grid; padding: 1.5px 2px; margin-right: 2px; background: var(--prestige-l); clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 9px 100%, 0 50%); }
+.tb-tier span { display: grid; place-items: center; min-width: 34px; height: 24px; padding: 0 10px; background: var(--dark-2); color: var(--prestige-l); font: 800 var(--t-md) var(--mono); line-height: 1;
+  clip-path: polygon(9px 0, calc(100% - 9px) 0, 100% 50%, calc(100% - 9px) 100%, 9px 100%, 0 50%); }
 .tb-big { font: 700 var(--t-xl) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }
 .tb-big.neg, .tb-word.neg { color: var(--hp-foe-l); } /* .tb-word.neg: D-1103 point 612, a short week's grace chip */
 .tb-mid { font: 700 var(--t-lg) var(--mono); font-variant-numeric: tabular-nums; color: var(--dark-ink); }

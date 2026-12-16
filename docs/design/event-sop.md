@@ -109,6 +109,10 @@ From each concept and its takes, the derive pass writes:
 - **Size:** 1536x1024; the prompt says "wide landscape (3:2)" (Codex has no size setting).
 - **The prompt** (point 1509): the frame line, the take's scene (50-90 words of natural prose, written by the takes' writer from the deal; never a list of every figure's fields: "i think you overspecify the gears etc"), the beastfolk rule (wolfkin and cat-folk men furry anthros, dragonkin men scaled dragon anthros, their women human with ears or horns), the people line by tone, the style line and the style reference picture.
 
+## Fixed events (always come): several tellings
+
+The designer (D-1103 point 1621): "the fixed events like this to have several possible events so differnet playthrough feels different? (just flavor)". An event that always comes (a building's opening, a season, a tier) is written several ways, each its own title, line and picture; what it does never changes. Once a game: four, picked by the seed. One that comes back: more, and none again until all were shown. E-0542 `events.txt` is the form.
+
 ## Adding one new event idea later
 
 1. **Say the moment** in one line: what the player would see, and why it is fun or fitting in this world ("ideas first", event-design "How many events").

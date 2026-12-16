@@ -112,9 +112,17 @@ function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
     postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: h.title, line, good: false, start: true, deals: [q.id], pic: h.pic, ...(h.why ? { why: h.why } : {}) }, ev);
     return;
   }
-  const line = `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
-  postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id } : {}) }, ev);
+  // D-1103 point 1621: told three ways (by the raid), its picture the faction's
+  const told = DEBT_TOLD[hash(`${s.seed}:${s.week}:debt:${f!.id}`) % DEBT_TOLD.length]!.replace(/\{f\}/g, f!.name);
+  const line = `${told} ${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
+  postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id, pic: `KE-DEBT-${f.id}-t1` } : {}) }, ev);
 }
+/** D-1103 point 1621: the debt collectors' arrival, told several ways (the facts follow). */
+const DEBT_TOLD = [
+  'A polite letter came from the {f} first, then a less polite one. Now there are soldiers on the road.',
+  'A rider from the {f} counted our walls and our people and left without a word. The soldiers came into sight an hour later.',
+  'Soldiers of the {f} are camped within sight of the fort. Their captain has a list of what we owe, and is reading it out loud.',
+];
 
 // ------------------------------------------------------------ the week's resolution
 

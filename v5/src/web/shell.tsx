@@ -138,7 +138,8 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
   const short = pb.open && pb.free < 0; // held below in use: the newest entries run dimmed (D-0292, D-0308)
   const max = Math.max(g.at, projected, pb.held, pb.open ? pb.inUse : 0, 1) * 1.15; // display scale: the rung's tick stands inside the bar
   const lines = [
-    'Prestige',
+    `Prestige tier ${pb.tier.n}, ${pb.tier.name}: quests and their foes are Lv ${pb.tier.n}`,
+    pb.tier.next,
     pb.open ? `held ${num(pb.held)} · in use ${num(pb.inUse)} · free ${num(pb.free)}` : `held ${num(pb.held)} · the Library puts it to use`,
     live && `after this week ${num(pb.held)} → ${num(projected)}`,
     ...(live ? pb.dims : []).map(x => `${x.label} at ${Math.round(x.eff * 100)}%`),
@@ -150,6 +151,8 @@ function PrestigeBlock({ pb, live, onPrestige }: { pb: PrestigeBar; live: boolea
   const coming = live ? pb.grace.coming : null; // D-1103 point 612: this week as planned is Prestige-short
   const body = <>
     <span className="tb-pnum">
+      {/* D-1103 point 1622 (the designer: "the prestige tier should be displayed at the top", "numbers is better ... since it also refelcts enemy level") */}
+      <b className="tb-tier" data-testid="prestige-tier" aria-label={`Prestige tier ${pb.tier.n}`}><span>{pb.tier.n}</span></b>
       <span className="tb-ic" aria-hidden="true">◆</span>
       {pb.open
         ? <><b className={`tb-big${short ? ' neg' : ''}`}><CountUp n={pb.free} /></b><span className="tb-word">{short ? 'short' : 'free'}</span></>

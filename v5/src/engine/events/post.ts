@@ -78,7 +78,6 @@ function commentLine(e: PostedEvent): string {
     const where = eff.region ? REGION[eff.region]?.name : undefined;
     return eff.gold ? `Work in ${where ?? 'the field'} pays better this week. Worth a look.` : where ? `I'd think twice about going to ${where} this week. The pay is better, though.` : `Whatever we pick this week, it'll be a hard one.`;
   }
-  if (e.id === 'cal.winter') return `Winter's here. I hope we stored enough food.`;
   if (d?.give?.kind === 'goods') return `Someone's bad luck is our good luck.`;
   if (d?.give?.kind === 'favour') return `Good. Friends in the right places never hurt.`;
   if (d?.give) return `More hands, or more to sell. I'll take it.`;

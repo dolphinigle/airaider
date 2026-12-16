@@ -81,8 +81,9 @@ export function eventBanner(s: GameState): EventBanner[] {
 
 /** D-1187: any posted event's chips (the banner's: its condition's effect and weeks, or what it gave), for the paper's cards. */
 export const postChips = (s: GameState, p: PostedEvent): EventChip[] => {
+  // D-1103 point 1621: a fixed event (its picture's name starts KE-) keeps the chips of its condition or gift
   // D-1103 point 1540: a list event may spawn several conditions (a group's work on each of its buildings): a chip each, the weeks once
-  if (p.pic) { const gave = gaveChips(p), live = (s.events?.conds ?? []).filter(c => p.conds?.includes(c.id) && c.week === p.week);
+  if (p.pic && !p.pic.startsWith('KE-')) { const gave = gaveChips(p), live = (s.events?.conds ?? []).filter(c => p.conds?.includes(c.id) && c.week === p.week);
     const all = live.flatMap(c => { const d = CONDITIONS[c.id]; return d ? chipsOf(s, d.effect, c.to - c.week + 1, p) : []; }); return [...gave, ...all.filter(c => c.icon !== '📅'), ...all.filter(c => c.icon === '📅').slice(0, 1)]; }
   const cd = condOf(p); return chipsOf(s, cd?.effect, cd?.weeks ?? 1, p);
 };

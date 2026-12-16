@@ -662,6 +662,7 @@ function blockedGoods(projected: GameState, name: string): BuildingKey['blocked'
 
 export interface PrestigeRung { index: number; at: number; kind: RungKind; icon: string; reward: string; prize: boolean; paid: boolean; manpower: number; limit: number; standing?: string; tier?: number } // standing: D-1103 point 1452, the new standing paying it brings // manpower: what it adds to the limit; limit: the manpower limit once paid (D-0815)
 export interface PrestigeBar {
+  tier: { n: number; name: string; next: string | null }; // D-1103 point 1622: the Prestige tier now (the quests' and their foes' level), its name, and the next one in words
   open: boolean;              // libraryOpen: Prestige is shown at all
   held: number; inUse: number; free: number;
   projected: number;          // held after this week as planned (previewWeek's prestige.held)
@@ -681,7 +682,9 @@ export function prestigeBar(s: GameState): PrestigeBar {
     const r = rungFor(s, k), up = standingAt(k + 1).index > standingAt(k).index;
     rungs.push({ index: k, at: r.at, kind: r.kind, icon: RUNG_GLYPH[r.kind] ?? RESOURCE_GLYPH.prestige, reward: rungReward(r, true), prize: r.prize, paid: k < paid, manpower: rungManpower(k), limit: limitAfter(k, s), ...(up ? { standing: standingAt(k + 1).name, tier: standingAt(k + 1).index + 1 } : {}) });
   }
+  const now = standingOf(s), n = now.index + 1, up = tierAt(n + 1);
   return {
+    tier: { n, name: now.name, next: up == null ? null : `Tier ${n + 1}, ${P.prestige.standings[n]![1]}, at ◆${up}` },
     open: libraryOpen(s), held: s.base.prestige.held, inUse, free: s.base.prestige.held - inUse, projected: pp.held,
     dims: pp.entries.filter(e => !e.disabled && e.eff < 1 - EPS).map(e => ({ label: e.label, eff: e.eff })), rungs, next: nextRung(s),
     grace: { ...graceView(s), coming: graceLine(projectWeek(s).projected) },

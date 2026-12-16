@@ -1,0 +1,132 @@
+{
+ "key.inn": [
+  {
+   "id": "KE-INN-a",
+   "t": "The First Two Through the Door",
+   "l": "We opened the Inn at dusk. Two sellswords had been sitting on the step since noon, arguing about who got there first. Both are looking for work, and both agree the beer is good."
+  },
+  {
+   "id": "KE-INN-b",
+   "t": "Rain Brought Them In",
+   "l": "It rained hard on the Inn's first night. Two travellers came in soaked, ate everything we put in front of them, and asked who runs the fort. They are fighters, and they are between jobs."
+  },
+  {
+   "id": "KE-INN-c",
+   "t": "The Song About Us",
+   "l": "A singer played the Inn's opening night and made up a song about our company. Most of it was wrong. Two people at the back still liked it enough to ask if we are hiring."
+  },
+  {
+   "id": "KE-INN-d",
+   "t": "The Last Two Standing",
+   "l": "The Inn's first night ended in a brawl. By morning the tables were mended, and two strangers were still there, sharing a bench and a black eye each. They asked if every night here is like that, and whether they could stay."
+  }
+ ],
+ "key.warehouse": [
+  {
+   "id": "KE-WAR-a",
+   "t": "A Gift for the First Shelf",
+   "l": "A trader watched us carry shelves all morning. When the last one was up, she put a small gift on it herself. \"An empty Warehouse is bad luck,\" she said."
+  },
+  {
+   "id": "KE-WAR-b",
+   "t": "The Buried Chest",
+   "l": "We dug the last footing for the Warehouse and hit a small iron chest. Somebody buried it here long before we came. Nobody has asked for it back, so it goes on the first shelf."
+  },
+  {
+   "id": "KE-WAR-c",
+   "t": "One Crate Too Many",
+   "l": "The Warehouse's first delivery had one crate too many. We sent word after the carter, and the carter sent word back: keep it, it is a long road and the horses are tired."
+  },
+  {
+   "id": "KE-WAR-d",
+   "t": "The Lost Bet",
+   "l": "Someone in the company bet that the Warehouse would never be finished on time. It was. The loser paid up this morning with a treasured keepsake, and it is on our shelf now."
+  }
+ ],
+ "key.embassy": [
+  {
+   "id": "KE-EMB-a",
+   "t": "A Carriage at the Gate",
+   "l": "The flags had not been up an hour when a carriage from the {faction} rolled in at the gate. They have people of their own serving with us, and they wanted to be the first to call."
+  },
+  {
+   "id": "KE-EMB-b",
+   "t": "The First Letter",
+   "l": "The first letter to reach the Embassy is from the {faction}. It asks after every one of their people who serves with us, by name, and ends by saying they would like to be friends."
+  },
+  {
+   "id": "KE-EMB-c",
+   "t": "A Bird on the Flagpole",
+   "l": "A messenger bird landed on the Embassy's new flagpole before the paint was dry. The note on its leg was from the {faction}: \"You look after our people. We noticed.\""
+  },
+  {
+   "id": "KE-EMB-d",
+   "t": "The First Dinner",
+   "l": "Nobody had planned the Embassy's first dinner. The {faction} sent word in the morning, their envoy came in the evening, and by the last dish we were all on good terms."
+  }
+ ],
+ "key.prison": [
+  {
+   "id": "KE-PRI-a",
+   "t": "The First One Is Free",
+   "l": "A slaver heard that we have cells now and stopped at the gate with one captive too many. \"The first one is free,\" she said. \"Tell me when you want a second.\""
+  },
+  {
+   "id": "KE-PRI-b",
+   "t": "The Night Visitor",
+   "l": "Somebody climbed our wall on the Prison's first night and landed in the yard, right in front of the guard. We had a new cell and nobody in it. That is settled now."
+  },
+  {
+   "id": "KE-PRI-c",
+   "t": "The Sheriff's Problem",
+   "l": "The village has a prisoner and no jail. We have a jail and no prisoner. The sheriff walked the captive up the hill herself and would not even stay for a drink."
+  },
+  {
+   "id": "KE-PRI-d",
+   "t": "Lost at Cards",
+   "l": "The Prison opened with every cell empty. Then a passing band of mercenaries lost to us at cards, ran out of coin, and paid with the captive they were leading."
+  }
+ ],
+ "cal.winter": [
+  {
+   "id": "KE-WIN-a",
+   "t": "White by Morning",
+   "l": "It snowed all night without a sound, and this morning the fields were gone. Nobody will bring in food from outside until spring. We counted the sacks twice."
+  },
+  {
+   "id": "KE-WIN-b",
+   "t": "Ice in the Bucket",
+   "l": "The bucket came up from the well with ice in it. The farmhands put their hoes away and the herders shut the barn. What we eat until spring is what we have stored."
+  },
+  {
+   "id": "KE-WIN-c",
+   "t": "Geese Going South",
+   "l": "The last geese flew over the fort at noon, going south. By evening the wind had turned and the ponds were hard. No harvest and no hunt now, not until the thaw."
+  },
+  {
+   "id": "KE-WIN-d",
+   "t": "The White Road",
+   "l": "The road to the village is gone under the snow. One trader got through with a sled and had doubled every price on the way. The land will not feed us again before spring."
+  },
+  {
+   "id": "KE-WIN-e",
+   "t": "Empty Bags",
+   "l": "The hunters came home early with empty bags. Every track stops at the tree line, they say, and the woods are asleep. We will live on our stores until spring."
+  },
+  {
+   "id": "KE-WIN-f",
+   "t": "Snowball War",
+   "l": "The first snow started a fight in the yard that took in the whole company. Then somebody looked at the white fields and asked what we are going to eat until spring."
+  },
+  {
+   "id": "KE-WIN-g",
+   "t": "The Long Night",
+   "l": "The sun was gone before supper, and the frost came in under the doors. We pulled the beds closer to the fire. Nothing will grow or graze out there until spring."
+  },
+  {
+   "id": "KE-WIN-h",
+   "t": "One Night Early",
+   "l": "The frost came one night early and took the last row of cabbages with it. The fields are finished until spring, and so are the pastures and the woods."
+  }
+ ]
+}

@@ -218,6 +218,8 @@ const MOODS: [string, string, boolean, number, string, EventMood['who'], EventMo
 
 export const EVENTS: readonly EventDef[] = build();
 
+/** The Warehouse's opening explains the Inventory, whichever way it is told (fixed.ts). */
+export const INVENTORY_HELP = 'The Inventory holds your consumables now: rare things used up in one click to grow a unit you have, or to steer an Unknown before it is opened. Pick one in the Inventory, then its target.';
 /**
  * D-0603, D-1126 (the Event list's milestones, point 478; Market Day cut, point 479): the key events, one row each, headlines of 3★. Never
  * in the weekly draw (EVENTS); the director fires each once (keysDone), the week after its building first stands. Its `target` keeps
@@ -229,7 +231,7 @@ export const KEY_EVENTS: readonly KeyEventDef[] = [
   // D-0970 (the designer: "when it open should instead spawn an event next week like market that give a free consumable"): one
   // Uncommon consumable (the artifact), once a game; its line explains the Inventory
   { id: 'key.warehouse', title: 'The Warehouse Opens', good: true, key: 'freeTicket', target: 'free:item', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Warehouse' }, give: { kind: 'item' },
-    flavor: 'The new Warehouse opens its doors, and a trader leaves a gift on its first shelf. The Inventory holds your consumables now: rare things used up in one click to grow a unit you have, or to steer an Unknown before it is opened. Pick one in the Inventory, then its target.' },
+    flavor: 'The new Warehouse opens its doors, and a trader leaves a gift on its first shelf.' },
   // D-1126 (point 478): +10 favour with the faction of the race most of the mercs are (a random one on a tie)
   { id: 'key.embassy', title: 'The Embassy Opens', good: true, key: 'freeTicket', target: 'free:favour', star: 3, class: 'headline', forecast: 0, milestone: { built: 'Embassy' }, give: { kind: 'favour' },
     flavor: 'The new Embassy flies its flags, and the people most of your company come from send their envoy first.' },
@@ -240,7 +242,8 @@ export const KEY_EVENTS: readonly KeyEventDef[] = [
 
 /** D-1126: the calendar's events (point 478): Winter Comes spawns the winter condition (events/conditions.ts reads it off the calendar). */
 export const CALENDAR_EVENTS = {
-  winter: { id: 'cal.winter', title: 'Winter Comes', star: 2, class: 'headline' as EventClass, flavor: 'The first snow falls. The fields, the pastures and the woods give no food until spring.' },
+  winter: { id: 'cal.winter', title: 'Winter Comes', star: 2, class: 'news' as EventClass, // D-1103 point 1621: a minor event, told eight ways (fixed.ts)
+    flavor: 'The first snow falls. The fields, the pastures and the woods give no food until spring.' },
   spring: { id: 'cal.spring', title: 'Spring Returns', star: 1, class: 'news' as EventClass, flavor: 'The thaw comes: the gatherers bring in food again.' },
   newYear: { id: 'cal.year', title: 'The New Year', star: 1, class: 'news' as EventClass, flavor: 'A new year begins.' },
 };

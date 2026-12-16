@@ -16,7 +16,7 @@ P.events.list = false;
 type ReportReq = Extract<AiRequest, { kind: 'report' }>;
 const reportReq = (s: GameState): ReportReq | undefined => aiRequests(s).find((r): r is ReportReq => r.kind === 'report' && r.ref === String(s.week));
 
-/** Seed 7 played by the auto-player to week 8's report: the next paper (week 9) leads with Winter Comes, its comment asked now. */
+/** Seed 7 played by the auto-player to week 8's report: the next paper (week 9) has a headline, its comment asked now. */
 function toWinterReport(): GameState {
   let s = newGame({ seed: 7 });
   for (let i = 0; i < 4000 && !(s.week === 8 && s.phase === 'report'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
@@ -28,13 +28,11 @@ describe('D-1187: the paper\'s comments ride on the week report\'s call', () => 
   it('asked ahead: the report request carries the next paper\'s headline, its speaker and the news in words (no number)', () => {
     const s = toWinterReport(), r = reportReq(s)!;
     const paper = r.speakers.filter(x => x.paper);
-    expect(paper.map(x => x.paper!.title)).toContain('Winter Comes');
-    const w = paper.find(x => x.paper!.title === 'Winter Comes')!;
-    expect(w.about).toBe('hears the bad news "Winter Comes": The first snow falls. The fields, the pastures and the woods give no food until spring');
-    const head = s.prep!.posted!.find(e => e.title === 'Winter Comes')!; // the prepared week's start (not shown yet)
+    const w = paper[0]!, head = s.prep!.posted!.find(e => e.title === w.paper!.title)!;
+    expect(w.about).toContain(`news "${head.title}": `); // the prepared week's start (not shown yet)
     expect(head.comment!.unit).toBe(w.unit);
     expect(r.week).toBe(s.week + 1); // it lives through the paper's week
-    expect(r.fallback.paper).toContain("Winter's here. I hope we stored enough food.");
+    expect(r.fallback.paper).toContain(head.comment!.line);
     expect(prepPending(s)).toBeGreaterThan(0); // leaving the report waits for it (the paper shows complete)
     expect(promptFor(r).user).toContain(`, who ${w.about}.`);
     expect(promptFor(r).user.replace(/\bn\d+\b/g, '')).not.toMatch(/\d/);
@@ -42,7 +40,7 @@ describe('D-1187: the paper\'s comments ride on the week report\'s call', () => 
 
   it('the reply lands on the headline\'s comment (its line and face) and the paper shows it; the report\'s own bubbles skip it', () => {
     let s = toWinterReport();
-    const r = reportReq(s)!, k = r.speakers.findIndex(x => x.paper?.title === 'Winter Comes');
+    const r = reportReq(s)!, k = r.speakers.findIndex(x => x.paper), title = r.speakers[k]!.paper!.title;
     const out = Object.fromEntries(r.speakers.map((_, i) => [`n${i + 1}`, { text: i === k ? 'Snow already. Count the sacks.' : 'A long week, that one.', face: i === k ? 'serious' : 'neutral' }]));
     const waiting = prepPending(s);
     s = step(s, { t: 'aiText', id: r.id, out }).state;
@@ -50,17 +48,17 @@ describe('D-1187: the paper\'s comments ride on the week report\'s call', () => 
     expect(prepPending(s)).toBe(waiting - 1); // the prepared quests' calls may still be out
     s = step(s, autoPick(s, choices(s))!.cmd).state; // Next week: the prepared week adopted, its paper opens
     expect(s.week).toBe(9);
-    const f = paperView(s).front.find(x => x.title === 'Winter Comes')!;
+    const f = paperView(s).front.find(x => x.title === title)!;
     expect([f.comment!.line, f.comment!.face]).toEqual(['Snow already. Count the sacks.', 'serious']);
     expect(paperLines(s)).toContain(`    ${f.comment!.name}: "Snow already. Count the sacks."`); // the text UI prints the same line
   });
 
   it('with the AI off the template stands; the request lives through the paper\'s week, then goes', () => {
     let s = toWinterReport();
-    const id = reportReq(s)!.id;
+    const id = reportReq(s)!.id, head = reportReq(s)!.speakers.find(x => x.paper)!.paper!.title, line = s.prep!.posted!.find(e => e.title === head)!.comment!.line;
     s = step(s, autoPick(s, choices(s))!.cmd).state;
     expect(s.week).toBe(9);
-    expect(paperView(s).front.find(x => x.title === 'Winter Comes')!.comment!.line).toBe("Winter's here. I hope we stored enough food.");
+    expect(paperView(s).front.find(x => x.title === head)!.comment!.line).toBe(line);
     expect(aiRequests(s).some(r => r.id === id)).toBe(true); // a late reply still lands while the paper is read
     for (let i = 0; i < 4000 && s.week === 9; i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
     expect(aiRequests(s).some(r => r.id === id)).toBe(false);
@@ -92,7 +90,8 @@ describe('D-1187: the paper\'s view data (the gamified screen)', () => {
   };
   it('headlines carry their chips; a condition its effect chips, its staff and stock as data; a coming event its chips', () => {
     const s = paperWeek(), v = paperView(s);
-    expect(v.front.map(f => [f.title, f.chips.map(c => c.text).join(' ')])).toEqual([['Shaft Collapse', 'Mine −50% 1 wk'], ['Winter Comes', "Farm food −100% Market food ×2 3 wk"]]); // D-1187: the winter chips name the gatherers and the Market's price
+    expect(v.front.map(f => [f.title, f.chips.map(c => c.text).join(' ')])).toEqual([['Shaft Collapse', 'Mine −50% 1 wk']]);
+    expect(v.news.find(f => f.id === 'cal.winter')!.chips.map(c => c.text).join(' ')).toBe('Farm food −100% Market food ×2 3 wk'); // D-1187: the winter chips name the gatherers and the Market's price
     const shaft = v.thisWeek.find(c => c.name === 'Shaft Collapse')!;
     expect(shaft.chips.map(c => c.text)).toEqual(['Mine −50%', '1 wk']);
     expect(shaft.staff).toEqual([s.roster.mercs[1]!.id]);

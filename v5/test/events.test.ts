@@ -28,6 +28,7 @@ import { clone } from '../src/engine/util';
 import { renderScreen } from '../src/cli/screen';
 import type { GameEvent, GameState, Merc, Quest, RelationEvent, WeekLog } from '../src/engine/types';
 import { openHard } from './unlock-helpers';
+import { winterTelling } from '../src/engine/events/fixed';
 
 const force = (s: GameState, ...ids: string[]): GameState => { s.events.active = ids.map(id => ({ id, week: s.week })); return s; };
 const copy = (s: GameState): GameState => clone(s);
@@ -411,8 +412,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
       'FRONT PAGE',
       '  [BAD] Shaft Collapse ★★: The Mine is in real trouble this week: half of what it would make is gone.',
       `    ${m}: "The Mine will be slow this week. We can buy what we're short of."`,
-      '  [BAD] Winter Comes ★★: The first snow falls. The fields, the pastures and the woods give no food until spring.',
-      `    ${paperView(s).front[1]!.comment!.name}: "Winter's here. I hope we stored enough food."`,
+      `  News: ${winterTelling(s).t}: ${winterTelling(s).l}`, '    Why: winter has begun', // D-1103 point 1621: a minor event
       '',
       'THIS WEEK (the conditions in force)',
       '  + War: +0.5 of the two factions\' work a week (combat quests) (10 weeks left; from War between Elven Woods and Orc Horde)',
@@ -433,7 +433,7 @@ describe('D-1126: the week\'s paper and the calendar', () => {
       'IN THE COMPANY',
       '  Nothing new.',
     ]);
-    expect(eventBanner(s).map(b => [b.tag, b.title, b.chips.map(c => c.text).join(' ')])).toEqual([['BAD', 'Shaft Collapse', 'Mine −50% 1 wk'], ['BAD', 'Winter Comes', "Farm food −100% Market food ×2 3 wk"]]); // D-1187: the winter chips name the gatherers and the Market's price
+    expect(eventBanner(s).map(b => [b.tag, b.title, b.chips.map(c => c.text).join(' ')])).toEqual([['BAD', 'Shaft Collapse', 'Mine −50% 1 wk']]);
     expect(s.events.log!.find(e => e.id === 'rumour' && e.paper === 8)!.line).toBe('Word is, next week: Shaft Collapse (Mine goods −50%, 1 week).');
   });
   it('the calendar date strings: Year 1, Spring, week 2 at the start; 12-week years, four seasons of 3', () => {

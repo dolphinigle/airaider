@@ -195,7 +195,7 @@ export function aheadView(s: GameState): AheadCell[] {
     // this week: its headlines, and a deadline or wedding falling on it (the rest of this week's dates are its headlines already)
     const heads: AheadCell['items'] = now ? (s.events?.log ?? []).filter(e => e.paper === s.week && e.class === 'headline').sort((a, b) => b.star - a.star)
       .map(e => ({ kind: 'headline' as const, title: e.title, bad: e.good === false, star: e.star })) : [];
-    const items = [...heads, ...comingAt(s, wk).filter(c => !now || c.kind === 'threat' || c.kind === 'wedding').map(c => ({ kind: c.kind, title: c.title, bad: c.bad, ...(c.star != null ? { star: c.star } : {}) }))];
+    const items = [...heads, ...comingAt(s, wk).filter(c => !now || c.kind === 'threat' || c.kind === 'wedding' || c.kind === 'winter').map(c => ({ kind: c.kind, title: c.title, bad: c.bad, ...(c.star != null ? { star: c.star } : {}) }))];
     cells.push({ week: wk, date: dateShort(s, wk), season: se.name, seasonIndex: se.index, now, items });
   }
   return cells;

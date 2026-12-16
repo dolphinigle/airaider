@@ -18,7 +18,7 @@
 import { P, workW } from '../params';
 import { chance, float, int, pick, seedRng, weighted } from '../rng';
 import { NEED_BUILDING } from '../data';
-import { FACTION_OF_RACE } from '../data/factions';
+import { FACTIONS, FACTION_OF_RACE } from '../data/factions';
 import type { GameEvent, GameState, PastEvent, Ticket } from '../types';
 import { ESCAPE_NODE, activeNodes, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
 import { prestigeTierOf } from '../base/ladder';
@@ -33,10 +33,11 @@ import { addFavour } from '../factions';
 import { raceOf } from '../relations/kin';
 import { isHalt, seasonAt, yearOf, yearWeek } from '../calendar';
 import { memoryText } from '../chronicle';
-import { CALENDAR_EVENTS, POSTS, EVENTS, EVENT_BY_ID, KEY_EVENTS, WINTER, moodText, type EventDef, type EventKey } from './data';
+import { CALENDAR_EVENTS, POSTS, EVENTS, EVENT_BY_ID, INVENTORY_HELP, KEY_EVENTS, WINTER, moodText, type EventDef, type EventKey } from './data';
 import { effectText } from './read';
 import { genderOf } from '../relations/kin';
 import { raceWord } from '../data';
+import { keyTelling, winterTelling } from './fixed';
 import { postEvent, pruneLog } from './post';
 import { listWeek } from './list/fire';
 import { nextMust, postTier, queueMust } from './tiers';
@@ -222,8 +223,11 @@ function happen(s: GameState, d: EventDef, poster: 'director' | 'milestone', ev:
   const found: Ticket[] = [], mood = d.mood ? moodPick(s, d) : null, note = mood?.note ?? (later ? undefined : dealNow(s, d, found));
   s.events.active.push({ id: d.id, week: s.week, ...(note ? { note } : {}), ...(mood?.who ? { who: mood.who } : {}) });
   const c = d.condition;
-  postEvent(s, { id: d.id, poster, class: d.class, star: d.star, title: d.title, line: d.flavor, good: d.good, start: true,
-    ...(c ? { conds: [c.id] } : {}), ...(note ? { gave: note } : {}) }, ev);
+  // D-1103 point 1621: an opening's own telling this game (fixed.ts); {faction}: the one whose favour the Embassy's opening gave
+  const told = poster === 'milestone' ? keyTelling(s, d.id) : undefined, f = told && FACTIONS.find(x => note?.startsWith(`${x.name} favour`));
+  const line = told ? `${told.l.replace('{faction}', f?.name ?? 'nearest realm')}${d.id === 'key.warehouse' ? ` ${INVENTORY_HELP}` : ''}` : d.flavor;
+  postEvent(s, { id: d.id, poster, class: d.class, star: d.star, title: told?.t ?? d.title, line, good: d.good, start: true,
+    ...(told ? { pic: `${told.id}-t1`, why: `${d.title.replace(/ Opens$/, ' has opened')}` } : {}), ...(c ? { conds: [c.id] } : {}), ...(note ? { gave: note } : {}) }, ev);
   for (const t of found) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
 }
 
@@ -239,14 +243,14 @@ function rumour(s: GameState, d: EventDef, week: number, ev: GameEvent[]): void 
  * The New Year (its first paper leads with the year just ended in review: its rarest memories).
  */
 function calendarWeek(s: GameState, ev: GameEvent[]): void {
-  const w = s.week, C = CALENDAR_EVENTS;
+  const w = s.week, C = CALENDAR_EVENTS, winter = winterTelling(s);
   if (w > 1 && yearWeek(s, w) === 1) {
     const y = yearOf(s, w) - 1, mem = (s.chronicle ?? []).filter(e => yearOf(s, e.week) === y && e.kind !== 'event');
     const top = [...mem].sort((a, b) => b.rarity - a.rarity || a.week - b.week).slice(0, P.events.reviewLines);
     postEvent(s, { id: C.newYear.id, poster: 'calendar', class: C.newYear.class, star: C.newYear.star, title: C.newYear.title, start: true,
       line: `Year ${y + 1} begins. Year ${y} in review: ${top.length ? `${top.length} moments to remember` : 'a quiet year'}.`, review: top.map(e => memoryText(s, e)) }, ev);
   }
-  if (isHalt(s, w) && !isHalt(s, w - 1)) postEvent(s, { id: C.winter.id, poster: 'calendar', class: C.winter.class, star: C.winter.star, title: C.winter.title, line: C.winter.flavor, good: false, start: true, conds: [WINTER.id] }, ev);
+  if (isHalt(s, w) && !isHalt(s, w - 1)) postEvent(s, { id: C.winter.id, poster: 'calendar', class: C.winter.class, star: C.winter.star, title: winter.t, line: winter.l, good: false, start: true, conds: [WINTER.id], pic: `${winter.id}-t1`, why: 'winter has begun' }, ev);
   if (w > 1 && !isHalt(s, w) && isHalt(s, w - 1)) postEvent(s, { id: C.spring.id, poster: 'calendar', class: C.spring.class, star: C.spring.star, title: C.spring.title, line: C.spring.flavor, good: true, start: true }, ev);
   // D-1127 (point 493, the company's events): A year with the company, a 2★ notice, one per merc per year of service
   for (const m of s.roster.mercs) {
