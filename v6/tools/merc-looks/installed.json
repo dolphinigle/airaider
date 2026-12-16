@@ -12898,6 +12898,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/dual-wield-5"
   },
+  "northerner-woman/dual-wield-6": {
+    "base": "img/units/shared/northerner-woman/dual-wield-6",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 158.59127201137483,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/dual-wield-6"
+  },
   "northerner-woman/elemental-magic-4": {
     "base": "img/units/shared/northerner-woman/elemental-magic-4",
     "canvas": "v3",
@@ -12937,6 +12945,14 @@
     "drawnCm": 143.12451833094792,
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/fae-5"
+  },
+  "northerner-woman/fae-6": {
+    "base": "img/units/shared/northerner-woman/fae-6",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 144.64548706080373,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/fae-6"
   },
   "northerner-woman/faith-4": {
     "base": "img/units/shared/northerner-woman/faith-4",
@@ -13304,6 +13320,14 @@
     "canvas": "stock",
     "cm": 170,
     "source": "E-0354:northerner-woman/negotiation"
+  },
+  "northerner-woman/polearm-4": {
+    "base": "img/units/shared/northerner-woman/polearm-4",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 162.57004938134605,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/polearm-4"
   },
   "northerner-woman/polearm-5": {
     "base": "img/units/shared/northerner-woman/polearm-5",
@@ -13862,6 +13886,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/unarmed-2"
   },
+  "northerner-woman/unarmed-4": {
+    "base": "img/units/shared/northerner-woman/unarmed-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 156.70593321085053,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/unarmed-4"
+  },
   "northerner-woman/unarmed-5": {
     "base": "img/units/shared/northerner-woman/unarmed-5",
     "canvas": "v3",
@@ -13901,6 +13933,14 @@
     "drawnCm": 172.00244132497363,
     "portraitReview": "pending",
     "source": "E-0450:northerner-woman/unorthodox-melee-2"
+  },
+  "northerner-woman/unorthodox-melee-3": {
+    "base": "img/units/shared/northerner-woman/unorthodox-melee-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 175.99740862711224,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-woman/unorthodox-melee-3"
   },
   "northerner-woman/unorthodox-melee-4": {
     "base": "img/units/shared/northerner-woman/unorthodox-melee-4",
@@ -13980,6 +14020,14 @@
     "cm": 190,
     "source": "E-0354:orc-man/alchemy"
   },
+  "orc-man/animal-companion-5": {
+    "base": "img/units/shared/orc-man/animal-companion-5",
+    "canvas": "v3",
+    "cm": 195,
+    "drawnCm": 183.95879323031642,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/animal-companion-5"
+  },
   "orc-man/animal-handling-1": {
     "base": "img/units/orc-man/animal-handling",
     "canvas": "stock",
@@ -14051,6 +14099,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/blood-magic-2"
   },
+  "orc-man/blood-magic-4": {
+    "base": "img/units/shared/orc-man/blood-magic-4",
+    "canvas": "v3",
+    "cm": 199,
+    "drawnCm": 199.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/blood-magic-4"
+  },
   "orc-man/blood-magic-5": {
     "base": "img/units/shared/orc-man/blood-magic-5",
     "canvas": "v3",
@@ -14074,6 +14130,14 @@
     "drawnCm": 170.06802721088437,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/bow-4"
+  },
+  "orc-man/bow-5": {
+    "base": "img/units/shared/orc-man/bow-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 189.99546279491832,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/bow-5"
   },
   "orc-man/cooking-1": {
     "base": "img/units/orc-man/cooking",
@@ -14165,6 +14229,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-man/dual-wield-3"
   },
+  "orc-man/dual-wield-4": {
+    "base": "img/units/shared/orc-man/dual-wield-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 181.71564634375588,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/dual-wield-4"
+  },
   "orc-man/dual-wield-5": {
     "base": "img/units/shared/orc-man/dual-wield-5",
     "canvas": "v3",
@@ -14188,6 +14260,14 @@
     "drawnCm": 167.94762311414746,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/elemental-magic-2"
+  },
+  "orc-man/elemental-magic-4": {
+    "base": "img/units/shared/orc-man/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 160.85953623892195,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/elemental-magic-4"
   },
   "orc-man/elemental-magic-6": {
     "base": "img/units/shared/orc-man/elemental-magic-6",
@@ -14228,6 +14308,14 @@
     "drawnCm": 156.4027370478983,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/faith-4"
+  },
+  "orc-man/faith-5": {
+    "base": "img/units/shared/orc-man/faith-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 178.74310443618444,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/faith-5"
   },
   "orc-man/faith-6": {
     "base": "img/units/shared/orc-man/faith-6",
@@ -14292,6 +14380,14 @@
     "drawnCm": 179.421935147126,
     "portraitReview": "pending",
     "source": "E-0450:orc-man/holy-3"
+  },
+  "orc-man/holy-4": {
+    "base": "img/units/shared/orc-man/holy-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 161.66010228675563,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-man/holy-4"
   },
   "orc-man/holy-6": {
     "base": "img/units/shared/orc-man/holy-6",
