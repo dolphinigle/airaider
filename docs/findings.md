@@ -282,6 +282,7 @@ Rules:
 - **A stock unit look is replaced in one go by rewriting its spec row.** Rewrite the row in E-0354's specs, run the game's own regenerate (splash, then sheet) on it, copy the files over the stock set: about $0.07 and five minutes, no re-roll (E-0540)
 - **The goods icon and tile sheet prompts carry to new goods unchanged.** Five medium 2x2 sheets drew 7 icons and 11 tiles for $0.075, all passing code cuts and a Haiku look (E-0541)
 - **The event picture batch works for a small set too.** 33 pictures came back in under an hour for $0.28, none refused (E-0542)
+- **Story seeds turn a cheap model's bio from a job description into an origin story: deal a turning point and how the skill was found, ask for one causal story, show one sample.** Three seeds read as a list and get copied; two make one story (Haiku, 14 of 14 real recruits). (E-0543)
 
 ## Doesn't work
 
