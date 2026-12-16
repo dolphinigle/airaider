@@ -5513,6 +5513,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-smithing-3"
   },
+  "dragonkin-woman/thrall-smithing-5": {
+    "base": "img/units/shared/dragonkin-woman/thrall-smithing-5",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 153.5171884423488,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-woman/thrall-smithing-5"
+  },
   "dragonkin-woman/thrall-spirit-2": {
     "base": "img/units/shared/dragonkin-woman/thrall-spirit-2",
     "canvas": "v3",
@@ -5552,6 +5560,14 @@
     "drawnCm": 176.0,
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-tailoring-2"
+  },
+  "dragonkin-woman/thrall-tailoring-5": {
+    "base": "img/units/shared/dragonkin-woman/thrall-tailoring-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 171.99547096565482,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/dragonkin-woman/thrall-tailoring-5"
   },
   "dragonkin-woman/throwing-3": {
     "base": "img/units/shared/dragonkin-woman/throwing-3",
@@ -6711,6 +6727,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-alchemy-5"
   },
+  "easterner-man/thrall-animal-handling-3": {
+    "base": "img/units/shared/easterner-man/thrall-animal-handling-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.39635207295854,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-animal-handling-3"
+  },
   "easterner-man/thrall-artistry-3": {
     "base": "img/units/shared/easterner-man/thrall-artistry-3",
     "canvas": "v3",
@@ -6718,6 +6742,14 @@
     "drawnCm": 173.68146818734442,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-artistry-3"
+  },
+  "easterner-man/thrall-artistry-4": {
+    "base": "img/units/shared/easterner-man/thrall-artistry-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 156.843321776457,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-artistry-4"
   },
   "easterner-man/thrall-artistry-5": {
     "base": "img/units/shared/easterner-man/thrall-artistry-5",
@@ -6775,6 +6807,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-crafting-3"
   },
+  "easterner-man/thrall-crafting-5": {
+    "base": "img/units/shared/easterner-man/thrall-crafting-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 178.23639774859288,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-crafting-5"
+  },
   "easterner-man/thrall-doctor-3": {
     "base": "img/units/shared/easterner-man/thrall-doctor-3",
     "canvas": "v3",
@@ -6782,6 +6822,14 @@
     "drawnCm": 181.43435841844013,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-doctor-3"
+  },
+  "easterner-man/thrall-doctor-4": {
+    "base": "img/units/shared/easterner-man/thrall-doctor-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 169.4915254237288,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-doctor-4"
   },
   "easterner-man/thrall-intimidation-2": {
     "base": "img/units/shared/easterner-man/thrall-intimidation-2",
@@ -6839,6 +6887,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-lore-4"
   },
+  "easterner-man/thrall-lore-5": {
+    "base": "img/units/shared/easterner-man/thrall-lore-5",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 148.20726215584563,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-lore-5"
+  },
   "easterner-man/thrall-magic-2": {
     "base": "img/units/shared/easterner-man/thrall-magic-2",
     "canvas": "v3",
@@ -6862,6 +6918,14 @@
     "drawnCm": 151.60873715537087,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-magic-5"
+  },
+  "easterner-man/thrall-melee-2": {
+    "base": "img/units/shared/easterner-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 161.47308781869688,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-melee-2"
   },
   "easterner-man/thrall-melee-3": {
     "base": "img/units/shared/easterner-man/thrall-melee-3",
@@ -6895,6 +6959,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-mining-5"
   },
+  "easterner-man/thrall-nature-4": {
+    "base": "img/units/shared/easterner-man/thrall-nature-4",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 173.4681876984594,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-nature-4"
+  },
   "easterner-man/thrall-negotiation-2": {
     "base": "img/units/shared/easterner-man/thrall-negotiation-2",
     "canvas": "v3",
@@ -6910,6 +6982,14 @@
     "drawnCm": 159.5744680851064,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-negotiation-4"
+  },
+  "easterner-man/thrall-negotiation-5": {
+    "base": "img/units/shared/easterner-man/thrall-negotiation-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-negotiation-5"
   },
   "easterner-man/thrall-ranged-4": {
     "base": "img/units/shared/easterner-man/thrall-ranged-4",
@@ -6934,6 +7014,14 @@
     "drawnCm": 171.19173474291205,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-roguery-4"
+  },
+  "easterner-man/thrall-roguery-5": {
+    "base": "img/units/shared/easterner-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 172.4786753637732,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-roguery-5"
   },
   "easterner-man/thrall-smithing-2": {
     "base": "img/units/shared/easterner-man/thrall-smithing-2",
@@ -8289,6 +8377,14 @@
     "drawnCm": 165.9976131062168,
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-athletics-3"
+  },
+  "easterner-woman/thrall-athletics-4": {
+    "base": "img/units/shared/easterner-woman/thrall-athletics-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 155.62472209871058,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-athletics-4"
   },
   "easterner-woman/thrall-cooking-2": {
     "base": "img/units/shared/easterner-woman/thrall-cooking-2",
@@ -24381,9 +24477,9 @@
   },
   "wolfkin-man/two-handed-heavy-8": {
     "base": "img/units/shared/wolfkin-man/two-handed-heavy-8",
+    "canvas": "v3",
     "cm": 192,
     "drawnCm": 192,
-    "canvas": "v3",
     "source": "E-0544:m1-mxqb1ctq"
   },
   "wolfkin-man/unarmed-6": {
