@@ -5,7 +5,7 @@ date: 2026-12-16
 status: done
 type: lab
 question: Do dealt story seeds make a recruit's bio a short, interesting origin story instead of a job description?
-verdict: Deal one situation with blanks filled from lists and a trade; the recruit call writes a hidden one-line gist, then a plain bio from it (Haiku, 26 of 26 one clear situation). Waiting on the designer.
+verdict: Deal the unit's own trade, traits and skill around a loose three-part theme; the recruit call writes a hidden one-line gist, then a plain bio from it (Haiku). Waiting on the designer.
 decisions: []
 commit: f36f83389
 ---
@@ -30,11 +30,16 @@ Later rounds, on the designer's feedback (2026-12-16): "having a FIXED STRUCTURE
 
 - Rounds 3-5 (`trial3.py` to `trial5.py`): whole ideas written ahead per background read well, but the pool repeats. Asking for "a plain summary, as a game wiki would write it" gave the plain register the designer called good.
 - Round 6 (`trial6.py`, `parts.json`): three loose keywords gave one-liners that list ("saw the sea, left his stepfather's house, and never gives up").
-- Round 7 (`trial7.py`, `frames.json`; `samples-situations-a.txt`, `-b.txt`): a situation with blanks ("won {thing} from {person} in a bet and had no idea what to do with it") plus a dealt trade (`trades.json`, 1000 a background). 26 of 26 one-liners are one situation. Faults: a thing too big for the verb ("ran off with an island"), a captive's bio sometimes without how he was taken. 46 frames with small lists already fill 12,044 ways, 337 million with the 27,941 trades; 500 frames with lists of 300, 300, 100 and 100 give about 12 billion a background.
+- Round 7 (`trial7.py`, `frames.json`): a situation with blanks ("won {thing} from {person} in a bet and had no idea what to do with it") plus a dealt trade (`trades.json`, 1000 a background). 26 of 26 one-liners are one situation. Faults: a thing too big for the verb ("ran off with an island"), a captive's bio sometimes without how he was taken. 46 frames with small lists already fill 12,044 ways, 337 million with the 27,941 trades; 500 frames with lists of 300, 300, 100 and 100 give about 12 billion a background.
+
+- The designer on round 7: "why dont you just deal the merc roller personalities, jobs etc? the ones you dealt feels off? you can still deal random structures"; "for the structured one you want to be vague too. for example 'betrayed', 'deception' etc" / "maybe thats too vague" / "we want 100,000,000"; a quirk ("Has a habit of thinking anyone could wield a greatsword like he does ... make sure its NOT annoying or forced"; "\"quirk\" is the more right work").
+- Rounds 8-12 (`trial8.py` to `trial12.py`): the unit's own trade, two traits and a skill, around a loose theme of three vague parts (`themes.json`: what, who, how it turned out), read best. A fourth part (when) got quoted and felt forced: 100 million comes from 500 x 500 x 400, not from a fourth list. The "how it turned out" words are also quoted when they are sentences: make them single words. Quirks that follow from the story and the skill work ("he still thinks any clock seller could set a bone as well as he can"); free kinds (a liking, a rule, a fear) feel stuck on. `samples-final-bios.txt`.
+- The same theme on other texts (`other.py`, `samples-other-texts.txt`): moments, relic lines (a past owner in place of the bonus) and worker stories become particular; the week's remarks take a dealt attitude. One risk: "blames someone" made a remark blame a named merc for something untrue.
+- Backgrounds (`background-fit.mts`, 4,000 mercs): the background fits the best skill 13% of the time and no starred skill 61% of the time (rolled first, evenly, a weak pull on the deal). `new-backgrounds.py`: 33 proposed, so every skill has five or more.
 
 ## Verdict
 
-Deal one situation with blanks and a trade; the same recruit call writes a hidden one-line gist first, then the visible bio from it, as a plain wiki summary of someone already in the company.
+Deal the unit's own trade, traits and skill around a loose three-part theme; the same recruit call writes a hidden one-line gist first, then the visible bio from it, as a plain wiki summary of someone already in the company.
 
 ## Next
 
