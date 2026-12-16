@@ -5,6 +5,14 @@
     "cm": 181,
     "source": "E-0354:catkin-man/alchemy"
   },
+  "catkin-man/animal-companion-4": {
+    "base": "img/units/shared/catkin-man/animal-companion-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 164.54517230673704,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/animal-companion-4"
+  },
   "catkin-man/animal-companion-6": {
     "base": "img/units/shared/catkin-man/animal-companion-6",
     "canvas": "v3",
@@ -117,6 +125,22 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/crossbow-3"
   },
+  "catkin-man/crossbow-4": {
+    "base": "img/units/shared/catkin-man/crossbow-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 192.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/crossbow-4"
+  },
+  "catkin-man/crossbow-5": {
+    "base": "img/units/shared/catkin-man/crossbow-5",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 159.28906773977198,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/crossbow-5"
+  },
   "catkin-man/crossbow-6": {
     "base": "img/units/shared/catkin-man/crossbow-6",
     "canvas": "v3",
@@ -168,6 +192,14 @@
     "drawnCm": 149.28500340474568,
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/draconic-4"
+  },
+  "catkin-man/draconic-5": {
+    "base": "img/units/shared/catkin-man/draconic-5",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 187.53325710483196,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/draconic-5"
   },
   "catkin-man/draconic-6": {
     "base": "img/units/shared/catkin-man/draconic-6",
@@ -225,6 +257,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/fae-4"
   },
+  "catkin-man/fae-5": {
+    "base": "img/units/shared/catkin-man/fae-5",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 194.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/fae-5"
+  },
   "catkin-man/fae-6": {
     "base": "img/units/shared/catkin-man/fae-6",
     "canvas": "v3",
@@ -249,12 +289,28 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/faith-6"
   },
+  "catkin-man/fire-magic-4": {
+    "base": "img/units/shared/catkin-man/fire-magic-4",
+    "canvas": "v3",
+    "cm": 194,
+    "drawnCm": 193.99449388565208,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/fire-magic-4"
+  },
   "catkin-man/firearm-2": {
     "base": "img/units/shared/catkin-man/firearm-2",
     "canvas": "v3",
     "cm": 190,
     "drawnCm": 190.0,
     "source": "E-0450:catkin-man/firearm-2"
+  },
+  "catkin-man/firearm-4": {
+    "base": "img/units/shared/catkin-man/firearm-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 162.0614715926731,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/firearm-4"
   },
   "catkin-man/firearm-6": {
     "base": "img/units/shared/catkin-man/firearm-6",
@@ -271,6 +327,14 @@
     "drawnCm": 182.99445471349352,
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/frost-magic-4"
+  },
+  "catkin-man/frost-magic-5": {
+    "base": "img/units/shared/catkin-man/frost-magic-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.9991527817001,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/frost-magic-5"
   },
   "catkin-man/frost-magic-6": {
     "base": "img/units/shared/catkin-man/frost-magic-6",
@@ -604,6 +668,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/single-weapon-4"
   },
+  "catkin-man/single-weapon-5": {
+    "base": "img/units/shared/catkin-man/single-weapon-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 167.11429424052523,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/single-weapon-5"
+  },
   "catkin-man/single-weapon-6": {
     "base": "img/units/shared/catkin-man/single-weapon-6",
     "canvas": "v3",
@@ -666,6 +738,14 @@
     "canvas": "stock",
     "cm": 194,
     "source": "E-0354:catkin-man/unorthodox-spirit"
+  },
+  "catkin-man/spirit-nature-5": {
+    "base": "img/units/shared/catkin-man/spirit-nature-5",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 181.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/spirit-nature-5"
   },
   "catkin-man/spirit-nature-6": {
     "base": "img/units/shared/catkin-man/spirit-nature-6",
@@ -1041,6 +1121,22 @@
     "drawnCm": 163.88069485414618,
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/two-handed-graceful-3"
+  },
+  "catkin-man/two-handed-graceful-4": {
+    "base": "img/units/shared/catkin-man/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 156.94403316553152,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/two-handed-graceful-4"
+  },
+  "catkin-man/two-handed-graceful-5": {
+    "base": "img/units/shared/catkin-man/two-handed-graceful-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 176.41430450903002,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/two-handed-graceful-5"
   },
   "catkin-man/two-handed-heavy-3": {
     "base": "img/units/shared/catkin-man/two-handed-heavy-3",
