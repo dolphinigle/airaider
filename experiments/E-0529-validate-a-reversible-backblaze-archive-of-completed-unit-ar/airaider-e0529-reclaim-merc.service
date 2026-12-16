@@ -1,0 +1,17 @@
+[Unit]
+Description=Verify the E-0508 B2 restore and reclaim published merc originals
+After=airaider-e0529-b2-merc.service
+ConditionPathExists=%h/airaider-data/art-archive/e0508-merc/completed.json
+ConditionPathExists=!%h/airaider-data/art-archive/e0508-merc/eviction.json
+StartLimitIntervalSec=1h
+StartLimitBurst=3
+
+[Service]
+Type=exec
+WorkingDirectory=%h/airaider-data/art-archive/e0508-merc/eviction-runtime
+ExecStart=/usr/bin/python3 -EsB %h/airaider-data/art-archive/e0508-merc/eviction-runtime/experiments/E-0529/evict.py --execute
+UMask=0077
+Nice=15
+IOSchedulingClass=idle
+Restart=on-failure
+RestartSec=10min

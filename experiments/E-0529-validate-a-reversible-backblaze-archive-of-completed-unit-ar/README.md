@@ -56,7 +56,25 @@ print("Completion receipt", done.read_text() if done.exists() else "pending")
 PYTHON
 ```
 
-The service retries failures after two minutes with a limit of five starts per 30 minutes. Investigate any scope mismatch or repeated failure before restarting the same service. If interrupted before all.json exists, rerun the guide's full offline plan command only after checking that no planner is active. The local planning guard is transient. Once completed.json matches the remote listing, record the full digest and disable the completed service. Keep local originals until a separate cleanup decision. Never start another uploader alongside the service.
+The service retries failures after two minutes with a limit of five starts per 30 minutes. Investigate any scope mismatch or repeated failure before restarting the same service. If interrupted before all.json exists, rerun the guide's full offline plan command only after checking that no planner is active. The local planning guard is transient. The completion receipt must match the full remote listing. Keep the uploader enabled through the cleanup handoff. Do not start another uploader alongside the service.
+
+## Published merc originals only
+
+The designer, verbatim, "also is the backblaze upload done? if so can youf ree space by deleting the uploaded files". This applies only to this upload. Use the completion-triggered job below. Its scope is the two native PNGs from each of the 958 mercs in the original publication receipt. These 1,916 files total 5,101,950,690 logical bytes before link checks. Leave all 1,293 other originals available to E-0536. That controller works exclusively on holds. Leave multiply linked files, game WebPs, prompts and all receipt files in place. B2 may be the sole remaining copy of an evicted native PNG. Use the [restore guide](../../tools/art-archive/README.md) before replay.
+
+The expected full manifest is `e52cf34a0c9b684bd64b02c6e2fe3bacd3afa07e5a2eddd86e6a1bfd6ef702dc`. The digest alone does not establish completion. [evict.py](evict.py) requires completed.json, the two uploader locks, inactive original merc and transfer services, exact plan and original publication digests, private B2 access, the matching remote manifest and a listing of every object. It restores both Catkin man Animal Companion 6 natives from the remote digest and verifies them by SHA-256. Every eligible file must match its local receipt, size and hash. The helper rechecks file identity before removal. A dry run omits `--execute`.
+
+The pinned helper lives under `~/airaider-data/art-archive/e0508-merc/eviction-runtime/`. It uses `experiments/E-0529/{evict,transfer}.py` and `tools/art-archive/{archive,b2}.py` relative to that directory. The [uploader drop-in](reclaim-after-upload.conf) belongs in `~/.config/systemd/user/airaider-e0529-b2-merc.service.d/`. The [low-priority service](airaider-e0529-reclaim-merc.service) lives in the parent unit directory. A user manager reload activates the handoff without restarting the uploader. There is no recurring scan. A failure permits two more starts ten minutes apart. The service skips an already completed cleanup.
+
+Check the actual outcome using the commands below. Report removed counts, bytes, the recorded restore evidence and the measured available-space change. Other jobs can consume or release space during cleanup. In case of interruption, reconcile earlier journal totals and any absent files before reporting.
+
+```sh
+systemctl --user show airaider-e0529-b2-merc.service -p ActiveState -p OnSuccess
+journalctl --user -u airaider-e0529-reclaim-merc.service -n 12 --no-pager
+cat ~/airaider-data/art-archive/e0508-merc/eviction.json
+```
+
+The 10 isolated eviction tests and 22 archive tests passed. The live local preflight verified the pinned plan, publication receipt and sample role receipts. It correctly stopped at the missing completion file. The listing still contained only the two-file trial. No cleanup was claimed from those checks.
 
 ## Verdict
 
