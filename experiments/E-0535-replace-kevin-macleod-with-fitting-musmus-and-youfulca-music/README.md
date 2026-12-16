@@ -2,34 +2,61 @@
 id: E-0535
 title: Replace Kevin MacLeod with fitting MusMus and YouFulca music
 date: 2026-12-16
-status: running
+status: done
 type: research
-question: Can all Kevin MacLeod recordings be replaced with a smaller fitting pool and new MusMus/YouFulca music while retaining coverage and exact commercial-game permissions?
-verdict: All technical checks pass; the designer approved the smaller seasonal pools and installation is in progress.
+question: Can all Kevin MacLeod recordings be replaced with fitting new music while retaining playable coverage and exact commercial-game permissions?
+verdict: Installed 50 new recordings and removed all 122 MacLeod recordings. The 717-recording catalog passes audio, licensing, browser and exported-playback checks and is live in the play clone.
 decisions: [D-1103, D-1274]
 ---
 
 ## Question
 
-The designer, verbatim: "ok go ahead." This accepts the library direction clarified in D-1103 point 1590: MusMus first, YouFulca second, PeriTune as the benchmark and Nakarada as a supporting source. It continues the request to remove all 122 Kevin MacLeod recordings and expand fitting music, with fit before current counts. E-0531 provides the library comparison and examples; E-0532 verifies the older PeriTune catalog. Builds on E-0459’s working pulse and melodic exploration findings; preserve the rejection list in the music guide.
+The designer, verbatim: "ok go ahead." This accepts the library direction in D-1103 point1590: MusMus first, YouFulca second, PeriTune as the benchmark and Nakarada as support. It continues the request to remove all122 Kevin MacLeod recordings and prioritize fit over preserving counts. E-0531 supplies the library comparison; E-0532 verifies the previous catalog’s paid-game permissions. E-0459 supplies the working pulse and melodic exploration references.
+
+After being told the50 tracks were checked and that installation awaited accepting88 autumn/winter base tracks against the older100 minimum, the designer, verbatim: "go". D-1274 and D-1103 point1602 record that approval. Each seasonal pool must stay nonempty, with each hold recording in one season; there is no fixed numerical floor. Quest coverage and the other source, license and playback rules remain.
 
 ## Setup
 
-v5 PROTOTYPE: core soundtrack work only. Curate original publisher materials and exact current terms, retain private source files and hashes, add explicit custom-license metadata and credits, master outside the watched game folder, and install a coherent candidate once. MusMus and YouFulca prohibit standalone asset redistribution; verify the media repository’s current visibility before publishing. The actual GitHub visibility check on 2026-12-16 reports dolphinigle/airaider-assets is private. The public-repository assumption in earlier discussion does not describe its current state; no public raw upload or new repository is needed.
+v5 PROTOTYPE: core soundtrack work only. Curate original publisher materials and exact terms, retain original files and hashes privately, master outside the watched game folder, and install a coherent selection once. The actual assets repository is private, verified through GitHub before copying and again at publication. The earlier public-repository assumption was incorrect; no new repository or public raw upload was needed.
 
-Independent catalog curation runs under airaider-data/music-replacement/{musmus,youfulca}; source HTML, exact downloads and license receipts remain private. Metadata-based selection is distinguished from a human listening verdict. D-1274 accepts nonempty seasonal hold pools with fit before a fixed count; keep ten quest pairs per terrain, existing playable routes and two fanfares. Original sources and rejected-track history remain recoverable; no runtime AI spending.
+The private author cache is airaider-data/music-replacement/. Publisher descriptions and instrumentation guided curation; the designer’s playtest judges subjective fit. Production downloads use the official publisher controls and source files. No streaming extraction, music-model analysis or runtime AI spending was used.
 
 ## Result
 
-Private candidate assembled: 50 new originals (14 MusMus, 27 YouFulca, nine Nakarada), 21 new hold recordings, 14 existing exploration recordings reused at the hold, and 19 new quest scores assigned to existing named sites. All122 MacLeod recordings are absent. Candidate totals are717 distinct recordings and379 hold recordings, with spring102/summer101/autumn88/winter88. The designer approved these smaller seasonal pools with "go" (D-1274, D-1103 point1602). Full catalog validation now passes; media publication and the live installation are in progress.
+Installed and pushed in the media repository and shared code catalog; the clean /1 play clone pulled the result. All122 MacLeod recordings are absent from the catalog, credits and installed audio directory.
 
-MusMus originals were obtained by genuine publisher download buttons in ordinary headed Chrome with displayed ads, after the headless route received no-fill notices. Original hashes and author tags remain private. Saraswati’s original remains genuinely unavailable and is not installed; Embracing Earth is retained as a downloaded reserve because its authored loop body is22.55s. No mirrors, streaming extraction, ad-state spoofing or music-model analysis were used.
+| Added source | Base | Exploration | Battle | Total |
+| --- | ---: | ---: | ---: | ---: |
+| MusMus | 8 | 4 | 2 | 14 |
+| YouFulca | 5 | 14 | 8 | 27 |
+| Alexander Nakarada | 8 | 1 | 0 | 9 |
+| Total | 21 | 19 | 10 | 50 |
 
-All50 selected originals were hash-verified and mastered to48kHz stereo Vorbis in private staging. Hold pieces retain complete recordings. The28 custom exploration/battle records use sample-accurate author loop bodies through existing trim fields. New regular/exploration target−19LUFS, combat−14LUFS; all50 completed mastering/true-peak/format/duration checks, and all10 newbattle entrances pass. The master receipts are raw/masters.json. The complete717-recording candidate passes audio validation: every master SHA-256 is checked;661 recordings reuse E-0489 full measurements only for identical bytes, six changed older masters are decoded afresh and all50 new files match their full mastering receipts. All163 distinct battle entrances pass; generated credits match exactly. Receipts are raw/audio-verification.json and raw/audio-check.json. All18 custom-license/catalog tests pass, including the approved smaller pools and rejection of an empty season. Browser preview passes via browser-preview.mjs: nine representative hold/exploration/battle streams advance and produce nonzero music-bus samples, all six quest/battle native repeats pass, and the MusMus040→170→040 combat roundtrip returns correctly. All41 custom-license Settings rows link to their actual terms (14MusMus/27YouFulca), with zero fabricated CC links. No decoding/page errors or AI calls; production file hashes stay unchanged. Receipt and screenshot: raw/browser-preview/. Exported Godot playback also passes with379 hold recordings,195 quest pairs and zero errors; the actual Music bus captures45,056 frames at peak0.7824. Receipt: raw/godot-export-check.txt. After rebasing main, v5 typecheck and the one affected music-resume test pass (raw/v5-check.txt). Full engine suite, golden, play-through and benches are skipped because no engine rule or balance changes. The validated candidate catalog SHA-256 is9a4213dd35abab0e904ddd182dcf7185a0da3ff46a3e770871b13199f6d63c24. The original789-recording snapshot8b88db1102deda66118393f04da666911e4e0f989cbd60e512094e2a4b511c85 remains private for provenance.
+The shared catalog has717 distinct recordings and379 hold recordings: spring102, summer101, autumn88 and winter88. Fourteen existing exploration recordings also join suitable hold pools, retaining one master and identical canonical metadata. The catalog grows from176 to195 quest pairs through19 new named-site assignments. Every older pair remains reachable, each terrain keeps at least ten scores, terrain defaults are unchanged and both fanfares remain. The two former MacLeod exploration slots use existing PeriTune Holy Place and Labyrinth masters, retaining their battle tracks.
 
-The exact primary terms are explicit per game-only recording; both v5 Settings and Godot credit renderers now honor license_url. The asset repository’s actual current visibility is private (gh repo view), correcting the earlier public-repository assumption. Verify this again at publication. New media stays within game-only terms; no public asset upload is authorized.
+### Sources and rights
 
+All50 original download hashes are verified. The41 MusMus/YouFulca recordings retain their exact game-only terms and credit labels, with actual license URLs in both the browser Settings and Godot credits. The nine Nakarada recordings retain their exact free CC BY grants. The391 existing PeriTune recordings and their earlier source grants remain unchanged; no newer restricted PeriTune work was added.
+
+The new masters stay in the private assets repository with an updated credit manifest and README. Original downloads, source HTML, exact author loop tags and licensing receipts remain private. MusMus downloads used genuine publisher buttons in ordinary headed Chrome with displayed ads when the headless route received no-fill notices. Saraswati’s original was unavailable and is outside this selection; Embracing Earth remains a downloaded reserve because its authored loop body is22.55 seconds.
+
+All new masters are48kHz stereo Vorbis. Hold pieces retain complete recordings. The28 custom exploration/battle pieces use author loop-body boundaries through existing trim fields. Regular/exploration pieces target−19LUFS and combat−14LUFS. The new masters total128,032,288 bytes. Sources, selection and placement rationale are preserved in selection.json, base-reuse-plan.json, base-reuse-source-assessment.json and quest-pair-plan.json; reusable mastering, assembly and verification scripts accompany them.
+
+### Verification
+
+- Full717-recording audio check: every master SHA-256 verified;661 measurements reused only for bytes identical to E-0489, six changed older masters decoded afresh and all50 new files matched their full mastering receipts. All163 distinct battle entrances, loudness, true peaks, format, duration and generated credits pass. Receipts: raw/audio-verification.json, raw/audio-check.json, raw/masters.json.
+- All18 Python catalog/license tests pass against the installed catalog, including88-track pools, no arbitrary replacement floor and rejection of each empty season. Receipt: raw/final-catalog-tests.txt.
+- Browser preview: nine representative streams advance with nonzero Music-bus samples; all six tested quest/battle native repeats and the MusMus040→170→040 combat roundtrip pass. All41 custom-license credit rows link to the exact terms; no fabricated CC links, media/page errors or model calls. Script: browser-preview.mjs; receipt and screenshot: raw/browser-preview/.
+- Exported Godot playback:379 hold tracks,195 quest pairs and zero errors. The Music bus captures45,056 frames with peak0.7824. Receipt: raw/godot-export-check.txt.
+- v5 typecheck and the affected music-resume test pass again with the final catalog after merging main. Receipt: raw/installed-catalog-v5-check.txt. Full engine suite, golden, play-through and benches are skipped because no engine or balance rules change.
+- Live installation: /1 catalog SHA-256 matches the tested candidate exactly, all717 expected audio IDs exist, every new master’s SHA-256 matches its mastering receipt, all122 removed IDs are absent and media/code credit manifests match. Receipts: raw/media-installation.json, raw/live-installation.json and raw/play-clone-install.txt.
+
+Catalog SHA-256:9a4213dd35abab0e904ddd182dcf7185a0da3ff46a3e770871b13199f6d63c24. Initial installation commits: assets76efeed14 and code454267bb7. The previous789-recording source snapshot8b88db1102deda66118393f04da666911e4e0f989cbd60e512094e2a4b511c85 remains private for provenance.
+
+### Samples page
+
+Updated [Airaider music libraries and samples](https://chatgpt.com/space/page_5e7d2ce87cf481918d6c4fa51a5d621b), sequence6, with the installed selection, actual seasonal counts, preserved official listening links and the corrected private-repository facts. Saved content is mirrored in libraries-and-samples.md and page.json. Readback confirms the title,25 blocks and six tables with automatic normal widths. A rendered Page preview was not inspected.
 
 ## Verdict
 
-Technical preparation and playback checks are complete. D-1274 accepts the prepared smaller pools; the catalog validates with all other provenance, licensing, quest coverage and reachability gates intact. Installation is in progress.
+Complete and live in the play folder. Exact production files, credits and the catalog match the verified selection. Future changes should follow the designer’s listening feedback; maintain PeriTune as the musical benchmark and curate additions for their scene.
