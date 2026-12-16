@@ -6,7 +6,7 @@ ns = {n: json.loads(re.search(rf'^{n} = (".*")$', pa, re.M).group(1)) for n in (
 MID = 'Every person is a hot, very attractive adult like the cast of a popular modern gacha game, in practical outfits that show a little skin.'
 G = {'m': ' Only men.', 'f': ' Only women.', 'mixed': ' Men and women.'}
 ids = [e['id'] for e in json.load(open(R + '/v5/src/engine/data/tier-events.json'))]; got, n, bad = {}, collections.Counter(), []
-for f in glob.glob(H + '/raw-scenes/*.txt'):
+for f in sorted(glob.glob(H + '/raw-scenes/*.txt'), key=lambda f: ('/tier-' in f, f)):
     for l in open(f):
         m = re.match(r'(TI-[A-Z]{2}-\d\d[a-c]) \| (m|f|mixed) \| (.+)', l.strip())
         if m: got[m[1]] = (m[2], m[3])

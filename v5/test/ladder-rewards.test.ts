@@ -2,7 +2,8 @@
 // 18 healing potions (two of each star), the rest Skill XP and (D-1237) the orbs that were gold; D-1103 point 1149: the Skill XP rungs lootboxes.
 import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
-import { claimRungs, isMainRung, isRecruitRung, rung, rungFor, srcRung } from '../src/engine/base';
+import { claimRungs, isMainRung, isRecruitRung, rung, rungFor, paidAt } from '../src/engine/base';
+import { itemLabel } from '../src/engine/inventory';
 import { itemTierOf, parseItem } from '../src/engine/loot/table';
 import type { GameEvent } from '../src/engine/types';
 
@@ -35,7 +36,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     for (const [k, it] of r('best')) expect(k).toBeLessThan(r('generic').find(([, g]) => g!.star === it!.star)![0]);
   });
   it('an orb rung pays its orb (D-1237: kept until the Reliquary stands); an item rung its item', () => {
-    const [k0, x] = table.find(([, x]) => x.startsWith('item:reroll:'))!, k = srcRung(k0); // D-1103 point 1604: where it is paid
+    const [k0, x] = table.find(([, x]) => x.startsWith('item:reroll:'))!, k = paidAt(k0); // D-1103 point 1604: where it is paid
     const s = newGame({ seed: 3 }); s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     expect(rung(k)).toMatchObject({ kind: 'item', item: parseItem(x) });
     expect(rungFor(s, k).note).toMatch(/Reliquary/);
@@ -43,7 +44,7 @@ describe('D-1103 point 333: the ladder\'s reward table', () => {
     const ev: GameEvent[] = [];
     claimRungs(s, ev);
     expect(s.inv!.stacks.some(st => st.kind === 'reroll' && st.star === parseItem(x)!.star)).toBe(true);
-    const [kr0, xr] = table.find(([, x]) => x.startsWith('item:raise:best'))!, kr = srcRung(kr0);
+    const [kr0, xr] = table.find(([, x]) => x.startsWith('item:raise:best'))!, kr = P.prestige.ladder.rungs.findIndex((_, j) => rung(j).extra?.some(e => itemLabel(e) === itemLabel(parseItem(xr)!))); // point 1607: on its tier's gift
     expect(rung(kr).extra).toContainEqual(parseItem(xr)); // D-1103 point 1358: a raise is a main rung's big extra
     expect(rungFor(s, kr).text).toContain('Raise main skill');
   });

@@ -14,13 +14,16 @@ const must = (s: GameState): string[] => (s.events.log ?? []).filter(p => p.week
 const reach = (s: GameState, n: number): void => { s.base.prestige.held = tierAt(n)!; s.base.prestige.homeHeld = tierAt(n)!; claimRungs(s, [] as GameEvent[]); };
 
 describe('the must-happen events queue', () => {
-  it('every tier from 3 on starts with a big prize and +1 manpower (points 1358, 1606), and the events fit their tier\'s prize', () => {
+  it('every tier from 3 on starts with its best prize, all its rare items and +1 manpower (points 1606, 1607), and the events fit their tier\'s prize', () => {
     const start = (n: number): number => P.prestige.standings[n - 1]![0] - 1;
     for (let n = 3; n <= P.prestige.standings.length; n++) { expect(rungManpower(start(n))).toBe(1); expect(rung(start(n)).prize).toBe(true); }
+    const rank = (k: number): number => (rung(k).prize ? (rung(k).kind === 'box' ? 0 : 10) + rung(k).star : -1);
+    for (let n = 3; n <= P.prestige.standings.length; n++) for (let k = start(n) + 1; k < (P.prestige.standings[n] ? start(n + 1) : P.prestige.ladder.rungs.length); k++) { expect(rank(k)).toBeLessThanOrEqual(rank(start(n))); expect(rung(k).extra).toBeUndefined(); }
+    expect([24, 32, 36, 40].map(at => { const k = P.prestige.ladder.rungs.findIndex(r => r[0] === at); return `${rungManpower(k)} ${rung(k).kind}`; })).toEqual(['1 relicUnknown', '1 item', '0 box', '1 recruit']); // the designer's four
     // data/tier-events.json was written for these kinds (E-0539): a change here needs its texts rewritten
     const kinds = Array.from({ length: 19 }, (_, i) => rung(start(i + 2)).kind);
-    const R = 'relicUnknown', B = 'box', C = 'captive';
-    expect(kinds).toEqual(['item', 'recruit', R, B, R, B, C, B, C, R, B, C, B, C, R, B, C, R, B]);
+    const R = 'relicUnknown', U = 'recruit', C = 'captive'; // the texts of 7, 9, 12, 14, 17 and 20 bring a chest: a relic lies in it
+    expect(kinds).toEqual(['item', U, R, U, R, R, C, R, C, R, R, C, R, C, R, R, C, R, R]);
     for (const r of REGIONS) for (let n = 2; n <= 20; n++) expect(TIER_EVENTS.filter(e => e.region === r && e.tier === n).length).toBeGreaterThanOrEqual(2);
   });
 

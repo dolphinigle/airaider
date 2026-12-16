@@ -41,8 +41,8 @@ export const rungAt = (k: number): number => {
 };
 /** D-0815: the table's manpower at row k (the last row's past it). */
 const rowManpower = (k: number): number => { const t = P.prestige.ladder.rungs; return t[Math.min(k, t.length - 1)]![1]; };
-/** D-0815: the manpower rung k adds to the limit. D-1103 point 1606: it moves with the big prize (srcRung), so a tier's first rung carries both. */
-export const rungManpower = (k: number): number => rowManpower(srcRung(k));
+/** D-0815: the manpower rung k adds to the limit; where each +1 sits inside its tier is the plan's (D-1103 point 1607). */
+export const rungManpower = (k: number): number => plan().manpower[k] ?? rowManpower(k);
 /** D-0815: the overall manpower limit with `rungs` rungs paid: P.prestige.manpower.base + each paid rung's manpower. */
 /** The manpower limit with `rungs` paid; given the game, its difficulty's extra (D-1103 point 1212: Easy +2, Normal +1, Hard none). */
 export function manpowerAt(rungs: number, s?: Pick<GameState, 'difficulty'>): number {
@@ -74,21 +74,43 @@ export const rungReward = (r: Rung, note = false): string => `${r.text}${note &&
 const withDecor = (r: Rung, n: number): Rung => (n < DECOR.length ? { ...r, decor: n + 1 } : r);
 
 /**
- * D-1103 point 1604: each tier's event brings its tier's big prize: the rung a tier starts on and the first prize rung of that tier swap
- * rewards (none moves more than a few rungs; tier 2 has no prize rung). Point 1606: the prize's +1 manpower moves with it (point 1358: "the big rewards should all coincide
- * with manpower changes"), so every tier from 3 on starts with +1 manpower.
+ * D-1103 points 1604, 1606, 1607: how the table's rungs are laid out inside the tiers. The designer: "in general we want the event gift to be
+ * the good stuff", "move manpower limit to 32 instead of 36 to make the graph smoother".
+ * - The rung a tier starts on (its event's gift) pays the tier's best prize: a person or a relic before a lootbox, then the higher star, then
+ *   the first. A tier with only lootboxes takes the person or relic the tier before left over, and gives it its lootbox (tier 5).
+ * - The gift also carries every rare item of its tier (the raises, trades, rerolls); the tier's other prizes keep their decoration.
+ * - A tier's first +1 manpower is on the rung it starts on, its second on the rung nearest the middle of the tier; any more stay.
+ * `src[k]`: whose reward rung k pays. Derived from the table (P.prestige.ladder, standings) once.
  */
-const swaps = (): Map<number, number> => {
-  const m = new Map<number, number>(), T = P.prestige.standings, big = (j: number): boolean => isMainRung(j) || isRecruitRung(j);
+interface Plan { src: number[]; extras: Map<number, number[]>; manpower: number[] }
+let planned: Plan | null = null, plannedFor: unknown = null;
+function plan(): Plan {
+  if (planned && plannedFor === P.prestige.standings) return planned;
+  const T = P.prestige.standings, N = P.prestige.ladder.rungs.length, src = Array.from({ length: N }, (_, k) => k), manpower = src.map(rowManpower), extras = new Map<number, number[]>();
+  const big = (k: number): boolean => isMainRung(src[k]!) || isRecruitRung(src[k]!), swap = (a: number, b: number): void => { [src[a], src[b]] = [src[b]!, src[a]!]; };
+  const rank = (k: number): number => { const r = rungBase(src[k]!); return (r.kind === 'box' ? 0 : 10) + r.star; };
+  const best = (from: number, to: number): number => { let m = -1; for (let k = from; k < to; k++) if (big(k) && (m < 0 || rank(k) > rank(m))) m = k; return m; };
   for (let i = 1; i < T.length; i++) {
-    const a = T[i]![0] - 1, end = T[i + 1] ? T[i + 1]![0] - 1 : P.prestige.ladder.rungs.length;
-    for (let j = a; j < end; j++) if (big(j)) { if (j !== a) { m.set(a, j); m.set(j, a); } break; }
+    const a = T[i]![0] - 1, end = T[i + 1] ? T[i + 1]![0] - 1 : N, own = best(a, end);
+    if (own < 0) continue; // tier 2 has no prize
+    swap(a, own);
+    const left = best(T[i - 1]![0], a); // after the rung the tier before starts on
+    if (left >= 0 && rank(a) < 10 && rank(left) >= 10) swap(a, left);
+    extras.set(a, src.slice(a, end).filter(isMainRung));
+    const ups = src.map((_, k) => k).filter(k => k >= a && k < end && rowManpower(k) > 0), mid = (rungAt(a) + rungAt(end)) / 2;
+    if (!ups.length) continue;
+    manpower[ups.shift()!] = 0;
+    if (ups.length === 1) manpower[ups[0]!] = 0;
+    manpower[a] = 1;
+    if (ups.length === 1) { let m = a + 1; for (let k = a + 2; k < end; k++) if (Math.abs(rungAt(k) - mid) < Math.abs(rungAt(m) - mid)) m = k; manpower[m] = 1; }
   }
-  return m;
-};
-let swapOf: Map<number, number> | null = null, swapFrom: unknown = null;
-/** Whose reward rung k pays: its own, or the one it swapped with. */
-export const srcRung = (k: number): number => { if (!swapOf || swapFrom !== P.prestige.standings) { swapOf = swaps(); swapFrom = P.prestige.standings; } return swapOf.get(k) ?? k; };
+  plannedFor = P.prestige.standings;
+  return (planned = { src, extras, manpower });
+}
+/** Whose reward rung k pays: its own, or another's (the plan). */
+export const srcRung = (k: number): number => plan().src[k] ?? k;
+/** Where the table's rung j's reward is paid. */
+export const paidAt = (j: number): number => { const k = plan().src.indexOf(j); return k < 0 ? j : k; };
 
 /** The tiers whose events count as done on a save from before them, at `paid` rungs: every tier it has (the designer: "just ignore all the
  *  previous events triggered by prestige tiers, only queue new ones"). */
@@ -96,14 +118,10 @@ export const tiersDoneAt = (paid: number): number => standingAt(paid).index + 1;
 
 /** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {
-  const j = srcRung(k), r = rungAs(j);
-  return j === k ? r : { ...r, index: k, at: rungAt(k) };
-}
-function rungAs(k: number): Rung {
-  const r = rungBase(k);
-  if (!r.prize) return r;
-  // D-1103 point 1358: a main rung also pays its big extra, when the table names one (a skill raise at a star cap's cusp, a rare copy)
-  const extra = P.prestige.ladder.rewards.filter(e => e[0] === k).map(e => parseItem(e[1])).filter((x): x is Item => !!x);
+  const r: Rung = { ...rungBase(srcRung(k)), index: k, at: rungAt(k) }, from = plan().extras.get(k);
+  if (!from) return r;
+  // D-1103 point 1358: the tier's big extras (a skill raise at a star cap's cusp, a rare copy), on its gift (point 1607)
+  const extra = P.prestige.ladder.rewards.filter(e => from.includes(e[0])).map(e => parseItem(e[1])).filter((x): x is Item => !!x);
   return extra.length ? { ...r, extra, text: [r.text, ...extra.map(itemLabel)].join(' + ') } : r;
 }
 function rungBase(k: number): Rung {
@@ -139,7 +157,7 @@ function rungBase(k: number): Rung {
 export function firstRelicRung(): number {
   const L = P.prestige.ladder;
   if (!L.prizes.includes('relic')) return -1;
-  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && !isRecruitRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return srcRung(k);
+  for (let k = 0; k < L.rungs.length; k++) if (isMainRung(k) && !isRecruitRung(k) && L.prizes[prizesBefore(k) % L.prizes.length] === 'relic') return paidAt(k);
   return -1;
 }
 

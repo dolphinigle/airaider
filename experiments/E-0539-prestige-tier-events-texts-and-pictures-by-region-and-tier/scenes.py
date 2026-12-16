@@ -34,6 +34,11 @@ def ask(job):
     j = json.loads(r.stdout)
     if j.get('is_error'): return f'{reg}-{half} FAILED {str(j.get("result"))[:200]}'
     open(out, 'w').write(j['result'].strip() + '\n'); return f"{reg}-{half}: {len(j['result'].strip().splitlines())} lines of {len(xs)}"
+if sys.argv[1:2] == ['tier']:  # scenes.py tier N: one call for a rewritten tier -> raw-scenes/tier-N.txt (prompts.py reads it last)
+    LAND_ALL = '; '.join(f'{k}: {v}' for k, v in LAND.items()); n = int(sys.argv[2])
+    xs = [e for e in EV if e['tier'] == n]; EV = [dict(e, region='tier') for e in xs]; LAND['tier'] = 'each event names its land. ' + LAND_ALL
+    for e, x in zip(EV, xs): e['t'] = f"({x['region']}) {x['t']}"
+    EV = EV[:19]; print(ask(('tier', 0))); os.replace(H + '/raw-scenes/tier-0.txt', f'{H}/raw-scenes/tier-{n}.txt'); sys.exit()
 regs = sys.argv[1:] or list(LAND)
 with ThreadPoolExecutor(3) as ex:
     for x in ex.map(ask, [(r, h) for r in regs for h in (0, 1)]): print(x, flush=True)
