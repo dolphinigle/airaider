@@ -5,7 +5,7 @@ date: 2026-12-16
 status: running
 type: research
 question: Can all Kevin MacLeod recordings be replaced with a smaller fitting pool and new MusMus/YouFulca music while retaining coverage and exact commercial-game permissions?
-verdict: Selection, private distribution and staged mastering in progress.
+verdict: Fifty new masters and the complete 717-recording candidate pass audio checks; playback and the seasonal-minimum ruling remain.
 decisions: [D-1103]
 ---
 
@@ -25,7 +25,7 @@ Private candidate assembled: 50 new originals (14 MusMus, 27 YouFulca, nine Naka
 
 MusMus originals were obtained by genuine publisher download buttons in ordinary headed Chrome with displayed ads, after the headless route received no-fill notices. Original hashes and author tags remain private. Saraswati’s original remains genuinely unavailable and is not installed; Embracing Earth is retained as a downloaded reserve because its authored loop body is22.55s. No mirrors, streaming extraction, ad-state spoofing or music-model analysis were used.
 
-All50 selected originals were hash-verified and mastered to48kHz stereo Vorbis in private staging. Hold pieces retain complete recordings. The28 custom exploration/battle records use sample-accurate author loop bodies through existing trim fields. New regular/exploration target−19LUFS, combat−14LUFS; all50 completed mastering/true-peak/format/duration checks, and all10 newbattle entrances pass. The master receipts are raw/masters.json. Full candidate decode/check and exported playback remain in progress.
+All50 selected originals were hash-verified and mastered to48kHz stereo Vorbis in private staging. Hold pieces retain complete recordings. The28 custom exploration/battle records use sample-accurate author loop bodies through existing trim fields. New regular/exploration target−19LUFS, combat−14LUFS; all50 completed mastering/true-peak/format/duration checks, and all10 newbattle entrances pass. The master receipts are raw/masters.json. The complete717-recording candidate passes audio validation: every master SHA-256 is checked;661 recordings reuse E-0489 full measurements only for identical bytes, six changed older masters are decoded afresh and all50 new files match their full mastering receipts. All163 distinct battle entrances pass; generated credits match exactly. Receipts are raw/audio-verification.json and raw/audio-check.json. The15 custom-license/catalog tests pass. Browser preview passes via browser-preview.mjs: nine representative hold/exploration/battle streams advance and produce nonzero music-bus samples, all six quest/battle native repeats pass, and the MusMus040→170→040 combat roundtrip returns correctly. All41 custom-license Settings rows link to their actual terms (14MusMus/27YouFulca), with zero fabricated CC links. No decoding/page errors or AI calls; production file hashes stay unchanged. Receipt and screenshot: raw/browser-preview/. Exported playback remains in progress.
 
 The exact primary terms are explicit per game-only recording; both v5 Settings and Godot credit renderers now honor license_url. The asset repository’s actual current visibility is private (gh repo view), correcting the earlier public-repository assumption. Verify this again at publication. New media stays within game-only terms; no public asset upload is authorized.
 
