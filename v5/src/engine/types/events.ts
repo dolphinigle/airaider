@@ -37,6 +37,7 @@ export interface PostedEvent {
   flavor?: string; comment?: { unit: string; line: string; face?: string }; // D-1187: the line the week report's call wrote ahead (its face), else the template
   start?: boolean; memory?: boolean; review?: string[];
   pic?: string; // D-1103 point 1540: a list event's picture, its id and take ('BU-006-t3'; img/events/<pic>.webp)
+  fact?: string; // D-1103 point 1636: a list event's facts whole, for the AI; `line` is one telling of it
   why?: string; // D-1103 point 1573: a list event's triggers in words, the cast filled ('winter · Ana is a southerner')
 }
 

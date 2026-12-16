@@ -30,8 +30,8 @@ export function reportPrompt(r: ReportReq): AiPrompt {
   if (r.story) {
     const st = r.story, first = st.who.split(/[ ,(]/)[0];
     if (!lines.length) lines.push(ends);
-    lines.push('', `${st.who} worked at the ${st.at} this week.${st.gist ? ` Their past: ${st.gist.replace(/[.\s]+$/, '')}.` : ''}`,
-      `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. It is built around this loose theme, in your own words: ${st.theme}. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
+    lines.push('', `${st.who} worked at the ${st.at} this week.`,
+      `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. It makes sense to someone who knows nothing else about the week. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
     fields.story = str;
   }
   // D-1103 point 1550 (event-design.md, point 1484): next week's event card re-titled and re-told for its cast. Point 1564: the AI gets the
@@ -43,7 +43,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
     // clarify to the ai storyteller / flavor maker"): a thrall or captive in the cast gets one line on what that means
     const held = [/\ba thrall\b/.test(ev.cast) ? 'A thrall is owned by the company: unpaid, working under watch, never trusted with its goods or posts.' : '', /\ba captive\b/.test(ev.cast) ? 'A captive is locked in the pens, waiting to be sold or put to work.' : ''].filter(Boolean);
     lines.push('', `Next week's ${ev.good ? 'good' : 'bad'} news for the company: ${ev.about}`, `In it: ${ev.cast}.`, ...(held.length ? [`${held.join(' ')} Tell what they did as something they could do in that place.`] : []),
-      `eventTitle: a new title for that news (not its old one), two to five words, naming nobody. eventLine: that news in your own words, as the company's weekly paper tells it: what happened and what it means for the company, one or two plain sentences, fifteen to thirty-five words, past tense, ${ev.names?.length ? `naming only ${ev.names.join(' and ')}` : 'naming nobody'}; no numbers.`);
+      `eventTitle: a new title for that news, not the words above, two to five words, naming nobody. eventLine: that news in your own words, as the company's weekly paper tells it: what happened and what came of it, all from the facts above and nothing added; say why only if the facts do. It makes sense to someone who has not read them. One or two plain sentences, fifteen to thirty-five words, past tense, ${ev.names?.length ? `naming no person but ${ev.names.join(' and ')}` : 'naming nobody'}; no numbers.`);
     fields.eventTitle = str;
     fields.eventLine = str;
   }

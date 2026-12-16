@@ -427,4 +427,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0546](E-0546-icons-for-the-ten-new-backgrounds/) | icons for the ten new backgrounds | lab | done | Yes, in one pass ($0.03); Haiku names every object and finds no stray pieces. | 2026-12-16 |
 | [E-0547](E-0547-audit-merc-and-thrall-splash-framing-and-square-offline-prom/) | Audit merc and thrall splash framing and square offline prompts | lab | done | Of 408 installed paintings, 405 had non-square originals from the offline pipeline. The corrected prompt is tested as text only. | 2026-12-17 |
 | [E-0548](E-0548-trial-square-offline-splashes-and-replace-the-misframed-pane/) | Trial square offline splashes and replace the misframed panels | lab | running |  | 2026-12-16 |
+| [E-0549](E-0549-event-texts-told-from-the-whole-fact/) | Event texts told from the whole fact | lab | done | The AI was given one partial telling, a random faction and sometimes a thrall in a free merc's role; with the whole fact first, 54 of 54 cards say what happened and what came of it. | 2026-12-17 |
 <!-- index:end -->

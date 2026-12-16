@@ -238,7 +238,7 @@ export function mendBackgrounds(s: GameState): GameState {
   // the other waiting calls get the theme and feeling they are written with now
   for (const r of s.ai.requests) {
     if (r.kind === 'moment' || r.kind === 'relic') r.theme ??= dealtTheme(r.id);
-    if (r.kind === 'report') { if (r.story) r.story.theme ??= dealtTheme(r.id); r.speakers.forEach((x, i) => { x.take ??= dealtTake(`${r.id}:${i}`); }); }
+    if (r.kind === 'report') { r.speakers.forEach((x, i) => { x.take ??= dealtTake(`${r.id}:${i}`); }); }
   }
   return s;
 }
@@ -375,11 +375,11 @@ export function reportRequest(s: GameState): void {
   // (post.ts picked it) with the news in words; the request then lives through the paper's week, so a late reply still lands
   for (const e of heads) {
     const m = findUnit(s, e.comment!.unit);
-    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: `${newsWords(e)}${e.people?.includes(e.comment!.unit) ? '; it happened to them' : ''}`, take: dealtTake(`${s.seed}:${r.week}:${e.id}:${e.comment!.unit}`), paper: { id: e.id, week: e.week, title: e.title } });
+    speakers.push({ unit: e.comment!.unit, who: `${m?.name ?? e.comment!.unit}${thrallWords(m)} (${speakerTone(m, tone(m))})`, about: `${newsWords(e.fact ? { ...e, line: e.fact } : e)}${e.people?.includes(e.comment!.unit) ? '; it happened to them' : ''}`, take: dealtTake(`${s.seed}:${r.week}:${e.id}:${e.comment!.unit}`), paper: { id: e.id, week: e.week, title: e.title } });
   }
   // D-1103 point 1461: the week's tiny story rides on this call too: the merc in words (name, persona, tone), where it worked, good or bad
   const sm = r.story ? findUnit(s, r.story.unit) : undefined;
-  const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up, theme: dealtTheme(`${s.seed}:story:${r.week}`), ...(sm.gist ? { gist: sm.gist } : {}) } : undefined;
+  const story = r.story && sm ? { unit: sm.id, who: `${sm.name}${sm.persona ? `, ${sm.persona.toLowerCase()}` : ''} (${speakerTone(sm, tone(sm))})`, at: r.story.building, up: r.story.up } : undefined;
   put(s, { id: `report:${r.week}`, kind: 'report', ref: String(r.week), week: heads.length || event ? s.week + 1 : s.week, ...companyForAi(s), speakers, ...(epithet ? { epithet } : {}), ...(story ? { story } : {}), ...(event ? { event } : {}),
     fallback: { lines: notes.map(n => n.line), ...(heads.length ? { paper: heads.map(e => e.comment!.line) } : {}) } });
 }
@@ -401,7 +401,7 @@ export function listEventAsk(s: GameState): ReportReq['event'] | undefined {
   // tot he ai flavor maker instead"). D-1103 point 1564: the news is the post's line, one of the event's written news lines dealt by
   // fire.ts newsLine (the designer: "each should have 3-4 possible descriptions and engine deals randomly to the ai"); no take's picture line
   const f = e.faction ? FACTION[e.faction] : undefined;
-  return { id: e.id, week: e.week, title: e.title, line: e.line, about: `${e.line}${f ? ` The faction: the ${f.name.replace(/^The /, '')}. ${f.story}` : ''}`, cast, ...(units.length ? { names: units.map(m => m.name) } : {}), good: e.good !== false };
+  return { id: e.id, week: e.week, title: e.title, line: e.line, about: `${e.fact ? `${e.fact} One telling of it: ${e.line}` : e.line}${f ? ` The faction: the ${f.name.replace(/^The /, '')}. ${f.story}` : ''}`, cast, ...(units.length ? { names: units.map(m => m.name) } : {}), good: e.good !== false };
 }
 /** D-1103 point 1140 (the designer: "(and make note that they are thralls)"): a thrall speaker's status after its name; '' for a merc. */
 export const thrallWords = (m: Merc | undefined): string => (m?.thrall ? ', a thrall' : '');

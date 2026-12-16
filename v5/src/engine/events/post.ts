@@ -26,6 +26,8 @@ export interface PostInput {
   pic?: string;
   /** D-1103 point 1573: a list event's triggers in words. */
   why?: string;
+  /** D-1103 point 1636: a list event's facts in one or two sentences, for the AI. */
+  fact?: string;
 }
 
 const log = (s: GameState): PostedEvent[] => (s.events.log ??= []);
@@ -34,7 +36,7 @@ const log = (s: GameState): PostedEvent[] => (s.events.log ??= []);
 export function postEvent(s: GameState, x: PostInput, ev?: GameEvent[]): PostedEvent {
   const e: PostedEvent = {
     id: x.id, week: s.week, paper: x.start ? s.week : s.week + 1, poster: x.poster, class: x.class, star: x.star, title: x.title, line: x.line,
-    ...(x.good != null ? { good: x.good } : {}), ...(x.conds?.length ? { conds: x.conds } : {}), ...(x.gave ? { gave: x.gave } : {}), ...(x.gaves?.length ? { gaves: x.gaves } : {}), ...(x.why ? { why: x.why } : {}),
+    ...(x.good != null ? { good: x.good } : {}), ...(x.conds?.length ? { conds: x.conds } : {}), ...(x.gave ? { gave: x.gave } : {}), ...(x.gaves?.length ? { gaves: x.gaves } : {}), ...(x.why ? { why: x.why } : {}), ...(x.fact ? { fact: x.fact } : {}),
     ...(x.people?.length ? { people: x.people } : {}), ...(x.deals?.length ? { deals: x.deals } : {}), ...(x.faction ? { faction: x.faction } : {}), ...(x.about ? { about: x.about } : {}), ...(x.room ? { room: x.room } : {}), // D-1103 point 1297
     ...(x.start ? { start: true } : {}), ...(x.memory === false ? { memory: false } : {}), ...(x.review ? { review: x.review } : {}), ...(x.pic ? { pic: x.pic } : {}),
   };

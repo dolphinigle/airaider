@@ -28,6 +28,7 @@ import { momentPlace, momentRequest } from '../text/ai';
 import { dateShort } from '../calendar';
 import { postEvent } from './post';
 import { ESCAPE, EVENT_BY_ID, POSTS, SOLO } from './data';
+import { longBefore } from './read';
 import { RAIDER_WORDS, raidHeadline, raidersFor } from './raids';
 
 const nameOf = (s: GameState, id: string): string => findUnit(s, id)?.name ?? id; // D-1103 point 1373: a thrall's name too
@@ -67,6 +68,19 @@ function threatText(s: GameState, q: Quest): { title: string; hook: string } {
 
 // ------------------------------------------------------------ the week's start: the threat cards dealt
 
+/** The raid clock runs: the held read is rungsReached's (base/ladder.ts: the company's capacity with everyone home). */
+const raidsOn = (s: GameState): boolean => Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0) >= P.threats.raidFromHeld || FACTIONS.some(f => favour(s, f.id) < 0);
+/** D-1103 point 1637 (the designer: "raider at the gate is an EVENT so it should occupty the weekly event slot too"): the raid or the debt
+ *  collectors that take this week's one event slot, or null. A raid due in a week a must-happen event has, or the week after a long event,
+ *  waits for the next free week; the list's roll gives way to it (director.ts drawEvents asks first; the same dice, so the same answer). */
+export function weekThreat(s: GameState, rng = seedRng(hash(`${s.seed}:threats:${s.week}`))): { kind: 'raid' } | { kind: 'debt'; faction: string } | null {
+  const st = s.events;
+  if (longBefore(s) || (st.log ?? []).some(e => e.week === s.week && e.start && e.poster === 'milestone')) return null;
+  if (raidsOn(s) && s.week >= (st.raidNext ?? s.week)) return { kind: 'raid' };
+  for (const f of factionsInDebt(s)) if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(rng, P.threats.debtChance)) return { kind: 'debt', faction: f.id };
+  return null;
+}
+
 /**
  * D-1127: the week's threats, at its start after the board is made (week/index.ts dealWeek), on their own dice stream: the bandits'
  * raid clock (D-1153, D-1103 point 637: running while the Prestige held reaches P.threats.raidFromHeld, the table's held at Lv 6, or while
@@ -78,13 +92,10 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
   const T = P.threats, w = s.week, st = s.events, main = s.rng;
   s.rng = seedRng(hash(`${s.seed}:threats:${w}`));
   const due = (n: number): number => w + n - 1, specs: QuestThreat[] = [];
-  // the held read is rungsReached's (base/ladder.ts: the company's capacity with everyone home)
-  const prestige = Math.max(s.base.prestige.held, s.base.prestige.homeHeld ?? 0), raids = prestige >= T.raidFromHeld || FACTIONS.some(f => favour(s, f.id) < 0);
-  if (raids && st.raidNext == null) st.raidNext = w;
-  if (raids && st.raidNext != null && w >= st.raidNext) { specs.push({ kind: 'raid', due: due(T.raidWeeks), raiders: raidersFor(s) }); st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!); }
-  for (const f of factionsInDebt(s)) {
-    if (!s.quest.board.some(q => q.threat?.kind === 'debt' && q.threat.faction === f.id) && chance(s.rng, T.debtChance)) specs.push({ kind: 'debt', due: due(T.raidWeeks), faction: f.id });
-  }
+  if (raidsOn(s) && st.raidNext == null) st.raidNext = w;
+  const own = weekThreat(s, s.rng);
+  if (own) specs.push({ kind: own.kind, due: due(T.raidWeeks), ...(own.kind === 'raid' ? { raiders: raidersFor(s) } : { faction: own.faction }) });
+  if (own?.kind === 'raid') st.raidNext = w + int(s.rng, T.raidEvery[0]!, T.raidEvery[1]!);
   const escaped = st.active.some(a => a.id === ESCAPE), held = [...(s.roster.pens ?? []), ...s.roster.thralls];
   if (escaped && held.length) { const u = pick(s.rng, held); specs.push({ kind: 'escape', due: due(T.escapeWeeks), unit: u.id, name: u.name }); breakOut(s, u.id); } // point 1080
   for (const t of specs) {

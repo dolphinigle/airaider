@@ -67,6 +67,7 @@ export interface ListEvent {
   cast: { A?: string; B?: string } | 'all';
   when: ListCond[]; give: ListGive[];
   ai: string; texts: { t: string; l: string }[]; takes: { A: string | null; B: string | null; only: string }[]; tone: string;
+  free?: 'A' | 'B' | 'AB'; // D-1103 point 1636: the roles only a free merc can play (walks to town, carries the purse, signs on): never a thrall
   told?: { t: string; l: string }; // D-1103 point 1624: set on the copy that fires: the title and the news the player reads
 }
 export const LIST_EVENTS: readonly ListEvent[] = EVENTS_JSON as unknown as ListEvent[];
@@ -438,7 +439,8 @@ function casts(c: ListCtx, e: ListEvent, sl: Slots, first: boolean): Binding[] {
   if (!p.company.every(t => t())) return [];
   const base: Binding = { ...(sl.faction ? { faction: sl.faction } : {}), ...(sl.other ? { other: sl.other } : {}) };
   const hasA = p.roles.includes('A'), hasB = p.roles.includes('B');
-  const As = hasA ? candidates(c, e, p, 'A') : [undefined], Bs = hasB ? candidates(c, e, p, 'B') : [undefined];
+  const able = (r: 'A' | 'B'): Merc[] => candidates(c, e, p, r).filter(m => !(m.thrall && e.free?.includes(r))); // point 1636
+  const As = hasA ? able('A') : [undefined], Bs = hasB ? able('B') : [undefined];
   const out: Binding[] = [];
   for (const a of As) for (const b of Bs) {
     if (a && b && a.id === b.id) continue;
@@ -452,7 +454,8 @@ function casts(c: ListCtx, e: ListEvent, sl: Slots, first: boolean): Binding[] {
 /** The slots an event uses ({faction}, {other}) anywhere in its conditions or effects. */
 const slotsUsed = (e: ListEvent): { faction: boolean; other: boolean } => {
   const j = JSON.stringify([e.when, e.give]);
-  return { faction: j.includes('{faction}') || j.includes('"both"'), other: j.includes('{other}') || j.includes('"both"') };
+  const two = j.includes('"faction":"both"'); // point 1636: "who":"both" is the event's two units, never two factions (it hung a random faction on 169 events)
+  return { faction: j.includes('{faction}') || two, other: j.includes('{other}') || two };
 };
 const pickBy = <T>(key: string, xs: readonly T[]): T | undefined => (xs.length ? xs[hash(key) % xs.length] : undefined);
 

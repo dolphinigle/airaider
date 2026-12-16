@@ -113,6 +113,10 @@ From each concept and its takes, the derive pass writes:
 
 The designer (D-1103 point 1621): "the fixed events like this to have several possible events so differnet playthrough feels different? (just flavor)". An event that always comes (a building's opening, a season, a tier) is written several ways, each its own title, line and picture; what it does never changes. Once a game: four, picked by the seed. One that comes back: more, and none again until all were shown. E-0542 `events.txt` is the form.
 
+## What the AI is given (D-1103 point 1636)
+
+The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
+
 ## Adding one new event idea later
 
 1. **Say the moment** in one line: what the player would see, and why it is fun or fitting in this world ("ideas first", event-design "How many events").

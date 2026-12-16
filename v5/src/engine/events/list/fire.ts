@@ -25,7 +25,7 @@ import { genderOf } from '../../relations/kin';
 import { baseBiome } from '../../world/map';
 import { postEvent } from '../post';
 import { longBefore } from '../read';
-import { LIST_BY_ID, LIST_EVENTS, ListCtx, fits, type Binding, type ListCond, type ListEvent } from './when';
+import { LIST_BY_ID, LIST_EVENTS, ListCtx, fits, peopleFaction, type Binding, type ListCond, type ListEvent } from './when';
 import { ROWS_NOT_BUILT, applyGive } from './give';
 
 /** The list's events a star and side (the guaranteed ones out: they are the milestones'; so is one whose every effect row the game has no
@@ -106,15 +106,36 @@ export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
 }
 
 const NEWS = NEWS_JSON as Record<string, string[]>;
-const realm = (id: string | undefined): string => (id ? FACTION[id]?.name.replace(/^The /, 'the ') ?? 'a far realm' : 'a far realm');
+const realm = (id: string | undefined): string => (id && FACTION[id] ? `the ${FACTION[id]!.name.replace(/^The /, '')}` : 'a far realm');
 /** D-1103 point 1564 (the designer: "event descriptions should be rewritten, and each should have 3-4 possible descriptions and engine deals
  *  randomly to the ai"): the event's news, one of its three or four written lines (data/pools/event-news.json, E-0527) dealt by hash, its
  *  slots filled ({A} {B} the cast, {faction} {other} the realms); an event not written yet gives its one-line description. With the AI on
  *  this is the AI's description of the event (text/ai.ts listEventAsk); with it off, the paper's text. */
 export function newsLine(s: GameState, e: ListEvent, b: Binding): string {
-  const xs = NEWS[e.id], raw = xs?.length ? hashPick(`${s.seed}:news:${e.id}:${s.week}`, xs) : e.ai;
+  const xs = NEWS[e.id];
+  return filled(s, e, b, xs?.length ? hashPick(`${s.seed}:news:${e.id}:${s.week}`, xs) : e.ai);
+}
+/** D-1103 point 1636 (the designer: "most of the event texts are nonsensical?"): what happened, whole, for the AI: the event's one-line
+ *  description and the ticket it brings. A news line alone is one telling and may leave the cause or the result out ("The building will
+ *  stand idle"), and the AI made up the rest. */
+const BRINGS: Record<string, string> = { recruit: 'The newcomer now wants to join the company.', captive: 'The one caught in it is now held captive by the company.', relic: 'The company gained a relic from it.' };
+/** The game's own terms in plain words: the AI prints what it reads ("came down grinning, gaining Morale"). */
+export const plainWords = (x: string): string => x
+  .replace(/\b(gains?|gaining|loses?|losing)( a little| some)? Morale\b/g, (_, v: string, n?: string) => `${/ing$/.test(v) ? 'growing' : /s$/.test(v) ? 'is' : 'are'}${n ? ' a little' : ''} ${v[0] === 'g' ? 'happier' : 'unhappier'}`)
+  .replace(/\b(its |their |the )?Morale\b/g, 'the mood').replace(/\bTerror\b/g, 'fear of the company').replace(/\b[Tt]he Inventory\b/g, "the company's store")
+  .replace(/\bSkill XP (item|book)\b/g, 'lesson book').replace(/\b(?:merc |skill )?XP\b/g, 'practice');
+export function factLine(s: GameState, e: ListEvent, b: Binding): string {
+  // a recruit's line often says it already ("joins", "stays", "hired")
+  const t = e.give.map(g => (g.row === 20 && !(g.ticket === 'recruit' && /\b(join|stay|hired|recruit|sign|contract)/.test(e.ai)) ? BRINGS[String(g.ticket)] : undefined)).find(Boolean);
+  return filled(s, e, b, plainWords(t ? `${e.ai} ${t}` : e.ai));
+}
+/** A written line with its slots filled. {faction} and {other} are the event's own factions; where it has none (a line that only colours a
+ *  pair: "{A} of {faction}"), they are A's and B's own peoples' realms. */
+function filled(s: GameState, e: ListEvent, b: Binding, raw: string): string {
+  const c = new ListCtx(s), home = (id?: string): string | undefined => { const m = unitOf(s, id); return m && peopleFaction(c, m); };
+  const f = b.faction ?? home(b.A), own = b.other ?? home(b.B), o = own && own !== f ? own : hashPick(`${s.seed}:other:${e.id}:${s.week}`, Object.keys(FACTION).filter(x => x !== f));
   const x = raw.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone')
-    .replace(/\{faction\}/g, realm(b.faction)).replace(/\{other\}/g, realm(b.other));
+    .replace(/\{faction\}/g, realm(f)).replace(/\{other\}/g, realm(o)).replace(/\b(the|an?) the (?=\p{Lu})/giu, '$1 ');
   return x.replace(/(^|[.!?]\s+)(\p{Ll})/gu, (_, p: string, c: string) => p + c.toUpperCase()); // a realm opening a sentence
 }
 
@@ -125,11 +146,12 @@ const WHY = WHY_JSON as Record<string, string[]>;
  *  "the fort's biome: marsh or plains" names the fort's own.
  *  Joined with " · "; '' for an event with none. */
 export function whyLine(s: GameState, e: Pick<ListEvent, 'id'>, b: Binding): string {
+  const tag = (id?: string): string => realm(id).replace(/^the /, ''); // a label, not a sentence
   const who = (r: 'A' | 'B'): string => unitOf(s, b[r])?.name ?? 'someone', bio = baseBiome(s);
   return (WHY[e.id] ?? []).map(x => x
     .replace(/^the fort's biome: (.+)$/, (all, xs: string) => (xs.split(/,? or |, /).includes(bio) ? `the fort's biome: ${bio}` : all)) // the one it is
     .replace(/^\{([AB])\}( ?)(.*)$/u, (_, r: 'A' | 'B', sp: string, rest: string) => `${who(r)}${!sp || /^(works|has|holds|levelled)\b/.test(rest) ? '' : rest.startsWith('a year in') ? ' has been' : ' is'}${sp}${rest}`)
-    .replace(/\{A\}/g, who('A')).replace(/\{B\}/g, who('B')).replace(/\{faction\}/g, realm(b.faction)).replace(/\{other\}/g, realm(b.other)))
+    .replace(/\{A\}/g, who('A')).replace(/\{B\}/g, who('B')).replace(/\{faction\}/g, tag(b.faction)).replace(/\{other\}/g, tag(b.other)))
     .join(' · ');
 }
 
@@ -148,7 +170,7 @@ export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]
   st.listDue = { id: e.id, week: s.week, b };
   (st.listPast ??= []).push({ id: e.id, week: s.week });
   st.listPast = st.listPast.filter(p => s.week - p.week < P.events.listRepeat.high);
-  return postEvent(s, { id: e.id, poster: 'director', class: 'headline', star: e.star, title: t.t, line: t.l, good: e.good, start: true, pic: `${e.id}-t${k + 1}`,
+  return postEvent(s, { id: e.id, poster: 'director', class: 'headline', star: e.star, title: t.t, line: t.l, fact: factLine(s, e, b), good: e.good, start: true, pic: `${e.id}-t${k + 1}`,
     ...(conds.length ? { conds } : {}), ...(lines.length ? { gave: lines.join(' '), gaves: lines } : {}), ...(people.length ? { people } : {}), ...(b.faction ? { faction: b.faction } : {}), ...(why ? { why } : {}) }, ev);
 }
 

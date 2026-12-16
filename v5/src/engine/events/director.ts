@@ -41,6 +41,7 @@ import { keyTelling, winterTelling } from './fixed';
 import { postEvent, pruneLog } from './post';
 import { listWeek } from './list/fire';
 import { nextMust, postTier, queueMust } from './tiers';
+import { weekThreat } from './threats';
 
 const staffed = (s: GameState, building: string): boolean => (s.base.output[building] ?? 0) > 0;
 const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
@@ -283,7 +284,7 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
   if (E.list) {
     st.ahead = [];
     for (const d of keys) { happen(s, d, 'milestone', ev); done.push(d.id); }
-    listWeek(s, ev, !!must);
+    listWeek(s, ev, !!must || !!weekThreat(s)); // point 1637: a raid or the debt collectors are the week's event
     calendarWeek(s, ev);
     return;
   }
