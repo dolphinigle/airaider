@@ -24,7 +24,6 @@ nav .in{display:flex;flex-wrap:wrap;gap:8px;padding-block:10px;align-items:cente
 button,select{font:500 16px/1.2 "Alegreya Sans",system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
 button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
 :focus-visible{outline:3px solid #f4b860;outline-offset:2px}
-.gap{margin-left:auto;color:var(--soft)}
 main{padding-block:clamp(24px,3vw,44px) 64px}
 h2{font-size:32px;margin-bottom:10px}
 .note{max-width:70ch;margin:0 0 20px}
@@ -43,14 +42,13 @@ h2{font-size:32px;margin-bottom:10px}
 .evs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:12px 28px;margin-top:10px}
 .evs h4{font:700 20px/1.2 Grenze,serif;margin:0 0 3px}.evs p{margin:0;max-width:60ch}
 [hidden]{display:none!important}
-@media(max-width:700px){.t{grid-template-columns:minmax(0,1fr)}.gap{margin-left:0;width:100%}}
+@media(max-width:700px){.t{grid-template-columns:minmax(0,1fr)}}
 </style></head><body>
 <header><div class="in"><h1>The Prestige ladder: one tier for each quest level</h1>
 <p>Twenty-one tiers are open. Tier 8 means level 8 quests, whatever level your squad is. Tiers 22 to 30 wait for the late game.</p>
 <div id="stairs" aria-label="Tiers 1 to 30, jump to one"></div></div></header>
 <nav><div class="in"><button id="b-ladder">Ladder and rewards</button><button id="b-events">Tier-up events</button>
-<select id="region" aria-label="Map region"></select>
-<span class="gap">Names</span><button id="n-a">A: a name each</button><button id="n-b">B: four ranks</button></div></nav>
+<select id="region" aria-label="Map region"></select></div></nav>
 <main class="in">
 <section id="ladder-view"><h2>What sets a tier</h2>
 <p class="note">Every tier is one row of the Core Balancing Table. Change the table and the ladder follows.</p>
@@ -68,10 +66,9 @@ h2{font-size:32px;margin-bottom:10px}
 const D=/*DATA*/null,$=i=>document.getElementById(i);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const REG={'north-west':'North-west: Wolfkin forest','north':'North: Northern snow lands','north-east':'North-east: Elven woods','west':'West: the Western Kingdom','centre':'Centre: the dragonkin mountain','east':'East: the Eastern Empire','south-west':'South-west: the orc plains','south':'South: the Southern Isles','south-east':'South-east: the catfolk desert'};
-const R=['Sellswords','Veterans','Champions','Warlords'];
-let set='a',view='ladder',reg='west';
-try{const k=JSON.parse(localStorage.getItem('ladder')||'{}');set=k.set==='b'?'b':'a';if(REG[k.reg])reg=k.reg}catch(e){}
-const name=t=>set==='a'?t.name:t.n>20?t.name:R[Math.floor((t.n-1)/5)]+' Tier '+((t.n-1)%5+1);
+let view='ladder',reg='west';
+try{const k=JSON.parse(localStorage.getItem('ladder')||'{}');if(REG[k.reg])reg=k.reg}catch(e){}
+const name=t=>t.name;
 const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
 const mp=x=>x.mp?` <span class="mp">+${x.mp} manpower</span>`:'';
 $('region').innerHTML=Object.keys(REG).map(r=>`<option value="${r}">${REG[r]}</option>`).join('');
@@ -83,12 +80,11 @@ function draw(){
  $('evh').textContent=REG[reg];
  $('evs').innerHTML=D.tiers.filter(t=>t.n>1&&t.n<21).map(t=>`<article class="t" id="ev-${t.n}"><div><span class="num">Tier ${t.n}</span><h3>${esc(name(t))}</h3></div><div>${gift(t)}<div class="evs">${D.ev.filter(e=>e[0]===reg&&e[1]===t.n).map(e=>`<div><h4>${esc(e[2])}</h4><p>${esc(e[3].replace(/\{tier\}/g,name(t)))}</p></div>`).join('')}</div></div></article>`).join('');
  $('ladder-view').hidden=view!=='ladder';$('events-view').hidden=view!=='events';$('region').hidden=view!=='events';$('region').value=reg;
- for(const[i,on]of[['b-ladder',view==='ladder'],['b-events',view==='events'],['n-a',set==='a'],['n-b',set==='b']])$(i).setAttribute('aria-pressed',on);
- try{localStorage.setItem('ladder',JSON.stringify({set,reg}))}catch(e){}
+ for(const[i,on]of[['b-ladder',view==='ladder'],['b-events',view==='events']])$(i).setAttribute('aria-pressed',on);
+ try{localStorage.setItem('ladder',JSON.stringify({reg}))}catch(e){}
 }
 function route(){const h=location.hash.slice(1),m=/^tier-(\d+)$/.exec(h);view=h==='events'?'events':'ladder';draw();if(m){const e=$('tier-'+Math.min(22,+m[1]));if(e)e.scrollIntoView()}}
 $('b-ladder').onclick=()=>{location.hash='ladder';view='ladder';draw()};$('b-events').onclick=()=>{location.hash='events';view='events';draw()};
-$('n-a').onclick=()=>{set='a';draw()};$('n-b').onclick=()=>{set='b';draw()};
 $('region').onchange=e=>{reg=e.target.value;draw()};
 addEventListener('hashchange',route);route();
 }</script></body></html>

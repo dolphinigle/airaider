@@ -342,8 +342,8 @@ describe('D-0629, D-0630: more to talk about at the end of the week', () => {
     expect(lines.slice(at + 1, at + 3).some(l => l.startsWith(`    ${m.name}: `))).toBe(true);
   });
   it('the standing: names lowest to highest by rungs paid, how high in words; a new standing is a big occasion several speak of (D-0782; D-1103 point 1184: a step inside one is not), a section\'s room at most (D-1180)', () => {
-    expect(standingAt(0)).toMatchObject({ name: 'Strays', index: 0, height: 'one of the lowest' });
-    expect(standingAt(NEW).name).toBe('Sellswords'); // D-1103 point 1603: tier 4
+    expect(standingAt(0)).toMatchObject({ name: 'Unknown', index: 0, height: 'one of the lowest' });
+    expect(standingAt(NEW).name).toBe('Mentioned'); // D-1103 point 1603: tier 4
     expect(standingAt(100)).toMatchObject({ name: 'Legends Tier 1', height: 'among the highest' });
     const s = plainWeek();
     while (s.roster.mercs.length < 7) s.roster.mercs.push({ ...clone(s.roster.mercs[0]!), id: `mx${s.roster.mercs.length}` });

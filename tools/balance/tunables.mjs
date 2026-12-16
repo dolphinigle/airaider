@@ -252,7 +252,7 @@ MAX_LEVEL: 21,                                             // the T4 peak row is
   // week 3-4"): the weeks the first recruit's own rung is paid in; its span (the main rungs around the Prestige held midway) takes one more sub rung
   RECRUIT_WEEKS: [3, 4],
   // D-1103 point 1603: the Prestige tiers' names, one a level (the scenario's)
-  STANDING_NAMES: ['Strays', 'Vagabonds', 'Hirelings', 'Sellswords', 'Sworn Blades', 'Free Company', 'Proven Company', 'Veteran Company', 'Iron Company', 'Silver Company', 'Golden Company', 'Wardens', 'Vanguard', 'Champions', 'Conquerors', 'Warlords', 'Kingmakers', 'Titans', 'Paragons', 'Immortals', 'Legends Tier 1'],
+  STANDING_NAMES: ['Unknown', 'Obscure', 'Noticed', 'Mentioned', 'Familiar', 'Recognized', 'Well-Known', 'Reputable', 'Respected', 'Popular', 'Admired', 'Prominent', 'Renowned', 'Famous', 'Celebrated', 'Acclaimed', 'Illustrious', 'World-Famous', 'Fabled', 'Legendary', 'Legends Tier 1'],
   // D-1099 point 15, the designer: "we want most of the good recruits to be from lootboxes / quests. so lets aim for 300% at 21": the Inn's
   // and the Captive Market's ticket IR at the Lv 21 row (staff of the row's base WP, the no-toggle buildings' Effectiveness); k derived
   INN_IR_TOP: 4.5, // D-1103 point 1131 (the designer: "so it is still increased but by 50% instead of 100%"): the first value 3 x 1.5; point 1114 had doubled it to 6

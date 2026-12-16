@@ -10,7 +10,7 @@
 //
 // A tier's event is one of its region's (the compass ninth the fort stands in, each one people's homeland) written for that tier
 // (data/tier-events.json, dealt by hash); a tier with none written yet says plainly what happened. The tiers' names are the scenario's
-// (P.prestige.standings), so a text names the tier by {tier}.
+// (P.prestige.standings), so a text may name the tier by {tier} (point 1608: the names say how famous the company is: an adjective).
 
 import { P } from '../params';
 import type { GameEvent, GameState } from '../types';
@@ -49,8 +49,8 @@ export function postTier(s: GameState, id: string, ev: GameEvent[]): void {
   const n = tierOfEvent(id)!, row = P.prestige.standings[n - 1]!, e = tierEvent(s, n), fill = (x: string): string => x.replace(/\{tier\}/g, row[1]);
   s.events.mustDue = { id, week: s.week };
   postEvent(s, { id, poster: 'milestone', class: 'headline', star: 3, title: fill(e?.t ?? 'Prestige tier {n}: {tier}'.replace('{n}', String(n))), good: true, start: true,
-    line: fill(e?.l ?? 'Word of the company has spread, and a gift has come to the gate. People have a new name for us now: {tier}.'),
-    why: `Prestige tier ${n} reached (◆${rungAt(row[0] - 1)})`, ...(e ? { pic: `${e.id}-t1` } : {}) }, ev);
+    line: fill(e?.l ?? 'Word of the company has spread, and a gift has come to the gate. The company is now {tier}.'),
+    why: `Prestige tier ${n} reached: ${row[1]} (◆${rungAt(row[0] - 1)})`, ...(e ? { pic: `${e.id}-t1` } : {}) }, ev);
 }
 
 /** The week's must-happen event's gift, on the real state once the week has opened (week/index.ts startNextWeek). */
