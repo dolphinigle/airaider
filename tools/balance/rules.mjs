@@ -81,6 +81,12 @@ export function checkRules(D, C, ops) {
   // R19 (D-1103 point 591, the designer: "it is okay forlower tier goods to fill higher tier ones"; the DEFAULT toggles ruled, point 596):
   // a toggle draws a good of its own tier or lower
   for (const t of D.eff.toggles) if (t.goodTier != null && t.goodTier > t.tier) bad('R19', `${t.building}'s ${t.name} (T${t.tier}) draws ${t.good}, a tier-${t.goodTier} good`, 'the toggle\'s good');
+  // R127 (D-1103 point 1616, the designer: "no two "same department" buildign can share togles"): a toggle good once a department, twice in all
+  { const PRES = ['Library', 'Colosseum', 'Salon', 'Tournament Grounds', 'Museum', 'Garden', 'Zoo', 'Guild Hall', 'Armory', 'Port'], PROD = new Set(Object.values(D.goods).flatMap(g => g.sources.map(x => x.building))), by = {};
+    for (const t of D.eff.toggles) if (t.good) (by[t.good] ??= []).push(t);
+    for (const [g, ts] of Object.entries(by)) {
+      for (const [d, has] of [['production', b => PROD.has(b)], ['Prestige', b => PRES.includes(b)]]) { const x = ts.filter(t => has(t.building)); if (x.length > 1) bad('R127', `${g} is the toggle good of ${x.length} ${d} buildings (${x.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); }
+      if (ts.length > 2) bad('R127', `${g} is in ${ts.length} toggles (${ts.map(t => `${t.building} T${t.tier}`).join(', ')})`, 'the toggles\' goods'); } }
   // R20: gold levels
   if (smooth(T.GOLD_LEVELS, 16) !== 0 || T.GOLD_LEVEL_PCT !== 0.1 || T.GOLD_LEVEL_GROWTH !== 1.5 || !near(T.GOLD_LEVELS[21], 5.5 * T.GOLD_LEVEL_PCT) || W('base.goldBranch.fromTier') !== 4) bad('R20', 'gold levels: T4 only, +10% each, x1.5, 55% by Lv 21 (the designer\'s 30 + the freed 25, D-1103 point 1348)', 'GOLD_LEVELS');
   // D-1103 point 1189: a Prestige building's gold levels (less its unique bonus's half) are T4 only too, and never under 0

@@ -230,6 +230,7 @@ td .chips + .chips { margin-top: 4px; }
       <div class="kd-rule"><span class="n">Rule 2 · the goods change</span><p><b>A scenario deals which goods fill the slots.</b> Each tier of each need gets a <b>pool</b> of about 5-7 goods. A scenario deals about 3 of them, and its chains follow. Neighbouring scenarios share 1-2 goods per tier.</p></div>
       <div class="kd-rule"><span class="n">Rule 3 · some goods are scenario-only</span><p><b>Goods can exist only where a scenario uses them:</b> grubs and mushroom wine for cave dwellers, seaweed and oysters for sea raiders, blood for vampires. Outside those scenarios they are never made.</p></div>
       <div class="kd-rule"><span class="n">Rule 4 · the default first</span><p><b>Only the default scenario, a mercenary company, is decided now.</b> The pools for the other scenarios are collected as candidates. Each scenario gets its own balance pass later (FT-017).</p></div>
+      <div class="kd-rule"><span class="n">Rule 5 · toggles do not repeat inside a department</span><p><b>No two production buildings share a toggle good, and no two Prestige buildings do,</b> at any tier. A Prestige and a production building may share one. No good is in more than two toggles. The needs are distinct already: no good serves two needs (D-1103 point 1616).</p></div>
     </div>
     <p class="gnote">The games behind this: Anno 1800 fills the same slots with each region's goods (Fish, Plantains, Goat Milk), and Timberborn does the same for each faction. In Against the Storm each species likes 2-4 of the 7 cooked foods, and every food is liked by 3-4 species. Our toggles already add up within a tier, and our recipes already accept alternatives (dye, beer, gruel). So re-dealing the goods per scenario needs no new rule. The survey: <code>docs/reference/production-games-goods.md</code> (17 games, with sources).</p>
   </section>
@@ -633,6 +634,14 @@ document.getElementById("lux-rows").innerHTML = [2, 3, 4].map(t => `<tr><td clas
   for (const [n, tiers] of Object.entries(DEFAULT.needs)) for (const [t, items] of Object.entries(tiers)) items.forEach(([g]) => { if (T[g] > +t) tierBreak.push(`${n} T${t}: ${g} is T${T[g]}`); });
   DEFAULT.toggles.forEach(([b, t, , g]) => { if (T[g] > t) tierBreak.push(`${b} T${t}: ${g} is T${T[g]}`); });
   checks.push({ok: !tierBreak.length, text: tierBreak.length ? "A slot draws a good of a later tier: " + tierBreak.join("; ") : "Tier rule holds: every need slot and toggle draws a good of its own tier or lower."});
+  // Rule 5 (D-1103 point 1616): no two buildings of one department share a toggle good; no good in more than two toggles
+  const DEPT = {Prestige: "Prestige", Gatherers: "production", Workshops: "production"}, byGood = {}, same = [];
+  TOG_GROUPS.forEach(([grp, ns]) => DEFAULT.toggles.forEach(([b, t, , g]) => { if (ns.includes(b)) (byGood[g] = byGood[g] || []).push([DEPT[grp], `${b} T${t}`]); }));
+  for (const [g, xs] of Object.entries(byGood)) {
+    for (const d of ["Prestige", "production"]) { const ys = xs.filter(x => x[0] === d); if (ys.length > 1) same.push(`${g}: ${ys.map(x => x[1]).join(" and ")}`); }
+    if (xs.length > 2) same.push(`${g} is in ${xs.length} toggles`);
+  }
+  checks.push({ok: !same.length, text: same.length ? "Toggles repeat inside a department: " + same.join("; ") : "Toggle goods are distinct: no two production buildings and no two Prestige buildings share one, and no good is in more than two."});
   const owner = {}, overlap = [];
   merc.forEach(n => Object.values(DEFAULT.needs[n]).flat().forEach(([g]) => { if (owner[g] && owner[g] !== n) overlap.push(`${g} (${owner[g]}, ${n})`); owner[g] = n; }));
   checks.push({ok: !overlap.length, text: overlap.length ? "A good serves two merc needs: " + overlap.join("; ") : "No overlaps: each good serves one merc need (Quarters' own picks and the thralls reuse goods)."});

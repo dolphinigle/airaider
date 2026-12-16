@@ -6,7 +6,7 @@ The designer, verbatim (2026-11-22, D-1100 point 9): "have one key balance docum
 **Contents**
 1. Start here: how a pass runs, how a ruling enters, the tools
 2. Core principles
-3. The rules (R1 to R126), then "Notes, not checked" and "Who sets each tunable"
+3. The rules (R1 to R127), then "Notes, not checked" and "Who sets each tunable"
 4. The Core Balancing Table, and `--check`'s indicators
 5. Derived blocks
 6. Open questions for the designer
@@ -886,6 +886,12 @@ The fight's budget is designed from the fundamentals up (D-1103 points 46-61; th
 - **Reads:** the free steps (`P.factions.free`), `P.factions.favourWp`, `P.factions.freeBonus` (the designer's 1.2), `P.roster.mercWp[1]`, the Inn's one-roll table (`P.roster.ticketOne`).
 - **Check:** `R126` (no free step carries a written `rolls` or `star`; `freeBonus` is 1.2). The engine computes n itself (`factions/index.ts` freeRolls), so a change to the ladder, favour's worth or the Inn's table moves the units with it; a balance pass that wants better or worse units moves `freeBonus` with the designer, never a per-step number.
 - **Status:** holds (D-1103 point 1577).
+
+**R127. No two buildings of the same department share a toggle good.** The production buildings are one department, the Prestige buildings another; a Prestige and a production building may share a good. No good is in more than two toggles. The needs are distinct the same way (no good serves two needs). A new or changed toggle keeps to this.
+- Designer: "the rule is no more than two" and "i think the rule is this: (1) no two "same department" buildign can share togles. shared toggles between PRESTIGE and PRODUCTION building is fine, but not two productions or two prestige. the needs is already distinct right" (D-1103 point 1616).
+- **Reads:** the toggles block (DEFAULT's toggles, the Production Chains page).
+- **Check:** `R127` (a toggle good at two production or two Prestige buildings, or in three toggles); the Production Chains page's own Checks list says it too.
+- **Status:** flagged until the new goods are in (point 1615): 15 pairs, each with its agreed fix.
 
 **R107. Quest favour is free, outside the budget, and pays the free lane's extra 0.1:** a faction quest's win gives 10% of its budget in favour (30% with a weird mod, half of them: 20% on average), a request 10% of its surplus S; one faction's share of the faction deals at the cap (1 a week over 9 factions, quests 2 : requests 1) pays at least the free lane's 0.1 worker at Lv 11 / 16 / 21.
 - Designer: "in general, i suggest for faction quests, it rewards the usual budget, but it has a free, out-of-calc bonus of like 20% as FAVOUR." (D-1103 point 365); "for requests, the favor bonus should be reduced to 10% since it does not add difficulties. for quest, it should be 10%, but ones with weird mods gets increased to 30% (so average stays at 20%)." (point 402); "so on average, should have ONE non relation event quest/contract per day is good." (point 407).
