@@ -35,7 +35,7 @@ describe('D-0367: the Prestige ladder', () => {
     const R = P.prestige.ladder.recruitRung; // D-1103 points 1362-1365: the 4★ recruit has its own rung (weeks 3-4), with the first +1
     expect(ks[R]).toMatchObject({ at: P.prestige.ladder.rungs[R]![0], kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); expect(P.prestige.ladder.firstStar).toBe(5); // the rungs are a table (P.prestige.ladder.rungs)
     expect(ks[0]!.at).toBeGreaterThan(P.prestige.buildingPerW); // E-0260: above a lone Library's starting Scribe (one point of work)
-    expect(ks.slice(0, 11).map(r => r.kind)).toEqual(['item', 'box', 'recruit', 'item', 'relicUnknown', 'box', 'item', 'recruit', 'item', 'item', 'box']); // D-1103 points 1358-1365: the prizes on the main rungs (+1 manpower) and the recruit's, the consumables between // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
+    expect(ks.slice(0, 11).map(r => r.kind)).toEqual(['item', 'box', 'recruit', 'item', 'relicUnknown', 'box', 'item', 'recruit', 'box', 'item', 'item']); // D-1103 point 1604: tier 5 starts on rung 8, so rung 10's prize box is its // D-1103 points 1358-1365: the prizes on the main rungs (+1 manpower) and the recruit's, the consumables between // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168; point 1149: the Skill XP rungs are lootboxes; D-1028: the first captive prize is a recruit; D-1139: the reward table re-placed on the re-applied ladder (R87); D-1237: rung 6's gold is a reroll orb
     expect(ks.map(r => r.at)).toEqual(P.prestige.ladder.rungs.slice(0, 30).map(r => r[0]));
   });
 
@@ -49,7 +49,7 @@ describe('D-0367: the Prestige ladder', () => {
   });
 
   it('crossing a rung pays it once: a ticket from "prestige", or a consumable (D-0976); a fall in held takes nothing back and re-crossing pays nothing', () => {
-    const s = newGame({ seed: 1 });
+    const s = newGame({ seed: 1 }); s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     // D-1103 points 1358-1365: rung 0 a consumable, rung 1 a lootbox, rung 2 the 4★ recruit's own rung
     const box = (xs: string[]): string[] => xs.filter(l => !/, opened\.$/.test(l)); // E-0382: the 1★ box rung (D-1099 point 4) at the first Prestige pays on its own line
     const want = rungFor(s, 0).item!;

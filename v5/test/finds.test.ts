@@ -5,7 +5,7 @@
 import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds, openHard } from './unlock-helpers';
 import { P, choices, newGame, nextRung, step, topBar, unitStar } from '../src/engine';
-import { claimRungs, limitAfter, makeBuilding, rung, rungAt, rungFor, rungManpower } from '../src/engine/base';
+import { claimRungs, limitAfter, makeBuilding, rung, rungAt, rungFor, rungManpower, srcRung } from '../src/engine/base';
 import { makeBoard } from '../src/engine/quest';
 import { bankRun } from '../src/engine/quest/run';
 import { findHeadline, findView, newTicket, rareDrops, rareReveal, rareTicket, ticketKinds } from '../src/engine/roster';
@@ -89,11 +89,11 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     const L = P.prestige.ladder;
     const R = L.recruitRung; // D-1103 points 1362-1365: the 4★ recruit's own rung
     expect(rung(R)).toMatchObject({ kind: 'recruit', star: P.prestige.ladder.firstStar, prize: true }); // 4★ since D-1103 point 327;
-    expect([0, 1, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'item', 'relicUnknown', 'box', 'item', 'recruit', 'item']); // D-1103 points 1358-1365: the prizes on the main rungs (4, 7), the consumables between // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168: every relic prize a relic Unknown; point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
+    expect([0, 1, 3, 4, 5, 6, 7, 8].map(k => rung(k).kind)).toEqual(['item', 'box', 'item', 'relicUnknown', 'box', 'item', 'recruit', 'box']); // point 1604: rung 8 starts tier 5, so it pays rung 10's prize // D-1103 points 1358-1365: the prizes on the main rungs (4, 7), the consumables between // D-1103 point 1278: the table re-placed on the 155-rung ladder (rungs 1-3 potions, 5-6 lootboxes, 7 a reroll orb); // D-1103 point 1168: every relic prize a relic Unknown; point 1149: the Skill XP rungs are lootboxes; D-1139: the reward table re-placed (R87); D-1237: rung 6's gold is a reroll orb
     const all = Array.from({ length: 80 }, (_, k) => rung(k)).filter(r => r.prize && r.index !== R);
     // D-1099 point 25: past the first two unit tickets (D-1028) a recruit prize is a lootbox (P.prestige.ladder.prizeBoxes: a week of progress where it lands)
     expect(all.slice(0, 9).map(r => r.kind)).toEqual(['relicUnknown', 'recruit', 'box', 'relicUnknown', 'captive', 'box', 'relicUnknown', 'captive', 'box']); // D-1103 point 1168
-    for (const r of all.filter(x => x.kind === 'box')) expect(P.prestige.ladder.prizeBoxes.find(x => x[0] === r.index)).toEqual([r.index, r.star, r.worth]);
+    for (const r of all.filter(x => x.kind === 'box')) expect(P.prestige.ladder.prizeBoxes.find(x => x[0] === srcRung(r.index))).toEqual([srcRung(r.index), r.star, r.worth]);
     const prizes = all.filter(r => r.kind !== 'box');
     expect(prizes.filter(r => r.kind === 'relic')).toHaveLength(0); // D-1103 point 1168: no finished relic prize (D-1027's first one goes)
     expect(prizes.slice(0, 2).every(r => r.star === L.prizeStar)).toBe(true); // the first round: relic, captive-as-recruit (its recruit a box)
@@ -118,7 +118,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
 
   it('a relic prize is a relic Unknown (D-1103 point 1168), with its find moment; a ticket prize comes from "prestige" at the prize star', () => {
     const s = newGame({ seed: 3 }), ev: GameEvent[] = [];
-    s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4);
+    s.base.prestige.rungs = 4; s.base.prestige.held = rungAt(4); s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     const relics = s.roster.relics.length;
     const lines = claimRungs(s, ev);
     expect(lines[0]).toMatch(/^Prestige \d+ reached: a 3★ relic Unknown/);
@@ -128,7 +128,7 @@ describe('D-0426 item 4: the Prestige carrot ladder', () => {
     expect(finds(ev)[0]).toMatchObject({ at: 'prize', kind: 'relic' });
     const t = newGame({ seed: 3 }), ev2: GameEvent[] = [];
     const R = P.prestige.ladder.recruitRung; // D-1103 points 1362-1365: the first recruit's own rung
-    t.base.prestige.rungs = R; t.base.prestige.held = rungAt(R); t.base.prestige.boxes = P.prestige.ladder.boxes.length;
+    t.base.prestige.rungs = R; t.base.prestige.held = rungAt(R); t.base.prestige.boxes = P.prestige.ladder.boxes.length; t.events.tiersDone = 99;
     claimRungs(t, ev2);
     // the prize's ticket by its find moment's ref: the small rung after it opens a lootbox whose own drops may hold a ticket too (D-1102
     // point 7's shorter quests moved the dice, and seed 3's box now drops a 1★ recruit after the prize)

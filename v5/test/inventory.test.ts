@@ -2,6 +2,7 @@
 // consumable (the targets it lists, what a use does, the dice from the use's own stream), the rarity tiers, the ladder draw and its
 // cap, the key event, decay's 1/E, and the combinator.
 import { describe, expect, it } from 'vitest';
+import { openMust } from '../src/engine/events/tiers';
 import { choices, itemValue, newGame, P, step } from '../src/engine';
 import { DECAY_NODE, claimRungs, decayFactor, makeBuilding, rung, rungAt, rungFor } from '../src/engine/base';
 import {
@@ -70,6 +71,7 @@ describe('the ladder pays consumables (D-1103 point 333)', () => {
   });
   it('a paid rung puts its consumable in the Inventory (kept before the Warehouse stands)', () => {
     const s = newGame({ seed: 2 });
+    s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     s.base.prestige.rungs = 0; s.base.prestige.held = rungAt(0); s.base.prestige.boxes = P.prestige.ladder.boxes.length; // D-1103 point 1365: rung 0 a potion
     const ev: GameEvent[] = [];
     const want = rungFor(s, 0).item!;
@@ -100,11 +102,11 @@ describe('the Warehouse (D-0968)', () => {
   it('the key event gives one Uncommon consumable the week after, once', () => {
     const s = warehouse(5), ev: GameEvent[] = [];
     s.week = 10;
-    drawEvents(s, ev);
+    drawEvents(s, ev); openMust(s, ev); // D-1103 point 1604: given as the week opens
     expect(s.events.active.some(e => e.id === 'key.warehouse')).toBe(true);
     expect(rarityWord(giftItem(s))).toBe('Uncommon');
     expect(s.inv!.stacks.reduce((a, x) => a + x.n, 0)).toBe(1);
-    drawEvents(s, ev);
+    drawEvents(s, ev); openMust(s, ev);
     expect(s.inv!.stacks.reduce((a, x) => a + x.n, 0)).toBe(1);
   });
 });

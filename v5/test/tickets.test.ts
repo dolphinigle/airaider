@@ -245,7 +245,7 @@ describe('D-0464 item 6, D-0466: the starters and the Prestige prize', () => {
   it('a recruit prize promises the rung\'s star as a Guaranteed skill lean, so its computed star is at least the rung\'s', () => {
     const s = newGame({ seed: 22 });
     const R = P.prestige.ladder.recruitRung; // D-1103 points 1362-1365: the first recruit's own rung
-    s.base.prestige.held = rungAt(R);
+    s.base.prestige.held = rungAt(R); s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     claimRungs(s, []);
     const t = s.roster.tickets.find(x => x.kind === 'recruit' && x.from === 'prestige')!, r = rungFor(s, R); // D-1179: seed 22's next rung pays a relic Unknown at the same Prestige, so the recruit is not the last ticket
     expect(t.from).toBe('prestige');

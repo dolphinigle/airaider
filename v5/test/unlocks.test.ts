@@ -56,7 +56,7 @@ describe('D-1022 point 5: the first relic prize opens no slot', () => {
     expect(rung(k).text).not.toContain('slot');
     expect(renderScreen({ ...s, screen: { name: 'merc', id: s.roster.mercs[0]!.id, from: 'roster' } }, [])).not.toContain('Equipped relic');
     s.base.prestige.rungs = k;
-    s.base.prestige.held = rungAt(k);
+    s.base.prestige.held = rungAt(k); s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     const ev: GameEvent[] = [];
     claimRungs(s, ev);
     expect(s.roster.tickets.some(t => t.kind === 'relic' && t.from === 'prestige')).toBe(true); // D-1103 point 1168: a relic Unknown

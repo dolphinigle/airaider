@@ -84,7 +84,8 @@ const swaps = (): Map<number, number> => {
   return m;
 };
 let swapOf: Map<number, number> | null = null, swapFrom: unknown = null;
-const srcRung = (k: number): number => { if (!swapOf || swapFrom !== P.prestige.standings) { swapOf = swaps(); swapFrom = P.prestige.standings; } return swapOf.get(k) ?? k; };
+/** Whose reward rung k pays: its own, or the one it swapped with. */
+export const srcRung = (k: number): number => { if (!swapOf || swapFrom !== P.prestige.standings) { swapOf = swaps(); swapFrom = P.prestige.standings; } return swapOf.get(k) ?? k; };
 
 /** The tiers whose events count as done on a save from before them (point 1604), at `paid` rungs: every tier it has, but the last one when its
  *  big prize (now its event's) was still ahead. */

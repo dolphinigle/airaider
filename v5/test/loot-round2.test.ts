@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { P, newGame, leanMult, SUPER_LEAN_NODE, STRONG_LEAN_NODE } from '../src/engine';
 import { activeNodes, buildTier, makeBuilding, treeOf } from '../src/engine/base';
 import { loot, openBox, tierOdds } from '../src/engine/loot';
-import { claimRungs, rung, rungAt } from '../src/engine/base';
+import { claimRungs, rung, srcRung, rungAt } from '../src/engine/base';
 import { lineGold, makeBoard } from '../src/engine/quest';
 
 describe('D-1099 round 2', () => {
@@ -47,8 +47,8 @@ describe('D-1099 round 2', () => {
   });
   it('point 25: a recruit prize past the first two unit tickets is a lootbox, opened when its rung is crossed', () => {
     const k = Array.from({ length: 40 }, (_, i) => rung(i)).find(r => r.kind === 'box' && r.prize)!.index; // a prize box (D-1103 point 1149: small rungs pay boxes too)
-    expect(k).toBe(P.prestige.ladder.prizeBoxes[0]![0]);
-    const s = newGame({ seed: 22 }), ev: any[] = [];
+    expect(srcRung(k)).toBe(P.prestige.ladder.prizeBoxes[0]![0]); // D-1103 point 1604
+    const s = newGame({ seed: 22 }), ev: any[] = []; s.events.tiersDone = 99; // paid at once
     s.base.prestige.held = rungAt(k);
     claimRungs(s, ev);
     expect(ev.some(e => e.t === 'box')).toBe(true);

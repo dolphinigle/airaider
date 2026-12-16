@@ -62,7 +62,7 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
     const k = Array.from({ length: 24 }, (_, i) => i).find(i => rung(i).kind === 'captive')!; // D-1028: the first captive prize is a recruit, so the second
     expect(rungFor(s, k)).toMatchObject({ kind: 'recruit', star: rung(k).star }); // D-0426 item 4: a prize keeps its star
     const t = clone(s);
-    t.base.prestige.rungs = k; t.base.prestige.held = rung(k).at;
+    t.base.prestige.rungs = k; t.base.prestige.held = rung(k).at; t.events.tiersDone = 99; // point 1604: paid at once
     claimRungs(t, []);
     // D-1178: a ladder box's contents may hold a relic Unknown (relic tickets deal from week 1), so the prize is the last non-relic one
     expect(t.roster.tickets.filter(x => x.kind !== 'relic').at(-1)).toMatchObject({ kind: 'recruit', from: 'prestige' });

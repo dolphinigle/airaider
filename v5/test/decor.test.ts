@@ -3,14 +3,14 @@
 // floor's walkway (the ground's runs on over the dirt walk), moves it, or puts it back.
 import { describe, expect, it } from 'vitest';
 import { P, newGame, previewWeek, step, type GameState } from '../src/engine';
-import { claimRungs, isMainRung, isRecruitRung, rung, rungFor, rungReward, walkSpan } from '../src/engine/base';
+import { claimRungs, isMainRung, isRecruitRung, rung, srcRung, rungFor, rungReward, walkSpan } from '../src/engine/base';
 import { DECOR } from '../src/engine/data';
 import type { Command, GameEvent } from '../src/engine/types';
 
 const prizeRung = (n: number): number => { // the n-th prize rung (n from 1): a main rung, the first recruit's aside (D-1103 points 1358, 1365)
   let k = -1;
   for (let seen = 0; seen < n; ) { k++; if (k >= P.prestige.ladder.rungs.length) return -1; if (isMainRung(k) && !isRecruitRung(k)) seen++; }
-  return k; // -1: the ladder has fewer prize rungs
+  return srcRung(k); // D-1103 point 1604: where its prize is paid (a tier's first rung) // -1: the ladder has fewer prize rungs
 };
 const err = (s: GameState, cmd: Command): string => step(s, cmd).events.find(e => e.t === 'error')?.text ?? '';
 function owning(...ns: number[]): GameState {
@@ -47,7 +47,7 @@ describe('decorations (D-1200)', () => {
   });
 
   it('claiming a prize rung puts its decoration in the chest and says so', () => {
-    const s = newGame({ seed: 7 }), k = prizeRung(1);
+    const s = newGame({ seed: 7 }), k = prizeRung(1); s.events.tiersDone = 99; // D-1103 point 1604: a tier's first rung pays with its event; here at once
     s.base.prestige.rungs = k; s.base.prestige.held = rung(k).at; s.base.prestige.boxes = P.prestige.ladder.boxes.length;
     const ev: GameEvent[] = [];
     claimRungs(s, ev);

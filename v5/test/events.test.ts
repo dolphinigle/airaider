@@ -13,6 +13,7 @@ import {
 } from '../src/engine/events';
 import { makeBoard } from '../src/engine/quest';
 import { worldLevel } from '../src/engine/quest/board';
+import { tierAt } from '../src/engine/base';
 import { effTarget } from '../src/engine/contracts';
 import { workW } from '../src/engine/params';
 import { LOCATIONS } from '../src/engine/data/locations';
@@ -468,6 +469,7 @@ describe('D-1131 (D-1103 point 505): the Windfall Cart pays one or two mercs\' W
     const cart = (lv: number): [number, number, string] => {
       const s = newGame({ seed: 1 });
       for (const m of s.roster.mercs) { m.level = lv; m.moraleLevel = lv; for (const k of Object.values(m.skills)) if (k) k.level = lv; }
+      s.base.prestige.rungs = P.prestige.standings[lv - 1]![0]; s.base.prestige.held = s.base.prestige.homeHeld = tierAt(lv)!; // D-1103 point 1603: the level is the Prestige tier
       s.quest.pair = true; // D-1103 point 925: a company this far on has filled 5 manpower once (its easy squad is 2)
       s.rng = seedRng(7);
       // D-1136: the cart's good is one of the base's own goods (ownGoods: every line's build materials since FT-048), read off its note
