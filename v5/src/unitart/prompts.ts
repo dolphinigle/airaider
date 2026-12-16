@@ -148,7 +148,7 @@ export function splashPrompt(sp: ArtSpec, insetLayout = false, equipment?: strin
     `Subject: ${subjectFull(sp, Boolean(equipment))}. ${ADULT}`,
     ...(sp.furry === 'scales' ? [SCALES] : []),
     full
-      ? `Layout: one thin cyan (#00FFFF) vertical separator runs from top to bottom, ${insetLayout ? 'three quarters of the way from the left edge' : '256 pixels from the right edge'}. Full-body splash at left, four faces at right. Fit the whole figure, including any tail, and gear inside the left panel. The scene reaches the separator and the three outer edges of its panel.`
+      ? 'Layout: one square 1024 × 1024 pixel canvas (1:1). A thin vertical cyan (#00FFFF) separator runs from top to bottom at 75% of the width. The painted left panel is 768 × 1024 pixels (3:4). The four faces occupy the right 256-pixel strip.'
       : insetLayout
       ? `Layout: one thin cyan (#00FFFF) vertical separator, three quarters of the way across, runs from top to bottom. Full-body splash at left, four faces at right. Leave a fully transparent margin about 3% of the splash width around all four sides of the splash area, including between the painting and the separator.`
       : 'Layout: the only cyan (#00FFFF) line in the image is ONE thin straight vertical separator line running from the top edge to the bottom edge, 256 pixels from the right edge, with the splash on its left (768 pixels wide) and the faces column on its right (256 pixels wide). No outline around the image and no box or frame around the splash or around any face. Nothing touches or crosses the separator line.',

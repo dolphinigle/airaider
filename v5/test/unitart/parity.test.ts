@@ -91,10 +91,13 @@ it('paints the new left panel edge to edge and keeps the faces transparent', () 
     _offlineSplashDelivery: OPAQUE_SPLASH,
     vignette: 'a small vignette of soot-dark hearth stones fading out around the anvil feet',
   };
-  for (const inset of [false, true]) {
-    const splash = splashPrompt(spec, inset);
+  for (const [inset, equipment] of [[false, undefined], [true, undefined], [true, 'Outfit: ragged work clothes.']] as const) {
+    const splash = splashPrompt(spec, inset, equipment);
     expect(splash).toContain('Setting: soot-dark hearth stones beside the anvil feet.');
-    expect(splash).toContain('The scene reaches the separator and the three outer edges');
+    expect(splash).toContain('one square 1024 × 1024 pixel canvas (1:1)');
+    expect(splash).toContain('cyan (#00FFFF) separator runs from top to bottom at 75% of the width');
+    expect(splash).toContain('painted left panel is 768 × 1024 pixels (3:4)');
+    expect(splash).toContain('four faces occupy the right 256-pixel strip');
     expect(splash).toContain('show the whole figure from hair, ears or horns to soles');
     expect(splash).toContain('The four portraits have no scenery.');
     expect(splash).not.toMatch(/fading out|partial background|transparent margin|transparent everywhere|Ink and paint:/i);

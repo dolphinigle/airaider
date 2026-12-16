@@ -16,6 +16,12 @@ Designer-selected playthrough art joins the shared library as an additional comp
 
 Thrall art picked in play follows the same promotion rule, using `v6/tools/thrall-looks/looks.json` and its disposition mapping (D-1103 point 1404). Installed shared sets supply their frames, faces and written spec to both UIs; unavailable art falls back to the original stock set. A private redraw keeps its own identity.
 
+### Offline splash dimensions
+
+The combined image is square. Its painted panel is a portrait. For each fresh merc or thrall splash, including replacements, specify the geometry in the prompt sent to Codex. The target is 1024 × 1024 pixels (1:1). The single cyan separator at three quarters of the width leaves 768 × 1024 (3:4) for the full scene and 256 × 1024 for four separate transparent portraits. Keep the whole figure in the painted panel. The game API uses its own size argument. The subscription worker reads the prompt.
+
+Before bulk work, render the actual saved prompt, including any equipment variant. Trial the worker and measure the returned width and height, the real separator position and the panel after cutting. Preview that export in the game's 3:4 frame. A centered cover crop of a tall panel removes the fraction `1 − 4 × width / (3 × height)` of its height. Check this separately from alpha and background coverage. Hold a wrong layout before the sheet or vision step, preserve the source and report the discrepancy. Keep previously installed art and prepared inputs intact. A frozen worker requires a new capture to adopt a corrected prompt. See [E-0547](../../experiments/E-0547-audit-merc-and-thrall-splash-framing-and-square-offline-prom/README.md).
+
 ## 2. What a merc stores, and when it is filled
 
 | Field | Filled | By | Player edit |

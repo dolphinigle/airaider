@@ -287,6 +287,8 @@ Rules:
 
 ## Doesn't work
 
+- **A divider position alone cannot set a splash canvas.** The offline worker omitted the square size. All 405 installed paintings from that path used taller originals. Ask for the full 1024 × 1024 square and the 768 × 1024 painted panel explicitly, then check the returned geometry and card crop independently of opacity. (E-0547)
+
 - **A tonal shortlist is not a cleared game-use recommendation.** Leading E-0531 with H/MIX mixed conditional/paid commercial licensing into a free-Steam proposal despite caveats. Check exact paid-game, edit and asset-distribution permissions before recommending a source as usable. (E-0531)
 
 - **A gray composite can be mistaken for opaque paint in a cheap vignette read.** Both E-0502 combined reads held the edge fade, although native perimeter alpha was at most12/255 and both cuts passed. Keep raw alpha measurements beside the visual result and retain the disagreement without another vision call or automatic redraw. (E-0502)

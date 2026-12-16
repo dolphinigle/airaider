@@ -28,6 +28,8 @@ Run from the repository root. Use a fresh versioned work directory for each appr
 v5/node_modules/.bin/tsx v6/tools/merc-looks/prepare.ts LOOK_ID WORK_DIR --inset-layout
 ```
 
+**Before drawing a fresh splash**, inspect the actual `splash-prompt.txt`. It must specify a square 1024 × 1024 (1:1) combined canvas, a painted 768 × 1024 (3:4) left panel, one cyan separator at 75% and four portraits in the right 256 pixels. Trial the active worker before bulk generation. Check the native aspect ratio, divider and exported card crop in code before drawing a sheet. Hold mismatches and keep the original. A saved prompt can predate this rule. Preserve it and prepare a fresh version for corrected draws. [Offline splash dimensions](../../../docs/design/unit-art.md#offline-splash-dimensions).
+
 Use the prepared prompts verbatim. Draw a fully opaque scene across the splash panel. Enable transparency on the combined image for the four portraits only. Retain the native `splash.png`. For the opaque magenta sprite sheet, attach `template.png` first and the exact native `splash.png` second. Retain the original `sheet.png`, prepared inputs, ordered reference hashes and both source receipts. E-0450's `draw-pair.sh` runs each source role on the Codex subscription.
 
 After the sheet is admitted and its hash matches the successful source outcome, save `native-edge-policy.json` in the same work directory. The fresh production controller writes this marker automatically. For a manual approved run with a saved outcome, the following command creates it once.
