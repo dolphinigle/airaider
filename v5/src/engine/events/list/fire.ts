@@ -123,13 +123,13 @@ export function whyLine(s: GameState, e: Pick<ListEvent, 'id'>, b: Binding): str
 /** Fire one list event now: its effects (applyGive), its post with the take's title and line, its picture key and its cast. */
 export function fireList(s: GameState, e: ListEvent, b: Binding, ev: GameEvent[]): PostedEvent {
   const before = new Set((s.events?.conds ?? []).map(c => `${c.id}:${c.target ?? ''}:${c.week}`));
-  // point 1549: the rows the prepared week carries now; the rest when the week opens (openList), on the real state
-  const lines = applyGive(s, e, b, ev, 'deal').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
-  const conds = (s.events?.conds ?? []).filter(c => !before.has(`${c.id}:${c.target ?? ''}:${c.week}`)).map(c => c.id);
   const k = pickTake(s, e, b), t0 = e.texts[k] ?? e.texts[0]!;
   const nm = (x: string): string => x.replace(/\{A\}/g, unitOf(s, b.A)?.name ?? 'someone').replace(/\{B\}/g, unitOf(s, b.B)?.name ?? 'someone'); // the take's cast slots
-  // D-1103 point 1564: the take's title, and the event's news (one of its written news lines, dealt), not the take's picture line
+  // D-1103 point 1564: the take's title, and the event's news (one of its written news lines, dealt), not the take's picture line; point 1624: an Unknown it gives carries them
   const t = { t: nm(t0.t), l: newsLine(s, e, b) };
+  // point 1549: the rows the prepared week carries now; the rest when the week opens (openList), on the real state
+  const lines = applyGive(s, { ...e, told: t }, b, ev, 'deal').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
+  const conds = (s.events?.conds ?? []).filter(c => !before.has(`${c.id}:${c.target ?? ''}:${c.week}`)).map(c => c.id);
   const people = [b.A, b.B].filter((x): x is string => !!x), why = whyLine(s, e, b);
   const st = s.events;
   st.listDue = { id: e.id, week: s.week, b };
@@ -147,8 +147,9 @@ export function openList(s: GameState, ev: GameEvent[]): void {
   delete s.events.listDue;
   const e = LIST_BY_ID[due.id];
   if (!e || due.week !== s.week) return;
-  const lines = applyGive(s, e, due.b, ev, 'open').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
   const post = (s.events.log ?? []).find(p => p.week === s.week && p.id === e.id && p.pic);
+  const told = post ? { t: post.title, l: post.line ?? e.ai } : undefined;
+  const lines = applyGive(s, { ...e, ...(told ? { told } : {}) }, due.b, ev, 'open').map(l => l.slice(e.title.length + 2)).filter(l => !/not applied/i.test(l));
   if (post && lines.length) { post.gave = [post.gave, ...lines].filter(Boolean).join(' '); post.gaves = [...(post.gaves ?? []), ...lines]; }
 }
 

@@ -13,7 +13,7 @@
 // row 5 gives, x × the unit's WP); a unit at no production work gets nothing (Claude's reading, flagged).
 
 import { P } from '../../params';
-import type { GameEvent, GameState, Merc, Ticket } from '../../types';
+import type { GameEvent, GameState, Merc, Ticket, Drop } from '../../types';
 import type { ConditionDef } from '../data';
 import { CONDITIONS, spawnCondition } from '../read';
 import { EVENT_BY_ID, ESCAPE } from '../data';
@@ -24,7 +24,7 @@ import { goodValue, jobOf, lessonStatus, lessonsOf, ownGoods } from '../../base'
 import { isProduction } from '../../base/tree';
 import EVENTS_JSON from '../../data/events-list.json'; // straight from tree (it imports no events): the registration below runs at load, before the base index is ready in a cycle
 import { staffOf, wpCtx } from '../../base/wp';
-import { OBEDIENCE, attackOf, bestSkill, convertForecast, drawStarAtOdds, gainSkillXp, innLeans, newTicket, prepareUnit, promiseLean, pushFind, rareTicket, skillStateOf, skillXpToReach, starCap, ticketShown, topSkillOf, trainedLevel, breakOut } from '../../roster';
+import { OBEDIENCE, attackOf, bestSkill, convertForecast, drawStarAtOdds, fromEvent, gainSkillXp, innLeans, newTicket, prepareUnit, promiseLean, pushFind, rareTicket, skillStateOf, skillXpToReach, starCap, ticketShown, topSkillOf, trainedLevel, breakOut } from '../../roster';
 import { drawItem, giveItem, itemName } from '../../inventory';
 import { seedRng } from '../../rng';
 import { difficultyOdds, itemStars, itemValue, levelTier, grantDrops, noteBox, openBox } from '../../loot';
@@ -328,36 +328,40 @@ const lessonRow: Row = (s, e, g, b, c, ev) => {
   else sk.xp = Math.max(0, sk.xp - xp); // a lost week: the bar's XP, never a level (D-0406: no permanent loss)
   return `${nameOf(st)}'s ${l.skill} lesson ${n > 0 ? '+' : '−'}${Math.abs(n)} week${Math.abs(n) === 1 ? '' : 's'} (${r1(xp)} XP)`;
 };
+/** The event as the player reads it (fire.ts sets `told`), for what it gives. */
+const toldOf = (e: ListEvent): { t: string; l: string } => e.told ?? { t: e.title, l: e.ai };
 /** A free Unknown, as the director's dealNow gives one: a recruit at the Inn's, a relic or a captive at the Market's, its star given. */
-function freeTicket(s: GameState, kind: 'recruit' | 'relic' | 'captive', star: number, ev: GameEvent[]): string {
+function freeTicket(s: GameState, e: ListEvent, kind: 'recruit' | 'relic' | 'captive', star: number, ev: GameEvent[]): string {
   const t: Ticket = kind === 'recruit'
     ? newTicket(s, 'recruit', star, 1, 'inn', innLeans(s, star >= 1.5 ? [promiseLean(s.rng, star)] : []), false)
     : newTicket(s, kind, star, companyLevel(s), 'market', kind !== 'relic' && star >= 1.5 ? [promiseLean(s.rng, star)] : [], kind === 'relic');
-  s.roster.tickets.push(t);
+  s.roster.tickets.push(fromEvent(t, toldOf(e)));
   prepareUnit(s, t);
   tally(s, 'unknown');
   if (rareTicket(t)) pushFind(ev, 'drop', t.kind, t.star, t.id, `${ticketShown(t)} (Lv ${t.level}; see Unknowns).`);
   return ticketShown(t);
 }
-const ticketRow: Row = (s, _e, g, _b, _c, ev) => {
+const ticketRow: Row = (s, e, g, _b, _c, ev) => {
   const n = Math.max(1, g.count ?? 1), star = typeof g.star === 'number' ? g.star : 1, kind = g.ticket ?? 'recruit';
-  return `free ${kind} Unknown${n > 1 ? 's' : ''}: ${Array.from({ length: n }, () => freeTicket(s, kind, star, ev)).join('; ')} (see Unknowns)`;
+  return `free ${kind} Unknown${n > 1 ? 's' : ''}: ${Array.from({ length: n }, () => freeTicket(s, e, kind, star, ev)).join('; ')} (see Unknowns)`;
 };
 /** Row 23: recruits, as the director's Inn opening and Refugees give them: recruit Unknowns, each star drawn at the odds of the hardest
  *  difficulty the board deals now (D-1101 point 3). The band is the event's value, not the recruit's star. Joining outright and the kin
  *  tie are not built: an Unknown instead. */
 const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
 const hardestOdds = (s: GameState): number[] => difficultyOdds(DIFFS[levelTier(companyLevel(s)) - 1]!); // D-1103 point 1605: the Prestige tier's stage (was the board's hardest open difficulty)
-const recruitRow: Row = (s, _e, g, _b, _c, ev) => {
-  const n = Math.max(1, g.count ?? 1), got = Array.from({ length: n }, () => freeTicket(s, 'recruit', drawStarAtOdds(s, 'recruit', hardestOdds(s)), ev));
+const recruitRow: Row = (s, e, g, _b, _c, ev) => {
+  const n = Math.max(1, g.count ?? 1), got = Array.from({ length: n }, () => freeTicket(s, e, 'recruit', drawStarAtOdds(s, 'recruit', hardestOdds(s)), ev));
   return `free recruit Unknown${n > 1 ? 's' : ''}: ${got.join('; ')} (see Unknowns)${g.band != null || g.kin ? ` (not built: "joins outright"${g.kin ? ' and the kin tie' : ''}; an Unknown instead)` : ''}`;
 };
 /** Row 22: a lootbox opened on the spot: at the band's box, else at the ladder box whose worth is nearest the amount. */
-const boxRow: Row = (s, _e, g, _b, _c, ev) => {
+const boxRow: Row = (s, e, g, _b, _c, ev) => {
   const boxes = P.prestige.ladder.boxes, want = g.band != null ? undefined : amount(s, g, g.gold9, wp => wp * P.base.wpToGold);
   const bx = g.band != null ? boxes.find(x => x.star === g.band) ?? boxes.at(-1)! : boxes.reduce((a, x) => (Math.abs(x.worth - want!) < Math.abs(a.worth - want!) ? x : a), boxes[0]!);
   const worth = g.band != null ? bx.worth * (g.grows ? growth(s) : 1) : want!;
   const box = openBox(s, bx.star, worth, { level: companyLevel(s), from: 'market' });
+  const mark = (d: Drop): void => { if (d.kind === 'ticket') fromEvent(d.ticket, toldOf(e)); else if (d.kind === 'box') d.box.contents.forEach(mark); };
+  box.contents.forEach(mark);
   const gold = grantDrops(s, box.contents, ev) + box.gold;
   if (gold) earnGold(s, gold);
   noteBox(s, box, ev);

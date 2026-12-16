@@ -997,7 +997,7 @@ export function ticketUnit(s: GameState, t: Ticket): Merc {
   return m;
 }
 /** D-1121, D-1103 point 1236: where a unit's Unknown came from: its source, week, and a quest's place or a faction's id. */
-export const ticketOrigin = (t: Ticket): NonNullable<Merc['origin']> => ({ from: t.from, week: t.week, ...(t.where ? { where: t.where } : {}), ...(t.faction ? { faction: t.faction } : {}) });
+export const ticketOrigin = (t: Ticket): NonNullable<Merc['origin']> => ({ from: t.from, week: t.week, ...(t.where ? { where: t.where } : {}), ...(t.faction ? { faction: t.faction } : {}), ...(t.story ? { story: t.story } : {}) });
 
 /**
  * D-0720, D-0721 part 3: a unit ticket that is now the player's or sure to be (it joins the Unknowns: the Inn, an event, a Prestige

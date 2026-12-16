@@ -30,7 +30,7 @@ const price = (c?: Choice): string => String(c?.preview?.price ?? '');
 
 /** A standing ticket card on the shelf: '#n', ✨ when rare, the kind icon, its star row, the lean chips; Open and the 💰 corner. */
 function ShelfTicket({ t, no, rv, sell, rare, send }: { t: Ticket; no: number; rv?: Choice; sell?: Choice; rare: boolean; send: ScreenProps['send'] }) {
-  const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${ticketFrom(t)}, week ${t.week}`, ticketFlavor(t)];
+  const lines = [`${pullKindName(t.kind)} #${no}`, `Lv ${t.level} · worth 🪙 ${ticketValue(t)}`, `from ${ticketFrom(t)}${t.where ? `: ${t.where}` : ''}, week ${t.week}`, ticketFlavor(t)];
   return (
     <div className={`un-tk rc-${starColor(t.star)}${rare ? ' rare' : ''}`} data-testid="shelf-ticket" data-kind={t.kind} data-rare={rare ? '1' : '0'}>
       <span className="un-no">#{no}</span>

@@ -22,7 +22,7 @@ import { FACTIONS, FACTION_OF_RACE } from '../data/factions';
 import type { GameEvent, GameState, PastEvent, Ticket } from '../types';
 import { ESCAPE_NODE, activeNodes, goodValue, joinBlock, manpowerFits, needServing, ownGoods } from '../base';
 import { prestigeTierOf } from '../base/ladder';
-import { drawStarAtOdds, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
+import { drawStarAtOdds, fromEvent, innLeans, newTicket, promiseLean, prepareUnit, pushFind, rareTicket, ticketShown } from '../roster';
 import { freePens } from '../roster/captives';
 import { difficultyOdds, levelTier } from '../loot/table';
 import { worldLevel } from '../quest/board';
@@ -153,11 +153,11 @@ function drawWeek(s: GameState, wk: number, taken: Set<string>): void {
  * event. Every Unknown an event gives free goes through `free`, so a rare one (rareTicket: D-0442 item 5) lands in `finds` and gets its
  * find moment after the event's line (D-0426 item 4).
  */
-export function dealNow(s: GameState, d: EventDef, finds: Ticket[]): string | undefined {
+export function dealNow(s: GameState, d: EventDef, finds: Ticket[], told: { t: string; l: string } = { t: d.title, l: d.flavor ?? '' }): string | undefined {
   const E = P.events, g = d.give;
   if (!g) return undefined;
   const free = (t: Ticket): string => {
-    s.roster.tickets.push(t);
+    s.roster.tickets.push(fromEvent(t, told)); // D-1103 point 1624
     prepareUnit(s, t); // D-0721 part 3: the recruit rolled now, its AI calls asked
     tally(s, 'unknown');
     if (rareTicket(t)) finds.push(t);
@@ -220,11 +220,12 @@ function moodPick(s: GameState, d: EventDef): { who?: string; note: string } {
 function happen(s: GameState, d: EventDef, poster: 'director' | 'milestone', ev: GameEvent[]): void {
   const later = d.give?.kind === 'item'; // D-1103 point 1604: a consumable is given when the week opens (tiers.ts openMust): the prepared copy's Inventory is dropped
   if (later) s.events.mustDue = { id: d.id, week: s.week };
-  const found: Ticket[] = [], mood = d.mood ? moodPick(s, d) : null, note = mood?.note ?? (later ? undefined : dealNow(s, d, found));
+  const told = poster === 'milestone' ? keyTelling(s, d.id) : undefined; // D-1103 point 1621: an opening's own telling this game (fixed.ts)
+  const found: Ticket[] = [], mood = d.mood ? moodPick(s, d) : null, note = mood?.note ?? (later ? undefined : dealNow(s, d, found, told));
   s.events.active.push({ id: d.id, week: s.week, ...(note ? { note } : {}), ...(mood?.who ? { who: mood.who } : {}) });
   const c = d.condition;
-  // D-1103 point 1621: an opening's own telling this game (fixed.ts); {faction}: the one whose favour the Embassy's opening gave
-  const told = poster === 'milestone' ? keyTelling(s, d.id) : undefined, f = told && FACTIONS.find(x => note?.startsWith(`${x.name} favour`));
+  // {faction}: the one whose favour the Embassy's opening gave
+  const f = told && FACTIONS.find(x => note?.startsWith(`${x.name} favour`));
   const line = told ? `${told.l.replace('{faction}', f?.name ?? 'nearest realm')}${d.id === 'key.warehouse' ? ` ${INVENTORY_HELP}` : ''}` : d.flavor;
   postEvent(s, { id: d.id, poster, class: d.class, star: d.star, title: told?.t ?? d.title, line, good: d.good, start: true,
     ...(told ? { pic: `${told.id}-t1`, why: `${d.title.replace(/ Opens$/, ' has opened')}` } : {}), ...(c ? { conds: [c.id] } : {}), ...(note ? { gave: note } : {}) }, ev);

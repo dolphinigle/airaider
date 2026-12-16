@@ -67,6 +67,7 @@ export interface ListEvent {
   cast: { A?: string; B?: string } | 'all';
   when: ListCond[]; give: ListGive[];
   ai: string; texts: { t: string; l: string }[]; takes: { A: string | null; B: string | null; only: string }[]; tone: string;
+  told?: { t: string; l: string }; // D-1103 point 1624: set on the copy that fires: the title and the news the player reads
 }
 export const LIST_EVENTS: readonly ListEvent[] = EVENTS_JSON as unknown as ListEvent[];
 export const LIST_BY_ID: Readonly<Record<string, ListEvent>> = Object.fromEntries(LIST_EVENTS.map(e => [e.id, e]));

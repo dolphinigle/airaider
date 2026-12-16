@@ -114,7 +114,7 @@ export interface Merc {
   backstory: string;       // D-0341: short life-so-far bio
   joined: number;          // week hired or kept
   metWeek?: number;        // D-0605: a met Stranger's first week of waiting (the week it was met; the next one when met after the week resolved); met Strangers only
-  origin?: { from: Ticket['from']; week: number; where?: string; faction?: string }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
+  origin?: { from: Ticket['from']; week: number; where?: string; faction?: string; story?: string }; // D-1121: the Unknown it was met from (its source and week), the chronicle's joined and captured entries read it
   ticket: string | null;   // the ticket it was revealed from (its text line)
   leans?: LeanResult[];    // D-0466: the ticket's leans as given, each with its strength roll and where a skill lean's star landed (the reveal shows them); absent or [] for a plain one
   dropLevel: number;       // the level of the Unknown it was revealed from (1 for starters): a thrall's sale floor (balance.md)
@@ -204,11 +204,12 @@ export interface Ticket {
   level: number;
   leans: Lean[];           // D-0466: rolled first; the reveal keeps them (a floor for a starred lean that applies)
   text: string;            // the kind and star prefix and the flavor line (the AI's or the templates'); never a fact the leans lack (D-0467)
-  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'captiveMarket' | 'contract' | 'faction'; // captiveMarket: D-1068's candidate // contract: a request's loot (D-1097 point 14)
+  from: 'inn' | 'quest' | 'market' | 'start' | 'prestige' | 'captiveMarket' | 'contract' | 'faction' | 'event'; // event: D-1103 point 1624 // captiveMarket: D-1068's candidate // contract: a request's loot (D-1097 point 14)
   week: number;
   value?: number;          // D-1098 point 24: a relic ticket from loot carries the budget it took as its value (relics.md: its Value quality)
   faction?: string;        // D-1137: a faction reward's unit ticket (a lane's gift, a faction pull): its unit leans the faction's traits and backgrounds
-  where?: string;          // D-1103 point 1236: a quest's Unknown: the quest's place, so the recruit writer knows where the Stranger was found
+  where?: string;          // D-1103 point 1236: a quest's Unknown: the quest's place, so the recruit writer knows where the Stranger was found; an event's Unknown: the event's title (point 1624)
+  story?: string;          // D-1103 point 1624: an event's Unknown: the event as the player read it, so the recruit writer's bio agrees with it
 }
 
 /** D-1237: one rolled mod on a relic: the mod (data RELIC_MOD's id) at its star (half stars). */

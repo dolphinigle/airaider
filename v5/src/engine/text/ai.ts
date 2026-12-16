@@ -75,6 +75,7 @@ const metWords = (o: Merc['origin'], held = false): string => {
     case 'prestige': return held ? 'given to the company as a prize for its fame' : 'came for the company\'s fame';
     case 'contract': return 'part of a request\'s payment';
     case 'faction': return fac ? `sent by the ${fac.replace(/^The /, '')}` : 'sent by a faction';
+    case 'event': return `${held ? 'brought in by' : 'came with'} this event: "${o.where ?? ''}": ${(o.story ?? '').replace(/[.!?\s]+$/, '')}`; // D-1103 point 1624
     default: return '';
   }
 };
