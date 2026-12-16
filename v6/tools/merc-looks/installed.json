@@ -962,6 +962,22 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-roguery-4"
   },
+  "catkin-man/thrall-roguery-5": {
+    "base": "img/units/shared/catkin-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 165.28505314550168,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-man/thrall-roguery-5"
+  },
+  "catkin-man/thrall-smithing-5": {
+    "base": "img/units/shared/catkin-man/thrall-smithing-5",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 163.80016380016383,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-man/thrall-smithing-5"
+  },
   "catkin-man/thrall-spirit-2": {
     "base": "img/units/shared/catkin-man/thrall-spirit-2",
     "canvas": "v3",
@@ -2209,6 +2225,14 @@
     "drawnCm": 148.7318651497756,
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-survival-4"
+  },
+  "catkin-woman/thrall-survival-5": {
+    "base": "img/units/shared/catkin-woman/thrall-survival-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 141.33004419775926,
+    "portraitReview": "pending",
+    "source": "E-0506:catkin-woman/thrall-survival-5"
   },
   "catkin-woman/thrall-tailoring-2": {
     "base": "img/units/shared/catkin-woman/thrall-tailoring-2",
@@ -4473,6 +4497,14 @@
     "portraitReview": "pending",
     "source": "E-0506:dragonkin-woman/thrall-survival-2"
   },
+  "dragonkin-woman/thrall-survival-5": {
+    "base": "img/units/shared/dragonkin-woman/thrall-survival-5",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 174.99569682712723,
+    "portraitReview": "pending",
+    "source": "E-0506:dragonkin-woman/thrall-survival-5"
+  },
   "dragonkin-woman/thrall-tailoring-2": {
     "base": "img/units/shared/dragonkin-woman/thrall-tailoring-2",
     "canvas": "v3",
@@ -5718,6 +5750,14 @@
     "drawnCm": 155.07310589277802,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-smithing-3"
+  },
+  "easterner-man/thrall-smithing-5": {
+    "base": "img/units/shared/easterner-man/thrall-smithing-5",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 170.95454290678774,
+    "portraitReview": "pending",
+    "source": "E-0506:easterner-man/thrall-smithing-5"
   },
   "easterner-man/thrall-spirit-2": {
     "base": "img/units/shared/easterner-man/thrall-spirit-2",
@@ -8319,6 +8359,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-roguery-2"
   },
+  "elf-man/thrall-roguery-5": {
+    "base": "img/units/shared/elf-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 172.30537039366115,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-man/thrall-roguery-5"
+  },
   "elf-man/thrall-smithing-2": {
     "base": "img/units/shared/elf-man/thrall-smithing-2",
     "canvas": "v3",
@@ -9608,6 +9656,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-spirit-2"
   },
+  "elf-woman/thrall-spirit-5": {
+    "base": "img/units/shared/elf-woman/thrall-spirit-5",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 158.88227579945527,
+    "portraitReview": "pending",
+    "source": "E-0506:elf-woman/thrall-spirit-5"
+  },
   "elf-woman/thrall-survival-4": {
     "base": "img/units/shared/elf-woman/thrall-survival-4",
     "canvas": "v3",
@@ -10824,6 +10880,14 @@
     "drawnCm": 172.91247484909456,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-roguery-4"
+  },
+  "northerner-man/thrall-roguery-5": {
+    "base": "img/units/shared/northerner-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 176.07666551206557,
+    "portraitReview": "pending",
+    "source": "E-0506:northerner-man/thrall-roguery-5"
   },
   "northerner-man/thrall-smithing-2": {
     "base": "img/units/shared/northerner-man/thrall-smithing-2",
@@ -13285,6 +13349,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-roguery-4"
   },
+  "orc-man/thrall-roguery-5": {
+    "base": "img/units/shared/orc-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 174.8455530947663,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-man/thrall-roguery-5"
+  },
   "orc-man/thrall-spirit-2": {
     "base": "img/units/shared/orc-man/thrall-spirit-2",
     "canvas": "v3",
@@ -14512,6 +14584,14 @@
     "drawnCm": 170.19345322516594,
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-survival-2"
+  },
+  "orc-woman/thrall-survival-5": {
+    "base": "img/units/shared/orc-woman/thrall-survival-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 161.07224736934924,
+    "portraitReview": "pending",
+    "source": "E-0506:orc-woman/thrall-survival-5"
   },
   "orc-woman/thrall-tailoring-2": {
     "base": "img/units/shared/orc-woman/thrall-tailoring-2",
@@ -15782,6 +15862,14 @@
     "drawnCm": 183.10392726354334,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-roguery-2"
+  },
+  "southerner-man/thrall-roguery-5": {
+    "base": "img/units/shared/southerner-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 171.46356399265156,
+    "portraitReview": "pending",
+    "source": "E-0506:southerner-man/thrall-roguery-5"
   },
   "southerner-man/thrall-smithing-2": {
     "base": "img/units/shared/southerner-man/thrall-smithing-2",
@@ -20868,6 +20956,14 @@
     "drawnCm": 184.24123318798746,
     "portraitReview": "pending",
     "source": "E-0506:wolfkin-man/thrall-roguery-4"
+  },
+  "wolfkin-man/thrall-roguery-5": {
+    "base": "img/units/shared/wolfkin-man/thrall-roguery-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 163.96086442318028,
+    "portraitReview": "pending",
+    "source": "E-0506:wolfkin-man/thrall-roguery-5"
   },
   "wolfkin-man/thrall-smithing-2": {
     "base": "img/units/shared/wolfkin-man/thrall-smithing-2",
