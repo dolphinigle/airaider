@@ -53,3 +53,11 @@ python3 -B "$d/resume-recovery.py" status
 ```
 
 To pause when requested, first put a marker at `raw/stop`, stop the monitor timer and stop the active user service. Keep all evidence. Inspect the worker caches on interrupted jobs before considering any reissue. Never start the E-0536 v1 gate or its worker. Do not rerun withdrawal or preparation. Keep a new version for changes to captured code.
+
+## Subscription audit, Dec 17 at 00:58 WIB
+
+The weekly meter reset at 21:12 WIB on Dec 16. The saved E-0536 window refresh measured 0% at 21:14. Local Codex rate-limit events showed 8% by 00:06, 9% before the two pilot draws, 10% at 00:26 and 11% at 00:53. The account meter gives no per-job attribution. Coordinator and helper text sessions, worker setup and failed draws also use the subscription.
+
+- Filter each request by its own UTC timestamp from 2026-12-16T14:12:19Z. Files copied for a retained splash can have new modification dates. Count distinct worker session IDs and native cache outputs. The 357 E-0536 draw requests used Sol low. There were 165 splash and 190 sheet outputs, one each, and two interrupted workers. Of 166 splash requests, 89 ended in code holds, including 60 for panel coverage and 26 for the portrait column. These draws consumed work even though the source gate prevented further steps.
+- The 160 sprite review requests used Luna medium. The 160 completed reads had 160 distinct sheet hashes. Each had one review log start. The two E-0548 pilots shared a separate Luna medium review. No Astra image inputs appeared in the coordinator history for this window.
+- At the E-0548 snapshot the fresh pilot and 122 panel requests all used Sol low. Each of 118 finished panel jobs had one native output, all passed code checks, and four were in progress. The panel worker logs reported a median 10,134 tokens per completed session, including worker setup. Use the monitor and receipts for routine progress, keeping image inputs out of the coordinator and standalone panel checks local.
