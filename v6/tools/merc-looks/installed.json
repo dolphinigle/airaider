@@ -11205,6 +11205,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/animal-companion-4"
   },
+  "northerner-man/animal-companion-5": {
+    "base": "img/units/shared/northerner-man/animal-companion-5",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.99703084287705,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/animal-companion-5"
+  },
   "northerner-man/animal-companion-6": {
     "base": "img/units/shared/northerner-man/animal-companion-6",
     "canvas": "v3",
@@ -11278,6 +11286,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/northerner-man/blood-magic-4"
   },
+  "northerner-man/blood-magic-5": {
+    "base": "img/units/shared/northerner-man/blood-magic-5",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 168.48950635530593,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/blood-magic-5"
+  },
   "northerner-man/blood-magic-6": {
     "base": "img/units/shared/northerner-man/blood-magic-6",
     "canvas": "v3",
@@ -11285,6 +11301,14 @@
     "drawnCm": 185.48792756539234,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/blood-magic-6"
+  },
+  "northerner-man/bow-4": {
+    "base": "img/units/shared/northerner-man/bow-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 169.13796019620003,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/bow-4"
   },
   "northerner-man/bow-6": {
     "base": "img/units/shared/northerner-man/bow-6",
@@ -11353,6 +11377,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/dark-magic-3"
   },
+  "northerner-man/dark-magic-4": {
+    "base": "img/units/shared/northerner-man/dark-magic-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 169.76463140933419,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/dark-magic-4"
+  },
   "northerner-man/dark-magic-5": {
     "base": "img/units/shared/northerner-man/dark-magic-5",
     "canvas": "v3",
@@ -11406,6 +11438,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/dual-wield-3"
   },
+  "northerner-man/dual-wield-4": {
+    "base": "img/units/shared/northerner-man/dual-wield-4",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 173.25017325017325,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/dual-wield-4"
+  },
   "northerner-man/dual-wield-5": {
     "base": "img/units/shared/northerner-man/dual-wield-5",
     "canvas": "v3",
@@ -11446,6 +11486,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/elemental-magic-5"
   },
+  "northerner-man/elemental-magic-6": {
+    "base": "img/units/shared/northerner-man/elemental-magic-6",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 187.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/elemental-magic-6"
+  },
   "northerner-man/fae-4": {
     "base": "img/units/shared/northerner-man/fae-4",
     "canvas": "v3",
@@ -11461,6 +11509,22 @@
     "drawnCm": 182.9003658007316,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/fae-5"
+  },
+  "northerner-man/faith-4": {
+    "base": "img/units/shared/northerner-man/faith-4",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 188.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/faith-4"
+  },
+  "northerner-man/faith-5": {
+    "base": "img/units/shared/northerner-man/faith-5",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 171.367815373069,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/faith-5"
   },
   "northerner-man/faith-6": {
     "base": "img/units/shared/northerner-man/faith-6",
@@ -11558,6 +11622,14 @@
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/holy-2"
   },
+  "northerner-man/holy-4": {
+    "base": "img/units/shared/northerner-man/holy-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 181.99525229776614,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/holy-4"
+  },
   "northerner-man/holy-5": {
     "base": "img/units/shared/northerner-man/holy-5",
     "canvas": "v3",
@@ -11565,6 +11637,14 @@
     "drawnCm": 179.02965924688192,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/holy-5"
+  },
+  "northerner-man/holy-6": {
+    "base": "img/units/shared/northerner-man/holy-6",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 174.8455530947663,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/holy-6"
   },
   "northerner-man/intimidation-1": {
     "base": "img/units/northerner-man/intimidation",
@@ -11761,6 +11841,14 @@
     "drawnCm": 177.5900783991839,
     "source": "E-0450:northerner-man/negotiation-2"
   },
+  "northerner-man/polearm-5": {
+    "base": "img/units/shared/northerner-man/polearm-5",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 189.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/polearm-5"
+  },
   "northerner-man/ranged-1": {
     "base": "img/units/northerner-man/bow",
     "canvas": "stock",
@@ -11897,6 +11985,14 @@
     "drawnCm": 170.3535755867394,
     "portraitReview": "pending",
     "source": "E-0450:northerner-man/spirit-nature-5"
+  },
+  "northerner-man/spirit-nature-6": {
+    "base": "img/units/shared/northerner-man/spirit-nature-6",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 173.5891932836763,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/northerner-man/spirit-nature-6"
   },
   "northerner-man/survival-1": {
     "base": "img/units/northerner-man/survival",
