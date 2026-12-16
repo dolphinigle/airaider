@@ -1106,6 +1106,14 @@
     "portraitReview": "pending",
     "source": "E-0536:thrall/catkin-man/thrall-ranged-4"
   },
+  "catkin-man/thrall-ranged-5": {
+    "base": "img/units/shared/catkin-man/thrall-ranged-5",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 177.999288002848,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-man/thrall-ranged-5"
+  },
   "catkin-man/thrall-roguery-2": {
     "base": "img/units/shared/catkin-man/thrall-roguery-2",
     "canvas": "v3",
@@ -1154,6 +1162,22 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-spirit-2"
   },
+  "catkin-man/thrall-spirit-3": {
+    "base": "img/units/shared/catkin-man/thrall-spirit-3",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 155.43433632471113,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-man/thrall-spirit-3"
+  },
+  "catkin-man/thrall-spirit-4": {
+    "base": "img/units/shared/catkin-man/thrall-spirit-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 179.41454202077432,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-man/thrall-spirit-4"
+  },
   "catkin-man/thrall-spirit-5": {
     "base": "img/units/shared/catkin-man/thrall-spirit-5",
     "canvas": "v3",
@@ -1162,6 +1186,14 @@
     "portraitReview": "pending",
     "source": "E-0536:thrall/catkin-man/thrall-spirit-5"
   },
+  "catkin-man/thrall-survival-2": {
+    "base": "img/units/shared/catkin-man/thrall-survival-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 174.64922147889408,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-man/thrall-survival-2"
+  },
   "catkin-man/thrall-survival-4": {
     "base": "img/units/shared/catkin-man/thrall-survival-4",
     "canvas": "v3",
@@ -1169,6 +1201,14 @@
     "drawnCm": 185.99501799058953,
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-survival-4"
+  },
+  "catkin-man/thrall-survival-5": {
+    "base": "img/units/shared/catkin-man/thrall-survival-5",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 166.21384049864153,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-man/thrall-survival-5"
   },
   "catkin-man/thrall-tailoring-2": {
     "base": "img/units/shared/catkin-man/thrall-tailoring-2",
@@ -1185,6 +1225,14 @@
     "drawnCm": 188.85741265344666,
     "portraitReview": "pending",
     "source": "E-0506:catkin-man/thrall-tailoring-4"
+  },
+  "catkin-man/thrall-tailoring-5": {
+    "base": "img/units/shared/catkin-man/thrall-tailoring-5",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 161.26431220770846,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-man/thrall-tailoring-5"
   },
   "catkin-man/throwing-4": {
     "base": "img/units/shared/catkin-man/throwing-4",
@@ -2290,6 +2338,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-alchemy-5"
   },
+  "catkin-woman/thrall-animal-handling-3": {
+    "base": "img/units/shared/catkin-woman/thrall-animal-handling-3",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-woman/thrall-animal-handling-3"
+  },
   "catkin-woman/thrall-artistry-3": {
     "base": "img/units/shared/catkin-woman/thrall-artistry-3",
     "canvas": "v3",
@@ -2297,6 +2353,14 @@
     "drawnCm": 158.65460891638904,
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-artistry-3"
+  },
+  "catkin-woman/thrall-artistry-4": {
+    "base": "img/units/shared/catkin-woman/thrall-artistry-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 170.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-woman/thrall-artistry-4"
   },
   "catkin-woman/thrall-artistry-5": {
     "base": "img/units/shared/catkin-woman/thrall-artistry-5",
@@ -2338,6 +2402,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-cooking-2"
   },
+  "catkin-woman/thrall-cooking-5": {
+    "base": "img/units/shared/catkin-woman/thrall-cooking-5",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-woman/thrall-cooking-5"
+  },
   "catkin-woman/thrall-crafting-2": {
     "base": "img/units/shared/catkin-woman/thrall-crafting-2",
     "canvas": "v3",
@@ -2354,6 +2426,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-crafting-4"
   },
+  "catkin-woman/thrall-doctor-3": {
+    "base": "img/units/shared/catkin-woman/thrall-doctor-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 150.83355385022492,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-woman/thrall-doctor-3"
+  },
   "catkin-woman/thrall-intimidation-2": {
     "base": "img/units/shared/catkin-woman/thrall-intimidation-2",
     "canvas": "v3",
@@ -2361,6 +2441,14 @@
     "drawnCm": 161.0425647886626,
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-intimidation-2"
+  },
+  "catkin-woman/thrall-intimidation-3": {
+    "base": "img/units/shared/catkin-woman/thrall-intimidation-3",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 146.95240745894796,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-woman/thrall-intimidation-3"
   },
   "catkin-woman/thrall-leadership-2": {
     "base": "img/units/shared/catkin-woman/thrall-leadership-2",
@@ -2409,6 +2497,14 @@
     "drawnCm": 145.15894904920887,
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-magic-2"
+  },
+  "catkin-woman/thrall-magic-4": {
+    "base": "img/units/shared/catkin-woman/thrall-magic-4",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 166.997798421307,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/catkin-woman/thrall-magic-4"
   },
   "catkin-woman/thrall-magic-5": {
     "base": "img/units/shared/catkin-woman/thrall-magic-5",
