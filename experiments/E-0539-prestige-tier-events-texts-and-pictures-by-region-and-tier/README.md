@@ -24,7 +24,7 @@ The designer: "there should be an event for each prestige upgrade. to keep them 
 
 ## Result
 
-342 texts in the game. Pictures: 342 of 342 drawn on the Batch API, none refused, $2.86; in the assets repo's `events/`. Not looked at one by one (the designer's rule for event pictures).
+342 texts in the game. Pictures: 342 of 342 drawn on the Batch API, none refused, $3.01 (with tier 5's 18 redrawn, point 1607); in the assets repo's `events/`. Not looked at one by one (the designer's rule for event pictures).
 
 ## Verdict
 
