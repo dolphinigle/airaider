@@ -3,7 +3,6 @@
 import { describe, expect, it } from 'vitest';
 import { P, eventBanner, newGame, prestigeTierOf, rung, rungManpower, tierAt } from '../src/engine';
 import { claimRungs, makeBuilding } from '../src/engine/base';
-import { tiersDoneAt } from '../src/engine/base/ladder';
 import { openMust, TIER_EVENTS } from '../src/engine/events/tiers';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { REGIONS } from '../src/engine/world/map';
@@ -72,10 +71,16 @@ describe('the must-happen events queue', () => {
     expect(n(s)).toBe(n0 + 1);
   });
 
-  it('an older save: no events for the tiers it has, but the last one\'s when its big prize was still ahead', () => {
-    const T = P.prestige.standings;
-    expect(tiersDoneAt(0)).toBe(1);
-    for (let i = 1; i < T.length; i++) expect([i, i + 1]).toContain(tiersDoneAt(T[i]![0]));
+  it('an older save: no events for the tiers it has, only for new ones', () => {
+    const s = newGame({ seed: 3 });
+    s.week = 12;
+    reach(s, 8);
+    s.events.queue = undefined; s.events.tiersDone = undefined; // as a save from before the queue
+    nextWeek(s);
+    expect(must(s)).toEqual([]);
+    reach(s, 9);
+    nextWeek(s);
+    expect(must(s)).toEqual(['tier.9']);
   });
 
   it('every written tier event is of a region of the map and a tier 2 to 20, its id its own', () => {

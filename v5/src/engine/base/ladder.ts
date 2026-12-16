@@ -90,9 +90,9 @@ let swapOf: Map<number, number> | null = null, swapFrom: unknown = null;
 /** Whose reward rung k pays: its own, or the one it swapped with. */
 export const srcRung = (k: number): number => { if (!swapOf || swapFrom !== P.prestige.standings) { swapOf = swaps(); swapFrom = P.prestige.standings; } return swapOf.get(k) ?? k; };
 
-/** The tiers whose events count as done on a save from before them (point 1604), at `paid` rungs: every tier it has, but the last one when its
- *  big prize (now its event's) was still ahead. */
-export const tiersDoneAt = (paid: number): number => { const i = standingAt(paid).index; return i > 0 && srcRung(P.prestige.standings[i]![0] - 1) >= paid ? i : i + 1; };
+/** The tiers whose events count as done on a save from before them, at `paid` rungs: every tier it has (the designer: "just ignore all the
+ *  previous events triggered by prestige tiers, only queue new ones"). */
+export const tiersDoneAt = (paid: number): number => standingAt(paid).index + 1;
 
 /** Rung k (0 is the first): its Prestige level and its reward, before the base's state decides a gated prize or the consumable. */
 export function rung(k: number): Rung {

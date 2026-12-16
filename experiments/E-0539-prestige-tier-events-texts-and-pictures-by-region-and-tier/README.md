@@ -20,7 +20,7 @@ The designer: "there should be an event for each prestige upgrade. to keep them 
 - **Each fits its tier's prize:** tier 2 a healing potion; 3 the recruit; 4, 6, 11, 16, 19 a relic Unknown; 5, 7, 9, 12, 14, 17, 20 a lootbox (a chest); 8, 10, 13, 15, 18 a captive Unknown. A captive prize pays a recruit while no Prison stands, so those texts fit both; the person's race, and mostly the gender, stays unsaid, and a relic's type too (both are Unknowns). `test/must-events.test.ts` fails when a prize's kind moves.
 - **Build:** `python3 build.py` (18-45 words, no digits, no title twice, two a cell) writes `v5/src/engine/data/tier-events.json`.
 - **The page:** `page.mts` + `page.html` -> `docs/design/prestige-ladder.artifact.html`, https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg.
-- **Pictures:** `scenes.mts` (a Sonnet call a region writes one 50-90 word scene an event), `prompts.py` (E-0516's prompt form), `draw.sh` (Codex on the ChatGPT plan) -> `<id>-t1.webp`.
+- **Pictures:** `scenes.mts` (a Sonnet call a region writes one 50-90 word scene an event), `prompts.py` (E-0516's prompt form), `batch.py` (the OpenAI Batch API, medium, 1536x1024, the style reference attached) -> `<id>-t1.webp`.
 
 ## Result
 
