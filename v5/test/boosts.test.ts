@@ -230,13 +230,13 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     run(s, { t: 'goldLevel', building: 'Library' });
     expect(g2 - s.gold).toBe(Math.round(g.baseGold * g.growth));
     expect(prestigeInUse(s) - u2).toBe(0);
-    // any other building's level holds Prestige, linear
+    // D-1103 point 1635: nor does any other building's
     run(s, { t: 'build', building: 'Mess Hall' });
     const u3 = prestigeInUse(s);
     run(s, { t: 'goldLevel', building: 'Mess Hall' });
-    expect(prestigeInUse(s) - u3).toBe(g.prestige);
+    expect(prestigeInUse(s) - u3).toBe(0);
     run(s, { t: 'goldLevel', building: 'Mess Hall' });
-    expect(prestigeInUse(s) - u3).toBe(2 * g.prestige + g.prestigeStep);
+    expect(prestigeInUse(s) - u3).toBe(0);
   });
   it('is held like every Prestige cost; a shortfall dims nothing (D-1103 point 1291) and no level can be switched off', () => {
     const s = base(), mess = (() => { run(s, { t: 'build', building: 'Mess Hall' }); return s.base.buildings['Mess Hall']!; })();
@@ -247,15 +247,11 @@ describe('D-0491, D-1018: no Effectiveness node; a building-wide gold level, gol
     expect(s.base.prestige.entries.filter(e => e.kind === 'level').every(e => e.eff === 1)).toBe(true);
     expect(part()).toBeCloseTo(full, 9);
   });
-  it('is short of Prestige when the free Prestige cannot hold it', () => {
+  it('D-1103 point 1635: costs no Prestige, so none free stops no gold level', () => {
     const s = base();
     run(s, { t: 'build', building: 'Mess Hall' });
-    s.base.prestige.held = prestigeInUse(s) + 1;
-    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Mess Hall')).toBe(false);
-    expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && c.cmd.building === 'Library')).toBe(true); // point 1289: a Prestige building's level needs none
-    const ev: GameEvent[] = [];
-    applyBaseCommand(s, { t: 'goldLevel', building: 'Mess Hall' }, ev);
-    expect(ev.find(e => e.t === 'error')).toBeDefined();
+    s.base.prestige.held = 0;
+    for (const b of ['Mess Hall', 'Library']) expect(allBuys(s).some(c => c.cmd.t === 'goldLevel' && c.cmd.building === b), b).toBe(true);
   });
   it('a Prestige building is capped at P.base.goldBranch.prestigeCap levels a named step; its next step raises the cap; others have none', () => {
     const s = base(), cap = P.base.goldBranch.prestigeCap;

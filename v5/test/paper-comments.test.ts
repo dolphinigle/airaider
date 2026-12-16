@@ -16,12 +16,16 @@ P.events.list = false;
 type ReportReq = Extract<AiRequest, { kind: 'report' }>;
 const reportReq = (s: GameState): ReportReq | undefined => aiRequests(s).find((r): r is ReportReq => r.kind === 'report' && r.ref === String(s.week));
 
-/** Seed 3 (D-1103 point 1628 moved the stream; was 7) played by the auto-player to week 8's report: the next paper (week 9) has a headline, its comment asked now. */
+/** A game the auto-player has at week 8's report: the first seed whose next paper (week 9) has a headline, its comment asked now. */
+let found: GameState | null = null;
 function toWinterReport(): GameState {
-  let s = newGame({ seed: 3 });
-  for (let i = 0; i < 4000 && !(s.week === 8 && s.phase === 'report'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
-  expect([s.week, s.phase]).toEqual([8, 'report']);
-  return s;
+  for (let seed = 1; !found && seed <= 40; seed++) {
+    let s = newGame({ seed });
+    for (let i = 0; i < 4000 && !(s.week === 8 && s.phase === 'report'); i++) s = step(s, autoPick(s, choices(s))!.cmd).state;
+    if (reportReq(s)?.speakers.some(x => x.paper)) found = s;
+  }
+  expect([found?.week, found?.phase]).toEqual([8, 'report']);
+  return found!;
 }
 
 describe('D-1187: the paper\'s comments ride on the week report\'s call', () => {

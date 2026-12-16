@@ -23,11 +23,10 @@ export const hasEff = (name: string): boolean => (!isHousing(name) || name === '
 // D-1122: the Embassy is a production building too (D-1103 point 351: its tiles make favour, a good), listed last in the ledger
 export const isProduction = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '') || name === EMBASSY;
 export const isPrestigeBuilding = (name: string): boolean => BUILDINGS[name]?.category === 'Prestige';
-/** D-1103 point 1447 (the designer: "war room, contract office, arsenal should NOT cost prestige."): the quest and request buildings
- *  that, like the Prestige buildings (point 1289), cost no Prestige: their research, build, upgrades and gold levels. */
-export const PRESTIGE_FREE: ReadonlySet<string> = new Set(['War Room', 'Contracts Office', 'Arsenal', 'Warehouse']); // point 1482 (the designer: "warehouse shouldnt cost prestige")
-/** Point 1289, point 1447: a building whose every purchase holds no Prestige (the Prestige buildings and PRESTIGE_FREE). */
-export const costsNoPrestige = (name: string): boolean => isPrestigeBuilding(name) || PRESTIGE_FREE.has(name);
+/** D-1103 point 1635 (the designer, 2026-12-17: "only production should cost prestige."): a purchase costs Prestige only at a gatherer or a
+ *  workshop: every other building (the Embassy and the Market too) is built, upgraded and gold-levelled for gold and goods alone. It
+ *  replaces points 1267, 1289, 1447, 1482 and 1634's lists of free buildings. */
+export const costsPrestige = (name: string): boolean => ['Gatherers', 'Workshops'].includes(BUILDINGS[name]?.category ?? '');
 /** Production runs first (gatherers, then workshops), then the rest, in ledger order: never by grid position (D-0317). */
 export const WORK_ORDER: string[] = [
   ...LEDGER.buildings.filter(b => b.category === 'Gatherers'), ...LEDGER.buildings.filter(b => b.category === 'Workshops'),
@@ -364,20 +363,10 @@ export function buildCost(name: string): Cost {
 }
 
 /** D-0307: every node past Build costs Prestige plus goods and gold; a repeatable node's next copy only (balance.md). */
-/** D-1103 point 1267 (the designer: "pls change it so all thrall buildings doesnt require prestige ... thrall heavy companies to be at
- *  disadvantage due to needing extra prestige compared to merc only", "or just chagne it so only BUILDING them needs prestige, the upgrades
- *  dont"), then "i think you should change so ALL morale and terror building upgrades no longer cost prestige.", and on Claude's list
- *  ("agree with your prestige stuffs"): what a company spends on its own people (housing, needs and dreads, getting and training people), the
- *  merc side and the thrall side alike, holds no Prestige: every Morale and Captives building, the Inn and both training grounds. Their
- *  upgrades, places, items and cells cost none; their research still does. What every company shares (production, Prestige, quest and
- *  trade buildings) still costs Prestige. */
-const PEOPLE_BUILDINGS = new Set(['Inn', 'Training Ground', 'Training Pit']);
-export const holdsNoPrestige = (building: string): boolean => ['Morale', 'Captives'].includes(BUILDINGS[building]?.category ?? '') || PEOPLE_BUILDINGS.has(building);
-/** Points 1267, 1447, 1634: past its build a building of these costs no Prestige: upgrades, places, items and gold levels alike. */
-export const upgradesNoPrestige = (building: string): boolean => holdsNoPrestige(building) || costsNoPrestige(building);
+/** D-1103 point 1635: past its build too, only a production building's purchase holds Prestige. */
 export function nodeCost(building: string, n: NodeDef, copies: number): Cost {
   const cost = nodeCostAt(building, n, copies);
-  return upgradesNoPrestige(building) ? { ...cost, prestige: 0 } : cost; // point 1447: and PRESTIGE_FREE // D-1103 point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
+  return costsPrestige(building) ? cost : { ...cost, prestige: 0 };
 }
 function nodeCostAt(building: string, n: NodeDef, copies: number): Cost {
   const pr = P.prestige, c = P.base.cost;
@@ -449,17 +438,17 @@ export function boostGoods(name: string): string[] {
 /** D-0549, D-1018, D-1023: a good's gold-level Effectiveness at a building after `copies` levels: pct a level (never dimmed: gold only). */
 export const boostPct = (copies: number): number => P.base.goldBranch.pct * Math.max(0, copies);
 /** D-0549, D-1018: the next gold level's cost on a production good: goldLevelCost's gold, no Prestige; never goods; no cap. */
-export const boostCost = (good: string, copies: number): Cost => ({ ...goldLevelCost(copies, false), tier: GOODS[good]?.tier ?? 1 });
+export const boostCost = (good: string, copies: number): Cost => ({ ...goldLevelCost(copies), tier: GOODS[good]?.tier ?? 1 });
 
 // ------------------------------------------------------------ gold levels elsewhere (D-0491, D-1018)
 
 /** D-0491, D-1018: a building with one gold level for the whole building: neither production (its gold levels are per good) nor housing (no effectiveness). */
 export const hasGoldBranch = (name: string): boolean => !!BUILDINGS[name] && !isProduction(name) && hasEff(name) && name !== P.inventory.building && name !== P.items.building && name !== MARKET; // point 1294: the Market has only its tier steps; D-0968: the Warehouse has no output for a gold level to raise; D-0978: nor the Arsenal
-/** D-0491, D-1018: the next gold level's cost (one system): gold (P.base.goldBranch's first price, one tier-4 purchase, each next
- *  ×growth) and, on a non-production building (`prestige`), Prestige held too (its first, each next +prestigeStep: linear); never goods. */
-export function goldLevelCost(levels: number, prestige = true): Cost {
+/** D-0491, D-1018: the next gold level's cost (one system): gold alone (P.base.goldBranch's first price, one tier-4 purchase, each next
+ *  ×growth); never goods, and never Prestige (D-1103 point 1635). */
+export function goldLevelCost(levels: number): Cost {
   const g = P.base.goldBranch;
-  return { prestige: prestige ? g.prestige + g.prestigeStep * Math.max(0, levels) : 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], tier: g.fromTier };
+  return { prestige: 0, gold: Math.round(g.baseGold * Math.pow(g.growth, Math.max(0, levels))), wp: 0, materials: [], tier: g.fromTier };
 }
 /** The cap on a building's gold levels at its tier: a Prestige building P.base.goldBranch.prestigeCap a named step it stands at
  *  (Build the first; the brief's settled lean, so endless gold never buys endless Prestige, D-0453); null: no cap. */

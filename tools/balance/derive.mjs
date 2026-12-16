@@ -808,7 +808,7 @@ function deriveOnce(C) {
   for (const b of C.buildings) {
     // the research holds the Prestige, the Build takes the price; a building researched at the start (the engine's START_RESEARCH: the
     // Library) holds none, its Build still bought (the audit, 2026-12-09)
-    if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', !(C.startResearch ?? []).includes(b.name) && !b.prestige); // D-1103 point 1289: a Prestige building's research holds none
+    if (!starts.has(b.name)) add(b.name, 'research + build', b.buildHalf ?? tierHalf(b.buildTier), 'build', !(C.startResearch ?? []).includes(b.name) && b.holdsPrestige); // D-1103 point 1635: only a production building's research holds Prestige
     for (const n of b.nodes) {
       // a need's (dread's) items and servings are one-time purchases like any other (the designer, 2026-11-19: "the goods should be one
       // time purchases right?"); counted in their own column. They hold Prestige as the engine's nodeCost has it (items yes,
@@ -822,10 +822,8 @@ function deriveOnce(C) {
       // outside the table like the ladder's prizes (R41), and its +10% outside the split (R17). Counted, it made T4's 42 copies 42 T4
       // purchases (T4 143 -> 184, its weeks a level 94.9 -> 272)
       if (n.id === 'special:T5') continue;
-      // the engine's nodeCost: the Arsenal's items hold none (D-0978), nor the cosmetic Kin notices (D-1068), nor any purchase in a building a
-      // company spends on its own people, every Morale and Captives building, the Inn, the Training Ground and the Training Pit (D-1103 point
-      // 1267, base/tree.ts holdsNoPrestige, the dump's holdsPrestige); their research still holds (the 'research + build' line above)
-      const holds = b.holdsPrestige && b.name !== C.P.items.building && !/^special:(Kin|Sharp|Exact) notice$/.test(n.id);
+      // the engine's nodeCost: only a production building's purchases hold Prestige (D-1103 point 1635, the dump's holdsPrestige)
+      const holds = b.holdsPrestige;
       if (n.kind === 'room') { if (b.name === 'Dormitory') for (const L of D.roomLevels) add(b.name, n.label, tierHalf(Math.max(tierOf(L), b.buildTier)), 'room', false); else for (let t = 1; t <= 4; t++) add(b.name, n.label, tierHalf(Math.max(t, b.buildTier)), 'room', false); continue; } // every room the manpower row asks; a cell a tier (the thrall company is optional); a room is TX (D-1165)
       if (n.max == null) continue; // an unlimited Job's places: counted from the producers row below (D-1066)
       const copies = n.id === 'special:decay' ? T.UNLIMITED_COUNT : n.max;
@@ -1101,7 +1099,7 @@ function deriveOnce(C) {
   // ---------------------------------------------------------- 9. prices: one a half-tier (goods included), by kind (D-1165)
   // the materials a purchase of each half pays by line: its goods part over the line's half's materials, in units of each
   D.cost.materials = Array.from({ length: HALVES }, (_, h) => Object.entries(LINES).map(([line, l]) => ({ line, mats: l.halves[h].map(g => ({ good: g, units: r2(D.cost.half[h][0] / l.halves[h].length / val(g)) })) })));
-  D.goldLevel = { first: D.priceGold[3], growth: T.GOLD_LEVEL_GROWTH, prestige: pr.purchase[3], prestigeStep: Math.round(pr.purchase[3] / 2), threeCost: Math.round(D.priceGold[3] * (1 + T.GOLD_LEVEL_GROWTH + T.GOLD_LEVEL_GROWTH ** 2)) };
+  D.goldLevel = { first: D.priceGold[3], growth: T.GOLD_LEVEL_GROWTH, threeCost: Math.round(D.priceGold[3] * (1 + T.GOLD_LEVEL_GROWTH + T.GOLD_LEVEL_GROWTH ** 2)) };
 
   // ---------------------------------------------------------- 10. the opening (R24-R26, R80): the T1 ledger by good, the Lv 1-2 shortfall
   // (designer: "the level 1/2 part should be smoothed out by starting stock/gold"). A physical ledger of what a company that plays the table

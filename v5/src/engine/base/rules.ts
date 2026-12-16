@@ -11,7 +11,7 @@ import { T5_NODE } from '../factions/keys';
 import { tieWork } from '../relations';
 import { uniqueBonus } from './bonus';
 import { effParts } from '../events/read';
-import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsNoPrestige, holdsNoPrestige, treeOf, type Cost } from './tree';
+import { BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, baseSlots, copyTier, goodValue, hasEff, isHousing, isPrestigeBuilding, costsPrestige, treeOf, type Cost } from './tree';
 
 // ------------------------------------------------------------ the base's own goods (E-0039 round 2)
 
@@ -42,9 +42,8 @@ export const prestigeFree = (s: GameState): number => s.base.prestige.held - pre
  *  covers a cost; a cost of 0 is always covered, even with Prestige held under the in-use list (free below 0). */
 export const prestigeCovers = (cost: number, free: number): boolean => cost <= 1e-9 || cost <= free + 1e-9;
 
-/** D-1103 points 1037, 1289: a Prestige building's entry (its research, upgrades, gold levels) holds no Prestige. */
-// point 1447: and PRESTIGE_FREE; point 1634: a people building's upgrades and gold levels too, so one bought before gives its Prestige back
-const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => costsNoPrestige(e.building) || (e.kind !== 'research' && holdsNoPrestige(e.building));
+/** D-1103 point 1635: an entry outside production (bought while it still cost some) holds no Prestige. */
+const shielded = (e: GameState['base']['prestige']['entries'][number]): boolean => !costsPrestige(e.building); // point 1635
 /** What a shortfall is read against: the Prestige in use (point 1291: nothing dims, so every entry counts alike). */
 export const prestigeDimmable = (s: GameState): number => prestigeInUse(s);
 

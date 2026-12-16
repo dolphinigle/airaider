@@ -20,7 +20,7 @@ import {
 import { bark } from '../quest/dialogue';
 import { huntOrbs, isOrb, itemKey, itemName } from '../inventory';
 import { BUILDING_NAMES_DATA } from '../data/names';
-import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsNoPrestige, upgradesNoPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
+import { autoNodeName, BEDS_NODE, PLACE_NODE, RELIQUARY, hasPlaceNode, placeName, NEED_OF, autoNodeCost, baseSlots, boostCost, boostGoods, buildCost, copyTier, goldLevelCap, goldLevelCost, goodValue, hasEff, hasGoldBranch, bedWord, isHousing, isPrestigeBuilding, costsPrestige, isProduction, nodeCost, researchDepth, treeOf, unitWork, nodeRecipes, recipeText, type Cost, type NodeDef } from './tree';
 import { TRAINING, applyLessonCommand, awayNow, isTrainer, lessonFor, lessonsFor, taughtStudents, trainingChoices } from './training';
 import { accessLock, accessView, goodAccess, holdNobody, setGoodAccess, goodLevel, hasAccess, healFeeText, levelCap, needItems, startItems, needServing, prestigeSources, projectedPrestigeWp, rationItems, servedItems, unlockedGoods } from './week';
 import { figText, toggleCap, toggleLevel, toggleText } from './wp';
@@ -65,7 +65,7 @@ export const buildable = (s: GameState): string[] =>
 
 /** D-0307: research costs Prestige only: one Prestige price a tier (P.prestige.purchase, balance-numbers.md "Time"), read at the building's build tier. */
 export function researchCost(_s: GameState, id: string): number {
-  if (costsNoPrestige(id)) return 0; // D-1103 point 1447: and the War Room, Contracts Office, Arsenal; point 1289 (the designer, 2026-12-09: "prestige buildings should not cost prestige to build/upgrade, otherwise they can lock you in a death spiral")
+  if (!costsPrestige(id)) return 0; // D-1103 point 1635
   return P.prestige.purchase[nodeBuildTier(id) - 1] ?? 0;
 }
 /** D-1192 (D-1103 points 778, 796): the build menu's one purchase: the build's goods and gold (buildCost) and, until the building is
@@ -76,7 +76,8 @@ export const buildPrice = (s: GameState, name: string): Cost => ({ ...buildCost(
 export function buildGate(s: GameState, name: string): string | null {
   if (s.base.buildings[name]) return 'built';
   if (!buildable(s).includes(name)) return `after the ${(RESEARCH_NODES[name]?.parents ?? []).filter(x => !s.base.research.includes(x)).join(' or the ') || 'parent building'}`;
-  if (buildPrice(s, name).prestige > 0 && !libraryOpen(s)) return firstPrestigeText; // D-0300, D-0307, D-1136
+  // D-0300, D-0307, D-0352, D-1103 point 557: every other building waits for the first Prestige building, whether or not it costs Prestige (point 1635)
+  if (!isPrestigeBuilding(name) && !s.base.research.includes(name) && !libraryOpen(s)) return firstPrestigeText;
   if (s.base.prestige.entries.some(e => e.kind === 'research' && e.building === name && e.disabled)) return 'its Prestige is switched off';
   if (!firstSlotFor(s, name)) return name === 'Mine' ? 'needs an open dug slot' : !placeWhy(name, { col: 0, floor: 1 }) ? OPEN_SLOT : placeWhy(name, { col: 0, floor: -1 }) ? 'needs an open ground-floor slot' : 'needs an open ground-floor or dug slot'; // the Port: the ground floor or below (D-1103 point 1268) // D-1200: a building goes only into an open slot
   return null;
@@ -206,16 +207,16 @@ export function goldLevelView(s: GameState): GoldLevelView[] {
   for (const name of BUILDING_NAMES) {
     const b = s.base.buildings[name];
     if (!b || !hasGoldBranch(name)) continue;
-    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels, !upgradesNoPrestige(name)); // points 1289, 1447, 1634
+    const levels = b.goldLevels ?? 0, cap = goldLevelCap(name, b.tier), cost = goldLevelCost(levels);
     const sh = shortOf(s, cost);
-    const blocked = !libraryOpen(s) ? firstPrestigeText : b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
+    const blocked = b.tier < P.base.goldBranch.fromTier ? goldLevelGate : cap != null && levels >= cap ? 'capped' : sh.length ? `short of ${sh.join(' and ')} (${costText(cost, s)}; ◆${prestigeFree(s)} free, ${s.gold} g)` : null;
     out.push({ building: name, levels, cap, cost, blocked, id: goldLevelId(name) });
   }
   return out;
 }
 function goldLevelChoices(s: GameState): Choice[] {
   return goldLevelView(s).filter(v => !v.blocked).map(v => ({
-    id: v.id, label: `Gold level ${v.levels + 1} at ${v.building} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ◆${v.cost.prestige} held + ${v.cost.gold} g)`,
+    id: v.id, label: `Gold level ${v.levels + 1} at ${v.building} (+${Math.round(P.base.goldBranch.pct * 100)}% its output; ${v.cost.gold} g)`,
     group: 'boost', cmd: { t: 'goldLevel', building: v.building }, preview: { gold: v.cost.gold, prestige: v.cost.prestige, freeAfter: prestigeFree(s) - v.cost.prestige, levels: v.levels, cap: v.cap },
   }));
 }

@@ -176,7 +176,7 @@ describe('loop.md "The opening"', () => {
     expect(s.gold - c.gold).toBeGreaterThanOrEqual(4 * w);
     expect(s.stock.wood! * 1).toBeGreaterThanOrEqual(c.wp); // wood is 1 WP a unit
   });
-  it('the staffed Library\'s own Prestige covers the Mess Hall\'s Prestige after the first week (D-0363: a standing base holds none; D-1192: it is part of its build)', () => {
+  it('the staffed Library\'s own Prestige covers the Farm\'s Prestige after the first week, and the Mess Hall costs none (D-1103 point 1635 (D-0363: a standing base holds none; D-1192: it is part of its build)', () => {
     let s = by(newGame({ seed: 1 }), 'skip');
     expect(s.base.prestige.held).toBe(0);
     expect(buildBuy(s, 'Mess Hall')).toMatchObject({ state: 'locked', choice: null }); // closed before the Library
@@ -188,6 +188,7 @@ describe('loop.md "The opening"', () => {
     s = step(s, choices(s).find(c => c.cmd.t === 'assign' && c.cmd.unit === scribe.id)!.cmd).state;
     s = by(s, 'back');
     for (const id of ['end', 'next', 'skip']) s = by(s, id);
-    expect(buildBuy(s, 'Mess Hall').chips.find(c => c.kind === 'prestige')).toMatchObject({ short: false });
+    expect(buildBuy(s, 'Farm').chips.find(c => c.kind === 'prestige')).toMatchObject({ short: false });
+    expect(buildBuy(s, 'Mess Hall').chips.some(c => c.kind === 'prestige')).toBe(false);
   });
 });

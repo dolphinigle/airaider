@@ -29,8 +29,6 @@ export function writes(D, C) {
     { path: 'base.goldBranch.pct', value: D.eff.goldLevelPct, cite: `${doc('effectiveness')}: a gold level (D-1023)` },
     { path: 'base.goldBranch.baseGold', value: D.goldLevel.first, cite: `${doc('effectiveness')}: the first gold level costs one T4 purchase` },
     { path: 'base.goldBranch.growth', value: D.goldLevel.growth, cite: `${doc('effectiveness')}: each next gold level` },
-    { path: 'base.goldBranch.prestige', value: D.goldLevel.prestige, cite: `${doc('effectiveness')}: off production a gold level holds the T4 Prestige price` },
-    { path: 'base.goldBranch.prestigeStep', value: D.goldLevel.prestigeStep, cite: `${doc('effectiveness')}: each next half of it more` },
     { path: 'base.tile.goldBase', value: D.tile.base, cite: `${doc('misc')}: D-1066's formality price: a tile's own week of work at Lv 1 (1 base WP x WP_TO_GOLD)` },
     { path: 'base.tile.goldStep', value: D.tile.step, cite: `${doc('misc')}: D-1066: TILE_STEP_GOLD more a tile` },
     { path: 'base.slotCopyTiers', value: D.slotCopyTiers, cite: `D-1066, the designer: "actually for worker slot it should be T1 T1 T1 T2 T2 T3 T3 T4 T4 T5..." (T5 not made: T4, as the designer's "just put T4"): the tiers of the levels in base.cost.slotCopy` },

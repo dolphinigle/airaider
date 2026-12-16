@@ -16,7 +16,7 @@ function game(): GameState {
 }
 /** An entry holding far more Prestige than the base holds: in use over held, so it would dim. */
 function overspend(s: GameState): void {
-  s.base.prestige.entries.push({ id: 'test', kind: 'upgrade', building: 'Test', node: null, label: 'Test upgrade', cost: 500, disabled: false, eff: 1, week: s.week });
+  s.base.prestige.entries.push({ id: 'test', kind: 'upgrade', building: 'Smithy', node: null, label: 'Test upgrade', cost: 500, disabled: false, eff: 1, week: s.week });
 }
 /** One week's recount, as resolveWeek's step 3b runs it, at week `w`. */
 function week(s: GameState, w: number, ev: GameEvent[] = []): GameEvent[] {
