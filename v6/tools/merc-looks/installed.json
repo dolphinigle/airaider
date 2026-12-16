@@ -5209,6 +5209,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/unorthodox-magic-2"
   },
+  "dragonkin-woman/unorthodox-magic-4": {
+    "base": "img/units/shared/dragonkin-woman/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 179.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/unorthodox-magic-4"
+  },
   "dragonkin-woman/unorthodox-magic-5": {
     "base": "img/units/shared/dragonkin-woman/unorthodox-magic-5",
     "canvas": "v3",
@@ -5232,6 +5240,14 @@
     "drawnCm": 174.0,
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/unorthodox-melee-2"
+  },
+  "dragonkin-woman/unorthodox-melee-4": {
+    "base": "img/units/shared/dragonkin-woman/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 162.5,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/unorthodox-melee-4"
   },
   "dragonkin-woman/unorthodox-melee-5": {
     "base": "img/units/shared/dragonkin-woman/unorthodox-melee-5",
@@ -5313,6 +5329,14 @@
     "portraitReview": "pending",
     "source": "E-0450:dragonkin-woman/unorthodox-spirit-6"
   },
+  "dragonkin-woman/weapon-and-shield-4": {
+    "base": "img/units/shared/dragonkin-woman/weapon-and-shield-4",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 162.89389428747964,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/dragonkin-woman/weapon-and-shield-4"
+  },
   "dragonkin-woman/weapon-and-shield-5": {
     "base": "img/units/shared/dragonkin-woman/weapon-and-shield-5",
     "canvas": "v3",
@@ -5347,6 +5371,14 @@
     "cm": 177,
     "drawnCm": 177.0,
     "source": "E-0450:easterner-man/alchemy-5"
+  },
+  "easterner-man/animal-companion-4": {
+    "base": "img/units/shared/easterner-man/animal-companion-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 162.4607386548251,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/animal-companion-4"
   },
   "easterner-man/animal-handling-1": {
     "base": "img/units/easterner-man/animal-handling",
@@ -5471,6 +5503,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/crossbow-4"
   },
+  "easterner-man/crossbow-5": {
+    "base": "img/units/shared/easterner-man/crossbow-5",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 178.9996096581721,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/crossbow-5"
+  },
   "easterner-man/crossbow-6": {
     "base": "img/units/shared/easterner-man/crossbow-6",
     "canvas": "v3",
@@ -5547,6 +5587,22 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/draconic-5"
   },
+  "easterner-man/draconic-6": {
+    "base": "img/units/shared/easterner-man/draconic-6",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 150.29223490119676,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/draconic-6"
+  },
+  "easterner-man/dual-wield-4": {
+    "base": "img/units/shared/easterner-man/dual-wield-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 171.92800874015296,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/dual-wield-4"
+  },
   "easterner-man/dual-wield-5": {
     "base": "img/units/shared/easterner-man/dual-wield-5",
     "canvas": "v3",
@@ -5579,6 +5635,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/elemental-magic-3"
   },
+  "easterner-man/elemental-magic-4": {
+    "base": "img/units/shared/easterner-man/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 184.99831819710727,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/elemental-magic-4"
+  },
   "easterner-man/elemental-magic-6": {
     "base": "img/units/shared/easterner-man/elemental-magic-6",
     "canvas": "v3",
@@ -5594,6 +5658,14 @@
     "drawnCm": 151.74506828528072,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/fae-2"
+  },
+  "easterner-man/fae-4": {
+    "base": "img/units/shared/easterner-man/fae-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 169.24423694193172,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/fae-4"
   },
   "easterner-man/fae-5": {
     "base": "img/units/shared/easterner-man/fae-5",
@@ -5619,6 +5691,14 @@
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/faith-3"
   },
+  "easterner-man/faith-4": {
+    "base": "img/units/shared/easterner-man/faith-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 162.0701021865729,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/faith-4"
+  },
   "easterner-man/faith-5": {
     "base": "img/units/shared/easterner-man/faith-5",
     "canvas": "v3",
@@ -5642,6 +5722,14 @@
     "drawnCm": 153.99070835725846,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/fire-magic-5"
+  },
+  "easterner-man/fire-magic-6": {
+    "base": "img/units/shared/easterner-man/fire-magic-6",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 155.89569160997732,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/fire-magic-6"
   },
   "easterner-man/firearm-4": {
     "base": "img/units/shared/easterner-man/firearm-4",
@@ -5698,6 +5786,14 @@
     "drawnCm": 174.99569682712723,
     "portraitReview": "pending",
     "source": "E-0450:easterner-man/holy-4"
+  },
+  "easterner-man/holy-5": {
+    "base": "img/units/shared/easterner-man/holy-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 180.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/easterner-man/holy-5"
   },
   "easterner-man/intimidation-1": {
     "base": "img/units/easterner-man/intimidation",
