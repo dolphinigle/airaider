@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Prestige ladder</title>
+<meta name="claude:search" content="The Prestige ladder of a mercenary company game: every tier with its name, the Prestige it starts at, its quest level, its manpower limit and every reward. A second view lists the tier-up events by map region. Crimson banner with a staircase of tiers. Also called the Prestige tiers, rewards or standings table.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Grenze:wght@600;700&family=Alegreya+Sans:wght@400;500;700;800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#170d10);--ink:light-dark(#24151a,#f3e8e6);--soft:light-dark(#6d565c,#bfa6a8);--line:light-dark(#e6d9da,#3d262c);--red:light-dark(#8a1c30,#8a1c30);--redink:light-dark(#8a1c30,#ff9aa8);--gift:light-dark(#fbe9d2,#402a16);--giftink:light-dark(#6b3c05,#ffd9a3)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+html{scroll-padding-top:72px}
+h1,h2,h3{font-family:Grenze,Georgia,serif;line-height:1.05;margin:0;text-wrap:balance}
+.in{max-width:1240px;margin:auto;padding-inline:max(5vw,16px)}
+header{background:#8a1c30;color:#fff}
+header .in{padding-top:clamp(28px,4vw,52px)}
+h1{font-size:clamp(34px,5vw,52px)}
+header p{max-width:62ch;margin:12px 0 0;font-size:18px}
+#stairs{display:flex;align-items:flex-end;height:clamp(170px,26vw,290px);margin-top:20px;gap:2px}
+#stairs a{flex:1;background:#f4b860;color:#4a0d19;text-decoration:none;text-align:center;font:700 clamp(11px,1.5vw,17px)/1 Grenze,serif;padding-top:6px;overflow:hidden}
+#stairs a:hover,#stairs a:focus-visible{background:#fff}
+#stairs a.l{background:#a8394c;color:#ffd5da}
+nav{position:sticky;top:0;z-index:2;background:var(--bg);border-bottom:1px solid var(--line)}
+nav .in{display:flex;flex-wrap:wrap;gap:8px;padding-block:10px;align-items:center}
+button,select{font:500 16px/1.2 "Alegreya Sans",system-ui,sans-serif;min-height:44px;padding:8px 14px;border-radius:6px;border:1px solid var(--line);background:var(--bg);color:var(--ink);cursor:pointer}
+button[aria-pressed=true]{background:var(--red);border-color:var(--red);color:#fff}
+:focus-visible{outline:3px solid #f4b860;outline-offset:2px}
+.gap{margin-left:auto;color:var(--soft)}
+main{padding-block:clamp(24px,3vw,44px) 64px}
+h2{font-size:32px;margin-bottom:10px}
+.note{max-width:70ch;margin:0 0 20px}
+.rule{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:6px 28px;margin:0 0 30px;padding:0;list-style:none}
+.rule b{display:block;font:700 22px/1.2 Grenze,serif;color:var(--redink)}
+.t{display:grid;grid-template-columns:minmax(0,15rem) minmax(0,1fr);gap:8px 28px;padding-block:18px;border-top:1px solid var(--line)}
+.t h3{font-size:26px}
+.t .num{color:var(--redink);font:700 17px/1.3 "Alegreya Sans",sans-serif}
+.facts{margin:6px 0 0;color:var(--soft);font-size:16px}
+.gift{background:var(--gift);color:var(--giftink);padding:10px 14px;border-radius:6px;margin:0}
+.gift b{font-weight:800}
+.steps{margin:8px 0 0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,21rem),1fr));gap:3px 24px}
+.steps li{display:grid;grid-template-columns:4.4rem minmax(0,1fr);gap:8px}
+.steps i{font-style:normal;color:var(--soft);font-variant-numeric:tabular-nums}
+.big{font-weight:700}.mp{color:var(--redink);font-weight:700;white-space:nowrap}
+.evs{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));gap:12px 28px;margin-top:10px}
+.evs h4{font:700 20px/1.2 Grenze,serif;margin:0 0 3px}.evs p{margin:0;max-width:60ch}
+[hidden]{display:none!important}
+@media(max-width:700px){.t{grid-template-columns:minmax(0,1fr)}.gap{margin-left:0;width:100%}}
+</style></head><body>
+<header><div class="in"><h1>The Prestige ladder: one tier for each quest level</h1>
+<p>Twenty-one tiers are open. Tier 8 means level 8 quests, whatever level your squad is. Tiers 22 to 30 wait for the late game.</p>
+<div id="stairs" aria-label="Tiers 1 to 30, jump to one"></div></div></header>
+<nav><div class="in"><button id="b-ladder">Ladder and rewards</button><button id="b-events">Tier-up events</button>
+<select id="region" aria-label="Map region"></select>
+<span class="gap">Names</span><button id="n-a">A: a name each</button><button id="n-b">B: four ranks</button></div></nav>
+<main class="in">
+<section id="ladder-view"><h2>What sets a tier</h2>
+<p class="note">Every tier is one row of the Core Balancing Table. Change the table and the ladder follows.</p>
+<ul class="rule"><li><b>Quest level</b>Tier 12 plays row 12. Quests, raids, contracts, the Broker and event gifts all use it.</li>
+<li><b>Prestige needed</b>What a company on that row is expected to hold. The tier opens about half a level early.</li>
+<li><b>Manpower</b>The limit climbs to the row's manpower, one at a time. Every tier from 3 up starts with +1.</li>
+<li><b>Reward size</b>Boxes and small rewards are worth a share of that row's weekly income.</li></ul>
+<p class="note">Limits shown are for Hard. Normal has 1 more, Easy 2 more.</p>
+<div id="rows"></div></section>
+<section id="events-view" hidden><h2 id="evh"></h2>
+<p class="note">Reaching a tier queues its event for the next free week. The game picks one of the two written for your fort's region, and the gift comes with it. If two tiers come at once, their events come one week after the other.</p>
+<div id="evs"></div></section>
+</main>
+<script>{
+const D=/*DATA*/null,$=i=>document.getElementById(i);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const REG={'north-west':'North-west: Wolfkin forest','north':'North: Northern snow lands','north-east':'North-east: Elven woods','west':'West: the Western Kingdom','centre':'Centre: the dragonkin mountain','east':'East: the Eastern Empire','south-west':'South-west: the orc plains','south':'South: the Southern Isles','south-east':'South-east: the catfolk desert'};
+const R=['Sellswords','Veterans','Champions','Warlords'];
+let set='a',view='ladder',reg='west';
+try{const k=JSON.parse(localStorage.getItem('ladder')||'{}');set=k.set==='b'?'b':'a';if(REG[k.reg])reg=k.reg}catch(e){}
+const name=t=>set==='a'?t.name:t.n>20?t.name:R[Math.floor((t.n-1)/5)]+' Tier '+((t.n-1)%5+1);
+const cap=s=>s.charAt(0).toUpperCase()+s.slice(1);
+const mp=x=>x.mp?` <span class="mp">+${x.mp} manpower</span>`:'';
+$('region').innerHTML=Object.keys(REG).map(r=>`<option value="${r}">${REG[r]}</option>`).join('');
+$('stairs').innerHTML=Array.from({length:30},(_,i)=>`<a href="#tier-${i+1}" class="${i>20?'l':''}" style="height:${8+i*92/29}%">${i+1}</a>`).join('');
+const gift=t=>t.start?`<p class="gift"><b>${t.n>20?'Reward':'Event gift'}:</b> ${esc(cap(t.start.r))}${t.start.mp?'':'. No manpower on this one'}</p>`:'<p class="gift">Where every company starts.</p>';
+function draw(){
+ $('rows').innerHTML=D.tiers.map(t=>`<article class="t" id="tier-${t.n}"><div><span class="num">Tier ${t.n} · Lv ${t.n} quests</span><h3>${esc(name(t))}</h3><p class="facts">${t.at?'From ◆'+t.at.toLocaleString('en'):'From the start'}<br>Manpower limit ${t.limit}${t.start&&t.start.mp?' <span class="mp">(+'+t.start.mp+')</span>':''}<br>Table row ${t.n}: manpower ${t.key.mp.toFixed(1)}, ${t.key.quest.toLowerCase()} quests</p></div><div>${gift(t)}<ul class="steps">${t.steps.map(s=>`<li><i>◆${s.at.toLocaleString('en')}</i><span class="${s.big?'big':''}">${esc(cap(s.r))}${mp(s)}</span></li>`).join('')}</ul></div></article>`).join('')
+ +`<article class="t" id="tier-22"><div><span class="num">Tiers 22 to 30</span><h3>Locked</h3></div><p style="margin:0">${D.locked.map(esc).join(', ')}. Shown on the ladder, opened with the late game.</p></article>`;
+ $('evh').textContent=REG[reg];
+ $('evs').innerHTML=D.tiers.filter(t=>t.n>1&&t.n<21).map(t=>`<article class="t" id="ev-${t.n}"><div><span class="num">Tier ${t.n}</span><h3>${esc(name(t))}</h3></div><div>${gift(t)}<div class="evs">${D.ev.filter(e=>e[0]===reg&&e[1]===t.n).map(e=>`<div><h4>${esc(e[2])}</h4><p>${esc(e[3].replace(/\{tier\}/g,name(t)))}</p></div>`).join('')}</div></div></article>`).join('');
+ $('ladder-view').hidden=view!=='ladder';$('events-view').hidden=view!=='events';$('region').hidden=view!=='events';$('region').value=reg;
+ for(const[i,on]of[['b-ladder',view==='ladder'],['b-events',view==='events'],['n-a',set==='a'],['n-b',set==='b']])$(i).setAttribute('aria-pressed',on);
+ try{localStorage.setItem('ladder',JSON.stringify({set,reg}))}catch(e){}
+}
+function route(){const h=location.hash.slice(1),m=/^tier-(\d+)$/.exec(h);view=h==='events'?'events':'ladder';draw();if(m){const e=$('tier-'+Math.min(22,+m[1]));if(e)e.scrollIntoView()}}
+$('b-ladder').onclick=()=>{location.hash='ladder';view='ladder';draw()};$('b-events').onclick=()=>{location.hash='events';view='events';draw()};
+$('n-a').onclick=()=>{set='a';draw()};$('n-b').onclick=()=>{set='b';draw()};
+$('region').onchange=e=>{reg=e.target.value;draw()};
+addEventListener('hashchange',route);route();
+}</script></body></html>

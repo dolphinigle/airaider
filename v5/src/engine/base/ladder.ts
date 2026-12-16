@@ -39,8 +39,10 @@ export const rungAt = (k: number): number => {
   const t = P.prestige.ladder.rungs, n = t.length, last = t[n - 1]![0];
   return k < n ? t[k]![0] : last + (k - n + 1) * Math.max(1, last - (t[n - 2]?.[0] ?? 0));
 };
-/** D-0815: the manpower rung k adds to the limit, from the table (the last row's past it). */
-export const rungManpower = (k: number): number => { const t = P.prestige.ladder.rungs; return t[Math.min(k, t.length - 1)]![1]; };
+/** D-0815: the table's manpower at row k (the last row's past it). */
+const rowManpower = (k: number): number => { const t = P.prestige.ladder.rungs; return t[Math.min(k, t.length - 1)]![1]; };
+/** D-0815: the manpower rung k adds to the limit. D-1103 point 1606: it moves with the big prize (srcRung), so a tier's first rung carries both. */
+export const rungManpower = (k: number): number => rowManpower(srcRung(k));
 /** D-0815: the overall manpower limit with `rungs` rungs paid: P.prestige.manpower.base + each paid rung's manpower. */
 /** The manpower limit with `rungs` paid; given the game, its difficulty's extra (D-1103 point 1212: Easy +2, Normal +1, Hard none). */
 export function manpowerAt(rungs: number, s?: Pick<GameState, 'difficulty'>): number {
@@ -51,7 +53,7 @@ export function manpowerAt(rungs: number, s?: Pick<GameState, 'difficulty'>): nu
 
 /** D-1103 point 1358 (the designer: "there should be a RUNG for every manpower limit increase ... the big rewards should all coincide
  *  with manpower changes"): a main rung adds manpower (rung 0, the opening's bait, is one); the rest are sub rungs paying a consumable. */
-export const isMainRung = (k: number): boolean => k < P.prestige.ladder.rungs.length && rungManpower(k) > 0;
+export const isMainRung = (k: number): boolean => k < P.prestige.ladder.rungs.length && rowManpower(k) > 0;
 /** D-1103 point 1362 (the designer: "the one that gives you a 4* recruit at start should be its own prestige tier too, something you get at
  *  week 3-4"): the first recruit's own rung, a sub rung by its manpower; it and the main rungs pay prizes. */
 export const isRecruitRung = (k: number): boolean => k === P.prestige.ladder.recruitRung;
@@ -73,7 +75,8 @@ const withDecor = (r: Rung, n: number): Rung => (n < DECOR.length ? { ...r, deco
 
 /**
  * D-1103 point 1604: each tier's event brings its tier's big prize: the rung a tier starts on and the first prize rung of that tier swap
- * rewards (none moves more than a few rungs; tier 2 has no prize rung). The manpower stays on its rung.
+ * rewards (none moves more than a few rungs; tier 2 has no prize rung). Point 1606: the prize's +1 manpower moves with it (point 1358: "the big rewards should all coincide
+ * with manpower changes"), so every tier from 3 on starts with +1 manpower.
  */
 const swaps = (): Map<number, number> => {
   const m = new Map<number, number>(), T = P.prestige.standings, big = (j: number): boolean => isMainRung(j) || isRecruitRung(j);

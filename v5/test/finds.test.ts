@@ -77,7 +77,7 @@ describe('D-0426 item 4: drops are gated by the feature and rare', () => {
 describe('D-0426 item 4: the Prestige carrot ladder', () => {
   it('the rungs come from the table (P.prestige.ladder.rungs: the Prestige each needs, the manpower it adds); past its end the last step repeats', () => {
     const t = P.prestige.ladder.rungs, n = t.length, step = t[n - 1]![0] - t[n - 2]![0];
-    for (let k = 0; k < n; k++) { expect(rungAt(k)).toBe(t[k]![0]); expect(rungManpower(k)).toBe(t[k]![1]); }
+    for (let k = 0; k < n; k++) { expect(rungAt(k)).toBe(t[k]![0]); expect(rungManpower(k)).toBe(t[srcRung(k)]![1]); /* point 1606: the +1 moves with the prize */ }
     for (let k = 1; k < n; k++) expect(rungAt(k)).toBeGreaterThan(rungAt(k - 1));
     expect(rungAt(n)).toBe(t[n - 1]![0] + step);
     expect(rungAt(n + 4)).toBe(t[n - 1]![0] + 5 * step);

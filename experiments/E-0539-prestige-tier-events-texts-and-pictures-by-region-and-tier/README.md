@@ -1,0 +1,35 @@
+---
+id: E-0539
+title: prestige tier events: texts and pictures by region and tier
+date: 2026-12-16
+status: running           # planned | running | done | abandoned
+type: lab                 # sim | playtest | lab | judge | research
+question: Do two written events a region a Prestige tier (2-20), each fitting its tier's prize, make every tier-up its own moment?
+verdict:                  # one line, filled in when done: the answer
+decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+commit:                   # the commit or tag of the code it ran on, if any
+---
+
+## Question
+
+The designer: "there should be an event for each prestige upgrade. to keep them varied, vary them by the region ... Have like 2-3 random options per region per prestige tier up to and including prestige 20" (D-1103 point 1604), then "can you do the event thing fast" (point 1606).
+
+## Setup
+
+- **Texts:** `texts-a.txt`, `-b`, `-c`: a region heading, then `tier|title|line`, written by Claude in one go (samples.md's plain voice). Two a region a tier: 342. `{tier}` is the tier's name, always as "the {tier}".
+- **Each fits its tier's prize:** tier 2 a healing potion; 3 the recruit; 4, 6, 11, 16, 19 a relic Unknown; 5, 7, 9, 12, 14, 17, 20 a lootbox (a chest); 8, 10, 13, 15, 18 a captive Unknown. A captive prize pays a recruit while no Prison stands, so those texts fit both; the person's race, and mostly the gender, stays unsaid, and a relic's type too (both are Unknowns). `test/must-events.test.ts` fails when a prize's kind moves.
+- **Build:** `python3 build.py` (18-45 words, no digits, no title twice, two a cell) writes `v5/src/engine/data/tier-events.json`.
+- **The page:** `page.mts` + `page.html` -> `docs/design/prestige-ladder.artifact.html`, https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg.
+- **Pictures:** `scenes.mts` (a Sonnet call a region writes one 50-90 word scene an event), `prompts.py` (E-0516's prompt form), `draw.sh` (Codex on the ChatGPT plan) -> `<id>-t1.webp`.
+
+## Result
+
+342 texts in the game. Pictures: see below.
+
+## Verdict
+
+Waiting on the designer's read.
+
+## Next
+
+The designer's word on the tone, the names and the regions; then the pictures' state here.

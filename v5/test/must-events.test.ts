@@ -1,7 +1,7 @@
 // D-1103 point 1604 (the designer: "there should be an event for each prestige upgrade", "If player upgrades two or more prestige at the same
 // time, these events should fire in sequence for the weeks ("queued")", "in general some events can be queued, the mandatory ones").
 import { describe, expect, it } from 'vitest';
-import { P, eventBanner, newGame, prestigeTierOf, rung, tierAt } from '../src/engine';
+import { P, eventBanner, newGame, prestigeTierOf, rung, rungManpower, tierAt } from '../src/engine';
 import { claimRungs, makeBuilding } from '../src/engine/base';
 import { tiersDoneAt } from '../src/engine/base/ladder';
 import { openMust, TIER_EVENTS } from '../src/engine/events/tiers';
@@ -15,6 +15,16 @@ const must = (s: GameState): string[] => (s.events.log ?? []).filter(p => p.week
 const reach = (s: GameState, n: number): void => { s.base.prestige.held = tierAt(n)!; s.base.prestige.homeHeld = tierAt(n)!; claimRungs(s, [] as GameEvent[]); };
 
 describe('the must-happen events queue', () => {
+  it('every tier from 3 on starts with a big prize and +1 manpower (points 1358, 1606), and the events fit their tier\'s prize', () => {
+    const start = (n: number): number => P.prestige.standings[n - 1]![0] - 1;
+    for (let n = 3; n <= P.prestige.standings.length; n++) { expect(rungManpower(start(n))).toBe(1); expect(rung(start(n)).prize).toBe(true); }
+    // data/tier-events.json was written for these kinds (E-0539): a change here needs its texts rewritten
+    const kinds = Array.from({ length: 19 }, (_, i) => rung(start(i + 2)).kind);
+    const R = 'relicUnknown', B = 'box', C = 'captive';
+    expect(kinds).toEqual(['item', 'recruit', R, B, R, B, C, B, C, R, B, C, B, C, R, B, C, R, B]);
+    for (const r of REGIONS) for (let n = 2; n <= 20; n++) expect(TIER_EVENTS.filter(e => e.region === r && e.tier === n).length).toBeGreaterThanOrEqual(2);
+  });
+
   it('two tiers and the Inn at once: one a week, in order, each once; no list event beside one', () => {
     const s = newGame({ seed: 3 });
     s.week = 12;

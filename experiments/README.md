@@ -417,4 +417,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0536](E-0536-recover-held-merc-and-thrall-sets-after-thrall-production/) | Recover held merc and thrall sets after thrall production | lab | running |  | 2026-12-16 |
 | [E-0537](E-0537-preserve-kislolf-rustlope-current-hideworker-art/) | Preserve Kislolf Rustlope current hideworker art | playtest | done | Preserved Kislolf’s exact wolfkin hideworker set as another Survival/Menacing option with its concept available for inspiration. | 2026-12-16 |
 | [E-0538](E-0538-switch-new-unit-splashes-to-edge-to-edge-painted-scenes/) | Switch new unit splashes to edge to edge painted scenes | lab | done | Six of eight saved sources delivered full-color opaque scenes and transparent portraits. The first complete set passed the game installer checks. | 2026-12-16 |
+| [E-0539](E-0539-prestige-tier-events-texts-and-pictures-by-region-and-tier/) | prestige tier events: texts and pictures by region and tier | lab | running |  | 2026-12-16 |
 <!-- index:end -->

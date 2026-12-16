@@ -57,7 +57,7 @@ Every live page, at claude.ai/artifact/&lt;id&gt;; the same list as one page wit
 | Quest Rework | [R8vjg8Nqgz79xNqdFC8QYB](https://claude.ai/artifact/R8vjg8Nqgz79xNqdFC8QYB) | design/quest-rework.artifact.html |
 | Loot Catalogue | [VdGhCdUWc6PUMQniHyZ3b4](https://claude.ai/artifact/VdGhCdUWc6PUMQniHyZ3b4) | design/loot-catalogue.artifact.html |
 | Inventory System | [GEYcpE5DyhhJgc5nnpkxHd](https://claude.ai/artifact/GEYcpE5DyhhJgc5nnpkxHd) | design/inventory-system.artifact.html |
-| Prestige Ladder Rewards | [B6kPRT6k6rLGPeX2Roezpg](https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg) | design/prestige-ladder.artifact.html |
+| Prestige ladder | [B6kPRT6k6rLGPeX2Roezpg](https://claude.ai/artifact/B6kPRT6k6rLGPeX2Roezpg) | design/prestige-ladder.artifact.html |
 | Unit Effects System | [TNVFvjzDNunAumXZtJTQWR](https://claude.ai/artifact/TNVFvjzDNunAumXZtJTQWR) | design/unit-effects-system.artifact.html |
 | Unit Effects | [FaG48FXj9XuNG9ZTHj7ajj](https://claude.ai/artifact/FaG48FXj9XuNG9ZTHj7ajj) | design/unit-effects.artifact.html |
 | Particle System | [LihtHssQDyXZNB1XMSwJkL](https://claude.ai/artifact/LihtHssQDyXZNB1XMSwJkL) | design/particles.page.html |

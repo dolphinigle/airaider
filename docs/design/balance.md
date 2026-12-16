@@ -693,6 +693,8 @@ No building holds a relic (D-1179); the relic a unit holds carries the whole rel
 
 ### 3.10 The ladder and manpower
 
+**A Prestige tier is a Core Balancing Table row** (D-1103 points 1603, 1606; the designer: "each correspond to a row in the core balancing table, correct?", "prestige is now derived from the core balancing table rows, yea?"; point 1358: "prestige rungs should be DERIVED from the core balancing table, not the other way around"). Tier N = row N: the quests' level, the Prestige it starts at, the manpower limit and the rewards' worth all come from that row; nothing on the ladder is set by hand but the prizes' kinds and stars.
+
 **R77. The manpower limit starts at 5 and climbs a rung at a time to 10 early** (+1 a rung at most, a bigger step spaced over the rungs before it: D-1103 point 1052, "all should give +1, if it used to give +2, just space it out instead"; 10 at ◆40, 7 at Lv 4); from Lv 5 the limit is the manpower row (D-1103 point 1348: the economy is balanced on the limit, the free units inside it, R8), 38 at Lv 21; the endgame's 40 (full T5) goes on the Prestige ladder past Lv 21 (the designer: "We will make it 40 at endgame (ie with full T5 upgrades) but later, for noe just put it at far ends of the prestige after t21").
 - Designer: "game should start with 5 manpower" (D-1081); "... actually lets just use 10 for good number." (D-1161, D-1103 point 648).
 - **Reads:** Lv 1-4 (`MANPOWER_LIMIT` 5 / 6 / 7 / 10), past Lv 4 the row + `MANPOWER_LIMIT_OVER` (0), Lv 21 `MANPOWER_LIMIT_TOP` (38, D-1103 point 1348); the manpower and prestige blocks.
