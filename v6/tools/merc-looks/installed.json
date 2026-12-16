@@ -8647,6 +8647,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/fae-3"
   },
+  "elf-man/fae-4": {
+    "base": "img/units/shared/elf-man/fae-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 175.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/fae-4"
+  },
   "elf-man/fae-5": {
     "base": "img/units/shared/elf-man/fae-5",
     "canvas": "v3",
@@ -8695,6 +8703,22 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/faith-6"
   },
+  "elf-man/fire-magic-4": {
+    "base": "img/units/shared/elf-man/fire-magic-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 190.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/fire-magic-4"
+  },
+  "elf-man/fire-magic-5": {
+    "base": "img/units/shared/elf-man/fire-magic-5",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 170.29772740618944,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/fire-magic-5"
+  },
   "elf-man/fire-magic-6": {
     "base": "img/units/shared/elf-man/fire-magic-6",
     "canvas": "v3",
@@ -8726,6 +8750,14 @@
     "drawnCm": 171.291538198013,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/frost-magic-3"
+  },
+  "elf-man/frost-magic-4": {
+    "base": "img/units/shared/elf-man/frost-magic-4",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 176.67844522968198,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/frost-magic-4"
   },
   "elf-man/holy-2": {
     "base": "img/units/shared/elf-man/holy-2",
@@ -8809,6 +8841,14 @@
     "drawnCm": 175.96101786681103,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/lightning-magic-5"
+  },
+  "elf-man/lightning-magic-6": {
+    "base": "img/units/shared/elf-man/lightning-magic-6",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 183.10392726354334,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/lightning-magic-6"
   },
   "elf-man/lore-1": {
     "base": "img/units/elf-man/lore",
@@ -9007,6 +9047,22 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/single-weapon-2"
   },
+  "elf-man/single-weapon-4": {
+    "base": "img/units/shared/elf-man/single-weapon-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 169.9764389094581,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/single-weapon-4"
+  },
+  "elf-man/single-weapon-5": {
+    "base": "img/units/shared/elf-man/single-weapon-5",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 185.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/single-weapon-5"
+  },
   "elf-man/smithing-1": {
     "base": "img/units/elf-man/smithing",
     "canvas": "stock",
@@ -9062,6 +9118,14 @@
     "drawnCm": 179.1272684559817,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/spirit-nature-2"
+  },
+  "elf-man/spirit-nature-4": {
+    "base": "img/units/shared/elf-man/spirit-nature-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 172.59328255985974,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/spirit-nature-4"
   },
   "elf-man/spirit-nature-5": {
     "base": "img/units/shared/elf-man/spirit-nature-5",
@@ -9495,6 +9559,14 @@
     "portraitReview": "pending",
     "source": "E-0450:elf-man/throwing-6"
   },
+  "elf-man/two-handed-graceful-2": {
+    "base": "img/units/shared/elf-man/two-handed-graceful-2",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 168.9189189189189,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/two-handed-graceful-2"
+  },
   "elf-man/two-handed-graceful-3": {
     "base": "img/units/shared/elf-man/two-handed-graceful-3",
     "canvas": "v3",
@@ -9558,6 +9630,30 @@
     "drawnCm": 178.0,
     "portraitReview": "pending",
     "source": "E-0450:elf-man/unarmed-3"
+  },
+  "elf-man/unarmed-4": {
+    "base": "img/units/shared/elf-man/unarmed-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 175.72633552014995,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/unarmed-4"
+  },
+  "elf-man/unarmed-6": {
+    "base": "img/units/shared/elf-man/unarmed-6",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 167.88852202137784,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/unarmed-6"
+  },
+  "elf-man/unorthodox-magic-4": {
+    "base": "img/units/shared/elf-man/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 179,
+    "drawnCm": 177.9067221370703,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/elf-man/unorthodox-magic-4"
   },
   "elf-man/unorthodox-magic-5": {
     "base": "img/units/shared/elf-man/unorthodox-magic-5",
