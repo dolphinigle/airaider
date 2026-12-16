@@ -926,3 +926,7 @@ The designer (2026-12-16, D-1103 points 1603, 1604), verbatim: "tiers 21-30 are 
 ## FT-105 — v6: every Prestige tier has its own image
 
 The designer (2026-12-16), verbatim: "add todo for v6 -> prestie tigers should have images. but v6" (Prestige tiers; not in v5). Owed in v6: one picture a tier, Unknown to Legendary and the Legends tiers, shown where the tier is (the tier-up, the Prestige screen, the ladder). The names say how famous the company is (D-1103 point 1608), so the pictures should show that fame grow.
+
+## FT-106 — v6: the weather at the base too, seen and heard
+
+The designer (2026-12-16), verbatim: "add todo for v6: weather in base too (background/sound)". Owed in v6: the week's weather shows on the base's background (rain, snow, fog, a storm's light) and is heard there, as it is on the quests.
