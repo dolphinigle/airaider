@@ -16,6 +16,7 @@
 import { P } from '../../params';
 import type { GameEvent, GameState, Merc, PostedEvent } from '../../types';
 import { allUnits, hash, hashPick } from '../../util';
+import { GOODS } from '../../data';
 import { FACTION } from '../../data/factions';
 import NEWS_JSON from '../../data/pools/event-news.json';
 import WHY_JSON from '../../data/pools/event-why.json';
@@ -84,6 +85,11 @@ export function pickTake(s: GameState, e: ListEvent, b: Binding): number {
 /** The weeks within which an event of this star is not dealt again (event-design.md "Repeats"). */
 const repeatWeeks = (star: number): number => (star <= 2 ? P.events.listRepeat.low : P.events.listRepeat.high);
 
+/** D-1103 point 1633 (the designer: "for events that give a specific rss, it should only spawn when the production building eg magic scroll ->
+ *  mage tower -> when the mage twoer is built"): every good the event gives by name is made by a building that stands. */
+export const makesGift = (s: GameState, e: ListEvent): boolean => e.give.every(g => g.row !== 1 || !Array.isArray(g.goods) || (g.qty9?.[0] ?? 1) < 0
+  || g.goods.every(x => (GOODS[x]?.sources ?? []).some(o => !!s.base.buildings[o.building])));
+
 /** Deal the week's event: the star, the side, then the first fitting event in a hashed order; null on a quiet week or when none fits. */
 export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
   const E = P.events, rng = seedRng(hash(`${s.seed}:list:${s.week}`)), seen = s.events?.listPast ?? [];
@@ -94,7 +100,7 @@ export function dealList(s: GameState): { e: ListEvent; b: Binding } | null {
   const recent = (e: ListEvent): boolean => seen.some(p => p.id === e.id && s.week - p.week < repeatWeeks(e.star));
   for (let st = star; st >= 1; st--) for (const side of [good, !good]) {
     const pool = [...(POOL().get(`${st}:${side}`) ?? [])].sort((a, b) => hash(`${s.seed}:${s.week}:${a.id}`) - hash(`${s.seed}:${s.week}:${b.id}`));
-    for (const e of pool) { if (recent(e)) continue; const b = fits(s, e, ctx); if (b) return { e, b }; }
+    for (const e of pool) { if (recent(e) || !makesGift(s, e)) continue; const b = fits(s, e, ctx); if (b) return { e, b }; }
   }
   return null;
 }

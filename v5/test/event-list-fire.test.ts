@@ -3,10 +3,11 @@
 // the take matching its cast, its {A}/{B} named, its picture key, no rumour.
 import { describe, expect, it } from 'vitest';
 import { P, newGame } from '../src/engine';
+import { GOODS } from '../src/engine/data';
 import { makeBuilding } from '../src/engine/base';
 import { resolveWeek, startNextWeek } from '../src/engine/week';
 import { LIST_EVENTS, type ListEvent } from '../src/engine/events/list';
-import { listWeek, onCaptives, dealList, fireList, openList, pickTake } from '../src/engine/events/list/fire';
+import { listWeek, makesGift, onCaptives, dealList, fireList, openList, pickTake } from '../src/engine/events/list/fire';
 import { DEAL_ROWS } from '../src/engine/events/list/give';
 import { POSTS, drawEvents } from '../src/engine/events';
 import { LIST_BY_ID, ROWS_NOT_BUILT } from '../src/engine/events/list';
@@ -212,4 +213,16 @@ it('D-1103 point 1632: no event casts a captive or is about the ones held; one m
   expect(gone.length).toBe(39);
   expect(JSON.stringify(left.map(e => e.when))).not.toContain('"captive"');
   expect(left.some(e => e.give.some(g => g.ticket === 'captive'))).toBe(true);
+});
+
+it('D-1103 point 1633: an event that gives a good by name waits for a building that makes it; every good named exists', () => {
+  const named = LIST_EVENTS.filter(e => e.give.some(g => g.row === 1 && Array.isArray(g.goods) && (g.qty9?.[0] ?? 1) > 0));
+  expect(named.length).toBeGreaterThan(150);
+  for (const e of named) for (const g of e.give) if (g.row === 1 && Array.isArray(g.goods)) for (const x of g.goods) expect(GOODS[x]?.sources.length, `${e.id} ${x}`).toBeGreaterThan(0);
+  const s = newGame({ seed: 3 }), e = named.find(x => x.give.some(g => Array.isArray(g.goods) && g.goods.length === 1 && g.goods[0] === 'magic scrolls'))!;
+  const at = GOODS['magic scrolls']!.sources[0]!.building;
+  expect(makesGift(s, e)).toBe(false);
+  s.base.buildings[at] = makeBuilding(at);
+  expect(makesGift(s, e)).toBe(true);
+  for (let seed = 1; seed <= 40; seed++) { const c = company(seed, 30), d = dealList(c); if (d) expect(makesGift(c, d.e), d.e.id).toBe(true); }
 });
