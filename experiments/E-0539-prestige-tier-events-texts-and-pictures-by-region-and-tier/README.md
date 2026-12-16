@@ -24,7 +24,7 @@ The designer: "there should be an event for each prestige upgrade. to keep them 
 
 ## Result
 
-342 texts in the game. Pictures: see below.
+342 texts in the game. Pictures: six batches submitted 2026-12-16 (`batches.json`); `python3 batch.py poll` saves what is done into the assets repo's `events/` (then commit and push there) and prints the cost. Until then the game shows its placeholder panel.
 
 ## Verdict
 
