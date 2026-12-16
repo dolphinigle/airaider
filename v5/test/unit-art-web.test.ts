@@ -85,8 +85,8 @@ describe('D-1215: a regenerated set on the stage', () => {
     expect(taller.k / a.k).toBeCloseTo(190 / 182, 9); // a height edit rescales from the drawn height
   });
   it('a shared sheet still maps its idle box to its height', () => {
-    const ref = mercSheetOf(merc())!;
-    expect(ref.drawnCm).toBeUndefined();
+    const ref = newGame({ seed: 4 }).roster.mercs.map(m => mercSheetOf(m)!).find(r => r.drawnCm === undefined)!; // one whose shared look is a stock-canvas set
+    expect(ref).toBeDefined();
     expect(new Actor({} as never, 'x', sheet(ref), 0, 1, 0.85).figH()).toBeCloseTo(ref.cm * 0.85, 6);
   });
 });

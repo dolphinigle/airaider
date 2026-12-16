@@ -5,6 +5,10 @@ import { setBaseOf } from '../src/unitart/input';
 import { installedLook, sharedLookId } from '../src/unitart/shared';
 import { artBase, frameClass, mercFace, mercPlay, sheetCm, shownCm, spriteBase } from '../src/web/look';
 import { mercSheetOf } from '../src/web/stage/assets';
+import evenLooks from '../src/unitart/data/even-looks.json';
+import installedMock from '../../v6/tools/merc-looks/installed.json';
+import mapping from '../../v6/tools/merc-looks/mapping.json';
+import styleMapping from '../../v6/tools/merc-looks/style-mapping.json';
 
 vi.mock('../../v6/tools/merc-looks/installed.json', () => ({
   default: {
@@ -67,7 +71,7 @@ const unit: ArtUnit = {
   heightCm: 200,
 };
 const style = (name: string, skill?: 'Melee' | 'Ranged' | 'Magic' | 'Spirit') => ({ kind: 'style' as const, name, skill });
-const thrower = { ...unit, traits: [...unit.traits, style('Throwing', 'Ranged')] };
+const thrower = { ...unit, traits: [...unit.traits, style('Throwing', 'Ranged')], archetypes: ['cynic'] }; // planned on the drawn ranged-6
 const SHARED = 'img/units/shared/wolfkin-man/ranged-6';
 
 describe('an installed shared merc look', () => {
@@ -83,21 +87,22 @@ describe('an installed shared merc look', () => {
     expect(setBaseOf(intimidator)).toBe(base);
     expect(setBaseOf(intimidator, () => false)).toBe('img/units/westerner-man/intimidation');
   });
-  it('uses the exact earlier work look until an Intimidation expansion is available', () => {
+  it('spreads an Intimidation look that is not drawn yet over the group\'s drawn ones, stock counted as one', () => {
     const intimidator: ArtUnit = {
       traits: [{ kind: 'race', name: 'northerner' }, { kind: 'gender', name: 'man' }],
       skills: { Intimidation: { star: 5, level: 1, xp: 0 } }, archetypes: ['old hand'],
     };
-    const current = 'img/units/shared/northerner-man/intimidation-6';
+    const current = 'img/units/shared/northerner-man/intimidation-6', stock = 'img/units/northerner-man/intimidation';
+    const third = 'img/units/shared/northerner-man/intimidation-3';
     expect(sharedLookId(intimidator)).toBe('northerner-man/intimidation-6');
     expect(artBase(intimidator)).toBe(current);
     expect(mercSheetOf(intimidator)).toMatchObject({ base: current, drawnCm: 189 });
-    expect(setBaseOf(intimidator, base => base !== current)).toBe('img/units/northerner-man/intimidation');
+    expect([third, stock]).toContain(setBaseOf(intimidator, base => base !== current));
+    expect(setBaseOf(intimidator, () => false)).toBe(stock);
     const pending = { ...intimidator, archetypes: ['showman'] };
-    const earlier = 'img/units/shared/northerner-man/intimidation-3';
     expect(sharedLookId(pending)).toBe('northerner-man/intimidation-7');
-    expect(artBase(pending)).toBe(earlier);
-    expect(setBaseOf(pending, base => base !== earlier)).toBe('img/units/northerner-man/intimidation');
+    expect([current, third, stock]).toContain(artBase(pending));
+    expect(setBaseOf(pending, () => false)).toBe(stock);
   });
   it('uses a disposition-matched approved thrall set and retains explicit private identities', () => {
     const base = 'img/units/shared/northerner-man/thrall-doctor-6';
@@ -138,7 +143,7 @@ describe('an installed shared merc look', () => {
     }
   });
   it('uses the canonical primary and one base for poses, faces, scale and effects', () => {
-    expect(sharedLookId(thrower)).toBe('wolfkin-man/throwing-6');
+    expect(sharedLookId(thrower)).toBe('wolfkin-man/ranged-6');
     expect(artBase(thrower)).toBe(SHARED);
     expect(mercFace(thrower, 'happy')).toBe(`${SHARED}-face-happy.webp`);
     expect(mercPlay(thrower, 'walk')?.src).toEqual([`${SHARED}-walk.webp`, `${SHARED}-walk-b.webp`]);
@@ -153,12 +158,12 @@ describe('an installed shared merc look', () => {
     expect(artBase(unit)).toBe('img/units/wolfkin-man/bow');
     expect(artBase({ ...unit, traits: [...unit.traits, style('Throwing', 'Melee')] })).toBe('img/units/wolfkin-man/bow');
   });
-  it('prefers a newly installed concept and retains the prior compatible art if its files are missing', () => {
+  it('prefers a newly installed concept and spreads over the group\'s drawn looks if its files are missing', () => {
     const blunt = { ...thrower, archetypes: ['blunt'] };
-    const current = 'img/units/shared/wolfkin-man/throwing-5', prior = 'img/units/shared/wolfkin-man/ranged-3';
+    const current = 'img/units/shared/wolfkin-man/throwing-5';
     expect(sharedLookId(blunt)).toBe('wolfkin-man/throwing-5');
     expect(artBase(blunt)).toBe(current);
-    expect(setBaseOf(blunt, base => base !== current)).toBe(prior);
+    expect(['img/units/shared/wolfkin-man/ranged-3', SHARED]).toContain(setBaseOf(blunt, base => base !== current));
     expect(setBaseOf(blunt, () => false)).toBe('img/units/wolfkin-man/throwing');
     expect(sharedLookId({ ...thrower, archetypes: ['scary softie'] })).toMatch(/^wolfkin-man\//);
     expect(sharedLookId({ ...thrower, archetypes: ['brainwashed'] })).toBe(sharedLookId({ ...thrower, archetypes: ['stepford smiler'] })); // D-1103 point 1386
@@ -203,5 +208,100 @@ describe('an installed shared merc look', () => {
     expect(mercFace(privateSplash, 'happy')).toBe(`${base}-face-happy.webp`);
     expect(spriteBase(privateSplash)).toBe(SHARED);
     expect(mercSheetOf(privateSplash)?.base).toBe(SHARED);
+  });
+});
+
+// D-1235 / D-1250 evened: each picture of a group covers floor(n/k) or ceil(n/k) of its n archetypes (scripts/even-looks.mjs).
+const EVEN = evenLooks as unknown as { archetypes: string[]; work: Record<string, [number[], string]>; style: Record<string, string> };
+const STYLES = styleMapping as unknown as { archetypes: string[]; tables: Record<string, Record<string, Record<string, [(string | null)[], string, string]>>> };
+const spread = (digits: string, k: number): number[] => {
+  const c = Array(k).fill(0);
+  for (const d of digits) if (d !== '-') c[Number(d)]++;
+  return c;
+};
+describe('the evened merc look plan', () => {
+  it('has every group within one archetype of even', () => {
+    let groups = 0;
+    for (const [key, [ids, digits]] of Object.entries(EVEN.work)) {
+      const c = spread(digits, ids.length);
+      expect(Math.max(...c) - Math.min(...c), key).toBeLessThanOrEqual(1);
+      groups++;
+    }
+    for (const [key, digits] of Object.entries(EVEN.style)) {
+      const [table, cls, name] = key.split('/') as [string, string, string];
+      const c = spread(digits, STYLES.tables[table]![cls]![name]![0].length);
+      expect(Math.max(...c) - Math.min(...c), key).toBeLessThanOrEqual(1);
+      groups++;
+    }
+    expect(groups).toBe(306 + 504);
+  });
+  it('keeps the archetypes the sources leave out of a group out', () => {
+    const at = (n: string) => EVEN.archetypes.indexOf(n);
+    for (const [key, digits] of Object.entries(EVEN.style)) {
+      const [table, cls, name] = key.split('/') as [string, string, string];
+      const [, source] = STYLES.tables[table]![cls]![name]!;
+      STYLES.archetypes.forEach((n, i) => expect(digits[at(n)] === '-', `${key} ${n}`).toBe(source[i] === '-'));
+    }
+    for (const [key, [, digits]] of Object.entries(EVEN.work)) {
+      const [table, skill] = key.split('/') as [string, string];
+      const row = (mapping as Record<string, Record<string, Record<string, string>>>)[table]![skill]!;
+      for (const n of Object.keys(row)) expect(digits[at(n)], `${key} ${n}`).not.toBe('-');
+      expect(digits.split('').filter(d => d !== '-').length - Object.keys(row).length, key).toBeLessThanOrEqual(15); // the aliased ones
+    }
+  });
+});
+
+describe('a merc look that is not drawn yet', () => {
+  const INSTALLED = installedMock as Record<string, { base: string; canvas: string }>;
+  const group = 'wolfkin-man/ranged/Throwing', ids = STYLES.tables['wolfkin-man']!.ranged!.Throwing![0] as string[];
+  const names = EVEN.archetypes.filter((_, i) => EVEN.style[group]![i] !== '-');
+  const unitOf = (archetype: string): ArtUnit => ({ ...thrower, archetypes: [archetype] });
+  const drawn = ids.filter(id => INSTALLED[id]).map(id => INSTALLED[id]!.base);
+  it('always shows the archetype\'s own picture when it is drawn', () => {
+    let own = 0;
+    for (const n of names) {
+      const planned = sharedLookId(unitOf(n))!;
+      if (!INSTALLED[planned]) continue;
+      expect(installedLook(unitOf(n))?.base, n).toBe(INSTALLED[planned]!.base);
+      own++;
+    }
+    expect(own).toBeGreaterThan(40);
+  });
+  it('spreads over the drawn pictures of the same race, gender and style, never another', () => {
+    const shown = new Map<string, number>();
+    for (const n of names) {
+      const base = installedLook(unitOf(n))?.base;
+      expect(drawn, n).toContain(base);
+      shown.set(base!, (shown.get(base!) ?? 0) + 1);
+    }
+    expect(shown.size).toBe(drawn.length);
+    expect(Math.min(...shown.values())).toBeGreaterThan(names.length / drawn.length / 2);
+    expect(installedLook(unitOf('sweetheart'), () => false)).toBeUndefined(); // nothing drawn: its stock art
+  });
+  it('gives the same picture again, and a newly drawn picture takes archetypes only from the spread', () => {
+    const without = (base: string) => (b: string) => b !== base;
+    const added = drawn[0]!;
+    let moved = 0;
+    for (const n of names) {
+      const before = installedLook(unitOf(n), without(added))?.base, now = installedLook(unitOf(n))?.base;
+      expect(installedLook(unitOf(n))?.base).toBe(now);
+      if (before !== now) { expect(now, n).toBe(added); moved++; }
+    }
+    expect(moved).toBeGreaterThan(0);
+  });
+  it('counts a worker group\'s stock art as one of its pictures', () => {
+    const seen = new Set<string | undefined>();
+    for (const n of EVEN.archetypes) {
+      const m: ArtUnit = { traits: [{ kind: 'race', name: 'westerner' }, { kind: 'gender', name: 'man' }], skills: { Intimidation: { star: 5, level: 1, xp: 0 } }, archetypes: [n] };
+      const look = installedLook(m);
+      expect(look === undefined || look.base.startsWith('img/units/shared/westerner-man/intimidation-'), n).toBe(true);
+      seen.add(look?.base);
+    }
+    expect(seen.size).toBe(2); // the one drawn look and stock
+  });
+  it('leaves thralls alone', () => {
+    const thrall = (archetype: string): ArtUnit => ({ ...unit, thrall: true, archetypes: [archetype] });
+    expect(artBase(thrall('sweetheart'))).toBe(artBase(thrall('jerk')));
+    expect(installedLook(thrall('sweetheart'), () => false)).toBeUndefined();
   });
 });
