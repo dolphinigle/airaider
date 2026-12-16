@@ -1,0 +1,8 @@
+[Unit]
+Description=Check E-0548 art progress and publish batches
+[Timer]
+OnStartupSec=90s
+OnUnitInactiveSec=3min
+AccuracySec=10s
+[Install]
+WantedBy=timers.target

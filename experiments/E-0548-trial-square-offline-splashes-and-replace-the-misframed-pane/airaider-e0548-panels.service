@@ -1,0 +1,14 @@
+[Unit]
+Description=E-0548 replace withdrawn painted splash panels in four subscription slots
+ConditionPathExists=!%h/airaider/2/experiments/E-0548-trial-square-offline-splashes-and-replace-the-misframed-pane/raw/stop
+
+[Service]
+Type=exec
+WorkingDirectory=%h/airaider/2
+ExecStart=/usr/bin/python3 -Bu %h/airaider/2/experiments/E-0548-trial-square-offline-splashes-and-replace-the-misframed-pane/replace-splashes.py --run
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+Environment=PATH=%h/.nvm/versions/node/v22.15.0/bin:/usr/local/bin:/usr/bin:/bin CODEX_HOME=%h/.codex
+UnsetEnvironment=OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID PYTHONPATH PYTHONHOME
+Restart=no
+KillMode=control-group
+TimeoutStopSec=120

@@ -25,3 +25,31 @@ The 405 affected WebPs from the E-0547 list total 674,295,184 bytes at media rev
 ## Handoff
 
 E-0536 v1 is stopped. Its captured worker still has the old prompt. Never start it to pick up the changes. All new art work uses the subscription and separate receipts.
+
+## Pilot results and adoption
+
+Two subscription draws. One combined `gpt-6-luna` medium read of the actual cards, no paid API. See `raw/fresh-pilot/pilot-validation.json`, `raw/replacements/catkin-woman/thrall-roguery-4/receipt.json`, `raw/trial-cards.png` and `raw/trial-cards-vision-receipt.json`. Reproduce the browser comparison using `node trial-cards.mjs` from this experiment's folder. Keep the saved review.
+
+- The fresh Orc prompt changed from 723 to 711 words. It requested 1024 × 1024, got 1254 × 1254 with a separator at 72.49% and yielded an opaque 906 × 1254 painting and four separate portraits. Expected card loss fell from 38.1% to 3.7%. Luna found the full figure and gear visible, but the outfit changed. This validates the fresh path only. Keep this trial separate from the old Orc's replacement.
+- For existing looks the 54-word expansion prompt uses the original WebP as a reference. The Catkin painting went from 660 × 1536 to 1086 × 1448 (exact 3:4). Luna reported visible head, feet, gear and no obvious artifacts in the card, with a closer identity match. The pilot comparison did not include the sprites or separate face portraits. We chose this method for all 405 existing paintings. One edit per ID including the pilot. Accept a native opaque source within 5% of 3:4 with at least the original pixel count. Retain the PNG and export lossless WebP.
+- Vite counted 2,715 shared sets initially, 2,310 after deletion (assets main `8405822eb`), and 2,311 after the Catkin pilot was installed (assets main `5c60b5b09`). The 18 shared-look and seven prompt tests passed. The next four edited images each passed at 1086 × 1448. The game checks shared set availability when Vite loads its configuration.
+
+The designer said "rmb the rules for image gen to use cheap vision models and definitely not astra". Use Sol low subscription workers for draws and a single Luna medium subscription read per new eligible sheet for measurements, effects and obvious defects. Standalone splash replacements use code checks. The pilot was the one combined sample read. The pilots and production use no paid API. Do not add a second review pass.
+
+## Live queue and recovery
+
+The current user services are in `~/.config/systemd/user`. The monitor timer checks every three minutes, writes hourly deltas and publishes completed replacements in batches of 12 plus the final tail. It checks for a fresh stop marker before scheduling. Each queue has four disjoint slots. They run in order. The active pilot and production edit receipts live under `raw/replacements/{look}`. The publisher checks the original hash, prepared registry ID, WebP opacity, aspect and bytes against the worker receipt. It pushes the new files to the assets main branch under the shared publication lock. The original registry rows stay in place. The publisher fixture covered staging and idempotent publication. The replacement worker fixture covered wrong aspect, cache recovery, quota waits and no repeated requests.
+
+The continuation preserves E-0536's stopped capture. `resume-check.py --capture` checked the real handoff in isolation. `resume-recovery.py prepare` has already sealed `raw/recovery-v2`, SHA-256 `7f2a90a67713c74b862ab3f9deb9d48af6ad3678d14550f3a477fdb579f29ea4`. Its 560 jobs are disjoint from all 405 panel edits. Of 556 pending and four awaiting publication, three retained transparent splashes are eligible, two 1024 × 1536 sources are held (Elf man Melee 3 and Negotiation 5) and 555 remain. This path checks the actual square prompt before dispatch and checks the returned source within 2% of square and up to 5% of panel loss in the card before drawing a sheet. These are tooling tolerances selected for this pilot. Existing sound cutouts stay untouched. Account refusal blocks new calls and triggers a fresh meter check. Prior ambiguous requests remain held.
+
+From the repository root:
+
+```sh
+d=$(echo experiments/E-0548-*)
+cat "$d/raw/progress.json" "$d/raw/hourly.json"
+systemctl --user list-timers 'airaider-e0548*'
+journalctl --user -u airaider-e0548-panels.service -u airaider-e0548-monitor.service -n 12 --no-pager
+python3 -B "$d/resume-recovery.py" status
+```
+
+To pause when requested, first put a marker at `raw/stop`, stop the monitor timer and stop the active user service. Keep all evidence. Inspect the worker caches on interrupted jobs before considering any reissue. Never start the E-0536 v1 gate or its worker. Do not rerun withdrawal or preparation. Keep a new version for changes to captured code.

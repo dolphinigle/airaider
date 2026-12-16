@@ -1,0 +1,15 @@
+[Unit]
+Description=E-0548 square-splash continuation of the stopped E-0536 recovery
+
+[Service]
+Type=exec
+WorkingDirectory=%h/airaider/2
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0548-trial-square-offline-splashes-and-replace-the-misframed-pane/resume-recovery.py run
+Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+UnsetEnvironment=OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID PYTHONPATH PYTHONHOME
+Restart=on-failure
+RestartSec=60s
+WatchdogSec=25min
+LimitCORE=0
+KillMode=mixed
+TimeoutStopSec=25min
