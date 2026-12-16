@@ -1154,6 +1154,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/two-handed-heavy-4"
   },
+  "catkin-man/two-handed-heavy-5": {
+    "base": "img/units/shared/catkin-man/two-handed-heavy-5",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 186.99584453678807,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/two-handed-heavy-5"
+  },
   "catkin-man/two-handed-heavy-6": {
     "base": "img/units/shared/catkin-man/two-handed-heavy-6",
     "canvas": "v3",
@@ -1225,6 +1233,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/unorthodox-magic-6"
   },
+  "catkin-man/unorthodox-melee-4": {
+    "base": "img/units/shared/catkin-man/unorthodox-melee-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 182.99773547952753,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/unorthodox-melee-4"
+  },
   "catkin-man/unorthodox-melee-5": {
     "base": "img/units/shared/catkin-man/unorthodox-melee-5",
     "canvas": "v3",
@@ -1272,6 +1288,14 @@
     "drawnCm": 186.0,
     "source": "E-0450:catkin-man/unorthodox-spirit-2"
   },
+  "catkin-man/unorthodox-spirit-4": {
+    "base": "img/units/shared/catkin-man/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 179.0851975808819,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/unorthodox-spirit-4"
+  },
   "catkin-man/unorthodox-spirit-6": {
     "base": "img/units/shared/catkin-man/unorthodox-spirit-6",
     "canvas": "v3",
@@ -1279,6 +1303,14 @@
     "drawnCm": 155.85721468074408,
     "portraitReview": "pending",
     "source": "E-0450:catkin-man/unorthodox-spirit-6"
+  },
+  "catkin-man/weapon-and-shield-4": {
+    "base": "img/units/shared/catkin-man/weapon-and-shield-4",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 177.18154780737834,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-man/weapon-and-shield-4"
   },
   "catkin-man/weapon-and-shield-5": {
     "base": "img/units/shared/catkin-man/weapon-and-shield-5",
@@ -1309,6 +1341,14 @@
     "drawnCm": 161.99815788047894,
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/animal-companion-4"
+  },
+  "catkin-woman/animal-companion-5": {
+    "base": "img/units/shared/catkin-woman/animal-companion-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 154.8661369502505,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/animal-companion-5"
   },
   "catkin-woman/animal-companion-6": {
     "base": "img/units/shared/catkin-woman/animal-companion-6",
@@ -1471,6 +1511,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/dark-magic-3"
   },
+  "catkin-woman/dark-magic-4": {
+    "base": "img/units/shared/catkin-woman/dark-magic-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 173.99521930068374,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/dark-magic-4"
+  },
   "catkin-woman/dark-magic-5": {
     "base": "img/units/shared/catkin-woman/dark-magic-5",
     "canvas": "v3",
@@ -1523,6 +1571,14 @@
     "drawnCm": 151.35462388375964,
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/dual-wield-4"
+  },
+  "catkin-woman/dual-wield-5": {
+    "base": "img/units/shared/catkin-woman/dual-wield-5",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 150.20691769274,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/dual-wield-5"
   },
   "catkin-woman/dual-wield-6": {
     "base": "img/units/shared/catkin-woman/dual-wield-6",
@@ -1602,6 +1658,14 @@
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/faith-3"
   },
+  "catkin-woman/faith-4": {
+    "base": "img/units/shared/catkin-woman/faith-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 167.99574694311536,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/faith-4"
+  },
   "catkin-woman/faith-5": {
     "base": "img/units/shared/catkin-woman/faith-5",
     "canvas": "v3",
@@ -1617,6 +1681,14 @@
     "drawnCm": 167.99766264121544,
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/fire-magic-3"
+  },
+  "catkin-woman/fire-magic-4": {
+    "base": "img/units/shared/catkin-woman/fire-magic-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 158.2262276614266,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/fire-magic-4"
   },
   "catkin-woman/fire-magic-5": {
     "base": "img/units/shared/catkin-woman/fire-magic-5",
@@ -1881,6 +1953,14 @@
     "canvas": "stock",
     "cm": 164,
     "source": "E-0354:catkin-woman/mining"
+  },
+  "catkin-woman/natural-weapons-4": {
+    "base": "img/units/shared/catkin-woman/natural-weapons-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 148.46891432106403,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/natural-weapons-4"
   },
   "catkin-woman/natural-weapons-5": {
     "base": "img/units/shared/catkin-woman/natural-weapons-5",
@@ -2354,6 +2434,14 @@
     "portraitReview": "pending",
     "source": "E-0506:catkin-woman/thrall-tailoring-4"
   },
+  "catkin-woman/throwing-4": {
+    "base": "img/units/shared/catkin-woman/throwing-4",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 146.35403246585932,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/throwing-4"
+  },
   "catkin-woman/throwing-5": {
     "base": "img/units/shared/catkin-woman/throwing-5",
     "canvas": "v3",
@@ -2425,6 +2513,14 @@
     "drawnCm": 151.82954602965737,
     "portraitReview": "pending",
     "source": "E-0450:catkin-woman/unarmed-6"
+  },
+  "catkin-woman/unorthodox-magic-4": {
+    "base": "img/units/shared/catkin-woman/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 160,
+    "drawnCm": 140.57148699074784,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/catkin-woman/unorthodox-magic-4"
   },
   "catkin-woman/unorthodox-magic-6": {
     "base": "img/units/shared/catkin-woman/unorthodox-magic-6",
