@@ -16301,6 +16301,14 @@
     "cm": 169,
     "source": "E-0354:orc-woman/unorthodox-spirit"
   },
+  "orc-woman/spirit-nature-4": {
+    "base": "img/units/shared/orc-woman/spirit-nature-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 165.4533421575116,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/spirit-nature-4"
+  },
   "orc-woman/spirit-nature-5": {
     "base": "img/units/shared/orc-woman/spirit-nature-5",
     "canvas": "v3",
@@ -16737,6 +16745,14 @@
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/unarmed-5"
   },
+  "orc-woman/unarmed-6": {
+    "base": "img/units/shared/orc-woman/unarmed-6",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 171.18080973027762,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/unarmed-6"
+  },
   "orc-woman/unorthodox-magic-3": {
     "base": "img/units/shared/orc-woman/unorthodox-magic-3",
     "canvas": "v3",
@@ -16832,6 +16848,14 @@
     "drawnCm": 170.05884575932626,
     "portraitReview": "pending",
     "source": "E-0450:orc-woman/unorthodox-spirit-4"
+  },
+  "orc-woman/unorthodox-spirit-5": {
+    "base": "img/units/shared/orc-woman/unorthodox-spirit-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 159.60712093308777,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/orc-woman/unorthodox-spirit-5"
   },
   "orc-woman/unorthodox-spirit-6": {
     "base": "img/units/shared/orc-woman/unorthodox-spirit-6",
@@ -16947,6 +16971,14 @@
     "drawnCm": 161.74250593055856,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/beast-form-2"
+  },
+  "southerner-man/beast-form-4": {
+    "base": "img/units/shared/southerner-man/beast-form-4",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 170.78677705088867,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/beast-form-4"
   },
   "southerner-man/beast-form-6": {
     "base": "img/units/shared/southerner-man/beast-form-6",
@@ -17116,6 +17148,14 @@
     "drawnCm": 162.5702634189353,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/draconic-5"
+  },
+  "southerner-man/draconic-6": {
+    "base": "img/units/shared/southerner-man/draconic-6",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 171.1305481610257,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/draconic-6"
   },
   "southerner-man/dual-wield-4": {
     "base": "img/units/shared/southerner-man/dual-wield-4",
@@ -17563,6 +17603,14 @@
     "drawnCm": 180.66579789124512,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/single-weapon-2"
+  },
+  "southerner-man/single-weapon-4": {
+    "base": "img/units/shared/southerner-man/single-weapon-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 172.0972923359339,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/single-weapon-4"
   },
   "southerner-man/single-weapon-6": {
     "base": "img/units/shared/southerner-man/single-weapon-6",
@@ -18063,6 +18111,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/two-handed-graceful-3"
   },
+  "southerner-man/two-handed-graceful-4": {
+    "base": "img/units/shared/southerner-man/two-handed-graceful-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 179.5938046164045,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/two-handed-graceful-4"
+  },
   "southerner-man/two-handed-graceful-5": {
     "base": "img/units/shared/southerner-man/two-handed-graceful-5",
     "canvas": "v3",
@@ -18102,6 +18158,22 @@
     "drawnCm": 188.0,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/two-handed-heavy-6"
+  },
+  "southerner-man/unarmed-4": {
+    "base": "img/units/shared/southerner-man/unarmed-4",
+    "canvas": "v3",
+    "cm": 183,
+    "drawnCm": 166.31179144846635,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unarmed-4"
+  },
+  "southerner-man/unarmed-5": {
+    "base": "img/units/shared/southerner-man/unarmed-5",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 169.18201836833342,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unarmed-5"
   },
   "southerner-man/unarmed-6": {
     "base": "img/units/shared/southerner-man/unarmed-6",
@@ -18175,6 +18247,14 @@
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/unorthodox-ranged-3"
   },
+  "southerner-man/unorthodox-ranged-4": {
+    "base": "img/units/shared/southerner-man/unorthodox-ranged-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 176.78614971958058,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unorthodox-ranged-4"
+  },
   "southerner-man/unorthodox-ranged-5": {
     "base": "img/units/shared/southerner-man/unorthodox-ranged-5",
     "canvas": "v3",
@@ -18190,6 +18270,14 @@
     "drawnCm": 183.77611555326283,
     "portraitReview": "pending",
     "source": "E-0450:southerner-man/unorthodox-ranged-6"
+  },
+  "southerner-man/unorthodox-spirit-4": {
+    "base": "img/units/shared/southerner-man/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 154.12561237408488,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-man/unorthodox-spirit-4"
   },
   "southerner-man/weapon-and-shield-4": {
     "base": "img/units/shared/southerner-man/weapon-and-shield-4",
@@ -18212,6 +18300,14 @@
     "canvas": "stock",
     "cm": 166,
     "source": "E-0354:southerner-woman/alchemy"
+  },
+  "southerner-woman/animal-companion-4": {
+    "base": "img/units/shared/southerner-woman/animal-companion-4",
+    "canvas": "v3",
+    "cm": 175,
+    "drawnCm": 174.99857493017157,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/southerner-woman/animal-companion-4"
   },
   "southerner-woman/animal-companion-6": {
     "base": "img/units/shared/southerner-woman/animal-companion-6",
