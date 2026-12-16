@@ -346,9 +346,9 @@
   },
   "catkin-man/frost-magic-7": {
     "base": "img/units/shared/catkin-man/frost-magic-7",
+    "canvas": "v3",
     "cm": 190,
     "drawnCm": 190,
-    "canvas": "v3",
     "source": "E-0545:m53-mxqbhsr6"
   },
   "catkin-man/holy-5": {
@@ -6918,6 +6918,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-magic-3"
   },
+  "easterner-man/thrall-magic-4": {
+    "base": "img/units/shared/easterner-man/thrall-magic-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 174.19579607478806,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-magic-4"
+  },
   "easterner-man/thrall-magic-5": {
     "base": "img/units/shared/easterner-man/thrall-magic-5",
     "canvas": "v3",
@@ -6966,6 +6974,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-mining-5"
   },
+  "easterner-man/thrall-nature-2": {
+    "base": "img/units/shared/easterner-man/thrall-nature-2",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 154.28571428571428,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-nature-2"
+  },
   "easterner-man/thrall-nature-4": {
     "base": "img/units/shared/easterner-man/thrall-nature-4",
     "canvas": "v3",
@@ -6974,6 +6990,14 @@
     "portraitReview": "pending",
     "source": "E-0536:thrall/easterner-man/thrall-nature-4"
   },
+  "easterner-man/thrall-nature-5": {
+    "base": "img/units/shared/easterner-man/thrall-nature-5",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 162.2951677922622,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-nature-5"
+  },
   "easterner-man/thrall-negotiation-2": {
     "base": "img/units/shared/easterner-man/thrall-negotiation-2",
     "canvas": "v3",
@@ -6981,6 +7005,14 @@
     "drawnCm": 171.9932453561824,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-negotiation-2"
+  },
+  "easterner-man/thrall-negotiation-3": {
+    "base": "img/units/shared/easterner-man/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 152.8013582342954,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-negotiation-3"
   },
   "easterner-man/thrall-negotiation-4": {
     "base": "img/units/shared/easterner-man/thrall-negotiation-4",
@@ -7013,6 +7045,14 @@
     "drawnCm": 179.99761592561688,
     "portraitReview": "pending",
     "source": "E-0506:easterner-man/thrall-ranged-5"
+  },
+  "easterner-man/thrall-roguery-2": {
+    "base": "img/units/shared/easterner-man/thrall-roguery-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 164.39256945586058,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-man/thrall-roguery-2"
   },
   "easterner-man/thrall-roguery-4": {
     "base": "img/units/shared/easterner-man/thrall-roguery-4",
@@ -8353,6 +8393,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-alchemy-4"
   },
+  "easterner-woman/thrall-alchemy-5": {
+    "base": "img/units/shared/easterner-woman/thrall-alchemy-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 155.4354584150366,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-alchemy-5"
+  },
   "easterner-woman/thrall-animal-handling-3": {
     "base": "img/units/shared/easterner-woman/thrall-animal-handling-3",
     "canvas": "v3",
@@ -8392,6 +8440,14 @@
     "drawnCm": 155.62472209871058,
     "portraitReview": "pending",
     "source": "E-0536:thrall/easterner-woman/thrall-athletics-4"
+  },
+  "easterner-woman/thrall-athletics-5": {
+    "base": "img/units/shared/easterner-woman/thrall-athletics-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 155.01839201261166,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-athletics-5"
   },
   "easterner-woman/thrall-cooking-2": {
     "base": "img/units/shared/easterner-woman/thrall-cooking-2",
@@ -8497,6 +8553,22 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-leadership-4"
   },
+  "easterner-woman/thrall-lore-2": {
+    "base": "img/units/shared/easterner-woman/thrall-lore-2",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 164.3192488262911,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-lore-2"
+  },
+  "easterner-woman/thrall-lore-5": {
+    "base": "img/units/shared/easterner-woman/thrall-lore-5",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 162.4447941519874,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-lore-5"
+  },
   "easterner-woman/thrall-magic-2": {
     "base": "img/units/shared/easterner-woman/thrall-magic-2",
     "canvas": "v3",
@@ -8512,6 +8584,14 @@
     "drawnCm": 157.1786433518346,
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-magic-3"
+  },
+  "easterner-woman/thrall-magic-4": {
+    "base": "img/units/shared/easterner-woman/thrall-magic-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 165.46184738955824,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-magic-4"
   },
   "easterner-woman/thrall-magic-5": {
     "base": "img/units/shared/easterner-woman/thrall-magic-5",
@@ -8615,6 +8695,14 @@
     "drawnCm": 157.87875721080863,
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-spirit-2"
+  },
+  "easterner-woman/thrall-survival-3": {
+    "base": "img/units/shared/easterner-woman/thrall-survival-3",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 165.92145666110002,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-survival-3"
   },
   "easterner-woman/thrall-survival-4": {
     "base": "img/units/shared/easterner-woman/thrall-survival-4",
@@ -9767,6 +9855,14 @@
     "drawnCm": 178.0,
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-alchemy-4"
+  },
+  "elf-man/thrall-alchemy-5": {
+    "base": "img/units/shared/elf-man/thrall-alchemy-5",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 165.9703542608596,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-man/thrall-alchemy-5"
   },
   "elf-man/thrall-alchemy-6": {
     "base": "img/units/shared/elf-man/thrall-alchemy-6",
