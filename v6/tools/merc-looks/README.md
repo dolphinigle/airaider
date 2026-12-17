@@ -16,6 +16,8 @@ Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin
 
 ## Splash concept columns
 
+Follow the [Splash direction guide](../merc-looks/splashes.md) for every new offline ID. Author the illustration in `splash-directions.json` with a distinct physical action, silhouette and camera view. E-0554 stages it after the setting. Keep the separate sprite poses and existing prepared requests intact.
+
 [D-1103 point 1649 and E-0552](../../../experiments/E-0552-vary-unit-splash-locations-independently-of-occupation/README.md) separate the location from the job. The shared `location-pool.mjs` deals compatible venues to new IDs. The catalog builder checks `splashScene.location` and vignette text for repeated venues within a group. Write the pose without fixing a place unless the action depends on it. Keep necessary props, such as a smith’s anvil. Existing settings stay fixed. Run `node v6/tools/merc-looks/build-splashes.mjs --check` before preparing a new batch.
 
 Each `looks.json` row has its authored splash pose in `action` and a separate `vignette` with the place and objects around the figure. D-1273 uses this field to paint a complete opaque scene to the edges of the splash panel. A small prop or setting can anchor the scene. Optional `splashScene` metadata records a revised work or combat phase and framing posture. The preparer passes the two columns to `poses.splash` and `vignette`; the sprite cells continue to use their own pose and gear fields.

@@ -1,3 +1,4 @@
+import { directSplash } from '../merc-looks/splash-direction.mjs';
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
@@ -168,7 +169,7 @@ export function render(look: Look, profile: Profile = false, fullSplash = look.o
   const animation = lines.findIndex(line => line.startsWith('Each A and B pair,'));
   if (animation < 0) throw new Error('The shared sheet renderer changed its animation line');
   lines[animation] = 'Keep a common ground anchor and distinct limb positions within each pair. The wide attack starts in the left half and acts to the right with the named tool or hand gesture.';
-  let splash = live.splash;
+  let splash = fullSplash ? directSplash(look, live.splash) : live.splash;
   if (skin) splash = splash.replace('\nLayout:', `\n${skin}\nLayout:`);
   if (!spec.posture && /\b(crouch\w*|kneel\w*|seated|sit(?:s|ting)?|squat\w*|low over one heel)\b/i.test(look.splash)) {
     splash = fullSplash

@@ -1,0 +1,602 @@
+{
+  "orc-man/thrall-survival-4": {
+    "action": "Hooks the basket over one elbow and jerks a fern free root first, already staring at the second stone eye as wet grit flies past his cheek",
+    "kind": "work",
+    "shape": "reach",
+    "view": "low-left"
+  },
+  "orc-woman/thrall-animal-handling-4": {
+    "action": "Perches sidesaddle on the low rail with ankles together, hauling a stiff headstall strap through its buckle while glaring into the empty stall",
+    "kind": "work",
+    "shape": "perch",
+    "view": "high-right"
+  },
+  "orc-woman/thrall-animal-handling-5": {
+    "action": "Leans back against a warped stall post and draws the animal lead through a jammed loop, loose coils hanging beside the boot",
+    "kind": "work",
+    "shape": "brace",
+    "view": "side-left"
+  },
+  "orc-woman/thrall-artistry-5": {
+    "action": "Squats with both heels close and paints a crescent inside the bowl without lifting the brush, tilting her head to match the curve",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "low-right"
+  },
+  "orc-woman/thrall-athletics-4": {
+    "action": "Stoops over the axe handle to free its head from split wood, both feet close and one heel pinning the log against the stone horse",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "level-left"
+  },
+  "orc-woman/thrall-doctor-4": {
+    "action": "Kneels at the glass-lit ledge and twists the pestle into the bowl with both wrists, chin lowered toward the outline of a leaf caught in the salvaged pane",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "high-left"
+  },
+  "orc-woman/thrall-leadership-4": {
+    "action": "Hooks an elbow over the stair rail and snaps the bronze handbell down into the stairwell, holding the glare long after the clapper's swing",
+    "kind": "work",
+    "shape": "reach",
+    "view": "low-right"
+  },
+  "orc-woman/thrall-lore-5": {
+    "action": "Stretches a dusting brush toward the highest relic, chin tucked and eyes stealing sideways toward the antlers in the silver shelf",
+    "kind": "work",
+    "shape": "arch",
+    "view": "side-right"
+  },
+  "orc-woman/thrall-mining-5": {
+    "action": "Drives the sieve rim sideways through the gravel, then lets one shoulder drop as the first good stone spins around the mesh and settles",
+    "kind": "work",
+    "shape": "brace",
+    "view": "low-left"
+  },
+  "orc-woman/thrall-nature-4": {
+    "action": "Steps into a votive doorway and catches a branch against her forearm, bringing the shears up beside her shoulder to clip a twig",
+    "kind": "work",
+    "shape": "lunge",
+    "view": "level-right"
+  },
+  "orc-woman/thrall-nature-5": {
+    "action": "Walks the furrow sideways, drawing the hoe behind her heel to pull a ridge of soil over the seeds",
+    "kind": "work",
+    "shape": "stride",
+    "view": "high-left"
+  },
+  "orc-woman/thrall-negotiation-4": {
+    "action": "Perches sideways on the counter and lowers a token into one pan with the tip of her little finger, one eyebrow rising before the other pan moves",
+    "kind": "work",
+    "shape": "perch",
+    "view": "level-left"
+  },
+  "orc-woman/thrall-survival-3": {
+    "action": "Crouches by one boot to tap the peg into hard ground, cool eyes following the far end of the tightening line as the hammer lands",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "side-right"
+  },
+  "orc-woman/thrall-survival-4": {
+    "action": "Sets the basket on a dry hummock and kneels at the peat edge, folding one big leaf around the roots of the smaller ones",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "high-right"
+  },
+  "southerner-man/thrall-athletics-4": {
+    "action": "Drives one shoulder under the wicker pannier and bumps it onto the loading ledge, jaw clenched and both heels lifting together as the weave buckles",
+    "kind": "work",
+    "shape": "brace",
+    "view": "low-right"
+  },
+  "southerner-man/thrall-cooking-4": {
+    "action": "Scrapes a ribbon of dough off the sandstone lip with his wrists level, the cool smile holding as it curls over the scraper",
+    "kind": "work",
+    "shape": "reach",
+    "view": "side-left"
+  },
+  "southerner-man/thrall-doctor-5": {
+    "action": "Sits on the sill below the arrow slit, smoothing the folded suture case with his thumb as he listens to shafts rattling outside",
+    "kind": "quiet",
+    "shape": "perch",
+    "view": "level-right"
+  },
+  "southerner-man/thrall-lore-3": {
+    "action": "Kneels beside a pearl-set footprint and sweeps the brush through its salt heel first, leaning eagerly forward as the narrow toes emerge",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "high-right"
+  },
+  "southerner-man/thrall-lore-4": {
+    "action": "Arches beneath the clay teeth with the shard raised between thumb and finger, poised like someone about to put the last tooth back into a mouth",
+    "kind": "work",
+    "shape": "arch",
+    "view": "low-left"
+  },
+  "southerner-man/thrall-mining-4": {
+    "action": "Crouches with one shoulder against the slab and taps the wedge with his striker, tipping his head aside as a sliver peels off beside his cheek",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "side-right"
+  },
+  "southerner-man/thrall-nature-5": {
+    "action": "Bends the reed bundle back with his forearm and pulls the sickle through below it, eyes following the severed tops as his shoulders turn",
+    "kind": "work",
+    "shape": "twist",
+    "view": "high-left"
+  },
+  "southerner-man/thrall-negotiation-3": {
+    "action": "Pitches over the beam with the tally board flat, thumb pressing one nick as a floating hatch bobs upright like a crate waiting to be counted",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "level-right"
+  },
+  "southerner-man/thrall-negotiation-4": {
+    "action": "Pins the parcel against a shell-inlaid ledge with one elbow and rocks the seal press over the warm fastening, watching the edges spread",
+    "kind": "work",
+    "shape": "brace",
+    "view": "high-left"
+  },
+  "southerner-man/thrall-negotiation-5": {
+    "action": "Leans back against a fig root and suspends the counting frame from a crooked finger, grinning at the one bead still stuck upside down",
+    "kind": "quiet",
+    "shape": "recline",
+    "view": "low-right"
+  },
+  "southerner-man/thrall-roguery-3": {
+    "action": "Pours from the jug into the tin cup on a stair tread, then lifts his chin toward the daylight showing through the blocked doorway",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "level-left"
+  },
+  "southerner-man/thrall-roguery-4": {
+    "action": "Perches on a council seat's oversized lip and walks the coin along the bar between his wrists, eyes raised just enough to follow its glint",
+    "kind": "quiet",
+    "shape": "perch",
+    "view": "low-left"
+  },
+  "southerner-man/thrall-survival-4": {
+    "action": "Pins the cloth map to the salt crust with one knee and slows a snapping corner under his palms, face lifting toward the road with a tired smile",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "high-left"
+  },
+  "southerner-man/thrall-survival-5": {
+    "action": "Pins a hide to the outer cistern rim with one palm and leans back into a pull with the bone scraper, chin turned from the salt",
+    "kind": "work",
+    "shape": "brace",
+    "view": "level-right"
+  },
+  "southerner-woman/thrall-animal-handling-5": {
+    "action": "Crouches beside an empty marble tether ring to flick grit loose with the hoof pick, tucking her chin into the crook of her elbow at a noise outside",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "high-right"
+  },
+  "southerner-woman/thrall-artistry-5": {
+    "action": "Lifts on her toes to strike the frame drum once with the heel of her hand, chin hanging low as the note rolls into the bare courtside seats",
+    "kind": "work",
+    "shape": "spring",
+    "view": "low-left"
+  },
+  "southerner-woman/thrall-athletics-4": {
+    "action": "Pushes the tied sack onto a dry ferry step with both forearms, one foot still in the shallows and her gaze fixed on the empty place a ferry should be",
+    "kind": "work",
+    "shape": "lunge",
+    "view": "side-right"
+  },
+  "southerner-woman/thrall-athletics-5": {
+    "action": "Straightens under the hanging kites with the short axe lifted beside her ear, sighting down at a split along the end grain",
+    "kind": "work",
+    "shape": "arch",
+    "view": "low-right"
+  },
+  "southerner-woman/thrall-cooking-4": {
+    "action": "Rolls her wrist to slide a blistered flatbread from the skillet onto the hearth stone, opposite shoulder drawing back from the heat",
+    "kind": "work",
+    "shape": "twist",
+    "view": "level-right"
+  },
+  "southerner-woman/thrall-doctor-4": {
+    "action": "Pins the splints to the shutter ledge with one elbow and yanks their tie snug, chin lifted in satisfaction as the two stick ends snap into line",
+    "kind": "work",
+    "shape": "brace",
+    "view": "high-left"
+  },
+  "southerner-woman/thrall-leadership-4": {
+    "action": "Drives a painted peg into the top tally hole with a sharp push of the thumb, the other two jammed between her fingers and both heels off the boards",
+    "kind": "work",
+    "shape": "reach",
+    "view": "low-left"
+  },
+  "southerner-woman/thrall-leadership-5": {
+    "action": "Crosses the wet pavers with a linen signal flag held low over the driest strip, free hand beckoning from the far side of a flooded inscription",
+    "kind": "work",
+    "shape": "stride",
+    "view": "side-right"
+  },
+  "southerner-woman/thrall-nature-4": {
+    "action": "Kneels beside the nursery bed and gives the woven tray a hard tap with her knuckles, staring after the tight row of seeds that jumps from its rim",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "high-right"
+  },
+  "southerner-woman/thrall-nature-5": {
+    "action": "Draws the hoe sideways across the coral bed to break a clod, front thigh low and the far heel set against its stone border",
+    "kind": "work",
+    "shape": "lunge",
+    "view": "low-left"
+  },
+  "southerner-woman/thrall-negotiation-4": {
+    "action": "Sits upright on the ledge with the parcel beside her, turning the seal press just enough for a sharp edge of wax to fall from its face into her palm",
+    "kind": "work",
+    "shape": "perch",
+    "view": "side-left"
+  },
+  "southerner-woman/thrall-roguery-4": {
+    "action": "Squats with both feet close and riffles the cards down against the stage in one sharp fan, watching the doorway as her thumb gathers them back",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "level-right"
+  },
+  "southerner-woman/thrall-survival-3": {
+    "action": "Pulls the bone scraper down a hide stretched along the rock shelf, outside elbow flared and one heel tucked against the shelf lip",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "high-left"
+  },
+  "southerner-woman/thrall-survival-4": {
+    "action": "Reaches across a blackened niche and hooks her twine through an old lamp fitting, gaze cutting sideways as the loop tightens across the sunlit circle",
+    "kind": "work",
+    "shape": "reach",
+    "view": "side-right"
+  },
+  "westerner-man/thrall-animal-handling-5": {
+    "action": "Runs the wicker scoop along the top of the stone manger to spread feed, shoulders following the scoop as his near foot passes the gatepost",
+    "kind": "work",
+    "shape": "stride",
+    "view": "low-right"
+  },
+  "westerner-man/thrall-artistry-4": {
+    "action": "Braces a boot against a sunk cart wheel and wrenches the carved block off damp cloth, eyeing a corner that has printed too dark",
+    "kind": "work",
+    "shape": "brace",
+    "view": "side-left"
+  },
+  "westerner-man/thrall-artistry-5": {
+    "action": "Sits on the rim of an acoustic hollow and blows across one reed, both feet resting on the floor as he tilts an ear toward the echo",
+    "kind": "quiet",
+    "shape": "perch",
+    "view": "high-right"
+  },
+  "westerner-man/thrall-athletics-4": {
+    "action": "Swings the axe edge up out of a split length of kindling, the grain twisting open around it as his far shoulder pulls back",
+    "kind": "work",
+    "shape": "twist",
+    "view": "low-left"
+  },
+  "westerner-man/thrall-athletics-5": {
+    "action": "Lunges down onto the flat spade and levers a knotted root up like a prize, one eyebrow high and a bent shield scrap rising with it",
+    "kind": "work",
+    "shape": "lunge",
+    "view": "level-left"
+  },
+  "westerner-man/thrall-cooking-5": {
+    "action": "Catches two curling ribbons of dough with the scraper and folds them against the edge of a low board, knees spread beside the bench",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "high-right"
+  },
+  "westerner-man/thrall-doctor-5": {
+    "action": "Leans across the splint table to cinch the tie, lifting one heel and shooting a sharp glance toward the old hatch as the loose end slips past his thumb",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "level-right"
+  },
+  "westerner-man/thrall-leadership-5": {
+    "action": "Reaches over the gap with the folded flag pointed toward a loose quay plank, eyes wandering beyond it to the black water where the pier starts again",
+    "kind": "work",
+    "shape": "reach",
+    "view": "low-left"
+  },
+  "westerner-man/thrall-lore-4": {
+    "action": "Perches at the end of a low shelf and pulls the scroll knot between two fingernails, glare fixed on the low vault as the linen begins to slip",
+    "kind": "work",
+    "shape": "perch",
+    "view": "level-right"
+  },
+  "westerner-man/thrall-mining-4": {
+    "action": "Follows the rising seam with his chalk wedge almost overhead, shading his eyes from the yellow crystal with the other forearm",
+    "kind": "work",
+    "shape": "arch",
+    "view": "side-left"
+  },
+  "westerner-man/thrall-nature-4": {
+    "action": "Sweeps the hoe sideways around the boundary stone with both wrists close, grinning as the shallow stroke uncovers a second ring of tiny markers",
+    "kind": "work",
+    "shape": "twist",
+    "view": "low-right"
+  },
+  "westerner-man/thrall-nature-5": {
+    "action": "Crouches around a seedling with the watering can tipped to a thread, smiling at the little shell it floats out of the dirt",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "high-left"
+  },
+  "westerner-man/thrall-negotiation-3": {
+    "action": "Leans back into a vanished barrel niche, letting one balance pan settle against the back of his open hand as he watches the other rise",
+    "kind": "quiet",
+    "shape": "recline",
+    "view": "level-left"
+  },
+  "westerner-man/thrall-negotiation-4": {
+    "action": "Pitches over the counting frame to slam two beads against a rail, turning an ear toward the speaking tube to hear how loudly it carries",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "high-right"
+  },
+  "westerner-man/thrall-negotiation-5": {
+    "action": "Catches the parcel against a dock cleat with one knee and works the seal press into the soft pitch with a small roll of the wrist",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "side-right"
+  },
+  "westerner-man/thrall-roguery-5": {
+    "action": "Takes a dock stair at a slow stride, holding the coin sideways to a bent nail to test if it would pass through the gap",
+    "kind": "quiet",
+    "shape": "stride",
+    "view": "low-left"
+  },
+  "westerner-man/thrall-survival-4": {
+    "action": "Keeps his boots close and scrapes a hide stretched along a low root, leaning back into the stroke with the iron ball beside his heel",
+    "kind": "work",
+    "shape": "brace",
+    "view": "level-right"
+  },
+  "westerner-man/thrall-survival-5": {
+    "action": "Spreads the map against the face of a sword-shaped stone and catches one snapping corner above his shoulder, looking along the trail",
+    "kind": "work",
+    "shape": "reach",
+    "view": "high-left"
+  },
+  "westerner-woman/thrall-animal-handling-5": {
+    "action": "Arches beneath the chariot gate to hang the headstall where a wheel groove crosses the wall, staring at the buckle until it hangs exactly square",
+    "kind": "work",
+    "shape": "arch",
+    "view": "side-right"
+  },
+  "westerner-woman/thrall-artistry-4": {
+    "action": "Perches at a potter's ledge and rolls the glazed bowl against her fingertips to carry the wet brush stripe cleanly around the foot",
+    "kind": "work",
+    "shape": "perch",
+    "view": "high-right"
+  },
+  "westerner-woman/thrall-artistry-5": {
+    "action": "Plants a heel on a plinth base and carries the short bow across the fiddle, chin tipped toward the strings while its free end swings clear",
+    "kind": "work",
+    "shape": "twist",
+    "view": "low-left"
+  },
+  "westerner-woman/thrall-athletics-4": {
+    "action": "Shoulders the tied grain sack up a rounded buttress while shooting a sideways look down the loading gate, both hands curled under the seam",
+    "kind": "work",
+    "shape": "brace",
+    "view": "level-left"
+  },
+  "westerner-woman/thrall-cooking-5": {
+    "action": "Chases the last curls of flour off a buckled board with the scraper at full extension, one palm planted near the board's lifting corner",
+    "kind": "work",
+    "shape": "reach",
+    "view": "high-right"
+  },
+  "westerner-woman/thrall-doctor-5": {
+    "action": "Kneels beside the infirmary step and balances the spoon over a stone ledge, stopping the flask mid-pour with a small turn of her wrist",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "side-left"
+  },
+  "westerner-woman/thrall-leadership-4": {
+    "action": "Leans out through the shift hut opening and taps each painted peg against the sill, eyes following the pale stones assembled below like an early crew",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "low-right"
+  },
+  "westerner-woman/thrall-mining-3": {
+    "action": "Perches on the mine brace and marks the seam beneath a cluster of stone ears, grinning as a fleck of chalk lands in the nearest one",
+    "kind": "quiet",
+    "shape": "perch",
+    "view": "level-right"
+  },
+  "westerner-woman/thrall-mining-5": {
+    "action": "Skims the wooden scoop along the bottom of the seam, free hand braced against the rock while blue gravel jumps onto its flat lip",
+    "kind": "work",
+    "shape": "lunge",
+    "view": "high-left"
+  },
+  "westerner-woman/thrall-nature-3": {
+    "action": "Reaches between the stone fingers and snaps the pruning shears around a single twig, cheek turned outward and eyes set on the statue's missing face",
+    "kind": "work",
+    "shape": "reach",
+    "view": "side-right"
+  },
+  "westerner-woman/thrall-negotiation-5": {
+    "action": "Braces the counting frame against the counter corner and walks three beads across with one thumbnail, looking on with a soft smile as the last clicks home",
+    "kind": "work",
+    "shape": "brace",
+    "view": "low-right"
+  },
+  "westerner-woman/thrall-roguery-5": {
+    "action": "Crouches at the soot-black niche and hooks the pouch flap open with a single high crooked finger, head cocked at the white handprint above it",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "high-left"
+  },
+  "westerner-woman/thrall-survival-3": {
+    "action": "Pins a hide against the abbey hoop with one knee and draws the bone scraper down in a single stroke, eyes steady as a ribbon of pale scrap curls away",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "level-left"
+  },
+  "westerner-woman/thrall-survival-4": {
+    "action": "Bows over a peg in the shelter of the dike, both boots close and jaw set, driving the hammer square while the guy line twitches against her shin",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "side-left"
+  },
+  "westerner-woman/thrall-survival-5": {
+    "action": "Reaches back from the ford to lift a snagged fold of twine from the high bank, knees bending as her face turns upstream",
+    "kind": "work",
+    "shape": "arch",
+    "view": "high-right"
+  },
+  "wolfkin-man/thrall-animal-handling-4": {
+    "action": "Backs against the stable jamb and yanks the lead through its knot, glaring into the empty stall as the whole coil jumps loose beside his leg",
+    "kind": "work",
+    "shape": "brace",
+    "view": "level-left"
+  },
+  "wolfkin-man/thrall-artistry-5": {
+    "action": "Strides across a puppet slot with the fiddle tucked under his chin, finishing a long bow stroke as the leading heel finds the opposite lip",
+    "kind": "work",
+    "shape": "stride",
+    "view": "low-right"
+  },
+  "wolfkin-man/thrall-leadership-5": {
+    "action": "Arches away from the catwalk rail and sends one quiet bell note down the shaft, eyes lowered to count the lit stripes between his feet",
+    "kind": "work",
+    "shape": "arch",
+    "view": "side-right"
+  },
+  "wolfkin-man/thrall-lore-3": {
+    "action": "Bends over the shelf and traps a turned ledger leaf under one nail, cool smile directed at the pressed moth level with his cheek",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "high-left"
+  },
+  "wolfkin-man/thrall-mining-4": {
+    "action": "Kneels beneath the keystone and chalks the seam at shoulder height, eyes following the last mineral thread while the collar chains hang slack at his wrists",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "low-left"
+  },
+  "wolfkin-man/thrall-nature-3": {
+    "action": "Drops his hips beside a buried stair tread and levers the short hoe under it, a slow smile crossing his face as a row of pale sprouts tips over",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "side-left"
+  },
+  "wolfkin-man/thrall-negotiation-3": {
+    "action": "Sits below the empty relic shelf with the counting frame balanced on an upturned palm, sliding one bead at a time to hear it knock",
+    "kind": "quiet",
+    "shape": "perch",
+    "view": "level-right"
+  },
+  "wolfkin-man/thrall-negotiation-4": {
+    "action": "Slides the parcel to the far end of the freight counter, both wrists close as he stamps the seal beside a stripe of faded paint",
+    "kind": "work",
+    "shape": "reach",
+    "view": "high-right"
+  },
+  "wolfkin-man/thrall-roguery-3": {
+    "action": "Whips around at the cellar stair with the pouch flap hooked on his thumb, eyes darting from the wall prints to the trapdoor",
+    "kind": "work",
+    "shape": "twist",
+    "view": "level-left"
+  },
+  "wolfkin-man/thrall-survival-5": {
+    "action": "Reaches across an empty kneeling hollow for the tallest yarrow stem, chest low while the wicker basket dangles from the elbow as still as the stone",
+    "kind": "work",
+    "shape": "lunge",
+    "view": "low-right"
+  },
+  "wolfkin-woman/thrall-animal-handling-4": {
+    "action": "Kneels at a terrace rim and draws the headstall across the stone to inspect a frayed edge, lowering her cheek toward the strap",
+    "kind": "work",
+    "shape": "kneel",
+    "view": "high-left"
+  },
+  "wolfkin-woman/thrall-animal-handling-5": {
+    "action": "Rests against the bridge footing, pinching one stray hair off the grooming brush and lining it up beside the copper coins in the mortar",
+    "kind": "quiet",
+    "shape": "recline",
+    "view": "side-left"
+  },
+  "wolfkin-woman/thrall-artistry-4": {
+    "action": "Tips the fiddle up beneath her jaw and bears down on a short bow stroke, glaring at the rain threading between the posting holes",
+    "kind": "work",
+    "shape": "arch",
+    "view": "low-right"
+  },
+  "wolfkin-woman/thrall-cooking-5": {
+    "action": "Keeps her boots close and feeds the bread peel in with an emphatic shoulder dip, one brow lifting at the swollen loaf and the iron ball beside her heel",
+    "kind": "work",
+    "shape": "brace",
+    "view": "level-left"
+  },
+  "wolfkin-woman/thrall-doctor-4": {
+    "action": "Perches at the shutter ledge, feet close and the iron ball beside her heel, rocking the pestle hard enough to split a seed as she glares toward the door",
+    "kind": "work",
+    "shape": "perch",
+    "view": "high-right"
+  },
+  "wolfkin-woman/thrall-leadership-4": {
+    "action": "Holds the slate up against one shoulder to catch the last light, stretching her free arm across the doorway while her eyes stay on the distant belfry",
+    "kind": "work",
+    "shape": "reach",
+    "view": "low-left"
+  },
+  "wolfkin-woman/thrall-lore-4": {
+    "action": "Perches at the archive step with the clay fragment near a curl in the plaster, eyes searching the space beyond it, fingertips touching only the shard",
+    "kind": "quiet",
+    "shape": "perch",
+    "view": "side-right"
+  },
+  "wolfkin-woman/thrall-mining-3": {
+    "action": "Slides the chalk wedge up a seam to leave a short pale stroke beside the fossil, chin tipped back and the spare elbow braced against the quarry wall",
+    "kind": "work",
+    "shape": "arch",
+    "view": "low-right"
+  },
+  "wolfkin-woman/thrall-mining-5": {
+    "action": "Drops into a tight squat and taps the wedge with her iron striker, her spare hand cupped to catch a loose pebble beside the boulder's stone teeth",
+    "kind": "work",
+    "shape": "crouch",
+    "view": "high-left"
+  },
+  "wolfkin-woman/thrall-nature-3": {
+    "action": "Takes a careful pace along the drowned timber, draws the sickle through the reeds and gathers their wet tops under her other wrist",
+    "kind": "work",
+    "shape": "stride",
+    "view": "level-right"
+  },
+  "wolfkin-woman/thrall-nature-4": {
+    "action": "Twists beneath an apple bough and reaches back with the shears, chin tilted high to let the first clipped shoot drop past her cheek",
+    "kind": "work",
+    "shape": "twist",
+    "view": "side-left"
+  },
+  "wolfkin-woman/thrall-negotiation-3": {
+    "action": "Pitches over the counter to trickle the spice onto a balance pan one grain at a time, lifting her chin proudly when the far pan finally rises",
+    "kind": "work",
+    "shape": "pitch",
+    "view": "high-right"
+  },
+  "wolfkin-woman/thrall-roguery-4": {
+    "action": "Leans against the cellar stair with the jug parked by her elbow and the tin cup warming both hands, gaze drifting to the lime crown",
+    "kind": "quiet",
+    "shape": "recline",
+    "view": "level-left"
+  },
+  "wolfkin-woman/thrall-roguery-5": {
+    "action": "Slips through the sea door with the pouch clasped beside her thigh, holding it ajar with her palm a moment longer as she looks back into the passage",
+    "kind": "work",
+    "shape": "stride",
+    "view": "low-left"
+  },
+  "wolfkin-woman/thrall-survival-4": {
+    "action": "Braces a foot against the furnace sill and yanks the twine loop around the windbreak lashings, glare turned down toward the cobalt slag as the poles bend",
+    "kind": "work",
+    "shape": "brace",
+    "view": "side-right"
+  }
+}

@@ -394,6 +394,7 @@ export function artSpec(look: Concept, archetypes: string[]): ArtSpec {
     clothes: male && look.bulge === 'large' ? addBulge(look.clothes)[0] : look.clothes,
     gear: anatomical ? 'empty hands' : look.kit, colors, persona: primary, personality: look.group.toLowerCase(), expression: look.face,
     height_cm: look.heightCm,
+    ...(look.splashScene?.view ? { _offlineSplashView: look.splashScene.view } : {}),
     ...(look.splashScene?.posture ? { posture: look.splashScene.posture } : {}),
     ...(look.vignette?.trim() ? { vignette: look.vignette.trim() } : {}),
     faces: {

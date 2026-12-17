@@ -1,12 +1,12 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
-import { readFileSync, writeFileSync } from 'node:fs';
+import { writeFileSync } from 'node:fs';
 import { checkLocations, stageNewLocations } from '../../v6/tools/merc-looks/location-variety.mjs';
 import { checkGladiators } from '../../v6/tools/thrall-looks/gladiator-locations.mjs';
 import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
 
 const path = 'v6/tools/thrall-looks/looks.json';
-const current = JSON.parse(readFileSync(path, 'utf8'));
+const current = JSON.parse(execFileSync('git', ['show', '4e2b9a492:' + path], { encoding: 'utf8', maxBuffer: 16 * 1024 ** 2 }));
 const prior = JSON.parse(execFileSync('git', ['show', '0090f6187:' + path], { encoding: 'utf8', maxBuffer: 16 * 1024 ** 2 }));
 const report = checkGladiators(current);
 const changed = Object.keys(current).filter(id => JSON.stringify(current[id]) !== JSON.stringify(prior[id]));
