@@ -8744,6 +8744,14 @@
     "portraitReview": "pending",
     "source": "E-0506:easterner-woman/thrall-roguery-5"
   },
+  "easterner-woman/thrall-smithing-4": {
+    "base": "img/units/shared/easterner-woman/thrall-smithing-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 151.96244494991046,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-smithing-4"
+  },
   "easterner-woman/thrall-spirit-2": {
     "base": "img/units/shared/easterner-woman/thrall-spirit-2",
     "canvas": "v3",
@@ -8783,6 +8791,14 @@
     "drawnCm": 158.25247755927984,
     "portraitReview": "pending",
     "source": "E-0536:thrall/easterner-woman/thrall-survival-5"
+  },
+  "easterner-woman/thrall-tailoring-2": {
+    "base": "img/units/shared/easterner-woman/thrall-tailoring-2",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 163.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/easterner-woman/thrall-tailoring-2"
   },
   "easterner-woman/thrall-tailoring-3": {
     "base": "img/units/shared/easterner-woman/thrall-tailoring-3",
@@ -9967,6 +9983,14 @@
     "portraitReview": "pending",
     "source": "E-0536:thrall/elf-man/thrall-artistry-3"
   },
+  "elf-man/thrall-athletics-2": {
+    "base": "img/units/shared/elf-man/thrall-athletics-2",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 175.8536897301445,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-man/thrall-athletics-2"
+  },
   "elf-man/thrall-athletics-3": {
     "base": "img/units/shared/elf-man/thrall-athletics-3",
     "canvas": "v3",
@@ -10238,6 +10262,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-negotiation-4"
   },
+  "elf-man/thrall-ranged-2": {
+    "base": "img/units/shared/elf-man/thrall-ranged-2",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 174.1718918234214,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-man/thrall-ranged-2"
+  },
   "elf-man/thrall-ranged-3": {
     "base": "img/units/shared/elf-man/thrall-ranged-3",
     "canvas": "v3",
@@ -10277,6 +10309,22 @@
     "drawnCm": 183.884988298228,
     "portraitReview": "pending",
     "source": "E-0506:elf-man/thrall-smithing-2"
+  },
+  "elf-man/thrall-smithing-3": {
+    "base": "img/units/shared/elf-man/thrall-smithing-3",
+    "canvas": "v3",
+    "cm": 192,
+    "drawnCm": 172.68629631797694,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-man/thrall-smithing-3"
+  },
+  "elf-man/thrall-smithing-4": {
+    "base": "img/units/shared/elf-man/thrall-smithing-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 162.16216216216216,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-man/thrall-smithing-4"
   },
   "elf-man/thrall-spirit-2": {
     "base": "img/units/shared/elf-man/thrall-spirit-2",
@@ -11488,6 +11536,14 @@
     "cm": 178,
     "source": "E-0354:elf-woman/tailoring"
   },
+  "elf-woman/thrall-artistry-3": {
+    "base": "img/units/shared/elf-woman/thrall-artistry-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 171.98876340079116,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-artistry-3"
+  },
   "elf-woman/thrall-artistry-4": {
     "base": "img/units/shared/elf-woman/thrall-artistry-4",
     "canvas": "v3",
@@ -11518,6 +11574,22 @@
     "drawnCm": 169.9989850806861,
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-athletics-3"
+  },
+  "elf-woman/thrall-cooking-2": {
+    "base": "img/units/shared/elf-woman/thrall-cooking-2",
+    "canvas": "v3",
+    "cm": 173,
+    "drawnCm": 173.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-cooking-2"
+  },
+  "elf-woman/thrall-cooking-3": {
+    "base": "img/units/shared/elf-woman/thrall-cooking-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 173.7198838070285,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-cooking-3"
   },
   "elf-woman/thrall-crafting-2": {
     "base": "img/units/shared/elf-woman/thrall-crafting-2",
@@ -11599,6 +11671,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-leadership-3"
   },
+  "elf-woman/thrall-leadership-4": {
+    "base": "img/units/shared/elf-woman/thrall-leadership-4",
+    "canvas": "v3",
+    "cm": 178,
+    "drawnCm": 177.99908424908423,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-leadership-4"
+  },
   "elf-woman/thrall-leadership-5": {
     "base": "img/units/shared/elf-woman/thrall-leadership-5",
     "canvas": "v3",
@@ -11606,6 +11686,22 @@
     "drawnCm": 166.02102933038188,
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-leadership-5"
+  },
+  "elf-woman/thrall-lore-3": {
+    "base": "img/units/shared/elf-woman/thrall-lore-3",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 171.5740535753819,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-lore-3"
+  },
+  "elf-woman/thrall-lore-4": {
+    "base": "img/units/shared/elf-woman/thrall-lore-4",
+    "canvas": "v3",
+    "cm": 174,
+    "drawnCm": 171.59371425130954,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-lore-4"
   },
   "elf-woman/thrall-magic-3": {
     "base": "img/units/shared/elf-woman/thrall-magic-3",
