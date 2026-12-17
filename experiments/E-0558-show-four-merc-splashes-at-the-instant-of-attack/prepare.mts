@@ -20,6 +20,14 @@ const studies = [
     'Three-quarter side view. She smashes clean through a wooden door with her shield shoulder first. At impact her forward boot breaks the threshold, rear foot still pushing off, cheek just above the tilted shield. Her sword arm trails low behind her. Her braid flies straight back',
     'A snowbound watchtower at dawn. Splintered oak boards spring apart around the shield rim. A shaft of golden daylight cuts through the dusty blue darkness of the guardroom'],
 ];
+// The second pair changes only the instant of action and the camera.
+for (const [original,action] of [
+  ['arrow','The shot has flown. From just above the water, a huge foreshortened arrowhead rushes past us at lower left, its red fletching well clear of the bow. Behind it she twists back in a knee slide, bow arm extended, empty string straight, drawing hand snapped open behind her ear'],
+  ['shield','Low side view. She bursts left to right through the oak door like a sprinter, torso pitched far forward, shoulder driving her black shield through the boards. Her lead knee is up and rear boot kicks high behind her. The snapped iron latch flies ahead of the shield. Sword and braid stream back'],
+]) {
+  const [,id,,place]=studies.find(([name])=>name===original)!;
+  studies.push([original+'-impact',id,action,place]);
+}
 const words=(s:string)=>s.trim().split(/\s+/).length;
 for (const [name,id,action,vignette] of studies) {
   const dir=fileURLToPath(new URL('./raw/'+name+'/',import.meta.url));
@@ -40,5 +48,12 @@ for (const [name,id,action,vignette] of studies) {
   }
   assert.equal(readFileSync(resolve(dir,'splash-prompt.txt'),'utf8').trimEnd(),splash.trimEnd());
   assert.equal(readFileSync(resolve(dir,'sheet-prompt.txt'),'utf8').trimEnd(),old.sheet.trimEnd());
-  console.log(name,id,words(old.splash),words(splash));
+  if(name.endsWith('-impact')){
+    const first=resolve(dir,'..',name.slice(0,-7));
+    const before=readFileSync(resolve(first,'splash-prompt.txt'),'utf8').trimEnd();
+    const fixed=(text:string)=>text.replace(/^Splash: .*$/m,'');
+    assert.equal(fixed(splash.trimEnd()),fixed(before));
+    assert.equal(readFileSync(resolve(first,'sheet-prompt.txt'),'utf8'),readFileSync(resolve(dir,'sheet-prompt.txt'),'utf8'));
+    console.log(name,id,words(before),words(splash));
+  } else console.log(name,id,words(old.splash),words(splash));
 }

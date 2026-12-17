@@ -5,7 +5,7 @@ date: 2026-12-17
 status: done
 type: lab
 question: Can the attack read at full-body card scale with the event lighting and matching portraits?
-verdict: The Wolfkin reads as airborne with the hammer overhead. All four paintings fit. Stray divider pixels held three portrait strips.
+verdict: The Wolfkin reads as airborne with the hammer overhead. All six paintings fit. The archer and guard retries still leave the attack direction ambiguous.
 decisions: [D-1273]
 commit: 5d1fa66d5
 ---
@@ -43,4 +43,17 @@ The designer prefers the stronger action direction. The gallery has two women. K
 
 The raised hammer, bent legs and gap above the shadow made the Wolfkin’s leap readable. For an attack, pick one instant and make the result visible at card size. The archer still looks like she is aiming. The shield fighter could be absorbing a hit. More spray or debris alone would leave those readings intact.
 
-For a future archer study, catch the arrow just clear of the bow, its head large in the foreground, her drawing hand snapped back past her ear. For a shield bash, show the fighter driving off her rear toes, the shield already through the door and the broken latch flying ahead of its rim. These are proposed alternatives. No additional draws have been issued.
+For a future archer study, catch the arrow just clear of the bow, its head large in the foreground, her drawing hand snapped back past her ear. For a shield bash, show the fighter driving off her rear toes, the shield already through the door and the broken latch flying ahead of its rim. The designer then said “ok try again”.
+
+## Impact retry
+
+The two studies kept the catalog identities, clothes, gear, scenery, event finish and expressions. Only the splash line changes in each saved prompt. Two subscription Sol low splash draws, one per subject, no paid API or sprite work. Both previous versions are preserved. One combined Luna medium read covered both new files. The earlier receipt covers the originals.
+
+[The arrow and the shield](https://chatgpt.com/space/page_17ac7dca96288191b1d7b99fa50495d4) pairs each retry with the original. The cold text reader understood the released shot and shield charge, with uncertainty about portrait spacing, the mask and the watchtower interior. The actual image read was less decisive.
+
+| Study | Words | Panel | Card crop loss | Result |
+| --- | ---: | --- | ---: | --- |
+| arrow-impact | 639 → 639 | 933 × 1254 | 0.80% | The arrow is in flight. She could be dodging it. Passed the cutter. |
+| shield-impact | 650 → 657 | 940 × 1254 | 0.05% | Front knee up, rear boot planted. Still reads as blocking. Held for extra portrait bands. |
+
+The shield preview preserves the isolated six-pixel run at row 637 and the edge speck at row 1253. All four expressions remain visible. The Page uses the keyed files, verified against their local hashes. Both new paintings are fully opaque. No roster changes or further draws.
