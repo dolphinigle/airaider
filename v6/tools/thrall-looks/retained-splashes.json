@@ -1,0 +1,86 @@
+{
+  "orc-man/thrall-tailoring-3": {
+    "splash": "Perches beside a dying lamp with the shuttle in both cuffed hands, pulling the seam tight without breaking his glare at whoever left the wick untrimmed; a hard glare and compressed lips",
+    "splashScene": {
+      "kind": "work",
+      "phase": "perch",
+      "shape": "perch",
+      "view": "high-right",
+      "posture": "sitting"
+    }
+  },
+  "orc-man/thrall-survival-4": {
+    "splash": "Hooks the basket over one elbow and jerks a fern free root first, already staring at the second stone eye as wet grit flies past his cheek; sharp restless eyes and an immediately set jaw; the opaque fitted lower garment stays fully visible, with the tool clear of its front",
+    "splashScene": {
+      "kind": "work",
+      "phase": "reach",
+      "shape": "reach",
+      "view": "low-left"
+    }
+  },
+  "orc-man/thrall-smithing-5": {
+    "splash": "Pitches over the anvil with his chin low, catching the edge of the blank with one last hammer blow as a spark lights the owlet bones; lowered eyelids and a slack mouth with a lowered chin",
+    "splashScene": {
+      "kind": "work",
+      "phase": "pitch",
+      "shape": "pitch",
+      "view": "side-left"
+    }
+  },
+  "orc-woman/thrall-athletics-4": {
+    "splash": "Stoops over the axe handle to free its head from split wood, both feet close and one heel pinning the log against the stone horse; a pointed glare and closed tight jaw, keeping the ankles close enough for the short ankle chain",
+    "splashScene": {
+      "kind": "work",
+      "phase": "pitch",
+      "shape": "pitch",
+      "view": "level-left"
+    }
+  },
+  "orc-woman/thrall-crafting-4": {
+    "splash": "Lifts onto her toes and drives the square mallet into a loose wedge, her other palm up like a drillmaster demanding silence before the old gate drops; sharp restless eyes and an immediately set jaw",
+    "splashScene": {
+      "kind": "work",
+      "phase": "spring",
+      "shape": "spring",
+      "view": "low-left"
+    }
+  },
+  "orc-woman/thrall-artistry-5": {
+    "splash": "Squats with both heels close and paints a crescent inside the bowl without lifting the brush, tilting her head to match the curve; an even gaze and relaxed uneven mouth, keeping the ankles close enough for the short ankle chain; the small iron ball trails low by the rear foot",
+    "splashScene": {
+      "kind": "work",
+      "phase": "crouch",
+      "shape": "crouch",
+      "view": "low-right",
+      "posture": "crouching"
+    }
+  },
+  "orc-woman/thrall-animal-handling-4": {
+    "splash": "Perches sidesaddle on the low rail with ankles together, hauling a stiff headstall strap through its buckle while glaring into the empty stall; a pointed glare and closed tight jaw",
+    "splashScene": {
+      "kind": "work",
+      "phase": "perch",
+      "shape": "perch",
+      "view": "high-right",
+      "posture": "sitting"
+    }
+  },
+  "orc-woman/thrall-animal-handling-5": {
+    "splash": "Leans back against a warped stall post and draws the animal lead through a jammed loop, loose coils hanging beside the boot; a calm proud smile and chin lifted after hard work",
+    "splashScene": {
+      "kind": "work",
+      "phase": "brace",
+      "shape": "brace",
+      "view": "side-left"
+    }
+  },
+  "orc-woman/thrall-alchemy-4": {
+    "splash": "Raises the hemp frame to the oven slit like a cook checking a loaf, chin lifting as the sediment peels away in one piece; a calm proud smile and chin lifted after hard work",
+    "splashScene": {
+      "kind": "work",
+      "phase": "reach",
+      "shape": "reach",
+      "view": "low-right"
+    }
+  }
+}

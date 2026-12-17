@@ -1,5 +1,5 @@
 // Render offline art with the live splash and sprite styles (E-0483).
-import { directSplash } from './splash-direction.mjs';
+import { directSplash } from './splash-composition.mjs';
 import { constants, copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -54,10 +54,9 @@ export function kitMotion(kit: string): 'blowpipe' | 'tube' | 'slingstaff' | 'sl
 }
 
 export type SplashScene = {
-  kind: 'quiet' | 'work' | 'combat';
-  phase: string;
-  view?: string;
-  shape?: string;
+  plan?: string;
+  kind?: 'quiet' | 'work' | 'combat';
+  phase?: string;
   posture?: ArtSpec['posture'];
 };
 
@@ -66,7 +65,7 @@ export const INSET_LAYOUT = 'inset-layout-v1';
 export type OfflinePromptSpec = ArtSpec & {
   _offlineSheetStyle?: typeof CONCISE_SHEET_STYLE;
   _offlineArtLayout?: typeof INSET_LAYOUT;
-  _offlineSplashView?: string;
+  _offlineSplashPlan?: string;
 };
 
 const INSET_TEMPLATE = fileURLToPath(new URL('./t-inset-mag.png', import.meta.url));
@@ -136,7 +135,7 @@ export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: st
   const carry = motion === 'worn' ? 'wearing' : motion === 'floating' ? 'accompanied by' : 'carrying';
   const inset = spec._offlineArtLayout === INSET_LAYOUT;
   const base = splashPrompt(spec, inset, equipment?.splash).replace('; carrying empty hands', '; hands empty');
-  const splash = spec._offlineSplashView ? directSplash({ splashScene: { view: spec._offlineSplashView } }, base) : base;
+  const splash = spec._offlineSplashPlan ? directSplash({ splashScene: { plan: spec._offlineSplashPlan } }, base) : base;
   return {
     splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
     sheet: sheetPrompt({ ...spec, gear }, inset, equipment?.sheet)

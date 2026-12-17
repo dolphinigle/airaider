@@ -6,10 +6,10 @@ StartLimitBurst=4
 [Service]
 Type=exec
 WorkingDirectory=%h/airaider/2
-ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0554-compare-splash-pose-variety-before-and-after-full-art/thrall-splashes-v3.py run --policy-sha256 ${E0548_THRALL_POLICY_SHA256}
+ExecStart=/usr/bin/python3 -B %h/airaider/2/experiments/E-0555-review-individual-splash-compositions-across-the-roster-like/thrall-splashes-v4.py run --policy-sha256 ${E0548_THRALL_POLICY_SHA256}
 Environment=PATH=%h/.nvm/versions/node/v22.15.0/bin:/usr/local/bin:/usr/bin:/bin:%h/.local/bin
 Environment=PYTHONPATH=%h/airaider/2/experiments/E-0536-recover-held-merc-and-thrall-sets-after-thrall-production
-EnvironmentFile=%h/airaider/2/experiments/E-0548-trial-square-offline-splashes-and-replace-the-misframed-pane/raw/recovery-v2/thrall-splashes-v3.env
+EnvironmentFile=%h/airaider/2/experiments/E-0548-trial-square-offline-splashes-and-replace-the-misframed-pane/raw/recovery-v2/thrall-splashes-v4.env
 Environment=OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
 UnsetEnvironment=OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID PYTHONHOME
 Restart=on-failure

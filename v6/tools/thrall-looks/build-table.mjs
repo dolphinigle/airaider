@@ -477,7 +477,9 @@ function build() {
   // Approved live sets extend the audited five; rebuilding never redraws or replaces their source specs.
   const previous = read(join(home, 'looks.json'));
   stageNewLocations(looks, previous);
-  stageSplashDirections(looks, previous, read(join(home, 'splash-action.json')), read(join(home, 'splash-trades.json')));
+  // Preserve exactly the nine E-0554 compositions prepared before the E-0213 review.
+  for (const [id, scene] of Object.entries(read(join(home, 'retained-splashes.json')))) Object.assign(looks[id], scene);
+  stageSplashDirections(looks, previous, read(join(home, 'splash-directions.json')));
   const approved = Object.entries(previous).filter(([, look]) => look.designerApproved);
   for (const [id, look] of approved) {
     const key = id.replace(/-\d+$/, ''), group = mapping.groups[key];

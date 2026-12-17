@@ -433,4 +433,5 @@ New record: `node tools/rec.mjs experiment "slug title"`. The table below is gen
 | [E-0552](E-0552-vary-unit-splash-locations-independently-of-occupation/) | Vary unit splash locations independently of occupation | lab | done | 49 gladiators use 15 places across four combat skills. All sprite prompts are unchanged. | 2026-12-17 |
 | [E-0553](E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/) | "About 1,900 new events, each with four tellings dealt by place, tone, people and cause" | lab | running |  | 2026-12-17 |
 | [E-0554](E-0554-compare-splash-pose-variety-before-and-after-full-art/) | Compare splash pose variety before and after full art | lab | done | Repeated gladiator drills predated full art. All 190 unstarted splash actions now differ, with 12 silhouettes and eight viewpoints. | 2026-12-17 |
+| [E-0555](E-0555-review-individual-splash-compositions-across-the-roster-like/) | Review individual splash compositions across the roster like the original merc pass | lab | done | Rewrote 139 of 181 unstarted actions. The two independent variety passes identified 24 compositions to revise after drafting. | 2026-12-17 |
 <!-- index:end -->

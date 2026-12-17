@@ -10,6 +10,10 @@ decisions: [D-1273]
 commit: 4e2b9a492
 ---
 
+## Historical scope
+
+[E-0555](../E-0555-review-individual-splash-compositions-across-the-roster-like/README.md) replaced the shape and camera constraints with the original merc cross-table review. Only nine requests had started. Use the new guide for all future work. The historical audit reads the catalog at `0b60902a6`.
+
 ## Question
 
 The designer asked “pls check: with the full art thing are the poses also as varied as before? before we have many weird poses, like mid swing sword, mid work, etc”.
@@ -27,7 +31,7 @@ At 4e2b9a492, 63 installed combat cutouts and 107 installed combat paintings eac
 
 ## New directions
 
-The stopped E-0548 queue left 190 untouched source holds with no admitted splash, comprising 44 combat-class and 146 other thralls. Other jobs already have their splash or a saved request. Two authors revisited their proposed actions against the merc tables. An independent text review made 17 further corrections for reach, kit, expression or character. See the [shared authoring guide](../../v6/tools/merc-looks/splashes.md), [action table](../../v6/tools/thrall-looks/splash-action.json) and [trade table](../../v6/tools/thrall-looks/splash-trades.json).
+The stopped E-0548 queue left 190 untouched source holds with no admitted splash, comprising 44 combat-class and 146 other thralls. Other jobs already have their splash or a saved request. Two authors revisited their proposed actions against the merc tables. An independent text review made 17 further corrections for reach, kit, expression or character. See the [shared authoring guide](../../v6/tools/merc-looks/splashes.md), action and trade tables at `0b60902a6`.
 
 The 190 actions span 141 work moments, 29 combat moments and 20 quiet ones. All 129 represented groups have distinct views and body shapes within the revised siblings. The camera can look up, down, from near profile or eye level, on either side. An orc animal handler perches sidesaddle on a rail with ankles together and wrestles a strap through its buckle. A swordswoman springs across a canyon gap, slashing a reed screen diagonally. The prompt puts the moment first, leaves her gaze free and still frames the entire figure, gear and face. A cold Luna text read correctly identified the actions and cameras. We clarified the full-body line and specified painted space for lowered poses.
 
