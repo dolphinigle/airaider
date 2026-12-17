@@ -45,8 +45,8 @@ describe('raid events (D-1103 point 1594)', () => {
     expect(post.title).toBe(h.title);
     const k = +h.pic.slice(-1) - 1; // point 1598: the title, the line and the picture are one take's
     expect([h.title, h.news]).toEqual([e.texts[k]!.t, e.texts[k]!.l]);
-    expect(post.line.startsWith(h.news)).toBe(true);
-    expect(post.line).toContain(`("${q.title}")`);
+    expect(post.line).toBe(h.news); // point 1639: the story alone
+    expect(post.gave).toContain(`("${q.title}")`);
     expect(post.why).toMatch(/Prestige/);
   });
 });
