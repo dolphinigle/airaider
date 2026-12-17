@@ -11,6 +11,10 @@ You get about a dozen events. Each telling's frame is written out, with its plac
 
 **What the captive buildings do:** a captive is a prisoner of the company, not yet a thrall. The Captive Market brings captives in and sells them. The Broker's Hall is where mercs with a hard stare and a hard voice train captives to obey, one after another, and where outsiders come asking for a trained captive of a certain kind; it is a place of drills, chains and standoffs as much as of letters and coin. The Training Pit turns a captive into a thrall or a merc, and teaches thralls. The captives in these scenes look as rule 9 says, and every one is an adult.
 
+**An extra quest or side quest** means somebody turns up, or something happens, that brings the company work: a fight for the squad (the quest board), a client for goods, a relic or a hired merc (the Contracts Office), a client for a trained captive (the Broker's Hall). The story is how the work came to us. Never say exactly what is asked for. Say plainly that the work pays the sure extra in the effect as well; it is promised, not yet in hand.
+
+**Captives in training** (the Broker's Hall): the people in the frame after {A} may be captives, one or several; say "a captive", "the biggest of them", never {B}.
+
 **{A} and {B}** are the cast's roles, the first two people of the frame, with those genders ("he", "she"). When the cast is a group or everyone, use no {A}: say "two of the farm hands", "the cook", "the squad". An old event whose cast says "always a thrall" has that person in rags and collar; "always a merc" is free. Anyone else named {A} or {B} may be a merc or a thrall in the game, so do not call them one.
 
 **If the place really cannot carry the trigger,** put another place id from this batch in `place`; keep this rare. A trigger's race beats a dealt race.
@@ -41,6 +45,7 @@ You get about a dozen events. Each telling's frame is written out, with its plac
 | 22 | a locked strongbox | 4-5 | "lootbox" |
 | 24 | favour with a faction (only when the trigger names one) | 1-5 | the faction |
 | 31 | goods lost from the stores | 1-5 | the good |
+| 34 | captives in training gain or lose obedience (only when the trigger names the Broker's Hall) | 1-5 | "captives" |
 | 36 | Morale up or down | 1 (with another row at 2-5) | "A", "B", "both", "everyone", or a race |
 | 37 | Terror up or down, thralls only (good: less of it, or more where the story is about control) | 1 (with another row at 2-3) | "A", "B", "thralls" |
 | 38 | {A} and {B} one step closer or one step apart | 1 (with another row at 2-3) | "closer" or "apart" |

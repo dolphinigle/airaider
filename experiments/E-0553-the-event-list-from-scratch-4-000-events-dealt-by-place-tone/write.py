@@ -75,5 +75,5 @@ if __name__ == '__main__':
     if sys.argv[1] == 'plan': plan(); sys.exit()
     Q = json.load(open(here + '/raw/plan.json')); want = sys.argv[3:] or list(Q)
     for x in KEEP: [used[D[x]['tellings'][k - 1]['place']].append(y['title']) or titles.setdefault(y['title'].lower(), x) for k, (y, _) in KEEP[x].items()]
-    for f in sorted(glob.glob(W + '/b*.jsonl')): [learn(e) for e in map(json.loads, open(f))]
+    for f in sorted(glob.glob(W + '/[bh]*.jsonl')): [learn(e) for e in map(json.loads, open(f))]
     with ThreadPoolExecutor(int(sys.argv[2])) as ex: list(ex.map(lambda n: job(n, Q[n]), want))
