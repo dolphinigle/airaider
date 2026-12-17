@@ -1,4 +1,4 @@
-// engine/events/list: the E-0516 event list (docs/design/event-design.md; data/events-list.json, built by experiments/E-0516-*/build_engine.py).
+// engine/events/list: the E-0516 event list (docs/design/events.md; data/events-list.json, built by experiments/E-0516-*/build_engine.py).
 // when.ts reads an event's conditions and binds its cast (fits); give.ts applies its effect rows (applyGive). Nothing here is wired into the
 // director, the week or the UI yet.
 

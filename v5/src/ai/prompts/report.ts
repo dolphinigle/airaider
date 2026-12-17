@@ -34,7 +34,7 @@ export function reportPrompt(r: ReportReq): AiPrompt {
       `story: a tiny story of one small, everyday thing that happened to ${first} in that work this week, ${st.up ? 'something that went well and cheered them up' : 'something that went a little wrong and put them in a bad mood'}. It makes sense to someone who knows nothing else about the week. One or two short sentences, ten to thirty words, plain past tense, naming ${first}; no numbers.`);
     fields.story = str;
   }
-  // D-1103 point 1550 (event-design.md, point 1484): next week's event card re-titled and re-told for its cast. Point 1564: the AI gets the
+  // D-1103 point 1550 (events.md, point 1484): next week's event card re-titled and re-told for its cast. Point 1564: the AI gets the
   // event's news (one of its written news lines, dealt) and tells it as news, what happened and what it means; the picture is not described
   if (r.event) {
     const ev = r.event;

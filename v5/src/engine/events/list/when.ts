@@ -1,4 +1,4 @@
-// engine/events/list/when.ts: the E-0516 event list's conditions (docs/design/event-design.md "Every trigger"; the shapes in
+// engine/events/list/when.ts: the E-0516 event list's conditions (docs/design/events.md "Every trigger"; the shapes in
 // experiments/E-0516-*/compile.py's header). fits(s, e) says whether event `e` can fire now and binds its cast: A and B (unit ids) and the
 // {faction} / {other} slots the list leaves for the engine. Every fact is read from the game's own state and helpers; nothing here
 // changes the state or draws from s.rng (a pick among the fits is a hash of the seed, the week and the event).
@@ -102,7 +102,7 @@ export function unsupportedOf(e: ListEvent): string[] {
 
 const EPS = 1e-9;
 const lc = (x: string): string => x.toLowerCase();
-const NEWCOMER_WEEKS = 4; // event-design.md: "a newcomer (under 4 weeks)" (P.relations.justMet's 4)
+const NEWCOMER_WEEKS = 4; // events.md: "a newcomer (under 4 weeks)" (P.relations.justMet's 4)
 const PILE_WEEKS = 20;    // balance.md §2's piles: stock above 20 weeks of use, gold above 20 weeks of wages
 const LOW_WEEKS = 2;      // week/topics.ts: a good "runs out in a week or two"
 

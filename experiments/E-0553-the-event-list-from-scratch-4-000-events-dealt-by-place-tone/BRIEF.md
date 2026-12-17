@@ -19,7 +19,7 @@ Your frames file has one event a line. The frame was dealt so that the whole lis
 | `kind` | the kind of incident |
 | `light`, `frame` | the hour and weather, and how the picture is seen |
 
-Read first, under /home/irvan/airaider/4: `docs/design/event-design.md` ("The values" and "Every reward and penalty", with what was removed) and `docs/design/samples.md` section 2 (the plain voice).
+Read first, under /home/irvan/airaider/4: `docs/design/events.md` ("The values" and "Every reward and penalty", with what was removed) and `docs/design/samples.md` section 2 (the plain voice).
 
 ## Rules
 1. **Something happens that a player would tell a friend about.** It belongs to this place and these people. If it could happen unchanged in any other room, find a better one.
@@ -33,6 +33,8 @@ Read first, under /home/irvan/airaider/4: `docs/design/event-design.md` ("The va
 8. **Dark is the look, not the story.** This is dark fantasy in its poses, shadows and danger: a raider striding out of the fire, a rider made of smoke, thorns closing round a man's arm. It is not grief. No dead friends, dead parents, widows, graves, keepsakes or mourning, and nobody weeps; at most one story in fifty touches a death at all. For `menacing`, `fierce`, `tense`, `eerie` and `cool`, put a threat or a hard physical struggle in the picture.
 
 11. **The story fits any company that meets the trigger** (the designer, D-1103 point 1688). The more the trigger says, the more the story may use: "somebody works as the Keeper at the Zoo" may bring a parrot; "a captive is in training at the Broker's Hall" only what every company with captives in training has (captives, a Handler, chains, the Hall, the Prison). What comes from outside (weather, a stranger, a beast that wanders in, an accident) and what anybody could do (hold, carry, chase, catch, refuse, take a dare) fit every company. A trade, a pet, a hobby, a habit or a past of {A}'s, and a crew or building, come only from the trigger. The places dealt already follow this. The model is "She Came Back with a Beam" (the designer: "good"): "The stair broke, and {A} was trapped holding it up on his back. A captive was loose beside an open door. She fetched a beam and propped up the stair, and the other captives follow her example." "The Parrot Gave the Order", where {A} had taught the parrot to shout orders, needs a merc who trains animals, so it belongs to an animal trigger, not to captives in training.
+
+12. **Every story makes sense to a player who sees only the card** (the designer: "making no sense is a problem"): the title, the text, the effect chip. The player never reads the place's description: a thing from the place may appear, but the story never hangs on it, on a custom, a saying or an omen made up to join two facts. Why one thing led to the next is plain without any explaining. The dealt `kind` is a hint: drop it when it does not fit. `strange` means uncanny (a sound nobody can place, a door found open), never absurd.
 
 **The model is "The Pig by the Ovens"** (the designer: "amazing"): "A huge pig walked in out of the storm and lay down by the ovens, and {A} could not bring herself to cook it. Its owner turned up in the morning and paid with a week of food." One odd, concrete thing happens; one feeling anybody can read; the picture is the whole story; the gift follows plainly.
 

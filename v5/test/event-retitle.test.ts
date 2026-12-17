@@ -1,4 +1,4 @@
-// D-1103 point 1550 (event-design.md "The rulings"; the designer, point 1484: "just rmb AI will re-title and re-flavor the events as
+// D-1103 point 1550 (events.md "The rulings"; the designer, point 1484: "just rmb AI will re-title and re-flavor the events as
 // apporpriate"): next week's list event rides on the week report's call; its AI title and line land on its post; with no reply the take's
 // own words stand.
 import { describe, expect, it } from 'vitest';

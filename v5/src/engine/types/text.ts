@@ -92,7 +92,7 @@ export interface ReportReq extends ReqBase {
   kind: 'report';
   company?: string;                              // the company's name (names/company companyForAi)
   epithet?: EpithetNaming;
-  /** D-1103 point 1550: next week's list event, re-titled and re-flavored for its cast (event-design.md, point 1484): the post (id, week,
+  /** D-1103 point 1550: next week's list event, re-titled and re-flavored for its cast (events.md, point 1484): the post (id, week,
    *  its offline title), the moment in words with the cast named, the cast, good or bad, the shown take as the fallback and its other takes as samples */
   event?: { id: string; week: number; title: string; line: string; about: string; cast: string; names?: string[]; good: boolean };
   story?: { unit: string; who: string; at: string; up: boolean }; // D-1103 point 1461: the week's tiny story: the merc (name, persona), where it worked, good or bad

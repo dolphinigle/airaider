@@ -385,7 +385,7 @@ export function reportRequest(s: GameState): void {
 }
 
 /**
- * D-1103 point 1550 (event-design.md "The rulings": "the AI re-titles and re-flavors each event to fit its cast and moment"; the designer,
+ * D-1103 point 1550 (events.md "The rulings": "the AI re-titles and re-flavors each event to fit its cast and moment"; the designer,
  * point 1484: "just rmb AI will re-title and re-flavor the events as apporpriate"): next week's list event rides on the report's call, as
  * its headline comment does (D-1187): its moment in words with the cast named (the list's `ai` line), the cast (name, a thrall's status,
  * man or woman), its shown take as the fallback and its other three takes as samples (dealt examples, samples.md). The post is next week's

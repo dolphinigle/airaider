@@ -1,4 +1,4 @@
-// D-1103 point 1540 (D-1261; event-design.md "The values", "Settled", "Repeats", "The event's cast picks the version"): the E-0516 list's
+// D-1103 point 1540 (D-1261; events.md "The values", "Settled", "Repeats", "The event's cast picks the version"): the E-0516 list's
 // weekly roll (events/list/fire.ts) behind P.events.list: a star by the shares, 60% good, a fitting event fired at the week's start with
 // the take matching its cast, its {A}/{B} named, its picture key, no rumour.
 import { describe, expect, it } from 'vitest';

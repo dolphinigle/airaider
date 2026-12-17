@@ -1,16 +1,497 @@
-# Weekly events
+# Events: the core document
 
-> **The full design (2026-12-13, D-1261, D-1262):** [event-design.md](event-design.md): AI flavor on authored facts, no choices, unit events, one event on 96% of weeks, each star valued against the Core Balancing Table, every reward and trigger. It supersedes the numbers below where they differ; nothing of it is built yet.
+**The one document for events** (the designer, D-1103 point 1690: "there is a core event document right? make sure theres only one of them"): what an event is and what it may do, how the list, its texts and its pictures are made, and the history. `event-design.md` and `event-sop.md` now only point here; put every new event rule in this page.
+
+- **Part 1, [What an event is](#part-1-what-an-event-is):** the rulings (D-1261, D-1262), the values, every reward and penalty, every trigger.
+- **Part 2, [How events are made](#part-2-how-events-are-made):** the pipeline, the writers' rules, the new list (E-0553), adding an event or a family later.
+- **Part 3, [The first weekly events](#part-3-the-first-weekly-events-d-0406-history):** the D-0406 system as built in 2026-11; history, superseded where Parts 1 and 2 differ.
+
+The pictures' look is the shared scene style ([scene-art.md](scene-art.md)), which the core art document (D-1103 point 1689) holds for all art; the event-only picture rules (places, people, variety) stay here. The writers' full brief for the new list: E-0553 `BRIEF.md` and `BRIEF-WRITE.md`.
+
+**The story rules the new list settled** (points 1658-1690): a story fits any company that meets its trigger, and a building is shown only when the trigger names it (point 1688); every story makes sense to a player who sees only the card, and a reader with no other context checks each one (point 1690); a job's or a building's event stays at or near its building (point 1690); dark is the look, not the story (point 1663); thralls live in a hard world, never sexual (points 1666, 1679, 1683).
+
+## Part 1: What an event is
+
+The design of every event: what writes its words, how one is valued against the economy, every reward and penalty with its value, and every trigger. [events.md](#part-3-the-first-weekly-events-d-0406-history) holds the earlier rules (D-0406: one-week bends, no permanent loss, an answer line) and the names; [balance.md](balance.md) section 3.14 the director's paper rows (R110-R116). Worked out with the designer on 2026-12-13 (the artifact "Events: full design draft", tabs 1-3). **Built (D-1103 point 1540):** the list (2,157 events, `v5/src/engine/data/events-list.json`) rolls once a week behind `P.events.list` (events/list/fire.ts: when.ts reads the triggers, give.ts applies the effects); every effect row is built (rows 4 and 9: point 1541); the AI re-title and re-flavor rides the week report's call, the cast stands on the picture's bottom left (points 1548-1550); still to come: the pictures themselves (a placeholder panel shows until each is drawn). **How the events are made, and how to add an event or a family: [event-sop.md](#part-2-how-events-are-made).**
+
+### The rulings (D-1261)
+
+- **Text:** the engine sets each event's facts (its triggers, effect chips and cast); the AI re-titles and re-flavors each event to fit its cast and moment (D-1103 point 1484, the designer: "just rmb AI will re-title and re-flavor the events as apporpriate"), steered by written pools ([samples.md](samples.md)). Each event carries (point 1500) a **generic description** the AI is given ("winter fun, everyone gains Morale") and **four offline titles and lines, one for each of its four pictures**, each a different take; with the AI off the shown picture's text shows. **Point 1564 replaces the shown line:** the paper shows the take's title with the event's **news** (three or four written news lines an event, `data/pools/event-news.json`, E-0527, one dealt by hash), and that news is what the AI tells again; the take's line only describes its picture (the picture prompts' source).
+- **The list holds concepts; the rest is derived** (point 1502, the designer: "rmb just the concepts from which we later derive image, ai instructions, etc"). An event on the list is its concept: family, star, good or bad, rolled or guaranteed, triggers, cast, effect, the moment in a few plain sentences, art mood, rungs and mirror. Its AI description, its four takes (pictures and offline texts) and its picture prompts are made from the concept in a later pass, by the rules here.
+- **The four picture concepts are on the list** (point 1505, the designer: "i notice a trend, all the image expressions are samey. i think you want to add to the concept table the image concepts too for all 4 of each event. then do check theyre VARIED. not all smiling, etc"; "you can use our current system of archetypes to randomly assign two archetypes"; "same with body types"): each take's figures are dealt a people, a body type and an archetype, each take a framing, a light and a beat; the writer sets each figure's expression and pose in character; a check holds the variety.
+- **Concept fields** (point 1503, the designer: "\"answer line\" is not needed, remove. guaranteed should be very small number. can have several effects form the reward list if it matches the event lore. wtf is \"art mood\"? mirror doesnt always exist"): **no answer line** (this replaces events.md's answer line for these events); **guaranteed events are very few**, only the key milestones; an event may carry **several effects** from the reward list when its story calls for them, their values summed to its star; a **mirror** (bad twin) exists only where the story has one. How hot its pictures are (slice of life, middle or hot; point 1494) is one field of the concept.
+- **No choices.** Events never offer choices.
+- **Unit events, a new class:** very flexible, one unit or several, each with a rarity and an effect. The moment of the week goes; unit events take its job. Life events such as weddings, and faction conflicts, are events.
+- **About one a week:** an event on 96% of weeks from Prestige tier 4 (D-1103 point 1631; was week 10), none the week after an event that lasts several weeks; common ones often, rare ones rarely. Only mercs and thralls take part, never a captive (point 1632).
+- **Presentation:** most events show the planned GPT image; unit and life events show the cast as sprites on location (web/MomentScene.tsx).
+- **Balance:** the net of all events is a small positive, valued as WP against the Core Balancing Table row; a strong rare good event is cancelled by a strong rare bad one; Morale counts 0 WP (temporary).
+
+### The values (the designer's numbers)
+
+- **The values:** "ok change the value to: 3%, 6%, 12%, 25%, 50%".
+- **The shares:** "share of event: 50 25 12 6 3 or something like that should be fine".
+- Each star still carries about the same expected value a week, about 1.5% of the company's week. That is the inverse-of-chance rule, on round numbers.
+
+| ★ | 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|---|
+| Share of weeks | 50% | 25% | 12% | 6% | 3% |
+| About once in | 2 weeks | 4 weeks | 8 weeks | 17 weeks | 33 weeks |
+| **Value, % of the company's week** | **3%** | **6%** | **12%** | **25%** | **50%** |
+| Expected a week (share × value) | 1.50% | 1.50% | 1.44% | 1.50% | 1.50% |
+
+**The gross a week** is 7.4% of the company's week, if every event sat at its band. The 1★ Morale-only events make it less.
+
+**The net then follows from the good share g:** net = (2g − 1) × 7.4%.
+
+| Good share g | 55% | 60% | 70% | 75% | 84% |
+|---|---|---|---|---|---|
+| Net, % of the company's week | +0.7% | +1.5% | +3.0% | +3.7% | +5.0% |
+
+- **A net of 5%** (my reading of you) needs 84% of the value good: nearly all good news.
+- **A net of about 0.5–1.5%** needs 55–60% good, about today's 60%.
+- I recommend **60% good, a net of +1.5%**. Bad events still come often enough to matter. **Your call.**
+
+### How many events (D-1103 point 1481)
+
+- **Target raised: at least double, 2,000 or more** (point 1498, the designer: "i think you want to double the event count, at least, because many are very specific, e.g., only on certain biomes"): a company sees only part of the list (E-0515: 57-87%), so the list grows until each kind of company has enough.
+- **Target: 500 / 200 / 100 / 100 / 100 events at 1★ to 5★, 1,000 in all** (the designer, 2026-12-13: "im thinking 500 200 100 100 100"). A playthrough (about 350 weeks, an event on 96% of weeks from week 10) shows about 330: 165 / 83 / 40 / 20 / 10, so one run sees about a third of the 1★ list and a tenth of the 5★ list, and seldom repeats one.
+- **A reward comes through its own story, never a plain supply drop** (D-1103 point 1485, the designer on tab 6: "also the unique event per reward is a good idea instead of a simple "supply" event"): Meat comes as a hunter's stag, Wine as the barrels a stuck trader pays with, a potion as what a Shaman boils from leftovers. No "a supply cart arrives: +goods" event.
+- **Notes for the full list** (point 1501, the designer: "btw do note some events are always guaranteed, e.g., the event after you open warehouse (it still takes the event slot). needs should have a 1* version too like slightly weaker versions. unnowns and recruit should have multiple per star, from common to rare ones."):
+  - **Guaranteed events** (the key events, e.g. the week after the Warehouse opens) come for sure and still take that week's event slot; they are on the list with the rest, marked guaranteed.
+  - **Needs reach 1★** with slighter versions (one good's use eased or drained a week, a need ×0.9 or ×1.1).
+  - **Unknowns and recruits span every star**, several a star, from a common Unknown at 1★ to a rare one at 5★.
+- **Many events may give the same reward** (the designer: "its fimne for multiple events to give the same reward, as designed earlier"). An event's variety is its trigger, its cast, its words and its picture; its effect is a row of the reward list at its star, so a new event needs no tuning of its own.
+- **Repeats** (Claude's gaps; the designer: no "once per playthrough"): any event may come again, just not soon: no 1-2★ event again within about 20 weeks, no 3-5★ within about 50. With 100 events a rare star, a repeat there is already rare. About half of each star's list fits any company from week 10, so the early game draws from a wide list.
+- **How the list is written: ideas first, completeness second** (the designer, 2026-12-13: "the way you design events should be a combination of completeness and idea. i.e. dont force events by enforcing "must have event for X", but rather, "ooh, an event like X could be fun / make sense lets put it in""). Each event exists because it is a fun or fitting moment for this world (a cook proud of a stew, two zealots of rival gods at one shrine), never to fill a grid. The reward and trigger lists are a map for spotting gaps and sparking ideas, not a quota: a trigger or a reward with no event is fine, and no event is written just to cover a row.
+- **Staging** (Claude's): the event system is built with a first batch of about 200 (100 / 40 / 20 / 20 / 20) to playtest how events feel and come; the rest fill to the target with the pool tool (about 100 a call, so a batch repeats nothing), with the designer reading a sample of each star. Pictures: four a event, 4,000 at the target, about $32 on the Batch API; 1-2★ skip the per-image check (art budget by visibility).
+
+### Faction conflicts are events too
+
+The designer's note: "also note that conflict is also events".
+
+- **What they are.** The six relation shapes between two factions (D-1124): War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance.
+- **What changes.** They join the event system. Each one is:
+  - **valued** like any other event, by the WP it brings: the extra faction work a week it deals for its weeks, and the favour a side-taking job pays;
+  - **starred** by that value;
+  - **shown** as an event;
+  - **counted in the net.**
+- **Where they come from.** They keep their own clock, as they do today (D-1153: none before the Embassy), so they sit outside the weekly roll with the other caused events: key events, the calendar, raids, life events such as weddings. Their value still counts in the company's net. So does every caused event's, priced by its expected rate a week.
+- **What follows from them.** A quest that takes a side, and a merc's remark about its people's war (points 1311, 1330), stay the conflict's knock-on, not new events.
+
+### Good and bad sides
+
+The designer's note: "do remember that most "effect" can have positive and negative". Nearly every effect comes in a good and a bad version, at the same star: a building +x% and −x%, a unit's good and bad week, a gift and a loss of the same size. A strong rare good event is cancelled by its strong rare bad twin, and the good share (above) sets how much of the value is good.
+
+### Many small 1★ events
+
+The designer's rule: "there should be a bunch of 1* events with very minor effects too like increaed morale".
+
+- **1★ is the home of the small events:**
+  - Morale-only ones: company mood, a unit's good or bad week, a pair's small moment, a wedding;
+  - tiny goods or one unit's small boost.
+- **The 1★ value (3%) is the top of the band, not a target.** A Morale-only event is worth 0 WP and still counts as a 1★ by how often it comes.
+- **The net is read off the real pool,** each event's own value × its chance. So a 1★ pool full of 0-WP Morale events lowers the gross. The rarer stars keep their bands, and the net comes out a little lower than the target: the safe side.
+- **Morale-only events stay even and slight in Morale points** (R116): the good and bad ones balance in points, as company mood does today.
+
+### Growing and flat effects (the designer's rule)
+
+- **Gifts grow** with the company: a free item, an Unknown, goods, gold. Their size is read off the band at the company's row, so a 2★ gift is 8.5% of that week's company at every tier.
+- **Effectiveness and output effects are flat**: "+10% Kitchen" stays +10%.
+- **An event's star is constant at every tier** (the designer's rule: "star should be constant regardless of tiers"). A gift keeps its star by growing with the company. A flat effect's value as a share moves by tier, so its one star is read from **the average of its value over the four tier middles** (a guideline estimate, as you said).
+- **A group effect is estimated on an even spread** (the designer's rule: "say a group work + x%. say its for a particular race, then just assume the race are evenly distributed and use that as the balancing number"). The group's share of the company is 1 ÷ the number of kinds: one race of 9 is 1/9, one background 1/28, one personality trait 1/24. So "+20% work for every elf this week" = 20% × 1/9 × the company's week = 2.2%, a small 1★. Everyone at one building is that building's share of the row.
+
+### Today's rows, re-starred by their estimated value
+
+| Row | Its value, % of the company's week (T1 / T2 / T3 / T4) | Average | Star now | Star by value (one for every tier) |
+|---|---|---|---|---|
+| A production building +10% / −10% for a week | 1.6 / 0.6 / 0.4 / 0.4 | 0.8 | 1★ | 1★ (a small one) |
+| A production building ±100% for a week | 16 / 5.8 / 4.3 / 4.3 | 7.6 | 3★ | 2★ (6%) |
+| One merc +10% work for a week | 1.9 / 0.8 / 0.5 / 0.3 | 0.9 | (new) | 1★ (a small one) |
+| A need met free for a week | 10.5 / 10.5 / 9.8 / 9.1 | 10 | 1½★ | 3★ (12%) |
+| A Healing potion at the tier's own star (a gift: it grows) | 35 / 33 / 19 / 24 | 28 | (new) | 4★ (25%); a common potion event gives one a few stars lower |
+
+Today's events are weak for their stars: a 3★ is worth an eighth of the company's week under these values, and a 5★ half of it.
+
+### Settled
+
+The designer: "good share is w/e u decide. frequency is right". Claude's pick: **60% of the value good, a net of +1.5% of the company's week**; an event on **96% of weeks** from week 10.
+
+---
+
+### The row values used throughout
+
+| At the tier middle | T1 (Lv 3) | T2 (Lv 9) | T3 (Lv 14) | T4 (Lv 19) | Source |
+|---|---|---|---|---|---|
+| **C**: the company's WP a week | 11.0 | 85.5 | 283.5 | 859.0 | R1, the key table |
+| **M**: one merc's WP a week | 2.05 | 6.54 | 13.71 | 29.26 | R2 (Effectiveness in it) |
+| Effectiveness E | 3% | 31% | 83% | 193% | R16 |
+| **B**: one production building's week | 1.74 | 5.00 | 12.29 | 36.78 | R111's events block |
+| **N**: one need's week of goods | 1.15 | 8.97 | 27.73 | 78.34 | R111's events block |
+| **Q**: the weekly quest's surplus | 2.75 | 17.59 | 46.20 | 164.99 | R111's events block |
+| Progress WP a week | 3.7 | 22.8 | 56.0 | 224.0 | R46 |
+| A purchase's price | 1.8 | 11.4 | 37.4 | 224.0 | R49 |
+| Stall buys a week | 0.9 | 4.8 | 8.1 | 11.1 | the loot block ("of it bought at the stall") |
+
+Gold converts at **10 gold = 1 WP** (a purchase is 18 gold for 1.8 WP; WP_TO_GOLD).
+
+### Every reward and penalty, and its value
+
+**Every effect has a good and a bad side.** Your note: "do remember that most "effect" can have positive and negative". Each reward on this list has its mirror penalty, the same formula with the sign turned: a building's or a unit's work −x%, a need drained, goods or gold lost, quest rewards cut. A gift's mirror takes away what the player already holds (goods, gold, an item). D-0406's rules bind it: no permanent loss beyond what the event names, nothing taken before the player can act (a bad gift-mirror is forecast in Coming up; no answer line, point 1503), and selling always works. The net rule then balances the two sides.
+
+**Removed:** a finished relic as an event reward (the designer: "finished relic event remove."). A relic comes from an event only as a relic Unknown (row 20). Also removed: Prestige granted or taken (the designer: "prestige granting or reduction remove"), and Market prices ±x% for a week (the designer: "market price remove"), and a sale bonus ±x% on captives and relics sold (the designer: "sale price remove."), and an injury as a penalty (the designer: "injury remove"), and a free treatment or an injury healed (the designer: "free treatment remove"), and a purchase discount (the designer: "purchase discount remove"), a trait gained or lost (the designer: "trait gained/lost remove"), a building closed for a week (the designer: "building closed remove"), and the manpower limit ±1 for a week (the designer: "manpower limit remove").
+
+**The list is open.** Whoever designs an event and comes up with a reward or penalty that is not on this list proposes adding it here first, with its value formula, before any event uses it (the designer: "pls add note to the every reward that if you come up with new stuffs you should propore seadding it").
+
+V is in WP. Values at the four tier middles where the paper has the inputs. A penalty is the same entry, negative.
+
+| # | Reward (or penalty) | Value V (WP) | T1 / T2 / T3 / T4 | Note |
+|---|---|---|---|---|
+| 1 | **Goods** (qty of one good) | qty × the good's value | — | balance.json's values; a Windfall Cart is 1.5 × M today (3.1 / 9.8 / 20.6 / 43.9) |
+| 2 | **Gold** g | g ÷ 10 | — | WP_TO_GOLD |
+| 3 | **A building's output ±x%**, n weeks | x × B × n | 1% of B: 0.02 / 0.05 / 0.12 / 0.37 | its own week for a building off the row |
+| 4 | **A building's Effectiveness ±x points**, n weeks | B × x ÷ (1 + E) × n | +10 pts: 0.17 / 0.38 / 0.67 / 1.26 | E multiplies the base |
+| 5 | **One unit's work ±x%**, n weeks | x × M × n (0 if it works no Job) | +10%: 0.21 / 0.65 / 1.37 / 2.93 | "+10% effectiveness by <merc>" |
+| 6 | **A group's work ±x%** (everyone at one building, one race, the newcomers) | x × M × the units it touches | — | the cast can be one unit or many |
+| 7 | **A need met free for a week** | N | 1.15 / 8.97 / 27.7 / 78.3 | today 1½★; by value a 4½★ (part 1) |
+| 8 | **A need drained ×m (or eased ×m < 1)** | −(m − 1) × N | ×1.5: −0.58 / −4.5 / −13.9 / −39.2 | |
+| 9 | **A good's use ±x%** (one item, not the whole need) | x × that item's week of goods | — | finer than a whole need |
+| 10 | **The weekly quest's gold ±x%** | x × the quest's gold part | — | the gold half of R43's loot (the loot block's "Gold") |
+| 11 | **The weekly quest's rewards ±x%** (loot budget) | x × the loot part | +10%: 0.26 / 2.5 / 8.6 / 40.1 | loot block, at Lv 3 / 9 / 14 / 19 |
+| 12 | **Quest foes ±x% with rewards ±x%** | 0 answered; −Q if it keeps the squad home | — | R117 |
+| 13 | **The squad starts at s HP** (Dread Fog) | priced by its pay rise, as R117 | — | |
+| 14 | **A free Healing potion** at star s | its gold ÷ 10: 2 / 7.4 / 28 / 105 / 394 at 1-5★ | the tier's own star (mine: the star a down deals on the weekly quest): T1 1½★ 3.8 (35% of C), T2 3★ 28 (33%), T3 3½★ 54 (19%), T4 4½★ 204 (24%) | at the tier's top star a potion is a 5★ event; a common potion event gives a potion two or three stars below |
+| 15 | **A free Skill XP item** | its R66 value (the easy reward at its level × the form's scale: Specific 3.39, Random 4.41, Generic 2.46) | from the loot tables | |
+| 16 | **Raise / Add / Annul a skill, Reroll an attack, Attribute trade** | their R66 item value | from Lv 11 / 16 | permanent gains: allowed as gifts (like an Unknown) |
+| 17 | **Skill XP straight to a unit** | XP ÷ 9.4 | — | the training row: 9.4 skill XP buy one point of a Trainer's week |
+| 18 | **Merc XP straight to a unit** | XP ÷ 19.8 | — | the Pit row: 19.8 merc XP a point |
+| 19 | **Lesson or conversion progress +1 week** | one Trainer-week = M | 2.05 / 6.54 / 13.7 / 29.3 | |
+| 20 | **An Unknown** (recruit, captive, relic) at star s | its loot value (R67, R86: the hardest open difficulty's odds) | the events block has it | today's free-ticket rows |
+| 22 | **A lootbox** at star s | its rung worth ÷ 10 (1★ 9 g … 5★ 2942 g) | — | the box rungs |
+| 23 | **A recruit joins** (Refugees) | the recruit ticket's value at easy's odds × count | the events block prices Refugees | |
+| 24 | **Favour ±f** with a faction (the designer: "and negative/positive faction as possible reward", point 1488) | **no method yet, Claude to propose**: a point of favour has no WP. The paper prices only a faction's deals a week (1.27 / 3.42 / 13.2 WP at Lv 11 / 16 / 21, R106) | flag | |
+| 28 | **Upkeep or wages ±x%** | 0 on the table (the table ignores wages) | flag | the gold is real in play |
+| 31 | **Theft of stock** (x% of one good) | −x × the good's stock × its value | — | a stock row: the walkthrough's piles |
+| 32 | **Theft of gold** | −gold ÷ 10 | — | must keep D-0406's "never more than the player can act on" |
+| 33 | **A captive escapes** | −its worth (captivePrice ÷ 10), lost only if its card is left or lost | — | only as today's escape threat: a quest card on the board to catch it back, recoverable (the designer: "captive escape should ONLy b the quest thing thats recoverable."); never a plain loss |
+| 34 | **The captives in training gain or lose Obedience** | the Hall work it moves, in WP | 1★ or 2★ only (the designer): 2.6 / 5.1 at Lv 9 | into the Broker's Hall's queue, what is left over to the next captive; a loss stops at nothing (D-1103 point 1686). Thralls have no Obedience (D-1244) |
+| 36 | **Morale moodlet ±** (to one, a pair, a group, all) | **0** | — | the designer's ruling |
+| 37 | **Terror ±** (a thrall) | **0** | — | Morale's twin |
+| 38 | **A relation step** (friend, rival, lovers; a wedding) | **0** | — | its moodlets are Morale |
+| 40 | **An extra quest** (the quest board, the Contracts Office or the Broker's Hall) that surely brings one reward on top of its pay | the reward's own value; the quest pays for its own work | 2★ or 3★ only (the designer) | an ordinary quest beside the board's own places (D-1103 point 1686) |
+
+D-0406's rules still bind the list: no permanent loss, nothing taken before the player can act, and selling always works. That keeps out rows 39, 32 beyond the gold the player holds, and any unwarned loss.
+
+---
+
+### Every trigger
+
+**How triggers combine.** Your rule: "pls note pairs etc should be more flxexible. eg traits doesnt have to be clashing. but ing eneral keep to MAX three required trigger. for example: a clumsy merc at kitchen is 2 triggers."
+
+- **An event needs at most three triggers, in any mix.** Each one is a single condition from the lists below. "A Clumsy merc at the Kitchen" is 2: a body trait and a workplace.
+- **Pairs and groups are free combinations, not fixed kinds.** Two units with any traits (alike, different or clashing), any backgrounds, any races, or a merc and a thrall: each unit's condition counts as one trigger. "A Kind merc and a Fearful thrall" is 2.
+- **A trigger must be easy to fit (D-1103 point 1483).** The designer, 2026-12-13: "the "both on this weeks' quest" is really difficult, dont do that for triggers." / "the "at one building" also really difficult, so if too specific it wont trigger". A pair or group trigger reads what the units **are** (traits, backgrounds, races, a merc and a thrall, a relationship, kin), never where two of them happen to be: no "both at one building", no "both on this week's quest". One unit's own place stays a fine trigger ("a Clumsy merc at the Kitchen").
+- **Relationships are triggers** (the designer: "relationship can also be trigger for events, eg father/son, good friends, rivals"): a pair's relation or kin is one trigger, often the best one, since the pair already shows it on their cards.
+- **Fewer triggers make a common event, more make a rare one.** The chance that a company has a fit comes from the even-spread rule (one trait of 24, one race of 9, one building's share).
+
+A good trigger is **visible**: the unit's card already shows it, a chip or a face. It also **explains itself**: one line says why it fired ("Brakka, a Cook, at the Kitchen"). Each one reads data the game has now.
+
+#### A unit's own data
+
+**Removed from the triggers:** gender and orientation (the designer: "gender/orientation remove from triggers"). Today's The Dread Hum (a mood event that touches one gender) goes with it, or touches a random half of the company instead. Also removed: injuries, laid up and resting as a Patient (the designer: "injuries remove"), and an epithet (the designer: "epithete remove").
+
+| Trigger | The data (exact names, count) |
+|---|---|
+| **Background** (28) | Soldier, Farmer, Hunter, Thief, Sailor, Laborer, Thug, Bandit, Merchant, Entertainer, Cook, Mercenary, Monk, Priest, Apprentice, Smith, Physician, Scholar, Artisan, Officer, Knight, Noble, Assassin, Witch, Wizard, Freed Thrall, Shaman, Courtier |
+| **Personality** (12 pairs, 24 traits) | Brave–Craven, Calm–Wrathful, Humble–Proud, Patient–Reckless, Gregarious–Quiet, Kind–Cruel, Stubborn–Fickle, Zealous–Cynical, Chaste–Lustful, Honest–Deceitful, Temperate–Greedy, Diligent–Lazy |
+| **Body** | 5 axes (Strong–Weak, Tough–Frail, Nimble–Clumsy, Clever–Dim, Handsome–Ugly; Beautiful and Very Handsome/Beautiful/Ugly), Tall, Short, 12 body types (Hunk, Muscular, Beefy, Burly, Chubby, Lean, Mature, Slender, Curvy, Voluptuous, Athletic, Thick), 2 marks (Sharp-eyed, Scarred) |
+| **Mood trait** (4) | Depressive, Pessimist, Optimist, Sanguine |
+| **Race** (9) | northerner, westerner, easterner, southerner, wolfkin, catfolk, elf, dragonkin, orc |
+| **Archetype** (152) | the voice archetypes (sweetheart, gentle giant, workaholic, hot-blooded …) |
+| **A thrall's disposition** | 21 temperaments (Defiant, Docile, Earnest worker, Fearful, Resentful, Schemer, Shy, Serene, Menacing, Masochistic …) and 10 captivity dispositions (Broken will, Perfectly trained, Content in slavery, Longing, Brainwashed, Willing, Blind loyalty, Violent, Gagged defiant, Gagged obedient) |
+| **Level, stars, a skill's level** | "a 5★ smith", "the newest Lv 1", a skill at its cap |
+| **Morale or Terror state** | high, held at its cap, a need unmet, a moodlet held (Raided, Homesick) |
+| **Time in the company** | a newcomer (under 4 weeks), N weeks in, a year in (today's "A year with the company"), the only one of its race 12+ weeks in (Homesick today) |
+| **A level-up, a first kill** | from the week's report |
+
+#### Where it is
+
+| Trigger | The data |
+|---|---|
+| **Workplace** | the building (48: production, Morale, Prestige, captive buildings) and its Job; its tier; a toggle on |
+| **On the quest** | one unit in the squad (never two together, point 1483); the quest's region, biome, weather, faction; the outcome (won, lost, a down, a standout hit) |
+| **Away** | on a Merc loan; in a lesson (trainee or Trainer) |
+| **Idle** | no Job this week |
+| **Living** | its room (Dormitory, Prison cell), its room's Style matching its race |
+
+#### Pairs and groups
+
+| Trigger | The data |
+|---|---|
+| **Relationship** | friends (Friend, Good friend, Best friend), rivals (Rival, Nemesis), lovers, engaged, married, exes (D-1123); one trigger for the pair (point 1483: "good friends, rivals") |
+| **Kin** | parent, child, sibling on the family tree (a father and son both in the company: the designer's "father/son"); off-screen kin (Letter from Home today) |
+| **The same background or race** | two Soldiers, two elves, the only orcs |
+| **Traits together** (alike, different or clashing) | opposite ends of one personality pair (Zealous with Cynical), or two hot ones (two Wrathful, two Proud) |
+| **Merc and thrall** | a merc and a thrall in the company (Kind with Fearful, Cruel with Defiant, Freed Thrall with a Defiant thrall); not tied to one building (point 1483) |
+| **A group** | everyone at a building, of a race, the squad, the newcomers |
+
+#### The company
+
+| Trigger | The data |
+|---|---|
+| **Buildings** | one stands, its tier, a toggle on, a building dark (Prestige short) |
+| **Stock** | a good running low or out, a big pile |
+| **Needs** | a need met or short this week |
+| **Prestige** | a standing reached, a rung paid, the grace pool used |
+| **Gold** | rich, broke |
+| **Calendar** | the season, winter, spring, the new year, a holiday (A Holy Day today) |
+| **Region and world** | the fort's biome, one or a pair ("the fort's biome: forest or taiga"); a region's danger or boon. Nothing finer about the fort's surroundings: the game holds only its biome (point 1489, the designer: ""forest by the base" etc not good, its not usable. the only thing we have is fort biome. fort biome can be used instead. can also be (biome is either A or B) if needed.") |
+| **Factions** | a faction's favour with the company, a standing, in debt; two factions' relation, each of the six shapes (War, Military alliance, Trade war, Trade alliance, Cold war, Intelligence alliance); a unit whose people's faction is in one (point 1488, the designer: "btw also add faction relationship as possible trigger too") |
+| **Captives and thralls** | held, how many, a conversion running, an escape |
+| **Chains** | an earlier event remembered in the chronicle (a feud that grows, a couple who marry) |
+
+#### Life events, weddings among them
+
+The relationships system (D-1123) already makes the milestones: engaged, the wedding's week, divorced, kin born into chains. They post as notices today ("the wedding the headline"). Under this design they are caused events, outside the roll, priced like the rest. A wedding is a Morale event (0 WP); a gift with it (the company's feast, a +x% week) is priced by part 2. They need their cast (the two units), their location (sprites on location, below) and their AI flavor line.
+
+---
+
+### The moment of the week and presentation
+
+**What replaces the moment of the week.** The designer: "moment can be removed then". The weekly pair moment (D-1123's interaction, one AI call a week) goes. Its job passes to the unit events:
+- a pair interaction becomes a pair unit event, cast from the same chemistry and location rules, at its star;
+- its relation step stays its effect (0 WP);
+- its AI line rides the report call as every event's flavor does, so the moment's own call is saved.
+
+**Presentation.**
+- **Every event shows a full GPT picture** (its banner card), with painted people acting the moment out. Unit events and life events like a wedding do too.
+- **Unit and life events add the cast in a corner.** The cast's real sprites stand on the picture's bottom left and play the moment: idle or work frames, a bubble each, a pose on the result. It reuses MomentScene's animation (web/MomentScene.tsx). A group event draws up to the corner's limit and names the rest.
+  - **No box.** The sprites stand straight on the painting (the designer: "the box is really ugly. can you try removing the box?").
+  - **Outlined.** Each sprite has a light outline (the designer: "maybe just give the characters outline"), a soft shadow at its feet, and its name in white outlined text. A light outline read better than a dark one over the paintings' dark lower corners (E-0514).
+  - **Animated bubbles** (the designer: "and animate their bubbles or something"). Each bubble types "…", pops in, bobs and fades before the next unit's.
+  - The designer's correction (2026-12-13): "no thats not what i mean. what i meant is the PICTURE should be like the snowball fight ones, full picture. but just have the sprites also doing on bottom left or something. the mercless one isnt very good".
+  - So the earlier plans are rejected: sprites in a bare room (MomentScene's room backdrop), and sprites standing in a people-free painted backdrop (E-0514 round 2).
+- The fixed title and the effect chips are the facts. The AI writes one flavor line from a dealt pool per event key; with the AI off, the pool line shows.
+- **Four versions of every event picture** (the designer, 2026-12-13: "add note for events: have three versions for each. a male only, female only, and mixed genders. if units are not appropriate, just have three variations."; then: "i think you want four versions, since some are asymmetric (eg merc vs thrall). so male merc vs female thrall"):
+  - a picture with people in it is drawn four times: **male only, female only, and the two mixed ones**: the event's first role male and its second female, and the other way round (a male merc with a female thrall; a female merc with a male thrall);
+  - for a symmetric event (two friends, a feast) the two mixed pictures are simply two variations of the mixed scene;
+  - a picture with no people in it gets **four plain variations** instead, picked by hash.
+  - **The four are four different takes on the event, not one scene with the genders swapped** (the designer: "and do VARY them so its less boring, i.e., dont have them in the same "scenario" just different genders"): each version shows the moment its own way (another place in the scene, another moment of it, another framing or action), so the same event seen twice looks new. The picture prompt deals a different take for each version.
+- **The art follows the merc art rules** (D-1103 point 1486, the designer: "for artwork, do follow guidelines from merc too. Eg we want the art to be beautiful, and MAY feature hot men/women as apporpriate. and most improtantly: VARIETY"): beautiful pictures; people drawn hot but SFW where the moment suits it (the unit art's appeal rules); and above all variety across events and versions: places, times of day, weather, framing, moods and peoples.
+- **The art's mood, by event: a third each** (point 1494, the designer on tab 7: "ok the hot take one is pretty good. i think you want to vary it then, some are hot take some not. pls decide which ones to make hot or not DEPENDING on the event. I think: 33% slice of life, 33% hot/sexy, 33% is middle ground."): each event carries an art mood, slice of life, middle or hot, picked by what its moment suits (a sweaty brawl or a bathhouse hot, a stray dog slice of life), about a third each over the list. **Vary the races** in every picture and across pictures (the designer: "also do vary the races involved in the iamges."): the painted people beyond the cast come from all nine peoples, never one look repeated. Orc women come up less often than the rest (the designer: "and give orc women lower piroity").
+- **The event's cast picks the version** (the designer: "yea so for example, say a wedding. then it should pick the genders that match"):
+  - a wedding of a man and a woman shows a mixed picture, of two men the male-only one, of two women the female-only one;
+  - an asymmetric event shows the mixed picture whose roles match: a male merc comforting a female thrall the "first role male" one, a female merc with a male thrall the other;
+  - a one-unit event shows its unit's gender;
+  - a company-wide event (a feast, a snowball fight) shows the company's mix (Claude's reading).
+  - The picture is drawn to its cast's genders throughout, background figures included, so it never contradicts the sprites in its corner.
+  - Mock: E-0514, tab 5 of the events artifact.
+
+## Part 2: How events are made
+
+The step-by-step way the event list, its picture concepts, its texts and its pictures are made, and how to add a new event or a whole new family later. The rules each step follows are in [event-design.md](#part-1-what-an-event-is); this page is the procedure. The designer asked for it (2026-12-13): "pls add the SOP / procedure / link to this artifact as well as guide on if later i have an idea for a new family / event idea you know how to generate everything, including how to conceptualize / generalize etc".
+
+- **The events artifact** (every tab of the design): https://claude.ai/artifact/EDLhaFJEoCsA2x2Ky4Rm9a
+- **The work folder:** `experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations/` (on GitHub: https://github.com/dolphinigle/airaider/tree/main/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations)
+- **The rulings, in order:** D-1103 points 1481-1506 (the decision log's running list); D-1261, D-1262.
+
+### The pipeline at a glance
+
+| Step | What it makes | Tool (in the work folder) | Who | Status |
+|---|---|---|---|---|
+| 1. Concepts | one record an event: family, star, side, triggers, cast, effects, the moment, picture tone, rungs and mirror | `BRIEF.md` + a part's lines in `PARTS.md`, an Opus writer a part; `check.py` | writer agents, Claude checks | done: 2,159 (tab 10) |
+| 2. Picture concepts | four takes an event: genders, beat, framing, light, place, each figure's people, body, archetype, expression, pose | `deal.py` (deals), `BRIEF-TAKES.md` (writers), `check_takes.py` | a script deals, writer agents write | sample done (tab 12) |
+| 3. Derive | an event's AI description; four offline titles and lines, one a picture; the four picture prompts | `pics/prompts.py` is the picture-prompt start; the texts' brief is still to write | Claude + writer agents | to build |
+| 4. Pictures | four pictures an event, 1536x1024 | `pics/draw.sh` (one picture through Codex on the ChatGPT plan); E-0450's launcher for a long run | script | sample (tab 12) |
+| 5. Show | the artifact's tabs | `build10.py` (the concepts), `build12.py` (the picture concepts), E-0517 `build11.py` (pictures) | Claude | as needed |
+| 6. Engine | the event data the game reads, the director's roll, the banner | not built (D-1261) | Claude | to build |
+
+Every step ends with its checker passing and the designer reading a sample.
+
+### Step 1: the concept (what one event is)
+
+A concept is the facts of an event and its moment in plain words. Nothing else is written for the list (point 1502); pictures and texts come from it.
+
+| Field | What it holds | The rule |
+|---|---|---|
+| `id` | family code and a number (`PR-085`) | unique |
+| `family` | one of the 11 families (below) | |
+| `star` | 1-5, from the value of its effects | 3 / 6 / 12 / 25 / 50% of the company's week (event-design "The values") |
+| `side` | good or bad | about 60% of the value good |
+| `guaranteed` | null, or its cause ("the week after the Warehouse opens") | very few: key milestones only (point 1503) |
+| `triggers` | at most three conditions, each read from game data | event-design "Every trigger"; never two units in one place (point 1483); the fort's biome, one or a pair (point 1489); a quest's difficulty and outcome only |
+| `cast` | none, everyone, a group, {A}, or {A} and {B} | |
+| `effects` | one or more rows of the reward list, summed to the star | event-design "Every reward and penalty"; a reward through its own story, never a supply drop (point 1485); no answer line (point 1503) |
+| `moment` | 1-3 plain sentences: what happens, why, how it leads to the effects | the plain voice (samples.md: "who says that?") |
+| `picture` | slice, middle or hot | about a third each (point 1494); a thrall may be hot, never sexual (point 1683); the three tones below |
+| `variant_of`, `variant` | the parent's id; trigger, rung or mirror | a variation is a full concept, its moment rewritten for its case |
+
+**The three picture tones** (Claude's lines, after the designer's "whats the difference between slice and middle? i cant tell?"; until then slice and middle shared one prompt line):
+
+| Tone | The people | Clothes and skin | The feel |
+|---|---|---|---|
+| Slice of life | ordinary, everyday faces and builds, not glamorised | plain work clothes, aprons, cloaks; nothing revealing | cosy, homely or funny |
+| Middle | hot people in an ordinary moment (the designer: "middle should be subtle but still hot, e.g., short sleeves, miniskirts, things linke that"; "middle is basically, hot people but ordinary slice of life situations") | flattering everyday outfits: short sleeves, miniskirts, shorts, fitted tops, open collars; no bare chests, no deep cleavage | an everyday slice of life scene |
+| Hot | hot people in a hot moment, like a popular gacha game's cast | bare chests and arms on men; cleavage, bare shoulders, thigh slits on women; no nudity | a sexy situation: a bathhouse, a sweaty brawl, a river swim |
+
+**The 11 families** (a family is a kind of moment; it spans the stars its effects reach):
+
+| Family | Code | What it is | Stars |
+|---|---|---|---|
+| The company: mood and work | CO | everyone, a people, a crew feels the week | Morale at 1★; a group's work at 2-5★ |
+| One unit | UN | one merc or thrall by what it is | 1★ small work and Morale; 2-3★ XP; 5★ a skill raised |
+| Pairs and relationships | PR | two mercs by their relation, kin or traits | 1★ a relation step; 2-4★ a pair's XP or work |
+| Mercs and thralls | MT | a merc and a thrall, or thralls together | 1★ Terror and Morale; 2-4★ Obedience, conversion |
+| Gifts by story | GI | a gift that explains itself | 1★ a few goods; 4-5★ gold, big goods, a lootbox |
+| Buildings, seasons and biomes | BU | a building's week from its crew, the season, the fort's biome | 1-4★ |
+| Needs | NE | a need eased or drained | 1★ one good's use; 3★ a need free a week; 5★ four weeks |
+| Items and potions | IT | an item or potion by its own story | 2-5★ |
+| Factions | FA | favour and the factions' relations | 1-5★ (favour's price still owed) |
+| Quests | QU | the week's quest pays more or less by its outcome | 1-5★ |
+| Unknowns and recruits | UK | an Unknown or a recruit by its own story | every star, common to rare |
+
+**How the list was written:** six Opus writers, three at a time, each given `BRIEF.md` and its part's lines from `PARTS.md` (its families, their targets by star, its starting stock from the rough list E-0515). Each appends JSON lines to `list/p<part>.jsonl` in batches of about 25. Then `python3 check.py` (0 problems needed) and `python3 build10.py BASE.html OUT.html` for tab 10.
+
+### Step 2: the picture concepts (four takes an event)
+
+Each event has four pictures; the cast's genders pick which one shows (point 1500). The four are different pictures, not one scene with the genders swapped, and they must be varied (point 1505: "not all smiling").
+
+1. **Deal** (`python3 deal.py`; seeded by the event id, so a rerun deals the same):
+   - the four takes' genders from the cast: a pair gets men only, women only, A a man with B a woman, A a woman with B a man; one unit gets A a man or a woman, with the others of either gender; everyone or a group gets men only, women only and two mixed;
+   - each take a **beat** (the start, the peak, the after, a quiet aside; shuffled), a **framing** and a **light** (four different of each);
+   - each figure a **people** (the nine; orc women at half weight, point 1494) and an **actor** (point 1508): a whole row of the Unit Art Roster for that people and gender, a merc row (E-0354's 810, built to the game's quotas and art rules) whose clothing family fits the tone (slice: plain, uniform, military, armoured, body-hugging; middle: body-hugging, skintight, military; hot: revealing, skimpy, skintight), or a thrall row (E-0359) for a thrall or captive; the row brings the look, body, fur, archetype, personality, clothing and colours, so the variety is the table's. **This is round 2 of the samples on tab 12, the designer's pick (point 1511)**: "the 2nd round take overall feels like the best", "the one WITH dealt actors".
+   - It writes `chunks/cNN.jsonl`, 18 chunks of 120 events.
+2. **Write** (an Opus writer a chunk, four at a time, given `BRIEF-TAKES.md`): keeps every dealt value unless the concept fixes it ("the orc", "a Shy thrall"; a bathhouse changes the clothes), and gives each figure what it wears here, an expression and a pose in character for its actor and the moment, each take a different place in the scene, and the take's picture: the whole prompt scene, 50-90 words of natural prose (step 4's prompt). Busy only when the moment is (the designer: "it doesnt have to be busy all the time"). Smiles about 10-20% of figures, at most two smiling leads in an event's four takes. Output `takes/cNN.jsonl`.
+3. **Check:** `python3 check_takes.py` (0 problems; the smile share; what changed from the deal).
+4. **Show:** `python3 build12.py BASE.html OUT.html takes/<file>.jsonl`.
+
+### Picture principles (what the sample rounds taught; points 1505-1512)
+
+The designer judged five rounds of sample pictures (tab 12; E-0517's ten were the first bar). What makes a good event picture:
+
+1. **A short, natural scene is the prompt** (point 1509: "i think you overspecify the gears etc"). 50-90 words of prose, never a list of every figure's fields; the dealt fields only plan the variety and check it.
+2. **The cast gets a dealt actor; everyone else is loose** (points 1508, 1512: "for the ones with two casts, the detailed one looks best. but dont make the instructions TOO detailed"). {A} and {B} are drawn from the Unit Art Roster, named in the scene by two or three key details; onlookers are a people and a gender in a few words.
+3. **Faces and body language, not hand-work** (point 1512: "the onion cutting part is bad, but them talking in close up is good"). Two people talking, arguing, comforting, close up; a reaction; a gesture. A fiddly task with the hands is never the focus.
+4. **Few people, clean frame** (point 1512). At most three people in the main action, all fully in the frame; nothing piled in the foreground; a crowd only when the moment is one.
+5. **Rich means the place and the finish, not the headcount** (point 1512: "rich scene != lots of people", "its like high quality i guess?", "you can have high qulaity image with just 2 ppl"). Texture, depth, light, weather, atmosphere; a polished, high-quality illustration.
+6. **Busy only when the moment is** (point 1511: "it doesnt have to be busy all the time"). A quiet moment is a quiet picture.
+7. **Varied, not samey** (point 1505: "not all smiling"). Expressions from each figure's personality and the moment, smiles about 10-20%; four different moments and places an event; the peoples varied, orc women seldom (point 1494).
+8. **The tone line** (point 1507): slice = ordinary people, everyday moment; middle = hot people, ordinary moment, a little skin; hot = hot people, hot moment, varied looks (not all shirtless).
+9. **The beastfolk** (point 1509): wolfkin and cat-folk men are furry anthros, dragonkin men scaled dragon anthros; their women human with ears and a tail, or horns.
+11. **Vary the locations** (the designer in play, 2026-12-15, on the full run's pictures: "seems like there is lack of variety in locations. no need to redraw just note for future redraw, if any"). For the next redraw or new events: deal each take a place from the event's whole setting (the building's rooms, its yard, the walls, the road, the river, the town, the fields, a camp, by season and biome) so an event's four takes and a family's events do not keep to the same few rooms; `BRIEF-TAKES.md` carries the same note. Also flagged for a redraw: the "Empty Store Rooms" news (UN-427 The Thieving Quartermaster) two-men take drew a figure with three arms.
+10. **Don't over-constrain** (rounds 1, 3, 4): dealt framings, flat light, forced quiet asides, forced busy scenes and dealt actors for everyone each made the pictures worse. Add a rule only when a picture shows the need.
+
+### Step 3: derive (to build)
+
+From each concept and its takes, the derive pass writes:
+- **the AI description** (point 1500): one plain line for the game AI ("winter fun, everyone gains Morale");
+- **four offline titles and lines**, one for each take's picture, each a different telling (point 1500; the AI-off text, and the AI's dealt examples, samples.md);
+- **four picture prompts**: `pics/prompts.py` shows the form: E-0514's frame, the take's picture and figures (people, body, expression, pose), the people line (hot or not), the style line without "cheerful" (point 1505: it pushed every face to a smile).
+
+### Step 4: the pictures
+
+**Never attach a style picture (D-1103 point 1650).** The first set attached the tier 2 Common Room to every request; it flattened the art and cost about $0.01 of each $0.016 picture. The style is in words only. **The full set is drawn only at step 6 of point 1652; before it, only the pilot's pictures.**
+
+- **Where: the OpenAI Batch API or the Codex subscription, either one; never direct API calls for a set** (the designer, 2026-12-16: "for future event works: image should be on batch api OR codex sub").
+  - **Batch API:** `gpt-image` at medium, half price: 342 pictures for $2.86, all back within 24 hours (E-0539 `batch.py submit`, then `poll`). Copy it for a new set without its attached picture.
+  - **Codex CLI** on the ChatGPT plan: free, about 55 s a picture, three at a time, a hidden cap that resets after some hours (E-0517: as good as the API at medium by a blind read; E-0439). `pics/draw.sh ID` draws one; for thousands, E-0450's `launch-production.sh` and `launch-limit-monitor.sh` (they wait out the cap and resume).
+  - Push the events first; the game shows its placeholder panel until the pictures are in.
+- **No vision check on the full set** (the designer: "no need for a separate vision check on those images"); a sample's read goes to Haiku only.
+- **Size:** 1536x1024; the prompt says "wide landscape (3:2)" (Codex has no size setting).
+- **The prompt** (point 1509): the frame line, the take's scene (50-90 words of natural prose, written by the takes' writer from the deal; never a list of every figure's fields: "i think you overspecify the gears etc"), the beastfolk rule (wolfkin and cat-folk men furry anthros, dragonkin men scaled dragon anthros, their women human with ears or horns), the people line by tone, the style line.
+
+### Fixed events (always come): several tellings
+
+The designer (D-1103 point 1621): "the fixed events like this to have several possible events so differnet playthrough feels different? (just flavor)". An event that always comes (a building's opening, a season, a tier) is written several ways, each its own title, line and picture; what it does never changes. Once a game: four, picked by the seed. One that comes back: more, and none again until all were shown. E-0542 `events.txt` is the form.
+
+### What the AI is given (D-1103 point 1636)
+
+The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
+
+### The new events (D-1103 points 1640-1652; E-0553)
+
+The designer's six steps (point 1652), in order; none starts before the one above is done, and steps 3 and 5 wait for the designer's OK:
+
+1. The pictures already drawn stay as placeholders.
+2. Draft the additional events, doubling the list (about 1,893 new), so a playthrough rarely shows one twice.
+3. A pilot of about 20 with pictures and stories, as an artifact; iterate until the designer's OK. **Done (point 1675).**
+4. The concepts: four (picture concept, text) pairs an event (all men, all women, two mixed), each with its own place, tone and kind of moment, as if they were four different events.
+5. The variety checks (places spread evenly and so on), then a table with samples for the designer to check.
+6. Only then the pictures, on the Codex subscription only (point 1653: never the Batch or direct API).
+
+
+- **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful. No tone leads. **Dark is the look (poses, shadows, danger), never a sad story** (point 1663): no mourning, deaths in at most 1 of 50.
+- **Thrall events stay in the thralls' world (point 1666):** collars, chains, guards, hunger, danger; about one in five is happy, and then a small relief inside that world, never cosy. Restraints come before blood and may be heavy where the story needs it (point 1679): muzzles, gags, hoods, yokes, weighted collars, chain harnesses, stocks, cages; lash marks, welts, brands and rope burns may show. Never sexual, but sexy or hot is fine (point 1683).
+- **Faces and sense (point 1663):** each face fits what is happening to that person in the picture; the picture and the title alone tell the story.
+- **Races (point 1655):** the nine races even among the people shown, men and women each, orc women at half; dealt by `deal.py`, counted by `check.py`.
+- **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks. `deal_gifts.py`, `BRIEF-GIFTS.md`.
+- **Factions' first times (point 1657):** 90 queued events, 225 stories: `deal_factions.py`, `BRIEF-FACTIONS.md`, `events/firsts.ts`. Built with a plain fact line; stories to `data/faction-events.json`.
+- **One writing phase (point 1660):** no more event text until the principles are settled (the pilot's OK: given, point 1675); now all of it together.
+- **Scenes show the act (point 1658):** scene-art.md rule 6.
+- **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
+- **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there (its trigger is to build). The condition is specific, and normal play surely meets it.
+- **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
+- **Pictures (points 1645, 1654):** the style line in [scene-art.md](scene-art.md), shared with all scene art. From E-0551's version C: no room picture attached, its rendering words, the light and colours as the scene asks; not the slice / middle / hot tone lines or "vivid saturated colors"; the Codex subscription.
+- **Variety checker, before any picture (point 1645):** the whole set is checked for sameness as the units were (E-0354 `variety-brief.md`, `table-check.mjs`): a cap on how often one place, expression, light, framing, pose, beat or story shape may come, counted over the set and over a family, then a reader for what the counts miss. Places come from a written list of at least 100, more is better (point 1648), each used a capped number of times. Sources the designer named: the 360 quest locations (4,364 named rooms, `engine/data/locations.json`) and the 50 buildings (four named stages each, `engine/data/names.ts`: "Tiled Baths", "Marble Thermae"). Inside the fort is fine as long as the places differ wildly (point 1647): name each room and its own materials (tile, brick, plaster, copper, cloth, stone), never wood by default; vary the number of people too (the first set: 90% exactly two).
+
+### Adding one new event idea later
+
+1. **Say the moment** in one line: what the player would see, and why it is fun or fitting in this world ("ideas first", event-design "How many events").
+2. **Pick its family** (the table above). If none fits, see "Adding a new family" below.
+3. **Fill the concept fields** (step 1's table):
+   - triggers from the trigger list, at most three, never two units in one place;
+   - its effects from the reward list, summed to a star by event-design's values at a Lv 9 company (C = 85.5 WP a week); a gift grows with the company, a flat effect is starred by its average over the four tiers;
+   - **a reward or trigger that is not on the lists is proposed to the designer first, with its value formula** (the designer's rule, event-design "The list is open").
+4. **Generalize it** (ask each, keep only the ones that make a real new moment):
+   - another trigger: the same idea for another trait, background, people, biome pair, season or building (a **trigger variation**);
+   - another size: the same story smaller or bigger at another star (a **rung**);
+   - the other side: its bad twin (a **mirror**), only where the story has one.
+   Each variation is its own concept with its moment rewritten.
+5. **Give it an id**: the family code and the next free number in its part file; append the line to that part's `list/p*.jsonl`.
+6. **Deal and write its takes:** rerun `deal.py` (deals are seeded by id, so old events keep theirs); write its four takes by `BRIEF-TAKES.md` (for one event Claude writes them directly); `check_takes.py`.
+7. **Derive, draw, show:** steps 3-5 for that event.
+8. **Check and commit:** `check.py`, `check_takes.py`, then commit with a D-1103 point if the designer ruled on it.
+
+### Adding a new family later (conceptualize, then generalize)
+
+1. **Name the kind of moment, not the reward.** A family is "what kind of thing happens" (two rivals, a building's week, a stranger at the gate). Write one sentence for what it is and three or four example moments you would like to see.
+2. **Set its scope:**
+   - **cast:** none, everyone, a group, one unit, a pair (a pair reads what the two are, never where they are);
+   - **triggers it uses:** which rows of the trigger list (traits, peoples, biomes, seasons, buildings, relations, factions, quest outcome);
+   - **effects it reaches:** which reward rows; their values give the **stars it spans** (a Morale-only family stays at 1★; a family that can give a need free a week reaches 3★);
+   - **its sides:** what its good and bad weeks look like, about 60% of the value good;
+   - **its picture tone:** which moments suit slice of life, middle or hot.
+3. **Find its axes of variation:** what can change while the idea stays (the trait, the people, the biome pair, the season, the building, the size). These make the trigger variations and the rungs.
+4. **Size it:** the more specific its triggers, the fewer companies see it (E-0515's eligibility: a company sees 57-87% of the list), so a narrow family needs more events. Set a target a star (the whole list is about 1,000 / 470 / 260 / 220 / 180 at 1-5★) and about 40-45% variations.
+5. **Write its part:** add a code, a line in `PARTS.md` (its families, targets by star, starting ideas) and the family to `FAMS` in `check.py` and `build10.py`; run a writer with `BRIEF.md` plus those lines; `check.py`.
+6. **Then the pipeline:** deal, takes, derive, pictures, show (steps 2-5).
+7. **Record:** a D-1103 point for the designer's ruling, the family in event-design.md and in this page's family table.
+
+### Commands
+
+```
+cd ~/airaider/4/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations
+python3 check.py                      # the concepts: counts and problems
+python3 deal.py                       # deal the takes (chunks/)
+python3 check_takes.py [takes/x.jsonl] # the takes: variety and problems
+python3 build10.py BASE.html OUT.html # tab 10: the concepts
+python3 build12.py BASE.html OUT.html takes/x.jsonl  # tab 12: picture concepts
+python3 pics/prompts.py && pics/draw.sh ID           # one picture through Codex
+```
+BASE.html is the artifact's live page (read it with the artifacts tools, or keep the last build in the scratchpad); publish the result with the artifacts tools.
+
+## Part 3: The first weekly events (D-0406, history)
+
+> **The full design (2026-12-13, D-1261, D-1262):** [event-design.md](#part-1-what-an-event-is): AI flavor on authored facts, no choices, unit events, one event on 96% of weeks, each star valued against the Core Balancing Table, every reward and trigger. It supersedes the numbers below where they differ; nothing of it is built yet.
 
 Independent good and bad one-week conditions shown at the start of the week before planning, from about week 3 to 5, in the manner of Darkest Dungeon town events. **Accepted by D-0406; implemented 2026-11-07 (D-0417, `v5/src/engine/events/`, tests `test/events.test.ts`).** Research: E-0099, games list in [reference](../reference/weekly-events-games.md). Every number is a placeholder for the balancer.
 
-## Rules (D-0406, D-0372, D-0368, D-0370)
+### Rules (D-0406, D-0372, D-0368, D-0370)
 
 - An event bends one existing system for one week and re-prices a choice the player already makes; it never adds a task. It never changes order pay. Only a building's goods output changes, not its work output.
 - Engine picks type, target, effect and tier; the AI writes only one flavour line (titles below are the fixed fallback). No permanent loss, nothing taken before the player can act, selling always works (D-0301), no raids, disease or betrayal. Every bad event shows an engine-written answer line naming the player's own stock and matching people or buildings.
 - Presentation: tag, title, flavour line, effect lines, answer line; optional one-line forecast marked "likely". Plain text first; the GUI banner highlights the matching building or stock.
 
-## Families
+### Families
 
 | Family | Rule (placeholder) |
 |---|---|
@@ -24,7 +505,7 @@ Independent good and bad one-week conditions shown at the start of the week befo
 | Regional danger / boon (D-1126) | One region's quests (a biome group: Blizzard, Rockfall Season, Overgrowth, Sandstorm, Floods, Bandit Summer): foes and rewards +25%; its boon (Thaw Roads … Harvest Fair): gold +25%. The week's board always has a card in that region (D-1103 point 1012) |
 | Market and Inn | Washed-Out Road (bad): Market stock halves, no premium tickets, selling works. Travelling Merchant (good): a one-week stall. Mercenary Caravan (good): +1 recruit ticket. Quiet Road (bad): none. (The Visiting Surgeon, Infirmary healing ×2, went with the heal work it doubled: D-0671, D-0672.) |
 
-## Names: production buildings
+### Names: production buildings
 
 The Icehouse, the Pyre and the Ritual Site and their events went with D-0574 (merged into the Laboratory).
 
@@ -43,7 +524,7 @@ The Icehouse, the Pyre and the Ritual Site and their events went with D-0574 (me
 | Shrine | Quiet Prayers | Doubt Among the Faithful | Pilgrim Visit | Blessed Week |
 | Laboratory | Static Haze | Short-Circuited Coils | Charged Air | Storm Overhead |
 
-## Names: needs
+### Names: needs
 
 Each need has a strong pair and a mild pair (D-1103 point 946, the designer: "add the midler version of goods event, e.g, dinstead of free drink, 50% less drink. similarly to consumption, 50% more and 100%"). The mild pair is 1★ and is drawn twice as often as the strong one (weights 4 and 2, the old 6 split; Claude's numbers). The thralls' three needs (Lean Rations and the rest) have the same four, in `engine/events/data.ts`.
 
@@ -56,12 +537,12 @@ Each need has a strong pair and a mild pair (D-1103 point 946, the designer: "ad
 | Entertainment | Dull Week | Festival Week | Restless Week | Street Players |
 | Medicine | Cough Season | Healer's Fair | Sniffles | Clean Air |
 
-## Director and weights (placeholders, the balancer's)
+### Director and weights (placeholders, the balancer's)
 
 Nothing random before week 10; then one roll a week (D-1153, D-1103 point 635): no event on about 20% of the weeks, else one, bad, good or company mood at 0.3 : 0.45 : 0.2. At least 2 weeks between bad events (the calm after a hard week removed, D-1131). Pools are weighted so that **scarier is rarer and later** (mild output change 8, need events 6, Market/Inn 4, strong output change 3, Foul Weather 3, Blood Moon 1.5, Dread Fog 1; strong events from week 8 to 10, Blood Moon from 15, Dread Fog from 20); each weight is multiplied by fit and cut by a cooldown of about 8 weeks, with no repeat on one target within 4 weeks. Open for the balancer: density, the forecast line, how scary Quest Danger gets. Later layers: chains, recurring town characters. **Seasons (D-0426, built):** in a winter week the calendar halts the Farm's, Pasture's and Hunter's Lodge's food, so no output event lands on those three then (no double halt); Hungry Week and Feast Day still may ([base.md](base.md) "Calendar").
 
 
-## Key events (D-0603)
+### Key events (D-0603)
 
 The designer, 2026-11-14: "a one time event that happens when inn is first opened (free recruits)", "same with market", "(it happens the next week)". A key event fires **once a game**, at the start of the week after its milestone is first reached (the building first stands), **on top of** the week's ordinary draw: it is in force for that week like a dealt event (the banner, the report's events, the text UI and the history line show it) and is remembered as done (`events.keysDone`). Its target keeps the week's draw off that target that week (one event per target a week). It is not in the draw's spacing or cooldowns. The GUI opens it as a reward popup (D-0593) as the week opens, before the week's event card: the title, the flavour, what arrived, and a Go to the screen it is used on when that door is listed there (else a plain close); once per save, week and event. The table (`KEY_EVENTS` in `events/data.ts`; numbers placeholders; the designer names further ones):
 
@@ -74,7 +555,7 @@ The designer, 2026-11-14: "a one time event that happens when inn is first opene
 
 A new key event is one row: `{ id, title, flavor, milestone: { built }, effect, times? }` with an existing effect kind (`freeItem`, D-0970, gives the Warehouse's consumable).
 
-## As built (D-0417)
+### As built (D-0417)
 
 - **When:** dealt as the week begins, before the board, the Inn and the Market are made; the banner shows on the board and the base, the names on the week's report and its history line. The deal draws only the game's seeded rng, in a fixed order.
 - **Type, then target.** The weights above are per type; a type with no fitting target is out, then the target is picked by fit (a bad Output event needs a staffed building, a bad Need Drain a serving need building, Washed-Out Road a Market, Quiet Road an Inn that recruits; a free recruit needs a free room). One event per target a week.

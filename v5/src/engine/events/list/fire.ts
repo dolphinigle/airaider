@@ -1,4 +1,4 @@
-// engine/events/list/fire.ts: the E-0516 list's weekly roll (docs/design/event-design.md "The values", "How many events", "Settled"; D-1261),
+// engine/events/list/fire.ts: the E-0516 list's weekly roll (docs/design/events.md "The values", "How many events", "Settled"; D-1261),
 // behind P.events.list. It replaces the director's random roll (director.ts drawWeek, its rumours and its mood roll); the milestones, the
 // calendar's events, the threats, the factions' and the relationships' posts stay theirs.
 //
@@ -82,7 +82,7 @@ export function pickTake(s: GameState, e: ListEvent, b: Binding): number {
   return top[hash(key) % top.length] ?? 0;
 }
 
-/** The weeks within which an event of this star is not dealt again (event-design.md "Repeats"). */
+/** The weeks within which an event of this star is not dealt again (events.md "Repeats"). */
 const repeatWeeks = (star: number): number => (star <= 2 ? P.events.listRepeat.low : P.events.listRepeat.high);
 
 /** D-1103 point 1633 (the designer: "for events that give a specific rss, it should only spawn when the production building eg magic scroll ->

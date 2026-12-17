@@ -145,7 +145,7 @@ export function eventsWeek(s: GameState, away: string[], ev: GameEvent[]): strin
   const lines = threatEnd(s, away, ev);
   moodWeek(s);
   lines.push(...soloWeek(s, ev));
-  // D-1103 point 1551 (event-design.md "The moment of the week and presentation", the designer: "moment can be removed then"): with the
+  // D-1103 point 1551 (events.md "The moment of the week and presentation", the designer: "moment can be removed then"): with the
   // E-0516 list on, its pair events take the moment's job; the week's interactions (D-1123) still step the relations as before
   if (!P.events.list) momentOfWeek(s);
   return lines;
