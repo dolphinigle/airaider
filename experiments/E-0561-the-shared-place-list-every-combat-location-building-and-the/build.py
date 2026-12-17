@@ -79,7 +79,7 @@ def build():
         P.append({**e, 'id': 'ev/' + e['id'], 'where': {'quest': 'battle-type'}.get(e['where'], e['where'])})
     for h in J(ROOT + '/v5/src/engine/data/worldmap.json')['homes']:
         P.append({'id': h['id'], 'group': 'Faction homes', 'where': 'world', 'name': f"The {h['people']}' home", 'material': None, 'inside': False,
-                  'look': f"{h['landmark']} ({h['size']}, {h['where']})", 'biome': h['biome'], 'holders': h['faction']})
+                  'look': h['landmark'][0].upper() + h['landmark'][1:] + '.', 'size': h['size'], 'mapWhere': h['where'], 'biome': h['biome'], 'holders': h['faction']})  # map notes stay out of the look (E-0561 round 2 read)
     names = {p['name'].lower().removeprefix('the ') for p in P}
     for k, v in venues():
         n = k.replace('-', ' ')

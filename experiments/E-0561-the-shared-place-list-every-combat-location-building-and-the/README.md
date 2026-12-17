@@ -39,3 +39,25 @@ The designer (D-1103 point 1703): "first create list of places, since it is used
 ## Verdict
 
 Yes: the list exists. Its 360 combat locations are written from their own concepts, so unit splashes and event pictures can deal from one list of 960 places instead of 33 venue families. Next: switch the unit-table deal (`location-pool.mjs`) and E-0553's deal to `places.json`; grow the small groups (faction homes, town and road).
+
+## Round 2: samples at places from the list (2026-12-17)
+
+The designer: "can you sample a few events/mercs with these locations first to see what kind of writing style you need". `samples.py` writes nine prompts in the E-0559 formats (events 1536 × 1024; splashes in the unit format), each set at a place from `places.json` with its look line word for word; `draw.sh` draws them on the Codex subscription, nothing attached.
+
+| id | kind | place (group) | tests |
+|---|---|---|---|
+| e1a / e1b | event | The webbed forest (battle) | A/B: the written look line against the raw concept (line; signs) |
+| e2 | event | The lime burners (fort, Work Yard) | an E-0553 fort line |
+| e3 | event | The wrecked galleon (wild near the fort) | an E-0553 outdoor line |
+| e4 | event | The house bridge (town) | a line with "shop signs" |
+| m1a / m1b | splash | The burning forest (battle) | the same A/B on a splash; "red sigils" |
+| m2 | splash | The Elves' home (faction home) | a thin one-line place |
+| m3 | splash | The assay office (old venue) | an old venue line, "set above the street" |
+
+A zero-context Opus read (medium) before drawing flagged, in the place lines: "red sigils" and "shop signs" invite lettering; "set above the street" and "a tunnel street" cannot be shown; in thick fog a place's objects vanish; the raw concept's "husks, burrows" is too vague to draw; the faction homes' looks carried map notes ("a great city, north-east"), fixed at the source in `build.py`. The scene faults it found (a face under a hand, a hard light in thick fog, a catgirl's scarf "tail", a hand in a chest-up portrait) were fixed; the place lines were left as they are, since they are what is tested.
+
+**Result:** all nine drew on the first call, 74 to 91 s each, no refusal.
+- Events are 1536 × 1024; splashes are 1254 square, with the faces column about 41% magenta and none on the painted panel; all fully opaque.
+- Code checks only: no vision read, since no function needs one (art.md section 7).
+- The pictures are in the "Places in use" section of the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page; sources in `raw/pics/`.
+- **Waiting on the designer:** A or B, and whether the thin lines (faction homes, old venues) are enough. That answer sets the writing style for the place lines.

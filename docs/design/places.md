@@ -751,15 +751,15 @@ Edit a source, never this page or `places.json`, then rebuild: `python3 build.py
 
 ### Faction homes (9)
 
-- **The Wolfkin' home**: a ring of fur-hung lodges around a great bonfire among snowy pines (a small village, north-west)
-- **The Northerners' home**: a Nordic longhouse town of dark timber and snowy roofs beside a frozen fjord (a mid-sized town, north)
-- **The Elves' home**: a city of pale towers grown into giant trees (a great city, north-east)
-- **The Westerners' home**: a European walled city with a stone castle on a hill (a great walled capital, west)
-- **The Dragonkin' home**: a fortress carved into a volcano, with lava falls (a fortress, centre)
-- **The Easterners' home**: a Japanese castle town with curved tiled roofs beside a wide river (a great castle city, east)
-- **The Orcs' home**: a sprawling war camp of hide tents and spiked palisades (a small camp, south-west)
-- **The Southerners' home**: a tropical harbour town of white domes and stilt houses, boats in the bay (a large port town, south)
-- **The Catfolk' home**: a domed oasis city of sandstone and silk awnings (a large city, south-east)
+- **The Wolfkin' home**: A ring of fur-hung lodges around a great bonfire among snowy pines.
+- **The Northerners' home**: A Nordic longhouse town of dark timber and snowy roofs beside a frozen fjord.
+- **The Elves' home**: A city of pale towers grown into giant trees.
+- **The Westerners' home**: A European walled city with a stone castle on a hill.
+- **The Dragonkin' home**: A fortress carved into a volcano, with lava falls.
+- **The Easterners' home**: A Japanese castle town with curved tiled roofs beside a wide river.
+- **The Orcs' home**: A sprawling war camp of hide tents and spiked palisades.
+- **The Southerners' home**: A tropical harbour town of white domes and stilt houses, boats in the bay.
+- **The Catfolk' home**: A domed oasis city of sandstone and silk awnings.
 
 ## Battle locations (one per combat location)
 
