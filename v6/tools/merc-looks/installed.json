@@ -16124,6 +16124,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-cooking-3"
   },
+  "orc-man/thrall-cooking-4": {
+    "base": "img/units/shared/orc-man/thrall-cooking-4",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 187.6172607879925,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-cooking-4"
+  },
   "orc-man/thrall-cooking-5": {
     "base": "img/units/shared/orc-man/thrall-cooking-5",
     "canvas": "v3",
@@ -16187,6 +16195,14 @@
     "drawnCm": 168.206006483577,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-intimidation-3"
+  },
+  "orc-man/thrall-intimidation-5": {
+    "base": "img/units/shared/orc-man/thrall-intimidation-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 182.68783631169865,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-intimidation-5"
   },
   "orc-man/thrall-leadership-2": {
     "base": "img/units/shared/orc-man/thrall-leadership-2",
@@ -16260,6 +16276,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-magic-4"
   },
+  "orc-man/thrall-melee-2": {
+    "base": "img/units/shared/orc-man/thrall-melee-2",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 181.5260088084752,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-melee-2"
+  },
   "orc-man/thrall-melee-3": {
     "base": "img/units/shared/orc-man/thrall-melee-3",
     "canvas": "v3",
@@ -16316,6 +16340,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-nature-2"
   },
+  "orc-man/thrall-nature-3": {
+    "base": "img/units/shared/orc-man/thrall-nature-3",
+    "canvas": "v3",
+    "cm": 195,
+    "drawnCm": 171.15960633290544,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-nature-3"
+  },
   "orc-man/thrall-nature-5": {
     "base": "img/units/shared/orc-man/thrall-nature-5",
     "canvas": "v3",
@@ -16323,6 +16355,30 @@
     "drawnCm": 182.1051353648173,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-nature-5"
+  },
+  "orc-man/thrall-negotiation-2": {
+    "base": "img/units/shared/orc-man/thrall-negotiation-2",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 191.14564064619557,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-negotiation-2"
+  },
+  "orc-man/thrall-negotiation-3": {
+    "base": "img/units/shared/orc-man/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 165.0244816538717,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-negotiation-3"
+  },
+  "orc-man/thrall-negotiation-4": {
+    "base": "img/units/shared/orc-man/thrall-negotiation-4",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 189.41785578987245,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-negotiation-4"
   },
   "orc-man/thrall-negotiation-5": {
     "base": "img/units/shared/orc-man/thrall-negotiation-5",
@@ -16340,6 +16396,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-ranged-2"
   },
+  "orc-man/thrall-ranged-3": {
+    "base": "img/units/shared/orc-man/thrall-ranged-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 185.17336057723006,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-ranged-3"
+  },
   "orc-man/thrall-ranged-4": {
     "base": "img/units/shared/orc-man/thrall-ranged-4",
     "canvas": "v3",
@@ -16347,6 +16411,14 @@
     "drawnCm": 191.82542339491843,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-ranged-4"
+  },
+  "orc-man/thrall-ranged-5": {
+    "base": "img/units/shared/orc-man/thrall-ranged-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 163.98402517245552,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-ranged-5"
   },
   "orc-man/thrall-roguery-2": {
     "base": "img/units/shared/orc-man/thrall-roguery-2",
@@ -16379,6 +16451,14 @@
     "drawnCm": 174.8455530947663,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-roguery-5"
+  },
+  "orc-man/thrall-smithing-2": {
+    "base": "img/units/shared/orc-man/thrall-smithing-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 175.80202676221936,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-smithing-2"
   },
   "orc-man/thrall-spirit-2": {
     "base": "img/units/shared/orc-man/thrall-spirit-2",
