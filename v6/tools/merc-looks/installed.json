@@ -16460,6 +16460,30 @@
     "portraitReview": "pending",
     "source": "E-0536:thrall/orc-man/thrall-smithing-2"
   },
+  "orc-man/thrall-smithing-3": {
+    "base": "img/units/shared/orc-man/thrall-smithing-3",
+    "canvas": "v3",
+    "cm": 189,
+    "drawnCm": 165.59127505281788,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-smithing-3"
+  },
+  "orc-man/thrall-smithing-4": {
+    "base": "img/units/shared/orc-man/thrall-smithing-4",
+    "canvas": "v3",
+    "cm": 196,
+    "drawnCm": 186.67164457718872,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-smithing-4"
+  },
+  "orc-man/thrall-smithing-5": {
+    "base": "img/units/shared/orc-man/thrall-smithing-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 171.1217324600224,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-smithing-5"
+  },
   "orc-man/thrall-spirit-2": {
     "base": "img/units/shared/orc-man/thrall-spirit-2",
     "canvas": "v3",
@@ -16507,6 +16531,14 @@
     "drawnCm": 184.6930640446452,
     "portraitReview": "pending",
     "source": "E-0506:orc-man/thrall-tailoring-2"
+  },
+  "orc-man/thrall-tailoring-3": {
+    "base": "img/units/shared/orc-man/thrall-tailoring-3",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 166.9250029808036,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-man/thrall-tailoring-3"
   },
   "orc-man/thrall-tailoring-4": {
     "base": "img/units/shared/orc-man/thrall-tailoring-4",
@@ -17624,6 +17656,14 @@
     "cm": 173,
     "source": "E-0354:orc-woman/tailoring"
   },
+  "orc-woman/thrall-alchemy-3": {
+    "base": "img/units/shared/orc-woman/thrall-alchemy-3",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 169.34710831824478,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-woman/thrall-alchemy-3"
+  },
   "orc-woman/thrall-alchemy-5": {
     "base": "img/units/shared/orc-woman/thrall-alchemy-5",
     "canvas": "v3",
@@ -17656,6 +17696,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-artistry-4"
   },
+  "orc-woman/thrall-artistry-5": {
+    "base": "img/units/shared/orc-woman/thrall-artistry-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 178.728391444477,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-woman/thrall-artistry-5"
+  },
   "orc-woman/thrall-athletics-2": {
     "base": "img/units/shared/orc-woman/thrall-athletics-2",
     "canvas": "v3",
@@ -17671,6 +17719,14 @@
     "drawnCm": 163.30085460780577,
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-athletics-3"
+  },
+  "orc-woman/thrall-athletics-4": {
+    "base": "img/units/shared/orc-woman/thrall-athletics-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 169.68325791855202,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-woman/thrall-athletics-4"
   },
   "orc-woman/thrall-athletics-5": {
     "base": "img/units/shared/orc-woman/thrall-athletics-5",
