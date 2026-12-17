@@ -12,6 +12,8 @@ The catalog stores `splash` for the character's pose and `vignette` for their su
 
 For the 283 untouched combat looks in the arena correction, the top combat skill supplies the gladiator work poses and carried equipment (D-1103 points 1518–1519). The arena vignette belongs to the splash. Dull dyes apply to the rags, and skin, fur and scales retain their vivid natural colors. The builder applies the fixed cohort after auditing the original assignments and before adding approved live art. Stock swatches come from the retained palette record so proposal-table recolors carry forward only to future art.
 
+[E-0550](../../../experiments/E-0550-dark-fantasy-designs-for-undrawn-recovery-looks/README.md) changes only 210 undelivered designs. After the arena pass, the builder applies `dark-arena.json` and `dark-work.json` by exact ID. Each record gives one visible outfit detail on the existing clothes and a setting for the full painting. Keep the setting separate from the pose. The same clothing appears on the sheet. The setting belongs only on the splash. Do not extend this list by reassessing live availability or replacing a captured request.
+
 ## Prepare and inspect
 
 Run from the repository root. Give every fresh look and its replacements separate work directories.

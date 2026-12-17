@@ -457,6 +457,19 @@ function build() {
   const varieties = audit(groups, looks, mapping, restraintAssignments, tables);
   // Apply the versioned arena art after the original authorship and disposition audit.
   for (const look of Object.values(looks)) applyCombatArena(look);
+  // E-0550 selects specific undrawn looks after the arena wardrobe and setting are final.
+  const designs = new Set();
+  for (const file of ['dark-arena.json', 'dark-work.json']) {
+    for (const [id, { motif, vignette }] of Object.entries(read(join(home, file)))) {
+      const look = looks[id];
+      if (look?.origin !== 'new' || designs.has(id) || !motif?.trim() || !vignette?.trim()) {
+        throw new Error('Invalid dark fantasy design ' + id);
+      }
+      designs.add(id);
+      look.spec.clothes += ', ' + motif;
+      look.vignette = vignette;
+    }
+  }
   // Approved live sets extend the audited five; rebuilding never redraws or replaces their source specs.
   const approved = existsSync(join(home, 'looks.json'))
     ? Object.entries(read(join(home, 'looks.json'))).filter(([, look]) => look.designerApproved) : [];

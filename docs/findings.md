@@ -285,6 +285,7 @@ Rules:
 - **To seed AI-written life stories, deal the unit's own rolled facts (trade, two traits, one skill) around a loose theme of three vague parts ("took the blame; a stranger; secret"), never keywords alone, fixed story beats or whole ready situations.** Keywords alone became a list, dealt beats a stitched drama, ready situations did not fit the person; a fourth part or a sentence-long part is quoted back. Ask for a hidden one-line gist first, then the bio from it in the same call, "as a game wiki would write it" for plain words. The same theme made moments, relic lines and worker stories particular. (E-0543)
 - **E-0384's icon recipe (3x3, transparent background, cut on alpha) still gives readable trait icons in one pass.** Ten background icons for $0.03, every object named by a cheap reader at 32 px. (E-0546)
 - **Give a cheap model the whole fact, then the sample telling.** From one partial news line the event cards invented a cause or a result; with the event's one-line fact first, 54 of 54 read right (E-0549)
+- **Check the live service's interpreter path before loading the art worker.** Its imported helpers cache the environment. A successful interactive render still failed under system Node until the service selected Node 22 before startup. (E-0550)
 
 ## Doesn't work
 
