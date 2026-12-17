@@ -10,7 +10,7 @@ import { HAZARD_WORD, prizeKind } from '../data/checks';
 import { hash, hashPick, newId } from '../util';
 import { questDeal, questFoes, questPlace, questText } from '../text';
 import { QUEST_CARDS } from '../data/pools';
-import { FACTION, embassyDeal, envoyName, factionHook, factionLoot, factionOf, leanPick, openingDeals, otherSide, rollDeal, rollWeird, stampDeal, type DealPick } from '../factions';
+import { FACTION, embassyDeal, firstWorkDeal, envoyName, factionHook, factionLoot, factionOf, leanPick, openingDeals, otherSide, rollDeal, rollWeird, stampDeal, type DealPick } from '../factions';
 import { edgeState, power } from '../fight';
 import { dealLine, fightSlots } from '../fight/foes';
 import { abilityLevel } from '../roster';
@@ -562,6 +562,8 @@ export function makeBoard(s: GameState, last: Run | null = null): Quest[] {
   const nm = boardMix(s) === 'nightmare'; // point 1244: a fresh nightmare comes with the nightmare mix only (a standing one stays)
   const diffs = weeklyDiffs(s), n = diffs.length + (!standing && nm ? 1 : 0);
   const opening = openingDeals(s, 'quest'); // D-1103 point 1333: a War starting this week deals one of this week's cards for sure
+  const work = firstWorkDeal(s); // D-1103 point 1657
+  if (work) opening.unshift(work);
   const first = embassyDeal(s); // D-1103 point 1410: the Embassy's first week deals a faction quest for sure (a War's opening one counts)
   if (first && !opening.length) opening.push(first);
   const weekly = diffs.map((d, i) => { const deal = opening[i] ?? rollDeal(s, 'quest', n); return makeQuest(s, d, cardSize(d, s), level, d === 'easy' ? two : squad, used, deal); }); // D-0991, D-1105

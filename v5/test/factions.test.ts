@@ -23,6 +23,8 @@ function withEmbassy(seed = 5): GameState {
   s.base.buildings[EMBASSY] = makeBuilding(EMBASSY);
   return s;
 }
+/** Every first-time event of a faction already had (D-1103 point 1657), so a lane's reward lands at once. */
+const hadFirsts = (s: GameState, id: string): void => { (s.factions ??= { lanes: {}, blueprints: [] }).firsts = ['quests', 'race', 't5', ...[20, 80, 320, 1000].map(n => `recruit${n}`), ...[40, 160, 640].map(n => `gift${n}`)].map(w => `faction.${id}.${w}`); };
 /** One faction week with `add` favour made first (the Embassy's work, as the week's home work adds it). */
 function week(s: GameState, id: string, add: number): string[] {
   s.stock[favourKey(id)] = (s.stock[favourKey(id)] ?? 0) + add;
@@ -139,7 +141,7 @@ describe('the head start (D-1103 point 1299)', () => {
 describe('the value lane (points 375, 381-382, 427)', () => {
   it('fills by the step\'s WP a week toward a pull worth 8 weeks of it (±10%), then pays from the faction\'s table', () => {
     const s = withEmbassy(5), lines: string[] = [];
-    begun(s, 'woods');
+    begun(s, 'woods'); hadFirsts(s, 'woods');
     s.stock[favourKey('woods')] = 40;
     for (let w = 1; w <= 16; w++) lines.push(...week(s, 'woods', holdAdd(40)).map(l => `week ${w}: ${l}`)); // favour held at 40 by its decay
     const gifts = lines.filter(l => l.includes('sends a gift'));
@@ -161,7 +163,7 @@ describe('the value lane (points 375, 381-382, 427)', () => {
 describe('the free lane (points 383, 399, 428-430)', () => {
   it('counts weeks: the race blueprint first (90% while not owned), then a unit of the race every 12 weeks, its star rolled (D-1103 point 1572)', () => {
     const s = withEmbassy(5), lines: string[] = [];
-    begun(s, 'woods');
+    begun(s, 'woods'); hadFirsts(s, 'woods');
     s.stock[favourKey('woods')] = 20;
     for (let w = 1; w <= 40; w++) lines.push(...week(s, 'woods', holdAdd(20)).map(l => `week ${w}: ${l}`)); // favour held at 20
     expect(lines).toEqual([

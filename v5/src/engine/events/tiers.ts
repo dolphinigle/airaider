@@ -20,6 +20,7 @@ import { giftItem, giveItem, itemLabel } from '../inventory';
 import { baseCell, regionOf, type Region } from '../world/map';
 import TIER_JSON from '../data/tier-events.json';
 import { KEY_EVENTS } from './data';
+import { openFirst } from './firsts';
 import { postEvent } from './post';
 
 export interface TierEvent { id: string; region: Region; tier: number; t: string; l: string }
@@ -62,7 +63,9 @@ export function openMust(s: GameState, ev: GameEvent[]): void {
   const n = tierOfEvent(due.id);
   const post = (s.events.log ?? []).find(p => p.paper === s.week && p.id === due.id), act = s.events.active.find(a => a.id === due.id);
   let gave = '';
-  if (n != null) { const p = payRung(s, P.prestige.standings[n - 1]![0] - 1, ev, post ? { t: post.title, l: post.line } : undefined); gave = `Gift: ${p.reward}${p.where}.`; }
+  const first = openFirst(s, due.id, ev); // D-1103 point 1657: a faction's first gift of its kind
+  if (first != null) gave = first;
+  else if (n != null) { const p = payRung(s, P.prestige.standings[n - 1]![0] - 1, ev, post ? { t: post.title, l: post.line } : undefined); gave = `Gift: ${p.reward}${p.where}.`; }
   else { const it = giftItem(s); giveItem(s, it); gave = `Free consumable: ${itemLabel(it)} (see the Inventory).`; } // D-0970: the Warehouse's
   if (post) post.gave = gave;
   if (act) act.note = gave;

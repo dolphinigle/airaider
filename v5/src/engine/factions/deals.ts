@@ -96,6 +96,14 @@ export function embassyDeal(s: GameState): DealPick | null {
   return { faction };
 }
 
+/** D-1103 point 1657: the faction whose first-work event (favour 10) is this week's deals one of the board's cards for sure. */
+export function firstWorkDeal(s: GameState): DealPick | null {
+  const q = s.factions?.questFrom, f = q?.week === s.week ? FACTION[q.id] : undefined;
+  if (!f) return null;
+  s.factions!.firstQuest ??= s.week; // the Embassy's first faction quest too
+  return { faction: f };
+}
+
 // ------------------------------------------------------------ leans (points 401-402, 429)
 
 /** Point 429: a roll a faction deal makes weighs the faction's favoured rows x5 (no faction: an even pick). */

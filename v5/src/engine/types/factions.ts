@@ -7,7 +7,7 @@
  * lane: WP; the free lane: weeks), `fill` the meter. The free lane's reward is rolled at its start (`kind`, `star`); the value lane's
  * prize is drawn when it arrives (a loot pull worth `need` WP), hidden until then either way.
  */
-export interface LaneReward { step: number; need: number; fill: number; kind: 'pull' | 'unit' | 'race' | 't5'; star?: number }
+export interface LaneReward { step: number; need: number; fill: number; kind: 'pull' | 'unit' | 'race' | 't5'; star?: number; unit?: 'recruit' | 'captive' } // unit: rolled when its meter fills (D-1103 point 1657)
 /** A lane: the reward in progress and the rewards saved when favour fell below their step (point 382: resumed on a climb back). */
 export interface LaneState { cur: LaneReward | null; saved: LaneReward[]; begun?: boolean } // begun: its first reward has started (it starts P.factions.headStart filled)
 export interface FactionLanes { value: LaneState; free: LaneState }
@@ -17,6 +17,11 @@ export interface FactionsState {
   blueprints: string[];    // owned for good: 'race:<race>' (a race's search, point 385), 't5:<building>' (its T5 upgrade, point 368)
   relations?: RelationEvent[]; // D-1124: the relation events forecast or running (at most P.factionDeals.relation.max)
   firstQuest?: number;     // D-1103 point 1410: the week the Embassy's first faction quest was dealt (once a game)
+  // D-1103 point 1657: a faction's first-time events (events/firsts.ts): the ids queued or done, the rewards that wait for theirs, and
+  // the faction whose quest this week's board deals for sure (favour 10's event)
+  firsts?: string[];
+  held?: Record<string, LaneReward>;
+  questFrom?: { id: string; week: number };
   standing?: Record<string, { best: number; band: 'ok' | 'out' | 'debt' }>; // D-1127: each faction's highest ladder step reached and its band (10 up, under 10, −10 down), for the standing notices
 }
 

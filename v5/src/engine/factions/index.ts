@@ -125,9 +125,9 @@ function startValue(s: GameState, step: number): LaneReward {
 /** A free reward, rolled at its start and hidden: the race search blueprint (90% while not owned), at the top step the T5 blueprint
  *  (90% while not owned), else a unit, its star the Inn's best of the row's rolls (D-1103 points 1572, 1574, 1576). */
 function startFree(s: GameState, f: FactionDef, step: number): LaneReward {
-  const r = s.rng, F = P.factions, top = F.free.at(-1)!.step;
-  if (!hasBlueprint(s, raceBlueprint(f.race)) && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 'race' };
-  if (step >= top && !hasBlueprint(s, t5Blueprint(f.t5)) && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 't5' };
+  const r = s.rng, F = P.factions, top = F.free.at(-1)!.step, waits = (k: 'race' | 't5'): boolean => !!s.factions?.held?.[firstId(f.id, k)]; // point 1657: one that waits for its event is as good as sent
+  if (!hasBlueprint(s, raceBlueprint(f.race)) && !waits('race') && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 'race' };
+  if (step >= top && !hasBlueprint(s, t5Blueprint(f.t5)) && !waits('t5') && chance(r, F.blueprintChance)) return { step, need: F.freeWeeks.blueprint, fill: 0, kind: 't5' };
   const row = F.free.find(v => v.step === step)!;
   return { step, need: F.freeWeeks.unit, fill: 0, kind: 'unit', star: freeStar(s, row) };
 }
@@ -142,6 +142,24 @@ function resume(lane: LaneState, step: number): LaneReward | null {
   lane.saved.forEach((x, i) => { if (x.step <= step && (at < 0 || x.step > lane.saved[at]!.step)) at = i; });
   return at < 0 ? null : lane.saved.splice(at, 1)[0]!;
 }
+/** A faction's first-time event's id: 'faction.<id>.<what>', what `quests` (favour 10), `race` / `t5` (a blueprint), `recruit<step>`, `gift<step>`. */
+export const firstId = (faction: string, what: string): string => `faction.${faction}.${what}`;
+/** D-1103 point 1657: queue a faction's event the first time (false: it had it). */
+export function queueFirst(s: GameState, id: string): boolean {
+  const st = factionsState(s), had = (st.firsts ??= []);
+  if (had.includes(id)) return false;
+  had.push(id); s.events.queue.push(id);
+  return true;
+}
+/** A full meter: the first reward of its kind waits for its queued event, which brings it (events/firsts.ts, point 1657); any other lands now. */
+function land(s: GameState, f: FactionDef, r: LaneReward, ev: GameEvent[]): string {
+  if (r.kind === 'unit') r.unit = unitKind(s, f);
+  const what = r.kind === 'pull' ? `gift${r.step}` : r.kind !== 'unit' ? r.kind : r.unit === 'recruit' ? `recruit${r.step}` : null, id = what && firstId(f.id, what);
+  if (!id || !queueFirst(s, id)) return deliverReward(s, f, r, ev);
+  (factionsState(s).held ??= {})[id] = r;
+  return `${f.name} has something on the way to the fort.`;
+}
+
 /**
  * One lane's week (point 382): a reward whose step favour fell below is saved; the lane works a saved one it has reached again, else a
  * new one at its step; the meter fills by `rate` (the reached step's); a full meter delivers and the leftover carries into the next.
@@ -154,7 +172,7 @@ function advance(s: GameState, f: FactionDef, lane: LaneState, step: number, rat
   lane.cur.fill += rate;
   while (lane.cur && lane.cur.fill + EPS >= lane.cur.need) {
     const done = lane.cur, left = done.fill - done.need;
-    lines.push(deliverReward(s, f, done, ev));
+    lines.push(land(s, f, done, ev));
     lane.cur = resume(lane, step) ?? start(step);
     lane.cur.fill += Math.max(0, left);
   }
@@ -205,7 +223,10 @@ export function standingWeek(s: GameState, ev: GameEvent[]): void {
       postEvent(s, { id: x.id, poster: 'factions', class: x.class, star: x.star, title: `${x.title} ${k === 'inDebt' ? 'to' : 'with'} ${f.name}`, line, good: k === 'standing' || k === 'settled', faction: f.id }, ev);
     };
     // one notice, naming what each step passed starts (a jump from 0 to 22 opens the quests at 10 and the free lane at 20)
-    if (step > was.best) post('standing', `${f.name} favour reached ${step}: ${P.factions.ladder.filter(x => x > was.best && x <= step).map(stepStarts).join('; ')}.`);
+    // point 1657: reaching 10 the first time is an event of its own, queued, with a quest of theirs that week
+    const news = P.factions.ladder.filter(x => x > was.best && x <= step && x !== P.factions.questsAt);
+    if (step > was.best && was.best < P.factions.questsAt) queueFirst(s, firstId(f.id, 'quests'));
+    if (news.length) post('standing', `${f.name} favour reached ${step}: ${news.map(stepStarts).join('; ')}.`);
     if (band === 'debt' && was.band !== 'debt') post('inDebt', `${f.name} favour is ${r1(fav)}, at or below ${D}: they may come to collect (Debt Collectors). Only the Embassy's lobbying repays it.`);
     if (band !== 'debt' && was.band === 'debt') post('settled', `${f.name} favour is back above ${D} (${r1(fav)}): no more Debt Collectors.`);
     if (band === 'out' && was.band === 'ok') post('out', `${f.name} favour fell below ${P.factions.questsAt} (${r1(fav)}): they post no work until it is back at ${P.factions.questsAt}.`);
@@ -223,9 +244,10 @@ function unitKind(s: GameState, f: FactionDef): 'recruit' | 'captive' {
 
 /**
  * The one place a lane's reward lands (D-1122: the events system will turn this into an event card): a value pull (goods, gold,
- * Unknowns, items, a box) given at once; a blueprint kept for good; a unit Unknown of the faction's race. Returns the report line.
+ * Unknowns, items, a box) given at once; a blueprint kept for good; a unit Unknown of the faction's race. `event` (point 1657): its own
+ * event brings it, so no news beside it, and a unit is the man or woman the event tells of. Returns the report line.
  */
-export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: GameEvent[]): string {
+export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: GameEvent[], event?: { gender?: string }): string {
   const st = factionsState(s), race = raceLabel(f.race);
   let text: string, bp: BlueprintGot | undefined, items: string[] = [];
   if (r.kind === 'pull') {
@@ -246,9 +268,9 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
     items = [`the ${f.t5} T5 blueprint`];
     text = `${f.name} sends the ${f.t5} T5 blueprint: its T5 upgrade (+${Math.round(P.factions.t5Mod * 100)}% Effectiveness) can be bought at tier 4.`;
   } else {
-    const row = P.factions.free.find(v => v.step === r.step) ?? P.factions.free[0]!, star = r.star ?? freeStar(s, row), kind = unitKind(s, f);
+    const row = P.factions.free.find(v => v.step === r.step) ?? P.factions.free[0]!, star = r.star ?? freeStar(s, row), kind = r.unit ?? unitKind(s, f);
     const raceLean: Lean = { group: 'Trait', kind: 'race', name: f.race, strength: 'guaranteed' };
-    const t = newTicket(s, kind, star, row.level, 'faction', [promiseLean(s.rng, star), raceLean], false);
+    const t = newTicket(s, kind, star, row.level, 'faction', [promiseLean(s.rng, star), raceLean, ...(event?.gender ? [{ group: 'Trait', kind: 'gender', name: event.gender, strength: 'guaranteed' } as Lean] : [])], false);
     t.star = star; t.text = ticketLine(s, t); // the race is the faction's promise, not a star of its own
     t.faction = f.id; // D-1137: its unit leans the faction's favoured traits and backgrounds
     s.roster.tickets.push(t);
@@ -261,7 +283,7 @@ export function deliverReward(s: GameState, f: FactionDef, r: LaneReward, ev: Ga
   ev.push({ t: 'info', text, ...(bp ? { blueprint: bp } : {}), gift: { faction: f.id, kind: gk, items } }); // point 1528: the report's gift box // point 1305: a blueprint is the report's popup (once a playthrough)
   // D-1126 (points 468, 381): a lane's gift arrives as an event, news (a blueprint also the report's popup, point 1305), its star the prize's (a unit's star; a blueprint 3★, the T5 one 5★; a pull 1★ to its best piece's)
   const star = r.kind === 'unit' ? r.star ?? 1 : r.kind === 'race' ? 3 : r.kind === 't5' ? 5 : 1;
-  postEvent(s, { id: `faction.gift.${r.kind}`, poster: 'factions', class: 'news', star, title: `A gift from ${f.name}`, line: text, good: true, faction: f.id });
+  if (!event) postEvent(s, { id: `faction.gift.${r.kind}`, poster: 'factions', class: 'news', star, title: `A gift from ${f.name}`, line: text, good: true, faction: f.id });
   return text;
 }
 

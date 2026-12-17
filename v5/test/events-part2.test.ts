@@ -392,7 +392,7 @@ const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, '
 const MOMENT_LINE = 'Bion and Nijika worked well together at the Farm.'; // D-1212: the RNG stream moved (two fewer body axes): the third starter (was Nymphidia); D-1186: the engine's names (was Hugh and Isabel); D-1179 before it
 const MOMENT_PAPER: string[] = ['MOMENT OF THE WEEK (Bion Albucius and Nijika Fueki, outdoors at the fort)', '  Hugh showed Ines how to plant beans in straight rows at the Farm.', ''];
 const MOOD_COUNTS = [596, 51, 50]; // 101 in the 564 weeks from week 10: 0.18 a week, the one roll's mood side (D-1153, D-1103 point 635: one random roll a week from week 10; was 64 / 50 on D-1127's own mood roll from week 6)
-const STANDING_LINE = 'Elven Woods favour reached 20: their quests and requests open; their free lane: a 2–3½★ unit of their people every 12 weeks, or a blueprint.';
+const STANDING_LINE = 'Elven Woods favour reached 20: their free lane: a 2–3½★ unit of their people every 12 weeks, or a blueprint.';
 const RAID_PAPER: string[] = [
   // D-1103 point 887: a raid is fought at home, in the hold (was "Raiders' camp at the mill town", a LOCATION on the map); D-1103 point 1594: its headline is one of its raiders' raid events (was "Raiders Sighted: Bandits are coming to raid the fort, to be fought in the hold.")
   `  [BAD] The Hayloft ★★★: Bandit women set the hayloft at Miller's Rise alight for sport and raced each other out through the flames. The glow could be seen for miles. Their attack is on the board ("Bandits at the gates"), if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that).`,

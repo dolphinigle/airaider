@@ -146,6 +146,8 @@ const factionOf = (name: string): Partial<EventChip> => { const f = Object.value
 function noteChips(p: PostedEvent): EventChip[] {
   const x = p.gave ?? '', f = /^(.+) favour ([+−][\d.]+)/.exec(x);
   if (f) return [{ icon: '🤝', text: `${f[2]} favour`, tone: /^−/.test(f[2]!) ? 'bad' : 'good', ...factionOf(f[1]!) }];
+  const q = /^Quest: (.+?) has work/.exec(x); // D-1103 point 1657: favour 10's event
+  if (q) return [{ icon: '📜', text: 'a quest on the board', tone: 'good', ...factionOf(q[1]!) }];
   const g = /^(?:Gift|Free consumable): (.+)$/.exec(x);
   return g ? [{ icon: '🎁', text: g[1]!.replace(/\s*\([^)]*\)/g, '').replace(/: .*$/, '').replace(/\.$/, ''), tone: 'good' }] : [];
 }

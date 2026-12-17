@@ -40,6 +40,7 @@ import { raceWord } from '../data';
 import { keyTelling, winterTelling } from './fixed';
 import { postEvent, pruneLog } from './post';
 import { listWeek } from './list/fire';
+import { postFirst } from './firsts';
 import { nextMust, postTier, queueMust } from './tiers';
 import { weekThreat } from './threats';
 
@@ -278,7 +279,7 @@ export function drawEvents(s: GameState, ev: GameEvent[]): void {
   // D-1103 point 1604: the must-happen events queue (tiers.ts): one a week, the rest wait their turn; point 1631: none the week after a long event
   queueMust(s);
   const done = st.keysDone, must = longBefore(s) ? undefined : nextMust(s), keys = KEY_EVENTS.filter(k => k.id === must);
-  if (must && !keys.length) postTier(s, must, ev);
+  if (must && !keys.length && !postFirst(s, must, ev)) postTier(s, must, ev); // point 1657: a faction's first time, else a Prestige tier
   // D-0603: the milestones due this week take their targets first; D-1126: the director draws up to P.events.leadWeeks ahead
   // D-1103 point 1540: with the E-0516 list on, its roll (events/list/fire.ts) replaces the director's draw, rumours and mood roll
   if (E.list) {
