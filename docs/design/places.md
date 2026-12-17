@@ -13,6 +13,7 @@ Every picture with a place in it deals its place from this list: unit splashes (
 2. **Put its `words` in the prompt, as they are** (pt 1713: "in general the raw concept is better").
    - `words` is the place's own text concept ("line; signs") where it has one, else its written look.
    - The look lines on this page are for reading and the variety reader. Their extra description drew about the same as the raw concept (E-0561 round 2).
+   - "As they are" still drops what a picture cannot show (step 8): a sound ("singing in a chapel with no one in it" becomes "an empty chapel"), an event already over ("livestock killed"), a phrase said twice (E-0562).
 3. **Where the words go:** at the start of the scene, after the hour and the weather: "At {hour}, {weather}, in {name}: {words}." For an event this opens the Scene line. For a splash it opens the Setting line, followed by how the place's light falls on the figure. The style line and the background line come after (art.md section 5).
 4. **Pick an hour and a weather that leave the place visible.**
    - A battle location takes its weather from its `weather` list.

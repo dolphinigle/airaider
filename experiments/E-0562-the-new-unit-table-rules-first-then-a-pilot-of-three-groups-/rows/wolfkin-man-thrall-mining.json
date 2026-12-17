@@ -1,0 +1,227 @@
+[
+ {
+  "id": "wolfkin-man-thrall-mining-1",
+  "name": "Wolfkin crypt-digger lay brother",
+  "twist": "A former mountain lay brother, sold for his abbey's debts, who now digs crypt shafts and still hums the night office under his breath while he breaks stone",
+  "personality": "Patient and mild, bears every order like a long winter, thanks the guards for water, and never once asks how long",
+  "archetypes": [
+   "Enduring",
+   "Docile"
+  ],
+  "changed": "",
+  "face": "Wolf head with silver-grey fur fading to cream on the muzzle and throat, a darker grey saddle mark between tall ears, one ear notched, soft pale-blue eyes, long grey cheek ruff still wet; usual expression calm and downcast, a faint patient smile",
+  "bodyText": "hunk furry build, broad shoulders and a lean tapered waist under rain-darkened silver-grey fur, a cream chest and belly, defined arms from years of pick work, a long bushy grey tail",
+  "heightCm": 186,
+  "clothes": "A sleeveless undyed sackcloth tunic, torn open down one side to the hip and belted with knotted rope, hem at mid-thigh over plain short linen breeches; bare furred arms, the cream chest showing through the torn side, bare digitigrade feet",
+  "clothingSubtype": "monastic rags",
+  "kit": "a short iron miner's pick, a small horn oil lamp, unlit",
+  "work": "Mining: cuts crypt and cellar shafts under the fort; swings the pick into a seam in short steady strokes, then kneels to lever the broken slab free with his hands",
+  "palette": [
+   [
+    "storm silver",
+    "#a3a8ad"
+   ],
+   [
+    "sackcloth",
+    "#b8a582"
+   ],
+   [
+    "prayer blue",
+    "#2f5fa8"
+   ]
+  ],
+  "before": "A lay brother who rang the bells and kept the crypts of a cliff abbey",
+  "keepsake": "a single bright blue glass prayer bead on a cord at his neck",
+  "jobPiece": "grey stone dust caked into the fur of his forearms",
+  "restraint": "a frayed rope cord tied round his left wrist",
+  "signature": "",
+  "pose": "Sitting on a stone plinth after a long shift, slumped forward with forearms on his knees, the pick laid across his thighs; his right thumb rubs the frayed cord on his left wrist while his ears turned toward the swinging censer, eyes half-closed, lips softly parted",
+  "setting": "At morning, in rain, in The cathedral nave: immense pale nave with branching pillars like trees, one great rose window, a forest of candles, a swinging silver censer, carved tomb knights, vast emptiness. A carved tomb knight lies beside him, a heap of broken flagstones and a bucket of rubble at his feet; grey rain-light through the rose window lays soft coloured patches across his wet silver fur, candle glow warm on his muzzle",
+  "faces": [
+   "Ears relaxed, eyes lowered, a soft patient look",
+   "A shy toothy grin, ears perked, eyes crinkled kindly",
+   "Ears pinned back, lips drawn off his fangs in a rare quiet growl",
+   "Ears shot straight up, eyes wide, cheeks flushed pink under the fur, mouth open"
+  ]
+ },
+ {
+  "id": "wolfkin-man-thrall-mining-2",
+  "name": "Wolfkin player turned saint-cutter",
+  "twist": "A travelling stage player who once played kings, now chiselling niches into a saint's cliff, sighing every blow like the last act of a tragedy",
+  "personality": "Grandly sorrowful, narrates his own suffering aloud to anyone near, yet gives in to every order with a theatrical bow",
+  "archetypes": [
+   "Resigned",
+   "Dramatic"
+  ],
+  "changed": "",
+  "face": "Wolf head with deep russet-red fur, buff-cream muzzle and throat, black-rimmed expressive amber eyes, a black stripe down the nose bridge, large mobile ears, a long theatrical cheek ruff; usual expression a heavy mournful droop with one brow raised",
+  "bodyText": "musclegut furry build, thick powerful arms and shoulders, a big round furry belly, broad thighs, russet fur with a buff chest and belly, a full russet tail with a black tip",
+  "heightCm": 180,
+  "clothes": "Bare-chested; undyed linen knee breeches, rolled at the shins and cinched under the belly with a cord, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a ragged dull-red cloth tied round one bicep as a sweat band",
+  "clothingSubtype": "bare-chested labour rags",
+  "kit": "an iron mason's chisel, a heavy wooden mallet, a tin lantern",
+  "work": "Mining: quarries and cuts stone for the fort's walls; raises the mallet high over his head, then drives it onto the chisel with a full-body blow that throws chips from the rock",
+  "palette": [
+   [
+    "russet fur",
+    "#a8502a"
+   ],
+   [
+    "undyed linen",
+    "#d8ccb0"
+   ],
+   [
+    "tarnished gilt",
+    "#b8963a"
+   ]
+  ],
+  "before": "A wandering stage player who played tragic kings on cart stages from town to town",
+  "keepsake": "a cracked gilt theatre mask hung at his hip on a cord",
+  "jobPiece": "a fine coat of red rock dust on his belly and forearms",
+  "restraint": "a single iron cuff on his right wrist with a short broken chain dangling from it",
+  "signature": "",
+  "pose": "Mid-blow, mallet swung high over his head with the broken chain swinging off his cuffed wrist, chisel braced in his other fist against the stone, belly and arms straining, wet russet fur slicked down; his head tipped back slightly in a long-suffering sigh, eyes rolled upward, face toward the viewer",
+  "setting": "At night by lamp and fire, in rain, in The sleeping saint: giant reclining saint carved from a brown roadside cliff, marigold garlands, coins heaped in the open palm, moss-green feet, a narrow road. A half-cut niche at the saint's moss-green feet, chips scattered on the wet road, a tin lantern hung on a peg; the lantern's warm orange glow gleams on his rain-soaked fur and the iron cuff, the cliff dark behind",
+  "faces": [
+   "Mournful droop, brows lifted in eternal sorrow",
+   "A wide stagey grin, chin lifted as if bowing to applause",
+   "Snarling with flared nostrils, ears flat, a hammy furious glare",
+   "Jaw dropped, a paw clapped to his chest, ears flung back in mock-faint"
+  ]
+ },
+ {
+  "id": "wolfkin-man-thrall-mining-3",
+  "name": "Wolfkin raider mattock-breaker",
+  "twist": "A captured hill raider who refuses to bow but loves the burn of hard labour, grinning wider the heavier the ground fights back",
+  "personality": "Mouthy and unbroken, spits at guards and taunts them, but throws himself into the worst digging as if it were a contest he means to win",
+  "archetypes": [
+   "Defiant",
+   "Masochistic"
+  ],
+  "changed": "",
+  "face": "Wolf head with glossy soot-black fur, an ash-grey muzzle and throat, a pale old scar through his left brow, sharp yellow-gold eyes, ears pricked forward, a bright green ribbon braided into one ear tuft; usual expression a fierce fanged grin",
+  "bodyText": "hunk furry build, wide shoulders and a narrow waist, roped arms and a hard chest, soot-black fur with an ash-grey chest, a thick black tail with a ragged tip, frost on his fur",
+  "heightCm": 194,
+  "clothes": "A torn ash-grey linen shirt hanging off one shoulder, the sleeve ripped away, the chest half bare; long dirt-brown wool trousers frayed at the shins and tied with cord; bare feet",
+  "clothingSubtype": "torn prisoner rags",
+  "kit": "a heavy iron mattock, a sack of broken ore",
+  "work": "Mining: breaks frozen ground and ore outcrops; heaves the mattock up behind his head, then slams it down to split the rock and wrenches it free",
+  "palette": [
+   [
+    "soot black",
+    "#26221f"
+   ],
+   [
+    "ash grey",
+    "#8a8580"
+   ],
+   [
+    "ribbon green",
+    "#3d9a4a"
+   ]
+  ],
+  "before": "A hill raider who robbed salt caravans with his pack",
+  "keepsake": "a bright green ribbon braided into his left ear tuft",
+  "jobPiece": "grey grit packed under his claws and in his knee fur",
+  "restraint": "a pair of iron manacles joined by a short chain, and a loose iron collar hanging low on his collarbones",
+  "signature": "",
+  "pose": "At the top of a swing, mattock raised high behind his head with both cuffed fists, the short chain pulled taut between his raised wrists above his head, chest straining, back arched and one foot planted on the rock; muzzle split in a wild fanged grin, breath steaming",
+  "setting": "At afternoon, in cold mist, in The silent woods: an empty camp with a smoking fire pit, claw-marked trees, shadowy shapes in the mist. A cracked grey outcrop of ore breaking out of the frozen leaf litter, the ore sack slumped beside it, a thread of smoke from the abandoned fire; pale cold light through the mist silvers the edges of his black fur and the iron of his collar",
+  "faces": [
+   "Chin up, a cocky half-sneer, ears forward",
+   "A huge fanged grin, eyes glittering with challenge",
+   "Lips peeled back from every fang, ears flat, a murderous glare",
+   "Ears blown back, eyes huge, a startled yelp with his neck ruff bristled"
+  ]
+ },
+ {
+  "id": "wolfkin-man-thrall-mining-4",
+  "name": "Wolfkin sapper stone-splitter",
+  "twist": "A former siege sapper who serves his new master with the same steady loyalty he gave his old lord, splitting stone while giant lizards nose at his heels",
+  "personality": "Utterly calm, slow-spoken and unbothered by heat, danger or orders; once he swears to a master he works without question",
+  "archetypes": [
+   "Unruffled",
+   "Blind loyalty"
+  ],
+  "changed": "",
+  "face": "Wolf head with tawny sand-coloured fur, a white muzzle, throat and eyebrow marks, warm brown eyes, broad short ears, a grizzled white chin; usual expression mild and sleepy-calm",
+  "bodyText": "bara furry build, huge sculpted chest and shoulders, sculpted abs, thick arms and thighs, tawny sand fur with a white chest and belly, a heavy tawny tail, sweat darkening his fur",
+  "heightCm": 190,
+  "clothes": "Bare-chested; short dirt-brown canvas shorts belted with rope, a scorched undyed hide apron tied over them hanging to the knee, bare arms and torso",
+  "clothingSubtype": "bare-chested work rags",
+  "kit": "a long-handled iron sledge, an iron splitting wedge",
+  "work": "Mining: splits and dresses big stone for the fort; sets the wedge in a crack, then swings the sledge down onto it in one heavy blow",
+  "palette": [
+   [
+    "tawny sand",
+    "#c9a065"
+   ],
+   [
+    "dirt brown",
+    "#6b4f36"
+   ],
+   [
+    "compass brass",
+    "#c8a23c"
+   ]
+  ],
+  "before": "A siege sapper who tunnelled under castle walls for a border lord",
+  "keepsake": "a polished brass sapper's compass hung on a cord at his chest",
+  "jobPiece": "a smear of orange sand caked on his knees and shins",
+  "restraint": "a thin loose rope collar with a small plain iron ring, hanging low on his collarbones",
+  "signature": "",
+  "pose": "Mid-swing, the sledge coming down over his right shoulder in both hands toward a wedge set in a flat stone, abs and chest flexed, feet planted wide in the sand; his face stays perfectly calm, ears relaxed, while a giant lizard's head rests unbothered by his ankle",
+  "setting": "At noon, in rain, in The lizard house: hot hall behind one thick pane, heaped orange sand, twisted driftwood, giant green lizards, flat baking stones, barrel cactus, red lamps. A big flat baking stone cracked by the wedge, chips scattered on the sand, rain streaming down the thick pane behind; the red lamps wash his tawny fur and white chest in warm crimson, the rain-grey light from the pane cool on his back",
+  "faces": [
+   "Mild half-lidded calm, ears easy",
+   "A slow warm grin, eyes soft and fond",
+   "Ears back, a low steady growl, eyes cold and level",
+   "Eyes popped wide, ears up, a small lizard clamped on his ear, mouth open in a slow 'oh'"
+  ]
+ },
+ {
+  "id": "wolfkin-man-thrall-mining-5",
+  "name": "Wolfkin fallen tollmaster coal-hauler",
+  "twist": "A former toll guard captain who once took coin at this very tunnel, now hauling coal through it in chains, hollow-eyed but still nursing an old grudge",
+  "personality": "Quiet and spent, obeys without a fight, yet mutters bitter curses about the man who sold him and stares too long at guards' backs",
+  "archetypes": [
+   "Broken will",
+   "Resentful"
+  ],
+  "changed": "",
+  "face": "Wolf head with dark umber-brown fur, a tan muzzle and throat, heavy brows of thick fur, a grey-shot jaw, dull deep-green eyes, ears drooping sideways; usual expression a sunken scowl, eyes shadowed",
+  "bodyText": "bear furry build, huge and heavy, thick arms and a broad soft-muscled belly, dark umber fur with a tan chest and belly, a thick shaggy tail hanging low, wet and matted",
+  "heightCm": 195,
+  "clothes": "A ragged faded-indigo wool blanket worn as a short cloak, knotted at one shoulder, falling open over his bare chest and belly; long dull-grey wool trousers torn at the knees, tied with cord; bare feet; a faded red woollen scarf knotted at his throat",
+  "clothingSubtype": "ragged cloak and trousers",
+  "kit": "an iron coal shovel, a sack of coal, a hanging tin lantern",
+  "work": "Mining: digs and hauls coal from the fort's seams; drives the shovel into the face, then heaves the full sack onto his shoulder",
+  "palette": [
+   [
+    "umber fur",
+    "#4a3222"
+   ],
+   [
+    "faded indigo",
+    "#3e4a66"
+   ],
+   [
+    "scarf red",
+    "#b0302a"
+   ]
+  ],
+  "before": "A toll guard captain who held this mountain road for its lord",
+  "keepsake": "a bright red woollen scarf from his old guard post, knotted round his neck",
+  "jobPiece": "black coal dust ground into his paws and up his forearms",
+  "restraint": "rough rawhide wrist cuffs tied with cord, linked by a short iron chain, and a loose iron collar hanging low on his collarbones with a dangling ring",
+  "signature": "",
+  "pose": "Hunched sitting on a coal sack against the wall, shovel leaned beside him, his bound wrists resting in his lap and the short chain sagging between them; shoulders slumped, ears drooped, but his eyes slide sideways in a long smouldering glare from under heavy brows, one fist clenched on the red scarf",
+  "setting": "At dusk, in storm, in The toll tunnel: mountain road swallowed by a horseshoe brick arch shaped as a screaming face, coin chute in its tongue, striped barrier, hanging lanterns, blank weathered plaques. He shelters just inside the arch beside the striped barrier, the coal sack under him, rain sheeting past the entrance; the hanging lanterns throw swaying amber light over his wet umber fur and the red scarf, cold storm-blue dusk behind",
+  "faces": [
+   "Ears drooped, eyes dull and sunken, mouth set",
+   "A rare crooked grin, bitter but real, one fang showing",
+   "Ears flat, lip curled, eyes burning with old hatred",
+   "Ears jerked up, eyes wide and startled, a flustered huff steaming from his muzzle"
+  ]
+ }
+]

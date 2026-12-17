@@ -1,0 +1,242 @@
+[
+ {
+  "id": "orc-man-two-handed-heavy-1",
+  "name": "Orc warhammer house-bruiser",
+  "twist": "A guild boss's sworn hammer who does any job he's told, but only cares that he does it before his rival in the other house's livery.",
+  "personality": "Grins through orders without a question, keeps a running tally of every score against his rival, and sulks loudly when he loses one.",
+  "archetypes": [
+   "rival",
+   "blind loyalist"
+  ],
+  "changed": "",
+  "face": "Deep moss-green orc skin, a heavy brow, short chipped tusks, black hair shaved at the sides into a short oiled crest, small amber eyes, a split left ear with a brass stud, a smug half-grin",
+  "bodyText": "Musclegut build: thick boulder shoulders and heavy arms over a big round hard belly that strains his tabard, wide hips, tree-trunk legs, hairless green skin",
+  "heightCm": 186,
+  "clothes": "Burgundy wool livery tabard with a brass-buttoned placket stretched over his belly, belted low with a wide brass-buckled belt; a slate-grey linen shirt with sleeves rolled to the elbow; fitted slate wool breeches tucked into scuffed knee boots; a brass house-badge on a chain over his chest",
+  "clothingSubtype": "merchant-house livery guard",
+  "kit": "Long-hafted warhammer with a square brass-banded head and a back spike; a ring of iron keys on his belt",
+  "work": "Guard-room drill master: barks a count while sparring recruits, then hammers a stuck practice post back into the ground",
+  "palette": [
+   [
+    "livery burgundy",
+    "#6e1f2e"
+   ],
+   [
+    "house brass",
+    "#b58b3a"
+   ],
+   [
+    "slate wool",
+    "#4a5560"
+   ]
+  ],
+  "pose": "Mid-swing in one sideways blow, belly-first, back foot skidding, the warhammer's spiked head smashing into a locked grille, sparks off the bars. Both hands low on the haft, shoulders wrenched round, a gloating grin over his shoulder as if beating someone to it.",
+  "setting": "At night by candlelight, in the cold, in the amber merchant: narrow shop panelled in glowing amber, insects and a tiny frog trapped in polished lumps, magnifying lenses, black velvet trays, honey-coloured candlelight, a locked iron grille. Velvet trays fly, amber lumps scatter mid-air, his breath fogs; the honey candlelight glows gold off the amber walls onto his green skin and brass buttons.",
+  "faces": [
+   "Chin up, calm smug look, waiting for orders",
+   "Wide tusky grin, one brow up, already counting the win",
+   "Teeth bared round the tusks, brow crushed down, glaring at the rival",
+   "Jaw dropped, eyes huge, ears flushed dark green at losing first"
+  ]
+ },
+ {
+  "id": "orc-man-two-handed-heavy-2",
+  "name": "Orc maul gate-wright",
+  "twist": "A once-broken pit fighter retrained as a cheerful builder by a cult master; the smile never slips, but thunder makes his hands shake.",
+  "personality": "Answers everything with the same polite stock phrases and a fixed smile, flinches at loud noises, then works twice as hard to hide it.",
+  "archetypes": [
+   "brainwashed",
+   "nervous wreck"
+  ],
+  "changed": "",
+  "face": "Olive-ochre green skin, round cheeks, small neat lower tusks, a bald scalp with a single long black braid at the back, wide pale-grey eyes, a fixed polite smile while the eyes dart",
+  "bodyText": "Musclegut build: broad sloping shoulders, huge forearms, a big round belly over a thick waist, stout bowed legs, hairless rain-slick skin",
+  "heightCm": 178,
+  "clothes": "Open saffron sleeveless vest of thin linen that hangs off his shoulders, showing his whole chest and belly; a white linen wrap-skirt to the knees tied over short undershorts; a cobalt sash; bare calves with rope sandals",
+  "clothingSubtype": "desert builder's half-dress",
+  "kit": "Heavy two-handed sledge maul with an iron-shod hardwood head; a bundle of oak wedges; a rope coil",
+  "work": "Builder: lifts the maul high over a wedge, then drives it down to seat a gate beam",
+  "palette": [
+   [
+    "gate cobalt",
+    "#2a4fa8"
+   ],
+   [
+    "saffron linen",
+    "#e0a52a"
+   ],
+   [
+    "bleached linen",
+    "#efe6d2"
+   ]
+  ],
+  "pose": "Maul raised high over his head in both fists, belly braced, about to drive an oak wedge under a sagging gate bar. Rain streams off him; he smiles fixedly while his eyes flick sideways at a lightning flash and his shoulders hunch for it.",
+  "setting": "In the morning, in a storm, in the mudbrick gate: tapering ochre mudbrick gate towers bristling with palm poles, clay water spouts, a small cobalt door, heaped striped melons, donkey panniers. A heavy gate beam braced on blocks, oak wedges at his feet, spouts gushing; the grey storm light and a white lightning flash wash his wet skin and the ochre walls.",
+  "faces": [
+   "Polite fixed smile, eyes very still",
+   "Broad practised beam, chin up, shiny-eyed and eager",
+   "Smile gone tight, teeth showing, eyes hard and unblinking",
+   "Smile cracked, eyes wide, shoulders up to his ears at a thunderclap"
+  ]
+ },
+ {
+  "id": "orc-man-two-handed-heavy-3",
+  "name": "Orc great-axe charm warden",
+  "twist": "A silent frontier warden who guards a mountain shrine's pilgrims and will not swing his charm-hung axe until the omens say so.",
+  "personality": "Says almost nothing, touches his charms before every step, watches the sky, and is gentle with everyone until someone reaches for the ones he guards.",
+  "archetypes": [
+   "superstitious",
+   "silent protector"
+  ],
+  "changed": "",
+  "face": "Cool grey-green skin, long jaw, long upswept tusks capped with bone rings, a dark green-black topknot bound with red thread, deep-set black eyes, white ash marks under each eye, a quiet watchful look",
+  "bodyText": "Hunk build: broad chest, tight V waist, defined abs, long powerful arms and legs, smooth hairless skin",
+  "heightCm": 197,
+  "clothes": "Rust-lacquered lamellar cuirass laced with bone-coloured cord, bare arms with banded bracers, a scale skirt of lamellar over fitted dark-green wool trousers, lamellar greaves on knee boots; bone charms and red knots hanging from every lace",
+  "clothingSubtype": "frontier lamellar armour hung with charms",
+  "kit": "Bearded two-handed great axe with a long black-green haft wrapped in charms, bones and red knots",
+  "work": "Wall warden: walks the parapet touching each charm post, then sets a heavy stone to hold a loose shutter",
+  "palette": [
+   [
+    "lacquer rust",
+    "#b5532a"
+   ],
+   [
+    "bone cord",
+    "#d9ccb0"
+   ],
+   [
+    "pine black-green",
+    "#1f2b22"
+   ]
+  ],
+  "pose": "Leaping forward in one great overhead chop, both feet off the ground, the bearded axe coming down through the air in a wide arc, charms flying off the haft, mouth set in a silent snarl, eyes fixed on the strike.",
+  "setting": "At noon, in a storm, in the border post: black and yellow barrier pole across a road of white sand, a tiny domed sentry box, two rival flags, opened trunks on a customs table. The pole splits under the axe, splinters and sand blast up, flags whip; the stormy white noon light catches the rust lacquer and the wet sand glares up under him.",
+  "faces": [
+   "Still, closed mouth, eyes calmly on the viewer",
+   "Rare small grin, tusks showing, one charm pressed to his lips",
+   "Silent snarl, eyes narrowed to slits, ash marks creased",
+   "Eyes huge at a bad omen, clutching a charm, lips pressed white"
+  ]
+ },
+ {
+  "id": "orc-man-two-handed-heavy-4",
+  "name": "Orc flamberge aesthete",
+  "twist": "An orc raised among nobles who fights with a wavy-bladed greatsword because a clean, beautiful kill is the only kind worth his time.",
+  "personality": "Looks down his nose at everyone, critiques a fight's form while winning it, and is genuinely wounded by ugliness.",
+  "archetypes": [
+   "snob",
+   "aesthete"
+  ],
+  "changed": "",
+  "face": "Pale jade-green skin, high sharp cheekbones, short polished tusks, long straight black hair tied in a low silk ribbon, heavy-lidded violet eyes, a thin pearl stud in one ear, a disdainful look",
+  "bodyText": "Hunk build: tall broad chest, tapering waist, long elegant limbs with hard muscle under smooth hairless skin",
+  "heightCm": 193,
+  "clothes": "A buttoned high-collared charcoal frock coat cut close to the body and flared at the knee; a pearl-white silk cravat and cuffs; fitted charcoal breeches; polished black riding boots; plain charcoal gloves",
+  "clothingSubtype": "plain gentleman's dark coat",
+  "kit": "Two-handed flamberge greatsword with a wavy blade and a violet-wrapped grip; a folded silk handkerchief",
+  "work": "Armoury keeper: polishes a blade with long careful strokes, then hangs it back on the rack exactly level",
+  "palette": [
+   [
+    "coat charcoal",
+    "#23232a"
+   ],
+   [
+    "cravat pearl",
+    "#e8e4dc"
+   ],
+   [
+    "ribbon violet",
+    "#6a3d8a"
+   ]
+  ],
+  "pose": "Mid-lunge down a narrow lane, flamberge thrust forward in a perfect long point, one gloved hand on the grip and one on the ricasso, coat tails flying, chin lifted, cold eyes along the blade with faint distaste for the target.",
+  "setting": "At dusk, in a wind, in the potion racks: narrow corridor of glowing bottles in honeycomb racks, red on one side and blue on the other, sliding mesh doors, a padded handcart. Wind through the open mesh doors rattles the bottles; a toppled handcart; red glow lights his one side and blue glow the other, shining along the wavy blade.",
+  "faces": [
+   "Lids half lowered, chin lifted, unimpressed",
+   "Thin pleased smirk, eyes half-closed in admiration",
+   "Lip curled over a tusk, eyes cold, offended by ugliness",
+   "Mouth open in horror, gloved hand to cravat, a stain on his cuff"
+  ]
+ },
+ {
+  "id": "orc-man-two-handed-heavy-5",
+  "name": "Orc flail demon-broker",
+  "twist": "A mercenary who hires out to demon cults for the best price and loves the burns that come with the work.",
+  "personality": "Haggles with smiling patience, switches sides the moment it pays, and laughs when he gets hurt.",
+  "archetypes": [
+   "opportunist",
+   "masochist"
+  ],
+  "changed": "",
+  "face": "Dark ash-green skin almost charcoal, heavy jaw, thick tusks with gold caps, a shaved head with a red painted stripe down the middle, glowing ember-gold eyes, a scar across one lip, a sly lazy smile",
+  "bodyText": "Bara build: massive pecs, sculpted abs, huge rounded shoulders and arms, thick thighs, healed burn scars across his forearms, smooth hairless skin",
+  "heightCm": 199,
+  "clothes": "Skintight sleeveless crimson silk jerkin laced shut, clinging to every muscle of his chest and abs; tight black wool hose-breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; black wrap boots; a crimson sash",
+  "clothingSubtype": "skintight cult mercenary silks",
+  "kit": "Two-handed spiked flail with a long haft and a heavy iron ball on a chain; a coin purse heavy on his sash",
+  "work": "Hauler: hoists a full brazier onto his shoulder, then sets it down with a satisfied grunt as it scorches him",
+  "palette": [
+   [
+    "silk crimson",
+    "#9a1b1b"
+   ],
+   [
+    "tar black",
+    "#141414"
+   ],
+   [
+    "ember gold",
+    "#e0602a"
+   ]
+  ],
+  "pose": "Lounging on the floor's edge, one knee up, flail's haft across his thighs and the iron ball beside his boot, pressing a fresh burn on his forearm with his thumb and smiling slowly at the sting, a coin balanced on the other knuckles.",
+  "setting": "In the afternoon, in fog, in the summoning temple: a temple with a gate in its floor; hellfire braziers, chains, charred ground, red glowing carved knotwork shapes in the floor. Heavy chains coiled beside him; fog lies low over the floor gate; the hellfire braziers throw red-orange light up his skintight silk and gleaming scars.",
+  "faces": [
+   "Lazy half-smile, eyes half-lidded, weighing the offer",
+   "Wide gold-tusked grin, a coin flipped between fingers",
+   "Lips peeled back, eyes blazing, chin down, deal broken",
+   "Startled bark of laughter, eyes wide, rubbing a burn he forgot"
+  ]
+ },
+ {
+  "id": "orc-man-two-handed-heavy-6",
+  "name": "Orc cleaver lovesick headsman",
+  "twist": "A cheerful executioner who would cut down an army for the one he loves, and enjoys cutting the rest anyway.",
+  "personality": "Hums, blushes and talks sweetly about his beloved, then laughs during violence and asks for more.",
+  "archetypes": [
+   "yandere",
+   "psycho"
+  ],
+  "changed": "",
+  "face": "Pale sage-green skin with dark freckles across nose and shoulders, a broad face with a strong heavy jaw and light stubble, small sharp tusks, messy teal-black curls, big bright amber eyes, a sweet dimpled smile",
+  "bodyText": "Bara build: thick pecs, carved abs, huge biceps straining his sleeves, heavy thighs, smooth hairless skin",
+  "heightCm": 184,
+  "clothes": "Tight long-sleeved deep-teal quilted gambeson laced up to the throat, hugging his chest and arms; fitted oatmeal wool trousers, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall teal boots; a pale-rose ribbon tied round one wrist",
+  "clothingSubtype": "close-fitted headsman's gambeson",
+  "kit": "Two-handed great cleaver, a broad square blade on a long haft, blood on its edge; a pale-rose ribbon",
+  "work": "Butcher: hefts the cleaver over a side of meat, then splits it through clean with one drop",
+  "palette": [
+   [
+    "dawn rose",
+    "#d8a0a8"
+   ],
+   [
+    "deep teal",
+    "#1f5a5c"
+   ],
+   [
+    "oatmeal wool",
+    "#c9b48a"
+   ]
+  ],
+  "pose": "Sitting cross-legged in a calm moment after the fight, the bloody great cleaver across his lap, carefully tying a pale-rose ribbon round its haft. Head tilted, cheeks flushed, a dreamy smile.",
+  "setting": "At dawn, in clear weather, in the ducking river: a cage on a crane over the water; empty gibbets, holy banners, blank charred pages. Cold smouldering pyres of wood behind him, blank charred pages scattered at his knees, the empty cage swaying over still water; low pink dawn light glows off the river onto his freckled face and teal gambeson.",
+  "faces": [
+   "Soft dreamy smile, head tilted, eyes warm",
+   "Big dimpled grin, flushed cheeks, eyes sparkling",
+   "Smile still there but eyes flat and wide, tusks bared",
+   "Bright flush, eyes huge, hands over mouth, caught out, mortified"
+  ]
+ }
+]

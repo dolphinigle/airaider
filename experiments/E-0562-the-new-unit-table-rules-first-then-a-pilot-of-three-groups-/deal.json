@@ -1,0 +1,446 @@
+{
+ "orc-man-two-handed-heavy": {
+  "kind": "merc",
+  "table": "orc-man",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "height": [
+   170,
+   200
+  ],
+  "looks": [
+   {
+    "id": "orc-man-two-handed-heavy-1",
+    "body": "musclegut",
+    "moment": "combat",
+    "hour": "at night by lamp or fire",
+    "weather": "cold",
+    "place": {
+     "id": "ev/town-53",
+     "name": "The amber merchant",
+     "where": "town",
+     "family": "amber-merchant",
+     "words": "Narrow shop panelled in glowing amber, insects and a tiny frog trapped in polished lumps, magnifying lenses, black velvet trays, honey-coloured candlelight, a locked iron grille"
+    },
+    "clothingFamily": "uniform, plain",
+    "leadArchetypes": [
+     {
+      "name": "rival",
+      "what": "Competitive to the bone; must win at everything, and has one person they simply have to beat.",
+      "temperament": "Defiant"
+     },
+     {
+      "name": "blind loyalist",
+      "what": "Total obedience to their leader; the boss's word is their conscience, whatever it asks.",
+      "temperament": "Devoted"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-2",
+    "body": "musclegut",
+    "moment": "work",
+    "hour": "in the morning",
+    "weather": "storm",
+    "place": {
+     "id": "ev/town-16",
+     "name": "The mudbrick gate",
+     "where": "town",
+     "family": "mudbrick-gate",
+     "words": "Tapering ochre mudbrick gate towers bristling with palm poles, clay water spouts, a small cobalt door, heaped striped melons, donkey panniers"
+    },
+    "clothingFamily": "revealing",
+    "leadArchetypes": [
+     {
+      "name": "brainwashed",
+      "what": "Conditioned long ago to serve; blank, calm and obedient, with a fixed smile and stock phrases.",
+      "temperament": "Brainwashed"
+     },
+     {
+      "name": "nervous wreck",
+      "what": "Jittery, anxious and always expecting the worst.",
+      "temperament": "Fearful"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-3",
+    "body": "hunk",
+    "moment": "combat",
+    "hour": "at noon",
+    "weather": "storm",
+    "place": {
+     "id": "ev/town-6",
+     "name": "The border post",
+     "where": "town",
+     "family": "border-post",
+     "words": "Black and yellow barrier pole across a road of white sand, a tiny domed sentry box, two rival flags, opened trunks on a customs table"
+    },
+    "clothingFamily": "armored",
+    "leadArchetypes": [
+     {
+      "name": "superstitious",
+      "what": "Reads omens in everything and fears every unlucky sign.",
+      "temperament": "Serene"
+     },
+     {
+      "name": "silent protector",
+      "what": "Quiet, watchful and gentle until someone threatens those they guard.",
+      "temperament": "Enduring"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-4",
+    "body": "hunk",
+    "moment": "combat",
+    "hour": "at dusk",
+    "weather": "wind",
+    "place": {
+     "id": "ev/arsenal-2",
+     "name": "The potion racks",
+     "where": "fort",
+     "family": "potion-racks",
+     "words": "Narrow corridor of glowing bottles in honeycomb racks, red on one side and blue on the other, sliding mesh doors, a padded handcart"
+    },
+    "clothingFamily": "non-revealing, plain",
+    "leadArchetypes": [
+     {
+      "name": "snob",
+      "what": "Snobbish and dismissive of anyone beneath them, which is everyone.",
+      "temperament": "Captured noble"
+     },
+     {
+      "name": "aesthete",
+      "what": "Lives for beauty; judges every person, meal and fight by whether it is beautiful.",
+      "temperament": "Dramatic"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-5",
+    "body": "bara",
+    "moment": "quiet",
+    "hour": "in the afternoon",
+    "weather": "fog",
+    "place": {
+     "id": "quest/sanctum/demons",
+     "name": "The summoning temple",
+     "where": "battle",
+     "family": "summoning-temple",
+     "words": "a temple with a gate in its floor; hellfire braziers, chains, charred ground, red sigils",
+     "lettering": [
+      "sigils"
+     ]
+    },
+    "clothingFamily": "skintight",
+    "leadArchetypes": [
+     {
+      "name": "opportunist",
+      "what": "Goes wherever the advantage is; loyal only to the winning side.",
+      "temperament": "Schemer"
+     },
+     {
+      "name": "masochist",
+      "what": "Relishes pain and hardship; every wound and ordeal is a thrill.",
+      "temperament": "Masochistic"
+     }
+    ],
+    "bulge": "large"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-6",
+    "body": "bara",
+    "moment": "quiet",
+    "hour": "at dawn",
+    "weather": "clear",
+    "place": {
+     "id": "quest/waterside/inquisitors",
+     "name": "The ducking river",
+     "where": "battle",
+     "family": "ducking-river",
+     "words": "a cage on a crane over the water; pyres, gibbets, holy banners, burned books"
+    },
+    "clothingFamily": "non-revealing, body-hugging",
+    "leadArchetypes": [
+     {
+      "name": "yandere",
+      "what": "Sweet and devoted until someone threatens their beloved, then violently possessive.",
+      "temperament": "Obsessive"
+     },
+     {
+      "name": "psycho",
+      "what": "Unhinged and gleeful; enjoys violence and needs only the thinnest excuse.",
+      "temperament": "Menacing"
+     }
+    ],
+    "bulge": "large"
+   }
+  ]
+ },
+ "easterner-woman-cooking": {
+  "kind": "merc",
+  "table": "easterner-woman",
+  "job": "Cooking (work skill)",
+  "height": [
+   155,
+   172
+  ],
+  "looks": [
+   {
+    "id": "easterner-woman-cooking-1",
+    "body": "slender",
+    "moment": "work",
+    "hour": "at dawn",
+    "weather": "storm",
+    "place": {
+     "id": "quest/settlement/beasts",
+     "name": "The farmstead",
+     "where": "battle",
+     "family": "farmstead",
+     "words": "livestock killed, the barn doors broken; dens, gnawed bones, claw-marked trees, tracks"
+    },
+    "clothingFamily": "military",
+    "leadArchetypes": [
+     {
+      "name": "spoiled rich",
+      "what": "Pampered heir who has never once heard the word no.",
+      "temperament": "Captured noble"
+     },
+     {
+      "name": "showman",
+      "what": "Flamboyant and dramatic; lives for applause and plays every moment to a crowd.",
+      "temperament": "Dramatic"
+     }
+    ],
+    "dress": "eastern"
+   },
+   {
+    "id": "easterner-woman-cooking-2",
+    "body": "slender",
+    "moment": "quiet",
+    "hour": "at dusk",
+    "weather": "snowfall",
+    "place": {
+     "id": "home/kingdom",
+     "name": "The Westerners' home",
+     "where": "world",
+     "family": "westerners-home",
+     "words": "A European walled city with a stone castle on a hill"
+    },
+    "clothingFamily": "non-revealing, body-hugging",
+    "leadArchetypes": [
+     {
+      "name": "heartless sellsword",
+      "what": "Cold, dry and businesslike; fights for coin and nothing else.",
+      "temperament": "Resigned"
+     },
+     {
+      "name": "flatterer",
+      "what": "Fawning and agreeable to anyone with power, always angling for advantage.",
+      "temperament": "Schemer"
+     }
+    ],
+    "dress": "wolfkin"
+   },
+   {
+    "id": "easterner-woman-cooking-3",
+    "body": "curvy",
+    "moment": "quiet",
+    "hour": "in the morning",
+    "weather": "thin mist",
+    "place": {
+     "id": "ev/bath-6",
+     "name": "The salt sweat room",
+     "where": "fort",
+     "family": "salt-sweat-room",
+     "words": "Egg-shaped chamber built of glowing orange salt bricks, candles burning behind the walls, curved loungers of white salt, a floor of loose pink grains, a hanging hourglass"
+    },
+    "clothingFamily": "uniform, body-hugging",
+    "leadArchetypes": [
+     {
+      "name": "paranoid",
+      "what": "Trusts nobody, checks everything twice, and suspects every kindness.",
+      "temperament": "Fearful"
+     },
+     {
+      "name": "jerk",
+      "what": "Rude, abrasive and self-centred; always says the nastiest thing first.",
+      "temperament": "Resentful"
+     }
+    ],
+    "dress": "eastern"
+   },
+   {
+    "id": "easterner-woman-cooking-4",
+    "body": "thick",
+    "moment": "combat",
+    "hour": "at noon",
+    "weather": "sandstorm",
+    "place": {
+     "id": "quest/wastes/catfolk-bazaar",
+     "name": "The mirage weighbacks",
+     "where": "battle",
+     "family": "mirage-weighbacks",
+     "words": "a stranded roadside salt fair surviving between pink panes of wind-carved glass; tasseled sand ropes, coin cups shaded in silk, loose glass scale pans"
+    },
+    "clothingFamily": "uniform, plain",
+    "leadArchetypes": [
+     {
+      "name": "masochist",
+      "what": "Relishes pain and hardship; every wound and ordeal is a thrill.",
+      "temperament": "Masochistic"
+     },
+     {
+      "name": "deredere",
+      "what": "Openly affectionate, friendly and easygoing with everyone; rarely jealous.",
+      "temperament": "Devoted"
+     }
+    ],
+    "dress": "eastern"
+   },
+   {
+    "id": "easterner-woman-cooking-5",
+    "body": "voluptuous",
+    "moment": "work",
+    "hour": "at night by lamp or fire",
+    "weather": "dusty",
+    "place": {
+     "id": "quest/sanctum/ghosts",
+     "name": "The empty abbey",
+     "where": "battle",
+     "family": "empty-abbey",
+     "words": "singing in a chapel with no one in it; cold mist, drifting lights, toppled candles, frost on stone"
+    },
+    "clothingFamily": "skintight",
+    "leadArchetypes": [
+     {
+      "name": "joker",
+      "what": "Always cracking jokes and terrible puns; clowns around to keep everyone laughing, even at the worst moments.",
+      "temperament": "Cheerful survivor"
+     },
+     {
+      "name": "nemuidere",
+      "what": "Always drowsy, dozing anywhere, and only half awake at the best of times.",
+      "temperament": "Unruffled"
+     }
+    ],
+    "dress": "eastern"
+   }
+  ]
+ },
+ "wolfkin-man-thrall-mining": {
+  "kind": "thrall",
+  "table": "wolfkin-man",
+  "job": "Mining (top skill of a thrall)",
+  "height": [
+   170,
+   198
+  ],
+  "looks": [
+   {
+    "id": "wolfkin-man-thrall-mining-1",
+    "body": "hunk",
+    "moment": "quiet",
+    "hour": "in the morning",
+    "weather": "rain",
+    "place": {
+     "id": "ev/town-36",
+     "name": "The cathedral nave",
+     "where": "town",
+     "family": "cathedral-nave",
+     "words": "Immense pale nave with branching pillars like trees, one great rose window, a forest of candles, a swinging silver censer, carved tomb knights, ringing emptiness"
+    },
+    "leadDispositions": [
+     "Enduring",
+     "Docile"
+    ],
+    "restraintWeight": "very light",
+    "bulge": "none"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-2",
+    "body": "musclegut",
+    "moment": "work",
+    "hour": "at night by lamp or fire",
+    "weather": "rain",
+    "place": {
+     "id": "ev/town-13",
+     "name": "The sleeping saint",
+     "where": "town",
+     "family": "sleeping-saint",
+     "words": "Giant reclining saint carved from a brown roadside cliff, marigold garlands, coins heaped in the open palm, moss-green feet, a narrow road"
+    },
+    "leadDispositions": [
+     "Resigned",
+     "Dramatic"
+    ],
+    "restraintWeight": "light",
+    "bulge": "large"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-3",
+    "body": "hunk",
+    "moment": "work",
+    "hour": "in the afternoon",
+    "weather": "cold",
+    "place": {
+     "id": "quest/wilderness/unknown",
+     "name": "The silent woods",
+     "where": "battle",
+     "family": "silent-woods",
+     "words": "an empty camp, the fire still warm; an empty camp, claw marks, mist, things half-seen"
+    },
+    "leadDispositions": [
+     "Defiant",
+     "Masochistic"
+    ],
+    "restraintWeight": "middle",
+    "bulge": "none"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-4",
+    "body": "bara",
+    "moment": "work",
+    "hour": "at noon",
+    "weather": "rain",
+    "place": {
+     "id": "ev/zoo-2",
+     "name": "The lizard house",
+     "where": "fort",
+     "family": "lizard-house",
+     "words": "Hot hall behind one thick pane, heaped orange sand, twisted driftwood, giant green lizards, flat baking stones, barrel cactus, red lamps"
+    },
+    "leadDispositions": [
+     "Unruffled",
+     "Blind loyalty"
+    ],
+    "restraintWeight": "very light",
+    "bulge": "none"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-5",
+    "body": "bear",
+    "moment": "quiet",
+    "hour": "at dusk",
+    "weather": "storm",
+    "place": {
+     "id": "ev/town-43",
+     "name": "The toll tunnel",
+     "where": "town",
+     "family": "toll-tunnel",
+     "words": "Mountain road swallowed by a horseshoe brick arch shaped as a screaming face, coin chute in its tongue, striped barrier, hanging lanterns, weathered warning plaques"
+    },
+    "leadDispositions": [
+     "Broken will",
+     "Resentful"
+    ],
+    "restraintWeight": "middle",
+    "bulge": "none"
+   }
+  ]
+ }
+}
