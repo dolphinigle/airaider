@@ -17,13 +17,13 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 ## The steps (the designer's, D-1103 points 1652, 1653)
 
 1. [done] The old pictures stay as placeholders; the old 2,107 events stay.
-2. [now] Draft the new events: `places.jsonl`, then `python3 deal.py`, then the writers.
+2. [now] Draft the new events: `places.jsonl` (260, done), `python3 deal.py` (done), then the writers: the first 40 (`frames/p1`, `p2` to `out/`), the rest after the pilot's OK.
 3. Pilot of about 20 with pictures and stories, as an artifact, until the designer's OK. Pictures: Codex only, nothing attached, E-0551's G wording (`prompts3.py`), E-0551's `draw.sh` as the form.
 4. Four (picture concept, text) pairs an event: all men, all women, two mixed, as if four different events.
-5. Variety checks (`check.py`, to be moved to tellings), then a table with samples for the designer.
+5. Variety checks (`check.py`; races even, orc women at half, point 1655), then a table with samples for the designer.
 6. The pictures, Codex only.
 
-**Not done yet:** `BRIEF.md` and `check.py` still describe one telling an event with the old frame fields; `deal.py` now deals four (`tellings`: who, place, tone, kind, people). The "last week's quest went to a place of kind X" trigger is not in the engine (D-1103 point 1643).
+**Not done yet:** the "last week's quest went to a place of kind X" trigger is not in the engine (D-1103 point 1643).
 
 ## Setup
 

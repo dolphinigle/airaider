@@ -1,29 +1,36 @@
-# Brief: the event list from scratch (E-0553)
+# Brief: the new events (E-0553)
 
-You write events for a fantasy mercenary-company game: the player runs a fort, hires mercs, keeps thralls and sends a squad on a quest each week. About one event comes a week and simply happens; there is no choice to make. You write the facts of each event and its moment in plain words. Pictures and the shown texts come later, so write neither.
+You write events for a fantasy mercenary-company game: the player runs a fort, hires mercs, keeps thralls and sends a squad on a quest each week. About one event comes a week and simply happens; the player has no choice to make. It shows as a card: a painted picture, a title, a line or two of text, and chips for the effect.
 
-You get a file of **frames**, one a line. Each frame is dealt so that 4,000 events differ from each other in place, tone, people and kind of moment. `places.jsonl` beside this brief says what each place looks like.
+**One event is a cause and an effect. It has four tellings, and the player sees one of them.** The four must feel like four different events that happen to have the same effect: another place, another incident, another mood. If two of your four could be summed up by the same sentence, rewrite one.
 
-| Frame field | What it fixes |
+Your frames file has one event a line. The frame was dealt so that the whole list is varied; your job is to make each frame into something worth seeing.
+
+| Event field | What it fixes |
 |---|---|
-| `star`, `side` | how big it is (1 small, 5 huge) and whether it is good or bad news |
-| `trigger` | when it can come. Null: any week, any company. Write nothing that needs a condition the trigger does not name |
-| `tone` | how it feels. Commit to it: a funny one is funny, a grim one is grim |
-| `kind` | the kind of moment |
-| `people` | how many are in the picture |
-| `place` | where it happens. Use the things that belong to this place |
+| `star`, `side` | how big it is (1 small, 5 huge), good or bad news |
+| `trigger` | when it can come. Null: any week, any company. Write nothing that needs something the trigger does not name |
 
-Read first: `docs/design/event-design.md` ("The values", "Every reward and penalty": rows and what was removed) and `docs/design/samples.md` section 2 (the plain voice), both under /home/irvan/airaider/4.
+| Telling field | What it fixes |
+|---|---|
+| `who`, `cast`, `people` | how many are in the picture, and each one's gender, race and build. The first is {A}, the second {B}; the others are outsiders or unnamed members of the company. In a crowd, `people` are the ones in front |
+| `place` | where it happens: look the id up in `places.jsonl`, and use the things that belong there |
+| `tone` | how it feels. Commit: a funny one is funny, a grim one is grim |
+| `kind` | the kind of incident |
+| `light`, `frame` | the hour and weather, and how the picture is seen |
+
+Read first, under /home/irvan/airaider/4: `docs/design/event-design.md` ("The values" and "Every reward and penalty", with what was removed) and `docs/design/samples.md` section 2 (the plain voice).
 
 ## Rules
-1. **The moment is worth seeing.** Something happens that a player would tell a friend about. It belongs to this place and these people: if it could happen unchanged in any other room, find a better one.
-2. **If a frame fights itself** (its kind and place make no good event), change `kind` or `people` and say so in `changed`. Keep the star, side, trigger, tone and place.
-3. **The effect follows from the story.** One or two rows of the reward list, worth the star: 3 / 6 / 12 / 25 / 50% of the company's week at 1-5★ (C = 85.5 WP a week at Lv 9). A 1★ may be Morale only. No plain supply drops: a gift has a reason. A bad event takes only what it names; nobody dies and nothing is lost for good.
-4. **Cast:** {A}, and {B} where there is a second. Either may be a man or a woman, so write no pronoun that gives it away. Where a thrall could not do it (walks to town alone, is paid, commands), say so in `free`. Never a captive. Others are outsiders or "the cooks", "the guards".
-5. **Plain words.** Say what happened and what came of it, in one to three short sentences. No clever last line, no proverb, no poetry.
-6. **Faces:** one or two words for what each lead feels, as a painter would need it ("furious", "half asleep", "trying not to laugh"). Spread them: no feeling on more than one in twelve of your events.
+1. **Something happens that a player would tell a friend about.** It belongs to this place and these people. If it could happen unchanged in any other room, find a better one.
+2. **When a frame fights itself,** change `kind`, `cast`, `light` or `frame`, and say so in `changed`. Keep the place, tone, genders and races. Indoors, the light comes through a window or door. In a winter event it looks like winter.
+3. **One effect for all four tellings,** one or two rows of the reward list, worth the star: 3 / 6 / 12 / 25 / 50% of the company's week at 1-5★ (the whole company makes 85.5 WP a week at Lv 9). A 1★ may be Morale only. Each telling must lead to that effect plainly. A gift has a reason. A bad event takes only what it names; nobody dies and nothing is lost for good.
+4. **Who {A} and {B} can be:** any merc or thrall unless the trigger says otherwise. Where a thrall could not do it (walks to town alone, is paid, gives orders), say so in that telling's `free`. A captive is never in an event.
+5. **The text is plain.** The title is two to five words, a plain name for what happened. The text is one or two short sentences, 15 to 40 words: what happened, and what came of it. Every word is literal. End on a fact, not on a clever line. {A} and {B} stand for names.
+6. **Faces:** each person's feeling in one to three words, as a painter needs it ("furious", "half asleep", "trying not to laugh"). Two people in one picture rarely feel the same. No feeling on more than one in twelve of your people.
+7. **The scene is the picture's prompt:** 60 to 100 words of natural prose. Start with the hour and the place with its own materials. Then each person: man or woman, the race as seen, the build in ordinary words, one or two details of hair or clothes, the face, and what the body is doing. Then what is behind them. The main action is people and their faces; small handwork stays in the background. No names, no camera terms beyond the frame, no writing in the picture. Do not write about art style.
 
-## Output: one JSON line an event, appended in batches of about 25
-{"id":"E0001","title":"...","cast":"{A}: ... · {B}: ...","moment":"...","effects":[{"row":1,"text":"about 8 bread at Lv 9"}],"faces":["..."],"free":"","changed":""}
+**The races as seen.** Northerner: fair. Easterner: East Asian. Southerner: dark brown skin. Westerner: olive or tanned, brown hair. Elf: long pointed ears. Orc: green skin, small tusks. **Wolfkin, catfolk and dragonkin men are beast men:** a furry wolf man with a wolf's head, a furry cat man with a cat's head, a scaled dragon man with a horned dragon's head. **Their women are human women** with wolf ears and a tail, cat ears and a tail, or small horns and a few scales. Everyone is an attractive adult, and a thrall wears worn rags.
 
-Titles: two to five words, all different, plain names for what happened.
+## Output: one JSON line an event
+{"id":"N0001","name":"what the event is, 3-8 words","ai":"one plain line, 5-16 words: the gist and the effect in words, true of all four tellings","effects":[{"row":1,"text":"about 8 bread at Lv 9"}],"tellings":[{"title":"...","text":"...","scene":"...","faces":["..."],"free":"","changed":""}, four of them in the frame's order]}

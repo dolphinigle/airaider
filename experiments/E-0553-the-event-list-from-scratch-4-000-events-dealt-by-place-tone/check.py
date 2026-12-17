@@ -1,30 +1,42 @@
-# E-0553: the variety checker (points 1645, 1647, 1648). python3 check.py out/*.jsonl : broken lines, rule breaks, and what comes too often.
+# E-0553: the variety checker (points 1645-1655). python3 check.py out/*.jsonl : broken lines, rule breaks, what comes too often, and the races.
 import json, sys, re, os, collections
 here = os.path.dirname(os.path.abspath(__file__)); C = collections.Counter
 D = {x['id']: x for x in map(json.loads, open(here + '/deals.jsonl'))}; P = {x['id']: x for x in map(json.loads, open(here + '/places.jsonl'))}
-E, bad = [], []
+SEEN = {'wolfkin': r'\bwolf', 'catfolk': r'\bcat', 'elf': r'\belf|\belven|pointed ears', 'orc': r'\borc|tusk|green skin', 'dragonkin': r'dragon|horn|scale'}
+GONE = {13, 21, 25, 26, 27, 28, 29, 30, 33, 35, 39}; E, bad, titles = {}, [], C()
 for f in sys.argv[1:]:
     for n, l in enumerate(open(f), 1):
-        if l.strip():
-            try: E.append(json.loads(l))
-            except Exception: bad.append(f'{f}:{n} not JSON')
-GONE = {13, 21, 25, 26, 27, 28, 29, 30, 33, 35, 39}; seen, titles = set(), C()
-for e in E:
-    i = e.get('id'); m = e.get('moment', ''); titles[e.get('title', '').lower()] += 1
-    if i not in D: bad.append(f'{i}: no such frame'); continue
-    if i in seen: bad.append(f'{i}: twice')
-    seen.add(i)
-    if not 8 <= len(m.split()) <= 70: bad.append(f'{i}: moment has {len(m.split())} words')
+        if not l.strip(): continue
+        try: e = json.loads(l)
+        except Exception: bad.append(f'{f}:{n} not JSON'); continue
+        i = e.get('id')
+        if i not in D or i in E: bad.append(f'{i}: no such frame, or twice'); continue
+        E[i] = e
+T = []  # (id, frame telling, written telling)
+for i, e in E.items():
+    if len(e.get('tellings', [])) != 4: bad.append(f'{i}: not four tellings'); continue
     if not e.get('effects') or any(x.get('row') in GONE for x in e['effects']): bad.append(f'{i}: effects {e.get("effects")}')
-    if '{B}' in m and '{B}' not in e.get('cast', ''): bad.append(f'{i}: B not in the cast')
-    if re.search(r'\bcaptives?\b', m, re.I): bad.append(f'{i}: a captive')
+    for k, (d, t) in enumerate(zip(D[i]['tellings'], e['tellings']), 1):
+        T.append((i, d, t)); titles[t['title'].lower()] += 1; w = len(t['text'].split()); s = len(t['scene'].split())
+        if not 10 <= w <= 45: bad.append(f'{i}-{k}: text has {w} words')
+        if not 45 <= s <= 125: bad.append(f'{i}-{k}: scene has {s} words')
+        if re.search(r'\bcaptives?\b', t['text'] + t['scene'], re.I): bad.append(f'{i}-{k}: a captive')
+        if re.search(r'\{[AB]\}', t['scene']): bad.append(f'{i}-{k}: a name slot in the scene')
+        for r in {p['race'] for p in d['people']} & set(SEEN):
+            if not re.search(SEEN[r], t['scene'], re.I): bad.append(f'{i}-{k}: the {r} is not in the scene')
+        if d['people'] and len(t.get('faces', [])) < min(2, len(d['people'])): bad.append(f'{i}-{k}: faces missing')
 bad += [f'title twice: {t}' for t, c in titles.items() if c > 1]
-n = len(E); print(n, 'events,', len(bad), 'problems'); [print('  ', b) for b in bad[:40]]
-def top(name, xs, cap):
-    c = C(xs); over = [(k, v) for k, v in c.most_common() if v > max(2, cap * n)]; print(f'{name}: {len(c)} different; most {c.most_common(4)}', 'TOO OFTEN ' + str(over[:12]) if over else 'ok')
-top('places', [D[e['id']]['place'] for e in E if e['id'] in D], .02); top('materials', [P[D[e['id']]['place']]['material'] for e in E if e['id'] in D], .2)
-top('faces', [f.lower() for e in E for f in e.get('faces', [])], .04); top('tones', [D[e['id']]['tone'] for e in E if e['id'] in D], .12); top('effect rows', [x['row'] for e in E for x in e['effects']], .4)
-top('title words', [w for e in E for w in set(re.findall(r"[a-z']{4,}", e['title'].lower()))], .03)
-stop = set('that this with from they them their have been were when what into onto over then than only everyone company week while after before until there every other nobody somebody gains gain morale loses lose'.split())
-top('story words', [w for e in E for w in set(re.findall(r"[a-z]{4,}", e['moment'].lower())) - stop], .08)
-top('openings', [' '.join(e['moment'].split()[:2]).lower() for e in E], .04); print('frames changed', sum(bool(e.get('changed')) for e in E))
+n = len(T); print(len(E), 'events,', n, 'tellings,', len(bad), 'problems'); [print('  ', b) for b in bad[:40]]
+def top(name, xs, cap, of=None):
+    c = C(xs); of = of or n; over = [(k, v) for k, v in c.most_common() if v > max(2, cap * of)]; print(f'{name}: {len(c)} different; most {c.most_common(4)}', 'TOO OFTEN ' + str(over[:12]) if over else 'ok')
+for f, cap in (('place', .02), ('tone', .12), ('kind', .07), ('light', .12), ('frame', .14), ('cast', .4)): top(f, [d[f] for _, d, _ in T], cap)
+top('material', [P[d['place']]['material'] for _, d, _ in T], .15)
+faces = [f.lower() for *_, t in T for f in t.get('faces', [])]; top('faces', faces, .04, len(faces))
+print('smiling faces', round(100 * sum(bool(re.search(r'smil|grin|laugh|happy|joy|delight|beam', f)) for f in faces) / max(1, len(faces))), '%')
+for g in ('man', 'woman'):  # every race even, orc women at half (point 1655): flagged when a race is a third off its share and more than 3 people
+    c = C(p['race'] for _, d, _ in T for p in d['people'] if p['gender'] == g); m = sum(c.values()); w = {r: .5 if (g, r) == ('woman', 'orc') else 1 for r in SEEN.keys() | {'northerner', 'westerner', 'easterner', 'southerner'}}
+    off = [(r, c[r], round(m * x / sum(w.values()))) for r, x in w.items() if abs(c[r] - m * x / sum(w.values())) > max(3, m * x / sum(w.values()) / 3)]; print('races,', g, dict(c.most_common()), 'OFF ' + str(off) if off else 'ok')
+top('effect rows', [x['row'] for e in E.values() for x in e['effects']], .4, len(E)); top('title words', [w for *_, t in T for w in set(re.findall(r"[a-z']{4,}", t['title'].lower()))], .03)
+stop = set('that this with from they them their have been were when what into onto over then than only everyone company week while after before until there every other nobody somebody gains gain morale loses lose both'.split())
+top('story words', [w for *_, t in T for w in set(re.findall(r"[a-z]{4,}", t['text'].lower())) - stop], .08); top('openings', [' '.join(t['text'].split()[:2]).lower() for *_, t in T], .04)
+print('frames changed', sum(bool(t.get('changed')) for *_, t in T), 'of', n)
