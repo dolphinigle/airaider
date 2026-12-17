@@ -18048,6 +18048,14 @@
     "portraitReview": "pending",
     "source": "E-0506:orc-woman/thrall-survival-2"
   },
+  "orc-woman/thrall-survival-4": {
+    "base": "img/units/shared/orc-woman/thrall-survival-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 180.99812558575445,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/orc-woman/thrall-survival-4"
+  },
   "orc-woman/thrall-survival-5": {
     "base": "img/units/shared/orc-woman/thrall-survival-5",
     "canvas": "v3",
@@ -19214,6 +19222,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-artistry-3"
   },
+  "southerner-man/thrall-artistry-4": {
+    "base": "img/units/shared/southerner-man/thrall-artistry-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 179.99761592561688,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-artistry-4"
+  },
   "southerner-man/thrall-artistry-5": {
     "base": "img/units/shared/southerner-man/thrall-artistry-5",
     "canvas": "v3",
@@ -19254,6 +19270,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-cooking-3"
   },
+  "southerner-man/thrall-cooking-4": {
+    "base": "img/units/shared/southerner-man/thrall-cooking-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 179.21146953405017,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-cooking-4"
+  },
   "southerner-man/thrall-cooking-5": {
     "base": "img/units/shared/southerner-man/thrall-cooking-5",
     "canvas": "v3",
@@ -19277,6 +19301,14 @@
     "drawnCm": 168.43667922804613,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-doctor-2"
+  },
+  "southerner-man/thrall-doctor-3": {
+    "base": "img/units/shared/southerner-man/thrall-doctor-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 180.82865168539325,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-doctor-3"
   },
   "southerner-man/thrall-doctor-4": {
     "base": "img/units/shared/southerner-man/thrall-doctor-4",
@@ -19326,6 +19358,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-leadership-3"
   },
+  "southerner-man/thrall-leadership-4": {
+    "base": "img/units/shared/southerner-man/thrall-leadership-4",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 180.99547511312218,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-leadership-4"
+  },
   "southerner-man/thrall-leadership-5": {
     "base": "img/units/shared/southerner-man/thrall-leadership-5",
     "canvas": "v3",
@@ -19341,6 +19381,14 @@
     "drawnCm": 159.37162046786955,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-lore-2"
+  },
+  "southerner-man/thrall-lore-5": {
+    "base": "img/units/shared/southerner-man/thrall-lore-5",
+    "canvas": "v3",
+    "cm": 181,
+    "drawnCm": 179.22631018573284,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-lore-5"
   },
   "southerner-man/thrall-magic-2": {
     "base": "img/units/shared/southerner-man/thrall-magic-2",
@@ -19390,6 +19438,14 @@
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-melee-5"
   },
+  "southerner-man/thrall-mining-2": {
+    "base": "img/units/shared/southerner-man/thrall-mining-2",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 176.9963542279196,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-mining-2"
+  },
   "southerner-man/thrall-mining-3": {
     "base": "img/units/shared/southerner-man/thrall-mining-3",
     "canvas": "v3",
@@ -19397,6 +19453,22 @@
     "drawnCm": 176.21908943841,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-mining-3"
+  },
+  "southerner-man/thrall-nature-2": {
+    "base": "img/units/shared/southerner-man/thrall-nature-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 184.99670717835122,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-nature-2"
+  },
+  "southerner-man/thrall-nature-3": {
+    "base": "img/units/shared/southerner-man/thrall-nature-3",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 181.99704869650762,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-nature-3"
   },
   "southerner-man/thrall-nature-4": {
     "base": "img/units/shared/southerner-man/thrall-nature-4",
@@ -19413,6 +19485,22 @@
     "drawnCm": 178.8357178095708,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-negotiation-2"
+  },
+  "southerner-man/thrall-negotiation-3": {
+    "base": "img/units/shared/southerner-man/thrall-negotiation-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 180.06470121467376,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-negotiation-3"
+  },
+  "southerner-man/thrall-negotiation-4": {
+    "base": "img/units/shared/southerner-man/thrall-negotiation-4",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 153.79357484620644,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-negotiation-4"
   },
   "southerner-man/thrall-ranged-2": {
     "base": "img/units/shared/southerner-man/thrall-ranged-2",
@@ -19477,6 +19565,14 @@
     "drawnCm": 156.4344746162928,
     "portraitReview": "pending",
     "source": "E-0506:southerner-man/thrall-spirit-2"
+  },
+  "southerner-man/thrall-spirit-5": {
+    "base": "img/units/shared/southerner-man/thrall-spirit-5",
+    "canvas": "v3",
+    "cm": 180,
+    "drawnCm": 178.22135091783994,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/southerner-man/thrall-spirit-5"
   },
   "southerner-man/thrall-survival-3": {
     "base": "img/units/shared/southerner-man/thrall-survival-3",
