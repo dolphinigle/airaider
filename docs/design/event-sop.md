@@ -120,7 +120,7 @@ The week report's call writes the card from the event's `ai` line (the fact: it 
 ## New events from 2026-12-17 on: mostly not happy, easy to meet (D-1103 points 1640, 1641)
 
 - **Mood:** dark fantasy, gritty, cool, eerie, tense, sad. No happy, cosy or funny event: the first 2,157 have enough of those. The exception is an enumerated set (one event for each personality, people, background): there a cheerful personality's event may be happy. A good event is a hard win, a cold victory or a strange gift.
-- **Conditions:** most new events have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
+- **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
 - **Pictures:** by E-0551's result, not the slice / middle / hot tone lines or the "vivid saturated colors" style line; the Codex subscription.
 
