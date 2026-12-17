@@ -47,6 +47,8 @@ def job(name, ids, note=''):  # note: a line for a sample batch only
             if i not in want or not isinstance(e.get('tellings'), list): continue
             for k, (y, x) in KEEP.get(i, {}).items():
                 if len(e['tellings']) == len(D[i]['tellings']): e['tellings'][k - 1] = y
+            if i in out and len(e['tellings']) == len(out[i]['tellings']):  # a mend's null keeps the telling written before
+                e['tellings'] = [t if t is not None else p for t, p in zip(e['tellings'], out[i]['tellings'])]
             e['bad'] = faults(e, D[i])
             e['bad'] += [f'telling {k}: the title "{t["title"]}" is taken by another event' for k, t in enumerate(e['tellings'], 1) if t and k not in KEEP.get(i, {}) and titles.get(str(t.get('title')).lower(), i) != i]
             out[i] = e; bad[i] = e['bad']

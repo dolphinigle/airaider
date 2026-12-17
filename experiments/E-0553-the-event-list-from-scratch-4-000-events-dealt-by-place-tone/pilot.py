@@ -8,11 +8,22 @@ here = os.path.dirname(os.path.abspath(__file__)); out = here + '/raw/pilot3'; o
 SETS = {'p3': ['FA-035', 'FA-064', 'N1056', 'MT-133', 'N0983', 'N1560', 'N1207', 'N1169', 'H14', 'H81'],  # one of each kind, picked by seed 1693
         'p4': ['N0562', 'N0280', 'N1068', 'N1207', 'G001', 'G005']}  # after point 1696: thrall restraints, blood, newcomers kept general
 NOTE = {'p4': ' This is a sample batch for the designer: in the two thrall events show restraints, heavy where the story earns them; in at least two tellings of the batch show blood, where the story gives a reason for it (a fight, a wound, a lash mark).'}
-S = sys.argv[2] if len(sys.argv) > 2 else 'p3'; IDS = SETS[S]
-if sys.argv[1] == 'write':
+S = sys.argv[2] if len(sys.argv) > 2 else "p3"; IDS = SETS[S]
+if len(sys.argv) > 1 and sys.argv[1] == 'write':
     for f in sorted(glob.glob(here + '/written/[bh]*.jsonl')): [write.learn(e) for e in map(json.loads, open(f)) if e['id'] not in IDS]
-    write.W = out; write.job(S, IDS, NOTE.get(S, ''))
-if sys.argv[1] == 'prompts':
+    from concurrent.futures import ThreadPoolExecutor
+    import subprocess
+    write.W = out
+    def one(i):  # one event a call, all at once; its pictures start as soon as it is written
+        write.job(f'{S}-{i}', [i], NOTE.get(S, ''))
+        e = json.loads(open(f'{out}/{S}-{i}.jsonl').readline())
+        ns = []
+        for k, t in enumerate(e['tellings'], 1):
+            if t: n = f'{i}-{k}'; ns.append(n); open(f'{here}/prompts/{n}.txt', 'w').write(prompt(D[i]['tellings'][k - 1], t, D[i].get('source') in ('thrall', 'merc and thrall')))
+        for n in ns: subprocess.Popen([here + '/draw.sh', n], stdout=open(f'{out}/draw-{n}.log', 'w'), stderr=subprocess.STDOUT)
+    with ThreadPoolExecutor(len(IDS)) as ex: list(ex.map(one, IDS))
+    open(f'{out}/{S}.jsonl', 'w').write(''.join(open(f'{out}/{S}-{i}.jsonl').read() for i in IDS))
+if len(sys.argv) > 1 and sys.argv[1] == 'prompts':
     E = {e['id']: e for e in map(json.loads, open(f'{out}/{S}.jsonl'))}; ids = []
     for i, e in E.items():
         for k, t in enumerate(e['tellings'], 1):
