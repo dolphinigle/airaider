@@ -2,7 +2,7 @@
 # write.py uses faults() on each event as it comes in.
 import json, sys, re, os, collections
 here = os.path.dirname(os.path.abspath(__file__)); C = collections.Counter
-D = {x['id']: x for x in [json.loads(l) for f in ('deals.jsonl', 'deals-old.jsonl', 'deals-gifts.jsonl', 'deals-hall.jsonl', 'deals-peoples.jsonl') for l in open(f'{here}/{f}')]}; P = {x['id']: x for x in map(json.loads, open(here + '/places.jsonl'))}
+D = {x['id']: x for x in [json.loads(l) for f in ('deals.jsonl', 'deals-old.jsonl', 'deals-gifts.jsonl', 'deals-hall.jsonl', 'deals-peoples.jsonl', 'deals-upkeep.jsonl') for l in open(f'{here}/{f}')]}; P = {x['id']: x for x in map(json.loads, open(here + '/places.jsonl'))}
 SEEN = {'wolfkin': r'\bwolf', 'catfolk': r'\bcat', 'elf': r'\belf|\belven|pointed ears', 'orc': r'\borc|tusk|green skin', 'dragonkin': r'dragon|horn|scale'}
 GONE = {13, 21, 25, 26, 27, 28, 29, 30, 33, 35, 39}
 ROWS = {1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 14, 15, 17, 18, 19, 20, 22, 24, 31, 32, 34, 36, 37, 38}
