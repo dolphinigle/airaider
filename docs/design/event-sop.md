@@ -119,13 +119,13 @@ The designer (D-1103 point 1621): "the fixed events like this to have several po
 
 The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
 
-## New events from 2026-12-17 on: mostly not happy, easy to meet (D-1103 points 1640, 1641)
+## The new list, from scratch (D-1103 points 1640-1651, 1651)
 
-- **Mood:** dark fantasy, gritty, cool, eerie, tense, sad. No happy, cosy or funny event: the first 2,157 have enough of those. The exception is an enumerated set (one event for each personality, people, background): there a cheerful personality's event may be happy. A good event is a hard win, a cold victory or a strange gift.
+- **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, grim, sad, strange, tender, rowdy, hopeful. No tone leads.
 - **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there (its trigger is to build). The condition is specific, and normal play surely meets it.
 - **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
-- **Pictures (point 1645):** E-0551's version C: no room picture attached, its rendering words, the light and colours as the scene asks (dark only when the story is); not the slice / middle / hot tone lines or "vivid saturated colors"; the Codex subscription.
+- **Pictures (point 1645):** E-0551's version C: no room picture attached, its rendering words, the light and colours as the scene asks; not the slice / middle / hot tone lines or "vivid saturated colors"; the Codex subscription.
 - **Variety checker, before any picture (point 1645):** the whole set is checked for sameness as the units were (E-0354 `variety-brief.md`, `table-check.mjs`): a cap on how often one place, expression, light, framing, pose, beat or story shape may come, counted over the set and over a family, then a reader for what the counts miss. Places come from a written list of at least 100, more is better (point 1648), each used a capped number of times. Sources the designer named: the 360 quest locations (4,364 named rooms, `engine/data/locations.json`) and the 50 buildings (four named stages each, `engine/data/names.ts`: "Tiled Baths", "Marble Thermae"). Inside the fort is fine as long as the places differ wildly (point 1647): name each room and its own materials (tile, brick, plaster, copper, cloth, stone), never wood by default; vary the number of people too (the first set: 90% exactly two).
 
 ## Adding one new event idea later
