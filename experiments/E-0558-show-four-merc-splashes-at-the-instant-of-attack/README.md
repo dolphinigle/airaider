@@ -33,6 +33,14 @@ Run `v5/node_modules/.bin/tsx experiments/E-0558-*/prepare.mts` to prepare or ve
 
 The shield passed the cutter. The other three have one or two stray pixels in the first column beside the cyan divider, forming extra bands as in the E-0557 storm study. For diagnosis, ignoring that column leaves four bands in each case. Keep the original holds. The Page uses the untrimmed keyed previews in raw/{hammer,arrow,fire}/review-only.png and the admitted shield splash. No production edits, installs or retries.
 
+## Designer review
+
+“much better. the girl one is bad, lacking impact.”
+
+The designer prefers the stronger action direction. The gallery has two women. Keep the specific critique unassigned until the designer identifies the study.
+
 ## Takeaway
 
-Name the instant of motion and the visible evidence for it. The raised hammer, bent legs and gap above the shadow made the leap readable. With several successive beats in the brief, the reader recognized an attack but placed it at a different instant. A future release study can specify the arrow already clear of the string.
+The raised hammer, bent legs and gap above the shadow made the Wolfkin’s leap readable. For an attack, pick one instant and make the result visible at card size. The archer still looks like she is aiming. The shield fighter could be absorbing a hit. More spray or debris alone would leave those readings intact.
+
+For a future archer study, catch the arrow just clear of the bow, its head large in the foreground, her drawing hand snapped back past her ear. For a shield bash, show the fighter driving off her rear toes, the shield already through the door and the broken latch flying ahead of its rim. These are proposed alternatives. No additional draws have been issued.
