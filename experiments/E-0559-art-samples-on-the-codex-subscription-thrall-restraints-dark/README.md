@@ -30,6 +30,10 @@ D-1103 point 1693 asked for samples on the Codex subscription: thrall restraints
 
 No refusal, including the muzzle, the gag, the yoke and the pillory with lash marks. Every picture fully opaque. Code checks only (size, alpha); nobody read the pictures (art.md section 5: vision reads only where a sheet needs one). The pictures are on the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page; sources in `raw/pics/` (linked to airaider-data).
 
+## Round 2: restraints that show off the body (D-1103 point 1695)
+
+The designer: "for the restraints: can you try what i said, restraints that accentuate their muscles? its noticably missing. also should be sample where say a smith thrall is chained to the forge and mid work." Four more splashes, written by `restraints2.py` through `write2.py` (the E-0557 format): `r5` a Northern smith chained by the ankle to the forge ring, mid-blow, cuffs on his forearms; `r6` an orc woman hauling a barge in an X chain harness and arm bands; `r7` a tiger catkin turning a galley capstan in a shoulder-loop chain; `r8` an elf mason climbing a stair under a block on a neck-and-wrist yoke. A Haiku cold read flagged refusal risk on the sensual words and a missing tail; the tail was added, the words kept. All four drew, 1254 square, opaque; `r7` took 624 s, the rest 83-93 s. No refusal.
+
 ## Verdict
 
 The rules draw without refusals on the subscription at these restraint levels. Whether the look is right is the designer's call on the page.
