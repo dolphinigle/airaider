@@ -2,7 +2,7 @@
 
 Event pictures, quest (battle location) rooms, the fort's building rooms, and any other scene drawn later use **one art style, in words only**. The designer (D-1103 point 1654, 2026-12-17): "the same artstyle should be recorded btw, we want to use the same thing for like room images for both battle locations and buildings, and other non splashes/sprites when we redo them later."
 
-New merc and thrall splashes use the same style line and light from the setting (point 1676). [Unit art](unit-art.md) governs their poses, layout and delivery, including quiet scenes. Sprite sheets and [enemy art](enemy-art.md) retain their own directions.
+New merc and thrall splashes use the exact G style line below and light from the setting (points 1676 and 1687). See [approved splash examples](unit-art.md#approved-splash-examples) for character direction, including work and quiet scenes. [Unit art](unit-art.md) governs their layout and delivery. Sprite sheets and [enemy art](enemy-art.md) retain their own directions.
 
 **Status: settled for event pictures (point 1667).** The designer: "for event, your style C and the rich detail named materials are both good." The wording below is E-0551's version G: C with the flat wording taken out, rich detail, and the place's materials named. Nothing existing is redrawn yet: the rooms wait for their own redo (FT-108).
 

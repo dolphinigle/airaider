@@ -5,7 +5,7 @@ date: 2026-12-17
 status: done
 type: lab
 question: Can the attack read at full-body card scale with the event lighting and matching portraits?
-verdict: The Wolfkin reads as airborne with the hammer overhead. All six paintings fit. The archer and guard retries still leave the attack direction ambiguous.
+verdict: The designer preferred the original action studies. Keep event G and the jumping Wolfkin as the combat example.
 decisions: [D-1273]
 commit: 5d1fa66d5
 ---
@@ -37,13 +37,15 @@ The shield passed the cutter. The other three have one or two stray pixels in th
 
 “much better. the girl one is bad, lacking impact.”
 
-The designer prefers the stronger action direction. The gallery has two women. Keep the specific critique unassigned until the designer identifies the study.
+After comparing the two women’s original and revised versions, the designer said “i think original is better. ok pls save and record esp. the artstyle so other sessions know, then rdy for /compact. after that i want u to rewrite the concept table, if needed, then resume generaiton”
+
+**Use the original action studies** (D-1103 point 1687). The Wolfkin’s leap is the clearest example. The archer and shield guard keep their first directions. Both rounds use the same [event G finish](../../docs/design/scene-art.md#the-style-line-verbatim-every-scene). The retry results below document what was tried. None of these study files were installed.
 
 ## Takeaway
 
 The raised hammer, bent legs and gap above the shadow made the Wolfkin’s leap readable. For an attack, pick one instant and make the result visible at card size. The archer still looks like she is aiming. The shield fighter could be absorbing a hit. More spray or debris alone would leave those readings intact.
 
-For a future archer study, catch the arrow just clear of the bow, its head large in the foreground, her drawing hand snapped back past her ear. For a shield bash, show the fighter driving off her rear toes, the shield already through the door and the broken latch flying ahead of its rim. The designer then said “ok try again”.
+The proposed retries put the arrowhead close to the viewer and sent the latch flying ahead of the shield. The designer said “ok try again”.
 
 ## Impact retry
 

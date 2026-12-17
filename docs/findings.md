@@ -291,7 +291,7 @@ Rules:
 - **Compare splash actions across a whole job before drawing.** The gladiator equipment pass reduced 283 splashes to 16 actions before full backgrounds arrived. E-0554 preserves each character's gesture, setting and camera separately and checks final prompt parity with the running worker. (E-0554)
 - **Review splash pictures by table and then by job.** Readers caught the same royal gesture with a mace and a pestle across two different trades. Write the character moment freely and let a second reader compare it against the roster. (E-0555)
 - **Four opaque event-style thrall studies retained the full painting to every edge.** All four fit the card with 0.37–3.35% crop loss. Three still had portrait contact, so check portrait spacing independently before scaling. (E-0557)
-- **A jumping overhead blow reads at card size when both boots clear the shadow and the weapon stays above the head.** A sliding archer with several competing beats read as aiming instead of releasing. (E-0558)
+- **A jumping overhead blow reads at card size when both boots clear the shadow and the weapon stays above the head.** The designer preferred the original archer and shield guard. A foreground arrow and flying latch left the direction of attack ambiguous in the retries. (E-0558)
 
 ## Doesn't work
 

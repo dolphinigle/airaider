@@ -16,6 +16,16 @@ Designer-selected playthrough art joins the shared library as an additional comp
 
 Thrall art picked in play follows the same promotion rule, using `v6/tools/thrall-looks/looks.json` and its disposition mapping (D-1103 point 1404). Installed shared sets supply their frames, faces and written spec to both UIs; unavailable art falls back to the original stock set. A private redraw keeps its own identity.
 
+### Approved splash examples
+
+Use the [event G style line](scene-art.md#the-style-line-verbatim-every-scene) verbatim for fresh merc and thrall splashes (D-1103 points 1676 and 1687). The offline renderer uses `EVENT_STYLE` in `v6/tools/merc-looks/event-finish.mjs`. The live redraw uses `LIVE_SPLASH_STYLE` in `v5/src/unitart/prompts.ts`. Keep crisp dark linework, soft shading, worn materials and depth. Let the place and hour determine the light on the character. Paint all the way to the corners. The sprite ink line belongs on sheets only.
+
+Use these studies for human review. Send the image worker the words alone.
+
+- [Thralls](https://chatgpt.com/space/page_1435d787dc18819184c07af4b48b7ad5) and [mercs](https://chatgpt.com/space/page_b64147d1d3048191b2c72e3127d605df) show how the same finish works in a forge, greenhouse, snow and rain. Let the character’s history and surroundings suggest an individual moment.
+- [Original mid-attack mercs](https://chatgpt.com/space/page_cebdc089193c8191b3908716506c6a6b) show the preferred combat direction. The Wolfkin’s raised hammer and the space between his boots and shadow make the leap clear. Choose the moment and viewpoint for each character. Keep the whole figure, gear and readable face inside the painting.
+- The designer preferred the original archer and guard in [the comparison](https://chatgpt.com/space/page_17ac7dca96288191b1d7b99fa50495d4). Use the original `arrow` and `shield` rows in [E-0558](../../experiments/E-0558-show-four-merc-splashes-at-the-instant-of-attack/prepare.mts). The `-impact` rows preserve the experiment. Art direction approval leaves the portrait and framing checks in force.
+
 ### Offline splash dimensions
 
 The combined image is square. Its painted panel is a portrait. For each fresh merc or thrall splash, including replacements, specify the geometry in the prompt sent to Codex. The target is 1024 × 1024 pixels (1:1). The single cyan separator at three quarters of the width leaves 768 × 1024 (3:4) for the full scene and 256 × 1024 for four separate transparent portraits. Keep the whole figure in the painted panel. The game API uses its own size argument. The subscription worker reads the prompt.
