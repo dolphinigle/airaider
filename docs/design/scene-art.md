@@ -4,7 +4,7 @@ Event pictures, quest (battle location) rooms, the fort's building rooms, and an
 
 It does not cover splashes or sprites ([unit-art.md](unit-art.md), [enemy-art.md](enemy-art.md)).
 
-**Status.** The look is E-0551's: the designer picked version C ("C is best ... the quality is highest on C"); the wording below is version G, C with the flat wording taken out and detail asked for. It is final when the designer OKs the new events' pilot (E-0553 step 3). If the wording changes there, change it here. Nothing existing is redrawn yet: the rooms wait for their own redo (FT-108).
+**Status: settled for event pictures (point 1667).** The designer: "for event, your style C and the rich detail named materials are both good." The wording below is E-0551's version G: C with the flat wording taken out, rich detail, and the place's materials named. Nothing existing is redrawn yet: the rooms wait for their own redo (FT-108).
 
 ## The style line (verbatim, every scene)
 
