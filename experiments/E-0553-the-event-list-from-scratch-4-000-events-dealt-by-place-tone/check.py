@@ -18,7 +18,7 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         if not 10 <= w <= 48: bad.append(f'telling {k}: the text has {w} words, 15-40 wanted')
         if not 45 <= s <= 150: bad.append(f'telling {k}: the scene has {s} words, 60-130 wanted')
         if not 1 <= len(t['title'].split()) <= 7: bad.append(f'telling {k}: the title has {len(t["title"].split())} words')
-        if 'gives' not in d and 'captive' not in json.dumps(d.get('effects', '')) + str(d.get('trigger')) and re.search(r'\bcaptives?\b', both + t['scene'], re.I): bad.append(f'telling {k}: a captive; only mercs and thralls take part')
+        if 'gives' not in d and not re.search(r"[Cc]aptive|Prison|Broker's Hall|Training Pit", json.dumps(d.get('effects', '')) + str(d.get('trigger'))) and re.search(r'\bcaptives?\b', both + t['scene'], re.I): bad.append(f'telling {k}: a captive, and the trigger names none')
         if re.search(r'\{\w+\}', t['scene']): bad.append(f'telling {k}: a name slot in the scene')
         if isinstance(d.get('cast'), str) and re.search(r'\{[AB]\}', both): bad.append(f'telling {k}: this event has no {{A}} or {{B}}; say who it is in words')
         if isinstance(d.get('cast'), dict) and not all('{%s}' % r in t['text'] for r in d['cast']): bad.append(f'telling {k}: the text must name ' + ' and '.join('{%s}' % r for r in d['cast']))

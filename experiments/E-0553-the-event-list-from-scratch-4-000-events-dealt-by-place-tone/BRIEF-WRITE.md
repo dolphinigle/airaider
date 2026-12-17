@@ -9,6 +9,8 @@ You get about a dozen events. Each telling's frame is written out, with its plac
 
 **The effect follows plainly.** A building's output rises or falls because of what happened in the telling, also when it happened elsewhere (the seed was won at the fair). Say the result in plain words, without numbers.
 
+**What the captive buildings do:** a captive is a prisoner of the company, not yet a thrall. The Captive Market brings captives in and sells them. The Broker's Hall is where mercs with a hard stare and a hard voice train captives to obey, one after another, and where outsiders come asking for a trained captive of a certain kind; it is a place of drills, chains and standoffs as much as of letters and coin. The Training Pit turns a captive into a thrall or a merc, and teaches thralls. The captives in these scenes look as rule 9 says, and every one is an adult.
+
 **{A} and {B}** are the cast's roles, the first two people of the frame, with those genders ("he", "she"). When the cast is a group or everyone, use no {A}: say "two of the farm hands", "the cook", "the squad". An old event whose cast says "always a thrall" has that person in rags and collar; "always a merc" is free. Anyone else named {A} or {B} may be a merc or a thrall in the game, so do not call them one.
 
 **If the place really cannot carry the trigger,** put another place id from this batch in `place`; keep this rare. A trigger's race beats a dealt race.

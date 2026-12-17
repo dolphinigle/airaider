@@ -24,6 +24,7 @@ The designer: "just draft the list of alle vents from scratch again, and make th
    - **Main run:** `nohup python3 write.py run 7 > raw/write.log 2>&1 &` (340 batches of `raw/plan.json`, about 12 events each, -> `written/b*.jsonl`; about 5 hours). Safe to stop and start: a finished batch is skipped, the brief is read afresh for every batch, the pilot's drawn tellings are kept. A usage limit: it retries for about 2 hours, then skips the batch; run it again for what is missing.
    - **Then:** `python3 write_more.py 3` -> `written/more-*.jsonl`: the factions' 225 firsts, the Prestige tiers' 342, the openings and winter (24). The 25 raids stay as they are (approved, point 1601), unless the designer says otherwise.
    - **Then mend:** events missing or with a non-empty `bad` field, titles used twice; read a sample from many batches (b001, b002 were read: strong).
+   - **The Broker's Hall's own events (point 1685):** about 45 more (the Hall's job, captives in training, special requests, a hidden talent), proposed, waiting for the designer's OK; then deal, write and check them like the rest.
 5. Variety checks (`python3 check.py written/b*.jsonl`; races even, orc women at half, point 1655), then a table page (an artifact: every event, its tellings, places and tones, filters; samples) for the designer.
 6. The pictures, Codex only.
 
