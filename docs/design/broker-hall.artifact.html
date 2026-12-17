@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Broker's Hall mock</title>
+<meta name="claude:search" content="A clickable game screen mock for training and selling captives. The viewer seats trainers, reorders a training queue, marks captives, fills side quests, sells at a market and ends the week to watch it play out. Dark fantasy management game look with parchment panels over painted rooms.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700&family=Spectral+SC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--panel:#fbfaf7;--card:#f1e9da;--sunk:#ded5c4;--edge:#8c8170;--ink:#23201b;--mut:#5c554a;--dark:#2a221a;--dark2:#3d3126;--dink:#f6eedc;--dmut:#d6c69f;--gold:#e8c25a;--ok:#2e764d;--bad:#a3332b;--chain:#6e2f63}
+*{box-sizing:border-box;min-width:0}html,body{height:100%}
+body{margin:0;background:#1b1510;color:var(--ink);font:16px/1.4 "Source Sans 3",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,h3{font-family:"Spectral SC",Georgia,serif;line-height:1.1}h2{font-size:22px}h3{font-size:18px}
+button,select{font:600 16px "Source Sans 3",system-ui,sans-serif;color:inherit}button{cursor:pointer;min-height:44px;border-radius:8px;border:1px solid var(--edge);background:var(--panel);padding:6px 14px}
+button:hover:not(:disabled){border-color:#b8860b;filter:brightness(1.08)}button:disabled{cursor:default;opacity:.75}
+:focus-visible{outline:3px solid #d9a520;outline-offset:2px}
+.go{background:var(--ok);color:#fff;border-color:#1d5436}.go:hover:not(:disabled){background:#256241}
+#bg{position:fixed;inset:0;background:center/cover;filter:blur(2px) brightness(.6);transform:scale(1.03);z-index:-1}
+#app{min-height:100%;display:flex;flex-direction:column;gap:14px;padding:0 16px 16px}
+#bar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;margin:0 -16px;padding:8px 16px;background:var(--dark);color:var(--dink);border-bottom:2px solid #6b5836}
+#bar h1{font-size:24px}#bar nav{display:flex;flex-wrap:wrap;gap:6px}#bar button,#bar select{background:var(--dark2);color:var(--dink);border:1px solid #7a6847;min-height:44px;border-radius:8px;padding:6px 12px}
+#bar [aria-pressed=true]{background:var(--gold);color:#241c10;border-color:var(--gold)}
+#bar .sp{margin-left:auto}#bar .full{border:2px solid #f07a6a;color:#ffc3b8}#bar .end{background:#8f2f26;border-color:#c96a5d;font-weight:700}
+.coin{font-weight:700;white-space:nowrap}.coin::before{content:"";display:inline-block;width:.85em;height:.85em;margin-right:.3em;vertical-align:-.08em;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff0b0,#e0ac2b 55%,#8a5f10);box-shadow:0 0 0 1px #6d4a0c}
+.cols{display:grid;gap:14px;align-items:start}.hall{grid-template-columns:minmax(0,250px) minmax(0,1fr) minmax(0,310px)}
+.p{background:var(--panel);border:2px solid #6b5836;border-radius:12px;box-shadow:0 8px 26px #0009;padding:14px;display:grid;gap:12px}
+.p>header{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}.mut{color:var(--mut)}
+.st{font-size:18px;letter-spacing:1px;background:linear-gradient(90deg,#c08a12 var(--w),#cbbfa9 var(--w));-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;line-height:1}
+.face{padding:0;border:2px solid #6b5836;border-radius:10px;background:#54463a center 12%/cover;width:76px;height:76px;min-height:0;flex:none;display:block}
+.face:hover:not(:disabled){background-color:#6d5b4b;border-color:var(--gold)}
+.tr{display:flex;gap:10px;align-items:center;text-align:left;width:100%;padding:8px}.tr .face{width:60px;height:60px}.tr[aria-pressed=true]{background:#e3efe4;border-color:var(--ok);box-shadow:inset 0 0 0 1px var(--ok)}.tr b{display:block}
+.big{font:700 34px/1 "Spectral SC",Georgia,serif}
+.q{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:6px 12px;align-items:center;padding:8px;border-radius:10px;background:var(--card);border:1px solid #cabda5}
+.q.now{border:2px solid var(--chain);background:#f3e6ef}.q.off{opacity:.75}
+.nm{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:center}.nm b{font-size:18px}
+.meter{height:14px;border-radius:7px;background:var(--sunk);overflow:hidden;border:1px solid #a89b85}.meter i{display:block;height:100%;background:linear-gradient(#9a4a8c,var(--chain))}
+.eta{text-align:right}.eta b{display:block;font:700 22px/1 "Spectral SC",Georgia,serif}
+.seg{display:flex;flex-wrap:wrap;gap:4px}.seg button{min-height:36px;padding:3px 10px;font-size:15px}.seg [aria-pressed=true]{background:var(--dark);color:var(--dink);border-color:var(--dark)}.seg .up[aria-pressed=true]{background:var(--chain);border-color:var(--chain);color:#fff}
+.req{background:#f6ecd0;border:1px solid #a98e57;border-radius:8px;padding:12px;display:grid;gap:8px;box-shadow:0 3px 8px #0003;text-align:left}
+.ask{display:flex;flex-wrap:wrap;gap:6px}.ask>span,.tag{display:inline-flex;align-items:center;gap:6px;background:#fff8e4;border:1px solid #b79e6a;border-radius:8px;padding:3px 9px;font-weight:600}.ic{width:28px;height:28px;object-fit:contain}
+.pay{font-size:18px}.plus{color:var(--ok);font-weight:700}.want{background:#fff2c2;border-color:#b8860b}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:12px}
+.cap{display:grid;gap:5px;justify-items:center;padding:10px;text-align:center;background:var(--card);align-content:start}.cap .face{width:112px;height:112px;pointer-events:none}.cap .pr{font-size:21px}
+.cap[aria-pressed=true]{background:#e3efe4;border:3px solid var(--ok);padding:8px}.cap:disabled{opacity:1;background:#e2d9c9}.cap:disabled .face{filter:grayscale(.7) brightness(.8)}
+.sell{position:sticky;bottom:10px;display:flex;flex-wrap:wrap;gap:10px 20px;align-items:center;justify-content:space-between;background:var(--dark);color:var(--dink);border-radius:10px;padding:10px 14px}.sell button{color:#fff}.sell .alt{background:var(--dark2);color:var(--dink)}
+dialog{border:3px solid #6b5836;border-radius:14px;background:var(--panel);color:var(--ink);padding:18px;width:min(680px,calc(100vw - 24px));max-height:calc(100% - 24px);overflow:auto}dialog::backdrop{background:#0d0906b8}dialog>div{display:grid;gap:14px}
+.hd{display:flex;gap:16px;align-items:start}.hd .face{width:132px;height:132px}.sk{display:flex;flex-wrap:wrap;gap:8px}.sk>span{display:inline-flex;gap:6px;align-items:center;background:var(--card);border-radius:8px;padding:4px 9px}
+.pick{display:grid;grid-template-columns:76px minmax(0,1fr) auto;gap:12px;align-items:center;background:var(--card);padding:8px;border-radius:10px}.late{color:var(--bad);font-weight:700}.ready{color:var(--ok);font-weight:700}
+table{border-collapse:collapse;width:100%}td,th{text-align:right;padding:4px 8px;border-bottom:1px solid #d8d2c6}td:first-child,th:first-child{text-align:left}ul{margin:0;padding-left:20px}
+footer{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px 16px;align-items:center;color:var(--dink);text-shadow:0 1px 3px #000}footer select,footer button{background:var(--dark2);color:var(--dink);border:1px solid #7a6847;border-radius:8px;padding:6px 10px;min-height:44px;text-shadow:none}
+@media(max-width:1080px){.hall{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.hall>.queue{grid-column:1/-1;order:-1}}
+@media(max-width:620px){.hall{grid-template-columns:minmax(0,1fr)}.q,.pick{grid-template-columns:64px minmax(0,1fr)}.q .face,.pick .face{width:64px;height:64px}.eta{grid-column:1/-1;text-align:left}.eta b{display:inline}.pick>:last-child{grid-column:1/-1}#bar .sp{margin-left:0}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hd .face{width:96px;height:96px}}
+</style></head><body>
+<div id="bg"></div><div id="app"><div id="bar"></div><main id="main"></main><footer id="foot"></footer></div><dialog id="dlg"><div id="dl"></div></dialog>
+<script>{
+const WP={6:3.85,11:9,16:18.27,21:38.5},BONUS={6:26,11:59,16:150,21:514},ASK={6:2,11:2,16:2.5,21:3};
+const PRICE={1:5,1.5:10,2:20,2.5:50,3:100,3.5:400,4:1000,4.5:4000,5:10000};
+const ONE=[[1,61.118],[1.5,15.309],[2,11.507],[2.5,6.05],[3,3.95],[3.5,1.428],[4,.613],[4.5,.02],[5,.005]];
+const PEN=8,REROLL=10,UP=59;
+// name, race, gender, best skill, other skill, trait
+const POOL=[["Sable","Catfolk","woman","Nature","Cooking","Nimble"],["Orsk","Orc","man","Mining","Athletics","Stubborn"],["Liri","Elf","woman","Doctor","Nature","Gentle"],["Hale","Northerner","man","Cooking","Nature","Cheerful"],["Vesh","Dragonkin","woman","Smithing","Mining","Proud"],["Tomas","Northerner","man","Nature","Survival","Quiet"],["Yun","Easterner","woman","Tailoring","Artistry","Patient"],["Fenn","Wolfkin","man","Survival","Nature","Loyal"],["Mirel","Elf","man","Lore","Alchemy","Curious"],["Brakka","Orc","woman","Cooking","Nature","Blunt"],["Kesi","Catfolk","woman","Roguery","Artistry","Sly"],["Dorn","Dragonkin","man","Nature","Smithing","Calm"],["Asha","Easterner","woman","Nature","Doctor","Gentle"],["Ruk","Wolfkin","woman","Mining","Nature","Stubborn"],["Ilan","Elf","man","Artistry","Tailoring","Proud"],["Wren","Northerner","woman","Nature","Cooking","Quiet"],["Jiro","Easterner","man","Smithing","Nature","Patient"],["Pell","Catfolk","man","Cooking","Nature","Cheerful"]];
+const STAFF=[["Garrick","northerner-man"],["Zhada","orc-woman"],["Corvin","dragonkin-man"]];
+const ASKER=["The Widow Harrow","A salt merchant","Lord Pell's steward","The abbey","A travelling circus","The vineyard"];
+const $=i=>document.getElementById(i),slug=s=>s.toLowerCase().replace(/ /g,'-');
+const img=c=>`img/${slug(c.race).replace('catfolk','catkin')}-${c.gender}-${slug(c.skill)}.webp`;
+let S,view='hall',open=null;
+const rnd=()=>{S.seed=(S.seed*1664525+1013904223)>>>0;return S.seed/4294967296},pick=a=>a[Math.floor(rnd()*a.length)];
+const mk=(i,star,done=0,x={})=>{const[a,race,gender,skill,o,t]=POOL[i%POOL.length];const c={id:'c'+(++S.n),name:a,race,gender,skill,star,skills:[[skill,star],[o,Math.max(1,star-1)]],trait:t,done:done*PRICE[star]/10,mode:'train',prio:0,req:null};for(const k of['Nature','Athletics'])if(!c.skills.some(s=>s[0]===k))c.skills.push([k,1]);return Object.assign(c,x)};
+const need=c=>PRICE[c.star]/10,trained=c=>c.done>=need(c)-1e-6,power=()=>S.seats.length*WP[S.lv];
+const queue=()=>S.pens.filter(c=>!trained(c)&&c.mode!=='off').sort((a,b)=>b.prio-a.prio||need(a)-need(b)||(a.id>b.id?1:-1));
+const eta=(c,first)=>{if(trained(c))return 0;const p=power();if(!p)return Infinity;let t=0;const q=queue().filter(x=>x!==c);if(!first){if(c.mode==='off')return Infinity;for(const x of queue()){t+=need(x)-x.done;if(x===c)break}}else t=need(c)-c.done;return Math.max(1,Math.ceil(t/p-1e-6))};
+const wk=n=>n===Infinity?'never':n+(n===1?' week':' weeks');
+const fits=(c,r)=>(c.skills.find(s=>s[0]===r.skill)?.[1]||0)>=r.star&&(!r.trait||[c.race,c.gender,c.trait].includes(r.trait));
+const left=r=>r.until-S.week+1;
+function newReq(skill,star,trait,who){S.reqs.push({id:'r'+(++S.n),who:who||pick(ASKER),skill,star,trait:trait||null,until:S.week+4,bonus:BONUS[S.lv]})}
+function dealReq(){const c=S.pens.length&&rnd()<.6?pick(S.pens):mk(Math.floor(rnd()*POOL.length),2);const k=pick(c.skills)[0],m=ASK[S.lv],stars=[1,1.5,2,2.5,3].filter(x=>x<=m);newReq(k,pick(stars.slice(-3)),rnd()<.35?pick([c.race,c.gender]):null)}
+function start(lv=11){S={lv,week:78,gold:340,seed:77,n:0,seats:[0],pens:[],reqs:[],two:false,sel:[],news:null};
+ S.pens=[mk(5,2,1),mk(3,2.5,1),mk(0,2.5,.4),mk(9,3,0),mk(6,1.5,0),mk(2,4,.12)];newReq('Nature',2,'Catfolk','The Widow Harrow');S.reqs[0].until=81}
+const ticket=()=>{const n=WP[S.lv],u=rnd();let c=0;for(const[s,p]of ONE){c+=p/100;if(u<Math.min(1,c)**n)return s}return 5};
+const lose=c=>{S.pens=S.pens.filter(x=>x!==c);S.sel=S.sel.filter(i=>i!==c.id)};
+function fill(r,c){const g=PRICE[c.star]+r.bonus;S.gold+=g;lose(c);S.reqs=S.reqs.filter(x=>x!==r);for(const x of S.pens)if(x.req===r.id)x.req=null;return`${c.name} went to ${r.who.replace(/^The|^A /,m=>m.toLowerCase())} for ${g.toLocaleString()} gold.`}
+function week(){const news=[];let p=power();for(const c of queue()){const d=Math.min(p,need(c)-c.done);c.done+=d;p-=d;if(trained(c)){c.done=need(c);c.prio=0;news.push(`${c.name} is fully trained.`)}if(p<=1e-9)break}
+ for(const r of[...S.reqs]){const c=S.pens.find(x=>x.req===r.id&&trained(x));if(c)news.push(fill(r,c))}
+ for(const c of[...S.pens])if(trained(c)&&c.mode==='sell'){S.gold+=PRICE[c.star];news.push(`${c.name} sold for ${PRICE[c.star].toLocaleString()} gold.`);lose(c)}
+ S.week++;for(const r of[...S.reqs])if(left(r)<1){news.push(`${r.who} gave up waiting.`);S.reqs=S.reqs.filter(x=>x!==r);for(const c of S.pens)if(c.req===r.id){c.req=null;c.prio=0}}
+ if(S.pens.length<PEN){const have=S.pens.map(c=>c.name),f=POOL.map((_,i)=>i).filter(i=>!have.includes(POOL[i][0])),c=mk(pick(f),ticket());S.pens.push(c);news.push(`The Captive Market brought ${c.name}, ${c.star} star${c.star===1?'':'s'}.`)}else news.push('The pens are full, so no new captive came.');
+ while(S.reqs.length<(S.two?2:1)){dealReq();news.push(`${S.reqs.at(-1).who} posted a new side quest.`)}
+ S.news=news;open={t:'news'}}
+// ---------- drawing
+const stars=n=>`<span class="st" style="--w:${n*20}%" role="img" aria-label="${n} stars">★★★★★</span>`;
+const coin=n=>`<span class="coin">${n.toLocaleString()}</span>`;
+const ic=k=>`<img class="ic" src="img/sk-${slug(k)}.png" alt="">`;
+const face=c=>`<button class="face" data-a="card" data-i="${c.id}" aria-label="Open ${c.name}'s card" style="background-image:url(${img(c)})"></button>`;
+const seg=c=>`<div class="seg">${[['train','Train only'],['sell','Train, then sell'],['off','Do not train']].map(([m,l])=>`<button data-a="mode" data-i="${c.id}" data-m="${m}" aria-pressed="${c.mode===m}">${l}</button>`).join('')}${trained(c)||c.mode==='off'?'':`<button class="up" data-a="prio" data-i="${c.id}" aria-pressed="${!!c.prio}">${c.prio?'Goes first':'Train first'}</button>`}</div>`;
+const wanted=c=>S.reqs.filter(r=>fits(c,r)).map(r=>`<span class="tag want">Wanted, +${r.bonus} gold</span>`).join('');
+const askRow=r=>`<div class="ask"><span>${ic(r.skill)}${r.skill} ${stars(r.star)}</span>${r.trait?`<span>${r.trait[0].toUpperCase()+r.trait.slice(1)}</span>`:''}</div>`;
+const req=r=>{const c=S.pens.find(x=>x.req===r.id),n=S.pens.filter(x=>fits(x,r)).length;return`<article class="req"><h3>${r.who}</h3><p class="mut">wants a fully trained captive</p>${askRow(r)}<p class="pay">Captive's price <span class="plus">+ ${r.bonus} gold</span></p><p>${c?`<b>${c.name}</b> is in training, ready in ${wk(eta(c))}.`:`${left(r)} weeks left`}</p><div class="seg"><button class="go" data-a="fill" data-i="${r.id}">${c?'Change captive':n?`Choose a captive (${n} fit)`:'See who could fit'}</button><button data-a="reroll" data-i="${r.id}" ${S.gold<REROLL?'disabled':''}>Skip, ${REROLL} gold</button></div></article>`};
+const second=()=>S.two?'':`<button data-a="two" ${S.gold<UP?'disabled':''}>Second side quest: ${UP} gold</button>`;
+const V={
+hall(){const q=queue(),rest=S.pens.filter(c=>!trained(c)&&c.mode==='off'),done=S.pens.filter(trained);
+ const row=(c,i)=>`<article class="q ${i===0&&power()?'now':''} ${c.mode==='off'?'off':''}">${face(c)}<div><div class="nm"><b>${c.name}</b>${stars(c.star)}${coin(PRICE[c.star])}${wanted(c)}</div><div class="meter" role="img" aria-label="${Math.round(100*c.done/need(c))}% trained" style="margin:6px 0"><i style="width:${100*c.done/need(c)}%"></i></div>${seg(c)}</div><div class="eta">${c.mode==='off'?'<span class="mut">not in line</span>':`<span class="mut">ready in</span> <b>${wk(eta(c))}</b>`}</div></article>`;
+ return`<div class="cols hall"><section class="p"><header><h2>Trainers</h2></header><p><span class="big">${Math.round(power()*10)/10}</span> work a week</p>${STAFF.map(([n,f],i)=>`<button class="tr" data-a="seat" data-i="${i}" aria-pressed="${S.seats.includes(i)}"><span class="face" style="background-image:url(img/${f}.webp)"></span><span><b>${n}</b>${ic('Intimidation')} ${S.seats.includes(i)?'Training captives':'Free'}</span></button>`).join('')}<p class="mut">Any number of mercs with Intimidation can work here.</p></section>
+ <section class="p queue"><header><h2>In training</h2><span class="mut">Cheapest first, one at a time</span></header>${q.map(row).join('')||'<p>Nobody is waiting for training.</p>'}${rest.map(c=>row(c,9)).join('')}</section>
+ <section class="p"><header><h2>Side quests</h2></header>${S.reqs.map(req).join('')||'<p>A new one comes next week.</p>'}${second()}<header><h2>Fully trained</h2><span class="mut">${done.length}</span></header>${done.length?`<div class="seg">${done.map(face).join('')}</div><button data-a="view" data-i="market">Sell at the Captive Market</button>`:'<p>Nobody yet.</p>'}</section></div>`},
+market(){const ok=S.pens.filter(trained),no=S.pens.filter(c=>!trained(c)).sort((a,b)=>eta(a)-eta(b)),sum=S.sel.reduce((a,i)=>a+PRICE[S.pens.find(c=>c.id===i).star],0);
+ const card=c=>`<button class="cap" data-a="sel" data-i="${c.id}" aria-pressed="${S.sel.includes(c.id)}" ${trained(c)?'':'disabled'}><span class="face" style="background-image:url(${img(c)})"></span><b>${c.name}</b>${stars(c.star)}<span class="pr">${coin(PRICE[c.star])}</span>${trained(c)?wanted(c):`<span class="mut">${c.mode==='off'?'Not in training':`Ready in ${wk(eta(c))}`}</span>`}</button>`;
+ return`<section class="p"><header><h2>Click the captives to sell</h2><span class="mut">Pens ${S.pens.length} of ${PEN}. Only fully trained captives sell.</span></header><div class="grid">${ok.map(card).join('')}${no.map(card).join('')}</div><div class="sell"><span>${S.sel.length?`${S.sel.length} chosen`:'Nobody chosen'}</span><span class="seg"><button class="alt" data-a="all" ${ok.length?'':'disabled'}>${ok.length&&S.sel.length===ok.length?'Choose none':'Choose all trained'}</button><button class="go" data-a="sell" ${S.sel.length?'':'disabled'}>Sell for ${coin(sum)}</button></span></div></section>`},
+board(){return`<section class="p"><header><h2>Side quests</h2><span class="mut">Beside the week's main quests</span></header><div class="grid" style="grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr))">${S.reqs.map(req).join('')||'<p>A new one comes next week.</p>'}</div><div>${second()}</div></section>`}};
+const D={
+card(id){const c=S.pens.find(x=>x.id===id);if(!c)return null;const r=S.reqs.filter(r=>fits(c,r));return`<div class="hd"><span class="face" style="background-image:url(${img(c)})"></span><div><h2>${c.name}</h2>${stars(c.star)}<p>${c.race} ${c.gender}, ${c.trait.toLowerCase()}</p><p>Sells for ${coin(PRICE[c.star])}</p><p>${trained(c)?'<span class="ready">Fully trained</span>':c.mode==='off'?'Not in training':`Fully trained in <b>${wk(eta(c))}</b>`}</p></div></div><div class="sk">${c.skills.map(([k,n])=>`<span>${ic(k)}${k} ${stars(n)}</span>`).join('')}</div>${seg(c)}${r.map(r=>`<button class="go" data-a="fill" data-i="${r.id}">${r.who} wants this one: +${r.bonus} gold</button>`).join('')}<button data-a="close">Close</button>`},
+fill(id){const r=S.reqs.find(x=>x.id===id);if(!r)return null;const a=S.pens.filter(c=>fits(c,r)).sort((a,b)=>eta(a,1)-eta(b,1)),b=S.pens.filter(c=>!fits(c,r));
+ return`<header><h2>${r.who}</h2><p class="mut">${left(r)} weeks left</p></header>${askRow(r)}${a.map(c=>{const e=eta(c,1),late=e>left(r);return`<div class="pick">${face(c)}<div><div class="nm"><b>${c.name}</b>${stars(c.star)}</div><p>${coin(PRICE[c.star])} <span class="plus">+ ${r.bonus}</span></p><p class="${e&&late?'late':'ready'}">${e?(e===Infinity?'No trainer is working':late?`Ready in ${wk(e)}: too late`:`Ready in ${wk(e)}`):'Fully trained'}</p></div>${e?(c.req===r.id?'<b>In training for this</b>':`<button class="go" data-a="resv" data-i="${c.id}" data-r="${r.id}" ${late?'disabled':''}>Train and fulfill</button>`):`<button class="go" data-a="give" data-i="${c.id}" data-r="${r.id}">Hand over now</button>`}</div>`}).join('')||'<p>Nobody in the pens fits yet. The Captive Market can look for this skill.</p>'}${b.length?`<p class="mut">Do not fit: ${b.map(c=>c.name).join(', ')}</p>`:''}<button data-a="close">Close</button>`},
+news(){return`<h2>Week ${S.week}</h2><ul>${S.news.map(n=>`<li>${n}</li>`).join('')}</ul><button class="go" data-a="close">Continue</button>`},
+rules(){return`<h2>How it works</h2><ul><li>Every new captive starts on "Train only".</li><li>Work left over in a week goes to the next captive.</li><li>Selling pays the price in full. A side quest adds its bonus on top.</li><li>"Train and fulfill" moves that captive to the front and hands it over when ready.</li><li>Trained captives keep their pen until they leave.</li><li>The Hall needs only the Prison. Thralls cannot be sold.</li></ul><table><thead><tr><th>Star</th><th>Price</th><th>Work</th><th>Weeks, one trainer at level ${S.lv}</th></tr></thead><tbody>${Object.keys(PRICE).map(Number).sort((a,b)=>a-b).map(k=>`<tr><td>${stars(k)} ${k}</td><td>${PRICE[k].toLocaleString()}</td><td>${PRICE[k]/10}</td><td>${(PRICE[k]/10/WP[S.lv]).toFixed(1)}</td></tr>`).join('')}</tbody></table><button data-a="close">Close</button>`}};
+const BG={hall:'brokershall',market:'captivemarket',board:'warroom'},NAME={hall:"Broker's Hall",market:'Captive Market',board:'Quest board'};
+function draw(){$('bg').style.backgroundImage=`url(img/${BG[view]}.jpg)`;
+ $('bar').innerHTML=`<h1>${NAME[view]}</h1><nav>${Object.keys(NAME).map(k=>`<button data-a="view" data-i="${k}" aria-pressed="${view===k}">${NAME[k]}</button>`).join('')}</nav><button class="sp${S.pens.length>=PEN?' full':''}" data-a="view" data-i="market">Pens ${S.pens.length} of ${PEN}${S.pens.length>=PEN?', full':''}</button><span class="coin" style="font-size:20px">${S.gold.toLocaleString()}</span><span>Week ${S.week}</span><button class="end" data-a="week">End week</button>`;
+ $('main').innerHTML=V[view]();
+ $('foot').innerHTML=`<span>Clickable mock with a sample company.</span><label>Company level <select id="lv">${Object.keys(WP).map(l=>`<option ${+l===S.lv?'selected':''}>${l}</option>`).join('')}</select></label><button data-a="rules">How it works</button><button data-a="reset">Start over</button>`;
+ const h=open&&D[open.t](open.i);if(h){$('dl').innerHTML=h;if(!$('dlg').open)$('dlg').showModal()}else{open=null;if($('dlg').open)$('dlg').close()}}
+const cap=i=>S.pens.find(c=>c.id===i);
+const A={view(d){view=d.i},card(d){open={t:'card',i:d.i}},fill(d){open={t:'fill',i:d.i}},close(){open=null},rules(){open={t:'rules'}},reset(){start(S.lv)},week,
+ seat(d){const i=+d.i;S.seats=S.seats.includes(i)?S.seats.filter(x=>x!==i):[...S.seats,i]},
+ mode(d){const c=cap(d.i);c.mode=d.m;if(d.m==='off'){c.prio=0;c.req=null}},prio(d){const c=cap(d.i);c.prio=c.prio?0:++S.n;if(!c.prio)c.req=null},
+ sel(d){S.sel=S.sel.includes(d.i)?S.sel.filter(x=>x!==d.i):[...S.sel,d.i]},all(){const t=S.pens.filter(trained).map(c=>c.id);S.sel=S.sel.length===t.length?[]:t},
+ sell(){for(const i of[...S.sel]){const c=cap(i);S.gold+=PRICE[c.star];lose(c)}},
+ two(){S.gold-=UP;S.two=true;dealReq()},reroll(d){S.gold-=REROLL;S.reqs=S.reqs.filter(r=>r.id!==d.i);for(const c of S.pens)if(c.req===d.i){c.req=null;c.prio=0}},
+ resv(d){for(const c of S.pens)if(c.req===d.r){c.req=null;c.prio=0}const c=cap(d.i);c.req=d.r;c.prio=++S.n;if(c.mode==='off')c.mode='train';open=null},
+ give(d){S.news=[fill(S.reqs.find(r=>r.id===d.r),cap(d.i))];open={t:'news'}}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b||b.disabled)return;A[b.dataset.a](b.dataset);draw()});
+document.addEventListener('change',e=>{if(e.target.id==='lv'){start(+e.target.value);draw()}});
+$('dlg').addEventListener('cancel',e=>{e.preventDefault();open=null;draw()});
+const boot=d=>{if(d?.S){S=d.S;view=d.view}else start();draw()};
+window.claude?.hot?.snapshot?.(()=>({S,view}));window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}</script></body></html>
