@@ -1519,7 +1519,7 @@ function sellCaptive(s: GameState, c: Merc): Act | null {
  */
 function brokerAct(s: GameState): Act | null {
   if (!s.base.buildings[BROKER] || HABITS.ignoreOptional) return null;
-  const at: Target = { screen: 'contracts' };
+  const at: Target = { screen: 'broker' };
   let best: { cmd: Command; v: number } | null = null;
   for (const { r } of openRequests(s)) for (const c of requestMatches(s, r)) { const v = requestPay(r, c).total; if (!best || v > best.v) best = { cmd: { t: 'brokerFill', request: r.id, unit: c.id }, v }; }
   if (best) { const a = listed(s, at, best.cmd); if (a) return a; }

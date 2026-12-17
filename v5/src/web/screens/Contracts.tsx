@@ -1,5 +1,5 @@
-// The requests screen (D-1096 point 19: one screen for every request): the Contracts Office's notice board (D-0405, D-0409; design/requests.md)
-// and the Broker's Hall's side quests (FT-109, design/captives.md "The rework"; D-1178: no relic request). The office's head: the pay factor (its
+// The Contracts Office's screen: its notice board (D-0405, D-0409; design/requests.md). The Broker's Hall has its own screen (Broker,
+// below; the designer, 2026-12-17: the two apart, D-1096 point 19's one requests screen undone): its Handlers and side quests (FT-109, design/captives.md "The rework"; D-1178: no relic request). The office's head: the pay factor (its
 // formula in the tip), this week's takings as stamps with the gold. One parchment notice per offer: the kind's big icon (its rule in the
 // tip), the client as one italic line, what it wants (an icon and a have/need gauge, a skill level), what it pays, and how to fill it:
 // Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel); ✕ declines. The Hall's head: its work a week
@@ -18,7 +18,8 @@ import { Coins, RelicArt } from '../RelicBits';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, Slot, tip, type NodeState } from '../kit';
 import { WorkDoes } from './common';
-import { Rest, Upgrades, unitOf } from './parts';
+import { PlaceBuys, Rest, Upgrades, unitOf } from './parts';
+import { JobSlots } from './JobSlots';
 import type { ScreenProps } from './props';
 import './training.css';
 import { SkillIcon } from '../SkillIcon';
@@ -167,12 +168,18 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
   );
 }
 
-/** The Broker's Hall's part: its work a week and queue, the side quests' rules, the cards. */
-function BrokerHall({ s, cs, send }: Cs) {
+/** The Broker's Hall's own screen (the designer, 2026-12-17: apart from the Contracts Office's): its Handlers (JobSlots and the place
+ *  buys, as on its card), its work a week and queue, the side quests' rules, the cards. */
+export function Broker({ s, cs, send }: ScreenProps) {
+  const b = s.base.buildings[BROKER];
+  if (!b) return <section className="screen ct" data-testid="broker-screen"><ScreenHead title={BROKER} cs={cs} send={send} /><p className="note">🔒 Build the {BROKER} first.</p></section>;
   const work = hallWork(s), q = trainQueue(s);
   return (
+    <section className="screen ct" data-testid="broker-screen">
+    <ScreenHead title={BROKER} cs={cs} send={send} />
     <div className="ct-hall" data-testid="broker">
       <h3 className="uh">⚖️ {BROKER} <Upgrades s={s} name={BROKER} cs={cs} send={send} label /></h3>
+      <div className="ct-staff" data-testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={BROKER} cs={cs} send={send} /></div>
       <div className="ct-tiers">
         <Chip size="sm" icon="⛓" n={r1(work)} text="WP" tip={['Training', `${r1(work)} WP a week into the captives' Obedience`, `${q.length} in the queue`, q[0] ? `next: ${q[0].name}` : null]} />
         <Chip size="sm" icon="⭐" n={<StarRow n={askCap(s)} size="xs" tip={false} />} tip={['Asks up to', `${askCap(s)}★ at T${brokerTier(s)}`]} />
@@ -182,25 +189,26 @@ function BrokerHall({ s, cs, send }: Cs) {
       <div className="ct-board">{openRequests(s).map(({ r, n }) => <RequestCard key={r.id} s={s} cs={cs} send={send} r={r} n={n} />)}</div>
       {!openRequests(s).length && <p className="note">⚖️ No side quests: they come once the pens (the Prison) stand.</p>}
     </div>
+    <Rest cs={cs} send={send} handled={['open', 'brokerFill', 'brokerReroll', 'brokerAim', 'assign', 'unassign', 'buy', 'buyAndUpgrade']} />
+    </section>
   );
 }
 
 export function Contracts({ s, cs, send }: ScreenProps) {
-  const b = s.base.buildings[OFFICE], hall = !!s.base.buildings[BROKER];
-  if (!b && !hall) return <section className="screen ct" data-testid="contracts"><ScreenHead title="Requests" cs={cs} send={send} /><p className="note">🔒 {closedReason(s)}</p></section>;
+  const b = s.base.buildings[OFFICE];
+  if (!b) return <section className="screen ct" data-testid="contracts"><ScreenHead title="Requests" cs={cs} send={send} /><p className="note">🔒 {closedReason(s)}</p></section>;
   const c = s.contracts;
   return (
     <section className="screen ct" data-testid="contracts">
-      <ScreenHead title="Requests" cs={cs} send={send} right={b ? <Head s={s} /> : undefined} />
-      {b && <>
+      <ScreenHead title={OFFICE} cs={cs} send={send} right={<Head s={s} />} />
+      <>
         <h3 className="uh">📜 {OFFICE} <Upgrades s={s} name={OFFICE} cs={cs} send={send} label /></h3>
         <div className="ct-tiers" data-testid="office-tiers">{officeLines(s).map(l => <p key={l} className="note">{l}</p>)}</div>
         <WorkDoes s={s} name={OFFICE} />
         {c.closed && <p className="ct-closed" data-testid="closed">📜 {c.closed}</p>}
         <div className="ct-board">{c.offers.map((o, i) => <Notice key={o.id} s={s} cs={cs} send={send} o={o} n={i + 1} />)}</div>
-      </>}
-      {hall && <BrokerHall s={s} cs={cs} send={send} />}
-      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open', 'brokerFill', 'brokerReroll', 'brokerAim']} />
+      </>
+      <Rest cs={cs} send={send} handled={['offer', 'declineOffer', 'cancelLoan', 'open']} />
     </section>
   );
 }

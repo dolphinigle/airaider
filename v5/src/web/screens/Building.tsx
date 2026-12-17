@@ -399,11 +399,11 @@ function Captives({ s, name, cs, send }: { s: GameState; name: string; cs: Choic
   }
   if (name !== PIT) return null;
   // D-1096 point 40: the Pit's one trainee and its Trainers' lessons; they are set on the Pens (its trainees live there)
-  const ls = lessonsOf(s, PIT), xp = pitXp(s), pens = byId(cs, 'pens'), trainee = ls[0] ? s.roster.pens.find(c => c.id === ls[0]!.student) ?? s.roster.thralls.find(c => c.id === ls[0]!.student) : undefined;
+  const ls = lessonsOf(s, PIT), xp = pitXp(s), pens = byId(cs, 'pit'), trainee = ls[0] ? s.roster.pens.find(c => c.id === ls[0]!.student) ?? s.roster.thralls.find(c => c.id === ls[0]!.student) : undefined;
   return (
-    <Panel title="Lessons" icon="🎓" right={<>{pens && <ChoiceBtn c={pens} send={send} kind="small go">Pens ▸</ChoiceBtn>}<Chip size="sm" icon="✦" n={xp} text="/ wk" tone="xp" tip={['Skill XP this week', `${xp} from the Trainers' lessons`]} /></>} testid="pit-lessons">
+    <Panel title="Lessons" icon="🎓" right={<>{pens && <ChoiceBtn c={pens} send={send} kind="small go">Lessons ▸</ChoiceBtn>}<Chip size="sm" icon="✦" n={xp} text="/ wk" tone="xp" tip={['Skill XP this week', `${xp} from the Trainers' lessons`]} /></>} testid="pit-lessons">
       <div className="bs-crow">
-        {trainee ? <PortraitCard m={trainee} size="sm" level={false} tip={[trainee.name, 'the trainee']} /> : <span className="note">No trainee: set one on the Pens</span>}
+        {trainee ? <PortraitCard m={trainee} size="sm" level={false} tip={[trainee.name, 'the trainee']} /> : <span className="note">No trainee: set one on its Lessons screen</span>}
         {ls.map(l => {
           // D-1103 point 1467 (the designer: "training pit preview of orders should indicate how many weeks left"): each order's weeks left;
           // a conversion shows its own icon and progress (it has no skill level to reach)

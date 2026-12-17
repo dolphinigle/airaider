@@ -27,7 +27,7 @@ import type { ScreenProps } from './props';
 import './housing.css';
 import { SkillIcon } from '../SkillIcon';
 import { TraitArt } from '../TraitArt';
-import { ConvertTrainerPick, LessonBench, TrainButton } from './Training';
+import { ConvertTrainerPick, TrainButton } from './Training';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 const QUARTERS = 'Prison';
@@ -95,7 +95,7 @@ function ConvertButtons({ s, act, c }: { s: GameState; act: ScreenProps['act']; 
 }
 
 /** The Pit's one line: its running lessons, or that none runs. */
-const pitLine = (s: GameState): string => { const ls = lessonsOf(s, PIT); return ls.length ? ls.map(l => lessonLine(s, l)).join('; ') : 'no lesson this week: tap to pick one'; };
+const pitLine = (s: GameState): string => { const ls = lessonsOf(s, PIT); return ls.length ? ls.map(l => lessonLine(s, l)).join('; ') : 'no lesson this week'; };
 
 function CaptiveCard({ s, cs, send, act, c }: Cs & { act: ScreenProps['act']; c: Merc }) {
   const sell = findChoice(cs, 'sell', x => x.id === c.id), note = captiveConvertNote(s, c);
@@ -159,19 +159,18 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
         <Pips n={ro.pens.length} max={penCap(s)} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Pens', `${ro.pens.length} of ${penCap(s)} held`, `${freePens(s)} free`, `the ${PENS}'s next step adds more`]} />
         {s.base.buildings[BROKER] && <Chip icon="⚖️" n={Math.round(hallWork(s) * 10) / 10} text="WP" tone={hallWork(s) > 0 ? 'plain' : 'warn'} tip={[BROKER, `${Math.round(hallWork(s) * 10) / 10} WP a week into the captives' Obedience`, `${trainQueue(s).length} in the queue`, hallWork(s) > 0 ? null : 'put a Handler in it (a merc with Intimidation)']} />}
         {pit
-          ? <Chip icon="🎯" n={`+${xp}`} text="✦" tone={xp > 0 ? 'xp' : 'warn'} tip={[PIT, `${xp} skill XP this week from its lessons`, xp <= 0 ? 'no lesson teaching this week' : null]} />
+          ? <Chip icon="🎯" n={`+${xp}`} text="✦" tone={xp > 0 ? 'xp' : 'warn'} tip={[PIT, pitLine(s), `${xp} skill XP this week from its lessons`, 'Tap: its own screen']} onClick={() => walkTo(cs, act, now => byId(now, 'pit'))} />
           : <Chip icon="🎯" n="🔒" tip={[PIT, 'not built', 'build it to train thralls\' skills and convert captives']} onClick={researchPit} />}
         <Chip icon="⛓" n={cells == null ? '🔒' : cells} text={cells == null ? undefined : 'free'} short={cells != null && cells <= 0} tip={['Free cells', cells == null ? 'no Prison' : `${cells} free in the Prison`, 'a broken captive takes one']} />
         {strangers > 0 && <Chip icon="❔" n={strangers} tone={freePens(s) <= 0 ? 'warn' : 'plain'} tip={['Captive Strangers', waiting, freePens(s) <= 0 ? pensFull(s) : null]}
           onClick={() => walkTo(cs, act, now => byId(now, 'unknowns'))} />}
       </span>} />
       {/* point 1487 (the designer: "i just want to see my list of captives and have to scroll down since you merge it with training
-          menu"): the captives first, then the Broker's requests, then the Training Pit's bench folded under its one line */}
+          menu"): the captives, then the Broker's requests; the Training Pit's bench is on its own screen (the designer, 2026-12-17) */}
       {ro.pens.length
         ? <div className="pn-grid">{ro.pens.map(c => <CaptiveCard key={c.id} s={s} cs={cs} send={send} act={act} c={c} />)}</div>
         : <p className="note pn-empty">⛓ No captives yet: keep one on Unknowns</p>}
-      {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'contracts'))} />)}</div>}
-      {pit && <details className="pn-pit" data-testid="pit-bench" open={lessonsOf(s, PIT).length > 0}><summary>🎯 {PIT}: {pitLine(s)}</summary><LessonBench s={s} cs={cs} send={send} act={act} building={PIT} /></details>}
+      {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'broker'))} />)}</div>}
       {back.length > 0 && <div className="row" data-testid="to-pens"><span className="note">↩ Back to the pens (free, keeps its skills, traits and Obedience):</span>
         {back.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>↩ {s.roster.thralls.find(t => t.id === (c.cmd as { unit: string }).unit)?.name ?? '?'}</ChoiceBtn>)}</div>}
       <Rest cs={cs} send={send} handled={['sell', 'lesson', 'endLesson', 'assign', 'unassign', 'toPens', 'open', 'brokerMark', 'brokerFirst']} />

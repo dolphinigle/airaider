@@ -14,14 +14,13 @@ import { localSetBase } from '../shared-art';
 import { setWrittenLook } from '../../../server/unitart';
 import { LOOK_ROWS, POSE_ROWS, lookText, poseText } from '../../unitart/edits';
 import { gateText, mercLine, r1, unitRef, type Render } from './common';
-import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
 import { relationLines } from './relations';
 
 /** The Broker's Hall's queue and side quests as the pens see them (FT-109: what each captive is wanted for). */
 const brokerWants = (s: GameState): string[] => {
   const ws = (s.roster.pens ?? []).flatMap(c => captiveWants(s, c).map(w => `  ${c.name}: ${w}`));
-  return [...(s.base.buildings[BROKER] ? ['', ...queueLines(s)] : []), ...(ws.length ? ['', "Broker's Hall side quests (hand one over on the side quests screen: show contracts):", ...ws] : [])];
+  return [...(s.base.buildings[BROKER] ? ['', ...queueLines(s)] : []), ...(ws.length ? ['', "Broker's Hall side quests (hand one over on the Broker's Hall screen: show broker):", ...ws] : [])];
 };
 
 /** D-0605: how long a met Stranger still waits. */
@@ -222,6 +221,6 @@ export const ROSTER_SCREENS: Partial<Record<GameState['screen']['name'], Render>
     if (sell.length) out.push(`Sells for: ${sell.map(x => `${x.name} ${x.price}g`).join(' · ')}`);
     return out;
   },
-  pens: s => [...pensLines(s), ...(s.base.buildings['Training Pit'] ? ['', ...lessonBlock(s, 'Training Pit')] : []), ...brokerWants(s)],   // D-0428: the engine words the pens screen; D-1096 point 40: the Pit's lessons; the Broker's Hall's wants
+  pens: s => [...pensLines(s), ...brokerWants(s)],   // D-0428: the engine words the pens screen; the Broker's Hall's wants (the Pit's lessons: its own screen, `show pit`)
 };
 

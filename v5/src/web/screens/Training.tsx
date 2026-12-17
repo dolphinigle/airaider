@@ -348,6 +348,23 @@ export function LessonBench({ s, cs, act, building }: Pick<ScreenProps, 's' | 'c
   );
 }
 
+/** The Training Pit's own screen (the designer, 2026-12-17: "training pit, training ground, and pens each have their own pages"): its
+ *  upgrades, what it does, the bench (the thralls' lessons, the captives' conversions). */
+export function Pit(props: ScreenProps) {
+  const { s, cs, send } = props, b = s.base.buildings[PIT];
+  const rules = [PIT, "A thrall learns its skills here (never Intimidation); a captive is made a thrall or won over as a merc.", "Any free merc teaches from its own place, at the skill it teaches, up to its own level.", `${paceRule()}; while a lesson runs, the trainee's and the Trainer's places idle (as on a quest).`];
+  const title = <>{PIT} <span className="tg-info" tabIndex={0} {...tip(rules)}>ⓘ</span></>;
+  if (!b) return <section className="screen tg"><ScreenHead title={title} cs={cs} send={send} /><p className="note">🔒 Build the {PIT}</p></section>;
+  return (
+    <section className="screen tg" data-testid="pit">
+      <ScreenHead title={title} cs={cs} send={send} right={<Upgrades s={s} name={PIT} cs={cs} send={send} />} />
+      <WorkDoes s={s} name={PIT} />
+      <LessonBench {...props} building={PIT} />
+      <Rest cs={cs} send={send} handled={['lesson', 'endLesson', 'assign', 'unassign', 'open']} />
+    </section>
+  );
+}
+
 /** The Training Ground's screen: its upgrades, what it does, the bench. */
 export function Training(props: ScreenProps) {
   const { s, cs, send } = props, b = s.base.buildings[TRAINING];

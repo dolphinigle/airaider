@@ -68,7 +68,8 @@ const PIT = 'Training Pit'; // roster's PIT (a local copy: roster imports base, 
 export const LESSON_BUILDINGS = [TRAINING, PIT] as const;
 const PREFIX: Record<string, string> = { [TRAINING]: 't', [PIT]: 'p' };
 /** Where a building's lessons are set: the Training Ground's screen, the Pens (the Pit's trainees live there). */
-export const lessonScreen = (building: string): 'training' | 'pens' => (building === PIT ? 'pens' : 'training');
+// the designer, 2026-12-17 ("training pit, training ground, and pens each have their own pages"): the Pit's lessons on its own 'pit' screen
+export const lessonScreen = (building: string): 'training' | 'pit' => (building === PIT ? 'pit' : 'training');
 
 // ------------------------------------------------------------ reads
 
@@ -388,11 +389,12 @@ function convertChoices(s: GameState, c: Merc, t: Merc): Choice[] {
   return out;
 }
 
-/** The open screen's building for lessons: the Training Ground on 'training', the Pit on 'pens' (or its card). */
+/** The open screen's building for lessons: the Training Ground on 'training', the Pit on 'pit' (and on 'pens' for a captive card's
+ *  Make a thrall / Win over, and on its card). */
 function screenBuilding(s: GameState): string | null {
   const sc = s.screen;
   if (sc.name === 'training') return s.base.buildings[TRAINING] ? TRAINING : null;
-  if ((sc.name === 'pens' || (sc.name === 'building' && sc.id === PIT)) && s.base.buildings[PIT]) return PIT;
+  if ((sc.name === 'pit' || sc.name === 'pens' || (sc.name === 'building' && sc.id === PIT)) && s.base.buildings[PIT]) return PIT;
   return null;
 }
 
@@ -407,7 +409,7 @@ export function trainingChoices(s: GameState): Choice[] {
   const pickedId = s.screen.name === scr ? s.screen.id : undefined, picked = pickedId ? studentsOf(s, building).find(m => m.id === pickedId) : undefined;
   const cur = traineeOf(s, building);
   if (picked) {
-    out.push({ id: `${x}ov`, label: `Back to the ${building === PIT ? 'Pens' : TRAINING}`, group: 'open', cmd: { t: 'open', screen: scr } });
+    out.push({ id: `${x}ov`, label: `Back to the ${building}`, group: 'open', cmd: { t: 'open', screen: scr } });
     for (const k of learnable(picked, building)) {
       for (const { trainer: t, pv } of teachersFor(s, building, picked, k).slice(0, PICK_TRAINERS)) {
         const rep = replacesText(s, building, picked.id, t.id);

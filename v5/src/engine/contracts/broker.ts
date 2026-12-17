@@ -11,7 +11,7 @@
 //   with a skill at a least star (never Intimidation, D-1096 point 22); a harder one a trait too. The ask's star follows the board's tier
 //   (P.broker.askStar); P.broker.fromPens of them are built from a captive in the pens. Pay: the captive's price x P.broker.mult (harder:
 //   harderMult) + the Contracts Office's surplus S at the board's level, stamped as `bonus`. A faction's side quest pays its free favour.
-// Choice ids: on 'contracts' and 'board': hf<n>u<captive> fill side quest n, hr<n> reroll it, ha<n>u<captive> train and fulfill, hs<n> stop
+// Choice ids: on 'broker' (its own screen) and 'board': hf<n>u<captive> fill side quest n, hr<n> reroll it, ha<n>u<captive> train and fulfill, hs<n> stop
 // that; on 'pens' and a captive's card: bm<captive><t|s|h> its mark, bf<captive> put it first (again: back to its place). Draws from s.rng
 // only when it deals (the week's own stream, week/dealWeek).
 
@@ -212,7 +212,7 @@ export function dealBroker(s: GameState, ev: GameEvent[]): void {
 export function brokerChoices(s: GameState): Choice[] {
   if (s.phase !== 'plan' || !s.base.buildings[BROKER]) return [];
   const out: Choice[] = [], sc = s.screen.name;
-  if (sc === 'contracts' || sc === 'board') for (const { r, n } of openRequests(s)) {
+  if (sc === 'broker' || sc === 'board') for (const { r, n } of openRequests(s)) {
     for (const c of requestMatches(s, r)) {
       const p = requestPay(r, c);
       out.push({ id: `hf${n}u${idNum(c.id)}`, group: 'broker', cmd: { t: 'brokerFill', request: r.id, unit: c.id },

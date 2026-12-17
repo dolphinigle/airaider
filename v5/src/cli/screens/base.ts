@@ -49,7 +49,7 @@ function workerText(s: GameState, b: BuildingState, k: number, id: string, gone:
 }
 
 /** One building's Jobs: "(mercs or thralls) 9/9 [Ulla Dunmore 🏃4 · 2.1 WP; …]", a Job's name only where the building has more than one, who can take it always (D-0842). */
-function jobsLine(s: GameState, b: BuildingState): string {
+export function jobsLine(s: GameState, b: BuildingState): string {
   const gone = away(s), one = singleJob(b);
   return b.jobs.map((j, k) => {
     const def = JOBS[b.name]![k]!, who = j.workers.map(w => workerText(s, b, k, w, gone)), tag = `${one ? '' : `${def.name} `}(${jobWho(def).text}) `;
@@ -291,7 +291,7 @@ export function lessonBlock(s: GameState, building: string): string[] {
   const trainers = trainersOf(s, building), places = trainerPlaces(s, building), locked = trainerPlacesLocked(s, building);
   const scr = lessonScreen(building), pickedId = s.screen.name === scr ? s.screen.id : undefined, picked = pickedId ? studentsOf(s, building).find(m => m.id === pickedId) : undefined;
   const cur = traineeOf(s, building), curName = cur ? [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])].find(m => m.id === cur)?.name : null;
-  const out = [`${building} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · Trainer places ${trainers.length}/${places}${locked ? ` (a second opens with the tier-3 upgrade)` : ''} · one trainee: ${curName ?? 'none'} · a Trainer teaches from its own seat (both seats idle that week, as on a quest) and works at the skill it teaches${building === PIT ? ' (Obedience on Intimidation)' : ''}, ${P.training.xpPerWp} skill XP a week per point of its work, up to its own level`];
+  const out = [`${building} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · Trainer places ${trainers.length}/${places}${locked ? ` (a second opens with the tier-3 upgrade)` : ''} · one trainee: ${curName ?? 'none'} · a Trainer teaches from its own seat (both seats idle that week, as on a quest) and works at the skill it teaches, ${P.training.xpPerWp} skill XP a week per point of its work, up to its own level`];
   if (picked) {
     const have = Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k)}`).join(', ');
     out.push(`Pick a lesson for ${picked.name} (Lv ${picked.level}; ${have}; capped by ${skillCapWhy(picked)}): each option is a skill with one of its best Trainers at its top target${picked.captive ? '; or its conversion with the best Trainer for it (pp…th make a thrall, pp…wo win over)' : ''}.`);
@@ -315,6 +315,7 @@ export function lessonBlock(s: GameState, building: string): string[] {
 
 /** The Training Ground screen (D-0405, D-1096 point 40). */
 const TRAINING_SCREEN: Render = s => lessonBlock(s, 'Training Ground');
+const PIT_SCREEN: Render = s => (s.base.buildings[PIT] ? lessonBlock(s, PIT) : [`Build the ${PIT} first.`]);
 
 const housing = (name: 'Dormitory' | 'Prison'): Render => s => {
   const h = s.base.buildings[name];
@@ -477,6 +478,6 @@ const PRESTIGE: Render = (s, view) => {
 };
 
 export const BASE_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = {
-  base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Prison'),
+  base: BASE, jobs: JOBS_BOARD, training: TRAINING_SCREEN, pit: PIT_SCREEN, building: BUILDING, dorm: housing('Dormitory'), cells: housing('Prison'),
   needs: needsScreen('mercs'), terror: needsScreen('thralls'), stock: STOCK, research: RESEARCH_SCREEN, prestige: PRESTIGE, inventory: INVENTORY, relics: RELICS,
 };

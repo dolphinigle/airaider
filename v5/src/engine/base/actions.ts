@@ -316,7 +316,10 @@ export function baseChoices(s: GameState): Choice[] {
     // D-1096 point 40: the Training Pit's lessons are set on the Pens (its trainees live there), with its Trainer places
     case 'pens': return trainingChoices(s); // D-1103 point 1472: no Trainer seats to assign
     case 'jobs': return jobsChoices(s);
+    // the Broker's Hall's own screen (the designer, 2026-12-17: apart from the Contracts Office's): its Handler places, as on its card
+    case 'broker': { const b = s.base.buildings["Broker's Hall"]; return b ? buildingChoices(s, b) : []; }
     case 'training': return trainingChoices(s);
+    case 'pit': return trainingChoices(s);
     // D-1179 (D-1103 point 703): every relic action happens on the Relic menu, once the Reliquary stands
     case 'relics': return relicChoices(s);
     case 'needs': return needsChoices(s, sc.id, 'needs');

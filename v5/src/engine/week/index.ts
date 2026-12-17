@@ -177,9 +177,9 @@ export function prestigeBreakdown(s: GameState) {
 }
 
 /** Screens that open from the base grid (D-0320). 'building' and 'merc' take an id. */
-const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'contracts', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'relics', 'needs', 'terror', 'stock', 'market', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
+const BASE_SCREENS: ScreenName[] = ['weekplan', 'jobs', 'training', 'pit', 'contracts', 'broker', 'dorm', 'cells', 'pens', 'roster', 'unknowns', 'inventory', 'relics', 'needs', 'terror', 'stock', 'market', 'chronicle', 'factions', 'map', 'paper', 'conditions', 'calendar']; // D-1121: the chronicle; D-1122: the factions; D-1125: the world map; D-1126: the paper, the conditions, the calendar
 const LABEL: Partial<Record<ScreenName, string>> = {
-  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', contracts: 'Contracts Office', dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', relics: 'Relics (give each unit its relic)', needs: 'Morale (the mercs\' needs)', terror: 'Terror (the thralls\' dreads)', stock: 'Stock', market: 'Market', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
+  weekplan: 'Week plan', jobs: 'Job board', training: 'Training Ground', pit: 'Training Pit (the thralls\' lessons, the captives\' conversions)', contracts: 'Contracts Office', broker: "Broker's Hall (its Handlers, the captives' training, the side quests)", dorm: 'Dormitory', cells: 'Prison', pens: 'Pens (Prison)', roster: 'Roster', unknowns: 'Unknowns', inventory: 'Inventory (consumables)', relics: 'Relics (give each unit its relic)', needs: 'Morale (the mercs\' needs)', terror: 'Terror (the thralls\' dreads)', stock: 'Stock', market: 'Market', chronicle: 'Chronicle (the company\'s story and the memorial)', factions: 'Factions (favour)', map: 'World map (this week\'s quests, the faction homes, the base\'s biome)',
   paper: "The week's paper (headlines, this week, coming up, abroad, the company)", conditions: 'Conditions (the buffs and debuffs in force)', calendar: 'Calendar (the year)',
 };
 
@@ -217,7 +217,7 @@ export function weekChoices(s: GameState): Choice[] {
       out.push(endChoice(s));
       out.push(...difficultyChoices(s)); // FT-036 (D-1103 point 971): lower the setting, never raise it
       out.push({ id: 'board', label: !noQuestThisWeek(s) ? 'The quest board (change the plan)' : s.quest.plan.quest ? 'The quest board (⚠ the squad is not full: nobody goes out this week)' : 'The quest board (⚠ pick this week\'s quest: nobody goes out this week)', group: 'open', cmd: { t: 'open', screen: 'board' } });
-      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'contracts' || s.base.buildings['Contracts Office'] || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s)) && (name !== 'terror' || terrorOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
+      for (const name of BASE_SCREENS) if ((name !== 'cells' || s.base.buildings['Prison']) && (name !== 'training' || s.base.buildings['Training Ground']) && (name !== 'pit' || s.base.buildings['Training Pit']) && (name !== 'contracts' || s.base.buildings['Contracts Office']) && (name !== 'broker' || s.base.buildings[BROKER]) && (name !== 'pens' || pensOpen(s)) && (name !== 'inventory' || inventoryOpen(s)) && (name !== 'relics' || relicMenuOpen(s)) && (name !== 'factions' || factionsOpen(s)) && (name !== 'terror' || terrorOpen(s))) out.push({ id: name, label: LABEL[name]!, group: 'open', cmd: { t: 'open', screen: name } });
       holdOrder(s).map(n => s.base.buildings[n]!).forEach((b, i) => out.push({ id: `b${i + 1}`, label: `Open ${b.name}`, group: 'open', cmd: { t: 'open', screen: 'building', id: b.name } }));
     }
     if (sc === 'board' || sc === 'roster') s.roster.mercs.forEach((m, i) => out.push({ id: `m${i + 1}`, label: `Open ${m.name}`, group: 'open', cmd: { t: 'open', screen: 'merc', id: m.id } }));
@@ -236,6 +236,9 @@ export function weekChoices(s: GameState): Choice[] {
     if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     // D-0428 (ui-ai.md Pens), D-1063: the pens also open from the Prison's cells screen and card, and from a captive's card (its way back)
     if (pensOpen(s) && ((sc === 'building' && s.screen.id === 'Prison') || sc === 'cells' || sc === 'roster' || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
+    // the designer, 2026-12-17: the Training Pit's and the Broker's Hall's cards open their own screens
+    if (sc === 'building' && s.screen.id === 'Training Pit' && s.base.buildings['Training Pit']) out.push({ id: 'pit', label: LABEL.pit!, group: 'open', cmd: { t: 'open', screen: 'pit' } });
+    if (sc === 'building' && s.screen.id === BROKER && s.base.buildings[BROKER]) out.push({ id: 'broker', label: LABEL.broker!, group: 'open', cmd: { t: 'open', screen: 'broker' } });
     // D-1192: a building's card (and the Dormitory's and Prison's grids) links to its own upgrade screen, where its upgrades and gold levels are bought
     // D-1103 point 950: and every room screen the hold opens on a click (point 949) links to its rooms' upgrade screens
     const owns = sc === 'building' ? [s.screen.id ?? ''] : (ROOM_SCREEN[sc] ?? []);

@@ -33,6 +33,8 @@ const click = sel => page.locator(sel).first().click();
 const state = () => page.evaluate(() => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save') ?? '{}'));
 const check = (ok, what) => { if (!ok) { fails.push(what); console.log(`FAIL: ${what}`); } else console.log(`ok: ${what}`); };
 const toBase = async () => { await click('.shead button:has-text("←")'); await page.waitForSelector('[data-testid="hold"]'); };
+// the designer, 2026-12-17: the Pens, the Training Pit and the Broker's Hall each have their own page; the Pens open from the Prison's cells
+const toPens = async () => { await page.locator('.hroom[data-door="cells"]').first().dispatchEvent('click'); await click('[data-testid="cells-pens"]'); await page.waitForSelector('[data-testid="pens"]'); };
 
 await page.goto(URL);
 await page.evaluate(s => localStorage.setItem('airaider.v5.save', s), save);
@@ -41,26 +43,17 @@ await click('button:has-text("Continue")');
 await page.waitForSelector('[data-testid="paper"], [data-testid="hold"]'); // the week's paper opens by itself (D-1126): put it away
 if (await page.locator('[data-testid="paper"]').count()) await click('.shead button:has-text("←")');
 await page.waitForSelector('[data-testid="hold"]');
-await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
-await page.waitForSelector('[data-testid="pens"]');
+await toPens();
 await shot('pens');
 let st = await state();
 const pens0 = st.roster.pens.length;
 check(pens0 === 3 && (await page.locator('[data-testid="captive"]').count()) === 3, 'three captive cards on the Pens screen');
 
-// a lesson (D-1103 point 1472): the first card's 🎯 Train opens its Train rows; the first row's Train starts it with its best Trainer
-await click('[data-testid="captive"] >> nth=2 >> [data-testid="train-open"]'); // the third: one in a lesson is not for sale
-await page.waitForSelector('[data-testid="train-pop"] [data-testid="train-go"]');
-await click('[data-testid="train-pop"] [data-testid="train-go"] >> nth=0');
-await page.waitForFunction(() => (JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.lessons ?? []).some(l => !l.convert));
-check(true, 'a Pit lesson set from the card');
-await shot('pens-lesson');
-await page.keyboard.press('Escape');
-await page.waitForSelector('[data-testid="train-pop"]', { state: 'detached' });
+// (no skill lesson for a captive since FT-109, D-1103 point 1661: the Pit only converts it)
 
-// a sale: the first card's Sell (the weak 1-star captive)
+// a sale: the fully trained captive's Sell (FT-109)
 const gold0 = st.gold;
-await click('[data-testid="captive"] >> nth=0 >> button:has-text("Sell")');
+await click('[data-testid="captive"] button:has-text("Sell")'); // FT-109: the fully trained one
 await page.waitForFunction(k => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).roster.pens.length === k, pens0 - 1);
 st = await state();
 check(st.gold > gold0 && st.roster.pens.length === pens0 - 1, 'a captive sold from the Pens');
@@ -82,6 +75,11 @@ await page.waitForFunction(() => (JSON.parse(window.__airaiderSaves.getItem('air
 st = await state();
 { const l = st.base.lessons.find(x => x.convert === 'thrall'), t = [...st.roster.mercs, ...st.roster.thralls].find(u => u.id === l.trainer);
   check(!!mkTrainer && t?.name.split(' ')[0] === mkTrainer, `the conversion lesson takes the Trainer its button names (${mkTrainer}, got ${t?.name})`); }
+// the running conversion shows on the Training Pit's own page (its door in the hold)
+await toBase();
+await page.locator('.hroom[data-door="pit"]').first().dispatchEvent('click');
+await page.waitForSelector('[data-testid="pit"]');
+check((await page.locator('[data-testid="pit-bench"]').count()) === 0 && (await page.locator('[data-testid="pens"]').count()) === 0, 'the Training Pit is its own page');
 await page.waitForSelector('[data-testid="seat-convert"]');
 check((await page.locator('[data-testid="seat-convert"]').first().textContent()).includes('make a thrall'), 'the conversion lesson\'s card says make a thrall');
 await shot('pens-convert');
@@ -92,6 +90,8 @@ await shot('pens-convert');
   await page.waitForFunction(b => (JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).base.lessons ?? []).some(l => l.convert === 'thrall' && l.trainer !== b), before);
   check(true, 'the running conversion\'s Trainer swapped from its card');
   await shot('pens-convert-swapped'); }
+await toBase();
+await toPens();
 
 // the captive's card and its way back to the Pens
 await click('[data-testid="captive-face"] >> nth=0');
@@ -103,6 +103,12 @@ await page.waitForSelector('[data-testid="pens"]');
 await toBase();
 
 // (the Broker's Hall requests have their own check since D-1264: test/gui/fetch.mjs)
+// the Broker's Hall's own page (2026-12-17): its Handler places, the queue, the side quests
+await page.locator('.hroom[data-door="broker"]').first().dispatchEvent('click');
+await page.waitForSelector('[data-testid="broker-screen"]');
+check((await page.locator('[data-testid="broker-screen"] [data-testid="workers"] [data-testid]').count()) > 0 && (await page.locator('[data-testid="contracts"]').count()) === 0, "the Broker's Hall's page shows its Handlers, apart from the Contracts Office");
+await shot('broker');
+await toBase();
 
 // Unknowns: the met captive Stranger, kept into a pen
 await click('[data-door="unknowns"]');
@@ -121,12 +127,11 @@ await shot('yard-card');
 await click('[data-testid="yard-pens"] button:has-text("Open")');
 await page.waitForSelector('[data-testid="pens"]');
 await toBase();
-await page.locator('.hroom[data-building="Training Pit"]').first().dispatchEvent('contextmenu'); // a right-click: its card (the Pens screen is the door above)
+await page.locator('.hroom[data-building="Training Pit"]').first().dispatchEvent('contextmenu'); // a right-click: its card (its own page is the door above)
 await page.waitForSelector('[data-testid="pit-lessons"]');
 await shot('pit-card');
 await toBase();
-await page.locator('.hroom[data-door="pens"]').first().dispatchEvent('click'); // the hold: a click opens the room (point 949)
-await page.waitForSelector('[data-testid="pens"]');
+await toPens();
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('pens-phone');
 await browser.close();

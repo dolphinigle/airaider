@@ -6872,8 +6872,8 @@
     {
      "name": "Handler",
      "skill": "Intimidation; mercs only",
-     "slots": null,
-     "note": "unlimited: their work sums into the Obedience queue"
+     "slots": 3,
+     "note": "up to three: their work sums into the Obedience queue"
     }
    ],
    "base": {

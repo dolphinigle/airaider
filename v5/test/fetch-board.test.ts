@@ -43,8 +43,9 @@ describe('D-1103 point 1139: fetch quests on the quest board', () => {
     expect(ids).toContain('hr1');                     // reroll the request
     expect(ids.some(id => /^cl2m/.test(id))).toBe(true); // D-1103 point 1166: the Merc loan is a side quest too
     expect(ids.filter(id => /^h[lt]/.test(id))).toEqual([]);                 // no asked-level slider, no leans (FT-109)
-    const onScreen = choices({ ...s, screen: { name: 'contracts', from: 'base' } });
-    for (const id of ['ca1', 'cd1', `hf1u${idNum(cap)}`, 'hr1']) expect(onScreen.find(c => c.id === id)?.cmd).toEqual(choices(s).find(c => c.id === id)?.cmd);
+    const onScreen = choices({ ...s, screen: { name: 'contracts', from: 'base' } }), onHall = choices({ ...s, screen: { name: 'broker', from: 'base' } }); // the Hall's own screen (2026-12-17)
+    for (const id of ['ca1', 'cd1']) expect(onScreen.find(c => c.id === id)?.cmd).toEqual(choices(s).find(c => c.id === id)?.cmd);
+    for (const id of [`hf1u${idNum(cap)}`, 'hr1']) expect(onHall.find(c => c.id === id)?.cmd).toEqual(choices(s).find(c => c.id === id)?.cmd);
     expect(onScreen.some(c => /^cl2m/.test(c.id))).toBe(true); // the loan is still offered there
   });
 

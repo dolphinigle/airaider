@@ -39,8 +39,8 @@ import { Stock } from './screens/Stock';
 import { Market } from './screens/Market';
 import { Research } from './screens/Research';
 import { Prestige, askLadder } from './screens/Prestige';
-import { Training } from './screens/Training';
-import { Contracts } from './screens/Contracts';
+import { Pit, Training } from './screens/Training';
+import { Broker, Contracts } from './screens/Contracts';
 import { WeekPlan } from './screens/WeekPlan';
 import { EndWeekConfirm } from './screens/EndWeekConfirm';
 import { Pens } from './screens/Pens';
@@ -81,7 +81,7 @@ export function loadSave(): GameState | null {
 /** The GUI's screen per engine screen (the run is drawn apart: it plays its events out). Stub covers any screen without its own file. */
 const SCREENS: Partial<Record<ScreenName, (p: ScreenProps) => JSX.Element>> = {
   board: Board, base: Hold, reward: Reward, report: Report,
-  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, terror: Terror, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, contracts: Contracts, weekplan: WeekPlan, pens: Pens, chronicle: Chronicle, inventory: Inventory, relics: Relics, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
+  jobs: Jobs, building: Building, dorm: Housing, cells: Housing, roster: Roster, merc: MercCard, unknowns: Unknowns, needs: Needs, terror: Terror, stock: Stock, market: Market, research: Research, prestige: Prestige, training: Training, pit: Pit, contracts: Contracts, broker: Broker, weekplan: WeekPlan, pens: Pens, chronicle: Chronicle, inventory: Inventory, relics: Relics, factions: Factions, map: WorldMap, paper: Paper, conditions: Conditions, calendar: CalendarScreen,
 };
 
 /** The page's hash: `#kit` opens the kit gallery (ui-language.md section 3) in place of the game. */

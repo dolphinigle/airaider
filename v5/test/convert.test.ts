@@ -146,7 +146,7 @@ describe('D-1244: plain for a new player (D-1188 point 775), no upgrade (point 7
     expect(captiveConvertHint(s, c)).toMatch(/make it a thrall in 1 week \(.*Intimidation 6\), or win it over as a merc \(.* on \w+, about \d+ weeks?\)/);
     expect(captiveStatus(s, c)).toContain('make it a thrall in 1 week');
     const text = renderScreen(s, choices(s));
-    expect(text).toContain('Make a captive a thrall or a merc here, a lesson of its own');
+    expect(renderScreen({ ...s, screen: { name: 'pit', from: 'base' } }, choices({ ...s, screen: { name: 'pit', from: 'base' } }))).toContain('Make a captive a thrall or a merc here, a lesson of its own'); // the Pit's own screen (2026-12-17)
     expect(text).toContain(th.id);
     const bare = clone(s); delete bare.base.buildings[PIT];
     expect(captiveConvertHint(bare, c)).toMatch(/build the Training Pit/);

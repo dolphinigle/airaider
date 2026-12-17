@@ -7,6 +7,7 @@ import {
 } from '../../engine/index';
 import { NO_FACTION, broughtBy, dealFactionName, factionsOpen, favourWords } from '../../engine/index';
 import { r1, type Render } from './common';
+import { jobsLine, placeBuyLines } from './base';
 
 const STAR = (n: number): string => '★'.repeat(Math.floor(n)) + (n % 1 ? '½' : '');
 
@@ -52,7 +53,7 @@ export function fetchLines(s: GameState): string[] {
   ];
 }
 
-/** The one requests screen (D-1096 point 19): the Contracts Office's offers and the Broker's Hall's side quests and queue (FT-109). */
+/** The Contracts Office's screen: its offers. The Broker's Hall has its own (BROKER_SCREEN; the designer, 2026-12-17). */
 const CONTRACTS: Render = s => {
   const b = s.base.buildings[OFFICE], out: string[] = [];
   if (b) {
@@ -66,9 +67,20 @@ const CONTRACTS: Render = s => {
     if (c.closed) out.push(c.closed);
     c.offers.forEach((o, i) => out.push(...offerLines(s, o, i + 1)));
     if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan${c.taken.captive ? `, ${c.taken.captive} captive` : ''}${c.taken.relic ? `, ${c.taken.relic} relic` : ''} · ${c.taken.gold} gold`);
-  } else if (!s.base.buildings[BROKER]) out.push(closedReason(s));
-  if (s.base.buildings[BROKER]) out.push(...(b ? [''] : []), ...brokerLines(s), '  hf<n>u<captive> hands a fully trained captive to side quest n · ha<n>u<captive> trains it first and hands it over once trained · hs<n> stops that · hr<n> rerolls', '', ...queueLines(s), '  The marks and "train first": on the pens (show pens).');
+  } else out.push(closedReason(s));
   return out;
+};
+
+/** The Broker's Hall's own screen (FT-109): its Handlers and their place buys, the side quests, the queue. */
+const BROKER_SCREEN: Render = s => {
+  const b = s.base.buildings[BROKER];
+  if (!b) return [`Build the ${BROKER} first.`];
+  return [
+    `${BROKER} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Handler ${jobsLine(s, b)}`,
+    ...placeBuyLines(s, BROKER),
+    '', ...brokerLines(s), '  hf<n>u<captive> hands a fully trained captive to side quest n · ha<n>u<captive> trains it first and hands it over once trained · hs<n> stops that · hr<n> rerolls',
+    '', ...queueLines(s), '  The marks and "train first": on the pens (show pens).',
+  ];
 };
 
 const WEEKPLAN: Render = s => {
@@ -103,4 +115,4 @@ export function endWeekText(s: GameState): string[] {
   ];
 }
 
-export const CONTRACT_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = { contracts: CONTRACTS, weekplan: WEEKPLAN };
+export const CONTRACT_SCREENS: Partial<Record<GameState['screen']['name'], Render>> = { contracts: CONTRACTS, broker: BROKER_SCREEN, weekplan: WEEKPLAN };

@@ -45,7 +45,7 @@ const DOORS: [string, string, string][] = [
 ];
 /** A building that owns a screen opens it (the base screen's listed open choice); its card is the second door. */
 const SCREEN_OF: Record<string, string> = {
-  Market: 'market', Dormitory: 'dorm', Prison: 'cells', 'Training Ground': 'training', 'Contracts Office': 'contracts', "Broker's Hall": 'contracts', 'Training Pit': 'pens',
+  Market: 'market', Dormitory: 'dorm', Prison: 'cells', 'Training Ground': 'training', 'Contracts Office': 'contracts', "Broker's Hall": 'broker', 'Training Pit': 'pit',
 };
 const OPEN_NAME = (floor: number): string => (floor > 0 ? 'Foundation' : floor === 0 ? 'Open lot' : 'Dug room');
 const KMIN = 0.5, KMAX = 4.5; // the zoom's limits (k 1 is the fit; point 913: zoom out to see under the floating panels)

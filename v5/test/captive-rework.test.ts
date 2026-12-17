@@ -165,9 +165,9 @@ describe('the Broker\'s Hall queue (FT-109, D-1103 point 1669; captives.md "The 
     expect(s.roster.pens.some(c => c.id === c15.id)).toBe(false);
     expect(s.gold).toBe(g + captivePrice(c15));
   });
-  it('the Hall\'s Job is the Handler, on Intimidation, mercs only, unlimited places; its research needs only the Prison (D-1103 point 1682)', () => {
+  it('the Hall\'s Job is the Handler, on Intimidation, mercs only, up to three places (the designer, 2026-12-17); its research needs only the Prison (D-1103 point 1682)', () => {
     const j = JOBS[BROKER]![0]!;
-    expect([j.name, j.skill, j.who, j.max]).toEqual(['Handler', 'Intimidation', 'merc', null]);
+    expect([j.name, j.skill, j.who, j.max]).toEqual(['Handler', 'Intimidation', 'merc', 3]);
     expect(RESEARCH_NODES[BROKER]!.parents).toEqual(['Prison']);
   });
 });
@@ -193,7 +193,7 @@ describe('the Broker\'s Hall side quests (FT-109, D-1103 points 1669, 1672, 1684
     const { s, c3 } = hall();
     const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', harder: false, skill: 'Cooking', star: 2, trait: null, bonus: 26, until: 14, client: 'a guild factor', text: 'x' };
     s.broker!.requests = [r];
-    s.screen = { name: 'contracts', from: 'base' };
+    s.screen = { name: 'broker', from: 'base' };
     expect(choices(s).some(x => x.id === `hf1u${idNum(c3.id)}`)).toBe(false); // not trained yet
     c3.obedience = trainNeed(c3);
     expect(requestPay(r, c3).total).toBe(Math.round(captivePrice(c3) * 1.1) + 26);
@@ -219,7 +219,7 @@ describe('the Broker\'s Hall side quests (FT-109, D-1103 points 1669, 1672, 1684
   });
   it('a reroll costs the Contracts Office\'s 10 gold and a new side quest comes next week', () => {
     const { s } = hall();
-    s.screen = { name: 'contracts', from: 'base' }; s.gold = 100;
+    s.screen = { name: 'broker', from: 'base' }; s.gold = 100;
     dealBroker(s, []);
     const first = s.broker!.requests[0]!;
     const x = play(s, choices(s).find(c => c.id === 'hr1')!);

@@ -173,12 +173,12 @@ describe('D-0428: the text UI', () => {
     expect(new Set(ids).size).toBe(ids.length);
     expect(ids.some(i => i.startsWith('pn'))).toBe(true); // FT-109: no sell before it is trained, no mark before the Broker's Hall
     expect(ids).toContain(`pp${idNum(c.id)}t${idNum(s.roster.mercs[0]!.id)}th`); // D-1244: the conversion is a Pit lesson of its own, no upgrade
-    expect(text0(s)).toMatch(/Make a captive a thrall or a merc here/);
+    expect(text0({ ...s, screen: { name: 'pit', from: 'base' } })).toMatch(/Make a captive a thrall or a merc here/); // the Pit's own screen (2026-12-17)
     const text = renderScreen(s, choices(s));
     expect(text).toMatch(/Pens 1\/4/);
     expect(text).toContain(`${c.name}`);
     expect(text).toMatch(new RegExp(`worth ${captivePrice(c)}g`));
-    expect(text).toMatch(/Trainer places/);
+    expect(text0({ ...s, screen: { name: "pit", from: "base" } })).toMatch(/Trainer places/); // the Pit's bench: its own screen (2026-12-17)
   });
 
   it('D-0438 text parity: the CLI pens screen shows the Broker\'s Hall\'s queue and what its side quests want of each captive, the waiting Strangers and pensFull; the roster names the captives held', () => {

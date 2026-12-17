@@ -76,7 +76,7 @@ export function weekPlan(s: GameState): WeekPlan {
     if (xs.length) warnings.push({ text: `${need === 'Food' ? 'Hungry' : 'Thirsty'} (${need} short last week): ${xs.map(h => `${h.name}${h.shortNow ? ', short again this week' : ''}`).join('; ')}`, fix: fixAt(need), kind: need === 'Food' ? 'hungry' : 'thirsty', units: xs.map(h => h.unit), need });
   }
   const ward = convertWarning(s); // D-0857 point 7, D-1188: the captive converts (or is done) with no free cell or room: it waits in its lesson
-  if (ward) warnings.push({ text: ward, fix: { screen: 'pens', label: 'Open the Pens' }, kind: 'ward', building: 'Training Pit' });
+  if (ward) warnings.push({ text: ward, fix: { screen: 'pit', label: 'Open the Training Pit' }, kind: 'ward', building: 'Training Pit' });
   // D-1063: the thralls' Defiance over Control this week as planned (too few Thrall masters home): every thrall's Terror falls to the share
   const underHeld = controlWarning(s);
   if (underHeld) { const v = controlView(s); warnings.push({ text: underHeld, fix: { screen: 'building', id: TORTURE, label: `Open ${TORTURE}` }, kind: 'control', building: TORTURE, n: Math.round(v.control * 10) / 10, of: Math.round(v.defiance * 10) / 10 }); }
@@ -93,7 +93,7 @@ export function weekPlan(s: GameState): WeekPlan {
   if (short.length || unmet) warnings.push({ ...(unmetRows.length ? { unmet: unmetRows } : {}), text: [short.length ? `Short for the needs: ${short.map(x => `${x.good} ${x.have} of ${x.need}`).join(', ')} (after this week's work)` : null, unmet].filter(Boolean).join('; '), fix: { screen: 'stock', label: 'Stock' }, kind: 'short', goods: short.map(x => ({ good: x.good, have: x.have, need: x.need })) });
   for (const l of lessonsOf(s)) {
     const st = lessonStatus(s, l, undefined, false);
-    if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? s.roster.pens?.find(c => c.id === l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: lessonScreen(l.building), label: l.building === 'Training Pit' ? 'Pens' : 'Training Ground' }, kind: 'lesson', units: [l.student, l.trainer] });
+    if (!st.teaching && !st.reason.startsWith('target reached')) warnings.push({ text: `${findUnit(s, l.student)?.name ?? s.roster.pens?.find(c => c.id === l.student)?.name ?? '?'}'s ${l.skill} lesson is paused: ${st.reason}`, fix: { screen: lessonScreen(l.building), label: l.building }, kind: 'lesson', units: [l.student, l.trainer] });
   }
   // D-1103 point 1472: a Trainer is always a lesson's (no Trainer seat), so none teaches nobody
   if (quest && !full) warnings.push({ text: `The squad for ${quest.title} is ${plan.squad.length}/${quest.size}: no quest this week unless it is filled`, fix: { screen: 'board', label: 'Quest board' }, kind: 'squad', units: [...plan.squad], n: plan.squad.length, of: quest.size });

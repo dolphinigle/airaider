@@ -155,7 +155,7 @@ describe('D-1103 point 1095: a thrall takes either Trainer seat', () => {
     s.base.buildings[PIT]!.jobs[0]!.workers = [th.id];
     expect(canWork(th, JOBS[PIT]![0]!)).toBe(true);
     expect(teachable(th2, th, PIT)).toContain('Cooking');
-    s.screen = { name: 'pens', id: th2.id, from: 'base' };
+    s.screen = { name: 'pit', id: th2.id, from: 'base' };
     expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && x.cmd.student === th2.id && x.cmd.skill === 'Cooking')).toBe(true);
     const r = step(s, { t: 'lesson', building: PIT, student: c.id, trainer: th.id, skill: 'Cooking', target: 2 });
     expect(r.events.some(e => e.t === 'error')).toBe(true); // a captive learns nothing at the Pit
