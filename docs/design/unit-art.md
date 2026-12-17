@@ -129,6 +129,7 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 - **Collars hang loose and low** on the collarbones with space at the throat, never fitted ("choking"), varied in style; the word "loose" on some rows, not all (D-0863, D-1267).
 - **Each heavy row has one signature piece** so silhouettes vary; the shoulder-loop chain (round each shoulder, through each armpit, to a ring between the blades) is the favourite, weighted up (D-0913).
 - **Name every piece in every sheet cell**, each cuff on its own; the model drops pieces from a stacked list (D-0913, pt 1081).
+- **Restraints show off the body** (pts 1683, 1695): written so the gear frames the muscle: a chain taut across a straining chest, cuffs biting into flexed arms, a harness framing the shoulders. A restraint may tie the thrall to its work: a smith chained to the forge, mid-blow.
 - **Restraints belong to the scene** like any prop: what a thrall wears or is fixed to follows its story and its place, for variety (pts 1691, 1693).
 
 ## 6. The splash

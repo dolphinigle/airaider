@@ -49,7 +49,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 
 ### Content
-- **Blood** (pt 1674): cool dark-fantasy blood is fine (blades, clothes, the ground, a fighter, a wound, a lash mark). Out: gaping or gushing gore, dismemberment, **a beaten face** (split lip, black eye, bruised face).
+- **Blood** (pts 1674, 1695): the bar is E-0559's wounded wolfkin on a burned watchtower: a bloodied axe, a gash held on the ribs. Cool dark-fantasy blood is fine (blades, clothes, the ground, a fighter, a wound, a lash mark). Out: gaping or gushing gore, dismemberment, **a beaten face** (split lip, black eye, bruised face).
 - **Restraints before blood** to show a hard world (pts 1670, 1675). Thrall restraints: [unit-art section 5](unit-art.md#5-thralls).
 - **Lights of the world**: candles, torches, oil lanterns, braziers; never a lamp that looks like a machine (pt 1670).
 - **Medieval to musket**: no modern props or words (E-0206 rules 17-18).
