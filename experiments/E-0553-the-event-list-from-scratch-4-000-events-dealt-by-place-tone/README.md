@@ -17,9 +17,13 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 ## The steps (the designer's, D-1103 points 1652, 1653)
 
 1. [done] The old pictures stay as placeholders; the old 2,107 events stay.
-2. [now] Draft the new events: `places.jsonl` (260, done), `python3 deal.py` (done), then the writers: the first 40 (`frames/p1`, `p2` to `out/`), the rest after the pilot's OK.
-3. Pilot of about 20 with pictures and stories, as an artifact, until the designer's OK. Pictures: Codex only, nothing attached, E-0551's G wording (`prompts3.py`), E-0551's `draw.sh` as the form.
-4. Four (picture concept, text) pairs an event: all men, all women, two mixed, as if four different events.
+2. [done] The frames: `places.jsonl` (260), `deal.py` (1,893), `deal_gifts.py` (280), `deal_factions.py` (225).
+3. [done 2026-12-17, point 1675] The pilot: 36 pictures with stories, claude.ai/artifact/X8BeTLCxn7dNhqPNHFLSQ2 (`page.py`). What it taught: `BRIEF.md` rules 6-10 (points 1658, 1663, 1666, 1668, 1674), `docs/design/scene-art.md`.
+4. [next] The one writing phase (point 1660): four (picture concept, text) pairs an event, as if four different events. Before the writers start:
+   - deal the 130 thrall events' tones again (sources `thrall`, `merc and thrall`): about four in five menacing, fierce, tense, eerie, cool or strange (point 1666);
+   - a telling with nobody in it must not be dealt "close on the faces", "waist up", "over one figure's shoulder" or "in profile" (`deals.jsonl` and `deal.py`);
+   - then write the 1,853 events not in `out/`, the 274 gifts not in `out/p3.jsonl`, the 225 faction stories (`BRIEF-FACTIONS.md`, to `v5/src/engine/data/faction-events.json`); rewrite `out/p1`, `p2` by the new rules (their old scenes are still, a few stories sad); give the thrall pilots of `out-thralls/` their place in the list (T01-T08 are new events with one telling each; the N ones lack three tellings).
+   - Opus writers, about 30 events each, each batch through `check.py` and read by the lead before the next ones start.
 5. Variety checks (`check.py`; races even, orc women at half, point 1655), then a table with samples for the designer.
 6. The pictures, Codex only.
 

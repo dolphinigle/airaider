@@ -125,7 +125,7 @@ The designer's six steps (point 1652), in order; none starts before the one abov
 
 1. The pictures already drawn stay as placeholders.
 2. Draft the additional events, doubling the list (about 1,893 new), so a playthrough rarely shows one twice.
-3. A pilot of about 20 with pictures and stories, as an artifact; iterate until the designer's OK.
+3. A pilot of about 20 with pictures and stories, as an artifact; iterate until the designer's OK. **Done (point 1675).**
 4. The concepts: four (picture concept, text) pairs an event (all men, all women, two mixed), each with its own place, tone and kind of moment, as if they were four different events.
 5. The variety checks (places spread evenly and so on), then a table with samples for the designer to check.
 6. Only then the pictures, on the Codex subscription only (point 1653: never the Batch or direct API).
@@ -137,7 +137,7 @@ The designer's six steps (point 1652), in order; none starts before the one abov
 - **Races (point 1655):** the nine races even among the people shown, men and women each, orc women at half; dealt by `deal.py`, counted by `check.py`.
 - **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks. `deal_gifts.py`, `BRIEF-GIFTS.md`.
 - **Factions' first times (point 1657):** 90 queued events, 225 stories: `deal_factions.py`, `BRIEF-FACTIONS.md`, `events/firsts.ts`. Built with a plain fact line; stories to `data/faction-events.json`.
-- **One writing phase (point 1660):** no more event text until the principles are settled (the pilot's OK); then all of it together.
+- **One writing phase (point 1660):** no more event text until the principles are settled (the pilot's OK: given, point 1675); now all of it together.
 - **Scenes show the act (point 1658):** scene-art.md rule 6.
 - **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there (its trigger is to build). The condition is specific, and normal play surely meets it.
