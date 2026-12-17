@@ -1,0 +1,651 @@
+{
+ "orc-man-two-handed-heavy": {
+  "kind": "merc",
+  "table": "orc-man",
+  "job": "Two-handed heavy (Melee fighting style)",
+  "height": [
+   170,
+   200
+  ],
+  "looks": [
+   {
+    "id": "orc-man-two-handed-heavy-1",
+    "body": "bara",
+    "moment": "combat",
+    "hour": "in the morning",
+    "weather": "dusty",
+    "place": {
+     "id": "quest/sanctum/eldritch",
+     "name": "The forbidden library",
+     "where": "battle",
+     "family": "forbidden-library",
+     "words": "shelves without end; tentacles from cracks, staring eyes, warped stone, violet glow"
+    },
+    "clothingFamily": "skintight",
+    "leadArchetypes": [
+     {
+      "name": "paper tiger",
+      "what": "Loud and threatening until someone calls their bluff.",
+      "temperament": "Fearful"
+     },
+     {
+      "name": "hero worshipper",
+      "what": "Idolises someone they look up to and copies everything they do, down to the way they talk.",
+      "temperament": "Devoted"
+     }
+    ],
+    "bulge": "large"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-2",
+    "body": "bara",
+    "moment": "work",
+    "hour": "at night by lamp or fire",
+    "weather": "clear",
+    "place": {
+     "id": "quest/caves-undercity/constructs",
+     "name": "The deep mine",
+     "where": "battle",
+     "family": "deep-mine",
+     "words": "rails, ore carts and drills still turning; brass gears, steam pipes, scorch marks, broken automatons"
+    },
+    "clothingFamily": "revealing",
+    "leadArchetypes": [
+     {
+      "name": "inudere",
+      "what": "Eager, loyal and affectionate as a puppy; lives for praise and a pat on the head.",
+      "temperament": "Masochistic"
+     },
+     {
+      "name": "brainwashed",
+      "what": "Conditioned long ago to serve; blank, calm and obedient, with a fixed smile and stock phrases.",
+      "temperament": "Brainwashed"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-3",
+    "body": "hunk",
+    "moment": "quiet",
+    "hour": "at noon",
+    "weather": "fog",
+    "place": {
+     "id": "quest/settlement/demons",
+     "name": "The possessed town",
+     "where": "battle",
+     "family": "possessed-town",
+     "words": "sigils on the doors, houses burning from within; hellfire braziers, chains, charred ground, red sigils",
+     "lettering": [
+      "sigils"
+     ]
+    },
+    "clothingFamily": "skimpy",
+    "leadArchetypes": [
+     {
+      "name": "smooth talker",
+      "what": "Silver-tongued and charming; could sell you your own boots.",
+      "temperament": "Charmer"
+     },
+     {
+      "name": "airhead",
+      "what": "Dreamy, sunny and empty-headed; blunders through life on pure luck.",
+      "temperament": "Cheerful survivor"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-4",
+    "body": "mature",
+    "moment": "combat",
+    "hour": "at dusk",
+    "weather": "clear",
+    "place": {
+     "id": "ev/pasture-3",
+     "name": "The silk house",
+     "where": "fort",
+     "family": "silk-house",
+     "words": "Narrow warm room of stacked bamboo trays heaped with mulberry leaves, thousands of white cocoons, shining skeins of raw silk overhead, a steaming copper basin"
+    },
+    "clothingFamily": "uniform, plain",
+    "leadArchetypes": [
+     {
+      "name": "hinedere",
+      "what": "Cynical, sarcastic and condescending; keeps sneering even after warming to you.",
+      "temperament": "Resentful"
+     },
+     {
+      "name": "snob",
+      "what": "Snobbish and dismissive of anyone beneath them, which is everyone.",
+      "temperament": "Captured noble"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-5",
+    "body": "musclegut",
+    "moment": "combat",
+    "hour": "at dawn",
+    "weather": "clear",
+    "place": {
+     "id": "home/tribes",
+     "name": "The Wolfkin' home",
+     "where": "world",
+     "family": "wolfkin-home",
+     "words": "A ring of fur-hung lodges around a great bonfire among snowy pines"
+    },
+    "clothingFamily": "military",
+    "leadArchetypes": [
+     {
+      "name": "lone wolf",
+      "what": "Keeps to themselves, trusts no one, and does things their own way.",
+      "temperament": "Cold"
+     },
+     {
+      "name": "miser",
+      "what": "Stingy to the bone; counts every copper and begrudges every expense.",
+      "temperament": "Resigned"
+     }
+    ],
+    "bulge": "none"
+   },
+   {
+    "id": "orc-man-two-handed-heavy-6",
+    "body": "mature",
+    "moment": "quiet",
+    "hour": "in the afternoon",
+    "weather": "rain",
+    "place": {
+     "id": "quest/caves-undercity/ghosts",
+     "name": "The flooded mine",
+     "where": "battle",
+     "family": "flooded-mine",
+     "words": "a collapsed gallery, lamps moving under the water; cold mist, drifting lights, toppled candles, frost on stone"
+    },
+    "clothingFamily": "non-revealing, body-hugging",
+    "leadArchetypes": [
+     {
+      "name": "recluse",
+      "what": "Awkward and withdrawn; avoids people but is secretly kind.",
+      "temperament": "Shy"
+     },
+     {
+      "name": "himbo",
+      "what": "Big, handsome, simple and sweet; not bright, but loyal to the bone.",
+      "temperament": "Docile"
+     }
+    ],
+    "bulge": "none"
+   }
+  ],
+  "kept": []
+ },
+ "easterner-woman-cooking": {
+  "kind": "merc",
+  "table": "easterner-woman",
+  "job": "Cooking (work skill)",
+  "height": [
+   155,
+   172
+  ],
+  "looks": [
+   {
+    "id": "easterner-woman-cooking-1",
+    "body": "curvy",
+    "moment": "combat",
+    "hour": "in the afternoon",
+    "weather": "clear",
+    "place": {
+     "id": "ev/around-24",
+     "name": "The fallen tower",
+     "where": "around",
+     "family": "fallen-tower",
+     "words": "Half-collapsed round tower with its floors open like a cut cake, a fireplace hanging in mid-air, a rubble slope, young birches"
+    },
+    "clothingFamily": "military",
+    "leadArchetypes": [
+     {
+      "name": "proud warrior",
+      "what": "Fierce, honourable and proud; lives for glory and a worthy fight.",
+      "temperament": "Defiant"
+     },
+     {
+      "name": "consummate professional",
+      "what": "Precise, unemotional and reliable; does the job right and leaves.",
+      "temperament": "Earnest worker"
+     }
+    ],
+    "dress": "dragonkin"
+   },
+   {
+    "id": "easterner-woman-cooking-2",
+    "body": "slender",
+    "moment": "quiet",
+    "hour": "in the morning",
+    "weather": "cold",
+    "place": {
+     "id": "ev/bath-2",
+     "name": "The great pool",
+     "where": "fort",
+     "family": "great-pool",
+     "words": "Vast white marble hall around a long emerald pool, a double row of columns, gilded lion-head spouts, sea monsters painted across the ceiling"
+    },
+    "clothingFamily": "skimpy",
+    "leadArchetypes": [
+     {
+      "name": "sadist",
+      "what": "Enjoys others' pain and mishaps; toys with people like a cat with mice.",
+      "temperament": "Menacing"
+     },
+     {
+      "name": "haunted veteran",
+      "what": "Grim and steady, but the war never ended for them; old memories still catch them off guard.",
+      "temperament": "Enduring"
+     }
+    ],
+    "dress": "eastern"
+   },
+   {
+    "id": "easterner-woman-cooking-3",
+    "body": "thick",
+    "moment": "work",
+    "hour": "at noon",
+    "weather": "hot",
+    "place": {
+     "id": "ev/town-58",
+     "name": "The duelling cloister",
+     "where": "town",
+     "family": "duelling-cloister",
+     "words": "Square green-stone cloister around a chalked duelling circle, twisted twin columns, racks of thin rapiers, a surgeon's basin, sword cuts in the pillars, orange trees"
+    },
+    "clothingFamily": "armored",
+    "leadArchetypes": [
+     {
+      "name": "kuudere",
+      "what": "Cool, blunt and unreadable; shows care in quiet deeds, never words.",
+      "temperament": "Cold"
+     },
+     {
+      "name": "yandere",
+      "what": "Sweet and devoted until someone threatens their beloved, then violently possessive.",
+      "temperament": "Obsessive"
+     }
+    ],
+    "dress": "western"
+   },
+   {
+    "id": "easterner-woman-cooking-4",
+    "body": "curvy",
+    "moment": "work",
+    "hour": "at night by lamp or fire",
+    "weather": "ashfall",
+    "place": {
+     "id": "quest/wastes/zombies",
+     "name": "The sunstamp necropolis",
+     "where": "battle",
+     "family": "sunstamp-necropolis",
+     "words": "an uncovered desert mortuary cemetery where heat cracked the painted casket stamps; sun-black pottery faces, cracked red seals, rusted burner slits",
+     "lettering": [
+      "seals"
+     ]
+    },
+    "clothingFamily": "non-revealing, body-hugging",
+    "leadArchetypes": [
+     {
+      "name": "superstitious",
+      "what": "Reads omens in everything and fears every unlucky sign.",
+      "temperament": "Serene"
+     },
+     {
+      "name": "idealist",
+      "what": "Believes the best of people and the world, far more than is wise.",
+      "temperament": "Cheerful survivor"
+     }
+    ],
+    "dress": "eastern"
+   },
+   {
+    "id": "easterner-woman-cooking-5",
+    "body": "slender",
+    "moment": "quiet",
+    "hour": "at dusk",
+    "weather": "cold",
+    "place": {
+     "id": "quest/ruins/inquisitors",
+     "name": "The burned city",
+     "where": "battle",
+     "family": "burned-city",
+     "words": "a city put to the torch; pyres, gibbets, holy banners, burned books"
+    },
+    "clothingFamily": "skintight",
+    "leadArchetypes": [
+     {
+      "name": "brainwashed",
+      "what": "Conditioned long ago to serve; blank, calm and obedient, with a fixed smile and stock phrases.",
+      "temperament": "Brainwashed"
+     },
+     {
+      "name": "inudere",
+      "what": "Eager, loyal and affectionate as a puppy; lives for praise and a pat on the head.",
+      "temperament": "Masochistic"
+     }
+    ],
+    "dress": "eastern"
+   }
+  ],
+  "kept": []
+ },
+ "wolfkin-man-thrall-mining": {
+  "kind": "thrall",
+  "table": "wolfkin-man",
+  "job": "Mining (top skill of a thrall)",
+  "height": [
+   170,
+   198
+  ],
+  "looks": [
+   {
+    "id": "wolfkin-man-thrall-mining-1",
+    "body": "hunk",
+    "moment": "work",
+    "hour": "at dawn",
+    "weather": "rain",
+    "place": {
+     "id": "ev/warehouse-3",
+     "name": "The buried jars",
+     "where": "fort",
+     "family": "buried-jars",
+     "words": "Rows of huge clay jars sunk to their necks in the ground, red wax seals, rope handles, a low curved mud ceiling, long dipping ladles",
+     "lettering": [
+      "seals"
+     ]
+    },
+    "leadDispositions": [
+     "Content in slavery",
+     "Cheerful survivor"
+    ],
+    "ragsCut": "open",
+    "restraints": {
+     "weight": "very light",
+     "pieces": [
+      "a frayed cord tied round one wrist"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "very light",
+    "bulge": "none",
+    "hair": "no hair, fur only"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-2",
+    "body": "bara",
+    "moment": "work",
+    "hour": "in the morning",
+    "weather": "hot",
+    "place": {
+     "id": "ev/around-62",
+     "name": "The rope walk",
+     "where": "around",
+     "family": "rope-walk",
+     "words": "Endlessly long, narrow timber shed vanishing to a point, pale hemp strands stretched its whole length, toothed hooks, twisting cranks, tar kettles, coils like sleeping snakes"
+    },
+    "leadDispositions": [
+     "Docile",
+     "Schemer"
+    ],
+    "ragsCut": "covered",
+    "restraints": {
+     "weight": "heavy",
+     "pieces": [
+      "a harness of rawhide straps and iron rings over the chest and back",
+      "a loose iron collar hanging low on the collarbones, a short chain hanging from it, a ring at its front"
+     ],
+     "signature": "a harness of rawhide straps and iron rings over the chest and back"
+    },
+    "restraintWeight": "heavy",
+    "bulge": "none",
+    "hair": "hair in a colour apart from the fur"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-3",
+    "body": "bara",
+    "moment": "quiet",
+    "hour": "at night by lamp or fire",
+    "weather": "cold",
+    "place": {
+     "id": "ev/fort-15",
+     "name": "The flagpole",
+     "where": "fort",
+     "family": "flagpole",
+     "words": "Tall iron flagpole on a stone base in front of the main hall, the company's banner cracking at the top, halyards slapping, a drum and a horn at its foot"
+    },
+    "leadDispositions": [
+     "Devoted",
+     "Shy"
+    ],
+    "ragsCut": "bare",
+    "restraints": {
+     "weight": "light",
+     "pieces": [
+      "a pair of iron cuffs with no chain"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "light",
+    "bulge": "large",
+    "hair": "no hair, fur only"
+   },
+   {
+    "id": "wolfkin-man-thrall-mining-4",
+    "body": "hunk",
+    "moment": "work",
+    "hour": "at noon",
+    "weather": "snowfall",
+    "place": {
+     "id": "ev/trpit-3",
+     "name": "The beast gate",
+     "where": "fort",
+     "family": "beast-gate",
+     "words": "Underground ramp hewn through rough brown rock, a spiked portcullis at the top, deep claw marks along the walls, a rail of meat hooks, gnawed shields"
+    },
+    "leadDispositions": [
+     "Masochistic",
+     "Perfectly trained"
+    ],
+    "ragsCut": "fitted",
+    "restraints": {
+     "weight": "heavy",
+     "pieces": [
+      "a cross-chain: one chain over one shoulder and under the other arm"
+     ],
+     "signature": "a cross-chain: one chain over one shoulder and under the other arm"
+    },
+    "restraintWeight": "heavy",
+    "bulge": "none",
+    "hair": "no hair, fur only"
+   }
+  ],
+  "kept": [
+   {
+    "id": "wolfkin-man-thrall-mining-5",
+    "body": "bear",
+    "moment": "quiet",
+    "hour": "at dusk",
+    "weather": "storm",
+    "place": {
+     "id": "ev/town-43",
+     "name": "The toll tunnel",
+     "where": "town",
+     "family": "toll-tunnel",
+     "words": "Mountain road swallowed by a horseshoe brick arch shaped as a screaming face, coin chute in its tongue, striped barrier, hanging lanterns, weathered warning plaques"
+    },
+    "leadDispositions": [
+     "Broken will",
+     "Resentful"
+    ],
+    "restraintWeight": "middle",
+    "bulge": "none"
+   }
+  ]
+ },
+ "southerner-woman-thrall-melee": {
+  "kind": "thrall",
+  "table": "southerner-woman",
+  "job": "Melee (top skill of a combat thrall: a gladiator; work is gladiator drills)",
+  "height": [
+   155,
+   180
+  ],
+  "looks": [
+   {
+    "id": "southerner-woman-thrall-melee-1",
+    "body": "athletic",
+    "moment": "combat",
+    "hour": "in the afternoon",
+    "weather": "wind",
+    "place": {
+     "id": "ev/town-11",
+     "name": "The gabled square",
+     "where": "town",
+     "family": "gabled-square",
+     "words": "Square of tall dark-red brick houses with white stepped gables, a clock with moving knights, a stone market cross, red cobbles"
+    },
+    "leadDispositions": [
+     "Captured noble",
+     "Dramatic"
+    ],
+    "ragsCut": "open",
+    "restraints": {
+     "weight": "light",
+     "pieces": [
+      "a pair of rawhide wrist cuffs tied with cord, no chain"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "light",
+    "heritage": "mediterranean",
+    "skin": "olive"
+   },
+   {
+    "id": "southerner-woman-thrall-melee-2",
+    "body": "slender",
+    "moment": "work",
+    "hour": "at dusk",
+    "weather": "snowfall",
+    "place": {
+     "id": "ev/salon-2",
+     "name": "The chandelier ballroom",
+     "where": "fort",
+     "family": "chandelier-ballroom",
+     "words": "Oval ballroom beneath dozens of dripping crystal chandeliers, silver walls, a glossy black floor doubling every light, a curved balcony for musicians"
+    },
+    "leadDispositions": [
+     "Cheerful survivor",
+     "Schemer"
+    ],
+    "ragsCut": "fitted",
+    "restraints": {
+     "weight": "light",
+     "pieces": [
+      "a loose rawhide collar hanging low on the collarbones"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "light",
+    "heritage": "mediterranean",
+    "skin": "olive"
+   },
+   {
+    "id": "southerner-woman-thrall-melee-3",
+    "body": "curvy",
+    "moment": "quiet",
+    "hour": "at night by lamp or fire",
+    "weather": "hot",
+    "place": {
+     "id": "ev/near-9",
+     "name": "The glacier mouth",
+     "where": "around",
+     "family": "glacier-mouth",
+     "words": "Enormous blue ice cave at a glacier's foot, rippled glassy ceiling, milky river rushing out, boulders trapped overhead, a frozen mammoth tusk in the wall"
+    },
+    "leadDispositions": [
+     "Charmer",
+     "Defiant"
+    ],
+    "ragsCut": "open",
+    "restraints": {
+     "weight": "middle",
+     "pieces": [
+      "iron manacles joined by a short chain"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "middle",
+    "heritage": "desert",
+    "skin": "brown"
+   },
+   {
+    "id": "southerner-woman-thrall-melee-4",
+    "body": "curvy",
+    "moment": "combat",
+    "hour": "at noon",
+    "weather": "cold",
+    "place": {
+     "id": "quest/wilderness/cultists",
+     "name": "The standing stones",
+     "where": "battle",
+     "family": "standing-stones",
+     "words": "a ritual circle in the woods; candle rings, ritual circles, robed effigies, altars"
+    },
+    "leadDispositions": [
+     "Cold",
+     "Gagged obedient"
+    ],
+    "ragsCut": "bare",
+    "restraints": {
+     "weight": "very light",
+     "pieces": [
+      "a frayed cord tied round one wrist",
+      "a cloth gag"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "very light",
+    "heritage": "beach",
+    "skin": "tanned"
+   },
+   {
+    "id": "southerner-woman-thrall-melee-5",
+    "body": "athletic",
+    "moment": "work",
+    "hour": "in the morning",
+    "weather": "hot",
+    "place": {
+     "id": "ev/around-29",
+     "name": "The crossroads",
+     "where": "around",
+     "family": "crossroads",
+     "words": "Bare brown heath where five rutted dirt roads meet, a signpost with many arms, a boulder painted with arrows, an empty iron gibbet"
+    },
+    "leadDispositions": [
+     "Resentful",
+     "Enduring"
+    ],
+    "ragsCut": "bare",
+    "restraints": {
+     "weight": "middle",
+     "pieces": [
+      "wrists bound together with rough rope"
+     ],
+     "signature": ""
+    },
+    "restraintWeight": "middle",
+    "heritage": "beach",
+    "skin": "tanned"
+   }
+  ],
+  "kept": []
+ }
+}

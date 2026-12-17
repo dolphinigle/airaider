@@ -1,0 +1,259 @@
+{
+ "plan": [
+  "PLAN: 1 tight-clad bara mid-lunge with a greatsword at a tentacle, roaring but wide-eyed (thrust or lunge) · 2 bare-chested bara hauling a loaded ore cart by its chain, beaming back for praise, maul in the cart (haul carry or drag) · 3 loinclothed hunk leaning on his grounded great axe, fixing his hair in the blade (lean) · 4 grey-streaked uniformed elder in a level sweep of a long warhammer through a tray stack, sneering (side swing) · 5 big-bellied soldier catching a blow on a war flail's haft held crosswise, boots skidding in snow (brace or block) · 6 sweater-clad elder sitting on a toppled cart feeding crumbs to a cave rat, bardiche beside him (sit). Six different shapes, no overhead. With the scenery hidden there are still six stories: a bluffer copying his hero, an eager drudge, a vain charmer, a sneering aristocrat, a stingy loner holding his ground, and a shy gentle giant."
+ ],
+ "rows": [
+  {
+   "id": "orc-man-two-handed-heavy-1",
+   "name": "Bluffing Greatsword Copycat",
+   "twist": "Roars like the war-chief he idolises and copied down to the scar paint, and is terrified the whole time",
+   "personality": "Loud, boastful and brittle; quotes his hero's battle cries word for word and sweats when anyone tests them",
+   "archetypes": [
+    "paper tiger",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "A broad orc face with mossy green skin, short lower tusks, a heavy brow, white scar paint copied in three stripes over one cheek, a black topknot, amber eyes that go wide too easily",
+   "bodyText": "Bara build: huge rounded shoulders, a deep sculpted chest and sharp abs, thick arms, mossy green skin",
+   "heightCm": 192,
+   "clothes": "A sleeveless black sealskin jerkin laced skintight up the sides, clinging to every ridge of his chest and abs; skintight black wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; crimson wraps on the forearms; knee-high boots with silver buckles",
+   "clothingSubtype": "skintight sealskin and wool, a copied hero's war colours",
+   "kit": "A long zweihänder greatsword with a silver-wrapped grip and a crimson tassel on the pommel, a copy of his hero's",
+   "variant": "zweihänder greatsword",
+   "work": "Tanner: scraping a stretched hide in long strokes, then rubbing oil into it with the heel of his hand",
+   "palette": [
+    [
+     "midnight black",
+     "#1b1a22"
+    ],
+    [
+     "blood crimson",
+     "#a3192b"
+    ],
+    [
+     "buckle silver",
+     "#c0c4cc"
+    ]
+   ],
+   "pose": "Mid-lunge, right leg driving forward, both hands on the zweihänder's grip thrusting its point straight into a writhing tentacle; mouth wide in a war roar, eyes wide with fright, crimson tassel flying, his weight committed past the point of no return",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, dusty, in The forbidden library: shelves without end; tentacles from cracks, staring eyes, warped stone, violet glow. Dust hangs in the air between the leaning shelves, blank torn pages lie across the warped floor, and a pale tentacle is pierced by the blade's point. Violet glow from the cracks runs up the sheen of his tight jerkin and along the steel.",
+   "faces": [
+    "Jaw set in a stern scowl, amber eyes on the viewer, scar paint crisp",
+    "Puffed-up grin with tusks bared, chin high, eyes on the viewer like a war-chief",
+    "Roaring at the viewer, brow crushed down, veins standing on his neck",
+    "Eyes huge, mouth open, sweat on his brow, scar paint smudged, looking at the viewer"
+   ]
+  },
+  {
+   "id": "orc-man-two-handed-heavy-2",
+   "name": "Eager Cart-Hauling Maulman",
+   "twist": "Trained from boyhood to haul and smile, he still turns round after every load hoping someone says good boy",
+   "personality": "Sunny, obedient and puppy-keen; answers in stock phrases and glows at any praise",
+   "archetypes": [
+    "inudere",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "A round-jawed orc face with dark olive-green skin, small upturned tusks, a fixed bright smile, a shaved head with a short black braid at the nape, eager hazel eyes",
+   "bodyText": "Bara build: massive chest and shoulders, sharply carved abs, thick thighs, dark olive-green skin with a sheen of sweat",
+   "heightCm": 186,
+   "clothes": "Bare chest crossed by two rust-dyed straps meeting at a brass ring over the sternum; a short soot-brown wrap kilt slit high on one thigh; heavy brass-studded wrist cuffs; ankle wraps and sandals",
+   "clothingSubtype": "revealing strap harness and short kilt",
+   "kit": "A heavy iron-headed long maul, its haft bound in rust-dyed cord, and a small brass oil lamp hooked to his strap",
+   "variant": "iron long maul",
+   "work": "Miner and hauler: leaning into a loaded cart's chain to drag it, then heaving the maul to split a stubborn ore block",
+   "palette": [
+    [
+     "rust orange",
+     "#b5541c"
+    ],
+    [
+     "soot brown",
+     "#3e2c22"
+    ],
+    [
+     "polished brass",
+     "#c9a03c"
+    ]
+   ],
+   "pose": "Leaning hard into a hauling chain looped over his chest, both hands gripping it, thighs straining, dragging an ore cart heaped with rock, the maul's haft jutting from the load; head turned back over his shoulder, beaming hopefully toward the viewer",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamp and fire, clear, in The deep mine: rails, ore carts and drills still turning; brass gears, steam pipes, scorch marks, broken automatons. The iron rails run under the loaded cart he drags, and a broken automaton slumps beside the track. Lamp and furnace light glint gold off the brass pipes and pool warm on his sweating chest and shoulders.",
+   "faces": [
+    "Bright fixed smile, eyes on the viewer, waiting",
+    "Huge happy grin, tusks showing, head tilted, eyes shining at the viewer",
+    "Smile gone flat, brows hard and low, staring at the viewer",
+    "Startled wide eyes, ears flushed dark, mouth open in a flustered oh, looking at the viewer"
+   ]
+  },
+  {
+   "id": "orc-man-two-handed-heavy-3",
+   "name": "Golden-Tongued Axe Dandy",
+   "twist": "Could talk a demon out of its own fire and would rather check his hair while the town burns",
+   "personality": "Charming, breezy and blissfully unbothered; luck covers what wit doesn't",
+   "archetypes": [
+    "smooth talker",
+    "airhead"
+   ],
+   "changed": "",
+   "face": "A handsome orc face with jade-green skin, neat ivory tusks capped in gold, a strong chin, long glossy black hair worn loose, heavy-lidded turquoise eyes and an easy half-smile",
+   "bodyText": "Hunk build: broad shoulders, a firm chest and defined abs, long strong legs, jade-green skin oiled to a shine",
+   "heightCm": 188,
+   "clothes": "A cream linen loincloth with a long fringed front panel on a gold-plated belt; a single gold-trimmed cream half-cape pinned at one shoulder; turquoise-beaded gold arm rings and anklets; laced sandals",
+   "clothingSubtype": "skimpy loincloth and half-cape, a merchant prince's finery",
+   "kit": "A broad double-bitted great axe with a polished mirror-bright head and a gold-banded haft",
+   "variant": "double-bitted great axe",
+   "work": "Market trader: fanning bolts of cloth across a stall, then pressing a closed deal with a two-handed handshake",
+   "palette": [
+    [
+     "gilt gold",
+     "#d4a437"
+    ],
+    [
+     "linen cream",
+     "#efe3c6"
+    ],
+    [
+     "turquoise",
+     "#2aa39a"
+    ]
+   ],
+   "pose": "Hip cocked, holding the great axe up at chest height by its haft in one hand, the other hand smoothing back his hair while he admires himself in the mirror-bright blade, face in three-quarter view; a satisfied smile, half-cape trailing",
+   "shape": "lean",
+   "setting": "At noon, in fog, in The possessed town: red painted rings on the doors, houses burning from within; hellfire braziers, chains, charred ground. Thin fog drifts between the burning houses, a brazier stands at his side and loose chains lie across the charred ground at his feet. Red firelight through the fog washes across his oiled skin and flashes in the polished axe head.",
+   "faces": [
+    "Easy half-smile, heavy-lidded eyes on the viewer",
+    "Dazzling grin, gold tusk caps gleaming, one brow up at the viewer",
+    "Smile dropped, jaw tight, glaring at the viewer through loose hair",
+    "Jaw dropped, cheeks darkening, one hand flown to his cheek, straight at the viewer"
+   ]
+  },
+  {
+   "id": "orc-man-two-handed-heavy-4",
+   "name": "Disdainful Old Hammer Steward",
+   "twist": "A deposed clan lord's steward who fights in a pressed coat and calls every enemy a peasant",
+   "personality": "Sarcastic, condescending and fastidious; his sneers soften only for the few he deems worthy",
+   "archetypes": [
+    "hinedere",
+    "snob"
+   ],
+   "changed": "",
+   "face": "A long, lined orc face with grey-green skin, worn yellowed tusks, a hawkish nose, iron-grey hair slicked back into a short queue, a clipped grey moustache, cold pale-grey eyes under a lifted brow",
+   "bodyText": "Mature build: still broad and strong, heavy shoulders, a thickened waist, veined forearms, grey-green skin",
+   "heightCm": 181,
+   "clothes": "A high-collared charcoal wool steward's coat, plain and fitted, buttoned to the throat with plum-cloth-covered buttons; ivory cravat; charcoal fitted trousers; polished black riding boots; ivory gloves",
+   "clothingSubtype": "plain household uniform, a lord's steward",
+   "kit": "A long-hafted warhammer with a square steel head and back spike, its haft wrapped in plum cloth",
+   "variant": "long-hafted warhammer",
+   "work": "Quartermaster: tallying sacks with a stylus, then hefting each sack onto the scale with a disdainful shove",
+   "palette": [
+    [
+     "charcoal",
+     "#33363d"
+    ],
+    [
+     "dusky plum",
+     "#5e2f5a"
+    ],
+    [
+     "ivory",
+     "#f0ead6"
+    ]
+   ],
+   "pose": "Mid level sweep, hips turned, both gloved hands driving the warhammer flat and low through a stack of trays, white cocoons bursting out around the head; chin lifted, lip curled in a sneer, coat tails swinging",
+   "shape": "side swing",
+   "setting": "At dusk, clear, in The silk house: Narrow warm room of stacked bamboo trays heaped with mulberry leaves, thousands of white cocoons, shining skeins of raw silk overhead, a steaming copper basin. A tray stack splits around the hammer head, and green leaves and cocoons scatter mid-air. Warm dusk light through the slatted wall glows off the copper basin and catches the shining silk skeins and the wool of his coat.",
+   "faces": [
+    "Brow lifted, lip faintly curled, cold eyes on the viewer",
+    "Thin, smug grin under the moustache, chin up at the viewer",
+    "Teeth bared around worn tusks, glaring at the viewer down his nose",
+    "Eyes wide, moustache bristling, cravat askew, sputtering at the viewer"
+   ]
+  },
+  {
+   "id": "orc-man-two-handed-heavy-5",
+   "name": "Stingy Lone Flail Sergeant",
+   "twist": "A deserter who kept his regimental coat because a new one costs coin, and holds every line alone",
+   "personality": "Taciturn, cold and resigned; counts every copper twice and trusts nobody with his back",
+   "archetypes": [
+    "lone wolf",
+    "miser"
+   ],
+   "changed": "",
+   "face": "A blunt square orc face with deep forest-green skin, thick chipped tusks, a broken nose, a shaved scalp with a dark stubble crest, a short black beard, narrowed dark-brown eyes",
+   "bodyText": "Musclegut build: big muscles with a big round belly, massive arms and thighs, a thick neck, deep forest-green skin",
+   "heightCm": 196,
+   "clothes": "A faded regimental-blue infantry coat with fox-orange cuffs and tarnished buttons, worn open over his bare chest and round belly; pine-green wool trousers bloused into fur-topped boots; a broad crossbelt; a tightly tied coin purse on his belt",
+   "clothingSubtype": "military infantry coat worn open",
+   "kit": "A two-handed war flail: a long ash haft, a short chain and a spiked iron ball",
+   "variant": "two-handed war flail",
+   "work": "Trapper: setting a snare in the snow, then skinning the catch with short practised cuts",
+   "palette": [
+    [
+     "regimental blue",
+     "#2b3f6b"
+    ],
+    [
+     "fox orange",
+     "#c46a2b"
+    ],
+    [
+     "pine green",
+     "#2f5a3a"
+    ]
+   ],
+   "pose": "Braced low with both boots skidding in the snow, both hands holding the flail's haft crosswise over his head to catch an enemy's axe coming down from the top frame edge onto the haft, the chained ball swinging loose; belly forward, coat flaring, teeth gritted, eyes cold and steady",
+   "shape": "brace or block",
+   "setting": "At dawn, clear, in The Wolfkin' home: A ring of fur-hung lodges around a great bonfire among snowy pines. Trampled snow churns at his feet, a broken spear shaft lies before him and the bonfire burns low behind him. Pink dawn light from the sky and orange bonfire light meet on his belly and along the iron ball.",
+   "faces": [
+    "Flat, cold stare at the viewer, beard set",
+    "Rare stingy smirk, one tusk showing, eyes on the viewer",
+    "Snarling at the viewer, brows crushed, nostrils flared",
+    "Eyes wide, clutching his purse strap, flustered and caught out, looking at the viewer"
+   ]
+  },
+  {
+   "id": "orc-man-two-handed-heavy-6",
+   "name": "Gentle Old Bardiche Hermit",
+   "twist": "A giant old woodsman who hides from crowds and shares his bread with whatever small thing finds him",
+   "personality": "Shy, slow-spoken and sweet; not clever, utterly loyal, kind when no one is looking",
+   "archetypes": [
+    "recluse",
+    "himbo"
+   ],
+   "changed": "",
+   "face": "A big soft-featured orc face with sage-grey-green skin, short rounded tusks, a wide flat nose, a long white-streaked brown beard, shaggy brown hair over gentle teal eyes",
+   "bodyText": "Mature build: huge, heavy-boned and strong, a broad chest gone a little soft, big hands, sage-grey-green skin",
+   "heightCm": 199,
+   "clothes": "A high-necked moss-green knitted wool sweater, long-sleeved and hugging his chest and arms; fitted oatmeal wool trousers; tall oiled wading boots; a teal scarf",
+   "clothingSubtype": "non-revealing body-hugging knitwear, a woodsman's",
+   "kit": "A long-bladed bardiche with a crescent axe head on a tall haft, a heel of rye bread",
+   "variant": "crescent bardiche",
+   "work": "Woodcutter: setting a log on the block, then splitting it with one long downward draw of the bardiche",
+   "palette": [
+    [
+     "moss green",
+     "#5a6b3a"
+    ],
+    [
+     "oatmeal",
+     "#cdbb94"
+    ],
+    [
+     "deep teal",
+     "#1f4e5a"
+    ]
+   ],
+   "pose": "Sitting hunched on a toppled ore cart, knees wide, one big hand holding out a palm of crumbs to a pale cave rat perched on his knee, the other cradling the bread; head tipped down toward the rat, face in three-quarter view and readable, a small shy smile, the bardiche leaning beside him",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, in The flooded mine: a collapsed gallery, lamps moving under the water; cold mist, drifting lights, toppled candles, frost on stone. Rain falls through a broken shaft above onto the black water, and he sits on the toppled cart beside it. Pale shaft light and the lamps' glow under the water light his sweater and beard in cold teal.",
+   "faces": [
+    "Quiet shy look at the viewer from under his hair",
+    "Warm bashful grin, tusks showing, eyes creased at the viewer",
+    "Brows knotted, jaw set, a protective glare at the viewer",
+    "Eyes round, cheeks darkening, hunched up, flustered and looking at the viewer"
+   ]
+  }
+ ]
+}

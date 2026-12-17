@@ -1,0 +1,239 @@
+{
+ "plan": [
+  "PLAN: (1) cheerful pit-sinker kneeling between the buried jars, tapping a chisel into clay: kneel or crouch. (2) docile-looking bara leaning into hide traces, dragging an ore sledge down the rope walk, eyes sly: haul carry or drag. (3) shy, devoted bara alone at the flagpole at night, lamp in hand, shoulder against the pole: lean. (4) grinning masochist driving a pry bar into a rock seam on the beast-gate ramp, chain biting his chest: thrust or lunge. (5, kept) sit. No shape repeats and there is no overhead. With the scenery hidden, the five still tell different stories: a sunny crouched craftsman, a straining schemer, a lamplit night watcher, a full-body shove of glad effort, and a slumped, glaring grudge-holder."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man-thrall-mining-5",
+   "name": "Wolfkin fallen tollmaster coal-hauler",
+   "twist": "A former toll guard captain who once took coin at this very tunnel, now hauling coal through it in chains, hollow-eyed but still nursing an old grudge",
+   "personality": "Quiet and spent, obeys without a fight, yet mutters bitter curses about the man who sold him and stares too long at guards' backs",
+   "archetypes": [
+    "Broken will",
+    "Resentful"
+   ],
+   "changed": "",
+   "face": "Wolf head with dark umber-brown fur, a tan muzzle and throat, heavy brows of thick fur, a grey-shot jaw, dull deep-green eyes, ears drooping sideways; usual expression a sunken scowl, eyes shadowed",
+   "bodyText": "bear furry build, huge and heavy, thick arms and a broad soft-muscled belly, dark umber fur with a tan chest and belly, a thick shaggy tail hanging low, wet and matted",
+   "heightCm": 195,
+   "clothes": "A ragged faded-indigo wool blanket worn as a short cloak, knotted at one shoulder, falling open over his bare chest and belly; long dull-grey wool trousers torn at the knees, tied with cord; bare feet; a faded red woollen scarf knotted at his throat",
+   "clothingSubtype": "ragged cloak and trousers",
+   "kit": "an iron coal shovel, a sack of coal, a hanging tin lantern",
+   "work": "Mining: digs and hauls coal from the fort's seams; drives the shovel into the face, then heaves the full sack onto his shoulder",
+   "palette": [
+    [
+     "umber fur",
+     "#4a3222"
+    ],
+    [
+     "faded indigo",
+     "#3e4a66"
+    ],
+    [
+     "scarf red",
+     "#b0302a"
+    ]
+   ],
+   "before": "A toll guard captain who held this mountain road for its lord",
+   "keepsake": "a bright red woollen scarf from his old guard post, knotted round his neck",
+   "jobPiece": "black coal dust ground into his paws and up his forearms",
+   "restraint": "rough rawhide wrist cuffs tied with cord, linked by a short iron chain, and a loose iron collar hanging low on his collarbones with a dangling ring",
+   "signature": "",
+   "pose": "Hunched sitting on a coal sack against the wall, shovel leaned beside him, his bound wrists resting in his lap and the short chain sagging between them; shoulders slumped, ears drooped, but his eyes slide sideways in a long smouldering glare from under heavy brows, one fist clenched on the red scarf",
+   "setting": "At dusk, in storm, in The toll tunnel: mountain road swallowed by a horseshoe brick arch shaped as a screaming face, coin chute in its tongue, striped barrier, hanging lanterns, blank weathered plaques. He shelters just inside the arch beside the striped barrier, the coal sack under him, rain sheeting past the entrance; the hanging lanterns throw swaying amber light over his wet umber fur and the red scarf, cold storm-blue dusk behind",
+   "faces": [
+    "Ears drooped, eyes dull and sunken, mouth set",
+    "A rare crooked grin, bitter but real, one fang showing",
+    "Ears flat, lip curled, eyes burning with old hatred",
+    "Ears jerked up, eyes wide and startled, a flustered huff steaming from his muzzle"
+   ],
+   "shape": "sit",
+   "variant": "coal shovel",
+   "kept": true
+  },
+  {
+   "id": "wolfkin-man-thrall-mining-1",
+   "name": "Wolfkin sunny jar-pit sinker",
+   "twist": "A former river ferryman who treats digging pits for the company's storage jars as honest work and has decided captivity is just a steadier wage without the coin",
+   "personality": "Warm, easygoing and chatty, quick to grin, finds something good in every shift and means it",
+   "archetypes": [
+    "Content in slavery",
+    "Cheerful survivor"
+   ],
+   "changed": "",
+   "face": "A wolf head with tawny-gold fur, a cream muzzle and throat, bright hazel eyes, tall alert ears with one nicked tip, an easy open grin with a flash of fang",
+   "bodyText": "A hunk furry build: broad shoulders, firm defined chest and arms, flat hard stomach; tawny-gold fur all over with a lighter cream chest and belly, a full gold brush tail",
+   "heightCm": 178,
+   "clothes": "An open-fronted sleeveless linen vest hanging loose off the shoulders and showing the whole cream chest and stomach; knee-length sackcloth breeches rolled at the hem and tied with twine at the waist; bare clawed feet",
+   "clothingSubtype": "open thrall rags, ferryman's touch",
+   "kit": "A short-hafted iron hammer, a flat cold chisel, a small clay-stained wicker ore basket",
+   "variant": "hammer and chisel",
+   "work": "Mining: sinking pits in packed clay; he taps the chisel along the pit's edge, then levers out a clean block of clay",
+   "palette": [
+    [
+     "saffron yellow",
+     "#E0A526"
+    ],
+    [
+     "tawny gold",
+     "#B07A3A"
+    ],
+    [
+     "clay red",
+     "#8E3B2A"
+    ]
+   ],
+   "before": "A river ferryman who poled travellers across a wide brown river",
+   "keepsake": "A saffron-yellow ferryman's kerchief knotted round his upper arm, still bright",
+   "jobPiece": "Reddish clay dust caked on his knees and forearms",
+   "restraint": "A frayed cord tied round his left wrist, its loose end dangling",
+   "pose": "Down on one knee at the rim of a fresh pit, the other foot planted, leaning in. His left hand holds the chisel to the clay and his right hand taps it with the short hammer at shoulder height. Rain-damp fur, ears up, tail swaying, a wide happy grin at the work",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in The buried jars: Rows of huge clay jars sunk to their necks in the ground, plain red wax seals, rope handles, a low curved mud ceiling, long dipping ladles. A square roof hatch stands open with rain falling through, a half-dug pit and a heap of clay blocks beside him. Grey dawn light from the hatch and a small oil lamp on a jar's neck glow warm on his wet gold fur",
+   "faces": [
+    "Calm and friendly, ears up, soft smile, eyes on the viewer",
+    "Big confident toothy grin, ears perked high, eyes crinkled at the viewer",
+    "Brows down, lips pulled back over his fangs in a growl, ears pinned, glaring at the viewer",
+    "Eyes wide, ears shot straight up, jaw dropped in comic surprise, staring at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man-thrall-mining-2",
+   "name": "Wolfkin copper-maned sledge hauler",
+   "twist": "A former gambling-den dealer who obeys every order without a murmur while quietly counting every hook, guard and gate, waiting for the right hand",
+   "personality": "Soft-spoken and endlessly agreeable on the surface, patient, calculating and privately amused underneath",
+   "archetypes": [
+    "Docile",
+    "Schemer"
+   ],
+   "changed": "",
+   "face": "A wolf head with slate-grey fur, a pale silver muzzle, narrow green-gold eyes, a shaggy deep-copper mane falling over his brow and neck, a scar notching his upper lip, a slight sly curl at the mouth corner",
+   "bodyText": "A bara furry build: massive, heavily muscled chest and shoulders, thick arms, sculpted hard abs, powerful thighs; slate-grey fur all over with a lighter silver chest, a thick grey tail; a deep-copper mane of hair apart from the fur",
+   "heightCm": 194,
+   "clothes": "A long-sleeved faded-indigo sackcloth tunic, sleeves shoved up to the elbows, belted with rope and tight across his huge chest under the harness straps; long loose ash-grey linen trousers tucked into rag-wrapped shins",
+   "clothingSubtype": "covered thrall rags",
+   "kit": "Two hide traces running back to a low wooden ore sledge heaped with grey ore",
+   "variant": "ore sledge",
+   "work": "Mining: hauling ore from the diggings; he leans his weight into the traces to break the sledge free, then drives it forward stride by stride",
+   "palette": [
+    [
+     "faded indigo",
+     "#4A5878"
+    ],
+    [
+     "slate grey",
+     "#6E747A"
+    ],
+    [
+     "copper",
+     "#B5652E"
+    ]
+   ],
+   "before": "A dealer at a smoky gambling den who ran the dice table for a city gang",
+   "keepsake": "An emerald-green glass die threaded on a string at his rope belt",
+   "jobPiece": "Grey ore dust streaking his tunic and forearms",
+   "restraint": "A harness of hide straps and iron rings crossing his chest and back over the tunic, the traces hooked to the rings at his hips; a loose iron collar hanging low on his collarbones with a ring at its front and a short chain swinging from it",
+   "pose": "Leaning hard forward mid-stride, one thick leg driving back and the other planted ahead, harness straps biting into his chest. Both fists grip the hide traces at his chest. His head is bowed obediently, but his green-gold eyes slide up toward the viewer with a small sly smile under the copper mane",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in heat, in The rope walk: Endlessly long, narrow timber shed vanishing to a point, pale hemp strands stretched its whole length, toothed hooks, twisting cranks, tar kettles, coils like sleeping snakes. The laden ore sledge drags behind him over the dusty plank floor. Hot morning sun through gaps in the plank walls falls in long bright bars across his grey fur and copper mane",
+   "faces": [
+    "Mild and obedient, head slightly bowed, eyes on the viewer, a hint of a knowing smile",
+    "Confident sly grin with one fang showing, brows raised, eyes on the viewer as if he holds the winning card",
+    "Mane bristling, lip curled, ears flat, a cold hard glare at the viewer",
+    "Eyes wide, ears up, copper mane tousled, mouth open in a caught-out flustered gape at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man-thrall-mining-3",
+   "name": "Wolfkin shy banner watcher",
+   "twist": "A former shepherd who quietly stands a night watch nobody asked him to keep by the company's banner, lamp in hand, because the people who hold him are now his flock",
+   "personality": "Gentle, bashful and fiercely loyal, slow to speak, quick to look away, steady as a rock once he has chosen someone",
+   "archetypes": [
+    "Devoted",
+    "Shy"
+   ],
+   "changed": "",
+   "face": "A wolf head with charcoal-black fur, a smoky tan muzzle and brows, warm amber eyes, rounded slightly lowered ears, a soft hesitant half-smile",
+   "bodyText": "A bara furry build: huge rounded chest, broad shoulders, thick muscled arms, sculpted hard abs, heavy thighs; charcoal-black fur all over with a lighter smoky tan chest and belly, a bushy black tail",
+   "heightCm": 189,
+   "clothes": "Bare-chested; only a short bone-white linen loincloth wrapped snug at the hips and tied with hide cord at the side, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; bare clawed feet",
+   "clothingSubtype": "bare thrall rags",
+   "kit": "A tin miner's lamp with a hooked handle and a lit tallow stub; a small wooden charm on a cord round his neck",
+   "variant": "miner's lamp",
+   "work": "Mining: tending the deep-shaft lamps; he trims each wick with a claw, then hangs the lamp on its hook along the gallery",
+   "palette": [
+    [
+     "charcoal black",
+     "#2E2B2A"
+    ],
+    [
+     "lamp amber",
+     "#E39B2C"
+    ],
+    [
+     "bone linen",
+     "#D9CFB8"
+    ]
+   ],
+   "before": "A hill shepherd who guarded flocks alone through winter nights",
+   "keepsake": "A small red-dyed wooden wolf charm on a string at his neck, the red still bright",
+   "jobPiece": "Soot smudged along his fingers and muzzle from the lamp",
+   "restraint": "A pair of plain iron cuffs on both wrists with no chain between them",
+   "pose": "Shoulder leaning against the iron pole, weight on one hip, tail curled round his calf against the cold. His right hand holds the lamp low at his side; his left fingers fidget with the wooden charm at his chest. Breath clouding, ears a little lowered, a bashful glance at the viewer",
+   "shape": "lean",
+   "setting": "At night by lamp and fire, cold, in The flagpole: Tall iron flagpole on a stone base in front of the main hall, the company's plain banner at the top, halyards hanging loose, a drum and a horn at its foot. Frost rimes the stone base and a small iron brazier burns beside it. Orange brazier light and his lamp's glow catch the tan of his chest and shine on his black fur against the cold blue night",
+   "faces": [
+    "Quiet and gentle, ears slightly lowered, soft eyes on the viewer",
+    "Shy but confident warm grin, ears lifting, eyes bright on the viewer",
+    "Brows drawn hard, fangs bared, ears flat back, a protective glare at the viewer",
+    "Eyes wide, ears straight up, mouth open, cheeks flushed under the fur, flustered at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man-thrall-mining-4",
+   "name": "Wolfkin glad rock-breaker",
+   "twist": "A former duke's kennel-master who obeys every command to the letter and has come to love the ache of breaking rock, grinning hardest when the work is heaviest",
+   "personality": "Crisp, exact and perfectly obedient, with a fierce relish for strain and sweat that he never hides",
+   "archetypes": [
+    "Masochistic",
+    "Perfectly trained"
+   ],
+   "changed": "",
+   "face": "A wolf head with agouti grey-brown fur, a buff muzzle and throat, pale ice-blue eyes, upright sharp ears, a strong square jaw, a fierce eager grin",
+   "bodyText": "A hunk furry build: wide shoulders, firm full chest, defined arms and abs, lean hard waist; agouti grey-brown fur all over with a lighter buff chest, a thick banded tail",
+   "heightCm": 183,
+   "clothes": "A fitted sleeveless dirt-brown sackcloth shirt clinging to his chest and stomach, torn at one side seam; snug ash-grey linen trousers tied at the ankles; bare clawed feet",
+   "clothingSubtype": "fitted thrall rags",
+   "kit": "A long iron pry bar with a flattened chisel tip",
+   "variant": "iron pry bar",
+   "work": "Mining: splitting rock seams; he drives the bar into a crack, then throws his weight back to lever the slab loose",
+   "palette": [
+    [
+     "dirt brown",
+     "#6B5440"
+    ],
+    [
+     "agouti grey",
+     "#8A8478"
+    ],
+    [
+     "cobalt blue",
+     "#2E4FB0"
+    ]
+   ],
+   "before": "Kennel-master to a duke, training his hunting hounds",
+   "keepsake": "A cobalt-blue enamel stud in his left ear",
+   "jobPiece": "Rock chips and grit caught in the fur of his forearms",
+   "restraint": "A heavy iron cross-chain running over his right shoulder and under his left arm, biting across his chest through the fitted shirt",
+   "pose": "Lunging forward into the rock, back leg straight and front knee bent, driving the pry bar point-first into a seam. Both hands grip the bar near the end, arms and chest straining, the cross-chain pulled taut. Ears forward, a wide glad grin, eyes on the viewer",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in snowfall, in The beast gate: Underground ramp hewn through rough brown rock, a spiked portcullis at the top, deep claw marks along the walls, a rail of meat hooks, gnawed shields. Snow drifts down through the raised portcullis onto the ramp, with a split seam in the wall and broken rock at his feet. Pale white daylight from the gate above falls cold on his grey fur, and a wall torch warms his side",
+   "faces": [
+    "Composed and attentive, ears upright, a steady obedient look at the viewer",
+    "Fierce confident grin, fangs bright, ice-blue eyes gleaming at the viewer",
+    "Lip curled back from his fangs, brows down hard, ears flat, a sharp glare at the viewer",
+    "Ice-blue eyes wide, ears jolted up, jaw dropped in a comic startled gape at the viewer"
+   ]
+  }
+ ]
+}

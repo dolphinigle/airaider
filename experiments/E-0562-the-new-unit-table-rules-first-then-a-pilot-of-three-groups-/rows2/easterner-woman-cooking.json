@@ -1,0 +1,217 @@
+{
+ "plan": [
+  "PLAN: 1 Chinese field-kitchen sergeant in dragonkin-style crimson coat catching a sword on an iron wok, cleaver cocked (brace or block) · 2 Japanese fugu chef sitting on the pool's edge, legs in the water, honing a slicing knife and smiling (sit) · 3 Korean cook in a steel cuirass hauling a steaming copper stockpot across the chalked circle (haul carry or drag) · 4 Chinese dumpling cook crouched at a burner slit, lifting a steamer lid while fanning coals (kneel or crouch) · 5 Korean palace serving girl with a lidded bowl on a tray, turning back with a fixed bright smile (turn). Check: five shapes, none repeated, no overhead. With the scenery hidden there are still five stories: a fight parried with a pan, a poisoner at rest, a possessive armoured cook at heavy work, a fretful dumpling maker at night, and an eerie eager servant."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman-cooking-1",
+   "name": "Chinese Wok Sergeant",
+   "twist": "a field-kitchen sergeant who has never let a raider reach the cookfire and counts that as her battle honours",
+   "personality": "proud, clipped and exact; she treats a fight like a service, quick and clean, and boasts only afterwards",
+   "archetypes": [
+    "proud warrior",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-golden skin, a strong straight nose, almond eyes under sharp level brows, a small scar notched through her chin; black hair in a tight high bun pinned with two iron skewers",
+   "bodyText": "curvy and strong, full bust and wide hips under a fitted coat, thick forearms bare and golden-skinned from the rolled sleeves",
+   "heightCm": 163,
+   "clothes": "a fitted dragonkin-style field coat of crimson wool buttoned to a high horn-crested collar, bronze scale plates sewn over the shoulders, sleeves rolled to the elbow, a black lacquered lamellar belt cinching the waist, fitted black trousers tucked into bronze-capped boots",
+   "clothingSubtype": "military field coat in dragonkin dress",
+   "kit": "a heavy black iron wok with a long wooden handle, a broad square cleaver, a pouch of salt at the belt",
+   "variant": "iron wok and cleaver",
+   "work": "army cook: tossing vegetables high out of a roaring wok; chopping scallions in a fast cleaver rattle",
+   "palette": [
+    [
+     "regimental crimson",
+     "#8b1e2b"
+    ],
+    [
+     "scale bronze",
+     "#a8772c"
+    ],
+    [
+     "slate black",
+     "#2a2b30"
+    ]
+   ],
+   "pose": "Braced low with her weight on the back foot, she holds the iron wok up on her left arm like a shield, an enemy's sword, reaching in from the left frame edge, skidding off its curved base. Her right hand draws the square cleaver back at the hip, ready to cut. Jaw set, eyes narrowed, a fierce small smile.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, clear, in The fallen tower: a half-collapsed round tower with its floors open like a cut cake, a fireplace hanging in mid-air, a rubble slope, young birches. A field stove of stacked stones smokes on the rubble behind her. Bright slanting sun through the broken wall gilds her bronze shoulder plates and flashes off the wok's rim.",
+   "faces": [
+    "level, appraising gaze at the viewer, mouth set, skewers in her bun catching the light",
+    "a confident open grin, chin lifted, eyes bright with pride",
+    "brows slammed down, teeth bared, glaring straight at the viewer",
+    "eyes wide, cheeks pink, mouth open in a squawk, one skewer slipping loose from her bun"
+   ]
+  },
+  {
+   "id": "easterner-woman-cooking-2",
+   "name": "Japanese Fugu Chef",
+   "twist": "a poison-fish chef back from the wars who never tells the table which plate she cut safe",
+   "personality": "silky and amused, toys with nervous diners for sport; the old battles still flicker behind her eyes when a blade rings",
+   "archetypes": [
+    "sadist",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale ivory skin, single-lidded eyes with a lazy heavy gaze, a small sharp nose, a thin pale scar along one cheekbone; straight black hair cut blunt at the jaw",
+   "bodyText": "slender and long-limbed, lean waist and narrow hips, pale ivory skin bare across the stomach, thighs and shoulders, a faded scar on one ribside",
+   "heightCm": 168,
+   "clothes": "a white sarashi binding wound firmly round her bust, a cropped pale-blue silk haori worn open and tied short at the ribs, high-cut white fundoshi-style briefs, a thin violet cord at the hips, barefoot",
+   "clothingSubtype": "skimpy cropped haori and sarashi",
+   "kit": "a long single-edged slicing knife, a grey whetstone, a lidded lacquer box of thin-sliced fish",
+   "variant": "yanagiba slicing knife",
+   "work": "fugu chef: drawing the long knife in one stroke to slice paper-thin fish; fanning the slices into a petal round on a plate",
+   "palette": [
+    [
+     "sea-glass blue",
+     "#7fb3c8"
+    ],
+    [
+     "raw ivory",
+     "#efe6d2"
+    ],
+    [
+     "poison violet",
+     "#6b3fa0"
+    ]
+   ],
+   "pose": "Sitting on the marble edge with her bare calves dangling just above the water, toes skimming it, she rests the whetstone on one thigh and draws the long slicing knife across it with her right hand, her left fingertips steadying the stone. Head tilted, a slow cat's smile, eyes half-lidded.",
+   "shape": "sit",
+   "setting": "In the morning, cold, in The great pool: a vast white marble hall around a long emerald pool, a double row of columns, gilded lion-head spouts, sea monsters painted across the ceiling. Steam rises off the water in the chill; a lidded lacquer box sits beside her. Pale cold light off the marble and green glints off the water play over her bare legs and the knife's edge.",
+   "faces": [
+    "a lazy half-lidded stare at the viewer, lips barely curved",
+    "a slow, knowing grin, one brow lifted as if she knows a secret about your dinner",
+    "eyes gone flat and cold, scar pale against a tight jaw, glaring",
+    "eyes wide and blinking, cheeks flushed, mouth caught in a startled little 'oh'"
+   ]
+  },
+  {
+   "id": "easterner-woman-cooking-3",
+   "name": "Korean Cuirass Cook",
+   "twist": "a quiet armoured cook who feeds her captain first and remembers the face of anyone who eats before him",
+   "personality": "blunt, unreadable and few-worded; her care is a full bowl, and her devotion turns frightening when it is crossed",
+   "archetypes": [
+    "kuudere",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a Korean face, smooth pale-peach skin, single-lidded calm eyes, broad flat cheekbones, a small full mouth; black hair in a long thick braid",
+   "bodyText": "thick and powerful, heavy thighs and broad hips, a soft strong middle and broad shoulders, pale-peach skin flushed and sweating along her arms",
+   "heightCm": 166,
+   "clothes": "a polished western steel cuirass buckled over a white linen chemise with sleeves cut off at the shoulder, steel tassets over close-fitted olive wool breeches, tall buff boots, a linen cloth tucked at the belt",
+   "clothingSubtype": "western cuirass over chemise",
+   "kit": "a large copper stockpot with two ring handles, a long iron ladle hung at the belt, a folded linen cloth",
+   "variant": "copper stockpot",
+   "work": "camp stew cook: hauling a full stockpot off the fire; ladling stew into a line of bowls without a spill",
+   "palette": [
+    [
+     "burnished steel",
+     "#b8bec6"
+    ],
+    [
+     "persimmon",
+     "#e0662a"
+    ],
+    [
+     "field olive",
+     "#5d6b3a"
+    ]
+   ],
+   "pose": "Mid-stride, she hauls the brimming copper stockpot low at her right side by both ring handles, arms locked, weight sunk into her thick legs, steam curling up past her cuirass. Her face stays calm and blank, eyes fixed ahead, a bead of sweat on her temple.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, hot, in The duelling cloister: a square green-stone cloister around a chalked duelling circle, twisted twin columns, racks of thin rapiers, a surgeon's basin, sword cuts in the pillars, orange trees. A long trestle with stacked bowls waits in the shade. Hard overhead sun blazes off her cuirass and throws green light from the stone up under her chin.",
+   "faces": [
+    "a still, unreadable look straight at the viewer, mouth neutral",
+    "a rare small grin, eyes softening, cheeks lifting just slightly",
+    "eyes gone dark and fixed, lips pressed thin, a quiet murderous stare",
+    "eyes wide, face reddening, mouth open, braid flipped over her shoulder in surprise"
+   ]
+  },
+  {
+   "id": "easterner-woman-cooking-4",
+   "name": "Chinese Omen Dumpling Cook",
+   "twist": "a dumpling maker who folds eight pleats on every dumpling for luck and swears no army ever lost on a full stomach",
+   "personality": "gentle and hopeful, jumps at a crow's call, but trusts everyone at her table to be good",
+   "archetypes": [
+    "superstitious",
+    "idealist"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light warm-tan skin, high defined cheekbones, gentle downturned double-lidded eyes, a straight nose, a red thread tied in her hair; black hair in a single low coiled bun",
+   "bodyText": "curvy and soft-shouldered, full bust and round hips in a close cut, light warm-tan skin at the hands and throat",
+   "heightCm": 160,
+   "clothes": "a long-sleeved high-collared plum silk tunic cut close to the body, frog-button fastened down the side, sleeves tied back with a red cord, close-fitted dark teal trousers, padded cloth shoes",
+   "clothingSubtype": "body-hugging high-collared tunic",
+   "kit": "a stack of three bamboo steamer baskets, a round palm-leaf fan, a red thread charm, a little pouch of salt",
+   "variant": "bamboo steamers",
+   "work": "dumpling cook: pinching eight pleats into a dumpling; lifting a steamer lid in a gust of steam",
+   "palette": [
+    [
+     "plum silk",
+     "#6e2a4f"
+    ],
+    [
+     "lucky gold",
+     "#d4a03a"
+    ],
+    [
+     "deep teal",
+     "#2f6f6a"
+    ]
+   ],
+   "pose": "Crouched on her heels by a glowing burner slit, she lifts the top steamer lid with her left hand, steam billowing up, and fans the coals with the palm fan in her right. She peers into the basket, hopeful, lips parted, a flake of ash on her shoulder.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamp or fire, ashfall, in The sunstamp necropolis: an uncovered desert mortuary cemetery of painted casket lids with plain geometric patterns cracked in the heat; sun-black pottery faces, smooth red discs, rusted burner slits. A small cookfire glows in one burner slit under her stacked steamers. Orange coal-light from below lights her face and the steam, ash drifting through it.",
+   "faces": [
+    "a soft, slightly worried look at the viewer, red thread bright in her hair",
+    "a beaming confident grin, cheeks round and glowing",
+    "brows pinched, lips pressed tight, a cross little glare at the viewer",
+    "eyes huge, cheeks pink, mouth open in a startled gasp, shoulders jerked up to her ears"
+   ]
+  },
+  {
+   "id": "easterner-woman-cooking-5",
+   "name": "Korean Palace Server",
+   "twist": "a palace kitchen girl trained so long to serve that she smiles through ruin and waits for a word of praise after every bowl",
+   "personality": "calm, bright and blank, speaking in polite set phrases; underneath, an eager puppy who glows at being told she did well",
+   "archetypes": [
+    "brainwashed",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a Korean face, porcelain-pale skin with pink-flushed cheeks, single-lidded wide-set eyes, a small straight nose, neat soft lips held in a fixed smile; glossy black hair in a low knot with a pink ribbon",
+   "bodyText": "slender and narrow-waisted, light and upright, a long neck, porcelain-pale skin at the throat and wrists",
+   "heightCm": 157,
+   "clothes": "a skintight high-necked black silk jeogori fitted like a second skin, a stiff pink brocade bodice laced over the bust, skintight black silk trousers to the ankle, soft white socks and black slippers",
+   "clothingSubtype": "skintight hanbok-cut silk",
+   "kit": "a black lacquer serving tray with a lidded white porcelain soup bowl, a brass spoon, a small brass ladle at the sash",
+   "variant": "lacquer serving tray",
+   "work": "palace server: lifting a bowl lid with a neat bow; ladling clear broth in one smooth pour",
+   "palette": [
+    [
+     "ink black",
+     "#1b1b22"
+    ],
+    [
+     "peony pink",
+     "#e8a0b4"
+    ],
+    [
+     "porcelain white",
+     "#f4f1ec"
+    ]
+   ],
+   "pose": "Walking away with the tray held level in both hands, she turns her head and shoulders back over her right shoulder toward the viewer, a lidded bowl steady on the lacquer, her fixed bright smile a little too wide, eyes shining for approval.",
+   "shape": "turn",
+   "setting": "At dusk, cold, in The burned city: a city put to the torch; empty gibbets, pyres of burning timber, plain tattered banners, charred blank books. A blackened step and a fallen beam frame her path. The low red glow of the pyres and the last violet dusk catch the lacquer tray and gleam along her black silk.",
+   "faces": [
+    "a polite fixed smile at the viewer, eyes wide and calm",
+    "a bright eager grin, cheeks flushed, eyes shining for praise",
+    "the smile gone, eyes cold and flat, lips pressed in a sharp glare",
+    "eyes wide, face pink, mouth dropped open, ribbon askew as if caught off script"
+   ]
+  }
+ ]
+}

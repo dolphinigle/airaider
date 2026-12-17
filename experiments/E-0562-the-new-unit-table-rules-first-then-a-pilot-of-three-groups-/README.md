@@ -31,6 +31,14 @@ The first table (E-0208, E-0213, E-0354) had one character per style and race an
 
 **Draws (Codex, `draw.sh`, three at a time):** 16 of 16 on the first call, no refusal, 87 to 249 s each. `check.py`: all 1254 square, the separator full height at 73 to 75% (one at 70.4%, which the cut follows), magenta 32 to 44% of the face strip and 0.0% of the painted panel. No vision read (unit-art.md section 10). Review page: claude.ai/artifact/DeYgwVoXU33REbRAEbQPZr, waiting on the designer's read.
 
+**The designer's read of round 1 (D-1103 point 1718):** the tollmaster coal hauler "is great"; "so many swings their thing overhead" (six overhead swings in sixteen looks: the doc named "the leaping Wolfkin, hammer overhead" as the model, and "the job's strongest moment" read as the top of a swing); a core VARIETY rule with distribution checks was missing; rules from the first table were missing; the thralls had no heavy restraint (chance, about 4 in 10 for a group of five, and a gap: no pieces were dealt).
+
+**Round 2 (`pilot2.py`, seeds 71-74):** the rules of point 1718 (unit-art.md sections 2, 5, 6, 9). Code deals rags cut, heritage and skin, furry hair and the restraint variety table (weight, pieces, collar, signature piece; every thrall group spans none or very light to middle or heavy; a gagged disposition gets its gag at any weight). The writer plans first and tags `shape` and `variant`. The tollmaster kept; a new group, Southern woman gladiator thrall (5). Four Opus calls (medium), 7.9k to 9.3k output tokens. `pilot2.py check`: all four groups pass the group-level targets; no shape or variant repeats, no overhead. Orc shapes: thrust, haul, lean, side swing, brace, sit; variants zweihander, long maul, double-bit axe, warhammer, flail, bardiche. Restraints: miners very light, heavy (harness), light, heavy (cross-chain), middle (kept); gladiators light, light, middle, very light with a gag, middle.
+
+**Zero-context read 2 (`raw/read2.txt`):** 16 of 20 flagged, mostly smaller things than round 1: blows with no attacker shown (now an enemy's blade from the frame edge), possible writing (a clock face, a signpost, book spines, casket stamps), a face tipped away, things named but not worn, a cook's face reading young. Applied in `fix2.py`. Not applied: its filter-risk notes on the bulge phrase, a gag, roped wrists and briefs (the designer's rulings; refusals are held, D-1259).
+
+**Draws 2 (`draw2.sh`):** 20 of 20 on the first call, no refusal (the gag, the roped wrists and the bulge phrases included), 78 to 188 s each. `check.py pics2`: all 1254 square, the separator full height at 73.8 to 76.0%, magenta 30 to 50% of the face strip and at most 0.1% of the painted panel. No vision read. The page's Round 2 tab, waiting on the designer's read.
+
 ## Verdict
 
 What we now believe, in a sentence or two. What it changes, and any decision it proposes.
