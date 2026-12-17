@@ -305,18 +305,17 @@ describe('mercs.md checklist: relics', () => {
     expect(levelStarCap(5)).toBe(1);
     expect(levelStarCap(20)).toBe(5);
   });
-  it('M21/L17: relics and non-recruit Unknowns sell any time, even in debt; recruit Strangers and thralls never (D-1103 point 1234)', () => {
+  it('M21/L17: relics sell any time, even in debt; Unknowns, Strangers and thralls never (D-1103 points 1234, 1684)', () => {
     const t = game();
     t.gold = -50;
     t.roster.relics.push(relic());
     t.roster.thralls.push(newMerc(t, { thrall: true }));
     t.roster.tickets.push(newTicket(t, 'relic', 1, 1, 'quest'), newTicket(t, 'recruit', 1, 1, 'inn'));
     const sell = sellables(t);
-    expect(sell.map(x => x.kind).sort()).toEqual(['relic', 'ticket']);
+    expect(sell.map(x => x.kind).sort()).toEqual(['relic']);
     for (const x of sell) expect(sellThing(t, x.kind, x.id, [])).toBe(true);
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
-    expect(t.roster.tickets.map(x => x.kind)).toEqual(['recruit']);
-    expect(sellThing(t, 'ticket', t.roster.tickets[0]!.id, [])).toBe(false);
+    expect(t.roster.tickets.map(x => x.kind)).toEqual(['relic', 'recruit']);
   });
   it('D-1094 points 11, 13: a revealed captive is worth its star\'s line + its skills\' XP and sells at half; a thrall the same', async () => {
     const { thrallPrice } = await import('../src/engine/roster');
@@ -328,6 +327,9 @@ describe('mercs.md checklist: relics', () => {
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
     expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (unitStar(c) - 1))); // fresh: every skill at Lv 1, no XP held
+    expect(sellables(s).some(x => x.id === c.id)).toBe(false); // D-1103 point 1684: a Stranger never sells, only a captive in the pens
+    s.base.buildings.Prison = makeBuilding('Prison');
+    s = by(s, `keep${c.id.replace(/^\D+/, '')}`).s;
     expect(sellables(s).find(x => x.id === c.id)!.price).toBe(marketSale(c));
     expect(thrallPrice(c)).toBe(captivePrice(c));
   });

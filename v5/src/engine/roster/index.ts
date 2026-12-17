@@ -721,12 +721,12 @@ export const thrallPrice = (c: Merc): number => captivePrice(c);
 /** D-1094 point 13: what the Captive Market pays for a captive or a thrall: P.captives.marketCut (1/2) of its price, so requests are the main profit. */
 export const marketSale = (c: Merc): number => Math.round(captivePrice(c) * P.captives.marketCut);
 
-export type SellKind = 'relic' | 'thrall' | 'captive' | 'ticket';
+export type SellKind = 'relic' | 'thrall' | 'captive';
 export interface Sellable { kind: SellKind; id: string; name: string; price: number }
 
 /**
  * Everything that sells now, at its price (D-0301, D-0304, loop.md checklist 17; balance.md "Sell floor"): relics (at the Market's half),
- * kept thralls (by level), captives in the pens and met captive Strangers (by best BASE skill, D-0428), and captive and relic Unknowns. Recruit Strangers, mercs and goods never sell. The quest's Market lists these (sell<n>).
+ * and captives in the pens. No Unknown and no Stranger sells (D-1103 point 1684), nor a thrall (point 1234), a merc or a good. The pens list the captives (sell<n>), the Relic menu the relics.
  */
 export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
@@ -737,9 +737,6 @@ export function sellables(s: GameState): Sellable[] {
   // first"): no thrall sells; a thrall goes back to the pens (toPens, D-0857) and sells as a captive
   const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
   for (const c of (ro.pens ?? []).filter(() => captives)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-1094 point 13: half its price (D-1188: a captive in a conversion sells too; its lesson goes)
-  for (const c of ro.met.filter(m => captives && m.captive)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (met Stranger, a captive if kept)`, price: marketSale(c) });
-  // D-1094 point 13 (Claude's): a captive Unknown sells as the captive it holds would, at the Market's half
-  for (const t of ro.tickets) if (t.kind === 'relic' || (t.kind === 'captive' && captives)) out.push({ kind: 'ticket', id: t.id, name: ticketShown(t), price: Math.round(ticketValue(t) * P.captives.marketCut) }); // relics.md section 5: a relic Unknown at the Market's half too
   return out;
 }
 
@@ -749,14 +746,13 @@ export function sellThing(s: GameState, kind: SellKind, id: string, ev: GameEven
   if (!it) return false;
   const ro = s.roster;
   if (kind === 'relic') ro.relics = ro.relics.filter(x => x.id !== id);
-  if (kind === 'ticket') ro.tickets = ro.tickets.filter(x => x.id !== id);
-  const gone = kind === 'thrall' ? ro.thralls.find(c => c.id === id) : kind === 'captive' ? ro.pens.find(c => c.id === id) : undefined; // D-1121: a met captive never joined: no card
+  const gone = kind === 'thrall' ? ro.thralls.find(c => c.id === id) : kind === 'captive' ? ro.pens.find(c => c.id === id) : undefined;
   if (gone) ro.fallen.push(goneCard(s, gone, 'sold'));
   if (kind === 'thrall') {
     if (ro.thralls.some(c => c.id === id)) evictUnit(s, id);
     ro.thralls = ro.thralls.filter(c => c.id !== id);
   }
-  if (kind === 'captive') { ro.pens = ro.pens.filter(c => c.id !== id); ro.met = ro.met.filter(c => c.id !== id); dropLessons(s, id); } // D-0428: nothing to evict (no Job, room or relic)
+  if (kind === 'captive') { ro.pens = ro.pens.filter(c => c.id !== id); dropLessons(s, id); } // D-0428: nothing to evict (no Job, room or relic)
   earnGold(s, it.price);
   tally(s, 'sell');
   ev.push({ t: 'sell', kind, id, gold: it.price, text: `Sold ${it.name} for ${it.price} gold (gold ${s.gold}).` });
@@ -1279,11 +1275,8 @@ export function rosterChoices(s: GameState): Choice[] {
       if (!m.captive && !joinBlock(s, 'merc')) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}${over ? ` — Warning: ${over}` : ''}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
       // D-0428: a captive Stranger is kept into a free pen (free stock); full pens: sell one or pass (pensFull says so)
       if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; sells for ${captivePrice(m)}g)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
-      // D-1103 point 756 (the designer: "instead of let go for captives, have a "sell" option"): a captive that sells is sold, never let
-      // go (the Unknowns screen lists its sale with every other; the Reward screen lists it here); Let go stays while nothing buys it
-      const sale = m.captive ? sellables(s).find(x => x.kind === 'captive' && x.id === m.id) : undefined;
-      if (sale && s.phase === 'reward') out.push({ id: `sell${n}`, label: `Sell ${sale.name} for ${sale.price} gold`, group: 'sell', cmd: { t: 'sell', kind: 'captive', id: m.id }, preview: { price: sale.price } });
-      if (!sale) out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
+      // D-1103 point 1684: a Stranger never sells (point 756's Sell went): it is kept, hired or let go
+      out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });
     // D-0595 (designer: "a button that leads directly to buying new room (its a link, not buy from there)"): a Stranger waits with
     // no room (no pen): a link to where one is bought. Plan only: the Reward screen has no base to open

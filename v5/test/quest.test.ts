@@ -443,18 +443,15 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(s.roster.tickets.filter(t => t.from === 'inn').every(t => t.kind === 'recruit')).toBe(true);
   });
 
-  it('28. a buy needs the Market built (D-1138: the stall is read from the state); the Market sells nothing, an Unknown sells on the Unknowns screen (D-1103 point 1282)', () => {
+  it('28. a buy needs the Market built (D-1138: the stall is read from the state); no Unknown sells, on the Market or the Unknowns screen (D-1103 points 1282, 1684)', () => {
     let s = newGame({ seed: 32 });
     s.roster.tickets.push({ id: 't999', kind: 'relic', star: 1, level: 1, leans: [], text: 'Unidentified relic ★: a worn trinket', from: 'quest', week: 1 });
     s = doCmd(doId(s, 'skip'), { t: 'open', screen: 'market' });
     expect(ids(s)).not.toContain('sell999');
     expect(ids(s).some(i => /^w\d/.test(i))).toBe(false); // no Market
     s = doCmd(doId(s, 'back'), { t: 'open', screen: 'unknowns' });
-    expect(ids(s)).toContain('sell999');
-    const g = s.gold;
-    s = doId(s, 'sell999');
-    expect(s.gold).toBeGreaterThan(g);
-    expect(s.roster.tickets.some(t => t.id === 't999')).toBe(false);
+    expect(ids(s)).toContain('rv999');
+    expect(ids(s)).not.toContain('sell999');
   });
 
   it('27, 30. goods, mercs and recruit Strangers never sell; a relic does (D-1178)', () => {
@@ -465,7 +462,7 @@ describe('the Inn and the Market (quests.md "The Inn", "The Market")', () => {
     expect(ids).toContain(mat.id);
     for (const x of s.roster.mercs) expect(ids).not.toContain(x.id);
     expect(ids).not.toContain('wood');
-    expect(sellables(s).every(x => ['relic', 'thrall', 'ticket'].includes(x.kind))).toBe(true);
+    expect(sellables(s).every(x => ['relic', 'captive'].includes(x.kind))).toBe(true);
   });
 
   it('17. only a Patient (2 slots at most) loses injuries, the worst first (D-1112); an injured merc at another Job keeps them', () => {

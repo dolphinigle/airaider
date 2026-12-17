@@ -42,7 +42,7 @@ export const findCaptive = (s: GameState, id: string): Merc | undefined => s.ros
 export function pensFull(s: GameState): string {
   const b = s.base.buildings[PENS];
   const step = !b ? `build the ${PENS} (its pens hold captives)` : `another ${PENS} adds ${P.captives.pens} pens`;
-  return `No free pen (${s.roster.pens?.length ?? 0}/${penCap(s)}): ${step}; or sell a captive (Pens) or this Stranger, or let it go.`;
+  return `No free pen (${s.roster.pens?.length ?? 0}/${penCap(s)}): ${step}; or sell a captive (Pens), or let this one go.`;
 }
 
 // ------------------------------------------------------------ the price (D-1094 points 11, 32 (4); captives.md section 1)

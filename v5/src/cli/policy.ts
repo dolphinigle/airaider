@@ -1096,7 +1096,7 @@ function unknownsAct(s: GameState): Act | null {
         const wanted = buyerWants(s), weakest = s.roster.pens.filter(c => !wanted.has(c.id)).sort((a, b) => captiveScore(a) - captiveScore(b))[0];
         if (weakest && captiveScore(m) > captiveScore(weakest) + HABITS.captiveReplace) { const a = sellCaptive(s, weakest); if (a) return a; }
       }
-      const c = keep ?? cs.find(x => x.cmd.t === 'sell' && x.cmd.id === m.id) ?? find(cs, { t: 'pass', unit: m.id });
+      const c = keep ?? find(cs, { t: 'pass', unit: m.id });
       if (c) return { at, cmd: c.cmd };
       continue;
     }
@@ -2069,7 +2069,7 @@ function sellAct(s: GameState): Act | null {
   const ro = s.roster;
   const kindOf = (c: Choice): string => (c.cmd.t === 'sell' ? c.cmd.kind : '');
   if (s.gold < 0) {
-    const order = ['captive', 'ticket', 'relic', 'thrall'];
+    const order = ['captive', 'relic', 'thrall'];
     const placed = new Set(ro.relics.filter(r => r.holder).map(r => r.id));
     const c = [...cs].filter(x => !(x.cmd.t === 'sell' && placed.has(x.cmd.id))).sort((a, b) => order.indexOf(kindOf(a)) - order.indexOf(kindOf(b)))[0];
     if (c) return { at, cmd: c.cmd };

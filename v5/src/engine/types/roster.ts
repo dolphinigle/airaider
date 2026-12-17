@@ -233,7 +233,7 @@ export interface RosterState {
   pens: Merc[];      // D-0428: the captives, free stock in the Captive Yard's pens (captive: true), up to the pen cap
   tickets: Ticket[];       // Unknowns not yet revealed
   hidden?: Record<string, Merc>; // D-0721 part 3: a unit ticket's recruit, rolled before the reveal (its AI calls asked then), by ticket id; never shown
-  met: Merc[];             // revealed Strangers waiting for hire / keep / pass (a captive one, captive: true, also sells)
+  met: Merc[];             // revealed Strangers waiting for hire / keep / pass (none sells: D-1103 point 1684)
   relics: Relic[];         // every relic owned, held or in the stock
   fallen: GoneCard[];      // D-1121: every unit that went (merc, thrall, captive from the pens) keeps a card; D-0426: 'hunger', a merc who left over Food, D-0449: 'thirst', over Drink (not deaths)
 }
@@ -288,7 +288,7 @@ export type RosterEvent =
   // `stop` the D-0390 stop in the player's words ("waits for Brenna's Lv 7", "Morale supports Lv 5"); the report sums them
   | { t: 'skillXp'; unit: string; skill: string; gained: number; level: number; xp: number; need: number | null; why?: SkillXpWhy; slowed?: boolean; stop?: string; text: string }
   | { t: 'starUp'; unit: string; skill: SkillName; from: Star; to: Star; gold: number; text: string } // D-0474: a Skill Star-up bought (its gold, for the bench)
-  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string; gold: number; text: string };
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive'; id: string; gold: number; text: string };
 
 /** D-1186 (E-0418 names-spec.md section 5): a unit's epithet ("the Unbroken"), flavor only: its words, why it was earned (the card's line
  *  under it), the week, and its rarity tier (the chronicle's). */

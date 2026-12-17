@@ -247,7 +247,7 @@ export type QuestCommand =
   | { t: 'targetOff'; kind: TargetKind | null }     // D-1103 point 1116: War Room T2, the one kind the board's quests skip (null: none)
   | { t: 'buyGoodsMany'; goods: Record<string, number> }        // D-1103 point 1520: the Stock up button's order, each good bought as far as the gold goes
   | { t: 'buyGoods'; good: string; qty: number }               // D-1138: any amount of a good on the stall (outside the choices: any qty)
-  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive' | 'ticket'; id: string }; // always works (D-0301, D-0320); captive: D-0428
+  | { t: 'sell'; kind: 'relic' | 'thrall' | 'captive'; id: string }; // always works (D-0301, D-0320); captive: D-0428
 
 export type QuestEvent =
   | { t: 'speech'; unit: string; line: string; index: number; moment: 'intro' | 'before' | 'after'; text: string } // intro: D-1075, as the squad sets out

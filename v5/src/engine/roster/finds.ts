@@ -55,7 +55,7 @@ export function findView(s: GameState, f: { kind: FindKind; ref: string }): Find
   if (t) return { name: t.text, lines: [t.kind === 'relic' ? `star ${starText(t.star)} (its rarity), Value ${starText(valueStar(t.value ?? 0))} (${t.value ?? 0} gold)` : `Lv ${t.level}, star ${starText(t.star)} from its leans`, `Leans: ${leansText(t.leans)}`], where: `Unknowns #${ro.tickets.indexOf(t) + 1}: meet or identify it`, ticket: t };
   const m = [...ro.met, ...ro.pens, ...ro.mercs, ...ro.thralls].find(x => x.id === f.ref);
   if (m) {
-    const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen, sell it or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
+    const where = ro.met.includes(m) ? (m.captive ? 'just met: keep it in a pen or let it go' : 'just met: hire it or let it go') : ro.pens.includes(m) ? 'in the pens' : ro.thralls.includes(m) ? 'in the cells' : 'on the roster';
     return { name: m.name, lines: [unitSummary(m), `Who they are: ${whoText(m)}`, `Leans: ${leanResultsText(m.leans)}`, ...(m.backstory ? [m.backstory] : [])], where, unit: m };
   }
   const r = ro.relics.find(x => x.id === f.ref);

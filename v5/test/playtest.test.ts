@@ -160,7 +160,7 @@ describe('E-0039 playtest r4 fixes', () => {
     }
   });
 
-  it('Unknowns ids (reveal, hire, keep, pass, sell) follow the thing, not its place: a chain never slides onto the next item', async () => {
+  it('Unknowns ids (reveal, hire, keep, pass) follow the thing, not its place: a chain never slides onto the next item', async () => {
     const { newTicket } = await import('../src/engine/roster');
     let s = planBase(4);
     s = step(s, { t: 'open', screen: 'unknowns' }).state;
@@ -169,13 +169,12 @@ describe('E-0039 playtest r4 fixes', () => {
     s = step(s, { t: 'reveal', ticket: s.roster.tickets[0]!.id }).state; // the first goes: the rest keep their ids
     for (const c of choices(s)) if (before.has(c.id) && c.cmd.t === 'reveal') expect(JSON.stringify(c.cmd)).toBe(before.get(c.id));
     s = step(s, { t: 'reveal', ticket: 'all' }).state;
-    s.roster.tickets.push(newTicket(s, 'relic', 1, 1, 'quest')); // D-1103 point 1165: the revealed relics sell in the Relic menu; a relic Unknown still sells here
-    const sells = new Map(choices(s).filter(c => c.cmd.t === 'sell' || c.cmd.t === 'pass').map(c => [c.id, JSON.stringify(c.cmd)]));
-    const firstSell = choices(s).find(c => c.cmd.t === 'sell')!, firstPass = choices(s).find(c => c.cmd.t === 'pass')!;
-    s = step(s, firstSell.cmd).state;
+    expect(choices(s).some(c => c.cmd.t === 'sell')).toBe(false); // D-1103 point 1684: nothing sells here
+    const passes = new Map(choices(s).filter(c => c.cmd.t === 'pass').map(c => [c.id, JSON.stringify(c.cmd)]));
+    const firstPass = choices(s).find(c => c.cmd.t === 'pass')!;
     s = step(s, firstPass.cmd).state;
-    for (const c of choices(s)) if (sells.has(c.id)) expect(JSON.stringify(c.cmd)).toBe(sells.get(c.id));
-    expect(choices(s).some(c => c.id === firstSell.id || c.id === firstPass.id)).toBe(false);
+    for (const c of choices(s)) if (passes.has(c.id)) expect(JSON.stringify(c.cmd)).toBe(passes.get(c.id));
+    expect(choices(s).some(c => c.id === firstPass.id)).toBe(false);
   });
 });
 

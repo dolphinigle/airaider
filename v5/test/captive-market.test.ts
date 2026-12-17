@@ -39,14 +39,14 @@ describe('D-1068: the Captive Market', () => {
     expect(nodeCost(CAPTIVE_MARKET, treeOf(CAPTIVE_MARKET).find(n => n.id === KIN_NODE)!, 0).prestige).toBe(0);
   });
 
-  it('captives sell only once it stands (pens, met captives, captive Unknowns); thralls and Materials as before', () => {
+  it('captives in the pens sell only once it stands; no Unknown and no Stranger ever sells (D-1103 point 1684)', () => {
     const s = base(false);
     s.roster.pens.push(newMerc(s, { captive: true }));
     s.roster.tickets.push(newTicket(s, 'captive', 1, 3, 'quest'));
-    expect(sellables(s).filter(x => x.kind === 'captive' || x.kind === 'ticket')).toEqual([]);
+    s.roster.met.push(newMerc(s, { captive: true }));
+    expect(sellables(s).filter(x => x.kind === 'captive')).toEqual([]);
     s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET);
-    expect(sellables(s).filter(x => x.kind === 'captive').length).toBe(1);
-    expect(sellables(s).filter(x => x.kind === 'ticket').length).toBe(1);
+    expect(sellables(s).map(x => x.id)).toEqual([s.roster.pens[0]!.id]);
   });
 
   it('D-1095: a staffed Trafficker brings one captive Unknown each week, free; nothing unstaffed or without pens; no buy step', () => {

@@ -2,6 +2,37 @@
 
 > **Designed with the designer on 2026-11-20 (D-1094, D-1095, D-1096); built 2026-11-22 (build agent 2, E-0382 step 2; the readings the build made are in "Built" below).** This page is the spec the build follows. The rulings, verbatim, are in [D-1094](../decisions/D-1094-captive-and-relic-values-skill-xp-has-a-wp-value-a-captive-s.md) (points 1 to 36, cited §n), [D-1095](../decisions/D-1095-the-inn-and-the-captive-market-cost-no-gold-each-gives-a-tic.md) and [D-1096](../decisions/D-1096-relics-a-material-has-an-intrinsic-value-shown-as-a-value-quality.md) (cited D-1096 §n; it replaced the Overseer and Tutor with Obedience and reshaped the XP table). Where today's rules differ ([mercs.md](mercs.md) "Captives and thralls", [training.md](training.md), [requests.md](requests.md) "Captive buyer"), this page wins once it is built. It is step 1 of [loot-and-values-plan.md](loot-and-values-plan.md); its relic half is [relics.md](relics.md); the loot tables come after (the designer: "loot table is AFTER we finish captives completely"). Concept pages: [requests](https://claude.ai/artifact/94n5MndonVCKdoHvj5gVuj), [difficulties](https://claude.ai/artifact/LqCkHzB5wzvA6q7zmGk7NQ), [buildings](https://claude.ai/artifact/2Gct2VYCJ6nA3t2negopfJ) (its Overseer and Tutor are superseded). "Claude's" marks a reading or a number the designer has not changed.
 
+## The rework (FT-109; designed 2026-12-17, NOT BUILT: until it is, the sections below are the game)
+
+The designer's, D-1103 points 1661 to 1684; "Claude's" marks a number or reading not changed by the designer. It replaces section 4, the captive half of section 3, and section 1's price. Mock of the concept (its look is not final): https://claude.ai/artifact/EiX4EA3fQ8RgRNqa6jpqua.
+
+**In one line:** the Captive Market brings captives in, the Broker's Hall's work makes them obedient, and a trained captive sells for gold.
+
+1. **Price by star only** (the captive's best skill star; skill levels no longer count): 1★ to 5★ by half stars 5 / 10 / 20 / 50 / 100 / 400 / 1,000 / 4,000 / 10,000 gold.
+2. **Training.** A captive worth X gold needs X / 10 WP of the Broker's Hall's work, its one Obedience bar. The price is worth nothing until the work is done, so loot and events give captives at their small token value, as now; a captive in the pens is no wealth. A skill star raised by an item raises the price and the work; the work done stays (Claude's).
+3. **The Broker's Hall** opens at T2 and needs only the Prison (not the Training Pit), so a company without thralls uses its Intimidation here. One Job on Intimidation, mercs, unlimited places, their work summed, as the Captive Market's (the name Claude's: Handler). Its Effectiveness is its tier steps and raises the work; no toggles (Claude's, as the Captive Market).
+4. **The queue runs itself:** one captive at a time, the cheapest first; work left over goes to the next in the same week. Each captive has a mark: **train only** (every new captive), **train then sell**, or **do not train**; and a captive can be put first.
+5. **Selling:** only a fully trained captive sells, at its whole price, at the Captive Market: click the ones to sell. The half price goes. A trained captive keeps its pen until it leaves. Thralls, Unknowns and Strangers never sell. A faction's one-week captive sale (D-1137) asks a fully trained captive (Claude's).
+6. **Side quests** (captive requests), under the Contracts Office's rules: one place, a second by an upgrade; 5 weeks; a reroll 10 gold. Each asks a fully trained captive holding **a skill at a least star** ("Nature 2★"), and a **harder** one a trait too. The ask's star and the pay follow the Prestige tier, as the Office's do. Claude's numbers: up to 2★ at T2, 2.5★ at T3, 3★ at T4; about 60% built from a captive in the pens.
+7. **Their pay:** the captive's price x **1.1, or x 1.2 for a harder one, + the Contracts Office's surplus S** (`P.contracts.surplusWp` at the Prestige tier: 26 / 59 / 150 / 514 gold at Lv 6 / 11 / 16 / 21).
+8. **Train and fulfill:** on a side quest, pick a captive that fits, with the weeks until it is ready shown; it goes to the front of the queue and is handed over when trained. A request's deadline does not wait for it.
+9. **The Captive Market's screen shows the open side quests,** so the player can set its Wanted notice to match.
+10. **The Training Pit** converts a captive (a thrall or a merc) or trains a thrall's skills; it no longer trains captives. Converting drops the Obedience done.
+11. **Events** (D-1103 points 1685, 1686) may move a captive's training on or back, or bring an extra side quest beside the board's places.
+12. **Goes:** asked levels, Obedience as a level, Medium / Hard / Nightmare Requests, reward targeting, the captive's skill XP in its price.
+
+**The math (paper, from Lv 6; one merc at the key table's Merc WP in each building; the Captive Market's star odds are the best of as many rolls as its WP, point 1499).** The average week's captive takes 2.07 / 1.73 / 1.43 / 1.12 weeks of one Handler at Lv 6 / 11 / 16 / 21 and sells for 80 / 155 / 261 / 432 gold. A merc-week of the whole team (the Captive Market's merc and the Handlers his captives keep busy), as a share of an ordinary job's:
+
+| | Lv 6 | Lv 11 | Lv 16 | Lv 21 |
+|---|---|---|---|---|
+| No side quests | 0.67 | 0.63 | 0.59 | 0.53 |
+| One side quest every 4 weeks | 0.73 | 0.70 | 0.68 | 0.69 |
+| One every 2 weeks | 0.79 | 0.76 | 0.76 | 0.85 |
+| One every week | 0.93 | 0.89 | 0.95 | 1.18 |
+| A quest, after its losses (multiplier x (1 - risk)) | 2.04 | 1.96 | 1.92 | 2.13 |
+
+Earning less is intended (the designer: "trainer earning less is intentional ... trainingi has NO RISK so the multiplier must be less than quests"). Captives from quests, events and the Prestige ladder come on top, with no Captive Market merc to pay for.
+
 ## The idea
 
 The economy gets a third way to earn beside quests and the Contracts Office: catch captives, train their skills, and fill buyers' requests at the Broker's Hall (section 4). A player can quest, train captives, or both; either one is enough (§36a). Captives are cheap but rare; training is what makes them valuable (§9, §10).
@@ -138,7 +169,7 @@ Claude's readings in the build (the spec was silent; each the simplest):
 - **The ask's training XP** = Obedience to L + each asked skill from Lv 1; its weeks = the lessons' w(l) (those above Lv 1), back to back below Lv 11, two side by side from Lv 11.
 - **The pay**: the budget is stamped when dealt, half gold, half a loot pull at the difficulty's rarity cap and increased rarity (as a quest card's), leaning the ticked rows (reward targeting at tier 2); the rest of the captive (its price − the ask's XP) is paid in gold at the sale.
 - **A reroll** needs the gold; its place gets a new request of the same difficulty next week.
-- **The Market's half** applies to a captive, a thrall (a captive's price) and a captive Unknown (its star line).
+- **The Market's half** applies to a captive in the pens; a thrall, an Unknown and a Stranger never sell (D-1103 points 1234, 1684).
 - **The Inn's and the Captive Market's ticket**: the rarity drawn with no difficulty cap at the building's Effectiveness as the increased rarity (`buildingEff`, the Prestige dimming in), read on the loot table's recruit or captive row (a tier below its first cell gives 1★, above its top 5★); the ticket carries a Guaranteed lean at that star (as a loot ticket) and the notices' leans; D-1103 point 1325: the Wanted notice turns that Guaranteed skill into the Wanted skill at the same star, at the notice's strength (a 1★ ticket: the Wanted skill from its lowest star). An event's free recruit is an Inn ticket.
 
 From the paper (E-0382 step 4, balance-numbers.md "loot"): `P.base.brokerW` = easy's (mult - 1) x the Pit's Trainers' base WP at each tier's middle level (one Trainer, two from tier 3: the office's rule, the building's own pay at 0 Effectiveness): 1.5 / 3.8 / 11.3 / 15; `P.roster.mercWp` and `P.roster.levelWeeks` written from the key table; `P.broker.reroll` 10 gold, the formality price (D-1066's tile base, a Lv 1 merc's week). The Hall's Effectiveness is the key table's row, as every building's.

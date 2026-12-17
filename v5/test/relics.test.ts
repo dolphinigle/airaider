@@ -83,7 +83,7 @@ describe('relics.md: value and price', () => {
     expect(valueStar(0)).toBe(0); // D-1179: the Reliquary's relic, value 0, shows 0 Value stars
     for (let k = 2; k <= 5; k++) { expect(valueStar(rows[k - 1]!)).toBe(k); expect(valueStar(rows[k - 1]! - 1)).toBe(k - 1); expect(valueRow(k)).toBe(rows[k - 1]); }
   });
-  it('the price: the star line + the value; the Market buys a relic or a relic Unknown at the half', () => {
+  it('the price: the star line + the value; a relic sells at the half; a relic Unknown never sells (D-1103 point 1684)', () => {
     const s = newGame({ seed: 3 }), r = newRelic(s, 3, 400, 'x');
     expect(thingPrice(r)).toBe(unitTicketValue(3) + 400);
     expect(sellables(s).find(x => x.id === r.id)!.price).toBe(Math.round(thingPrice(r) * P.captives.marketCut));
@@ -92,6 +92,6 @@ describe('relics.md: value and price', () => {
     t.value = 200;
     expect(ticketValue(t)).toBe(unitTicketValue(2) + 200);
     s.roster.tickets.push(t);
-    expect(sellables(s).find(x => x.id === t.id)!.price).toBe(Math.round(ticketValue(t) * P.captives.marketCut));
+    expect(sellables(s).some(x => x.id === t.id)).toBe(false);
   });
 });
