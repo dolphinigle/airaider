@@ -59,7 +59,7 @@ One look = one concept row, drawn as two images and cut into game files:
 | `restraint` | thralls: weight, pieces as worn, signature piece | section 5 |
 | `keepsake`, `jobPiece`, `before` | thralls: the old life | section 5 |
 | `splash.pose`, `splash.kind` | the splash moment; work, combat or quiet | section 6 |
-| `splash.location`, `splash.setting` | the venue family; the painted place and its props | section 6 |
+| `splash.location`, `splash.setting` | the place id from [places.md](places.md); the painted place and its props | section 6 |
 | `faces{neutral, happy, serious, shocked}` | four face lines | section 7 |
 | `poses{14}` | the sheet's pose lines, stored for mercs and thralls alike | section 8 |
 
@@ -67,7 +67,7 @@ One look = one concept row, drawn as two images and cut into game files:
 
 - One new builder makes the whole table; the old builders would undo hand edits (E-0473, E-0544; E-0520-0526) and are not rerun.
 - Concept first, then poses, then the mapping; a small sample gallery for the designer before any bulk drawing (D-1253, pt 1676).
-- **Who writes it** (*Claude's* recommendation, for the designer): Opus writers, one per race and gender table, then a separate Opus reader comparing the same job across tables, as E-0208, E-0213 and E-0354 did (the tables the designer calls the standard, E-0555). The later rows were written by Codex (E-0450, E-0473) and drifted. Code checks every row for the rules and the variety counts.
+- **Who writes it:** Opus at medium effort, the cross-table variety reader at low (pt 1707). The writers' shape is *Claude's* recommendation, for the designer: Opus writers, one per race and gender table, then a separate Opus reader comparing the same job across tables, as E-0208, E-0213 and E-0354 did (the tables the designer calls the standard, E-0555). The later rows were written by Codex (E-0450, E-0473) and drifted. Code checks every row for the rules and the variety counts.
 
 ## 3. Who is drawn
 
@@ -123,7 +123,7 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 
 ### Restraints
 
-- **Weight** none, light (one piece), middle (manacles and a collar), heavy, dealt by the disposition's shares (`RESTRAINT_SHARES` in `v5/src/unitart/deal.ts`; D-0863, D-0864, pt 1383). Heavy about 16% of rows, more on men (D-0913). About a third wear rags only.
+- **Vary the restraints** (pt 1704: "do VARY the restraints, some have very light, some none, some heavy etc"): the weights run none, very light (a cord round one wrist, a thin collar), light (one piece), middle (manacles and a collar) and heavy, and no one weight dominates a group or the table. The variety checker counts weights, pieces and signature pieces like any other part (section 9). The weight is dealt by the disposition's shares (`RESTRAINT_SHARES` in `v5/src/unitart/deal.ts`; D-0863, D-0864, pt 1383), so a tame thrall leans light and a defiant one heavy. Heavy about 16% of rows, more on men (D-0913). About a third wear rags only.
 - **Materials:** iron, rope, hide ("hide", rough rawhide tied with cord, never the word "leather" near restraints), sometimes wood (D-0861).
 - **Pieces** (pts 1679, 1691, 1692: "same as events. pls remove any restrictions we have on these"): collars, manacles, cuffs, chains, harnesses, wrist and neck stocks, yokes, fetters, ball and chain, muzzles, gags (a bit gag, a cloth gag), hoods, spiked or weighted collars, a chain to a wall, floor or post ring, cages; lash marks, welts, rope burns. Heavy for the defiant, dangerous or punished; light for the tame. Out: ball gags and fetish gear (pt 1691). Brands: open (section 11).
 - **Collars hang loose and low** on the collarbones with space at the throat, never fitted ("choking"), varied in style; the word "loose" on some rows, not all (D-0863, D-1267).
@@ -139,7 +139,7 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 - **The moment:** work, combat or a quiet moment, mixed in every group (D-1254, pt 1400). Work: mid-motion at the job's strongest moment, tool in hand, the work in view, the face showing how they feel about it (pt 1400). Combat: one readable instant of attack with the actual weapon or casting style; the model is the leaping Wolfkin, hammer overhead, both boots clear of their shadow (pt 1687, E-0558 originals). Quiet: a stolen moment of rest, an interrupted task.
 - **Write the person, not a pose kit:** start from the character's twist and personality; each splash tells a different story even with the scenery hidden ([splash method](../../v6/tools/merc-looks/splashes.md), E-0555). Choose the moment and viewpoint for each; no pose or camera quotas.
 - **Two columns:** the pose (`splash.pose`, no scenery in it) and the place (`splash.setting`) (D-1256). The place is chosen apart from the trade: "a gladiator can fight on a jungle causeway, salute in a colosseum or pray in a cell" (pt 1649). Necessary props stay (a smith's anvil and racked swords).
-- **The place:** a whole painted room or landscape with its own materials, never "a small vignette" or a fade (D-1273). Dealt from the place pool shared with event pictures and grown past today's 33 venue families; the pool is inspiration, never a limit (pt 1693; E-0552 `location-pool.mjs`).
+- **The place:** a whole painted room or landscape with its own materials, never "a small vignette" or a fade (D-1273). Dealt from [places.md](places.md), the one place list shared with event pictures (every combat location, building, the fort and around it); the list is inspiration, never a limit (pts 1693, 1703). It replaces the 33 venue families of E-0552's `location-pool.mjs`.
 - **Blood:** a fighter's weapon may carry blood; never a beaten face, on mercs or thralls (pt 1674).
 - **Readable at card size:** the attack's result visible; one beat, not several competing (E-0558).
 
@@ -181,12 +181,13 @@ For people to look at; the image worker gets the words alone (pts 1650, 1676, 16
 
 The rules for every art set are in [art.md](art.md#4-variety-rules-for-every-art-set); these are the unit table's own.
 
-- **In each group:** different places (by venue family), moments, silhouettes, outfits and faces; work, combat and quiet mixed (D-1254, pt 1649).
+- **In each group:** different places (each place its own family), moments, silhouettes, outfits and faces; work, combat and quiet mixed (D-1254, pt 1649).
 - **Across the table:** a separate reader compares the same job or style across all race and gender tables, and men against women, and asks which would look like the same picture flipping through the roster (E-0555). Plan each race and gender table together, then by job.
 - **Every tabled part has a checker** (pt 1693): concepts, places, splash moments, sprite pose lines and faces alike.
-- **Locations dealt for every row** and checked by `location-variety.mjs` style checks: no repeated family in a group; arena wording counts as colosseum; totals per family and per skill (E-0552).
+- **Locations dealt for every row** from [places.md](places.md) (pt 1703) and checked by `location-variety.mjs` style checks: no repeated family in a group; arena wording counts as colosseum; totals per family and per skill (E-0552).
 - **Colour schemes** spread; no two looks in a group read alike (pt 956, E-0354).
 - **Faces:** reused facial identities across looks get told apart, keeping complexion, fur and scale colours (E-0487).
+- **Thralls' restraints:** a group mixes its weights, never all alike; across the table every weight from none to heavy is common; no signature piece repeats in a group (pt 1704).
 - **Thralls:** within a race and gender table names, old lives, keepsakes and job pieces stay distinct; no colour-distance check and no cross-race archetype cap (D-0870). Thralls never repeat the mercs (D-0862).
 - **Archetype share:** even across a group's looks (pt 1623).
 

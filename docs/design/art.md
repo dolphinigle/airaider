@@ -1,6 +1,6 @@
 # Art: the core document
 
-Every picture in the game follows this page: the finishes, the rules for every picture, the general variety rules, and how art is made and checked. Each kind of art has its own page for what is particular to it (table below). Older pages, sections and records point here (D-1103 point 1689, 2026-12-17: "One is the general artstyle document, that links to how to design unit splashes/sprites, event images, room images, icons, etc").
+Every picture in the game follows this page: the finishes, the rules for every picture, the general variety rules, and how art is made and checked. Each kind of art has its own page for what is particular to it (table below). To change this page, see [section 11](#11-updating-this-document). Older pages, sections and records point here (D-1103 point 1689, 2026-12-17: "One is the general artstyle document, that links to how to design unit splashes/sprites, event images, room images, icons, etc").
 
 Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-). A rule marked *Claude's* is a reading or number the designer has not ruled on. The designer is revisiting every restriction (pt 1692); the list and its status are on the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page and in [unit art section 11](unit-art.md#11-restrictions-under-review).
 
@@ -11,8 +11,9 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 | Merc and thrall splashes, faces, sprite sheets; the concept table | [unit-art.md](unit-art.md) (the in-game redraw: [unit-redraw.md](unit-redraw.md)) | splash: illustration; sheet: sprite |
 | Event pictures; quest (battle location) rooms; fort and building rooms, when redone | [scene-art.md](scene-art.md) (events: [events.md](events.md), [event-sop.md](event-sop.md)) | illustration |
 | Enemies: normal, elite and boss concepts, sheets, boss splashes | [enemy-art.md](enemy-art.md); they follow the unit rules of [unit-art.md](unit-art.md) (pt 1693) | as units: splash illustration, sheet sprite |
-| Icons, production tiles, chibi building icons, quest papers, faction marks | section 6 below | icon |
-| World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | its own painting (section 8) |
+| Icons, production tiles, chibi building icons, quest papers, faction marks | section 8 below | icon |
+| World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | its own painting (section 10) |
+| The shared place list | [places.md](places.md) (built from the text concepts) | none: words for prompts |
 | Particles and effects | [presentation.md](presentation.md) "Effects" | code, never painted |
 
 ## 2. The finishes
@@ -76,11 +77,52 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - **Vary place, hour, weather, framing, mood and peoples**; the nine races come up evenly, men and women (pts 1486, 1655).
 - **Plan each picture on its own, then compare across the set** by job or kind; parallel writers converge (E-0555, E-0213).
 - **Colours offered are spread**, never the same ten (pt 956).
-- **A pool is inspiration, never a limit** (pt 1693): a writer may go past it, and small pools are grown (today: 33 venue families, about 15 pose ideas a slot, 12 to 14 face ideas).
-- **One place pool** for event pictures and unit splashes alike (pt 1693), grown toward hundreds of places (event pictures aim at 100 or more, pt 1648).
+- **A pool is inspiration, never a limit** (pt 1693): a writer may go past it, and small pools are grown (today about 15 pose ideas a slot, 12 to 14 face ideas).
+- **One place list for every picture: [places.md](places.md)** (pts 1693, 1703). Unit splashes and event pictures alike deal from it: every combat location, every building and its rooms, the fort and what lies around it, town and road, the faction homes. Each place is counted as its own family.
 - Each kind's own variety rules are on its page.
 
-## 5. How art is made and checked
+## 5. Writing an image prompt: what makes a picture look good
+
+The house look is section 2's illustration line (splashes, scenes) or the flat cel sprite line (sheets). Approved examples: the [samples page](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) and [unit-art section 6](unit-art.md#approved-splash-examples). A prompt is built by code from the concept, in this order, never free-written per picture (pt 1705):
+
+| # | Line | What it says | Source |
+|---|---|---|---|
+| 1 | Frame | the picture's kind and use, the exact pixel size and aspect ratio, one clear moment read at a glance, the main action in the middle third | E-0547, E-0559 |
+| 2 | Scene | 60 to 130 words: the hour and the place with its own materials; each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
+| 3 | People | only the people described; striking attractive adults; dressed for the weather and the work; every face shows what that person feels now | scene-art rule 1 |
+| 4 | Mood | the mood of the place and light; a dark story adds the dark-fantasy staging (bold dynamic pose, deep shadows, one hard light, real danger) | E-0559, E-0560 |
+| 5 | Style | section 2's line, word for word | pts 1654, 1667 |
+| 6 | Background or layout | last, always | pt 279 |
+
+**What made pictures look good, and what spoiled them:**
+
+- **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal and two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these.
+- **Light from the place.** One hour, one weather, one light source that fits them; a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
+- **A story moment, not a pose.** Mood comes from the story first and the mood line second (E-0551); write the most physical instant (pt 1658). People standing and looking read as flat.
+- **Words only.** An attached picture cut fine detail by 40% and got copied (E-0551, pt 1650).
+- **Never "vivid saturated colours" or "flat colour blocks" in an illustration**: they brighten and flatten every scene (E-0551).
+- **Say it plainly where it applies.** Put a fix beside what it governs ("every hem a clean unbroken line" beside the outfit), not in a rule at the end (E-0206). Name the stance and the feet; name no figure that should not be drawn (E-0206, E-0354). Coverage comes from structural garments (bodice, vest, breastplate), never from adjectives on clingy cloth (E-0041).
+- **Beastfolk in words**: "a furry wolfman, fur all over", never "a wolf's head" (drawn as a mask; pt 1696).
+- **Read for contradictions before drawing.** A reader with no context reads the full rendered prompt: E-0559's caught a hood hiding the face the prompt asked to show, a bare chest in a blizzard and "held gear" with nothing held (D-1214).
+- **Variety comes from the dealt inputs** (place, people, body, archetype, framing, light, beat), never from wording (E-0552, E-0555).
+
+## 6. Who writes what (pts 1705, 1707)
+
+**Art writing runs on Opus at medium effort; variety reading on Opus at low** (pt 1707; the designer, after trying low: "actually i take it back. put opus medium", "opus low is ok for variety checking i think"): concept tables, picture concepts, place lines and prompt readers alike, unless a step's own page names another effort.
+
+| Step | Who | Notes |
+|---|---|---|
+| Concept tables (units, enemies) | Opus writers (medium), one per race and gender table, then a separate Opus reader across tables (low) (the shape is *Claude's* recommendation, not yet ruled) | the tables the designer calls the standard were made this way (E-0208, E-0213, E-0354); Codex-written rows drifted (E-0450, E-0473); [unit-art section 2](unit-art.md#2-the-table) |
+| Event picture concepts | a script deals each take's people, body, archetype, framing, light, beat and place; Opus writers write the scene | E-0553 `deal.py`, `BRIEF.md`; a zero-context Opus reader inside `write.py` |
+| The place list | an Opus writer, from each place's own text concept | E-0553 (buildings, around the fort), E-0561 (combat locations) |
+| The prompt file | code, from the concept and the fixed lines above | E-0553 `prompts.py`, E-0559 `write2.py` |
+| Prompt read before drawing | a zero-context Opus reader (medium) | D-1214 |
+| Variety checking | code counts first (section 4), then an Opus reader (low): "would these look like the same picture flipping through?" | pt 1707, E-0555 |
+| Drawing | Codex subscription image tool | section 7 |
+| Vision reads | Haiku (Claude runs), Luna (designer's Codex runs) | section 7 |
+| In game, a unit's redraw | the look and pose writer the player picks: the AI writer's options or a Grok | pts 1554, 1562; [unit-redraw.md](unit-redraw.md) |
+
+## 7. How art is made and checked
 
 - **Table first.** Write and check the concepts, show a small sample to the designer, then draw the set (E-0208, E-0557).
 - **Codex subscription by default** (pt 1689): `codex exec` with its image tool, one fresh call per picture, the prompt file passed word for word (E-0553 `draw.sh`). The paid API only where the subscription cannot do the job; there, quality medium, high only with the designer's word (D-1203), Batch for paid full sets (D-0587). No Grok pictures (pt 1569).
@@ -91,7 +133,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - **Existing art stays** until a run replaces it; a text change never triggers a redraw; keep originals, prompts and receipts (D-1269 archive in B2; game files in airaider-assets, D-1247).
 - **A fault fixed for one art type becomes a rule for all** at once (memory, pt 1077).
 
-## 6. Icons and small art
+## 8. Icons and small art
 
 - Icons, tiles and minor art come nine to a call as a 3x3 sheet, each panel its own spec (D-0550; trait icons D-1102); never for a picture that needs full resolution.
 - Goods, skill, trait, attribute, relic and background icons: transparent, the icon finish (D-0551, D-0560, D-0589).
@@ -100,11 +142,11 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - Quest papers: text-free paper, decoration in a narrow border band (E-0469); readability rules govern anything with text near it.
 - Faction banners and card decoration: drawn in the real game (pts 399, 414).
 
-## 7. Readability
+## 9. Readability
 
 Art serves the screen: no rotated text, contrast per surface, unit faces big, readability over atmosphere (D-0637, memory).
 
-## 8. Not yet on the illustration finish
+## 10. Not yet on the illustration finish
 
 These still use the old flat, saturated wording and wait for their redo; each redo follows section 2:
 
@@ -112,3 +154,15 @@ These still use the old flat, saturated wording and wait for their redo; each re
 - Enemy sheets and boss splashes ([enemy-art.md](enemy-art.md)): drawn before the unit rules; they follow them when redrawn (pt 1693).
 - Curios: drawn in the sprite finish (pt 233); not named by pt 1654.
 - The world map: a soft painted atlas of its own.
+
+## 11. Updating this document
+
+- **A designer ruling first becomes a D-1103 point** (`node tools/rec.mjs point`), quoting the designer verbatim; then the rule is rewritten in its one home here, citing the point. Rewrite the line, never append a dated note (pt 1689).
+- **One rule, one place.** A rule for every picture lives here; a rule for one kind lives on that kind's page (table in section 1). The old pages only point here: add no rule to them.
+- **A fix for one art type becomes a rule for all** (section 7): move it up here at once.
+- **A wording change reaches the code.** The quoted lines live in code too: `EVENT_STYLE`, `LIVE_SPLASH_STYLE`, `MINI` (section 2). E-0557 `check.mts` and E-0556 `prepare.py` read this page. Grep for the old words and change them everywhere in the same commit.
+- **Lessons from a run** go to [findings.md](../findings.md) (`rec.mjs finding`). A lesson that changes how prompts are written also goes into section 5.
+- **Places**: edit the sources (the location concepts, E-0553 `places.jsonl`, the extras in E-0561 `build.py`), then rebuild: `python3 build.py build` in E-0561. Never edit `places.json` by hand.
+- **Restrictions**: update the table in [unit-art section 11](unit-art.md#11-restrictions-under-review) and the samples page.
+- **The samples page** ([Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR)) shows these rules: change it when a rule it shows changes.
+- Finish with `node tools/rec.mjs check` and a commit naming the point.

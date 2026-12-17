@@ -28,7 +28,7 @@ D-1103 point 1693 asked for samples on the Codex subscription: thrall restraints
 | Events e1-e4 | 4 of 4 | 1536 x 1024 | 77-99 s |
 | Rooms m1-m3 | 3 of 3 | 1672 x 941 (16:9) | 59-79 s |
 
-No refusal, including the muzzle, the gag, the yoke and the pillory with lash marks. Every picture fully opaque. Code checks only (size, alpha); nobody read the pictures (art.md section 5: vision reads only where a sheet needs one). The pictures are on the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page; sources in `raw/pics/` (linked to airaider-data).
+No refusal, including the muzzle, the gag, the yoke and the pillory with lash marks. Every picture fully opaque. Code checks only (size, alpha); nobody read the pictures (art.md section 7: vision reads only where a sheet needs one). The pictures are on the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page; sources in `raw/pics/` (linked to airaider-data).
 
 ## Round 2: restraints that show off the body (D-1103 point 1695)
 

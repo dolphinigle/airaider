@@ -294,6 +294,7 @@ Rules:
 - **A jumping overhead blow reads at card size when both boots clear the shadow and the weapon stays above the head.** The designer preferred the original archer and shield guard. A foreground arrow and flying latch left the direction of attack ambiguous in the retries. (E-0558)
 - **Heavy thrall restraints (muzzle, gag, yoke, pillory with lash marks) draw on the Codex subscription without refusals when the prompt names each piece plainly and the scene gives it a reason; a zero-context Haiku read caught six prompt faults first** (E-0559)
 - **Enemy concepts written in the unit splash format (elites as their own concepts, creatures with head-and-shoulders portraits) draw cleanly on the Codex subscription: 12 of 12, no refusal** (E-0560)
+- **A place list built from the game's own text concepts gives every combat location a painter-ready look line in one Opus pass: 360 of 360 lines in 12 calls of 30, each naming its materials and its holders' signs and no people, faithful to its concept; merged with the written fort and event places it is 960 places for every picture** (E-0561)
 
 ## Doesn't work
 

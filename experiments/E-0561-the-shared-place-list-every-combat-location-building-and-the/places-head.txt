@@ -1,0 +1,27 @@
+# Places: the one place list for every picture
+
+Every picture with a place in it deals its place from this list: unit splashes (mercs, thralls, enemies) and event pictures alike (D-1103 points 1693, 1703). The designer: "the places for events and splashes i think should use the same pool, and its not limited to that pool? we want VARIETY" and "first create list of places... starting point: each of the combat locations, plus each building, plus some like 'outside fort', etc. base them on the text concepts."
+
+**{N} places**: {COUNTS}. The machine list is [places.json](places.json); this page is built from it.
+
+## How a picture uses it
+
+- **A script deals the place**, apart from the job or role (pt 1649): a gladiator can fight in a jungle or rest in a cell. Each place is its own family for the variety checker ([art.md section 4](art.md#4-variety-rules-for-every-art-set)); a set caps repeats.
+- **Inspiration, never a limit** (pt 1693): a writer may set a picture somewhere new when the story needs it; a good new place is added here.
+- **The look line is the place's words in the prompt's scene**, with its own materials and objects (art.md section 5). The writer adds the hour, the weather and the light; a battle location's weather comes from its location type (the `weather` field).
+- **Spots**: a battle location's rooms (and its lair, the boss's room) are spots inside it. A spot gives a second picture at the same place a different corner, never a new family.
+- **Battle locations carry their holders' signs** (banners, totems, cages). A picture there shows the place, not the holders, unless its story puts them in.
+- **The fort's places are its buildings and rooms.** An event uses a building only when its trigger names it (D-1103 point 1688). A splash may use any.
+
+## Where each group comes from
+
+| Group | Source | Written by |
+|---|---|---|
+| Battle locations (360) | each combat location's text concept: name, line, signs, lair, land, rooms (E-0398 `curios/input.json`, [location-concepts](location-concepts/), `v5/src/engine/data/locations.json`) | an Opus writer, one look line each (E-0561) |
+| The fort's buildings and rooms, the fort, around it, the wild near it, town and road, battle land by type | E-0553 `places.jsonl` (from the 50 buildings' concepts and the location types) | Opus writers (E-0553) |
+| Faction homes (9) | `v5/src/engine/data/worldmap.json` landmarks | as written there |
+| Old splash venues | `v6/tools/merc-looks/location-pool.mjs`, those not already here | as written there |
+
+## Growing and changing it
+
+Edit a source, never this page or `places.json`, then rebuild: `python3 build.py build` in E-0561 (art.md section 11). A new combat location or building gets its place on the rebuild: `python3 build.py write` writes look lines for any location without one. Small groups are grown first (the faction homes, town and road).
