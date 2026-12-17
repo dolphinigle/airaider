@@ -6,7 +6,7 @@ import json, sys, os, glob, random, re, threading, time, collections
 from concurrent.futures import ThreadPoolExecutor
 from llm import ask, lines
 from check import faults, D, P
-from reader import read
+from reader import read as reader_read
 here = os.path.dirname(os.path.abspath(__file__)); W = here + '/written'; os.makedirs(W, exist_ok=True); os.makedirs(here + '/raw', exist_ok=True)
 read = lambda f: open(f'{here}/{f}').read()
 DRAWN = {os.path.basename(f)[:-4] for f in glob.glob(here + '/raw/pics/*.png')}; KEEP = {}
@@ -58,7 +58,7 @@ def job(name, ids):
     else: return
     tok += k; bad = take(text, ids)
     try:  # the reader (point 1690): tellings a player would not understand go back with the faults
-        r, k = read([out[i] for i in out], D); tok += k
+        r, k = reader_read([out[i] for i in out], D); tok += k
         for i, ks in r.items():
             if i in out:
                 extra = [f'telling {n}: a player would not understand it ({w}); write it new, plain and sensible' for n, w in ks.items() if n not in KEEP.get(i, {}) and 0 < n <= len(out[i]['tellings']) and out[i]['tellings'][n - 1]]
