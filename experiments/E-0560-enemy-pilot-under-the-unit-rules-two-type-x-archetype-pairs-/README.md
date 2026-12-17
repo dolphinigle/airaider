@@ -29,10 +29,17 @@ D-1103 point 1693: "enemies should follow the same rules for merc/thrall, includ
 
 The designer on round 1: "(1) enemies dont have faces. (2) enemies in general should be scarier, they are ENEMIES after all. other than that, looks good. just fix the enemies one". `enemies2.py` rewrites the same twelve concepts: one painted square, no faces column or separator; "imposing" for "attractive"; an hour, light and menace per concept (night, storm, fog; Claude's); the dark-fantasy staging line. `draw2.sh` drew them into `raw/pics2/`. 12 of 12, 1254 x 1254, opaque, 52-67 s, no refusal; 0% magenta in the right quarter and 0% cyan near 75% (no faces column). They replace round 1 on the samples page.
 
+## Round 3: one merc and one enemy sheet (D-1103 point 1698)
+
+The designer: "enemy should keep their sprites. ok all looks good. just trial one merc spries and one enemy sprite for me to see". `draw-sheet.sh` (E-0462's subscription sheet call: template then splash as the only referenced images, opaque) drew two sheets into `raw/sheet-merc` and `raw/sheet-foe`:
+- **Merc:** E-0558's leaping Wolfkin (`wolfkin-man/two-handed-heavy-5`), its prepared `sheet-prompt.txt` and magenta inset template, from its own splash. 96 s, 1413 x 1113 (the template's 1280 x 1008 shape, larger).
+- **Enemy:** the round 2 toll-bridge breaker, the enemy layout (D-1222: idle, idle B, hurt, cry; kneel, wind-up, attack; corpse, skill wind-up, skill) on `t-foe-v76c.png` filled magenta at full size, a sheet prompt written in the unit sheet's form (`sheet-foe-prompt.txt`). 73 s, 1402 x 1122.
+Both keyed by `v5/server/unitart/magenta_key.py` `key_sheet`: background 61% and 64%, 5 and 10 enclosed pockets cleared, nothing skipped. No vision read, no cut yet. On the samples page.
+
 ## Verdict
 
-Enemy concepts in the unit format draw cleanly on the subscription. Enemies have no faces and are written to frighten (point 1697). Still open: whether the enemy sheet keeps its own layout (cry, kneel, corpse, cast) or moves to the unit sheet.
+Enemy concepts in the unit format draw cleanly on the subscription. Enemies have no faces and are written to frighten (point 1697). Enemies keep their own sheet layout (point 1698); one merc and one enemy sheet drew and keyed cleanly from their own splashes.
 
 ## Next
 
-The designer's read; then one sprite sheet per rank drawn from its splash.
+The designer's read of the two sheets; then the cut and the one height-and-effects read.
