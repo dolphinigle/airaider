@@ -71,26 +71,30 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     s.gold = 1000;
     s.week = 14; eventsWeek(s, [], []);
     expect([s.gold, posts(s, /^threat\.raided$/).length]).toEqual([1000, 0]); // not yet its deadline
-    s.week = 15; eventsWeek(s, [], []);
+    s.week = 15; expect(eventsWeek(s, [], [])[0]).toBe('The raiders came unopposed ("Bandits at the gates"): they reach the fort next week.');
+    expect([s.gold, posts(s, /^threat\.raided$/).length]).toEqual([1000, 0]); // the designer 2026-12-17: the loss is next week's event's, not automatic
+    s.week = 16; threatStart(s, []);
     expect(s.gold).toBe(1000 - RAIDED_TAKE);
     const raided = posts(s, /^threat\.raided$/);
-    expect(raided.map(e => [e.class, e.star, e.title, e.good, e.paper])).toEqual([['headline', 3, 'Raided', false, 16]]);
-    expect(`${raided[0]!.line} ${raided[0]!.gave}`).toBe(RAIDED_LINE);
-    for (const m of s.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')).toEqual({ kind: 'raided', points: -10, week: 16, weeks: 8 }); // felt from next week, its headline's
-    // fading evenly: none the week it lands, −10 the next (the paper's), −5 four weeks on, gone after eight
+    expect(raided.map(e => [e.class, e.star, e.good, e.paper, e.gaves])).toEqual([['headline', 3, false, 16, [`−${RAIDED_TAKE} gold`, 'Everyone: Raided (−10 Morale points, 8 weeks)']]]);
+    expect(`${raided[0]!.title}: ${raided[0]!.line} ${raided[0]!.gave}`).toBe(RAIDED_LINE);
+    for (const m of s.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')).toEqual({ kind: 'raided', points: -10, week: 16, weeks: 8 }); // felt from its event's week
+    // fading evenly: none the week it was left, −10 the event's week, −5 four weeks on, gone after eight
     const m = s.roster.mercs[0]!;
     expect([15, 16, 20, 23, 24].map(w => moodletRows(m, w).find(r => r.kind === 'raided')?.points ?? 0)).toEqual([0, -10, -5, -1.25, 0]);
-    // D-1166: a poor company loses what it holds, never into debt, and is Raided at −20
-    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); // D-1153: 20 held, under the 2x take (42)
+    // D-1166: a poor company loses what it holds, never below 0 gold, and its event is the bare-chest one, Raided at −20
+    const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); p.week = 16; threatStart(p, []); // D-1153: 20 held, under the 2x take (42)
     expect(p.gold).toBe(0);
-    expect(posts(p, /^threat\.raided$/).map(e => `${e.line} ${e.gave}`)[0]).toBe(`The raiders came unopposed and took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−20 Morale points, the company was left bare, fading over 8 weeks).`);
+    expect(posts(p, /^threat\.raided$/).map(e => `${e.title}: ${e.gave}`)[0]).toBe(`The Bandits Found Little: Nobody met them ("Bandits at the gates"). They took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−20 Morale points, the company was left bare, fading over 8 weeks).`);
     for (const m of p.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')?.points).toBe(-20);
+    const n = raidReady(3, 12); threatStart(n, []); n.gold = -50; n.week = 15; eventsWeek(n, [], []); n.week = 16; threatStart(n, []);
+    expect(n.gold).toBe(-50); // a chest already below 0 loses nothing more
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {
     const lost = raidReady(3, 12); threatStart(lost, []);
     const q = lost.quest.board.find(x => x.threat)!, sq = [lost.roster.mercs[0]!.id];
     lost.gold = 500; lost.quest.run = { quest: q, squad: sq, result: 'wipe' } as never;
-    expect(eventsWeek(lost, sq, [])[0]).toMatch(/^The raiders beat the squad sent against them and took \d+ gold/);
+    expect(eventsWeek(lost, sq, [])[0]).toMatch(/^The raiders beat the squad sent against them \(.*\): they reach the fort next week/);
     const won = raidReady(3, 12); threatStart(won, []);
     const w = won.quest.board.find(x => x.threat)!;
     won.gold = 500; won.quest.run = { quest: w, squad: sq, result: 'win' } as never;
@@ -385,7 +389,7 @@ const RAID_NEXT = 28; // week 12 + int(15, 21) on the threats' stream (D-1103 po
 const RAID_LINE = 'THREAT RAID: due in 3 weeks, one try; if left by Y2 Summer 1 (week 15) or lost: the raiders take 42 gold (2x its pay) and everyone is "Raided" (−10 Morale points, fading over 8 weeks; −20 if the company holds less than that)';
 // D-1153 (D-1103 point 638): 2x the card's pay, 17 (its budget 18 x the quest's own roll 0.958, D-1103 point 628); was 40, 17 x 2.33 rolled in 2-3x
 const RAIDED_TAKE = 42; // D-1169: 2x a pay the x1.22 multipliers raised (was 34)
-const RAIDED_LINE = 'The raiders came unopposed and took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
+const RAIDED_LINE = 'The Bandits Came: Bandits came over the wall at night, broke open the strongroom and rode off with a fat share of our gold. Nobody met them ("Bandits at the gates"). They took 42 gold. Everyone is Raided (−10 Morale points, fading over 8 weeks).';
 const DEBT_COUNTS = [360, 24, 7]; // D-1103 point 1588: 7 with the weird mod at 30% (was 10 at half). 24 cards in 360 weeks (26 before point 1257's raid clock moved the shared stream's rolls) (1 in 15 of the weeks with none up: D-1129, R113; was 24 at 1 in 18), 10 with the weird mod (11 before D-1103 points 972/977 re-derived the goods' values, which moved the board's rolls; 13 before D-1185's board drew no Resist star)
 const SOLO_N = 37;
 const SOLO_FIRST: [number, string, string][] = [[2, 'solo.comrade', 'm3'], [3, 'solo.comrade', 'm1'], [7, 'solo.comrade', 'm2'], [8, 'solo.comrade', 'm3']];

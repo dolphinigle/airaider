@@ -92,6 +92,8 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
   const T = P.threats, w = s.week, st = s.events, main = s.rng;
   s.rng = seedRng(hash(`${s.seed}:threats:${w}`));
   const due = (n: number): number => w + n - 1, specs: QuestThreat[] = [];
+  for (const r of st.raidedDue ?? []) raided(s, r, ev);
+  delete st.raidedDue;
   if (raidsOn(s) && st.raidNext == null) st.raidNext = w;
   const own = weekThreat(s, s.rng);
   if (own) specs.push({ kind: own.kind, due: due(T.raidWeeks), ...(own.kind === 'raid' ? { raiders: raidersFor(s) } : { faction: own.faction }) });
@@ -184,15 +186,41 @@ function threatEnd(s: GameState, away: string[], ev: GameEvent[]): string[] {
 function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   const t = q.threat!;
   if (t.kind === 'escape') return escapeUnit(s, t.unit ?? '', ev) ? `${t.name} got away: the escape was ${lost ? 'not stopped (the quest was lost)' : 'never answered'}. They are gone for good.` : '';
-  const want = raidTake(q), had = Math.max(0, s.gold), taken = Math.min(want, had), short = taken < want, k = P.moodlets.kinds.raided!;
-  const points = short ? P.threats.raidedShort : k.points;
-  s.gold -= taken;
-  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1, points); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
+  const pic = (s.events.log ?? []).find(x => (x.id === POSTS.raid.id || x.id === POSTS.debt.id) && x.deals?.includes(q.id))?.pic;
+  (s.events.raidedDue ??= []).push({ kind: t.kind, ...(t.raiders ? { raiders: t.raiders } : {}), ...(t.faction ? { faction: t.faction } : {}), take: raidTake(q), lost, card: q.title, ...(pic ? { pic } : {}) });
   const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';
-  const how = lost ? 'beat the squad sent against them' : 'came unopposed', what = short ? `all the company held, ${Math.round(taken)} gold of the ${want} they came for` : `${taken} gold`;
-  const felt = `Everyone is ${k.label} (−${Math.abs(points)} Morale points${short ? ', the company was left bare' : ''}, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`, line = `${who} ${how} and took ${what}. ${felt}`;
-  postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line: `${who} ${how} and took ${what}.`, gave: felt, gaves: [`−${Math.round(taken)} gold`, `Everyone: ${k.label} (−${Math.abs(points)} Morale points, ${k.weeks} weeks)`], good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
+  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} ("${q.title}"): they reach the fort next week.`;
   return line;
+}
+
+/** The designer (2026-12-17): "not doing a quest should result in the event. it should have two variations: one where you have enough gold,
+ *  and one you dont. if you have enough gold, the morale peanlty is small. if you dont, its larger. you never go below 0 gold from events":
+ *  a raid left or lost lands the next week as this event, which takes the gold (2x its pay, D-1153; never below 0, D-1166) and gives
+ *  everyone Raided (−10, or P.threats.raidedShort when the chest held less); its story per raider type (point 1711's "one event per
+ *  faction"), told for a full chest or a bare one; its picture the raid's own. */
+const RAIDED_TOLD: Readonly<Record<string, [string, string, string, string]>> = { // [title, line] with the gold, then without
+  Bandits: ['The Bandits Came', 'Bandits came over the wall at night, broke open the strongroom and rode off with a fat share of our gold.',
+    'The Bandits Found Little', "Bandits came over the wall at night and found the strongroom nearly empty. They took the last coins and smashed what they couldn't carry."],
+  Slavers: ['Slavers in the Yard', 'The slavers forced the gate at dawn and held the yard while their men carried off our gold.',
+    'The Slavers Left Angry', 'The slavers forced the gate at dawn and took every coin we had. There was so little that they beat whoever stood in their way.'],
+  Soldiers: ['The Soldiers Took Their Pay', 'The rogue soldiers marched in through the gate, counted our gold out on the yard table and took the pile they wanted.',
+    'Not Enough for the Soldiers', 'The rogue soldiers emptied the strongroom and still came up short. They wrecked the hall before they marched off.'],
+  Tribesmen: ['The Gate Burned', 'The tribal raiders burned the gate and swept through the fort, and left with chests of our gold.',
+    'Empty Chests', 'The tribal raiders burned the gate and found the chests almost empty. They took the last coins and smashed everything else.'],
+  Beasts: ['The Beasts Broke In', 'The beasts broke through the gate at night and tore through the stores. Mending the damage cost a heap of gold.',
+    'Nothing Left to Mend With', "The beasts broke through the gate at night and tore the fort apart. Every coin went on repairs, and it wasn't enough."],
+  debt: ['The {f} Collected', 'Soldiers of the {f} walked into the strongroom and counted out what we owe, in front of everyone.',
+    'The {f} Took Everything', 'Soldiers of the {f} emptied the strongroom and still called us short. They left promising to come back.'],
+};
+function raided(s: GameState, r: NonNullable<GameState['events']['raidedDue']>[number], ev: GameEvent[]): void {
+  const had = Math.max(0, s.gold), taken = Math.min(r.take, had), short = taken < r.take, k = P.moodlets.kinds.raided!, points = short ? P.threats.raidedShort : k.points;
+  s.gold -= taken;
+  for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week, points);
+  const f = r.faction ? FACTION[r.faction] : undefined, told = RAIDED_TOLD[r.kind === 'debt' ? 'debt' : r.raiders ?? 'Bandits'] ?? RAIDED_TOLD.Bandits!;
+  const [title, line] = (short ? told.slice(2) : told.slice(0, 2)).map(x => x.replace(/\{f\}/g, f?.name ?? 'faction'));
+  const how = r.lost ? 'They beat the squad sent against them' : 'Nobody met them', what = short ? `all the company held, ${Math.round(taken)} gold of the ${r.take} they came for` : `${taken} gold`;
+  const gave = `${how} ("${r.card}"). They took ${what}. Everyone is ${k.label} (−${Math.abs(points)} Morale points${short ? ', the company was left bare' : ''}, fading over ${k.weeks} weeks).${r.kind === 'debt' ? ' The debt stays.' : ''}`;
+  postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: title!, line: line!, gave, gaves: [`−${Math.round(taken)} gold`, `Everyone: ${k.label} (−${Math.abs(points)} Morale points, ${k.weeks} weeks)`], good: false, start: true, ...(r.faction ? { faction: r.faction } : {}), ...(r.pic ? { pic: r.pic } : {}) }, ev);
 }
 
 /** Point 494: this week's mood events give their moodlets (everyone, the race or the gender picked when it happened), felt this week; the
