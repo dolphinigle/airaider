@@ -24779,6 +24779,22 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/two-handed-heavy-2"
   },
+  "wolfkin-man/two-handed-heavy-4": {
+    "base": "img/units/shared/wolfkin-man/two-handed-heavy-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 185.9962800743985,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/two-handed-heavy-4"
+  },
+  "wolfkin-man/two-handed-heavy-5": {
+    "base": "img/units/shared/wolfkin-man/two-handed-heavy-5",
+    "canvas": "v3",
+    "cm": 191,
+    "drawnCm": 191.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/two-handed-heavy-5"
+  },
   "wolfkin-man/two-handed-heavy-6": {
     "base": "img/units/shared/wolfkin-man/two-handed-heavy-6",
     "canvas": "v3",
@@ -24809,6 +24825,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/wolfkin-man/unarmed-3"
   },
+  "wolfkin-man/unarmed-4": {
+    "base": "img/units/shared/wolfkin-man/unarmed-4",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 190.64565327910523,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/unarmed-4"
+  },
   "wolfkin-man/unarmed-6": {
     "base": "img/units/shared/wolfkin-man/unarmed-6",
     "canvas": "v3",
@@ -24816,6 +24840,22 @@
     "drawnCm": 187.0,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/unarmed-6"
+  },
+  "wolfkin-man/unorthodox-magic-4": {
+    "base": "img/units/shared/wolfkin-man/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 197,
+    "drawnCm": 196.99812382739213,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/unorthodox-magic-4"
+  },
+  "wolfkin-man/unorthodox-magic-5": {
+    "base": "img/units/shared/wolfkin-man/unorthodox-magic-5",
+    "canvas": "v3",
+    "cm": 193,
+    "drawnCm": 179.128625910089,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/unorthodox-magic-5"
   },
   "wolfkin-man/unorthodox-magic-6": {
     "base": "img/units/shared/wolfkin-man/unorthodox-magic-6",
@@ -24881,6 +24921,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/unorthodox-spirit-3"
   },
+  "wolfkin-man/unorthodox-spirit-4": {
+    "base": "img/units/shared/wolfkin-man/unorthodox-spirit-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 161.11835090629074,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/unorthodox-spirit-4"
+  },
   "wolfkin-man/unorthodox-spirit-6": {
     "base": "img/units/shared/wolfkin-man/unorthodox-spirit-6",
     "canvas": "v3",
@@ -24904,6 +24952,22 @@
     "drawnCm": 193.0,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-man/weapon-and-shield-3"
+  },
+  "wolfkin-man/weapon-and-shield-4": {
+    "base": "img/units/shared/wolfkin-man/weapon-and-shield-4",
+    "canvas": "v3",
+    "cm": 182,
+    "drawnCm": 156.08434444575335,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/weapon-and-shield-4"
+  },
+  "wolfkin-man/weapon-and-shield-5": {
+    "base": "img/units/shared/wolfkin-man/weapon-and-shield-5",
+    "canvas": "v3",
+    "cm": 190,
+    "drawnCm": 178.12376302942337,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-man/weapon-and-shield-5"
   },
   "wolfkin-man/weapon-and-shield-6": {
     "base": "img/units/shared/wolfkin-man/weapon-and-shield-6",
@@ -24933,6 +24997,14 @@
     "drawnCm": 162.24420369498088,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/animal-companion-3"
+  },
+  "wolfkin-woman/animal-companion-4": {
+    "base": "img/units/shared/wolfkin-woman/animal-companion-4",
+    "canvas": "v3",
+    "cm": 166,
+    "drawnCm": 148.65467518953471,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/animal-companion-4"
   },
   "wolfkin-woman/animal-companion-6": {
     "base": "img/units/shared/wolfkin-woman/animal-companion-6",
@@ -25124,6 +25196,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/draconic-6"
   },
+  "wolfkin-woman/dual-wield-4": {
+    "base": "img/units/shared/wolfkin-woman/dual-wield-4",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 169.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/dual-wield-4"
+  },
   "wolfkin-woman/dual-wield-6": {
     "base": "img/units/shared/wolfkin-woman/dual-wield-6",
     "canvas": "v3",
@@ -25139,6 +25219,14 @@
     "drawnCm": 153.74853572823116,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/elemental-magic-6"
+  },
+  "wolfkin-woman/fae-4": {
+    "base": "img/units/shared/wolfkin-woman/fae-4",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 141.05846089546,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/fae-4"
   },
   "wolfkin-woman/fae-5": {
     "base": "img/units/shared/wolfkin-woman/fae-5",
@@ -25187,6 +25275,14 @@
     "drawnCm": 150.48729218421556,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/faith-6"
+  },
+  "wolfkin-woman/fire-magic-4": {
+    "base": "img/units/shared/wolfkin-woman/fire-magic-4",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 170.99936075005326,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/fire-magic-4"
   },
   "wolfkin-woman/fire-magic-6": {
     "base": "img/units/shared/wolfkin-woman/fire-magic-6",
