@@ -1,6 +1,6 @@
 # Brief: the factions' first-time events (E-0553, D-1103 point 1657)
 
-Read `BRIEF.md` first; its rules hold except where this page differs. Nine factions deal with the company; each sends something for the first time, and that week's event brings it. Nearly every playthrough shows these, so each is told several ways, and **the tellings of one event must feel like different things that happened**, not one scene reworded. Frames: `deals-factions.jsonl`, one telling a line. The factions: `/home/irvan/airaider/4/v5/src/engine/data/factions.ts` (who leads, who is the envoy, the story, the form and voice of their messages, the traits). Read all nine rows.
+Read `BRIEF.md` first; its rules hold except where this page differs. Nine factions deal with the company; each sends something for the first time, and that week's event brings it. Nearly every playthrough shows these, so each is told several ways, and **the tellings of one event must feel like different things that happened**, not one scene reworded. Frames: `deals-factions.jsonl`, one telling a line. The faction's own row from the game is at the end.
 
 - **The faction shows.** A player should know which one it is from what happens: its people, its manners, its home's things, its envoy's way of arriving. Name the faction once in the text.
 - **`people[0]` is the faction's own:** the envoy, or in a `recruit…` event the one who comes to join (exactly that race and gender). The others are unnamed members of the company ("a merc", "two guards"). There is no {A}.
