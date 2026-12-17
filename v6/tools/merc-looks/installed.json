@@ -11911,6 +11911,14 @@
     "portraitReview": "pending",
     "source": "E-0506:elf-woman/thrall-survival-4"
   },
+  "elf-woman/thrall-survival-5": {
+    "base": "img/units/shared/elf-woman/thrall-survival-5",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 163.20943455828154,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/elf-woman/thrall-survival-5"
+  },
   "elf-woman/thrall-tailoring-2": {
     "base": "img/units/shared/elf-woman/thrall-tailoring-2",
     "canvas": "v3",
@@ -13097,6 +13105,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-artistry-3"
   },
+  "northerner-man/thrall-artistry-5": {
+    "base": "img/units/shared/northerner-man/thrall-artistry-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 160.1257715150809,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-artistry-5"
+  },
   "northerner-man/thrall-athletics-3": {
     "base": "img/units/shared/northerner-man/thrall-athletics-3",
     "canvas": "v3",
@@ -13224,6 +13240,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-leadership-3"
   },
+  "northerner-man/thrall-leadership-5": {
+    "base": "img/units/shared/northerner-man/thrall-leadership-5",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 184.0,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-leadership-5"
+  },
   "northerner-man/thrall-lore-2": {
     "base": "img/units/shared/northerner-man/thrall-lore-2",
     "canvas": "v3",
@@ -13280,6 +13304,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-melee-3"
   },
+  "northerner-man/thrall-melee-4": {
+    "base": "img/units/shared/northerner-man/thrall-melee-4",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 186.99605421170014,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-melee-4"
+  },
   "northerner-man/thrall-melee-5": {
     "base": "img/units/shared/northerner-man/thrall-melee-5",
     "canvas": "v3",
@@ -13287,6 +13319,14 @@
     "drawnCm": 186.3038446338847,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-melee-5"
+  },
+  "northerner-man/thrall-mining-2": {
+    "base": "img/units/shared/northerner-man/thrall-mining-2",
+    "canvas": "v3",
+    "cm": 187,
+    "drawnCm": 184.76009182016682,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-mining-2"
   },
   "northerner-man/thrall-mining-3": {
     "base": "img/units/shared/northerner-man/thrall-mining-3",
@@ -13376,6 +13416,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-smithing-2"
   },
+  "northerner-man/thrall-smithing-4": {
+    "base": "img/units/shared/northerner-man/thrall-smithing-4",
+    "canvas": "v3",
+    "cm": 184,
+    "drawnCm": 180.39687312086588,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-smithing-4"
+  },
   "northerner-man/thrall-spirit-2": {
     "base": "img/units/shared/northerner-man/thrall-spirit-2",
     "canvas": "v3",
@@ -13383,6 +13431,14 @@
     "drawnCm": 179.2817524791305,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-spirit-2"
+  },
+  "northerner-man/thrall-spirit-4": {
+    "base": "img/units/shared/northerner-man/thrall-spirit-4",
+    "canvas": "v3",
+    "cm": 186,
+    "drawnCm": 181.74082178458545,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-spirit-4"
   },
   "northerner-man/thrall-survival-3": {
     "base": "img/units/shared/northerner-man/thrall-survival-3",
@@ -13399,6 +13455,22 @@
     "drawnCm": 159.11589423132557,
     "portraitReview": "pending",
     "source": "E-0506:northerner-man/thrall-survival-5"
+  },
+  "northerner-man/thrall-tailoring-2": {
+    "base": "img/units/shared/northerner-man/thrall-tailoring-2",
+    "canvas": "v3",
+    "cm": 185,
+    "drawnCm": 171.29687305344464,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-tailoring-2"
+  },
+  "northerner-man/thrall-tailoring-3": {
+    "base": "img/units/shared/northerner-man/thrall-tailoring-3",
+    "canvas": "v3",
+    "cm": 188,
+    "drawnCm": 169.26320721564952,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-man/thrall-tailoring-3"
   },
   "northerner-man/throwing-3": {
     "base": "img/units/shared/northerner-man/throwing-3",
@@ -14533,6 +14605,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-animal-handling-4"
   },
+  "northerner-woman/thrall-animal-handling-5": {
+    "base": "img/units/shared/northerner-woman/thrall-animal-handling-5",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 151.19128304050884,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-woman/thrall-animal-handling-5"
+  },
   "northerner-woman/thrall-artistry-4": {
     "base": "img/units/shared/northerner-woman/thrall-artistry-4",
     "canvas": "v3",
@@ -14573,6 +14653,14 @@
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-cooking-3"
   },
+  "northerner-woman/thrall-cooking-4": {
+    "base": "img/units/shared/northerner-woman/thrall-cooking-4",
+    "canvas": "v3",
+    "cm": 172,
+    "drawnCm": 171.99707717385195,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-woman/thrall-cooking-4"
+  },
   "northerner-woman/thrall-crafting-2": {
     "base": "img/units/shared/northerner-woman/thrall-crafting-2",
     "canvas": "v3",
@@ -14588,6 +14676,14 @@
     "drawnCm": 157.75358889414736,
     "portraitReview": "pending",
     "source": "E-0506:northerner-woman/thrall-crafting-3"
+  },
+  "northerner-woman/thrall-crafting-4": {
+    "base": "img/units/shared/northerner-woman/thrall-crafting-4",
+    "canvas": "v3",
+    "cm": 177,
+    "drawnCm": 176.99615471612756,
+    "portraitReview": "pending",
+    "source": "E-0536:thrall/northerner-woman/thrall-crafting-4"
   },
   "northerner-woman/thrall-doctor-2": {
     "base": "img/units/shared/northerner-woman/thrall-doctor-2",
