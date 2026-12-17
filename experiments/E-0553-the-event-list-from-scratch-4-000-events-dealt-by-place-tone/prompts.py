@@ -6,6 +6,9 @@ STYLE = "Style: a polished, high-quality, finished game illustration, richly det
 # "like the cast of a gacha game" drew a cast: 5-6 strangers behind a lone cook (12 of the first 20); so the line closes the list of people.
 PEOPLE = "The only people in the picture are the ones described above; the rest of the place is empty. They are striking, attractive adults, drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for the weather and the work in worn leather, wool and linen, and every face shows plainly what that person feels about what is happening to them at this very moment. "
 DARK = " Staged as dark fantasy: a bold, dynamic pose, deep shadows, one hard light cutting the figures out of the dark, real danger in the air."  # point 1663: dark is the look
-for a in sys.argv[1:]:
-    i, k = a.split('-'); d, t = D[i]['tellings'][int(k) - 1], E[i]['tellings'][int(k) - 1]
-    open(f'{here}/prompts/{a}.txt', 'w').write('\n\n'.join(['A wide landscape event illustration (3:2, wider than tall) for a fantasy mercenary-company management game, shown on the event\'s card: one clear moment, read at a glance, the main action in the middle third.', t['scene'], (PEOPLE if d['people'] else '') + f"The mood of the place and the light is {d['tone']}." + (DARK if d['tone'] in ('menacing', 'fierce', 'tense', 'eerie', 'cool', 'strange') or D[i].get('source') in ('thrall', 'merc and thrall') else ''), STYLE]) + '\n')
+def prompt(d, t, dark):  # d: the dealt telling, t: the written one, dark: a thrall event
+    return '\n\n'.join(['A wide landscape event illustration (3:2, wider than tall) for a fantasy mercenary-company management game, shown on the event\'s card: one clear moment, read at a glance, the main action in the middle third.', t['scene'], (PEOPLE if d['people'] else '') + f"The mood of the place and the light is {d['tone']}." + (DARK if d['tone'] in ('menacing', 'fierce', 'tense', 'eerie', 'cool', 'strange') or dark else ''), STYLE]) + '\n'
+if __name__ == '__main__':
+    for a in sys.argv[1:]:
+        i, k = a.split('-'); d, t = D[i]['tellings'][int(k) - 1], E[i]['tellings'][int(k) - 1]
+        open(f'{here}/prompts/{a}.txt', 'w').write(prompt(d, t, D[i].get('source') in ('thrall', 'merc and thrall')))

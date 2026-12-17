@@ -288,13 +288,65 @@ The relationships system (D-1123) already makes the milestones: engaged, the wed
 
 ## Part 2: How events are made
 
-The step-by-step way the event list, its picture concepts, its texts and its pictures are made, and how to add a new event or a whole new family later. The rules each step follows are in [event-design.md](#part-1-what-an-event-is); this page is the procedure. The designer asked for it (2026-12-13): "pls add the SOP / procedure / link to this artifact as well as guide on if later i have an idea for a new family / event idea you know how to generate everything, including how to conceptualize / generalize etc".
+The step-by-step way the event list, its picture concepts, its texts and its pictures are made, and how to add a new event or a whole new family later. The values, rewards and triggers are in [Part 1](#part-1-what-an-event-is); this part is the procedure and the writing rules. **The list being written now is made as in "How events are made now" and "The writing rules" below**; the sections after them are the first list's way (E-0516), kept as history. The designer asked for it (2026-12-13): "pls add the SOP / procedure / link to this artifact as well as guide on if later i have an idea for a new family / event idea you know how to generate everything, including how to conceptualize / generalize etc".
 
-- **The events artifact** (every tab of the design): https://claude.ai/artifact/EDLhaFJEoCsA2x2Ky4Rm9a
-- **The work folder:** `experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations/` (on GitHub: https://github.com/dolphinigle/airaider/tree/main/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations)
-- **The rulings, in order:** D-1103 points 1481-1506 (the decision log's running list); D-1261, D-1262.
+- **The first list's artifact** (every tab of its design): https://claude.ai/artifact/EDLhaFJEoCsA2x2Ky4Rm9a
+- **The first list's work folder:** `experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations/` (on GitHub: https://github.com/dolphinigle/airaider/tree/main/experiments/E-0516-event-concepts-the-full-list-2-000-by-family-with-variations)
+- **The rulings, in order:** D-1103 points 1481-1506 (the first list), 1640-1692 (the new list) (the decision log's running list); D-1261, D-1262.
 
-### The pipeline at a glance
+### How events are made now (E-0553)
+
+The second list, written from scratch (the designer, D-1103 point 1651: "just draft the list of alle vents from scratch again, and make them vary by tone, location, everything that was already varied"). It replaces the first list's concepts and takes (E-0516, the sections after "The writing rules", kept as history). The work folder is `experiments/E-0553-the-event-list-from-scratch-4-000-events-dealt-by-place-tone/`; its README has the commands and the state. The writers' own text is its `BRIEF.md` and `BRIEF-WRITE.md`; this page holds the rules, and the briefs say them to the writer.
+
+**The designer's six steps (point 1652),** in order; none starts before the one above is done, and steps 3 and 5 wait for the designer's OK:
+
+1. The pictures already drawn stay as placeholders.
+2. Draft the new events, doubling the list (about 1,893 new), so a playthrough rarely shows one twice; the 2,107 live old events are written again too (point 1677), keeping their trigger, effect, star and cast roles.
+3. A pilot with pictures and stories, as an artifact, until the designer's OK. **Done (point 1675).**
+4. The writing: four tellings an event (all men, all women, a man first, a woman first), each its own place, tone and kind of moment, as if four different events with one effect.
+5. The variety checks, then a table with samples for the designer.
+6. Only then the pictures, on the Codex subscription only (point 1653: never the Batch or direct API).
+
+**The pipeline:**
+
+| Step | What happens | Tool |
+|---|---|---|
+| Deal | each telling gets who (genders), place, tone (12, even), kind (26), light (12), frame (10), cast size, and each person's race and build; the races even, orc women at half (point 1655). A building place only where the trigger names the building (point 1688) | `deal.py`, `deal_old.py`, `deal_hall.py`, `deal_gifts.py`, `deal_factions.py`; `fix_places.py` moves a telling whose place breaks the rule |
+| Write | an Opus writer, a dozen events a call: for each telling a title, a text, a picture scene, the faces, `free` | `write.py run N` (the claude CLI on the subscription) |
+| Check | every rule a script can see (lengths, slots, game terms, races in the scene, places, captives) | `check.py`'s `faults()` |
+| Read | a zero-context Opus reader sees each telling as the card (trigger, title, text, effect chip) and names the ones a player would not understand (point 1690) | `reader.py` |
+| Mend | faulty events go back to the writer once, with their faults | `write.py` |
+| Variety | the whole set counted for sameness: places, tones, kinds, lights, frames, materials, faces, smiles, races, effect rows, title and story words, openings | `python3 check.py written/*.jsonl` |
+| Pictures | the scene, the people line, the mood line and the illustration style line; nothing attached | `prompts.py`, `draw.sh ID-TELLING` (Codex) |
+
+**What the list holds:**
+- **Size:** about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
+- **Conditions (point 1642):** a good chunk have no trigger at all (the people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
+- **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there. The condition is specific, and normal play surely meets it.
+- **The Broker's Hall (points 1685, 1686):** 87 events: 10 for the Handler's job; 14 for captives in training, 1★ and 2★ only (seven each; reward row 34); 63 extra quests, 2★ and 3★, two a board (the quest board, the Broker's Hall, the Contracts Office) and reward kind, favour three (reward row 40: one extra quest whose pay surely brings that reward). No auction week.
+- **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and as a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks (`BRIEF-GIFTS.md`).
+- **Factions' first times (point 1657):** 90 queued events, 225 stories (`BRIEF-FACTIONS.md`, `events/firsts.ts`), to `data/faction-events.json`.
+- **Places (points 1645-1648):** a written list of more than 100 (579 now, `places.jsonl`), each with its own materials (tile, brick, plaster, copper, cloth, stone; never wood by default), each used a capped number of times. Inside the fort is fine when the places differ wildly. Sources: the quest locations (`engine/data/locations.json`) and the buildings' named stages (`engine/data/names.ts`).
+
+### The writing rules
+
+Every telling follows these (the designer's rulings; the writer's wording is in `BRIEF.md`):
+
+1. **Something a player would tell a friend about,** that belongs to this place and these people. If it could happen unchanged in any other room, it is the wrong story.
+2. **Four tellings, four events.** Another place, another incident, another mood; if two can be summed up by the same sentence, one is rewritten. No two tellings in a batch share an incident, and the first idea that comes (a rope snapping, a dropped lantern) is passed over.
+3. **The trigger is why it happened, and the effect follows plainly.** A Clumsy unit's clumsiness causes it; a winter event looks like winter. One effect for all four tellings, one or two reward rows worth the star (3 / 6 / 12 / 25 / 50% of the company's week); a gift has a reason; a bad event takes only what it names, nobody dies and nothing is lost for good.
+4. **The story fits any company that meets the trigger** (point 1688). What comes from outside (weather, a stranger, a beast, an accident) and what anybody could do (hold, carry, chase, refuse, take a dare) fits every company. A trade, a pet, a habit or a past, a crew or a building, comes only from the trigger: "The Parrot Gave the Order" belongs to an animal keeper's trigger, not to captives in training. **A building is shown only when the trigger names it** (point 1688): every company has the fort, the Dormitory, the Work Yard and the War Room. **A job or building event stays at its building, at the fort, or around it** (point 1690).
+5. **It makes sense from the card alone** (point 1690: "making no sense is a problem"). The player sees the trigger, the title, the text and the effect chip, never the place's description. The story never hangs on a custom, a saying, an omen or an object made up to join two facts ("rain washed the chalk circles off the yard, and the captives obey less": why would they?). Strange means uncanny (a sound nobody can place), never absurd. The reader checks every telling.
+6. **The text is plain** (samples.md: "who says that?"): a title of two to five words, a plain name for what happened; one or two short sentences, 15 to 40 words: what happened and what came of it. Every word literal; it ends on a fact, not a clever line; no numbers and no game terms. {A} and {B} stand for names.
+7. **Tones are dealt and even** (point 1651): funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful; a funny one is funny, a menacing one dangerous. **Dark is the look, never a sad story** (point 1663): no dead friends, graves, keepsakes or mourning, nobody weeps; at most one story in fifty touches a death.
+8. **Who {A} and {B} can be:** any merc or thrall unless the trigger says otherwise; a part only a free merc could play (walks to town alone, is paid, gives orders) is marked `free` (point 1636). **A captive is never {A} or {B} and never the one the story is about;** captives are seen, unnamed, only where the trigger or the effect names captives, the Prison, the Captive Market, the Broker's Hall or the Training Pit (point 1685).
+9. **Thrall stories live in a hard world** (points 1666, 1679, 1683): rags, an iron collar, chains, guards, hunger, a wary merc; most are tense (an escape, a dare, defiance, a hard choice); about one in five is a small relief inside that world, never cosy. Restraints come before blood and may be heavy where the story earns it (a muzzle, a gag, a hood, a yoke, a chain harness; never ball gags or fetish gear, point 1691); punishment may leave marks. Never sexual; hot is fine, men and women alike, strength and danger. The models: "Four Miles Down the Road" and "Eleven Knives".
+10. **The scene is the picture's prompt** (points 1658, 1663): 60 to 130 words of prose: the hour and the place with its own materials, then each person (gender, race as seen, build, a detail, the face, what the body does), then what is behind. **Show the act, not people looking at it:** the most physical instant, or its plain result (tied up, soaked); nobody just stands, points or watches; at most one telling in five is still. **Faces fit what is happening to that body now,** never a feeling only the backstory explains. Somebody who sees only the picture and the title gets the story. No names, no writing in the picture, no art style.
+11. **Blood looks cool, never "eww"** (point 1674): on a blade, a sleeve, a wound or a lash mark; no beaten faces, nothing gaping, no corpses, no torture in the act. Light from candles, torches, lanterns and fires.
+
+The picture's own rules (the finish, people, content) are in [art.md](art.md) and [scene-art.md](scene-art.md).
+
+### The pipeline at a glance (the first list, E-0516)
 
 | Step | What it makes | Tool (in the work folder) | Who | Status |
 |---|---|---|---|---|
@@ -307,7 +359,7 @@ The step-by-step way the event list, its picture concepts, its texts and its pic
 
 Every step ends with its checker passing and the designer reading a sample.
 
-### Step 1: the concept (what one event is)
+### Step 1: the concept (what one event is) (the first list, E-0516)
 
 A concept is the facts of an event and its moment in plain words. Nothing else is written for the list (point 1502); pictures and texts come from it.
 
@@ -351,7 +403,7 @@ A concept is the facts of an event and its moment in plain words. Nothing else i
 
 **How the list was written:** six Opus writers, three at a time, each given `BRIEF.md` and its part's lines from `PARTS.md` (its families, their targets by star, its starting stock from the rough list E-0515). Each appends JSON lines to `list/p<part>.jsonl` in batches of about 25. Then `python3 check.py` (0 problems needed) and `python3 build10.py BASE.html OUT.html` for tab 10.
 
-### Step 2: the picture concepts (four takes an event)
+### Step 2: the picture concepts (four takes an event) (the first list, E-0516)
 
 Each event has four pictures; the cast's genders pick which one shows (point 1500). The four are different pictures, not one scene with the genders swapped, and they must be varied (point 1505: "not all smiling").
 
@@ -380,14 +432,14 @@ The designer judged five rounds of sample pictures (tab 12; E-0517's ten were th
 11. **Vary the locations** (the designer in play, 2026-12-15, on the full run's pictures: "seems like there is lack of variety in locations. no need to redraw just note for future redraw, if any"). For the next redraw or new events: deal each take a place from the event's whole setting (the building's rooms, its yard, the walls, the road, the river, the town, the fields, a camp, by season and biome) so an event's four takes and a family's events do not keep to the same few rooms; `BRIEF-TAKES.md` carries the same note. Also flagged for a redraw: the "Empty Store Rooms" news (UN-427 The Thieving Quartermaster) two-men take drew a figure with three arms.
 10. **Don't over-constrain** (rounds 1, 3, 4): dealt framings, flat light, forced quiet asides, forced busy scenes and dealt actors for everyone each made the pictures worse. Add a rule only when a picture shows the need.
 
-### Step 3: derive (to build)
+### Step 3: derive (to build) (the first list, E-0516)
 
 From each concept and its takes, the derive pass writes:
 - **the AI description** (point 1500): one plain line for the game AI ("winter fun, everyone gains Morale");
 - **four offline titles and lines**, one for each take's picture, each a different telling (point 1500; the AI-off text, and the AI's dealt examples, samples.md);
 - **four picture prompts**: `pics/prompts.py` shows the form: E-0514's frame, the take's picture and figures (people, body, expression, pose), the people line (hot or not), the style line without "cheerful" (point 1505: it pushed every face to a smile).
 
-### Step 4: the pictures
+### Step 4: the pictures (the first list, E-0516)
 
 **Never attach a style picture (D-1103 point 1650).** The first set attached the tier 2 Common Room to every request; it flattened the art and cost about $0.01 of each $0.016 picture. The style is in words only. **The full set is drawn only at step 6 of point 1652; before it, only the pilot's pictures.**
 
@@ -407,33 +459,7 @@ The designer (D-1103 point 1621): "the fixed events like this to have several po
 
 The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
 
-### The new events (D-1103 points 1640-1652; E-0553)
-
-The designer's six steps (point 1652), in order; none starts before the one above is done, and steps 3 and 5 wait for the designer's OK:
-
-1. The pictures already drawn stay as placeholders.
-2. Draft the additional events, doubling the list (about 1,893 new), so a playthrough rarely shows one twice.
-3. A pilot of about 20 with pictures and stories, as an artifact; iterate until the designer's OK. **Done (point 1675).**
-4. The concepts: four (picture concept, text) pairs an event (all men, all women, two mixed), each with its own place, tone and kind of moment, as if they were four different events.
-5. The variety checks (places spread evenly and so on), then a table with samples for the designer to check.
-6. Only then the pictures, on the Codex subscription only (point 1653: never the Batch or direct API).
-
-
-- **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful. No tone leads. **Dark is the look (poses, shadows, danger), never a sad story** (point 1663): no mourning, deaths in at most 1 of 50.
-- **Thrall events stay in the thralls' world (point 1666):** collars, chains, guards, hunger, danger; about one in five is happy, and then a small relief inside that world, never cosy. Restraints come before blood and may be heavy where the story needs it (point 1679): muzzles, gags, hoods, yokes, weighted collars, chain harnesses, stocks, cages; lash marks, welts, brands and rope burns may show. Never sexual, but sexy or hot is fine (point 1683).
-- **Faces and sense (point 1663):** each face fits what is happening to that person in the picture; the picture and the title alone tell the story.
-- **Races (point 1655):** the nine races even among the people shown, men and women each, orc women at half; dealt by `deal.py`, counted by `check.py`.
-- **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks. `deal_gifts.py`, `BRIEF-GIFTS.md`.
-- **Factions' first times (point 1657):** 90 queued events, 225 stories: `deal_factions.py`, `BRIEF-FACTIONS.md`, `events/firsts.ts`. Built with a plain fact line; stories to `data/faction-events.json`.
-- **One writing phase (point 1660):** no more event text until the principles are settled (the pilot's OK: given, point 1675); now all of it together.
-- **Scenes show the act (point 1658):** scene-art.md rule 6.
-- **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
-- **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there (its trigger is to build). The condition is specific, and normal play surely meets it.
-- **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
-- **Pictures (points 1645, 1654):** the style line in [scene-art.md](scene-art.md), shared with all scene art. From E-0551's version C: no room picture attached, its rendering words, the light and colours as the scene asks; not the slice / middle / hot tone lines or "vivid saturated colors"; the Codex subscription.
-- **Variety checker, before any picture (point 1645):** the whole set is checked for sameness as the units were (E-0354 `variety-brief.md`, `table-check.mjs`): a cap on how often one place, expression, light, framing, pose, beat or story shape may come, counted over the set and over a family, then a reader for what the counts miss. Places come from a written list of at least 100, more is better (point 1648), each used a capped number of times. Sources the designer named: the 360 quest locations (4,364 named rooms, `engine/data/locations.json`) and the 50 buildings (four named stages each, `engine/data/names.ts`: "Tiled Baths", "Marble Thermae"). Inside the fort is fine as long as the places differ wildly (point 1647): name each room and its own materials (tile, brick, plaster, copper, cloth, stone), never wood by default; vary the number of people too (the first set: 90% exactly two).
-
-### Adding one new event idea later
+### Adding one new event idea later (the first list's way; for the new list, deal it and run it through the pipeline above)
 
 1. **Say the moment** in one line: what the player would see, and why it is fun or fitting in this world ("ideas first", event-design "How many events").
 2. **Pick its family** (the table above). If none fits, see "Adding a new family" below.
