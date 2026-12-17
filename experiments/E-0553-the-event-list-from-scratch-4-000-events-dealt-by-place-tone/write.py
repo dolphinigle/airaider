@@ -13,9 +13,11 @@ for f in glob.glob(here + '/out/*.jsonl') + glob.glob(here + '/out-thralls/t*.js
     for x in map(json.loads, open(f)):
         for k, t in enumerate(x['tellings'], 1):
             if t and f'{x["id"]}-{k}' in DRAWN: KEEP.setdefault(x['id'], {})[(D[x['id']].get('slot', 0) + 1) if x['id'][0] == 'T' else k] = (t, x)
-b = read('BRIEF.md'); b = re.sub(r'\nRead first, under .*?\n', '\n', b); b = b[:b.index('## Output')].replace('look the id up in `places.jsonl`, and use the things that belong there', 'use the things that belong there').replace('; their scenes are in `out-thralls/`', '')
-goods = 'The goods of the game: ' + ', '.join(json.load(open(here + '/names.json'))['goods']) + '.'
-SYS = b + '\n\n' + read('BRIEF-WRITE.md') + '\n' + goods
+def system():
+    b = read('BRIEF.md'); b = re.sub(r'\nRead first, under .*?\n', '\n', b); b = b[:b.index('## Output')].replace('look the id up in `places.jsonl`, and use the things that belong there', 'use the things that belong there').replace('; their scenes are in `out-thralls/`', '')
+    goods = 'The goods of the game: ' + ', '.join(json.load(open(here + '/names.json'))['goods']) + '.'
+    return b + '\n\n' + read('BRIEF-WRITE.md') + '\n' + goods
+SYS = system()
 GIFT = '\n\n# The "one of each" events in this batch (their id begins with G)\n' + '\n'.join(l for l in read('BRIEF-GIFTS.md').split('\n')[1:]) + '\n(`effects` is not needed: leave it out. `tellings` holds one.)'
 used = collections.defaultdict(list); lock = threading.Lock(); titles = {}
 def learn(e):
@@ -36,7 +38,7 @@ def job(name, ids):
     f = f'{W}/{name}.jsonl'
     if os.path.exists(f): return
     with lock: body = '\n\n'.join(frame(i) for i in ids)
-    sys_ = SYS + '\n\n' + BUILD + (GIFT if any(i[0] == 'G' and 'gives' in D[i] for i in ids) else ''); out, tok, t0 = {}, 0, time.time()
+    sys_ = system() + '\n\n' + BUILD + (GIFT if any(i[0] == 'G' and 'gives' in D[i] for i in ids) else ''); out, tok, t0 = {}, 0, time.time()
     def take(text, want):
         bad = {i: ['no line came back for it'] for i in want}
         for e in lines(text):
