@@ -132,7 +132,7 @@ The designer's six steps (point 1652), in order; none starts before the one abov
 
 
 - **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful. No tone leads. **Dark is the look (poses, shadows, danger), never a sad story** (point 1663): no mourning, deaths in at most 1 of 50.
-- **Thrall events stay in the thralls' world (point 1666):** collars, chains, guards, hunger, danger; about one in five is happy, and then a small relief inside that world, never cosy.
+- **Thrall events stay in the thralls' world (point 1666):** collars, chains, guards, hunger, danger; about one in five is happy, and then a small relief inside that world, never cosy. Restraints come before blood and may be heavy where the story needs it (point 1679): muzzles, gags, hoods, yokes, weighted collars, chain harnesses, stocks, cages; lash marks, welts, brands and rope burns may show.
 - **Faces and sense (point 1663):** each face fits what is happening to that person in the picture; the picture and the title alone tell the story.
 - **Races (point 1655):** the nine races even among the people shown, men and women each, orc women at half; dealt by `deal.py`, counted by `check.py`.
 - **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks. `deal_gifts.py`, `BRIEF-GIFTS.md`.

@@ -1,0 +1,54 @@
+# How this batch works
+
+You get about a dozen events. Each telling's frame is written out, with its place described. Two kinds:
+
+- **A new event** has no `effects`: choose one or two from the reward list below, right for the star and side, and name them in `effects`.
+- **An old event** (it has `effects`, and `was`, its old story) keeps its trigger, its effect and its cast roles exactly. **The story is yours to make new.** `was` only shows how trigger and effect once fitted together. Do not retell it: at most one of the four may keep its idea, told better, and only if the idea is really good.
+
+**The trigger is why it happened.** A player sees the trigger on the card, so every telling leans on it: for "a Clumsy unit" somebody's clumsiness causes it; for "winter" it is winter in the picture, whatever the dealt light says; "the fort's biome: marsh" means marsh around the fort. "Works at the Smithy" makes {A} the smith, also when the telling happens far from the forge. When the trigger names {faction} or {other}, the text may use those slots too; in the scene describe the people, without naming a realm.
+
+**The effect follows plainly.** A building's output rises or falls because of what happened in the telling, also when it happened elsewhere (the seed was won at the fair). Say the result in plain words, without numbers.
+
+**{A} and {B}** are the cast's roles, the first two people of the frame, with those genders ("he", "she"). When the cast is a group or everyone, use no {A}: say "two of the farm hands", "the cook", "the squad". An old event whose cast says "always a thrall" has that person in rags and collar; "always a merc" is free. Anyone else named {A} or {B} may be a merc or a thrall in the game, so do not call them one.
+
+**If the place really cannot carry the trigger,** put another place id from this batch in `place`; keep this rare. A trigger's race beats a dealt race.
+
+**Different from each other, and from what exists.** Under some places you see titles already written there: find something else to happen. In the whole batch no two tellings share an incident (one falling shelf, one runaway goat, one bet). Avoid the first idea that comes: rope snapping, a lantern dropped, a thief caught by the collar, a bucket of water over the head are everybody's first idea.
+
+**Read your line back as the player.** A title and two sentences, then the chip with the effect. Would they understand who did what, and why the effect follows? Would they smile, shiver or tell somebody?
+
+# The reward list (the size follows from the star: never write an amount)
+
+| row | what it is | stars | write in `what` |
+|---|---|---|---|
+| 1 | goods into the stores | 1-5 | the good, from the goods list |
+| 2 / 32 | gold won / gold lost | 1-5 | "gold" |
+| 3 | one production building's output up or down | 1-4 | the building (Farm, Pasture, Hunter's Lodge, Work Yard, Mine, Workshop, Tailor, Smithy, Alchemy Lab, Apothecary, Kitchen, Brewery, Shrine, Mage Tower, Scriptorium, Atelier) |
+| 4 | one other building's Effectiveness up or down | 1-2 | the building |
+| 5 | {A}'s, {B}'s or both's work up or down | 1-4 | "A", "B" or "both" |
+| 6 | everybody's, or one group's, work up or down | 1-5 | "everyone", a race, "newcomers" |
+| 7 | a need met free | 3-5 | Food, Drink, Hygiene, Clothing, Medicine, Entertainment, ThrallFood, Discipline, Wellbeing |
+| 8 | a need used up faster or slower | 1-5 | the need |
+| 10 / 11 | this week's quest pays more or less gold / more or less of everything | 1-5 | "quest" |
+| 14 | a healing potion found (good) or lost (bad) | 3-5 | "potion" |
+| 15 | a lesson book | 2-4 | a skill |
+| 17 | {A}, {B} or both learn a skill | 1-5 | who, and the skill |
+| 18 | {A}, {B} or both gain experience | 1-5 | "A", "B" or "both" |
+| 19 | a lesson gains or loses weeks (only when the trigger names a lesson) | 2-4 | "A" |
+| 20 | somebody who wants to join, or a relic nobody has studied yet | 1-5 | "recruit" or "relic" |
+| 22 | a locked strongbox | 4-5 | "lootbox" |
+| 24 | favour with a faction (only when the trigger names one) | 1-5 | the faction |
+| 31 | goods lost from the stores | 1-5 | the good |
+| 36 | Morale up or down | 1 (with another row at 2-5) | "A", "B", "both", "everyone", or a race |
+| 37 | Terror up or down, thralls only (good: less of it, or more where the story is about control) | 1 (with another row at 2-3) | "A", "B", "thralls" |
+| 38 | {A} and {B} one step closer or one step apart | 1 (with another row at 2-3) | "closer" or "apart" |
+
+Spread them: no row more than three times in one batch, Morale at most twice.
+
+# Output
+
+Only JSON lines, one an event, in the order given, nothing before or after:
+{"id":"...","name":"what the event is, 3-8 words","ai":"one plain line, 6-18 words: what happened in general and what came of it, true of all four tellings","effects":[{"row":3,"what":"Farm","sign":"+"}],"tellings":[{"title":"...","text":"...","scene":"...","faces":["one for each person described"],"free":"","changed":""}, ...]}
+- An old event leaves `effects` out. `free`: "A", "B" or "AB" when only a free merc could do that person's part, else "". `changed`: the frame field you changed and to what, else "". `place` only when you moved it.
+- A telling marked KEEP is already written and drawn: put null for it, and make the others as good and different from it.
+- Use plain straight quotes inside texts only when somebody speaks, escaped as JSON needs.
