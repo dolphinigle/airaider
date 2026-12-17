@@ -29,8 +29,8 @@ describe('D-1165: the half-tier classification', () => {
   });
   it('an upgrade is clamped to its building\'s opening tier', () => {
     expect(half('Training Ground', 't2')).toBe('T2'); // a T2 building's step to T2 comes with its build
-    // D-1103 point 772: the Broker's Hall and the Training Pit open at T1 (were 2)
-    expect(half("Broker's Hall", 'special:Medium Requests')).toBe('T1');
+    // the Broker's Hall opens at T2 (the designer, 2026-12-17; was T1, D-1103 point 772); the Training Pit at T1 (point 772)
+    expect(half("Broker's Hall", 'special:Medium Requests')).toBe('T2');
     expect(half('Training Pit', 't2')).toBe('T1.5');
   });
   it('every node but a slot costs its half\'s price and pays its line\'s materials of that half', () => {

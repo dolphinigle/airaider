@@ -381,7 +381,7 @@ export const P = {
       // D-0574: the Icehouse, Pyre and Ritual Site merged into the Laboratory (the Mage Tower since D-1103 point 1133)
       // D-1170 (D-1103 point 678, the designer: "captive buildings all of them should be dropped down to T1." / "except training pit"): the
       // Prison, Torture Chamber, Captive Yard, Thrall Mess, Discipline Yard and Captive Market open at T1 (were 2; D-1068's Captive Market at
-      // the tier-2 price); the Training Pit stays 2; the Broker's Hall keeps its card's T2 (D-1160)
+      // the tier-2 price); the Training Pit stays 2; the Broker's Hall keeps its card's T2 (D-1160; T1 by D-1103 point 772, T2 again 2026-12-17)
       Embassy: 2, // D-1122 (D-1103 point 364): a T2 building, priced as the other T2 buildings (its research too, actions.ts researchCost)
       'Training Ground': 2, // D-0409: builds with goods and gold only (the research holds the Prestige); D-1103 point 772: the Training Pit at T1 (was 2); D-1103 point 1435 (the designer: "wait why is colosseum a T2 building?", "yup go"): the Colosseum at T1, as every other Prestige building (was 2, from the first build, no ruling)
       // D-0644: the Contracts Office builds at tier 1 (was 2: 3 wood + 120 g; now 2 wood + 25 g): it opens small and its tier steps carry the cost
