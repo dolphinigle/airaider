@@ -16,7 +16,7 @@ MIDDLE = "Every person is a hot, very attractive adult like the cast of a popula
 HOT = "Every person is a grown adult in their twenties or thirties, drawn hot and very attractive like the characters of a popular modern gacha game: handsome, muscular men and beautiful, curvy women, with appealing outfits that show some skin (bare chests and arms on the men, cleavage, bare shoulders and thigh slits on the women) while staying safe for work: no nudity."
 PEOPLE = {'slice': SLICE, 'middle': MIDDLE, 'hot': HOT}
 STYLE = "Style: a polished, high-quality, finished game illustration with detailed rendering, crisp dark lineart, flat color blocks, soft cel shading and vivid saturated colors, like the key art of a modern anime mobile game. No text, letters or numbers anywhere."
-STYLE_REF = "The attached picture is a finished room from this game: draw in exactly its art style (the same lineart weight, flat colour blocks, cel shading and palette). Take only the style from it, none of its content, layout or light."
+# D-1103 point 1650: no room picture attached and no line about it (it flattened every picture, E-0551)
 BEAST_RULE = "Every wolfkin or cat-folk man is a furry anthro with an animal head and fur all over, never a human man with animal ears; every dragonkin man a scaled dragon anthro. The women of those peoples are human women with animal ears and a tail, or horns."
 
 # a take's gender line against the engine's take record (A, B, only), to prove the order
@@ -44,7 +44,7 @@ for i in sorted(EL, key=lambda i: (EL[i]['star'], i)):
         if not fits(t, et): bad.append(f'{i}-t{k}: {t["genders"]} vs {et}')
         scene = re.sub(r'\s*\{[AB]\}(?=[\s,.;:])', '', t['picture']).replace('  ', ' ').replace('{A}', 'the first one').replace('{B}', 'the other one')
         pid = f'{i}-t{k}'
-        open(os.path.join(OUT, pid + '.txt'), 'w', encoding='utf-8').write('\n\n'.join([FRAME, scene, BEAST_RULE, PEOPLE[el['tone']], STYLE, STYLE_REF]) + '\n')
+        open(os.path.join(OUT, pid + '.txt'), 'w', encoding='utf-8').write('\n\n'.join([FRAME, scene, BEAST_RULE, PEOPLE[el['tone']], STYLE]) + '\n')
         queue.append(pid); n += 1
 # D-1103 point 1561 (the designer: "instead of generating 1*, then 2* etc, generate ONE image per event first. then once done, youc an
 # genereate the remaining 3 per image"): every event's first take first (1★ to 5★), then every event's other takes (same order)

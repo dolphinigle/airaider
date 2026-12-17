@@ -16,7 +16,7 @@ STYLE_DARK = "Style: a polished, high-quality, finished game illustration with d
 REF_LINE = "The attached picture is a finished room from this game: draw with its lineart weight and cel shading. Take only the way it is drawn, none of its content, layout, light or colours."
 STYLE_GRIT = "Style: a polished, high-quality dark fantasy game illustration, painted rather than cel shaded: rich brushwork, heavy inky shadows, weathered textures of rust, mud, wet leather and stone, desaturated earth colours with one strong accent colour, dramatic low light, crisp and in focus, like the key art of a grim dark fantasy RPG. No text, letters or numbers anywhere."
 for k, (scene, people) in SCENES.items():
-    arms = {'A': [people, g['STYLE'], g['STYLE_REF']],   # today's prompt
+    arms = {'A': [people, g['STYLE'], g.get('STYLE_REF', '(the room picture line, dropped since)')],   # today's prompt
             'B': [DARK, STYLE_DARK, REF_LINE],           # dark mood and palette, same drawing style
             'C': [DARK, STYLE_DARK],                     # B without the room picture
             'D': [DARK, STYLE_GRIT]}                     # another art style

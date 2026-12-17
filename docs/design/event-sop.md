@@ -97,17 +97,19 @@ The designer judged five rounds of sample pictures (tab 12; E-0517's ten were th
 From each concept and its takes, the derive pass writes:
 - **the AI description** (point 1500): one plain line for the game AI ("winter fun, everyone gains Morale");
 - **four offline titles and lines**, one for each take's picture, each a different telling (point 1500; the AI-off text, and the AI's dealt examples, samples.md);
-- **four picture prompts**: `pics/prompts.py` shows the form: E-0514's frame, the take's picture and figures (people, body, expression, pose), the people line (hot or not), the style line without "cheerful" (point 1505: it pushed every face to a smile), the style reference picture.
+- **four picture prompts**: `pics/prompts.py` shows the form: E-0514's frame, the take's picture and figures (people, body, expression, pose), the people line (hot or not), the style line without "cheerful" (point 1505: it pushed every face to a smile).
 
 ## Step 4: the pictures
 
+**Never attach a style picture (D-1103 point 1650).** The first set attached the tier 2 Common Room to every request; it flattened the art and cost about $0.01 of each $0.016 picture. The style is in words only. **Event picture generation is stopped (2026-12-17) until the designer says so, samples too.**
+
 - **Where: the OpenAI Batch API or the Codex subscription, either one; never direct API calls for a set** (the designer, 2026-12-16: "for future event works: image should be on batch api OR codex sub").
-  - **Batch API:** `gpt-image` at medium, the style reference attached, half price: 342 pictures for $2.86, all back within 24 hours (E-0539 `batch.py submit`, then `poll`). Copy it for a new set.
+  - **Batch API:** `gpt-image` at medium, half price: 342 pictures for $2.86, all back within 24 hours (E-0539 `batch.py submit`, then `poll`). Copy it for a new set without its attached picture.
   - **Codex CLI** on the ChatGPT plan: free, about 55 s a picture, three at a time, a hidden cap that resets after some hours (E-0517: as good as the API at medium by a blind read; E-0439). `pics/draw.sh ID` draws one; for thousands, E-0450's `launch-production.sh` and `launch-limit-monitor.sh` (they wait out the cap and resume).
   - Push the events first; the game shows its placeholder panel until the pictures are in.
 - **No vision check on the full set** (the designer: "no need for a separate vision check on those images"); a sample's read goes to Haiku only.
 - **Size:** 1536x1024; the prompt says "wide landscape (3:2)" (Codex has no size setting).
-- **The prompt** (point 1509): the frame line, the take's scene (50-90 words of natural prose, written by the takes' writer from the deal; never a list of every figure's fields: "i think you overspecify the gears etc"), the beastfolk rule (wolfkin and cat-folk men furry anthros, dragonkin men scaled dragon anthros, their women human with ears or horns), the people line by tone, the style line and the style reference picture.
+- **The prompt** (point 1509): the frame line, the take's scene (50-90 words of natural prose, written by the takes' writer from the deal; never a list of every figure's fields: "i think you overspecify the gears etc"), the beastfolk rule (wolfkin and cat-folk men furry anthros, dragonkin men scaled dragon anthros, their women human with ears or horns), the people line by tone, the style line.
 
 ## Fixed events (always come): several tellings
 
