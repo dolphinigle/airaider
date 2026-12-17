@@ -134,6 +134,8 @@ The designer's six steps (point 1652), in order; none starts before the one abov
 - **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, grim, sad, strange, tender, rowdy, hopeful. No tone leads.
 - **Races (point 1655):** the nine races even among the people shown, men and women each, orc women at half; dealt by `deal.py`, counted by `check.py`.
 - **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks. `deal_gifts.py`, `BRIEF-GIFTS.md`.
+- **Factions' first times (point 1657):** 90 queued events, 225 stories: `deal_factions.py`, `BRIEF-FACTIONS.md`, `events/firsts.ts`.
+- **Scenes show the act (point 1658):** scene-art.md rule 6.
 - **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there (its trigger is to build). The condition is specific, and normal play surely meets it.
 - **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.

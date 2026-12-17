@@ -938,3 +938,7 @@ The designer (2026-12-16), verbatim: "add todo for before v6 to generate random 
 ## FT-108 — Redo the room pictures in the shared scene style
 
 The designer (2026-12-17), verbatim: "we want to use the same thing for like room images for both battle locations and buildings, and other non splashes/sprites when we redo them later." When the quest rooms, the fort's building rooms and the other scenes are redrawn, use `docs/design/scene-art.md`'s style line and rules (D-1103 point 1654). Try two or three rooms with units standing in front first: the rooms were drawn plain so the units stand out.
+
+## FT-109 — Rework the Broker's Hall whole (next, after the event images)
+
+The designer (2026-12-17), verbatim: "broker office needs to be reworked completely. it is very annoying right now, requiring much micro management." / "its the only remaining game feature thats not great" / "add a todo after we finish fixing event images". D-1103 point 1659. Start by listing every click it asks for in a week and what each one decides, then propose a design with far fewer (a redesign gets mocks before code).

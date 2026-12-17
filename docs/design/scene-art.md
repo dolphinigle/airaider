@@ -19,7 +19,8 @@ For a room with nobody in it, "depth behind the figures" becomes "depth".
 3. **Light and colour follow the scene,** not a house mood: bright for a bright story, dark for a dark one.
 4. **Name the place's own materials** (tile, brick, plaster, copper, marble, cloth, stone). With none named the picture comes out as plain wood; a barracks stayed wooden even so, so give each place its own strong look.
 5. **People in a scene:** "Every person is a striking, attractive adult like the cast of a popular fantasy gacha game, dressed for the weather and the work in worn leather, wool and linen, each with their own expression. The mood is ..."
-6. **Medium quality.** Event pictures on the Codex subscription only (point 1653).
+6. **Show the act** (point 1658): the most physical instant of the story (grappling, hauling, falling, catching) or its plain result (tied up, soaked), never people standing, pointing or watching.
+7. **Medium quality.** Event pictures on the Codex subscription only (point 1653).
 
 ## For the rooms, when they are redone
 
