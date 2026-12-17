@@ -44,7 +44,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 ### People in any picture
 - **Hot but safe for work; adults only** (pts 915, 272, 1486; AGENTS.md): "A grown adult, sexy and hot, still safe for work". Hotness over variety: popular builds and archetypes come up more often, the rest still exist (memory, E-0048).
 - **SFW fails only when genitals show** or a sex act is shown (D-0907, pt 1332). Underwear, cleavage, bare chests, torn clothes never earn a redraw.
-- **Never childlike.** Childlike means a loli or shota look, and that is never allowed. Clean-shaven faces and young adults are not childlike and are fine (D-0907). Stacked youth cues (petite, shy, blush, big eyes, oversized clothes) draw a child, so they are never stacked. The `ADULT` line is on every unit prompt.
+- **Never childlike.** Childlike means a loli or shota look, and that is never allowed. Clean-shaven faces and young adults are not childlike and are fine (D-0907). The `ADULT` line is on every unit prompt.
 - **Beastfolk** (pt 1509): wolfkin and catfolk men are furry anthros, dragonkin men fully scaled anthros; their women are human-skinned with ears and a tail, or horns.
 - **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 

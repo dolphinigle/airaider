@@ -210,7 +210,6 @@ The designer is revisiting every restriction (pt 1692: "we want to revisit ALL r
 | No furry women | pt 1509 |
 | Southern skin never black | D-0824 |
 | No religious cue | D-0823 |
-| Youth words stripped and youth cues never stacked | memory, E-0354 |
 | "Hide", never "leather", near restraints | D-0861 |
 | Collars loose, never throat-fitted | D-0863 |
 | Brands out ("too fetishy"); the event list allows them | D-0913, pt 1679 |
