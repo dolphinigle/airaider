@@ -12,7 +12,7 @@
 //   (P.broker.askStar); P.broker.fromPens of them are built from a captive in the pens. Pay: the captive's price x P.broker.mult (harder:
 //   harderMult) + the Contracts Office's surplus S at the board's level, stamped as `bonus`. A faction's side quest pays its free favour.
 // Choice ids: on 'broker' (its own screen) and 'board': hf<n>u<captive> fill side quest n, hr<n> reroll it, ha<n>u<captive> train and fulfill, hs<n> stop
-// that; on 'pens' and a captive's card: bm<captive><t|s|h> its mark, bf<captive> put it first (again: back to its place). Draws from s.rng
+// that; on 'broker', 'pens' and a captive's card: bm<captive><t|s|h> its mark, bf<captive> put it first (again: back to its place). Draws from s.rng
 // only when it deals (the week's own stream, week/dealWeek).
 
 import { P } from '../params';
@@ -77,6 +77,15 @@ export function trainQueue(s: GameState): Merc[] {
 export function queueWeeks(s: GameState, work = hallWork(s)): Map<string, number | null> {
   let sum = 0;
   return new Map(trainQueue(s).map(c => { sum += trainLeft(c); return [c.id, work > 1e-9 ? Math.max(1, Math.ceil(sum / work - 1e-9)) : null]; }));
+}
+/** The WP each queued captive gets this week at `work` (down the queue, the leftover to the next): the screens' this-week bar. */
+export function queueThisWeek(s: GameState, work = hallWork(s)): Map<string, number> {
+  let left = Math.max(0, work);
+  return new Map(trainQueue(s).map(c => { const put = Math.min(left, trainLeft(c)); left -= put; return [c.id, put]; }));
+}
+/** The captives in the pens the Hall does not train now, with why (not the fully trained ones): marked do not train, converting, on the run. */
+export function notTraining(s: GameState): { c: Merc; why: string }[] {
+  return (s.roster.pens ?? []).flatMap(c => (fullyTrained(c) ? [] : onRun(s, c) ? [{ c, why: 'on the run' }] : converting(s, c) ? [{ c, why: 'converting at the Training Pit' }] : markOf(c) === 'hold' ? [{ c, why: MARK_WORDS.hold }] : []));
 }
 /** The weeks a captive would take if it went first now (train and fulfill's estimate; null with no work). */
 export const weeksFirst = (s: GameState, c: Merc, work = hallWork(s)): number | null => (fullyTrained(c) ? 0 : work > 1e-9 ? Math.max(1, Math.ceil(trainLeft(c) / work - 1e-9)) : null);
@@ -230,7 +239,7 @@ export function brokerChoices(s: GameState): Choice[] {
     if (s.gold >= P.contracts.reroll) out.push({ id: `hr${n}`, group: 'broker', cmd: { t: 'brokerReroll', request: r.id }, label: `Reroll side quest ${n} for ${P.contracts.reroll} gold (a new one comes next week)`, preview: { gold: P.contracts.reroll } });
   }
   const card = sc === 'merc' ? (s.roster.pens ?? []).find(c => c.id === s.screen.id) : undefined;
-  if (sc === 'pens' || card) for (const c of card ? [card] : s.roster.pens ?? []) {
+  if (sc === 'pens' || sc === 'broker' || card) for (const c of card ? [card] : s.roster.pens ?? []) { // the designer, 2026-12-17: the Hall's page is the captives' main menu
     const n = idNum(c.id);
     for (const [k, m] of [['t', 'train'], ['s', 'sell'], ['h', 'hold']] as const) {
       if (markOf(c) !== m) out.push({ id: `bm${n}${k}`, group: 'broker', cmd: { t: 'brokerMark', unit: c.id, mark: m }, label: `Mark ${c.name}: ${MARK_WORDS[m]}${m === 'sell' ? ' (sold at its whole price at the Captive Market once fully trained)' : m === 'hold' ? " (the Broker's Hall skips it)" : ''}` });
@@ -313,9 +322,13 @@ export function queueLines(s: GameState): string[] {
   const q = trainQueue(s), w = queueWeeks(s), work = hallWork(s), first = new Set(s.broker?.first ?? []), aimed = new Set(openRequests(s).flatMap(({ r }) => (r.unit ? [r.unit] : [])));
   const out = [`${BROKER}: the Handlers' work ${round1(work)} WP a week trains one captive at a time, the cheapest first (a captive worth X gold needs X / ${P.base.wpToGold} WP).`];
   if (!q.length) out.push('  Nobody to train (every captive fully trained or marked do not train).');
-  q.forEach((c, i) => out.push(`  ${i + 1}. ${c.name} ${starText(unitStar(c))} worth ${captivePrice(c)}g · Obedience ${round1(c.obedience ?? 0)}/${round1(trainNeed(c))} WP · ${weeksWords(w.get(c.id))}${aimed.has(c.id) ? ' · for a side quest' : first.has(c.id) ? ' · put first' : ''}`));
+  const now = queueThisWeek(s, work), last = q.length ? w.get(q[q.length - 1]!.id) : undefined;
+  q.forEach((c, i) => out.push(`  ${i + 1}. ${c.name} ${starText(unitStar(c))} worth ${captivePrice(c)}g · Obedience ${round1(c.obedience ?? 0)}/${round1(trainNeed(c))} WP${(now.get(c.id) ?? 0) > 1e-9 ? ` (+${round1(now.get(c.id)!)} this week)` : ''} · ${weeksWords(w.get(c.id))} · ${MARK_WORDS[markOf(c)]}${aimed.has(c.id) ? ' · for a side quest' : first.has(c.id) ? ' · put first' : ''}`));
+  if (q.length && last != null) out.push(`  The whole queue is trained in about ${last} week${last === 1 ? '' : 's'}.`);
   const done = (s.roster.pens ?? []).filter(c => fullyTrained(c));
   if (done.length) out.push(`  Fully trained: ${done.map(c => `${c.name} ${starText(unitStar(c))} (${captivePrice(c)}g, ${MARK_WORDS[markOf(c)]})`).join(', ')}.`);
+  const off = notTraining(s);
+  if (off.length) out.push(`  Not training: ${off.map(({ c, why }) => `${c.name} ${starText(unitStar(c))} (${why})`).join(', ')}.`);
   return out;
 }
 

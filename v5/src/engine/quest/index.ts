@@ -136,7 +136,7 @@ export function questChoices(s: GameState): Choice[] {
       if (!buyWhy(s, g, 1)) out.push({ id: `w${i + 1}`, label: `Buy 1 ${g} for ${stallCost(s, g, 1)} gold (${Math.round(stallUnit(s, g) * 100) / 100} a unit; any amount: buy ${g} <n>)`, group: 'buy', cmd: { t: 'buyGoods', good: g, qty: 1 }, preview: { price: stallCost(s, g, 1), qty: 1, good: g, unit: stallUnit(s, g) } });
     });
   }
-  if (s.phase === 'plan' && sc === 'pens') {
+  if (s.phase === 'plan' && (sc === 'pens' || sc === 'broker')) { // the Broker's Hall's page too (the captives' main menu, 2026-12-17)
     // D-0428: the pens screen sells its captives; D-1103 point 1684: no Unknown and no Stranger sells
     // D-1103 point 1165 (the designer: "remove relic sleling menu from market. relic selling is done via relic menu"): no relic here (the Relic menu's rsl<n>)
     // D-1103 point 1234 (the designer: "also remove the selling thrall/captive from market menu"); point 1282 ("remove selling unknowns from market"): the Market sells nothing

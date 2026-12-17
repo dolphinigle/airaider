@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
 import { buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
 import { learnable } from '../src/engine/base/training';
-import { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerPlaces, dealBroker, dealRequest, hallWeek, queueWeeks, requestPay, trainQueue } from '../src/engine/contracts';
+import { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerPlaces, dealBroker, dealRequest, hallWeek, notTraining, queueLines, queueThisWeek, queueWeeks, requestPay, trainQueue } from '../src/engine/contracts';
 import { PIT, buildingTicketOdds, ticketIr, captivePrice, fullyTrained, gainSkillXp, meanTicketStar, newMerc, sellables, skillXpNeed, skillXpTo, starPrice, trainNeed, unitStar, weeklyXp } from '../src/engine/roster';
 import { JOBS, RESEARCH_NODES, type SkillName } from '../src/engine/data';
 import { CAPTIVE_MARKET } from '../src/engine/base/tree';
@@ -279,5 +279,25 @@ describe('let a captive go (D-1103 point 1710)', () => {
     expect(after.broker!.first).toEqual([]);
     expect(after.broker!.requests[0]!.unit).toBeUndefined();
     expect(after.roster.fallen.at(-1)).toMatchObject({ id: c2.id, cause: 'released', was: 'captive' });
+  });
+});
+
+describe("the Broker's Hall page is the captives' main menu (the designer, 2026-12-17)", () => {
+  it('lists the marks, Train first, Sell and open-card for the pens on the broker screen; this week\'s work down the queue; who is not training and why', () => {
+    const { s, c15, c2 } = hall();
+    s.phase = 'plan';
+    s.screen = { name: 'broker', from: 'base' };
+    const ids = choices(s).map(c => c.id);
+    for (const c of [c15, c2]) expect(ids).toEqual(expect.arrayContaining([`bm${idNum(c.id)}s`, `bm${idNum(c.id)}h`, `bf${idNum(c.id)}`, `cpo${idNum(c.id)}`]));
+    const q = trainQueue(s), need0 = trainNeed(q[0]!);
+    const now = queueThisWeek(s, need0 + 0.5);
+    expect(now.get(q[0]!.id)).toBeCloseTo(need0);
+    expect(now.get(q[1]!.id)).toBeCloseTo(Math.min(0.5, trainNeed(q[1]!)));
+    c2.mark = 'hold';
+    expect(notTraining(s)).toEqual([{ c: c2, why: 'do not train' }]);
+    expect(queueLines(s).some(l => l.startsWith('  Not training:') && l.includes(c2.name))).toBe(true);
+    c15.obedience = trainNeed(c15);
+    s.base.buildings[CAPTIVE_MARKET] ??= makeBuilding(CAPTIVE_MARKET);
+    expect(choices(s).some(c => c.cmd.t === 'sell' && c.cmd.id === c15.id)).toBe(true);
   });
 });

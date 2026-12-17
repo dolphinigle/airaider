@@ -64,14 +64,14 @@ function LetGo({ c, send, name }: { c?: Choice; send: ScreenProps['send']; name:
 }
 
 /** FT-109: the captive's mark (train only, train then sell, do not train) and Train first: the engine's bm / bf choices. */
-function MarkButtons({ s, cs, send, c }: Cs & { c: Merc }) {
+export function MarkButtons({ s, cs, send, c, compact }: Cs & { c: Merc; compact?: boolean }) {
   const n = c.id.replace(/^\D+/, ''), now = markOf(c), first = cs.find(x => x.id === `bf${n}`);
   const marks = ([['t', 'train', '🎓'], ['s', 'sell', '🪙'], ['h', 'hold', '⏸']] as const).map(([k, m, icon]) => ({ k, m, icon, c: cs.find(x => x.id === `bm${n}${k}`) }));
   if (!s.base.buildings[BROKER]) return null;
   return (
     <span className="pn-marks" data-testid="captive-marks">
       {marks.map(x => (x.m === now
-        ? <span key={x.k} className="btn small on" aria-current="true" {...tip([MARK_WORDS[x.m], 'its mark now'])}>{x.icon} {MARK_WORDS[x.m]}</span>
+        ? <span key={x.k} className="btn small on" aria-current="true" {...tip([MARK_WORDS[x.m], 'its mark now'])}>{x.icon}{compact ? '' : ` ${MARK_WORDS[x.m]}`}</span>
         : <ChoiceBtn key={x.k} c={x.c} send={send} kind="small" title={x.c?.label}>{x.icon}</ChoiceBtn>))}
       {first && <ChoiceBtn c={first} send={send} kind="small" title={first.label}>{(first.preview as { first?: boolean })?.first ? '⏫ First' : '↩ Its place'}</ChoiceBtn>}
     </span>

@@ -107,6 +107,16 @@ await toBase();
 await page.locator('.hroom[data-door="broker"]').first().dispatchEvent('click');
 await page.waitForSelector('[data-testid="broker-screen"]');
 check((await page.locator('[data-testid="broker-screen"] [data-testid="workers"] [data-testid]').count()) > 0 && (await page.locator('[data-testid="contracts"]').count()) === 0, "the Broker's Hall's page shows its Handlers, apart from the Contracts Office");
+// the designer, 2026-12-17 ("it should be the main captive menu ... show the training queue, expected weeks, and requests if any")
+{ const rows = page.locator('[data-testid="train-queue"] [data-testid="queue-row"]');
+  check(await rows.count() >= 1 && /⏳/.test(await page.locator('[data-testid="train-queue"] [data-testid="queue-weeks"]').first().textContent()), `the Hall's page lists the training queue with the weeks (${await rows.count()} rows)`);
+  check((await page.locator('[data-testid="not-training"] [data-testid="queue-row"]').count()) >= 1, 'the captive being converted shows under Not training');
+  check((await page.locator('[data-testid="side-quests"] [data-testid="request"]').count()) >= 1, "the Hall's page shows the side quests beside the queue");
+  await shot('broker-queue');
+  const id = await page.locator('[data-testid="train-queue"] .bk-list >> nth=0 >> [data-testid="queue-row"]').first().getAttribute('data-unit');
+  await click(`[data-testid="train-queue"] [data-testid="queue-row"][data-unit="${id}"] button:has-text("⏸")`);
+  await page.waitForFunction(u => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).roster.pens.find(c => c.id === u)?.mark === 'hold', id);
+  check((await page.locator(`[data-testid="not-training"] [data-testid="queue-row"][data-unit="${id}"]`).count()) === 1, 'a captive marked do not train on the Hall\'s page moves to Not training'); }
 await shot('broker');
 await toBase();
 

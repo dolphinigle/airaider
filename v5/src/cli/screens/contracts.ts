@@ -71,15 +71,15 @@ const CONTRACTS: Render = s => {
   return out;
 };
 
-/** The Broker's Hall's own screen (FT-109): its Handlers and their place buys, the side quests, the queue. */
+/** The Broker's Hall's own screen (FT-109), the captives' main menu (the designer, 2026-12-17): its Handlers and their place buys, the queue with the weeks and the marks, the side quests. */
 const BROKER_SCREEN: Render = s => {
   const b = s.base.buildings[BROKER];
   if (!b) return [`Build the ${BROKER} first.`];
   return [
     `${BROKER} T${b.tier}${b.eff < 1 ? ` eff ${Math.round(b.eff * 100)}%` : ''} · Handler ${jobsLine(s, b)}`,
     ...placeBuyLines(s, BROKER),
+    '', ...queueLines(s), '  bm<captive>t / s / h marks it train only / train, then sell / do not train · bf<captive> trains it first (again: back to its place) · sell<captive> sells a fully trained one',
     '', ...brokerLines(s), '  hf<n>u<captive> hands a fully trained captive to side quest n · ha<n>u<captive> trains it first and hands it over once trained · hs<n> stops that · hr<n> rerolls',
-    '', ...queueLines(s), '  The marks and "train first": on the pens (show pens).',
   ];
 };
 

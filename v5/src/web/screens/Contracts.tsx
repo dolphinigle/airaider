@@ -1,14 +1,13 @@
-// The Contracts Office's screen: its notice board (D-0405, D-0409; design/requests.md). The Broker's Hall has its own screen (Broker,
-// below; the designer, 2026-12-17: the two apart, D-1096 point 19's one requests screen undone): its Handlers and side quests (FT-109, design/captives.md "The rework"; D-1178: no relic request). The office's head: the pay factor (its
+// The Contracts Office's screen: its notice board (D-0405, D-0409; design/requests.md). The Broker's Hall has its own screen (Broker.tsx,
+// which uses RequestCard from here; the designer, 2026-12-17: the two apart, D-1096 point 19's one requests screen undone): its Handlers and side quests (FT-109, design/captives.md "The rework"; D-1178: no relic request). The office's head: the pay factor (its
 // formula in the tip), this week's takings as stamps with the gold. One parchment notice per offer: the kind's big icon (its rule in the
 // tip), the client as one italic line, what it wants (an icon and a have/need gauge, a skill level), what it pays, and how to fill it:
-// Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel); ✕ declines. The Hall's head: its work a week
-// and queue, the highest star asked, the bonus, the reroll's gold; one card per side quest: the asked skill and star, the trait, what it
+// Deliver (a Supply), a merc's face (a Merc loan, the card then shows who went with Cancel); ✕ declines. RequestCard, one card per side quest: the asked skill and star, the trait, what it
 // pays (the captive's price x1.1 or x1.2 + the bonus), the weeks left as ⏳ pips, the captives that fill it (a tap hands it over) or fit it
 // once trained (a tap trains it first and hands it over when trained), ↻ rerolls. Every number is the engine's (the stamped terms,
 // officePay, loanCandidates, requestMatches, requestNear, requestPay, weeksFirst, the choices' previews); every press a listed choice.
 
-import { OFFICE, BROKER, P, askCap, baseLevel, boardSize, brokerBonus, brokerTier, closedReason, hallWork, officeLines, loanCandidates, officePay, payRule, requestAskText, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, openRequests, trainQueue, traitGlyph, dropLabel, dropWords, firstWords, weeksFirst, weeksWords, valueStar, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
+import { OFFICE, P, baseLevel, boardSize, closedReason, officeLines, loanCandidates, officePay, payRule, requestAskText, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, dropLabel, dropWords, firstWords, weeksFirst, weeksWords, dealFactionName, favourWords, saleMatches, relicOfferMatches, captivePrice, thingPrice } from '../../engine/index';
 import { raceWord, type SkillName } from '../../engine/data';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
 import { SKILL_ICON, r1 } from '../look';
@@ -18,8 +17,7 @@ import { Coins, RelicArt } from '../RelicBits';
 import { ChoiceBtn } from '../ui';
 import { Badge, Chip, Gauge, IconBtn, NodeCard, Pips, PortraitCard, ScreenHead, Slot, tip, type NodeState } from '../kit';
 import { WorkDoes } from './common';
-import { PlaceBuys, Rest, Upgrades, unitOf } from './parts';
-import { JobSlots } from './JobSlots';
+import { Rest, Upgrades, unitOf } from './parts';
 import type { ScreenProps } from './props';
 import './training.css';
 import { SkillIcon } from '../SkillIcon';
@@ -137,7 +135,7 @@ function Head({ s }: { s: GameState }) {
 
 /** One side quest as a card (FT-109): the asked skill and star, the trait, the pay, the weeks left, who fills it (tap hands it over) or fits
  *  it once trained (tap: train it first and hand it over when trained, the weeks on it), ↻ reroll. */
-function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }) {
+export function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }) {
   const fill = requestMatches(s, r).map(m => ({ m, c: cs.find(c => c.id === `hf${n}u${m.id.replace(/^\D+/, '')}`) })).filter(x => x.c);
   const near = requestNear(s, r).map(m => ({ m, c: cs.find(c => c.id === `ha${n}u${m.id.replace(/^\D+/, '')}`) }));
   const reroll = cs.find(c => c.id === `hr${n}`), stop = cs.find(c => c.id === `hs${n}`), weeks = requestWeeksLeft(s, r), aim = r.unit ? s.roster.pens.find(m => m.id === r.unit) : undefined;
@@ -165,32 +163,6 @@ function RequestCard({ s, cs, send, r, n }: Cs & { r: BrokerRequest; n: number }
         </span>} />
       {reroll && <span className="ct-x"><IconBtn icon="↻" size="sm" tip={['Reroll', reroll.label]} c={reroll} send={send} /></span>}
     </div>
-  );
-}
-
-/** The Broker's Hall's own screen (the designer, 2026-12-17: apart from the Contracts Office's): its Handlers (JobSlots and the place
- *  buys, as on its card), its work a week and queue, the side quests' rules, the cards. */
-export function Broker({ s, cs, send }: ScreenProps) {
-  const b = s.base.buildings[BROKER];
-  if (!b) return <section className="screen ct" data-testid="broker-screen"><ScreenHead title={BROKER} cs={cs} send={send} /><p className="note">🔒 Build the {BROKER} first.</p></section>;
-  const work = hallWork(s), q = trainQueue(s);
-  return (
-    <section className="screen ct" data-testid="broker-screen">
-    <ScreenHead title={BROKER} cs={cs} send={send} />
-    <div className="ct-hall" data-testid="broker">
-      <h3 className="uh">⚖️ {BROKER} <Upgrades s={s} name={BROKER} cs={cs} send={send} label /></h3>
-      <div className="ct-staff" data-testid="workers"><JobSlots s={s} b={b} cs={cs} send={send} /><PlaceBuys s={s} name={BROKER} cs={cs} send={send} /></div>
-      <div className="ct-tiers">
-        <Chip size="sm" icon="⛓" n={r1(work)} text="WP" tip={['Training', `${r1(work)} WP a week into the captives' Obedience`, `${q.length} in the queue`, q[0] ? `next: ${q[0].name}` : null]} />
-        <Chip size="sm" icon="⭐" n={<StarRow n={askCap(s)} size="xs" tip={false} />} tip={['Asks up to', `${askCap(s)}★ at T${brokerTier(s)}`]} />
-        <Chip size="sm" icon="🪙" n={`+${brokerBonus(s)}`} tip={['Bonus', `each side quest pays the captive's price x${P.broker.mult} (x${P.broker.harderMult} with a trait) + ${brokerBonus(s)} gold`]} />
-        <Chip size="sm" icon="↻" n={P.contracts.reroll} tip={['A reroll', `${P.contracts.reroll} gold: a new side quest next week`]} />
-      </div>
-      <div className="ct-board">{openRequests(s).map(({ r, n }) => <RequestCard key={r.id} s={s} cs={cs} send={send} r={r} n={n} />)}</div>
-      {!openRequests(s).length && <p className="note">⚖️ No side quests: they come once the pens (the Prison) stand.</p>}
-    </div>
-    <Rest cs={cs} send={send} handled={['open', 'brokerFill', 'brokerReroll', 'brokerAim', 'assign', 'unassign', 'buy', 'buyAndUpgrade']} />
-    </section>
   );
 }
 

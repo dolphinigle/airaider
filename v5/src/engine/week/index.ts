@@ -233,7 +233,7 @@ export function weekChoices(s: GameState): Choice[] {
       }
     }
     // D-0428 (ui-ai.md Pens): each captive's card opens from the pens (its id number: the list shrinks as captives leave)
-    if (sc === 'pens' && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
+    if ((sc === 'pens' || sc === 'broker') && pensOpen(s)) (s.roster.pens ?? []).forEach(c => out.push({ id: `cpo${idNum(c.id)}`, label: `Open ${c.name}'s card`, group: 'open', cmd: { t: 'open', screen: 'merc', id: c.id } }));
     // D-0428 (ui-ai.md Pens), D-1063: the pens also open from the Prison's cells screen and card, and from a captive's card (its way back)
     if (pensOpen(s) && ((sc === 'building' && s.screen.id === 'Prison') || sc === 'cells' || sc === 'roster' || (sc === 'merc' && (s.roster.pens ?? []).some(c => c.id === s.screen.id)))) out.push({ id: 'pens', label: LABEL.pens!, group: 'open', cmd: { t: 'open', screen: 'pens' } });
     // the designer, 2026-12-17: the Training Pit's and the Broker's Hall's cards open their own screens
