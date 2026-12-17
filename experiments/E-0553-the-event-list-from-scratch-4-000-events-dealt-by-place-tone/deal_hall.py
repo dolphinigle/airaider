@@ -26,8 +26,8 @@ for st, sd in [(1, 'good'), (1, 'good'), (1, 'good'), (1, 'bad'), (1, 'bad'), (2
 A = {'A': 'the Handler, always a merc'}; none = 'none (captives, guards or the weather do it; captives are seen, unnamed)'; any_ = {'A': 'any merc or thrall of the company, who is not the Handler'}
 for st, sd, c in [(1, 'good', A), (1, 'good', none), (1, 'bad', A), (1, 'bad', none), (1, 'good', any_), (2, 'good', A), (2, 'good', any_), (2, 'bad', A), (2, 'bad', none), (2, 'good', A), (1, 'bad', any_), (2, 'good', none), (2, 'good', A), (1, 'good', A)]:
     S.append(('training', st, sd, "a captive is in training at the Broker's Hall", c, [{'row': 34, 'text': f'the captives in training {"gain" if sd == "good" else "lose"} obedience (' + {1: 'a little', 2: 'some'}[st] + ')'}]))
-GIFT = {'extra gold': (2, 4), 'a load of goods': (2, 3), 'favour with {faction}': (2, 3, 4), 'a relic nobody has studied yet': (3, 4), 'somebody who wants to join the company': (3, 4), 'a new captive': (3, 4),  # reward type: the stars of its events
-        'a locked strongbox': (4, 5), 'a lesson book': (2, 3), 'a healing potion': (3, 4), 'extra experience': (2, 3)}
+GIFT = {'extra gold': (2, 3), 'a load of goods': (2, 3), 'favour with {faction}': (2, 3, 3), 'a relic nobody has studied yet': (2, 3), 'somebody who wants to join the company': (2, 3), 'a new captive': (2, 3),  # reward type: the stars of its events (2 and 3 only, the designer)
+        'a locked strongbox': (2, 3), 'a lesson book': (2, 3), 'a healing potion': (2, 3), 'extra experience': (2, 3)}
 for b in ('the quest board', HALL, OFF):  # point 1686: one to three events for each board x reward type
     for g, sts in GIFT.items():
         for st in sts:

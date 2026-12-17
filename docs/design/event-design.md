@@ -165,7 +165,7 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 36 | **Morale moodlet ±** (to one, a pair, a group, all) | **0** | — | the designer's ruling |
 | 37 | **Terror ±** (a thrall) | **0** | — | Morale's twin |
 | 38 | **A relation step** (friend, rival, lovers; a wedding) | **0** | — | its moodlets are Morale |
-| 40 | **An extra quest** (the quest board, the Contracts Office or the Broker's Hall) that surely brings one reward on top of its pay | the reward's own value; the quest pays for its own work | — | an ordinary quest beside the board's own places (D-1103 point 1686) |
+| 40 | **An extra quest** (the quest board, the Contracts Office or the Broker's Hall) that surely brings one reward on top of its pay | the reward's own value; the quest pays for its own work | 2★ or 3★ only (the designer) | an ordinary quest beside the board's own places (D-1103 point 1686) |
 
 D-0406's rules still bind the list: no permanent loss, nothing taken before the player can act, and selling always works. That keeps out rows 39, 32 beyond the gold the player holds, and any unwarned loss.
 
