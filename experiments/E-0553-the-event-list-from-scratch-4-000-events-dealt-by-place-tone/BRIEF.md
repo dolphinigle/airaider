@@ -16,7 +16,7 @@ Your frames file has one event a line. The frame was dealt so that the whole lis
 | `who`, `cast`, `people` | how many are in the picture, and each one's gender, race and build. The first is {A}, the second {B}; the others are outsiders or unnamed members of the company. In a crowd, `people` are the ones in front |
 | `place` | where it happens: look the id up in `places.jsonl`, and use the things that belong there |
 | `tone` | the energy of the moment, never sorrow. Commit: a funny one is funny, a menacing one looks dangerous |
-| `kind` | the kind of incident |
+| `kind` | the kind of incident. **`a slice of life`** is an ordinary moment of the company's days, nothing at stake: a dragonkin huddled by the stove in winter, a merc darning socks by the fire, two of them dozing in the sun on the wall, the cook trying a new stew, a game of dice after supper. Small and warm or funny, and the small effect follows from it plainly (they rested well, the stew was good). |
 | `light`, `frame` | the hour and weather, and how the picture is seen |
 
 Read first, under /home/irvan/airaider/4: `docs/design/events.md` ("The values" and "Every reward and penalty", with what was removed) and `docs/design/samples.md` section 2 (the plain voice).

@@ -311,7 +311,7 @@ The second list, written from scratch (the designer, D-1103 point 1651: "just dr
 
 | Step | What happens | Tool |
 |---|---|---|
-| Deal | each telling gets who (genders), place, tone (12, even), kind (26), light (12), frame (10), cast size, and each person's race and build; the races even, orc women at half (point 1655). A building place only where the trigger names the building (point 1688) | `deal.py`, `deal_old.py`, `deal_hall.py`, `deal_gifts.py`, `deal_factions.py`; `fix_places.py` moves a telling whose place breaks the rule |
+| Deal | each telling gets who (genders), place, tone (12, even), kind (26, plus `a slice of life` for the 1★ events: all of the old ones', 60% of the new ones' gentle tellings, point 1723), light (12), frame (10), cast size, and each person's race and build; the races even, orc women at half (point 1655). A building place only where the trigger names the building (point 1688) | `deal.py`, `deal_old.py`, `deal_hall.py`, `deal_gifts.py`, `deal_factions.py`; `fix_places.py` moves a telling whose place breaks the rule |
 | Write | an Opus writer, a dozen events a call: for each telling a title, a text, a picture scene, the faces, `free` | `write.py run N` (the claude CLI on the subscription) |
 | Check | every rule a script can see (lengths, slots, game terms, races in the scene, places, captives) | `check.py`'s `faults()` |
 | Read | a zero-context Opus reader sees each telling as the card (trigger, title, text, effect chip) and names the ones a player would not understand (point 1690) | `reader.py` |
