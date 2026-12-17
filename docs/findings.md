@@ -293,6 +293,7 @@ Rules:
 - **Four opaque event-style thrall studies retained the full painting to every edge.** All four fit the card with 0.37–3.35% crop loss. Three still had portrait contact, so check portrait spacing independently before scaling. (E-0557)
 - **A jumping overhead blow reads at card size when both boots clear the shadow and the weapon stays above the head.** The designer preferred the original archer and shield guard. A foreground arrow and flying latch left the direction of attack ambiguous in the retries. (E-0558)
 - **Heavy thrall restraints (muzzle, gag, yoke, pillory with lash marks) draw on the Codex subscription without refusals when the prompt names each piece plainly and the scene gives it a reason; a zero-context Haiku read caught six prompt faults first** (E-0559)
+- **Enemy concepts written in the unit splash format (elites as their own concepts, creatures with head-and-shoulders portraits) draw cleanly on the Codex subscription: 12 of 12, no refusal** (E-0560)
 
 ## Doesn't work
 
