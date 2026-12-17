@@ -101,7 +101,7 @@ From each concept and its takes, the derive pass writes:
 
 ## Step 4: the pictures
 
-**Never attach a style picture (D-1103 point 1650).** The first set attached the tier 2 Common Room to every request; it flattened the art and cost about $0.01 of each $0.016 picture. The style is in words only. **Event picture generation is stopped (2026-12-17) until the designer says so, samples too.**
+**Never attach a style picture (D-1103 point 1650).** The first set attached the tier 2 Common Room to every request; it flattened the art and cost about $0.01 of each $0.016 picture. The style is in words only. **The full set is drawn only at step 6 of point 1652; before it, only the pilot's pictures.**
 
 - **Where: the OpenAI Batch API or the Codex subscription, either one; never direct API calls for a set** (the designer, 2026-12-16: "for future event works: image should be on batch api OR codex sub").
   - **Batch API:** `gpt-image` at medium, half price: 342 pictures for $2.86, all back within 24 hours (E-0539 `batch.py submit`, then `poll`). Copy it for a new set without its attached picture.
@@ -119,7 +119,17 @@ The designer (D-1103 point 1621): "the fixed events like this to have several po
 
 The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
 
-## The new list, from scratch (D-1103 points 1640-1651, 1651)
+## The new events (D-1103 points 1640-1652; E-0553)
+
+The designer's six steps (point 1652), in order; none starts before the one above is done, and steps 3 and 5 wait for the designer's OK:
+
+1. The pictures already drawn stay as placeholders.
+2. Draft the additional events, doubling the list (about 1,893 new), so a playthrough rarely shows one twice.
+3. A pilot of about 20 with pictures and stories, as an artifact; iterate until the designer's OK.
+4. The concepts: four (picture concept, text) pairs an event (all men, all women, two mixed), each with its own place, tone and kind of moment, as if they were four different events.
+5. The variety checks (places spread evenly and so on), then a table with samples for the designer to check.
+6. Only then the pictures, on the Codex subscription only (point 1653: never the Batch or direct API).
+
 
 - **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, grim, sad, strange, tender, rowdy, hopeful. No tone leads.
 - **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.

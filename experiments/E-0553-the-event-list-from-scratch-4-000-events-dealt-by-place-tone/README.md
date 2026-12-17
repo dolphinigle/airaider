@@ -1,10 +1,10 @@
 ---
 id: E-0553
-title: The event list from scratch: 4,000 events dealt by place, tone, cast and cause
+title: "About 1,900 new events, each with four tellings dealt by place, tone, people and cause"
 date: 2026-12-17
 status: running
 type: lab
-question: Do 4,000 events stay varied when each one's place, tone, people, kind of moment and trigger are dealt before anyone writes it?
+question: Do about 1,900 new events, four tellings each, stay varied when each telling's place, tone, people, kind of moment and trigger are dealt before anyone writes it?
 verdict:                  # one line, filled in when done: the answer
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
@@ -14,10 +14,21 @@ commit:                   # the commit or tag of the code it ran on, if any
 
 The designer: "just draft the list of alle vents from scratch again, and make them vary by tone, location, everything that was already varied" (D-1103 point 1651), after "WAY TOO MANY have samey vibes, either locations, expressions, etc." (point 1645). The first list (E-0516) left place and tone to its writers: 80% of its pictures stood at the fort and 90% showed exactly two people. If the checker or a reader still finds sameness in the pilot, the deal changes before the rest is written.
 
+## The steps (the designer's, D-1103 points 1652, 1653)
+
+1. [done] The old pictures stay as placeholders; the old 2,107 events stay.
+2. [now] Draft the new events: `places.jsonl`, then `python3 deal.py`, then the writers.
+3. Pilot of about 20 with pictures and stories, as an artifact, until the designer's OK. Pictures: Codex only, nothing attached, E-0551's G wording (`prompts3.py`), E-0551's `draw.sh` as the form.
+4. Four (picture concept, text) pairs an event: all men, all women, two mixed, as if four different events.
+5. Variety checks (`check.py`, to be moved to tellings), then a table with samples for the designer.
+6. The pictures, Codex only.
+
+**Not done yet:** `BRIEF.md` and `check.py` still describe one telling an event with the old frame fields; `deal.py` now deals four (`tellings`: who, place, tone, kind, people). The "last week's quest went to a place of kind X" trigger is not in the engine (D-1103 point 1643).
+
 ## Setup
 
 1. `places.jsonl`: 260 places with their own look, from the 50 buildings' stages and the 360 quest locations (an Opus writer).
-2. `deal.py`: 4,000 frames (`deals.jsonl`), seeded; `names.json` is the game's own names (E-0516 `names.mts`).
+2. `deal.py`: 1,893 frames (`deals.jsonl`), four tellings each, seeded; `names.json` is the game's own names (E-0516 `names.mts`).
 3. `BRIEF.md`: the writers' brief; Opus writers, two at a time. A pilot first, shown to the designer, then the rest.
 4. `check.py`: the variety checker. Text only: no pictures are drawn (D-1103 point 1650).
 
