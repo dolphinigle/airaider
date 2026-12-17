@@ -364,7 +364,7 @@ function Traits({ s, m }: { s: GameState; m: Merc }) {
       {n > 0 && <span className="mc-injpips" role="img" {...tip(['Injuries', `${n} of ${max}`, `past ${max}, a down stacks on a held one`])}>
         ✚ {Array.from({ length: max }, (_, i) => <span key={i} className={`mc-ip${i < n ? ' on' : ''}`} />)}
       </span>}
-      {n > 0 && !m.thrall && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${injuryLabel(worstInjury(m)!)} next: ${healFee(m)} gold`, 'a bed heals the worst injury a week', 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
+      {n > 0 && !m.captive && <span className={`mc-injfee${s.gold < healFee(m) ? ' short' : ''}`} data-testid="heal-fee" {...tip(['Treatment fee', `${injuryLabel(worstInjury(m)!)} next: ${healFee(m)} gold`, 'a bed heals the worst injury a week', 'short of gold, it waits in the bed'])}>🩹 {healFeeText(s, m)}</span>}
     </div>
   );
 }

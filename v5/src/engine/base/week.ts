@@ -5,7 +5,7 @@
 import { P, terrorTable } from '../params';
 import { BASIC_NEEDS, BUILDINGS, DREADS, GOODS, LEAVE_NEEDS, NEED_BUILDING, NEEDS, needName, type LeaveNeed } from '../data';
 import type { AccessMode, BuildingState, FlowLine, GoodAccess, GameEvent, GameState, Merc, PrestigeDetail, TilePlan, WorkLine, Wp } from '../types';
-import { allUnits, round1 } from '../util';
+import { allUnits, findUnit, round1 } from '../util';
 import { injuryFee, injuryLabel, supported, worstInjury } from '../roster';
 import { drainMult, needFree, outputMult, useMult } from '../events/read';
 import { needsMult } from '../difficulty'; // FT-036 (D-1103 point 971): the setting scales what a basket draws
@@ -173,7 +173,7 @@ export const healFeeText = (s: GameState, m: Merc): string | null =>
  * and it heals the first week the fee is paid (D-0670). A merc with no injury left leaves the bed. The line carries the fee paid or the gold short.
  */
 function heal(s: GameState, b: BuildingState, id: string, ev: GameEvent[]): WorkLine {
-  const m = s.roster.mercs.find(u => u.id === id);
+  const m = findUnit(s, id); // the designer 2026-12-17 ("is infirmary bugged for thralls?"): a thrall Patient too (point 1124), was the mercs alone: it lay in its bed unhealed
   const line: WorkLine = { unit: id, building: b.name, job: 'Patient', wp: 0, made: {}, note: 'patient' };
   const inj = m && worstInjury(m);
   if (m && inj) {

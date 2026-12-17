@@ -292,7 +292,7 @@ const weeklyWages = (s: GameState): number => s.roster.mercs.reduce((a, m) => a 
 const feesDue = (s: GameState): number => {
   const inf = s.base.buildings.Infirmary, k = JOBS.Infirmary?.findIndex(j => j.kind === 'patient') ?? -1;
   const beds = inf && k >= 0 ? inf.jobs[k]?.workers ?? [] : [];
-  return s.roster.mercs.reduce((a, m) => a + (m.injuries.length && beds.includes(m.id) ? healFee(m) : 0), 0);
+  return allUnits(s).reduce((a, m) => a + (m.injuries.length && beds.includes(m.id) ? healFee(m) : 0), 0); // a thrall Patient's fee too (2026-12-17)
 };
 export const goldReserve = (s: GameState): number => Math.max(5, HABITS.wageReserveWeeks * weeklyWages(s) + feesDue(s)) + winterKeep(s) + feedKeep(s);
 /**
@@ -1383,7 +1383,7 @@ function staffing(s: GameState, goals: Candidate[]): Staffing {
   // the home workers' injuries when a bed stands free; E-0350 R4 had a fifth to a quarter of the roster injured beside empty beds)
   let spareGold = s.gold - HABITS.wageReserveWeeks * weeklyWages(s) - feesDue(s);
   const affords = (m: Merc): boolean => { const inBed = inf?.jobs[pk]?.workers.includes(m.id); if (inBed) return true; if (spareGold < healFee(m)) return false; spareGold -= healFee(m); return true; };
-  const sick = inf ? s.roster.mercs.filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && m.injuries.length > 0)
+  const sick = inf ? allUnits(s).filter(m => m !== bestDoc && m !== soleServer && !away.has(m.id) && m.injuries.length > 0)
     .sort((a, b) => healFee(b) - healFee(a) || b.injuries.length - a.injuries.length || b.battle.length - a.battle.length) // D-1112: the costliest heal first
     .filter(m => m.injuries.length >= 2 || m.battle.length > 0 || (HABITS.bedAnyInjured && affords(m))).slice(0, inf.jobs[pk]?.slots ?? 0) : [];
   const r = place(sick); // D-0671: a bed heals one injury a week for its fee, Doctor or not
