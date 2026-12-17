@@ -1,10 +1,10 @@
 # Unit art: mercs and thralls
 
-The one page for merc and thrall art: the concept table (mercs and thralls in one table), the splash, the four faces, the sprite sheet, the unit variety rules and how the set is made. The rules shared by every picture are in [art.md](art.md); the in-game redraw (buttons, stored look, edits) is in [unit-redraw.md](unit-redraw.md). Older pages, tool notes and records point here (D-1103 point 1689).
+The one page for merc and thrall art: the concept table (mercs and thralls in one table), the splash, the four faces, the sprite sheet, how the table is written, variety (the core rule), how the set is made and how to add entries. The rules shared by every picture are in [art.md](art.md); the in-game redraw (buttons, stored look, edits) is in [unit-redraw.md](unit-redraw.md). Older pages, tool notes and records point here (D-1103 point 1689).
 
 Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
 
-**Status (2026-12-17): the complete regeneration** (pts 1687, 1689, 1691, 1692). The merc and thrall concept tables are rewritten as one table and every look is drawn again on these rules. Kept as they are: the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
+**Status (2026-12-17): the complete regeneration** (pts 1687, 1689, 1691, 1692). The table's rules are ruled (section 2 "How the table is written", section 9 "Variety", section 5's restraint table; pts 1717-1719, pilot E-0562); to add entries, section 12. The merc and thrall concept tables are rewritten as one table and every look is drawn again on these rules. Kept as they are: the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
 
 ## 1. What one look is
 
@@ -58,19 +58,25 @@ One look = one concept row, drawn as two images and cut into game files:
 | `palette` | three named colours with hex | section 4 |
 | `restraint` | thralls: weight, pieces as worn, signature piece | section 5 |
 | `keepsake`, `jobPiece`, `before` | thralls: the old life | section 5 |
-| `splash.pose`, `splash.kind` | the splash moment; work, combat or quiet | section 6 |
+| `heritage`, `skin`, `dress` | human races: the people, the skin, the dress culture | sections 3, 9 |
+| `ragsCut`, `hair` | thralls: fitted, covered, open or bare; furry men: hair or fur only | sections 5, 9 |
+| `variant` | the weapon or tool variant in a few words | section 9 |
+| `splash.pose`, `splash.kind`, `splash.shape` | the splash moment; work, combat or quiet; its pose shape | sections 6, 9 |
 | `splash.location`, `splash.setting` | the place id from [places.md](places.md); the painted place and its props | section 6 |
 | `faces{neutral, happy, serious, shocked}` | four face lines | section 7 |
 | `poses{14}` | the sheet's pose lines, stored for mercs and thralls alike | section 8 |
 
-### How the table is written (pt 1717; draft rules, E-0562 pilot; *Claude's* until the designer reads the pilot)
+### How the table is written (pts 1717-1719; ruled after the E-0562 pilot)
+
+**This page is the writers' brief:** the writer's system prompt quotes sections 2 to 7 and 9 of this page word for word (E-0562 `pilot2.py`), so a rule written here reaches the writer; a rule anywhere else does not.
 
 The model is the first table (E-0208 concepts, E-0213 poses, E-0354 humans), which the designer calls the standard (E-0555): one character per style, a fresh reader comparing pairs, the colours checked as schemes. The new table differs in two ways: **five or six looks share each group**, so variety has to hold inside a group as well as across the table; and **every splash is a painted place** (D-1273), dealt from [places.md](places.md).
 
 1. **One builder, in steps:** deal (code), write the concepts (Opus), check (code), read across tables (Opus), then the sheet poses (E-0213's writer brief and the pose rules), then the archetype or disposition mapping. A small sample gallery goes to the designer before any bulk drawing (D-1253, pt 1676). The old builders would undo hand edits (E-0473, E-0544; E-0520-0526) and are not rerun.
 2. **One writer call writes one whole group**, all its five or six looks together, so they are planned against each other: it first sketches each picture in a few words (`plan`, as E-0213's `_plan`), reads the sketches against each other and against the pose shapes already used in the table, then writes. It also gets the group's siblings written so far in the same race and gender table (name, twist, one-line picture) and the same job's looks in the other tables of that gender, so it never repeats them. Opus at medium effort (pt 1707).
 3. **Code deals each look's inputs before the writer sees them** (variety from dealt inputs, E-0552): the writer may trade a dealt input for a better fit and says why, but the group must stay spread.
-   - **Lead archetypes** (mercs): two per look, of different temperaments, dealt so every archetype of the gender leads about equally across the race and gender table (about three or four times). The mapping step later gives every one of the 144 archetypes of the gender a look in each group (pt 1623). **Lead dispositions** (thralls): the 30 split into the group's five looks, a different split in each group (D-1253).
+   - **The game's own lists** (pt 1719): archetypes are the game's, `v5/src/engine/data/archetypes.json` (152: the 135 for any gender plus the gender's own, 144 a gender); dispositions are the engine's 30 `TEMPERAMENTS` (`v5/src/engine/roster/archetypes.ts`: the archetypes' temperaments plus the ten captivity ones, Violent in place of Dangerous); races, fighting styles and work skills are the engine's. The table never keeps its own copy: when a game list changes, the table follows (section 12).
+   - **Lead archetypes** (mercs): two per look, of different temperaments, dealt so every archetype of the gender leads about equally across the race and gender table (about three or four times). The mapping step later gives every one of the 144 archetypes of the gender a look in each group (pt 1623). **Lead dispositions** (thralls): two per look, ten different in a group, a different set in each group; the mapping step later maps all 30 in every group (D-1253).
    - **Body**, from the race and gender mix (`quotas-v4.json` scaled to the table's size): at most two looks of one body in a group; every body of the gender in the table (pt 1342).
    - **Clothing family** (mercs), from the same mix; no two looks of a group in one family. **Dress culture** (human races): about half in their own culture's dress (E-0354).
    - **The moment:** work, combat or quiet, at least two kinds in every group; a fighting style leans combat, a work skill leans work (D-1254). Thralls outside the combat classes are dealt work or quiet.
@@ -95,7 +101,7 @@ The model is the first table (E-0208 concepts, E-0213 poses, E-0354 humans), whi
    - **Face lines stay inside a chest-up portrait** with the eyes on the viewer: no tail, feet or hands below the chest, no eyes closed or looking aside.
 9. **Colours as schemes:** within a race and gender table no two schemes under 35 (mean RGB distance after best matching), across the gender none under 30; single colours may repeat (E-0208 `color-check.mjs`). Thralls keep dull rags and vivid natural colours (section 5).
 10. **Checks before anyone draws:** code checks every row (fields, counts, the deal kept, words, colours, places, bodies, restraint weights, heights); a separate Opus reader at low effort reads the same job across the race and gender tables, and men against women, and asks which would look like the same picture flipping through the roster (E-0208 audit, E-0555); a zero-context Opus reader at medium reads the rendered prompts (D-1214) and its notes are applied before drawing, all but the bulge phrase, which is the designer's (section 3).
-11. **Order:** a pilot of three groups for the designer (E-0562), then one race and gender table, then the rest; drawing only after the designer's read.
+11. **Order:** the pilot is done (E-0562, two rounds, 36 looks; pt 1719: "ok looks good now"); next one full race and gender table with the code checker for the designer's read, then the rest; the sheet poses and the mapping after the concepts; drawing only after the designer's read.
 
 ## 3. Who is drawn
 
@@ -160,9 +166,9 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 - **Restraints show off the body** (pts 1683, 1695): written so the gear frames the muscle: a chain taut across a straining chest, cuffs biting into flexed arms, a harness framing the shoulders. A restraint may tie the thrall to its work: a smith chained to the forge, mid-blow.
 - **Restraints belong to the scene** like any prop: what a thrall wears or is fixed to follows its story and its place, for variety (pts 1691, 1693).
 
-### The restraint variety table (pt 1718; dealt by code, checked at every level, section 9)
+### The restraint variety table (pts 1718, 1719; dealt by code, checked at every level, section 9)
 
-Code deals each thrall look its weight, pieces, collar and, when heavy, its signature piece; the writer words them onto the body and into the scene. The shares are *Claude's*, from E-0359's deal and the designer's picks after it (D-0913, t7).
+Code deals each thrall look its weight, pieces, collar and, when heavy, its signature piece; the writer words them onto the body and into the scene. The shares come from E-0359's deal and the designer's picks after it (D-0913, t7), accepted with the pilot (pt 1719).
 
 | Weight | Share of a table | What it is |
 |---|---|---|
@@ -317,3 +323,27 @@ The designer is revisiting every restriction (pt 1692: "we want to revisit ALL r
 | Body hair on Northern men only | E-0206 |
 | One or two ears-only kin men a race; no mature furry men (both against pt 1509 and pt 1342) | E-0354 |
 | Masochistic never aroused | D-0861 |
+
+## 12. Adding entries (pt 1719)
+
+The designer, verbatim: "in particular add instruction if someone wants to add new entries". Every addition keeps the table varied: it is dealt and checked like the rest, never written in by hand around the deal.
+
+**Always:**
+1. A designer's ruling first gets a point (`node tools/rec.mjs point`) with the words verbatim.
+2. The change goes to its one home on this page (or in the game's list, for archetypes, dispositions, races, styles and skills; or in [places.md](places.md) for places). This page is the writers' brief, so the writer sees it at once.
+3. Code that holds a list or a share (the builder's deal, the checker; today E-0562 `pilot2.py`) changes in the same commit, so the code and this page agree.
+4. Deal and write only what is new; the group's existing looks go to the writer as siblings and count in the group's variety.
+5. Run the section 9 checks on every group touched and on the whole race and gender table, then the readers; a small sample for the designer before drawing (pt 1676).
+
+| To add | What to do |
+|---|---|
+| **More looks in a group** (a popular job, as D-1265 did for Intimidation) | Raise the group's count in section 2's table. Deal the new looks only, avoiding the group's used shapes, variants, place families, hours and bodies; one writer call writes them seeing the group. Rerun the group's mapping so the archetypes or dispositions spread over the larger group. |
+| **A picture picked in play** ("add", pts 1369, 1625) | Kept exactly, art and spec. Its concept is written as a row in its group from its spec, with its dealt-style fields (body, shape, variant, place, hour, restraints) filled from what it shows, so later deals in that group avoid them. |
+| **An archetype or a disposition** | Add it in the game: `archetypes.json` (name, what, gender, clashes, talk, temperament) or the engine's captivity dispositions (gloss, face quartet in `v6/tools/thrall-looks/dispositions.mjs`, restraint shares in `v5/src/unitart/deal.ts`). The table follows: the mapping gives it a look in every group; it joins the lead deal the next time a group is written. No look is redrawn for it. |
+| **A fighting style, work skill or thrall class** | A new group in every race and gender (counts in section 2). Write how the style shows (its real kit and its variants, section 4 and section 9's weapon row) and its moment leaning (section 9). Pilot one group, then deal and write the rest like any other. |
+| **A race** | Its look in section 3 (race table, fur or skin wording), its body mix and heights, its heritage, skin and dress targets in section 9 and its dress culture; the furry hair share if furry. Pilot one group per gender first. |
+| **A body type, clothing family, pose shape, restraint piece or signature piece** | Add it to its list on this page with a share; the other shares in that list scale down to make room. Say what it is in words a picture can show. A piece that draws badly (the yoke, E-0359) is struck from the list, with the reason. |
+| **A place** | [places.md](places.md) "Adding a place" (a concept: name, line, signs); the deal picks it up. |
+| **A rule** | A point, then the rule in its one home here. If code can count it, add it to section 9's targets and to the checker; if only a reader can see it, add it to the readers' brief in section 9 "Who checks". |
+| **A restriction lifted or added** | Section 11's table, with the point. |
+

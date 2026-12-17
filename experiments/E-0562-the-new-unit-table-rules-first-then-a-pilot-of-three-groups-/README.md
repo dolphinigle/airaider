@@ -2,11 +2,11 @@
 id: E-0562
 title: The new unit table: rules first, then a pilot of three groups with painted places
 date: 2026-12-17
-status: running           # planned | running | done | abandoned
+status: done              # planned | running | done | abandoned
 type: lab                 # sim | playtest | lab | judge | research
 question: Do the draft table rules (unit-art.md section 2, "How the table is written") give five or six looks per group that differ from each other and draw well in painted places?
-verdict:                  # one line, filled in when done: the answer
-decisions: []             # decisions it led to or proposed, e.g. [D-0005]
+verdict: Yes, after round 2. Code-dealt inputs, one Opus call a group with a plan and pose-shape tags, the variety targets and the restraint variety table gave varied groups that drew 36 of 36 with no refusal; the designer: "ok looks good now"
+decisions: [D-1103]             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
 
@@ -41,8 +41,8 @@ The first table (E-0208, E-0213, E-0354) had one character per style and race an
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+The rules hold. Round 1 showed what was missing: a core variety rule with targets and checks (six overhead swings in sixteen looks), the first table's rules, dealt restraint pieces. Round 2, with those in unit-art.md (D-1103 points 1717-1719), gave groups with no repeated shape, weapon variant, place family or hour, and thrall groups spanning none to heavy. The designer: "ok looks good now" (point 1719). The zero-context reader is still needed: it flagged most prompts in both rounds.
 
 ## Next
 
-Optional. The follow-up it suggests.
+One full race and gender table (about 255 merc looks) with a real builder and the section 9 code checker at table level, for the designer's read.

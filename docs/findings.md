@@ -296,6 +296,8 @@ Rules:
 - **Enemy concepts written in the unit splash format (elites as their own concepts, creatures with head-and-shoulders portraits) draw cleanly on the Codex subscription: 12 of 12, no refusal** (E-0560)
 - **A place list built from the game's own text concepts gives every combat location a painter-ready look line in one Opus pass: 360 of 360 lines in 12 calls of 30, each naming its materials and its holders' signs and no people, faithful to its concept; merged with the written fort and event places it is 960 places for every picture** (E-0561)
 - **A place's writing style barely changes the picture: the written 30-word look line and its 10-word raw concept drew about the same in an event and a splash A/B (designer's read); what matters is that the words can be shown, and that the figure does not share the place's colours and light (a red fighter in a burning forest sank into it)** (E-0561)
+- **A unit group of five or six looks stays varied when code deals each look's inputs and one Opus call writes the whole group with a plan line and a pose-shape tag: written freely, six of sixteen looks swung overhead (the doc named an overhead leap as the model); with the shape tag and a cap, none of twenty did, and no shape or weapon variant repeated in a group (designer: "ok looks good now")** (E-0562)
+- **A zero-context prompt reader still catches most unit prompts before drawing (15 of 16, then 16 of 20): sounds and purposes, a third hand, two instants, a weapon with no wielder, face lines outside the chest-up crop, words that may draw as writing; all 36 drew on the first Codex call with no refusal, the bulge phrase, gags and roped wrists included** (E-0562)
 
 ## Doesn't work
 

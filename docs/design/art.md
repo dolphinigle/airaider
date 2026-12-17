@@ -69,6 +69,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 ## 4. Variety: rules for every art set
 
+- **Variety is the core rule of every table** (pt 1718): every dealt or written part has a target and a check, at the group, the table and the whole set; the unit table's targets are [unit-art section 9](unit-art.md#9-variety-the-core-rule), a model for the other sets.
 - **Every tabled art set has a variety checker** (pt 1693), sprite poses included, run before anything is drawn (pts 1645, 1649): count how often each place, pose, expression, light, framing and story shape repeats; cap them; then a separate reader looks for what counts miss ("would these look like the same picture when flipping through?", E-0555).
 - **Places are counted by family**: the same arena with other props and light is one place (AGENTS.md, E-0552). Name each place's own look and materials (pt 1647).
 - **The place is chosen apart from the job or role**: a gladiator can fight in a jungle or rest in a cell (pt 1649).
@@ -112,7 +113,7 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 
 | Step | Who | Notes |
 |---|---|---|
-| Concept tables (units, enemies) | Opus writers (medium), one per race and gender table, then a separate Opus reader across tables (low) (the shape is *Claude's* recommendation, not yet ruled) | the tables the designer calls the standard were made this way (E-0208, E-0213, E-0354); Codex-written rows drifted (E-0450, E-0473); [unit-art section 2](unit-art.md#2-the-table) |
+| Concept tables (units, enemies) | code deals each look's inputs; one Opus call (medium) writes a whole group; code checks the variety targets; Opus readers (low) read across tables; a zero-context Opus reader (medium) reads the prompts (pts 1717-1719, pilot E-0562) | the tables the designer calls the standard were made this way (E-0208, E-0213, E-0354); Codex-written rows drifted (E-0450, E-0473); [unit-art section 2](unit-art.md#2-the-table) |
 | Event picture concepts | a script deals each take's people, body, archetype, framing, light, beat and place; Opus writers write the scene | E-0553 `deal.py`, `BRIEF.md`; a zero-context Opus reader inside `write.py` |
 | The place list | an Opus writer, from each place's own text concept | E-0553 (buildings, around the fort), E-0561 (combat locations) |
 | The prompt file | code, from the concept and the fixed lines above | E-0553 `prompts.py`, E-0559 `write2.py` |
