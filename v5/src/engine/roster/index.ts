@@ -1249,6 +1249,11 @@ export function rosterChoices(s: GameState): Choice[] {
       out.push({ id: 'dm', label: `Dismiss ${m.name} for good`, group: 'dismiss', cmd: { t: 'dismiss', unit: m.id } });
     }
   }
+  // D-1103 point 1710: let a captive go (free, no gold): lg<captive id number> on the pens, lg on its own card
+  if (plan && (sc === 'pens' || sc === 'merc')) for (const c of ro.pens ?? []) {
+    if (sc === 'merc' && s.screen.id !== c.id) continue;
+    out.push({ id: sc === 'merc' ? 'lg' : `lg${idNum(c.id)}`, label: `Let ${c.name} go for good (no gold; frees its pen)`, group: 'dismiss', cmd: { t: 'letGo', unit: c.id } });
+  }
   // D-1215: a finished regenerate waits beside the old art until the player keeps one (a captive's too). D-1103 point 919: on every
   // screen and phase, so the popup card (point 913) and a card opened mid-quest can keep it (the designer: "why the "keep new" and
   // "keep old" buttons greyed out?")
@@ -1295,6 +1300,18 @@ export function applyRosterCommand(s: GameState, cmd: RosterCommand, ev: GameEve
       if (!u) return err(ev, 'No such unit.');
       if (isAvatar(u)) return err(ev, `${u.name} is your avatar and never leaves.`);
       return removeUnit(s, cmd.unit, 'dismissed', ev);
+    }
+    case 'letGo': { // D-1103 point 1710 (the designer: "add a button to let go captive (doesnt give you any money)")
+      const c = ro.pens.find(x => x.id === cmd.unit);
+      if (!c) return err(ev, 'No such captive in the pens.');
+      ro.pens = ro.pens.filter(x => x.id !== c.id);
+      dropLessons(s, c.id);
+      if (s.broker) { for (const r of s.broker.requests) if (r.unit === c.id) delete r.unit; s.broker.first = s.broker.first.filter(x => x !== c.id); }
+      ro.fallen.push(goneCard(s, c, 'released'));
+      tally(s, 'dismiss');
+      ev.push({ t: 'dismiss', unit: c.id, text: `Let ${c.name} go: gone for good, no gold.` });
+      if (s.screen.name === 'merc' && s.screen.id === c.id) s.screen = { name: s.screen.from ?? 'base' };
+      return;
     }
     case 'reveal': {
       const ts = cmd.ticket === 'all' ? ro.tickets.slice() : ro.tickets.filter(t => t.id === cmd.ticket);

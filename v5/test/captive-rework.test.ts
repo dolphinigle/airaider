@@ -259,3 +259,25 @@ describe('the Inn\'s and the Captive Market\'s ticket by rarity (D-1095, D-1099 
     expect(ticketIr(s, 'Inn')).toBeCloseTo(P.roster.ticketIrPerWp * 2, 9);
   });
 });
+
+describe('let a captive go (D-1103 point 1710)', () => {
+  it('lg<n> on the pens and lg on its card set it free for good: no gold, its pen frees, its side quest aim and Train first cleared, a "released" card kept', () => {
+    const { s, c2 } = hall();
+    s.phase = 'plan';
+    s.screen = { name: 'pens', from: 'base' };
+    const c = choices(s).find(x => x.id === `lg${idNum(c2.id)}`)!;
+    expect(c.cmd).toEqual({ t: 'letGo', unit: c2.id });
+    expect(choices({ ...s, screen: { name: 'merc', id: c2.id, from: 'pens' } }).find(x => x.id === 'lg')?.cmd).toEqual(c.cmd);
+    s.broker!.first = [c2.id];
+    const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', harder: false, skill: 'Athletics', star: 2, trait: null, bonus: 26, until: s.week + 4, client: 'x', text: 'x', unit: c2.id };
+    s.broker!.requests = [r];
+    const n = s.roster.pens.length, g = s.gold;
+    const { state: after } = step(s, c.cmd);
+    expect(after.gold).toBe(g);
+    expect(after.roster.pens.length).toBe(n - 1);
+    expect(after.roster.pens.some(x => x.id === c2.id)).toBe(false);
+    expect(after.broker!.first).toEqual([]);
+    expect(after.broker!.requests[0]!.unit).toBeUndefined();
+    expect(after.roster.fallen.at(-1)).toMatchObject({ id: c2.id, cause: 'released', was: 'captive' });
+  });
+});

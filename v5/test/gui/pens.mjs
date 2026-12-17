@@ -132,6 +132,13 @@ await page.waitForSelector('[data-testid="pit-lessons"]');
 await shot('pit-card');
 await toBase();
 await toPens();
+// D-1103 point 1710: Let go asks once more, then the captive is gone, no gold
+{ const before = await state();
+  await click('[data-testid="captive"] >> nth=0 >> [data-testid="let-go"]');
+  await click('[data-testid="let-go-sure"] button:has-text("Yes")');
+  await page.waitForFunction(k => JSON.parse(window.__airaiderSaves.getItem('airaider.v5.save')).roster.pens.length === k, before.roster.pens.length - 1);
+  const after = await state();
+  check(after.gold === before.gold && after.roster.fallen.at(-1)?.cause === 'released', 'a captive let go: gone, no gold'); }
 await page.setViewportSize({ width: 390, height: 800 });
 await shot('pens-phone');
 await browser.close();

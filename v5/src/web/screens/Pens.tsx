@@ -54,6 +54,15 @@ function ObedienceTile({ s, c }: { s: GameState; c: Merc }) {
     </span>
   );
 }
+/** D-1103 point 1710: let the captive go (free, no gold; gone for good): the engine's lg choice, asked once more before it goes. */
+function LetGo({ c, send, name }: { c?: Choice; send: ScreenProps['send']; name: string }) {
+  const [sure, setSure] = useState(false);
+  if (!c) return null;
+  return sure
+    ? <span className="pn-sure" data-testid="let-go-sure"><ChoiceBtn c={c} send={send} kind="small danger" title={c.label}>🕊️ Yes, let {name.split(' ')[0]} go</ChoiceBtn><button type="button" className="btn small" onClick={() => setSure(false)}>Keep</button></span>
+    : <button type="button" className="btn small" data-testid="let-go" onClick={() => setSure(true)} {...tip(['Let go', 'set free for good: no gold, its pen frees'])}>🕊️ Let go</button>;
+}
+
 /** FT-109: the captive's mark (train only, train then sell, do not train) and Train first: the engine's bm / bf choices. */
 function MarkButtons({ s, cs, send, c }: Cs & { c: Merc }) {
   const n = c.id.replace(/^\D+/, ''), now = markOf(c), first = cs.find(x => x.id === `bf${n}`);
@@ -122,6 +131,7 @@ function CaptiveCard({ s, cs, send, act, c }: Cs & { act: ScreenProps['act']; c:
               <MarkButtons s={s} cs={cs} send={send} c={c} />
               {sell && <ChoiceBtn c={sell} send={send} kind="small" title={sell.label}>🪙{price} Sell</ChoiceBtn>}
               {!note && <ConvertButtons s={s} act={act} c={c} />}
+              <LetGo c={cs.find(x => x.cmd.t === 'letGo' && x.cmd.unit === c.id)} send={send} name={c.name} />
             </span>
           </>}
       </div>
@@ -173,7 +183,7 @@ export function Pens({ s, cs, send, act }: ScreenProps) {
       {bs.length > 0 && <div className="pn-buyers" data-testid="captive-requests">{bs.map(({ r }) => <Request key={r.id} s={s} r={r} go={() => walkTo(cs, act, now => byId(now, 'broker'))} />)}</div>}
       {back.length > 0 && <div className="row" data-testid="to-pens"><span className="note">↩ Back to the pens (free, keeps its skills, traits and Obedience):</span>
         {back.map(c => <ChoiceBtn key={c.id} c={c} send={send} kind="small" title={c.label}>↩ {s.roster.thralls.find(t => t.id === (c.cmd as { unit: string }).unit)?.name ?? '?'}</ChoiceBtn>)}</div>}
-      <Rest cs={cs} send={send} handled={['sell', 'lesson', 'endLesson', 'assign', 'unassign', 'toPens', 'open', 'brokerMark', 'brokerFirst']} />
+      <Rest cs={cs} send={send} handled={['sell', 'letGo', 'lesson', 'endLesson', 'assign', 'unassign', 'toPens', 'open', 'brokerMark', 'brokerFirst']} />
     </section>
   );
 }

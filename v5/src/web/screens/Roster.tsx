@@ -127,7 +127,7 @@ function Row({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; c
 }
 
 const CAUSE: Record<string, { icon: string; word: string }> = {
-  injury: { icon: '🪦', word: 'died' }, dismissed: { icon: '🚪', word: 'dismissed' }, hunger: { icon: '🚪', word: 'left: Food short' }, thirst: { icon: '🚪', word: 'left: Drink short' }, sold: { icon: '🪙', word: 'sold' },
+  injury: { icon: '🪦', word: 'died' }, dismissed: { icon: '🚪', word: 'dismissed' }, released: { icon: '🕊️', word: 'let go' }, hunger: { icon: '🚪', word: 'left: Food short' }, thirst: { icon: '🚪', word: 'left: Drink short' }, sold: { icon: '🪙', word: 'sold' },
 };
 
 export function Roster({ s, cs, send }: ScreenProps) {

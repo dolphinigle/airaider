@@ -250,6 +250,7 @@ export interface UnitChat { lines: ChatLine[]; context?: string; memory?: number
 
 export type RosterCommand =
   | { t: 'dismiss'; unit: string }                  // for good; frees its room (D-0291); mercs and thralls
+  | { t: 'letGo'; unit: string }                    // a captive in the pens set free, for good, no gold (D-1103 point 1710)
   | { t: 'reveal'; ticket: string }                 // Meet / Identify, instant (D-0304); ticket 'all' reveals every Unknown at once
   | { t: 'hire'; unit: string }                     // a met recruit → a free Dormitory room (D-0300)
   | { t: 'keep'; unit: string }                     // D-0428: a met Stranger from a captive ticket → a free pen, as a captive
