@@ -1,6 +1,6 @@
 // D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's unit art: `edit`, `regen` (a stub regenerate: no OpenAI or
 // image call) and `art <unit> new|old`, and the merc card's Body, Archetype, Lore, Look and Art lines.
-import { describe, expect, it } from 'vitest';
+import { describe, expect, it, vi } from 'vitest';
 import { newGame } from '../src/engine';
 import { artKey, artTable, newMerc } from '../src/engine/roster';
 import { seedRng } from '../src/engine/rng';
@@ -12,6 +12,9 @@ import { artInput, thrallTrade } from '../src/unitart/input';
 import { isBattleSkill, type SkillName } from '../src/engine/data';
 import { renderWrite } from '../src/unitart/write';
 import { dealSuggestions } from '../src/unitart/deal';
+
+// The thrall here has no shared set, whatever sets are installed in public/img (the drawing runs keep adding them).
+vi.mock('../src/cli/shared-art', async real => { const r = await real<typeof import('../src/cli/shared-art')>(); return { ...r, localSetBase: (m: Merc) => (m.thrall ? null : r.localSetBase(m)) }; });
 
 const traitOf = (m: Merc, kind: string): string => m.traits.find(t => t.kind === kind)?.name ?? '';
 const run = <T>(f: (out: (l: string) => void) => T): { r: T; text: string } => { const lines: string[] = []; const r = f(l => lines.push(l)); return { r, text: lines.join('\n') }; };
