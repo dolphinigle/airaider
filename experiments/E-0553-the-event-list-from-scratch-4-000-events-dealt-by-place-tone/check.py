@@ -6,6 +6,12 @@ D = {x['id']: x for x in [json.loads(l) for f in ('deals.jsonl', 'deals-old.json
 SEEN = {'wolfkin': r'\bwolf', 'catfolk': r'\bcat', 'elf': r'\belf|\belven|pointed ears', 'orc': r'\borc|tusk|green skin', 'dragonkin': r'dragon|horn|scale'}
 GONE = {13, 21, 25, 26, 27, 28, 29, 30, 33, 35, 39}
 ROWS = {1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 14, 15, 17, 18, 19, 20, 22, 24, 31, 32, 34, 36, 37, 38}
+START = {'The fort', 'Dormitory', 'Work Yard', 'War Room'}  # every company has these from the start (params start.buildings)
+def allowed(pid, trigger):  # D-1103 point 1688: a building is shown only when the trigger names it
+    p = P.get(pid); t = str(trigger).replace('\u2019', "'")
+    if not p: return False
+    if p['where'] != 'fort': return True
+    return p['group'] in START or p['group'] in t or (p['group'] == 'Prison' and re.search(r'captive|thrall|Broker', t, re.I) is not None)
 def faults(e, d):  # one event's rule breaks, each as a line its writer can act on
     bad = []; T = e.get('tellings') or []
     if len(T) != len(d['tellings']): return [f'{len(T)} tellings, not {len(d["tellings"])}']
@@ -19,6 +25,7 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         if not 45 <= s <= 150: bad.append(f'telling {k}: the scene has {s} words, 60-130 wanted')
         if not 1 <= len(t['title'].split()) <= 7: bad.append(f'telling {k}: the title has {len(t["title"].split())} words')
         if 'gives' not in d and not re.search(r"[Cc]aptive|Prison|Broker's Hall|Training Pit", json.dumps(d.get('effects', '')) + str(d.get('trigger'))) and re.search(r'\bcaptives?\b', both + t['scene'], re.I): bad.append(f'telling {k}: a captive, and the trigger names none')
+        if t.get('place') and not allowed(t['place'], d.get('trigger')): bad.append(f'telling {k}: the place {t["place"]} is a building the trigger does not name')
         if re.search(r'\{\w+\}', t['scene']): bad.append(f'telling {k}: a name slot in the scene')
         if isinstance(d.get('cast'), str) and re.search(r'\{[AB]\}', both): bad.append(f'telling {k}: this event has no {{A}} or {{B}}; say who it is in words')
         if isinstance(d.get('cast'), dict) and not all('{%s}' % r in t['text'] for r in d['cast']): bad.append(f'telling {k}: the text must name ' + ' and '.join('{%s}' % r for r in d['cast']))

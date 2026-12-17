@@ -17,7 +17,7 @@ You get about a dozen events. Each telling's frame is written out, with its plac
 
 **{A} and {B}** are the cast's roles, the first two people of the frame, with those genders ("he", "she"). When the cast is a group or everyone, use no {A}: say "two of the farm hands", "the cook", "the squad". An old event whose cast says "always a thrall" has that person in rags and collar; "always a merc" is free. Anyone else named {A} or {B} may be a merc or a thrall in the game, so do not call them one.
 
-**If the place really cannot carry the trigger,** put another place id from this batch in `place`; keep this rare. A trigger's race beats a dealt race.
+**If the place really cannot carry the trigger,** put another place id from this batch in `place` (one the trigger allows: a building only if the trigger names it); keep this rare. A trigger's race beats a dealt race.
 
 **Different from each other, and from what exists.** Under some places you see titles already written there: find something else to happen. In the whole batch no two tellings share an incident (one falling shelf, one runaway goat, one bet). Avoid the first idea that comes: rope snapping, a lantern dropped, a thief caught by the collar, a bucket of water over the head are everybody's first idea.
 
