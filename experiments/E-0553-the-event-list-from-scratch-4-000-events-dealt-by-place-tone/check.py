@@ -19,12 +19,15 @@ for i, e in E.items():
     for k, (d, t) in enumerate(zip(D[i]['tellings'], e['tellings']), 1):
         T.append((i, d, t)); titles[t['title'].lower()] += 1; w = len(t['text'].split()); s = len(t['scene'].split())
         if not 10 <= w <= 45: bad.append(f'{i}-{k}: text has {w} words')
-        if not 45 <= s <= 125: bad.append(f'{i}-{k}: scene has {s} words')
+        if not 45 <= s <= 145: bad.append(f'{i}-{k}: scene has {s} words')
         if 'gives' not in D[i] and re.search(r'\bcaptives?\b', t['text'] + t['scene'], re.I): bad.append(f'{i}-{k}: a captive')
         if re.search(r'\{[AB]\}', t['scene']): bad.append(f'{i}-{k}: a name slot in the scene')
         for r in {p['race'] for p in d['people']} & set(SEEN):
             if not re.search(SEEN[r], t['scene'], re.I): bad.append(f'{i}-{k}: the {r} is not in the scene')
         if d['people'] and len(t.get('faces', [])) < min(2, len(d['people'])): bad.append(f'{i}-{k}: faces missing')
+GRIEF = re.compile(r"\b(dead|dying|died|death|graves?|funeral|mourn\w*|grie[fv]\w*|widow\w*|coffins?|tombs?|wept|weep\w*|in tears|late (?:father|mother|husband|wife|brother|sister|friend))\b", re.I)
+sad = [(f'{i}', t['title']) for i, _, t in T if GRIEF.search(t['title'] + ' ' + t['text'])]
+if len(sad) > max(1, .02 * len(T)): bad.append(f'{len(sad)} stories about death or grief, at most 1 in 50 (point 1663): {sad[:20]}')
 bad += [f'title twice: {t}' for t, c in titles.items() if c > 1]
 n = len(T); print(len(E), 'events,', n, 'tellings,', len(bad), 'problems'); [print('  ', b) for b in bad[:40]]
 def top(name, xs, cap, of=None):

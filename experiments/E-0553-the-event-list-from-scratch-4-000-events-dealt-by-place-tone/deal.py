@@ -4,7 +4,7 @@ import json, random, collections, os
 here = os.path.dirname(os.path.abspath(__file__)); R = random.Random(553)
 N = json.load(open(here + '/names.json')); PL = [json.loads(l) for l in open(here + '/places.jsonl') if l.strip()]
 STARS = {1: 984, 2: 548, 3: 250, 4: 89, 5: 22}              # new ones, to 2,000 / 1,000 / 500 / 300 / 200 with the 2,107 that can come now (points 1640, 1652)
-TONES = ['funny', 'warm', 'proud', 'cool', 'tense', 'eerie', 'grim', 'sad', 'strange', 'tender', 'rowdy', 'hopeful']  # point 1651: spread evenly
+TONES = ['funny', 'warm', 'proud', 'cool', 'tense', 'eerie', 'menacing', 'fierce', 'strange', 'tender', 'rowdy', 'hopeful']  # point 1651: spread evenly; grim and sad became menacing and fierce (point 1663: dark is the look, not a sad story)
 SHAPES = ['a mishap', 'a win', 'a visitor', 'a find', 'a contest', 'a quarrel', 'a secret comes out', 'a custom or feast', 'a lesson', 'a scare', 'a promise kept or broken', 'a theft',
           'an animal', 'a rumour', 'a rescue', 'something breaks', 'something is made', 'a bargain', 'a dream or an omen', 'a memory or news from home', 'a punishment or a dare', 'a goodbye or a return',
           'the weather', 'a strange object', 'an old enemy', 'a kindness']

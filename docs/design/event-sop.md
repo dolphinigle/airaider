@@ -131,7 +131,8 @@ The designer's six steps (point 1652), in order; none starts before the one abov
 6. Only then the pictures, on the Codex subscription only (point 1653: never the Batch or direct API).
 
 
-- **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, grim, sad, strange, tender, rowdy, hopeful. No tone leads.
+- **Tone (point 1651):** every tone, spread evenly and dealt, never left to the writer: funny, warm, proud, cool, tense, eerie, menacing, fierce, strange, tender, rowdy, hopeful. No tone leads. **Dark is the look (poses, shadows, danger), never a sad story** (point 1663): no mourning, deaths in at most 1 of 50.
+- **Faces and sense (point 1663):** each face fits what is happening to that person in the picture; the picture and the title alone tell the story.
 - **Races (point 1655):** the nine races even among the people shown, men and women each, orc women at half; dealt by `deal.py`, counted by `check.py`.
 - **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks. `deal_gifts.py`, `BRIEF-GIFTS.md`.
 - **Factions' first times (point 1657):** 90 queued events, 225 stories: `deal_factions.py`, `BRIEF-FACTIONS.md`, `events/firsts.ts`. Built with a plain fact line; stories to `data/faction-events.json`.
