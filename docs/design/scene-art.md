@@ -21,6 +21,8 @@ For a room with nobody in it, "depth behind the figures" becomes "depth".
 5. **People in a scene:** "The only people in the picture are the ones described above; the rest of the place is empty. They are striking, attractive adults, drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for the weather and the work in worn leather, wool and linen, and every face shows plainly what that person feels about what is happening to them at this very moment. The mood of the place and the light is ..." A dark scene adds (point 1663): "Staged as dark fantasy: a bold, dynamic pose, deep shadows, one hard light cutting the figures out of the dark, real danger in the air."
 6. **Show the act** (point 1658): the most physical instant of the story (grappling, hauling, falling, catching) or its plain result (tied up, soaked), never people standing, pointing or watching.
 7. **Medium quality.** Event pictures on the Codex subscription only (point 1653).
+8. **Blood (D-1103 point 1670, all art):** artistic, never gory: on weapons, clothes, bandages or the ground, never on skin. Skin shows bruises, scars, faint marks or a closed wound, nothing dripping. No dismemberment.
+9. **Lights of the world** (the same point): candles, torches, oil lanterns, braziers; never a lamp that looks like a machine.
 
 ## For the rooms, when they are redone
 

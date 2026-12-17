@@ -57,6 +57,8 @@ Before bulk work, render the actual saved prompt, including any equipment varian
 
 ## 4. The pipeline, step by step
 
+**Blood (D-1103 point 1670, all art):** artistic, never gory: on weapons, clothes, bandages or the ground, never on skin. Skin shows bruises, scars, faint marks or a closed wound, nothing dripping. No dismemberment. A splash or sprite may carry blood on its weapon.
+
 Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-suggested-ai-picked-pose-archetypes-trial/`); the setup is D-1214's v76 round.
 
 1. **Deal the suggestions** (`deal.py`, seeded; its body, bulge, fur and height part moves to recruit): 4 look families (archetype family and a twist, toward the merc's temperaments), 4 outfits (toward the body), 9 single named colours with hex spread over the table's colours (point 849), 4 gear lines (the fight style's rows, the merc's race first; a non-fighter gets its trade's tool), 3 pose ideas per slot from `pose-archetypes.json` (the merc's temperaments first, spread apart, filtered by kit). The pools are E-0354's art table (`table/<race>-<gender>.json`, 810 rows) and `pose-archetypes.json`; both become game data. D-1103 point 1008: also 3 written appearances (the table row's body text and face: fur or skin colours, markings, hair, eyes), from the rows of the merc's own fur (furry, ears, scales, horns; never another's), only its body type's rows when the table has three; the writer adapts one for "body" and "face", the build to the dealt body type.

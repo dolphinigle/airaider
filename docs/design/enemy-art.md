@@ -130,6 +130,8 @@ Commit the records and code, never `raw/`.
 
 ## 3. The prompt rules the run must keep
 
+- **Blood (D-1103 point 1670, all art):** artistic, never gory: on weapons, clothes, bandages or the ground, never on skin. Skin shows bruises, scars, faint marks or a closed wound, nothing dripping. No dismemberment.
+
 E-0431's `sheet.mjs` builds one demo row a type (`table/<slug>.json` holds a single row). For the full run, build the same prompt from the E-0432 tables row by row. Keep these rules; they are the tested setup:
 
 1. **The v76 lines** (the `V76` map in `sheet.mjs`): the template line, the layout, the frames, the size and the background.

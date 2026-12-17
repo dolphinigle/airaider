@@ -2,10 +2,10 @@
 import json, sys, os, glob, html, collections
 from PIL import Image
 here = os.path.dirname(os.path.abspath(__file__)); out = sys.argv[1]; os.makedirs(out + '/img', exist_ok=True); J = lambda f: [json.loads(l) for l in open(f'{here}/{f}') if l.strip()]
-D = {x['id']: x for f in ('deals.jsonl', 'deals-gifts.jsonl') for x in J(f)}; P = {p['id']: p for p in J('places.jsonl')}; E = {e['id']: e for f in ('out/p1', 'out/p2', 'out/p3') for e in J(f + '.jsonl')}; X = {e['id']: e for e in J('out-thralls/t1.jsonl')}
+D = {x['id']: x for f in ('deals.jsonl', 'deals-gifts.jsonl') for x in J(f)}; DT = {x['id']: x for x in J('out-thralls/deals-t.jsonl')}; P = {p['id']: p for p in J('places.jsonl')}; P.update({x['tellings'][0]['place']: {'name': x['tellings'][0]['place']} for x in DT.values()}); E = {e['id']: e for f in ('out/p1', 'out/p2', 'out/p3') for e in J(f + '.jsonl')}; X = {e['id']: e for f in ('t1', 't2') for e in J(f'out-thralls/{f}.jsonl')}
 h = lambda x: html.escape(x.replace('{A}', 'Mira').replace('{B}', 'Tobin')); MEN = {'{A}': 'Aldric', '{B}': 'Tobin'}; WOM = {'{A}': 'Mira', '{B}': 'Yuna'}
 def names(i, k, x):  # sample names by the telling's genders
-    d = D[i]['tellings'][k - 1]['people']; g = [p['gender'] for p in d] + ['man', 'woman']; a = 'Aldric' if g[0] == 'man' else 'Mira'; b = 'Tobin' if g[1] == 'man' else 'Yuna'
+    D = {**DT, **globals()['D']}; d = D[i]['tellings'][k - 1]['people']; g = [p['gender'] for p in d] + ['man', 'woman']; a = 'Aldric' if g[0] == 'man' else 'Mira'; b = 'Tobin' if g[1] == 'man' else 'Yuna'
     if D[i]['tellings'][k - 1]['who'] == 'all men': a, b = 'Aldric', 'Tobin'
     if D[i]['tellings'][k - 1]['who'] == 'all women': a, b = 'Mira', 'Yuna'
     return html.escape(x.replace('{A}', a).replace('{B}', b))
@@ -13,11 +13,12 @@ STAR = lambda n: '★' * n
 def card(i, k, cls=''):
     src = f'{here}/raw/pics/{i}-{k}.png'; dst = f'{out}/img/{i}-{k}.webp'
     im = Image.open(src).convert('RGB'); im.thumbnail((1280, 1280)); im.save(dst, quality=84)
-    d, e = D[i], X.get(i) or E[i]; t, f = e['tellings'][k - 1], d['tellings'][k - 1]
+    d, e = DT.get(i) or D[i], X.get(i) or E[i]; t, f = e['tellings'][k - 1], d['tellings'][k - 1]
     ef = ' · '.join(x['text'] for x in e['effects']).replace(' at Lv 9', '')
     return f'<figure class="{cls}"><a href="img/{i}-{k}.webp"><img src="img/{i}-{k}.webp" alt="{h(t["title"])}" width="{im.width}" height="{im.height}"></a><figcaption><h3>{h(t["title"])}</h3><p>{names(i, k, t["text"])}</p><p class="m">{STAR(d["star"])} · {f["tone"]} · {h(P[f["place"]]["name"])} · {names(i, k, ef)}</p></figcaption></figure>'
 pics = [l.strip() for l in open(here + '/raw/pics/pilot.txt')]; cook = [x for x in pics if x.startswith('N0898')]; rest = [x for x in pics if x not in cook]; gifts = ['G122-1', 'G211-1', 'G139-1', 'G206-1', 'G254-1', 'G008-1']
 thr = ['N1452-2', 'N1432-1', 'N0675-1', 'N1483-3', 'N1628-3', 'N0773-1', 'N1213-1', 'N1606-4']
+new = [f'T0{n}-1' for n in range(1, 9)]
 c = lambda xs: ''.join(card(*(lambda a: (a[0], int(a[1])))(x.split('-'))) for x in xs)
 def story(i):
     e, d = E[i], D[i]; s = ''.join(f'<li><b>{h(t["title"])}</b> <span class="m">{f["tone"]}, {h(P[f["place"]]["name"])}</span><br>{names(i, k, t["text"])}</li>' for k, (t, f) in enumerate(zip(e['tellings'], d['tellings']), 1))
@@ -42,9 +43,10 @@ img{{display:block;width:100%;height:auto}}figcaption{{padding:14px 18px 16px}}f
 details{{background:var(--p);border-radius:8px;margin:8px 0;padding:0 16px}}summary{{cursor:pointer;padding:11px 0}}summary b{{color:var(--a);font-weight:400}}li{{margin:0 0 10px}}li b{{font-weight:700}}
 .v{{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px}}.b{{display:flex;align-items:center;gap:10px;margin-top:6px}}.b span{{width:104px;flex:none}}.b i{{height:14px;background:var(--a);border-radius:3px}}.b em{{font-style:normal;color:var(--dim)}}
 a:focus-visible,summary:focus-visible{{outline:3px solid var(--a)}}</style></head><body>
-<header><h1>New events pilot</h1><p>28 pictures with their stories, drawn in the new style with nothing attached. Below them, all {len(T)} stories written so far. The names are samples; in the game they are your own people.</p>
+<header><h1>New events pilot</h1><p>36 pictures with their stories, drawn in the new style with nothing attached. Below them, all {len(T)} stories written so far. The names are samples; in the game they are your own people.</p>
 <nav><a href="#thralls">Thralls</a><a href="#cook">One event, four stories</a><a href="#more">Ten more</a><a href="#gifts">One of each</a><a href="#all">All the stories</a><a href="#variety">Variety</a></nav></header><main>
-<h2 id="thralls">Thralls</h2><p>Their world is hard and dark. Two of the eight have a little warmth or humour in them, but they happen in the same world.</p><div class="g">{c(thr)}</div>
+<h2 id="thralls">Thralls: new round</h2><p>Eight with restraints, punishment and obedience, and almost no blood.</p><div class="g">{c(new)}</div>
+<h2>Thralls: first round</h2><p>Cut Down at Dawn and Eleven Knives are redrawn: faint marks in place of blood, a candle in place of the metal lamp.</p><div class="g">{c(thr)}</div>
 <h2 id="cook">One event, four stories</h2><p>Somebody works as the Cook, and the company eats free this week. A playthrough shows one of these four.</p><div class="g">{c(cook)}</div>
 <h2 id="more">Ten more events</h2><p>One of each event's four stories.</p><div class="g">{c(rest)}</div>
 <h2 id="gifts">One of each</h2><p>Six of the 280: every race and gender as a merc and as a captive, and every kind of relic. One story each.</p><div class="g">{c(gifts)}</div>
