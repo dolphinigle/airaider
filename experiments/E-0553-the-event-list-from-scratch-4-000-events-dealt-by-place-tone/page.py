@@ -46,7 +46,7 @@ a:focus-visible,summary:focus-visible{{outline:3px solid var(--a)}}</style></hea
 <header><h1>New events pilot</h1><p>36 pictures with their stories, drawn in the new style with nothing attached. Below them, all {len(T)} stories written so far. The names are samples; in the game they are your own people.</p>
 <nav><a href="#thralls">Thralls</a><a href="#cook">One event, four stories</a><a href="#more">Ten more</a><a href="#gifts">One of each</a><a href="#all">All the stories</a><a href="#variety">Variety</a></nav></header><main>
 <h2 id="thralls">Thralls: new round</h2><p>Eight with restraints, punishment and obedience, and almost no blood.</p><div class="g">{c(new)}</div>
-<h2>Thralls: first round</h2><p>Cut Down at Dawn and Eleven Knives are redrawn: faint marks in place of blood, a candle in place of the metal lamp.</p><div class="g">{c(thr)}</div>
+<h2>Thralls: first round</h2><p>Eleven Knives is redrawn: nobody has been beaten, and a candle takes the place of the metal lamp.</p><div class="g">{c(thr)}</div>
 <h2 id="cook">One event, four stories</h2><p>Somebody works as the Cook, and the company eats free this week. A playthrough shows one of these four.</p><div class="g">{c(cook)}</div>
 <h2 id="more">Ten more events</h2><p>One of each event's four stories.</p><div class="g">{c(rest)}</div>
 <h2 id="gifts">One of each</h2><p>Six of the 280: every race and gender as a merc and as a captive, and every kind of relic. One story each.</p><div class="g">{c(gifts)}</div>

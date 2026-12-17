@@ -130,7 +130,7 @@ Commit the records and code, never `raw/`.
 
 ## 3. The prompt rules the run must keep
 
-- **Blood (D-1103 points 1670, 1673, all art):** artistic, never "eww": on weapons, clothes or the ground, and lightly on skin (an enemy's blood splashed on a fighter, a cut lip, a scratch). No open flesh, no dripping wounds, no bloody lash marks (faint marks, bruises and scars instead), no dismemberment.
+- **Blood (D-1103 point 1674, all art):** cool-looking, dark-fantasy blood is fine: on blades, clothes, the ground, splashed on a fighter, on a wound or a lash mark. Never "eww" (gaping, gushing, gory), no dismemberment, and **never a beaten face** (no split lip, black eye or bruised face on a prisoner).
 
 E-0431's `sheet.mjs` builds one demo row a type (`table/<slug>.json` holds a single row). For the full run, build the same prompt from the E-0432 tables row by row. Keep these rules; they are the tested setup:
 
