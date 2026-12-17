@@ -5,7 +5,7 @@ date: 2026-12-17
 status: done
 type: lab
 question: Do enemy concepts written and drawn by the merc and thrall rules (unit splash format, elites as their own concepts, two versions per rank) hold up for a gendered type and a genderless one?
-verdict: All 12 splashes drew on the first try, opaque, no refusal; the look waits on the designer's eye on the Art rules and samples page. Sheets are the next step.
+verdict: Round 1 looked good but needed no faces and more menace; round 2 (whole-square splash, dark staging) drew 12 of 12 with no refusal. Sheets are the next step.
 decisions: [D-1103]
 commit: b10a3e90d
 ---
@@ -25,9 +25,13 @@ D-1103 point 1693: "enemies should follow the same rules for merc/thrall, includ
 
 12 of 12 drew, 1254 x 1254, opaque, 63-182 s each, no refusal. Code checks only. On the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page, Enemies section.
 
+## Round 2: no faces, scarier (D-1103 point 1697)
+
+The designer on round 1: "(1) enemies dont have faces. (2) enemies in general should be scarier, they are ENEMIES after all. other than that, looks good. just fix the enemies one". `enemies2.py` rewrites the same twelve concepts: one painted square, no faces column or separator; "imposing" for "attractive"; an hour, light and menace per concept (night, storm, fog; Claude's); the dark-fantasy staging line. `draw2.sh` drew them into `raw/pics2/`. 12 of 12, 1254 x 1254, opaque, 52-67 s, no refusal; 0% magenta in the right quarter and 0% cyan near 75% (no faces column). They replace round 1 on the samples page.
+
 ## Verdict
 
-Enemy concepts in the unit format draw cleanly on the subscription. Open for the designer: whether normal and elite enemies keep four faces (they never speak today), and whether the enemy sheet keeps its own layout (cry, kneel, corpse, cast) or moves to the unit sheet.
+Enemy concepts in the unit format draw cleanly on the subscription. Enemies have no faces and are written to frighten (point 1697). Still open: whether the enemy sheet keeps its own layout (cry, kneel, corpse, cast) or moves to the unit sheet.
 
 ## Next
 
