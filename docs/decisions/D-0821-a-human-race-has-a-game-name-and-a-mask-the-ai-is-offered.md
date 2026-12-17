@@ -34,3 +34,5 @@ The game names and the eastern mask are the designer's example carried across; t
 - The engine holds one table per race: value, shown name, mask. The mask is used in every prompt and every offered list; the pinned prompt tests show it.
 - The same device is available to any other trait whose game name a cheap model misreads; none is changed now.
 - Non-human races keep one name (wolfkin, catfolk, elf, dragonkin, orc): a model understands them as they are.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -25,3 +25,5 @@ E-0033's first sheets used v4's Darkest Dungeon style (D-0199). The designer, 20
 
 - The v5 sprite set is regenerated, mercs and foes, at about $0.004 a sheet.
 - D-0310 stands, except for that merc-sprite line.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

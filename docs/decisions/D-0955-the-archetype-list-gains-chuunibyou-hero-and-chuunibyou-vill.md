@@ -25,3 +25,5 @@ The Persona's archetype deal (D-0616, D-0619) gets two new archetypes; chuunibyo
 ## Consequences
 
 Source E-0215 `archetypes-v2.json` and `scripts/talk.json`, exported by `scripts/export.py` to `v5/src/engine/data/archetypes.json` (136 archetypes). The deal of units with those traits changes. The two need voice sets (four, man and woman) in the D-0954 redo; they are not in the art table (`inArtTable` false).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -27,3 +27,5 @@ Further clarification: "also you SHOULD add the battle skills to the skill list 
 ## Consequences
 
 Update the cutter's portrait source, regenerate face assets only, update the GUI and text summaries, and revise ui-ai.md. No generated art or game rules change.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

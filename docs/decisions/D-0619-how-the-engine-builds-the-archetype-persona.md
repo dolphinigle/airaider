@@ -29,3 +29,5 @@ D-0616 (the Persona is an archetype), D-0617 (seeding by pools) and D-0618 (the 
 - Checks: the full suite and the golden (text only, no rule change); a test that every legal hand of one, two and three traits, for each gender, gets six distinct archetypes with no clash and no wrong-gender word; a zero-context read of the rendered recruit prompt; a sample round on the Claude stand-in for the designer.
 - No save compatibility: a merc met before keeps its old Persona text and has no `archetypes`.
 - The greeting fit (D-0614: the engine deals the stance, the name check of D-0610 goes) is the next job, not this one.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -46,3 +46,5 @@ The splash cards they replace (the old Victor cards) are gone; their test ids (`
 - Board.tsx: the windows and the briefing; Send ▸ plays the send-off first. Reward.tsx: the homecoming first, the recap after the checks, the old squad cards removed.
 - The stage README's "Not here" list still names the posters, the briefing and the homecoming; they now live in `v5/src/web/present/` (left for the stage's owner to update).
 - Left for later: the posters' stills are not redrawn when the AI renames a card (the scene does not change); a poster in a QuestTab (the shrunk ones beside the picked poster) has no window.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

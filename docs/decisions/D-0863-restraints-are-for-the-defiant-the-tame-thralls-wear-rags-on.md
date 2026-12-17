@@ -61,3 +61,5 @@ D-0861 tied restraint weight to temperament (light, middle, heavy), and E-0358's
 
 - The thrall table carries a restraint weight per row drawn to these shares and a collar style per collared row, spread like any quota.
 - The image prompts say the collar sits loose and low (the shared THRALL line in `experiments/E-0358-*/thrall.mjs`).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -29,3 +29,5 @@ D-1193 made the base a side-on cross-section built up and dug down. The designer
 ## Consequences
 
 Art: 92 room pictures a tier (44 buildings × 2 + 4), about $2.75 at low quality or $6 at medium on the Batch API for every room, tile and roof. Build order: the jobs menu redesign next (research, then a proposal page with mock screens), then the hold.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

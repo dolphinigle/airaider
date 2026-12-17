@@ -28,3 +28,5 @@ It was the prompt. This amends D-0565 item 1 (the faces):
 
 - **Not yet drawn with the new wording.** The test mercs' faces in the game keep their one angle until a splash call is redrawn, about $0.017 a merc.
 - **The design page** ui-ai.md (Images) is updated.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

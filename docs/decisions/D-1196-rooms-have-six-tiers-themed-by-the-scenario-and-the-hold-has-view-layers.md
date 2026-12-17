@@ -34,3 +34,5 @@ E-0426 round 5 showed a six-tier sheet holds up (same room 9/10). The designer t
 The tier table in the engine grows from 4 to 6 (balance work, paper only, when the post-game is designed). Open, for the designer:
 - one 16:9 picture for both the hold and battles (tested in round 6, $0.039 a building and place);
 - a chibi art mode (tested in round 6, one tile per building and place).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

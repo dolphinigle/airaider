@@ -36,3 +36,5 @@ The designer, verbatim: "also amend any rule where previously suing gpt-2-mini s
 - **Art already made stays** until it is regenerated for another reason.
 - **Code:** `v5/scripts/gen-building-sheets.mjs` calls `gpt-image-2.5-sunburst`. Experiment scripts are records, and keep the model they ran.
 - **Design page:** ui-ai.md (Images) is updated.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

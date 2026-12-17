@@ -31,3 +31,5 @@ The four human peoples are in v5 (designer's ruling of 2026-10-23, restored). Cl
 - The recruit roll changes (one more draw for a human): the reference run is re-based; a new game is needed.
 - Unit art is made by race in another session's work: that session is told humans now carry a people; no art changes here.
 - Touches `v5/src/engine/data/content.ts` (races, style links), `engine/roster` (the roll), the recruit prompt in `engine/text`, both UIs' merc card, `docs/design/mercs.md`.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

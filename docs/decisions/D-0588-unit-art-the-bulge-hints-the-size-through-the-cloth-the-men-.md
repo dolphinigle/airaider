@@ -28,3 +28,5 @@ So the spec's `clothes` line puts the fullness on heavy, loose or stiff cloth th
 ## Consequences
 
 E-0206 `pose-writer-rules.md` (the art rules) carries the rule and the measured wordings. E-0213's spec writers rewrite each man's bulge phrase under it and `spec-check.mjs` flags a fullness word on tight or thin cloth.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -1,7 +1,7 @@
 // E-0473: v5/src/unitart/prompts.ts frozen at 0f0609de9 (2026-12-03), the wording E-0450's Codex production drew with (transparent
 // sheets, the ink line in both prompts, a short attack burst). v5's live prompts moved on to magenta sheets (points 1057, 1077); the
 // offline cutter keys on real alpha, so the offline looks keep this copy.
-// D-1214, D-1213 (docs/design/unit-art.md section 4 steps 4-5): the two image prompts of the accepted v76 setup, each written whole:
+// D-1214, D-1213 (docs/design/unit-redraw.md section 4 steps 4-5): the two image prompts of the accepted v76 setup, each written whole:
 // E-0206 prompt-final.mjs's fixed lines with E-0429's v76 changes (sep.mjs VARIANT=v76 for the splash and faces, sepsheet.mjs
 // VARIANT=v76 for the sheet). The text is the accepted one word for word: change it only after a zero-context read (D-1214).
 

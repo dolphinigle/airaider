@@ -25,3 +25,5 @@ The designer (2026-11-17, verbatim): "defiant is not great in thrall btw. for ex
 ## Consequences
 
 The 31 Defiant thrall specs now have 18 chain-struggle splashes and 13 angry-tool splashes. Run s2 redrew the rebel and the wolf: both strain against a wall chain, and only a slim strip of wall shows. E-0359 `spec-check.py` allows the anchor words on Defiant splashes.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -21,9 +21,11 @@ The designer, verbatim: "the implementation we want for v5 is to allow regenerat
 
 - **v5:** the player can regenerate a unit's image in the game. The regenerate follows D-1209 (stored look, engine suggestions, the AI picks or writes), D-1211 and D-1212 (body, height and work job dealt at recruit; Body type, Tall and Short), and D-1213 and D-1214 (the image setup). Art already in the game stays until a unit is regenerated (FT-063).
 - **The real game:** the same instructions draw the offline merc images (made ahead and shipped) and finish the enemy images, first the bosses that have none.
-- The build spec and handover is [design/unit-art.md](../design/unit-art.md).
+- The build spec and handover is [design/unit-redraw.md](../design/unit-redraw.md).
 
 ## Consequences
 
 - D-0327's "a game never generates unit images" no longer holds in v5; ui-ai.md's "Not in v5" line goes.
 - The build starts only when every pose source follows D-1103 point 864 (point 865).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

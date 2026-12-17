@@ -23,3 +23,5 @@ D-0578 keeps the Natural weapons fight style for every race, read as a mid-fight
 ## Consequences
 
 - The unit art key for the style keeps its file slug; only the shown name changes.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

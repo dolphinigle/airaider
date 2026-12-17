@@ -1,4 +1,4 @@
-// D-1103 points 1044, 1083 (docs/design/unit-art.md section 3): every written-look line the splash is drawn from (point 1258: and every
+// D-1103 points 1044, 1083 (docs/design/unit-redraw.md section 3): every written-look line the splash is drawn from (point 1258: and every
 // sprite pose line the sheet is drawn from), as the player sees and
 // rewrites it (Merc.lookEdits), and those lines read from and put back on a spec. Light on purpose: the web imports it.
 

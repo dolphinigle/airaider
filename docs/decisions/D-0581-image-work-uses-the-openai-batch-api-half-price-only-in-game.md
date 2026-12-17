@@ -31,3 +31,5 @@ The designer, verbatim: "do test open ai batch api if it takes image calls", the
 - **Scripts:** `batch-test.mjs` (E-0206) is the pattern: upload the input image as a file (purpose `vision`), write one JSONL line per call, create the batch, poll it, then save the images and their usage. The batched set runner is built from it.
 - **Records:** cost logs record the batch price (half the direct price from usage).
 - **AGENTS.md** (image rule) and ui-ai.md (Images) carry this.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

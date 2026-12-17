@@ -24,3 +24,5 @@ Use subscription image generation and one combined Luna-medium review for each e
 ## Consequences
 
 The pilot is authorized immediately. Bulk remains conditional on the observed pilot results. Existing art and already-requested reviews retain their original versions.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

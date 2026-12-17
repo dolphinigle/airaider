@@ -29,3 +29,5 @@ D-0312 put v5 character images on `gpt-image-1-mini` at medium (about $0.013 an 
 - Images cost about $0.009 a merc; a 100-recruit roster is about $0.90.
 - CLAUDE.md's image rule now names gpt-image-2 at low on its smallest size.
 - D-0312 is superseded.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

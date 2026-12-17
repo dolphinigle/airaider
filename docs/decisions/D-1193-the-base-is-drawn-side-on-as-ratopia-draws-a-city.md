@@ -30,3 +30,5 @@ Open, Claude's proposal for the designer (E-0424 and the reply to point 804): a 
 ## Consequences
 
 The Base screen's tile grid gives way to the hold (a later build, after the open points). The room art and the jobs menu are redone for it. The build menu tree (D-1192, point 797) stays the way to pick what to build; placing it picks a slot in the hold.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

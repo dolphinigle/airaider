@@ -25,3 +25,5 @@ The designer (2026-11-16, verbatim): "do create the table for thrall. the simila
 ## Consequences
 
 E-0359 deals the fixed fields from the merc quotas (`deal.py`) and checks the rows with `check.py`; one fresh critic read per gender replaces E-0354's critic and variety rounds.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

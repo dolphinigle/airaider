@@ -29,3 +29,5 @@ This also answers D-0576's open question for the art count: Unarmed (fists and k
 - The unit art set needs no Natural weapons picture for humans, elves or orcs (6 fewer keys per D-0576's count).
 - The recruit roll changes for those races' Melee mercs; the golden test is regenerated with the fight-pace build (D-0575).
 - If the designer wants orcs to count (tusks), or Draconic to be dragonkin's alone, it is one more entry in the same row.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

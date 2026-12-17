@@ -25,3 +25,5 @@ D-0043 (proposed) wanted one AI-painted image per pose, as in Darkest Dungeon; v
 ## Consequences
 
 - The GUI gets a Darkest Dungeon look at a fixed, one-time cost. Per-merc portraits stay for the real game.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

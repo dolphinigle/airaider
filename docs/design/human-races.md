@@ -21,10 +21,7 @@ There is no plain "human" any more. A human is one of four races, each a proper 
 
 ## For art, when it follows
 
-- The engine keeps "human" as the art key today (one helper says "any human"). The four races are the new thing a human's art can key on: a Northern, Western, Eastern or Southern set per archetype and gender.
-- Northern men: body hair. Southern: vary the skin (tanned, olive, brown, fair), never black; desert, beach, tribal and Mediterranean dress.
-- Western: fair-skinned; castle (medieval), Roman and Greek dress. An olive-skinned Mediterranean character is a Southern human (D-0834).
-- Eastern: spread across Japanese, Chinese and Korean dress, not Japanese alone.
+The four human races are art races in their own right; their looks in art: [unit-art.md section 3](unit-art.md#3-who-is-drawn) (D-1103 point 1689).
 
 ## Settled on 2026-11-16 (D-0826, D-0827)
 

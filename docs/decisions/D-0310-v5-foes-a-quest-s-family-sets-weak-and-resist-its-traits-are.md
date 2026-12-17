@@ -64,3 +64,5 @@ Roles checked: v5 has none. v4's nine foe roles set speed and kits (archive/v4/d
 
 - Foe traits and roles (Claude's first draft): rejected; traits belong to the quest, and roles have no job without kits.
 - Fae instead of Eldritch (designer's first list): the designer picked Path of Exile's set.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

@@ -79,3 +79,5 @@ Injure and Healing need no conversion, since their HP is h × s wherever they si
   - on `RunReq`: `weather`, plus `room` and `hazard` on its nodes.
 - Every board deals differently (an rng draw for the location type and the hazards), so the WP golden file is regenerated.
 - Hazards on medium and hard now cost less than the old deterrent (h 0.5 / 0.75 of a normal fight, against 1.0). Boons add foe HP that a pass returns. Not benched (economy: pen and paper, AGENTS.md). The designer's playtest is the check.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

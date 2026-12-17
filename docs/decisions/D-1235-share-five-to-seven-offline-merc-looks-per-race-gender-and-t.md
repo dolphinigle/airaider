@@ -18,3 +18,5 @@ The designer, verbatim: “ok i think i want u to go ahead and do the character 
 Offline recruits with the same race, gender and highest-star skill share a small set of looks. Their primary personality archetype selects the look. Each completed look supplies its splash, four faces and 14 pose frames.
 
 Codex chose five looks for each work skill and seven for each battle skill, giving weapon silhouettes more room. Nine races, two genders, 17 work skills and four battle skills yield 2,034 looks across 378 groups. All 48,195 eligible personality combinations must resolve in the design table. Use the existing E-0354 stock as a design source and preserve actual compatible art where possible. See E-0450 for coverage and installation and E-0451 for disk recovery.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -46,3 +46,5 @@ The designer's rulings, verbatim (2026-11-16), in the order given:
 - Thrall art needs its own table (378 rows) and specs, like the merc table; the art lookup for a captive or thrall becomes race, gender and top skill with a combat skill collapsed to its class. mercs.md's unit-art rule changes to say so.
 - The concept is tested on E-0358's samples before any table is written; the full set goes on the Batch API only after the designer's go.
 - Open: the sheet's 14 boxes for a thrall (work, cell rest, Gladiator attack) and each temperament's poses; the names of the two wooden pieces.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

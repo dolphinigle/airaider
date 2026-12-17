@@ -30,3 +30,5 @@ The designer, verbatim: "i want players to be able to edit these btw. engine sho
 
 - The E-0208 table becomes the source of suggestion pools rather than a fixed set per merc; a pose-archetype list per slot is new content.
 - Per-merc art replaces the shared sets for new mercs; D-0911's "images are generated once" for captives and thralls still holds unless the player regenerates.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

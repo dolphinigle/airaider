@@ -26,3 +26,5 @@ Keep the source-bound code and exact-export gates, real clipping checks, standin
 ## Consequences
 
 Version and freeze the policy for new eligible first reviews. Preserve the old policy and receipts on historical captures, existing holds, and already requested reviews. Existing holds keep their status. The amendment authorizes zero repeat vision calls, rerolls, automatic hold clearing, or changes to already published art.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

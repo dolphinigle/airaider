@@ -40,3 +40,5 @@ So the picture is not the source of the character: the pictures are templates fo
 ## Consequences
 
 - If accepted: a rule change at recruit creation (the golden changes), the recruit prompt reworked around the archetype, and the mismatch between a merc's face and voice goes.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -29,3 +29,5 @@ This amends D-0566 item 4; the rest of D-0566 and D-0567 stand.
 - **The Fable prompt pass and the spec brief** carry the rule beside the D-0566 notes. NOW.md's resume note is updated.
 - **Round 13's four rest poses** are all compact (sitting cross-legged, sitting against the sword, sitting with knees drawn up), so they already fit.
 - **The design page** ui-ai.md (Images) is updated.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

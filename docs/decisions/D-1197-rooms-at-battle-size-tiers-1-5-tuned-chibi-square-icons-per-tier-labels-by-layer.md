@@ -34,3 +34,5 @@ E-0426 round 6 tried rooms at the battle rooms' 16:9, a chibi mode and view laye
 ## Consequences
 
 Art per building and place: $0.039 for the room pictures and about $0.002 for its share of the chibi icons (the icons are per building, not per place). A full set is about $1.80 plus $0.27 on Batch. Open: tiers 1 and 2 below ground are still the closest pair (6 of 10); the vampire ladder needs the same tuning.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

@@ -39,3 +39,5 @@ On E-0428's page version 3, the designer asked (D-1103 points 838 and 840, verba
 The per-place art set gains the roof (one call per scenario). The stairs sheet now covers both places in one call.
 
 Haiku reads the composed hold (page version 4) at 7-8 as one game, with walkway depth 5 (it was 3-4). Deeper still would hide more of the rooms' own floors; that is the designer's call.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

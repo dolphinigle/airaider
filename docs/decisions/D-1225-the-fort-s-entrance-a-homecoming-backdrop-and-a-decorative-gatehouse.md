@@ -34,3 +34,5 @@ Both are built, for the designer to compare in play. Both take the War Room's ar
 
 - In a tall hold the view, fitted to the height, can show part of the gatehouse in its right margin at rest. The designer's "only viewable when you scroll there" then holds only loosely.
 - **Tests:** 7 new (`test/hold-scene.test.ts`, `test/present.test.ts`). The full suite passed: 1,366 passed and 63 skipped, typecheck clean.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

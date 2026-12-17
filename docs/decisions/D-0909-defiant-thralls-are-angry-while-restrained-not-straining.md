@@ -25,3 +25,5 @@ The designer (2026-11-17, verbatim): "ok those poses doesnt work. ok try just ma
 ## Consequences
 
 The 18 straining Defiant splashes are rewritten as standing or sitting still, chained and angry. Run s3 redrew the rebel and the wolf, now standing chained to a wall ring with an angry glare.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

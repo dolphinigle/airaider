@@ -1,4 +1,4 @@
-"""D-1215, D-1214, D-1213 (docs/design/unit-art.md section 4 steps 6-9): one regenerate's cut, code checks and read, run by
+"""D-1215, D-1214, D-1213 (docs/design/unit-redraw.md section 4 steps 6-9): one regenerate's cut, code checks and read, run by
 server/unitart.ts as a subprocess (the prototype only: the real game ports this off Python). A port of E-0429's free.py (cells_of, the
 figure, the ruler and the Haiku idle read, the canvas) and sep3.py (masks, bands, edges, ok, square, splash_gaps without its dead scipy code).
 
@@ -309,7 +309,7 @@ def wide_top(mask, w):
 
 
 def height_read(idle_rgba, fi, cm, rundir, no_ai):
-    """free.py's idle read, checked against the idle's own alpha box; failing that, the alpha box itself (unit-art.md section 7)."""
+    """free.py's idle read, checked against the idle's own alpha box; failing that, the alpha box itself (unit-redraw.md section 7)."""
     rp = os.path.join(rundir, 'idle-ruler.jpg'); ruler(idle_rgba, rp)
     r = {'alpha_top_px': fi['alpha_top'], 'alpha_bottom_px': fi['alpha_bottom'], 'wide_top_px': wide_top(idle_rgba[..., 3] > 0, HEAD_WIDE * fi['alpha_height_px']),
          'height_cm': cm, 'cli_cost_usd': 0}

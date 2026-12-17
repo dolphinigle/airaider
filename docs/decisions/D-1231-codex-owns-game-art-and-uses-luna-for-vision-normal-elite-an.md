@@ -26,3 +26,5 @@ Each of the 35 authored enemy types has 16 archetypes and three ranks. Each rank
 ## Consequences
 
 The existing 208 normal sheets for the newer types are retained. Production covers 1,472 new sheets and 560 boss splashes. The LOCATION matrix includes the engine's Unknown fallback, for 36 founders across 10 types. Enemy and location draws use the Codex image tool. The designer separately approved one synchronous API draw for the 360-site world map.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

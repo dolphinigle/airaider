@@ -30,3 +30,5 @@ D-0316 generated a merc's sheet when the player hired it, and a captive's when t
 
 - Per-hire generation (D-0316): unique art per merc, but none offline and a cost on every hire.
 - Medium quality for the set (about $15): richer art (E-0041 run 21), left for a later pass.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

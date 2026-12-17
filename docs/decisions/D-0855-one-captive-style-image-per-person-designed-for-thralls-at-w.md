@@ -30,3 +30,5 @@ The designer, verbatim (2026-11-16): **"one image for both but specifially, its 
 - One image per person, generated when the player keeps the captive (D-0316), not a second when the thrall upgrade is bought.
 - Sample test next (9 people from E-0354's run s3, direct, about $0.60), then a Batch set if the designer approves.
 - The engine needs a per-unit art switch: a captive or thrall shows its captive-style set instead of its merc row.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

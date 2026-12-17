@@ -67,3 +67,5 @@ D-0563 stays in force except for the following changes:
 - **Two trades in narrow boxes with the wide attack in the middle row:** read fine and aligned; the designer's later order moves the attack to the bottom row.
 - **Two trades in wide boxes on a fourth row (1280x1360, $0.031):** dropped by the designer.
 - **Low splash ($0.0083):** replaced by medium at the designer's word. The medium splash is richer, for $0.007 more.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

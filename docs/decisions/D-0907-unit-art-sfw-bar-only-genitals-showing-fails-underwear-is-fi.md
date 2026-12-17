@@ -26,3 +26,5 @@ The designer (2026-11-17, verbatim): "your sfw bar also bad. sfw = genitals show
 ## Consequences
 
 Updated: E-0354 `image-check-brief.md`, E-0206 `pose-writer-rules.md`, E-0359 `pose-brief.md`. Of E-0354 redo1's 17 still-redos, the underwear and briefs cases pass. What remains is genitals only, plus the two broken images and any case the designer picks.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

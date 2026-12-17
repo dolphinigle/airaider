@@ -34,3 +34,5 @@ Existing images, approved options, original inputs and receipts stay unchanged. 
 ## Consequences
 
 Table coverage and setting variety must be audited explicitly across merc work, merc combat and thralls; a renderer fallback alone does not satisfy the majority-table requirement. Source builders reproduce the authored scene records. Sprite-sheet staging and effects policy remain separate. Any later authorized first-attempt generation uses a fresh frozen preparation; concept changes do not cause redraws.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -22,4 +22,4 @@ The designer, verbatim: "allow players to change the background too", then, aske
 ## Consequences
 
 - D-1216's "the bio is never rewritten" no longer holds; everything else in it stands.
-- Page: [unit-art.md](../design/unit-art.md).
+- Page: [unit-redraw.md](../design/unit-redraw.md).

@@ -26,3 +26,5 @@ The designer (2026-11-17, verbatim): "if the issue is only missing bulge, it doe
 ## Consequences
 
 E-0354's re-roll drops its 16 bulge-only mercs (109 left, about $2.32). The rule is written into E-0354 `image-check-brief.md` and `reroll-proposal.py` (bulge removed from the must-redo kinds) and E-0206 `pose-writer-rules.md`. It applies to the thrall images (E-0359) as well.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -1,4 +1,4 @@
-// D-1215 (docs/design/unit-art.md sections 4-6): one in-game unit art regenerate, end to end, Node only (the proxy server and the CLI).
+// D-1215 (docs/design/unit-redraw.md sections 4-6): one in-game unit art regenerate, end to end, Node only (the proxy server and the CLI).
 //   1 the suggestion deal, 2 the look write (gpt-6-luna medium, JSON mode; build, then the spec check's fallbacks), 3 the splash and faces
 //   (images/generations), 4 the sprite sheet (images/edits on t-v76-mag.png with the splash, opaque on magenta, keyed by cut.py), 5-8 cut.py (the cut, code checks, ONE Haiku
 //   read of the height and the effects (point 1568), the frames on the game canvas), 9 saving.

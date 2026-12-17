@@ -28,3 +28,5 @@ The End week popup (D-0628) showed a short-goods warning as icons whose names an
 - UI only: no rule, no save shape, no golden change. `docs/design/ui-gui.md` follows where it names face sizes or the popup.
 - Rows and lists that held many small faces get taller; each screen's layout is checked in a browser after the size change.
 - The text UI already prints these facts as words (`do end`).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

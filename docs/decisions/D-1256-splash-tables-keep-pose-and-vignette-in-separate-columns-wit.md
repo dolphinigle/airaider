@@ -30,3 +30,5 @@ Include larger painted settings that cover nearly the whole splash region, fadin
 ## Consequences
 
 The two accepted pictures stay unchanged as frozen E-0502 evidence. Resume E-0501's full catalog and independent text review, with exact pose/vignette columns and per-ID diffs. Reuse the other session's canonical field and writer/edit plumbing. Existing art can continue to show its original scenery while the authored table records the future proposed vignette.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

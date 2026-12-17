@@ -46,3 +46,5 @@ The build handover is docs/design/enemy-art.md section 0.
 - The 36th engine type, Unknown, has no table rows and is out of scope.
 - The Pro plan's hidden image cap (codex issue #49214) is unmeasured. The run reads the meter as it goes and stops on a usage-limit error.
 - D-0581's Batch rule no longer covers enemy art; other art types keep it until a run says otherwise.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

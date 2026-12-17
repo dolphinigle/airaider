@@ -36,3 +36,5 @@ The table of D-0820 and D-0821 as it now stands (this record is the one to read)
 ## Consequences
 
 - Still open: attribute shifts for the four, how common they are (D-0818 points 3 and 4), and whether to add races (Demonkin and Celestial proposed, for the unlinked Gothic and Classical Styles).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

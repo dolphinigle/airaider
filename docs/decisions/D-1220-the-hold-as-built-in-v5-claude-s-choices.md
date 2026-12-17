@@ -78,3 +78,5 @@ D-1103 point 850 ("do both art and code, ALL of it") asked for the hold to be bu
 - Left for the Jobs layer: the job card on each room, drag from the merc cards, "on the way" refusals, and resting a merc by dropping it on the Dormitory.
 - Some GUI scripts older than the hold still fail on screens that changed earlier (`.qstage`, `.endbar`, the Materials tab). They are listed in the build's verify reports.
 - The text UI draws the hold one line per floor, and takes `open`, `move` and `stair` commands.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

@@ -1,5 +1,7 @@
 # Offline merc art
 
+> **The design rules for merc and thrall art are in [docs/design/unit-art.md](../../../docs/design/unit-art.md)** (the rules for every picture: [art.md](../../../docs/design/art.md); D-1103 point 1689). This page describes the tools and files of the earlier tables, before the complete regeneration of 2026-12-17.
+
 After production, follow the [private source archive handoff](../../../tools/art-archive/README.md) for completed sets, including holds. Restore original PNGs before a replay.
 
 `mapping.json` maps the race and gender, top skill, and canonical primary archetype to one look ID. The race keys use the art spelling `catkin`, and skill keys use lowercase with hyphens. `looks.json` contains the concept and its source references. The E-0450 table builder generates both files. `installed.json` lists verified sets that can be used in the game. Asset bases are relative to the public asset root.
@@ -16,13 +18,7 @@ Rebuild the six-look catalog from the repository root with `v5/node_modules/.bin
 
 ## Splash concept columns
 
-Follow the [original merc splash writing and review procedure](../merc-looks/splashes.md). Write a freeform plan and action per new ID in `splash-directions.json`. Plan by race and gender, then review the same job across all tables. Keep the separate sprite poses and earlier prepared requests intact.
-
-[D-1103 point 1649 and E-0552](../../../experiments/E-0552-vary-unit-splash-locations-independently-of-occupation/README.md) separate the location from the job. The shared `location-pool.mjs` deals compatible venues to new IDs. The catalog builder checks `splashScene.location` and vignette text for repeated venues within a group. Write the pose without fixing a place unless the action depends on it. Keep necessary props, such as a smith’s anvil. Existing settings stay fixed. Run `node v6/tools/merc-looks/build-splashes.mjs --check` before preparing a new batch.
-
-Each `looks.json` row has its authored splash pose in `action` and a separate `vignette` with the place and objects around the figure. D-1273 uses this field to paint a complete opaque scene to the edges of the splash panel. A small prop or setting can anchor the scene. Optional `splashScene` metadata records a revised work or combat phase and framing posture. The preparer passes the two columns to `poses.splash` and `vignette`; the sprite cells continue to use their own pose and gear fields.
-
-All vignette descriptions are proposals for future fresh art, including stock, published, and designer-approved looks. Keep those exact source images and prepared specs. The table-only regeneration command `node v6/tools/merc-looks/build-splashes.mjs` updates the concept file without changing mappings, scheduling image requests, or replacing an export. Add `--check` to verify a deterministic rebuild. E-0501's `audit-scenes.py` builds the full table CSV and per-ID provenance report.
+The splash rules (the moment, the place apart from the job, the full painted scene, the location check): [unit-art.md](../../../docs/design/unit-art.md) sections 6 and 9.
 
 ## Produce one new look
 

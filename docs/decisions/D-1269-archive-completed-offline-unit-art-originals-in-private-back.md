@@ -22,3 +22,5 @@ Use a dedicated private Backblaze B2 bucket for original PNGs from completed off
 ## Consequences
 
 Agents can restore the exact source from the manifest before a replay. A restore never requests another draw or vision call. Preserve failed art and the status of every hold. A plan or upload alone never frees local space. Reclamation is a separate operation after a successful restore test, with explicit scope and authorization. No cloud access is required to build or play the game.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

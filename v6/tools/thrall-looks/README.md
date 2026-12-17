@@ -1,5 +1,7 @@
 # Offline thrall art
 
+> **The design rules for merc and thrall art are in [docs/design/unit-art.md](../../../docs/design/unit-art.md)** (the rules for every picture: [art.md](../../../docs/design/art.md); D-1103 point 1689). This page describes the tools and files of the earlier tables, before the complete regeneration of 2026-12-17.
+
 After production, follow the [private source archive handoff](../../../tools/art-archive/README.md) for completed sets, including holds. Restore original PNGs before a replay.
 
 [D-1253](../../../docs/decisions/D-1253-five-shared-thrall-looks-per-race-gender-and-skill-mapped-ac.md) gives each race, gender and top skill five shared looks. Combat classes share their looks across styles. The disposition table maps all thirty dispositions, including the Dangerous → Violent alias. [Schema](schema.md) documents the written concept, fourteen poses, restraints and stock source references. [E-0497](../../../experiments/E-0497-five-shared-thrall-concepts-and-pose-tables-with-thirty-disp/README.md) covers the table audit and pilot.
@@ -8,15 +10,7 @@ Designer-picked live art can add a shared option after the five authored looks. 
 
 ## Splash concept columns
 
-Follow the [original merc splash writing and review procedure](../merc-looks/splashes.md). Write a freeform plan and action per new ID in `splash-directions.json`. Plan by race and gender, then review the same job across all tables. Keep the separate sprite poses and earlier prepared requests intact.
-
-The catalog stores `splash` for the character's pose and `vignette` for their surroundings. Work and combat actions appear alongside the existing personal poses. D-1273 uses the objects and setting to paint a complete opaque scene to all edges of the splash panel. Vignette proposals on retained stock and pilot looks carry no change to their original specs, images or receipts. Build and check the catalog with `node v6/tools/thrall-looks/build-table.mjs` and `--check`; E-0501's audit exports both splash columns and retained-art status.
-
-For the 283 untouched combat looks in the arena correction, the top combat skill supplies the gladiator work poses and carried equipment (D-1103 points 1518–1519). The gladiator role is independent of the splash location. Dull dyes apply to the rags, and skin, fur and scales retain their vivid natural colors. The builder applies the fixed cohort after auditing the original assignments and before adding approved live art. Stock swatches come from the retained palette record so proposal-table recolors carry forward only to future art.
-
-[E-0550](../../../experiments/E-0550-dark-fantasy-designs-for-undrawn-recovery-looks/README.md) changes only 210 undelivered designs. After the arena pass, the builder applies `dark-arena.json` and `dark-work.json` by exact ID. Each record gives one visible outfit detail on the existing clothes and a setting for the full painting. Keep the setting separate from the pose. The same clothing appears on the sheet. The setting belongs only on the splash. Do not extend this list by reassessing live availability or replacing a captured request.
-
-[E-0552](../../../experiments/E-0552-vary-unit-splash-locations-independently-of-occupation/README.md) stages 49 unprepared gladiators from `gladiator-locations.json`. Match the action to the location. Keep movement limits and the original expression. The final checker counts distinct places within groups and across each combat class. New IDs use the shared location dealer in `../merc-looks/location-pool.mjs`. Rebuilds preserve previous locations. Run `node v6/tools/thrall-looks/build-table.mjs --check` for the catalog and `v5/node_modules/.bin/tsx experiments/E-0552-*/check-scenes.mts` for the rollout.
+The splash rules (the moment, the place apart from the job, the full painted scene, the location check): [unit-art.md](../../../docs/design/unit-art.md) sections 6 and 9.
 
 ## Prepare and inspect
 

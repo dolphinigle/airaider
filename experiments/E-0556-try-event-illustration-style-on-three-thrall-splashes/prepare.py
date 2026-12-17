@@ -8,7 +8,7 @@ events=next(here.parent.glob('E-0553-*/prompts'))
 if not (events/'N1606-4.txt').is_file():
     events=next((here.parents[2]/'1/experiments').glob('E-0553-*/prompts'))
 style=next(line for line in (events/'N1606-4.txt').read_text().splitlines() if line.startswith('Style:'))
-assert style in (here.parents[1]/'docs/design/scene-art.md').read_text()
+assert style in (here.parents[1]/'docs/design/art.md').read_text()
 scenes={
  'smith':('orc-woman/thrall-smithing-4', 'Forge light bounces from hammered copper onto her face and linen. Cool daylight through a high vent catches flecks of verdigris and the wet brick floor.'),
  'knife':('orc-woman/thrall-ranged-3', 'Dark fantasy. One shaft of cold light slices through the lamp smoke. The red flame warms her knuckles and the worn ivory. A small streak of dried blood marks the knife and two old drops stain the stone beneath it.'),

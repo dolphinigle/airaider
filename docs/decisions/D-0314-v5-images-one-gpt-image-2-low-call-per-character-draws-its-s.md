@@ -26,3 +26,5 @@ D-0313 drew a character's splash and its sprite sheet in two gpt-image-2 low cal
 - About $0.004 a character; a 100-recruit roster is about $0.40.
 - The splash (the merc's photo) is about 500x640 pixels, smaller than D-0313's 640x1024; enough for the prototype.
 - D-0313 is superseded; CLAUDE.md and NOW.md name the one-call setting.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -27,3 +27,5 @@ For testing until the full set is cut (implementation):
 - **`test/gui/art-v2.mjs` also checks the fields** (a building's tiles with workers) and the speaker's pose mid-speech (`pose-serious`). It passes.
 - **Workers are small on the tiles.** A tile is about 110 px, so a sprite is about 70 px tall.
 - **Not shown yet:** rest and leisure. No screen shows an off-duty merc as a sprite (the rooms show portrait cards).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

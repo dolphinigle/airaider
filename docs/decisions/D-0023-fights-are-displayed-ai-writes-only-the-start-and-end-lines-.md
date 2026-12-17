@@ -26,3 +26,5 @@ The designer's words: "yea the fight will be DISPLAYED not read. ai writing is j
 - Fight length is a pacing question (how long it plays on screen), not a reading question.
 - Claude still needs a text log of every fight to playtest (text-UI parity); that log is a dev view, not the player's.
 - Fits D-0004 (mechanics carry the fun) and D-0007 (one line to open, one to close).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

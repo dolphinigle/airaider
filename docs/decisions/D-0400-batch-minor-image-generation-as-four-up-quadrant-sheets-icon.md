@@ -28,3 +28,5 @@ Designer, verbatim (2026-11-06): "ok pls record the following: for many of the i
 ## Consequences
 
 Any future image feature plans its batches as four-up sheets by default and notes the exception when it needs a single image. The numbers are in E-0095; the price list should be re-checked on OpenAI's page before budgeting (the rates here came from public listings).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

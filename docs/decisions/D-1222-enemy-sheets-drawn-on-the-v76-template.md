@@ -29,3 +29,5 @@ The designer, verbatim: "but yes do record the decision, new tempalte is better"
 - The 208 new normal sheets are drawn on this template on Batch (D-0581), after E-0431 round 2 confirms the effects and corpse fixes.
 - The 352 sheets drawn for the first 22 types stay as drawn; redrawing them is not decided.
 - Pages show the template and sheets at their own edges (point 882).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

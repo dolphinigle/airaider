@@ -26,3 +26,5 @@ Working (Claude): sheets already paid for at `high` stay; `v4/tools/sprites/shee
 ## Consequences
 
 - design/v4-scope.md: per-pose art moves out of "Out of v4"; logged under "Changed during v4".
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

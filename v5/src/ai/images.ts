@@ -1,4 +1,4 @@
-// D-1215 (docs/design/unit-art.md sections 4-6): the regenerate's three OpenAI calls, Node only (the key never reaches the browser).
+// D-1215 (docs/design/unit-redraw.md sections 4-6): the regenerate's three OpenAI calls, Node only (the key never reaches the browser).
 //   callOpenaiJson  chat completions in JSON mode at a given reasoning effort (the look write: gpt-6-luna, medium; E-0429 write.py ask)
 //   generateImage   images/generations 1024x1024, opaque (the splash and faces; E-0429 sep.mjs, D-1103 point 1599)
 //   editImage       images/edits on input images (the sprite sheet on the template; E-0429 sepsheet.mjs)

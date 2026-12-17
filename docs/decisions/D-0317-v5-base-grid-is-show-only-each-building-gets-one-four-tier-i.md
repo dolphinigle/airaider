@@ -41,3 +41,5 @@ D-0309 item 4: the base grid is in v5, designed after the foes. D-0291 put build
 > yes its show only
 
 Claude's reading: D-0317 stands (show only, no adjacency). The Build flow asks for a spot on the grid, tiles move by dragging, and workers drag onto buildings; none of it changes any number.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

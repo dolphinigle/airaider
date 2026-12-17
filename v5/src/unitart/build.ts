@@ -1,4 +1,4 @@
-// D-1209, D-0837 (docs/design/unit-art.md section 4 step 2): the writer's answer turned into the stored look and the E-0206 spec,
+// D-1209, D-0837 (docs/design/unit-redraw.md section 4 step 2): the writer's answer turned into the stored look and the E-0206 spec,
 // a port of E-0429 write.py build(): each field a suggestion's number or the AI's own text, the bulge phrase after the lower garment,
 // then tidy.mjs's rules on every field. No beast form: transform and _beast are not built (a Beast form merc gets the ordinary spec).
 

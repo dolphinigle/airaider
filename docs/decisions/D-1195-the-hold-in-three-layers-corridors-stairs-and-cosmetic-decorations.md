@@ -33,3 +33,5 @@ Round 5 (D-1103 point 820, accepted as "very cute"): the hold zooms freely; merc
 
 
 Art per building and place stays one 2048x1536 call for the four tiers (E-0426 round 4: four separate calls cost 2.2 times as much and stop being the same room). New art: decorations (twelve came from one transparent 1536x1024 call, $0.012) and two stair flights (one call). The corridor is game-drawn strips. No chibi room set (Claude's answer to point 817's question, the designer to confirm).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

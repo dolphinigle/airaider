@@ -8,12 +8,12 @@ supersedes: []
 amends: [D-1212]
 superseded-by:
 evidence: [E-0429]
-sources: [design/unit-art.md]
+sources: [design/unit-redraw.md]
 ---
 
 ## Context
 
-D-1103 point 873 asked for the in-game unit art regenerate (D-1215), following the handover design/unit-art.md and D-1209 to D-1216. It was built on branch `build/unit-art` in five packages:
+D-1103 point 873 asked for the in-game unit art regenerate (D-1215), following the handover design/unit-redraw.md (then unit-art.md) and D-1209 to D-1216. It was built on branch `build/unit-art` in five packages:
 1. the engine deal, traits and edits;
 2. the pure TypeScript core;
 3. the server pipeline;
@@ -72,3 +72,5 @@ Each package was verified by a second agent. One live regenerate ran in the brow
   - shared sheets (not yet redrawn) holding a weapon up still stand short in battle (older than this build);
   - beast-form mercs get the ordinary prompts.
 - Fat and Skinny are gone with their CON and food effects; older saves may carry them as unknown traits until a new game.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

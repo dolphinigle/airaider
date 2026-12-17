@@ -22,3 +22,5 @@ The designer, verbatim: "faces: yes use gaps instead".
 - The splash-and-faces image has one cyan separator, the vertical line between the splash and the faces column. The four faces are stacked with clear empty gaps between them and no lines.
 - The faces stay square portraits (point 857), and the cutter splits them by the gaps (alpha).
 - The rest of D-1210 holds (separators only, never borders; sprite sheets on a template).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -1,5 +1,7 @@
 # Offline thrall tables
 
+> **The design rules for merc and thrall art are in [docs/design/unit-art.md](../../../docs/design/unit-art.md)** (the rules for every picture: [art.md](../../../docs/design/art.md); D-1103 point 1689). This page describes the tools and files of the earlier tables, before the complete regeneration of 2026-12-17.
+
 `looks.json` maps stable `<artRace>-<gender>/thrall-<skill-slug>-<slot>` IDs to look records. Art races match current stock paths (`catkin` for engine `catfolk`). Authored slots are 1–5; designer-approved live additions follow them. `mapping.json` has a canonical disposition list and groups keyed by the same ID without the slot suffix, each with ordered `looks` IDs and a `dispositions` object of 30 name → ID assignments. The lookup can normalize the historical name Dangerous to Violent.
 
 A retained live addition carries `designerApproved: true` and `approvedDispositions`, naming the dispositions assigned to its exact art. The builder retains that record, validates each named disposition against its restraint weight and appends it after the original five. Original source and check receipts remain linked; rebuilding never regenerates the approved set. Installed media uses the shared delivery registry at `../merc-looks/installed.json`.

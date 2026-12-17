@@ -1,4 +1,4 @@
-// D-1211, D-1212, D-1215, D-1216 (docs/design/unit-art.md sections 2 and 3): the art deal at recruit (body, height, bulge, fur, job),
+// D-1211, D-1212, D-1215, D-1216 (docs/design/unit-redraw.md sections 2 and 3): the art deal at recruit (body, height, bulge, fur, job),
 // the Body type and the height's Tall and Short, the player's edits, and the regenerate's new art waiting for Keep new / Keep old.
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';

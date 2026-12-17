@@ -1,0 +1,228 @@
+# Unit art: mercs and thralls
+
+The one page for merc and thrall art: the concept table (mercs and thralls in one table), the splash, the four faces, the sprite sheet, the unit variety rules and how the set is made. The rules shared by every picture are in [art.md](art.md); the in-game redraw (buttons, stored look, edits) is in [unit-redraw.md](unit-redraw.md). Older pages, tool notes and records point here (D-1103 point 1689).
+
+Sources in brackets: D-records, D-1103 points ("pt"), experiments (E-). *Claude's* marks a reading or number the designer has not ruled on.
+
+**Status (2026-12-17): the complete regeneration** (pts 1687, 1689, 1691, 1692). The merc and thrall concept tables are rewritten as one table and every look is drawn again on these rules. Kept as they are: the two fully painted looks promoted from playthroughs, `wolfkin-man/two-handed-heavy-8` and `catkin-man/frost-magic-7`; the other fourteen promoted looks leave the table (pt 1692). Until a new look is drawn and installed, the old art stays in the game.
+
+## 1. What one look is
+
+One look = one concept row, drawn as two images and cut into game files:
+
+| Image | Size and layout | Finish |
+|---|---|---|
+| **Splash and faces** | 1024 x 1024 square. Left 768 x 1024 (3:4): the splash, an opaque painted scene to every edge and corner. One thin cyan (#00FFFF) line top to bottom at three quarters. Right 256 px: four square chest-up faces stacked with clear gaps, no lines, on flat magenta | illustration ([art.md](art.md#2-the-finishes)) |
+| **Sprite sheet** | 1280 x 1008, opaque, drawn on the template with the splash image as reference (the character only, none of its scenery). Three equal rows: 5 narrow cells, 5 narrow, 3 narrow + 1 double-width attack cell. Separators only, edge to edge | sprite: flat cel with the ink line |
+
+(D-0565, D-1210, D-1213, D-1214, D-1245, D-1273, pts 857, 862, 1599, 1600, 1692; E-0547.)
+
+- The geometry is written into every Codex prompt; the returned size, the separator's real position and the panel after cutting are checked in code before anything else (E-0547).
+- The splash is drawn first, the sheet from it (pt 244). Splash first for a recruit, the sheet when hired applies in the live game only (pt 793).
+- **Cut:** the sheet is keyed (`magenta_key.py`), cells cut by the lines as drawn, faces by the gaps, the splash by the panel edge; faces fill their square to the chest (pt 940); a frame is never clipped: the largest common scale that fits wins (pt 1377).
+- **Height:** never asked in words (figures fill their box regardless, E-0041, E-0211). A cheap vision read finds the idle frame's head top (hair counted, horns and ears not) and feet; one scale per sheet to the row's `heightCm` (pts 856, 866, D-1214).
+
+## 2. The table
+
+### Groups and counts (pt 1692: "keep today count")
+
+| Units | Group key | Looks per group | Groups | Looks |
+|---|---|---|---|---|
+| Mercs, work | race x gender x work skill (17) | 5; Intimidation 5 more per race, split men and women (D-1265) | 306 | 1,575 |
+| Mercs, combat | race x gender x fighting style (28) | 6 (D-1250) | 504 | 3,024 |
+| Thralls | race x gender x top skill (17 work + 4 combat classes) | 5 (D-1253) | 378 | 1,890 |
+
+- Nine races x two genders (section 3). The 28 styles (D-0576, D-0580): Melee: two-handed heavy, two-handed graceful, polearm, weapon and shield, dual wield, single weapon, unarmed, natural weapons (wolfkin, catfolk, dragonkin) or beast form (humans, elves, orcs), unorthodox. Ranged: bow, crossbow, throwing, firearm, unorthodox. Magic: fire, frost, lightning, dark, elemental, blood, unorthodox. Spirit: fae, holy, nature, faith, draconic, animal companion, unorthodox.
+- Plus the two kept promoted looks (status above). A look added later only takes some archetypes or dispositions over from its group (pt 1692).
+- A picture the designer picks in play and calls "add" becomes one more look in its group, its art and spec kept exactly, its concept written as a row (pts 1369, 1625).
+- A merc's art keys on its main skill: its top skill at recruit, fixed (pt 1019); a fighter on its own fighting style (pt 1204). A thrall's on its top skill, combat counted, combat by class (pt 1518).
+
+### Picking a look in a group
+
+- **Mercs:** by primary personality archetype. Each look covers about an equal share of the group's archetypes, by shared traits (pt 1623, `v5/scripts/even-looks.mjs`); groups may split archetypes differently (D-1250: "you can have a look that suits chuunibyou most in one"). The table covers all 152 archetypes itself, with no borrowed looks (pts 1204, 1386; *Claude's*: today 14 borrow by `LOOK_AS`).
+- **Thralls:** by disposition, all 30 mapped in every group, each to the look that fits its expression, physique, history, clothes, tools, restraints and poses, within the disposition's restraint shares (D-1253, pt 1383). Different groups may combine them differently.
+
+### One row shape for both (pt 1086: "mercs and thralls have the same features"; *Claude's* shape, to settle with the builder)
+
+| Column | What | Notes |
+|---|---|---|
+| `id`, `kind` | `<race>-<gender>/<group>-<slot>`, merc or thrall | |
+| `race`, `gender`, `skill` or `style` | the group | |
+| `name` | a person's name, from the engine's name lists (D-0149) | |
+| `archetypes[]` or `dispositions[]` | who the look serves | filled by the mapping step |
+| `personality`, `twist` | the person in a line, and what sets them apart | from the E-0208 method |
+| `body`, `bodyText`, `heightCm`, `bulge`, `furry` | body type and its written look; height; bulge none or large; fur, scales or ears | section 3 |
+| `face` | the face as written: skin or fur colours, markings, hair, eyes, expression | each row keeps a written body and face (pt 1008) |
+| `clothingFamily`, `clothes` | the outfit family and the outfit | section 4 |
+| `kit`, `work` | what is carried; the work trade and its two motion beats | section 4 |
+| `palette` | three named colours with hex | section 4 |
+| `restraint` | thralls: weight, pieces as worn, signature piece | section 5 |
+| `keepsake`, `jobPiece`, `before` | thralls: the old life | section 5 |
+| `splash.pose`, `splash.kind` | the splash moment; work, combat or quiet | section 6 |
+| `splash.location`, `splash.setting` | the venue family; the painted place and its props | section 6 |
+| `faces{neutral, happy, serious, shocked}` | four face lines | section 7 |
+| `poses{14}` | the sheet's pose lines, stored for mercs and thralls alike | section 8 |
+
+### The builder
+
+- One new builder makes the whole table; the old builders would undo hand edits (E-0473, E-0544; E-0520-0526) and are not rerun.
+- Concept first, then poses, then the mapping; a small sample gallery for the designer before any bulk drawing (D-1253, pt 1676).
+- Codex can write rows on the subscription; the variety checks (section 9) and the rule checks run in code over every row (*Claude's* split, discussed 2026-12-17).
+
+## 3. Who is drawn
+
+### Races (D-0818, D-0820, D-0824, D-0833, D-0834; [human-races.md](human-races.md))
+
+| Race | Look |
+|---|---|
+| Northern human | cold climate: Nordic and Viking, Slavic or Russian; the men hairy (the only race with body hair) |
+| Western human | the castle cultures (medieval European), Roman and Greek, fair-skinned; Gothic or Victorian dress |
+| Eastern human | Japanese, Chinese or Korean dress and looks |
+| Southern human | desert, beach, tribal, olive-skinned Mediterranean, Indian-style; skin often tanned, olive or brown, never black |
+| Elf, orc | as the race |
+| Wolfkin, catfolk men | furry anthros: animal head, fur all over (pt 1509) |
+| Dragonkin men | fully scaled anthro dragons, the skin never shows (`SCALES` line) |
+| Wolfkin, catfolk, dragonkin women | human-skinned with ears and a tail, or horns; no furry women |
+
+- A human race's set mixes its cultures freely. Race reads from words: the people and skin colour named in the face, body and subject lines (E-0354).
+- Furry wording: "<build> furry build", a named lighter chest colour; never "fully furred". Furry men's hurt keeps fur, ears, muzzle, horns, tail (E-0354). The `Use:` line adds "kemono" for furry units only.
+
+### Bodies (D-1211, D-1212, pts 1342, 1343, 1395)
+
+- Men: hunk, bara, musclegut, bear, lean, mature, slender, chubby. Women: curvy, slender, voluptuous, athletic, thick.
+- The mix per race and gender follows the golden distribution (`quotas-v4.json`, E-0354), weighted to popular builds: men mostly hunk, bara, musclegut; women curvy, slender, voluptuous, athletic (E-0048). Every body type of the gender appears at least rarely (pt 1342). Chubby is rare: "a big soft belly, full cheeks, little visible muscle".
+- **Bara means sculpted abs, never a belly**; the belly is musclegut's ("big muscles with a big round belly"), bear's and chubby's (pt 1395).
+- Heights per row, in cm; Tall and Short traits come from the top and bottom fifth of the race and gender's heights (D-1212).
+- **Bulge** (D-0838, pts 868, 1093, 1343): none or large, part of the body. Large on a third of the bara, musclegut, bear and chubby men, plus two hunks per race table; never lean, mature or slender. One fixed phrase after the lower garment: "whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape"; the lower garment shows the front (fitted trousers, breeches, loincloth, fundoshi). Splash only, never in the sheet prompt. A missing bulge alone never earns a redraw (D-0905).
+
+### Appeal (the shared rules: [art.md](art.md#people-in-any-picture))
+
+- Hot but SFW, adults only; hotness over variety (D-0586, pt 915). Bulge, cleavage, thigh windows, bare chests, revealing outfits: freely, no cap on cues (D-0586).
+- Personalities span the whole moral range: "bad boys are popular too", "even pure evil characters are nice" (memory).
+- Tongue out in at most one pose, and only when it fits (D-0586).
+- A stock concept the designer calls ugly gets a new concept: "attractive, charming over grotesque" (pt 1610).
+
+## 4. The concept: clothes, kit, colours, work
+
+- **Clothing families:** revealing, skimpy, skintight, body-hugging, armoured, plain, uniform, military, costume; weighted toward revealing, skimpy and skintight (E-0354). Bust and crotch covered by structural garments (bodice, vest, breastplate; shorts under open skirts): adjectives do not hold on clingy cloth (E-0041, E-0206). Torn, ragged or scorched outfits are fine in any pose (pt 1691).
+- **Kit:** the fighting style's real weapons and gear, or the trade's tool for a worker; the gear line says only what is carried, the poses place it (E-0213). Natural weapons: claws, fangs, tail, dragon breath (D-0586).
+- **Companions** at most tiger-sized (dogs, wolves, big cats, eagles, hawks); an animal companion is a creature at the unit's side in every pose, never a weapon in hand (D-0586, pt 939).
+- **Beast form:** the splash shows the unit in front and its beast form mirroring it behind; on the sheet the beast form shows in wind-up and attack, optionally guard, hurt, victory, rest, work (D-0586).
+- **Work:** every row has a work trade and its job in its building (D-0586): a merc's best work skill; a combat thrall's is a gladiator's (pt 1518).
+- **Palette:** three named colours with hex, spread across the table (pt 956); a thrall's dull dyes are on its rags only (section 5).
+
+## 5. Thralls
+
+A thrall row is a new person, never the merc on the same slot: the point is to widen the people a player meets (D-0862). Captive and thrall share one image (D-0861); a captive's art is fixed for good, also after conversion (D-0911).
+
+- **Clothes:** RimWorld or Kenshi prisoner rags (sleeveless tunic, torn shirt, bare chest, sackcloth, loincloth, shorts, long pants...), not locked to race, touched by the old life and the job ("a thrall cook can have apron"); "sexy is good too for some" (D-0861).
+- **One keepsake** from the old life in its old colour; **one job piece**, light touch (D-0861).
+- **Colours:** undyed or dull-dyed rags (linen, sackcloth, ash grey, dirt brown, faded rust, bone, dull blue, faded indigo, washed red...); skin, fur, scales, hair and eyes keep their natural vivid colours (pts 1081, 1519).
+- **Temperament shows in poses and faces, not clothes** (D-0861). The 30 dispositions: the 20 temperaments of D-0865 plus ten captivity ones (pt 1383; Violent for Dangerous, D-1253). Each has a gloss the prompt reads.
+- **Appeal:** as attractive as any merc; "never sexual, but sexy/hot situation is fine": bare-chested at heavy work, sweat, torn rags, a chain taut across a straining chest, cuffs on flexed arms; women the same (pt 1683). Masochistic is drawn glad of hard work, never aroused (D-0861).
+
+### Restraints
+
+- **Weight** none, light (one piece), middle (manacles and a collar), heavy, dealt by the disposition's shares (`RESTRAINT_SHARES` in `v5/src/unitart/deal.ts`; D-0863, D-0864, pt 1383). Heavy about 16% of rows, more on men (D-0913). About a third wear rags only.
+- **Materials:** iron, rope, hide ("hide", rough rawhide tied with cord, never the word "leather" near restraints), sometimes wood (D-0861).
+- **Pieces** (pts 1679, 1691, 1692: "same as events. pls remove any restrictions we have on these"): collars, manacles, cuffs, chains, harnesses, wrist and neck stocks, yokes, fetters, ball and chain, muzzles, gags (a bit gag, a cloth gag), hoods, spiked or weighted collars, a chain to a wall, floor or post ring, cages; lash marks, welts, rope burns. Heavy for the defiant, dangerous or punished; light for the tame. Out: ball gags and fetish gear (pt 1691). Brands: open (section 11).
+- **Collars hang loose and low** on the collarbones with space at the throat, never fitted ("choking"), varied in style; the word "loose" on some rows, not all (D-0863, D-1267).
+- **Each heavy row has one signature piece** so silhouettes vary; the shoulder-loop chain (round each shoulder, through each armpit, to a ring between the blades) is the favourite, weighted up (D-0913).
+- **Name every piece in every sheet cell**, each cuff on its own; the model drops pieces from a stacked list (D-0913, pt 1081).
+- **In the splash:** a thrall may be chained to a wall, floor or post, encouraged for variety (pt 1691).
+
+## 6. The splash
+
+- **Finish:** the illustration line word for word ([art.md](art.md#2-the-finishes)); the light comes from the place and reflects from its materials onto the figure (pt 1676). No ink line (pt 1146).
+- **Full painted scene, opaque, to every edge and corner** (D-1273, pt 1599); the whole figure, hair or horns to soles, its gear and a readable face inside the painting.
+- **The moment:** work, combat or a quiet moment, mixed in every group (D-1254, pt 1400). Work: mid-motion at the job's strongest moment, tool in hand, the work in view, the face showing how they feel about it (pt 1400). Combat: one readable instant of attack with the actual weapon or casting style; the model is the leaping Wolfkin, hammer overhead, both boots clear of their shadow (pt 1687, E-0558 originals). Quiet: a stolen moment of rest, an interrupted task.
+- **Write the person, not a pose kit:** start from the character's twist and personality; each splash tells a different story even with the scenery hidden ([splash method](../../v6/tools/merc-looks/splashes.md), E-0555). Choose the moment and viewpoint for each; no pose or camera quotas.
+- **Two columns:** the pose (`splash.pose`, no scenery in it) and the place (`splash.setting`) (D-1256). The place is chosen apart from the trade: "a gladiator can fight on a jungle causeway, salute in a colosseum or pray in a cell" (pt 1649). Necessary props stay (a smith's anvil and racked swords).
+- **The place:** a whole painted room or landscape with its own materials, never "a small vignette" or a fade (D-1273); from the venue families of `v6/tools/merc-looks/location-pool.mjs` (33 families, from colosseum and cell to orchard, archive and volcanic slope; E-0552).
+- **Blood:** a fighter's weapon may carry blood; never a beaten face, on mercs or thralls (pt 1674).
+- **Readable at card size:** the attack's result visible; one beat, not several competing (E-0558).
+
+### Approved splash examples
+
+For people to look at; the image worker gets the words alone (pts 1650, 1676, 1687).
+
+- [Thralls](https://chatgpt.com/space/page_1435d787dc18819184c07af4b48b7ad5) and [mercs](https://chatgpt.com/space/page_b64147d1d3048191b2c72e3127d605df) in the illustration finish: a forge, a greenhouse, snow, rain (E-0557).
+- [Mid-attack mercs](https://chatgpt.com/space/page_cebdc089193c8191b3908716506c6a6b), the approved combat direction: the leaping Wolfkin (E-0558). The [archer and shield retries](https://chatgpt.com/space/page_17ac7dca96288191b1d7b99fa50495d4) lost to the originals; use the original `arrow` and `shield` rows of E-0558 `prepare.mts`.
+
+## 7. The faces
+
+- Four, in order: **neutral**; **happy**, a confident grin; **serious**, angry; **shocked**, flustered, comic allowed (D-0565, pt 646).
+- Chest up, three-quarter view, head turned about 30 degrees right, eyes to the viewer; head and shoulders move with each expression (D-0565, D-0573).
+- Squares, separated by clear gaps; one cyan line between splash and faces only (D-1213, pt 857).
+- Drawn on flat magenta, each portrait outlined, keyed to transparent; delivered faces have transparent surroundings (pt 1599, D-1273; E-0557 `KEYED_PORTRAITS`).
+- Thralls: the disposition's face quartet (dispositions.mjs); Defiant faces angry (D-0865).
+
+## 8. The sprite sheet
+
+- **Finish:** flat cel, the `MINI` line, the ink line; opaque on flat magenta with a bold near-black outline round every figure; no magenta on the character; the Background line last (D-1245, pts 924, 1057, 1077, 1692).
+- **No drawn effects:** attacks are the pose and the weapon alone; the game adds effects (`NO_FX`; D-1245).
+- **14 frames:** idle A, idle B (breathing in), leisure, rest A, rest B | serious, hurt, victory, work A, work B | walk A (mid-stride), walk B (passing), wind-up, attack (the wide cell) (D-0565).
+- **Pose rules:** [E-0206 pose-writer-rules.md](../../experiments/E-0206-sprite-art-style-test-animatable-sprites-walk-frames-work-on/pose-writer-rules.md), read in full before writing or judging a pose. The core:
+  - every pose fits its one narrow cell, weapon and companion included; only the attack spans two cells, reaching right (D-0569);
+  - long weapons upright, planted or slung; level only in the attack (D-0569);
+  - rest, work, leisure compact; no lying flat ("sleeping with one arm above one leg folded is doable", D-0568);
+  - side-on facing right; feet named in every pose; raised hands at head height or below in narrow cells; carried items touch the body (E-0206);
+  - solo: no second person, ghost or "the foe" (write "to the right"; E-0206);
+  - serious and leisure are held, never alternated, and differ per unit, not everyone arms crossed (D-0566, D-0567);
+  - work A and B: the same work and tool at the two ends of its motion, clearly moved (E-0213);
+  - one small object at most in leisure, rest and work cells; the game places furniture;
+  - the same clothes in every frame; hurt adds damage: men's tops burst open bare-chested, women's rips stay off bust and hips; hurt is "sexy but SFW" (memory, D-0565);
+  - A and B pairs differ in silhouette (D-1266).
+- **Walk:** stock step and passing, or a written walk line (pt 1371).
+- **Combat thralls** do gladiator drills in their work cells (pt 1518).
+
+## 9. Unit variety rules
+
+The rules for every art set are in [art.md](art.md#4-variety-rules-for-every-art-set); these are the unit table's own.
+
+- **In each group:** different places (by venue family), moments, silhouettes, outfits and faces; work, combat and quiet mixed (D-1254, pt 1649).
+- **Across the table:** a separate reader compares the same job or style across all race and gender tables, and men against women, and asks which would look like the same picture flipping through the roster (E-0555). Plan each race and gender table together, then by job.
+- **Locations dealt for every row** and checked by `location-variety.mjs` style checks: no repeated family in a group; arena wording counts as colosseum; totals per family and per skill (E-0552).
+- **Colour schemes** spread; no two looks in a group read alike (pt 956, E-0354).
+- **Faces:** reused facial identities across looks get told apart, keeping complexion, fur and scale colours (E-0487).
+- **Thralls:** within a race and gender table names, old lives, keepsakes and job pieces stay distinct; no colour-distance check and no cross-race archetype cap (D-0870). Thralls never repeat the mercs (D-0862).
+- **Archetype share:** even across a group's looks (pt 1623).
+
+## 10. Making the set
+
+- **Codex subscription:** one fresh `codex exec` call per image, the prompt file passed word for word (E-0553 `draw.sh` pattern; pt 1689). Splash first, then the sheet with the splash as reference.
+- **Checks** (pt 1692): code first (size, separator position, panel crop, opacity to the edges, keyed share, edge touches); then one cheap vision read per sheet, which the sheet needs anyway for height and effect anchors, and which also flags egregious mistakes: an extra arm, a missing hand, broken anatomy, real clipping, a visible genital (D-1251, D-1266). Haiku when Claude runs it, Luna when the designer runs Codex (pt 1691). No separate splash or face read.
+- **No re-rolls on a placeholder run**; on the final set Claude proposes re-rolls and the designer picks (memory).
+- **Refusals** are held, never reworded around the filter (D-1259); "slave", stacked sultry cues, and a gag plus chains together have drawn refusals (pts 245, 314, 1599).
+- **Install** only passing art; keep native sources, prompts and receipts; archive originals (D-1269).
+- The in-game redraw uses the same instructions ([unit-redraw.md](unit-redraw.md); pt 867); a look the player writes carries no bulge line (pt 1093).
+
+## 11. Restrictions under review
+
+The designer is revisiting every restriction (pt 1692: "we want to revisit ALL restrictions since it seems like a lot is outdated"). Lifted so far: chains in the splash, gags, the heavier event restraints, torn clothes outside the hurt pose (pts 1691, 1692). Still standing, for the designer's look:
+
+| Restriction | From |
+|---|---|
+| Bulge: none or large only; heavy men and two hunks per table; splash only; table looks only | D-0838, pt 1093 |
+| Tongue out in at most one pose | D-0586 |
+| No furry women | pt 1509 |
+| Southern skin never black | D-0824 |
+| No religious cue | D-0823 |
+| Youth words stripped and youth cues never stacked | memory, E-0354 |
+| "Hide", never "leather", near restraints | D-0861 |
+| Collars loose, never throat-fitted | D-0863 |
+| Brands out ("too fetishy"); the event list allows them | D-0913, pt 1679 |
+| Ball gags and fetish gear out | pt 1691 |
+| Harness on women at most two rows a table; whip scars rarer on women; harness on heavy men only | D-0913, pt 1081 |
+| Heavy restraints about 16%; weights by disposition shares | D-0863, D-0913 |
+| A front ring on a collar about 15%, never on Charmer, Obsessive or Devoted in revealing clothes (Claude's) | D-0865 |
+| Bare chest in thrall rags: men only | pt 1081 |
+| Wooden ankle block and rope round the body dropped (read as bondage) | pt 1081 |
+| Gagged dispositions drew no gag (now gags are allowed) | pt 1383 |
+| Never a beaten face, on mercs too (30 rows have a split lip or bruise) | pt 1674 |
+| Hurt: women's rips stay off bust and hips | memory |
+| A ragged outfit about one row a table | D-0586 |
+| Companion at most tiger-sized | D-0586 |
+| Body hair on Northern men only | E-0206 |
+| One or two ears-only kin men a race; no mature furry men (both against pt 1509 and pt 1342) | E-0354 |
+| Masochistic never aroused | D-0861 |

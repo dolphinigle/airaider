@@ -44,3 +44,5 @@ The designer's words: "the sprite system can also follow from darkest dungeon th
 ## Status note
 
 Parked by the designer on 2026-10-22: "nah its details. images etc are details. lets go back and focus back on the key game designs." The direction stands; the pose set and the consistency test wait.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

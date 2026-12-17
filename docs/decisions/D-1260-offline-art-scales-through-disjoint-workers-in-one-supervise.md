@@ -26,3 +26,5 @@ Measure completed sets and source latency against the two-worker baseline. Repor
 ## Consequences
 
 The trial processes already-authorized untouched mercs; it does not authorize extra variants, retries, rerolls, repeated vision or paid API work. Thralls remain separately paused. CPU-heavy game checks stay serialized under the repository rules.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

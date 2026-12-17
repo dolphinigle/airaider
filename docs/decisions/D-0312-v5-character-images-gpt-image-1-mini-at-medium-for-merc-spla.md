@@ -25,3 +25,5 @@ E-0033 tested `gpt-image-1-mini` at low, medium and high for a merc's splash (th
 
 - A merc costs about $0.026 in images; a roster of 100 recruits, about $2.60.
 - The v5 build's image prompts start from `splash.mjs` and `run5.mjs`.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

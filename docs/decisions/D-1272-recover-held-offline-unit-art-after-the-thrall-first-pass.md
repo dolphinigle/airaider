@@ -24,3 +24,5 @@ Recover technical issues using code and existing evidence when possible. Reuse a
 ## Consequences
 
 This authorizes a single second attempt per affected set. Preserve previously installed art. Publish passing sets to the game and report remaining holds separately. No paid API calls, automatic third attempts, duplicate reads or changes to the active first pass.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

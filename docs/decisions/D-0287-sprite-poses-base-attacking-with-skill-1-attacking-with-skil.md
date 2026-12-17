@@ -29,3 +29,5 @@ v4's sprites have three poses: base, attacking, damaged (D-0199 → D-0210). D-0
 ## Closed (2026-11-18)
 
 Closed in the records cleanup the designer approved (2026-11-18, "the rest sure"): closed with v4 by D-0290; no v5 decision brought it back.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

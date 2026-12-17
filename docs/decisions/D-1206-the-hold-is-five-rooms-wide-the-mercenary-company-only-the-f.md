@@ -41,3 +41,5 @@ E-0428's slice was accepted (D-1103 point 843), and Claude listed what was left 
   - the 13 biomes' land and season lines.
 - After the run: Haiku checks every sheet (rooms are always seen), re-rolls come out of the reserve, then the cut, then the particle reads.
 - D-1194's "about 5-6" becomes 5, and D-1196's vampire ladder is parked.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

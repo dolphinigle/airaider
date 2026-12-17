@@ -27,3 +27,5 @@ The designer, verbatim: "i read the artifact, ok lets do what u suggest: luna me
 
 - One read routine with two model back-ends; the stored result (scale, ground, effects points) has the same shape either way.
 - The regenerate system on the same page (what is kept, what an archetype edit changes) is still open; the designer asked for an example next.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

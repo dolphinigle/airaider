@@ -131,35 +131,11 @@ E-0077 is the accepted authored target. E-0079 implements typed speech events, n
 
 ## Images
 
-- **Art style:** bright saturated colors, clean lineart, soft cel shading, attractive heroic characters, kemono-friendly; prompts describe it in plain words and never name a game (D-0311).
-- **Cheap only:** game-made images use `gpt-image-2.5-sunburst` (D-0570; same price as `gpt-image-2`, better art) at `low`, except the unit art at `medium` (D-0565); high is not used (D-0209, D-0319). Price every batch first (D-0209). Full art set runs made outside the game go through the OpenAI Batch API at half price; trials and test rounds, and on-demand images in the online game, call the API directly (D-0581, D-0587).
+- **Every image rule** (the finishes, quality, tools, checks): [art.md](art.md) (D-1103 point 1689).
 
-### Characters: the fixed set
+### Characters
 
-- **One call per character:** `gpt-image-2` (now `gpt-image-2.5-sunburst`, D-0570), `low`, 2048x1024, about $0.006 (D-0319).
-- **Layout:** the splash fills the left third at full height; the right two thirds hold six poses in a 3x2 grid, one scale, feet on each cell's bottom edge, on real transparency (the API's transparent background; flat magenta until D-1103 point 283). Poses: idle, walk, attack (top row); hurt, celebrate, working (bottom row). Working shows the merc at their strongest non-battle skill, with its tool (D-0319).
-- **Unit art is a fixed set** (D-0327, superseding D-0316): one sheet per race × gender × top skill (372) plus 12 foe sheets, made once from E-0041's reviewed specs and shipped. A merc or captive shows the sheet of its race, gender and highest-star skill, in every AI mode; a game never generates unit images.
-- **A cutter** reads each sheet's alpha (real transparency, D-1103 point 283; older sheets keyed from magenta), gives each part to the splash or its cell, and moves every pose onto one ground line and centre line so the UI scales and swaps them together (D-0319).
-
-### Characters: the FINAL design (D-0565, accepted 2026-11-13; recipe D-0569; the set is not yet regenerated)
-
-- **The recipe is a base template** (D-0569, E-0206 `prompt-final.mjs`): fixed parts (layout, style, frame and art rules) plus per-character slots (who they are, the splash pose and expression, idle, attack, hurt, victory, serious, leisure, rest A/B, work A/B, optional faces). The slots come from reviewed specs for the fixed set, and from an AI spec writer when the online game makes art on the fly. Call 1 keeps the accepted splash wording, and a splash may run past its border. The pose-writer rules (`pose-writer-rules.md`) say every narrow-box pose fits its cell, weapon included: a long weapon stands upright close to the body, and goes level only in the wide attack.
-
-- **Two calls a merc, about $0.044, model `gpt-image-2.5-sunburst`, both at `medium`:**
-  - **Splash and faces:** one 1024x1024 image (`images/generations`). The splash is in a 768x1024 panel on the left. Four 256x256 face portraits are stacked on the right, chest up, three-quarter view (the head turned about 30 degrees right; the head and shoulders may move with each expression, D-0573). The faces are neutral (the base card), happy/confident with a confident grin (quest success, level-ups), serious/angry (facing a boss, losing Morale) and shocked/flustered (a failed skill check, a botched job). Talking shows a face, not a sprite.
-  - **Sprite sheet:** then a 1280x1024 sheet (`images/edits`) with the whole splash-and-faces image as its only input.
-- **Sprite sheet:** mini anime style, cyan-outlined boxes in a 5x3 grid of 256x341 cells.
-  - Top row: idle A, idle B, leisure (off duty, a held persona pose, D-0567), rest A, rest B (any looping off-duty rest per merc: sitting, eating, dozing off; D-0566). Rest, work and other one-tile poses fit one cell, compact rather than stretched out flat (D-0568).
-  - Middle row: serious (held, a persona pose such as arms crossed or a hand on the hilt, D-0566), hurt, victory, work A, work B (the top trade, minimal props).
-  - Bottom row: walk A (mid-stride), walk B (passing), wind-up, a wide attack.
-  - Walk, wind-up and attack sit on the bottom row because a sitting pose there let the row shrink, and the figures with it.
-- **Cutting (code):** each box is read from its own lines, so a drifted column doesn't matter. Frames line up on feet and chest. A sheet whose row heights miss by more than about 20 px is re-rolled (D-0565, E-0206).
-- **In the game (D-0571):** `scripts/cut-unit-v2.py` cuts a merc's two images into the D-0327 file names plus the new frames and faces, and lists the key in `unit-art.json` `v2`. The battle sprite and the Merc card play the frames by act (look.ts `mercPlay`). Speech bubbles show the face for the moment: quest stage before an encounter serious, after it happy; Reward win happy, loss serious; Report level-up happy. The two test mercs (`wolfkin-man/two-handed`, `human-woman/alchemy`) have it now.
-- **Where it is used:** a fixed set made once for the prototype and the offline game. The online AI game generates each merc's two images on demand with the same recipe (designer: "these images we just reuse for the prototype and theo ffline version. in the online ai version its created on demand"). Until the set is regenerated, the D-0319 sheets above stay in use.
-
-### Characters: per-merc art and the regenerate (D-1209 to D-1215)
-
-- **v5 builds an in-game regenerate** of a unit's splash, faces and sprites, with the edits that feed it (name, height, archetype, lore) and the body, height and work job dealt at recruit (D-1215, amending D-0327). The spec and build handover: [unit-art.md](unit-art.md). Units never regenerated keep the fixed set above.
+Merc and thrall art: [unit-art.md](unit-art.md); the in-game redraw: [unit-redraw.md](unit-redraw.md); the rules for every picture: [art.md](art.md) (D-1103 point 1689).
 
 ### Made once and reused
 

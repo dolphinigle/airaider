@@ -1,5 +1,7 @@
 # Writing a merc or thrall splash
 
+> **The design rules for merc and thrall art are in [docs/design/unit-art.md](../../../docs/design/unit-art.md)** (the rules for every picture: [art.md](../../../docs/design/art.md); D-1103 point 1689). This page describes the tools and files of the earlier tables, before the complete regeneration of 2026-12-17.
+
 Start with the original merc [character tables](../../../experiments/E-0208-unit-art-table-v3-45-rows-per-race-and-gender-for-the-new-fi/table) and [final poses](../../../experiments/E-0213-unit-art-full-set-poses-for-all-540-e-0208-rows-variety-pass/specs). Match the race and gender filename and character key. Read the twist, build, personality and gear, then the table's `_plan.splash` and final `poses.splash`. E-0354 has the expanded human tables. The original paintings predate full backgrounds. Keep today's square canvas and painted left panel.
 
 In the orc woman's table, the warlord makes a mock curtsy with the maul planted and her palm out to hear a plea. The smith crouches over a tiny lucky charm for a recruit. The fire mage watches the corner of her sympathy note catch fire. Each tells a different story even if you hide the scenery.

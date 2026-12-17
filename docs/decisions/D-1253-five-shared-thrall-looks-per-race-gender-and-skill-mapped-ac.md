@@ -33,3 +33,5 @@ The offline thrall library follows the shared merc workflow while retaining its 
 ## Options considered
 
 E-0495 compared three, four and five looks per group. Five allows more acting and silhouette variety for thirty dispositions within the requested three-to-five range.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -33,3 +33,5 @@ D-0817 restored the four human peoples as D-0108 had recorded them: flavor only,
 
 - "Human" stops being a value a unit, a lean or a buyer can hold; rules that mean "any human" (the Beast form style, art keyed on race) read a helper.
 - Open for the designer: point 3 (shifts) and point 4 (the four as common as any race, which would make humans four races in nine, or sharing one race's share as now).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

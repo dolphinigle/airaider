@@ -29,3 +29,5 @@ Every other style is offered to every race. Flavour only (D-0556 item 13c): no r
 
 - The style deal reads the merc's race.
 - Unit art: Beast form is its own art key, drawn for humans, elves and orcs; Natural weapons is drawn for wolfkin, catfolk and dragonkin only. The picture count per race is as D-0576's (one of the two per race).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

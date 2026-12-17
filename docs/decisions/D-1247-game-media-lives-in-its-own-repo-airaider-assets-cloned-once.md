@@ -37,3 +37,5 @@ Claude's build:
 - One local store, not in git (built first, the same day): one copy, but no backup or history for media. Replaced by the designer's assets repo.
 - Git LFS: the usual tool, but each clone still fetches its own copy and GitHub's free LFS quota is 1 GB.
 - A git submodule: pins media per code commit, but each folder would check out its own copy again.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

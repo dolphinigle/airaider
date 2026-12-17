@@ -28,3 +28,5 @@ The Western human's mask offered to the AI is **"European or Greco-Roman human"*
 
 - One string in the engine's race name table; the pinned prompts change with it. No dice move.
 - `docs/design/human-races.md` carries the wording for the art session.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

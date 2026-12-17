@@ -25,3 +25,5 @@ D-0317 put Dormitory rooms and captive cells inside their building, not on the b
 ## Consequences
 
 - D-0317 stands; this adds the sub-grid.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

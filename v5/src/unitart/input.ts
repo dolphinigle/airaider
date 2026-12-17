@@ -1,4 +1,4 @@
-// D-1209, D-1215 (docs/design/unit-art.md section 4): the merc facts the regenerate's writer prompt reads, taken from a Merc.
+// D-1209, D-1215 (docs/design/unit-redraw.md section 4): the merc facts the regenerate's writer prompt reads, taken from a Merc.
 // Light on purpose: the web may import this one file of src/unitart (the pools and prompts stay with the server and the CLI).
 
 import { COMMON_SKILLS, isBattleSkill, isWorkSkill, type WorkSkill } from '../engine/data/content';

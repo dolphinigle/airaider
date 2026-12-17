@@ -43,3 +43,5 @@ How the engine shows the D-0565/D-0569 art (implementation):
 - **Not yet shown:**
   - rest, leisure and serious on the base (the tiles show faces, not sprites);
   - the shocked face, which waits on an event for a failed check or a botched job to show it.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

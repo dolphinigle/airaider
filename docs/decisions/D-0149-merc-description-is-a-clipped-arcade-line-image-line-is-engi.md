@@ -35,3 +35,5 @@ The designer, 2026-10-24, opening trait design: "you probably want a one liner a
 
 - design/mercs.md §Traits gains the description and image lines.
 - Voice changes go back to the designer (they own tone).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

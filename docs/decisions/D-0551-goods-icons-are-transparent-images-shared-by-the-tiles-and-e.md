@@ -32,3 +32,5 @@ Same session, on the tile card (verbatim): "the "no hands" one should probably u
 
 - The Farm/Kitchen icon sets of E-0196 run 2 and E-0197 become superseded by E-0198's for the chips; their top views stay.
 - The GUI needs one `GoodIcon` component replacing the string `goodIcon()` where an icon is drawn (UI-only change, FAST check level), done after the tiles branch merges so the two do not collide on `Building.tsx`.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

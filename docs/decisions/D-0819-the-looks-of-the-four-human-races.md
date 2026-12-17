@@ -39,3 +39,5 @@ The Southerner is not described by a real-world region: that word is removed fro
 
 - Earlier records keep their wording as history; this record is the one to read.
 - The peoples builder writes these phrases; the art session was told as information.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

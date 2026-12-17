@@ -20,3 +20,5 @@ Add five Intimidation looks to each of the nine races. Codex split the five acro
 ## Consequences
 
 The catalog has 137 Intimidation looks, including the 45 new concepts. Fresh jobs follow D-1258 through D-1260. Existing sources, approved media and frozen receipts remain valid.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

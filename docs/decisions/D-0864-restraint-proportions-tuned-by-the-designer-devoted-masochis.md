@@ -31,3 +31,5 @@ The designer, verbatim (2026-11-16): **"devoted should still have middle 5/10. m
 ## Consequences
 
 The thrall table's restraint quotas follow the updated shares.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -34,3 +34,5 @@ The designer's later QA ruling, verbatim: "or just do the checks for sprite sinc
 ## Consequences
 
 The corrected table extends the existing three-look groups. Archetype assignments include every eligible archetype and every concept. Runtime selection uses the actual fighting class and tagged style, including Spirit styles and class-specific Unorthodox. Existing art supplies compatible fallbacks. E-0484 records exact counts and recommendations for subscription efficiency.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

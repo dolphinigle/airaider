@@ -27,3 +27,5 @@ Restated in full (replaces D-0107):
 ## Consequences
 
 - Each race's − lands on a different stat except CON (catfolk, elf).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

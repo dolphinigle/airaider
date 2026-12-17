@@ -46,3 +46,5 @@ So:
 - The E-0208 table gets a fix pass: `work` on every row, `transform` split out of `gear` on Beast form rows, big companions shrunk, shoulder carries reworded, and worn-out outfits reworded to whole except one ragged row per table.
 - `prompt-final.mjs` gains a wind-up slot for Beast form and a two-in-one splash for it.
 - Memory `character-art-appeal.md` carries rule 3.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

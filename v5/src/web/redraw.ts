@@ -1,4 +1,4 @@
-// D-1215 (docs/design/unit-art.md section 3): the GUI's side of the unit art regenerate. One redraw at a time a merc, kept here (not in a
+// D-1215 (docs/design/unit-redraw.md section 3): the GUI's side of the unit art regenerate. One redraw at a time a merc, kept here (not in a
 // screen), so leaving the card keeps it running and showing: start posts the merc's facts (src/unitart/input.ts artInput) to the proxy,
 // then polls its job every 1.5 s; a finished job lands as an artDrawn command (the new art waits beside the old for Keep new / Keep old),
 // a failed one as a toast, nothing stored. Edits never come here: only the two Redraw buttons call the AI (D-1216, D-1103 point 915).

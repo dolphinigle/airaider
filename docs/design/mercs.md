@@ -244,10 +244,8 @@ Every relic has the same shape (D-0299, D-0427):
 - **Relics sell for gold,** the emergency gold (D-0291, D-0301), at half their price at the Market; the Broker's Hall's relic request pays the whole price x its multiplier (relics.md sections 5, 6).
 
 ## Images
-- **Unit art is a fixed set shipped with the game:** a merc shows the sheet of its race, gender and highest-star skill, and a captive or thrall shows the sheet of its own race, gender and top skill (D-0327, which supersedes D-0316; D-0428). **Thralls get their own set** (D-0861, superseding D-0855; not drawn yet, samples in E-0358): one per race, gender and top skill, a combat skill collapsed to its class (378 sets), one image for captive and thrall alike, designed for the thrall at work: prisoner rags touched by background and job, one keepsake from the old life, restraints of iron, rope, hide and sometimes wood weighted by one of 20 temperaments (from the merc archetype), the temperament shown in poses and faces; no fetish gear. A game never generates unit images.
-- **A combat skill's art is its style's** (D-0561 item 13): a style named like an old battle skill keeps that skill's sheets (both Two-handeds (D-0576), Polearm, Weapon and shield, Dual wield, Single weapon, Unarmed, Throwing, Holy, Animal companion, and Magic's Fire, Frost, Lightning, Dark); the rest fall back to one picture per class (Melee: Single weapon; Ranged: Shooting; Spirit: Holy Magic; Magic: its type's). No art is generated in this build. A skill with no art row falls back to the unit's next-highest skill (`ART_PENDING`, empty now). Claude's reading (build).
-- **Shared Intimidation art** (D-1235, D-1265): the top skill and primary archetype select a compatible concept within the merc's race and gender. Each race has five extra Intimidation looks split across men and women. An original assignment supplies the art until its replacement is installed. The original and designer-approved looks have their own primary archetype assignments.
-- **The reveal shows the sheet at once,** the splash plus six poses (D-0319), in every AI mode (D-0327). Detail: [ui-ai.md](ui-ai.md).
+
+Merc and thrall art (the concept table, the shared looks by race, gender and skill or fighting style, splashes, faces, sprite sheets): [unit-art.md](unit-art.md); the in-game redraw: [unit-redraw.md](unit-redraw.md); the rules for every picture: [art.md](art.md) (D-1103 point 1689).
 
 ## Not in v5
 - Trait choice at level-ups; the incapable and renown trait classes (D-0298).

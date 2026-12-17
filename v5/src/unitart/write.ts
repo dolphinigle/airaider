@@ -1,4 +1,4 @@
-// D-1209 (docs/design/unit-art.md section 4 step 2): the one look-writing call, a port of E-0429's write.py render: the merc's game
+// D-1209 (docs/design/unit-redraw.md section 4 step 2): the one look-writing call, a port of E-0429's write.py render: the merc's game
 // facts, its dealt body, height and trade, the numbered suggestions and pose ideas, the pose rules and the answer's shape. The
 // constants are write.py's, word for word; the Traits line is the merc's own traits (D-1212: Body type, Tall and Short among them).
 

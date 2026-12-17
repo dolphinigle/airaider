@@ -37,3 +37,5 @@ This amends D-0565 items 2 and 3; the rest of D-0565 stands.
   - attack plays idle, wind-up, then the attack;
   - rest and work each loop their A and B.
 - **The design page** ui-ai.md (Images) is updated.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

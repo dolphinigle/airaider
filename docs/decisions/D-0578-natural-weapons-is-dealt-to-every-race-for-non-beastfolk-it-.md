@@ -26,3 +26,5 @@ Style is flavour only (D-0556 item 13c): no rule changes. The fight call's promp
 
 - No style has a race row; the style deal does not read the race.
 - Unit art: a non-beastfolk merc whose style is Natural weapons is drawn as a transformation (for the unit art session's specs). Unarmed and Natural weapons stay two styles.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

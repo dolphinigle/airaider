@@ -37,3 +37,5 @@ Claude's placements stand as in D-0822 (Indian-style looks under Southern; Gothi
 
 - If samples show a model bringing modern or religious content in under "Persian", the mask changes again (next candidate: "ancient Egyptian or Polynesian"); the game name does not.
 - Still open with the designer: attribute shifts for the four; how common they are; added races (Demonkin, Celestial); one dealt culture a character in place of the umbrella mask.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -1,4 +1,4 @@
-// D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's side of the unit art: `edit` (name, height, archetype, lore, the
+// D-1215, D-1216 (docs/design/unit-redraw.md sections 2-3): the text UI's side of the unit art: `edit` (name, height, archetype, lore, the
 // look and pose lines, the flavor lines: stored as typed, no AI call), `regen <unit> look|lookonly|sprites|splash|poseonly|sheet` (one redraw in process, the same regenerate the proxy server runs, its steps printed) and
 // `art <unit> new|old` (the merc card's listed Keep new / Keep old). Text parity with the GUI's merc card (web/screens/MercArt.tsx).
 

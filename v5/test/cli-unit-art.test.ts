@@ -1,4 +1,4 @@
-// D-1215, D-1216 (docs/design/unit-art.md sections 2-3): the text UI's unit art: `edit`, `regen` (a stub regenerate: no OpenAI or
+// D-1215, D-1216 (docs/design/unit-redraw.md sections 2-3): the text UI's unit art: `edit`, `regen` (a stub regenerate: no OpenAI or
 // image call) and `art <unit> new|old`, and the merc card's Body, Archetype, Lore, Look and Art lines.
 import { describe, expect, it, vi } from 'vitest';
 import { newGame } from '../src/engine';

@@ -24,3 +24,5 @@ Each elite enemy is an independently authored, entirely different concept within
 ## Consequences
 
 Record the notice in AGENTS.md, the enemy-art handover and the legacy builder. Before future elite drawing or redrawing, author and review the concept independently against its normal counterpart. Existing structural and variety checks alone cannot establish conceptual independence. The legacy builder remains available for reproducing historical data; its inherited output is not automatically approved under this ruling. Existing images remain preserved. This notice does not request a redesign batch or enqueue redraws, and ongoing merc/thrall production continues.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

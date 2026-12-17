@@ -23,3 +23,5 @@ Size character presentation for the desktop Steam game: larger quest sprites/sta
 ## Consequences
 
 CSS/layout change using existing assets, no generation or crop rework. Verify normal desktop and Full HD views first, with narrow-screen fallbacks. Gameplay and text UI commands remain unchanged; exercise the actual offline CLI when preparing the week/screens to inspect.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

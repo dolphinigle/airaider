@@ -27,3 +27,5 @@ After the art slice (E-0428), the designer asked for stairs per tier, a separato
 ## Consequences
 
 Per scenario and place, the hold's art adds three calls (stairs, corridor, pillars) at about $0.02 each at medium. E-0428 page version 3 shows them in the playable hold. Haiku read the hold at 7-8/10 as one game. The pillars read more as posts than walls (5-7). The stairs above ground step up the least by tier (6). Those are the next prompt levers if the designer wants them.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

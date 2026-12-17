@@ -44,3 +44,5 @@ A raid threat and a debt collectors' raid (D-1127) were quest cards fought at a 
 - **Not yet:**
   - Nobody has seen a home-raid fight in the GUI.
   - The homecoming still uses the borrowed training yard until the Entrance (E-0434, points 889 to 891) is wired.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

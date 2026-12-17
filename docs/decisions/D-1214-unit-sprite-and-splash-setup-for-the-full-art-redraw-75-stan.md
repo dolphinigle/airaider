@@ -40,3 +40,5 @@ The designer, verbatim, on v76: "ok looks good. save and record". The setup, for
 
 - Implementation: E-0429's scripts are the reference: `make-sep2-template.py` (v76 template), `sepsheet.mjs`, `sep.mjs`, `free.py`, `strip-tall.py`, `haiku-sep3-read.py`, `spec-fixes-v76.json` and `tidy.mjs`. Implement after the art tables' stored attack lines are fixed (point 865).
 - Still open: Hedran's bottom row stood 10-12 px above the image bottom in all four of his sheets. The read and the cutter tolerate it.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

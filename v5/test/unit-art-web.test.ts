@@ -1,4 +1,4 @@
-// D-1211, D-1215 (docs/design/unit-art.md sections 2-3): the GUI's art paths and stored scale for a regenerated set and a height edit,
+// D-1211, D-1215 (docs/design/unit-redraw.md sections 2-3): the GUI's art paths and stored scale for a regenerated set and a height edit,
 // the stage's merc sheet, and the redraw client (web/redraw.ts) against a stubbed proxy: a finished job lands as artDrawn with the week,
 // a failed one sends nothing. No network, no images.
 import { afterEach, describe, expect, it, vi } from 'vitest';

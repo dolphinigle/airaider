@@ -27,3 +27,5 @@ The designer, verbatim: **"for later when we design the thrall character table, 
 
 - The thrall table needs every merc-table field of its own (look, body, heritage, archetype family, bulge quota, and so on), plus temperament, restraint weight, keepsake and job piece.
 - A text generation costs less than an edit (no input image): about $0.017 a splash direct, half on the Batch API.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

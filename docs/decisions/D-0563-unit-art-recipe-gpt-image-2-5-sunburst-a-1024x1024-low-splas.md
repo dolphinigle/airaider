@@ -71,3 +71,5 @@ The designer's rulings, verbatim:
 - gpt-image-2.6: about 3x the price at low; its GIF output ($0.026 for 4 frames at 512x512) ignored the magenta background.
 - Hi-bit pixel sprites: the designer chose mini anime.
 - Sprites from text only, without the splash: $0.008 cheaper per merc, but the outfit drifts from the splash.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -38,3 +38,5 @@ No real-world region names the Southerner (D-0819, kept). A modern or uniform ou
 - The recruit's AI call and any list of races offered to the AI use the chosen names; the short look gloss rides only where the prompt has room.
 - The engine keeps one label table for the races so a rename is one line.
 - A census of a gacha roster's human looks against the four is running as a check on the wording (results to E-0354 or a note here's successor).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

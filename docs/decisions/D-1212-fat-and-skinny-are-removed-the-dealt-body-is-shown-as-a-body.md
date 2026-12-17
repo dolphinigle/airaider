@@ -27,3 +27,5 @@ The designer, verbatim: "(1) i think remove all those traits, instead, add a new
 ## Consequences
 
 - Engine: the trait list and pairs (`content.ts`), traitFood (`params.ts`), icons and trait text lose Fat and Skinny; recruit generation deals body and height (D-1211) and sets Body type, Tall and Short from them. Built by the build session when the merc deal is built.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

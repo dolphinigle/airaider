@@ -24,3 +24,5 @@ The four face cutouts retain transparent surroundings. The combined source there
 ## Consequences
 
 Apply the change to every fresh splash request, including a replacement splash in recovery. Preserve already requested art, its prepared inputs and its delivery rules. Keep a sound old splash when recovering its sprite sheet. Store the original sources and keep installed art available. No style-only redraws.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

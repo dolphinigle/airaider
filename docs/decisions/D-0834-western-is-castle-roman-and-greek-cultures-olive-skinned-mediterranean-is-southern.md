@@ -26,3 +26,5 @@ D-0820 and D-0824 described the Western human as "European, medieval to Mediterr
 
 - `docs/design/human-races.md` (the page the art session reads) carries the new wording: a Western set is fair-skinned castle, Roman or Greek; an olive-skinned Mediterranean character is drawn as a Southern human.
 - No engine rule changes; the builder's comments, docs and stand-in name lists follow the wording.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

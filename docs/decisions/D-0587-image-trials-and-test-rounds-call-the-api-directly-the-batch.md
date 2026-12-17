@@ -29,3 +29,5 @@ This replaces D-0581's rule 3 (direct only for a one-image check) with rule 1 he
 - E-0211 `batch-run.mjs` has a `direct` mode (each merc's splash then sheet, all mercs at once) beside the batch modes.
 - AGENTS.md's image rule and the batch memory say: trials direct, set runs batched.
 - The 8-merc batch submitted for E-0211 was cancelled before any line ran.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

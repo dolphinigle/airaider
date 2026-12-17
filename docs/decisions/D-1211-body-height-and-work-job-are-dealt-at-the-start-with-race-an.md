@@ -30,3 +30,5 @@ The designer, verbatim: "body that engine deals should be from the same golden d
 
 - E-0429 `deal.py` deals body and height this way.
 - Open for the designer: body traits (Fat, Skinny, Tall, Short) are dealt separately and can now contradict the dealt body or height; and what a new merc shows before its first regenerate.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

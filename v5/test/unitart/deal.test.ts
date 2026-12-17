@@ -1,4 +1,4 @@
-// D-1209 (docs/design/unit-art.md section 4 step 1): the regenerate's suggestion deal, deal.py's rules on v5's rng.
+// D-1209 (docs/design/unit-redraw.md section 4 step 1): the regenerate's suggestion deal, deal.py's rules on v5's rng.
 import { readFileSync } from 'node:fs';
 import { describe, expect, it } from 'vitest';
 import { newGame } from '../../src/engine';

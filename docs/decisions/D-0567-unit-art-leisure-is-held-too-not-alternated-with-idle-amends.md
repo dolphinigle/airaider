@@ -34,3 +34,5 @@ This amends D-0566 item 2; the rest of D-0566 stands.
   - attack plays idle, wind-up, then the attack;
   - rest and work each loop their A and B.
 - **The Fable prompt brief** in NOW.md and the design page ui-ai.md (Images) are updated.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

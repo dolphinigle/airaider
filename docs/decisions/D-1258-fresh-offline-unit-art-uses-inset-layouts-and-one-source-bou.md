@@ -28,3 +28,5 @@ Freeze the tested runtime, source prompts, references, policy and inventory befo
 ## Consequences
 
 Future jobs inherit these fixes rather than restarting old frozen queues. D-1251's one-call budget remains unchanged. Larger evidence replaces the old clean thumbnail inside that call. Missing gear, faulty motion, anatomy and real clipping remain publication holds; the procedure does not turn them into passes or authorize rerolls.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

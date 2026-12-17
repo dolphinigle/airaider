@@ -34,3 +34,5 @@ Claude's implementation choices, for the art pipeline:
 ## Consequences
 
 The jobs board needs no art of its own: its cards use the chibi icons (E-0427 v6). Open for the designer: decorations and stairs read as clean outlined sprites against the rooms' denser painting (6/10 side by side, 9/10 in the composed hold).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

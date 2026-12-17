@@ -24,3 +24,5 @@ The designer, 2026-11-16: "ok remove xlarge. they sometimes get too explicit or 
 ## Consequences
 
 E-0206 `pose-writer-rules.md`, E-0354 `quotas-v4.json`, `brief.md` and `table-check.mjs` say none or large; the five other races' men tables have their xlarge rows turned to large. The human tables are rewritten under it (the designer: "after this, you'll have to redo the table").
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

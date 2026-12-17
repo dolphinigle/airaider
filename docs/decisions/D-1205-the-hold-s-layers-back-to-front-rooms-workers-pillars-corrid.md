@@ -41,3 +41,5 @@ The designer also asked for the merc sprites in the slice.
 ## Consequences
 
 When the hold is built in v5, its renderer follows this order and these lines. Haiku on page version 5: workers on the room floor, walkers on the walkway, the climber on the stair, the labels clear, the roof reads as a roof 6-7, one game 8.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

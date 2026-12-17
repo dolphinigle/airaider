@@ -42,7 +42,7 @@ v5/
   src/cli/             text UI: main.ts (commands), screen.ts (header, report, merge), screens/<system>.ts (renderers),
                        policy.ts (the auto-player), bench.ts (the balance bench)
   src/web/             GUI from docs/ui-mock.html (stage 7)
-  src/unitart/         D-1215: the unit art regenerate's pure steps (docs/design/unit-art.md section 4): deal.ts (the suggestions),
+  src/unitart/         D-1215: the unit art regenerate's pure steps (docs/design/unit-redraw.md section 4): deal.ts (the suggestions),
                        write.ts (the look writer's prompt; renderPoses, the pose write), build.ts + tidy.ts (answer to look and spec), check.ts (spec check and
                        fallbacks), prompts.ts (the v76 splash and sheet prompts); data/ holds the pools (server and CLI only: the
                        web imports input.ts alone)

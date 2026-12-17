@@ -24,3 +24,5 @@ The designer (2026-11-17, verbatim): "note: captives that get CONVERTED to merc 
 ## Consequences
 
 `newMerc` sets `art` for held units, `artKey` returns it first, and `roster.test.ts` checks that a freed unit keeps its key. In the online AI version, an image is generated once per unit and kept the same way.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

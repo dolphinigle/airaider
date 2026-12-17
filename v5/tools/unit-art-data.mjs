@@ -1,4 +1,4 @@
-// D-1211, D-1212, D-1216 (docs/design/unit-art.md section 2): the unit art game data, built from E-0354's art tables.
+// D-1211, D-1212, D-1216 (docs/design/unit-redraw.md section 2): the unit art game data, built from E-0354's art tables.
 // Writes src/engine/data/art-deal.json: per '<tableRace>-<gender>' table (catfolk is "catkin" there), the recruit deal's inputs:
 // body quota counts, the 45 rows' [height cm, body], the Short and Tall cutoffs (9th lowest, 9th highest: the bottom and top fifth),
 // min and max cm, the furry share and the hunk count (D-0838's bulge share for hunks).

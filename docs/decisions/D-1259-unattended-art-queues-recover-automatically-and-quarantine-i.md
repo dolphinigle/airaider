@@ -28,3 +28,5 @@ Report the latest actual completed counts, outstanding work, held assets and nex
 ## Consequences
 
 The existing authorization covers safe continuation of the untouched merc queue and the already-drawn pair awaiting its first read. It does not authorize rerolls, repeated vision checks or clearing quality holds. Thrall bulk remains separately paused. Supervision prevents this known class of silent stop; provider refusals or unavailable credentials can still require intervention and must be reported honestly.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

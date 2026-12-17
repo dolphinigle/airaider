@@ -26,3 +26,5 @@ The designer, 2026-11-16: "very good: hiding a large genital inside it, smooth a
 ## Consequences
 
 E-0206 `pose-writer-rules.md` carries the sizes, the phrases and the garment notes. E-0354's table brief and check carry the `bulge` field and its counts. Measured only on wool trousers; tight leather, a loincloth and a fundoshi with these phrases are untested, and each strength is one image. The E-0208 tables of the other five races have no `bulge` field yet; their men get it when their art is redone.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

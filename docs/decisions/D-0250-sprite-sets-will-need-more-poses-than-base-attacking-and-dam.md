@@ -23,3 +23,5 @@ v4's fight sprites come in three poses: base, attacking, damaged (D-0199 → D-0
 
 - The Grand Plan's art cluster (13) counts poses per sprite set when it prices the art pipeline. Each pose multiplies the image count per merc and foe design.
 - Which other poses (healing, moving, Death's Door, dead) are wanted is open.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -31,3 +31,5 @@ D-0314 drew a character as one gpt-image-2 low call at 1536x640: the splash plus
 - Walk, celebrate and working poses are available to the quest run, the reward screen, the base and the report.
 - About $0.002 more per character than D-0314 ($0.006 vs $0.004).
 - CLAUDE.md's image line now cites this decision.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

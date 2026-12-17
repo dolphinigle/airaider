@@ -24,3 +24,5 @@ D-0314 draws each character's art in one gpt-image-2 low call (about $0.004). Re
 
 - Image spend scales with the roster, not with the number of reveals.
 - The hire and keep actions start the image call; the game must handle the few seconds before it lands (placeholder, then swap).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

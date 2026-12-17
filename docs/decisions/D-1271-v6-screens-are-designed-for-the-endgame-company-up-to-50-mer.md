@@ -27,3 +27,5 @@ Every v6 screen that shows units (the roster, the Jobs layer and job slots, the 
 - It works with the UI rules already standing: the real game's screens never scroll (gamified UI, D-1184's one view), unit faces stay big and readable, no hover-only facts. At 50 that means grouping (by building, job, squad, mercs and thralls), filtering and summarising, not a longer list.
 - It joins D-1268's responsiveness budget: 50 units is the size every screen's frame budget and per-unit UI updates are measured at.
 - v5 is not reworked for it (the prototype may scroll); the rule binds v6's design.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -32,3 +32,5 @@ This amends D-0556's style lists (item 13c, version 4) and D-0562's other Magic 
 - **Engine:** `FIGHT_STYLES`, `MAGIC_OTHER_STYLES` and `BACKGROUND_STYLES` in `content.ts`: a Laborer and a Smith get Two-handed heavy, a Mercenary Two-handed graceful. Until the new set lands, both Two-handed styles show the old Two-handed art, and Berserk's 12 old sheets are no longer shown (`STYLE_ART`).
 - **Design pages:** combat.md (Styles), mercs.md (Images).
 - **Unit art set:** the spec rewrite covers these 45 keys per race and gender.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

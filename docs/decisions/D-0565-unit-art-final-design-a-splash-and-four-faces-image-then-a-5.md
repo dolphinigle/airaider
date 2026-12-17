@@ -92,3 +92,5 @@ The designer's rulings, verbatim:
 - **Faces straight on:** the snout read badly.
 - **Splash only as the sprite reference:** $0.002 cheaper with no visible difference. The designer chose splash + faces.
 - **A guide-grid image to keep the columns straight:** not needed while the cutter reads each box.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

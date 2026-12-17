@@ -1,4 +1,4 @@
-// D-1214 (docs/design/unit-art.md section 4 step 3): the spec check, a port of E-0354's spec-check.mjs for one spec with structured
+// D-1214 (docs/design/unit-redraw.md section 4 step 3): the spec check, a port of E-0354's spec-check.mjs for one spec with structured
 // errors ({slot, msg}: a pose slot, 'face-<mood>', or 'field'), and E-0429 check.py's fallbacks (no re-roll): a failing pose slot takes
 // its first dealt idea's line with the carried noun put in, the wind-up and a face the template's own lines (prompt-final's WINDUP,
 // DEFAULT_FACES). Field errors (face, body, gear, clothes) are recorded, not fixed.

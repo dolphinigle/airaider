@@ -43,3 +43,5 @@ The designer, verbatim:
   - "chuunibyou" as a persona word may pull a face younger;
   - the wolf's splash shows nipples on his furry chest.
 - **Design page:** ui-ai.md (Images) is updated.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

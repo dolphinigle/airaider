@@ -29,8 +29,9 @@ How the engine does it (Claude's):
 ## Consequences
 
 - AGENTS.md's global "real transparency, never magenta" rule (D-1103 points 281-283) and the word-for-word ink line rule (point 924) get the live sprite sheet as their one exception; point 864's "a short burst" is replaced for sprites.
-- unit-art.md sections 4 and 5 say so.
+- unit-redraw.md sections 4 and 5 say so.
 - Open: a merc in pink or purple clothes (the ban is on #FF00FF and hot pink only), a ranged or magic merc under "draw no spell", a stand-in with no burst. They fold into the v6 prompt trim (point 1058).
 - The live redraw (E-0462 "Live port", a dragonkin caster): every step ran (169 s); no effect drawn on the wind-up or attack (Haiku); 7 magenta-ish px left on the keyed sheet, none at an edge, 17 over all frames.
 - Open: the key's outer-edge despill greys the edge band of a rose, purple, plum or pink garment (E-0462 pocket follow-up), to fix before such a merc; the spec check rejects a pose that names its gear in other words ("the dark orb" for "the black-water orb": all ten poses fell back to the dealt ideas in the live redraw), older than this change, for the v6 prompt pass (point 1058).
 
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

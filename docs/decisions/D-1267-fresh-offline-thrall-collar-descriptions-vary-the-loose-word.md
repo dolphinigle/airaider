@@ -22,3 +22,5 @@ Alternate neutral collar wording and the adjective "loose" among newly authored 
 ## Consequences
 
 Newly prepared art uses the catalog wording. Existing art, frozen queues and saved preparation or review inputs keep their original versions. This change requests no redraw.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

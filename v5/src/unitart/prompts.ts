@@ -1,4 +1,4 @@
-// D-1214, D-1213 (docs/design/unit-art.md section 4 steps 4-5): the two image prompts of the accepted v76 setup, each written whole:
+// D-1214, D-1213 (docs/design/unit-redraw.md section 4 steps 4-5): the two image prompts of the accepted v76 setup, each written whole:
 // E-0206 prompt-final.mjs's fixed lines with E-0429's v76 changes (sep.mjs VARIANT=v76 for the splash and faces, sepsheet.mjs
 // VARIANT=v76 for the sheet). D-1254 and D-1103 point 1400 cover splash staging. Change the wording only after a zero-context read (D-1214).
 

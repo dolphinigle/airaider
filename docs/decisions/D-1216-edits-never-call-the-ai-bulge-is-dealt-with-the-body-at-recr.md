@@ -13,7 +13,7 @@ sources: []
 
 ## Context
 
-The handover (design/unit-art.md) left three questions open: does an archetype edit rewrite the bio; do the look suggestions stay inspiration (Luna wrote its own look family and outfit 6 of 6 times); and are bulge and fur dealt at recruit with the body or later with the look.
+The handover (design/unit-redraw.md, then unit-art.md) left three questions open: does an archetype edit rewrite the bio; do the look suggestions stay inspiration (Luna wrote its own look family and outfit 6 of 6 times); and are bulge and fur dealt at recruit with the body or later with the look.
 
 ## Decision
 
@@ -26,4 +26,6 @@ The designer, verbatim: "archetype edit doesnt rewrite bio. edits in general don
 
 ## Consequences
 
-- design/unit-art.md sections 2, 3 and 7 follow.
+- design/unit-redraw.md sections 2, 3 and 7 follow.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

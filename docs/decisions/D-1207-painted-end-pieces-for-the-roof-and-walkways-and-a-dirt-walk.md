@@ -34,3 +34,5 @@ In the slice, the roof and each floor's walkway stopped with a straight cut at t
 - A hold's build places end pieces wherever a walkway row or a roof run starts or stops, so adding a room or moving one re-places them.
 - Chibi mode keeps its flat strips and has no end pieces.
 - The below-ground ends are the weakest pieces (5-7 on Haiku in the scene); re-rolling them is a cheap later step if the designer wants it.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

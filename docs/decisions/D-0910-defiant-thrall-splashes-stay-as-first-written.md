@@ -24,3 +24,5 @@ The designer (2026-11-17, verbatim): "ok doesnt work. just go back to the origin
 ## Consequences
 
 The specs are restored from commit 06608a895, and `spec-check.py` drops the Defiant anchor allowance. The s1 sample images of the rebel and the wolf are back on the sample page.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

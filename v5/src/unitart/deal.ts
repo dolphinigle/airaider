@@ -1,4 +1,4 @@
-// D-1209 (docs/design/unit-art.md section 4 step 1): the engine's suggestions for one regenerate, a port of E-0429's deal.py (the
+// D-1209 (docs/design/unit-redraw.md section 4 step 1): the engine's suggestions for one regenerate, a port of E-0429's deal.py (the
 // suggest part; body, height, bulge, fur and the trade are the merc's own, dealt at recruit). Seeded on v5's rng, so the rules match
 // deal.py but not its draws. The AI picks a suggestion or writes its own (write.ts). Server and CLI only: it loads the pools.
 

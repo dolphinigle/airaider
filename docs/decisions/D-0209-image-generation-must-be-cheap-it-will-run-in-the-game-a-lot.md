@@ -29,3 +29,5 @@ The same day the designer also chose the sprite method: "B is far better" (one p
 
 - design/ai.md carries the rule next to the text model rule (D-0124); CLAUDE.md repeats it.
 - v4's placeholder sprites (D-0199) never get `high`: placeholders are not reused assets (designer). After a side-by-side with `gpt-image-1-mini`, the designer: "ok use gpt image 1.5 medium for the placeholders for v4" (D-0210). Sheets already paid for at `high` stay.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

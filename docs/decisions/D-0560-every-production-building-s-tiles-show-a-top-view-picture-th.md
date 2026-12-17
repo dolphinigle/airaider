@@ -29,3 +29,5 @@ Implementation details (Claude's): the 75 missing tile pictures are packed nine 
 ## Consequences
 
 Looks only: no engine rule or number changes. `TILE_ART` in `v5/src/web/look.ts` lists every production building. Weak pictures are re-rolled one sheet at a time on the designer's pick.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

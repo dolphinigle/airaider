@@ -29,3 +29,5 @@ D-0400 (2026-11-06) set the quadrant trick: one gpt-image-2 call draws a 2x2 she
 ## Consequences
 
 Any future icon or small tile set is planned in nines (pad a sheet with a useful extra, such as an empty or locked state, rather than leaving a panel blank) and costs under a cent per sheet. This extends D-0400. The Farm sheets are E-0196, the Kitchen sheets E-0197.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

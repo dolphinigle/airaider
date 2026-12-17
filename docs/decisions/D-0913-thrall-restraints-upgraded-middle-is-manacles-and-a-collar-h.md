@@ -80,3 +80,5 @@ The designer, after the t1 sample (2026-11-17), verbatim, in order: "also change
 - `check.py`, `spec-check.py` and `brief.md` no longer ban the word harness.
 - The next thrall table re-deals restraints by the new middle and heavy pieces and shares. The 378 images in the game keep their art until a re-run.
 - A wooden stock or yoke holds both hands at the neck, so its poses need their own wording (no swinging tool). Write those rows with care.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

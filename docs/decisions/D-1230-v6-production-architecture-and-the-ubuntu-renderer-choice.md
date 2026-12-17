@@ -88,3 +88,5 @@ Start from the blueprint's prepared tier 2–3 company. Ship one week through th
 4. Run the approved busy battle on integrated graphics, using its full-resolution art, effects anchors and graphics settings. Review frame times and legibility. Record the result against the early Godot check as the slice gains content.
 
 The designer settled the naming and production scope. Codex chose the stack. D-1227's Cloud Run worker trial remains a separate deployment check.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

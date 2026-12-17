@@ -1,4 +1,4 @@
-// D-1211, D-1212, D-1216 (docs/design/unit-art.md section 2): the art deal at recruit (body, height, bulge, fur), the Tall and Short
+// D-1211, D-1212, D-1216 (docs/design/unit-redraw.md section 2): the art deal at recruit (body, height, bulge, fur), the Tall and Short
 // that follow the height, and the player's edits (name, height, archetype, lore: stored as typed, never an AI call). The tables are
 // E-0354's art tables, as data (data/art-deal.json, built by tools/unit-art-data.mjs).
 
@@ -266,7 +266,7 @@ export function applyLookWritten(m: Merc | undefined, edits: LookEdits, ev: Game
   info(ev, poses ? `${m.name}'s new poses are written: edit any, then redraw the sprites only to draw them.` : `${m.name}'s new look is written: edit any line, then redraw the splash to draw it.`);
 }
 
-/** D-1215: a finished regenerate waits beside the old art; the player keeps one (Claude's proposal, unit-art.md section 3). */
+/** D-1215: a finished regenerate waits beside the old art; the player keeps one (Claude's proposal, unit-redraw.md section 3). */
 export function applyArtDrawn(m: Merc | undefined, look: UnitLook, art: ArtSet, ev: GameEvent[]): void {
   if (!m) return info(ev, 'The unit is gone; its new art is not kept.');
   m.artNew = { look, art };

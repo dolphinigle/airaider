@@ -34,3 +34,5 @@ The entire authored concept/pose catalog may be revised, but this is not permiss
 ## Consequences
 
 The live writer and image prompt must agree about allowed splash scenery, and current source builders must reproduce the new varied concepts. Future draws can select the revised concepts through a fresh explicitly versioned preparation. Existing art continues to show its original design. This pass changes tables and prompt contracts only and makes no image or vision calls.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

@@ -39,7 +39,7 @@ The shield passed the cutter. The other three have one or two stray pixels in th
 
 After comparing the two women’s original and revised versions, the designer said “i think original is better. ok pls save and record esp. the artstyle so other sessions know, then rdy for /compact. after that i want u to rewrite the concept table, if needed, then resume generaiton”
 
-**Use the original action studies** (D-1103 point 1687). The Wolfkin’s leap is the clearest example. The archer and shield guard keep their first directions. Both rounds use the same [event G finish](../../docs/design/scene-art.md#the-style-line-verbatim-every-scene). The retry results below document what was tried. None of these study files were installed.
+**Use the original action studies** (D-1103 point 1687). The Wolfkin’s leap is the clearest example. The archer and shield guard keep their first directions. Both rounds use the same [event G finish](../../docs/design/art.md#2-the-finishes). The retry results below document what was tried. None of these study files were installed.
 
 ## Takeaway
 

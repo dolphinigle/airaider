@@ -39,3 +39,5 @@ So:
 - docs/design/events.md gains the valuation system, the reward and trigger lists, and the unit-event class. balance.md section 3.14 gains the rules that check the net.
 - The moment of the week (D-1123's weekly AI call) is replaced by unit events when they are built.
 - No event content is built until (a) to (c) are designed and shown.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

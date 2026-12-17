@@ -27,3 +27,5 @@ The designer, verbatim, in order:
 ## Consequences
 
 The thrall table carries the new names, a collar-front field (plain, ring, chain at the front, broken chain) and, for Defiant and Menacing rows, struggle or chain-testing poses among their options. Bruises stay out of the splash (body harm belongs to the hurt pose).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

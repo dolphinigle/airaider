@@ -32,3 +32,5 @@ The details below are Claude's reading (build); the designer may overrule any of
 - A slot reads at a glance: the picture is the ask. The tip still names the Type.
 - Fewer relics fit a given slot (one Type, not sometimes two), so a found relic is placed a little less often and the forge's Type pick matters more. Not benched: the slot score per relic is unchanged and the forge always lands the Type (prototype: watch in play).
 - The deal draws one fewer random number a slot, so the golden changes from week 1.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).

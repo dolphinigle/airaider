@@ -31,3 +31,5 @@ For every image generation that uses cyan layout lines (mercs, thralls and enemi
 
 - E-0206's prompt-final layouts, E-0211's and E-0391's template makers and the v5 cutters (cut-unit-v3.py, cut-foe-sheets.py) change when each art type is next run; art already in the game was drawn on magenta and stays unless the designer asks.
 - The template carries the height, so the head-line read (D-1208) becomes a check on the head (horns, ears, hair).
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/unit-art.md](../design/unit-art.md) and [design/art.md](../design/art.md).

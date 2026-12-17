@@ -28,3 +28,5 @@ For the current merc production pass, sprite height, effects and sprite quality 
 ## Consequences
 
 Future image workflows budget and record one vision request per asset version. Art handovers and builders follow this rule before adding any new review call. Existing multi-call paths are consolidated when they are used for further production. E-0485 records correctness and measured usage for mercs.
+
+**Consolidated (2026-12-17, D-1103 point 1689):** the current art rules are in [design/art.md](../design/art.md).
