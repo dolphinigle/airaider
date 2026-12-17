@@ -45,7 +45,7 @@ You get about a dozen events. Each telling's frame is written out, with its plac
 | 22 | a locked strongbox | 4-5 | "lootbox" |
 | 24 | favour with a faction (only when the trigger names one) | 1-5 | the faction |
 | 31 | goods lost from the stores | 1-5 | the good |
-| 34 | captives in training gain or lose obedience (only when the trigger names the Broker's Hall) | 1-5 | "captives" |
+| 34 | captives in training gain or lose obedience (only when the trigger names the Broker's Hall) | 1-2 | "captives" |
 | 36 | Morale up or down | 1 (with another row at 2-5) | "A", "B", "both", "everyone", or a race |
 | 37 | Terror up or down, thralls only (good: less of it, or more where the story is about control) | 1 (with another row at 2-3) | "A", "B", "thralls" |
 | 38 | {A} and {B} one step closer or one step apart | 1 (with another row at 2-3) | "closer" or "apart" |

@@ -161,7 +161,7 @@ V is in WP. Values at the four tier middles where the paper has the inputs. A pe
 | 31 | **Theft of stock** (x% of one good) | −x × the good's stock × its value | — | a stock row: the walkthrough's piles |
 | 32 | **Theft of gold** | −gold ÷ 10 | — | must keep D-0406's "never more than the player can act on" |
 | 33 | **A captive escapes** | −its worth (captivePrice ÷ 10), lost only if its card is left or lost | — | only as today's escape threat: a quest card on the board to catch it back, recoverable (the designer: "captive escape should ONLy b the quest thing thats recoverable."); never a plain loss |
-| 34 | **The captives in training gain or lose Obedience** | the Hall work it moves, in WP | 2.6 / 5.1 / 10 / 21 / 43 at 1-5★ at Lv 9 | into the Broker's Hall's queue, what is left over to the next captive; a loss stops at nothing (D-1103 point 1686). Thralls have no Obedience (D-1244) |
+| 34 | **The captives in training gain or lose Obedience** | the Hall work it moves, in WP | 1★ or 2★ only (the designer): 2.6 / 5.1 at Lv 9 | into the Broker's Hall's queue, what is left over to the next captive; a loss stops at nothing (D-1103 point 1686). Thralls have no Obedience (D-1244) |
 | 36 | **Morale moodlet ±** (to one, a pair, a group, all) | **0** | — | the designer's ruling |
 | 37 | **Terror ±** (a thrall) | **0** | — | Morale's twin |
 | 38 | **A relation step** (friend, rival, lovers; a wedding) | **0** | — | its moodlets are Morale |
