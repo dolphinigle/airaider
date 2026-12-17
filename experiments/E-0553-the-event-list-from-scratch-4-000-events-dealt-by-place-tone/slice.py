@@ -16,3 +16,6 @@ print(dict(n), sum(n.values()), 'tellings are now a slice of life')
 # Step 2 (the designer: "slice of life i mean things like dragonkin in winter, etc basically no stake things", "the existing events have
 # many slice of life events which is amazing"): every telling of an old 1★ event (thralls aside) is a slice of life; the old ones already
 # written go to raw/reslice.json for reslice.py. (Run once, inline, 2026-12-18: 2,499 tellings, 180 written events.)
+# Step 3 (the designer: "yea 1* mostly should be low stake events right? so slice of life things are great"): every telling of a new 1★
+# event not yet written is a slice of life unless its tone is menacing or fierce (1,393 more; 2,365 of 2,828), and the 213 new 1★ events
+# already written join raw/reslice.json (393 in all). Run once, inline, 2026-12-18.
