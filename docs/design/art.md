@@ -107,19 +107,19 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 - **Read for contradictions before drawing.** A reader with no context reads the full rendered prompt: E-0559's caught a hood hiding the face the prompt asked to show, a bare chest in a blizzard and "held gear" with nothing held (D-1214).
 - **Variety comes from the dealt inputs** (place, people, body, archetype, framing, light, beat), never from wording (E-0552, E-0555).
 
-## 6. Who writes what (pts 1705, 1707)
+## 6. Who writes what (pts 1705, 1707, 1720)
 
 **Art writing runs on Opus at medium effort; variety reading on Opus at low** (pt 1707; the designer, after trying low: "actually i take it back. put opus medium", "opus low is ok for variety checking i think"): concept tables, picture concepts, place lines and prompt readers alike, unless a step's own page names another effort.
 
 | Step | Who | Notes |
 |---|---|---|
-| Concept tables (units, enemies) | code deals each look's inputs; one Opus call (medium) writes a whole group; code checks the variety targets; Opus readers (low) read across tables; a zero-context Opus reader (medium) reads the prompts (pts 1717-1719, pilot E-0562) | the tables the designer calls the standard were made this way (E-0208, E-0213, E-0354); Codex-written rows drifted (E-0450, E-0473); [unit-art section 2](unit-art.md#2-the-table) |
+| Concept tables (units, enemies) | code deals each look's inputs; one Opus call (medium) writes a whole group; code checks the variety targets; Opus readers (low) read across tables; a zero-context Opus reader (low, pt 1720) reads the prompts; then the sheet poses (Opus medium) and the archetype and disposition mapping (Opus low) (pts 1717-1720, pilot E-0562); every step's model: [unit-art section 2](unit-art.md#who-runs-each-step-pt-1720) | the tables the designer calls the standard were made this way (E-0208, E-0213, E-0354); Codex-written rows drifted (E-0450, E-0473); [unit-art section 2](unit-art.md#2-the-table) |
 | Event picture concepts | a script deals each take's people, body, archetype, framing, light, beat and place; Opus writers write the scene | E-0553 `deal.py`, `BRIEF.md`; a zero-context Opus reader inside `write.py` |
 | The place list | an Opus writer, from each place's own text concept | E-0553 (buildings, around the fort), E-0561 (combat locations) |
 | The prompt file | code, from the concept and the fixed lines above | E-0553 `prompts.py`, E-0559 `write2.py` |
-| Prompt read before drawing | a zero-context Opus reader (medium) | D-1214 |
+| Prompt read before drawing | a zero-context Opus reader: low for the unit table (pt 1720), medium elsewhere (pt 1707) | D-1214 |
 | Variety checking | code counts first (section 4), then an Opus reader (low): "would these look like the same picture flipping through?" | pt 1707, E-0555 |
-| Drawing | Codex subscription image tool | section 7 |
+| Drawing | Codex subscription image tool, driven by `codex exec -m gpt-6.2-sol` (the image model behind the tool is not ours to pick) | section 7 |
 | Vision reads | Haiku (Claude runs), Luna (designer's Codex runs) | section 7 |
 | In game, a unit's redraw | the look and pose writer the player picks: the AI writer's options or a Grok | pts 1554, 1562; [unit-redraw.md](unit-redraw.md) |
 

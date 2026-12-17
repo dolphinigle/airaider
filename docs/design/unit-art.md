@@ -100,8 +100,28 @@ The model is the first table (E-0208 concepts, E-0213 poses, E-0354 humans), whi
    - **Only what a picture shows** (E-0562 pilot: the reader flagged 15 of 16 prompts): no sounds (hissing, thunder, humming, a pun), purposes ("glaring for a tarnish") or history in the pose or the setting; the place's words lose any part a picture cannot show (places.md step 8: "singing in a chapel with no one in it" becomes "an empty chapel"). One instant, not two ("raised and swinging down"), and nothing that comes after it (sparks before the blow lands). Two hands: count what each hand does. Everything the pose or setting names is in the outfit or kit.
    - **Face lines stay inside a chest-up portrait** with the eyes on the viewer: no tail, feet or hands below the chest, no eyes closed or looking aside.
 9. **Colours as schemes:** within a race and gender table no two schemes under 35 (mean RGB distance after best matching), across the gender none under 30; single colours may repeat (E-0208 `color-check.mjs`). Thralls keep dull rags and vivid natural colours (section 5).
-10. **Checks before anyone draws:** code checks every row (fields, counts, the deal kept, words, colours, places, bodies, restraint weights, heights); a separate Opus reader at low effort reads the same job across the race and gender tables, and men against women, and asks which would look like the same picture flipping through the roster (E-0208 audit, E-0555); a zero-context Opus reader at medium reads the rendered prompts (D-1214) and its notes are applied before drawing, all but the bulge phrase, which is the designer's (section 3).
+10. **Checks before anyone draws:** code checks every row (fields, counts, the deal kept, words, colours, places, bodies, restraint weights, heights); a separate Opus reader at low effort reads the same job across the race and gender tables, and men against women, and asks which would look like the same picture flipping through the roster (E-0208 audit, E-0555); a zero-context Opus reader at low reads the rendered prompts (D-1214, pt 1720) and its notes are applied before drawing, all but the bulge phrase, which is the designer's (section 3).
 11. **Order:** the pilot is done (E-0562, two rounds, 36 looks; pt 1719: "ok looks good now"); next one full race and gender table with the code checker for the designer's read, then the rest; the sheet poses and the mapping after the concepts; drawing only after the designer's read.
+
+### Who runs each step (pt 1720)
+
+Every Claude call runs through the local `claude` CLI on the subscription login (E-0553 `llm.py`, `--model opus --effort ...`), every picture on the Codex subscription, so the table costs no paid API money; the paid image API only where Codex cannot do the job ([art.md section 7](art.md#7-how-art-is-made-and-checked)).
+
+| Step | Who |
+|---|---|
+| Build the builder and the section 9 checker | the coding session (Claude Code, Opus) |
+| Deal each look's inputs | code |
+| Write the looks, one call per group | Opus at medium (pt 1707) |
+| Variety counts against the targets (section 9) | code |
+| The audit reader and the picture reader | Opus at low (pt 1707) |
+| The zero-context read of every rendered prompt | Opus at low (pt 1720) |
+| The sample gallery | the designer picks |
+| The sheet poses (14 frames), one call per group, E-0213's writer brief and the pose rules | Opus at medium (pt 1720) |
+| The archetype and disposition mapping (code filters by gender and temperament first) | Opus at low (pt 1720) |
+| Drawing: splash, then the sheet with the splash as reference | the Codex subscription, `codex exec -m gpt-6.2-sol` driving its image tool (the image model behind it is not ours to pick; pt 1689) |
+| Picture checks (size, separator, crop, magenta) | code |
+| The vision read (sheet height, effect anchors, egregious mistakes) | Haiku when Claude runs it, Luna when the designer runs Codex; never Opus, Sonnet or the session itself (pts 807, 1691) |
+| Re-rolls on the final set | Claude proposes, the designer picks |
 
 ## 3. Who is drawn
 
@@ -288,6 +308,7 @@ The splash's body shape, tagged by the writer (`splash.shape`) so code can count
 
 ## 10. Making the set
 
+- **Who runs each step:** [section 2](#who-runs-each-step-pt-1720).
 - **Codex subscription:** one fresh `codex exec` call per image, the prompt file passed word for word (E-0553 `draw.sh` pattern; pt 1689). Splash first, then the sheet with the splash as reference.
 - **Checks** (pts 1692, 1701): code first (size, separator position, panel crop, opacity to the edges, keyed share, edge touches). A vision read only when a function needs it: the sheet's height and particle-effect anchors. Egregious mistakes piggyback on that one read (an extra arm, a missing hand, broken anatomy, real clipping, a visible genital; D-1251, D-1266). No read for quality alone, so no splash or face read. Haiku when Claude runs it, Luna when the designer runs Codex (pt 1691).
 - **No re-rolls on a placeholder run**; on the final set Claude proposes re-rolls and the designer picks (memory).
