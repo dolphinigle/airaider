@@ -3,7 +3,7 @@
 // week's own (gain first, then the decay of the step then held: factionWeek), its status and ladder say the right thing at each band,
 // and the text UI's Embassy card prints the same facts.
 import { describe, expect, it } from 'vitest';
-import { P, choices } from '../src/engine';
+import { P, buildingFlows, choices, step } from '../src/engine';
 import type { GameState } from '../src/engine/types';
 import { newGame } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
@@ -97,4 +97,15 @@ describe('embassyView (the Embassy page)', () => {
     expect(t).toMatch(/Danger: Under 10: no quests/);
     expect(t.split('\n').filter(l => /Favour|Steps|favour \d|Next gift|Blueprints|Danger|^ {6}\d/.test(l)).join('\n')).not.toMatch(/WP|lane|deal weight|\d\.\d/);
   });
+});
+
+it('D-1103 point 1644 (the designer: "thralls should be able to work in embassies"): a thrall takes an Envoy seat and makes favour', () => {
+  const s = withEmbassy(), m = s.roster.mercs.pop()!;
+  s.phase = 'plan'; s.roster.thralls.push({ ...m, thrall: true });
+  s.screen = { name: 'building', id: EMBASSY }; s.base.buildings[EMBASSY]!.tiles = s.base.buildings[EMBASSY]!.tiles!.map(() => favourKey('woods'));
+  const cs = choices(s).filter(c => c.cmd.t === 'assign' && c.cmd.unit === m.id);
+  expect(cs.length).toBeGreaterThan(0);
+  const at = step(s, cs[0]!.cmd).state, b = at.base.buildings[EMBASSY]!;
+  expect(b.jobs.some(j => j.workers.includes(m.id))).toBe(true);
+  expect(embassyView(at, buildingFlows(at, EMBASSY)).gain).toBeGreaterThan(0);
 });

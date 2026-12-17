@@ -123,7 +123,8 @@ The week report's call writes the card from the event's `ai` line (the fact: it 
 - **Conditions:** a good chunk are generic, with no trigger at all (point 1642; people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there (its trigger is to build). The condition is specific, and normal play surely meets it.
 - **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
-- **Pictures:** by E-0551's result, not the slice / middle / hot tone lines or the "vivid saturated colors" style line; the Codex subscription.
+- **Pictures (point 1645):** E-0551's version C: no room picture attached, its rendering words, the light and colours as the scene asks (dark only when the story is); not the slice / middle / hot tone lines or "vivid saturated colors"; the Codex subscription.
+- **Variety checker, before any picture (point 1645):** the whole set is checked for sameness as the units were (E-0354 `variety-brief.md`, `table-check.mjs`): a cap on how often one place, expression, light, framing, pose, beat or story shape may come, counted over the set and over a family, then a reader for what the counts miss.
 
 ## Adding one new event idea later
 
