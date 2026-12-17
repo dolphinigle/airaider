@@ -10,7 +10,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 |---|---|---|
 | Merc and thrall splashes, faces, sprite sheets; the concept table | [unit-art.md](unit-art.md) (the in-game redraw: [unit-redraw.md](unit-redraw.md)) | splash: illustration; sheet: sprite |
 | Event pictures; quest (battle location) rooms; fort and building rooms, when redone | [scene-art.md](scene-art.md) (events: [events.md](events.md), [event-sop.md](event-sop.md)) | illustration |
-| Enemy sprite sheets, elite and boss concepts, boss splashes | [enemy-art.md](enemy-art.md) | sheet: sprite; boss splash: not yet moved (section 8) |
+| Enemies: normal, elite and boss concepts, sheets, boss splashes | [enemy-art.md](enemy-art.md); they follow the unit rules of [unit-art.md](unit-art.md) (pt 1693) | as units: splash illustration, sheet sprite |
 | Icons, production tiles, chibi building icons, quest papers, faction marks | section 6 below | icon |
 | World map | [world-map.artifact.html](world-map.artifact.html), "Known issues, and how to remake the map" | its own painting (section 8) |
 | Particles and effects | [presentation.md](presentation.md) "Effects" | code, never painted |
@@ -33,7 +33,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 ## 3. Rules for every picture
 
 ### Words and prompts
-- **Words only for style; never attach a picture as a style example** (pt 1650: an attached room cut fine detail by 40%, E-0551). A reference image goes in only where a picture must match another: a unit's sheet from its splash, a chibi from its room, an enemy from its type (pt 243).
+- **Words only. No reference image, except a sprite sheet drawn from its own splash** (pts 1650, 1693): an attached picture flattens the art (40% less fine detail, E-0551) and gets copied.
 - **Never ask for "flat color blocks" or "vivid saturated colors" in an illustration** (scene-art rule 2, E-0551). Sprites and icons keep flat colour.
 - **Plain words, never a game's or artist's name** (D-0311). Genre words such as "kemono" go in only where the rule asks (unit-art section 3).
 - **Name the place's own materials** (tile, brick, plaster, copper, marble, cloth, stone); with none named a place comes out plain wood (pt 1647).
@@ -46,7 +46,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - **SFW fails only when genitals show** or a sex act is shown (D-0907, pt 1332). Underwear, cleavage, bare chests, torn clothes never earn a redraw.
 - **Childlike means a loli or shota read only**; clean-shaven and young adults are fine. Stacked youth cues (petite, shy, blush, big eyes, oversized clothes) draw a child: leave them unstacked. `ADULT` line on every unit prompt.
 - **Beastfolk** (pt 1509): wolfkin and catfolk men are furry anthros, dragonkin men fully scaled anthros; their women are human-skinned with ears and a tail, or horns.
-- **Faces fit the moment**: each face shows what that person feels now; smiles are a small share (pts 1505, 1663).
+- **Faces fit the moment**: each face shows what that person feels now (pt 1663). No expression, mood, look or archetype dominates a set: variety (pt 1693, withdrawing a fixed smile share).
 
 ### Content
 - **Blood** (pt 1674): cool dark-fantasy blood is fine (blades, clothes, the ground, a fighter, a wound, a lash mark). Out: gaping or gushing gore, dismemberment, **a beaten face** (split lip, black eye, bruised face).
@@ -68,7 +68,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 
 ## 4. Variety: rules for every art set
 
-- **A variety checker before anything is drawn** (pts 1645, 1649): count how often each place, pose, expression, light, framing and story shape repeats; cap them; then a separate reader looks for what counts miss ("would these look like the same picture when flipping through?", E-0555).
+- **Every tabled art set has a variety checker** (pt 1693), sprite poses included, run before anything is drawn (pts 1645, 1649): count how often each place, pose, expression, light, framing and story shape repeats; cap them; then a separate reader looks for what counts miss ("would these look like the same picture when flipping through?", E-0555).
 - **Places are counted by family**: the same arena with other props and light is one place (AGENTS.md, E-0552). Name each place's own look and materials (pt 1647).
 - **The place is chosen apart from the job or role**: a gladiator can fight in a jungle or rest in a cell (pt 1649).
 - **Show the act**: the most physical instant or its plain result, never people standing, pointing or watching (pt 1658); an attack is one readable instant (pt 1687).
@@ -76,6 +76,8 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - **Vary place, hour, weather, framing, mood and peoples**; the nine races come up evenly, men and women (pts 1486, 1655).
 - **Plan each picture on its own, then compare across the set** by job or kind; parallel writers converge (E-0555, E-0213).
 - **Colours offered are spread**, never the same ten (pt 956).
+- **A pool is inspiration, never a limit** (pt 1693): a writer may go past it, and small pools are grown (today: 33 venue families, about 15 pose ideas a slot, 12 to 14 face ideas).
+- **One place pool** for event pictures and unit splashes alike (pt 1693), grown toward hundreds of places (event pictures aim at 100 or more, pt 1648).
 - Each kind's own variety rules are on its page.
 
 ## 5. How art is made and checked
@@ -94,7 +96,7 @@ Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-)
 - Icons, tiles and minor art come nine to a call as a 3x3 sheet, each panel its own spec (D-0550; trait icons D-1102); never for a picture that needs full resolution.
 - Goods, skill, trait, attribute, relic and background icons: transparent, the icon finish (D-0551, D-0560, D-0589).
 - One picture per good everywhere; a production tile per recipe when a good has several (pts 632, 968).
-- Production tiles: seen from straight above, RimWorld-like (D-0550). Chibi building icons: square, one per tier, matched to their room (D-1197, D-1199).
+- Top-view building pictures are deprecated; icons replace them (pt 1693). Production tiles and chibi building icons wait for a new concept (pt 1693); until then they stay as drawn (D-0550, D-1197).
 - Quest papers: text-free paper, decoration in a narrow border band (E-0469); readability rules govern anything with text near it.
 - Faction banners and card decoration: drawn in the real game (pts 399, 414).
 
@@ -107,7 +109,6 @@ Art serves the screen: no rotated text, contrast per surface, unit faces big, re
 These still use the old flat, saturated wording and wait for their redo; each redo follows section 2:
 
 - Quest rooms, fort and building rooms, stairs, panoramas (FT-108; scene-art "For the rooms"). Who sets a room's light, its own mood line or the code's hour grading, is open.
-- Building top-view sheets and production tiles: whether the illustration finish suits top-view tiles is open.
-- Boss splashes ([enemy-art.md](enemy-art.md)): still transparent with the old splash wording; whether they follow the units to full painted splashes is open.
+- Enemy sheets and boss splashes ([enemy-art.md](enemy-art.md)): drawn before the unit rules; they follow them when redrawn (pt 1693).
 - Curios: drawn in the sprite finish (pt 233); not named by pt 1654.
 - The world map: a soft painted atlas of its own.

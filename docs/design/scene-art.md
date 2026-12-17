@@ -9,8 +9,9 @@ Event pictures, quest (battle location) rooms, the fort's building rooms and any
 1. **People in a scene:** "The only people in the picture are the ones described above; the rest of the place is empty. They are striking, attractive adults, drawn as appealingly as the heroes of a popular fantasy gacha game, dressed for the weather and the work in worn leather, wool and linen, and every face shows plainly what that person feels about what is happening to them at this very moment. The mood of the place and the light is ..." A dark scene adds (point 1663): "Staged as dark fantasy: a bold, dynamic pose, deep shadows, one hard light cutting the figures out of the dark, real danger in the air."
 2. **Show the act** (point 1658): the most physical instant of the story (grappling, hauling, falling, catching) or its plain result (tied up, soaked), never people standing, pointing or watching.
 3. **Rich is the place and the finish, not a crowd** (point 1512): at most three people in the main action, all in frame; the action is faces and body language, never a fiddly hand task.
-4. **Event pictures on the Codex subscription only** (point 1653), 1536 x 1024 landscape.
-5. **Thrall scenes** (points 1675, 1679, 1683): restraints before blood; heavy restraints and lash marks where the story needs them, as punishment; never sexual, sexy is fine. The thrall pieces: [unit-art.md section 5](unit-art.md#5-thralls).
+4. **Places** come from the place pool shared with unit splashes, as inspiration, never a limit; every place named with its own look and materials (point 1693, [art.md section 4](art.md#4-variety-rules-for-every-art-set)).
+5. **Event pictures on the Codex subscription only** (point 1653), 1536 x 1024 landscape.
+6. **Thrall scenes** (points 1675, 1679, 1683): restraints before blood; heavy restraints and lash marks where the story needs them, as punishment; never sexual, sexy is fine. The thrall pieces: [unit-art.md section 5](unit-art.md#5-thralls).
 
 Blood, lights, materials, no attached style picture, and the words to avoid: [art.md section 3](art.md#3-rules-for-every-picture).
 

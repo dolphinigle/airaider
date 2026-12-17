@@ -67,7 +67,7 @@ One look = one concept row, drawn as two images and cut into game files:
 
 - One new builder makes the whole table; the old builders would undo hand edits (E-0473, E-0544; E-0520-0526) and are not rerun.
 - Concept first, then poses, then the mapping; a small sample gallery for the designer before any bulk drawing (D-1253, pt 1676).
-- Codex can write rows on the subscription; the variety checks (section 9) and the rule checks run in code over every row (*Claude's* split, discussed 2026-12-17).
+- **Who writes it** (*Claude's* recommendation, for the designer): Opus writers, one per race and gender table, then a separate Opus reader comparing the same job across tables, as E-0208, E-0213 and E-0354 did (the tables the designer calls the standard, E-0555). The later rows were written by Codex (E-0450, E-0473) and drifted. Code checks every row for the rules and the variety counts.
 
 ## 3. Who is drawn
 
@@ -129,7 +129,7 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 - **Collars hang loose and low** on the collarbones with space at the throat, never fitted ("choking"), varied in style; the word "loose" on some rows, not all (D-0863, D-1267).
 - **Each heavy row has one signature piece** so silhouettes vary; the shoulder-loop chain (round each shoulder, through each armpit, to a ring between the blades) is the favourite, weighted up (D-0913).
 - **Name every piece in every sheet cell**, each cuff on its own; the model drops pieces from a stacked list (D-0913, pt 1081).
-- **In the splash:** a thrall may be chained to a wall, floor or post, encouraged for variety (pt 1691).
+- **Restraints belong to the scene** like any prop: what a thrall wears or is fixed to follows its story and its place, for variety (pts 1691, 1693).
 
 ## 6. The splash
 
@@ -138,7 +138,7 @@ A thrall row is a new person, never the merc on the same slot: the point is to w
 - **The moment:** work, combat or a quiet moment, mixed in every group (D-1254, pt 1400). Work: mid-motion at the job's strongest moment, tool in hand, the work in view, the face showing how they feel about it (pt 1400). Combat: one readable instant of attack with the actual weapon or casting style; the model is the leaping Wolfkin, hammer overhead, both boots clear of their shadow (pt 1687, E-0558 originals). Quiet: a stolen moment of rest, an interrupted task.
 - **Write the person, not a pose kit:** start from the character's twist and personality; each splash tells a different story even with the scenery hidden ([splash method](../../v6/tools/merc-looks/splashes.md), E-0555). Choose the moment and viewpoint for each; no pose or camera quotas.
 - **Two columns:** the pose (`splash.pose`, no scenery in it) and the place (`splash.setting`) (D-1256). The place is chosen apart from the trade: "a gladiator can fight on a jungle causeway, salute in a colosseum or pray in a cell" (pt 1649). Necessary props stay (a smith's anvil and racked swords).
-- **The place:** a whole painted room or landscape with its own materials, never "a small vignette" or a fade (D-1273); from the venue families of `v6/tools/merc-looks/location-pool.mjs` (33 families, from colosseum and cell to orchard, archive and volcanic slope; E-0552).
+- **The place:** a whole painted room or landscape with its own materials, never "a small vignette" or a fade (D-1273). Dealt from the place pool shared with event pictures and grown past today's 33 venue families; the pool is inspiration, never a limit (pt 1693; E-0552 `location-pool.mjs`).
 - **Blood:** a fighter's weapon may carry blood; never a beaten face, on mercs or thralls (pt 1674).
 - **Readable at card size:** the attack's result visible; one beat, not several competing (E-0558).
 
@@ -182,6 +182,7 @@ The rules for every art set are in [art.md](art.md#4-variety-rules-for-every-art
 
 - **In each group:** different places (by venue family), moments, silhouettes, outfits and faces; work, combat and quiet mixed (D-1254, pt 1649).
 - **Across the table:** a separate reader compares the same job or style across all race and gender tables, and men against women, and asks which would look like the same picture flipping through the roster (E-0555). Plan each race and gender table together, then by job.
+- **Every tabled part has a checker** (pt 1693): concepts, places, splash moments, sprite pose lines and faces alike.
 - **Locations dealt for every row** and checked by `location-variety.mjs` style checks: no repeated family in a group; arena wording counts as colosseum; totals per family and per skill (E-0552).
 - **Colour schemes** spread; no two looks in a group read alike (pt 956, E-0354).
 - **Faces:** reused facial identities across looks get told apart, keeping complexion, fur and scale colours (E-0487).

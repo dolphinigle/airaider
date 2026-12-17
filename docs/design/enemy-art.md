@@ -1,6 +1,6 @@
 # Enemy art: the 36 types' sheets, and the handover for drawing and wiring them
 
-The rules for every picture (finishes, sprite sheets, backgrounds, variety, checks) are in [art.md](art.md) (D-1103 point 1689); this page keeps what is particular to enemies. Boss splashes are not yet moved to the full painted splash of the units (art.md section 8).
+The rules for every picture are in [art.md](art.md) (D-1103 point 1689). **Enemies follow the merc and thrall rules of [unit-art.md](unit-art.md)** (point 1693): how a concept, a boss splash and a sprite sheet are written and drawn. An elite is an entirely different concept within its type and archetype, never the normal one with a helmet added (D-1257). Each enemy type x archetype gets two versions: a man and a woman where that fits, else two distinct ones (a spider, two spiders). This page keeps what is particular to enemies; what it says that clashes with those rules is from before them.
 
 The build handover for the enemy images on the v76 setup (D-1222). It covers what is drawn, how one sheet is drawn, cut, read and checked, how it reaches the game, and what the engine still needs for the 36 types (D-1218). The other session starts here. The merc side of the same setup is [unit-art.md](unit-art.md). Its section 8 names enemies as later work; this page is that work, for the normal enemies.
 
