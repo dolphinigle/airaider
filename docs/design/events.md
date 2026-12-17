@@ -323,6 +323,7 @@ The second list, written from scratch (the designer, D-1103 point 1651: "just dr
 - **Size:** about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
 - **Conditions (point 1642):** a good chunk have no trigger at all (the people it names are any merc or thrall); most of the rest have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Sources (point 1643):** 3-10 events a job (somebody works it); 2-3 a kind of quest place, for one or two of the squad that went there. The condition is specific, and normal play surely meets it.
+- **A people and the world (point 1725):** 81 events, mostly 1★ slices of life: one of the nine peoples with a season, a land or a shared building, told as only that people would live it (the dragonkin at the kitchen fire in winter).
 - **The Broker's Hall (points 1685, 1686):** 87 events: 10 for the Handler's job; 14 for captives in training, 1★ and 2★ only (seven each; reward row 34); 63 extra quests, 2★ and 3★, two a board (the quest board, the Broker's Hall, the Contracts Office) and reward kind, favour three (reward row 40: one extra quest whose pay surely brings that reward). No auction week.
 - **One of each (point 1656):** 280 more, one telling each: every race and gender as a merc and as a captive, every relic subtype, at 2-5★; a star's 70 share 10% of its good weeks (`BRIEF-GIFTS.md`).
 - **Factions' first times (point 1657):** 90 queued events, 225 stories (`BRIEF-FACTIONS.md`, `events/firsts.ts`), to `data/faction-events.json`.
