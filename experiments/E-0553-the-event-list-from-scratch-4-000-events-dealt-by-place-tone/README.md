@@ -23,7 +23,9 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 5. Variety checks (`check.py`; races even, orc women at half, point 1655), then a table with samples for the designer.
 6. The pictures, Codex only.
 
-**Not done yet:** the "last week's quest went to a place of kind X" trigger is not in the engine (D-1103 point 1643).
+**One of each (point 1656):** 280 more events (`deals-gifts.jsonl` by `deal_gifts.py`, `BRIEF-GIFTS.md`), one telling each, on top of the 1,893; six are in the pilot (`frames/p3`).
+
+**Not done yet:** in the engine, a star's one-of-each events sharing 10% of its good weeks, and row 20 fixing the race and gender or the relic subtype; also the "last week's quest went to a place of kind X" trigger is not in the engine (D-1103 point 1643).
 
 ## Setup
 
