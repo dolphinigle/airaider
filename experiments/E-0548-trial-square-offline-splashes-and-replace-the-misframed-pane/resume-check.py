@@ -4,6 +4,8 @@ import argparse
 from pathlib import Path
 import os
 import runpy
+import subprocess
+import sys
 from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 from threading import Event
@@ -13,6 +15,29 @@ from unittest.mock import Mock
 M = runpy.run_path(str(Path(__file__).with_name('resume-recovery.py')))
 G = M['prepare'].__globals__
 C = M['controls']()
+
+
+def check_worker_import():
+    unit = Path(__file__).with_name('resume-e0548-recovery.service').read_text().splitlines()
+    path = next(line.split('PYTHONPATH=', 1)[1] for line in unit if line.startswith('Environment=PYTHONPATH='))
+    assert not any('PYTHONPATH' in line for line in unit if line.startswith('UnsetEnvironment='))
+    env = dict(PATH=os.environ['PATH'], HOME=str(Path.home()), OPENBLAS_NUM_THREADS='1',
+               PYTHONPATH=path.replace('%h/airaider/2', str(G['HERE'].parents[1])))
+    subprocess.run([sys.executable, '-B', '-c', 'import worker, publish, review_evidence'],
+                   env=env, cwd=G['HERE'].parents[1], check=True)
+
+
+def check_monitor():
+    overdue = runpy.run_path(str(Path(__file__).with_name('monitor.py')))['recovery_overdue']
+    r = dict(remaining=555, pending_publication=[], state='prepared', latest_receipt_epoch=1)
+    assert not overdue(r, 'inactive', 10000, 9999)
+    assert overdue(r, 'activating', 10000, 9400)
+    assert overdue(r, 'active', 10000, 9400)
+    assert overdue(r, 'failed', 10000, 9999)
+    assert not overdue(dict(r, state='quota wait', reset_epoch=11000), 'active', 10000, 100)
+    assert not overdue(dict(r, remaining=0), 'inactive', 10000, 100)
+    assert overdue(dict(r, state='running'), 'active', 10000, 100)
+    assert not overdue(dict(r, state='running', latest_receipt_epoch=9900), 'active', 10000, 100)
 
 
 def check_geometry():
@@ -80,6 +105,8 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--capture', action='store_true', help='Also prepare a private offline copy of the actual checkpoint')
     args = parser.parse_args()
+    check_worker_import()
+    check_monitor()
     check_geometry()
     with TemporaryDirectory(prefix='resume-check-') as tmp:
         G['RUN'] = C.RUN = Path(tmp) / 'account'
@@ -89,7 +116,7 @@ def main():
         if args.capture:
             G['RUN'] = C.RUN = Path(tmp) / 'recovery-v2'
             check_capture()
-    print('Geometry bounds and account fence passed.')
+    print('Worker imports, monitor, geometry bounds and account fence passed.')
 
 
 if __name__ == '__main__':

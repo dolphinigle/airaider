@@ -38,6 +38,20 @@ def save(path, data):
     os.replace(tmp, path)
 
 
+def recovery_overdue(counts, service, now, handoff):
+    if not (counts['remaining'] or counts['pending_publication']):
+        return False
+    if service == 'failed':
+        return True
+    if counts['state'] == 'quota wait':
+        return now >= (counts.get('reset_epoch') or 0) + 300
+    age = now - max(handoff, counts['latest_receipt_epoch'])
+    if counts['state'] in ('access wait', 'disk wait', 'prerequisite wait'):
+        return age >= 3600
+    # A worker may fail before it can update prepared or start its watchdog.
+    return age >= (600 if counts['state'] in ('prepared', 'starting') else 2700)
+
+
 def check():
     now = int(time())
     previous = read(RAW / 'hourly.json')
@@ -75,6 +89,15 @@ def check():
         data['published'] = installed = result['published']
     if next_state == 'active' and remaining:
         raise ValueError('The queues must never overlap')
+    handoff_ready = not remaining and counts['ready'] == installed and (NEXT / 'capture-seal.json').is_file()
+    if handoff_ready:
+        action = 'monitor' if hourly else 'status'
+        report = json.loads(call(sys.executable, '-B', HERE/'resume-recovery.py', action))
+        report['overdue'] = recovery_overdue(report, next_state, now, (EDIT/'publication.json').stat().st_mtime)
+        data.update(recovery_counts=report, overdue=report['overdue'])
+        if data['overdue']:
+            print(f"Recovery overdue: {next_state}, {report['state']}, {report['remaining']} remaining",
+                  file=sys.stderr)
     if active in ('inactive', 'failed') and shutil.disk_usage(RAW).free > 3 * 1024**3:
         if remaining and next_state == 'inactive':
             # The worker checks the weekly meter before continuing untouched IDs.
@@ -82,14 +105,14 @@ def check():
             if (not (EDIT / 'pause-access.json').exists() and now >= daily.get('after', 0)
                     and state('airaider-e0536-recovery.service') == 'inactive'):
                 call('systemctl', '--user', 'start', PANELS)
-        elif (not remaining and counts['ready'] == installed and next_state == 'inactive'
-              and not (NEXT / 'finished.json').exists() and (NEXT / 'capture-seal.json').is_file()):
+        elif (handoff_ready and not (NEXT / 'finished.json').exists()
+              and (next_state == 'inactive' or (next_state == 'failed' and hourly))):
+            if next_state == 'failed':
+                call('systemctl', '--user', 'reset-failed', RECOVERY)
             call('systemctl', '--user', 'start', RECOVERY)
     if hourly:
         data['new_ready'] = counts['ready'] - previous.get('panels', {}).get('ready', 0)
         data['new_installs'] = installed - previous.get('published', 0)
-        if not remaining:
-            data['recovery_counts'] = json.loads(call(sys.executable, '-B', HERE/'resume-recovery.py', 'monitor'))
         save(RAW / 'hourly.json', data)
     return data
 
