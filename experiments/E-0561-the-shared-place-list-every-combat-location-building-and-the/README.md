@@ -69,8 +69,8 @@ Three more on the same call, all drawn in 77 to 96 s, no refusal, sizes and layo
 - `m1d`: no line, outfit and scale colours chosen against the place's (steel, pale blue-grey, white, silver-green against red fire);
 - `e1c`: e1a plus the event contrast line.
 
-They are on the samples page, "Contrast demo". The rule went into art.md section 5: use it when the figure and the place share colours or light; never on every picture. Waiting on the designer's pick between the line and the colours.
+They are on the samples page, "Contrast demo". The designer first liked the line (point 1712), then dropped it: "i think the contrast line just remove", "its fine without it" (point 1714). No prompt carries it.
 
 ## Verdict (round 2 and 3)
 
-Places draw well from plain concrete words. The written look line and its raw concept drew about the same, so the lines stay as written. What spoils a place is words that cannot be shown, or that read as lettering. Contrast between figure and place is a per-picture tool.
+Places draw well from plain concrete words. The written look line and its raw concept drew about the same, so the lines stay as written. What spoils a place is words that cannot be shown, or that read as lettering. The designer prefers the raw concept in general (point 1713): `places.json` now gives each place its prompt `words` (the concept where it has one) and flags 85 places whose words may draw as lettering. No contrast line (point 1714).

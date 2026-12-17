@@ -2,26 +2,42 @@
 
 Every picture with a place in it deals its place from this list: unit splashes (mercs, thralls, enemies) and event pictures alike (D-1103 points 1693, 1703). The designer: "the places for events and splashes i think should use the same pool, and its not limited to that pool? we want VARIETY" and "first create list of places... starting point: each of the combat locations, plus each building, plus some like 'outside fort', etc. base them on the text concepts."
 
-**{N} places**: {COUNTS}. The machine list is [places.json](places.json); this page is built from it.
+**{N} places**: {COUNTS}. The machine list is [places.json](places.json); this page is built from it. Samples drawn at these places: the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page, "Places" (E-0561).
 
-## How a picture uses it
+## How a picture uses a place
 
-- **A script deals the place**, apart from the job or role (pt 1649): a gladiator can fight in a jungle or rest in a cell. Each place is its own family for the variety checker ([art.md section 4](art.md#4-variety-rules-for-every-art-set)); a set caps repeats.
-- **Inspiration, never a limit** (pt 1693): a writer may set a picture somewhere new when the story needs it; a good new place is added here.
-- **The look line is the place's words in the prompt's scene**, with its own materials and objects (art.md section 5). The writer adds the hour, the weather and the light; a battle location's weather comes from its location type (the `weather` field). The writing style matters little: a written look line and its raw concept drew about the same (E-0561 round 2, pt 1709). What matters is that the words can be shown: no lettering (signs, sigils), nothing a picture cannot show ("set above the street"), and an hour and weather that leave the place's objects visible.
-- **Spots**: a battle location's rooms (and its lair, the boss's room) are spots inside it. A spot gives a second picture at the same place a different corner, never a new family.
-- **Battle locations carry their holders' signs** (banners, totems, cages). A picture there shows the place, not the holders, unless its story puts them in.
-- **The fort's places are its buildings and rooms.** An event uses a building only when its trigger names it (D-1103 point 1688). A splash may use any.
+1. **Deal it.** A script deals each picture a place id, apart from the job or role (pt 1649): a gladiator can fight in a jungle or rest in a cell.
+   - Each place's `family` is its key for the variety checker ([art.md section 4](art.md#4-variety-rules-for-every-art-set)); a set caps repeats.
+   - An event uses a fort building only when its trigger names that building (pt 1688). A splash may use any place.
+   - The list is inspiration, never a limit (pt 1693): a writer may set a picture somewhere new when the story needs it, and a good new place is added here.
+2. **Put its `words` in the prompt, as they are** (pt 1713: "in general the raw concept is better").
+   - `words` is the place's own text concept ("line; signs") where it has one, else its written look.
+   - The look lines on this page are for reading and the variety reader. Their extra description drew about the same as the raw concept (E-0561 round 2).
+3. **Where the words go:** at the start of the scene, after the hour and the weather: "At {hour}, {weather}, in {name}: {words}." For an event this opens the Scene line. For a splash it opens the Setting line, followed by how the place's light falls on the figure. The style line and the background line come after (art.md section 5).
+4. **Pick an hour and a weather that leave the place visible.**
+   - A battle location takes its weather from its `weather` list.
+   - Thin mist, rain or dusk are fine. Avoid a thick fog or a black night that hides the place's own objects; the place is half the picture.
+5. **A spot for a second picture at the same place.** A battle location's `spots` (its rooms) and its `lair` (the boss's room) give another corner of the place: "in {spot}, in {name}: {words}". A spot is the same family, never a new one.
+6. **Holders' signs, not holders.** A battle location's words carry who holds it (banners, totems, cages). The picture shows those signs; the holders appear only when the story puts them in.
+7. **Watch the `lettering` flag.** A flagged place has words that may draw as writing (signs, sigils, ledgers, price boards). In the prompt, say them as plain shapes ("a blank signboard", "carved knotwork") or leave them out. The style line's "No text, letters or numbers anywhere" stays.
+8. **Only words a picture can show.** Drop anything that is not seen: where it is on the map ("north-east"), what it is for ("set above the street", "the toll office"), or what happened there before.
+
+## Adding a place
+
+- **A new combat location or building** gets its place on the rebuild, from its own concept: a name, a line (what it is, 5 to 15 words) and its signs (three to five things you can see, with their materials).
+- **Any other place:** add it to its source with the same shape (name, line, signs), or as a written look (20 to 35 words: shape, ground, main material and colours, two or three objects nobody else has, no people, no hour or weather).
+- **Write only what can be drawn:** no lettering, nothing that cannot be seen. Name the materials; with none named a picture comes out plain wood (pt 1647).
+- **Grow the thin groups first:** the faction homes (one line each) and town and road.
 
 ## Where each group comes from
 
 | Group | Source | Written by |
 |---|---|---|
-| Battle locations (360) | each combat location's text concept: name, line, signs, lair, land, rooms (E-0398 `curios/input.json`, [location-concepts](location-concepts/), `v5/src/engine/data/locations.json`) | an Opus writer, one look line each (E-0561) |
-| The fort's buildings and rooms, the fort, around it, the wild near it, town and road, battle land by type | E-0553 `places.jsonl` (from the 50 buildings' concepts and the location types) | Opus writers (E-0553) |
+| Battle locations (360) | each combat location's text concept: name, line, signs, lair, land, rooms (E-0398 `curios/input.json`, [location-concepts](location-concepts/), `v5/src/engine/data/locations.json`) | the concept as written; a look line each by an Opus writer (E-0561) |
+| The fort's buildings and rooms; the fort; around it; the wild near it; town and road; battle land by type | E-0553 `places.jsonl` (from the 50 buildings' concepts and the location types) | Opus writers (E-0553) |
 | Faction homes (9) | `v5/src/engine/data/worldmap.json` landmarks | as written there |
 | Old splash venues | `v6/tools/merc-looks/location-pool.mjs`, those not already here | as written there |
 
-## Growing and changing it
+## Changing it
 
-Edit a source, never this page or `places.json`, then rebuild: `python3 build.py build` in E-0561 (art.md section 11). A new combat location or building gets its place on the rebuild: `python3 build.py write` writes look lines for any location without one. Small groups are grown first (the faction homes, town and road).
+Edit a source, never this page or `places.json`, then rebuild with `python3 build.py build` in E-0561 (art.md section 11). `python3 build.py write` writes look lines (Opus, medium, pt 1707) for any combat location without one.

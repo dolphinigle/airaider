@@ -57,6 +57,7 @@ def write():
     with ThreadPoolExecutor(3) as ex:
         for i, msg in ex.map(run, range(len(parts))): print(i, msg, flush=True)
 
+LETTERING = re.compile(r'\b(signs?|signboards?|sigils?|runes?|glyphs?|labell?ed|labels?|inscri\w+|letter(?:s|ing)?|writing|written|names?|notices?|placards?|price boards?|tally|tallies|ledgers?|seals?|maps?)\b', re.I)
 VENUES_JS = ROOT + '/v6/tools/merc-looks/location-pool.mjs'
 def venues():
     src = open(VENUES_JS).read().split('const adventurer')[0]
@@ -86,7 +87,12 @@ def build():
         if n in names: continue
         P.append({'id': 'venue/' + k, 'group': 'Old splash venues', 'where': 'around', 'name': 'The ' + n, 'material': None, 'inside': None, 'look': v[0].upper() + v[1:] + '.'})
     ids = [p['id'] for p in P]; assert len(ids) == len(set(ids))
-    for p in P: p['family'] = slug(p['name'].removeprefix('The ').removeprefix('the '))  # the variety checker's key: one name, one place
+    for p in P:
+        p['family'] = slug(p['name'].removeprefix('The ').removeprefix('the '))  # the variety checker's key: one name, one place
+        # the prompt's words (D-1103 point 1713: "in general the raw concept is better"): the place's own concept where it has one, else its look
+        p['words'] = f"{p['concept']['line']}; {p['concept']['signs']}" if p.get('concept') else p['look'].rstrip('.')
+        hits = sorted(set(m.lower() for m in LETTERING.findall(p['words'] + ' ' + p['look'])))
+        if hits: p['lettering'] = hits  # words that may draw as writing: say them as blank shapes, or leave them out
     json.dump({'source': 'experiments/E-0561 build.py (D-1103 point 1703); edit the sources or the writer, then rebuild', 'places': P},
               open(ROOT + '/docs/design/places.json', 'w'), ensure_ascii=False, indent=1)
     md(P)
@@ -107,7 +113,9 @@ def md(P):
             out.append(f'\n### {grp} ({len(ps)})\n')
             for p in ps:
                 extra = f" *Holders: {p['holders']}. Spots: {len(p['spots'])} rooms; lair: {p['lair']}.*" if p.get('spots') else ''
-                out.append(f"- **{p['name']}**{' (' + p['material'] + ')' if p.get('material') else ''}: {p['look']}{extra}")
+                words = f" *Prompt words: {p['words']}.*" if p.get('concept') else ''
+                flag = f" ⚠ lettering: {', '.join(p['lettering'])}." if p.get('lettering') else ''
+                out.append(f"- **{p['name']}**{' (' + p['material'] + ')' if p.get('material') else ''}: {p['look']}{words}{extra}{flag}")
     open(ROOT + '/docs/design/places.md', 'w').write('\n'.join(out) + '\n')
 
 if __name__ == '__main__': {'write': write, 'build': build}[sys.argv[1]]()

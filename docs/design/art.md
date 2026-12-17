@@ -88,7 +88,7 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 | # | Line | What it says | Source |
 |---|---|---|---|
 | 1 | Frame | the picture's kind and use, the exact pixel size and aspect ratio, one clear moment read at a glance, the main action in the middle third | E-0547, E-0559 |
-| 2 | Scene | 60 to 130 words: the hour and the place with its own materials; each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
+| 2 | Scene | 60 to 130 words: the hour and the place (its `words` from [places.md](places.md), as they are, pt 1713); each person (gender, race as seen, build, one detail, the face, what the body does); then what is behind | events.md rule 10, pts 1658, 1663 |
 | 3 | People | only the people described; striking attractive adults; dressed for the weather and the work; every face shows what that person feels now | scene-art rule 1 |
 | 4 | Mood | the mood of the place and light; a dark story adds the dark-fantasy staging (bold dynamic pose, deep shadows, one hard light, real danger) | E-0559, E-0560 |
 | 5 | Style | section 2's line, word for word | pts 1654, 1667 |
@@ -98,7 +98,6 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 
 - **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal and two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these.
 - **Light from the place.** One hour, one weather, one light source that fits them; a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
-- **Contrast when the figure would sink into the place** (pts 1709, 1712): when the figure and the place share colours or light (a red-clad fighter in a burning forest), add the contrast line: "Make the people stand out clearly from the place: separate them from it by value and colour, a rim of light along their outlines, the place behind them a step darker and softer than they are." (on a splash, "him" or "her" and "the scene"). A unit's splash may instead take outfit colours chosen against the place's. Only where needed, never on every picture (E-0561 `e1c`, `m1c`, `m1d`).
 - **A story moment, not a pose.** Mood comes from the story first and the mood line second (E-0551); write the most physical instant (pt 1658). People standing and looking read as flat.
 - **Words only.** An attached picture cut fine detail by 40% and got copied (E-0551, pt 1650).
 - **Never "vivid saturated colours" or "flat colour blocks" in an illustration**: they brighten and flatten every scene (E-0551).
