@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
+import { renderBeforeEventFinish as render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
 import { directSplash } from '../../v6/tools/merc-looks/splash-direction.mjs';
 const path = 'v6/tools/thrall-looks/looks.json';
 const previous = JSON.parse(execFileSync('git', ['show', '4e2b9a492:' + path], { encoding: 'utf8', maxBuffer: 16 * 1024 ** 2 }));

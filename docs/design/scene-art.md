@@ -1,8 +1,8 @@
-# Scene art: the one style for every picture that is not a splash or a sprite
+# Scene art and character illustrations
 
 Event pictures, quest (battle location) rooms, the fort's building rooms, and any other scene drawn later use **one art style, in words only**. The designer (D-1103 point 1654, 2026-12-17): "the same artstyle should be recorded btw, we want to use the same thing for like room images for both battle locations and buildings, and other non splashes/sprites when we redo them later."
 
-It does not cover splashes or sprites ([unit-art.md](unit-art.md), [enemy-art.md](enemy-art.md)).
+New merc and thrall splashes use the same style line and light from the setting (point 1676). [Unit art](unit-art.md) governs their poses, layout and delivery, including quiet scenes. Sprite sheets and [enemy art](enemy-art.md) retain their own directions.
 
 **Status: settled for event pictures (point 1667).** The designer: "for event, your style C and the rich detail named materials are both good." The wording below is E-0551's version G: C with the flat wording taken out, rich detail, and the place's materials named. Nothing existing is redrawn yet: the rooms wait for their own redo (FT-108).
 

@@ -1,4 +1,5 @@
 // Render offline art with the live splash and sprite styles (E-0483).
+import { eventFinish } from './event-finish.mjs';
 import { directSplash } from './splash-composition.mjs';
 import { constants, copyFileSync, existsSync, linkSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
@@ -121,7 +122,7 @@ function conciseSheet(spec: ArtSpec, ink: string): string {
   ].join('\n');
 }
 
-export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: string; sheet: string }): { splash: string; sheet: string } {
+export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: string; sheet: string }, finish: 'event' | 'legacy' = 'event'): { splash: string; sheet: string } {
   // The explicit E-0450 comparison arm remains reproducible as an archival preview.
   if (spec._offlineSheetStyle === CONCISE_SHEET_STYLE) {
     const draft = archivedSheetPrompt({ ...spec, gear: kitDescription(spec.gear) });
@@ -135,7 +136,9 @@ export function offlinePrompts(spec: OfflinePromptSpec, equipment?: { splash: st
   const carry = motion === 'worn' ? 'wearing' : motion === 'floating' ? 'accompanied by' : 'carrying';
   const inset = spec._offlineArtLayout === INSET_LAYOUT;
   const base = splashPrompt(spec, inset, equipment?.splash).replace('; carrying empty hands', '; hands empty');
-  const splash = spec._offlineSplashPlan ? directSplash({ splashScene: { plan: spec._offlineSplashPlan } }, base) : base;
+  const staged = spec._offlineSplashPlan ? directSplash({ splashScene: { plan: spec._offlineSplashPlan } }, base) : base;
+  const splash = finish === 'event' && spec._offlineSplashDelivery === 'opaque-panel-v1'
+    ? eventFinish(staged, 'opaque') : staged;
   return {
     splash: motion === 'worn' ? splash.replace(`; carrying ${spec.gear}`, `; wearing ${spec.gear}`) : splash,
     sheet: sheetPrompt({ ...spec, gear }, inset, equipment?.sheet)

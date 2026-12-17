@@ -9,6 +9,12 @@ case "${2:-pair}" in
     sheet) parts=(sheet) ;;
     *) printf 'Expected pair, splash or sheet.\n' >&2; exit 64 ;;
 esac
+# E-0557 keys only the portrait strip before the regular sheet path.
+if [[ "${2:-pair}" != sheet && "$(tail -n 1 "$work/splash-prompt.txt")" == Background:*'#FF00FF'* ]]; then
+    here=$(dirname "$(realpath "$0")")
+    export AIRAIDER_DRAW_PAIR="$(realpath "$0")"
+    exec "$here"/../E-0557-*/draw-opaque.sh "$work" "${2:-pair}"
+fi
 exec 9>>"$work/draw.lock"
 flock -n 9 || exit 75
 unset OPENAI_API_KEY CODEX_API_KEY OPENAI_BASE_URL CODEX_THREAD_ID

@@ -99,7 +99,7 @@ function fullSplashSetting(vignette: string | undefined): string {
 export const OPAQUE_SPLASH = 'opaque-panel-v1';
 export const FULL_SPLASH_BACKGROUND = 'Background: opaque painted scene across the entire left panel, reaching all four edges. Transparent space surrounds and separates the four portraits on the right.';
 
-const SCENE_INK = 'Draw the scene in the same finish as the character: the same crisp dark lineart, flat color blocks, hard-edged cel shadows and saturated color, every object in sharp focus from the foreground to the far wall or horizon, and solid, fully painted color reaching all the way to the top, bottom and left edges of the image and to the cyan line.';
+const LIVE_SPLASH_STYLE = "Style: a polished, high-quality, finished game illustration, richly detailed: textured materials, worn and lived-in surfaces, layered light and shadow, depth behind the figures and small props that tell whose place this is; crisp dark lineart with soft shading, the light and colours fitting this scene's mood, weather and hour, like the key art of a fantasy anime game. No text, letters or numbers anywhere.";
 const FACES_MAGENTA = 'Background: the faces column, everything right of the cyan line, is one plain, flat, pure magenta (#FF00FF) behind the four portraits, and each portrait is enclosed by a continuous, bold, solid near-black outline that separates it from the magenta all the way round; the character, the clothes and the items use no magenta (#FF00FF) and no near-magenta hot pink.';
 
 /** Call 1 of the game's redraw (D-1103 point 1599): a full illustration, edge to edge, left of one cyan line; the four faces on magenta right of it. */
@@ -113,13 +113,11 @@ function fullSplashPrompt(sp: ArtSpec): string {
     ...(sp.furry === 'scales' ? [SCALES] : []),
     'Layout: the image is 1024 by 1024 pixels. The only cyan (#00FFFF) line in it is ONE thin straight vertical separator line running from the top edge to the bottom edge, exactly three quarters of the way across. Left of it, the splash fills its whole part (768 pixels wide, 1024 tall) like a finished poster. Right of it is the faces column (256 pixels wide). Nothing crosses the separator line.',
     `Splash: at full-body distance with the camera near chest height, the character is the large, clear centre of the picture. Show the whole figure from hair, ears or horns to soles, standing a little back in the scene: a clear band of the setting, about a tenth of the picture, lies above the highest point of the figure (raised hands and weapons included) and another of open ground lies below the feet. Keep the face fully visible and turned toward the viewer. Fit the figure, held gear, any companion and effects inside the splash. Pose: ${sp.poses.splash.replace(/[.\s]+$/, '')}.`,
-    `Scene: ${setting}. The splash is set in this place, a complete background behind and around the character, with ground under the feet. ${SCENE_INK}`,
+    `Scene: ${setting}. Paint the setting in fully opaque color to all four edges of the left panel, up to the cyan separator, with ground under the feet. Let the local light reflect from its own materials onto the character.`,
     `Faces: in the right column, four chest-up portraits of the same character stacked top to bottom, each portrait inside an unframed square area about 215 pixels wide in the middle of the column, the shoulders ending inside it, with clear plain magenta on all four sides of every portrait and no lines between them. In each, the whole head with its hair${sp.furry ? ', ears' : ''} and anything on it stays inside its square, with clear empty space above it; the portrait ends at the chest. The head is in three-quarter view, turned about 30 degrees to the right${muzzle}, the eyes looking at the viewer; the head and shoulders move with each expression. The same face, hair, outfit and colors as the splash, in the same style. Top to bottom: 1 neutral: ${f.neutral}; 2 happy and confident: ${f.happy}; 3 serious and angry: ${f.serious}; 4 shocked and flustered, comically: ${f.shocked}.`,
     ragged(sp) ? 'In the splash the clothes are worn exactly as described, no further damage.' : 'In the splash the clothes are whole and undamaged.',
     cap(layers(sp)),
-    NO_TEXT,
-    STYLE,
-    RENDER,
+    LIVE_SPLASH_STYLE,
     FACES_MAGENTA, // AGENTS.md: a keyed background line goes last
   ].join('\n');
 }

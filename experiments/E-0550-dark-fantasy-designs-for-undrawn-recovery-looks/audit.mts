@@ -2,7 +2,7 @@
 import assert from 'node:assert/strict';
 import { execFileSync } from 'node:child_process';
 import { readFileSync, writeFileSync } from 'node:fs';
-import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
+import { renderBeforeEventFinish as render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
 
 const dir = 'v6/tools/thrall-looks/';
 const read = (file: string) => JSON.parse(readFileSync(dir + file, 'utf8'));

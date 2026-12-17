@@ -1,3 +1,4 @@
+import { KEYED_PORTRAITS } from '../merc-looks/event-finish.mjs';
 import { directSplash as retainedSplash } from '../merc-looks/splash-direction.mjs';
 import { directSplash } from '../merc-looks/splash-composition.mjs';
 import { createHash } from 'node:crypto';
@@ -125,14 +126,19 @@ function kinSkin(look: Look) {
   return '';
 }
 
-export function render(look: Look, profile: Profile = false, fullSplash = look.origin === 'new') {
+// Old experiments replay the alpha-portrait prompt that was issued at the time.
+export function renderBeforeEventFinish(look: Look, profile: Profile = false, fullSplash = look.origin === 'new') {
+  return render(look, profile, fullSplash, 'legacy');
+}
+
+export function render(look: Look, profile: Profile = false, fullSplash = look.origin === 'new', finish: 'event' | 'legacy' = 'event') {
   const explicitGear = profile === THRALL_GEAR;
   const spec: OfflinePromptSpec & ReturnType<typeof specFor> & { _offlineThrallPrompt?: typeof THRALL_GEAR } = {
     ...specFor(look), ...(profile ? { _offlineArtLayout: INSET_LAYOUT } : {}),
     ...(explicitGear ? { _offlineThrallPrompt: THRALL_GEAR } : {}),
     ...(fullSplash ? { _offlineSplashDelivery: OPAQUE_SPLASH } : {}),
   };
-  const live = offlinePrompts(spec, explicitGear ? { splash: equipmentFor(look, false), sheet: equipmentFor(look, true) } : undefined);
+  const live = offlinePrompts(spec, explicitGear ? { splash: equipmentFor(look, false), sheet: equipmentFor(look, true) } : undefined, finish);
   // Heavy sets keep their per-cell parts under D-0913.
   const cue = !explicitGear || look.restraint.weight === 'heavy' ? restraintInCell(look.restraint) : '';
   const implement = explicitGear ? spriteKitText(primaryKit(look.spec.gear)) : '';
@@ -182,7 +188,7 @@ export function render(look: Look, profile: Profile = false, fullSplash = look.o
   }
   const prompts = { splash, sheet: lines.join('\n') };
   const background = splash.split('\n').at(-1);
-  const expectedBackground = fullSplash ? background === FULL_SPLASH_BACKGROUND
+  const expectedBackground = fullSplash ? background === (finish === 'event' ? KEYED_PORTRAITS : FULL_SPLASH_BACKGROUND)
     : background?.startsWith('Background: fully transparent');
   if (prompts.splash.includes('Ink and paint:') || !expectedBackground ||
       !lines.at(-3)?.startsWith('Ink and paint:') || !lines.at(-2)?.startsWith('Effects:') ||

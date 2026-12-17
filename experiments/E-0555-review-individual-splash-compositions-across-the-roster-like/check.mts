@@ -3,7 +3,7 @@ import { execFileSync } from 'node:child_process';
 import { readFileSync, readdirSync, writeFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
-import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
+import { renderBeforeEventFinish as render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
 import { directSplash } from '../../v6/tools/merc-looks/splash-composition.mjs';
 import { stageSplashDirections, splashReview } from '../../v6/tools/merc-looks/splash-variety.mjs';
 import { specFor } from '../../v6/tools/merc-looks/prepare.ts';

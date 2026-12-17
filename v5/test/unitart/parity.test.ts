@@ -44,7 +44,7 @@ describe.skipIf(!RAW)('E-0429 v76 prompts, word for word', () => {
   for (const m of MERCS) {
     it(`${m}: the splash and faces prompt`, () => {
       const sp0 = drawn(m);
-      expect(splashLayoutStyle(splashPrompt({ ...sp0, faces: tidy(sp0).faces }))).toBe(splashLayoutStyle(raw(`sep/${m}-v76-prompt.txt`)));
+      expect(splashLayoutStyle(splashPrompt({ ...sp0, faces: tidy(sp0).faces }, true))).toBe(splashLayoutStyle(raw(`sep/${m}-v76-prompt.txt`)));
     });
     it(`${m}: the sheet prompt`, () => {
       expect(withoutReference(pre919(pre1057(sheetPrompt(v76spec(drawn(m), m)))))).toBe(withoutReference(raw(`art/${m}-v76-sheet-prompt.txt`)));
@@ -73,7 +73,10 @@ it('D-1103 point 1599: the splash is a full illustration, its scene solid to the
   expect(line('Splash:')).toContain(posed.poses.splash);
   expect(line('Scene:')).toContain(posed.vignette);
   expect(line('Splash:')).not.toContain(posed.vignette);
-  expect(line('Scene:')).toMatch(/same crisp dark lineart.*sharp focus.*all the way to the top, bottom and left edges/);
+  expect(line('Scene:')).toContain('fully opaque color to all four edges of the left panel');
+  expect(line('Scene:')).toContain('reflect from its own materials onto the character');
+  expect(line('Style:')).toContain('crisp dark lineart with soft shading');
+  expect(splash).not.toMatch(/flat color blocks|cel.shad|dense ink hatching|strong rim light|Ink and paint:/i);
   for (const k of ['Use:', 'Layout:', 'Splash:', 'Scene:', 'Background:']) expect(line(k)).not.toMatch(/transparent|fade|fading|vignette|soft/i); // the words that drew a blurry, half-clear background
   expect(splashPrompt(original)).toContain('the place the pose names, else a place that fits them');
   expect(splash.split('\n').at(-1)).toMatch(/^Background: the faces column.*#FF00FF/);

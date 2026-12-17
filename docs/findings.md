@@ -290,6 +290,7 @@ Rules:
 - **Count splash locations by venue across sibling designs.** All 49 prior descriptions differed yet all staged gladiators in an arena. A separate location field, checks against the setting text and distinct assignment gave 15 locations with no sprite prompt changes. (E-0552)
 - **Compare splash actions across a whole job before drawing.** The gladiator equipment pass reduced 283 splashes to 16 actions before full backgrounds arrived. E-0554 preserves each character's gesture, setting and camera separately and checks final prompt parity with the running worker. (E-0554)
 - **Review splash pictures by table and then by job.** Readers caught the same royal gesture with a mace and a pestle across two different trades. Write the character moment freely and let a second reader compare it against the roster. (E-0555)
+- **Four opaque event-style thrall studies retained the full painting to every edge.** All four fit the card with 0.37–3.35% crop loss. Three still had portrait contact, so check portrait spacing independently before scaling. (E-0557)
 
 ## Doesn't work
 
