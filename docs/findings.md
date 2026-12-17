@@ -286,6 +286,7 @@ Rules:
 - **E-0384's icon recipe (3x3, transparent background, cut on alpha) still gives readable trait icons in one pass.** Ten background icons for $0.03, every object named by a cheap reader at 32 px. (E-0546)
 - **Give a cheap model the whole fact, then the sample telling.** From one partial news line the event cards invented a cause or a result; with the event's one-line fact first, 54 of 54 read right (E-0549)
 - **Check the live service's interpreter path before loading the art worker.** Its imported helpers cache the environment. A successful interactive render still failed under system Node until the service selected Node 22 before startup. (E-0550)
+- **An event picture's mood comes from its story first, the prompt's mood and colour lines second.** Dark stories read tense or dark even with the bright prompt; an ordinary story stayed calm in four versions, a painted gritty style too. 'Vivid saturated colors' and the bright style room lift every scene's brightness (48% against 29%). (E-0551)
 
 ## Doesn't work
 

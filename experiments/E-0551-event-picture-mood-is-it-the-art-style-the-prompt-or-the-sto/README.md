@@ -2,10 +2,10 @@
 id: E-0551
 title: Event picture mood: is it the art style, the prompt or the story
 date: 2026-12-17
-status: running           # planned | running | done | abandoned
-type: lab                 # sim | playtest | lab | judge | research
+status: done
+type: lab
 question: Why do the event pictures read as happy: the art style, the mood words in the prompt, or the stories?
-verdict:                  # one line, filled in when done: the answer
+verdict: The stories make the happy look, not the art style; today's prompt also brightens every scene, so new events take the dark mood and colour lines (B) in the same art style
 decisions: []             # decisions it led to or proposed, e.g. [D-0005]
 commit:                   # the commit or tag of the code it ran on, if any
 ---
@@ -20,12 +20,23 @@ The designer (2026-12-17): "way too many are happy vibes ... for the new ones we
 
 ## Result
 
-The numbers and the key observations. Paste the best samples here, or keep them in `samples/`. Bulk output stays in `raw/` (gitignored).
+Page: https://claude.ai/artifact/81eyBxXDuCGmS2tu2HeV6z. Ratings: `moods.json` (blind, `key.json`); samples in `samples/`.
+
+**The existing 48:** happy 14, cosy 10, tense 10, calm 8, sexy 3, sad 2, cool 1, dark 0. 26 have someone smiling. Of the 14 bad events, 5 read cosy.
+
+| Scene | A today | B dark lines | C no room picture | D painted |
+|---|---|---|---|---|
+| cart (new, dark) | tense | dark | tense | tense |
+| duel (new, dark) | dark | dark | dark | dark |
+| king (new, dark) | tense | dark | dark | dark |
+| prison (existing) | cool | cool | tense | tense |
+| chimney (existing) | calm | calm | calm | calm |
+| mean brightness (HSV value) | 48% | 29% | 27% | 24% |
 
 ## Verdict
 
-What we now believe, in a sentence or two. What it changes, and any decision it proposes.
+The story sets the mood: every dark story read tense or dark with today's prompt, and the ordinary one stayed calm in every version, the painted one too. The prompt comes second: the same scenes are far brighter with today's lines. The art style need not change. Proposed for the new events: dark stories with B's lines. Limits: five scenes, one draw each, one cheap reader a picture.
 
 ## Next
 
-Optional. The follow-up it suggests.
+The designer picks A to D; then sample events in that look.
