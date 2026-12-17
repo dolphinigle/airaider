@@ -57,7 +57,7 @@ Before bulk work, render the actual saved prompt, including any equipment varian
 
 ## 4. The pipeline, step by step
 
-**Blood (D-1103 point 1670, all art):** artistic, never gory: on weapons, clothes, bandages or the ground, never on skin. Skin shows bruises, scars, faint marks or a closed wound, nothing dripping. No dismemberment. A splash or sprite may carry blood on its weapon.
+**Blood (D-1103 points 1670, 1673, all art):** artistic, never "eww": on weapons, clothes or the ground, and lightly on skin (an enemy's blood splashed on a fighter, a cut lip, a scratch). No open flesh, no dripping wounds, no bloody lash marks (faint marks, bruises and scars instead), no dismemberment. A splash or sprite may carry blood on its weapon.
 
 Every step has a working reference in E-0429 (`experiments/E-0429-merc-look-suggested-ai-picked-pose-archetypes-trial/`); the setup is D-1214's v76 round.
 
