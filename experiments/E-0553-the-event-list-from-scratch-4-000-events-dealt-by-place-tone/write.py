@@ -34,6 +34,7 @@ def frame(i):
         p = P.get(t['place']); ppl = '; '.join(f'{x["gender"]}, {x["race"]}' + (f', {x["build"]}' if x.get('build') else '') for x in t['people']) or 'nobody'
         o.append(f'telling {k}: {t["tone"]} | {t["kind"]} | {t["light"]} | {t["frame"]} | {t["cast"]}: {ppl}\n  place {t["place"]}, {p["name"]} ({p["group"]}, {"inside" if p["inside"] else "outside"}): {p["look"]}' + (f'\n  already written here: {"; ".join(used[t["place"]][-10:])}' if used[t['place']] else ''))
     return '\n'.join(o)
+MODEL, EFFORT = 'opus', 'medium'  # the writer (point 1706: medium, the designer's pick over low) (the reader is Opus always)
 BUILD = 'Builds in ordinary words: Hunk = tall and muscular; Bara = big and heavily muscled; Musclegut = strong with a belly; Bear = broad and burly; Chubby = round and soft; Lean = lean; Mature = a fit older man or woman; Slender, Curvy, Athletic as they say; Voluptuous = full-figured; Thick = strong, heavy thighs and hips.'
 def job(name, ids, note=''):  # note: a line for a sample batch only
     f = f'{W}/{name}.jsonl'
@@ -54,7 +55,7 @@ def job(name, ids, note=''):  # note: a line for a sample batch only
             out[i] = e; bad[i] = e['bad']
         return {i: b for i, b in bad.items() if b}
     for n in range(8):  # a usage limit or a lost call: wait and ask again
-        try: text, k = ask(sys_, f'Write these {len(ids)} events.{note}\n\n{body}'); break
+        try: text, k = ask(sys_, model=MODEL, effort=EFFORT, user=f'Write these {len(ids)} events.{note}\n\n{body}'); break
         except Exception as x:
             print(name, 'waits:', str(x)[:160], flush=True); time.sleep(60 * 2 ** min(n, 5))
     else: return
@@ -68,7 +69,7 @@ def job(name, ids, note=''):  # note: a line for a sample batch only
     except Exception as x: print(name, 'reader:', str(x)[:120], flush=True)
     if bad:
         with lock: again = '\n\n'.join(frame(i) + (f'\nyour line: {json.dumps({k: v for k, v in out[i].items() if k != "bad"}, ensure_ascii=False)}' if i in out else '') + '\nFAULTS: ' + '; '.join(b) for i, b in bad.items())
-        try: text, k = ask(sys_, f'These events came back with faults. Write each one again whole, keeping what was good and mending only the faults.\n\n{again}'); tok += k; old = {i: out.get(i) for i in bad}; bad = take(text, list(bad))
+        try: text, k = ask(sys_, model=MODEL, effort=EFFORT, user=f'These events came back with faults. Write each one again whole, keeping what was good and mending only the faults.\n\n{again}'); tok += k; old = {i: out.get(i) for i in bad}; bad = take(text, list(bad))
         except Exception as x: print(name, 'second call:', str(x)[:120], flush=True)
     with lock:
         for e in out.values(): learn(e)
