@@ -61,3 +61,15 @@ M['m3'] = prompt(dict(out='a deep blue silk coat with wide sleeves over a cream 
 os.makedirs(HERE + '/prompts', exist_ok=True)
 for k, v in {**E, **M}.items(): open(f'{HERE}/prompts/{k}.txt', 'w').write(v + '\n')
 print(sorted({**E, **M}))
+
+# Round 3 (D-1103 point 1709): contrast between the figure and the place, allowed when needed, not always.
+CONTRAST_U = 'Make him stand out clearly from the background: separate figure and scene by value and colour, a cool pale rim light tracing his outline against the warm fire, the scene behind him a step darker and softer than he is.'
+CONTRAST_E = 'Make the people stand out clearly from the place: separate them from it by value and colour, a rim of light along their outlines, the place behind them a step darker and softer than they are.'
+R3 = {}
+R3['m1c'] = prompt({**base, 'set': f'At night, in {name(d)}: {look(d)}. The red rift and the burning trees light him from below and behind. {CONTRAST_U}'})
+R3['m1d'] = prompt({**base, 'out': 'a polished steel breastplate over a bare muscular midriff, a pale blue-grey scale skirt, steel greaves, a torn white half-cape',
+                    'sub': base['sub'].replace('dark bronze scales', 'pale silver-green scales'),
+                    'set': f'At night, in {name(d)}: {look(d)}. The red rift and the burning trees light him from below and behind.'})
+R3['e1c'] = E['e1a'].replace(f'\n\n{G}', f' {CONTRAST_E}\n\n{G}')
+for k, v in R3.items(): open(f'{HERE}/prompts/{k}.txt', 'w').write(v + '\n')
+print(sorted(R3))

@@ -60,4 +60,17 @@ A zero-context Opus read (medium) before drawing flagged, in the place lines: "r
 - Events are 1536 × 1024; splashes are 1254 square, with the faces column about 41% magenta and none on the painted panel; all fully opaque.
 - Code checks only: no vision read, since no function needs one (art.md section 7).
 - The pictures are in the "Places in use" section of the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page; sources in `raw/pics/`.
-- **Waiting on the designer:** A or B, and whether the thin lines (faction homes, old venues) are enough. That answer sets the writing style for the place lines.
+- **The designer's read (D-1103 point 1709):** A and B are about the same; the house bridge (e4) is "very very good"; overall good. The burning forest splash lacks contrast between the unit and the place. So the place lines stay as written, and contrast is allowed when needed, not always.
+
+## Round 3: the contrast demo (2026-12-17, point 1709)
+
+Three more on the same call, all drawn in 77 to 96 s, no refusal, sizes and layout right:
+- `m1c`: m1a's prompt plus a contrast line (a cool pale rim light tracing the outline against the warm fire, the scene a step darker and softer);
+- `m1d`: no line, outfit and scale colours chosen against the place's (steel, pale blue-grey, white, silver-green against red fire);
+- `e1c`: e1a plus the event contrast line.
+
+They are on the samples page, "Contrast demo". The rule went into art.md section 5: use it when the figure and the place share colours or light; never on every picture. Waiting on the designer's pick between the line and the colours.
+
+## Verdict (round 2 and 3)
+
+Places draw well from plain concrete words. The written look line and its raw concept drew about the same, so the lines stay as written. What spoils a place is words that cannot be shown, or that read as lettering. Contrast between figure and place is a per-picture tool.

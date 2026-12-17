@@ -98,6 +98,7 @@ The house look is section 2's illustration line (splashes, scenes) or the flat c
 
 - **Materials and objects nobody else has.** Name the place's stone, tile, cloth or metal and two or three props that say whose place it is; with nothing named the picture comes out plain wood (pt 1647). The [place list](places.md) gives each place these.
 - **Light from the place.** One hour, one weather, one light source that fits them; a hard key light cutting the figures out of the dark makes the drama (pt 1645, E-0559).
+- **Contrast when the figure would sink into the place** (pt 1709): when the figure and the place share colours or light (a red-clad fighter in a burning forest), separate them by value and colour: a rim light, the place a step darker and softer, or outfit colours chosen against the place's. Only where needed, never on every picture.
 - **A story moment, not a pose.** Mood comes from the story first and the mood line second (E-0551); write the most physical instant (pt 1658). People standing and looking read as flat.
 - **Words only.** An attached picture cut fine detail by 40% and got copied (E-0551, pt 1650).
 - **Never "vivid saturated colours" or "flat colour blocks" in an illustration**: they brighten and flatten every scene (E-0551).
