@@ -26,8 +26,9 @@ def tier(r):
 
 # The events that mark the company's growing fame
 Each time the company becomes better known, that week's event shows it and brings a gift. These 38 all happen in one land: {LAND[r]}. Two are written for each level of fame, and a game shows one of them, so a pair must be two different incidents. There is no {{A}} here: say "we", "our company", "one of our mercs".
-- **Show how famous we are by what people do,** by the level given; never name the level. At the low ones nobody knows us.
-- **The gift comes out of the story** and the text says it plainly.
+- **The gift comes BECAUSE our fame grew** (the designer, 2026-12-18: "less specific i think and more about how we got something BECUASE our fame increase"): somebody gives it, sends it or comes to us because of what they now know of us, and the text says so plainly ("they had heard of the company in the fort", "our name was enough"). The story is that link, simply told: who heard of us, what they heard, and why it made them give or come. Never a long chain of chance (a bear dug it up, then somebody mentioned our name).
+- **Show how famous we are by what people do,** by the level given; never name the level. At the low ones only a few have heard of us.
+- **Keep the gift general** (D-1103 point 1696): the game rolls who joins, which relic, which prisoner, so the story never gives the newcomer a trade, a weapon, a past or a look, and a relic is named by its kind at most.
 - The first person of the frame belongs to this land and its people; find a different spot of this land for each (a hall, a ford, a market, a shrine, a wreck, a pass...), with its own materials, never the fort's gate twice.
 - `was` is the old story. Make a new one; keep an old idea only where it is really good. The weather and season belong to the land.''' + OUT % 'the text, 20-45 words', [x['id'] for x in xs], '\n'.join(out), None
 def fixed(_):
