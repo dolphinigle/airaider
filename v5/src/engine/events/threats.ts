@@ -104,6 +104,7 @@ export function threatStart(s: GameState, ev: GameEvent[]): void {
     s.quest.board.push(q);
     announce(s, q, ev);
   }
+  for (const q of s.quest.board) if (q.threat?.kind === 'raid' && q.threat.due === w) warnDue(s, q, ev);
   if (escaped && !held.length) { const e = (st.log ?? []).find(x => x.id === ESCAPE && x.paper === w); if (e) e.gave = 'Nobody was held any more: nothing came of it.'; }
   s.rng = main;
 }
@@ -127,6 +128,20 @@ function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
   const told = DEBT_TOLD[hash(`${s.seed}:${s.week}:debt:${f!.id}`) % DEBT_TOLD.length]!.replace(/\{f\}/g, f!.name);
   const gave = `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
   postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line: told, gave, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id, pic: `KE-DEBT-${f.id}-t1` } : {}) }, ev);
+}
+/** The designer (2026-12-17): "when raider at the gate is at its deadline week, this event should warn you about it. it has no effect just
+ *  a warning", "just one event per faction is fine": one 1★ notice per raider kind, the week its card is due, with the raid's own picture. */
+const RAID_DUE: Readonly<Record<string, [string, string]>> = {
+  Bandits: ['Bandit Fires on the Ridge', "The bandits' campfires burn on the ridge above the fort. They will come at the gate this week unless we ride out first."],
+  Slavers: ["The Slavers' Wagons", "The slavers' cage wagons are camped an hour from the gate, chains piled ready. They mean to come this week."],
+  Soldiers: ['Ladders on the Road', 'The rogue soldiers have built their ladders and drawn up on the road. They march on the gate this week.'],
+  Tribesmen: ['War Drums at Dusk', "The tribal raiders' drums began at dusk and have not stopped. Their warriors will be at our walls this week."],
+  Beasts: ['Tracks at the Wall', 'Every morning the tracks around the wall come closer to the gate. The beasts will come in force this week.'],
+};
+function warnDue(s: GameState, q: Quest, ev: GameEvent[]): void {
+  const r = q.threat!.raiders ?? 'Bandits', [title, line] = RAID_DUE[r] ?? RAID_DUE.Bandits!, P_ = POSTS.raidDue;
+  const pic = (s.events.log ?? []).find(x => x.id === POSTS.raid.id && x.deals?.includes(q.id))?.pic;
+  postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title, line, gave: `Their attack ("${q.title}") is due this week: its last chance.`, good: false, start: true, deals: [q.id], ...(pic ? { pic } : {}) }, ev);
 }
 /** D-1103 point 1621: the debt collectors' arrival, told several ways (the facts follow). */
 const DEBT_TOLD = [

@@ -265,6 +265,7 @@ export const POSTS = {
   raid: { id: 'threat.raid', title: 'Raiders Sighted', class: 'headline' as EventClass, star: 3 },
   debt: { id: 'threat.debt', title: 'Debt Collectors', class: 'headline' as EventClass, star: 3 },
   raided: { id: 'threat.raided', title: 'Raided', class: 'headline' as EventClass, star: 3 },
+  raidDue: { id: 'threat.raidDue', title: 'Raiders at the Gate', class: 'notice' as EventClass, star: 1 }, // the designer 2026-12-17: the raid's deadline week warns, no effect
   standing: { id: 'faction.standing', title: 'New standing', class: 'notice' as EventClass, star: 1 },
   out: { id: 'faction.out', title: 'Out of favour', class: 'notice' as EventClass, star: 1 },
   inDebt: { id: 'faction.debt', title: 'In debt', class: 'headline' as EventClass, star: 3 },
