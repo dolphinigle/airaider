@@ -2,7 +2,7 @@
 
 Every picture in the game follows this page: the finishes, the rules for every picture, the general variety rules, and how art is made and checked. Each kind of art has its own page for what is particular to it (table below). Older pages, sections and records point here (D-1103 point 1689, 2026-12-17: "One is the general artstyle document, that links to how to design unit splashes/sprites, event images, room images, icons, etc").
 
-Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-). A rule marked *Claude's* is a reading or number the designer has not ruled on. The designer is revisiting every restriction (pt 1692); the list and its status are on the art samples page and in [unit art section 11](unit-art.md#11-restrictions-under-review).
+Sources are cited in brackets: D-records, D-1103 points ("pt"), experiments (E-). A rule marked *Claude's* is a reading or number the designer has not ruled on. The designer is revisiting every restriction (pt 1692); the list and its status are on the [Art rules and samples](https://claude.ai/artifact/KqXMb5uVZmovBeFAFXgkHR) page and in [unit art section 11](unit-art.md#11-restrictions-under-review).
 
 ## 1. The kinds of art and their pages
 
