@@ -119,14 +119,14 @@ function announce(s: GameState, q: Quest, ev: GameEvent[]): void {
   const f = t.faction ? FACTION[t.faction] : undefined, P_ = t.kind === 'raid' ? POSTS.raid : POSTS.debt;
   if (t.kind === 'raid') {
     // D-1103 point 1594: the raid's headline is one of its raiders' raid events: its title, a news line, its picture, what drew it
-    const h = raidHeadline(s, t.raiders ?? 'Bandits'), line = `${h.news} Their attack is on the board ("${q.title}"), ${stakes}.`;
-    postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: h.title, line, good: false, start: true, deals: [q.id], pic: h.pic, ...(h.why ? { why: h.why } : {}) }, ev);
+    const h = raidHeadline(s, t.raiders ?? 'Bandits'), gave = `Their attack is on the board ("${q.title}"), ${stakes}.`; // point 1639: the story alone in the line, the stakes its chips (paper.ts threatChips)
+    postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: h.title, line: h.news, gave, good: false, start: true, deals: [q.id], pic: h.pic, ...(h.why ? { why: h.why } : {}) }, ev);
     return;
   }
   // D-1103 point 1621: told three ways (by the raid), its picture the faction's
   const told = DEBT_TOLD[hash(`${s.seed}:${s.week}:debt:${f!.id}`) % DEBT_TOLD.length]!.replace(/\{f\}/g, f!.name);
-  const line = `${told} ${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
-  postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id, pic: `KE-DEBT-${f.id}-t1` } : {}) }, ev);
+  const gave = `${f!.name} wants its debt (favour ${Math.round(favour(s, f!.id))}) and sends soldiers to the fort to collect, to be fought in the hold. Their attack is on the board ("${q.title}")${q.faction?.weird ? ', with their own weird mod' : ''}, ${stakes}.`;
+  postEvent(s, { id: P_.id, poster: 'threats', class: P_.class, star: P_.star, title: f ? `${P_.title} from ${f.name}` : P_.title, line: told, gave, good: false, start: true, deals: [q.id], ...(f ? { faction: f.id, pic: `KE-DEBT-${f.id}-t1` } : {}) }, ev);
 }
 /** D-1103 point 1621: the debt collectors' arrival, told several ways (the facts follow). */
 const DEBT_TOLD = [
@@ -174,8 +174,9 @@ function land(s: GameState, q: Quest, lost: boolean, ev: GameEvent[]): string {
   s.gold -= taken;
   for (const m of s.roster.mercs) giveMoodlet(m, 'raided', s.week + 1, points); // felt from next week, when its headline is read (in full once, as D-1123's leaving moodlets)
   const who = t.kind === 'debt' ? `The debt collectors of ${FACTION[t.faction!]?.name ?? t.faction}` : 'The raiders';
-  const line = `${who} ${lost ? 'beat the squad sent against them' : 'came unopposed'} and took ${short ? `all the company held, ${Math.round(taken)} gold of the ${want} they came for` : `${taken} gold`}. Everyone is ${k.label} (−${Math.abs(points)} Morale points${short ? ', the company was left bare' : ''}, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`;
-  postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line, good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
+  const how = lost ? 'beat the squad sent against them' : 'came unopposed', what = short ? `all the company held, ${Math.round(taken)} gold of the ${want} they came for` : `${taken} gold`;
+  const felt = `Everyone is ${k.label} (−${Math.abs(points)} Morale points${short ? ', the company was left bare' : ''}, fading over ${k.weeks} weeks).${t.kind === 'debt' ? ' The debt stays.' : ''}`, line = `${who} ${how} and took ${what}. ${felt}`;
+  postEvent(s, { id: POSTS.raided.id, poster: 'threats', class: POSTS.raided.class, star: POSTS.raided.star, title: POSTS.raided.title, line: `${who} ${how} and took ${what}.`, gave: felt, gaves: [`−${Math.round(taken)} gold`, `Everyone: ${k.label} (−${Math.abs(points)} Morale points, ${k.weeks} weeks)`], good: false, ...(t.faction ? { faction: t.faction } : {}) }, ev);
   return line;
 }
 

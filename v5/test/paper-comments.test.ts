@@ -101,7 +101,7 @@ describe('D-1187: the paper\'s view data (the gamified screen)', () => {
     expect(shaft.staff).toEqual([s.roster.mercs[1]!.id]);
     expect(shaft.stock).toEqual([{ good: 'stone', n: 0 }]);
     expect(v.thisWeek.find(c => c.name === 'Winter')!.chips.map(c => c.text)).toEqual(["Farm food −100%", 'Market food ×2', '3 wk']);
-    expect(v.coming.find(c => c.title === 'Blizzard')!.chips!.map(c => c.text)).toEqual(['quests in the north (tundra, taiga)', 'Foes +25%', 'Rewards +25%', '1 wk']);
+    expect(v.coming.find(c => c.title === 'Blizzard')!.chips!.map(c => c.text)).toEqual(['Quests in the north', 'Foes +25%', 'Rewards +25%', '1 wk']);
     expect(v.notices).toEqual([]);
     expect(v.company).toEqual([]);
   });

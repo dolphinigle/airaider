@@ -201,10 +201,10 @@ describe('D-1103 point 1551: no moment of the week with the list on', () => {
 
 // D-1103 point 1558 (the designer: "event effect should be images, e.g., +129 [herbs] etc")
 describe('D-1103 point 1558: a list event\'s effects as chips with pictures', () => {
-  it('a good its picture and the amount, gold its coin, any other row its words', async () => {
+  it('a good its picture and the amount, gold its coin, an item its icon', async () => {
     const { gaveChips } = await import('../src/engine/events/banner');
-    const chips = gaveChips({ id: 'x', week: 1, title: 'x', line: 'x', star: 1, good: true, gaves: ['+129 herbs, −3 wood (the stores)', '+50 gold', 'lost: a Healing potion'] } as never);
-    expect(chips.map(c => [c.good ?? c.icon, c.text, c.tone])).toEqual([['herbs', '+129', 'good'], ['wood', '−3', 'bad'], [chips[2]!.icon, '+50', 'good'], ['⚠️', 'Lost: a Healing potion', 'bad']]);
+    const chips = gaveChips({ id: 'x', week: 1, title: 'x', line: 'x', star: 1, good: true, gaves: ['+129 herbs, −3 wood (the stores)', '+50 gold', 'lost: Healing potion 1★'] } as never);
+    expect(chips.map(c => [c.good ?? c.icon, c.text, c.tone])).toEqual([['herbs', '+129', 'good'], ['wood', '−3', 'bad'], [chips[2]!.icon, '+50', 'good'], ['🧪', '−1 Healing potion 1★', 'bad']]);
   });
 });
 

@@ -75,7 +75,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     expect(s.gold).toBe(1000 - RAIDED_TAKE);
     const raided = posts(s, /^threat\.raided$/);
     expect(raided.map(e => [e.class, e.star, e.title, e.good, e.paper])).toEqual([['headline', 3, 'Raided', false, 16]]);
-    expect(raided[0]!.line).toBe(RAIDED_LINE);
+    expect(`${raided[0]!.line} ${raided[0]!.gave}`).toBe(RAIDED_LINE);
     for (const m of s.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')).toEqual({ kind: 'raided', points: -10, week: 16, weeks: 8 }); // felt from next week, its headline's
     // fading evenly: none the week it lands, −10 the next (the paper's), −5 four weeks on, gone after eight
     const m = s.roster.mercs[0]!;
@@ -83,7 +83,7 @@ describe('D-1127 threats: the raid clock and the card (points 481-487)', () => {
     // D-1166: a poor company loses what it holds, never into debt, and is Raided at −20
     const p = raidReady(3, 12); threatStart(p, []); p.gold = 20; p.week = 15; eventsWeek(p, [], []); // D-1153: 20 held, under the 2x take (42)
     expect(p.gold).toBe(0);
-    expect(posts(p, /^threat\.raided$/)[0]!.line).toBe(`The raiders came unopposed and took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−20 Morale points, the company was left bare, fading over 8 weeks).`);
+    expect(posts(p, /^threat\.raided$/).map(e => `${e.line} ${e.gave}`)[0]).toBe(`The raiders came unopposed and took all the company held, 20 gold of the ${RAIDED_TAKE} they came for. Everyone is Raided (−20 Morale points, the company was left bare, fading over 8 weeks).`);
     for (const m of p.roster.mercs) expect(m.moodlets?.find(x => x.kind === 'raided')?.points).toBe(-20);
   });
   it('sent on: lost, it lands at once; won, it pays as usual and nothing lands', () => {

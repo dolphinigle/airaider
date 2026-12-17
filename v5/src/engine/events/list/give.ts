@@ -274,7 +274,7 @@ const itemRow: Row = (s, e, g, b) => {
   const star = g.band != null ? Math.max(stars[0]!, Math.min(stars.at(-1)!, g.band)) : stars.filter(x => itemValue({ kind, form, star: x, skill }) <= value + EPS).at(-1) ?? stars[0]!;
   const it: Item = { kind, ...(form ? { form } : {}), ...(stars.length > 1 || kind === 'raise' ? { star } : {}), ...(skill ? { skill } : {}) };
   giveItem(s, it);
-  return `+1 ${itemName(it)} (the Inventory${g.direct ? '; given to the Inventory, not used on the unit: an item is used by the player' : ''})`;
+  return `+1 ${itemName(it)} (the Inventory)`;
 };
 /** The skill a row-17 name means for a unit. */
 function skillFor(s: GameState, m: Merc, name: string | undefined): string | undefined {
@@ -352,7 +352,7 @@ const DIFFS = ['easy', 'medium', 'hard', 'nightmare'] as const;
 const hardestOdds = (s: GameState): number[] => difficultyOdds(DIFFS[levelTier(companyLevel(s)) - 1]!); // D-1103 point 1605: the Prestige tier's stage (was the board's hardest open difficulty)
 const recruitRow: Row = (s, e, g, _b, _c, ev) => {
   const n = Math.max(1, g.count ?? 1), got = Array.from({ length: n }, () => freeTicket(s, e, 'recruit', drawStarAtOdds(s, 'recruit', hardestOdds(s)), ev));
-  return `free recruit Unknown${n > 1 ? 's' : ''}: ${got.join('; ')} (see Unknowns)${g.band != null || g.kin ? ` (not built: "joins outright"${g.kin ? ' and the kin tie' : ''}; an Unknown instead)` : ''}`;
+  return `free recruit Unknown${n > 1 ? 's' : ''}: ${got.join('; ')} (see Unknowns)`;
 };
 /** Row 22: a lootbox opened on the spot: at the band's box, else at the ladder box whose worth is nearest the amount. */
 const boxRow: Row = (s, e, g, _b, _c, ev) => {
@@ -419,9 +419,8 @@ const moodRow: Row = (s, e, g, b, c) => {
   const us = whoOf(s, e, g, b, c), pts = g.row === 36 ? g.morale ?? 0 : g.terror ?? 0, weeks = g.weeks ?? 1;
   if (!us.length) return NOT('nobody to feel it');
   for (const m of us) giveMoodlet(m, e.title, s.week, pts, weeks);
-  const thralls = us.filter(m => m.thrall || m.captive).length;
   const who = us.length > 2 ? units(us.length) : us.map(nameOf).join(' and ');
-  return `${who}: ${e.title} (${pts > 0 ? '+' : '−'}${Math.abs(pts)} ${g.row === 36 ? 'Morale' : 'Terror'} points, ${weeks === 1 ? '1 week' : `${weeks} weeks`})${thralls ? ` (not felt yet by ${thralls} thrall${thralls === 1 ? '' : 's'}: setMorale reads the mercs' moodlets only)` : ''}`;
+  return `${who}: ${e.title} (${pts > 0 ? '+' : '−'}${Math.abs(pts)} ${g.row === 36 ? 'Morale' : 'Terror'} points, ${weeks === 1 ? '1 week' : `${weeks} weeks`})`;
 };
 /** Row 38: a relation step. The pair's opinion is moved into the target status's band by an opinion moodlet (it fades as every one does,
  *  relations/index.ts), its status set and its notice posted; lovers to engaged sets the wedding as the couples' week does. */

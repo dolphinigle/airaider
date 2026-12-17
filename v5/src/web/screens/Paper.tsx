@@ -17,6 +17,8 @@ import type { PaperCondition, PaperItem } from '../../engine/events/paper';
 import type { EventChip } from '../../engine/events/banner';
 import { Chip, PortraitCard, useUnitCard } from '../kit';
 import { GoodIcon } from '../GoodIcon';
+import { SkillIcon } from '../SkillIcon';
+import { Face } from '../ui';
 import './results.css';
 import './paper.css';
 
@@ -61,7 +63,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             <div className="pp-hero-foot">
               <p className="pp-hero-line">{f.line}</p>
               {f.why && <p className="pp-why" data-testid="paper-why"><b>Why:</b> {f.why}</p>}
-              <Chips chips={f.chips} size="md" />
+              <Chips s={s} chips={f.chips} size="md" />
               {path && <button type="button" className="btn go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button>}
             </div>
             {f.comment && <Says s={s} c={f.comment} good={f.good !== false} />}
@@ -79,8 +81,8 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
             return (
               <article key={k} className={`pp-card pp-head ${f.good === false ? 'bad' : 'good'}${k === 0 ? ' lead' : ''}`} data-testid="pp-headline" data-card={`head-${k}`} style={at()}>
                 <h3 className="pp-ch"><span className="pp-cic" aria-hidden="true">{ICON_OF(f)}</span><span className="pp-ct">{f.title}</span><span className="pp-star">{STAR(f.star)}</span></h3>
-                <Chips chips={f.chips} />
-                <p className="pp-line">{f.line}{f.gave ? ` ${f.gave}` : ''}</p>
+                <Chips s={s} chips={f.chips} />
+                <p className="pp-line">{f.line}{f.gave && !f.chips.length ? ` ${f.gave}` : ''}</p>
                 {f.why && <p className="pp-why" data-testid="paper-why"><b>Why:</b> {f.why}</p>}
                 {/* D-1150 (point 634): the Go ▸ the event banner offered, to the screen its answer points at */}
                 {path && <button type="button" className="btn small go pp-go" data-testid="paper-go" onClick={() => { for (const c of path) act(c.cmd); }}>Go ▸</button>}
@@ -96,7 +98,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
                 <li key={k} className={`pp-tile ${n.good === false ? 'bad' : 'good'}`} data-testid="paper-news">
                   {/* D-1147: a solo moment shows its merc with a thought bubble */}
                   {one.length ? <MomentScene units={one} good={n.good !== false} marks={[soloMark(n.id)]} speed={speed} small testid="paper-solo-scene" /> : n.pic ? <EventPic pic={n.pic} good={n.good !== false} icon={ICON_OF(n)} small /> : <span className="pp-tic" aria-hidden="true">{ICON_OF(n)}</span>}
-                  <span className="pp-tbody"><b className="pp-tt">{n.title}</b><Chips chips={n.chips} /><span className="pp-line">{n.line}{n.gave && !n.id.startsWith('solo.') ? ` ${n.gave}` : ''}</span>{n.why && <span className="pp-why" data-testid="paper-why"><b>Why:</b> {n.why}</span>}</span>
+                  <span className="pp-tbody"><b className="pp-tt">{n.title}</b><Chips s={s} chips={n.chips} /><span className="pp-line">{n.line}{n.gave && !n.chips.length ? ` ${n.gave}` : ''}</span>{n.why && <span className="pp-why" data-testid="paper-why"><b>Why:</b> {n.why}</span>}</span>
                 </li>
               );
             })}</ul>
@@ -127,7 +129,7 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
               <li key={k} className={`pp-row${c.bad ? ' bad' : ''}`}>
                 <span className="pp-when"><b>W{c.week}</b><span>{c.in === 1 ? 'next week' : `in ${c.in} wk`}</span></span>
                 <span className="pp-tic" aria-hidden="true">{AHEAD_ICON[c.kind] ?? (c.bad ? '⚠️' : '✨')}</span>
-                <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
+                <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips s={s} chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
               </li>
             ))}</ul> : <p className="note">Nothing announced for the next weeks.</p>}
           </div>
@@ -153,8 +155,13 @@ export function Paper({ s, cs, send, act, prefs }: ScreenProps) {
 }
 
 /** D-1187: an item's chips (the engine's EventChip: a good's picture, else its icon; the tone its colour). */
-export function Chips({ chips, size = 'sm' }: { chips: EventChip[]; size?: 'sm' | 'md' }) {
-  return chips.length ? <span className="pp-chips">{chips.map((c, k) => <Chip key={k} size={size} icon={c.good ? <GoodIcon good={c.good} /> : c.icon} text={c.text} tone={c.tone === 'bad' ? 'bad' : 'ok'} />)}</span> : null;
+export function Chips({ s, chips, size = 'sm' }: { s: GameState; chips: EventChip[]; size?: 'sm' | 'md' }) {
+  // D-1103 point 1639: who it lands on first (faces, or a group's count), then the thing's own picture, then the amount
+  const icon = (c: EventChip) => <>
+    {(c.units ?? []).map(id => <Face key={id} m={unitById(s, id)} />)}{c.crowd && <span className="pp-crowd">👥{c.crowd === 'all' ? '' : <b>{c.crowd}</b>}</span>}
+    {c.good ? <GoodIcon good={c.good} /> : c.faction && FACTION[c.faction] ? <Banner f={FACTION[c.faction]!} size={14} /> : <>{c.icon}{c.skill && <SkillIcon skill={c.skill} />}</>}
+  </>;
+  return chips.length ? <span className="pp-chips">{chips.map((c, k) => <Chip key={k} size={size} icon={icon(c)} text={c.text} tone={c.tone === 'bad' ? 'bad' : 'ok'} />)}</span> : null;
 }
 
 /** D-1187: a condition in force: ▲/▼ and its name, the effect and weeks left as chips, its answer as faces (who works it) and goods (the
@@ -166,7 +173,7 @@ function CondRow2({ s, c }: { s: ScreenProps['s']; c: PaperCondition }) {
       <span className="pp-tic" aria-hidden="true">{c.good ? '▲' : '▼'}</span>
       <span className="pp-tbody">
         <b className="pp-tt">{c.name}</b>
-        <Chips chips={c.chips} />
+        <Chips s={s} chips={c.chips} />
         {data ? <span className="pp-answer">
           {c.staff && (staff.length ? <span className="wr-hand">{staff.map(m => <span key={m.id} className="wr-fwho" {...cardPress(() => card.openUnit(m.id))}><PortraitCard m={m} size="xs" level={false} tip={[m.name]} /></span>)}</span> : <Chip size="sm" icon="👷" text="nobody works it" tone="bad" />)}
           {staff.length > 0 && <span className="pp-names">{staff.map(m => m.name).join(', ')}</span>}

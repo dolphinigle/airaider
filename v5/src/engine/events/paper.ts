@@ -6,7 +6,7 @@
 // past weeks with their headline from the chronicle, the announced events and the long conditions' spans.
 
 import { P } from '../params';
-import type { GameState, PostedEvent } from '../types';
+import type { GameState, PostedEvent, Quest } from '../types';
 import { FOOD_GOODS, dateShort, dateText, isHalt, nextHalt, seasonAt, yearOf, yearWeek } from '../calendar';
 import { FACTION } from '../data/factions';
 import { NEED_BUILDING } from '../data';
@@ -75,9 +75,14 @@ function itemChips(s: GameState, e: PostedEvent): EventChip[] {
     return [{ icon: '🙂', text: `${k.points > 0 ? '+' : '−'}${Math.abs(k.points)} Morale`, tone }, { icon: '📅', text: k.weeks ? `${k.weeks} wk` : 'while it lasts', tone }];
   }
   const q = e.deals?.length ? s.quest.board.find(x => x.id === e.deals![0] && x.threat) : undefined, t = q?.threat;
-  if (q && t) return [{ icon: '⚔️', text: 'camp on the board', tone: 'bad' }, { icon: '📅', text: `by W${t.due}`, tone: 'bad' },
-    ...(t.kind === 'escape' ? [] : [{ icon: '🪙', text: `−${raidTake(q)} if lost`, tone: 'bad' as const }, { icon: '🙂', text: `−${Math.abs(P.moodlets.kinds.raided!.points)} Morale if lost`, tone: 'bad' as const }])];
+  if (q && t) return threatChips(q);
   return postChips(s, e);
+}
+/** D-1103 point 1639: a threat as chips (the paper's, its card's on the board): its last week, then what is lost if it is left or lost. */
+export function threatChips(q: Quest): EventChip[] {
+  const t = q.threat!, c = (icon: string, text: string): EventChip => ({ icon, text, tone: 'bad' });
+  return [c('⚔️', t.kind === 'escape' ? `Catch by W${t.due}` : `${t.kind === 'raid' ? 'Raid' : 'Debt'}: fight by W${t.due}`), c('💀', 'If lost:'), ...(t.kind === 'escape' ? [{ ...c('🏃', 'gone for good'), ...(t.unit ? { units: [t.unit] } : {}) }]
+    : [c('🪙', `−${raidTake(q)}`), { ...c('🙁', `−${Math.abs(P.moodlets.kinds.raided!.points)}`), crowd: 'all' }])];
 }
 /** D-1187: the answer's facts as data: who works the building and its goods in stock; the building serving a need and its goods; the food in stock in winter. */
 function answerParts(s: GameState, c: ConditionView): Pick<PaperCondition, 'staff' | 'stock' | 'by'> {
@@ -150,6 +155,7 @@ function comingAt(s: GameState, wk: number): PaperComing[] {
   for (const q of s.quest.board) if (q.threat && q.stands === wk) {
     const star = q.threat.kind === 'escape' ? EVENT_BY_ID[ESCAPE]?.star : POSTS[q.threat.kind].star;
     at('threat', `Deadline: ${q.title}`, threatStakes(s, q).replace(/^if left by [^:]*: /, 'if left or lost: '), true, star);
+    out.at(-1)!.chips = threatChips(q);
   }
   for (const p of Object.values(s.relations?.pairs ?? {})) if (p.romance === 'engaged' && p.wedding === wk) at('wedding', `The wedding of ${nameOf(s, p.a)} and ${nameOf(s, p.b)}`, 'both: Got married; everyone else: At the wedding', false);
   for (const r of relationsOf(s)) {

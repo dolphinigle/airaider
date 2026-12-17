@@ -26,7 +26,9 @@ import {
 import { useEstimate } from '../estimate';
 import { choices, onStall, stallCost } from '../../engine/index'; // D-1103 point 1315
 import { answersWeird, broughtBy, factionOf, factionsOpen, favourWords, questWar, weirdMerc, weirdNeeds, weirdText } from '../../engine/index'; // D-1124
-import { dueText, threatLine } from '../../engine/events'; // D-1127
+import { dueText } from '../../engine/events'; // D-1127
+import { threatChips } from '../../engine/events/paper';
+import { Chips } from './Paper';
 import { KIND_ICON, MOD_ICON, TYPE_ICON, PROPS, byId, findChoice, foeTypeImg, pct, subtypeImg, typeImg } from '../look';
 import { GoodIcon } from '../GoodIcon';
 import { StarRow } from '../icons';
@@ -141,7 +143,7 @@ function Flags({ s, q }: { s: GameState; q: Quest }) {
     // D-1103 point 1339 (the designer: "quests that originates from conflicts should be marked"): a quest one side of a conflict deals, its two sides named
     war ? <Flag key="war" tone="bad" testid="conflict-mark" tipLines={[`${war.shape}: ${war.client.name} against ${war.foe.name}`, `taking ${war.client.name}'s side`, `a win: ${favourWords(q.faction!)}`]}>⚔️ {war.shape} · vs {war.foe.name}</Flag> : null,
     eventMods(q) ? <Flag key="ev" tone="event" testid="event-mods" tipLines={[eventMods(q)!.names, `this week's events: ${eventMods(q)!.parts.join(', ')}`]}>📣 {eventMods(q)!.names} · {eventMods(q)!.parts.join(' · ')}</Flag> : null,
-    q.threat ? <Flag key="t" tone="bad" testid="threat" tipLines={[threatLine(s, q)]}>Threat · {dueText(s, q)}</Flag> : null,
+    q.threat ? <Flag key="t" tone="bad" testid="threat" tipLines={['One try', ...threatChips(q).map(c => c.text).filter(x => /^−|gone/.test(x)).map((x, k) => `if left or lost: ${x}${k ? ' Morale, everyone' : /^−/.test(x) ? ' gold' : ''}`)]}>Threat · {dueText(s, q)}</Flag> : null,
     el ? <Flag key="e" tone="bad" testid="elite" tipLines={[`${el.mod}: ${el.text}`, `${el.softener} (${el.who}) answers it: ${el.answered}`]}>{el.mod}</Flag> : null,
     w ? <Flag key="w" tone="gold" testid="weird-mod" tipLines={['Weird mod', weirdText(w)]}>{w.kind === 'skill' ? <SkillIcon skill={w.skill} /> : null}{weirdNeeds(w).replace(/^needs: /, 'Needs ')}</Flag> : null,
     q.stands != null && !q.threat ? <Flag key="n" tone="dark" testid="stays" tipLines={['Stays on the board', `up to ${P.quest.nightmareWeeks} weeks: ${weeksText(s, q)}`, 'One try: a new one the week after a squad is sent, won or lost']}>{weeksText(s, q)} · one try</Flag> : null,
@@ -279,7 +281,7 @@ function Poster({ s, q, n, picked, c, send, wide, brief, hot, mine, onOpen }: { 
       <PlaceLine s={s} q={q} n={n} />
       {fac && fd && <span className="qb-fac" data-testid="faction-foot" {...tip(facTip!)}>{by}</span>}
       <span className="qb-hook">{q.hook}</span>
-      {q.threat && <span className="qb-elite">{threatLine(s, q)}</span>}
+      {q.threat && <Chips s={s} chips={threatChips(q)} size="md" />}
       <FoeTraits s={s} q={q} sq={sq} full />
       <span className="qb-chips">
         {eventMods(q) ? <span className="qb-event" data-testid="card-conds" {...tip([eventMods(q)!.names, eventMods(q)!.parts.join(', ')])}>📣 {eventMods(q)!.names}: {eventMods(q)!.parts.join(', ')}</span>

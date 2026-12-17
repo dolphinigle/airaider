@@ -103,7 +103,7 @@ export function EndWeekConfirm({ s, cs, send, act, onConfirm, onClose }: Pick<Sc
           <ul className="pp-rows pp-coming">{w.next.map((c, k) => (
             <li key={k} className={`pp-row${c.bad ? ' bad' : ''}`} data-testid="ew-next-item">
               <span className="pp-tic" aria-hidden="true">{AHEAD_ICON[c.kind] ?? (c.bad ? '⚠️' : '✨')}</span>
-              <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
+              <span className="pp-tbody"><b className="pp-tt">{c.title}{c.star ? <span className="pp-star"> {STAR(c.star)}</span> : null}</b>{c.chips?.length ? <Chips s={s} chips={c.chips} /> : <span className="pp-line">{c.text}</span>}</span>
             </li>
           ))}</ul>
         </section>}
