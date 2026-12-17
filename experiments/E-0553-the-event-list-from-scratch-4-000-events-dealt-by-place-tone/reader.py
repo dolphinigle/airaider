@@ -18,7 +18,7 @@ def read(events, D):  # {id: {k: why}}
             if t: cards.append(f'[{e["id"]} {k}] needs: {d.get("trigger") or "nothing"} | effect: {chip(e, d)}\n{t["title"]}: {t["text"]}')
     q = ('Read each card as a player who sees only that card. Be strict: a player shrugs at a card that needs explaining. A card fails if what happened, or why it led to the effect, is not plain from the card; '
          'if it brings in a thing from nowhere (the chalk circles, the colossus, the wax man: the player has never heard of them) or rests on a custom, saying, omen or sign that the card does not explain (as "rain washed the chalk circles off the yard, and the captives obey less": why would they?); if it is absurd rather than uncanny or funny; '
-         'or if it needs something the card\'s "needs" does not give. Answer with one JSON line for every card, in order: {"card":"<the id and number in the brackets>","ok":true or false,"why":"a few words when false"}.\n\n' + '\n\n'.join(cards))
+         'if a sentence is clumsy or unclear, so that a player would read it twice (as "he named it for him, and every other plant on the barge"); or if it needs something the card\'s "needs" does not give. Answer with one JSON line for every card, in order: {"card":"<the id and number in the brackets>","ok":true or false,"why":"a few words when false"}.\n\n' + '\n\n'.join(cards))
     text, k = ask(SYS, q, effort='high'); out = {}
     for x in lines(text):
         c = str(x.get('card', '')).split()

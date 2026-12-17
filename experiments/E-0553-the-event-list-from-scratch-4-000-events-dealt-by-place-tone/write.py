@@ -35,7 +35,7 @@ def frame(i):
         o.append(f'telling {k}: {t["tone"]} | {t["kind"]} | {t["light"]} | {t["frame"]} | {t["cast"]}: {ppl}\n  place {t["place"]}, {p["name"]} ({p["group"]}, {"inside" if p["inside"] else "outside"}): {p["look"]}' + (f'\n  already written here: {"; ".join(used[t["place"]][-10:])}' if used[t['place']] else ''))
     return '\n'.join(o)
 BUILD = 'Builds in ordinary words: Hunk = tall and muscular; Bara = big and heavily muscled; Musclegut = strong with a belly; Bear = broad and burly; Chubby = round and soft; Lean = lean; Mature = a fit older man or woman; Slender, Curvy, Athletic as they say; Voluptuous = full-figured; Thick = strong, heavy thighs and hips.'
-def job(name, ids):
+def job(name, ids, note=''):  # note: a line for a sample batch only
     f = f'{W}/{name}.jsonl'
     if os.path.exists(f): return
     with lock: body = '\n\n'.join(frame(i) for i in ids)
@@ -52,7 +52,7 @@ def job(name, ids):
             out[i] = e; bad[i] = e['bad']
         return {i: b for i, b in bad.items() if b}
     for n in range(8):  # a usage limit or a lost call: wait and ask again
-        try: text, k = ask(sys_, f'Write these {len(ids)} events.\n\n{body}'); break
+        try: text, k = ask(sys_, f'Write these {len(ids)} events.{note}\n\n{body}'); break
         except Exception as x:
             print(name, 'waits:', str(x)[:160], flush=True); time.sleep(60 * 2 ** min(n, 5))
     else: return

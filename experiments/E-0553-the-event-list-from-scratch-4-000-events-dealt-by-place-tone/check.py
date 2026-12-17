@@ -36,6 +36,8 @@ def faults(e, d):  # one event's rule breaks, each as a line its writer can act 
         if not t.get('changed'):
             for r in {p['race'] for p in f['people']} & set(SEEN):
                 if not re.search(SEEN[r], t['scene'], re.I): bad.append(f'telling {k}: the {r} is not in the scene')
+        for p in f['people']:  # D-1103 point 1696: beast men said to be furry or scaled, in words
+            if p['gender'] == 'man' and p['race'] in ('wolfkin', 'catfolk', 'dragonkin') and not t.get('changed') and not re.search(r'scal' if p['race'] == 'dragonkin' else r'fur', t['scene'], re.I): bad.append(f'telling {k}: say the {p["race"]} man is ' + ('scaled all over' if p['race'] == 'dragonkin' else 'furry, fur all over')); break
         if f['people'] and len(t.get('faces') or []) < min(2, len(f['people'])): bad.append(f'telling {k}: faces missing')
     return bad
 if __name__ == '__main__':

@@ -13,6 +13,8 @@ You get about a dozen events. Each telling's frame is written out, with its plac
 
 **An extra quest or side quest** means somebody turns up, or something happens, that brings the company work: a fight for the squad (the quest board), a client for goods, a relic or a hired merc (the Contracts Office), a client for a trained captive (the Broker's Hall). The story is how the work came to us. Never say exactly what is asked for. Say plainly that the work pays the sure extra in the effect as well; it is promised, not yet in hand.
 
+**A newcomer, a captive or a relic** (row 20, a new captive, a relic or a recruit from a side quest; D-1103 point 1696): the game rolls who they are or what it is, so keep them general. The story is how they came and why, never their trade, craft, weapon, past or looks beyond what the event fixes: "a woman the squad had pulled off the rocks", not "the mask-maker"; a relic is named by its kind at most.
+
 **Captives in training** (the Broker's Hall): the people in the frame after {A} may be captives, one or several; say "a captive", "the biggest of them", never {B}.
 
 **{A} and {B}** are the cast's roles, the first two people of the frame, with those genders ("he", "she"). When the cast is a group or everyone, use no {A}: say "two of the farm hands", "the cook", "the squad". An old event whose cast says "always a thrall" has that person in rags and collar; "always a merc" is free. Anyone else named {A} or {B} may be a merc or a thrall in the game, so do not call them one.
