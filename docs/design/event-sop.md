@@ -117,9 +117,9 @@ The designer (D-1103 point 1621): "the fixed events like this to have several po
 
 The week report's call writes the card from the event's `ai` line (the fact: it must say what happened and what came of it to someone who knows nothing else), then one dealt news line as a sample telling. A role only a free merc can play (walks to town alone, carries the company's purse, is paid, signs on, commands) is marked `free` ("A", "B" or "AB"), and a thrall is never cast in it. Both live in `v5/src/engine/data/events-list.json`; E-0516's `build_engine.py` does not know them, so a rebuild must carry over `free` and the 49 lines of E-0549's `free-and-unclear.json`.
 
-## New events from 2026-12-17 on: never happy, easy to meet (D-1103 point 1640)
+## New events from 2026-12-17 on: mostly not happy, easy to meet (D-1103 points 1640, 1641)
 
-- **Mood:** dark fantasy, gritty, cool, eerie, tense, sad. No happy, cosy or funny event: the first 2,157 have enough of those. A good event is a hard win, a cold victory or a strange gift.
+- **Mood:** dark fantasy, gritty, cool, eerie, tense, sad. No happy, cosy or funny event: the first 2,157 have enough of those. The exception is an enumerated set (one event for each personality, people, background): there a cheerful personality's event may be happy. A good event is a hard win, a cold victory or a strange gift.
 - **Conditions:** most new events have one easy condition (any merc, a season, a common building), so more of them fit any company in a week.
 - **Size:** the whole list about 2,000 / 1,000 / 500 / 300 / 200 at 1-5★.
 - **Pictures:** by E-0551's result, not the slice / middle / hot tone lines or the "vivid saturated colors" style line; the Codex subscription.
