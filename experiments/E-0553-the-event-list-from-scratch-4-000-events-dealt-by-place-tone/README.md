@@ -19,17 +19,19 @@ The designer: "just draft the list of alle vents from scratch again, and make th
 1. [done] The old pictures stay as placeholders; the old 2,107 events stay.
 2. [done] The frames: `places.jsonl` (260), `deal.py` (1,893), `deal_gifts.py` (280), `deal_factions.py` (225).
 3. [done 2026-12-17, point 1675] The pilot: 36 pictures with stories, claude.ai/artifact/X8BeTLCxn7dNhqPNHFLSQ2 (`page.py`). What it taught: `BRIEF.md` rules 6-10 (points 1658, 1663, 1666, 1668, 1674), `docs/design/scene-art.md`.
-4. [next] The one writing phase (point 1660): four (picture concept, text) pairs an event, as if four different events. Before the writers start:
-   - deal the 130 thrall events' tones again (sources `thrall`, `merc and thrall`): about four in five menacing, fierce, tense, eerie, cool or strange (point 1666);
-   - a telling with nobody in it must not be dealt "close on the faces", "waist up", "over one figure's shoulder" or "in profile" (`deals.jsonl` and `deal.py`);
-   - then write the 1,853 events not in `out/`, the 274 gifts not in `out/p3.jsonl`, the 225 faction stories (`BRIEF-FACTIONS.md`, to `v5/src/engine/data/faction-events.json`); rewrite `out/p1`, `p2` by the new rules (their old scenes are still, a few stories sad); give the thrall pilots of `out-thralls/` their place in the list (T01-T08 are new events with one telling each; the N ones lack three tellings).
-   - Opus writers, about 30 events each, each batch through `check.py` and read by the lead before the next ones start.
-5. Variety checks (`check.py`; races even, orc women at half, point 1655), then a table with samples for the designer.
+4. [running since 2026-12-17] The one writing phase (points 1660, 1677, 1679, 1683): the 2,107 live old events too (39 about held captives dropped), new stories and picture concepts; trigger, effect, star and cast roles kept.
+   - Frames: `deal_old.py` (run once, done) -> `deals-old.jsonl`, and the thrall tones and faceless frames of `deals.jsonl` mended; `places.jsonl` holds 551 places (`places_more.py`).
+   - **Main run:** `nohup python3 write.py run 7 > raw/write.log 2>&1 &` (340 batches of `raw/plan.json`, about 12 events each, -> `written/b*.jsonl`; about 5 hours). Safe to stop and start: a finished batch is skipped, the brief is read afresh for every batch, the pilot's drawn tellings are kept. A usage limit: it retries for about 2 hours, then skips the batch; run it again for what is missing.
+   - **Then:** `python3 write_more.py 3` -> `written/more-*.jsonl`: the factions' 225 firsts, the Prestige tiers' 342, the openings and winter (24). The 25 raids stay as they are (approved, point 1601), unless the designer says otherwise.
+   - **Then mend:** events missing or with a non-empty `bad` field, titles used twice; read a sample from many batches (b001, b002 were read: strong).
+5. Variety checks (`python3 check.py written/b*.jsonl`; races even, orc women at half, point 1655), then a table page (an artifact: every event, its tellings, places and tones, filters; samples) for the designer.
 6. The pictures, Codex only.
 
 **One of each (point 1656):** 280 more events (`deals-gifts.jsonl` by `deal_gifts.py`, `BRIEF-GIFTS.md`), one telling each, on top of the 1,893; six are in the pilot (`frames/p3`).
 
 **Not done yet:** in the engine, a star's one-of-each events sharing 10% of its good weeks, and row 20 fixing the race and gender or the relic subtype; also the "last week's quest went to a place of kind X" trigger is not in the engine (D-1103 point 1643).
+
+**When it goes into the game (after step 5's OK):** `events-list.json` takes the new `ai`, `texts` (title and text), `takes` in the one order (men, women, mixed man first, mixed woman first) and `free`; the shown text is the shown take's own (fire.ts newsLine reads event-news.json by its own hash today: drop that pool); the new events' `effects` (row, what, sign) become engine rows sized by the star; factions -> `faction-events.json`; tiers, openings -> their files. Old pictures will not match the new stories until redrawn: choose then whether a story goes in with its picture.
 
 ## Setup
 
