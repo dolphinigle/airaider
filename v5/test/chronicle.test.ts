@@ -3,7 +3,7 @@ import { forPick } from './board';
 import { describe, expect, it } from 'vitest';
 import { P, choices, chronicleView, memoriesOf, memoryRows, memoryText, newGame, remember, sharedMemories, step } from '../src/engine';
 import { chronicleStep } from '../src/engine/chronicle';
-import { sellThing } from '../src/engine/roster';
+import { sellThing, trainNeed } from '../src/engine/roster';
 import type { Choice, GameEvent, GameState, Quest } from '../src/engine/types';
 import { clone } from '../src/engine/util';
 import { renderScreen, textChoices } from '../src/cli/screen';
@@ -148,6 +148,7 @@ describe('D-1121 people who are gone keep a card', () => {
     const m3 = s.roster.mercs.pop()!;
     s.roster.thralls.push({ ...m3, thrall: true });
     const cap = { ...clone(m3), id: 'm90', name: 'Bera Vos', captive: true, thrall: false, joined: 1 };
+    cap.obedience = trainNeed(cap); // FT-109: only a fully trained captive sells
     s.roster.pens.push(cap);
     s.base.buildings['Captive Market'] ??= clone(s.base.buildings['War Room']!); // sellables: captives sell once the Captive Market stands
     const t = after(s, x => { const ev: GameEvent[] = []; expect(sellThing(x, 'thrall', 'm3', ev)).toBe(false); sellThing(x, 'captive', 'm90', ev); return ev; });

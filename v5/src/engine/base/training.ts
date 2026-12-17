@@ -10,10 +10,10 @@
 // - A Trainer works at the skill it teaches (base/rules workJob: OBEDIENCE on Intimidation), and its lesson gives the trainee
 //   P.training.xpPerWp skill XP a point of its work, stopping at the Trainer's own level in that skill (D-1094 point 32 (2)). The trainee's
 //   caps hold as well (Morale or Terror, its star's soft cap; D-1244: Obedience caps nothing), through gainSkillXp.
-// - At the Pit a Trainer on Intimidation teaches a captive Obedience (D-1244: captives only, the requests' ask; a thrall has none);
-//   captives and thralls never learn Intimidation (D-1096 point 22). Any merc may take either building's Trainer seat (D-1103 points
-//   1054, 1056): it teaches the skills it is better at. D-1103 point 1095: a thrall too, teaching any skill but Obedience; a captive's
-//   conversion (make a thrall, win over) stays a merc Trainer's.
+// - FT-109 (D-1103 point 1661): the Pit converts a captive (below) or teaches a thrall its skills; it no longer trains a captive (the
+//   Broker's Hall trains its Obedience). Thralls never learn Intimidation (D-1096 point 22). Any merc may take either building's Trainer
+//   seat (D-1103 points 1054, 1056): it teaches the skills it is better at. D-1103 point 1095: a thrall too; a captive's conversion (make a
+//   thrall, win over) stays a merc Trainer's.
 // - The Trainer's week is teaching; both home Jobs idle that week. A lesson that cannot run pauses with a reason and charges nothing.
 // - A unit is in one lesson at most, as the trainee or as a Trainer (point 1472).
 // - D-1244 (D-1103 point 1056; was D-1188's tick on the Obedience lesson): a captive's conversion is a Pit lesson of its own (`convert`, no
@@ -301,10 +301,11 @@ export function dropLessons(s: GameState, unit: string): void {
 // ------------------------------------------------------------ choices (the 'training' screen; the Pit's on the 'pens' screen)
 
 const skillNo = (k: string): number => (k === OBEDIENCE ? 0 : ALL_SKILLS.indexOf(k as SkillName) + 1);
-/** The skills a trainee may learn at a building: its held skills (a merc's; a captive's or a thrall's without Intimidation, D-1096 point 22) and, at the Pit, a captive's Obedience (D-1244: never a thrall's). */
+/** The skills a trainee may learn at a building: its held skills (a merc's; a thrall's without Intimidation, D-1096 point 22). FT-109 (D-1103
+ *  point 1661): a captive learns nothing at the Pit (it is converted there, or trained by the Broker's Hall). */
 export function learnable(student: Merc, building: string): string[] {
-  const held = (Object.keys(student.skills) as SkillName[]).filter(k => building === TRAINING || k !== 'Intimidation').sort((a, b) => ALL_SKILLS.indexOf(a) - ALL_SKILLS.indexOf(b));
-  return building === PIT && skillStateOf(student, OBEDIENCE) ? [OBEDIENCE, ...held] : held;
+  if (student.captive) return [];
+  return (Object.keys(student.skills) as SkillName[]).filter(k => building === TRAINING || k !== 'Intimidation').sort((a, b) => ALL_SKILLS.indexOf(a) - ALL_SKILLS.indexOf(b));
 }
 /** Skills a Trainer could teach a trainee now: the trainee may learn it and the Trainer's level in the skill it teaches with is above the trainee's. */
 export function teachable(student: Merc, trainer: Merc, building: string = TRAINING): string[] {

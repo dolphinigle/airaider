@@ -148,7 +148,7 @@ function convert(s: GameState, c: Merc, l: Lesson, ev: GameEvent[]): string {
   const ro = s.roster, to = l.convert!, thrall = to === 'thrall', over = manpowerWarn(s, thrall ? 'thrall' : 'merc'), t = findUnit(s, l.trainer);
   ro.pens = ro.pens.filter(x => x.id !== c.id);
   delete c.captive;
-  delete c.obedience;
+  delete c.obedience; delete c.mark; // FT-109: converting drops the Obedience done
   dropLessons(s, c.id);
   Object.assign(c, { thrall, level: topLevel(c), morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
   c.hp = maxHp(c);
@@ -204,7 +204,7 @@ export function toPensChoices(s: GameState): Choice[] {
   if ((sc.name === 'pens' || thrallCard) && freePens(s) > 0) {
     for (const t of thrallCard ? [thrallCard] : s.roster.thralls) out.push({
       id: `pb${idNum(t.id)}`, group: 'ward', cmd: { t: 'toPens', unit: t.id },
-      label: `Send ${t.name} ${starText(unitStar(t))} back to the pens (free: keeps its skills and traits, a captive again at Obedience 1; frees its cell and ${P.base.thrallHousing} manpower)`,
+      label: `Send ${t.name} ${starText(unitStar(t))} back to the pens (free: keeps its skills and traits, a captive again, its Obedience to train again; frees its cell and ${P.base.thrallHousing} manpower)`,
     });
   }
   return out;
@@ -220,7 +220,7 @@ export function applyToPens(s: GameState, cmd: { t: 'toPens'; unit: string }, ev
   if (relic) { relic.holder = null; delete relic.given; }
   ro.thralls = ro.thralls.filter(x => x.id !== t.id);
   Object.assign(t, { thrall: false, captive: true, morale: 0, needs: {}, moraleLevel: 1, joined: s.week });
-  t.obedience = { star: unitStar(t), level: 1, xp: 0 }; // D-1244: fresh
+  t.obedience = 0; delete t.mark; // FT-109: its Obedience starts again at none, train only
   t.hp = maxHp(t);
   ro.pens.push(t);
   tally(s, 'toPens');

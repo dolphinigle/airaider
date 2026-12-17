@@ -41,8 +41,8 @@ const CONV_ICON: Record<Convert, string> = { thrall: '⛓', merc: '🤝' };
 const LessonIcon = ({ skill }: { skill: string }) => (skill === OBEDIENCE ? <span className="gi-emo" aria-hidden="true">⛓</span> : <SkillIcon skill={skill} />);
 /** Where a unit trains: a merc at the Training Ground; a captive or a thrall at the Pit. */
 export const trainBuilding = (m: Merc): string => (m.captive || m.thrall ? PIT : TRAINING);
-/** A skill's stars on the unit (Obedience's its own). */
-const starsOf = (m: Merc, k: string): number => (k === OBEDIENCE ? m.obedience?.star ?? 1 : m.skills[k as SkillName]?.star ?? 1);
+/** A skill's stars on the unit. */
+const starsOf = (m: Merc, k: string): number => m.skills[k as SkillName]?.star ?? 1;
 /** The seat a lesson idles for the unit, in words ("Forge"), or ''. */
 const seatOf = (s: GameState, id: string): string => jobOf(s, id)?.building ?? '';
 

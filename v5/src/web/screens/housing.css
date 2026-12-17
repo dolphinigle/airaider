@@ -112,3 +112,6 @@
 .pn-sk .pn-sic { font-size: var(--i-sm, 18px); }
 .pn-acts { gap: var(--s1); }
 .pn-acts .btn.small { padding: 2px 8px; min-height: 32px; }
+/* FT-109: a captive's mark (the one set shows its words, the others their icon) and Train first; wraps inside the card */
+.pn-marks { display: flex; flex-wrap: wrap; gap: var(--s1); max-width: 100%; min-width: 0; }
+.pn-marks .btn.small.on { cursor: default; border-color: var(--gold, #c9a24a); white-space: normal; }

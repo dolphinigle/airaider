@@ -106,7 +106,7 @@ describe('buildings and the card (base.md B1–B8, B33)', () => {
     expect([job('Shrine').name, job('Shrine').skill]).toEqual(['Priest', 'Spirit']);
     expect(BUILDINGS['Mage Tower']!.upgrades.filter(u => u.kind === 'yield').map(u => u.good)).toEqual(['runestones', 'magic scrolls', 'lightning essence', 'frost essence', 'fire essence', 'dark essence']); // D-0992: magic scrolls first, every essence a tier-4 recipe; D-1103 point 583: strong fertilizer removed; point 977: glassware and bombs moved in
     for (const b of ['Icehouse', 'Pyre', 'Ritual Site']) expect(BUILDINGS[b], b).toBeUndefined();
-    for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', "Broker's Hall", 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1094 point 35, D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone
+    for (const b of ['War Room', 'Prison', 'Thrall Mess', 'Discipline Yard', 'Contracts Office', 'Market']) expect(JOBS[b]).toEqual([]); // D-1096 point 38: no Job; D-1122 (D-1103 point 356): the Market's Trader is gone; FT-109: the Broker's Hall has its Handler
     expect([job('Embassy').name, job('Embassy').skill, job('Embassy').max]).toEqual(['Envoy', 'Negotiation', null]); // D-1122: Negotiation's Job, capped at half the factions in its tree
     expect([job('Torture Chamber').name, job('Torture Chamber').max]).toEqual(['Thrall master', null]); // D-1063: unlimited places
     expect([job('Captive Market').name, job('Captive Market').skill, job('Captive Market').max, job('Captive Market').who]).toEqual(['Trafficker', 'Leadership', null, 'merc']); // D-1103 point 1499: unlimited // D-1068: the Inn for captives; D-1103 point 561: Leadership; point 1251: a second at T3

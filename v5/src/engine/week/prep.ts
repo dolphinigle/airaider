@@ -15,7 +15,7 @@ import { mergeNames } from '../names';
 
 /** The resolved week's fingerprint: cheap, and any difference in the week's play moves it (the dice above all). */
 export function prepKey(s: GameState): string {
-  return JSON.stringify([s.rng, s.nextId, s.week, s.gold, s.stock, s.base.prestige.held, [...allUnits(s), ...(s.roster.pens ?? [])].map(m => [m.id, m.level, Object.values(m.skills).map(k => k?.xp ?? 0), m.obedience?.xp ?? 0, m.hp, m.morale, m.injuries.length]), s.roster.tickets.map(t => t.id)]);
+  return JSON.stringify([s.rng, s.nextId, s.week, s.gold, s.stock, s.base.prestige.held, [...allUnits(s), ...(s.roster.pens ?? [])].map(m => [m.id, m.level, Object.values(m.skills).map(k => k?.xp ?? 0), m.obedience ?? 0, m.mark ?? '', m.hp, m.morale, m.injuries.length]), s.roster.tickets.map(t => t.id)]);
 }
 
 /** What the copy held before its next-week start, so the start's own additions can be told apart. */

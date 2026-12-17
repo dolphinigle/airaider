@@ -77,10 +77,13 @@ export interface Merc {
   art?: string;
   main?: SkillName;        // D-1103 point 1019: the main skill, the one its art shows (its highest star once its picks land), fixed: its ability is built on it
   captive?: boolean;       // D-0428: a captive, free stock in the pens (or a met captive Stranger waiting): no Job, Terror, wage, needs, level or XP; absent on mercs and thralls
-  // D-1096 point 21: a captive's Obedience, a captive-only skill trained at the Training Pit on Intimidation. D-1244: it caps no skill; every
-  // captive request asks it at its level. Its star is the unit's star when made (Claude's: it trains as far as its best skill). A thrall has
-  // none (made a thrall, the captive drops it; back in the pens it starts again at Lv 1). Absent on a merc
-  obedience?: SkillState;
+  // FT-109 (D-1103 points 1661-1684; captives.md "The rework"): a captive's Obedience, the Broker's Hall's work done on it in WP. Fully
+  // trained at its price / 10 (roster/captives trainNeed): then it sells at its whole price or fills a side quest. Converting drops it
+  // (a thrall back in the pens starts at 0). Absent on a merc or a thrall
+  obedience?: number;
+  // FT-109: what the Hall does with a captive: 'train' (train only; absent means this, every new captive), 'sell' (train, then sell at
+  // the Captive Market once fully trained), 'hold' (do not train)
+  mark?: 'train' | 'sell' | 'hold';
   // D-0464 item 2: no stored star. A unit's star is its best skill star, a derived readout for display and flavor only (roster's unitStar)
   level: number;           // D-1094 point 33: its highest skill level (Obedience not counted), kept by roster's syncLevel; 1-21
   hp: number;              // between quests max (D-0305), less `wound`; max from level and CON (roster's maxHp)

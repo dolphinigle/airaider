@@ -56,46 +56,42 @@ export type ContractsCommand =
   | { t: 'offer'; offer: string; unit?: string; relic?: string } // accept: a Supply as is, a Merc loan or a captive sale with `unit`, a faction's relic request with `relic`
   | { t: 'declineOffer'; offer: string }
   | { t: 'cancelLoan'; offer: string }                           // take back an accepted Merc loan before End week
-  // the Broker's Hall (contracts/broker.ts)
-  | { t: 'brokerFill'; request: string; unit: string }           // sell a captive from the pens to a request
-  | { t: 'brokerReroll'; request: string }                       // pay P.broker.reroll gold: a new request comes next week
-  | { t: 'brokerLean'; kind: string };                           // reward targeting (tier 2): tick or untick a loot row its requests lean to
+  // the Broker's Hall (contracts/broker.ts; FT-109)
+  | { t: 'brokerFill'; request: string; unit: string }           // hand a fully trained captive to a side quest
+  | { t: 'brokerReroll'; request: string }                       // pay P.contracts.reroll gold: a new side quest comes next week
+  | { t: 'brokerAim'; request: string; unit: string | null }     // train and fulfill: the captive goes first and is handed over once trained (null: stop)
+  | { t: 'brokerMark'; unit: string; mark: 'train' | 'sell' | 'hold' } // a captive's mark: train only, train then sell, do not train
+  | { t: 'brokerFirst'; unit: string };                          // put a captive first in the queue (again: back to its place)
 
 export type ContractsEvent = { t: 'contract'; offer: string; kind: OfferKind | 'captive' | 'relic'; gold: number; unit?: string; text: string }; // captive: a Broker's Hall sale, relic: a faction's (D-1137); unit: the captive sold (D-1121)
 
-// ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; design/captives.md section 4)
+// ------------------------------------------------------------ the Broker's Hall (FT-109, D-1103 points 1659-1686; design/captives.md "The rework")
 
-export type RequestDifficulty = 'easy' | 'medium' | 'hard' | 'nightmare';
-/** One asked skill at a level (never Intimidation, D-1096 point 22). */
-export interface BrokerAsk { skill: string; level: number }
 /**
- * A captive request: a captive from the pens holding every asked skill at its level (and the trait, hard and up) leaves for good. It pays the
- * captive's full price plus a bonus: the asked part at the budget (the ask's training XP x the difficulty's multiplier x (1 + the Hall's
- * Effectiveness)), the rest of the captive at its full price (D-1094 point 25). The budget is paid its difficulty's gold share in gold, the rest as loot (D-1100), stamped when dealt
- * (D-1097 point 14); the rest of the captive's price in gold at the sale (Claude's). It stands through week `until` (its training weeks x the leeway).
+ * A side quest (captive request), under the Contracts Office's rules: a fully trained captive holding `skill` at `star` or more (and the
+ * trait, a harder one) leaves for good; it pays the captive's price x P.broker.mult (x harderMult, harder) + `bonus`, the Contracts Office's
+ * surplus S at the board's level, stamped when dealt. It stands through week `until`.
  */
 export interface CaptiveRequest {
   id: string;
   dealt?: number;          // D-1103 point 1179: the week it was dealt (its NEW mark that week)
   kind: 'captive';
   status: 'open' | 'done' | 'rerolled';
-  difficulty: RequestDifficulty;
-  level: number;           // the rolled asked level L it asks and pays at (D-1096 point 53, D-1264)
-  asks: BrokerAsk[];       // easy one skill at L; medium + a second at about 2/3 L; nightmare + a third (L, L, 2/3 L)
-  trait: { kind: string; value: string } | null; // hard and nightmare: one trait (D-1094 point 28)
-  askXp: number;           // the ask's training XP: Obedience to L and each asked skill from Lv 1, 1 gold an XP
-  budget: number;          // gold: askXp x P.quest.mult[difficulty] x (1 - the risk at L) x rowPay (D-1264), when dealt
-  weeks: number;           // the training weeks at its row (two lessons back to back below Lv 11, side by side from Lv 11)
+  harder: boolean;         // asks a trait too, and pays P.broker.harderMult
+  skill: string;           // the asked skill (never Intimidation, D-1096 point 22)
+  star: number;            // its least star
+  trait: { kind: string; value: string } | null; // a harder one's trait: a race, a gender or a trait's name
+  bonus: number;           // gold: the Contracts Office's S at the board's level when dealt
   until: number;           // the last week it stands
-  pay: { gold: number; drops: Drop[] }; // the budget: its gold share in gold, the rest a loot pull (stamped, D-1100)
-  faction?: DealFaction; // D-1103 point 1180: a faction's request (the Embassy built, the faction dealing), its free favour paid when filled
+  unit?: string;           // train and fulfill: the captive trained first for it and handed over when trained (point 1669)
+  faction?: DealFaction;   // D-1103 point 1180: a faction's side quest (the Embassy built, the faction dealing), its free favour paid when filled
   client: string;
   text: string;
   result?: string;
 }
 export type BrokerRequest = CaptiveRequest;
 export interface BrokerState {
-  requests: BrokerRequest[]; // the board, in place order; a request stands until filled, rerolled (gone next week) or out of weeks
-  lean: string[];          // reward targeting: the loot rows its requests lean to (tier 2, as the War Room's)
+  requests: BrokerRequest[]; // the board, in place order; a side quest stands until filled, rerolled (gone next week) or out of weeks
+  first: string[];         // captives put first in the queue, in order (point 1669: "you can PRIORITIZE certain captives")
   taken: { captive: number; gold: number }; // this week's sales, for the history line
 }

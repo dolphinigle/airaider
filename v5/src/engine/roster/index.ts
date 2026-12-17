@@ -53,7 +53,7 @@ import { marketMult } from '../calendar';
 import { RARITY, lootTable, tierOdds } from '../loot/table';
 import { applyToPens, toPensChoices } from './convert';
 import { rollOrientation } from '../relations';
-import { PENS, captivePrice, freePens, penCap as penCapOf, pensFull, pensOpen } from './captives';
+import { PENS, captivePrice, freePens, fullyTrained, penCap as penCapOf, pensFull, pensOpen } from './captives';
 import { FACTION } from '../data/factions';
 import { staffOf, wpCtx } from '../base/wp'; // D-1103 point 1251: the Inn's tickets by worker
 import { CAPTIVE_MARKET, jobOf, EXACT_NODE, KIN_NODE, SHARP_NODE, NEED_OF, activeNodes, activeSlots, buildingEff, buildingWp, buildingOutput, evictUnit, dropLessons, freeRooms, goodValue, houseUnit, joinBlock, manpowerWarn, needItems, ownGoods, placeTier, stallGold } from '../base';
@@ -211,8 +211,8 @@ export function supportLevel(m: Merc): number {
 
 // ------------------------------------------------------------ the skill XP table and the unit's level (D-1094, D-1096; captives.md sections 1, 2)
 
-/** D-1096 point 21: the captive-only skill, trained at the Training Pit by a Trainer on Intimidation (Lesson.skill names it). D-1244: it caps
- *  no skill; every captive request asks it at the request's level (contracts/broker.ts, the faction sale), and a thrall has none. */
+/** FT-109 (D-1103 points 1661-1684; captives.md "The rework"): a captive's Obedience is one bar of the Broker's Hall's work (Merc.obedience,
+ *  WP done), no skill and no level; the Training Pit no longer teaches it. The word stays for the screens. */
 export const OBEDIENCE = 'Obedience';
 export type TrainSkill = SkillName | typeof OBEDIENCE;
 /** D-1096 point 22: the skill a Trainer works and is capped at when it teaches `skill`: Intimidation for Obedience, else the skill itself. */
@@ -226,11 +226,11 @@ export function convertSkill(t: Pick<Merc, 'skills'>, to: 'thrall' | 'merc'): Sk
   const k: SkillName = to === 'thrall' ? 'Intimidation' : 'Leadership';
   return t.skills[k] ? k : null;
 }
-/** A unit's state in a trained skill: its skill, or a captive's Obedience (D-1244: a thrall has none). */
-export const skillStateOf = (m: Pick<Merc, 'skills' | 'obedience' | 'captive'>, skill: string): Merc['skills'][SkillName] =>
-  (skill === OBEDIENCE ? (m.captive ? m.obedience : undefined) : m.skills[skill as SkillName]);
-/** D-1244: a captive's Obedience level (0 for a thrall or a merc): what a captive request asks at its level. */
-export const obedienceOf = (m: Pick<Merc, 'obedience' | 'captive'>): number => (m.captive ? m.obedience?.level ?? 0 : 0);
+/** A unit's state in a trained skill (FT-109: Obedience is no skill any more: none). */
+export const skillStateOf = (m: Pick<Merc, 'skills'>, skill: string): Merc['skills'][SkillName] =>
+  (skill === OBEDIENCE ? undefined : m.skills[skill as SkillName]);
+/** FT-109: a captive's Obedience, the Broker's Hall's work done on it in WP (0 for a thrall or a merc). */
+export const obedienceOf = (m: Pick<Merc, 'obedience' | 'captive'>): number => (m.captive ? m.obedience ?? 0 : 0);
 
 /** D-1096 points 42, 43: a lesson's weeks w(L) (P.training.lessonWeeks): 1 + (L - 1) / 20 below Lv 11, then 3 + (L - 11) / 10. */
 export function lessonWeeksAt(level: number): number {
@@ -635,7 +635,7 @@ export function newMerc(s: GameState, opts: NewMercOpts = {}): Merc {
     ...(leans.length ? { leans: leans.map(l => (l.group !== 'Skill' ? l : skills[l.name as SkillName] ? { ...l, got: skills[l.name as SkillName]!.star } : { ...l, hit: false })) } : {}),
     offer, // point 1628: the recruit call picks its background from these (text/ai.ts)
   };
-  if (opts.captive) m.obedience = { star: unitStar(m), level: 1, xp: 0 }; // D-1096 point 21: a captive's Obedience starts at Lv 1 (Claude's: at the unit's star); D-1244: a request asks it
+  if (opts.captive) m.obedience = 0; // FT-109: a captive's Obedience, the Broker's Hall's work on it, starts at none
   const imp = improvisedAttack(s.seed, m); // D-0631: no combat skill: an improvised attack (hashed, no s.rng draw)
   if (imp) m.improvised = imp;
   // D-0619: the Persona with the AI off (and when the reply's is rejected): the first dealt archetype, hashed (no s.rng draw)
@@ -716,17 +716,12 @@ export function newTicket(s: GameState, kind: TicketKind, quality: number, level
  */
 export const unitWorth = (m: Pick<Merc, 'skills'>): number => 1 + P.tickets.skillWorth * Object.values(m.skills).reduce((a, k) => a + (k && k.star > 1 ? starWorth(k.star) : 0), 0);
 
-/** D-1094 points 11, 32 (4) (captives.md section 1, section 7 "a thrall's sale"): a thrall's price is a captive's (its star's worth + the XP its skills hold). */
-export const thrallPrice = (c: Merc): number => captivePrice(c);
-/** D-1094 point 13: what the Captive Market pays for a captive or a thrall: P.captives.marketCut (1/2) of its price, so requests are the main profit. */
-export const marketSale = (c: Merc): number => Math.round(captivePrice(c) * P.captives.marketCut);
-
 export type SellKind = 'relic' | 'thrall' | 'captive';
 export interface Sellable { kind: SellKind; id: string; name: string; price: number }
 
 /**
  * Everything that sells now, at its price (D-0301, D-0304, loop.md checklist 17; balance.md "Sell floor"): relics (at the Market's half),
- * and captives in the pens. No Unknown and no Stranger sells (D-1103 point 1684), nor a thrall (point 1234), a merc or a good. The pens list the captives (sell<n>), the Relic menu the relics.
+ * and fully trained captives in the pens (FT-109). No Unknown and no Stranger sells (D-1103 point 1684), nor a thrall (point 1234), a merc or a good. The pens list the captives (sell<n>), the Relic menu the relics.
  */
 export function sellables(s: GameState): Sellable[] {
   const ro = s.roster, out: Sellable[] = [];
@@ -735,8 +730,9 @@ export function sellables(s: GameState): Sellable[] {
   for (const x of ro.relics) out.push({ kind: 'relic', id: x.id, name: `${x.name} ${starText(x.star)}${where(x)}`, price: marketPrice(x) }); // relics.md section 5: at the Market's half
   // D-1103 point 1234 (the designer: "remove the abilityt o sell thralls. only captives can be sold. trhalls have to be converted to captive
   // first"): no thrall sells; a thrall goes back to the pens (toPens, D-0857) and sells as a captive
-  const captives = captiveMarketOpen(s); // D-1068: captives sell once the Captive Market stands
-  for (const c of (ro.pens ?? []).filter(() => captives)) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: marketSale(c) }); // D-1094 point 13: half its price (D-1188: a captive in a conversion sells too; its lesson goes)
+  // FT-109 (D-1103 points 1664, 1681; captives.md "The rework" item 5): a fully trained captive sells at its whole price, at the Captive Market
+  const captives = captiveMarketOpen(s);
+  for (const c of (ro.pens ?? []).filter(c => captives && fullyTrained(c))) out.push({ kind: 'captive', id: c.id, name: `${c.name} ${starText(unitStar(c))} (captive)`, price: captivePrice(c) });
   return out;
 }
 
@@ -1114,7 +1110,7 @@ export const relicSummary = (x: Relic): string => `${x.type}${x.subtype ? ` (${x
  * level's XP. Then the unit's level follows its top skill (syncLevel).
  */
 export function settleSkills(m: Merc, ev: GameEvent[]): void {
-  for (const k of [...(Object.keys(m.skills) as SkillName[]), ...(m.obedience ? [OBEDIENCE] : [])]) {
+  for (const k of Object.keys(m.skills) as SkillName[]) {
     const sk = skillStateOf(m, k);
     if (!sk) continue;
     const top = skillTop(m, k);
@@ -1178,7 +1174,7 @@ export function skillXpToReach(m: Merc, skill: string, goal: number): number {
 export function lessonWeeks(m: Merc, skill: string, goal: number, xpPerWeek: number): number | null {
   const sk0 = skillStateOf(m, skill);
   if (!sk0) return null;
-  const c: Merc = skill === OBEDIENCE ? { ...m, obedience: { ...sk0 } } : { ...m, skills: { ...m.skills, [skill]: { ...sk0 } } }, sk = skillStateOf(c, skill)!;
+  const c: Merc = { ...m, skills: { ...m.skills, [skill]: { ...sk0 } } }, sk = skillStateOf(c, skill)!;
   if (sk.level >= goal) return 0;
   for (let w = 1; w <= P.training.previewWeeks; w++) {
     const before = sk.level * 1e6 + sk.xp;
@@ -1274,7 +1270,7 @@ export function rosterChoices(s: GameState): Choice[] {
       const who = `${m.name} ${starText(unitStar(m))} (${unitSummary(m)})`, n = idNum(m.id);
       if (!m.captive && !joinBlock(s, 'merc')) out.push({ id: `hire${n}`, label: `Hire ${who}, wage ${wage(m)}${over ? ` — Warning: ${over}` : ''}`, group: 'met', cmd: { t: 'hire', unit: m.id }, preview: { wage: wage(m) } });
       // D-0428: a captive Stranger is kept into a free pen (free stock); full pens: sell one or pass (pensFull says so)
-      if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; sells for ${captivePrice(m)}g)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
+      if (m.captive && freePens(s) > 0) out.push({ id: `keep${n}`, label: `Keep ${who} in the pens (${s.roster.pens.length + 1}/${penCapOf(s)}; worth ${captivePrice(m)}g once the Broker's Hall trains it)`, group: 'met', cmd: { t: 'keep', unit: m.id }, preview: { price: captivePrice(m), pens: s.roster.pens.length + 1 } });
       // D-1103 point 1684: a Stranger never sells (point 756's Sell went): it is kept, hired or let go
       out.push({ id: `pass${n}`, label: `Let ${m.name} go`, group: 'met', cmd: { t: 'pass', unit: m.id } });
     });

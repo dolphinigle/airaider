@@ -10,7 +10,7 @@ import { withEpithet } from '../../engine/names/epithets';
 import { useState } from 'react';
 import type { Choice, GameState, Merc } from '../../engine/types';
 import { ABILITY_WORDS, JOBS, isWorkSkill } from '../../engine/data';
-import { P, awayIds, captivePrice, lessonsFor, improvisedSkill, fighterView, controlView, controlLine, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
+import { P, awayIds, captivePrice, fullyTrained, trainNeed, lessonsFor, improvisedSkill, fighterView, controlView, controlLine, hungerStatus, improvisedText, injuryLabel, jobOf, levelGate, maxHp, power, skillAttrText, styleText, trainedLevel, unitStar, xpBar } from '../../engine/index';
 import { SKILL_ICON, classIcon, buildingImg, findChoice, initials } from '../look';
 import { SkillStars, StarRow } from '../icons';
 import { Chip, Drawer, Gauge, MoraleArrow, PortraitCard, ScreenHead, Tabs, num, tip, type BadgeSpec } from '../kit';
@@ -111,7 +111,7 @@ function Row({ s, m, away, cs, send }: { s: GameState; m: Merc; away: boolean; c
     <div className={`ro-row${held ? ' held' : g?.ready ? ' ready' : ''}`} data-testid="roster-row" data-unit={m.id} data-kind={kind.word.toLowerCase()}>
       <PortraitCard m={m} size="xs" c={open} send={send} dim={away} badges={badgesOf(s, m, away, '')} />
       <span className="ro-rname"><b>{withEpithet(m)}</b><small>{kind.icon} {kind.word} · <StarRow n={unitStar(m)} size="xs" tip={false} /></small></span>
-      <span className="ro-rlv mono" {...tip(['Level', m.captive ? `Obedience ${m.obedience?.level ?? 1}` : `Lv ${m.level}`])}>{m.captive ? `⛓${m.obedience?.level ?? 1}` : `Lv ${m.level}`}</span>
+      <span className="ro-rlv mono" {...tip(['Level', m.captive ? (fullyTrained(m) ? 'fully trained' : `Obedience ${Math.round(((m.obedience ?? 0) / Math.max(trainNeed(m), 1e-9)) * 100)}%`) : `Lv ${m.level}`])}>{m.captive ? (fullyTrained(m) ? '⛓✓' : `⛓${Math.round(((m.obedience ?? 0) / Math.max(trainNeed(m), 1e-9)) * 100)}%`) : `Lv ${m.level}`}</span>
       <span className="ro-rwhere">{job && !away && !lesson && <span className="ro-job"><JobArt name={job.building} tier={s.base.buildings[job.building]?.tier ?? 1} /></span>}<span>{where}</span></span>
       <span className="ro-rskills">{skills.map(k => { const sk = k as Parameters<typeof trainedLevel>[1]; return <Chip key={k} size="sm" icon={<SkillIcon skill={k} />} n={m.skills[sk]!.level} tip={[k, `${m.skills[sk]!.star}★ · Lv ${m.skills[sk]!.level}`]} />; })}</span>
       <span className="ro-rstat">

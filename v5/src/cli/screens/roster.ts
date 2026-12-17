@@ -6,7 +6,7 @@ import { ALL_SKILLS, ATTRS, bodyShown, isBattleSkill, traitKindLabel, type Skill
 import { TEMPERAMENTS, levelWords, archetypeName, archetypeShown, dispositionOf, mainSkill, originText, voiceExamples } from '../../engine/index';
 import {
   P, greetingOf, mercCardLine, abilityLevel, attrTenths, attrText, signedTenths, tenths, captiveStatus, captivesHeld, findCaptive, effLevel, levelWhy, freePens, controlLine, defianceOf, joinBlock, manpowerWarn, pensFull, pensLines,
-  relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, marketSale, captiveWants, brokerLines, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
+  relicLine, sellables, skillAttr, starCap, starText, skillBar, trainedLevel, unitSummary, wage, xpBar, skillXpNeed, captivePrice, captiveWants, brokerLines, queueLines, obedienceText, markOf, MARK_WORDS, BROKER, leanResultsText, leansText, ticketValue, unitStar, STRENGTHS, STRENGTH_GLYPH, strengthText,
   quartersText, fighterView, abilityLine, hungerStatus, moraleArrowText, moraleSources, type MoraleRow, rareTicket, heldRelicLine, holderOf, relicMenuState, whoText, starUpLines, metWeeksLeft,
   healFeeText, injuryFee, injuryLabel, injuryTenths, worstInjury, ticketFrom, starRarity, xpBoostText, artKey, artTable,
 } from '../../engine/index';
@@ -18,10 +18,10 @@ import { lessonBlock } from './base';
 import { memoryLines } from './chronicle';
 import { relationLines } from './relations';
 
-/** The Broker's Hall's requests as the pens see them (what each captive is wanted for). */
+/** The Broker's Hall's queue and side quests as the pens see them (FT-109: what each captive is wanted for). */
 const brokerWants = (s: GameState): string[] => {
   const ws = (s.roster.pens ?? []).flatMap(c => captiveWants(s, c).map(w => `  ${c.name}: ${w}`));
-  return ws.length ? ['', "Broker's Hall requests (sell on the requests screen: show contracts):", ...ws] : [];
+  return [...(s.base.buildings[BROKER] ? ['', ...queueLines(s)] : []), ...(ws.length ? ['', "Broker's Hall side quests (hand one over on the side quests screen: show contracts):", ...ws] : [])];
 };
 
 /** D-0605: how long a met Stranger still waits. */
@@ -147,7 +147,7 @@ function mercCard(s: GameState, m: Merc): string[] {
     mercLine(s, m),
     ...earnedEpithets(m).map((t, i) => `  Epithet ${i + 1}${displayedEpithet(m)?.id === t.id ? ' [displayed]' : ''}: ${t.word || 'Unnamed'} · ${t.why}`),
     ...(earnedEpithets(m).length ? ['  epithet <unit> <number> to display, or add a new name to rename.'] : []),
-    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpBoostText(m) ? ` (${xpBoostText(m)}: Job and quest XP)` : ''} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.obedience ? ` · Obedience ${m.obedience.level} (caps its skills)` : ''}${m.thrall ? ` · sells ${marketSale(m)}g (worth ${captivePrice(m)}g)` : ''}`,
+    `  ${m.thrall ? 'Thrall' : 'Merc'} ${starText(unitStar(m))} (its best skill star, display only) · Lv ${m.level} (its top skill) · top skill XP ${r1(xpBar(m).xp)}/${xpBar(m).need ?? '-'}${xpBoostText(m) ? ` (${xpBoostText(m)}: Job and quest XP)` : ''} · ${gateText(s, m)} · wage ${wage(m)} · joined week ${m.joined}${m.thrall ? ` · worth ${captivePrice(m)}g as a captive` : ''}`,
     ...(xpBar(m).why ? [`  XP bar (one level held): ${xpBar(m).why}`] : []),
     ...bodyLines(m),
     ...moraleLines(s, m),
@@ -182,7 +182,7 @@ function captiveCard(s: GameState, c: Merc): string[] {
     ...whoLines(c),
     ...(c.persona ? [`  ${c.persona}`] : []),
     ...voiceLines(s, c),
-    `  Obedience L${c.obedience?.level ?? 1} xp ${r1(c.obedience?.xp ?? 0)}/${skillXpNeed(c.obedience?.level ?? 1)} (every captive request asks it at the request's level; trained at the Training Pit by a Trainer on Intimidation)`,
+    `  ${obedienceText(c)} (the Broker's Hall's work; fully trained, it sells at its whole price or fills a side quest) · mark: ${MARK_WORDS[markOf(c)]}`,
     `  Skills (BASE levels): ${ALL_SKILLS.filter(k => c.skills[k]).map(row).join(' · ')}`,
     ...captiveWants(s, c).map(w => `  Broker's Hall: ${w}`),
     `  Traits: ${c.traits.map(t => `${t.name} (${traitKindLabel(t.kind).toLowerCase()}${t.skin ? `, shown as ${t.skin}` : ''})`).join(', ')}`,

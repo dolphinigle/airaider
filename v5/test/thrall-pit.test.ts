@@ -1,13 +1,14 @@
-// D-1244 (D-1103 point 1056): thralls lose Obedience; Obedience caps no skill on anyone and is the ask of every captive request; the
-// Training Pit teaches thralls' (and captives') held skills like the Training Ground, its Trainer seat any-hand; captives and thralls never
-// learn Intimidation at the Pit, though a skill XP item still raises it; Control shows on the top bar once the company holds a thrall.
+// D-1244 (D-1103 point 1056): thralls lose Obedience; Obedience caps no skill on anyone (FT-109: it is the Broker's Hall's work, and every
+// captive sale asks it done); the Training Pit teaches thralls' held skills like the Training Ground (a captive nothing, point 1661), its
+// Trainer seat any-hand; thralls never learn Intimidation at the Pit, though a skill XP item still raises it; Control shows on the top bar
+// once the company holds a thrall.
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { canWork, controlView, lessonStatus, learnable, makeBuilding, teachable } from '../src/engine/base';
 import { BROKER, captiveWants, requestMatches, requestNear, requestShort } from '../src/engine/contracts';
 import { saleMatches } from '../src/engine/contracts';
 import { giveItem, itemKey, itemTargets } from '../src/engine/inventory';
-import { OBEDIENCE, PIT, newMerc, skillCap, skillXpTo, trainedLevel } from '../src/engine/roster';
+import { PIT, newMerc, skillCap, trainNeed, trainedLevel } from '../src/engine/roster';
 import { header } from '../src/cli/screen';
 import { JOBS } from '../src/engine/data';
 import { resolveWeek } from '../src/engine/week';
@@ -41,17 +42,17 @@ function base(seed = 5): { s: GameState; t: Merc; th: Merc; c: Merc } {
 }
 
 describe('D-1244: no Obedience on mercs or thralls, and it caps nothing', () => {
-  it('a new game\'s units hold no Obedience; a fresh captive holds Obedience Lv 1; a new thrall none', () => {
+  it('a new game\'s units hold no Obedience; a fresh captive holds none done yet (FT-109: the Broker\'s Hall\'s work); a new thrall none', () => {
     const s = newGame({ seed: 3 });
     for (const m of [...s.roster.mercs, ...s.roster.thralls]) expect(m.obedience).toBeUndefined();
     expect(newMerc(s, { thrall: true }).obedience).toBeUndefined();
-    expect(newMerc(s, { captive: true }).obedience).toMatchObject({ level: 1 });
+    expect(newMerc(s, { captive: true }).obedience).toBe(0);
   });
 
   it('a captive\'s Obedience caps none of its skills', () => {
     const { c } = base();
     c.skills.Cooking = { star: 3, level: 7, xp: 0 };
-    expect(c.obedience!.level).toBe(1);
+    expect(c.obedience).toBe(0);
     expect(trainedLevel(c, 'Cooking')).toBe(7);
     expect(skillCap(c, 'Cooking')).toBe(P.roster.topLevel); // point 1319
   });
@@ -72,19 +73,14 @@ describe('D-1244: the Training Pit teaches like the Training Ground', () => {
     expect(r.ev.some(e => e.t === 'skillXp' && e.unit === th.id && e.skill === 'Cooking' && e.why === 'pit' && e.gained > 0)).toBe(true);
   });
 
-  it('a thrall never learns Obedience or Intimidation at the Pit (the Trainer\'s Intimidation notwithstanding); a captive learns Obedience and its skills, never Intimidation', () => {
+  it('a thrall never learns Intimidation at the Pit (the Trainer\'s Intimidation notwithstanding); a captive learns nothing there (FT-109, D-1103 point 1661)', () => {
     const { t, th, c } = base();
     t.skills.Intimidation = { star: 3, level: 6, xp: 0 };
     th.skills.Intimidation = { star: 3, level: 1, xp: 0 };
     c.skills.Intimidation = { star: 3, level: 1, xp: 0 };
     expect(teachable(th, t, PIT)).toEqual(['Cooking']);
-    expect(teachable(c, t, PIT)).toEqual([OBEDIENCE, 'Cooking']);
-  });
-
-  it('a captive takes skill lessons at the Pit too (the Broker\'s Hall route)', () => {
-    const { s, t, c } = base();
-    const x = play(s, pick(s, ch => ch.id === `pn${idNum(c.id)}`));
-    expect(choices(x).some(ch => ch.cmd.t === 'lesson' && ch.cmd.student === c.id && ch.cmd.trainer === t.id && ch.cmd.skill === 'Cooking')).toBe(true);
+    expect(teachable(c, t, PIT)).toEqual([]);
+    expect(learnable(c, PIT)).toEqual([]);
   });
 });
 
@@ -108,31 +104,31 @@ describe('D-1244: a skill XP item still raises a captive\'s and a thrall\'s Inti
   });
 });
 
-describe('D-1244: every captive request asks Obedience at its level ("just make every captive request require a certain level of obedience")', () => {
-  it('the Broker\'s Hall: a captive with the skill but Obedience below the level does not fill it, is near, and its fill is refused with the reason', () => {
+describe('FT-109: every captive sale and side quest asks a fully trained captive', () => {
+  it('the Broker\'s Hall: a captive fitting the ask but not trained does not fill it, fits it once trained, and its fill is refused with the reason', () => {
     const { s, c } = base();
     s.base.buildings[BROKER] = makeBuilding(BROKER);
     c.skills.Cooking = { star: 3, level: 3, xp: 0 };
-    const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', difficulty: 'easy', level: 3, asks: [{ skill: 'Cooking', level: 3 }], trait: null, askXp: 2 * skillXpTo(3), budget: 40, weeks: 2, until: s.week + 3, pay: { gold: 20, drops: [] }, client: 'a cook', text: '' };
-    s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
-    expect(requestShort(r, c)).toEqual(['Obedience 1 → 3']);
+    const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', harder: false, skill: 'Cooking', star: 2, trait: null, bonus: 26, until: s.week + 3, client: 'a cook', text: '' };
+    s.broker = { requests: [r], first: [], taken: { captive: 0, gold: 0 } };
+    expect(requestShort(r, c)).toEqual([`not fully trained (${trainNeed(c)} WP to go)`]);
     expect(requestMatches(s, r)).toEqual([]);
     expect(requestNear(s, r).map(x => x.id)).toEqual([c.id]);
     const x = { ...clone(s), screen: { name: 'contracts' as const, from: 'base' as const } };
     expect(choices(x).some(ch => ch.cmd.t === 'brokerFill')).toBe(false);
     expect(step(x, { t: 'brokerFill', request: r.id, unit: c.id }).events.some(e => e.t === 'error')).toBe(true);
-    expect(captiveWants(s, c)).toEqual([`train Obedience 1 → 3 by week ${r.until} for request 1 (${r.budget} gold and more)`]);
-    c.obedience = { ...c.obedience!, level: 3 };
+    expect(captiveWants(s, c)[0]).toMatch(/^fits side quest 1 once trained/);
+    c.obedience = trainNeed(c);
     expect(requestMatches(s, r).map(m => m.id)).toEqual([c.id]);
   });
 
-  it('a faction\'s captive sale asks Obedience at its level too', () => {
+  it('a faction\'s captive sale asks a fully trained captive too', () => {
     const { s, c } = base();
     c.skills.Cooking = { star: 3, level: 3, xp: 0 };
     const race = c.traits.find(t => t.kind === 'race')!.name;
     const o: CaptiveOffer = { id: 'o1', kind: 'captive', status: 'open', client: 'x', skill: 'Cooking', level: 3, trait: { kind: 'race', value: race, of: 'race' }, text: '' };
     expect(saleMatches(s, o)).toEqual([]);
-    c.obedience = { ...c.obedience!, level: 3 };
+    c.obedience = trainNeed(c);
     expect(saleMatches(s, o).map(m => m.id)).toEqual([c.id]);
   });
 });
@@ -149,21 +145,22 @@ describe('D-1244: Control on the top bar once there are thralls ("pls display co
   });
 });
 
-describe('D-1103 point 1095: a thrall takes either Trainer seat and teaches all but Obedience', () => {
-  it('a thrall Trainer at the Pit teaches a captive Cooking, never Obedience, and converts nobody', () => {
+describe('D-1103 point 1095: a thrall takes either Trainer seat', () => {
+  it('a thrall Trainer at the Pit teaches another thrall Cooking and converts nobody; a captive takes no skill lesson (FT-109)', () => {
     const { s, th, c } = base();
     th.skills.Cooking = { star: 3, level: 6, xp: 0 }; th.skills.Intimidation = { star: 3, level: 6, xp: 0 }; th.skills.Leadership = { star: 3, level: 6, xp: 0 };
+    const th2 = newMerc(s, { thrall: true });
+    th2.skills.Cooking = { star: 3, level: 1, xp: 0 }; th2.morale = 1e9; th2.moraleLevel = 10;
+    s.roster.thralls.push(th2);
     s.base.buildings[PIT]!.jobs[0]!.workers = [th.id];
     expect(canWork(th, JOBS[PIT]![0]!)).toBe(true);
-    s.screen = { name: 'pens', id: c.id, from: 'base' };
-    expect(teachable(c, th, PIT)).toContain('Cooking');
-    expect(teachable(c, th, PIT)).not.toContain(OBEDIENCE);
-    const r = step(s, { t: 'lesson', building: PIT, student: c.id, trainer: th.id, skill: OBEDIENCE, target: 2 });
-    expect(r.events.some(e => e.t === 'error')).toBe(true); // not a listed choice: refused
+    expect(teachable(th2, th, PIT)).toContain('Cooking');
+    s.screen = { name: 'pens', id: th2.id, from: 'base' };
+    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && x.cmd.student === th2.id && x.cmd.skill === 'Cooking')).toBe(true);
+    const r = step(s, { t: 'lesson', building: PIT, student: c.id, trainer: th.id, skill: 'Cooking', target: 2 });
+    expect(r.events.some(e => e.t === 'error')).toBe(true); // a captive learns nothing at the Pit
     const r2 = step(s, { t: 'lesson', building: PIT, student: c.id, trainer: th.id, skill: '', target: 0, convert: 'merc' });
     expect(r2.events.some(e => e.t === 'error')).toBe(true);
-    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && x.cmd.skill === 'Cooking')).toBe(true);
-    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && x.cmd.skill === OBEDIENCE)).toBe(false);
     expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.trainer === th.id && !!x.cmd.convert)).toBe(false);
   });
   it('a thrall Trainer at the Training Ground teaches a merc', () => {

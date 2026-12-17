@@ -16,7 +16,7 @@ import { uniqueBonus } from '../base/bonus';
 import { bestOfOdds, ticketRolls, moraleNeed, innLookFor, looksLines, reliquaryE, maxHp, minStar, skillLevel, starRow, wage, xpBar, type XpBar } from '../roster';
 import { power } from '../fight';
 import { loanedOut } from '../contracts/read';
-import { askTop, hallPay, payRule } from '../contracts';
+import { askCap, brokerBonus, hallWork, openRequests, payRule, requestAskText } from '../contracts';
 import { arsenalE, unlockedItems } from '../quest/items';
 import { needFree } from '../events/read';
 import { AUTO_NEXT, autoFloor, autoKeyOn, autoOn, autoPrio, boostMods, keysCheapFirst, lastGood, recipesAt, skipWords, tileGate, tileGood, tileLabel, tilePrice, tileRecipe, tileYield } from '../base/tiles';
@@ -24,6 +24,7 @@ import { BATTLE_ITEMS, BUILDINGS, DREADS, GOODS, NEEDS, NEED_BUILDING, NEED_GLYP
 import { controlNow, controlView, setControlProjector, TORTURE as TORTURE_ROOM, manpowerLimit, manpowerUsed, nextManpower, mpText, type ManpowerNext } from '../base/manpower';
 import { standingAt, standingOf, tierAt } from '../base/ladder';
 import { allUnits, clone, moraleArrowText, round1 } from '../util';
+import { starText } from '../text';
 import { figText, goodsMult } from '../base/wp';
 import { biomeWhy } from '../world/map';
 import { previewWeek, projectHome, stockView, unmetByNeed, type HomeProjection, type WeekPreview } from './index';
@@ -818,9 +819,8 @@ export function workDoes(s: GameState, name: string): string[] | null {
     ];
   }
   if (name === "Broker's Hall") return [ // D-1094 point 25
-    "Buyers ask for trained captives. A request pays the captive's full price plus a bonus: the training it asks, paid as if your Trainer had quested those weeks at the request's difficulty, less the quest's risk; half in gold, half in loot.", // D-1264
-    // D-1103 point 1014: rowPay, no toggles
-    `Requests ask up to Lv ${askTop(s)}, your Prestige tier. Its Effectiveness +${pc0(buildingEff(s, name))} against the +${pc0(stepTarget(askTop(s)))} its tier steps should give at Lv ${askTop(s)}: ×${hallPay(askTop(s), buildingEff(s, name)).toFixed(2)} on every new request.`,
+    `Its Handlers train the captives' Obedience, one at a time, the cheapest first: a captive worth X gold needs X / ${P.base.wpToGold} WP. Now ${round1(hallWork(s))} WP a week (its Effectiveness +${pc0(buildingEff(s, name))} raises it). Fully trained, a captive sells at its whole price at the Captive Market.`, // FT-109
+    `Side quests ask for a fully trained captive with a skill at a least star (up to ${starText(askCap(s))} now), a harder one a trait too; they pay its price x${P.broker.mult} (x${P.broker.harderMult} harder) + ${brokerBonus(s)} gold.`,
   ];
   if (name === 'War Room') {
     return [ // D-1019
@@ -840,10 +840,12 @@ export function workDoes(s: GameState, name: string): string[] | null {
     const job = name === 'Inn' ? 'Recruiter' : 'Trafficker';
     return [
       name === 'Inn' ? `One recruit Unknown a staffed week, free. Its star is the best of as many rolls as the ${job}s' work times the Inn's Effectiveness (a Lv 1 ${job}: one roll): more and better ${job}s, a rarer Unknown.`
-        : `One captive Unknown a staffed week (once the pens stand), free: the best of as many rolls as the ${job}s' work times its Effectiveness. Built, captives sell here for half their worth.`,
+        : `One captive Unknown a staffed week (once the pens stand), free: the best of as many rolls as the ${job}s' work times its Effectiveness. Built, a fully trained captive sells here at its whole price.`,
       ...(n > 0 ? [`${Math.round(n * 10) / 10} rolls this week, as planned (Effectiveness +${pc0(buildingEff(projectedState(s), name))}): ${bestOfOdds(n).filter(([, p]) => p >= 0.0001).map(([st, p]) => `${star(st)} ${pcx(p)}`).join(', ')}.`]
         : [`No ${job} at work this week: no Unknown.`]),
       ...looksLines(s, name),
+      // FT-109 item 9: the Captive Market's screen shows the Broker's Hall's open side quests, so its Wanted notice can match them
+      ...(name === CAPTIVE_MARKET ? openRequests(s).map(({ r, n }) => `Broker's Hall side quest ${n}: ${r.client} wants ${requestAskText(r)} (through week ${r.until}).`) : []),
     ];
   }
   if (name !== 'Market') return null;

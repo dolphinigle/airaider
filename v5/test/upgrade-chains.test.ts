@@ -23,14 +23,14 @@ describe('upgrade chains (D-1103 point 1584)', () => {
     b.nodes[SHARP_NODE] = 1;
     expect(nodeState(s, b, node('Captive Market', EXACT_NODE)).blocked ?? '').not.toMatch(/needs .* first/);
   });
-  it('the Inn, the War Room and the Broker\'s Hall chain the same way', () => {
+  it('the Inn and the War Room chain the same way (FT-109: the Broker\'s Hall has one upgrade, no chain)', () => {
     expect(node('Inn', EXACT_NODE).after).toBe(SHARP_NODE);
     expect(node('Inn', SHARP_NODE).after).toBe(KIN_NODE);
     expect(node('War Room', 'special:Nightmare quests').after).toBe('special:Hard quests');
     expect(node('War Room', 'special:Hard quests').after).toBe('special:Medium quests');
     expect(node('War Room', 'special:Super lean').after).toBe('special:Strong lean');
     expect(node('War Room', 'special:Strong lean').after).toBe('special:Reward targeting');
-    expect(node("Broker's Hall", 'special:Nightmare Requests').after).toBe('special:Hard Requests');
+    expect(node("Broker's Hall", 'special:Second Request').after).toBeUndefined();
   });
   it('a save owning a later step without the earlier keeps it lit', () => {
     const { s, b } = at4('Captive Market');

@@ -217,9 +217,12 @@ export function checkRules(D, C, ops) {
   { const bt = Object.fromEntries(C.buildings.map(b => [b.name, b.buildTier ?? 1])); for (const b of D.buys) if (bt[b.building] && b.tier < bt[b.building]) bad('R52', `${b.building}'s ${b.what} counted at T${b.tier}`, 'derive.mjs buys'); }
   // R53: the office's offers from the peg
   D.office.forEach(o => { if (!near(o.S, o.side / T.OFFERS[o.tier - 1])) bad('R53', `T${o.tier}: an offer's S is not the side incomes / the offers`, 'derive.mjs office'); });
-  // R54 (D-1263, D-1264): a captive request pays its ask's work at the quest's multiplier less the quest's risk at its tier (5 / 20 / 30 / 30%)
-  if (!eqJ(C.P.broker?.risk, [0.05, 0.2, 0.3, 0.3])) bad('R54', `the Broker's Hall risk ${JSON.stringify(C.P.broker?.risk)}, D-1263's 5 / 20 / 30 / 30%`, 'P.broker.risk');
-  if (C.P.broker?.mult || C.P.broker?.scale) bad('R54', 'the Broker\'s Hall has its own multipliers again (D-1264: the quest\'s)', 'P.broker');
+  // R54 (FT-109, D-1103 points 1680, 1684): the captive price ladder is the designer's; a side quest pays the price x 1.1 (x 1.2 harder) + S;
+  // the Hall's team earns less than a quest after its losses, even with a side quest every week
+  { const pr = C.P.captives?.price ?? [];
+    if (pr[2] !== 20 || pr[3] !== 50 || pr[4] !== 100 || pr[5] !== 400) bad('R54', `the captive prices ${JSON.stringify(pr)}: the designer's 2★ 20, 2.5★ 50, 3★ 100, 3.5★ 400`, 'P.captives.price');
+    if (C.P.broker?.mult !== 1.1 || C.P.broker?.harderMult !== 1.2) bad('R54', 'a side quest\'s multipliers are not the designer\'s 1.1 / 1.2', 'P.broker.mult, harderMult');
+    for (const h of D.loot.hall ?? []) if (h.every1 >= h.quest) bad('R54', `Lv ${h.L}: the Broker's Hall's team earns ${h.every1.toFixed(2)} of a job with a side quest every week, not under a quest's ${h.quest.toFixed(2)}`, 'P.broker, P.captives.price'); }
   // R56: the flat gold share
   if (!eqJ(W('loot.questGold'), T.COIN_SHARE) || !eqJ(T.COIN_SHARE, { easy: 0.7, medium: 0.6, hard: 0.5, nightmare: 0.4 })) bad('R56', 'questGold is not 70 / 60 / 50 / 40%', 'COIN_SHARE');
   if (!eqJ(C.P.loot.goldChance, { easy: 0.5, medium: 0.4, hard: 0.25, nightmare: 0.1 })) bad('R56', `the Gold chance ${JSON.stringify(C.P.loot.goldChance)}, the designer's 50 / 40 / 25 / 10%`, 'P.loot.goldChance');

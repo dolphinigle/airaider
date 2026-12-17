@@ -8,7 +8,7 @@ import { makeBuilding } from '../src/engine/base';
 import { seedRng } from '../src/engine/rng';
 import { dealBoard, OFFICE } from '../src/engine/contracts';
 import { EMBASSY, FACTION, favourKey } from '../src/engine/factions';
-import { captivePrice, newMerc, newTicket, thingPrice, ticketUnit, PENS } from '../src/engine/roster';
+import { captivePrice, newMerc, newTicket, thingPrice, ticketUnit, trainNeed, PENS } from '../src/engine/roster';
 
 function withEvent(kind: 'trade' | 'intelligence', seed = 5): GameState {
   const s = newGame({ seed });
@@ -44,6 +44,7 @@ describe('D-1137: a relation event deals one-off relic requests and captive sale
     s.base.buildings[PENS] = makeBuilding(PENS);
     s.base.buildings[OFFICE]!.tier = 1; // a Supply-only office: the event's captive sale still comes (its own kind)
     const c = newMerc(s, { captive: true });
+    c.obedience = trainNeed(c); // FT-109: a captive sale asks a fully trained captive
     s.roster.pens.push(c);
     const got = dealt<CaptiveOffer>(s, 'captive', 60);
     expect(got.length).toBeGreaterThan(3);

@@ -30,7 +30,7 @@ import {
   P, CAPTIVE_MARKET, DECAY_NODE, sellables, activeNodes, activeSlots, activeTier, awayCost, buildCost, buildable, canWork, checkChance, checkPreview, choices, estimateQuest, placeBonus, quickQuest, freeCells, freePens, freeRooms, housingCap, topUpFor, jobOf, libraryOpen, nodeState,
   power, prestigeFree, researchOpen, effLevel, worldSquad, treeOf, wage, NEED_OF, BEDS_NODE, HARD_NODE, NIGHTMARE_NODE,
   baseLevel, lessonFor, lessonStatus, lessonsOf, skillCap, starCap, studentsOf, teachable, trainerCandidates, trainerPlaces, traineeOf, teacherSkill, awayIds, OBEDIENCE,
-  BROKER, openRequests, requestMatches, requestNear, requestPay, captivePrice,
+  BROKER, openRequests, requestMatches, requestNear, requestPay, captivePrice, trainQueue, weeksFirst, requestWeeksLeft, fullyTrained, markOf,
   thingPrice,
   rungsPaid, unitStar, unitWorth, RELIQUARY, relicHolders, relicMenuOpen, relicOf, relicPower, relicModFits, orbBlock, isOrb,
   PIT, bestBase, pensOpen,
@@ -41,7 +41,6 @@ import {
 } from '../engine/index';
 import { BASIC_NEEDS, BUILDINGS, BUILDING_NAMES, DREADS, GOODS, JOBS, LEAVE_NEEDS, LEDGER, NEED_BUILDING, NEEDS, isBattleSkill, tierMaterials, type SkillName } from '../engine/data';
 import { findUnit, sameCmd } from '../engine/util';
-import { marketSale } from '../engine/roster';
 import { marketClosing, raidTake } from '../engine/events';
 import { levelTier } from '../engine/loot/table';
 import { EMBASSY, decayAt, favourKey } from '../engine/factions';
@@ -178,8 +177,7 @@ export const HABITS = {
   slaverSlot: 60,         // D-1068: its Trafficker, while the company wants another captive (wantsCaptive)           // the Captive Yard (the pens) is researched at this score once Prison stands (its cells take the upgraded thralls)
   pitWant: 40,            // ... the Training Pit once the pens stand and a unit holds the Trainer's skill (lessons)
   brokerWant: 45,
-  pitHallSlot: 72,        // D-1094 point 32 (3): the Pit's Trainer places while the Broker's Hall has requests open (a Trainer's week pays as a quest's): just under the first Work Yard hand         // D-1094 point 25: the Broker's Hall once the Pit stands (the captive pillar: train captives, sell them to requests)
-  pitSlot: 45,            // ... the Pit's Trainer slot ranks here while the pens hold captives (else 20, like the Training Ground)
+  handlerSlot: 60,        // FT-109: the Broker's Hall's Handler while a captive waits in its queue (one, as the Captive Market's Trafficker: point 1669, a Handler keeps up with a Trafficker)         // D-1094 point 25: the Broker's Hall once the Pit stands (the captive pillar: train captives, sell them to requests)
   masterSlot: 101.5,      // D-0812 point 3 (D-0816): the first Thrall master place (D-1063: as many as Control needs) ranks here: at 70 (the need servers' rank) the only Intimidation hands stayed on a Prestige or food slot and 10 thralls sat at Discipline 0 (seed 1, weeks 90-120); E-0357: 90 -> 101.5, above prestigeHoldSlot (the staffing's sole-hand rule still keeps a Prestige building's only possible worker on it)
   masterSlotMore: 90,     // E-0357: ... each further place the thralls need ranks here, except in a thrall company ('many': masterSlot for every place); at 101.5 for every player seed 1 lost 5 rungs by week 60 (the masters came off the Prestige buildings)
   masterPlaceWant: 85,    // E-0357: a Thrall master place is bought at this score once the places are full with captives waiting (was 70: a Prestige-short thrall company bought every tier step first and stayed at 4 thralls on one place to week 60)
@@ -957,7 +955,7 @@ export function chooseQuest(s: GameState): Chosen | null {
 function threatStake(s: GameState, q: GameState['quest']['board'][number]): number {
   const t = q.threat;
   if (!t) return 0;
-  if (t.kind === 'escape') { const u = t.unit ? findUnit(s, t.unit) : undefined; return u ? marketSale(u) : 0; } // D-1103 point 1234: a thrall no longer sells, so its worth as a sale
+  if (t.kind === 'escape') { const u = t.unit ? findUnit(s, t.unit) : undefined; return u ? captivePrice(u) : 0; } // D-1103 point 1234: a thrall no longer sells, so its worth as a captive (FT-109: its whole price)
   return raidTake(q);
 }
 
@@ -1231,7 +1229,8 @@ function ownSlotPrio(s: GameState, b: string, k: number, copy: number, x: JobCtx
   if (b === 'Inn') return fighterShort(s) ? 97 : freeRooms(s) > 0 || x.jobGap ? 88 : 50;
   if (b === EMBASSY) return copy ? 0 : HABITS.embassySlot; // D-1122: one Envoy (the Market's Trader is gone, D-1103 point 356)
   if (b === PIT && !copy && x.convert) return HABITS.convertSlot; // D-1188: a conversion runs or is wanted soon (the old Warden place's rank)
-  if (b === PIT) return s.roster.pens.length && !HABITS.ignoreOptional ? (openRequests(s).length ? HABITS.pitHallSlot : HABITS.pitSlot) : 20; // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
+  if (b === BROKER) return !copy && !HABITS.ignoreOptional && trainQueue(s).length ? HABITS.handlerSlot : 0; // FT-109: a Handler while a captive waits to be trained
+  if (b === PIT) return 20; // FT-109 (D-1103 point 1661): the Pit trains no captive (its conversions rank above) // D-0428: the Trainer's WP are the captives' lessons; D-1094 point 32 (3): with requests open a Trainer earns as a quest does
   if (b === 'Training Ground') return 20;
   return 20;
 }
@@ -1514,70 +1513,23 @@ function sellCaptive(s: GameState, c: Merc): Act | null {
 }
 
 /**
- * D-1094, D-1096 (captives.md section 3): what the Training Pit's one trainee should learn: the captive nearest an open request (the
- * best-paying first), else the best captive; its wants are Obedience up to the highest asked level (D-1244: every request asks it), then
- * each asked skill short of its level; with no request, Obedience then its best-star skill below the star cap. Each want: [skill, target].
- */
-function pitPlan(s: GameState): { id: string; wants: [string, number][] } | null {
-  let best: { id: string; wants: [string, number][]; v: number } | null = null;
-  for (const { r } of openRequests(s)) for (const c of requestNear(s, r)) {
-    const top = Math.max(...r.asks.map(a => a.level), r.level);
-    const wants: [string, number][] = [...(baseLevel(c, OBEDIENCE) < top ? [[OBEDIENCE, top] as [string, number]] : []), ...r.asks.filter(a => baseLevel(c, a.skill) < a.level).map(a => [a.skill, a.level] as [string, number])];
-    const v = 1000 + r.budget;
-    if (!best || v > best.v) best = { id: c.id, wants, v };
-  }
-  if (best) return best;
-  const c = [...s.roster.pens].sort((a, b) => captiveScore(b) - captiveScore(a) || a.id.localeCompare(b.id))[0];
-  if (!c) return null;
-  const k = (Object.keys(c.skills) as SkillName[]).filter(x => x !== 'Intimidation' && c.skills[x]!.level < Math.min(P.roster.maxLevel, starCap(c.skills[x]!.star)))
-    .sort((x, y) => c.skills[y]!.star - c.skills[x]!.star || c.skills[y]!.level - c.skills[x]!.level || x.localeCompare(y))[0];
-  const goal = k ? Math.min(P.roster.maxLevel, starCap(c.skills[k]!.star)) : P.roster.maxLevel;
-  return { id: c.id, wants: [[OBEDIENCE, goal], ...(k ? [[k, goal] as [string, number]] : [])] };
-}
-
-/**
- * The Pit's lessons (D-1096 point 40): stop a dead one, then give each free Trainer the first want of pitPlan's trainee it can teach
- * (the target held to its own level); a trainee the plan no longer wants is replaced (its lessons go with the new pick).
- */
-function pitAct(s: GameState): Act | null {
-  if (!s.base.buildings[PIT] || HABITS.ignoreOptional) return null;
-  const at: Target = { screen: 'pens' };
-  for (const l of lessonsOf(s, PIT)) {
-    const st = lessonStatus(s, l);
-    if (!st.teaching && deadLesson(st.reason)) { const a = listed(s, at, { t: 'endLesson', building: PIT, trainer: l.trainer }); if (a) return a; }
-  }
-  if (lessonsOf(s, PIT).some(l => l.convert)) return null; // D-1188: a conversion runs: the trainee stays until it converts
-  const plan = pitPlan(s), away = new Set(awayIds(s));
-  if (!plan) return null;
-  const cur = traineeOf(s, PIT), taught = new Set(lessonsOf(s, PIT).filter(l => l.student === plan.id).map(l => l.skill));
-  if (cur === plan.id && lessonsOf(s, PIT).length >= trainerPlaces(s, PIT)) return null;
-  const want = desiredJobs(s).want, needs = squadNeeds(s); // D-1103 point 1472: a spare hand teaches from its own seat
-  const free = trainerCandidates(s, PIT, plan.id).filter(t => !away.has(t.id) && !want.has(t.id) && !needs.has(t.id) && !lessonsOf(s, PIT).some(l => l.trainer === t.id));
-  for (const t of free) for (const [k, target] of plan.wants) {
-    if (taught.has(k) && cur === plan.id) continue;
-    const c = s.roster.pens.find(x => x.id === plan.id)!, top = Math.min(target, baseLevel(t, teacherSkill(k)));
-    if (top <= baseLevel(c, k)) continue;
-    // a lesson the stop rule above would end at once (its skill capped, ...) is never started: it looped start / stop
-    if (deadLesson(lessonStatus(s, { building: PIT, student: plan.id, trainer: t.id, skill: k as never, target: top }).reason)) continue;
-    return { at: { screen: 'pens' }, cmd: { t: 'lesson', building: PIT, student: plan.id, trainer: t.id, skill: k, target: top } }; // point 1472: the handler checks it
-  }
-  return null;
-}
-
-/**
- * The Broker's Hall (D-1094 points 25 to 35), a sensible player: sell a captive that fills a request (it always pays more than its full
- * price, double the Market's); reroll a request no captive in the pens could ever fill (none holds its skills, or D-1264's rolled level is
- * over what the mercs can teach: their best level), while the gold past the reserve pays.
+ * The Broker's Hall (FT-109), a sensible player: hand a fully trained captive to the side quest that pays most; train first one that fits
+ * a side quest with nobody trained or picked for it, if it would be ready before the side quest goes; reroll a side quest no captive in
+ * the pens fits, while the gold past the reserve pays.
  */
 function brokerAct(s: GameState): Act | null {
   if (!s.base.buildings[BROKER] || HABITS.ignoreOptional) return null;
   const at: Target = { screen: 'contracts' };
   let best: { cmd: Command; v: number } | null = null;
-  for (const { r } of openRequests(s)) for (const c of requestMatches(s, r)) { const v = requestPay(r, c).total - captivePrice(c); if (!best || v > best.v) best = { cmd: { t: 'brokerFill', request: r.id, unit: c.id }, v }; }
+  for (const { r } of openRequests(s)) for (const c of requestMatches(s, r)) { const v = requestPay(r, c).total; if (!best || v > best.v) best = { cmd: { t: 'brokerFill', request: r.id, unit: c.id }, v }; }
   if (best) { const a = listed(s, at, best.cmd); if (a) return a; }
-  if (s.roster.pens.length && s.gold - P.broker.reroll >= goldReserve(s)) {
-    const teach = Math.max(0, ...s.roster.mercs.map(m => m.level));
-    const dead = openRequests(s).find(({ r }) => !requestMatches(s, r).length && (!requestNear(s, r).length || r.level > teach));
+  for (const { r } of openRequests(s)) {
+    if (r.unit || requestMatches(s, r).length) continue;
+    const pick = requestNear(s, r).map(c => ({ c, w: weeksFirst(s, c) })).filter(x => x.w != null && x.w <= requestWeeksLeft(s, r)).sort((a, b) => a.w! - b.w! || a.c.id.localeCompare(b.c.id))[0];
+    if (pick) { const a = listed(s, at, { t: 'brokerAim', request: r.id, unit: pick.c.id }); if (a) return a; }
+  }
+  if (s.roster.pens.length && s.gold - P.contracts.reroll >= goldReserve(s)) {
+    const dead = openRequests(s).find(({ r }) => !r.unit && !requestMatches(s, r).length && !requestNear(s, r).length);
     if (dead) { const a = listed(s, at, { t: 'brokerReroll', request: dead.r.id }); if (a) return a; }
   }
   return null;
@@ -1675,9 +1627,10 @@ function convertSlotWanted(s: GameState): boolean {
 }
 
 /**
- * D-0428, D-0857, a simple sensible player with the pens (the Broker's Hall's requests are filled in brokerAct first): sell a weak
- * captive no request wants (below HABITS.keepCaptiveStar); send a thrall back to the pens while over the manpower limit with masters short;
- * D-1188: start the conversion convertPick names on the Pit's best Intimidation Trainer (the staffing put there); then the Pit's lessons (pitAct).
+ * D-0428, D-0857, a simple sensible player with the pens (the Broker's Hall's side quests are filled in brokerAct first): sell a weak
+ * captive no side quest wants (below HABITS.keepCaptiveStar, once fully trained); FT-109: with the Broker's Hall, mark "train, then sell"
+ * every captive no side quest wants and no conversion would take (convertOrders' test); send a thrall back to the pens while over the manpower limit
+ * with masters short; D-1188: start the conversion convertPick names on the Pit's best Intimidation Trainer (the staffing put there).
  */
 function pensAct(s: GameState): Act | null {
   if (HABITS.ignoreOptional || !pensOpen(s)) return null;
@@ -1699,6 +1652,14 @@ function pensAct(s: GameState): Act | null {
   if (!pens.length) return null;
   const weak = pens.find(c => unitStar(c) < HABITS.keepCaptiveStar && !wanted.has(c.id));
   if (weak) { const a = sellCaptive(s, weak); if (a) return a; }
+  if (s.base.buildings[BROKER]) {
+    const orders = convertOrders(s), recent = [...s.roster.mercs].sort((a, b) => b.joined - a.joined).slice(0, HABITS.winOverRecent);
+    const bar = recent.length ? recent.reduce((a, m) => a + unitStar(m), 0) / recent.length : 0;
+    const convertible = (c: Merc): boolean => orders.includes('thrall') || (orders.includes('merc') && unitStar(c) > bar); // convertOrders' own test
+    for (const c of pens) {
+      if (markOf(c) === 'train' && !wanted.has(c.id) && !convertible(c)) { const a = listed(s, at, { t: 'brokerMark', unit: c.id, mark: 'sell' }); if (a) return a; }
+    }
+  }
   // D-1188, D-1244: the Pit's best Intimidation Trainer (the staffing put there; else its best hand, to win over) converts the best captive it would convert soon
   const m = convertTrainer(s, 'thrall') ?? convertTrainer(s, 'merc');
   if (!convertingTrainer(s) && m && !awayIds(s).includes(m.id) && !squadNeeds(s).has(m.id)) { // never a fighter the quest needs
@@ -1706,7 +1667,7 @@ function pensAct(s: GameState): Act | null {
     const a = p && listed(s, at, { t: 'lesson', building: PIT, student: p.captive.id, trainer: m.id, skill, target: 0, convert: p.order });
     if (a) return a;
   }
-  return pitAct(s);
+  return null;
 }
 
 // ------------------------------------------------------------ Needs access: a short good goes to the mercs it helps most
@@ -2377,7 +2338,7 @@ function researchScore(s: GameState, id: string, wanted: Set<string>, unbuilt: n
   else if (id === 'Captive Yard') v = s.base.buildings[TORTURE] && HABITS.thralls !== 'none' ? (HABITS.thralls === 'many' ? 85 : HABITS.pensWant) : 0; // D-1063: the thralls' Wellbeing, once Control stands (D-1188: thralls are made in the Pit)
   else if (id === RELIQUARY) v = s.roster.relics.length || s.roster.tickets.some(t => t.kind === 'relic') ? HABITS.reliquaryWant : HABITS.reliquaryIdle; // D-1179: it opens the Relic menu
   else if (id === CAPTIVE_MARKET) v = keepsThralls(s) || s.base.buildings[BROKER] ? HABITS.captiveMarketWant : 0; // D-1068: once it keeps thralls; D-1095: or sells captives at the Broker's Hall
-  else if (id === BROKER) v = s.base.buildings[PIT] && pensOpen(s) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // D-1094 point 25: the captive pillar's requests, once the Pit trains (D-1178: no relic request)
+  else if (id === BROKER) v = pensOpen(s) && !HABITS.ignoreOptional ? HABITS.brokerWant : 0; // FT-109 (D-1103 point 1682): it needs only the Prison: it trains the captives to sell
   else if (id === PIT) v = pensOpen(s) && s.roster.mercs.some(u => u.skills.Intimidation) ? HABITS.pitWant : 0; // D-0428: captives' skill lessons (a Trainer, a merc (D-0845), holds Intimidation)
   // Terror, once there are thralls to level; E-0355: the Torture Chamber once one thrall stands (its masters are the thralls' Discipline)
   else if (id === TORTURE) v = HABITS.thralls !== 'none' && (s.roster.thralls.length >= 1 || s.roster.pens.length >= 1) ? HABITS.tortureWant : 0; // D-1063: Control before the first thrall (captives in the pens)

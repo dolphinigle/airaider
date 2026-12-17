@@ -5,7 +5,7 @@ import { describe, expect, it } from 'vitest';
 import { P, choices, newGame, step } from '../src/engine';
 import { CAPTIVE_MARKET, KIN_NODE, buildCost, buildTier, makeBuilding, treeOf, nodeCost } from '../src/engine/base';
 import { BUILDINGS, JOBS, RESEARCH_NODES } from '../src/engine/data';
-import { INN_SEEK_NODE, buildingTicketOdds, captiveMarketTicket, meanTicketStar, newMerc, newTicket, sellables } from '../src/engine/roster';
+import { INN_SEEK_NODE, buildingTicketOdds, captiveMarketTicket, meanTicketStar, newMerc, newTicket, sellables, trainNeed } from '../src/engine/roster';
 import { nextWeekQuest } from '../src/engine/quest';
 import { minStar } from '../src/engine/roster/tickets';
 import type { GameState } from '../src/engine/types';
@@ -39,9 +39,10 @@ describe('D-1068: the Captive Market', () => {
     expect(nodeCost(CAPTIVE_MARKET, treeOf(CAPTIVE_MARKET).find(n => n.id === KIN_NODE)!, 0).prestige).toBe(0);
   });
 
-  it('captives in the pens sell only once it stands; no Unknown and no Stranger ever sells (D-1103 point 1684)', () => {
+  it('fully trained captives in the pens sell only once it stands; no Unknown and no Stranger ever sells (D-1103 point 1684)', () => {
     const s = base(false);
-    s.roster.pens.push(newMerc(s, { captive: true }));
+    const c = newMerc(s, { captive: true }); c.obedience = trainNeed(c); // FT-109: only fully trained
+    s.roster.pens.push(c, newMerc(s, { captive: true }));
     s.roster.tickets.push(newTicket(s, 'captive', 1, 3, 'quest'));
     s.roster.met.push(newMerc(s, { captive: true }));
     expect(sellables(s).filter(x => x.kind === 'captive')).toEqual([]);

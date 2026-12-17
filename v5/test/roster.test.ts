@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest';
 import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { choices, newGame, P, step } from '../src/engine';
 import {
-  artKey, attrTenths, effLevel, skillXpNeed, captivePrice, marketSale, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMerc, newTicket, sellables, sellThing,
+  artKey, attrTenths, effLevel, skillXpNeed, captivePrice, starPrice, trainNeed, effLevelText, gainSkillXp, injure, levelStarCap, maxHp, newMerc, newTicket, sellables, sellThing,
   attackOf, improvisedAttack, improvisedClass, improvisedSkill, mainSkill, rollBattleSkill, rollCombat, skillLevel, styleOf, starCap, starters, topSkill, weeklyXp, climbStar, payWages, wage, ticketValue, bestSkill, starCurve, unitStar, unitTicketStar, unitWorth,
   dealtStar, injuryCap, injuryFee, laidUp, newInjury,
 } from '../src/engine/roster';
@@ -317,8 +317,7 @@ describe('mercs.md checklist: relics', () => {
     expect(t.gold).toBe(-50 + sell.reduce((a, x) => a + x.price, 0));
     expect(t.roster.tickets.map(x => x.kind)).toEqual(['relic', 'recruit']);
   });
-  it('D-1094 points 11, 13: a revealed captive is worth its star\'s line + its skills\' XP and sells at half; a thrall the same', async () => {
-    const { thrallPrice } = await import('../src/engine/roster');
+  it('FT-109: a revealed captive is worth its star\'s price and sells whole, only once in the pens and fully trained', () => {
     let s = onScreen(game(), 'unknowns');
     s.base.buildings['Captive Market'] = makeBuilding('Captive Market'); // D-1068: captives sell once it stands
     const tk = newTicket(s, 'captive', 1, 10, 'quest');
@@ -326,12 +325,13 @@ describe('mercs.md checklist: relics', () => {
     s = by(s, `rv${tk.id.replace(/^\D+/, '')}`).s;
     const c = s.roster.met[0]!;
     expect(c.dropLevel).toBe(10);
-    expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (unitStar(c) - 1))); // fresh: every skill at Lv 1, no XP held
+    expect(captivePrice(c)).toBe(starPrice(unitStar(c)));
     expect(sellables(s).some(x => x.id === c.id)).toBe(false); // D-1103 point 1684: a Stranger never sells, only a captive in the pens
     s.base.buildings.Prison = makeBuilding('Prison');
     s = by(s, `keep${c.id.replace(/^\D+/, '')}`).s;
-    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(marketSale(c));
-    expect(thrallPrice(c)).toBe(captivePrice(c));
+    expect(sellables(s).some(x => x.id === c.id)).toBe(false); // not trained yet
+    s.roster.pens.find(x => x.id === c.id)!.obedience = trainNeed(c);
+    expect(sellables(s).find(x => x.id === c.id)!.price).toBe(captivePrice(c));
   });
 });
 

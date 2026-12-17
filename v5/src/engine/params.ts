@@ -60,7 +60,7 @@ export const P = {
       { offers: 1, goodTier: 4, kinds: ['supply', 'loan'] },
     ] as { offers: number; goodTier: number; kinds: string[] }[],
     weeks: 5,                // D-1103 point 1120 (the designer: "contract office requests should each last 5 weeks same as broker hall"): an offer stands this many weeks
-    reroll: 10,              // D-1103 point 1120 ("and same has reroll too"): a reroll's gold, the Broker's (P.broker.reroll)
+    reroll: 10,              // D-1103 point 1120 ("and same has reroll too"): a reroll's gold; the Broker's Hall's side quests too (FT-109)
     kindWeights: { supply: 1, loan: 1 } as Record<string, number>, // D-0405: each offer one of the kinds its tier allows (byTier), drawn at random; D-0436: each kind's share of the board's places, so a Captive buyer (standing captiveWeeks) is drawn at its weight / captiveWeeks
     // D-1019 (balance-numbers.md, the office table; the peg: side incomes a week = 1/2 the weekly quest's expected surplus, split over the
     // offers): every offer pays what it takes (the goods' value, the loaned merc's week, the item's floor) plus its surplus S. S an offer in
@@ -76,22 +76,19 @@ export const P = {
     loanOver: 0.35,          // sketch: the chance an ask is one level above the dealt merc's BASE level (possibly unfillable)
   },
 
-  // ------------------------------------------------------------ the Broker's Hall (D-1094 points 25 to 35; captives.md section 4)
-  // A copy of the War Room's board (quest/board.ts): its requests stand for weeks and a reroll costs gold. D-1263, D-1264: each request rolls
-  // its asked level L (mostly from half the Prestige tier's top to the top), and pays the training work it asks (its XP, 1 gold an XP, the
-  // Trainer's WP) as if the Trainer had quested those weeks at the request's difficulty, less the quest's risk
+  // ------------------------------------------------------------ the Broker's Hall (FT-109, D-1103 points 1659-1686; captives.md "The rework")
+  // Its Handlers' work (Intimidation, mercs, unlimited places, summed) trains the captives' Obedience in a queue (the cheapest first); a
+  // fully trained captive sells at its whole price or fills a side quest, dealt under the Contracts Office's rules
   broker: {
-    // D-1264 (the designer: "the asked levels should be random, mostly from half to max. below half is possible but rare"): the share of
-    // requests asked below half the Prestige tier's top level (Claude's 15%); the rest draw evenly from half to the top
-    lowShare: 0.15,
-    // D-1263 point 2 (the designer: "as if the trainer is on quest but with a penalty since this is "safe" where quests are risky"): the
-    // quest's risk at the asked level's tier T1-T4, the share of the tier's quests a squad loses (balance.md R42 / R88's winnable share);
-    // a request pays its work x P.quest.mult[its difficulty] x (1 - this) x rowPay
-    risk: [0.05, 0.2, 0.3, 0.3] as number[],
-    secondSkill: 2 / 3,      // Claude's (D-1094 point 28, the designer's "ok that sounds good"): medium's second skill, and nightmare's third, at about 2/3 L (rounded, at least Lv 1)
-    leeway: 1.75,            // Claude's (D-1094 point 32 (6): "if table says training is 4.5 weeks, maybe give 8 weeks"): a request stands its training weeks at its row x this, rounded up
-    reroll: 10, // balance-numbers.md "loot": a reroll is a formality price: D-1066's tile base, a Lv 1 merc's week (1 base WP x WP_TO_GOLD)
-    minLevel: 2,             // Claude's: the lowest asked level (Lv 1 asks nothing: every skill starts there)
+    places: 1,               // point 1669 (the designer: "just make them only have one at start, then later an ugprade allows two requests"): side quests on the board; the tier-2 Second Request a second
+    mult: 1.1,               // point 1684 (the designer: "a SLIGHT multipler plus bonus. e.g., 1.1x ultiplier, or 1.2x for harder ones"): a side quest pays the captive's price x this + S
+    harderMult: 1.2,         // point 1684: a harder side quest (it asks a trait too, Claude's reading) pays the price x this + S
+    harderShare: 1 / 3,      // Claude's: the share of side quests dealt harder
+    fromPens: 0.6,           // Claude's: the share of side quests built from a captive in the pens (its skill at its star, a harder one's trait from it)
+    // Claude's (point 1672: "requests difficulty/reward should scale the same as contract office, from prestige tiers"): the highest star a
+    // side quest asks at the board's tier T1-T4 (T1's only for a Hall built early; it opens at T2); a free ask draws a star from 1.5★ to it
+    askStar: [1.5, 2, 2.5, 3] as number[],
+    minStar: 1.5,            // Claude's: the lowest star asked (a 1★ ask is any captive holding the skill)
   },
 
   // ------------------------------------------------------------ relics: value and qualities (D-1096, D-1178; design/relics.md)
@@ -125,9 +122,10 @@ export const P = {
   // ------------------------------------------------------------ captives in the pens, thralls and mercs made in the Training Pit (D-0428, D-0857, D-1188; design/mercs.md "Captives", training.md; every number a placeholder for the balancer, BT-011)
   captives: {
     pens: 4,                 // D-0428 sketch (D-0404 item 2): 4 pens for each Prison in the hold (D-1063: the pens moved there from the Yard; D-1103 point 1238: no tier term)
-    // D-1094 points 11, 13, 32 (4) (captives.md section 1): a captive's price = its star's worth (P.loot.ticketValue's line, 10 + 22.5 x (star - 1))
-    // + the XP its skills hold, Obedience's included, at 1 gold an XP; the Captive Market buys at marketCut of it (the designer: "sold at 1/2")
-    marketCut: 0.5,
+    // FT-109 (D-1103 points 1664, 1672, 1680; captives.md "The rework" item 1): a captive's price by its star alone, 1★ to 5★ by half stars
+    // (the designer's 2★ 20, 2.5★ 50, 3★ 100, 3.5★ 400; the rest Claude's); the Broker's Hall's work it needs is the price / 10 in WP
+    price: [5, 10, 20, 50, 100, 400, 1000, 4000, 10000] as number[],
+    marketCut: 0.5,          // D-1096 point 10: the Market buys a relic at this of its price (a captive sells whole since FT-109)
     // D-1063: Control = controlPerWp x the WP of the Thrall masters at work in the Torture Chamber (at its Effectiveness), against the
     // thralls' summed Defiance; short, every thrall's Terror x Control / Defiance. 4: D-1060's peg (the masters' WP x 4 covers that
     // much Defiance; with the Chamber at the row's sources, toggles on, a master handles 4 (1 + E + tog) / (1 + E) thralls of its level,

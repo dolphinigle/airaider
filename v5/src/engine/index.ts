@@ -41,7 +41,7 @@ export {
   outsideValue, thingPrice, valueRow, valueStar,
   hungerStatus, leavingMercs, streakOf,
   findHeadline, findView, rareDrops, rareReveal, rareTicket,
-  PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, worthLevel, worthLevelText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, skillsXp, starWorthGold, marketSale, thrallPrice,
+  PIT, PENS, YARD, bestBase, captivePrice, captiveSkillsText, captiveStatus, captivesHeld, findCaptive, freePens, penCap, pensFull, pensLines, pensOpen, pensWaiting, starPrice, trainNeed, trainLeft, fullyTrained, markOf, MARK_WORDS, obedienceText,
   // D-1094, D-1096 (captives.md sections 1, 2): the skill XP table, the level as the top skill, Obedience
   OBEDIENCE, heldXp, lessonWeeksAt, mercWpAt, obedienceOf, organicXp, questWeeks, skillStateOf, skillXpNeed, skillXpTo, syncLevel, teacherSkill, convertSkill, topLevel, levelWords, topSkillOf, type TrainSkill,
   // D-1188, D-1244 (roster/convert.ts): a captive made a thrall or won over into a merc in its own Training Pit lesson; a thrall back to the pens
@@ -118,8 +118,8 @@ export { COMBINE_NODE, RARITY, RARITY_COLOR, combineCost, combineView, combinato
 export { RARITY as LOOT_RARITY, boxIr, boxText, difficultyOdds, drawTier, dropLabel, easyReward, itemLevel, itemValue, lootTable, revealStars, tierOdds, unitTicketValue, wordOdds, type LootOption, type LootRow, type LootPull } from './loot';
 export type { CombineView, InvRow, UseTarget } from './inventory';
 export { OFFICE, awayIds, boardSize, closedReason, goldValue, isLoaned, loanCandidates, loanCost, loanedOut, loansOf, officeLines, officeText, officeTier, officePay, effTarget, payRule, supplyUnit, saleMatches, relicOfferMatches, salePay, saleAskText, eventKinds, sideShown } from './contracts';
-// D-1094 points 25 to 35: the Broker's Hall (engine/contracts/broker)
-export { BROKER, BROKER_HARD, BROKER_MEDIUM, BROKER_NIGHTMARE, BROKER_TARGET, brokerEff, requestMult, askRisk, askTop, askHalf, rollAskedLevel, hallPay, requestAskText, askLevels, askWeeks, askXpOf, brokerDiffs, brokerLines, brokerOpen, brokerTargeting, captiveWants, lowerLevel, openRequests, requestBudget, requestMatches, requestNear, requestPay, requestShort, requestPayWords, requestWeeksLeft } from './contracts';
+// FT-109: the Broker's Hall (engine/contracts/broker): the Obedience queue and the side quests
+export { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerLines, brokerOpen, brokerPlaces, brokerTier, captiveWants, fitsAsk, hallWork, openRequests, queueLines, queueWeeks, requestAskText, requestMatches, requestMult, requestNear, requestPay, requestPayWords, requestShort, requestWeeksLeft, trainQueue, firstWords, weeksFirst, weeksWords } from './contracts';
 export { EVENTS, KEY_EVENTS, aheadLine, aheadView, bannerLines, calendarLines, conditionLines, conditions, drainMult, effectText, eventBanner, marketClosed, marketClosing, winterShut, winterStall, momentChange, needFree, nextThreat, outputMult, outputWhy, paperLines, paperView, yearView } from './events';
 export type { AheadCell, CalendarCell, ComingKind, ConditionView, EventBanner, EventChip, EventDef, MomentChange, PaperView } from './events';
 export { aiRequests, auditAi, checkReply, modLabel, starText } from './text';
@@ -156,7 +156,7 @@ const ROUTE: Record<CommandTag, 'week' | 'base' | 'roster' | 'quest' | 'text' | 
   selectQuest: 'quest', squad: 'quest', packItem: 'quest', fillSquad: 'quest', clearSquad: 'quest', confirmPlan: 'quest', skipQuest: 'quest', go: 'quest', goAll: 'quest',
   target: 'quest', boardMix: 'quest', targetOff: 'quest', buyGoods: 'quest', buyGoodsMany: 'quest', sell: 'quest',
   aiText: 'text',
-  offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerLean: 'contracts',
+  offer: 'contracts', declineOffer: 'contracts', cancelLoan: 'contracts', brokerFill: 'contracts', brokerReroll: 'contracts', brokerAim: 'contracts', brokerMark: 'contracts', brokerFirst: 'contracts',
   useItem: 'inventory', combine: 'inventory', sellItem: 'inventory', hunt: 'inventory',
 };
 /** Commands that carry free text or come from the AI: never listed in choices(); their module checks them (v4's rename / aiText). */

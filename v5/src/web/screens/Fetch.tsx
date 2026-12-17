@@ -1,14 +1,14 @@
 // D-1103 point 1139 (the designer: "unify the quest menu so it also holds the captive requests / goods requests from contract office / broker
 // office -- all of them are "quests". aka the "fetch quest""): the quest board's fetch quests. Every Contracts Office offer but a Merc loan
-// (a Supply, a faction's captive sale or relic request) and every open Broker's Hall captive request, as small parchment tickets in the
+// (a Supply, a faction's captive sale or relic request) and every open Broker's Hall side quest (FT-109), as small parchment tickets in the
 // posters' look: the kind's tag, the client and where it came from, the weeks left, what it wants (big icons, a have/need gauge, the asked
 // levels), what it pays (the coin and the loot pictures) and how to fill it (Deliver, or the faces that fill it: a tap sells). No squad, no
 // map pin: a fetch quest is filled from home, paid on the spot. Every press is the listed choice the requests screen shows (the engine lists
-// the same ids on the board); the asked-level slider, the loot leans and the Merc loans stay on the requests screen.
+// the same ids on the board, the Hall's train and fulfill too, in the ticket's pick panel); the Merc loans stay on the requests screen.
 
 import { createContext, useContext, useState, type ReactNode } from 'react';
 import type { BrokerRequest, Choice, GameState, Offer } from '../../engine/types';
-import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, questWar, sideShown, openRequests, relicOfferMatches, requestMatches, requestMult, askRisk, requestNear, requestPay, requestShort, requestWeeksLeft, saleMatches, thingPrice } from '../../engine/index';
+import { BROKER, OFFICE, broughtBy, captivePrice, factionOf, favourWords, questWar, sideShown, openRequests, relicOfferMatches, requestAskText, requestMatches, requestMult, requestNear, requestPay, requestWeeksLeft, saleMatches, thingPrice, firstWords, weeksFirst, weeksWords } from '../../engine/index';
 import { raceWord } from '../../engine/data';
 import { FACTION } from '../../engine/data/factions';
 import { r1 } from '../look';
@@ -26,7 +26,7 @@ import './fetch.css';
 
 type Cs = Pick<ScreenProps, 's' | 'cs' | 'send'>;
 /** The commands the fetch tickets draw (the board leaves them out of Rest). */
-export const FETCH_HANDLED = ['offer', 'declineOffer', 'brokerFill', 'brokerReroll', 'cancelLoan'];
+export const FETCH_HANDLED = ['offer', 'declineOffer', 'brokerFill', 'brokerReroll', 'brokerAim', 'cancelLoan'];
 
 /** One fetch quest: a Contracts Office offer (its place n on the office's board) or a Broker's Hall request (its place n among the open ones). */
 export type Fetch = { key: string; o: Offer; n: number; r?: undefined } | { key: string; r: BrokerRequest; n: number; o?: undefined };
@@ -48,11 +48,9 @@ const KIND: Record<'supply' | 'captive' | 'relic' | 'loan', { icon: string; name
   captive: { icon: '⛓', name: 'Captive sale', rule: 'A faction buys a captive with the skill level and the trait, for good: its worth in gold and the loot, paid on the spot.' },
   relic: { icon: '🏺', name: 'Relic', rule: 'A faction buys a relic of a Type, for good: its worth in gold and the loot, paid on the spot (a placed one leaves its slot).' },
 };
-const DIFF_NAME: Record<string, string> = { easy: 'Easy', medium: 'Medium', hard: 'Hard', nightmare: 'Nightmare' };
-const SKULLS: Record<string, number> = { easy: 1, medium: 2, hard: 3, nightmare: 4 };
 
-/** D-1244: every captive ask starts with Obedience at its level (the chain and the level). */
-const Obedience = ({ level }: { level: number }) => <Chip size="sm" icon="⛓" n={`Lv ${level}`} tip={['Obedience', `level ${level} or better: every captive request asks it`, 'trained at the Training Pit by a Trainer on Intimidation']} />;
+/** FT-109: every captive ask asks a fully trained captive (the Broker's Hall's work done). */
+const Trained = () => <Chip size="sm" icon="⛓" text="trained" tip={['Fully trained', "the Broker's Hall's work on it done"]} />;
 const Trait = ({ kind, value, of }: { kind: string; value: string; of: string }) =>
   <span className="fq-trait" {...tip([kind === 'race' ? raceWord(value) : value, kind])}><TraitArt kind={of} name={value} /><b>{kind === 'race' ? raceWord(value) : value}</b></span>;
 
@@ -63,8 +61,8 @@ const WeekNow = createContext(0);
 /** The pick panel: every way to fill a side quest (each merc a loan could take, each captive or relic that fills an ask, the delivery), with
  *  what each pays, best first; a loan's merc with its skill level, its XP and the home Job it leaves; Cancel for a loan under way. */
 function FillPanel({ s, cs, send, f, onClose }: Cs & { f: Fetch; onClose: () => void }) {
-  const mine = cs.filter(c => (f.o ? (c.cmd.t === 'offer' && c.cmd.offer === f.o.id) : (c.cmd.t === 'brokerFill' && c.cmd.request === f.r!.id)));
-  const extra = f.o ? cs.filter(c => c.id === `cx${f.n}` || c.id === `cd${f.n}`) : cs.filter(c => c.id === `hr${f.n}`);
+  const mine = cs.filter(c => (f.o ? (c.cmd.t === 'offer' && c.cmd.offer === f.o.id) : ((c.cmd.t === 'brokerFill' || (c.cmd.t === 'brokerAim' && c.cmd.unit)) && c.cmd.request === f.r!.id)));
+  const extra = f.o ? cs.filter(c => c.id === `cx${f.n}` || c.id === `cd${f.n}`) : cs.filter(c => c.id === `hr${f.n}` || c.id === `hs${f.n}`);
   const gold = (c: Choice): number => Number((c.preview as { total?: number; gold?: number } | undefined)?.total ?? (c.preview as { gold?: number } | undefined)?.gold ?? 0);
   const rows = [...mine].sort((a, b) => gold(b) - gold(a));
   const o = f.o, r = f.r, loan = o?.kind === 'loan' ? o : undefined;
@@ -77,17 +75,17 @@ function FillPanel({ s, cs, send, f, onClose }: Cs & { f: Fetch; onClose: () => 
       {loan && <p className="fq-terms"><Chip size="sm" icon={<SkillIcon skill={loan.skill} />} n={`${loan.skill} Lv ${loan.level}+`} tip={[loan.skill, `BASE level ${loan.level} or better`]} /> away the whole week · pays at End week · +{loan.xp} {loan.skill} XP · a higher level pays more</p>}
       {away && <p className="fq-terms">🤝 {away.name} is away on it this week.</p>}
       {rows.length ? <ul className="fq-rows">{rows.map(c => {
-        const m = unitOf(c), x = relicOf(c), p = (c.preview ?? {}) as { over?: number; xp?: number; idles?: string[]; cost?: string[]; worth?: number; total?: number; gold?: number };
+        const m = unitOf(c), x = relicOf(c), p = (c.preview ?? {}) as { over?: number; xp?: number; idles?: string[]; cost?: string[]; worth?: number; total?: number; gold?: number; weeks?: number | null }, aim = c.cmd.t === 'brokerAim';
         const lv = loan && m ? m.skills[loan.skill as keyof typeof m.skills]?.level : undefined;
         return <li key={c.id} className="fq-row" data-testid="fill-row" {...tip([c.label])}>
           <span className="fq-rowpic">{m ? <PortraitCard m={m} size="sm" name={false} tip={[m.name, `🪙 ${num(gold(c))} gold`]} /> : x ? <RelicArt r={x} className="sm" /> : <GoodIcon good={o?.kind === 'supply' ? o.good : ''} />}</span>
           <span className="fq-rowtext"><b>{m?.name ?? x?.name ?? (o?.kind === 'supply' ? `${o.qty} ${o.good}` : '')}</b>
-            <small>{[lv != null && loan ? `${loan.skill} ${lv}` : null, p.over ? `+${p.over} for its level` : null, p.xp ? `+${p.xp} XP` : null, p.idles?.length ? `leaves ${p.idles.join(', ')}` : null, p.worth != null ? `worth ${p.worth}` : null, ...(p.cost ?? []).filter(x => !/^idles /.test(x))].filter(Boolean).join(' · ')}</small></span>
+            <small>{[lv != null && loan ? `${loan.skill} ${lv}` : null, p.over ? `+${p.over} for its level` : null, p.xp ? `+${p.xp} XP` : null, p.idles?.length ? `leaves ${p.idles.join(', ')}` : null, p.worth != null ? `worth ${p.worth}` : null, aim ? `not trained yet: ${firstWords(p.weeks)}` : null, ...(p.cost ?? []).filter(x => !/^idles /.test(x))].filter(Boolean).join(' · ')}</small></span>
           <span className="fq-rowgold" data-testid="fill-gold"><Coin size={20} />{num(gold(c))}</span>
-          <ChoiceBtn c={c} send={c2 => { onClose(); send(c2); }} kind="small go">{loan ? 'Send' : o?.kind === 'supply' ? 'Deliver' : 'Sell'}</ChoiceBtn>
+          <ChoiceBtn c={c} send={c2 => { onClose(); send(c2); }} kind="small go">{loan ? 'Send' : o?.kind === 'supply' ? 'Deliver' : aim ? 'Train and fulfill' : r ? 'Hand over' : 'Sell'}</ChoiceBtn>
         </li>;
       })}</ul> : !away && <p className="fq-terms">Nobody fills it now.</p>}
-      {extra.length > 0 && <p className="fq-extra">{extra.map(c => <ChoiceBtn key={c.id} c={c} send={c2 => { onClose(); send(c2); }} kind="small">{c.id.startsWith('cx') ? 'Cancel the loan' : 'Reroll'}</ChoiceBtn>)}</p>}
+      {extra.length > 0 && <p className="fq-extra">{extra.map(c => <ChoiceBtn key={c.id} c={c} send={c2 => { onClose(); send(c2); }} kind="small">{c.id.startsWith('cx') ? 'Cancel the loan' : c.id.startsWith('hs') ? 'Stop training for it' : 'Reroll'}</ChoiceBtn>)}</p>}
     </div>
   );
 }
@@ -170,10 +168,10 @@ function OfferTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { o: Offer }> 
   if (o.kind === 'captive') {
     const fits = open ? saleMatches(s, o).map(m => ({ m, c: pick('unit', m.id) })).filter(x => x.c) : [];
     return <Ticket {...common} ready={fits.length > 0}
-      want={<><Obedience level={o.level} /><Chip size="sm" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} /><Trait kind={o.trait.kind} value={o.trait.value} of={o.trait.of} /></>}
+      want={<><Trained /><Chip size="sm" icon={<SkillIcon skill={o.skill} />} n={`Lv ${o.level}`} tip={[o.skill, `BASE level ${o.level} or better`]} /><Trait kind={o.trait.kind} value={o.trait.value} of={o.trait.of} /></>}
       pay={<Pay gold={o.pay?.gold ?? 0} drops={drops} lines={['Pays on the sale', `${o.pay?.gold ?? 0} gold and the loot`, "and the captive's worth in gold"]} worth="the captive's worth in gold, at the sale" />}
       fill={fits.length ? <span className="fq-faces">{fits.map(({ m, c }) => <PortraitCard key={m.id} m={m} size="xs" name={false} c={c} send={send} testid="fetch-sell" tip={[m.name, `worth ${captivePrice(m)} gold`, 'Tap to sell for good']} />)}</span>
-        : <Nobody icon="⛓" text="None yet" tipLines={['No captive fills it', `Obedience ${o.level}, ${o.skill} ${o.level} and the trait`]} />} />;
+        : <Nobody icon="⛓" text="None yet" tipLines={['No captive fills it', `fully trained, ${o.skill} ${o.level} and the trait`]} />} />;
   }
   if (o.kind === 'relic') {
     const fits = open ? relicOfferMatches(s, o).map(x => ({ x, c: pick('relic', x.id) })).filter(y => y.c) : [];
@@ -188,27 +186,28 @@ function OfferTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { o: Offer }> 
   return null;
 }
 
-/** A Broker's Hall captive request as a fetch ticket: its difficulty in skulls, Obedience and the asked skills, the trait, the pay, the weeks
- *  left, the captives that fill it (a tap sells) or could train toward it (🎯). */
+/** A Broker's Hall side quest as a fetch ticket (FT-109): harder in skulls, the asked skill and star, the trait, the pay, the weeks left,
+ *  the captives that fill it (a tap hands it over) or fit it once trained (⛓; the one being trained for it 🎯). Open the ticket to pick
+ *  "train and fulfill" with the weeks it takes. */
 function RequestTicket({ s, cs, send, f }: Cs & { f: Extract<Fetch, { r: BrokerRequest }> }) {
   const r = f.r, n = f.n, reroll = cs.find(c => c.id === `hr${n}`), weeks = requestWeeksLeft(s, r);
   const fill = requestMatches(s, r).map(m => ({ m, c: cs.find(c => c.id === `hf${n}u${m.id.replace(/^\D+/, '')}`) })).filter(x => x.c), near = requestNear(s, r);
-  const tag = <span {...tip([`${DIFF_NAME[r.difficulty] ?? r.difficulty} captive request, Lv ${r.level}`, 'A captive with every asked skill leaves the pens for good: its full worth and a bonus.'])}>
-    {Array.from({ length: SKULLS[r.difficulty] ?? 1 }, (_, i) => <Skull key={i} on />)}<span>Broker</span></span>;
-  return <Ticket f={f} tag={tag} tagTone={`d-${r.difficulty}`} client={r.client} source={BROKER} send={send} ready={fill.length > 0} war={questWar(s, r.faction)}
+  const tag = <span {...tip([r.harder ? 'Harder side quest: a trait too' : 'Side quest', 'A fully trained captive with the asked skill leaves the pens for good: its price and a bonus.'])}>
+    {Array.from({ length: r.harder ? 2 : 1 }, (_, i) => <Skull key={i} on />)}<span>Broker</span></span>;
+  const best = fill[0]?.m ?? near[0];
+  return <Ticket f={f} tag={tag} tagTone={r.harder ? 'd-hard' : 'd-easy'} client={r.client} source={BROKER} send={send} ready={fill.length > 0} war={questWar(s, r.faction)}
     left={{ n: weeks, tip: ['Weeks left', `${weeks}, through week ${r.until}`] }} reroll={reroll ? { c: reroll, icon: '↻' } : undefined}
-    want={<><Obedience level={r.level} />{r.asks.map(a => <Chip key={a.skill} size="sm" icon={<SkillIcon skill={a.skill} />} n={`Lv ${a.level}`} tip={[a.skill, `level ${a.level} or better`]} />)}
+    want={<><Trained /><Chip size="sm" icon={<SkillIcon skill={r.skill} />} n={<StarRow n={r.star} size="xs" tip={false} />} tip={[r.skill, `${r.star}★ or better`]} />
       {r.trait && <Trait kind={r.trait.kind} value={r.trait.value} of={r.trait.kind} />}</>}
-    pay={<Pay gold={r.pay.gold} drops={r.pay.drops} lines={['Pays on the sale', `${r.pay.gold} gold now`, `and loot worth about ${r.budget - r.pay.gold} gold`, `the ask: ${r.budget} gold, its training paid as a ${r.difficulty} quest's (x${Math.round(requestMult(r.difficulty, r.level) * 100) / 100}, less its ${Math.round(askRisk(r.level) * 100)}% risk)`]}
-      worth="the captive's worth over the ask, in gold, when it is sold" />}
+    pay={<Pay gold={best ? requestPay(r, best).total : r.bonus} drops={[]} lines={['Pays on the hand-over', `the captive's price x${requestMult(r)} + ${r.bonus} gold`, best ? `${best.name}: ${requestPay(r, best).total} gold` : 'a better captive pays more']} />}
     fill={fill.length
       ? <span className="fq-faces">{fill.map(({ m, c }) => { const p = requestPay(r, m); return <PortraitCard key={m.id} m={m} size="xs" name={false} c={c} send={send} testid="fetch-sell"
-        tip={[m.name, `${p.total} gold in all (${r.pay.gold} + loot + ${p.rest} for its worth over the ask)`, 'Tap to sell for good']} />; })}</span>
+        tip={[m.name, `${p.total} gold (its price ${p.price} x${requestMult(r)} + ${r.bonus})`, 'Tap to hand it over, for good']} />; })}</span>
       : near.length
-        ? <span className="fq-train" {...tip(['No captive fills it yet', `train one at the Training Pit: Obedience ${r.level} and the asked skills, by week ${r.until}`])}>
-          <span className="fq-faces">{near.slice(0, 3).map(m => <span key={m.id} className="fq-near" data-testid="fetch-near"><PortraitCard m={m} size="xs" dim tip={[m.name, `train ${requestShort(r, m).join(', ')} at the Training Pit by week ${r.until}`]} /><span className="fq-target" aria-hidden="true">🎯</span></span>)}</span>
-          <small>🎯 train one</small></span>
-        : <Nobody icon="⛓" text="None yet" tipLines={['No captive fills it', `train one at the Training Pit: Obedience ${r.level} and the asked skills`]} />} />;
+        ? <span className="fq-train" {...tip(['No captive is trained for it yet', 'open the ticket: train one first and hand it over once trained', `it stands through week ${r.until}`])}>
+          <span className="fq-faces">{near.slice(0, 3).map(m => <span key={m.id} className="fq-near" data-testid="fetch-near"><PortraitCard m={m} size="xs" dim tip={[m.name, r.unit === m.id ? `being trained for it: ${weeksWords(weeksFirst(s, m))}` : `fits it once trained: ${firstWords(weeksFirst(s, m))}`]} /><span className="fq-target" aria-hidden="true">{r.unit === m.id ? '🎯' : '⛓'}</span></span>)}</span>
+          <small>{r.unit ? '🎯 training' : '⛓ train one'}</small></span>
+        : <Nobody icon="⛓" text="None yet" tipLines={['No captive in the pens fits it', requestAskText(r)]} />} />;
 }
 
 /** The fetch quests on the board (no quest picked, or All quests): a written header, then the tickets. */

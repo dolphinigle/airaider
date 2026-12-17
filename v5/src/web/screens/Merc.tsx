@@ -15,8 +15,8 @@ import { ATTRS, ATTR_NAME, JOBS, bodyShown, raceLabel, traitGlyph, RACE_ATTRS, T
 import { levelWords, mainSkill, originText } from '../../engine/index';
 import {
   controlLine, defianceOf,
-  P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, marketSale, captiveWants, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
-  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, skillSplit, starCap, worthLevel, starUpOpen, starUpRows,
+  P, awayIds, jobOf, TYPE_GLYPH, quartersPicks, abilityLevel, attrEffects, attrTenths, attrText, captivePrice, captiveWants, fullyTrained, trainNeed, markOf, MARK_WORDS, lessonsFor, lessonStatus, skillXpNeed, costView, effLevel, fightMerc,
+  findCaptive, hungerStatus, levelGate, levelWhy, maxHp, moraleParts, moraleSources, power, signedTenths, skillAttr, skillAttrText, skillBar, skillSplit, starCap,  starUpOpen, starUpRows,
   tenths, trainedLevel, unitStar, mercCardLine, wage, fighterView, mercRing, improvisedText, healFee, healFeeText, injuryFee, injuryLabel, injuryStarText, injuryTenths, worstInjury, type StarUpRow,
   captiveConvertHint, captiveConvertNote, xpBoostText, type AbilityView,
 } from '../../engine/index';
@@ -317,11 +317,9 @@ function Skills({ s, cs, send, m, max }: Cs & { m: Merc; max?: number }) {
       const v = m.skills[k]!, sb = skillBar(m, k), t = m.captive ? v.level : trainedLevel(m, k), cap = starCap(v.star);
       const idle = isBattleSkill(k) && k !== m.battle[0]?.skill; // D-0585: a second combat skill counts outside a fight only
       const eff = isBattleSkill(k) && !idle ? abilityLevel(m, k) : effLevel(m, k), r = rows.get(k), a = skillAttr(k);
-      const w = m.captive ? worthLevel(m, k) : { level: v.level, cut: 0 }; // D-1103 point 1061: a captive's worth counts the skill at most at its Obedience, "3 − 2"
-      const sp = w.cut ? { base: w.level, bonus: -w.cut, text: `${w.level} − ${w.cut}` } : skillSplit(m, k, m.captive ? t : eff); // D-1103 point 1034: "4 + 1.5", the bonus explicit
+      const sp = skillSplit(m, k, m.captive ? t : eff); // D-1103 point 1034: "4 + 1.5", the bonus explicit
       const lines = [
         `${k} Lv ${v.level}${t < v.level ? ` (Morale holds it at ${t})` : ''}`,
-        w.cut ? `its worth counts Lv ${w.level}: Obedience ${w.level} (−${w.cut})` : null,
         `${ATTR_ICON[a]} ${skillAttrText(k)}${sp.bonus ? `: ${sp.text} (${levelWhy(m, k)})` : ''}`,
         `cap ${v.star >= 5 ? 'none' : cap}`,
         sb.need != null ? `XP ${r1(sb.xp)} / ${sb.need}` : 'top level',
@@ -455,7 +453,7 @@ function More({ cs, send, dm, name, handled }: { cs: Choice[]; send: Send; dm?: 
 
 /** D-0428: a captive's card: the 💰 price in place of Power, no level block or vitals; the lesson Slot opens Pens. */
 function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
-  const pens = byId(cs, 'pens'), ls = lessonsFor(s, m.id), st = ls.map(l => ({ l, st: lessonStatus(s, l) })), ob = m.obedience ?? { level: 1, xp: 0, star: 1 }, wants = captiveWants(s, m);
+  const pens = byId(cs, 'pens'), ls = lessonsFor(s, m.id), st = ls.map(l => ({ l, st: lessonStatus(s, l) })), need = trainNeed(m), done = Math.min(need, m.obedience ?? 0), full = fullyTrained(m), wants = captiveWants(s, m);
   return (
     <section className="screen">
       <ScreenHead title={<><Edit m={m} field="name" send={send} what="name">{m.name}</Edit> <StarRow n={unitStar(m)} size="sm" focus /></>} cs={cs} send={send} right={<More cs={cs} send={send} name={m.name} handled={['open', 'artKeep']} />} />
@@ -465,13 +463,12 @@ function CaptiveCard({ s, cs, send, m }: Cs & { m: Merc }) {
         <div className="mc-sheet">
           <div className="mc-head">
             <Who s={s} m={m}><SizeChips m={m} send={send} /></Who>
-            <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Worth', `${captivePrice(m)} gold: its star and the XP its skills hold`, `the Captive Market pays half: ${marketSale(m)}`])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
-            <span className="mc-emblem" data-testid="captive-obedience" {...tip(['⛓ Obedience', `Lv ${ob.level}: every captive request asks it at the request's level`, `XP ${num(Math.round(ob.xp))} / ${num(skillXpNeed(ob.level))}`, 'Trained at the Training Pit by a Trainer on Intimidation'])}><span className="mc-eic" aria-hidden="true">⛓</span><b className="mc-en">{ob.level}</b></span>
+            <span className="mc-emblem gold" data-testid="captive-price" {...tip(['💰 Worth', `${captivePrice(m)} gold: its star's price`, full ? 'fully trained: it sells at all of it at the Captive Market' : "it sells once the Broker's Hall has trained it"])}><span className="mc-eic" aria-hidden="true">💰</span><b className="mc-en">{captivePrice(m)}</b></span>
+            <span className="mc-emblem" data-testid="captive-obedience" {...tip(['⛓ Obedience', `${num(Math.round(done * 10) / 10)} of ${num(Math.round(need * 10) / 10)} WP`, full ? 'fully trained' : `the Broker's Hall trains it (${MARK_WORDS[markOf(m)]})`])}><span className="mc-eic" aria-hidden="true">⛓</span><b className="mc-en">{full ? '✓' : `${Math.round((done / Math.max(need, 1e-9)) * 100)}%`}</b></span>
             <span data-testid="captive-lesson">
               <Slot state={ls.length ? 'filled' : 'empty'} size="sm" icon="🎓" label="Lesson" onClick={pens ? () => send(pens) : undefined}
                 tip={['Lesson', st.length ? st.map(x => `${x.l.skill} → ${x.l.target}${x.st.teaching ? `: +${num(Math.round(x.st.xpWeek))} XP a week` : `: paused, ${x.st.reason}`}`).join(' · ') : 'none', 'Tap to open the Pens']}>
-                {ls[0] && ls[0].skill !== 'Obedience' && <span className="mc-lesson" aria-hidden="true"><SkillIcon skill={ls[0].skill as SkillName} /></span>}
-                {ls[0] && ls[0].skill === 'Obedience' && <span className="mc-lesson" aria-hidden="true">⛓</span>}
+                {ls[0] && <span className="mc-lesson" aria-hidden="true">{ls[0].convert ? '⛓' : <SkillIcon skill={ls[0].skill as SkillName} />}</span>}
               </Slot>
             </span>
           </div>

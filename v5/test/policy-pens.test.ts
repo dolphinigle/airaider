@@ -1,5 +1,5 @@
-// D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Broker's Hall request
-// (D-1094), trains toward a request at the Training Pit (Obedience first: every request asks it, D-1244), breaks a captive into a thrall when a cell is free) and its BT-011
+// D-0428 stage S5: the auto-player with the pens (a simple sensible player: keeps captives while a pen is free (D-0448), fills a Broker's Hall side
+// quest, trains a captive first for one (FT-109), marks the rest "train, then sell", breaks a captive into a thrall when a cell is free) and its BT-011
 // switch HABITS.ignoreOptional (never the pens). The pens also open from the Captive Yard's card and a captive's
 // card (both UIs), and a captive's reveal makes the recruit AI call.
 import { afterEach, describe, expect, it } from 'vitest';
@@ -8,7 +8,7 @@ import { bedsInfirmary, openBeds } from './unlock-helpers';
 import { aiRequests, choices, freePens, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { BROKER } from '../src/engine/contracts';
-import { OBEDIENCE, PIT, YARD, newMerc, newTicket, skillXpTo } from '../src/engine/roster';
+import { PIT, YARD, newMerc, newTicket, trainNeed } from '../src/engine/roster';
 import { HABITS, autoPick, candidates, setIgnoreOptional } from '../src/cli/policy';
 import { promptFor } from '../src/ai';
 import { clone } from '../src/engine/util';
@@ -38,12 +38,11 @@ function pit(s: GameState): void {
   t.level = 6; t.morale = 50; t.moraleLevel = 6;
   s.base.buildings[PIT]!.jobs[0]!.workers = [t.id];
 }
-/** The Broker's Hall with one captive request on its board, asking `skill` at `level` (Obedience to the same row). */
-function buyer(s: GameState, skill: string, level: number): CaptiveRequest {
+/** The Broker's Hall with one side quest on its board, asking `skill` at `star` (FT-109). */
+function buyer(s: GameState, skill: string, star: number): CaptiveRequest {
   s.base.buildings[BROKER] = makeBuilding(BROKER);
-  const askXp = skillXpTo(level) * 2;
-  const r: CaptiveRequest = { id: 'br900', kind: 'captive', status: 'open', difficulty: 'easy', level, asks: [{ skill, level }], trait: null, askXp, budget: Math.round(askXp * 1.75), weeks: 2, until: s.week + 4, pay: { gold: 50, drops: [] }, client: 'a collector', text: 'a buyer' };
-  s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+  const r: CaptiveRequest = { id: 'br900', kind: 'captive', status: 'open', harder: false, skill, star, trait: null, bonus: 26, until: s.week + 4, client: 'a collector', text: 'a buyer' };
+  s.broker = { requests: [r], first: [], taken: { captive: 0, gold: 0 } };
   return r;
 }
 /** Play the auto-player's picks (the week stays: End week stops it) until `want` picks a command; the picked commands. */
@@ -72,11 +71,12 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(r.s.roster.pens.map(c => c.id)).toEqual(caps.map(c => c.id));
   });
 
-  it('with HABITS.keepCaptiveStar 2 sells a weak captive no buyer wants and keeps the good one', () => {
+  it('with HABITS.keepCaptiveStar 2 sells a weak fully trained captive no buyer wants and keeps the good one', () => {
     const was = HABITS.keepCaptiveStar;
     HABITS.keepCaptiveStar = 2;
     try {
       const { s, caps } = pensBase([1, 3]);
+      for (const c of caps) c.obedience = trainNeed(c); // FT-109: only a fully trained captive sells
       const r = playUntil(s, c => c.t === 'sell' && c.kind === 'captive');
       expect(r.cmd).toMatchObject({ t: 'sell', kind: 'captive', id: caps[0]!.id });
       expect(r.s.roster.pens.map(c => c.id)).toEqual([caps[1]!.id]);
@@ -84,8 +84,9 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     } finally { HABITS.keepCaptiveStar = was; }
   });
 
-  it('keeps a weak captive a Broker\'s Hall request wants, and fills the request with it', () => {
+  it('keeps a weak captive a Broker\'s Hall side quest wants, and fills the side quest with it once trained', () => {
     const { s, caps } = pensBase([1]);
+    caps[0]!.obedience = trainNeed(caps[0]!);
     buyer(s, 'Nature', 1);
     const r = playUntil(s, c => c.t === 'brokerFill' || c.t === 'sell');
     expect(r.cmd).toMatchObject({ t: 'brokerFill', request: 'br900', unit: caps[0]!.id });
@@ -93,14 +94,26 @@ describe('D-0428 S5: the auto-player with the pens', () => {
     expect(r.s.broker!.taken.captive).toBe(1);
   });
 
-  it('trains a captive toward a request at the Training Pit: Obedience first (every request asks it at its level, D-1244)', () => {
-    const { s, caps } = pensBase([2, 3], 22); // D-1103 point 1378 (no forced Lore starter) re-rolled the starters: seed 14's hands go elsewhere (was 14; D-0556: on seed 11 the Trainer is the one hand home and goes to the Work Yard)
-    pit(s);
-    buyer(s, 'Nature', 3); // Nature: a common skill every captive holds
-    s.quest.board = []; // D-1199: this week's quest settled (none), as the base screen stood before the hold opened the week
-    const r = playUntil(s, c => c.t === 'lesson' && c.building === PIT);
-    expect(r.cmd).toMatchObject({ t: 'lesson', building: PIT, skill: OBEDIENCE, target: 3 });
-    expect(caps.map(c => c.id)).toContain((r.cmd as { student: string }).student);
+  it('FT-109: trains first a captive that fits a side quest (train and fulfill), with a Handler at work in the Broker\'s Hall', () => {
+    const { s, caps } = pensBase([1], 22); // a 1★ captive: a few weeks of a Handler's work
+    buyer(s, 'Nature', 1); // Nature: a common skill every captive holds
+    const h = s.roster.mercs[0]!;
+    h.skills.Intimidation = { star: 3, level: 4, xp: 0 };
+    for (const b of Object.values(s.base.buildings)) for (const j of b.jobs) j.workers = j.workers.filter(x => x !== h.id);
+    s.base.buildings[BROKER]!.jobs[0]!.workers = [h.id];
+    s.quest.board = []; // D-1199: this week's quest settled (none)
+    const r = playUntil(s, c => c.t === 'brokerAim');
+    expect(r.cmd).toMatchObject({ t: 'brokerAim', request: 'br900' });
+    expect(caps.map(c => c.id)).toContain((r.cmd as { unit: string }).unit);
+  });
+
+  it('FT-109: with the Broker\'s Hall, marks a captive no side quest wants and no conversion would take "train, then sell"', () => {
+    const { s, caps } = pensBase([1], 22);
+    s.base.buildings[BROKER] = makeBuilding(BROKER);
+    s.broker = { requests: [], first: [], taken: { captive: 0, gold: 0 } };
+    s.quest.board = [];
+    const r = playUntil(s, c => c.t === 'brokerMark');
+    expect(r.cmd).toMatchObject({ t: 'brokerMark', unit: caps[0]!.id, mark: 'sell' });
   });
 
 });

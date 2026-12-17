@@ -8,9 +8,8 @@ import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { lessonsOf, makeBuilding } from '../src/engine/base';
 import {
-  PIT, YARD, captiveConvertHint, captiveStatus, convertForecast, convertSkill, convertTrainer, convertTrainers, convertWeeks, findCaptive, newMerc, resistance, sellables, unitStar,
+  PIT, YARD, captiveConvertHint, captiveStatus, convertForecast, convertSkill, convertTrainer, convertTrainers, convertWeeks, findCaptive, newMerc, resistance, sellables, trainNeed, unitStar,
 } from '../src/engine/roster';
-import { captiveSkillsText, heldXp, skillsXp, worthLevel, worthLevelText } from '../src/engine';
 import { resolveWeek } from '../src/engine/week';
 import { renderScreen } from '../src/cli/screen';
 import { HABITS, autoPick } from '../src/cli/policy';
@@ -153,18 +152,14 @@ describe('D-1244: plain for a new player (D-1188 point 775), no upgrade (point 7
     expect(captiveConvertHint(bare, c)).toMatch(/build the Training Pit/);
   });
 
-  it('the conversion is the captive\'s one Pit lesson: it replaces the captive\'s other lessons, and a skill lesson ends it', () => {
+  it('the conversion is the captive\'s one Pit lesson: no skill lesson beside it (FT-109, D-1103 point 1661); another conversion replaces it', () => {
     let { s, t, c } = pit(2, 6);
-    s = play(s, pick(s, x => x.id === `pn${idNum(c.id)}`));
-    s = play(s, pick(s, x => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.skill === 'Obedience' && !x.cmd.convert));
-    expect(lessonsOf(s, PIT)).toMatchObject([{ skill: 'Obedience' }]);
     s = play(s, convertOf(s, c, 'merc'));
     expect(lessonsOf(s, PIT)).toMatchObject([{ convert: 'merc', trainer: t.id }]);
     s = play(s, pick(s, x => x.id === `pn${idNum(c.id)}`));
-    const ob = pick(s, x => x.cmd.t === 'lesson' && x.cmd.student === c.id && x.cmd.skill === 'Obedience' && !x.cmd.convert);
-    expect(ob.label).toMatch(/ends .* being won over into a merc \(its progress is lost\)/);
-    s = play(s, ob);
-    expect(lessonsOf(s, PIT).some(l => l.convert)).toBe(false);
+    expect(choices(s).some(x => x.cmd.t === 'lesson' && x.cmd.student === c.id && !x.cmd.convert)).toBe(false);
+    s = play(s, convertOf(s, c, 'thrall'));
+    expect(lessonsOf(s, PIT)).toMatchObject([{ convert: 'thrall' }]);
   });
 });
 
@@ -225,16 +220,17 @@ describe('D-1244: win over as a merc', () => {
     expect(lessonsOf(s, PIT)).toEqual([{ ...was, trainer: other.id, skill: 'Leadership' }]);
   });
 
-  it('a captive in a conversion still sells (its lesson goes with it)', () => {
+  it('a fully trained captive in a conversion still sells (its lesson goes with it)', () => {
     let { s, c } = pit(2, 6);
     s.base.buildings['Captive Market'] = makeBuilding('Captive Market');
+    c.obedience = trainNeed(c); // FT-109: only a fully trained captive sells
     s = play(s, convertOf(s, c, 'thrall'));
     expect(sellables(s).some(x => x.id === c.id)).toBe(true);
   });
 });
 
 describe('D-0857 point 1: a thrall back to the pens', () => {
-  it('free and at once with a free pen: a captive again at Obedience 1, keeps skills, traits and its level; its cell and relic freed', () => {
+  it('free and at once with a free pen: a captive again, its Obedience at none, keeps skills, traits and its level; its cell and relic freed', () => {
     let { s } = pit(2, 6);
     const t = newMerc(s, { thrall: true });
     t.level = Math.max(...Object.values(t.skills).map(k => k!.level));
@@ -248,7 +244,7 @@ describe('D-0857 point 1: a thrall back to the pens', () => {
     s = play(s, b);
     const c = findCaptive(s, t.id)!;
     expect(c).toMatchObject({ captive: true, thrall: false, level: t.level, skills, traits });
-    expect(c.obedience).toMatchObject({ level: 1 });
+    expect(c.obedience).toBe(0); // FT-109: its Obedience to train again
     expect(s.roster.thralls.some(x => x.id === t.id)).toBe(false);
     expect(s.base.buildings[QUARTERS]!.rooms[0]!.occupant).toBeNull();
     expect(s.roster.relics.find(r => r.id === 'r1')!.holder).toBeNull();
@@ -282,24 +278,6 @@ describe('D-1244: the auto-player', () => {
     }
     expect(lessonsOf(x, PIT).find(y => y.convert)?.trainer).toBe(l.trainer);
     expect(x.quest.plan.squad).not.toContain(l.trainer);
-  });
-});
-
-describe('D-1103 point 1061: a captive\'s worth counts each skill at most at its Obedience', () => {
-  it('a skill above Obedience counts at the Obedience level (no bar past it), shown "3 -2"; at or under it, as is; a thrall is uncapped', () => {
-    const { c } = pit(2, 1);
-    for (const k of Object.keys(c.skills)) delete (c.skills as any)[k];
-    c.obedience = { star: 1, level: 3, xp: 0 };
-    c.skills.Smithing = { star: 3, level: 5, xp: 7 };
-    c.skills.Cooking = { star: 2, level: 2, xp: 4 };
-    expect(worthLevel(c, 'Smithing')).toEqual({ level: 3, cut: 2 });
-    expect(worthLevelText(c, 'Smithing')).toBe('3 -2');
-    expect(worthLevelText(c, 'Cooking')).toBe('2');
-    expect(skillsXp(c)).toBe(heldXp({ level: 3, xp: 0 }) + heldXp(c.skills.Cooking) + heldXp(c.obedience));
-    expect(captiveSkillsText(c)).toMatch(/Smithing \S+ 3 -2/);
-    const th = { ...c, captive: undefined, thrall: true, obedience: undefined } as any;
-    expect(worthLevel(th, 'Smithing')).toEqual({ level: 5, cut: 0 });
-    expect(skillsXp(th)).toBe(heldXp(c.skills.Smithing) + heldXp(c.skills.Cooking));
   });
 });
 

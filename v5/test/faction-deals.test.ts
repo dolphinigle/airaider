@@ -313,19 +313,19 @@ describe('D-1103 point 1122: a quest whose weird mod needs a skill leans its che
   });
 });
 
-describe('D-1103 point 1180: the Broker\'s Hall\'s requests come from factions too', () => {
+describe('D-1103 point 1180: the Broker\'s Hall\'s side quests come from factions too', () => {
   it('with the Embassy up and a faction dealing, some requests are its (one of its givers the client), and none without the Embassy', async () => {
     const { dealRequest } = await import('../src/engine/contracts/broker');
     const f = FACTIONS[0]!, s = withFavour({ [f.id]: 200 });
     s.base.buildings.Prison = makeBuilding('Prison');
     s.rng = seedRng(7);
-    const rs = Array.from({ length: 60 }, () => dealRequest(s, 'easy'));
+    const rs = Array.from({ length: 60 }, () => dealRequest(s));
     const theirs = rs.filter(r => r.faction?.id === f.id);
     expect(theirs.length).toBeGreaterThan(0);
     for (const r of theirs) { expect(QUEST_GIVERS.factions[f.id]).toContain(r.client); expect(r.faction!.favour).toBeDefined(); } // E-0470: one of its own givers
     const t = newGame({ seed: 5 });
     t.rng = seedRng(7);
-    expect(Array.from({ length: 60 }, () => dealRequest(t, 'easy')).some(r => r.faction)).toBe(false);
+    expect(Array.from({ length: 60 }, () => dealRequest(t)).some(r => r.faction)).toBe(false);
   });
 });
 

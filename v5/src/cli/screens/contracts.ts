@@ -2,7 +2,7 @@
 
 import type { GameState, Offer } from '../../engine/types';
 import {
-  OFFICE, BROKER, brokerLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
+  OFFICE, BROKER, brokerLines, queueLines, baseLevel, boardSize, closedReason, officeLines, workDoes, loanCandidates, loanCost, officePay, supplyUnit, weekPlan, effLevelText, endWeekSummary,
   captivePrice, relicOfferMatches, saleMatches, thingPrice, sideShown,
 } from '../../engine/index';
 import { NO_FACTION, broughtBy, dealFactionName, factionsOpen, favourWords } from '../../engine/index';
@@ -48,11 +48,11 @@ export function fetchLines(s: GameState): string[] {
   return [
     'SIDE QUESTS (filled from home, no squad; a Merc loan sends one merc away the week):', // D-1103 point 1166
     ...(offers.length ? [`  ${OFFICE} (ca<n> delivers a Supply, cl<n>m<merc> loans a merc, cx<n> cancels a loan, cc<n>u<captive> / cr<n>r<relic> sells, cd<n> rerolls):`, ...offers.flatMap(x => offerLines(s, x.o, x.n))] : []),
-    ...(hall.length ? [`  ${BROKER} (hf<n>u<captive> sells, hr<n> rerolls; the asked level and the leans: the requests screen):`, ...hall] : []),
+    ...(hall.length ? [`  ${BROKER} (hf<n>u<captive> hands a trained captive over, ha<n>u<captive> trains one first for it, hs<n> stops that, hr<n> rerolls):`, ...hall] : []),
   ];
 }
 
-/** The one requests screen (D-1096 point 19): the Contracts Office's offers and the Broker's Hall's requests. */
+/** The one requests screen (D-1096 point 19): the Contracts Office's offers and the Broker's Hall's side quests and queue (FT-109). */
 const CONTRACTS: Render = s => {
   const b = s.base.buildings[OFFICE], out: string[] = [];
   if (b) {
@@ -67,7 +67,7 @@ const CONTRACTS: Render = s => {
     c.offers.forEach((o, i) => out.push(...offerLines(s, o, i + 1)));
     if (c.taken.gold) out.push(`Taken this week: ${c.taken.supply} supply, ${c.taken.loan} loan${c.taken.captive ? `, ${c.taken.captive} captive` : ''}${c.taken.relic ? `, ${c.taken.relic} relic` : ''} · ${c.taken.gold} gold`);
   } else if (!s.base.buildings[BROKER]) out.push(closedReason(s));
-  if (s.base.buildings[BROKER]) out.push(...(b ? [''] : []), ...brokerLines(s), '  hf<n>u<captive> sells a captive to request n · hr<n> rerolls it · hl<L> sets the asked level · ht<kind> leans the loot (tier 2)', '  hy<relic> sells a relic to the relic request · hyt<n> its Type · hyd<difficulty> · hys<star> its Value star (a change: a new request next week)');
+  if (s.base.buildings[BROKER]) out.push(...(b ? [''] : []), ...brokerLines(s), '  hf<n>u<captive> hands a fully trained captive to side quest n · ha<n>u<captive> trains it first and hands it over once trained · hs<n> stops that · hr<n> rerolls', '', ...queueLines(s), '  The marks and "train first": on the pens (show pens).');
   return out;
 };
 

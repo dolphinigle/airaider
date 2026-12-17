@@ -31,7 +31,7 @@ import { openMust } from '../events/tiers';
 import { drawEvents, eventTitles, eventsWeek, moodWeek, rememberStart, threatStart } from '../events';
 import { weekPlan } from './plan';
 import { controlWarning } from '../base/manpower';
-import { BROKER, OFFICE, awayIds, dealBoard, dealBroker, loanedOut, resolveContracts } from '../contracts';
+import { BROKER, OFFICE, awayIds, dealBoard, dealBroker, hallWeek, loanedOut, resolveContracts } from '../contracts';
 import { allUnits, clone, err, findUnit, hash, idNum, tally } from '../util';
 import { seedRng } from '../rng';
 import { adoptPrep, checkPrep, keepPrep, prepMark } from './prep';
@@ -101,6 +101,7 @@ export function projectHome(s: GameState): HomeProjection {
   const lines = runHomeWork(projected, away, ev, away.length ? planUpkeep(s) : undefined), treatment = lines.reduce((a, w) => a + (w.fee ?? 0), 0); // D-0662
   combineWeek(projected, ev); // D-0968: the Warehouse's combine, its gold paid (its own dice stream)
   convertWeek(projected, lines, ev); // D-1188: the Pit's conversions (a converted captive joins before the needs and wages)
+  hallWeek(projected, ev); // FT-109: the Broker's Hall's queue (a captive sold as marked pays its gold)
   recountPrestige(projected, ev, true); // D-1103 point 612: the copy reads the grace pool as the week would (the real pool never moves)
   const fed = noFed();
   consumeNeeds(projected, ev, fed);
@@ -351,6 +352,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
   const combined = ev.slice(ev3c).find((e): e is Extract<GameEvent, { t: 'combined' }> => e.t === 'combined');
   const lessons0 = [...(s.base.lessons ?? [])];
   const wardLines = convertWeek(s, work, ev);     // 3d. D-1244: a captive's conversion lesson; at full progress it becomes a thrall or a merc in a free cell or room
+  const hallLines = hallWeek(s, ev);              // 3d'. FT-109: the Broker's Hall's work trains the captives' Obedience; the trained go to their side quest or sell as marked
   recountPrestige(s, ev, true);                   // 3b. Prestige held from what ran (prestige.md Open details); D-1103 point 612: the week's one grace read
   const fed = noFed();
   const used = consumeNeeds(s, ev, fed);          // 4. need and dread baskets; the five basic rations always (D-0300, D-0302, D-0451)
@@ -400,7 +402,7 @@ export function resolveWeek(s: GameState, away: string[], ev: GameEvent[]): void
     ...(award ? { epithet: award.naming } : {}),
     ...(companyLines.length ? { company: companyLines } : {}), // D-1123: "In the company": the relationship notices since the last report; D-1186: an epithet's one line
     combined: combined ? { relic: combined.relic } : null, // D-0968: the combined relic, for the foresee copy's AI name
-    lines: [`Gold ${gold0} → ${s.gold}.`, ...combineLines, ...wardLines, ...doneLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
+    lines: [`Gold ${gold0} → ${s.gold}.`, ...combineLines, ...wardLines, ...hallLines, ...doneLines, ...homeLines, ...ev.slice(ev0).flatMap(e => (e.t === 'injury' && e.fee != null ? [e.text] : [])), ...hungerLines, ...threatLines, ...metLines, ...ev.filter(e => e.t === 'prestige' && e.milestone).map(e => (e as { text: string }).text), ...ev.slice(ev0).flatMap(e => (e.t === 'prestige' && e.grace != null ? [e.text] : [])), ...contractLines, ...(run?.favour ?? []), ...factionLines, ...relationLines, ...lessonSummary(s, work, gone)],
   };
   report.notes = weekNotes(s, report, away, ev.slice(ev0)); // D-0600, D-0607: the week's speakers, one list for the stock lines and the AI (flavor, D-0467)
   const story = weekStory(s, report); if (story) report.story = story; // D-1103 point 1461: one base worker's tiny story, ±1 Morale next week

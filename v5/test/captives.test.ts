@@ -1,14 +1,14 @@
-// D-0428, D-1094 to D-1096: captives are free stock in the pens that train at the Training Pit (Obedience first), sell at the Captive
-// Market for half their price, fill a Broker's Hall request (test/captive-rework.test.ts), or are broken or won over by the Yard's Warden (test/ward.test.ts). Captive Unknowns only
+// D-0428, FT-109: captives are free stock in the pens that the Broker's Hall trains (test/captive-rework.test.ts); fully trained they sell at
+// the Captive Market at their whole price or fill a side quest, or the Training Pit converts them (test/convert.test.ts). Captive Unknowns only
 // once the pens stand; no captive ever holds a Job (a met captive Stranger becomes a captive).
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, P, step } from '../src/engine';
 import { ALL_SKILLS, COMMON_SKILLS, GENDERS, JOBS, RACES, type SkillName } from '../src/engine/data';
 import { canWork, claimRungs, housingCap, makeBuilding, rung, rungFor } from '../src/engine/base';
 import { BROKER } from '../src/engine/contracts';
-import { lessonStatus, teachable } from '../src/engine/base';
+import { teachable } from '../src/engine/base';
 import {
-  OBEDIENCE, PIT, YARD, unitStar, bestBase, captivePrice, drawKind, marketSale, newMerc, newTicket, penCap, sellables, skillCap, skillXpTo, ticketKinds,
+  PIT, YARD, unitStar, bestBase, captivePrice, drawKind, newMerc, newTicket, penCap, sellables, starPrice, ticketKinds, trainNeed,
 } from '../src/engine/roster';
 import { makeBoard } from '../src/engine/quest';
 import { idleUnits, resolveWeek } from '../src/engine/week';
@@ -123,70 +123,34 @@ describe('D-0428: the pens and the gate on captive Unknowns', () => {
   });
 });
 
-describe('the Training Pit (D-1096 points 21 to 24, 40; captives.md section 3)', () => {
-  it('a Trainer on Intimidation teaches a captive Obedience, held to its own Intimidation; set from the pens (pn / pp ids)', () => {
-    let s = yard();
-    const t = pit(s), c = pen(s, 2);
-    expect(c.obedience).toEqual({ star: unitStar(c), level: 1, xp: 0 });
-    s = on(s, 'pens');
-    s = play(s, pick(s, x => x.id === `pn${idNum(c.id)}`));
-    const ch = pick(s, x => x.cmd.t === 'lesson' && x.cmd.skill === OBEDIENCE && x.cmd.target === 4);
-    expect(ch.id).toBe(`pp${idNum(c.id)}t${idNum(t.id)}k0l4`);
-    expect(ch.cmd).toMatchObject({ building: PIT, student: c.id, trainer: t.id });
-    s = play(s, ch);
-    let x = s;
-    for (let w = 0; w < 6; w++) x = week(x).s;
-    const after = x.roster.pens[0]!;
-    expect(after.obedience!.level).toBe(4); // never past the Trainer's Intimidation 4
-    // D-1103 point 1110: the lesson ends at its goal; its Trainer leaves the seat (idle)
-    expect(x.base.lessons ?? []).toEqual([]);
-    expect(x.base.buildings[PIT]!.jobs[0]!.workers).not.toContain(t.id);
-  });
-
-  it('D-1244: Obedience caps no skill: a captive at Obedience 1 learns Cooking past it', () => {
+describe('the Training Pit trains no captive (FT-109, D-1103 point 1661)', () => {
+  it('a captive learns nothing at the Pit, Obedience included: it is the Broker\'s Hall\'s work; its conversions stay', () => {
     const s = yard(), t = pit(s), c = pen(s, 2);
-    t.skills.Cooking = { star: 3, level: 5, xp: 0 };
     c.skills.Cooking = { star: 3, level: 1, xp: 0 };
-    s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: 'Cooking', target: 5 }];
-    expect(c.obedience!.level).toBe(1);
-    expect(skillCap(c, 'Cooking')).toBe(P.roster.topLevel); // point 1319: no top but the code's ceiling
-    expect(lessonStatus(s, s.base.lessons[0]!).teaching).toBe(true);
-    let x = s;
-    for (let w = 0; w < 4; w++) x = week(x).s;
-    expect(x.roster.pens[0]!.skills.Cooking!.level).toBeGreaterThan(1);
-    expect(x.roster.pens[0]!.obedience!.level).toBe(1);
-  });
-
-  it('captives and thralls never learn Intimidation; a lesson pauses with its Trainer gone', () => {
-    const s = yard(), t = pit(s), c = pen(s, 2);
-    c.skills.Intimidation = { star: 3, level: 1, xp: 0 };
-    expect(teachable(c, t, PIT)).not.toContain('Intimidation');
-    expect(teachable(c, t, PIT)).toContain(OBEDIENCE);
-    s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target: 4 }];
-    s.base.lessons[0]!.trainer = 'm999'; // D-1103 point 1472: no Trainer seat; a lesson's Trainer gone
-    expect(lessonStatus(s, s.base.lessons[0]!).reason).toMatch(/left the company/);
-    expect(week(s).s.roster.pens[0]!.obedience).toEqual(c.obedience);
+    t.skills.Cooking = { star: 3, level: 5, xp: 0 };
+    expect(c.obedience).toBe(0);
+    expect(teachable(c, t, PIT)).toEqual([]);
+    const x = on(s, 'pens', c.id);
+    expect(choices(x).some(ch => ch.cmd.t === 'lesson' && ch.cmd.student === c.id && !(ch.cmd as { convert?: string }).convert)).toBe(false);
+    expect(choices(x).some(ch => ch.id === `pp${idNum(c.id)}t${idNum(t.id)}th`)).toBe(true);
   });
 });
 
-describe('the captive price (D-1094 points 11, 13, 32 (4); captives.md section 1)', () => {
-  it('its star\'s worth (10 + 22.5 x (star - 1)) + the XP its skills hold, Obedience\'s included; the Market pays half', () => {
+describe('the captive price (FT-109; captives.md "The rework" items 1, 2, 5)', () => {
+  it('its star\'s price alone; fully trained it sells whole from the pens at the Captive Market', () => {
     let s = yard();
     const c = pen(s, 2.5, 6);
-    for (const k of Object.keys(c.skills) as SkillName[]) c.skills[k] = { ...c.skills[k]!, level: 1, xp: 0 };
-    const star = unitStar(c);
-    expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (star - 1)));
-    c.skills.Lore = { star: 3, level: 4, xp: 3 };
-    c.obedience = { star, level: 4, xp: 0 };
-    const star2 = unitStar(c); // a 3★ Lore can raise the unit's star (the dealt skills' stars are dice)
-    expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (star2 - 1) + skillXpTo(4) + 3 + skillXpTo(4)));
-    expect(bestBase(c)).toBe(4);
-    expect(marketSale(c)).toBe(Math.round(captivePrice(c) * P.captives.marketCut));
+    expect(captivePrice(c)).toBe(starPrice(unitStar(c)));
+    c.skills.Smithing = { ...c.skills.Smithing!, level: 7, xp: 3 };
+    expect(captivePrice(c)).toBe(starPrice(unitStar(c))); // levels and XP count nothing
+    expect(bestBase(c)).toBe(7);
     s = on(s, 'pens');
+    expect(choices(s).some(x => x.cmd.t === 'sell' && x.cmd.id === c.id)).toBe(false); // not trained
+    s.roster.pens[0]!.obedience = trainNeed(c);
     const sell = pick(s, x => x.cmd.t === 'sell' && x.cmd.id === c.id);
     expect(sell.id).toBe(`sell${idNum(c.id)}`);
     const g = s.gold, t = play(s, sell);
-    expect(t.gold).toBe(g + marketSale(c));
+    expect(t.gold).toBe(g + captivePrice(c));
     expect(t.roster.pens).toHaveLength(0);
   });
 });
@@ -207,7 +171,7 @@ describe('D-0428: the text UI', () => {
     s = play(s, pick(s, x => x.id === 'pens'));
     const ids = choices(s).map(x => x.id);
     expect(new Set(ids).size).toBe(ids.length);
-    for (const p of ['pn', 'sell']) expect(ids.some(i => i.startsWith(p))).toBe(true);
+    expect(ids.some(i => i.startsWith('pn'))).toBe(true); // FT-109: no sell before it is trained, no mark before the Broker's Hall
     expect(ids).toContain(`pp${idNum(c.id)}t${idNum(s.roster.mercs[0]!.id)}th`); // D-1244: the conversion is a Pit lesson of its own, no upgrade
     expect(text0(s)).toMatch(/Make a captive a thrall or a merc here/);
     const text = renderScreen(s, choices(s));
@@ -217,22 +181,23 @@ describe('D-0428: the text UI', () => {
     expect(text).toMatch(/Trainer places/);
   });
 
-  it('D-0438 text parity: the CLI pens screen shows what the Broker\'s Hall\'s requests want of each captive, the waiting Strangers and pensFull; the roster names the captives held', () => {
+  it('D-0438 text parity: the CLI pens screen shows the Broker\'s Hall\'s queue and what its side quests want of each captive, the waiting Strangers and pensFull; the roster names the captives held', () => {
     let s = yard(4);
     s.base.buildings[QUARTERS] = makeBuilding(QUARTERS);
     s.base.buildings[BROKER] = makeBuilding(BROKER);
     s.gold = 200;
     const a = pen(s, 2), b = pen(s, 2), others = [pen(s), pen(s)];
-    a.skills.Cooking = { star: 2, level: 3, xp: 0 }; a.obedience = { ...a.obedience!, level: 3 }; // D-1244: every request asks Obedience at its level
+    a.skills.Cooking = { star: 2, level: 3, xp: 0 }; a.obedience = trainNeed(a); // FT-109: a side quest asks a fully trained captive
     b.skills.Cooking = { star: 2, level: 1, xp: 0 };
     for (const c of others) delete c.skills.Cooking;
-    const r: CaptiveRequest = { id: 'br952', kind: 'captive', status: 'open', difficulty: 'easy', level: 3, asks: [{ skill: 'Cooking', level: 3 }], trait: null, askXp: 2 * skillXpTo(3), budget: 40, weeks: 2, until: s.week + 3, pay: { gold: 20, drops: [] }, client: 'a spice merchant', text: 'a spice merchant wants a cook.' };
-    s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+    const r: CaptiveRequest = { id: 'br952', kind: 'captive', status: 'open', harder: false, skill: 'Cooking', star: 2, trait: null, bonus: 26, until: s.week + 3, client: 'a spice merchant', text: 'a spice merchant wants a cook.' };
+    s.broker = { requests: [r], first: [], taken: { captive: 0, gold: 0 } };
     s.roster.met.push(newMerc(s, { captive: true, dropLevel: 3 }));
     s = on(s, 'pens');
     const text = renderScreen(s, choices(s));
-    expect(text).toContain(`${a.name}: fills request 1 (a spice merchant, `);
-    expect(text).toContain(`${b.name}: train Obedience 1 → 3, Cooking 1 → 3 by week ${r.until} for request 1`);
+    expect(text).toContain(`${a.name}: fills side quest 1 (a spice merchant, `);
+    expect(text).toContain(`${b.name}: fits side quest 1 once trained (a spice merchant, `);
+    expect(text).toMatch(/Broker's Hall: the Handlers' work/); // the queue
     expect(text).toMatch(/1 captive Stranger waiting on Unknowns\./); // the pens are full (4/4)
     expect(text).toMatch(/No free pen \(4\/4\)/);
     s.screen = { name: 'roster', from: 'base' };

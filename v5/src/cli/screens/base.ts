@@ -293,7 +293,7 @@ export function lessonBlock(s: GameState, building: string): string[] {
   const cur = traineeOf(s, building), curName = cur ? [...s.roster.mercs, ...s.roster.thralls, ...(s.roster.pens ?? [])].find(m => m.id === cur)?.name : null;
   const out = [`${building} ${pips(b.tier)}${b.eff < 1 ? ` eff ${pct(b.eff)}` : ''} · Trainer places ${trainers.length}/${places}${locked ? ` (a second opens with the tier-3 upgrade)` : ''} · one trainee: ${curName ?? 'none'} · a Trainer teaches from its own seat (both seats idle that week, as on a quest) and works at the skill it teaches${building === PIT ? ' (Obedience on Intimidation)' : ''}, ${P.training.xpPerWp} skill XP a week per point of its work, up to its own level`];
   if (picked) {
-    const have = [...(picked.captive && picked.obedience ? [`Obedience ${picked.obedience.level}`] : []), ...Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k)}`)].join(', ');
+    const have = Object.keys(picked.skills).map(k => `${k} ${baseLevel(picked, k)}`).join(', ');
     out.push(`Pick a lesson for ${picked.name} (Lv ${picked.level}; ${have}; capped by ${skillCapWhy(picked)}): each option is a skill with one of its best Trainers at its top target${picked.captive ? '; or its conversion with the best Trainer for it (pp…th make a thrall, pp…wo win over)' : ''}.`);
     for (const k of learnable(picked, building)) { const why = noTeacherWhy(s, building, picked, k); if (why) out.push(`  ${k} ${baseLevel(picked, k)}: ${why}`); }
     for (const l of lessonsOf(s, building).filter(x => x.student === picked.id)) out.push(`  now: ${lessonLine(s, l)}`);

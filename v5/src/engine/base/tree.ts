@@ -174,7 +174,6 @@ export function treeOf(name: string): NodeDef[] {
  */
 const CHAINS = (): readonly (readonly string[])[] => [
   [KIN_NODE, SHARP_NODE, EXACT_NODE], // the Inn's and the Captive Market's Kin notices: Likely, Very likely, Near sure
-  ['special:Medium Requests', 'special:Hard Requests', 'special:Nightmare Requests'], // the Broker's Hall
   ['special:Medium quests', 'special:Hard quests', 'special:Nightmare quests'], // the War Room
   ['special:Reward targeting', 'special:Strong lean', 'special:Super lean'], // the War Room's lean
   [TOGGLE_LIFT(3), TOGGLE_LIFT(4)], // the supplies steps

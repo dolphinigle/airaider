@@ -24,7 +24,7 @@ import { goodValue, jobOf, lessonStatus, lessonsOf, ownGoods } from '../../base'
 import { isProduction } from '../../base/tree';
 import EVENTS_JSON from '../../data/events-list.json'; // straight from tree (it imports no events): the registration below runs at load, before the base index is ready in a cycle
 import { staffOf, wpCtx } from '../../base/wp';
-import { OBEDIENCE, attackOf, bestSkill, convertForecast, drawStarAtOdds, fromEvent, gainSkillXp, innLeans, newTicket, prepareUnit, promiseLean, pushFind, rareTicket, skillStateOf, skillXpToReach, starCap, ticketShown, topSkillOf, trainedLevel, breakOut } from '../../roster';
+import { attackOf, trainNeed, bestSkill, convertForecast, drawStarAtOdds, fromEvent, gainSkillXp, innLeans, newTicket, prepareUnit, promiseLean, pushFind, rareTicket, skillStateOf, skillXpToReach, starCap, ticketShown, topSkillOf, trainedLevel, breakOut } from '../../roster';
 import { drawItem, giveItem, itemName } from '../../inventory';
 import { seedRng } from '../../rng';
 import { difficultyOdds, itemStars, itemValue, levelTier, grantDrops, noteBox, openBox } from '../../loot';
@@ -396,7 +396,7 @@ const escapeRow: Row = (s, e, g, b, c) => {
   breakOut(s, m.id);
   return `${m.name} broke out: the card "${q.title}" is on the board`;
 };
-/** Row 34: a captive's Obedience XP (a thrall has none, D-1244). */
+/** Row 34: a captive's Obedience, the Broker's Hall's work on it (FT-109; a thrall has none, D-1244). */
 const obedienceRow: Row = (s, e, g, b, c, ev) => {
   const us = whoOf(s, e, g, b, c), xp = Math.round(amount(s, g, g.xp9, wp => wp * P.base.wpToGold));
   if (!us.length) return NOT('nobody bound');
@@ -408,10 +408,12 @@ const obedienceRow: Row = (s, e, g, b, c, ev) => {
       giveMoodlet(m, e.title, s.week, pts, 2);
       return `${nameOf(m)}: Terror ${pts > 0 ? '+' : '−'}${Math.abs(pts)} points, 2 weeks`;
     }
-    const sk = m.captive ? skillStateOf(m, OBEDIENCE) : undefined;
-    if (!sk) return `${nameOf(m)}: no Obedience (not a captive), not applied`;
-    if (xp >= 0) gainSkillXp(m, OBEDIENCE, xp, ev, 'pit'); else sk.xp = Math.max(0, sk.xp + xp);
-    return `${nameOf(m)}: Obedience ${xp >= 0 ? '+' : '−'}${Math.abs(xp)} XP`;
+    if (!m.captive) return `${nameOf(m)}: no Obedience (not a captive), not applied`;
+    // FT-109 (D-1103 point 1685): Obedience is the Broker's Hall's work in WP (the row's XP / the peg), moved on or back within its bar
+    const wp = xp / P.base.wpToGold, was = m.obedience ?? 0;
+    m.obedience = Math.max(0, Math.min(trainNeed(m), was + wp));
+    const moved = Math.round((m.obedience - was) * 10) / 10;
+    return `${nameOf(m)}: Obedience ${moved >= 0 ? '+' : '−'}${Math.abs(moved)} WP`;
   }).join('; ');
 };
 /** Rows 36 and 37: a moodlet (its points the list's Morale or Terror, its kind the event's title, so the same event again refreshes it). */

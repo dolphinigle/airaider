@@ -112,11 +112,12 @@ export function gaveChips(p: PostedEvent, s?: GameState): EventChip[] {
     const sk = /^(?:Raise |Volatile raise )?(.+?)(?: XP)?(?: [\d½]+★)?$/.exec(name)?.[1] ?? '', icon = ITEM_PIC.find(([re]) => re.test(name))?.[1] ?? '🎒';
     add(icon, `${sign} ${name}`, sign === '−1' ? 'bad' : 'good', ALL_SKILLS.includes(sk as SkillName) ? { skill: sk } : {});
   };
-  for (const line of (p.gaves ?? []).flatMap(l => (/XP(?:;|$)/.test(l) || / favour |^favour /.test(l) ? l.split('; ') : [l]))) {
+  for (const line of (p.gaves ?? []).flatMap(l => (/(?:XP|WP)(?:;|$)/.test(l) || / favour |^favour /.test(l) ? l.split('; ') : [l]))) {
     if ((m = /^(.+) \(the stores\)$/.exec(line))) { for (const part of m[1]!.split(', ')) { const g = /^([+−-])([\d.]+) (.+)$/.exec(part); if (g && Number(g[2])) add(goodGlyph(g[3]!), `${g[1]}${g[2]}`, tone(g[1]!), { good: g[3]! }); } }
     else if ((m = /^([+−-]\d+) gold\b/.exec(line))) { if (!/^.0$/.test(m[1]!)) add(RESOURCE_GLYPH.gold, m[1]!, tone(m[1]!)); }
     else if ((m = /^(.+?): work ([+−]\d+%), ([^(]+)/.exec(line))) { wk(m[3]); add('🔨', m[2]!, tone(m[2]!), who(m[1]!)); }
     else if ((m = /^(.+?): .*?([+−]\d+)(?: (Morale|Terror))? points, ([^)]+)/.exec(line))) { wk(m[4]); add((m[3] ?? (/Terror/.test(line) ? 'Terror' : 'Morale')) === 'Morale' ? (tone(m[2]!) === 'bad' ? '🙁' : '🙂') : '⛓️', m[2]!, tone(m[2]!), who(m[1]!)); }
+    else if ((m = /^(.+?): Obedience ([+−][\d.]+) WP$/.exec(line))) add('⛓️', `${m[2]} WP`, tone(m[2]!), who(m[1]!)); // FT-109: the Broker's Hall's bar
     else if ((m = /^(.+?): (?:Obedience )?([+−]\d+) (.*)XP$/.exec(line))) { const k = m[3]!.trim(); add(k ? '📘' : '⛓️', `${m[2]} XP`, tone(m[2]!), { ...who(m[1]!), ...(k ? { skill: k } : {}) }); }
     else if ((m = /^(.+)'s (.+?)(?: lesson)? ([+−]\d+) weeks? \(/.exec(line))) add(m[2] === 'conversion' ? '⛓️' : '📖', `${m[3]} wk`, tone(m[3]!), { ...who(m[1]!), ...(m[2] === 'conversion' ? {} : { skill: m[2]! }) });
     else if ((m = /^(.+) goods ([+−]\d+%), (.+)$/.exec(line))) { wk(m[3]); const b = s?.base.buildings[m[1]!], g = (b && s ? unlockedGoods(s, b) : BUILDINGS[m[1]!]?.base.goods ?? [])[0]; add(g ? goodGlyph(g) : RESOURCE_GLYPH.work, `${m[1]} ${m[2]}`, tone(m[2]!), g ? { good: g } : {}); }

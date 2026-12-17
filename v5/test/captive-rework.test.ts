@@ -1,11 +1,14 @@
-// The captive rework (D-1094 to D-1096, D-1099 point 5; design/captives.md sections 1 to 5): the skill XP table, the level as the top skill,
-// two Trainers on one trainee, the captive price, the Broker's Hall's requests, and the Inn's and the Captive Market's tickets by rarity.
+// The captive rework (D-1094 to D-1096, D-1099 point 5; FT-109's Broker's Hall, design/captives.md "The rework"): the skill XP table, the
+// level as the top skill, two Trainers on one trainee, the captive price by star, the Hall's queue and side quests, and the Inn's and the
+// Captive Market's tickets by rarity.
 import { describe, expect, it } from 'vitest';
-import { tierAt, P, choices, newGame, step } from '../src/engine';
-import { rowPay, stepTarget } from '../src/engine/params';
-import { buildingEff, buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
-import { BROKER, askLevels, askWeeks, askXpOf, askHalf, askRisk, askTop, hallPay, brokerDiffs, dealBroker, lowerLevel, requestBudget, requestMatches, requestMult, requestPay, rollAskedLevel } from '../src/engine/contracts';
-import { OBEDIENCE, PIT, buildingTicketOdds, ticketIr, captivePrice, gainSkillXp, marketSale, meanTicketStar, newMerc, skillXpNeed, skillXpTo, unitStar, weeklyXp } from '../src/engine/roster';
+import { P, choices, newGame, step } from '../src/engine';
+import { buildingWp, makeBuilding, runHomeWork } from '../src/engine/base';
+import { learnable } from '../src/engine/base/training';
+import { BROKER, BROKER_SECOND, askCap, brokerBonus, brokerPlaces, dealBroker, dealRequest, hallWeek, queueWeeks, requestPay, trainQueue } from '../src/engine/contracts';
+import { PIT, buildingTicketOdds, ticketIr, captivePrice, fullyTrained, gainSkillXp, meanTicketStar, newMerc, sellables, skillXpNeed, skillXpTo, starPrice, trainNeed, unitStar, weeklyXp } from '../src/engine/roster';
+import { JOBS, RESEARCH_NODES, type SkillName } from '../src/engine/data';
+import { CAPTIVE_MARKET } from '../src/engine/base/tree';
 import { clone, idNum } from '../src/engine/util';
 import type { CaptiveRequest, Choice, GameEvent, GameState, Merc } from '../src/engine/types';
 
@@ -53,143 +56,178 @@ function pitBase(seed = 5): { s: GameState; t: Merc; c: Merc } {
   s.roster.pens.push(c);
   return { s, t, c };
 }
+/** A thrall at the Pit (FT-109: the Pit teaches thralls; a captive learns nothing there). */
+function thrallOf(s: GameState, skill: SkillName, star: number): Merc {
+  const m = newMerc(s, { leans: [{ group: 'Skill', name: skill, star, strength: 'guaranteed' }] });
+  m.thrall = true; m.morale = 1e9; m.moraleLevel = 21;
+  s.roster.thralls.push(m);
+  return m;
+}
 
 describe('one trainee, two Trainers (D-1096 point 40)', () => {
-  it('at the Pit a second Trainer (the tier-3 upgrade) teaches the same trainee another skill; both lessons run and their XP adds', () => {
-    const { s, t, c } = pitBase();
-    const b = s.base.buildings[PIT]!;
+  it('at the Pit a second Trainer (the tier-3 upgrade) teaches the same thrall another skill; both lessons run and their XP adds', () => {
+    const { s, t } = pitBase();
+    const b = s.base.buildings[PIT]!, th = thrallOf(s, 'Cooking', 3);
+    th.skills.Nature = { star: 3, level: 1, xp: 0 };
     b.nodes.t2 = 1; b.nodes.t3 = 1; b.tier = 3; b.nodes.slot0 = 1;
     const u = s.roster.mercs[1]!;
     u.skills.Cooking = { star: 4, level: 6, xp: 0 }; u.morale = 1e9; u.moraleLevel = 21;
+    t.skills.Nature = { star: 4, level: 8, xp: 0 };
     for (const x of Object.values(s.base.buildings)) for (const j of x.jobs) j.workers = j.workers.filter(id => id !== u.id);
     b.jobs[0]!.workers = [t.id, u.id];
-    c.obedience!.level = 3;
-    s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target: 8 }, { building: PIT, student: c.id, trainer: u.id, skill: 'Cooking', target: 6 }];
+    s.base.lessons = [{ building: PIT, student: th.id, trainer: t.id, skill: 'Nature', target: 8 }, { building: PIT, student: th.id, trainer: u.id, skill: 'Cooking', target: 6 }];
     const lines = runHomeWork(clone(s), [], []).filter(l => l.note === 'lesson');
-    expect(lines.map(l => l.skill).sort()).toEqual(['Cooking', OBEDIENCE].sort());
-    const before = { ob: c.obedience!.xp + skillXpTo(c.obedience!.level), ck: c.skills.Cooking!.xp + skillXpTo(c.skills.Cooking!.level) };
+    expect(lines.map(l => l.skill).sort()).toEqual(['Cooking', 'Nature']);
+    const before = { na: th.skills.Nature!.xp + skillXpTo(th.skills.Nature!.level), ck: th.skills.Cooking!.xp + skillXpTo(th.skills.Cooking!.level) };
     weeklyXp(s, lines, false, []);
-    expect(c.obedience!.xp + skillXpTo(c.obedience!.level)).toBeGreaterThan(before.ob);
-    expect(c.skills.Cooking!.xp + skillXpTo(c.skills.Cooking!.level)).toBeGreaterThan(before.ck);
-    // D-1244: Obedience caps no skill (it is every captive request's ask)
+    expect(th.skills.Nature!.xp + skillXpTo(th.skills.Nature!.level)).toBeGreaterThan(before.na);
+    expect(th.skills.Cooking!.xp + skillXpTo(th.skills.Cooking!.level)).toBeGreaterThan(before.ck);
   });
 
-  it('a lesson for a second trainee replaces the first one\'s (one trainee at a time)', () => {
-    const { s, t, c } = pitBase();
-    const d = newMerc(s, { captive: true }); s.roster.pens.push(d);
-    s.base.lessons = [{ building: PIT, student: c.id, trainer: t.id, skill: OBEDIENCE, target: 8 }];
-    let x: GameState = { ...s, screen: { name: 'pens', id: d.id, from: 'base' } };
-    x = play(x, choices(x).find(ch => ch.cmd.t === 'lesson' && ch.cmd.student === d.id)!);
-    expect(x.base.lessons!.map(l => l.student)).toEqual([d.id]);
+  it('FT-109 (D-1103 point 1661): a captive learns nothing at the Pit; its conversions are still offered', () => {
+    const { s, c } = pitBase();
+    expect(learnable(c, PIT)).toEqual([]);
+    const x: GameState = { ...s, screen: { name: 'pens', id: c.id, from: 'base' } };
+    const cs = choices(x).filter(ch => ch.cmd.t === 'lesson' && ch.cmd.student === c.id);
+    expect(cs.length).toBeGreaterThan(0);
+    expect(cs.every(ch => !!(ch.cmd as { convert?: string }).convert)).toBe(true);
   });
 });
 
-describe('the captive price (D-1094 points 11, 13, 32 (4))', () => {
-  it('a fresh captive is worth 10 + 22.5 x (star - 1) gold (1★ 10, 5★ 100); the Market pays half', () => {
+describe('the captive price (FT-109, D-1103 points 1672, 1680; captives.md "The rework" items 1, 2)', () => {
+  it('a captive\'s price is its star\'s alone (5 / 10 / 20 / 50 / 100 / 400 / 1,000 / 4,000 / 10,000 gold); its training needs the price / 10 WP', () => {
     const s = newGame({ seed: 9 });
+    expect([1, 1.5, 2, 2.5, 3, 3.5, 4, 4.5, 5].map(starPrice)).toEqual([5, 10, 20, 50, 100, 400, 1000, 4000, 10000]);
     for (const star of [1.5, 2, 3, 4, 5]) {
       const c = newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Cooking', star, strength: 'guaranteed' }] });
-      expect(captivePrice(c)).toBe(Math.round(10 + 22.5 * (unitStar(c) - 1)));
-      expect(marketSale(c)).toBe(Math.round(captivePrice(c) * 0.5));
+      expect(captivePrice(c)).toBe(starPrice(unitStar(c)));
+      expect(trainNeed(c)).toBe(captivePrice(c) / 10);
+      c.skills.Cooking!.level = 9; // skill levels no longer count
+      expect(captivePrice(c)).toBe(starPrice(unitStar(c)));
+      expect(c.obedience).toBe(0);
+      expect(fullyTrained(c)).toBe(false);
     }
+  });
+  it('only a fully trained captive sells, at its whole price, once the Captive Market stands', () => {
+    const { s, c } = pitBase();
+    expect(sellables(s).some(x => x.id === c.id)).toBe(false);
+    s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET);
+    expect(sellables(s).some(x => x.id === c.id)).toBe(false); // not trained
+    c.obedience = trainNeed(c);
+    expect(sellables(s).find(x => x.id === c.id)?.price).toBe(captivePrice(c));
   });
 });
 
-/** A base with the Broker's Hall, the pens and a merc at Lv `top`. */
-function hall(top = 11, seed = 5): GameState {
-  const { s } = pitBase(seed);
+/** A base with the Broker's Hall, the pens, the Captive Market and two more captives (1.5★ and 2★ beside the 3★). */
+function hall(seed = 5): { s: GameState; c3: Merc; c15: Merc; c2: Merc } {
+  const { s, c } = pitBase(seed);
   s.base.buildings[BROKER] = makeBuilding(BROKER);
-  const m = s.roster.mercs[2]!; m.skills.Nature = { ...m.skills.Nature!, level: top }; m.level = top;
-  s.broker = { requests: [], lean: [], taken: { captive: 0, gold: 0 } };
+  s.broker = { requests: [], first: [], taken: { captive: 0, gold: 0 } };
+  const c15 = newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Nature', star: 1.5, strength: 'guaranteed' }] });
+  const c2 = newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Athletics', star: 2, strength: 'guaranteed' }] });
+  s.roster.pens.push(c15, c2);
   s.week = 10;
-  return s;
+  return { s, c3: c, c15, c2 };
 }
+const weekOf = (s: GameState, wp: number): string[] => { s.base.output[BROKER] = wp; return hallWeek(s, []); };
 
-describe('the Broker\'s Hall (D-1094 points 25 to 35; captives.md section 4)', () => {
-  it('starts with two easy requests at rolled levels, priced on the ask\'s training work as a quest of its difficulty less the risk (D-1264)', () => {
-    const s = hall();
-    expect(brokerDiffs(s)).toEqual(['easy', 'easy']);
-    expect(askTop(s)).toBe(Math.max(P.broker.minLevel, 1)); // D-1103 point 1605: the Prestige tier (no rung paid: tier 1), never under the least asked
+describe('the Broker\'s Hall queue (FT-109, D-1103 point 1669; captives.md "The rework" items 3, 4)', () => {
+  it('trains one captive at a time, the cheapest first; work left over goes to the next in the same week', () => {
+    const { s, c3, c15, c2 } = hall();
+    const q = trainQueue(s);
+    expect(q.map(c => c.id).sort()).toEqual([c15, c2, c3].map(c => c.id).sort());
+    for (let i = 1; i < q.length; i++) expect(captivePrice(q[i]!)).toBeGreaterThanOrEqual(captivePrice(q[i - 1]!));
+    const first = trainQueue(s)[0]!, second = trainQueue(s)[1]!;
+    weekOf(s, trainNeed(first) + 0.5);
+    expect(fullyTrained(first)).toBe(true);
+    expect(second.obedience).toBeCloseTo(0.5);
+    expect(trainQueue(s).map(c => c.id)).not.toContain(first.id);
+  });
+  it('"do not train" skips a captive; put first goes ahead of the cheaper ones; the weeks are counted down the queue', () => {
+    const { s, c3, c15 } = hall();
+    s.screen = { name: 'pens', from: 'base' };
+    let x = play(s, choices(s).find(ch => ch.id === `bm${idNum(c15.id)}h`)!);
+    expect(x.roster.pens.find(c => c.id === c15.id)!.mark).toBe('hold');
+    expect(trainQueue(x).some(c => c.id === c15.id)).toBe(false);
+    x = play(x, choices(x).find(ch => ch.id === `bf${idNum(c3.id)}`)!);
+    expect(trainQueue(x)[0]!.id).toBe(c3.id);
+    const w = queueWeeks(x, 1);
+    expect(w.get(c3.id)).toBe(Math.ceil(trainNeed(c3)));
+  });
+  it('a captive marked "train, then sell" sells at its whole price once trained, at the Captive Market', () => {
+    const { s, c15 } = hall();
+    c15.mark = 'sell';
+    weekOf(s, 100);
+    expect(s.roster.pens.some(c => c.id === c15.id)).toBe(true); // no Captive Market: it waits
+    s.base.buildings[CAPTIVE_MARKET] = makeBuilding(CAPTIVE_MARKET);
+    const g = s.gold;
+    weekOf(s, 0);
+    expect(s.roster.pens.some(c => c.id === c15.id)).toBe(false);
+    expect(s.gold).toBe(g + captivePrice(c15));
+  });
+  it('the Hall\'s Job is the Handler, on Intimidation, mercs only, unlimited places; its research needs only the Prison (D-1103 point 1682)', () => {
+    const j = JOBS[BROKER]![0]!;
+    expect([j.name, j.skill, j.who, j.max]).toEqual(['Handler', 'Intimidation', 'merc', null]);
+    expect(RESEARCH_NODES[BROKER]!.parents).toEqual(['Prison']);
+  });
+});
+
+describe('the Broker\'s Hall side quests (FT-109, D-1103 points 1669, 1672, 1684; captives.md "The rework" items 5 to 8)', () => {
+  it('one place, a second by the Second Request; each asks a skill (never Intimidation) at a least star up to the tier\'s cap, stamped with S, standing 5 weeks ±1', () => {
+    const { s } = hall();
     dealBroker(s, []);
-    const rs = s.broker!.requests as CaptiveRequest[];
-    expect(rs.map(r => [r.difficulty, r.asks.length])).toEqual([['easy', 1], ['easy', 1]]);
-    for (const r of rs) {
-      expect(r.level).toBeGreaterThanOrEqual(P.broker.minLevel);
-      expect(r.level).toBeLessThanOrEqual(askTop(s));
-      expect(r.asks[0]!.level).toBe(r.level);
-      expect(r.asks[0]!.skill).not.toBe('Intimidation');
-      expect(r.askXp).toBe(askXpOf(r.level, [r.level])); // Obedience to L and the skill to L
-      expect(r.budget).toBe(Math.round(r.askXp * P.quest.mult.easy! * (1 - P.broker.risk[0]!) * hallPay(r.level, buildingEff(s, BROKER))));
-      expect(Math.abs(r.until - (s.week + Math.ceil(r.weeks * P.broker.leeway) - 1))).toBeLessThanOrEqual(1); // D-1103 point 1172: ±1 week
-      expect(r.pay.gold + r.pay.drops.reduce((a, d) => a + d.value, 0)).toBeGreaterThan(0);
+    expect(s.broker!.requests).toHaveLength(1);
+    const b = s.base.buildings[BROKER]!; b.nodes.t2 = 1; b.tier = 2; b.nodes[BROKER_SECOND] = 1;
+    expect(brokerPlaces(s)).toBe(2);
+    for (let i = 0; i < 200; i++) {
+      const r = dealRequest(s);
+      expect(r.skill).not.toBe('Intimidation');
+      expect(r.star).toBeGreaterThanOrEqual(P.broker.minStar);
+      expect(r.star).toBeLessThanOrEqual(askCap(s));
+      expect(r.bonus).toBe(brokerBonus(s));
+      expect(Math.abs(r.until - (s.week + P.contracts.weeks - 1))).toBeLessThanOrEqual(1);
+      expect(!!r.trait).toBe(r.harder);
     }
-    // harder pays more per XP of work (the quest multipliers' order), and the risk rises by tier
-    expect(requestMult('nightmare', 11)).toBeGreaterThan(requestMult('hard', 11));
-    expect(requestMult('hard', 11)).toBeGreaterThan(requestMult('medium', 11));
-    expect(requestMult('medium', 11)).toBeGreaterThan(requestMult('easy', 11));
-    expect(askRisk(3)).toBe(P.broker.risk[0]); expect(askRisk(11)).toBe(P.broker.risk[1]); expect(askRisk(21)).toBe(P.broker.risk[3]);
-    expect(requestBudget(s, 'medium', 480, 11)).toBe(Math.round(480 * P.quest.mult.medium! * (1 - P.broker.risk[1]!) * hallPay(11, buildingEff(s, BROKER))));
-    expect(hallPay(11, stepTarget(11))).toBeCloseTo(1); // on schedule the Hall adds nothing: the XP table holds the row's Effectiveness
   });
-
-  it('rolls the asked level mostly from half the Prestige tier\'s top to the top, below half now and then (D-1264)', () => {
-    const s = hall();
-    s.base.prestige.rungs = P.prestige.standings[11]![0]; s.base.prestige.held = s.base.prestige.homeHeld = tierAt(12)!; // tier 12
-    expect(askTop(s)).toBe(12);
-    const top = askTop(s), half = askHalf(s), n = 4000, seen = new Map<number, number>();
-    for (let i = 0; i < n; i++) { const L = rollAskedLevel(s); seen.set(L, (seen.get(L) ?? 0) + 1); }
-    expect(Math.min(...seen.keys())).toBe(P.broker.minLevel);
-    expect(Math.max(...seen.keys())).toBe(top);
-    const low = [...seen].filter(([L]) => L < half).reduce((a, [, k]) => a + k, 0) / n;
-    expect(low).toBeGreaterThan(P.broker.lowShare - 0.03);
-    expect(low).toBeLessThan(P.broker.lowShare + 0.03);
-  });
-
-  it('the difficulties stack (medium + 2/3 L, nightmare L, L, 2/3 L) and weeks are their lessons\' (one Trainer below T3: the second place opens at Lv 12, D-1103 point 1271)', () => {
-    expect(askLevels('medium', 9)).toEqual([9, lowerLevel(9)]);
-    expect(lowerLevel(9)).toBe(6);
-    expect(askLevels('hard', 9)).toEqual([9, 6]);
-    expect(askLevels('nightmare', 9)).toEqual([9, 9, 6]);
-    expect(askWeeks(6, [6])).toBeCloseTo(2 * (1 + 5 / 20)); // back to back: 2.5 weeks
-    expect(askWeeks(21, [21])).toBeCloseTo(4);
-    expect(askWeeks(11, [11])).toBeCloseTo(2 * 3); // Lv 11 is T2: back to back, 3 weeks a lesson
-    expect(askWeeks(12, [12])).toBeCloseTo(3.1); // T3: side by side
-  });
-
-  it('a captive holding the ask fills it: pays the stamped gold, the loot and the rest of its price in gold; it leaves for good', () => {
-    const s = hall(), c = s.roster.pens[0]!;
-    c.skills.Cooking = { ...c.skills.Cooking!, level: 11, xp: 0 }; c.obedience = { ...c.obedience!, level: 11 };
-    const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', difficulty: 'easy', level: 11, asks: [{ skill: 'Cooking', level: 11 }], trait: null, askXp: 480, budget: 840, weeks: 3, until: 15, pay: { gold: 420, drops: [] }, client: 'a guild factor', text: 'x' };
+  it('a fully trained captive fitting the ask is handed over for its price x1.1 + S (x1.2 harder); it leaves for good', () => {
+    const { s, c3 } = hall();
+    const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', harder: false, skill: 'Cooking', star: 2, trait: null, bonus: 26, until: 14, client: 'a guild factor', text: 'x' };
     s.broker!.requests = [r];
-    expect(requestMatches(s, r).map(x => x.id)).toEqual([c.id]);
-    const p = requestPay(r, c);
-    expect(p.rest).toBe(captivePrice(c) - 480);
-    expect(p.total).toBe(840 + captivePrice(c) - 480);
-    const at: GameState = { ...s, screen: { name: 'contracts', from: 'base' } };
-    const ch = choices(at).find(x => x.id === `hf1u${idNum(c.id)}`)!;
-    expect(ch.cmd).toEqual({ t: 'brokerFill', request: 'br1', unit: c.id });
-    const g = at.gold, after = play(at, ch);
-    expect(after.gold).toBe(g + 420 + p.rest);
-    expect(after.roster.pens.some(x => x.id === c.id)).toBe(false);
+    s.screen = { name: 'contracts', from: 'base' };
+    expect(choices(s).some(x => x.id === `hf1u${idNum(c3.id)}`)).toBe(false); // not trained yet
+    c3.obedience = trainNeed(c3);
+    expect(requestPay(r, c3).total).toBe(Math.round(captivePrice(c3) * 1.1) + 26);
+    expect(requestPay({ ...r, harder: true }, c3).total).toBe(Math.round(captivePrice(c3) * 1.2) + 26);
+    const g = s.gold, after = play(s, choices(s).find(x => x.id === `hf1u${idNum(c3.id)}`)!);
+    expect(after.gold).toBe(g + requestPay(r, c3).total);
+    expect(after.roster.pens.some(x => x.id === c3.id)).toBe(false);
     expect(after.broker!.requests[0]!.status).toBe('done');
-    expect(after.broker!.taken.captive).toBe(1);
-    expect(p.total).toBeGreaterThan(2 * marketSale(c)); // the request pays well above the Market's half
   });
-
-  it('a reroll costs 10 gold and a new request takes its place next week; no asked-level slider (D-1264)', () => {
-    let s: GameState = { ...hall(), screen: { name: 'contracts', from: 'base' } };
-    s.gold = 100;
+  it('train and fulfill: the captive goes to the front of the queue and is handed over once trained', () => {
+    const { s, c3 } = hall();
+    const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', harder: false, skill: 'Cooking', star: 2, trait: null, bonus: 26, until: 14, client: 'a guild factor', text: 'x' };
+    s.broker!.requests = [r];
+    s.screen = { name: 'board', from: 'base' };
+    const aim = choices(s).find(x => x.id === `ha1u${idNum(c3.id)}`)!;
+    expect(aim.cmd).toEqual({ t: 'brokerAim', request: 'br1', unit: c3.id });
+    const x = play(s, aim);
+    expect(trainQueue(x)[0]!.id).toBe(c3.id);
+    const g = x.gold;
+    weekOf(x, trainNeed(c3));
+    expect(x.roster.pens.some(c => c.id === c3.id)).toBe(false);
+    expect(x.gold).toBe(g + Math.round(captivePrice(c3) * 1.1) + 26);
+  });
+  it('a reroll costs the Contracts Office\'s 10 gold and a new side quest comes next week', () => {
+    const { s } = hall();
+    s.screen = { name: 'contracts', from: 'base' }; s.gold = 100;
     dealBroker(s, []);
     const first = s.broker!.requests[0]!;
-    s = play(s, choices(s).find(x => x.id === 'hr1')!);
-    expect(s.gold).toBe(100 - P.broker.reroll);
-    expect(s.broker!.requests[0]!.status).toBe('rerolled');
-    expect(choices(s).some(x => x.id.startsWith('hl'))).toBe(false);
-    s.week++;
-    dealBroker(s, []);
-    const rs = s.broker!.requests;
-    expect(rs).toHaveLength(2);
-    expect(rs.some(r => r.id === first.id)).toBe(false);
+    const x = play(s, choices(s).find(c => c.id === 'hr1')!);
+    expect(x.gold).toBe(100 - P.contracts.reroll);
+    x.week++;
+    dealBroker(x, []);
+    expect(x.broker!.requests).toHaveLength(1);
+    expect(x.broker!.requests[0]!.id).not.toBe(first.id);
   });
 });
 

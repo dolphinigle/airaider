@@ -1,10 +1,10 @@
 // D-1103 point 1139: the quest board holds the side quests (point 1166: were "fetch quests"): the Contracts Office's offers, the Merc loans too
-// (point 1166), and the Broker's Hall's captive requests, with the requests screen's own choices (same ids, same commands); the slider and the leans stay there.
+// (point 1166), and the Broker's Hall's side quests (FT-109), with the requests screen's own choices (same ids, same commands).
 import { describe, expect, it } from 'vitest';
 import { choices, newGame, step } from '../src/engine';
 import { makeBuilding } from '../src/engine/base';
 import { BROKER, OFFICE } from '../src/engine/contracts';
-import { PIT, newMerc } from '../src/engine/roster';
+import { PIT, newMerc, trainNeed } from '../src/engine/roster';
 import { idNum } from '../src/engine/util';
 import { renderScreen } from '../src/cli/screen';
 import type { CaptiveRequest, Choice, GameState, LoanOffer, SupplyOffer } from '../src/engine/types';
@@ -24,10 +24,10 @@ function base(): { s: GameState; cap: string } {
   s.stock = { ...s.stock, wood: 40 };
   s.contracts.offers = [{ ...supply }, { ...loan }]; s.contracts.closed = '';
   const c = newMerc(s, { captive: true, leans: [{ group: 'Skill', name: 'Cooking', star: 3, strength: 'guaranteed' }] });
-  c.skills.Cooking = { ...c.skills.Cooking!, level: 11, xp: 0 }; c.obedience = { ...c.obedience!, level: 11 };
+  c.obedience = trainNeed(c); // FT-109: fully trained
   s.roster.pens.push(c);
-  const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', difficulty: 'easy', level: 11, asks: [{ skill: 'Cooking', level: 11 }], trait: null, askXp: 480, budget: 840, weeks: 3, until: 15, pay: { gold: 420, drops: [] }, client: 'a guild factor', text: 'x' };
-  s.broker = { requests: [r], lean: [], taken: { captive: 0, gold: 0 } };
+  const r: CaptiveRequest = { id: 'br1', kind: 'captive', status: 'open', harder: false, skill: 'Cooking', star: 2, trait: null, bonus: 59, until: 15, client: 'a guild factor', text: 'x' };
+  s.broker = { requests: [r], first: [], taken: { captive: 0, gold: 0 } };
   s.screen = { name: 'board' };
   return { s, cap: c.id };
 }
@@ -42,7 +42,7 @@ describe('D-1103 point 1139: fetch quests on the quest board', () => {
     expect(ids).toContain(`hf1u${idNum(cap)}`);       // sell the captive to the request
     expect(ids).toContain('hr1');                     // reroll the request
     expect(ids.some(id => /^cl2m/.test(id))).toBe(true); // D-1103 point 1166: the Merc loan is a side quest too
-    expect(ids.filter(id => /^h[lt]/.test(id))).toEqual([]);                 // the asked level and the leans too
+    expect(ids.filter(id => /^h[lt]/.test(id))).toEqual([]);                 // no asked-level slider, no leans (FT-109)
     const onScreen = choices({ ...s, screen: { name: 'contracts', from: 'base' } });
     for (const id of ['ca1', 'cd1', `hf1u${idNum(cap)}`, 'hr1']) expect(onScreen.find(c => c.id === id)?.cmd).toEqual(choices(s).find(c => c.id === id)?.cmd);
     expect(onScreen.some(c => /^cl2m/.test(c.id))).toBe(true); // the loan is still offered there
@@ -75,6 +75,6 @@ describe('D-1103 point 1179: a side quest dealt this week is marked NEW', () => 
     s.contracts.offers[0]!.dealt = s.week; s.broker!.requests[0]!.dealt = s.week - 1;
     const out = renderScreen({ ...s, screen: { name: 'board' } } as GameState, choices({ ...s, screen: { name: 'board' } } as GameState));
     expect(out).toMatch(/1\. NEW /);
-    expect(out).not.toMatch(/NEW \[easy/);
+    expect(out).not.toMatch(/NEW a guild factor/);
   });
 });

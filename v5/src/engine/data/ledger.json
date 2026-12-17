@@ -6862,42 +6862,34 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "The Inn for captives: built, it sells captives (at half their price). A Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity."
+   "note": "The Inn for captives: a Trafficker at work brings one captive Unknown a week, free; its Effectiveness raises the ticket's rarity. Built, a fully trained captive sells here at its whole price (FT-109), and its screen lists the Broker's Hall's open side quests."
   },
   {
    "category": "Captives",
    "name": "Broker's Hall",
    "status": "draft",
-   "jobs": [],
+   "jobs": [
+    {
+     "name": "Handler",
+     "skill": "Intimidation; mercs only",
+     "slots": null,
+     "note": "unlimited: their work sums into the Obedience queue"
+    }
+   ],
    "base": {
     "goods": [],
-    "text": "two requests"
+    "text": "trains captives; one side quest"
    },
    "opens": 2,
    "upgrades": [
     {
      "kind": "special",
-     "name": "Medium Requests",
-     "tier": 1
-    },
-    {
-     "kind": "special",
-     "name": "Reward targeting",
+     "name": "Second Request",
      "tier": 2
-    },
-    {
-     "kind": "special",
-     "name": "Hard Requests",
-     "tier": 3
-    },
-    {
-     "kind": "special",
-     "name": "Nightmare Requests",
-     "tier": 4
     }
    ],
    "prestigeBonus": "",
-   "note": "The captive requests' War Room: buyers who want a trained captive; a request stands for weeks and pays the captive's full price plus a bonus, half gold, half loot. Opens at T2; its T1 Medium Requests opens with it."
+   "note": "Trains the captives' Obedience by itself (FT-109): its Handlers' work goes to one captive at a time, the cheapest first; a captive worth X gold needs X / 10 WP. A fully trained captive sells at its whole price at the Captive Market or fills a side quest (one place, the tier-2 Second Request a second; 5 weeks; pays the price x 1.1, x 1.2 with a trait, + the Contracts Office's S). Opens at T2; needs only the Prison."
   },
   {
    "category": "Quest and other",
@@ -7097,7 +7089,7 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Leadership; works at the skill it teaches; mercs or thralls (a thrall teaches all but Obedience)",
+     "skill": "Leadership; works at the skill it teaches; mercs or thralls",
      "slots": 2,
      "note": "slot 2 at T3"
     }
@@ -7143,14 +7135,14 @@
    "jobs": [
     {
      "name": "Trainer",
-     "skill": "Intimidation; works at the skill it teaches (a captive's Obedience on Intimidation); mercs or thralls (a thrall teaches all but Obedience and converts nobody)",
+     "skill": "Intimidation; works at the skill it teaches; mercs or thralls (a thrall converts nobody)",
      "slots": 2,
      "note": "slot 2 at T3"
     }
    ],
    "base": {
     "goods": [],
-    "text": "one captive or thrall trainee"
+    "text": "one thrall trainee or captive conversion"
    },
    "opens": null,
    "upgrades": [
@@ -7180,7 +7172,7 @@
     }
    ],
    "prestigeBonus": "",
-   "note": "Captives and thralls never learn Intimidation here; a thrall has no Obedience. A captive's conversion is a lesson of its own: make a thrall (a Trainer with any Intimidation, works it; 1 week) or win it over as a merc (the Trainer's best work skill; 1 + slope x (1 - that work / its Resistance) weeks), with no upgrade."
+   "note": "A captive learns nothing here (FT-109 the Broker's Hall trains its Obedience); a thrall learns its skills, never Intimidation. A captive's conversion is a lesson of its own: make a thrall (a Trainer with any Intimidation, works it; 1 week) or win it over as a merc (the Trainer's best work skill; 1 + slope x (1 - that work / its Resistance) weeks), with no upgrade."
   },
   {
    "category": "Quest and other",

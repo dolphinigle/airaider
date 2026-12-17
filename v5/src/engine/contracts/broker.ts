@@ -1,270 +1,335 @@
-// engine/contracts/broker: the Broker's Hall, the captive requests' War Room (D-1094 points 25 to 35, D-1096 points 19, 22, 53, D-1097
-// point 14; design/captives.md section 4). A copy of the quest board (quest/board.ts) with three differences: a request stands several
-// weeks, a reroll costs gold, and each request rolls its asked level L (D-1263, D-1264: from P.broker.minLevel up to the company's Prestige
-// tier's top level, mostly from half the top up; below half P.broker.lowShare of the time).
-// - The board: two requests at the start; the Hall's ladder (Medium Requests T1, a request more at T2, Hard Requests T3, Nightmare Requests
-//   T4) changes the mix as the War Room's does (brokerDiffs). Captive requests are dealt only while the pens stand.
-// - A request (easy one skill at L; medium + a second at about 2/3 L; hard + one trait; nightmare + a third skill: L, L, 2/3 L) asks a
-//   captive holding each skill at its level and, every request, Obedience at L (D-1244: Obedience caps no skill, it is the requests' ask).
-//   Never Intimidation (D-1096 point 22). Easy and medium ask skills a captive in the pens holds
-//   (Nature and Athletics always); hard and nightmare any skill. Hard's trait is drawn from a captive in the pens, nightmare's freely.
-// - Its budget = the ask's training XP (Obedience to L and each asked skill, 1 gold an XP: the Trainer's work, D-1094 point 30) x the quest
-//   multiplier of its difficulty (P.quest.mult) x (1 - the quest's risk at L's tier, P.broker.risk) x the Hall's Effectiveness over its
-//   tier steps at L (hallPay): the Trainer paid as if it had quested those weeks, less the risk (D-1263, D-1264). The XP table already
-//   prices the work at the row's Merc WP (its Effectiveness in), so the row's Effectiveness is not counted again (rowPay's 1 + effTarget). It pays the captive's full price plus the bonus: the asked part at the budget, the rest of the captive at its price.
-//   The budget is paid its difficulty's gold share in gold, the rest as loot (D-1100), stamped when dealt (D-1097 point 14; the preload rule); the rest of the captive's price is
-//   gold at the sale (Claude's). It stands its training weeks at its row x P.broker.leeway, rounded up.
-// - Reroll: P.broker.reroll gold, a new request in its place next week (D-1094 point 36b). Reward targeting (tier 2): the ticked loot rows
-//   lean the requests' loot, as the War Room's lean does (D-1099 point 6).
-// - D-1178 (D-1103 point 699): no relic request; the Hall deals captive requests only.
-// Choice ids (the 'contracts' screen, the one requests screen, D-1096 point 19): hf<n>u<captive id number> fill request n, hr<n> reroll,
-// ht<kind> tick a reward lean (D-1264: the asked-level slider went). Draws from s.rng only when it deals (the week's own stream, week/dealWeek).
+// engine/contracts/broker: the Broker's Hall (FT-109, D-1103 points 1659-1686; design/captives.md "The rework"). It trains the captives'
+// Obedience by itself and deals side quests that ask for trained captives.
+// - The queue (point 1669): its Handlers' work this week (one Job on Intimidation, mercs, unlimited places, summed; its Effectiveness from
+//   the tier steps) goes to one captive at a time: those a side quest is being trained for first (train and fulfill), then the ones put
+//   first, then the rest, the cheapest first. Work left over goes to the next in the same week. A captive worth X gold needs X / 10 WP
+//   (roster/captives trainNeed). A captive marked "do not train" waits; one in a conversion lesson or on the run is skipped.
+// - Fully trained, a captive marked "train, then sell" sells at its whole price at the Captive Market (once it stands), and one being
+//   trained for a side quest is handed over if the side quest still stands. Every other trained captive waits in its pen.
+// - Side quests, under the Contracts Office's rules (points 1669, 1672, 1684): P.broker.places places, the tier-2 Second Request a
+//   second; each stands P.contracts.weeks (-1, 0 or +1, point 1172), a reroll P.contracts.reroll gold. Each asks a fully trained captive
+//   with a skill at a least star (never Intimidation, D-1096 point 22); a harder one a trait too. The ask's star follows the board's tier
+//   (P.broker.askStar); P.broker.fromPens of them are built from a captive in the pens. Pay: the captive's price x P.broker.mult (harder:
+//   harderMult) + the Contracts Office's surplus S at the board's level, stamped as `bonus`. A faction's side quest pays its free favour.
+// Choice ids: on 'contracts' and 'board': hf<n>u<captive> fill side quest n, hr<n> reroll it, ha<n>u<captive> train and fulfill, hs<n> stop
+// that; on 'pens' and a captive's card: bm<captive><t|s|h> its mark, bf<captive> put it first (again: back to its place). Draws from s.rng
+// only when it deals (the week's own stream, week/dealWeek).
 
-import { P, stepTarget } from '../params';
-import { ALL_SKILLS, COMMON_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
-import type { BrokerAsk, BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc, RequestDifficulty } from '../types';
-import { chance, int, pick, shuffle } from '../rng';
-import { err, hashPick, idNum, newId, tally, earnGold } from '../util';
-import { activeNodes, buildingEff } from '../base';
-import { TARGET_KINDS } from '../quest/board';
-import { OBEDIENCE, baseLevel, captivePrice, goneCard, lessonWeeksAt, obedienceOf, pensOpen, pickRace, skillXpTo } from '../roster';
-import { difficultyOdds, dropWords, goldChance, grantDrops, loot } from '../loot';
-import { goldShare, levelTier } from '../loot/table';
-import { prestigeTierOf } from '../base/ladder';
+import { P } from '../params';
+import { ALL_SKILLS, GENDERS, raceWord, type SkillName } from '../data';
+import type { BrokerRequest, BrokerState, CaptiveRequest, Choice, ContractsCommand, GameEvent, GameState, Merc } from '../types';
+import { chance, pick } from '../rng';
+import { err, hashPick, idNum, newId, round1, tally, earnGold } from '../util';
+import { activeNodes, buildingOutput, buildingWp } from '../base';
+import { worldLevel } from '../quest/board';
+import { levelTier } from '../loot/table';
+import { captiveMarketOpen, captivePrice, fullyTrained, goneCard, markOf, MARK_WORDS, pensOpen, pickRace, sellThing, trainLeft, trainNeed, unitStar } from '../roster';
+import { starText } from '../text';
+import { lessonsOf } from '../base/training';
 import { clientOf, sideClient } from './index';
-import { broughtBy, dealFactionName, favourWords, payFavour, rollDeal, senderOf, stampDeal } from '../factions';
+import { broughtBy, dealFactionName, favourWords, payFavour, rollDeal, stampDeal } from '../factions';
 
 export const BROKER = "Broker's Hall";
-export const BROKER_MEDIUM = 'special:Medium Requests';
-export const BROKER_TARGET = 'special:Reward targeting';
-export const BROKER_HARD = 'special:Hard Requests';
-export const BROKER_NIGHTMARE = 'special:Nightmare Requests';
+/** FT-109 (point 1669: "later an ugprade allows two requests"): the Hall's tier-2 upgrade, a second side quest place. */
+export const BROKER_SECOND = 'special:Second Request';
 const runs = (s: GameState, id: string): boolean => { const b = s.base.buildings[BROKER]; return !!b && (activeNodes(s, b)[id] ?? 0) > 0; };
 
 // ------------------------------------------------------------ reads
 
 /** The Hall stands lit. */
 export const brokerOpen = (s: GameState): boolean => { const b = s.base.buildings[BROKER]; return !!b && b.eff > 0; };
-export const newBroker = (): BrokerState => ({ requests: [], lean: [], taken: { captive: 0, gold: 0 } });
-/** The open requests on the board, with their place number (the choice ids' n). */
+export const newBroker = (): BrokerState => ({ requests: [], first: [], taken: { captive: 0, gold: 0 } });
+/** The open side quests on the board, with their place number (the choice ids' n). */
 export const openRequests = (s: GameState): { r: BrokerRequest; n: number }[] => (s.broker?.requests ?? []).flatMap((r, i) => (r.status === 'open' ? [{ r, n: i + 1 }] : []));
-/** The asked levels' top: the Prestige tier, the level the quests are made at (D-1103 point 1605; was the top level of the tier's stage,
- *  D-1263), never below P.broker.minLevel. */
-export const askTop = (s: GameState): number => Math.max(P.broker.minLevel, prestigeTierOf(s));
-/** D-1264's floor of the usual range: half the top, rounded up (never below P.broker.minLevel). */
-export const askHalf = (s: GameState): number => Math.max(P.broker.minLevel, Math.ceil(askTop(s) / 2));
-/** D-1264 (the designer: "the asked levels should be random, mostly from half to max. below half is possible but rare"): a new request's
- *  asked level, evenly from half the top to the top; P.broker.lowShare of the time evenly below half (from P.broker.minLevel). */
-export function rollAskedLevel(s: GameState): number {
-  const top = askTop(s), half = askHalf(s), span = (a: number, b: number) => int(s.rng, a, b);
-  return half > P.broker.minLevel && chance(s.rng, P.broker.lowShare) ? span(P.broker.minLevel, half - 1) : span(half, top);
-}
-/** The Hall's Effectiveness (0.5 = +50%): what raises every new request's budget. */
-export const brokerEff = (s: GameState): number => buildingEff(s, BROKER);
-/** Reward targeting runs (the Hall's tier-2 upgrade, D-1094 point 25). */
-export const brokerTargeting = (s: GameState): boolean => runs(s, BROKER_TARGET);
+/** Side quest places: P.broker.places, and the Second Request's one. */
+export const brokerPlaces = (s: GameState): number => P.broker.places + (runs(s, BROKER_SECOND) ? 1 : 0);
+/** The board's tier (1-4): the tier of the level the quests are made at, as the Contracts Office's offers read it. */
+export const brokerTier = (s: GameState): number => Math.min(P.broker.askStar.length, levelTier(worldLevel(s)));
+/** The highest star a new side quest asks now (P.broker.askStar at the board's tier). */
+export const askCap = (s: GameState): number => P.broker.askStar[brokerTier(s) - 1] ?? P.broker.minStar;
+/** The Contracts Office's surplus S at the board's level, in gold (P.contracts.surplusWp x the peg): a side quest's bonus. */
+export const brokerBonus = (s: GameState): number => { const t = P.contracts.surplusWp, l = worldLevel(s); return Math.round((t[Math.min(t.length, Math.max(1, l)) - 1] ?? 0) * P.base.wpToGold); };
+/** The Hall's work a week as planned now (its Handlers' WP at its Effectiveness): the screens' estimate. The week spends its real work. */
+export const hallWork = (s: GameState): number => (s.base.buildings[BROKER] ? Math.max(0, buildingWp(s, BROKER).wp) : 0);
+
+/** A captive breaking out (its escape card on the board): nothing touches it (D-1103 point 1080). */
+const onRun = (s: GameState, c: Merc): boolean => s.quest.board.some(q => q.threat?.kind === 'escape' && q.threat.unit === c.id);
+/** A captive in a conversion lesson at the Training Pit: converting drops the Obedience, so the Hall leaves it be (Claude's). */
+const converting = (s: GameState, c: Merc): boolean => lessonsOf(s, 'Training Pit').some(l => l.student === c.id && !!l.convert);
+/** The captive a side quest is being trained for (its `unit`, while it stands in the pens). */
+const aimedAt = (s: GameState, r: BrokerRequest): Merc | undefined => (r.unit ? (s.roster.pens ?? []).find(c => c.id === r.unit) : undefined);
 
 /**
- * The board's difficulties, the War Room's ladder one place smaller (captives.md section 4; the mix Claude's): two easy at the start;
- * Medium Requests: easy, medium; from tier 2 three places (easy, medium, medium); Hard Requests: easy, medium, hard; Nightmare Requests:
- * easy, hard, nightmare. One easy place stays at every stage.
+ * The queue, in the order the work goes (point 1669): the captives side quests are being trained for (board order), those put first
+ * (in order), then the rest, the cheapest first (the least work left on a tie, then the pens' order). Not fully trained, not marked
+ * "do not train", not converting, not on the run.
  */
-export function brokerDiffs(s: GameState): RequestDifficulty[] {
-  const tier = s.base.buildings[BROKER]?.tier ?? 0;
-  const top: RequestDifficulty[] = runs(s, BROKER_HARD) ? (runs(s, BROKER_NIGHTMARE) ? ['hard', 'nightmare'] : ['medium', 'hard'])
-    : runs(s, BROKER_MEDIUM) ? (tier >= 2 ? ['medium', 'medium'] : ['medium']) : [];
-  const n = Math.max(tier >= 2 ? 3 : 2, top.length + 1);
-  return [...Array<RequestDifficulty>(n - top.length).fill('easy'), ...top];
+export function trainQueue(s: GameState): Merc[] {
+  const pens = (s.roster.pens ?? []).filter(c => !fullyTrained(c) && markOf(c) !== 'hold' && !converting(s, c) && !onRun(s, c));
+  const at = new Map(pens.map((c, i) => [c.id, i])), out: Merc[] = [], seen = new Set<string>();
+  const add = (c: Merc | undefined): void => { if (c && at.has(c.id) && !seen.has(c.id)) { seen.add(c.id); out.push(c); } };
+  for (const { r } of openRequests(s)) add(aimedAt(s, r));
+  for (const id of s.broker?.first ?? []) add(pens.find(c => c.id === id));
+  [...pens].sort((a, b) => captivePrice(a) - captivePrice(b) || trainLeft(a) - trainLeft(b) || at.get(a.id)! - at.get(b.id)!).forEach(add);
+  return out;
 }
-
-/** D-1094 point 28 (Claude's 2/3): the lower asked level, about 2/3 L, at least Lv 1. */
-export const lowerLevel = (L: number): number => Math.max(1, Math.round(L * P.broker.secondSkill));
-/** The asked levels by difficulty: easy [L]; medium and hard [L, 2/3 L]; nightmare [L, L, 2/3 L]. */
-export const askLevels = (d: RequestDifficulty, L: number): number[] => (d === 'easy' ? [L] : d === 'nightmare' ? [L, L, lowerLevel(L)] : [L, lowerLevel(L)]);
-/** The ask's training XP: Obedience to L and each asked skill from Lv 1 (D-1096 point 30), 1 gold an XP. */
-export const askXpOf = (L: number, levels: readonly number[]): number => skillXpTo(L) + levels.reduce((a, l) => a + skillXpTo(l), 0);
-/**
- * The ask's training weeks at its row (captives.md section 1): its lessons' weeks w(l) (Obedience to L and each asked skill above Lv 1), one
- * Trainer back to back below T3, two side by side from T3's first level (the Pit's second Trainer place opens at T3, the ledger's "slot 2 at
- * T3"; D-1096 point 43 had it at Lv 11; D-1103 point 1271).
- */
-export function askWeeks(L: number, levels: readonly number[]): number {
-  const lessons = [L, ...levels].filter(l => l > 1).map(lessonWeeksAt);
-  return lessons.reduce((a, w) => a + w, 0) / (L >= P.quest.tierStart[2]! ? 2 : 1);
+/** The whole weeks until each queued captive is fully trained at `work` a week (null with no work), the week's own counted. */
+export function queueWeeks(s: GameState, work = hallWork(s)): Map<string, number | null> {
+  let sum = 0;
+  return new Map(trainQueue(s).map(c => { sum += trainLeft(c); return [c.id, work > 1e-9 ? Math.max(1, Math.ceil(sum / work - 1e-9)) : null]; }));
 }
-/** D-1263 point 2: the quest's risk at a level's tier (P.broker.risk, T1-T4). */
-export const askRisk = (level: number): number => P.broker.risk[levelTier(level) - 1] ?? 0;
-/** D-1263, D-1264: a difficulty's multiplier on the ask's work at a level: the quest's (P.quest.mult) less the quest's risk at the level's tier. */
-export const requestMult = (d: RequestDifficulty, level: number): number => (P.quest.mult[d] ?? 1) * (1 - askRisk(level));
-/** D-1264 (D-1103 point 1014's rowPay without the row's own Effectiveness, which the XP table holds): the Hall's Effectiveness over what its
- *  tier steps should give at the level; 1 on schedule. */
-export const hallPay = (level: number, eff: number): number => (1 + eff) / (1 + stepTarget(level));
-/** D-1094 point 25, D-1263, D-1264: a request's budget in gold: the ask's work (its XP, 1 gold an XP: a Trainer-week at the row's Merc WP
- *  is worth a quester-week's WP) x requestMult x hallPay. D-1173's route factor went. */
-export const requestBudget = (s: GameState, d: RequestDifficulty, askXp: number, level: number): number => Math.round(askXp * requestMult(d, level) * hallPay(level, buildingEff(s, BROKER)));
+/** The weeks a captive would take if it went first now (train and fulfill's estimate; null with no work). */
+export const weeksFirst = (s: GameState, c: Merc, work = hallWork(s)): number | null => (fullyTrained(c) ? 0 : work > 1e-9 ? Math.max(1, Math.ceil(trainLeft(c) / work - 1e-9)) : null);
+/** "ready in about 3 weeks" / "ready this week" / "no Handler at work in the Broker's Hall yet". */
+export const weeksWords = (w: number | null | undefined): string => (w == null ? "no Handler at work in the Broker's Hall yet" : w <= 1 ? 'ready this week' : `ready in about ${w} weeks`);
+/** The same, for a captive not first yet: "ready in about 3 weeks if first". */
+export const firstWords = (w: number | null | undefined): string => (w == null ? weeksWords(w) : `${weeksWords(w)} if first`);
 
-/** Does a captive hold a request's trait? */
+/** Does a captive hold a side quest's trait? */
 const holdsTrait = (c: Merc, t: CaptiveRequest['trait']): boolean => !t || c.traits.some(x => x.name === t.value && (t.kind === 'trait' || x.kind === t.kind));
-/** D-1244 (D-1103 point 1056): what a captive still lacks for a request, in words ([] when it fills it): Obedience at the request's level
- *  (every captive request asks it: "just make every captive request require a certain level of obedience"), each asked skill at its level, the trait. */
+/** A captive fits a side quest's ask: the skill at its star or more, the trait (trained or not). */
+export const fitsAsk = (r: BrokerRequest, c: Merc): boolean => (c.skills[r.skill as SkillName]?.star ?? 0) >= r.star - 1e-9 && holdsTrait(c, r.trait);
+/** What a captive still lacks for a side quest, in words ([] when it fills it now). */
 export function requestShort(r: BrokerRequest, c: Merc): string[] {
-  return [...(obedienceOf(c) < r.level ? [`Obedience ${obedienceOf(c)} → ${r.level}`] : []),
-    ...r.asks.filter(a => baseLevel(c, a.skill) < a.level).map(a => `${a.skill} ${baseLevel(c, a.skill)} → ${a.level}`),
-    ...(holdsTrait(c, r.trait) ? [] : [`not ${traitWords(r.trait!)}`])];
+  const st = c.skills[r.skill as SkillName]?.star ?? 0;
+  return [...(st < r.star - 1e-9 ? [st ? `${r.skill} ${starText(st)}, not ${starText(r.star)}` : `no ${r.skill}`] : []), ...(holdsTrait(c, r.trait) ? [] : [`not ${traitWords(r.trait!)}`]), ...(fullyTrained(c) ? [] : [`not fully trained (${round1(trainLeft(c))} WP to go)`])];
 }
-/** The captives in the pens that fill a request now: Obedience at its level (D-1244), every asked skill at its level, the trait. */
-export const requestMatches = (s: GameState, r: BrokerRequest): Merc[] => (s.roster.pens ?? []).filter(c => !requestShort(r, c).length);
-/** The captives that hold every asked skill and the trait but sit below a level (Obedience's included): trained at the Pit, they fill it. */
-export const requestNear = (s: GameState, r: BrokerRequest): Merc[] =>
-  (s.roster.pens ?? []).filter(c => holdsTrait(c, r.trait) && r.asks.every(a => baseLevel(c, a.skill) > 0) && requestShort(r, c).length > 0);
-/** What a captive's sale to a request pays: the stamped budget (its gold and loot) and the rest of the captive at its price, in gold. */
-export function requestPay(r: BrokerRequest, c: Merc): { gold: number; rest: number; total: number } {
-  const rest = Math.max(0, captivePrice(c) - r.askXp);
-  return { gold: r.pay.gold + rest, rest, total: r.budget + rest };
+/** The captives that fill a side quest now: fully trained, fitting the ask. */
+export const requestMatches = (s: GameState, r: BrokerRequest): Merc[] => (s.roster.pens ?? []).filter(c => fullyTrained(c) && fitsAsk(r, c) && !onRun(s, c));
+/** The captives that fit the ask but are not trained yet: train and fulfill picks among them. */
+export const requestNear = (s: GameState, r: BrokerRequest): Merc[] => (s.roster.pens ?? []).filter(c => !fullyTrained(c) && fitsAsk(r, c) && !onRun(s, c) && !converting(s, c));
+/** What a side quest pays for a captive: its price x the multiplier + the stamped bonus. */
+export const requestMult = (r: BrokerRequest): number => (r.harder ? P.broker.harderMult : P.broker.mult);
+export function requestPay(r: BrokerRequest, c: Merc): { price: number; total: number } {
+  const price = captivePrice(c);
+  return { price, total: Math.round(price * requestMult(r)) + r.bonus };
 }
-/** The pay in words: "420 gold + Raise Cooking 2★ + its worth over the ask in gold". */
-export const requestPayWords = (r: BrokerRequest): string => [`${r.pay.gold} gold`, ...r.pay.drops.map(dropWords)].join(' + ');
-/** The weeks a request has left (this week counted). */
+/** The pay rule in words: "its price x1.1 + 26 gold". */
+export const requestPayWords = (r: BrokerRequest): string => `the captive's price x${requestMult(r)} + ${r.bonus} gold`;
+/** The weeks a side quest has left (this week counted). */
 export const requestWeeksLeft = (s: GameState, r: BrokerRequest): number => Math.max(0, r.until - s.week + 1);
-/** The ask in words: "Obedience 6, Nature 6, Cooking 4, a wolfkin" (D-1244: every request asks Obedience at its level). */
-export const requestAskText = (r: BrokerRequest): string => [`${OBEDIENCE} ${r.level}`, ...r.asks.map(a => `${a.skill} ${a.level}`), ...(r.trait ? [traitWords(r.trait)] : [])].join(', ');
+/** The ask in words: "Nature 2★, a wolfkin". */
+export const requestAskText = (r: BrokerRequest): string => [`${r.skill} ${starText(r.star)}`, ...(r.trait ? [traitWords(r.trait)] : [])].join(', ');
 const traitWords = (t: NonNullable<CaptiveRequest['trait']>): string => (t.kind === 'gender' ? `a ${t.value}` : t.kind === 'race' ? `${/^[aeiou]/i.test(raceWord(t.value)) ? 'an' : 'a'} ${raceWord(t.value)}` : `one who is ${t.value}`);
 
-/** What the open requests want of one captive (its card and the pens, both UIs): the request it fills, or what to train for one. */
+/** What the open side quests want of one captive (its card and the pens, both UIs): the one it fills, or the one it fits once trained. */
 export function captiveWants(s: GameState, c: Merc): string[] {
   return openRequests(s).flatMap(({ r, n }) => {
-    if (requestMatches(s, r).some(x => x.id === c.id)) return [`fills request ${n} (${r.client}, ${requestPay(r, c).total} gold)`];
-    if (!requestNear(s, r).some(x => x.id === c.id)) return [];
-    return [`train ${requestShort(r, c).join(', ')} by week ${r.until} for request ${n} (${r.budget} gold and more)`];
+    if (!fitsAsk(r, c)) return [];
+    if (fullyTrained(c)) return [`fills side quest ${n} (${r.client}, ${requestPay(r, c).total} gold)`];
+    return [`fits side quest ${n} once trained (${r.client}, ${requestPay(r, c).total} gold; ${r.unit === c.id ? 'being trained for it' : firstWords(weeksFirst(s, c))}; through week ${r.until})`];
   });
+}
+
+// ------------------------------------------------------------ the week: the Hall's work on the queue
+
+/**
+ * resolveWeek step 3d' (after the Pit's conversions): the Hall's work this week goes down the queue; a captive fully trained is handed to
+ * the side quest it was trained for (if that still stands) or, marked "train, then sell", sold at the Captive Market (once it stands).
+ * Returns the report lines.
+ */
+export function hallWeek(s: GameState, ev: GameEvent[]): string[] {
+  if (!s.base.buildings[BROKER] || !pensOpen(s)) return [];
+  const lines: string[] = [], work = buildingOutput(s, BROKER);
+  let left = work;
+  for (const c of trainQueue(s)) {
+    if (left <= 1e-9) break;
+    const put = Math.min(left, trainLeft(c));
+    c.obedience = (c.obedience ?? 0) + put;
+    left -= put;
+    if (fullyTrained(c)) { c.obedience = trainNeed(c); lines.push(`${BROKER}: ${c.name} ${starText(unitStar(c))} is fully trained (worth ${captivePrice(c)} gold).`); }
+  }
+  if (work > 1e-9) lines.unshift(`${BROKER}: the Handlers put ${round1(work - left)} WP into the captives' Obedience${left > 1e-9 ? ` (${round1(left)} WP had nobody left to train)` : ''}.`);
+  // train and fulfill: the captive goes to its side quest once trained
+  for (const { r } of openRequests(s)) {
+    const c = aimedAt(s, r);
+    if (c && fullyTrained(c) && fitsAsk(r, c)) lines.push(fill(s, r, c, ev));
+  }
+  // train, then sell
+  if (captiveMarketOpen(s)) for (const c of [...(s.roster.pens ?? [])]) {
+    if (markOf(c) === 'sell' && fullyTrained(c) && !onRun(s, c) && !openRequests(s).some(({ r }) => r.unit === c.id)) {
+      const price = captivePrice(c);
+      if (sellThing(s, 'captive', c.id, ev)) lines.push(`Captive Market: ${c.name} sold for ${price} gold (marked train, then sell).`);
+    }
+  }
+  if (s.broker) s.broker.first = s.broker.first.filter(id => (s.roster.pens ?? []).some(c => c.id === id && !fullyTrained(c)));
+  return lines;
 }
 
 // ------------------------------------------------------------ dealing
 
-/** The skills a difficulty may ask (D-1094 point 28): easy and medium a pens captive's (Nature, Athletics always), hard and nightmare any; never Intimidation. */
-function askable(s: GameState, d: RequestDifficulty): SkillName[] {
-  const all = ALL_SKILLS.filter(k => k !== 'Intimidation');
-  if (d === 'hard' || d === 'nightmare') return [...all];
-  const held = new Set<SkillName>(COMMON_SKILLS);
-  for (const c of s.roster.pens ?? []) for (const k of Object.keys(c.skills) as SkillName[]) held.add(k);
-  return all.filter(k => held.has(k));
-}
-/** Hard's trait from a captive in the pens (not a background, a style or D-1212's Body type, a noun: "one who is Bear"), nightmare's freely (Claude's: a race or a gender); null below hard. */
+/** Hard's trait from a captive (not a background, a style or a Body type), as the Hall's old requests did. */
 const askTrait = (t: Merc['traits'][number]): boolean => t.kind !== 'background' && t.kind !== 'style' && t.kind !== 'build';
-function dealTrait(s: GameState, d: RequestDifficulty): CaptiveRequest['trait'] {
-  if (d !== 'hard' && d !== 'nightmare') return null;
-  const pens = (s.roster.pens ?? []).filter(c => c.traits.some(askTrait));
-  if (d === 'hard' && pens.length) {
-    const t = pick(s.rng, pick(s.rng, pens).traits.filter(askTrait));
-    return { kind: t.kind === 'gender' || t.kind === 'race' ? t.kind : 'trait', value: t.name };
-  }
-  return chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pickRace(s.rng) };
-}
+const traitOf = (t: Merc['traits'][number]): NonNullable<CaptiveRequest['trait']> => ({ kind: t.kind === 'gender' || t.kind === 'race' ? t.kind : 'trait', value: t.name });
+const askSkills = ALL_SKILLS.filter(k => k !== 'Intimidation');
+/** The stars a free ask may draw: P.broker.minStar to the cap, by half stars. */
+const askStars = (cap: number): number[] => { const out: number[] = []; for (let x = P.broker.minStar; x <= cap + 1e-9; x += 0.5) out.push(x); return out.length ? out : [P.broker.minStar]; };
 
-/** One captive request at a rolled level (D-1264; its budget, weeks and pay stamped now). */
-export function dealRequest(s: GameState, d: RequestDifficulty): CaptiveRequest {
-  const L = rollAskedLevel(s), levels = askLevels(d, L), skills = shuffle(s.rng, askable(s, d)).slice(0, levels.length);
-  const asks: BrokerAsk[] = skills.map((skill, i) => ({ skill, level: levels[i]! }));
-  const trait = dealTrait(s, d), askXp = askXpOf(L, asks.map(a => a.level)), budget = requestBudget(s, d, askXp, L);
-  const weeks = askWeeks(L, asks.map(a => a.level)), span = Math.ceil(weeks * P.broker.leeway - 1e-9);
-  const half = Math.round(budget * goldShare(d)), odds = difficultyOdds(d); // D-1100: its difficulty's gold share, the rest loot
-  const pull = loot(s, budget - half, { odds, gold: goldChance(d), level: L, from: 'contract', difficulty: d, lean: brokerTargeting(s) ? s.broker?.lean ?? [] : [] });
-  const id = newId(s, 'br'), dealt = rollDeal(s, 'offer', P.factionDeals.offers), faction = dealt ? stampDeal(s, dealt, id, budget, false) : undefined, client = sideClient(s, faction, id, clientOf(s, id)); // D-1103 point 1180 (the designer: "contract and broker requests, once you unlock embassy should start appearing from factions. same free \"favour\" bonus as well")
-  const until = s.week + Math.max(1, span + hashPick(`${s.seed}:${id}:weeks`, [-1, 0, 1])) - 1; // D-1103 point 1172 (the designer: "side quest expiration should be a random -1 0 +1 duration"), by hash
-  const r: CaptiveRequest = { id, dealt: s.week, kind: 'captive', status: 'open', difficulty: d, level: L, asks, trait, askXp, budget, weeks, until, pay: { gold: half + pull.gold, drops: pull.drops }, client, text: '', ...(faction ? { faction } : {}) };
-  r.text = `${client} wants a captive with ${requestAskText(r)} by week ${until}: ${requestPayWords(r)}, and its worth over the ask in gold.`;
+/** One side quest (its ask, bonus and weeks stamped now). */
+export function dealRequest(s: GameState): CaptiveRequest {
+  const cap = askCap(s), harder = chance(s.rng, P.broker.harderShare);
+  const from = (s.roster.pens ?? []).filter(c => askSkills.some(k => (c.skills[k]?.star ?? 0) >= P.broker.minStar));
+  let skill: string, star: number, trait: CaptiveRequest['trait'] = null;
+  if (from.length && chance(s.rng, P.broker.fromPens)) {
+    const c = pick(s.rng, from), k = pick(s.rng, askSkills.filter(x => (c.skills[x]?.star ?? 0) >= P.broker.minStar));
+    skill = k; star = Math.min(cap, c.skills[k]!.star);
+    const ts = c.traits.filter(askTrait);
+    if (harder) trait = ts.length ? traitOf(pick(s.rng, ts)) : null;
+  } else {
+    skill = pick(s.rng, askSkills); star = pick(s.rng, askStars(cap));
+  }
+  if (harder && !trait) trait = chance(s.rng, 0.5) ? { kind: 'gender', value: pick(s.rng, GENDERS) } : { kind: 'race', value: pickRace(s.rng) };
+  const id = newId(s, 'br'), bonus = brokerBonus(s), mult = harder ? P.broker.harderMult : P.broker.mult;
+  const dealt = rollDeal(s, 'offer', P.factionDeals.offers), faction = dealt ? stampDeal(s, dealt, id, Math.round(captiveWorthAt(star) * mult) + bonus, false) : undefined;
+  const client = sideClient(s, faction, id, clientOf(s, id)); // D-1103 point 1180: a faction's side quest, its free favour too
+  const until = s.week + P.contracts.weeks - 1 + hashPick(`${s.seed}:${id}:weeks`, [-1, 0, 1]); // D-1103 point 1172
+  const r: CaptiveRequest = { id, dealt: s.week, kind: 'captive', status: 'open', harder, skill, star, trait, bonus, until, client, text: '', ...(faction ? { faction } : {}) };
+  r.text = `${client} wants a fully trained captive with ${requestAskText(r)} by week ${until}: ${requestPayWords(r)}.`;
   return r;
 }
+/** A captive's price at a star (the ask's least: what a faction's favour is stamped on). */
+const captiveWorthAt = (star: number): number => captivePrice({ skills: { Nature: { star, level: 1, xp: 0 } } } as Pick<Merc, 'skills'>);
 
 /**
- * Week start (week/dealWeek, after the Contracts Office board): the requests filled, rerolled or out of weeks go; each place of the
- * ladder with no standing request of its difficulty gets a new one. Nothing is dealt while the Hall is dark or the pens are not standing.
+ * Week start (week/dealWeek, after the Contracts Office board): the side quests filled, rerolled or out of weeks go; each empty place gets a
+ * new one. Nothing is dealt while the Hall is dark or the pens are not standing.
  */
 export function dealBroker(s: GameState, ev: GameEvent[]): void {
   if (!s.base.buildings[BROKER]) return;
   const b = (s.broker ??= newBroker());
+  b.first ??= [];
   b.taken = { captive: 0, gold: 0 };
   b.requests = b.requests.filter(r => r.status === 'open' && r.until >= s.week);
   if (!brokerOpen(s) || !pensOpen(s)) return;
-  const want = brokerDiffs(s), kept = [...b.requests], fresh: BrokerRequest[] = [];
-  for (const d of want) {
-    const i = kept.findIndex(r => r.difficulty === d);
-    if (i >= 0) kept.splice(i, 1); else fresh.push(dealRequest(s, d));
-  }
-  b.requests.push(...fresh);
-  if (fresh.length) ev.push({ t: 'info', text: `The ${BROKER}: ${fresh.length} new request${fresh.length === 1 ? '' : 's'} (${b.requests.length} on the board).` });
+  let n = 0;
+  while (b.requests.length < brokerPlaces(s)) { b.requests.push(dealRequest(s)); n++; }
+  if (n) ev.push({ t: 'info', text: `The ${BROKER}: ${n} new side quest${n === 1 ? '' : 's'} (${b.requests.length} on the board).` });
 }
 
 // ------------------------------------------------------------ choices and commands
 
-/** The Hall's choices on the requests screen ('contracts'). D-1103 point 1139: the quest board lists its requests as fetch quests, with
- *  the same fill and reroll choices (same ids); the asked-level slider and the loot leans stay on the requests screen. */
+/** The Hall's choices: the side quests on 'contracts' and the quest board (D-1103 point 1139), the marks on 'pens' and a captive's card. */
 export function brokerChoices(s: GameState): Choice[] {
-  const board = s.screen.name === 'board';
-  if (s.phase !== 'plan' || (s.screen.name !== 'contracts' && !board) || !s.base.buildings[BROKER]) return [];
-  const out: Choice[] = [], b = s.broker ?? newBroker();
-  for (const { r, n } of openRequests(s)) {
+  if (s.phase !== 'plan' || !s.base.buildings[BROKER]) return [];
+  const out: Choice[] = [], sc = s.screen.name;
+  if (sc === 'contracts' || sc === 'board') for (const { r, n } of openRequests(s)) {
     for (const c of requestMatches(s, r)) {
       const p = requestPay(r, c);
-      out.push({
-        id: `hf${n}u${idNum(c.id)}`, group: 'broker', cmd: { t: 'brokerFill', request: r.id, unit: c.id },
-        label: `Sell ${c.name} to ${r.client} (request ${n}: ${requestAskText(r)}) for ${requestPayWords(r)} + ${p.rest} gold for the rest of the captive (${p.total} in all), for good`,
-        preview: { gold: p.gold, rest: p.rest, total: p.total, unit: c.id, budget: r.budget },
-      });
+      out.push({ id: `hf${n}u${idNum(c.id)}`, group: 'broker', cmd: { t: 'brokerFill', request: r.id, unit: c.id },
+        label: `Hand ${c.name} ${starText(unitStar(c))} to ${r.client} (side quest ${n}: ${requestAskText(r)}) for ${p.total} gold (its price ${p.price} x${requestMult(r)} + ${r.bonus}), for good`,
+        preview: { gold: p.total, price: p.price, unit: c.id } });
     }
-    if (s.gold >= P.broker.reroll) out.push({ id: `hr${n}`, group: 'broker', cmd: { t: 'brokerReroll', request: r.id }, label: `Reroll request ${n} for ${P.broker.reroll} gold (a new ${r.difficulty} request comes next week)`, preview: { gold: P.broker.reroll } });
+    for (const c of requestNear(s, r)) {
+      if (r.unit === c.id) continue;
+      const w = weeksFirst(s, c);
+      out.push({ id: `ha${n}u${idNum(c.id)}`, group: 'broker', cmd: { t: 'brokerAim', request: r.id, unit: c.id },
+        label: `Train ${c.name} ${starText(unitStar(c))} first and hand it to ${r.client} once trained (side quest ${n}, ${requestPay(r, c).total} gold; ${weeksWords(w)}; it stands through week ${r.until})${r.unit ? ` in place of ${aimedAt(s, r)?.name ?? 'the one picked'}` : ''}`,
+        preview: { weeks: w, gold: requestPay(r, c).total, unit: c.id } });
+    }
+    if (r.unit) out.push({ id: `hs${n}`, group: 'broker', cmd: { t: 'brokerAim', request: r.id, unit: null }, label: `Stop training ${aimedAt(s, r)?.name ?? 'a captive'} for side quest ${n} (it goes back to its place in the queue)` });
+    if (s.gold >= P.contracts.reroll) out.push({ id: `hr${n}`, group: 'broker', cmd: { t: 'brokerReroll', request: r.id }, label: `Reroll side quest ${n} for ${P.contracts.reroll} gold (a new one comes next week)`, preview: { gold: P.contracts.reroll } });
   }
-  if (board) return out;
-  if (brokerTargeting(s)) for (const k of TARGET_KINDS) out.push({ id: `ht${k}`, group: 'broker', cmd: { t: 'brokerLean', kind: k }, label: `${b.lean.includes(k) ? 'Stop leaning' : 'Lean'} new requests' loot toward ${k}`, preview: { on: !b.lean.includes(k) } });
+  const card = sc === 'merc' ? (s.roster.pens ?? []).find(c => c.id === s.screen.id) : undefined;
+  if (sc === 'pens' || card) for (const c of card ? [card] : s.roster.pens ?? []) {
+    const n = idNum(c.id);
+    for (const [k, m] of [['t', 'train'], ['s', 'sell'], ['h', 'hold']] as const) {
+      if (markOf(c) !== m) out.push({ id: `bm${n}${k}`, group: 'broker', cmd: { t: 'brokerMark', unit: c.id, mark: m }, label: `Mark ${c.name}: ${MARK_WORDS[m]}${m === 'sell' ? ' (sold at its whole price at the Captive Market once fully trained)' : m === 'hold' ? " (the Broker's Hall skips it)" : ''}` });
+    }
+    if (!fullyTrained(c)) {
+      const isFirst = (s.broker?.first ?? []).includes(c.id);
+      out.push({ id: `bf${n}`, group: 'broker', cmd: { t: 'brokerFirst', unit: c.id }, label: isFirst ? `Put ${c.name} back in its place in the queue` : `Train ${c.name} first (${weeksWords(weeksFirst(s, c))})`, preview: { first: !isFirst, weeks: weeksFirst(s, c) } });
+    }
+  }
   return out;
 }
 
+/** A fully trained captive leaves for a side quest: paid, the favour, the card kept. */
+function fill(s: GameState, r: BrokerRequest, c: Merc, ev: GameEvent[]): string {
+  const b = (s.broker ??= newBroker()), p = requestPay(r, c);
+  s.roster.fallen.push(goneCard(s, c, 'sold')); // D-1121: a captive sold keeps its card
+  s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
+  s.base.lessons = (s.base.lessons ?? []).filter(l => l.student !== c.id);
+  b.first = b.first.filter(id => id !== c.id);
+  earnGold(s, p.total);
+  r.status = 'done';
+  r.result = `Handed ${c.name} to ${r.client} (${requestAskText(r)}) for ${p.total} gold.`;
+  b.taken.captive++; b.taken.gold += p.total;
+  tally(s, 'contract');
+  const fav = payFavour(s, r.faction, `${r.client}'s side quest`); // D-1103 point 1180
+  const text = `${r.result}${fav.length ? ` ${fav.join(' ')}` : ''} (gold ${s.gold})`;
+  ev.push({ t: 'contract', offer: r.id, kind: 'captive', gold: p.total, unit: c.id, text });
+  return text;
+}
+
 /** Apply a Broker's Hall command (already checked against choices()). */
-export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, { t: 'brokerFill' | 'brokerReroll' | 'brokerLean' }>, ev: GameEvent[]): void {
+export function applyBrokerCommand(s: GameState, cmd: Extract<ContractsCommand, { t: 'brokerFill' | 'brokerReroll' | 'brokerAim' | 'brokerMark' | 'brokerFirst' }>, ev: GameEvent[]): void {
   const b = (s.broker ??= newBroker());
-  if (cmd.t === 'brokerLean') { b.lean = b.lean.includes(cmd.kind) ? b.lean.filter(k => k !== cmd.kind) : [...b.lean, cmd.kind]; ev.push({ t: 'info', text: `The ${BROKER}'s new requests lean toward: ${b.lean.join(', ') || 'nothing'}.` }); return; }
+  b.first ??= [];
+  if (cmd.t === 'brokerMark' || cmd.t === 'brokerFirst') {
+    const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
+    if (!c) return err(ev, 'No such captive in the pens.');
+    if (cmd.t === 'brokerMark') {
+      if (cmd.mark === 'train') delete c.mark; else c.mark = cmd.mark;
+      ev.push({ t: 'info', text: `${c.name}: ${MARK_WORDS[cmd.mark]}.` });
+      return;
+    }
+    if (b.first.includes(c.id)) { b.first = b.first.filter(id => id !== c.id); ev.push({ t: 'info', text: `${c.name} goes back to its place in the queue.` }); return; }
+    if (c.mark === 'hold') delete c.mark; // put first, it trains
+    b.first = [c.id, ...b.first];
+    ev.push({ t: 'info', text: `${c.name} is trained first (${weeksWords(weeksFirst(s, c))}).` });
+    return;
+  }
   const r = b.requests.find(x => x.id === cmd.request);
-  if (!r || r.status !== 'open') return err(ev, 'No such open request.');
+  if (!r || r.status !== 'open') return err(ev, 'No such open side quest.');
   if (cmd.t === 'brokerReroll') {
-    if (s.gold < P.broker.reroll) return err(ev, `A reroll costs ${P.broker.reroll} gold.`);
-    s.gold -= P.broker.reroll;
+    if (s.gold < P.contracts.reroll) return err(ev, `A reroll costs ${P.contracts.reroll} gold.`);
+    s.gold -= P.contracts.reroll;
     r.status = 'rerolled';
-    ev.push({ t: 'info', text: `${r.client}'s request is let go for ${P.broker.reroll} gold: a new one comes next week.` });
+    ev.push({ t: 'info', text: `${r.client}'s side quest is let go for ${P.contracts.reroll} gold: a new one comes next week.` });
+    return;
+  }
+  if (cmd.t === 'brokerAim') {
+    if (cmd.unit == null) { delete r.unit; ev.push({ t: 'info', text: `No captive is trained for ${r.client}'s side quest now.` }); return; }
+    const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
+    if (!c || !fitsAsk(r, c)) return err(ev, `That captive does not fit the side quest (${requestAskText(r)}).`);
+    for (const x of b.requests) if (x !== r && x.unit === c.id) delete x.unit; // one side quest a captive
+    r.unit = c.id;
+    if (c.mark === 'hold') delete c.mark;
+    ev.push({ t: 'info', text: `${c.name} is trained first for ${r.client}'s side quest and handed over once trained (${weeksWords(weeksFirst(s, c))}; it stands through week ${r.until}).` });
     return;
   }
   const c = (s.roster.pens ?? []).find(x => x.id === cmd.unit);
   if (!c) return err(ev, 'No such captive in the pens.');
   const miss = requestShort(r, c);
-  if (miss.length) return err(ev, `${c.name} does not fill the request yet: ${miss.join(', ')}.`); // D-1244: Obedience at the request's level first
-  const p = requestPay(r, c);
-  s.roster.fallen.push(goneCard(s, c, 'sold')); // D-1121: a captive sold keeps its card
-  s.roster.pens = s.roster.pens.filter(x => x.id !== c.id);
-  s.base.lessons = (s.base.lessons ?? []).filter(l => l.student !== c.id);
-  const gold = p.gold + grantDrops(s, r.pay.drops, ev);
-  earnGold(s, gold);
-  r.status = 'done';
-  r.result = `Sold ${c.name} to ${r.client} (${requestAskText(r)}) for ${requestPayWords(r)} + ${p.rest} gold.`;
-  b.taken.captive++; b.taken.gold += gold;
-  tally(s, 'contract');
-  const fav = payFavour(s, r.faction, `${r.client}'s captive request`); // D-1103 point 1180: a faction request's free favour, on the sale
-  ev.push({ t: 'contract', offer: r.id, kind: 'captive', gold, unit: c.id, text: `${r.result}${fav ? ` ${fav}` : ''} (gold ${s.gold})` });
+  if (miss.length) return err(ev, `${c.name} does not fill the side quest yet: ${miss.join(', ')}.`);
+  fill(s, r, c, ev);
 }
 
-/** The requests screen's lines for the Hall (both UIs; the CLI prints them). */
-export function brokerLines(s: GameState): string[] {
+// ------------------------------------------------------------ the screens' lines (both UIs; the CLI prints them)
+
+/** The queue in words: "1. Ana 2★ 4/10 WP (this week)". */
+export function queueLines(s: GameState): string[] {
   if (!s.base.buildings[BROKER]) return [];
-  return captiveLines(s);
-}
-function captiveLines(s: GameState): string[] {
-  const out = [`${BROKER}: new requests ask Lv ${P.broker.minLevel} to ${askTop(s)} (your Prestige tier), mostly Lv ${askHalf(s)} and up · the Hall's Effectiveness +${Math.round(buildingEff(s, BROKER) * 100)}% raises every new budget${brokerTargeting(s) ? ` · loot leans: ${s.broker?.lean.join(', ') || 'none'}` : ''} · a reroll costs ${P.broker.reroll} gold`];
-  if (!pensOpen(s)) out.push('  No requests: captive buyers come once the pens (the Prison) stand.');
-  else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new requests.`);
-  for (const { r, n } of openRequests(s)) {
-    const fill = requestMatches(s, r), near = requestNear(s, r);
-    out.push(`  ${n}. ${r.dealt === s.week ? 'NEW ' : ''}[${r.difficulty}, Lv ${r.level}] ${r.client}: ${requestAskText(r)} · pays ${requestPayWords(r)} (the ask ${r.budget} gold: its training work x${Math.round(requestMult(r.difficulty, r.level) * 100) / 100}, a ${r.difficulty} quest's pay less its ${Math.round(askRisk(r.level) * 100)}% risk) + the captive's worth over the ask · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until}; about ${Math.round(r.weeks * 10) / 10} weeks of training)`,
-      `     ${fill.length ? `Fills it: ${fill.map(c => c.name).join(', ')}.` : near.length ? `Train toward it at the Training Pit: ${near.map(c => c.name).join(', ')}.` : 'No captive here holds every asked skill yet.'}`,
-      ...(r.faction ? [`       FACTION ${dealFactionName(r.faction)} · ${broughtBy(r.faction)} · free favour when filled: ${favourWords(r.faction)}`] : [])) // D-1103 point 1180;
-  }
+  const q = trainQueue(s), w = queueWeeks(s), work = hallWork(s), first = new Set(s.broker?.first ?? []), aimed = new Set(openRequests(s).flatMap(({ r }) => (r.unit ? [r.unit] : [])));
+  const out = [`${BROKER}: the Handlers' work ${round1(work)} WP a week trains one captive at a time, the cheapest first (a captive worth X gold needs X / ${P.base.wpToGold} WP).`];
+  if (!q.length) out.push('  Nobody to train (every captive fully trained or marked do not train).');
+  q.forEach((c, i) => out.push(`  ${i + 1}. ${c.name} ${starText(unitStar(c))} worth ${captivePrice(c)}g · Obedience ${round1(c.obedience ?? 0)}/${round1(trainNeed(c))} WP · ${weeksWords(w.get(c.id))}${aimed.has(c.id) ? ' · for a side quest' : first.has(c.id) ? ' · put first' : ''}`));
+  const done = (s.roster.pens ?? []).filter(c => fullyTrained(c));
+  if (done.length) out.push(`  Fully trained: ${done.map(c => `${c.name} ${starText(unitStar(c))} (${captivePrice(c)}g, ${MARK_WORDS[markOf(c)]})`).join(', ')}.`);
   return out;
 }
 
+/** The side quests screen's lines for the Hall (both UIs; the CLI prints them). */
+export function brokerLines(s: GameState): string[] {
+  if (!s.base.buildings[BROKER]) return [];
+  const out = [`${BROKER}: ${brokerPlaces(s)} side quest place${brokerPlaces(s) === 1 ? '' : 's'}${runs(s, BROKER_SECOND) ? '' : ' (the tier-2 Second Request adds one)'} · asks up to ${starText(askCap(s))} at T${brokerTier(s)} · pays the captive's price x${P.broker.mult} (x${P.broker.harderMult} when it asks a trait too) + ${brokerBonus(s)} gold · stands ${P.contracts.weeks} weeks · a reroll ${P.contracts.reroll} gold`];
+  if (!pensOpen(s)) out.push('  No side quests: captive buyers come once the pens (the Prison) stand.');
+  else if (!brokerOpen(s)) out.push(`  The ${BROKER} is dark (its Prestige is short): no new side quests.`);
+  for (const { r, n } of openRequests(s)) {
+    const fit = requestMatches(s, r), near = requestNear(s, r), aim = aimedAt(s, r);
+    out.push(`  ${n}. ${r.dealt === s.week ? 'NEW ' : ''}${r.harder ? '[harder] ' : ''}${r.client}: a fully trained captive with ${requestAskText(r)} · pays ${requestPayWords(r)} · ${requestWeeksLeft(s, r)} week${requestWeeksLeft(s, r) === 1 ? '' : 's'} left (through week ${r.until})`,
+      `     ${fit.length ? `Fills it now: ${fit.map(c => `${c.name} (${requestPay(r, c).total} gold)`).join(', ')}.` : aim ? `Training ${aim.name} for it: ${weeksWords(weeksFirst(s, aim))}.` : near.length ? `Fits it once trained: ${near.map(c => `${c.name} (${firstWords(weeksFirst(s, c))})`).join(', ')}.` : 'No captive in the pens fits it.'}`,
+      ...(r.faction ? [`       FACTION ${dealFactionName(r.faction)} · ${broughtBy(r.faction)} · free favour when filled: ${favourWords(r.faction)}`] : [])); // D-1103 point 1180
+  }
+  return out;
+}
