@@ -25196,6 +25196,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/draconic-6"
   },
+  "wolfkin-woman/dual-wield-2": {
+    "base": "img/units/shared/wolfkin-woman/dual-wield-2",
+    "canvas": "v3",
+    "cm": 168,
+    "drawnCm": 167.9982488781876,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/dual-wield-2"
+  },
   "wolfkin-woman/dual-wield-4": {
     "base": "img/units/shared/wolfkin-woman/dual-wield-4",
     "canvas": "v3",
@@ -25211,6 +25219,22 @@
     "drawnCm": 145.4084122182102,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/dual-wield-6"
+  },
+  "wolfkin-woman/elemental-magic-4": {
+    "base": "img/units/shared/wolfkin-woman/elemental-magic-4",
+    "canvas": "v3",
+    "cm": 161,
+    "drawnCm": 161.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/elemental-magic-4"
+  },
+  "wolfkin-woman/elemental-magic-5": {
+    "base": "img/units/shared/wolfkin-woman/elemental-magic-5",
+    "canvas": "v3",
+    "cm": 165,
+    "drawnCm": 165.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/elemental-magic-5"
   },
   "wolfkin-woman/elemental-magic-6": {
     "base": "img/units/shared/wolfkin-woman/elemental-magic-6",
@@ -25284,6 +25308,14 @@
     "portraitReview": "pending",
     "source": "E-0536:merc/wolfkin-woman/fire-magic-4"
   },
+  "wolfkin-woman/fire-magic-5": {
+    "base": "img/units/shared/wolfkin-woman/fire-magic-5",
+    "canvas": "v3",
+    "cm": 167,
+    "drawnCm": 152.52572255829585,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/fire-magic-5"
+  },
   "wolfkin-woman/fire-magic-6": {
     "base": "img/units/shared/wolfkin-woman/fire-magic-6",
     "canvas": "v3",
@@ -25308,6 +25340,30 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/firearm-5"
   },
+  "wolfkin-woman/firearm-6": {
+    "base": "img/units/shared/wolfkin-woman/firearm-6",
+    "canvas": "v3",
+    "cm": 169,
+    "drawnCm": 154.79090539991878,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/firearm-6"
+  },
+  "wolfkin-woman/frost-magic-4": {
+    "base": "img/units/shared/wolfkin-woman/frost-magic-4",
+    "canvas": "v3",
+    "cm": 170,
+    "drawnCm": 157.31249365675433,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/frost-magic-4"
+  },
+  "wolfkin-woman/frost-magic-5": {
+    "base": "img/units/shared/wolfkin-woman/frost-magic-5",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 145.93908629441626,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/frost-magic-5"
+  },
   "wolfkin-woman/frost-magic-6": {
     "base": "img/units/shared/wolfkin-woman/frost-magic-6",
     "canvas": "v3",
@@ -25323,6 +25379,14 @@
     "drawnCm": 164.9990379064845,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/holy-3"
+  },
+  "wolfkin-woman/holy-4": {
+    "base": "img/units/shared/wolfkin-woman/holy-4",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 150.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/holy-4"
   },
   "wolfkin-woman/holy-5": {
     "base": "img/units/shared/wolfkin-woman/holy-5",
@@ -25648,6 +25712,14 @@
     "cm": 176,
     "drawnCm": 176.0,
     "source": "E-0450:wolfkin-woman/roguery-5"
+  },
+  "wolfkin-woman/single-weapon-4": {
+    "base": "img/units/shared/wolfkin-woman/single-weapon-4",
+    "canvas": "v3",
+    "cm": 164,
+    "drawnCm": 164.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/single-weapon-4"
   },
   "wolfkin-woman/single-weapon-6": {
     "base": "img/units/shared/wolfkin-woman/single-weapon-6",
@@ -26041,6 +26113,14 @@
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/throwing-3"
   },
+  "wolfkin-woman/throwing-4": {
+    "base": "img/units/shared/wolfkin-woman/throwing-4",
+    "canvas": "v3",
+    "cm": 176,
+    "drawnCm": 161.89680384374347,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/throwing-4"
+  },
   "wolfkin-woman/throwing-5": {
     "base": "img/units/shared/wolfkin-woman/throwing-5",
     "canvas": "v3",
@@ -26048,6 +26128,14 @@
     "drawnCm": 155.16477020836413,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/throwing-5"
+  },
+  "wolfkin-woman/throwing-6": {
+    "base": "img/units/shared/wolfkin-woman/throwing-6",
+    "canvas": "v3",
+    "cm": 163,
+    "drawnCm": 163.0,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/throwing-6"
   },
   "wolfkin-woman/two-handed-graceful-2": {
     "base": "img/units/shared/wolfkin-woman/two-handed-graceful-2",
@@ -26144,6 +26232,14 @@
     "drawnCm": 165.0,
     "portraitReview": "pending",
     "source": "E-0450:wolfkin-woman/unorthodox-magic-2"
+  },
+  "wolfkin-woman/unorthodox-magic-4": {
+    "base": "img/units/shared/wolfkin-woman/unorthodox-magic-4",
+    "canvas": "v3",
+    "cm": 171,
+    "drawnCm": 149.12760351941145,
+    "portraitReview": "pending",
+    "source": "E-0536:merc/wolfkin-woman/unorthodox-magic-4"
   },
   "wolfkin-woman/unorthodox-magic-6": {
     "base": "img/units/shared/wolfkin-woman/unorthodox-magic-6",
