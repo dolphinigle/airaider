@@ -6,9 +6,10 @@ import { render, THRALL_GEAR } from '../../v6/tools/thrall-looks/prepare.ts';
 
 const dir = 'v6/tools/thrall-looks/';
 const read = (file: string) => JSON.parse(readFileSync(dir + file, 'utf8'));
-const before = (file: string) => JSON.parse(execFileSync('git', ['show', '63a0f527d:' + dir + file],
+const before = (file: string, ref = '63a0f527d') => JSON.parse(execFileSync('git', ['show', ref + ':' + dir + file],
   { encoding: 'utf8', maxBuffer: 16 * 1024 ** 2 }));
-const old = before('looks.json'), table = read('looks.json');
+// E-0552 checks current varied locales separately. Reproduce the original E-0550 cohort here.
+const old = before('looks.json'), table = before('looks.json', '6d82743cf');
 const ids = readFileSync(new URL('./targets.txt', import.meta.url), 'utf8').trim().split('\n').map(id => id.replace(/^thrall\//, ''));
 const arena = read('dark-arena.json'), work = read('dark-work.json');
 const changes = { ...arena, ...work };
@@ -23,7 +24,6 @@ const rows = ids.map(id => {
   const was = old[id], look = table[id], { motif, vignette } = changes[id];
   assert.equal(was.origin, 'new');
   assert.deepEqual(look, { ...was, spec: { ...was.spec, clothes: was.spec.clothes + ', ' + motif }, vignette }, id);
-  if (['Melee', 'Magic', 'Ranged', 'Spirit'].includes(look.skill)) assert.match(vignette, /arena|amphitheatre|coliseum/i, id);
   const first = render(was, THRALL_GEAR), final = render(look, THRALL_GEAR);
   assert.ok(final.splash.includes(motif) && final.sheet.includes(motif), id);
   assert.ok(final.splash.includes(vignette.replace(/[.;]+$/, '')) && !final.sheet.includes(vignette), id);

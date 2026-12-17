@@ -1,4 +1,6 @@
 // Splash-only staging. These lines never supply a sprite's gear or motions.
+import { readFileSync } from 'node:fs';
+import { stageNewLocations } from './location-variety.mjs';
 import { createHash } from 'node:crypto';
 import { ensureVignetteVariety, vignetteFor } from './splash-settings.mjs';
 
@@ -169,7 +171,9 @@ export function applyMercSplashScenes(looks) {
   for (const group of groups.values()) {
     ensureVignetteVariety(group, (look, variation) => vignetteFor({ skill: look.skill, style: look.style, variation }));
   }
-  const stale = eligible.find(([id, look]) => look.splashScene && !staged.has(id));
+  const previous = JSON.parse(readFileSync(new URL('./looks.json', import.meta.url)));
+  stageNewLocations(looks, previous);
+  const stale = eligible.find(([id, look]) => look.splashScene && !look.splashScene.location && !staged.has(id));
   if (stale) throw new Error('Merc scene selection changed. Start from retained pre-revision concepts for ' + stale[0]);
 }
 

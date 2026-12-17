@@ -7,6 +7,8 @@ import { adaptOutfit, deriveAppearance, mountKeepsake, oldLifeLabel, restraintFo
 import { roles, writePoses } from './poses.mjs';
 import { work } from './work.mjs';
 import { applyThrallSplashScene } from './splash-scenes.mjs';
+import { stageNewLocations } from '../merc-looks/location-variety.mjs';
+import { stageGladiators } from './gladiator-locations.mjs';
 import { applyCombatArena } from './combat-arena.mjs';
 
 const home = dirname(fileURLToPath(import.meta.url));
@@ -470,9 +472,11 @@ function build() {
       look.vignette = vignette;
     }
   }
+  stageGladiators(looks);
   // Approved live sets extend the audited five; rebuilding never redraws or replaces their source specs.
-  const approved = existsSync(join(home, 'looks.json'))
-    ? Object.entries(read(join(home, 'looks.json'))).filter(([, look]) => look.designerApproved) : [];
+  const previous = read(join(home, 'looks.json'));
+  stageNewLocations(looks, previous);
+  const approved = Object.entries(previous).filter(([, look]) => look.designerApproved);
   for (const [id, look] of approved) {
     const key = id.replace(/-\d+$/, ''), group = mapping.groups[key];
     if (!group || looks[id] || look.id !== id || look.slot !== group.looks.length + 1) throw new Error('Invalid approved look ' + id);

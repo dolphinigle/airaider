@@ -287,6 +287,7 @@ Rules:
 - **Give a cheap model the whole fact, then the sample telling.** From one partial news line the event cards invented a cause or a result; with the event's one-line fact first, 54 of 54 read right (E-0549)
 - **Check the live service's interpreter path before loading the art worker.** Its imported helpers cache the environment. A successful interactive render still failed under system Node until the service selected Node 22 before startup. (E-0550)
 - **An event picture's mood comes from its story first, the prompt's mood and colour lines second.** Dark stories read tense or dark even with the bright prompt; an ordinary story stayed calm in four versions, a painted gritty style too. 'Vivid saturated colors' and the bright style room lift every scene's brightness (48% against 29%). The attached room picture also flattens the art: the same words without it gave 40% more fine detail. (E-0551)
+- **Count splash locations by venue across sibling designs.** All 49 prior descriptions differed yet all staged gladiators in an arena. A separate location field, checks against the setting text and distinct assignment gave 15 locations with no sprite prompt changes. (E-0552)
 
 ## Doesn't work
 
