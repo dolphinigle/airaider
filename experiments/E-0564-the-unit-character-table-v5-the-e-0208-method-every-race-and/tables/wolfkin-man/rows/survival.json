@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-1",
+  "name": "Wolfkin coast-drifter spearfisher",
+  "archetypeFamily": "free spirit",
+  "twist": "Trades his catch for stories instead of coin, and is gone by the next tide whenever someone offers him a permanent bed",
+  "personality": "Warm, flirty and impossible to pin down; he listens to every tale as if it were treasure and never promises a tomorrow",
+  "expression": "easy lopsided grin, half-lidded sunny eyes",
+  "face": "handsome wolf face with sandy-blond fur, a white muzzle and white cheeks, a sun-faded bridge to his nose, bright lagoon-blue eyes with pale lashes, one small shell ring in his left ear; long salt-tangled golden hair growing out of his crown fur, falling between and behind his ears to his shoulder blades, two thin strands knotted with tiny shells",
+  "body": "hunk",
+  "bodyText": "swimmer's hunk furry build, broad shoulders, narrow waist and defined abs, sandy-blond fur with a white furry chest and stomach, long bushy sandy tail with a white tip",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a low-tied sarong",
+  "clothes": "a sea-faded lagoon-blue sarong with a sunset-coral wave border, knotted low on one hip and ending above the knee, a chunky necklace of driftwood beads and white shells over his bare furry chest, a coral cord around one bicep, a braided driftwood-brown anklet, bare paws",
+  "palette": [
+   [
+    "lagoon",
+    "#2fc0c8"
+   ],
+   [
+    "sunset coral",
+    "#ff9068"
+   ],
+   [
+    "driftwood",
+    "#b3a18a"
+   ]
+  ],
+  "kit": "a slim three-pronged fishing spear with a driftwood shaft and coral cord binding, and a knotted throwing net with shell weights",
+  "variant": "three-pronged fishing spear",
+  "work": "Survival: spears and nets fish along the shore and brings the day's catch in for the kitchen"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-2",
+  "name": "Wolfkin trail-teacher huntsman",
+  "archetypeFamily": "old hand",
+  "twist": "Lets every novice get lost until dusk, following unseen the whole way with dry blankets, then asks them what they learned",
+  "personality": "Patient, dry-humoured and unshakeably sure of himself; he answers questions with better questions and never admits he was worried",
+  "expression": "knowing half-smile, one brow raised",
+  "face": "rugged wolf face in his strong prime, grey-tan fur with a white muzzle and white brow spots, a broad square jaw, thick cheek ruffs, warm amber eyes, an old nick across the bridge of his nose; long naturally ash-grey hair growing out of his crown fur, drawn back between his ears into one thick braid to the waist, with two hawk feathers and a red cord tied in",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge chest and shoulders, thick arms and sculpted abs, grey-tan fur with a white furry chest, full grey-tan tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted shirt straining over the chest and arms, with tight leggings",
+  "clothes": "a fitted buckskin-tan shirt straining over his chest and arms, its collar laced with winter-red cord, a short spruce-green wool-backed fur vest, tight spruce-green leggings, a wide plain leather belt, soft knee-high buckskin boots cross-tied with red thongs",
+  "palette": [
+   [
+    "buckskin",
+    "#c08a4f"
+   ],
+   [
+    "spruce",
+    "#2e5e4e"
+   ],
+   [
+    "winter red",
+    "#b23a3a"
+   ]
+  ],
+  "kit": "a broad antler-handled skinning knife in a red-stitched sheath, and a belt loop of coiled cord snares with whittled pegs",
+  "variant": "antler-handled skinning knife",
+  "work": "Survival: sets snare lines, hunts game for the camp and teaches novices to read a trail"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-3",
+  "name": "Wolfkin marsh ranger",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Sells maps to both armies and swears he backs neither, yet on every copy the villagers' hiding place is drawn as bottomless swamp",
+  "personality": "Scornful, sharp-tongued and openly for sale; he sneers at heroes and changes the subject fast when anyone thanks him",
+  "expression": "sour smirk, narrowed sceptical eyes",
+  "face": "brooding wolf face with dark brown fur brindled in black stripes, a tan muzzle and tan throat, a heavy brow, deep-set pale green eyes, a ragged notch torn from his right ear, a single fang showing at the lip; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "hulking bara furry build, thick neck, slab-like chest, heavy forearms and hard abs, brindled dark brown fur with a tan furry chest, rough dark tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "leather ranger armour with bark-scaled shoulders",
+  "clothes": "a scuffed swamp-olive leather cuirass shaped close to his broad chest, large layered bark-brown shoulder scales cut like tree bark, matching bracers and thigh guards, dark bark-brown trousers, tall mud-stained boots, a torn marsh-mist grey-green cloak with a frayed hem falling to his calves",
+  "palette": [
+   [
+    "swamp olive",
+    "#5b6130"
+   ],
+   [
+    "bark",
+    "#6e4f3a"
+   ],
+   [
+    "marsh mist",
+    "#b8c9b4"
+   ]
+  ],
+  "kit": "a bearded trail hatchet with a bark-wrapped handle, and a hip tube of rolled hide maps showing only inked rivers, trees and hills",
+  "variant": "bearded trail hatchet",
+  "work": "Survival: scouts the marshes, tracks game and brings back dressed hides for the stores"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-4",
+  "name": "Wolfkin snowfield trapper",
+  "archetypeFamily": "ruthless pragmatist",
+  "twist": "Ate his own boots one winter and regretted only the seasoning; now he will feed the company anything, and will not say what until the bowls are empty",
+  "personality": "Blunt, calm and utterly unsentimental; he weighs everything by whether it keeps people alive, and is puzzled when they call that cold",
+  "expression": "level unblinking stare, flat deadpan mouth",
+  "face": "sleek sharp-featured wolf face with white fur, grey ears and a grey patch running down between his eyes, a long narrow muzzle, high cheekbones, piercing pale violet eyes rimmed in black, a thin scar through one eyebrow; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "tight, hard hunk furry build, square shoulders, firm chest and carved abs, white fur with a grey saddle across his shoulders and back, white furry chest, grey-tipped white tail",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced patchwork hide jacket and leggings",
+  "clothes": "a skintight matte slate-grey sealskin jacket patched with paler hide and closed to the throat by bone-white toggles, matching skintight sealskin leggings laced down the outer thighs with frostbite-violet cord, a narrow violet wool sash wound flat at the waist, fingerless hide gloves, snug calf-high boots with bone buckles",
+  "palette": [
+   [
+    "sealskin",
+    "#3f4853"
+   ],
+   [
+    "bone white",
+    "#eee9da"
+   ],
+   [
+    "frostbite violet",
+    "#8f86b8"
+   ]
+  ],
+  "kit": "two toothed iron jaw traps on a short chain, and a slim curved gutting knife with a bone handle",
+  "variant": "toothed iron traps",
+  "work": "Survival: runs the trap line, dresses the game and cures the hides, wasting nothing"
+ },
+ {
+  "kind": "merc",
+  "group": "survival",
+  "job": "Survival (work skill)",
+  "id": "survival-5",
+  "name": "Wolfkin herb-gathering hermit",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Marks safe paths with small stacked stones, and only nods when travellers wonder aloud who saved their lives",
+  "personality": "Quiet, steady and watchful; he speaks in single words, shares his fire without being asked, and stands between others and danger as a matter of course",
+  "expression": "calm closed mouth, gentle steady gaze",
+  "face": "broad noble wolf face with dark grey fur, a frost-white muzzle and frost-white brows, a wide blunt nose, thick white-edged cheek ruffs, calm ice-blue eyes; heavy black hair growing out of his crown fur, centre-parted between his ears and bound in two thick braids to the chest, each closed with a carved bone ring",
+  "body": "bear",
+  "bodyText": "huge bear furry build, barrel chest, heavy round shoulders, thick arms and a solid soft middle, dark grey fur with a deep frost-white furry chest, very thick dark grey tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered winter fur parka with a wide hood",
+  "clothes": "a heavy knee-length brown fur parka in two loose layers with a deep shaggy trim, its wide hood lying back on his shoulders, bands of lichen-green and glacier-blue stitching at the hem and cuffs, a lichen-green woven belt, roomy brown wool trousers, thick glacier-blue felt boots",
+  "palette": [
+   [
+    "parka brown",
+    "#7d5a44"
+   ],
+   [
+    "lichen",
+    "#b3c46a"
+   ],
+   [
+    "glacier",
+    "#9fc9d8"
+   ]
+  ],
+  "kit": "a stout fire-hardened digging stick with a carved antler grip, and bundles of dried herbs and roots tied at his belt beside a small pouch of smooth stones",
+  "variant": "antler-grip digging stick",
+  "work": "Survival: gathers wild herbs, roots and lichens for the infirmary and the alchemists"
+ }
+]

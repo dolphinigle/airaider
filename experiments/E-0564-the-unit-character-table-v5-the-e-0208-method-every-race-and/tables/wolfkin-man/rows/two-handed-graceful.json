@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-1",
+  "name": "Wolfkin exiled moon-glaive prince",
+  "archetypeFamily": "aloof prince",
+  "twist": "An exiled heir whose glaive forms are so beautiful that enemies hesitate, which he considers the least they owe him",
+  "personality": "Speaks as if the throne were only in the next room, accepts help as tribute, and remembers every small kindness without ever admitting it",
+  "expression": "cool half-lidded gaze, chin slightly raised",
+  "face": "a slim, elegant wolf face with snow-white fur, a paler pure-white muzzle and tall silver-lilac ears; long narrow violet eyes with dark lashes, a fine straight muzzle, a small lilac crescent marking on his brow; floor-length glossy black hair growing out of his crown fur, the upper half pinned up with a jade hairpin, the rest falling straight behind his ears",
+  "body": "slender",
+  "bodyText": "slender furry build, long-limbed and graceful with a narrow waist, sleek snow-white fur and a softer pure-white chest, a long plumed white tail tipped silver-lilac",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hanfu robes",
+  "clothes": "layered hanfu robes in white with a wisteria-purple outer robe, long trailing sleeves and hem, a crossed collar closed high at the throat, a wide wisteria sash tied flat at his narrow waist with a jade ring, white cloth boots; only his hands and face show",
+  "palette": [
+   [
+    "wisteria",
+    "#9c8fe0"
+   ],
+   [
+    "robe white",
+    "#fbfaff"
+   ],
+   [
+    "jade pin",
+    "#2fa58a"
+   ]
+  ],
+  "kit": "a slender glaive with a crescent-moon blade, a white lacquered shaft and a jade-green tassel",
+  "variant": "moon glaive",
+  "work": "Artistry: plays the long zither and sings old court songs for the evening crowd in the tavern hall"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-2",
+  "name": "Wolfkin masterless nodachi swordsman",
+  "archetypeFamily": "stoic warrior",
+  "twist": "A masterless swordsman who bows before each duel, wins with one cut, and sews up the loser's torn sleeve",
+  "personality": "Says little and means all of it, treats every opponent as a guest, and cannot walk past a loose thread",
+  "expression": "calm, level stare with a closed mouth",
+  "face": "a broad, strong-jawed wolf face with gunmetal-grey fur, a white muzzle and white brow spots; steady amber eyes under heavy brows, a thin old scar across the bridge of his nose, a small nick in his left ear, thick white cheek ruffs; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and arms, a huge white furry chest and sculpted abs, gunmetal-grey fur on his back and arms, a thick grey tail",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "one-shoulder kimono with hakama",
+  "clothes": "an ink-teal kimono with a rice-white lining dropped from his right shoulder, baring that arm, his chest and upper abs, the other sleeve still worn; a wide pleated dark ink-teal hakama tied with a persimmon-orange sash, rice-white wrist wraps, straw sandals",
+  "palette": [
+   [
+    "ink teal",
+    "#1d4b52"
+   ],
+   [
+    "persimmon",
+    "#e2703a"
+   ],
+   [
+    "rice white",
+    "#f3eee2"
+   ]
+  ],
+  "kit": "a very long nodachi in a plain black sheath with a persimmon-orange cord, and a small cloth sewing pouch at his sash",
+  "variant": "black-sheathed nodachi",
+  "work": "Tailoring: mends torn shirts and cloaks in the tailor's shop with tiny, perfectly even stitches"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-3",
+  "name": "Wolfkin zweihander fencing rival",
+  "archetypeFamily": "rival",
+  "twist": "Has lost to the same zweihander champion eleven times, knows her breakfast habits, and trains until he can beat her at everything, breakfast included",
+  "personality": "Turns stairs, soup and compliments into contests, loses loudly, and is the first to defend his champion's name when anyone else insults her",
+  "expression": "fierce, cocky grin with one fang showing",
+  "face": "a sharp, handsome young adult wolf face with light brown fur, a white muzzle and a darker brown stripe down the nose; bright green eyes, keen slanted brows, upright ears with a small gold hoop in the right one, a notch in one brow; black hair growing out of his crown fur, pulled into a tight high topknot between his ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic and springy with a firm chest, tight waist and powerful thighs, light brown fur with a white furry chest, a bushy brown tail with a white tip",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced fencing doublet and fitted hose",
+  "clothes": "a skin-close coral fencing doublet laced down the front, with violet slashes along the sleeves and chest, skintight coral hose slashed with violet down the thighs, a lemon-yellow silk neck-tie, short brown leather fencing gloves and soft ankle boots; fully covered, every muscle of his chest and legs showing through the fit",
+  "palette": [
+   [
+    "duel coral",
+    "#ff7f6a"
+   ],
+   [
+    "slash violet",
+    "#5a3a9a"
+   ],
+   [
+    "tie lemon",
+    "#f2e65a"
+   ]
+  ],
+  "kit": "a zweihander with a wavy flame-shaped blade, a long violet leather grip and wide curled crossguards",
+  "variant": "flame-bladed zweihander",
+  "work": "Smithing: draws out and grinds long blades at the forge, always racing the smith at the next anvil"
+ },
+ {
+  "kind": "merc",
+  "group": "two-handed-graceful",
+  "job": "Two-handed graceful (Melee fighting style)",
+  "id": "two-handed-graceful-4",
+  "name": "Wolfkin longsword night commander",
+  "archetypeFamily": "cool guy",
+  "twist": "A commander who finishes his sentence, finishes the duel, then finishes his wine, and has never once raised his voice",
+  "personality": "Unhurried in everything, gives orders like quiet suggestions, and lets a pause do what other men need shouting for",
+  "expression": "relaxed, knowing look with the faintest smile",
+  "face": "a lean, striking wolf face with midnight-black fur and a charcoal muzzle; heavy-lidded pale gold eyes, a long refined muzzle, one silver cuff on his left ear, a thin white streak through one brow; thick silky white hair growing out of his crown fur, swept to one side and falling to his jaw behind one ear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, tall and broad-shouldered with defined pecs and a hard, flat stomach, midnight-black fur with a charcoal furry chest, a sleek black tail",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, long coat",
+  "clothes": "a long tailored black coat with a vivid violet lining and moon-silver edging, worn fully open over his bare charcoal chest and abs, slim high-waisted black trousers with a moon-silver buckle, black gloves and tall polished boots",
+  "palette": [
+   [
+    "coat black",
+    "#18171f"
+   ],
+   [
+    "lining violet",
+    "#6a35b5"
+   ],
+   [
+    "moon silver",
+    "#d5d9e2"
+   ]
+  ],
+  "kit": "a slim two-handed longsword with a moon-silver crossguard, a violet-wrapped grip and a black scabbard",
+  "variant": "slim longsword",
+  "work": "Roguery: the Salon's late-evening courtier, who pours the wine and charms guests with low-voiced conversation"
+ }
+]

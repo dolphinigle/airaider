@@ -1,0 +1,224 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-1",
+  "name": "Wolfkin bear-pit keeper thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "Freed the bears he was paid to torment and took their cage himself; he growls at everyone except the ducklings that follow his boots",
+  "personality": "Gruff and looming, answers most questions with a growl, and goes silent and careful the moment anything small and feathered comes near",
+  "expression": "a low threatening glower, one fang showing",
+  "face": "a rugged adult wolf face with dark rust fur and a broad black muzzle crossed by three pale old claw scars, heavy brows, deep-set warm amber eyes, a nick in the left ear; a tangled black shaggy mop growing out of his crown fur, falling between and behind his upright ears",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge shoulders, thick arms and sculpted abs, dark rust fur with a lighter rust-tan chest and black forearms",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a heavy mud-brown sackcloth tunic to mid-thigh, long-sleeved and frayed at the hem, pulled broad across his chest, under a rough tan hide shawl with ragged edges, with mud-brown trousers and tan cloth wraps wound from ankle to knee over worn boots",
+  "palette": [
+   [
+    "mud brown",
+    "#66553f"
+   ],
+   [
+    "hide tan",
+    "#a48157"
+   ],
+   [
+    "dark rust fur",
+    "#7f3a26"
+   ]
+  ],
+  "kit": "a dented wooden feed bucket full of grain",
+  "variant": "feed bucket",
+  "work": "Animal handling: feeds and waters the livestock, and keeps the strange beast at the zoo that nobody else dares approach",
+  "disposition": "Menacing",
+  "before": "He kept the fighting bears of a city pit for nine years, until the night he opened every gate and sat down in the empty cage to wait for the guards",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles joined by a short chain hold his thick wrists, and a broad rawhide collar set with blunt iron spikes sits high on his neck fur.",
+  "jobPiece": "a dented wooden feed bucket",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-2",
+  "name": "Wolfkin goose-herder thrall",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "Walked into the slavers' camp of his own accord because they had taken his geese, and somebody had to tuck them in",
+  "personality": "Tender, trusting and impossible to discourage; fusses over every creature in his care, his owner included, and blushes when thanked",
+  "expression": "a soft adoring smile, faint blush",
+  "face": "a broad, gentle adult wolf face with vanilla fur, a creamy white muzzle and full cheek ruffs, light-brown ears that tip outward, round honey-brown eyes with pale lashes, a pink-brown nose; a fluffy strawberry-blond mop growing out of his crown fur and tumbling over his brow between the ears",
+  "body": "bear",
+  "bodyText": "big, wide bear furry build with heavy arms, a deep chest and a thick soft belly, plush vanilla fur with a creamy white chest",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knitted pullover straining over the chest and belly",
+  "clothes": "a snug faded sky-blue knitted wool pullover stretched over his chest and round belly, darned across the middle in oat yarn, its sleeves pushed up his thick forearms, with close-fitting oat-coloured wool trousers patched at both knees and scuffed felt boots",
+  "palette": [
+   [
+    "faded sky blue",
+    "#8fb0c6"
+   ],
+   [
+    "oat",
+    "#cdbb95"
+   ],
+   [
+    "vanilla fur",
+    "#f0dfb8"
+   ]
+  ],
+  "kit": "a plain wooden shepherd's crook, chest-high",
+  "variant": "shepherd's crook",
+  "work": "Animal handling: herds the geese and sheep to pasture, gathers eggs and beds the flock down at dusk",
+  "disposition": "Devoted",
+  "before": "He herded geese on a marsh common and knew all sixty-two by name; when raiders carted the flock away he followed the feathers for three days and asked to be let in",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a chest-high wooden shepherd's crook",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-3",
+  "name": "Wolfkin hay-barge driver thrall",
+  "archetypeFamily": "lazy slacker",
+  "twist": "Slept through his own capture and woke up owned; he rates warm cows the finest pillows on either side of the bars",
+  "personality": "Slow, amiable and unbothered by shouting; does exactly enough work, and the cattle give more milk for him than for anyone",
+  "expression": "half-lidded calm, a lazy lopsided smile",
+  "face": "a handsome, sleepy adult wolf face with dove-brown fur, a cream muzzle and throat, heavy-lidded sea-grey eyes, a strong square jaw, one ear folded at the tip; long messy sea-green-black hair growing out of his crown fur, spilling behind his ears to the shoulder blades with one loose lock by the cheek",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and thick thighs, dove-brown fur with a cream furry chest and belly",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a rumpled short straw-coloured linen shirt with torn-off cuffs, fallen fully open over his bare chest and round belly, and fitted dull-olive wool breeches slung low on a plain cord belt with nothing hanging from it, with bare shins and bare paws",
+  "lowerGarment": "fitted dull-olive wool breeches",
+  "palette": [
+   [
+    "straw",
+    "#cdb472"
+   ],
+   [
+    "dull olive",
+    "#74744f"
+   ],
+   [
+    "dove-brown fur",
+    "#9c8676"
+   ]
+  ],
+  "kit": "a long-tined wooden hay fork",
+  "variant": "hay fork",
+  "work": "Animal handling: forks hay to the cattle, milks the cows and mucks out the byre",
+  "disposition": "Unruffled",
+  "before": "He steered hay barges down a slow river, mostly asleep on the cargo, and the raiders unloaded him along with the bales",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A loose-fitting flat rawhide collar rests low at the base of his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a wooden hay fork",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-4",
+  "name": "Wolfkin farrier's apprentice thrall",
+  "archetypeFamily": "earnest rookie",
+  "twist": "Recites hoof-care rhymes to nervous horses and practises every knot until the rope frays",
+  "personality": "Eager, upright and quick to volunteer; asks how to do it better, then does it twice to be sure",
+  "expression": "bright, determined look, small proud grin",
+  "face": "a clean-cut young adult wolf face with grey fur and a pale silver muzzle, russet ears held high, clear leaf-green eyes, straight dark brows, a small white notch of fur on the chin; short tousled russet hair growing out of his crown fur, swept up off the brow",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, square shoulders, firm chest and narrow waist, grey fur with a pale silver chest and russet forearms and legs",
+  "heightCm": 176,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "an old dull-teal horse blanket with a head hole cut in it, hanging to the hips front and back and strapped close to his body by two wide sackcloth saddle girths, one round the ribs and one round the waist, its sides open so a strip of grey fur shows down each flank; snug sackcloth knee breeches with frayed hems, dull-teal cloth strips wound round both shins, and scuffed ankle boots",
+  "palette": [
+   [
+    "dull teal",
+    "#5f7f7c"
+   ],
+   [
+    "sackcloth",
+    "#b5a27d"
+   ],
+   [
+    "lucky green",
+    "#55a04e"
+   ]
+  ],
+  "kit": "a stiff-bristled wooden grooming brush",
+  "variant": "grooming brush",
+  "work": "Animal handling: grooms the horses, picks and oils their hooves and calms the nervous ones for harness",
+  "disposition": "Earnest worker",
+  "before": "He was a grown apprentice one season short of his own farrier's mark when the horse fair was raided, and he went back to untie the horses",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "very light",
+  "restraint": "A single hemp cord circles his left wrist, tied in a small, perfectly neat knot.",
+  "jobPiece": "a wooden grooming brush",
+  "keepsake": "a bright green cloth scrap with a clover leaf stitched in white thread, sewn over his heart"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-animal-handling",
+  "job": "Animal Handling (top skill of a thrall)",
+  "id": "thrall-animal-handling-5",
+  "name": "Wolfkin bull-leaper thrall",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Last bull-leaper of a vanished hill people; bites every handler, yet lets any frightened calf sleep against his ribs",
+  "personality": "Explosive, proud and quick with his teeth; trusts nothing on two legs and keeps endless patience for anything with hooves",
+  "expression": "a savage snarl, fangs bared, eyes blazing",
+  "face": "a fierce, lean-jawed adult wolf face with jet-black fur, a yellow-cream lower muzzle and throat, burning pale-gold eyes, a ridged scar through the right brow, long white fangs; a tall stiff dark-red mohawk growing out of his crown fur between his ears and running down the nape",
+  "body": "bara",
+  "bodyText": "massive bara furry build with bull-thick neck and thighs, broad furry chest and deeply sculpted abs, glossy jet-black fur with a yellow-cream throat and upper chest",
+  "heightCm": 190,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with tribal body paint",
+  "clothes": "a snug loincloth of cracked dark-brown bull hide, held by a belt of pale polished horn rings with nothing hanging from it, his chest, abs and thighs bare, faded white paint in curved horn shapes across his black-furred pecs, with cracked bull-hide wraps round his shins and bare paws",
+  "lowerGarment": "a snug loincloth of cracked dark-brown bull hide",
+  "palette": [
+   [
+    "bull hide",
+    "#5b4030"
+   ],
+   [
+    "pale horn",
+    "#cbb793"
+   ],
+   [
+    "jet fur",
+    "#222226"
+   ]
+  ],
+  "kit": "a pair of iron sheep-shearing blades",
+  "variant": "shearing blades",
+  "work": "Animal handling: shears the flock, handles the bulls and settles frightened calves",
+  "disposition": "Violent",
+  "before": "He vaulted charging bulls at the spring rites of a hill tribe until an army burned the hills, and it took eleven men and a cattle net to bring him down",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A thick weathered wooden neck-and-wrist stock closes round his neck and holds both wrists out beside it, flexing his huge arms, and rough dark iron fetters joined by a short chain ring his ankles.",
+  "jobPiece": "a pair of iron sheep-shearing blades",
+  "keepsake": ""
+ }
+]

@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-1",
+  "name": "Wolfkin sun-wedded prince thrall",
+  "archetypeFamily": "aloof prince",
+  "twist": "Married to the sun by royal treaty, he informs every admirer, opponent and jailer that he is spoken for",
+  "personality": "Remote, formal and faintly bored by mortals; bids his spouse a private good morning at each dawn and is coolly, strictly faithful",
+  "expression": "cool half-lidded disdain, chin high, one brow raised",
+  "face": "a handsome wolf face with a long noble muzzle, deep bronze fur, a lighter honey-bronze muzzle and throat, a painted gold stripe along each cheekbone, sharp pale-gold eyes, tall upright ears with a small gold ring in the left, long black hair growing out of his crown fur in many thin braids with gold beads, falling behind his ears to his chest",
+  "body": "bara",
+  "bodyText": "tall bara furry build, huge shoulders, heavy pecs and sculpted abs under sleek deep bronze fur, a lighter honey-bronze furry chest, thick bronze tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, royal mantle",
+  "clothes": "a torn white royal mantle with frayed dulled-gold sun-ray embroidery, hanging open from both shoulders over a fully bare chest and abs, a wide scuffed dulled-gold waist sash, loose white pleated trousers with dusty ripped hems, bare paws",
+  "palette": [
+   [
+    "torn white",
+    "#e3dac3"
+   ],
+   [
+    "dulled gold",
+    "#bf9a42"
+   ],
+   [
+    "deep bronze fur",
+    "#8f5a2b"
+   ]
+  ],
+  "kit": "a short cracked sceptre topped with a palm-sized gold sun disc, warm light leaking through the crack",
+  "variant": "sun-disc sceptre",
+  "work": "Gladiator: opens the arena shows with blazing sunlight and fights sun-magic bouts for the crowd",
+  "disposition": "Captured noble",
+  "before": "Third prince of a desert-edge realm, wedded to the sun in a temple rite to save his family a dowry, then traded away in the first year the harvest burned",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad flat band of rough dark iron sits round his neck with two short chains running from it to an iron cuff on each wrist, holding his wrists up close to the collar and his flexed arms framing his bare chest, and a thick weighted iron fetter closes round each ankle.",
+  "jobPiece": "short cracked sun-disc sceptre",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-2",
+  "name": "Wolfkin battle-mage thrall",
+  "archetypeFamily": "haunted veteran",
+  "twist": "Put a whole valley to sleep and could not wake it; now he casts only flames small enough to cup in a paw",
+  "personality": "Soft-spoken and careful, sleeps badly, sits up with frightened cellmates and never wins a bout harder than he must",
+  "expression": "tired gentle gaze, a faint sad smile",
+  "face": "a handsome wolf face with a straight muzzle, soft grey-lilac fur, a white muzzle and cheeks, faint dark shadows under deep blue-grey eyes, a singed notch in the right ear, long dark charcoal hair with bold white streaks growing out of his crown fur, hanging loose between and behind his ears to the shoulders, one lock across his brow",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm chest and strong forearms under grey-lilac fur, white furry chest, singed darker fur at the fingertips",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long charred-grey robe-tunic of rough wool with an uneven burnt hem at the shins, a low loose neckline baring his collarbones, wide frayed sleeves pushed to the elbows, a dull-violet cloth sash knotted at the waist, dull-violet cloth strips bound round his wrists, bare paws",
+  "palette": [
+   [
+    "charred grey",
+    "#625f5e"
+   ],
+   [
+    "dull violet",
+    "#6c617d"
+   ],
+   [
+    "pale ember",
+    "#e08a3c"
+   ]
+  ],
+  "kit": "a short wand made from a thick candle stub set in a blackened wooden grip, burning with one small pale-orange flame",
+  "variant": "candle-stub wand",
+  "work": "Gladiator: drills small precise flame magic and fights controlled fire bouts for the crowd",
+  "disposition": "Enduring",
+  "before": "Battle-mage of a border army whose one great sleep spell ended a war and emptied a valley; he was taken sitting beside the sleepers",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A plain cuff of dull rough iron closes round each forearm just above the cloth wraps, the two cuffs unlinked and without any chain.",
+  "jobPiece": "burning candle-stub wand",
+  "keepsake": "a scorched amber pendant on a thin cord that always stays warm"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-3",
+  "name": "Wolfkin illusionist assassin thrall",
+  "archetypeFamily": "masked mystery",
+  "twist": "Nobody can describe him afterwards; even the guards who unmasked him recall only violet eyes and a smell of rain",
+  "personality": "Silent, exact and faintly amused; answers questions with a different question, and gives each guard a different name",
+  "expression": "cold level stare over the mask, unreadable",
+  "face": "a sleek wolf face with a narrow elegant muzzle, misty pale grey fur, a darker slate stripe running from between his eyes back over the crown, striking bright violet eyes with dark rims, slim pointed ears, a frayed black cloth half-mask drawn snugly over the muzzle and leaving the eyes clear, short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic and tapered, tight chest and narrow waist under short misty grey fur, paler grey furry chest, a dark slate stripe down the spine to the tail tip",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "long strips of frayed rain-grey cloth wound tight over his torso and upper arms, following every line of his chest and abs with narrow gaps of fur between the wraps at the waist, a frayed black cloth half-mask, fitted black leggings worn thin at the knees, rain-grey cloth foot wraps",
+  "palette": [
+   [
+    "rain grey",
+    "#5f6b76"
+   ],
+   [
+    "frayed black",
+    "#2f3036"
+   ],
+   [
+    "misty fur",
+    "#c0c6c4"
+   ]
+  ],
+  "kit": "a small smoked-glass orb the size of a plum, grey mist curling inside it",
+  "variant": "smoked-glass orb",
+  "work": "Gladiator: drills mist and misdirection magic and fights blindfolding illusion bouts for the crowd",
+  "disposition": "Cold",
+  "before": "Illusionist assassin for a court that denied he existed, so when he was caught nobody could come forward to claim him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough rope binds both wrists together in front of him, and a collar of rawhide tied with cord sits round his neck with a short loose end of rope trailing from it down his chest.",
+  "jobPiece": "small smoked-glass orb",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-4",
+  "name": "Wolfkin ousted council-wizard thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Voted against every war for eleven years on the wizards' council, purely, he says, because wars ran past supper",
+  "personality": "Sour, funny and contrary on principle; objects to every order out loud, then does the decent thing and blames his appetite",
+  "expression": "crooked weary smirk, one fang showing",
+  "face": "a rugged wolf face with a broad muzzle, rich red-sable fur, a cream lower jaw and throat, heavy dark brows, shrewd moss-green eyes, an old nick across the bridge of the nose, one ear bent at the tip, thick dark-violet dreadlocks growing out of his crown fur, tied back in a bundle behind his ears with a few loose at the temple",
+  "body": "bara",
+  "bodyText": "bara furry build, massive arms, thick pecs and hard sculpted abs under red-sable fur, cream furry chest, strong bare thighs, bushy dark-tipped tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "the bottom half of a faded-indigo wizard's robe, its top torn away and its two empty sleeves knotted round his hips to hold it up, the ragged skirt ending at the knee and split up one side to mid-thigh, one square sackcloth patch near the hem, a sackcloth strip wound round one shin, bare chest, bare back and bare paws",
+  "palette": [
+   [
+    "faded indigo",
+    "#4f5678"
+   ],
+   [
+    "sackcloth",
+    "#ae9a74"
+   ],
+   [
+    "red-sable fur",
+    "#7d4630"
+   ]
+  ],
+  "kit": "a short gnarled blackthorn wand with a knotted root grip, green sparks at the tip",
+  "variant": "gnarled root wand",
+  "work": "Gladiator: drills hexes and trick spells and fights loud, showy curse bouts for the crowd",
+  "disposition": "Resigned",
+  "before": "Held the ninth seat on a wizards' council, until the other eight wanted one unanimous vote and sold him the night before it",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt slung low on his hips just below the knotted sleeves carries one small blank wooden tag at his side.",
+  "jobPiece": "short gnarled blackthorn wand",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-magic",
+  "job": "Magic (top skill of a combat thrall: a gladiator; its work is gladiator drills)",
+  "id": "thrall-magic-5",
+  "name": "Wolfkin ward-mage bodyguard thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "Followed his captured queen into chains; she was freed, and he stayed to stand in front of the next frightened one",
+  "personality": "Warm, steady and stubbornly polite; puts himself between any raised hand and whoever is smallest, then apologises for the crowding",
+  "expression": "calm kind smile, steady watchful eyes",
+  "face": "a broad friendly wolf face with a strong blunt muzzle, sandy-gold fur, a white muzzle tip, chin and throat, warm chestnut-brown eyes, pale gold brow spots, thick fluffy cheek ruffs, a healed scar through the left brow, rounded upright ears, short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, barrel chest and thick arms under sandy-gold fur, white furry chest and belly, heavy sandy tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate, paladin",
+  "clothes": "a dented white steel breastplate and rounded belly plate with worn engraved ward lines, one matching white shoulder plate with the other shoulder bare, torn faded-rose tabard scraps hanging from the plate's lower edge, patched off-white quilted breeches, scuffed white greaves",
+  "palette": [
+   [
+    "dented white",
+    "#cfcdc6"
+   ],
+   [
+    "faded rose",
+    "#b87f88"
+   ],
+   [
+    "queen's violet",
+    "#7a4fb0"
+   ]
+  ],
+  "kit": "a small round steel shield etched with a ring of plain geometric ward marks, glowing soft violet",
+  "variant": "ward-etched shield",
+  "work": "Gladiator: drills barrier magic and fights defensive ward bouts, outlasting opponents for the crowd",
+  "disposition": "Devoted",
+  "before": "Sworn ward-mage to a young queen; he walked into the slavers' camp after her and kept her behind his shield until her ransom came",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "small ward-etched shield",
+  "keepsake": "his queen's violet silk favour, tied round his bare upper arm"
+ }
+]

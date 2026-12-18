@@ -1,0 +1,148 @@
+[
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-1",
+  "name": "Wolfkin masked festival wrestler",
+  "archetypeFamily": "showman",
+  "twist": "Plays the hated villain of every festival ring so well that the foundling house living off his purses still boos his name",
+  "personality": "Struts, taunts and begs the crowd to hate him, then slips out the back to pay the foundling house's bread bill in secret",
+  "expression": "wicked showman's grin, one fang bared",
+  "face": "a broad wolf face with glossy black fur and a clean white muzzle, a polished gold half-mask covering his brow and cheeks, bright amber eyes gleaming through it, a heavy square jaw, a notch in his left ear, and a long scarlet crest of hair sweeping up from the top of the mask and back between his ears",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, glossy black fur with a white furry chest and belly, massive shoulders, thick arms and thighs, a bushy black tail",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "wrestling trunks",
+  "clothes": "snug ring-violet cotton wrestling trunks with gold piping, sitting low under his bare round belly, a gold half-mask, villain-red laced wrist cuffs, and knee-high gold-spangled wrestling boots with red laces; chest, belly, arms and thighs all bare",
+  "palette": [
+   [
+    "ring violet",
+    "#7b2ff2"
+   ],
+   [
+    "glitter gold",
+    "#ffd447"
+   ],
+   [
+    "villain red",
+    "#d81e3c"
+   ]
+  ],
+  "kit": "bare hands with red laced wrist cuffs, trained for grapples, throws and crushing holds",
+  "variant": "grappling holds",
+  "work": "Artistry: stages comic strongman acts and mock villain bouts for paying crowds",
+  "lowerGarment": "snug ring-violet cotton wrestling trunks with gold piping"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-2",
+  "name": "Wolfkin mountain monk",
+  "archetypeFamily": "gentle giant",
+  "twist": "Ends fights by gently sitting on people until they reconsider, then massages the knots out of their shoulders",
+  "personality": "Slow, patient and impossible to provoke, he apologises before every throw and asks afterwards where it aches",
+  "expression": "drowsy, kind half-smile",
+  "face": "a wide, calm wolf face with thick silver-white fur, pale grey ears and a soft white muzzle, heavy-lidded mist-blue eyes, a broad dark nose, full fluffy cheek ruffs and two small grey brow spots; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build, huge chest and sculpted abs under plush silver-white fur, pale grey fur down his back, a white furry chest, enormous soft-padded hands, a great fluffy white tail",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "draped robes",
+  "clothes": "heavy persimmon wool robes draped in deep folds over both shoulders and falling to the ankle, a mist-blue under-robe showing at the collar and wide sleeves, a broad mist-blue cloth sash, and chunky brown wooden sandals; only his hands, feet and thick neck ruff show",
+  "palette": [
+   [
+    "monk persimmon",
+    "#dc7f2e"
+   ],
+   [
+    "wood",
+    "#8b6a4a"
+   ],
+   [
+    "mist blue",
+    "#bccfdb"
+   ]
+  ],
+  "kit": "bare open palms, a small wooden flask of massage oil tied at his sash",
+  "variant": "open-palm wrestling",
+  "work": "Doctor: kneads strained backs and eases stiff joints in the bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-3",
+  "name": "Wolfkin street boxer",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "Challenges whole gangs over one stolen apple, wins, and brings the apple back polished",
+  "personality": "Leaps before he looks, shouts his own name at bullies, and cannot walk past anything unfair however small it is",
+  "expression": "fierce, eager grin, eyes blazing",
+  "face": "a lean, handsome wolf face with vivid russet fur and a white muzzle, bright sky-blue eyes under sharp dark brows, a small pale scar across the bridge of his nose, a short strip of white linen on one cheek, and spiky jet-black hair bursting up from his crown over a knotted red headband, his ears clear on either side",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, defined chest and tight abs, vivid russet fur with a white furry chest and stomach, quick corded arms, narrow waist, a russet tail with a white tip",
+  "heightCm": 179,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, cropped jacket",
+  "clothes": "a cropped boxer-red wool jacket with a turned-up collar and horn toggles, sleeves pushed to the elbow, hanging wide open over his bare white-furred chest and abs; fitted white wool trousers on a plain narrow belt with nothing hanging from it, red headband, sky-blue cloth fist wraps and low soft red leather boots",
+  "palette": [
+   [
+    "boxer red",
+    "#f02d2d"
+   ],
+   [
+    "trouser white",
+    "#f7f5ef"
+   ],
+   [
+    "sky flash",
+    "#2fa8ee"
+   ]
+  ],
+  "kit": "bare fists bound to the forearm in sky-blue cloth wraps",
+  "variant": "cloth-wrapped fists",
+  "work": "Athletics: splits and stacks firewood in the Work Yard at a furious pace",
+  "lowerGarment": "fitted white wool trousers"
+ },
+ {
+  "kind": "merc",
+  "group": "unarmed",
+  "job": "Unarmed (Melee fighting style)",
+  "id": "unarmed-4",
+  "name": "Wolfkin iron-ringed ascetic",
+  "archetypeFamily": "zealot",
+  "twist": "Believes pain is a conversation with heaven and courteously invites each opponent to join in",
+  "personality": "Soft-spoken, perfectly polite and utterly certain, he thanks people for hitting him and means every word",
+  "expression": "serene, rapturous smile, unblinking stare",
+  "face": "a long, severe wolf face with dark slate fur and an ashen muzzle, piercing pale silver eyes ringed in darker fur, high hard cheekbones, a single vertical stripe of deep blue paint from brow to nose, and a small iron ring in each tall ear; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "hard-carved bara furry build, heavy chest and deeply sculpted abs, dark slate fur with an ashen furry chest, thick forearms and powerful thighs, a long dark tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a knotted ash-white linen loincloth on a braided devotion-blue cord, matching blue cords bound around his biceps and calves, heavy plain iron rings stacked on both wrists, and bare feet; his chest, abs and thighs are bare, with swirling ash-white paint patterns across the chest and shoulders",
+  "palette": [
+   [
+    "ash white",
+    "#dedbd2"
+   ],
+   [
+    "devotion blue",
+    "#2b3ea8"
+   ],
+   [
+    "iron ring",
+    "#57534e"
+   ]
+  ],
+  "kit": "bare fists weighted with stacked plain iron wrist rings",
+  "variant": "iron-ringed fists",
+  "work": "Nature: clears nettles and thistles from the farm beds by hand and turns the soil for planting"
+ }
+]

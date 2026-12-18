@@ -1,0 +1,184 @@
+[
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-1",
+  "name": "Wolfkin tunnel-prop miner",
+  "archetypeFamily": "gentle giant",
+  "twist": "Once held up a collapsed roof for an hour on his shoulders, and his only question afterwards was whether everyone had eaten",
+  "personality": "Slow-spoken, patient and endlessly kind; shares his lunch before opening it and moves carefully around anyone smaller, which is everyone",
+  "expression": "warm, sleepy-eyed smile",
+  "face": "a broad wolf face with mole-grey fur, a pale grey muzzle and cheeks, a wide blunt nose, large soft ears that tip outward, thick gentle brows over warm hazel eyes, and a smudge of coal dust across the bridge of the nose; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "huge musclegut furry build, big muscles with a big round belly, massive sloping shoulders and thick arms, mole-grey fur with a pale grey furry chest and belly, faint coal dust on the forearms",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with work breeches",
+  "clothes": "bare furry chest and round belly, snug ochre wool work breeches sitting low under the belly, a thick coal-black leather belt with nothing hanging from it, coal-black leather knee guards and heavy boots, and a low rounded leather miner's helmet with a small candle-yellow lantern fixed to its brow",
+  "palette": [
+   [
+    "ochre",
+    "#c98a2c"
+   ],
+   [
+    "coal dust",
+    "#3a3836"
+   ],
+   [
+    "candle",
+    "#ffe9a8"
+   ]
+  ],
+  "kit": "a heavy broad-headed iron pick and a pair of short, stout timber pit props",
+  "variant": "heavy pick",
+  "work": "Mining: digs coal and sets the timber props that keep the coal seams safe",
+  "lowerGarment": "snug ochre wool work breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-2",
+  "name": "Wolfkin granite-breaker berserker",
+  "archetypeFamily": "berserker",
+  "twist": "Hums lullabies until the first hammer blow lands, then roars through solid granite red-eyed and comes back to himself mid-verse",
+  "personality": "Soft-spoken and dreamy between shifts, a thundering fury once the stone answers back; shyly offers to sweep up the rubble",
+  "expression": "dreamy half-lidded calm, a fang just showing",
+  "face": "a rugged wolf face with dark russet fur, a tan muzzle, a strong square jaw, one ear notched at the edge, a pale scar through the left brow, and heavy-lidded garnet-red eyes; a wild crimson-brown mane growing out of his crown fur, tumbling past his shoulders behind clear upright ears",
+  "body": "bara",
+  "bodyText": "powerful bara furry build with sculpted abs, a deep chest and enormous forearms, dark russet fur with a tan furry chest crossed by old pale scars",
+  "heightCm": 189,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with chains",
+  "clothes": "a short red-ochre hide loincloth hung from a low belt of heavy basalt-grey iron chain, bare scarred chest and bare thighs, quartz-white cloth wraps dusted with stone from wrist to elbow, matching wraps around the shins, and a single iron cuff on the upper arm",
+  "palette": [
+   [
+    "red ochre",
+    "#a63a24"
+   ],
+   [
+    "basalt",
+    "#42454d"
+   ],
+   [
+    "quartz",
+    "#e8e4ea"
+   ]
+  ],
+  "kit": "a massive double-headed rock hammer with a wrapped ash-wood haft",
+  "variant": "double-headed rock hammer",
+  "work": "Mining: breaks granite and ore-bearing rock into loads for the carts"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-3",
+  "name": "Wolfkin gem-cutter cynic",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Swears every diamond is only overpriced gravel, yet the finest stones keep going missing and turning up in widows' letterboxes",
+  "personality": "Dry, exact and unimpressed by riches or romance; blames clumsy bookkeeping whenever anyone thanks him for a gift",
+  "expression": "one brow raised, a faint wry smirk",
+  "face": "a handsome, narrow wolf face with smoky grey fur, a silver muzzle, a long straight nose, dark fur lining sharp amethyst-violet eyes, neat silver cheek ruffs, and tall pointed ears with one small amethyst stud; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "trim, well-cut hunk furry build with a firm chest, narrow waist and deft long-fingered paws, smoky grey fur with a silver furry chest",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted knit and leather vest",
+  "clothes": "a tight navy fine-knit roll-neck stretched over the chest and arms with the sleeves pushed to the elbow, a close-fitted navy leather vest with amethyst stitching and small cut-amethyst buttons, slim sand-coloured wool trousers, and polished navy ankle boots",
+  "palette": [
+   [
+    "navy",
+    "#25345c"
+   ],
+   [
+    "amethyst",
+    "#a06cd0"
+   ],
+   [
+    "sand",
+    "#d6c6a4"
+   ]
+  ],
+  "kit": "a fine steel gem chisel with a small brass mallet, and a brass eye loupe on a thin cord",
+  "variant": "gem chisel",
+  "work": "Mining: frees raw gems from the rock, then sorts and cuts them"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-4",
+  "name": "Wolfkin cave-in rescue foreman",
+  "archetypeFamily": "hot-blooded hero",
+  "twist": "Answers every cave-in by bellowing the buried men's names, and has worn out two shovels a month keeping his promise that nobody stays buried",
+  "personality": "Loud, fearless and first into any danger; makes impossible promises at the top of his voice and then digs until they are true",
+  "expression": "blazing eyes, wide fanged grin",
+  "face": "a bold young adult wolf face with rust-red fur, a cream muzzle, fierce dark brows, bright golden eyes, a small nick across the nose, one prominent fang, and alert forward-turned ears; upright flame-red hair spikes growing out of his crown fur between the ears, pushed up by a knotted headband",
+  "body": "bara",
+  "bodyText": "broad bara furry build with sculpted abs, a big square chest and rounded digger's shoulders, rust-red fur with a cream furry chest and stomach",
+  "heightCm": 184,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, sleeveless work jacket",
+  "clothes": "a waist-length sleeveless blaze-orange canvas jacket with brass buckles and a turned-up collar, worn wide open over a bare furry chest and abs, tight soot-black wool breeches, a plain brass-buckled belt with nothing hanging from it, a blaze-orange headband knotted at the back, soot-black fingerless gloves, and brass-capped boots",
+  "palette": [
+   [
+    "blaze orange",
+    "#f2641c"
+   ],
+   [
+    "soot",
+    "#222022"
+   ],
+   [
+    "brass",
+    "#c9a03f"
+   ]
+  ],
+  "kit": "a big broad-bladed iron shovel with a brass-bound grip, and a coil of thick rescue rope",
+  "variant": "big rescue shovel",
+  "work": "Mining: leads the ore-digging crew and clears fallen rock from blocked tunnels",
+  "lowerGarment": "tight soot-black wool breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "mining",
+  "job": "Mining (work skill)",
+  "id": "mining-5",
+  "name": "Wolfkin deep-shaft guardian",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Speaks twice a day, once to count the crew down and once to count them back up, and the two numbers have always matched",
+  "personality": "Silent, watchful and immovable; taps every beam in passing, trusts its sound over any man's word, and shows affection by standing closer",
+  "expression": "level, unreadable stare",
+  "face": "a stern, heavy-jawed wolf face with black-brown fur, a grey muzzle, high strong cheekbones, a straight scar down one cheek, deep-set pale teal eyes that catch the light, and thick upright ears with a bronze ring in one; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build with sculpted abs, a thick neck and slab-like chest and back, dense black-brown fur with a grey furry chest",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "riveted half-plate over a padded coat",
+  "clothes": "a riveted bronze breastplate shaped to his broad chest with heavy domed bronze shoulder plates, worn over a knee-length verdigris-green padded coat with a high closed collar, bronze mail sleeves, deep umber leather gauntlets, umber trousers, and bronze-plated boots",
+  "palette": [
+   [
+    "verdigris",
+    "#5aa391"
+   ],
+   [
+    "bronze",
+    "#96683a"
+   ],
+   [
+    "deep umber",
+    "#3b2a20"
+   ]
+  ],
+  "kit": "a long-hafted spiked war-pick with a bronze-bound head and a small flat tapping hammer on the back",
+  "variant": "spiked war-pick",
+  "work": "Mining: cuts ore from the deepest seams and tests the beams before each crew goes down"
+ }
+]

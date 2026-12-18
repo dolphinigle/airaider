@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-1",
+  "name": "Wolfkin mastiff houndmaster",
+  "archetypeFamily": "scary softie",
+  "twist": "Fearsome houndmaster whose one-eyed mastiff wears a pink ribbon he swears somebody else tied, though the same ribbon holds up his own hair",
+  "personality": "Growls at anyone who comes near, talks to his dog in a tiny soft voice, and goes rigid with embarrassment when overheard",
+  "expression": "menacing scowl, ears tipped back in embarrassment",
+  "face": "a rugged wolf face with dark brown-grey fur and a white muzzle crossed by three old claw scars, a notched left ear, heavy brows over deep-set amber eyes, one lower fang showing; coarse black hair swept back from his crown and tied in a stubby tail with a thin pink ribbon, ears clear",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders and thick arms, heavy pecs and sculpted abs, dark brown-grey fur with a white furry chest marked by pale scars, bushy dark tail",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "a harness of wide leash-red leather straps crossed over his bare scarred chest, with iron rings at the joins, a low-slung knee-length hound-grey hide kilt on a thick red belt, hound-grey leather wrist cuffs, bare furry legs and paws",
+  "palette": [
+   [
+    "leash red",
+    "#c0392b"
+   ],
+   [
+    "ribbon pink",
+    "#ffa7c4"
+   ],
+   [
+    "hound grey",
+    "#6a6e73"
+   ]
+  ],
+  "kit": "a huge grey one-eyed mastiff with a big ribbon-pink bow on its red collar, and a coiled red leather leash",
+  "variant": "one-eyed mastiff",
+  "work": "Animal handling: brushes, feeds and beds down the company's horses and hounds at the stables"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-2",
+  "name": "Wolfkin hawk falconer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Falconer who calls his scarred hawk a mere investment, yet carries her everywhere under his own cloak and has turned down a lord's fortune for her",
+  "personality": "Dry and unhurried, puts a price on every kindness he is caught doing, and feeds the hawk before himself",
+  "expression": "cool half-lidded look, one-sided smirk",
+  "face": "a lean, handsome wolf face with light silver fur, a clean white muzzle and white cheek ruffs, tall straight ears with slate-grey tips, narrow pale green eyes with dark rims, a thin nick across the bridge of his nose; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders tapering to a trim waist, firm chest and defined arms, light silver fur with a white furry chest, long silver tail with a slate tip",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "sleeveless leather lamellar",
+  "clothes": "a fitted sleeveless cuirass of chestnut leather lamellar laced with hawk-eye yellow cord, open at the throat over white chest fur, bare silver upper arms, one long chestnut falconry gauntlet on the left arm, a hip-length jade wool cloak with a yellow clasp, slim dark chestnut trousers and laced boots",
+  "palette": [
+   [
+    "cloak jade",
+    "#3f8a78"
+   ],
+   [
+    "lamellar chestnut",
+    "#7a3e22"
+   ],
+   [
+    "hawk-eye yellow",
+    "#edc531"
+   ]
+  ],
+  "kit": "a scarred grey hawk with bright yellow eyes and jade leather leg straps, and a small chestnut meat pouch at the belt",
+  "variant": "scarred grey hawk",
+  "work": "Survival: hunts hare and wildfowl with the hawk for the company's larder and brings back the hides"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-3",
+  "name": "Wolfkin snow-lynx sentry",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Snowbound sentry who lets his white lynx do all the talking, one yowl for a friend and two for a foe, and has never corrected her verdict",
+  "personality": "Answers with a nod or nothing at all, misses no movement, and quietly steps between a friend and the wind",
+  "expression": "calm, level stare, mouth closed",
+  "face": "a broad, noble wolf face with deep black fur, a soft grey muzzle and grey brow spots, thick rounded cheek ruffs, steady ice-violet eyes, a wide black nose; long dark charcoal hair growing out of his crown fur, gathered into one heavy braid over his shoulder and bound with a copper ring, ears standing clear through slits in his hood",
+  "body": "bear",
+  "bodyText": "bear furry build, huge and heavyset, barrel chest, thick arms and a solid broad belly, dense black fur with a grey furry chest, very full black tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "winter furs",
+  "clothes": "a long double-breasted coat of snow-white fur falling to the shins, closed with copper clasps and drawn in by a wide violet belt, a soft violet wool hood with a short shoulder cape, thick copper-brown mittens, tall white felt boots",
+  "palette": [
+   [
+    "snow fur",
+    "#f1f3f2"
+   ],
+   [
+    "hood violet",
+    "#7a56a8"
+   ],
+   [
+    "mitten copper",
+    "#b5652f"
+   ]
+  ],
+  "kit": "a large white snow lynx with black-tufted ears, pale violet eyes and a plain copper collar",
+  "variant": "white snow lynx",
+  "work": "Intimidation: trainer at the Training Pit, where his silent stare and the lynx's yowl keep the thralls in order"
+ },
+ {
+  "kind": "merc",
+  "group": "animal-companion",
+  "job": "Animal companion (Spirit fighting style)",
+  "id": "animal-companion-4",
+  "name": "Wolfkin novice wyvern handler",
+  "archetypeFamily": "earnest rookie",
+  "twist": "New wyvern handler with singed eyebrows who raised the runt nobody wanted and proudly counts every hiccup of smoke as nearly fire",
+  "personality": "Eager and tireless, reports each tiny wyvern milestone to whoever is nearest, and bounces back from every scorch with a grin",
+  "expression": "bright hopeful grin, ears pricked",
+  "face": "a handsome young adult wolf face with pale brown fur, a white muzzle smudged with soot, singed stubby eyebrows over wide spring-green eyes, a darker brown stripe down the nose, one ear flopping at the tip; ruffled sandy hair growing out of his crown fur, its ends singed dark and curling, falling between his ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, athletic and firm, strong shoulders, round pecs, narrow waist and powerful thighs, pale brown fur with a white furry chest, fluffy tail with a singed tip",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "short-legged one-piece riding hide with thigh-high boots",
+  "clothes": "a skintight one-piece riding suit of violet hide with short legs ending high on the thigh, fastened by a slanting row of wyvern-yellow enamelled clasps from left collarbone to right hip, a scooped neck showing white chest fur, the left arm bare, a thick padded scorched-tan guard covering the right arm from shoulder to wrist, a band of furry thigh bare above singed thigh-high tan hide boots with yellow cuffs",
+  "palette": [
+   [
+    "riding violet",
+    "#7f5fd0"
+   ],
+   [
+    "scorched tan",
+    "#b08050"
+   ],
+   [
+    "wyvern yellow",
+    "#f5d94e"
+   ]
+  ],
+  "kit": "a small bright yellow wyvern with oversized wings and a wisp of smoke at its nostrils, sized to perch on the padded arm guard, and a tan belt pouch of dried fish",
+  "variant": "small yellow wyvern",
+  "work": "Animal handling: feeds the goats and sheep, then milks and shears them at the pens"
+ }
+]

@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-1",
+  "name": "Wolfkin deserter dragoon",
+  "archetypeFamily": "bad boy",
+  "twist": "Burned his own wanted poster because he disliked the portrait, then posted a handsomer one",
+  "personality": "Vain, reckless and shameless; flirts with whoever is chasing him, breaks orders on principle, and never once leaves a friend behind",
+  "expression": "crooked fanged smirk, one brow raised",
+  "face": "a handsome wolf head with dark grey fur, a silver muzzle and silver cheek ruffs; rakish jet-black hair growing out of his crown fur, swept back and falling over one eye; sharp amber eyes, a nick in the left ear, one bone ring in the right ear, a strong square muzzle",
+  "body": "bara",
+  "bodyText": "bara furry build, huge shoulders and heavy pecs over sculpted abs, dark grey fur with a silver furry chest and stomach, thick arms, a long brushy dark grey tail",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "military",
+  "clothingSubtype": "open cavalry jacket over a bare chest",
+  "clothes": "a cropped dragoon-blue cavalry jacket with gold frogging and a turned-up collar, hanging open over his bare furry chest and abs and ending above the waist, tight red wool cavalry breeches with a gold side stripe, a plain black belt with nothing hanging from it, black knee-high riding boots",
+  "palette": [
+   [
+    "dragoon blue",
+    "#27489b"
+   ],
+   [
+    "breeches red",
+    "#c8323a"
+   ],
+   [
+    "frogging gold",
+    "#e5b84c"
+   ]
+  ],
+  "kit": "a matched pair of long flintlock horse pistols with dark walnut grips and brass butt caps",
+  "variant": "paired horse pistols",
+  "work": "Intimidation: trainer at the Training Pit, breaking in unruly new thralls with a grin and a low growl",
+  "lowerGarment": "tight red wool cavalry breeches with a gold side stripe"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-2",
+  "name": "Wolfkin blunderbuss night watchman",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Has seen it all and reported it all, been thanked for none of it, and still walks every round",
+  "personality": "Dry, unhurried and impossible to shock; expects the worst of everyone, grumbles through every alarm, and is always first to reach the trouble",
+  "expression": "heavy-lidded deadpan, one corner of the mouth tugged up",
+  "face": "a broad, ruggedly handsome wolf head with drab brown fur and a soft grey muzzle; short sleek fur over his crown, no head hair; half-closed golden eyes under thick dark brows, one ear tipped lazily sideways, full fluffy cheek ruffs, a blunt heavy jaw",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, drab brown fur with a grey furry chest and belly, massive forearms, a thick shaggy brown tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "buttoned coat straining over the belly",
+  "clothes": "a snug hip-length watch-brown wool coat, its brass buttons straining over his chest and round belly, with a lantern-yellow shirt peeking through the gaps, a chunky muffler-green knitted scarf wound around his neck, old dark brown trousers tight over thick thighs, a wide leather belt, scuffed ankle boots",
+  "palette": [
+   [
+    "watch brown",
+    "#6a5140"
+   ],
+   [
+    "lantern",
+    "#f4c25b"
+   ],
+   [
+    "muffler green",
+    "#5f8f86"
+   ]
+  ],
+  "kit": "a short, stout flintlock blunderbuss with a flared brass mouth, and a leather shot pouch at his belt",
+  "variant": "brass-mouthed blunderbuss",
+  "work": "Mining: hews coal on the late shift at the mine and hauls the full carts up"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-3",
+  "name": "Wolfkin precision musketeer",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "Logs wind, powder and excuses, and reloads in eleven heartbeats because twelve is slovenly",
+  "personality": "Crisp, exacting and merciless about sloppy work, hardest of all on himself; his rare nod of approval is worth more than a medal",
+  "expression": "cool level stare, chin lifted, faintly disapproving",
+  "face": "a sleek, fine-boned wolf head with pale grey fur and a clean white muzzle; short ash-blond hair growing out of his crown fur, combed into a crisp side parting; narrow ice-blue eyes, straight pale brows, tall perfectly upright ears, a long elegant muzzle",
+  "body": "hunk",
+  "bodyText": "hunk furry build, square shoulders, a firm chest and a trim narrow waist, smooth pale grey fur with a white furry chest, long strong legs, a neatly brushed pale grey tail",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "military",
+  "clothingSubtype": "fitted naval tailcoat, buttoned to the throat",
+  "clothes": "an immaculate naval-white tailcoat cut close to his chest and waist, buttoned up to a high stiff collar with teal piping and small epaulettes, a broad teal silk sash tied at the waist, fitted white breeches, polished brown knee-high boots, brown leather gloves and a brown cartridge belt worn crosswise over the chest",
+  "palette": [
+   [
+    "naval white",
+    "#f5f9fb"
+   ],
+   [
+    "sash teal",
+    "#0c7c84"
+   ],
+   [
+    "polish brown",
+    "#5b3320"
+   ]
+  ],
+  "kit": "a very long, slim flintlock precision musket with a polished dark stock and a fine brass peep sight",
+  "variant": "long precision musket",
+  "work": "Smithing: fits and files gun locks at the armoury, rejecting any spring a hair out of true"
+ },
+ {
+  "kind": "merc",
+  "group": "firearm",
+  "job": "Firearm (Ranged fighting style)",
+  "id": "firearm-4",
+  "name": "Wolfkin gun tycoon",
+  "archetypeFamily": "daddy",
+  "twist": "Tests every pistol himself, gives the best ones to novices, and calls it marketing",
+  "personality": "Generous, teasing and utterly sure of himself; spoils the whole company, haggles for sport, and turns protective the instant a customer bullies his people",
+  "expression": "warm knowing smile, twinkling half-lidded eyes",
+  "face": "a broad, handsome wolf head with glossy rich brown fur and a cream muzzle; a thick wavy mane-like head of darker brown hair growing out of his crown fur, combed back to the nape; twinkling honey-gold eyes, a small gold hoop in one ear, full cream cheek ruffs, a wide strong jaw",
+  "body": "bara",
+  "bodyText": "bara furry build, enormous rounded pecs and sculpted abs, broad back and heavy arms, rich brown fur with a plush cream furry chest and stomach, a big glossy brown tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "bare chest under a one-shouldered velvet half-cape",
+  "clothes": "a heavy bottle-green velvet half-cape with a quilted port-wine lining, draped over the left shoulder to the hip and held by a thick gold chain slung across his bare cream furry chest, the right shoulder, both pecs and abs bare, fitted tycoon-gold satin trousers with a broad pleated port-wine waistband, short port-wine leather gloves, polished port-wine riding boots",
+  "palette": [
+   [
+    "bottle velvet",
+    "#12583f"
+   ],
+   [
+    "tycoon gold",
+    "#d9b03c"
+   ],
+   [
+    "port wine",
+    "#5a1230"
+   ]
+  ],
+  "kit": "a gleaming flintlock pepperbox pistol with a cluster of six short barrels, engraved all over with curling vines, and a pearl grip",
+  "variant": "engraved pepperbox pistol",
+  "work": "Negotiation: trader who brokers the company's arms and supply deals at the market, charming suppliers down to a fair price"
+ }
+]

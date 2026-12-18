@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-1",
+  "name": "Wolfkin mirror magician",
+  "archetypeFamily": "smiling schemer",
+  "twist": "Shows you what you want in his mirrors, notes it down, and sells it to you later",
+  "personality": "Warm, attentive and endlessly agreeable; he remembers every wish you let slip and has a price ready for each",
+  "expression": "soft closed-mouth smile, narrowed knowing eyes",
+  "face": "wolf head with silver-fawn fur, a white muzzle and white cheeks, a long elegant muzzle, slim upright ears with pale inner fur, narrow teal eyes under fine dark lids; smooth pale-brown hair growing out of his crown fur, parted in the centre and falling to his jaw, ears clear",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, broad shoulders and a trim waist, sleek silver-fawn fur with a white furry chest",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "high-collared robe",
+  "clothes": "long mirror-silver robe with a stiff high collar, closed down the front and falling straight to the ankles, wide cuffs turned back to show secret-teal lining, a broad teal sash at the waist, three round mirrored brooches down the chest edged in soft coral enamel, slim teal gloves, soft grey boots",
+  "palette": [
+   [
+    "mirror silver",
+    "#cdd5db"
+   ],
+   [
+    "secret teal",
+    "#25616a"
+   ],
+   [
+    "soft coral",
+    "#f39a8b"
+   ]
+  ],
+  "kit": "five small silver-framed hand mirrors floating in orbit around him, their glass filled with plain teal light, and a slim coral-bound notebook with a blank cover",
+  "variant": "orbiting hand mirrors",
+  "work": "Negotiation: brokers deals at the trading house, matching each buyer to the thing they secretly want"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-2",
+  "name": "Wolfkin card mage trickster",
+  "archetypeFamily": "sly rogue",
+  "twist": "His aces explode and his jokers flirt, and he always leaves the loser one free escape card",
+  "personality": "Quick, flirtatious and shameless at cheating; he likes a good loser far too much to ruin one",
+  "expression": "crooked grin with one fang showing, one brow raised",
+  "face": "wolf head with russet fur, black ears, a cream muzzle and throat, bright green eyes with black-rimmed lids, a small nick in the left ear, a gold stud in the right; tousled black hair growing out of his crown fur, falling between his ears, one picture card tucked behind the right ear",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, defined chest and abs, strong forearms, russet fur with a cream furry chest and stomach",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "short ruby satin waistcoat worn open over a bare furry chest with no shirt, gaming-green silk lapels and back, a loose green neck ribbon, ruby garters around bare upper arms, fitted cream wool trousers with thin green stripes, a plain black belt with nothing hanging from it, polished black ankle boots",
+  "palette": [
+   [
+    "ruby waistcoat",
+    "#d4145a"
+   ],
+   [
+    "stripe cream",
+    "#f7ead0"
+   ],
+   [
+    "gaming green",
+    "#17804a"
+   ]
+  ],
+  "kit": "a deck of enchanted playing cards with painted pictures and no writing, a few of them floating with ruby sparks at their edges",
+  "variant": "enchanted playing cards",
+  "work": "Roguery: charms guests at the Salon's card tables as its favourite courtier",
+  "lowerGarment": "fitted cream wool trousers with thin green stripes"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-3",
+  "name": "Wolfkin hurdy-gurdy music mage",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "Lost track of his oldest friend on the road, and plays their old tune in every town in case it is heard",
+  "personality": "Trusting, gentle and easily moved; he thanks every listener and believes the next town will be the one",
+  "expression": "shy hopeful smile, shining eyes",
+  "face": "wolf head with light brown fur, a cream muzzle and full cream cheeks, a broad short muzzle with a big dark nose, large warm violet eyes, soft ears that tip outward; long fluffy brown hair growing out of his crown fur, its fringe sweeping low over one eye, ears clear",
+  "body": "bear",
+  "bodyText": "big bear furry build, heavy round shoulders, thick arms, a wide chest and a solid soft belly, plush light brown fur with a cream chest",
+  "heightCm": 193,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "knit straining over chest and belly",
+  "clothes": "snug seafoam wool pullover stretched over his big chest, arms and belly, its ribbed hem sewn with small round gold bells, sleeves pushed up over furry forearms, tight memory-violet wool trousers with seafoam patches at the knees and thigh, a braided gold cord belt, worn brown leather boots",
+  "palette": [
+   [
+    "pullover seafoam",
+    "#6fc3a9"
+   ],
+   [
+    "bell gold",
+    "#f0c648"
+   ],
+   [
+    "memory violet",
+    "#6d5ba8"
+   ]
+  ],
+  "kit": "an enchanted hurdy-gurdy of honey-coloured wood with a gold crank and a violet strap, soft ribbons of golden light rising from its strings",
+  "variant": "enchanted hurdy-gurdy",
+  "work": "Artistry: plays songs and dance tunes for the evening crowd in the performance hall"
+ },
+ {
+  "kind": "merc",
+  "group": "magic-unorthodox",
+  "job": "Unorthodox (Magic fighting style: a strange weapon or school)",
+  "id": "magic-unorthodox-4",
+  "name": "Wolfkin living-ink mage",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Draws his monsters as tired as he is, and they slouch into battle sighing and win anyway",
+  "personality": "Dry, unhurried and impossible to impress; he expects the worst, paints it, and complains about the brushwork",
+  "expression": "heavy-lidded deadpan stare, one corner of the mouth pulled down",
+  "face": "wolf head with clean white fur, ears solid ink-black as if dipped, a strong square muzzle with a black nose, half-lidded vermilion eyes with smudged black fur beneath them, a single ink fleck on one cheek, thick white cheek ruffs; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge chest and shoulders, sculpted abs, thick arms, short white fur with ink-black paws fading up the forearms",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped cloth",
+  "clothes": "paper-white cloth wound skintight around his torso in crossing bands that trace the chest and abs, splashed with black ink, tight black sleeves from shoulder to wrist, a broad vermilion cord tied firmly around the waist, skintight black trousers with white cloth wraps from knee to ankle, black split-toed cloth shoes",
+  "palette": [
+   [
+    "splash ink",
+    "#11141c"
+   ],
+   [
+    "wrapped paper",
+    "#ece6d8"
+   ],
+   [
+    "stamp vermilion",
+    "#e34a2d"
+   ]
+  ],
+  "kit": "a huge shoulder-high ink brush with a black lacquered shaft and vermilion binding, a round ink pot, and one dog-sized droopy-eyed beast of living black ink",
+  "variant": "giant living-ink brush",
+  "work": "Lore: copies and illustrates old books as a scribe in the library"
+ }
+]

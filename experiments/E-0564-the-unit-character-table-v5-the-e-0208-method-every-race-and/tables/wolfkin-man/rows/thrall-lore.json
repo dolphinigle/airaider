@@ -1,0 +1,223 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-1",
+  "name": "Wolfkin star-reader thrall",
+  "archetypeFamily": "ancient sage",
+  "twist": "Foresaw his own capture in the stars, packed early, and forgives each slaver by name while correcting their calendar",
+  "personality": "Unhurried and kindly amused; answers questions a moment before they are asked and bears no grudge at all",
+  "expression": "serene, half-lidded eyes, a small knowing smile",
+  "face": "an ageless, handsome adult wolf face with peach-grey fur, a paler cream-grey muzzle, long white brows and a thick white neck ruff; calm silver-blue eyes, a long straight muzzle, tall upright ears with white tips; floor-grazing white hair growing out of his crown fur, drawn back between the ears into one heavy braid",
+  "body": "bara",
+  "bodyText": "bara furry build, broad heavy shoulders and deep pecs, sculpted abs, thick arms, peach-grey fur with a white ruff and a cream-grey chest, a long brushed tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "scholar's long robe",
+  "clothes": "a floor-length faded night-blue scholar's robe with very wide sleeves, threadbare at the elbows and hem, small star patterns darned across the shoulders and cuffs in silver thread, closed at the chest and tied with a frayed silver-grey cloth sash, worn cloth foot wraps beneath; only his neck, paws and tail show",
+  "palette": [
+   [
+    "faded night blue",
+    "#3f4868"
+   ],
+   [
+    "darning silver",
+    "#b3b8c0"
+   ],
+   [
+    "peach-grey fur",
+    "#bda394"
+   ]
+  ],
+  "kit": "a palm-wide brass astrolabe, its rings engraved with tiny stars and moons",
+  "variant": "brass astrolabe",
+  "work": "Lore: scribe who keeps the calendar and star charts",
+  "disposition": "Serene",
+  "before": "Read the stars for a mountain observatory and set the feast days for every valley below it",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears one hinged collar of rough dark iron close round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a brass astrolabe",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-2",
+  "name": "Wolfkin mapmaker thrall",
+  "archetypeFamily": "genius scientist",
+  "twist": "Maps places that cannot exist, and escapes only as far as the library's locked third floor",
+  "personality": "Brilliant, sleepless and single-minded; forgets meals, guards and his own chain whenever a blank space on a map bothers him",
+  "expression": "wide bright stare, a crooked, feverish grin",
+  "face": "a sharp, foxy-slim adult wolf face with cinnamon fur, a pale sand muzzle and throat, and a smear of ink along one cheek; intense amber-gold eyes with faint dark rims, a narrow muzzle, one ear bent at the tip; an explosive mass of dark-teal curls bursting from his crown fur and falling between and behind the ears, one curl over his brow",
+  "body": "slender",
+  "bodyText": "slender furry build, narrow waist, long limbs and lightly toned arms, cinnamon fur with a pale sand chest, ink-dark fur from paws to mid-forearm, a thin quick tail",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long loose tunic of undyed linen to mid-thigh, blotched all over with ink-blue stains and frayed at the hem, its oversized sleeves knotted up above the elbows, over drooping dull ink-blue trousers torn off at the shin; forearms, shins and bare paws show",
+  "palette": [
+   [
+    "blotched linen",
+    "#c6bb9c"
+   ],
+   [
+    "ink blue",
+    "#3b4660"
+   ],
+   [
+    "cinnamon fur",
+    "#b56a3c"
+   ]
+  ],
+  "kit": "a small wooden drawing board holding a half-drawn coastline map of pictures only, a grey quill tucked under its cord",
+  "variant": "quill, drawing board",
+  "work": "Lore: scribe who copies and mends the maps",
+  "disposition": "Obsessive",
+  "before": "Drew maps for a royal survey until he charted an island nobody could find and refused to erase it",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "He wears a rough dark iron cuff on his left ankle and another on his right ankle, joined by a short iron chain, and a flat rawhide collar with a smooth plain front.",
+  "jobPiece": "a small drawing board with a quill under its cord",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-3",
+  "name": "Wolfkin storyteller thrall",
+  "archetypeFamily": "hero otaku",
+  "twist": "Narrates his captivity as chapter one of his own legend and has already picked the rescuer's best lines",
+  "personality": "Breathless, warm and theatrical; does every voice, gasps at his own plot twists and casts the guards as villains to their faces",
+  "expression": "sparkling eyes, a grand open-mouthed grin",
+  "face": "a handsome young adult wolf face with grey-brown fur, cream cheeks and muzzle, and a cream stripe up the brow; big bright leaf-green eyes, strong expressive brows, a square jaw, one notched ear; thick ginger hair growing out of his crown fur in a heroic swept-up wave, clear of both ears",
+  "body": "hunk",
+  "bodyText": "hunk furry build, wide shoulders tapering to a trim waist, firm pecs and clear abs, grey-brown fur with a cream chest and stomach, a full bushy tail",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, storyteller's cape",
+  "clothes": "a faded crimson waist-length storyteller's cape with a tattered hem and a high turned collar, pinned at one shoulder with a tarnished gold clasp and thrown wide over his bare chest and stomach, tight worn-tan hose patched at both knees, a plain rope belt, scuffed soft ankle boots of cracked hide",
+  "palette": [
+   [
+    "faded crimson",
+    "#a34048"
+   ],
+   [
+    "worn tan",
+    "#b59568"
+   ],
+   [
+    "hero's gold",
+    "#e0b63c"
+   ]
+  ],
+  "kit": "a thick, dog-eared storybook with a painted knight and dragon on its cover and no lettering",
+  "variant": "illustrated storybook",
+  "work": "Lore: barkeep who tells tales over the counter",
+  "disposition": "Dramatic",
+  "before": "Apprenticed to a travelling storyteller, carrying the books and secretly improving every ending",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears a single rough cord knotted round his left wrist.",
+  "jobPiece": "an illustrated storybook",
+  "keepsake": "a tiny gilt knight figurine on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-4",
+  "name": "Wolfkin book-censor thrall",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Read every banned book in the realm, found none worth the fire, and now slyly recommends the worst of them",
+  "personality": "Dry, slow and unshockable; expects little from anybody and is privately pleased when a reader laughs",
+  "expression": "heavy-lidded, one brow raised, a weary half-smirk",
+  "face": "a broad, ruggedly handsome adult wolf face with mud-brown fur, a cream muzzle and chin, and darker brown rings round the eyes; tired honey-brown eyes, a blunt wide muzzle, thick cheek ruffs, a small old singe mark on one ear; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, heavy pecs, thick forearms, mud-brown fur with a cream chest and belly, a short thick tail",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a singed-grey scholar's blouse held by one last button at the throat and parting below it like a pair of curtains over his bare chest and big round belly, with very full long sleeves gathered into charred cuffs and a scorched hem ending at the waist; snug full-length parchment-coloured wool trousers with neat square patches of blank vellum on both thighs, a flat plain waistband under the belly; parchment cloth foot wraps",
+  "palette": [
+   [
+    "singed grey",
+    "#77736d"
+   ],
+   [
+    "parchment",
+    "#cdb98c"
+   ],
+   [
+    "mud-brown fur",
+    "#73573f"
+   ]
+  ],
+  "kit": "a stack of four old books with cracked blank covers and charred corners, tied with string",
+  "variant": "scorched book stack",
+  "work": "Lore: curator who sorts, shelves and lends the books",
+  "disposition": "Resigned",
+  "before": "Served as a crown censor who judged books for burning, until he was caught hiding them instead",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "middle",
+  "restraint": "He wears a thick rawhide cuff on his left wrist and another on his right wrist, joined by a short length of rough rope.",
+  "jobPiece": "a tied stack of old books",
+  "keepsake": "",
+  "lowerGarment": "snug full-length parchment-coloured wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-lore",
+  "job": "Lore (top skill of a thrall)",
+  "id": "thrall-lore-5",
+  "name": "Wolfkin bell-tower hermit thrall",
+  "archetypeFamily": "gentle giant",
+  "twist": "Learned to read from gravestones, knows hundreds of strangers' names by heart, and cannot say one line aloud without blushing",
+  "personality": "Soft-spoken and careful with everything he touches; hides behind his bangs, then leaves the perfect book where someone will find it",
+  "expression": "bashful sidelong glance, deep mauve blush, a tiny smile",
+  "face": "a big, gentle adult wolf face with cream-white fur, a caramel patch round one eye and another over the opposite ear, and a mauve blush showing through the cheeks; round dark-violet eyes, a broad soft muzzle, a pink-brown nose, large ears folding slightly outward; heavy straight caramel bangs growing out of his crown fur and covering both brows, the hair short behind the ears",
+  "body": "bara",
+  "bodyText": "bara furry build, enormous shoulders, massive pecs and sculpted abs, huge rope-puller's arms, cream-white fur with caramel patches on one shoulder and hip, a great fluffy tail",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a dull-mauve hip-length tunic with short frayed sleeves, stretched close over his chest and arms and belted snug with twisted cord, close-fitting sackcloth trousers with square mauve patches at the knees, strips of sackcloth wrapped round his palms and fingers, bare paws",
+  "palette": [
+   [
+    "dull mauve",
+    "#8b7384"
+   ],
+   [
+    "sackcloth",
+    "#b09d78"
+   ],
+   [
+    "cream-white fur",
+    "#efe6d2"
+   ]
+  ],
+  "kit": "a long-handled feather duster of soft grey plumes",
+  "variant": "feather duster",
+  "work": "Lore: curator who dusts and tends the archive shelves",
+  "disposition": "Shy",
+  "before": "Lived alone in an old bell tower, ringing the hours and tending the graves below",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a feather duster",
+  "keepsake": "a dented little bronze hand bell tied at his hip"
+ }
+]

@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-1",
+  "name": "Wolfkin pit-brawler scrapper",
+  "archetypeFamily": "bad boy",
+  "twist": "Thrown out of every honest fighting ring for biting, he wins dirty, grins about it, then buys the loser a drink and means it",
+  "personality": "Cocky, rowdy and quick to bare his teeth; breaks rules for sport but has never left a packmate behind",
+  "expression": "crooked fanged smirk",
+  "face": "a wolf's head with slate-grey fur, a silver-white muzzle and cheeks, a nicked left ear with two bone rings, a scar across the bridge of the muzzle and bright yellow eyes; a black mohawk crest of hair growing out of his crown fur, swept back between the ears",
+  "body": "hunk",
+  "bodyText": "hunky furry build with broad shoulders, defined abs and a tapered waist, slate-grey fur with a silver-white furry chest and belly, a thick grey tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "strap harness over a bare torso",
+  "clothes": "a black hide strap harness crossing his bare furry chest with bone toggles, close-fitting crimson wool breeches torn at the knees, a wide black belt with a bone buckle, crimson cloth wraps on both forearms that leave the clawed hands bare, black foot wraps",
+  "palette": [
+   [
+    "crimson",
+    "#b01e2e"
+   ],
+   [
+    "black hide",
+    "#1d1b1e"
+   ],
+   [
+    "bone",
+    "#e3d8bf"
+   ]
+  ],
+  "kit": "his own long black claws and bared fangs, with a carved bone ring on each thumb",
+  "variant": "claws and fangs",
+  "work": "Intimidation: trainer at the Training Pit, where he snarls the fight into recruits and the laziness out of them"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-2",
+  "name": "Wolfkin silver-claw hunter",
+  "archetypeFamily": "kuudere",
+  "twist": "His face has never once given him away, but his tail wags fiercely whenever somebody says he did well, and he blames the wind",
+  "personality": "Cool, precise and sparing with words; finishes a hunt without a sound, then lingers nearby until someone praises it",
+  "expression": "cool blank stare, ears pricked",
+  "face": "a wolf's head with snow-white fur, a slim elegant muzzle, pale blue-grey fur on the ears and down the nape, narrow violet eyes with long white lashes and a small dark plum nose; straight chin-length ice-blue hair growing out of his crown fur, falling over his right eye and parting cleanly around the tall ears",
+  "body": "slender",
+  "bodyText": "slender furry build with a narrow waist, long legs and lithe toned arms, white fur with a pale blue-grey back, a soft white furry chest, a very full fluffy white tail with a blue-grey tip",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "wrapped and laced hide",
+  "clothes": "a sleeveless high-necked top of glacier-blue hide wrapped close around his chest and waist, laced down both sides in shadow plum with slivers of white fur showing between the laces, matching glacier-blue hide leggings fitted to every line, separate shadow-plum sleeves from the upper arm to the knuckles that leave the shoulders and clawed fingers bare, a long soft heather-pink knitted scarf wound twice around his neck with both ends trailing down his back, soft plum hide ankle boots",
+  "palette": [
+   [
+    "glacier",
+    "#8fb8d6"
+   ],
+   [
+    "scarf heather pink",
+    "#d99ad0"
+   ],
+   [
+    "shadow plum",
+    "#3d2a4f"
+   ]
+  ],
+  "kit": "his own slim curved claws, each tipped with a fitted point of polished silver",
+  "variant": "silver-tipped claws",
+  "work": "Tailoring: cutter and seamster at the tailor's workshop, slicing cloth to the line with one claw and sewing the company's winter scarves"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-3",
+  "name": "Wolfkin iron-mantled berserker",
+  "archetypeFamily": "berserker",
+  "twist": "A hedge witch took his fear as payment for his brother's cure, and nothing inside him has said stop since",
+  "personality": "Blunt, calm and eerily curious; he asks friends whether a thing is dangerous, thanks them for the answer, and walks into it anyway, laughing low once the claws are out",
+  "expression": "unblinking heavy-lidded stare, a faint fanged smile",
+  "face": "a wolf's head with jet-black fur, a heavy square muzzle in dark blood-brown, strong brows, burning orange eyes, one long lower fang showing over the lip and a torn right ear; a ragged white mane of hair growing out of his crown fur, falling in rough locks behind the ears to his shoulders",
+  "body": "bara",
+  "bodyText": "massive bara furry build with huge shoulders, a deep chest, sculpted abs and thick forearms, black fur with a blood-brown furry chest, a heavy ragged black tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "barbarian plate, fur and chain",
+  "clothes": "a pair of huge cracked plum-iron shoulder plates with ember-orange enamel along the cracks, a shaggy moonlight-blue wolf-pelt mantle held by two heavy iron chains across his bare blood-brown chest, a broad plum-iron waist guard over fitted charcoal wool trousers, ember-orange cloth wound around both forearms above the bare clawed hands, plum-iron knee plates and heavy steel boots with hooked steel claws at the toes",
+  "palette": [
+   [
+    "plum iron",
+    "#5c3a5e"
+   ],
+   [
+    "forge ember",
+    "#d9752a"
+   ],
+   [
+    "moonlight blue",
+    "#a9c1e6"
+   ]
+  ],
+  "kit": "his own thick hooked claws, filed to a bright edge, and a crushing bite",
+  "variant": "hooked claws, bite",
+  "work": "Smithing: striker at his brother's forge, beating out plough blades and armour plates while his brother reminds him which end is hot"
+ },
+ {
+  "kind": "merc",
+  "group": "melee-natural-or-beast",
+  "job": "Natural weapons (Melee fighting style)",
+  "id": "melee-natural-or-beast-4",
+  "name": "Wolfkin big-hearted bruiser",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "He honestly believes every battle is rough play that got a bit loud, and goes round afterwards helping up everyone he flattened",
+  "personality": "Warm, trusting and endlessly cuddly; hugs first, charges second, and cannot understand why the enemy never wants another round",
+  "expression": "wide, open-hearted smile",
+  "face": "a wolf's head with fluffy cinnamon-brown fur, a broad cream muzzle and round cream cheek ruffs, soft ears that flop at the tips, big warm honey-brown eyes, two cream brow spots and a wide black nose; short sleek fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big heavy-set bear furry build with a broad barrel chest, thick arms and a solid soft middle, cinnamon-brown fur with a deep fluffy cream furry chest and belly, oversized paws and a bushy brown tail",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, undersized knitted pullover",
+  "clothes": "a leaf-green knitted wool pullover several sizes too small, ridden up above his bare fluffy cream belly, its wide scooped neck spilling cream chest fur and its stretched sleeves stopping at the elbow, thick poppy-red blanket stitching round every edge, snug tan wool breeches rolled at the knee, a plain brown leather belt with nothing hanging from it, bare calves and bare paws",
+  "palette": [
+   [
+    "leaf vest",
+    "#58b368"
+   ],
+   [
+    "breeches tan",
+    "#cda678"
+   ],
+   [
+    "poppy",
+    "#f0513c"
+   ]
+  ],
+  "kit": "his own heavy padded paws with short blunt claws, and the full weight of his shoulders",
+  "variant": "heavy paws, shoulder",
+  "work": "Nature: farmhand at the farm, turning the vegetable beds with his bare paws and carrying in the pumpkin harvest",
+  "lowerGarment": "snug tan wool breeches rolled at the knee"
+ }
+]

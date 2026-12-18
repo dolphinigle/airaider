@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-1",
+  "name": "Wolfkin ageless royal archivist",
+  "archetypeFamily": "ancient sage",
+  "twist": "Lost count of his age at three hundred and forgets every name, yet recalls what each dead king ordered for lunch",
+  "personality": "Unhurried, warm and slyly funny; calls everyone by the wrong name with total confidence, then settles an argument with a detail only an eyewitness could know",
+  "expression": "serene, knowing half-smile",
+  "face": "a handsome, ageless wolf face with dusty silver fur, a white muzzle and white brow marks; calm pale-gold eyes under heavy lids, a long noble muzzle, one notched ear; a flowing white mane-like head of hair growing out of his crown fur to his chest, falling behind clear upright ears, two front locks held in carved bone clasps",
+  "body": "bara",
+  "bodyText": "massive bara furry build, broad shoulders, heavy pecs and sculpted abs, dusty silver fur with a white furry chest, thick silver tail",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered scholar's robes with a mantle",
+  "clothes": "layered floor-length midnight-green wool robes with wide sleeves, crossed high at the neck over an old-rose under-robe, a broad old-rose sash, and a heavy green shoulder mantle embroidered with gold stars; only his head, hands and tail show",
+  "palette": [
+   [
+    "archive green",
+    "#234f48"
+   ],
+   [
+    "star gold",
+    "#e3c565"
+   ],
+   [
+    "old rose",
+    "#b97a7d"
+   ]
+  ],
+  "kit": "a huge leather-bound tome with a blank cover on a gold belt chain, and a palm-sized brass star lens",
+  "variant": "chained tome",
+  "work": "Lore: curator of the archive, dating relics and sorting old royal records"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-2",
+  "name": "Wolfkin bashful giant librarian",
+  "archetypeFamily": "gentle giant",
+  "twist": "Ducks under every doorway, knows every love story on the shelves, and blushes when asked which one is best",
+  "personality": "Soft-spoken and endlessly patient; handles old pages like baby birds, and slips a romance into the pile of anyone who looks lonely",
+  "expression": "shy, blushing smile, eyes glancing aside",
+  "face": "a broad, sweet wolf face with ash-brown fur, a cream muzzle and cream cheeks warm with a blush; big dark-brown eyes behind round brass reading glasses, a wide soft nose, large ears that tip outward; soft dark-brown hair growing out of his crown fur, a loose fringe falling over the top of his glasses",
+  "body": "bear",
+  "bodyText": "huge, heavy bear furry build, thick arms, broad soft chest and solid round middle, plush ash-brown fur with a cream furry chest, big fluffy tail",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "uniform, plain",
+  "clothingSubtype": "librarian's long coat",
+  "clothes": "a long rosewood-red wool librarian's coat, roomy and buttoned to the chest, over a lamp-cream shirt with a soft bow at the collar, ledger-blue cloth sleeve-guards from wrist to elbow, roomy cream trousers and brown felt-soled shoes; fully covered, his bulk filling the coat",
+  "palette": [
+   [
+    "coat rosewood",
+    "#9c4a52"
+   ],
+   [
+    "ledger blue",
+    "#6f8fc0"
+   ],
+   [
+    "lamp cream",
+    "#ffe6b8"
+   ]
+  ],
+  "kit": "a strapped stack of cloth-bound books with blank covers and a blue ribbon bookmark",
+  "variant": "strapped book stack",
+  "work": "Lore: librarian, lending, shelving and mending the company's books"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-3",
+  "name": "Wolfkin reclusive riddle scholar",
+  "archetypeFamily": "genius scientist",
+  "twist": "Deciphered a dead language without leaving his bed, and turns visitors away unless they bring a better riddle",
+  "personality": "Brilliant, drowsy and blunt; ignores small talk completely, then lights up and talks until dawn when a puzzle finally beats him",
+  "expression": "sleepy, sharp-eyed smirk",
+  "face": "a fine-boned, pretty wolf face with pale grey fur and a white muzzle; narrow lemon-yellow eyes with faint shadows beneath them, long lashes, a slim muzzle, one ear folded at the tip; long uncombed pale-blue hair growing out of his crown fur past his shoulders, stray strands between his ears and a loose lock beside one eye",
+  "body": "slender",
+  "bodyText": "slender furry build, narrow waist, long limbs and elegant hands, silky pale grey fur with a white furry chest, long feathery tail",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "oversized house robe with a shawl",
+  "clothes": "an oversized lilac wool house robe wrapped closed to the collarbone, its sleeves falling past his knuckles, loosely tied with a lemon cord, a thick soot-brown blanket worn as a shawl with lemon fringe, loose soot-brown trousers and soft lemon slippers; only his throat and fingertips show",
+  "palette": [
+   [
+    "lilac",
+    "#c3a6e1"
+   ],
+   [
+    "soot brown",
+    "#4a3b38"
+   ],
+   [
+    "lemon",
+    "#f7ee8c"
+   ]
+  ],
+  "kit": "two small clay tablets pressed with wedge-shaped marks and a horn-handled magnifying lens",
+  "variant": "clay tablets",
+  "work": "Lore: scribe and translator, deciphering old tablets and copying them out"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-4",
+  "name": "Wolfkin tin-armoured ballad collector",
+  "archetypeFamily": "hero otaku",
+  "twist": "Hammered his tourney armour from kitchen tins, recites every famous duel blow by blow, and trembles when a real hero says hello",
+  "personality": "Breathless, generous and impossible to stop; corrects the ballads' mistakes, guards his painted knights with his life, and is braver than he thinks",
+  "expression": "starry-eyed, beaming grin with flushed cheeks",
+  "face": "a round, charming adult wolf face with golden-brown fur, full white cheeks and a short white muzzle; bright green eyes, thick expressive brows, a small nick in one ear; a glossy bowl-shaped mop of chestnut hair growing out of his crown fur, its fringe just above his brows and his ears standing clear",
+  "body": "chubby",
+  "bodyText": "chubby furry build, a big soft belly, full cheeks, round arms, little visible muscle, fluffy golden-brown fur with a white furry chest and belly, bushy tail",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "home-made tourney half-plate over a tunic",
+  "clothes": "a home-made tourney half-plate of hammered grey-green kitchen tin, with a rounded breastplate, pot-lid shoulder guards and baking-tin shin guards, strapped over a thigh-length quilted tourney-green tunic and green hose, bright pink favour ribbons tied at both arms and the belt; his soft belly rounds out the tunic below the breastplate",
+  "palette": [
+   [
+    "kitchen tin",
+    "#a9b0a0"
+   ],
+   [
+    "favour pink",
+    "#ff6f91"
+   ],
+   [
+    "tourney green",
+    "#2faa4f"
+   ]
+  ],
+  "kit": "a long leather ballad-scroll case with a pink tassel, and a belt box of thumb-sized painted wooden knights",
+  "variant": "ballad scroll case",
+  "work": "Lore: ballad scribe, gathering heroes' tales and recording the company's battles"
+ },
+ {
+  "kind": "merc",
+  "group": "lore",
+  "job": "Lore (work skill)",
+  "id": "lore-5",
+  "name": "Wolfkin deadpan tavern keeper",
+  "archetypeFamily": "jaded cynic",
+  "twist": "Has heard every tragic backstory twice, charges extra for the third telling, and waters the drinks of anyone about to do something foolish",
+  "personality": "Dry, unshockable and quietly magnetic; predicts the end of your story before you reach it, and never forgets a face, a debt or a secret",
+  "expression": "flat, amused stare, one brow raised",
+  "face": "a lean, ruggedly handsome wolf face with dark sable fur and a grey muzzle; half-lidded whisky-amber eyes, a strong square jaw, a thin pale scar through one brow, a small brass ring in the left ear; short sleek fur over his crown, no head hair, with sharp dark cheek ruffs",
+  "body": "hunk",
+  "bodyText": "muscular hunk furry build, firm pecs, defined abs and strong forearms, sleek dark sable fur with a grey furry chest, low dark tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, half-open shirt with a bar apron",
+  "clothes": "a fitted charcoal linen shirt unbuttoned to the waist over a bare grey furry chest, sleeves rolled above the elbows, a long bottle-green bar apron tied at the hips down to the shins, slim charcoal trousers, a whisky-brown leather belt and matching boots",
+  "palette": [
+   [
+    "bar charcoal",
+    "#3c3c40"
+   ],
+   [
+    "whisky",
+    "#c4761f"
+   ],
+   [
+    "bottle green",
+    "#2b6b4a"
+   ]
+  ],
+  "kit": "a lidded copper shaker cup and a folded green bar rag",
+  "variant": "copper shaker cup",
+  "work": "Lore: barkeep of the tavern, mixing drinks and gathering rumours and old tales from its guests"
+ }
+]

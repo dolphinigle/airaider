@@ -1,0 +1,225 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-1",
+  "name": "Wolfkin glacier-guide thrall",
+  "archetypeFamily": "old hand",
+  "twist": "Guided three generations of one valley over the glacier; now teaches thralls to find water, tie knots and, quietly, pick out the north star",
+  "personality": "Patient and dry-humoured, wastes no strength, has a trick for every hardship and shares it without being asked",
+  "expression": "steady half-smile, calm narrowed eyes",
+  "face": "a broad, handsome adult wolf face in its prime, dark grey fur with a pale silver muzzle and a very thick snow-white ruff round the jaw and neck; long black hair growing out of his crown fur in several trail braids tied with cord, falling behind his upright ears; warm amber eyes, heavy straight brows, a small nick in the left ear",
+  "body": "bear",
+  "bodyText": "bear furry build, huge rounded shoulders, thick arms and a solid heavy belly, dark grey fur with a deep snow-white furry chest",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a torn weathered-brown hide vest edged with matted snow-grey fur, sleeveless and hanging open over his bare furry chest and belly, with snug rough snow-grey wool trousers patched at the knees and frayed at the ankles",
+  "palette": [
+   [
+    "weathered hide",
+    "#8c6c4c"
+   ],
+   [
+    "snow grey",
+    "#b9bab6"
+   ],
+   [
+    "rope orange",
+    "#d8752c"
+   ]
+  ],
+  "kit": "a bundle of cord snare lines wound round a few sharpened wooden stakes",
+  "variant": "snare lines",
+  "work": "Survival: traps small game for meat and hides, and teaches the other thralls to set the lines",
+  "disposition": "Enduring",
+  "before": "The mountain guide every caravan asked for by name, taken when he turned back on the ice for a party that had fallen behind",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A pair of broad rawhide cuffs, one tied with cord round each wrist, not linked to each other.",
+  "jobPiece": "a bundle of snare lines and stakes",
+  "keepsake": "a short knot of bright orange climbing rope on a cord round his neck",
+  "lowerGarment": "snug rough snow-grey wool trousers"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-2",
+  "name": "Wolfkin runaway-tracker thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "Found every runaway he was paid to find, until somebody paid another tracker; he holds no grudge and admires the footprints",
+  "personality": "Flat, exact and unsentimental, reads people like tracks and gives honest praise only to good work",
+  "expression": "cool level stare, one brow faintly raised",
+  "face": "a lean, sharp-cut adult wolf face, pale dun fur with a crisp charcoal mask across the eyes and down the long muzzle, cream cheeks; short sleek fur over his crown, no head hair; piercing pale-yellow eyes, tall narrow ears, a thin old scar across the bridge of the muzzle",
+  "body": "hunk",
+  "bodyText": "hunk furry build, wide shoulders, firm chest and a narrow waist, pale dun fur with a cream chest and charcoal forearms",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "pull-on hunting frock with a shoulder capelet",
+  "clothes": "a loose pull-on hunting frock of mud-green wool falling to mid-thigh, with a fringed two-layer capelet over the shoulders, a laced slit at the throat and full sleeves tied at the wrists, gathered by a wide scuffed hide belt; loose storm-grey trousers under tall storm-grey canvas gaiters buttoned up to the knee, several buttons gone, and cracked low hide shoes",
+  "palette": [
+   [
+    "mud green",
+    "#656b50"
+   ],
+   [
+    "storm grey",
+    "#62676b"
+   ],
+   [
+    "isabelline fur",
+    "#cbb08a"
+   ]
+  ],
+  "kit": "a short curved skinning knife with a plain horn handle",
+  "variant": "skinning knife",
+  "work": "Survival: skins and dresses the hunters' game, and scrapes and stretches the hides",
+  "disposition": "Cold",
+  "before": "A bounty tracker who hunted escaped thralls across three borders, sold by a client who found it cheaper than paying him",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles on both wrists joined by a short chain, a length of rope tied from ankle to ankle, and a flat rawhide collar, its front smooth and plain all the way round.",
+  "jobPiece": "a curved skinning knife",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-3",
+  "name": "Wolfkin salmon-diver thrall",
+  "archetypeFamily": "genki",
+  "twist": "Catches salmon by cannonballing into waterfalls, and had befriended everyone on the thrall line, twice, by noon",
+  "personality": "Loud, tireless and shamelessly friendly, treats each bad day as a dare and forgets names but never faces",
+  "expression": "huge fanged grin, bright wide-awake eyes",
+  "face": "a wide, sunny adult wolf face with a strong square jaw, vivid salmon-tan fur with a clean white muzzle and white cheeks; a spiky dark-blue head tuft growing out of his crown fur, wet and swept up between his ears; sparkling sea-green eyes, thick expressive brows, one ear flopping at the tip",
+  "body": "bara",
+  "bodyText": "bara furry build, massive swimmer's shoulders, heavy pecs and sculpted abs, salmon-tan fur slicked wet with a white furry chest",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "fundoshi with net wrap",
+  "clothes": "a snug faded-aqua cotton fundoshi, wrapped close with no hanging flap, and a frayed hemp fishing net wrapped round his shoulders and knotted at one side, leaving his wet chest, abs, thighs and feet bare",
+  "palette": [
+   [
+    "faded aqua",
+    "#5da3a6"
+   ],
+   [
+    "net hemp",
+    "#b3a274"
+   ],
+   [
+    "salmon fur",
+    "#dd8a66"
+   ]
+  ],
+  "kit": "a string of fresh silver salmon on a hemp cord",
+  "variant": "string of fish",
+  "work": "Survival: dives and nets for river fish, then guts and smokes the catch",
+  "disposition": "Cheerful survivor",
+  "before": "A waterfall diver who fed his whole river village, netted by slavers when he swam over to say hello to their boat",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "A thin rope belt low round his waist, knotted at the left hip, where one small blank wooden tag hangs at the side.",
+  "jobPiece": "a string of fresh salmon",
+  "keepsake": "",
+  "lowerGarment": "a snug faded-aqua cotton fundoshi, wrapped close with no hanging flap"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-4",
+  "name": "Wolfkin royal-mushroom-taster thrall",
+  "archetypeFamily": "loyal retainer",
+  "twist": "Bit into every wild mushroom before his king did for twenty years, and now tastes for his new master unasked, counting each stomach ache as an honour",
+  "personality": "Grave, courteous and utterly certain of whoever he serves; describes a deadly toadstool with the same calm respect as a good soup",
+  "expression": "solemn, attentive, chin held high",
+  "face": "a long, noble adult wolf face, brown-grey agouti fur with bold cream brows and a cream muzzle, darker fur down the bridge of the nose; short sleek fur over his crown, no head hair, with full cheek ruffs; deep moss-green eyes, a strong straight muzzle, large upright ears",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and straight-backed, huge chest, sculpted abs and thick forearms, brown-grey agouti fur with a cream chest",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long faded forest-green wool tunic to the shins with a frayed hem and mended long sleeves, drawn in by a knotted rope belt, under a short stiff bark-brown cape patched with real strips of bark, with cloth-wrapped feet",
+  "palette": [
+   [
+    "faded forest",
+    "#4c5f48"
+   ],
+   [
+    "bark",
+    "#77604a"
+   ],
+   [
+    "badge green",
+    "#2f9e58"
+   ]
+  ],
+  "kit": "a round willow basket of fresh wild herbs and mushrooms",
+  "variant": "herb basket",
+  "work": "Survival: gathers wild herbs, roots and mushrooms for the kitchen and the healers",
+  "disposition": "Blind loyalty",
+  "before": "Forager and taster at a king's table, handed over with the silver in a peace settlement and told to serve the new house exactly as he had the old",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a willow herb basket",
+  "keepsake": "a chipped green-enamel badge shaped like an oak leaf, pinned at his cape's collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-survival",
+  "job": "Survival (top skill of a thrall)",
+  "id": "thrall-survival-5",
+  "name": "Wolfkin moon-god thrall",
+  "archetypeFamily": "divine entity",
+  "twist": "A minor moon god netted by poachers while bathing; he still commands the tide from captivity and is outraged by its tardiness",
+  "personality": "Imperious, theatrical and easily scandalised, grants blessings nobody asked for and is secretly charmed when thanked",
+  "expression": "haughty, offended, eyes half-lidded",
+  "face": "a beautiful, fine-boned adult wolf face, softly luminous blue-white fur with a silver crescent mark on the brow and a pure white muzzle; cascading midnight-blue hair growing out of his crown fur, falling behind his ears to his thighs; glowing pale-gold eyes with long dark lashes, slender tall ears, a proud narrow muzzle",
+  "body": "hunk",
+  "bodyText": "hunk furry build, sculpted chest and abs, a trim waist and long strong legs, luminous blue-white fur with a pure white furry chest",
+  "heightCm": 181,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, divine mantle",
+  "clothes": "a tattered star-silver mantle with tarnished thread and a shredded hem, hanging open from his shoulders over a bare chest and abs, with fitted twilight-blue wool breeches torn at one knee, and bare feet",
+  "palette": [
+   [
+    "tattered silver",
+    "#bfc3cf"
+   ],
+   [
+    "twilight",
+    "#474c78"
+   ],
+   [
+    "moonlit fur",
+    "#dfe6f2"
+   ]
+  ],
+  "kit": "a thick bundle of winter furs tied with cord",
+  "variant": "bundle of furs",
+  "work": "Survival: sorts, cures and bundles winter pelts, choosing the finest by moonlight",
+  "disposition": "Captured noble",
+  "before": "A small god of moonlit hunts who blessed trappers and turned the tide at one quiet bay, until poachers took him for a rare pelt",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "A broad, rough dark iron collar with a short chain from it to an iron cuff on each wrist, holding both wrists up close to the collar and framing his bare chest, and iron fetters on both ankles joined by a chain.",
+  "jobPiece": "a tied bundle of furs",
+  "keepsake": "",
+  "lowerGarment": "fitted twilight-blue wool breeches torn at one knee"
+ }
+]

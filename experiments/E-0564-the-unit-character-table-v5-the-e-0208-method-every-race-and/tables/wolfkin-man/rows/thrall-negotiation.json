@@ -1,0 +1,223 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-1",
+  "name": "Wolfkin auctioneer thrall",
+  "archetypeFamily": "smiling schemer",
+  "twist": "He sold men like himself until one bidder bought the auctioneer, and he is already quietly renegotiating his own price",
+  "personality": "Warm, unhurried and always counting; agrees with everyone, remembers every figure, and lets his buyer believe each bargain was the buyer's idea",
+  "expression": "a warm closed-lip smile under half-lidded, calculating eyes",
+  "face": "a handsome adult wolf face with sleek cream-gold fur, a paler cream muzzle and cheeks, narrow brown eye-marks sweeping back from the outer corners like drawn liner, sly amber eyes, a long elegant muzzle with a dark brown nose, tall upright ears; sleek dark-blond hair growing out of his crown fur, combed back between the ears into a neat low tail",
+  "body": "hunk",
+  "bodyText": "tall, trim-waisted hunk furry build, square shoulders and a firm chest, cream-gold fur with a pale cream chest and belly, a full brushed cream-gold tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long coat",
+  "clothes": "a faded jade wool long coat, loose and calf-length, buttoned to the breastbone with one mismatched horn button, its wide cuffs worn through to the lining and its elbows patched, over a dusty cream high-necked linen shirt and baggy dusty cream trousers gathered at scuffed ankle boots; only his throat, hands and tail show",
+  "palette": [
+   [
+    "faded jade",
+    "#6d9480"
+   ],
+   [
+    "dusty cream",
+    "#d5c8a6"
+   ],
+   [
+    "cream-gold fur",
+    "#e2c48c"
+   ]
+  ],
+  "kit": "a small turned-wood auction gavel, its head dented from years of closing sales",
+  "variant": "wooden gavel",
+  "work": "Negotiation: runs the thrall master's sales at the trading post, calling the bids and talking the buyers upward",
+  "disposition": "Schemer",
+  "before": "The smoothest auctioneer of a river-port slave market, who sold captives by the hundred until a rival bought up his debts and put him on his own block",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "light",
+  "restraint": "He wears one broad rawhide collar edged with small dull iron rivets, its front smooth and plain all the way round, sitting snug above his shirt neck.",
+  "jobPiece": "a wooden gavel",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-2",
+  "name": "Wolfkin peace-envoy thrall",
+  "archetypeFamily": "gentleman",
+  "twist": "Seized beneath his own white flag, he still thanks the jailer for each meal and forgets no insult",
+  "personality": "Courteous to the last syllable, proud without raising his voice; he offers every captor one chance to apologise and keeps a patient list of those who did not",
+  "expression": "a composed, level gaze with one brow slightly raised and a faint, cool smile",
+  "face": "a noble adult wolf face with silver fur, a paler silver-white muzzle and throat, a charcoal widow's peak running back over the crown, deep steel-blue eyes, a strong straight muzzle, a heavy jaw and one small nick in the left ear; wavy black hair growing out of his crown fur, neatly tied back at the nape with two loose strands at the temple",
+  "body": "bara",
+  "bodyText": "towering bara furry build, massive chest and sculpted abs, thick arms and neck, silver fur with a silver-white chest and a charcoal back, a heavy charcoal-topped tail",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waistcoat and shirt straining over chest and arms",
+  "clothes": "a faded midnight-blue brocade waistcoat strained tight across his huge chest, one button gone and the rest pulling, over a yellowed white fitted dress shirt with a limp neckcloth, its seams split at the shoulders and its sleeves torn off at the elbow, with narrow faded midnight trousers darned at the knee and scuffed black court shoes; silver fur shows at the split seams and forearms",
+  "palette": [
+   [
+    "faded midnight",
+    "#39435f"
+   ],
+   [
+    "yellowed white",
+    "#ded6c0"
+   ],
+   [
+    "silver fur",
+    "#aab0b8"
+   ]
+  ],
+  "kit": "a tightly rolled parchment trade contract, blank on the outside, closed with a plain dark red wax seal",
+  "variant": "sealed contract scroll",
+  "work": "Negotiation: brokers supply contracts at the trading post, where rival merchants trust his word above their own",
+  "disposition": "Captured noble",
+  "before": "A count's second son and his realm's foremost peace envoy, who ended three border wars before a fourth commander ignored the white flag",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "heavy",
+  "restraint": "Heavy rough iron bracers close round both thick forearms, joined to each other by a short dark chain drawn taut before his chest, and a hinged iron collar sits round his neck, its front smooth and plain all the way round.",
+  "jobPiece": "a rolled trade contract with a wax seal",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-3",
+  "name": "Wolfkin ransom-collector thrall",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "He calculated his own worth, found it below the fee, and agreed that nobody sensible would pay",
+  "personality": "Blunt, dry and entirely without self-pity; he prices people, horses and promises in the same flat voice and is annoyingly never wrong",
+  "expression": "a flat, weary stare with a faint sardonic pull at one corner of the mouth",
+  "face": "a rugged adult wolf face with brown-black brindle fur, a lighter tan-brown muzzle, one milky white eye crossed by a thin old scar and one sharp copper eye, a broad blunt muzzle, heavy brows and thick cheek ruffs; short sleek brindle fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "thick-set bara furry build, very wide shoulders, a deep chest and sculpted abs under the cloth, brown-black brindle fur with a tan-brown chest, big scarred hands and a rough dark tail",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a bulky hip-length padded jacket of soot-grey rag quilting, straw poking from its split seams, closed off-centre up to the neck with three wooden toggles, its blocky shoulders making him look even wider, a thick sackcloth scarf wound twice round his throat; very wide sackcloth trousers gathered tight at the ankles with cord, sackcloth strips wrapped round both wrists, broken straw sandals",
+  "palette": [
+   [
+    "soot grey",
+    "#5d5b5a"
+   ],
+   [
+    "sackcloth",
+    "#a39170"
+   ],
+   [
+    "brindle fur",
+    "#7a5b3f"
+   ]
+  ],
+  "kit": "a small brass hand-held coin scale with two shallow pans on thin chains",
+  "variant": "brass coin scale",
+  "work": "Negotiation: weighs coin and values goods at the trading post, naming the lowest price each seller will accept",
+  "disposition": "Resigned",
+  "before": "A hired sword who carried ransom demands between warlords and collected the fees, until his own company declined to pay his",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "middle",
+  "restraint": "Two rough dark iron manacles close over the cloth wraps at his wrists, one on each, linked by a short heavy chain.",
+  "jobPiece": "a small brass coin scale",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-4",
+  "name": "Wolfkin market-peacemaker thrall",
+  "archetypeFamily": "nice guy",
+  "twist": "He settles the thralls' quarrels over blankets and once talked two guards into apologising to each other",
+  "personality": "Patient, huggable and stubbornly fair; he hears both sides, shares his own supper to seal the peace, and is wholly loyal to the household he now keeps calm",
+  "expression": "a gentle open smile with soft, attentive eyes",
+  "face": "a kind, handsome adult wolf face with honey-brown fur, a white muzzle and chin, pale eyebrow spots, warm hazel-green eyes with smile creases, a broad short muzzle, full fluffy cheeks and one ear that folds at the tip; a shaggy mid-brown mop of hair growing out of his crown fur and falling between his ears",
+  "body": "bear",
+  "bodyText": "broad, heavy bear furry build, thick arms, a wide chest and a solid round belly, honey-brown fur with a white chest and belly, a big plush tail",
+  "heightCm": 186,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a washed-green linen shirt straining at its wooden buttons over his chest and belly, white fur peeking through the gaps, its sleeves rolled above thick forearms and one shoulder darned in pale thread, belted snug with a twist of undyed linen, and close-fitting undyed linen trousers with washed-green knee patches, frayed above bare paws",
+  "palette": [
+   [
+    "washed green",
+    "#7f9270"
+   ],
+   [
+    "linen",
+    "#cbbf9f"
+   ],
+   [
+    "honey fur",
+    "#d6a052"
+   ]
+  ],
+  "kit": "a shallow wicker basket of sample goods: folded cloth squares, small spice pouches and a corked honey jar",
+  "variant": "basket of samples",
+  "work": "Negotiation: carries samples between the trading post's stalls, agreeing fair prices and soothing angry customers",
+  "disposition": "Devoted",
+  "before": "The chosen peacemaker of a hill-town market, who settled stall disputes for ten years and was taken while standing between raiders and a baker",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "a basket of sample goods",
+  "keepsake": "a carved honey-coloured wooden market token on a string round his neck"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-negotiation",
+  "job": "Negotiation (top skill of a thrall)",
+  "id": "thrall-negotiation-5",
+  "name": "Wolfkin tonic-hawker thrall",
+  "archetypeFamily": "showman",
+  "twist": "He could sell rain to fishermen, and was undone by the one customer who actually read the bottle",
+  "personality": "Grand, shameless and impossible to embarrass; every chore gets an opening speech, every scolding a bow, and every setback a tragic final act",
+  "expression": "a dazzling fanged grin with brows flung high",
+  "face": "a roguishly handsome adult wolf face with glossy black fur, rich tan brows, a rich tan muzzle and cheek spots, bright golden eyes, a wide expressive mouth, strong round cheeks and long whisker tufts; a curled copper forelock growing out of his crown fur and tumbling over his brow, the rest slicked back between his ears",
+  "body": "musclegut",
+  "bodyText": "big musclegut furry build, heavy pecs, powerful arms and a big round firm belly, black fur with a rich tan chest and belly, a glossy black tail with a tan underside",
+  "heightCm": 180,
+  "bulge": "large",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, showman's tailcoat",
+  "clothes": "a moth-eaten faded peacock-blue velvet tailcoat with dull saffron lapels, worn wide open over his bare tan chest and big round belly, its tails hanging behind him, one cuff lost and the elbows patched, with tight dull saffron and faded peacock striped wool trousers under a plain hide belt with nothing hanging from it, and cracked black ankle boots",
+  "palette": [
+   [
+    "faded peacock",
+    "#3f7a88"
+   ],
+   [
+    "dull saffron",
+    "#c59a42"
+   ],
+   [
+    "black-tan fur",
+    "#3b302c"
+   ]
+  ],
+  "kit": "a squat green glass tonic bottle with a cork stopper and a blank cream label",
+  "variant": "tonic bottle",
+  "work": "Negotiation: hawks the workshop's surplus goods at the trading post, drawing the crowd and closing the sale before doubts arrive",
+  "disposition": "Dramatic",
+  "before": "A travelling miracle-tonic seller with a painted wagon and a new name in every town, sold off to repay a province of furious customers",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "very light",
+  "restraint": "He wears one thin, soft rawhide collar tied with cord in a jaunty little knot at the front of his throat, like a cravat.",
+  "jobPiece": "a tonic bottle with a blank label",
+  "keepsake": "",
+  "lowerGarment": "tight dull saffron and faded peacock striped wool trousers"
+ }
+]

@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-1",
+  "name": "Wolfkin shadow-bound black knight",
+  "archetypeFamily": "blind loyalist",
+  "twist": "Shadow-bound champion who would walk off a cliff if his master asked, pausing only to fold his cloak for him first",
+  "personality": "Answers every order with 'yes' before it is finished, never asks why, and glows with quiet pride at the smallest word of thanks",
+  "expression": "calm, unquestioning devotion, eyes wide and steady",
+  "face": "a pitch-black wolf face with a dark grey muzzle, a broad square jaw and a blunt strong snout, tall straight ears, heavy level brows, large glowing cyan eyes with a soft trusting look; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and thick arms, sculpted abs, pitch-black fur with a dark grey furry chest",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "full plate, black knight",
+  "clothes": "full void-black plate armour moulded to a huge chest, broad layered pauldrons, heavy clawed gauntlets and plated boots, a soft cyan glow showing through the seams, a high gorget hung with old-copper chains, a short black cloak pinned at both shoulders, his head bare",
+  "palette": [
+   [
+    "void plate",
+    "#16141c"
+   ],
+   [
+    "glow cyan",
+    "#3fd0d8"
+   ],
+   [
+    "old copper",
+    "#a8603a"
+   ]
+  ],
+  "kit": "thick shadow tendrils edged in cyan light, pouring from his clawed gauntlets",
+  "variant": "gauntlet shadow tendrils",
+  "work": "Intimidation: serves the thrall master as his silent enforcer, carrying out each order to the letter and keeping the thralls in line"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-2",
+  "name": "Wolfkin curse-doll hexer",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Sells curses at insulting discounts, and quietly lifts, free of charge, any curse laid on someone too poor to pay",
+  "personality": "Sneers at saints, customers and himself alike, haggles for sport, and turns viciously rude when anyone catches him being kind",
+  "expression": "crooked smirk, one brow raised, unimpressed",
+  "face": "a dark lilac-grey wolf face with a pale muzzle, a lean angular snout and sharp cheek fur, one notched ear with a small ivory ring, one visible narrow curse-green eye with a dark smudge beneath it, a fang showing at the corner of his mouth; messy black hair growing out of his crown fur and falling over the other eye, ears clear",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm chest, narrow waist and defined abs, dark lilac-grey fur with a pale furry chest",
+  "heightCm": 183,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced hide with a corset belt",
+  "clothes": "a sleeveless aubergine hide top laced tight down the front with curse-green cord, a pale furry chest showing between the laces, a wide dark corset belt with ivory bone clasps cinching his waist, matching skintight hide trousers laced up the outer thighs, tall soft boots, a half-cape of dull ivory and black feathers over one shoulder",
+  "palette": [
+   [
+    "aubergine",
+    "#3d1c47"
+   ],
+   [
+    "curse green",
+    "#7fd14a"
+   ],
+   [
+    "dull ivory",
+    "#d8cdb4"
+   ]
+  ],
+  "kit": "three palm-sized curse dolls of black smoke, stitched with glowing green thread and stuck with bone pins",
+  "variant": "smoke curse dolls",
+  "work": "Alchemy: brews salves and bitter potions in the alchemist's workshop, slipping the curse-lifting ones to the poor unbilled"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-3",
+  "name": "Wolfkin shadow-cursed gardener",
+  "archetypeFamily": "reluctant hero",
+  "twist": "Gardener cursed with a shadow that fights his battles for him, so he apologises to opponents in advance and to the flowerbeds afterwards",
+  "personality": "Wants only to get his beans in before the frost, scolds his shadow like a badly trained dog, and steps forward anyway when someone is in danger",
+  "expression": "sheepish, apologetic half-smile, brows tilted up",
+  "face": "a soft brown wolf face with a cream muzzle, a wide rounded snout and full fluffy cheeks, large ears drooping out to the sides, warm hazel eyes under worried pale brow spots, a smudge of soil on his nose; short plush fur over his crown, no head hair",
+  "body": "bear",
+  "bodyText": "big heavy bear furry build, thick arms, broad soft chest and a solid round middle, plush soft brown fur with a cream furry chest",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "long loose work coat",
+  "clothes": "a baggy garden-brown canvas coat to the knee with bulging seed pockets and turned-back cuffs, a loose pale-sage linen shirt buttoned to the neck, roomy dim-violet wool trousers tucked into big muddy boots, a broad floppy straw-brown hat with ear holes and a sage band",
+  "palette": [
+   [
+    "garden brown",
+    "#8a6748"
+   ],
+   [
+    "dim shadow",
+    "#2c2a3d"
+   ],
+   [
+    "pale sage",
+    "#c8d6b3"
+   ]
+  ],
+  "kit": "a pair of huge ragged claws of dim violet shadow rising from his own shadow, a small garden trowel in his belt",
+  "variant": "living shadow claws",
+  "work": "Nature: sows, weeds and harvests the vegetable beds in the garden, with his shadow grudgingly pulling the deep roots"
+ },
+ {
+  "kind": "merc",
+  "group": "dark",
+  "job": "Dark (Magic fighting style)",
+  "id": "dark-4",
+  "name": "Wolfkin entombed sun-king",
+  "archetypeFamily": "aloof prince",
+  "twist": "Entombed king who woke hungry, finds this century badly decorated, and expects his throne back by spring",
+  "personality": "Speaks to everyone as a courtier who has arrived late, criticises curtains in the middle of a battle, and secretly adores modern pastries",
+  "expression": "haughty, heavy-lidded, faintly bored",
+  "face": "a glossy black wolf face with a gold-dusted muzzle, a long slender regal snout, very tall pointed ears with gold hoops, almond-shaped lapis-blue eyes lined in gold, high elegant cheekbones; straight black shoulder-length hair growing out of his crown fur, cut blunt at the ends and bound in gold cuffs, falling behind his ears",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, broad heavy pecs, sculpted abs and thick arms, glossy black fur with a gold-dusted furry chest",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, royal mantle",
+  "clothes": "a long tomb-black linen mantle with wide gold borders, worn fully open over a bare gold-dusted furry chest and abs, a broad jewelled collar of gold and lapis, gold bands on both upper arms, a knee-length pleated black linen kilt with a wide gold belt and a lapis sash, gold-strapped sandals",
+  "palette": [
+   [
+    "tomb gold",
+    "#d4a72c"
+   ],
+   [
+    "tomb black",
+    "#191613"
+   ],
+   [
+    "lapis",
+    "#1f48a8"
+   ]
+  ],
+  "kit": "a floating black sun disc the size of a shield, rimmed in gold fire and drinking in the light",
+  "variant": "black sun disc",
+  "work": "Lore: curates the museum's relics, correcting every label about his own dynasty and rearranging the displays to his taste"
+ }
+]

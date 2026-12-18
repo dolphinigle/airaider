@@ -94,20 +94,23 @@ E-0563 dealt the place, hour, weather and moment before the character and dealt 
 
 **The pilot's table (2026-12-18): the AI-made table beats the code-dealt one** (pt 1751; the designer: "see its much better right?"). One call, 129 s, ten units (`pilot/table.json`, plan in `pilot/plan.txt`). Bodies on count for both genders; clothing on count for women, one body-hugging short for men (the dragonkin took rags); ten different families; nearest colour schemes 42 apart (floor 35). The code-dealt ten (`superseded-code-dealt/`) had five of ten outfits led by teal or turquoise. Poses and places (`pilot/stage.json`) were chosen after, by one call for the ten. Pictures: ten of ten drawn at the first try on the Codex subscription (89 to 195 s each), no refusals, no re-rolls, `raw/pilot/`; size, separator and magenta pass in code; no vision read. Page tab 3 (`build_page.py`): claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo#pilot. **The designer's read (pt 1756): "much, MUCH better. actually theyre good."** Waiting on the go for the first full race-and-gender table.
 
+**The first full table, wolfkin men (2026-12-18, pt 1758): 305 looks, 66 groups, made by `table.py`** (`tables/wolfkin-man/`). Steps as run:
+- **Draft:** one Opus medium call for the 200 mercs (375 s) and one for the 105 thralls (285 s, seeing the merc draft so nobody repeats). Code reported 70 points on the mercs (64 near colour schemes, 6 crowded groups) and 1 on the thralls; one fix call each left 4 and 0.
+- **Write-out:** 66 calls, one a group, 30 to 50 s each, in under 10 minutes on 5 + 4 lanes. Three groups were read by the session before the rest ran (pt 1742).
+- **Audit** (`table.py audit`): Opus low found 49 repeats (14 personas, 35 outfits; `audit.json`); Opus medium rewrote 47 looks. Then four near schemes recoloured; none under 35 left.
+- **Counts:** no archetype family twice in any group. Bodies within 3 of the guide, clothing within 2, merc families within 1, dispositions within 2.
+- **Kept:** the pilot's pit brawler (Natural weapons 1) and the fallen tollmaster (thrall Mining 1, pt 1718).
+- **Pictures:** five rows, picked by the session for spread (two from one group, a worker, a slender mage, a heavy thrall); pose, place and faces by one **Opus low** call (51 s), to test the designer's "for poses / sprites can just use opus low correct?" against pt 1720's medium.
+- Page tab 4: claude.ai/artifact/QVAuPTrKLmh7cAHJxUcqpo#wolfkin-men. Waiting on the designer's read.
+
 ## Verdict
 
 ## Next
 
 **The order (pt 1753):** the table first, made by the AI (code rolls nothing, no engine code); after the designer approves the whole table, derive the in-game art creation rules from it.
 
-**The pilot is done and liked (pt 1754). Go given for the first full race and gender table (pt 1757), text only; the designer reads it before the other 17.**
+**The first full table (wolfkin men) is made and waits for the designer's read** (Result above).
 
-1. **The table:** wolfkin men (Claude's pick), all its groups: 17 work skills x 5 looks (Intimidation 2 or 3 more), 28 fighting styles x 4 (pt 1758), 21 thrall skills x 5: 306 looks. No archetype family twice in a group (pt 1758). The slots come from E-0563 `build.py` `jobs(race, gender)` (a list, no dealing).
-2. **The method is `pilot.py table`'s** (the AI chooses everything, the person first, the batch planned side by side), at table size:
-   - **Draft:** one Opus medium call writes one short line per look for the whole table (who, archetype, disposition for thralls, body, clothing family, colours, weapon or tool variant), reads them against each other and fixes. It gets the slots, the shares as counts for this race (bodies and clothing from `quotas-v4.json` for the race, archetypes from `distribution-proposal.json`) and the pool. **The distribution is a guide: close, not exact** (pt 1757).
-   - **Write out:** one Opus medium call a group, from its draft lines, seeing the whole draft and the group's neighbours; the pilot's fields (`pilot/table.json`). No pose, no place.
-   - **Keep** the pilot's wolfkin pit brawler in his slot (Natural weapons).
-   - Then code compares the counts, the colour check (schemes under 35 apart) and a recolour pass, and the audit reader for "the same guy again" (unit-art section 9).
-3. Read one or two groups at random myself before the rest of the write-out (pt 1742).
-4. Put it on the artifact page as tab 4: the counts against the guide, and a searchable table. Then wait for the designer.
-5. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).
+1. When the designer likes it: the other 17 tables with `table.py draft | write | audit | recolour | check TABLE`, one or two at a time. The later tables of a gender also need the cross-table checks (one job's family in at most 3 of 9 races, twists unique, the cross-table reader; unit-art section 9), not built yet. Human races need heritage, skin and dress shares added to `table.py shares()`.
+2. Poses on Opus low or medium: the designer's call after the five pictures.
+3. **Never:** code choosing a character's fields; anything from `v5/src/unitart/` (pts 1749 to 1753).

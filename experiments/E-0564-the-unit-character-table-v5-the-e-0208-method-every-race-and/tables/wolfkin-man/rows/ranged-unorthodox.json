@@ -1,0 +1,148 @@
+[
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-1",
+  "name": "Wolfkin hammock blowpipe hunter",
+  "archetypeFamily": "lazy slacker",
+  "twist": "Hunts with a blowpipe because it needs only one breath, never misses with that one, and counts the nap afterwards as part of the hunt",
+  "personality": "Slow, warm and shameless about it; he yawns through briefings, shares his fruit with anyone who lies down too, and does in one puff what others do in an hour",
+  "expression": "drowsy half-lidded smile",
+  "face": "a handsome adult wolf face with sandy grey fur, a soft white muzzle and white cheeks, heavy-lidded amber eyes, a broad dark nose, one ear tipped lazily sideways, and a loose mop of sleepy dark brown curls growing out of his crown fur and tumbling between his ears",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders, sandy grey fur with a white furry chest and belly",
+  "heightCm": 187,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "a snug low-slung palm-green cotton loincloth printed with hammock-cream leaves, knotted at both hips, a fishbone necklace with one hibiscus-pink shell bead, a hibiscus-pink woven band around one thick upper arm, cream cord anklets and bare paws, his chest, round belly and thighs all bare",
+  "palette": [
+   [
+    "palm green",
+    "#2e9e5b"
+   ],
+   [
+    "hammock cream",
+    "#f0dfb6"
+   ],
+   [
+    "hibiscus",
+    "#e8467c"
+   ]
+  ],
+  "kit": "a long bamboo blowpipe bound with hibiscus-pink cord, and a small bamboo tube of feathered darts",
+  "variant": "bamboo blowpipe",
+  "work": "Survival: brings in small game and river fish for the hunting lodge, and cures the hides",
+  "lowerGarment": "a snug low-slung palm-green cotton loincloth printed with hammock-cream leaves, knotted at both hips"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-2",
+  "name": "Wolfkin plains bolas rider",
+  "archetypeFamily": "wild barbarian",
+  "twist": "Brings down giants with bolas, sits on them, and sings about how big they were, adding a head of height with every verse",
+  "personality": "Loud, fearless and generous with praise; he admires whatever he has just knocked over, and will sing your deeds too if you give him something to work with",
+  "expression": "wide fanged grin, eyes blazing",
+  "face": "a rugged adult wolf face with dusty brown fur, a cream muzzle, two bold yellow paint stripes across each cheek, bright turquoise-green eyes under strong dark brows, a nick in his left ear, and long black hair growing out of his crown fur in thick braids ringed with turquoise beads",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, huge pecs and sculpted abs, dusty brown fur with a cream furry chest, yellow paint stripes over his ribs and upper arms",
+  "heightCm": 196,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth, tribal rider",
+  "clothes": "a fitted tan hide breechclout fringed only along its side seams, a plain braided belt with nothing hanging from it, a short breastplate of turquoise and bone beads strung across his bare upper chest, tan hide forearm wraps with turquoise stitching, and soft fringed riding boots to the knee, his abs, back and thighs bare",
+  "palette": [
+   [
+    "fringe tan",
+    "#c6955a"
+   ],
+   [
+    "stripe yellow",
+    "#ffe033"
+   ],
+   [
+    "bead turquoise",
+    "#1a9fa3"
+   ]
+  ],
+  "kit": "weighted bolas, three hide-wrapped stone balls on long braided cords, with a spare set coiled at his hip",
+  "variant": "stone bolas",
+  "work": "Animal Handling: catches, gentles and feeds the half-wild herd stock at the stables",
+  "lowerGarment": "a fitted tan hide breechclout fringed only along its side seams"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-3",
+  "name": "Wolfkin clockwork disc inventor",
+  "archetypeFamily": "genius scientist",
+  "twist": "Works out where every enemy will be standing three steps from now, and sulks when one trips and spoils the sum",
+  "personality": "Quick, vain and hard to dislike; he bounces discs off three walls when one would do, counts the angles aloud, and flirts by predicting exactly when you will smile",
+  "expression": "cocky one-sided smirk, one brow raised",
+  "face": "a sharp, good-looking adult wolf face with ash brown fur, a clean white muzzle, keen light blue eyes, a smudge of oil on one cheek, tall alert ears, and tousled copper hair growing out of his crown fur, held up by round brass-rimmed lenses pushed above his brow",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad chest, trim waist and strong forearms, ash brown fur with a white furry chest",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "tight waistcoat and fitted shirt",
+  "clothes": "a tight maroon wool waistcoat with a double row of brass buttons pulled snug over his chest, a chalk-blue linen shirt straining at the arms with sleeves rolled above the elbow and the collar open one button, slim dark maroon trousers, leather tool garters buckled around his upper arms and one thigh, and brown ankle boots with brass buckles",
+  "palette": [
+   [
+    "brass button",
+    "#c99a3b"
+   ],
+   [
+    "vest maroon",
+    "#7f2231"
+   ],
+   [
+    "chalk blue",
+    "#93b9d9"
+   ]
+  ],
+  "kit": "a hand-built walnut and brass clockwork disc launcher with a big winding key, a flat leather case of thin steel throwing discs, and a folding brass angle-measure",
+  "variant": "clockwork disc launcher",
+  "work": "Crafting: turns pulleys, wooden gears and winch drums at the workshop lathe"
+ },
+ {
+  "kind": "merc",
+  "group": "ranged-unorthodox",
+  "job": "Unorthodox (Ranged fighting style: a strange weapon or school)",
+  "id": "ranged-unorthodox-4",
+  "name": "Wolfkin desert mask-seller",
+  "archetypeFamily": "masked mystery",
+  "twist": "Sells everyone the face they wish they had; his boomerang always comes back, while those who ask to see his own face never ask twice",
+  "personality": "Soft-spoken, unhurried and amused; he answers questions with a better question, remembers every face he meets, and gives a different account of his mask each time",
+  "expression": "faint knowing smile beneath the mask",
+  "face": "an adult wolf face half hidden by a smooth carved wooden mask painted terracotta with cactus-green lines, covering his brow and eyes down to the bridge of his nose, pale gold eyes glinting through its narrow slits, a strong sandy muzzle and firm jaw left bare below it, dun brown cheek fur, one thin gold ring in his right ear, short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, very broad shoulders, heavy pecs and sculpted abs under the cloth, dun brown fur with a sandy furry chest",
+  "heightCm": 191,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "hooded desert cloak",
+  "clothes": "a long loose terracotta wool desert cloak with a deep hood, fastened at one shoulder with a carved wooden toggle, over a shade-brown ankle-length tunic with wide sleeves, a broad cactus-green sash wound twice around his waist, shade-brown cloth wraps on his forearms and worn leather sandals, only his muzzle and paws showing",
+  "palette": [
+   [
+    "mask terracotta",
+    "#c05a3a"
+   ],
+   [
+    "desert shade",
+    "#74604f"
+   ],
+   [
+    "cactus",
+    "#5fa46b"
+   ]
+  ],
+  "kit": "a large hardwood war boomerang painted with terracotta and cactus-green bands, and two small carved animal masks tied to his sash",
+  "variant": "painted war boomerang",
+  "work": "Lore: curates the museum's old masks and records the tale behind each one"
+ }
+]

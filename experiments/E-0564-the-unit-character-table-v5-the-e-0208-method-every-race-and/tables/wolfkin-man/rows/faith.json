@@ -1,0 +1,146 @@
+[
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-1",
+  "name": "Wolfkin barefoot lamp-bearer",
+  "archetypeFamily": "zealot",
+  "twist": "Walked barefoot across a whole kingdom to deliver one prayer, was told he had the wrong shrine, and happily walked on to the next",
+  "personality": "Humble, tireless and alarmingly sincere; he asks nothing for himself, shares his last water, and cannot be talked out of anything he has promised",
+  "expression": "calm, burning gaze with a small, certain smile",
+  "face": "wolf head with dusty grey fur, a clean white muzzle and white brow spots, a darker grey stripe down the bridge of the nose, tall upright ears with one small notch, bright amber eyes under straight dark brows, a strong narrow jaw; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "athletic, muscular furry build with a trim waist, defined abs and strong walker's thighs and calves; dusty grey fur, white furry chest and stomach",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "bare-chested with a short wrap skirt",
+  "clothes": "a simple ochre cotton wrap skirt, knotted low on one hip and ending above the knee, with a narrow dusk-blue cloth sash; knotted scarlet prayer cords looped around his neck and crossed over his bare furry chest, more scarlet cord wound around one upper arm; dusk-blue cloth wraps on his shins, bare paws",
+  "palette": [
+   [
+    "wrap ochre",
+    "#d99a3d"
+   ],
+   [
+    "cord scarlet",
+    "#c23b2a"
+   ],
+   [
+    "soft dusk",
+    "#7c8bb0"
+   ]
+  ],
+  "kit": "a small hand-sized bronze oil lamp on a short chain, its little golden prayer flame never going out, and a corked oil flask on his sash",
+  "variant": "prayer lamp",
+  "work": "Mining: cuts coal in the deepest seams and hauls it up by the basketload"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-2",
+  "name": "Wolfkin giant shrine keeper",
+  "archetypeFamily": "gentle giant",
+  "twist": "His murmured litany can make two armies lower their spears, yet he privately fears that holy men are supposed to be smaller",
+  "personality": "Soft-spoken, careful and easily flustered; he ducks under beams, apologises to doors, and turns immovable the moment someone needs shelter",
+  "expression": "bashful, tender half-smile with lowered eyes",
+  "face": "broad wolf head with snowy cream fur, pale tan ears that tip slightly outward, a soft tan smudge over each eye, thick fluffy cheek ruffs, a wide blunt muzzle with a rosy-brown nose, gentle moss-green eyes with long pale lashes; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering, massively muscular furry build with huge shoulders, heavy pecs, sculpted abs and very large paws; snowy cream fur, whiter on the furry chest",
+  "heightCm": 198,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "layered shrine robes",
+  "clothes": "wide cedar-green shrine robes with deep square sleeves, falling in heavy folds to the ankles, crossed high at the neck over a blossom-pink under-robe that shows at the collar, cuffs and hem; a thick braided straw rope tied as a sash around his waist, straw sandals",
+  "palette": [
+   [
+    "shrine cedar",
+    "#2f6f5f"
+   ],
+   [
+    "blossom pink",
+    "#f2a0b8"
+   ],
+   [
+    "rope straw",
+    "#e2cf8e"
+   ]
+  ],
+  "kit": "a plain wooden prayer staff no taller than his shoulder, its head hung with blank white folded-paper streamers and one small brass bell",
+  "variant": "paper-streamer staff",
+  "work": "Doctor: washes, lifts and settles the weakest patients in the infirmary and bathhouse"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-3",
+  "name": "Wolfkin battle-worn field chaplain",
+  "archetypeFamily": "haunted veteran",
+  "twist": "His god fell silent during a siege; he still says every prayer aloud, because the wounded breathe easier when he does",
+  "personality": "Dry, weary and endlessly patient; he admits his doubts to anyone who asks, and has never once left a dying soldier alone",
+  "expression": "tired, tender eyes and a faint, crooked smile",
+  "face": "rugged wolf head with iron grey fur, a white muzzle crossed by two old slanting scars, a torn tip on the left ear, heavy dark brows, deep-set pale gold eyes with shadowed lids, a square jaw; short unkempt black hair growing out of his crown fur, a few locks falling over his brow",
+  "body": "bara",
+  "bodyText": "powerful, broad furry build with thick arms, heavy pecs and sculpted abs; iron grey fur, white furry chest with one long pale scar over the ribs",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "half-plate over a robe",
+  "clothes": "scarred blue-grey steel half-plate, a dented breastplate, one large round pauldron and plated gauntlets, strapped over a deep violet wool robe split at the sides for riding; a pale flame-orange silk stole, frayed at the ends, under the pauldron; a broken silver relic chain with an empty setting across the breastplate; dark steel greaves and leather boots",
+  "palette": [
+   [
+    "chaplain slate",
+    "#6d8299"
+   ],
+   [
+    "vesper violet",
+    "#4a2a6a"
+   ],
+   [
+    "prayer flame",
+    "#f0a860"
+   ]
+  ],
+  "kit": "a one-handed steel mace whose head is a cracked reliquary cage, a dim orange ember of old prayer still glowing inside",
+  "variant": "reliquary mace",
+  "work": "Smithing: beats dents out of breastplates and refits dead men's armour for the living in the armoury"
+ },
+ {
+  "kind": "merc",
+  "group": "faith",
+  "job": "Faith (Spirit fighting style)",
+  "id": "faith-4",
+  "name": "Wolfkin jolly roadside brother",
+  "archetypeFamily": "nice guy",
+  "twist": "Blesses soup, mules and terrible poetry with equal solemnity, and the soup really does go further afterwards",
+  "personality": "Warm, unhurried and impossible to offend; he remembers what you like to eat, laughs with his whole belly, and quietly pays other people's debts",
+  "expression": "big open grin with crinkled, happy eyes",
+  "face": "handsome round-cheeked wolf head with golden tan fur, a white muzzle and white cheeks, a light brown blaze between the brows, soft ears with fluffy white insides, warm hazel-brown eyes, a broad friendly nose; fluffy chestnut-brown hair growing out of his crown fur, swept back behind the ears, with one small braid beside his cheek",
+  "body": "musclegut",
+  "bodyText": "stocky, strong furry build with big muscles and a big round belly, thick forearms and wide shoulders; golden tan fur, white furry chest and belly",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "robe peeled to the waist, hooded shoulder cape",
+  "clothes": "a long sky-blue wool brother's robe peeled down to the waist, its empty sleeves knotted in a big bow under his bare round belly and its skirts falling in folds to the ankles, his arms, chest and belly bare, a very short bread-gold hooded cape resting on the shoulders with the hood down, a large round wooden medallion carved with a wheat ear on a leather thong, brown leather sandals",
+  "palette": [
+   [
+    "brother blue",
+    "#88b7e8"
+   ],
+   [
+    "medallion wood",
+    "#a06a3c"
+   ],
+   [
+    "bread gold",
+    "#f5d58b"
+   ]
+  ],
+  "kit": "a round golden loaf of blessed bread giving off warm, sweet steam, a cloth satchel of more loaves, and his carved wooden medallion as a prayer focus",
+  "variant": "blessed bread",
+  "work": "Cooking: bakes the morning bread and ladles out supper in the mess hall"
+ }
+]

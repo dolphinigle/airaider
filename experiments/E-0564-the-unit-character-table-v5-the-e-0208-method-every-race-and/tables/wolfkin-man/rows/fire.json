@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-1",
+  "name": "Wolfkin wildfire berserker",
+  "archetypeFamily": "berserker",
+  "twist": "Burns hotter with every insult, so his comrades spend the march to battle lovingly calling him names",
+  "personality": "Loud, proud and gloriously short-fused; he rates each insult out of ten, roars into the fight ablaze on the best one, and buys its author supper",
+  "expression": "fierce fanged grin, eyes blazing",
+  "face": "a broad handsome adult wolf face, charcoal fur with ember-orange tips on the cheek ruffs and ears, a soft grey muzzle, heavy dark brows, warm molten-gold eyes, a small nick in the left ear; a wild mane-like head of hair growing out of his crown fur, deep red at the roots and flame-gold at the ends, falling between and behind his clear upright ears",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and arms, sculpted abs, charcoal fur tipped ember-orange along the forearms and tail, a lighter grey furry chest crossed by thin ember-orange markings",
+  "heightCm": 191,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth",
+  "clothes": "bare furry chest, a snug scorched crimson wool loincloth with singed edges, a plain ash-violet leather belt with nothing hanging from it, wide violet-grey iron bracers with flame-gold rivets, bare thighs, ash-violet cloth wraps around the shins and bare paws",
+  "palette": [
+   [
+    "flame gold",
+    "#ffb020"
+   ],
+   [
+    "ember crimson",
+    "#c4262e"
+   ],
+   [
+    "ash violet",
+    "#5a4a66"
+   ]
+  ],
+  "kit": "wildfire that wreathes his own arms and shoulders in gold and crimson flame, channelled through his heavy iron bracers",
+  "variant": "body-wreathing wildfire",
+  "work": "Smithing: tends the forge fires, smelting ore while the smiths insult him to the right heat",
+  "lowerGarment": "a snug scorched crimson wool loincloth with singed edges"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-2",
+  "name": "Wolfkin ballad-hero fire mage",
+  "archetypeFamily": "hero otaku",
+  "twist": "Ballad fan who shouts the name of every fireball and practises dramatic poses until his sleeves catch",
+  "personality": "Knows every hero ballad by heart, quotes them at the worst moments, and is far braver than he realises",
+  "expression": "dazzling cocky grin, eyes alight",
+  "face": "a clean-cut handsome young adult wolf face, orange-tan fur with a crisp white muzzle and white brow spots, bright sky-blue eyes, a strong jaw, one snaggled fang showing in his grin, a smudge of soot on the bridge of the nose; red-gold hair gelled into bold swept-up spikes growing out of his crown fur, the tall ears clear on either side",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, broad chest, trim waist and strong legs, orange-tan fur with a white furry chest and a bushy white-tipped tail",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "fitted tunic with tight leggings",
+  "clothes": "a tight hero-red wool tunic moulded to his chest and arms, with a high collar, yellow piping and singed cuffs, a long bright yellow scarf knotted at the throat, a wide brown leather belt with a brass sunburst buckle, tight navy leggings, and red knee boots with folded yellow tops",
+  "palette": [
+   [
+    "hero tunic red",
+    "#e8352b"
+   ],
+   [
+    "scarf yellow",
+    "#ffe14a"
+   ],
+   [
+    "legging navy",
+    "#283a78"
+   ]
+  ],
+  "kit": "one oversized brass-and-red storybook hero's gauntlet with a fire ruby in the palm, which throws round blazing fireballs",
+  "variant": "fireball gauntlet",
+  "work": "Cooking: runs the roasting spits and flame-sears the meat for the mess hall"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-3",
+  "name": "Wolfkin candle-cult host",
+  "archetypeFamily": "smiling schemer",
+  "twist": "Candle-lit cult host whose gentle smile invites you closer, while every candle in the room leans toward you",
+  "personality": "Tender, patient and endlessly attentive, he never asks for anything, and people find they have already promised it",
+  "expression": "gentle closed-lip smile, half-lidded knowing eyes",
+  "face": "an elegant, narrow adult wolf face, pale cream fur with tawny ears and a fine tawny line from brow to nose, a slim white muzzle, long dark lashes, half-lidded amber eyes with a candle-bright gleam, a small beauty mark under the right eye, a thin gold hoop in one ear; short sleek fur over his crown, no head hair",
+  "body": "slender",
+  "bodyText": "tall slender furry build, long graceful limbs, narrow waist and lightly toned stomach, pale cream fur with a soft white furry chest and a long silky tawny-tipped tail",
+  "heightCm": 179,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a floor-length sheer black gauze robe with wide trailing sleeves, open to the waist over his bare furry chest, a fine gold chain hung with tiny candle cups draped from collarbone to collarbone, a broad soft apricot silk sash, opaque black slim-fitted trousers under the gauze, and gold anklets over bare paws",
+  "palette": [
+   [
+    "candlelight",
+    "#ffc766"
+   ],
+   [
+    "sheer black",
+    "#1f1a22"
+   ],
+   [
+    "soft apricot",
+    "#f3a683"
+   ]
+  ],
+  "kit": "a loose ring of small drifting candle flames that follow his fingertips, and a slim gold candle snuffer",
+  "variant": "drifting candle flames",
+  "work": "Roguery: the Salon's courtier, hosting intimate candlelit suppers and charming guests into confidences"
+ },
+ {
+  "kind": "merc",
+  "group": "fire",
+  "job": "Fire (Magic fighting style)",
+  "id": "fire-4",
+  "name": "Wolfkin volcano sentinel",
+  "archetypeFamily": "stoic warrior",
+  "twist": "Volcano sentinel who keeps one coal alive from his vanished village, and has never let it go out",
+  "personality": "Says little, wakes every few hours to feed the coal, and quietly lets cold or grieving comrades sit beside it",
+  "expression": "calm level stare, jaw set",
+  "face": "a rugged, square-jawed adult wolf face, ash-grey fur darkening to a near-black muzzle, deep-set burnt-orange eyes under a heavy brow, an old pale burn scar across the left cheek, the tip of the right ear missing, thick cheek ruffs; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "towering bara furry build, thick neck, vast shoulders and sculpted abs, dense ash-grey fur with a dark charcoal furry chest and a heavy dark-tipped tail",
+  "heightCm": 196,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "scale",
+  "clothes": "a fitted knee-length coat of glossy black obsidian scales with lava-red light glowing along the seams, broad layered obsidian pauldrons, a heavy pumice-grey wool mantle pinned at the throat with a raw lava-stone brooch, black scaled gauntlets, dark padded trousers and iron-shod black boots",
+  "palette": [
+   [
+    "obsidian",
+    "#1b1a20"
+   ],
+   [
+    "lava",
+    "#d93a10"
+   ],
+   [
+    "pumice",
+    "#a79c94"
+   ]
+  ],
+  "kit": "a pierced iron censer on a short heavy chain, holding one undying red coal that pours out slow, molten flame",
+  "variant": "undying coal censer",
+  "work": "Mining: cuts coal in the deep seams and checks the shafts for heat and bad air"
+ }
+]

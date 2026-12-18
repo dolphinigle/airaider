@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-1",
+  "name": "Wolfkin mushroom-ring dreamer",
+  "archetypeFamily": "innocent sweetheart",
+  "twist": "Took a nap in a mushroom ring, made forty tiny friends, and still believes it was an ordinary picnic",
+  "personality": "Trusting, warm and unhurried; introduces every fae light by name, shares his lunch with strangers, and never notices who is admiring him",
+  "expression": "bright open smile, softly wondering eyes",
+  "face": "handsome adult wolf face with pale strawberry fur, a white muzzle and white cheeks, a rose-brown nose, large warm honey-gold eyes under soft brows, one ear tipping slightly outward; a mane-like head of loose rosy-blond curls growing out of his crown fur, small white and pink flowers threaded through it, the ears clear",
+  "body": "hunk",
+  "bodyText": "hunk furry build, broad shoulders, firm rounded pecs and a neat muscled waist, pale strawberry fur with a white furry chest and belly dusted with lilac glitter, a fluffy white-tipped tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "loincloth with flower garlands",
+  "clothes": "a short loincloth of thick overlapping petal-pink petals on a braided moss-green cord belt, two loose garlands of pink flowers and green leaves hanging round his neck over a bare furry chest, moss-green vine bands round his upper arms, sheer glimmer-lilac ribbons tied at wrists and ankles, bare paws",
+  "palette": [
+   [
+    "petal pink",
+    "#ffb3d1"
+   ],
+   [
+    "moss ring",
+    "#7fb85a"
+   ],
+   [
+    "glimmer lilac",
+    "#c8b5ff"
+   ]
+  ],
+  "kit": "a swarm of small round pink and lilac fae lights, and a red-capped mushroom charm on a cord",
+  "variant": "fae light swarm",
+  "work": "Nature: tends the farm's flower beds and herb rows, coaxing late seedlings into bloom"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-2",
+  "name": "Wolfkin bramble changeling",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Changeling who was swapped back unwanted; mocks fairy bargains, yet breaks them for frightened strangers",
+  "personality": "Dry, scornful and quick to name the catch in any kind offer; does his rescues at night and denies them at breakfast",
+  "expression": "crooked sneer, tired knowing eyes",
+  "face": "rugged wolf face with smoky brown fur, a green-tinged cream muzzle, a strong square jaw, narrow lime-green eyes with slit pupils, heavy slanted brows, a notch torn from the left ear and one long fang showing at the lip; long ragged dark-green hair growing out of his crown fur like wild ivy, falling behind the ears and past his shoulders, one lock across his brow",
+  "body": "bara",
+  "bodyText": "bara furry build, massive shoulders, heavy pecs and sculpted abs, smoky brown fur with a green-tinged cream furry chest and stomach, faint curling vine-shaped markings in darker fur along both forearms",
+  "heightCm": 192,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, ragged coat",
+  "clothes": "a long bramble-red wool coat with a high collar, torn hem and real thorns edging the lapels, hanging wide open over his bare furry chest and abs, its glamour-lilac silk lining showing through the rips, dark bramble-red trousers wrapped from knee to ankle in sour-lime cloth strips, a broad plain leather belt, bare clawed paws",
+  "palette": [
+   [
+    "bramble red",
+    "#6d2b47"
+   ],
+   [
+    "sour lime",
+    "#c6d84a"
+   ],
+   [
+    "glamour lilac",
+    "#b79be8"
+   ]
+  ],
+  "kit": "stolen fae glamour, a writhing knot of lilac and lime light kept in a cracked silver acorn locket",
+  "variant": "stolen glamour locket",
+  "work": "Alchemy: brews salves and charm-breaking potions from thorn, rowan and bitter herbs"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-3",
+  "name": "Wolfkin masquerade envoy",
+  "archetypeFamily": "masked mystery",
+  "twist": "Butterfly-masked envoy who attends every midnight ball, dances with one lonely guest, and leaves no footprints",
+  "personality": "Soft-spoken, courtly and impossible to pin down; answers questions with a bow and remembers exactly who was left without a partner",
+  "expression": "faint secret smile beneath the mask",
+  "face": "elegant wolf face with pale silver-blue fur, a slim white muzzle left uncovered, a dark plum nose and violet eyes with long pale lashes shining through a blue butterfly-wing half-mask edged in plum; tall slender ears, the left with one small silver ring; long silky lavender hair growing from his crown fur, falling straight behind the ears to the small of his back",
+  "body": "slender",
+  "bodyText": "slender furry build, long legs, narrow waist and a graceful dancer's lean muscle, sleek pale silver-blue fur with a white furry chest, a long plumed tail",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced doublet-suit with cape",
+  "clothes": "a butterfly-blue silk doublet with an iridescent wing-scale sheen, laced tight down both sides from high collar to hip, matching close-fitted blue hose, plum laces and a narrow plum waist sash, a sheer mint gauze cape cut like folded butterfly wings falling to the calf, plum fingerless gloves, soft plum dancing boots",
+  "palette": [
+   [
+    "butterfly blue",
+    "#2d6cf6"
+   ],
+   [
+    "gauze mint",
+    "#c4f5e3"
+   ],
+   [
+    "masquerade plum",
+    "#55196e"
+   ]
+  ],
+  "kit": "a handful of glowing blue and mint glamour butterflies, and a sealed blank invitation card with a plum ribbon",
+  "variant": "glamour butterflies",
+  "work": "Tailoring: sews ball gowns, masks and gauze at the loom and needle table, finishing hems no one can find the stitches in"
+ },
+ {
+  "kind": "merc",
+  "group": "fae",
+  "job": "Fae (Spirit fighting style)",
+  "id": "fae-4",
+  "name": "Wolfkin carpenter fairy-knight",
+  "archetypeFamily": "reluctant hero",
+  "twist": "Carpenter who politely returned a fairy queen's shoe and is now, against every wish, her knight",
+  "personality": "Practical, polite and deeply put-upon; grumbles through every royal summons, then plants himself in front of whoever needs guarding",
+  "expression": "weary half-smile, one brow raised",
+  "face": "broad, kindly wolf face with warm brown fur, a wide white muzzle, a blunt black nose, steady hazel-green eyes, thick dark brows, full white cheek ruffs and a small pale nick across the bridge of the nose; short sleek fur over his crown, no head hair, a carpenter's charcoal stick tucked behind one ear",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick forearms and heavy shoulders, warm brown fur with a white furry chest and belly, a bushy brown tail",
+  "heightCm": 188,
+  "bulge": "large",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "straining work shirt with one flowered pauldron",
+  "clothes": "a carpenter-buff linen work shirt straining over his chest and big round belly, tucked in, sleeves rolled above thick forearms, a single twig-green bark shoulder guard on the left shoulder crowded with fae-rose blossoms and strapped across the chest, snug twig-green wool breeches, a plain leather belt with nothing hanging from it, sturdy brown work boots with rose-pink laces",
+  "lowerGarment": "snug twig-green wool breeches",
+  "palette": [
+   [
+    "carpenter buff",
+    "#e0bf8f"
+   ],
+   [
+    "fae rose",
+    "#e65c9c"
+   ],
+   [
+    "twig green",
+    "#56702f"
+   ]
+  ],
+  "kit": "a forearm-long hawthorn wand, whittled smooth like a tool handle and blooming with rose-pink flowers",
+  "variant": "blooming hawthorn wand",
+  "work": "Crafting: planes planks and joins stools, doors and chests in the carpentry workshop"
+ }
+]

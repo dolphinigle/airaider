@@ -1,0 +1,223 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-1",
+  "name": "Wolfkin pie-judge thrall",
+  "archetypeFamily": "foodie",
+  "twist": "Was captured because he went back for the last slice, and now scores the prison gruel daily; the marks are climbing",
+  "personality": "Sunny, greedy and impossible to discourage; finds something delicious in every bad day and shares the second-best bite",
+  "expression": "beaming closed-mouth grin, cheeks full, eyes bright",
+  "face": "caramel wolf face with a short cream muzzle and full round cream cheeks, a big brown nose, round honey-amber eyes under thick expressive brows, soft wide ears with cream insides, a tousled mop of dark-chocolate curls growing out of his crown fur and falling between the ears",
+  "body": "chubby",
+  "bodyText": "chubby furry build, a big soft belly, full cheeks, thick soft arms, little visible muscle; plush caramel fur with a cream chest and belly, a fluffy caramel tail with a cream tip",
+  "heightCm": 173,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a roomy flour-sack tunic in pale sackcloth, its frayed hem to mid-thigh and its wide sleeves pushed to the elbows, a gravy-brown stained half-apron tied under his round belly, loose patched brown trousers, bare paws",
+  "palette": [
+   [
+    "flour sack",
+    "#d4c6a2"
+   ],
+   [
+    "gravy brown",
+    "#7c5a3a"
+   ],
+   [
+    "cherry",
+    "#b93a44"
+   ]
+  ],
+  "kit": "a long-handled wooden ladle with a deep, worn bowl",
+  "variant": "wooden ladle",
+  "work": "Cooking: stirs the morning porridge and tastes every pot before it goes out to the mess hall",
+  "disposition": "Cheerful survivor",
+  "before": "Judged the pie contests of every harvest fair in three valleys and was paid in crust",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "very light",
+  "restraint": "A thin rough hide collar tied with cord sits loosely round his neck, its front plain.",
+  "jobPiece": "wooden ladle",
+  "keepsake": "a cherry-red cloth napkin from his last contest, tucked into the neckline of his tunic below the collar"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-2",
+  "name": "Wolfkin ferry-house cook thrall",
+  "archetypeFamily": "daddy",
+  "twist": "Fed half a province on credit and never collected; a kitchen full of hungry people is home enough, whoever owns the kitchen",
+  "personality": "Warm, teasing and unhurried; calls everyone by a pet name and will not hear a word of trouble until they have eaten",
+  "expression": "slow, warm half-smile, eyes crinkled and fond",
+  "face": "broad chestnut wolf face in the prime of life, with a golden muzzle and a thick golden ruff that frames his jaw like a full beard, warm dark-brown eyes, heavy brows, a small nick on the bridge of his nose, thick auburn hair growing from his crown and tied back in a low tail behind upright ears",
+  "body": "bear",
+  "bodyText": "bear furry build, heavy shoulders, a thick strong chest, big forearms and a solid, sturdy belly; dense chestnut fur with a deep golden furry chest, a heavy brush of a tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest",
+  "clothes": "a faded plum linen shirt, soft with washing, unbuttoned to the waist over his golden furry chest, sleeves rolled above thick forearms, one elbow patched in oat cloth, tucked into fitted oat-coloured trousers with darned knees and a wide, scuffed hide belt, worn flat shoes",
+  "palette": [
+   [
+    "faded plum",
+    "#7b5168"
+   ],
+   [
+    "oat",
+    "#c6b48e"
+   ],
+   [
+    "chestnut fur",
+    "#8a4a2c"
+   ]
+  ],
+  "kit": "a round-bellied black iron stew pot with a looped handle and a dented lid",
+  "variant": "iron stew pot",
+  "work": "Cooking: keeps the great stew going all day and dishes out supper in the mess hall",
+  "disposition": "Content in slavery",
+  "before": "Ran the kitchen of a river ferry-house, where nobody was turned away hungry and the debt slate was wiped clean every winter",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "iron stew pot",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-3",
+  "name": "Wolfkin camp-roaster thrall",
+  "archetypeFamily": "scary softie",
+  "twist": "Snarls at anyone who reaches for the roast, then leaves crusts out for the sparrows when nobody is watching",
+  "personality": "Growls instead of talking and looms over every visitor; goes very still and gentle around anything smaller than his paw",
+  "expression": "low, dark glare, one fang bared",
+  "face": "massive soot-black wolf face with a heavy square tan muzzle crossed by three pale scars, one lower fang jutting over his lip, narrow pale-yellow eyes under a hard brow, thick black cheek ruffs, tall pointed ears; short sleek fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "bara furry build, towering and wide, enormous shoulders, huge pecs, sculpted abs and thick arms; glossy soot-black fur with a tan chest, old burn flecks on his forearms, a thick black tail",
+  "heightCm": 197,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a scorched-brown tunic wrapped tight across his chest and bound at the waist with soot-dark cloth strips, clinging to his pecs and abs, its sleeves torn off at the shoulders to bare his arms, snug soot-grey trousers with singed, ragged cuffs, bare paws",
+  "palette": [
+   [
+    "scorched brown",
+    "#5f4636"
+   ],
+   [
+    "soot",
+    "#3c3937"
+   ],
+   [
+    "black fur",
+    "#26262b"
+   ]
+  ],
+  "kit": "a long iron roasting spit with a two-pronged fork end and a wooden crank handle",
+  "variant": "roasting spit",
+  "work": "Cooking: turns whole hogs and sides of mutton over the kitchen's great hearth and carves them for the mess hall",
+  "disposition": "Menacing",
+  "before": "Roasted the meat for a mercenary camp, where his face alone kept two hundred hungry soldiers in line",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "heavy",
+  "restraint": "A harness of broad rawhide straps joined by rough dark iron rings crosses tight between his pecs and frames his shoulders, a heavy iron cuff bites into his left wrist and another into his right with no chain between them, and a thick iron collar with short blunt spikes circles his neck.",
+  "jobPiece": "long roasting spit",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-4",
+  "name": "Wolfkin prize-baker thrall",
+  "archetypeFamily": "tsundere",
+  "twist": "Won the crown baking prize under a false name, and still hotly insists that the genius everyone praises must be some other idiot",
+  "personality": "Prickly, bashful and secretly starved for praise; argues down every compliment, then lingers near the table in case there is another",
+  "expression": "flustered scowl, deep blush, eyes turned aside",
+  "face": "handsome rust-red wolf face with a slim white muzzle and white cheeks flushed pink, bright leaf-green eyes with long dark lashes, sharp slanted brows, a small black nose, large ears pressed flat, ruffled crimson-brown bangs growing from his crown and falling across his forehead clear of the eyes",
+  "body": "hunk",
+  "bodyText": "hunk furry build, firm round chest, trim waist, strong kneading arms and solid thighs; smooth rust-red fur with a white chest and white socks on paws and feet, a full red tail with a white tip",
+  "heightCm": 180,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "jacket straining over the chest, tight hose",
+  "clothes": "a faded-pink double-breasted pastry jacket, tight across his chest and arms, two buttons missing and a seam mended in white thread, its short collar frayed and its hem cut at the hips, tight flour-white hose dusted and darned at the knees, scuffed low cloth shoes",
+  "palette": [
+   [
+    "faded pink",
+    "#cf9aa0"
+   ],
+   [
+    "flour",
+    "#e4dccb"
+   ],
+   [
+    "rust-red fur",
+    "#b4533a"
+   ]
+  ],
+  "kit": "a smooth beechwood rolling pin with turned handles, dusted with flour",
+  "variant": "rolling pin",
+  "work": "Cooking: kneads the dough and bakes the bread, tarts and honey buns for the mess hall",
+  "disposition": "Shy",
+  "before": "A back-street baker who was recognised at his own prize-giving, bolted from the hall in a panic and ran straight into a slavers' wagon",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "A rough hemp rope is knotted round his left wrist and another round his right, joined by one long slack line that leaves his arms free to work.",
+  "jobPiece": "rolling pin",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-cooking",
+  "job": "Cooking (top skill of a thrall)",
+  "id": "thrall-cooking-5",
+  "name": "Wolfkin army-cook thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Watered the officers' soup and salted the soldiers'; calls kindness stupid and serves seconds anyway",
+  "personality": "Dry, blunt and tired of everyone; insults you while filling your bowl to the brim",
+  "expression": "weary half-lidded stare, one corner of the mouth crooked",
+  "face": "blunt slate-grey wolf face with a dirty-cream muzzle and chin, heavy-lidded pale ice-grey eyes with dark rims, a thick brow with one split eyebrow, a broad dark nose, a small brass ring in his left ear, one ear tipped sideways; short sleek fur over his crown, no head hair",
+  "body": "musclegut",
+  "bodyText": "musclegut furry build, big muscles with a big round belly, thick neck, heavy pecs and powerful butcher's arms; short slate-grey fur with a dirty-cream chest and belly, a blunt grey tail",
+  "heightCm": 186,
+  "bulge": "large",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a greasy grey sleeveless wool vest with frayed armholes, short to the waist and hanging wide open over his furry chest and bare round belly, rough fitted faded-rust wool breeches, worn low under the belly on a plain rope belt with nothing hanging from it, grey cloth wraps round his shins, bare paws",
+  "palette": [
+   [
+    "greasy grey",
+    "#8b877c"
+   ],
+   [
+    "faded rust",
+    "#94573c"
+   ],
+   [
+    "brass",
+    "#c29a45"
+   ]
+  ],
+  "kit": "a broad square-bladed meat cleaver with a nicked edge and a dark wooden grip",
+  "variant": "meat cleaver",
+  "work": "Cooking: butchers the carcasses and cuts the day's meat into fair shares for the kitchen",
+  "disposition": "Resigned",
+  "before": "Cooked for a marching army through six campaigns, until an officer finally tasted the soldiers' pot",
+  "clothesKind": "rags",
+  "ragsCut": "open",
+  "restraintWeight": "light",
+  "restraint": "A thin hammered ring of rough dark iron sits round his thick neck as a collar, its front smooth and plain all the way round.",
+  "jobPiece": "meat cleaver",
+  "keepsake": "a soldier's small brass spoon on a cord, hanging against his chest",
+  "lowerGarment": "rough fitted faded-rust wool breeches"
+ }
+]

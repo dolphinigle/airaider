@@ -1,0 +1,147 @@
+[
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-1",
+  "name": "Wolfkin twin-axe berserker",
+  "archetypeFamily": "berserker",
+  "twist": "Gentle kennel hand who begs friends to stand well back, then becomes a screaming whirlwind of axes",
+  "personality": "Soft-voiced and careful with anything smaller than he is; once the fury takes him he howls and spins until nothing stands, then apologises to everyone in turn",
+  "expression": "worried brows, a small apologetic smile, one fang showing",
+  "face": "a wolf's face with storm-grey fur, a white muzzle and white cheeks, a broad blunt muzzle, heavy dark brows over warm amber eyes, a nick in the left ear; an untamed black mane of hair growing out of his crown fur and falling to mid-back, his ears standing clear of it",
+  "body": "bara",
+  "bodyText": "massive bara furry build, storm-grey fur with a white furry chest, huge pecs, sculpted abs, thick arms and a bushy grey tail",
+  "heightCm": 193,
+  "bulge": "large",
+  "clothingFamily": "skimpy",
+  "clothingSubtype": "harness over a bare torso",
+  "clothes": "two wide slate hide axe-harness straps crossed over a bare furry chest painted with broad whirlwind-red swirls, pale wheat fleece cuffs at the wrists, fitted matte dark slate hide breeches, a plain wheat-coloured belt with nothing hanging from it, heavy slate boots",
+  "palette": [
+   [
+    "whirlwind red",
+    "#e0301e"
+   ],
+   [
+    "hide slate",
+    "#39424d"
+   ],
+   [
+    "pale wheat",
+    "#ead9a0"
+   ]
+  ],
+  "kit": "a pair of broad bearded axes with pale ash hafts and red-corded grips",
+  "variant": "paired bearded axes",
+  "work": "Animal Handling: feeds, brushes and beds down the company's hounds in the kennels",
+  "lowerGarment": "fitted matte dark slate hide breeches"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-2",
+  "name": "Wolfkin twin-cutlass pirate",
+  "archetypeFamily": "sly rogue",
+  "twist": "Boisterous former pirate who robs you with one hand, shakes yours with the other, and returns the wedding ring",
+  "personality": "Loud, quick-fingered and impossible to stay angry at; he tells you exactly what he stole, lies about why, and never keeps anything given for love",
+  "expression": "a wide crooked grin with one gold fang, one eyebrow up",
+  "face": "a wolf's face with sun-faded brown fur, a cream muzzle, a long narrow muzzle, sly sea-green eyes with dark rims, a notch through one eyebrow, one gold fang and two gold hoops in the right ear; dark brown dreadlocks strung with old coins, growing out of his crown fur and falling behind his ears to the shoulders",
+  "body": "lean",
+  "bodyText": "lean wiry furry build, sun-faded brown fur with a cream furry chest, a narrow waist, corded forearms and a long scruffy tail",
+  "heightCm": 178,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "laced jersey and fitted breeches",
+  "clothes": "a skintight white knitted jersey with deep marine stripes, laced down the front and loosened at the throat to show cream chest fur, sleeves pushed to the elbows, tight deep marine sea-hide breeches laced at the hips, a pirate-red bandana tied around his brow below the ears, folded-top marine boots",
+  "palette": [
+   [
+    "pirate red",
+    "#cf2233"
+   ],
+   [
+    "sea stripe",
+    "#f1f4f4"
+   ],
+   [
+    "deep marine",
+    "#12506b"
+   ]
+  ],
+  "kit": "a pair of broad cutlasses with brass shell guards and red-wrapped grips",
+  "variant": "paired cutlasses",
+  "work": "Roguery: the Salon's loudest courtier, charming guests with sleight of hand and tall sea stories"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-3",
+  "name": "Wolfkin sabre dancer",
+  "archetypeFamily": "showman",
+  "twist": "Sabre dancer who books ambushes like performances, complete with entrance, finale, and a rose for survivors",
+  "personality": "Grand, flirtatious and tireless; he rehearses every ambush, fishes for applause from his enemies, and sulks for a day if anyone misses the finale",
+  "expression": "a sultry half-lidded gaze, a dazzling stage smile",
+  "face": "a wolf's face with glossy cinnamon-gold fur, a white muzzle and white brow spots, an elegant tapered muzzle, long-lashed golden eyes lined with black kohl, a small turquoise stud in each ear; long sleek black hair growing out of his crown fur, banded with gold rings and falling between and behind his ears to the waist",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, cinnamon-gold fur with a white furry chest, defined pecs and abs, a trim dancer's waist, strong thighs and a plush brushed tail",
+  "heightCm": 184,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest dancer silks",
+  "clothes": "a sheer saffron silk dancer's jacket with wide floating sleeves, fully open over a bare white-furred chest, billowing sheer saffron silk trousers gathered at the ankles over opaque ruby fitted shorts, a wide ruby belt set with turquoise beads, turquoise beaded armlets, gold anklets on bare paws",
+  "palette": [
+   [
+    "saffron silk",
+    "#ff9f1c"
+   ],
+   [
+    "ruby",
+    "#b0123b"
+   ],
+   [
+    "turquoise bead",
+    "#27b6a4"
+   ]
+  ],
+  "kit": "twin slim, deeply curved dancing sabres with gilded hilts and short ruby tassels, and one red silk rose tucked into his belt",
+  "variant": "twin dancing sabres",
+  "work": "Artistry: the tavern's star dancer, performing veil and drum dances for the evening crowd"
+ },
+ {
+  "kind": "merc",
+  "group": "dual-wield",
+  "job": "Dual wield (Melee fighting style)",
+  "id": "dual-wield-4",
+  "name": "Wolfkin sword-and-dagger sellsword",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "Cold blade who refuses to learn your name until you outlive the contract, and has learned two",
+  "personality": "Curt, exact and unmoved by pleading or praise; he calls comrades by their number on the payroll and ties one knot in a green cord for each name he has bothered to learn",
+  "expression": "a flat, cold stare, mouth closed, chin slightly lowered",
+  "face": "a wolf's face with sleek ash-grey fur, a sharp black mask marking over the muzzle and around the eyes, piercing pale venom-green eyes, a straight narrow muzzle with one thin old scar across the bridge, tall black-tipped ears; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "hard-cut hunk furry build, ash-grey fur with a pale grey furry chest, broad shoulders, tight abs, long legs and a sleek black-tipped tail",
+  "heightCm": 188,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "black mail with a single pauldron",
+  "clothes": "a close-fitting matte black mail hauberk to mid-thigh, belted tight at the waist, its collar split to show pale chest fur, one plain steel pauldron on the left shoulder, wrap-grey cloth bindings from wrist to elbow and around the shins, narrow black trousers, black boots, a thin venom-green cord with two knots tied around the belt",
+  "palette": [
+   [
+    "matte mail",
+    "#2a2d33"
+   ],
+   [
+    "wrap grey",
+    "#8c9298"
+   ],
+   [
+    "venom",
+    "#5fbf4a"
+   ]
+  ],
+  "kit": "a plain straight longsword with a blackened crossguard, and a parrying dagger with long swept side-guards and a venom-green wrapped grip",
+  "variant": "longsword and parrying dagger",
+  "work": "Intimidation: the Training Pit's trainer, who drills new thralls into obedience with a stare and very few words"
+ }
+]

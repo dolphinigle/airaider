@@ -1,0 +1,222 @@
+[
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-1",
+  "name": "Wolfkin incense-monk thrall",
+  "archetypeFamily": "zealot",
+  "twist": "Believes every smell is a prayer going up, so he blesses the soap vats, thanks the sulphur and has never met a stink he could not love",
+  "personality": "radiantly devout and unshakably calm; greets each new smell with closed-eyed gratitude and gently preaches to anyone holding their nose",
+  "expression": "blissful half-lidded smile, nostrils slightly flared",
+  "face": "a handsome adult wolf face with smoke-white fur, a sharply bordered black muzzle and black nose, calm amber-gold eyes with dark rims, a strong straight muzzle, tall white ears with black inner edges, a thumb-smudge of grey ash on the brow; short sleek fur over his crown, no head hair",
+  "body": "hunk",
+  "bodyText": "athletic muscular furry build, smoke-white fur with a paler white furry chest, defined pecs and flat abs, long strong legs, black paws and forearms dusted with pale ash",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a saffron-stained linen loincloth wrapped low on the hips and knotted at one side, its frayed edge hanging to mid-thigh, over a narrow undyed cloth waistband; chest, belly and legs bare, feet bare",
+  "palette": [
+   [
+    "stained saffron",
+    "#bd8b3c"
+   ],
+   [
+    "undyed linen",
+    "#cfc3a5"
+   ],
+   [
+    "smoke-white fur",
+    "#d3d3d1"
+   ]
+  ],
+  "kit": "a round pierced clay incense burner on three short cords, thin pale smoke curling from its holes",
+  "variant": "clay incense burner",
+  "work": "Alchemy: blends scented oils and perfumes the soap in the alchemy workshop",
+  "disposition": "Serene",
+  "before": "Tended the incense of a hilltop monastery, mixing resins and oils for its hourly smoke until raiders followed the scent to the gate",
+  "clothesKind": "rags",
+  "ragsCut": "bare",
+  "restraintWeight": "very light",
+  "restraint": "A single thin undyed cord is tied round his left wrist, its short end frayed.",
+  "jobPiece": "clay incense burner on cords",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-2",
+  "name": "Wolfkin royal dye-master thrall",
+  "archetypeFamily": "strict perfectionist",
+  "twist": "Sold over one shade of wrong blue, he now sorts the thrall master's shelves by hue and then by toxicity, and will not be told which matters more",
+  "personality": "exacting, tireless and proud of good work; remakes a whole batch over a tint nobody else can see, then helps the next thrall get theirs right",
+  "expression": "focused narrow-eyed look, one brow raised in judgement",
+  "face": "a distinguished adult wolf face with warm grey fur, a pale ash-grey muzzle and cheeks, keen copper-orange eyes under straight dark brows, a long noble muzzle, upright ears with a fleck of blue dye on one tip; neat navy-blue hair growing out of his crown fur, pulled back between the ears into a tight topknot",
+  "body": "bara",
+  "bodyText": "massive broad-shouldered furry build, warm grey fur with a pale ash-grey furry chest, heavy pecs, thick arms and sculpted abs, both paws tinted deep blue to the wrists by years of dye",
+  "heightCm": 195,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a long coarse work smock to mid-shin, dip-dyed in uneven horizontal bands of faded blue and faded madder red, closed at the throat, broad across the shoulders, sleeves tied tight at the wrists with cord, hem frayed but trimmed level; plain undyed foot wraps",
+  "palette": [
+   [
+    "faded blue",
+    "#5c7699"
+   ],
+   [
+    "faded madder",
+    "#a35a55"
+   ],
+   [
+    "swatch blue",
+    "#2459c4"
+   ]
+  ],
+  "kit": "a round-bellied glass flask half full of clear blue dye",
+  "variant": "glass dye flask",
+  "work": "Alchemy: brews dyes, bleaches and fine soaps in the alchemy workshop, grading every batch by colour",
+  "disposition": "Earnest worker",
+  "before": "Master of the royal dye-house for sixteen years, until a coronation cloak came out one shade off and the queen sold him the same afternoon",
+  "clothesKind": "rags",
+  "ragsCut": "covered",
+  "restraintWeight": "light",
+  "restraint": "A broad flat rawhide collar sits exactly centred on his neck, its front smooth and plain all the way round.",
+  "jobPiece": "round glass flask of blue dye",
+  "keepsake": "a small square of true-blue silk, the shade he was sold for missing, pinned inside one cuff with its corner showing"
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-3",
+  "name": "Wolfkin relic-forger thrall",
+  "archetypeFamily": "bishop cynic",
+  "twist": "Boiled goose fat into holy oil and sold it by the jar; twice it truly healed someone, and he has never forgiven it for that",
+  "personality": "dry, bitter and quietly decent; mocks every miracle, expects nothing, and still slips the good salve to whoever is hurting",
+  "expression": "weary crooked smirk, tired heavy-lidded eyes",
+  "face": "a ruggedly handsome adult wolf face with yellow-grey fur, a paler straw-coloured muzzle and throat, dark brown ears, sharp pale-green eyes with shadowed lids, a thick blunt muzzle with an old nick across the bridge, rough cheek ruffs; lank black hair growing out of his crown fur, tied back low with loose strands beside his jaw",
+  "body": "bara",
+  "bodyText": "huge thickset furry build, coarse yellow-grey fur with a straw-coloured furry chest, deep pecs, bull neck, heavy forearms and hard sculpted abs, a few old healed welts across the shoulders",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "shirt straining over the arms",
+  "clothes": "a tight faded-aubergine wool shirt straining over chest and upper arms, sleeves pushed to the elbow, one shoulder seam split; a short frayed greasy-tan hide vest laced over it; snug tan trousers shiny with old grease at the thighs, patched at one knee; scuffed ankle boots",
+  "palette": [
+   [
+    "faded aubergine",
+    "#5d4560"
+   ],
+   [
+    "greasy tan",
+    "#a38a62"
+   ],
+   [
+    "yellow-grey fur",
+    "#a89c78"
+   ]
+  ],
+  "kit": "a squat stoneware oil jar with a cork stopper and a blank paper label",
+  "variant": "stoneware oil jar",
+  "work": "Alchemy: renders fat into lamp oil, soap and salves in the alchemy workshop",
+  "disposition": "Resigned",
+  "before": "Forged saints' relics and boiled up holy oil behind a pilgrim road chapel, until a healed cripple's grateful family led the bailiffs to his door",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough dark iron manacles close round each wrist, joined by a short heavy chain that pulls taut against his thick forearms.",
+  "jobPiece": "stoppered stoneware oil jar",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-4",
+  "name": "Wolfkin love-potion peddler thrall",
+  "archetypeFamily": "showman",
+  "twist": "His famous love potion was coloured water; the wink he handed over with it did all the work, and he still offers refunds nobody has ever claimed",
+  "personality": "warm, shameless and delighted by an audience; flatters guards and cellmates alike, and makes each one feel like the only customer",
+  "expression": "dazzling lopsided grin, one brow lifted, warm inviting eyes",
+  "face": "a charming adult wolf face with peach fur, a white muzzle and white cheeks, bright magenta-pink eyes with long dark lashes, a short broad muzzle made for grinning, one small gold-furred freckle patch under the left eye, soft rounded ear tips; glossy violet-black curls growing out of his crown fur, tumbling between the ears and over one temple",
+  "body": "musclegut",
+  "bodyText": "big muscles with a big round belly, peach furry build with a white furry chest and belly, thick arms, wide soft-edged pecs, sturdy thighs, a plush peach tail with a white tip",
+  "heightCm": 182,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "belly window, cropped showman's doublet",
+  "clothes": "a cropped faded-fuchsia velvet doublet worn bald at the edges, hooked shut only across his chest and cut away below it in a wide arch that bares his whole round belly, with big puffed sleeves slashed to show dusty-charcoal lining; full dusty-charcoal knee breeches with thin pale stripes, patched at the seat, darned pale stockings and scuffed low shoes with one tarnished buckle",
+  "palette": [
+   [
+    "faded fuchsia",
+    "#b0567f"
+   ],
+   [
+    "dusty charcoal",
+    "#57545a"
+   ],
+   [
+    "peach fur",
+    "#eab08e"
+   ]
+  ],
+  "kit": "a small glass vial of rose-pink liquid with a heart-shaped stopper",
+  "variant": "heart-stoppered vial",
+  "work": "Alchemy: mixes perfumes, bath oils and sweet cordials in the alchemy workshop",
+  "disposition": "Charmer",
+  "before": "Sold love potion from a painted wagon to sold-out crowds, until a duchess fell for the peddler instead of her duke",
+  "clothesKind": "worn-out",
+  "ragsCut": "",
+  "restraintWeight": "middle",
+  "restraint": "Rough iron cuffs hold both wrists on one long slack chain that loops below his belly, and a thin hammered iron collar, its front smooth and plain all the way round, sits at his throat.",
+  "jobPiece": "heart-stoppered glass vial",
+  "keepsake": ""
+ },
+ {
+  "kind": "thrall",
+  "group": "thrall-alchemy",
+  "job": "Alchemy (top skill of a thrall)",
+  "id": "thrall-alchemy-5",
+  "name": "Wolfkin apothecary's assistant thrall",
+  "archetypeFamily": "kuudere",
+  "twist": "Answers everything in drams and degrees, and denies all knowledge of the honey that keeps turning up in the cough medicine",
+  "personality": "cool, precise and sparing with words; shows he cares only in corrected doses, warmer blankets and unexplained honey",
+  "expression": "flat composed stare, the faintest softness at the eyes",
+  "face": "an elegant adult wolf face with frost-blue fur, a clean white muzzle and throat, pale silver eyes with fine dark lashes, a slim tapered muzzle, high narrow cheeks, tall ears with the tip of the right one lost to frostbite; straight pale-mint hair growing out of his crown fur, cut to the jaw behind the ears with a blunt fringe above the eyes",
+  "body": "lean",
+  "bodyText": "lean toned furry build, frost-blue fur with a white furry chest and underside, flat stomach, wiry arms, long legs and long careful fingers",
+  "heightCm": 177,
+  "bulge": "none",
+  "clothingFamily": "",
+  "clothingSubtype": "",
+  "clothes": "a thin ice-grey tunic crossed over the chest and wrapped close to the waist with a strip of dull-indigo cloth, shoulders neatly patched, hem torn at the hip; narrow dull-indigo trousers close to the leg, frayed above the ankle; grey cloth wraps round the fingers and palms",
+  "palette": [
+   [
+    "ice grey",
+    "#aeb9bf"
+   ],
+   [
+    "dull indigo",
+    "#4a5270"
+   ],
+   [
+    "frost-blue fur",
+    "#b4cbdc"
+   ]
+  ],
+  "kit": "a long-handled brass measuring spoon",
+  "variant": "brass measuring spoon",
+  "work": "Alchemy: measures and brews cough syrups, salves and tonics in the alchemy workshop",
+  "disposition": "Cold",
+  "before": "Weighed medicines for a mountain apothecary, and was taken on a blizzard road while carrying a fever cure that he delivered first",
+  "clothesKind": "rags",
+  "ragsCut": "fitted",
+  "restraintWeight": "none",
+  "restraint": "none",
+  "jobPiece": "brass measuring spoon",
+  "keepsake": ""
+ }
+]

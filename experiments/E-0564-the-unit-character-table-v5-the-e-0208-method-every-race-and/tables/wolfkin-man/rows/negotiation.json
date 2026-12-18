@@ -1,0 +1,182 @@
+[
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-1",
+  "name": "Wolfkin silk-robed broker",
+  "archetypeFamily": "smiling schemer",
+  "twist": "His smile never moves, and he lets you win every point except the one that mattered",
+  "personality": "Soft-spoken, flattering and endlessly patient; he concedes with a sigh, thanks you warmly, and has already sold what you just signed away",
+  "expression": "serene closed-eye smile, one brow faintly raised",
+  "face": "a handsome wolf face with pale cream fur, a white muzzle and cheeks, a long refined snout, narrow upturned amber eyes usually curved shut, a thin darker cream line along each eyelid, tall neat ears; smooth glossy black hair growing from his crown fur, parted between the ears and tied in a low tail down his back",
+  "body": "hunk",
+  "bodyText": "tall hunk furry build, broad shoulders and a trim waist, pale cream fur with a white furry chest, long elegant clawed hands, a sleek brushed cream tail",
+  "heightCm": 187,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, plain",
+  "clothingSubtype": "merchant robes",
+  "clothes": "flowing floor-length jade green merchant robes with very wide sleeves lined in ivory, a crisp folded ivory collar crossed high at the throat, a broad lacquer red sash knotted at the waist with a small carved jade pendant, soft black cloth shoes; only his face, hands and tail show",
+  "palette": [
+   [
+    "jade",
+    "#3fa37c"
+   ],
+   [
+    "ivory",
+    "#f5efdc"
+   ],
+   [
+    "lacquer red",
+    "#a32024"
+   ]
+  ],
+  "kit": "a lacquer red wooden abacus with ivory beads and a plain ivory folding fan",
+  "variant": "abacus and fan",
+  "work": "Negotiation: brokers the company's trade deals at the market, settling prices between buyers and sellers"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-2",
+  "name": "Wolfkin gentleman hostage broker",
+  "archetypeFamily": "gentleman",
+  "twist": "He pours the tea himself at every parley, and his sudden silence has ended two sieges",
+  "personality": "Grave, gallant and unhurried; he offers the enemy the better chair, never interrupts, and simply stops talking when someone threatens a captive",
+  "expression": "calm, courteous half-smile with a steady, weighty gaze",
+  "face": "a noble, strong-jawed wolf face with charcoal fur, a silver muzzle and silver brows, deep-set pale grey eyes, thick silver-edged cheek ruffs brushed smooth, a small nick in the left ear; short sleek charcoal fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "massive bara furry build, huge shoulders and arms, heavy pecs and sculpted abs, charcoal fur with a silver furry chest, a thick well-brushed charcoal tail",
+  "heightCm": 194,
+  "bulge": "none",
+  "clothingFamily": "skintight",
+  "clothingSubtype": "corset-waistcoat",
+  "clothes": "a sleeveless burgundy brocade corset-waistcoat laced tight up the front, cinching his waist under his heavy pecs, a champagne silk cravat pinned at the throat, close-fitted dove grey breeches, tall polished burgundy boots, champagne ribbon garters on his bare furry upper arms; his big arms and the silver fur at his collarbones show",
+  "palette": [
+   [
+    "dove grey",
+    "#b7b3ad"
+   ],
+   [
+    "burgundy",
+    "#6e1a2f"
+   ],
+   [
+    "champagne",
+    "#ecd9ac"
+   ]
+  ],
+  "kit": "a dark wooden walking cane with a heavy silver wolf-head top and a small porcelain teapot",
+  "variant": "silver-topped cane",
+  "work": "Negotiation: bargains ransoms and prisoner exchanges as the company's broker"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-3",
+  "name": "Wolfkin upstart silk trader",
+  "archetypeFamily": "ambitious",
+  "twist": "Once a barefoot dockside errand runner, he has already chosen which palace he will buy, and its curtains",
+  "personality": "Quick, charming and shamelessly hungry for more; he haggles for sport, tips every errand runner double, and treats each sale as one more palace stair",
+  "expression": "bright, confident grin with a gleam in his eyes",
+  "face": "a young, striking adult wolf face with caramel fur, a cream muzzle and cream spots above the brows, vivid turquoise eyes, a sharp jaw, one gold-capped fang, three small gold rings in the right ear; glossy dark brown hair growing from his crown fur, slicked back between the ears and curling at the nape",
+  "body": "hunk",
+  "bodyText": "athletic hunk furry build, firm pecs and defined abs from years of hauling cargo, caramel fur with a cream furry chest and stomach, a lively caramel tail with a cream tip",
+  "heightCm": 181,
+  "bulge": "none",
+  "clothingFamily": "revealing",
+  "clothingSubtype": "open chest, merchant coat",
+  "clothes": "a rich turquoise silk knee coat with coin gold embroidery on the cuffs and lapels, worn wide open over his bare cream chest and layered gold chains, snug snow white trousers with a gold-buckled belt, pointed turquoise slippers; his chest, abs and hips' fur line show",
+  "palette": [
+   [
+    "turquoise",
+    "#1fb5b0"
+   ],
+   [
+    "coin gold",
+    "#dba520"
+   ],
+   [
+    "snow",
+    "#fbfbf7"
+   ]
+  ],
+  "kit": "small brass coin scales and a ring of bright sample silks",
+  "variant": "coin scales and silks",
+  "work": "Negotiation: trades silks and fine goods for the company, buying cheap off the ships and selling dear"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-4",
+  "name": "Wolfkin mercenary contract broker",
+  "archetypeFamily": "heartless sellsword",
+  "twist": "He prices lives to the copper, keeps every bargain exactly, and mourns only unpaid invoices",
+  "personality": "Dry, exact and unmoved by tears or threats; he will not cheat you by a single coin, nor forgive you one",
+  "expression": "cold, level stare, mouth flat, faintly bored",
+  "face": "a hard, handsome wolf face with steel grey fur and an ashy muzzle, heavy-lidded copper eyes, a broad blunt snout crossed by one old pale scar, dark grey fur around the eyes, a dull copper ring in the left ear; short sleek steel grey fur over his crown, no head hair",
+  "body": "bara",
+  "bodyText": "powerful bara furry build, thick neck, barrel chest, sculpted abs and heavy forearms, steel grey fur with an ashy furry chest, a dense dark-tipped tail",
+  "heightCm": 190,
+  "bulge": "none",
+  "clothingFamily": "armored",
+  "clothingSubtype": "brigandine with half-cloak",
+  "clothes": "a fitted gunmetal blue brigandine with rows of dull copper rivets over a dark padded arming coat, an ash grey half-cloak with a thick fur collar hung from the left shoulder, a wide leather belt studded with old copper coins, copper-edged steel bracers, dark gunmetal trousers and heavy buckled boots; only his head, hands and tail show",
+  "palette": [
+   [
+    "gunmetal blue",
+    "#3d4a5c"
+   ],
+   [
+    "dull copper",
+    "#b06c46"
+   ],
+   [
+    "ash",
+    "#cfcfcb"
+   ]
+  ],
+  "kit": "a bundle of rolled blank parchments closed with copper-coloured wax seals, and a broad-bladed dagger in a belt sheath",
+  "variant": "sealed scrolls, broad dagger",
+  "work": "Negotiation: sets the fees and terms of the company's mercenary contracts and collects what is owed"
+ },
+ {
+  "kind": "merc",
+  "group": "negotiation",
+  "job": "Negotiation (work skill)",
+  "id": "negotiation-5",
+  "name": "Wolfkin honest spice trader",
+  "archetypeFamily": "nice guy",
+  "twist": "He talks customers out of things they cannot afford, and somehow still finishes the day ahead",
+  "personality": "Hearty, frank and generous with samples; he remembers what your mother cooks, rounds every price down, and is puzzled that the whole town shops with him",
+  "expression": "wide, warm smile with crinkled eyes",
+  "face": "a broad, friendly wolf face with warm brown fur, a cream muzzle and full cream cheek ruffs, round honey-brown eyes, a big dark nose, one ear that flops at the tip; a tousled ginger crop of hair growing out of his crown fur between the ears",
+  "body": "bear",
+  "bodyText": "big bear furry build, wide heavy shoulders, thick arms and a solid round belly, warm brown fur with a cream furry chest and belly, a huge fluffy brown tail",
+  "heightCm": 185,
+  "bulge": "none",
+  "clothingFamily": "non-revealing, body-hugging",
+  "clothingSubtype": "waistcoat straining over the belly",
+  "clothes": "a snug tomato red wool waistcoat with its wooden buttons straining over his belly, a linen shirt with meadow green checks stretched over his thick arms and rolled to the elbows, the collar unbuttoned on a tuft of cream chest fur, full linen-coloured trousers tucked into brown ankle boots, a meadow green neckerchief",
+  "palette": [
+   [
+    "tomato",
+    "#dd4b39"
+   ],
+   [
+    "meadow",
+    "#6aa05a"
+   ],
+   [
+    "linen",
+    "#f1e6cf"
+   ]
+  ],
+  "kit": "brass hand scales and a cluster of small drawstring spice pouches on a belt cord",
+  "variant": "hand scales and spices",
+  "work": "Negotiation: runs the company's market stall, weighing out spices and haggling fair prices with the townsfolk"
+ }
+]
