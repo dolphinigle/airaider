@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 bear rookie springing off a rearing beanstalk with a beanpod club, leap; 2 old shield-grower paring a living tower shield, power stance; 3 boaster hauling up whips of kelp with a driftwood staff, cast or channel; 4 soft camp father offering cake to a frog in amber, lean; 5 grump under a giant leaf slipping ivy into a boot, kneel or crouch; 6 tipsy idler sweeping a cape of flowering vine, side swing. No shape repeats, overhead is left out, and the two least-used allowed shapes (cast, leap) are in. With the scenery hidden they still read as a reckless jump, a craftsman's test, a grand bluff, a kindness, a mean prank and a lazy bullfighter's pass."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--spirit-nature-1",
+   "name": "Magic-Bean Rookie",
+   "twist": "an eager first-season recruit who spends every coin on peddlers' magic beans, and finds out which ones are real by planting them in the middle of a fight",
+   "personality": "Earnest, generous and hopelessly easy to sell to; every bad bargain only convinces him the next bean will be the great one.",
+   "archetypes": [
+    "earnest rookie",
+    "spendthrift"
+   ],
+   "changed": "",
+   "face": "a broad, open young adult orc face with warm moss-green skin, a wide flat nose, short blunt tusks, thick dark brows, bright hazel eyes, a full chestnut beard and tousled chestnut curls",
+   "bodyText": "a towering bear build, barrel chest, thick arms and a heavy solid belly under snug cloth, moss-green skin showing at the face, neck and hands",
+   "heightCm": 198,
+   "clothes": "a brand-new plum brocade doublet, waist-length and buttoned to the throat, hugging his chest and belly with the buttons straining, sleeves tight on thick arms; fitted cream wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a brass-buckled belt and tall brown boots with showy yellow cuffs",
+   "clothingSubtype": "overpriced dandy doublet",
+   "kit": "a giant green beanpod used as a club, a thick leafy beanstalk sprung from one of his beans, a fat drawstring bean pouch on his belt",
+   "variant": "giant beanpod club",
+   "work": "Tailoring: lets out a strained seam with quick small stitches; smooths a length of costly brocade flat with both palms",
+   "palette": [
+    [
+     "plum brocade",
+     "#6b2a5e"
+    ],
+    [
+     "brass yellow",
+     "#d9a62e"
+    ],
+    [
+     "bean green",
+     "#5fa83a"
+    ]
+   ],
+   "pose": "In mid-air, springing off the curling tip of a rearing beanstalk, knees tucked and boots clear of it, whole body pitched forward. His left hand still grips a trailing tendril behind him; his right holds the giant beanpod club drawn back at hip height. Eyes wide, mouth open in an astonished, delighted yell.",
+   "shape": "leap",
+   "setting": "At night by lamplight, in thin fog, in the serpent cove: wrecks on the rocks, scorched rock, glints of gold, huge claw marks. A lantern on a mast.",
+   "faces": [
+    "bright attentive eyes, brows lifted, lips parted as if about to volunteer",
+    "a huge proud grin showing both blunt tusks, cheeks bunched over his beard",
+    "brows knotted hard, jaw set, tusks jutting, trying his utmost to look fearsome",
+    "eyes popping, mouth a round gape, a bean sprout curling up out of his hair"
+   ]
+  },
+  {
+   "id": "orc-man--spirit-nature-2",
+   "name": "Either-Side Shield Grower",
+   "twist": "a grizzled craftsman who raises a living tower shield from a single maple seed for whichever side pays first, then bets his whole fee that nobody on the other side can split it",
+   "personality": "Dry, level and unsentimental about work; only a wager puts light in his eyes.",
+   "archetypes": [
+    "mercenary professional",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a weathered mature orc face with grey-green skin, deep lines beside the mouth, a long broken nose, one chipped tusk, narrow pale-gold eyes, a trimmed silver beard and iron-grey hair tied in a short tail",
+   "bodyText": "a mature build, broad-shouldered and firm with thick forearms and a sturdy waist, grey-green skin with old pale nicks on the hands",
+   "heightCm": 183,
+   "clothes": "a lamellar cuirass of russet-lacquered bark plates laced with cream cord, matching shoulder guards and hanging thigh plates, over a fitted charcoal quilted coat with the sleeves pushed up to bare his forearms; dark wool trousers, fur-lined boots",
+   "clothingSubtype": "bark-plate lamellar",
+   "kit": "a chest-high tower shield of living maple wood with red leaves budding along its rim, a hooked grafting knife, a belt pouch of winged maple seeds",
+   "variant": "living maple tower shield",
+   "work": "Crafting: pares the rim of a growing shield in long curling shavings; presses a seed into a wood joint and binds it with cord",
+   "palette": [
+    [
+     "russet lacquer",
+     "#a3452a"
+    ],
+    [
+     "charcoal wool",
+     "#3c3f45"
+    ],
+    [
+     "birch cream",
+     "#e6dcc3"
+    ]
+   ],
+   "pose": "Standing square with boots planted wide, the living tower shield grounded upright against his left thigh. His left palm presses flat to its face, where fresh red leaves unfurl between his fingers; his right hand draws the hooked grafting knife along the rim, lifting one long curl of wood. He looks up from under his brows with a thin gambler's smile.",
+   "shape": "power stance",
+   "setting": "At dawn, in light snowfall, among the samara houses: wing-shaped seed screens, paired maple seed plates, branch-frame doorways. Pale wood shavings on the snow.",
+   "faces": [
+    "level, patient gaze, one brow slightly raised, mouth a flat line",
+    "a slow crooked grin around the chipped tusk, eyes glinting over a sure bet",
+    "eyes narrowed to slits, jaw hard, lines cut deep beside the mouth",
+    "brows shot up, jaw slack, a spinning maple seed stuck in his silver beard"
+   ]
+  },
+  {
+   "id": "orc-man--spirit-nature-3",
+   "name": "Sea-Commanding Braggart",
+   "twist": "a roaring shell-artist who tells every crowd that the sea obeys him, when he has only memorised the tides, and is always more startled than anyone when the kelp really does get up and fight",
+   "personality": "Loud, warm and fearless for exactly as long as someone is watching; burns for any cause with an audience.",
+   "archetypes": [
+    "hot-blooded",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a handsome square-jawed orc face with teal-green skin, high cheekbones, a straight strong nose, long polished tusks, vivid orange eyes, clean-shaven, with wind-tossed sun-bleached sandy hair to the jaw",
+   "bodyText": "a hunk build, wide shoulders, a deep chest and a trim waist filling out plain cloth, teal-green skin at the throat, forearms and bare calves",
+   "heightCm": 191,
+   "clothes": "a plain oat-coloured wool fisher's tunic, hip-length and loose at the body, sleeves rolled to the elbow, with a laced neck; a faded sea-blue cloth belt; plain blue trousers rolled to the knee; bare feet; a single coral bead on a neck cord",
+   "clothingSubtype": "plain fisher's homespun",
+   "kit": "a tall twisted driftwood staff no higher than his shoulder, set with cockle shells; long ribbons of living brown-green kelp that answer to it",
+   "variant": "driftwood kelp staff",
+   "work": "Artistry: presses cockle shells into wet plaster one by one; steps back, squints and nudges a single shell with his thumb",
+   "palette": [
+    [
+     "oat wool",
+     "#d8c7a0"
+    ],
+    [
+     "sea blue",
+     "#2f6f9f"
+    ],
+    [
+     "coral",
+     "#ee6f57"
+    ]
+   ],
+   "pose": "Lunging one bare foot forward in wet sand, chest thrown out, his right hand driving the driftwood staff upright into the ground before him. His left arm sweeps wide with fingers spread, and three thick ribbons of kelp rear up around him, curling forward like striking snakes. Head high, teeth bared in a triumphant shout.",
+   "shape": "cast or channel",
+   "setting": "In the morning, clear, on the tide causeway: a curving strip of wet silver sand, a steep abbey island, sea on both sides, a stranded cart, cockle shells.",
+   "faces": [
+    "chin up, steady orange eyes, a faint smile waiting to be admired",
+    "a dazzling wide grin, both long tusks gleaming, one brow cocked",
+    "a full-throated snarl, brows slammed down, hair blown across his forehead",
+    "eyes bulging and mouth twisted in alarm, a wet strand of kelp slapped over his head"
+   ]
+  },
+  {
+   "id": "orc-man--spirit-nature-4",
+   "name": "Second-Helpings Grove Father",
+   "twist": "a camp cook and grove-healer who adopts everyone he meets, scolds them for being thin, and cannot walk past a frog trapped in amber without offering it some cake",
+   "personality": "Openly loving, fussy and tireless; hugs first, lectures second, refills the bowl throughout.",
+   "archetypes": [
+    "deredere",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a round, kind orc face with pale sage-green skin, full rosy cheeks, a small button nose, short rounded tusks, large soft brown eyes, a neat black goatee and thick black hair in one loose braid over the shoulder",
+   "bodyText": "a chubby build, a big soft belly, full cheeks, little visible muscle, thick soft arms, pale sage-green skin bare from the shoulder down",
+   "heightCm": 193,
+   "clothes": "a sleeveless raspberry-red deerskin jerkin, skintight and stretched smooth over his chest and big belly, laced up both sides with skin showing between the laces; tight cream hide breeches laced at the calves; soft green ankle boots; a sprig of mint tucked behind one ear",
+   "clothingSubtype": "side-laced skintight hide",
+   "kit": "a long rowan-wood ladle with living leaves sprouting from its handle, a small cloth bundle of honey cakes",
+   "variant": "living rowan ladle",
+   "work": "Cooking: stirs a deep pot with the leafing ladle in slow circles; breaks a warm loaf and presses the larger half forward",
+   "palette": [
+    [
+     "raspberry hide",
+     "#b5294e"
+    ],
+    [
+     "fresh cream",
+     "#f0e4c8"
+    ],
+    [
+     "mint leaf",
+     "#58a06c"
+    ]
+   ],
+   "pose": "Leaning his soft weight over a counter on his left forearm, hip cocked and one boot crossed behind the other. His left hand cups a lump of amber with a tiny frog inside; his right holds out a pinch of honey cake right in front of it. The leafy ladle hangs at his belt. His brows are tilted in tender concern.",
+   "shape": "lean",
+   "setting": "At dusk, in a storm, inside the amber merchant's shop: glowing amber panels, black velvet trays, polished lumps, candles, an iron grille. A wooden counter, rain-streaked window.",
+   "faces": [
+    "soft warm gaze, head a little tilted, a gentle welcoming smile",
+    "a beaming grin that squeezes his cheeks round, rounded tusks showing, eyes shining",
+    "a stern fatherly scowl, lips pressed tight, cheeks puffed, nostrils flared",
+    "mouth a horrified O, eyes brimming, cheeks bright pink, the mint sprig standing on end"
+   ]
+  },
+  {
+   "id": "orc-man--spirit-nature-5",
+   "name": "Itch-Ivy Grumbler",
+   "twist": "a sour tunnel-digger who splits rock with living roots, complains through every shift, and repays each annoyance with one ivy leaf in the culprit's boot and a front-row seat for the scratching",
+   "personality": "Blunt, bad-tempered and dependable in a cave-in; small cruelties are the only thing that cheers him up.",
+   "archetypes": [
+    "grump",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a hard, heavy-browed orc face with dusky slate-green skin, a scar through one brow, a short blunt nose, thick upcurved tusks, sharp yellow-green eyes, rough black stubble, the sides of his head shaved under a short black mohawk",
+   "bodyText": "a bara build, huge pectorals, sculpted abs and massive thighs, rain-wet slate-green skin bare from neck to hips",
+   "heightCm": 186,
+   "clothes": "bare-chested, with a harness of plaited dark roots crossing his chest; a low-slung rust-coloured hide kilt split high on both thighs; a wide belt; thick violet-grey wool wraps on his forearms; heavy scuffed digger's boots",
+   "clothingSubtype": "root harness and split kilt",
+   "kit": "one giant round butterbur leaf on a long stem, a sprig of glossy three-leaved ivy, a short knotted root cudgel hanging at his belt",
+   "variant": "ivy and root cudgel",
+   "work": "Mining: feeds a root tip into a rock crack and watches the stone part; rakes the loose rubble clear with both hands",
+   "palette": [
+    [
+     "rust hide",
+     "#9c4a24"
+    ],
+    [
+     "violet grey",
+     "#5d5672"
+    ],
+    [
+     "ivy green",
+     "#8cc63a"
+    ]
+   ],
+   "pose": "Crouched low on his heels, thighs spread and back hunched, rain streaming down his bare shoulders. His left hand holds the giant butterbur leaf over his head by its stem; his right, pinching the ivy sprig between two fingers, lowers it delicately into an empty boot. He glances up sidelong, one corner of his mouth curling around a tusk.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in rain, at the tanning racks: a windy ridge, striped and scaled hides laced in square frames, one enormous wyvern wing pegged out. A pair of empty boots.",
+   "faces": [
+    "a flat, unimpressed stare from under heavy brows, mouth turned down",
+    "a slow wicked grin, tusks bared, eyes bright with someone's bad luck",
+    "a furious glower, scarred brow crushed low, teeth clenched, neck corded",
+    "eyes huge, cheeks darkly flushed, teeth gritted, a red itchy rash spreading over his own nose"
+   ]
+  },
+  {
+   "id": "orc-man--spirit-nature-6",
+   "name": "Bougainvillea Bull-Dodger",
+   "twist": "a wine-loving idler who frightens off enemies by yawning at them, fights with a cape of flowering vine because it does most of the moving, and turns stone sober the moment someone he loves is in the way",
+   "personality": "Drowsy, flirtatious and impossible to hurry; under the wine haze sits a very fast, very protective man.",
+   "archetypes": [
+    "slacker",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a rakish long-jawed orc face with bright olive-green skin, a tipsy flush over the cheekbones, a hooked nose, slim gold-ringed tusks, heavy-lidded violet eyes, a thin moustache and long wavy wine-red hair falling loose",
+   "bodyText": "a bara build, enormous chest and shoulders, sculpted abs, powerful bare thighs, bright olive-green skin gleaming with sweat",
+   "heightCm": 195,
+   "clothes": "a tiny turquoise bullfighter's jacket with silver embroidery, cropped at the ribs and hanging open on his bare chest; very short, tight ivory breeches cut high on the thigh; a narrow turquoise waist cord; ivory stockings rolled below the knee and flat black shoes",
+   "clothingSubtype": "cropped bullfighter's finery",
+   "kit": "a wide sweeping cape woven of living vine and magenta bougainvillea blossom, a small wineskin",
+   "variant": "flowering vine cape",
+   "work": "Intimidation: yawns slowly in a debtor's face while vines creep up the chair legs; taps two fingers on the table and lets the thorns show",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa6a8"
+    ],
+    [
+     "bougainvillea magenta",
+     "#d4268a"
+    ],
+    [
+     "ivory",
+     "#f4ecd9"
+    ]
+   ],
+   "pose": "Hips thrust forward, back arched and weight on one straight leg, he sweeps the flowering vine cape in a low, wide arc past his thigh with his right hand, its thorny hem fanning open and magenta petals streaming off it. His left hand dangles the wineskin loosely by its strap. Chin tipped up, lids half lowered, a lazy smile.",
+   "shape": "side swing",
+   "setting": "At noon, clear, in the bull ring: bright yellow sand, blood-red barriers, white double arcades rising in tiers, a broken lance, dropped roses, a black bull in the gate.",
+   "faces": [
+    "sleepy half-lidded eyes, flushed cheeks, a faint private smile",
+    "a loose, charming grin, one brow raised, gold tusk rings catching the light",
+    "suddenly sober, eyes wide open and cold, jaw tight, no trace of a smile",
+    "violet eyes round, wine dribbling down his chin, blushing to the ears, a blossom stuck to his moustache"
+   ]
+  }
+ ],
+ "tokens": 10581,
+ "secs": 96
+}

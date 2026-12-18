@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 capercaillie berserker twisting in mid-air, raking an empty suit of armour open (leap); 2 rat-form tailor flinging a crock behind him as he digs out brocade (throw or toss); 3 mandrill-form officer strutting in his hero's walk (walk or stride); 4 lobster-form cook, suddenly sober, dragging a tentacle out of a wall (haul carry or drag); 5 manul-form sourpuss squatting to toast an offered bun over a candle (kneel or crouch); 6 mammoth-form prince breaking a post backhanded while hugging a soup pot (side swing). No shape repeats, overhead is unused, and all six stories hold with the scenery hidden."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--melee-natural-or-beast-1",
+   "name": "Slavic Deaf-Fury Grouse Sellsword",
+   "twist": "a courteous hired fighter who goes stone deaf in his red frenzy like a capercaillie in full song, then asks politely what he broke and paints each item in miniature on the bill",
+   "personality": "Quiet, dry and scrupulously fair about money; frightening for a few minutes at a time, and mildly embarrassed afterwards.",
+   "archetypes": [
+    "mercenary professional",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair, wind-reddened skin, broad high cheekbones, a straight blunt nose, deep-set grey eyes and crow's feet, thick brows dyed vermilion, swept-back black hair silver at the temples, a short grizzled beard",
+   "bodyText": "a mature man in his late forties, broad-shouldered and hard with long-worn muscle, fair skin, dark hair greying across his bare chest and down his stomach, old pale scars on his ribs",
+   "heightCm": 186,
+   "clothes": "an open sleeveless black-green wool vest edged in red embroidery, bare chest and stomach beneath, a short back-cape of glossy black grouse feathers fanned like a tail, a wide woven red belt, low-slung fitted dark green wool trousers, bast-wrapped shins and soft hide boots",
+   "clothingSubtype": "open-vested Slavic hunter with a grouse-tail cape",
+   "kit": "a pair of black hide gloves with long curved iron talons, a roll of birch-bark bills and a thin paintbrush tucked in his belt; his beast form, a man-high black capercaillie with scarlet brows and a fanned tail",
+   "variant": "capercaillie form, iron-taloned gloves",
+   "work": "Artistry: paints miniatures on birch bark; he licks the brush to a point, then dabs tiny strokes with his wrist braced on his knee",
+   "palette": [
+    [
+     "grouse green-black",
+     "#1f3b35"
+    ],
+    [
+     "vermilion",
+     "#c8321f"
+    ],
+    [
+     "birch cream",
+     "#e6d8b5"
+    ]
+   ],
+   "pose": "Whole body clear of the ground, hips twisting and knees tucked unevenly, he rakes his right talons down through the breastplate of an empty suit of armour, tearing it open. His left taloned hand is flung back for balance, feather cape fanned wide, teeth bared, eyes blazing. Behind him the great black capercaillie mirrors the strike.",
+   "shape": "leap",
+   "setting": "In the afternoon, dusty, in the thrall mines: rough-cut tunnels, deserted posts, abandoned picks, threads of dark light. One empty suit of plate armour stands before him.",
+   "faces": [
+    "calm and level, lips closed, one vermilion brow slightly raised, patient grey eyes on the viewer",
+    "a confident crooked grin through the grizzled beard, eyes creased warmly",
+    "red brows slammed down, teeth bared, nostrils flared, a furious unblinking stare",
+    "eyes round and mouth open in mortified apology, brows shot high, cheeks pink"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-natural-or-beast-2",
+   "name": "Nordic Missing-Sleeve Rat King",
+   "twist": "a roaring carnival tailor who has dug one rubbish hill for seven years after the lost left sleeve of a dead king's coat, and wears the rest of it every day so the sleeve will know him",
+   "personality": "Huge-hearted, deafeningly jolly and generous with beer; he hears nothing at all once a scrap of brocade is in sight.",
+   "archetypes": [
+    "obsessive",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair, ruddy, freckled skin, a strong square jaw, a once-broken nose and bright hazel eyes, shaggy copper-blond hair under a crooked tin crown, thick sideburns and a gap-toothed grin",
+   "bodyText": "a bara build, massive chest and shoulders, thick arms and sharply sculpted abs, fair freckled skin, copper-blond hair across his chest and forearms, his whole left arm bare",
+   "heightCm": 181,
+   "clothes": "a gaudy violet brocade king's coat cut short at the waist and worn open over his bare chest, its left sleeve missing at the shoulder seam, a crooked tin carnival crown, fitted mustard and violet parti-coloured hose, a wide brown belt stuck with pins, scuffed turned-down boots",
+   "clothingSubtype": "carnival king costume in western brocade",
+   "kit": "hooked iron rat-claws on his fingertips, big tailor's shears at his belt, a threaded needle stuck in his lapel; his beast form, a tiger-sized brown rat with a tin crown",
+   "variant": "rat form, hooked finger-claws",
+   "work": "Tailoring: matches and stitches salvaged brocade; he pinches two edges together, then draws the long thread out to arm's length",
+   "palette": [
+    [
+     "royal violet",
+     "#6a2c70"
+    ],
+    [
+     "mustard",
+     "#d9a21b"
+    ],
+    [
+     "rat brown",
+     "#7a5a44"
+    ]
+   ],
+   "pose": "Bent forward with boots planted wide, he digs like a burrowing rat, his bare left arm flinging a cracked crock back over his shoulder, the pot just leaving his claws. His right hand pulls a strip of violet brocade from the heap. He looks up, beaming with wild hope. Behind him the giant crowned rat digs in the same stance.",
+   "shape": "throw or toss",
+   "setting": "In the morning, clear, on the rubbish hill: a steep slope of old bones, oyster shells, smashed pots and cracked wheels, black crows, a long wooden chute.",
+   "faces": [
+    "cheerful and open, lips parted, hazel eyes bright, tin crown tilted over one brow",
+    "an enormous gap-toothed grin, cheeks bunched, chin up in triumph",
+    "jaw jutting, brows low, teeth clenched, a hot possessive glare",
+    "eyes popping, mouth a wide O, crown slipping down his forehead, freckles lost in a blush"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-natural-or-beast-3",
+   "name": "Nordic Marshal-Aping Mandrill Officer",
+   "twist": "a swaggering young officer who copies his marshal's walk, cough and catchphrases, and, because the marshal's beast is a lion, smugly informs everyone that his own blue-faced mandrill is a rarer sort of lion",
+   "personality": "Insufferably pleased with himself and wrong about most things, yet he would step in front of a cannon for the marshal without a thought.",
+   "archetypes": [
+    "smug",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a Nordic face with pale rosy skin, a long straight nose, sharp cheekbones, ice-blue eyes and a cleft chin, ash-blond hair combed up into a lion-like mane, a stripe of red paint down the nose with blue stripes on both cheeks",
+   "bodyText": "a bara build, huge rounded chest, broad back, heavy thighs and deeply sculpted abs, smooth pale rosy skin bare from collarbones to waist",
+   "heightCm": 188,
+   "clothes": "a cropped bright blue officer's jacket with gold frogging and a tawny fur collar, worn wide open over his bare chest and abs, tight white cavalry breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tall black boots with scarlet tops",
+   "clothingSubtype": "open northern cavalry uniform, cropped",
+   "kit": "blue hide half-gloves with four ivory fangs set over the knuckles, a brass medal he cast for himself; his beast form, a man-high mandrill with a blue and red face and a golden ruff",
+   "variant": "mandrill form, fanged half-gloves",
+   "work": "Intimidation: stares down prisoners and debtors; he leans in slowly until their noses nearly touch, then cracks his fanged knuckles one by one",
+   "palette": [
+    [
+     "mandrill blue",
+     "#2f62b5"
+    ],
+    [
+     "scarlet",
+     "#cf2738"
+    ],
+    [
+     "tawny gold",
+     "#c9a05a"
+    ]
+   ],
+   "pose": "Strutting towards us in a grand slow parade step, front boot landing, chest pushed out and chin high, he has his left hand tucked inside his open jacket like a famous general. His gloved right hand dangles a strip of raw meat by two fingers. He smirks sideways. Behind him the mandrill struts with the same lifted chin.",
+   "shape": "walk or stride",
+   "setting": "At dusk, clear, in the raven tower: white-streaked basalt walls, hundreds of nesting holes, black feathers drifting down, a spiral stone ledge underfoot, a bowl of raw meat.",
+   "faces": [
+    "chin raised, heavy-lidded and superior, a small knowing smile under the red and blue paint",
+    "a dazzling self-satisfied grin, one brow cocked, mane tossed back",
+    "painted nose wrinkled, fangs of a snarl showing, ice-blue eyes narrowed hard",
+    "smugness gone, jaw dropped, eyes huge and starstruck, blushing scarlet around the blue stripes"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-natural-or-beast-4",
+   "name": "Nordic Boiled-Red Lobster Cook",
+   "twist": "a tipsy camp cook who flirts with the whole supper line and glows boiled-lobster red by dusk, but turns cold sober, and his beast form cold blue, the instant someone he loves is in danger",
+   "personality": "Warm, rumpled and shameless with a cup in him; silent, exact and terrifying without one.",
+   "archetypes": [
+    "yottadere",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair skin flushed red over the nose and cheeks, a broad straight nose, laugh lines, heavy-lidded sea-blue eyes, tousled sandy hair going grey, a thick drooping sandy moustache and a stubbled chin",
+   "bodyText": "a mature man of about fifty, solid and strong with thick forearms and a deep chest, smooth fair skin flushed at the throat, sleeves pushed up over the elbows",
+   "heightCm": 186,
+   "clothes": "a plain undyed linen cook's shirt, half unbuttoned and rolled to the elbows, a dark blue wool company waistcoat with horn buttons hanging open, fitted dark blue wool trousers, a faded orange neckerchief, worn black sea boots",
+   "clothingSubtype": "plain ship's cook uniform, rumpled",
+   "kit": "a pair of heavy blue lobster-shell gauntlets with saw-toothed palms, a pewter flask hanging upside down and uncorked from his belt, a wooden ladle through the belt loop; his beast form, a tiger-sized deep blue lobster",
+   "variant": "lobster form, saw-toothed shell gauntlets",
+   "work": "Cooking: simmers fish stew for the company; he skims the pot with a slow turn of the ladle, then sips and pours in a splash from his own cup",
+   "palette": [
+    [
+     "deep lobster blue",
+     "#1d3f66"
+    ],
+    [
+     "boiled orange",
+     "#d9552b"
+    ],
+    [
+     "raw linen",
+     "#cfc6b0"
+    ]
+   ],
+   "pose": "Leaning hard backwards with both heels dug in and knees bent, he drags a thick violet tentacle out of the wall, its length clamped under his right arm, both saw-toothed gauntlets locked round it. His flushed face is suddenly cold, steady and wide awake. Behind him the great blue lobster pulls back with both claws shut.",
+   "shape": "haul carry or drag",
+   "setting": "At night, in lamplit gloom, in the asylum keep: warped stone walls, staring eyes in the cracks, violet glow, an iron oil lamp. One thick tentacle stretches from a crack.",
+   "faces": [
+    "sleepy and amiable, lids low, nose pink, a soft half-smile under the moustache",
+    "a broad tipsy grin, one brow lifted in open flirtation, cheeks glowing",
+    "stone-cold sober, jaw set, sea-blue eyes sharp and still under level brows",
+    "moustache bristling, eyes bulging, mouth fallen open, his face boiled red to the ears"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-natural-or-beast-5",
+   "name": "Nordic Offering-Scorning Manul Prophet",
+   "twist": "a negotiator who believes himself the foretold Lord of the Last Frost, climbs to summit altars to accept the offerings as his due, and finds every single one stale, small or badly wrapped",
+   "personality": "Speaks in dread prophecies and complains between them; nobody has ever pleased him, and he remembers each attempt with secret care.",
+   "archetypes": [
+    "sourpuss",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a Nordic face with very pale skin pink from the cold, a narrow high-bridged nose, flat scowling brows, a downturned full mouth and round amber eyes lined in black, fluffy silver-grey hair sticking out wide over the ears",
+   "bodyText": "a hunk build, broad shoulders, firm full chest, trim waist and defined abs, smooth pale skin pink with cold, arms, stomach and thighs bare",
+   "heightCm": 183,
+   "clothes": "a short indigo Japanese haori with ochre cloud patterns slipping off one bare shoulder, bare chest and stomach, very short fitted indigo wrapped breeches held by a braided ochre cord, a thick grey manul-fur neck ruff, bare thighs, white split-toed socks and fur-topped straw boots",
+   "clothingSubtype": "skimpy eastern mystic with haori and fur ruff",
+   "kit": "plush grey fur mitts with short hooked claws, a black-ribbon seal wound round his left forearm; his beast form, a tiger-sized shaggy grey manul cat with a flat, scowling face",
+   "variant": "manul form, clawed fur mitts",
+   "work": "Negotiation: wears down the other side at the table; he pushes the offer back with one claw, then folds his arms and looks away until it improves",
+   "palette": [
+    [
+     "ink indigo",
+     "#2b2550"
+    ],
+    [
+     "manul grey",
+     "#a9a29a"
+    ],
+    [
+     "ochre",
+     "#c98f3a"
+    ]
+   ],
+   "pose": "Squatting low on the balls of his feet with knees apart, haori slipping from one shoulder, he toasts a white steamed bun on one hooked claw of his right hand over a candle flame. His left hand clutches the fur ruff closed at his throat. He scowls at us in lofty disgust. Behind him the giant manul crouches, equally displeased.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in falling snow, at the summit cairn: a snowy peak, piled stones, candle rings, robed effigies, a low altar heaped with steamed buns.",
+   "faces": [
+    "flat brows, mouth turned down, round amber eyes weighing the viewer and finding little",
+    "a grand villainous grin, chin lowered into the fur ruff, amber eyes gleaming",
+    "scowl deepened to a snarl, silver hair bristling, one clawed mitt raised beside his jaw",
+    "eyes perfectly round, mouth squashed small, hair puffed out, bright pink to the ears"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-natural-or-beast-6",
+   "name": "Nordic Soup-Bearing Mammoth Prince",
+   "twist": "the last prince of a house as dead as the mammoths on its crest, who keeps everybody at a courteous arm's length and cannot stop himself checking that they have all had soup",
+   "personality": "Formal, remote and gravely polite; every cool sentence ends in an order to put on a warmer hat.",
+   "archetypes": [
+    "aloof prince",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair, frost-flushed skin, a long noble nose, heavy straight brows and calm pale green eyes, long rust-brown hair in two thick braids bound with ivory rings, a full combed rust-brown beard",
+   "bodyText": "a bear build, enormous and thick all over, heavy chest, wide solid belly, massive arms and thighs filling his clothes, fair skin, a little light rust hair at the open throat and wrists",
+   "heightCm": 190,
+   "clothes": "a long-sleeved rust-brown quilted wool jerkin laced tight over his chest and belly and ending at the belt, teal knotwork braid at the collar, snug teal wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a short shaggy brown half-cape hanging behind the shoulders, a thin ivory circlet, fur-lined boots",
+   "clothingSubtype": "close-fitted northern court winter dress",
+   "kit": "a pair of ivory bracers, each with one long curved mammoth tusk sweeping forward past the fist, a lidded copper soup pot; his beast form, a shaggy rust-brown mammoth, small for its kind, barely taller than he is",
+   "variant": "mammoth form, curved tusk bracers",
+   "work": "Survival: keeps the company alive in deep snow; he tests the crust with his heel, then packs snow blocks into a windbreak with his forearms",
+   "palette": [
+    [
+     "mammoth rust",
+     "#8a4324"
+    ],
+    [
+     "ivory",
+     "#efe4c8"
+    ],
+    [
+     "glacier teal",
+     "#3f8a94"
+    ]
+   ],
+   "pose": "Boots planted wide and heavy hips turning, he swings his right arm across in a level backhand, the curved tusk snapping a thick black post in two. His left arm hugs the lidded copper soup pot safely against his ribs. Braids fly; his face stays composed and princely. Behind him the shaggy mammoth sweeps its tusks the same way.",
+   "shape": "side swing",
+   "setting": "At dawn, in clear cold, at the snow posts: a wide empty square of snow, black posts in a line, frozen manacles hanging, a far-off brazier.",
+   "faces": [
+    "regal and distant, pale green eyes calm, lips closed within the combed beard",
+    "a rare warm grin, proud and sure, eyes crinkling under the ivory circlet",
+    "heavy brows drawn down, jaw set, a cold royal glare of disapproval",
+    "circlet askew, eyes wide and mouth open in fussing alarm, cheeks red above the beard"
+   ]
+  }
+ ],
+ "tokens": 13057,
+ "secs": 119
+}

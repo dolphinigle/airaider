@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--lightning-1",
+   "name": "Japanese Copper-Boot Courier",
+   "twist": "a company runner who insults everyone he delivers to, trips on every doorstep he crosses, and has won most of his fights by falling into them foot first",
+   "personality": "rude, quick-tongued and easily flustered; tries painfully hard and would rather be called cruel than clumsy",
+   "archetypes": [
+    "klutz",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a Japanese face with fair, cool-toned skin, narrow single-lidded dark eyes, a sharp chin, a thin nose with a small scrape across the bridge, and choppy wet black hair with one teal streak",
+   "bodyText": "lean build, a runner's long hard thighs, narrow waist and wiry shoulders, fair skin showing at the throat and forearms",
+   "heightCm": 173,
+   "clothes": "a dragonkin courier's uniform: a close-fitted teal hide jacket stitched in overlapping scale pattern, high collar, horn toggles down one side, sleeves cut at the elbow, fitted dark teal breeches with ivory side lacing, a slim belt, and knee-high boots plated in copper at the sole, toe and shin",
+   "clothingSubtype": "fitted dragonkin courier uniform",
+   "kit": "copper-shod lightning boots, a flat hide message satchel strapped tight across the back",
+   "variant": "copper-shod boots",
+   "work": "Athletics: runs the wall stairs against a sandglass; beat one, springs off the line with knees high; beat two, catches a toe and windmills his arms to stay upright",
+   "palette": [
+    [
+     "storm teal",
+     "#1f5f66"
+    ],
+    [
+     "horn ivory",
+     "#e6d6ac"
+    ],
+    [
+     "boot copper",
+     "#c8692f"
+    ]
+   ],
+   "pose": "Airborne in a headlong flying kick, half stumble and half attack, right leg driven straight out with white lightning forking off the copper sole, left knee tucked under him. His left arm flails wide, his right hand clamps the satchel strap, and his teeth are bared in a furious, startled grimace.",
+   "shape": "leap",
+   "setting": "At night by lamplight, in a storm, in the postern: a small iron-bound back door in the thick wall, a hanging chain, a rough path down the slope.",
+   "faces": [
+    "bored half-lidded stare, one corner of the mouth pulled down, chin tipped up",
+    "cocky lopsided grin with one sharp tooth showing, scraped nose wrinkled",
+    "brows slammed together, teeth bared mid-insult, shoulders hunched forward",
+    "eyes huge, cheeks scarlet, mouth wobbling open, wet hair sticking up"
+   ]
+  },
+  {
+   "id": "easterner-man--lightning-2",
+   "name": "Korean Rain-Day Firelighter",
+   "twist": "a wilds scout who can light a fire from soaked wood with one spark, tells every shivering soldier that they were the spark, and sits up all night beside whoever is truly cold",
+   "personality": "teasing, warm and forgiving; flirts with everyone for the blush, and turns immovable once somebody needs protecting",
+   "archetypes": [
+    "shameless flirt",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a Korean face with warm ivory skin, soft double-lidded brown eyes, a small mole under the left eye, deep dimples, a straight nose, and wavy chestnut hair half tied back with loose damp strands",
+   "bodyText": "lean build, trim waist and long toned arms clear under close-fitted cloth, warm ivory skin at the hands and throat",
+   "heightCm": 176,
+   "clothes": "a western forester's dress: a mustard wool doublet cut close to the chest and waist with a row of small horn buttons, an oat linen shirt with snug sleeves rolled to the forearm, fitted plum breeches, a hide belt with a tinder pouch, and soft brown knee boots",
+   "clothingSubtype": "fitted medieval forester's doublet",
+   "kit": "a long copper fire-poker with a twisted handle, an armful of split logs, a tinder pouch at the belt",
+   "variant": "copper fire-poker",
+   "work": "Survival: gathers fuel and raises fires in foul weather; beat one, shaves curls of dry heartwood from a wet log with a knife; beat two, touches the poker to the tinder and shields the first flame with his palm",
+   "palette": [
+    [
+     "mustard wool",
+     "#d29a2e"
+    ],
+    [
+     "plum",
+     "#5b2a4f"
+    ],
+    [
+     "oat linen",
+     "#e9dcc0"
+    ]
+   ],
+   "pose": "Carrying a heavy stack of split logs hugged against his chest in his left arm, he leans his hips back against the weight in mid-step. His right hand holds the copper poker low at his side, a small blue-white arc curling at its tip. Head tilted over the logs, he winks with a dimpled smile.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in rain, in the low hearth: a stone hearth room, a smoke-dark lintel, copper pans on the wall. One small rain-streaked window.",
+   "faces": [
+    "soft easy half-smile, one brow slightly raised, damp strand over the cheek",
+    "dimpled grin with one eye winking, the other on the viewer, chin dipped",
+    "smile gone, level protective glare, jaw set, shoulders squared",
+    "blushing to the ears, lips parted, caught out by his own line"
+   ]
+  },
+  {
+   "id": "easterner-man--lightning-3",
+   "name": "Chinese Coffin-Dare Compass Reader",
+   "twist": "a vampire-lore expert who roars challenges at every closed coffin, has never once opened one, and will not set a foot on the floor when his compass needle points the wrong way",
+   "personality": "thunderous boasts over a jumpy heart; oddly calm once the omens agree with him",
+   "archetypes": [
+    "superstitious",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a Chinese face with golden-tan skin, thick straight black brows, wide-set dark eyes, a broad flat-bridged nose, a heavy square jaw, and black hair shaved at the sides with a long braid from the crown",
+   "bodyText": "bara build, huge sculpted chest and shoulders, deep-cut abs and massive thighs, smooth golden-tan skin bare from collarbones to hips, a roaring tiger tattooed across the chest",
+   "heightCm": 178,
+   "clothes": "an open sleeveless persimmon silk jacket cropped at the ribs and worn with nothing under it, low-slung ink-blue trousers loose at the thigh and bound at the calf with jade cords, a wide jade sash knotted at the hip, bare feet, and copper luck-charms on a neck cord",
+   "clothingSubtype": "open-jacketed martial showpiece",
+   "kit": "a broad round copper geomancer's compass with a plain face and a long needle, a string of garlic tied at the hip, copper luck-charms",
+   "variant": "copper geomancer's compass",
+   "work": "Lore: charts the lairs and habits of the undead; beat one, turns the compass slowly and follows the needle with a fingertip; beat two, snaps upright and hastily ties on another charm",
+   "palette": [
+    [
+     "persimmon silk",
+     "#e2582b"
+    ],
+    [
+     "ink blue",
+     "#1b2447"
+    ],
+    [
+     "pale jade",
+     "#58a889"
+    ]
+   ],
+   "pose": "Squatting with both bare feet perched on top of a wine barrel, thighs spread and braid hanging forward, he holds the copper compass level in his left hand as tiny sparks crawl round its rim. His right fist grips the garlic string at his hip. He scowls fiercely, but his eyes are wide and sweat beads his brow.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in dusty air, in the blood cellars: wine vaults, coffins in the racks, black banners, blood-red candles. One wine barrel.",
+   "faces": [
+    "stern puffed-up frown, chin high, eyes a little too wide",
+    "huge boastful grin, thick brows lifted, chest swelled",
+    "full roaring scowl, nose wrinkled, tattooed chest thrust forward",
+    "face drained pale, mouth a wavering line, clutching the neck charms at his collar"
+   ]
+  },
+  {
+   "id": "easterner-man--lightning-4",
+   "name": "Chinese Peony-Banner Officer",
+   "twist": "a regimental tailor promoted for one magnificent charge, who sews lightning into his own battle banner, changes its silk for every engagement, and bows to the enemy's side for applause",
+   "personality": "flamboyant, loud and utterly sincere; every cause is the greatest cause, and every entrance must be better than the last",
+   "archetypes": [
+    "showman",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a Chinese face with fair peach skin, long upswept phoenix eyes lined in red, high cheekbones, a slim straight nose, a full laughing mouth, and glossy black hair in a high ponytail pinned with a pink silk peony",
+   "bodyText": "hunk build, broad shoulders tapering to a firm waist, strong thighs and defined arms, fair peach skin showing at the open collar and bared forearms",
+   "heightCm": 181,
+   "clothes": "a Chinese cavalry officer's fitted leaf-green brocade battle coat cut short at the hip, its collar thrown open over the upper chest, one gilt lamellar shoulder guard on the left side, gold-trimmed cuffs folded to the elbow, a pink waist sash, close white riding trousers and tall black boots",
+   "clothingSubtype": "open-collared cavalry officer dress",
+   "kit": "a chest-high banner pole with a long pink silk banner embroidered with peonies in copper thread, a pincushion strapped to the left wrist",
+   "variant": "copper-threaded war banner",
+   "work": "Tailoring: embroiders copper thread into banners and coats; beat one, draws a long glinting thread through stretched silk; beat two, shakes the cloth out wide and admires it at arm's length",
+   "palette": [
+    [
+     "peony pink",
+     "#e0568f"
+    ],
+    [
+     "leaf green",
+     "#2f7a3f"
+    ],
+    [
+     "officer's gold",
+     "#f0c04a"
+    ]
+   ],
+   "pose": "Spun low on his bent left leg with the right leg stretched out behind, he sweeps the banner pole round at hip height, both hands wide apart on the shaft. The long pink silk unfurls in a great curve before him, gold lightning racing along its copper peonies. Ponytail flying, he laughs with open-mouthed joy.",
+   "shape": "side swing",
+   "setting": "In the morning, in clear weather, in the saddle tents: a rooftop camp of pointed oxblood tents, tall horsetail standards, a fire bowl on three legs.",
+   "faces": [
+    "poised knowing smile, chin turned just so, peony bright in the hair",
+    "dazzling open grin, red-lined eyes sparkling, head tossed back slightly",
+    "blazing glare, brows sharp, teeth clenched, ponytail whipped over one shoulder",
+    "mouth agape in wounded vanity, cheeks pink, peony slipping loose"
+   ]
+  },
+  {
+   "id": "easterner-man--lightning-5",
+   "name": "Korean Boat-Napping Pestle Veteran",
+   "twist": "a battle alchemist of twenty campaigns who sets every recruit an impossible brewing puzzle, naps while they fail it, and has not noticed that they solved the last three without him",
+   "personality": "smug, unhurried and hard to please; teaches by letting people singe their fingers, and boasts about them behind their backs",
+   "archetypes": [
+    "old hand",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a Korean face with weathered light-bronze skin, heavy-lidded single-fold eyes with fine crow's feet, a strong straight nose, a scar cutting through the right brow, broad cheekbones, and swept-back black hair with one white lock",
+   "bodyText": "bara build, enormous sculpted chest, thick arms and hard ridged abs, smooth weathered light-bronze skin bare down the front, faint branching lightning scars on the right forearm",
+   "heightCm": 183,
+   "clothes": "a wolfkin winter-festival dancer's costume: a short frost-grey fur capelet over the shoulders, bare chest crossed by two heather-violet cords strung with bone beads, fitted dark brown hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, violet tassels down the outer seams, fur-cuffed boots and a fur band on each upper arm",
+   "clothingSubtype": "wolfkin festival dancer costume",
+   "kit": "a heavy copper alchemist's pestle as long as a forearm, a small stone mortar, two stoppered vials on the belt at the back of the hip",
+   "variant": "copper pestle club",
+   "work": "Alchemy: grinds storm-salts for the company's tonics; beat one, rolls the pestle round the mortar with a slow heavy wrist; beat two, sniffs the powder and smirks as a spark jumps",
+   "palette": [
+    [
+     "frost grey",
+     "#c3ccd6"
+    ],
+    [
+     "heather violet",
+     "#7b5ea8"
+    ],
+    [
+     "burnt hide brown",
+     "#4a2c1e"
+    ]
+   ],
+   "pose": "Stretched on his back along the bottom of a small boat, head pillowed on his bent left arm, one boot propped on the rim and the other leg slack. His right hand stands the copper pestle upright on his bare abs, a thumb-sized violet spark dancing on its head. One eye open, he smirks lazily.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in dusty air, in the underground sea: a dark lake under the mountains, wrecked boats, nets, shell totems. One small beached rowing boat.",
+   "faces": [
+    "heavy-lidded calm stare, the faintest superior curl at one corner of the mouth",
+    "broad self-satisfied grin, scarred brow cocked, crow's feet deep",
+    "cold hard glare from under lowered brows, jaw locked, fur capelet bristling",
+    "eyes popped wide, white lock singed and smoking, smirk collapsed"
+   ]
+  },
+  {
+   "id": "easterner-man--lightning-6",
+   "name": "Japanese Smiling Storm-Conscript",
+   "twist": "a soldier drilled by a vanished warlord to bow, smile and say 'gladly' to every order, whose storm goes off at full strength whether the order was to charge or to pass the salt",
+   "personality": "blank, courteous and calm between explosions; never angry, never sorry, and never warned anyone in time",
+   "archetypes": [
+    "loose cannon",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a Japanese face with pale porcelain skin, rounded single-lidded eyes with bright yellow irises, straight flat brows, a small neat nose, a smooth oval jaw, and short white-blond hair standing on end",
+   "bodyText": "hunk build, broad chest, firm abs and powerful bare thighs, smooth pale porcelain skin almost wholly on show, a pink branching lightning scar running from the left shoulder across the chest",
+   "heightCm": 181,
+   "clothes": "a tiny open indigo festival jacket ending at the ribs with lemon-yellow edging, a snug white fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a twisted lemon-yellow rope tied at the back of the waist, indigo wrapped shin guards, split-toed cloth boots and white cloth wraps on both forearms",
+   "clothingSubtype": "festival fundoshi and cropped jacket",
+   "kit": "a pair of three-pronged copper sai with yellow cord grips",
+   "variant": "twin copper sai",
+   "work": "Crafting: carves spinning tops and bamboo whistles by the dozen; beat one, shaves the bamboo in quick identical strokes; beat two, sets the finished piece in a perfect row and bows to it",
+   "palette": [
+    [
+     "spark lemon",
+     "#f4e04d"
+    ],
+    [
+     "fundoshi white",
+     "#f7f7f2"
+    ],
+    [
+     "festival indigo",
+     "#2b3f9e"
+    ]
+   ],
+   "pose": "Sunk in a deep wide stance, bare thighs flexed and chest thrust open, he holds a copper sai low at each side, arms spread and points angled to the ground. Branching yellow lightning bursts from both blades in a wide fan around his feet. His jacket blows back, and his face keeps a serene, fixed smile.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in falling snow, in the frozen battlefield: rusted shields and bone piles half buried in snow, broken grave markers, green grave-light.",
+   "faces": [
+    "small fixed polite smile, yellow eyes unblinking, head perfectly level",
+    "the same smile stretched into a wide bright grin, sparks in the hair",
+    "smile frozen in place while the brows drop and the yellow eyes blaze",
+    "smile slipping crooked, eyes round and lost, hair puffed out like a dandelion"
+   ]
+  }
+ ],
+ "tokens": 10827,
+ "secs": 100
+}

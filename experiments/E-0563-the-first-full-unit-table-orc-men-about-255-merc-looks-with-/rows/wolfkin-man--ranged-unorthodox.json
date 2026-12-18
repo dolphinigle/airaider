@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 a doctor sights a huge antler slingshot with its band drawn to his cheek: draw or aim. 2 a snobbish cellar-cook stands tall, sniffing a cork: power stance. 3 a blushing bell-founder whirls a chained bronze bell above his head: overhead. 4 a sunny runner volleys an iron-studded ball in mid-air: leap. 5 a calm hussar looks back over his shoulder, a stolen chess king hidden behind him: turn. 6 a hornet-charmer sends a swarm streaming off his arm: cast or channel. No shape repeats, and all six are among the table's less-used shapes. With the scenery hidden: a guard's shot, a vain tasting, a whirling bell, a practice kick, a quiet theft, a cruel swarm."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--ranged-unorthodox-1",
+   "name": "Bitter-Pill Slingshot Doctor",
+   "twist": "a field doctor of very few words who shoots hard clay pills from a huge antler slingshot, dresses the wounds of anyone under his guard, and insists he only does it because their limping annoys him",
+   "personality": "quiet, watchful and prickly; fierce the moment a patient is threatened, mortified when thanked",
+   "archetypes": [
+    "silent protector",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a broad wolf face with slate-blue fur, a cream muzzle, pale yellow eyes under heavy brows, one notched ear, and thick copper-red hair tied in a short rough tail",
+   "bodyText": "bara furry build, massive shoulders, thick arms and a deep chest over a tight waist with sculpted abs; slate-blue fur with a cream chest, only the throat and forearms showing",
+   "heightCm": 189,
+   "clothes": "a plain oat-coloured linen shirt with sleeves rolled to the elbow, a buttoned indigo wool waistcoat straining over the chest, sturdy brown wool breeches, linen bandage strips wound round both forearms, mud-stained ankle boots",
+   "clothingSubtype": "plain country doctor",
+   "kit": "a forearm-long forked antler slingshot with a thick sinew band, a belt pouch of round clay pills, a worn hide physician's satchel across the back",
+   "variant": "antler slingshot",
+   "work": "Doctor: rolls clay pills between his palms, then winds a bandage tight and ties it off",
+   "palette": [
+    [
+     "oat linen",
+     "#d9c7a0"
+    ],
+    [
+     "deep indigo",
+     "#2f3a6e"
+    ],
+    [
+     "copper red",
+     "#b4532a"
+    ]
+   ],
+   "pose": "Side-on in a wide planted stance, he thrusts the antler slingshot forward in his straight left arm and draws the sinew band back to his cheek with his right hand, a clay pill pinched in its pouch. His shoulders swell under the waistcoat, his ears lie flat, and one yellow eye sights between the prongs.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in thin fog, in the heart-tree: a colossal jungle trunk, red thorn vines, meat-pink flowers wide as carts, curtains of hanging roots, blue butterflies.",
+   "faces": [
+    "level, guarded stare with the mouth shut tight and one ear turned outward",
+    "a crooked, confident grin breaking through the scowl, one fang showing",
+    "brows driven low, muzzle wrinkled, teeth bared, ears pinned flat",
+    "eyes wide, ears shot upright, a hot blush through the cream muzzle, mouth stammering open"
+   ]
+  },
+  {
+   "id": "wolfkin-man--ranged-unorthodox-2",
+   "name": "Cork-Popping Cellar Snob",
+   "twist": "a great house's cellar-cook who finds every palate in the company beneath him, cannot himself tell fine wine from vinegar, and ends most arguments by thumbing a cork into somebody's forehead",
+   "personality": "haughty, slow-witted and perfectly sure of himself; obeys any order given in a refined voice",
+   "archetypes": [
+    "snob",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a square, heavy-jawed wolf face with sleek chocolate-brown fur, a tan muzzle, half-lidded hazel eyes, neatly groomed cheek ruffs, tall trim ears and no hair",
+   "bodyText": "bara furry build, enormous chest and arms, narrow waist and sculpted abs printed through the cloth; chocolate-brown fur with a warm tan chest showing in a small open collar",
+   "heightCm": 185,
+   "clothes": "a plum double-breasted steward's coat cut very tight with gold buttons straining across the chest, a small open ivory collar, fitted ivory breeches, short ivory gloves, a narrow gold waist sash, polished black knee boots",
+   "clothingSubtype": "great-house steward's uniform",
+   "kit": "a thick green glass bottle of fizzing wine with its cork drawn, a bandolier of wired corks, two more bottles in a hide hip rack",
+   "variant": "fizzing cork bottles",
+   "work": "Cooking: pours a splash of wine into a pan, then tastes from the spoon with his nose in the air",
+   "palette": [
+    [
+     "cellar plum",
+     "#6f1f4a"
+    ],
+    [
+     "ivory",
+     "#efe6d0"
+    ],
+    [
+     "old gold",
+     "#c79a3b"
+    ]
+   ],
+   "pose": "He stands very tall with feet apart and chest pushed out, the open green bottle resting against his hip in his left hand. His gloved right hand lifts a cork delicately to his nose, little finger raised. Chin high and eyes half-lidded, he looks down his muzzle at us with complete, misplaced expertise.",
+   "shape": "power stance",
+   "setting": "At noon, under heavy grey cloud, in the glasshouse: a tower of old glass and iron, loose vines, giant blooms, drifting spores, thorn walls.",
+   "faces": [
+    "chin lifted, eyes half-lidded, looking down his muzzle with faint distaste",
+    "a smug, broad grin with one brow raised, very pleased with himself",
+    "nostrils flared, heavy jaw clenched, lips curled off his fangs in outrage",
+    "jaw dropped, eyes round and blank, ears tipped sideways, utterly lost"
+   ]
+  },
+  {
+   "id": "wolfkin-man--ranged-unorthodox-3",
+   "name": "Cracked-Bell Blushing Founder",
+   "twist": "a gloomy bell-founder who casts a small bell for everyone he grows fond of, can never get out the words to say whom it is for, and hurls the cracked ones at his enemies on a long chain",
+   "personality": "melancholy, kind and stubborn; turns scarlet and mute at any mention of feelings",
+   "archetypes": [
+    "hajidere",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a wide, soft-cheeked wolf face with charcoal-grey fur, a pale silver muzzle, sad deep-green eyes, a soot smudge on the nose, and shaggy ash-blond hair falling over one brow",
+   "bodyText": "bear furry build, huge heavy shoulders, thick arms, a broad chest and a solid round belly; charcoal-grey fur with a pale silver chest, the whole torso bare but for an open vest",
+   "heightCm": 190,
+   "clothes": "an open sleeveless rust-coloured hide vest with scorched edges over a bare chest and belly, a wide studded belt, a knee-length verdigris wool work kilt slit high over one thigh, thick hide wrist guards, heavy iron-capped boots",
+   "clothingSubtype": "bare-chested founder's work gear",
+   "kit": "a cracked bronze bell the size of a head on a long iron chain, three tiny polished bells hanging from the belt",
+   "variant": "chained bronze bell",
+   "work": "Smithing: tips a ladle of bronze into a small mould, then files the rim of a cooled bell smooth",
+   "palette": [
+    [
+     "scorched rust",
+     "#9c4320"
+    ],
+    [
+     "verdigris",
+     "#4f9a86"
+    ],
+    [
+     "bell bronze",
+     "#b98a3e"
+    ]
+   ],
+   "pose": "Legs braced wide and belly thrust forward, he whirls the cracked bronze bell in a circle above his head, his right arm stretched high on the taut chain, his left hand holding the spare coil at his hip. The open vest flares from his bare chest. His teeth are gritted, his cheeks burning red.",
+   "shape": "overhead",
+   "setting": "In the clear morning, in the bell foundry pit: one gigantic upturned bronze bell, orange molten metal in clay channels, tall crucibles, sooty chains.",
+   "faces": [
+    "downcast brows and a small heavy frown, sad green eyes meeting ours",
+    "a shy but sure grin pushing up his round cheeks, a light blush under the fur",
+    "teeth gritted, brows knotted, eyes burning beneath the fallen hair",
+    "scarlet to the ear tips, eyes huge, mouth wobbling around a word that will not come"
+   ]
+  },
+  {
+   "id": "wolfkin-man--ranged-unorthodox-4",
+   "name": "Left-Gate-Open Ball Runner",
+   "twist": "a sunny, scatterbrained village ball-game champion who once forgot to bar a fort's gate, and now kicks his iron-studded ball round every wall he sleeps behind, all night, checking each bolt twice",
+   "personality": "cheerful and dreamy with a quiet ache beneath; forgets names, meals and boots, never again a gate",
+   "archetypes": [
+    "penitent",
+    "airhead"
+   ],
+   "changed": "",
+   "face": "a handsome, open wolf face with honey-gold fur, a white muzzle, bright sky-blue eyes, one ear that flops at the tip, and tousled dark umber hair held by a cord headband",
+   "bodyText": "hunk furry build, broad shoulders, powerful thighs and a trim waist; honey-gold fur with a white chest, the muscle clear beneath close-fitting quilted cloth",
+   "heightCm": 187,
+   "clothes": "a close-fitting teal quilted arming jacket laced to the throat down the front, tight mustard hide breeches laced at the sides, chalk-white linen wraps from ankle to knee, iron-capped kicking boots, a cord belt with one old iron gate key",
+   "clothingSubtype": "quilted village athlete",
+   "kit": "a head-sized ball of stitched hide covered in iron studs, an old iron gate key on the belt",
+   "variant": "iron-studded kicking ball",
+   "work": "Athletics: juggles the studded ball from knee to boot, then sprints the length of the wall",
+   "palette": [
+    [
+     "deep teal",
+     "#1f7a7c"
+    ],
+    [
+     "mustard",
+     "#d1a02c"
+    ],
+    [
+     "chalk white",
+     "#ece9df"
+    ]
+   ],
+   "pose": "Fully airborne and tilted sideways, he meets the iron-studded ball with the top of his right boot at waist height, the kicking leg straight, the left knee tucked beneath him. Both arms are flung wide for balance, the key swinging from his belt. He beams, blue eyes fixed on the ball.",
+   "shape": "leap",
+   "setting": "At night by lamplight, in blowing dust, in the abandoned fort: the open timber gate, an empty camp, claw marks, low mist. A lit iron lantern on the ground.",
+   "faces": [
+    "a mild, dreamy look with lips slightly parted, one ear flopped",
+    "a dazzling, confident grin with bright eyes and both ears up",
+    "brows drawn hard together, jaw set, blue eyes cold with old guilt",
+    "mouth wide open, ears straight up, hair on end, plainly just remembering something"
+   ]
+  },
+  {
+   "id": "wolfkin-man--ranged-unorthodox-5",
+   "name": "Stolen-King Chess Hussar",
+   "twist": "a serene hussar and scholar of old wars who pockets the king from every chessboard he passes, flicks lead-filled chessmen hard enough to crack a helmet, and always leaves a better piece in its place",
+   "personality": "unhurried, sly and gentle; steals without haste and apologises without regret",
+   "archetypes": [
+    "rogue",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a broad, calm wolf face with russet-red fur, a cream muzzle, warm amber eyes with heavy lids, a small gold ring in one ear, and long black hair in a loose low braid",
+   "bodyText": "bear furry build, vast back and shoulders, thick arms and a solid heavy middle; russet-red fur with a cream chest showing at the unhooked collar",
+   "heightCm": 192,
+   "clothes": "an ice-blue hussar jacket with rows of black braid, its collar unhooked over the chest, a short black-fleeced pelisse slung from the left shoulder, a vermilion barrel sash, fitted black riding breeches with an ice-blue side stripe, tall tasselled boots",
+   "clothingSubtype": "hussar cavalry dress",
+   "kit": "a carved ivory chess king, a flat hide belt case of lead-filled chessmen",
+   "variant": "flicked lead chessmen",
+   "work": "Lore: sets out an old battle in chessmen on a map, then turns a page and moves one knight",
+   "palette": [
+    [
+     "ice blue",
+     "#93bcd6"
+    ],
+    [
+     "raven black",
+     "#1d1c22"
+    ],
+    [
+     "vermilion",
+     "#d8402a"
+    ]
+   ],
+   "pose": "Standing with his broad back to us and his weight on one hip, he turns his head over his right shoulder to meet our eyes, perfectly calm. Behind his back his right hand hides the ivory chess king between two fingers, while his left hand rests innocently on his belt case. A small, knowing smile.",
+   "shape": "turn",
+   "setting": "At dusk, in a storm, in the glass arcade: a long curved glass roof, white timber shopfronts, window displays of brass clocks and gloves. A chessboard on a stand.",
+   "faces": [
+    "heavy-lidded and tranquil, the faintest curve at the corner of the mouth",
+    "a slow, roguish grin with one brow raised, amber eyes warm",
+    "smile gone, eyes narrowed and steady, fangs just showing in a cold still anger",
+    "brows shot up, caught out, a sheepish half-smile and a blush over the cream muzzle"
+   ]
+  },
+  {
+   "id": "wolfkin-man--ranged-unorthodox-6",
+   "name": "Hornet-Queen Smitten Swarmer",
+   "twist": "a pit-fighting hornet-charmer who is devoted heart and soul to the hornet queen he carries in an amber locket, asks her permission before every fight, and adores watching proud men run in circles",
+   "personality": "silky, gleeful and cruel; tender only to his queen and deaf to anyone who speaks over her",
+   "archetypes": [
+    "obsessive",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a lean, sharp wolf face with jet-black fur, a smoke-grey muzzle, glowing violet eyes, long narrow ears, and swept-back golden-yellow hair",
+   "bodyText": "hunk furry build, wide shoulders, a hard defined chest, sculpted abs and strong bare thighs; jet-black fur with a smoke-grey chest, nearly all of it on show",
+   "heightCm": 183,
+   "clothes": "a narrow saffron hide chest harness over a bare torso, very short black hide fighting trunks with a saffron lace-up front, a violet silk scarf knotted round one thigh, a padded wicker-and-hide sleeve on the right arm, strapped sandals",
+   "clothingSubtype": "skimpy pit-fighter's harness",
+   "kit": "a small papery hornet nest caged in wicker on the right forearm, a swarm of large hornets, an amber locket with the queen inside on a neck cord",
+   "variant": "forearm hornet nest",
+   "work": "Animal Handling: blows soft smoke over the nest, then feeds the hornets honey from a fingertip",
+   "palette": [
+    [
+     "saffron",
+     "#f0a41c"
+    ],
+    [
+     "jet black",
+     "#17151a"
+    ],
+    [
+     "royal violet",
+     "#6a3fa0"
+    ]
+   ],
+   "pose": "Leaning forward over a bent front knee, he stretches his right arm out with the palm open, and a dense stream of hornets pours from the wicker nest on his forearm in one curving ribbon ahead of him. His left hand cups the amber locket to his bare chest. Violet eyes gleam above a delighted, fanged smile.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in freezing air, in the melee pit: churned mud, sharpened stakes, splintered shields in puddles, a pole hung with dented helmets, smoking torches.",
+   "faces": [
+    "a cool, silky half-smile with violet eyes fixed and unblinking",
+    "a wide, wicked grin full of fangs, brows arched in delight",
+    "ears flat, pupils tiny, lips peeled back in a possessive snarl",
+    "eyes bulging, ears splayed, muzzle flushed, smile collapsed in jealous panic"
+   ]
+  }
+ ],
+ "tokens": 9227,
+ "secs": 83
+}

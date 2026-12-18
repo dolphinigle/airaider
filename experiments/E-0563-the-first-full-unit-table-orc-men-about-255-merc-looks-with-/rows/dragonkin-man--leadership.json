@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 zebra-banded captain in the rain, plumb bob at arm's length and chalk jabbed past it (draw or aim); 2 armoured captain calling roll by flinging hot buns (throw or toss); 3 plain-coated siege planner propped on a wall, whittling a new chimney onto his model city (lean); 4 showman with one boot up, jerking a small string puppet through a recruit's blunder (power stance); 5 bare-chested beauty stretched out, admiring his own miniature (recline or lie). There are five different shapes, and the table's fullest ones (sit, haul, thrust, brace) are avoided. With the scenery hidden they still read as an accusation, a breakfast, a private fixation, a cruel show and a vain rest."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--leadership-1",
+   "name": "Zebra-Banded Plumb-Line Captain",
+   "twist": "a drill captain who holds a plumb line to every soldier's spine, has a cruel name ready for each one that leans, and has chalked crosses on three marble giants for slouching",
+   "personality": "Rude, exacting and never satisfied; says the nastiest thing first, then straightens your collar because he cannot bear to leave it crooked.",
+   "archetypes": [
+    "jerk",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "a lean-jawed dragon face with a long straight muzzle, crisp black and white banded scales, narrow burnt-orange eyes, a hard brow ridge and two perfectly even black horns swept straight back; no hair",
+   "bodyText": "hunk anthro dragon build, fully scaled in black and white bands, broad square shoulders, hard chest and tight waist, long strong thighs, plain chalk-white belly scales, a banded tail",
+   "heightCm": 191,
+   "clothes": "a cropped sleeveless blood-orange wool vest worn open over the bare scaled chest, a small polished brass gorget at the collar, very short tight black hide breeches cut high on the thigh, a wide black belt with a square brass buckle, one black strap round the left thigh, bare clawed feet",
+   "clothingSubtype": "skimpy drill dress with an officer's gorget",
+   "kit": "a heavy brass plumb bob on a long white cord, a stub of white chalk, a chalk pouch on the belt",
+   "variant": "brass plumb bob",
+   "work": "drills the company's ranks straight: drops the plumb line beside a soldier's back; chalks a cross on whoever leans",
+   "palette": [
+    [
+     "band black",
+     "#1b1b1f"
+    ],
+    [
+     "chalk white",
+     "#ece8df"
+    ],
+    [
+     "blood orange",
+     "#e0561b"
+    ]
+   ],
+   "pose": "Hips sunk in a wide, low stance, banded tail stiff behind him, he holds the plumb cord out at arm's length in his right fist, the brass bob hanging dead straight. Head cocked, one eye narrowed along the cord, he jabs the chalk stub forward past it in his left hand, lip curled off his fangs in disgust.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in rain, in the statue yard: half-carved marble giants, a huge unfinished face lying sideways, loose marble hands on pallets, white chips deep as snow.",
+   "faces": [
+    "chin level, eyes narrowed in cold inspection, mouth a flat line",
+    "a smug one-sided grin with one fang showing, brow ridge raised",
+    "snarling, muzzle wrinkled, teeth bared, orange eyes blazing straight ahead",
+    "eyes popped wide, jaw hanging crooked, one hand clapped to a horn he fears is uneven"
+   ]
+  },
+  {
+   "id": "dragonkin-man--leadership-2",
+   "name": "Robin's-Egg Bun-Roll Captain",
+   "twist": "a captain who swore never to eat before his last soldier has, so he calls the morning roll by hurling a hot bun at each name, and throws faster the hungrier he gets",
+   "personality": "Jolly, loud and generous, with a rumbling belly and an iron word; he would starve at a feast sooner than break a promise.",
+   "archetypes": [
+    "foodie",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a broad, friendly dragon face with a blunt muzzle, robin's-egg blue scales, round amber eyes, short thick ivory horns curling forward and a bushy copper-red mane tied back with a cord",
+   "bodyText": "bara anthro dragon build, fully scaled in robin's-egg blue, massive chest and shoulders, thick arms, sculpted abs on a hard flat stomach, pale cream chest and belly scales, a heavy blue tail",
+   "heightCm": 184,
+   "clothes": "a cropped cuirass of brass lamellar plates laced with dark red cord, ending above the bare sculpted abs, one large lamellar guard on the left shoulder and the right arm bare, a lamellar war skirt split over both thighs, brass shin guards, sturdy brown boots",
+   "clothingSubtype": "cropped one-shouldered lamellar",
+   "kit": "a deep wicker basket of round golden buns, a checked linen cloth lining the basket",
+   "variant": "roll-call bread buns",
+   "work": "musters and feeds the company at first halt: flings a bun at each soldier named; tips the basket to count what is left",
+   "palette": [
+    [
+     "robin's-egg blue",
+     "#6cc5d0"
+    ],
+    [
+     "copper red",
+     "#b4491f"
+    ],
+    [
+     "lamellar brass",
+     "#c99a3c"
+    ]
+   ],
+   "pose": "Stepping through onto his bent front leg, chest and shoulders rolling round, he has just flung a golden bun sidearm; it hangs in the air beyond the open claws of his bare right arm. His left arm hugs the heaped basket to his hip, mane flying, muzzle open in a huge, hungry grin.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in cold air, at the turf inn: a grass roof with a grazing goat, round yellow windows, sod benches, a crooked chimney.",
+   "faces": [
+    "warm, open look with a small closed smile, mane loose over one shoulder",
+    "a huge confident grin, cheeks bunched, amber eyes bright",
+    "brows down, jaw set hard, a stern stare of wounded honour",
+    "eyes round and watering, a whole bun stuffed in his open mouth, cheeks flushed pink"
+   ]
+  },
+  {
+   "id": "dragonkin-man--leadership-3",
+   "name": "Cinnamon Model-City Siege Grumbler",
+   "twist": "a siege captain who has planned the taking of one city for twelve years, whittles its every new chimney onto his little model, and writes its council angry letters about the state of its walls",
+   "personality": "Crotchety, long-winded and contrary about everything under the sky except one city, of which he speaks like a man in love.",
+   "archetypes": [
+    "obsessive",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a narrow, handsome dragon face with a slim muzzle, cinnamon-brown scales, sharp pale green eyes under a permanently furrowed brow, thin dark horns with one chipped tip, and long straight flaxen hair blown loose",
+   "bodyText": "lean anthro dragon build, fully scaled in cinnamon brown, wiry arms, narrow waist and long legs under the cloth, a pale sand-coloured throat and chest, a thin whip-like tail",
+   "heightCm": 183,
+   "clothes": "a plain bottle-green wool greatcoat buttoned to the chest with its collar turned up, a grey knitted scarf, a simple linen shirt, straight brown wool breeches, worn mud-splashed boots, no ornament anywhere",
+   "clothingSubtype": "plain campaign greatcoat",
+   "kit": "a loaf-sized limewood model of a walled city with a castle, a small whittling knife",
+   "variant": "limewood siege model",
+   "work": "plans the company's sieges: shaves a new tower to scale; presses pegs into the model's walls to mark the weak spots",
+   "palette": [
+    [
+     "cinnamon brown",
+     "#a8623a"
+    ],
+    [
+     "flaxen",
+     "#e6d9a8"
+    ],
+    [
+     "bottle green",
+     "#2f4a35"
+    ]
+   ],
+   "pose": "Slouched with one hip and elbow propped on the stones, ankles crossed, coat tails and flaxen hair whipped sideways, he cradles the limewood city in the crook of his left arm, tucked inside his open coat. His right hand pares a tiny chimney with the whittling knife, brow furrowed, mouth softened in a secret, doting smile.",
+   "shape": "lean",
+   "setting": "At noon, in a storm, outside the Westerners' home: a European walled city, a stone castle on a hill; a low drystone wall.",
+   "faces": [
+    "a tired, sceptical stare, brow furrowed, scarf up to the jaw",
+    "a rare sharp grin, pale green eyes gleaming, hair across one cheek",
+    "scowling, teeth gritted, one claw raised beside his muzzle in mid-complaint",
+    "mouth agape, eyes huge, both hands clutching his own hair by the horns"
+   ]
+  },
+  {
+   "id": "dragonkin-man--leadership-4",
+   "name": "Nightshade String-Puppet Disciplinarian",
+   "twist": "a company captain who punishes nobody, but performs each recruit's worst blunder before the whole company with a little string puppet, and gives encores to whoever squirms",
+   "personality": "Velvet-voiced, cruel and dazzling; he savours a blush the way others savour wine, and always waits for the applause.",
+   "archetypes": [
+    "sadist",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a sleek, wicked dragon face with a pointed muzzle, deep nightshade-purple scales, heavy-lidded golden eyes, gold paint along the cheek ridges and tall spiralling horns capped in gold; no hair",
+   "bodyText": "bara anthro dragon build, fully scaled in nightshade purple, huge chest and shoulders, thick arms and sculpted abs showing as firm shapes through the tight cloth, a pale lilac throat and chest, a thick purple tail",
+   "heightCm": 193,
+   "clothes": "a high-collared scarlet brocade doublet fitted tight over chest and waist and closed with rows of small gold buttons, long close sleeves with gold cuffs, fitted black wool breeches, tall polished black riding boots, a narrow gold waist sash knotted at the side",
+   "clothingSubtype": "close-fitted showmaster's doublet",
+   "kit": "a foot-high painted wooden soldier puppet on strings, its wooden crossbar handle",
+   "variant": "wooden string puppet",
+   "work": "keeps the company's discipline by theatre: trips the puppet over its own feet; bows it to the soldier it mocks",
+   "palette": [
+    [
+     "nightshade purple",
+     "#4a2a70"
+    ],
+    [
+     "showman scarlet",
+     "#cf1f36"
+    ],
+    [
+     "old gold",
+     "#d9b04a"
+    ]
+   ],
+   "pose": "One boot planted on a low wooden step, chest thrown out, he tilts the crossbar at shoulder height in his right hand so the little wooden soldier dangles upside down, limbs tangled in its strings. His left arm sweeps out wide, palm up, tail curled high, as he smiles with slow, delighted malice.",
+   "shape": "power stance",
+   "setting": "At dawn, in clear weather, in the whispering dome: a pale blue dome of white plaster ears and open mouths, a circular gallery, a ring-shaped desk, silver candle branches.",
+   "faces": [
+    "heavy-lidded, faintly amused look, muzzle tipped up",
+    "a wide, dazzling stage grin full of fangs, one brow raised",
+    "smile gone, golden eyes cold and hard, lips peeled back from clenched teeth",
+    "jaw dropped, gold cheek paint smudged, one hand pressed to his collar in theatrical outrage"
+   ]
+  },
+  {
+   "id": "dragonkin-man--leadership-5",
+   "name": "Sunset-Fade Miniature-Giving Captain",
+   "twist": "a captain who gives every new soldier a miniature portrait of himself, sulks for days if it is not worn, and has gone back alone through enemy lines for every one who wore it",
+   "personality": "Vain, theatrical and hungry for praise, yet the first on his feet when anything goes wrong, with everyone already following him.",
+   "archetypes": [
+    "narcissist",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "a strikingly beautiful dragon face with a smooth tapered muzzle, golden scales deepening to scarlet at the jaw and neck, long-lashed teal eyes, a small gold ring in one nostril and slender scarlet horns curved like a lyre; no hair",
+   "bodyText": "hunk anthro dragon build, fully scaled in scarlet that fades to gold at face, hands and tail tip, wide shoulders, full hard chest and cut waist all bare, pale gold chest and belly scales",
+   "heightCm": 189,
+   "clothes": "a short white fur-trimmed mantle slipping off both shoulders over a fully bare chest, a fine gold chain draped from collar to waist, low-slung deep teal silk trousers slit open along the outer thighs and gathered at the ankle, gold anklets, bare clawed feet",
+   "clothingSubtype": "bare-chested victor's silks",
+   "kit": "an oval gilt-framed miniature portrait of himself on a teal ribbon",
+   "variant": "gilt portrait miniature",
+   "work": "recruits and leads the company: hangs a miniature round a new soldier's neck; tilts the soldier's chin up to see how it suits",
+   "palette": [
+    [
+     "sunset scarlet",
+     "#d7372b"
+    ],
+    [
+     "fade gold",
+     "#f2b33d"
+    ],
+    [
+     "deep teal",
+     "#0f5a5e"
+    ]
+   ],
+   "pose": "Stretched along his side, propped on his left elbow with his cheek resting on his knuckles, top knee bent so the slit silk falls from his thigh, he dangles the gilt miniature by its teal ribbon from his raised right hand. Tail curled lazily, mantle slid to his elbows, he admires it with a soft, smitten smile.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in the cold, on the canal quay: narrow pink, mint and cream houses, a flat barge stacked with melons, a swing bridge, striped mooring poles.",
+   "faces": [
+    "chin lifted, lashes low, a cool look that expects to be admired",
+    "a radiant, self-assured grin, nose ring glinting, white fur at his jaw",
+    "brows drawn hard, eyes fierce and steady, jaw set in a commander's glare",
+    "lips trembling in a wounded pout, eyes wide and wet, one hand flat on his bare chest"
+   ]
+  }
+ ],
+ "tokens": 10594,
+ "secs": 98
+}

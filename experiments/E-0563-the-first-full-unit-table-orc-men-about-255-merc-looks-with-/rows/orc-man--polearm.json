@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 = tipsy tonic doctor, one-handed low sweep of a crescent spade while his gourd stays level (side swing). 2 = cynical go-between sprawled in a net hammock, dried fish on his trident (recline or lie). 3 = proud halberdier sighting along a beaten rival's mended halberd (draw or aim). 4 = self-adoring ice sculptor shaving an effigy with a long glaive push (thrust or lunge). 5 = heartbreaker tailor ripping a shield away with a hooked guisarme (haul carry or drag). 6 = easygoing scout vaulting sideways on his boar spear, hoping someone saw (leap). Six different shapes; sit, kneel, brace and lean are avoided as the fullest, and draw or aim is the emptiest. With the scenery hidden: a drunk saving his drink, a lazy sceptic, an honest craftsman, a vain artist, a jealous lover, a happy show-off."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--polearm-1",
+   "name": "Tonic-Gourd Spade Doctor",
+   "twist": "a tipsy company doctor who steeps a different liquor for every ailment, takes the first dose of each himself, and has never spilled a drop in a fight",
+   "personality": "merry, rumpled and generous, and unstoppable once somebody asks what is in the gourd",
+   "archetypes": [
+    "drunkard",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a broad jade-green orc face with a ruddy flush across the nose, short blunt tusks, bright amber eyes, thick crooked eyebrows, a stubbled chin and messy black hair falling out of a topknot",
+   "bodyText": "bara build, very tall, huge rounded pecs, sculpted abs, thick arms and heavy thighs, jade-green skin bare from collarbone to hips",
+   "heightCm": 199,
+   "clothes": "a short plum-wine silk jacket hanging wide open and slipping off one shoulder, chest and abs bare; low-slung fitted chartreuse breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow copper-studded belt, wrapped shins, rope sandals",
+   "clothingSubtype": "rumpled wandering tonic doctor",
+   "kit": "a shoulder-high monk's spade with a crescent blade at one end and a flat spade blade at the other, a big lacquered liquor gourd, a row of small corked tonic bottles on the belt at one hip",
+   "variant": "monk's spade",
+   "work": "Doctor: pours a measured dose of herb liquor into a tiny cup, then tips the patient's chin up to drink it",
+   "palette": [
+    [
+     "plum wine",
+     "#6b1f4a"
+    ],
+    [
+     "chartreuse",
+     "#b9c23a"
+    ],
+    [
+     "bright copper",
+     "#b8652e"
+    ]
+   ],
+   "pose": "Swaying far back on one bent leg, the other leg stretched out long, he sweeps the crescent-bladed spade low and level in his right hand. His left hand holds the liquor gourd high and perfectly upright beside his head. Jacket flying off one shoulder, chest wet, he grins with flushed cheeks.",
+   "shape": "side swing",
+   "setting": "In the morning, in rain, on the canal quay: narrow pink, mint and cream houses, flat barges stacked with melons, striped mooring poles, a wooden swing bridge.",
+   "faces": [
+    "heavy-lidded amber eyes and a loose, friendly half-smile, nose flushed",
+    "a huge tusky grin with one crooked eyebrow up, cheeks glowing",
+    "suddenly sober, brows low, jaw set, amber eyes sharp and hard",
+    "eyes round, mouth hanging open, cheeks blazing, topknot falling apart"
+   ]
+  },
+  {
+   "id": "orc-man--polearm-2",
+   "name": "Net-Hammock Flatterer",
+   "twist": "a cynical go-between who praises every jarl to the skies for a better price, and tells the dried fish what he really thinks of them",
+   "personality": "dry, lazy and disbelieving, with a warm compliment ready for anyone who owns a ship",
+   "archetypes": [
+    "cynic",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a heavy slate-blue orc face with sleepy pale-yellow eyes, one chipped tusk, a wide flat nose, a short braided tar-black beard and a shaved scalp with a single long side braid",
+   "bodyText": "musclegut build, big muscles with a big round belly, massive shoulders and thighs, slate-blue skin bare almost everywhere",
+   "heightCm": 196,
+   "clothes": "a small cream sealskin loincloth on a wide tarred-cord belt, hips and thighs bare; a cream fur collar lying open over bare shoulders, orange wool wraps on the forearms, low sealskin boots",
+   "clothingSubtype": "northern fisherman's skimpy furs",
+   "kit": "a shoulder-high iron fishing trident with barbed tines, a dried cod, a string of amber trade beads at the belt",
+   "variant": "fishing trident",
+   "work": "Negotiation: slides amber beads one by one across a barrel top, then clasps the buyer's forearm and shakes on it",
+   "palette": [
+    [
+     "tar black",
+     "#231f20"
+    ],
+    [
+     "sealskin cream",
+     "#d9ccb0"
+    ],
+    [
+     "cod-oil orange",
+     "#d9822b"
+    ]
+   ],
+   "pose": "Sprawled on his back in a sagging net, one thick leg dangling over the side, his bare belly rising round above the loincloth. His right hand holds the trident upright against his hip, a dried cod speared on its tines. His left arm is folded behind his head. He gives the cod a flat, unimpressed look.",
+   "shape": "recline or lie",
+   "setting": "At noon, in blowing dust, in the gray netstead: wool net shades, tarred fish-drying scaffolds, hanging strips of fur. A fishing net slung as a hammock.",
+   "faces": [
+    "half-closed yellow eyes and a flat, unimpressed mouth",
+    "an oily, charming grin around the chipped tusk, brows raised",
+    "lip curled off the tusks, eyes narrowed to cold slits",
+    "yellow eyes popping wide, beard askew, a dark blush over the slate cheeks"
+   ]
+  },
+  {
+   "id": "orc-man--polearm-3",
+   "name": "Returned-Halberd Captain",
+   "twist": "a proud halberdier captain sworn never to keep a beaten rival's weapon, who mends each one better than new and sends it back with an invitation to try again",
+   "personality": "stern, fierce and scrupulously fair, and openly delighted by anyone who nearly beats him",
+   "archetypes": [
+    "proud warrior",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a weathered ochre-brown orc face with a strong hooked nose, long upright tusks capped in brass, deep-set dark eyes, a pale scar through one eyebrow, iron-grey sideburns and swept-back iron-grey hair",
+   "bodyText": "musclegut build, big muscles with a big round belly, barrel chest and thick forearms, ochre-brown skin showing at the open coat front and rolled sleeves",
+   "heightCm": 189,
+   "clothes": "a cobalt cavalry coat with saffron braid worn open over a bare chest and belly, sleeves rolled above the elbow; a broad saffron waist sash, ash-white riding breeches, tall black boots",
+   "clothingSubtype": "open-coated cavalry officer",
+   "kit": "a shoulder-high halberd with a newly fitted ash shaft and polished axe head, a small drawknife tucked in the sash, a whetstone pouch",
+   "variant": "halberd",
+   "work": "Crafting: draws a long curl of wood off a new shaft with a drawknife, then taps the axe head down tight onto it",
+   "palette": [
+    [
+     "cobalt blue",
+     "#1f3f8f"
+    ],
+    [
+     "saffron",
+     "#e0a526"
+    ],
+    [
+     "ash white",
+     "#d8d4cc"
+    ]
+   ],
+   "pose": "Standing side-on with feet planted wide, he holds the halberd level at eye height like a marksman, one eye shut, sighting down its pale new shaft. His left hand supports it far forward under the axe head, his right thumb rests at the butt. Coat hanging open round his belly, his mouth is tight with pride.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in falling ash, in the crusade camp: desert tents, tall plain banners, smouldering pyres, heaps of burned books. A workbench strewn with wood shavings.",
+   "faces": [
+    "level dark eyes, chin high, brass-capped tusks framing a firm mouth",
+    "a broad, fierce grin of respect, scarred eyebrow lifted",
+    "brows crashing down, nostrils flared, teeth bared between the tusks",
+    "dark eyes stretched wide, mouth half open, sideburns bristling over flushed cheeks"
+   ]
+  },
+  {
+   "id": "orc-man--polearm-4",
+   "name": "Divine-Hand Ice Sculptor",
+   "twist": "a funeral sculptor who calls his own hands divine and expects to be adored, yet has never once managed to refuse a mourner asking him to make the nose a bit smaller",
+   "personality": "grand, vain and haughty in every sentence, then meekly starts the work over",
+   "archetypes": [
+    "kamidere",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a handsome pale mauve-grey orc face with high sharp cheekbones, slim polished tusks, ice-blue eyes under fine arched brows, a smooth jaw and long straight white hair combed back behind pointed ears",
+   "bodyText": "bara build, broad chest, sculpted abs showing through the close fit, powerful shoulders and thighs, pale mauve-grey skin at the face and hands",
+   "heightCm": 194,
+   "clothes": "a raspberry high-collared doublet of laced hide, moulded tight to chest and abs and ending at the waist, long tight sleeves; fitted black breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; pale-blue stitched gloves with bare fingertips, tall black boots",
+   "clothingSubtype": "immaculate court sculptor in laced hide",
+   "kit": "a shoulder-high glaive with a long broad single-edged blade, a roll of small ice chisels strapped to the thigh",
+   "variant": "broad-bladed glaive",
+   "work": "Artistry: shaves a long curl from an ice block with the glaive's edge, then smooths the cut with a warm bare fingertip",
+   "palette": [
+    [
+     "raspberry",
+     "#b3195e"
+    ],
+    [
+     "raven black",
+     "#101820"
+    ],
+    [
+     "glacier blue",
+     "#9fd3e6"
+    ]
+   ],
+   "pose": "In a long, low lunge, front knee deeply bent and back leg straight, he pushes the glaive forward in both hands, its blade flat along the cheek of an ice effigy. One long clear curl peels over the steel. White hair slides past his shoulder, his chin is proudly high, his brow anxiously creased.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in thin fog, in the ice mortuary: milky ice slabs, a low frosted vault, black ribbons, pale blue candles. A half-carved ice effigy of a sleeping knight.",
+   "faces": [
+    "chin raised, ice-blue eyes looking coolly down at the viewer",
+    "a dazzling, self-satisfied smile, one fine brow arched",
+    "lips pressed thin, nostrils flared, an icy, offended glare",
+    "brows tilted up helplessly, a wobbling smile, mauve cheeks gone deep pink"
+   ]
+  },
+  {
+   "id": "orc-man--polearm-5",
+   "name": "Shroud-Measuring Heartbreaker",
+   "twist": "a smooth company tailor with a sweetheart in every town and one true beloved, who sews his beloved a new coat each season and each rival a shroud cut to exact measure",
+   "personality": "velvety, attentive and amusing, and perfectly calm in the way that should worry you",
+   "archetypes": [
+    "casanova",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a lean, handsome deep forest-green orc face with a straight nose, neat small tusks, long-lashed rose-brown eyes, a beauty mark under the left eye, and wavy dark auburn hair tied loosely at the nape",
+   "bodyText": "hunk build, broad shoulders, firm chest and narrow waist under plain cloth, deep forest-green skin at the throat and forearms",
+   "heightCm": 184,
+   "clothes": "a plain oat linen shirt buttoned to the throat with sleeves pushed to the elbow, a well-cut indigo wool waistcoat, straight indigo trousers, worn brown boots, a dusty-rose neckerchief neatly knotted",
+   "clothingSubtype": "plain, well-cut tradesman's clothes",
+   "kit": "a shoulder-high guisarme with a long curved hook and a back spike, a knotted measuring cord looped at the belt, a pincushion on the left wrist",
+   "variant": "hooked guisarme",
+   "work": "Tailoring: draws the measuring cord across a client's shoulders, then pulls a long stitch tight and bites the thread",
+   "palette": [
+    [
+     "oat linen",
+     "#cdb891"
+    ],
+    [
+     "dusty rose",
+     "#d77a8a"
+    ],
+    [
+     "night indigo",
+     "#2f3560"
+    ]
+   ],
+   "pose": "Leaning back hard with both heels dug in, he hauls the guisarme toward his hip with both hands, its hook clamped over the rim of a scaled shield that tears toward him through the air, straps snapped. Forearms corded, neckerchief blown sideways, he smiles tenderly with wide, unblinking eyes.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in blowing dust, in the shattered kiln city: split brick kilns, soot-black clay ribs, rows of old bellows. One round shield of dragon scales.",
+   "faces": [
+    "soft, long-lashed gaze and a faint private smile",
+    "a slow, confident seducer's grin, one small tusk showing",
+    "smile gone, rose-brown eyes wide and fixed, face utterly still",
+    "caught off guard, lips parted, green cheeks burning, hair slipping loose"
+   ]
+  },
+  {
+   "id": "orc-man--polearm-6",
+   "name": "Did-You-See-That Vaulter",
+   "twist": "an easygoing desert scout who naps until the last possible moment, clears the danger in one lazy vault, and then looks round hopefully for someone to pat his head",
+   "personality": "unhurried about everything in the world except being told he did well",
+   "archetypes": [
+    "inudere",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a narrow, youthful adult olive-green orc face with big warm hazel eyes, a snub nose, short tusks, a notched left ear with a turquoise ring, and fluffy sand-blond hair cropped at the sides",
+   "bodyText": "slender build, long legs, lean wiry arms and a narrow waist, olive-green skin showing at the upper arms and between the thigh plates and boots",
+   "heightCm": 181,
+   "clothes": "a fitted cuirass of bronze lamellar plates laced with vermilion cord, one layered pauldron on the left shoulder, bronze vambraces, short lamellar thigh plates over snug turquoise breeches, light strapped boots, a vermilion neck scarf",
+   "clothingSubtype": "one-shouldered light bronze lamellar",
+   "kit": "a shoulder-high winged boar spear with a leaf blade and two side lugs, a small waterskin, a coil of snare cord at the belt",
+   "variant": "winged boar spear",
+   "work": "Survival: scoops sand from a dry streambed until water seeps in, then sets a snare cord and bends the sapling down",
+   "palette": [
+    [
+     "old bronze",
+     "#9a6b2f"
+    ],
+    [
+     "vermilion",
+     "#d6402b"
+    ],
+    [
+     "desert turquoise",
+     "#2fb3ad"
+    ]
+   ],
+   "pose": "Vaulting sideways through the air, body almost level, he grips the boar spear high with both hands, its butt planted on the ground and its leaf blade pointing up. Both long legs kick out together, boots first. His scarf streams behind him and his face is turned outward, beaming, eyebrows hopefully raised.",
+   "shape": "leap",
+   "setting": "At night, by firelight, in cold air, at the mudbrick gate: tapering ochre towers, jutting palm poles, a small cobalt door, heaped striped melons. An iron fire basket.",
+   "faces": [
+    "relaxed hazel eyes and a small, easy, contented smile",
+    "a beaming, tusky grin, brows up, waiting to be praised",
+    "brows drawn, tusks set, hazel eyes steady and unusually hard",
+    "eyes huge and shining, mouth wobbling open, blush reaching the notched ear"
+   ]
+  }
+ ],
+ "tokens": 8308,
+ "secs": 73
+}

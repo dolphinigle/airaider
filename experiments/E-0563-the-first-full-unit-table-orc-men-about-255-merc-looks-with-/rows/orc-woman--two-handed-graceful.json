@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 nervous beauty springs backward off the ground, twin-ended swordstaff slicing beneath her (leap); 2 lanky lieutenant pours seawater out of her boot (sit); 3 bare-footed rookie holds a one-legged crane stance with her goose watching (power stance); 4 shy smiler stabs blind behind her without looking (thrust or lunge); 5 sulky flirt spins a level cut through a net (side swing); 6 half-asleep tailor carries the company's coats hung on her sheathed blade (haul carry or drag). No shape repeats, all sit far under their caps, and there is no overhead. With the scenery hidden they read as fright, a soaked joke, stubborn practice, a hidden killer, a scornful tease and an overloaded sleeper."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--two-handed-graceful-1",
+   "name": "Startle-Leap Swordstaff Aesthete",
+   "twist": "a jittery beauty-worshipper who jumps at every shadow, has trained each flinch into a flawless dance step, and apologises to anything lovely she cuts by accident",
+   "personality": "Breathless, dramatic and forever expecting disaster; she fears an ugly death far more than death itself.",
+   "archetypes": [
+    "aesthete",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a heart-shaped orc face with pale jade-green skin, short polished tusks capped in gold, wide amber eyes under thin worried brows, a beauty mark below the left eye, and wavy apricot hair pinned up with loose curls at the temples",
+   "bodyText": "a curvy orc build with a full bust, narrow waist, round hips and strong dancer's thighs; jade-green skin shows at the bare right arm, the shoulders and the laced gaps down both thighs",
+   "heightCm": 175,
+   "clothes": "a pearl-white kidskin corset bodice laced tight up the front, skintight ultramarine hide breeches with open lacing down the outer thighs, one long fitted ultramarine sleeve on the left arm, an apricot silk sash knotted at the back of the waist, soft pearl ankle boots",
+   "clothingSubtype": "laced-hide blade-dancer's corset and breeches",
+   "kit": "a twin-ended swordstaff, a slim ash shaft with a long straight blade at each end; a small silver hand mirror on the belt",
+   "variant": "twin-ended swordstaff",
+   "work": "Nature: gathers wild flowers and herbs for the camp; snips a stem with two fingertips, then turns the bloom to the light to judge it",
+   "palette": [
+    [
+     "ultramarine",
+     "#2b3fa8"
+    ],
+    [
+     "pearl white",
+     "#ece4da"
+    ],
+    [
+     "apricot",
+     "#f0a36a"
+    ]
+   ],
+   "pose": "Caught high in a startled backward leap, knees tucked to one side and toes pointed, she grips the swordstaff with both hands spread wide on the shaft. Its lower blade slices through a thin brass band below her boots. Her sash streams forward, her eyes are huge and her lips parted in fright.",
+   "shape": "leap",
+   "setting": "At night by firelight, in drifting dust, in the fallen firmament: a collapsed star observatory, brass meridian bands, split marble wings. One thin brass band is cut in two.",
+   "faces": [
+    "amber eyes a little too wide, brows pinched, lips pressed in a careful polite line",
+    "a dazzling proud grin with gold-capped tusks showing, chin lifted, cheeks warm",
+    "brows drawn sharply down, nostrils flared, jaw tight with offended fury",
+    "eyes perfectly round, mouth a wobbling open shape, a curl sprung loose across her forehead"
+   ]
+  },
+  {
+   "id": "orc-woman--two-handed-graceful-2",
+   "name": "Dry-Bunk Joking Lieutenant",
+   "twist": "a lanky coast-guard lieutenant who answers every disaster with a dreadful pun, gives her own dry bunk to the wettest recruit each night, and snarls that she simply hates the mattress",
+   "personality": "Prickly, quick and funny; she hides every kindness behind an insult and every worry behind a joke.",
+   "archetypes": [
+    "tsundere",
+    "joker"
+   ],
+   "changed": "",
+   "face": "a long angular orc face with cool grey-green skin, one chipped lower tusk, a sharp nose with a notch on the bridge, narrow bright blue eyes, freckles of darker green, and a wet black bob cut level with her jaw",
+   "bodyText": "a slender orc build, very tall, with long legs, a long neck, a small bust and a lean flat waist; grey-green skin shows at the open collar, the bare forearms, and one bare calf and foot",
+   "heightCm": 185,
+   "clothes": "a slate-teal officer's short jacket with mustard cuffs, worn open with the sleeves pushed up, over a fitted oxblood waistcoat buttoned under the bust and a loosened cream shirt; close-cut slate-teal breeches, one tall black boot on the right leg and the left leg bare from the knee down",
+   "clothingSubtype": "rain-soaked coastal infantry officer, jacket open",
+   "kit": "an officer's spontoon with a slim leaf blade, small crossbar and mustard tassel; her tall black left boot; a brass whistle on a cord",
+   "variant": "officer's spontoon",
+   "work": "Leadership: drills and cheers the watch; raps the spontoon butt on the floor, then points a straggler into line with a smirk",
+   "palette": [
+    [
+     "slate teal",
+     "#2f5a63"
+    ],
+    [
+     "mustard",
+     "#c99a2e"
+    ],
+    [
+     "oxblood",
+     "#6a1f2a"
+    ]
+   ],
+   "pose": "Sitting low with her long legs sprawled apart, bare left foot resting on its heel, she tips her tall boot upside down in her right hand and a stream of seawater pours from it. Her left hand holds the spontoon upright beside her knee. One eyebrow is raised, her crooked smirk fighting a blush.",
+   "shape": "sit",
+   "setting": "In the morning, in a storm, in the whalebone inn: walls of packed vertebrae, a whale's-jawbone doorway, net floats, smoked eels. She has a whale-vertebra stool.",
+   "faces": [
+    "one eyebrow cocked, mouth flat, wet hair stuck to one cheek",
+    "a lopsided grin around the chipped tusk, eyes narrowed with mischief",
+    "teeth bared, brows hard down, dark green flush across the nose",
+    "blushing to the ears, eyes wide, mouth twisted mid-denial"
+   ]
+  },
+  {
+   "id": "orc-woman--two-handed-graceful-3",
+   "name": "Goose-Judged Crescent Rookie",
+   "twist": "a company rookie who has failed the blade trial seventeen times, is no longer surprised by it, and practises every dusk for the eighteenth before the only judge she trusts, an old grey goose",
+   "personality": "Stubborn and sincere with tired old eyes; she expects to fall over and gets up again anyway.",
+   "archetypes": [
+    "earnest rookie",
+    "jaded"
+   ],
+   "changed": "",
+   "face": "a round-cheeked adult orc face with deep emerald skin, small blunt tusks, heavy-lidded dark plum eyes with tired shadows beneath, a plaster of white linen across the nose, and thick mint-dyed hair in a high ponytail",
+   "bodyText": "a voluptuous orc build with a heavy bust, a soft firm waist, wide hips and thick thighs; emerald skin shows at the shoulders, cleavage, bare midriff, back and one whole leg, with a few old bruises on the shins",
+   "heightCm": 169,
+   "clothes": "a persimmon wrapped halter bodice with firm crossed bands over the bust and an open back, a low-slung dark plum skirt slit to the hip on the left over fitted plum shorts, a broad mint waist-cord, linen wraps on both forearms, bare feet",
+   "clothingSubtype": "open-backed halter and slit training skirt",
+   "kit": "a guandao with a broad crescent blade and a long red-brown shaft; a grain pouch at the hip; an old grey goose as companion",
+   "variant": "crescent-bladed guandao",
+   "work": "Animal Handling: minds the camp's geese and mules; scatters grain from the pouch, then strokes a ruffled neck smooth",
+   "palette": [
+    [
+     "persimmon",
+     "#e2622b"
+    ],
+    [
+     "mint",
+     "#a8d8be"
+    ],
+    [
+     "dark plum",
+     "#3b1f3f"
+    ]
+   ],
+   "pose": "Balanced on her bare right foot with her left knee lifted high, she holds a wobbling crane stance. Her right hand grips the guandao upright at her side, its butt on the floor, and her left palm presses forward for balance. She bites her lip in concentration, tired eyes fixed ahead, while the grey goose stares up at her.",
+   "shape": "power stance",
+   "setting": "At dusk, under a clear sky, in the exchange rotunda: a round hall of black marble veined with gold, a wide turntable platform, curtained viewing boxes.",
+   "faces": [
+    "heavy-lidded and level, lips closed, the nose plaster slightly crooked",
+    "a broad, honest grin with blunt tusks showing, tired eyes suddenly bright",
+    "brows knotted, cheeks puffed with effort, jaw stubbornly set",
+    "eyes popped wide, ponytail flung sideways, mouth open in a crooked yelp"
+   ]
+  },
+  {
+   "id": "orc-woman--two-handed-graceful-4",
+   "name": "Grey Widow Blushing Clerk",
+   "twist": "a hush-voiced company clerk who blushes if anyone says good morning, and whom nobody suspects of being the Grey Widow, whose notes pinned to doors have emptied whole bandit villages overnight",
+   "personality": "Meek, sweet and apologetic to every face; behind the back she is patient, spiteful and precise.",
+   "archetypes": [
+    "two-faced",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "a soft oval orc face with dusky blue-green skin, thin, neat tusks, downturned raspberry-pink eyes with long lashes, a tiny mouth with a scar hidden at one corner, and straight ash-grey hair with a heavy fringe and two low loops",
+   "bodyText": "a voluptuous orc build with a very full bust, a cinched waist, broad hips and heavy thighs, all covered but closely traced by the fitted cloth; only the blue-green face and fingers show",
+   "heightCm": 172,
+   "clothes": "a high-collared dove-grey wool gown cut close from throat to hip with long tight sleeves, a fitted ink-black underbust corselet, the skirt split front and back for riding to show its raspberry lining, ink-black fitted breeches beneath, buttoned black boots",
+   "clothingSubtype": "prim high-collared riding gown with corselet",
+   "kit": "an ox-tongue spear with a broad tapering double-edged head on a black shaft; a bundle of folded grey notes tucked in the corselet",
+   "variant": "ox-tongue spear",
+   "work": "Intimidation: writes the company's warnings; folds a grey note with tidy fingers, then pins it to a door with one quiet push",
+   "palette": [
+    [
+     "dove grey",
+     "#a9a7b0"
+    ],
+    [
+     "raspberry",
+     "#b02358"
+    ],
+    [
+     "ink black",
+     "#23242e"
+    ]
+   ],
+   "pose": "Stepping back into a deep reverse lunge, she drives the ox-tongue spear straight behind her past her hip, both hands low on the shaft, its broad head punched through a giant cracked beetle husk. She never looks at it. Her face stays forward, chin tucked, with a shy, sweet, rosy smile.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in rain, on the burrow beach: a shore riddled with burrows, webs, egg sacs. A giant beetle husk stands behind her.",
+   "faces": [
+    "chin tucked, eyes peeping up from under the fringe, a faint timid smile",
+    "a sweet smile stretched one notch too sharp, thin tusks gleaming",
+    "all softness gone, eyes flat and cold, lips a thin line",
+    "blushing deep to the collar, eyes round, lips pressed into a squiggle"
+   ]
+  },
+  {
+   "id": "orc-woman--two-handed-graceful-5",
+   "name": "Bad-Verse Ballad Collector",
+   "twist": "a sea-ballad collector who winks a verse out of every sailor she meets, then tells him which line was rubbish, that his kiss was worse, and that she will be back tomorrow for another",
+   "personality": "Teasing, sulky and impossible to please; she flirts as if handing out punishments.",
+   "archetypes": [
+    "sourpuss",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a fine-boned orc face with light sea-green skin, long slim tusks ringed with copper, half-lidded golden eyes, full lips in a lasting pout, a dark wave tattoo along one cheekbone, and long rust-red hair in a loose side braid",
+   "bodyText": "a slender orc build with long toned legs, a narrow waist, a modest bust and slim hips; light sea-green skin shows at the shoulders, flat belly, back and thighs, with wave tattoos running down one side",
+   "heightCm": 178,
+   "clothes": "a small structured aqua fish-skin bodice with a firm boned front and a rust cord laced at the back, very short rust hide shorts slung low on the hips, a snow-white fur capelet over the left shoulder only, thigh-high white fur-trimmed boots, copper bangles",
+   "clothingSubtype": "fur-trimmed fish-skin sea-raider skimpies",
+   "kit": "a rhomphaia with a long, gently curved single-edged blade on an equally long wooden grip; a rolled songbook in a waxed tube at the hip",
+   "variant": "long-gripped rhomphaia",
+   "work": "Lore: collects and corrects old sea ballads; counts the beat on her fingers, then strikes out a bad line with a flick of the quill",
+   "palette": [
+    [
+     "sea-glass aqua",
+     "#5fc2b8"
+    ],
+    [
+     "rust",
+     "#a5482a"
+    ],
+    [
+     "snow white",
+     "#f1efe6"
+    ]
+   ],
+   "pose": "Spinning on the ball of her left foot, right leg trailing, she carries the rhomphaia through a level cut at waist height, both hands together on the long grip, arms extended to her right. A hanging net falls open in two halves behind the blade. Her braid whips round as she winks over a bored pout.",
+   "shape": "side swing",
+   "setting": "At noon, in light snowfall, in the sea fort: a rock fort with its gate open to the tide, shell totems, wrecked boats, tide pools. A hanging net.",
+   "faces": [
+    "golden eyes half-lidded, full lips in a bored pout",
+    "a sly wink and a wicked copper-tusked grin, head tipped",
+    "nose wrinkled, lip curled off one tusk, a withering glare",
+    "brows shot up, pout fallen open, a hot dark blush under the tattoo"
+   ]
+  },
+  {
+   "id": "orc-woman--two-handed-graceful-6",
+   "name": "Coat-Pole Sleepwalking Mender",
+   "twist": "a company tailor who has said yes to everyone's mending for three years, sews it all half asleep, and has won two night battles without waking up enough to remember them",
+   "personality": "Gentle, slow and endlessly obliging; she nods at every request and yawns through every danger.",
+   "archetypes": [
+    "nemuidere",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a soft, broad orc face with warm yellow-green skin, short rounded tusks, drooping hazel eyes with sleepy creases, a wide flat nose, a pillow-crease mark on one cheek, and a messy chestnut bun stuck with two bone needles",
+   "bodyText": "a curvy orc build with a full bust, a soft defined waist, round hips and sturdy calves; warm yellow-green skin shows at the open collar, the forearms and the bare legs below the knee",
+   "heightCm": 171,
+   "clothes": "a plain butter-yellow linen work shirt with rolled sleeves and the top two buttons undone, a snug lavender-blue company waistcoat with one button in the wrong hole, plain chestnut trousers rolled to the knee, a pincushion strapped to the left wrist, bare feet",
+   "clothingSubtype": "plain company tailor's uniform, misbuttoned",
+   "kit": "a nagamaki, its long curved blade in a plain wooden scabbard and its cord-wrapped hilt as long as the blade; five soldiers' coats to mend; a needle trailing lavender thread",
+   "variant": "sheathed long-hilted nagamaki",
+   "work": "Tailoring: mends the whole company's coats; draws a long thread through a torn sleeve, then bites it off while nodding asleep",
+   "palette": [
+    [
+     "butter yellow",
+     "#ecd58a"
+    ],
+    [
+     "lavender blue",
+     "#7c86c4"
+    ],
+    [
+     "chestnut",
+     "#6e4027"
+    ]
+   ],
+   "pose": "Mid-step with one bare foot feeling forward, she carries the sheathed nagamaki level across her hips like a clothes pole, a fist near each end, five heavy coats hanging from it. Her back leans away from the load. A threaded needle sits between her lips, and her head lolls to one side, eyes barely open.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in the cold, in the eel grotto: a vaulted cellar flooded ankle deep, stepping stones, round stone tables, black eels circling, oyster shells.",
+   "faces": [
+    "eyelids drooping, lips slightly parted, bun sliding to one side",
+    "a slow, warm, sleepy grin, rounded tusks showing, eyes creased but on the viewer",
+    "fully awake for once, hazel eyes hard, brows low, mouth firm",
+    "jolted upright, one eye wider than the other, hair sprung loose, mouth agape"
+   ]
+  }
+ ],
+ "tokens": 10074,
+ "secs": 92
+}

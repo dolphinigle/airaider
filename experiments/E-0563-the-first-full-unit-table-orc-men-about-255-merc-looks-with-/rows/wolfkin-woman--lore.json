@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: lore-1 heiress perched on a coffin, tying a silk ribbon round a skull in her lap (sit) | lore-2 rain-soaked scholar huddled under a prayer flag, spinning a small brass wheel with one fingertip (kneel or crouch) | lore-3 flushed barbarian sweeping a giant pen-glaive in a low arc of ink (side swing) | lore-4 soft-faced beauty drawing a long copper ribbon out of a headless brass automaton, arm back like an archer (draw or aim) | lore-5 armoured saga-carver, boot jammed high on a whale-jaw post, chiselling (brace or block). Check: five different shapes, none of them lean; with the scenery hidden they still read as tenderness for the dead, a smile over grief, a joyful brawl, a machine's secrets drawn out, and a furious carving."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--lore-1",
+   "name": "Skull-Ribbon Crypt Heiress",
+   "twist": "a pampered heiress who has never been refused anything, bought an entire crypt to stop grave-sellers emptying it, and now knows every skull by name and sits up with them without a word",
+   "personality": "imperious about cushions and wine, silent about anything that matters, and quietly lethal to whoever touches what she guards",
+   "archetypes": [
+    "spoiled rich",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a fine oval face with porcelain-fair skin, heavy-lidded pale gold eyes, a small beauty mark under the left eye and a haughty full mouth; long straight jet-black hair with a blunt fringe, tall black wolf ears with a gold hoop in one",
+   "bodyText": "slender build with a narrow waist, long bare legs, delicate collarbones and a modest bust, bare shoulders and thighs showing, a sleek black wolf tail",
+   "heightCm": 166,
+   "clothes": "a boned pistachio silk corset-bodice edged in black lace, very short matching silk ruffled shorts, sheer black thigh-high stockings held by gold-buckled garters, a black fur stole slipped down to the elbows, heeled black satin slippers",
+   "clothingSubtype": "heiress's silk boudoir finery",
+   "kit": "an old ivory skull, a spool of pistachio silk ribbon, a slim gold-hilted stiletto in the garter",
+   "variant": "ribboned ancestor skull",
+   "work": "crypt genealogist: dusts a skull's brow with a sable brush, then ties on the ribbon colour of its family line",
+   "palette": [
+    [
+     "pistachio silk",
+     "#a9c08a"
+    ],
+    [
+     "jet black",
+     "#17151a"
+    ],
+    [
+     "old gold",
+     "#c9a046"
+    ]
+   ],
+   "pose": "She sits sideways on the edge of a stone coffin, one stockinged leg crossed over the other, an ivory skull resting in her lap. Both hands draw a pistachio ribbon into a neat bow around its brow. Her chin is lifted, the stole has slid to her elbows, and her lowered gold eyes are unexpectedly tender.",
+   "shape": "sit",
+   "setting": "In the afternoon, in clear weather, in the skull crypt: stacked skulls, crossed thighbones, a chandelier of ribs, dripping black candles, a chained stone coffin.",
+   "faces": [
+    "chin raised, heavy-lidded eyes cool and faintly bored, lips closed",
+    "a smug, self-assured grin, one brow arched, ears pricked high",
+    "eyes narrowed to cold gold slits, lips pressed thin, ears laid flat",
+    "eyes wide, cheeks pink, mouth open in outrage, one ear knocked sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--lore-2",
+   "name": "Prayer-Testing Ridge Scholar",
+   "twist": "a beaming scholar who has sent the same prayer for her lost sister up ninety ridges in ninety different inks, to prove by experiment which one the gods answer",
+   "personality": "bright, breathless and reckless with her own neck, with a smile that widens whenever anyone asks about her family",
+   "archetypes": [
+    "mad scientist",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a strong heart-shaped face with warm light-brown skin, freckles over a straight nose, round bright grey-green eyes with tired shadows beneath and a wide toothy smile; chin-length tousled ash-brown hair plastered by rain, grey-brown wolf ears, the left one nicked",
+   "bodyText": "athletic build, tall, with firm shoulders, toned forearms, a flat hard stomach and strong thighs, rain-wet collarbones and forearms showing, a soaked bushy grey-brown tail",
+   "heightCm": 176,
+   "clothes": "a fitted mustard wool academy jacket with pewter buttons, undone to the breastbone over a damp white linen shirt, sleeves shoved to the elbows, slate-grey fitted wool breeches, a wide oxblood belt with ink vials in loops, scuffed brown knee boots",
+   "clothingSubtype": "plain academy field uniform",
+   "kit": "a small brass hand prayer wheel, a faded blue prayer flag, stoppered ink vials on the belt",
+   "variant": "brass hand prayer wheel",
+   "work": "prayer-lore scholar: brushes a new ink across a strip of cloth, then knots it to the line and marks the wind with a wetted finger",
+   "palette": [
+    [
+     "academy mustard",
+     "#c8952b"
+    ],
+    [
+     "slate grey",
+     "#4a5568"
+    ],
+    [
+     "oxblood",
+     "#6b1f24"
+    ]
+   ],
+   "pose": "She crouches on her heels with a faded blue prayer flag draped over her head and shoulders, her ears tenting the wet cloth. Her left hand holds a small brass prayer wheel upright before her chest, and one fingertip of her right hand spins it. She smiles broadly, her eyes brimming, rain running down her cheeks.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, on the flag ridge: a knife-edge ridge, strings of faded blank flags in five colours, a cairn topped with curled horns.",
+   "faces": [
+    "a pleasant, fixed little smile, tired eyes bright and watchful",
+    "a huge toothy grin, eyes shining, wet hair stuck to one cheek",
+    "the smile gone, jaw tight, grey-green eyes hard, ears pinned back",
+    "eyes huge, brows shot up, smile frozen crooked, cheeks red, ears splayed"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--lore-3",
+   "name": "Bawdy-Verse Pen-Glaive Barbarian",
+   "twist": "a wild saga-hunter paid by the verse to collect the clans' filthiest love songs, who fights every singer for the last stanza, leers happily at the handsome ones and always leaves an honest receipt",
+   "personality": "loud, lusty and delighted by a brawl, yet scrupulously fair about rates, deadlines and who hit whom first",
+   "archetypes": [
+    "wild barbarian",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "a broad-cheeked, wild face with sun-tanned skin, always deeply flushed across the cheeks and nose, half-lidded amber eyes, a scar through one brow, full parted lips and sharp canines; a huge tangled mane of rust-red hair, shaggy red wolf ears",
+   "bodyText": "curvy build with a heavy bust, a nipped waist, wide hips and strong full thighs, deep cleavage and slices of bare hip and outer thigh showing through lacing, a thick rust-red tail",
+   "heightCm": 171,
+   "clothes": "a skintight fawn-hide bodice laced low down the front with red cord, matching skintight hide breeches open-laced from hip to knee, a poppy-red sash knotted at one hip, red-dyed wrist wraps, fur-cuffed ankle boots",
+   "clothingSubtype": "laced-hide barbarian skald",
+   "kit": "a shoulder-high glaive shaped as a giant pen, with a white feathered shaft and a broad split brass nib for a blade, an ox-horn inkwell on the belt",
+   "variant": "brass-nibbed pen-glaive",
+   "work": "ballad collector: dips a quill and scrawls down a verse, then beats out the metre on the tabletop with her palm",
+   "palette": [
+    [
+     "poppy red",
+     "#c2352b"
+    ],
+    [
+     "fawn hide",
+     "#c49a6c"
+    ],
+    [
+     "ink blue-black",
+     "#1d2340"
+    ]
+   ],
+   "pose": "In a deep wide stance, hips twisted hard, she sweeps the pen-glaive round at knee height, both hands low on the feathered shaft, the brass nib trailing a curved ribbon of black ink. Her red mane and tail whip out behind her. Face flushed, she grins with bared canines and a hungry, half-lidded stare.",
+   "shape": "side swing",
+   "setting": "At noon, in fog, in the goose loft: orange brick, arched nesting holes, white geese on straw, barrels of cut quills, drifting feathers.",
+   "faces": [
+    "cheeks flushed, amber eyes half-lidded, lips slightly parted",
+    "a broad wolfish grin, canines bare, cheeks glowing, one brow cocked",
+    "a snarl, flushed cheeks, scarred brow pulled low, ears flat in the mane",
+    "scarlet to the ears, eyes round, biting her lower lip, hair on end"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--lore-4",
+   "name": "Copper-Ribbon Automaton Confessor",
+   "twist": "a gentle reader of dead automatons who strokes each one's brass before she draws out its memory ribbon, weeps over its last orders, and sells them to whichever guild is winning this week",
+   "personality": "tender, patient and sincerely sorry, with an excellent head for prices and no loyalty past the next sunrise",
+   "archetypes": [
+    "sweetheart",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a soft round-cheeked woman's face with rosy fair skin, large warm hazel eyes with long lashes, a small upturned nose and a dimple in one cheek; honey-blonde hair in a loose thick side braid, fluffy cream wolf ears dusted with snow",
+   "bodyText": "curvy build with a full bust, soft waist, round hips and plush thighs, bare shoulders, deep cleavage, a bare midriff and one bare thigh showing, a fluffy cream tail",
+   "heightCm": 162,
+   "clothes": "a structured rose velvet bodice cut low and off the shoulder, cropped above the navel, detached cream wool sleeves, a low-slung rose wool skirt split to the hip over short cream drawers, a copper-link girdle, fur-topped brown boots",
+   "clothingSubtype": "off-shoulder winter festival dress",
+   "kit": "a long ribbon of hole-punched copper, flat-nosed copper pliers, a small oil can on the girdle",
+   "variant": "copper memory ribbon",
+   "work": "automaton-lore reader: eases a chest plate open with pliers, then runs the punched ribbon between finger and thumb to read it",
+   "palette": [
+    [
+     "rose velvet",
+     "#c9768a"
+    ],
+    [
+     "bright copper",
+     "#b8683c"
+    ],
+    [
+     "warm cream",
+     "#efe2c8"
+    ]
+   ],
+   "pose": "Standing side-on over a headless brass automaton, she draws a long copper ribbon out of its open chest, her right hand pulled back beside her cheek like an archer's, pliers gripping the end. Her left hand steadies the taut ribbon at arm's length. Head tilted, lips parted, she studies its punched holes with moist, calculating eyes.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in snowfall, in the mill town: soot-black brick chimneys, timber mill wheels, scorch marks, broken brass automatons; one lies headless in the snow.",
+   "faces": [
+    "a soft, kindly look, head tilted, a faint dimple showing",
+    "a warm dimpled grin with a sly, knowing glint in the eyes",
+    "brows drawn down, hazel eyes glistening and hard, lips pressed tight",
+    "eyes round, cheeks bright pink, mouth a small O, ears fluffed out"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--lore-5",
+   "name": "Happy-Ending Whalebone Skald",
+   "twist": "a thundering saga-keeper who knows every hero's last stand by heart, cannot bear how any of them ended, and carves each one the homecoming he never had into whalebone",
+   "personality": "roars for every lost cause, sinks into gloom the moment the song stops, and picks up the chisel again anyway",
+   "archetypes": [
+    "hot-blooded",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a long, strong-jawed face with pale wind-burned skin, deep-set storm-blue eyes ringed with smudged kohl, a straight nose with an old break and a mouth that turns down at rest; silver-white hair shaved at one side and swept over in thick plaits, charcoal wolf ears",
+   "bodyText": "athletic build, tall and powerful, with defined shoulders and arms, a hard ridged stomach and long muscular thighs, one bare arm, the midriff and upper thighs showing, a charcoal tail with a white tip",
+   "heightCm": 176,
+   "clothes": "a fitted blue-enamelled scale cuirass ending above the navel, a single iron pauldron and full arm guard on the left, the right arm bare with a hide wrist strap, a short split skirt of iron-studded hide over fitted shorts, iron greaves over fur-lined boots, an amber wool neck scarf",
+   "clothingSubtype": "one-shouldered northern scale armour",
+   "kit": "an iron chisel, a stubby driftwood mallet, a short seax sheathed at the back of the belt",
+   "variant": "whalebone chisel and mallet",
+   "work": "saga-carver: taps the chisel along a charcoal line, then blows the bone dust out of the groove and wipes it with her thumb",
+   "palette": [
+    [
+     "storm-blue enamel",
+     "#2f5579"
+    ],
+    [
+     "iron grey",
+     "#7d858c"
+    ],
+    [
+     "amber wool",
+     "#e08a2e"
+    ]
+   ],
+   "pose": "Her left boot is braced high against an upright whale jawbone, her back leg locked straight behind her. Her armoured left hand sets the chisel in a half-carved knotwork groove, and her bare right arm presses the mallet to its butt, every muscle tight. Pale dust streaks her cheek. Her teeth are gritted and her kohl-ringed eyes are wet and blazing.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, in clear weather, in the grey netstead: silver-grey timber longhouses, shaggy turf roofs, hooped fish nets on poles, a whale-jaw gate.",
+   "faces": [
+    "mouth turned down, kohl-ringed eyes heavy and distant, scarf at the chin",
+    "a fierce, blazing grin, teeth bared, bone dust on one cheek",
+    "a full-throated shout, brows crashing down, blue eyes burning",
+    "startled out of her gloom, eyes wide, cheeks red, kohl smeared, ears upright"
+   ]
+  }
+ ],
+ "tokens": 9026,
+ "secs": 83
+}

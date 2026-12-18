@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grumpy elf-raised smith tilting a polished blade beside her blushing cheek, kneel or crouch | 2 courteous headswoman striding laps with a full teacup on her blade, walk or stride | 3 dreamy officer stooping for her medal while her sabre luckily stops a harpoon, brace or block | 4 haughty falconer flinging her gyrfalcon off the fist, iron rod cocked back, throw or toss | 5 posing sellsword in a low backhand sweep with a seven-branched sword, side swing | 6 motherly swordswoman tucking her scarf round a skeleton's neck, lean. No shape repeats; only lean is among the table's fullest shapes, and it is well under the cap. With the scenery hidden: a guilty peek, a balancing drill, a lucky accident, a hawk launch, a theatrical cut, a tender fuss."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--single-weapon-1",
+   "name": "Japanese Blade-Mirror Peeping Smith",
+   "twist": "a foul-tempered swordsmith living among the elves who polishes every blade to a perfect mirror, snaps that she is only checking for flaws, and has not once been looking at the steel",
+   "personality": "gruff, prim and quick to complain, with a filthy imagination she would rather die than admit to; never late with a promised sword",
+   "archetypes": [
+    "secret pervert",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Japanese face, fair cool skin with a hot blush over the cheekbones, a narrow straight nose, single-lidded grey-brown eyes under low scowling brows, a small mole beside the lower lip, ash-black hair pinned up with a silver leaf comb and loose strands at the nape",
+   "bodyText": "a slender adult woman with a long waist, slim toned arms and long legs, fair cool skin bare at the shoulders, back, cleavage and both thighs",
+   "heightCm": 165,
+   "clothes": "an elven bodice of stiff hawthorn-pink silk cut like overlapping petals, plunging to the waist and open down the whole back, silver vine clasps at the neck; a sheer-edged long skirt split to both hips over short moss-green breeches; one long smith's glove of scorched moss-green hide on the left arm; soft silver-laced sandals",
+   "clothingSubtype": "elven petal gown with a smith's glove",
+   "kit": "a slim straight single-edged chokuto with a mirror polish and a silver vine guard, its pale wood scabbard at her hip, a folded polishing cloth",
+   "variant": "straight mirror-polished chokuto",
+   "work": "Smithing: draws a whetstone down a blade in one long stroke, then tilts the steel to the light and squints along it",
+   "palette": [
+    [
+     "hawthorn pink",
+     "#d98fa3"
+    ],
+    [
+     "birch silver",
+     "#d5d6cc"
+    ],
+    [
+     "moss green",
+     "#56683a"
+    ]
+   ],
+   "pose": "Down on one knee with her bare back half shown and her face turned to the viewer, she holds the straight sword level beside her cheek, right hand on the hilt, gloved left hand pressing the polishing cloth to the flat. Her eyes slide guiltily to the mirror-bright steel, scowling, lips bitten, cheeks burning.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in cold clear air, in the Elves' home: pale towers grown into giant trees, mossy roots, a steaming pool.",
+   "faces": [
+    "flat grumpy stare, chin tucked, faint blush, one brow low",
+    "smug crooked grin, cheeks pink, one eyebrow lifted knowingly",
+    "brows slammed together, teeth showing in a snarl, nose wrinkled",
+    "eyes huge, face scarlet to the ears, mouth a wobbling line of denial"
+   ]
+  },
+  {
+   "id": "easterner-woman--single-weapon-2",
+   "name": "Chinese Teacup-Lap Headswoman",
+   "twist": "a charming headswoman who pours every condemned man a farewell tea, and runs laps of the square with the full cup balanced on her blade until not one drop spills, because a shaky cut would be rude",
+   "personality": "gracious, warm and attentive to every guest, tireless about her form, and without one grain of mercy",
+   "archetypes": [
+    "perfectionist",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a Chinese face, smooth light ivory skin wet with rain, a soft oval jaw, long upswept dark brown eyes, a high rounded forehead, full lips painted vermilion, blue-black hair in one tight high knot with a straight-cut fringe",
+   "bodyText": "a curvy adult woman with a full bust, a trim waist, round hips and strong runner's thighs, light ivory skin showing at the hands, throat and a slit at each thigh",
+   "heightCm": 167,
+   "clothes": "a court headswoman's uniform: a body-hugging ink-teal brocade coat with a high collar, ivory frog fastenings across the bust and side slits to the hip, fitted ivory breeches, a broad vermilion waist sash knotted at the back, tight bound cuffs, soft black cloth boots",
+   "clothingSubtype": "fitted execution-court uniform",
+   "kit": "a broad heavy ghost-head dao with a snarling bronze face on the pommel and a vermilion grip wrap, one small white porcelain teacup",
+   "variant": "ghost-head executioner's dao",
+   "work": "Athletics: strides fast laps with a full cup on the flat of the blade, then stops dead and checks the rim for a spill",
+   "palette": [
+    [
+     "ink teal",
+     "#12424a"
+    ],
+    [
+     "court ivory",
+     "#eee3c8"
+    ],
+    [
+     "seal vermilion",
+     "#d13a24"
+    ]
+   ],
+   "pose": "Caught in a long, quick stride toward the viewer, front heel landing and coat panels flying, she holds the broad dao straight out ahead and to her right in one steady fist, flat side up, a full teacup standing on the steel. Her left hand is folded neatly behind her back, her smile perfectly courteous.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in a storm, in the executioner's square: wet black cobbles, a high granite scaffold, a notched block, shuttered windows.",
+   "faces": [
+    "pleasant hostess's smile, head politely inclined, eyes measuring",
+    "bright gracious grin, eyes curved, rain on her lashes",
+    "smile gone thin and cold, chin lowered, unblinking stare",
+    "brows flying up, painted lips in a horrified round O, fringe askew"
+   ]
+  },
+  {
+   "id": "easterner-woman--single-weapon-3",
+   "name": "Korean Lucky-Stoop Sea Captain",
+   "twist": "a sunny sea officer who plans to be grand admiral by spring, has forgotten every plan she ever made to get there, and keeps being promoted for brilliant parries that happened while she was picking something up",
+   "personality": "dreamy, cheerful and openly hungry for rank, thrilled by shiny things, honestly puzzled when enemies run from her",
+   "archetypes": [
+    "airhead",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair skin with a peachy glow, round soft cheeks with one dimple, wide double-lidded hazel eyes, a short button nose, glossy dark chestnut hair in a thick loose side braid coming undone",
+   "bodyText": "a curvy adult woman with a full bust, a nipped waist and wide round hips, fair peachy skin bare at the cleavage, midriff and upper thighs",
+   "heightCm": 163,
+   "clothes": "a Korean naval officer's royal-blue coat worn open and slipping off one shoulder, with marigold lining and wide marigold cuffs, over a low-cut coral breastband bodice laced at the front; short fitted royal-blue breeches; a marigold officer's belt with brass plaques; knee-high black boots; a black felt officer's hat with a coral bead chin string",
+   "clothingSubtype": "open naval officer's dress",
+   "kit": "a curved Korean yedo sabre with a brass guard and a long coral tassel, a black scabbard at her belt, a large brass medal on a marigold ribbon",
+   "variant": "tasselled yedo sabre",
+   "work": "Intimidation: polishes her medal on her sleeve, then beams and leans so close to a prisoner that he confesses",
+   "palette": [
+    [
+     "marigold",
+     "#e8a11c"
+    ],
+    [
+     "royal blue",
+     "#2747a8"
+    ],
+    [
+     "coral",
+     "#ee7560"
+    ]
+   ],
+   "pose": "Bent deep at the waist with one boot kicked up behind her, she scoops the brass medal off the ground with her left hand and beams up at the viewer. Her right arm is flung back above her hip, the curved sabre standing crosswise over her back, a thrown harpoon stopped dead against its blade.",
+   "shape": "brace or block",
+   "setting": "At dusk, in cold air, in the Southerners' home: white domes, stilt houses, boats in the bay, a plank jetty.",
+   "faces": [
+    "dreamy half-smile, eyes wide and a little unfocused, hat tilted",
+    "huge delighted grin, dimple deep, chin proudly high",
+    "puffed cheeks and a fierce pout, brows pinched, trying to look like an admiral",
+    "mouth dropped open, eyes round, hat slipping over one brow"
+   ]
+  },
+  {
+   "id": "easterner-woman--single-weapon-4",
+   "name": "Korean Last-Down Falcon Lady",
+   "twist": "an exiled lady falconer who tells the sulphur porters daily that they are beneath her, and is always last off a burning slope because nobody beneath her has permission to die",
+   "personality": "withering, fastidious and impossible to please, giving orders nobody thinks to question, carrying everyone's danger as if it were simply her rank",
+   "archetypes": [
+    "snob",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "a Korean face, very pale clear skin, a sharp pointed chin, high flat cheekbones, narrow single-lidded black eyes with a cool downward look, thin arched brows, a fine high-bridged nose, jet hair in a braided crown with a jade pin",
+   "bodyText": "a slender adult woman with a narrow waist, a small firm bust, defined shoulders and long lean legs, very pale skin bare at the arms, midriff, hips and thighs",
+   "heightCm": 160,
+   "clothes": "a tiny cropped plum-purple silk jeogori jacket ending just under the bust, tied with a long white ribbon, over a white silk breastband; very short plum wrapped hip shorts edged in jade braid, bare hips at each side; a thick white hide falconer's gauntlet to the left elbow; white cloth stockings to mid-thigh and curled plum silk shoes",
+   "clothingSubtype": "cropped noble hanbok with falconry gear",
+   "kit": "a cheolpyeon, a slim jointed iron rod with a jade-wrapped grip and wrist cord; a white gyrfalcon with short jade jesses",
+   "variant": "jointed iron cheolpyeon rod",
+   "work": "Animal Handling: feeds the falcon a strip of meat from her fingertips, then smooths its breast feathers with one knuckle",
+   "palette": [
+    [
+     "court plum",
+     "#6b2a6e"
+    ],
+    [
+     "falcon white",
+     "#f2efe8"
+    ],
+    [
+     "pale jade",
+     "#3fa58a"
+    ]
+   ],
+   "pose": "Stepping hard onto her front foot, she flings her gauntleted left arm up and forward, the white gyrfalcon bursting off her fist with wings fully spread. Her right arm is cocked low behind her hip, gripping the jointed iron rod, her ribbon whipping across her bare waist, her chin high and her look icy with contempt.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in thin fog, at the sulphur vent: a smoking crater crusted bright yellow, molten orange sulphur, a chain handrail, blue flames.",
+   "faces": [
+    "chin raised, eyes half-lowered, mouth flat with boredom",
+    "a small superior grin, one thin brow arched",
+    "eyes like slits, lips curled back in cold fury",
+    "pale cheeks flooded pink, eyes wide, a loose strand stuck across her nose"
+   ]
+  },
+  {
+   "id": "easterner-woman--single-weapon-5",
+   "name": "Korean Pay-Per-Name Branch-Sword Hero",
+   "twist": "a sellsword who declares herself the seventh rebirth of a legendary king's champion, shouts a grand name for every cut, and bills the client for each name by the syllable",
+   "personality": "grandiose the moment steel is drawn, dry as a ledger the moment it is sheathed; believes every word of the legend and does no one a favour",
+   "archetypes": [
+    "chuunibyou hero",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a Korean face, light golden-beige skin, a strong square-soft jaw, large monolid eyes of deep amber lined in crimson, straight heavy brows, a wide full mouth, long wild black hair with one crimson-dyed forelock",
+   "bodyText": "a voluptuous adult woman with a very full bust, a cinched waist, heavy hips and thick thighs, light golden-beige skin bare at the cleavage, shoulders and between the side lacings",
+   "heightCm": 163,
+   "clothes": "a skintight sleeveless jerkin of laced midnight-violet hide, cut low over the bust and cross-laced down both sides over bare skin; matching hide breeches tight as a second skin with crimson cord lacing up the outer thighs; an old-kingdom brass collar and brass belt plates with curling flame shapes; a short ragged crimson half-cape pinned at the back; crimson bandages on the left forearm",
+   "clothingSubtype": "laced-hide old-kingdom champion",
+   "kit": "a seven-branched sword, a straight bronze-gold blade with three short curved prongs on each side, every tip stained a different alchemist's colour; a stoppered vial of blade dye at the belt",
+   "variant": "seven-branched bronze sword",
+   "work": "Alchemy: dips each sword prong into its own little dye pot, then holds it over a burner and turns it slowly",
+   "palette": [
+    [
+     "midnight violet",
+     "#1f1a33"
+    ],
+    [
+     "blood crimson",
+     "#b3122f"
+    ],
+    [
+     "old brass",
+     "#b88a2e"
+    ]
+   ],
+   "pose": "Sunk into an enormous low stance with one leg stretched out sideways, she rips the seven-branched sword across at shin height in a one-handed backhand sweep, a torn parchment sheet snagged on its prongs. Her bandaged left hand is spread theatrically before her face, one blazing amber eye glaring between the fingers above a wild grin.",
+   "shape": "side swing",
+   "setting": "At night, rain at the window, in the warrant office: paper columns reaching the ceiling, a high pulpit desk, a giant key ring, dripping black candles.",
+   "faces": [
+    "bored businesslike stare, lids half down, forelock over one eye",
+    "blazing triumphant grin, head tilted back, amber eyes shining",
+    "dead cold glare, jaw set, brows level and heavy",
+    "grand look collapsed, cheeks red, mouth hanging open mid-word"
+   ]
+  },
+  {
+   "id": "easterner-woman--single-weapon-6",
+   "name": "Japanese Skeleton-Scarfing Den Mother",
+   "twist": "a company cook and swordswoman who makes sure everyone is fed, buttoned and warm, fusses over the dead just the same, and calls each skeleton by a name nobody remembers telling her",
+   "personality": "soft-voiced, tireless and quietly amused; scolds with one finger, answers questions with other questions, forgets nobody",
+   "archetypes": [
+    "team mom/dad",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm light beige skin, a long oval face with faint smile lines, calm heavy-lidded dark eyes, a gently hooked nose, a thin pale scar through the left eyebrow, deep brown hair in a low smooth bun tied with an azuki-red cord",
+   "bodyText": "an athletic adult woman with broad swimmer's shoulders, a firm bust, a flat hard waist and muscular thighs outlined under close-wrapped cloth, warm light beige skin showing only at the face, neck and hands",
+   "heightCm": 166,
+   "clothes": "a wisteria-blue kosode wrapped close and high to the throat, its narrow sleeves tied back with azuki-red tasuki cords over tight soot-dark undersleeves; a wide soot-dark obi bound firmly round the waist; slim soot-dark field breeches hugging the thighs, wrapped from knee to ankle in wisteria cloth; split-toed cloth boots",
+   "clothingSubtype": "close-wrapped travelling swordswoman",
+   "kit": "a long, deeply curved tachi in a soot-dark lacquered scabbard with azuki-red cord, a long knitted azuki-red scarf, a cloth-wrapped lunch box tied at the back of her obi",
+   "variant": "deep-curved tachi",
+   "work": "Cooking: presses rice into neat triangles between her palms, then blows on a spoonful of broth and tastes it",
+   "palette": [
+    [
+     "wisteria blue",
+     "#7f8fb8"
+    ],
+    [
+     "soot",
+     "#2c2a2e"
+    ],
+    [
+     "azuki red",
+     "#8a3340"
+    ]
+   ],
+   "pose": "Leaning her hip on the edge of a marble table with her ankles crossed, she tucks the end of her long red scarf snugly round the neck of a standing skeleton with her right hand. Her left palm rests on the pommel of the sheathed tachi, its tip on the floor. Her face is turned to the viewer with a small, knowing smile.",
+   "shape": "lean",
+   "setting": "At noon, in clear weather, in the university theatre: steep oval standing rings, a white marble table, a wired skeleton, wax models, a skylight.",
+   "faces": [
+    "serene small smile, heavy-lidded eyes that seem to know something",
+    "warm broad grin, smile lines deep, head tipped fondly",
+    "a mother's stern glare, scarred brow lowered, lips pressed tight",
+    "calm broken, eyes popped wide, cheeks pink, a hair strand sprung loose"
+   ]
+  }
+ ],
+ "tokens": 10407,
+ "secs": 96
+}

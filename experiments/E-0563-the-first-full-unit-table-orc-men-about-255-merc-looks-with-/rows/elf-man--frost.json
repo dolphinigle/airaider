@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 serene killer letting an ice ring roll off his fingers = throw or toss; 2 huge ragged joker hoisting a giant snowball = overhead; 3 kite-maker on his back under a half-built ice kite = recline or lie; 4 jewelled miner admiring an ice diamond, auger grounded = power stance; 5 scowling glazier shouldering up a stained-ice window = brace or block; 6 blushing armoured cook in a one-legged glaive thrust = thrust or lunge. Six different shapes, none from the table's fullest; 3 combat, 2 quiet, 1 work. Without scenery they still read as calm murder, a prank, a happy craftsman, vanity, a rude artist and an embarrassed dancer."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--frost-1",
+   "name": "Still-Water Ice-Ring Archivist",
+   "twist": "a lore-keeper who believes the calmest moment in the world is the one just before a man dies, and has filled nine books with tender descriptions of it",
+   "personality": "Gentle, patient and softly spoken, never angry, and happiest by far when someone gives him a reason",
+   "archetypes": [
+    "psycho",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a smooth, serene elf face with long pointed ears, warm bronze skin, heavy-lidded pale gold eyes with tiny pupils, a straight nose and a faint constant smile; jet-black hair in a high knot with two long loose strands",
+   "bodyText": "a hunk build, broad shoulders, full chest and narrow waist clearly shaped under close-fitted cloth, only his hands and face bare",
+   "heightCm": 179,
+   "clothes": "a high-collared deep teal wool coat cut tight to chest, arms and waist and ending at the hip, closed by a slanting row of persimmon cord knots, a wide parchment-coloured cloth belt, close-fitted dark teal trousers, soft wrapped boots",
+   "clothingSubtype": "fitted scholar-monk coat",
+   "kit": "a wide flat throwing ring of clear ice with a sharp outer edge, a small thick book in a persimmon cloth cover hung from the belt",
+   "variant": "ice throwing ring",
+   "work": "Lore: presses a frost-cold fingertip along a torn page to flatten it, then writes one slow line beneath it",
+   "palette": [
+    [
+     "deep teal",
+     "#0f5a5e"
+    ],
+    [
+     "persimmon",
+     "#e0662b"
+    ],
+    [
+     "parchment",
+     "#eadfc0"
+    ]
+   ],
+   "pose": "Weight rolling onto his bent front leg, torso uncoiling, his right arm sweeps out at chest height and the wide ice ring is just leaving his fingertips, tilted toward the viewer. His left hand rests open and relaxed at his belly. The coat pulls tight across his chest. His smile is tender, his gold eyes wide and bright.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in rain, on the cliff stair: a narrow stair zigzagging down a chalk-white cliff, a rope rail, seabird nests, walls on the edge far above.",
+   "faces": [
+    "a calm faint smile, heavy-lidded gold eyes resting softly on the viewer",
+    "a wide, delighted grin with too many teeth, eyes bright and pupils tiny",
+    "the smile gone, chin lowered, an icy unblinking stare from under level brows",
+    "eyebrows shot up, mouth a small round O, one loose strand stuck across his nose"
+   ]
+  },
+  {
+   "id": "elf-man--frost-2",
+   "name": "Ragged Snowball Sergeant",
+   "twist": "the last sergeant of a regiment lost in the snows, who opens every battle with a giant snowball, swears on his honour that it is only snow, and has always hidden an anvil in it",
+   "personality": "Loud, jolly and shameless, a born cheat who shares his winnings and his blanket with everyone",
+   "archetypes": [
+    "trickster",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a broad, ruddy, handsome elf face with long pointed ears, one notched, wind-burned fair skin, merry dark blue eyes, a twice-broken nose and a thick copper-red beard with shaggy copper hair",
+   "bodyText": "a bear build, huge and heavy, massive shoulders and arms, a thick chest and a big solid belly, smooth ruddy skin showing through the torn coat and at the bare arms",
+   "heightCm": 194,
+   "clothes": "a ragged faded brick-red regimental coat with both sleeves torn off and the front hanging open over his bare chest and belly, frayed khaki braid, one surviving epaulette, a wide soot-navy waist sash, patched khaki breeches split at one knee, mismatched boots bound with cord",
+   "clothingSubtype": "ragged infantry regimentals, open",
+   "kit": "a boulder-sized packed snowball with the dark iron horn of an anvil poking out of it, a coil of snare cord and a dented tin cup at the belt",
+   "variant": "anvil-cored giant snowball",
+   "work": "Survival: packs snow into a shelter wall with broad slaps, then ties off a snare cord with his teeth",
+   "palette": [
+    [
+     "faded brick red",
+     "#9c3b2e"
+    ],
+    [
+     "dusty khaki",
+     "#b39a6b"
+    ],
+    [
+     "soot navy",
+     "#27304a"
+    ]
+   ],
+   "pose": "Feet planted wide, knees bent, belly pushed forward and back arched, he holds the enormous snowball high above his head on both spread hands, arms bulging, frost running down his wrists. The anvil's horn sticks out of one side. His torn coat swings open and his bearded face is split by a huge, guilty, open-mouthed laugh.",
+   "shape": "overhead",
+   "setting": "In the morning, in blowing dust, in the smoke drovers' end: roadside hovels, looped cattle-horn rails, red hide canopies, strings of bells on the doors.",
+   "faces": [
+    "an easy crooked half-smile in the copper beard, one eyebrow slightly raised",
+    "a huge laughing grin with a broken-nosed wink of pure mischief",
+    "beard bristling, teeth bared, brows crushed down over blazing blue eyes",
+    "caught out, eyes bulging, cheeks puffed, a hopeless innocent smile"
+   ]
+  },
+  {
+   "id": "elf-man--frost-3",
+   "name": "Ice-Spar Kite Drifter",
+   "twist": "a wandering kite-maker who has walked out on every master, town and contract he ever had, yet has never once left a kite unfinished",
+   "personality": "Sunny, restless and painfully thorough, cheerful about everything except a crooked seam",
+   "archetypes": [
+    "free spirit",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a handsome mature elf face with long pointed ears, sun-tanned skin, laugh lines round bright hazel eyes, a long nose and short stubble; wavy ash-blond hair greying at the temples, tied back with a lemon ribbon",
+   "bodyText": "a mature build, long-limbed and firmly muscled with a solid chest and strong thighs, every line showing through skintight hide, forearms and collarbones bare",
+   "heightCm": 190,
+   "clothes": "a skintight sky-blue laced hide jerkin with a deep laced neckline and elbow-length sleeves, skintight chestnut hide breeches laced down both outer thighs with slivers of skin between the laces, a lemon-yellow neckerchief, bare feet",
+   "clothingSubtype": "laced-hide wanderer's skins",
+   "kit": "a diamond-shaped lemon silk war kite with clear ice spars and sharp ice edges, a wooden reel of cord, a curved sewing needle with thread",
+   "variant": "ice-edged war kite",
+   "work": "Crafting: draws a thread tight through the silk, then runs a thumb along a spar as ice grows behind it",
+   "palette": [
+    [
+     "sky blue",
+     "#6fb4dd"
+    ],
+    [
+     "chestnut",
+     "#6b3f24"
+    ],
+    [
+     "lemon",
+     "#f2d95c"
+    ]
+   ],
+   "pose": "Lying flat on his back, one knee raised and the other ankle crossed over it, he holds the ice-sparred kite up above his chest by its centre spar in his left hand. His right hand pulls a threaded needle out from the silk. The cord reel rests on his stomach. He smiles with the tip of his tongue between his teeth.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, with fog creeping in, in the echo bell chamber: an enormous green bronze bell just above the floor, a stool, cracked stone walls stuffed with wool.",
+   "faces": [
+    "a relaxed, warm look with crinkled hazel eyes and a closed-mouth smile",
+    "a broad sunny grin, chin up, the lemon ribbon fluttering by his neck",
+    "jaw set and brows drawn hard together, an exacting, offended glare",
+    "mouth fallen open, eyes round, a snapped thread hanging from his lips"
+   ]
+  },
+  {
+   "id": "elf-man--frost-4",
+   "name": "Ice-Diamond Auger Sweetheart",
+   "twist": "a huge, trusting miner who falls truly in love with anyone who gives him a jewel, and has not noticed that half his jewels are ice he made himself",
+   "personality": "Sweet, slow and loyal, dazzled by anything that glitters and openly fonder of rich people",
+   "archetypes": [
+    "kanedere",
+    "himbo"
+   ],
+   "changed": "",
+   "face": "a big, open, good-looking elf face with long pointed ears hung with gold hoops, warm olive-gold skin, round turquoise eyes, a dimpled square chin and full lips; short fluffy rose-pink hair",
+   "bodyText": "a bear build, very broad and thick, heavy round chest, huge arms and thighs and a soft strong belly, smooth skin, nearly all of it bare",
+   "heightCm": 193,
+   "clothes": "a short magenta silk loincloth edged with gold coins on a low gold chain belt, a tiny turquoise fur-trimmed shoulder cape clasped at the collarbone, gold armbands, stacked gold necklaces on the bare chest, gold-buckled sandals",
+   "clothingSubtype": "treasure-draped loincloth",
+   "kit": "a chest-high iron mining auger with a wooden cross-handle and a spiral bit of blue ice, a large cut ice diamond set in a gold finger ring",
+   "variant": "ice-bitted mining auger",
+   "work": "Mining: leans on the cross-handle and walks the auger round, then blows the rock dust from the hole and peers in",
+   "palette": [
+    [
+     "hot magenta",
+     "#c2247c"
+    ],
+    [
+     "bright gold",
+     "#e3b23c"
+    ],
+    [
+     "turquoise",
+     "#2fb8b0"
+    ]
+   ],
+   "pose": "Standing tall and wide, hips tipped to one side, his right hand rests on the cross-handle of the auger, its ice bit grounded beside his foot. His left hand is raised before his face, fingers spread, the big ice diamond on his ring finger. A trickle of meltwater runs down his wrist. He gazes at it, blushing, lips parted in wonder.",
+   "shape": "power stance",
+   "setting": "At noon, in a storm, in the tub hall: pale green plaster walls, rows of lidded bathtubs, brass cages, a black tentacle through the cracked ceiling.",
+   "faces": [
+    "a mild, empty, friendly look, round eyes wide and lips slightly parted",
+    "a dazzling dimpled grin, gold hoops swinging, cheeks glowing",
+    "lower lip thrust out, heavy brows lowered, a slow, hurt, dangerous scowl",
+    "cheeks blazing pink, eyes shining like coins, mouth in a wobbly gasp"
+   ]
+  },
+  {
+   "id": "elf-man--frost-5",
+   "name": "Hellfire Stained-Ice Glazier",
+   "twist": "a survivor of the demon wars who sets up his stained-ice windows in front of hell rifts, because no other fire lights them properly, and insults everyone who comes to look",
+   "personality": "Foul-tempered, wry and unkillable, rude to every admirer and ruder to anyone who offers help",
+   "archetypes": [
+    "tough survivor",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a hard, striking elf face with long pointed ears, the left one ringed with black studs, cool pale skin, narrow violet eyes, sharp cheekbones and a claw scar through one eyebrow; white hair shaved at the sides and swept back on top",
+   "bodyText": "a hunk build, big hard chest, carved abs and powerful shoulders, old claw scars across the ribs, the whole torso bare but for straps",
+   "heightCm": 188,
+   "clothes": "two crossed black hide straps over a bare torso, low-slung black hide trousers open down the outer thighs and held by violet cords, a single long black glove on the left arm, heavy scorched boots",
+   "clothingSubtype": "bare-chested strapped glazier",
+   "kit": "a tall leaded window panel of violet and mint stained ice in a thistle pattern, a small glazier's hammer",
+   "variant": "leaded stained-ice window",
+   "work": "Artistry: taps a pane of coloured ice into its lead strip, then breathes frost along the joint to seal it",
+   "palette": [
+    [
+     "soot black",
+     "#1d1a1f"
+    ],
+    [
+     "violet",
+     "#7b4fc9"
+    ],
+    [
+     "ice mint",
+     "#b9f0dc"
+    ]
+   ],
+   "pose": "One shoulder and his gloved left forearm are jammed against the edge of the tall stained-ice window, holding it upright, legs braced in a long slant and abs clenched. His bare right hand taps a lead strip with the small hammer. Violet and mint colour falls across his chest. He scowls sideways at the viewer, lip curled.",
+   "shape": "brace or block",
+   "setting": "At night, in snowfall, in the burning forest: trees aflame around a glowing rift, hellfire braziers, hanging chains, charred ground.",
+   "faces": [
+    "a flat, bored stare with the scarred eyebrow slightly lifted",
+    "a sharp one-sided grin, chin raised, violet eyes full of scorn",
+    "a snarl with bared teeth, nose wrinkled, frost smoking from his lips",
+    "eyes wide and ears red, sneer collapsed, caught speechless by a compliment"
+   ]
+  },
+  {
+   "id": "elf-man--frost-6",
+   "name": "Blushing Peony-Glaive Aspic Knight",
+   "twist": "a feast-cook knight who sets flowers in clear jelly and finishes every duel with a blossom of ice, and flees the room if anyone calls either of them beautiful",
+   "personality": "Courteous and exacting about beauty in all things, tongue-tied and scarlet the moment it is turned on him",
+   "archetypes": [
+    "hajidere",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a refined mature elf face with long pointed ears, deep brown skin, soft dark green eyes, a narrow arched nose, fine lines at the eyes and a neat silver moustache; long silver hair in one loose braid",
+   "bodyText": "a mature build, trim and strong, straight-backed with a firm chest and muscular legs, the figure drawn close by fitted armour",
+   "heightCm": 179,
+   "clothes": "a fluted pearl-white enamelled breastplate with petal-shaped rose edging, matching layered pauldrons, short flared faulds, slim vambraces and greaves, over a fitted forest-green quilted doublet and close forest-green breeches, a rose silk scarf at the throat",
+   "clothingSubtype": "fluted petal-edged half-plate",
+   "kit": "a shoulder-high green-lacquered glaive whose ice blade opens at its base into a peony of clear ice petals",
+   "variant": "ice-peony glaive",
+   "work": "Cooking: lowers a flower into a mould of clear jelly with tweezers, then turns the dish a finger's width and steps back",
+   "palette": [
+    [
+     "pearl white",
+     "#e6e4ea"
+    ],
+    [
+     "rose",
+     "#d9798f"
+    ],
+    [
+     "forest green",
+     "#2c5a3c"
+    ]
+   ],
+   "pose": "Balanced on his straight left leg, body tipped forward in one long line, right leg stretched out high behind him, he drives the glaive ahead and slightly down. His right hand grips the end of the shaft, his left hand guides it further up. The ice peony is fully open behind the blade. His silver braid flies, and he is blushing hard, lips pressed tight.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in clear weather, in the salt cathedral: ribbed white and grey salt walls, salt chandeliers, a winding carved stair, a still black lake.",
+   "faces": [
+    "a composed, courteous gaze, silver moustache neat, a hint of pink on the cheeks",
+    "a proud, graceful smile with one brow arched and the rose scarf high at his throat",
+    "a cold, cutting look of offended taste, nostrils flared and jaw tight",
+    "scarlet to the ear tips, eyes huge, moustache crooked, mouth opening on no words"
+   ]
+  }
+ ],
+ "tokens": 9705,
+ "secs": 87
+}

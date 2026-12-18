@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 coward knife-smith at full stretch, poking a glowing blade out into the rain on a bamboo pole, face turned half away: thrust or lunge. 2 big-bellied smelter in mid-air above his bellows board, laughing: leap. 3 armoured salvage-smith toasting the viewer from a dead officer's helmet, hammer grounded: power stance. 4 lazy blade-judge flat on his back, dangling a chipped dagger like a bad fish: recline or lie. 5 veteran caster flinging a fan of molten iron from a wooden ladle: throw or toss. No shape repeats; the low-count power stance is used and the crowded sit, walk, lean and side swing are avoided. With the scenery hidden: fear, contest, cold kindness, boredom, showing off for praise."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--smithing-1",
+   "name": "Japanese Rain-Quench Flincher",
+   "twist": "a knife-smith who is certain lightning is a shy animal looking for a home in his steel, so he quenches every blade in storm rain, at the far end of the longest pole he could find",
+   "personality": "dreamy, jumpy and sweet; says baffling things about weather that turn out to be right, and is first under the table at any loud noise",
+   "archetypes": [
+    "cloudcuckoolander",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a Japanese face with fair warm skin, wide-set single-lidded amber-brown eyes, a straight narrow nose, a soft full mouth and a small mole under the left eye; messy chin-length black hair with wisteria petals caught in it",
+   "bodyText": "hunk build: broad shoulders, firm round chest, defined abs and strong thighs; fair warm skin, smooth and rain-wet, bare across the chest, one shoulder, the belly and the legs",
+   "heightCm": 175,
+   "clothes": "a ragged elven silk tunic in faded jade, torn off the right shoulder and split open to the waist, its leaf-embroidered hem in tatters; short ivory silk breeches frayed high on the thigh; a braided copper-wire belt; one surviving elven vine-laced sandal boot, the other foot wrapped in cloth strips",
+   "clothingSubtype": "ragged elven court silks",
+   "kit": "a long split-bamboo quenching pole gripping a glowing knife blade at its tip, a small forging hammer tucked in the belt",
+   "variant": "bamboo quenching pole",
+   "work": "knife-smith: thrusts the glowing blade out into the rain; draws it back and peers along the edge",
+   "palette": [
+    [
+     "faded jade",
+     "#5f9e86"
+    ],
+    [
+     "ivory silk",
+     "#e9e2c8"
+    ],
+    [
+     "copper",
+     "#b8703a"
+    ]
+   ],
+   "pose": "Lunging as far forward as his body will stretch, front knee deep, back leg straight, both hands clamped on the very end of the long bamboo pole, the glowing knife blade at its tip steaming in the rain. His hips and head pull back from it, shoulders hunched to his ears, one eye squinting, teeth bared in a terrified, hopeful grin.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in a storm, in the hanging gardens: terraces of jasmine and trailing wisteria, blue-glazed walls with golden lions, thin falling streams. A small clay forge stands under an arch.",
+   "faces": [
+    "dreamy half-smile, head tilted, wide eyes resting on the viewer as if on an interesting cloud",
+    "a bright lopsided grin, chin up, petals in his hair, proud of himself",
+    "brows pinched and jaw set, trying to look fierce, shoulders slightly raised",
+    "eyes huge, mouth a wobbling open line, hair on end, shoulders up round his ears"
+   ]
+  },
+  {
+   "id": "easterner-man--smithing-2",
+   "name": "Japanese Bellows-Stamping Smelter",
+   "twist": "an iron-smelter locked in a nine-year stamping contest with the smelter across the valley, who trains twice as hard as any man alive and still greases his rival's bellows board before every match",
+   "personality": "loud, boastful and sly; turns every chore into a race, cheats with a wink, and is outraged when anyone cheats back",
+   "archetypes": [
+    "rival",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a Japanese face with tanned golden skin, a broad flat-bridged nose, thick slanting brows, narrow dark eyes creased with mischief and a square jaw with a soft double chin; black hair shaved at the sides and tied in a stubby top-tail",
+   "bodyText": "musclegut build: big muscles with a big round belly, thick arms, heavy chest and tree-trunk calves; tanned golden skin, smooth and sweaty, showing at the forearms, the open collar and the bare calves",
+   "heightCm": 176,
+   "clothes": "a smelting-house livery: a short indigo hanten work coat with a plain white circle crest, belted across the round belly and open at the collar; a white cotton belly-wrap showing beneath; indigo knee-length work breeches; a twisted vermilion headband; straw sandals",
+   "clothingSubtype": "smelting-house livery",
+   "kit": "a wide wooden treadle-board bellows, a short-handled iron ore scoop",
+   "variant": "treadle-board bellows",
+   "work": "iron-smelter: stamps the bellows board down with both feet; shovels black iron sand into the furnace",
+   "palette": [
+    [
+     "house indigo",
+     "#27407a"
+    ],
+    [
+     "cotton white",
+     "#f0eee6"
+    ],
+    [
+     "vermilion",
+     "#e0562b"
+    ]
+   ],
+   "pose": "Caught high in a two-footed jump above the wide treadle board, knees tucked apart under his round belly, soles clear of the wood, coat tails flying up. His left arm is flung wide for balance, his right hand waves the iron ore scoop out to the side. He looks straight at the viewer, laughing, sweat flying from his brow.",
+   "shape": "leap",
+   "setting": "At dawn, under a clear sky, in the termite cathedral: ruined nave, lumpy orange termite mounds, pillars bored full of holes, a tilted rose window. One hollow mound glows as a furnace.",
+   "faces": [
+    "one thick brow cocked, a sly closed-mouth smirk, sizing the viewer up",
+    "a huge toothy victory grin, cheeks round, chin thrust out",
+    "brows slammed together, nostrils flared, teeth clenched in a competitor's glare",
+    "jaw dropped, eyes popping, sweat beads on his brow, caught cheating"
+   ]
+  },
+  {
+   "id": "easterner-man--smithing-3",
+   "name": "Chinese Helmet-Toast Salvage Smith",
+   "twist": "an army smith who strips the fallen of both sides before they are cold because the living need the iron, and who hugs every soldier he fits with a dead man's plate and truly means it",
+   "personality": "warm, easy and generous with everyone breathing; utterly unsentimental about anyone who is not",
+   "archetypes": [
+    "ruthless pragmatist",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a Chinese face with light golden skin, a high straight nose bridge, long calm dark eyes, strong cheekbones, a dimple in each cheek and a thin old burn across the chin; long black hair in a high warrior's knot with loose strands",
+   "bodyText": "bara build: massive chest, huge shoulders and arms, sculpted abs and thick thighs; light golden skin, smooth and dusted with ash, bare down the open front and along both upper arms",
+   "heightCm": 184,
+   "clothes": "a sleeveless crimson brigandine coat studded with brass, cut short at the hip and worn hanging open over his bare chest and abs; mismatched salvaged pauldrons, one brass lion-faced and one black iron; black cloth bracers; a broad studded war belt; charcoal army trousers tucked into tall black felt boots",
+   "clothingSubtype": "open army brigandine with salvaged plate",
+   "kit": "a waist-high iron hammer with a claw for prying off armour plates, a dented officer's helmet with a broken plume holder, used as a tea bowl",
+   "variant": "armour-prying claw hammer",
+   "work": "salvage armourer: prises plates and rivets loose with the claw; beats the dents out over his knee",
+   "palette": [
+    [
+     "army crimson",
+     "#9c1f2b"
+    ],
+    [
+     "stud brass",
+     "#c79a3b"
+    ],
+    [
+     "charcoal",
+     "#2c2a2e"
+    ]
+   ],
+   "pose": "Standing square and easy with feet planted wide, chest open, weight settled on both heels. His left palm rests on the head of the claw hammer grounded upright beside his boot. His right hand lifts the dented officer's helmet, upside down and brimming with steaming tea, toward the viewer in a toast. His dimpled smile is warm and perfectly untroubled.",
+   "shape": "power stance",
+   "setting": "In the morning, in blowing dust, on the scorched peak: burned black rock, huge claw marks, kobold huts, glints of gold. A heap of dented breastplates lies behind him.",
+   "faces": [
+    "calm and friendly, dimples faint, a level measuring look in the eyes",
+    "a broad warm confident grin, both dimples deep, head tipped in welcome",
+    "smile gone, eyes flat and cold, jaw still, chin lowered",
+    "brows shot up, cheeks pink, mouth open in a startled laugh"
+   ]
+  },
+  {
+   "id": "easterner-man--smithing-4",
+   "name": "Japanese Flat-on-His-Back Blade Judge",
+   "twist": "a grinder-smith who judges every weapon in the fort lying down, tells each owner exactly how bad it is, and only gets up to mend the one blade a year that deserves it",
+   "personality": "drowsy, rude and never wrong; spares no feelings and no effort, least of all his own",
+   "archetypes": [
+    "blunt",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a Japanese face with light beige skin, heavy-lidded dark grey eyes, a strong aquiline nose, a wide unimpressed mouth and a notch through one straight brow; shaggy dark-brown hair falling to the jaw, flattened on one side from sleep",
+   "bodyText": "bara build: huge chest and shoulders, thick arms and sculpted abs, their shape clear under the cloth; light beige skin, smooth, showing only at the face, neck and big hands",
+   "heightCm": 178,
+   "clothes": "a catfolk caravan jacket of thick plum wool, high-collared, long-sleeved and cropped at the waist, with cream fish-bone stitching down the front and a small brass bell at the collar; fitted moss-green wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; cream knitted socks and soft curl-toed felt slippers",
+   "clothingSubtype": "plain catfolk caravan woollens",
+   "kit": "a badly chipped dagger, a flat grey whetstone",
+   "variant": "whetstone, chipped dagger",
+   "work": "blade-grinder: draws the edge slowly along the whetstone; holds it up to the lamp and squints for nicks",
+   "palette": [
+    [
+     "caravan plum",
+     "#5b3a63"
+    ],
+    [
+     "fish-bone cream",
+     "#ecd3b4"
+    ],
+    [
+     "moss green",
+     "#6d7a35"
+    ]
+   ],
+   "pose": "Stretched out on his back with one knee bent up and the other leg long, his left hand folded behind his head, the whetstone lying forgotten on his chest. His right hand dangles the chipped dagger above him by the pommel between finger and thumb, like a fish gone bad. His head rolls toward the viewer, lids heavy, lip curled, one brow raised.",
+   "shape": "recline or lie",
+   "setting": "At night, by lamplight, cold outside, in the carpet room: rust-red carpets on walls and floor, a beaded curtain, one round brass table, a caged green parrot.",
+   "faces": [
+    "heavy-lidded and bored, mouth flat, hair squashed on one side",
+    "a slow lazy smirk showing one canine, chin sunk in his collar, very sure of himself",
+    "brows low, eyes suddenly sharp and wide awake, lip curled in contempt",
+    "eyes snapped open, ears and cheeks red, mouth stuck half-open with no insult ready"
+   ]
+  },
+  {
+   "id": "easterner-man--smithing-5",
+   "name": "Chinese Iron-Flower Caster",
+   "twist": "a veteran foundryman who has burned the eyebrows off three generations of apprentices teaching them to throw molten iron, and who still looks round after every perfect throw to see whether anyone will say 'well done'",
+   "personality": "gruff and tireless with the young, hopelessly eager with the captain; would work through any burn for one kind word",
+   "archetypes": [
+    "old hand",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a Chinese face with warm tan skin, a broad straight nose, bright round dark eyes with deep laugh lines, a short black goatee flecked with grey and tiny pale spark scars over one cheekbone; cropped black hair under a wide straw hat",
+   "bodyText": "hunk build, compact and seasoned: broad shoulders, full chest, tight waist and powerful legs; warm tan skin, smooth, speckled with small pale spark scars, bare at the shoulders, upper arms and collarbones",
+   "heightCm": 173,
+   "clothes": "a sleeveless deep-teal hide jerkin laced skintight up both sides, moulded to his chest and abs; tightly wound silver-grey cloth wraps from wrist to elbow; close-fitted teal breeches bound from ankle to knee in the same grey cloth; a yellow silk cord at the waist; a wide scorched straw hat tied under the chin; thick-soled black cloth shoes",
+   "clothingSubtype": "laced foundryman's hide",
+   "kit": "a long-handled ladle carved from water-soaked willow wood, its bowl charred black",
+   "variant": "willow casting ladle",
+   "work": "shot-caster: scoops molten iron from the crucible; flings it out in a fan to cool into pellets",
+   "palette": [
+    [
+     "deep teal",
+     "#0f5560"
+    ],
+    [
+     "silver grey",
+     "#a9b4bb"
+    ],
+    [
+     "molten yellow",
+     "#f2c230"
+    ]
+   ],
+   "pose": "At the full release of an upward fling, body uncoiled from heel to fingertips, weight rolled onto the front foot, back heel lifted. Both hands grip the long willow ladle, swept up and out to chest height, and a wide glittering fan of molten iron drops streams from its bowl. His face is turned to the viewer under the straw hat, beaming and hopeful.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in thin fog, in the flooded archive: still black water between arched bookcases, lanterns on mooring posts, drifting books. A glowing clay crucible stands on a stone landing.",
+   "faces": [
+    "steady and weathered, a small patient smile under the brim of his hat",
+    "a beaming proud grin, laugh lines deep, eyes shining for praise",
+    "a hard teacher's scowl, brows down, jaw tight, goatee jutting",
+    "blushing to the ears, eyes round and wet, mouth trembling open in delight"
+   ]
+  }
+ ],
+ "tokens": 8619,
+ "secs": 78
+}

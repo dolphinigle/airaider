@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 slipping on ice in a straw goat costume, his broadsword cutting an arrow in half by accident (side swing). 2 bored doom-speaker with an obsidian sword raised over an empty breastplate (overhead). 3 courteous tailor bursting through a net he has just slit (leap). 4 silent gatherer backing away, sweeping out his own footprints in the ash (turn). 5 smiling gatekeeper blocking the door, the key dangling from one finger (power stance). 6 ragged scowling giant holding his sword out level because a finch is asleep on it (draw or aim). No shape repeats, and the table's crowded shapes (sit, throw, lean, recline) are avoided. With the scenery hidden they still read as a lucky fall, a tired prophecy, a rescue, a suspicion, a cruel joke and a secret kindness."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--single-weapon-1",
+   "name": "Indian Straw-Goat Tumble Doctor",
+   "twist": "a company doctor who bets every patient the fee that he will fall over before he reaches the bed, wins every time, and has started winning his sword fights the same way",
+   "personality": "Sweet, flustered and endlessly apologetic, with a gambler's gleam whenever somebody offers him odds.",
+   "archetypes": [
+    "klutz",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "an Indian face, warm brown skin, a broad rounded nose, large dark long-lashed eyes, thick arched brows, a full glossy black beard and tousled black curls",
+   "bodyText": "bear build: huge round shoulders, thick arms, a heavy chest and a big solid belly, smooth brown skin showing at the open shirt and forearms",
+   "heightCm": 187,
+   "clothes": "a northern midwinter goat costume: a shaggy cape of golden straw over the shoulders, a straw hood with two curled goat horns pushed back off his face, a cranberry-red embroidered linen shirt unlaced to the belly with the sleeves rolled, a wide woven belt, spruce-green wool breeches, straw-tufted fur boots",
+   "clothingSubtype": "northern straw-goat festival costume",
+   "kit": "a khanda, a broad straight double-edged sword with a spiked pommel; an open belt pouch of knucklebones; a roll of linen bandages at the hip",
+   "variant": "spike-pommelled khanda",
+   "work": "Doctor: winds a bandage round a patient's arm and his own thumb together; catches a toppling medicine bottle against his belly",
+   "palette": [
+    [
+     "straw gold",
+     "#dcb552"
+    ],
+    [
+     "cranberry red",
+     "#a5202f"
+    ],
+    [
+     "spruce green",
+     "#23483c"
+    ]
+   ],
+   "pose": "His front boot has shot out from under him and he tips far backward on one heel, left arm flung wide for balance, while the khanda in his right fist sweeps level across his body and cuts an arrow in two. Knucklebones spill from his belt pouch, straw cape flying, eyes huge, mouth breaking into an amazed grin.",
+   "shape": "side swing",
+   "setting": "At night by firelight, in bitter cold, in the glacier mouth: an enormous blue ice cave, rippled glassy ceiling, milky river, a frozen mammoth tusk. An arrow cut in two.",
+   "faces": [
+    "soft hopeful half-smile, brows raised, one curl fallen over his forehead",
+    "wide confident grin through the beard, one eyebrow cocked as if he has just won a bet",
+    "brows drawn hard together, jaw set, beard bristling, dark eyes fierce",
+    "eyes huge, cheeks flushed, mouth wide open, the goat hood slipped crooked over one brow"
+   ]
+  },
+  {
+   "id": "southerner-man--single-weapon-2",
+   "name": "Tribal Bored Night-Eater Cook",
+   "twist": "a camp cook who has proclaimed the Night Eater sealed inside his sword before ninety battles in a row, and is so tired of the speech that he now gives it while thinking about beans",
+   "personality": "Wildly theatrical words in a flat, weary voice; nothing has surprised him in years, though he still insists on the gestures.",
+   "archetypes": [
+    "jaded",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a Tribal jungle-highland face, deep brown skin, a strong curved nose, heavy-lidded black eyes with tired creases, broad high cheekbones, a painted black band across the eyes, long straight black hair streaked grey in a high knot",
+   "bodyText": "bear build: massive sloping shoulders, a thick barrel chest, a heavy firm belly and tree-trunk thighs straining tight cloth, brown skin at the face, neck and hands",
+   "heightCm": 188,
+   "clothes": "a snug long-sleeved jacket of quilted plum-black cotton cut short at the waist and laced tight over chest and belly, a narrow collar of hibiscus-red feathers, jade ear spools, a hide belt, skintight plum-black hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, red-wrapped calves and thick sandals",
+   "clothingSubtype": "body-hugging quilted jungle-warrior dress",
+   "kit": "a macuahuitl, a flat wooden sword edged with obsidian blades; a string of dried chillies and a wooden spoon at the hip",
+   "variant": "obsidian-edged macuahuitl",
+   "work": "Cooking: grinds chillies on a stone slab with slow rolling strokes; tastes the bean pot and stares grimly into the distance",
+   "palette": [
+    [
+     "plum black",
+     "#33203a"
+    ],
+    [
+     "hibiscus red",
+     "#d63a4a"
+    ],
+    [
+     "jade green",
+     "#3fa37c"
+    ]
+   ],
+   "pose": "One heavy foot planted on a cleft empty breastplate, he holds the obsidian-edged sword straight up above his head in his right fist, ready to chop down. His left hand is spread dramatically before his painted face, one eye showing between the fingers, yet the eyelid droops and his mouth is flat with boredom.",
+   "shape": "overhead",
+   "setting": "At dawn, in falling ash, in the quarry: a giant face carved from the rock, deserted posts, empty armour, threads of dark light. A cleft breastplate on the ground.",
+   "faces": [
+    "heavy-lidded flat stare, mouth a straight line, utterly unimpressed",
+    "slow crooked grin, chin lifted grandly, one painted eye narrowed",
+    "painted brows crashed together, teeth bared, black eyes burning",
+    "eyelids finally flung wide, mouth hanging open, a strand of hair sprung loose from the knot"
+   ]
+  },
+  {
+   "id": "southerner-man--single-weapon-3",
+   "name": "Tribal Coat-Measuring Canal Champion",
+   "twist": "a tailor sworn to defend the poorest street on the canal, who bows to each bully, guesses his coat size aloud, beats him, and sends him a well-cut coat the next morning so he can look for honest work",
+   "personality": "Flawlessly polite, brave without a second thought, and quietly sure that most cruelty comes from bad clothes.",
+   "archetypes": [
+    "gentleman",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Tribal savannah-herder face, sun-tanned skin, a long elegant oval shape, a straight narrow nose, high smooth cheekbones, calm amber-brown eyes, close-cropped dark hair with a thin ochre-red parting line",
+   "bodyText": "hunk build: broad shoulders, a full defined chest, carved abs and long powerful legs, tanned skin bare from the collar to the low hip wrap",
+   "heightCm": 184,
+   "clothes": "a short vermilion cloak knotted on one shoulder leaving the whole chest bare, a wide flat collar of turquoise and white beads, beaded armbands, a crisp white cotton wrap tied low on the hips and open high up one thigh, beaded anklets, hide sandals",
+   "clothingSubtype": "revealing beaded herder dress",
+   "kit": "a seme, a short straight sword that widens toward a spoon-shaped tip, with a red hide grip; a knotted measuring cord and a bone needle case at the belt",
+   "variant": "spoon-tipped seme",
+   "work": "Tailoring: runs the knotted cord across a customer's shoulders; draws a long stitch through and bites off the thread",
+   "palette": [
+    [
+     "vermilion",
+     "#dd4a2c"
+    ],
+    [
+     "bead turquoise",
+     "#27a6ad"
+    ],
+    [
+     "cotton white",
+     "#f4eddc"
+    ]
+   ],
+   "pose": "High in mid-leap with both sandals clear of the ground, front knee driven up and back leg stretched long, he bursts through a wide fishing net just slit from top to bottom. His right arm is flung out to the side with the short sword, his left palm rests politely on his bare chest, cloak streaming, face calm and gallant.",
+   "shape": "leap",
+   "setting": "In the morning, under a clear sky, on the canal quay: narrow pink, mint and cream houses, melon barges, striped mooring poles. A slit fishing net hanging in the air.",
+   "faces": [
+    "serene courteous gaze, chin level, the faintest polite smile",
+    "bright gallant grin with white teeth, head tipped as if greeting a friend",
+    "amber eyes hard and steady, jaw clenched, nostrils flared",
+    "brows shot up, lips parted, a deep blush across both cheekbones"
+   ]
+  },
+  {
+   "id": "southerner-man--single-weapon-4",
+   "name": "Tribal Footprint-Sweeping Herb Gatherer",
+   "twist": "a silent herb-gatherer who backs out of every good patch sweeping away his own footprints in case he is followed, and has twice spent a night tracking a stranger who turned out to be himself",
+   "personality": "Grave, wordless and watchful; suspects every kindness, returns each one in secret, and shows nothing of either.",
+   "archetypes": [
+    "paranoid",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a Tribal rainforest-island face, deep brown skin, a broad flat-bridged nose, full lips, wary deep-set dark eyes, a strong square jaw, thin blue tattooed lines down the chin, thick wavy black hair tied at the nape",
+   "bodyText": "hunk build: a wide V-shaped back, rounded shoulders, hard abs and firm bare thighs, brown skin bare almost everywhere and dusted with pale ash",
+   "heightCm": 177,
+   "clothes": "a brief indigo bark-cloth breechclout tied at both hips, leaving the thighs and sides of the hips bare, a crossed pair of narrow woven straps over the naked back and chest, a bone-bead necklace, moss-green fern bands round the upper arms, plaited shin wraps, bare feet",
+   "clothingSubtype": "skimpy forest-gatherer breechclout",
+   "kit": "a parang, a heavy jungle blade with an upswept tip and a carved horn grip; a long brush of dry grass; a woven herb basket on the back straps, stuffed with moss and roots",
+   "variant": "upswept-tip parang",
+   "work": "Nature: slices a root free and sniffs it three times before keeping it; brushes loose earth smooth over the cut",
+   "palette": [
+    [
+     "bark indigo",
+     "#2d3c7a"
+    ],
+    [
+     "fern moss",
+     "#75863b"
+    ],
+    [
+     "bone white",
+     "#e4d9c0"
+    ]
+   ],
+   "pose": "Back to the viewer, stepping away from a line of bare footprints in the ash, he twists at the waist to look sharply over his left shoulder. His left hand drags the long grass brush low across the last footprint, his right holds the parang down along his thigh, herb basket tilted at his hip, face stone-still, eyes narrowed.",
+   "shape": "turn",
+   "setting": "In the afternoon, in falling ash, in the cairn wastes: stone cairns, glowing wisps, totem poles, antlers in the trees. A line of bare footprints in the ash.",
+   "faces": [
+    "still, unreadable face, only the dark eyes watchful",
+    "small tight grin lifting one corner of the mouth, eyes knowing",
+    "brows lowered, lips pressed white, a cold accusing stare",
+    "eyes stretched wide, shoulders hunched to the ears, lips parted, the stone face completely lost"
+   ]
+  },
+  {
+   "id": "southerner-man--single-weapon-5",
+   "name": "Indian Wrong-Key Postern Keeper",
+   "twist": "a gatekeeper and wrestling coach who sells tired recruits a secret shortcut home for their supper money, outruns them to the door, and stands in it smiling with the key while the rain comes down",
+   "personality": "Velvet-voiced, attentive and delightful company; enjoys the exact moment a face falls more than any meal.",
+   "archetypes": [
+    "sadist",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "an Indian face, rich brown skin, a high-bridged aquiline nose, long heavy-lashed hazel eyes, a sharp jaw, a thin curled black moustache, rain-wet black hair combed straight back",
+   "bodyText": "bara build: enormous chest and shoulders, sculpted abs showing through a soaked shirt, thick forearms and a narrow waist, brown skin at the throat and wrists",
+   "heightCm": 187,
+   "clothes": "a plain western gatekeeper's livery: a slate-blue wool coat with pewter buttons worn open, a fitted slate waistcoat buttoned tight under the chest, a thin pale grey linen shirt soaked against the skin, a mustard neckcloth, close grey wool breeches, tall plain black boots",
+   "clothingSubtype": "plain gatekeeper's livery",
+   "kit": "a tabar, a one-handed axe with a wide crescent blade and a steel haft; a big iron key on a mustard cord",
+   "variant": "crescent-bladed tabar",
+   "work": "Athletics: hooks a recruit's ankle and lowers him gently to the mat; runs backwards ahead of the squad, chatting",
+   "palette": [
+    [
+     "livery slate",
+     "#4a6080"
+    ],
+    [
+     "pewter grey",
+     "#a3a6a8"
+    ],
+    [
+     "mustard",
+     "#cc982a"
+    ]
+   ],
+   "pose": "He stands square in front of the shut door, boots planted wide and weight settled on one hip, right hand resting on the head of the tabar with its haft grounded beside his boot. His raised left forefinger dangles the iron key by its cord at cheek height. Rain runs down his face and he smiles sweetly, head tilted.",
+   "shape": "power stance",
+   "setting": "At dusk, in a rainstorm, at the ivy postern: a low door nearly swallowed by glossy ivy, rusted iron studs, one crooked step, a stone fox.",
+   "faces": [
+    "pleasant half-lidded gaze, moustache neat, a hint of a smile",
+    "dazzling charming grin, one brow raised, eyes glittering with mischief",
+    "smile gone, hazel eyes cold and level, jaw tight",
+    "eyes round, moustache askew, wet hair fallen over his forehead, cheeks burning"
+   ]
+  },
+  {
+   "id": "southerner-man--single-weapon-6",
+   "name": "Desert Finch-Perch Insult Thief",
+   "twist": "a ragged giant of a thief who greets everyone with the worst insult he can think of, and has not moved his sword arm since morning because a finch fell asleep on the blade",
+   "personality": "Rude before anyone can be rude to him; slow to anger, careful with small things, and furious at being caught at it.",
+   "archetypes": [
+    "gentle giant",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a Desert face, dark sun-weathered brown skin, a large hooked nose broken once, deep-set black eyes under a heavy brow, a short rough black beard, an old scar through the upper lip",
+   "bodyText": "bara build: towering shoulders, a huge chest and thick arms filling out worn cloth, a flat hard waist under the belt, brown skin showing only at the face, hands and through a few tears",
+   "heightCm": 184,
+   "clothes": "a deliberately ragged desert outfit: a long sand-coloured cotton tunic, patched and frayed at the hem, loose trousers bound at the ankles, a wide faded-rose sash, a torn and much-mended teal wool cloak, a loose faded-rose headcloth falling round the neck, cracked hide sandals",
+   "clothingSubtype": "ragged plain desert wanderer's robes",
+   "kit": "a saif, a long gently curved sword with a hooked pommel; a ring of bent lockpicks on the sash; a small pouch of millet",
+   "variant": "hook-pommelled saif",
+   "work": "Roguery: eases a lock open with two bent picks, his huge fingers barely moving; slides a lifted purse back heavier than he took it",
+   "palette": [
+    [
+     "faded rose",
+     "#b5675f"
+    ],
+    [
+     "dune sand",
+     "#d0b78e"
+    ],
+    [
+     "worn teal",
+     "#2b6c70"
+    ]
+   ],
+   "pose": "Standing side-on with feet apart and knees locked, he stretches his right arm straight out, the saif held perfectly level, a small round finch asleep on the flat of the blade. His left hand lifts the edge of his torn cloak over the bird like a roof. He scowls ferociously at the viewer, ash settling on his shoulders.",
+   "shape": "draw or aim",
+   "setting": "At noon, in falling ash, at the noon nose stones: a canyon bend, tall scent stacks, dark hanging plaits, ringed sandstone guideposts. One small sleeping finch.",
+   "faces": [
+    "grumpy sidelong scowl, scarred lip curled, eyes tired but soft",
+    "broad lopsided grin, one gold tooth showing, heavy brow lifted",
+    "heavy brow crushed down, teeth bared, black eyes blazing",
+    "mouth agape, ears and cheeks dark red, headcloth slipping over one eye"
+   ]
+  }
+ ],
+ "tokens": 11541,
+ "secs": 105
+}

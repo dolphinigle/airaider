@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 on tiptoe, feeding a pear slice to a hanging bat (overhead, quiet); 2 bossy gunner firing a brass swivel gun while pointing her orders (draw or aim, combat); 3 doctor sweeping an axe-pistol level without spilling a bowl of broth (side swing, combat); 4 self-declared heroine in a fencer's lunge, firing a blade-pistol (thrust or lunge, combat); 5 scowling miner pushing an ore barrow with a beehive tucked up in her scarf (haul carry or drag, work); 6 haughty mess sergeant sipping chocolate, legs crossed (sit, quiet). No shape repeats. With the scenery hidden they read as a treat for a bat, a command, a tidy revenge, a grand entrance, a secret kindness and a breakfast for one."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--firearm-1",
+   "name": "European Bat-Befriending Lore Musketeer",
+   "twist": "the company's monster-scholar, who is certain every vampire is only shy, leaves a cheerful note of introduction on each coffin, and has never noticed that her musketoon does most of the persuading",
+   "personality": "Bouncing, loud and delighted by everything; trusts every stranger at once and forgets to be afraid.",
+   "archetypes": [
+    "genki",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a Western European face with fair, rosy skin, a dense band of freckles over a short upturned nose, big round hazel eyes and a wide gap-toothed smile; bouncy copper-red curls tied up with a blue ribbon",
+   "bodyText": "a voluptuous adult woman with a full heavy bust, soft waist, wide hips and plump thighs; fair, rosy, freckled skin on her face, hands and forearms",
+   "heightCm": 168,
+   "clothes": "a plain marigold-yellow wool militia coat, double-breasted and buttoned snugly over her full bust, sleeves rolled to the elbow, a chalk-white neckcloth, a cornflower-blue knee-length wool skirt, thick white stockings and scuffed brown ankle boots",
+   "clothingSubtype": "plain town-militia uniform",
+   "kit": "a short brass-barrelled flintlock musketoon slung across her back on a blue strap, a powder horn, a fat field notebook hanging from her belt, a small paper bag of pear slices",
+   "variant": "brass-barrelled musketoon",
+   "work": "Lore: she sketches a fang mark in her notebook, then flips eagerly through a heavy bestiary to match it",
+   "palette": [
+    [
+     "marigold yellow",
+     "#d9a02e"
+    ],
+    [
+     "chalk white",
+     "#efe9dc"
+    ],
+    [
+     "cornflower blue",
+     "#5273b8"
+    ]
+   ],
+   "pose": "Up on the tips of her toes, one boot lifting off the ground behind her, she stretches her right arm straight above her head, offering a slice of pear between two fingers. Her left hand hugs the paper bag to her chest. The musketoon hangs across her back. Her head is tipped up, mouth open in pure delight.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in gloom, in the shuttered town: barred doors, hanging charms, black banners, blood-red candles. A small bat hangs from an iron bracket above her.",
+   "faces": [
+    "bright wide hazel eyes and a small eager smile, curls slightly askew",
+    "a huge gap-toothed grin, cheeks round and rosy, chin lifted",
+    "brows pulled hard together, cheeks puffed, lips pressed in an earnest scowl",
+    "eyes perfectly round, mouth a wide open circle, curls springing loose, freckled cheeks scarlet"
+   ]
+  },
+  {
+   "id": "westerner-woman--firearm-2",
+   "name": "Roman Straight-Line Swivel Gunner",
+   "twist": "an alchemist who lines up her jars, her porters and her enemies by height, barks at whichever is shortest, and fires her camel gun at anything that steps out of the row",
+   "personality": "Domineering, loud and exact; mocks everyone's work, then does it again herself, properly.",
+   "archetypes": [
+    "control freak",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair skin flushed by the cold, a strong high-bridged aquiline nose, thick straight black brows, heavy-lidded amber eyes and a small mole above full lips; sleek black hair scraped into a high, perfectly smooth ponytail",
+   "bodyText": "a curvy adult woman with a full bust, a tightly cinched waist, round hips and strong thighs; fair skin showing at her throat, upper chest and bare shoulders",
+   "heightCm": 172,
+   "clothes": "a skintight desert rider's outfit: a teal laced-hide bodice with a structured bust and an open neckline, tightly wrapped sand-coloured cloth sleeves that leave the shoulders bare, fitted plum-black hide breeches laced down both thighs, a wide brass-studded sash belt tied at the side, tall curl-toed riding boots and a short sand-coloured fur shoulder cape",
+   "clothingSubtype": "skintight laced desert rider",
+   "kit": "a short, heavy brass camel-saddle swivel gun with a long wooden tiller, mounted on a waist-high forked iron stand; a row of matching powder flasks on her belt, arranged by size",
+   "variant": "camel-saddle swivel gun",
+   "work": "Alchemy: she levels powder in a brass scale with one fingertip, then turns each jar until it faces exactly forward",
+   "palette": [
+    [
+     "desert sand",
+     "#c9a26b"
+    ],
+    [
+     "deep teal",
+     "#0f7f86"
+    ],
+    [
+     "plum black",
+     "#2b1a2e"
+    ]
+   ],
+   "pose": "Standing tall behind the brass swivel gun, she sights down its barrel with her right hand clamped on the wooden tiller at her ribs, flame bursting from the muzzle. Her left arm points straight ahead past the barrel, one finger rigid in command. Feet wide, hips square, ponytail flung back, she sneers with bared teeth.",
+   "shape": "draw or aim",
+   "setting": "At night by firelight, in snowfall, on the snowbound skerry road: a timber fortress, carved whalebone markers, blue-grey furs, pine sled runners. A fire basket burns beside her.",
+   "faces": [
+    "chin high, heavy-lidded amber eyes measuring the viewer, lips flat",
+    "a broad, superior grin with one thick brow arched",
+    "teeth bared in a shout, brows slammed down, nostrils wide",
+    "amber eyes bulging at a single strand fallen loose from her ponytail, mouth twisted in horror"
+   ]
+  },
+  {
+   "id": "westerner-woman--firearm-3",
+   "name": "Roman Get-Well-First Reckoner",
+   "twist": "a motherly doctor who nurses her own enemies back to perfect health, broth and clean socks included, because she refuses to settle a score with anyone who is feeling poorly",
+   "personality": "Warm, bossy and endlessly patient; forgets no birthday, no allergy and no insult.",
+   "archetypes": [
+    "team mom/dad",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, peach-toned skin, a softly curved Roman nose, deep-set dark brown eyes with faint laugh lines, rounded cheeks and a dimpled chin; thick chestnut hair in a loose braid pinned round her head",
+   "bodyText": "a curvy adult woman with a generous bust, a defined waist, broad soft hips and shapely thighs; fair, peach-toned skin bare at her shoulders, cleavage, midriff and one thigh",
+   "heightCm": 167,
+   "clothes": "a wine-red boned corset-bodice cut low over a deep cleavage and ending above a bare midriff, off-the-shoulder cream linen sleeves gathered at the elbow, a sage-green skirt slit to the hip over fitted cream shorts, one cream stocking with a red garter and low buckled shoes",
+   "clothingSubtype": "revealing corseted physician",
+   "kit": "a wheellock axe-pistol, a short pistol with a crescent axe blade under its barrel; a white porcelain bowl of steaming broth; a roll of bandages at her belt",
+   "variant": "wheellock axe-pistol",
+   "work": "Doctor: she spoons broth into a patient's mouth, then tucks the blanket in hard under the mattress",
+   "palette": [
+    [
+     "wine red",
+     "#8c2340"
+    ],
+    [
+     "warm cream",
+     "#f0dfc4"
+    ],
+    [
+     "sage green",
+     "#7f9a78"
+    ]
+   ],
+   "pose": "Pivoting on her front foot, she sweeps the axe-pistol in a level cut at waist height, right arm fully extended, skirt flaring open from her bare thigh. Her left hand balances the bowl of broth close to her shoulder, perfectly level, not a drop lost. She smiles sweetly, her dark eyes cold and fixed ahead.",
+   "shape": "side swing",
+   "setting": "At noon, rain at the window, in the locked guest room: peeling mustard plaster, a four-poster bed nailed to the ceiling, claw marks around the door.",
+   "faces": [
+    "a soft, patient smile, head tilted, dark eyes checking the viewer for fever",
+    "a warm dimpled grin, laugh lines deep, full of satisfaction",
+    "the smile gone, dark eyes flat and hard under lowered brows, jaw set",
+    "eyes wide and brows shot up, one hand clapped to her blushing cheek"
+   ]
+  },
+  {
+   "id": "westerner-woman--firearm-4",
+   "name": "European Self-Written Prophecy Duellist",
+   "twist": "a treaty-broker who proclaims herself the Last Heir of Lightning, names every shot out loud, and dryly admits to anyone who asks that she wrote the prophecy herself because nobody better had applied",
+   "personality": "Grand in every gesture and deadpan in every remark; believes in nothing, but performs it superbly.",
+   "archetypes": [
+    "chuunibyou hero",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a Western European face with very pale skin, a narrow straight nose, sharp cheekbones, tired violet-grey eyes with smudged shadows beneath and a thin, wry mouth; choppy ash-blonde hair to the jaw with one long lock over her left eye",
+   "bodyText": "a slender adult woman with long legs, a narrow waist, a modest bust and lightly toned stomach; very pale skin bare at her arms, midriff and thighs",
+   "heightCm": 171,
+   "clothes": "a violet boned bandeau bodice with silver lightning embroidery, very short fitted violet breeches cut high on the thigh, a silver-white half-cape fastened on one shoulder, long yellow silk scarf, one black elbow glove and black thigh-high boots with silver buckles",
+   "clothingSubtype": "skimpy duelling heroine",
+   "kit": "a long slim flintlock coach pistol with a narrow spring blade fixed beneath its barrel, the steel etched with lightning; a sealed scroll case at her hip",
+   "variant": "spring-blade coach pistol",
+   "work": "Negotiation: she unrolls a treaty with a grand flick of the wrist, then taps the worst clause with a weary finger",
+   "palette": [
+    [
+     "storm violet",
+     "#5b3a9e"
+    ],
+    [
+     "silver white",
+     "#dfe3ee"
+    ],
+    [
+     "lightning yellow",
+     "#f2d43a"
+    ]
+   ],
+   "pose": "She drives into a long, low fencer's lunge, front knee deep, back leg stretched straight, right arm fully extended with the blade-pistol at its tip, flame bursting from the muzzle. Her left arm arches high behind her, gloved fingers spread. Scarf and half-cape stream back. Her face is utterly bored, one brow raised.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in rain, in the terrace paddies: a hillside staircase of flooded mirror-bright terraces, low mud banks, vivid green shoots, white herons, a bamboo water pipe.",
+   "faces": [
+    "half-lidded violet-grey eyes, mouth flat, one brow faintly raised",
+    "a theatrical crooked grin, chin up, gloved fingers framing one eye",
+    "eyes narrowed to cold slits beneath the fallen lock, lips curled in contempt",
+    "composure gone, both eyes huge, pale cheeks bright pink, mouth wobbling open"
+   ]
+  },
+  {
+   "id": "westerner-woman--firearm-5",
+   "name": "Roman Hive-Evicting Mine Captain",
+   "twist": "a mine captain who will blast through a chapel if the silver runs under it, yet carts every beehive clear first, and swears furiously that it is only because honey sells",
+   "personality": "Curt, proud and brutally practical; goes red and shouts when caught being kind.",
+   "archetypes": [
+    "tsundere",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair skin reddened at the nose by the cold, a long straight nose, high flat cheekbones, sharp sea-green eyes, a stubborn square chin and a small pale scar through one brow; dark auburn hair in a thick low plait dusted with stone grit",
+   "bodyText": "a tall, slender adult woman with long limbs, a narrow waist and wiry working arms beneath her sleeves; fair skin showing only at her face, neck and hands",
+   "heightCm": 175,
+   "clothes": "a plain copper-green quilted coat in the dragonkin style, its hem falling to mid-thigh, stitched in overlapping scale shapes, with a tall flared collar and claw-shaped copper toggles, a charcoal wool shirt beneath, charcoal work trousers, heavy ridged hide knee guards and thick-soled miner's boots",
+   "clothingSubtype": "plain dragonkin miner's dress",
+   "kit": "a stubby iron hand culverin with a matchlock and plain wooden stock, strapped across her back; a wooden ore barrow; a short miner's pick through her belt; a burnt-copper knitted scarf",
+   "variant": "matchlock hand culverin",
+   "work": "Mining: she chips a seam open with short strokes of her pick, then rolls the ore sample between finger and thumb",
+   "palette": [
+    [
+     "copper green",
+     "#2f6b57"
+    ],
+    [
+     "charcoal",
+     "#2c2e33"
+    ],
+    [
+     "burnt copper",
+     "#b5622f"
+    ]
+   ],
+   "pose": "Leaning hard into the barrow, arms straight, both fists tight on its handles, she shoves it forward with one long leg driving behind her. A domed straw beehive rides on the heaped silver ore, wrapped snugly in her copper scarf. She glares at the viewer over her shoulder-high collar, cheeks blazing red, jaw clenched.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in the cold, in the skep garden: terraces of purple lavender, golden straw beehives in wall niches, smoking clay pots, honeycomb on slate slabs.",
+   "faces": [
+    "a level, unimpressed sea-green stare, mouth a straight line",
+    "a sharp, triumphant smirk, scarred brow cocked, a hint of pink in her cheeks",
+    "brows driven down, teeth clenched, eyes icy and pitiless above the tall collar",
+    "blushing to the ears, mouth open in furious denial, eyes darting wide, one bee on her collar"
+   ]
+  },
+  {
+   "id": "westerner-woman--firearm-6",
+   "name": "European Title-Selling Mess Sergeant",
+   "twist": "a mess sergeant who refuses to breakfast with anyone below a baron, and so sells titles to the privates every morning until she has a table worth sitting at",
+   "personality": "Silken, scornful and always calculating; finds everyone beneath her and everyone's purse interesting.",
+   "archetypes": [
+    "opportunist",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Western European face with creamy fair skin, a small pointed nose held high, arched pale brows, cool ice-blue eyes, a beauty mark beside plump coral lips and a soft round jaw; honey-blonde hair in a glossy rolled updo with two long ringlets",
+   "bodyText": "a voluptuous adult woman with a very full bust, a nipped waist, wide round hips and thick thighs; creamy fair skin at her throat, cleavage and hands",
+   "heightCm": 164,
+   "clothes": "a pistachio-green cavalry jacket cut to hug every curve, coral braid across the bust, its collar open over a fitted ivory bodice and a glimpse of cleavage, tight chocolate-brown riding breeches, polished knee boots, and a small chocolate-brown tricorne with a coral plume",
+   "clothingSubtype": "body-hugging cavalry mess uniform",
+   "kit": "a slim silver-mounted officer's fusil with a walnut stock, a silver chocolate pot, a tiny porcelain cup, a coral silk napkin",
+   "variant": "silver-mounted officer's fusil",
+   "work": "Cooking: she whisks hot chocolate to a froth between her palms, then tastes it from the tip of a silver spoon",
+   "palette": [
+    [
+     "pistachio green",
+     "#a9c28a"
+    ],
+    [
+     "dark chocolate",
+     "#3d241a"
+    ],
+    [
+     "coral pink",
+     "#e0776f"
+    ]
+   ],
+   "pose": "She sits bolt upright with one thick thigh crossed high over the other, the napkin spread on her lap. Her right hand lifts the tiny porcelain cup to her lips, little finger raised. Her left hand rests on the muzzle of the fusil, grounded upright beside her knee. She looks down her nose over the rim, one brow arched.",
+   "shape": "sit",
+   "setting": "At dawn, in dusty air, in the flooded ruins: sunken streets of a fallen city, glistening pools, acid-eaten wood. A toppled marble capital for a seat, a silver chocolate pot beside her.",
+   "faces": [
+    "nose lifted, ice-blue eyes half closed in polite disdain",
+    "a sly, satisfied grin with coral lips curved and one brow high, pricing the viewer",
+    "lips thinned, eyes like ice, chin drawn back in open disgust",
+    "tricorne slipping, a smear of chocolate on her lip, eyes round and cheeks crimson"
+   ]
+  }
+ ],
+ "tokens": 11151,
+ "secs": 101
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 locksmith twisting round, master key hidden behind his back (turn); 2 old shore-smith propped on a gibbet cage, crab pinching his finger (lean); 3 armourer snapping a sword with one tiny tap (thrust or lunge); 4 tipsy heir flinging out a gold mail shirt (throw or toss); 5 wrestler hammering a shield round over his own belly (brace or block). No shape repeats, and sit, recline and kneel, the table's fullest, are avoided. With the scenery hidden: a secret, a rest, a sword fight, a show-off, a feat of strength."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--smithing-1",
+   "name": "Mediterranean One-Key Lock Maker",
+   "twist": "a locksmith who sells every jailer in the land the finest prison lock ever made, with a warm smile and a fair price, and has filed one secret key that opens them all",
+   "personality": "easy, genial and patient; hates any closed door, never stays a second month in one town, and is always two moves ahead of whoever is thanking him",
+   "archetypes": [
+    "free spirit",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with warm olive skin, a long straight nose, heavy-lidded hazel eyes, a small mole under the left eye and a clean-shaven jaw with a deep chin cleft; wavy black hair tied in a short loose tail with two strands falling free",
+   "bodyText": "a hunk build with broad shoulders, a trim waist and firm round thighs, all plainly shaped under close-fitted cloth; olive skin showing at the face, throat and hands",
+   "heightCm": 176,
+   "clothes": "a snug hip-length plum wool jacket in an old Adriatic cut, buttoned from waist to throat with small brass balls and tight to the wrists, flat black braid along its seams; a broad sea-green sash wound close round the waist; fitted dark plum breeches; tall soft black boots",
+   "clothingSubtype": "fitted Adriatic town jacket",
+   "kit": "a fist-sized iron padlock with a brass face, a long brass master key, a small hide roll of needle files tucked in the sash",
+   "variant": "padlock and master key",
+   "work": "locksmith: files a key tooth with short light strokes, then turns it in an open lock with his ear close to the iron",
+   "palette": [
+    [
+     "plum",
+     "#5a2a52"
+    ],
+    [
+     "sea green",
+     "#2f7f78"
+    ],
+    [
+     "old brass",
+     "#c79a3e"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, weight on one leg and hips angled away, he twists to look back over his right shoulder with a warm, sly half-smile. His right hand dangles the closed padlock from one finger beside his cheek, while his left hand slides the long brass key into the back of his sash.",
+   "shape": "turn",
+   "setting": "At night, by lamplight, in the cold, in the glazing shed: stacked scarlet, teal and gold roof tiles, dripping glaze tubs, a dragon-shaped ridge piece on trestles.",
+   "faces": [
+    "heavy-lidded hazel eyes and a faint, pleasant smile that gives nothing away",
+    "a broad, confident grin, one brow raised, chin tipped up",
+    "smile gone flat, jaw set, eyes narrowed and cold under lowered brows",
+    "eyes wide, mouth a small round O, cheeks red, a loose strand of hair fallen across his nose"
+   ]
+  },
+  {
+   "id": "southerner-man--smithing-2",
+   "name": "Beach Gibbet-Cage Crab-Potter",
+   "twist": "an old shore-smith who tears down every gibbet cage he finds, bends it into a crab pot with his bare hands, and makes each recruit do the same before he will teach him to hold a hammer",
+   "personality": "loud, salty and joyful; laughs at laws, pain and weather, insults his recruits all day and brags about them all night",
+   "archetypes": [
+    "old hand",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a Beach islander face in his fifties with sun-browned brown skin, broad high cheekbones, a wide flat nose once broken, deep laugh lines and bright dark eyes; a thick mane of salt-stiff black hair streaked with grey, a short grey-streaked beard along the jaw",
+   "bodyText": "a bara build with a huge chest, thick arms and a hard flat waist under loose cloth; brown skin on the face, throat, forearms and calves, with pale old burn flecks along the forearms",
+   "heightCm": 186,
+   "clothes": "a loose coral-red woven pullover shirt, sun-faded, with sleeves rolled to the elbow and a laced neck; wide indigo sailcloth trousers rolled to mid-calf; a knotted driftwood-brown rope belt; a cord necklace of one big cowrie; bare feet",
+   "clothingSubtype": "plain shore-worker's shirt and sailcloth trousers",
+   "kit": "a broad cold chisel and a short-hafted iron maul hung from the rope belt, an iron gibbet cage bent into a crab pot, one live red crab",
+   "variant": "cold chisel, caged crab pot",
+   "work": "salvage smith: cuts a rivet with the cold chisel, then bends the freed iron strap round his knee",
+   "palette": [
+    [
+     "faded coral",
+     "#d9785a"
+    ],
+    [
+     "deep indigo",
+     "#24365c"
+    ],
+    [
+     "driftwood",
+     "#9b8468"
+    ]
+   ],
+   "pose": "Propped sideways with his left elbow on top of the waist-high iron cage, hip pushed out and ankles loosely crossed, he holds his right hand up before his chest with a red crab clamped on one finger. His head is tilted towards it, teeth bared in a delighted laugh, ash settling in his hair.",
+   "shape": "lean",
+   "setting": "At dawn, in falling ash, in the white heaven: cold pyres, tall empty gibbets, white banners, burned books. The iron cage stands on the pale ground.",
+   "faces": [
+    "a weathered, steady look with creased eyes and one corner of the mouth tucked up",
+    "a huge open laugh-grin, all teeth, eyes crinkled nearly to slits but bright on the viewer",
+    "brows crashed down, nostrils flared, teeth clenched in a roar",
+    "eyes bulging, mouth hanging open sideways, ears and cheeks dark red under the grey-streaked beard"
+   ]
+  },
+  {
+   "id": "southerner-man--smithing-3",
+   "name": "Tribal One-Tap Sword Breaker",
+   "twist": "a company armourer who sees the one flaw in any blade at a glance and snaps it with a hammer no longer than his hand, standing closer to the edge each time because he does not much mind if he is ever wrong",
+   "personality": "quiet, exact and certain; corrects everyone's steel, works harder than any of them, and speaks of his own death as a job not yet scheduled",
+   "archetypes": [
+    "genius",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a Tribal face with smooth brown skin, a strong straight nose with a wide bridge, full lips, sharp high cheekbones and calm amber-brown eyes with faint shadows beneath; three small raised dots across each cheekbone; black hair in tight thin braids gathered at the crown",
+   "bodyText": "a hunk build with square shoulders, a deep chest and long strong legs, neat under a plain uniform; brown skin showing at the face, throat and bare forearms",
+   "heightCm": 185,
+   "clothes": "a plain ochre uniform jacket in a catfolk cut, short and high-collared, fastened off-centre with bone toggles, sleeves ending at the elbow; loose dark green trousers bound with cloth strips from knee to ankle; a plain bone-white waist sash; soft split-toed hide boots; a mail glove on the left hand",
+   "clothingSubtype": "plain catfolk-cut armourer's uniform",
+   "kit": "a palm-length steel tapping hammer, a captured longsword snapped in two, a flat hide pouch of punches at the hip",
+   "variant": "tiny tapping hammer",
+   "work": "blade-prover: runs a thumb slowly down the flat of a blade, then taps once at the flaw",
+   "palette": [
+    [
+     "ochre",
+     "#d8a21f"
+    ],
+    [
+     "forest green",
+     "#2f4a2e"
+    ],
+    [
+     "bone",
+     "#e8dcc0"
+    ]
+   ],
+   "pose": "In a long low lunge, front knee deep and back leg straight, he grips a longsword by its blade in his mailed left hand, a finger's width from his throat. His right arm is fully extended, the tiny hammer touching the steel as it snaps and the broken point spins away. His face is perfectly calm.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in drifting dust, in the foxed ribbon borough: narrow coloured ribbons, iron parcel hooks, timber doors with blank painted shields.",
+   "faces": [
+    "a level, unblinking amber-brown gaze, lips closed, quite without worry",
+    "a small, certain grin with one brow lifted, chin raised",
+    "eyes hard and narrow, lips pressed thin, a crease cut deep between the brows",
+    "eyes round, lips parted, a dark blush over the dotted cheekbones, one braid sprung loose"
+   ]
+  },
+  {
+   "id": "southerner-man--smithing-4",
+   "name": "Mediterranean Gold-Mail Wine Heir",
+   "twist": "a banking heir who took up mail-making because a master smith was the first person ever to tell him no, gives a golden mail shirt to everyone he flirts with, and puts down his wine only to rivet the ones that will really be worn in battle",
+   "personality": "tipsy, lavish and shameless; assumes the world is his and wants to share it, and turns cold sober the moment someone he loves is in danger",
+   "archetypes": [
+    "yottadere",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with glowing olive skin, a proud high-bridged nose, long-lashed green eyes, full lips and a wine flush across the cheeks; glossy chestnut curls falling to the jaw, a thin gold ring in one ear, clean-shaven",
+   "bodyText": "a bara build with a massive round chest, sculpted abs, a narrow waist and heavy arms; smooth olive skin bare from throat to navel",
+   "heightCm": 188,
+   "clothes": "an ice-blue silk shirt in a western court cut, unlaced to the waist and slipped off one shoulder, its full sleeves pushed up, baring the chest and abs; tight burgundy velvet breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a slim gold-buckled belt; knee-high burgundy boots",
+   "clothingSubtype": "undone court silks",
+   "kit": "a shirt of fine gold mail, small ring-closing pliers and a silver wine flask hung at the side of the belt",
+   "variant": "gold mail shirt, ring pliers",
+   "work": "mail-maker: closes one ring with the pliers, then shakes the mail out to see how it falls",
+   "palette": [
+    [
+     "ice blue",
+     "#9cc4dc"
+    ],
+    [
+     "burgundy",
+     "#6e1428"
+    ],
+    [
+     "bright gold",
+     "#e0b040"
+    ]
+   ],
+   "pose": "Swaying back on one heel with his chest open and hips forward, he flings a gold mail shirt out to his side like a dancer's cape, both hands gripping its shoulders as the whole sheet of rings billows wide, clear of his body. His head is tipped, curls swinging, his smile flushed and inviting.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in thin fog, in the weaving mill: sooty yellow brick walls, ranks of old iron looms, drifts of white lint.",
+   "faces": [
+    "a lazy, half-lidded green gaze, cheeks warm with wine, lips just parted",
+    "a dazzling lopsided grin, flushed, one curl over his eye",
+    "stone sober, flush gone, green eyes hard and jaw clenched",
+    "eyes huge, mouth open in outrage, scarlet to the ears, curls standing out in disorder"
+   ]
+  },
+  {
+   "id": "southerner-man--smithing-5",
+   "name": "Mediterranean Belly-Anvil Shield Smith",
+   "twist": "a short, loud ex-wrestler who hammers bronze shields round over his own belly, calls every man who flinches at the sight a twig, and will not carry a shield himself because he has never met a blow worth hiding from",
+   "personality": "coarse, pushy and fiercely proud; shoves his way through every crowd, but salutes anyone who stands up to him and keeps his word to the letter",
+   "archetypes": [
+    "bully",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with deep olive skin, a thick bent nose, heavy straight black brows, a square jaw and fierce dark brown eyes; one notched ear; cropped curly black hair and a short clipped black moustache",
+   "bodyText": "a musclegut build, big muscles with a big round belly, heavy chest, thick neck and tree-trunk thighs; smooth olive skin bare almost all over, shining with sweat",
+   "heightCm": 175,
+   "clothes": "a brief vermilion wrestler's loincloth, wrapped tight, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow black hide belt sitting low under the bare belly; black hide wraps on both wrists; one plain bronze armband; black strapped sandals; chest, belly and thighs bare",
+   "clothingSubtype": "old arena wrestler's loincloth",
+   "kit": "a round bronze shield half hammered to shape, a round-faced wooden raising mallet",
+   "variant": "raising mallet, bronze shield",
+   "work": "shield smith: turns the bronze disc a hand's width on his belly, then strikes it with the mallet",
+   "palette": [
+    [
+     "vermilion",
+     "#c8321f"
+    ],
+    [
+     "raw bronze",
+     "#a8722c"
+    ],
+    [
+     "soot black",
+     "#1e1a1a"
+    ]
+   ],
+   "pose": "Feet planted wide and knees bent, he leans back with his great bare belly thrust out, the bronze shield cupped over its upper curve. His left hand clamps the rim and his right drives the wooden mallet flat against the metal, biceps swollen. His chin is up, teeth gritted in a proud, daring grin.",
+   "shape": "brace or block",
+   "setting": "At dusk, in a storm, in the bank vault: a domed iron strongroom, a huge round door standing open, pyramids of gold bars, a brass coin scale.",
+   "faces": [
+    "chin up, heavy brows low, a flat look that sizes the viewer up",
+    "a wide, cocky grin showing a chipped tooth under the moustache",
+    "snarling, neck cords standing out, dark eyes blazing",
+    "brows shot up, cheeks puffed and bright red, mouth twisted in a speechless grimace"
+   ]
+  }
+ ],
+ "tokens": 9585,
+ "secs": 88
+}

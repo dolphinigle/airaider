@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 draped belly-down along a low bough, eating the ghosts' supper (recline or lie); 2 templar stretching her leg on a milestone before a trial by footrace (lean); 3 big gentle burglar creeping off with an unlucky gargoyle on her back, sweeping away her footprints (haul carry or drag); 4 flushed knight-cook stopping a tentacle on her blessed pot lid (brace or block); 5 grumbling surveyor casting a glowing plumb bob on its chain (throw or toss); 6 poised fellowship queen with a gilded palm frond raised to strike (overhead). No shape repeats. The table's most used shapes (side swing, sit, kneel) are avoided, and lean is the only heavier one, used once. With the scenery hidden they still read as a stolen supper, a warm-up, a burglary, a kitchen knight's block, a surveyor's throw and a vain execution."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--holy-1",
+   "name": "Ghost-Supper Shroud Darner",
+   "twist": "a scrappy company tailor who eats the suppers left out for the dead, pays the ghosts back by darning their shrouds with a blessed needle as long as a sword, and arm-wrestles anyone who calls that stealing",
+   "personality": "blunt, sporty and shameless; borrows coin with a grin, hates being fussed over, never backs down from a dare",
+   "archetypes": [
+    "tomboy",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a fair, wind-pinked face with a band of freckles, a snub nose nicked by a small scar, bright green eyes and thick straight brows; short choppy copper hair, ginger tabby cat ears, one with a notched edge",
+   "bodyText": "a slender, wiry adult build with narrow hips, a small bust and long toned legs; human skin, a ringed ginger tabby tail; only face, neck and hands bare",
+   "heightCm": 161,
+   "clothes": "a close-fitted pine-green quilted wool doublet buttoned to the throat, its seams tracing her narrow waist, snug russet wool breeches patched at one knee, a short mustard scarf, laced ankle boots and a pincushion strapped to one wrist",
+   "clothingSubtype": "fitted tailor's doublet and breeches",
+   "kit": "a sword-long golden needle glowing softly at the point, a length of gold thread through its eye, a half-eaten meat pie",
+   "variant": "sword-long blessed needle",
+   "work": "Tailoring: hauls a thick seam tight with her whole arm, then bites the thread off clean",
+   "palette": [
+    [
+     "pine green",
+     "#2f5a45"
+    ],
+    [
+     "mustard",
+     "#d19a2e"
+    ],
+    [
+     "russet",
+     "#8a4326"
+    ]
+   ],
+   "pose": "Draped on her belly along a broad low bough like a lazy cat, cheek bulging, one leg and her tail hanging loose. Her right hand holds a half-eaten pie near her mouth; her left arm dangles, the great glowing needle swinging from its gold thread wound round her fingers. She grins sideways, utterly unashamed.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in snowfall, in the fog woods: cold mist between the trees, drifting lights, toppled candles, frost on stone. One thick low bough, an empty offering bowl.",
+   "faces": [
+    "chin up, one brow cocked, cheek slightly full, a flat unbothered look at the viewer",
+    "a wide crooked grin with one small fang showing, crumbs at the corner of her mouth, ears pricked",
+    "brows slammed low, teeth bared, nose scrunched, ears flat back, jaw pushed forward",
+    "eyes huge, cheeks puffed full of stolen pie, ears shot straight up, a blush across her freckles"
+   ]
+  },
+  {
+   "id": "catkin-woman--holy-2",
+   "name": "Footrace-Verdict Templar",
+   "twist": "a templar who tries every heretic by footrace, certain the sun would never let a sinner outrun her, and who always takes wagers on the verdict beforehand",
+   "personality": "serene, smiling and merciless; never doubts a sentence, never misses a profit, and serves whichever order is winning",
+   "archetypes": [
+    "knight templar",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a pale porcelain face with high cheekbones, a long straight nose, heavy-lidded ice-blue eyes and full wine-red lips; a thick platinum braid down to the collarbone, sleek white cat ears with silver rings",
+   "bodyText": "a voluptuous adult build with a full heavy bust, a firm waist, wide hips and powerful runner's thighs; human skin, a long white plush tail; only face and hands bare",
+   "heightCm": 166,
+   "clothes": "a plain oxblood wool officer's coat, high-collared and double-breasted, shaped closely over her bust and waist and cut short at the front, bone-coloured fitted riding breeches, tall black boots, a wide black belt with a simple brass sun buckle",
+   "clothingSubtype": "plain templar officer's uniform",
+   "kit": "a long coiled whip of black hide with glowing golden knots, a fat wager purse on the belt",
+   "variant": "glowing knotted whip",
+   "work": "Athletics: paces recruits uphill at a steady run, then drops into a long stretch without breathing hard",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1420"
+    ],
+    [
+     "bone",
+     "#e6dcc6"
+    ],
+    [
+     "iron black",
+     "#23222a"
+    ]
+   ],
+   "pose": "Standing tall on one leg, she has propped her other boot heel on a waist-high milestone and leans forward over the straight leg in a slow stretch, back flat and hips square. Her left hand holds her boot toe; her right rests on her knee with the glowing whip coiled in it. She looks up with a calm, pitiless little smile.",
+   "shape": "lean",
+   "setting": "At dusk, in snowfall, on the pilgrim road: a steep mountain pass, deserted posts, empty armour, threads of dark light. One plain waist-high milestone.",
+   "faces": [
+    "heavy-lidded and composed, lips closed, a cool measuring look at the viewer",
+    "a slow, certain smile with one fang at the lip, chin lifted, eyes gleaming",
+    "icy glare, nostrils flared, lips pressed thin, white ears tipped back",
+    "mouth open in disbelief, one eye twitching, pink flooding her pale cheeks, ears splayed sideways"
+   ]
+  },
+  {
+   "id": "catkin-woman--holy-3",
+   "name": "Bad-Luck Gargoyle Burglar",
+   "twist": "a big soft-hearted burglar who breaks into houses only to steal their unlucky things, sweeps the curse off with a blessed broom, and puts each one back by the next new moon with a polite note",
+   "personality": "gentle, careful and slow to anger; apologises to furniture, never steps on a crack, counts every magpie",
+   "archetypes": [
+    "gentle giant",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a warm bronze face, broad and soft, with round cheeks, a wide nose, a mole under the left eye and large amber eyes; a loose mane of dark brown hair streaked with apricot, big tufted tortoiseshell ears",
+   "bodyText": "a voluptuous adult build on a big strong frame, with a very full bust, broad shoulders, a soft waist, wide hips and heavy thighs; bronze human skin, a huge fluffy tortoiseshell tail; shoulders, upper arms and a deep neckline bare",
+   "heightCm": 170,
+   "clothes": "a skintight plum laced-hide bodice, sleeveless, its front lacing straining over a deep neckline, matching plum fitted hide breeches laced up the outer thighs with slivers of skin between the cords, soft split-toed ankle shoes, an apricot sash hung with silver luck charms",
+   "clothingSubtype": "laced-hide burglar's outfit",
+   "kit": "a short besom broom with glowing golden straw, a squat ugly stone gargoyle in a wide rope sling, silver luck charms",
+   "variant": "blessed golden besom",
+   "work": "Roguery: eases a window latch up with one fingertip, then tiptoes out with the goods hugged close",
+   "palette": [
+    [
+     "plum",
+     "#5a2a63"
+    ],
+    [
+     "apricot",
+     "#eda25e"
+    ],
+    [
+     "pale silver",
+     "#c9ccd6"
+    ]
+   ],
+   "pose": "Bent forward under a squat stone gargoyle slung on her back, she creeps along on tiptoe, one foot crossing carefully over the other. Her left hand grips the rope sling where it pulls tight between her breasts; her right reaches low behind her, brushing the glowing broom over her footprints. She bites her lip, eyes wide with care.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, under a clear sky, on the signal terrace: a round rooftop, a compass rose cut in white flagstones, brass telescopes, a signal mast with black arms. Faint dusty footprints.",
+   "faces": [
+    "soft, steady gaze with lips gently parted, tufted ears relaxed outward",
+    "a big warm smile that dimples both round cheeks, eyes crinkled but open, ears high",
+    "brows drawn heavily together, jaw set, amber eyes hard and low, ears pinned back",
+    "eyes round as coins, lower lip caught in her teeth, a silver charm clutched to her chin, ears flattened"
+   ]
+  },
+  {
+   "id": "catkin-woman--holy-4",
+   "name": "Eleven-Betrothals Pot-Lid Knight",
+   "twist": "a knight-cook who has sworn to marry eleven different rich men, wears every one of their rings, and fully intends to keep all eleven oaths",
+   "personality": "openly lusty, purring and expensive; flirts by the size of a purse, yet would die before breaking her word",
+   "archetypes": [
+    "honor-bound",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a peach-fair face, always deeply flushed across the cheeks and nose, with a heart-shaped jaw, a beauty mark by the mouth, half-lidded honey-gold eyes and glossy parted lips; long honey-blonde curls, golden cat ears hung with rings",
+   "bodyText": "a curvy adult build with a full bust, a nipped waist, round hips and plush thighs; flushed human skin, a sleek golden tail with rings threaded along it; cleavage, midriff sides and upper thighs bare",
+   "heightCm": 163,
+   "clothes": "a polished rose-gold half-plate: a breastplate cut low over her cleavage, one large scalloped pauldron, scale tassets open over bare thighs, plated greaves, with coral-red fitted shorts and an ivory cook's kerchief knotted at the neck",
+   "clothingSubtype": "low-cut half-plate with cook's kerchief",
+   "kit": "a great domed brass pot lid worn as a shield and glowing with a sunburst, a broad sun-etched cleaver, betrothal rings on fingers, ears and tail",
+   "variant": "holy cleaver, pot-lid shield",
+   "work": "Cooking: cracks a crab shell with the flat of her cleaver, then tips the meat into a simmering pot",
+   "palette": [
+    [
+     "rose gold",
+     "#d98f7a"
+    ],
+    [
+     "coral red",
+     "#d8412f"
+    ],
+    [
+     "ivory",
+     "#f3e9d2"
+    ]
+   ],
+   "pose": "Feet wide and knees bent deep, she shoves her left shoulder in behind the glowing pot lid, stopping a thick octopus tentacle dead against its dome. Her right hand holds the cleaver low and ready beside her bare thigh. Wet curls cling to her flushed cheeks as she smiles over the rim with parted lips, thrilled.",
+   "shape": "brace or block",
+   "setting": "In the morning, in a storm, in the sunken temple: white marble columns wading into a green bay, broken statues below the water, a beached rowing boat. One giant octopus tentacle.",
+   "faces": [
+    "flushed cheeks, half-lidded honey eyes, lips softly parted, a lingering appraising look",
+    "deeply flushed, a sultry confident grin with one fang on the lower lip, ringed ears tilted forward",
+    "flushed hot with anger, brows sharp, teeth clenched, ears back with the rings swinging",
+    "scarlet to the ears, mouth wobbling open, eyes wide, ringed fingers pressed to one cheek"
+   ]
+  },
+  {
+   "id": "catkin-woman--holy-5",
+   "name": "Wrong-Rock Plumb-Bob Surveyor",
+   "twist": "a mine surveyor who complains that every camp, fort and battlefield has been put on the wrong rock, lectures both sides about it mid-fight, and has been proved right by nine separate sinkholes",
+   "personality": "crotchety, long-winded and exact; corrects everyone, thanks no one, and secretly checks the ground under every comrade's tent",
+   "archetypes": [
+    "curmudgeon",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a tanned olive face with a sharp chin, a proud hooked nose, a dry downturned mouth and narrow grey eyes behind small round brass spectacles; an angular jaw-length black bob with one white lock, wide sand-coloured cat ears",
+   "bodyText": "a curvy, mature-faced adult build with a round bust, a soft trim waist, full hips and strong digger's thighs; tanned human skin dusted with ash, a slim sandy tail ringed in black at the tip; midriff, back, arms and legs mostly bare",
+   "heightCm": 166,
+   "clothes": "a turquoise wrapped-cloth bandeau crossed and tied at the neck, tiny dark umber hide shorts under a low saffron hip scarf knotted at one side, a tool belt slung on one hip, fingerless hide gloves and sturdy knee-high miner's boots",
+   "clothingSubtype": "desert miner's wraps and shorts",
+   "kit": "a heavy pointed brass plumb bob glowing like a small sun on a long fine chain, round brass spectacles, a tool belt with chalk and a folding rule",
+   "variant": "blessed plumb bob on chain",
+   "work": "Mining: lets the plumb line drop and go still, then chalks a hard cross on the rock face",
+   "palette": [
+    [
+     "turquoise",
+     "#1fa39a"
+    ],
+    [
+     "saffron",
+     "#eb8a1c"
+    ],
+    [
+     "dark umber",
+     "#3a2418"
+    ]
+   ],
+   "pose": "Caught at the end of a hard underhand cast, hips thrust forward and weight rolled onto her front boot, rear heel lifted. Her right arm reaches straight out at waist height; the glowing plumb bob flies far ahead on its taut chain. Her left hand holds the spare loops at her hip. She scowls over her spectacles, mouth open mid-lecture.",
+   "shape": "throw or toss",
+   "setting": "At noon, in falling ash, among the nomad tents: a dune camp of striped tents, hide huts, bone fetishes, painted poles. One great war drum with its skin burst.",
+   "faces": [
+    "flat, unimpressed stare over the rims of her spectacles, mouth turned down",
+    "a smug lopsided grin, one brow arched, spectacles pushed up with a gloved finger",
+    "deep scowl, teeth showing mid-rant, grey eyes blazing over slipped lenses, ears flat",
+    "spectacles knocked crooked, jaw dropped, cheeks red, wide ears sticking straight out sideways"
+   ]
+  },
+  {
+   "id": "catkin-woman--holy-6",
+   "name": "Palm-Frond Fellowship Queen",
+   "twist": "the self-crowned head of a famous paladin's admirers, who grows the same palms, wears the same gold and fights with the same frond as her idol, and smilingly expels any member who knows a fact about the paladin that she does not",
+   "personality": "poised, adored and vicious; sweet voice, sharper claws, and melts completely at one mention of her hero",
+   "archetypes": [
+    "hero worshipper",
+    "queen bee"
+   ],
+   "changed": "",
+   "face": "a deep golden-brown face, long and elegant, with sculpted cheekbones, a slim straight nose, upswept green-gold eyes lined in gold and a small perfect smile; waist-long sleek black hair under a thin gold leaf circlet, tall black-spotted serval ears",
+   "bodyText": "a slender, long-limbed adult build with a slim waist, a modest high bust, narrow hips and endless legs; smooth golden-brown human skin, a black-spotted tawny tail; back, midriff, sides and both legs bare",
+   "heightCm": 174,
+   "clothes": "a peacock-blue silk halter of two narrow panels crossed over the bust and held by a gold collar, bare at the back and midriff, a low gold hip chain carrying a long peacock loincloth over fitted blue shorts, leaf-green ribbons wound up both calves, flat gold sandals",
+   "clothingSubtype": "backless temple-dancer silks",
+   "kit": "a long gilded palm frond with blade-sharp glowing leaflets, a thin gold leaf circlet",
+   "variant": "gilded razor palm frond",
+   "work": "Nature: trims a palm's dead leaves with quick flicks, then wipes each green frond to a shine",
+   "palette": [
+    [
+     "peacock blue",
+     "#1d4fa0"
+    ],
+    [
+     "leaf gold",
+     "#e0b83a"
+    ],
+    [
+     "young-leaf green",
+     "#9fc04a"
+    ]
+   ],
+   "pose": "In a long forward step, front knee bent and bare back leg stretched behind, she holds the glowing palm frond high above her head in her right hand, its sharp leaflets fanned. Her left arm points straight ahead, wrist elegantly turned. Her spine is perfectly upright, black hair swinging wide, and she wears a sweet, deadly little smile.",
+   "shape": "overhead",
+   "setting": "At night by lamplight, in fog, in the drip cistern: a flooded stone cellar, black rippling water, a narrow causeway, a single stone chair on an island, copper funnels above.",
+   "faces": [
+    "serene and poised, chin slightly raised, a small polite smile that stops short of her eyes",
+    "a dazzling, confident grin with neat fangs, gold-lined eyes bright, tall ears forward",
+    "smile gone, eyes slitted, upper lip curled, tall spotted ears swept back",
+    "starstruck and scarlet, both hands pressed to her cheeks, mouth squeaking open, circlet slipping askew"
+   ]
+  }
+ ],
+ "tokens": 11303,
+ "secs": 103
+}

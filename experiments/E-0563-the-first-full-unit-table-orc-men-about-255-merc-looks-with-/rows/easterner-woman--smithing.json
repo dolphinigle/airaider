@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 toasting a rice cake over a glowing iron bar, squatting and cosy (kneel or crouch) | 2 blowing a lamp flame onto a phoenix crown through a long brass pipe (draw or aim) | 3 catching a crossbow bolt in forge tongs a hand's width from her face (brace or block) | 4 holding a man's cuirass up to a lantern, light through the rivet holes freckling her face (overhead) | 5 flinging a red-hot horseshoe out of her tongs (throw or toss). No shape repeats. Lean, thrust, recline, turn and sit, the table's fullest, are avoided. With the scenery hidden: a snack, a vain inspection, a calm save, a guilty secret, a brisk work rhythm."
+ ],
+ "rows": [
+  {
+   "id": "easterner-woman--smithing-1",
+   "name": "Japanese Rice-Cake Forge-Heart",
+   "twist": "a nail-smith strong enough to bend a crowbar, who judges the heat of every iron by toasting a rice cake over it, and has ruined a hundred good nails but never one rice cake",
+   "personality": "cheerful, unhurried and tender-handed; never raises her voice, and only ever growls when someone reaches for her snack",
+   "archetypes": [
+    "glutton",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a Japanese face, warm fair skin flushed pink by heat, a soft round jaw, full cheeks, a small flat-bridged nose, heavy-lidded dark brown eyes, a beauty mark under the lower lip, thick black hair in a loose topknot with damp strands down her neck",
+   "bodyText": "voluptuous adult build, very full bust, broad soft hips and heavy thighs, strong rounded smith's shoulders and arms; warm fair skin bare at the shoulders, deep cleavage and midriff",
+   "heightCm": 162,
+   "clothes": "a skintight soy-brown deerhide bodice laced up the front over deep cleavage, ending above the navel; skintight rice-white wrapped-cloth breeches laced down the outer thighs with skin showing between the laces; a thick salmon-orange rope belt, hide forearm wraps, split-toed cloth boots",
+   "clothingSubtype": "laced-hide Japanese forge wear",
+   "kit": "flat-jawed iron tongs gripping a glowing iron bar, a pair of long iron cooking chopsticks, a square white rice cake, a small cloth food bundle tied at the belt",
+   "variant": "flat-jawed tongs, glowing bar",
+   "work": "nail-smithing: draws a glowing rod to a point with quick taps, then snips the nail off and drops it in a bucket",
+   "palette": [
+    [
+     "soy brown",
+     "#4a2c1d"
+    ],
+    [
+     "salmon-roe orange",
+     "#f0714a"
+    ],
+    [
+     "rice white",
+     "#f3ead8"
+    ]
+   ],
+   "pose": "Squatting low on her heels with knees apart and back rounded cosily, her left hand holding the glowing bar level in the tongs, her right hand holding a puffed, browning rice cake just above it with long chopsticks. Her face is close to it, lips parted, eyes wide with hungry delight, orange glow on her cheeks and cleavage.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, in the ice cellar: packed snow, sawn blue ice blocks, hanging sides of beef, frosted fish crates, a ladder curling down the wall.",
+   "faces": [
+    "sleepy-soft gentle gaze, lips closed in a faint contented smile",
+    "a broad confident grin, one cheek bulging with rice cake",
+    "brows drawn low, jaw set, a quiet protective glare",
+    "eyes round, cheeks puffed full, a crumb on her lip, blushing at being caught"
+   ]
+  },
+  {
+   "id": "easterner-woman--smithing-2",
+   "name": "Chinese Pinching-Crown Goldsmith",
+   "twist": "a goldsmith who makes crowns for every reigning beauty in the province, sets each one a hair too tight, and keeps the only comfortable one for herself",
+   "personality": "poised, vicious and forever complaining about the light, the gold and the customer, yet she has never once delivered late",
+   "archetypes": [
+    "queen bee",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Chinese face, porcelain-fair skin, a sharp oval jaw, long upswept single-lidded eyes of amber brown, a straight slim nose, thin arched brows, a small full mouth painted dark wine, black hair piled in high glossy loops with one long lock over the shoulder",
+   "bodyText": "curvy adult build, full bust, narrow waist, round hips; porcelain-fair skin bare at the shoulders, upper back, cleavage and one long thigh",
+   "heightCm": 161,
+   "clothes": "a low strapless kingfisher-blue brocade bodice with stiff boning and deep cleavage, gold-edged; a wine-black silk skirt slit to the hip over fitted wine-black shorts; a sheer blue gauze robe slipped off both shoulders and tied back at the elbows with gold cord; gold thigh chain, embroidered slippers",
+   "clothingSubtype": "off-shoulder Chinese court silks",
+   "kit": "a long curved brass blowpipe, slender goldsmith's tweezers-tongs, a half-finished gold phoenix crown with blue enamel feathers, a small brass oil lamp",
+   "variant": "brass goldsmith's blowpipe",
+   "work": "goldsmithing: breathes a lamp flame along a seam until the solder runs, then sets a blue enamel feather with tweezers",
+   "palette": [
+    [
+     "kingfisher blue",
+     "#1597b8"
+    ],
+    [
+     "old gold",
+     "#c9972b"
+    ],
+    [
+     "wine black",
+     "#3a1022"
+    ]
+   ],
+   "pose": "Standing side-on with one hip cocked and spine straight, aiming a long brass blowpipe from her lips in her right hand, driving a small lamp's flame in a thin bright tongue onto the gold phoenix crown held out in slim tongs in her left. One bare thigh shows through the skirt slit; her eyes are narrowed, one brow raised in disdain.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in falling ash, in the Veil: grey mist, drifting lights, toppled candles, frost on stone; a brass oil lamp on a waist-high stone.",
+   "faces": [
+    "chin lifted, eyelids half lowered, a cool appraising look",
+    "a slow poisonous smile, one brow arched, entirely sure of winning",
+    "lips pressed thin, brows pinched, a withering scowl",
+    "mouth open in outrage, cheeks scarlet, a hair loop collapsing over one brow"
+   ]
+  },
+  {
+   "id": "easterner-woman--smithing-3",
+   "name": "Japanese Bolt-Catching Tongs Novice",
+   "twist": "a novice armourer who wears every practice plate she ever botched, trains by catching falling sparks with her tongs, and has not yet noticed that nobody else can do it with crossbow bolts",
+   "personality": "eager, humble and endlessly willing to start again; goes utterly still and calm the moment anything flies at her",
+   "archetypes": [
+    "earnest rookie",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light golden-fair skin, a long narrow face with a fine pointed chin, clear grey-brown almond eyes, straight thick brows, a slim nose with a soot smudge across it, dark brown hair cropped at the jaw with a straight fringe and a thin green headband",
+   "bodyText": "slender adult woman's build, long legs, slim waist, modest bust, lean wiry forearms; light golden-fair skin bare at the midriff, one shoulder and upper thighs",
+   "heightCm": 169,
+   "clothes": "a short iron-grey riveted breastplate with visible hammer marks, cut above the navel; a single oversized lamellar shoulder guard laced in iris-violet cord on the left, the right shoulder bare; mismatched hip plates hung over fitted violet shorts; one plated shin guard and one splinted one over tatami-green thigh wraps; straw sandals",
+   "clothingSubtype": "one-shouldered mismatched Japanese half-plate",
+   "kit": "long-handled iron forge tongs, a short crossbow bolt caught in their jaws, a ball-faced armourer's hammer hung at the hip",
+   "variant": "long forge tongs",
+   "work": "armour-making: dishes a plate over a hollowed stump with small even blows, then holds it to her own shoulder to check the curve",
+   "palette": [
+    [
+     "iris violet",
+     "#5b4fc4"
+    ],
+    [
+     "tatami green",
+     "#a9bf5a"
+    ],
+    [
+     "hammered iron grey",
+     "#6b6f75"
+    ]
+   ],
+   "pose": "Braced in a deep wide stance, back leg straight and front knee bent, both hands clamped on the long tongs held upright before her, their jaws shut on a crossbow bolt whose point stops a hand's width from her nose. Her armoured left shoulder is forward, her hair blown back, her face perfectly calm, eyes level and clear.",
+   "shape": "brace or block",
+   "setting": "At noon, in clear weather, in the bookbinders' row: a crooked covered lane, walls of red, green and blue leather books, small stoves, hanging calfskins, a giant open atlas.",
+   "faces": [
+    "still and attentive, soft level eyes, lips lightly closed",
+    "a bright proud grin, soot on her nose, eyes shining",
+    "brows straight and low, mouth firm, a quiet unblinking stare",
+    "eyes huge, mouth a wobbling line, headband slipped over one brow, pink to the ears"
+   ]
+  },
+  {
+   "id": "easterner-woman--smithing-4",
+   "name": "Japanese One-Glance Cuirass Smith",
+   "twist": "an icily proper armourer who never measures a customer, forges every breastplate perfectly from one glance, and would sooner die than explain how long she thought about it",
+   "personality": "blunt, spotless and expressionless; leaves mended armour by the bed without a word, and gives herself away only by the tips of her ears",
+   "archetypes": [
+    "kuudere",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale cool-toned skin, a smooth heart-shaped face, level dark violet-brown eyes with long straight lashes, a small high-bridged nose, a neat unsmiling mouth, ink-black hair falling straight to the waist with a blunt fringe, ear tips flushed red",
+   "bodyText": "curvy adult build, full bust, trim waist, wide hips and smooth strong thighs; pale cool-toned skin bare at the shoulders, underbust, belly, back and legs",
+   "heightCm": 166,
+   "clothes": "an elven-cut skimpy set: a rose-copper bodice of overlapping metal leaves covering the bust, open below it; blackcurrant silk shorts cut high on the hip beneath a short jade half-skirt of leaf-shaped panels open at the front; one long jade silk glove, one bare arm with a copper vine armlet; laced thigh-high sandals",
+   "clothingSubtype": "elven leaf-metal forge skimpies",
+   "kit": "a man's muscle-sculpted bronze cuirass dotted with empty rivet holes, a small riveting hammer and a pouch of copper rivets at the hip",
+   "variant": "riveting hammer, muscled cuirass",
+   "work": "cuirass-making: taps copper rivets home along a seam, then runs a gloved thumb slowly down the sculpted bronze chest",
+   "palette": [
+    [
+     "moonlit jade",
+     "#7fd1b0"
+    ],
+    [
+     "blackcurrant",
+     "#2e1a3f"
+    ],
+    [
+     "rose copper",
+     "#c9735a"
+    ]
+   ],
+   "pose": "Stretched tall on the balls of her feet, back arched and belly taut, both arms raised to hold a man's muscled bronze cuirass high against a hanging lantern. Pinpoints of gold light through its rivet holes freckle her upturned face and bare chest. Her expression is blank and severe, but her cheeks and ear tips glow red.",
+   "shape": "overhead",
+   "setting": "At night by lamplight, in dusty air, in the sealed field citadel: enormous segmented lime doors, pale fire windows, black drop handles; a hanging oil lantern.",
+   "faces": [
+    "blank, level stare, mouth a straight line, ear tips faintly pink",
+    "the smallest knowing smirk, eyelids lowered, very sure of herself",
+    "ice-cold glare, chin down, shadow under the fringe",
+    "face scarlet to the hairline, eyes wide, lips clamped shut, steam-hot with embarrassment"
+   ]
+  },
+  {
+   "id": "easterner-woman--smithing-5",
+   "name": "Korean Last-Shoe Farrier",
+   "twist": "a caravan farrier who will not eat until every hoof and boot is shod, and who asks a friend to hold her hammer before a fight, because once she swings it in anger she cannot put it down",
+   "personality": "steady, practical and quietly kind, the one everybody wakes when something breaks; a red frenzy sleeps underneath and she is polite about it",
+   "archetypes": [
+    "the reliable one",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a Korean face, clear fair skin reddened by cold across the nose, broad high cheekbones, a firm square-tipped chin, narrow single-lidded dark eyes, a thin pale scar through the left brow, chestnut-black hair in one thick braid over the shoulder",
+   "bodyText": "slender adult woman's build, long waist, neat bust, narrow hips, hard ropey forearms and firm thighs; clear fair skin bare at the throat, the collarbones and the rolled-sleeve forearms",
+   "heightCm": 165,
+   "clothes": "a catfolk caravan-guild uniform: a body-hugging russet wool jacket cropped at the waist, open at the collar, closed with claw-shaped brass toggles, sleeves rolled to the elbow, striped fur at the neck; tight snow-blue breeches with a scorched hide farrier's guard strapped to each thigh; a brass-belled sash at the hip, soft fur-cuffed boots",
+   "clothingSubtype": "fitted catfolk caravan-guild uniform",
+   "kit": "short farrier's tongs, a rounding hammer, a red-hot horseshoe, spare horseshoes strung on the belt",
+   "variant": "farrier's tongs, rounding hammer",
+   "work": "farriery: turns a hot shoe round the anvil's horn with quick blows, then punches the nail holes and flips it out to cool",
+   "palette": [
+    [
+     "squirrel russet",
+     "#a4481f"
+    ],
+    [
+     "snow-shadow blue",
+     "#9fb8d6"
+    ],
+    [
+     "bell brass",
+     "#d9b23c"
+    ]
+   ],
+   "pose": "Caught at the end of an easy underhand toss, weight rolled onto the front foot, right arm swung out with the tongs open, a red-hot horseshoe spinning in the air just beyond them. Her left hand hangs low with the rounding hammer, braid and belled sash swinging. A small satisfied half-smile, breath white, eyes following the shoe.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in snowfall, in the snow wastes: a cave in a drift, claw-marked trees, huge tracks across the ice; a small anvil on a sled.",
+   "faces": [
+    "calm, steady eyes, a relaxed closed mouth, cold-pinked nose",
+    "a warm lopsided grin, scarred brow raised, sure of her work",
+    "chin lowered, pupils tight, teeth bared, the frenzy just surfacing",
+    "eyes popping, mouth agape, snow dumped on her hair and fringe, cheeks bright red"
+   ]
+  }
+ ],
+ "tokens": 9124,
+ "secs": 83
+}

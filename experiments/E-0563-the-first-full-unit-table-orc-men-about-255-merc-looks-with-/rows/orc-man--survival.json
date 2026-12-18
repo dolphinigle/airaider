@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-man--survival-1",
+   "name": "Wrong-Turn Pathfinder",
+   "twist": "a wilderness guide with no sense of direction at all, who has wandered by mistake into three sieges and a dragon's nest, and each time sighed, put down his lunch and rescued everybody",
+   "personality": "Sunny, vague and easily distracted; wants only a quiet walk and a snack, and goes brave with a groan when someone needs him.",
+   "archetypes": [
+    "reluctant hero",
+    "airhead"
+   ],
+   "changed": "",
+   "face": "a broad, handsome sage-green orc face with sleepy amber eyes, a wide flat nose, short blunt tusks, a dimpled chin and tousled cream-blond hair falling over one brow",
+   "bodyText": "bara build, massive square chest, sculpted abs and thick arms, sage-green skin; the deep chest and abs show down the open front of the armour",
+   "heightCm": 190,
+   "clothes": "an open-fronted sleeveless coat of sea-green lacquered horn lamellar laced with coral cord, worn on bare skin, one big rounded bone pauldron on the left shoulder, bone-plated forearm guards, a wide hide belt, thick cream wool breeches and plated fur-topped boots",
+   "clothingSubtype": "horn lamellar on bare skin, northern wayfarer",
+   "kit": "a pair of round ash-wood snowshoes strapped flat on his back, a smoked herring, a crumpled hide map tucked in his belt",
+   "variant": "ash-wood snowshoes",
+   "work": "trail guide: lashes snowshoe webbing tight with his teeth; crouches to press his palm into a track, then points the wrong way",
+   "palette": [
+    [
+     "sea-green lacquer",
+     "#3f8f86"
+    ],
+    [
+     "old bone",
+     "#e6dcc0"
+    ],
+    [
+     "coral cord",
+     "#e0674f"
+    ]
+   ],
+   "pose": "Caught mid-stroll, one boot lifted high over a cat underfoot, weight rolling onto the other leg. His right hand holds a half-eaten smoked herring near his mouth; his left reaches up to steady the ginger cat riding his bone pauldron. Snowshoes on his back, cheeks full, eyebrows raised in mild, sleepy surprise.",
+   "shape": "walk or stride",
+   "setting": "At dawn, cold, in the fish hall: stone market arches, silver tuna on crushed ice, a swordfish on hooks, brass weights; a ginger cat and two hungry strays.",
+   "faces": [
+    "sleepy amber eyes half open, a soft vague little smile, hair over one brow",
+    "a wide sunny grin with both blunt tusks showing, cheeks dimpled, eyes bright",
+    "brows drawn low, jaw set hard, the sleepiness gone and the amber eyes steady",
+    "eyes round, mouth a small open circle, cheeks flushed dark green, hair sticking up"
+   ]
+  },
+  {
+   "id": "orc-man--survival-2",
+   "name": "Last-Bean Ration Father",
+   "twist": "the company's winter-stores keeper, who counts every bean twice, cuts every loaf to the same exact width, and secretly goes hungry himself so that his sums always come out in everyone else's favour",
+   "personality": "Exacting, tireless and fussy; scolds people for skipping meals and redoes any job that is a finger's width off.",
+   "archetypes": [
+    "perfectionist",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a strong slate-blue orc face with a straight heavy nose, stern hazel eyes, neat upright tusks capped in copper, a trimmed black beard and black hair combed back into a tight short tail",
+   "bodyText": "bara build, huge shoulders, a broad shelf of a chest and sculpted abs that press through the close cloth, thick thighs, slate-blue skin showing only at hands, neck and face",
+   "heightCm": 197,
+   "clothes": "a deep blue long-sleeved quilted wool jerkin cut close to every muscle, ending at the waist and laced neatly up both sides, a high buttoned collar, a narrow brick-red belt worn high, fitted oatmeal wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, brick-red wrapped shin bindings and stout brown boots",
+   "clothingSubtype": "close-fitted quartermaster's winter wool",
+   "kit": "two hunter's bolas, each of three river stones on braided red cord, a small ration scoop hanging at the hip",
+   "variant": "three-stone bolas",
+   "work": "stores keeper: levels a ration scoop with the edge of his thumb; hangs strips of dried meat in a perfectly even row",
+   "palette": [
+    [
+     "deep store blue",
+     "#2b4a8c"
+    ],
+    [
+     "brick red",
+     "#a8452f"
+    ],
+    [
+     "oatmeal wool",
+     "#d9c7a0"
+    ]
+   ],
+   "pose": "Planted wide and sunk to the shins in loose grain, his right arm stretched straight above his head, whirling a bolas so its three stones fly wide on taut red cords. His left arm is thrust forward, palm open, for balance. His torso twists, the quilted jerkin strains across his chest, and he glares in strict disapproval.",
+   "shape": "overhead",
+   "setting": "In the afternoon, clear, in the grain silo: round plaster walls, golden grain heaped like a dune, an iron ladder, a round hatch; a giant rat tangled in cord.",
+   "faces": [
+    "stern hazel eyes, one brow slightly raised, mouth in a level patient line",
+    "a warm proud grin, copper tusk caps shining, crow's feet at the eyes",
+    "brows clamped together, nostrils flared, teeth bared in a fierce scolding scowl",
+    "eyes wide in horror, mouth fallen open, one lock of hair sprung loose from its tail"
+   ]
+  },
+  {
+   "id": "orc-man--survival-3",
+   "name": "Frenzy-Forgetting Pelt Beau",
+   "twist": "a beast-hunter so vain he names each pelt after himself, who never remembers a moment of his red frenzies and works out from the claw marks how magnificent he must have looked",
+   "personality": "Purring, preening and hungry for praise; sulks if ignored, and goes frighteningly quiet just before he loses himself.",
+   "archetypes": [
+    "narcissist",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a sharp, beautiful ash-grey orc face with high cheekbones, crimson eyes lined in black, slender polished tusks, a thin scar through the upper lip and long glossy white hair swept over one side",
+   "bodyText": "hunk build, wide shoulders, a hard defined chest, narrow waist and long strong legs, ash-grey skin; arms, collarbones and the deep line of the chest bare",
+   "heightCm": 194,
+   "clothes": "a skin-tight sleeveless vest of black-violet snakeskin laced with crimson cord, open in a deep V to the navel, matching skin-tight laced snakeskin breeches with crimson lacing down each outer thigh, a silver wolf-fur ruff on the shoulders, fingerless hide gloves and tall fitted black boots",
+   "clothingSubtype": "laced snakeskin, vain beast-hunter",
+   "kit": "a curved two-handled fleshing knife, a small polished silver hand mirror hung at the belt",
+   "variant": "two-handled fleshing knife",
+   "work": "pelt dresser: pushes the curved fleshing knife down a stretched hide; combs a finished pelt and strokes it against his own cheek",
+   "palette": [
+    [
+     "black-violet snakeskin",
+     "#2e1f3d"
+    ],
+    [
+     "wolf silver",
+     "#c3c8d0"
+    ],
+    [
+     "frenzy crimson",
+     "#b3122e"
+    ]
+   ],
+   "pose": "Leaning his whole weight forward over a pelt, hips back, one long leg stretched out behind him. Both hands grip the curved fleshing knife, halfway through its downward push, his bare arms corded. White hair spills over one shoulder as he lifts his chin toward the viewer with a smug, heavy-lidded smile.",
+   "shape": "lean",
+   "setting": "At night, clear, by lamplight in the assay office: slate floor, leaded windows, brass scales; a sloped wooden beam draped with a silver wolf pelt.",
+   "faces": [
+    "chin lifted, crimson eyes heavy-lidded, a faint self-satisfied curve of the lips",
+    "a dazzling preening grin, polished tusks gleaming, one brow arched",
+    "crimson eyes burning wide, teeth clenched, veins standing at the temples, hair across the face",
+    "mouth open in offended dismay, cheeks flushed dark, hair mussed out of place"
+   ]
+  },
+  {
+   "id": "orc-man--survival-4",
+   "name": "Too-Ugly-to-Eat Eel Trapper",
+   "twist": "a giant river-trapper who throws back every small eel, announcing loudly that it was too ugly to eat, and will dunk anyone who suggests he felt sorry for it",
+   "personality": "Gruff, blushing and soft-hearted; handles living things with fingertips and denies every kindness at the top of his voice.",
+   "archetypes": [
+    "gentle giant",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a heavy, kindly russet-brown orc face with a big crooked nose, large soft green eyes under thick scowling brows, one long tusk and one broken one, and a wet dark mohawk tied in a stubby topknot",
+   "bodyText": "musclegut build, big muscles with a big round belly, enormous shoulders and forearms, russet-brown skin; bare chest, belly, arms and calves, all shining with rain",
+   "heightCm": 198,
+   "clothes": "a short straw rain cape tied at the throat and thrown open off a bare chest and belly, a wide vermilion cloth sash slung under the belly, loose dark brown wrap trousers tied up at the knee and slit open along the thighs, straw cuffs on the wrists, bare feet",
+   "clothingSubtype": "bare-chested river folk in straw",
+   "kit": "a long wicker eel trap on a thick wet rope, a small gutting knife in a wooden sheath at the hip",
+   "variant": "wicker eel trap",
+   "work": "eel trapper: hauls a wicker trap up hand over hand; tips a tiny eel gently out of his palm into a bucket of water",
+   "palette": [
+    [
+     "wet straw",
+     "#d8b45a"
+    ],
+    [
+     "vermilion sash",
+     "#d8432a"
+    ],
+    [
+     "river brown",
+     "#5b3d2a"
+    ]
+   ],
+   "pose": "Heaving backward with bent knees and bare feet braced wide, belly forward, both fists locked on a thick rope as a long wicker eel trap swings up beside him, streaming water, dark eels coiled inside. His straw cape flares in the wind, his shoulders bulge, and he scowls with a deep embarrassed blush.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in a storm, on the cable ferry: flat timber deck, wide brown river, thick guide rope, painted cow-head prow, tall reeds.",
+   "faces": [
+    "a grumpy pout under thick brows, the green eyes soft, rain on his cheeks",
+    "a big crooked grin around the broken tusk, trying and failing to look tough",
+    "brows crushed low, nose wrinkled, long tusk jutting, a thunderous glare",
+    "blushing deep red-brown to the ears, eyes huge, mouth wobbling open in denial"
+   ]
+  },
+  {
+   "id": "orc-man--survival-5",
+   "name": "Ugly-Supper Mushroom Snob",
+   "twist": "a wild-food forager who can feed forty from a bare hillside but refuses to pick anything ugly, and tells every cook exactly which is worse, the stew or the face above it",
+   "personality": "Cutting, lazy and superior; says the cruellest thing first, and falls silent only before something truly lovely.",
+   "archetypes": [
+    "jerk",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "a lean, arrogant pale-jade orc face with a narrow hooked nose, cool violet eyes, a beauty mark under the left eye, small sharp tusks ringed in gold and a wavy copper-orange undercut",
+   "bodyText": "hunk build, broad chest, tight waist, crisp abs and strong bare thighs, pale-jade skin with darker green freckles over the shoulders; nearly everything shows",
+   "heightCm": 187,
+   "clothes": "a tiny cropped open jacket of plum velvet that stops above the ribs, very short moss-green suede trunks laced at both hips, a thin orange silk scarf knotted at the throat, a gold chain low on the bare waist, soft plum thigh-high boots",
+   "clothingSubtype": "skimpy woodland dandy",
+   "kit": "a perfect orange chanterelle, a small hooked mushroom knife with a bristle brush on its handle, a shallow willow basket of wild mushrooms",
+   "variant": "hooked mushroom knife",
+   "work": "wild-food forager: slices a mushroom at the stem and brushes it clean; holds two berries up side by side and flicks the duller one away",
+   "palette": [
+    [
+     "chanterelle orange",
+     "#f0932b"
+    ],
+    [
+     "plum velvet",
+     "#6d2b5e"
+    ],
+    [
+     "moss suede",
+     "#7f9440"
+    ]
+   ],
+   "pose": "Sitting back with one booted leg crossed high over the other, his left hand planted behind him, holding the small hooked knife flat under his palm. His right hand raises a single orange chanterelle by its stem at eye level. The willow basket rests by his hip. His lips are parted, his sneer half melted into wonder.",
+   "shape": "sit",
+   "setting": "In the morning, in thin fog, in the kitchen garden: old brick walls, glass cloches, espalier pear trees, a narrow gravel walk; a low stone trough.",
+   "faces": [
+    "cool violet eyes looking down the hooked nose, one corner of the mouth curled",
+    "a sharp smug grin, gold tusk rings glinting, head tipped back a little",
+    "lip curled in open disgust, eyes narrowed to slits, nostrils pinched",
+    "violet eyes wide and shining, jaw dropped, a hot dark-green blush over the nose"
+   ]
+  }
+ ],
+ "tokens": 8360,
+ "secs": 76
+}

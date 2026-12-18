@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 prising a glowing wafer off a long hinged iron, sneering (power stance); 2 sitting with a war-horn in his lap and a robin on its rim (sit); 3 a sunflower of holy light bursting from his open palm, billhook held low (cast or channel); 4 chin on stacked hands atop a snuffer staff, hoping for praise (lean); 5 flinging a wide glowing net (throw or toss); 6 up on one foot, jester's sceptre at the top of its blow, laughing through tears (overhead). No shape repeats. Lean is at 8, so it is used once; overhead, cast and throw are the table's least used. Scenery hidden: a scornful cook, a man still waiting, a lecturer mid-lesson, a hopeful peacemaker, a giant who catches and won't crush, a weeping clown."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--holy-1",
+   "name": "Wafer-Iron Refectory Tyrant",
+   "twist": "a sharp-tongued temple cook who flicks hot holy wafers at any novice who skips a meal to read, and keeps the first burnt wafer each of them ever made wrapped in his pocket",
+   "personality": "Loud, pushy and scornful over the cooking, secretly proud of everyone he has bullied into shape.",
+   "archetypes": [
+    "bully",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a narrow, handsome mature elf face with long pointed ears, pale skin, a sharp hooked nose, thin arched brows, faint lines beside the mouth and steel-grey eyes; iron-grey hair combed back into a short tight tail",
+   "bodyText": "slender build, narrow waist and long wiry limbs, sinewy forearms bare below rolled sleeves and marked with small old oven burns",
+   "heightCm": 176,
+   "clothes": "a plain slate-blue wool tunic buttoned to the throat with the sleeves rolled to the elbow, a long flour-dusted oatmeal linen apron tied twice round the narrow waist, straight charcoal wool trousers, worn black ankle boots",
+   "clothingSubtype": "plain temple kitchen dress",
+   "kit": "a long-handled iron wafer press with two hinged round plates cut with a sunburst, glowing gold between the plates; a small flat wooden spatula; a linen pouch of wafers at the belt",
+   "variant": "sunburst wafer iron",
+   "work": "Cooking: pours thin batter onto the open iron plate; clamps the long handles shut and turns the iron over the coals",
+   "palette": [
+    [
+     "slate blue",
+     "#4f6478"
+    ],
+    [
+     "oatmeal linen",
+     "#d8c8a6"
+    ],
+    [
+     "wafer gold",
+     "#e2a63a"
+    ]
+   ],
+   "pose": "Boots planted apart and hips square, he holds the long wafer iron open at waist height in his left hand, while his right hand slides the wooden spatula under a thin glowing wafer and lifts its edge. His chin is raised, one brow arched, his mouth curled in a scornful half-smile.",
+   "shape": "power stance",
+   "setting": "In the afternoon, in light fog, in the scroll spire: hollow stone tower, spiral ramp, scrolls packed into wall holes, purple ladders. A small iron brazier of coals beside him.",
+   "faces": [
+    "chin lifted, one brow arched, lips pressed in cool disapproval",
+    "a crooked, triumphant grin with narrowed eyes",
+    "teeth bared in a scolding snarl, brows slammed down, nostrils flared",
+    "eyes wide, mouth dropped open, flour puffed across his nose, ears shot straight up"
+   ]
+  },
+  {
+   "id": "elf-man--holy-2",
+   "name": "Still-Waiting Horn Scout",
+   "twist": "a shy scout whose captain once told him to wait by a tree, and who waited there through all four of its seasons, telling a robin everything he is too bashful to tell people",
+   "personality": "Silent and blushing with strangers, endlessly chatty with friends, and incapable of questioning an order.",
+   "archetypes": [
+    "blind loyalist",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a soft-featured, handsome young adult elf face with long pointed ears, warm fawn skin, a straight nose, full lips, a dusting of freckles and large leaf-green eyes; tousled chestnut hair falling over one eye",
+   "bodyText": "hunk build, broad shoulders, full chest and tight waist, every muscle clear under the close-laced hide, with bare forearms and a bare throat",
+   "heightCm": 183,
+   "clothes": "a skintight sleeveless jerkin of moss-green deerhide laced down the front from collarbone to navel, matching skintight hide breeches laced up the outer thighs with thin strips of skin between the lacing, soft russet knee boots, one russet cloth wrap on the left wrist",
+   "clothingSubtype": "skintight laced scout's hide",
+   "kit": "a big curved ivory war-horn banded in gold, with soft golden light glowing inside its bell; a woven russet horn strap; a small bedroll at the belt; a tame robin",
+   "variant": "ivory sun-horn",
+   "work": "Survival: strings a low shelter line between two trunks; shaves dry tinder curls off a branch with a small knife",
+   "palette": [
+    [
+     "moss green",
+     "#5d7340"
+    ],
+    [
+     "russet",
+     "#a34a28"
+    ],
+    [
+     "horn ivory",
+     "#efe2c2"
+    ]
+   ],
+   "pose": "Seated with one knee drawn up and the other leg stretched long, he steadies the great horn upright on his thigh with his left hand. A robin perches on its glowing rim, and he offers it a crumb between finger and thumb of his right hand, head tilted, cheeks pink, lips parted in shy talk.",
+   "shape": "sit",
+   "setting": "At noon, in light ashfall, in the tree of inside seasons: immense roots, amber leaf scales, green seed nests, pale branch spirals. One thick mossy root as his seat.",
+   "faces": [
+    "quiet, soft gaze from under his fringe, lips closed, a faint blush",
+    "a bright, open grin, freckled cheeks lifted, ears perked",
+    "brows drawn hard together, jaw set, green eyes fierce and unblinking",
+    "scarlet to the ear tips, eyes huge, mouth a wobbling line"
+   ]
+  },
+  {
+   "id": "elf-man--holy-3",
+   "name": "Sunflower-Palm Weed Lecturer",
+   "twist": "a silver-tongued botanist-knight who tells every demon exactly which garden weed it resembles, is always right, and has twice talked one into paying him for the diagnosis",
+   "personality": "Charming, insufferably well informed, and unable to let a wrong fact or a handsome stranger pass.",
+   "archetypes": [
+    "know-it-all",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a strikingly handsome adult elf face with long pointed ears, deep bronze skin, high cheekbones, a strong cleft chin, a neat short black beard and bright amber eyes; glossy black hair in thick waves to the jaw",
+   "bodyText": "bara build, massive rounded shoulders, huge chest and thick arms, sculpted bare abs between breastplate and belt, powerful thighs",
+   "heightCm": 190,
+   "clothes": "a short pale-brass breastplate embossed with leaf veins that ends above the bare abs, broad leaf-shaped pauldrons, brass vambraces, fitted dark plum breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, brass plates strapped to the outer thighs, brass greaves over plum boots",
+   "clothingSubtype": "leaf-embossed half-plate with a bare midriff",
+   "kit": "a short-hafted gilded pruning billhook with a broad hooked blade; a pressed sunflower pinned to the left pauldron; a row of small seed pouches along the back of the belt",
+   "variant": "gilded pruning billhook",
+   "work": "Nature: hooks down a branch and prunes it with one clean pull; presses seeds into the soil with his thumb",
+   "palette": [
+    [
+     "pale brass",
+     "#d9b865"
+    ],
+    [
+     "dark plum",
+     "#4a2440"
+    ],
+    [
+     "sunflower yellow",
+     "#f5c518"
+    ]
+   ],
+   "pose": "Weight driving onto his bent front leg, he thrusts his open right palm out at chest height, a broad sunflower of golden light bursting from it, petals flared. His left hand holds the gilded billhook low behind his hip, blade down. One brow is raised, his smile is smooth and knowing, his abs are tight.",
+   "shape": "cast or channel",
+   "setting": "At night by firelight, in dusty air, in the hotstone crown: high foundry keep, cooling basins, scaled copper road caps, ruby slag, octagonal crucibles.",
+   "faces": [
+    "one brow raised, a small knowing smile, amber eyes steady",
+    "a dazzling, self-satisfied grin, chin tipped up",
+    "brows low, lips tight with contempt, jaw flexed under the beard",
+    "mouth open in mid-correction, eyes popping, a lock of hair sprung loose"
+   ]
+  },
+  {
+   "id": "elf-man--holy-4",
+   "name": "Snuffer-Staff Alley Peacemaker",
+   "twist": "a rug-seller who only wanted a quiet stall, until a holy lamplighter's staff lit up in his hand; now he settles every quarrel in the quarter and asks for nothing but a pat on the head",
+   "personality": "Affectionate, eager to please and openly sorry to be anyone's hero, but always the first one there.",
+   "archetypes": [
+    "inudere",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "an open, boyishly handsome but clearly adult elf face with long pointed ears, golden tan skin, a broad smile, a light stubble, a small gold ring in one ear and round honey-brown eyes; fluffy sandy-blond hair sticking out in all directions",
+   "bodyText": "hunk build, smooth defined chest and abs fully bare, strong rounded arms, trim waist and the cut of the hips showing above a low waistband",
+   "heightCm": 180,
+   "clothes": "an open sleeveless turquoise wool waistcoat edged with sheepskin, worn on the bare chest and ending at the ribs, very low-slung loose coral trousers gathered at the ankle, a narrow woven belt, pointed tan slippers, a thick striped scarf hanging loose round the neck",
+   "clothingSubtype": "bare-chested bazaar trader",
+   "kit": "a shoulder-high brass lamplighter's staff topped with a bell-shaped snuffer cone, warm holy light spilling from under the cone; a small roll of rug samples at the belt",
+   "variant": "brass snuffer staff",
+   "work": "Negotiation: spreads both palms between two bargainers; clasps both their hands together to seal the price",
+   "palette": [
+    [
+     "turquoise",
+     "#2fa39b"
+    ],
+    [
+     "coral",
+     "#e8705a"
+    ],
+    [
+     "lamp brass",
+     "#c08f35"
+    ]
+   ],
+   "pose": "He leans his whole weight forward on the upright brass staff, both hands stacked just below the glowing snuffer cone and his chin resting on his knuckles. One foot is crossed behind the other, bare torso in a long easy slant, head tilted, eyes round and hopeful, a sleepy smile starting.",
+   "shape": "lean",
+   "setting": "At dawn, in clear cold air, in the lamp-makers' alley: narrow stone steps, hundreds of hanging glass lamps in red, blue and amber, copper frames, small open workshops.",
+   "faces": [
+    "head tilted, round hopeful eyes, a small closed smile",
+    "a huge, beaming grin, cheeks high, ears lifted",
+    "brows pinched and low, mouth firm, a reluctant but steady glare",
+    "blushing hard, mouth wide open, eyes shining, hair fluffed on end"
+   ]
+  },
+  {
+   "id": "elf-man--holy-5",
+   "name": "Sun-Mesh Dockside Bruiser",
+   "twist": "a giant dock-gang tough who swore off punching the day he broke a friend's jaw, and now catches whole raiding crews in a net he knotted himself from blessed cord",
+   "personality": "Slow to anger, careful with his huge hands, mouthy to every officer and immovable where his crew is concerned.",
+   "archetypes": [
+    "gentle giant",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a rugged, good-looking adult elf face with long pointed ears, one notched at the tip, fair wind-reddened skin, a broken-and-set nose, a heavy square jaw, a scar through one brow and calm ice-blue eyes; copper-red hair shaved at the sides and braided back along the crown",
+   "bodyText": "bara build, enormous shoulders and chest, thick arms and sculpted abs showing as ridges through the close-fitting wool, only his face, neck and big scarred hands bare",
+   "heightCm": 193,
+   "clothes": "a body-hugging ribbed cream wool jersey with a high rolled collar, a close-fitted black sealskin jerkin buckled over it, snug pitch-black wool breeches, a wide rope-stitched belt, heavy sealskin boots with red lacing",
+   "clothingSubtype": "body-hugging northern dockhand",
+   "kit": "a wide round casting net of blessed cord glowing gold, small sun-shaped brass weights along its rim; a bone netting needle on the belt; a coil of spare cord at the hip",
+   "variant": "weighted holy net",
+   "work": "Crafting: draws the bone needle through a mesh loop; hauls each knot tight against his knee",
+   "palette": [
+    [
+     "sealskin black",
+     "#24262b"
+    ],
+    [
+     "cream wool",
+     "#eadfc8"
+    ],
+    [
+     "lacing red",
+     "#b3262e"
+    ]
+   ],
+   "pose": "Hips and shoulders uncoiling, weight rolling onto his front boot, he flings the net from both hands. His arms are stretched forward at chest height with fingers just opened, and the glowing mesh spreads before him in a wide round sheet, brass weights flying outward. His jaw is set, his blue eyes calm.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in gloom, in the whalebone cold dock: sea cave vault, whalebone ribs, winter longboats, fresh black pitch, low pine sledges.",
+   "faces": [
+    "calm, heavy-lidded look, mouth relaxed, scarred brow level",
+    "a cocky, lopsided grin, notched ear tilted",
+    "jaw clenched, brows low, a cold and silent stare",
+    "red across the broken nose, eyes round, lips puffed out in embarrassment"
+   ]
+  },
+  {
+   "id": "elf-man--holy-6",
+   "name": "Weeping Marotte Jailbreaker",
+   "twist": "a jester-thief who breaks into dungeons to steal every shackle they own, laughing at his own terrible puns and sobbing over each empty collar, often in the same breath",
+   "personality": "Wildly funny, wildly sad and never anything in between; dangerous in both moods.",
+   "archetypes": [
+    "mood swinger",
+    "joker"
+   ],
+   "changed": "",
+   "face": "a fine-boned, pretty but clearly adult elf face with very long pointed ears, porcelain skin, sharp cheekbones, a wide expressive mouth, a painted gold teardrop under the left eye and vivid violet eyes; choppy white hair to the chin with one streak dyed magenta",
+   "bodyText": "slender build, long dancer's legs, narrow waist, lean toned stomach, with the chest, belly, hips and thighs mostly bare",
+   "heightCm": 174,
+   "clothes": "a tiny open bolero of magenta and white diamond-patterned velvet, a short white linen loincloth on a low gold-studded belt, one thigh-high magenta stocking on the left leg and a wrapped white ribbon on the right thigh, soft curled-toe black ankle boots, a black velvet choker",
+   "clothingSubtype": "skimpy jester's motley",
+   "kit": "a forearm-long jester's sceptre with a heavy gilded smiling sun for a head, glowing with holy light and trailing two magenta ribbons; a roll of lockpicks strapped to the right thigh",
+   "variant": "sun-faced jester's sceptre",
+   "work": "Roguery: teases a lockpick through a padlock by touch; slips the opened shackle silently into a sack",
+   "palette": [
+    [
+     "jester magenta",
+     "#c42a7c"
+    ],
+    [
+     "chalk white",
+     "#f3f0ea"
+    ],
+    [
+     "velvet black",
+     "#1d1820"
+    ]
+   ],
+   "pose": "Balanced on the toes of his left foot, right knee drawn up across his body and bare back arched, he holds the glowing sun-headed sceptre at the very top of its blow, both hands on the grip above his head, ribbons streaming. He laughs wide-mouthed while real tears run down both cheeks.",
+   "shape": "overhead",
+   "setting": "On a stormy morning, in the mask corridor: riveted rust-brown iron plates, shelves of empty iron masks, collars and cuffs, a thick round door with five bolts.",
+   "faces": [
+    "a sly, wistful half-smile, violet eyes glistening",
+    "a huge, gleeful grin, one brow hopping up",
+    "teeth gritted, tears brimming, brows knotted in fury",
+    "jaw dropped, eyes enormous, gold teardrop smeared, hair on end"
+   ]
+  }
+ ],
+ "tokens": 9233,
+ "secs": 84
+}

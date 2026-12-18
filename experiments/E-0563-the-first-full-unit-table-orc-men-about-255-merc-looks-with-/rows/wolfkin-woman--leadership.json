@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--leadership-1",
+   "name": "Vanity-Mirror Signal Captain",
+   "twist": "a vain column captain who once missed a call for help because she was admiring herself, and now flashes every order with that same mirror and answers every signal within a breath",
+   "personality": "Theatrical, preening and hungry for praise, with a guilt she covers by fixing her hair and never, ever looking away from the horizon again.",
+   "archetypes": [
+    "penitent",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with warm peach skin, a beauty mark under the left eye, long-lashed rose-pink eyes, glossy painted lips, and silver-blonde hair in immaculate rolled curls around upright silver wolf ears",
+   "bodyText": "a curvy build with a full bust, a cinched waist and round hips, peach skin showing at the deep collar and upper thighs, a brushed silver wolf tail",
+   "heightCm": 160,
+   "clothes": "a peacock-teal officer's jacket cut very short and buttoned tight under the bust, over a cream boned corset with a low square neckline; high-cut teal fitted shorts with silver piping, cream thigh-high stockings, polished knee boots, a rose silk neck bow and white kid gloves",
+   "clothingSubtype": "body-hugging parade uniform with a corset",
+   "kit": "a round silver-framed hand mirror with a rose enamel back, a small comb tucked in her belt",
+   "variant": "silver signal mirror",
+   "work": "signal command of a marching column: tilting the mirror to catch the sun, then sighting the flash on a far rider",
+   "palette": [
+    [
+     "peacock teal",
+     "#0f6e78"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ],
+    [
+     "rose enamel",
+     "#c9496f"
+    ]
+   ],
+   "pose": "Body turned side-on, weight on her back leg and one hip pushed out, she stretches her right arm forward and tilts the silver mirror, its disc blazing white. Her left hand is held up before her face, two gloved fingers spread as a sight, one rose eye staring intently between them, chin high, tail lifted.",
+   "shape": "draw or aim",
+   "setting": "At noon, clear, in the open moor: purple heather, a line of tall standing stones, wide sky.",
+   "faces": [
+    "chin lifted, lips softly parted, cool and perfectly composed, eyes on the viewer",
+    "a dazzling self-satisfied grin, one gloved hand smoothing a curl",
+    "brows drawn hard, jaw tight, rose eyes burning with stubborn guilt",
+    "mouth dropped open, ears shot up, both hands clutching one curl that has come undone"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--leadership-2",
+   "name": "Goat-Chosen Expedition Leader",
+   "twist": "an expedition leader who feeds her map to the nearest goat and marches the whole company to wherever the first bite lands, just to see their faces",
+   "personality": "Breezy, mischievous and restless; teases everyone gently and is already bored of anywhere safe.",
+   "archetypes": [
+    "tease",
+    "thrill-seeker"
+   ],
+   "changed": "",
+   "face": "a lively narrow face with sun-bronzed skin, a freckled nose, tilted lime-green eyes, a small nick through one eyebrow, and a choppy copper bob with a thin side braid beneath tall russet wolf ears",
+   "bodyText": "a slender build with a long waist, small high bust and long toned legs, bronzed skin showing through the side lacing, a fluffy russet wolf tail",
+   "heightCm": 166,
+   "clothes": "a sleeveless plum laced-hide jerkin fitted like a second skin, laced open down both sides over bare skin; matching skintight plum hide breeches laced along the outer thighs, a lime-green scarf knotted at the hip, copper-buckled ankle boots and fingerless hide gloves",
+   "clothingSubtype": "skintight laced-hide explorer",
+   "kit": "a large parchment map painted with hills and rivers, one corner chewed away, and a collapsible copper spyglass on a belt loop",
+   "variant": "goat-chewed map",
+   "work": "route-picking for the company: unrolling the map across her knees, then sweeping the horizon with the spyglass",
+   "palette": [
+    [
+     "plum",
+     "#5f2b63"
+    ],
+    [
+     "lime green",
+     "#a8c43c"
+    ],
+    [
+     "copper",
+     "#c8733a"
+    ]
+   ],
+   "pose": "Seated on the edge with one knee drawn up and the other long leg dangling, she leans her weight back on her left palm. Her right hand holds the open map out sideways to a goat that has its corner between its teeth. She tilts her head at the viewer with a sly, delighted half-smile, tail curled beside her.",
+   "shape": "sit",
+   "setting": "In the morning, clear, on the grass roof of the turf inn: green hill, round yellow windows, crooked chimney, one shaggy white goat.",
+   "faces": [
+    "a lazy knowing half-smile, one nicked eyebrow raised, eyes on the viewer",
+    "a wide wolfish grin with one fang showing, eyes sparkling with a dare",
+    "lime eyes narrowed, teeth bared, ears laid flat back",
+    "eyes round and cheeks pink, holding up a map scrap that is almost all bite mark"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--leadership-3",
+   "name": "Bell-Clapper Siege Saint",
+   "twist": "the last officer out of three fallen forts, who kept only the iron clapper of the final alarm bell, and now wakes her company with it, a soft blessing and a filthy joke",
+   "personality": "Calm as still water, kind to everyone and impossible to frighten, with a dry, earthy humour that catches recruits off guard.",
+   "archetypes": [
+    "saint",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a soft oval face with deep brown skin, heavy-lidded amber eyes, a full mouth with a thin old scar through the lower lip, and long wavy cream-white hair, rain-damp, beneath one whole and one torn cream wolf ear",
+   "bodyText": "a curvy build with a full bust, soft waist and wide hips, deep brown skin bare across the whole back, shoulders and one leg, a long pale scar over the right shoulder blade, a thick cream wolf tail",
+   "heightCm": 161,
+   "clothes": "a marigold linen halter bodice, firmly boned in front and tied at the neck, entirely backless to the waist; a low-slung sky-blue wrap skirt slit to the hip on one side, a brick-red braided cord belt, a brass anklet and bare feet",
+   "clothingSubtype": "backless village-saint dress",
+   "kit": "a heavy old iron bell clapper with a brick-red cord grip",
+   "variant": "iron bell clapper",
+   "work": "mustering the fort's company: striking the assembly bell, then beckoning the late ones out with an open hand",
+   "palette": [
+    [
+     "marigold",
+     "#e6a11f"
+    ],
+    [
+     "sky blue",
+     "#7db4d8"
+    ],
+    [
+     "brick red",
+     "#a43b2b"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, her bare back twisting and her weight on one hip, she knocks the iron clapper backhanded against the bell at chest height with her right hand, her left hand steadying the bell's rim. She looks back over her scarred shoulder with a serene smile and one wry raised brow, wet hair clinging to her neck.",
+   "shape": "turn",
+   "setting": "In the afternoon, in rain, in the hut lane: crooked whitewashed huts, bright blue doors, clay pots, a bronze bell on a red striped pole.",
+   "faces": [
+    "a tranquil closed-lip smile, amber eyes steady and warm on the viewer",
+    "a sly broad grin, scarred lip curling, one eyebrow up as if the joke just landed",
+    "smile gone, amber eyes flat and cold, jaw set",
+    "eyes wide and brows high, cheeks flushed, fingers pressed to her lips over a laugh"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--leadership-4",
+   "name": "Headstone-Drill Oak Corporal",
+   "twist": "a drill corporal conditioned by a warlord who is long dead, who was never told to stop, and so dresses the ranks of a graveyard every night and praises each stone for its posture",
+   "personality": "Placid, literal and tremendously strong; smiles the same smile at everything and solves whatever she does not understand by lifting it.",
+   "archetypes": [
+    "dumb muscle",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a smooth, striking long face with pale ivory skin, wide unblinking mint-green eyes, straight dark brows, a fixed pleasant smile, and blunt-fringed black hair to the jaw beneath neat black wolf ears",
+   "bodyText": "a tall slender build with long limbs, a flat toned stomach and wiry, rope-tight arms, ivory skin bare at the shoulders, midriff and thighs, a sleek black wolf tail",
+   "heightCm": 174,
+   "clothes": "a maroon wool bandeau top stiffened with quilting and edged in brass studs, a very short pleated maroon drill kilt over fitted black shorts, a narrow mint-green sash across the hips, brass-buckled greaves over bare legs, one quilted forearm guard and a broad brass collar plate",
+   "clothingSubtype": "skimpy drill-yard kit",
+   "kit": "an enormous oak training greatsword bound with brass bands, and a rusted old helmet",
+   "variant": "oak training greatsword",
+   "work": "drill command: levelling the oak blade to straighten a rank, then tapping each place into line",
+   "palette": [
+    [
+     "maroon",
+     "#561424"
+    ],
+    [
+     "mint green",
+     "#8ccfb2"
+    ],
+    [
+     "brass",
+     "#b88b30"
+    ]
+   ],
+   "pose": "Standing rigidly tall with her boots planted wide and shoulders square, she holds the massive oak sword dead level out to her side in her right hand alone, arm locked straight, every thin muscle corded. Her left arm cradles the rusted helmet against her bare waist. She faces the viewer with a calm, fixed smile and unblinking eyes.",
+   "shape": "power stance",
+   "setting": "At night by lantern, cold, in the graveyard: rows of leaning white headstones, a black iron fence, one huge dark yew, a lantern on a headstone.",
+   "faces": [
+    "the fixed pleasant smile, mint eyes wide and perfectly still on the viewer",
+    "the same smile stretched broader, proud and bright, ears pricked",
+    "smile unchanged but brows lowered, eyes turned hard and empty",
+    "smile slipping crooked, blinking in confusion, cheeks pink, one ear folded over"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--leadership-5",
+   "name": "Whistle-Biting Brawler Lieutenant",
+   "twist": "a lieutenant thrown out of the royal guard for flattening a general who mocked her squad, who blushes at strangers, talks all night with her own crew, and leads every charge fist first",
+   "personality": "Silent and prickly around anyone new, warm and chatty with her soldiers, and swinging before the insult is finished.",
+   "archetypes": [
+    "dandere",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a broad-cheeked, pretty face with light golden skin, shy downturned indigo eyes, a strip of plaster across the nose, flushed cheeks, and a messy high ponytail of ash-brown hair beneath notched ash-brown wolf ears",
+   "bodyText": "a voluptuous build with a very full bust, narrow waist, heavy hips and strong thick thighs, golden skin showing at the deep neckline and through the slashed hose, a bushy ash-brown wolf tail",
+   "heightCm": 172,
+   "clothes": "an orange and indigo mercenary-foot doublet with puffed, slashed sleeves, its front unhooked to a deep neckline over a sturdy cream laced bodice; tight parti-coloured hose slashed at the thighs to bare skin, a wide indigo officer's sash at the waist, and scuffed flat-toed boots",
+   "clothingSubtype": "slashed landsknecht infantry officer, worn open",
+   "kit": "a pair of heavy iron-knuckled gauntlets and a carved bone officer's whistle on an orange cord",
+   "variant": "iron-knuckled gauntlets",
+   "work": "squad command: signing the advance with one raised gauntlet, then hauling a straggler's pack straight",
+   "palette": [
+    [
+     "flame orange",
+     "#de6420"
+    ],
+    [
+     "deep indigo",
+     "#2c3080"
+    ],
+    [
+     "cream",
+     "#f1e2c0"
+    ]
+   ],
+   "pose": "Airborne in a flying punch, front knee driven up and back leg trailing, her whole body stretches behind her right gauntlet as the iron knuckles split a floating wooden spirit mask. Her left fist is cocked tight at her ribs. The bone whistle is clenched in her teeth, cheeks flushed, brows fierce, ponytail and tail streaming.",
+   "shape": "leap",
+   "setting": "At dawn, in blowing dust, in the peak shrine: prayer flags on a summit, totem poles, glowing wisps, one cracking horned wooden spirit mask.",
+   "faces": [
+    "eyes shyly lifted to the viewer, lips pressed around the bone whistle, faint blush",
+    "a cocky lopsided grin, whistle caught between her fangs, cheeks still pink",
+    "a fierce glare, teeth bared, one iron-knuckled fist raised beside her jaw",
+    "scarlet to the ears, eyes huge, whistle falling from her open mouth"
+   ]
+  }
+ ],
+ "tokens": 7980,
+ "secs": 75
+}

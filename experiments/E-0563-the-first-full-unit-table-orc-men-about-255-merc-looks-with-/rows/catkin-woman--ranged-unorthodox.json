@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 waltzing tipsily with an empty keg as her partner (walk or stride); 2 flinging an eyeless porcelain mask backhand (throw or toss); 3 reckless running jump with a trench spade wound back at her hip (leap); 4 lying flat while a lodestone floats her tea cup to her (recline or lie); 5 sweeping a gilded anchor round on its chain (side swing); 6 pressing a clay tablet on her knees, too shy to look up for long (kneel or crouch). No shape repeats and overhead is avoided. With the scenery hidden they are a dance, a cold throw, a rash jump, a lazy trick, a royal claim and a shy devotion."
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--ranged-unorthodox-1",
+   "name": "Empty-Keg Waltzing Cooper",
+   "twist": "a cooper who hurls her own oak kegs at the enemy, refuses on principle to throw one that still has ale in it, and so has to start drinking hours before every battle",
+   "personality": "Merry, loud and warm-hearted; picks up any cause by the second cup and fights for it as if it had always been hers.",
+   "archetypes": [
+    "drunkard",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a round, rosy face with warm tan skin, a wide laughing mouth, a small gap between the front teeth, heavy-lidded amber eyes, tousled copper curls falling out of a green ribbon, and orange tabby cat ears, one tipped sideways",
+   "bodyText": "voluptuous build, a very full bust, soft waist, wide hips and strong round thighs, warm tan skin, bare shoulders, midriff and legs, a thick ringed orange tabby tail",
+   "heightCm": 170,
+   "clothes": "a stiff bottle-green hide half-corset banded with two thin brass hoops like a cask, cut low over deep cleavage, a cream linen shirt slipped off both shoulders and knotted under the bust, very short laced cider-orange breeches, one green stocking up and one rolled down, scuffed buckled ankle shoes",
+   "clothingSubtype": "skimpy tavern cooper",
+   "kit": "a small empty oak keg with brass hoops, a cooper's wooden mallet hung from her belt, a tin cup on a cord",
+   "variant": "hurled oak kegs",
+   "work": "Crafting: she raises casks for the company; knocks a hoop down tight with the mallet, then bends to sniff the bunghole and grins",
+   "palette": [
+    [
+     "bottle green",
+     "#1f5a3c"
+    ],
+    [
+     "cider orange",
+     "#d9772b"
+    ],
+    [
+     "cream linen",
+     "#f0e4c8"
+    ]
+   ],
+   "pose": "Mid-waltz with the empty keg as her partner, she steps wide onto her left foot, right heel kicked up behind her, hips swaying. Her left arm hugs the keg against her side and her right hand holds its rim like a dancer's hand. Her cheek rests on the oak, curls swinging, face flushed and beaming.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in rain, in the bank vault: a domed stone strongroom, a huge round iron door standing open, gold bars in pyramids, a brass coin scale.",
+   "faces": [
+    "Sleepy amber eyes on the viewer, a loose half-smile, cheeks rosy, one ear tipped sideways",
+    "A huge gap-toothed grin, chin up, curls bouncing, both ears high",
+    "Brows slammed down, teeth bared in a shout, cheeks burning red, ears flat back",
+    "Eyes round and suddenly sober, mouth hanging open, ribbon sliding off, ears shot straight up"
+   ]
+  },
+  {
+   "id": "catkin-woman--ranged-unorthodox-2",
+   "name": "Eyeless-Mask Invoice Painter",
+   "twist": "a mask-maker who blinds her enemies by flinging eyeless porcelain masks over their faces, charges by the face, and sits up all night painting each one with the expression its wearer will make at the bill",
+   "personality": "Dry, exact and unmoved by tears or titles; the only thing she has ever apologised for is a brushstroke.",
+   "archetypes": [
+    "heartless sellsword",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a narrow, composed face with cool ivory skin, a straight fine nose, thin arched brows, pale grey eyes with faint tired shadows beneath, a tiny fleck of red paint on one cheekbone, sleek black hair in a tight low knot pinned with a paintbrush, and neat black cat ears",
+   "bodyText": "slender build, long neck, slim waist and long legs, cool ivory skin showing only at the face, a sleek thin black tail",
+   "heightCm": 161,
+   "clothes": "a high-collared cinnabar-red wool coat-dress buttoned to the throat and cut close to the bust, waist and hips, long tight sleeves, split at the back for riding over fitted petrol-blue breeches, thin white kid gloves, a petrol-blue sash wound flat at the waist, tall black boots",
+   "clothingSubtype": "buttoned-up artisan coat-dress",
+   "kit": "a stack of white porcelain masks with iron rims and no eyeholes, each painted with a different expression, a flat hide mask case at her hip, a paintbrush in her hair",
+   "variant": "thrown porcelain masks",
+   "work": "Artistry: she paints masks and shop signs for the company; draws one thin red lip in a single stroke, then turns the mask to the lamp to check its edge",
+   "palette": [
+    [
+     "cinnabar red",
+     "#b5301f"
+    ],
+    [
+     "porcelain white",
+     "#f1ece1"
+    ],
+    [
+     "petrol blue",
+     "#1d4a55"
+    ]
+   ],
+   "pose": "Weight rolled onto her bent front leg, back leg long and straight, she has just sent a mask spinning away with a flat backhand, her right arm stretched out level with her shoulder and fingers open. The white mask hangs in the air beyond them. Her left hand fans three more masks against her ribs. Her face is perfectly bored.",
+   "shape": "throw or toss",
+   "setting": "At night by candlelight, bitterly cold, in the frozen summoning ring: a domed chamber sheathed in pale green ice, black iron candlesticks, cracked frost circles, long icicles.",
+   "faces": [
+    "Level grey eyes, lips closed, one brow a hair higher than the other, ears upright and still",
+    "A thin, certain smirk with narrowed eyes, chin slightly raised, ears angled forward",
+    "A freezing glare, brows drawn straight, jaw set, ears turned back",
+    "Eyes wide, a smear of red paint across her nose, mouth a small stunned o, cheeks pink, ears splayed"
+   ]
+  },
+  {
+   "id": "catkin-woman--ranged-unorthodox-3",
+   "name": "Own-Grave Spade-Hurling Scout",
+   "twist": "an outpost scout who gloomily digs her own grave at every camp to save others the trouble, then flings the spade at the first rustle she hears and has to trudge out after it",
+   "personality": "Mournful for no reason she can name and far too quick off the mark; regrets everything, but only afterwards.",
+   "archetypes": [
+    "shundere",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a long, delicate face with pale, faintly freckled skin, drooping violet eyes, straight low brows, a full downturned mouth, a smudge of earth on the chin, ash-brown hair in a messy chin-length cut, and smoky grey cat ears, the left one notched",
+   "bodyText": "slender build, wiry arms, narrow waist and long lean legs, pale freckled skin at the throat and collarbones, a fluffy smoke-grey tail",
+   "heightCm": 164,
+   "clothes": "a cropped mustard-yellow infantry jacket with storm-violet cuffs and two rows of pewter buttons, worn open at the collar over a chalk-white shirt, snug chalk-white breeches with earth on the knees, buttoned storm-violet gaiters to mid-thigh, worn marching shoes, a soft violet forage cap",
+   "clothingSubtype": "fitted infantry scout",
+   "kit": "a short ash-handled trench spade with a sharpened iron blade, a rolled blanket strapped across her back, a small canteen at the belt",
+   "variant": "thrown trench spade",
+   "work": "Survival: she digs the company's shelters and fire pits; stamps the spade in with one heel, then pats the rim smooth and lies down to test the length",
+   "palette": [
+    [
+     "mustard yellow",
+     "#cc9c2c"
+    ],
+    [
+     "storm violet",
+     "#4a4170"
+    ],
+    [
+     "chalk white",
+     "#dcd9cf"
+    ]
+   ],
+   "pose": "High in a reckless running jump, left knee driven up and right leg trailing, she twists at the waist with the trench spade wound back low beside her right hip, both hands tight on the handle, blade gleaming behind her. Her cap is flying off, jacket flapping, tail streaming. Her sad eyes are wide and her teeth are gritted.",
+   "shape": "leap",
+   "setting": "At dawn, in thin fog, in the scroll spire: a hollow stone tower with a spiral ramp, scrolls packed into wall holes, a round platform on ropes, loose pages in mid-air.",
+   "faces": [
+    "Drooping violet eyes, mouth turned down at one corner, cap askew, ears low",
+    "A crooked, startled-looking grin that shows one fang, brows still sad, ears perking up",
+    "Eyes blazing, teeth gritted, hair in her face, notched ear pinned back",
+    "Mouth wobbling open, brows shot up, cap slipping over one eye, a deep blush, ears flung wide"
+   ]
+  },
+  {
+   "id": "catkin-woman--ranged-unorthodox-4",
+   "name": "Lie-Down Lodestone Doctor",
+   "twist": "a regimental doctor who uses one huge lodestone to pull arrowheads out of patients and armoured knights off their horses, all from twenty paces, because she has never seen a reason to get up",
+   "personality": "Flat-voiced, drowsy and unshockable; says nothing kind, yet every patient wakes with his boots mended and his blanket tucked in.",
+   "archetypes": [
+    "kuudere",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "an oval face with deep golden-brown skin, half-closed pale green eyes, long straight lashes, a broad soft nose, a small beauty mark beside the mouth, thick silver-white hair in one loose side braid, and cream cat ears with dark brown tips",
+   "bodyText": "curvy build, full bust, defined waist and round hips filling the plain dress, golden-brown skin at the face, forearms and calves, a long cream tail with a dark brown tip",
+   "heightCm": 171,
+   "clothes": "a plain powder-blue wool infirmary dress with a square white collar, wooden buttons down the front and sleeves rolled to the elbow, fitted at the bust and waist, hem at mid-calf, a clean white linen apron, a small white kerchief over her hair, soft felt slippers, no metal on her anywhere",
+   "clothingSubtype": "plain infirmary uniform",
+   "kit": "a melon-sized black lodestone bound in rope with a wooden handle, several old arrowheads stuck to it, a small iron tea cup",
+   "variant": "handheld giant lodestone",
+   "work": "Doctor: she treats the company from her cot; lifts the lodestone until an arrowhead slides free, then drops it in a wooden bowl without opening both eyes",
+   "palette": [
+    [
+     "powder blue",
+     "#9fbcd2"
+    ],
+    [
+     "lodestone black",
+     "#2a2a31"
+    ],
+    [
+     "apron white",
+     "#f3f1ea"
+    ]
+   ],
+   "pose": "Stretched on her back with one knee bent up and a slippered foot dangling, her left arm folded behind her head, she lazily holds the lodestone out by its handle in her right hand. The small iron tea cup floats in the air a hand's width from the stone, tilting towards it. She watches it with one eye open, expressionless.",
+   "shape": "recline or lie",
+   "setting": "At dusk, dusty, in the fallen firmament: a collapsed star observatory, great brass meridian bands, split marble wings, silver lens shutters, a fallen marble slab.",
+   "faces": [
+    "Half-closed green eyes, lips flat, braid over one shoulder, ears relaxed outwards",
+    "The smallest sure curl at one corner of the mouth, one brow raised, eyes still half shut",
+    "Eyes fully open for once and ice cold, mouth a hard line, ears turned back",
+    "Arrowheads stuck in her kerchief, eyes wide, lips parted, a dark blush across the nose, ears bolt upright"
+   ]
+  },
+  {
+   "id": "catkin-woman--ranged-unorthodox-5",
+   "name": "Gilded-Anchor Harbour Empress",
+   "twist": "a self-crowned harbour empress who throws a gilded anchor through any flagship she fancies, reels it in, and allows its captain to apologise for not having come to her sooner",
+   "personality": "Languid, magnificent and utterly certain; smiles at men as if she were choosing a pair of gloves.",
+   "archetypes": [
+    "kamidere",
+    "femme fatale"
+   ],
+   "changed": "",
+   "face": "a striking heart-shaped face with rich bronze skin, high cheekbones, long golden eyes lined in black, full plum-painted lips, glossy blue-black hair in heavy waves to the waist, a thin gold circlet, and black cat ears hung with small gold hoops",
+   "bodyText": "voluptuous build, a very full bust, narrow laced waist, broad hips and powerful thighs, strong rounded arms, rich bronze skin at the shoulders, cleavage and outer thighs, a long glossy black tail with a gold band",
+   "heightCm": 172,
+   "clothes": "a deep magenta eel-hide corset bodice laced skin-tight down the front with gold cord, low at the bust, matching eel-hide breeches laced open along the outer thighs, black eel-hide gloves past the elbow, a wide gold chain belt, tall black heeled sea boots",
+   "clothingSubtype": "laced eel-hide sea queen",
+   "kit": "a gilded iron boat anchor as long as her arm on a long black chain, a thin gold circlet",
+   "variant": "chained gilded anchor",
+   "work": "Leadership: she commands the company's boats; points one gloved finger at the berth she wants, then rests a boot on the anchor until it is cleared",
+   "palette": [
+    [
+     "royal magenta",
+     "#a5175f"
+    ],
+    [
+     "anchor gold",
+     "#dba623"
+    ],
+    [
+     "eel black",
+     "#25222d"
+    ]
+   ],
+   "pose": "Planted wide with her weight sunk into her back leg, hips and shoulders twisting, she sweeps the gilded anchor round at waist height on a short length of chain, both gloved hands gripping the links, the spare chain coiled at her boots. Her hair and tail fly out with the turn. Chin high, she smiles slowly through lowered lashes.",
+   "shape": "side swing",
+   "setting": "At noon, dusty, in the lane of chained masts: a floating timber fort in a bay, derelict masts with angled stays, green copper chain shoes, cream strand screens.",
+   "faces": [
+    "Golden eyes looking down her nose, plum lips closed in a faint knowing smile, ears poised",
+    "A slow, dazzling grin with one fang showing, head tilted, hoops swinging at her ears",
+    "Eyes narrowed to gold slits, upper lip curled, ears flat, hair falling across one cheek",
+    "Circlet knocked crooked, golden eyes huge, plum mouth open in outrage, cheeks burning, ears flung sideways"
+   ]
+  },
+  {
+   "id": "catkin-woman--ranged-unorthodox-6",
+   "name": "Every-Word Clay-Tablet Disciple",
+   "twist": "a bashful lore-keeper who presses every word her captain says into clay, coughs included, and hurls the baked tablets at anyone who disobeys one, because throwing is easier than talking to them",
+   "personality": "Hushed, awkward and immovably loyal; hides from the whole camp, then leaves warm bread outside its tents.",
+   "archetypes": [
+    "blind loyalist",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a soft, broad-cheeked face with light olive-beige skin, large downcast hazel eyes, thick dark brows, a short rounded nose, a streak of wet clay on one cheek, long dark brown hair falling over one eye with a blunt heavy fringe, and tortoiseshell cat ears, one black and one ginger",
+   "bodyText": "curvy build, full bust, soft trim waist and wide hips, light olive-beige skin, bare shoulders, back, midriff and one whole thigh, a mottled tortoiseshell tail",
+   "heightCm": 167,
+   "clothes": "a firm lapis-blue wrapped breast-band with a wide sand-coloured collar of flat clay beads, a low-slung lapis hip wrap open up the left thigh over short fitted sand-linen shorts, clay-red cords wound round both forearms, flat rope sandals",
+   "clothingSubtype": "revealing temple scribe",
+   "kit": "a wet clay slab on a small wooden board, a cut reed stylus, a hide satchel of thick red baked clay tablets",
+   "variant": "hurled clay tablets",
+   "work": "Lore: she keeps the captain's sayings; presses a neat row of wedge dents with the reed, then blows the crumbs off and slides the tablet into the kiln",
+   "palette": [
+    [
+     "lapis blue",
+     "#24489c"
+    ],
+    [
+     "baked clay red",
+     "#b4532f"
+    ],
+    [
+     "sand",
+     "#e4d0a4"
+    ]
+   ],
+   "pose": "Kneeling with her hips resting on one heel and the other bare knee raised, she steadies the wet clay slab on that thigh with her left hand and presses the reed stylus into it with her right. Clay coats her fingers, the open satchel leans against her hip. She peeks up from under her fringe, blushing, lips parted.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in light fog, in the drum plain: a flat orange plain, huge upright round red hides laced on hoops, long stretched cords, a row of padded clubs.",
+   "faces": [
+    "One hazel eye peeking past the fringe, lips pressed shyly together, clay on her cheek, ears half lowered",
+    "A bright, proud grin breaking through a blush, fringe pushed aside, both ears up",
+    "Thick brows knotted, both eyes blazing with sudden zeal, teeth set, ears flat back",
+    "Scarlet to the ears, eyes round, mouth a wavering line, clay on her nose, mismatched ears pointing different ways"
+   ]
+  }
+ ],
+ "tokens": 11333,
+ "secs": 104
+}

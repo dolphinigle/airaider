@@ -1,0 +1,303 @@
+{
+ "plan": [
+  "PLAN: 1 staggering along, hugging a headsman's block to her belly (haul carry or drag); 2 sitting on a powder keg with soup and a lit slow match (sit); 3 riding the outside of a swinging cage, offering its open padlock (lean); 4 lounging in a web like a hammock, tying a knot in a grudge cord (recline or lie); 5 marching with huge war bagpipes (walk or stride); 6 holding her bare palm over a candelabrum flame (cast or channel); 7 drowsing on her knees round a bolster hung with beards (kneel or crouch). There are seven different shapes with no overhead and no swing. With the scenery hidden they still read as a clown with a block, a bored woman on a bomb, a sweet gaoler, a knot-tying grudge-keeper, a loud piper, a mock dark empress and a sleeping heiress."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--intimidation-1",
+   "name": "Try-It-For-Size Block Jester",
+   "twist": "a ragged tourney hand who cannot refuse any backer's errand, so she lugs a headsman's block into each champion's tent, asks whether it suits his neck, and puns until he withdraws from the bout",
+   "personality": "Sunny, clownish and endlessly obliging; jokes hardest when she is being used, and apologises to the block when she bumps it.",
+   "archetypes": [
+    "joker",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a heart-shaped elf face with fair, pink-cheeked skin, long ears that tilt outward, round hazel eyes, a gap-free wide grin, a smudge of soot on the nose, messy straw-blonde hair in two loose low braids",
+   "bodyText": "a curvy adult build with a full bust, a soft narrow waist and wide hips; bare arms, midriff and one thigh show through the torn uniform",
+   "heightCm": 176,
+   "clothes": "a threadbare mulberry tourney-hand's livery jacket with both sleeves ripped off and tin buttons missing, hanging open over a laced oat-linen bodice that shows cleavage; patched fitted breeches torn open along the left thigh, a rope belt, scuffed turned-down ankle boots",
+   "clothingSubtype": "ragged tourney livery",
+   "kit": "a squat oak headsman's block with a smooth neck hollow, a small straw-stuffed velvet neck cushion tied to her belt",
+   "variant": "headsman's oak block",
+   "work": "Intimidation: she calls on rival champions before a bout; she sets the block down at their feet, then plumps the little cushion into its hollow",
+   "palette": [
+    [
+     "faded mulberry",
+     "#8a4562"
+    ],
+    [
+     "oat linen",
+     "#d9c7a0"
+    ],
+    [
+     "tin grey",
+     "#8e9498"
+    ]
+   ],
+   "pose": "She staggers forward with the heavy oak block hugged against her belly, both arms wrapped beneath it, knees bowed and back arched away from the weight, one boot lifting. The velvet cushion swings at her belt. Her chin rests on the block's neck hollow, and she grins broadly at the viewer.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in cold air, in the champions' pavilion: black and gold silk walls, a silver bathtub, a bed heaped with wolf furs, laurel crowns on a helmet stand.",
+   "faces": [
+    "bright hazel eyes and a small lopsided smile, one brow already lifted for a joke",
+    "a huge toothy grin, eyes crinkled, braids bouncing",
+    "brows knotted and lips pressed tight, cheeks puffed with unfamiliar anger",
+    "mouth wide open, ears shot straight out, cheeks blazing pink"
+   ]
+  },
+  {
+   "id": "elf-woman--intimidation-2",
+   "name": "Powder-Keg Soup Grumbler",
+   "twist": "a burnt-out siege veteran who settles feuds by sitting down on a powder keg with a lit match and eating her lunch, complaining about the soup until everyone else agrees to terms",
+   "personality": "Blunt, sour and utterly unafraid; she grumbles about everything except dying, and has never failed to turn up for a friend.",
+   "archetypes": [
+    "death seeker",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a strong square-jawed elf face with warm tan skin, long ears with one notched tip, heavy-lidded grey eyes, a thin powder-burn scar across one cheekbone, full downturned lips, blunt chin-length ash-brown hair",
+   "bodyText": "a curvy adult build, heavy-busted with a firm waist and broad round hips; bare upper arms, cleavage and strong bare thighs between the armour plates",
+   "heightCm": 168,
+   "clothes": "a soot-black cropped brigandine studded with brass rivets and cut low over the bust, a single ridged steel pauldron on the left shoulder, a mustard quilted arming skirt split high on both sides over fitted black shorts, hinged steel tassets, knee-high plated greaves over bare thighs",
+   "clothingSubtype": "low-cut brigandine with one pauldron",
+   "kit": "an iron-hooped powder keg, a length of smouldering slow match, a wooden soup bowl with a horn spoon standing in it",
+   "variant": "powder keg and match",
+   "work": "Intimidation: she sits between feuding parties; she rolls the keg into place, then blows the end of the match bright",
+   "palette": [
+    [
+     "soot black",
+     "#2b2726"
+    ],
+    [
+     "dull mustard",
+     "#b58a2a"
+    ],
+    [
+     "brick rose",
+     "#a8604f"
+    ]
+   ],
+   "pose": "She sits slumped on the upright powder keg, knees apart and greaves planted, steaming soup bowl balanced on her left palm against her thigh. Her right hand dangles the smouldering slow match carelessly beside her knee, between two fingers. Her head tips to one side, lip curled, and she stares at the viewer with flat boredom.",
+   "shape": "sit",
+   "setting": "At noon, in thin fog, in the caravan ring: round-topped caravans carved and painted red, green and gold, a central firepit, tethered goats, hanging pans.",
+   "faces": [
+    "half-lidded grey eyes and a flat, downturned mouth",
+    "a crooked, reluctant grin with one eyebrow raised",
+    "jaw jutting, nose wrinkled, teeth bared in a scowl",
+    "eyes suddenly wide, lips puckered, a blush across the scarred cheek"
+   ]
+  },
+  {
+   "id": "elf-woman--intimidation-3",
+   "name": "Honey-Tongued Cage Fitter",
+   "twist": "a brilliant provost's officer who guesses any suspect's height and weight at a glance, sweetly tells him which cage would flatter him, and has already sold his secrets to his rival by supper",
+   "personality": "Dazzlingly clever, charming and false; every compliment is sincere in tone and entered against you afterwards.",
+   "archetypes": [
+    "genius",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a narrow elegant elf face with cool porcelain skin, long fine ears, slanted bright amber eyes, a beauty mark under the left eye, a small sweet smile, sleek wet copper-red hair in a high ponytail",
+   "bodyText": "a slender adult build with a long waist, a modest bust, slim hips and long toned legs; throat, collarbones and a band of bare thigh show",
+   "heightCm": 174,
+   "clothes": "a slate-blue provost officer's jacket cropped at the waist, fitted close with cream frogging and unbuttoned to the breastbone over a cream silk chemise, a short pleated coral half-cape pinned at one shoulder, tight cream riding shorts, tall black cuffed boots that leave the upper thighs bare",
+   "clothingSubtype": "cropped provost officer's dress",
+   "kit": "a heavy open iron padlock, a ring-headed key on a coral ribbon round her neck",
+   "variant": "great iron padlock",
+   "work": "Intimidation: she fits cages for suspects in front of them; she swings each cage by her own weight, then snaps its padlock shut",
+   "palette": [
+    [
+     "wet slate blue",
+     "#4a5f78"
+    ],
+    [
+     "coral",
+     "#e2705a"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "She rides the outside of a swinging iron birdcage, left hand gripping a bar, left boot on its bottom rim, her whole slim body leaning far out at a slant with the right leg trailing free. Her right hand offers the open padlock toward the viewer on her upturned palm. She smiles sweetly, head tilted.",
+   "shape": "lean",
+   "setting": "At noon, in rain, in the hanging cages: empty iron birdcages big as wardrobes hung from a curved black crane, a deep basin floored with red gravel.",
+   "faces": [
+    "a soft sweet smile, amber eyes calmly measuring the viewer",
+    "a radiant confident grin, chin lifted, one eye half winking",
+    "the smile gone, eyes narrowed to cold slits, lip curled",
+    "eyes round, mouth a small open oval, wet fringe stuck to a red cheek"
+   ]
+  },
+  {
+   "id": "elf-woman--intimidation-4",
+   "name": "Red-Knot Web Lounger",
+   "twist": "a grudge-keeper who ties a red knot for every slight and a white one for every man she means to marry, and whose debtors pay in a panic without knowing which knot is theirs",
+   "personality": "Silken, patient and exact in revenge; she falls in love by the second meeting and is already choosing the guest list.",
+   "archetypes": [
+    "vengeful",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a mature oval elf face with warm golden-brown skin, long ears pierced with bone rings, deep-set dark green eyes lined in kohl, a strong arched nose, full dark lips, thick black curls falling over one shoulder",
+   "bodyText": "a short, unmistakably grown woman with a curvy build, a heavy bust, a rounded waist and full hips; bare shoulders, belly, back and legs",
+   "heightCm": 163,
+   "clothes": "a blood-red silk breast wrap crossed and knotted at the neck, a low-slung short moss-green hip wrap tied over matching shorts and open along one whole leg, thin red cords wound round one bare thigh, a bone bangle on each wrist, bare feet with a bone anklet",
+   "clothingSubtype": "silk wraps and knotted cord",
+   "kit": "a long knotted grudge cord with red and white knots, a carved bone marlinspike hanging at her hip",
+   "variant": "knotted grudge cord",
+   "work": "Intimidation: she calls in old wrongs; she counts the knots through her fingers, then pulls one tight in front of the debtor",
+   "palette": [
+    [
+     "blood red",
+     "#a31f2b"
+    ],
+    [
+     "moss green",
+     "#5d6b35"
+    ],
+    [
+     "bone white",
+     "#e6dcc3"
+    ]
+   ],
+   "pose": "She lies back in a thick sagging web as if it were a hammock, one bare leg hanging over the edge and the other bent, curls spilling down. The long knotted cord trails across her belly. Her left hand holds it taut, and her right draws a fresh red knot tight beside her cheek. She smiles slowly at the viewer.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in gloom, in the hive village: thick webs between the timber houses, pale egg sacs, dry husks heaped at the well, burrows in the ground.",
+   "faces": [
+    "calm dark green eyes and closed lips, a curl resting on one cheek",
+    "a slow, warm, certain grin as if the wedding date is set",
+    "chin lowered, eyes burning up from under the brows, lips thin",
+    "hands flown to burning cheeks, eyes shining, mouth trembling open"
+   ]
+  },
+  {
+   "id": "elf-woman--intimidation-5",
+   "name": "Paid-To-Stop War Piper",
+   "twist": "a roaring bandswoman who marches up to a stronghold playing the worst bagpipes in the world, names her price for stopping, and adores whoever pays it until the money runs out",
+   "personality": "Loud, merry and shamelessly greedy; hugs every paymaster, loves a brawl, and is sure she plays beautifully.",
+   "archetypes": [
+    "boisterous bruiser",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a lively long elf face with freckled, sun-warmed peach skin, long ears hung with gold coins, sparkling sky-blue eyes, a broad laughing mouth, a slightly crooked nose, short windswept white-blonde hair shaved close above one ear",
+   "bodyText": "a slender, wiry adult build with a small high bust, a flat stomach, narrow hips and long legs; the close uniform shows every line, with bare upper chest and hands",
+   "heightCm": 167,
+   "clothes": "a kingfisher-teal bandswoman's doublet laced tight to the body, saffron braid across the ribs and a deep open neckline, puffed short sleeves slashed with saffron, closely fitted white wool breeches laced up the outer thighs, a wide sash-belt strung with gold coins, polished brown knee boots",
+   "clothingSubtype": "laced military band uniform",
+   "kit": "big war bagpipes with a saffron tartan bag and three carved horn drones, a fat coin pouch on her belt",
+   "variant": "horn-droned war bagpipes",
+   "work": "Intimidation: she plays besieged garrisons into paying; she squeezes the bag under her arm, then shakes the open pouch at them",
+   "palette": [
+    [
+     "kingfisher teal",
+     "#1390a0"
+    ],
+    [
+     "saffron",
+     "#f0a020"
+    ],
+    [
+     "chalk white",
+     "#f2efe6"
+    ]
+   ],
+   "pose": "She marches straight at the viewer in a high, swaggering step, front knee raised and back heel lifting. The fat bagpipe bag is clamped under her left elbow, three horn drones fanned behind her shoulder, both hands fingering the chanter at her waist. The blowpipe has just slipped from her lips, and she laughs with her chin up.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in light ashfall, in the buried colossus: a brass giant half sunk in the dunes, scorch marks, broken clockwork automatons.",
+   "faces": [
+    "bright blue eyes and an easy half-smile, coin earrings hanging still",
+    "an enormous laughing grin, freckled nose scrunched, chin high",
+    "cheeks red, brows slammed down, teeth clenched in a brawler's snarl",
+    "eyes bulging, cheeks puffed out full of air, ears sticking straight up"
+   ]
+  },
+  {
+   "id": "elf-woman--intimidation-6",
+   "name": "Candle-Palmed Empress of Dusk",
+   "twist": "a self-styled Empress of the Last Dusk who proves her dark power by holding her bare palm over a flame, frightens every witness into talking, and secretly just loves how much it stings",
+   "personality": "Grandiose, theatrical and soft-hearted; laughs like a villain, thrills at any hardship, and shares her supper with the people she terrifies.",
+   "archetypes": [
+    "chuunibyou villain",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a sharp-chinned elf face with pale lilac-tinged skin, very long ears, one vivid violet eye and a black silk patch embroidered with a silver eye over the other, thin arched brows, dark plum lips, waist-long straight silver hair with a blunt fringe",
+   "bodyText": "a slender adult build with a graceful long neck, a modest bust, a narrow waist and long slim legs; bare shoulders, sternum, midriff and hips show",
+   "heightCm": 167,
+   "clothes": "a black velvet bodice cut open in a deep narrow window to the navel and held by silver chains, a tall ragged-edged violet collar standing behind the neck, a floor-length violet skirt split to both hips over black velvet shorts, one long black glove on the left arm, thin silver thigh bands, pointed black heeled boots",
+   "clothingSubtype": "villainess velvet court dress",
+   "kit": "a three-branched black iron candelabrum with lit ivory candles",
+   "variant": "black iron candelabrum",
+   "work": "Intimidation: she questions witnesses by candlelight; she lights the three candles, then spreads her bare palm over the middle flame",
+   "palette": [
+    [
+     "dusk violet",
+     "#5b3494"
+    ],
+    [
+     "velvet black",
+     "#17131d"
+    ],
+    [
+     "candle ivory",
+     "#f4e3b5"
+    ]
+   ],
+   "pose": "She stands tall with one hip thrust out and her bare leg sliding through the split skirt. Her gloved left hand holds the black candelabrum at chest height, and her bare right hand spreads, palm down, just above the middle flame, fingers elegantly arched. Her head is thrown back a little, violet eye blazing, lips curved in a delighted villain's smile.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in dusty air, in the feast hall: a castle's long laid table, cold mist, pale drifting lights, toppled candles, frost on stone.",
+   "faces": [
+    "chin raised, violet eye cool and grand, plum lips closed",
+    "a wide wicked grin, two fingers framing the silver-stitched patch",
+    "brow creased, eye blazing, teeth bared behind curled lips",
+    "patch slipped askew over two matching violet eyes, cheeks scarlet, mouth agape"
+   ]
+  },
+  {
+   "id": "elf-woman--intimidation-7",
+   "name": "Beard-Bolster Sleeping Heiress",
+   "twist": "a pampered heiress who naps wherever she pleases, enemy camps included, on a bolster hung with the braided beards of the warlords who woke her",
+   "personality": "Drowsy, regal and unbothered; assumes every door, dish and army will make way for her, and is usually right.",
+   "archetypes": [
+    "nemuidere",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a soft round-cheeked adult elf face with deep bronze skin, long drooping ears capped in gold, sleepy honey-gold eyes with long lashes, a full pouting mouth, a broad low nose, thick rose-pink hair in a loosened crown braid",
+   "bodyText": "a tall, thick adult build with a full bust, a soft waist, very wide hips and heavy strong thighs; bare shoulders, upper back and side-thighs show",
+   "heightCm": 178,
+   "clothes": "a skintight forest-green suede bodice laced in gold down both sides and cut off the shoulders, tight matching suede breeches with laced openings showing skin down the outer thighs, a pearl-pink fur stole slipped to her elbows, gold arm cuffs, soft fur-topped boots",
+   "clothingSubtype": "laced suede with rich fur",
+   "kit": "a long stuffed pearl-pink silk bolster hung with braided red, black and grey beards, a small pair of gold scissors on a belt chain",
+   "variant": "beard-hung silk bolster",
+   "work": "Intimidation: she is sent to nap in a rival's camp; she plumps the bolster before his tent, then snips the gold scissors once at his chin",
+   "palette": [
+    [
+     "forest green",
+     "#1f5a3c"
+    ],
+    [
+     "pearl pink",
+     "#f0bfc4"
+    ],
+    [
+     "old gold",
+     "#c79a3b"
+    ]
+   ],
+   "pose": "She kneels with her heavy thighs apart and hips sunk back on her heels, hugging the tall upright bolster with her left arm, one cheek squashed on its top. Braided beards dangle down its front. Her right hand lazily holds the little gold scissors open beside a black braid. One honey-gold eye has just opened on the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, under a clear sky, in the border wall: a stone wall across a snowy mountain pass, tents in rows, a palisade, company banners, weapon racks.",
+   "faces": [
+    "half-closed honey-gold eyes and a soft pout, braid coming loose",
+    "a lazy, self-satisfied grin, eyes barely open, chin high",
+    "lids low and icy, brows drawn together, lower lip pushed out",
+    "eyes snapped fully open, hair sticking up on one side, mouth gaping, cheeks flushed"
+   ]
+  }
+ ],
+ "tokens": 10471,
+ "secs": 93
+}

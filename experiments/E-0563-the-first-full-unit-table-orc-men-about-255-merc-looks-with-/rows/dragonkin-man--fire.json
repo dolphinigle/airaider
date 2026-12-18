@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--fire-1",
+   "name": "Lava-Curtain Strongbox Smuggler",
+   "twist": "a hired smuggler who hides his clients' treasure behind lava falls where no thief can follow, charges rent by the day, and grows noticeably fonder of each client as the box gets heavier",
+   "personality": "Level, unhurried and honest about his price; warm as a hearth to the rich, merely polite to the poor, and never holds a grudge over a job.",
+   "archetypes": [
+    "mercenary professional",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a handsome dragon head with ink-green scales, a long straight muzzle, heavy-lidded amber eyes, two smooth swept-back bronze horns, a gold ring through one ear-fin and a small knowing smile",
+   "bodyText": "hunk build, tall and broad-shouldered with a deep chest, narrow waist and strong thighs, fully covered in ink-green scales with a pale sand chest; only the head, forearms and tail show",
+   "heightCm": 198,
+   "clothes": "a plain oatmeal wool shirt with the sleeves rolled to the elbow, a dark green buttoned wool waistcoat, straight brown work trousers, a wide belt with a fat gold-brown coin purse, and sturdy scorched boots",
+   "clothingSubtype": "plain smuggler's work clothes",
+   "kit": "a small iron-bound strongbox with a brass lock, a fat coin purse, a ring of rent tags on his belt",
+   "variant": "lava-parting palm",
+   "work": "Roguery: slides a strongbox into a hidden niche; lifts it out again and weighs it in one hand",
+   "palette": [
+    [
+     "ink green",
+     "#1f4a3d"
+    ],
+    [
+     "oatmeal",
+     "#d9c7a3"
+    ],
+    [
+     "dull gold",
+     "#b8892f"
+    ]
+   ],
+   "pose": "Stepping out on his right foot, he holds a glowing sheet of lava aside like a heavy drape with his bare left palm raised high above his head. His right arm clamps the small strongbox against his ribs, his tail trails behind for balance, and he smiles calmly at the viewer, one brow lifted.",
+   "shape": "overhead",
+   "setting": "In the morning, in thin fog, in the Dragonkin home: a fortress carved into a volcano, lava falls, a dark rock ledge.",
+   "faces": [
+    "heavy-lidded calm look, the small knowing smile closed",
+    "a broad warm grin with a gleam of fangs, eyes bright with greed",
+    "flat cold stare, muzzle tight, smoke curling from his nostrils",
+    "eyes popping wide, jaw dropped, ear-fins shot straight out"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fire-2",
+   "name": "Ten-Thousand-Breath White-Fire Champion",
+   "twist": "a proud champion alchemist who has breathed the same single perfect breath of fire ten thousand dawns running, notes the fault in each one, and will duel only someone who has practised anything as long",
+   "personality": "Blazing pride held up by honest labour; scorns talent, reveres practice, and bows deeply to any foe with calloused hands.",
+   "archetypes": [
+    "proud warrior",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a fierce noble dragon head with maroon scales, a strong square muzzle, bright ice-blue eyes, a crown of four short ivory horns and jaw scales bleached white by his own fire",
+   "bodyText": "bara build, massive pectorals, thick arms and sculpted abs pressing through the close-fitted cloth, fully covered in maroon scales with a pale rose throat and chest; only the head, hands and tail show",
+   "heightCm": 195,
+   "clothes": "a sky-blue quilted fighting doublet laced tight down both sides so every muscle shows through, long fitted sleeves with white cuffs, a broad white cloth waist wrap, fitted sky-blue breeches and white-wrapped boots",
+   "clothingSubtype": "body-hugging quilted duellist's doublet",
+   "kit": "a round brass tin of white fire-salts hung at his belt",
+   "variant": "white-hot dragon breath",
+   "work": "Alchemy: grinds white salts in a stone mortar; tips a pinch onto his tongue and tests the flame",
+   "palette": [
+    [
+     "maroon",
+     "#6b1f3a"
+    ],
+    [
+     "sky blue",
+     "#4fa3d9"
+    ],
+    [
+     "salt white",
+     "#f4efe2"
+    ]
+   ],
+   "pose": "Sunk deep in a wide stance with his thighs level, he thrusts his chest and long neck forward and pours a straight, narrow stream of white fire from his open jaws. Both fists are pulled back tight at his waist, his tail is braced on the ground behind him, and his blue eyes blaze.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in light ashfall, in the house of light measures: an open salt observatory, sun-brass sightplates, bent blue sight rods, bleached twin sundials.",
+   "faces": [
+    "chin high, steady proud stare, muzzle firmly closed",
+    "a fierce fanged grin, white sparks between his teeth",
+    "brows slammed down, fangs bared, white fire glowing in his throat",
+    "a puff of smoke escaping his muzzle, eyes round, cheeks puffed"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fire-3",
+   "name": "Blue-Punch Cup-Turner",
+   "twist": "a merry sot who turns the drinking cups for every officer in the army, knows from the orders exactly who is drinking with whom, and is never quite as drunk as the bowl in his hands suggests",
+   "personality": "Rosy, rumpled and everybody's friend; lets men win at dice, lets them talk, and calls in the favour a year later with a hiccup.",
+   "archetypes": [
+    "schemer",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "a jolly dragon head with cherry-pink scales, a short broad muzzle, flushed snout, sly half-closed golden eyes, curled ram-like horns with a brass drinking cup hooked over one tip",
+   "bodyText": "musclegut build, big muscles with a big round belly, heavy arms and thick bare thighs, fully covered in cherry-pink scales with a pale cream chest and belly, nearly all of it on show",
+   "heightCm": 193,
+   "clothes": "a tiny bottle-green velvet vest hanging wide open over his bare chest and belly, very short mustard-yellow cloth breeches tied low under the belly with a tasselled cord, bare legs, and loose folded ankle boots",
+   "clothingSubtype": "skimpy tavern reveller",
+   "kit": "a wide hammered copper punch bowl full of blue-burning spirits, a brass cup on one horn, a small wood-turning gouge tucked in the cord",
+   "variant": "flaming punch bowl",
+   "work": "Crafting: turns a cup on a foot lathe, shavings curling; holds it up and rolls it to check the rim",
+   "palette": [
+    [
+     "cherry pink",
+     "#c2185b"
+    ],
+    [
+     "mustard",
+     "#d9a521"
+    ],
+    [
+     "bottle green",
+     "#1e5c3a"
+    ]
+   ],
+   "pose": "Reeling on his left foot with his right leg kicked out sideways, he flings the copper bowl forward in both hands at chest height, and a wide curling sheet of blue-burning punch flies out of it. His belly sways one way and his tail the other, his grin is sloppy, and his golden eyes are perfectly sharp.",
+   "shape": "throw or toss",
+   "setting": "At night, by lamplight, in the banner loft: hundreds of captured banners, torn silk lions, suns and serpents, burnt edges, a sewing table.",
+   "faces": [
+    "drowsy half-lidded smile, snout flushed, one eye a little too alert",
+    "a huge tipsy grin, fangs showing, cup swinging from his horn",
+    "the smile gone, eyes narrow and cold sober, fangs just showing",
+    "cross-eyed and cheeks bulging, a blue flame hiccuping from his muzzle"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fire-4",
+   "name": "Tail-Candle Goat Father",
+   "twist": "the company's goat-keeper, who warms everybody's supper over the flame on his own tail-tip, scolds them until the bowl is empty, and repays every slight exactly, one stolen spoon for one singed bootlace",
+   "personality": "Gruff, tireless and tender with anything that eats from his hand; keeps count of every wrong and settles it to the last crumb.",
+   "archetypes": [
+    "team mom/dad",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a broad fatherly dragon head with pale sky-blue scales, a blunt wide muzzle, deep brown eyes under heavy brow ridges, one chipped stubby horn and one whole one, and a frill of short fins along the jaw",
+   "bodyText": "musclegut build, big muscles with a big round belly, rounded shoulders and tree-trunk thighs, fully covered in pale sky-blue scales with a cream chest; a deep open collar shows the chest, and his tail ends in a steady candle-like flame",
+   "heightCm": 183,
+   "clothes": "a sleeveless chestnut hide jerkin laced skintight over his chest and belly and open at the collar, ending at the waist, and skintight chestnut laced-hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a marigold neckerchief and soft boots",
+   "clothingSubtype": "skintight laced-hide herdsman",
+   "kit": "a small long-handled tin milk pan, a goat bell on a cord at his hip; a shaggy white pack goat at his side",
+   "variant": "burning tail-tip",
+   "work": "Animal Handling: combs burrs from a goat's coat; tips warm milk into a bowl and holds it steady for her",
+   "palette": [
+    [
+     "pale sky blue",
+     "#8fc7e8"
+    ],
+    [
+     "chestnut",
+     "#6b3a22"
+    ],
+    [
+     "marigold",
+     "#f2a71b"
+    ]
+   ],
+   "pose": "Seated with his knees wide and boots planted, he has curled his tail up beside his right knee, its tip burning like a candle, and holds the tin milk pan over the flame in his right hand. His left arm is wrapped round the neck of the goat leaning on his hip, and he gives the viewer a stern, soft-eyed look.",
+   "shape": "sit",
+   "setting": "At noon, in a storm, in the pillared cistern: mismatched marble columns, black water, a seat-high base carved as an upside-down giant face, hanging oil lanterns.",
+   "faces": [
+    "stern brow, soft brown eyes, muzzle closed in a patient line",
+    "a wide proud fatherly grin, eyes crinkled, jaw frill spread",
+    "heavy brows low, fangs bared, a slow unforgiving glare",
+    "jaw frill bristling, mouth agape, snout flushed deep pink"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fire-5",
+   "name": "Bare-Knuckle Snow-Splitter Smith",
+   "twist": "a smith who forges iron with his bare fists because a hammer keeps all the fun for itself, and who ends battles by melting the ground from under an army while it is still making its speech",
+   "personality": "Quiet, exact and unmoved by begging; only a really good burn or a broken knuckle brings out his delighted smile.",
+   "archetypes": [
+    "masochist",
+    "ruthless pragmatist"
+   ],
+   "changed": "The dealt dusty weather is worded as fine blowing snow, since the place is a frozen pass.",
+   "face": "a lean hard dragon head with deep violet scales, a narrow angular muzzle, pale silver eyes, long straight black horns, and an old burn scar shining across the bridge of his snout",
+   "bodyText": "bara build, huge chest and shoulders, sculpted abs and massive scarred forearms, fully covered in deep violet scales with a pale lilac chest; the whole torso is bare, with ember-orange light glowing between the scales of his fists",
+   "heightCm": 189,
+   "clothes": "a bare chest crossed by two scarlet hide straps meeting at an iron ring, loose iron-grey trousers slit open down the outside of both thighs and tied with scarlet cord, a wide iron-studded belt, and bare clawed feet",
+   "clothingSubtype": "bare-chested smith with a strap harness",
+   "kit": "nothing in his hands; a pair of short iron tongs hung at the back of his belt",
+   "variant": "ground-splitting fire fist",
+   "work": "Smithing: punches a glowing bar flat on the anvil with bare knuckles; turns it over and shakes out his hand with a smile",
+   "palette": [
+    [
+     "deep violet",
+     "#3d2470"
+    ],
+    [
+     "scarlet",
+     "#d62b1f"
+    ],
+    [
+     "iron grey",
+     "#8a8d91"
+    ]
+   ],
+   "pose": "Down on his left knee with his right foot planted wide, he has driven his glowing right fist into the snow, and a jagged crack of fire runs forward from his knuckles. His left arm is thrown back, claws spread, his tail whips up behind him, and his scarred face is lifted in a thin, thrilled smile.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in fine blowing snow, in the empty pass: tracks in the snow that end, an empty camp, claw marks, thin mist.",
+   "faces": [
+    "blank, measuring silver stare, muzzle shut",
+    "a sharp delighted grin, fangs showing, eyes alight",
+    "icy glare, jaw locked, ember light between his teeth",
+    "pupils tiny, a startled gasp, violet snout flushed pink"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fire-6",
+   "name": "Fire-Plume Captain's Copycat",
+   "twist": "a dutiful knight who could not afford the crimson plume his captain wears, so he grows one out of living fire, and who was told to mind the captain's lemon tree for a moment three days ago and has not put it down since",
+   "personality": "Earnest, spotless and literal; follows each order to the letter, quotes the captain in the captain's own voice, and blushes when caught at it.",
+   "archetypes": [
+    "by-the-book",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a fresh-faced handsome adult dragon head with apricot scales, a neat tapered muzzle, wide sea-green eyes, small freckle-like copper scales over the snout, and two upright cream horns passing through an open-faced steel helmet",
+   "bodyText": "hunk build, athletic and square-shouldered with a full chest, trim waist and firm thighs, fully covered in apricot scales with a pale cream throat; only the face, hands and tail show beneath the plate",
+   "heightCm": 191,
+   "clothes": "bright polished half-plate with a fluted breastplate, round pauldrons and steel thigh plates over a crimson arming coat cut short at the hip, fitted crimson breeches, tall steel greaves, a short crimson shoulder cape, and an open-faced helmet crested with a tall plume of living flame",
+   "clothingSubtype": "polished half-plate, parade-neat",
+   "kit": "a small lemon tree in a glazed clay pot, a sheathed arming sword at his left hip, the flame-plumed helmet on his head",
+   "variant": "living-fire helmet plume",
+   "work": "Nature: presses soil round a sapling with his thumbs; turns each leaf over and wipes it clean",
+   "palette": [
+    [
+     "apricot",
+     "#f0a878"
+    ],
+    [
+     "polished steel",
+     "#c9d3dc"
+    ],
+    [
+     "captain's crimson",
+     "#a3142a"
+    ]
+   ],
+   "pose": "Planted with his feet wide and his chest puffed out, he props his right fist on his hip and lifts his chin in a borrowed, swaggering pose. His left arm hugs the potted lemon tree carefully against his breastplate, the plume of flame streams back from his helmet, and his tail-tip curls shyly beside his boots.",
+   "shape": "power stance",
+   "setting": "In the afternoon, in clear cold air, in the Catfolk home: a domed oasis city of sandstone, silk awnings, palms.",
+   "faces": [
+    "attentive, correct look, muzzle closed, plume burning evenly",
+    "his captain's swaggering grin, chin up, plume flaring tall",
+    "brows drawn in a strict frown, fangs clenched, plume roaring",
+    "eyes huge, snout flushed red, plume shrunk to a tiny puff"
+   ]
+  }
+ ],
+ "tokens": 10376,
+ "secs": 97
+}

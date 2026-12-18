@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--melee-unorthodox-1",
+   "name": "Ghost-Weary Lantern-Buckler Cook",
+   "twist": "a siege cook who has walked through so many dead cities that ghosts only make him sigh, fights with a lantern built into his buckler, and knocks sense into recruits with the same knuckles that ladle their soup",
+   "personality": "Dry, tired and impossible to startle; looks after every younger fighter with blunt advice, a full bowl and a punch on the arm.",
+   "archetypes": [
+    "jaded",
+    "big brother"
+   ],
+   "changed": "",
+   "face": "a lean grey wolf's head with a long narrow muzzle, heavy-lidded amber eyes with dark smudges beneath, one notched ear, and copper-red hair tied in a short rough tail with loose strands over the brow",
+   "bodyText": "slender furry build, long-limbed and wiry with a narrow waist, ash-grey fur with a pale cream chest and throat, a long brushy tail; only the head, hands, tail and paws show outside the armour",
+   "heightCm": 186,
+   "clothes": "a close-cut verdigris-green brigandine with rows of brass rivets, buckled tight at the waist, over a blackened mail shirt with elbow-length sleeves; a single blackened iron pauldron on the left shoulder, fitted dark wool trousers, splinted iron greaves, a tallow-yellow neckerchief",
+   "clothingSubtype": "riveted brigandine over mail, field cook's touches",
+   "kit": "a round iron lantern-buckler strapped to the left forearm, with a spiked gauntlet and a small lit lantern set in its face; an iron soup ladle tucked through the belt",
+   "variant": "spiked lantern-buckler",
+   "work": "Cooking: skims the fat from a stockpot with his ladle; tastes, sighs and pinches in more salt",
+   "palette": [
+    [
+     "verdigris green",
+     "#4f8f7d"
+    ],
+    [
+     "blackened iron",
+     "#2b2d33"
+    ],
+    [
+     "tallow yellow",
+     "#e3c46a"
+    ]
+   ],
+   "pose": "Driving off his back foot into a long low lunge, he punches the lantern-buckler straight ahead at full reach, spiked knuckles leading and the little lantern burning in its face. His right fist is drawn back tight at his hip, tail streaming level behind him. His eyes are half-lidded, his mouth flat with boredom.",
+   "shape": "thrust or lunge",
+   "setting": "At night, in blowing dust, in the plague city: dead houses with empty windows, drifting pale lights, toppled candles, frost on stone.",
+   "faces": [
+    "heavy-lidded and flat, one brow barely raised, ears relaxed sideways",
+    "a crooked, knowing big-brother grin with one fang showing, eyes warm",
+    "ears pinned back, muzzle wrinkled in a low snarl, tired eyes suddenly sharp",
+    "eyes popped wide for once, ears straight up, jaw slack, hair tail bristling"
+   ]
+  },
+  {
+   "id": "wolfkin-man--melee-unorthodox-2",
+   "name": "Sleeping-Fist Pillow Novice",
+   "twist": "a novice of the Sleeping Fist school who trains harder than anyone, dozes off in every drill, and is still trying to prove to his captain that the dozing is the technique",
+   "personality": "Earnest, eager and permanently drowsy; apologises with a yawn, gets up every time he is knocked down, and wins bargains by nodding off until the other side gives in.",
+   "archetypes": [
+    "earnest rookie",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a broad young-adult wolf's head with a short strong muzzle, sleepy sky-blue eyes, soft upright ears with dark brown tips, a pale blaze between the brows, and smooth short fur on the crown with no hair",
+   "bodyText": "hunk furry build, broad shoulders, full firm chest, defined stomach and strong thighs, sandy-gold fur with a cream chest and belly, a thick tail; bare arms, and the muscles plain under the tight clothing",
+   "heightCm": 182,
+   "clothes": "a sleeveless cobalt-blue training top of cloth wrapped skintight round the chest and waist, tied at the side; skintight chestnut deerhide breeches laced down both outer thighs with slivers of fur showing through; cream linen wraps on the forearms and shins, bare paws",
+   "clothingSubtype": "skintight wrapped fighting-school dress",
+   "kit": "a cobalt-and-cream bolster pillow of thick stitched hide, packed with iron sand, with a braided cord loop at one end",
+   "variant": "iron-sand bolster pillow",
+   "work": "Negotiation: slides a counter-offer across the table with one finger; nods off chin on fist until the price drops",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2f56b0"
+    ],
+    [
+     "cream linen",
+     "#efe3c8"
+    ],
+    [
+     "chestnut hide",
+     "#7a4326"
+    ]
+   ],
+   "pose": "Sprawled on his back, head sunk into the heavy bolster pillow, one knee bent up and the other leg flung out long. His right hand is hooked loosely through the pillow's cord loop, his left lies open on his stomach. Head rolled toward the viewer, he lifts one eyelid, mouth half open in a yawn.",
+   "shape": "recline or lie",
+   "setting": "On a cold morning, at the griffin crag: a jagged red rock spire under a vast dome of iron netting, a nest of branches and cartwheels, shed bronze feathers.",
+   "faces": [
+    "eyes half shut, ears drooping a little, a soft drowsy look",
+    "a bright eager grin with both fangs showing, eyes finally wide awake",
+    "brows knotted and teeth bared in stubborn effort, ears forward",
+    "startled awake, eyes round, fur on one cheek squashed flat, a thread of drool"
+   ]
+  },
+  {
+   "id": "wolfkin-man--melee-unorthodox-3",
+   "name": "Brazier-Guest War-Pipe Schemer",
+   "twist": "a professional houseguest who has talked his way into lords' halls, bandit camps and now a devils' gallery, eats everything, pays for nothing, and leaves with his hosts at war and their silver in his bag",
+   "personality": "Cosy, cheerful and shameless on top, cold arithmetic underneath; he remembers everyone's weak spot and never his own debts.",
+   "archetypes": [
+    "manipulator",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a round-cheeked dark wolf's head with a plump muzzle, narrow pale-gold eyes, a small brass hoop in the left ear, and thick pale-lavender hair swept back in a loose wave to the nape",
+   "bodyText": "chubby furry build, a big soft belly, full cheeks, soft heavy chest and thick thighs with little visible muscle, black-brown fur with a snow-white chest and belly, a fat plumed tail; belly, chest, arms and thighs all bare",
+   "heightCm": 192,
+   "clothes": "a tiny open plum velvet vest that stops above the belly and cannot close over the chest; a snug teal loincloth tied low under the belly with side knots, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; brass bangles on both upper arms, plum cloth wraps round the calves, bare paws",
+   "clothingSubtype": "skimpy rogue's finery",
+   "kit": "an arm-long iron war-pipe with a heavy studded brass bowl and mouthpiece; a small teal pouch tied at the left hip",
+   "variant": "studded iron war-pipe",
+   "work": "Roguery: palms a key while shaking the owner's hand; tips a purse into his pouch and hands it back empty",
+   "palette": [
+    [
+     "plum velvet",
+     "#5b1f52"
+    ],
+    [
+     "peacock teal",
+     "#1f9a9a"
+    ],
+    [
+     "bright brass",
+     "#c9952e"
+    ]
+   ],
+   "pose": "Hip and left elbow propped on a brazier's broad iron rim, ankles crossed and soft belly resting to one side, he leans in to light the long war-pipe. His right hand holds the stem to his lips, its studded bowl dipped toward the coals. He looks up sideways at the viewer with a sly, comfortable smile.",
+   "shape": "lean",
+   "setting": "At dawn, in heavy gloom, in the red depths: low galleries glowing red, hanging chains, charred ground. One waist-high hellfire brazier.",
+   "faces": [
+    "a pleasant, sleepy half-smile, pale eyes quietly measuring",
+    "a wide, cheeky, full-cheeked grin, one brow up, ears tipped forward",
+    "smile gone, eyes cold and narrow, lip lifted off one fang",
+    "caught out, cheeks puffed full, eyes round, ears flat sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-man--melee-unorthodox-4",
+   "name": "Gold-Cloak Flatiron Beau",
+   "twist": "a fashionable tailor who fights with the same two brass coal-irons he presses with, loves his clients exactly as deeply as their purses, and refuses to hit anyone whose coat is truly beautiful",
+   "personality": "Warm, witty and flattering to the rich, tragic about bad seams, and quite sincere in believing beauty ought to be paid in advance.",
+   "archetypes": [
+    "kanedere",
+    "aesthete"
+   ],
+   "changed": "",
+   "face": "an elegant pale wolf's head with a long fine muzzle, violet eyes under arched dark brows, a tiny gold stud in one ear, and glossy wine-dark hair combed to one side and falling to the jaw",
+   "bodyText": "hunk furry build, broad shoulders, strong chest and trim waist filling out a well-cut coat, champagne-gold fur with an ivory chest and throat, a carefully brushed tail; only the head, hands, throat and paws show",
+   "heightCm": 190,
+   "clothes": "a plain, perfectly cut raspberry wool coat, buttoned to the collarbones and ending at the hip, sleeves turned back once; straight dove-grey wool trousers, a dove-grey scarf folded flat at the throat, soft grey felt boots",
+   "clothingSubtype": "plain well-tailored winter wool",
+   "kit": "a pair of heavy brass coal-irons with lidded coal boxes and thick wooden grips; a cloak of cloth of gold; a small pincushion tied to the left wrist",
+   "variant": "paired brass coal-irons",
+   "work": "Tailoring: glides a hot coal-iron down a gold hem; pinches the crease and holds it up to judge the fall",
+   "palette": [
+    [
+     "raspberry wool",
+     "#b3264f"
+    ],
+    [
+     "dove grey",
+     "#a9adb5"
+    ],
+    [
+     "cloth of gold",
+     "#d9a831"
+    ]
+   ],
+   "pose": "Down on one knee over a low board, he leans his weight through his right arm, gliding a brass coal-iron along the hem of the golden cloak spread before him. His left hand draws the cloth taut, fingers neatly splayed. The second iron stands by his knee. Head tilted, he admires the crease with a rapt, tender smile.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in light snowfall, on the mirror ascent: white stations hung beside the ice, mica petals, white felt pennants, hammered reflector horns. One low padded pressing board.",
+   "faces": [
+    "chin slightly raised, cool appraising eyes, a polite trace of a smile",
+    "a dazzling, charming grin, eyes sparkling, hair falling just so",
+    "brows drawn sharply down, nostrils flared, fangs bared in offended fury",
+    "utterly scandalised, one hand at his scarf, mouth open, ears flung back"
+   ]
+  },
+  {
+   "id": "wolfkin-man--melee-unorthodox-5",
+   "name": "Betrothal-Thread Spade Gardener",
+   "twist": "a towering herb-gardener who fights with a monk's spade so he can move small creatures out of harm's way mid-battle, and who has tied a betrothal thread round his own wrist for someone he has met twice",
+   "personality": "Soft-spoken, careful and slow to anger; loves at once and completely, and has already picked the flowers for the wedding.",
+   "archetypes": [
+    "kekkondere",
+    "gentle giant"
+   ],
+   "changed": "",
+   "face": "a massive blunt-muzzled wolf's head with a heavy brow, a scar across the nose, very gentle moss-green eyes, and thick snow-white hair in one loose braid over the shoulder",
+   "bodyText": "bara furry build, enormous shoulders and arms, a huge chest and sculpted abs whose shape shows through the tight cloth, slate-blue fur with a silver-white chest and throat, a heavy tail; head, hands and paws bare",
+   "heightCm": 197,
+   "clothes": "a long-sleeved violet-indigo jersey of fine knitted wool hugging every muscle from throat to waist, with leaf-green embroidery along the collar; close-fitted dark indigo breeches, a broad copper-brown hide belt, matching hide bracers and ankle wraps",
+   "clothingSubtype": "body-hugging knitted gardener's dress",
+   "kit": "a chest-high monk's spade with a broad flat steel blade at one end and a steel crescent at the other; a red betrothal thread round the left wrist; a small live green snake round the neck",
+   "variant": "short monk's spade",
+   "work": "Nature: lifts a seedling out with its whole root-ball on the spade; presses the soil round it with two careful thumbs",
+   "palette": [
+    [
+     "violet indigo",
+     "#4a3f9a"
+    ],
+    [
+     "leaf green",
+     "#5fa043"
+    ],
+    [
+     "copper brown",
+     "#b5653a"
+    ]
+   ],
+   "pose": "Sunk into a wide, rooted stance, he holds the monk's spade slanted across his body, right hand high behind the broad blade, left hand low near the crescent, arms locked against a blow. The little green snake peeks from under his braid. His chin is tucked to shelter it, brows worried, eyes steady and kind.",
+   "shape": "brace or block",
+   "setting": "At dusk, in rain, at the snake shrine: lemon-yellow walls, plaster serpents coiling up every pillar, milk saucers, brass bells, curling incense smoke.",
+   "faces": [
+    "calm and mild, soft green eyes, ears relaxed, the small snake resting at his collar",
+    "a huge, open, lovestruck smile, eyes creased, ears perked high",
+    "heavy brow lowered, jaw set, fangs just showing in a slow deep growl",
+    "completely flustered, eyes round, ears folded flat, braid clutched to his chin"
+   ]
+  },
+  {
+   "id": "wolfkin-man--melee-unorthodox-6",
+   "name": "Kind-Voiced Stirrup-Flail Horsebreaker",
+   "twist": "a courteous horsebreaker who fights with a pair of bronze stirrups on their straps, asks after his enemies' families while he beats them flat, and then looks round for his captain to tell him he was good",
+   "personality": "Friendly, polite and entirely without mercy; will do any terrible thing with a smile for one scratch behind the ears.",
+   "archetypes": [
+    "affably evil",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a handsome jet-black wolf's head with a strong square muzzle, bright ice-blue eyes, a silver-furred chin, tall expressive ears, and short tousled sun-blond hair with longer locks at the front",
+   "bodyText": "bara furry build, massive shoulders, a deep heavy chest, thick arms and hard sculpted abs, jet-black fur with a silver-grey chest and stomach, a big wagging tail; chest, abs, arms and hips bare",
+   "heightCm": 189,
+   "clothes": "a cropped sleeveless saffron felt jacket with a dark shearling collar, hanging wide open off the bare chest; low-slung fitted black-brown hide riding breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a sky-blue cord braided round each upper arm, short dark riding boots",
+   "clothingSubtype": "revealing steppe rider's dress",
+   "kit": "two heavy bronze stirrups, each on a long dark hide strap, one strap wrapped round each fist",
+   "variant": "twin stirrup flails",
+   "work": "Animal Handling: lets a nervous horse breathe his open palm; slides the halter on while murmuring in its ear",
+   "palette": [
+    [
+     "saffron felt",
+     "#e8901e"
+    ],
+    [
+     "black-brown hide",
+     "#2e211c"
+    ],
+    [
+     "sky blue",
+     "#6fb4dc"
+    ]
+   ],
+   "pose": "High in a forward leap, front knee driven up and back leg trailing, his whole body clear of the ground. His right arm whips a bronze stirrup forward at the full length of its taut strap, while his left hand trails the second behind his hip. Jacket flying open, ears up, he beams with warm, delighted courtesy.",
+   "shape": "leap",
+   "setting": "On a stormy afternoon, at the cliff monastery: white and maroon walls on a bare cliff, golden roof finials, rows of brass prayer wheels, a wide stone terrace.",
+   "faces": [
+    "a courteous, attentive little smile, bright eyes a touch too still",
+    "a beaming, praise-hungry grin, ears high, tongue tip just out",
+    "still smiling, but with teeth bared and ice-blue eyes gone flat and murderous",
+    "melting with fluster, ears flopped sideways, eyes huge, hair standing up"
+   ]
+  }
+ ],
+ "tokens": 10329,
+ "secs": 95
+}

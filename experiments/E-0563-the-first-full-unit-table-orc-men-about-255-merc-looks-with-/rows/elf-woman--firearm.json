@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 kneels tipsily, a wine bowl lifted to her brow like a relic, gun across her lap (kneel or crouch); 2 tosses a client his refund underhand while firing from the hip (throw or toss); 3 wedged in mid-air in a wide straddle, shooting downward (brace or block); 4 flat on her belly, chin in palm, firing blue pigment from a rested gun (recline or lie); 5 hooded, shelters a seedling at her breast and fires one-handed (draw or aim); 6 leans back on a bell and bites a pearl to test it, pistol hidden in a fur muff (lean). No shape repeats. With the scenery hidden: a prayer, a refund, a stunt, a lazy painting, a sentence, a greedy secret."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--firearm-1",
+   "name": "Forty-Graces Wine-Bowl Gunner",
+   "twist": "a camp cook who worships the god of the vine, says a full grace over every cup, and has usually prayed forty times by sundown",
+   "personality": "merry, rumpled and utterly sincere; she shares her bowl with anyone, forgives everything, and is never prouder than when she spills a drop and calls it an offering",
+   "archetypes": [
+    "drunkard",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a warm, pretty elf face with golden-tan skin, long ears drooping a little, heavy-lidded hazel eyes, a wine-pink nose and cheeks, a wide soft mouth, and messy chestnut curls slipping out of a loose marigold headscarf",
+   "bodyText": "curvy build with a full bust, a soft narrow waist and broad round hips, every curve clear under close wool; only her face, hands and bare feet show",
+   "heightCm": 167,
+   "clothes": "a plum wool gown knitted close to the body from high neck to ankle with long tight sleeves, a wide marigold sash wound three times under the bust, a string of dried vine leaves round the neck, a loose marigold headscarf, bare feet with brass toe rings",
+   "clothingSubtype": "clinging knitted pilgrim gown",
+   "kit": "a long matchlock with a butt carved from a polished bottle gourd, a wide clay wine bowl, a brass ladle hung from the sash, a small powder gourd",
+   "variant": "gourd-butted matchlock",
+   "work": "Cooking: ladles red wine into a bubbling lamb pot; tastes from the ladle with her eyes turned up in bliss",
+   "palette": [
+    [
+     "vine plum",
+     "#5e2750"
+    ],
+    [
+     "marigold",
+     "#e0992e"
+    ],
+    [
+     "palm green",
+     "#6c7a3a"
+    ]
+   ],
+   "pose": "She kneels upright on both knees, swaying a little to one side, the gourd-butted matchlock lying across her thighs. Both hands lift the wide clay wine bowl to her brow like a relic, elbows out, a thin red trickle running down one wrist. Her flushed face beams beneath it, eyes shining.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in clear cold, at the mudbrick gate: tapering ochre towers bristling with palm poles, a small cobalt door, heaped striped melons, donkey panniers.",
+   "faces": [
+    "heavy-lidded, dreamy half-smile, cheeks wine-pink, headscarf slipping over one ear",
+    "a huge rosy grin, head tipped, one curl stuck to her cheek",
+    "brows drawn hard, jaw set, suddenly sober and burning with conviction",
+    "eyes round, mouth a wobbling O, scarf fallen over one eye, blushing to the ear tips"
+   ]
+  },
+  {
+   "id": "elf-woman--firearm-2",
+   "name": "Refund-First Contract Breaker",
+   "twist": "a hired negotiator who sells both sides the same promise, and always hands the client back his fee, to the last copper, in the moment before she shoots him",
+   "personality": "dry, courteous and patient; she bears no grudges, keeps perfect accounts, and knows what you will say three sentences before you do",
+   "archetypes": [
+    "mercenary professional",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a long, cool elf face with pale ash-beige skin, narrow grey eyes, high flat cheekbones, a thin straight nose, a small mole beside thin lips, and straight iron-brown hair combed flat into a low knot",
+   "bodyText": "slender build, very tall and long-limbed, with narrow hips, a small bust and a long neck, neat and upright under plain wool; only her face and hands show",
+   "heightCm": 180,
+   "clothes": "a plain putty wool doublet buttoned to the throat, straight slate breeches, tall plain black boots, a short waxed slate shoulder cape beaded with rain, one brick-red cord knotted at the left cuff, a flat document case on a belt",
+   "clothingSubtype": "plain hired-company uniform",
+   "kit": "a long flintlock saddle pistol with a wooden shoulder stock fixed to its grip, a drawstring coin purse, a flat hide document case",
+   "variant": "shoulder-stocked saddle pistol",
+   "work": "Negotiation: slides a contract across a table with one finger; turns the quill round to offer it feather first",
+   "palette": [
+    [
+     "putty wool",
+     "#b9ad98"
+    ],
+    [
+     "wet slate",
+     "#46505c"
+    ],
+    [
+     "brick red",
+     "#9c3f2e"
+    ]
+   ],
+   "pose": "Upright with one long leg stepping forward, she tosses a coin purse underhand, her left arm swung out low, the purse just off her fingertips and coppers spilling from its open neck. Her right hand levels the stocked saddle pistol at her hip, flame at the muzzle. Her face is polite and bored.",
+   "shape": "throw or toss",
+   "setting": "At night by lamplight, in rain, in the patchwork camp: crowded tents patched from quilts, sails and old flags, cooking tripods, loaded handcarts, painted clay jugs.",
+   "faces": [
+    "level, unreadable gaze, lips closed, one brow a hair higher than the other",
+    "a thin, assured grin on one side of her mouth, eyes narrowed",
+    "cold flat stare, nostrils tight, jaw locked",
+    "eyes wide, lips parted, a loose strand fallen across her nose, faint pink on the cheekbones"
+   ]
+  },
+  {
+   "id": "elf-woman--firearm-3",
+   "name": "Trick-Shot-Testing Cadet",
+   "twist": "a brand-new gunner who has read of every impossible shot in history and is trying them one by one in real fights, with a tally of bruises to show for it",
+   "personality": "loud, sporty and tireless; she hates being helped up, challenges everyone to everything, and can quote the date of any famous duel",
+   "archetypes": [
+    "earnest rookie",
+    "tomboy"
+   ],
+   "changed": "",
+   "face": "a bright, strong-boned young adult elf face with sun-browned skin, a freckled snub nose with a small scar across it, thick straight brows, big amber eyes, and choppy sand-blonde hair cropped at the jaw",
+   "bodyText": "voluptuous build with a heavy bust, a firm waist, wide hips and powerful full thighs, all pulled tight under her fitted uniform; bare forearms, scraped elbows",
+   "heightCm": 176,
+   "clothes": "a snug teal cadet waistcoat with mustard facings and brass buttons straining over the bust, a white linen shirt with sleeves rolled above the elbow, tight white breeches with one patched knee, brown knee boots, a mustard neckerchief",
+   "clothingSubtype": "fitted infantry cadet uniform",
+   "kit": "a short flintlock escopette with a broad paddle-shaped butt, a cartridge box on a white crossbelt, a small battered book tucked in the belt",
+   "variant": "paddle-butt escopette",
+   "work": "Lore: traces an old battle diagram with a blackened finger; leaps up to act out the shot with a broom",
+   "palette": [
+    [
+     "cadet teal",
+     "#1f8a8c"
+    ],
+    [
+     "mustard",
+     "#d9b23a"
+    ],
+    [
+     "drill white",
+     "#f1ece0"
+    ]
+   ],
+   "pose": "She is wedged high off the ground in a wide straddle, one boot jammed flat out to each side, thighs taut, hips low. Bent forward at the waist, she fires the escopette steeply downward, paddle butt tight in her right shoulder, left hand under the barrel, flame at the muzzle. She grins with clenched teeth.",
+   "shape": "brace or block",
+   "setting": "At noon, in gloom, in the smugglers' caves: stacked crates, plank lean-tos, loot piles, a cookfire. Two tall crate stacks with a gap between them.",
+   "faces": [
+    "chin up, eager steady look, neckerchief askew, a smudge of powder on one cheek",
+    "a broad, toothy, triumphant grin, freckles bunched, hair in her eyes",
+    "thick brows slammed down, teeth bared, cheeks hot",
+    "jaw dropped, eyes huge, hair blown straight back, face black with soot except round the eyes"
+   ]
+  },
+  {
+   "id": "elf-woman--firearm-4",
+   "name": "Belly-Down Pigment-Shot Muralist",
+   "twist": "a highborn painter who finds walking to the wall beneath her, so she loads her long gun with balls of pigment and shoots her murals from wherever she is lying",
+   "personality": "languid, withering and gifted; she yawns through compliments, calls every other painter a whitewasher, and has never once picked up her own cushion",
+   "archetypes": [
+    "snob",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a haughty oval elf face with smooth rose-ivory skin, sleepy violet eyes under fine arched brows, a small upturned nose, a full bored mouth, a smear of blue pigment on one cheekbone, and long apricot hair pinned up with two paintbrushes",
+   "bodyText": "curvy build with a round full bust, a soft dipped waist, round hips and smooth full thighs; bare shoulders, back, midriff and legs, dusted here and there with blue and red pigment",
+   "heightCm": 169,
+   "clothes": "a small boned ultramarine brocade bust bodice tied at the back, very short fitted ultramarine silk shorts, a sheer peach silk hip wrap open down one side, a vermilion cord round one thigh, flat gilded sandals laced to the calf",
+   "clothingSubtype": "skimpy studio silks",
+   "kit": "a very long slim flintlock fowling piece with a painted stock, a short forked gun rest, a flat peach silk cushion, an open tin of coloured pigment balls, two paintbrushes in her hair",
+   "variant": "pigment-ball fowling piece",
+   "work": "Artistry: rolls pigment and gum into a ball between two fingers; fires it and tilts her head at the splash",
+   "palette": [
+    [
+     "ultramarine",
+     "#2b3fb0"
+    ],
+    [
+     "peach silk",
+     "#f2b08c"
+    ],
+    [
+     "vermilion",
+     "#d8432b"
+    ]
+   ],
+   "pose": "Seen from the side, she lies on her belly at full length, elbows on a silk cushion, bare calves raised and crossed behind her. The long fowling piece rests in its low fork before her, right finger on the trigger, a burst of blue powder at the muzzle. Her left palm props her chin; she looks half asleep.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in drifting dust, in the den ruins of a fallen city: broken walls, gnawed bones, claw-marked trees. A broad toppled column, a wall splashed with bright pigment.",
+   "faces": [
+    "half-closed violet eyes, chin lifted, mouth flat with boredom",
+    "a slow, smug, superior grin, one brow arched",
+    "eyes narrowed to slits, lip curled in open contempt",
+    "violet eyes popped wide, blue powder all over her nose, mouth open in outrage, cheeks scarlet"
+   ]
+  },
+  {
+   "id": "elf-woman--firearm-5",
+   "name": "Folded-Sentence Seedling Judge",
+   "twist": "a sworn warden who holds that trampling a seedling deserves death, and is so shy that she passes the condemned a folded note instead of reading the sentence aloud",
+   "personality": "merciless in duty and mortified in conversation; she hides in her hood, leaves potted herbs on sick neighbours' sills, and never doubts a verdict",
+   "archetypes": [
+    "knight templar",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a striking, severe elf face with cool deep-brown skin, large pale green eyes with dark lashes, a sharp narrow chin, full berry-dark lips pressed together, and thick white hair falling in a blunt fringe from a close hood",
+   "bodyText": "voluptuous build with a very full bust, a cinched waist, sweeping hips and thick thighs, every line held by tight laced hide; bare upper chest at a narrow laced opening, bare fingertips",
+   "heightCm": 172,
+   "clothes": "a skintight moss-black hide jerkin laced down the front with berry-red cord, matching skintight hide breeches laced up the outer thighs, a close pointed hood with a short shoulder cowl edged in frost-white fur, fingerless gloves, soft thigh-high boots",
+   "clothingSubtype": "skintight laced warden's hide",
+   "kit": "a one-handed long gun whose stock is one living twist of thorny briar, a small clay pot holding one green seedling, a bundle of folded notes tied in red cord at the belt",
+   "variant": "living-briar long pistol",
+   "work": "Intimidation: holds out a folded note at arm's length; stares at the floor while it is read, gun already cocked",
+   "palette": [
+    [
+     "moss black",
+     "#1f2a22"
+    ],
+    [
+     "berry red",
+     "#8e1f3c"
+    ],
+    [
+     "frost white",
+     "#cfdde0"
+    ]
+   ],
+   "pose": "Body turned three-quarters, weight on her back leg, she curls her left arm round a small clay pot and presses the green seedling safe against her breast. Her right arm stretches straight out and fires the briar-stocked gun, flame at its muzzle. Her chin is tucked into her hood, pale eyes hard.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in light snowfall, at the seed aqueduct: collapsed stone arches, carved sluice faces, hazel trellises, leaf-framed seedbeds.",
+   "faces": [
+    "chin sunk in the hood, pale eyes peering up from under the white fringe, lips tight",
+    "a small, fierce, certain grin, eyes bright in the shadow of the hood",
+    "an icy glare straight ahead, brows level, lips pressed thin",
+    "hood clutched tight round a burning face, eyes enormous, mouth a crooked wavy line"
+   ]
+  },
+  {
+   "id": "elf-woman--firearm-6",
+   "name": "Seven-Times-Betrothed Muff-Pistol Physician",
+   "twist": "a society doctor who cannot say no to a rich patient's proposal, is betrothed to seven of them at once, and slips away at dawn to check whose pearls are real",
+   "personality": "sweet, yielding and breathlessly agreeable; her affection rises and falls with the purse, yet she still sits up all night with any patient who asks",
+   "archetypes": [
+    "kanedere",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a delicate heart-shaped elf face with fair skin and a cool pink blush, wide soft blue eyes, a fine pointed nose, a rosebud mouth, long slim ears hung with mismatched costly earrings, and glossy black hair in a loose side braid threaded with gold",
+   "bodyText": "slender adult build with a long graceful waist, a small high bust, slim hips and very long legs; bare shoulders and back, a deep open neckline, one whole leg bare through the skirt",
+   "heightCm": 174,
+   "clothes": "a rose velvet gown with a boned bodice cut in a deep plunge to the waist, no back, thin gold shoulder chains, a long skirt slit to the hip over short emerald silk drawers, emerald stockings gartered at mid-thigh, heeled velvet shoes, several pearl strands",
+   "clothingSubtype": "revealing ballroom gown",
+   "kit": "a tiny ivory-gripped flintlock pistol kept inside a white fur hand muff on a gold cord, long strands of pearls, a small emerald velvet physician's pouch at the hip",
+   "variant": "ivory muff pistol",
+   "work": "Doctor: takes a pulse with two fingers on the wrist; lets her other hand weigh the patient's gold bracelet",
+   "palette": [
+    [
+     "rose velvet",
+     "#c9607f"
+    ],
+    [
+     "emerald",
+     "#14694f"
+    ],
+    [
+     "pearl",
+     "#efe4d6"
+    ]
+   ],
+   "pose": "She leans back with her bare shoulders and one hip against a great curved bronze side, one long leg crossed over the other through the slit. Her right hand lifts a strand of pearls to her mouth, one pearl between her teeth. Her left hand is sunk in the fur muff at her waist, the little pistol's muzzle peeping out.",
+   "shape": "lean",
+   "setting": "At dawn, in thin fog, in the belfry: open stone arches, three green bronze bells of different sizes, thick striped ropes, rooftops tiny beneath.",
+   "faces": [
+    "soft, obliging smile, head tilted, wide blue eyes fixed sweetly on the viewer",
+    "a dazzling, delighted grin, a pearl strand held up beside her cheek",
+    "delicate brows pinched, rosebud mouth hard, eyes gone cold and counting",
+    "eyes round with panic, pearls tangled over one ear, blushing, mouth caught in a helpless yes"
+   ]
+  }
+ ],
+ "tokens": 10809,
+ "secs": 101
+}

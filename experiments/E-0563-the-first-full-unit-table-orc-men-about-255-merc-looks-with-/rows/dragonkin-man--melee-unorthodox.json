@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 leaps over snow, iron grin-painted fan slashing down, a half-sewn fur coat hugged to his chest (leap). 2 tipsy dowser wanders down wet steps behind his forked rod, which points at the viewer (walk or stride). 3 big-bellied joiner shaves his one-man battering ram with a drawknife (kneel or crouch). 4 trembling burglar cocks back a bolas of three stolen handbells, bluffing (draw or aim). 5 armoured surgeon flings a jointed brass hand on its chain (throw or toss). 6 courteous gardener stands tall, easing off his weighted duelling glove finger by finger (power stance). No shape repeats; sit, lean and side swing, the table's fullest, are avoided, along with overhead and the job's frequent lunge. Without scenery: a hidden kindness, a drunken flirtation, a careful craft, a bluff, a show-off's trick, a polite threat."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--melee-unorthodox-1",
+   "name": "Cherry-Blossom Grin-Fan Tailor",
+   "twist": "a travelling tailor who lost his whole workshop to one winter, hides behind an iron fan painted with a huge grin whenever his own smile slips, and swears the warm coats he sews for everyone are only practice pieces",
+   "personality": "Dazzlingly cheerful, prickly the moment he is thanked, and quietly grieving underneath both.",
+   "archetypes": [
+    "stepford smiler",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a narrow, elegant dragon face with smooth cherry-blossom pink scales, a cream jaw and throat, two slim swept-back ivory horns, small frilled ear-fins, bright leaf-green eyes and a smile a little too wide",
+   "bodyText": "a lean, fully scaled anthro dragon build, long-legged and narrow-waisted with wiry shoulders, cherry-blossom pink scales with a cream chest, a slim whip-like tail; only his head, hands and tail show outside the clothes",
+   "heightCm": 183,
+   "clothes": "a close-fitted forest-green wool coat buttoned to the throat and cut short at the hip, quilted in narrow diamonds that follow his waist, snug cream wool breeches, tall laced brown hide boots, a brass-buckled belt with a red pincushion",
+   "clothingSubtype": "fitted winter tailor's coat",
+   "kit": "an arm-long iron-ribbed folding war fan, its cream leaf painted with one huge toothy red grin; a half-sewn white fur coat; a pincushion and small scissors on the belt",
+   "variant": "iron folding fan",
+   "work": "Tailoring: pins a fur lining along a sleeve, then draws the long thread tight with a flick of the wrist",
+   "palette": [
+    [
+     "cherry-blossom pink",
+     "#f4a3bd"
+    ],
+    [
+     "forest green",
+     "#14532d"
+    ],
+    [
+     "pincushion red",
+     "#c8202f"
+    ]
+   ],
+   "pose": "High in a forward leap, front knee tucked and back leg trailing, tail streaming behind him, he slashes the open iron fan down across his body with his right hand, its painted grin facing out. His left arm hugs the half-sewn white fur coat tightly to his chest. He beams, teeth clenched, eyes wet.",
+   "shape": "leap",
+   "setting": "At noon, in a snowstorm, in the wolfkin home: fur-hung lodges, a great bonfire, snowy pines.",
+   "faces": [
+    "a bright, fixed smile with tired green eyes, chin politely raised",
+    "a dazzling toothy grin, ear-fins flared, head tipped cockily",
+    "the smile gone, brows low and fangs bared, eyes glistening with anger",
+    "cheeks flushed deep rose, mouth open in a spluttering denial, ear-fins sticking straight out"
+   ]
+  },
+  {
+   "id": "dragonkin-man--melee-unorthodox-2",
+   "name": "Papaya Wine-Dowsing Prospector",
+   "twist": "a tipsy mine dowser whose forked rod is meant to find ore but only ever finds wine or the best-looking person nearby, and who goes perfectly steady with it the instant a friend is in danger",
+   "personality": "Slow, warm and shamelessly flirtatious; nothing hurries him except a friend's cry for help.",
+   "archetypes": [
+    "laid-back",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a broad, handsome dragon face with glowing papaya-orange scales, a pale apricot muzzle, two thick ridged horns curling back, heavy-lidded turquoise eyes, a gold ring in one nostril and a lazy, lopsided smile",
+   "bodyText": "a hunk, fully scaled anthro dragon build with wide shoulders, a full chest, defined abs and strong thighs, papaya-orange scales with a pale apricot chest and belly, a thick tail; chest, arms, abs and the outer thighs bare",
+   "heightCm": 188,
+   "clothes": "an open sleeveless violet silk vest hanging off one shoulder, a low-slung violet wrapped loincloth over short fitted trunks, slit high on both thighs, a turquoise bead belt, gold armlets, bare clawed feet",
+   "clothingSubtype": "open silks and wrapped loincloth",
+   "kit": "an arm-long forked dowsing rod of dark hazel bound in iron, with a pointed iron tip; a small round wine flask and a miner's chisel hung from the bead belt",
+   "variant": "iron-tipped dowsing rod",
+   "work": "Mining: sweeps the forked rod slowly along a rock face, then chips out a first lump of ore where it dips",
+   "palette": [
+    [
+     "papaya orange",
+     "#ff7f3f"
+    ],
+    [
+     "royal violet",
+     "#5b2a9d"
+    ],
+    [
+     "turquoise",
+     "#1fb7b0"
+    ]
+   ],
+   "pose": "Ambling loosely down one step, weight sinking onto his bent front leg, back heel lifting and hips swaying, he holds the dowsing rod's two forks in both hands, palms up at waist height. Its iron tip points straight out at the viewer. Head tilted, tail curling, he gives a slow, pleased, half-lidded smile.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in light rain, in the sunken court: crisscross amber sandstone stairs, a green square pool, carved elephants, floating marigolds.",
+   "faces": [
+    "heavy-lidded and relaxed, a faint lopsided smile, a light tipsy flush on the muzzle",
+    "a broad, rakish grin with one brow raised, gold nose ring tilted",
+    "stone-sober, turquoise eyes sharp and level, jaw set and fangs showing",
+    "eyes wide, blushing to the horns, mouth hanging open in a tipsy stammer"
+   ]
+  },
+  {
+   "id": "dragonkin-man--melee-unorthodox-3",
+   "name": "Cornflower-Bellied Polite-Ram Joiner",
+   "twist": "a huge, loving joiner who fights as a one-man battering ram, and who once swore to knock three times before breaking down any door, so every enemy he has ever faced was given time to get ready",
+   "personality": "Hugs everyone, remembers every name, and would sooner lose a battle than break a promise.",
+   "archetypes": [
+    "deredere",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a wide, friendly dragon face with rich royal-blue scales, a cornflower-pale jaw, a blunt square muzzle, short stout bone-coloured horns, one chipped at the tip, round amber eyes and deep smile creases",
+   "bodyText": "a musclegut, fully scaled anthro dragon build, big muscles with a big round belly, massive arms and thighs, royal-blue scales with a cornflower-pale chest and belly, a heavy club-thick tail; chest, belly, arms and legs almost all bare",
+   "heightCm": 197,
+   "clothes": "a crossed tan hide harness with a bone ring at the breastbone, a very short fringed tan hide kilt over fitted hide shorts, riding low beneath the belly, broad hide bracers, rope-tied fur ankle wraps, bare clawed feet",
+   "clothingSubtype": "tribal harness and short kilt",
+   "kit": "a short, thick oak battering ram with a carved boar's head capped in bronze and two rope handles; a two-handled drawknife",
+   "variant": "one-man battering ram",
+   "work": "Crafting: pulls a drawknife down an oak beam in long curls, then runs a palm along it to feel for splinters",
+   "palette": [
+    [
+     "royal blue",
+     "#1f5fe0"
+    ],
+    [
+     "tan hide",
+     "#c98a4b"
+    ],
+    [
+     "cornflower pale",
+     "#b9d0f7"
+    ]
+   ],
+   "pose": "Down on his left knee, right foot planted wide, he bends over the oak ram lying across two low logs and draws the drawknife towards his round belly with both hands, a long pale curl of wood lifting from the blade. Shoulders bunched, tail flat behind him, he looks up with a warm, open smile.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in a rainstorm, in the orcs' home: hide tents, spiked palisades, trampled mud. Two low logs, pale wood shavings.",
+   "faces": [
+    "calm and kindly, amber eyes soft, the smile creases just showing",
+    "a huge, beaming grin with every fang on show, cheeks bunched up",
+    "brows drawn down hard, jaw squared, nostrils flared, a solemn and furious stare",
+    "eyes huge, pale jaw dropped, one big hand clapped to his cheek"
+   ]
+  },
+  {
+   "id": "dragonkin-man--melee-unorthodox-4",
+   "name": "Moth-Brown Three-Bell Bluffer",
+   "twist": "a burglar who stole a village's three warning bells the week before raiders came, and now hurls them at every raider he meets, roaring threats he is far too frightened to keep",
+   "personality": "All thunder until someone steps closer; underneath it, sorry every hour of the day and still turning up.",
+   "archetypes": [
+    "penitent",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a thin, sharp dragon face with dusty moth-brown scales, a pale grey-rose jaw, darker eye-shaped spots above the brows, short notched horns bent slightly outward, and large, anxious pale-gold eyes with shadows under them",
+   "bodyText": "a lean, fully scaled anthro dragon build, rangy and tight-muscled with long arms, moth-brown scales with a pale grey-rose chest, a thin tail; only head, hands and tail show outside the plain clothes",
+   "heightCm": 180,
+   "clothes": "a patched sage-grey homespun tunic belted at the waist, long sleeves tied at the wrists with cord, a short hooded cape of the same cloth with the hood down, loose dark brown wool trousers, soft-soled hide shoes",
+   "clothingSubtype": "plain thief's homespun",
+   "kit": "a bolas of three bronze handbells on braided cords; a small iron candle lantern and a ring of lockpicks on the belt",
+   "variant": "three-bell bolas",
+   "work": "Roguery: feels a lock's pins with two thin picks, then eases the bolt back with his thumb",
+   "palette": [
+    [
+     "moth brown",
+     "#7a5348"
+    ],
+    [
+     "sage grey",
+     "#8d9f86"
+    ],
+    [
+     "bell bronze",
+     "#c58a24"
+    ]
+   ],
+   "pose": "Side-on with knees bent and weight on his back foot, he draws his right arm far back at shoulder height, the three bronze bells stretched out behind his fist on their cords. His left arm points straight ahead, fingers spread. He roars with every fang bared, eyes frightened, tail curled round his own ankle.",
+   "shape": "draw or aim",
+   "setting": "At night, under a clear sky, in the birch cathedral: white birch aisles, golden leaves, hanging ribbons, a mossy altar log. One candle lantern on the log.",
+   "faces": [
+    "guarded and weary, pale-gold eyes lowered at the lids but on the viewer, mouth tight",
+    "a swaggering grin, chin thrust up, one fang caught on his lip",
+    "a full furious snarl, brows knotted, a bead of sweat at the temple",
+    "eyes round as coins, teeth chattering, shoulders jerked up to his jaw"
+   ]
+  },
+  {
+   "id": "dragonkin-man--melee-unorthodox-5",
+   "name": "Lobster-Red Brass-Hand Surgeon",
+   "twist": "a brilliant surgeon who built a jointed brass hand for a duke who lost the war, put it on a chain for the duke who won, and has a price ready for whoever wins next",
+   "personality": "Razor-quick, vain about it, and charmingly loyal to whichever side is ahead this afternoon.",
+   "archetypes": [
+    "genius",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a strong-jawed, sly dragon face with glossy lobster-red scales, a pale peach chin and throat, long straight horns tipped in black, black-rimmed sea-blue eyes, a small brass magnifying lens on a browband and one fang showing in a smirk",
+   "bodyText": "a bara, fully scaled anthro dragon build, very broad shoulders, heavy rounded pecs, sculpted abs and thick thighs, lobster-red scales with a pale peach chest and abs, a powerful tail; the abs, the right shoulder and both upper arms bare",
+   "heightCm": 189,
+   "clothes": "a one-shouldered navy-enamelled lamellar cuirass laced over the chest and left shoulder and ending above the bare abs, fitted white hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow brass-buckled belt, navy-enamelled greaves, short hide boots",
+   "clothingSubtype": "one-shouldered lamellar, bare midriff",
+   "kit": "a life-size jointed brass hand with hooked fingertips on a long thin chain; a brass lens on a browband; a small roll of surgeon's tools at the back of the belt",
+   "variant": "chained brass hand",
+   "work": "Doctor: turns a dislocated wrist between finger and thumb, then pulls it true in one smooth motion",
+   "palette": [
+    [
+     "lobster red",
+     "#d8322a"
+    ],
+    [
+     "navy enamel",
+     "#16264f"
+    ],
+    [
+     "polished brass",
+     "#e0b040"
+    ]
+   ],
+   "pose": "Weight thrown onto his bent left leg, torso twisted and abs taut, he has just flung the brass hand forward, its hooked fingers spread wide near the viewer and the chain running back to his outstretched right palm. His left fist grips the chain's slack at his hip. Tail swung out behind, he smirks, one brow raised.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in thin fog, in the fish hall: old stone arches, crushed ice, silver tuna, red lobsters, a swordfish on hooks, hungry cats.",
+   "faces": [
+    "cool and appraising, one brow lifted, sea-blue eyes measuring the viewer",
+    "a brilliant, self-satisfied grin, head tilted, brass lens glinting on his brow",
+    "eyes narrowed to slits, smirk gone, fangs clenched in cold anger",
+    "lens slipped crooked over one hugely magnified eye, mouth agape, muzzle flushed"
+   ]
+  },
+  {
+   "id": "dragonkin-man--melee-unorthodox-6",
+   "name": "Snowdrop Glove-Slap Gardener",
+   "twist": "a faultlessly polite rose-grower who presses one flower for every insult he receives, then returns each insult with a single slap of a lead-weighted glove and a bow",
+   "personality": "Gracious, soft-spoken and patient; he has never raised his voice or let anything go.",
+   "archetypes": [
+    "vengeful",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a refined, high-browed dragon face with snowdrop-white scales faintly tinted green, emerald scales edging the brow and cheekbones, slender horns curving back like a lyre, cool dark-violet eyes and a small, courteous smile",
+   "bodyText": "a hunk, fully scaled anthro dragon build with square shoulders, a deep chest, a trim waist and firm thighs, snowdrop-white scales with a pale mint chest, a long sleek tail; the throat and a narrow laced strip of chest show",
+   "heightCm": 181,
+   "clothes": "a skintight black-plum laced-hide doublet, open in a narrow laced gap from throat to breastbone and moulded over the chest and waist, matching skintight hide breeches laced up the outer thighs, tall polished black boots, a white linen neckcloth",
+   "clothingSubtype": "laced-hide gentleman's doublet",
+   "kit": "a pair of elbow-long white hide duelling gloves, lead-weighted, with iron-studded knuckles; a small green flower-press book on the belt; a white rose pinned at the breast",
+   "variant": "lead-weighted duelling gloves",
+   "work": "Nature: slits a rose stem with a small hooked knife, then binds the new graft in with soft twine",
+   "palette": [
+    [
+     "snowdrop white",
+     "#dff0d0"
+    ],
+    [
+     "black plum",
+     "#2c1230"
+    ],
+    [
+     "emerald",
+     "#1d8a4e"
+    ]
+   ],
+   "pose": "Standing tall with his boots planted apart and back perfectly straight, he holds his gloved left hand up before his chest and pinches the tip of its middle finger with his right, easing the heavy white glove loose. His chin dips in a slight, courteous nod, violet eyes steady, smile small and cold, tail still.",
+   "shape": "power stance",
+   "setting": "In the morning, in bitter cold, in the captured throne room: battle-scarred hide walls, a throne of broken shields, crowns on spikes, a brazier of green coals.",
+   "faces": [
+    "composed and courteous, chin level, the faintest polite smile",
+    "a poised, confident grin showing just the points of his fangs",
+    "smile vanished, violet eyes icy and unblinking, jaw tight above the neckcloth",
+    "brows shot up, emerald cheekbones flushed, mouth a scandalised round O"
+   ]
+  }
+ ],
+ "tokens": 12315,
+ "secs": 115
+}

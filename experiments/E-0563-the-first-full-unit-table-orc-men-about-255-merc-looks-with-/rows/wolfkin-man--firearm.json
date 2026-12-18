@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--firearm-1",
+   "name": "Ragged Volley-Gun Matinee Hero",
+   "twist": "a penniless touring actor who played a hero general so often that soldiers began to follow him, and who now leads every real charge in the same torn costume, bow included",
+   "personality": "Grand, loud and generous; shoves himself to the front of every danger and expects applause for it.",
+   "archetypes": [
+    "showman",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "a handsome wolf's head with silver-grey fur, a white muzzle, a notched left ear, bright amber eyes and a swept-back mane of copper-red hair, wet at the ends",
+   "bodyText": "hunk furry build, broad shoulders, a full chest and a trim waist under close cloth, silver-grey fur with a white chest showing only at the open collar and through small tears",
+   "heightCm": 183,
+   "clothes": "a body-hugging raspberry velvet stage doublet with tarnished straw-gold braid, torn at both elbows and patched at the ribs; fitted moss-green breeches ripped at one knee; a frayed half-cape; mud-splashed tall boots; a broad hat with one broken plume",
+   "clothingSubtype": "ragged theatre general",
+   "kit": "a seven-barrelled flintlock volley gun with a battered walnut stock, a powder horn on a cord, a shot pouch at the belt",
+   "variant": "seven-barrel volley gun",
+   "work": "Nature: gathers reeds and willow for the camp; slices a bundle of reeds low with a hooked knife, then ties it off with a flourish",
+   "palette": [
+    [
+     "raspberry velvet",
+     "#b03a5b"
+    ],
+    [
+     "tarnished straw gold",
+     "#d9b24a"
+    ],
+    [
+     "moss green",
+     "#4e5b34"
+    ]
+   ],
+   "pose": "He flies forward in a huge leap, front knee driven high, back leg stretched behind, half-cape streaming. His right hand fires the volley gun from his hip, seven tongues of flame bursting from its clustered barrels. His left hand flings his plumed hat out wide. His head is up, copper hair flying, fangs bared in a dazzling stage grin.",
+   "shape": "leap",
+   "setting": "At dusk, in rain, in the ditch: wide muddy ditch below the outer wall, sharpened stakes in the far bank, brown water, reeds, a plank bridge.",
+   "faces": [
+    "chin lifted, one brow raised, a calm leading-man gaze at the viewer",
+    "a blazing showman's grin with every fang showing, ears high",
+    "brows slammed down, teeth bared in a commander's snarl, ears forward",
+    "jaw dropped, ears shot sideways, eyes huge, wet copper hair fallen across his nose"
+   ]
+  },
+  {
+   "id": "wolfkin-man--firearm-2",
+   "name": "Insult-Painting Mortar Bear",
+   "twist": "a steppe painter who paints each insult he receives as a tiny picture on a mortar shell, argues with the picture for a week, then returns it to its owner",
+   "personality": "Dreamy, cheerful and baffling; talks to clouds and teapots, and forgets nothing anyone ever did to him.",
+   "archetypes": [
+    "vengeful",
+    "cloudcuckoolander"
+   ],
+   "changed": "",
+   "face": "a broad, heavy-jawed wolf's head with brindled cinnamon-brown fur, a dark muzzle, thick cheek ruffs, small round ears, pale turquoise eyes set a little dreamily, and a smear of orange paint on the nose",
+   "bodyText": "bear furry build, massive thick arms, a wide heavy chest and a solid round belly, brindled cinnamon fur with a cream chest and belly, nearly all of it bare",
+   "heightCm": 192,
+   "clothes": "a short turquoise silk loincloth edged in bone-white fleece, hung from a wide burnt-orange sash; a tiny open fleece-trimmed vest that leaves chest and belly bare; strings of bone beads; felt wrist wraps; bare paws",
+   "clothingSubtype": "skimpy steppe festival wrestler",
+   "kit": "a stubby brass hand mortar on a short carved wooden stock, a hide sling bag of round painted shells, two paintbrushes tucked in the sash",
+   "variant": "brass hand mortar",
+   "work": "Artistry: paints shells, shields and tent poles; rolls a shell slowly on his palm under a fine brush, then blows the wet paint dry",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa6a0"
+    ],
+    [
+     "bone white fleece",
+     "#efe6d2"
+    ],
+    [
+     "burnt orange",
+     "#d2601a"
+    ]
+   ],
+   "pose": "He is down on his right knee, left foot planted wide, the mortar's wooden butt grounded beside his thigh. His left hand grips the fat brass barrel, tilted steeply up, and his right is clenched at the lock. A round painted shell bursts from the muzzle in a bloom of fire and smoke. He gazes up after it with a blissful, crooked smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in a storm, in the felt tent court: huge round white felt tent, orange lattice frame, smoke ring of dark sky overhead, layered red rugs, silver milk-tree fountain.",
+   "faces": [
+    "a mild, faraway look at the viewer, head tipped, paint on his nose",
+    "a wide, sunny, slightly mad grin, cheeks bunched under his ruffs",
+    "eyes narrowed to cold slits, a slow deep snarl, ears flat",
+    "eyes round as coins, mouth a small circle, a paintbrush stuck in his cheek fur"
+   ]
+  },
+  {
+   "id": "wolfkin-man--firearm-3",
+   "name": "Secret-Catch Royal Gunsmith",
+   "twist": "a court gunsmith who files a hidden catch into every lord's gun so it can never fire at him, and silently mends the palace guards' guns for nothing",
+   "personality": "Cool, blunt and unreadable, with a patient little smile; three moves ahead and kind only when nobody is looking.",
+   "archetypes": [
+    "schemer",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a sleek, narrow-eyed wolf's head with charcoal fur, a paler grey muzzle, tall sharp ears, cold jade-green eyes, and long straight platinum hair tied low over one side of the neck",
+   "bodyText": "bara furry build, huge square pecs, sculpted abs, bulging arms and powerful thighs, charcoal fur with a silver chest showing in the deep laced neckline",
+   "heightCm": 190,
+   "clothes": "a skintight sleeveless ink-violet hide jerkin laced from navel to collarbone and open in a deep V, every muscle drawn beneath it; skintight violet hide breeches laced up the outer thighs; silver-buckled soft boots; a jade silk cord at the throat; fingerless work gloves",
+   "clothingSubtype": "laced-hide court artisan",
+   "kit": "a slim wheellock birding rifle inlaid with white bone, its curled mainspring exposed on the side; a fine iron file; a roll of small gunsmith's tools; a brass-rimmed eyeglass on a cord",
+   "variant": "bone-inlaid birding rifle",
+   "work": "Crafting: builds and tunes locks and stocks; strokes a fine file along a spring, then wipes the filings away with his thumb",
+   "palette": [
+    [
+     "ink violet",
+     "#3b2459"
+    ],
+    [
+     "cool silver",
+     "#c3c9d1"
+    ],
+    [
+     "jade",
+     "#3fa77a"
+    ]
+   ],
+   "pose": "He lounges sideways in his seat like its owner, one knee drawn up, the other leg stretched long. The bone-inlaid rifle lies across his thighs. His left hand pins its lock plate steady and his right draws a fine file along the curled spring, arm flexed. His head stays bent to the work, but his jade eyes are raised, over the faintest smile.",
+   "shape": "sit",
+   "setting": "In the morning, in the cold, in the throne room: long palace hall of white and gold marble, a winged throne, malachite urns, tall candle trees. Gunsmith's tools on the throne seat.",
+   "faces": [
+    "a flat, cool, level stare, mouth closed, nothing given away",
+    "a slow, knowing half-grin with one fang showing, eyes half-lidded",
+    "jade eyes hard as glass, lip curled off the fangs, brows drawn tight",
+    "ears pinned sideways, eyes wide, the brass eyeglass slipping down his muzzle"
+   ]
+  },
+  {
+   "id": "wolfkin-man--firearm-4",
+   "name": "Goose-Hugging Unflappable Petroneler",
+   "twist": "a gunner famous across the army for never flinching, who is in fact terrified of everything and keeps guard geese because they panic a moment before he does",
+   "personality": "Drawls like nothing ever mattered while his knees knock; gentle and honest only with his geese.",
+   "archetypes": [
+    "nervous wreck",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a lean, fine-boned wolf's head with russet-red fur, a cream muzzle, very long ears, wide pale-blue eyes with dark rims, and tousled black hair falling over one eye",
+   "bodyText": "slender furry build, long legs, a narrow waist and lean wiry arms, russet-red fur with a cream chest, shown at the throat and the bare upper arms",
+   "heightCm": 187,
+   "clothes": "a slim blackened breastplate and backplate fitted close to the waist, blackened tassets and knee-high greaves, small round shoulder plates over bare upper arms; tight coral hose; a pale-blue silk scarf knotted loose at the throat",
+   "clothingSubtype": "sleek blackened half-plate",
+   "kit": "a petronel with a sharply curved butt, hung on a chest strap; a white guard goose with a coral ribbon round its neck; a powder flask; a pouch of grain",
+   "variant": "curved-butt petronel",
+   "work": "Animal Handling: raises the camp's guard geese; scatters grain in a low arc, then scoops up a straggler and smooths its wings",
+   "palette": [
+    [
+     "blackened iron",
+     "#2a2d33"
+    ],
+    [
+     "coral",
+     "#e8705a"
+    ],
+    [
+     "pale ice blue",
+     "#9cc3d9"
+    ]
+   ],
+   "pose": "He slouches back on his right elbow, hip cocked, ankles crossed, the picture of ease. But his left arm clutches a ruffled white goose tight against his breastplate, his right hand grips his scarf, and his tail is tucked hard between his legs. The petronel hangs muzzle-down on its strap. He wears a lazy half-smile beneath wide, darting eyes and flattened ears.",
+   "shape": "lean",
+   "setting": "At night by lamplight, in thin fog, at the sluice gate: massive rusted iron gates, white jets bursting through the seams, toothed winches, a lion-mouth spout. One oil lantern on a winch.",
+   "faces": [
+    "a bored, half-lidded look, one ear twitching out of line",
+    "a lopsided, easy grin a little too wide, black hair over one eye",
+    "ears flat, fangs bared in a shaky but fierce snarl",
+    "pure panic, pupils tiny, fur on end, jaw hanging, scarf pulled up to his chin"
+   ]
+  },
+  {
+   "id": "wolfkin-man--firearm-5",
+   "name": "Ash-Watch Fatherly Recruit",
+   "twist": "an apothecary who enlisted last week, still loads his gun from a drill book, and already tucks in, feeds and stands every night watch for men with ten campaigns behind them",
+   "personality": "Earnest, steady and stern about dry socks; asks how everything works and forgets to sleep himself.",
+   "archetypes": [
+    "rookie",
+    "daddy"
+   ],
+   "changed": "",
+   "face": "a strong, square-muzzled wolf's head with blue-black fur, tan brows and tan cheeks, upright ears, warm golden eyes with tired creases beneath, and flecks of pale ash on the nose",
+   "bodyText": "hunk furry build, very tall, with wide shoulders, a deep bare chest, defined abs and strong arms, blue-black fur with a tan chest",
+   "heightCm": 196,
+   "clothes": "a short lemon-yellow wool recruit's cape, buttoned at the throat and thrown back off a fully bare chest; a crossed umber bandolier hung with small wooden powder bottles; low-slung cobalt breeches slashed open along the thighs; umber ankle boots, one laced wrong",
+   "clothingSubtype": "bare-chested raw recruit",
+   "kit": "a side-by-side double-barrelled flintlock fowling gun that stands chest-high, a small worn drill book tucked in the belt, a glass vial of green tonic on a cord",
+   "variant": "double-barrelled fowling gun",
+   "work": "Alchemy: mixes gunpowder and cough tonics; grinds saltpetre in slow circles in a stone mortar, then taps the measure level with one claw",
+   "palette": [
+    [
+     "lemon yellow",
+     "#e8c832"
+    ],
+    [
+     "umber",
+     "#5a3a22"
+    ],
+    [
+     "cobalt",
+     "#274c8f"
+    ]
+   ],
+   "pose": "He stands tall and square, boots planted apart, the double-barrelled gun grounded upright between them. His right fist holds the barrels at his waist and his left palm lies cupped over the two muzzles at his breastbone, pale ash gathered on its back. His cape hangs off his bare chest. Chin low, he looks out with tired, tender, watchful golden eyes.",
+   "shape": "power stance",
+   "setting": "At dawn, in falling ash, on the grey shore: a black sea, bone piles, broken grave markers, rusted shields, green grave-light.",
+   "faces": [
+    "a steady, gentle, tired gaze, ears relaxed, ash on his nose",
+    "a broad, warm, proud grin, golden eyes crinkled",
+    "a stern fatherly glower, brows low, lips tight over the fangs",
+    "ears flung back, mouth agape, powder soot puffed all over his muzzle"
+   ]
+  },
+  {
+   "id": "wolfkin-man--firearm-6",
+   "name": "Broth-Critic Truce Broker",
+   "twist": "a naval truce-broker who can talk any two enemies to one table, then despises the food, the chairs and the peace so openly that the fighting starts again",
+   "personality": "Velvet-voiced and charming to your face, sour about everything else; has never finished a meal he approved of.",
+   "archetypes": [
+    "sourpuss",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a regal, heavy-browed wolf's head with snow-white fur, a long straight muzzle, steel-grey eyes, a thin scar across the bridge of the nose, and wavy chestnut hair combed back to the collar",
+   "bodyText": "bara furry build, enormous shoulders, a massive chest, sculpted abs and thick thighs straining the cloth, snow-white fur with a pale-cream chest showing at the open collar",
+   "heightCm": 194,
+   "clothes": "a fitted bottle-green naval officer's short jacket with scarlet cuffs and two rows of brass buttons, the top ones undone over a cream chest; a scarlet waist sash knotted at the hip; tight cream breeches; polished black sea boots",
+   "clothingSubtype": "fitted naval boarding officer",
+   "kit": "a pistol-sword, a straight boarding blade with a flintlock barrel fixed along its side; a wooden bowl of broth; an empty scabbard and a cartridge box on the belt",
+   "variant": "flintlock pistol-sword",
+   "work": "Negotiation: brokers truces and supply prices; slides a purse across the table with two fingers, then taps the offered hand down lower",
+   "palette": [
+    [
+     "bottle green",
+     "#17503a"
+    ],
+    [
+     "warm cream",
+     "#f1e3c0"
+    ],
+    [
+     "scarlet",
+     "#c4262e"
+    ]
+   ],
+   "pose": "In a wide, deep stance he sweeps the pistol-sword in a level backhand cut at waist height, right arm fully extended, the blade blood-streaked and the barrel along it trailing smoke. His left hand holds a wooden bowl of broth out at chest height, perfectly level. His torso twists with the cut, his jacket strains, and his muzzle wrinkles in disgust at the bowl.",
+   "shape": "side swing",
+   "setting": "At noon, clear sky above, in the bone broth pit: sunken round pit lined with stacked ox bones, one huge black cauldron over red coals, giant ribs arching overhead, yellow steam.",
+   "faces": [
+    "a weary, unimpressed look down the long muzzle, one brow lifted",
+    "a smooth, velvety salesman's grin, head tilted, one fang gleaming",
+    "nose wrinkled, fangs bared in open contempt, steel eyes burning",
+    "ears jolted up, eyes bulging, cheeks puffed, broth dripping from his chin fur"
+   ]
+  }
+ ],
+ "tokens": 11164,
+ "secs": 104
+}

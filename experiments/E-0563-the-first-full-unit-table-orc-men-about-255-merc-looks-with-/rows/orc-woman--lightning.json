@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 breakfast grumble on a ladder, glancing back over her bare shoulder, mug boiled by a sparking lockpick (turn). 2 gloomy eel-keeper hunched over her rice ball, a storm-eel round her arm (sit). 3 showy heroine dragging a sheaf of copper storm-spikes by a chest rope, one hand flung out (haul carry or drag). 4 rakish sergeant backhanding a fan of charged coins (throw or toss). 5 composed veteran low behind an open sparking parasol (brace or block). 6 solemn rookie medic catching a bolt in one raised gauntlet (overhead). No shape repeats; the fuller shapes (lean, leap) are avoided. With the scenery hidden they still read as a grumble, a sulky meal, a showman's labour, a debt repaid, a calm defence and a first brave stand. The places and weather of 4 and 5 are swapped."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--lightning-1",
+   "name": "Shanty-Hill Lockpick Matriarch",
+   "twist": "the self-appointed boss of a hill of thieves who grumbles about every one of them from sunrise on, opens any lock with a spark down a copper pick, and quietly splits her own share so no shack goes hungry",
+   "personality": "bossy, contrary and long-winded, with a hard eye for fools and a soft hand with money",
+   "archetypes": [
+    "born leader",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a mature orc face with moss-green skin, short blunt tusks, one capped in copper, a broad nose, heavy-lidded amber eyes, a beauty mark by the mouth, and thick auburn hair piled up and stuck through with copper picks",
+   "bodyText": "curvy build: full bust, soft waist, wide hips and strong round thighs, moss-green skin bare at the shoulders, back, midriff and one leg",
+   "heightCm": 178,
+   "clothes": "a tomato-red off-shoulder bodice laced up an open back and cropped above the navel, a mustard wrap skirt slit to the hip over short dark breeches, a wide turquoise sash knotted at one side, stacked copper bangles, flat sandals tied up the calves",
+   "clothingSubtype": "thief-queen peasant revealing",
+   "kit": "a ring of long copper lockpicks at her hip, one loose copper lockpick, a dented tin mug",
+   "variant": "charged copper lockpicks",
+   "work": "Roguery: opens strongboxes for the company; slides a copper pick into the keyhole, then snaps a spark down it and turns the lock",
+   "palette": [
+    [
+     "tomato red",
+     "#c8402c"
+    ],
+    [
+     "mustard",
+     "#d19a2a"
+    ],
+    [
+     "faded turquoise",
+     "#3aa6a0"
+    ]
+   ],
+   "pose": "Paused with one foot on a ladder's lowest rung, seen from behind and to the side, she twists to look back over her bare shoulder, one eyebrow up and mouth open mid-complaint. Her left hand holds a steaming tin mug; her right dips a copper lockpick into it, small blue sparks crawling down the metal.",
+   "shape": "turn",
+   "setting": "In the morning, clear, in the shanty hill: steep hillside of shacks built from old doors, patches of turquoise paint, crooked ladders, water barrels.",
+   "faces": [
+    "heavy-lidded and unimpressed, one eyebrow raised, lips pursed to one side around her tusks",
+    "a broad knowing grin, copper-capped tusk gleaming, chin lifted, eyes creased with pride",
+    "brows hard down, lower jaw pushed out, tusks bared, a spark snapping in her piled hair",
+    "eyes wide, mouth fallen open, dark green blush, copper picks slipping loose from her hair"
+   ]
+  },
+  {
+   "id": "orc-woman--lightning-2",
+   "name": "Rice-Terrace Storm-Eel Keeper",
+   "twist": "a gloomy eel-keeper who sighs that nothing is worth getting up for, gets up before dawn anyway to eat four breakfasts, and shares her food with no living thing except the storm-eel that fights for her",
+   "personality": "mournful, stubborn and forever hungry, fiercely possessive of both her lunch and her eel",
+   "archetypes": [
+    "glutton",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a young adult orc face with cool grey-green skin, small neat tusks, a rounded jaw, drooping dark pink eyes with smudged shadows beneath, and damp black hair in a blunt fringe and two low loose tails",
+   "bodyText": "athletic build: toned shoulders, firm flat stomach, strong swimmer's thighs, grey-green skin bare and wet at the arms, midriff and legs, faint pale branching scars up the right forearm",
+   "heightCm": 176,
+   "clothes": "a lotus-pink cloth chest wrap tied at the front, very short dark umber wrapped shorts sitting low on the hips, a leaf-green cord belt, a woven straw hat hanging on her back by its cord, bare feet and legs splashed with mud",
+   "clothingSubtype": "paddy-fisher skimpy",
+   "kit": "a live storm-eel as long as her arm, dark with glowing yellow spots, a lidded bamboo eel basket, a large rice ball wrapped in a leaf",
+   "variant": "live storm-eel",
+   "work": "Animal Handling: tends the company's eels and water beasts; tips feed into the bamboo tank, then lifts an eel out with a slow wet hand",
+   "palette": [
+    [
+     "lotus pink",
+     "#e487a6"
+    ],
+    [
+     "leaf green",
+     "#6d9b3a"
+    ],
+    [
+     "wet umber",
+     "#4a3224"
+    ]
+   ],
+   "pose": "Sitting hunched with her bare legs apart and her feet in shallow water, she clutches a big bitten rice ball close to her chest in her left hand, cheek bulging. The storm-eel coils round her outstretched right forearm, tiny yellow arcs between its spots, its head reaching for the rice. She gives it a sad, guarded sidelong look.",
+   "shape": "sit",
+   "setting": "At dawn, in thin fog, in the rice terraces: curving flooded terraces reflecting a pink dawn, narrow mud banks, bright green seedlings. A lidded bamboo basket beside her.",
+   "faces": [
+    "drooping dark pink eyes, mouth turned slightly down, a grain of rice on her cheek",
+    "a rare lopsided grin with one cheek full, small tusks showing, eyes suddenly bright",
+    "sullen glare from under her blunt fringe, jaw set, yellow sparks in the damp hair",
+    "eyes round, cheeks puffed and blushing, hair standing on end with static"
+   ]
+  },
+  {
+   "id": "orc-woman--lightning-3",
+   "name": "Storm-Spike Prophecy Swindler",
+   "twist": "a self-declared Chosen of the Ninth Thunder who stages her own omens, sells frightened towns the copper spikes that will save them, and has told the prophecy so well that she has begun to believe it",
+   "personality": "grandly theatrical on the surface, coolly counting every reaction underneath",
+   "archetypes": [
+    "manipulator",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "an adult orc face with deep emerald skin, slim upturned tusks painted with gold bands, a sharp small nose, narrow violet eyes lined in black, a gold zigzag painted down one cheek, and a swept-up white crest of hair shaved close at the sides",
+   "bodyText": "curvy build, short and powerful: heavy bust, nipped waist, broad hips and thick runner's thighs, emerald skin bare at the arms, upper chest and through laced gaps down both hips",
+   "heightCm": 168,
+   "clothes": "a violet-dyed soft hide bodice laced skintight from navel to bust with a deep open neckline, matching skintight hide breeches laced open down both outer hips, a ragged-edged short black half-cape on one shoulder, gold-painted bracers, black knee boots",
+   "clothingSubtype": "laced-hide stage heroine",
+   "kit": "a thick hauling rope looped across her chest, a lashed sheaf of waist-high copper storm-spikes",
+   "variant": "copper storm-spikes",
+   "work": "Athletics: hauls and plants storm-spikes on roofs and ramparts; drags the sheaf by a chest rope, then climbs one-handed and stamps a spike home",
+   "palette": [
+    [
+     "thunder violet",
+     "#6a2fa0"
+    ],
+    [
+     "prophecy gold",
+     "#f2c230"
+    ],
+    [
+     "soot black",
+     "#1c1720"
+    ]
+   ],
+   "pose": "Straining forward against the rope across her chest, front knee bent and back leg driving, she drags the heavy sheaf of copper storm-spikes over the ground behind her. Her left fist grips the rope at her shoulder; her right hand is flung out toward the viewer, fingers spread, violet sparks between them, with a sweaty, triumphant smirk.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, under gloomy cloud, in the smoke drovers' end: a roadside hovel town, looped cattle-horn rails, red hide canopies, smoked hides.",
+   "faces": [
+    "cool narrow violet eyes, chin tilted, a tiny calculating smile between gold-banded tusks",
+    "a blazing heroic grin, one spread hand framing her eye, violet sparks at the fingertips",
+    "all theatre gone, flat cold stare, lips thin, brows low over the painted zigzag",
+    "mouth agape, white crest frizzed out, violet blush, painted zigzag smeared by a sweat drop"
+   ]
+  },
+  {
+   "id": "orc-woman--lightning-4",
+   "name": "Paid-in-Full Coin Sergeant",
+   "twist": "a rakish pay-sergeant who winks at every handsome soldier in the line, scratches each insult she receives onto a copper coin, and returns it later at the speed of lightning",
+   "personality": "shameless, warm and charming until the day a debt falls due, then precise and merciless",
+   "archetypes": [
+    "lecher",
+    "vengeful"
+   ],
+   "changed": "place and weather traded with lightning-5: a lecher does not belong in a schoolroom, and a hoard of gold suits a fighter who throws coins; the hour is kept",
+   "face": "a handsome adult orc face with warm olive-green skin, strong polished tusks, a square jaw, a scar through the left eyebrow, hooded copper-orange eyes, full lips, and dark brown hair cropped short at the back with a long wave falling over one eye",
+   "bodyText": "athletic build, very tall: wide shoulders, firm bust, hard stomach and long muscular legs, olive-green skin bare at the throat, upper chest and forearms",
+   "heightCm": 185,
+   "clothes": "a plain deep teal wool sergeant's coat, waist length, worn open with the sleeves rolled to the elbow, a buff linen shirt unbuttoned to the breastbone and tucked into fitted buff breeches, a wide brown belt, scuffed tall brown boots",
+   "clothingSubtype": "plain infantry sergeant, half undone",
+   "kit": "a fan of large copper coins, a heavy coin pouch on her belt",
+   "variant": "charged copper coins",
+   "work": "Leadership: runs the pay line and the squad drill; slaps wages into each waiting palm, then points a soldier into rank with two fingers",
+   "palette": [
+    [
+     "deep teal",
+     "#1f5f5b"
+    ],
+    [
+     "buff linen",
+     "#d9c08a"
+    ],
+    [
+     "bright copper",
+     "#b8632f"
+    ]
+   ],
+   "pose": "Side-on with her weight rolled onto her front foot, she whips her right arm backhand across her body at waist height, fingers just opened, five copper coins streaking out in a flat fan joined by crackling blue-white arcs. Her left hand holds the coin pouch at her belt. She smiles slowly, one eye hidden by hair.",
+   "shape": "throw or toss",
+   "setting": "At noon, in dusty air, in the hoard cavern: a great heap of gold, scorched rock, huge claw marks, small kobold huts.",
+   "faces": [
+    "hooded copper-orange eyes, a lazy half smile, a wave of hair over one brow",
+    "a wolfish confident grin with one eyebrow cocked, polished tusks bright",
+    "smile gone, cold level stare, jaw tight, a charged coin held up between two fingers",
+    "caught out, eyes wide, dark blush to the collar, crooked embarrassed grin"
+   ]
+  },
+  {
+   "id": "orc-woman--lightning-5",
+   "name": "Vermilion Parasol Veteran",
+   "twist": "the last survivor of a palace guard, who mends umbrellas with perfect courtesy, pours tea for twelve comrades who are no longer there, and opens her parasol over anyone in danger before she has even woken from the memory",
+   "personality": "soft-spoken, modest and devoted, steady as stone, with moments when her eyes are somewhere else",
+   "archetypes": [
+    "yamato nadeshiko",
+    "haunted veteran"
+   ],
+   "changed": "place and weather traded with lightning-4: the schoolroom suits a gentle protector, and the hoard suits the coin thrower; the hour is kept",
+   "face": "a graceful adult orc face with pale sage-green skin, slender ivory tusks, a long straight nose, calm silver-grey eyes with fine lines beneath, a thin burn scar along the jaw, and very long straight blue-black hair tied low with a vermilion cord",
+   "bodyText": "slender build: long neck, narrow waist, modest bust, gently curved hips and long lean legs, sage-green skin showing at the throat and through high slits along both thighs",
+   "heightCm": 170,
+   "clothes": "a midnight-navy palace guard's dress uniform cut close to the body, high collar with a keyhole opening at the chest, pearl piping and knotted cord fastenings, long fitted sleeves, skirt slit to the hip on both sides over short navy breeches, pearl-white thigh-high stockings, black low boots",
+   "clothingSubtype": "palace guard, body-hugging slit dress",
+   "kit": "a large vermilion oiled-paper parasol with copper ribs and a copper tip",
+   "variant": "copper-ribbed parasol",
+   "work": "Crafting: mends umbrellas, tents and lanterns; bends a new copper rib to shape, then smooths oiled paper over it with her palm",
+   "palette": [
+    [
+     "midnight navy",
+     "#1d2a4d"
+    ],
+    [
+     "pearl white",
+     "#e8e4da"
+    ],
+    [
+     "vermilion",
+     "#d23b2a"
+    ]
+   ],
+   "pose": "Sunk into a low wide stance, one long leg showing through the slit skirt, she braces the open vermilion parasol in front of her like a shield, tilted aside so her face is clear. Her right hand grips the handle, her left palm presses the shaft; lightning runs down the copper ribs and fans off the rim. Her gaze is calm and distant.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, in the cold, in the schoolroom: a low cream-walled room, painted animals round the top, black slates, a stuffed owl, an abacus.",
+   "faces": [
+    "serene silver-grey eyes, head slightly bowed, lips softly closed over slender tusks",
+    "a warm, assured smile, chin up, loose hair lifting lightly with static",
+    "still and severe, eyes hard as steel, brows barely drawn, blue light along her jaw",
+    "eyes stretched wide, lips parted, deep green blush, fingertips raised to her mouth"
+   ]
+  },
+  {
+   "id": "orc-woman--lightning-6",
+   "name": "First-Bolt Field Medic",
+   "twist": "a brand-new company medic who restarts stopped hearts with a charged palm, reports every miracle in three flat words, and practises catching lightning alone in the rain because she once caught it too late",
+   "personality": "blunt, expressionless and relentlessly diligent; her kindness is only ever found afterwards",
+   "archetypes": [
+    "earnest rookie",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a young adult orc face with pale blue-green skin, small straight tusks, high smooth cheekbones, level pale yellow eyes, straight thick brows, freckles of darker green over the nose, and chin-length ash-blonde hair plastered wet to one cheek",
+   "bodyText": "slender build, very tall: long limbs, slim waist, small firm bust, lean thighs, blue-green skin bare at the midriff, upper arms and between hip and knee",
+   "heightCm": 186,
+   "clothes": "light fluted half-plate in pale steel: a short breastplate ending above the bare navel, a single left pauldron, hip plates over snug slate-blue breeches cut short at the thigh, tall steel greaves, a lemon-yellow scarf at the neck, steel gauntlets with copper palms",
+   "clothingSubtype": "light fluted half-plate, bare midriff",
+   "kit": "a pair of copper-palmed steel gauntlets, a small slate-blue medic's satchel strapped at the back of her belt",
+   "variant": "copper-palmed gauntlets",
+   "work": "Doctor: treats the wounded and revives the fallen; warms her copper palms together, then presses them flat to a patient's chest",
+   "palette": [
+    [
+     "pale steel",
+     "#b9c6d0"
+    ],
+    [
+     "lemon yellow",
+     "#e6d94a"
+    ],
+    [
+     "slate blue",
+     "#3f5674"
+    ]
+   ],
+   "pose": "Standing tall on braced legs, she thrusts her right arm straight up, copper palm open, as a jagged white bolt strikes into it and bright veins of light race down the steel to her shoulder. Her left hand clamps her right elbow to hold it steady. Wet hair and yellow scarf whip sideways; her face stays level, teeth just gritted.",
+   "shape": "overhead",
+   "setting": "At dusk, in rain, in the crossroads: bare brown heath, five rutted dirt roads meeting, a signpost with many blank arms, an empty iron gibbet.",
+   "faces": [
+    "level pale yellow eyes, mouth a straight line, wet hair stuck to one cheek",
+    "a small but certain grin, one corner higher, tusks just showing, eyes shining",
+    "brows drawn straight down, teeth set, pale light flickering along the pauldron",
+    "blank face cracked open, eyes huge, teal blush over her freckles, scarf pulled up to her chin"
+   ]
+  }
+ ],
+ "tokens": 9684,
+ "secs": 88
+}

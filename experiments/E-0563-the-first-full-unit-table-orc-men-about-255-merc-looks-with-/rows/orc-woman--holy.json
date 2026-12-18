@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 Offering-chalice glutton pours a stream of gold light out of a cup at arm's length, roast fowl in the other hand = cast or channel. 2 Mosaic thief-saint stretches up on one braced forearm, setting a gold tile = lean. 3 Bully field doctor drives one giant glowing gauntlet forward = thrust or lunge. 4 Shy big-sister beekeeper sits sheltering a candle flame in her palm = sit. 5 Praise-hungry princess-smith dives spear-first through the air = leap. 6 Ragged hoop acrobat, caught sneaking her winnings back, glances over her shoulder = turn. No shape repeats in the group, and none sits among the orc man's six Holy shapes. Turn and thrust are among the table's least used; lean is at 8, kept because the tile-setting needs it. With the scenery hidden: a feast, a craft, a punch, a vigil, a dive, a secret."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--holy-1",
+   "name": "Supper-Blessing Chalice Glutton",
+   "twist": "a cast-out shrine cook who eats at every stranger's table and warms half their beds, pays for all of it in blessings, and whose holy light only pours when she is well fed",
+   "personality": "Bawdy, merry and shameless; owes everyone, apologises to no one, and is generous with everything except coin.",
+   "archetypes": [
+    "freeloader",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a broad, handsome orc face with warm moss-green skin, cheeks and nose always deeply flushed, heavy-lidded amber eyes, full lips around two short gold-capped tusks, a beauty mark by the mouth, long tousled wine-red curls",
+   "bodyText": "voluptuous build: very full bust, soft waist, wide hips and heavy thighs, moss-green skin glowing with warmth, deep cleavage, bare belly and one bare leg showing",
+   "heightCm": 179,
+   "clothes": "a plum velvet bodice, boned and low-cut, laced under the bust and ending above the navel; a saffron silk skirt slung low on the hips and split to the hip on one side over short plum breeches; off-shoulder cream sleeves, a gold belly chain, soft ankle boots",
+   "clothingSubtype": "fallen shrine-feast finery",
+   "kit": "a jewelled gold offering chalice brimming with liquid golden light, a half-eaten roast fowl leg, a small spice pouch on the belly chain",
+   "variant": "jewelled offering chalice",
+   "work": "Cooking: bastes a roast with a dripping brush, then tears off a piece and tastes it with her eyes half shut",
+   "palette": [
+    [
+     "plum velvet",
+     "#6b1f45"
+    ],
+    [
+     "saffron silk",
+     "#e39a24"
+    ],
+    [
+     "shrine cream",
+     "#f0e2c4"
+    ]
+   ],
+   "pose": "Hips cocked and weight on her back leg, bare thigh forward through the split skirt, she holds the chalice out at arm's length in her right hand, tipped forward, a thick ribbon of golden light streaming from its rim. Her left hand keeps the roast fowl leg near her grinning, flushed mouth.",
+   "shape": "cast or channel",
+   "setting": "At night by firelight, in falling ash, in the quarry: a giant face carved from the rock, deserted posts, empty armour, threads of dark light.",
+   "faces": [
+    "flushed cheeks, heavy-lidded amber eyes on the viewer, a lazy knowing half-smile",
+    "flushed and grinning wide, gold-capped tusks gleaming, one eyebrow raised in invitation",
+    "flushed dark, brows down, jaw set and tusks bared, curls fallen across her brow",
+    "flushed to the ears, eyes round, lips in a startled O, curls bouncing loose"
+   ]
+  },
+  {
+   "id": "orc-woman--holy-2",
+   "name": "Gold-Tile Mosaic Pilferer",
+   "twist": "a temple mosaicist who prises gold tiles off rich men's chapels by night and spends every daylight hour setting them into ruined shrines nobody else will mend",
+   "personality": "Wry, quick-fingered and tireless; lies easily about where the gold came from and never about the quality of the work.",
+   "archetypes": [
+    "rogue",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a strong square-jawed orc face with deep pine-green skin, sly hazel eyes, a crooked broken-and-healed nose, one long and one chipped tusk, gold dust on her cheekbones, black hair in a thick coiled braid pinned up with a bone stylus",
+   "bodyText": "voluptuous build: heavy bust, firm rounded arms, broad hips and strong thighs, deep pine-green skin, forearms and throat bare and dusted with plaster",
+   "heightCm": 181,
+   "clothes": "a plain chalk-white guild jacket with a short stand collar, double row of horn buttons strained over the bust, top buttons open, sleeves rolled above the elbow; teal wool breeches fitted at the hip, a broad brown tool belt, plaster-spattered knee boots",
+   "clothingSubtype": "plain temple-works guild uniform",
+   "kit": "a small double-edged mosaic hammer with a glowing gold head, a glowing gold glass tile, a belt pouch full of gold tiles",
+   "variant": "mosaicist's light hammer",
+   "work": "Artistry: splits a gold glass tile with a tap of the hammer, then thumbs the piece into wet plaster",
+   "palette": [
+    [
+     "chalk white",
+     "#e4dfd0"
+    ],
+    [
+     "guild teal",
+     "#1c6a70"
+    ],
+    [
+     "gold tile",
+     "#d8a93c"
+    ]
+   ],
+   "pose": "Stretched up on the toes of one boot, she leans her hammer-hand forearm against the mosaic, the little hammer loose in that fist, while her other thumb presses a glowing gold tile into place above her eye line. Her face turns to the viewer over her raised arm with a sly, satisfied smile.",
+   "shape": "lean",
+   "setting": "In the afternoon, in drifting dust, in the swarmed temple: blackened walls, webs, egg sacs, empty husks. A half-finished gold sun mosaic on the wall.",
+   "faces": [
+    "a level, amused look from sly hazel eyes, lips closed over uneven tusks",
+    "a crooked confident grin, chipped tusk showing, gold dust bright on her cheeks",
+    "eyes narrowed to slits, jaw hard, nose wrinkled in anger",
+    "eyebrows shot up, a guilty open-mouthed smile, a blush under the gold dust"
+   ]
+  },
+  {
+   "id": "orc-woman--holy-3",
+   "name": "Sun-Fist Slap Surgeon",
+   "twist": "a rescue-road field doctor who bullies the dying back to their feet with insults and a glowing slap, and has punched through three closed doors without checking if they were locked",
+   "personality": "Loud, pushy and explosive; mocks every patient, loses none of them, and never waits for the count of three.",
+   "archetypes": [
+    "bully",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a fierce, pretty orc face with bright grass-green skin, thick angled brows, pale yellow eyes, a wide mouth with big upturned tusks, a notch in one ear, a shaved side and a wild swept mane of white-blonde hair",
+   "bodyText": "curvy build: full bust, a nipped waist, round hips and powerful thighs, bright grass-green skin, the left arm, midriff and upper thighs bare",
+   "heightCm": 174,
+   "clothes": "one-sided half-plate in pale brushed steel: a shaped breastplate ending above the navel, one huge layered right pauldron and full arm plates, the left arm bare; burnt-orange quilted short breeches under open hip plates, steel greaves over dark boots, a torn orange scarf",
+   "clothingSubtype": "one-armed half-plate with bare midriff",
+   "kit": "one oversized sun-rayed iron gauntlet on the right fist glowing white-gold between the plates, rolls of linen bandage on the belt",
+   "variant": "giant sun-rayed gauntlet",
+   "work": "Doctor: yanks a dislocated shoulder straight, then slaps a glowing palm on the bruise",
+   "palette": [
+    [
+     "burnt orange",
+     "#c4522a"
+    ],
+    [
+     "pale steel",
+     "#b4b8ba"
+    ],
+    [
+     "boot black",
+     "#2c2830"
+    ]
+   ],
+   "pose": "In a deep lunge, front knee bent hard and back leg driven straight, she slams the huge glowing gauntlet forward at full reach, white-gold light bursting off the knuckles. Her bare left fist is pulled back at her hip, scarf and mane whipping behind, her mouth open in a delighted, tusky snarl.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in wind-blown snow dust, at the avalanche burial chairs: rough wooden seats, snow shovels, ice-packed stretchers, red prayer ties.",
+   "faces": [
+    "chin up, pale yellow eyes looking the viewer over, one corner of the mouth curled in scorn",
+    "a huge cocky grin with both tusks high, brows raised in a dare",
+    "a full snarl, brows crashed together, teeth clenched, veins at the temple",
+    "eyes bulging, cheeks dark with blush, mouth twisted mid-protest, mane on end"
+   ]
+  },
+  {
+   "id": "orc-woman--holy-4",
+   "name": "Beeswax Vigil Sister",
+   "twist": "a towering chapel beekeeper who hides from crowds among her hives, yet pours a candle for every recruit and will sit out any storm so that not one of their flames goes out",
+   "personality": "Calm, teasing and tender with one person at a time; with three or more she runs out of words and looks for the door.",
+   "archetypes": [
+    "onee-san",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a soft oval orc face with muted sage-green skin, drowsy dark brown eyes with long lashes, small neat tusks, a scatter of darker freckles over the nose, very long straight honey-blonde hair, wet and draped over one shoulder",
+   "bodyText": "curvy build: full bust, narrow waist, generous round hips and long thighs, sage-green skin showing in strips through the side lacing and on the bare shoulders",
+   "heightCm": 182,
+   "clothes": "a skintight sleeveless bodice of dark brown hide with a high throat and a keyhole opening over the cleavage, matching tight hide breeches laced from hip to ankle so strips of skin show, an amber silk cord at the waist, long amber gloves with bare fingertips, soft flat boots",
+   "clothingSubtype": "laced-hide beekeeper's skins",
+   "kit": "a shoulder-high brass candle-staff with three thick beeswax candles burning with golden holy flame, a small honey jar at the waist cord",
+   "variant": "three-candle brass staff",
+   "work": "Nature: lifts a dripping comb from a hive with bare fingertips, then brushes the bees off it with a feather",
+   "palette": [
+    [
+     "honey amber",
+     "#db8f1e"
+    ],
+    [
+     "dark hide",
+     "#33211a"
+    ],
+    [
+     "candle wax",
+     "#f2e4ba"
+    ]
+   ],
+   "pose": "Seated with one long leg stretched out and the other drawn in, she hugs the brass candle-staff upright against her shoulder with her left arm. Her right palm curls around the nearest golden flame, its glow showing through her fingers. Wet hair clings to her neck; she gives a small, private, fond smile.",
+   "shape": "sit",
+   "setting": "At noon, in a rainstorm, in the auction yard: a sunken octagon of yellow brick, a raised round block under her, stepped benches, a bronze bell on a post.",
+   "faces": [
+    "drowsy dark eyes, head slightly tilted, a faint patient smile",
+    "a warm teasing grin, eyes crinkled, small tusks just showing",
+    "the smile gone, eyes cold and steady, lips pressed thin",
+    "eyes wide and darting back to the viewer, freckles lost in a deep blush, lips pressed in a wobble"
+   ]
+  },
+  {
+   "id": "orc-woman--holy-5",
+   "name": "Her Radiance the Spear-Smith",
+   "twist": "a runaway orc heiress who forged her own saintly spear and demands to be called Your Radiance, but will hurl herself at an army for one 'well done' from the captain",
+   "personality": "Haughty, spoiled and dazzlingly eager; gives orders to everyone and lives for a pat on the head.",
+   "archetypes": [
+    "inudere",
+    "himedere"
+   ],
+   "changed": "",
+   "face": "a fine-boned orc face with pale mint-green skin, big bright violet eyes, a proud pointed chin, slim polished tusks with tiny rose-gold rings, copper-red hair in two looped braids under a thin rose-gold circlet",
+   "bodyText": "slender build: long legs, a trim waist, a modest bust and toned, wiry smith's arms under close-fitting sleeves, pale mint-green skin at the face and hands only",
+   "heightCm": 170,
+   "clothes": "a high-collared sky-blue brocade doublet fitted close from throat to hip with rose-gold buttons, tight ivory riding breeches, ivory thigh-high boots with rose-gold buckles, a short ivory half-cape pinned at one shoulder",
+   "clothingSubtype": "fitted court riding dress",
+   "kit": "a partisan spear as tall as her shoulder, its broad sun-ray blade of rose gold blazing with white light, a small smithing hammer on the belt",
+   "variant": "sun-ray partisan spear",
+   "work": "Smithing: turns a glowing spearhead on the anvil with tongs, then taps its edge true with quick light hammer blows",
+   "palette": [
+    [
+     "sky brocade",
+     "#6ca9d9"
+    ],
+    [
+     "court ivory",
+     "#f3ecdc"
+    ],
+    [
+     "rose gold",
+     "#c9826a"
+    ]
+   ],
+   "pose": "High in the air in a long dive, front knee tucked and back leg stretched straight behind, she drives the partisan down and forward with both hands, its sun-ray blade trailing a clean streak of white light. Half-cape and looped braids stream back, her chin up, her face beaming with eager pride.",
+   "shape": "leap",
+   "setting": "In the morning, under a clear sky, at the windmill: a short round mill on a grassy hump, four enormous red canvas sails, a spare millstone at the door.",
+   "faces": [
+    "chin lifted, violet eyes expectant, lips set in a regal little pout",
+    "a radiant proud grin, eyes shining, circlet slightly crooked",
+    "brows drawn sharply down, nose up, tusks bared in royal outrage",
+    "eyes huge and sparkling, whole face blushing dark green, mouth open in a flustered squeak"
+   ]
+  },
+  {
+   "id": "orc-woman--holy-6",
+   "name": "Threadbare Halo-Hoop Tumbler",
+   "twist": "a towering street acrobat who believes every sob story she is told, gives her winnings back to the losers in secret, and swears furiously that she only dropped them",
+   "personality": "Prickly, proud and quick to blush; trusts everyone and will fight anyone who calls her kind.",
+   "archetypes": [
+    "tsundere",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a long, elegant orc face with cool blue-green skin, large clear grey eyes, straight dark brows usually in a scowl, slender tusks, a small scar through the lower lip, choppy chin-length lavender-black hair tied up with a frayed pink ribbon",
+   "bodyText": "slender build: very tall and long-limbed, a small firm bust, a flat toned belly, lean dancer's thighs, cool blue-green skin bare at the shoulders, midriff, back and legs",
+   "heightCm": 186,
+   "clothes": "a ragged acrobat's costume: a cropped boned lilac bodice with frayed edges and one strap knotted back together, tiny patched lilac shorts under a torn faded-pink hip scarf open at the front, one laddered pink stocking and one bare leg, linen-wrapped ankles, flat worn slippers",
+   "clothingSubtype": "ragged street-acrobat skimpies",
+   "kit": "a wide hammered-brass hoop glowing with soft golden light, a few ivory gaming counters",
+   "variant": "glowing brass hoop",
+   "work": "Athletics: rolls the hoop along her outstretched arms, then dives through it into a handspring",
+   "palette": [
+    [
+     "faded lilac",
+     "#9c84c6"
+    ],
+    [
+     "washed pink",
+     "#d88ca2"
+    ],
+    [
+     "tarnished brass",
+     "#8e7536"
+    ]
+   ],
+   "pose": "Caught mid-step walking away, bare back to the viewer and weight on her front foot, she twists at the waist to look back over her shoulder. One long arm reaches behind her, fingertips sliding a small stack of ivory counters onto the table; the glowing hoop hangs from her other elbow. She scowls, blushing hard.",
+   "shape": "turn",
+   "setting": "At dusk, fog at the windows, in the gaming room: midnight blue silk walls, round tables in emerald felt, stacks of ivory counters, low fringed oil lamps.",
+   "faces": [
+    "a guarded frown, clear grey eyes on the viewer, lips slightly pursed",
+    "a proud toothy grin breaking through, brows still trying to scowl",
+    "a sharp glare, teeth gritted behind slender tusks, ribbon askew",
+    "blushing to the ears, eyes wide, mouth open in a stammered denial, hair sticking out"
+   ]
+  }
+ ],
+ "tokens": 9867,
+ "secs": 91
+}

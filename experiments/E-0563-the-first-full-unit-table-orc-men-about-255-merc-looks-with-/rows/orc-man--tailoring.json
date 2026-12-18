@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 sprawled on his back in half-mended tent canvas, sipping from a giant thimble (recline or lie); 2 scarred weaver strapped into his own loom, a fruit bat asleep on his chest strap (sit); 3 low fencing lunge, iron ell-rod through a straw dress form (thrust or lunge); 4 silk flung wide, crescent knife in hand (throw or toss); 5 silver-haired gold-thread snob against a standing stone, sizing up the viewer (lean). No shape repeats, all are far under their caps and none is overhead. With the scenery hidden: a tipsy rest, a tender weaver, a fencing lesson, a stage flourish, a cold appraisal."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--tailoring-1",
+   "name": "Thimble-Tippling Tent Patcher",
+   "twist": "a merry tent-mender who drinks from a thimble because he promised to cut down to one cup, and has bought the same bolt of invisible cloth from four different peddlers, sure each time that he can nearly see it",
+   "personality": "Sunny, rumpled and endlessly trusting; tipsy by breakfast, yet his seams never wander.",
+   "archetypes": [
+    "drunkard",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a handsome young adult orc face with warm moss-green skin, a flushed broad nose, short blunt tusks, sleepy honey-coloured eyes, a dimpled chin and tousled chestnut curls falling over a patched headband",
+   "bodyText": "hunk build, broad shoulders, full firm chest, flat defined stomach and strong thighs, moss-green skin, his arms and collarbones bare",
+   "heightCm": 181,
+   "clothes": "a skintight sleeveless jerkin of wine-dark hide laced down both flanks, strips of green skin showing through the lacing, its neck unlaced to mid-chest; tight sand-coloured hide breeches with neat canvas patches on the knees; a patched canvas headband; soft ankle boots, one untied",
+   "clothingSubtype": "laced hide, tipsy camp mender",
+   "kit": "a brass thimble as big as a cup, a sailmaker's palm strapped on one hand, a curved canvas needle trailing thick thread, a round-bellied wine flask",
+   "variant": "sailmaker's palm, curved needle",
+   "work": "tentmaking: shoves the curved needle through doubled canvas with the sailmaker's palm, then hauls the waxed thread tight at arm's length",
+   "palette": [
+    [
+     "wine plum",
+     "#6b2346"
+    ],
+    [
+     "sand canvas",
+     "#d8bf8e"
+    ],
+    [
+     "thimble brass",
+     "#b8862f"
+    ]
+   ],
+   "pose": "Sprawled on his back across a heap of half-mended tent canvas, one knee up, the other leg stretched out. His right hand tips the big brass thimble towards his lips; his left, the sailmaker's palm still strapped on, rests on his chest with the threaded needle. Head turned to the viewer, a blissful lopsided smile.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in light ashfall, in the desert fort: mud-brick walls, tents in rows, a palisade, company banners. A heap of tent canvas lies on the sand.",
+   "faces": [
+    "sleepy honey eyes, a soft trusting half-smile, cheeks a little flushed",
+    "a wide tipsy grin, dimples deep, headband slipping over one brow",
+    "brows knotted, lower lip and tusks pushed out, eyes hurt and angry",
+    "eyes huge, mouth fallen open, cheeks scarlet, curls sticking up"
+   ]
+  },
+  {
+   "id": "orc-man--tailoring-2",
+   "name": "Bat-Swaddling Loom Tyrant",
+   "twist": "a scar-faced weaver who decides what every soldier in the company wears down to the last knot, and glares murder at anyone who notices that his finest cloth goes to wrapping up an orphaned fruit bat",
+   "personality": "Bossy, exact and gruff, unable to leave a crooked thread or a cold small animal alone.",
+   "archetypes": [
+    "control freak",
+    "scary softie"
+   ],
+   "changed": "weather traded from snowfall to thin mist: snow does not suit a tropical forest and would hide its fruit trees",
+   "face": "a fierce, handsome orc face with deep teal-green skin, a long claw scar across the nose and one cheek, heavy straight brows, pale yellow eyes, long sharp tusks, and black hair in tight, perfectly even braids tied back",
+   "bodyText": "bara build, massive shoulders and arms, thick heavy chest, sharply sculpted abs, deep teal-green skin with old claw scars, his chest, stomach, back and thighs bare",
+   "heightCm": 195,
+   "clothes": "a short wrapped kilt of turmeric-yellow handwoven cloth slung low on the hips and open up one thigh, a broad teal woven strap slanting across his bare chest, woven bands tight round both biceps, bark-cloth shin wraps, bare feet",
+   "clothingSubtype": "island weaver's kilt, bare chest",
+   "kit": "a backstrap loom with a wide woven hip strap and a half-finished yellow and teal cloth, a polished dark-wood weaving batten, a small fruit bat swaddled in a scrap of cloth and tucked in his chest strap",
+   "variant": "backstrap loom, wooden batten",
+   "work": "weaving: leans back to draw the warp tight with his hips, then slaps the batten down to pack each thread",
+   "palette": [
+    [
+     "turmeric yellow",
+     "#e0a526"
+    ],
+    [
+     "lagoon teal",
+     "#1d7f86"
+    ],
+    [
+     "bark brown",
+     "#5a3620"
+    ]
+   ],
+   "pose": "Sitting on the ground with legs stretched out, leaning back hard into the hip strap so the loom's threads pull taut in front of him. His right hand presses the wooden batten into the cloth, his left lifts the warp threads. The swaddled bat sleeps in his chest strap; he glowers at the viewer, ears darkly flushed.",
+   "shape": "sit",
+   "setting": "At dawn, in thin mist, in the breadfruit cordage: tropical fruit trees, knotted red cords, tarred rope wheels, carved turtle cleats. The loom is tied to a breadfruit trunk.",
+   "faces": [
+    "a flat, measuring stare, heavy brows level, jaw set",
+    "a crooked, proud grin, long tusks showing, the scar creasing his cheek",
+    "a thunderous glare, teeth bared, nose wrinkled along the scar",
+    "caught out, yellow eyes wide, mouth a wobbling line, blushing to the ear tips"
+   ]
+  },
+  {
+   "id": "orc-man--tailoring-3",
+   "name": "Ell-Rod Lining Master",
+   "twist": "an old sworn tailor who has stitched his commander's colour into the lining of every coat for twenty years, and fences his apprentices with an iron measuring rod until they stand straight enough to be fitted",
+   "personality": "Solemn, patient and unbending; hard on novices, quietly proud of them, loyal past all sense.",
+   "archetypes": [
+    "loyal retainer",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a stern, handsome orc face with olive-green skin, a strong square jaw with a trimmed iron-grey beard, one tusk capped in plain iron, deep-set dark red eyes, crow's feet, and grey-streaked black hair in a tight topknot",
+   "bodyText": "bara build, huge chest and shoulders, thick arms, hard sculpted abs, powerful thighs, olive-green skin with thin old sword scars, nearly all of it bare and gleaming with sweat",
+   "heightCm": 184,
+   "clothes": "a snug bone-white cloth fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a cropped open indigo quilted jacket ending above the ribs, its turned-back edges showing madder-red lining; indigo wrappings on forearms and shins; a small pincushion strapped to the left wrist; straw sandals",
+   "clothingSubtype": "fundoshi with cropped quilted fencing jacket",
+   "kit": "a slim iron ell-rod as long as a sword, notched along its length, with a cord-wrapped grip; a heavy tailor's pressing iron with a wooden handle",
+   "variant": "iron ell-rod, pressing iron",
+   "work": "coat-lining: lays the ell-rod along the cloth and snaps a chalk line, then leans his whole weight on the hot pressing iron along the seam",
+   "palette": [
+    [
+     "deep indigo",
+     "#27335f"
+    ],
+    [
+     "bone white",
+     "#e6dcc4"
+    ],
+    [
+     "madder red",
+     "#a8322a"
+    ]
+   ],
+   "pose": "A deep fencing lunge, front knee bent, back leg long and straight, right arm fully extended as the iron ell-rod runs clean through the chest of a headless straw dress form, straw bursting out behind. His left hand holds the pressing iron low behind his hip. Back perfectly straight, eyes hard, jaw set.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, fog drifting through the open doors, in the great forge: five anvils in a line, tall bellows, white-hot blades in a trough. A headless straw dress form stands on a post.",
+   "faces": [
+    "calm and grave, chin level, dark red eyes steady",
+    "a rare, proud grin under the grey beard, iron-capped tusk gleaming",
+    "brows driven down, jaw clenched, a drillmaster's cold fury",
+    "eyebrows shot up, beard bristling, a deep embarrassed flush over his cheeks"
+   ]
+  },
+  {
+   "id": "orc-man--tailoring-4",
+   "name": "Silk-Flinging Flatterer",
+   "twist": "a travelling show-tailor who praises each client's figure until they weep with joy, and embroiders exactly what he thinks of them inside the lining, in a knot pattern only other tailors can read",
+   "personality": "Dazzling, gushing and theatrical in front, spiteful the moment the tent flap falls.",
+   "archetypes": [
+    "showman",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a striking orc face with cool jade-green skin, high sharp cheekbones, a narrow arched nose, slim polished tusks with silver rings, violet eyes lined in black, and a long glossy white-blond ponytail shaved at the sides",
+   "bodyText": "hunk build, very tall, wide shoulders, strong full chest, narrow waist and long muscular legs, jade-green skin showing only at the face, neck and hands, the muscle plain under the close cloth",
+   "heightCm": 199,
+   "clothes": "a high-collared peacock-green silk riding coat fastened down one side with silver knots, cut close as a glove over chest, arms and waist and flaring only at the thigh; a broad silver-plaque belt; fitted dark green wool trousers; tall riding boots with upturned toes; one scarlet silk cuff",
+   "clothingSubtype": "fitted steppe riding coat, showman's finery",
+   "kit": "a long bolt of scarlet silk, a crescent-bladed cutting knife with a silver grip, a row of silver pins along his collar",
+   "variant": "crescent cutting knife",
+   "work": "robe-cutting: flings the silk out flat across the rugs in one sweep, then rocks the crescent knife through it in a single unbroken curve",
+   "palette": [
+    [
+     "peacock green",
+     "#0f6b57"
+    ],
+    [
+     "scarlet silk",
+     "#d2232a"
+    ],
+    [
+     "pin silver",
+     "#c4c9cf"
+    ]
+   ],
+   "pose": "Mid-flourish on the ball of one foot, the other leg swept back, his left arm thrown wide as the scarlet silk unrolls from his hand in one long rippling arc round him. His right hand holds the crescent knife poised low beside his hip. Chest lifted, chin high, a brilliant smile under cold, narrowed eyes.",
+   "shape": "throw or toss",
+   "setting": "At noon, rain beyond the open door flap, in the nomad's yurt: round white felt walls, red lattice, orange painted roof spokes, layered patterned rugs, a central stove.",
+   "faces": [
+    "a smooth, pleasant smile, violet eyes coolly weighing the viewer",
+    "a dazzling stage grin, one brow arched, ringed tusks gleaming",
+    "the charm gone, lip curled in contempt, eyes like slits",
+    "jaw dropped in outrage, eyes bulging, ponytail flung over his face"
+   ]
+  },
+  {
+   "id": "orc-man--tailoring-5",
+   "name": "Cloth-of-Gold Snob",
+   "twist": "a silver-haired master of gold thread who sews only for titles and fortunes, warms to people by the weight of their purse, and respects the standing stones because their family is the oldest he has ever met",
+   "personality": "Haughty, silken and shamelessly mercenary; his affection is real and priced by the yard.",
+   "archetypes": [
+    "kanedere",
+    "snob"
+   ],
+   "changed": "kept the clear weather, so the place's rain clouds are left out of the setting",
+   "face": "a distinguished mature orc face with smooth grey-green skin, fine lines at the eyes, a long aristocratic nose, a clipped silver moustache and pointed beard, gold-capped tusks, cool amber eyes and swept-back silver hair",
+   "bodyText": "mature build, a handsome older man, broad chest and solid shoulders kept in good trim, a firm thick waist, grey-green skin, his throat and upper chest bare in the open collar",
+   "heightCm": 183,
+   "clothes": "a fitted black velvet brigandine studded with rows of gilt rivets, its collar open on his upper chest; polished black plate on the shoulders and forearms edged in gold; a heather-violet half-cape lined with grey fur over one shoulder; fitted black breeches, plate knee guards, high black boots",
+   "clothingSubtype": "velvet brigandine, court tailor's luxury",
+   "kit": "a large ivory bobbin of gold thread, a fat violet velvet purse on the belt, a slim gold needle case hanging beside it",
+   "variant": "gold-thread bobbin",
+   "work": "goldwork embroidery: draws the gold thread across beeswax until it lies smooth, then couches it down on velvet with tiny, quick stitches",
+   "palette": [
+    [
+     "velvet black",
+     "#1d1a22"
+    ],
+    [
+     "old gold",
+     "#c79a3b"
+    ],
+    [
+     "heather violet",
+     "#7d5a94"
+    ]
+   ],
+   "pose": "Leaning one armoured shoulder against a tall standing stone, ankles crossed, weight lazy on one hip. His left hand cradles the ivory bobbin at his waist while his right draws a long gleaming gold thread up between finger and thumb. Chin raised, he looks the viewer over down his long nose, one corner of his mouth curling.",
+   "shape": "lean",
+   "setting": "At dusk, under a clear sky, on the moor: open purple heather, a line of old standing stones, one tall stone close in front.",
+   "faces": [
+    "eyelids half lowered, chin up, one silver brow raised in appraisal",
+    "a rich, purring grin, gold-capped tusks gleaming, amber eyes warm with greed",
+    "nostrils flared, moustache bristling, an icy, insulted glare",
+    "eyes popping, mouth agape, a silver lock fallen loose over his brow"
+   ]
+  }
+ ],
+ "tokens": 8356,
+ "secs": 74
+}

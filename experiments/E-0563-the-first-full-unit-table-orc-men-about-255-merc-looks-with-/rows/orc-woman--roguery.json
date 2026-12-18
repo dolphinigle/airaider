@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 medal thief in a badge-covered courier uniform sighting along a short fishing rod, a medal on the hook (draw or aim); 2 rain-soaked river smuggler leaning back on a rope, dragging a net of casks (haul carry or drag); 3 grumbling map thief in footman's livery vaulting on a brass rake, boot first (leap); 4 blank-smiling spy-house thief walking heel to toe in a costume of bells, full cup on her palm (walk or stride); 5 ragged, courteous wrecker with her cheek against a sea-chest, picking its lock (lean). No shape repeats, none matches the orc-man group, and the five most-used shapes left out are turn, side swing, recline, sit and kneel. With the scenery hidden: a cheeky theft, a heavy haul, a fighting escape, a silent drill, a polite robbery."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--roguery-1",
+   "name": "Self-Promoting Medal Angler",
+   "twist": "a sparkling medal thief who fishes one badge of rank off somebody at every camp, pins it on herself, and has so far risen from stable-hand to honorary general without a single battle",
+   "personality": "Loud, glittering and generous with compliments; befriends everyone in a minute and is already measuring which of them outranks her.",
+   "archetypes": [
+    "gyaru",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a bright jade-green orc face with a heart-shaped jaw, short polished tusks with gold caps, long dark lashes, amber eyes, a beauty mark under one eye, and big honey-blonde curls tied high on one side with turquoise ribbon",
+   "bodyText": "a curvy build with a full bust, a neat waist and round hips; jade-green skin shows at the open collar, the midriff and a band of thigh",
+   "heightCm": 175,
+   "clothes": "a plain tangerine wool courier's jacket cut short at the ribs and unbuttoned to the cleavage over a cream laced bodice, its front crowded with mismatched medals and ribbons; a short pleated cream wool skirt over fitted shorts, turquoise knee stockings, buckled brown boots",
+   "clothingSubtype": "plain courier uniform dressed up with stolen medals",
+   "kit": "a short whalebone fishing rod with silk line and a gilt hook, a gold medal on a blue ribbon, a small velvet pin-cushion of badges at the belt",
+   "variant": "short fishing rod",
+   "work": "pickpocketing: flicks the hooked line out, then reels the prize in and pins it to her jacket",
+   "palette": [
+    [
+     "tangerine",
+     "#e8792b"
+    ],
+    [
+     "cream wool",
+     "#f3e3c0"
+    ],
+    [
+     "turquoise",
+     "#1fa6a0"
+    ]
+   ],
+   "pose": "Side-on with her feet apart and weight on her back leg, she sights along the short fishing rod held straight out in her front hand, one eye narrowed. Her other hand draws the silk line back beside her cheek, and a gold medal dangles from the hook at its end. She bites back a delighted grin.",
+   "shape": "draw or aim",
+   "setting": "In the morning, under a clear sky, in the Wolfkin' home: a ring of fur-hung lodges, a great bonfire, snowy pines.",
+   "faces": [
+    "chin up, lashes half lowered, a glossy easy smile over gold-capped tusks",
+    "a huge sparkling grin with one eye winking, curls bouncing",
+    "brows sharp and lips pressed tight, staring down her nose like a general",
+    "eyes round and mouth wide open, cheeks dark green, one hand clapped over her medals"
+   ]
+  },
+  {
+   "id": "orc-woman--roguery-2",
+   "name": "Sock-Smuggling River Auntie",
+   "twist": "a river smuggler who sneaks plum brandy, cough syrup and warm socks past every customs post for her company, and makes each grown soldier say 'please, auntie' before handing anything over",
+   "personality": "Smug, teasing and bossy; pokes fun at you while buttoning your coat, and has never let anyone go hungry or unmocked.",
+   "archetypes": [
+    "smug tease",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a warm moss-green orc face in her late thirties with full cheeks, a broad nose, sturdy ivory tusks, laughing hazel eyes with fine lines at the corners, and a thick wet auburn braid with loose strands stuck to her brow",
+   "bodyText": "a voluptuous build with a heavy bust, soft strong arms, a cinched waist and wide hips; moss-green skin shows at the deep neckline, bare shoulders and arms, shining with rain",
+   "heightCm": 178,
+   "clothes": "a skintight sleeveless plum eelskin bodice laced down the front with a deep neckline, skintight plum hide breeches laced up the outer thighs with skin showing between the cords, a mustard wool scarf knotted at the neck, tall slate-blue waxed river boots",
+   "clothingSubtype": "laced eelskin river smuggler",
+   "kit": "a thick wet hemp rope, a net of small oak casks, a belt with a cork float and a short gutting knife",
+   "variant": "net of casks",
+   "work": "smuggling: hauls the sunken net in hand over hand, then pops a cask lid and counts out the goods",
+   "palette": [
+    [
+     "plum",
+     "#5b2a4e"
+    ],
+    [
+     "mustard",
+     "#d9a521"
+    ],
+    [
+     "river slate",
+     "#5e7f8c"
+    ]
+   ],
+   "pose": "Leaning far back against the weight, boots dug in and knees bent, she hauls a dripping net of oak casks behind her with the thick rope gripped in both fists at her hip. Her arms and thighs strain, her wet braid swings forward, and she looks out with one brow raised and a smug, crooked smile.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in a storm, on the riverbank: a broad gravel bank, a slow river, reeds bent downstream, fields on the far shore.",
+   "faces": [
+    "a knowing half-smile, one brow raised, rain on her cheeks",
+    "a wide smug grin with her tongue tucked behind one tusk",
+    "brows drawn low and jaw set, the full scolding glare",
+    "mouth fallen open and cheeks flushed dark, sputtering, braid askew"
+   ]
+  },
+  {
+   "id": "orc-woman--roguery-3",
+   "name": "Second-Place Map Snatcher",
+   "twist": "a surly map thief who has reached eleven vaults just after the same rival emptied them, now steals only what that rival wants next, and leaves each owner a list of complaints about the locks",
+   "personality": "Gruff, sore and tireless; grumbles through every job, has never abandoned a partner and cannot sleep while she is one theft behind.",
+   "archetypes": [
+    "rival",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a deep olive-green orc face with a square jaw, one tusk chipped short, heavy straight brows, a flat broken nose, steel-grey eyes, and black hair cropped close at the sides with a short rough crest on top",
+   "bodyText": "a thick build with powerful heavy thighs, a broad seat, a solid waist and strong shoulders; olive-green skin shows at the burst collar and the rolled-up forearms",
+   "heightCm": 180,
+   "clothes": "a stolen palace footman's livery a size too small: a claret waistcoat stretched tight with the top buttons burst open over cleavage, a dove-grey shirt with rolled sleeves, claret knee breeches moulded to her thighs, dove-grey stockings, black buckled shoes, brass buttons",
+   "clothingSubtype": "too-tight stolen footman's livery",
+   "kit": "a long brass map rake, a rolled parchment map tied with cord and tucked through the back of her belt, a ring of skeleton keys",
+   "variant": "brass map rake",
+   "work": "burglary: tries one skeleton key after another, then slides the rolled map out of its case",
+   "palette": [
+    [
+     "claret",
+     "#7d1f35"
+    ],
+    [
+     "dove grey",
+     "#b9bcc4"
+    ],
+    [
+     "brass",
+     "#c49a3a"
+    ]
+   ],
+   "pose": "Caught at the top of a vault, she hangs in the air off the planted brass rake, both fists locked round its shaft, hips swung high. One heavy leg drives straight out, shoe sole first, while the other tucks under her. The rolled map sits in the back of her belt; she scowls with bared tusks.",
+   "shape": "leap",
+   "setting": "At dawn, fog at the windows, in the war map floor: a sunken floor of coloured sand mountains, tiny lead armies, a viewing balcony, one hanging lantern.",
+   "faces": [
+    "a flat, unimpressed stare, mouth pulled down round the chipped tusk",
+    "a fierce lopsided grin of victory, crest ruffled",
+    "teeth bared and brows knotted, a vein standing at her temple",
+    "eyes bulging and jaw dropped in outrage, cheeks burning dark"
+   ]
+  },
+  {
+   "id": "orc-woman--roguery-4",
+   "name": "Forty-Bell Spy-House Doll",
+   "twist": "a spy-house's flawless thief who answers everything with 'The house is pleased', and walks the roofs each night in forty silver bells, going back to the start if even one of them stirs",
+   "personality": "Serene, obliging and exact; smiles the same smile at praise and at threats, and quietly redoes any work that is merely excellent.",
+   "archetypes": [
+    "perfectionist",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a pale celadon-green orc face, smooth and oval, with slim white tusks, thin arched brows, wide still violet eyes, a small fixed smile, and straight blue-black hair to the waist with a perfectly level fringe",
+   "bodyText": "a voluptuous build with a large bust, a soft narrow waist, full hips and long round thighs; pale celadon skin shows at the shoulders, cleavage, belly and upper thighs",
+   "heightCm": 182,
+   "clothes": "a short midnight-indigo corded silk bodice that leaves the belly bare, matching high-cut wrapped shorts tied at the hips with lilac cords, a sheer lilac half-sleeve on each forearm, indigo split-toed thigh stockings; rows of tiny silver bells sewn along the bodice hem, hips and stocking tops",
+   "clothingSubtype": "bell-sewn spy dancer",
+   "kit": "a full white porcelain cup, a slim roll of lockpicks tied at the hip",
+   "variant": "bell-sewn training costume",
+   "work": "stealing by stealth: steps across a creaking floor without a sound, then lifts a purse with two fingers",
+   "palette": [
+    [
+     "midnight indigo",
+     "#1f2350"
+    ],
+    [
+     "pale lilac",
+     "#b9a7e0"
+    ],
+    [
+     "bell silver",
+     "#dfe4ea"
+    ]
+   ],
+   "pose": "Walking heel to toe along a narrow line, back straight and hips level, she sets one pointed foot exactly before the other. A brimming white cup rests on the flat palm of her outstretched right hand, and her left arm floats out low for balance. Every bell hangs still; her violet eyes are wide, her smile fixed.",
+   "shape": "walk or stride",
+   "setting": "At night, by lantern light, in the cold, in the Easterners' home: a frosted roof ridge, a castle town of curved tiled roofs, a wide river.",
+   "faces": [
+    "a small fixed smile, violet eyes wide and unblinking",
+    "the same smile stretched a little too wide, head perfectly level",
+    "the smile gone, eyes cold and narrowed, lips a thin line",
+    "fringe out of place, eyes huge, mouth a small round gap, cheeks flushed green"
+   ]
+  },
+  {
+   "id": "orc-woman--roguery-5",
+   "name": "Warm-Broth Wrecker",
+   "twist": "a wrecker who lures ships onto the rocks with a false lantern, meets the survivors with blankets and hot broth, and asks them ever so kindly which sea-chest belongs to whom",
+   "personality": "Gentle-voiced, gracious and amused; remembers every guest's name, never explains how she knew it, and has no mercy at all.",
+   "archetypes": [
+    "affably evil",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a sea-teal green orc face with high cheekbones, long slender tusks, heavy-lidded pale gold eyes, dark full lips, a pearl drop in one pointed ear, and long salt-tangled white hair falling over one side",
+   "bodyText": "a curvy build with a full bust, a slim waist and rounded hips; sea-teal skin shows at the bare shoulders, the cleavage, the midriff and one whole leg",
+   "heightCm": 172,
+   "clothes": "a ragged coral silk gown saved from a wreck, torn off both shoulders and ripped open at the midriff, held over the bust by a boned kelp-green half-corset; the shredded skirt split to the hip over short kelp-green breeches; strings of mismatched pearls, bare feet",
+   "clothingSubtype": "shipwreck-torn ball gown",
+   "kit": "a thin whalebone lockpick, a small shuttered brass lantern hung at the hip",
+   "variant": "whalebone lockpick",
+   "work": "lock-breaking: feels the lock over with a thin pick, then eases the lid up with a fingertip",
+   "palette": [
+    [
+     "faded coral",
+     "#e07a6a"
+    ],
+    [
+     "kelp green",
+     "#4a5a2c"
+    ],
+    [
+     "pearl",
+     "#e9e4da"
+    ]
+   ],
+   "pose": "Draped sideways against a tall iron-banded sea-chest, hip and shoulder resting on it and one bare leg crossed over the other, she lays her cheek to the lid. Her right hand works a thin whalebone pick in the lock; her left forefinger is raised to her smiling lips. Her heavy-lidded eyes look straight out.",
+   "shape": "lean",
+   "setting": "At dusk, fog at the round gable window, in the sail loft: an enormous cream sail with a black kraken, hanging canvas rolls, one tall iron-banded sea-chest.",
+   "faces": [
+    "heavy-lidded eyes and a faint private smile, white hair over one cheek",
+    "a warm, gracious grin, head tilted like a perfect hostess",
+    "the smile thinned to nothing, pale gold eyes flat and icy",
+    "brows shot up and lips parted, cheeks flushed dark teal, pearls tangled in her hair"
+   ]
+  }
+ ],
+ "tokens": 8240,
+ "secs": 78
+}

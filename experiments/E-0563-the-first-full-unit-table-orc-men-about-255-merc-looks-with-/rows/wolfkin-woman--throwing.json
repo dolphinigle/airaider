@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 frosty reed-cutter on a lily pad, sickle cocked high, black swan flaring beside her (overhead); 2 ragged doctor on her knees winding plaster linen round a loose clay arm (kneel or crouch); 3 self-styled dark lord sulking in an unlocked cage, boots dangling (sit); 4 smiling captain coiled behind a sharp-rimmed buckler, two fingers sighting (draw or aim); 5 genial smith in a deep stage bow, flicking a studded ball from behind her hip (throw or toss); 6 tall miner balanced on one leg, a sparrow on her wedge (power stance). Six different shapes, with the crowded haul, recline and lean avoided. Without scenery they still read as contempt, devotion, theatre, rivalry, a murderous joke and stillness."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--throwing-1",
+   "name": "Splash-Scoring Swan Sickler",
+   "twist": "a company swan-keeper who shoves every suitor and swaggering recruit into the nearest lake, coldly scores the splash out of ten, and has never awarded more than a four",
+   "personality": "Haughty, pushy and frost-cold; she speaks to people in numbers and only to her black swan in whole sentences.",
+   "archetypes": [
+    "bully",
+    "ice queen"
+   ],
+   "changed": "",
+   "face": "a pale, sharp-boned face with a long straight nose, narrow ice-grey eyes under thin silver brows and a small curled lip; straight silver-white hair cut level at the jaw, tall white wolf ears with black tips",
+   "bodyText": "a curvy build with a full bust, a narrow waist and round hips, fair human skin, bare shoulders and upper arms, a white wolf tail with a black tip",
+   "heightCm": 168,
+   "clothes": "a sleeveless ice-blue doeskin bodice laced tight up the front to a high collar, skintight ice-blue hide breeches laced down the outer thighs with slivers of skin between the cords, black thigh-high wading boots, a coral-red cord belt and one long black hide glove",
+   "clothingSubtype": "laced-hide marsh huntress",
+   "kit": "two short reed sickles with curved steel blades and coral-corded grips, one in hand and one hung at the belt; a black swan companion with a coral ribbon at its neck",
+   "variant": "thrown reed sickle",
+   "work": "Animal Handling: she scatters cut reed for the swans with a flick of the wrist, then smooths a ruffled wing flat with her gloved palm",
+   "palette": [
+    [
+     "ice blue",
+     "#bcd8e2"
+    ],
+    [
+     "swan black",
+     "#1c1f26"
+    ],
+    [
+     "coral red",
+     "#d8503f"
+    ]
+   ],
+   "pose": "Drawn up to her full height with her weight on the back leg and her front boot set forward, she holds a reed sickle cocked high behind her head in her gloved right hand. Her bare left hand points down ahead of her, one finger out. Chin lifted, lip curled, eyes ice-cold; the black swan flares its wings at her knee.",
+   "shape": "overhead",
+   "setting": "At noon, in clear weather, on the lily lake: huge lilies on still water, vines, giant blooms, thorn walls. She stands on one broad lily pad.",
+   "faces": [
+    "chin raised, lids half lowered, mouth flat and bored",
+    "a thin, superior grin with one fang showing and one brow arched",
+    "brows drawn hard down, teeth bared, ears pinned flat back",
+    "eyes round, cheeks blazing pink, mouth clamped in a wobbling line, ears shot straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--throwing-2",
+   "name": "Noblest-Shinbone Plaster Doctor",
+   "twist": "a company doctor who has not taken a night off in six years, winds every plaster cast as if it were for a king, and tells each officer his is the noblest shinbone she has ever set, just before she names her fee",
+   "personality": "Tireless, exact and shamelessly flattering; she means the work completely and the compliments about half.",
+   "archetypes": [
+    "workaholic",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a warm, round-cheeked face with light brown skin, a short soft nose, big dark-blue eyes with tired smudges beneath, full lips and a smear of white plaster on one cheek; honey-brown hair in a collapsing bun, floppy honey-brown wolf ears",
+   "bodyText": "a voluptuous build with a heavy bust, a soft waist, wide hips and thick thighs, light brown human skin dusted with plaster, bare midriff, arms and legs, a bushy honey-brown wolf tail",
+   "heightCm": 167,
+   "clothes": "a ragged chalk-white linen bodice with torn-off sleeves, knotted firmly under the bust, a frayed dusty-rose wrap skirt ripped to the upper thigh over short blue linen shorts, a wide blue cloth sash with instrument loops, rag-wrapped shins and worn sandals",
+   "clothingSubtype": "ragged field-doctor skimpy",
+   "kit": "a belt roll of crescent-shaped amputation blades with bone grips, a roll of plaster-soaked linen, a wooden mixing bowl",
+   "variant": "crescent amputation blades",
+   "work": "Doctor: she winds wet plaster linen round a limb in even turns, then smooths the seam flat with both thumbs",
+   "palette": [
+    [
+     "chalk white",
+     "#e6ded0"
+    ],
+    [
+     "dusty rose",
+     "#c77f86"
+    ],
+    [
+     "bottle blue",
+     "#2b4f8c"
+    ]
+   ],
+   "pose": "On both knees and sitting back on her heels, she holds a loose clay arm steady across her thighs with her left hand while her right pulls a strip of wet plaster linen snug round its wrist. Plaster drips down her forearms. She bends close over it, the tip of her tongue at the corner of her mouth, eyes shining with care.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamplight, in drifting dust, in the cast-bone ossuary: pale clay bodies in niches, half-mask casts, white slumped kiln racks. A loose clay arm, a wooden bowl.",
+   "faces": [
+    "tired, attentive eyes and a small, obliging smile",
+    "a beaming, buttering-up grin with both ears perked",
+    "brows knotted, jaw set, a stern glare over the plaster smear",
+    "eyes huge, mouth a small round o, cheeks red, one ear flopped over"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--throwing-3",
+   "name": "Unlocked-Cage Midnight Overlord",
+   "twist": "a trail guide who styles herself the Dread Raven of the Last Midnight, and climbs back into the open punishment cage by herself every morning because she gave her word she would serve the full week",
+   "personality": "Grandiose, theatrical and secretly soft; she threatens the world with ruin and would sooner starve than break a promise.",
+   "archetypes": [
+    "honor-bound",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a fine-boned adult face with porcelain-pale skin, a pointed chin, long-lashed bright yellow eyes, a beauty mark under the left eye and dark violet painted lips; choppy black hair to the shoulders with one yellow lock, ragged-edged black wolf ears",
+   "bodyText": "a slender build with a long waist, a modest bust, a lightly toned stomach and long legs, porcelain-pale human skin, bare shoulders, midriff and thighs, a thin black wolf tail",
+   "heightCm": 164,
+   "clothes": "a short black raven-feather mantle over bare shoulders, a stiff violet brocade half-corset covering the bust and ending above the navel, a low-slung black skirt split at both hips over short black shorts, a yellow cord belt, and black boots laced to the knee",
+   "clothingSubtype": "feathered dark-lord revealing",
+   "kit": "a fan of slim black iron blades shaped like raven feathers, sheathed in a thigh band; a small tin cup",
+   "variant": "iron raven-feather blades",
+   "work": "Survival: she shaves dry tinder off a wet branch in long curls, then cups her hands round the first ember and breathes on it",
+   "palette": [
+    [
+     "raven black",
+     "#17151c"
+    ],
+    [
+     "acid yellow",
+     "#e0c52e"
+    ],
+    [
+     "deep violet",
+     "#6b3fa0"
+    ]
+   ],
+   "pose": "She sits slouched on the sill of an open cage door, one knee drawn up and the other boot dangling free, her shoulder against the bars. Her right hand is spread dramatically over one eye, fingers apart; her left cradles a small tin cup against her raised knee. Wind drags her hair and feathers sideways; her smirk is trembling with cold.",
+   "shape": "sit",
+   "setting": "In the morning, in a storm, at the hanging cages: empty iron birdcages big as wardrobes, a curved black crane, a deep basin of red gravel. One cage door hangs open.",
+   "faces": [
+    "a brooding stare from under the yellow lock, chin tucked low",
+    "a gloating villain's grin, fangs out, one brow high",
+    "yellow eyes blazing, teeth gritted, feathers bristling at her neck",
+    "eyes wide and watery, painted mouth agape, cheeks scarlet, ears folded down"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--throwing-4",
+   "name": "Even-Score Buckler Temptress",
+   "twist": "a shore-squad captain who charms the best soldiers out of one particular rival captain's company to keep the score in her favour, and sends each of them home the day he finally notices",
+   "personality": "Silken, daring and fiercely competitive; she flirts like a duellist and cannot sleep while she is one point behind.",
+   "archetypes": [
+    "rival",
+    "femme fatale"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with golden-tan skin, high cheekbones, heavy-lidded sea-green eyes, a faint scar through one brow and full lips; deep auburn hair in thick waves swept over one shoulder, auburn wolf ears with cream insides",
+   "bodyText": "a voluptuous build with a very full bust, a cinched waist, broad hips and strong thick thighs, golden-tan human skin showing at the open throat and hands, a full auburn wolf tail with a cream underside",
+   "heightCm": 173,
+   "clothes": "a plain russet wool captain's jacket, waist-length and double-buttoned snugly over the bust with the collar open at the throat, a cream knitted scarf, plain sea-green wool breeches, a broad brown belt and sturdy brown sea boots",
+   "clothingSubtype": "plain shore-watch uniform",
+   "kit": "a steel throwing buckler with a sharpened rim and a sea-green painted face; a second buckler strapped at the back of the belt",
+   "variant": "sharp-rimmed throwing buckler",
+   "work": "Leadership: she taps each soldier into line with two fingers on the shoulder, then sweeps an arm forward to send them off",
+   "palette": [
+    [
+     "russet",
+     "#8a3d22"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ],
+    [
+     "sea green",
+     "#3f6f62"
+    ]
+   ],
+   "pose": "Coiled side-on over bent knees, weight loaded on her back leg, she holds the sharp-rimmed buckler flat across her body, her right arm curled round it to the far hip. Her left arm reaches forward, two fingers extended like a sight. Auburn hair swings across her collar; she looks along her fingers with a slow, inviting smile.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in snowfall, in the fishing village: hanging nets, beached boats, warped stone, tentacles curling from cracks, a violet glow.",
+   "faces": [
+    "heavy-lidded calm with one corner of the mouth lifted",
+    "a slow, winning grin, scarred brow raised in challenge",
+    "eyes narrowed to slits, jaw tight, upper lip lifting off a fang",
+    "lips parted, eyes wide, a deep blush up to the ears, scarf askew"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--throwing-5",
+   "name": "Last-Ball Juggling Smith",
+   "twist": "a delightful guild smith who forges studded iron juggling balls, invites every traitor in the company to a private show of tricks and terrible puns, and keeps the last ball for him",
+   "personality": "Warm, courteous and endlessly jolly; she laughs at her own puns and feels nothing at all about the ending.",
+   "archetypes": [
+    "affably evil",
+    "joker"
+   ],
+   "changed": "",
+   "face": "a dimpled, freckled face with rosy fair skin, an upturned nose, round hazel eyes with laughter creases and a wide mouth; a bouncy copper-brown curly bob, short rounded brown wolf ears, one with a brass ring",
+   "bodyText": "a curvy build with a full bust, a trim waist, round hips and firm forge-worked arms, rosy fair human skin with freckles at the neck and hands, a curly-furred brown wolf tail",
+   "heightCm": 161,
+   "clothes": "a plum velvet guild doublet cut close to every curve, with two rows of brass buttons and a small square neckline, fitted sleeves slashed with jade silk, snug plum hose, a brass-buckled belt and low jade shoes with brass toecaps",
+   "clothingSubtype": "close-cut guild livery",
+   "kit": "three fist-sized studded iron juggling balls, a brass-buckled ball pouch at the belt",
+   "variant": "studded juggling balls",
+   "work": "Smithing: she turns a glowing iron ball in the tongs, then taps each stud home with a light hammer",
+   "palette": [
+    [
+     "plum",
+     "#5a1f4a"
+    ],
+    [
+     "brass",
+     "#c9973a"
+    ],
+    [
+     "jade",
+     "#7fc4a0"
+    ]
+   ],
+   "pose": "At the bottom of a deep stage bow, one leg stretched forward on its heel and the back knee bent, she flicks a studded iron ball out from behind her hip with her right hand, the ball just clear of her fingertips. Her left arm sweeps wide, two more balls gripped in the palm. Her face is tipped up, dimpled and delighted.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in rain beyond an open lattice, in the pipe den: midnight-blue walls with gold poppies, nests of floor cushions, round red paper lanterns.",
+   "faces": [
+    "a pleasant, hostess-like smile with perfectly still eyes",
+    "a huge dimpled grin, eyes crinkled, the tip of her tongue between her teeth",
+    "the smile gone, hazel eyes flat and dark, brows low",
+    "curls on end, eyes popping, cheeks puffed, caught mid-laugh"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--throwing-6",
+   "name": "Pardon-Begging Wedge Splitter",
+   "twist": "a serene miner who believes every rock is asleep and begs its pardon before she splits it, and who has bought the same false gold map from the same swindler five times because he always looks so sad",
+   "personality": "Gentle, unhurried and boundlessly trusting; she is cheated weekly and has never once been upset by it.",
+   "archetypes": [
+    "innocent",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a long, calm oval face with deep tan skin, a straight narrow nose, soft slate-blue eyes, a light dusting of freckles and a quiet mouth; pale sand-coloured hair in one waist-length braid, large upright sand-coloured wolf ears",
+   "bodyText": "a slender, tall build with a small bust, narrow hips, long lean legs and wiry forearms, deep tan human skin showing at the face and hands, a long smooth sand-coloured wolf tail",
+   "heightCm": 174,
+   "clothes": "a clay-orange wool tunic-jacket fitted close from its high collar to the hip and fastened with side toggles, long close sleeves, a slate-blue wrapped waistcloth knotted at the back, trim dark-brown breeches, and soft ankle boots bound with slate-blue cord",
+   "clothingSubtype": "fitted mountain miner's dress",
+   "kit": "six iron rock-splitting wedges with cord-wrapped heads, one in hand and five in a hip quiver",
+   "variant": "iron splitting wedges",
+   "work": "Mining: she rests a palm flat on the rock face and bows her head to it, then taps a wedge into the crack with small even strokes",
+   "palette": [
+    [
+     "clay orange",
+     "#c8713a"
+    ],
+    [
+     "slate blue",
+     "#6f93a8"
+    ],
+    [
+     "bark brown",
+     "#3d2a20"
+    ]
+   ],
+   "pose": "Perfectly upright on one straight leg, the sole of her other boot resting against the inside of her knee, she holds an iron wedge out level on her open right palm, where a small sparrow has settled. Her left hand rests flat over her heart. Her braid hangs plumb still; she watches the bird with a soft, wondering smile.",
+   "shape": "power stance",
+   "setting": "At dawn, in clear weather, in the caravanserai: an open caravan court, tether rails, timber balconies, worn flagstones. A small sparrow.",
+   "faces": [
+    "still and peaceful, soft eyes, lips barely curved",
+    "a wide, sunny, trusting grin with both ears tipped outward",
+    "brows gently drawn together, mouth firm, a steady, disappointed stare",
+    "eyes round as coins, both brows sky-high, a pink flush under the freckles, braid flying"
+   ]
+  }
+ ],
+ "tokens": 10411,
+ "secs": 96
+}

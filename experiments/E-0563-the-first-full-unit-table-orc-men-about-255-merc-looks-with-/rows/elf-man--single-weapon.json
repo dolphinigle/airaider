@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "elf-man--single-weapon-1",
+   "name": "Sword-Scale Job Weigher",
+   "twist": "a sellsword who weighs every job on his own sword, balanced on one fingertip with the client's purse at the tip and lead weights for the danger at the hilt, and walks off without a word if it tips a hair the wrong way",
+   "personality": "cold, exact and effortlessly brilliant; has never misjudged a fight, and never pretended to care who won it",
+   "archetypes": [
+    "heartless sellsword",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a coolly handsome elf face with long swept-back ears, light beige skin, a straight narrow nose, half-lidded pale amber eyes, a small scar through the left eyebrow, and short ink-blue hair combed back with one loose strand",
+   "bodyText": "hunk build: broad shoulders, a deep firm chest and a narrow waist, every line clear under close-fitted wool, only the face and hands bare",
+   "heightCm": 175,
+   "clothes": "a high-collared lilac-grey wool doublet buttoned tightly from throat to hip and moulded to the chest and arms, a narrow coral sash, close-fitted ink-navy breeches, knee-high navy boots with turned cuffs",
+   "clothingSubtype": "close-buttoned sellsword's doublet",
+   "kit": "a long kampilan sword with a widening blade and a small notched spike at the tip, a fat coral silk purse, a cord of small lead weights, an empty navy scabbard at the hip",
+   "variant": "notched-tip kampilan",
+   "work": "Negotiation: slides a lead weight along the cord, then taps the purse with one finger to ask for more",
+   "palette": [
+    [
+     "lilac grey",
+     "#8f86a6"
+    ],
+    [
+     "ink navy",
+     "#1c2440"
+    ],
+    [
+     "coral",
+     "#e0654f"
+    ]
+   ],
+   "pose": "He strolls toward the viewer mid-step, the long kampilan lying perfectly level across one raised fingertip of his right hand. The coral purse dangles from the notched tip, the cord of lead weights from the hilt. His left hand rests behind his back, and his bored half-lidded eyes look past the blade at the viewer.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in gloom, in the porcelain rain galleries: a hidden lacquer cistern workshop, glazed catch cups, black drain doors, blue wading mats.",
+   "faces": [
+    "half-lidded amber eyes, level mouth, chin slightly raised, bored and unreadable",
+    "one corner of the mouth curling up, one brow lifted, a smug certain grin",
+    "eyes narrowed to slits, jaw set, nostrils tight, a freezing glare",
+    "eyes popped wide, mouth a small crooked o, the loose strand sprung upright, a flush over the nose"
+   ]
+  },
+  {
+   "id": "elf-man--single-weapon-2",
+   "name": "One-Wheel Highwayman",
+   "twist": "a silver-templed highwayman who steals a single wheel from each rich man's coach, then sells it back at the roadside all night long, raising the price with every shiver and proposing marriage to whoever can still afford it",
+   "personality": "purring, greedy and cruelly playful; adores you down to your last coin and enjoys watching you count it",
+   "archetypes": [
+    "kanedere",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a ripe, wickedly handsome elf face with long ears hung with mismatched gold rings, warm tan skin, crow's feet, a hooked nose, heavy-lidded green eyes, a trimmed black goatee, and wavy black hair silver at the temples",
+   "bodyText": "mature build: a seasoned, well-kept body with a broad chest, thick forearms, firm waist and strong thighs, chest, stomach and upper thighs bare",
+   "heightCm": 187,
+   "clothes": "a tiny absinthe-green velvet waistcoat hanging wide open over a bare chest, layered stolen gold necklaces, very short plum-black hide breeches laced at the hips, plum-black thigh-high boots, one long green velvet glove on the left hand",
+   "clothingSubtype": "skimpy highwayman's velvet",
+   "kit": "a one-handed war pick with a curved steel beak and a gold-wired grip, an iron linchpin tucked into the waistcoat pocket, a fat purse on the hip",
+   "variant": "curved-beak war pick",
+   "work": "Roguery: levers a linchpin out with the pick's beak, then rolls the freed wheel away down the road",
+   "palette": [
+    [
+     "absinthe green",
+     "#a8c23a"
+    ],
+    [
+     "plum black",
+     "#2b1730"
+    ],
+    [
+     "old gold",
+     "#c79a3b"
+    ]
+   ],
+   "pose": "Mid-step and leaning into the weight, he rolls a chest-high gilded coach wheel along at his side, gloved left hand gripping its rim and bare hip pressed to the spokes. His right hand holds the war pick low by his thigh. He turns his face to the viewer with a slow, greedy, teasing smile.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lantern light, in the cold, on the bridge approach: an old stone bridge, worn milestones, an empty climbing road. A gilded coach wheel, a lantern on a milestone.",
+   "faces": [
+    "heavy-lidded green eyes, a faint knowing smile, gold earrings hanging still",
+    "a broad wolfish grin with one brow cocked, crow's feet deep, greedy delight",
+    "smile gone, eyes hard and glittering, lip curled off the teeth in cold menace",
+    "brows shot up, jaw dropped, goatee crooked, earrings swinging, cheeks burning red"
+   ]
+  },
+  {
+   "id": "elf-man--single-weapon-3",
+   "name": "Spoon-Stealing Hut Mender",
+   "twist": "a burglar who breaks into abandoned mountain rescue huts only to mend everything inside, takes exactly one spoon from each as his wage, and would rather be hanged as a thief than thanked",
+   "personality": "steady, wry and unshakeable; a crook by reputation and the safest pair of hands in the company",
+   "archetypes": [
+    "the reliable one",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a rugged, warm elf face with long ears nicked at the tips, fair wind-reddened skin, a square jaw with a cleft chin, a once-broken nose, calm hazel eyes, freckles, and thick copper hair in one short braid at the nape",
+   "bodyText": "hunk build: very tall, with a huge V-shaped back, round shoulders, strong arms and firm thighs, all sharply drawn by skintight hide, the upper back and arms bare",
+   "heightCm": 193,
+   "clothes": "a sleeveless rust-orange hide jerkin laced skintight up the sides and cut low to bare the shoulder blades, skintight bottle-green hide breeches laced down the outer thighs, a cream fur collar, cream fur-cuffed boots, fingerless wool gloves",
+   "clothingSubtype": "skintight laced mountain hide",
+   "kit": "a forearm-long bent kukri in a wooden sheath across the small of the back, a belt strung with mismatched stolen spoons, a coil of waxed cord, an old snow shovel with a cracked shaft",
+   "variant": "long bent kukri",
+   "work": "Crafting: shaves a new shovel shaft smooth with the kukri, then binds the joint tight with waxed cord",
+   "palette": [
+    [
+     "rust orange",
+     "#c4551f"
+    ],
+    [
+     "bottle green",
+     "#1f4a3a"
+    ],
+    [
+     "fur cream",
+     "#e9dcc0"
+    ]
+   ],
+   "pose": "Standing with his broad bare back to the viewer, he twists at the waist to look over his left shoulder, caught in the act. His left hand grips a snow shovel upright by its cracked shaft, and his right pulls a loop of waxed cord tight around the break. The sheathed kukri sits across his lower back. He wears a guilty, lopsided smile.",
+   "shape": "turn",
+   "setting": "At dawn, in blowing snow dust, at the avalanche burial chairs: rough rest seats on an abandoned mountain rescue road, ice-packed stretchers, red prayer ties.",
+   "faces": [
+    "calm hazel eyes, relaxed jaw, a steady and patient look",
+    "a lopsided roguish grin, cleft chin up, one eye crinkled",
+    "copper brows drawn low, jaw clenched, a hard protective stare",
+    "freckled cheeks scarlet, eyes round, teeth gritted in a caught-out grimace, ears stiff"
+   ]
+  },
+  {
+   "id": "elf-man--single-weapon-4",
+   "name": "Heron-Taught Pond Prince",
+   "twist": "a prince living in exile as the fort's carp-keeper, who was too bashful to ask the swordmaster for lessons and learned to fence from the pond heron instead, standing on one leg",
+   "personality": "icily courteous to everyone and close to no one; one kind word turns him scarlet and sends him off to talk to the fish",
+   "archetypes": [
+    "hajidere",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a refined, princely elf face with long slender ears, porcelain-pale skin, high cheekbones, a fine straight nose, cool grey eyes with long lashes, a blush across the cheeks, and straight ash-grey hair tied in a high tail with a teal cord",
+   "bodyText": "lean build: long-legged and wiry with a flat stomach, trim shoulders and tight calves, only the forearms, calves and feet bare",
+   "heightCm": 173,
+   "clothes": "a plain undyed linen shirt with the sleeves rolled to the elbow and the collar neatly closed, a plain teal wool waistcoat, simple heron-grey breeches rolled to the knee, a rope belt, bare feet",
+   "clothingSubtype": "plain pond-keeper's linen",
+   "kit": "a flyssa, a long, very narrow straight sword tapering to a needle point, with a small carved bird-head pommel, and a plain wooden scabbard on the rope belt",
+   "variant": "needle-point flyssa",
+   "work": "Nature: scatters grain over the water for the carp, then lifts a sluice board a finger's width",
+   "palette": [
+    [
+     "undyed linen",
+     "#d8cfb8"
+    ],
+    [
+     "pond teal",
+     "#2f7f86"
+    ],
+    [
+     "heron grey",
+     "#6f7a86"
+    ]
+   ],
+   "pose": "Balanced on one bare foot on top of a wooden post, his other leg folded up behind him, he pitches his whole body forward and drives the needle-pointed flyssa steeply downward in his right hand, clean through a wicker fish trap. His left arm sweeps back like a wing. His face is regal and composed, his cheeks bright pink.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in clear weather, at the fish ponds: square stepped ponds, fat orange carp, lily pads, a heron on a post. A wicker trap.",
+   "faces": [
+    "cool grey eyes, closed lips, chin level, distant royal politeness",
+    "a small proud smile breaking into a real grin, cheeks faintly pink",
+    "fine brows drawn together, eyes like ice, mouth a thin hard line",
+    "whole face scarlet to the ear tips, eyes swimming, lips wobbling around no words"
+   ]
+  },
+  {
+   "id": "elf-man--single-weapon-5",
+   "name": "Gibbet-Cutting Soup Knight",
+   "twist": "a small, loud knight who cuts down the gibbets of heaven, serves hot soup to whoever climbs out, stitches them coats from the stolen holy banners, and will duel anyone who calls it charity",
+   "personality": "jolly, ravenous and fiercely proud; he measures his glory in empty bowls",
+   "archetypes": [
+    "foodie",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a bright, bold elf face with long ears that stick out sideways, golden-brown skin, round turquoise eyes, a wide mouth with one sharp tooth showing, a snub nose smudged with soot, and short tousled honey-blond curls",
+   "bodyText": "lean build: compact, wiry and adult, with hard arms, a tight defined stomach and quick legs, a band of bare midriff showing below the breastplate",
+   "heightCm": 173,
+   "clothes": "a short tomato-red lacquered breastplate ending above the bare midriff, matching layered shoulder plates and forearm guards, dark iron thigh plates and greaves over fitted charcoal breeches, a ragged-edged turquoise half-cloak pieced together from cut-up banners",
+   "clothingSubtype": "cropped lacquered half-plate with a patchwork banner cloak",
+   "kit": "a bronze leaf-bladed sword with a short grip, a lidded copper soup kettle, a wooden ladle and a pair of tailor's shears on the belt",
+   "variant": "bronze leaf-bladed sword",
+   "work": "Tailoring: cuts a banner into coat panels with long shears, then whips the seam shut with a fat needle",
+   "palette": [
+    [
+     "tomato red",
+     "#d63a25"
+    ],
+    [
+     "turquoise",
+     "#2fb5a8"
+    ],
+    [
+     "dark iron",
+     "#33363f"
+    ]
+   ],
+   "pose": "Stretched up on the toes of both feet, he slices the bronze leaf-bladed sword through a taut rope high above his head with his right hand, the cut ends springing apart. His left arm hugs the lidded copper soup kettle safely against his hip. His half-cloak flares behind him, and he grins up past the blade with fierce pride.",
+   "shape": "overhead",
+   "setting": "At noon, in falling ash, in the white heaven: pale blinding sky, smoking pyres, tall gibbets, holy banners, burned books. An empty gibbet cage hanging from a rope.",
+   "faces": [
+    "bright turquoise eyes, easy closed smile, curls tousled, soot on the nose",
+    "a huge toothy grin, cheeks bunched, eyes sparkling with hungry pride",
+    "teeth bared, brows slammed down, soot-smudged nose wrinkled in a furious challenge",
+    "eyes bulging, mouth hanging open, ears drooping, the stricken look of a man who spilled the soup"
+   ]
+  },
+  {
+   "id": "elf-man--single-weapon-6",
+   "name": "Veiled-Statue Sworn Blade",
+   "twist": "a master smith who finds all living lords ugly in their conduct, swore his service to a veiled marble statue of Justice instead, and fights whole market squares to keep so much as a pebble from touching her",
+   "personality": "solemn, theatrical and utterly faithful; he will criticise your swordplay as a work of art while he saves your life",
+   "archetypes": [
+    "aesthete",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a noble, weathered elf face with long elegant ears, deep bronze skin, fine lines at the eyes and mouth, a strong aquiline nose, violet eyes rimmed with kohl, a clean-shaven jaw, and waist-long pearl-white hair, wet and loose",
+   "bodyText": "mature build: a tall, dignified older man's body, full chest, heavy smith's shoulders and arms, a solid waist and long strong legs, the whole torso and one thigh bare and shining with rain",
+   "heightCm": 190,
+   "clothes": "a bare torso crossed by one thin silver chain, a violet silk wrap skirt slung low on the hips and slit to the hip on one side, a broad silver belt, a sheer rose-pink veil-scarf knotted round the left upper arm, silver armlets, silver-strapped sandals",
+   "clothingSubtype": "revealing silk and silver of a temple retainer",
+   "kit": "a deeply curved kilij sabre with a flared tip, rippling patterned steel and a silver hilt, a violet scabbard on the belt",
+   "variant": "flared-tip kilij",
+   "work": "Smithing: draws a glowing blade out long under the hammer, then tilts it to admire the ripple in the steel",
+   "palette": [
+    [
+     "royal violet",
+     "#6a3fb0"
+    ],
+    [
+     "pearl silver",
+     "#c9ced8"
+    ],
+    [
+     "rose pink",
+     "#e58aa0"
+    ]
+   ],
+   "pose": "Back arched and bare front leg braced far forward, he holds the curved kilij upright before his face in his right fist, a hurled iron shackle and its chain wrapped tight around the blade. His left arm is flung wide behind him, palm open, like a shield. Wet white hair whips across his shoulders. His face is grave and exalted.",
+   "shape": "brace or block",
+   "setting": "At dusk, in a storm, in the slave market: grey marble square, raised auction block, a veiled justice statue, rain in the gutters. An iron shackle on a chain.",
+   "faces": [
+    "kohl-rimmed violet eyes, grave closed mouth, head held high, wet hair framing the jaw",
+    "a slow radiant smile, one brow arched, the pride of a man admiring his own work",
+    "eyes blazing, aquiline nose flared, mouth hard, a solemn and terrible anger",
+    "kohl running, eyes huge, lips parted in theatrical horror, a flush on the bronze cheeks"
+   ]
+  }
+ ],
+ "tokens": 12110,
+ "secs": 112
+}

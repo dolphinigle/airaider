@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 flings rain off a great patchwork fur, wide-armed (throw or toss) | 2 lies on her belly on a rampart sketching in a secret pattern-book, heels up (recline or lie) | 3 whirls a brass hem-plumb over her head while hiding behind her cap (overhead) | 4 spreads red threads between her fingers like a doom spell, really just basting a coat (cast or channel) | 5 sits astride a beam punching eyelets in a war harness across her thighs (sit). There are five shapes with no repeats, and the low-count cast, overhead and throw are all used. Without the scenery they still read as a cheerful fur-shaker, a caught-out sketcher, a bashful fighter, a mock sorceress and a grim bettor."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--tailoring-1",
+   "name": "European One-Patch Beggar",
+   "twist": "a ragged coat-maker who believes everyone has one good deed in them, begs a scrap of cloth from each person she meets as proof, and with the same sweet thanks cuts it off anyone who refuses",
+   "personality": "sunny, trusting and beautifully mannered, with no mercy at all once a kindness is turned down",
+   "archetypes": [
+    "idealist",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a European face, fair rosy skin, round cheeks with deep dimples, a short upturned nose, wide hazel eyes, honey-blonde hair in two thick rain-wet braids",
+   "bodyText": "curvy build, full bust, soft waist and wide hips shown by the close fit, fair rosy skin at the face, throat and hands",
+   "heightCm": 173,
+   "clothes": "a close-fitted, long-sleeved northern wool gown made wholly of mismatched patches in heather, mustard and moss, frayed at the cuffs and torn at the calf-length hem, laced tight down the front over the bust and waist; a ragged sheepskin collar, patched wool hose, worn fur-topped boots bound with cord",
+   "clothingSubtype": "ragged northern patchwork gown",
+   "kit": "a great patchwork fur blanket, small iron snips on a belt cord, a bone needle-case",
+   "variant": "patchwork fur, iron snips",
+   "work": "Tailoring: shakes out a pieced fur, then stitches a new scrap into its edge",
+   "palette": [
+    [
+     "heather purple",
+     "#8a6a9a"
+    ],
+    [
+     "mustard",
+     "#c99a2e"
+    ],
+    [
+     "wet moss",
+     "#55663f"
+    ]
+   ],
+   "pose": "Feet apart and hips swung to one side, she flings out a great patchwork fur at waist height, both fists gripping its near edge, arms thrown wide. The fur bellies out in front of her to one side, water drops flying from its tips. Braids swing, and she beams over it with dimpled delight.",
+   "shape": "throw or toss",
+   "setting": "At night by firelight, in rain, in the Wolfkin's home: fur-hung lodges around a great bonfire among snowy pines.",
+   "faces": [
+    "soft trusting smile, brows lifted, wet braids framing round cheeks",
+    "broad dimpled grin, chin up, eyes shining",
+    "smile still sweet but eyes gone cold and level, head tipped forward",
+    "mouth a round O, cheeks pink, one braid stuck across her nose"
+   ]
+  },
+  {
+   "id": "westerner-woman--tailoring-2",
+   "name": "Roman Breeches-Book Wrestler",
+   "twist": "a breeches-cutter who out-wrestles the whole gate watch, scolds them for coarse talk, and keeps a hidden pattern-book in which every one of their backsides is drawn from memory with remarkable care",
+   "personality": "blunt, competitive and loudly proper, with a filthy imagination she would die before admitting",
+   "archetypes": [
+    "tomboy",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin with a light flush, a straight high-bridged nose, strong dark brows, grey-green eyes, a small scar through the chin, short tousled chestnut curls",
+   "bodyText": "slender build, long toned legs, narrow waist and small firm bust, fair skin bare at the arms, collarbones and lower back",
+   "heightCm": 168,
+   "clothes": "a sleeveless peacock-teal hide jerkin laced skintight down both sides, cut short to bare the lower back, its neck open to the collarbones; cream skintight riding breeches with brick-rose lacing up the outer thighs, showing slips of skin; soft brick-rose ankle boots, a wrist pincushion",
+   "clothingSubtype": "laced skintight riding hides",
+   "kit": "a small cloth-bound pattern-book, a stick of red chalk, a wrist pincushion",
+   "variant": "pattern-book, red chalk",
+   "work": "Tailoring: chalks a breeches pattern, then pins the pieces along the seat seam",
+   "palette": [
+    [
+     "peacock teal",
+     "#1f7a7d"
+    ],
+    [
+     "cream",
+     "#efe2c4"
+    ],
+    [
+     "brick rose",
+     "#b5534a"
+    ]
+   ],
+   "pose": "Stretched on her belly along a broad stone ledge, hips tilted, knees bent and booted ankles crossed in the air behind her. Propped on both elbows, she holds the open pattern-book down with her left hand, red chalk paused on the page in her right. She bites back a wicked smile, cheeks flushed.",
+   "shape": "recline or lie",
+   "setting": "At dusk, under a clear sky, in the Westerners' home: a European walled city, a stone castle on its hill, a broad stone rampart ledge.",
+   "faces": [
+    "prim level look, lips pressed, one brow slightly raised",
+    "cocky lopsided grin, chin thrust out, curls tousled",
+    "hard scowl, jaw set, strong brows drawn low",
+    "scarlet to the ears, eyes huge, lips clamped on a guilty smile"
+   ]
+  },
+  {
+   "id": "westerner-woman--tailoring-3",
+   "name": "Roman Hedge-Coat Vanisher",
+   "twist": "a livery tailor who sews every coat to match the scenery so that nobody will look at her, and is only ever discovered because she cannot stop herself muttering a dry remark about how the fight is going",
+   "personality": "painfully bashful and eager to be overlooked, with a tongue as dry as chalk",
+   "archetypes": [
+    "shrinking violet",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a Roman face, pale fair skin, a long elegant aquiline nose, heavy-lidded dark brown eyes, a full lower lip, a beauty mark under the left eye, glossy black hair in a low loose knot",
+   "bodyText": "voluptuous build, very full bust, cinched waist, broad hips and heavy thighs straining the uniform, pale fair skin at the face, throat and a glimpse of cleavage",
+   "heightCm": 164,
+   "clothes": "a body-hugging apple-green livery coat embroidered all over with leaves, buttoned tight under the bust with pewter buttons and open above it over a low crimson bodice; short flared coat skirts, snug crimson breeches, tall dark green boots, a high leaf-edged collar",
+   "clothingSubtype": "leaf-embroidered livery uniform",
+   "kit": "a heavy brass hem-plumb on a long braided cord, a leaf-trimmed green felt cap",
+   "variant": "brass hem-plumb on cord",
+   "work": "Tailoring: drops the plumb-line to true a hem, then pins the cloth level",
+   "palette": [
+    [
+     "apple green",
+     "#7fa63a"
+    ],
+    [
+     "crimson",
+     "#a81f35"
+    ],
+    [
+     "pewter",
+     "#8d949c"
+    ]
+   ],
+   "pose": "Weight on her back foot, hips turned, one knee drawn shyly inward, she whirls the brass hem-plumb over her head, right arm high and the cord stretched taut. Her left hand clutches the green cap to her chest like a shield. Coat skirts and black hair whip sideways; cheeks red, eyes flatly unimpressed.",
+   "shape": "overhead",
+   "setting": "At dawn, in a storm, in the apple orchard: rows of gnarled trees heavy with red fruit, three-legged ladders, long grass full of windfalls.",
+   "faces": [
+    "chin tucked into the high collar, heavy-lidded, faintly blushing",
+    "small crooked smirk, one brow up, cheeks pink",
+    "flat cold glare under lowered lids, mouth a thin line",
+    "blazing red, eyes wide, shoulders hunched up to her ears"
+   ]
+  },
+  {
+   "id": "westerner-woman--tailoring-4",
+   "name": "European Red-Thread Doom-Seamstress",
+   "twist": "a fort tailor who serenely declares herself the Seamstress of Fate, sews every prisoner a good coat to be freed in before his trial has even begun, and puts a naughty verse in the pocket for the road",
+   "personality": "gentle, devout and unshakably calm, given to grand prophecies and the odd very earthy joke",
+   "archetypes": [
+    "saint",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a European face, creamy fair skin dusted with freckles, a heart-shaped jaw, a small straight nose, pale blue eyes, long straight copper-red hair with a blunt fringe",
+   "bodyText": "curvy build, full bust, small waist and round hips, creamy freckled fair skin bare at the throat, upper chest and thighs",
+   "heightCm": 161,
+   "clothes": "an orcish war officer's short coat of oxblood hide with bone toggles, fitted to the waist and open over a verdigris-studded bone-white breastband; one boar-tusk shoulder guard, a wide verdigris war sash, a short oxblood hide war kilt over fitted shorts, bare thighs, fur-cuffed knee boots",
+   "clothingSubtype": "orcish war officer's coat and kilt",
+   "kit": "a spool of red thread, a curved bone needle, a half-basted grey wool coat",
+   "variant": "red thread, bone needle",
+   "work": "Tailoring: draws long basting threads tight, then snips and knots each one",
+   "palette": [
+    [
+     "bone",
+     "#e2d8bf"
+    ],
+    [
+     "oxblood",
+     "#6b1f26"
+    ],
+    [
+     "verdigris",
+     "#4f9a83"
+    ]
+   ],
+   "pose": "Standing with one leg forward and back gently arched, she spreads both hands before her chest, fingers splayed, red basting threads strung between them like a cat's cradle and running to a half-sewn grey coat hung beside her. The bone needle dangles from one thread. Her chin is lifted, her smile serene and all-knowing.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in the cold, in the cell: a roomy stone holding cell, a barred window, a strip of light across the floor, a grey coat on a wall peg.",
+   "faces": [
+    "serene half-smile, chin lifted, calm pale eyes",
+    "radiant grin with a sly tilt of the head, fringe falling over one brow",
+    "grave prophetic stare, brows low, lips firmly set",
+    "grandeur gone, mouth open, freckled cheeks bright pink"
+   ]
+  },
+  {
+   "id": "westerner-woman--tailoring-5",
+   "name": "European Seam-Wager Harness Cutter",
+   "twist": "a war-harness tailor who bets a year's wages that each seam she sews will outlast the warrior inside it, has never yet lost, and sits silent all night at the graveside of everyone she has won on",
+   "personality": "grave, unhurried and unreadable, a reckless bettor who grieves in complete silence",
+   "archetypes": [
+    "gambler",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a European face, very fair cool skin, high sharp cheekbones, a narrow straight nose, long grey eyes, a thin white scar across the left brow, ash-brown hair in one smooth braid pinned round her head",
+   "bodyText": "slender build, long neck, slim waist, lean legs and modest bust, very fair skin bare at the shoulders, midriff and thighs",
+   "heightCm": 169,
+   "clothes": "a short black boned bodice leaving shoulders and midriff bare, with ivory linen sleeves tied on below the shoulder by cornflower ribbons; a cornflower-blue skirt split to both hips over short black breeches, gartered black stockings, low buckled shoes, a copper betting token on a throat ribbon",
+   "clothingSubtype": "revealing split-skirt bodice dress",
+   "kit": "a small wooden mallet, a steel eyelet punch, a broad hide war harness with copper plates",
+   "variant": "eyelet punch and mallet",
+   "work": "Tailoring: taps eyelets through heavy hide, then laces the copper plates down",
+   "palette": [
+    [
+     "cornflower",
+     "#5f86c9"
+    ],
+    [
+     "copper",
+     "#b8683a"
+    ],
+    [
+     "soft black",
+     "#2a2526"
+    ]
+   ],
+   "pose": "Sitting astride a thick wagon beam, long stockinged legs falling either side and the split skirt spilling back, she bends over the broad war harness laid across her thighs. Her left hand sets the steel punch upright on the hide; her right holds the small mallet at chest height. Face still, eyes lowered, wholly absorbed.",
+   "shape": "sit",
+   "setting": "In the morning, in drifting dust, in the bent-horn corral: a wall of knitted wagon tongues and cattle yokes, doubled oxhorns, lashed beams, copper hook plates.",
+   "faces": [
+    "perfectly still, level grey eyes, lips closed",
+    "slow narrow grin at one corner, scarred brow raised, sure of the bet",
+    "icy stare, jaw tight, chin lowered",
+    "composure cracked, eyes round, a faint blush, one loose strand across her face"
+   ]
+  }
+ ],
+ "tokens": 8039,
+ "secs": 75
+}

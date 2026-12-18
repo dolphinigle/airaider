@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 a drunk forester catches a crossbow bolt on the padlocked keg she wears on her arm and drinks the leak, brace or block. 2 a bored noblewoman in a ruined gown scratches her bare back with a silver war-claw, turn. 3 a solitary cook, last to eat, grinds an arm-long bronze pepper mill over her bowl, sit. 4 a devout gambler hurls an iron-bound skittle bat to read her god's answer, throw or toss. 5 an eager champion rams her dented prize cup through a shield, thrust or lunge. 6 a gullible, rude smith spins with razor cymbals she was sold as shields, side swing. No shape repeats, and the two most used that were open to these beats (lean, recline) are avoided. With the scenery hidden they read as thirst, boredom, a late supper, a holy wager, showing off and a swindle."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--melee-unorthodox-1",
+   "name": "Slavic Padlocked-Keg Forester",
+   "twist": "a tipsy forest warden so sure the whole company is poisoning her that she drinks only from a padlocked keg worn on her own arm, and has knocked out three squadmates for bringing her soup",
+   "personality": "merry, rumpled and suspicious of every kindness; toasts her friends warmly from a safe distance",
+   "archetypes": [
+    "drunkard",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair, wind-pinked skin, broad high cheekbones, a short upturned nose, heavy-lidded hazel eyes and a full lower lip; messy chestnut hair falling out of a thick side braid",
+   "bodyText": "voluptuous build, heavy bust, soft waist and wide hips, strong round thighs; fair skin showing at the throat and the deep open collar",
+   "heightCm": 177,
+   "clothes": "a forest warden's fitted pine-teal wool kaftan with cream cord frogging, its top four toggles undone over a low linen shirt, cinched by a wide belt and cut short at the hip; snug cream breeches, tall brown boots with iron climbing spurs, a crooked marten-fur cap",
+   "clothingSubtype": "rumpled forest warden's uniform",
+   "kit": "a small iron-hooped oak brandy keg strapped along her left forearm like a buckler, its bung shut with a brass padlock; a key on a neck cord; a pouch of dried mushrooms",
+   "variant": "padlocked forearm keg",
+   "work": "Nature: sniffing each gathered mushroom twice before it goes in the basket; scoring a birch trunk and hanging a sap cup under the cut",
+   "palette": [
+    [
+     "pine teal",
+     "#1f5a55"
+    ],
+    [
+     "brandy amber",
+     "#c27a2c"
+    ],
+    [
+     "birch cream",
+     "#ece0c4"
+    ]
+   ],
+   "pose": "Knees bent and weight sunk on her back foot, she holds the keg up before her face on her bent left forearm, a crossbow bolt stuck deep in its staves. Brandy spurts from the split wood, and she tips her head to catch it in her open mouth, one eye narrowed at the viewer. Her right hand clamps the padlock shut.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in a storm, in the treetop blind: a tiny lookout nest high in a pine crown, wind-bent green needles, a swaying rope bridge.",
+   "faces": [
+    "heavy-lidded sidelong look, lips pressed together, one brow raised in doubt",
+    "broad tipsy grin, cheeks pink, cap slipping over one brow",
+    "eyes narrowed to slits, jaw thrust out, teeth bared in accusation",
+    "eyes huge, cheeks puffed out around a mouthful she suddenly regrets"
+   ]
+  },
+  {
+   "id": "northerner-woman--melee-unorthodox-2",
+   "name": "Slavic Silver-Scratcher Countess",
+   "twist": "a ruined countess who finds every enemy too common to touch by hand, so she tears them apart with her family's long silver back-scratcher, and between wars is so bored that she uses it for its proper purpose",
+   "personality": "icy, languid and contemptuous in peace; radiant with joy the moment blood is drawn",
+   "archetypes": [
+    "snob",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a Slavic face with very fair, cool-toned skin, a long narrow nose, sharp high cheekbones, thin arched brows and pale grey-green eyes; long straight ash-blonde hair, wet through",
+   "bodyText": "slender build, long-limbed and narrow-waisted with a long graceful neck; fair bare skin over the whole back, shoulders and one long leg",
+   "heightCm": 180,
+   "clothes": "the ragged remains of an ice-turquoise brocade court gown: a boned bodice cut low in front, backless to the base of the spine, one torn sleeve hanging off the shoulder, the skirt ripped to the hip on one side with a frayed hem; a chipped pearl-beaded kokoshnik, black thigh-high stockings, scuffed heeled court boots",
+   "clothingSubtype": "ragged backless court gown",
+   "kit": "an arm-long silver back-scratcher with a black lacquered haft and a hand-shaped head of five hooked claws, old blood dried in its joints",
+   "variant": "silver claw back-scratcher",
+   "work": "Negotiation: tapping one claw on the clause she refuses; sliding a treaty back across the table with the silver hand",
+   "palette": [
+    [
+     "ice turquoise",
+     "#8fcfd0"
+    ],
+    [
+     "court black",
+     "#1b1a22"
+    ],
+    [
+     "tarnished silver",
+     "#a9adb0"
+    ]
+   ],
+   "pose": "Standing with her bare back to the viewer and weight on one hip, she reaches her right arm over her shoulder, drawing the silver claws lightly down between her shoulder blades. Her left hand lifts her wet hair aside. She looks back over her left shoulder with drooping lids and a bored curl of the lip.",
+   "shape": "turn",
+   "setting": "At dusk, in rain, in the red narrows: a slot canyon of flowing orange and crimson stripes, walls almost touching, a smooth sandy floor, a wedged boulder.",
+   "faces": [
+    "chin high, lids half lowered, mouth flat with boredom",
+    "slow, gleaming grin, eyes suddenly bright and hungry",
+    "nostrils flared, upper lip curled, brows drawn into a cold hard line",
+    "brows shot up, mouth open in outrage, a blush climbing her fair cheeks"
+   ]
+  },
+  {
+   "id": "northerner-woman--melee-unorthodox-3",
+   "name": "Nordic Last-Bowl Pepper Cook",
+   "twist": "a company cook who swore never to eat until the last soldier is fed, keeps the oath even through sieges, and then carries her cold bowl as far from all of them as she can get to season it in peace",
+   "personality": "curt, solitary and immovably dutiful; a full pot is the only affection she admits to",
+   "archetypes": [
+    "honor-bound",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair skin flushed at the nose, a straight strong nose, a square soft jaw, deep-set steel-blue eyes and a small scar through one pale brow; copper-red hair in a tight crown braid",
+   "bodyText": "curvy build, full bust, small waist and round hips with firm cook's arms; fair skin showing at the bare shoulders, upper arms and through the laced side openings",
+   "heightCm": 168,
+   "clothes": "a dragonkin-style outfit of skintight vermilion hide: a sleeveless laced corset-vest stamped with overlapping scales, a high collar with two small curved horn points, open lacing down both sides; matching hide breeches laced along the outer thigh, charcoal wrapped forearms, clawed brass toe caps on charcoal boots",
+   "clothingSubtype": "laced dragon-scale hide",
+   "kit": "an arm-long bronze pepper mill, heavy as a mace, with a flanged head and a crank on top; a wooden bowl of stew; a horn spoon tucked in her belt",
+   "variant": "flanged bronze pepper mill",
+   "work": "Cooking: cranking pepper into a cauldron in slow full turns; ladling out bowls and counting each soldier with a nod",
+   "palette": [
+    [
+     "dragon vermilion",
+     "#c8371f"
+    ],
+    [
+     "hearth charcoal",
+     "#35302f"
+    ],
+    [
+     "pale bronze",
+     "#c9a35c"
+    ]
+   ],
+   "pose": "Sitting with one leg tucked beneath her and the wooden bowl nestled in her lap, she hugs the long bronze pepper mill upright against her left shoulder with her left arm, its flanged head tilted over the bowl. Her right hand turns the crank, dark pepper falling on the stew. She glances up, brows level, caught alone.",
+   "shape": "sit",
+   "setting": "At night by lamplight, clear, in the star dome: dark violet glass pricked with gold constellations, a giant brass model of circling planets, a tilted observing couch beneath her.",
+   "faces": [
+    "level, guarded stare, lips closed, chin slightly tucked",
+    "rare lopsided grin, proud and warm, one scarred brow lifted",
+    "cold hard glare, jaw set, nostrils tight",
+    "caught mid-sneeze start, eyes watering wide, nose and cheeks bright red"
+   ]
+  },
+  {
+   "id": "northerner-woman--melee-unorthodox-4",
+   "name": "Slavic Skittle-Oracle Drillmistress",
+   "twist": "a drillmistress who believes fate speaks through falling skittles, bets her month's pay on every throw, and counts each loss as a holy truth she was lucky to hear",
+   "personality": "blissfully calm, devout and reckless; smiles the same smile whether she wins a horse or loses her boots",
+   "archetypes": [
+    "zealot",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a Slavic face with rosy fair skin, full round cheekbones, a soft wide nose, a deep dimple in the chin and large clear brown eyes; thick wheat-gold hair in two looped braids",
+   "bodyText": "voluptuous build, very full bust, broad hips and powerful thighs, strong throwing shoulders; rosy fair skin at the face, throat and bared forearms",
+   "heightCm": 178,
+   "clothes": "a plain company drill uniform: a mustard wool jacket buttoned snugly over the bust, sleeves rolled to the elbow, a birch-white neckcloth; slate-blue wool breeches tight over the hips, a plain buckled belt, grey felt boots with hide soles",
+   "clothingSubtype": "plain drill uniform",
+   "kit": "a thick arm-long gorodki throwing bat of cornel wood bound in iron rings; a second iron-ringed bat through her belt; a small bag of wagered coins and rings",
+   "variant": "iron-ringed gorodki bat",
+   "work": "Athletics: stacking short wooden skittles into a figure with quick careful hands; hurling the bat low from a running step",
+   "palette": [
+    [
+     "drill mustard",
+     "#d3a02a"
+    ],
+    [
+     "slate blue",
+     "#4a6079"
+    ],
+    [
+     "birch white",
+     "#eee9dc"
+    ]
+   ],
+   "pose": "Weight thrown onto her bent left leg, right leg trailing on its toes, she has just flung the iron-ringed bat sidearm, and it spins level through the air beyond her open right hand. Her left hand presses the coin bag to her heart. Her braids whip forward; her face is serenely, completely certain.",
+   "shape": "throw or toss",
+   "setting": "At noon, in snowfall, at the shieldloom palisade: rows of painted bucklers lashed to bending beams, gray shield sails, a small stack of wooden skittles on the snow.",
+   "faces": [
+    "tranquil half-smile, clear steady gaze",
+    "beaming dimpled grin, cheeks rosy, utterly sure of winning",
+    "smile gone, brows lowered, gaze burning with conviction",
+    "mouth a round O, brows high, deep blush over both cheeks"
+   ]
+  },
+  {
+   "id": "northerner-woman--melee-unorthodox-5",
+   "name": "Nordic Prize-Cup Champion",
+   "twist": "a squad leader who won the company prize cup from her great rival by one point, now fights with it so that nobody can take it back, and after every blow looks round for her captain to say well done",
+   "personality": "boastful, tireless and openly starved for praise; a bruise earned while winning is her favourite jewel",
+   "archetypes": [
+    "rival",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair freckled skin, a short straight nose nicked across the bridge, wide apple cheeks, bright sky-blue eyes and a gap between her front teeth; shaggy platinum hair cropped to the jaw",
+   "bodyText": "curvy build, full bust, trim waist, round hips and sturdy legs, all shown by the close fit; fair freckled skin at the face and hands only",
+   "heightCm": 174,
+   "clothes": "a close-fitted bilberry-purple quilted gambeson buttoned to the chin, shaped tightly to bust and waist and ending at the hip, with a thick white fur collar and silver-thread knotwork cuffs; snug grey wool breeches, purple winingas wrapped to the knee, sturdy fur-topped boots",
+   "clothingSubtype": "fitted Viking gambeson",
+   "kit": "a huge two-handled silver prize cup on a heavy solid foot, its bowl covered in dents; a victor's ribbon pinned to her collar",
+   "variant": "two-handled prize cup",
+   "work": "Leadership: racing her own squad up the rampart steps; clapping each soldier's shoulder and waiting, bright-eyed, for one back",
+   "palette": [
+    [
+     "bilberry purple",
+     "#5b3a86"
+    ],
+    [
+     "prize silver",
+     "#cfd3d8"
+    ],
+    [
+     "wolf grey",
+     "#7c7f85"
+    ]
+   ],
+   "pose": "Driving off her long back leg into a deep lunge, she rams the prize cup straight out foot first, both fists tight on its curling handles, arms at full stretch. The solid silver foot punches through the middle of a round shield, its planks bursting apart. She grins with all her teeth, eyes shining.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in thin fog, at the lime kiln: a fat bottle-shaped kiln of scorched yellow brick, its white-hot mouth, drifts of chalky powder, a splintering round shield.",
+   "faces": [
+    "bright expectant look, chin up, lips just parted",
+    "huge gap-toothed grin, eyes sparkling with triumph",
+    "teeth gritted, brows slammed down, freckled nose wrinkled",
+    "melting blush from cheek to cheek, eyes round, mouth wobbling at sudden praise"
+   ]
+  },
+  {
+   "id": "northerner-woman--melee-unorthodox-6",
+   "name": "Nordic Cymbal-Swindled Smith",
+   "twist": "a rude smith who was sold a pair of festival cymbals as southern dancing shields, believed every word, ground their rims to razors, and now insults anyone who tries to tell her what they are",
+   "personality": "says the nastiest thing first, then trusts whatever answer she is given; has bought the same bridge twice",
+   "archetypes": [
+    "innocent",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a Nordic face with milky fair skin, a sharp pointed chin, a small high-bridged nose, pale lashes and wide guileless violet-blue eyes; waist-long strawberry-blonde hair in a high tail",
+   "bodyText": "slender build, long legs, flat toned stomach and lean smith's arms; milky fair skin bare at the shoulders, midriff and thighs, a few small pale burn marks on the forearms",
+   "heightCm": 178,
+   "clothes": "a southern dancer's outfit: a magenta silk halter band knotted firmly over the bust and edged in bronze discs, a short magenta wrap skirt slit on both hips over fitted dark shorts, a wide bronze hip belt, turquoise sashes at the wrists, strapped sandals laced to the knee",
+   "clothingSubtype": "southern festival dancer",
+   "kit": "two broad bronze cymbals with razor-ground rims, each held by a turquoise strap over the knuckles; a small smith's file tucked in the hip belt",
+   "variant": "razor-rimmed cymbals",
+   "work": "Smithing: drawing a file round a bronze rim in long strokes; flicking the edge with a fingernail and scowling at it",
+   "palette": [
+    [
+     "festival magenta",
+     "#c72f74"
+    ],
+    [
+     "bright bronze",
+     "#c98f3d"
+    ],
+    [
+     "desert turquoise",
+     "#2fa7a3"
+    ]
+   ],
+   "pose": "Spinning on the ball of her left foot, right leg bent behind her, she sweeps both cymbals round in one level turn, right arm stretched out in front, left arm trailing behind. The leading rim has sheared a spear shaft in two, the halves tumbling. Her hair streams round her; she sticks out her tongue in scorn.",
+   "shape": "side swing",
+   "setting": "At dawn, in falling ash, in the endless war: a limbo battlefield, tents in rows, a palisade, weapon racks, a severed spear shaft.",
+   "faces": [
+    "wide clear eyes, lips pushed into a faint unimpressed pout",
+    "smug bright grin, chin tipped up, one pale brow cocked",
+    "sneer baring her teeth, brows pinched, pointed chin jutting",
+    "jaw dropped, eyes enormous, scarlet to the ears as the truth dawns"
+   ]
+  }
+ ],
+ "tokens": 9720,
+ "secs": 90
+}

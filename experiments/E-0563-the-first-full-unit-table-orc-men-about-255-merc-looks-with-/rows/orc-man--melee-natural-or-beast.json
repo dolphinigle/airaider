@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-man--melee-natural-or-beast-1",
+   "name": "Pendulum-Strolling Ram",
+   "twist": "a sunny trap-tester who wanders through every deadly course the company builds, forgets which parts were meant to hurt, and goes round again for the ones that did",
+   "personality": "dreamy, cheerful and empty-headed; greets every bruise like a present and survives on pure luck",
+   "archetypes": [
+    "airhead",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a broad, open orc face with warm moss-green skin, short blunt tusks, sleepy honey-coloured eyes, a flat nose with a small fresh scrape across it, and fluffy cream-white curls falling over the brow",
+   "bodyText": "bara build: huge square chest, sculpted abs showing through the tight cloth, thick arms and heavy thighs, moss-green skin bare only at the face and hands",
+   "heightCm": 196,
+   "clothes": "a high-necked persimmon wool doublet laced tight down the front and moulded to his chest and abs, long fitted sleeves wrapped in cream cloth strips from wrist to elbow, snug deep-teal breeches, a braided rope belt and soft cloth-wrapped ankle boots",
+   "clothingSubtype": "close-laced acrobat's doublet and breeches",
+   "kit": "thick curled horn-knuckled fists as natural weapons; a coil of thin trip-cord at the belt; his beast form, a great cream-fleeced mountain ram with heavy curled horns",
+   "variant": "ram beast form",
+   "work": "Roguery: tests and disarms traps; presses a floor plate with his toes, then pinches the trip-cord and snips it",
+   "palette": [
+    [
+     "persimmon",
+     "#d9602b"
+    ],
+    [
+     "fleece cream",
+     "#efe3c8"
+    ],
+    [
+     "deep teal",
+     "#1f5a5e"
+    ]
+   ],
+   "pose": "Ambling forward in mid-step, weight rolling onto his front foot, one palm held out and cupped to catch raindrops, the other hand rubbing a bruised shoulder. His soaked doublet clings to his chest, and he beams with dreamy delight. Close behind him his great cream ram steps forward with the same raised foreleg.",
+   "shape": "walk or stride",
+   "setting": "At night by lamplight, in rain, on the pendulum bridge: thin natural rock bridge, misty chasm, swinging stone weights, blunt axe blades, red streamers.",
+   "faces": [
+    "sleepy honey eyes on the viewer, lips slightly parted, a mild and faraway smile",
+    "a wide sunny grin over blunt tusks, cheeks bunched, curls bouncing",
+    "brows pulled down in a puzzled scowl, jaw stuck out, tusks bared",
+    "eyes huge and mouth a round O, cheeks flushed dark green, curls standing on end"
+   ]
+  },
+  {
+   "id": "orc-man--melee-natural-or-beast-2",
+   "name": "Grudge-Bowl Bear",
+   "twist": "a company potter who paints every wrong done to his friends on a clay bowl, repays it to the exact measure, then smashes the bowl and never speaks of it again",
+   "personality": "calm, patient and utterly dependable to his own side; a slow and certain menace to anyone on a bowl",
+   "archetypes": [
+    "vengeful",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "a heavy, handsome orc face with deep grey-green skin, long upward tusks capped in fired clay, steady pale-blue eyes under thick straight brows, a notched left ear, and dark brown hair tied in a rough topknot above a short full beard",
+   "bodyText": "bear build: massive rounded shoulders, a thick heavy chest and a solid broad belly, tree-trunk arms, smooth grey-green skin bare from neck to waist",
+   "heightCm": 195,
+   "clothes": "a sleeveless cobalt robe-coat hanging wide open off both shoulders to bare his whole chest and belly, its edges painted with cream glaze-like waves, loose clay-brown trousers tied at the calves, a wide cream waist sash and bare feet with wrapped ankles",
+   "clothingSubtype": "open-robed potter",
+   "kit": "long black bear claws grown from both hands as natural weapons; a small painted clay bowl tied at the sash; his beast form, a huge dark-brown bear",
+   "variant": "bear beast form",
+   "work": "Artistry: throws and paints pots; draws up the wet clay wall between his thumbs, then turns the bowl slowly against a loaded brush",
+   "palette": [
+    [
+     "cobalt glaze",
+     "#2b4fa8"
+    ],
+    [
+     "fired clay",
+     "#b0623c"
+    ],
+    [
+     "bone glaze",
+     "#e9dfcb"
+    ]
+   ],
+   "pose": "Reared up to his full height with feet planted wide, both clawed hands high above his head at the top of a crushing double slam, chest and belly stretched, open coat flaring back from his arms. His face is cold and level, eyes fixed downward. Behind him his huge brown bear rears in the same stance, paws raised.",
+   "shape": "overhead",
+   "setting": "At dawn, in gloom, in the possessed town: houses burning from within, hellfire braziers, hanging chains, charred ground.",
+   "faces": [
+    "steady pale-blue eyes on the viewer, beard still, an unreadable calm",
+    "a slow, confident grin lifting the clay-capped tusks, one thick brow raised",
+    "brows low and level, nostrils flared, teeth clenched in cold anger",
+    "brows shot up, mouth hanging open in his beard, topknot slipping sideways, ears flushed"
+   ]
+  },
+  {
+   "id": "orc-man--melee-natural-or-beast-3",
+   "name": "Captain's-Nod Gatebreaker",
+   "twist": "a brilliant pathfinder who can see at a glance exactly where any gate will break, and will stand in front of it all week unless his captain nods",
+   "personality": "proud of his mind and prouder of his obedience; explains the sums first and charges second",
+   "archetypes": [
+    "blind loyalist",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a sharp, square-jawed orc face with bright leaf-green skin, short thick tusks, keen amber eyes, a brass ring through the nose, clean-shaven cheeks, and glossy black hair shaved at the sides and combed flat back",
+   "bodyText": "bara build: enormous shoulders and neck, slab chest, sculpted abs showing where the jacket falls open, powerful thighs, bright leaf-green skin",
+   "heightCm": 192,
+   "clothes": "a short mustard light-infantry jacket with plum cuffs and rows of pewter buttons, worn unbuttoned over a bare chest, its right sleeve cut away to free a huge shoulder strapped with a thick hide pad, fitted plum breeches and tall black buttoned gaiters over hobnailed shoes",
+   "clothingSubtype": "open light-infantry jacket with a ramming pad",
+   "kit": "a horn-hard right shoulder and heavy fists as natural weapons; a folded measuring cord at the hip; his beast form, a black war bull with a brass nose ring",
+   "variant": "bull beast form",
+   "work": "Nature: scouts paths and reads the ground; crouches to crumble soil between his fingers, then stretches his cord along a hoofprint",
+   "palette": [
+    [
+     "mustard",
+     "#d3a22a"
+    ],
+    [
+     "military plum",
+     "#5a2850"
+    ],
+    [
+     "pewter",
+     "#9aa0a3"
+    ]
+   ],
+   "pose": "Driving forward in a low shoulder charge, rear leg fully stretched, his padded right shoulder snapping a striped wooden barrier in two. His right fist is tucked to his ribs, his left arm thrown back for balance, the open jacket streaming. He looks fiercely certain. Right behind him his black bull charges with its head lowered.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, under a clear sky, at the toll tunnel: mountain road, horseshoe brick arch shaped as a screaming face, hanging lanterns, a striped wooden barrier.",
+   "faces": [
+    "keen amber eyes on the viewer, chin level, a composed and knowing look",
+    "a smug, confident grin, one brow arched, nose ring tilted",
+    "head lowered like a bull, eyes glaring up from under hard brows, teeth gritted",
+    "amber eyes popping, mouth crooked in disbelief, a lock of slick hair sprung loose, cheeks flushed"
+   ]
+  },
+  {
+   "id": "orc-man--melee-natural-or-beast-4",
+   "name": "Sore-Losing Yard Farrier",
+   "twist": "a blunt farrier who has turned shoeing, breakfast and drawing water into contests against one rival smith, who has never noticed they are competing",
+   "personality": "fiercely competitive and brutally honest; tells you your work is bad and then stays up all night to beat it",
+   "archetypes": [
+    "rival",
+    "blunt"
+   ],
+   "changed": "",
+   "face": "a lean, striking orc face with cool sea-green skin, slim sharp tusks, narrow golden eyes, high cheekbones with a pale burn fleck on one, strong slanted brows, and choppy rust-red hair damp at the nape",
+   "bodyText": "hunk build: broad shoulders tapering to a narrow waist, a strongly muscled back, defined forearms, sea-green skin showing at the rolled sleeves and open collar",
+   "heightCm": 181,
+   "clothes": "a plain company-issue shirt of pale-blue linen, damp across the back, sleeves rolled above the elbow and collar unlaced, straight dove-grey work trousers held by crossed hide straps over the back, a folded farrier's apron tucked through the belt and scuffed brown boots",
+   "clothingSubtype": "plain company work uniform",
+   "kit": "short hooked claws as natural weapons; a brass water dipper; a horseshoe rasp in the belt; his beast form, a large orange tiger",
+   "variant": "tiger beast form",
+   "work": "Smithing: shoes the company's horses; draws the rasp along a hoof edge, then taps the nails home with quick short blows",
+   "palette": [
+    [
+     "pale linen blue",
+     "#a9c8dc"
+    ],
+    [
+     "dove grey",
+     "#86868c"
+    ],
+    [
+     "dipper brass",
+     "#c8963e"
+    ]
+   ],
+   "pose": "Seen from behind with his weight on one hip, he twists to look back over his shoulder, a dripping brass dipper halfway to his mouth in his right hand, his left hand spread on the well's stone rim. His golden eyes are narrowed, his lip curled off one tusk. Beside his far hip his orange tiger looks back with the same glare.",
+   "shape": "turn",
+   "setting": "In the morning, in thin fog, at the fort yard's well: deep round well, little shingled roof, crank and wet rope, mossy stones, upturned buckets.",
+   "faces": [
+    "narrow golden eyes on the viewer, mouth flat, plainly unimpressed",
+    "a sharp, triumphant grin showing one slim tusk, chin lifted",
+    "brows slanted hard, lips peeled back in a snarl, a vein at the temple",
+    "eyes wide and brows crooked, mouth stammering open, a dark blush across the cheekbones"
+   ]
+  },
+  {
+   "id": "orc-man--melee-natural-or-beast-5",
+   "name": "Main-Course Crocodile",
+   "twist": "a grumbling camp cook who complains for a week about every dinner invitation, believes each one is kindly meant, and has now been the intended main course four times",
+   "personality": "crotchety and long-winded on the outside, sweetly trusting underneath; hurt afresh each time a host turns out to be a vampire",
+   "archetypes": [
+    "curmudgeon",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a rugged, good-looking orc face with dark olive-green skin, wide-set crooked tusks, large soft brown eyes under permanently furrowed brows, a bent nose, grey-streaked stubble, and wet shoulder-length black braids",
+   "bodyText": "hunk build: hard round chest, cut waist, long powerful legs, dark olive-green skin almost entirely bare, a ridge of small crocodile scales running over each shoulder",
+   "heightCm": 183,
+   "clothes": "a brief turquoise loincloth slung low on a knotted cord, hips and thighs bare, a coral-red dinner napkin knotted round his neck, a single strap of ivory crocodile teeth across the bare chest, and rope-wrapped forearms and shins",
+   "clothingSubtype": "river-hunter's loincloth with a dinner napkin",
+   "kit": "thick ridged crocodile claws as natural weapons; a small wooden spice box tied at the hip; his beast form, a heavy dark-green crocodile",
+   "variant": "crocodile beast form",
+   "work": "Cooking: cooks river stew for the camp; pinches spice from his box over the pot, then tastes from the ladle with a scowl",
+   "palette": [
+    [
+     "turquoise",
+     "#2fb3ad"
+    ],
+    [
+     "coral red",
+     "#e2574c"
+    ],
+    [
+     "tooth ivory",
+     "#ece2c6"
+    ]
+   ],
+   "pose": "In mid-leap, whole body clear of the ground, knees drawn up and back arched, both clawed hands spread wide before him to seize, braids and napkin whipping behind. His mouth is open in an indignant roar, his big brown eyes wounded. Below and behind him his dark-green crocodile surges up out of the water with its jaws agape.",
+   "shape": "leap",
+   "setting": "At dusk, in a storm, off the jetty of the misty lake isle: manor on an island, black boat, black banners, bats, blood-red candles.",
+   "faces": [
+    "soft brown eyes on the viewer under furrowed brows, mouth turned down in a habitual grumble",
+    "a crooked, confident grin that smooths the frown away, eyes crinkled",
+    "brows knotted, crooked tusks bared, shouting mid-complaint",
+    "big eyes round and betrayed, jaw dropped, braids flying, napkin askew at the throat"
+   ]
+  },
+  {
+   "id": "orc-man--melee-natural-or-beast-6",
+   "name": "Idol-Teasing Pangolin Scholar",
+   "twist": "a jittery cult-lore scholar who carries cursed idols out of temples for study, and teases them the whole way because joking is all that keeps him from bolting",
+   "personality": "playful, gentle and frightened of everything; the worse the danger, the sillier his jokes",
+   "archetypes": [
+    "tease",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a wide, friendly orc face with pale yellow-green skin, small rounded tusks, darting violet eyes, full cheeks with a nervous flush, a short chestnut beard in two small plaits, and a thick chestnut mane swept back",
+   "bodyText": "bear build: very broad and heavy, deep chest and thick sturdy middle, massive arms, pale yellow-green skin showing at the bare upper arms and throat",
+   "heightCm": 197,
+   "clothes": "a cuirass of large overlapping leaf-shaped bronze plates, shaped to his broad chest and belly, with a tall plated collar and layered bronze shoulder guards, upper arms bare above bronze bracers, over a quilted lilac arming coat split at the thighs, cream trousers and plated bronze boots",
+   "clothingSubtype": "leaf-plate bronze cuirass over a quilted coat",
+   "kit": "long curved digging claws as natural weapons; a squat stone idol covered in carved eyes; a book pouch at the belt; his beast form, a big bronze-scaled pangolin",
+   "variant": "pangolin beast form",
+   "work": "Lore: studies cult relics; brushes ash from a carving with one claw tip, then turns the idol to copy its other side",
+   "palette": [
+    [
+     "pangolin bronze",
+     "#a9763b"
+    ],
+    [
+     "lilac",
+     "#9c82c4"
+    ],
+    [
+     "candle cream",
+     "#f0e4c4"
+    ]
+   ],
+   "pose": "Lugging a squat stone idol against his breastplate, leaning back under its weight in a careful heavy step, his left arm hooked beneath it, his right clawed hand clapped over the idol's largest carved eye. He grins crookedly down at it, sweat on his brow, shoulders hunched to his ears. Behind him his bronze pangolin walks upright, forepaws clutched to its chest.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in ashfall, at the shrine of the dreaming god: a sky full of eyes, candle rings, robed effigies, stone altars.",
+   "faces": [
+    "violet eyes on the viewer, a small uneasy smile, shoulders a little raised",
+    "a broad, cheeky grin with one eye winking, beard plaits swinging",
+    "brows pinched and jaw set, rounded tusks bared, brave and trembling",
+    "eyes bulging, teeth chattering in a crooked grimace, mane puffed out, cheeks blazing"
+   ]
+  }
+ ],
+ "tokens": 9621,
+ "secs": 87
+}

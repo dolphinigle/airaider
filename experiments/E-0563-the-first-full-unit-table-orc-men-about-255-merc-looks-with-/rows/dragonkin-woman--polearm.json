@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--polearm-1",
+   "name": "Colour-Tasting Bread-Peel Guard",
+   "twist": "a guard-scholar writing the great book of what every colour tastes like, who believes any stranger claiming to be a cook and has so far let four burglars in for supper",
+   "personality": "sunny, trusting and always hungry; shares her last crust with anyone and is honestly puzzled when they turn out to be thieves",
+   "archetypes": [
+    "innocent",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "a round-cheeked, open face with warm peach skin, big honey-brown eyes, a short upturned nose and a blue smudge at the corner of her lips; fluffy wheat-blonde hair in a loose side braid; short cream horns curling back like croissants, a few yellow scales on her cheekbones",
+   "bodyText": "athletic build, firm shoulders, toned arms and strong thighs under close-fitting cloth; warm peach skin, a few butter-yellow scales at the throat and wrists, a sturdy butter-yellow dragon tail",
+   "heightCm": 176,
+   "clothes": "a plum-brown guard's jacket cut tight to the waist with two rows of horn buttons, the collar open on her throat; butter-yellow fitted breeches with a plum side stripe, a sky-blue neckerchief, a wide hide belt, knee-high brown boots dusted with flour",
+   "clothingSubtype": "fitted town-guard uniform with a baker's touch",
+   "kit": "a long ash-hafted bread peel with a broad, flat, iron-edged blade; a small tasting notebook and a heel of bread at her belt",
+   "variant": "iron-edged bread peel",
+   "work": "Lore: touches a pinch of ground colour to her lip with a fingertip; scribbles the taste into her notebook with the quill held in her fist",
+   "palette": [
+    [
+     "butter yellow",
+     "#f2cf63"
+    ],
+    [
+     "plum brown",
+     "#5a2a3c"
+    ],
+    [
+     "sky blue",
+     "#7fb6d9"
+    ]
+   ],
+   "pose": "Weight thrown onto her front foot and hips twisting through, she flings a huge fan of ultramarine powder off the broad blade of the bread peel, left hand far up the haft, right hand at its butt. Her braid and tail whip round behind her, a crust of bread is clamped in her teeth, and her eyes are wide and eager.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in fog, in the pigment room: a small white room splashed with spilled paint, sacks of powdered ultramarine, crimson and yellow, grinding slabs, coloured footprints.",
+   "faces": [
+    "head a little tilted, soft trusting smile, blue smudge at the lip, bright eyes on the viewer",
+    "broad confident grin with crumbs on her chin, cheeks round, eyes sparkling at the viewer",
+    "brows drawn down hard, cheeks puffed, lips pressed tight, wounded glare straight at the viewer",
+    "mouth fallen open with a bit of crust dropping from it, eyes huge on the viewer, cheeks bright pink"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--polearm-2",
+   "name": "Newt-Pinned Overlady of the Empty Council",
+   "twist": "a hermit scout who rules the caves as the Eclipse Overlady, has set out twelve seats for a dark council she would never dream of inviting anyone to, and cannot rise from her throne while a newt is asleep on her",
+   "personality": "grand, sinister and theatrical when she thinks she is alone; curt and wary with people, helplessly gentle with small damp creatures",
+   "archetypes": [
+    "chuunibyou villain",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a sharp, haughty face with pale cool skin, a narrow pointed chin, thin arched brows and mismatched eyes, one hot pink and one dark grey; straight black hair to the jaw with a long fringe; tall ridged black horns sweeping upward, verdigris scales along the temples",
+   "bodyText": "athletic build, long and strong, with hard thighs and a trim waist; pale cool skin bare at the throat, upper arms and upper thighs between the plates, verdigris scales on the shoulders, a long verdigris dragon tail",
+   "heightCm": 179,
+   "clothes": "full plate enamelled soot black with verdigris edges: a shaped breastplate, spiked pauldrons, long clawed gauntlets, fluted tassets over black fitted shorts, and greaves to mid-thigh that leave a band of bare thigh; a tattered hot-pink half-cape pinned at one shoulder",
+   "clothingSubtype": "dark overlord full plate",
+   "kit": "a black-hafted spear whose head is an open iron ring with a long point rising through it; a coil of cave rope and a tinder pouch at her hip",
+   "variant": "eclipse ring-headed spear",
+   "work": "Survival: scrapes lichen from a stone into a pouch with a gauntlet claw; knots a trip-line low and tests it with one finger",
+   "palette": [
+    [
+     "verdigris",
+     "#3e8f7c"
+    ],
+    [
+     "soot black",
+     "#1e1b22"
+    ],
+    [
+     "hot pink",
+     "#e0417f"
+    ]
+   ],
+   "pose": "Sprawled on her back like a queen on a couch, one armoured knee raised and the other leg hanging loose, she spreads her left gauntlet across her face so that only the pink eye glares between the fingers. Her right hand steadies the ring-headed spear along her side. A tiny pale newt sleeps curled on her breastplate.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in rain, in the mushroom deep: glowing blue mushrooms tall as houses, floating spores, frilled shelf fungi, a still pool. One broad fungus shelf serves as her throne.",
+   "faces": [
+    "chin lifted, cool guarded stare down her nose at the viewer, lips closed",
+    "wicked villain's grin with one fang showing, pink eye gleaming at the viewer through her fringe",
+    "brows low and jaw set, a cold flat glare at the viewer, shoulders squared",
+    "both brows shot up, mouth wobbling, pale cheeks flaming pink, caught-out eyes on the viewer"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--polearm-3",
+   "name": "Tentacle-Splinting Grievance Doctor",
+   "twist": "a courteous doctor who treats the horrors no one else will touch, grumbles at them about posture and diet the whole while, and keeps a neat list of which enemy each grateful patient owes her",
+   "personality": "beautifully mannered, endlessly complaining and quite merciless; gives excellent advice and always collects",
+   "archetypes": [
+    "curmudgeon",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a handsome, heavy-lidded face with light golden skin, a strong straight nose, full dark-red lips, a beauty mark under one absinthe-green eye and a faint crease between the brows; thick chestnut hair pinned up with loose curls at the neck; ram-like ivory horns curled beside her ears, a few dark-red scales at the hairline",
+   "bodyText": "curvy build, full bust, soft waist and wide hips; light golden skin bare at the shoulders, cleavage, back and one long thigh, dark-red scales scattered over the collarbones, a thick oxblood dragon tail",
+   "heightCm": 170,
+   "clothes": "an oxblood off-shoulder gown with a boned bodice cut low over the bust and open at the back, its skirt slit to the hip over short oxblood breeches; bone-ivory linen sleeves tied above the elbow, an absinthe-green sash, garter-tied ivory stockings, low buckled shoes",
+   "clothingSubtype": "low-cut physician's gown",
+   "kit": "a long dark-wood pole headed with a pair of great iron bandage shears, slung across her back on a strap; a roll of wide linen bandage; a small bag of salves at her hip",
+   "variant": "shear-headed pole",
+   "work": "Doctor: winds a wide bandage round a splint and pulls it taut; snips the linen end and tucks it under with her thumb",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1423"
+    ],
+    [
+     "bone ivory",
+     "#e8dcc0"
+    ],
+    [
+     "absinthe green",
+     "#9dbf3b"
+    ]
+   ],
+   "pose": "Leaning back with her weight on her rear leg and the other shoe braced on a wooden splint, she hauls a wide strip of linen bandage tight with both fists, arms flexed, hip swung out through the slit skirt. The shear-headed pole hangs slantwise across her back. Her lips are parted mid-complaint, one brow raised in a polite, weary smile.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamplight, in gloom, in the forbidden library: shelves without end, warped stone, staring eyes, violet glow. One thick tentacle from a crack lies bandaged to a wooden splint.",
+   "faces": [
+    "heavy-lidded, patient look at the viewer, one brow slightly raised, lips closed",
+    "warm, gracious grin a little too wide, green eyes bright and fixed on the viewer",
+    "smile gone, crease deep between the brows, lips thin, icy stare at the viewer",
+    "head jerked back, eyes round on the viewer, lips in a small outraged O, a curl fallen over her nose"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--polearm-4",
+   "name": "Banner-Bedding Softness Seeker",
+   "twist": "a champion runner who can think of nothing but the perfect bed, has found that holy banners are the softest cloth in the realm, and has brought down three inquisitors' courts by stealing their bedding",
+   "personality": "half asleep, unhurried and impossible to alarm, until she sees good cloth; then nothing alive can turn her aside",
+   "archetypes": [
+    "obsessive",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a soft, dreamy face with rosy fair skin, drooping lilac eyes with long lashes, a small rounded nose and a pillow crease on one cheek; very long, tousled peach-pink hair; smooth lilac horns that curve down and forward, a sprinkle of lilac scales under the eyes",
+   "bodyText": "curvy build, full bust, soft belly, round hips and strong runner's thighs; rosy fair skin bare at the midriff, shoulders, arms and legs, lilac scales down the outer thighs, a plump lilac dragon tail",
+   "heightCm": 169,
+   "clothes": "a short quilted lilac bodice laced firmly over the bust, its straps slipping off the shoulders; tiny moss-green quilted shorts tied with a peach cord, the midriff bare; one thigh-high moss stocking fallen to the knee, the other up, and soft ankle boots",
+   "clothingSubtype": "quilted bedchamber skimpies",
+   "kit": "a Chinese dagger-axe, its beak-like bronze blade set crosswise on a long moss-green pole; a fat peach-coloured pillow",
+   "variant": "bronze dagger-axe",
+   "work": "Athletics: springs from a crouch into a sprint with the pillow under one arm; stretches a leg along a rail and nods off against her own knee",
+   "palette": [
+    [
+     "lilac",
+     "#b79ae0"
+    ],
+    [
+     "moss green",
+     "#5c6b2f"
+    ],
+    [
+     "peach",
+     "#f5b89a"
+    ]
+   ],
+   "pose": "High in the air, she drops backwards with her body loose and level, as if falling into bed, one knee bent and bare thighs crossed. Her left arm hugs the fat pillow against her cheek; her right swings the dagger-axe out wide, its bronze beak slicing through a sheet of white cloth. Half-lidded eyes, a blissful, sleepy smile, hair streaming upward.",
+   "shape": "leap",
+   "setting": "In the morning, in gloom, in the town on trial: gibbets in the square, unlit pyres, burned books. One tall white holy banner hangs cut half through.",
+   "faces": [
+    "eyes half shut on the viewer, lips slightly parted, head sinking to one side",
+    "slow, smug, sleepy grin, lilac eyes gleaming under heavy lids at the viewer",
+    "suddenly wide awake, brows low, lilac eyes burning at the viewer, jaw tight",
+    "hair on end, eyes popped wide at the viewer, cheeks red, a feather stuck to her lip"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--polearm-5",
+   "name": "Bigger-Throne Curtsying Chairmaker",
+   "twist": "a master chairmaker who assures every ruler that the present throne is far too small for such greatness, and delivers the new one on the exact day agreed, to whoever is wearing the crown by then",
+   "personality": "silken with compliments and exact to the hair's breadth; never late, never ruffled, never on the losing side",
+   "archetypes": [
+    "flatterer",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a neat, elegant oval face with smooth tawny skin, high cheekbones, narrow amber eyes and a thin, well-trained smile; glossy dark-navy hair in a tight low bun with one straight lock at the temple; slim gold-tipped horns lying close along her head, small orange scales at the jaw",
+   "bodyText": "slender build, long legs, narrow waist and small bust, the fitted coat following every line; tawny skin showing only at the face and throat, orange scales up the sides of the neck, a slim tangerine dragon tail",
+   "heightCm": 173,
+   "clothes": "a tangerine high-collared court coat tailored close from throat to waist, gold frogging down the front and knee-length tails open over fitted ink-navy breeches; navy gloves, a gold-braided belt and polished navy riding boots",
+   "clothingSubtype": "tailored court envoy's coat",
+   "kit": "a spetum: a long navy pole with a slim central spike and two gilded side blades curved like swan wings; a folding wooden rule and a small chisel at her belt",
+   "variant": "swan-winged spetum",
+   "work": "Crafting: shaves a curl of wood from a chair arm with a small chisel; runs a gloved thumb along the edge and checks it against her rule",
+   "palette": [
+    [
+     "tangerine",
+     "#e0702a"
+    ],
+    [
+     "ink navy",
+     "#1b2a4e"
+    ],
+    [
+     "old gold",
+     "#d9b44a"
+    ]
+   ],
+   "pose": "Sunk in a deep curtsy, one long leg slid far behind her and her back straight, she draws a coat tail out to the side in her left hand. Her right holds the spetum slanted before her face, three silver table knives caught fast between its gilded swan wings. Her head is gracefully inclined, her amber eyes and courteous smile unmoved.",
+   "shape": "brace or block",
+   "setting": "At dawn, in clear weather, in the ice envoy's hall: carved clear ice blocks, a frozen table set with silver, white bearskins, narwhal tusks framing a tall throne.",
+   "faces": [
+    "composed, pleasant half-smile, head slightly bowed, amber eyes measuring the viewer",
+    "gleaming courtier's grin, one brow lifted, eyes warm and calculating on the viewer",
+    "smile wiped clean, brows level and low, a hard, exact stare at the viewer",
+    "bun sprung loose, eyes round on the viewer, smile frozen crooked, tawny cheeks glowing"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--polearm-6",
+   "name": "First-Broken-Blade Ring Smith",
+   "twist": "a gentle veteran smith who lets every recruit break a first weapon on her guard, forges the pieces into a ring for the spine of her own glaive, and can name the owner of each one by its chime",
+   "personality": "soft-voiced, modest and devoted; corrects a bad stance forty times without raising her voice, and never lets anyone see how proud she is",
+   "archetypes": [
+    "yamato nadeshiko",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a serene, fine-boned mature face with clear ivory skin, long calm teal eyes, faint lines at their corners, a slender nose and a thin old scar through the left eyebrow; straight waist-long black hair with two broad silver streaks, tied low; slender branching silver-white horns, teal scales at the temples",
+   "bodyText": "slender build, tall and willowy, with lean corded forearms, a narrow waist and long legs under clinging cloth; ivory skin bare at the shoulders, upper arms and a keyhole over the bust, teal scales along the arms, a long, slim, deep-teal dragon tail",
+   "heightCm": 180,
+   "clothes": "a sleeveless deep-teal wrapped bodice wound skintight from a high collar to the hips, with a small keyhole opening over the bust; silver-white fitted hide breeches laced up the outer thighs, a narrow coral cord knotted at the waist, cloth-wrapped forearms, flat black boots",
+   "clothingSubtype": "skintight wrapped cloth and laced hide",
+   "kit": "a tall glaive with a broad single-edged blade and a row of mismatched iron rings through holes along its spine; one small loose iron ring; a light smith's hammer at her waist",
+   "variant": "ring-backed glaive",
+   "work": "Smithing: taps a small glowing ring closed with light, even hammer strokes; lifts it in tongs and turns it slowly to check the round",
+   "palette": [
+    [
+     "deep teal",
+     "#0f5f6b"
+    ],
+    [
+     "silver white",
+     "#e4e8ec"
+    ],
+    [
+     "coral",
+     "#e8705f"
+    ]
+   ],
+   "pose": "Standing tall with her weight on one long leg and the other foot set neatly before it, she rests the grounded glaive upright in her left hand, its row of iron rings hanging along the blade. Her right hand lifts one small iron ring before her eye, and she peers through it, head tilted, with a tender, private smile.",
+   "shape": "power stance",
+   "setting": "At noon, in dusty air, in the summoning temple: a great round gate in the floor, hellfire braziers, hanging chains, charred ground.",
+   "faces": [
+    "tranquil, lips softly closed, calm teal eyes resting on the viewer",
+    "quiet, assured grin, fine lines deepening at her eyes, proud gaze on the viewer",
+    "gentleness gone, scarred brow lowered, a steady, steely glare at the viewer",
+    "eyes wide on the viewer, lips parted, a deep blush over her ivory cheeks, one silver lock fallen across her nose"
+   ]
+  }
+ ],
+ "tokens": 11446,
+ "secs": 108
+}

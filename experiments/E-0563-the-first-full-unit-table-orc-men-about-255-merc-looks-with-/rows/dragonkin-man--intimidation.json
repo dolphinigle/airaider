@@ -1,0 +1,345 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--intimidation-1",
+   "name": "Dusk-Rose Dormouse Saw-Bearer",
+   "twist": "a scarred brute who scares malingerers out of their sickbeds with a rusty bone saw he has never used, hides a dormouse in his sleeve, and smiles brightest whenever someone asks about the friends he lost here",
+   "personality": "Gruff and glaring at work, helpless before anything small and soft, and far too cheerful when the talk turns to himself.",
+   "archetypes": [
+    "scary softie",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with dusk-rose scales, a blunt heavy muzzle, a pale scar across the snout and another through one brow ridge, short swept-back horns with one broken tip, amber eyes, no hair",
+   "bodyText": "a hunk anthro dragon build, broad shoulders, deep chest and narrow waist, dusk-rose scales all over with a lighter cream-pink scaled chest, thick tail, the muscle showing through tight torn cloth",
+   "heightCm": 194,
+   "clothes": "a close-fitting oat linen padded jacket laced to the throat, waist-length, its seams torn and patched, one sleeve in ribbons over a scaled forearm; tight bottle-green wool breeches with ragged knees, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; frayed linen wraps round the shins, worn brown boots",
+   "clothingSubtype": "ragged body-hugging padded jacket and breeches",
+   "kit": "a huge rusty bone saw with a wooden grip, a tame dormouse, a sugared almond",
+   "variant": "rusty bone saw",
+   "work": "intimidation, clearing malingerers from the sick beds: drags a thumb along the saw's teeth, leans over the cot and glares",
+   "palette": [
+    [
+     "dusk-rose",
+     "#b06a78"
+    ],
+    [
+     "oat linen",
+     "#cbb994"
+    ],
+    [
+     "bottle green",
+     "#2f5a45"
+    ]
+   ],
+   "pose": "He sits hunched on a low cot, knees apart, the huge rusty saw propped against his thigh. His left palm is cupped at chest height round a tiny dormouse, and his right finger and thumb offer it a sugared almond. His scarred brow still scowls while his mouth has melted into a soft, foolish smile.",
+   "shape": "sit",
+   "setting": "In the morning, in rain, in the field hospital: a white canvas awning, a line of folded linen, wooden cots.",
+   "faces": [
+    "flat heavy-lidded glare, scarred brow low, mouth shut tight",
+    "wide bright fanged grin, cheeks lifted, eyes a little too shiny",
+    "brow ridges clenched, teeth bared, nostrils flared, scar pulled taut",
+    "eyes round, muzzle flushed dark pink, jaw dropped, a dormouse peeking from his collar"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-2",
+   "name": "Raven-Green Bribe-Purse Reckoner",
+   "twist": "a dry plotter who believes everyone has a price, buys a fort's cook, sentries and gate-sergeant a month ahead, and beats whoever would not sell with the purse of silver they turned down",
+   "personality": "Patient, genial and utterly without illusions; he would love to be proved wrong and has stopped expecting it.",
+   "archetypes": [
+    "cynic",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with raven-green scales, a long narrow muzzle, hooded pale-gold eyes, fine ridges along the jaw and tall straight black horns, no hair",
+   "bodyText": "a hunk anthro dragon build, tall and powerful with square shoulders and long strong legs, raven-green scales all over, a lighter sage-green scaled throat and chest, a long heavy tail",
+   "heightCm": 198,
+   "clothes": "blackened fluted half-plate with ochre-gold edging: a fitted breastplate, layered pauldrons, full arm plates and gauntlets, short tassets over black quilted breeches, plate greaves, an ochre silk scarf knotted at the throat",
+   "clothingSubtype": "dark fluted half-plate with gilt edges",
+   "kit": "a long purse of riveted mail packed with silver coins on a short iron chain, a small wax tablet at the belt",
+   "variant": "mail coin-purse flail",
+   "work": "intimidation, naming each officer's price to his face: weighs the purse in one palm, lets the coins pour slowly back",
+   "palette": [
+    [
+     "raven green",
+     "#1f3b33"
+    ],
+    [
+     "blackened steel",
+     "#3b3a40"
+    ],
+    [
+     "ochre gold",
+     "#c9962e"
+    ]
+   ],
+   "pose": "Feet wide and hips twisting, he whips the bulging mail purse round at chest height on its taut short chain, right arm fully extended, a few silver coins spilling from its mouth. His left gauntlet is held open and low for balance, his tail swung out behind him. One brow ridge is raised over a thin, unsurprised smile.",
+   "shape": "side swing",
+   "setting": "At dawn, in gloom, in the fort: rows of tents, a timber palisade, company banners, weapon racks.",
+   "faces": [
+    "hooded eyes, one brow ridge slightly raised, mouth level",
+    "slow, sly, closed-mouth grin with one fang showing",
+    "eyes narrowed to gold slits, jaw set, lip curled off the teeth",
+    "both brow ridges shot up, eyes wide, mouth open and crooked in honest surprise"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-3",
+   "name": "Pale-Lilac Back-Painted Rookie",
+   "twist": "a recruit too shy to look anyone in the eye, who painted a snarling monster's face across his own back so that he can frighten thieves away while facing the other direction",
+   "personality": "Bashful, earnest and easily flustered; practises everything twice and apologises to the people he scares.",
+   "archetypes": [
+    "shrinking violet",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with pale lilac scales, a smooth rounded young-adult muzzle, big plum-coloured eyes, small curled ivory horns, a smudge of charcoal on the snout, no hair",
+   "bodyText": "a bara anthro dragon build, very broad back, thick arms, huge chest and sculpted abs, pale lilac scales all over with a near-white scaled chest, the whole muscled back bare down to the thick tail",
+   "heightCm": 197,
+   "clothes": "a backless black wool halter vest open down the front over bare scaled abs, tied at the nape and waist with vermilion cords; low-slung loose charcoal trousers gathered at the calf, a vermilion rope belt, straw-stuffed snow boots; a snarling fanged monster face painted in black and vermilion across his bare back",
+   "clothingSubtype": "backless halter and low trousers with body paint",
+   "kit": "a stick of charcoal, a small clay pot of vermilion paint",
+   "variant": "painted back snarl",
+   "work": "intimidation, guarding charcoal loads from thieves: squares his shoulders to spread the painted face, flexes so that it scowls",
+   "palette": [
+    [
+     "pale lilac",
+     "#d5cbe2"
+    ],
+    [
+     "charcoal black",
+     "#2a2627"
+    ],
+    [
+     "vermilion",
+     "#d8402a"
+    ]
+   ],
+   "pose": "Seen from behind, his broad bare back fills with the painted snarling face. He twists at the waist to peek over his right shoulder, right hand reaching back to darken one painted fang with a charcoal stick, left hand holding the small paint pot against his hip. His shoulders are hunched, his tail curled round one ankle, his smile tiny and bashful.",
+   "shape": "turn",
+   "setting": "At dawn, in snowfall, on the cedar charcoal road: old cedar trunks, copper scute stamps, black charcoal baskets, vermilion kiln tags.",
+   "faces": [
+    "head slightly ducked, big eyes peering up, mouth small and uncertain",
+    "surprised, proud grin with little fangs, a charcoal smudge across the snout",
+    "brow ridges pinched hard, cheeks puffed, teeth bared in a well-practised scowl",
+    "muzzle flushed deep violet, eyes huge, mouth wobbling, shoulders up to his jaw"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-4",
+   "name": "Parrot-Green Fang-Flower Friend",
+   "twist": "a jungle survivor who has been swallowed twice by the same fanged flower, calls it his oldest friend, and cannot understand why poachers run when he opens its mouth to introduce them",
+   "personality": "Sunny, trusting and nearly unkillable; counts every bite as a misunderstanding.",
+   "archetypes": [
+    "tough survivor",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with parrot-green scales, a broad friendly muzzle, bright orange eyes, a ring of old round bite scars on one cheek, stubby golden horns with a chip in each, no hair",
+   "bodyText": "a bara anthro dragon build, massive shoulders, thick arms, heavy chest and sculpted abs, parrot-green scales all over with a lighter lime-yellow scaled chest, rings of old tooth scars round the thighs and one shoulder, thick tail",
+   "heightCm": 187,
+   "clothes": "a short marigold hide loincloth slung low on the hips with braided side ties, a narrow chest strap strung with broken plant thorns, marigold cloth wound round both forearms, one beaten copper anklet, bare scaled feet",
+   "clothingSubtype": "skimpy jungle loincloth and thorn strap",
+   "kit": "a giant pink carnivorous flower head on a thick cut stem, ringed with long ivory thorns like teeth",
+   "variant": "fanged giant flower",
+   "work": "intimidation, turning poachers back from the deep jungle: strokes the flower's lip, then heaves its jaws apart",
+   "palette": [
+    [
+     "parrot green",
+     "#3fae3a"
+    ],
+    [
+     "marigold",
+     "#f0a51e"
+    ],
+    [
+     "fleshy pink",
+     "#d9607c"
+    ]
+   ],
+   "pose": "Planted in a wide squat stance inside the gaping flower, he braces its thorn-toothed jaws apart, left palm pushing the upper petal above his brow, right palm pressing the lower one down beside his hip. His arms and abs are strained hard, his tail is stiff behind him, and he beams at the viewer like a proud host.",
+   "shape": "brace or block",
+   "setting": "At noon, in thin fog, at the heart-tree: a colossal jungle trunk, red thorn vines, curtains of hanging roots, blue butterflies.",
+   "faces": [
+    "open, easy look, head tipped, a faint friendly smile",
+    "huge beaming grin, eyes crinkled, bite scars creased on the cheek",
+    "brow ridges drawn down, jaw squared, fangs clenched, eyes steady and hard",
+    "eyes popping, mouth a round gape, a pink petal stuck on one horn"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-5",
+   "name": "Brandy-Scale Bought-Tooth Commodore",
+   "twist": "a tipsy naval officer who swears every tooth on his sash came from a captain he bit in battle, buys them by the pound from a barber, and puts the cup down only when one of his crew is in real trouble",
+   "personality": "Loud, flirtatious and gloriously untruthful; quick to vanish from a fight and quicker to return for a friend.",
+   "archetypes": [
+    "braggart",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with brandy-brown scales, a strong square muzzle, sleepy sea-blue eyes, a rosy flush over the snout, long backswept horns with a gold ring on one, no hair",
+   "bodyText": "a bara anthro dragon build, thick neck, enormous chest, heavy arms and sculpted abs, brandy-brown scales all over with a lighter honey-tan scaled chest bared by an open coat, thick tail",
+   "heightCm": 186,
+   "clothes": "an open white naval officer's coat with sea-blue facings, gold braid and brass buttons, worn over a bare scaled chest; a broad blue sash crossing the chest, sewn with rows of mismatched teeth; fitted white breeches, tall black sea boots, a blue bicorne hat",
+   "clothingSubtype": "open naval officer's dress uniform",
+   "kit": "a sash of bought teeth, a pewter rum cup",
+   "variant": "bought-tooth sash",
+   "work": "intimidation, boasting enemy crews into striking their colours: taps one tooth after another, bares his own fangs at the last",
+   "palette": [
+    [
+     "brandy brown",
+     "#8a4a22"
+    ],
+    [
+     "naval white",
+     "#e8e2d2"
+    ],
+    [
+     "sea blue",
+     "#1f5f8f"
+    ]
+   ],
+   "pose": "He lounges on his side, propped on his left elbow, one boot stretched long and the other knee bent up, coat fallen open off his chest. His left hand dangles a tilted pewter cup, his right thumb lifts the tooth-sewn sash toward the viewer. His hat is tipped over one horn, his smirk lazy and flushed.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in cold air, in the flooded arena: two painted galleys locked prow to prow, burning pitch on the water, dark fins; a galley's broad prow deck.",
+   "faces": [
+    "drowsy half-lidded look, hat askew, a faint smirk",
+    "broad swaggering grin, all fangs, one eye winking, snout flushed",
+    "suddenly sober, eyes sharp and cold, jaw hard, no flush",
+    "eyes bulging, hat sliding off one horn, mouth twisted in a guilty grimace"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-6",
+   "name": "Violet Apple-Horned Target Prince",
+   "twist": "a runaway prince who breaks tourney cheats by standing before their target with an apple on his horn, inviting them to shoot, and has never blinked or told anyone his real name",
+   "personality": "Insolent, elegant and unreachable; breaks every rule with perfect manners.",
+   "archetypes": [
+    "bad boy",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with vivid violet scales, a sleek angular muzzle, cold silver eyes, high cheek ridges, a small steel ring through one brow ridge and sharp black upswept horns, no hair",
+   "bodyText": "a hunk anthro dragon build, sleek and hard, wide shoulders, tight waist and strong thighs, vivid violet scales all over with a lighter lavender scaled chest showing through the lacing, a long whip-like tail",
+   "heightCm": 181,
+   "clothes": "a skintight sleeveless black hide jerkin, waist-length, laced down the chest over bare lavender scales, with a high stiff collar; skintight black hide breeches laced at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a thin silver hip chain at one side, black fingerless gloves, tall black boots",
+   "clothingSubtype": "skintight laced hide, rakish noble",
+   "kit": "a red apple spiked on one horn with an arrow through it, three red-fletched arrows",
+   "variant": "arrow-shot horn apple",
+   "work": "intimidation, unnerving crooked archers at the butts: steps in front of the target, crooks a finger for the next shot",
+   "palette": [
+    [
+     "vivid violet",
+     "#6a35c8"
+    ],
+    [
+     "black hide",
+     "#1d1a22"
+    ],
+    [
+     "apple red",
+     "#c8202f"
+    ]
+   ],
+   "pose": "He stands square and unhurried, boots apart, one hip dropped, chin lifted. A red apple sits spiked on his left horn with an arrow clean through it. His left hand holds three red-fletched arrows loosely against his thigh, his right hand is raised at chest height, one finger crooked toward the viewer. His half-smile is cold and daring.",
+   "shape": "power stance",
+   "setting": "In the morning, in rain, on the archery lawn: striped mown grass, round straw targets with painted rings, tall poplars; one straw target close behind him.",
+   "faces": [
+    "cool level stare, chin raised, mouth unreadable",
+    "crooked, cocky grin with one long fang bared, an eyebrow ridge lifted",
+    "silver eyes blazing, muzzle wrinkled, teeth bared in a silent snarl",
+    "eyes wide, lavender blush across the snout, apple juice running down his brow, composure gone"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-7",
+   "name": "Mushroom-Taupe Empty-Boots Warden",
+   "twist": "a mournful cave warden who keeps people out of bad air by holding up a string of empty boots and sighing, and has never admitted that every pair is his own, worn out walking others to safety",
+   "personality": "Gloomy, tender and immovable; expects the worst and turns up every day to prevent it.",
+   "archetypes": [
+    "sweetheart",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with mushroom-taupe scales, a wide heavy muzzle, drooping brow ridges, soft grey-blue eyes with dark rims, thick down-curving ram-like horns, no hair",
+   "bodyText": "a bear anthro dragon build, huge and heavyset with a thick solid belly, rounded shoulders and massive arms, mushroom-taupe scales all over with a lighter cream scaled chest and throat, broad stubby tail",
+   "heightCm": 195,
+   "clothes": "a plain indigo wool work smock, thigh-length and roomy over the belly, collar buttoned high, sleeves rolled to the elbow; a cream knitted scarf wound twice round the neck, loose brown wool trousers, heavy patched boots",
+   "clothingSubtype": "plain cellarman's smock and scarf",
+   "kit": "a rope strung with five worn-out empty boots, a candle in a long-handled brass pan",
+   "variant": "string of empty boots",
+   "work": "intimidation, warning trespassers off the bad air: lifts the string of boots, lowers the candle until its flame shrinks",
+   "palette": [
+    [
+     "mushroom taupe",
+     "#a08c7c"
+    ],
+    [
+     "indigo wool",
+     "#3b4566"
+    ],
+    [
+     "candle yellow",
+     "#f2cf6b"
+    ]
+   ],
+   "pose": "He plods straight toward the viewer in mid-stride, one patched boot landing, his heavy belly leading. His right fist holds up a rope of five empty boots, dangling beside his face. His left hand carries the long-handled candle pan low before his knee, its flame small. His head is bowed, his eyes lifted, sorrowful and kind.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, during a storm, in the yeast caves: a limestone cave, open stone basins of creamy foam, pale fungus shelves, dripping stalactites.",
+   "faces": [
+    "drooping brow, tired gentle eyes, mouth turned down",
+    "small reluctant smile growing at one corner, eyes warm above the scarf",
+    "heavy brow lowered, jaw thrust out, broad teeth showing, eyes wet and fierce",
+    "eyes round, muzzle flushed, scarf ridden up over his chin, mouth open in dismay"
+   ]
+  },
+  {
+   "id": "dragonkin-man--intimidation-8",
+   "name": "Flame-Scarlet Evil-Egg Provost",
+   "twist": "a teasing provost who tosses an egg painted with an evil eye while he questions thieves, cheerfully warning that it curses whoever is nearest when it breaks, and who believes every word of it himself",
+   "personality": "Playful, serene and never unkind; touches wood, counts crows and keeps a feather for luck.",
+   "archetypes": [
+    "tease",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a fully scaled dragon face with flame-scarlet scales, a round good-humoured muzzle, twinkling copper eyes, short thick cream horns tied with a twist of blue thread, small frills along the jaw, no hair",
+   "bodyText": "a bear anthro dragon build, big and thick with a firm round belly, barrel chest, heavy thighs and powerful arms, flame-scarlet scales all over with a lighter apricot scaled chest, a thick tail",
+   "heightCm": 191,
+   "clothes": "a snug slate-teal provost's doublet, waist-length and straining across the chest and belly, with two rows of horn buttons, a stiff cream collar and cream cuffs; close-fitting teal breeches with a cream side stripe, a broad brown belt hung with small bone charms, knee boots, one grey feather pinned at the shoulder",
+   "clothingSubtype": "fitted provost's uniform with luck charms",
+   "kit": "a large cream egg painted with a staring blue eye, a small straw-lined pouch at the belt",
+   "variant": "evil-eye painted egg",
+   "work": "intimidation, questioning shrine thieves: rolls the egg along his knuckles, flips it high and pretends to fumble",
+   "palette": [
+    [
+     "flame scarlet",
+     "#d63a1c"
+    ],
+    [
+     "slate teal",
+     "#2e6b70"
+    ],
+    [
+     "egg cream",
+     "#efe3c4"
+    ]
+   ],
+   "pose": "Up on one foot with the other boot kicked back and his belly swung forward, he has just tossed the painted egg, which hangs in the air at brow height, its blue eye facing the viewer. His right palm is open beneath it, his left hand pinches a bone charm at his belt. He grins sidelong, one brow ridge twitching with worry.",
+   "shape": "throw or toss",
+   "setting": "At noon, in gloom, in the chapel of falling wings: hanging raptor feathers, empty nest circles, layered wing boards, prey-shaped stones.",
+   "faces": [
+    "calm amused look, eyes twinkling, lips pressed on a joke",
+    "broad teasing grin, cheeks round, one eye half closed",
+    "brow ridges low, smile gone, fangs set, jaw frills flared",
+    "eyes crossed in terror at a cracked egg dripping between his horns, mouth agape"
+   ]
+  }
+ ],
+ "tokens": 11626,
+ "secs": 106
+}

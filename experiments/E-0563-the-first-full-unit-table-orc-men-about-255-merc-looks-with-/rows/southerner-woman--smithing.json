@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 sickle-smith sprinting a terrace rim at night, a glowing sickle trailing through the water (walk or stride). 2 scowling novice carrying a stapled stone jackal head like a baby (haul carry or drag). 3 pot-tinker lounging in the giant cauldron she should be mending, its lid held up as a rain roof (recline or lie). 4 hinge-smith sliding the gate's missing pin into her hair (power stance). 5 copperplate smith laughing behind a copper sheet with a snapped sabre stuck in it (brace or block). No shape repeats; sit, kneel, leap, lean and all swings are avoided. Without scenery they still read as a race, a tender rescue, a shirked job, a secret and a fight."
+ ],
+ "rows": [
+  {
+   "id": "southerner-woman--smithing-1",
+   "name": "Indian Terrace-Sprinting Sickle Smith",
+   "twist": "a sickle-smith who says yes to every farmer on the hill, and gets through the impossible pile of orders by sprinting the terrace rims at night with each red-hot blade trailing in the water, which she would have done for fun anyway",
+   "personality": "Breathless, sunny and reckless with her own neck; cannot refuse a favour and never notices she is being used.",
+   "archetypes": [
+    "thrill-seeker",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "an Indian face with warm brown skin, large dark almond eyes under thick arched brows, a softly rounded nose with a small brass nose ring, full lips and a dimpled chin; long black hair in a thick braid coming loose, a smudge of soot on one cheek",
+   "bodyText": "a tall curvy build with a full bust, narrow waist, wide hips and strong runner's thighs; brown skin bare at the shoulders, midriff and legs, shining with sweat",
+   "heightCm": 177,
+   "clothes": "a short lotus-pink cotton choli tied firmly under the bust, very short ink-teal dhoti shorts wrapped tight and low on the hips, a wide hide belt hung with dozens of knotted coloured threads, one hide forearm guard, brass anklets, bare feet",
+   "clothingSubtype": "skimpy field-smith's choli and wrapped dhoti shorts",
+   "kit": "long iron tongs gripping a red-hot curved rice sickle, a small brass oil lantern, a little peening hammer in the belt",
+   "variant": "tongs and glowing sickle",
+   "work": "Sickle-smithing at the forge: peening a curved blade thin along the anvil's edge; drawing it red-hot through a water trough",
+   "palette": [
+    [
+     "lotus pink",
+     "#d9508a"
+    ],
+    [
+     "ink teal",
+     "#0f5c5e"
+    ],
+    [
+     "lantern brass",
+     "#c99a3a"
+    ]
+   ],
+   "pose": "In full barefoot sprint toward the viewer, front knee driving high and back foot pushing off, body leaning into a curve. Her right arm stretches low and back with the long tongs, the glowing sickle slicing the water in a line of steam. Her left hand holds the lantern out for balance. Braid flying, mouth open in a thrilled grin.",
+   "shape": "walk or stride",
+   "setting": "At night by lantern light, clear, in the terrace paddies: a hillside staircase of flooded mirror-bright terraces, low mud banks, vivid green shoots, white herons.",
+   "faces": [
+    "bright open eyes on the viewer, lips parted as if just catching her breath, brows lifted helpfully",
+    "a huge dimpled grin, chin up, loose hair blown across one cheek",
+    "brows pulled hard together, jaw set, nostrils flared, soot-smudged cheeks tight",
+    "eyes round, cheeks flushed, a wobbling smile that has just agreed to far too much"
+   ]
+  },
+  {
+   "id": "southerner-woman--smithing-2",
+   "name": "Tribal Jackal-Mending Staple Smith",
+   "twist": "a scarred novice who glares every visitor out of the hall, then staples the cracked stone jackals back together with bronze, hammers a tiny flower over each wound, and tells them in a whisper that the worst is over",
+   "personality": "Gruff, scowling and easily embarrassed; desperately careful at a craft she has only just begun.",
+   "archetypes": [
+    "scary softie",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a Tribal desert-highland face with fair, sun-freckled skin, deep-set pale green eyes, a strong hooked nose and a square jaw; a long pale scar runs from brow to cheekbone, three small blue tattooed dots mark the chin; heavy dark auburn hair in thick short braids bound with copper wire",
+   "bodyText": "a very tall, curvy build with a heavy bust, broad hips and solid arms; fair freckled skin showing only at the face, neck and forearms",
+   "heightCm": 178,
+   "clothes": "a plain ochre wool tunic-dress, high at the neck and cut to the knee, sleeves rolled to the elbow, belted with a wide dark plum woven sash; loose plum trousers tucked into wrapped felt boots; a stiff new hide smith's apron, far too clean; a malachite-green shawl knotted at the back",
+   "clothingSubtype": "plain highland work tunic and smith's apron",
+   "kit": "a jackal's head of yellow sandstone, its crack closed with bronze staples and a small hammered bronze flower; a light hammer and a pouch of bronze staples on the sash",
+   "variant": "staple hammer, bronze staples",
+   "work": "Clamp and staple smithing at the forge: bending a hot bronze bar over the anvil's horn; tapping the points sharp with small, careful blows",
+   "palette": [
+    [
+     "temple ochre",
+     "#c7913f"
+    ],
+    [
+     "dark plum",
+     "#4a2440"
+    ],
+    [
+     "pale malachite",
+     "#6fb08c"
+    ]
+   ],
+   "pose": "Taking a slow, heavy step with her weight leaning back against the load, she carries the big stone jackal head hugged to her chest like a sleeping baby. Her left arm is wrapped beneath its jaw and her right hand spreads protectively over its stapled brow. Her scarred face glares at the viewer over its ears, cheeks burning red.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, cold, in the rebuilt temple: a yellow sandstone temple front, seated jackal kings, one of them headless, painted turquoise columns, sand spilled across the floor.",
+   "faces": [
+    "a level, forbidding stare, mouth a hard line, scar plain across the cheek",
+    "a crooked proud grin she is trying to hold down, one brow raised, freckled cheeks warm",
+    "teeth bared, brows crushed together, scar pulled tight, chin thrust forward",
+    "scarlet to the ears, eyes wide, lips pressed into a guilty wavy line"
+   ]
+  },
+  {
+   "id": "southerner-woman--smithing-3",
+   "name": "Tribal Cauldron-Napping Pot Tinker",
+   "twist": "a pot-tinker who has been mending the same giant camp cauldron for three weeks, because it is the best bed she has ever had and nobody has yet thought to look inside",
+   "personality": "Drowsy, dry and unimpressed; has been through four wars and found all of them louder than necessary.",
+   "archetypes": [
+    "slacker",
+    "jaded"
+   ],
+   "changed": "",
+   "face": "a Tribal river-people face with fair cool skin, heavy-lidded grey-brown eyes with faint shadows beneath, high flat cheekbones, a narrow straight nose and a small mole under the lower lip; a fine line of red clay paint crosses the nose; long straight ash-brown hair, damp at the ends, half pinned up with a copper rivet pin",
+   "bodyText": "a slender build with long legs, a slim waist and a small firm bust; fair skin bare at the shoulders, belly and thighs, beaded with rain",
+   "heightCm": 164,
+   "clothes": "a rain-jade silk short robe in the eastern cut, sliding off both shoulders and hanging open over a tight persimmon chest wrap; a low black sash; a very short jade wrap skirt split high on both hips over fitted black shorts; a single black thigh-high cloth stocking, the other leg bare; one straw sandal",
+   "clothingSubtype": "off-shoulder short eastern robe over a chest wrap",
+   "kit": "a giant black iron cauldron, its round iron lid with a ring handle, a small tinker's hammer, a half-riveted copper patch on the cauldron's side",
+   "variant": "tinker's hammer, copper patch",
+   "work": "Pot-mending at the forge: setting a copper patch over a hole; tapping its rivets flat in an unhurried row",
+   "palette": [
+    [
+     "rain jade",
+     "#3f8f7a"
+    ],
+    [
+     "persimmon",
+     "#e0662a"
+    ],
+    [
+     "soot black",
+     "#24211f"
+    ]
+   ],
+   "pose": "Lounging on her back inside the tipped iron cauldron as if it were a bath, hips sunk low, both long legs hooked over the rim with one sandal dangling from her toes. Her left arm props the round iron lid above her head as a roof, rain streaming off its edge. Her right hand trails outside, the little hammer hanging loosely. She gives the viewer a sleepy sidelong look.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in a rainstorm, on the reed spoor causeway: a plank causeway, hide screens, long reed braids, blue corner wraps, the great cauldron beside a wet anvil.",
+   "faces": [
+    "half-lidded eyes on the viewer, mouth slack and bored, a wet strand stuck to one cheek",
+    "a slow lazy smirk, one eyelid lower than the other, chin tucked smugly",
+    "a flat cold stare, brows low, lips thin, thoroughly woken up",
+    "eyes wide open for once, brows shot up, mouth a small crooked gape, cheeks pink"
+   ]
+  },
+  {
+   "id": "southerner-woman--smithing-4",
+   "name": "Tribal Hairpin Hinge Smith",
+   "twist": "a hinge-smith who builds every gate so that it truly hangs on one slim iron pin, and wears that pin in her hair until somebody offers the right price for it",
+   "personality": "Soft-voiced, amused and endlessly patient; answers every question with a kinder, less useful one.",
+   "archetypes": [
+    "schemer",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a Tribal forest-coast face with smooth tanned skin, long narrow amber eyes, broad high cheekbones, a wide elegant nose and full dark lips; two fine white painted lines run down each cheek; masses of wavy blue-black hair gathered high and half fallen",
+   "bodyText": "a voluptuous build with a very full bust, a cinched waist, round heavy hips and thick thighs; tanned skin bare at the shoulders, arms and deep neckline",
+   "heightCm": 168,
+   "clothes": "a skintight violet dress of soft dyed hide, laced with cream cord down both sides from armpit to knee so a narrow strip of tanned skin shows between the laces, with a deep structured neckline; an oxblood woven girdle hung with small iron hinges; a cream shell collar, carved bone armlets, soft oxblood ankle boots",
+   "clothingSubtype": "side-laced skintight hide dress with hinge girdle",
+   "kit": "a long slim iron hinge pin with a ring at its head, a small drift punch and a rivet hammer tucked in the girdle",
+   "variant": "hinge pin, drift punch",
+   "work": "Hinge and lock smithing at the forge: curling a strap's hot end round a rod; easing the finished pin in and out until it slides like silk",
+   "palette": [
+    [
+     "cobalt violet",
+     "#4b3a9c"
+    ],
+    [
+     "shell cream",
+     "#ead9b0"
+    ],
+    [
+     "oxblood",
+     "#7a1f26"
+    ]
+   ],
+   "pose": "Standing tall in a slow S-curve, weight on one leg and the other knee softly crossed in front, ribs lifted. Her left hand gathers a heavy coil of hair at the back of her head while her right slides the long iron pin through it. Elbows wide, chin lowered, she watches the viewer from under her lashes with a small closed-mouth smile.",
+   "shape": "power stance",
+   "setting": "At dawn, in grey gloom, at the winggate palisade: linked timber platforms, a huge hinged wing-shaped gate sagging on one empty hinge, dark talon rails, spruce shutters.",
+   "faces": [
+    "a calm, knowing gaze, lips closed, one corner barely lifted",
+    "a slow confident grin, eyes narrowed with pleasure, chin tilted down",
+    "smile gone, amber eyes cold and level, brows drawn in a fine hard line",
+    "eyes wide, a lock of hair tumbling over her brow, lips parted, a blush across the cheekbones"
+   ]
+  },
+  {
+   "id": "southerner-woman--smithing-5",
+   "name": "Desert Copperplate Shield Smith",
+   "twist": "a copperplate smith sworn to print her dead master's life story, who blocks sword blows with the very plates she hammered for it, roars with laughter at each one, and solemnly beats out every dent before supper",
+   "personality": "Loud, jolly and always first into a brawl; goes grave and formal the moment her master is named.",
+   "archetypes": [
+    "boisterous bruiser",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a Desert face with tanned golden skin, kohl-lined dark brown eyes, a long high-bridged nose, sharp cheekbones and a wide laughing mouth with a small gap between the front teeth; black curls cropped at the jaw and held back by a midnight-blue headband",
+   "bodyText": "a tall slender build, long-limbed and wiry, with a narrow waist and lean, corded forearms; tanned skin showing at the face, throat and hands",
+   "heightCm": 176,
+   "clothes": "a midnight-blue eastern riding robe with a crossed collar, cut close to the bust, waist and hips and buttoned to the throat, its narrow skirts split to the hip for movement; fitted dark blue breeches; a broad lime-yellow silk sash wound tight; copper-plated forearm guards; tall black cloth boots",
+   "clothingSubtype": "close-cut eastern riding robe with copper bracers",
+   "kit": "a broad, thick sheet of bright copper as tall as her torso with two hide grips on the back, a round-faced planishing hammer, a mourning ribbon tied to the hammer's neck",
+   "variant": "copper plate shield, planishing hammer",
+   "work": "Copperplate smithing at the forge: planishing a sheet flat with ringed, overlapping blows; rubbing it mirror-smooth with charcoal and oil",
+   "palette": [
+    [
+     "bright copper",
+     "#c46a3a"
+    ],
+    [
+     "midnight blue",
+     "#1d2a55"
+    ],
+    [
+     "lime yellow",
+     "#c9cf4a"
+    ]
+   ],
+   "pose": "Braced in a deep side-on stance, rear leg locked straight and front knee bent, her left arm drives the copper sheet forward by its grips, its top edge buckled around a snapped sabre blade lodged in the metal. Her right hand holds the hammer cocked low beside her back hip. Head thrown up over the rim, curls flying, she laughs with bared teeth.",
+   "shape": "brace or block",
+   "setting": "At noon, cold, in the printing house: a timber attic, two tall wooden screw presses, strings of drying woodcut pictures, ink rollers, paper stacked to the rafters.",
+   "faces": [
+    "relaxed and bright-eyed, brows up, mouth half open on the edge of a joke",
+    "a roaring gap-toothed grin, head tipped back a little, eyes creased",
+    "solemn fury, jaw clenched, kohl-dark eyes burning straight ahead, lips tight",
+    "caught off guard, brows leaping, cheeks puffed and red, a smear of ink across the nose"
+   ]
+  }
+ ],
+ "tokens": 10330,
+ "secs": 95
+}

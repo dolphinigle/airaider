@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--melee-unorthodox-1",
+   "name": "Wirehair Lodestone Spendthrift",
+   "twist": "a smith who blew a year's pay on a lump of lodestone because his forge rival wanted it, mounted it on a haft, and now wins every fight by walking off with the other side's knives",
+   "personality": "Cheerful, flashy and broke by noon; turns everything into a contest and counts each stolen blade as a point against his rival.",
+   "archetypes": [
+    "spendthrift",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a handsome slate-blue tabby cat face with crimped wiry fur, a broad square muzzle, a notched left ear, bright amber eyes, and short swept-up copper-orange hair",
+   "bodyText": "hunk furry build, broad shoulders, a full chest and narrow waist outlined by tight clothing; slate-blue tabby fur with a pale silver chest, shown only at the throat and forearms",
+   "heightCm": 179,
+   "clothes": "a high-collared peacock-teal quilted doublet cut skin-close and buckled down one side, sleeves ending at the elbow, snug black wool breeches, a marigold silk sash knotted at the back of the waist, tall black boots, four mismatched gold rings and one gaudy earring",
+   "clothingSubtype": "fitted dandy smith's doublet",
+   "kit": "a waist-high iron-hafted club headed with a rough black lodestone, three snatched daggers and a crust of nails clinging to it; a flat empty purse on his belt",
+   "variant": "lodestone club",
+   "work": "Smithing: draws a glowing bar out long with quick hammer taps, then sweeps the fallen filings off the anvil with his lodestone",
+   "palette": [
+    [
+     "peacock teal",
+     "#0f7f86"
+    ],
+    [
+     "marigold",
+     "#e8a317"
+    ],
+    [
+     "iron black",
+     "#2b2d33"
+    ]
+   ],
+   "pose": "Feet wide and hips twisted, he sweeps the lodestone club level across his waist in both hands, three snatched daggers and a bristle of nails clinging to its black head. His weight rolls onto his front foot, tail whipping out behind for balance, chin up in a gloating, sharp-toothed grin.",
+   "shape": "side swing",
+   "setting": "At dawn, in thin fog, in the siege engine shed: a giant crossbow on wheels, pyramids of stone balls, coils of thick hair rope, spare beams.",
+   "faces": [
+    "one brow raised, a lazy half-smile, amber eyes sizing the viewer up",
+    "a wide gloating grin with both fangs showing, chin lifted",
+    "ears flat, teeth bared, brows hard down in a furious competitive glare",
+    "eyes huge, jaw dropped, wiry fur and copper hair puffed on end"
+   ]
+  },
+  {
+   "id": "catkin-man--melee-unorthodox-2",
+   "name": "Maneless-Lion War-Saddle Groom",
+   "twist": "a new stable groom who was still holding a saddle when the enemy charged, beat them back with it, was handed a cavalry coat for it, and has been trying to return the coat ever since",
+   "personality": "Earnest, worried and modest; wants only to brush horses, and steps forward every time with a sigh.",
+   "archetypes": [
+    "reluctant hero",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a young adult maneless lion's face with short sandy-gold fur, a long straight muzzle, a broad pink-brown nose, rounded ears and soft, anxious brown eyes; no mane and no hair",
+   "bodyText": "bara furry build, huge chest and shoulders, thick arms and sculpted abs; short sandy-gold fur with a cream chest, bared between the open coat fronts",
+   "heightCm": 186,
+   "clothes": "a brick-red cavalry coat with straw-yellow braid, too tight to button and hanging open over his bare chest and abs, its sleeves strained by his arms, straw-coloured riding breeches, scuffed brown riding boots, a plain hide belt with a hoof pick tucked in it",
+   "clothingSubtype": "open cavalry coat",
+   "kit": "a heavy war saddle with a steel-plated pommel and cantle, dented along its edges, its girth strap wound into a grip",
+   "variant": "steel-plated war saddle",
+   "work": "Animal Handling: brushes a nervous horse down in long strokes, then lifts its hoof onto his knee and picks it clean",
+   "palette": [
+    [
+     "brick red",
+     "#a8402f"
+    ],
+    [
+     "straw yellow",
+     "#dcc58a"
+    ],
+    [
+     "saddle brown",
+     "#6b4226"
+    ]
+   ],
+   "pose": "He leans his shoulder and cheek heavily against the standing stone, his right palm sunk in its worn hollow. His left hand holds the dented war saddle against his hip by its wound girth strap. One boot is crossed over the other, tail hanging low, his brown eyes turned outward with a tired, resigned little smile.",
+   "shape": "lean",
+   "setting": "At noon, in bitter cold, at the speaking stone: one tall pitted standing stone, a round grassy bowl, stepped turf seats, copper tokens pressed into the cracks.",
+   "faces": [
+    "soft worried eyes, brows tilted up, mouth closed in patient resignation",
+    "a surprised, proud grin, rounded ears perked, brown eyes bright",
+    "jaw set, brows low, lips drawn back from his teeth in reluctant anger",
+    "ears pinned sideways, eyes round, a nervous gulp and a crooked open mouth"
+   ]
+  },
+  {
+   "id": "catkin-man--melee-unorthodox-3",
+   "name": "Javan-Tiger Ogre-Tooth Puller",
+   "twist": "a roaring barbarian tooth-doctor who pulls teeth for both armies, joins whichever has the better ones left, and fights with the same arm-long forceps",
+   "personality": "Loud, gleeful and shameless; laughs at rules, changes sides by lunchtime and is truly proud of a clean pull.",
+   "archetypes": [
+    "opportunist",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a fierce tiger's face with dark rust-orange fur and narrow, close-set black stripes, a scar across the bridge of the nose, one gold-capped fang, pale green eyes, and a wild shock of plum-violet hair",
+   "bodyText": "bara furry build, massive chest, heavy shoulders, thick thighs and sharply sculpted abs, nearly all bare; dark rust-orange striped fur with a warm ivory chest",
+   "heightCm": 183,
+   "clothes": "a snug woad-blue wrapped loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held by a low hide belt, a crossed pair of hide straps framing his bare chest, a necklace of mismatched monster teeth, fur cuffs at wrists and ankles, bare paws",
+   "clothingSubtype": "barbarian loincloth and tooth trophies",
+   "kit": "arm-long black iron tooth forceps with hooked jaws, a fist-sized ogre molar, a hide pouch of clove oil on the back of his belt",
+   "variant": "giant tooth forceps",
+   "work": "Doctor: rubs clove oil on a swollen gum with his thumb, then rocks the bad tooth loose with a slow twist of the forceps",
+   "palette": [
+    [
+     "woad blue",
+     "#2f5fa8"
+    ],
+    [
+     "ivory tooth",
+     "#e9dfc7"
+    ],
+    [
+     "ochre hide",
+     "#b9772d"
+    ]
+   ],
+   "pose": "Rocking back on his heels with his chest thrown out, he holds the iron forceps straight up in his right fist, a fist-sized ogre molar clamped in their hooked jaws. His left hand is planted on his hip, thighs braced wide and tail curled high. His face is split by a huge laugh, gold fang showing.",
+   "shape": "overhead",
+   "setting": "At dusk, in ashfall, in a painted kingdom inside a great shield: geometric enamel hills, heavy iron edging, large flat animal crests.",
+   "faces": [
+    "a sly, weighing look, green eyes narrowed, one corner of the mouth up",
+    "a roaring open grin, gold-capped fang flashing, violet hair wild",
+    "nose wrinkled, every fang bared, brows crushed down in a savage snarl",
+    "one paw clapped to his own jaw, eyes popping, ears flat in sudden toothache"
+   ]
+  },
+  {
+   "id": "catkin-man--melee-unorthodox-4",
+   "name": "Chantilly Empty-Scabbard Squire",
+   "twist": "the squire of the company's greatest swordswoman, who was told to hold her scabbard for a moment, has copied her whole sword style with it, and catches enemy blades in it to bring her as presents",
+   "personality": "Eager, loyal and breathless for praise; scowls exactly like his idol until somebody says well done.",
+   "archetypes": [
+    "inudere",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a handsome chocolate-brown cat face with silky fur, tall tufted ears, a neat narrow muzzle, large honey-gold eyes, and cream-blond hair tied in a short warrior's tail",
+   "bodyText": "hunk furry build, square shoulders, firm chest and strong legs under a plain uniform; chocolate-brown fur with a light caramel chest, showing at the open collar",
+   "heightCm": 179,
+   "clothes": "a plain lavender-grey squire's tunic, belted, ending at the hip and buttoned to an open white collar, sleeves rolled to the elbow, white wool breeches, dark knee boots, a single brass shoulder clasp copied from his lady's armour",
+   "clothingSubtype": "plain squire's livery",
+   "kit": "a greatsword's empty scabbard, brass-shod and chest-high, with a captured enemy sword jammed in its mouth up to the hilt",
+   "variant": "brass-shod greatsword scabbard",
+   "work": "Intimidation: plants himself before a prisoner and folds his arms just as his lady does, then leans in slowly with her exact cold stare",
+   "palette": [
+    [
+     "lavender grey",
+     "#8f8bb0"
+    ],
+    [
+     "chalk white",
+     "#f2efe6"
+    ],
+    [
+     "worn brass",
+     "#b98a35"
+    ]
+   ],
+   "pose": "Driving off his long back leg, he lunges forward with the great scabbard held level in both hands, a captured sword swallowed to its hilt in the brass mouth. His front knee is deeply bent, his tail streaming straight behind. He holds a stern heroic scowl, but his ears are perked and his golden eyes shine.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in rain, in the valley of the upside-down glacier: blue glacier hanging overhead, snow piled in tall columns, a line of small cairns.",
+   "faces": [
+    "a borrowed cold stare, chin level, ears betraying him by perking up",
+    "a beaming, fang-tipped grin, golden eyes shining for praise",
+    "brows drawn hard together, teeth clenched, his idol's battle scowl",
+    "mouth a wobbling line, ears drooping, cheeks flushed through the fur"
+   ]
+  },
+  {
+   "id": "catkin-man--melee-unorthodox-5",
+   "name": "Cloud-Point Drinking-Horn Connoisseur",
+   "twist": "a disinherited baron who learned a dead king's tavern-fighting school from carved stones, brawls with the king's own giant drinking horn, and finds every vintage, verse and villain beneath him until someone he loves is threatened",
+   "personality": "Tipsy, velvet-voiced and insufferably superior; insults your wine while flirting over it, and goes sober in one breath when a friend is in danger.",
+   "archetypes": [
+    "yottadere",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a broad, regal long-furred cat face, cream with rosy-brown mask and ears, full cheek ruffs, a short proud muzzle, heavy-lidded ice-blue eyes and a tipsy flush on the cheeks; no hair, only fur",
+   "bodyText": "bear furry build, big heavy chest, thick arms and a solid round belly, all bare down the front; long cream fur with a pale rose-white chest and rosy-brown forearms",
+   "heightCm": 191,
+   "clothes": "a wine-red velvet robe slipped off both shoulders and hanging open over his bare chest and belly, short rose silk trunks belted low with a silver chain, bare thick thighs, silver arm rings, soft wine-red ankle boots",
+   "clothingSubtype": "open nobleman's robe",
+   "kit": "a giant black drinking horn, long as his leg, bound in heavy silver with a spiked silver tip; a small silver cup",
+   "variant": "silver-bound drinking horn",
+   "work": "Lore: rubs a worn carving with a wine-wet thumb to bring up its lines, then recites the verse to a scribe while correcting the dead poet's grammar",
+   "palette": [
+    [
+     "wine red",
+     "#5e1530"
+    ],
+    [
+     "faded rose",
+     "#d98a94"
+    ],
+    [
+     "old silver",
+     "#c4c7cc"
+    ]
+   ],
+   "pose": "Sitting back on the fallen slab with his thick thighs apart, he cradles the giant silver-bound horn in the crook of his left arm. His right hand stretches a brimming silver cup toward the viewer, robe sliding to his elbows and fur blown sideways. His nose is lifted, one ice-blue eye half shut in a flushed, superior smile.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in a storm, among the standing giants: towering blue-grey standing stones, spiral carvings in red ochre, one fallen slab. An iron lantern.",
+   "faces": [
+    "heavy-lidded and flushed, nose lifted, faintly unimpressed",
+    "a rich, tipsy grin, one brow arched, cheek ruffs spread",
+    "suddenly sober, ice-blue eyes hard, lips curled off long fangs",
+    "eyes wide and scandalised, whiskers stiff, the flush climbing to his ears"
+   ]
+  },
+  {
+   "id": "catkin-man--melee-unorthodox-6",
+   "name": "Leopard-Cat Hellfire Bread-Peel Baker",
+   "twist": "a silent camp baker who was told that hell has the hottest ovens, took it as directions, and now walks down there with his iron peel to bake the company's bread",
+   "personality": "Grave, sweet and very literal; says almost nothing, misses every joke and would carry a hot loaf through anything for a friend.",
+   "archetypes": [
+    "himbo",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a lean, handsome leopard-cat face with golden-tan fur, white stripes running up the brow, small dark spots on the cheeks, calm grey-green eyes, and straight ash-blue hair cropped at the jaw",
+   "bodyText": "lean furry build, long wiry muscle, flat stomach and strong forearms under loose plain clothes; golden-tan spotted fur with a white chest, showing only at the neck",
+   "heightCm": 173,
+   "clothes": "a flour-white long-sleeved linen smock, loose and belted, a scorched moss-green canvas apron to the knee, plain charcoal-brown wool trousers, thick quilted mitts, a moss-green kerchief round his neck, sturdy dark boots",
+   "clothingSubtype": "plain baker's smock",
+   "kit": "a chest-high iron bread peel with a broad flat blade, its edge ground sharp; a round loaf in a cloth bag on his back",
+   "variant": "iron bread peel",
+   "work": "Cooking: folds and turns a heavy dough with the heels of his hands, then slides the loaf into the oven with one smooth push of the peel",
+   "palette": [
+    [
+     "flour white",
+     "#ece4d2"
+    ],
+    [
+     "moss green",
+     "#5d7038"
+    ],
+    [
+     "charcoal brown",
+     "#3a2a24"
+    ]
+   ],
+   "pose": "Both mitts on the peel's haft, he finishes a hard upward scoop from the knees, and a fan of burning coals flies off the broad iron blade ahead of him. His back leg is stretched long, torso twisted open, apron swinging and tail low. Above all that violence his face is perfectly calm.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, in drifting dust, in the red depths: hellfire braziers, hanging chains, charred ground, glowing red galleries.",
+   "faces": [
+    "perfectly still, grey-green eyes steady, mouth a straight line",
+    "a small but sure grin, one fang showing, eyes warm",
+    "brows lowered a little, jaw tight, a cold unblinking stare with fangs just bared",
+    "eyes round, ears shot straight up, a smear of flour on his nose and mouth ajar"
+   ]
+  }
+ ],
+ "tokens": 10822,
+ "secs": 98
+}

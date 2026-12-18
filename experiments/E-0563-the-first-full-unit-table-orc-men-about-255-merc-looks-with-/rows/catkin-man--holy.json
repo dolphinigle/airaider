@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--holy-1",
+   "name": "Kodkod Golden-Torch Trail Rookie",
+   "twist": "a first-season scout who picked up the dead guide's holy torch because nobody else would, and has led the whole column ever since while secretly reading the trail manual at night",
+   "personality": "eager, brave and out of his depth; gives orders in a steady voice and checks afterwards whether they were right",
+   "archetypes": [
+    "born leader",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a young adult kodkod cat's face with a short broad muzzle, grey-brown fur with small black spots, dark bars across the cheeks, round low ears, wide amber eyes and a nick in one eyebrow; no hair, only smooth fur",
+   "bodyText": "hunk furry build, broad shoulders, full chest, narrow waist and strong thighs, grey-brown spotted fur with a pale cream chest, a thick ringed tail; the chest shows through the open lacing",
+   "heightCm": 175,
+   "clothes": "a skintight russet hide jerkin laced down the front and open to the breastbone, sleeveless; skintight dark pine hide breeches laced up the outer thighs with fur showing between the cords; cream cloth wraps on the forearms; soft knee boots; a short cream neck scarf",
+   "clothingSubtype": "skintight laced scout's hide",
+   "kit": "a stout brass-caged torch burning with golden holy fire, a coil of rope at the hip, a small trail manual tucked in the belt",
+   "variant": "golden-fire torch",
+   "work": "Survival: crouches to blow a spark into dry tinder, then bends a sapling down and ties off a snare",
+   "palette": [
+    [
+     "russet hide",
+     "#b5502e"
+    ],
+    [
+     "trail cream",
+     "#efe0bd"
+    ],
+    [
+     "dark pine",
+     "#23423a"
+    ]
+   ],
+   "pose": "In a long forward lunge, front knee bent deep and back leg driven straight, he jabs the torch out at full reach in his right hand, its golden fire streaming off the brass cage. His left arm is flung out behind him, palm open and fingers spread. His ears are pinned flat, his eyes huge, his jaw set hard.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in clear cold, in the poison garden: a fence of iron snakes, purple monkshood, drooping white trumpet flowers, glossy black berries.",
+   "faces": [
+    "chin up and shoulders squared, amber eyes alert, mouth held carefully firm",
+    "a broad, proud grin with both small fangs showing, ears pricked high",
+    "brows knotted and ears flat, teeth bared in a shouted order",
+    "eyes perfectly round, ears shot sideways, whiskers on end, mouth a wobbling line"
+   ]
+  },
+  {
+   "id": "catkin-man--holy-2",
+   "name": "Chinchilla-Persian Sun-Gavel Godling",
+   "twist": "a colossal company bargainer who sincerely believes he is a minor god, settles every deal with one tap of a golden gavel, and is sure all people are good because they were lucky enough to meet him",
+   "personality": "radiant, pompous and endlessly kind; forgives cheats on the spot and expects a small offering for it",
+   "archetypes": [
+    "idealist",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a chinchilla Persian cat's face with a flat short muzzle, long silver-white fur tipped in grey, a brick-pink nose, black-rimmed sea-green eyes and an enormous combed cheek ruff; no hair, only the ruff",
+   "bodyText": "bear furry build, massive shoulders and arms, a deep chest and a thick heavy belly over solid muscle, long silver-white fur with a warm ivory chest, a huge plumed tail; only the head, hands and a tuft of chest ruff show",
+   "heightCm": 192,
+   "clothes": "a body-hugging plum velvet doublet buttoned from throat to hip, strained round over his chest and belly, with gold sunburst embroidery; fitted plum breeches; a wide gold sash belt; pearl-white silk hose and buckled shoes; a thin gold circlet with short sun rays",
+   "clothingSubtype": "courtly velvet godling",
+   "kit": "a long-handled golden gavel with a softly glowing sunburst head, one small silver sprat",
+   "variant": "long-handled sun gavel",
+   "work": "Negotiation: spreads both palms over the table in blessing, then taps the gavel down on the agreed price",
+   "palette": [
+    [
+     "plum velvet",
+     "#7b1f5a"
+    ],
+    [
+     "altar gold",
+     "#e0b040"
+    ],
+    [
+     "pearl white",
+     "#f2ece4"
+    ]
+   ],
+   "pose": "In a slow, stately stride, front heel landing and belly carried proudly forward, he dangles a small silver sprat by its tail from his raised left fingertips. His right hand swings the long golden gavel low beside his leg like a walking cane, its sunburst head glowing. His chin is high, eyes half-lidded, smiling with enormous benevolence.",
+   "shape": "walk or stride",
+   "setting": "At night by lamplight, in a storm, in the fish hall: sea-green stone walls, silver tuna on crushed ice, red lobsters, wet floor. Hungry stray cats trail at his heels.",
+   "faces": [
+    "chin lifted, eyes half-lidded, a small gracious smile above the great ruff",
+    "a beaming, dazzling grin with cheeks puffed wide and eyes bright",
+    "ruff bristling, brows lowered, lips curled in deeply offended majesty",
+    "flat face gone flatter, green eyes bulging, circlet slipping over one ear, mouth agape"
+   ]
+  },
+  {
+   "id": "catkin-man--holy-3",
+   "name": "Iberian-Lynx Forty-Goblet Retainer",
+   "twist": "an armoured retainer who digs the quartz for his blind lord's goblet with his own hands, has sent back forty finished cups as unworthy, and would die for the old man while complaining about the stairs",
+   "personality": "gruff, long-winded and fiercely faithful; finds fault with everything except his oath",
+   "archetypes": [
+    "loyal retainer",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "an Iberian lynx's face with a strong square muzzle, tawny fur with dark spots, long black ear tufts, a forked white-and-black beard ruff, narrow copper eyes and a permanent frown line; long dark wine-red hair in one thick braid",
+   "bodyText": "bara furry build, huge chest and shoulders, sculpted abs, thick arms and thighs, tawny spotted fur with a white chest, a short black-tipped tail; bare upper arms and a strip of hard abs show between the plates",
+   "heightCm": 184,
+   "clothes": "a white-enamelled breastplate cut short above the abs with a brass sun boss, one large layered pauldron on the left shoulder, white-enamelled tassets over fitted crimson breeches, brass-edged greaves and sabatons, plate gauntlets, a short crimson half-cape pinned at the back",
+   "clothingSubtype": "white-enamelled half-plate, one-shouldered",
+   "kit": "a shoulder-high poleaxe with a brass sun-rayed head that glows faintly, a clear glass goblet, a belt pouch of rough quartz",
+   "variant": "sun-rayed poleaxe",
+   "work": "Mining: wedges a quartz block loose from the seam, then turns it in the lamplight looking for flaws",
+   "palette": [
+    [
+     "white enamel",
+     "#e8e6df"
+    ],
+    [
+     "oath crimson",
+     "#a3202c"
+    ],
+    [
+     "old brass",
+     "#b08a3c"
+    ]
+   ],
+   "pose": "Planted square with boots apart and his weight settled back, he grips the grounded poleaxe upright at his side in his left gauntlet. His right hand lifts a clear glass goblet by its stem to his face. He squints at it with one copper eye, the other screwed nearly shut, ear tufts tilted back and lip curled in disgust.",
+   "shape": "power stance",
+   "setting": "In the morning, in fog, in the glassblowers' isle: three round glowing furnace mouths, long pipes tipped with molten orange glass, shelves of cobalt swans, crunching shards.",
+   "faces": [
+    "a level copper stare under a heavy frown line, mouth turned down",
+    "a rare crooked grin, one fang out, brows still grumpy",
+    "ear tufts laid back, beard ruff spread, teeth bared in a snarl",
+    "copper eyes popping, ear tufts bolt upright, beard ruff puffed, jaw dropped"
+   ]
+  },
+  {
+   "id": "catkin-man--holy-4",
+   "name": "Flame-Point Sunpowder Blusher",
+   "twist": "a company alchemist who packs blessed sunlight into gunpowder and fires before anyone finishes saying 'wait', yet sets his own sleeve alight if somebody says he did well",
+   "personality": "friendly, reckless and fast; fearless in front of monsters and helpless in front of compliments",
+   "archetypes": [
+    "loose cannon",
+    "hajidere"
+   ],
+   "changed": "",
+   "face": "a flame-point cat's face with a slim wedge muzzle, creamy white fur shading to bright orange on the nose, cheeks and large ears, round pale blue eyes, singed whiskers and a soot smudge on the chin; no hair, only smooth fur",
+   "bodyText": "lean furry build, wiry arms, flat stomach and long legs, cream fur with a white chest, a ringed orange tail with a singed tip; only the head, throat and hands show",
+   "heightCm": 172,
+   "clothes": "a plain mustard wool work coat, hip-length and buttoned to the collar, with scorched cuffs; a slate-blue linen shirt collar above it; loose slate-blue trousers tucked into scuffed brown boots; a wide brown belt with stoppered powder horns",
+   "clothingSubtype": "plain powder-maker's wool",
+   "kit": "a short bronze hand-cannon with a lion-mouth muzzle on a wooden stock, powder horns of glowing golden dust on the belt",
+   "variant": "lion-mouth hand-cannon",
+   "work": "Alchemy: grinds golden crystals in a mortar, then taps the glowing dust down a paper funnel",
+   "palette": [
+    [
+     "sunpowder mustard",
+     "#d9a21b"
+    ],
+    [
+     "slate blue",
+     "#3f5a7d"
+    ],
+    [
+     "soot brown",
+     "#3b2a22"
+    ]
+   ],
+   "pose": "Side-on with feet skidding apart and his weight thrown onto his back leg, he holds the bronze hand-cannon at his hip, left hand under the barrel and right hand clamped on the stock. A cone of golden fire bursts from its lion mouth. His coat and whiskers blow back, and he grins wildly with both eyes wide.",
+   "shape": "draw or aim",
+   "setting": "At noon, in a storm, in the hall of armour: two facing ranks of empty silver armours, crossed halberds, pale blue pennants, rain-streaked tall windows.",
+   "faces": [
+    "bright blue eyes and an easy half smile, soot on the chin",
+    "a wild open grin, singed whiskers splayed, eyes blazing with glee",
+    "orange ears flat, nose wrinkled, fangs clenched, eyes narrowed to slits",
+    "cheeks glowing red through the cream fur, eyes swerving into a panicked stare, mouth a tight squiggle"
+   ]
+  },
+  {
+   "id": "catkin-man--holy-5",
+   "name": "Bombay Ribbon-Tailed Gate Demon",
+   "twist": "a black cat terrified of black cats, who winds his own tail in white ribbon so that he never crosses his own path, and earns his keep by playing the demon of the fort gate until smugglers confess",
+   "personality": "gloriously theatrical on duty, with a rehearsed laugh; gentle, unhurried and full of small lucky rituals the rest of the day",
+   "archetypes": [
+    "chuunibyou villain",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a Bombay cat's face with a sleek rounded muzzle, glossy jet-black fur, large copper-gold eyes ringed in white paint, and a white painted crescent on the brow; long tousled bone-white hair falling over one eye",
+   "bodyText": "hunk furry build, broad shoulders, defined chest and abs, narrow waist and powerful thighs, glossy black fur with a smoky charcoal chest; the chest, stomach, arms and thighs are bare; the long tail is wound in white ribbon",
+   "heightCm": 176,
+   "clothes": "a tiny violet hide loincloth on a low belt of bone charms, a high-collared violet capelet that covers only the shoulders, lime cord wraps on the forearms and shins, bare feet, a string of small luck knots round the neck",
+   "clothingSubtype": "skimpy stage-demon with luck charms",
+   "kit": "a short gilded bident with two glowing golden prongs, bone and knotted-cord luck charms on the belt",
+   "variant": "gilded two-pronged bident",
+   "work": "Intimidation: drops into the light with claws spread, then leans in slowly until the other man looks away",
+   "palette": [
+    [
+     "villain violet",
+     "#5a2d91"
+    ],
+    [
+     "bone white",
+     "#ede7d6"
+    ],
+    [
+     "lucky lime",
+     "#a8c93a"
+    ]
+   ],
+   "pose": "Wedged high off the ground between two close walls, he braces a bare foot against each side, thighs straining wide, his left palm pressed flat to the stone. His right hand points the short glowing bident downward. He leans forward out of his capelet, white hair hanging, copper eyes glaring, in a huge fanged stage-villain grin.",
+   "shape": "brace or block",
+   "setting": "At dawn, under a clear sky, in the murder passage: tight grey stone walls streaked with soot and tar, round holes in the ceiling, arrow slits, portcullis teeth.",
+   "faces": [
+    "a calm, mysterious stare from one copper eye, white hair over the other",
+    "a sweeping villain's grin, all fangs, chin tipped down and brow arched",
+    "white-ringed eyes blazing, muzzle wrinkled, fangs bared in a hiss",
+    "both eyes huge through the parted hair, ears flat, clutching his luck knots under his chin"
+   ]
+  },
+  {
+   "id": "catkin-man--holy-6",
+   "name": "Painted-Stripe Bone-Saw Tiger",
+   "twist": "a golden tabby doctor who paints on tiger stripes and roars that he eats swordsmen, would love to run from every fight, and cannot, because he once swore never to leave a patient behind",
+   "personality": "booming, boastful and easily rattled; his threats are all bluff and his promises never are",
+   "archetypes": [
+    "paper tiger",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a golden marmalade tabby's face with a broad round muzzle, honey-orange fur, thick black tiger stripes plainly painted on and running at the edges, a pink nose, hazel-green eyes and a torn left ear; no hair, only fur",
+   "bodyText": "bara furry build, massive chest, sculpted abs, huge arms and thighs, honey-orange fur with a buttery yellow chest and painted black stripes that drip down his ribs; the whole torso and the sides of the thighs are bare",
+   "heightCm": 183,
+   "clothes": "an open turquoise silk vest with no fastenings, its edges swinging clear of the bare chest; low-slung turquoise breeches cut away at the outer thighs and laced with coral cord; a coral sash knotted at the side of the hip; black bandage wraps on the hands and shins; bare feet",
+   "clothingSubtype": "revealing open-vest pit doctor",
+   "kit": "a long golden bone saw with a two-handed grip and glowing teeth, rolled bandages and a small pot of black paint at the belt",
+   "variant": "long gilded bone saw",
+   "work": "Doctor: pulls a bandage tight with his teeth, then presses two fingers to the wrist and counts",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa7a0"
+    ],
+    [
+     "coral cord",
+     "#f0705a"
+    ],
+    [
+     "stripe ink",
+     "#20222c"
+    ]
+   ],
+   "pose": "High in a flying leap, front knee driven up and back leg stretched long behind him, he holds the golden bone saw drawn back beside his right hip in both hands, its glowing teeth turned forward. His vest streams open off his bare chest and black paint runs down his abs. His mouth roars wide, but his eyes are terrified.",
+   "shape": "leap",
+   "setting": "In the afternoon, in thin fog, in the fish ponds: square stepped ponds joined by tiny sluices, fat orange carp, lily pads, wicker traps.",
+   "faces": [
+    "chest puffed and chin out, a stern tiger's scowl that is trying a little too hard",
+    "a huge cocky grin, fangs gleaming, one brow raised, stripes smudged",
+    "a full roar with nose wrinkled and fangs bared, torn ear flat",
+    "pupils tiny, ears drooping, paint dripping down one cheek, a shaky grin stuck in place"
+   ]
+  }
+ ],
+ "tokens": 10808,
+ "secs": 99
+}

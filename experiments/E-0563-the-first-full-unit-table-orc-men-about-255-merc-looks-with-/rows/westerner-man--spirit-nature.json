@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 the bear loremaster bends a giant coiled fern back like a bow, about to let its head fly (draw or aim); 2 the weary duelling doctor is airborne, holly halberd chopping down (leap); 3 the half-bare showman smith threads a flower crown by the light of his burning mullein torch (sit); 4 the big sweet man in a beaver costume pours living alder roots out of a sapling, a beaver at his boot (cast or channel); 5 the tulip heir stops a sword one-handed, the petals clamped on its blade (brace or block); 6 the burglar is caught on tiptoe putting back a brass astrolabe, finger to his lips (turn). No shape repeats. Cast, draw, turn and brace are the table's least used. Without scenery they are still an archer's joke, a duel, a kindness, a craft, a sneer and a secret."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--spirit-nature-1",
+   "name": "Roman Bone-Saluting Fern Gunner",
+   "twist": "a booming legion lore-keeper who salutes every set of old bones as a fellow soldier and guesses its name aloud, then goes back alone, without a word, to grow moss over the ones nobody buried",
+   "personality": "Loud, tireless and delighted by everything ancient; turns short and blank-faced the moment anyone thanks him.",
+   "archetypes": [
+    "genki",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, wind-reddened skin, a strong hooked nose, heavy dark brows and a broad cleft chin under a short chestnut beard, cropped curly chestnut hair, wide hazel eyes, a man in his forties",
+   "bodyText": "bear build: a huge, thick-set man with massive shoulders, heavy arms, a broad smooth chest and a big solid belly, fair skin bare and hairless down the open coat",
+   "heightCm": 189,
+   "clothes": "an ochre legion artillery coat with oxblood cuffs and bronze buttons, worn wide open over his bare chest and belly, sleeves shoved up to the elbows; a broad oxblood waist sash, fitted cream breeches, bronze greaves strapped over tall brown boots, a short oxblood shoulder cape",
+   "clothingSubtype": "open-coated legion artillery officer",
+   "kit": "a living giant fern as tall as his shoulder, its thick springy green stalk ending in a tightly coiled fiddlehead as big as a cask; a small bound lore-book in a belt case",
+   "variant": "giant fiddlehead fern",
+   "work": "Lore: brushes the dirt from an old carved bone with a soft brush, then sketches its shape in his lore-book",
+   "palette": [
+    [
+     "legion ochre",
+     "#c98a2b"
+    ],
+    [
+     "fern green",
+     "#4e8b3a"
+    ],
+    [
+     "oxblood",
+     "#6b1f2a"
+    ]
+   ],
+   "pose": "Side-on with his legs planted wide, he bends the giant fern like a war bow: left fist thrusting the root end straight out ahead, right arm hauling the coiled fiddlehead back beside his cheek, stalk bowed to its limit. His coat flies open behind him, belly and chest taut, mouth wide in a huge grin.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in a storm, at the skeleton king: a giant's skeleton seated against a mountain, grass growing through its ribs, a corroded bronze crown.",
+   "faces": [
+    "chin up, brows raised, bright hazel eyes wide open, a half-smile already starting in his beard",
+    "a huge open-mouthed grin, cheeks bunched, eyes shining, shoulders lifted",
+    "face gone flat and cold, heavy brows level, jaw set hard, a steady stare",
+    "eyes popping, beard dropped open, cheeks bright red, shoulders hunched to his ears"
+   ]
+  },
+  {
+   "id": "westerner-man--spirit-nature-2",
+   "name": "European Every-Winter Holly Duellist",
+   "twist": "a proud duelling doctor who has answered the same sea-champion's challenge every winter for fourteen years, and is mostly tired of being the only one who ever turns up on time",
+   "personality": "Fierce about his honour, dry about everything else; has not been surprised since his second war.",
+   "archetypes": [
+    "proud warrior",
+    "jaded"
+   ],
+   "changed": "",
+   "face": "a European face with fair, cold-flushed skin, a long straight nose, deep-set grey-green eyes with tired creases, hollow cheeks and a thin scar through the left eyebrow, shoulder-length ash-brown hair greying at the temples, light stubble, a man in his late thirties",
+   "bodyText": "hunk build: broad shoulders, a full chest, a narrow waist and long powerful legs, fair skin showing on his bare right shoulder and upper arm",
+   "heightCm": 181,
+   "clothes": "wolfkin war gear: a fitted breastplate of frost-grey steel scales, one large wolf-head pauldron on the left shoulder with a thick white fur mantle behind it, the right shoulder and upper arm bare, a fur-edged scale skirt split at both thighs, dark green wool breeches, hide-wrapped boots with iron ice-spikes",
+   "clothingSubtype": "one-shouldered wolfkin scale armour",
+   "kit": "a living holly halberd: a gnarled green-barked holly trunk for a shaft, ending in one giant glossy holly leaf with long hard spines along its edge, a cluster of red berries at the joint; a small salve tin on his belt",
+   "variant": "giant holly-leaf halberd",
+   "work": "Doctor: warms a tin of holly salve between his palms, then winds a clean bandage round a forearm",
+   "palette": [
+    [
+     "holly green",
+     "#1f4d3a"
+    ],
+    [
+     "frost steel",
+     "#a9bcc8"
+    ],
+    [
+     "berry red",
+     "#c4202f"
+    ]
+   ],
+   "pose": "High in mid-leap, right leg stretched forward, left leg trailing bent, his body turned open to the viewer. Both hands grip the holly halberd across his front, the giant spined leaf slicing down low ahead of his leading boot. Fur mantle and hair stream behind him; his eyes are narrowed, his mouth one bored, unsmiling line.",
+   "shape": "leap",
+   "setting": "At dawn, in snowfall, in the frozen fjord: round holes cut in the sea ice, hanging nets, shell totems, wrecked boats.",
+   "faces": [
+    "a level, heavy-lidded stare, mouth flat, chin held proudly high",
+    "a slow crooked grin on one side, scarred eyebrow lifted, eyes suddenly alive",
+    "brows driven down, nostrils flared, teeth clenched, a burning glare",
+    "eyes wide for once, mouth half open, a blush across the nose, brows shot up"
+   ]
+  },
+  {
+   "id": "westerner-man--spirit-nature-3",
+   "name": "Roman Ring-Name Torchflower Smith",
+   "twist": "a showman smith who invents a thundering ring-name for every recruit, punches it into their arm, and sits up at night threading each of them a champion's crown of flowers",
+   "personality": "Grand, noisy and generous; every scolding comes with a thump and every thump with a compliment.",
+   "archetypes": [
+    "showman",
+    "big brother"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, forge-flushed skin, a proud aquiline nose, a wide full-lipped mouth, round cheeks and a thick curled black moustache, glossy black curls tied back, warm dark brown eyes, a man in his thirties",
+   "bodyText": "musclegut build: big muscles with a big round belly, enormous arms and shoulders, a heavy smooth chest and thick thighs, fair hairless skin bare almost all over with a warm flush",
+   "heightCm": 182,
+   "clothes": "southern desert-dancer's finery: a bare chest and belly under a wide beaten-gold collar, a teal silk cape pinned at both shoulders and hanging down his back, gold bands on both upper arms, a snug terracotta loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a thin gold hip chain, bare thighs, laced sandals",
+   "clothingSubtype": "bare-chested desert showman's silks",
+   "kit": "a living giant mullein stalk, chest-high and thick as a club, with furry silver leaves and a dense spike of yellow blossoms burning at the tip like a torch; a half-made crown of yellow mullein blossoms; a small smith's hammer hung at his hip",
+   "variant": "burning giant mullein",
+   "work": "Smithing: turns a glowing helmet brim on the anvil, then taps a flower pattern round it with light quick blows",
+   "palette": [
+    [
+     "torchflower yellow",
+     "#f2ce3c"
+    ],
+    [
+     "terracotta",
+     "#b5482e"
+    ],
+    [
+     "deep teal",
+     "#1f6e78"
+    ]
+   ],
+   "pose": "Sitting at ease with his knees apart and sandals flat, belly relaxed, he holds the half-made flower crown up at chest height in his left hand while his thick right fingers thread one more blossom into it. The burning mullein stalk leans upright against his shoulder. His head is tilted, the smile under his moustache small and fond.",
+   "shape": "sit",
+   "setting": "At night by firelight, in thin fog, among the wax stones: tall leaning grey stones on a bald green hill, red and white wax dripped down their sides, a flat altar slab.",
+   "faces": [
+    "head tilted, warm dark eyes, one corner of the moustache lifted as if about to announce you",
+    "a dazzling wide grin, chin up, brows high, chest swelling",
+    "brows knotted, moustache bristling over bared teeth, a hard scolding glare",
+    "mouth a round O under the moustache, eyes huge, cheeks and ears scarlet"
+   ]
+  },
+  {
+   "id": "westerner-man--spirit-nature-4",
+   "name": "European Beaver-Suit Dam Keeper",
+   "twist": "a big, sweet dam-keeper who knows everything about beavers and almost nothing about anything else, and dresses as one because he is still hoping they will vote him in",
+   "personality": "Gentle, beaming and easily led; will talk about tail-slaps for three hours if nobody stops him.",
+   "archetypes": [
+    "nerd",
+    "himbo"
+   ],
+   "changed": "",
+   "face": "a European face with fair, rosy skin, a snub freckled nose, a wide square jaw and a small gap between his front teeth, tousled straw-blond hair under the hood, big round light blue eyes behind small brass-rimmed spectacles, clean-shaven, a man in his mid-twenties",
+   "bodyText": "bara build: very broad and heavily muscled, a huge chest, sculpted abs, thick arms and thighs, fair hairless skin bare and rain-wet at the chest, abs and arms",
+   "heightCm": 186,
+   "clothes": "a home-made festival beaver costume worn by a human man: a brown fur hood with small round ears and two carved wooden buck teeth on its brim, a sleeveless brown fur vest hanging open over his bare chest and abs, fitted cream canvas breeches laced at the sides, a wide belt with a flat cross-hatched hide beaver tail hanging behind, big brown fur-topped boots",
+   "clothingSubtype": "mummer's beaver costume, open-chested",
+   "kit": "a living alder sapling with bright round leaves and a large root ball, its pale roots growing long and weaving together; a plump brown beaver at his side",
+   "variant": "weaving alder roots",
+   "work": "Animal Handling: holds out a peeled twig on his open palm, then combs the mud from a beaver's back",
+   "palette": [
+    [
+     "beaver brown",
+     "#7a4a2b"
+    ],
+    [
+     "alder leaf green",
+     "#9cc653"
+    ],
+    [
+     "canvas cream",
+     "#f1e3c4"
+    ]
+   ],
+   "pose": "Feet wide and knees soft, he holds the alder sapling out level in both hands, root ball forward, as its pale roots pour out and down in front of him, plaiting themselves into a thick living mat. The beaver sits upright against his left boot. He leans in over the weave, spectacles slipping, tongue-tip between his teeth, eyes round with delight.",
+   "shape": "cast or channel",
+   "setting": "At noon, in rain, on the great dam: a curving stone dam, a row of red iron sluice wheels, a foaming white spillway, deep blue water.",
+   "faces": [
+    "mild and attentive, lips parted, big blue eyes round behind the spectacles",
+    "a beaming gap-toothed grin, freckled cheeks pushed up, hood ears tipped back",
+    "blond brows pulled down, lower lip jutting, jaw clenched, glaring over the spectacles",
+    "spectacles askew, mouth wide open, face pink to the ears, hood slipping sideways"
+   ]
+  },
+  {
+   "id": "westerner-man--spirit-nature-5",
+   "name": "European Price-Is-Virtue Tulip Heir",
+   "twist": "a tulip-fortune heir who was raised to believe that price is virtue, so anyone who haggles with him is a sinner, and he ruins them with a clear conscience and beautiful manners",
+   "personality": "Cool, immaculate and merciless; truly puzzled by the word no, and certain that each cruelty was a kindness.",
+   "archetypes": [
+    "spoiled rich",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a European face with very fair, flawless skin, high sharp cheekbones, a narrow straight nose, a small mole under the left eye and thin arched brows, sleek copper-red hair combed straight back, pale green eyes, clean-shaven, a man in his late twenties",
+   "bodyText": "bara build: towering shoulders, a huge chest, a tight muscled waist and heavy arms and thighs filling out plain cloth, very fair skin showing only at the face and hands",
+   "heightCm": 185,
+   "clothes": "a plain, costly merchant prince's suit: a black wool doublet buttoned to the throat and pulled tight across his chest, a wide flat ivory linen collar, plain turned-back ivory cuffs, straight black knee breeches, ivory stockings, black buckled shoes, one heavy gold signet ring",
+   "clothingSubtype": "austere black burgher's suit",
+   "kit": "a living giant tulip held like a mace, with a thick green stem as long as his arm and a closed flame-red and ivory striped bloom as big as a barrel; an enemy's plain longsword, its blade caught fast between the petals",
+   "variant": "giant striped tulip",
+   "work": "Negotiation: slides one tulip bulb across the table with a fingertip, then folds his hands and waits",
+   "palette": [
+    [
+     "merchant black",
+     "#1b1a20"
+    ],
+    [
+     "tulip flame",
+     "#e8573f"
+    ],
+    [
+     "linen ivory",
+     "#f3ead8"
+    ]
+   ],
+   "pose": "Upright and barely troubled, weight sunk on his back leg, he holds the giant tulip crosswise before his chest at the end of one stiff right arm, its striped petals clamped shut on the longsword's blade, the sword's hilt jutting loose in the air. His left hand straightens his ivory collar. His chin is lifted, his lip curled.",
+   "shape": "brace or block",
+   "setting": "At dusk, in the cold exchange rotunda: a round hall of black marble veined with gold, curtained viewing boxes, a wide turntable platform, candles.",
+   "faces": [
+    "chin high, eyelids lowered, pale eyes measuring you, lips closed",
+    "a smooth, superior grin, one thin brow arched, head tipped back",
+    "lips pressed white, nostrils pinched, pale eyes blazing with cold outrage",
+    "jaw dropped, one lock of copper hair fallen loose, blotches of red on both cheeks"
+   ]
+  },
+  {
+   "id": "westerner-man--spirit-nature-6",
+   "name": "European Returned-by-Breakfast Vine Burglar",
+   "twist": "a burglar-alchemist who climbs in by morning-glory vine, borrows whatever instrument his brewing needs, and puts each one back before breakfast, cleaned, oiled and working better than before",
+   "personality": "Easy, winking and quick-fingered; cannot leave a squeaky hinge, a sad face or a locked cabinet alone.",
+   "archetypes": [
+    "rogue",
+    "nice guy"
+   ],
+   "changed": "",
+   "face": "a European face with fair, lightly freckled skin, a slightly crooked nose, a pointed chin, laugh lines and one deep dimple in the right cheek, loose dark auburn waves falling over one brow, bright amber eyes, a short neat goatee, a man in his late twenties",
+   "bodyText": "hunk build: a compact, well-muscled man with wide shoulders, a tapered back, firm round hips and strong climber's legs, all drawn close by fitted hide, fair freckled skin at the face, neck and hands",
+   "heightCm": 176,
+   "clothes": "orcish climbing gear: a long-sleeved tan hide jerkin laced skin-close down both sides with rose cord and fastened by carved tusk toggles, fitted dark brown hide breeches stitched with orc zigzag patterns, a broad war belt with a bone buckle and small stoppered vials, soft split-toed climbing boots",
+   "clothingSubtype": "laced orcish climber's hides",
+   "kit": "a living morning-glory vine, rope-thick, coiled across his body from shoulder to hip, with heart-shaped leaves and wide violet-blue trumpet flowers; a polished brass astrolabe; a cleaning rag tucked in his belt",
+   "variant": "morning-glory climbing vine",
+   "work": "Alchemy: drips blue petal-juice from a vial into a flask, then swirls it up against the light",
+   "palette": [
+    [
+     "morning-glory blue",
+     "#4c4fd0"
+    ],
+    [
+     "orc hide tan",
+     "#a8713f"
+    ],
+    [
+     "cord rose",
+     "#e79ab5"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, up on his toes, he reaches high with his right hand to hang the brass astrolabe on its hook, and twists at the waist to look back over his left shoulder. His left forefinger is pressed to his lips. Violet-blue flowers gape open along the vine across his back; one eye winks above a dimpled smile.",
+   "shape": "turn",
+   "setting": "In the morning, in the cold star observatory: a dome of dark blue enamelled copper, an enormous brass ring model of the planets, silver constellations overhead, an empty brass hook.",
+   "faces": [
+    "relaxed and friendly, one brow slightly raised, amber eyes catching yours",
+    "a lopsided dimpled grin, hair falling over one eye, the other eye gleaming",
+    "smile gone, jaw tight, amber eyes hard and narrowed under lowered brows",
+    "caught out: eyes round, teeth showing in a guilty grimace, freckled cheeks burning"
+   ]
+  }
+ ],
+ "tokens": 11441,
+ "secs": 104
+}

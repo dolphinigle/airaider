@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 old soldier wrapped in a stolen-back war banner, startled, looking over his shoulder (turn) | 2 bare-chested gaol-breaker forcing bars apart with an iron screw, sausage in his teeth (brace or block) | 3 pampered heir on a silk cushion blowing filings off a hand-cut key (sit) | 4 shy dockhand tucking a ribboned parcel under a keg's false bottom (kneel or crouch) | 5 liveried valet-spy stabbing upward with the spike from his clothes brush (thrust or lunge). No shape repeats and all stay under the caps. Without scenery they still read as grief, greedy cheer, fussy craft, innocent secrecy and a servant's ambush."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--roguery-1",
+   "name": "Nordic Captive-Banner Thief",
+   "twist": "a veteran of a destroyed regiment who breaks into victors' halls to steal back captured war banners, returns each one to whoever is left of its company, and still turns round when he thinks he hears his own men marching behind him",
+   "personality": "Grim, steady and fiercely proud; scorns stealing gold, sleeps badly, and will fight any man who wipes his boots on a flag.",
+   "archetypes": [
+    "haunted veteran",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair, wind-reddened skin, a heavy square jaw, a broken straight nose, pale grey deep-set eyes with tired shadows under them, a thick ash-blond moustache and short swept-back ash-blond hair greying at the temples",
+   "bodyText": "musclegut build: big muscles with a big round belly, massive shoulders and thick arms, fair skin bare from throat to belt with light blond hair on the chest and belly and an old sabre scar across the ribs",
+   "heightCm": 186,
+   "clothes": "a faded deep-blue infantry coat with straw-yellow cuffs and turned-back skirts, worn hanging open over his bare chest and belly, two crossed buff hide belts, straw-yellow wool breeches tight on heavy thighs, tall scuffed black boots, and a captured cream war banner with a plain white bear on a blue field wrapped round his shoulders like a shawl",
+   "clothingSubtype": "open-coated northern infantry uniform, ragged at the hems",
+   "kit": "a shuttered brass dark lantern, a short iron pry bar through the belt, the stolen war banner",
+   "variant": "stolen war banner",
+   "work": "banner thief in the thieves' den: prises a trophy nail from a beam with the pry bar; folds the freed banner corner to corner over his forearm",
+   "palette": [
+    [
+     "carolean blue",
+     "#2f4a78"
+    ],
+    [
+     "straw yellow",
+     "#d9b44a"
+    ],
+    [
+     "banner cream",
+     "#e9dfc6"
+    ]
+   ],
+   "pose": "Caught mid-step with his weight on the front boot, he twists at the waist to look back over his shoulder, open coat swinging off his round bare belly. His left fist holds the banner closed at his collarbone, his right hand lowers the lit brass lantern beside his thigh. Brows drawn, lips parted, eyes wide and wet.",
+   "shape": "turn",
+   "setting": "At night by lantern light, clear, in the glacier mouth: enormous blue ice cave, rippled glassy ceiling, milky river, a frozen mammoth tusk in the wall.",
+   "faces": [
+    "steady tired grey eyes, moustache still, jaw set",
+    "a broad proud grin lifting the moustache, chin high, eyes creased",
+    "brows crashed low, teeth bared under the moustache, neck cords tight",
+    "eyes huge, moustache bristling, cheeks blotched red, mouth fallen open"
+   ]
+  },
+  {
+   "id": "northerner-man--roguery-2",
+   "name": "Slavic Gaol-Supper Bar Spreader",
+   "twist": "a prison-breaker who frees only inmates with rich relatives, falls in love exactly in proportion to the fee, and cannot leave without feeding hot sausage to the whole row of cells",
+   "personality": "Jolly, greedy and openly affectionate; calls a baron 'my dove' and a beggar 'friend', and gives the beggar the bigger helping.",
+   "archetypes": [
+    "kanedere",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair rosy skin, broad high cheekbones, a short wide nose, merry hazel eyes, a dimpled chin, clean-shaven, with thick chestnut hair tied in a stubby topknot over shaved sides and one gold hoop earring",
+   "bodyText": "bara build: huge chest, boulder shoulders, massive arms and sculpted abs, the fair rosy skin smooth and hairless, bare from throat to low on the hips and gleaming wet",
+   "heightCm": 190,
+   "clothes": "a tiny open raspberry wool vest with gold braid edging that cannot close over his chest, a wide tar-brown hide belt worn low, tight tar-brown breeches cut off high on the thigh, bare legs, rope-soled ankle boots, gold arm rings on both biceps",
+   "clothingSubtype": "bare-chested northern festival dress worn for burglary",
+   "kit": "a long iron bar-spreading screw with a wooden cross-handle, a lidded wicker supper basket strapped at the hip, a smoked sausage",
+   "variant": "iron bar-spreading screw",
+   "work": "gaol-breaker in the thieves' den: winds the iron screw wider between two practice bars; hands a slice of sausage through the gap",
+   "palette": [
+    [
+     "raspberry",
+     "#b02a5b"
+    ],
+    [
+     "ransom gold",
+     "#d9a62e"
+    ],
+    [
+     "tar brown",
+     "#2e2622"
+    ]
+   ],
+   "pose": "Side-on, one boot planted high against an iron cell bar and the other dug in behind, he leans his whole weight back on the cross-handle of the iron screw wedged between two bent bars. Both hands grip the handle, arms and abs straining. A smoked sausage is clamped in his grinning teeth, hazel eyes sparkling at us.",
+   "shape": "brace or block",
+   "setting": "In the morning, in thin fog, in the tide cells: sea cave cells, barnacled arches, half-drowned iron gates, green water, seaweed on chains, a bronze tide bell.",
+   "faces": [
+    "easy half-smile, one brow raised, hazel eyes weighing up the viewer",
+    "a huge dimpled grin, cheeks round and rosy, eyes gleaming",
+    "jaw thrust out, nostrils flared, hazel eyes hard and narrow",
+    "cheeks puffed with a mouthful, eyes popping, face bright pink"
+   ]
+  },
+  {
+   "id": "northerner-man--roguery-3",
+   "name": "Nordic Silk-Cushion Key Cutter",
+   "twist": "a shipping lord's spoiled heir who has copied the key to every house that ever invited him to dinner, files each one by hand from night until dawn, and sends back his breakfast if the eggs are late",
+   "personality": "Haughty, pampered and astonishingly hard-working; has never heard the word no and has never let a rough edge leave his hands.",
+   "archetypes": [
+    "workaholic",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a Nordic face with very fair, clear skin, a long straight high-bridged nose, pale ice-blue eyes, arched blond brows, a full haughty lower lip and a strong smooth chin, with long platinum hair in one thick braid over the shoulder",
+   "bodyText": "bara build: very broad chest, thick neck, heavy rounded shoulders and a hard flat waist under the clothes, the very fair skin smooth and hairless where it shows at the throat and forearms",
+   "heightCm": 181,
+   "clothes": "an orc-cut waist-length boar-hide jerkin in dark charcoal with bone toggles, closed over a thick ochre felt shirt with the sleeves pushed to the elbow, fitted plum wool trousers laced at the calf, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a tusk-buckled belt, heavy fur-topped hide boots",
+   "clothingSubtype": "plain orcish work dress, finely tailored",
+   "kit": "a large half-finished iron key, a slim steel file, a small wooden box of pressed beeswax, a plum silk cushion",
+   "variant": "hand-filed copied key",
+   "work": "key copier in the thieves' den: presses a borrowed key into warm beeswax; files the matching iron blank tooth by tooth",
+   "palette": [
+    [
+     "orc ochre",
+     "#b87a1e"
+    ],
+    [
+     "boar charcoal",
+     "#2f2d30"
+    ],
+    [
+     "plum",
+     "#6d3a5c"
+    ]
+   ],
+   "pose": "Seated upright on a plum silk cushion over a low block, knees apart and boots planted, he lifts a large iron key to his pursed lips and blows bright filings off its teeth. The key is in his right hand, the slim file hangs loose in his left beside his knee. His pale eyes meet ours over the key, tired and very pleased.",
+   "shape": "sit",
+   "setting": "At dawn, in light ashfall, in the quarry of missing shapes: giant-shaped cutouts in the rock, white chalk outlines, terracotta frames, bright void seams. A small open beeswax box.",
+   "faces": [
+    "chin lifted, lids half lowered, one blond brow arched",
+    "a smug, dazzling smile, braid over the shoulder, eyes bright",
+    "nostrils pinched, lower lip tight, ice-blue stare burning",
+    "jaw dropped in outrage, brows shot up, fair cheeks scarlet"
+   ]
+  },
+  {
+   "id": "northerner-man--roguery-4",
+   "name": "Slavic Secret-Gift Keg Smuggler",
+   "twist": "a smuggler whose crew told him all the hidden cargo is surprise presents, so he ties a ribbon on every contraband parcel and has never breathed a word to a customs man for fear of spoiling it",
+   "personality": "Trusting, gentle and nearly silent with strangers; once he likes someone he whispers happily for hours about who must be getting the parcels.",
+   "archetypes": [
+    "innocent",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair skin and a band of freckles across a soft straight nose, wide-set moss-green eyes, strong cheekbones, light brown stubble on a firm adult jaw, and tousled wheat-brown hair falling over one brow",
+   "bodyText": "hunk build: broad shoulders, full chest, narrow waist and strong thighs, all clear under close-fitting cloth, the fair freckled skin showing at the throat and forearms with light brown hair on the arms",
+   "heightCm": 181,
+   "clothes": "a catfolk-cut short persimmon jacket of quilted cotton, snug to the chest and waist, with a high collar, cream knotted-cord fastenings and sleeves ending at the elbow, a narrow cream sash with one small brass bell, close-fitting dark pine breeches, cream cloth wraps to the knee, soft split-toed boots",
+   "clothingSubtype": "snug catfolk dockside dress",
+   "kit": "an oak herring keg with a lift-out false bottom, small cloth-wrapped parcels tied with cream ribbon, a short wooden mallet in the sash",
+   "variant": "false-bottomed herring keg",
+   "work": "keg smuggler in the thieves' den: ties a ribbon round a flat parcel; taps the keg's false bottom down over it with the mallet",
+   "palette": [
+    [
+     "persimmon",
+     "#d9642a"
+    ],
+    [
+     "ribbon cream",
+     "#f0e2c0"
+    ],
+    [
+     "dark pine",
+     "#24483c"
+    ]
+   ],
+   "pose": "Down on one knee beside a tipped oak keg, broad back curved over it, he slides a ribboned parcel into its hidden bottom with his right hand while his left holds the round false board aside. His head is up, caught in the act, freckled cheeks pink, green eyes wide on us above a small, shy, delighted smile.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in a storm, in the sea cave dock: a tall ship moored inside, iron rings in black rock, barnacled stairs, bright turquoise water. A few ribboned parcels.",
+   "faces": [
+    "soft shy look from under the fringe, lips closed",
+    "a warm open grin, freckles bunched, green eyes shining",
+    "brows knotted, jaw clenched, hurt and furious green eyes",
+    "face crimson to the ears, eyes round, lips pressed into a wobble"
+   ]
+  },
+  {
+   "id": "northerner-man--roguery-5",
+   "name": "Slavic Coat-Brushing Livery Spy",
+   "twist": "a valet-spy who praises every great lord's coat while brushing the secret letters out of its pockets, and carries each one home to the forgotten old master he would die for",
+   "personality": "Silken, fawning and quick with a bow to anyone in power; solemn as a grave about the one man he truly serves.",
+   "archetypes": [
+    "loyal retainer",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair cool-toned skin, a long narrow nose, sharp high cheekbones, heavy-lidded dark brown eyes, a neatly clipped black beard and glossy black hair combed flat from a side parting",
+   "bodyText": "hunk build: wide square shoulders, deep chest, trim waist and long strong legs, the fair skin showing at the open collar and forearms with a full growth of dark hair on the chest and arms",
+   "heightCm": 189,
+   "clothes": "a plain dove-grey northern servant's kaftan to the knee, side-fastened with small silver buttons, its collar torn open on his hairy chest and its sleeves turned back, a crimson sash, straight grey wool trousers, polished black boots, one white cotton glove on the left hand",
+   "clothingSubtype": "plain house livery of a northern manor",
+   "kit": "a boar-bristle clothes brush whose handle hides a long thin steel spike, a stolen folded letter with a crimson wax seal tucked in the sash",
+   "variant": "spike-handled clothes brush",
+   "work": "valet-spy in the thieves' den: strokes the brush down a hung velvet coat; slips a folded letter from its inner pocket with two fingers",
+   "palette": [
+    [
+     "dove grey",
+     "#8e98a3"
+    ],
+    [
+     "sash crimson",
+     "#8f1f2d"
+    ],
+    [
+     "silver white",
+     "#dfe3e6"
+    ]
+   ],
+   "pose": "Rising out of a deep bow, back leg driving straight and front knee bent, he thrusts the long steel spike of the clothes brush steeply upward in his right fist, arm at full stretch. His white-gloved left hand stays pressed flat to his heart. Kaftan skirts flare behind him, his bearded smile courteous, his dark eyes cold.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in light ashfall, in the tree of inside seasons: immense roots and crown in different seasons, amber leaf scales, green seed nests, pale branch spirals.",
+   "faces": [
+    "smooth servant's calm, lids lowered, faint polite smile",
+    "a sleek winning grin, white teeth in the black beard, one brow up",
+    "smile gone, dark eyes flat and deadly, jaw like stone",
+    "combed hair sprung loose, eyes bulging, mouth a round gasp, cheeks flushed"
+   ]
+  }
+ ],
+ "tokens": 9046,
+ "secs": 84
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 heaves a false-bottomed trunk against his bare belly, hiding the dead men's cups inside it (haul carry or drag); 2 sprawls on the cell door he stole, admiring its hinge pin (recline or lie); 3 skewers a buckler sideways without looking up from a naughty miniature (thrust or lunge); 4 wedged high between two posts, reeling up a sealed letter on a thread (brace or block); 5 stands still with one eye huge behind a clear glass padlock (power stance). No shape repeats, and none is among the table's fullest (kneel, sit, lean). With the scenery hidden: a grieving bully, a cowardly door thief, a prim lecher, a hammy spy, a lovesick late beginner."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--roguery-1",
+   "name": "Queue-Shoving Tin-Cup Smuggler",
+   "twist": "a loud-mouthed former border soldier who shoves and jeers at everyone in the customs queue so that nobody watches his hands, and smuggles his dead comrades' tin cups home to their mothers one trunk at a time",
+   "personality": "coarse, pushy and quick to mock anyone smaller; goes quiet without warning when an old memory catches him",
+   "archetypes": [
+    "haunted veteran",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a rugged elf face with fair wind-reddened skin, long notched ears, a broken nose, a heavy square jaw with rust stubble, pale green eyes with dark hollows under them, rust-red hair cropped close at the sides",
+   "bodyText": "a hunk build, broad square shoulders, big firm chest and hard defined abs, thick forearms, fair smooth skin with one long pale scar across the ribs; chest and stomach bare",
+   "heightCm": 190,
+   "clothes": "a cropped brick-red sheepskin jacket with cream fleece lining, worn wide open on a bare chest and slipping off one shoulder, low-slung fitted bottle-green wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow rope belt, scuffed brown knee boots with fleece cuffs, fingerless wool mitts",
+   "clothingSubtype": "open winter drover over bare chest",
+   "kit": "a battered travelling trunk with a false bottom, a row of dented tin soldier's cups hidden in it, a small hooked knife at the belt",
+   "variant": "false-bottomed trunk",
+   "work": "smuggling: slides a false panel over the hidden cups; heaves the trunk up and shoves it along the table",
+   "palette": [
+    [
+     "brick red",
+     "#a8432f"
+    ],
+    [
+     "fleece cream",
+     "#eadfc4"
+    ],
+    [
+     "bottle green",
+     "#1f4a3a"
+    ]
+   ],
+   "pose": "Leaning back with his knees bent under the weight, he heaves an open trunk against his bare stomach, right arm wrapped beneath it. His left hand pushes the loose false bottom back over a row of dented tin cups. His mouth is twisted in a jeer, breath white, but his eyes are wet and fixed on the cups.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in bitter cold, at the border post: black and yellow barrier pole, road of white sand, tiny domed sentry box, two rival flags, opened trunks on a table.",
+   "faces": [
+    "jaw set and heavy-lidded, tired green eyes staring straight at the viewer",
+    "a crooked, bullying grin, chin thrust up, one brow cocked",
+    "teeth bared in a snarl, brows crushed low, nose wrinkled",
+    "gone pale, eyes wide and haunted, mouth hanging open mid-insult, ears pinned back"
+   ]
+  },
+  {
+   "id": "elf-man--roguery-2",
+   "name": "Blustering Cell-Door Thief",
+   "twist": "a roaming thief who cannot bear anything shut, so he steals the doors themselves clean off their hinges, roars bloody murder at any guard who comes, and dives into the nearest barrel if one roars back",
+   "personality": "booming, sunny and footloose, all thunder until someone calls his bluff",
+   "archetypes": [
+    "paper tiger",
+    "free spirit"
+   ],
+   "changed": "",
+   "face": "a broad, ruddy elf face with warm peach skin, long drooping ears with brass rings, a thick curly honey-brown beard, round cheeks, bright hazel eyes, a mop of honey-brown curls tied up with a cord",
+   "bodyText": "a bear build, huge and heavy, massive rounded shoulders and arms, a deep thick chest and a big solid round belly, smooth peach skin; belly and upper arms bare",
+   "heightCm": 194,
+   "clothes": "big rounded teal-enamelled pauldrons strapped across the chest over a short sleeveless mail shirt that stops at the ribs, bare belly below, snug apricot wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a wide walnut-brown belt slung under the belly, teal-enamelled greaves over soft brown boots, one teal vambrace",
+   "clothingSubtype": "bare-bellied half-plate with cropped mail",
+   "kit": "a stolen iron-banded oak cell door with a barred window, a long iron hinge pin, a small mallet hung from the belt",
+   "variant": "stolen cell door",
+   "work": "door stealing: taps the hinge pins up with a mallet; lifts the whole door off its frame and walks away with it",
+   "palette": [
+    [
+     "enamel teal",
+     "#2b7f86"
+    ],
+    [
+     "apricot",
+     "#f0a35c"
+    ],
+    [
+     "walnut brown",
+     "#4a2e22"
+    ]
+   ],
+   "pose": "He sprawls on his side along the stolen cell door as if it were a couch, propped on his left elbow, top knee bent up and the other leg stretched long, big belly resting on the planks. His right hand holds the long iron hinge pin up before his face, and he beams at it with sleepy, boundless pride.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, thin fog along the floor, in the salt cellar: glittering white salt vault, curtains of silver fish, grey stone crocks; an iron-banded door laid flat across low crocks.",
+   "faces": [
+    "easy and relaxed, head tipped, warm hazel eyes on the viewer, beard slightly parted",
+    "a huge, cheek-bunching grin, chin high, eyes sparkling",
+    "roaring ferociously, brows slammed down, with one bead of sweat at the temple",
+    "bluff called: eyes popping, ears shooting up, lips squeezed in a wobbly line, cheeks crimson"
+   ]
+  },
+  {
+   "id": "elf-man--roguery-3",
+   "name": "Scandalous-Miniature Connoisseur",
+   "twist": "an impeccably mannered burglar who steals only the nobility's naughtiest painted miniatures, 'to protect public decency', owns the finest collection in the land, and has never let a sword fight interrupt his viewing",
+   "personality": "unhurried, dry and perfectly proper, betrayed only by the pink tips of his ears",
+   "archetypes": [
+    "secret pervert",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a handsome mature elf face with cool ivory skin, fine lines at the eyes, long slender ears pink at the tips, a narrow high-bridged nose, a trim silver moustache, heavy-lidded violet eyes, black hair with silver streaks combed smoothly back",
+   "bodyText": "a mature build, a fit older man with firm broad shoulders, a solid chest, a trim waist and long strong legs, smooth ivory skin; chest, stomach and thighs bare",
+   "heightCm": 186,
+   "clothes": "a tiny lilac brocade waistcoat left open on a bare chest, a raspberry silk cravat tied at the bare throat, very short fitted raspberry velvet breeches cut high on the thigh, pearl-white silk stockings held by lilac garters, low black buckled shoes, pearl-white wrist gloves",
+   "clothingSubtype": "undressed courtly gentleman",
+   "kit": "a slim swordstick blade, its empty black cane sheath tucked through a belt loop, a small oval gilt-framed miniature",
+   "variant": "slim swordstick",
+   "work": "art theft: eases a miniature out of its frame with a thin blade; slips a plain landscape into its place",
+   "palette": [
+    [
+     "lilac",
+     "#b9a3d9"
+    ],
+    [
+     "raspberry",
+     "#b3174f"
+    ],
+    [
+     "pearl white",
+     "#f2ecdf"
+    ]
+   ],
+   "pose": "In a long, easy side lunge, front knee bent and back leg straight, he drives the slim swordstick out to his right at full arm's length, clean through a painted wooden buckler. He never looks at it: his left hand holds the small gilt miniature up before his face, one brow raised, ear tips glowing pink.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in light rain, in the yew maze: dark high hedges, clipped tops shaped as chess pieces, pale sand paths, a lantern-topped stone tower.",
+   "faces": [
+    "composed and half-lidded, one brow a hair higher, cool violet eyes on the viewer",
+    "a slow, knowing smile under the moustache, chin lowered, confident",
+    "cold displeasure, eyes narrowed to slits, lips pressed thin",
+    "found out: scarlet to the ear tips, eyes wide, moustache crooked, a lock of hair fallen loose"
+   ]
+  },
+  {
+   "id": "elf-man--roguery-4",
+   "name": "Rafter-Haunting Letter Villain",
+   "twist": "a spy who styles himself the Ninth Whisper of Doom, hooks secret letters off tables from the ceiling, sells each one to whichever side is winning that week, and always waters the inn's plants before he leaves",
+   "personality": "gloriously theatrical and shamelessly for sale, with a soft heart he would deny under torture",
+   "archetypes": [
+    "chuunibyou villain",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a striking elf face with warm bronze skin, long sharp ears with one jade drop, high cheekbones, a pointed chin, gleaming amber eyes, a small chartreuse crescent painted under the left eye, long jet-black hair in a high tail with chartreuse ends",
+   "bodyText": "a hunk build, wide shoulders, powerful chest, carved abs and strong long thighs, smooth bronze skin; arms and the sides of the waist bare",
+   "heightCm": 193,
+   "clothes": "a sleeveless high-collared vest of thin indigo hide laced skintight down both sides with skin showing between the laces, skintight indigo hide breeches laced along the outer thighs, a chartreuse silk scarf wound close at the neck, coral cloth wraps from wrist to elbow, soft split-toed indigo boots",
+   "clothingSubtype": "laced-hide theatrical spy",
+   "kit": "a small wooden thread reel with a silver hook, a letter closed with a coral wax seal, a tiny watering flask at the belt",
+   "variant": "thread reel and hook",
+   "work": "letter spying: lowers a hooked thread to the table; reels a sealed letter up into his hand",
+   "palette": [
+    [
+     "indigo",
+     "#2c2370"
+    ],
+    [
+     "chartreuse",
+     "#a9c52f"
+    ],
+    [
+     "coral",
+     "#f0705a"
+    ]
+   ],
+   "pose": "Wedged high between two wooden posts, he holds himself up with both feet pressed wide against them and his left palm flat on the beam above, thighs and stomach taut. His right hand dangles the thread reel, a coral-sealed letter swinging from its silver hook just below. He grins down with villainous delight, black hair hanging loose.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in clear weather, in the paper lantern inn: sliding white paper walls, dark timber posts, straw mats, a low black lacquer table, a garden beyond.",
+   "faces": [
+    "chin raised, mysterious half-smile, amber eyes fixed darkly on the viewer",
+    "a broad, wicked grin with a glint of teeth, head tilted back in triumph",
+    "a thunderous glare from under lowered brows, jaw clenched",
+    "dignity lost: eyes round, mouth a wobbling zigzag, bronze cheeks flushed, hair tail fluffed up"
+   ]
+  },
+  {
+   "id": "elf-man--roguery-5",
+   "name": "Glass-Padlock Late Beginner",
+   "twist": "a respectable clerk who threw away his post in middle age to become a thief for the captain he adores, practises all day on a padlock of clear glass, and quietly steals every love token that anyone else leaves for the captain",
+   "personality": "eager, diligent and sweet as honey, until somebody smiles at the captain for too long",
+   "archetypes": [
+    "earnest rookie",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a gentle mature elf face with light golden skin, laugh lines, a soft strong jaw, long level ears, round brass spectacles, large deep-blue eyes, a beauty mark by the mouth, wavy ash-brown hair greying at the temples and tucked behind the ears",
+   "bodyText": "a mature build, a well-kept older man with a full firm chest, solid waist and strong thighs, light golden skin; covered to the throat, the body's shape clear under close-fitting cloth",
+   "heightCm": 189,
+   "clothes": "a close-cut cobalt wool doublet buttoned to the throat with brass buttons and straining slightly at the chest, snug sleeves rolled to the elbow, fitted maroon breeches, a narrow butter-yellow silk sash tied at the side of the waist, maroon stockings, neat brown ankle boots",
+   "clothingSubtype": "buttoned-up clerk, snugly tailored",
+   "kit": "a fist-sized padlock of clear glass with brass tumblers inside, one thin steel pick, a small glass jar of stolen ribbons and love tokens hung from the sash",
+   "variant": "clear glass padlock",
+   "work": "lockpicking: watches the brass tumblers through the glass as he lifts them one by one; springs the shackle and starts again",
+   "palette": [
+    [
+     "cobalt",
+     "#1d4fb8"
+    ],
+    [
+     "butter yellow",
+     "#f3d779"
+    ],
+    [
+     "maroon",
+     "#6a1f33"
+    ]
+   ],
+   "pose": "Standing upright and square to us, boots neatly planted and elbows tucked in, he holds the clear glass padlock up before his right eye with his left hand, so the eye swells huge and blue behind it. His right hand rests a thin steel pick in the keyhole. His smile is tender and a little too fixed.",
+   "shape": "power stance",
+   "setting": "At noon, storm rain at the windows, on the glassblowers' floor: a domed furnace with six glowing mouths, shelves of cobalt and amber bottles, long blowpipes, glittering heaps of broken glass.",
+   "faces": [
+    "mild and attentive, spectacles straight, blue eyes earnestly on the viewer",
+    "a proud, beaming grin, cheeks dimpled, brows lifted",
+    "a sweet smile gone dead, eyes wide and unblinking, shadowed brows drawn down",
+    "blushing furiously, spectacles slipped down the nose, mouth open, ears quivering upright"
+   ]
+  }
+ ],
+ "tokens": 9488,
+ "secs": 87
+}

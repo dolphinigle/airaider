@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 gaudy spender slicing a row of candles in one level cut, side swing | 2 prim carver hooking a shield rim with his adze and yanking it in, haul carry or drag | 3 vain armourer polishing his own steel belly, sit | 4 poison-drinking zealot diving off a scale pan, leap | 5 trembling sapper holding up a beam while he knocks out its wedge, brace or block | 6 sneering enforcer weighing up a dented cowbell, lean. No shape repeats, and the rarer haul shape is used. Without scenery they still read as a wager, a trick, vanity, a death wish, dread and a fixation."
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--single-weapon-1",
+   "name": "California-Spangled Candle-Cutting Squanderer",
+   "twist": "a squad leader who spends his whole pay on candles the hour it arrives, all to beat his rival's record of nine cut in one stroke, and has been stuck on eight since winter",
+   "personality": "Loud, generous and hopelessly competitive; laughs off an empty purse, never a lost bet.",
+   "archetypes": [
+    "spendthrift",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a broad golden spotted-cat face with a cream muzzle, round dark spots across the brow, bright green eyes, a nicked left ear and thick crimson hair swept back in a short tail",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, heavy shoulders and thick arms, golden fur with dark round spots, a pale cream chest showing at the open collar, a long spotted tail",
+   "heightCm": 188,
+   "clothes": "a skintight parrot-green hide doublet laced down both sides and stretched tight over his round belly, its collar open to the upper chest, skintight crimson hide breeches laced at the outer thighs, a narrow gold-studded belt, soft gold-stitched knee boots, far too many gold rings",
+   "clothingSubtype": "gaudy laced-hide duellist",
+   "kit": "a slender, strongly curved shamshir with gold inlay along the blade, a jewelled green scabbard at his left hip, a flat empty purse on his belt",
+   "variant": "gold-inlaid shamshir",
+   "work": "Leadership: drills his squad in the yard; beat one, points a recruit into line with the sheathed sword; beat two, claps him on the back and presses a coin into his palm",
+   "palette": [
+    [
+     "parrot green",
+     "#3fa34d"
+    ],
+    [
+     "candle crimson",
+     "#c21f3a"
+    ],
+    [
+     "spender's gold",
+     "#e0b040"
+    ]
+   ],
+   "pose": "Hips twisted and knees bent deep, he finishes a flat, level cut at chest height, the shamshir stretched out to his right in one fist. Severed candle tops hang in the air along its path, and one last candle still stands whole. His left arm is flung back for balance, tail whipped wide, teeth bared in a wild, hopeful grin.",
+   "shape": "side swing",
+   "setting": "At dawn, clear, in the cathedral nave: branching pale pillars like trees, one great rose window, carved tomb knights. A row of tall white candles on iron stands.",
+   "faces": [
+    "chin up, one brow raised, a lazy half-smile showing a single fang",
+    "a huge open grin, green eyes blazing, whiskers fanned wide",
+    "ears flat, muzzle wrinkled in a snarl, eyes narrowed in fierce rivalry",
+    "jaw dropped, ears shot straight up, pupils huge, crimson hair puffed out"
+   ]
+  },
+  {
+   "id": "catkin-man--single-weapon-2",
+   "name": "Karelian Whispering Figurehead Carver",
+   "twist": "a prim figurehead carver who sits politely between feuding jarls, sets them at each other's throats with one whisper each, and carves them all afterwards as figureheads far too filthy for any ship to sail with",
+   "personality": "Soft-voiced, spotless in manners and cold in his sums, with a blush that gives away what he is really thinking.",
+   "archetypes": [
+    "manipulator",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a smoke-grey cat face with a neat white muzzle, cool pale-gold eyes, long straight whiskers, a small scar through one brow and tall ears with black tips, no hair on the head",
+   "bodyText": "bara furry build, massive chest and shoulders, sculpted abs, thick bare thighs, dense smoke-grey fur with a snow-white chest, a short bobbed tail",
+   "heightCm": 184,
+   "clothes": "a brief, fitted sealskin loincloth, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held by a braided coral cord low on the hips; a short ice-blue wool mantle pinned at one shoulder and hanging behind him, sealskin forearm wraps, tall fur-topped boots, chest, abs and thighs bare",
+   "clothingSubtype": "skimpy northern sealskin",
+   "kit": "a one-handed steel carving adze with a hooked blade and a carved whale-ivory haft, a small roll of chisels at the back of his belt",
+   "variant": "hooked carving adze",
+   "work": "Artistry: carves a figurehead on trestles; beat one, shaves a long curl of oak with the adze; beat two, leans in to blow the dust off the carved face and hides a smile",
+   "palette": [
+    [
+     "ice blue",
+     "#9fc7d9"
+    ],
+    [
+     "sealskin brown",
+     "#2b2320"
+    ],
+    [
+     "braided coral",
+     "#e0674f"
+    ]
+   ],
+   "pose": "Leaning far back on a braced rear leg, he has hooked the adze over the rim of a round shield and drags it hard toward himself with his right arm, biceps and abs tight, the shield tilting face-down. His left hand grips the shield's far edge. His mantle swings behind him, and his face stays calm with a faint, knowing smile.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamplight, in snowfall, in the burnt moot ship: carbonized ribs, whale-rib benches, blue moot pennons. A painted round shield, a hanging oil lamp.",
+   "faces": [
+    "polite and composed, lids half lowered, the mouth a neat closed line",
+    "a slow, confident grin with one fang showing, pale-gold eyes gleaming",
+    "ears turned back, eyes icy and narrow, lips thin over clenched teeth",
+    "eyes wide, muzzle flushed pink through the white fur, whiskers bristling, mouth a wobbling line"
+   ]
+  },
+  {
+   "id": "catkin-man--single-weapon-3",
+   "name": "Malayan-Tiger Belly-Cuirass Armourer",
+   "twist": "an armourer who has never delivered a day late or a rivet loose, and who shapes every customer's breastplate to the outline of his own magnificent belly because he has yet to see a better one",
+   "personality": "Exact, brisk and unsentimental about work; theatrical and easily wounded about himself.",
+   "archetypes": [
+    "consummate professional",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a wide burnt-orange tiger face with crisp black stripes, white cheek ruffs, heavy-lidded violet eyes, a strong square muzzle and silver-white hair combed into one immaculate wave",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, huge bare upper arms and broad thighs, burnt-orange fur with black stripes, an ivory-white chest showing at the neckline, a thick ringed tail",
+   "heightCm": 180,
+   "clothes": "a mirror-polished steel cuirass embossed in the exact shape of his own heavy chest and round belly, navel included, edged in rose copper; one rose-copper shoulder plate on the left, bare upper arms, a short skirt of steel plates over fitted deep-violet breeches, polished greaves and steel-capped boots",
+   "clothingSubtype": "sculpted parade half-plate",
+   "kit": "a pata, a straight sword blade fixed to a full steel forearm gauntlet, worn on the right arm, and a folded violet polishing cloth",
+   "variant": "pata gauntlet-sword",
+   "work": "Crafting: shapes a breastplate on the stake; beat one, taps the steel belly rounder with a small hammer; beat two, holds it beside his own to compare and nods",
+   "palette": [
+    [
+     "rose copper",
+     "#c97a5e"
+    ],
+    [
+     "polished steel",
+     "#b9c0c6"
+    ],
+    [
+     "deep violet",
+     "#4b2a6b"
+    ]
+   ],
+   "pose": "He sits back with his knees apart and boots planted, the gauntlet-sword on his right arm resting across his thighs. His left hand rubs the violet cloth in a circle over the round steel belly of his cuirass. Chin lifted and chest pushed out, he gives the viewer a sidelong, heavy-lidded look of complete satisfaction.",
+   "shape": "sit",
+   "setting": "At noon, in thin fog, in the stone-breaking yard: heaped broken limestone, sledgehammers in a rack, one uncut boulder taller than a house. A low limestone block as his seat.",
+   "faces": [
+    "chin raised, eyes heavy-lidded, a cool and expectant look",
+    "a dazzling, self-satisfied grin, both fangs shown, one brow arched",
+    "brows slammed down, muzzle creased, violet eyes hard with insulted pride",
+    "mouth agape, eyes round with horror, one lock of the perfect white wave sprung loose"
+   ]
+  },
+  {
+   "id": "catkin-man--single-weapon-4",
+   "name": "Ural-Rex Poison-Tasting Inquisitor",
+   "twist": "an order alchemist who drinks every poisoner's brew himself before he passes sentence, calls each survival a guilty verdict from heaven, and looks a little more disappointed every time",
+   "personality": "Quiet, courteous and merciless; certain of heaven's judgement and tired of waiting for his own.",
+   "archetypes": [
+    "death seeker",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a lean cream-white cat face with short, tightly waved fur, hollow cheeks, pale poison-green eyes with dark rims, crimped whiskers and ink-violet hair falling across one eye",
+   "bodyText": "hunk furry build, broad shoulders, firm chest and narrow waist clear under fitted cloth, tightly waved cream-white fur, a paler white chest, a slim waved tail",
+   "heightCm": 175,
+   "clothes": "a body-hugging bone-white wool arming coat buttoned to the throat and cut off at the hip, seams following his chest and waist, a plain poison-green sunburst stitched over the heart, close-fitted ink-navy breeches, navy gloves, a tight belt of stoppered phials, tall black riding boots",
+   "clothingSubtype": "fitted order inquisitor",
+   "kit": "a one-handed boar sword with a long, narrow bar-like blade, a small crosspiece and a broad spear-shaped tip, and one empty green glass phial",
+   "variant": "spear-tipped boar sword",
+   "work": "Alchemy: tests seized brews at a bench; beat one, tips three drops into a glass and swirls it; beat two, drinks it, waits with two fingers on his own pulse and sighs",
+   "palette": [
+    [
+     "bone white",
+     "#e9e1cc"
+    ],
+    [
+     "poison green",
+     "#7fb22a"
+    ],
+    [
+     "ink navy",
+     "#1d2440"
+    ]
+   ],
+   "pose": "Both boots clear of the ground, he dives forward through the air, body stretched long from his trailing legs to his right arm. The boar sword's broad tip has punched through a hanging sack, and green powder pours from the hole. His left hand holds an empty phial back at his side. His face is perfectly calm, eyes half closed.",
+   "shape": "leap",
+   "setting": "On a cold morning, in the weighing house: colossal iron scales hung from the rafters, broad pans, lead weights shaped like sitting bears. A sack hanging from a rope.",
+   "faces": [
+    "pale and still, eyes tired, mouth a level line",
+    "a thin, assured grin with fang tips showing, green eyes suddenly alive",
+    "ears flat, stare burning and unblinking, teeth set in righteous anger",
+    "eyes popping, a green tinge at the muzzle, cheeks puffed, waved fur standing on end"
+   ]
+  },
+  {
+   "id": "catkin-man--single-weapon-5",
+   "name": "Asiatic-Lion Trembling House-Dropper",
+   "twist": "a sapper so frightened of a fair fight that he tunnels under every enemy roof and drops it before anyone is awake, then shakes for an hour in case somebody is cross with him",
+   "personality": "Jumpy, apologetic and always sure the worst is coming; utterly without mercy in stopping it first.",
+   "archetypes": [
+    "ruthless pragmatist",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a sandy young lion's face with a long straight nose, worried amber eyes, round ears pressed low, a chewed whisker on one side and shaggy turquoise hair hanging over the brow in place of a mane",
+   "bodyText": "bara furry build, towering and massively muscled, huge chest, sculpted abs, thick neck and forearms, sandy-gold fur with a creamy white chest, a long tufted tail",
+   "heightCm": 190,
+   "clothes": "a sleeveless cream sheepskin vest hanging wide open over his bare chest and abs, low-slung rust hide breeches torn open at one thigh, a turquoise cord wound round his waist, heavy knee pads, wrapped forearms, hobnailed boots",
+   "clothingSubtype": "open-vested sapper",
+   "kit": "a one-handed miner's parade axe with a long hooked blade and a bone-inlaid haft, a coil of cord and a stub of candle at his belt",
+   "variant": "hooked miner's axe",
+   "work": "Mining: cuts a gallery under a wall; beat one, hews the rock face with short strokes of the axe; beat two, freezes, palm flat on the roof, checking it for a tremble",
+   "palette": [
+    [
+     "sheepskin cream",
+     "#d9c7a0"
+    ],
+    [
+     "pit rust",
+     "#a8481f"
+    ],
+    [
+     "jitter turquoise",
+     "#2aa198"
+    ]
+   ],
+   "pose": "Knees bent and back bowed, he holds up a heavy oak beam across his shoulders, his left hand clamped on it, chest and abs straining. Low at his right side, the blunt back of the axe meets a wooden wedge at the foot of the prop and drives it halfway out. He stares at the viewer, wide-eyed, biting his lip.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in snowfall, in the raided village: burning barns, hide tents, skull totems, torn red banners. A sagging oak beam on one wedged prop.",
+   "faces": [
+    "brows pinched upward, ears low, mouth pressed tight and uneasy",
+    "a surprised, then proud grin, broad fangs showing, amber eyes shining",
+    "cornered and furious, ears flat, every tooth bared, pupils like pinpricks",
+    "a silent shriek, eyes enormous, turquoise hair standing straight up, whiskers crooked"
+   ]
+  },
+  {
+   "id": "catkin-man--single-weapon-6",
+   "name": "Brazilian-Shorthair Wrong-Cowbell Menace",
+   "twist": "a hired threatener who once heard one perfect cowbell across a valley, has frightened forty cattle towns into emptying their barns for it, and tells each owner exactly how inferior his bell is",
+   "personality": "Dry, sneering and impossible to impress; patient beyond reason about one single thing.",
+   "archetypes": [
+    "hinedere",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a sleek charcoal-brown cat face with a short blunt muzzle, sharp cheekbones, narrow orange eyes, a torn right ear with a small brass ring and a pale streak down the nose, no hair on the head",
+   "bodyText": "hunk furry build, broad chest, strong arms and a trim waist under plain cloth, sleek charcoal-brown fur, a straw-cream chest just visible at the shirt collar, a long smooth tail",
+   "heightCm": 176,
+   "clothes": "a plain dusty-plum linen shirt, sleeves rolled to the elbow and tucked in at the waist, fitted slate wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a short straw-coloured drover's jacket worn open and ending above the waist, a wide plain belt, scuffed brown boots",
+   "clothingSubtype": "plain road clothes",
+   "kit": "a dussack, a short curved sword forged from one bar of dark iron with its end bent round into a loop for a grip, hung at his left hip, and a small dented brass cowbell",
+   "variant": "iron loop-gripped dussack",
+   "work": "Intimidation: collects what is owed at a doorstep; beat one, rests the flat of the dussack on the door frame and waits; beat two, leans in with a thin smile and holds out an open palm",
+   "palette": [
+    [
+     "dusty plum",
+     "#6e4a5e"
+    ],
+    [
+     "drover's straw",
+     "#cfae62"
+    ],
+    [
+     "road slate",
+     "#3e4a52"
+    ]
+   ],
+   "pose": "He leans back on a rail, left elbow hooked over it, one boot crossed over the other, the iron dussack hanging at his hip. His right hand holds a dented cowbell up beside his torn ear between finger and thumb. Head tilted toward it, he looks at the viewer with one lip curled, weary and unimpressed.",
+   "shape": "lean",
+   "setting": "At dusk, in drifting dust, in the smoke drovers' end: looped cattle-horn rails, red hide canopies, hovels with bell-branded doors.",
+   "faces": [
+    "eyes half shut, one lip corner curled in mild contempt",
+    "a crooked, confident grin, one fang out, orange eyes glinting",
+    "brows low, torn ear flat, teeth bared in a cold, level glare",
+    "eyes suddenly huge, ears bolt upright, mouth hanging open, the sneer entirely gone"
+   ]
+  }
+ ],
+ "tokens": 11973,
+ "secs": 109
+}

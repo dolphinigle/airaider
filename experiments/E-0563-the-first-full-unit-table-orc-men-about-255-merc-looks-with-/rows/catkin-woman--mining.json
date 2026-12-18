@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "catkin-woman--mining-1",
+   "name": "Buried-Wine Paving Lifter",
+   "twist": "a well-digger who buries her wine under the city's paving so nobody can steal it, trusts no one with the map, herself included, and digs up half the bazaar every night looking for it",
+   "personality": "merry, rumpled and suspicious of everyone; offers you a drink, then asks who told you she had one",
+   "archetypes": [
+    "drunkard",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a soft round face with warm tawny-gold skin, a wine-pink nose and cheeks, heavy-lidded amber eyes, a small mole under the lower lip, messy chin-length copper curls and large sandy cat ears, one with a nicked tip",
+   "bodyText": "voluptuous build with a very full bust, a soft waist, wide hips and heavy thighs, strong rounded forearms bare to the elbow, and a ringed sandy tail",
+   "heightCm": 164,
+   "clothes": "a well-diggers' guild uniform: a plain brick-rose cotton work tunic, belted tight at the waist, its collar unbuttoned over deep cleavage and its sleeves rolled to the elbow; fitted indigo breeches strained over the hips; a straw-coloured sash knotted at one side; flat dusty ankle boots",
+   "clothingSubtype": "plain well-diggers' guild uniform, worn rumpled",
+   "kit": "a long cedar lever with an iron toe, a small goatskin wine-bag on her belt, a folded cloth map tucked in her collar",
+   "variant": "iron-toed cedar lever",
+   "work": "Mining: wedges the lever's iron toe under a slab, then sinks her weight on the pole until the stone tips up",
+   "palette": [
+    [
+     "brick rose",
+     "#b5534a"
+    ],
+    [
+     "deep indigo",
+     "#2b3566"
+    ],
+    [
+     "pale straw",
+     "#e3cf9a"
+    ]
+   ],
+   "pose": "She has hopped her hips onto the raised end of the cedar lever and bears down with her whole weight, one boot braced on the ground and the other dangling. Both hands grip the pole beside her thighs. Her shoulders are hunched, her tail is puffed, and her flushed face peers out sidelong with a guilty, suspicious squint.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, under a clear sky, in the catfolk's domed oasis city: sandstone walls, silk awnings. One paving slab tips up over a buried clay wine jar.",
+   "faces": [
+    "heavy-lidded amber eyes narrowed in mild suspicion, cheeks wine-pink, mouth slightly crooked",
+    "a broad, tipsy, confident grin with one small fang, curls falling over one eye",
+    "ears flat, brows low, teeth bared in an accusing glare",
+    "eyes huge, ears straight up, whole face scarlet, mouth open in a caught-out gasp"
+   ]
+  },
+  {
+   "id": "catkin-woman--mining-2",
+   "name": "Horned-Mask Shaft Haunter",
+   "twist": "a near-silent digger who haunts her own crew out of every tunnel about to fall, wearing a horned mask, and lets them go on believing in the monster because frightened people live longer",
+   "personality": "quiet, patient and coldly clever; moves people about like game pieces, always out of harm's way",
+   "archetypes": [
+    "silent protector",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a long, calm face with deep bronze skin, high flat cheekbones, narrow pale-green eyes, a straight scar through one eyebrow, long ash-black hair in a thick low braid and tall black cat ears with tufted tips",
+   "bodyText": "athletic build with broad bare shoulders, a hard flat stomach, a firm medium bust, long muscled thighs and a sleek black tail",
+   "heightCm": 170,
+   "clothes": "a narrow moss-green wrapped chest band tied at the back; a very short bone-coloured hide hip wrap slit high on both thighs over snug dark violet shorts; violet cloth wound round the forearms and shins; bare midriff and back; soft hide shoes",
+   "clothingSubtype": "skimpy tunnel-carrier's wraps with a masked-spirit touch",
+   "kit": "a bulging hide ore sack on a woven forehead strap, a horned horse mask of stitched hide, a small horn lamp at her hip",
+   "variant": "forehead-strap ore sack",
+   "work": "Mining: settles the woven strap across her forehead, then climbs bent-kneed with the ore sack riding on her bare back",
+   "palette": [
+    [
+     "moss green",
+     "#5c6b2f"
+    ],
+    [
+     "bone",
+     "#e6dcc5"
+    ],
+    [
+     "burnt violet",
+     "#5a2e52"
+    ]
+   ],
+   "pose": "Bent forward from the hips under the heavy ore sack on her back, she takes a slow loaded step, front thigh hard and back heel lifted. The woven strap crosses her forehead; her right hand grips it beside her temple. Her left hand carries the horned mask low by one horn. Her face is level and unreadable, with the faintest knowing smile.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in thin fog, in the saddle and shield loft: tan hides, war saddles on humped racks, round shields painted with yellow eyes, hanging bridles.",
+   "faces": [
+    "pale-green eyes steady and unreadable, lips closed, ears forward",
+    "a slow, sure grin on one side of the mouth, eyes half-lidded and knowing",
+    "chin lowered, eyes cold and narrow, ears flat, jaw set hard",
+    "brows shot up, a dark blush over the bronze cheeks, lips parted with no words, ears tipped sideways"
+   ]
+  },
+  {
+   "id": "catkin-woman--mining-3",
+   "name": "Bridal-March Quarry Champion",
+   "twist": "an undefeated quarry duellist who vowed to marry the first person to push her back one step, has chosen the flowers, the cake and the names of the horses, and is still waiting for the step",
+   "personality": "proud, blunt and honourable in a fight; hopelessly, thoroughly organised about love",
+   "archetypes": [
+    "proud warrior",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a strong heart-shaped face with fair peach skin, a bold straight nose, a small scar across the chin, bright cornflower-blue eyes, thick strawberry-blonde hair pinned in a crown braid and white cat ears with peach insides",
+   "bodyText": "voluptuous build with a heavy bust, a firm nipped waist, broad round hips and powerful arms, every curve clear under close-fitted cloth, and a long fluffy white tail",
+   "heightCm": 162,
+   "clothes": "a high-necked ivory wool gown fitted tight from throat to hip and laced down the front with poppy-red cord, its long sleeves snug to the wrist and its skirt falling to the ankle; a slate-blue steel pauldron on the left shoulder; a broad poppy-red belt; a short gauze veil pinned behind the ears; sturdy blue-grey boots",
+   "clothingSubtype": "body-hugging bridal gown with a duellist's pauldron",
+   "kit": "a two-handed quarryman's stone-axe, flat hammer face on one side and pick point on the other, a poppy-red ribbon and dried white flowers tied below its head",
+   "variant": "ribboned quarryman's stone-axe",
+   "work": "Mining: scores a straight line in the rock with the pick point, then squares the block with short blows of the flat face",
+   "palette": [
+    [
+     "ivory",
+     "#f1e8d8"
+    ],
+    [
+     "poppy red",
+     "#c9352b"
+    ],
+    [
+     "slate blue",
+     "#5b7590"
+    ]
+   ],
+   "pose": "She paces forward in one slow, stately step, front toe pointed, back straight and chin high. Both hands clasp the stone-axe upright against her waist like a bouquet, its flowered head level with her chest. Her veil and tail drift behind her. Her cheeks glow pink and her proud smile is trembling at the corners.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in soft gloom, in the quiet mold temple: paired ceramic casting halves, chalk seam marks, two rows of hollow kneeling stools along an empty aisle.",
+   "faces": [
+    "chin high, blue eyes direct and proud, lips firmly closed",
+    "a radiant, victorious grin, cheeks pink, ears perked high",
+    "brows drawn hard down, teeth set, a duellist's burning stare",
+    "whole face crimson, eyes shining and round, mouth wobbling open, veil slipping over one ear"
+   ]
+  },
+  {
+   "id": "catkin-woman--mining-4",
+   "name": "Last-Grain Fjord Shift-Boss",
+   "twist": "a shift-boss who sends every late digger for a swim in the frozen fjord, takes the same swim herself each dawn to keep the rule fair, and hopes with all her heart that somebody oversleeps",
+   "personality": "immaculate, exacting and soft-spoken; never raises her voice, and smiles most when someone else is about to be cold",
+   "archetypes": [
+    "disciplinarian",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a sharp oval face with cool porcelain skin, thin arched brows, a narrow nose, wine-red eyes with slit pupils, a beauty mark beside the left eye, straight silver hair cut to an exact line at the jaw and slim dark grey cat ears",
+   "bodyText": "curvy build with a full high bust, a tightly cinched waist, round hips and firm thighs, all drawn close under laced hide, and a slim dark grey tail",
+   "heightCm": 167,
+   "clothes": "a skintight black-cherry hide jerkin laced up both sides, its deep narrow neckline edged in frost-blue wool; an ink-black corset belt; tight ink-black hide breeches laced along the outer thigh with slivers of skin between the cords; fitted black gloves; knee-high heeled boots",
+   "clothingSubtype": "skintight laced hide, severe overseer's cut",
+   "kit": "a brass-capped sand-glass, a short square-headed rock hammer with a wrist cord",
+   "variant": "sand-glass and square rock hammer",
+   "work": "Mining: taps along the rock face listening for a hollow spot, then marks each digger's place with one exact hammer dent",
+   "palette": [
+    [
+     "black cherry",
+     "#5a1428"
+    ],
+    [
+     "frost blue",
+     "#c5dbe6"
+    ],
+    [
+     "ink black",
+     "#1c1f2b"
+    ]
+   ],
+   "pose": "She stands perfectly upright with her weight settled on one hip, rain beading on her hair and shoulders. Her left hand holds the sand-glass out on a flat palm at chest height, the last few grains falling. The rock hammer hangs loose from the fingers of her right hand. Her tail curls at the tip, and she smiles slowly, eyes bright with anticipation.",
+   "shape": "power stance",
+   "setting": "At dawn, in rain, in the Northerners' longhouse town: dark timber, snowy roofs, a frozen fjord. A perfectly straight row of mining picks stands in the snow.",
+   "faces": [
+    "cool wine-red eyes, one thin brow slightly raised, lips perfectly level",
+    "a slow, delighted grin showing one fang, eyes half closed and gleaming",
+    "an icy glare from under level brows, ears back, mouth a hard line",
+    "silver hair knocked out of line, cheeks bright pink, eyes wide, mouth open in outrage"
+   ]
+  },
+  {
+   "id": "catkin-woman--mining-5",
+   "name": "Star-Stone Trapeze Headliner",
+   "twist": "a star-stone miner who cracks every fallen star as the last act of a rope show, blows the dust off as a kiss to the reddest face in the crowd, and refuses to dig at all without an audience",
+   "personality": "dazzling, shameless and warm; flirts with the whole room at once and bows to empty chairs just in case",
+   "archetypes": [
+    "showman",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a lively diamond-shaped face with warm golden-brown skin, a scatter of dark freckles, a wide full mouth, sparkling violet eyes lined in gold, a long high ponytail of glossy magenta-black waves and golden-brown cat ears hung with small gold hoops",
+   "bodyText": "curvy build with a full bust, a supple bare waist, round hips and strong dancer's thighs, skin dusted with gold powder, and a long golden-brown tail with a dark tip",
+   "heightCm": 169,
+   "clothes": "a plunging magenta silk halter bodice embroidered with gold stars, open down to the navel and bare-backed; short night-teal silk shorts under an open gold-fringed hip scarf; a single long teal glove on the right arm; gold anklets; soft laced rope-dancer's slippers",
+   "clothingSubtype": "revealing rope-dancer's stage costume",
+   "kit": "a long magenta silk climbing rope, a small gilt hatchet with a beaked pick on its back, a pouch of star-stone chips at her hip",
+   "variant": "gilt beaked hatchet",
+   "work": "Mining: swings in on her silk rope and bites the hatchet's beak into the stone, then twists her wrist to pop a chip loose",
+   "palette": [
+    [
+     "stage gold",
+     "#e0a92e"
+    ],
+    [
+     "hot magenta",
+     "#b8256e"
+    ],
+    [
+     "night teal",
+     "#0f4a55"
+    ]
+   ],
+   "pose": "Caught in mid-air at the full reach of a swing, she hangs from the silk rope by her left hand, back arched, one leg stretched long behind her and the other knee bent high. Her right arm drives the gilt hatchet's beak into the red stone beside her. Her ponytail and hip scarf stream out, and she winks with a dazzling open smile.",
+   "shape": "leap",
+   "setting": "At noon, in a storm, in the star dome: dark violet glass pricked with gold constellations, a giant brass model of circling planets, one cracked red moon within her reach.",
+   "faces": [
+    "violet eyes bright and inviting, full lips in a playful half smile, one brow lifted",
+    "a huge, confident stage grin, one eye winking, gold dust on the freckled cheeks",
+    "gold-lined eyes blazing, ears pinned back, lips pressed tight in wounded pride",
+    "ears shot upright, freckled face flaming red, mouth a round O, ponytail fallen over one shoulder"
+   ]
+  }
+ ],
+ "tokens": 8991,
+ "secs": 83
+}

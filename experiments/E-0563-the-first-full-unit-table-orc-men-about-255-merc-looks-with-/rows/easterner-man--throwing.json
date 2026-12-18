@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 ninja doctor skidding on one hand, stars fanned low = kneel or crouch; 2 ragged sellsword on a hull eyeing a fish caught in his iron claw = sit; 3 heir arched back with a two-handed hammer = overhead; 4 half-bare arbiter lobbing a pitch-pot arrow, jar on hip = throw or toss; 5 armoured cook looking back, soup in front and cleaver hidden behind = turn; 6 officer swinging one-handed on a rope, loosing a steel swallow = leap. No shape repeats, and none is near its cap in the table. With the scenery hidden: a bully's ambush, an idle joke, a copied hero, a glad forfeit, a poisoned welcome, a rescue."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--throwing-1",
+   "name": "Japanese Sleeve-Pinning Star Doctor",
+   "twist": "a loud-mouthed company doctor who pins runaway patients to the nearest wall by their sleeves with throwing stars, then makes them fold their own bandages into perfect squares",
+   "personality": "coarse, pushy and obsessed with order; mocks anyone smaller, and has never lost a patient who was too frightened to disobey",
+   "archetypes": [
+    "bully",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale cool-toned skin, narrow single-lidded dark eyes, a sharp straight nose, a thin scar through the left eyebrow, a wide sneering mouth; blunt-cut black hair to the jaw with one side shaved",
+   "bodyText": "lean build, long wiry limbs, narrow waist and hard flat muscle drawn clearly under close-wrapped cloth; pale skin on the face, throat and fingers",
+   "heightCm": 180,
+   "clothes": "a close-fitted plum shinobi jacket crossed high at the throat, its sleeves bound tight from wrist to elbow with mustard cord, a wide quilted black waist wrap, snug plum trousers bound to the knee with cloth strips, split-toed black boots, a plum half-mask pulled down under the chin",
+   "clothingSubtype": "body-hugging shinobi wear",
+   "kit": "a set of small eight-pointed steel throwing stars, a flat lacquered medicine case strapped at the back of the waist, a tight row of identical bandage rolls on the waist wrap",
+   "variant": "eight-pointed throwing stars",
+   "work": "Doctor: yanks a bandage tight around a patient's arm; lines up his salve jars by height with one fingertip",
+   "palette": [
+    [
+     "bruise plum",
+     "#4b2447"
+    ],
+    [
+     "mustard cord",
+     "#c99a2b"
+    ],
+    [
+     "cold steel",
+     "#a9b4bd"
+    ]
+   ],
+   "pose": "Skidding low on one bent knee with the other leg stretched out sideways, he braces his left palm flat on the ground. His right arm is drawn back across his chest, three steel stars fanned between the fingers. His head is thrust forward, hair whipping, teeth bared in a mocking grin.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamplight, in the cold, in the marble quarry: white stone cut in giant square steps, a half-freed colossus, ox sledges, a milky green pool.",
+   "faces": [
+    "chin high, lids half lowered, one corner of the mouth curled in contempt",
+    "a broad, toothy, gloating grin with one eyebrow cocked",
+    "brows slammed down, nostrils wide, shouting with teeth bared",
+    "eyes popping, mouth crooked, a flush on the cheeks, his neat fringe sticking up"
+   ]
+  },
+  {
+   "id": "easterner-man--throwing-2",
+   "name": "Chinese Glare-for-Hire Claw Thrower",
+   "twist": "a sellsword who rents out his glare by the hour, sends the bill to the man he glared at, and adds a wink at no charge",
+   "personality": "dry, cold about money and impossible to hurry; teases friend and target alike in the same level voice",
+   "archetypes": [
+    "heartless sellsword",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm light-tan skin, long upturned dark eyes, high flat cheekbones, a strong square jaw, a small mole under the right eye; long loose black hair, wind-tangled, with two thin braids tied in red thread",
+   "bodyText": "hunk build, broad shoulders, full chest, defined abs and thick thighs; warm light-tan skin bare from throat to hip, smooth and flecked with snow",
+   "heightCm": 182,
+   "clothes": "a ragged grey wolf pelt hanging open off one shoulder, its edges torn to strips, a bare chest crossed by one frayed hide strap, low-slung patched sealskin trousers ripped open along both thighs, a coral-red rope belt, fur-wrapped boots with split seams",
+   "clothingSubtype": "ragged wolfkin furs",
+   "kit": "a four-taloned iron throwing claw on a long thin chain, a notched bone tally of unpaid bills hung from the belt",
+   "variant": "chained throwing claw",
+   "work": "Intimidation: turns the iron claw slowly in front of a debtor's nose; holds out an open palm and counts on his fingers",
+   "palette": [
+    [
+     "wolf grey",
+     "#8b8f94"
+    ],
+    [
+     "seal brown",
+     "#4a3529"
+    ],
+    [
+     "coral red",
+     "#d9533f"
+    ]
+   ],
+   "pose": "He sits slouched with knees wide and one boot drawn up, elbow resting on the raised knee. His right hand holds up the iron claw by its chain, a silver fish caught in the talons at eye level. His left hand gathers the slack chain in his lap. One eyebrow is raised, his smile small and dry.",
+   "shape": "sit",
+   "setting": "At noon, in snowfall, in the frozen fjord: holes cut in the sea ice, nets, shell totems, wrecked boats. He sits on an upturned hull beside one hole.",
+   "faces": [
+    "flat, unreadable stare with the faintest lift at one corner of the mouth",
+    "a lazy, confident grin with one eye narrowed in a half wink",
+    "cold level glare, jaw set, brows low and perfectly still",
+    "eyebrows shot up, lips parted, snow on his nose and colour rising in his cheeks"
+   ]
+  },
+  {
+   "id": "easterner-man--throwing-3",
+   "name": "Japanese Wolf-Copying Hammer Heir",
+   "twist": "a great house's heir who idolises the company's old wolfkin sergeant, has copied his uniform, his growl and his hammer throw, and paid a goldsmith to improve the hammer",
+   "personality": "adoring, spoiled and tireless; expects the best of everything and gives all of it to his hero, who never asked",
+   "archetypes": [
+    "hero worshipper",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a Japanese face, clear fair skin, large bright brown eyes under straight thick brows, a refined narrow nose, a smooth strong chin; chestnut-brown hair brushed up into two rough tufts like wolf ears",
+   "bodyText": "hunk build, tall and broad, a heavy chest, carved abs and powerful arms; clear fair skin bare on the arms and in a strip of taut belly",
+   "heightCm": 185,
+   "clothes": "a plain moss-green wool uniform vest, sleeveless and cut short at the ribs, with bone toggles and a cream fleece collar, fitted cream buckskin breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow hide belt, wrapped hide forearm guards, knee-high fur-topped boots",
+   "clothingSubtype": "plain wolfkin company uniform",
+   "kit": "one short-hafted iron throwing hammer with a wolf-head face inlaid in gold, a second plain hammer looped at the back of the belt",
+   "variant": "wolf-head throwing hammer",
+   "work": "Crafting: files the edge of a hammer head held between his knees; rubs gold leaf into a carved wolf's eye with his thumb",
+   "palette": [
+    [
+     "moss green",
+     "#5f7a3a"
+    ],
+    [
+     "fleece cream",
+     "#eadfc4"
+    ],
+    [
+     "house gold",
+     "#d8a431"
+    ]
+   ],
+   "pose": "His whole body is bent back like a drawn bow, front heel planted, back knee deep, bare belly stretched taut. Both hands grip the short haft of the wolf-head hammer far behind his head, elbows high beside his ears. His chin is up, eyes blazing, teeth bared in a copied wolf snarl.",
+   "shape": "overhead",
+   "setting": "In the morning, in drifting fog, in the gruel kitchen: three enormous black cauldrons in a sooty brick platform, short ladders, long paddles, oat sacks.",
+   "faces": [
+    "head proudly lifted, bright attentive eyes, lips pressed in a well-bred little smile",
+    "a beaming, confident grin that shows one sharp tooth",
+    "brows drawn hard, nose wrinkled, teeth bared in a practised wolf snarl",
+    "eyes huge and shining, mouth open, scarlet to the ears"
+   ]
+  },
+  {
+   "id": "easterner-man--throwing-4",
+   "name": "Korean Pitch-Pot Forfeit Arbiter",
+   "twist": "a dispute-settler who decides every quarrel by pitching arrows into a jar, takes a heavier forfeit for each miss, and has spent ten years chasing a perfect twelve he would be sorry to reach",
+   "personality": "single-minded and radiant under strain; hears both sides fairly, forgets to eat, and thanks people for making it harder",
+   "archetypes": [
+    "masochist",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a Korean face, sun-warmed golden skin, intent single-lidded eyes with heavy dark lashes, a broad straight nose, full lips, a faint old bruise-yellow mark on the chin; short black hair swept back, damp with sweat, a dark red cord round the brow",
+   "bodyText": "bara build, massive chest and shoulders, thick arms, sculpted abs and huge thighs; golden skin almost wholly bare, smooth and shining with sweat",
+   "heightCm": 178,
+   "clothes": "a Roman-style wine-red athlete's loincloth with a short draped front, a broad bronze-studded belt, a short saffron half-cape pinned at one shoulder and blown clear of the bare chest, linen wraps on both wrists, sandals laced to the knee",
+   "clothingSubtype": "skimpy Roman athlete's dress",
+   "kit": "a quiver of long blunt-tipped throwing arrows with red and saffron fletching on the belt, a heavy clay forfeit jar",
+   "variant": "pitch-pot throwing arrows",
+   "work": "Negotiation: lobs an arrow at the pot's narrow mouth; lays one finger on each party's tally stick and slides them together",
+   "palette": [
+    [
+     "wine red",
+     "#7d1f35"
+    ],
+    [
+     "saffron",
+     "#eda52c"
+    ],
+    [
+     "fired clay",
+     "#b5673f"
+    ]
+   ],
+   "pose": "Balanced on the ball of one foot with the other leg lifted behind, he leans out over a soft underhand lob. His open right hand has just let go, a red-fletched arrow floating off the fingertips. His left arm clamps a huge clay jar to his hip, every muscle straining. He watches the arrow with a blissful smile.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in a storm, at the oasis pool: a small emerald pool, wind-bent date palms, bare dunes, a white domed tomb. A narrow-necked bronze pot stands ahead.",
+   "faces": [
+    "still and intent, eyes fixed, lips slightly parted in concentration",
+    "a broad, radiant grin, sweat on the brow and eyes alight",
+    "brows pulled tight, jaw clenched, a hard burning stare",
+    "eyes round, mouth a small dismayed circle, cheeks flaming"
+   ]
+  },
+  {
+   "id": "easterner-man--throwing-5",
+   "name": "Chinese Farewell-Supper Cleaver Cook",
+   "twist": "a delightful armoured cook who serves a splendid last supper to every man he is paid to kill, and has not eaten a mouthful cooked by anyone else in fourteen years",
+   "personality": "warm, courteous and merciless; remembers everyone's favourite dish, sleeps against a wall, and checks behind each door twice",
+   "archetypes": [
+    "paranoid",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a Chinese face, smooth ivory skin, crescent-shaped dark eyes with fine smile lines, a rounded nose, full cheekbones, a neat thin black moustache; black hair in a high tight bun under a persimmon cloth",
+   "bodyText": "bara build, short and immensely broad, barrel chest, thick neck and great round arms, sculpted abs under the armour; ivory skin bare on the shoulders and upper arms",
+   "heightCm": 174,
+   "clothes": "a sleeveless cuirass of black-green lacquered mountain-pattern scales tied with persimmon cords, a round brass mirror plate on the chest and another on the back, a scaled skirt split over loose black trousers, brass-edged forearm guards, stout black cloth boots",
+   "clothingSubtype": "mountain-pattern scale armour",
+   "kit": "a pair of broad rectangular throwing cleavers, one sheathed at the hip, a lidless blue-and-white soup bowl",
+   "variant": "broad throwing cleavers",
+   "work": "Cooking: chops scallions in a blur of the cleaver; sips from the ladle and peers sideways over its rim",
+   "palette": [
+    [
+     "lacquer green",
+     "#1f3b33"
+    ],
+    [
+     "persimmon",
+     "#e0672a"
+    ],
+    [
+     "mirror brass",
+     "#b8944a"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, feet planted, he turns his head and shoulders back with a warm host's smile. His left hand holds a steaming soup bowl out to the side, offered on an open palm. His right hand keeps a broad cleaver flat against the small of his back, knuckles tight.",
+   "shape": "turn",
+   "setting": "In the afternoon, in rain, on the reed spoor causeway: a plank track through tall reeds, hide screens, long reed braids, grey scent cups.",
+   "faces": [
+    "a mild, pleasant half smile while the eyes measure the viewer",
+    "a wide, genial grin, cheeks round, eyes curved to crescents",
+    "the smile gone, eyes black and flat, jaw hard, lips thin",
+    "eyes darting wide, moustache crooked, sweat on the brow and a sickly grin"
+   ]
+  },
+  {
+   "id": "easterner-man--throwing-6",
+   "name": "Chinese Cage-Opening Swallow Officer",
+   "twist": "a runaway border officer who cannot pass a locked cage without opening it, and who learns banned books by heart so that burning them is a waste of good firewood",
+   "personality": "breezy, gallant and impossible to keep in one place; laughs at orders, never at anyone in trouble",
+   "archetypes": [
+    "free spirit",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light honey skin, bright wide-set brown eyes, a slim high-bridged nose, a pointed chin, a dimple in the left cheek; long black hair in a high windblown ponytail tied with a vermilion ribbon",
+   "bodyText": "lean build, long-legged and supple, a swimmer's shoulders, tight waist and flat cut abs; light honey skin bare at the throat and down the open collar",
+   "heightCm": 176,
+   "clothes": "a sky-blue Chinese border officer's riding coat, fitted at the waist and split high at both sides, its round collar unbuttoned and folded open to the breastbone, a white sash, one steel shoulder guard shaped like a wing, narrow white trousers, tall black riding boots",
+   "clothingSubtype": "open-collared cavalry officer's dress",
+   "kit": "a set of palm-sized steel throwing blades shaped like swallows with forked tails, a flat blade pouch on the sash, a knotted hemp climbing rope",
+   "variant": "swallow-shaped throwing blades",
+   "work": "Lore: recites a page with one finger tracing lines in the air; brushes a lost chapter onto fresh paper in quick strokes",
+   "palette": [
+    [
+     "sky blue",
+     "#5aa6d6"
+    ],
+    [
+     "swallow white",
+     "#f2f3ee"
+    ],
+    [
+     "vermilion",
+     "#e23b2a"
+    ]
+   ],
+   "pose": "High off the ground, he swings sideways from a knotted rope gripped in his left hand, legs scissored wide and coat tails flying. His right arm is flung out straight from the shoulder, fingers open, a forked steel swallow just leaving them. His ponytail streams behind him, his grin bright and fearless.",
+   "shape": "leap",
+   "setting": "At dawn, under a clear sky, at the ducking river: an iron cage on a timber crane over the water, gibbets, pale banners. His rope hangs from the crane.",
+   "faces": [
+    "relaxed, open gaze with a light smile and a strand of hair across the brow",
+    "a dazzling, dimpled grin, chin tipped up",
+    "clear steady glare, brows level, mouth set firm",
+    "eyes wide, eyebrows high, a blushing lopsided laugh caught half open"
+   ]
+  }
+ ],
+ "tokens": 10129,
+ "secs": 93
+}

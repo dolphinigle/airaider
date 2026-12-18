@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 inn maid leaning back with a smoked eel at her lips, hot gaff in the crook of her arm (lean); 2 miner spinning low on one palm, caged-ember tail sweeping (side swing); 3 drowsy tailor at full draw with an arrow of flame (draw or aim); 4 soot-painter on her back, drawing with candle smoke on a sheet held above her (recline or lie); 5 frightened armoured beekeeper hugging a straw hive, smoke-pot in hand (haul carry or drag); 6 silent bugler blowing fire from a war horn (cast or channel). There are no repeats in the group. I used the less-filled shapes except for one side swing. Without scenery the six read as a greedy snack, a brawl, a lazy perfect shot, a private drawing, a nervous rescue and a blast of fire."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--fire-1",
+   "name": "Eel-Gaff Gossip Inn Maid",
+   "twist": "a ravenous inn maid who praises every lodger's cooking, shoulders and singing to his face, shreds all three at the next table, and still makes sure nobody in the house goes to bed hungry or alone if she can help it",
+   "personality": "jolly, greedy, openly lustful and generous with food, with a wicked tongue the moment a back is turned",
+   "archetypes": [
+    "foodie",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a warm tan face always flushed pink across the cheeks and nose, heavy-lidded amber eyes, full lips, a beauty mark by the mouth, small coral scales along the temples, short ridged coral horns curving back through a loose sandy-blonde side braid",
+   "bodyText": "athletic build, toned shoulders and arms, firm waist, strong long thighs, warm tan skin with a few coral scales on the collarbones and outer thighs, a thick coral dragon tail",
+   "heightCm": 176,
+   "clothes": "a plain slate-blue wool serving-maid's dress with a fitted laced bodice and a square neckline low on the cleavage, sleeves rolled above the elbow, skirt hitched up at one hip to bare a thigh, a short oat-cream linen apron, a salmon neckerchief, dark knee socks and scuffed buckled shoes",
+   "clothingSubtype": "plain inn-maid uniform",
+   "kit": "a waist-high iron eel gaff with a red-hot hook, a whole smoked eel, a half-woven wicker eel trap hanging at her belt",
+   "variant": "red-hot eel gaff",
+   "work": "Crafting: weaves wicker eel traps, bending each willow rod round the hot gaff hook, then tucking its end under with her thumb",
+   "palette": [
+    [
+     "slate blue",
+     "#4a6384"
+    ],
+    [
+     "oat cream",
+     "#ece2c8"
+    ],
+    [
+     "salmon",
+     "#e8836b"
+    ]
+   ],
+   "pose": "Leaning back on her shoulder blades, hips pushed forward and one shoe propped up behind her, she lifts a smoked eel to her parted lips with her right hand. The gaff rests in the crook of her left elbow, its hook glowing, while her left thumb hooks her apron string. Cheeks flushed, she gives a sidelong, hungry smile.",
+   "shape": "lean",
+   "setting": "At dawn, in thin fog, at the whalebone inn: a doorway of whale's jawbones, turf roof, walls of packed vertebrae, an oil lamp in the window, net floats.",
+   "faces": [
+    "flushed cheeks, heavy-lidded amber eyes, a sweet hostess smile with one corner curling",
+    "a broad hungry grin, flushed to the ears, tip of a fang showing",
+    "flushed and glaring, the sweet smile gone, lip curled in open spite",
+    "deep red, eyes wide, cheeks stuffed full, a crumb on her lip, caught mid-gossip"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--fire-2",
+   "name": "Ember-Tail Den-Digging Brawler",
+   "twist": "a shaft-digger who clears beast dens for the price of a barrel, fights with a cage of burning coals locked on her tail, and delivers a flat one-line epitaph for everything she knocks over before roaring for drinks",
+   "personality": "loud, jolly and fond of a brawl, with a bone-dry remark ready for every disaster",
+   "archetypes": [
+    "deadpan snarker",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a deep bronze face with a strong jaw, a broken-bridged nose, thick dark brows, half-lidded teal eyes, a smear of soot on one cheek, teal scales along the cheekbones, thick blunt ram-curled teal horns, a shaggy black undercut mane",
+   "bodyText": "curvy build, full bust, rounded hips and strong thighs, a soft firm waist, deep bronze skin bare at the midriff and legs, teal scales on the shoulders and hips, a heavy muscular teal dragon tail",
+   "heightCm": 179,
+   "clothes": "a cropped ochre hide vest laced tight across the bust, very short ochre hide shorts with a wide rope belt, bare midriff, peacock-teal cloth wraps on the forearms, thick bone-plated knee guards, hobnailed ankle boots",
+   "clothingSubtype": "skimpy miner's hides",
+   "kit": "a spiked iron cage-cuff full of burning coals locked round the end of her tail, a small iron rock wedge in her belt",
+   "variant": "caged-ember tail cuff",
+   "work": "Mining: breaks stubborn rock with her weighted tail, swinging the hot iron cuff into the seam, then prising the cracked slab loose with a wedge",
+   "palette": [
+    [
+     "ochre",
+     "#c98a1e"
+    ],
+    [
+     "peacock teal",
+     "#0f6f73"
+    ],
+    [
+     "bone",
+     "#d9cdb4"
+    ]
+   ],
+   "pose": "Spinning low, her weight on her left palm and her deeply bent left leg, right leg stretched long for balance, she whips her heavy tail round in a level sweep at knee height. The caged coals at its end trail a wide ribbon of fire. Her right fist is drawn back at her ribs; her face is perfectly bored.",
+   "shape": "side swing",
+   "setting": "In the morning, in gloom, in the great den: a high cave of gnawed bones, claw-marked trunks at its mouth, deep tracks in the dirt.",
+   "faces": [
+    "half-lidded teal eyes, one brow raised, mouth flat and unimpressed",
+    "a huge fanged grin, chin up, soot creasing on her cheeks",
+    "brows down hard, jaw set, teeth bared in a low snarl",
+    "eyes popping, mouth hanging open, hair puffed out, all her dryness gone"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--fire-3",
+   "name": "Yardstick-Bow Dozing Tailor",
+   "twist": "a smugglers' tailor who bent her old measuring stick into a bow because fetching a real one was too far to walk, and who shoots fire beside barrels of powder while explaining to everyone exactly why it is safe",
+   "personality": "drowsy, lazy and insufferably well informed, correcting people through a yawn and usually being right",
+   "archetypes": [
+    "know-it-all",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a pale rosy face with round cheeks, sleepy violet eyes with faint shadows beneath, a small straight nose, thin brass spectacles low on it, plum scales at the temples, slim swept-back plum horns with copper caps, long wavy lilac hair falling out of a pinned bun",
+   "bodyText": "voluptuous build, very full bust, narrow laced waist, wide hips and thick soft thighs, pale rosy skin with plum scales on the shoulders, a long smooth plum dragon tail",
+   "heightCm": 169,
+   "clothes": "an aubergine hide corset-bodice laced skintight down the front with a deep cleavage, aubergine fitted hide breeches laced up both outer thighs with skin showing between the laces, a chartreuse silk sash knotted at one side, one long chartreuse glove on the drawing hand, soft copper-buckled ankle boots",
+   "clothingSubtype": "skintight laced hide with tailor's touches",
+   "kit": "a short bow bent from a notched ash measuring stick, an arrow of living flame, a pincushion cuff on the left wrist",
+   "variant": "measuring-stick flame bow",
+   "work": "Tailoring: lets out seams for smugglers' hidden pockets, pinching the cloth along the chalk line, then searing the cut edge with a fingertip",
+   "palette": [
+    [
+     "aubergine",
+     "#4b1f4f"
+    ],
+    [
+     "chartreuse",
+     "#b4c23a"
+    ],
+    [
+     "copper",
+     "#b5603a"
+    ]
+   ],
+   "pose": "Side-on, weight slouched into her right hip and left foot lazily forward, she holds the notched bow out at arm's length in her left hand. Her gloved right hand has drawn the string to her cheek, an arrow of living flame nocked on it. Spectacles low on her nose, she sights along it with one drowsy, half-open eye.",
+   "shape": "draw or aim",
+   "setting": "At dusk, under a clear sky, in the contraband hold: a vault of sooty yellow brick, hollowed statues, bright caged parrots, smuggled idols, a low canal hatch.",
+   "faces": [
+    "sleepy violet eyes over low spectacles, lips slightly parted, chin sinking",
+    "a smug lazy grin, one eyebrow up, spectacles glinting",
+    "eyes narrowed and fully awake over the spectacles, lips pressed thin in cold correction",
+    "spectacles knocked crooked, eyes round, cheeks scarlet, proved wrong at last"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--fire-4",
+   "name": "Candle-Soot Serenity Painter",
+   "twist": "a tranquil healer of quarrels who draws with nothing but candle smoke, gives every soldier a portrait that makes him look forgiven, and tells each sitter in the gentlest voice exactly which part of him she most enjoyed drawing",
+   "personality": "serene, kind and endlessly patient, with a frank, earthy appetite she sees no reason to hide",
+   "archetypes": [
+    "saint",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a smooth fair golden face with a soft flush high on the cheeks, long pale-gold eyes, a slender nose, a full lower lip, a faint soot thumbprint on the chin, pearl-white scales across the brow, tall slender upswept ivory horns, very long straight silver-white hair",
+   "bodyText": "slender build, long graceful limbs, small waist, gentle bust, long bare legs, fair golden skin with pearl-white scales down the sides of the ribs and hips, a thin elegant pearl-white dragon tail",
+   "heightCm": 180,
+   "clothes": "a chalk-white linen bodice cut low and boned firm over the bust with bare shoulders and an open back, a long chalk-white skirt split to both hips over short vermilion silk shorts, a vermilion cord wound round the waist, thin pale-gold armlets and anklets, bare feet",
+   "clothingSubtype": "revealing white healer's drapery",
+   "kit": "a thick lit beeswax candle, a stretched sheet of pale parchment, a goose feather tucked in the waist cord",
+   "variant": "soot-drawing candle",
+   "work": "Artistry: draws portraits in smoke, drifting the candle flame beneath the sheet, then feathering the soot into light and shadow",
+   "palette": [
+    [
+     "chalk white",
+     "#f3efe6"
+    ],
+    [
+     "vermilion",
+     "#d8402a"
+    ],
+    [
+     "pale gold",
+     "#dcb65a"
+    ]
+   ],
+   "pose": "Stretched on her back with one knee raised and the split skirt fallen open along her thigh, she holds the parchment flat above her face in her left hand. Her right hand steadies the lit candle beneath it, its smoke darkening the sheet into a half-finished man's torso. Her silver hair spills loose; she smiles up, calm and pleased.",
+   "shape": "recline or lie",
+   "setting": "At noon, in drifting dust, in the salting stone warren: small dugout salt sheds in a broad chalk mine, oak salt spades, a long flat block of salt beneath her.",
+   "faces": [
+    "calm pale-gold eyes, a faint flush, a small peaceful smile",
+    "a warm, frank grin, flushed cheeks, one brow lifted in plain appreciation",
+    "still and stern, eyes hard and bright, lips closed, the flush burning higher",
+    "bright red, eyes huge, lips in a round O, soot smudged across her nose"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--fire-5",
+   "name": "Armoured Winter-Hive Warmer",
+   "twist": "a vanished order's beekeeper, trained to smile and say 'the hive is well, the hive is warm', who bought a whole suit of armour because she is afraid of bees and has still never left one hive out in the cold",
+   "personality": "jumpy and quick to bolt, holding a fixed sweet smile and the same calm phrase over plain terror",
+   "archetypes": [
+    "coward",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a light brown freckled face with a rounded chin, wide honey-yellow eyes with tiny pupils, a button nose, a fixed sweet smile, moss-green scales along the jaw, short forked moss-green horns, curly chestnut hair cut to the jaw",
+   "bodyText": "curvy build, full bust under shaped plate, soft bare midriff, round hips and full thighs, light brown freckled skin, moss-green scales at the hips and throat, a plump moss-green dragon tail",
+   "heightCm": 174,
+   "clothes": "blackened steel half-plate embossed with a honeycomb pattern: a shaped breastplate with a cleavage window ending above a bare midriff, big rounded pauldrons, full gauntlets, hip plates over short moss-green padded breeches with bare upper thighs, tall greaves, a wide honey-yellow straw hat pushed back behind her horns",
+   "clothingSubtype": "honeycomb half-plate with a beekeeper's hat",
+   "kit": "a domed straw beehive, a lidded brass smoke-pot with live embers on a short handle, a honey knife at the belt",
+   "variant": "beekeeper's smoke-pot",
+   "work": "Nature: tends the company's bees through winter, wafting warm smoke across the hive mouth, then lifting out a comb with the flat of her knife",
+   "palette": [
+    [
+     "blackened steel",
+     "#3a3d42"
+    ],
+    [
+     "honey yellow",
+     "#e0a030"
+    ],
+    [
+     "moss green",
+     "#5f7a3c"
+    ]
+   ],
+   "pose": "Hurrying forward on bent knees with her shoulders hunched, she hugs the big straw hive against her breastplate with her left arm, leaning well back from it. Her right hand holds the glowing smoke-pot out low beside her, smoke curling round her hip. Two bees sit on her pauldron; she stares at them sideways over a rigid smile.",
+   "shape": "haul carry or drag",
+   "setting": "At night by candlelight, in dusty air, in the empty abbey: a bare stone chapel, cold mist, small drifting lights, toppled candles, frost on stone.",
+   "faces": [
+    "a fixed sweet smile, honey-yellow eyes wide and blank",
+    "the same smile stretched into a proud bright grin, freckled cheeks lifted",
+    "smile still in place but teeth clenched, brows knotted, eyes burning",
+    "smile collapsed, eyes enormous and wet, a bee sitting on the tip of her nose"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--fire-6",
+   "name": "Fire-Horn Wordless Bugler",
+   "twist": "a regimental bugler so awkward that she has not finished a sentence in company since she enlisted, who ends every long parley by blowing fire over the table, and afterwards quietly leaves salve for anyone she singed",
+   "personality": "withdrawn and painfully shy, cold and exact when a thing must be done, secretly kind once it is over",
+   "archetypes": [
+    "recluse",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a cool ivory face with high cheekbones, downcast ice-blue eyes under a heavy dark fringe, a long narrow nose, a small closed mouth, silver scales beneath the eyes, long straight back-raked silver horns, a thick blue-black braid",
+   "bodyText": "voluptuous build, very full bust, cinched waist, broad hips and strong full thighs, cool ivory skin with silver scales on the chest and thighs, a long tapering silver dragon tail",
+   "heightCm": 177,
+   "clothes": "a short powder-blue hussar's jacket with rows of silver braid, strained tight and unbuttoned to the breastbone over a crimson boned bodice, a high crimson collar, tight white riding breeches with a silver side stripe, a crimson waist sash, tall black cavalry boots, white gloves",
+   "clothingSubtype": "open-fronted fitted hussar dress",
+   "kit": "a large coiled brass war horn on a crimson cord, a small tin of salve at the belt",
+   "variant": "fire-blowing war horn",
+   "work": "Athletics: drives the company's dawn runs, pacing the front rank at an even stride, then raising the horn to turn the column",
+   "palette": [
+    [
+     "powder blue",
+     "#8fb6d6"
+    ],
+    [
+     "crimson",
+     "#8e1730"
+    ],
+    [
+     "silver",
+     "#c9ced6"
+    ]
+   ],
+   "pose": "Chest thrown forward and back arched, left boot stepping out and weight driving off her right, she holds the coiled horn to her lips in her right hand. A broad fan of flame pours from its flared bell. Her left arm sweeps back, gloved fingers spread; her braid flies behind her, her ice-blue eyes cold and steady.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in cold air, in the painted ceiling hall: ships, clouds and gods painted overhead, gilt mouldings, a horseshoe table with green cloth, high-backed chairs.",
+   "faces": [
+    "ice-blue eyes peering from under the fringe, mouth small and closed, collar high",
+    "a rare crooked grin, chin lifted, a little colour in her cheeks",
+    "flat, cold stare, brows level, jaw tight, utterly without mercy",
+    "blushing to the horns, eyes wide, lips wobbling, half hidden behind her high collar"
+   ]
+  }
+ ],
+ "tokens": 10032,
+ "secs": 93
+}

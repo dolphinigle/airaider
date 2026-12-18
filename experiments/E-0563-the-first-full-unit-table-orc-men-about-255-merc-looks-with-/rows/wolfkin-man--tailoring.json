@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 jogs while sewing, a giant patchwork quilt streaming behind him (walk or stride). 2 strains a hide strap from foot to fists to test its seam (brace or block). 3 stands bare-chested in snow, one arm round a straw dummy wearing his captain's mantle (lean). 4 stretches a silk garter like a slingshot, winking (draw or aim). 5 stands stiff and blushing in a clay-coloured suit, posing as a statue (power stance). No shape repeats. The heavily used sit, turn, side swing, recline and leap are avoided. Without the scenery they read as a cheerful runner, a grim tester, a devoted fusser, a flirt and a hiding champion."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--tailoring-1",
+   "name": "Running-Stitch Quilt Berserker",
+   "twist": "a bouncing quilt-maker who tears every beaten enemy's coat to rags in a red frenzy, and by supper has sewn the scraps into one blanket big enough for the whole company",
+   "personality": "Loud, sunny and unable to sit still; goes frighteningly quiet in a fight and remembers none of it afterwards.",
+   "archetypes": [
+    "genki",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a broad young adult wolf face with a short blunt muzzle, honey-gold fur, a cream muzzle and cheeks, bright sky-blue eyes, one ear notched, shaggy copper-red hair tied up in a stubby topknot",
+   "bodyText": "hunk furry build, broad shoulders, thick arms and a trim waist, honey-gold fur with a cream chest; only his forearms, throat and head show",
+   "heightCm": 183,
+   "clothes": "a mustard wool work shirt buttoned to the collarbones with sleeves rolled above the elbow, a plain cobalt quilted waistcoat, loose oat linen trousers tucked into scuffed brown ankle boots, a strip of red rag knotted round one wrist",
+   "clothingSubtype": "plain journeyman's workwear",
+   "kit": "a huge patchwork quilt of torn coat scraps, a long bone needle on thick red thread, a thread reel on his belt",
+   "variant": "bone needle, patchwork quilt",
+   "work": "quilt-maker: rips old coats into squares; whips the squares together with big looping stitches",
+   "palette": [
+    [
+     "mustard",
+     "#d9a21b"
+    ],
+    [
+     "cobalt",
+     "#2f5fb3"
+    ],
+    [
+     "oat",
+     "#e6d6b0"
+    ]
+   ],
+   "pose": "Caught mid-jog on the ball of one foot, the other knee high, he sews as he runs. His left arm hugs the edge of the huge quilt to his ribs, the rest streaming out behind him; his right hand pulls the bone needle wide, red thread taut. Topknot bouncing, mouth open in a delighted grin.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in gloom, in the iron debt stacks: a maze of split sulphur pillars, tall black bronze drawers, small red tabs.",
+   "faces": [
+    "bright-eyed and eager, ears pricked, a small open smile at the viewer",
+    "a huge toothy grin, cheeks pushed up, topknot bouncing, eyes sparkling at the viewer",
+    "dead quiet, ears flat, fangs bared, pupils shrunk to points and locked on the viewer",
+    "ears shot straight up, jaw dropped, hair on end, round eyes staring at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--tailoring-2",
+   "name": "Stitch-Counting Strap Tester",
+   "twist": "a climbing-harness maker who proves every strap by hanging from it himself over the deepest drop he can find, quite untroubled that it may snap, but unable to sleep if one stitch is out of line",
+   "personality": "Exacting, bossy and icily calm; orders everyone about for their own safety and gives no thought to his own.",
+   "archetypes": [
+    "control freak",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a severe, handsome wolf face with a long straight muzzle, soot-black fur, ash-grey brows and chin, heavy-lidded pale amber eyes, a thin old scar across the bridge of the nose",
+   "bodyText": "bara furry build, massive chest, huge shoulders and thighs, deeply sculpted abs, soot-black fur with an ash-grey chest; chest, belly, arms and thighs all bare",
+   "heightCm": 189,
+   "clothes": "a narrow black hide chest harness with neat brass buckles, a snug verdigris-green breechclout whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a slim tool belt worn above it, fingerless black hide gloves, strapped knee-high sandals",
+   "clothingSubtype": "harness-maker's straps and breechclout",
+   "kit": "a broad tan hide climbing strap with pale saddle stitching, a brass-handled stitching awl sheathed at his hip",
+   "variant": "stitching awl, climbing strap",
+   "work": "harness-maker: punches a ruler-straight row of holes with the awl; hauls on the finished strap with his full weight",
+   "palette": [
+    [
+     "verdigris",
+     "#2f8f7a"
+    ],
+    [
+     "black hide",
+     "#2b2622"
+    ],
+    [
+     "aged brass",
+     "#b98a2f"
+    ]
+   ],
+   "pose": "Feet braced wide, his right foot planted through one loop of the strap, he hauls the other end up beside his right hip in both gloved fists. The strap is stretched rigid, his arms and abs hard with strain, shoulders tipped back. His chin is down, his face cold and intent on the pale row of stitches.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in gloom, in the great clock: huge toothed brass wheels, scorched stone, broken brass statues.",
+   "faces": [
+    "cool and level, lids heavy, one brow slightly raised in judgement of the viewer",
+    "a thin, self-assured grin with one fang showing, eyes narrowed in satisfaction at the viewer",
+    "ears pinned back, muzzle wrinkled, teeth clenched, a hard commanding glare at the viewer",
+    "composure gone, ears askew, one eye twitching, mouth a wobbling line, staring at the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--tailoring-3",
+   "name": "Coatless Mantle-Sworn Embroiderer",
+   "twist": "a sworn retainer who vowed to wear no coat of his own until his captain's winter mantle is perfect, and who has been unpicking and improving its collar for three winters",
+   "personality": "Solemn, tender and utterly single-minded; hears nothing said to him unless it concerns his captain or the mantle.",
+   "archetypes": [
+    "obsessive",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a noble wolf face with a strong square muzzle, deep chestnut-brown fur, cream cheeks and brow spots, intense dark green eyes with faint shadows beneath, snow caught in the thick ruff at his neck",
+   "bodyText": "bara furry build, enormous chest and back, thick arms, sharply sculpted abs, chestnut-brown fur with a cream chest; his whole torso is bare",
+   "heightCm": 192,
+   "clothes": "bare-chested, with low-slung fitted midnight-blue wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a plain black belt, tall ivory felt boots, one ivory embroidered bracer, a silver thimble on a cord round his neck",
+   "clothingSubtype": "bare-chested winter retainer",
+   "kit": "a floor-length crimson mantle with a white fur collar and ivory knotwork embroidery, a fine steel embroidery hook",
+   "variant": "embroidery hook, crimson mantle",
+   "work": "embroiderer: hooks tiny loops of ivory thread through the collar; picks a flawed knot out and begins it again",
+   "palette": [
+    [
+     "crimson",
+     "#a3162e"
+    ],
+    [
+     "midnight blue",
+     "#1c2747"
+    ],
+    [
+     "ivory",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "He leans his bare shoulder against a straw dummy wearing the crimson mantle, one leg crossed over the other, hips open to the front. His left arm curls round the dummy's shoulders, holding the fur collar closed; his right hand rests the steel hook against one ivory knot. Snow dusts his chest fur. A small, tender smile.",
+   "shape": "lean",
+   "setting": "In the morning, in a snowstorm, on the frozen moat: skate-marked ice, red flags, hooked spears upright in a snowbank, a straw dummy on a sledge.",
+   "faces": [
+    "grave and attentive, ears forward, a steady unblinking look at the viewer",
+    "a warm, proud grin, snow on his brow, eyes shining at the viewer",
+    "brows low, fangs bared, neck ruff bristling, a fierce protective glare at the viewer",
+    "stricken, ears drooping sideways, a loose thread hanging from his lip, wide wet eyes on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--tailoring-4",
+   "name": "Garter-Snapping Silk Snob",
+   "twist": "a silk garter-maker of grand birth who declares that only ten legs in the world deserve his work, and has shamelessly offered a private fitting to several hundred",
+   "personality": "Purring, vain and shameless; insults a stranger's stockings and invites them to supper in the same breath.",
+   "archetypes": [
+    "lecher",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a wide, rakish wolf face with a heavy muzzle, smoky blue-grey fur, a silver-white chin and cheeks, half-lidded magenta-pink eyes, a small gold ring in one ear and a smug curl to the lip",
+   "bodyText": "bear furry build, huge heavy shoulders, thick arms and a big solid round belly, smoky blue-grey fur with a silver-white chest and belly; belly and upper arms bare",
+   "heightCm": 197,
+   "clothes": "a cropped fluted breastplate enamelled violet with rose-gold edges, ending above his bare belly, one matching broad pauldron and steel forearm guards, fitted sea-green silk breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a ribboned garter at each knee, polished greaves over soft boots",
+   "clothingSubtype": "cropped courtly half-plate over bare belly",
+   "kit": "a ribbed rose silk garter with a gold clasp, a dozen more garters looped along one forearm guard",
+   "variant": "ribbed silk garter",
+   "work": "garter-maker: knits fine ribbed silk bands; stretches each one between his fingers to prove its spring",
+   "palette": [
+    [
+     "violet enamel",
+     "#6b3fa0"
+    ],
+    [
+     "sea green",
+     "#4fb8a0"
+    ],
+    [
+     "rose gold",
+     "#d98c7a"
+    ]
+   ],
+   "pose": "Standing side-on with his weight on his back leg and belly proud, he aims a rose silk garter like a slingshot: his left arm reaches out with the band hooked over one raised thumb, his right finger and thumb draw it back to his cheek. One eye is shut in a wink, a fang showing in a smug smile.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in clear air, at the tide-scale fair: lashed floating stages, silk wind socks, hanging scale pans, square eel baskets.",
+   "faces": [
+    "lids half lowered, chin lifted, a lazy appraising smirk at the viewer",
+    "a broad roguish grin with a gold-ringed ear cocked, eyes gleaming at the viewer",
+    "lip curled off his fangs, nose wrinkled in noble outrage, glaring down at the viewer",
+    "cheeks flushed, ears flung back, mouth a small round o, scandalised eyes on the viewer"
+   ]
+  },
+  {
+   "id": "wolfkin-man--tailoring-5",
+   "name": "Clay-Suited Sew-Off Champion",
+   "twist": "an undefeated sewing-duel champion who will challenge any master alive, but so dreads the applause that he cut himself a clay-coloured suit and hides among the statues until everyone has gone home",
+   "personality": "Fierce and honourable with a needle in hand; blushing, mumbling and desperate to be overlooked the moment he wins.",
+   "archetypes": [
+    "proud warrior",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "a clean-cut wolf face with a slim straight muzzle, pale silver fur, a pure white muzzle and brows, large violet eyes, a black nose and a pink blush showing inside his tall ears",
+   "bodyText": "hunk furry build, broad chest, strong round shoulders, narrow waist and powerful thighs, pale silver fur with a white chest; covered from collar to boots, every muscle clear under the tight cloth",
+   "heightCm": 186,
+   "clothes": "a close-cut terracotta wool doublet ending at the waist, high-collared, quilted in small squares like clay armour with faded pink cord edging, tight moss-green hose whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, square-toed terracotta boots, a round pincushion strapped to his left wrist",
+   "clothingSubtype": "body-hugging quilted doublet and hose",
+   "kit": "a dagger-length silver prize bodkin with a pink ribbon tied at its eye, a wrist pincushion",
+   "variant": "silver prize bodkin",
+   "work": "doublet-cutter: pins quilted panels tight to the body; drives the bodkin through six layers in one push",
+   "palette": [
+    [
+     "terracotta",
+     "#b8613f"
+    ],
+    [
+     "faded pink",
+     "#e3a0a0"
+    ],
+    [
+     "moss green",
+     "#6f8f5a"
+    ]
+   ],
+   "pose": "He stands rigid as a statue, heels together, chest out, chin high. His right fist holds the silver bodkin upright against his shoulder like a guard's spear; his left hand is pressed flat to his thigh. His ears droop, his tail is tucked against one leg, his cheeks are puffed and flushed and his eyes slide nervously sideways.",
+   "shape": "power stance",
+   "setting": "At noon, in cold air, in the terracotta army: an excavated trench of life-size clay warriors, traces of pink and green paint, clay horses, dirt ramps.",
+   "faces": [
+    "shy and guarded, ears half lowered, chin tucked into his collar, violet eyes peeking up at the viewer",
+    "a sudden proud champion's grin, ears high, eyes blazing happily at the viewer",
+    "jaw set, fangs showing, brows drawn hard, a duelist's unflinching stare at the viewer",
+    "blushing to the ear tips, cheeks puffed, lips pressed tight, huge panicked eyes on the viewer"
+   ]
+  }
+ ],
+ "tokens": 9271,
+ "secs": 82
+}

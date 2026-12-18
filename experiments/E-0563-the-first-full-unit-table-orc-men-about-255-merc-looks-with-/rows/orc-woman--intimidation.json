@@ -1,0 +1,345 @@
+{
+ "plan": [
+  "PLAN: 1 night matron glancing back, finger to lips, lantern low: turn. 2 smitten bruiser flinging a lucky horseshoe: throw or toss. 3 smiling marshal striding in, palm out, man-catcher trailing: walk or stride. 4 stare-down champion on her side, nose to nose with a lizard: recline or lie. 5 ship's provost, one boot off, sneering at its shine: sit. 6 veiled war-crier with bronze cymbals above her head: overhead. 7 terrified bogey-woman shoving a turnip lantern forward: thrust or lunge. 8 gleeful headswoman whetting her sword: kneel or crouch. No shape repeats, lean and leap are left out, and with the scenery hidden the eight still tell different stories."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--intimidation-1",
+   "name": "Tuck-In Gaol Matron",
+   "twist": "a night-round gaol matron who tucks a blanket round every captive, scolds them for skipping supper, and by breakfast owns every secret they muttered in their sleep",
+   "personality": "warm, fussing and patient, with a smile that has already worked out what you will do next",
+   "archetypes": [
+    "team mom/dad",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a broad, handsome orc face with sage-green skin, short blunt lower tusks, warm hazel eyes with laughter lines, a strong straight nose, and chestnut hair in a thick braid pinned round her head like a crown",
+   "bodyText": "athletic build, square shoulders, firm waist and strong corded forearms, sage-green skin bare from the elbows down and at the open collar",
+   "heightCm": 176,
+   "clothes": "a slate-blue wool matron's dress buttoned down the front and fitted close at bust and waist, top three buttons open, sleeves rolled above the elbows, skirt hitched up on one side over a tall laced boot, a short oat-linen apron, a wide belt",
+   "clothingSubtype": "gaol matron's uniform",
+   "kit": "a horn-paned candle lantern, a great iron ring of keys on her belt, a folded marigold wool blanket",
+   "variant": "gaoler's key ring",
+   "work": "Intimidation: gaol matron; she smooths a blanket flat with one palm, then slowly turns the key ring through her fingers one key at a time",
+   "palette": [
+    [
+     "slate blue",
+     "#5b7488"
+    ],
+    [
+     "oat linen",
+     "#d9ccb0"
+    ],
+    [
+     "marigold",
+     "#d99a2b"
+    ]
+   ],
+   "pose": "Caught mid-step walking away, she twists at the waist to look back over her shoulder at the viewer, weight on her front foot. Her right forefinger is pressed to her smiling lips, her left hand holds the candle lantern low at her hip, the folded blanket tucked under that arm, keys swinging from her belt.",
+   "shape": "turn",
+   "setting": "At dawn, in gloom, in the breathing deep: a cavern of warped, swelling stone, staring eyes in the cracks, curling tentacles, violet glow.",
+   "faces": [
+    "a mild motherly smile, brows slightly raised, eyes calm and attentive on the viewer",
+    "a broad confident grin with both tusks showing, eyes crinkled, chin tipped down knowingly",
+    "a scolding glare, brows drawn hard together, lips pressed thin round her tusks",
+    "mouth fallen open, eyes round, one hand clapped to her cheek, a loose strand springing from her braid"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-2",
+   "name": "Lucky-Horseshoe Yes-Bruiser",
+   "twist": "a towering hired bruiser who cannot say no to any client, least of all a good-looking one, and will not throw a single punch until the morning's omens have agreed to it",
+   "personality": "obliging, easily smitten and endlessly superstitious, apologising to everyone she flattens",
+   "archetypes": [
+    "doormat",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a long, striking orc face with deep jade skin and an always-flushed blush across cheeks and nose, heavy-lidded amber eyes, full parted lips, slim upturned tusks, and glossy black hair in a high horsetail tied with red thread",
+   "bodyText": "athletic build, very tall, long powerful legs, broad shoulders and a hard narrow waist, all outlined by close cloth, with only her flushed jade face and bare hands showing",
+   "heightCm": 186,
+   "clothes": "a bottle-green wool doublet, high-necked and long-sleeved, laced tight down the front so it follows her bust and waist, fitted dark green breeches, thigh-high black riding boots, a cherry-red sash knotted at one hip, small silver luck charms stitched along both sleeves",
+   "clothingSubtype": "close-laced riding doublet with luck charms",
+   "kit": "iron throwing horseshoes, two hung from her belt and one in use, a rabbit's-foot charm on a red cord",
+   "variant": "throwing horseshoes",
+   "work": "Intimidation: debt bruiser; she bends a horseshoe straight between her fists, then lays it politely on the debtor's table",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a38"
+    ],
+    [
+     "cherry red",
+     "#b3263a"
+    ],
+    [
+     "worn silver",
+     "#b9bcc0"
+    ]
+   ],
+   "pose": "She has just flung an iron horseshoe, which spins in the air beyond her outstretched right hand, fingers still spread. Her weight is driven onto her bent front leg, back leg long behind, horsetail whipping sideways. Her left hand clutches the rabbit's-foot charm against her chest. Flushed, she bites her lower lip with a smitten look.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in the cold, in the coach yard: three floors of red balconies, white plastered walls, a yellow coach, piled travelling trunks.",
+   "faces": [
+    "flushed cheeks, lips softly parted, heavy-lidded eyes resting on the viewer",
+    "a hot-cheeked confident grin, lower lip caught on one tusk, one brow lifted",
+    "flushed and fierce, brows low, jaw set, tusks bared",
+    "blushing to the ears, eyes huge, gripping her rabbit's-foot charm up beside her chin"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-3",
+   "name": "All-Is-Well Man-Catcher",
+   "twist": "a war-cult's perfect servant who outlived the cult, still rounds up deserters with its one smiling phrase, 'All is well, fall in', and finds whole bands marching behind her without being told",
+   "personality": "blank, gentle and unshakably calm, carrying everyone's burden as though no other choice existed",
+   "archetypes": [
+    "brainwashed",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "a smooth, beautiful orc face with pale grey-green skin, wide unblinking ice-blue eyes, a fixed serene smile between neat ivory tusks, a coral-red stripe painted from brow to chin, and straight white hair cut blunt at the jaw",
+   "bodyText": "voluptuous build, heavy bust, soft strong waist, wide hips and thick thighs, pale grey-green skin bare at the shoulders, midriff and legs",
+   "heightCm": 184,
+   "clothes": "a cropped indigo hide bodice edged in white fur that holds the bust firmly, a very short white fur hip wrap over indigo hide shorts, a short white fur cape fastened at the collarbones, fur-topped boots to the knee, coral-red cord wound round both forearms",
+   "clothingSubtype": "war-cult furs",
+   "kit": "a chest-high iron man-catcher with an open sprung collar at its head, a coil of coral-red cord at her hip",
+   "variant": "iron man-catcher",
+   "work": "Intimidation: deserter-catcher; she holds out an open palm and waits without blinking, then loops red cord round the offered wrist",
+   "palette": [
+    [
+     "snow fur",
+     "#ece7dc"
+    ],
+    [
+     "coral red",
+     "#d4553f"
+    ],
+    [
+     "indigo",
+     "#2c2f6b"
+    ]
+   ],
+   "pose": "She strides straight toward the viewer, front boot landing, hips swinging, cape lifting behind her. Her left hand reaches out palm up in calm invitation. Her right hand trails the iron man-catcher low at her side, its open collar almost touching the ground. Her chin is level, her smile fixed, her eyes wide and unblinking.",
+   "shape": "walk or stride",
+   "setting": "At noon, in snowfall, in the silent woods: an empty camp, a low campfire, claw marks on the trunks, mist.",
+   "faces": [
+    "a serene fixed smile, eyes wide, level and unblinking on the viewer",
+    "the same smile stretched into a bright sure grin, tusks showing, chin raised",
+    "the smile gone flat, brows lowered a fraction, a cold commanding stare",
+    "the smile still stuck in place but crooked, eyes darting wide, cheeks suddenly pink"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-4",
+   "name": "Stare-Down Debt Duchess",
+   "twist": "a debt collector who has never lost a staring contest, taunts her debtors with a single raised eyebrow, and quietly pays the widows' debts out of her own purse",
+   "personality": "cool, lazy and smug, blunt in speech and kind only where nobody can catch her at it",
+   "archetypes": [
+    "smug tease",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a sleek, feline orc face with olive-green skin, half-lidded pale mint eyes, one sharply arched brow, a beauty mark beside the mouth, small copper-capped tusks, and long wine-dark hair falling in loose wet waves",
+   "bodyText": "curvy build, full bust, nipped waist and round hips, olive-green skin showing through the side lacing from ribs to thigh and at the deep neckline",
+   "heightCm": 182,
+   "clothes": "a sleeveless plum hide corset and matching plum hide breeches, both skintight and laced with copper cord up the sides so strips of skin show, a deep keyhole neckline, long fingerless plum gloves, soft ankle boots with copper buckles",
+   "clothingSubtype": "side-laced hide",
+   "kit": "an ebony-handled straight razor tucked in a copper thigh band, a small mint-green silk purse on her belt",
+   "variant": "ebony straight razor",
+   "work": "Intimidation: debt collector; she settles her chin on her knuckles and stares, then unfolds the razor and idly trims one fingernail",
+   "palette": [
+    [
+     "plum hide",
+     "#4a1f3d"
+    ],
+    [
+     "bright copper",
+     "#b8693a"
+    ],
+    [
+     "pale mint",
+     "#9fd0b5"
+    ]
+   ],
+   "pose": "She lies stretched on her side along a fallen stone trunk, propped on her left elbow, top knee bent, wet hair spilling over one shoulder. A small lizard stands on the back of her raised right hand, inches from her nose. She holds its gaze with half-lidded eyes, one brow arched, a faint smug curl to her lips.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in rain, in the petrified forest: fallen trunks of banded red, white and purple stone, jewel-like chips, striped clay hills, a small lizard.",
+   "faces": [
+    "a cool half-lidded stare, mouth level, one brow very slightly raised",
+    "a slow smug grin to one side, copper tusk glinting, brow arched high",
+    "an icy glare, eyes narrowed to slits, jaw tight",
+    "the stare broken, eyes blinking wide, dark blush, lips pursed in offended disbelief"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-5",
+   "name": "Self-Fining Ship's Provost",
+   "twist": "a ship's master-at-arms who greets every sailor with the cruellest true thing she can find, and fines herself a silver coin for each smudge, yawn or smile of her own",
+   "personality": "rude, exacting and bitter, harder on herself than on anyone she insults",
+   "archetypes": [
+    "jerk",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a sharp, haughty orc face with blue-green skin, narrow golden eyes, a thin scar through the upper lip, a hooked proud nose, polished straight tusks, and iron-grey hair scraped into a tight knot with shaved sides",
+   "bodyText": "curvy build, full bust and hips drawn in by a cinched waist, sturdy thighs, blue-green skin showing at the open throat, cleavage and one bare foot and calf",
+   "heightCm": 171,
+   "clothes": "a deep teal naval tailcoat with brass buttons and turned-back cream cuffs, worn open over a cream corset-waistcoat that lifts the bust, tight cream knee breeches, one tall black boot worn and the other off, a black neck ribbon",
+   "clothingSubtype": "naval provost, open coat",
+   "kit": "a knotted rope's-end with a brass-bound grip, a tall black boot, a boot brush, a small brass fine-box on her belt",
+   "variant": "knotted rope's-end",
+   "work": "Intimidation: ship's provost; she walks slowly down a line of sailors tapping the rope's-end on her palm, then drops a coin in her own fine-box",
+   "palette": [
+    [
+     "deep teal",
+     "#12484f"
+    ],
+    [
+     "cream",
+     "#efe2c4"
+    ],
+    [
+     "brass",
+     "#b98e3c"
+    ]
+   ],
+   "pose": "She sits rigidly upright on a folding camp stool, one booted leg planted, the other crossed over it with its foot bare. Her left hand holds her empty boot up at eye level, her right hand grips the boot brush against its toe. The rope's-end lies across her lap. She sneers sidelong past the boot, lip curled.",
+   "shape": "sit",
+   "setting": "At dusk, in ashfall, in the house of second reflections: a sand-coloured hall, striped folding mirrors, copper sunburst borders, a folding camp stool.",
+   "faces": [
+    "a disdainful level look down her nose, lips tight, eyes hard on the viewer",
+    "a nasty triumphant grin, scarred lip curled off one tusk, brow cocked",
+    "a furious bark, brows crushed together, tusks bared, veins at her temple",
+    "caught smiling, hand flying to cover her mouth, eyes wide, cheeks burning dark"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-6",
+   "name": "Bridal-Veil Cymbal Crier",
+   "twist": "a war-crier who scares off bandits, bears and rival armies with a pair of bronze cymbals, and proposes marriage on the spot to anyone who does not flinch",
+   "personality": "loud, joyful and tireless, in love by noon and choosing the cake by supper",
+   "archetypes": [
+    "genki",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a round-cheeked, radiant orc face with bright spring-green skin, big sparkling rose-brown eyes, a snub nose with a gold stud, stubby tusks ringed in gold, freckles of darker green, and a wild mane of curly copper-orange hair under a pushed-back veil",
+   "bodyText": "voluptuous build, very full bust, soft belly over firm muscle, wide hips and thick thighs, spring-green skin bare at the arms, midriff, back and through both skirt slits",
+   "heightCm": 168,
+   "clothes": "a sun-yellow halter bodice with bronze cups, firmly covering the bust and leaving the midriff and back bare, a low-slung hot-rose skirt slit to both hips over short bronze-studded hide trunks, a short gauzy yellow bridal veil on a bronze circlet, strapped sandals with furred shins",
+   "clothingSubtype": "bridal dancer with bronze",
+   "kit": "a pair of broad beaten-bronze war cymbals with rose ribbons on the grips, a small dried posy tucked in her belt",
+   "variant": "bronze war cymbals",
+   "work": "Intimidation: war-crier; she swings the cymbals wide and claps them together, then leans in close to see who flinched",
+   "palette": [
+    [
+     "sun yellow",
+     "#f2c230"
+    ],
+    [
+     "hot rose",
+     "#d9376e"
+    ],
+    [
+     "beaten bronze",
+     "#8a5a2b"
+    ]
+   ],
+   "pose": "Both arms are thrown high above her head, a bronze cymbal in each hand, the two rims a finger's width from meeting. She is up on the toes of one foot, the other knee kicked high through the slit skirt, back arched, veil and curls flying. Her mouth is open in a huge delighted yell, eyes blazing.",
+   "shape": "overhead",
+   "setting": "At noon, in clear weather, in the glacier mouth: an enormous blue ice cave, rippled glassy ceiling, milky river, a frozen mammoth tusk in the wall.",
+   "faces": [
+    "a bright eager smile, eyes shining, veil pushed back off her curls",
+    "an enormous open grin, gold-ringed tusks gleaming, cheeks bunched up",
+    "a puffed-cheek scowl, brows slanted, nostrils flared, tusks jutting",
+    "starry-eyed and gasping, face glowing pink, both hands pressed to her cheeks"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-7",
+   "name": "Turnip-Lantern Bogey-Woman",
+   "twist": "a painfully shy village bogey-woman, hired to frighten trespassers off at night, who is more scared than any of them and tells her whole day to the turnip lantern she carved for courage",
+   "personality": "silent and jumpy with strangers, sweet and chatty with the few she trusts, always sure of the quickest way out",
+   "archetypes": [
+    "dandere",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a soft, heart-shaped orc face with muted moss-green skin, large dark violet eyes under worried brows, a gentle rounded nose, modest tusks, a full trembling lower lip, and damp mousy-brown hair in two loose low plaits",
+   "bodyText": "curvy build, full bust and generous hips under thick homespun, belted in at the waist, moss-green skin showing only at face, throat and hands",
+   "heightCm": 180,
+   "clothes": "a moss-brown homespun wool dress to the calf with long sleeves, belted snugly at the waist, a patched turnip-violet hooded shoulder cape with ragged leaf-cut edges, thick knitted stockings, muddy wooden-soled ankle boots",
+   "clothingSubtype": "village homespun with a bogey cape",
+   "kit": "a big hollow turnip lantern carved with a jagged grimace, hung from a short crooked hazel stick, a bunch of dried rowan berries pinned at her collar",
+   "variant": "carved turnip lantern",
+   "work": "Intimidation: night bogey-woman; she creeps up with the lantern hidden under her cape, then whips it out at arm's length",
+   "palette": [
+    [
+     "moss brown",
+     "#5c5232"
+    ],
+    [
+     "turnip violet",
+     "#7d4f86"
+    ],
+    [
+     "lantern orange",
+     "#ee8a2c"
+    ]
+   ],
+   "pose": "She lunges one long step forward, right arm locked straight, shoving the grimacing turnip lantern toward the viewer on its short crooked stick. Everything else shrinks back: hips behind her, shoulders hunched to her ears, left hand dragging her hood tight at the throat. She peers past the lantern with huge frightened eyes, teeth gritted.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lantern light, in a storm, at the speaking stone: one tall pitted standing stone, a round grassy bowl, stepped turf seats, copper tokens in the cracks.",
+   "faces": [
+    "a timid look up from under her hood, lips pressed together, brows tilted with worry",
+    "a surprised, proud grin breaking out, dimples deep, eyes bright on the viewer",
+    "a wobbling attempt at a fearsome snarl, brows forced down, tusks bared, eyes glassy",
+    "a full shriek, eyes enormous, plaits flying up, hood clutched in both fists at her chin"
+   ]
+  },
+  {
+   "id": "orc-woman--intimidation-8",
+   "name": "All-Night Whetstone Headswoman",
+   "twist": "a headswoman who sharpens one sword in front of the condemned all night, calls it granting them an audience, and sulks like a cheated queen whenever they confess before dawn",
+   "personality": "gleeful, regal and unhinged, certain that being frightened by her is an honour",
+   "archetypes": [
+    "psycho",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a gaunt, regal orc face with dark pine-green skin, burning crimson eyes ringed in black kohl, razor cheekbones, long thin gilded tusks, a wide hungry mouth, and sleek ink-black hair falling straight to the waist from a pale gold circlet",
+   "bodyText": "slender build, long limbs, narrow waist, small high bust and wiry arms traced by tight cloth, dark pine-green skin showing at the throat, the open shoulders and the hands",
+   "heightCm": 175,
+   "clothes": "a black executioner's coat cut close as a glove to the hips, with crimson lacing from collar to waist and both shoulders cut open, fitted black breeches, knee-high black boots with pale gold buckles, one long crimson glove on the left hand",
+   "clothingSubtype": "fitted executioner's uniform",
+   "kit": "a broad square-tipped headsman's sword with a gilded hilt, a grey whetstone, an iron oil lamp",
+   "variant": "headsman's sword",
+   "work": "Intimidation: headswoman; she draws the whetstone slowly down the whole blade, then plucks one hair and lets it fall across the edge",
+   "palette": [
+    [
+     "executioner black",
+     "#17151a"
+    ],
+    [
+     "deep crimson",
+     "#8e1020"
+    ],
+    [
+     "pale gold",
+     "#dcc27a"
+    ]
+   ],
+   "pose": "She crouches low on the balls of her feet, knees wide, the broad headsman's sword laid flat across both thighs. Her gloved left hand steadies the hilt, her bare right hand presses the whetstone halfway along the edge. She bows over the blade with her hair sliding forward, head tilted up at the viewer, grinning in rapt delight.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamplight, in thin fog, at the drowned barbican: a sunken gatehouse, black mere, lilies, tilted portcullis top, plank causeway. An iron oil lamp beside her.",
+   "faces": [
+    "a queenly, faintly amused stare, chin raised, lids low, lips just parted",
+    "a wide ecstatic grin, gilded tusks gleaming, crimson eyes alight",
+    "a deadly stare from under lowered brows, teeth clenched, hair fallen across one eye",
+    "outraged disbelief, jaw dropped, circlet knocked askew, kohl-ringed eyes popping"
+   ]
+  }
+ ],
+ "tokens": 11488,
+ "secs": 102
+}

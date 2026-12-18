@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 doctor strolling his rounds, a borrowed pie in his jaws and a giant brass syringe squirting sparks (walk or stride); 2 huge gentleman gaoler looking back to unhook his mane from a briar (turn); 3 frenzied smith raking level with copper claws (side swing); 4 miserly guardsman braced over a pay-chest behind a short spontoon (brace or block); 5 fat self-made prophet breathing lightning down his greatsword (cast or channel); 6 prim genius caught blushing over his own bark-ribbon romance (sit). No shape repeats, and the table's fullest shapes (lean, kneel) are avoided. With the scenery hidden they are still a scrounger, a courteous giant, a frenzy, a guard, a sermon and a guilty secret."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--lightning-1",
+   "name": "Lemon-Scale Borrowed-Coat Doctor",
+   "twist": "a company doctor who eats every patient's supper while they are too weak to object, wears only what he has borrowed from them, and always cures the generals first because one of them will owe him a hospital",
+   "personality": "breezy, shameless and quick-witted, with a climber's eye for who matters and a real gift for healing under the cheek",
+   "archetypes": [
+    "freeloader",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a pale lemon-yellow dragon face with a long neat snout, short swept-back ivory horns, bright sea-green eyes, a cream chin and one raised brow ridge; no hair",
+   "bodyText": "hunk furry build, fully scaled in pale lemon yellow with a smooth cream chest; broad shoulders, firm chest, trim waist, strong scaled forearms bare below rolled sleeves, a long yellow tail",
+   "heightCm": 184,
+   "clothes": "a brick-red army surgeon's coat a size too small, straining at the shoulders, its sleeves rolled and every button from a different uniform; an open-necked cream linen shirt, a short waxed-canvas apron, plain brown breeches and two boots that do not match",
+   "clothingSubtype": "army surgeon's uniform, borrowed and mismatched",
+   "kit": "an arm-long brass wound syringe with a copper nozzle, filled with charged salt water; a bulging canvas doctor's satchel; a meat pie",
+   "variant": "giant brass syringe",
+   "work": "Doctor: draws salt water up into the brass syringe, then jolts a numb limb awake with a thin sparking jet",
+   "palette": [
+    [
+     "pale lemon",
+     "#f0e27a"
+    ],
+    [
+     "brick red",
+     "#8f3b2e"
+    ],
+    [
+     "sea green",
+     "#2f8f7f"
+    ]
+   ],
+   "pose": "Strolling toward the viewer in a long easy stride, coat swinging and tail curling behind, he carries the huge brass syringe clamped under his left arm, left hand steadying the barrel. His right hand presses the plunger, and a thin jet of water laced with white lightning arcs out to the side. A meat pie is gripped in his grinning jaws.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in rain, at the sluice gate: massive rusted iron gates, white jets bursting through the seams, toothed winches, a lion-mouth spout, slimy weed curtains.",
+   "faces": [
+    "brow ridge raised, a lazy sideways smirk, pie crumbs on his chin",
+    "a broad toothy grin, snout tipped up, eyes bright and shameless",
+    "brow ridges drawn down hard, teeth bared, small sparks between his horns",
+    "jaw dropped, cheeks puffed full of pie, eyes round and caught in the act"
+   ]
+  },
+  {
+   "id": "dragonkin-man--lightning-2",
+   "name": "Moonstone Good-Evening Gaoler",
+   "twist": "an interrogator so enormous that prisoners confess before he has finished wishing them good evening, and who then apologises for having startled them",
+   "personality": "courteous, patient and soft-spoken, slow to anger and quietly sad that nobody ever stays for a conversation",
+   "archetypes": [
+    "gentle giant",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a pale moonstone blue-white dragon face with a heavy square muzzle, great curling dark horns, gentle claret-red eyes and a long ink-blue mane combed back from the brow",
+   "bodyText": "bara furry build, towering and fully scaled in pale moonstone with a pearl-white chest; immense shoulders, huge chest and arms, sculpted abs showing through fitted cloth, thick thighs, a heavy tail",
+   "heightCm": 199,
+   "clothes": "a claret velvet waistcoat buttoned tight over his vast chest, a high-collared ink-blue shirt stretched close over his arms, a neat white cravat, fitted charcoal breeches and polished black knee boots",
+   "clothingSubtype": "Gothic gentleman's close-fitted evening dress",
+   "kit": "a forearm-long copper gaoler's key with a ringed handle, small white sparks on its teeth; a folded white handkerchief in his waistcoat pocket",
+   "variant": "giant copper key",
+   "work": "Intimidation: bows low in the cell doorway, then slowly turns the sparking key between two fingers",
+   "palette": [
+    [
+     "moonstone",
+     "#c9d3e6"
+    ],
+    [
+     "ink blue",
+     "#1f2a5c"
+    ],
+    [
+     "claret",
+     "#7a1f3a"
+    ]
+   ],
+   "pose": "Seen from behind and to the side, he has stopped mid-step and twists his huge torso to look back over his shoulder, where a thorny briar has hooked his long mane. His right hand delicately lifts the caught lock free between two claws; his left hangs low, holding the great copper key. His face is mild, patient and faintly embarrassed.",
+   "shape": "turn",
+   "setting": "At dusk, in a storm, in the thorn cell: black briars with finger-long thorns, dark red roses, a bramble cage shaped like a standing man, petals covering the floor, a rain-lashed barred window.",
+   "faces": [
+    "calm, heavy-lidded and polite, muzzle closed in a faint kind smile",
+    "a warm confident grin, head inclined in a small bow, eyes crinkled",
+    "chin lowered, eyes narrowed and cold, sparks crawling along his horns",
+    "eyes wide, ears of his mane frizzed out with static, muzzle flushed pink"
+   ]
+  },
+  {
+   "id": "dragonkin-man--lightning-3",
+   "name": "Lightning-Veined Claw-Cap Smith",
+   "twist": "a company smith who complains about every dent he is asked to beat out, goes into a red frenzy at the first blow struck near him, and comes round afterwards grumbling about the state of his own armour",
+   "personality": "gruff, blunt and forever complaining, never late with a repair, and frightening for exactly as long as the fight lasts",
+   "archetypes": [
+    "grump",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "an iron-black dragon face split by fine white branching markings like lightning, a blunt scarred snout, thick forward-jutting horns, one chipped, and burning orange eyes; no hair",
+   "bodyText": "bara furry build, fully scaled in iron black with white lightning-branch markings and a smoke-grey chest; massive arms and shoulders, deep chest, sculpted abs, one whole arm and flank bare, a thick tail",
+   "heightCm": 192,
+   "clothes": "rust-orange banded plate strapped over his left shoulder, left arm and half his chest, the right arm, right pectoral and abs bare; a broad riveted belt, short banded hip plates over black hide breeches, heavy iron-shod boots",
+   "clothingSubtype": "one-shouldered banded half-plate on bare scales",
+   "kit": "ten long hooked copper claw-caps fitted over his own claws, charged with white lightning; a small smith's hammer hung at the back of his belt",
+   "variant": "charged copper claw-caps",
+   "work": "Smithing: beats a dent out of a breastplate with short hard blows, then rivets the strap back while scowling at it",
+   "palette": [
+    [
+     "iron black",
+     "#26242b"
+    ],
+    [
+     "lightning white",
+     "#eef0ff"
+    ],
+    [
+     "rust orange",
+     "#b5521f"
+    ]
+   ],
+   "pose": "Low and wide, his weight thrown onto a deeply bent front leg and his torso wrenched round, he rakes his bare right arm level across his body, five copper claws trailing five bright lines of white lightning. His left armoured arm is flung back for balance, claws spread. His jaws gape in a furious snarl, orange eyes blazing.",
+   "shape": "side swing",
+   "setting": "At noon, in heavy gloom, in the overgrown city: fallen stone towers buried in thorns, hanging vines, giant blooms, drifting spore clouds, severed vines on the ground.",
+   "faces": [
+    "a sour flat scowl, one brow ridge lowered, snout wrinkled",
+    "a crooked, grudging grin showing big fangs, eyes glinting",
+    "full frenzy, jaws wide, eyes blazing orange, white markings glowing",
+    "blinking and dazed, jaw slack, a vine leaf stuck on one horn"
+   ]
+  },
+  {
+   "id": "dragonkin-man--lightning-4",
+   "name": "Persimmon Pay-Chest Guardsman",
+   "twist": "a household guardsman who would die for his lord without a moment's thought, and who writes down the price of every arrow, candle and boot-nail it has cost him so far",
+   "personality": "solemn, dutiful and painfully thrifty, generous with nothing in the world except his own life",
+   "archetypes": [
+    "miser",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a persimmon-orange dragon face with a narrow stern snout, straight backswept horns tipped with thrifty brass caps, steady blue eyes and a buff-coloured jaw; no hair",
+   "bodyText": "hunk furry build, fully scaled in persimmon orange with a pale buff chest; square shoulders, firm muscled chest showing at an open collar, narrow waist, strong thighs, a straight spined tail",
+   "heightCm": 183,
+   "clothes": "a fitted royal-blue guardsman's coat with buff facings, cut short at the hip and open at the collar over bare chest scales, its elbows carefully darned and patched; a buff crossbelt, close white breeches and much-resoled black boots",
+   "clothingSubtype": "fitted household-guard infantry uniform, patched",
+   "kit": "a short copper-bladed spontoon no taller than his shoulder, its shaft bound together from salvaged lengths; a small tied purse on his belt",
+   "variant": "short copper spontoon",
+   "work": "Survival: splits kindling into thinner and thinner sticks, then banks the campfire so it lasts until morning on three of them",
+   "palette": [
+    [
+     "persimmon",
+     "#e0662e"
+    ],
+    [
+     "royal blue",
+     "#2b4aa0"
+    ],
+    [
+     "buff",
+     "#dcc9a0"
+    ]
+   ],
+   "pose": "Braced wide and low, left boot planted on the lid of an iron-bound pay-chest and right leg driven straight behind him, he holds the short spontoon slantwise across his body in both hands. Branching white lightning spreads from its copper blade like a screen before his chest. His jaw is set and his eyes are fixed ahead, utterly unmoving.",
+   "shape": "brace or block",
+   "setting": "In the afternoon, in snowfall, in the forest camp: tents in rows between the trees, a palisade, company banners, weapon racks, one iron-bound pay-chest on the snow.",
+   "faces": [
+    "grave and level, mouth a straight line, snow on his horns",
+    "a proud, close-fanged grin, chin high, eyes warm",
+    "teeth bared and brow ridges clenched, sparks jumping between his brass horn caps",
+    "horrified, eyes bulging and jaw hanging, as if just told the bill"
+   ]
+  },
+  {
+   "id": "dragonkin-man--lightning-5",
+   "name": "Marigold One-Man-Creed Prophet",
+   "twist": "a squad leader who founded the Creed of the First Thunder, is its prophet, its promised hero and its only believer, and whose whole squad has nonetheless learned all the responses",
+   "personality": "thunderously sincere, grand in every gesture, brave to the point of folly and deeply hurt if anyone skips a verse",
+   "archetypes": [
+    "crusader",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a marigold-gold dragon face with a broad heavy muzzle, a crown of six short ivory horns, blazing turquoise eyes and a scarlet zigzag painted down the brow; no hair",
+   "bodyText": "musclegut furry build, fully scaled in marigold gold with a pale cream chest and belly; big muscles with a big round belly, thick arms, heavy chest, broad back, strong thighs, a fat tail",
+   "heightCm": 189,
+   "clothes": "a turquoise half-cape pinned to one shoulder by a brass sunburst, his chest and round belly bare under two crossed scarlet straps; a wide brass belt, loose scarlet trousers slit open to the thigh and bare clawed feet with brass anklets",
+   "clothingSubtype": "bare-chested crusader in a hero's cape",
+   "kit": "a broad copper-bladed greatsword with a sunburst guard",
+   "variant": "copper greatsword",
+   "work": "Leadership: climbs onto a crate to preach the day's orders, then points each soldier to a place with a sweep of his arm",
+   "palette": [
+    [
+     "marigold",
+     "#f2a516"
+    ],
+    [
+     "turquoise",
+     "#1aa6a6"
+    ],
+    [
+     "scarlet",
+     "#c8202f"
+    ]
+   ],
+   "pose": "Chest and round belly thrust proudly forward, one bare foot stamped ahead, he holds the copper greatsword level at chest height in his right hand, point aimed out to the side. His head is turned along the blade, jaws wide, breathing a torrent of forked white lightning down its length. His left arm is flung back, claws splayed, half-cape flying.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in rain, in the shell grotto: amethyst points and pearly shells, a basin shaped like a giant clam, mirrored niches with candles, a sleeping stone sea god.",
+   "faces": [
+    "noble and lofty, chin raised, eyes fixed on the viewer",
+    "a huge triumphant grin, fangs gleaming, sparks on his tongue",
+    "roaring with righteous fury, turquoise eyes blazing, brow paint creased",
+    "crestfallen and flustered, muzzle flushed, mouth open in wounded disbelief"
+   ]
+  },
+  {
+   "id": "dragonkin-man--lightning-6",
+   "name": "Lichen Bark-Ribbon Romancer",
+   "twist": "the cleverest craftsman in the company, whose famous treatise on joinery, burnt in cipher along forty yards of bark ribbon, is in fact an extremely improper romance that he believes nobody else can decode",
+   "personality": "prim, precise and insufferably clever, with perfect manners in public and a blush that gives him away every time",
+   "archetypes": [
+    "secret pervert",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a soft lichen-green dragon face with a broad rounded muzzle, short thick ram-like horns, sharp amber eyes behind small round brass spectacles and a pale cream jaw; no hair",
+   "bodyText": "bear furry build, fully scaled in soft lichen green with a pale cream chest and belly; big, thick and heavy all over, wide chest, solid round belly, huge thighs and arms mostly bare, a broad tail",
+   "heightCm": 193,
+   "clothes": "a snug plum loincloth wrapped close with no hanging ends, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow brown hide chest harness with small tool loops, a short plum shoulder mantle clasped with an amber pin, and fur-cuffed boots, his chest, belly and thighs bare",
+   "clothingSubtype": "skimpy craftsman's harness and loincloth",
+   "kit": "a slim copper burning-pen with a tiny lightning spark at its tip; a long curling ribbon of waxed bark covered in small scorched leaf patterns",
+   "variant": "copper burning-pen",
+   "work": "Crafting: scorches a fine pattern into waxed bark with the sparking pen, then blows the smoke away and squints along the line",
+   "palette": [
+    [
+     "lichen green",
+     "#a9bf8f"
+    ],
+    [
+     "plum",
+     "#6e2a5e"
+    ],
+    [
+     "amber",
+     "#e8962e"
+    ]
+   ],
+   "pose": "Sitting back heavily with one thick knee drawn up and the other leg stretched out, he holds a curl of bark ribbon close to his muzzle in his left hand, its long tail looping over his thigh. His right hand has frozen in the air, copper pen sparking at the tip. He peers over his spectacles at the viewer, mouth prim, muzzle deeply flushed.",
+   "shape": "sit",
+   "setting": "At night by lantern light, in snowfall, in the holly weave: braided hollies, ivy terraces, waxed bark ribbons, bird-shaped amber pins, a horn lantern on a low root.",
+   "faces": [
+    "prim and composed, spectacles straight, one brow ridge slightly lifted",
+    "a smug, knowing grin, eyes gleaming over the brass rims",
+    "cold and cutting, eyes narrowed, a spark reflected in each lens",
+    "scarlet-muzzled, spectacles askew, jaw flapping in speechless denial"
+   ]
+  }
+ ],
+ "tokens": 11484,
+ "secs": 108
+}

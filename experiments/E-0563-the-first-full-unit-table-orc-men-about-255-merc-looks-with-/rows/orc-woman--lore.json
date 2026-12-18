@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 sweet-smiling book censor drives a long dagger through a condemned book (thrust or lunge); 2 pampered heiress flings a long folding book open in a great arc (throw or toss); 3 towering dead-tongue scholar strolls reading under a giant leaf (walk or stride); 4 bored curse-reader lights her pipe with a burning cursed letter (power stance); 5 clumsy map-room guard digs in her heels to stop a runaway painted globe (brace or block). No shape repeats, none is a crowded shape in the table, and with the scenery hidden they read as malice, generosity, absorption, boredom and panic."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--lore-1",
+   "name": "Honey-Tongued Book Censor",
+   "twist": "a travelling book censor who praises every author over tea, then takes their life's work outside and executes it with a dagger, certain she is saving souls",
+   "personality": "Warm, flattering and attentive in company; merciless, spiteful and utterly sure of herself the moment the door shuts.",
+   "archetypes": [
+    "two-faced",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a heart-shaped orc face with smooth sage-green skin, small neat polished tusks, soft full lips, a beauty mark under the left eye, pale gold eyes, and glossy black hair in a low coiled braid",
+   "bodyText": "a curvy build with a full bust, narrow waist and round hips, every line followed by close-fitted wool, only her face and throat bare",
+   "heightCm": 170,
+   "clothes": "an ivory wool riding gown cut tight from collarbone to hip, a cherry-red boned corset laced over it, long close sleeves buttoned to the wrist, the skirt split at the front over fitted ivory breeches, cherry-red kid gloves, tall pewter-buckled black boots",
+   "clothingSubtype": "prim inquisitor's riding gown",
+   "kit": "a long narrow censor's dagger with a pewter hilt, a thick condemned book in black covers, a small pair of page scissors on a belt ribbon",
+   "variant": "censor's long dagger",
+   "work": "book examiner: runs a gloved finger down a page, then snips the page out with small scissors",
+   "palette": [
+    [
+     "ivory wool",
+     "#ece3cf"
+    ],
+    [
+     "cherry red",
+     "#a8122e"
+    ],
+    [
+     "pewter",
+     "#7d8288"
+    ]
+   ],
+   "pose": "Lunging deep onto her front foot, she drives the long dagger straight through the black book with her right hand, her gloved left hand pinning its cover upright at arm's length. Her split skirt swings back behind her, a few loose pages flutter from the binding, and she wears a sweet, tender smile under cold eyes.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in the cold, in the orchard: a low canopy of fruit trees, russet leaves drifting along the path. A thick apple trunk stands behind the book.",
+   "faces": [
+    "a gentle, attentive smile with her head tilted, the eyes coolly measuring",
+    "a honeyed, confident grin showing both neat tusks, one brow raised",
+    "the sweetness gone, lips curled back from her tusks, eyes narrowed in righteous contempt",
+    "caught out, eyes wide, a frozen half-smile twitching, a dark green flush over her cheeks"
+   ]
+  },
+  {
+   "id": "orc-woman--lore-2",
+   "name": "Library-Buying Silk Heiress",
+   "twist": "a pampered silk heiress who has never been told no, and buys whole libraries on the spot so that nobody can ever burn them",
+   "personality": "Tender-hearted, lavish and oblivious to prices; forgives everyone, and simply will not budge once a book or a friend is under her protection.",
+   "archetypes": [
+    "sweetheart",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a round, dimpled orc face with bright jade-green skin, short tusks capped in gold, a small wide nose, large warm brown eyes with turquoise lid paint, and thick honey-blonde hair in a high looped bun",
+   "bodyText": "a thick build with heavy thighs, wide hips, soft strong arms and a generous bust, her midriff, shoulders and thighs bare",
+   "heightCm": 178,
+   "clothes": "a boned saffron silk bodice cut short above the bare midriff, tight saffron silk shorts beneath an open turquoise gauze skirt parted at both thighs, a coral bead belt, stacked gold armlets, flat gilded sandals laced to the knee",
+   "clothingSubtype": "skimpy silk-road finery",
+   "kit": "a long accordion-folded book of painted leaves between lacquered covers, a coral silk book wrapper tied at her belt, a purse of gold coins",
+   "variant": "long folding book",
+   "work": "library keeper: shakes dust from the folded leaves, then wraps each book snugly in silk",
+   "palette": [
+    [
+     "saffron",
+     "#f0a21c"
+    ],
+    [
+     "turquoise",
+     "#1fa6a3"
+    ],
+    [
+     "coral",
+     "#ef6a55"
+    ]
+   ],
+   "pose": "She flings the folding book open with a wide throw of her right arm, the far cover flying out ahead of her while her left hand holds the near cover at her hip, the painted leaves stretched between them in one long rippling arc. Up on the ball of one foot, hips twisting, she beams at the pictures in delight.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in clear air, in the cliff monastery: white and maroon walls on a bare cliff, golden roof finials, rows of brass prayer wheels, an open terrace.",
+   "faces": [
+    "a soft, open look with dimples just showing, brown eyes warm",
+    "a radiant, confident grin, gold-capped tusks gleaming, chin lifted",
+    "jaw set and brows drawn hard together, lower lip stubborn, eyes blazing",
+    "mouth fallen open in disbelief, brows shot up, as if hearing the word no for the first time"
+   ]
+  },
+  {
+   "id": "orc-woman--lore-3",
+   "name": "Leaf-Roof Dead-Tongue Scholar",
+   "twist": "the only one to walk home from three lost expeditions, who shrugs off the jungle, the fever and the cave-in, and will talk until midnight about the verbs of a dead language",
+   "personality": "Dry, weathered and self-reliant about danger; breathless and shining-eyed about grammar.",
+   "archetypes": [
+    "tough survivor",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a long, strong-jawed orc face with deep olive-green skin, one tusk chipped short, a healed claw scar across the bridge of a broad nose, round brass spectacles over hazel eyes, and a rough copper-red bob tucked behind pointed ears",
+   "bodyText": "a towering thick build with powerful thighs, broad hips, a heavy bust and solid scarred arms, the hide clinging tight to every curve, arms and collarbones bare",
+   "heightCm": 186,
+   "clothes": "a sleeveless burnt-orange hide jerkin laced skintight down the front, skintight slate-blue hide breeches laced up the outer thighs with skin showing between the cords, a bone-buckled satchel strap across the chest, bone-white wrapped forearms, worn mud-caked knee boots",
+   "clothingSubtype": "laced-hide explorer",
+   "kit": "a small waxed field book, one enormous green leaf on a long stem, a hide satchel stuffed with rolled rubbings, a charcoal stick behind one ear",
+   "variant": "waxed field book",
+   "work": "glyph translator: compares two rubbings side by side, then scribbles in the margin with charcoal",
+   "palette": [
+    [
+     "burnt orange",
+     "#c4581d"
+    ],
+    [
+     "slate blue",
+     "#46586e"
+    ],
+    [
+     "bone",
+     "#d9ccb0"
+    ]
+   ],
+   "pose": "She ambles forward in mid-step, one muddy boot swinging through, the giant leaf held by its stem over her head in her right hand like a roof, water running off its edge. Her left hand holds the little field book open close to her spectacles, and she reads with parted lips and a rapt, crooked smile.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in rain, in the Elves' home: pale towers grown into giant trees, a root-woven path shining with puddles.",
+   "faces": [
+    "a wry, level look over the rims of her brass spectacles",
+    "a huge eager grin, chipped tusk showing, eyes bright behind the lenses",
+    "a hard, flat glare, jaw clenched, the scar creased across her nose",
+    "spectacles knocked crooked, eyes enormous, mouth open in scandalised horror"
+   ]
+  },
+  {
+   "id": "orc-woman--lore-4",
+   "name": "Pipe-Lighting Curse Reader",
+   "twist": "a curse-reader who has opened four hundred letters sworn to kill whoever breaks the seal, is still waiting for one that works, and lights her pipe with the duds",
+   "personality": "Blunt, unimpressed and quietly competitive; bets on which curse will finally get her and swats away anyone who fusses.",
+   "archetypes": [
+    "jaded",
+    "tomboy"
+   ],
+   "changed": "",
+   "face": "a lean, angular orc face with cool grey-green skin, long straight tusks, a twice-broken nose, heavy-lidded violet eyes, a notched left ear, and short choppy white hair shaved at one side",
+   "bodyText": "an athletic build with hard abs, roped arms, a firm bust and long muscular legs, her stomach, hips and cleavage bare",
+   "heightCm": 176,
+   "clothes": "a wide mustard chest wrap bound firmly across the bust, a cropped sleeveless wine-red hide vest hanging open over it, low-slung black-violet trousers laced at bare hip cut-outs, a short ragged black-violet cloak pinned at one shoulder, heavy scuffed boots",
+   "clothingSubtype": "open-vested rogue scholar",
+   "kit": "a long-stemmed clay pipe, a cursed letter on curling parchment, a thick bundle of sealed letters tied to her belt, a bone seal-breaking knife in a boot sheath",
+   "variant": "cursed sealed letters",
+   "work": "curse reader: cracks a wax seal with a bone knife, then holds the parchment up to a candle",
+   "palette": [
+    [
+     "black-violet",
+     "#2b1f3b"
+    ],
+    [
+     "mustard",
+     "#c99a1f"
+    ],
+    [
+     "wine red",
+     "#6e1a33"
+    ]
+   ],
+   "pose": "Planted with her boots wide and her hips loose, she bows her head and holds a burning letter to the bowl of her clay pipe with her right hand, her left hand steadying the stem at her lips. Violet flame curls off the parchment, her cloak streams sideways, and her heavy-lidded eyes watch it, thoroughly bored.",
+   "shape": "power stance",
+   "setting": "At night by firelight, in a storm, at the leper gate: a small peeling grey gate, wooden clappers on strings, a lime-filled trough, a faded angel mural.",
+   "faces": [
+    "a heavy-lidded, unimpressed stare, mouth a flat line",
+    "a lopsided, cocky grin, one long tusk showing, chin up as if taking a bet",
+    "brows low, teeth bared, violet eyes cutting, a vein standing at the temple",
+    "eyes popped wide and hair on end, cheeks flushed dark, finally surprised by something"
+   ]
+  },
+  {
+   "id": "orc-woman--lore-5",
+   "name": "Dented-Globe Map Guard",
+   "twist": "a regimental map-room guard strong enough to move the army's great globe alone, who has dropped it in four harbours and knows every coast by heart from repainting the dents",
+   "personality": "Simple, sunny and eager to obey; solves everything by pushing it, apologises to furniture, and never stops trying.",
+   "archetypes": [
+    "dumb muscle",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a broad, freckled orc face with warm moss-green skin, stubby rounded tusks, a button nose smudged with blue paint, big round amber eyes, and fluffy chestnut hair escaping from two thick braids",
+   "bodyText": "a curvy build with a big bust, a soft waist, full hips and surprisingly mighty arms and shoulders that strain her jacket seams",
+   "heightCm": 173,
+   "clothes": "a fitted deep-teal infantry jacket with brass buttons straining over the bust and sleeves shoved above the elbows, crossed cream belts, snug cream breeches with a paint-stained knee, a rose-pink waist sash knotted at the back, black marching boots with one lace undone",
+   "clothingSubtype": "fitted infantry uniform",
+   "kit": "a waist-high painted wooden globe banded in brass, a roll of paintbrushes on her belt, a small pot of blue paint hanging from a strap",
+   "variant": "great painted globe",
+   "work": "map-room keeper: rubs a dent smooth with her palm, then repaints the coastline with a fine brush",
+   "palette": [
+    [
+     "deep teal",
+     "#0f5c5e"
+    ],
+    [
+     "cream",
+     "#f1e6c6"
+    ],
+    [
+     "rose pink",
+     "#d9788f"
+    ]
+   ],
+   "pose": "Heels dug in and knees bent, she throws her whole weight against the great rolling globe, both palms spread flat on its painted seas and her shoulder jammed beneath its curve. Her boots skid backward, her braids fly, one jacket button has popped open, and she grimaces with puffed cheeks and wide, panicked eyes.",
+   "shape": "brace or block",
+   "setting": "At dawn, in the cold, in the Southerners' home: a tropical harbour town, white domes, stilt houses, boats in the bay. A sloping plank jetty underfoot.",
+   "faces": [
+    "a bright, obliging look, amber eyes round, paint on her nose",
+    "a big proud grin with stubby tusks, cheeks bunched, shoulders squared",
+    "cheeks puffed and brows jammed down, snorting through her nose, fierce as a bull",
+    "wobbling mouth, huge wet eyes and a hot flush, as if something has just smashed"
+   ]
+  }
+ ],
+ "tokens": 8068,
+ "secs": 77
+}

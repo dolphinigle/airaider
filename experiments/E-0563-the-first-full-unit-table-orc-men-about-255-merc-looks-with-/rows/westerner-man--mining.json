@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 claim-racer tipping backward off a shaft's rim on one taut rope, ribboned peg in hand [lean]; 2 unbothered big man hauling a coal basket up one-handed, tea cup level in the other [haul carry or drag]; 3 salt prince fighting one-handed, the other arm folded behind his back, crescent pick sweeping low into a toll chest [side swing]; 4 shy ore genius sprawled on hop sacks, mug balanced on his belly, studying a stone through a lens [recline or lie]; 5 tiger-striped bluffer in a deep squat working a bow drill, snarling with one nervous eye on the ice above [kneel or crouch]. No shape repeats, there is no overhead, and no tool repeats the job's earlier looks. With the scenery hidden they still read as a daredevil, a calm giant, a courtly brawler, a hiding scholar and a frightened bully."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--mining-1",
+   "name": "European One-Hand-Deeper Claim Racer",
+   "twist": "a roaming claim-racer who climbs down every shaft his one rival ever reached, pegs his yellow ribbon exactly one hand deeper, and walks out on any contract the day somebody gives him a key",
+   "personality": "Reckless, sunny and fiercely competitive; laughs at rules, hates doors, and can recite his rival's every record.",
+   "archetypes": [
+    "rival",
+    "free spirit"
+   ],
+   "changed": "",
+   "face": "a European face with fair, wind-reddened skin, a straight narrow nose, a dimpled chin, bright grey-green eyes and a nick through one eyebrow; tousled copper-blond hair, rain-wet and falling over his forehead",
+   "bodyText": "hunk build: broad shoulders, a full chest, sharply cut abs and strong climbing forearms, fair skin flushed at the chest and bare between the edges of his open armour",
+   "heightCm": 181,
+   "clothes": "a cropped kingfisher-blue brigandine with rows of brass rivets, worn unbuckled and open over his bare chest; one polished steel pauldron and full plate arm on the left side, the right arm bare to a hide climbing glove; short steel tassets on a wide belt; fitted grey wool breeches; steel knee plates over tall scuffed brown boots",
+   "clothingSubtype": "one-shouldered open brigandine, climber's half-armour",
+   "kit": "a thick hemp climbing rope, an iron claim peg tied with a long yellow ribbon, a short peg hammer hung at the belt",
+   "variant": "ribboned claim peg",
+   "work": "Mining: climbs down untried shafts to stake the ore; leans out on the rope to pick his spot, then hammers the ribboned peg into the rock",
+   "palette": [
+    [
+     "kingfisher blue",
+     "#1f8fb8"
+    ],
+    [
+     "rain steel",
+     "#8fa3ad"
+    ],
+    [
+     "ribbon yellow",
+     "#f0b429"
+    ]
+   ],
+   "pose": "Tipped far backward over empty space, both boots planted on a stone rim and his body stretched in one long slant. His bare right arm is straight, fist locked round the taut rope. His left hand holds the iron peg out wide, its yellow ribbon streaming. Chest open, head turned to the viewer, he grins in triumph.",
+   "shape": "lean",
+   "setting": "At noon, in rain, in the vulture tower: roofless round tower, sloping ringed floor, hunched vultures along the rim, a central dry shaft; his rope tied to heavy chains.",
+   "faces": [
+    "chin up, wet hair over his brow, an easy half-smile and a measuring look",
+    "a broad, cocky grin with one eyebrow raised, shoulders thrown back",
+    "jaw clenched, brows low, eyes burning with a challenge, pauldron pushed forward",
+    "eyes wide, mouth fallen open, cheeks red, as if he has just heard his record was beaten"
+   ]
+  },
+  {
+   "id": "westerner-man--mining-2",
+   "name": "European Tea-Steady Coal Hoister",
+   "twist": "a coal digger who has never spilled a cup of tea, not in two cave-ins and a flood, and whose crew will go down any hole as long as his is the hand on the rope",
+   "personality": "Slow-spoken, dry and immovable; is impressed by nothing, forgets no one, and is always the last to leave the pit.",
+   "archetypes": [
+    "cool guy",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "a European face with fair, coal-smudged skin, heavy-lidded pale blue eyes, a broad, once-broken nose and a wide square jaw with short ash-brown stubble; ash-brown hair tied in a small rough topknot",
+   "bodyText": "musclegut build: huge shoulders, thick arms and a heavy chest above a big round belly, massive bare thighs, fair skin with a sheen of sweat and smears of coal dust",
+   "heightCm": 187,
+   "clothes": "a short indigo Japanese work jacket with a persimmon wave pattern, sleeves torn off, hanging wide open and ending at the waist so the chest and belly are bare; a white cotton fundoshi whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a twisted persimmon headband; indigo cloth wraps on the forearms and shins; straw sandals",
+   "clothingSubtype": "Japanese festival labourer, fundoshi and open jacket",
+   "kit": "a round woven coal basket slung on a thick straw rope, a small white tea cup",
+   "variant": "rope-slung coal basket",
+   "work": "Mining: hoists coal and crew from the pit; draws the rope up in long, even pulls, then swings the full basket clear of the edge",
+   "palette": [
+    [
+     "fundoshi white",
+     "#f2ede1"
+    ],
+    [
+     "persimmon",
+     "#d9541e"
+    ],
+    [
+     "deep indigo",
+     "#26346b"
+    ]
+   ],
+   "pose": "Standing with feet wide and knees slightly bent, he hauls a heaped coal basket up by its rope with his right arm alone, shoulder and biceps swollen, the basket swinging at knee height. His left hand holds a small tea cup perfectly level beside his chest. His belly juts forward and his face is calm, almost bored.",
+   "shape": "haul carry or drag",
+   "setting": "At night by firelight, snow outside, in the winter garden: domed glass hall, orange trees in blue pots, a round fire pit; a square shaft in the floor.",
+   "faces": [
+    "heavy-lidded and calm, mouth level, a smear of coal on one cheek",
+    "a slow, sure grin on one side of the mouth, eyes half closed",
+    "brows drawn down, a cold level stare, jaw set like stone",
+    "eyebrows shot up, lips pursed tight, a blush over the nose, calm badly cracked"
+   ]
+  },
+  {
+   "id": "westerner-man--mining-3",
+   "name": "European White-Glove Salt Prince",
+   "twist": "the disowned prince of a salt-mining house who fights with one arm folded behind his back out of courtesy, and has waited years for an opponent good enough to make him use both",
+   "personality": "Icily polite, solitary and proud; peace bores him to tears, and only a hard fight puts colour in his cheeks.",
+   "archetypes": [
+    "aloof prince",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a European face with very fair skin, a long high-bridged nose, high cheekbones, cool violet-grey eyes and a small mole below the left eye; wavy platinum hair to the jaw, swept back from his brow",
+   "bodyText": "musclegut build: heavy rounded shoulders, a deep powerful chest and thick arms over a big round belly, all carried with a courtly straight back, very fair skin bare from throat to waist",
+   "heightCm": 177,
+   "clothes": "a salt-pink silk shirt with ruffled cuffs, unlaced and pulled wide open off the chest and belly; a short wine-red velvet half-cape pinned on one shoulder with a gold chain; high-cut wine velvet breeches fitted tight at the thigh; white stockings and black buckled boots; a thin gold circlet; one white kid glove on the left hand",
+   "clothingSubtype": "dishevelled court dress, open shirt and half-cape",
+   "kit": "a long-hafted salt pick with a crescent-shaped steel head, both tips sharpened",
+   "variant": "crescent salt pick",
+   "work": "Mining: cuts salt from the seam in clean blocks; scores a straight line with the pick's tip, then hooks the block loose and draws it out",
+   "palette": [
+    [
+     "wine velvet",
+     "#6e1236"
+    ],
+    [
+     "salt pink",
+     "#f0b8b0"
+    ],
+    [
+     "old gold",
+     "#c99a2e"
+    ]
+   ],
+   "pose": "A low one-handed sweep, his right arm at full stretch, the crescent pick biting into the side of an iron-latched chest at knee height. His front knee is bent and his hips are twisted through. His gloved left hand is folded neatly behind his back. The half-cape flares, his chin is high, and a thin, thrilled smile breaks his composure.",
+   "shape": "side swing",
+   "setting": "At dusk, in a storm, on the counting hulk: a half-grounded court ship, black wax scales, lines of red pennants; an iron-latched toll chest spilling white salt.",
+   "faces": [
+    "chin lifted, eyelids low, a courteous and distant look",
+    "a sharp, elegant grin, eyes suddenly bright, a flush on the cheekbones",
+    "nostrils flared, teeth bared, violet-grey eyes fixed and hungry",
+    "circlet slipped askew, eyes round, face scarlet, lips parted with no polite word ready"
+   ]
+  },
+  {
+   "id": "westerner-man--mining-4",
+   "name": "European Hop-Sack Ore Reader",
+   "twist": "an ore genius who can tell a mine's depth, its age and its owner's lies from one pebble, and who hides among the hop sacks, leaving unsigned maps to the best seams under other miners' mugs so no one can thank him",
+   "personality": "Painfully shy, quietly vain about his mind, and kind in secret; talks easily to stones and badly to everyone else.",
+   "archetypes": [
+    "recluse",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a European face with fair, rosy skin, a round soft-tipped nose, freckles across full cheeks, warm hazel eyes under thick brows and a full, neatly trimmed chestnut beard; shaggy chestnut hair over his ears",
+   "bodyText": "bear build: very big and broad, with thick arms, a barrel chest, a solid heavy belly and wide thighs filling out his clothes, fair rosy skin showing only at the face, throat and hands",
+   "heightCm": 189,
+   "clothes": "a snug hop-green quilted wool doublet buttoned to the throat and ending at the waist, stretched tight over the chest and belly; cream linen showing at the collar and cuffs; fitted chestnut moleskin breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a broad belt with small ore pouches at the hips; tall folded brown boots",
+   "clothingSubtype": "buttoned-up scholar-miner's doublet",
+   "kit": "a round brass lens on a neck cord, a rough chunk of silver-veined ore, a pewter mug, a small geologist's hammer tucked in the belt",
+   "variant": "brass assay lens",
+   "work": "Mining: assays every stone before the crew digs; turns the ore slowly under the lens, then scratches its vein with a fingernail",
+   "palette": [
+    [
+     "hop green",
+     "#6f8f2f"
+    ],
+    [
+     "chestnut",
+     "#6b3d22"
+    ],
+    [
+     "cream linen",
+     "#f3e2b3"
+    ]
+   ],
+   "pose": "Sprawled on his back across a heap of plump sacks, shoulders propped up, one boot on the floor and the other leg stretched out. His left hand holds a silver-veined stone near his face, his right the brass lens beside it. A pewter mug balances on his round belly. He has glanced toward the viewer, caught out and blushing.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in clear weather, in the mash house: giant staved vats of golden froth, narrow wooden catwalks, bulging green hop sacks, wide mash paddles.",
+   "faces": [
+    "head ducked a little into his collar, a shy, attentive look, lips closed",
+    "a sudden proud grin through the beard, the brass lens held up by his cheek",
+    "thick brows knotted, beard bristling, a hard stare that misses nothing",
+    "red to the ears, eyes huge, mouth a small round gap, one hand half hiding his beard"
+   ]
+  },
+  {
+   "id": "westerner-man--mining-5",
+   "name": "Roman Two-Badge Tiger Bluffer",
+   "twist": "a claim-jumper who paints himself with tiger stripes and roars at every rival crew, wears both mining companies' badges so he can turn round when the winner changes, and flinches at every falling icicle",
+   "personality": "Loud, boastful and shamelessly for sale; folds at the first real threat and has a splendid excuse ready.",
+   "archetypes": [
+    "opportunist",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, ruddy skin, a strong aquiline nose, a heavy cleft chin, quick amber-brown eyes and three orange stripes painted on each cheek; short black curls and a thick curled black moustache",
+   "bodyText": "bear build: wide and massive, with sloping heavy shoulders, a thick chest, a solid belly and tree-trunk legs, fair ruddy skin bare on the huge upper arms, which are painted with orange stripes",
+   "heightCm": 187,
+   "clothes": "a sleeveless black laced-hide vest in a Chinese cut, high-collared and fastened slantwise with jade knot buttons, skintight over the chest and belly and painted with orange tiger stripes; skintight black hide breeches laced down the outer thighs; a jade-green sash tied at the back; jade cloth wraps on the forearms and calves; black felt boots; a round bronze badge on the chest and a square silver one on the back of the belt",
+   "clothingSubtype": "Chinese tiger-fighter costume in laced hide",
+   "kit": "a wooden bow drill with a long iron bit, its curved bow strung with cord, a round stone palm-cap for the top of the drill",
+   "variant": "iron-bit bow drill",
+   "work": "Mining: bores test holes for blue crystal; saws the bow back and forth to spin the bit, then blows the chips from the hole",
+   "palette": [
+    [
+     "jade green",
+     "#1fa37f"
+    ],
+    [
+     "tiger orange",
+     "#e88420"
+    ],
+    [
+     "hide black",
+     "#1b1a20"
+    ]
+   ],
+   "pose": "Sunk in a deep, wide-kneed squat, he presses the stone cap down on the upright drill with his left hand while his right arm draws the bow far back, the cord wound tight round the shaft. The iron bit is sunk in a block of blue ice. He bares his teeth in a tiger's snarl, but his shoulders hunch and one eye rolls nervously upward.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in rain, under the upside-down glacier: white valley, blue glacier hanging overhead, tall snow columns, a line of small cairns; a block of blue ice.",
+   "faces": [
+    "chest puffed up, moustache curled, a sly sidelong tilt of the head, eyes on the viewer",
+    "a huge salesman's grin, painted cheeks bunched, one eyebrow cocked",
+    "a full tiger snarl, teeth bared, stripes creased, eyes glaring a little too hard",
+    "shoulders up to his ears, eyes popping, moustache drooping, a wobbling open-mouthed yelp"
+   ]
+  }
+ ],
+ "tokens": 9696,
+ "secs": 89
+}

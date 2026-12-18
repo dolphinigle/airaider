@@ -1,0 +1,345 @@
+{
+ "plan": [
+  "PLAN: 1 exiled prince cracks a walnut in his flexed arm (power stance); 2 sea-officer sprawled on a sledge with love letters (recline or lie); 3 provost's man lets a crow fly from his hands (throw or toss); 4 dock enforcer glares through a shark's jaw (brace or block); 5 smiling cupbearer offers one of two goblets (sit); 6 knight whips out a torch flame (side swing); 7 trembling collector hugs a huge nettle bundle (haul carry or drag); 8 gentle friar punches with a wired troll's arm (thrust or lunge). No shape repeats; lean, the table's fullest shape, is avoided; with the scenery hidden, the eight props and moods still tell eight stories."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--intimidation-1",
+   "name": "Walnut-Cracking Exile Prince",
+   "twist": "a banished prince turned debt-caller who cracks one walnut in the crook of his arm for each day a payment is late, never raises his voice, and adds the walnuts to the bill",
+   "personality": "cold, dry and flawlessly polite; treats fear as a service with a fixed price",
+   "archetypes": [
+    "heartless sellsword",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a long regal elf face with pale cool skin, a straight narrow nose, heavy-lidded grey-violet eyes, sharp cheekbones, long swept ears and straight ash-white hair combed back under a thin iron circlet",
+   "bodyText": "bara build: massive sculpted chest, hard-cut abs, huge rounded biceps and thick forearms, pale smooth skin; arms, chest and stomach bare",
+   "heightCm": 189,
+   "clothes": "a sleeveless wine-red brocade robe worn open from shoulders to hips and held by a broad dove-grey sash, the whole chest and stomach bare, low-slung dove-grey silk trousers slit along the outer thighs, flat black court shoes, one wide iron armband",
+   "clothingSubtype": "fallen court dress, open brocade robe",
+   "kit": "a drawstring pouch of walnuts at the sash, a whole walnut, a small iron coin-scale hanging from the belt",
+   "variant": "arm-cracked walnuts",
+   "work": "intimidation: sets a walnut in the crook of his elbow; flexes until the shell bursts",
+   "palette": [
+    [
+     "wine brocade",
+     "#5e1830"
+    ],
+    [
+     "dove grey",
+     "#b9b4c4"
+    ],
+    [
+     "walnut brown",
+     "#7a4e2c"
+    ]
+   ],
+   "pose": "He stands planted and square to the viewer, right arm raised at his side and flexed hard, a walnut splitting in the crook of his elbow, shell pieces bursting loose over the swollen bicep. His left hand waits palm-up at his waist, holding a second whole walnut. Chin high, his face is bored and faintly courteous.",
+   "shape": "power stance",
+   "setting": "At noon, in a storm, in the printing house: timber attic, strings of drying blank sheets, two tall wooden screw presses, ink rollers, paper stacked to the ceiling.",
+   "faces": [
+    "chin raised, heavy-lidded eyes level and cool, mouth closed and unreadable",
+    "a thin confident grin on one side, one brow lifted, eyes half-lidded",
+    "brows drawn low, pale eyes hard as ice, jaw set, lips pressed white",
+    "eyes wide, circlet slipped crooked over one brow, mouth open, pink rising to the ear tips"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-2",
+   "name": "Love-Letter Blackmail Commodore",
+   "twist": "a sea-officer who has ended nine feuds without drawing steel, because every warlord on the coast once wrote him a love letter and he has kept them all",
+   "personality": "unhurried, velvet-voiced and impossible to rattle; breaks hearts gently and files the evidence",
+   "archetypes": [
+    "cool guy",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a handsome broad-jawed elf face with warm tawny skin, sleepy amber eyes, a beauty mark under the left eye, full lips, long ears with a small gold hoop, and tousled dark copper hair falling over one brow",
+   "bodyText": "bara build: heavy sculpted pectorals, deep-cut abs, broad shoulders and powerful thighs, warm tawny smooth skin; chest and stomach bare between the open jacket fronts",
+   "heightCm": 187,
+   "clothes": "a waist-length petrol-blue naval jacket with cream frogging and gold epaulettes, worn wide open on a bare chest, a loose cherry-red neckcloth, tightly fitted cream breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tall black sea boots with turned-down tops",
+   "clothingSubtype": "naval officer, jacket open on bare chest",
+   "kit": "a bundle of folded letters tied with cherry-red ribbon, one loose letter with a broken red wax seal, a sheathed naval hanger at the left hip",
+   "variant": "ribboned love letters",
+   "work": "intimidation: draws one letter slowly from the bundle; taps its wax seal and smiles",
+   "palette": [
+    [
+     "petrol blue",
+     "#1f4f66"
+    ],
+    [
+     "fur cream",
+     "#efe2c8"
+    ],
+    [
+     "cherry red",
+     "#b3202c"
+    ]
+   ],
+   "pose": "He lies stretched along the sledge on his side, facing the viewer, propped on his right elbow with one booted knee bent up. His right hand rests on the ribboned bundle of letters; his left holds a single folded letter lightly against his lower lip. His jacket has fallen open, his eyes are sleepy and amused.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in thin fog, in the Northerners' home: dark timber longhouses, snowy roofs, a frozen fjord. A wooden sledge heaped with white furs.",
+   "faces": [
+    "sleepy amber eyes steady, lips relaxed, one lock of copper hair over his brow",
+    "a slow lopsided grin, one eyebrow raised, chin tilted down",
+    "smile gone, eyes narrowed to a flat cold stare, jaw tight",
+    "eyes round, cheeks flushed, teeth caught on his lower lip, hair blown on end"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-3",
+   "name": "Crow-Loosing Provost's Man",
+   "twist": "a provost's man who trains crows to follow suspects until they confess from dread, salutes every order he is given, and each dawn secretly sets one crow free because he cannot do it for himself",
+   "personality": "crisp, correct and obedient on duty; bright-eyed and wistful the moment nobody is watching",
+   "archetypes": [
+    "free spirit",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a fine-boned adult elf face with light olive-beige skin, wide-set bright green eyes, a slim slightly crooked nose, a scatter of freckles, long level ears and glossy blue-black hair tied in a short tail with wind-loosened strands",
+   "bodyText": "slender build: long limbs, narrow waist, lean flat muscle and graceful shoulders, light olive-beige skin showing only at face, throat and hands",
+   "heightCm": 183,
+   "clothes": "a close-tailored slate-blue provost's tunic buttoned from hip to collar with sulphur-yellow facings, the collar undone at the throat, snug black wool breeches, polished black knee boots, a narrow black belt, one long black hide falconer's glove on the left hand",
+   "clothingSubtype": "fitted provost uniform with falconer's glove",
+   "kit": "one tame crow with a tiny brass leg ring, a grain pouch on the belt, a small brass bird whistle on a yellow cord",
+   "variant": "trained death-omen crow",
+   "work": "intimidation: scatters grain along a suspect's path; whistles the crow down to land beside them",
+   "palette": [
+    [
+     "provost slate",
+     "#4a566e"
+    ],
+    [
+     "sulphur yellow",
+     "#d8c23a"
+    ],
+    [
+     "crow black",
+     "#15151c"
+    ]
+   ],
+   "pose": "Up on his toes with his back softly arched, he has just tossed a crow upward from both open hands, the bird a hand's width above his fingertips with its wings spread wide. His gloved left hand and bare right hand are still cupped. His face is turned to the viewer, lips parted in an unguarded, longing smile.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in falling snow, at the standing stones: a ring of tall stones in the woods, rings of candles, a low stone altar.",
+   "faces": [
+    "chin level, green eyes attentive, mouth neat and correct, collar straight",
+    "a wide free grin, freckled cheeks lifted, loose strands blowing across his brow",
+    "brows pinched, eyes sharp and bright, lips pressed in a strict line",
+    "eyes huge, mouth a small round O, a black feather stuck in his hair, ears bright red"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-4",
+   "name": "Shark-Jaw Wharf Enforcer",
+   "twist": "a lone wharf enforcer who scares new dockhands out of the smuggling gangs by glaring at them through a shark's jaw, then punches their shoulder, finds them honest work and refuses to be thanked",
+   "personality": "gruff, solitary and suspicious; his kindness always arrives as a bruise",
+   "archetypes": [
+    "lone wolf",
+    "big brother"
+   ],
+   "changed": "",
+   "face": "a rugged elf face with deep bronze skin, a square jaw, a broken-and-healed nose, pale sea-green eyes, a nick missing from one long ear, and short-cropped sun-bleached sandy hair with shaved sides",
+   "bodyText": "bara build: enormous shoulders, thick sculpted chest, clean hard abs and heavy arms, deep bronze skin with an old crescent bite scar across the ribs; the right half of the chest and the right arm bare",
+   "heightCm": 191,
+   "clothes": "one-shouldered half-plate in verdigris-green bronze: a layered left pauldron, full left arm plates and a half breastplate strapped across the bare chest, a broad bronze-studded belt, bone-white sailcloth trousers tucked into bronze greaves, a coral-red cord wound round the bare right forearm",
+   "clothingSubtype": "one-shouldered bronze half-plate on bare skin",
+   "kit": "a huge dried shark's jaw with rows of white teeth, a short cargo hook hanging at the belt",
+   "variant": "giant shark's jaw",
+   "work": "intimidation: raises the open shark's jaw to a smuggler's eye level; snaps its hinge a hand's width shut",
+   "palette": [
+    [
+     "verdigris bronze",
+     "#3f9a82"
+    ],
+    [
+     "jaw bone",
+     "#eadfc6"
+    ],
+    [
+     "coral red",
+     "#e8694a"
+    ]
+   ],
+   "pose": "Braced in a wide stance, front knee bent, he holds the gaping shark's jaw upright before his chest, the plated left hand gripping one side and the bare right hand the other, elbows spread and muscles tight. His scowling face is framed inside the ring of white teeth, pale eyes fixed on the viewer.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, under a clear sky, in the Southerners' home: white domes, stilt houses, wooden jetties, boats in the bay. Hanging oil lanterns.",
+   "faces": [
+    "flat wary stare, mouth a hard line, head slightly lowered",
+    "a crooked broken-nosed grin, one eye narrowed, teeth showing",
+    "brows crushed together, teeth bared, pale eyes blazing, neck muscles taut",
+    "pale eyes popping, jaw dropped, bronze cheeks darkening, nicked ear sticking out sideways"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-5",
+   "name": "Two-Goblet Smiling Cupbearer",
+   "twist": "a cult's former cupbearer who lovingly offers every debtor a choice of two goblets, always smiling, and cannot understand why they pay at once, since both hold only plum juice",
+   "personality": "warm, tender and delighted by everybody; his smile never moves, even when it should",
+   "archetypes": [
+    "deredere",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a lovely adult elf face with smooth rose-beige skin, large pale lilac eyes with unusually wide pupils, soft full lips fixed in a smile, high cheekbones, long ears hung with gold drops, and wavy honey-blond hair to the collarbones",
+   "bodyText": "hunk build: well-cut chest, defined abs, strong rounded shoulders and firm long thighs, smooth rose-beige skin; nearly all of the torso and legs bare",
+   "heightCm": 178,
+   "clothes": "a tiny open lilac silk bolero that stops above the ribs, a fine gold chain draped across the bare chest, a short midnight-teal wrapped loincloth over snug matching briefs on a low gold hip belt, gold ankle cuffs, flat gold-laced sandals",
+   "clothingSubtype": "cult cupbearer silks with gold body chain",
+   "kit": "two matching gold goblets, one set with a lilac stone and one with a teal stone, a small stoppered flask on the hip belt",
+   "variant": "paired choice goblets",
+   "work": "intimidation: pours dark juice evenly into two goblets; holds both out and waits, smiling",
+   "palette": [
+    [
+     "cupbearer lilac",
+     "#b58ad6"
+    ],
+    [
+     "altar gold",
+     "#e0ae3c"
+    ],
+    [
+     "midnight teal",
+     "#0f3a40"
+    ]
+   ],
+   "pose": "He sits on the edge of the stone altar, one bare leg folded beneath him and the other hanging long, body tilted toward the viewer. His right arm stretches forward to offer the teal-stoned goblet; his left hand cradles the lilac-stoned one near his collarbone. His head is tipped affectionately, his smile perfectly still.",
+   "shape": "sit",
+   "setting": "At dusk, in gloom, in the patron's manor: a dark panelled hall, rings of candles, robed effigies, a low stone altar.",
+   "faces": [
+    "a soft fixed smile, wide lilac eyes calm and unblinking",
+    "a beaming open grin, cheeks rosy, head tipped toward the viewer",
+    "the same smile held too tightly, brows lowered, lilac eyes burning",
+    "smile wobbling crooked, eyes huge and wet, blush to the ear tips, one gold earring swinging"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-6",
+   "name": "Torch-Snuffing Whip Knight",
+   "twist": "a knight who walks into raiders' camps and whips out one torch for every villager they wronged, counting exactly, and leaves the last flame burning for them to surrender by",
+   "personality": "courteous, upright and frighteningly precise; forgives nothing, forgets nothing, overcharges nobody",
+   "archetypes": [
+    "vengeful",
+    "knight in shining armor"
+   ],
+   "changed": "weather: snowfall traded for rain, since snow does not belong in a jungle and two other looks of the group already have it",
+   "face": "a sharp elegant elf face with deep umber-brown skin, narrow golden eyes, a high arched nose, a thin old scar through the right eyebrow, long upswept ears and silver hair in a tight braid over one shoulder",
+   "bodyText": "slender build: tall-looking and wiry, a narrow waist, long legs and whipcord arms, deep umber-brown skin showing only at the face",
+   "heightCm": 174,
+   "clothes": "a plum velvet riding doublet laced tight from waist to high collar, a small polished silver gorget at the throat, long fitted sleeves, close-cut black riding breeches, thigh-high plum hide boots with silver spurs, black hide gloves, a short plum shoulder cape pinned with a silver flame",
+   "clothingSubtype": "knightly riding dress with silver gorget",
+   "kit": "a long braided black stockwhip with a silver handle, a cord of small knotted tallies at the belt",
+   "variant": "long braided stockwhip",
+   "work": "intimidation: cracks the whip and takes the flame off a torch; ties one more knot in the tally cord",
+   "palette": [
+    [
+     "knight plum",
+     "#5b2466"
+    ],
+    [
+     "torch orange",
+     "#f07a22"
+    ],
+    [
+     "spur silver",
+     "#c3cad2"
+    ]
+   ],
+   "pose": "Side-on in a long low stance, he sweeps his right arm level across his body, the black whip uncoiling in one wide flat curve, its tip cutting the flame from the head of a torch. His left hand is folded formally behind his back. Braid and cape swing outward; his golden eyes hold the viewer, calm and merciless.",
+   "shape": "side swing",
+   "setting": "At night by firelight, in rain, in the jungle village: hide huts in a clearing, bone fetishes, war drums, painted poles. One burning torch on a post.",
+   "faces": [
+    "golden eyes narrow and composed, lips closed, braid neat over the shoulder",
+    "a slim razor-edged grin, scarred eyebrow raised, chin high",
+    "nostrils flared, eyes slitted, teeth clenched behind parted lips",
+    "golden eyes round, silver braid singed and smoking at the end, mouth agape"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-7",
+   "name": "Nettle-Hugging Nervous Collector",
+   "twist": "a debt collector terrified of every debtor he visits, who hugs an armful of giant stinging nettles to steady his nerves, rather enjoys it, and politely asks whether they would like a turn holding it",
+   "personality": "jumpy, apologetic and sure of disaster; oddly blissful once something actually hurts",
+   "archetypes": [
+    "masochist",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "an anxious good-looking elf face with fair peach skin, large brown eyes with tired shadows beneath, thick worried eyebrows, a strong chin, drooping long ears and messy chestnut hair sticking up at the crown",
+   "bodyText": "hunk build: broad back, solid chest and strong arms filling out a plain shirt, fair peach skin with faint pink nettle marks on the forearms and cheeks; only the forearms, throat and face bare",
+   "heightCm": 185,
+   "clothes": "a plain undyed linen work shirt with the sleeves rolled to the elbow, a buttoned indigo wool waistcoat, loose indigo canvas trousers tied at the calf, worn brown ankle boots, a simple tan neckerchief",
+   "clothingSubtype": "plain collector's workwear",
+   "kit": "a huge rope-tied bundle of giant stinging nettles with purple flowers, a flat hide purse on a shoulder strap",
+   "variant": "giant nettle bundle",
+   "work": "intimidation: hugs the nettle bundle tighter with a shiver; holds it out for the debtor to take",
+   "palette": [
+    [
+     "collector indigo",
+     "#2c3a7c"
+    ],
+    [
+     "nettle green",
+     "#5f9a34"
+    ],
+    [
+     "undyed linen",
+     "#d9c9a3"
+    ]
+   ],
+   "pose": "He trudges forward under a nettle bundle as broad as his chest, knees bent and back leaning away from its weight. Both bare forearms are wrapped tightly round it, left hand clutching the rope, right hand sunk among the leaves. He peeks over the top at the viewer, brows worried, cheeks flushed, mouth trembling into a blissful smile.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, under a clear sky, in the Easterners' home: a castle town of curved tiled roofs, wooden bridges and paper lanterns beside a wide river.",
+   "faces": [
+    "worried brows, brown eyes darting back to the viewer, lips pressed small",
+    "a shaky but bold grin, cheeks stung pink, a nettle leaf in his hair",
+    "brows knotted, eyes glassy and fierce, lower lip bitten hard",
+    "ears shot straight up, eyes like saucers, mouth a wavy line, sweat on his brow"
+   ]
+  },
+  {
+   "id": "elf-man--intimidation-8",
+   "name": "Troll-Arm Bone-Naming Friar",
+   "twist": "a gentle friar who shows each enemy on a wired troll's arm exactly which bone he is about to break, gushes over how beautiful it is, and sets it for them afterwards with a blessing and a bawdy joke",
+   "personality": "serene, kind and devout; becomes breathlessly excited about wrists",
+   "archetypes": [
+    "saint",
+    "nerd"
+   ],
+   "changed": "",
+   "face": "a serene open elf face with cool ivory skin, soft hazel eyes behind small round brass spectacles, a gentle wide mouth, a dimpled chin, long slender ears and rose-gold hair in a loose low knot",
+   "bodyText": "hunk build: firm full chest, tapered waist, defined stomach and strong runner's thighs all showing through tight-laced hide, cool ivory skin bare at the arms and throat",
+   "heightCm": 179,
+   "clothes": "a skintight raspberry-dyed hide jerkin laced up both sides and cut sleeveless, a deep laced notch at the throat, matching tight-laced hide breeches, ivory linen wraps from knuckles to elbows, soft forest-green boots, a short forest-green friar's hood lying back on the shoulders",
+   "clothingSubtype": "skintight laced hide with friar's hood",
+   "kit": "a troll's whole skeletal arm, its ivory bones wired together with brass, the great hand closed in a fist, a roll of linen splints at the back of the belt",
+   "variant": "wired troll's arm",
+   "work": "intimidation: points out a bone on the wired troll's arm; raps the great bone fist into his palm",
+   "palette": [
+    [
+     "friar raspberry",
+     "#c8465e"
+    ],
+    [
+     "bone ivory",
+     "#f0e6cf"
+    ],
+    [
+     "hood forest green",
+     "#234a30"
+    ]
+   ],
+   "pose": "In a deep forward lunge, front knee bent and back leg straight, he drives the wired troll's arm out level before him, right hand at the elbow joint and left hand gripping the shoulder end. The giant bone fist bursts a glowing blue wisp into ragged light. Above round spectacles his brows are lifted in gentle delight.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in falling snow, in the sacred grove: ancient trunks, offerings at the roots, totem poles, antlers hung in the trees. One glowing blue wisp.",
+   "faces": [
+    "hazel eyes tranquil behind round spectacles, a faint kindly smile",
+    "an eager dimpled grin, spectacles gleaming, brows raised high",
+    "smile gone, eyes steady and stern over the spectacle rims, jaw firm",
+    "spectacles knocked crooked, eyes enormous, cheeks scarlet, mouth open mid-gasp"
+   ]
+  }
+ ],
+ "tokens": 12303,
+ "secs": 111
+}

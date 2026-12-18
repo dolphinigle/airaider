@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 thumb pushing up the corner of a tired smile, two rival ribbons in the other hand, against a ladder (lean); 2 cocky marching sergeant beating the pace on a frame drum mid-step (walk or stride); 3 careful planner setting one carved piece on a cloth map (kneel or crouch); 4 big-bellied signal-captain, feet planted, two pennants spread wide (power stance); 5 courtly commander on a stool, using his half-drawn sabre as a mirror (sit). No shape repeats and overhead is avoided. Without scenery: a mask slipping, a swagger, a devotion, a sermon in flags, a suspicion."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--leadership-1",
+   "name": "Two-Ribbon Muster Crier",
+   "twist": "a beaming recruiter who signs up whole streets for whichever company is winning, and has to push his smile back into place every dawn before anyone sees him",
+   "personality": "Sunny, quick and generous with promises; changes sides without blinking, and never says what happened to the first company he filled.",
+   "archetypes": [
+    "stepford smiler",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a handsome long-jawed orc face, warm sage-green skin, short clean tusks with one brass cap, deep smile lines, tired amber eyes, loose chin-length copper hair swept back, a small gold hoop in one pointed ear",
+   "bodyText": "a towering hunk build, wide shoulders, full chest, tight waist and defined abs, sage-green skin bare from throat to hips",
+   "heightCm": 199,
+   "clothes": "a sleeveless coral-red crier's coat hanging wide open over a bare chest, a chalk-white neckerchief knotted loose, low-slung bottle-green breeches laced at the hips, a broad belt with a brass buckle, folded-down brown boots",
+   "clothingSubtype": "open crier's coat on bare chest",
+   "kit": "a brass speaking trumpet hung from the belt, two silk muster ribbons, one red and one blue",
+   "variant": "brass speaking trumpet",
+   "work": "muster crier: calls through the brass trumpet with one arm flung wide; ties a ribbon round a new recruit's arm",
+   "palette": [
+    [
+     "coral red",
+     "#d9523f"
+    ],
+    [
+     "chalk white",
+     "#efe6d2"
+    ],
+    [
+     "bottle green",
+     "#1f5a48"
+    ]
+   ],
+   "pose": "Leaning back with one shoulder and one boot sole against a ladder, hips loose, coat fallen open, he pushes up one corner of his mouth with his thumb. His other hand hangs at his thigh with the red and blue ribbons trailing from the fingers. Half his face smiles; his eyes are weary.",
+   "shape": "lean",
+   "setting": "At dawn, clear, in the shanty hill: a steep hillside of shacks built from old doors, patches of turquoise paint, crooked ladders, water barrels.",
+   "faces": [
+    "a bright, practised smile that stops short of the tired amber eyes",
+    "a huge confident grin, brass-capped tusk showing, one eyebrow raised",
+    "the smile gone, jaw set hard, a cold level glare",
+    "smile frozen crooked, eyes wide, one brow twitching, a bead of sweat at the temple"
+   ]
+  },
+  {
+   "id": "orc-man--leadership-2",
+   "name": "Gang-Boss March Sergeant",
+   "twist": "a street-gang boss who was given a sergeant's coat instead of a noose, and now drums his old gang down every bad road, smirking at whoever falls behind",
+   "personality": "Cocky, smug and insolent to every officer; teases his men without end and would break the jaw of anyone else who tried it.",
+   "archetypes": [
+    "delinquent",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a rugged, good-looking orc face, deep forest-green skin, a nose broken once, a nick through one thick eyebrow, sharp upturned tusks, bright yellow eyes, a black undercut with a short messy crest",
+   "bodyText": "a bara build, huge rounded pecs, thick arms and thighs, sculpted abs on a flat hard stomach, forest-green skin showing down the open front",
+   "heightCm": 196,
+   "clothes": "a plum cavalry jacket cropped at the waist, mustard braid across the chest, worn unbuttoned over bare skin with the sleeves shoved up; fitted pewter-grey riding breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall black riding boots, a short fur collar",
+   "clothingSubtype": "unbuttoned cavalry jacket, street-tough",
+   "kit": "a hide frame drum with a wooden rim, a knob-ended drum beater",
+   "variant": "marching frame drum",
+   "work": "march sergeant: beats the pace on the frame drum while striding; jabs the beater at a man out of step",
+   "palette": [
+    [
+     "plum wine",
+     "#5b1f4a"
+    ],
+    [
+     "braid mustard",
+     "#c9982e"
+    ],
+    [
+     "pewter grey",
+     "#8b8f96"
+    ]
+   ],
+   "pose": "Caught in a long swaggering stride, front knee high and chest out, open jacket swinging back. His left hand holds the frame drum out to the side at chest height; his right presses the knobbed beater to its skin. Chin tipped up, he smirks with one tusk bared and one eyebrow cocked.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in snowfall, in the windfallen funeral road: an old cedar path, trees tipped over, bark vigil boards, earth-stained bier stands.",
+   "faces": [
+    "a lazy half-smirk, chin up, nicked eyebrow raised",
+    "a wide wolfish grin, both tusks bared, eyes narrowed with mischief",
+    "teeth clenched, brows slammed down, nose wrinkled in a snarl",
+    "mouth hanging open, dark flush across the nose, crest sticking up on end"
+   ]
+  },
+  {
+   "id": "orc-man--leadership-3",
+   "name": "Every-Man Map Keeper",
+   "twist": "a gentle field planner who carves a wooden piece for every soldier in the company, and will redraw a whole campaign sooner than take one of them off the map",
+   "personality": "Soft-voiced, patient and forgiving; forgets meals, sleep and weather over his map, and cannot be moved an inch once a life is at stake.",
+   "archetypes": [
+    "obsessive",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a kind, broad-cheeked orc face, pale grey-green skin, small blunt tusks, heavy-lidded hazel eyes with faint shadows under them, a dusting of darker freckles, long dark-brown hair in one thick braid over the shoulder",
+   "bodyText": "a hunk build, broad chest, strong shoulders and narrow waist drawn clearly by close-fitting quilting, only the grey-green face and hands bare",
+   "heightCm": 194,
+   "clothes": "a high-collared olive quilted arming jacket cut close to the body and ending at the waist, apricot cord lacing down both sides, long tight sleeves; fitted dark umber wool trousers, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; wrapped shins and soft felt boots",
+   "clothingSubtype": "close-quilted arming jacket",
+   "kit": "a painted cloth campaign map, a set of small carved wooden command pieces, an open hide pouch on the belt",
+   "variant": "carved command pieces",
+   "work": "campaign planner: slides a carved piece along the cloth map; whittles a new piece with a short knife",
+   "palette": [
+    [
+     "moss olive",
+     "#66713a"
+    ],
+    [
+     "burnt apricot",
+     "#d98a4f"
+    ],
+    [
+     "dark umber",
+     "#33241c"
+    ]
+   ],
+   "pose": "Down on one knee over the spread cloth map, torso bent forward, braid sliding off his shoulder, he sets a single carved wooden piece in place between finger and thumb. His other hand is cupped protectively round a cluster of pieces at the map's edge. Brows drawn in concentration, lips softly parted, his gaze tender.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, dusty, in the frost-screen terraces: covered rice stores under a snowy spur, indigo roofing tags, hexagonal grain bins, black timber screens.",
+   "faces": [
+    "a soft, absent look, heavy-lidded hazel eyes, lips barely parted",
+    "a warm, sure grin that creases his freckled cheeks",
+    "brows low and steady, mouth a hard line, an immovable stare",
+    "eyes round, cheeks flushed dark, lips pressed in a wobbling line, braid coming loose"
+   ]
+  },
+  {
+   "id": "orc-man--leadership-4",
+   "name": "Two-Pennant Pit Preacher",
+   "twist": "a jolly signal-captain who believes his god speaks in flag signs, and goes down first into every hole so his crew can see there is nothing to fear",
+   "personality": "Utterly calm, devout and playful; answers fear with scripture, then winks and ribs the frightened man about his knees.",
+   "archetypes": [
+    "tease",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a round, handsome orc face, rich olive-green skin, thick tusks ringed with gold, twinkling dark-brown eyes, a shaved head, a full black beard in three beaded plaits, a dot of red paint on the brow",
+   "bodyText": "a musclegut build, big muscles with a big round belly, massive shoulders and forearms, thick bare thighs, olive-green skin bare but for the fur and loincloth",
+   "heightCm": 181,
+   "clothes": "a short brown bear-fur mantle over the shoulders only, chest and belly bare, a wide gold-studded belt riding under the belly, a snug vermilion loincloth, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; gold arm rings, fur-topped boots",
+   "clothingSubtype": "fur mantle and loincloth, war-preacher",
+   "kit": "a pair of short-handled vermilion signal pennants with gold fringe",
+   "variant": "paired signal pennants",
+   "work": "signal-captain: snaps the two pennants from sign to sign; taps a nervous man's chest with a furled pennant",
+   "palette": [
+    [
+     "vermilion",
+     "#d8371f"
+    ],
+    [
+     "bear brown",
+     "#4c3222"
+    ],
+    [
+     "old gold",
+     "#c79a3a"
+    ]
+   ],
+   "pose": "Feet planted wide, knees soft, belly and chest pushed proudly forward, he holds a signal sign: the right arm straight out at shoulder height with its pennant unfurled, the left angled down and away with the other pennant spread. Beard plaits swing to one side. He winks, with a calm, teasing smile.",
+   "shape": "power stance",
+   "setting": "At noon, in the cold, in the frozen oubliette: a bottle-shaped shaft of dark green ice, a tiny circle of daylight far above, a dangling hook.",
+   "faces": [
+    "a serene, knowing look, dark eyes twinkling, lips closed",
+    "a broad gold-tusked grin with one eye winking",
+    "chin lowered, eyes burning with conviction, beard bristling, teeth set",
+    "brows shot up the shaved head, mouth a small round hole, cheeks blushing dark"
+   ]
+  },
+  {
+   "id": "orc-man--leadership-5",
+   "name": "Mirror-Sabre Truce Commander",
+   "twist": "a company commander of faultless manners who thanks every host warmly, never sits with his back to a wall he has not tapped, and watches the room behind him in his own blade",
+   "personality": "Gracious, exact and soft-spoken to friend and foe; counts exits, remembers every kindness, and wonders what each one was meant to cost him.",
+   "archetypes": [
+    "gentleman",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "an elegant, sharp-boned orc face, cool slate-grey skin, slim polished tusks, narrow pale-violet eyes, a thin scar under the jaw, silver-white hair combed back into a short neat tail, a trimmed goatee",
+   "bodyText": "a bara build, heavy square pecs, powerful arms and thighs, sculpted abs showing through tight hide, slate-grey skin at the face, throat and hands",
+   "heightCm": 187,
+   "clothes": "a midnight-teal laced hide jerkin, skintight from collar to waist with silver eyelets down the front, tight matching sleeves; skintight black hide breeches laced at the sides, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a short rose-madder half-cape off one shoulder, polished knee boots",
+   "clothingSubtype": "laced skintight hide, courtly half-cape",
+   "kit": "a commander's sabre with a silver knuckle guard, its dark scabbard, a pair of grey gloves tucked in the belt",
+   "variant": "commander's sabre",
+   "work": "truce commander: directs a file into line with the flat of his sabre; bows over a treaty table with one hand on the hilt",
+   "palette": [
+    [
+     "midnight teal",
+     "#0f3b47"
+    ],
+    [
+     "polished silver",
+     "#c5ccd2"
+    ],
+    [
+     "rose madder",
+     "#a83a55"
+    ]
+   ],
+   "pose": "Seated upright on a folding camp stool, knees apart, one boot drawn back under him, he holds the scabbard upright beside his thigh in his left hand. His right has slid the sabre half out, the bright blade tilted at cheek height. A polite smile sits on his lips as his narrowed eyes slide to the reflection.",
+   "shape": "sit",
+   "setting": "At dusk, in gloom, in the moving tally fortress: a mobile bridge citadel, blue folding spans, reed-backed pass flags; a folding camp stool.",
+   "faces": [
+    "a composed, courteous look, violet eyes measuring the viewer",
+    "a polished, confident grin, head inclined, slim tusks gleaming",
+    "eyes narrowed to slits, nostrils flared, lips drawn thin over the tusks",
+    "eyes bulging, a lock of silver hair sprung loose, flushed cheeks, a stiff, failing smile"
+   ]
+  }
+ ],
+ "tokens": 6966,
+ "secs": 63
+}

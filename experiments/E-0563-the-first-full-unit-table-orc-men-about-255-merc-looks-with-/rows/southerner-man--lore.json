@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 comedy scholar in satyr-play costume glances back grinning, a weeping mask hidden behind his back = turn. 2 scarred plague historian flat on a sickbed, book held above him, kittens asleep on his abs = recline or lie. 3 ruin-claiming scholar bounds forward with lantern and brass name-stake = leap. 4 vain, round-bellied rain-lore keeper bends strings of drops round himself with a rainstick and scowls at his reflection = cast or channel. 5 ragged, frightened bone scholar tiptoes off arm in arm with a skeleton = walk or stride. No shape repeats in the group; the table's fullest shapes (lean, sit) are avoided. Without scenery: a hidden sorrow, a hidden softness, a land-grab, a sulk, a rescue."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--lore-1",
+   "name": "Mediterranean Weeping-Mask Comedy Scholar",
+   "twist": "a scholar of thousand-year-old comedies who performs their worst jokes for tired garrisons, teases every officer by name, and tells nobody that he is the last one left alive of his whole troupe",
+   "personality": "sunny, quick and playful with everyone; changes the subject the moment anyone asks about him",
+   "archetypes": [
+    "stepford smiler",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with smooth olive skin, a straight Greek nose, deep dimples, warm hazel eyes with faint tired shadows beneath them, a clean-shaven square jaw, and tousled chestnut curls under a gilded vine-leaf wreath",
+   "bodyText": "a hunk build: broad shoulders, a full firm chest, a narrow waist and defined abs; smooth olive skin bare across the chest, arms and most of the back",
+   "heightCm": 178,
+   "clothes": "an ancient satyr-player's stage costume: snug cream goat-fleece breeches ending at the knee, a wide gilt-studded hide belt, a short rose-red cape pinned on one shoulder and falling down one side, bare chest and back, a gilded vine-leaf wreath, teal cross-laced sandals tied up the calves",
+   "clothingSubtype": "ancient satyr-play stage costume",
+   "kit": "a painted weeping theatre mask, a painted laughing theatre mask hung at the belt, a small roll of old plays tucked in the belt",
+   "variant": "painted theatre masks",
+   "work": "scholar of old comedies: unrolls a brittle play and traces a line with one finger; lifts a mask to his face and tries out the gesture that goes with it",
+   "palette": [
+    [
+     "stage rose",
+     "#c9485f"
+    ],
+    [
+     "goat-fleece cream",
+     "#efe2c4"
+    ],
+    [
+     "lagoon teal",
+     "#1f8a8c"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, weight on one leg and hips cocked, he looks back over his bare shoulder with a dazzling dimpled grin. His right hand lifts in a teasing little finger-wave beside his cheek. His left hand, folded behind his back, grips the painted weeping mask, its face turned toward us.",
+   "shape": "turn",
+   "setting": "In the afternoon, under a gloomy grey sky, in the garrisoned abbey: tents in rows between stone arches, a palisade, plain company banners, weapon racks.",
+   "faces": [
+    "an easy pleasant smile, head tilted, hazel eyes just a little too still",
+    "a dazzling dimpled grin, one eyebrow cocked in a tease",
+    "the smile gone, jaw set, brows low, hazel eyes hard and wet-bright",
+    "eyes wide, mouth open on a lost joke, cheeks red, wreath slipping over one brow"
+   ]
+  },
+  {
+   "id": "southerner-man--lore-2",
+   "name": "Mediterranean Kitten-Buried Plague Historian",
+   "twist": "a scar-faced historian who reads three hundred years of plague records to work out which town will sicken next, and growls at any man who wakes the ward's kittens, which he insists are only there for the rats",
+   "personality": "gruff, glaring and steady as a wall; fusses over the sick and the small, and denies it",
+   "archetypes": [
+    "scary softie",
+    "daddy"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with weathered olive skin, a twice-broken Roman nose, a pale scar from brow to cheek across one dark eye, heavy black brows, a short black beard greying at the chin, and cropped black hair",
+   "bodyText": "a bara build: huge shoulders, a massive heavy chest, thick arms and sharply sculpted abs, with no belly; olive skin, smooth and scarred, showing at the arms, the deep open chest and the bared midriff",
+   "heightCm": 182,
+   "clothes": "a skintight sleeveless oxblood hide vest laced low under the chest and cut short above the bare abs, skintight black hide breeches laced down the outer thighs with olive skin between the laces, a knotted mustard neckerchief, soft black ankle boots",
+   "clothingSubtype": "skintight laced hide, plague scholar",
+   "kit": "a thick old plague chronicle with a cracked binding, three small kittens (one ginger, one grey, one white), a twist of sugared almonds tucked in the belt",
+   "variant": "old plague chronicle",
+   "work": "plague historian: turns the pages of an old ward record with a licked thumb; moves dried beans across a map to follow a sickness from town to town",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1a22"
+    ],
+    [
+     "hide black",
+     "#1f1b1d"
+    ],
+    [
+     "mustard",
+     "#d19a2a"
+    ]
+   ],
+   "pose": "He lies stretched on his back, far too big for the narrow bed, one boot flat on the mattress with the knee up and the other heel hanging off the end. His right hand holds the open chronicle up above his chest. His left cups a ginger kitten against his ribs; two more sleep on his abs. He glares sideways at us, blushing.",
+   "shape": "recline or lie",
+   "setting": "At noon, with storm rain on tall windows, in the plague ward: blue-washed walls, narrow arched beds, white curtains, beaked masks on hooks, smoking herb burners.",
+   "faces": [
+    "a heavy flat glare under black brows, mouth a firm line, the white kitten peeking over his shoulder",
+    "a crooked confident grin that pulls at the scar, eyes warm",
+    "a full snarl, teeth bared, brows crashing down, neck corded",
+    "caught out, eyes round, face scarlet to the ears, the ginger kitten pressed to his cheek"
+   ]
+  },
+  {
+   "id": "southerner-man--lore-3",
+   "name": "Desert Name-Staking Ruin Claimant",
+   "twist": "a camel-driver's son turned scholar of elder gods who is first into every cursed ruin, hammers in a brass stake naming it after himself, and means to own enough of the map to be made a lord",
+   "personality": "bold, magnetic and calculating; carries everyone's packs and remembers exactly what each of them owes him",
+   "archetypes": [
+    "ambitious",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "a Desert face with deep brown skin, a high-bridged hawk nose, sharp cheekbones, bright amber eyes lined in kohl, a trim black chin beard, and long black hair tied in a high knot with loose strands flying",
+   "bodyText": "a hunk build: wide shoulders, a full sculpted chest, a tight waist, hard abs and strong thighs; smooth brown skin bare from throat to hips and down both arms",
+   "heightCm": 179,
+   "clothes": "a sleeveless Chinese-style peacock-green silk coat worn wide open on the bare chest, with gold cloud embroidery and its tails split high at both sides, a broad vermilion waist sash, loose ivory silk trousers slit at the outer thigh and bound at the shins, black cloth boots, a gold armlet",
+   "clothingSubtype": "open eastern silks, explorer-scholar",
+   "kit": "a long brass name-stake with a round engraved head, a bronze oil lantern on a short chain, a small mallet and four more stakes in a hip quiver",
+   "variant": "brass name-stake",
+   "work": "scholar of elder ruins: brushes dirt from a carved stone and compares it with his sketch; drives a brass stake in beside it with short mallet taps",
+   "palette": [
+    [
+     "peacock green",
+     "#0f6b5c"
+    ],
+    [
+     "vermilion",
+     "#e0452b"
+    ],
+    [
+     "ivory silk",
+     "#f1e8d2"
+    ]
+   ],
+   "pose": "Caught at the height of a long bounding leap toward us, front knee driven high and back leg stretched out behind, silk coat tails flying wide. His left hand swings the bronze lantern out ahead on its chain. His right holds the brass stake low at his side, point down. Chin up, he grins with hungry triumph.",
+   "shape": "leap",
+   "setting": "At night by lantern light, in falling snow, in the warped forest: trees bent into angles, staring eyes in the bark, tentacles from cracks, warped stone.",
+   "faces": [
+    "chin lifted, amber eyes measuring the viewer, a faint knowing smile",
+    "a broad winning grin, one brow raised, snow in his loose hair",
+    "brows drawn hard, teeth clenched, amber eyes blazing",
+    "eyes huge, mouth agape, hair knot tumbling loose, a dark flush over his cheekbones"
+   ]
+  },
+  {
+   "id": "southerner-man--lore-4",
+   "name": "Tribal Drop-Scolding Rain-Lore Keeper",
+   "twist": "an old rain-lore keeper who can read a whole season in a single drop, complains at length that every one of them gets his nose wrong, and will not give the forecast until he finds one that does him justice",
+   "personality": "vain, long-winded and contrary; insults the weather, the company and the roof, and is right about all three",
+   "archetypes": [
+    "curmudgeon",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a Tribal face with sun-tanned skin, a broad proud nose, deep smile-less creases beside a full mouth, heavy-lidded dark brown eyes, two white clay stripes across each cheek, a waxed silver-streaked moustache, and thick silver-black locs tied back with shells",
+   "bodyText": "a musclegut build: big muscles with a big round belly, thick arms, a heavy chest and trunk-like thighs; smooth tanned skin bare down the open front",
+   "heightCm": 175,
+   "clothes": "a plain tribal weather-scout's uniform: a short sleeveless sand-coloured canvas jacket with bone toggles, hanging open and ending above the waist to bare the chest and belly, a narrow plaited indigo belt, fitted indigo cotton breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the breeches cuffed at the knee, plain hide sandals, a white shell necklace",
+   "clothingSubtype": "plain tribal scout uniform",
+   "kit": "a forearm-long carved cactus-wood rainstick banded in white shell, a small polished bronze mirror hung at the hip",
+   "variant": "carved rainstick",
+   "work": "rain-lore keeper: tips the rainstick slowly end over end; catches a drop on one fingertip and turns it before his eye",
+   "palette": [
+    [
+     "sand canvas",
+     "#c9a66b"
+    ],
+    [
+     "deep indigo",
+     "#2b2f6e"
+    ],
+    [
+     "shell white",
+     "#f4efe6"
+    ]
+   ],
+   "pose": "Facing us with feet apart and round belly thrust proudly forward, he tilts the carved rainstick out to one side in his right hand. Long strings of water drops bend in a glittering curve round his body toward his raised left palm, where one fat drop floats. He scowls at it down his nose, moustache bristling, deeply offended.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in light rain, in the hanging drops: a spiral porcelain path, floating blue roofs, strings of motionless water drops, a round mirror pool.",
+   "faces": [
+    "heavy-lidded and unimpressed, chin raised to show his better side",
+    "a smug, gleaming grin, one finger and thumb twirling his moustache",
+    "a thunderous scowl, nostrils flared, clay stripes creased, mouth open mid-complaint",
+    "aghast, eyes popping, one side of the moustache drooping wet, cheeks flushed"
+   ]
+  },
+  {
+   "id": "southerner-man--lore-5",
+   "name": "Mediterranean Nameless-Bone Returner",
+   "twist": "a painfully shy bone scholar who creeps into universities to free their nameless skeletons, reads from the bones who each one was, and walks them home for burial, though he bolts from every creaking floorboard on the way",
+   "personality": "jumpy, mumbling and tender; runs from the living, apologises to the dead",
+   "archetypes": [
+    "coward",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a long straight nose, large anxious grey-green eyes, thick worried brows, a soft full mouth, light stubble, and shaggy dark brown hair falling over one eye",
+   "bodyText": "a bara build: enormous rounded shoulders, a thick heavy chest, powerful arms and thighs and sculpted abs, with no belly; smooth olive skin bare over half the chest, both arms, the side and the thighs",
+   "heightCm": 180,
+   "clothes": "a ragged, skimpy fisherman's tunic of faded lilac linen, knotted on one shoulder, torn open down the side to bare half the chest and the abs, its frayed hem high on the thighs over short moss-green linen shorts, a rope belt, bare feet wrapped in straw-coloured linen strips",
+   "clothingSubtype": "ragged off-shoulder fisherman's tunic",
+   "kit": "an old ivory-coloured skeleton joined with copper wire, a bundle of blank wooden burial tags on the rope belt, a small bone-measuring caliper of boxwood on the same belt",
+   "variant": "copper-wired skeleton",
+   "work": "bone scholar: runs a thumb along an old break in a bone and measures it with the caliper; ties a wooden tag round the wrist with a careful bow",
+   "palette": [
+    [
+     "faded lilac",
+     "#a48fc0"
+    ],
+    [
+     "moss green",
+     "#5c6b34"
+    ],
+    [
+     "straw linen",
+     "#dcc98f"
+    ]
+   ],
+   "pose": "Tiptoeing toward us in mid-step, knees bent and one wrapped foot lifted high, he walks a copper-wired skeleton along beside him like a tired friend. Its bony arm hangs round his huge shoulders, its wrist held in his right hand, while his left arm supports its ribs. Shoulders hunched, he stares at us wide-eyed, biting his lip.",
+   "shape": "walk or stride",
+   "setting": "In the morning, with fog against the skylight, in the university theatre: steep oval wooden standing rings, a white marble table, trays of old saws, wax models.",
+   "faces": [
+    "head ducked, grey-green eyes peering up through shaggy hair, lips pressed tight",
+    "a surprised, growing grin, brows lifted, proud of himself for once",
+    "brows knotted and jaw clenched, glaring through his fringe, lower lip trembling slightly",
+    "mouth open in a yelp, eyes enormous, hair on end, face red, shoulders up to his ears"
+   ]
+  }
+ ],
+ "tokens": 9519,
+ "secs": 88
+}

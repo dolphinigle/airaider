@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 strolls at night swinging his firepot forge like a lantern, squid skewer in his teeth (walk or stride). 2 is caught with a love-engraved dagger, spinning round scarlet (turn). 3 sights half-asleep down a sword for warps (draw or aim). 4 wrenches a glowing chain link shut, foot braced, beaming (brace or block). 5 lounges on a coffin, planishing his own mirror-bright breastplate (lean). There are no repeats, no overhead, and the fuller shapes (sit, haul, throw, kneel, recline) are avoided. With the scenery hidden they still read as a carefree stroll, a secret exposed, a sleepy test, an eager strain and a vain swagger."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--smithing-1",
+   "name": "Firepot-Swinging Wander-Smith",
+   "twist": "a barefoot smith who carries his whole forge in one hand so no town can ever keep him, and fixes every young sailor's blade for free along with a lecture and a punch on the arm",
+   "personality": "Breezy, warm and nosy; gives good advice, hits a little too hard, and is gone by morning.",
+   "archetypes": [
+    "big brother",
+    "free spirit"
+   ],
+   "changed": "",
+   "face": "a broad, weathered orc face with warm olive-green skin, short thick tusks, a crooked broken nose, laughing amber eyes, and sun-bleached copper dreadlocks tied up loosely with cord",
+   "bodyText": "musclegut build: big muscles with a big round belly, heavy round shoulders and thick forearms flecked with small pale spark scars; chest, belly and arms bare",
+   "heightCm": 192,
+   "clothes": "an open sleeveless turquoise cotton vest hanging wide off the bare chest and belly, a low-slung mango-orange wrap skirt knotted at one hip and split high up the thigh over short maroon breeches, a wide maroon hide tool belt under the belly, shell and iron-ring necklaces, bare feet",
+   "clothingSubtype": "island wanderer, open vest and split wrap",
+   "kit": "a small round iron firepot forge full of glowing coals on a long bail handle, a cross-peen hammer and short tongs hung in the belt, a skewer of grilled squid",
+   "variant": "hand-carried firepot forge",
+   "work": "travelling bladesmith: fans the coals in the firepot with a palm leaf, then taps a nicked cutlass edge straight on a pocket anvil",
+   "palette": [
+    [
+     "lagoon turquoise",
+     "#1fa39a"
+    ],
+    [
+     "mango orange",
+     "#f2a33c"
+    ],
+    [
+     "deep maroon",
+     "#6b2d3a"
+    ]
+   ],
+   "pose": "Strolling toward the viewer in a long loose barefoot stride, belly forward and wrap skirt swinging open off one thigh. His right hand swings the glowing firepot low by its bail handle; his left holds a squid skewer to his mouth as he tears off a bite, grinning around it with eyes crinkled.",
+   "shape": "walk or stride",
+   "setting": "At night by lamplight, under heavy cloud, in the sail block houses: long rows of wooden pulleys, salt-warped boarding, patched sailcloth awnings.",
+   "faces": [
+    "easy half-smile, one brow raised, amber eyes warm and attentive",
+    "huge tusky grin, head tipped back a little, cheeks bunched",
+    "brows hard down, jaw set, tusks bared in a big brother's scolding glare",
+    "eyes popped wide, cheeks bulging with a mouthful, eyebrows shot up"
+   ]
+  },
+  {
+   "id": "orc-man--smithing-2",
+   "name": "Scarlet Love-Line Engraver",
+   "twist": "a fleet sword-engraver who charms a commission out of every officer he meets, and loses all power of speech when anyone finds the tender lines he cuts for himself under the hilt",
+   "personality": "Silky and sure of himself while it is only a game; a stammering wreck the moment he means it.",
+   "archetypes": [
+    "hajidere",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a handsome, strong-jawed orc face with cool sea-green skin, neat small tusks capped in silver, heavy-lidded grey eyes, a beauty mark under the left eye, and wavy black hair swept to one side",
+   "bodyText": "bara build: massive rounded chest, sculpted abs, broad back and thick thighs; chest and abs bare down the open jacket",
+   "heightCm": 184,
+   "clothes": "a waist-length dark teal naval officer's jacket with ivory frogging and rose cuffs, worn wide open on the bare chest and cut off above the belt, skintight ivory cavalry breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow rose hide belt, tall black turned-down boots",
+   "clothingSubtype": "military, open cropped naval jacket",
+   "kit": "a slim steel engraving burin, an ornate dagger with a finely engraved blade, a brass loupe on a neck chain",
+   "variant": "engraver's burin",
+   "work": "blade engraver: pushes the burin along a curl of steel, then blows the bright shavings off and tilts the blade to look",
+   "palette": [
+    [
+     "deep sea teal",
+     "#1f4d4a"
+    ],
+    [
+     "ivory",
+     "#efe6d0"
+    ],
+    [
+     "dusky rose",
+     "#c9566b"
+    ]
+   ],
+   "pose": "Caught mid-turn, hips still angled away and chest twisting back toward the viewer over one shoulder, hair swinging. His left hand clutches the engraved dagger flat against his bare chest, half hidden by spread fingers; his right holds the burin forgotten at his thigh. Scarlet to the ears, lips parted, eyes wide.",
+   "shape": "turn",
+   "setting": "In the afternoon, in light snowfall, in the flooded mangroves: drowned roots hung with nets, shell totems, a wrecked boat, tide pools.",
+   "faces": [
+    "heavy-lidded, cool and charming, the faintest curl at one corner of the mouth",
+    "slow rakish grin, silver-capped tusks gleaming, one eyebrow lifted",
+    "grey eyes narrowed, jaw clenched, nostrils flared in cold anger",
+    "blazing red to the ears, mouth wobbling open, eyes huge, one hand half covering his chin"
+   ]
+  },
+  {
+   "id": "orc-man--smithing-3",
+   "name": "Dozing Blade-Straightener",
+   "twist": "a novice sword-finisher who has sworn to straighten a thousand blades before he calls himself a smith, keeps falling asleep over them, and has started again from one each time he lost count",
+   "personality": "Sincere, soft-spoken and impossible to discourage; apologises to the swords when he nods off.",
+   "archetypes": [
+    "earnest rookie",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a round, gentle adult orc face with pale sage-green skin, full cheeks, stubby blunt tusks, sleepy dark brown eyes with smudges beneath them, and messy ash-brown hair in a collapsing topknot",
+   "bodyText": "chubby build: a big soft belly, full cheeks, little visible muscle, thick soft arms and sturdy legs; only the forearms and throat show",
+   "heightCm": 186,
+   "clothes": "a roomy oatmeal hemp work jacket crossed and tied over the belly with the sleeves bound up by a persimmon cord, loose slate-blue work trousers gathered at the calf, a persimmon headcloth slipping over one brow, straw sandals with cloth wraps",
+   "clothingSubtype": "plain hemp workwear",
+   "kit": "a long bare straight sword blade without a hilt, its tang wrapped in cloth, a notched wooden straightening fork tucked in the waist tie",
+   "variant": "notched straightening fork",
+   "work": "sword-finisher: levers a warped blade gently in the notched fork, then lifts it to his eye and sights down the edge",
+   "palette": [
+    [
+     "oatmeal hemp",
+     "#cdbf9f"
+    ],
+    [
+     "persimmon",
+     "#d9702b"
+    ],
+    [
+     "slate blue",
+     "#5f6f7a"
+    ]
+   ],
+   "pose": "Standing with feet planted apart and belly out, aiming a bare sword blade up and away from his cheek like an archer's arrow. His right hand grips the cloth-wrapped tang beside his jaw; his left fingertips steady the flat at arm's length. One eye squints down the edge, the other droops almost shut, tongue tip between his lips.",
+   "shape": "draw or aim",
+   "setting": "At noon, in clear weather, in the bamboo gorge: dense jade-green bamboo, a mossy stone lantern, a thin waterfall, round stepping stones.",
+   "faces": [
+    "drooping eyelids, soft closed mouth, head nodding slightly to one side",
+    "wide sleepy beam, cheeks round, headcloth sliding over one brow",
+    "brows knotted in stubborn effort, cheeks puffed, sleepy eyes forced fiercely open",
+    "jolted awake, eyes perfectly round, topknot sprung loose, mouth a startled oval"
+   ]
+  },
+  {
+   "id": "orc-man--smithing-4",
+   "name": "Head-Pat Chain-Mender",
+   "twist": "a gate-smith who glows with joy at one pat on the head per mended link, and for every insult forges a single boot nail, sized to the man who said it",
+   "personality": "Adoring, tireless and eager for praise; remembers every slight word for word and is still smiling when he pays it back.",
+   "archetypes": [
+    "inudere",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a square, open orc face with deep russet-brown skin, long upward-curving tusks, bright sky-blue eyes, a notched right ear with a row of iron nails worn as piercings, and a shaggy straw-blond mane",
+   "bodyText": "bara build: huge square chest, sculpted abs, bull neck, enormous shoulders and corded forearms; chest, abs, back and thighs bare and shining with sweat",
+   "heightCm": 188,
+   "clothes": "a crossed rust-brown hide chest harness with brass rings on the bare torso, a very short scorched hide smith's apron tied low on the hips over tiny sky-blue cloth shorts, thick rust hide forearm guards, heavy brass-buckled ankle boots, bare thighs",
+   "clothingSubtype": "skimpy forge harness and hip apron",
+   "kit": "a pair of long-handled iron tongs, a length of heavy gate chain with one red-hot open link, a pouch of hand-forged boot nails at the hip",
+   "variant": "long-handled tongs",
+   "work": "gate and chain smith: hooks a red-hot link through its neighbour, then squeezes it shut with the long tongs",
+   "palette": [
+    [
+     "rust hide",
+     "#8a4526"
+    ],
+    [
+     "brass yellow",
+     "#d8a93a"
+    ],
+    [
+     "sky blue",
+     "#5b93b8"
+    ]
+   ],
+   "pose": "Braced hard, one boot planted high against the winch frame and the other leg driving into the floor, torso leaning back with abs tight. Both hands squeeze the long tongs together in front of his chest, biting a red-hot chain link closed. His face is turned to the viewer, beaming through gritted teeth, blue eyes hopeful.",
+   "shape": "brace or block",
+   "setting": "In the morning, in rain, in the gatehouse: spears in a rack, a table with dice and mugs, a slit window, the big timber portcullis winch with its chain.",
+   "faces": [
+    "bright expectant look, head tipped forward slightly, small hopeful smile",
+    "enormous delighted grin, blue eyes shining, mane fluffed",
+    "smile gone thin and fixed, blue eyes cold and unblinking over bared tusks",
+    "blushing to the notched ear, eyes watery and round, lips pressed in a wobbling line"
+   ]
+  },
+  {
+   "id": "orc-man--smithing-5",
+   "name": "Stolen-Silver Peacock Armourer",
+   "twist": "an outlaw armourer who steals vampires' silver to plate his own armour mirror-bright, the only man in town they cannot bear to look at, and takes their flinching as awe",
+   "personality": "Vain, mocking and fearless; breaks any law for a better shine and sulks for a day if nobody remarks on it.",
+   "archetypes": [
+    "bad boy",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a full-cheeked, roguish orc face with ash-grey skin, one gold tusk and one ivory, wine-red eyes lined in black, a slit eyebrow, a pointed chin beard, and glossy black hair slicked straight back",
+   "bodyText": "chubby build: a big soft belly, full cheeks, little visible muscle, wide hips and heavy thighs, carried with total swagger; one soft bare arm and shoulder show",
+   "heightCm": 181,
+   "clothes": "one-shouldered half-plate in mirror-polished silver: a great rounded belly plate chased with roses, a tall fluted pauldron and full plate arm on the left side, the right arm bare to the shoulder, silver thigh plates over black padded breeches, a wine-red velvet half-cape pinned at the pauldron, black boots with silver shin plates",
+   "clothingSubtype": "one-shouldered parade half-plate",
+   "kit": "a small round-faced planishing hammer, an unfinished silver breastplate, a wine-red polishing cloth tucked in the belt",
+   "variant": "planishing hammer",
+   "work": "armourer: taps a silver plate smooth with quick light hammer blows, then buffs it with the velvet cloth",
+   "palette": [
+    [
+     "mirror silver",
+     "#c7ccd2"
+    ],
+    [
+     "wine red",
+     "#6e1428"
+    ],
+    [
+     "soot black",
+     "#1a181c"
+    ]
+   ],
+   "pose": "Leaning back with one hip propped on a closed coffin, ankles crossed, belly plate thrust out proudly. His armoured left hand steadies an unfinished silver breastplate upright on his thigh; his bare right hand rests the small planishing hammer's face against its curve, mid-tap. Chin high, he smirks sideways at the viewer, gold tusk showing.",
+   "shape": "lean",
+   "setting": "At dawn, in snowfall, in the shuttered town: barred doors hung with charms, black banners, blood-red candles, a closed black coffin.",
+   "faces": [
+    "chin raised, lids lowered, a bored and beautiful sneer",
+    "broad cocky grin, gold tusk flashing, slit eyebrow cocked",
+    "lip curled off both tusks, red eyes burning, chin beard jutting",
+    "scandalised gasp, one slick lock fallen loose over his brow, eyes bulging, cheeks darkening"
+   ]
+  }
+ ],
+ "tokens": 7027,
+ "secs": 65
+}

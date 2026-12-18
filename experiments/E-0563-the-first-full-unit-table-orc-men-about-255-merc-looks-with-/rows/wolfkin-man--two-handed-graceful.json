@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--two-handed-graceful-1",
+   "name": "Spare-Key Messer Smith",
+   "twist": "a household guard-smith who flirts with everyone in the fort and cuts all their bedroom keys, yet has only ever used his spares to mend a loose window bolt and stand watch outside the door",
+   "personality": "shameless and honey-tongued by day, silent and immovable the moment someone he guards is in danger",
+   "archetypes": [
+    "lecher",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a handsome silver-grey wolf face with a long straight muzzle, a darker grey mask round heavy-lidded amber eyes, a notch in the left ear and a lazy one-sided smirk, no head hair",
+   "bodyText": "hunk furry build, broad shoulders, a narrow waist and strong forearms, silver-grey fur with a pale cream chest showing at the open collar, a thick grey tail",
+   "heightCm": 194,
+   "clothes": "a fitted plum wool guardsman's doublet with plain brass buttons, the top four undone over his cream chest and the sleeves rolled above the elbow, straight charcoal wool breeches, a wide hide belt with a ring of brass keys, plain black knee boots",
+   "clothingSubtype": "plain household guard uniform",
+   "kit": "a two-handed knife-sword with a long, gently curved single edge and a plain wooden grip, a grey whetstone, a ring of brass keys on the belt",
+   "variant": "two-handed messer",
+   "work": "Smithing: draws a whetstone down a long blade; files the teeth of a brass key",
+   "palette": [
+    [
+     "plum",
+     "#5b2b4a"
+    ],
+    [
+     "silver grey",
+     "#b9bec4"
+    ],
+    [
+     "key brass",
+     "#c79a45"
+    ]
+   ],
+   "pose": "Bent forward at the waist with his feet set wide, he sights down the long blade from grip to tip, its point propped low ahead of him. His right hand holds the grip beside his cheek, his left draws the whetstone along the edge. One eye is narrowed at the steel, and a slow smirk lifts his muzzle.",
+   "shape": "draw or aim",
+   "setting": "At dusk, clear, in the turret bedroom: pale blue plaster, a curved bed built into the wall, a brass key rack, a white bearskin rug, a copper hip bath under the sword tip.",
+   "faces": [
+    "heavy-lidded amber eyes on the viewer, a lazy one-sided smirk",
+    "a broad fanged grin, one brow lifted, ears pricked forward",
+    "smirk gone, jaw set, ears flat, a cold steady stare",
+    "eyes wide, ears shot upright, muzzle hanging open in a caught-out half laugh"
+   ]
+  },
+  {
+   "id": "wolfkin-man--two-handed-graceful-2",
+   "name": "Two-Sided-Sash Stumbler",
+   "twist": "a hopelessly clumsy sellspear who wears a sash with a different army's colour on each side, and who has fallen by pure accident onto the winning side of six battles",
+   "personality": "sweet, flustered and eager to help, with a very quick eye for who is about to win",
+   "archetypes": [
+    "klutz",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a round-cheeked chocolate-brown wolf face with a short broad muzzle, tan eyebrow spots, big bright green eyes, one ear that always flops over and a sheepish smile, no head hair",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy thighs, chocolate-brown fur with a tan chest and belly on full show, a bushy tail",
+   "heightCm": 184,
+   "clothes": "a tiny open turquoise vest that cannot close over his bare chest and round belly, a wide silk sash, turquoise on one side and saffron on the other, knotted over a short pleated brown kilt slit high on the thigh, bronze armlets, strapped sandals",
+   "clothingSubtype": "revealing open-vested sellspear",
+   "kit": "a shoulder-high partisan with a broad triangular blade and two small upturned wings at its base, a red tassel below the head",
+   "variant": "winged partisan",
+   "work": "Intimidation: looms over a debtor with folded arms; thumps a partisan butt on a tabletop",
+   "palette": [
+    [
+     "chocolate",
+     "#4b2f23"
+    ],
+    [
+     "turquoise",
+     "#1fa3a0"
+    ],
+    [
+     "saffron",
+     "#f0b03a"
+    ]
+   ],
+   "pose": "Skidding on his left heel with his right leg kicked out for balance, he spins with his back half to us and looks round over his shoulder in wide-eyed alarm. Both hands grip the partisan, stretched out level behind him, its broad blade shearing through a slab of honeycomb. The sash flies out, showing both its colours.",
+   "shape": "turn",
+   "setting": "At dawn, in thin fog, in the honey choir: white marble stalls, golden honeycomb, kneeling statues, sealed wax cells, amber honey pooled underfoot.",
+   "faces": [
+    "a sheepish little smile, one ear flopped, green eyes hopeful",
+    "a delighted toothy grin, cheeks bunched up, both ears lifted",
+    "brows knotted, small fangs bared, trying hard to look fierce",
+    "eyes enormous, both ears flat, muzzle in a wobbling round gape"
+   ]
+  },
+  {
+   "id": "wolfkin-man--two-handed-graceful-3",
+   "name": "Nine-Year Letter Broker",
+   "twist": "a truce-broker who has bargained with the same border lord by letter for nine years, lives for each reply, and has calmly bought, ruined or jailed everyone else who might speak for either side",
+   "personality": "precise, polite and quite without mercy, and soft over one person's handwriting only",
+   "archetypes": [
+    "obsessive",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a lean black wolf face with a narrow elegant muzzle, pale ice-blue eyes, a thin white scar across the bridge of the nose, and copper-red hair combed back smooth and tied at the nape",
+   "bodyText": "hunk furry build, tall and square-shouldered with a trim waist, coal-black fur with a smoke-grey chest hidden under his coat, a sleek black tail",
+   "heightCm": 190,
+   "clothes": "a plain bottle-green wool coat buttoned to the throat and falling to the knee, a high charcoal neckcloth, close grey gloves, dark straight trousers, polished brown boots, a flat hide letter case on a strap across the chest",
+   "clothingSubtype": "plain buttoned envoy's coat",
+   "kit": "a shoulder-high spike-pike with a long, slim four-sided steel point and a small round disc guard, a folded letter closed with a copper-red wax seal, a flat letter case",
+   "variant": "disc-guarded awl pike",
+   "work": "Negotiation: slides a folded offer across a table; presses a seal into warm wax",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a3a"
+    ],
+    [
+     "coal black",
+     "#2b2d33"
+    ],
+    [
+     "copper red",
+     "#b5482a"
+    ]
+   ],
+   "pose": "Strolling toward us in a long unhurried step, he plants the spike-pike upright like a walking staff in his right hand. His left hand lifts the sealed letter close beneath his nose. His back is perfectly straight, his coat hem swings behind one knee, and his cold eyes have gone soft and half-lidded above the paper.",
+   "shape": "walk or stride",
+   "setting": "At noon, in clear cold, in the parchment yard: pale skins stretched on round frames in rows like sails, steaming lime tubs, heaps of curly white shavings.",
+   "faces": [
+    "level ice-blue stare, mouth closed, not a hair out of place",
+    "a slow confident grin with one fang showing, eyes narrowed",
+    "ears pinned, lip curled off the teeth, eyes like frost",
+    "eyes wide, ears splayed, a lock of copper hair fallen loose, muzzle ajar"
+   ]
+  },
+  {
+   "id": "wolfkin-man--two-handed-graceful-4",
+   "name": "Bell-Anklet Sneak Novice",
+   "twist": "a novice thief who wears a bell anklet to practise walking silently and fails every lesson, never knowing that the bells do go quiet whenever the red frenzy takes him",
+   "personality": "keen, apologetic and tireless at practice, and a wordless red storm in a fight",
+   "archetypes": [
+    "earnest rookie",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a young adult's sandy-gold wolf face with a broad blunt muzzle, a white blaze down the nose, fierce orange eyes, and a shaggy violet mane of hair tied up in a rough topknot",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, massive shoulders and thighs, sandy-gold fur with a cream chest and belly, nearly all of it bare and wet, a thick tail",
+   "heightCm": 188,
+   "clothes": "a small scarlet breechclout knotted at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow hide chest harness hung with lockpicks, scarlet cord wraps on the forearms, a bronze bell anklet, bare feet",
+   "clothingSubtype": "skimpy jungle thief's breechclout and harness",
+   "kit": "a long wooden spear with a broad leaf-shaped head edged all round in black obsidian flakes, bone lockpicks on the harness, a bronze bell anklet",
+   "variant": "obsidian-edged spear",
+   "work": "Roguery: eases a bone pick into a padlock; creeps on tiptoe along a plank",
+   "palette": [
+    [
+     "sandy gold",
+     "#d9b98a"
+    ],
+    [
+     "scarlet",
+     "#c8262c"
+    ],
+    [
+     "violet",
+     "#7a3fa0"
+    ]
+   ],
+   "pose": "High in the air in a pouncing spring, he has both knees drawn up and his round belly folded behind the spear. Both fists grip the shaft, the obsidian head driving down and forward across his body. His violet topknot and tail stream behind him, raindrops scatter off his fur, and his orange eyes blaze above bared fangs.",
+   "shape": "leap",
+   "setting": "In the afternoon, in rain, in the jungle: a small clearing, enormous buttress roots, hanging vines, a high green canopy.",
+   "faces": [
+    "bright attentive orange eyes, ears up, mouth pressed in eager concentration",
+    "a huge proud grin, fangs out, topknot askew",
+    "pupils pinpoint, muzzle wrinkled in a full red-frenzied snarl",
+    "ears drooping, eyes round, a mortified grimace with clenched teeth"
+   ]
+  },
+  {
+   "id": "wolfkin-man--two-handed-graceful-5",
+   "name": "Plaster-for-Everything Gang Doctor",
+   "twist": "a street-gang bruiser who became the company doctor because only he could hold the patients still, and who believes plaster cures everything, colds and heartbreak included",
+   "personality": "cocky, loud and simple, ready to hit anyone who laughs at his crew or his plaster work",
+   "archetypes": [
+    "delinquent",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a blocky russet-red wolf face with a wide jaw, a cream muzzle, a chipped fang, a plaster smudge on one cheek, bold hazel eyes, and platinum hair swept up and back in a tall unruly crest",
+   "bodyText": "bara furry build, huge chest, sculpted abs and enormous arms, russet-red fur with a cream chest and stomach showing between the open jacket fronts, a thick russet tail",
+   "heightCm": 184,
+   "clothes": "a short indigo regimental jacket stretched tight over his arms and worn open on his bare chest and abs, cut off at the waist, tight indigo uniform breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a white linen bandage wound round one upper arm, scuffed black boots",
+   "clothingSubtype": "body-hugging open regimental uniform",
+   "kit": "a long, slim, blunt-edged two-handed fencing sword with a flared shield at the base of the blade, strips of white bandage tied round its grip, a roll of plaster bandage at the belt",
+   "variant": "blunted feather-sword",
+   "work": "Doctor: winds wet plaster bandage round a broken arm; ties a splint tight with his teeth",
+   "palette": [
+    [
+     "russet",
+     "#a8502d"
+    ],
+    [
+     "indigo",
+     "#2c3f7d"
+    ],
+    [
+     "platinum",
+     "#ece3cf"
+    ]
+   ],
+   "pose": "Lying on his back in the hollow of a giant man-shaped ceramic mould, he fits it almost perfectly, one boot hooked lazily over its rim. His right hand is tucked behind his head, his left rests on the hilt of the long sword laid flat along his side. He turns his face to us with a smug, chipped-fang grin.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, in gloom, in the quiet mold temple: paired ceramic casting halves, chalk seam marks, hollow kneeling stools, one giant mould lying open on the floor.",
+   "faces": [
+    "chin up, hazel eyes half-lidded, a cocky closed-mouth smirk",
+    "a wide chipped-fang grin, crest of hair bouncing up",
+    "brows slammed down, jaw thrust out, teeth gritted",
+    "eyes blank and round, ears askew, mouth open in total bafflement"
+   ]
+  },
+  {
+   "id": "wolfkin-man--two-handed-graceful-6",
+   "name": "Two-Sizes-Too-Big Coat Bully",
+   "twist": "a company tailor who has outlived three companies, sews every recruit's coat two sizes too big so it will also fit the next man, and shoves them around the yard until they fill it out",
+   "personality": "coarse, loud and sour, surprised by nothing, and privately sick of unpicking name tags",
+   "archetypes": [
+    "jaded",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a heavy-browed blue-grey wolf face with a thick scarred muzzle, a torn right ear, dark bags under dull yellow eyes and a permanent sneer, no head hair",
+   "bodyText": "bara furry build, towering chest and shoulders, thick neck, sculpted abs pressing through the close jerkin, blue-grey fur with a pale ash chest covered up to the throat, a ragged grey tail",
+   "heightCm": 186,
+   "clothes": "a mustard quilted jerkin laced skin-close up to the chin and ending at the waist, tight burgundy wool sleeves, burgundy fitted breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a pincushion strapped on the left wrist, fur-topped brown boots",
+   "clothingSubtype": "body-hugging quilted winter jerkin",
+   "kit": "a long-hafted sabre with a broad curved blade as long as its two-handed wooden grip, a mustard rag tied at the ring pommel, a wrist pincushion",
+   "variant": "long-hafted podao sabre",
+   "work": "Tailoring: yanks a measuring cord round a recruit's chest; stabs pins along a coat hem",
+   "palette": [
+    [
+     "blue grey",
+     "#6d7f92"
+    ],
+    [
+     "mustard",
+     "#c98a1e"
+    ],
+    [
+     "burgundy",
+     "#6e1a2b"
+    ]
+   ],
+   "pose": "Balanced on his left leg with his right knee drawn up high, he wheels the long-hafted sabre level above his head, both hands spread along the grip and the broad blade reaching out to one side. A curved trail of snow flies off the steel. Beneath it his eyes are half shut and his muzzle curls in a weary sneer.",
+   "shape": "overhead",
+   "setting": "In the morning, in light snowfall, in the Writwick houses: a narrow village lane, soot-marked oven facades, blank red-daubed boards, iron horns over the doors.",
+   "faces": [
+    "dull yellow eyes half shut, one lip lifted in a bored sneer",
+    "a nasty confident grin, thick fangs showing, torn ear cocked",
+    "a full bellowing snarl, brows crushed low, neck fur bristling",
+    "baggy eyes popped wide, ears shot up, sneer collapsed into a flustered gape"
+   ]
+  }
+ ],
+ "tokens": 10751,
+ "secs": 97
+}

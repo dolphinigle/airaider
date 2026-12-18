@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--single-weapon-1",
+   "name": "European Supper-on-the-Blade Mess Officer",
+   "twist": "an officers'-mess cook who fences with her supper speared on her sword, lets every opponent think he is winning until she has finished chewing, and only turns truly cruel when somebody reaches for her plate",
+   "personality": "Purring, playful and merciless, always hungry, delighted by other people's bad luck and deadly serious about sausages.",
+   "archetypes": [
+    "sadist",
+    "glutton"
+   ],
+   "changed": "",
+   "face": "a European face with fair, cool-toned skin, a long narrow nose, sharp high cheekbones, heavy-lidded amber eyes and a small mole under the lip; glossy black hair in a low tail with one loose forelock",
+   "bodyText": "slender build, very tall and long-legged with a narrow waist and a modest bust; fair skin showing at the throat, the open collar and a band of thigh above the boots",
+   "heightCm": 175,
+   "clothes": "a short, sharply fitted bottle-green officer's coat with copper buttons and cream turnbacks, worn open at the collar over a cream laced bodice; tight cream breeches cut short at the thigh; tall black cuffed riding boots; a copper-fringed epaulette on one shoulder; a cook's linen cloth tucked through the sword belt at the hip",
+   "clothingSubtype": "cavalry mess officer, fitted coat",
+   "kit": "a straight heavy cavalry pallasch with a copper half-basket hilt, a fat roasted sausage speared on its blade, a small pepper box on the belt",
+   "variant": "straight cavalry pallasch",
+   "work": "Cooking: turns sausages over the coals on her sword blade; bites one to test it and slaps away a reaching hand",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a35"
+    ],
+    [
+     "buttercream",
+     "#efdca8"
+    ],
+    [
+     "bright copper",
+     "#b8622e"
+    ]
+   ],
+   "pose": "Leaning back mid-step, she drags a toppled brass servant along the floor by its ankle with her left hand, her long front leg braced. Her right hand holds the pallasch up near her face, the sausage speared on its blade with one bite missing. Her cheek is full, and she smiles down with lazy, catlike delight.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in dusty air, in the artificer's tower: a spiral workshop of half-built wooden and brass servants, scorch marks, broken automatons. One toppled brass servant.",
+   "faces": [
+    "heavy-lidded amber eyes on the viewer, one brow lifted, a faint catlike smile",
+    "a wide, wicked grin with sharp white teeth, eyes narrowed in delight",
+    "chin lowered, nostrils flared, lips pulled back in a cold snarl, amber eyes blazing",
+    "cheeks bulging with a stolen mouthful, eyes round, brows shot up, caught mid-chew"
+   ]
+  },
+  {
+   "id": "westerner-woman--single-weapon-2",
+   "name": "European Reef-Countess Castaway",
+   "twist": "a countess who lived three years alone on a reef on limpets and rainwater, fully expects to be shipwrecked again, and tells every host that the company was better among the gulls",
+   "personality": "Haughty, dry and impossible to impress; believes in no rescue, no promise and no cook, and keeps everyone alive anyway.",
+   "archetypes": [
+    "snob",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a European face with fair, wind-freckled skin, a high-bridged aristocratic nose, a pointed chin, pale sea-grey eyes and thin arched brows; sun-bleached strawberry-blonde hair cropped at the jaw and swept back",
+   "bodyText": "athletic build, firm shoulders, defined arms, a flat toned stomach and strong thighs; fair freckled skin showing on the bare arms, the upper back and through the side lacing",
+   "heightCm": 166,
+   "clothes": "a skintight sleeveless coral-red hide jerkin laced up both sides over bare skin, with a high collar and a keyhole opening at the bust; skintight deep-teal hide breeches laced down the outer thighs; soft bare-toed deck wraps; a frayed pearl-white lace cuff on one wrist; a belt of twisted cord hung with limpet shells",
+   "clothingSubtype": "castaway noble, laced hide",
+   "kit": "a one-handed boarding axe with a curved blade and a back spike, a string of limpet shells, a small horn water flask at the belt",
+   "variant": "spiked boarding axe",
+   "work": "Survival: prises limpets off a rock with the axe spike; tips caught rainwater from a shell into her flask",
+   "palette": [
+    [
+     "coral red",
+     "#dd5a48"
+    ],
+    [
+     "deep teal",
+     "#0f5560"
+    ],
+    [
+     "pearl white",
+     "#ece8e1"
+    ]
+   ],
+   "pose": "Swinging through the air on a hanging rope, she grips it high in her left hand, her body stretched in a long diagonal, knees bent and both feet clear of the floor. Her right arm cuts the boarding axe down and outward at full reach. Shell belt flying, she looks utterly bored, one brow raised.",
+   "shape": "leap",
+   "setting": "At night by lamplight, in rain, in the sail loft: a vast attic, one enormous cream sail with a black kraken, hanging rolls of canvas, round gable window. One hanging rope.",
+   "faces": [
+    "chin raised, sea-grey eyes half-lidded, mouth flat with polite boredom",
+    "a crooked, superior grin, one thin brow arched high",
+    "eyes narrowed to slits, nose wrinkled, jaw set in icy contempt",
+    "mouth fallen open, freckled cheeks bright pink, brows up, all her dignity gone"
+   ]
+  },
+  {
+   "id": "westerner-woman--single-weapon-3",
+   "name": "Roman Have-You-Eaten Sage",
+   "twist": "a lore-keeper who holds that the wisest sentence ever written is 'have you eaten?', has found it in nine dead languages so far, and feeds everyone in the fort, gulls included, before she will discuss anything else",
+   "personality": "Warm, unhurried and quietly immovable; scolds generals and recruits in the same soft voice, and nothing has ever startled her for long.",
+   "archetypes": [
+    "team mom/dad",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, rosy skin, a strong straight nose, full soft cheeks, large calm brown eyes and fine laugh lines; thick chestnut hair in a heavy braid pinned round the head like a crown",
+   "bodyText": "curvy build, full bust, soft waist and wide hips under plain cloth; fair rosy skin showing on the face, neck and bare forearms",
+   "heightCm": 165,
+   "clothes": "a plain ankle-length oatmeal wool gown with a square neck, shaped at the waist by a wide terracotta cloth belt, sleeves rolled to the elbow; a simple slate-blue mantle pinned on one shoulder with a round bronze brooch; sturdy laced sandals over wool socks",
+   "clothingSubtype": "plain Roman wool gown and mantle",
+   "kit": "a plain straight Roman spatha with a worn bone grip, a round loaf of bread with a torn end, a small scroll case on the belt",
+   "variant": "plain Roman spatha",
+   "work": "Lore: unrolls a brittle scroll and follows a line with one finger; breaks bread into the hand of whoever is listening",
+   "palette": [
+    [
+     "oatmeal",
+     "#d9c7a3"
+    ],
+    [
+     "slate blue",
+     "#52708f"
+    ],
+    [
+     "terracotta",
+     "#b9573a"
+    ]
+   ],
+   "pose": "Standing easy with her weight on one hip, she sweeps her right arm out and up, a handful of breadcrumbs leaving her open fingers. Her left hand holds the spatha loosely by the grip, its point hanging toward the ground, the torn loaf tucked in the crook of that elbow. Her mantle lifts behind her and she smiles serenely.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in clear air, on the wind terrace: a bare shelf of dark rock, a thick post at each corner, a chain round the edge, banners, a long drop. White gulls.",
+   "faces": [
+    "calm brown eyes resting on the viewer, lips softly closed, perfectly at ease",
+    "a broad, warm grin that crinkles her eyes and lifts her full cheeks",
+    "brows drawn level, lips pressed thin, a steady, disappointed stare",
+    "eyes wide, one hand pressed to her rosy cheek, mouth a small round O"
+   ]
+  },
+  {
+   "id": "westerner-woman--single-weapon-4",
+   "name": "European Tusk-Club Bandage Recruit",
+   "twist": "a street-gang bruiser two weeks into training with an orc bonesetter, who practises her bandaging on anything that stands still, and has so far wrapped a mule, three tent poles and her own club",
+   "personality": "Loud, cocky and desperate to get it right; picks fights to find patients, then apologises while she patches them up.",
+   "archetypes": [
+    "rookie",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a European face with fair, cold-flushed skin, a once-broken snub nose, a nick through the left eyebrow, bright hazel eyes and a wide mouth; shaggy copper-red hair shaved close on one side",
+   "bodyText": "athletic build, hard shoulders, strong arms, a toned stomach and powerful thighs; fair skin showing at the midriff, one bare upper arm and the thighs above the greaves",
+   "heightCm": 170,
+   "clothes": "orcish armour: a blackened iron breastplate cut short above the midriff, one huge shoulder plate set with ivory boar tusks, the other arm bare; a blood-red wool war skirt split at both sides over short hide breeches; spiked iron greaves over fur-lined boots; a ragged grey fur collar",
+   "clothingSubtype": "orcish one-shouldered half-plate",
+   "kit": "a one-handed hardwood war club set with boar tusks, its handle clumsily wrapped in bandage, hanging from a belt loop; a long roll of linen bandage; a hide healer's pouch",
+   "variant": "tusk-studded war club",
+   "work": "Doctor: pulls a linen strip tight with her teeth; ties a huge, crooked knot and thumps it proudly",
+   "palette": [
+    [
+     "blackened iron",
+     "#2b2a2e"
+    ],
+    [
+     "blood red",
+     "#a3161f"
+    ],
+    [
+     "tusk ivory",
+     "#e9dcc0"
+    ]
+   ],
+   "pose": "Feet planted wide, she draws a linen bandage taut like a bowstring: left arm straight out to the side gripping the roll, right fist pulled back beside her jaw, the loose end clenched in her teeth. One eye squints along the strip, brow furrowed in fierce concentration. The tusked club hangs at her hip.",
+   "shape": "draw or aim",
+   "setting": "At noon, in snowfall, in the empty pass: an empty camp, claw marks, thin mist, tracks in the snow that end.",
+   "faces": [
+    "chin up, hazel eyes bright, mouth set in a cocky half-smirk",
+    "a huge, toothy grin, nose scrunched, the nicked brow cocked",
+    "teeth bared, brows slammed down, head pushed forward, ready to brawl",
+    "face scarlet, eyes huge, a strip of bandage stuck to her cheek"
+   ]
+  },
+  {
+   "id": "westerner-woman--single-weapon-5",
+   "name": "European Two-Sided Coat Mushroomer",
+   "twist": "a mushroom-gatherer who has changed sides eleven times in one war, always to the winners and always one day before they started losing, and wears a coat that buttons up in either army's colour",
+   "personality": "Sweet, sly and permanently terrified; counts the exits first, the silver second, and is already sorry about next week.",
+   "archetypes": [
+    "opportunist",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a European face with pale, milky skin, a small upturned nose, a round chin, big anxious moss-green eyes and faint shadows beneath them; wavy ash-brown hair slipping out of a loose side braid",
+   "bodyText": "curvy build, full bust, nipped waist and round hips drawn clearly by the fitted cloth; pale milky skin showing only on the face, throat and hands",
+   "heightCm": 163,
+   "clothes": "a close-fitting moss-green wool riding gown buttoned from throat to hip, hugging bust, waist and hips, its skirt split for walking over fitted dark breeches; a knee-length coat with a violet outside and a marigold-yellow lining cut as a second outside, horn buttons on both faces; muddy ankle boots",
+   "clothingSubtype": "fitted riding gown, reversible coat",
+   "kit": "a short, curved Italian storta sword in a plain scabbard at the hip, a small wicker basket of brown mushrooms hooked on the belt",
+   "variant": "curved storta shortsword",
+   "work": "Nature: cuts a mushroom at the stem and sniffs its gills; brushes off the soil and checks behind her",
+   "palette": [
+    [
+     "turncoat violet",
+     "#5c2f7d"
+    ],
+    [
+     "marigold",
+     "#e2a31e"
+    ],
+    [
+     "moss green",
+     "#5f7340"
+    ]
+   ],
+   "pose": "Caught halfway out of her coat, she stands with her back to the viewer and twists to look over her left shoulder. Her right arm is still in its violet sleeve; her left hand drags the other half round, marigold lining outward. Her knees are pressed together, shoulders hunched, and she gives a wobbly, guilty smile.",
+   "shape": "turn",
+   "setting": "In the morning, in gloom, in the taken temple: old temple columns, cage wagons, iron collars on a peg rack, a chained line of empty manacles.",
+   "faces": [
+    "moss-green eyes wide and watchful, lower lip caught in her teeth, shoulders a little raised",
+    "a sly, sweet grin, head tipped, one brow up as if sharing a secret",
+    "brows pinched, cheeks flushed, teeth gritted, a cornered glare",
+    "eyes enormous, hair sticking out, mouth stretched in a wavy line of pure panic"
+   ]
+  },
+  {
+   "id": "westerner-woman--single-weapon-6",
+   "name": "European Last-Act Rope-Dancer",
+   "twist": "an opera rope-dancer who serves her captain with perfect manners, curtseys to every opponent, and tells him softly in which act he falls; she has never yet named the wrong one",
+   "personality": "Gracious, modest and faintly amused; gives way on everything except the one thing that matters, and never explains how she knew.",
+   "archetypes": [
+    "yamato nadeshiko",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a European face with porcelain-fair skin, a slim straight nose, a long graceful jaw, calm violet-blue eyes and a small beauty mark beside the left eye; silver-blonde hair in a smooth high coil with two long loose strands",
+   "bodyText": "slender build, long dancer's legs, a supple narrow waist and a small high bust; porcelain-fair skin showing on the bare back, shoulders, midriff sides and legs",
+   "heightCm": 172,
+   "clothes": "a boned midnight-blue silk bodice with a deep neckline, open sides and a fully bare back; a short skirt of layered pale-rose silk petals open at the front over fitted midnight-blue silk shorts; pale-rose ribbons wound up the bare legs from soft dancing slippers; long silver silk gloves",
+   "clothingSubtype": "opera dancer's stage costume",
+   "kit": "a slim, straight swordstick blade with a silver knob hilt, and its black lacquered cane sheath",
+   "variant": "slim swordstick blade",
+   "work": "Athletics: walks a taut rope with the cane held level for balance; sinks into a full split and rises without a wobble",
+   "palette": [
+    [
+     "midnight blue",
+     "#1c2250"
+    ],
+    [
+     "pale rose",
+     "#eab4bd"
+    ],
+    [
+     "stage silver",
+     "#c3c8d2"
+    ]
+   ],
+   "pose": "Balanced on the toes of one foot, the other leg extended high in front, she bends backward in a deep, effortless arch. Her right hand holds the swordstick blade flat across above her chest, a crossbow bolt glancing off it. Her left arm stretches the lacquered sheath out low for balance. Her face, turned to the viewer, smiles faintly.",
+   "shape": "brace or block",
+   "setting": "At dusk, in a storm, in the opera house: a horseshoe theatre, tiers of red velvet boxes, gilt cherubs, a painted curtain of clouds, empty seats. One crossbow bolt.",
+   "faces": [
+    "violet-blue eyes calm and level, lips closed in the faintest knowing smile",
+    "a graceful, assured grin, head slightly tilted, eyes glinting with a secret",
+    "the smile gone, gaze cold and unblinking, jaw firm, brows drawn low",
+    "gloved fingers flown to her lips, cheeks pink, eyes wide, one strand of hair springing loose"
+   ]
+  }
+ ],
+ "tokens": 10883,
+ "secs": 101
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--magic-unorthodox-1",
+   "name": "Slavic Birch-Whisk Bathhouse Hermit",
+   "twist": "a tipsy bathhouse hermit whose enchanted birch whisk beats out of anyone whatever has got into him, be it a fever, a curse or a ghost, and who leaves before breakfast so that nobody can thank him",
+   "personality": "merry with a flask in hand, tongue-tied without one, and secretly kind to everybody he hides from",
+   "archetypes": [
+    "drunkard",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin flushed pink by steam, broad cheekbones, a snub nose, sleepy hazel eyes, a short wheat-blond beard and damp tousled wheat-blond hair",
+   "bodyText": "bara build, huge rounded chest and shoulders, thick arms, sharply sculpted abs, fair skin with light blond hair on the chest and forearms, torso and thighs bare",
+   "heightCm": 182,
+   "clothes": "a pointed grey felt bath hat, a short raw-linen bath wrap knotted low on one hip and open up the side of the thigh, a beet-red woven belt, a narrow beet-red embroidered towel round the neck, bare chest, low birch-bark shoes over linen foot-wraps",
+   "clothingSubtype": "bathhouse wrap, bare-chested",
+   "kit": "an enchanted bundle of leafy birch twigs as long as his arm, bound with red cord and trailing white steam; a small dented copper flask",
+   "variant": "enchanted birch whisk",
+   "work": "Survival: cuts birch boughs in the snow, then stacks hot stones for a camp steam tent",
+   "palette": [
+    [
+     "birch-leaf green",
+     "#6f9a3a"
+    ],
+    [
+     "raw linen",
+     "#e4d6b4"
+    ],
+    [
+     "beet red",
+     "#9c2348"
+    ]
+   ],
+   "pose": "In a lopsided leap, left knee tucked high and right leg trailing, he whips the leafy birch whisk down across his body in his right hand, white steam and loose green leaves streaming from it. His left hand holds the copper flask out wide, upright. His hat is slipping back and his grin is tipsy and delighted.",
+   "shape": "leap",
+   "setting": "At dawn, in drifting dust, in the wax urn galleries: a pale stone burial vault, brown mortuary wax, rows of dented copper urns.",
+   "faces": [
+    "sleepy hazel eyes on the viewer, cheeks pink, a shy half-smile under the tilted felt hat",
+    "a broad tipsy grin, head tipped, hat sliding over one eyebrow",
+    "brows drawn low, jaw set in the blond beard, eyes suddenly sober and hard",
+    "eyes round, face scarlet to the ears, both hands pulling the towel up to his chin"
+   ]
+  },
+  {
+   "id": "northerner-man--magic-unorthodox-2",
+   "name": "Slavic Nesting-Doll Pain Keeper",
+   "twist": "a doctor who shuts his patients' pains inside enchanted nesting dolls, has sworn never to lose one, keeps them in strict order of size, and opens somebody's gout at anyone who moves them",
+   "personality": "exacting, bossy and immovable, with a word that has never once been broken",
+   "archetypes": [
+    "control freak",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale fair skin, a heavy square jaw, a straight broad nose, deep-set ice-green eyes, a trimmed dark brown beard and dark brown hair combed flat into a tight knot",
+   "bodyText": "bear build, massive and heavy, thick arms, wide soft-edged chest and a solid round belly, smooth pale fair skin without body hair, chest, belly and thighs bare",
+   "heightCm": 190,
+   "clothes": "a dragon-style high collar of overlapping teal scales joined to two small horned shoulder plates, bare chest and belly, a broad gold belt, a very short split skirt of teal scale-hide baring the thighs, gold arm rings, clawed gold-tipped sandals",
+   "clothingSubtype": "skimpy dragonkin scale dress",
+   "kit": "a set of seven enchanted painted wooden nesting dolls in orchid and gold, the largest as tall as a jug, thin violet light showing at their seams; a folded white cloth tucked in his belt",
+   "variant": "enchanted nesting dolls",
+   "work": "Doctor: presses an open doll to a patient's sore joint, then twists its two halves shut",
+   "palette": [
+    [
+     "dragon teal",
+     "#1d6f74"
+    ],
+    [
+     "old gold",
+     "#d2a23c"
+    ],
+    [
+     "orchid pink",
+     "#b86aa6"
+    ]
+   ],
+   "pose": "Down on one knee, great back bowed over a neat row of painted dolls descending in size, he nudges the smallest one into line with a single thick fingertip of his right hand. His left hand cups the next doll steady, violet light glowing at its seam. One eye is narrowed, his lips pressed tight in concentration.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in blowing dust, in the shuttered town: barred doors hung with charms, black banners, blood-red candles. A broad stone doorstep.",
+   "faces": [
+    "level ice-green stare, chin raised, beard immaculate, mouth a straight line",
+    "a confident, satisfied grin, one brow raised, shoulders squared",
+    "nostrils flared, brows locked together, teeth bared in the dark beard",
+    "jaw dropped, a strand of hair sprung loose from the knot, one hand clutching a crooked doll at his chest"
+   ]
+  },
+  {
+   "id": "northerner-man--magic-unorthodox-3",
+   "name": "Nordic Dinner-Gong Siege Cook",
+   "twist": "a company cook whose enchanted dinner gong makes every man who hears it helplessly hungry, who has emptied three fortresses by ringing supper at them, and who lets each garrison think it was their own idea",
+   "personality": "smug, silky and always two moves ahead, with a wink for whoever he has just fooled",
+   "archetypes": [
+    "manipulator",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair skin lightly sunburnt over the nose, a long straight nose, high sharp cheekbones, narrow pale-blue eyes, a cleft clean-shaven chin and ash-blond hair in a high tail",
+   "bodyText": "bara build, enormous chest and shoulders, thick forearms, hard sculpted abs, fair skin with light ash-blond hair on the chest, right half of the chest and the abs bare",
+   "heightCm": 184,
+   "clothes": "one-shouldered persimmon lacquered lamellar armour laced in black, covering the left shoulder and left half of the chest and ending above the waist, a black lacquered forearm guard on each arm, a narrow celadon silk cord as a belt, fitted black trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, black cloth boots with lacquered shin guards",
+   "clothingSubtype": "one-shouldered eastern lamellar on bare skin",
+   "kit": "an enchanted bronze gong as wide as a shield on a celadon silk cord, its face glowing amber; a short padded mallet",
+   "variant": "enchanted dinner gong",
+   "work": "Cooking: shakes a sizzling iron pan over the coals, then ladles broth down a line of bowls",
+   "palette": [
+    [
+     "persimmon lacquer",
+     "#d9602b"
+    ],
+    [
+     "ink black",
+     "#1e1c26"
+    ],
+    [
+     "celadon",
+     "#9cc3ab"
+    ]
+   ],
+   "pose": "Twisting from the hips, right foot driving and left foot planted, he swings the padded mallet level into the bronze gong, which he holds out by its cord in his raised left hand. The gong tilts with the blow, its face blazing amber, a ring of golden light bursting outward. He smirks with one eyebrow up.",
+   "shape": "side swing",
+   "setting": "In the afternoon, under a clear sky, in the siege ruins: a vast breach in a purple-brown brick wall, a burnt siege tower, wild roses.",
+   "faces": [
+    "pale-blue eyes half-lidded on the viewer, one corner of the mouth curled",
+    "a broad smug grin, one eye winking, chin tipped up",
+    "the smile gone, eyes cold and narrow, jaw hard",
+    "brows shot up, cheeks red, mouth caught open in the middle of a boast"
+   ]
+  },
+  {
+   "id": "northerner-man--magic-unorthodox-4",
+   "name": "Nordic Red-Mitten Stone Kneader",
+   "twist": "a roaring miner whose enchanted mittens make any rock as soft as clay, who cannot walk past an ugly wall without reshaping it, and who weeps aloud when a bridge comes out beautiful",
+   "personality": "loud, joyful and lawless, and deadly serious about curves",
+   "archetypes": [
+    "aesthete",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a Nordic face, ruddy fair skin with freckles, a big crooked nose, wide-set bright grey eyes, a huge braided copper-red beard and a wild copper-red mane",
+   "bodyText": "bear build, towering and thick, barrel chest, heavy round belly, massive arms, ruddy fair skin, light copper hair on the bare forearms, the body covered by plain wool",
+   "heightCm": 190,
+   "clothes": "a thick moss-green wool tunic belted over the belly with the sleeves shoved to the elbows, a plain oat-coloured sheepskin vest, baggy brown wool breeches, cross-wrapped oat leg bindings, heavy hobnailed boots",
+   "clothingSubtype": "plain miner's woollens",
+   "kit": "a pair of enchanted scarlet knitted mittens with white snowflake patterns, glowing like embers at the palms; a small miner's oil lamp hooked on his belt",
+   "variant": "stone-softening mittens",
+   "work": "Mining: sinks his mittens into a rock face, then scoops the ore out in soft handfuls",
+   "palette": [
+    [
+     "mitten scarlet",
+     "#c4262c"
+    ],
+    [
+     "moss wool",
+     "#5c6238"
+    ],
+    [
+     "oat fleece",
+     "#c9b48c"
+    ]
+   ],
+   "pose": "Leaning far back on his heels, knees bent, he hauls with both glowing mittens on a thick, sagging rope of softened grey stone, stretching it out like taffy from a block at waist height. His belly strains against the belt, red braids swing behind him, and his mouth is wide open in a joyful laugh.",
+   "shape": "haul carry or drag",
+   "setting": "At night by lamplight, in the cold, on the house bridge: tall crooked plaster houses, upper floors hanging over the river, wooden hoists. A stone parapet softened like clay.",
+   "faces": [
+    "bright grey eyes sizing up the viewer, head cocked, red beard bristling",
+    "a huge gap-toothed grin, cheeks round and ruddy, braids flying",
+    "teeth bared, brows crashing down over the crooked nose, mane wild",
+    "eyes brimming, mouth wobbling, both red mittens pressed to his cheeks"
+   ]
+  },
+  {
+   "id": "northerner-man--magic-unorthodox-5",
+   "name": "Slavic Hammock-Casting Thief Chief",
+   "twist": "an old thief-chief who plans every robbery in his sleep, wraps the guards in an enchanted hammock where they snore until the day after tomorrow, and has never left one of his crew behind",
+   "personality": "half asleep, unhurried and obeyed at once by everyone in the room",
+   "archetypes": [
+    "born leader",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair weathered skin, deep smile lines, a strong hooked nose, heavy-lidded dark blue eyes, a neat silver moustache and short beard, and silver hair swept back and mussed on one side",
+   "bodyText": "mature build, a strong man in his fifties, broad shoulders, firm chest, solid waist, fair weathered skin, smooth where the collar opens, the rest closely covered",
+   "heightCm": 181,
+   "clothes": "a close-fitted plum wool jerkin laced down both sides with an open collar, tight plum sleeves buttoned to the wrist, fitted sea-grey breeches, a wide sea-grey waist sash wound flat, soft knee-high black boots",
+   "clothingSubtype": "close-fitted burglar's wool",
+   "kit": "an enchanted marigold-yellow rope hammock with tasselled ends, its knots glinting gold; a ring of slim lockpicks on the belt",
+   "variant": "enchanted sleeping hammock",
+   "work": "Roguery: eases a pick round a lock with his eyes half shut, then lifts the latch with one finger",
+   "palette": [
+    [
+     "thief's plum",
+     "#4a2a5c"
+    ],
+    [
+     "marigold rope",
+     "#e3a72f"
+    ],
+    [
+     "sea grey",
+     "#7fa0a8"
+    ]
+   ],
+   "pose": "Weight rolling onto his front foot, torso turned, he casts the marigold hammock from his right hand, and it spreads wide open in the air ahead of him, knots glinting gold and tassels flying. His left fist keeps hold of one trailing end rope at his hip. His heavy eyes are barely open above an enormous yawn.",
+   "shape": "throw or toss",
+   "setting": "At noon, in a storm, in the coral chapel: pink coral walls, sea-fan windows, an anemone altar, ankle-deep clear water.",
+   "faces": [
+    "heavy-lidded blue eyes on the viewer, calm, silver hair flattened on one side",
+    "a slow, sure grin under the silver moustache, one eyelid drooping",
+    "eyes fully open at last, steady and fierce, jaw tight",
+    "jolted awake, eyes huge, moustache crooked, hair sticking straight up"
+   ]
+  },
+  {
+   "id": "northerner-man--magic-unorthodox-6",
+   "name": "Nordic Bowing-Hat Sun Colonel",
+   "twist": "a dazzling colonel whose enchanted hat makes walls, cannons and cavalry bow whenever he doffs it, who has never learned it is the hat, and who believes with all his heart that the whole world simply adores him",
+   "personality": "serenely sure he is above everyone, and so trusting that he thanks pickpockets for their attention",
+   "archetypes": [
+    "kamidere",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very fair rosy skin, a fine straight nose, a strong smooth jaw, large clear sky-blue eyes, pale-gold brows and shining pale-gold hair falling to the collar",
+   "bodyText": "hunk build, tall and muscular, broad shoulders, full firm chest, narrow waist, long strong legs, very fair smooth skin showing at the open collar",
+   "heightCm": 183,
+   "clothes": "a waist-length cornflower-blue officer's jacket with lemon-yellow braid across the chest and the top buttons open, a short white fur-edged cape over the left shoulder, a lemon-yellow waist sash, fitted chalk-white breeches, tall polished black riding boots",
+   "clothingSubtype": "northern cavalry officer's dress",
+   "kit": "an enchanted, hugely wide blue bicorne hat with gold trim and a tall white ostrich plume that glimmers with gold light; a small brown duck sitting in the upturned hat",
+   "variant": "bow-commanding bicorne hat",
+   "work": "Leadership: walks the line straightening collars, then sweeps off his hat to salute the ranks",
+   "palette": [
+    [
+     "cornflower blue",
+     "#4c78c8"
+    ],
+    [
+     "lemon braid",
+     "#f0d848"
+    ],
+    [
+     "chalk white",
+     "#f1efe6"
+    ]
+   ],
+   "pose": "Mid-stride, one polished boot crossing carefully before the other, chest high like a king on parade, he carries the upturned hat before him in both hands with the small brown duck sitting inside it. Rain runs down his bare golden head. He looks down at the duck with a gracious, tender smile, the plume glimmering at his wrist.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in light rain, at the dye vats: a honeycomb of round clay vats of red, yellow, white and indigo dye, narrow mud rims between them.",
+   "faces": [
+    "serene sky-blue eyes on the viewer, chin lifted, a faint gracious smile",
+    "a radiant, confident grin, golden hair tossed back, hat brim tipped in one hand",
+    "brows drawn, lips pressed, cheeks hot with wounded majesty",
+    "blue eyes enormous, mouth a small round O, hat knocked sideways over one ear"
+   ]
+  }
+ ],
+ "tokens": 10740,
+ "secs": 97
+}

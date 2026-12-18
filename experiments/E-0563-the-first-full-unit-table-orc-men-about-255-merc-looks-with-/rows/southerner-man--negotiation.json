@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 jabs a small carved head of himself forward in a headbutt by proxy, free hand shielding his hair (thrust or lunge) | 2 blushing giant tosses a dried fish with a ransomed piglet under his arm (throw or toss) | 3 hauls a wire through a huge cheese to split it exactly (haul carry or drag) | 4 dragon-costumed veteran on one knee works a signal lantern, laughing through tears (kneel or crouch) | 5 smiling envoy lies neatly at rest, folding a betel leaf (recline or lie). There are no repeats and every shape is well under its cap. With the scenery hidden, they still read as vanity, shy bribery, mad exactness, grief and polite menace."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--negotiation-1",
+   "name": "Tribal Headbutt-by-Proxy Broker",
+   "twist": "a contract broker who sets a carved walnut head of himself on the table so the other side has something decent to look at, and headbutts them with it so as not to spoil the real one",
+   "personality": "Rude before he is even seated, hopelessly vain, and sulky for a whole day if nobody praises the carving.",
+   "archetypes": [
+    "jerk",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a Tribal southern face with deep brown skin, a broad straight nose, high wide cheekbones, full lips with a scornful curl and heavy-lidded amber eyes; glossy black hair in thick swept-back locks tied with a red wool cord, clean-shaven",
+   "bodyText": "bara build, very broad shoulders, huge chest and thick arms straining the wool, sculpted abs showing through the fitted shirt, powerful thighs; smooth brown skin on his face, neck and hands",
+   "heightCm": 179,
+   "clothes": "a moss-green long-sleeved wool shirt with a high laced collar, close over the chest and tucked in at the waist; a waist-length cream sheepskin vest, open; a wide plain belt with an iron buckle; fitted cranberry-red wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; calf-high hide boots wrapped with cord",
+   "clothingSubtype": "plain northern wool travelling dress",
+   "kit": "a forearm-long walnut club topped with a fist-sized carved head of himself, polished and smirking; a small boar-bristle comb tucked in his belt",
+   "variant": "carved-head club",
+   "work": "negotiation: plants the carved head on the table facing the client, then flicks the offered contract back with one finger",
+   "palette": [
+    [
+     "moss green",
+     "#5a6b3a"
+    ],
+    [
+     "cranberry red",
+     "#9c2340"
+    ],
+    [
+     "polished walnut",
+     "#6b4326"
+    ]
+   ],
+   "pose": "In a deep forward lunge, front knee bent and back leg driving straight, he jabs the carved-head club out at full reach in his right fist, the little wooden face leading. His left hand is cupped protectively over his own swept-back hair. Chin lifted, he sneers down his nose, lips curled in vain disgust.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, clear, in the brass bar: a long curved bar sheathed in polished brass, shelves of coloured bottles, green leather stools, a glossy black ceiling. One stool lies toppled.",
+   "faces": [
+    "chin raised, heavy-lidded eyes looking down his nose, one corner of the mouth curled",
+    "a dazzling self-satisfied grin, one eyebrow cocked, head tilted to show his best side",
+    "brows slammed together, nostrils flared, teeth bared in a nasty snarl",
+    "mouth hanging open in outrage, eyes huge, one lock of hair fallen out of place across his nose"
+   ]
+  },
+  {
+   "id": "southerner-man--negotiation-2",
+   "name": "Beach Dried-Fish Beast Bargainer",
+   "twist": "a huge bashful go-between who buys stolen livestock back from monsters one dried fish at a time, and can talk to any beast alive but only peeks at handsome farmers from behind the nearest pig",
+   "personality": "Painfully shy and soft-spoken, a hopeless ogler who is always caught looking, and utterly fearless with anything that has fangs.",
+   "archetypes": [
+    "shrinking violet",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a Polynesian islander face with warm brown skin, a broad rounded nose, full cheeks over a strong square jaw, thick soft brows and large dark eyes with long lashes; loose shoulder-length black curls falling over one eye, a blush across his nose",
+   "bodyText": "bara build, towering, massive rounded shoulders, a heavy bare chest, sculpted abs, thick arms and thighs; smooth brown skin with a sheen of sweat, bare from the neck to the low hips",
+   "heightCm": 188,
+   "clothes": "bare-chested; a hibiscus-pink printed pareo knotted very low on one hip and open up the side to bare a whole thigh; a braided straw belt; a short necklace of sea-glass beads on cord; sea-glass-green cloth bands round both upper arms; bare feet with one shell anklet",
+   "clothingSubtype": "low-slung island pareo",
+   "kit": "a woven palm creel of dried silver fish hung at his hip on a cord; a small black ransomed piglet with a straw ribbon round its neck",
+   "variant": "dried-fish bribes",
+   "work": "negotiation: holds up one more dried fish from the creel, then tucks the returned animal safely under his arm",
+   "palette": [
+    [
+     "hibiscus pink",
+     "#e8476a"
+    ],
+    [
+     "sea-glass green",
+     "#7fc9b5"
+    ],
+    [
+     "dry straw",
+     "#d9b96a"
+    ]
+   ],
+   "pose": "Leaning back on his heels with one bare knee turned shyly inward, he tosses a dried silver fish underhand, right arm swung forward and the fish just off his open fingertips. His left arm hugs the small black piglet against his bare chest. Shoulders hunched up, he peeks sidelong through his curls, blushing, with a tiny hopeful smile.",
+   "shape": "throw or toss",
+   "setting": "In the morning, dusty, in the farmstead: broken barn doors, claw-marked trees, gnawed bones, large tracks in the dirt.",
+   "faces": [
+    "chin tucked, dark eyes peeping up through his curls, a small uncertain smile",
+    "a warm bold grin that shows he has been staring, cheeks pink, one brow raised",
+    "brows drawn low, jaw set hard, the shyness gone from a steady fierce stare",
+    "scarlet to the ears, eyes wide, lips pressed into a wobbling line, caught looking"
+   ]
+  },
+  {
+   "id": "southerner-man--negotiation-3",
+   "name": "Tribal Perfect-Halves Quarrel Splitter",
+   "twist": "a quarrel-settler who cuts every disputed thing into two perfect halves, has done it to a boat, a beehive and a throne, and asks each half whether it feels treated fairly",
+   "personality": "Sunny, baffling and fanatically exact; he will recut a thing eleven times over one crumb and thank it for its patience.",
+   "archetypes": [
+    "cloudcuckoolander",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "a Tribal southern face with sun-tanned golden-brown skin, a long straight nose, sharp high cheekbones, wide-set pale hazel eyes and a generous mouth; dark hair parted exactly down the middle into two matching braids, one thin line of cream paint from brow to chin",
+   "bodyText": "hunk build, broad shoulders, defined chest and flat hard abs, strong back and long muscled legs; tanned skin bare almost everywhere, a cream painted line running down the centre of his chest",
+   "heightCm": 176,
+   "clothes": "a short ochre hide loincloth slung on a belt of matched boar tusks, hips and thighs bare; two crossed berry-purple hide straps over the bare chest joined by a round bone disc; a pair of identical small fur shoulder pieces; ochre wrist wraps; bare feet",
+   "clothingSubtype": "skimpy orc-tribe hides, strictly symmetrical",
+   "kit": "a long cutting wire with two carved bone handles; a small lead plumb bob on a cord at his belt",
+   "variant": "bone-handled cutting wire",
+   "work": "negotiation: lines up the plumb bob with the middle of the disputed goods, then draws the wire slowly through",
+   "palette": [
+    [
+     "ochre yellow",
+     "#d99a1e"
+    ],
+    [
+     "clean bone",
+     "#e9dfc6"
+    ],
+    [
+     "berry purple",
+     "#6a2c5e"
+    ]
+   ],
+   "pose": "Leaning far back with one bare foot braced against a table leg and the other dug in behind, he hauls on the cutting wire, a bone handle in each fist, arms and abs straining. The wire is halfway through a huge golden cheese wheel. Braids flying, he stares wide-eyed at the cut with the tip of his tongue between his teeth.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in a storm, in the supper arbour: wind-tossed grape vines, long tables with red chequered cloths, swinging yellow gourds, a white clay oven. A huge cheese wheel on the nearest table.",
+   "faces": [
+    "head perfectly level, wide hazel eyes unblinking, a faint dreamy smile",
+    "a radiant confident grin with both dimples showing, eyes sparkling, one brow up",
+    "eyes narrowed to exact slits, lips tight, brows drawn into one severe line",
+    "jaw dropped in horror, eyes bulging, one braid come undone while the other is still neat"
+   ]
+  },
+  {
+   "id": "southerner-man--negotiation-4",
+   "name": "Mediterranean Late-Truce Lantern Dragon",
+   "twist": "an old siege hand whose truce signal was lit one night too late for his squad, who now answers every distant light with terms of peace, dressed in the festival dragon costume they left behind",
+   "personality": "Steady as rock until a light blinks back, then roaring with laughter or sobbing, often in the same breath.",
+   "archetypes": [
+    "haunted veteran",
+    "mood swinger"
+   ],
+   "changed": "",
+   "face": "a Mediterranean southern face with olive skin, a strong hooked nose, a heavy jaw, deep-set dark green eyes with tired shadows under them and an old scar through one eyebrow; short wavy black hair with a white streak at the front",
+   "bodyText": "musclegut build, big muscles with a big round belly, thick neck, heavy chest and massive forearms; smooth olive skin, belly and chest bare between the open sides of the costume",
+   "heightCm": 175,
+   "clothes": "a festival dragon costume in old cloth: a hood with two curved painted-wood horns pushed back off his hair, a short open jacket sewn all over with verdigris cloth scales, ember-orange silk wing panels hanging from the sleeves, baggy soot-black trousers gathered at the knee, a stuffed scale-sewn tail tied at the back of a wide orange sash, soft clawed boots; belly and chest bare",
+   "clothingSubtype": "handmade festival dragon costume",
+   "kit": "a heavy brass signal lantern with a round glass front and a hinged shutter; a string of five worn tin soldier's tokens round one wrist",
+   "variant": "shuttered signal lantern",
+   "work": "negotiation: snaps the lantern's shutter open and shut to send terms, then shields his eyes to watch for the answer",
+   "palette": [
+    [
+     "verdigris",
+     "#3f8f7a"
+    ],
+    [
+     "ember orange",
+     "#e0622a"
+    ],
+    [
+     "soot black",
+     "#2b2a30"
+    ]
+   ],
+   "pose": "Down on one knee, back straight and belly forward, he steadies the heavy brass lantern on his raised thigh, left hand gripping its top handle and right hand flipping the shutter open so a bright beam shoots out. The orange wing sleeves hang wide. He laughs open-mouthed with tears running down both cheeks, eyes fixed ahead.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamplight, in falling ash, in the house of light measures: an open salt observatory, sun brass sightplates, bent blue sight rods, bleached twin sundials.",
+   "faces": [
+    "tired steady eyes, mouth closed and level, the horned hood resting behind his head",
+    "a huge booming grin, cheeks bunched, eyes shining wet",
+    "teeth clenched, scarred brow crushed down, green eyes blazing and rimmed red",
+    "eyes stretched wide, lips trembling between a laugh and a sob, hood slipped crooked with one horn over his ear"
+   ]
+  },
+  {
+   "id": "southerner-man--negotiation-5",
+   "name": "Indian Betel-Leaf Smiling Envoy",
+   "twist": "an envoy drilled for years to serve a governor long since dead, who offers every rival a folded betel leaf with the same kind words, and has calmly ruined each one who refused it",
+   "personality": "Gracious, serene and endlessly considerate, with one fixed smile for a wedding, a treaty or a ruin.",
+   "archetypes": [
+    "affably evil",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "an Indian face with warm tanned skin, a high-bridged narrow nose, smooth high cheekbones, long-lashed almond eyes of very dark brown and a finely cut mouth stained faintly red; jet-black hair combed flat and gleaming to one side, a neat thin moustache",
+   "bodyText": "hunk build, broad square shoulders, full chest and narrow waist clearly shaped by the tight jacket, muscular thighs; smooth tanned skin at his throat, hands and bare feet",
+   "heightCm": 178,
+   "clothes": "a deep indigo-violet court-service jacket, close-buttoned from waist to high collar and moulded to his chest, ending at the hip, with ivory cord trim and ivory buttons; a narrow betel-green silk sash; ivory cotton breeches wrapped tight from thigh to ankle; bare feet with a plain brass toe ring",
+   "clothingSubtype": "fitted Indian court-envoy uniform",
+   "kit": "a round lidded brass betel box; one glossy green betel leaf; a small curved brass nut-cutter tucked in the sash",
+   "variant": "brass betel box",
+   "work": "negotiation: folds a betel leaf into a neat cone, then offers it on his open palm with a small bow of the head",
+   "palette": [
+    [
+     "indigo violet",
+     "#3b2f7a"
+    ],
+    [
+     "warm ivory",
+     "#f1e7d0"
+    ],
+    [
+     "betel green",
+     "#3f9a45"
+    ]
+   ],
+   "pose": "Stretched out on his back along a stone bench, ankles neatly crossed and head pillowed on a rolled cloth, every button fastened. The open brass betel box sits balanced on his broad chest. Both hands are raised just above it, fingertips folding a green leaf into a cone. His face is turned to the viewer with a serene, unblinking smile.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in rain, in the market arcade: broad stone arches, folded stall shades overhead, wet paving. A plain stone bench with a rolled cloth.",
+   "faces": [
+    "a calm, pleasant, perfectly even smile, dark eyes wide and unblinking",
+    "a confident gracious grin with red-stained lips, head tipped in welcome",
+    "the same smile held thin and cold, brows lowered, eyes gone hard and black",
+    "the smile frozen in place while both eyes fly wide, one brow twitching, a slick lock of hair sprung loose"
+   ]
+  }
+ ],
+ "tokens": 9720,
+ "secs": 90
+}

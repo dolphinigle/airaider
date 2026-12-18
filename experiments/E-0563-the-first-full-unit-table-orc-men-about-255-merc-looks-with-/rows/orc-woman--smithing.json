@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 dragging a salvaged anchor out of the shallows by its chain, smirking (haul carry or drag). 2 low sledge sweep caving in a breastplate, laughing (side swing). 3 lounging on a step, one lazy foot on the bellows, filing a little bell (sit). 4 down on one knee, punching a reject mark into a bad axe head, scowling (kneel or crouch). 5 boot up on a stone shot, a house key pressed to her heart, lovesick (power stance). No shape repeats. None copies the orc men's walk, turn, aim, brace or lean. With the scenery hidden, they are a salvager, a bully, an idler, a critic and a bride."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--smithing-1",
+   "name": "Buy-Back Anchor Smith",
+   "twist": "a wandering shore-smith who drags up lost anchors, mends them and sells them back to the captains who lost them, and loves each captain dearly until his purse runs dry",
+   "personality": "Breezy, flattering and openly greedy; sweet to anyone with coin, gone with the tide the moment someone asks her to stay.",
+   "archetypes": [
+    "kanedere",
+    "free spirit"
+   ],
+   "changed": "",
+   "face": "a narrow, foxy orc face with pale jade-green skin, high cheekbones, heavy-lidded amber eyes, two slim tusks with one capped in gold, a small beauty mark under the left eye, and long wet copper-red hair in a loose side braid",
+   "bodyText": "slender build, very tall and long-limbed, narrow waist, lean toned arms, long bare legs, pale jade-green skin bare at the shoulders, midriff and thighs",
+   "heightCm": 182,
+   "clothes": "a sea-green silk halter top crossed firmly over the bust and knotted behind the neck, bare back and midriff, a low-slung coral wrap skirt split high on both hips over short dark fitted breeches, a belt of gold coins, gold bangles, bare feet with one gold anklet",
+   "clothingSubtype": "coin-belted shore salvager in split silks",
+   "kit": "a rusted iron boat anchor on a heavy chain, a short cross-peen hammer tucked in the coin belt",
+   "variant": "salvaged boat anchor",
+   "work": "Anchor-smith: she heats a bent anchor fluke in the forge until it glows, then hammers it straight over the anvil's horn",
+   "palette": [
+    [
+     "sea green",
+     "#2f8f83"
+    ],
+    [
+     "coral",
+     "#e8735a"
+    ],
+    [
+     "coin gold",
+     "#e0b040"
+    ]
+   ],
+   "pose": "Striding backward out of knee-deep water, her long body leaning away from the load, both hands gripping a taut chain at her hip as a rusted anchor breaks the surface behind it. One bare leg is planted, the other stepping back through the split skirt. Her face turns to the viewer with a sly, delighted smirk.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in thin fog, on the fog shore: an empty boat drifting in the shallows, an empty camp, claw marks in the sand, pale mist.",
+   "faces": [
+    "heavy-lidded amber eyes weighing up the viewer, a faint sideways smile around the gold-capped tusk",
+    "a wide, dazzling grin with one brow raised, gold tusk gleaming, chin tipped up",
+    "eyes narrowed to slits, lips pressed thin over the tusks, nostrils flared in cold offence",
+    "eyes huge, mouth fallen open, cheeks flushed dark green, wet braid slipping off her shoulder"
+   ]
+  },
+  {
+   "id": "orc-woman--smithing-2",
+   "name": "Proof-Dent Sledge Armourer",
+   "twist": "an armourer who signs every breastplate with one blow of her sledge, prefers the buyer to be wearing it at the time, and roars with pride when they get up again",
+   "personality": "Loud, fearless and gleefully cruel; she loves a good wince almost as much as she loves armour that holds.",
+   "archetypes": [
+    "sadist",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a broad, handsome orc face with deep moss-green skin, a strong square jaw, thick tusks curving up past the lip, blazing orange eyes, a notch scar through one eyebrow, and short wild black hair swept back with a crimson streak",
+   "bodyText": "curvy build, full bust, strong round hips and thick thighs with powerful smith's shoulders, deep moss-green skin bare at the midriff, one arm and the upper thighs",
+   "heightCm": 177,
+   "clothes": "a rust-red enamelled breastplate shaped to the bust and cut short above a bare midriff, one huge ridged brass pauldron on the left shoulder, the right arm bare to a studded hide glove, hip plates hanging over short black-violet hide shorts, tall red greaves over laced boots",
+   "clothingSubtype": "one-shouldered enamelled half-plate with bare midriff",
+   "kit": "a long-handled iron sledgehammer with a square brass-banded head",
+   "variant": "long-handled sledgehammer",
+   "work": "Armour-prover: she rivets a pauldron plate by plate on the stake, then strikes the finished piece and runs her thumb round the dent",
+   "palette": [
+    [
+     "rust-red enamel",
+     "#9a3220"
+    ],
+    [
+     "old brass",
+     "#c29a3c"
+    ],
+    [
+     "black violet",
+     "#2e2433"
+    ]
+   ],
+   "pose": "A low, level sledge blow at the instant of impact: feet wide, hips twisted hard, both hands on the long handle, the square iron head buried in the side of an empty breastplate that folds inward around it. Her bare arm is flexed, her hair whips across her brow, and she laughs open-mouthed toward the viewer.",
+   "shape": "side swing",
+   "setting": "At night by lamplight, rain beyond the shuttered slits, on the kneeling floor: black and ochre tiles in rings, a raised oak chair, an empty breastplate on an oak post.",
+   "faces": [
+    "chin low, orange eyes fixed on the viewer, a small expectant curl at one corner of the mouth",
+    "a huge toothy grin, tusks bared, scarred eyebrow cocked high",
+    "teeth clenched, brows slammed together, neck muscles taut, eyes burning",
+    "eyes popping, jaw dropped crooked, cheeks blazing dark green, crimson streak standing on end"
+   ]
+  },
+  {
+   "id": "orc-woman--smithing-3",
+   "name": "One-Foot Bellows Bell-Saint",
+   "twist": "a drowsy shrine bell-smith who works the bellows with one foot and leaves the rest to prayer, and whose bells have never once cracked",
+   "personality": "Placid, kind and shamelessly idle; she forgives everyone, hurries for no one and slips a saucy remark into every blessing.",
+   "archetypes": [
+    "slacker",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a soft, round-cheeked orc face with warm olive-green skin, sleepy violet eyes under long lashes, full lips over two short blunt tusks, a dab of soot on the nose, and thick cream-white hair in a loose, slipping bun",
+   "bodyText": "curvy build, full bust, soft waist, wide hips and plush thighs, warm olive-green skin bare at the shoulders, belly and legs",
+   "heightCm": 170,
+   "clothes": "a snug saffron bandeau bodice with a laced front, tiny plum hide shorts under an open waist-cloth tied at the back, a cream fleece shawl slipping off both shoulders, one plum thigh-high wool stocking and one rolled down to the ankle, soft felt shoes",
+   "clothingSubtype": "shrine-worker's bandeau and shorts with a slipping fleece shawl",
+   "kit": "a small unfinished bronze hand-bell, a slim rat-tail file, a wood-and-hide foot bellows",
+   "variant": "file and foot bellows",
+   "work": "Bell-smith: she pours molten bronze into a clay bell mould, then files the cooled rim smooth with slow, even strokes",
+   "palette": [
+    [
+     "saffron",
+     "#e2a21b"
+    ],
+    [
+     "fleece cream",
+     "#f1e6cf"
+    ],
+    [
+     "plum",
+     "#6d2e5f"
+    ]
+   ],
+   "pose": "Sitting slouched on a step, leaning back on one hip, one leg stretched down with the foot pressing a small bellows flat, the other knee bent up. She holds a little bronze bell against the raised thigh with one hand and draws a slim file along its rim with the other. Her head lolls toward the viewer with a sleepy, blissful smile.",
+   "shape": "sit",
+   "setting": "At noon, in clear cold air, on the judgement steps: steep grey-veined marble steps, an empty black throne, stone hounds, two roaring fire bowls, a small charcoal brazier.",
+   "faces": [
+    "sleepy violet eyes half open on the viewer, lips relaxed in a calm almost-smile",
+    "a slow, sly grin with dimpled cheeks, one eyelid drooping lower than the other",
+    "brows drawn level, violet eyes suddenly wide awake and stern, mouth set firm",
+    "eyes round as coins, lips in a startled O, cheeks flushed, bun tumbling down one side"
+   ]
+  },
+  {
+   "id": "orc-woman--smithing-4",
+   "name": "Reject-Mark Axe Smith",
+   "twist": "a solitary axe-smith who punches a mark of shame into every bad blade she is shown, the captain's included, and leaves a better one on the owner's doorstep before dawn",
+   "personality": "Curt, prickly and painfully honest; crowds make her miserable, and being caught doing a kindness makes her worse.",
+   "archetypes": [
+    "blunt",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a long, severe orc face with cool grey-green skin, a straight narrow nose, thin dark brows, pale ice-grey eyes, two neat, pointed tusks, freckles of old spark burns on one cheek, and straight black hair cut to the jaw with a blunt fringe",
+   "bodyText": "slender build, very tall and rangy, small bust, long neck, narrow hips, wiry forearms, cool grey-green skin showing at the throat, collarbones and forearms",
+   "heightCm": 185,
+   "clothes": "a fitted pine-green wool work jacket, double-buttoned with horn buttons and open at the collar, sleeves rolled above the elbow, a wide mustard sash wound at the waist, slim ash-grey wool breeches, tall laced felt boots, a plain mustard scarf",
+   "clothingSubtype": "plain forester's forge uniform, trim and buttoned",
+   "kit": "a bare flawed axe head, a steel marking punch, a small ball-faced hammer, a roll of punches on the belt",
+   "variant": "marking punch and hammer",
+   "work": "Axe-smith: she folds hot iron round a steel bit to weld an axe head, then grinds the edge and squints along it for flaws",
+   "palette": [
+    [
+     "pine green",
+     "#2f4a3a"
+    ],
+    [
+     "mustard",
+     "#c98f1e"
+    ],
+    [
+     "wood-ash grey",
+     "#b8b4a8"
+    ]
+   ],
+   "pose": "Down on one knee, long back bent over a chipped axe head lying on a low stump. Her left hand holds a steel punch upright on the metal, her right holds a small hammer a hand's width above it, elbow tucked close. Snow dusts her black fringe. She looks up at the viewer from under it with a flat, disgusted scowl.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in light snowfall, on the cedar charcoal road: old cedar trunks, black charcoal baskets, plain vermilion kiln tags, a low cedar stump.",
+   "faces": [
+    "flat ice-grey stare from under the blunt fringe, mouth a straight unimpressed line",
+    "a rare, crooked grin showing one pointed tusk, eyes bright with smug certainty",
+    "brows knotted, lip curled off the tusks, pale eyes drilling into the viewer",
+    "eyes stretched wide, scarf pulled crooked at the chin, whole face burning dark green, mouth wobbling"
+   ]
+  },
+  {
+   "id": "orc-woman--smithing-5",
+   "name": "Front-Door Key Forge-Mother",
+   "twist": "a scarred siege-forge master who has bullied forty apprentices into fine smiths, and who forges the front-door key to a shared house for anyone who smiles at her twice",
+   "personality": "Gruff, patient and unbreakable at the anvil; helplessly romantic away from it, with the curtains already chosen.",
+   "archetypes": [
+    "old hand",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a mature, striking orc face with rich emerald-green skin, strong cheekbones, fine lines at warm brown eyes, full dark lips over two heavy tusks, one chipped, an old burn scar along the jaw, and thick iron-grey hair in a high tail with a wild rose tucked in it",
+   "bodyText": "voluptuous build, very full bust, cinched waist, broad hips and heavy strong thighs, muscular scarred forearms, rich emerald-green skin bare at the shoulders, arms and deep neckline",
+   "heightCm": 184,
+   "clothes": "a skintight oxblood hide bodice laced up the front with a deep neckline and bare shoulders, skintight dark teal hide breeches laced down the outer thighs with slivers of skin between the cords, a rose-pink silk kerchief tied at the throat, elbow-long scorched forge gloves, heavy buckled knee boots",
+   "clothingSubtype": "laced hide bodice and breeches of a veteran forge-master",
+   "kit": "a large ornate iron house key with a rose-shaped bow, a straight-peen forging hammer",
+   "variant": "straight-peen hammer, wrought key",
+   "work": "Master smith and teacher: she draws a glowing bar out into a key shank with quick hammer blows, then taps a pupil's wrist into the right angle",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1f2a"
+    ],
+    [
+     "rose pink",
+     "#e58a9b"
+    ],
+    [
+     "dark teal",
+     "#1f4b52"
+    ]
+   ],
+   "pose": "Standing tall with one boot up on a round stone shot, hips cocked and back proudly arched. One gloved hand presses a big rose-headed iron key to her heart; the other rests a forging hammer head-down on her raised thigh. Rain beads on her bare shoulders. She gazes at the viewer with soft, shining, utterly smitten eyes.",
+   "shape": "power stance",
+   "setting": "In the morning, in light rain, at the siege ruins: a shattered purple-brown brick wall with a vast breach, a burnt siege tower, wild roses, a round stone shot.",
+   "faces": [
+    "steady warm brown eyes, chin level, a patient, knowing half-smile over the chipped tusk",
+    "a broad, proud grin, eyes crinkled at the corners, rose bright in her grey hair",
+    "a teacher's thunderous glare, brows low, jaw jutting, burn scar pulled tight",
+    "eyes sparkling wide, lips parted in a gasp, cheeks flushed deep green, rose sliding loose from her hair"
+   ]
+  }
+ ],
+ "tokens": 8236,
+ "secs": 75
+}

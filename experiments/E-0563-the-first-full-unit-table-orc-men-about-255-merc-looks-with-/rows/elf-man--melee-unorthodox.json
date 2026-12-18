@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "elf-man--melee-unorthodox-1",
+   "name": "Coin-Studded Plaster-Arm Surgeon",
+   "twist": "a surgeon who sets his own healthy arm in rock-hard plaster before every battle, bills by the bone he breaks and again to mend it, and swears it is only business while roaring in ahead of everyone",
+   "personality": "dry and mercenary about every fee, then red-hot and reckless the moment a patient of his is threatened",
+   "archetypes": [
+    "heartless sellsword",
+    "hot-blooded"
+   ],
+   "changed": "",
+   "face": "a round, full-cheeked elf face with long pointed ears, fair ruddy skin, a short snub nose, thick copper brows, sharp amber eyes and cropped copper-red hair swept up in front",
+   "bodyText": "chubby: a big soft belly, full cheeks, heavy round arms and thick thighs, little visible muscle; his left forearm bare",
+   "heightCm": 173,
+   "clothes": "a close-buttoned oxblood hospital-order tunic with a high collar, stretched tight over his round belly, its right sleeve cut away at the shoulder and its left rolled to the elbow; snug mustard wool breeches, a wide bandage-roll belt, black knee boots",
+   "clothingSubtype": "body-hugging field surgeon's uniform",
+   "kit": "a thick bone-white plaster cast banded with iron from the knuckles to above the elbow of his right arm, silver coins pressed into the plaster; a small bonesetter's satchel on his belt",
+   "variant": "iron-banded plaster cast",
+   "work": "Doctor: winds wet plaster bandage round a splinted leg, then smooths it with his palm and presses a paid coin into it",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1423"
+    ],
+    [
+     "plaster white",
+     "#e9e2d0"
+    ],
+    [
+     "mustard",
+     "#c99a1e"
+    ]
+   ],
+   "pose": "Feet planted wide and belly turning with the blow, he whips his plastered right arm across at chest height in a level backhand, the coin-studded cast leading. His left hand is flung back, open-fingered, for balance. Copper brows slammed down, teeth bared in a fierce, burning shout.",
+   "shape": "side swing",
+   "setting": "At dusk, in a snowstorm, in the snow court: deep snow, paths dug like trenches, snow-capped lion statues, a red sled, icicles long as spears.",
+   "faces": [
+    "flat, appraising stare, one copper brow slightly raised, lips pressed in a businesslike line",
+    "broad confident grin that bunches his full cheeks, amber eyes glittering",
+    "brows slammed down, teeth bared, cheeks burning red with temper",
+    "eyes popped wide, mouth a small round gap, ears shot straight up, blush to the collar"
+   ]
+  },
+  {
+   "id": "elf-man--melee-unorthodox-2",
+   "name": "Lazy-Tongs Prankster Heir",
+   "twist": "a toy-mad heir too pampered to walk up to his enemies, who punches them from across the yard with a carved wooden fist on folding brass tongs, and carves a new rude hand for every joke",
+   "personality": "sunny, spoiled and unstoppable with puns, honestly puzzled when anybody fails to laugh",
+   "archetypes": [
+    "joker",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a handsome elf face with long pointed ears hung with coral drops, warm golden skin, a straight nose, deep laugh dimples, bright turquoise eyes and long wavy golden hair tied in a loose side tail",
+   "bodyText": "hunk: broad shoulders, a full chest, defined abs showing through the tight lacing, strong thighs; a deep open strip of bare chest",
+   "heightCm": 185,
+   "clothes": "a skintight turquoise hide doublet laced open from collar to navel, with short puffed coral sleeves; skintight coral-and-cream diamond-patterned hose laced at the hips, cream kid boots with turned-down cuffs and a thin gold belt",
+   "clothingSubtype": "skintight harlequin finery",
+   "kit": "a folding lattice of brass lazy-tongs with two ring handles and a big carved wooden fist painted coral at its far end; a small carving knife in a belt sheath",
+   "variant": "lazy-tongs wooden fist",
+   "work": "Artistry: shaves curls from a carved wooden hand, then paints its knuckles with a fine brush",
+   "palette": [
+    [
+     "turquoise",
+     "#1fa3a0"
+    ],
+    [
+     "coral",
+     "#f0604d"
+    ],
+    [
+     "pale gold",
+     "#f2d38b"
+    ]
+   ],
+   "pose": "In a showy deep lunge, front knee bent and back leg stretched long, he clamps the two ring handles together, one in each hand, at chest height, and the brass lattice stands fully extended before him with the coral wooden fist at its tip. Head tipped back, dimpled, he laughs open-mouthed.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in snowfall, at the sealed gate: a great mountain door, scorch marks, broken brass guardians lying in the snow.",
+   "faces": [
+    "easy, expectant half-smile, brows lifted as if waiting for the laugh",
+    "huge dimpled grin, one turquoise eye winking",
+    "pampered scowl, chin up, lips pushed into an offended pout",
+    "jaw dropped, eyes round, ears drooping, golden hair fallen across his nose"
+   ]
+  },
+  {
+   "id": "elf-man--melee-unorthodox-3",
+   "name": "Iron-Book Otter Shelterer",
+   "twist": "a battle-scholar who swings a chained iron-bound book, finds every day without a fight unbearably dull, and will lie in the rain for hours without explanation so that a sleeping otter stays dry",
+   "personality": "blunt, unreadable and bored by peace, with kindnesses he refuses to discuss",
+   "archetypes": [
+    "blood knight",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a narrow, fine-boned elf face with long pointed ears, pale cool skin, a long straight nose, heavy-lidded grey-violet eyes, a small scar through the lower lip and wet chin-length silver hair",
+   "bodyText": "slender: long lean limbs, narrow waist, a smooth flat chest and light wiry muscle; chest, stomach, shoulders and one long thigh bare",
+   "heightCm": 180,
+   "clothes": "an ink-violet silk robe slipped off both shoulders and open to the waist, held by a wide moss-green sash; a side slit bares one leg to the hip over short dark under-breeches; silver cuffs on the upper arms, bare feet in strapped sandals",
+   "clothingSubtype": "revealing open scholar's robe",
+   "kit": "a heavy book with blank iron covers and spiked corners on a length of silver chain; a small brown otter as companion",
+   "variant": "chained iron-bound book",
+   "work": "Lore: turns a brittle page with a bone slip, then copies a battle plan in ink on fresh vellum",
+   "palette": [
+    [
+     "ink violet",
+     "#35245c"
+    ],
+    [
+     "wet silver",
+     "#a9b7c0"
+    ],
+    [
+     "moss green",
+     "#6f8a3a"
+    ]
+   ],
+   "pose": "Stretched on his side, propped on his right elbow with his cheek on his right fist, one bare leg bent over the other. His left hand holds the open iron book spine-up like a little roof over the otter curled asleep against his stomach. Rain runs down his own bare shoulder; his face is perfectly blank.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in rain, at the silver weir mills: timber mills over a low weir, silver salmon badges, red weir bolts. Flour sacks beneath him.",
+   "faces": [
+    "heavy-lidded, blank stare, wet silver hair against one cheek",
+    "the thinnest sharp grin, eyes suddenly bright with the hope of a fight",
+    "cold, level glare, brows barely lowered, jaw set",
+    "eyes a fraction too wide, lips parted, ear tips bright pink in a still-blank face"
+   ]
+  },
+  {
+   "id": "elf-man--melee-unorthodox-4",
+   "name": "Self-Sealed Gate-Key Phantom",
+   "twist": "a brilliant lock-thief who stole a fortress's giant gate key, wears padlocks across his chest to seal his terrible power, and truly has planned every fight nine moves ahead",
+   "personality": "grandiose, caped and utterly sincere, with a quick exact mind that makes the nonsense come true",
+   "archetypes": [
+    "chuunibyou",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a sharp, elegant elf face with long pointed ears, porcelain skin, a pointed chin, arched black brows, vivid magenta eyes and shoulder-length black hair with one white forelock",
+   "bodyText": "slender: a long graceful frame, narrow hips, lithe legs and a trim waist; his throat and upper chest bare",
+   "heightCm": 182,
+   "clothes": "a fitted black lancer's jacket with a broad magenta plastron front unbuttoned to the breastbone, brass epaulettes and tall collar; tight white riding breeches, black thigh-high boots, one black glove on the left hand and a short magenta-lined cape",
+   "clothingSubtype": "theatrical lancer's dress uniform",
+   "kit": "an arm-long iron gate key with a ringed bow and heavy square teeth; a thin brass chain of small padlocks worn slantwise across his chest",
+   "variant": "giant iron gate key",
+   "work": "Roguery: eases two picks into a strongbox lock with an ear to the lid, then lifts the freed shackle away with a bow",
+   "palette": [
+    [
+     "raven black",
+     "#17151c"
+    ],
+    [
+     "magenta",
+     "#b0186a"
+    ],
+    [
+     "old brass",
+     "#c9a03c"
+    ]
+   ],
+   "pose": "Caught high in a forward spring, front knee drawn up and back leg trailing straight, he drives the giant iron key point-first ahead of him in his right hand, its square teeth foremost. His gloved left hand is spread dramatically before half his face, one magenta eye blazing between the fingers, cape flared behind.",
+   "shape": "leap",
+   "setting": "On a clear night, by firelight, in the boulder hearth: a round hall, one colossal boulder fireplace, kettles on swinging arms, sheepskins, a ring of riding boots.",
+   "faces": [
+    "chin lowered, mysterious half-lidded gaze through the white forelock",
+    "triumphant slanted smirk, one arched brow high, magenta eyes alight",
+    "blazing glare, teeth clenched, forelock blown across one eye",
+    "mask of mystery gone: wavering mouth, huge eyes, scarlet cheeks, ears pinned down"
+   ]
+  },
+  {
+   "id": "elf-man--melee-unorthodox-5",
+   "name": "Gong-Beating Bluster Captain",
+   "twist": "a watch captain who roars at his recruits, showers every superior with compliments, and fights with a war gong so thunderous that no enemy has yet come close enough to see his knees shaking",
+   "personality": "all bark to those below and all honey to those above, terrified of both and of bats",
+   "archetypes": [
+    "flatterer",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a square-jawed, good-looking elf face with long pointed ears, light tan skin, a strong nose, a cleft chin, anxious pale-blue eyes and neat sandy-brown hair combed back, one lock loose",
+   "bodyText": "hunk: wide shoulders, a deep chest, hard flat stomach and strong bare forearms, held stiffly puffed up",
+   "heightCm": 178,
+   "clothes": "a plain sky-blue wool watch tunic, belted snugly at the waist, its sleeves rolled above the elbows and its collar open; a brown hide shoulder-belt, straight brown wool trousers tucked into scuffed, well-brushed boots",
+   "clothingSubtype": "plain watch captain's uniform",
+   "kit": "a shield-wide hammered bronze war gong on a rope grip and a stout felt-headed mallet",
+   "variant": "bronze war gong",
+   "work": "Leadership: paces the line of the watch with the gong at his side, then draws back the mallet to call the next man forward",
+   "palette": [
+    [
+     "watch sky-blue",
+     "#8fb8d8"
+    ],
+    [
+     "saddle brown",
+     "#7a4f2c"
+    ],
+    [
+     "hammered bronze",
+     "#c08a3e"
+    ]
+   ],
+   "pose": "Mid-parade step, one knee lifted smartly and chest puffed out, he carries the bronze gong by its rope grip in his left fist, arm held stiffly out to the side. His right hand draws the felt mallet back, ready to strike. His jaw juts in a fierce commander's scowl, but sweat beads his brow and his eyes are nervously wide.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in thin fog, in the night tunnel: curving plum brick, clusters of hanging bats, barred alcoves, glowing mushrooms, dim blue lanterns.",
+   "faces": [
+    "stiff official frown, chin high, one bead of sweat at the temple",
+    "gleaming, over-eager grin, brows raised in admiration",
+    "bellowing scowl, jaw thrust out, neck cords tight, eyes a touch uncertain",
+    "bluff collapsed: wobbling lip, watering eyes, ears flat, hair sprung loose"
+   ]
+  },
+  {
+   "id": "elf-man--melee-unorthodox-6",
+   "name": "Bed-Warmer Ember Alchemist",
+   "twist": "the company's steadiest alchemist, who brewed a coal that never goes out, warms every comrade's bedroll with it each night in the snow, flattens night raiders with the same copper pan, and loudly offers to do the warming in person",
+   "personality": "calm, capable and always there, frank about his appetites and cheerful when told no",
+   "archetypes": [
+    "the reliable one",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a broad, warm elf face with long pointed ears, rosy tan skin always flushed across the cheeks and nose, full lips, a soft double chin, sleepy dark-green eyes and thick curly chestnut hair to the jaw",
+   "bodyText": "chubby: a big soft belly, full cheeks, a plump soft chest and heavy thighs, little visible muscle; chest, belly, arms and thighs bare and flushed from the warmth",
+   "heightCm": 175,
+   "clothes": "a tiny pine-green vest edged in white fur, hanging open off his bare chest and belly; a snug tomato-red hide loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; thick green wool thigh-stockings and fur-topped boots",
+   "clothingSubtype": "skimpy fur-trimmed winter wear",
+   "kit": "a long-handled copper bed-warming pan with a pierced round lid, orange embers glowing inside",
+   "variant": "copper bed-warming pan",
+   "work": "Alchemy: drips amber salts onto a coal with a glass rod, then shuts the pan lid and turns it slowly as the glow deepens",
+   "palette": [
+    [
+     "tomato red",
+     "#c8321e"
+    ],
+    [
+     "bright copper",
+     "#c9713c"
+    ],
+    [
+     "pine green",
+     "#1f4a3a"
+    ]
+   ],
+   "pose": "Sitting back comfortably with his knees apart and soft belly at ease, he steadies the upright wooden handle of the bed-warmer in his left hand, its glowing copper pan resting on the ground beside his boot. His right palm pats the empty space next to him. Cheeks flushed, he gives a slow, inviting, lopsided smile.",
+   "shape": "sit",
+   "setting": "At noon, in snowfall, in the empty pass: an empty camp, claw marks, tracks in the snow that end, thin mist. A rolled-out sheepskin beneath him.",
+   "faces": [
+    "flushed cheeks, sleepy steady gaze, a small easy smile",
+    "flushed and beaming, lower lip caught in his teeth, one brow raised",
+    "flushed dark, brows low, mouth firm, a calm and immovable glare",
+    "flushed crimson to the ear tips, eyes round, lips puckered in startled delight"
+   ]
+  }
+ ],
+ "tokens": 10223,
+ "secs": 92
+}

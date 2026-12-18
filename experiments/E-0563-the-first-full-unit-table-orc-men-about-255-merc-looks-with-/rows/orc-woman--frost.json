@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 crouched hugging a coin-filled ice block (kneel or crouch); 2 a cooper rolling a frosted cask on its rim (haul carry or drag); 3 lounging against a root, reading a page frozen in an ice pane (lean); 4 a fiddler slashing low with an ice-edged bow (side swing); 5 a self-crowned empress raising ice spikes with an open palm (cast or channel); 6 a coin-flipping crusader springing with an ice-sheathed sword (leap). No shape repeats, none is near its table cap, and none is used by the orc men of this job. With the scenery hidden they still read as miser, craftswoman, reader, duellist, tyrant and zealot."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--frost-1",
+   "name": "Frozen-Wages Ice Porter",
+   "twist": "a simple, wire-strong ice porter who freezes every coin she earns into one big block so nobody can steal it, adores whoever adds to it, and has never worked out how to spend any",
+   "personality": "Sweet, slow and obedient, openly fonder of anyone with a full purse; solves every problem by lifting it or hitting it.",
+   "archetypes": [
+    "dumb muscle",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a long orc face with smooth sage-green skin, short blunt lower tusks, a broad flat nose, sleepy amber eyes under thick straight brows, a dusting of darker green freckles, copper-red hair in one thick rope braid",
+   "bodyText": "slender build, tall and long-legged, a narrow waist, small firm bust, wiry corded forearms, sage-green skin showing at the forearms, throat and collarbones",
+   "heightCm": 181,
+   "clothes": "a porter's plain uniform: a short rust-orange wool jacket with horn buttons, sleeves rolled above the elbow and collar open, over an oatmeal linen shirt, straight dark pine wool trousers tucked into scuffed knee boots, a wide hide hauling belt, thick knitted fingerless mitts",
+   "clothingSubtype": "plain porter's livery",
+   "kit": "a clear ice block the size of a bread oven's door with gold and silver coins frozen inside, a long-toothed ice saw with a wooden handle hung at her belt, a coil of hauling rope",
+   "variant": "long-toothed ice saw",
+   "work": "Survival: sawing blocks from a frozen lake; hauling them up the bank on a rope",
+   "palette": [
+    [
+     "rust orange",
+     "#b5562a"
+    ],
+    [
+     "oatmeal",
+     "#d9c7a3"
+    ],
+    [
+     "dark pine",
+     "#23443a"
+    ]
+   ],
+   "pose": "Squatting low on her heels, knees wide, both arms wrapped around the coin-filled ice block standing between her boots, her cheek squashed against its top. Her mitted fingers lock together across its front, the ice saw hangs from her belt, her braid falls over one shoulder, and she smiles dreamily toward the viewer.",
+   "shape": "kneel or crouch",
+   "setting": "At night, in snowfall, in the volcano's caldera: rivers of fire, hellfire braziers, hanging chains, charred ground.",
+   "faces": [
+    "sleepy amber eyes on the viewer, lips slightly parted over blunt tusks, mild and blank",
+    "a huge pleased grin, tusks showing, cheeks bunched, eyes bright with greed and affection",
+    "thick brows pushed down hard, jaw thrust forward, nostrils wide, a stubborn glare",
+    "eyes popped round, mouth hanging open, both brows shot up, cheeks darkening green"
+   ]
+  },
+  {
+   "id": "orc-woman--frost-2",
+   "name": "Dry-Witted Frost Cooper",
+   "twist": "a towering cooper who builds casks that stay frozen for a month, gives the best of them away to keep the infirmary's medicine cold, and denies any kindness in the flattest voice in the company",
+   "personality": "Endlessly forgiving and gentle behind a dry one-liner; immovable once she has decided somebody is hers to look after.",
+   "archetypes": [
+    "sweetheart",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a round, full-cheeked orc face with warm moss-green skin, small neat tusks, heavy-lidded hazel eyes, a soft wide nose, a beauty mark under the left eye, black hair pinned in a loose bun with a wooden peg",
+   "bodyText": "thick build, very tall, broad soft hips, heavy strong thighs, a full bust, solid rounded arms, a soft waist; moss-green skin showing only at face, neck and hands",
+   "heightCm": 186,
+   "clothes": "a plum wool kirtle cut close over bust, waist and hips, laced down both sides, with long tight sleeves and a high neck, the skirt split at the sides over thick walnut-brown wool hose, a short butter-yellow canvas tool apron, sturdy buckled ankle boots",
+   "clothingSubtype": "close-laced artisan's kirtle",
+   "kit": "a large oak cask with iron hoops rimed in white frost, a short-handled cooper's adze with an ice-coated blade tucked in her apron belt, a wooden hoop driver",
+   "variant": "frosted cooper's adze",
+   "work": "Crafting: hammering iron hoops down over oak staves; smoothing the inside of a cask with the adze",
+   "palette": [
+    [
+     "plum",
+     "#6b2f5c"
+    ],
+    [
+     "butter yellow",
+     "#e8c866"
+    ],
+    [
+     "walnut brown",
+     "#5a3d28"
+    ]
+   ],
+   "pose": "Rolling the big frosted cask along on its tilted bottom rim, her hips and weight leaned into it, back leg pushing straight. Her right hand grips the top edge, her left palm spreads flat on the bulging staves, white frost spreading under her fingers. She looks over the cask with one eyebrow raised, utterly unimpressed.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in rain, in the flag hall: sixty bright flags in two tilted rows, a mirror-black floor, gilt chairs along the walls.",
+   "faces": [
+    "heavy-lidded hazel eyes level on the viewer, mouth a flat patient line",
+    "a slow lopsided grin, one brow raised, cheeks dimpled, eyes warm",
+    "lids narrowed, jaw set, tusks bared a little, a quiet immovable glare",
+    "eyes wide, lips pressed into a wobbling line, cheeks flushed dark, hair peg slipping loose"
+   ]
+  },
+  {
+   "id": "orc-woman--frost-3",
+   "name": "Burnt-Library Page Keeper",
+   "twist": "a silent lore-keeper who burned her own order's library to keep her patrol alive through one winter, would do it again, and carries the last pages sealed in panes of ice",
+   "personality": "Cold-headed, sparing with words and free of regret; watches over sleeping comrades without ever mentioning it.",
+   "archetypes": [
+    "ruthless pragmatist",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a strong square-jawed orc face with deep grey-green skin, long slim tusks capped in silver, pale grey eyes, a straight nose, a thin burn scar along the right cheekbone, ash-white hair cropped close at the sides and swept back on top",
+   "bodyText": "thick build, tall, powerful thighs and wide hips, a heavy bust, a firm thick waist and strong shoulders; grey-green skin showing at the bare shoulders, upper back and through the side lacing",
+   "heightCm": 181,
+   "clothes": "a skintight charcoal-black laced hide bodice with a high throat and bare shoulders, crimson cord lacing open over the skin down both flanks, fitted charcoal hide breeches laced along the outer thighs, long bone-white linen arm wraps, tall soft boots, a crimson sash knotted at the hip",
+   "clothingSubtype": "skintight laced hide",
+   "kit": "a thin clear pane of ice with a scorched brown page frozen inside, a flat hide case of more ice panes at her hip, a shoulder-high dark wood stave tipped with a blade of ice",
+   "variant": "ice-tipped stave",
+   "work": "Lore: laying a brittle page flat and breathing ice over it; sliding the finished pane into its case",
+   "palette": [
+    [
+     "charcoal black",
+     "#26262b"
+    ],
+    [
+     "crimson",
+     "#a3192e"
+    ],
+    [
+     "bone white",
+     "#e6dfce"
+    ]
+   ],
+   "pose": "Leaning back on one shoulder, hips jutting forward, one ankle crossed over the other. Her raised right hand holds the ice pane by its edges just beside her face, the scorched page clear inside it. Her left arm hugs the upright stave loosely to her side. Her pale eyes slide past the pane toward the viewer, calm and watchful.",
+   "shape": "lean",
+   "setting": "In the morning, in drifting dust, in the milkroot undergarden: an enormous white taproot, silver moss, living wicker gates, cream bark cups.",
+   "faces": [
+    "pale grey eyes steady on the viewer, mouth closed, face still",
+    "a small confident grin at one corner of the mouth, silver tusk caps catching, eyes softened",
+    "chin lowered, brows drawn tight, lips curled off the tusks, a freezing stare",
+    "eyes wide, brows uneven, mouth open on one side, a dark flush climbing both cheeks"
+   ]
+  },
+  {
+   "id": "orc-woman--frost-4",
+   "name": "Poison-Checking Ice Fiddler",
+   "twist": "a jumpy duelling fiddler who tests every string, cup and compliment for poison, and is only ever truly at ease when somebody is openly trying to kill her",
+   "personality": "Twitchy, suspicious and sleepless in peacetime; blissful, graceful and frightening the moment steel is drawn.",
+   "archetypes": [
+    "paranoid",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a narrow, sharp-chinned orc face with pale jade skin, thin upswept tusks, large restless yellow eyes with dark rings beneath, a pointed nose, a notched left ear, glossy dark-brown hair in a low ribboned tail with loose strands across the brow",
+   "bodyText": "slender build, lithe, long neck, narrow waist, slim hips, modest bust and lean dancer's legs; pale jade skin showing at the face, throat and hands",
+   "heightCm": 173,
+   "clothes": "a wine-red regimental musician's tailcoat fitted tight to the waist, double rows of brass buttons, ivory braid across the chest, a high ivory neckcloth, close-fitted ivory wool breeches, black knee boots with brass buckles",
+   "clothingSubtype": "fitted military bandswoman's uniform",
+   "kit": "a dark varnished fiddle, a long fiddle bow edged along its whole length with a thin blade of ice, a small silver tasting spoon on a cord at her belt",
+   "variant": "ice-edged fiddle bow",
+   "work": "Artistry: drawing the bow across the strings; tightening a peg with an ear bent to the fiddle",
+   "palette": [
+    [
+     "wine red",
+     "#7a1f33"
+    ],
+    [
+     "ivory",
+     "#f0e6d0"
+    ],
+    [
+     "brass",
+     "#b98b3a"
+    ]
+   ],
+   "pose": "Caught at the end of a low flat slash, front knee bent deep, back leg stretched out, coat-tails flying. Her right arm reaches fully across and out, the ice-edged bow level at hip height with a thin arc of frost behind it. Her left hand holds the fiddle by its neck, tucked safely behind her back. Her eyes blaze and she grins.",
+   "shape": "side swing",
+   "setting": "At noon, in cold air, in the courtroom: black oak panelling, an iron-barred dock, a high judge's bench, huge gold scales.",
+   "faces": [
+    "large yellow eyes fixed warily on the viewer, lips tight, head drawn back a little",
+    "a wild delighted grin, thin tusks showing, eyes blazing, loose strands over the brow",
+    "eyes narrowed to slits, teeth clenched, nose wrinkled in open accusation",
+    "eyes huge, pupils tiny, mouth a crooked wobble, hair sticking out, cheeks flushed"
+   ]
+  },
+  {
+   "id": "orc-woman--frost-5",
+   "name": "Self-Crowned Winter Empress",
+   "twist": "a pampered smith who proclaims herself Empress of the Endless Winter, hammers herself a new crown whenever someone forgets to bow, and secretly thaws the water bowls of the camp cats",
+   "personality": "Demanding, theatrical and sure of her throne; cackles at her own threats and goes soft the instant she thinks nobody is looking.",
+   "archetypes": [
+    "himedere",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a heart-shaped orc face with bright emerald-green skin, small gold-ringed tusks, violet eyes lined in dark kohl, arched haughty brows, full lips painted deep purple, long wavy silver-lilac hair to the waist",
+   "bodyText": "curvy build, full bust, a nipped waist, round hips and soft strong thighs, toned smith's arms; emerald-green skin bare at the shoulders, cleavage, midriff and both thighs",
+   "heightCm": 174,
+   "clothes": "a structured royal-violet velvet bodice with a deep neckline edged in hammered gold, bare midriff, fitted violet velvet shorts under an open-fronted floor-length skirt of pale ice-blue silk hung from a gold plate belt, one spiked gold pauldron, gold-buckled thigh boots",
+   "clothingSubtype": "revealing tyrant-queen regalia",
+   "kit": "a tall spiked crown of hammered gold, a short iron sceptre topped with a jagged ice crystal, smith's tongs hung on the plate belt",
+   "variant": "ice-crystal iron sceptre",
+   "work": "Smithing: turning a glowing gold band with the tongs; tapping crown spikes to a point on the anvil's horn",
+   "palette": [
+    [
+     "royal violet",
+     "#5b2a9d"
+    ],
+    [
+     "hammered gold",
+     "#d9a521"
+    ],
+    [
+     "pale ice blue",
+     "#bfe3ee"
+    ]
+   ],
+   "pose": "Standing tall with her weight on one hip, right arm stretched forward, palm up and fingers curled as if lifting. A crescent of jagged ice spikes thrusts up from the ground in front of her. Her left hand holds the sceptre out wide at waist height. Her chin is high, crown tilted, mouth open in a villain's laugh.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in a storm, in the silver weir mills: low timber mills, churning weir water, red weir bolts, cast silver salmon badges.",
+   "faces": [
+    "chin raised, violet eyes half-lidded down at the viewer, purple lips pursed",
+    "a wide wicked grin, gold-ringed tusks showing, one brow arched high",
+    "brows slashed down, teeth bared, crown tipped forward, eyes burning with outrage",
+    "crown slipping over one eye, mouth a wobbling oval, cheeks flushed dark green"
+   ]
+  },
+  {
+   "id": "orc-woman--frost-6",
+   "name": "Loaded-Coin Frost Crusader",
+   "twist": "a frost-saint's crusader who lets a holy coin choose whether she charges, swears the saint decides every toss, and shaved the coin herself so it always says yes",
+   "personality": "Fervent, fearless and crooked; truly believes in her saint, and believes just as truly in helping the odds along.",
+   "archetypes": [
+    "crusader",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a bold, broad-cheeked orc face with dusky teal-green skin, strong curved tusks, the left one chipped, sky-blue eyes, a once-broken nose, a white painted stripe across the nose and cheeks, short tousled strawberry-blonde hair",
+   "bodyText": "curvy build, tall, full bust, defined waist, wide hips, big muscular thighs and firm abs; dusky teal-green skin bare at the midriff, upper arms and thighs",
+   "heightCm": 182,
+   "clothes": "a cropped polished silver breastplate ending under the bust, a short cobalt-blue half-cape pinned at the left shoulder, low-slung cobalt cloth shorts cut high on the thigh, a narrow coral-red sash belt, steel gauntlets, silver knee-high greaves",
+   "clothingSubtype": "skimpy crusader half-armour",
+   "kit": "a straight cross-hilted longsword whose blade is sheathed in clear ice, a large worn silver coin on a neck chain, a set of lockpicks tucked in the sash",
+   "variant": "ice-sheathed longsword",
+   "work": "Roguery: feeling a lock's pins with a pick; palming a coin across her knuckles",
+   "palette": [
+    [
+     "cobalt blue",
+     "#1f4fb0"
+    ],
+    [
+     "coral red",
+     "#e8604c"
+    ],
+    [
+     "polished silver",
+     "#c9ced6"
+    ]
+   ],
+   "pose": "In mid-air, whole body clear, front knee driven high and back leg trailing straight. Both gauntleted hands grip the longsword low beside her right hip, the ice-sheathed blade angled forward and up. Frost streams from its edge, the silver coin swings out on its chain, her half-cape snaps behind her, and she shouts with a fearless grin.",
+   "shape": "leap",
+   "setting": "At dusk, in rain, in the long ward: whitewashed walls, tall arched windows, white beds with blue blankets, folding linen screens, small brass bells.",
+   "faces": [
+    "sky-blue eyes direct on the viewer, chin up, lips closed over the chipped tusk",
+    "a broad daring grin, chipped tusk showing, one eye narrowed in a half wink",
+    "brows low, jaw clenched, painted stripe creased, eyes hard with conviction",
+    "eyes bulging, a guilty crooked grimace, brows high, cheeks flushed under the white paint"
+   ]
+  }
+ ],
+ "tokens": 9074,
+ "secs": 83
+}

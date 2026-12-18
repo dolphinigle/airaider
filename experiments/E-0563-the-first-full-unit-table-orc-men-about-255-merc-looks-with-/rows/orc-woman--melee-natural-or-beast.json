@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 hare: two-footed flying kick, dreamy smile (leap). 2 boar: flat on her belly, glowering at a tiny phial (recline or lie). 3 wolf: level backhand claw rake, cold and businesslike (side swing). 4 stag: on one knee with a laurel crown, rehearsing an oath (kneel or crouch). 5 snow leopard: claw lunge while flicking her hair (thrust or lunge). 6 badger: back wedged under a slab, setting a pit prop (brace or block). All six shapes differ, none is near its cap, and there is no overhead. No beast repeats the orc men's ram, bear, bull, tiger, crocodile or pangolin. With the scenery hidden: a daydreamer's kick, a sulk, an execution, a vow, a vain duel, a calm rescue dig."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--melee-natural-or-beast-1",
+   "name": "Moon-Hare Fresco Kicker",
+   "twist": "a prim guild fresco painter who insists the moon is a hare that owes her money, kicks like one to prove it, and hides a sketchbook of handsome bathers behind her saints",
+   "personality": "Airy, polite and baffling, with sudden flashes of genius and a blush she blames on the weather",
+   "archetypes": [
+    "cloudcuckoolander",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a heart-shaped orc face with soft sage-green skin, wide-set amber eyes, a short upturned nose, small neat tusks, a dab of coral paint on one cheekbone, fluffy cream-blonde hair in two long low tails",
+   "bodyText": "a curvy adult build with a full bust, a nipped waist, wide hips and powerful rounded kicker's thighs, sage-green skin showing at the throat, hands and knees",
+   "heightCm": 169,
+   "clothes": "a painters' guild uniform: a waist-length coral wool jacket with a double row of cream buttons, tailored close over the bust, a small cream neckcloth, tight high-waisted pistachio breeches ending above the bare knees, and tall cream boots with bronze-plated heels",
+   "clothingSubtype": "guild painter's fitted uniform",
+   "kit": "bronze-plated kicking boots, a small sketchbook strapped shut on her belt, two paintbrushes tucked in her hair; her beast form, a huge tawny long-eared hare with bronze-tipped hind claws",
+   "variant": "hare beast form",
+   "work": "Artistry: sweeping wet plaster smooth with a wide trowel; dabbing pigment onto a wall with a long brush",
+   "palette": [
+    [
+     "coral",
+     "#ee7058"
+    ],
+    [
+     "pistachio",
+     "#a9c47f"
+    ],
+    [
+     "cream",
+     "#f5ead0"
+    ]
+   ],
+   "pose": "High in a flying two-footed kick, body stretched almost level, both bronze heels driven forward together, one arm flung back for balance, the other hand clamping the sketchbook to her belt. She smiles dreamily. Behind her the huge tawny hare leaps in the same line, hind feet thrust out.",
+   "shape": "leap",
+   "setting": "At dusk, in blowing dust, in trenches through a fallen city: broken columns, rows of tents, a timber palisade, company banners.",
+   "faces": [
+    "dreamy half-smile, head tilted, amber eyes wide and slightly unfocused",
+    "a bright confident grin with both small tusks showing, brows lifted",
+    "brows pulled low, lips pressed prim and tight, a hard amber stare",
+    "scarlet blush across the nose, mouth a wobbling line, eyes huge with guilt"
+   ]
+  },
+  {
+   "id": "orc-woman--melee-natural-or-beast-2",
+   "name": "Boar-Browed Fist Brewer",
+   "twist": "a brewer's strongwoman who crushes every ingredient with her forehead, complains that the bottles are made too small on purpose, and has never once let a batch run late",
+   "personality": "Gruff, simple and forever put upon, but first through the door when anyone needs one broken",
+   "archetypes": [
+    "grump",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a broad square-jawed orc face with deep moss-green skin, a heavy brow, small copper-brown eyes, a flat wide nose with a scar over the bridge, thick upcurved tusks capped in copper, a coarse dark-brown mane shaved at both sides",
+   "bodyText": "a curvy, heavy-boned adult build with a big bust, broad hips, strong round thighs and thick arms, moss-green skin bare at the arms, shoulders and calves",
+   "heightCm": 180,
+   "clothes": "a sleeveless teal hide bodice laced skintight down the front with a deep neckline, matching teal hide breeches laced tight up the outer thighs with skin showing between the cords, a wide copper-studded belt, bone-coloured wrist wraps, bare feet",
+   "clothingSubtype": "laced hide brawler",
+   "kit": "a tiny stoppered glass phial of orange tonic, a belt pouch of crushed minerals; her beast form, a hulking bristle-backed brown boar with copper-capped tusks",
+   "variant": "boar beast form",
+   "work": "Alchemy: crushing ore lumps in a stone bowl with her bare fist; pouring thick tonic through a cloth strainer",
+   "palette": [
+    [
+     "deep teal",
+     "#176f72"
+    ],
+    [
+     "copper",
+     "#c46a35"
+    ],
+    [
+     "bone",
+     "#dfd2b4"
+    ]
+   ],
+   "pose": "Sprawled on her belly, propped on her elbows, one cheek squashed against her fist, ankles crossed in the air behind her. Her other hand pinches the tiny phial between thick finger and thumb, and she glowers at it with her lower lip stuck out. Behind her the great boar lies flat, chin on the ground, with the same scowl.",
+   "shape": "recline or lie",
+   "setting": "At noon, in a storm, in a fortress carved into a volcano: a black rock terrace, carved pillars, lava falls.",
+   "faces": [
+    "flat unimpressed stare under a heavy brow, lower lip jutting",
+    "a lopsided cocky grin, copper-capped tusks gleaming, one brow up",
+    "teeth bared, nose wrinkled, brow crushed down over burning small eyes",
+    "jaw dropped, eyes round, moss-green cheeks flushed dark, hair bristling"
+   ]
+  },
+  {
+   "id": "orc-woman--melee-natural-or-beast-3",
+   "name": "White-Enamel Writ Wolf",
+   "twist": "a paid executioner who swears she only hunts the guilty, and has noticed without surprise that everyone she is paid to hunt turns out to be guilty",
+   "personality": "Level, punctual and merciless, with the untroubled conscience of someone who keeps receipts",
+   "archetypes": [
+    "knight templar",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "a long severe orc face with cool grey-green skin, high hard cheekbones, pale ice-blue eyes, a straight narrow nose, slim sharp tusks, a notched left ear, iron-grey hair cropped short and swept back",
+   "bodyText": "a tall athletic adult build with square shoulders, a firm bust, a hard flat stomach and long runner's legs, grey-green skin bare at the upper arms and upper thighs",
+   "heightCm": 186,
+   "clothes": "white-enamelled half-plate: a shaped breastplate with a cobalt border, one large layered pauldron on the left shoulder, plate gauntlets with steel claws, a cobalt cloth skirt split high on both sides over fitted dark shorts, white greaves and plated boots",
+   "clothingSubtype": "one-shouldered enamelled half-plate",
+   "kit": "a pair of steel-clawed plate gauntlets, a sealed blue scroll case on her belt; her beast form, a lean white-and-grey wolf as big as a tiger",
+   "variant": "wolf beast form, clawed gauntlets",
+   "work": "Athletics: running the wall circuit in full plate; hauling herself up a knotted rope hand over hand",
+   "palette": [
+    [
+     "enamel white",
+     "#ece8dc"
+    ],
+    [
+     "cobalt",
+     "#2348a8"
+    ],
+    [
+     "iron grey",
+     "#565c66"
+    ]
+   ],
+   "pose": "Feet planted wide, hips twisted through a level backhand rake, her right arm whipped out straight at chest height with steel claws spread, her left gauntlet drawn back in a fist beside her ribs. Her face is calm and cold, chin level. Behind her the white wolf slashes sideways with one forepaw, jaws open.",
+   "shape": "side swing",
+   "setting": "In the morning, under a clear sky, in the tannery yard: stretched hides in tan, russet and black on tall frames, bark heaps, steaming square pits; one hide slashed.",
+   "faces": [
+    "composed and unreadable, ice-blue eyes steady, mouth a straight line",
+    "a thin certain grin, one sharp tusk showing, chin raised",
+    "cold fury, eyes narrowed to slits, jaw locked, nostrils flared",
+    "brows shot up, pale eyes blinking wide, a grey-green blush, lips parted"
+   ]
+  },
+  {
+   "id": "orc-woman--melee-natural-or-beast-4",
+   "name": "Oath-Rehearsing Stag Novice",
+   "twist": "a newly sworn champion's second who has memorised nine hundred years of duelling oaths, has yet to fight a single duel, and practises kneeling whenever she thinks nobody is looking",
+   "personality": "Earnest, nervous and immovably honest, the sort who apologises to an opponent and then refuses to yield",
+   "archetypes": [
+    "rookie",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a fine oval orc face with pale jade skin, large dark-hazel eyes with long lashes, a slender nose, slim ivory tusks, a spray of darker green freckles, long straight auburn hair tied high with a blue ribbon",
+   "bodyText": "a tall slender adult build with long elegant limbs, a modest bust, a narrow waist and gently curved hips, traced closely by her clothes, pale jade skin showing only at the face and hands",
+   "heightCm": 184,
+   "clothes": "a high-collared maroon duelling doublet tailored close from throat to hip with silver hooks, long tight sleeves, a sky-blue half-cape pinned at one shoulder, fitted maroon breeches and knee-high silver-grey suede boots",
+   "clothingSubtype": "buttoned-up duellist's court dress",
+   "kit": "a pair of antler-tined knuckle guards hanging at her belt; her beast form, a slim red stag with wide silver-tipped antlers",
+   "variant": "stag beast form, antler knuckles",
+   "work": "Lore: turning the pages of a heavy oath book; copying a faded crest with a goose quill",
+   "palette": [
+    [
+     "maroon",
+     "#661c30"
+    ],
+    [
+     "sky blue",
+     "#8dbbe0"
+    ],
+    [
+     "silver grey",
+     "#c3c6ca"
+    ]
+   ],
+   "pose": "Down on one knee with her back very straight, one hand pressed flat over her heart, the other holding a laurel crown out before her on an open palm. Her head is slightly bowed, eyes lifted, lips parted mid-vow, cheeks warm. Behind her the red stag bends one foreleg and lowers its antlers in the same bow.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in clear weather, in the champions' pavilion: a towering tent of black and gold silk, wolf furs, hanging brass lamps; a laurel crown.",
+   "faces": [
+    "attentive and a little anxious, lips softly closed, hazel eyes wide",
+    "a delighted proud grin, slim tusks showing, cheeks glowing",
+    "jaw set, brows drawn together, an unblinking resolute glare",
+    "flushed to the ears, mouth open in a stammer, ribbon slipping loose"
+   ]
+  },
+  {
+   "id": "orc-woman--melee-natural-or-beast-5",
+   "name": "Compliment-Collecting Leopard Captain",
+   "twist": "a self-made captain who flattered six commanders into handing her their companies, and who pauses in the middle of a killing blow to check that everyone saw her good side",
+   "personality": "Honeyed, theatrical and vain, generous with praise she expects back with interest",
+   "archetypes": [
+    "flatterer",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a glamorous angular orc face with bright emerald skin, slanted violet eyes lined in black, a beauty mark under the left eye, full painted lips, polished tusks with gold rings, thick waist-length silver-white hair",
+   "bodyText": "an athletic adult build with a high firm bust, sculpted abs, a lithe waist and long toned legs, emerald skin bare at the midriff, shoulders, back and thighs",
+   "heightCm": 172,
+   "clothes": "a cropped magenta silk bodice, boned and gold-edged, cut low over the bust, tiny fitted magenta shorts under an open hip-sash of sheer black silk, a gold chain round the bare waist, black thigh-high stockings and gold-strapped sandals",
+   "clothingSubtype": "silk showpiece duellist",
+   "kit": "gold claw-rings on every finger; her beast form, a snow leopard with silver rosettes and a long plumed tail",
+   "variant": "snow leopard form, claw-rings",
+   "work": "Leadership: pacing the line with a hand on each fighter's shoulder; pointing out positions on a spread map",
+   "palette": [
+    [
+     "magenta",
+     "#c3217c"
+    ],
+    [
+     "gold",
+     "#e2b13c"
+    ],
+    [
+     "black silk",
+     "#1d1820"
+    ]
+   ],
+   "pose": "Deep in a forward lunge, front knee bent, back leg stretched long, her right hand thrust out with gold claw-rings spread. Her left hand flicks her silver hair back off her shoulder. Her chin is lifted and she wears a smug, dazzling smile. Behind her the snow leopard lunges low beside the same line, one paw reaching, claws out.",
+   "shape": "thrust or lunge",
+   "setting": "At night, by lantern light, in thin fog, in the covered bridge: diamond lattice sides painted red, worn planks, dark rafters; a hanging iron lantern.",
+   "faces": [
+    "a cool knowing pout, violet eyes half-lidded, chin tipped up",
+    "a dazzling practised grin, gold tusk rings glinting, one brow arched",
+    "lips curled in an offended snarl, violet eyes blazing",
+    "aghast, mouth wide open, silver hair fallen across her face, blushing hard"
+   ]
+  },
+  {
+   "id": "orc-woman--melee-natural-or-beast-6",
+   "name": "Unhurried Badger Tunneller",
+   "twist": "a former street-gang brawler who found her inner peace under a cave-in, now digs out trapped crewmates with a sleepy smile, and still breaks the nose of whoever left them there",
+   "personality": "Slow-breathing, warm and unshakable, with a cocky streak and an old gang's loyalty beneath it",
+   "archetypes": [
+    "delinquent",
+    "zen master"
+   ],
+   "changed": "",
+   "face": "a round full-lipped orc face with warm olive-green skin, sleepy golden eyes, a broad nose with a small iron stud, one chipped tusk, a shaved eyebrow notch, a messy black bob with one thick white streak",
+   "bodyText": "a voluptuous adult build with a very full bust, a soft strong waist, lavish hips and heavy thighs, olive-green skin dusted with pale stone powder and bare at the cleavage, stomach, arms and hips",
+   "heightCm": 178,
+   "clothes": "a short burnt-orange hide vest laced loosely across a deep cleavage over a snug charcoal breast wrap, low-slung lavender-grey miner's trousers cut away at both hips, a rope belt, scuffed charcoal boots",
+   "clothingSubtype": "open-vested tunnel brawler",
+   "kit": "iron digging claws strapped over both hands, a short timber pit prop; her beast form, a massive black-and-white badger with long pale claws",
+   "variant": "badger beast form, digging claws",
+   "work": "Mining: scooping rubble back between her feet with iron claws; wedging a timber prop under a sagging roof",
+   "palette": [
+    [
+     "burnt orange",
+     "#cf5f1e"
+    ],
+    [
+     "dusty lavender",
+     "#9c93b5"
+    ],
+    [
+     "charcoal",
+     "#34323a"
+    ]
+   ],
+   "pose": "Knees bent deep, upper back and shoulders wedged beneath a tilted stone slab, thighs straining, her left clawed hand pressed up flat against its underside. Her right hand slides the timber prop upright beneath the edge. Sweat shines on her collarbones, yet her smile is sleepy and serene. Behind her the great badger hunches its back under the same slab.",
+   "shape": "brace or block",
+   "setting": "At dawn, in drifting dust, in the old noble quarter: ruined mansions, black banners, stone coffins, blood-red candles; a tilted stone slab.",
+   "faces": [
+    "sleepy golden eyes, a faint peaceful smile, shoulders loose",
+    "a broad cocky grin with the chipped tusk showing, eyes crinkled",
+    "perfectly still, golden eyes hard and wide open, jaw tight, smile gone",
+    "spluttering, eyes popping, cheeks dark with blush, white streak sticking up"
+   ]
+  }
+ ],
+ "tokens": 8718,
+ "secs": 78
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "elf-man--smithing-1",
+   "name": "Both-Sides Dagger Grinder",
+   "twist": "a tipsy blade-grinder who sharpens the daggers of both duellists, bets on whichever edge came out better, and sobers in a heartbeat when someone he loves steps up to fight",
+   "personality": "flirtatious, slippery and merry, with a cold clear head hidden under the wine",
+   "archetypes": [
+    "opportunist",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a handsome elf face with long pointed ears, warm peach skin, wine-flushed cheeks, heavy-lidded sea-green eyes, a beauty mark under the left eye, a crooked smile, and wavy copper-orange hair loosely tied over one shoulder",
+   "bodyText": "a hunk build with broad shoulders, a full chest, carved abs and strong thighs, the midriff, arms and legs bare and wet with rain",
+   "heightCm": 176,
+   "clothes": "a tiny open bolero of tangerine silk that ends above the ribs, very short fitted sea-blue suede shorts laced at both hips, a wide cream sash knotted at one side, one fingerless grinder's glove, and cream ankle boots with turned-down cuffs",
+   "clothingSubtype": "skimpy tavern dandy",
+   "kit": "a small hand-cranked grindstone on a wooden stand, a slim parrying dagger with a shell guard, a round wine flask on the sash",
+   "variant": "hand-cranked grindstone",
+   "work": "Smithing, blade-grinding: presses an edge along the spinning stone; lifts the blade and tests it on a curl of his own hair",
+   "palette": [
+    [
+     "tangerine silk",
+     "#e07a2f"
+    ],
+    [
+     "sea-blue suede",
+     "#2f6f8f"
+    ],
+    [
+     "warm cream",
+     "#f0e2c4"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, hips toward the grindstone and weight on one leg, he twists his bare torso to look back over his shoulder. His left hand turns the crank, his right presses the dagger's edge to the spinning stone, and a fan of orange sparks flies past his hip. Flushed cheeks, one eyebrow raised, a lazy crooked smile.",
+   "shape": "turn",
+   "setting": "At dusk, in rain, in the duelling cloister: green-stone arches, twisted twin columns, a chalked duelling circle, racks of thin rapiers, orange trees.",
+   "faces": [
+    "heavy-lidded eyes on the viewer, cheeks softly flushed, a faint crooked smile",
+    "a broad tipsy grin, one eyebrow high, head tipped, hair sliding over his shoulder",
+    "suddenly sober, flush gone, eyes narrow and cold, jaw set hard",
+    "eyes wide, ears shot upward, cheeks blazing red, mouth open in a caught-out gasp"
+   ]
+  },
+  {
+   "id": "elf-man--smithing-2",
+   "name": "Self-Proofing Armour Smith",
+   "twist": "an armourer who tests every new suit by wearing it into the worst fight he can find, pulls the broken points out of it, notes the weak plate, and delivers the corrected suit on the agreed day",
+   "personality": "precise, quiet and courteous, as calm about his own death as about a loose rivet",
+   "archetypes": [
+    "consummate professional",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a severe, beautiful elf face with long straight ears, cool ivory skin, level silver-grey eyes, straight dark brows, a thin healed scar through the upper lip, and blue-black hair cropped short at the sides and combed neatly back",
+   "bodyText": "a hunk build with wide shoulders, a deep chest and a narrow waist, powerful under fitted plate, the neck and muscular right arm bare",
+   "heightCm": 175,
+   "clothes": "a fitted breastplate and tassets of deep teal enamelled steel with silver edges, scratched and dented from testing, a full plate left arm with a layered pauldron, the right arm bare to the shoulder, a coral-red quilted arming collar, fitted black breeches, and silver-edged teal greaves over black boots",
+   "clothingSubtype": "one-armed enamelled half-plate",
+   "kit": "long-handled iron pliers, a snapped trident point stuck in the breastplate, a small riveting hammer and a roll of spare rivets on the belt",
+   "variant": "long-handled rivet pliers",
+   "work": "Smithing, armour-proofing: draws a broken point out of a plate; taps a new rivet flat and runs a thumb over it",
+   "palette": [
+    [
+     "deep teal enamel",
+     "#1f5c5a"
+    ],
+    [
+     "coral red",
+     "#c8473a"
+    ],
+    [
+     "pale silver",
+     "#c9ced0"
+    ]
+   ],
+   "pose": "Standing perfectly upright with boots planted apart, chest open and chin lowered, he spreads his plated left hand flat against his dented breastplate. His bare right arm, muscles tight, pulls a snapped trident point halfway out of the steel with long pliers. Wet hair falls across his brow, and his face is as calm as a man threading a needle.",
+   "shape": "power stance",
+   "setting": "At night, by lamplight, in clear weather, in the tide grotto: a sea cave with a coral shrine, hanging nets, shell totems, wrecked boats, glassy tide pools.",
+   "faces": [
+    "a level, unreadable look, lips closed, every hair in place",
+    "a small, assured grin on one side of the scarred lip, brows relaxed",
+    "brows drawn straight down, eyes like cold steel, teeth just showing",
+    "eyes round, one neat lock sprung loose, ears pink, lips parted and lost for words"
+   ]
+  },
+  {
+   "id": "elf-man--smithing-3",
+   "name": "Dormouse-Helm Scowler",
+   "twist": "a scarred helm-smith with a murderer's glare who found dormice nesting in the finest helmet he ever made, and has told its furious buyer for three months that the metal is still cooling",
+   "personality": "snappish, proud and fearsome to look at, helplessly tender toward anything small and asleep",
+   "archetypes": [
+    "tsundere",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a sharp, striking elf face with long ears, the left one notched, light tan skin, a jagged scar from brow to cheekbone, narrow amber eyes, dark smudged lids, and long mint-pale hair in a high messy tail",
+   "bodyText": "a slender build with a long lean waist, fine collarbones and lightly defined arms, the back, sides and stomach bare, with old scars across the ribs",
+   "heightCm": 179,
+   "clothes": "a backless plum silk halter with a deep draped neckline that stops above the navel, low-slung fitted plum breeches with open lacing down the outer thighs, a narrow bronze belt, bronze upper-arm rings, and soft flat mint-green suede boots",
+   "clothingSubtype": "backless draped silk",
+   "kit": "an ornate bronze helmet lined with dry moss and holding three sleeping dormice, a small chasing hammer through the belt",
+   "variant": "bronze helmet, chasing hammer",
+   "work": "Smithing, helm-making: taps a curling pattern into a bronze brow-band; holds the helm up and turns it slowly",
+   "palette": [
+    [
+     "dark plum",
+     "#5b2747"
+    ],
+    [
+     "polished bronze",
+     "#a8702f"
+    ],
+    [
+     "pale mint",
+     "#a9d6be"
+    ]
+   ],
+   "pose": "Tiptoeing forward in one long, exaggerated step, front toes just touching down and back heel lifted, his slim body curves protectively around the upturned bronze helmet cradled in both hands against his stomach. Three dormice sleep curled in the moss inside it. He glares straight at the viewer, shoulders hunched, ears red to the tips.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in clear cold, in the bronze casting pit: sooty walls, a giant clay horse mould bound in iron hoops, glowing runnels of bronze, a bronze horse head lying on its side.",
+   "faces": [
+    "a narrow, distrustful glare, lips pressed thin, scar sharp across the cheek",
+    "a cocky, sharp-toothed grin he is clearly trying to hold back, ears lifted",
+    "a snarl with teeth bared, brows crushed low, amber eyes blazing",
+    "scarlet to the ear tips, eyes huge, mouth wobbling open in furious denial"
+   ]
+  },
+  {
+   "id": "elf-man--smithing-4",
+   "name": "Six-Promises Ship's Smith",
+   "twist": "a giant naval smith who cannot say no, has promised six captains the same afternoon, and happily flips an iron token to learn whose deadly errand he is off on first",
+   "personality": "good-natured, obliging and fearless, delighted by every disaster he is talked into",
+   "archetypes": [
+    "doormat",
+    "thrill-seeker"
+   ],
+   "changed": "",
+   "face": "a broad, friendly elf face with long ears set with brass rings, ruddy tan skin, round sky-blue eyes, a twice-broken nose, short chestnut sideburns, and thick wind-tousled chestnut hair",
+   "bodyText": "a musclegut build with big muscles and a big round belly, huge shoulders and heavy arms, the smooth chest and belly bare between the open coat fronts",
+   "heightCm": 194,
+   "clothes": "a sky-blue naval officer's tailcoat with brass buttons and braided shoulders, worn wide open with the sleeves rolled above the elbows, fitted chestnut-brown breeches held by a broad brass-buckled belt, six differently coloured ribbons tied round the left upper arm, and tall brown sea boots",
+   "clothingSubtype": "open naval uniform",
+   "kit": "a palm-wide round iron token polished bright on one face, a heavy ship's hammer hanging from the belt",
+   "variant": "ship's hammer, iron token",
+   "work": "Smithing, ship's ironwork: hammers a mooring ring closed on the anvil; leans back and tugs it with all his weight",
+   "palette": [
+    [
+     "naval sky blue",
+     "#6fa3c8"
+    ],
+    [
+     "chestnut brown",
+     "#6b3a22"
+    ],
+    [
+     "bright brass",
+     "#c99a3b"
+    ]
+   ],
+   "pose": "Rocked back on his heels with belly forward and coat hanging wide, he has just flicked the big iron token off his right thumb, and it spins in the air level with his eyes. His left hand waits open, palm up, below it. He looks at the viewer past the turning disc with raised brows and an eager, open-mouthed grin.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, in thin fog, in the hull cave: an upturned ship hull wedged overhead as a roof, barnacled ribs, hanging nets, a brass ship's wheel, black water.",
+   "faces": [
+    "a mild, open look, brows slightly raised, ready to agree",
+    "a huge eager grin, eyes shining, brass ear rings swinging",
+    "heavy brows down, jaw pushed forward, nostrils flared, blue eyes gone hard",
+    "eyes popping, cheeks puffed and pink, a sheepish grimace showing all his teeth"
+   ]
+  },
+  {
+   "id": "elf-man--smithing-5",
+   "name": "Drowned Lord's Bolt-Puller",
+   "twist": "a sword-smith sworn to a drowned lord, who wrenches one iron bolt a day from the lord's wrecked fleet to forge the sword he ordered, and sneers that his lordship would only have chipped it",
+   "personality": "sarcastic, exacting and contemptuous of everyone, and faithful past all reason",
+   "archetypes": [
+    "loyal retainer",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a narrow, elegant elf face with very long swept-back ears, pale rose-tinted skin, slanting violet eyes, a fine pointed chin, a permanently curled lip, and straight lilac hair cut sharply at the jaw",
+   "bodyText": "a slender build with long legs, a slim waist and wiry shoulders, every line traced by close-fitted cloth",
+   "heightCm": 182,
+   "clothes": "a high-collared black wool doublet tailored tight to the ribs and waist with a row of tiny lilac buttons, close-fitted black breeches, long lilac gloves to the elbow, an acid-lime silk mourning band tied round the right upper arm with long loose ends, and knee-high black riding boots",
+   "clothingSubtype": "fitted mourning livery",
+   "kit": "a long iron wrecking bar with a forked claw, a canvas bag of rusted ship's bolts strapped at the hip",
+   "variant": "forked wrecking bar",
+   "work": "Smithing, sword-forging from salvage: folds a glowing billet of old bolts on the anvil; sights along the blade with a sniff",
+   "palette": [
+    [
+     "mourning black",
+     "#1c1b22"
+    ],
+    [
+     "cold lilac",
+     "#9c86c4"
+    ],
+    [
+     "acid lime",
+     "#b7c843"
+    ]
+   ],
+   "pose": "Both boots clear of the ground, he has jumped up and thrown his whole weight onto the end of a long iron bar, both gloved hands locked round it, body hanging in a taut curve with knees kicked back. The bar's forked claw drags a rusted bolt half out of a broken ship's timber. His hair and lime armband whip sideways, his lip curled in scorn.",
+   "shape": "leap",
+   "setting": "At noon, in a storm, on the wreck strand: a wide grey beach, three broken ships heaped together, torn sails half buried in sand, a leaning anchor, a jutting ship's timber.",
+   "faces": [
+    "chin raised, eyes half-lidded, lip faintly curled, plainly unimpressed",
+    "a smug, superior grin, one thin brow arched high",
+    "violet eyes blazing, teeth clenched, wet hair stuck across one cheek",
+    "composure gone, eyes wide, ears pinned back, a mortified blush above the high collar"
+   ]
+  }
+ ],
+ "tokens": 8389,
+ "secs": 77
+}

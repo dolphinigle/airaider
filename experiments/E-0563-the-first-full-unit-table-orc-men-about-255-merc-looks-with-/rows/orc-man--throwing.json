@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-man--throwing-1",
+   "name": "Bun-Spilling Axe Captain",
+   "twist": "a squad captain who never misses with a throwing axe and never crosses a yard without falling over something, usually while carrying breakfast to his whole crew",
+   "personality": "warm, fussing and easily flustered; scolds everyone about scarves and second helpings, apologises to furniture, and turns steady only with an axe in his hand",
+   "archetypes": [
+    "klutz",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a broad, kind orc face with sage-green skin, a deep blush over the cheeks and nose, short blunt tusks, round amber eyes, a nick in one long ear, and fluffy chestnut hair escaping a short braid",
+   "bodyText": "a bara build: huge round chest, thick arms and sculpted abs, heavy thighs; sage-green skin bare at the chest, stomach, arms and legs, with a few old scrapes on the knees",
+   "heightCm": 186,
+   "clothes": "a tiny open vest of buttermilk wool with coral stitching that stops above the ribs, snug bilberry hide trunks cut high on the thigh, a wide belt with axe loops, one coral knitted scarf, fur-cuffed ankle boots with a loose lace",
+   "clothingSubtype": "cropped northern camp wear",
+   "kit": "two small bearded throwing axes in belt loops, a wicker basket of honey buns, a length of hide lacing cord",
+   "variant": "bearded throwing axes",
+   "work": "Leadership: hands out bread and orders along the line; straightens a crewman's strap with both hands",
+   "palette": [
+    [
+     "buttermilk",
+     "#ecd79a"
+    ],
+    [
+     "bilberry",
+     "#4b3f7a"
+    ],
+    [
+     "coral",
+     "#e0725c"
+    ]
+   ],
+   "pose": "Down on one knee with hide cord looped round his ankle, he hugs a tipped wicker basket to his bare chest with one arm and reaches for a fallen honey bun with the other hand. Two throwing axes hang at his belt. He looks up, blushing, with a sheepish, crooked smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in dusty air, at the shieldloom palisade: rows of painted bucklers, vertical hide lace, bent beams, gray shield sails. Honey buns scattered on the ground.",
+   "faces": [
+    "soft, attentive look with raised brows and a small worried smile, eyes on the viewer",
+    "beaming grin with tusks showing and cheeks flushed, eyes on the viewer",
+    "stern scolding frown, jaw set and brows low, eyes hard on the viewer",
+    "mouth wide open, blush up to the ears, braid half undone, round eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-man--throwing-2",
+   "name": "Pay-by-the-Knife Sellsword",
+   "twist": "a sellsword drilled in a killers' school until nothing was left but good manners, who charges by the knife and always hands back exact change for the ones he did not need",
+   "personality": "blank, calm and businesslike; answers threats, jokes and tears with the same three courteous phrases and has no opinion on any of them",
+   "archetypes": [
+    "heartless sellsword",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a smooth, handsome orc face with ash-grey skin, slim upright tusks capped in pewter, pale mint eyes that look slightly through you, black hair combed flat and tied at the nape, and a small fixed smile",
+   "bodyText": "a bara build: massive shoulders and chest, thick arms and sculpted abs, all shown through close-fitting cloth; only the ash-grey face, throat and hands are bare",
+   "heightCm": 193,
+   "clothes": "a high-collared black-plum wool coat tailored tight to the chest and waist and ending at the hip, buttoned to the throat with pewter buttons, close-fitting black-plum breeches, a crossed pair of slim knife bandoliers, an ice-mint silk neckcloth, tall polished boots",
+   "clothingSubtype": "tailored assassin's coat",
+   "kit": "two bandoliers of flat leaf-shaped throwing knives, a small drawstring coin purse",
+   "variant": "flat throwing knives",
+   "work": "Intimidation: lays knives one by one in a straight row before a debtor; counts coins back into an open palm",
+   "palette": [
+    [
+     "black plum",
+     "#3a1f35"
+    ],
+    [
+     "ice mint",
+     "#bfe3d6"
+    ],
+    [
+     "pewter",
+     "#8d9299"
+    ]
+   ],
+   "pose": "He stands perfectly straight, boots together and weight even, snow settled on his shoulders and hair. One hand is raised at chest height with a flat throwing knife balanced upright by its point on a gloveless fingertip; the other holds a small coin purse at his waist. His small smile does not reach his pale eyes.",
+   "shape": "power stance",
+   "setting": "In the morning, in cold still air, at the Wolfkin' home: fur-hung lodges, a great bonfire, snowy pines.",
+   "faces": [
+    "small fixed smile, lids level, pale eyes resting on the viewer",
+    "the same smile stretched wider to show the capped tusks, empty eyes on the viewer",
+    "smile gone, face flat and cold, brows slightly lowered, eyes locked on the viewer",
+    "smile still in place but one eyelid twitching and a flush rising, startled eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-man--throwing-3",
+   "name": "Ribboned-Javelin Border Broker",
+   "twist": "a clan go-between who ends land feuds by throwing a javelin and calling the spot the border, and who has quietly agreed the landing place with the poorer side the night before",
+   "personality": "easy, commanding and sly; people fall in behind him before they notice, and later find their purses lighter and their quarrel settled",
+   "archetypes": [
+    "born leader",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a rakish orc face with deep emerald skin, a strong jaw, one gold-ringed tusk, sharp orange eyes, a scar through the left brow, and dark red hair shaved at the sides with a long swept-back crest",
+   "bodyText": "a hunk build: tall, broad-shouldered and narrow-waisted with hard, clean muscle; emerald skin bare on the arms and down a laced gap over the chest",
+   "heightCm": 195,
+   "clothes": "a sleeveless teal hide jerkin laced skintight down the front with a narrow open gap over the chest, oxblood hide breeches laced tight up the outer thighs, a marigold sash knotted at the back of the hip, teal wrist wraps, supple knee boots",
+   "clothingSubtype": "laced skintight hide",
+   "kit": "one long ash javelin with a marigold ribbon tied below the head, a narrow back quiver of three short javelins",
+   "variant": "ribboned ash javelin",
+   "work": "Negotiation: ties both clans' ribbons to a javelin shaft; paces out the agreed line heel to toe",
+   "palette": [
+    [
+     "teal",
+     "#0f7f86"
+    ],
+    [
+     "marigold",
+     "#f2a71b"
+    ],
+    [
+     "oxblood",
+     "#5e1a1c"
+    ]
+   ],
+   "pose": "Side-on with his weight sunk on the back leg, he holds a ribboned javelin level beside his cheek, throwing arm drawn far back and laced chest open. His free arm stretches forward, two fingers marking the line. One orange eye is narrowed along the shaft, and a corner of his mouth curls in a knowing smirk.",
+   "shape": "draw or aim",
+   "setting": "At noon, under a clear sky, in the Orcs' home: a sprawling war camp, hide tents, spiked palisades. A line of small boundary stones on bare earth.",
+   "faces": [
+    "relaxed half-smile, chin up, sizing up the viewer with steady eyes",
+    "broad roguish grin with the ringed tusk gleaming, one brow raised, eyes on the viewer",
+    "hard commander's glare, jaw clenched and brows drawn down, eyes on the viewer",
+    "caught-out gape, brows shooting up, cheeks darkening, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "orc-man--throwing-4",
+   "name": "Moss-Pocket Harpooner",
+   "twist": "a marsh forager who tries to hide behind things half his size, says four words a day, and has harpooned open every door that ever shut on a friend without once admitting it was him",
+   "personality": "cool, blunt and painfully shy; leaves dried herbs on sickbeds and denies it, and would rather face a siege than a thank-you",
+   "archetypes": [
+    "kuudere",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "a heavy, quiet orc face with mossy olive-green skin, thick downturned brows, small tusks, dark brown eyes half hidden under a damp black fringe, full cheeks and a short neat chin beard",
+   "bodyText": "a musclegut build: big muscles with a big round belly, very thick forearms and a wide back; olive-green skin shows at the face, hands and upper arms between the armour plates",
+   "heightCm": 182,
+   "clothes": "a bottle-green brigandine with rows of dull rivets, buckled snugly over the round belly, one large steel shoulder guard on the left, short mail sleeves, rust-rose quilted breeches, steel knee guards, heavy marsh boots, a bone-coloured hood pushed back with moss tucked in its folds",
+   "clothingSubtype": "riveted brigandine with one shoulder guard",
+   "kit": "a barbed iron throwing harpoon on a long tarred rope, a small belt pouch of moss and marsh herbs",
+   "variant": "roped throwing harpoon",
+   "work": "Nature: peels moss from a wet log with his thumb; bundles marsh herbs and knots them with grass",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a38"
+    ],
+    [
+     "rust rose",
+     "#b5655a"
+    ],
+    [
+     "bone",
+     "#e3d9c3"
+    ]
+   ],
+   "pose": "He leans far back with both heels dug in, hauling a taut tarred rope hand over hand, one fist at his chest and the other stretched ahead along the line to the barbed harpoon buried at its far end. Forearms bulge, his round belly strains the brigandine buckles, and his face stays flat and calm behind the wet fringe.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in rain, in the mask corridor: riveted rust-brown iron plates, shelves of empty iron masks, a thick round door. The harpoon sunk in the splintered door.",
+   "faces": [
+    "flat, unreadable look from under the damp fringe, eyes on the viewer",
+    "small, surprisingly sure grin with the tusks just showing, eyes on the viewer",
+    "cold stare with the brows pressed low and lips tight, eyes fixed on the viewer",
+    "deep blush to the ear tips, hood pulled half up, lips pressed in panic, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "orc-man--throwing-5",
+   "name": "Chore-Racing Spike Thrower",
+   "twist": "a camp hand who pitches tents, digs latrines and boils water at fighting speed, because the sooner the work is done the sooner somebody might attack",
+   "personality": "sincere, tireless and alarmingly cheerful about danger; never cuts a corner, and goes glum and fidgety on a peaceful evening",
+   "archetypes": [
+    "workaholic",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a lean-cheeked, square-jawed orc face with slate-blue-green skin, long sharp tusks, bright yellow eyes with small pupils, a flat broken nose, and short straw-blond hair held up by a brick-red headband",
+   "bodyText": "a hunk build: long-limbed, broad-chested and hard-muscled, the shape plain even under loose work clothes; slate-blue-green skin shows at the face, throat and hands",
+   "heightCm": 197,
+   "clothes": "a plain oat linen work shirt with full sleeves tied at the wrists, a sturdy cobalt wool waistcoat buttoned over it, loose oat trousers bound from knee to ankle in brick-red cloth wraps, a simple rope belt, worn flat boots",
+   "clothingSubtype": "plain camp labourer's clothes",
+   "kit": "long square-sided iron throwing spikes, a canvas roll of more spikes tied at the back of the belt",
+   "variant": "iron throwing spikes",
+   "work": "Survival: drives tent pegs with three quick blows each; stacks a fire pit stone by stone",
+   "palette": [
+    [
+     "oat",
+     "#cdb98f"
+    ],
+    [
+     "cobalt",
+     "#2450a8"
+    ],
+    [
+     "brick red",
+     "#a8432b"
+    ]
+   ],
+   "pose": "Caught high in a forward leap, front knee drawn up and back leg trailing, he crosses both forearms before his chest with three iron spikes fanned between the fingers of each fist. His shirt sleeves billow and the headband tails stream behind him. He grins with all his teeth, yellow eyes blazing with delight.",
+   "shape": "leap",
+   "setting": "At night by lamplight, in a storm, in the sail-shaded court: wind-whipped saffron and crimson cloth, low cushions, a brass water urn. Iron spikes stuck in a wooden post.",
+   "faces": [
+    "earnest, alert look with brows lifted, ready for orders, eyes on the viewer",
+    "fierce, joyful grin with long tusks bared, eyes shining at the viewer",
+    "battle snarl, nose wrinkled and pupils tiny, eyes locked on the viewer",
+    "jaw dropped in dismay, headband slipped over one brow, stricken eyes on the viewer"
+   ]
+  },
+  {
+   "id": "orc-man--throwing-6",
+   "name": "Fault-Finding Caravan Burglar",
+   "twist": "a burglar in silk tatters who wakes each rich merchant he robs to tell him exactly what was wrong with his locks, his guards and his taste, and waits to be thanked",
+   "personality": "blunt, regal and impossible to embarrass; calls his own rags the finest in the land and regards an insult from him as a generous gift",
+   "archetypes": [
+    "blunt",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a proud, heavy-jawed orc face with warm bronze-green skin, thick curved tusks with jade bands, hooded violet eyes, a wide nose with a gold ring, and a long mane of loose black curls streaked with white",
+   "bodyText": "a musclegut build: big muscles with a big round belly, vast shoulders and heavy arms; bronze-green skin bare from the throat to low on the hips, with one thick thigh showing",
+   "heightCm": 198,
+   "clothes": "the ragged remains of a turmeric silk robe, one torn sleeve and a shredded shoulder drape leaving the chest and belly bare, low-slung violet silk trousers ripped open up one thigh, a frayed jade cord belt, mismatched gold bangles, bare feet",
+   "clothingSubtype": "ragged, torn silk finery",
+   "kit": "two many-bladed iron throwing knives with hooked side blades, one with a cord-wrapped grip tucked in the belt",
+   "variant": "many-bladed throwing irons",
+   "work": "Roguery: tests a strongbox lid with one fingertip; slips a ring off a sleeping merchant's shelf",
+   "palette": [
+    [
+     "turmeric",
+     "#d9a300"
+    ],
+    [
+     "royal violet",
+     "#8e2a86"
+    ],
+    [
+     "jade",
+     "#3fae86"
+    ]
+   ],
+   "pose": "At the end of a sidearm throw, his weight lands on a bent front leg and his bare belly and chest twist forward, throwing arm stretched out with open fingers. The hooked iron hangs in the air just beyond them. His other hand is flung back for balance, torn silk streaming, chin high and lip curled in disdain.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in a storm, in the caravanserai: an open caravan court, wet flagstones, tether rails, timber balconies. A burst strongbox spilling coins.",
+   "faces": [
+    "hooded, unimpressed look down the nose, eyes on the viewer",
+    "lordly grin with jade-banded tusks on show, chin raised, eyes on the viewer",
+    "thunderous scowl, lip curled off one tusk, violet eyes burning at the viewer",
+    "speechless outrage, mouth agape and curls on end, blushing, eyes bulging at the viewer"
+   ]
+  }
+ ],
+ "tokens": 9002,
+ "secs": 80
+}

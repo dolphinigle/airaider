@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 scarred softie hurling a copper bolt-javelin, kitten in his belt pouch (throw or toss); 2 coward bounding away while his copper whip cracks lightning behind him (leap); 3 prim steward propped on one shoulder, spark-feeding a homunculus sac and eating porridge (lean); 4 ragged loner pulling branching lightning-glass out of a sand pan (kneel or crouch); 5 haughty usher stretched out in a storm, judging a spark on his fingertip (recline or lie); 6 gruff father figure jabbing a two-tined storm fork, free arm flung back as a guard (thrust or lunge). No shape repeats, sit and overhead are avoided, and with the scenery hidden the six still read as attack, flight, secret kindness, craft, vanity and protection."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--lightning-1",
+   "name": "Ribbon-Broke Bolt Hurler",
+   "twist": "a scar-faced storm-thrower who frightens whole villages, then spends his entire pay on ribbons, honey cakes and cream for a stray kitten he insists is a war beast",
+   "personality": "gruff, glaring and broke by noon every payday, helplessly soft over anything small and fluffy, and furious when someone notices",
+   "archetypes": [
+    "spendthrift",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a broad moss-green orc face with a pale forked scar from brow to jaw, a flattened nose, thick tusks with a pink ribbon tied round one, small bright blue eyes, a shaved head and a braided copper-orange beard",
+   "bodyText": "musclegut build: huge shoulders and arms, heavy chest and a big round firm belly, moss-green skin bare from collar to hips, thick bare thighs",
+   "heightCm": 193,
+   "clothes": "a short cream sheepskin shoulder cape open over a bare chest and belly, a very short cobalt wool kilt slit at both thighs, a wide belt crowded with glass beads and silver trinkets, pink ribbons knotted round both biceps, shaggy sheepskin boots",
+   "clothingSubtype": "skimpy northern herdsman with market trinkets",
+   "kit": "a copper lightning javelin, two spare javelins in a hide back quiver, a fur-lined belt pouch with a small white kitten peeking out",
+   "variant": "copper bolt-javelin",
+   "work": "Animal Handling: he brushes burrs from a shaggy pony's mane, then holds out a honey cake on his flat palm for it to nibble",
+   "palette": [
+    [
+     "sheepskin cream",
+     "#e8dcc0"
+    ],
+    [
+     "ribbon pink",
+     "#d9577f"
+    ],
+    [
+     "cobalt wool",
+     "#2b5fa8"
+    ]
+   ],
+   "pose": "Caught at the release of a mighty throw, weight driven onto his bent front leg, right arm flung forward and fingers open as the copper javelin flies off wrapped in white-blue lightning. His left hand cups the belt pouch, shielding the kitten peeking out. Belly and chest twist with the throw, teeth bared in a ferocious scowl.",
+   "shape": "throw or toss",
+   "setting": "At noon, in thin fog, in the Northerners' home: dark timber longhouses, snowy roofs, a frozen fjord.",
+   "faces": [
+    "heavy brows low, a flat suspicious glare at the viewer, ribbon neat on his tusk",
+    "a wide crooked tusky grin, scar creased, eyes bright with pride",
+    "teeth bared in a snarl, brows crushed together, small sparks in his beard",
+    "eyes round and mouth open, cheeks flushed dark, caught being sweet"
+   ]
+  },
+  {
+   "id": "orc-man--lightning-2",
+   "name": "Runaway Whip Envoy",
+   "twist": "a desert go-between who says yes to every demand from both sides, then bolts when they compare notes, and whose panicked parting whip-crack has won more battles than most captains",
+   "personality": "sweet, agreeable and terrified, apologises while fleeing and has never once managed to refuse anybody",
+   "archetypes": [
+    "doormat",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a narrow handsome pale sage-green orc face with large amber eyes, long lashes, short neat tusks capped in gold, a long straight nose and loose shoulder-length black curls",
+   "bodyText": "lean build: long legs, narrow waist, tight defined stomach and wiry arms, pale sage skin bare from throat to low hips",
+   "heightCm": 189,
+   "clothes": "a tiny open turquoise silk vest with gold edging, loose saffron silk trousers slung low on the hips and slit from hip to ankle to show his legs, a plum sash knotted at one hip, thin gold chains across his bare stomach, flat strapped sandals",
+   "clothingSubtype": "revealing desert court envoy",
+   "kit": "a long braided copper whip with a plum-wrapped grip, a rolled parchment treaty tucked in the sash",
+   "variant": "braided copper whip",
+   "work": "Negotiation: he nods eagerly and pours mint tea for both sides, then hurriedly presses his seal into the wax",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1f9e98"
+    ],
+    [
+     "saffron",
+     "#e98a2e"
+    ],
+    [
+     "deep plum",
+     "#5a2148"
+    ]
+   ],
+   "pose": "High in a long running bound, front leg stretched forward and back leg trailing, silk trousers streaming open from his thighs. His right arm whips the copper lash out behind him, lightning racing its whole length and forking from the tip. His left hand clutches the treaty to his bare chest. Eyes huge, mouth open in pure panic.",
+   "shape": "leap",
+   "setting": "At dusk, in a storm, at the desert oasis: a sandstone ledge, palm crowns below, bare ochre ridges.",
+   "faces": [
+    "an anxious polite little smile, brows tilted up, amber eyes eager to please",
+    "a relieved dazzling grin, gold tusk caps shining, curls tossed back",
+    "a shaky attempt at a fierce frown, jaw clenched, a bead of sweat at his temple",
+    "eyes enormous, mouth wide in a yelp, curls standing on end with static"
+   ]
+  },
+  {
+   "id": "orc-man--lightning-3",
+   "name": "Amber-Rod Nursery Steward",
+   "twist": "a saintly calm kitchen steward who spark-feeds the mage's unborn homunculi every morning, has named all of them, and swears he is only checking the temperature",
+   "personality": "serene and gentle with a sly streak, until someone calls him kind, when he turns stiff, prickly and pink-eared",
+   "archetypes": [
+    "saint",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a smooth slate-blue orc face with high cheekbones, calm heavy-lidded green eyes, slim polished tusks, a small mole under the left eye and honey-blond hair pinned in a tidy knot with one loose strand",
+   "bodyText": "lean build: trim waist, long back, neat strong shoulders and narrow hips drawn clearly by the close-cut livery, slate-blue skin at the face, throat and forearms",
+   "heightCm": 184,
+   "clothes": "a close-fitted bottle-green livery jacket, waist-length, with two rows of amber buttons and the sleeves turned back to the elbow, a high ivory collar left open at the throat, fitted ivory breeches, a narrow amber waist sash, polished brown knee boots",
+   "clothingSubtype": "fitted household steward's livery",
+   "kit": "a polished amber rod bound in copper wire, a wooden porridge bowl with a horn spoon, a fur rubbing cloth tucked in the sash",
+   "variant": "copper-bound amber rod",
+   "work": "Cooking: he stirs a deep porridge pot in slow circles, then lifts the spoon to his lips and tastes it",
+   "palette": [
+    [
+     "bottle green",
+     "#16503f"
+    ],
+    [
+     "glowing amber",
+     "#d98a1c"
+    ],
+    [
+     "ivory",
+     "#f1ece0"
+    ]
+   ],
+   "pose": "Leaning one shoulder on the wall with his ankles crossed, weight on one leg, he touches the amber rod in his right hand to the nearest hanging sac, one tiny golden spark bridging the gap. His left hand cradles the porridge bowl against his chest. Head tipped toward the viewer, a tender smile just stiffening into a defensive pout.",
+   "shape": "lean",
+   "setting": "In the morning, in thin fog, in the homunculus nursery: a round stone room, hanging leather sacs with faint amber glow, bone hooks, copper feeding funnels.",
+   "faces": [
+    "a serene half-lidded look, the faintest knowing smile",
+    "a warm sly grin, one brow lifted, loose blond strand across his cheek",
+    "a cold prickly frown, chin up, lips pressed thin",
+    "ears and cheeks flushed violet, eyes wide, mouth open in hot denial"
+   ]
+  },
+  {
+   "id": "orc-man--lightning-4",
+   "name": "Lightning-Glass Digger",
+   "twist": "a scorched loner who sells lightning-glass by the inch to kings and hedge-witches alike, works at the same flat rate for both, and has not shared a campfire in nine years",
+   "personality": "blunt, unsentimental and solitary, does exactly what was paid for and leaves before the thanks",
+   "archetypes": [
+    "mercenary professional",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a hard square dark-olive orc face with pale branching burn scars climbing the neck to one cheek, a broken-bridged nose, blunt tusks with one chipped, cool grey eyes, cropped black hair and rough stubble",
+   "bodyText": "bara build: massive chest and shoulders, thick arms and thighs, sculpted abs outlined under tight cloth, dark-olive skin glimpsed through small scorched tears",
+   "heightCm": 194,
+   "clothes": "a tight soot-dark wool shirt, waist-length, scorched and frayed with burnt holes at the shoulders and ribs, a patched rust-red hide jerkin laced snug and cut off at the waist, close-fitted worn charcoal breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, pale blue rags wound round the forearms, cracked heavy boots",
+   "clothingSubtype": "ragged storm-scorched alchemist",
+   "kit": "a branching lightning-glass wand at the belt, a wide copper pan of white sand, a row of small corked vials on a hip strap",
+   "variant": "lightning-glass wand",
+   "work": "Alchemy: he grinds glass shards in a stone mortar, then tilts the glittering powder into a vial",
+   "palette": [
+    [
+     "scorched charcoal",
+     "#3a2f38"
+    ],
+    [
+     "rust hide",
+     "#a9472c"
+    ],
+    [
+     "pale storm blue",
+     "#7fb6c9"
+    ]
+   ],
+   "pose": "Down on one knee with the other thigh raised, he draws a long branching root of glowing new glass out of the sand in the copper pan with his right hand. His left hand is spread just above the sand, blue lightning still crawling between the fingers. Shoulders bunched, head lifted, grey eyes coolly appraising, jaw set.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in cold air, in the monkey temple: dark carved rock, rows of stone monkeys, butter lamps on ledges, vermilion powder.",
+   "faces": [
+    "a flat unreadable stare, jaw set, stubble and scars plain",
+    "a rare one-sided smirk, chipped tusk showing, eyes confident",
+    "brows hard down, teeth gritted, scars lit faintly blue",
+    "brows shot up, mouth agape, soot puffed across his nose and cheeks"
+   ]
+  },
+  {
+   "id": "orc-man--lightning-5",
+   "name": "Thunderstorm Connoisseur",
+   "twist": "a former palace usher of royal blood who ranks every thunderstorm by its beauty, sleeps out under the fine ones, and has refused to fight beneath an ugly sky",
+   "personality": "regal, exacting and beautifully polite, moved to tears by a good cloud and by almost no person",
+   "archetypes": [
+    "aesthete",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "an elegant lavender-grey orc face with a long aristocratic nose, sharp cheekbones, slender ivory tusks, violet eyes under fine arched brows and very long straight white hair",
+   "bodyText": "bara build: broad sculpted chest, wide shoulders and powerful thighs filling out plain cloth, hard abs hinted beneath the coat, lavender-grey skin at the face, throat and hands",
+   "heightCm": 186,
+   "clothes": "a plain dove-grey usher's coat, knee-length and buttoned to the chest with the collar open, dark indigo straight trousers, a lilac silk neckcloth, pale grey gloves, one worn and one tucked in the belt, plain black boots",
+   "clothingSubtype": "plain palace usher's uniform",
+   "kit": "a slim silver rapier with a zigzag blade, a silver needle case at the belt",
+   "variant": "zigzag silver rapier",
+   "work": "Tailoring: he draws a long silver thread through grey silk, then holds the seam up to the candle and smooths it with his thumb",
+   "palette": [
+    [
+     "dove grey",
+     "#8d93a8"
+    ],
+    [
+     "lilac silk",
+     "#c9b3e0"
+    ],
+    [
+     "dark indigo",
+     "#2e2b4f"
+    ]
+   ],
+   "pose": "Stretched out on his side, propped on his left elbow, one knee drawn up and long white hair spilling over his shoulder. His bare right hand is raised before his face with one tiny lilac lightning bolt curling round the fingertip like a ring. The zigzag rapier lies along his thigh. Chin high, eyes wet with cool delight.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in a storm, on the grass roof of the turf inn: a green hill, a grazing goat, round yellow windows, a crooked chimney.",
+   "faces": [
+    "a cool courteous gaze down his long nose, lips closed",
+    "a radiant superior grin, violet eyes shining, white hair windblown",
+    "an icy glare, one brow arched, lip curled in disgust",
+    "jaw dropped, violet eyes brimming, white hair frizzed out by static"
+   ]
+  },
+  {
+   "id": "orc-man--lightning-6",
+   "name": "Storm-Fork Lore Father",
+   "twist": "the company's loudest lore-keeper, who bullies every recruit through their monster lessons until they weep, then stands in front of all of them when the monster turns up",
+   "personality": "coarse, pushy and stern, mocks the young ones all day and counts them twice every night",
+   "archetypes": [
+    "daddy",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a weathered deep-green orc face with a heavy brow, thick yellowed tusks, a notched ear, stern brown eyes, black hair tied back with grey temples and a full grizzled beard",
+   "bodyText": "musclegut build: thick arms and broad heavy chest over a big round solid belly that pushes out the jacket, sturdy legs, deep-green skin at the face, neck and rolled forearms",
+   "heightCm": 183,
+   "clothes": "a plain oxblood quilted jacket, waist-length and buttoned tight over the belly with sleeves rolled to the elbow, plain olive wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a wide brown belt with a brass buckle, a short olive neck scarf, stout turned-down boots",
+   "clothingSubtype": "plain camp lore-keeper's working clothes",
+   "kit": "a chest-high two-tined iron storm fork with a brass-ringed shaft, a fat brass-cornered lore book strapped at the back of the hip",
+   "variant": "two-tined storm fork",
+   "work": "Lore: he licks a thumb and turns a heavy page, then jabs a thick finger at a painted monster",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1f24"
+    ],
+    [
+     "olive wool",
+     "#7a7a35"
+    ],
+    [
+     "old brass",
+     "#c9a24a"
+    ]
+   ],
+   "pose": "Driving forward in a deep lunge, front knee bent and back leg braced straight, he jabs the storm fork out one-handed in his right fist, a thick forked bolt bursting from between the two tines. His left arm is flung back low with the palm spread, a barrier behind him. Belly and shoulders behind the thrust, beard jutting, roaring.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lamplight, under a clear sky, in the poison garden: a fence of iron snakes, purple monkshood, drooping white trumpet flowers, glossy black berries.",
+   "faces": [
+    "a stern level look, beard squared, one brow slightly raised",
+    "a big mocking tusky grin, eyes crinkled, chin thrust out",
+    "a full bellow, brows crashing down, beard bristling with sparks",
+    "eyes bulging, mouth hanging open, cheeks dark with embarrassment above the beard"
+   ]
+  }
+ ],
+ "tokens": 9473,
+ "secs": 86
+}

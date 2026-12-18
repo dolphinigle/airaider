@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 knight tending a herb garden planted in her own pauldron, quiet, **turn** / 2 liveried under-gardener ramming a wicker cloche down over a snapping cabbage, work, **brace or block** / 3 grinning fire-seed grower sweeping a long ladle of embers low over seed cones, work, **side swing** / 4 vineyard champion high-stepping in a grape vat, work, **walk or stride** / 5 knock-kneed copy of a hero's stance, hugging a folded-up touch-me-not, quiet, **power stance**. No shape repeats; sit, lean, recline and kneel are avoided. With the scenery hidden: fussy grooming, a wrestling match, a gleeful burning, a taunting race, a failed show of courage."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--nature-1",
+   "name": "European Pauldron-Garden Wanderer",
+   "twist": "a roaming knight who refuses to own land, so she grows a herb garden in her own hollowed shoulder plate, and inspects it at the same hour every afternoon for a single leaf out of line",
+   "personality": "breezy and impossible to pin down about everything in life except straight rows, on which she is merciless",
+   "archetypes": [
+    "free spirit",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a European face with fair, sun-freckled skin, a straight narrow nose, sharp grey-green eyes, strong dark brows and a wide mobile mouth; glossy dark-brown hair cut to the jaw and blown to one side",
+   "bodyText": "a curvy build with a full bust, a nipped waist and round wide hips; fair freckled skin bare at the midriff, the right shoulder and the upper thighs",
+   "heightCm": 161,
+   "clothes": "one-shouldered half-plate: a short fluted steel breastplate shaped to her bust over a low-cut violet velvet bodice, bare midriff, a huge bowl-shaped left pauldron packed with soil and neat rows of green thyme and tiny violets, a steel gauntlet on the left arm, the right arm bare, short slashed violet velvet trunks under narrow hip plates, bare upper thighs, steel greaves over tall brown boots",
+   "clothingSubtype": "one-shouldered half-plate with a living garden",
+   "kit": "long silver weeding tweezers; a small brass rain-flask and a knotted measuring cord on her belt",
+   "variant": "pauldron garden, weeding tweezers",
+   "work": "tends herb beds: plucks a stray sprout with the tweezers, then lays the knotted cord along the row to check it",
+   "palette": [
+    [
+     "brushed steel",
+     "#8e9aa6"
+    ],
+    [
+     "thyme green",
+     "#5f8a3c"
+    ],
+    [
+     "violet velvet",
+     "#7a4fb0"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, hips swung to one side and weight on her right leg, she twists to look over her planted left shoulder, her right hand reaching across to pinch one crooked sprout in the silver tweezers, her gauntleted left hand resting on her hip, one brow raised in stern delight.",
+   "shape": "turn",
+   "setting": "In the afternoon, clear, in the Easterners' home: a castle town of curved tiled roofs beside a wide river.",
+   "faces": [
+    "relaxed half-smile, one brow slightly raised, hair blown across her cheek",
+    "broad carefree grin, chin lifted, freckled cheeks bunched",
+    "brows drawn hard together, lips pressed thin, a withering inspector's glare",
+    "eyes huge, mouth fallen open, a thyme sprig stuck in her hair, cheeks pink"
+   ]
+  },
+  {
+   "id": "westerner-woman--nature-2",
+   "name": "European Cabbage-Wrestling Under-Gardener",
+   "twist": "a palace under-gardener who believes every pedlar's word, is forever being sold 'perfectly tame' seedlings that bite, and, sighing that somebody else really ought to do it, wrestles each one back under its basket",
+   "personality": "sweet, trusting and apologetic, with a weary courage that arrives exactly when everyone else has stepped back",
+   "archetypes": [
+    "innocent",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a European face with milky fair skin, a soft rounded jaw, a short upturned nose, big cornflower-blue eyes and full rosy lips; thick honey-blonde hair in a coiled braid coming loose at the temples",
+   "bodyText": "a voluptuous build with a very full bust, a soft waist, broad hips and plush thighs; milky fair skin bare at the neckline and above the stockings",
+   "heightCm": 162,
+   "clothes": "a palace gardener's livery fitted tight to every curve: a deep-teal wool jacket-bodice with two straining rows of brass buttons and a square low neckline, a cream linen collar, long close sleeves with turned-back cream cuffs, a short flared teal skirt over cream petticoats, cream stockings tied above the knee with ribbon, mud-splashed brown ankle boots",
+   "clothingSubtype": "fitted palace garden livery",
+   "kit": "a domed wicker garden cloche as wide as a shield; a giant purple-red cabbage with toothed, snapping leaves; thick canvas gardening gloves",
+   "variant": "wicker cloche, biting cabbage",
+   "work": "tames and pots wild plants: presses the cloche down over a snapping plant, then ties its lid cord tight",
+   "palette": [
+    [
+     "livery teal",
+     "#1f5d6b"
+    ],
+    [
+     "linen cream",
+     "#efe2c6"
+    ],
+    [
+     "cabbage crimson",
+     "#8a1f4f"
+    ]
+   ],
+   "pose": "Bent forward with boots braced wide and knees locked against the strain, she forces the domed wicker cloche down with both gloved hands over the giant toothed cabbage, its purple leaves bulging out beneath the rim and clamped on her skirt hem, her face turned to the viewer, flushed, cheeks puffed, brows tilted in apology.",
+   "shape": "brace or block",
+   "setting": "At dusk, in cold air, in the bazaar lane: orange and magenta awnings, cones of spice, stacked brass pots, hanging rugs. A giant cabbage in a split clay pot.",
+   "faces": [
+    "soft trusting gaze, lips slightly parted, loose blonde strands at her temples",
+    "beaming proud grin, rosy cheeks, a smudge of soil on her nose",
+    "brows knitted, jaw set, a tired but stubborn stare",
+    "eyes round, mouth in a wobbling gasp, a torn cabbage leaf stuck in her braid"
+   ]
+  },
+  {
+   "id": "westerner-woman--nature-3",
+   "name": "Roman Ember-Ladle Fire-Seeder",
+   "twist": "a grower of fire-pines whose cones only open in flames, which is true, and who tells every landowner with a smirk that it has to be his land that burns, which is not",
+   "personality": "purring, smug and gleefully unhinged; she teases until you lose your temper, then thanks you for the excuse",
+   "archetypes": [
+    "psycho",
+    "smug tease"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, warm-toned skin, a high-bridged aquiline nose, heavy-lidded amber eyes, arched black brows and a small beauty mark beside a crooked smirk; long black curls pinned up high with gilt horn-shaped combs",
+   "bodyText": "a curvy build with a full bust, a tight waist and round, heavy hips; fair warm-toned skin bare at the throat, the back and through openings down the thighs",
+   "heightCm": 166,
+   "clothes": "dragonkin court dress made skintight: a black scale-embossed hide corset with a plunging neckline edged in gold, a high vermilion lacquered collar, black laced hide breeches with lozenge openings down the outer thighs, a low gold chain girdle with scale-shaped drops, fitted vermilion hide gloves to the elbow, black boots with gilt claw toe-caps",
+   "clothingSubtype": "dragonkin laced scale-hide",
+   "kit": "a long-handled iron ember ladle with a deep bowl of glowing coals; a netted bag of pine cones on her girdle",
+   "variant": "long ember ladle",
+   "work": "raises fire-pines: sweeps hot coals over the cones, then rakes the opened seeds out of the ash with the ladle's edge",
+   "palette": [
+    [
+     "obsidian black",
+     "#1d1a22"
+    ],
+    [
+     "lacquer vermilion",
+     "#d8402a"
+    ],
+    [
+     "dragon gold",
+     "#d9a441"
+    ]
+   ],
+   "pose": "Swaying low through a wide stride with her hips thrown out to the left, she sweeps the long iron ladle level at shin height, both gloved hands on its handle, glowing coals spilling from the bowl in a bright ribbon, her chin tipped up toward the viewer with half-lidded eyes and a gleeful crooked smirk.",
+   "shape": "side swing",
+   "setting": "At night by firelight, in thin fog, in the petrified forest: fallen trunks of banded red and purple stone, scattered jewel-like chips. A row of scorched pine cones.",
+   "faces": [
+    "heavy-lidded look, one corner of the mouth curled",
+    "wide gleaming grin, head tilted, amber eyes bright with mischief",
+    "smile gone, eyes wide and fixed, teeth bared",
+    "brows shot up, mouth agape, one singed curl smoking over her flushed forehead"
+   ]
+  },
+  {
+   "id": "westerner-woman--nature-4",
+   "name": "European Grape-Stomp Champion",
+   "twist": "a vine-grower who plants only on volcanoes, jeers every slower treader out of the vat, and has tied for nine harvests running with the one person she cannot beat, a one-legged grandmother from the next valley",
+   "personality": "loud, shoving and unbearably competitive; she turns a stroll, a sneeze or a supper into a race and announces that you lost",
+   "archetypes": [
+    "rival",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a European face with fair, wind-pinked skin, high sharp cheekbones, a slightly crooked nose, narrow bright hazel eyes and a gap-toothed sneer; fiery copper-red hair in a high ragged ponytail",
+   "bodyText": "a slender build, long-legged and wiry, with a small high bust, a flat stomach and lean hard calves; fair pinked skin bare at the shoulders, the midriff and the whole length of her legs",
+   "heightCm": 164,
+   "clothes": "a vintner's harvest dress cut down to almost nothing: a white linen off-shoulder blouse knotted under the bust, an open-fronted ochre laced waist-cincher that leaves the stomach bare, an ochre skirt hitched to the hip on both sides over short white linen drawers, a vine-leaf garland round one thigh, bare feet, legs stained purple to the knee",
+   "clothingSubtype": "hitched-up harvest dress",
+   "kit": "a heavy bunch of black grapes; a hooked vine knife sheathed at the back of her belt",
+   "variant": "barefoot grape-treading, vine knife",
+   "work": "grows and presses grapes: stamps through the vat with high knees, then cuts a fresh bunch with the hooked knife and tosses it in",
+   "palette": [
+    [
+     "grape purple",
+     "#4b1d5a"
+    ],
+    [
+     "harvest ochre",
+     "#d99a2b"
+    ],
+    [
+     "bleached linen",
+     "#f4efe6"
+    ]
+   ],
+   "pose": "Mid-stomp in a high marching step, left knee driven up to her waist and juice dripping from the bare foot, right leg shin-deep in crushed grapes, she bunches her hitched skirt in her left fist and shakes a bunch of black grapes at the viewer in her right, shoulders thrown back, sneering with gap-toothed triumph.",
+   "shape": "walk or stride",
+   "setting": "In the morning, clear, in the Dragonkin's home: a fortress carved into a volcano, lava falls. A wide, low oak vat heaped with black grapes.",
+   "faces": [
+    "chin up, narrowed hazel eyes, a sizing-up smirk",
+    "huge gap-toothed winner's grin, purple juice on her cheek",
+    "nose wrinkled, teeth clenched, brows slammed down in a furious scowl",
+    "eyes bulging, jaw dropped in outrage, face as red as her hair"
+   ]
+  },
+  {
+   "id": "westerner-woman--nature-5",
+   "name": "European Touch-Me-Not Copycat",
+   "twist": "a greenhouse keeper who copies her monster-slaying heroine down to the scar, which she redraws in charcoal every morning, and who carries a touch-me-not that folds up at the first sign of danger, usually a moment after she does",
+   "personality": "starry-eyed and full of borrowed heroic phrases, all of them abandoned mid-word at the first loud bang",
+   "archetypes": [
+    "hero worshipper",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a European face with pale, rosy skin, a long oval shape, a fine straight nose, wide-set grey eyes and a soft, trembling lower lip; a charcoal-drawn scar slants across her left cheek; pale ash-blonde hair in a tall warrior's topknot with long loose sidelocks",
+   "bodyText": "a slender build, a tall grown woman with long legs, a slim waist, a modest bust and narrow graceful hips; pale rosy skin bare at the shoulders, the stomach and the legs",
+   "heightCm": 174,
+   "clothes": "a scant eastern swordswoman's costume: an indigo silk breast-wrap, a sheer celadon short jacket slipping off both shoulders, a peach silk sash knotted low on bare hips over very short indigo wrapped shorts, one indigo cloth arm-guard, peach ribbon ties wound round her bare thighs, oversized grey felt overshoes",
+   "clothingSubtype": "skimpy eastern swordswoman's silks",
+   "kit": "a round celadon-glazed pot holding a feathery touch-me-not plant with pink puff flowers, its leaves folded shut; a small charcoal stick tucked in her sash",
+   "variant": "potted touch-me-not",
+   "work": "keeps delicate greenhouse plants: strokes a leaf to test that it folds, then turns the pot a quarter round and waters the roots",
+   "palette": [
+    [
+     "celadon",
+     "#9ccbb0"
+    ],
+    [
+     "indigo silk",
+     "#2b3a78"
+    ],
+    [
+     "peach pink",
+     "#f2a7a0"
+    ]
+   ],
+   "pose": "Standing tall in a copied hero's stance, chest out, chin high and right fist planted on her hip, she gives herself away below: knees pressed together, toes turned in, her left arm hugging the glazed pot tight against her ribs, its feathery leaves folded shut, her wide grey eyes sliding to the viewer over a wobbling brave smile.",
+   "shape": "power stance",
+   "setting": "At dawn, in a storm, in the powder vault: raked white sand, copper-hooped black kegs in rows, one lantern behind thick glass, rain beyond the open door.",
+   "faces": [
+    "chin raised in a borrowed noble look, lower lip not quite steady",
+    "dazzling admiring grin, grey eyes shining, the charcoal scar creased",
+    "an over-practised heroic glare, brows forced low, cheeks puffed",
+    "eyes enormous and watery, mouth a wavering line, the charcoal scar smeared across her cheek"
+   ]
+  }
+ ],
+ "tokens": 9909,
+ "secs": 90
+}

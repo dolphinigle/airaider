@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 = mule-handler twisting round to sneer at the chain wrapped round her own ankle (turn); 2 = shy sentinel whirling a bladed bullroarer (overhead); 3 = haughty scholar lying on her flattened steel screen, one slipper ready to run (recline or lie); 4 = recruit jabbing a double-horn parrying weapon through a straw dummy (thrust or lunge); 5 = prim envoy vaulting a bench with a rope of iron pearls (leap); 6 = big-sister miner sweeping an iron ore bucket low over the water (side swing). The six shapes all differ, and the crowded sit, kneel, lean and walk are avoided. Without scenery they read as a tangle, a warning, a sulk, a drill, a flying duel and a heavy brawl."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--melee-unorthodox-1",
+   "name": "Self-Tangling Swingletree Mule-Handler",
+   "twist": "a mule-handler who fights with the chained wooden bar off her plough team, sneers at everyone else's footwork, and has been brought down by her own chain more often than by any enemy",
+   "personality": "Sarcastic, flustered and stubborn; apologises to mules and never to people.",
+   "archetypes": [
+    "klutz",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a soft heart-shaped elf face with long ears that tilt outward, fair skin dusted with freckles, heavy-lidded hazel eyes, a small scar through one brow, and a messy copper-blonde side plait coming loose",
+   "bodyText": "a curvy build with a full bust, a nipped waist, round hips and soft strong thighs; her throat, forearms and a strip of waist show",
+   "heightCm": 163,
+   "clothes": "a plain moss-green wool stable-corps jacket, cropped at the waist and unbuttoned low over a cream linen bodice, sleeves rolled to the elbow; snug fawn riding breeches with suede inner thighs; a wide brown belt; scuffed knee boots, one with its strap undone",
+   "clothingSubtype": "plain stable-corps uniform, worn half undone",
+   "kit": "an ash-wood swingletree bar as long as her arm, iron-capped at both ends, with a short hooked chain hanging from each cap; a curry brush tucked in her belt",
+   "variant": "chained swingletree bar",
+   "work": "Animal Handling: brushes down a mule's flank in long strokes; buckles a harness strap under its belly",
+   "palette": [
+    [
+     "moss green",
+     "#6f7d3c"
+    ],
+    [
+     "warm fawn",
+     "#c9a36b"
+    ],
+    [
+     "cream linen",
+     "#f0e4cc"
+    ]
+   ],
+   "pose": "Twisted at the waist with her back half to the viewer, she looks down over her shoulder at the swingletree's chain wound round her raised left ankle. She balances on her right foot, the wooden bar gripped in her right hand, her left hand tugging the chain, lip curled and cheeks pink.",
+   "shape": "turn",
+   "setting": "At dawn, in drifting dust, in the ember notary: cold volcanic stone, hollow red tabernacles, waxed oxblood veils, rows of black styluses.",
+   "faces": [
+    "heavy-lidded, unimpressed look, one brow raised, loose plait over her shoulder",
+    "lopsided smug grin, freckled cheeks lifted, ears tipped up",
+    "brows jammed together, teeth bared in a sneer, ears pinned back",
+    "eyes huge, mouth a wobbling line, face scarlet, hair fallen across her nose"
+   ]
+  },
+  {
+   "id": "elf-woman--melee-unorthodox-2",
+   "name": "Bullroarer Warning Sentinel",
+   "twist": "a sentinel too shy to challenge a trespasser aloud, who whirls a bladed bullroarer until whole warbands turn back, and has not once missed a watch",
+   "personality": "Awkward, gentle and unshakeable; dreads a conversation far more than an army.",
+   "archetypes": [
+    "recluse",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "a long, quiet elf face with pale grey-rose skin, wide-set silver eyes, a straight narrow nose, a smudge of blue paint under each eye, long level ears, and blunt-fringed ink-blue hair falling to her hips",
+   "bodyText": "a slender build with a long waist, small high bust, lean toned stomach and long legs; her shoulders, back, midriff and both thighs show",
+   "heightCm": 169,
+   "clothes": "a slate-blue halter bodice of soft hide cut open down the breastbone and laced across, bare-backed; a low-slung wrap skirt of bone-white wool slit to the hip on both sides over dark shorts; a deep ruffed collar of barn-owl feathers; wrapped forearms; flat laced sandals to the knee",
+   "clothingSubtype": "revealing owl-feather watch dress",
+   "kit": "a bladed bullroarer: a long leaf-shaped slat of dark yew edged in bronze, on an arm's length of braided cord with a wooden toggle grip",
+   "variant": "bladed bullroarer",
+   "work": "Intimidation: whirls the bullroarer in a widening circle; points a trespasser's way home with a silent straight arm",
+   "palette": [
+    [
+     "slate blue",
+     "#4a6484"
+    ],
+    [
+     "bone white",
+     "#e6dfcf"
+    ],
+    [
+     "yew brown",
+     "#5a3826"
+    ]
+   ],
+   "pose": "Standing tall on the balls of her feet, she whirls the bullroarer above her head, right arm straight up with the toggle in her fist, the cord taut and the bronze-edged slat flung out level. Her left hand pulls the feather collar up to her chin; above it her silver eyes are steady, her cheeks faintly pink.",
+   "shape": "overhead",
+   "setting": "In the morning, in light ashfall, in the quarry: a giant face carved from the rock, deserted posts, empty armour, threads of dark light.",
+   "faces": [
+    "calm, level gaze, chin sunk in the feather collar",
+    "small, proud, closed-lipped grin, ears lifted, cheeks warm",
+    "silver eyes narrowed cold, jaw set above the feathers",
+    "eyes round, blushing to the ear tips, collar yanked up over her mouth"
+   ]
+  },
+  {
+   "id": "elf-woman--melee-unorthodox-3",
+   "name": "Folding-Screen Racing Antiquary",
+   "twist": "a historian of dead chariot dynasties who finds everyone living beneath her, and fights with a steel folding screen because it keeps them all on the other side of it",
+   "personality": "Haughty, fastidious and quick to bolt; calls every retreat a change of scenery.",
+   "archetypes": [
+    "snob",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a narrow aristocratic elf face with porcelain skin, sharp cheekbones, arched thin brows, violet eyes, a beauty mark beside her lips, very long ears hung with pearl drops, and platinum hair in a high looped coil",
+   "bodyText": "a slender build with a swan neck, slim waist, gentle hips and very long legs, every line traced by the laced hide; her collarbones and a narrow laced gap down each flank show",
+   "heightCm": 175,
+   "clothes": "a skintight plum doeskin bodice, high-necked with an open teardrop at the collarbones, laced down both flanks over bare skin; matching tight-laced doeskin breeches; a short primrose silk shoulder cape; primrose wrist gloves; soft flat running slippers",
+   "clothingSubtype": "skintight laced-hide scholar's dress",
+   "kit": "a three-panel folding screen of thin steel, chest-high when stood up, lacquered pale jade with painted cranes and sharpened along its top edge, with a hand-strap on the back; a small parchment scroll",
+   "variant": "steel folding screen",
+   "work": "Lore: unrolls a brittle race chronicle across her knee; traces a painted chariot with one gloved finger",
+   "palette": [
+    [
+     "plum",
+     "#6b2f63"
+    ],
+    [
+     "primrose",
+     "#f2dc7a"
+    ],
+    [
+     "pale jade",
+     "#a5cdb4"
+    ]
+   ],
+   "pose": "Stretched on her side along two panels of the folding screen laid flat beneath her, the third panel standing upright behind her head. She props herself on her left elbow, the scroll open in her right hand, one leg long and the other drawn up with its slipper planted. Nose lifted, she slides a wary sidelong glance past the scroll.",
+   "shape": "recline or lie",
+   "setting": "At noon, in light ashfall, in the redslag race ditch: copper-red slag banks, green slag pillars, chariot axle caps wrapped in red leather.",
+   "faces": [
+    "chin raised, cool violet eyes looking down her nose",
+    "thin superior grin, one arched brow, pearl drops swinging",
+    "nostrils flared, lips pressed white, brows sharply drawn",
+    "violet eyes bulging, mouth agape, hair coil slipping sideways, sweat on her brow"
+   ]
+  },
+  {
+   "id": "elf-woman--melee-unorthodox-4",
+   "name": "Antelope-Horn Dummy-Mending Recruit",
+   "twist": "a forest-school recruit who drills with a double-horned parrying weapon long after everyone else has gone to supper, snaps at anyone who praises her, and secretly restuffs every straw dummy she runs through",
+   "personality": "Prickly, tireless and soft-hearted; denies being kind with her whole face.",
+   "archetypes": [
+    "tsundere",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a round-cheeked young adult elf face with warm golden-tan skin, large bright green eyes, a short upturned nose, a strip of linen plaster across its bridge, upswept ears, and thick rose-pink hair in two low tied bunches",
+   "bodyText": "a voluptuous build with a heavy bust, a soft drawn-in waist, wide hips and full thighs, filling the uniform tightly; her upper chest and the tops of her thighs show",
+   "heightCm": 165,
+   "clothes": "a body-hugging saffron wool cadet tunic with a square-cut neckline and two rows of horn buttons straining over the bust, belted hard at the waist and ending at the hip in split tails; fitted dark teal riding shorts; long teal wool stockings gartered at mid-thigh; stout ankle boots; a teal neckerchief",
+   "clothingSubtype": "body-hugging forest-school cadet uniform",
+   "kit": "a double-horn parrying weapon: two long spiralled black antelope horns pointing opposite ways, joined across a small round bronze hand-shield with a grip behind it; a hank of straw twine on her belt",
+   "variant": "antelope-horn parrying shield",
+   "work": "Nature: gathers shed horns from the bracken; ties a bent sapling to its stake",
+   "palette": [
+    [
+     "saffron",
+     "#e3a021"
+    ],
+    [
+     "dark teal",
+     "#14545a"
+    ],
+    [
+     "rose pink",
+     "#e58ba0"
+    ]
+   ],
+   "pose": "Shoulder driving in close, she jabs upward off her bent front leg, back heel lifted, the leading antelope horn sunk through a straw dummy's chest. Her right fist grips behind the bronze hand-shield; her left hand clutches the dummy's shoulder. Hair bunches flying, cheeks flushed, teeth gritted in fierce concentration.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, under a clear sky, in the drill square: pale packed earth, white footprints and circles painted across it, straw dummies in rows.",
+   "faces": [
+    "guarded pout, green eyes steady, straw caught in her hair",
+    "bright triumphant grin, plaster crinkling on her nose",
+    "brows knotted, cheeks puffed, shouting mouth, ears angled back",
+    "crimson to the ears, eyes swimming, mouth open in a stammer"
+   ]
+  },
+  {
+   "id": "elf-woman--melee-unorthodox-5",
+   "name": "Iron-Pearl Copycat Envoy",
+   "twist": "a prim young envoy who copies a legendary lady ambassador down to her lisp, her curtsy and her lethal rope of iron pearls, and hides behind perfect manners how filthy a meaning she finds in every treaty clause",
+   "personality": "Proper, adoring and secretly shameless; asks herself what her idol would do, then blushes at the answer.",
+   "archetypes": [
+    "hero worshipper",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "an oval elf face with smooth light-olive skin, demure down-tilted amber eyes, long dark lashes, a full lower lip, a tiny painted star under one eye, slim ears with gold cuffs, and glossy chestnut hair in a neat crown braid",
+   "bodyText": "a curvy build with a round bust, trim waist, flared hips and plush thighs; her shoulders, midriff and thighs are bare",
+   "heightCm": 163,
+   "clothes": "a tiny powder-blue brocade bodice, strapless and boned, ending above the ribs; a prim detached white lace ruff at the throat; high-cut ruffled white silk trunks with a blue bow at each hip; sheer white stockings with silver garters; white lace wrist cuffs; low-heeled blue court shoes",
+   "clothingSubtype": "skimpy court-envoy finery",
+   "kit": "a rope of walnut-sized iron pearls enamelled in lustrous ivory, twice her arm's length, with a heavy silver clasp at the end",
+   "variant": "iron-pearl rope",
+   "work": "Negotiation: smooths a treaty flat with both palms; slides it across the table with a deep curtsy",
+   "palette": [
+    [
+     "powder blue",
+     "#9cc3e6"
+    ],
+    [
+     "pearl ivory",
+     "#f6f0e2"
+    ],
+    [
+     "polished silver",
+     "#a9afb8"
+    ]
+   ],
+   "pose": "Caught mid-vault above the padded bench, both knees tucked to one side and toes pointed, she whips the rope of iron pearls forward from her right hand in one long curve, the silver clasp leading. Her left hand is held daintily out with the little finger raised. Her smile is polite, her cheeks very pink.",
+   "shape": "leap",
+   "setting": "In the afternoon, with rain on the windows, in the portrait gallery: crimson damask, gilt portraits frame to frame, a long padded bench, small brass picture lamps.",
+   "faces": [
+    "demure, polite smile, lashes lowered slightly over a direct gaze",
+    "radiant confident grin, chin tilted in her idol's manner",
+    "frosty courteous glare, lips tight, one brow up",
+    "blazing blush, wide glittering eyes, bitten lip, ruff knocked askew"
+   ]
+  },
+  {
+   "id": "elf-woman--melee-unorthodox-6",
+   "name": "Lunch-Bucket Solitary Delver",
+   "twist": "a veteran miner who packs lunch for the whole company in her iron ore bucket and calls them all darling, then goes down every shaft alone, with the same bucket on a chain, and lets nobody follow",
+   "personality": "Warm, teasing and unreadable; looks after everyone and confides in no one.",
+   "archetypes": [
+    "onee-san",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a mature, strong-boned elf face with deep bronze skin, sleepy dark-gold eyes, a wide knowing mouth, faint laugh lines, a nick in one long ear, and heavy wavy black hair with a white streak, tied loosely at the nape",
+   "bodyText": "a voluptuous build with a very full bust, a firm waist, broad hips and powerful thighs; her cleavage, right shoulder and upper thighs show",
+   "heightCm": 167,
+   "clothes": "a fitted blackened-iron breastplate cut low over a burnt-orange quilted bodice; one great layered pauldron on the left shoulder, the right arm bare to a plated gauntlet; hip plates over short orange quilted breeches; bare upper thighs above riveted knee-high greaves",
+   "clothingSubtype": "one-shouldered miner's half-plate",
+   "kit": "a dented iron ore bucket banded in brass, the size of a small keg, on a short thick chain with a wooden crossbar handle; a small brass oil lamp hooked at her belt",
+   "variant": "chained ore bucket",
+   "work": "Mining: winds a loaded bucket up the shaft; tips the ore out and picks through it with her thumb",
+   "palette": [
+    [
+     "blackened iron",
+     "#2f2d30"
+    ],
+    [
+     "burnt orange",
+     "#cf5a1e"
+    ],
+    [
+     "old brass",
+     "#b78e3f"
+    ]
+   ],
+   "pose": "Shin-deep in water, feet wide and hips turned hard, she sweeps the ore bucket in a low level arc at the end of its taut chain, both hands locked on the wooden crossbar at her hip. Her weight leans back against the pull, black hair swinging wide. She smiles with lazy amusement.",
+   "shape": "side swing",
+   "setting": "At night by lamplight, in cold air, in the sunken temple: white marble columns wading into a clear green bay, broken statues shimmering below, a beached rowing boat.",
+   "faces": [
+    "sleepy-eyed, knowing half smile, head slightly tilted",
+    "broad, teasing grin, dark-gold eyes crinkled at the corners",
+    "smile gone, flat cold stare, jaw hard",
+    "brows shot up, lips parted in a startled laugh, cheeks darkened with a blush"
+   ]
+  }
+ ],
+ "tokens": 8772,
+ "secs": 81
+}

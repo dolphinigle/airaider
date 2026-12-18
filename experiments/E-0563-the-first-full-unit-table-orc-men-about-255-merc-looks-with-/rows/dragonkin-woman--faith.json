@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 novice carrying an armful of iron masks planted with flowers while watering them (haul carry or drag). 2 haughty commander aiming a blazing silver lens (draw or aim). 3 flushed temple creditor casting light from coin scales (cast or channel). 4 gullible cold sellsword leaning on a stained-glass sword to poke a hanging raindrop (lean). 5 hot-headed sea captain flat on her back on an upturned boat, quarrelling with a seashell (recline or lie). 6 ragged deserter smith jabbing a glowing poker behind her while saving her baked turnip (turn). The six shapes all differ. None is an overhead or side swing, and all sit among the table's less used shapes. Without scenery they still read as tending, exposing, collecting, wondering, sulking and scrounging."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--faith-1",
+   "name": "Mask-Planting Watering-Pot Novice",
+   "twist": "a novice of a garden shrine who plants flowers in old iron prison masks because she feels sorry for them, greets each one by name, and blinds restless ghosts with the same blessed water she gives the seedlings",
+   "personality": "openly affectionate, tireless and green; hugs first, asks later, and tries again after every failure",
+   "archetypes": [
+    "deredere",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a soft heart-shaped face with warm peach skin, big leaf-green slit-pupilled eyes, a dimpled smile and a smudge of soil on her nose; short ridged tan horns curling back like young fern tips, a few mint scales on her cheekbones, fluffy apricot hair in two loose low bunches",
+   "bodyText": "voluptuous build, heavy bust, soft waist, wide hips and full thighs; warm peach skin with a few mint scales on the shoulders and hips, bare midriff and thighs, a thick mint-green dragon tail",
+   "heightCm": 172,
+   "clothes": "a low-cut cream linen bodice laced under the bust with green cord, sleeves pushed off both shoulders, midriff bare; short moss-green wrapped shorts under an open-fronted gardener's half-skirt tucked up at one hip; soil-stained rolled stockings and wooden-soled clogs",
+   "clothingSubtype": "shrine gardener's off-shoulder bodice and tucked half-skirt",
+   "kit": "a long-spouted copper watering pot engraved with sun rays and filled with glowing blessed water, three iron masks planted with white and yellow flowers, a small trowel in her belt",
+   "variant": "blessed copper watering pot",
+   "work": "Nature: presses seedlings into potted soil with both thumbs; tips the long spout along a row of sprouts",
+   "palette": [
+    [
+     "fern green",
+     "#5f9a3f"
+    ],
+    [
+     "bright copper",
+     "#c8703a"
+    ],
+    [
+     "clotted cream",
+     "#f3e6c8"
+    ]
+   ],
+   "pose": "Leaning back a little under the load, hips tilted and one knee lifted to steady it, she hugs three flower-filled iron masks against her chest with her left arm. Her right hand tips the copper watering pot so a thin stream of glowing water arcs into the topmost mask. She beams, cheek pressed to the petals, tail curled up for balance.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in rain, in the mask corridor: riveted rust-brown iron plates, shelves of empty iron masks, a thick round door with five bolts, rain dripping through a ceiling grate.",
+   "faces": [
+    "bright open eyes and a soft dimpled smile, head tipped warmly",
+    "a huge beaming grin, cheeks round, eyes shining",
+    "brows pinched hard, cheeks puffed, lips pressed in a determined scowl",
+    "eyes round and mouth wide open, blushing to the horns, a petal stuck to her cheek"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--faith-2",
+   "name": "Twice-Checking Truth-Lens Commander",
+   "twist": "a highborn shrine-guard commander who examines every gift, oath and compliment twice through a blessed lens that burns away lies, and who has her own bodyguards followed by other bodyguards",
+   "personality": "icy, snobbish and suspicious of every kindness; commands superbly because she has already imagined each betrayal",
+   "archetypes": [
+    "paranoid",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a long aristocratic face with cool porcelain skin, narrow lemon-yellow slit-pupilled eyes, a thin arched nose, a beauty mark under the lower lip and plum-painted lips; tall straight black horns ringed with silver, a few pearl scales along the jaw, sleek white hair in a severe high coil",
+   "bodyText": "curvy build, full bust, cinched waist and round hips on very long legs; cool porcelain skin with a few pearl scales on the throat and shoulders, bare upper back and a deep neckline, a sleek pearl-white dragon tail",
+   "heightCm": 180,
+   "clothes": "a skintight plum satin corset with a deep plunging neckline and high stiff collar, long fitted pearl-silk gloves, skintight plum hide breeches laced up the outside of both thighs so strips of skin show, tall heeled black riding boots",
+   "clothingSubtype": "noble commander's corset and laced breeches",
+   "kit": "a round rock-crystal lens the size of a plate in a silver frame on a slim forearm-long silver handle, a small locked silver casket at her belt",
+   "variant": "silver-framed truth lens",
+   "work": "Leadership: walks a line of recruits raising the lens to each face; taps the handle on a campaign map to place each squad",
+   "palette": [
+    [
+     "midnight plum",
+     "#4a1f4f"
+    ],
+    [
+     "pearl white",
+     "#ece8ee"
+    ],
+    [
+     "sharp lemon",
+     "#e8dc3a"
+    ]
+   ],
+   "pose": "Standing side-on with her weight on a straight back leg, she levels the silver-framed lens at the full stretch of her right arm, a hard narrow beam of white-gold light blazing out of the crystal. Her left hand grips her right wrist to steady the aim. Chin raised, one eye narrowed along the handle, lip curled in contempt, tail rigid behind her.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in bitter cold, in the shipyard cradle: a half-built warship towering on its slip, pale curved ribs against the sky, a giant unpainted eagle figurehead, shavings underfoot.",
+   "faces": [
+    "chin high, eyelids half lowered, one brow lifted in doubt",
+    "a thin superior grin, eyes gleaming, sure she was right",
+    "eyes slitted and nostrils flared, lips drawn back in a cold snarl",
+    "eyes bulging, a lock of hair sprung loose from the coil, mouth twisted in scandalised horror"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--faith-3",
+   "name": "Price-List Coin-Scale Creditor",
+   "twist": "a temple creditor who sells her affection by weight and openly drools over any rich man with good shoulders, yet once swore on her holy scales to honour every bargain and has bled for a single copper owed",
+   "personality": "greedy, flirtatious and shamelessly lustful; unbreakably honest the moment a price is agreed",
+   "archetypes": [
+    "kanedere",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a fine foxlike face with golden-beige skin, always flushed deep pink across the cheeks and nose, heavy-lidded amber slit-pupilled eyes, a pointed chin and a parted glossy mouth with one small fang; slender gilt-tipped horns swept back, a few bronze scales at the temples, black hair in a thick side braid wound with gold coins",
+   "bodyText": "slender build, small high bust, narrow waist, long neck and slim legs; golden-beige skin with a few bronze scales on the backs of the hands and throat, covered by close-fitting cloth, a thin whip-like bronze dragon tail",
+   "heightCm": 171,
+   "clothes": "a high-necked raspberry brocade gown fitted closely from throat to hip, with long tight sleeves and a row of tiny gold buttons down the front, the ankle-length skirt cut narrow; a broad black velvet waist sash hung with small gold coins, pointed black slippers",
+   "clothingSubtype": "temple creditor's fitted brocade gown",
+   "kit": "a large hand-held gold balance scale with two chained pans, one heaped with blessed coins, and a falconer's glove tucked in her sash",
+   "variant": "holy coin balance scale",
+   "work": "Animal Handling: feeds strips of meat to the company's hawks from her glove; smooths each bird's feathers while checking its leg ring",
+   "palette": [
+    [
+     "raspberry brocade",
+     "#b3184f"
+    ],
+    [
+     "coin gold",
+     "#e0ac2b"
+    ],
+    [
+     "soot black",
+     "#1d1a1f"
+    ]
+   ],
+   "pose": "Poised on the ball of her front foot, back arched and hip pushed out, she holds the gold scale high on her outstretched left arm, one pan sunk under a heap of blazing coins. Her right palm pushes forward, driving a fan of golden spirit light ahead of her. Cheeks flushed, lips parted, heavy-lidded eyes hungry, braid and tail flying back.",
+   "shape": "cast or channel",
+   "setting": "At night by lamplight, in a storm, in the bone-carver's nook: antlers, tusks and whale teeth packed to the ceiling, half-carved ivory saints, white dust, a lamp behind a water-filled globe.",
+   "faces": [
+    "flushed cheeks, heavy-lidded appraising eyes, lips slightly parted",
+    "deeply flushed, a greedy fanged grin, eyes glittering",
+    "flushed and glaring, brows low, jaw set, fang bared",
+    "scarlet to the horn tips, eyes huge, a wobbling delighted open mouth"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--faith-4",
+   "name": "Wish-Believing Stained-Glass Sellsword",
+   "twist": "a holy blade-for-hire who feels nothing about killing and reads every contract in silence, but believes any fairy story a stranger tells her, and has been paid twice in magic beans",
+   "personality": "flat, dry and businesslike about work; wide-eyed and utterly trusting about everything else",
+   "archetypes": [
+    "innocent",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a smooth oval face with pale rose skin, large calm sky-blue slit-pupilled eyes, straight dark brows and a small serious mouth; smooth coral-red horns curving up like a crescent, a few coral scales across the bridge of the nose, glossy dark-brown hair cut in a blunt chin-length bob",
+   "bodyText": "curvy build, full bust, soft waist and rounded hips with strong thighs; pale rose skin with a few coral scales on the collarbones and knees, bare thighs and one bare shoulder, a smooth coral-red dragon tail",
+   "heightCm": 169,
+   "clothes": "a shaped vermilion-lacquered lamellar cuirass fitted over the bust and waist, one large layered shoulder guard on the left and the right shoulder bare, a short split skirt of lacquered plates over fitted white shorts, bare thighs, vermilion greaves and white split-toed boots",
+   "clothingSubtype": "one-shouldered lacquered lamellar with bare thighs",
+   "kit": "a longsword whose blade is blue, gold and white stained glass set in lead lines, with a brass hilt, and a glazier's pouch at her hip",
+   "variant": "stained-glass longsword",
+   "work": "Crafting: scores a pane of coloured glass with a diamond point; presses the cut piece into its lead strip",
+   "palette": [
+    [
+     "vermilion lacquer",
+     "#d8371f"
+    ],
+    [
+     "porcelain sky blue",
+     "#8cc6e6"
+    ],
+    [
+     "brass gold",
+     "#c9a045"
+    ]
+   ],
+   "pose": "Leaning far forward with her weight on the grounded stained-glass sword, left hand folded over its brass pommel, one heel lifted behind her, she reaches out her right forefinger to touch a single raindrop hanging motionless before her nose. Her eyes are crossed slightly on the drop, lips parted in solemn wonder, tail tip curled.",
+   "shape": "lean",
+   "setting": "At noon, in drifting ash, in the pavilion of suspended rain: motionless raindrops hanging in the air, a strange glazed palace, blue raindrop porcelain, black lacquered rods.",
+   "faces": [
+    "blank and calm, level blue eyes, mouth a small straight line",
+    "a sudden radiant trusting grin, eyes wide and sparkling",
+    "eyes gone flat and cold, brows level, jaw hard",
+    "mouth a perfect round O, eyes enormous, bob fluffed out, cheeks pink"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--faith-5",
+   "name": "Seashell-Threatening Trident Marshal",
+   "twist": "a sea-shrine keeper who took command of a shipwrecked crew by head-butting their captain, has carried every one of them on her back since, and picks fights with anything that answers back, including seashells",
+   "personality": "explosive, bossy and magnificent; swings first, thinks never, and would drown before she left one of her people behind",
+   "archetypes": [
+    "born leader",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a broad bold face with sun-bronzed skin, fierce orange slit-pupilled eyes, thick brows, a scar through the left eyebrow and a wide mouth with sharp canines; heavy branching turquoise horns like coral, a few turquoise scales over the brows, a wild salt-stiff mane of orange hair",
+   "bodyText": "voluptuous build, very full bust, strong soft waist, broad hips and powerful thighs; sun-bronzed skin with a few turquoise scales on the shoulders and thighs, belly, hips and legs mostly bare, a heavy finned turquoise dragon tail",
+   "heightCm": 175,
+   "clothes": "a skimpy bandeau of knotted turquoise sailcloth held by a bone ring between the breasts, tiny side-tied hide shorts sitting low on the hips, a sagging belt of bone-white shells, one fishnet sleeve on the left arm, bare feet with rope anklets",
+   "clothingSubtype": "castaway sea-shrine bandeau and tied shorts",
+   "kit": "a three-pronged bronze trident with pearl-set tines and a rope-wrapped haft, and a large spiral seashell",
+   "variant": "pearl-set bronze trident",
+   "work": "Intimidation: cracks her knuckles one by one over a ransom table; slams the trident butt down beside a debtor's boots",
+   "palette": [
+    [
+     "reef turquoise",
+     "#1fa79f"
+    ],
+    [
+     "flame orange",
+     "#f0702a"
+    ],
+    [
+     "shell bone",
+     "#e6d9bd"
+    ]
+   ],
+   "pose": "Sprawled on her back along an upturned boat hull, one knee drawn up and the other leg hanging over the side, she holds a spiral seashell above her face in her right hand and glares into its opening, teeth bared as if it had insulted her. Her left hand rests on the trident lying along her hip, tail draped down the planks.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in dusty haze, in the sunken city: rooftops half under the sea, shell totems, hanging nets, tide pools, one upturned wrecked boat.",
+   "faces": [
+    "steady commanding stare, one scarred brow raised, mouth firm",
+    "a huge sharp-toothed grin, chin thrust up, eyes blazing",
+    "full roar, brows crashing down, canines bared, mane bristling",
+    "jaw dropped sideways, eyes popping, face burning red beneath the bronze"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--faith-6",
+   "name": "Turnip-Baking Pyre-Poker Deserter",
+   "twist": "a runaway smith of the inquisition's pyre-house who stole its blessed poker, kicks apart every pyre she finds before anyone can be burned, bakes her supper in the embers, and has owed the whole company money since spring",
+   "personality": "a cheerful sponger with a filthy temper; complains about every free meal and always turns up when it matters",
+   "archetypes": [
+    "freeloader",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a lean angular face with ash-pale skin, tired slate-violet slit-pupilled eyes with dark circles, a crooked once-broken nose, soot on one cheek and a lopsided mouth; jagged charcoal horns, the right one snapped short, a few smoky violet scales on the cheeks, choppy ash-blonde hair hacked at the nape",
+   "bodyText": "slender build, small bust, flat waist, narrow hips and long wiry legs; ash-pale skin with a few smoky violet scales down the spine and forearms, showing at the torn back and one bare arm, a long thin smoky violet dragon tail",
+   "heightCm": 178,
+   "clothes": "a ragged body-hugging inquisition forge uniform: a close-fitted faded violet-blue jacket with tarnished buttons, the right sleeve torn off and the back ripped open between the shoulder blades, slim charcoal wool breeches patched at the knees, a scorched rust-red waist sash, mismatched scuffed boots, one burnt work glove on the left hand",
+   "clothingSubtype": "ragged deserter's fitted forge uniform",
+   "kit": "a long hooked iron fire-poker with a prayer-knot grip and a white-hot glowing tip, and a steaming baked turnip",
+   "variant": "blessed iron fire-poker",
+   "work": "Smithing: rakes coals over a bent blade with the poker; straightens it on the anvil with short flat taps",
+   "palette": [
+    [
+     "faded violet-blue",
+     "#6a6c9e"
+    ],
+    [
+     "scorched rust",
+     "#a4472a"
+    ],
+    [
+     "pyre charcoal",
+     "#3a3638"
+    ]
+   ],
+   "pose": "Half turned away with her torn-open back to the viewer, weight on her front foot, she twists to scowl back over her right shoulder. Her bare right arm jabs the glowing fire-poker backwards at hip height, its white-hot tip trailing holy fire. Her gloved left hand clutches a steaming baked turnip safely to her chest, one bite missing, her tail whipping wide.",
+   "shape": "turn",
+   "setting": "At dawn, in snowfall, on the penitents' road: a mountain road of small stone shrines, tall unlit pyres, empty gibbets, tattered holy banners, burned books in the snow.",
+   "faces": [
+    "bored tired eyes, mouth tugged down at one corner, soot on her cheek",
+    "a shameless lopsided grin, one brow cocked, eyes crinkled",
+    "deep scowl, crooked nose wrinkled, teeth gritted",
+    "eyes wide and cheeks bulging with food, caught out, crumbs on her lips"
+   ]
+  }
+ ],
+ "tokens": 9941,
+ "secs": 90
+}

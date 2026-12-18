@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 burning forest, hauling a snow-white fireproof cloth out of a brazier with long tongs (haul carry or drag); 2 sulphur vents, hornbill-costumed fighter skidding low with two split shear blades (kneel or crouch); 3 grey shore, barefoot stroll in a half-basted general's coat, boots in hand (walk or stride); 4 cathedral spires, foot up on a fallen statue's head, sewing stone into a silk hem (power stance); 5 saddlery, riding a stuffed warhorse backwards while creasing the seam of its coat (sit). No shape repeats, and overhead, recline and leap are left out. Without scenery: a lucky laundry bet, a war on bad hems, an accidental general off duty, a polite murder, a snob dressing a horse."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--tailoring-1",
+   "name": "Desert Fire-Laundry Wagerer",
+   "twist": "a tailor of fireproof salamander-wool cloaks who washes them in hellfire because water is rude to them, and bets his eyebrows on every wash, which is why he only has one",
+   "personality": "Sunny, reckless and baffling; talks to cloth as if it were a nervous guest, bets on anything, and is right just often enough to be dangerous.",
+   "archetypes": [
+    "gambler",
+    "cloudcuckoolander"
+   ],
+   "changed": "",
+   "face": "a Desert face with warm brown skin, a strong hooked nose, long heavy-lashed amber eyes, one thick black eyebrow and one singed away to a faint line, short curly black hair with scorched copper tips, a neat short goatee",
+   "bodyText": "bara build, massive sculpted chest, thick shoulders and arms, hard carved abs, heavy thighs; smooth brown skin bare from the breastbone to the hips, shining with sweat",
+   "heightCm": 186,
+   "clothes": "a verdigris bronze scale collar covering the shoulders and upper chest, one large scaled pauldron on the left shoulder, bare sculpted midriff, long scaled gauntlets over quilted white mitts, a narrow copper belt, fitted copper-brown hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bronze greaves over tall desert boots",
+   "clothingSubtype": "half-armour of bronze scale on bare skin",
+   "kit": "long-handled iron cloth tongs, a snow-white salamander-wool cloak, a pair of bone dice on a wrist cord",
+   "variant": "long cloth tongs",
+   "work": "Tailoring: grips a fireproof cloak with the tongs and hauls it out of the flames; snaps it flat and checks every seam for scorch marks",
+   "palette": [
+    [
+     "verdigris bronze",
+     "#3f8f7d"
+    ],
+    [
+     "salamander white",
+     "#f2ece0"
+    ],
+    [
+     "burnt copper",
+     "#b8683a"
+    ]
+   ],
+   "pose": "Leaning far back with both heels dug in and thighs straining, he hauls on the long iron tongs with both gauntleted hands, dragging a snow-white cloak half out of the flames. The clean cloth stretches taut in front of him, its trailing edge still burning. Chin up, he grins in wild delight, his one eyebrow raised.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in a storm, in the burning forest: trees aflame, charred ground, hanging chains, a great iron hellfire brazier.",
+   "faces": [
+    "head tilted, one eyebrow lifted, a dreamy half-smile as if listening to something odd",
+    "a broad, gleaming gambler's grin, chin high, eyes bright with luck",
+    "his single brow driven down hard, jaw set, amber eyes burning",
+    "eyes huge, mouth a round O, his last eyebrow smoking at the tip"
+   ]
+  },
+  {
+   "id": "southerner-man--tailoring-2",
+   "name": "Tribal Hornbill Hem Crusader",
+   "twist": "a masquerade costume-maker who has sworn war on every crooked hem in the world, marches against whole armies over their coats, and spares any enemy whose stitching is straight",
+   "personality": "Fierce, tireless and utterly sincere; holds himself to a harsher standard than anyone and unpicks his own victories to find the flaw.",
+   "archetypes": [
+    "crusader",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "a Tribal face with deep brown skin, high broad cheekbones, a wide straight nose, full lips and intense dark eyes, a row of small white paint dots across each cheekbone, black hair in tight rows drawn back under the headdress",
+   "bodyText": "hunk build, broad shoulders, full chest, defined abs, long powerful legs; smooth brown skin bare at the stomach, upper arms and thighs, wet with rain",
+   "heightCm": 185,
+   "clothes": "a hornbill festival costume: a carved ivory-and-pink bird-bill headdress worn above the brow with the face clear, a short mantle of glossy black feathers over the shoulders, a fitted ultramarine beaded vest open down the chest, a thick beaded belt, a short pleated ultramarine wrap over dark fitted shorts, black feather cuffs at wrists and calves, hide sandals",
+   "clothingSubtype": "bird masquerade costume",
+   "kit": "a giant pair of cloth shears unpinned into two single-edged iron blades, each with a ring-shaped grip bound in pink cord",
+   "variant": "split giant shears",
+   "work": "Tailoring: lays feathers in overlapping rows along a mantle and stitches each quill down; measures the hem with a knotted cord and rips out any row that wavers",
+   "palette": [
+    [
+     "ultramarine",
+     "#2b3fb0"
+    ],
+    [
+     "hibiscus pink",
+     "#e0457b"
+    ],
+    [
+     "feather black",
+     "#1d1b20"
+    ]
+   ],
+   "pose": "Skidding low on his right knee, left leg stretched long to the side, he sweeps one shear blade flat at ankle height with his right hand. His left hand holds the second blade back beside his hip, point down. The black feather mantle flares open behind his shoulders. His wet face is fixed forward, brows drawn, teeth bared.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in rain, at the sulphur vents: a barren hollow of steaming cracks rimmed with bright yellow crystals, grey bubbling mud pots.",
+   "faces": [
+    "level, searching stare, lips pressed, as if inspecting the viewer's collar",
+    "a proud, confident grin, white teeth, chin lifted under the carved bill",
+    "brows slammed together, teeth bared, nostrils flared in righteous fury",
+    "eyes bulging in horror, mouth twisted, the headdress slipping crooked over one brow"
+   ]
+  },
+  {
+   "id": "southerner-man--tailoring-3",
+   "name": "Tribal Half-Sewn General",
+   "twist": "a uniform tailor who tried on a general's unfinished coat to check the sleeves, was saluted by the whole army, and has been too comfortable to correct them ever since",
+   "personality": "Slow-smiling, drowsy and impossible to rush; wants only to go home and sew, yet somehow always gives the one order that saves everybody.",
+   "archetypes": [
+    "reluctant hero",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a Tribal face with rich brown skin, a long oval shape, a broad soft nose, sleepy hooded dark-brown eyes, a small gap between the front teeth, shoulder-length black locks tied loosely back with white tailor's tape",
+   "bodyText": "hunk build, wide shoulders, firm full chest, flat ridged stomach, long strong legs; smooth brown skin bare down the front of the open coat and along the sleeveless left arm",
+   "heightCm": 188,
+   "clothes": "a knee-length mustard-gold general's coat worn open on a bare chest, big white basting stitches and chalk lines along every seam, the right sleeve finished with russet cuff and brass buttons, the left sleeve not yet sewn on and the arm bare, one gold-fringed epaulette, fitted russet cavalry breeches rolled to the knee, a wide brown belt, bare feet",
+   "clothingSubtype": "open officer's coat, half finished",
+   "kit": "a pair of tall russet cavalry boots tied together by their laces, a needle hanging on white thread from the coat cuff, a round pincushion strapped to the left wrist",
+   "variant": "basting needle and thread",
+   "work": "Tailoring: bastes a uniform sleeve in long white stitches; slips the coat on, rolls the shoulder and chalks where it pulls",
+   "palette": [
+    [
+     "mustard gold",
+     "#c9921f"
+    ],
+    [
+     "russet",
+     "#7a3320"
+    ],
+    [
+     "basting white",
+     "#f4f1e8"
+    ]
+   ],
+   "pose": "Strolling barefoot in mid-step, hips loose and shoulders slack, he dangles the tied boots from two fingers of his right hand. His bare left arm hangs easy, thumb hooked in his belt. The unfinished coat swings open round his knees, a needle trailing from its cuff on a long white thread. He gives a sleepy, lopsided smile.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in gloom, on the grey shore: a black sea, bone piles, broken grave markers, rusted shields, green grave-light.",
+   "faces": [
+    "hooded eyes, loose mouth, the calm look of a man nearly asleep",
+    "an easy, gap-toothed grin, one brow up, completely sure of himself",
+    "eyes suddenly wide awake and hard, jaw tight, the smile gone",
+    "brows shot up, cheeks puffed, a needle and thread dangling from his lips"
+   ]
+  },
+  {
+   "id": "southerner-man--tailoring-4",
+   "name": "Tribal Stone-Hem Gift Tailor",
+   "twist": "a charming tailor who makes a free silk coat for anyone his captain wants gone, sews broken statue into the hem, and kindly recommends the scenic ferry",
+   "personality": "Warm, attentive and beautifully mannered; remembers every birthday, bears no grudges, and has never lost an hour's sleep over a customer.",
+   "archetypes": [
+    "affably evil",
+    "ruthless pragmatist"
+   ],
+   "changed": "",
+   "face": "a Tribal face with golden-tanned skin, a square jaw, a flat broad-bridged nose, narrow light-hazel eyes with smile creases, a thin dark tattooed line down the chin, glossy black hair in a high topknot with shaved sides",
+   "bodyText": "bara build, huge sculpted pectorals, boulder shoulders, deep-cut abs, thick bare thighs; smooth tanned skin showing almost everywhere, dusted with pale stone powder",
+   "heightCm": 187,
+   "clothes": "a jade-green fundoshi tied firmly with a twisted cord at the hips, a straw-coloured cotton belly band wrapped low on the waist below bare abs, a very short sleeveless jade festival jacket hanging open off the chest, straw-coloured wrapped shin guards, split-toed cloth socks and straw sandals",
+   "clothingSubtype": "skimpy Japanese festival dress",
+   "kit": "a plum silk long coat with a half-closed hem, a straight steel needle on heavy waxed thread, a fist-sized chip of carved grey stone, a small cloth pouch of stone chips at the hip",
+   "variant": "steel needle, stone-weighted hem",
+   "work": "Tailoring: pushes a stone chip deep into a silk hem; closes it with tiny hidden stitches and lifts the coat to feel how it hangs",
+   "palette": [
+    [
+     "jade green",
+     "#2f9a63"
+    ],
+    [
+     "plum silk",
+     "#6b2a6e"
+    ],
+    [
+     "pale straw",
+     "#e6d59a"
+    ]
+   ],
+   "pose": "Standing tall with his left foot planted up on a fallen statue's head, he has the plum silk coat spread over his raised bare thigh. His left hand pushes a carved stone chip into the open hem. His right hand draws the needle out to the side, waxed thread taut across his chest. He looks up with a courteous, delighted smile.",
+   "shape": "power stance",
+   "setting": "At night by lamplight, in drifting dust, among the cathedral spires: buttresses high above the city, cracked statues, empty plinths, a fallen statue's head, one iron lantern.",
+   "faces": [
+    "polite, attentive smile, hazel eyes crinkled and not quite warm",
+    "a generous, dazzling grin, head tipped as if offering a present",
+    "the smile wiped flat, eyes cold and narrow, jaw like stone",
+    "eyebrows leaping, cheeks reddening, lips pursed over a pricked thumb"
+   ]
+  },
+  {
+   "id": "southerner-man--tailoring-5",
+   "name": "Beach Warhorse Couture Snob",
+   "twist": "the shortest man in the company and its horse-coat tailor, who holds that only warhorses have the breeding to wear clothes, and loudly tells every soldier twice his size that he is built like a barrel in a sack",
+   "personality": "Loud, spiteful and magnificently stuck-up; pushes people about to feel taller, and saves his only tenderness for horses, even a stuffed one.",
+   "archetypes": [
+    "bully",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Beach face with sun-dark brown skin, sharp cheekbones, a narrow upturned nose, bright green-brown eyes under arched brows, a small scar through the upper lip, a wind-tossed crop of sun-bleached bronze hair",
+   "bodyText": "lean build, wiry and tight, narrow waist, crisp abs, sinewy arms and long calves; smooth brown skin bare across the whole chest, stomach and sides of the thighs",
+   "heightCm": 175,
+   "clothes": "a silver-grey wolf-pelt collar fastened with a bone toggle over bare shoulders and a bare chest, a brick-red wrapped hide loincloth over short fitted hide shorts, open at the sides of the thighs, a low bone-studded belt, fur-trimmed hide armbands, tall lace-up hide boots with grey fur cuffs",
+   "clothingSubtype": "revealing northern hunter's furs",
+   "kit": "a curved boar tusk polished smooth for creasing seams, a sky-blue quilted horse coat with brick-red tassels, a bone needle case on the belt",
+   "variant": "boar-tusk seam creaser",
+   "work": "Tailoring: pulls a quilted horse coat tight and rubs its seam flat with the boar tusk; knots a tassel to the corner and flicks it straight",
+   "palette": [
+    [
+     "sky blue",
+     "#5fa8d8"
+    ],
+    [
+     "wolf silver",
+     "#a9a9ad"
+    ],
+    [
+     "brick red",
+     "#a63a28"
+    ]
+   ],
+   "pose": "Sitting astride a stuffed warhorse back to front, knees gripping and lean stomach folded forward, he bears down on the boar tusk with his right hand, rubbing a seam flat along the sky-blue horse coat. His left fist pulls the quilted cloth tight beside his thigh. His nose is in the air, lip curled in a superb sneer.",
+   "shape": "sit",
+   "setting": "At noon, in fog, in the saddlery: tooled chestnut saddles on half-barrel stands, curtains of bridles, brass studs in trays, a life-sized stuffed warhorse in half-finished armour.",
+   "faces": [
+    "nose lifted, lids lowered, one corner of the mouth curled in faint disgust",
+    "a cocky, sharp-toothed grin, eyebrows arched, hugely pleased with himself",
+    "snarling, scarred lip drawn up, eyes blazing, neck cords tight",
+    "sneer collapsed, eyes round, cheeks burning, bronze hair sticking straight up"
+   ]
+  }
+ ],
+ "tokens": 8878,
+ "secs": 81
+}

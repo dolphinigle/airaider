@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sitting on an upturned boat, salmon on an ice fork, empty palm out for coin (sit); 2 twisting round to check his own back hem with a ribbon frozen straight (turn); 3 ramming an ice-toothed man-catcher forward (thrust or lunge); 4 blowing a smug plume of frost off his palm (cast or channel); 5 hugging a heavy ice brick with a tentacle sealed in it (haul carry or drag); 6 catching a blade on a forearm cased in ice (brace or block). No shape repeats and none is near its cap. Without the scenery they still read as a greedy bargain, a vain check, a bully's grab, a tease, a gentle jailer and a man who welcomes the blow."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--frost-1",
+   "name": "Butterscotch Salmon-Fork Bargainer",
+   "twist": "a contract bargainer who eats the client's whole dinner before he names his price, passes the best bits to everyone at the table, and would sell that same table to a better bidder before the plates are cleared",
+   "personality": "jolly, greedy and generous with food, ice-cold and exact with money",
+   "archetypes": [
+    "foodie",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a handsome butterscotch-scaled dragon face with a short broad muzzle, cream scales under the jaw, two thick ridged horns curling back like a ram's, small fin ears and calculating mint-green eyes",
+   "bodyText": "hunk dragon build, broad shoulders, full chest, narrow waist and strong thighs, butterscotch scales all over with a cream chest and throat, a thick smooth tail",
+   "heightCm": 184,
+   "clothes": "a skintight claret hide jerkin laced up both sides over bare scales, its neck cut deep to show the cream chest, skintight claret hide breeches laced down the outer thighs, fur-cuffed ankle boots, a narrow belt with a fat coin pouch",
+   "clothingSubtype": "laced hide sellsword skins",
+   "kit": "a long iron feasting fork with two clear ice tines, a strip of smoked salmon, a pewter plate, a fat coin pouch",
+   "variant": "ice-tined feasting fork",
+   "work": "Negotiation: slides a contract across the table with one claw, then taps the price with his fork until the other side nods",
+   "palette": [
+    [
+     "butterscotch",
+     "#d39a4a"
+    ],
+    [
+     "claret",
+     "#6b1830"
+    ],
+    [
+     "ice mint",
+     "#bfe6dc"
+    ]
+   ],
+   "pose": "Sitting with his knees spread wide and tail curled round one boot, the pewter plate balanced on his left thigh. His right hand lifts the long fork, a strip of salmon speared on its ice tines near his grinning mouth. His left hand is held out flat, palm up and empty, his eyes cool and steady.",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, in the Northerners' home: a longhouse town of dark timber, snowy roofs, a frozen fjord. An upturned rowing boat for a seat.",
+   "faces": [
+    "lids half lowered, a polite closed-mouth smile, weighing the viewer up",
+    "a broad toothy grin, cheeks full, one brow raised",
+    "smile gone, jaw set, mint eyes flat and cold under lowered brows",
+    "mouth hanging open, eyes round, a flake of salmon stuck to his chin"
+   ]
+  },
+  {
+   "id": "dragonkin-man--frost-2",
+   "name": "Heather Frozen-Ribbon Hem Gambler",
+   "twist": "a tailor who bets a month's pay with anyone that his hems are level to a hair, always wins, and then unpicks the whole coat because he did not win by enough",
+   "personality": "fussy, quick-witted and restless, as hooked on the wager as on the perfect stitch",
+   "archetypes": [
+    "gambler",
+    "perfectionist"
+   ],
+   "changed": "",
+   "face": "a sleek heather-purple dragon face with a narrow elegant muzzle, pale lilac cheeks, slim straight horns swept back with small brass caps, a row of tiny brow spines and sharp primrose-yellow eyes",
+   "bodyText": "hunk dragon build, wide shoulders tapering to a trim waist, firm round backside and solid legs, heather-purple scales all over with a pale lilac chest and throat, a long tapered tail",
+   "heightCm": 181,
+   "clothes": "a bottle-green wool doublet cut close to every muscle, with a high buttoned collar, long tight sleeves and a short flared back hem edged in primrose braid, fitted bottle-green breeches, tall soft brown boots, a pincushion strapped to the left wrist",
+   "clothingSubtype": "immaculate fitted tailor's doublet",
+   "kit": "a long primrose silk measuring ribbon frozen straight and sharp as a rapier with a frosted brass hilt, a gold coin, a wrist pincushion",
+   "variant": "frozen-ribbon rapier",
+   "work": "Tailoring: pins a hem with three quick stabs, then lays the frozen ribbon along it and squints down its length",
+   "palette": [
+    [
+     "heather purple",
+     "#a07fb8"
+    ],
+    [
+     "bottle green",
+     "#1f4a35"
+    ],
+    [
+     "primrose",
+     "#f2df7a"
+    ]
+   ],
+   "pose": "Seen from behind at a slant, weight on his left leg, tail swung aside, he twists at the waist to peer down over his right shoulder at his own back hem. His right hand lays the stiff frozen ribbon level along the braid. His raised left hand pinches a gold coin. One brow is arched, lips pursed in doubt.",
+   "shape": "turn",
+   "setting": "At noon, in crisp cold, on the maypole green: a tall maypole, a web of long ribbons, pink and white bunting, cider barrels, a low flower stage.",
+   "faces": [
+    "chin raised, lips pressed thin, yellow eyes inspecting the viewer's collar",
+    "a sly lopsided grin, one brow up, a gold coin held beside his cheek",
+    "brows drawn hard together, nostrils flared, teeth just showing",
+    "eyes huge, muzzle flushed pink, staring in horror at a loose thread on his own collar"
+   ]
+  },
+  {
+   "id": "dragonkin-man--frost-3",
+   "name": "Rhubarb Man-Catcher Captain",
+   "twist": "a captain who shoves every recruit about at the end of a man-catcher, partly for the fun of it and mostly because he is certain that anyone who gets within arm's reach means to stab him",
+   "personality": "loud, coarse and pushy on top, sleepless and suspicious underneath",
+   "archetypes": [
+    "bully",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a heavy rhubarb-red dragon face with a blunt square muzzle, a jutting underbite with two lower fangs, short forward-hooked horns, one torn ear fin and darting amber eyes with dark rings beneath",
+   "bodyText": "musclegut dragon build, huge arms and chest with a big round solid belly, rhubarb-red scales all over with a dusty pink chest and belly, a thick heavy tail",
+   "heightCm": 186,
+   "clothes": "a storm-blue wool officer's coat with brass buttons, worn open and straining at the shoulders over his bare pink chest and round belly, its tails cut short at the hip, a brass gorget at the throat, a wide brown belt strung with tiny brass alarm bells, fitted white breeches, tall black boots",
+   "clothingSubtype": "open-coated infantry captain",
+   "kit": "a man-catcher, a short ash pole with a forked iron collar lined in long ice teeth, a belt of tiny brass alarm bells",
+   "variant": "ice-toothed man-catcher",
+   "work": "Leadership: prods a slouching line straight with the pole butt, then spins round to check who is standing behind him",
+   "palette": [
+    [
+     "rhubarb red",
+     "#b8455a"
+    ],
+    [
+     "storm blue",
+     "#2f4672"
+    ],
+    [
+     "brass",
+     "#c49a3a"
+    ]
+   ],
+   "pose": "In a heavy forward lunge, front knee bent deep, belly and shoulders driving behind the blow, he rams the man-catcher straight ahead at chest height, left hand far up the pole and right hand at its butt. White frost curls off the open ice teeth. His fangs are bared, his amber eyes wide and wary.",
+   "shape": "thrust or lunge",
+   "setting": "At night, by firelight, storm wind blowing snow through the open door, in the longhouse hall: dragon-carved posts, a long fire trench, round painted shields, white bearskins.",
+   "faces": [
+    "lower fangs jutting, one eye narrowed, sizing the viewer up with suspicion",
+    "a wide mean grin, chin thrust forward, brows high",
+    "a full snarl, all teeth bared, amber eyes blazing",
+    "ear fins flat, eyes bulging, jaw clenched in a frozen grimace of fright"
+   ]
+  },
+  {
+   "id": "dragonkin-man--frost-4",
+   "name": "Peacock Hearth-Demon Blower",
+   "twist": "a knight who knows the true name of every hearth demon, blows each one out with a single puff like a candle, and then winks at the household he saved until somebody blushes",
+   "personality": "smug, flirtatious and insufferable, and the first through the door whenever anyone weak is in danger",
+   "archetypes": [
+    "smug tease",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a charming peacock-teal dragon face with a rounded muzzle, pale aqua cheeks, heavy-lidded gold eyes, two tall lyre-shaped ivory horns and a long wavy apricot mane falling past his shoulders",
+   "bodyText": "musclegut dragon build, massive chest and arms over a big round firm belly, peacock-teal scales all over with a pale aqua chest and belly, a thick tail with an apricot tuft",
+   "heightCm": 196,
+   "clothes": "a single polished steel pauldron on the left shoulder held by a crimson strap across his bare chest, steel vambraces, a wide crimson sash knotted at the side under his bare belly, low-slung crimson breeches slashed open down both thighs, steel greaves over brown boots",
+   "clothingSubtype": "bare-bellied knight in partial plate",
+   "kit": "his own frost breath, a polished steel great helm rimed with frost, a small chained book of demon names at the hip",
+   "variant": "dragon frost breath",
+   "work": "Lore: licks a claw and flips through the little book, then reads out a name with one finger raised",
+   "palette": [
+    [
+     "peacock teal",
+     "#127a8c"
+    ],
+    [
+     "apricot",
+     "#f0a868"
+    ],
+    [
+     "crimson",
+     "#a81e2e"
+    ]
+   ],
+   "pose": "Weight on his back leg, hip cocked and bare belly forward, he leans in from the waist and blows a long glittering plume of blue-white frost across his open right palm, lips pursed and cheeks round. His left arm hugs the great helm against his side. One gold eye is closed in a wink, his apricot mane streaming back.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in clear weather, in the low hearth: a stone hearth room, a smoke-dark lintel, hanging copper pans. Ice sheathes half the flames in the hearth.",
+   "faces": [
+    "heavy-lidded gold eyes, a small knowing smirk, mane over one shoulder",
+    "a dazzling fanged grin, one brow raised, frost curling from the corner of his mouth",
+    "smirk gone, chin lowered, gold eyes steady and fierce",
+    "cheeks burning pink, eyes wide, a startled puff of frost icing his own nose"
+   ]
+  },
+  {
+   "id": "dragonkin-man--frost-5",
+   "name": "Powder-Blue Ice-Brick Brother",
+   "twist": "a soft-voiced lay brother who walls up everything he judges impure inside clear ice bricks, wishes each one a kind good night, and has never once asked whether it was guilty",
+   "personality": "serene, patient and tender in manner, without a grain of doubt or mercy in his judgement",
+   "archetypes": [
+    "knight templar",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a calm powder-blue dragon face with a long smooth muzzle, white scales round the mouth, downswept horns like a drooping crescent, a single white diamond of scales on the brow and gentle pale-violet eyes",
+   "bodyText": "bara dragon build, enormous chest, thick arms and sharply sculpted abs, powder-blue scales all over with a snow-white chest and stomach, a heavy tapering tail",
+   "heightCm": 190,
+   "clothes": "a plain oat-coloured linen work tunic, sleeveless and short to the hip, stretched tight over the chest and open at the neck, a madder-brown hide mason's apron tied at the waist, plain brown wool trousers, heavy rope-soled boots, thick hide mitts",
+   "clothingSubtype": "plain lay brother's mason uniform",
+   "kit": "a pointed iron mason's trowel with a blade of ice tucked in the apron string, a big clear ice brick with a violet tentacle sealed inside",
+   "variant": "ice-bladed mason's trowel",
+   "work": "Crafting: smooths wet slush along a course with the trowel, then settles the next brick and pats it flat",
+   "palette": [
+    [
+     "powder blue",
+     "#9fc0dc"
+    ],
+    [
+     "oat linen",
+     "#d8c8a4"
+    ],
+    [
+     "madder brown",
+     "#7a3b22"
+    ]
+   ],
+   "pose": "Mid-step, knees bent under the load and back leaning slightly away, he hugs the big ice brick to his chest with both mitted arms wrapped beneath it, biceps swelling. A violet tentacle curls motionless inside the clear ice. The trowel sits in his apron string. He looks down at the brick with a tender, peaceful smile.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in falling ash, at the fallen star: a crater glowing violet, sand turned to glass, warped stone, tentacles in cracks. A low wall of ice bricks.",
+   "faces": [
+    "a mild, restful smile, violet eyes soft and unblinking",
+    "a warm, sure grin, head tipped kindly to one side",
+    "smile vanished, brows level, violet eyes cold and pitiless",
+    "brows shot up, mouth a small round o, ash flakes on his nose"
+   ]
+  },
+  {
+   "id": "dragonkin-man--frost-6",
+   "name": "Blackcurrant Ice-Splint Surgeon",
+   "twist": "a silent surgeon who steps in front of every blow meant for someone else, sets his own cracked bones in ice before he treats a single patient, and lets one corner of his mouth lift only when it really hurts",
+   "personality": "grave, disciplined and sparing with words, with a private relish for hardship he thinks nobody has noticed",
+   "archetypes": [
+    "the stoic",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a stern blackcurrant-dark dragon face with a strong angular muzzle, a mauve throat, four short horns swept back in a crown, an old pale scar across the bridge of the nose and steady turquoise eyes",
+   "bodyText": "bara dragon build, towering, with a vast chest, boulder shoulders, deep-cut abs and powerful thighs, blackcurrant scales all over with a mauve chest and stomach, old pale scars across the ribs, a long ridged tail",
+   "heightCm": 195,
+   "clothes": "a saffron cloth loincloth, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, held by a narrow black hide belt, two crossed black hide straps over the bare chest holding rolled bandages at the ribs, saffron wraps round the calves, bare clawed feet",
+   "clothingSubtype": "skimpy battle-surgeon straps and loincloth",
+   "kit": "thick splints of jagged turquoise ice cased round both forearms and held by hide ties, a snapped sword blade frozen into the left splint, rolled bandages",
+   "variant": "ice forearm splints",
+   "work": "Doctor: feels along a broken arm with two claws, then breathes a neat casing of ice around it",
+   "palette": [
+    [
+     "blackcurrant",
+     "#3e2148"
+    ],
+    [
+     "ice turquoise",
+     "#6fd6dc"
+    ],
+    [
+     "saffron",
+     "#e0a020"
+    ]
+   ],
+   "pose": "Sunk into a wide, low stance, bare feet gripping the ground, abs clenched, he holds his left forearm up slantwise beside his head, the snapped sword blade stuck fast in its ice splint. His right fist is drawn back at his hip, its splint bristling with ice. His face is stern, one corner of his mouth barely lifted.",
+   "shape": "brace or block",
+   "setting": "At dusk, in thin fog, in the slave market: a cold grey marble square, a raised auction block, empty shackles in rows, a veiled justice statue.",
+   "faces": [
+    "level turquoise eyes, mouth a straight line, perfectly still",
+    "a slow, rare grin, one fang showing, eyes bright",
+    "brows lowered, jaw locked, frost smoking from his nostrils",
+    "eyes wide, a mauve blush across the muzzle, lips pressed tight as if caught smiling"
+   ]
+  }
+ ],
+ "tokens": 10613,
+ "secs": 96
+}

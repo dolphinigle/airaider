@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 tipsy duelist in a deep lunge, full goblet held level behind her (thrust or lunge); 2 gloomy armoured noblewoman standing in state with a halberd and a weed in a cracked cup (power stance); 3 shy genius squatting under a scarlet cloth, watching a plumb-bob hang (kneel or crouch); 4 deadpan \"cursed arm\" doctor unwinding a blazing bandage (cast or channel); 5 smug gambler bowling a lit painted egg along the ground (throw or toss); 6 roaring tailor wading into the wind with a giant blanket (haul carry or drag). No shape repeats, and sit, lean, recline and leap are left alone. With the scenery hidden: a duel, a mourning, a hiding, an unsealing, a bet, a blanket."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--faith-1",
+   "name": "Nordic Unspilled-Goblet Duelling Proxy",
+   "twist": "a hired duelling proxy who fights for whichever side has the fatter purse, blesses her blade with a splash of her own wine, and has never spilled a drop of the rest",
+   "personality": "Merry, rumpled and purring; she adores you exactly as far as your purse reaches, and toasts you warmly when it runs out.",
+   "archetypes": [
+    "kanedere",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair rosy skin, a long straight nose, high narrow cheekbones and heavy-lidded grey-green eyes, a wine flush across the nose, a beauty mark under the left eye; pale ash-blonde hair in a loosened twist with strands falling free",
+   "bodyText": "slender build, long-legged and narrow-waisted with a graceful neck, fair rosy skin showing only at the face, throat and hands",
+   "heightCm": 174,
+   "clothes": "a closely tailored plum velvet doublet buttoned from waist to collar, its sleeves slashed with champagne silk, a small crumpled lace collar, fitted plum breeches, soft cream thigh-high boots, a fat gold-tasselled purse on a narrow belt",
+   "clothingSubtype": "rakish duelist's velvet",
+   "kit": "a slim silver smallsword with a glowing blessed blade, a wide silver goblet full of red wine",
+   "variant": "smallsword and goblet",
+   "work": "Roguery: lifts a ring from a bowing lord's finger as she kisses his hand; weighs a stolen purse on her palm and tucks it into her boot",
+   "palette": [
+    [
+     "wine plum",
+     "#5a1f3d"
+    ],
+    [
+     "champagne gold",
+     "#d9b565"
+    ],
+    [
+     "soft cream",
+     "#eee3cc"
+    ]
+   ],
+   "pose": "In a long, low fencing lunge, front knee deep and back leg straight, her right arm drives the glowing smallsword forward at full reach. Her left arm stretches out behind her, holding the brimming goblet perfectly level on her fingertips. Loose hair swings past a flushed, lazy, delighted smile.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lantern light, clear, in the duelling cloister: green-stone arches, twisted twin columns, a chalked circle, racks of thin rapiers, orange trees. A dropped rapier on the chalk.",
+   "faces": [
+    "heavy-lidded and flushed, a small knowing smile, one strand of hair across her cheek",
+    "a broad tipsy grin, chin up, the silver goblet raised beside her cheek",
+    "eyes suddenly sober and narrow, jaw tight, brows drawn hard down",
+    "eyes huge, cheeks scarlet, mouth open in horror as she tips the empty goblet upside down"
+   ]
+  },
+  {
+   "id": "northerner-woman--faith-2",
+   "name": "Nordic Weed-Mourning Halberd Lady",
+   "twist": "a jarl's daughter who holds court in whatever slum she is posted to, adopts every weed that grows between its cobbles, and mourns each one before it has even wilted",
+   "personality": "Imperious, exquisitely mannered and sunk in gloom; she sighs at victory and defeat alike, and is always the last to leave the field.",
+   "archetypes": [
+    "ojou-sama",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a Nordic face with very fair cool skin, a high-bridged nose, a strong rounded jaw, full pale-rose lips and downcast ice-blue eyes with faint shadows beneath; white-blonde hair in a thick braided coronet, two long coiled locks falling in front of her ears",
+   "bodyText": "voluptuous build, tall and stately with a full bust, a defined waist and broad hips, very fair cool skin showing at the throat, the upper chest and one long thigh",
+   "heightCm": 180,
+   "clothes": "a polished silver breastplate shaped to her figure with an open neckline, layered pauldrons etched with knotwork, a fitted gown of fine silver scale slit high on the left thigh, plate greaves, a deep green velvet half-skirt at the back, a white wolf-fur mantle pinned with two round brooches",
+   "clothingSubtype": "noble half-plate over a scale gown",
+   "kit": "a shoulder-high silver halberd with a blessed, softly glowing blade, a cracked porcelain cup with a small flowering nettle growing in it",
+   "variant": "blessed silver halberd",
+   "work": "Nature: lifts a seedling from between cobbles with a silver spoon; presses the earth round its roots in a cracked cup with two fingers",
+   "palette": [
+    [
+     "bright silver steel",
+     "#c3ccd6"
+    ],
+    [
+     "deep fir green",
+     "#1f4a3a"
+    ],
+    [
+     "snow white",
+     "#f1f3f2"
+    ]
+   ],
+   "pose": "Standing tall and square, weight settled on one hip so a long thigh breaks through the slit gown, her right hand rests high on the upright halberd, its butt on the ground. Her left hand holds the cracked cup and its little nettle up at her breastplate. Chin lifted, she gazes down at it in aristocratic sorrow.",
+   "shape": "power stance",
+   "setting": "At noon, in gloom, in the thieves' quarter: crooked lean-tos, a timbered guild house, heaped loot, a smoking cookfire. A looted carpet spread under her boots.",
+   "faces": [
+    "chin raised, lips closed, a cool melancholy look from under lowered lashes",
+    "a rare, regal grin, one brow arched, the back of her hand held beside her chin",
+    "icy glare down her nose, lips pressed thin, jaw set",
+    "coronet slipping, eyes round and cheeks pink, the cracked cup clutched to her breastplate"
+   ]
+  },
+  {
+   "id": "northerner-woman--faith-3",
+   "name": "Slavic Cloth-Hiding Plumb-Bob Prodigy",
+   "twist": "a mine surveyor who can find any hidden hollow or restless ghost with one blessed plumb-bob, is never wrong, and hides under the nearest cloth before anyone can thank her",
+   "personality": "Brilliant and quite certain of her numbers, yet so shy that she delivers them in a whisper from behind something.",
+   "archetypes": [
+    "genius",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair, lightly freckled skin, broad high cheekbones, a short upturned nose and large wide-set hazel eyes, a smear of chalk on one cheek; chestnut-brown hair in a blunt chin-length cut with a heavy fringe",
+   "bodyText": "athletic build of a grown woman, toned arms, a firm flat stomach and strong climber's thighs, fair lightly freckled skin bare at the shoulders, midriff and legs",
+   "heightCm": 177,
+   "clothes": "a cropped slate-blue wool vest laced tightly over the bust, bare shoulders and midriff, short snug linen breeches cut high on the thigh, a wide tooled belt with chalk pouches, grey felt boots with embroidered cuffs, one knitted wrist-warmer",
+   "clothingSubtype": "skimpy miner's working wools",
+   "kit": "a heavy brass plumb-bob glowing softly on a long fine chain, a length of wet scarlet cloth, sticks of chalk in her belt pouches",
+   "variant": "blessed brass plumb-bob",
+   "work": "Mining: lowers the plumb-bob down a dark shaft, chain sliding through her fingers; chalks a quick cross-mark on the rock where the seam lies",
+   "palette": [
+    [
+     "fuller's scarlet",
+     "#c3222b"
+    ],
+    [
+     "slate blue",
+     "#3e5872"
+    ],
+    [
+     "raw linen",
+     "#ddd0b4"
+    ]
+   ],
+   "pose": "Squatting low on her heels, knees together and shoulders hunched, her left hand clutches the wet scarlet cloth drawn over her head like a deep hood, its end trailing behind her. Her right hand dangles the glowing plumb-bob on its chain in front of her shins. Cheeks pink, she peeks out with sharp, bright eyes.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in cold air, in the fulling mill: great timber hammers, long foaming tanks, splashing runnels, scarlet cloth stretched on hooks.",
+   "faces": [
+    "chin tucked, a shy sidelong tilt of the head, bright watchful eyes under her fringe",
+    "a quick proud grin, the plumb-bob held up beside her cheek on a short loop of chain",
+    "brows knotted, cheeks puffed, a stick of chalk pointed straight at the viewer",
+    "scarlet to the ears, eyes enormous, the red cloth yanked up over her mouth"
+   ]
+  },
+  {
+   "id": "northerner-woman--faith-4",
+   "name": "Slavic Sealed-Arm Bandage Doctor",
+   "twist": "a village doctor who keeps her perfectly healthy right arm bandaged to contain the Pale Sovereign sleeping inside it, announces his awakening without the least expression, and then does lay the dead to rest with the bandage",
+   "personality": "Solemn, deadpan and grand; she speaks of her dark destiny in the same flat voice she uses to set a broken leg.",
+   "archetypes": [
+    "chuunibyou",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a Slavic face with pale ivory skin, wide flat cheekbones, a straight low-bridged nose, a full lower lip and deep-set dark blue eyes ringed with smudged kohl; glossy black hair to her waist, cut straight across the brow, one violet ribbon plaited into it",
+   "bodyText": "curvy build with a full bust, a narrow waist and round hips, pale ivory skin bare at the shoulders, cleavage, midriff and thighs",
+   "heightCm": 171,
+   "clothes": "a low-cut black wool bodice laced at the front and embroidered in violet, a bare midriff, an open black panelled skirt parted over fitted black shorts, a short black sheepskin cape slipping off both shoulders, a belt of small medicine pouches, tall black boots with violet lacing",
+   "clothingSubtype": "dark-prophecy village healer",
+   "kit": "a very long white linen bandage wound round her right arm and glowing with white-violet spirit fire, small medicine pouches on her belt",
+   "variant": "blessed linen bandage",
+   "work": "Doctor: winds a clean bandage round a splinted shin in three neat turns; bites the linen through and ties it off with a solemn nod",
+   "palette": [
+    [
+     "raven black",
+     "#1b1a22"
+    ],
+    [
+     "bandage white",
+     "#efeadf"
+    ],
+    [
+     "hex violet",
+     "#7a3fb0"
+    ]
+   ],
+   "pose": "Feet planted wide, hips turned, she thrusts her half-unwrapped right arm forward with fingers spread. Her left hand pulls the loosened bandage out to the side. The long linen spirals from her forearm in wide blazing white-violet loops around her body. Hair and cape stream back, her face utterly calm.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in dusty air, in the open churchyard: graves broken open, bone piles, tilted grave markers, rusted shields, green grave-light.",
+   "faces": [
+    "perfectly blank and solemn, kohl-ringed eyes steady, the violet ribbon over one shoulder",
+    "a small, grand, sinister grin, bandaged fingers spread across half her face",
+    "cold level stare, brows lowered, the bandage end gripped in her teeth",
+    "mask cracked, eyes round and face bright pink, staring with her bare unbandaged forearm held up"
+   ]
+  },
+  {
+   "id": "northerner-woman--faith-5",
+   "name": "Slavic Painted-Egg Wager Broker",
+   "twist": "a ransom-broker who accepts every bet before she has heard it, settles the worst ones with blessed painted eggs full of holy powder, and explains afterwards that it all went precisely to plan",
+   "personality": "Explosive, reckless and unbearably pleased with herself; she is right about half the time and remembers only that half.",
+   "archetypes": [
+    "loose cannon",
+    "smug"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair warm skin, a pointed chin, a small bump on the bridge of the nose, wide cheekbones and slanted amber-brown eyes, a thin singed gap in the left eyebrow; bright copper-red hair in a high bushy ponytail",
+   "bodyText": "curvy build with a full bust, a nipped waist and strong rounded hips, fair warm skin showing at the throat, cleavage and forearms",
+   "heightCm": 173,
+   "clothes": "mustard-yellow hide breeches laced skintight up the outside of both legs, a teal quilted corset-vest moulded to the body and open at the neckline, raspberry embroidered bands at the collar and waist, tight forearm wraps with bare elbows, short red-heeled boots",
+   "clothingSubtype": "skintight laced hide with folk embroidery",
+   "kit": "blessed powder-filled painted eggs with short fuses, a straw-lined egg basket strapped at the back of her waist",
+   "variant": "painted egg grenades",
+   "work": "Negotiation: slides a painted egg across the table and raises one finger; shakes hands hard on the price with a wink",
+   "palette": [
+    [
+     "mustard yellow",
+     "#d99a1c"
+    ],
+    [
+     "deep teal",
+     "#17727a"
+    ],
+    [
+     "raspberry",
+     "#a82455"
+    ]
+   ],
+   "pose": "Swooping low like a bowler, left knee bent deep and right leg swept behind and across, she releases a painted egg from her right hand just above the ground, its short fuse burning with golden spirit light. Her left arm is flung out wide for balance. Ponytail whipping, she looks up with an insufferably smug grin.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in gloom, in the den ruins: a fallen city, dark den mouths, gnawed bones, claw-marked trees.",
+   "faces": [
+    "lips curled in a knowing half-smile, singed eyebrow raised",
+    "a huge smug grin, a painted egg balanced on her fingertips beside her face",
+    "teeth bared, eyes blazing, a lit egg clenched in her fist at her chin",
+    "soot-smudged, ponytail frizzed on end, eyes popping, mouth a small round gape"
+   ]
+  },
+  {
+   "id": "northerner-woman--faith-6",
+   "name": "Nordic Saint's-Blanket Thimble Brawler",
+   "twist": "a brawling company tailor whose captain once tucked his own coat over her in the rain, and who now wears a copy of it, talks like him, and is sewing a blanket big enough for a stone giant",
+   "personality": "Huge-hearted, deafening and always ready for a fight; she quotes her captain in every sentence and salutes exactly as he does.",
+   "archetypes": [
+    "boisterous bruiser",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair wind-reddened skin, a broad square jaw, a once-broken nose, deep dimples and bright sky-blue eyes, freckles over the cheeks; thick honey-gold hair in two heavy braids, soaked at the ends",
+   "bodyText": "voluptuous build, tall and powerful with a very full bust, wide hips and thick strong thighs, fair wind-reddened skin showing at the face, the open collar and the rolled-up forearms",
+   "heightCm": 179,
+   "clothes": "a cobalt-blue wool officer's jacket cut short and straining at its silver clasps over the bust, collar open, sleeves rolled to the elbow, rust-orange woven bands at the hem and cuffs, snug pale grey breeches, a wide belt with a pincushion and thread spools, fur-topped knee boots",
+   "clothingSubtype": "fitted northern company uniform",
+   "kit": "silver thimble knuckles on both hands, each finger capped with a blessed, faintly glowing thimble, a gigantic patchwork wool blanket",
+   "variant": "silver thimble knuckles",
+   "work": "Tailoring: whips a thick needle through heavy wool and pulls the thread out to full arm's length; snaps the finished seam taut between both fists",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2749a8"
+    ],
+    [
+     "rust orange",
+     "#c8582a"
+    ],
+    [
+     "pale silver",
+     "#cfd3d8"
+    ]
+   ],
+   "pose": "Wading forward bent low into the wind, front knee driving and back boot pushing off, she hugs a great bundle of patchwork blanket to her chest, both arms wrapped round it, silver thimbles glowing on her fingers. The rest of the huge blanket billows and drags behind her. Soaked braids flying, she laughs with her whole face.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, in a storm, at the sleeping saint: a giant reclining saint carved in a brown cliff, marigold garlands, moss-green stone feet, a narrow road.",
+   "faces": [
+    "sturdy and cheerful, chin up like an officer on parade, braids over both shoulders",
+    "a roaring open grin, dimples deep, a thimble-capped fist raised beside her jaw",
+    "brows slammed down, jaw thrust forward, both thimbled fists up under her chin",
+    "beet-red and starry-eyed, mouth wobbling, a thimbled hand frozen in a crooked salute"
+   ]
+  }
+ ],
+ "tokens": 10405,
+ "secs": 92
+}

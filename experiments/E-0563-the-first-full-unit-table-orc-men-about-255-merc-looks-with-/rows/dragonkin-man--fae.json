@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 tavern cook heaving a blossoming cider cask off his chest (throw or toss); 2 smiling living-book guard half asleep on a jaguar head (lean); 3 frightened big scout behind a stolen fairy-hill door (brace or block); 4 laughing grudge-brewer ramming a burning bulrush forward (thrust or lunge); 5 shy flower-keeper caught nuzzling his snapdragon staff (turn); 6 wild-eyed smith heaving starlight wire through a drawplate (haul carry or drag). No shape repeats, and all six avoid the table's fullest shapes (walk, side swing, sit, leap, recline, kneel). With the scenery hidden they still read as a brawl over drink, a nap on duty, a coward's stand, a joyful revenge, a blush and an experiment."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--fae-1",
+   "name": "Honey-Amber Cider-Cask Cook",
+   "twist": "a tavern cook who only ever climbs an enemy wall to get his stolen fairy cider back, and has been hailed as the hero of four sieges because of it",
+   "personality": "merry, rumpled and rarely sober; groans at every call to arms, then goes first anyway",
+   "archetypes": [
+    "drunkard",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a handsome honey-amber dragon face with a blunt strong muzzle, heavy-lidded green eyes, a wine-dark flush across the snout, short swept-back ivory horns, one with a chipped tip, and no hair",
+   "bodyText": "hunk scaled build, broad shoulders, full chest and cut abs, honey-amber scales all over with a pale cream chest and belly, thick tail; chest, stomach and arms bare",
+   "heightCm": 190,
+   "clothes": "a wine-purple sleeveless wool vest hanging wide open over the bare chest, low-slung bottle-green breeches laced up the outer thighs with scales showing between the laces, a broad hide belt, scuffed folded-down boots",
+   "clothingSubtype": "rumpled open-vest tavern cook",
+   "kit": "a small round oak cask of fairy cider with living apple blossom sprouting from its staves, a brass-rimmed drinking horn and a wooden tasting spoon on the belt",
+   "variant": "blossoming cider cask",
+   "work": "Cooking: ladles cider over a spitting roast; tastes the gravy from the spoon and tips in another splash",
+   "palette": [
+    [
+     "honey amber",
+     "#e0a030"
+    ],
+    [
+     "bottle green",
+     "#1e4d35"
+    ],
+    [
+     "wine purple",
+     "#6b1f45"
+    ]
+   ],
+   "pose": "Mid-heave, his weight pitched onto his bent front leg, both arms shoved straight out from his chest, palms open as the blossoming cask just leaves his fingertips. Golden froth streams from its bung, his vest flies back, his tail stretches out behind for balance, and his flushed face winces in regret at the lost drink.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in gloom, on the winggate palisade: linked timber platforms, dark talon rails, spruce shutters, a huge hinged living wing gate.",
+   "faces": [
+    "heavy-lidded, lopsided half-smile, flushed snout, eyes on the viewer",
+    "a wide tipsy grin with fangs showing, one brow cocked, eyes bright",
+    "brows pulled low, fangs bared, flush darkened, a hard weary glare",
+    "eyes popped wide, jaw dropped, snout scarlet, froth on his chin"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fae-2",
+   "name": "Orchid Living-Book Stair Guard",
+   "twist": "a fairy court's living book, enchanted to recite its legends to anyone who asks with the same fixed smile, who has worked out that he can doze with his eyes open between verses",
+   "personality": "blank, calm and obliging; does exactly what he was enchanted to do and not one thing more",
+   "archetypes": [
+    "brainwashed",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a smooth orchid-purple dragon face with a long elegant muzzle, half-lidded pale silver eyes with a faint petal-shaped glint in each pupil, a small fixed smile, slim horns curling back like tendrils, and no hair",
+   "bodyText": "bara scaled build, huge rounded chest and shoulders, thick arms and thighs, sharply sculpted abs, orchid-purple scales all over with a pale lilac chest and stomach, heavy tail; abs, upper arms and inner thighs bare",
+   "heightCm": 195,
+   "clothes": "a cropped white-lacquered breastplate shaped like overlapping petals that ends above bare sculpted abs, one large petal pauldron on the left shoulder, white-lacquered bracers and greaves, short split tassets over fitted poppy-red breeches cut off high on the thigh",
+   "clothingSubtype": "petal half-plate with bare midriff",
+   "kit": "a waist-high mace with a living poppy-seed pod the size of a melon for its head, a small rolled bark scroll tied at the hip",
+   "variant": "living poppy-pod mace",
+   "work": "Lore: recites a legend while tracing its carved figures with one claw; unrolls the bark scroll and presses a petal in to keep the place",
+   "palette": [
+    [
+     "orchid purple",
+     "#a850b8"
+    ],
+    [
+     "petal white",
+     "#f0eadf"
+    ],
+    [
+     "poppy red",
+     "#d8322a"
+    ]
+   ],
+   "pose": "Slumped sideways with all his weight on one armoured hip, his left elbow propped on a carved stone head and his cheek squashed into that palm, ankles crossed. His right hand hangs loosely over the top of the poppy-pod mace, its foot on the ground. His eyelids droop while the small polite smile stays perfectly in place.",
+   "shape": "lean",
+   "setting": "In the morning, in thin fog, on the vine ziggurat: steep stone steps, jungle creepers, carved jaguar heads along the stair, a dark doorway above, bright parrots.",
+   "faces": [
+    "half-lidded silver eyes, small fixed polite smile, chin level",
+    "the same smile grown wider and surer, fangs neatly showing, lids still low",
+    "smile gone flat and cold, brows drawn down, petal glints burning bright",
+    "jolted awake, silver eyes round, smile wobbling crookedly, cheeks flushed violet"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fae-3",
+   "name": "Fern-Green Fairy-Door Big Brother",
+   "twist": "an old camp scout who fights every battle from behind the front door he stole off a fairy hill, pulls every frightened recruit in behind it, and punches their arm for shaking while his own knees knock",
+   "personality": "warm, blustering and full of advice; terrified of everything, and never once admits it",
+   "archetypes": [
+    "big brother",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a broad fern-green dragon face with a wide blunt muzzle, round worried amber eyes under heavy brow ridges, thick ram-curled brown horns, a notch in one ear fin, and no hair",
+   "bodyText": "bear scaled build, very broad and heavy, barrel chest, thick arms and a solid round belly, fern-green scales all over with a pale straw-yellow throat and chest, massive tail; covered to the neck, the bulk plain under tight quilting",
+   "heightCm": 199,
+   "clothes": "a navy quilted arming coat cut short at the hip, buttoned to the throat and stretched snug over chest, belly and upper arms, close-fitting brown wool breeches, thick knitted grey wrist warmers, tall laced hide boots",
+   "clothingSubtype": "snug quilted scout's coat",
+   "kit": "a round mustard-yellow fairy-hill door with mossy edges, a brass knob and hide arm straps on its back, a coil of snare cord and a tinder pouch on the belt",
+   "variant": "fairy-hill door shield",
+   "work": "Survival: shaves curls of dry tinder off a stick; loops snare cord round a bent sapling and tests its pull",
+   "palette": [
+    [
+     "fern green",
+     "#4f8a3a"
+    ],
+    [
+     "navy blue",
+     "#1f2f5c"
+    ],
+    [
+     "mustard yellow",
+     "#e6b422"
+    ]
+   ],
+   "pose": "Hunched side-on behind the round yellow door, left forearm through its straps and shoulder jammed hard against the wood, right hand spread flat on its back. Two arrows jut from its face and green fairy light rims its edge. His back leg is braced, his tail is wrapped round his own shin, and his wide-eyed face peers over the top with gritted fangs.",
+   "shape": "brace or block",
+   "setting": "At dawn, in the cold, in the archery gallery: a very long timber hall, painted cloth targets of dragons and giants bristling with arrows, quivers in barrels.",
+   "faces": [
+    "a steady kindly look, amber eyes a little too wide, mouth closed firm",
+    "a big hearty fanged grin, chin up, one brow raised as if giving advice",
+    "brows crushed down, fangs gritted, snout wrinkled in a scolding growl",
+    "eyes bulging, pupils tiny, jaw clattering open, ear fins flat back"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fae-4",
+   "name": "Petrol-Blue Grudge-Bottle Brewer",
+   "twist": "a roaring marsh alchemist who corks every insult he hears in a little bottle, brews it into fairy marsh-fire, and laughs till he cries as he hands it back to the man who said it, with interest",
+   "personality": "loud, jolly and generous with drinks; forgets names, birthdays and debts, but never a slight",
+   "archetypes": [
+    "boisterous bruiser",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a rugged petrol-blue dragon face with a square heavy-jawed muzzle, bright lime eyes crinkled at the corners, a split scar through one brow ridge, straight forward-raked black horns, and no hair",
+   "bodyText": "hunk scaled build, wide shoulders, deep chest and strong forearms, petrol-blue scales all over with a pale sea-grey throat and chest, powerful tail; only forearms, hands and throat bare, the muscle clear under wet cloth",
+   "heightCm": 186,
+   "clothes": "a plain cream canvas work shirt, soaked and clinging at the shoulders, sleeves rolled to the elbow, plain brown wool trousers tucked into thigh-high oiled hide marsh boots, a wide hide belt",
+   "clothingSubtype": "plain marsh-worker's shirt and boots",
+   "kit": "a giant fairy bulrush as long as he is to the shoulder, its thick brown head alight with lime-green marsh-fire, a chest strap of small corked glass bottles with glowing green dregs",
+   "variant": "marsh-fire bulrush",
+   "work": "Alchemy: skims glowing scum off a bubbling pot; corks a small bottle with his thumb and holds it up to the flame",
+   "palette": [
+    [
+     "petrol blue",
+     "#1d5f73"
+    ],
+    [
+     "canvas cream",
+     "#e3d6b4"
+    ],
+    [
+     "marsh-fire lime",
+     "#8fe04a"
+    ]
+   ],
+   "pose": "Driving forward in a deep lunge, front knee bent and back leg straight, both fists locked on the bulrush's stem at hip height as he rams its burning head straight out ahead of him. Lime flame streams back along the stalk, the bottles swing out on their strap, and his head is thrown up in a huge fanged laugh.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in a storm, at the sunken colossus: a rusted giant sunk to its chest in a black swamp, mossy shoulders, one raised hand, lily pads.",
+   "faces": [
+    "an easy crooked smirk, lime eyes weighing the viewer up",
+    "a huge open-mouthed laughing grin, eyes crinkled, all fangs showing",
+    "a dead-still stare, jaw clenched, nostrils flared, lime eyes burning",
+    "brows shot up, mouth a lopsided gape, ear fins sticking straight out"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fae-5",
+   "name": "Mulberry Snapdragon Whisperer",
+   "twist": "a wildflower-keeper who cannot say a word to a stranger, whispers hour-long poems to the living snapdragon on his staff, and will walk round a whole battle rather than tread on a bloom",
+   "personality": "silent and blushing with strangers; with friends, endless and passionate on the beauty of absolutely everything",
+   "archetypes": [
+    "aesthete",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a soft-eyed mulberry dragon face with a rounded muzzle, large gold eyes with long dark lashes, fine pale freckle-scales over the snout, smooth horns sweeping down and out like a water buffalo's, and no hair",
+   "bodyText": "bear scaled build, big and heavy, thick chest, wide back, sturdy thighs and a firm round belly, mulberry scales all over with a pale rose chest and belly, long heavy tail; shoulders, arms and a laced strip of back bare",
+   "heightCm": 197,
+   "clothes": "a sleeveless sky-blue doeskin jerkin laced skintight up the open back and stretched over chest and belly, matching doeskin breeches laced tight down the sides of the thighs, soft ankle-wrapped sandals, a thin yellow silk cord round one upper arm",
+   "clothingSubtype": "back-laced skintight doeskin",
+   "kit": "a chest-high green staff of living snapdragon, its top crowded with yellow blooms shaped like tiny dragon jaws, a flat wooden flower press on the belt",
+   "variant": "living snapdragon staff",
+   "work": "Nature: trickles water round a seedling from cupped hands; lays a fallen petal in the flower press and turns the screw",
+   "palette": [
+    [
+     "mulberry",
+     "#7d2450"
+    ],
+    [
+     "sky blue",
+     "#9cc9e0"
+    ],
+    [
+     "snapdragon yellow",
+     "#ffd23f"
+    ]
+   ],
+   "pose": "Seen from behind in three-quarter view, weight on one hip, his broad laced back to us as he turns his head over his right shoulder, caught out. His left hand holds the snapdragon staff upright against his chest, his right cups its yellow blooms close to his cheek, and one tiny bloom nips his snout. He is blushing deeply, tail curled shyly inward.",
+   "shape": "turn",
+   "setting": "In the afternoon, in drifting dust, on the brazed scute road: rugged badlands, thin blue tin scutes, sun-red kiln bells, old clay kilns.",
+   "faces": [
+    "chin tucked, gold eyes peeking up shyly, lips pressed together",
+    "a glowing sure grin, eyes shining, freckle-scales lifted with delight",
+    "brows knotted, fangs showing, gold eyes hard with wounded outrage",
+    "snout burning pink, eyes huge, mouth wobbling open with no words"
+   ]
+  },
+  {
+   "id": "dragonkin-man--fae-6",
+   "name": "Azure Starlight Wire-Drawer",
+   "twist": "a smith who has found out how to draw starlight into wire, has sold the same spool in secret to both fairy courts, and will be loyal to whichever one pays for the next experiment",
+   "personality": "brilliant, sleepless and talking too fast; works like a saint and bargains like a thief",
+   "archetypes": [
+    "mad scientist",
+    "opportunist"
+   ],
+   "changed": "",
+   "face": "a sharp azure dragon face with a narrow keen muzzle, wide violet eyes ringed by tired shadows, a smear of silver dust across the snout, three small backswept horns on each side, and a wild snow-white mane with singed tips",
+   "bodyText": "bara scaled build, massive chest, boulder shoulders, thick forearms and sculpted hard abs, azure scales all over with a pale ice-white chest and stomach, long whip-like tail; nearly everything bare",
+   "heightCm": 186,
+   "clothes": "a short marigold-orange loincloth slung low on a narrow hide belt, bare chest, bare thighs, one scorched elbow-length hide smith's glove on the right hand, brass bands round the left upper arm, bare feet",
+   "clothingSubtype": "loincloth-and-glove night smith",
+   "kit": "fae-silver drawing tongs, a thick silver drawplate pierced with holes, a long strand of glowing starlight wire, a small wooden spool on the belt",
+   "variant": "starlight wire and drawplate",
+   "work": "Smithing: drags glowing wire through the drawplate in one long pull; winds it onto the spool and plucks it to test its spring",
+   "palette": [
+    [
+     "azure",
+     "#1f8fe0"
+    ],
+    [
+     "snow white",
+     "#f4f1ea"
+    ],
+    [
+     "marigold orange",
+     "#f29a1f"
+    ]
+   ],
+   "pose": "Leaning far back with his whole weight, one bare foot braced high against a table's edge and the other planted, both fists clamped on the silver tongs at his stomach as he drags a taut strand of glowing wire out of the drawplate. His arms and abs strain, his damp white mane falls back, and his violet eyes are fixed on the wire with a manic grin.",
+   "shape": "haul carry or drag",
+   "setting": "On a rainy night, by lamplight, in the carpet room: rust-red carpets on walls and floor, a beaded curtain, a caged green parrot, the drawplate clamped to a round brass table.",
+   "faces": [
+    "a keen calculating look, tired violet eyes, one corner of the mouth up",
+    "a manic triumphant grin, fangs bright, white mane wild, eyes blazing",
+    "eyes narrowed to slits, lips peeled off his fangs, mane bristling",
+    "mane standing straight up and smoking at the tips, eyes round, jaw hanging"
+   ]
+  }
+ ],
+ "tokens": 11880,
+ "secs": 107
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 a soaked brawler wedged in a washtub, catching rain in a carved mug (sit); 2 a ragged veteran pressing a tent-pole spear hung with salt slabs (overhead); 3 a round tailor hurling a giant needle-pike, red cord trailing (throw or toss); 4 a plump villain sweeping a scorpion-hook one-handed, a little book in the other hand (side swing); 5 a huge gentle guide setting a candle boat on red water (kneel or crouch); 6 a composed prince springing backwards as he stabs (leap). No shape repeats, and none is near its cap. With the scenery hidden they still read as a drinker, a strongman, a tailor, a tormentor, a mourner and a polite runaway."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--polearm-1",
+   "name": "Rain-Drinking Mug-Carving Brawler",
+   "twist": "a roaring brawler who carves a wooden mug for every man he knocks down, hands it to him full, and can never remember what the fight was about",
+   "personality": "loud, warm and gloriously dim; loves a brawl, loves the loser more, and wanders through disaster without noticing it",
+   "archetypes": [
+    "boisterous bruiser",
+    "airhead"
+   ],
+   "changed": "",
+   "face": "a broad handsome elf face with ruddy sun-tanned skin, long pointed ears, a square jaw, a once-broken nose, wide bright hazel eyes and a shaggy copper mane tied in a stubby tail",
+   "bodyText": "a hunk with a deep chest, thick arms and a narrow waist, every muscle pressing through his snug wet doublet",
+   "heightCm": 184,
+   "clothes": "a marigold quilted doublet buttoned to the throat and cut so close it moulds to his chest and arms, snug bottle-green wool breeches, a broad hide belt with a brass buckle, cream knitted stockings and tall turned-down boots",
+   "clothingSubtype": "tavern-brawler fitted doublet",
+   "kit": "a stout ash pole topped with a blunt bronze ram's head with curled horns; a carved wooden mug with a ram-horn handle; a small whittling knife at his belt",
+   "variant": "ram-headed battering pole",
+   "work": "Crafting: carves drinking mugs; hollows the bowl with a hooked knife, then rubs the rim smooth with his thumb",
+   "palette": [
+    [
+     "marigold",
+     "#d99a1e"
+    ],
+    [
+     "bottle green",
+     "#1f5a3c"
+    ],
+    [
+     "cream",
+     "#efe4c6"
+    ]
+   ],
+   "pose": "Wedged deep in a washtub far too small for him, both boots hooked over the rim and knees spread wide, he stretches his right arm out to catch the rain in his wooden mug. His left arm hugs the upright ram-headed pole. Soaked hair sticks to his cheeks as he beams in open-mouthed delight.",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, in the hut lane: crooked whitewashed huts, bright blue doors, clay pots on window ledges, a wooden washtub full of water.",
+   "faces": [
+    "easy half-smile, brows up, pleasantly blank hazel eyes on the viewer",
+    "huge toothy grin, cheeks bunched, chin thrust up proudly",
+    "brows slammed low, teeth bared, broken nose wrinkled in a bull-like glare",
+    "jaw dropped, eyes perfectly round, ears shot straight up, wet hair on end"
+   ]
+  },
+  {
+   "id": "elf-man--polearm-2",
+   "name": "Salt-Slab Lifting Camel Charmer",
+   "twist": "an old caravan strongman who has given every whole shirt he owned to recruits and sweethearts, lifts beside whoever is struggling, and winks at the camels for applause",
+   "personality": "generous, tireless and shameless; corrects bad form with a friendly punch and flirts with anything that has eyelashes",
+   "archetypes": [
+    "big brother",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a rugged mature elf face with weathered bronze skin, long ears nicked at the edges, deep laugh lines, a strong hooked nose, amber eyes, a trimmed silver beard and wind-tossed silver hair",
+   "bodyText": "a mature man's strong, seasoned build, broad shoulders and roped forearms, a solid waist, old pale scars showing through the rips in his tunic",
+   "heightCm": 190,
+   "clothes": "a ragged long-sleeved tunic of sun-bleached indigo linen, patched at the elbows and torn at one shoulder and the hem, loose sand-coloured trousers bound at the shins with cloth strips, a frayed rust sash and worn rope-soled sandals",
+   "clothingSubtype": "ragged caravan traveller",
+   "kit": "a thick iron-shod tent-pole spear with a plain broad iron point; two grey salt slabs roped one to each end of it; a frayed head scarf hanging round his neck",
+   "variant": "iron-shod tent-pole spear",
+   "work": "Athletics: trains the company's lifters; ropes salt slabs to a pole, then presses it overhead and holds it steady",
+   "palette": [
+    [
+     "bleached indigo",
+     "#5a6f9c"
+    ],
+    [
+     "desert sand",
+     "#cdb083"
+    ],
+    [
+     "caravan rust",
+     "#9b4a2b"
+    ]
+   ],
+   "pose": "Feet planted wide and knees just locking, he holds the tent-pole spear level above his head in both fists, a roped salt slab swinging from each end. His arms are straight, his torn sleeves have slid back over corded forearms, and his rags whip sideways. He gives a slow wink with a sweat-streaked, crooked grin.",
+   "shape": "overhead",
+   "setting": "At dawn, in a wind-driven storm, in the salt road caravanserai: patterned tan brick, two storeys of pointed arches, kneeling camels, roped grey salt slabs.",
+   "faces": [
+    "relaxed knowing smile, one silver brow slightly raised, warm amber eyes",
+    "roguish grin with a wink, laugh lines deep, head tilted in",
+    "stern heavy brows, jaw set hard under the beard, eyes burning",
+    "eyes bulging, mouth pursed in a silent whistle, bronze cheeks flushed dark"
+   ]
+  },
+  {
+   "id": "elf-man--polearm-3",
+   "name": "Needle-Pike Contract Tailor",
+   "twist": "a brand-new tailor who signed on to mend the company's flags, was handed a pike instead, turned it into the largest needle in the world, and bills fairly by the stitch for both jobs",
+   "personality": "nervous, honest and exact; holds no grudge against anyone he is paid to fight, and is quietly thrilled whenever it works",
+   "archetypes": [
+    "rookie",
+    "mercenary professional"
+   ],
+   "changed": "",
+   "face": "a round, charming young adult elf face with fair freckled skin, full rosy cheeks, long ears, a soft double chin, earnest grey-green eyes and short wavy seafoam-green hair with pins stuck in one lock",
+   "bodyText": "a chubby man with a big soft belly, full cheeks, heavy round arms and thighs and little visible muscle, his brigandine curving snugly over his middle",
+   "heightCm": 187,
+   "clothes": "a plum velvet brigandine studded with rows of brass rivets and laced at the sides over his belly, a padded scarlet arming coat with full sleeves, riveted plum thigh guards, steel knee cups, thick grey hose and sturdy ankle boots",
+   "clothingSubtype": "hand-stitched velvet brigandine",
+   "kit": "a steel pike shaped like a giant sewing needle with a long open eye near the butt, threaded with thick scarlet cord; a wooden spool of the cord on his belt; a small brass lantern on his hip",
+   "variant": "giant needle-pike",
+   "work": "Tailoring: mends flags and gambesons; threads a needle by lantern light, then draws the seam tight with a steady pull",
+   "palette": [
+    [
+     "plum velvet",
+     "#5b2a5e"
+    ],
+    [
+     "rivet brass",
+     "#c79a3b"
+    ],
+    [
+     "thread scarlet",
+     "#c8202f"
+    ]
+   ],
+   "pose": "Weight rocked onto his bent back leg and front foot lifting, he cocks the needle-pike behind his right ear, about to hurl it. His left hand stretches forward to sight the throw, and scarlet cord loops from the pike's eye down to the spool on his belt. He bites his lip, eyes wide and fiercely focused.",
+   "shape": "throw or toss",
+   "setting": "At night by lamplight, under a clear sky, on the flag ridge: a knife-edge ridge, hundreds of faded flags in five colours, a cairn topped with curled horns.",
+   "faces": [
+    "polite attentive look, lips pressed together, freckled cheeks faintly pink",
+    "proud beaming grin, round cheeks lifted, a pin glinting in his hair",
+    "puffed cheeks, knitted brows, mouth set in a determined hard line",
+    "bright red to the ear tips, eyes huge, mouth in a wobbling squiggle"
+   ]
+  },
+  {
+   "id": "elf-man--polearm-4",
+   "name": "Early-Obituary Scorpion Loremaster",
+   "twist": "a smiling loremaster who writes each superior's obituary in advance, reads it to him sweetly over supper, and is sitting in his chair before the month is out",
+   "personality": "silky, patient and cruel; plays with an enemy far longer than he needs to and counts every fall as a promotion",
+   "archetypes": [
+    "sadist",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a plump, wickedly handsome elf face with porcelain skin, full cheeks, long ears hung with bone rings, heavy-lidded crimson eyes, a beauty mark by a curling mouth and glossy black hair slicked back into a long tail",
+   "bodyText": "a chubby man with a big soft belly, full cheeks, broad soft hips and heavy thighs, little visible muscle, every round curve shown by his tight-laced hide",
+   "heightCm": 192,
+   "clothes": "a high-collared skintight jerkin of oxblood doeskin laced down both sides and ending at the waist, stretched smooth over his belly, long skintight sleeves with bone buttons, skintight oxblood breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, verdigris-dyed gloves and tall black boots",
+   "clothingSubtype": "skintight laced villain scholar",
+   "kit": "a black-hafted polearm with a segmented verdigris-bronze scorpion tail curling to one hooked steel sting; a small bone-covered book; a white quill tucked behind one ear",
+   "variant": "scorpion-tail hook",
+   "work": "Lore: keeps the company's book of lives; turns a page with one gloved finger, then pens a neat closing line",
+   "palette": [
+    [
+     "oxblood",
+     "#6a1220"
+    ],
+    [
+     "old bone",
+     "#e4dac2"
+    ],
+    [
+     "verdigris",
+     "#3f9c86"
+    ]
+   ],
+   "pose": "Hips swung round and weight rolling onto his front foot, he sweeps the scorpion-tailed polearm low and wide at ankle height with his right hand alone, its hooked sting leading. His left hand holds the small bone-covered book open against his chest. His black tail of hair flies out as he smiles sidelong, heavy-lidded and delighted.",
+   "shape": "side swing",
+   "setting": "At noon, in thin fog, on the glass slipway: a quay of flooded channels, stamped bronze hulls, green bronze scutes, black charred hull frames.",
+   "faces": [
+    "heavy-lidded calm, the faintest curl at one corner of his mouth",
+    "slow cat-like smirk showing one sharp tooth, chin lowered",
+    "smile gone, crimson eyes narrowed to slits, nostrils flared",
+    "brows leaping, porcelain cheeks scarlet, mouth a small outraged circle"
+   ]
+  },
+  {
+   "id": "elf-man--polearm-5",
+   "name": "Candle-Boat Antler-Spear Guide",
+   "twist": "a giant forest guide who floats a candle boat for every soldier whose bloodied coat comes to the wash, and murmurs each owner's name before anyone has told him whose it was",
+   "personality": "tender, soft-spoken and immovable; answers questions with a small smile and never explains how he knows",
+   "archetypes": [
+    "sweetheart",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a wide, gentle elf face with deep olive-brown skin, long drooping ears, a broad nose, full lips, pale silver eyes, a thick short moss-green beard and long moss-green hair with small braids",
+   "bodyText": "a bear build, massive and heavy, with a thick chest, huge rounded shoulders, a big solid belly and tree-trunk thighs, smooth olive-brown skin bare nearly all over",
+   "heightCm": 194,
+   "clothes": "a short fox-fur mantle clasped across his bare shoulders, a small midnight-blue loincloth on a braided hide belt, his chest, belly and thighs bare, lichen-green cloth wraps round his forearms and shins, and soft fur-topped boots",
+   "clothingSubtype": "skimpy forest-guide furs",
+   "kit": "a heavy ash spear whose head is a branching stag antler with each tine tipped in dark iron; a tiny boat folded from birch bark holding a lit candle stub; a birch-bark pouch at his belt",
+   "variant": "antler-tined spear",
+   "work": "Survival: guides the company through wild country; folds bark into a watertight cup, then shields a small flame with his palm",
+   "palette": [
+    [
+     "fox fur",
+     "#b5602a"
+    ],
+    [
+     "lichen green",
+     "#9fb08a"
+    ],
+    [
+     "midnight blue",
+     "#1d2a4a"
+    ]
+   ],
+   "pose": "Down on one knee, his great body bowed forward over his bent thigh, he lowers a tiny birch-bark candle boat onto the water with the fingertips of his right hand. His left hand grips the upright antler-tined spear to steady him. His braids hang past one cheek, and his three-quarter face wears a small, sad, knowing smile.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in the cold, at the bloodwash sluice: a foaming stepped waterfall channel running pink, stained surcoats under iron grilles, heaps of torn banners, a red-streaked wheel.",
+   "faces": [
+    "soft quiet gaze, lips closed, pale silver eyes steady and knowing",
+    "warm broad smile, eyes crinkled, moss-green beard lifted by his cheeks",
+    "brows drawn low, jaw firm, silver eyes cold and unblinking",
+    "blinking wide silver eyes, dark blush across his nose, lips parted helplessly"
+   ]
+  },
+  {
+   "id": "elf-man--polearm-6",
+   "name": "Never-Forward Leaf-Spear Prince",
+   "twist": "a runaway prince who has never taken one step towards an enemy, and who has perfected an entire school of spear-fighting while leaving",
+   "personality": "flawlessly courteous, remote and secretly terrified; apologises for having to go, and is usually gone before the sentence ends",
+   "archetypes": [
+    "coward",
+    "aloof prince"
+   ],
+   "changed": "",
+   "face": "a fine-boned princely elf face with light golden skin, very long slender ears, a straight nose, high cheekbones, turquoise eyes under pale lashes and long straight lilac-white hair held by a thin copper circlet",
+   "bodyText": "a compact hunk with a sculpted bare chest, hard abs, strong round shoulders and powerful runner's thighs, light golden skin gleaming between the open edges of his jacket",
+   "heightCm": 174,
+   "clothes": "a cropped ivory silk jacket with a high stiff collar and rose-copper embroidery, worn wide open on his bare chest and abs, low-slung ivory breeches slashed open down the outer thighs and laced with turquoise cord, a copper chain round his bare waist and light copper-buckled riding boots",
+   "clothingSubtype": "open-chested exiled royalty",
+   "kit": "a slender white-ash spear with a broad silver blade shaped like a leaf, its veins cut right through in openwork; a turquoise silk tassel below the blade; a small smith's hammer at his belt",
+   "variant": "openwork leaf-bladed spear",
+   "work": "Smithing: forges openwork blades; taps a chisel along a leaf vein, then files the cut edge clean",
+   "palette": [
+    [
+     "ivory silk",
+     "#f3ecdc"
+    ],
+    [
+     "rose copper",
+     "#c9785c"
+    ],
+    [
+     "clear turquoise",
+     "#35a7c4"
+    ]
+   ],
+   "pose": "Caught in mid-air in a long backward spring, both knees tucked and toes pointed behind him, he stabs the leaf-bladed spear straight out in front at full reach, right hand near the butt and left hand guiding the shaft. His open jacket and lilac-white hair stream forward. His chin is high and composed, but his eyes are very wide.",
+   "shape": "leap",
+   "setting": "In the morning, in drifting dust, at the mute echo towers: abandoned signal towers, empty basalt sound horns, charcoal wing marks, birch hawk perches.",
+   "faces": [
+    "cool courteous calm, chin level, turquoise eyes politely distant",
+    "graceful assured grin, one pale brow arched, circlet gleaming",
+    "icy regal glare, lips thin, cheekbones sharp, ears laid back",
+    "composure shattered, eyes enormous, ears quivering upright, teeth clenched in a panicked grimace"
+   ]
+  }
+ ],
+ "tokens": 10910,
+ "secs": 99
+}

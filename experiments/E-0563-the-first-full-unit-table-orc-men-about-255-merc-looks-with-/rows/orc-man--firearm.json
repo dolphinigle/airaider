@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 trick-shooter firing backwards over his own shoulder with a grin (turn). 2 drowsy marksman sinking his cheek into a huge musket on its fork rest (draw or aim). 3 armoured rogue tucking a blossom into his pistol's muzzle, a ring on his finger-tip (sit). 4 big-bellied gunfounder ambling along with lunch and everyone else's broken guns (walk or stride). 5 ragged blaster driving a tamping rod into a boulder (thrust or lunge). 6 timid greybeard firing a warning shot straight up while hiding under his hat (overhead). No shape repeats; overhead is the table's rarest and the fuller shapes (haul, leap, kneel, side swing, lean, cast) are avoided. Without scenery: a show-off, a sleeper, a suitor, a pushover, a self-made prophet, a bluffer."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--firearm-1",
+   "name": "Backwards-Shot Fowler",
+   "twist": "a company fowler who has sworn to beat one rival hunter's tally, and shoots over his own shoulder because the rival cannot",
+   "personality": "Tireless, loud and sunny; turns breakfast, marching and sleep into contests and demands a rematch when he wins.",
+   "archetypes": [
+    "genki",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a bright, handsome young adult orc face, spring-green skin, short clean tusks, a broad freckled nose, thick lively brows, amber eyes, a copper-red topknot with shaved sides",
+   "bodyText": "hunk build, broad shoulders, a full chest and a trim waist, the muscle plain under close-fitted cloth, only his face, neck and hands bare",
+   "heightCm": 181,
+   "clothes": "a sunflower-yellow quilted doublet buttoned tight to a high collar, laced close along the ribs and upper arms, fitted teal wool breeches, cream stockings gartered at the knee, soft brown hide boots, a narrow belt with two holsters",
+   "clothingSubtype": "fitted quilted fowler's doublet",
+   "kit": "a pair of long-barrelled flintlock duelling pistols with walnut grips, a small powder flask, a cord of striped hawk feathers at the belt",
+   "variant": "twin duelling flintlocks",
+   "work": "Nature: gathers wildfowl and forage for the camp; parts the reeds with both hands, then lifts a found feather to study its bars",
+   "palette": [
+    [
+     "sunflower yellow",
+     "#e0a526"
+    ],
+    [
+     "deep teal",
+     "#1f7a78"
+    ],
+    [
+     "warm cream",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Seen from the front, he twists hard at the waist in mid-step, weight on the front foot, his right arm folded across his chest to fire one pistol back over his left shoulder, flame and smoke at its muzzle; his left hand holds the second pistol low by his thigh. He grins straight ahead without looking at the shot.",
+   "shape": "turn",
+   "setting": "In the morning, in grey gloom, in the chapel of falling wings: empty nest circles, layered wing boards, hanging raptor feathers, prey-shaped stones.",
+   "faces": [
+    "bright eyes wide and eager, brows up, a small closed smile over his tusks",
+    "a huge open grin, one brow cocked, chin thrust up in challenge",
+    "teeth gritted, brows slammed low, a hot competitive glare",
+    "jaw dropped, eyes round, cheeks dark green with a blush, topknot sprung loose"
+   ]
+  },
+  {
+   "id": "orc-man--firearm-2",
+   "name": "Half-Asleep Ice Marksman",
+   "twist": "a drowsy marksman who nods off between shots and never misses one, and who leaves his own blanket on whichever sentry is shivering",
+   "personality": "Sleepy, blunt and unreadable; answers in three words, yawns at danger, and denies every kindness he does.",
+   "archetypes": [
+    "nemuidere",
+    "kuudere"
+   ],
+   "changed": "weather: dusty to blowing powder snow, since dust does not suit sea ice",
+   "face": "a calm, striking orc face, cool blue-grey skin, heavy-lidded pale silver eyes, a strong straight nose, long lower tusks, a square jaw, loose ash-white hair falling over one eye",
+   "bodyText": "bara build, massive chest and shoulders, thick arms and sharply sculpted abs, his chest and stomach bare between the open coat fronts",
+   "heightCm": 184,
+   "clothes": "an oxblood wool officer's coat with pewter buttons and a thick grey fur collar, worn hanging open over his bare chest, a crossed bandolier of small wooden powder charges, fitted slate-blue breeches with a pewter side stripe, tall fur-cuffed boots",
+   "clothingSubtype": "open infantry officer's coat",
+   "kit": "a very long heavy matchlock musket, a waist-high forked iron musket rest, a bullet pouch",
+   "variant": "heavy matchlock musket",
+   "work": "Athletics: runs the company's ice sledges; leans into the sledge rope, then vaults a gap in the ice",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1f2a"
+    ],
+    [
+     "slate blue",
+     "#5c7390"
+    ],
+    [
+     "pewter",
+     "#b9bec2"
+    ]
+   ],
+   "pose": "He stands side-on, legs braced wide, the long musket's barrel laid in its forked rest, right hand at the trigger and left hand steadying the fork. His cheek sinks into the stock as if into a pillow, hair over one eye, the other eye half-lidded and fixed along the barrel, the match cord smouldering, coat blown open off his chest.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in blowing powder snow, on the frozen fjord: holes cut in the sea ice, hanging nets, shell totems, wrecked boats.",
+   "faces": [
+    "eyelids at half-mast, mouth flat, hair fallen over one eye",
+    "a slow, lopsided, sleepy grin, one tusk showing, eyes barely open but sure",
+    "eyes suddenly fully open and ice-cold, jaw set, brows level and low",
+    "startled awake, eyes wide, hair sticking up, a dark blue flush across his nose"
+   ]
+  },
+  {
+   "id": "orc-man--firearm-3",
+   "name": "Ring-Pocket Gallant",
+   "twist": "a light-fingered squad captain who steals wedding rings from the rich, and has one sized for you by the second meeting",
+   "personality": "Charming, quick-handed and sincerely smitten; lies to every guard and means every vow.",
+   "archetypes": [
+    "kekkondere",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a roguish, beautiful orc face, deep olive-green skin, warm hazel eyes with dark lashes, a slim scar through the left brow, small gold-capped tusks, trimmed black stubble, wavy black hair tied at the nape",
+   "bodyText": "hunk build, wide shoulders, strong bare arms, a narrow waist and powerful thighs, rain beading on his bare biceps and throat",
+   "heightCm": 181,
+   "clothes": "a blackened steel breastplate ending at the waist with rose-gold edging, one large layered pauldron on the left shoulder, black steel vambraces, bare upper arms, a short wisteria-violet cape hanging behind him only, fitted black breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, steel greaves over tall boots",
+   "clothingSubtype": "one-shouldered dark half-plate with a rogue's cape",
+   "kit": "an ornate wheellock pistol with rose-gold inlay, a gold ring, a wisteria blossom, a spanner key on a neck cord",
+   "variant": "ornate wheellock pistol",
+   "work": "Leadership: captains a small squad of shooters; taps a map with two fingers, then claps a fist to his breastplate",
+   "palette": [
+    [
+     "blackened steel",
+     "#2b2d33"
+    ],
+    [
+     "wisteria violet",
+     "#8d6bb5"
+    ],
+    [
+     "rose gold",
+     "#d19a80"
+    ]
+   ],
+   "pose": "He sits with one boot drawn up on the ledge and the other leg hanging, the wheellock pistol upright against his raised knee in his left hand. His right hand tucks a wisteria blossom into its muzzle, a gold ring sitting loose on the tip of his little finger. Wet hair clings to his cheek as he looks up with a soft, hopeful smile.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in rain, in the hanging gardens: palace terraces, trailing wisteria, blue-glazed walls with golden lions, thin falling streams. A low ledge, a brass lantern.",
+   "faces": [
+    "a warm, sidelong smile, scarred brow slightly raised, eyes steady",
+    "a dazzling, sure grin with gold-capped tusks gleaming, one eye winking",
+    "smile gone, jaw tight, hazel eyes narrowed and dangerous",
+    "lips parted, eyes huge, blushing dark to the ears, hair fallen out of its tie"
+   ]
+  },
+  {
+   "id": "orc-man--firearm-4",
+   "name": "Yes-To-All Gunfounder",
+   "twist": "a wild hill orc who laughs at every law and roars through every battle, yet has never once managed to say no to someone asking him to mend a gun",
+   "personality": "Huge, joyful and untamed in a fight; meek as milk when asked a favour, and always behind on forty of them.",
+   "archetypes": [
+    "doormat",
+    "wild barbarian"
+   ],
+   "changed": "",
+   "face": "a broad, friendly, rugged orc face, ruddy brown-green skin, round cheeks, a flat broken nose, big uneven tusks, soft brown eyes, a wild dark mane and a short beard plaited with bronze rings",
+   "bodyText": "musclegut build, big muscles with a big round belly, a heavy bare chest, enormous arms and shoulders, the whole torso bare and smudged with soot",
+   "heightCm": 193,
+   "clothes": "a shaggy charcoal fur mantle over the shoulders, bare chest and belly, a burnt-orange wool sash wound under the belly, low-slung charcoal hide breeches cut off at the knee, bronze armbands, wrapped shins and heavy boots",
+   "clothingSubtype": "bare-chested hill barbarian founder",
+   "kit": "a stubby bronze hand cannon on a short oak stock, three battered flintlock pistols hung from his sash by cords, a round loaf of dark bread",
+   "variant": "bronze hand cannon",
+   "work": "Smithing: casts and mends the company's guns; scrapes sand from a fresh barrel, then blows the dust from its bore",
+   "palette": [
+    [
+     "cast bronze",
+     "#b0722f"
+    ],
+    [
+     "burnt orange",
+     "#c9511f"
+    ],
+    [
+     "charcoal hide",
+     "#3b302a"
+    ]
+   ],
+   "pose": "He ambles forward in a long, heavy, easy stride, belly leading, the bronze hand cannon tucked under his left arm with that hand beneath its barrel. His right hand holds a torn loaf near his mouth, one cheek stuffed full. Three broken pistols swing from his sash, and he gives a sheepish, good-natured smile with his brows raised.",
+   "shape": "walk or stride",
+   "setting": "At noon, on a cold day, in the foundry: soot-black brick hall, a tilting iron crucible pouring orange metal, sand moulds in the floor, overhead chains.",
+   "faces": [
+    "soft brown eyes and a mild, obliging half-smile, soot on one cheek",
+    "a vast, wild laugh of a grin, tusks bared, beard rings swinging",
+    "brows crashed down, nostrils flared, a savage bared-teeth snarl",
+    "eyes popping, mouth a small round gap, cheeks burning, brows tilted in apology"
+   ]
+  },
+  {
+   "id": "orc-man--firearm-5",
+   "name": "Sealed-Arm Rock Blaster",
+   "twist": "a penniless mine-blaster who claims a buried star-demon calls to his bandaged arm, and greets every empty hole with the same dry remark",
+   "personality": "Delivers doom-laden prophecies in a bored voice; grand about destiny, wholly unsurprised when it is only gravel.",
+   "archetypes": [
+    "chuunibyou",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a lean-cheeked, intense orc face, dusky violet-grey skin, sharp yellow-green eyes smudged with black powder, a long hooked nose, narrow curved tusks, a ragged indigo-black undercut swept to one side",
+   "bodyText": "bara build, a huge chest, thick shoulders and thighs and hard sculpted abs, almost all of it bare, stone dust streaked over the skin",
+   "heightCm": 196,
+   "clothes": "a tattered indigo half-cape with a burnt hem, torn off above the ribs, bare chest and abs, very short ragged indigo breeches frayed high on the thighs, a knotted acid-lime cord belt, the right arm wrapped from knuckles to shoulder in bone-coloured bandages inked with jagged signs, scuffed ankle boots",
+   "clothingSubtype": "ragged doom-prophet miner",
+   "kit": "a long iron tamping rod, a short matchlock caliver slung across his back on a strap, a small powder horn",
+   "variant": "short matchlock caliver",
+   "work": "Mining: blasts rock for the company's tunnels; packs a drilled hole with the rod, then trails a fuse backward through his fingers",
+   "palette": [
+    [
+     "faded indigo",
+     "#2c2f55"
+    ],
+    [
+     "acid lime",
+     "#a9c23a"
+    ],
+    [
+     "bandage bone",
+     "#d8cdb0"
+    ]
+   ],
+   "pose": "He drives forward in a deep, low lunge, front knee bent and back leg stretched straight, both hands on the long iron rod as he rams it into a hole drilled in a boulder. His bandaged arm strains, loose wrappings trailing, the caliver strapped across his back. His head is turned outward with one brow arched and a flat, unimpressed mouth.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, under a clear sky, in the yew maze: tall dark hedges clipped as chess pieces, pale sand paths, a lantern-topped stone tower. A half-buried boulder.",
+   "faces": [
+    "flat mouth, one brow arched, powder-smudged eyes unimpressed",
+    "a slow, sinister, self-satisfied grin, chin lowered, eyes gleaming",
+    "bandaged hand raised beside his face, teeth bared, a blazing glare",
+    "composure gone, eyes bulging, mouth crooked, a violet flush, hair singed upright"
+   ]
+  },
+  {
+   "id": "orc-man--firearm-6",
+   "name": "Warning-Shot Greybeard",
+   "twist": "a painfully shy veteran hired to frighten people, who has ended eleven sieges with one shot into the sky and prays nobody ever asks for a second",
+   "personality": "Bellows terrible threats from behind his scarf, then apologises to the furniture; hides in corners at every feast.",
+   "archetypes": [
+    "shrinking violet",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a handsome mature orc face, weathered sage-green skin, deep lines beside gentle grey eyes, a heavy brow, one chipped tusk, a neat silver beard and silver hair cropped short",
+   "bodyText": "mature build, a solid, broad-shouldered older man's frame with thick forearms and a sturdy waist, well covered, only face and hands bare",
+   "heightCm": 190,
+   "clothes": "a long plain chestnut wool travelling coat buttoned to the chest, a thick moss-green knitted scarf wound up to the chin, an oat linen shirt at the cuffs, straight moss-green wool trousers, worn brown boots, a wide-brimmed chestnut felt hat",
+   "clothingSubtype": "plain wool traveller's coat",
+   "kit": "a brass-mouthed flintlock blunderbuss, a cow-horn powder flask on a cord, a shot pouch",
+   "variant": "brass-mouthed blunderbuss",
+   "work": "Intimidation: stands at the gate to scare off trouble; looms forward with a scowl, then tugs his scarf up over his chin",
+   "palette": [
+    [
+     "moss green",
+     "#55683a"
+    ],
+    [
+     "chestnut",
+     "#7a4a2b"
+    ],
+    [
+     "oat linen",
+     "#cbbd9c"
+    ]
+   ],
+   "pose": "He fires the blunderbuss straight up, right arm stretched high above his head, a burst of flame and smoke at its wide brass mouth. Below it the rest of him shrinks: knees bent inward, shoulders hunched to his ears, left hand clamping his hat down. His mouth is open in a fierce roar, but his grey eyes are wide with worry.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in grey gloom, before the white cathedral: pale stone doors, holy banners, unlit pyres, heaps of burned books.",
+   "faces": [
+    "chin sunk in his scarf, eyes shyly up from under the hat brim",
+    "a brave, broad grin, chipped tusk showing, cheeks a little pink",
+    "a thunderous scowl, beard bristling, tusks bared, one bead of sweat at the temple",
+    "scarf yanked up to his lower lip, eyes enormous, blushing deep green, hat askew"
+   ]
+  }
+ ],
+ "tokens": 9518,
+ "secs": 85
+}

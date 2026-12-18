@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 leaning on stone and firing sideways under a tipped hat, lean; 2 hiding behind an empty suit of armour while straightening its glove, kneel or crouch; 3 cracking a whip-pistol in a low sweep down the steps, side swing; 4 bounding and firing while peeking through his fingers, leap; 5 reaching up to hang his gold chain on an antler branch, overhead; 6 aiming a peg-gun straight up with pegs in his teeth, draw or aim. No shape repeats. I avoided sit, haul, thrust and brace, which the table has most of. With the scenery hidden, they still read as a swaggering copycat, a hiding bully, a showman doctor, a blushing prude, a grieving snob and a grumpy decorator."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--firearm-1",
+   "name": "Magpie-Scaled Wanted-Poster Highwayman",
+   "twist": "a highwayman who copies every swagger of a legendary robber from one old wanted poster, and has never noticed that forty thieves now copy every swagger of his",
+   "personality": "Cocky, warm and starry-eyed; quotes his hero at every turn and takes charge of any robbery, rescue or supper without noticing he has done it.",
+   "archetypes": [
+    "hero worshipper",
+    "born leader"
+   ],
+   "changed": "",
+   "face": "a lean, handsome dragon face with glossy black scales, a crisp white blaze down the muzzle, two swept-back ivory horns, a narrow black cloth mask and bright amber eyes",
+   "bodyText": "hunk build, fully scaled anthro dragon: broad shoulders, firm round pecs, a cut waist and strong thighs, glossy black scales with a snow-white chest and belly, a long black tail tipped white; chest, stomach and hips bare",
+   "heightCm": 181,
+   "clothes": "a marigold-orange riding coat worn wide open on his bare chest with the sleeves torn off at the shoulder, very low-slung black buckskin breeches laced up the outer thighs with scales showing between the laces, a wide black belt, tall folded-cuff riding boots, a black wide-brimmed hat with one white plume and slits for his horns",
+   "clothingSubtype": "bare-chested highwayman",
+   "kit": "a long flintlock pistol with a small brass candle lantern slung under its barrel, a powder horn, a rolled old parchment through his belt",
+   "variant": "lantern-slung flintlock",
+   "work": "Roguery: feels out a strongbox lock with two thin picks; flips a stolen purse from hand to hand as he counts it by weight",
+   "palette": [
+    [
+     "magpie black",
+     "#1c1d22"
+    ],
+    [
+     "snow white",
+     "#eceae2"
+    ],
+    [
+     "marigold orange",
+     "#d9861e"
+    ]
+   ],
+   "pose": "He lounges back on one shoulder, one boot sole flat against the stone behind him, hips loose. His right arm is stretched out sideways, firing the lantern-slung pistol without a glance, flame at its muzzle. His left hand tips his hat brim low. His coat flies open off his bare chest, and he grins at the viewer.",
+   "shape": "lean",
+   "setting": "At dusk, in a storm, in the standing giants: towering blue-grey standing stones, spiral carvings filled with red ochre, cropped turf, one fallen slab.",
+   "faces": [
+    "hat brim low, masked amber eyes steady, one corner of the mouth lifted",
+    "a wide rogue's grin with one fang showing, chin up, one brow raised above the mask",
+    "brows driven down under the mask, teeth bared, head lowered like a bull",
+    "mask slipped crooked, eyes huge, hat jumping off his horns, jaw dropped in starstruck delight"
+   ]
+  },
+  {
+   "id": "dragonkin-man--firearm-2",
+   "name": "Tortoiseshell Empty-Garrison Enforcer",
+   "twist": "the company's most feared enforcer, who props up rows of empty armour as a garrison so that he never has to meet an enemy in person, and cannot rest until every glove in the row matches",
+   "personality": "Commanding, exacting and icy from a safe distance; jumps at splashes, counts the exits, and would rather die than have a crooked row.",
+   "archetypes": [
+    "control freak",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a heavy, square-jawed dragon face with mottled amber and dark-brown tortoiseshell scales, four short blunt horns in a perfectly even row, a stern brow ridge and wide pale-green eyes",
+   "bodyText": "bara build, fully scaled anthro dragon: huge shoulders, thick arms, heavy pecs and sculpted abs showing as firm ridges under tight cloth, mottled amber and dark-brown scales, a honey-coloured throat, a thick tail curled close",
+   "heightCm": 185,
+   "clothes": "a slate-blue quilted arming coat cut close to every muscle and ending at the hips, buttoned to the chin with a double row of brass buttons, a stiff high collar, fitted dark-brown wool trousers, spotless brown gloves, polished knee boots, a narrow belt of identical pouches",
+   "clothingSubtype": "fitted quilted arming coat",
+   "kit": "a long flintlock musket with a small round brass mirror on a jointed arm above its lock, a polishing cloth, a brass measuring rod",
+   "variant": "mirror-sighted musket",
+   "work": "Intimidation: lines up empty helmets on a wall until each visor sits level; raps his measuring rod slowly on a table in front of a debtor",
+   "palette": [
+    [
+     "tortoiseshell amber",
+     "#b5772a"
+    ],
+    [
+     "dark umber brown",
+     "#3a2418"
+    ],
+    [
+     "slate blue",
+     "#4f6a8a"
+    ]
+   ],
+   "pose": "He crouches on the balls of his feet, his great body squeezed small behind an empty standing suit of armour, the mirror-sighted musket lying across his thighs. His left hand grips the armour's shoulder; his right finger and thumb straighten its limp gauntlet. He peers round its breastplate, stern brow, wide frightened eyes, tail wrapped round his boots.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in a storm, on the river barges: a deserted timber barge, abandoned oars, drifting threads of dark light, a neat row of empty armour.",
+   "faces": [
+    "chin high above the stiff collar, cold level stare, mouth a ruled line",
+    "a tight, satisfied grin, eyes narrowed, one gloved finger straightening his collar",
+    "brow ridges clamped down, lip curled off his fangs, nostrils flared",
+    "pupils shrunk to dots, collar popped open, teeth chattering, both gloves clutching his own cheeks"
+   ]
+  },
+  {
+   "id": "dragonkin-man--firearm-3",
+   "name": "Harlequin Dead-Man's Discharge Doctor",
+   "twist": "a wandering doctor who pronounces every condemned prisoner dead, carries the body out past the gate himself, and wakes it on the open road with smelling salts and a bow",
+   "personality": "Breezy, theatrical and impossible to pin down; lies with a doctor's solemn face, laughs at locks, and never sleeps two weeks under one roof.",
+   "archetypes": [
+    "trickster",
+    "free spirit"
+   ],
+   "changed": "",
+   "face": "a long, foxy dragon face patterned in diamond patches of teal and bright orange scales, two tall horns curling outward like a jester's cap, a thin pointed chin and laughing violet eyes",
+   "bodyText": "hunk build, fully scaled anthro dragon: very tall, wide-shouldered and narrow-waisted with long powerful legs, diamond-patched teal and orange scales, a pale apricot chest, a long whippy tail; upper arms and the backs of the thighs show between the plates",
+   "heightCm": 198,
+   "clothes": "a bright silver fluted breastplate shaped close to his chest, one large ridged shoulder guard on the left and the right arm bare to a steel bracer, fluted thigh plates and greaves over tight orange hose, a short teal half-cape, a belt of stoppered glass phials",
+   "clothingSubtype": "one-armed fluted half-plate",
+   "kit": "a whip whose thick brass handle is a short flintlock pistol, with a long braided lash; a belt of stoppered phials; a small silver smelling-salts bottle",
+   "variant": "whip-handled pistol",
+   "work": "Doctor: holds a mirror to a patient's lips with a grave shake of the head; waves the silver salts bottle under a nose and steps back with a flourish",
+   "palette": [
+    [
+     "harlequin teal",
+     "#1f9a94"
+    ],
+    [
+     "bright orange",
+     "#e2703a"
+    ],
+    [
+     "fluted silver",
+     "#b9c0c8"
+    ]
+   ],
+   "pose": "Wide-legged on uneven footing, front knee bent, he twists from the waist and sweeps the whip-pistol low across his body, right arm fully extended, the long braided lash curling out in one clean arc at knee height. His left hand holds the silver salts bottle daintily behind his back. His half-cape swirls, and he laughs open-mouthed.",
+   "shape": "side swing",
+   "setting": "At night, in the cold, on the judgement steps: steep grey-veined marble steps, an empty black throne, stone hounds, two roaring fire bowls.",
+   "faces": [
+    "head cocked, violet eyes half-lidded, a small secretive smile",
+    "a huge showman's grin, one eye winking, horns tipped to one side",
+    "smile gone, eyes cold and narrow, fangs set edge to edge",
+    "eyes bulging, one hand clapped over his muzzle, cheeks puffed with a laugh he cannot hold"
+   ]
+  },
+  {
+   "id": "dragonkin-man--firearm-4",
+   "name": "Primrose Buckle-Shooting Mess Knight",
+   "twist": "a prim cook-knight sworn never to harm an unarmoured man, who shoots off his enemies' buckles first, is then honour-bound to spare them, and insists that the view has nothing to do with it",
+   "personality": "Courteous, starched and scrupulous to the last clause of his vow; blushes at his own thoughts and changes the subject to soup.",
+   "archetypes": [
+    "secret pervert",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a smooth, noble dragon face with pale primrose-yellow scales, a rosy flush across the muzzle, two slim straight horns, neat fin-shaped ears and dark wine-coloured eyes",
+   "bodyText": "bara build, fully scaled anthro dragon: massive pecs, boulder shoulders, sculpted abs and heavy thighs moulded by tight hide, pale primrose-yellow scales with a cream chest, a thick tail; arms bare from the shoulder",
+   "heightCm": 189,
+   "clothes": "a sleeveless plum-dyed hide jerkin laced skintight down the front so every muscle shows through it, matching skintight plum hide breeches laced at the hips, a crisp white linen neckcloth tied to the chin, a small white cook's cloth folded at the belt, copper-buckled ankle boots, copper wrist cuffs",
+   "clothingSubtype": "skintight laced hide with a prim neckcloth",
+   "kit": "a long-barrelled flintlock pistol with a round copper pan-shaped hand guard, a copper ladle on his belt, a small pouch of shot",
+   "variant": "copper pan-guard pistol",
+   "work": "Cooking: skims a broth with slow, exact turns of the ladle; folds a napkin into a sharp point beside each bowl",
+   "palette": [
+    [
+     "primrose yellow",
+     "#f1e48a"
+    ],
+    [
+     "plum hide",
+     "#5a2347"
+    ],
+    [
+     "polished copper",
+     "#b8673a"
+    ]
+   ],
+   "pose": "He is high in a bounding leap, front knee driven up, back leg trailing, tail streaming behind. His right arm is stretched straight ahead, firing the copper-guarded pistol, flame at its muzzle. His left hand is clapped over half his face with the fingers spread, one wide eye peeking between them. His muzzle is blushing, his neckcloth still perfect.",
+   "shape": "leap",
+   "setting": "At dawn, in blowing dust, at the white pinion bastion: an icy fort, white pinion-shaped buttresses, hanging rings, bronze wind gates, one burst buckle in the air.",
+   "faces": [
+    "upright and composed, neckcloth perfect, a polite closed-lipped look with a faint flush",
+    "a confident gentlemanly grin, chin lifted, pink spreading across the muzzle",
+    "jaw clenched, dark eyes blazing, fangs bared above the spotless neckcloth",
+    "scarlet to the horns, eyes round, one hand tugging his neckcloth, steam puffing from both nostrils"
+   ]
+  },
+  {
+   "id": "dragonkin-man--firearm-5",
+   "name": "Cerise White-Stag Atoner",
+   "twist": "a disowned lord who once shot a mountain god's white stag to fill a gap on his wall, climbs back every winter to give up one more thing he loved, and sneers at everyone else's offerings while he does it",
+   "personality": "Haughty, fastidious and cutting about other people's taste; goes quiet at the sight of antlers, and has not eaten venison since.",
+   "archetypes": [
+    "snob",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a proud, full-cheeked dragon face with vivid cerise scales, a high arched nose ridge, heavy ram-curled cream horns, one with a broken tip, drooping lids and tired grey eyes",
+   "bodyText": "musclegut build, fully scaled anthro dragon: big muscles with a big round belly, thick arms and tree-trunk thighs, vivid cerise scales with an ivory chest and belly, a heavy tail; chest, belly, arms and thighs bare",
+   "heightCm": 186,
+   "clothes": "a brief spruce-green brocade loincloth on a low gold-studded belt under his belly, a thick ivory fur mantle slipping off both bare shoulders, fur-cuffed spruce-green boots to the knee, a single gold arm ring",
+   "clothingSubtype": "fallen noble's loincloth and fur mantle",
+   "kit": "a long slim matchlock with two upswept antelope-horn prongs fixed under its barrel, a heavy gold chain of office, a coil of snow rope at the belt",
+   "variant": "horn-pronged mountain matchlock",
+   "work": "Survival: banks snow into a windbreak with slow sweeps of both forearms; sniffs a strip of dried root, then shaves it thin with a small knife",
+   "palette": [
+    [
+     "cerise",
+     "#cf2a63"
+    ],
+    [
+     "ivory",
+     "#f0e4cc"
+    ],
+    [
+     "spruce green",
+     "#1f4a40"
+    ]
+   ],
+   "pose": "He stretches tall on his toes, big belly lifted, right arm reaching high above his head to loop his heavy gold chain over an antler. His left hand holds the horn-pronged matchlock upright beside him, its butt on the ground. The fur mantle slides down his broad back. His head is half turned, lip curled in disdain, grey eyes wet.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in snowfall, at the peak shrine: prayer flags on a summit, glowing wisps, carved totem poles, small offerings, antlers in a bare tree.",
+   "faces": [
+    "lids drooping, nose ridge lifted, looking down his muzzle with faint boredom",
+    "a smug, confident grin, one brow arched, fur mantle pulled up to his chin",
+    "nostrils wide, upper lip curled high off the fangs, grey eyes hard as flint",
+    "haughty look shattered, eyes wide and brimming, mouth a wobbling line, snowflakes on his nose"
+   ]
+  },
+  {
+   "id": "dragonkin-man--firearm-6",
+   "name": "Terracotta Ceiling-Peg Decorator",
+   "twist": "an armoury decorator who shoots his hanging pegs into the ceiling because fetching a ladder takes thinking, and sneers at any soldier who spoils a perfect sunburst by taking a sword down to fight with it",
+   "personality": "Slow, stubborn and sour; has three ideas and is rude about everyone else's, yet saves the prettiest dagger for whoever he secretly likes.",
+   "archetypes": [
+    "hinedere",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a blunt, wide dragon face with matte terracotta scales, a flat broad snout, one thick stubby nose horn, small ear fins, a heavy underbite with two lower fangs showing and sleepy sky-blue eyes",
+   "bodyText": "musclegut build, fully scaled anthro dragon: big muscles with a big round belly, a bull neck, huge forearms and wide hips, matte terracotta scales with a pale clay-cream throat, a short thick tail; only the head, forearms and tail show",
+   "heightCm": 183,
+   "clothes": "an oat-coloured linen shirt with the sleeves rolled above the elbow, a woad-blue wool waistcoat buttoned tight over his belly with one button missing, loose brown wool trousers held by a rope belt, scuffed work boots, a wide peg pouch at the hip",
+   "clothingSubtype": "plain craftsman's shirt and waistcoat",
+   "kit": "a short, fat iron hand-bombard with an oak stock, loaded with a long iron hanging peg; a pouch of iron pegs; three daggers through his rope belt",
+   "variant": "peg-shooting hand-bombard",
+   "work": "Artistry: squints one eye shut and nudges a blade a hair to the left with his thumb; presses a hanging peg into plaster with the heel of his bare hand",
+   "palette": [
+    [
+     "terracotta",
+     "#c4623f"
+    ],
+    [
+     "woad blue",
+     "#3f5fa0"
+    ],
+    [
+     "oat linen",
+     "#d8c49a"
+    ]
+   ],
+   "pose": "Boots planted wide, he leans far back from the hips, big belly thrust forward, and aims the fat hand-bombard steeply upward, the long iron peg jutting from its muzzle. His right hand is on the trigger, his left cups the barrel from below. One eye is squeezed shut, three spare pegs are clamped in his teeth, and his face is scrunched in scorn.",
+   "shape": "draw or aim",
+   "setting": "At noon, fog at the windows, in the sword rotunda: a round white room, swords and axes in sunburst patterns, a star of daggers on the domed ceiling, a red rug.",
+   "faces": [
+    "heavy-lidded and unimpressed, underbite jutting, an iron peg in the corner of his mouth",
+    "a lopsided, boastful grin, lower fangs gleaming, chin pushed forward",
+    "nose horn lowered, brow bunched into thick folds, teeth grinding on a peg",
+    "both blue eyes popped wide, pegs dropping from his open mouth, plaster dust all over his snout"
+   ]
+  }
+ ],
+ "tokens": 13639,
+ "secs": 125
+}

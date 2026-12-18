@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--faith-1",
+   "name": "Nordic Feast-Day Stave Drillmaster",
+   "twist": "a feast-day scholar who can name the saint of any date and lectures on them mid-fight, and who recarves his holy calendar whenever his captain gets the day wrong, because the captain cannot be wrong",
+   "personality": "Bright, tireless and breathless with facts; utterly obedient to one man and puzzled by anyone who is not.",
+   "archetypes": [
+    "nerd",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair pink-cheeked skin, a straight narrow nose, wide pale grey eyes, freckles across the cheekbones, short wheat-blond hair sticking up in front, clean-shaven square jaw",
+   "bodyText": "hunk build, broad square shoulders, full chest and a trim waist showing clearly through close-fitted wool, strong thighs, fair skin with light blond hair on the forearms",
+   "heightCm": 181,
+   "clothes": "a close-fitted cobalt wool jerkin laced tight up both sides, hugging chest and waist, with cranberry knotwork bands at collar and cuffs; snug oat-coloured wool breeches; cranberry leg wraps from ankle to knee; turned hide shoes; a broad belt with a pewter buckle",
+   "clothingSubtype": "laced Norse wool, body-hugging",
+   "kit": "a long flat ash calendar stave with an iron-shod point, its faces carved with rows of notches and tiny sun, fish and sheaf pictures; a small carving knife sheathed at the belt",
+   "variant": "iron-shod calendar stave",
+   "work": "Leadership: drills the file by the holy calendar; taps a notch on the stave, then points the next man into line",
+   "palette": [
+    [
+     "cobalt wool",
+     "#2a55b0"
+    ],
+    [
+     "oat",
+     "#d9cba6"
+    ],
+    [
+     "cranberry",
+     "#b3243a"
+    ]
+   ],
+   "pose": "In a deep forward lunge, front knee bent and back leg straight, both hands drive the long calendar stave level ahead of him, its carved pictures glowing gold and its iron point buried in the chest of a ragged grey wraith. His eyes shine and his mouth is open in eager mid-lecture.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in thin fog, in the estate yard: high walls, a rain cistern, pale shutters, worn stone steps.",
+   "faces": [
+    "Attentive wide grey eyes, brows lifted, lips parted as if about to add a fact",
+    "A confident, delighted grin, freckled cheeks bunched, eyes shining",
+    "Brows drawn hard together, jaw set, a stern unblinking glare",
+    "Eyes huge, freckled cheeks bright pink, mouth dropped open in dismay at being corrected"
+   ]
+  },
+  {
+   "id": "northerner-man--faith-2",
+   "name": "Slavic Honey-Heart Streltsy Baker",
+   "twist": "a musketeer-chaplain who bakes blessed honey-cake hearts and cares only about stamping one without a flaw, hands the failures to sweethearts in every garrison, and forgets their names before the cakes have cooled",
+   "personality": "Velvet-voiced and generous with compliments, but all his real tenderness goes to the dough.",
+   "archetypes": [
+    "obsessive",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair ruddy skin, broad high cheekbones, a strong slightly bent nose, heavy-lidded hazel eyes, thick chestnut hair swept back, a full neatly combed chestnut beard",
+   "bodyText": "bear build, massive shoulders and thick arms, a heavy chest over a solid round belly, fair ruddy skin with light chestnut hair on the chest and forearms",
+   "heightCm": 187,
+   "clothes": "a raspberry-red streltsy musketeer's long coat with rows of gold braid loops, unfastened to the belly to show his chest, sleeves shoved above the elbows; a wide honey-yellow sash; soot-black wool trousers tucked into tall black boots; a fur-trimmed raspberry cap",
+   "clothingSubtype": "streltsy infantry coat, worn open",
+   "kit": "a heavy iron-rimmed pearwood cake-mould board with a long handle, carved with a deep heart and firebirds; a small clay honey pot",
+   "variant": "iron-rimmed cake-mould board",
+   "work": "Cooking: bakes blessed honey-cakes; leans his weight on the mould board, then lifts it and taps the stamped heart free",
+   "palette": [
+    [
+     "raspberry",
+     "#b02a55"
+    ],
+    [
+     "honey gold",
+     "#e0a030"
+    ],
+    [
+     "soot black",
+     "#2a2422"
+    ]
+   ],
+   "pose": "Leaning his whole bulk forward over a slab of golden dough, belly against the table edge, both broad hands press the carved mould board flat into it, forearms straining. Soft gold light seeps out round the board's iron rim. Flour dusts his beard and chest; his eyes lift with a slow, seductive half-smile.",
+   "shape": "lean",
+   "setting": "At night by lamplight, clear, in the university theatre: steep oval standing rings, a white marble table, a wired skeleton, wax models. Golden dough and flour on the marble.",
+   "faces": [
+    "Heavy-lidded hazel eyes, a lazy knowing half-smile in the beard",
+    "A broad confident grin, one eyebrow raised, flour on one cheek",
+    "Brows low and nostrils flared, lips pressed tight, an offended glare",
+    "Eyes round with horror, ruddy cheeks flaming, mouth agape in the beard"
+   ]
+  },
+  {
+   "id": "northerner-man--faith-3",
+   "name": "Nordic Boar-Lantern Door Holder",
+   "twist": "a grizzled temple alchemist raised to war by orc shamans, who holds every gate, hatch and vault door until the last recruit is out, then asks them mildly whether they remembered to drink their tonic",
+   "personality": "Stern, dry and impossible to hurry; shows his care in hot cups and held doors.",
+   "archetypes": [
+    "daddy",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a Nordic face, weathered fair skin, a high-bridged nose, deep-set ice-blue eyes with crow's feet, ash-blond hair silvered at the temples and tied back, a short silver-blond beard, an old scar through one eyebrow",
+   "bodyText": "bara build, enormous shoulders, thick slab chest, sculpted abs and huge arms, weathered fair skin with light ash-blond hair on the chest",
+   "heightCm": 185,
+   "clothes": "orc-forged half-armour: rust-brown iron pauldrons set with curved boar tusks, held by crossed hide straps over his bare chest and abs; hammered iron bracers; a wide iron-plated war belt; thick dark hide trousers with riveted thigh plates; iron-capped boots; a verdigris-green cloth tied round one arm",
+   "clothingSubtype": "orcish tusked half-plate on bare skin",
+   "kit": "a short-hafted mace whose head is a brass-bound boar skull with a small green flame burning between its jaws, hung at his belt; a horn mug of steaming tonic",
+   "variant": "flame-jawed boar-skull mace",
+   "work": "Alchemy: brews fever tonic for the recruits; stirs the pot with a slow wrist, then sniffs the horn mug and nods",
+   "palette": [
+    [
+     "rust iron",
+     "#6b3a26"
+    ],
+    [
+     "tusk bone",
+     "#e6dcc0"
+    ],
+    [
+     "verdigris flame",
+     "#3f9b86"
+    ]
+   ],
+   "pose": "Wedged against the edge of a massive half-closed door, his back and left palm hold it open, one boot braced forward, abs and thighs hard with the strain. His right hand calmly raises a steaming horn mug to his lips. The boar-skull mace hangs lit at his belt. His face is perfectly unbothered, one eyebrow slightly raised.",
+   "shape": "brace or block",
+   "setting": "At noon, thin fog drifting in, in the bank vault: a domed stone strongroom, a huge round iron-studded door, gold bars in pyramids, a brass coin scale.",
+   "faces": [
+    "Level ice-blue gaze, mouth relaxed, utterly calm",
+    "A slow confident grin, crow's feet creasing, chin slightly lifted",
+    "Scarred brow lowered, jaw hard, a cold fatherly glare",
+    "Both eyebrows shot up, cheeks reddening above the beard, lips parted mid-splutter"
+   ]
+  },
+  {
+   "id": "northerner-man--faith-4",
+   "name": "Nordic Seal-Hammer Oath Auditor",
+   "twist": "a disowned jarl's archivist who sells his blessed seal-hammer by the hour, stamps every foe as closed business, and considers both his enemies and his employers too badly bred to speak to",
+   "personality": "Icy, bored and exact; reads a contract twice and a person not at all.",
+   "archetypes": [
+    "heartless sellsword",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale cool-toned skin, a long aquiline nose, half-lidded pale green eyes, high arched brows, long platinum hair in one smooth braid, a short immaculately trimmed platinum beard",
+   "bodyText": "bear build, towering thick shoulders, a deep heavy chest and broad solid belly left bare, powerful arms, pale skin with light platinum hair across the chest",
+   "heightCm": 186,
+   "clothes": "a peacock-blue brocade mantle with a thick white fox-fur collar, slipped off both shoulders to hang from his elbows; bare chest and belly; a heavy twisted gold torc; gold arm rings; low-slung peacock wool trousers with a wide gold-plaqued belt; polished white hide boots",
+   "clothingSubtype": "bare-chested jarl's finery",
+   "kit": "a one-handed war hammer whose broad round silver face is cut like a giant wax seal with a knotwork stag; a white lace handkerchief; a rolled contract tucked in the belt",
+   "variant": "silver seal-hammer",
+   "work": "Lore: checks old oath-rolls; runs one finger down the parchment, then presses his seal into hot wax",
+   "palette": [
+    [
+     "peacock blue",
+     "#0f6a78"
+    ],
+    [
+     "fox white",
+     "#e9edf0"
+    ],
+    [
+     "torc gold",
+     "#c9a03a"
+    ]
+   ],
+   "pose": "Standing tall at the top of a one-handed swing, weight rising onto his front foot, his right arm holds the seal-hammer high above his head, its silver stag face blazing with white light. His left hand keeps a lace handkerchief delicately away from the fray. His chin is raised and he looks down his nose, deeply bored.",
+   "shape": "overhead",
+   "setting": "In the morning, in rain, in the gatehouse: a stone guard room, spears in a rack, a portcullis winch and chain, a slit window. Dice and mugs on the table.",
+   "faces": [
+    "Half-lidded green eyes, brows arched, mouth flat with boredom",
+    "A thin, confident, superior grin, chin raised",
+    "Nostrils flared, pale eyes narrowed to slits, lip curled in contempt",
+    "Arched brows leaping, pale cheeks blotched pink, mouth open in outraged disbelief"
+   ]
+  },
+  {
+   "id": "northerner-man--faith-5",
+   "name": "Nordic Alms-Box Shrine Scrounger",
+   "twist": "a loud wandering almsman who lives off the offerings at roadside shrines, shakes his holy alms box under the nose of anyone smaller than him, and is always delighted that the gods still light it up when he hits things",
+   "personality": "Pushy, hungry and shamelessly jolly; owes money to everyone and greets them all as old friends.",
+   "archetypes": [
+    "bully",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair wind-reddened skin, a broad nose broken once, bright sky-blue eyes, a wide mouth with a chipped tooth, a shaggy copper-red mohawk with shaved sides, clean-shaven heavy jaw",
+   "bodyText": "bara build, gigantic shoulders, thick round chest, deeply sculpted abs, huge bare thighs, fair smooth skin flushed from the cold, no body hair",
+   "heightCm": 189,
+   "clothes": "catfolk dancer's gear stretched over a giant: a tiny open tangerine silk vest that cannot close over his chest; very short violet silk wrap shorts slung low on the hips and knotted at one side; a string of little brass bells round one thigh; violet cloth wound round his forearms; flat tangerine ankle-tied sandals",
+   "clothingSubtype": "catfolk dancer's silks, skimpy",
+   "kit": "an iron-strapped oak alms box with a coin slot, fixed to a short thick chain; a round loaf of braided shrine bread",
+   "variant": "chained alms box",
+   "work": "Survival: lives off whatever the road offers; sniffs out a hidden food store, then stuffs the best of it into his vest",
+   "palette": [
+    [
+     "tangerine silk",
+     "#f07a1f"
+    ],
+    [
+     "violet silk",
+     "#6a3aa0"
+    ],
+    [
+     "brass bell",
+     "#d8b04a"
+    ]
+   ],
+   "pose": "Caught in a huge forward bound, front knee driven up and back leg kicked out behind, bare thighs flexed. His right fist whips the chain down ahead of him, the alms box blazing orange as it slams into a stone gargoyle's jaw. His left hand clutches a stolen bitten loaf to his chest. He grins with full cheeks.",
+   "shape": "leap",
+   "setting": "At dusk, in clear bitter cold, on the seven-arch bridge: narrow pale stone, a tiny shrine on a pier, a deep gorge, a thread of river.",
+   "faces": [
+    "A cocky smirk with the chipped tooth showing, sky-blue eyes sizing you up",
+    "A huge confident grin, cheeks bulging with bread",
+    "Teeth bared, broken nose wrinkled, heavy jaw thrust forward",
+    "Eyes popping, face scarlet to the shaved temples, crumbs falling from an open mouth"
+   ]
+  },
+  {
+   "id": "northerner-man--faith-6",
+   "name": "Slavic Rowan-Rod Grave Gardener",
+   "twist": "a courteous temple gardener who pockets cuttings from every garden he visits, politely asks each man he is sent to kill which flower he would like, and always plants exactly that one over him",
+   "personality": "Warm, attentive and funny; keeps every promise, including the terrible ones.",
+   "archetypes": [
+    "rogue",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin with a light golden warmth, wide cheekbones, a short straight nose, soft dark-brown eyes with long lashes, a beauty mark under the left eye, loose wavy black hair to the jaw, light stubble",
+   "bodyText": "hunk build, tall and broad-shouldered with a full chest, narrow waist and strong long legs, fair warm skin with light dark hair at the open collar and forearms",
+   "heightCm": 190,
+   "clothes": "a catfolk traveller's plain outfit: a birch-cream linen shirt with full sleeves and a small open collar, tucked in at the waist; a short lilac quilted waist-length jacket worn open; fitted moss-green breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow cord belt; soft split-toed brown ankle boots",
+   "clothingSubtype": "plain catfolk traveller's wear",
+   "kit": "a waist-high peeled rowan-wood rod with living white blossoms and red berries sprouting from its silver-capped head; a small seed pouch at the hip; one sky-blue mountain flower",
+   "variant": "blossoming rowan rod",
+   "work": "Nature: tends graves and gathers cuttings; nicks a stem with his thumbnail, then presses the earth down round it",
+   "palette": [
+    [
+     "lilac",
+     "#b79ad6"
+    ],
+    [
+     "birch cream",
+     "#f2ead8"
+    ],
+    [
+     "moss green",
+     "#4d6b33"
+    ]
+   ],
+   "pose": "Mid-stroll, one foot lightly crossing in front of the other, hips loose and shoulders easy, he tucks a sky-blue flower behind his ear with his right hand. The blossoming rowan rod is clasped under his left arm, left hand round its shaft, its white petals faintly glowing. He smiles warmly, head tilted, his dark eyes very still.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, clear, in the blade maze: roofless green slate walls, chipped corners, great pendulum axes hanging across the turnings, floor slabs carved with suns.",
+   "faces": [
+    "A gentle, courteous smile, dark eyes calm and watchful",
+    "A charming confident grin, one brow lifted, the blue flower behind his ear",
+    "The smile gone, chin lowered, a quiet murderous stare",
+    "Long-lashed eyes wide, cheeks pink, a crooked embarrassed laugh as if caught stealing"
+   ]
+  }
+ ],
+ "tokens": 11739,
+ "secs": 109
+}

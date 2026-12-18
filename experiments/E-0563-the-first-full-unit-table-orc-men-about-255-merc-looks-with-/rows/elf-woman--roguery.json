@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 bear-paw decoy trudging a false trail with a scent bag on a cord (walk or stride); 2 smiling locket thief bent over a rail, working brass scissor-tongs downward (lean); 3 pickpocket soaking her fingers in a bowl of milk (sit); 4 liveried schemer pressing a man's glove to her cheek, hatpin hidden behind her (power stance); 5 smuggler clamping a woolly ram between her thighs and drawing a dagger from its fleece (brace or block). There are no repeated shapes, no overheads and none of the fullest shapes except one sit. With the scenery hidden they still read as a decoy, a grieving thief, a vain flirt, a dangerous devotee and a bored brawler."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--roguery-1",
+   "name": "Bear-Pawed False-Trail Decoy",
+   "twist": "a discharged army scout who lays false trails for any thief who asks, has been caught by the hounds in place of nineteen of them, and only ever asks to have her boots back dry",
+   "personality": "Wry, weathered and impossible to wear out; grumbles 'fine, then' to every request and has never once managed a no.",
+   "archetypes": [
+    "tough survivor",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a tanned elf face with long pointed ears, the left one notched, a strong straight nose, tired hazel eyes, a thin old scar through one eyebrow, and rain-wet chestnut hair in a rough short braid",
+   "bodyText": "a curvy build with a full bust, a soft strong waist, wide hips and sturdy thighs; tanned skin shows at her cleavage, midriff and upper thighs",
+   "heightCm": 165,
+   "clothes": "a faded madder-red infantry coat with tarnished brass buttons, worn hanging open and cropped at the hip, over a mustard linen bodice laced low across the bust; short slate wool breeches cut high on the thigh, a wide hide belt, grey knee stockings and scuffed marching boots",
+   "clothingSubtype": "military, open infantry coat",
+   "kit": "a pair of carved wooden bear-paw pattens strapped under her boots, a small hide scent bag on a long cord, a spare pair of deer-hoof pattens hanging from her belt",
+   "variant": "bear-paw track pattens",
+   "work": "Roguery: stamps a line of false tracks with the carved pattens; trails the scent bag along on its cord",
+   "palette": [
+    [
+     "madder red",
+     "#9a3430"
+    ],
+    [
+     "mustard",
+     "#c99a2c"
+    ],
+    [
+     "slate grey",
+     "#55606b"
+    ]
+   ],
+   "pose": "Trudging forward in a wide, heavy stride, she has one carved bear-paw patten lifted high and the other planted flat. Her right hand trails the scent bag behind her on its cord, and her left holds the wet coat collar closed at her neck. Shoulders hunched, she gives us a crooked, long-suffering half smile.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in rain, in the half-drawn village: blank white land, houses in black ink outline, one red roof, a road ending in a brush stroke; black bear-paw prints.",
+   "faces": [
+    "Level tired hazel eyes on the viewer, one scarred eyebrow slightly raised, mouth set in a wry line",
+    "A lopsided confident grin, chin up, wet braid swinging against her collar",
+    "Brows down hard, jaw clenched, notched ear pinned back, a flat furious glare",
+    "Eyes wide, mouth open on a protest that will not come out, cheeks pink, shoulders up at her ears"
+   ]
+  },
+  {
+   "id": "elf-woman--roguery-2",
+   "name": "Beaming Mourning-Locket Lifter",
+   "twist": "a radiant thief who steals mourning lockets from weeping widows, sure that nobody can cry over what is gone, and who wears at her own throat the one locket she has never dared to open",
+   "personality": "Bright, soft-voiced and faintly amused by everything; answers any question about herself with a riddle and a lovelier smile.",
+   "archetypes": [
+    "stepford smiler",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a porcelain-pale elf face with long slender pointed ears, high narrow cheekbones, large pale green eyes with faint shadows beneath them, a perfect wide smile, and sleek silver-white hair cut to a sharp line at the jaw",
+   "bodyText": "a slender, long-limbed build with a narrow waist, a small high bust and long legs; pale skin shows at her shoulders, down her back and through the side lacing of her breeches",
+   "heightCm": 175,
+   "clothes": "a tightly laced absinthe-green hide corset with a high neck and bare shoulders, the back open to the waist under crossed cords; skintight ivory doeskin breeches laced up the outer thighs with skin showing between the cords; long oxblood gloves and soft oxblood thigh boots",
+   "clothingSubtype": "skintight laced hide",
+   "kit": "long folding brass scissor-tongs with two looped handles, an oval gold mourning locket on a fine chain, a closed black locket on a ribbon at her throat",
+   "variant": "brass scissor-tongs",
+   "work": "Roguery: squeezes the looped handles to stretch the scissor-tongs out; draws the pinched locket slowly back towards her",
+   "palette": [
+    [
+     "absinthe green",
+     "#86a83c"
+    ],
+    [
+     "ivory",
+     "#ece2cb"
+    ],
+    [
+     "oxblood",
+     "#6b1f2a"
+    ]
+   ],
+   "pose": "Bent far forward over a wooden rail, hips resting against it and one long leg lifted behind her for balance, she squeezes the looped handles in both gloved hands. The brass scissor-tongs stretch diagonally down before her, a gold locket pinched in their tip. Her face is turned to us with a flawless smile and wet, shining eyes.",
+   "shape": "lean",
+   "setting": "In the afternoon, in rain, in the university theatre: a steep oval of narrow wooden rings, a white marble table below, a wired skeleton, wax models, a rain-streaked skylight.",
+   "faces": [
+    "A serene, polite smile that does not reach her pale green eyes, head tilted slightly",
+    "A dazzling wide grin, chin lifted, silver hair swinging at her jaw",
+    "The smile still fixed but the eyes ice-cold, brows drawn low, teeth showing",
+    "The smile slipping crookedly, eyes huge and brimming, one gloved hand clutching the black locket at her throat"
+   ]
+  },
+  {
+   "id": "elf-woman--roguery-3",
+   "name": "Milk-Fingered Pickpocket Perfectionist",
+   "twist": "a pickpocket who soaks her fingers in milk every noon to keep them soft, and who hands back any ring whose owner felt it go, with a wink, so that she can steal it again properly",
+   "personality": "Playful and shameless with everyone she meets, merciless with herself; will practise one wrist-turn four hundred times and flirt through all of them.",
+   "archetypes": [
+    "perfectionist",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a warm golden-skinned elf face with long pointed ears hung with mismatched stolen earrings, a small beauty mark beside full lips, sly amber eyes under arched brows, and thick honey-blonde waves pinned up with loose curls at the neck",
+   "bodyText": "a curvy hourglass build with a full bust, a small waist, round hips and smooth full thighs; golden skin shows across her shoulders, deep cleavage, bare midriff and both long legs",
+   "heightCm": 167,
+   "clothes": "a tangerine silk bodice cut low and off the shoulder, tied in a knot beneath the bust to bare her midriff; a low-slung turquoise wrap skirt slit to the hip on both sides over short silk drawers; a thin gold belly chain and strappy flat sandals",
+   "clothingSubtype": "revealing silks with stolen jewellery",
+   "kit": "a wide blue-glazed bowl of milk, a row of stolen gold rings threaded on a silk cord at her hip, a small folded linen towel",
+   "variant": "milk bowl, stolen rings",
+   "work": "Roguery: slides a ring off a wooden practice hand with two fingertips; puts it back and repeats the lift",
+   "palette": [
+    [
+     "tangerine",
+     "#e8792b"
+    ],
+    [
+     "turquoise",
+     "#2fa7a3"
+    ],
+    [
+     "milk white",
+     "#f6efe0"
+    ]
+   ],
+   "pose": "Sitting with her legs crossed high and the slit skirt fallen open, she balances the blue-glazed bowl on her upper thigh. The fingers of her left hand are sunk in the milk. She holds her right hand up beside her cheek, fingers spread and dripping white, and winks at us over it with a pleased, teasing smile.",
+   "shape": "sit",
+   "setting": "At noon, in thin fog, in the automaton theatre: a small dome, rows of slumped brass automatons, a stage floor of cogs, a cracked silver moon disc.",
+   "faces": [
+    "Half-lidded amber eyes on the viewer, one brow arched, lips curved in a knowing little smile",
+    "A bright confident grin with a wink, earrings swinging, one bare shoulder raised",
+    "Eyes narrowed in exacting displeasure, lips pressed thin, chin lowered",
+    "Cheeks scarlet, eyes round, mouth in a small o, a pinned curl springing loose over her forehead"
+   ]
+  },
+  {
+   "id": "elf-woman--roguery-4",
+   "name": "Glove-Cherishing Evidence Planter",
+   "twist": "a steward in her beloved captain's livery who is making him a king by hiding stolen goods in one rival's luggage at a time, and who sleeps with his left glove while he searches for it",
+   "personality": "Immaculate, gentle and endlessly helpful; counts every favour as a rung, and goes very quiet when another woman says the captain's name.",
+   "archetypes": [
+    "ambitious",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a cool fair elf face with long pointed ears, a narrow chin, a fine straight nose, violet eyes with a fixed, unblinking softness, a faint blush, and straight ink-black hair in a low, perfectly smooth knot",
+   "bodyText": "a slender, upright build with a trim waist, a modest bust and long slim legs; fair skin shows at her throat and down one leg through the slit of her skirt",
+   "heightCm": 168,
+   "clothes": "a plain household steward's livery: a fitted lilac-grey wool bodice with a high collar left open at the throat and one row of small black buttons, a matching narrow ankle-length skirt slit up to the left thigh, a narrow crimson waist ribbon, sheer black stockings and plain black buckled shoes",
+   "clothingSubtype": "uniform, plain household livery",
+   "kit": "a man's large worn tan riding glove, a long steel hatpin with a crimson glass head, a flat black satchel of stolen signet rings at her hip",
+   "variant": "crimson-headed hatpin",
+   "work": "Roguery: unpicks a travelling bag's lining with the hatpin; tucks a stolen signet ring inside and smooths it flat",
+   "palette": [
+    [
+     "lilac grey",
+     "#a49bb3"
+    ],
+    [
+     "crimson",
+     "#b3122f"
+    ],
+    [
+     "ink black",
+     "#1d1a22"
+    ]
+   ],
+   "pose": "Standing straight with her weight settled on one hip and her slim leg showing through the slit skirt, she presses the big worn riding glove to her cheek with her left hand, head tilted into its palm. Her right arm is bent behind her, the long hatpin jutting out past her waist. She gazes at us with a blissful, unblinking smile.",
+   "shape": "power stance",
+   "setting": "At dusk, in blowing dust, at the samara houses: wing-shaped seed screens, paired maple seed plates, branch-frame doorways, narrow paper wind vanes on a wooded hillside.",
+   "faces": [
+    "Composed and courteous, violet eyes resting steadily on the viewer, a small obliging smile",
+    "A sweet, triumphant grin, cheeks flushed, head tilted, eyes shining too brightly",
+    "Face gone still and cold, pupils tiny, lips barely parted over set teeth",
+    "Blushing to the ear tips, eyes wide, hiding her mouth behind the big tan glove"
+   ]
+  },
+  {
+   "id": "elf-woman--roguery-5",
+   "name": "Fleece-Dagger Ram Smuggler",
+   "twist": "a retired raider who hides contraband daggers in the wool of her flock, swears to everyone that she is finished with fighting, and always takes the one road where the customs patrol is sure to stop her",
+   "personality": "Sighs, shrugs and complains that she never wanted any trouble, with a hungry grin breaking through the moment trouble arrives.",
+   "archetypes": [
+    "blood knight",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a ruddy, freckled elf face with long pointed ears, a broad jaw, a slightly crooked once-broken nose, sharp grey eyes, a gap between her front teeth, and wild copper-red hair tied back with a strip of wool",
+   "bodyText": "a voluptuous, strong build with a very full bust, a soft waist, broad hips and powerful thick thighs; freckled skin shows across her shoulders, cleavage, belly and bare legs",
+   "heightCm": 170,
+   "clothes": "a skimpy cobalt-blue wool breast band trimmed with cream fleece and tied at the front, tiny brown hide shorts laced at both hips, a short cream sheepskin cape open off the shoulders, fleece-topped shin wraps and flat hide boots",
+   "clothingSubtype": "skimpy sheepskin raider",
+   "kit": "a curved dagger with a blue enamel hilt, a pair of iron wool shears at her belt, a huge shaggy cream ram with curled horns at her side",
+   "variant": "fleece-hidden curved dagger",
+   "work": "Roguery: parts the thick fleece with her fingers; slides a wrapped dagger down into the wool and combs it over",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2450a4"
+    ],
+    [
+     "fleece cream",
+     "#e9dcc0"
+    ],
+    [
+     "copper red",
+     "#b5532a"
+    ]
+   ],
+   "pose": "Standing astride the huge shaggy ram with her knees bent and her bare thighs clamped round its woolly sides, she leans back against its pull. Her left hand grips one curled horn. Her right draws a curved dagger from the deep fleece of its back, the blade half out. Her brow is furrowed wearily above a widening gap-toothed grin.",
+   "shape": "brace or block",
+   "setting": "In the morning, in clear cold, among the standing giants: a ring of towering blue-grey stones on cropped turf, red ochre spirals, one fallen slab, grazing sheep.",
+   "faces": [
+    "Grey eyes flat and bored on the viewer, mouth tugged sideways in a resigned sigh",
+    "A wide gap-toothed grin, chin jutting, copper hair blown loose, eyes alight",
+    "Crooked nose wrinkled in a snarl, brows low, freckled shoulders squared",
+    "Eyebrows shot up, freckled cheeks bright red, a tuft of cream wool stuck to her open lips"
+   ]
+  }
+ ],
+ "tokens": 8646,
+ "secs": 81
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grinning porter slumped on the sale block while his giant sunflower bends its head to his (sit); 2 silent harper sweeping a living harp whose wisteria vines hoist a spiked log (cast or channel); 3 stern scale-armoured outrider smashing a pit lid with a pinecone mace, pines bursting out (side swing); 4 saintly doctor flat on a tomb lid, dangling a seedpod ready to pop over his nose (recline or lie); 5 lazy toll-broker towing a cactus gate aside with his palm out for the fee (haul carry or drag); 6 preening carpenter hoisting a bench that breaks into blossom (overhead). No shape repeats, all sit under the table's caps, and without scenery they read as hidden grief, solemn magic, drilled violence, a risky joke, a lazy bargain and a vain show of strength."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--spirit-nature-1",
+   "name": "Sale-Block Sunflower Porter",
+   "twist": "a roaring, back-slapping company porter who was once sold on a block like this one, jokes loudest on sale days, and is given away by his giant sunflower, which turns its face to whoever is saddest and always turns to him",
+   "personality": "Loud, generous and always first to laugh; goes quiet only when he thinks nobody is looking.",
+   "archetypes": [
+    "stepford smiler",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a broad handsome wolf face with steel-grey fur, a cream muzzle, warm amber eyes, a nick in the left ear and thick tousled copper-orange hair",
+   "bodyText": "hunk furry build, broad shoulders, full chest and a trim waist, steel-grey fur with a cream chest showing at the open collar, strong furred forearms, a bushy grey tail",
+   "heightCm": 196,
+   "clothes": "a plain bottle-green wool porter's jacket, cropped at the waist and unbuttoned at the throat, sleeves rolled to the elbow, over a buff linen shirt; fitted buff breeches, a wide brown belt and scuffed brown knee boots",
+   "clothingSubtype": "plain porter's uniform",
+   "kit": "a living giant sunflower on a thick green stalk, shoulder-high, its golden head as wide as a shield, its root ball bound in sackcloth",
+   "variant": "giant living sunflower",
+   "work": "Nature: tends the fort's seed beds; presses seeds into the soil with his thumb, then coaxes the shoots up with an open palm",
+   "palette": [
+    [
+     "bottle green",
+     "#2f5b45"
+    ],
+    [
+     "sunflower gold",
+     "#e8b92f"
+    ],
+    [
+     "buff",
+     "#cdb68c"
+    ]
+   ],
+   "pose": "Sitting heavily with one boot drawn up and the other leg stretched out, shoulders slumped, he hugs the sunflower's stalk loosely in the crook of his left arm. Its great golden head bends down to rest against his brow. His right hand scratches the back of his neck, and his wide grin stays put under tired, wet eyes.",
+   "shape": "sit",
+   "setting": "At noon, in fog, in the auction yard: a sunken octagon of yellow brick, stepped benches, a bronze bell on a post. He sits on the raised round block.",
+   "faces": [
+    "an easy friendly half-smile, amber eyes a little too tired for it",
+    "a huge toothy grin, ears up, cheeks bunched, eyes creased",
+    "the smile gone, brows low, teeth bared, ears pinned back",
+    "ears shot upright, mouth hanging open in a crooked frozen smile, eyes glassy and round"
+   ]
+  },
+  {
+   "id": "wolfkin-man--spirit-nature-2",
+   "name": "Grave-Root Wisteria Harper",
+   "twist": "a harper who hardly ever speaks, strings his living harp with one root from the grave of every friend he has buried, and will not take a single step back while anyone wounded lies behind him",
+   "personality": "Grave, patient and tender; says in music what he will not say aloud.",
+   "archetypes": [
+    "the stoic",
+    "sweetheart"
+   ],
+   "changed": "",
+   "face": "a narrow elegant wolf face with charcoal-blue fur, a pale grey muzzle, calm violet eyes, long dark lashes and long straight snow-white hair falling past the shoulders",
+   "bodyText": "slender furry build, long limbs, a lean flat stomach and narrow hips, charcoal-blue fur with a pale grey chest and belly laid bare, a long sleek tail",
+   "heightCm": 191,
+   "clothes": "a sleeveless plum wool coat with a silver fur collar, cut to the hip and worn wide open on his bare chest; low-slung deep plum trousers laced open down both outer thighs, a braided silver cord belt, soft grey ankle boots",
+   "clothingSubtype": "open-coated bard, bare chest and laced thighs",
+   "kit": "a living wisteria-wood harp as tall as his torso, strung with pale roots, lilac blossom hanging from its curved neck",
+   "variant": "living wisteria harp",
+   "work": "Artistry: carves and plays harps; shaves a curved neck with a small knife, then tests a new string with one fingertip",
+   "palette": [
+    [
+     "plum",
+     "#5b2e6b"
+    ],
+    [
+     "wisteria lilac",
+     "#b79be0"
+    ],
+    [
+     "pale silver",
+     "#cfd5db"
+    ]
+   ],
+   "pose": "Standing tall on his left leg, right foot sliding back, he clasps the living harp to his chest with his left arm and sweeps his right hand out from the strings, fingers spread. Thick wisteria vines stream from the harp's neck, wound tight round a spiked log held high off the ground. White hair flies; his face is perfectly still.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in snowfall, in the junk town: walls of scrap and toppled statues, hide tents, skull totems, torn red banners. One spiked log.",
+   "faces": [
+    "a still, grave look, violet eyes steady, mouth closed",
+    "a small sure smile on one side with a glint of fang, eyes warm",
+    "eyes narrowed cold, lip lifted just off the fangs, ears flat",
+    "eyes wide, ears tipped sideways, a deep blush showing through the pale muzzle fur"
+   ]
+  },
+  {
+   "id": "wolfkin-man--spirit-nature-3",
+   "name": "Pinecone Weather Outrider",
+   "twist": "a ruthlessly tidy outrider who reads tomorrow's weather from the scales of his giant pinecone mace, drills everyone on wet socks and straight tent pegs, and has handed in his resignation before every battle he then won",
+   "personality": "Severe, exact and weary; complains that he should be home, then goes in first.",
+   "archetypes": [
+    "disciplinarian",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a square-jawed wolf face with dark umber-brown fur, a tan muzzle, sharp pale green eyes, a straight heavy brow and neatly tied-back ash-blond hair",
+   "bodyText": "hunk furry build, wide shoulders, a deep chest and powerful thighs filling the armour, dark umber fur with a tan chest just visible at the throat, a thick brown tail",
+   "heightCm": 192,
+   "clothes": "a fitted bronze scale cuirass with broad overlapping scales shaped like a pinecone's, a bright steel gorget and one large steel pauldron on the right shoulder, quilted moss-green sleeves, moss-green breeches, steel greaves over brown boots",
+   "clothingSubtype": "bronze scale armour with a single steel pauldron",
+   "kit": "a two-handed mace with a pine-trunk haft and a living giant pinecone for a head, green needles sprouting below it",
+   "variant": "giant pinecone mace",
+   "work": "Survival: scouts camps and reads the weather; thumbs the cone's scales to feel whether they are closing, then knots a shelter line tight",
+   "palette": [
+    [
+     "cone bronze",
+     "#8a5a2b"
+    ],
+    [
+     "moss green",
+     "#55622e"
+    ],
+    [
+     "bright steel",
+     "#a9b2b6"
+    ]
+   ],
+   "pose": "Feet wide and hips wrenched round, he drives the pinecone mace in a low flat arc from right to left, both hands on the haft. The great cone crashes through a heavy round wooden lid, planks splitting apart with green young pines thrusting up between them. His tail whips behind him; his jaw is set in a weary scowl.",
+   "shape": "side swing",
+   "setting": "In the morning, rain falling through an open hatch, in the brine cellar: low white walls crusted with salt, square brine pits, a blue lantern on a frosted chain.",
+   "faces": [
+    "a level, inspecting stare, one brow slightly raised",
+    "a rare tight confident grin, one fang showing, chin up",
+    "a hard snarl, brows knotted, pale green eyes blazing",
+    "ears flung back, mouth open in dismay, one eye twitching, neat hair sprung loose"
+   ]
+  },
+  {
+   "id": "wolfkin-man--spirit-nature-4",
+   "name": "Touch-Me-Not Tomb Doctor",
+   "twist": "a serene healer who blesses friend and foe alike, soothes every rash and burn with balsam, and cannot resist setting off its exploding seedpods, usually before he has told anyone to duck",
+   "personality": "Gentle, devout and sweetly forgiving, with a wicked fondness for a sudden bang.",
+   "archetypes": [
+    "saint",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a fine-boned wolf face with creamy white fur, a soft peach muzzle, half-lidded sea-green eyes, a faint scorch mark on one cheek and wavy rose-pink hair to the jaw",
+   "bodyText": "slender furry build, a long supple waist, slim hard thighs and graceful arms outlined by the tight cloth, creamy white fur with a peach chest showing at the neckline, a silky white tail",
+   "heightCm": 189,
+   "clothes": "ivory linen wrapped skintight from the collarbones to the hips with narrow gaps showing fur at the ribs, skintight coral-red hide breeches laced up the front of each thigh, bare forearms, a coral cord at the throat, low soft coral shoes",
+   "clothingSubtype": "skintight wrapped linen and laced hide",
+   "kit": "a trailing living balsam vine worn slantwise from shoulder to hip, with orange flowers and fat green seedpods, and one loose swollen pod on its stem",
+   "variant": "exploding balsam seedpods",
+   "work": "Doctor: treats burns and rashes; crushes balsam stems in his palm, then smooths the juice along a bandaged arm",
+   "palette": [
+    [
+     "ivory",
+     "#efe6d2"
+    ],
+    [
+     "coral red",
+     "#e2573f"
+    ],
+    [
+     "pod green",
+     "#7fae4a"
+    ]
+   ],
+   "pose": "Stretched out on his back, left knee raised and right leg hanging loose over the edge, he pillows his head on his bent left arm. His right hand dangles one swollen green seedpod by its stem just above his nose. Orange balsam blooms along his chest, and he turns a saintly, mischievous smile toward us.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in blowing dust, in the necropolis: tombs with doors standing open, broken grave markers, rusted shields, green grave-light. He lies on a stone tomb lid.",
+   "faces": [
+    "a tranquil half-lidded gaze with the faintest smile",
+    "a bright, wicked grin, fangs showing, one brow lifted",
+    "sea-green eyes wide and burning, teeth bared, pink hair bristling",
+    "fur blown backwards, ears flat, blinking round-eyed with an orange petal stuck to his nose"
+   ]
+  },
+  {
+   "id": "wolfkin-man--spirit-nature-5",
+   "name": "Prickly-Pear Toll Broker",
+   "twist": "a lounging dealmaker who grows a cactus hedge across any road worth using, names a friendly price to open it, and means to own every pass in the desert without once breaking into a trot",
+   "personality": "Easygoing, honey-tongued and endlessly patient; never hurries and never forgets a debt.",
+   "archetypes": [
+    "ambitious",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a strong wolf face with sandy gold fur, a white muzzle, lazy dark brown eyes, a small copper ring in one ear and shaggy teal hair pushed back from the brow",
+   "bodyText": "bara furry build, huge shoulders, heavy pecs, thick arms and sharply sculpted abs, sandy gold fur with a white chest and stomach on full show, massive thighs, a full sandy tail",
+   "heightCm": 194,
+   "clothes": "a short turquoise loincloth slung low on a wide hammered-copper belt, a magenta cord knotted round one thigh, a broad copper and turquoise collar lying on the bare chest, copper armbands, laced hide sandals",
+   "clothingSubtype": "skimpy desert loincloth and copper jewellery",
+   "kit": "a leash of braided living root tied to a waist-high clump of prickly pear cactus with magenta fruit, walking on its own roots",
+   "variant": "leashed prickly-pear hedge",
+   "work": "Negotiation: sets road tolls; holds out an open palm for the fee, then splits a ripe pear to seal the bargain",
+   "palette": [
+    [
+     "turquoise",
+     "#1f9c9a"
+    ],
+    [
+     "pear magenta",
+     "#c2236e"
+    ],
+    [
+     "copper",
+     "#b8693a"
+    ]
+   ],
+   "pose": "Ambling sideways with his weight rolling over one hip, he tows the waist-high prickly pear clump along behind him by its root leash, right arm stretched back and shoulder muscles bunched. His left hand reaches toward us, palm up and empty, fingers curling. His head is tilted, eyes half shut, with a slow smile.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, under a storm sky, in the red slot canyon: smooth wavy walls of red and orange rock, sand floor, a wedged tree trunk overhead, painted handprints.",
+   "faces": [
+    "a drowsy, pleasant look, lids low, one ear tipped",
+    "a broad lazy grin with a gleaming fang, brows raised",
+    "lids lifted at last, a cold flat stare over bared teeth",
+    "jaw dropped, ears splayed, both eyes wide awake, a cactus spine stuck in his nose"
+   ]
+  },
+  {
+   "id": "wolfkin-man--spirit-nature-6",
+   "name": "Applause-Blossom Bench Carpenter",
+   "twist": "a strong, simple carpenter whose touch makes dead wood bloom, who is certain that every bench and table is applauding his beauty, and who picks up the nearest one when anybody else is rude to him",
+   "personality": "Sweet-natured, slow and gloriously vain; does whatever he is told if told he looks good doing it.",
+   "archetypes": [
+    "dumb muscle",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a handsome blunt wolf face with glossy chestnut-red fur, a cream muzzle, big sky-blue eyes, a proud lifted chin and carefully combed platinum-blond hair with a curl over the brow",
+   "bodyText": "bara furry build, enormous shoulders, swelling chest, thick arms and sculpted abs traced by the fitted cloth, chestnut-red fur with a cream chest hidden under the collar, a well-brushed chestnut tail",
+   "heightCm": 185,
+   "clothes": "a high-collared rose-pink quilted doublet buttoned to the chin and moulded to his chest, abs and arms, gilt buttons down the front; close-fitting royal blue wool breeches, a narrow gilt belt, polished dark blue knee boots",
+   "clothingSubtype": "fitted dandy's doublet, fully covered",
+   "kit": "a long applewood bench sprouting green leaves and pink-white apple blossom, a small throwing axe stuck in the underside of its seat",
+   "variant": "blossoming applewood bench",
+   "work": "Crafting: builds the company's furniture; planes a plank in long strokes, then trims the fresh blossom off the joint",
+   "palette": [
+    [
+     "rose pink",
+     "#e79bb0"
+    ],
+    [
+     "royal blue",
+     "#24408f"
+    ],
+    [
+     "gilt",
+     "#c99b3a"
+    ]
+   ],
+   "pose": "Planted wide on bent knees, back arched and chest swelling against his buttons, he heaves the long applewood bench above his head, one hand gripping each end. The throwing axe juts from its seat, while apple blossom bursts along the wood and petals drop round his ears. He flashes a dazzled, delighted smile from under it.",
+   "shape": "overhead",
+   "setting": "At night, by firelight, snow blowing through the open door, in the bent stag hostel: an old timber hunting hall, red stag cloth, cast brass spurs on the walls.",
+   "faces": [
+    "chin lifted, a placid, self-satisfied gaze, one curl in place",
+    "a dazzling showy grin, sky-blue eyes sparkling, a petal in his hair",
+    "a wounded, furious glare, nose wrinkled, big fangs bared",
+    "mouth open in horror, ears drooping, his perfect curl sticking straight up"
+   ]
+  }
+ ],
+ "tokens": 10539,
+ "secs": 98
+}

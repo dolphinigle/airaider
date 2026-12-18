@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 lynx cook fighting cat-style on her back, boots raking up through a shield (recline or lie); 2 elephant smith perched on a stone lap with her feet pulled up, offering a banana at arm's length (sit); 3 cuckoo sergeant bent over a well rim, dangling a rival's medal (lean); 4 flying-squirrel \"goddess\" gliding face-on with ragged coat spread (leap); 5 bored hyena at the top of a vertical axe kick, hand on hip (overhead); 6 fox truce-broker smiling through tears as she presses a claw seal into wax (kneel or crouch). No shape repeats, all sit at 8-10 in the table, and no beast repeats the job's other tables. With the scenery hidden: a gleeful brawl, a bluffer's fright, a cruel tease, a divine swoop, a dull day's work, a tearful bargain."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--melee-natural-or-beast-1",
+   "name": "European Hot-Supper Lynx Crusader",
+   "twist": "a company cook who swore a holy vow to serve one hot supper in every cursed ruin on the map, and fights flat on her back like a cat because it is the most fun",
+   "personality": "Restless, cheerful and utterly devout about soup; treats every ambush as a blessing and every quiet day as a test of faith.",
+   "archetypes": [
+    "thrill-seeker",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Breton European face, fair wind-pinked skin, a short upturned nose, a wide mouth with one chipped canine, freckles across the cheekbones, bright amber-green eyes, choppy ash-blonde hair with two dark-tipped tufts standing up like lynx ears",
+   "bodyText": "slender adult build, long wiry legs, narrow waist and lean corded forearms, fair freckled skin showing at the throat, forearms and calves",
+   "heightCm": 162,
+   "clothes": "a plain oatmeal wool cook's uniform in catfolk cut: a short wrapped jacket tied at the hip with knotted green cord, sleeves rolled to the elbow, loose cropped bottle-green trousers gathered below the knee, a marigold neckerchief stitched with a small ladle crest, soft split-toed hide boots with iron claws at the toes",
+   "clothingSubtype": "plain cook's uniform in catfolk wrap cut",
+   "kit": "iron-clawed toe boots, short hooked claw gloves, a wooden ladle tucked in the hip cord, a great tufted-eared lynx beast form",
+   "variant": "lynx form, toe-claw boots",
+   "work": "Cooking: shreds roots into a travelling pot with her claws, then leans in and tastes from the long ladle",
+   "palette": [
+    [
+     "oatmeal wool",
+     "#cdbb95"
+    ],
+    [
+     "bottle green",
+     "#2f5a44"
+    ],
+    [
+     "marigold",
+     "#e0a021"
+    ]
+   ],
+   "pose": "Flat on her back with shoulders pressed down and hips curled up, she rakes both iron-clawed boots upward through a round wooden shield, splitting it in two. Her left clawed hand grips the edge beneath her, her right is spread beside her laughing face. Behind her a great lynx rolls in the same raking kick.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in rain, in the leader's room: whitewashed walls, a heavy oak table, an iron-bound strongbox, a cot, a narrow window. A split round shield above the table.",
+   "faces": [
+    "bright amber-green eyes on the viewer, one brow lifted, a small expectant smile",
+    "a huge confident grin with the chipped canine showing, nose wrinkled, hair tufts bouncing",
+    "brows slammed down, teeth bared in a cat's snarl, chin thrust forward over the neckerchief",
+    "eyes perfectly round, cheeks scarlet, hair tufts shooting straight up, mouth a small crooked O"
+   ]
+  },
+  {
+   "id": "westerner-woman--melee-natural-or-beast-2",
+   "name": "Roman Mouse-Fearing Elephant Smith",
+   "twist": "a war-smith who bellows that she has trampled three legions and bedded the survivors, then climbs the nearest statue the moment anything small scurries",
+   "personality": "Loud, bawdy and generous, all thunder until someone calls her bluff; flirts hardest when she is most frightened.",
+   "archetypes": [
+    "paper tiger",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair rosy skin always flushed across the cheeks and nose, a proud aquiline nose, full lips, heavy-lidded violet-grey eyes, a beauty mark under the left eye, thick dark auburn curls piled up with copper pins",
+   "bodyText": "voluptuous adult build, very full bust, broad soft hips, heavy thighs and a smith's strong round arms, fair flushed skin bare at the shoulders, deep cleavage, midriff and thighs",
+   "heightCm": 170,
+   "clothes": "a skimpy violet-grey hide bodice, structured and deep cut, held by two copper shoulder rings, short matching hide shorts under an open magenta hip wrap slit to the waist on both sides, broad copper arm rings, strapped sandals with thick round copper toe caps",
+   "clothingSubtype": "skimpy Roman forge-wear with war-elephant trappings",
+   "kit": "a pair of knuckle guards with short capped ivory tusks, a small forge hammer at the hip, one peeled banana, a grey war elephant beast form with copper-ringed tusks",
+   "variant": "elephant form, tusked knuckle guards",
+   "work": "Smithing: pumps the bellows with one broad foot, then bends a hot copper ring closed between her tusked fists",
+   "palette": [
+    [
+     "elephant violet-grey",
+     "#8a86a0"
+    ],
+    [
+     "copper",
+     "#c0693a"
+    ],
+    [
+     "magenta",
+     "#b0246a"
+    ]
+   ],
+   "pose": "Perched sideways on a broad stone lap with both sandalled feet snatched up off the floor, she clutches a carved stone ear with her left hand and holds out a peeled banana at full stretch in her right. Her flushed face wears a brave, wobbling smirk. Behind her a grey elephant shrinks back, one forefoot lifted.",
+   "shape": "sit",
+   "setting": "At dawn, in a storm, in the monkey temple: dark carved rock, rows of stone monkeys, butter lamps on ledges, vermilion powder. One tiny live monkey reaching up.",
+   "faces": [
+    "flushed cheeks, heavy-lidded eyes on the viewer, a slow inviting half-smile",
+    "a broad bawdy grin, flushed to the ears, one eyebrow raised, curls slipping from their pins",
+    "flushed and bellowing, brows knotted, nostrils flared, chin held a little too high",
+    "eyes bulging, face crimson, lips pressed into a wavering line, a copper pin springing loose"
+   ]
+  },
+  {
+   "id": "westerner-woman--melee-natural-or-beast-3",
+   "name": "European Nest-Emptying Cuckoo Sergeant",
+   "twist": "a sergeant who has risen four ranks by nudging each officer above her out of his post like an egg from a nest, and keeps their medals to tease them with",
+   "personality": "Sweet-voiced, patient and cruel for the pleasure of it; remembers every favour as a rung and every rival as a toy.",
+   "archetypes": [
+    "sadist",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a Flemish European face, pale porcelain skin, a narrow straight nose, high arched brows, thin curved lips, ringed yellow eyes, a sleek slate-grey bob with one white streak swept behind the ear",
+   "bodyText": "curvy adult build, full bust, cinched waist and round hips, firm thighs, pale porcelain skin showing through a laced opening at the breastbone and along the outer thighs",
+   "heightCm": 172,
+   "clothes": "a skintight slate hide doublet barred with white across the bust and belly, laced open down the breastbone, with a high yellow-piped collar, fitted slate breeches laced up the outer thigh over bare skin, a short cape of grey barred feathers on one shoulder, tall white-cuffed boots",
+   "clothingSubtype": "skintight laced hide sergeant's dress with feather cape",
+   "kit": "slim gloves with curved yellow claws on three fingers, a rival's gold medal on a yellow ribbon, a huge barred grey cuckoo beast form",
+   "variant": "cuckoo form, three-clawed gloves",
+   "work": "Leadership: taps a slouching recruit's chin up with one claw, then flicks two fingers to send the whole line marching",
+   "palette": [
+    [
+     "slate",
+     "#56657a"
+    ],
+    [
+     "barred white",
+     "#eef0ee"
+    ],
+    [
+     "acid yellow",
+     "#e6d52e"
+    ]
+   ],
+   "pose": "Bent forward at the hips with her left elbow on the stone rim and one boot crossed behind the other, she dangles a gold medal over the drop from a single clawed fingertip of her right hand. Her head tilts toward us with a soft, delighted smile. Behind her a great barred cuckoo leans over, beak lowered.",
+   "shape": "lean",
+   "setting": "At noon, in rain, at the well: a deep round well under a little shingled roof, mossy stones, a crank, a wet rope, stacked buckets.",
+   "faces": [
+    "ringed yellow eyes on the viewer, head slightly tilted, a polite closed smile that waits",
+    "a slow confident grin, lids lowered, one clawed fingertip touching her lower lip",
+    "smile gone, pupils tiny, brows drawn level, lips thinned in cold fury",
+    "brows shot up, pale cheeks blotched pink, mouth open, the white streak fallen over her nose"
+   ]
+  },
+  {
+   "id": "westerner-woman--melee-natural-or-beast-4",
+   "name": "Roman Acorn-Blessing Squirrel Goddess",
+   "twist": "a forager who is certain she is the goddess of all forests, adores every one of her worshippers, meaning everyone she has ever met, and glides down to bless them with acorns",
+   "personality": "Radiantly fond of everybody and perfectly sure she outranks them; hugs first, then waits graciously for the prayer.",
+   "archetypes": [
+    "deredere",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair sun-warmed skin, a fine high-bridged nose, large round dark hazel eyes, a dimpled chin, a smudge of ash on one cheek, long russet hair in a wind-blown tail with a crooked oak-leaf circlet",
+   "bodyText": "slender adult build, long limbs, a small firm bust, flat stomach and springy toned thighs, fair skin showing through the torn coat at the ribs, one shoulder and both knees",
+   "heightCm": 169,
+   "clothes": "a ragged russet officer's coat in dragonkin cut, stitched with rows of overlapping hide scales, its high horned collar scorched, wide torn cloth webs sewn from wrist to hip, worn open over a fitted turquoise officer's vest with bone toggles, patched cream breeches torn at the knees, wrapped ankle boots with hooked toes",
+   "clothingSubtype": "ragged dragonkin officer's coat with glide webs",
+   "kit": "hooked climbing claws strapped over both palms, a belt pouch of acorns, a crooked oak-leaf circlet, a giant russet flying squirrel beast form",
+   "variant": "flying squirrel form, palm hooks",
+   "work": "Nature: scampers up a trunk on her hooks to shake the branches, then sorts the fallen nuts into blessed and unblessed piles",
+   "palette": [
+    [
+     "russet",
+     "#9c4a22"
+    ],
+    [
+     "sky turquoise",
+     "#39b3b0"
+    ],
+    [
+     "cream",
+     "#f0e0c0"
+    ]
+   ],
+   "pose": "Gliding straight toward us in mid-air, arms and legs flung wide so the torn coat webs belly out like sails, both hooked palms open and reaching forward, knees bent, hair streaming up. She beams with serene, adoring certainty. Above and behind her a giant russet flying squirrel spreads in the same glide.",
+   "shape": "leap",
+   "setting": "At dusk, in falling ash, among the sky isles: floating islands, scorched rock, kobold huts, glints of gold, huge claw marks.",
+   "faces": [
+    "large hazel eyes warm on the viewer, chin graciously raised, a soft forgiving smile",
+    "a dazzling dimpled grin, eyes shining, oak-leaf circlet tipping over one brow",
+    "brows low with wounded majesty, cheeks puffed, mouth set hard, chin lifted high",
+    "eyes enormous, blushing to the collar, cheeks bulging with hidden acorns, circlet flying off"
+   ]
+  },
+  {
+   "id": "westerner-woman--melee-natural-or-beast-5",
+   "name": "Roman Never-Laughing Hyena Kicker",
+   "twist": "a champion high-kicker who hires out by the kick, sneers at whoever is paying, and is the only hyena anyone has met who has never once laughed",
+   "personality": "Dry, tired and condescending, with a low opinion of every plan and a spotless record of finishing the job anyway.",
+   "archetypes": [
+    "mercenary professional",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin with a faint golden warmth, a strong straight nose with a small bump, a long jaw, a wide sceptical mouth, half-lidded dark brown eyes ringed in smudged black, a short tawny crest of hair dark at the tips and shaved at the sides",
+   "bodyText": "voluptuous adult build, heavy full bust, wide hips and big powerful thighs with a soft waist, fair skin bare at the shoulders, midriff, back and legs",
+   "heightCm": 175,
+   "clothes": "a revealing black-brown boiled-hide bustier cut low and cropped above the midriff, short fitted hide shorts under an open lime-green hip wrap knotted at one side, a tawny spotted fur mantle across bare shoulders, black thigh straps, tall laced boots with three iron claws curving down from each heel",
+   "clothingSubtype": "revealing arena kicker's hide and spotted fur",
+   "kit": "claw-heeled iron boots, hide hand wraps, a coin purse at the hip, a huge spotted hyena beast form",
+   "variant": "hyena form, claw-heeled boots",
+   "work": "Athletics: stretches one heel up a post until she stands in a full split, then drops it and sprints the yard",
+   "palette": [
+    [
+     "spotted tawny",
+     "#c9a06a"
+    ],
+    [
+     "black-brown",
+     "#2c2320"
+    ],
+    [
+     "sour lime",
+     "#8fbf3a"
+    ]
+   ],
+   "pose": "Balanced on her planted left leg, she holds her right leg straight up past her ear at the top of an axe kick, iron heel claws hooked downward. Her left fist rests on her hip, her right hand steadies the raised calf, and her half-lidded face is flatly bored. Behind her a huge spotted hyena rears with one paw high.",
+   "shape": "overhead",
+   "setting": "At night by lamplight, in dusty air, in the bell temple: great bronze bells, incense smoke, glowing wisps, totem poles, antlers hanging in the trees.",
+   "faces": [
+    "half-lidded eyes flat on the viewer, mouth level, one brow barely raised",
+    "a crooked confident grin on one side only, lids still low, chin tipped up",
+    "a curled lip baring her canines, smudged eyes narrowed, crest bristling",
+    "eyes wide for once, red across the nose, lips clamped shut on a laugh about to burst"
+   ]
+  },
+  {
+   "id": "westerner-woman--melee-natural-or-beast-6",
+   "name": "Roman Weeping Fox Truce-Broker",
+   "twist": "a truce-broker who weeps real tears at every table, wins every clause with them, and always adds a last line that nobody may smile at the company's shy piper",
+   "personality": "Tender, giddy and inconsolable by turns; every feeling is enormous, and the one for the piper has claws.",
+   "archetypes": [
+    "yandere",
+    "mood swinger"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair milky skin, a delicate arched nose with a pink tip, rounded cheeks, long-lashed copper eyes brimming wet, a small mole by the mouth, glossy fox-red hair in a thick side braid with white ends",
+   "bodyText": "curvy adult build, full bust, small waist and round hips closely shaped by the gown, fair milky skin showing only at the face and hands",
+   "heightCm": 161,
+   "clothes": "a body-hugging plum wool gown buttoned from high collar to hip, its close sleeves ending in points over the hands, the skirt split for riding over fitted plum breeches, ice-blue lining and piping, a fox-orange fur stole clasped at the throat, black riding boots",
+   "clothingSubtype": "close-buttoned winter envoy's riding gown",
+   "kit": "silver claw-rings on every finger of the right hand, one shaped as a fox-paw seal, a stick of red sealing wax, a rolled blank parchment, a large red fox beast form",
+   "variant": "fox form, silver claw-rings",
+   "work": "Negotiation: dabs her eyes while sliding the terms closer, then presses her fox-paw seal into the warm wax",
+   "palette": [
+    [
+     "fox orange",
+     "#e2661e"
+    ],
+    [
+     "plum",
+     "#4b1f4a"
+    ],
+    [
+     "ice blue",
+     "#bcd8ea"
+    ]
+   ],
+   "pose": "Kneeling upright with her skirt fanned around her, she bears down with her straight right arm, pressing a silver claw seal into a pool of red wax on blank parchment, her left hand holding the sheet flat. Tears run down to a sweet, fixed smile. Behind her a large red fox crouches, one paw pressed down.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in falling snow, in the black woods: a dark timber hunting lodge, black banners, bats, blood-red candles. A closed coffin serving as her table.",
+   "faces": [
+    "wet copper eyes on the viewer, lashes clumped, a gentle trembling smile",
+    "a radiant grin with tears still on her cheeks, pink nose, head held proudly",
+    "tears stopped dead, copper eyes wide and unblinking, teeth showing in a tight smile",
+    "scarlet from collar to brow, eyes swimming, mouth wobbling open, braid end clutched to her chin"
+   ]
+  }
+ ],
+ "tokens": 11351,
+ "secs": 105
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--mining-1",
+   "name": "Cut-Rope Pickaxe Rival",
+   "twist": "a champion ore-digger who once cut her only rival's hauling rope to win a wager, and now carries that rival's dented helmet everywhere, still racing her and secretly leaving half her ore at her door",
+   "personality": "fiercely competitive and quick to bristle, with a guilt she only shows when nobody is racing her",
+   "archetypes": [
+    "rival",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a strong heart-shaped orc face with deep olive-green skin, short sharp tusks, a notched left eyebrow, amber eyes and full dark lips, rust-red hair in a high rough ponytail with loose strands",
+   "bodyText": "a voluptuous build with a heavy bust, narrow waist, wide hips and full thighs, strong digger's shoulders, deep olive-green skin bare at the shoulders, cleavage, midriff and thighs",
+   "heightCm": 181,
+   "clothes": "a bone-white linen halter bodice laced low over deep cleavage, a bare midriff, a turquoise wrap skirt slit to both hips over short oxblood breeches, a wide oxblood hide belt, wrapped forearms, heavy strapped boots",
+   "clothingSubtype": "tribal digger's halter and slit skirt",
+   "kit": "a long double-pointed iron pickaxe with a worn ash haft, a dented iron miner's helmet with a broken chin strap, a frayed rope end tied at her belt",
+   "variant": "double-pointed pickaxe",
+   "work": "ore digging: drives the pickaxe into the seam, then levers the loosened rock free",
+   "palette": [
+    [
+     "bone white",
+     "#e6dcc4"
+    ],
+    [
+     "turquoise",
+     "#1f9a9a"
+    ],
+    [
+     "oxblood",
+     "#5a1c1c"
+    ]
+   ],
+   "pose": "Walking slowly forward in mid-stride, hips swaying, weight rolling onto her front foot. Her right hand grips the pickaxe just under its head, the haft hanging low beside her leg. Her left hand holds the dented helmet against her hip, thumb resting on the dent. Chin lifted proudly, brows drawn, eyes soft with regret.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in falling ash, in the redslag race ditch: copper-red slag banks, green slag pillars, chariot yards, forked wheel chocks.",
+   "faces": [
+    "chin raised, amber eyes level and measuring, lips closed over her tusks",
+    "a cocky one-sided grin, notched eyebrow lifted, tusks showing",
+    "brows slammed down, teeth bared, eyes burning at the viewer",
+    "eyes wide and guilty, mouth half open, a dark flush across her cheeks"
+   ]
+  },
+  {
+   "id": "orc-woman--mining-2",
+   "name": "Coal-Cape Underlord Dowser",
+   "twist": "a prospector who declares herself Underlord of All Things Buried, claims her gold-ringed eye can see ore through stone, and charges every meal she eats to her 'future dominion'",
+   "personality": "grandly sinister in speech, cheerfully shameless about money, and soft as butter once fed",
+   "archetypes": [
+    "chuunibyou villain",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a broad, handsome orc face with bright moss-green skin, round cheeks, long curved tusks capped in brass, violet eyes, a ring of gold paint around the right eye, and glossy black hair in a blunt jaw-length bob",
+   "bodyText": "a thick, towering build with a soft strong belly, broad hips, massive thighs, heavy arms and a full bust, bright moss-green skin bare at the belly, arms and thighs",
+   "heightCm": 186,
+   "clothes": "a tight black hide bandeau top with gold lacing, very short plum hide shorts under a low gold-buckled belt, a ragged-edged black shoulder cape lined in plum and pushed back, one spiked iron shoulder guard, thigh-high black hide boots",
+   "clothingSubtype": "skimpy dark-lord costume",
+   "kit": "a forked black iron dowsing rod, a short hand pick and a half-eaten sausage tucked in her belt",
+   "variant": "forked dowsing rod",
+   "work": "ore finding: sweeps the forked rod over the ground, then marks the spot with a tap of her hand pick",
+   "palette": [
+    [
+     "coal black",
+     "#1d1a22"
+    ],
+    [
+     "plum violet",
+     "#6b2f86"
+    ],
+    [
+     "ore gold",
+     "#d9b21f"
+    ]
+   ],
+   "pose": "Standing with her knees bent and feet wide, her heavy hips sunk low. Her right arm stretches forward, gripping the dowsing rod by one fork as its tip dips sharply downward. Her left hand is raised beside her gold-ringed eye, fingers spread like claws. Cape swept back, a huge villainous grin of triumph.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in light snowfall, in a castle's moat and drains: stone outflows, dripping green ooze, glistening pools, acid-eaten wood.",
+   "faces": [
+    "half-lidded and lofty, gold-ringed eye fixed on the viewer, lips in a knowing curve",
+    "a gleeful villain's grin, brass-capped tusks gleaming, brows arched high",
+    "a dark glower from under her fringe, jaw set, nostrils flared",
+    "eyes round, cheeks puffed and flushed, mouth wobbling as if caught with stolen food"
+   ]
+  },
+  {
+   "id": "orc-woman--mining-3",
+   "name": "Garter-Spade Old Sapper",
+   "twist": "a siege-tunnel veteran who ties a ribbon from every sweetheart to her spade, and charms a new one in each town because she cannot bear to lie awake in the dark alone",
+   "personality": "velvety, unhurried and sure of her charm, until the smell of wet clay takes her back to the tunnels",
+   "archetypes": [
+    "casanova",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a long, elegant orc face with grey-green skin, small neat tusks, a pale burn scar along the jaw, heavy-lidded hazel eyes with fine lines beneath, and wavy chestnut hair with one silver streak, tied loosely at the nape",
+   "bodyText": "a curvy build with a full bust, defined waist, round hips and firm digger's forearms, grey-green skin showing at the open collar and rolled sleeves",
+   "heightCm": 171,
+   "clothes": "a faded madder-red sapper's jacket with plain horn buttons, its collar open over a cream linen shirt, sleeves rolled above the elbow, fitted buff breeches with quilted knee patches, a slate-blue waist sash, mud-caked knee boots",
+   "clothingSubtype": "worn plain sapper's uniform",
+   "kit": "a short-handled sapper's spade with coloured ribbons tied to its shaft, hung at her back, and a deep wicker clay basket with a rope handle",
+   "variant": "short sapper's spade",
+   "work": "pit digging: cuts wet clay with the spade, then heaves the filled basket out of the hole",
+   "palette": [
+    [
+     "faded madder",
+     "#a8473f"
+    ],
+    [
+     "buff",
+     "#d2b98a"
+    ],
+    [
+     "slate blue",
+     "#47586e"
+    ]
+   ],
+   "pose": "Climbing out of a knee-deep pit, one boot up on the rim and the other still below, back and thighs straining. Both hands grip the rope handle of the loaded clay basket as she hauls it up against her hip. The ribboned spade hangs at her back. Her charming half-smile lingers while her eyes stare, far away.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in thin fog, in a cellar of buried jars: huge clay jars sunk to their necks, rope handles, a low curved mud ceiling, a freshly dug pit.",
+   "faces": [
+    "heavy-lidded calm, a faint tired smile, eyes resting warmly on the viewer",
+    "a slow seductive grin, one eyebrow raised, a small tusk catching the light",
+    "face gone hard and still, jaw clenched, eyes cold and steady",
+    "eyes wide and haunted, lips parted, a sheepish blush rising over her nose"
+   ]
+  },
+  {
+   "id": "orc-woman--mining-4",
+   "name": "Gem-Court Spike Queen",
+   "twist": "the reigning beauty of a gem mine who gives each favourite a cut stone to wear, takes it back with a smile the day they bore her, and wears all the returned ones in her hair",
+   "personality": "immaculate, distant and quietly vicious, never raising her voice because the whole room already listens",
+   "archetypes": [
+    "ice queen",
+    "queen bee"
+   ],
+   "changed": "",
+   "face": "a sculpted orc face with pale jade skin, high cheekbones, slim polished tusks, icy blue-grey eyes, rose-tinted lips and very long straight white hair strung with small cut gems",
+   "bodyText": "a curvy hourglass build with a high full bust, cinched waist, round hips and toned legs, pale jade skin showing at the throat, collarbones and the laced gaps along her thighs",
+   "heightCm": 168,
+   "clothes": "a skintight emerald-dyed hide bodice with a sweetheart neckline and silver edging, matching skintight hide breeches laced open down the outer thighs, long glacier-blue gloves, a rose silk choker, heeled emerald boots",
+   "clothingSubtype": "laced hide gem-mistress outfit",
+   "kit": "a slender long-hafted gem pick with one silvered steel spike and a small hammer face, and a pouch of cut gems at her hip",
+   "variant": "single-spike gem pick",
+   "work": "gem cutting: taps the spike along a crystal vein, then twists the stone out whole",
+   "palette": [
+    [
+     "glacier blue",
+     "#bfe3ea"
+    ],
+    [
+     "deep emerald",
+     "#0f5a48"
+    ],
+    [
+     "dusty rose",
+     "#c98aa6"
+    ]
+   ],
+   "pose": "Caught mid-sweep in a low, level swing, the long gem pick whipping across her body at knee height with both gloved hands on the haft. Her front knee is deeply bent, her back leg stretched long, her waist twisted hard. White hair fans out behind her. Her face stays serene, with a thin, contemptuous smile.",
+   "shape": "side swing",
+   "setting": "At noon, in rain, on the alderlace boardwalks: slatted walks over tidal stilts, braided alder roots, white catkins, translucent reed ribbons.",
+   "faces": [
+    "flawless and remote, chin slightly raised, pale eyes cool on the viewer",
+    "a poised, sugary smile with slim tusks showing and no warmth in her eyes",
+    "eyes narrowed to slits, lip curled in icy disgust",
+    "composure cracked, eyes huge, rose lips open, cheeks flushed dark green"
+   ]
+  },
+  {
+   "id": "orc-woman--mining-5",
+   "name": "Canary-Guard Lead Novice",
+   "twist": "a scar-faced novice lead miner who scares grown foremen silent, and insists on going down every shaft first so that her canary never has to",
+   "personality": "gruff, glaring and desperate to do the job properly, undone by anything small and feathered",
+   "archetypes": [
+    "scary softie",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a square-jawed young adult orc face with dark forest-green skin, one thick tusk and one broken one, a jagged scar across the nose and cheek, fierce yellow eyes, and thick dark brown hair in two heavy braids",
+   "bodyText": "a voluptuous, powerful build with a very full bust, a strong waist, wide hips and thick arms, dark forest-green skin showing only at the face, neck and hands",
+   "heightCm": 184,
+   "clothes": "a mustard wool tunic fitted snugly over her bust and waist, long tight sleeves, a lead-grey hide corset-belt with tool loops, close-fitting bottle-green wool breeches, a bottle-green neckerchief, sturdy hobnailed boots",
+   "clothingSubtype": "body-hugging miner's woollens",
+   "kit": "a square-headed miner's hammer, a thick iron chisel, a fist-sized lump of silvery lead ore, and a small yellow canary companion",
+   "variant": "hammer and chisel",
+   "work": "lead splitting: sets the chisel on the ore's grain, then cracks it with short hammer taps",
+   "palette": [
+    [
+     "mustard",
+     "#c58f1c"
+    ],
+    [
+     "lead grey",
+     "#6b7078"
+    ],
+    [
+     "bottle green",
+     "#23452f"
+    ]
+   ],
+   "pose": "Leaning far over a waist-high workbench, hip braced on its edge and her weight on her left forearm. Her left hand holds the chisel upright on the lump of lead ore. Her right hand holds the hammer stopped just above her shoulder. The yellow canary perches on top of the chisel. She scowls at it, cheeks flushed, mouth melting into a smile.",
+   "shape": "lean",
+   "setting": "At dusk, in a storm, in an attic printing house: two tall wooden screw presses, blank sheets drying on strings, stacked paper, rain-streaked windows, a sturdy workbench.",
+   "faces": [
+    "a heavy, suspicious glare, scarred nose wrinkled, mouth pressed flat",
+    "a big proud crooked grin, broken tusk on show, yellow eyes bright",
+    "a thunderous scowl, teeth bared, the scar pulled tight across her cheek",
+    "eyes sparkling and wide, lips trembling, face flushed as she fails to look tough"
+   ]
+  }
+ ],
+ "tokens": 7153,
+ "secs": 66
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--mining-1",
+   "name": "Desert Second-Best Turquoise Measurer",
+   "twist": "a silent turquoise miner whose finest stone is one hair smaller than his rival's, who measures it again every morning in case it has grown, and who has never told anyone that he minds",
+   "personality": "grave, disciplined and wordless, with a competitive fire that shows only in how tightly he holds the calipers",
+   "archetypes": [
+    "rival",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a Desert face, warm brown skin, a long high-bridged nose, heavy straight black brows, deep-set pale green eyes, a square jaw with clean-shaven cheeks, black hair to the jaw tied half back with a blue cord",
+   "bodyText": "a hunk with broad shoulders, a full chest, cut abs and strong forearms, brown skin bare from collarbones to hips and dusted with blue stone powder",
+   "heightCm": 180,
+   "clothes": "a cropped sleeveless vest of turquoise silk hanging wide open over a bare chest, a collar of small brass bells, loose cream silk trousers slung low on the hips and slit from hip to ankle, a plum sash knotted at one side, curved claw-shaped brass clasps, bare feet with brass anklets",
+   "clothingSubtype": "catfolk open silks with bells and claw clasps",
+   "kit": "large brass calipers, a fist-sized raw turquoise, a slim bone chisel tucked in the sash",
+   "variant": "brass stone calipers",
+   "work": "Mining: prises turquoise from its rock with a bone chisel, then closes the calipers round each stone and turns it",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa9a6"
+    ],
+    [
+     "warm cream",
+     "#efe0bd"
+    ],
+    [
+     "deep plum",
+     "#5b2350"
+    ]
+   ],
+   "pose": "Sitting on the ground with one leg folded under him and the other knee drawn up, back straight, he holds a raw turquoise on his left palm at chest height. His right hand closes the brass calipers round it. Chin level, jaw set, his face is perfectly still except for one slightly raised brow.",
+   "shape": "sit",
+   "setting": "In the morning, clear, in the duelling cloister: green-stone arches, twisted twin columns, racks of thin rapiers, orange trees, a chalked circle on the paving.",
+   "faces": [
+    "level pale green eyes, closed mouth, utterly composed",
+    "one corner of the mouth lifted in a small, certain, victorious grin, chin raised",
+    "brows drawn low, jaw clenched hard, a cold burning stare",
+    "eyes wide, lips parted, a dark blush spreading over his cheeks as his composure cracks"
+   ]
+  },
+  {
+   "id": "southerner-man--mining-2",
+   "name": "Tribal Nugget-Returning Ore Novice",
+   "twist": "a first-season ore breaker who pockets one gold nugget from every load with a wink, then feels so bad for the pay clerk that he sneaks back two",
+   "personality": "cheeky, charming and light-fingered, eager to learn the trade and hopeless at staying a thief",
+   "archetypes": [
+    "rogue",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a Tribal face, rich brown skin, broad high cheekbones, a wide flat-bridged nose, bright hazel eyes, a small gap between the front teeth, three ochre dots on the chin, short dark twists of hair tipped with clay beads",
+   "bodyText": "a bara man in his twenties, huge rounded shoulders, a heavy chest, thick arms and sculpted abs under the cloth, brown skin showing on his arms and throat",
+   "heightCm": 179,
+   "clothes": "a plain sleeveless moss-green homespun shirt laced at the throat and tucked in at the waist, fitted ochre canvas breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow woven brick-red belt, hide wrist wraps, sturdy stitched hide boots",
+   "clothingSubtype": "plain homespun work clothes with tribal beadwork",
+   "kit": "a short grooved stone maul bound to its wooden handle with rawhide, a small gold nugget",
+   "variant": "grooved stone maul",
+   "work": "Mining: cracks ore lumps with the stone maul, then picks the bright bits out of the rubble with his fingertips",
+   "palette": [
+    [
+     "moss green",
+     "#5f7a35"
+    ],
+    [
+     "dry ochre",
+     "#c98f3c"
+    ],
+    [
+     "brick red",
+     "#a3402a"
+    ]
+   ],
+   "pose": "Hips to the front and torso twisted, he glances back over his raised shoulder, caught in the act. His left hand rests the stone maul head-down on a cracked ore lump beside him. His right thumb pushes a gold nugget into his belt at the side of his waist. Brows up, he gives a gap-toothed, guilty grin.",
+   "shape": "turn",
+   "setting": "In the afternoon, in rain, in the leader's room: whitewashed walls, a heavy table, an iron-bound strongbox, a narrow window. A cracked lump of gold ore on the table.",
+   "faces": [
+    "bright hazel eyes, an easy half-smile, one brow a little higher",
+    "a wide gap-toothed grin, chin tipped up, full of cheek",
+    "brows knotted, nostrils flared, teeth set, trying hard to look dangerous",
+    "eyes huge, mouth open in a guilty gasp, shoulders hunched to his ears"
+   ]
+  },
+  {
+   "id": "southerner-man--mining-3",
+   "name": "Mediterranean Sour-Wine Rock Cracker",
+   "twist": "a fire-setting miner who splits hot rock with sour wine, pours the first cup of every jar for the old mine-master he swore to serve, the second on the stone, and the rest down his own throat",
+   "personality": "merry, rumpled and unsteady on flat ground, solemn only when he speaks his late master's name",
+   "archetypes": [
+    "drunkard",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin with a wine flush on the nose and cheeks, a strong aquiline nose, sleepy dark brown eyes with long lashes, a full lower lip, light stubble, tousled chestnut curls under a crooked vine-leaf wreath",
+   "bodyText": "a lean man with a narrow waist, wiry arms, a flat defined stomach and long runner's legs, olive skin bare over most of his body and streaked with soot",
+   "heightCm": 176,
+   "clothes": "a very short wine-red wool wrap pinned at one hip and split high on the thigh, a narrow lemon-yellow sash crossing his bare chest, a mourning band of white linen round one upper arm, scorched hide forearm guards, laced sandals tied to the knee",
+   "clothingSubtype": "skimpy wine-festival wrap with a miner's scorched guards",
+   "kit": "a two-handled clay amphora of sour wine, a small silver cup hanging from the sash",
+   "variant": "sour-wine amphora",
+   "work": "Mining: heats the rock face with a wood fire, then dashes sour wine over it from the amphora and pulls the cracked pieces loose",
+   "palette": [
+    [
+     "wine red",
+     "#8a1c3c"
+    ],
+    [
+     "lemon yellow",
+     "#ecd24a"
+    ],
+    [
+     "chalk white",
+     "#f1eee6"
+    ]
+   ],
+   "pose": "Swaying back on his heels with his hips thrust forward, he slings the clay amphora from hip height, right hand on its handle and left hand under its base. A long crimson ribbon of wine arcs from its mouth onto the glowing boulder. His curls fly, his wreath slips over one brow, and he laughs.",
+   "shape": "throw or toss",
+   "setting": "At noon, in the cold, in the tank laboratory: tall glass tanks of red and violet liquid, a chalk-marked black table, a crocodile skeleton. A red-hot boulder on a brazier.",
+   "faces": [
+    "sleepy dark eyes, flushed cheeks, a loose contented smile under the crooked wreath",
+    "a broad laughing grin, head tilted, cheeks glowing",
+    "suddenly sober, brows low, lips pressed thin, a hard loyal stare",
+    "eyes popping, cheeks puffed full of wine, a red trickle at the corner of his mouth"
+   ]
+  },
+  {
+   "id": "southerner-man--mining-4",
+   "name": "Mediterranean Purse-Demon Vault Overlord",
+   "twist": "a penny-pinching gold miner who calls himself the Dread Regent of the Last Copper, swears a starving demon lives in his purse and will devour the world if he ever opens it to pay, and secretly slips his rations to the pit mules",
+   "personality": "theatrical and sinister in speech, mournful about every expense, soft as butter when he thinks nobody is looking",
+   "archetypes": [
+    "chuunibyou villain",
+    "miser"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face, olive skin, a sharp hooked nose, arched black brows, narrow amber-brown eyes rimmed with smudged kohl, a pointed black chin beard, swept-back black hair with one white streak",
+   "bodyText": "a bara man with massive shoulders, a thick chest, sculpted abs and powerful thighs, olive skin bare down the open front of his coat",
+   "heightCm": 184,
+   "clothes": "a high-collared oxblood officer's coat worn open over a bare chest, its shoulders plated with overlapping verdigris bronze scales and one curved horn spike, a broad scale-plated war belt, fitted black breeches much patched at the knees, bronze-scaled greaves over worn boots, one scaled gauntlet on the right hand",
+   "clothingSubtype": "dragonkin officer's coat with bronze scale plates, thriftily patched",
+   "kit": "a heavy iron windlass crank as long as his arm with a right-angled grip, a fat black coin purse chained to the belt",
+   "variant": "iron windlass crank",
+   "work": "Mining: winds the ore windlass round by its iron crank, then counts each nugget into a tray and counts it again",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1a1c"
+    ],
+    [
+     "verdigris bronze",
+     "#4f9480"
+    ],
+    [
+     "soot black",
+     "#201c1f"
+    ]
+   ],
+   "pose": "In a deep forward lunge, front knee bent and back leg driving straight, he rams the iron windlass crank through the middle of a round wooden shield with his gauntleted right hand. His left hand clamps the chained purse shut against his hip. His coat flares behind him, and he shows a wicked, toothy smile.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in gloom, in the hoard cavern: a heap of gold, scorched rock, huge claw marks, kobold huts. A splintering round wooden shield before him.",
+   "faces": [
+    "narrowed kohl-rimmed eyes, one arched brow, a faint sinister smirk",
+    "a huge villainous grin, chin lifted above the high collar",
+    "brows slashed down, teeth bared, the white streak fallen across his forehead",
+    "jaw dropped, brows shot up, face drained as if he has just been told the price"
+   ]
+  },
+  {
+   "id": "southerner-man--mining-5",
+   "name": "Tribal Amber-Kiss Heartbreaker",
+   "twist": "an amber digger who leaves every sweetheart a kissed golden bead and is gone by dawn, because the only thing that has ever made his own heart race is a fight in a tunnel too narrow to turn round in",
+   "personality": "smooth, warm-voiced and generous with his smiles, bored by peace and quietly thrilled by danger",
+   "archetypes": [
+    "casanova",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a Tribal face, fair skin with a light scatter of freckles, broad cheekbones, a straight wide nose, heavy-lidded honey-brown eyes, full lips, a thin scar through the left brow, two indigo lines painted under each eye, long auburn hair in a thick loose braid",
+   "bodyText": "a hunk with wide shoulders, a deep chest, a trim waist and strong thighs, the fitted hide following every muscle, fair skin showing at his throat and hands",
+   "heightCm": 182,
+   "clothes": "a long-sleeved ivory hide tunic, hip-length and laced tight down both sides so it hugs the chest and waist, indigo woven bands round the upper arms, close-fitted dark indigo hide breeches with amber beads stitched down the seams, a broad braided belt, fur-topped hide boots",
+   "clothingSubtype": "tribal fitted hide with amber beadwork",
+   "kit": "a small clay oil lamp on a cord handle, a drop of raw amber, a short boar-tusk-tipped digging stick tucked through the belt",
+   "variant": "tusk-tipped digging stick",
+   "work": "Mining: levers the earth loose with the tusk-tipped stick, then rubs each amber lump clean with his thumb and holds it to the lamp",
+   "palette": [
+    [
+     "ivory hide",
+     "#e6d8bb"
+    ],
+    [
+     "glowing amber",
+     "#e08a1a"
+    ],
+    [
+     "night indigo",
+     "#28315f"
+    ]
+   ],
+   "pose": "Strolling forward in an easy mid-step, hips loose and weight rolling onto his front foot, he holds the clay lamp low at his left side. His right hand brings a drop of amber to his lips in a light kiss. His braid swings behind his shoulder. Under heavy lids, his eyes are bright and his smile is hungry.",
+   "shape": "walk or stride",
+   "setting": "At night, in snowfall, in the webbed forest: trees wrapped in pale silk, hanging webs, egg sacs, dark burrows.",
+   "faces": [
+    "heavy-lidded honey eyes, a slow knowing half-smile",
+    "a dazzling confident grin, scarred brow cocked, head tilted",
+    "smile gone, chin lowered, a fierce unblinking predator's stare",
+    "eyes wide, freckled cheeks blazing red, mouth open on a forgotten line"
+   ]
+  }
+ ],
+ "tokens": 9988,
+ "secs": 91
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--tailoring-1",
+   "name": "European Belt-Loosening Feast Climber",
+   "twist": "a belt-tailor who lets out every lord's belt mid-feast in exchange for a free dinner, and shifts his own place one seat nearer the high table each time nobody is looking",
+   "personality": "Shameless, jolly and greedy, with a very patient plan behind the crumbs.",
+   "archetypes": [
+    "freeloader",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin with wind-pink full cheeks, a broad snub nose, bright hazel eyes and a dimpled chin under a short honey-blond beard; honey-blond hair shaved at the sides and braided back",
+   "bodyText": "musclegut build: big heavy muscles with a big round belly, thick arms and broad back, fair smooth skin bare at the arms and through the side lacing",
+   "heightCm": 179,
+   "clothes": "a skintight sleeveless aubergine hide jerkin laced down both sides, straining over his round belly, skin showing between the laces; skintight cream wool trousers cross-wrapped with copper-orange bands to the knee; a wide belt with many spare holes, a bronze arm ring, soft hide boots",
+   "clothingSubtype": "laced-hide Norse feast guest",
+   "kit": "a silver-rimmed drinking horn, a half-altered studded belt with a curved needle hanging from it on waxed thread, a small awl at his hip",
+   "variant": "curved belt needle",
+   "work": "Tailoring: punches a new hole in a belt with the awl; whips the cut edge with the curved needle and waxed thread",
+   "palette": [
+    [
+     "aubergine",
+     "#4b2445"
+    ],
+    [
+     "cream wool",
+     "#efe3c8"
+    ],
+    [
+     "copper orange",
+     "#c8662b"
+    ]
+   ],
+   "pose": "Seen three-quarters from behind, one foot stealing forward on tiptoe, he twists at the waist to look back over his shoulder, round belly in profile. His right hand hugs a brimming drinking horn to his chest; his left trails a half-altered studded belt, its needle dangling on a thread. Eyebrows high, he gives a caught, unashamed grin.",
+   "shape": "turn",
+   "setting": "At dusk, in the cold, in the longhouse hall: dragon-carved posts, a long central fire trench, round painted shields, white bearskins on broad benches.",
+   "faces": [
+    "eyebrows lazily raised, a small hopeful smile, eyes on the viewer",
+    "a huge cheeky grin, cheeks bunched up, one eye narrowed in glee",
+    "jaw set in the beard, brows low, a cold calculating glare",
+    "cheeks stuffed full, eyes popping, face bright pink"
+   ]
+  },
+  {
+   "id": "westerner-man--tailoring-2",
+   "name": "European Pincushion-Mace Novice",
+   "twist": "a novice arming-coat maker who stitched the padding under his own armour and charges before anyone has given the order, because he cannot wait one minute more to learn whether it holds",
+   "personality": "Eager, loud and fearless, sorry about it only afterwards.",
+   "archetypes": [
+    "rookie",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a European face, a grown man in his middle twenties with fair, heavily freckled skin, a strong square jaw, a once-broken nose and wide green eyes; short rain-soaked copper-red curls",
+   "bodyText": "bara build: massive chest and shoulders, thick arms and thighs, sharply sculpted bare abs, fair freckled skin wet with rain",
+   "heightCm": 178,
+   "clothes": "a cropped steel breastplate ending above his bare sculpted abs, over a short poppy-red quilted arming coat with puffed sleeves; mismatched steel pauldrons and gauntlets tied on with turquoise points; fitted turquoise breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; steel greaves over tall boots",
+   "clothingSubtype": "cropped half-plate over quilted arming coat",
+   "kit": "a two-handed mace whose head is a fat poppy-red pincushion bristling with long steel pins, a loop of turquoise thread at his belt",
+   "variant": "giant pincushion mace",
+   "work": "Tailoring: stuffs wool into a quilted arming coat with a stick; drives a long needle through the layers and pulls the knot tight",
+   "palette": [
+    [
+     "bright steel",
+     "#b4bcc4"
+    ],
+    [
+     "poppy red",
+     "#d43a2c"
+    ],
+    [
+     "turquoise",
+     "#1fa39a"
+    ]
+   ],
+   "pose": "Hips wrenched round in a level swing, weight sunk on his bent front leg, back heel lifted. Both gauntleted fists grip the long haft as the fat red pincushion head whips past at waist height, pins gleaming, raindrops flung off it in an arc. Wet curls fly, abs clench, his mouth is open in a wild, delighted yell.",
+   "shape": "side swing",
+   "setting": "At night, in rain, at the fish ponds: square stepped ponds, lily pads, fat orange carp, wicker traps, an oil lantern on a post.",
+   "faces": [
+    "eager wide eyes, lips parted, wet curls on his forehead",
+    "a broad, toothy, reckless grin, freckled cheeks lifted",
+    "teeth bared, brows crushed together, eyes blazing",
+    "mouth a round gape, eyebrows shot up, blushing under the freckles"
+   ]
+  },
+  {
+   "id": "westerner-man--tailoring-3",
+   "name": "European Crow-Button Rag Tailor",
+   "twist": "a tailor who walked out of three burned cities in coats he made from rubbish, and now lets the crows bring him all his buttons, paying one crust for each, because there is no sense hurrying a crow",
+   "personality": "Dry, easy and unshakable, at home in any ruin.",
+   "archetypes": [
+    "tough survivor",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a European face, pale weathered skin, a long straight nose, high hollow cheeks, an old burn scar along the jaw and sleepy grey eyes; long black hair half tied back, one silver streak at the temple",
+   "bodyText": "bara build: huge rounded chest, broad shoulders, heavy arms and thighs, sculpted abs reading through the close cloth; pale skin showing only at face, throat and hands",
+   "heightCm": 177,
+   "clothes": "a high-collared elven coat cut close to every muscle, pieced from chartreuse and plum-grey scraps in leaf-shaped panels, closed down the front with mismatched bone, brass and shell buttons and ending at the hip; close-fitting plum-grey trousers; tall bone-pale boots with curled leaf tops",
+   "clothingSubtype": "leaf-panelled elven patchwork coat",
+   "kit": "a crust of bread, a tame crow, a cord of odd buttons slung across his chest, a bone needle stuck through his collar",
+   "variant": "bone needle, crow-brought buttons",
+   "work": "Tailoring: matches two scraps edge to edge on his thigh; sews on an odd button and bites the thread",
+   "palette": [
+    [
+     "chartreuse",
+     "#b5c334"
+    ],
+    [
+     "plum grey",
+     "#5a4a5e"
+    ],
+    [
+     "bone",
+     "#e6dcc4"
+    ]
+   ],
+   "pose": "Standing loose with his weight on one hip, he has just flicked a crust of bread up off his right thumb, and it hangs in the air at chin height. His left forearm is held out level as a perch for a glossy crow, its wings half open and beak reaching for the bread. He watches with a slow, crooked smile.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in thin fog, at the midden: a smoking ash heap, old bones, crows, a muddy path, a cart with one wheel off.",
+   "faces": [
+    "sleepy half-lidded eyes, a faint crooked smile",
+    "a slow, wide, confident grin, the scar creasing",
+    "chin lowered, grey eyes hard and flat, mouth a thin line",
+    "one eyebrow leaping, lips pursed, a black feather stuck in his hair"
+   ]
+  },
+  {
+   "id": "westerner-man--tailoring-4",
+   "name": "Roman Ghost-Sail Mender",
+   "twist": "a heartbreaker of a sailmaker with a farewell kiss in every harbour, who has patched the same phantom ship's sails every dawn for a year and insists it is only because the bad stitching offends him",
+   "personality": "Silky with every stranger, snappish and scarlet the moment he really cares.",
+   "archetypes": [
+    "tsundere",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin flushed by the wind, a proud aquiline nose, full lips, heavy dark brows and deep brown eyes; thick dark-brown curls blown across the forehead, one small gold earring",
+   "bodyText": "hunk build: broad shoulders, full chest, carved abs and a narrow waist, long strong legs, fair smooth skin almost entirely bare and wet with spray",
+   "heightCm": 185,
+   "clothes": "bare chest crossed by one narrow ivory sailcloth strap; very short, tight cobalt-blue laced breeches cut high on the thigh, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a small coral silk scarf knotted at his throat, a stitched hide palm guard on his right hand, bare feet",
+   "clothingSubtype": "near-bare harbour sailmaker",
+   "kit": "a heavy three-sided sail needle with coral-red thread, a hide palm guard, a spool hanging from his chest strap",
+   "variant": "three-sided sail needle",
+   "work": "Tailoring: shoves the sail needle through doubled canvas with the palm guard; draws the long thread tight to arm's length",
+   "palette": [
+    [
+     "cobalt",
+     "#2747b0"
+    ],
+    [
+     "coral",
+     "#f07a5f"
+    ],
+    [
+     "ivory sailcloth",
+     "#f1ead8"
+    ]
+   ],
+   "pose": "He hangs far out to one side from a thick rope gripped in his left fist, body in one long slanting line, one bare foot hooked on the rope and the other leg swinging free. His right arm is stretched wide, pulling a long coral thread taut from the edge of a torn pale sail. Curls blowing, he scowls, blushing.",
+   "shape": "lean",
+   "setting": "At dawn, in a storm, on the ghost ship at an empty dock: cold mist, drifting pale lights, frosted rigging, one torn pale sail.",
+   "faces": [
+    "chin up, a cool sidelong smoulder with his eyes on the viewer",
+    "a slow seducer's grin, one brow raised, earring glinting",
+    "a fierce scowl, lips pressed tight, cheeks reddening",
+    "blushing to the ears, mouth wobbling open, brows tangled"
+   ]
+  },
+  {
+   "id": "westerner-man--tailoring-5",
+   "name": "European Lining-Slitting Suspicious Silkman",
+   "twist": "a mournful silk tailor sure that every coat brought to him hides a blade or a curse, who slits each lining to look, has only ever found love letters addressed to himself, and keeps them all as evidence",
+   "personality": "Melancholy, watchful and gentle, braced for a betrayal that never comes.",
+   "archetypes": [
+    "shundere",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a European face, very fair skin, a slim high-bridged nose, sharp cheekbones, shadowed pale-blue eyes and a small mole beneath the left one; straight ash-platinum hair falling loose to the collarbones",
+   "bodyText": "hunk build: wide shoulders, full firm chest, cut abs and strong arms tapering to a trim waist, very fair smooth skin bare from throat to hip",
+   "heightCm": 183,
+   "clothes": "a tiny open magenta silk vest edged in gold thread, leaving chest and abs bare; low-slung deep-teal silk trousers, full at the thigh, slit up the outer sides to show the legs and gathered at the ankle; a saffron sash knotted at one hip, gold upper-arm bands, curled-toe slippers",
+   "clothingSubtype": "open-vested southern desert silks",
+   "kit": "a long thin hook-bladed seam knife, a saffron brocade coat with a slit lining, a folded letter with a red wax seal, a bundle of similar letters tucked in his sash",
+   "variant": "hook-bladed seam knife",
+   "work": "Tailoring: slits a lining open stitch by stitch with the seam knife; folds the edge under and closes it with tiny hidden stitches",
+   "palette": [
+    [
+     "magenta silk",
+     "#c4307c"
+    ],
+    [
+     "saffron",
+     "#f0a81e"
+    ],
+    [
+     "deep teal",
+     "#0f4f55"
+    ]
+   ],
+   "pose": "Leaning warily back on a braced rear leg, front foot planted, he holds a saffron brocade coat by its collar out to one side at the full stretch of his left arm. His right hand reaches across with the long hooked seam knife, lining slit open, a sealed letter sliding halfway out. Chin drawn back, he eyes it with gloomy dread.",
+   "shape": "brace or block",
+   "setting": "At noon, in clear weather, on the house bridge: tall crooked plaster houses in ochre and white, upper floors over the river, wooden hoists.",
+   "faces": [
+    "downturned mouth, tired wary eyes on the viewer",
+    "a rare, beautiful, confident grin, the shadowed eyes alight",
+    "eyes narrowed to slits, jaw tight, pale brows drawn down",
+    "shrinking back, eyes huge, a pink flush over his sharp cheekbones"
+   ]
+  }
+ ],
+ "tokens": 8528,
+ "secs": 78
+}

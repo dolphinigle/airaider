@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--mining-1",
+   "name": "Thrice-Buried Flint Hoister",
+   "twist": "a flint digger who has been buried alive three times, clawed his way out with the same antler pick each time, and went straight back down to finish the shift",
+   "personality": "Tireless, sincere and drily funny; treats disaster as a late start and never leaves a seam half dug.",
+   "archetypes": [
+    "workaholic",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a broad wolf face with sandy ochre fur, a cream muzzle, a blunt scarred nose bridge, one notched ear, heavy brows and steady amber eyes; no hair, only fur",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy shoulders, sandy ochre fur with a lighter cream chest and belly, a thick bushy tail; chest, belly, arms and thighs bare",
+   "heightCm": 190,
+   "clothes": "a brief brick-red hide loincloth slung low under the belly on a braided cord belt, wide rawhide wraps round both forearms, a bone-toggled hide knee guard on each leg, bare clawed feet, a cord of flint flakes round the thick neck",
+   "clothingSubtype": "tribal flint-digger loincloth",
+   "kit": "a red-deer antler pick tucked through the back of the belt, a large raw slab of black flint with a white chalk rind",
+   "variant": "antler pick",
+   "work": "Mining: levers flint slabs loose with the antler pick; hoists them out of the pit and stacks them by size",
+   "palette": [
+    [
+     "sandy ochre",
+     "#c99a55"
+    ],
+    [
+     "brick red",
+     "#9e3a26"
+    ],
+    [
+     "chalk white",
+     "#ece5d3"
+    ]
+   ],
+   "pose": "Standing thigh-deep in a shallow pit, legs braced wide, he holds a great slab of black flint above his head on both palms, arms almost locked. His back arches slightly, his round belly pushes forward and his chest swells with the load. The antler pick sits in his belt. He looks out from under the slab with a wry, stubborn half-smile.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in falling ash, in the cairn wastes: stone cairns, totem poles, glowing wisps, antlers in the trees. A shallow flint pit with a chalky rim.",
+   "faces": [
+    "calm amber eyes level on the viewer, mouth closed, one notched ear tipped, patient and solid",
+    "a broad lopsided grin showing one chipped fang, eyes creased with dry humour",
+    "brows driven low, muzzle wrinkled, teeth clenched, chin down like a man about to push",
+    "ears shot straight up, eyes round, jaw hanging, chalk dust puffed across his nose"
+   ]
+  },
+  {
+   "id": "wolfkin-man--mining-2",
+   "name": "Beaming Blind-Stone Wagerer",
+   "twist": "an ore-sifter who takes bets on what lies inside every unbroken stone, always beaming, because the one wager he ever truly lost was his brother's place on the last rope up",
+   "personality": "Sunny, quick and generous with jokes; raises the stakes whenever anyone asks how he really is.",
+   "archetypes": [
+    "stepford smiler",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a handsome narrow wolf face with slate-blue fur, a pale silver muzzle and cheeks, long upright ears, bright copper eyes with tired shadows beneath them and a wide practised smile; no hair, only fur",
+   "bodyText": "hunk furry build, broad shoulders, a firm full chest and a trim waist, slate-blue fur with a lighter silver chest, a sleek tail; the clothes cover him from neck to boots but follow every muscle",
+   "heightCm": 183,
+   "clothes": "a close-fitted mustard wool jerkin buttoned to the throat, its seams tight over chest and waist, long snug plum linen sleeves buttoned at the wrists, high-waisted fitted plum breeches, a wide buckled belt, tall brown turned-down boots, a small felt cap with a candle stub in a brass clip",
+   "clothingSubtype": "buttoned lucky-day miner's jerkin",
+   "kit": "a wide round wooden ore riddle with a woven wire mesh, a handful of rough ore stones in it, a pair of bone dice on a cord at the belt",
+   "variant": "round ore riddle",
+   "work": "Mining: shakes the riddle until the dirt falls through; tosses the stones up and picks out the heavy ones",
+   "palette": [
+    [
+     "mustard",
+     "#d3a02c"
+    ],
+    [
+     "plum",
+     "#5c2f52"
+    ],
+    [
+     "slate blue",
+     "#6f87a0"
+    ]
+   ],
+   "pose": "Gripping the round riddle by its rim with both hands at waist height, he bounces it sharply upward, and a spray of rough ore stones hangs in the air before his chest. His knees are soft, his hips tilted to one side, one heel lifted, the dice swinging at his belt. He beams over the flying stones, his smile brighter than his eyes.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in thin fog, at the turf inn: a green hill with a grass roof, round yellow windows, a grazing goat, cut-sod benches. A small heap of ore by the bench.",
+   "faces": [
+    "a pleasant closed-mouth smile held a little too long, copper eyes tired above it",
+    "a dazzling toothy grin, one brow cocked, ears high, daring the viewer to bet",
+    "the smile gone thin and hard, ears flat, copper eyes cold and unblinking",
+    "smile frozen crooked, eyes huge, ears splayed sideways, the candle stub tipping on his cap"
+   ]
+  },
+  {
+   "id": "wolfkin-man--mining-3",
+   "name": "Told-to-Wait Rock-Splitter",
+   "twist": "a quarry rebel who laughs at every rule in the fort, yet once sat three days beside an unsplit boulder because his captain had said to wait there",
+   "personality": "Cocky, insolent and quick with his fists; turns instantly quiet and obedient at one particular voice.",
+   "archetypes": [
+    "bad boy",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a sharp, rakish wolf face with jet-black fur, a smoke-grey muzzle, a scar through one brow, a small iron ring in one ear and pale green eyes under lazy lids; no hair, only fur",
+   "bodyText": "hunk furry build, wide shoulders, a hard chest, defined abs and strong thighs outlined by tight hide, jet-black fur with a lighter smoke-grey chest, a long tail; bare upper arms and a strip of chest through the lacing",
+   "heightCm": 184,
+   "clothes": "a skintight sleeveless teal hide vest laced up the front with a narrow open gap down the chest, matching skintight teal hide breeches laced up the outer thighs, fingerless black work gloves, heavy scuffed black boots, a captain's old tin badge worn on a collar of plain cord",
+   "clothingSubtype": "laced-hide quarry rebel",
+   "kit": "an iron ring strung with steel splitting wedges, a short square-headed hammer hung at the belt",
+   "variant": "ring of splitting wedges",
+   "work": "Mining: sets a row of steel wedges along a crack; taps each in turn with the short hammer until the rock parts",
+   "palette": [
+    [
+     "jet black",
+     "#1d1c22"
+    ],
+    [
+     "deep teal",
+     "#1f6f73"
+    ],
+    [
+     "tin silver",
+     "#b9bec2"
+    ]
+   ],
+   "pose": "He sits astride a chair turned backwards, thighs wide, chest against its back and boots planted. One forearm rests along the top rail with the ring of wedges dangling from a finger. His other hand rolls the tin badge at his throat between thumb and claw. A curl of wood shaving sticks from the corner of his insolent smirk, his ears pricked and attentive.",
+   "shape": "sit",
+   "setting": "In the morning, in clear cold air, in the joinery: deep curled pale shavings, half-finished chairs hanging from the ceiling, wooden planes in a rack. A plain wooden chair.",
+   "faces": [
+    "lids half lowered, chin up, mouth set in a bored, insolent line",
+    "a cocky one-sided smirk baring a fang, scarred brow raised",
+    "lips peeled back in a snarl, ears pinned, pale green eyes burning",
+    "ears snapped upright, eyes wide, smirk collapsed, cheeks flushed under the fur like a man caught out"
+   ]
+  },
+  {
+   "id": "wolfkin-man--mining-4",
+   "name": "Good-Shift Sledge Hauler",
+   "twist": "a digger trained by a mining guild to smile, haul and wish everyone a good shift, who now mines ore beneath slave markets, and has begun whispering words of his own to the few people he trusts",
+   "personality": "Blank, calm and unfailingly polite to strangers; shy, warm and surprisingly chatty with a friend.",
+   "archetypes": [
+    "brainwashed",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a strong square wolf face with snow-white fur, a pale grey muzzle, soft rounded cheeks, small neat ears and wide violet eyes with a faraway look above a small fixed smile; no hair, only fur",
+   "bodyText": "bara furry build, massive chest and shoulders, huge arms, a narrow hard waist with sculpted abs, snow-white fur with a lighter silver-cream chest, a heavy plumed tail; abs, upper arms and flanks bare between the armour plates",
+   "heightCm": 194,
+   "clothes": "a short dented bronze breastplate ending above the bare abs, two large rounded bronze shoulder plates, bronze forearm guards, fitted deep violet breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bronze knee plates and iron-shod boots",
+   "clothingSubtype": "half-plate tunnel guard with bare midriff",
+   "kit": "a wide hide drag strap across the chest, a low wooden ore sledge heaped with dark red ore fixed to it by two ropes, a small oil lamp hooked on the sledge",
+   "variant": "ore sledge",
+   "work": "Mining: loads the sledge with broken ore; leans into the chest strap and drags it up to the surface",
+   "palette": [
+    [
+     "snow white",
+     "#f1f0ee"
+    ],
+    [
+     "bronze",
+     "#a8702f"
+    ],
+    [
+     "deep violet",
+     "#46307c"
+    ]
+   ],
+   "pose": "He leans far forward into the wide strap across his breastplate, one leg driving behind him and the other bent deep in front, dragging the heaped ore sledge on taut ropes. His left hand grips the strap at his chest and his right hand pulls one rope beside his hip. His arms and abs stand out hard, yet his face keeps a small, serene smile.",
+   "shape": "haul carry or drag",
+   "setting": "At night, by lamplight, in falling ash, in the demon bazaar: cage wagons, iron collars on a peg rack, peddlers' stalls, a strange sky.",
+   "faces": [
+    "wide violet eyes resting blankly on the viewer, the small fixed smile perfectly even",
+    "the fixed smile softening into a real, shy, warm grin, ears tipping outward",
+    "smile still in place but teeth set behind it, brows drawn low, violet eyes suddenly sharp",
+    "the smile broken, mouth open, violet eyes blinking wide, a deep blush showing through white cheek fur"
+   ]
+  },
+  {
+   "id": "wolfkin-man--mining-5",
+   "name": "Tiptoeing Parade-Axe Hero",
+   "twist": "a silver miner who wears medals he cast himself for slaying the Deep King of every mine he ever ran out of, and who has never struck anything with his beautiful parade axe",
+   "personality": "Loud, theatrical and lovable in company; alone in the dark he jumps at his own tail.",
+   "archetypes": [
+    "coward",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a grand, handsome wolf face with dark chocolate fur, a tan muzzle, a strong jaw, large expressive ears and round golden eyes; thick swept-back rose-pink hair falling to the nape, quite apart from the fur",
+   "bodyText": "bara furry build, towering, with a huge chest, boulder shoulders, thick arms and deeply sculpted abs, dark chocolate fur with a lighter tan chest, a big fluffy tail; chest, abs, hips and outer thighs bare",
+   "heightCm": 197,
+   "clothes": "a cropped emerald parade jacket worn wide open over the bare chest, its short sleeves stretched on the arms, gold cord across the collar and a crooked row of home-cast tin medals, very low-slung emerald breeches cut off high on the thigh and slit at the sides, a broad gilt belt, soft tan ankle boots",
+   "clothingSubtype": "open parade jacket, festival miner",
+   "kit": "a slender miner's parade axe with a pierced gilt blade and bone-inlaid handle, a small brass hand lamp",
+   "variant": "gilt parade axe",
+   "work": "Mining: chips silver ore from a safe, shallow ledge; holds each piece to the lamp and polishes it on his jacket",
+   "palette": [
+    [
+     "dark chocolate",
+     "#4b2d20"
+    ],
+    [
+     "rose pink",
+     "#e58aa6"
+    ],
+    [
+     "emerald",
+     "#14804f"
+    ]
+   ],
+   "pose": "Creeping forward on tiptoe in mid-step, one knee lifted high and the other leg stretched, he holds the small brass lamp out at arm's length in his left hand. His right arm hugs the gilt parade axe upright against his bare chest. His huge shoulders are hunched, his tail curls tight against one thigh, and his golden eyes are round above a brave, wobbling grin.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in snowfall, in the feast hall of a ruined castle: a long laid table, toppled candles, frost on stone, cold mist, drifting lights.",
+   "faces": [
+    "chin lifted grandly, golden eyes sliding into a slightly nervous stare at the viewer",
+    "a huge heroic grin, all fangs, pink hair tossed back, chest puffed under the medals",
+    "a mighty scowl with bared teeth, brows knotted, one ear betraying him by folding down",
+    "mouth wide in a yelp, golden eyes enormous, ears flat back, pink hair standing on end"
+   ]
+  }
+ ],
+ "tokens": 8734,
+ "secs": 82
+}

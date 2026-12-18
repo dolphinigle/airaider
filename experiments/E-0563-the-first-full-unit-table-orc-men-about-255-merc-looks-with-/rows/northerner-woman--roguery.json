@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 impostor general propping up her smile in a bright armour disc (sit); 2 pickpocket teacher plucking a purse off a spinning quintain (leap); 3 smuggler nailing a pony's shoe on backwards (brace or block); 4 card sharp pinning a marked card with a dagger (thrust or lunge); 5 veteran burglar dissecting a giant lock (lean). No shape repeats. Overhead is avoided, and leap is one of the table's rarest. With the scenery hidden they still read as sorrow, play, chore, fight and lesson."
+ ],
+ "rows": [
+  {
+   "id": "northerner-woman--roguery-1",
+   "name": "Nordic Borrowed-General Impostor",
+   "twist": "a confidence trickster who walks into any camp in a dead eastern general's mirror armour, smiling so brightly that nobody asks for her orders, and who has not let the smile drop since his whole army fell around her",
+   "personality": "Radiant, theatrical and hungry for praise in company; alone, she checks her smile the way others check a wound.",
+   "archetypes": [
+    "stepford smiler",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair rosy skin, a straight narrow nose, high rounded cheekbones and a full coral-painted mouth, wide ice-blue eyes, pale gold hair in a high looped topknot with long loose side locks",
+   "bodyText": "a tall voluptuous build with a heavy bust, a soft waist and broad full hips, fair rosy skin showing at the deep neckline and the bare upper thighs",
+   "heightCm": 180,
+   "clothes": "an eastern general's cuirass of pale jade lacquered scales shaped close to the bust, one polished silver disc on its right breast and an empty round socket on the left, flared beast-faced shoulder guards, a low-cut white silk under-robe open at the throat, coral cords knotted at the waist, split scale hip guards baring the thighs, tall silver-plated boots",
+   "clothingSubtype": "eastern mirror-disc general's armour",
+   "kit": "a detached mirror-bright silver armour disc, a bunch of stolen jade command tallies hanging at the belt",
+   "variant": "mirror-bright armour disc",
+   "work": "confidence trickster: polishes the stolen armour disc with her sleeve; sorts through the stolen command tallies for the one that fits today's camp",
+   "palette": [
+    [
+     "pale jade lacquer",
+     "#8fb8a0"
+    ],
+    [
+     "coral cord",
+     "#e0604a"
+    ],
+    [
+     "mirror silver",
+     "#c9cdd2"
+    ]
+   ],
+   "pose": "Sitting with her back proud and one bare thigh crossed high over the other, she holds the bright silver disc up beside her face in her left hand and pushes one corner of her mouth higher with her right fingertip. Her smile is dazzling, her eyes are wet, and a single tear has reached her cheek.",
+   "shape": "sit",
+   "setting": "At dawn, in snowfall, in the logging camp: stacked pine logs, deserted posts, empty armour half buried in snow, threads of dark light. A broad felled trunk as her seat.",
+   "faces": [
+    "a polished, pleasant smile held a little too still, her ice-blue eyes tired",
+    "a dazzling wide grin, chin lifted and one shoulder pushed forward to be admired",
+    "the smile gone, jaw tight and brows drawn down, a cold wounded glare",
+    "mouth fallen open and cheeks scarlet, one hand clapped over half her face to hide a ruined smile"
+   ]
+  },
+  {
+   "id": "northerner-woman--roguery-2",
+   "name": "Nordic Quintain Purse-Plucker",
+   "twist": "a pickpocket instructor who robs every new recruit once so that nobody else ever can, hands the purse back one coin heavier with a pat on the head, and still practises three hundred snatches of her own each noon",
+   "personality": "Warm, teasing and unhurried with everyone else, and quietly merciless about her own practice.",
+   "archetypes": [
+    "onee-san",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a Nordic face with sun-flushed fair skin, a dusting of freckles over a short straight nose, a strong soft jaw and laughing grey-green eyes with heavy lids, a thick honey-blonde braid pinned in a crown with loose strands",
+   "bodyText": "a voluptuous build with a full heavy bust, a nipped waist, round hips and strong thighs, fair freckled skin flushed by the sun and shining with sweat at the cleavage and bare midriff",
+   "heightCm": 177,
+   "clothes": "a desert cavalry officer's cropped cobalt jacket with brass frogging, worn open over a tight cream cotton breast-wrap, bare midriff, a wide brass-studded sash belt, close-fitting cream riding breeches with cobalt side stripes, soft tan knee boots, a short cream neck scarf",
+   "clothingSubtype": "open desert cavalry uniform",
+   "kit": "a cutpurse's small razor, a polished horn thumb-guard, a fat red cloth purse with a cut string",
+   "variant": "razor and horn thumb-guard",
+   "work": "pickpocket instructor: cuts a hanging purse loose in passing; drops a coin into it and ties the string again",
+   "palette": [
+    [
+     "cavalry cobalt",
+     "#2447a0"
+    ],
+    [
+     "cotton cream",
+     "#f0e6cf"
+    ],
+    [
+     "frogging brass",
+     "#c9962e"
+    ]
+   ],
+   "pose": "High in a light sideways leap, front knee tucked and back leg trailing long, she closes her left hand round a fat red purse at full stretch. The small razor sits in her right hand, drawn back by her hip against the horn thumb-guard. Her jacket flies open, her braid is slipping loose, and she gives us an amused, easy smile.",
+   "shape": "leap",
+   "setting": "At noon, under a clear sky, in the sand arena: orange sand, low ring walls, straw dummies bristling with arrows, weighted clubs. A wooden quintain with a shield spins beside her.",
+   "faces": [
+    "a calm half-lidded look with a small fond smile, head tilted",
+    "a broad warm grin with one eyebrow raised, a red purse dangling from two fingers beside her cheek",
+    "level brows and pressed lips, a teacher's steady, disappointed stare",
+    "eyes round and cheeks bright pink, mouth a small circle, one hand pressed to the front of her scarf"
+   ]
+  },
+  {
+   "id": "northerner-woman--roguery-3",
+   "name": "Nordic Backward-Shoe Smuggler",
+   "twist": "a moor smuggler who nails her exiled lord's pony shoes on backwards so that every patrol chases him the wrong way, calls him a fool to his face each evening, and has turned down three fortunes to say where he sleeps",
+   "personality": "Sneering, dry and impossible to please, and loyal past all reason to the man she mocks.",
+   "archetypes": [
+    "hinedere",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a Nordic face with pale wind-reddened skin, a long high-bridged nose, sharp cheekbones, a thin scar through the left eyebrow and narrow slate-blue eyes, ash-blonde hair cut to the jaw with one thin beaded plait",
+   "bodyText": "a tall curvy build with a full bust, a trim waist, wide hips and firm thighs, pale wind-reddened skin bare at the shoulders, midriff and thighs",
+   "heightCm": 179,
+   "clothes": "a catfolk hunter's skimpy outfit: a burnt-orange suede halter top tied at the neck and edged with striped fur, a very short wrapped suede skirt slit on both hips over snug dark shorts, a low belt hung with carved claw toggles, pale blue-grey wool over-the-knee stockings, fur-cuffed ankle boots, a short fur shoulder cape pushed back",
+   "clothingSubtype": "catfolk fur-trimmed hunting wear",
+   "kit": "a small farrier's hammer, an iron pony shoe, horseshoe nails held between the lips, a shaggy dun moor pony at her side",
+   "variant": "backward-nailed pony shoe",
+   "work": "smuggler's farrier: sets the shoe back to front on the hoof; taps each nail home",
+   "palette": [
+    [
+     "burnt orange suede",
+     "#d4692a"
+    ],
+    [
+     "pale wool blue",
+     "#afc0cc"
+    ],
+    [
+     "peat brown",
+     "#4a2e22"
+    ]
+   ],
+   "pose": "Bent at the waist beside the shaggy pony, boots planted wide and knees braced inward, she clamps its raised hoof between her bare thighs. Her left hand holds the iron shoe on back to front, and her right holds the small hammer just above a nail. Two spare nails stick out of her sneering mouth as she looks up through her fringe.",
+   "shape": "brace or block",
+   "setting": "At dusk, in bitter cold, on the heather moor: rolling purple heather, heavy cloud, a leaning stone cross, a sheep skull, one white winding track.",
+   "faces": [
+    "a flat, unimpressed stare, one scarred eyebrow slightly raised",
+    "a crooked, superior grin with a horseshoe nail held between her teeth",
+    "lip curled and eyes narrowed to slits, chin lowered in open contempt",
+    "face burning red to the ears, mouth gaping and the nail dropping from her lip"
+   ]
+  },
+  {
+   "id": "northerner-woman--roguery-4",
+   "name": "Nordic Cheat-Pinning Card Sharp",
+   "twist": "a card sharp who cheats only cheats, wins back what they took from widows and farm lads, returns it to the copper, and pins the marked card to the table through the sleeve it came from",
+   "personality": "Courteous to the weak, icy to swindlers, with an exact memory for every wrong she has seen.",
+   "archetypes": [
+    "vengeful",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair, cool-toned skin, a small straight nose, a square chin with a cleft and fierce pale green eyes under straight dark-gold brows, copper-red hair shaved at one side and swept over in a long loose wave",
+   "bodyText": "a compact curvy build with a full round bust, a defined waist and generous hips, fair cool-toned skin bare across the shoulders, back, belly and thighs",
+   "heightCm": 168,
+   "clothes": "an orcish war-dancer's outfit: a deep green hide bustier cut low and laced open down the middle, one bone-plated shoulder guard, a belt of carved tusks, a long green hide loin-skirt open to the hip on both sides over dark hide shorts, bone-studded bracers, dark strapped sandals laced to the knee",
+   "clothingSubtype": "orcish bone-and-hide war-dancer",
+   "kit": "a broad tusk-handled dagger with an ivory die for a pommel, a marked playing card, a torn strip of lace cuff",
+   "variant": "die-pommelled tusk dagger",
+   "work": "card sharp: shuffles and cuts a deck one-handed; holds each card to the lamp and feels its edges for marks",
+   "palette": [
+    [
+     "orc hide green",
+     "#1e7a4b"
+    ],
+    [
+     "carved bone",
+     "#e3d6b8"
+    ],
+    [
+     "dark hide",
+     "#2b1d18"
+    ]
+   ],
+   "pose": "Lunging forward across a round card table, left knee up on its edge and right leg stretched long behind her, she has driven the tusk-handled dagger down at arm's length through a marked card and a torn lace cuff. Her left palm is slapped flat among toppling ivory counters. Her red hair swings forward over a cold, righteous glare.",
+   "shape": "thrust or lunge",
+   "setting": "At night, by lamplight, in fog, on the gambling barge: plum silk curtains, round card tables, towers of ivory counters, a spinning fortune wheel, a tiger on a gold chain.",
+   "faces": [
+    "a still, measuring look, lips closed and one brow a little lower",
+    "a bold, confident grin, a playing card held up beside her cheek",
+    "teeth bared and brows hard down, pale green eyes blazing",
+    "eyes popping and cheeks crimson, with three hidden cards spilling out of her bustier"
+   ]
+  },
+  {
+   "id": "northerner-woman--roguery-5",
+   "name": "Slavic Lock-Anatomy Lecturer",
+   "twist": "a veteran burglar who teaches novice thieves by dissecting a giant vault lock like a body, describes every slow turn and tender spring in a perfectly prim voice, and is the only one in the room who knows exactly what she is thinking about",
+   "personality": "Strict, patient and proud of her pupils, with a spotless manner and a filthy imagination.",
+   "archetypes": [
+    "old hand",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a mature Slavic face with fair porcelain skin, broad high cheekbones, a slightly upturned nose, fine laugh lines and deep-set hazel eyes, a beauty mark by the mouth, dark brown hair with one silver streak in a smooth low bun",
+   "bodyText": "a mature slender build with a long waist, a modest bust, narrow hips and long legs, fair porcelain skin showing at the collarbones, the bare forearms and a narrow strip of waist",
+   "heightCm": 173,
+   "clothes": "a skintight southern outfit: a wine-red silk bodice with elbow sleeves, laced tight up the front to a keyhole neckline, a narrow strip of bare waist, close-wrapped ink-dark silk breeches gathered in folds at the ankle, a saffron sash knotted tight at one hip, gold bangles, curled-toe slippers",
+   "clothingSubtype": "southern wrapped-silk scholar",
+   "kit": "a long bone-handled lock probe, a slim brass hook, a giant brass vault lock opened to show its springs and wards",
+   "variant": "bone-handled lock probe",
+   "work": "burglary lecturer: lifts one spring of the opened lock with a hook; slides the probe in until the bolt draws back",
+   "palette": [
+    [
+     "wine silk",
+     "#7a1733"
+    ],
+    [
+     "saffron sash",
+     "#e8a13a"
+    ],
+    [
+     "ink silk",
+     "#1c1b2e"
+    ]
+   ],
+   "pose": "Leaning low over the giant opened lock, hip against the table edge and one long leg stretched behind her, she lifts a brass spring with the slim hook in her left hand and slides the bone-handled probe deep among the wards with her right. Her back is arched, her lips are primly pursed, and a blush is creeping across her cheekbones.",
+   "shape": "lean",
+   "setting": "In the morning, in rain, in the university theatre: steep oval standing rings, a white marble table, a wired skeleton, wax models, trays of saws, a rain-streaked skylight.",
+   "faces": [
+    "a composed, prim look, lips neatly closed and one fine brow lifted",
+    "a knowing, confident grin, the bone-handled probe held upright beside her chin",
+    "a stern teacher's frown, chin lowered and hazel eyes sharp",
+    "blushing to the hairline, eyes wide and lips pressed in a wobbling line, strands springing from her bun"
+   ]
+  }
+ ],
+ "tokens": 9505,
+ "secs": 87
+}

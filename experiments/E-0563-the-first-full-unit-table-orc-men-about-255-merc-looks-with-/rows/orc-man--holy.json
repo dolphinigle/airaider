@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-man--holy-1",
+   "name": "Wine-Blessed Headsman",
+   "twist": "a merry zealot whose holy light only kindles when he is drunk on shrine wine, and who has never once doubted a sentence he passed in that state",
+   "personality": "Jolly, rumpled and generous with the bottle, and chillingly certain that whoever his sword lights up for is guilty.",
+   "archetypes": [
+    "drunkard",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a broad handsome orc face with moss-green skin, a wine flush over the nose, heavy-lidded amber eyes, thick short tusks with one gold cap, a strong stubbled jaw and tousled dark auburn hair falling over the brow",
+   "bodyText": "a bara build, huge sculpted chest, hard carved abs and thick arms, moss-green skin bare from throat to waist between the open coat fronts",
+   "heightCm": 187,
+   "clothes": "a cream cavalry officer's coat with brass frogging worn wide open on a bare chest, one epaulette hanging by its threads, a wine-red sash knotted at the hip, fitted wine-red riding breeches, scuffed tall brown boots",
+   "clothingSubtype": "open cavalry officer, dishevelled",
+   "kit": "a broad square-tipped headsman's sword etched with a brass sunburst, a dark green glass wine bottle",
+   "variant": "sunburst headsman's sword",
+   "work": "Artistry: gilds carvings for the company; lays gold leaf with a soft brush, then burnishes it with a polished stone",
+   "palette": [
+    [
+     "cream",
+     "#ece0c4"
+    ],
+    [
+     "wine red",
+     "#6e1f35"
+    ],
+    [
+     "brass",
+     "#b98a34"
+    ]
+   ],
+   "pose": "Sprawled on his back along a thick curved timber, one knee up and the other boot dangling, coat fallen open. His right hand steadies a wine bottle on his bare chest; his left arm cradles the headsman's sword against his side, its etched sunburst glowing softly. Head rolled toward the viewer with a lazy, knowing smile.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, cold and clear, in the ship on the slipway: giant ribcage of an unfinished ship, curved bare timbers, tar barrels, a carved mermaid figurehead lying in shavings.",
+   "faces": [
+    "heavy-lidded amber eyes, flushed nose, a loose half-smile around the gold-capped tusk",
+    "a wide tipsy grin, both tusks showing, one eyebrow cocked",
+    "suddenly sober, brows low, jaw set, a cold unblinking stare of judgement",
+    "eyes popping, cheeks puffed full of wine, a red dribble on his chin"
+   ]
+  },
+  {
+   "id": "orc-man--holy-2",
+   "name": "Tombside Praise-Collector",
+   "twist": "a grey old healer who begs for a pat on the head after every cure, having learned that nobody refuses a favour to a man so easily pleased",
+   "personality": "Warm, eager and tail-wagging on the surface; behind it he remembers every patient's weakness and exactly what it is worth.",
+   "archetypes": [
+    "inudere",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a handsome mature orc face with slate-grey skin, deep laugh lines, pale gold eyes, long slim tusks, a trimmed silver beard and a thick silver mane tied half up",
+   "bodyText": "a mature build, broad-shouldered and firm with seasoned muscle, slate-grey skin bare at the chest, arms, waist and thighs, a few old pale scars over the ribs",
+   "heightCm": 189,
+   "clothes": "a wide bone-white beaded collar over a bare chest, a short coral pleated loincloth slung low on a teal knotted belt, gilt-threaded linen wraps from palms to elbows, teal laced sandals to the knee",
+   "clothingSubtype": "skimpy antique temple healer",
+   "kit": "gilt-threaded palm wraps that glow with white-gold light, a small teal salve pouch at the belt",
+   "variant": "glowing palm wraps",
+   "work": "Doctor: the company's light-healer; warms a wound under a glowing palm, then winds clean linen over it",
+   "palette": [
+    [
+     "coral",
+     "#e0705a"
+    ],
+    [
+     "bone white",
+     "#e6dcc3"
+    ],
+    [
+     "deep teal",
+     "#1f6f73"
+    ]
+   ],
+   "pose": "Down on one knee, back straight and bare thigh forward, he holds an old skull up at face height on his glowing right palm. His left hand rests flat over his heart. His head is tilted and lowered a little, as if offering his silver hair for a pat, with a bright, hopeful smile and sharp, measuring eyes.",
+   "shape": "kneel or crouch",
+   "setting": "At noon, in gloom, in the necropolis: a fallen city of tombs, doors standing open, bone piles, rusted shields, green grave-light.",
+   "faces": [
+    "a mild, attentive smile, head slightly bowed, pale gold eyes watching closely",
+    "a beaming, delighted grin, laugh lines deep, chin lifted for praise",
+    "the warmth gone, eyes narrow and cold, lips pressed thin between the tusks",
+    "brows shot up, mouth open in wounded disbelief, silver hair ruffled out of its tie"
+   ]
+  },
+  {
+   "id": "orc-man--holy-3",
+   "name": "Saint of the Straight Hem",
+   "twist": "a serene company tailor who forgives any sin a man confesses, but makes him resew a crooked hem until it is perfect",
+   "personality": "Soft-voiced, exact and immovable; blesses everyone, inspects everyone, and slips in a dry earthy joke when they least expect it.",
+   "archetypes": [
+    "disciplinarian",
+    "saint"
+   ],
+   "changed": "dropped the yellow tiles from the setting, since tiled walls read modern",
+   "face": "a calm, sculpted orc face with deep jade-green skin, a straight nose, steady pale blue eyes, short neat upright tusks, a clean-shaven square jaw and black hair in a tight smooth topknot",
+   "bodyText": "a bara build, massive shoulders, full chest and sculpted abs showing through close-cut cloth, jade-green skin bare only at the hands, neck and face",
+   "heightCm": 195,
+   "clothes": "an immaculate ink-blue high-collared guard tunic tailored close over chest and waist, two straight rows of marigold buttons, pearl-white cuffs and belt, fitted ink-blue trousers with a marigold side stripe, polished black knee boots",
+   "clothingSubtype": "body-hugging temple guard dress uniform",
+   "kit": "a dinner-plate-wide gilded sun-disc with a razor rim and a central grip, a second disc hooked at the belt, a pincushion strapped to one wrist",
+   "variant": "razor-rimmed sun-disc",
+   "work": "Tailoring: cuts and fits the company's uniforms; chalks a seam along the cloth, then draws the needle through in even stitches",
+   "palette": [
+    [
+     "ink blue",
+     "#24305e"
+    ],
+    [
+     "marigold",
+     "#f0a52a"
+    ],
+    [
+     "pearl white",
+     "#f0eee6"
+    ]
+   ],
+   "pose": "Front knee bent and back leg long, torso uncoiled, his right arm is fully extended at chest height with the fingers just open. The gilded sun-disc flies an arm's length ahead, its rim blazing white-gold. His left hand is held flat behind his back in perfect drill form. Rain streaks his uniform; his face stays completely serene.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in a storm, in the light well: a deep narrow shaft between old buildings, dozens of small shuttered windows, pulley lines, one fig tree at the bottom.",
+   "faces": [
+    "serene and level, pale blue eyes steady, lips softly closed",
+    "a small, sly, confident grin, one brow lifted, tusks just showing",
+    "stern and exacting, brows drawn straight, chin raised above the high collar",
+    "scandalised, eyes wide on the viewer, one marigold button hanging loose at his collar"
+   ]
+  },
+  {
+   "id": "orc-man--holy-4",
+   "name": "Captain's-Word Prism Guard",
+   "twist": "a guard-captain who obeys his commander to the letter, and who, when ordered to stop reading bawdy romances on watch, memorised all forty instead",
+   "personality": "Stiff-backed, devoted and flawlessly proper, with a blush that betrays whichever chapter he is thinking about.",
+   "archetypes": [
+    "secret pervert",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a striking orc face with cool lavender-grey skin, high cheekbones, violet eyes, slender polished tusks, a narrow strong chin and white-blond hair cropped at the sides and combed neatly back",
+   "bodyText": "a hunk build, tall, wide-shouldered and narrow-waisted with crisp muscle, lavender-grey skin bare at the arms and through the lacing down the chest and thighs",
+   "heightCm": 197,
+   "clothes": "a sleeveless violet hide jerkin laced skin-tight from collar to navel with skin showing between the laces, pearl-white hide breeches laced down the outer thighs, a rose-gold gorget, rose-gold greaves over white boots",
+   "clothingSubtype": "laced hide with parade-guard metalwork",
+   "kit": "an arm-long rose-gold sceptre with a fist-sized faceted crystal head, a small violet book tucked in the belt",
+   "variant": "crystal prism sceptre",
+   "work": "Leadership: drills the company's gate guard; straightens a spear line with a tap of the sceptre, then signals the turn with a raised palm",
+   "palette": [
+    [
+     "royal violet",
+     "#6b3fa0"
+    ],
+    [
+     "pearl lilac",
+     "#ddd6ea"
+    ],
+    [
+     "rose gold",
+     "#c98474"
+    ]
+   ],
+   "pose": "Low and wide on bent legs, hips twisting hard, he sweeps the crystal sceptre level across his body in his right hand, a fan of white light split with colour trailing from its head. His left hand presses the little violet book safe against his belt. Jaw tight, eyes fierce, a faint blush on his cheekbones.",
+   "shape": "side swing",
+   "setting": "At dawn, in rain, in the gem cutters' vault: a low blue-domed cellar, foot-driven grinding wheels, heaps of rough rubies and emeralds, water-globe lamps, an iron chest.",
+   "faces": [
+    "formal and composed, violet eyes straight ahead, the faintest pink on his cheeks",
+    "a proud, polished grin, chin high, slender tusks gleaming",
+    "hard and obedient, eyes narrowed, jaw clenched above the gorget",
+    "scarlet to the ears, eyes huge, a combed lock sprung loose, lips clamped shut"
+   ]
+  },
+  {
+   "id": "orc-man--holy-5",
+   "name": "Long-Pour Sunwater Hermit",
+   "twist": "a painfully shy holy-water brewer who cannot say good morning to anyone, yet turns every pouring into a grand stage act and then hides in his hood from the applause",
+   "personality": "Mumbling and withdrawn until a vessel is in his hand; then he is all flourish, for exactly as long as the water falls.",
+   "archetypes": [
+    "recluse",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a fine-boned orc face with warm ochre-brown skin, large dark eyes lined in black, short blunt tusks with thin turquoise rings, a soft full mouth and black curls slipping out from under a hood",
+   "bodyText": "a hunk build, compact with a strong chest, round shoulders and a trim waist clearly shaped by the close-wrapped cloth, ochre-brown skin showing only at the face and hands",
+   "heightCm": 181,
+   "clothes": "a crimson long-sleeved wrap tunic bound close to the torso with a wide black sash, a short black shoulder hood edged in turquoise beads, fitted black trousers, crimson cloth-wrapped shins, soft black boots",
+   "clothingSubtype": "close-wrapped desert conjuror",
+   "kit": "a long-spouted turquoise-enamelled ewer of glowing water, a shallow turquoise bowl, a row of corked glass phials on the sash",
+   "variant": "long-spouted holy-water ewer",
+   "work": "Alchemy: brews blessed sunwater; stirs salt into a warm bowl, then pours it in a long thin stream to wake the light",
+   "palette": [
+    [
+     "crimson",
+     "#b3262e"
+    ],
+    [
+     "soot black",
+     "#1d1a22"
+    ],
+    [
+     "turquoise",
+     "#2aa6a1"
+    ]
+   ],
+   "pose": "Up on the ball of one foot with the other leg crossed behind, body in one long elegant curve, he tips the ewer high above his head in his right hand. A thin arc of glowing golden water falls past his shoulder into the bowl held low in his left. His hood has slipped back; his dark eyes shine with a performer's pride.",
+   "shape": "overhead",
+   "setting": "At dusk, in thin fog, in the salt road caravanserai: a square desert courtyard of patterned tan brick, two storeys of pointed arches, kneeling camels, roped grey salt slabs.",
+   "faces": [
+    "chin tucked into the hood, dark lined eyes peeking up shyly, lips closed",
+    "hood thrown back, a dazzling stage grin, one brow arched",
+    "brows knotted under the beaded hood edge, mouth tight, a hurt, hot glare",
+    "hood yanked half over his face, one huge eye showing, cheeks burning, mouth a wobbling line"
+   ]
+  },
+  {
+   "id": "orc-man--holy-6",
+   "name": "Trembling Oath-Shield",
+   "twist": "a hunting-camp giant scared of absolutely everything, who once swore never to step back while anyone stood behind him, and to his own horror never has",
+   "personality": "Sweating, muttering and sure today is the day he dies, and the last man in the company anyone has ever seen run.",
+   "archetypes": [
+    "nervous wreck",
+    "honor-bound"
+   ],
+   "changed": "",
+   "face": "a big round-jawed orc face with bright leaf-green skin, worried upturned brows, wide hazel eyes, stout uneven tusks, a broad flat nose and shaggy copper hair with a short copper beard",
+   "bodyText": "a musclegut build, big muscles with a big round belly, thick arms and heavy thighs, leaf-green skin bare at the chest, belly and upper arms, breath steaming in the cold",
+   "heightCm": 185,
+   "clothes": "a crossed copper-studded hide harness over a bare chest and belly, a short forest-green fur-trimmed shoulder mantle, a forest-green hide kilt split high on both thighs, sky-blue cloth wraps on the forearms, fur-topped boots",
+   "clothingSubtype": "revealing hunter's harness and furs",
+   "kit": "a large round polished copper mirror shield with a raised sun boss, a bundle of sky-blue knotted luck cords at the belt",
+   "variant": "mirror sun-shield",
+   "work": "Survival: scouts safe camps for the company; prods the ground ahead with a stick, then ties a blue cord to mark the sound path",
+   "palette": [
+    [
+     "forest green",
+     "#2f5d3a"
+    ],
+    [
+     "copper",
+     "#c26a3a"
+    ],
+    [
+     "sky blue",
+     "#8fc3e0"
+    ]
+   ],
+   "pose": "Dug in with one leg far back and the front knee bent deep, he holds the mirror shield before his left shoulder, left arm through its straps and right palm shoved flat against its rim. The sun boss flares into a broad dome of golden light as three arrows splinter on it. Sweat on his brow, teeth gritted, eyes enormous.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, in the cold, in the town square: cobbles beneath a well canopy, coloured shutters around the far side.",
+   "faces": [
+    "worried brows, wide hazel eyes, lips pressed around uneven tusks",
+    "a shaky but truly proud grin, eyes damp with relief",
+    "terrified and furious at once, teeth bared, brows crushed together, unyielding stare",
+    "a full silent scream, eyes like saucers, copper hair standing on end"
+   ]
+  }
+ ],
+ "tokens": 8384,
+ "secs": 77
+}

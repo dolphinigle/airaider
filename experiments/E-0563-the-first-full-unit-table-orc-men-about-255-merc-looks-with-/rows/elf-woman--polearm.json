@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 drains the last drop of a bottle while her other arm levels a vine glaive (draw or aim). 2 balances tiptoe on one clear spot, raking low (side swing). 3 is caught hiding a small carved cane behind her back (turn). 4 perches in a giant scale tray, slipping a copper weight down her boot (sit). 5 yawns with a rowan sapling on her hip, her glaive trailing behind (haul carry or drag). 6 tips level on one leg in pageant wings, spearing downward (thrust or lunge). No shape repeats in the group. Each table count stays well under its cap. With the scenery hidden, they still read as a drinker, a fusser, a secret-keeper, a cheat, a sleepwalking gardener and a stage martyr."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--polearm-1",
+   "name": "Bottle-a-Head Vineyard Glaive",
+   "twist": "a hired glaive whose fee is one bottle for every enemy, paid in advance, and who will not strike a blow until she has honestly finished it",
+   "personality": "merry, rumpled and scrupulously fair; holds no grudge against anyone she is paid to fight, and toasts them first",
+   "archetypes": [
+    "mercenary professional",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "a ripe, good-humoured elf face with long drooping ears, sun-warmed peach skin, a wine-flushed nose and cheeks, heavy-lidded hazel eyes, full stained lips, and messy chestnut curls falling out of a loose knot",
+   "bodyText": "voluptuous build, heavy bust, soft waist and wide hips, strong round thighs; deep cleavage, bare midriff, bare shoulders and one bare leg showing",
+   "heightCm": 170,
+   "clothes": "a wine-red crossed halter bodice of thick linen tied behind the neck, deep in the cleavage; short olive breeches under a bone-white wrap skirt split to the hip; a broad hide belt with bottle loops; one slipping olive sleeve tied at the elbow; scuffed ankle boots",
+   "clothingSubtype": "rumpled vineyard sell-blade, halter and split wrap skirt",
+   "kit": "a vine-dresser's glaive with a broad hooked pruning blade on a knotted vinewood shaft; a green glass wine bottle in hand, two more in the belt loops",
+   "variant": "vine-dresser's pruning glaive",
+   "work": "Intimidation: she calls on men who owe the company; sets an empty bottle on the table before the debtor, then slices its neck clean off with the glaive",
+   "palette": [
+    [
+     "wine red",
+     "#7d1f3a"
+    ],
+    [
+     "bone white",
+     "#e6dcc3"
+    ],
+    [
+     "olive green",
+     "#6f7332"
+    ]
+   ],
+   "pose": "Swaying back on her heels with hips pushed forward, she tips a green bottle upside down above her open mouth in her left hand, one last red drop falling, while her right arm holds the pruning glaive out level at full stretch, its hooked blade perfectly steady, one hazel eye sliding along the shaft.",
+   "shape": "draw or aim",
+   "setting": "At morning, in drifting dust, in the chapel of shut mouths: bone-white walls, closed terracotta mourning faces, tin-tabbed shrouds. One torn shroud hangs from the glaive's blade.",
+   "faces": [
+    "a lazy half-lidded look, cheeks flushed, a small crooked smile",
+    "a wide wine-stained grin, one eyebrow cocked, curls falling over one eye",
+    "suddenly sober, jaw set, brows low, hazel eyes hard and level",
+    "eyes popping, cheeks puffed full of wine, a red trickle at the corner of her lips"
+   ]
+  },
+  {
+   "id": "elf-woman--polearm-2",
+   "name": "Missing-Tile War-Rake Curator",
+   "twist": "a gloomy mosaic-mender who has pieced the same broken floor together four times, knows exactly one tile is missing, and rakes the feet from under anyone who steps where she has not told them to",
+   "personality": "mournful, exact and impossible to please; sighs over every crooked thing in the world and straightens it anyway",
+   "archetypes": [
+    "control freak",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a sombre oval elf face with straight, high-set ears, cool ivory skin, a small mole under the left eye, downturned grey eyes with faint shadows beneath, thin dark brows, and blunt-cut ash-brown hair pinned in a severe low coil",
+   "bodyText": "curvy build, full bust and rounded hips with a neat waist, firm forearms; forearms and stockinged calves showing",
+   "heightCm": 168,
+   "clothes": "a plain mustard wool work dress, close at the bust and waist, buttoned to the throat, sleeves rolled in exact folds above the elbow, its skirt hitched at both sides into the belt; a slate-grey waistcoat; chalk-white stockings and soft felt slippers",
+   "clothingSubtype": "plain curator's work dress with hitched skirt",
+   "kit": "a war rake with nine straight iron teeth on a long ash shaft; a glue brush tucked in her hair coil; one gold mosaic tile on a cord at her throat",
+   "variant": "nine-toothed war rake",
+   "work": "Alchemy: she brews the company's glues and pigments; stirs a pot of fish-glue in slow counted circles, then draws the brush up to judge the thread it leaves",
+   "palette": [
+    [
+     "mustard",
+     "#b98a2b"
+    ],
+    [
+     "slate grey",
+     "#3d4652"
+    ],
+    [
+     "chalk white",
+     "#d8d6cc"
+    ]
+   ],
+   "pose": "Balanced on the toes of one slippered foot, her other leg bent up behind her, she twists at the waist and sweeps the nine-toothed rake low across the floor in both hands, its teeth hooked around a tumbling iron helmet; her shoulders stay perfectly level, her mouth turned down, her grey eyes full of weary disappointment.",
+   "shape": "side swing",
+   "setting": "At dawn, in clear weather, in the finds room: a broken blue and gold mosaic across the floor, open crates spilling straw, trays of potsherds. One rolling iron helmet.",
+   "faces": [
+    "a level, mournful stare, lips pressed thin, one brow a hair higher",
+    "a small, rare, satisfied smile, chin lifted, grey eyes brightening",
+    "brows drawn sharply together, nostrils tight, a cold scolding glare",
+    "mouth fallen open in horror, hair coil slipping, the glue brush dangling over her brow"
+   ]
+  },
+  {
+   "id": "elf-woman--polearm-3",
+   "name": "Next-Month's-Cane Infirmary Porter",
+   "twist": "a fearsome-looking infirmary porter who carves each soldier the walking cane he will need next month, always for the correct leg, and only smiles when asked how she knew",
+   "personality": "soft-handed, patient and genial behind a face that clears corridors; arranges everyone's good luck and some people's bad luck well in advance",
+   "archetypes": [
+    "gentle giant",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a fierce, strong-jawed elf face with one notched ear, deep bronze skin, a pale claw scar across the nose and cheek, thick straight brows over warm amber eyes, and black hair in two heavy braids looped up behind the ears",
+   "bodyText": "curvy build with broad shoulders, full bust, a cinched waist, round hips and powerful thighs; collarbones and the tops of the breasts showing at the open collar",
+   "heightCm": 166,
+   "clothes": "a plum infirmary porter's uniform cut to hug the body: a short double-breasted jacket with copper buttons undone to the bust, over a cream low-necked bodice; tight plum breeches with a cream side stripe; a narrow copper-buckled belt; polished brown knee boots",
+   "clothingSubtype": "fitted infirmary porter's uniform",
+   "kit": "a heron-beaked pole pick with a long curved steel beak, lavender bundles tied below its head; a small whittling knife in the belt; a short pale wooden cane with a duck-head handle",
+   "variant": "heron-beaked pole pick",
+   "work": "Crafting: she carves canes, splints and tool handles; shaves a long curl from the cane with her knife, then runs her thumb down it feeling for splinters",
+   "palette": [
+    [
+     "plum",
+     "#5a2d5f"
+    ],
+    [
+     "cream",
+     "#efe3c8"
+    ],
+    [
+     "copper",
+     "#b06a3c"
+    ]
+   ],
+   "pose": "Caught mid-step with her back half turned, she looks round over her shoulder, scarred face softening into a far too innocent smile; her right hand hides a little duck-headed cane behind the small of her back, while her left steadies the upright heron-beaked pick against her hip, lavender bundles swinging from its neck.",
+   "shape": "turn",
+   "setting": "At noon, in a storm, in the herb loft: a triangular roof thick with drying herbs, lavender bundles, orange poppy heads, flat seed trays, one low path.",
+   "faces": [
+    "a stern scarred face at rest, amber eyes calm and kind",
+    "a slow knowing smile, scar creasing, one eyebrow raised",
+    "thick brows lowered, jaw squared, amber eyes burning steadily",
+    "eyes round, cheeks dark with a blush, lips pursed as if caught hiding something"
+   ]
+  },
+  {
+   "id": "elf-woman--polearm-4",
+   "name": "Worth-Her-Weight Spit-Spear Cook",
+   "twist": "a boastful company cook who has sworn to marry the first man who pays her weight in gold, and who arrives at every weighing with copper weights hidden down her boots",
+   "personality": "glittering, shameless and affectionate by the ounce; has slain every beast she ever roasted, to hear her tell it, and is nowhere near when a live one appears",
+   "archetypes": [
+    "braggart",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a narrow, foxy elf face with very long, gold-ringed ears, golden-tan skin, high sharp cheekbones, slanted bright green eyes, a beauty mark by the lip, and sleek copper-red hair in a high tail that falls to her waist",
+   "bodyText": "slender build, long legs, narrow waist, small high bust, lithe arms; bare shoulders, bare back and slim slits of skin down the laced sides showing",
+   "heightCm": 180,
+   "clothes": "a skintight peacock-teal bodice of thin laced hide, strapless and backless, gold cord lacing down both sides; matching laced hide breeches moulded to the legs; a narrow ink-black sash knotted at the hip; tall wide-cuffed ink-black boots to the thigh",
+   "clothingSubtype": "skintight laced hide with gold cord",
+   "kit": "a roasting-spit spear, a long square iron spit with a needle point and two folding meat prongs on a blackened shaft; a handful of round copper weights; a small gold pepper mill on the sash",
+   "variant": "roasting-spit spear",
+   "work": "Cooking: she roasts for the officers' table; turns the loaded spit-spear over the coals with one wrist, then grinds pepper over the meat from high above",
+   "palette": [
+    [
+     "peacock teal",
+     "#0f7c80"
+    ],
+    [
+     "bright gold",
+     "#d9a832"
+    ],
+    [
+     "ink black",
+     "#1c1a2b"
+    ]
+   ],
+   "pose": "Perched in a hanging dish with one long leg crossed over the other, she slips a round copper weight down the wide cuff of her raised boot with two fingers of her right hand, her left hand holding the spit-spear upright beside her; her back is regally straight, her chin high, her green eyes sparkling with pure innocence.",
+   "shape": "sit",
+   "setting": "In the afternoon, in gloom, at the oath of the last weight: a shrine of scales, copper oath weights, striped votive rugs. One giant lapis scale tray hangs low on chains.",
+   "faces": [
+    "chin high, lids lowered, a cool appraising half-smile",
+    "a dazzling grin, head tossed, gold ear-rings swinging",
+    "green eyes slitted, sharp cheekbones tight, upper lip curled",
+    "a frozen guilty smile, eyes huge, one ear drooping, a bead of sweat on her brow"
+   ]
+  },
+  {
+   "id": "elf-woman--polearm-5",
+   "name": "Yawning Rowan-Planting Trooper",
+   "twist": "a foot trooper who is only truly awake while somebody is trying to kill her, and who plants a rowan wherever she enjoyed the fight, then naps beneath it",
+   "personality": "slow, mild and half asleep until steel is drawn, when she wakes smiling like a wolf; remembers battles by their trees",
+   "archetypes": [
+    "blood knight",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a soft, round-cheeked elf face with backswept ears, pale rosy skin, a thin old scar through one eyebrow, drooping dark crimson eyes with long lashes, a full lower lip, and tousled cream-blonde hair cropped at the jaw, flattened on one side from sleep",
+   "bodyText": "voluptuous build, very full bust, soft strong waist, broad hips and thick thighs; deep cleavage and slivers of bare arm through the slashed sleeves showing",
+   "heightCm": 172,
+   "clothes": "a burnt-orange infantry doublet with huge slashed and puffed sleeves, cut low and square over the bust and laced tight below it; a dented charcoal steel neck-plate hanging open; tight hose, one leg charcoal, one pale blue; a broad charcoal sword belt; fur-cuffed marching boots",
+   "clothingSubtype": "slashed-and-puffed mercenary foot soldier, low cut",
+   "kit": "a saw-backed glaive, its long single edge stained with blood and the spine cut into forester's teeth, on a thick oak shaft; a rowan sapling with red berries, its root ball tied in sackcloth",
+   "variant": "saw-backed glaive",
+   "work": "Nature: she plants and tends the company's trees; treads the earth down round a sapling with her heel, then ties its stem loosely to a stake",
+   "palette": [
+    [
+     "burnt orange",
+     "#c8551f"
+    ],
+    [
+     "charcoal",
+     "#34322f"
+    ],
+    [
+     "pale blue",
+     "#8fb3c9"
+    ]
+   ],
+   "pose": "Trudging forward with one hip pushed out under the load, she hugs the rowan sapling's sackcloth root ball against her side in her left arm, red berries tangled in her flattened hair; her right hand drags the saw-backed glaive behind her by the end of its shaft, the bloody blade furrowing the snow, as a huge yawn squeezes one eye half shut.",
+   "shape": "haul carry or drag",
+   "setting": "At night, by firelight, in snowfall, at the witch hunt: pyres at the forest's edge, gibbets, holy banners, burned books.",
+   "faces": [
+    "drowsy crimson eyes barely open, lips parted, hair flattened on one side",
+    "fully awake, a hungry gleaming grin, scarred eyebrow lifted",
+    "chin lowered, crimson eyes wide and fixed, teeth bared in a thin smile",
+    "startled awake, hair on end, eyes mismatched in size, a red berry stuck to her cheek"
+   ]
+  },
+  {
+   "id": "elf-woman--polearm-6",
+   "name": "Four-Hundred-Deaths Pageant Saint",
+   "twist": "a pageant actress who has been martyred on stage four hundred times and has walked out of three real massacres in the same costume, and who gets up from every true wound with the little bow she gives the crowd",
+   "personality": "serene, kind and unhurried, with a dry wink behind the holiness; nothing frightens her, since she has rehearsed the worst of it",
+   "archetypes": [
+    "saint",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a long, calm elf face with slim upright ears, deep brown skin, a straight nose, a healed burn mark along the jaw, pale silver-green eyes under painted rose lids, and waist-length white hair in fine wet plaits",
+   "bodyText": "slender build, long dancer's limbs, flat toned stomach, slim hips and a gentle bust; bare arms, bare midriff and long bare legs showing, old scars faint across the ribs",
+   "heightCm": 178,
+   "clothes": "a patched pageant saint's costume: a pearl-white pleated bodice wrapped close over the bust and leaving the midriff bare, short pearl breeches under an open skirt of layered rose-pink cloth petals; small stage wings of white goose feathers on a frame of willow; a crown of silver-green painted wooden lilies; ribbon-laced sandals",
+   "clothingSubtype": "winged pageant saint, petal skirt and bare midriff",
+   "kit": "a pageant spear with a steel head forged as a half-open lily, its centre petal a long sharpened point, rose ribbons wound down the white-painted shaft",
+   "variant": "lily-headed pageant spear",
+   "work": "Athletics: she teaches the company to fall without breaking; topples backward stiff as a plank, then rolls over one shoulder up onto her feet",
+   "palette": [
+    [
+     "rose pink",
+     "#e39aa8"
+    ],
+    [
+     "pearl white",
+     "#f4efe6"
+    ],
+    [
+     "silver green",
+     "#9db5a0"
+    ]
+   ],
+   "pose": "Tipped forward on one straight leg with the other stretched high behind her, body almost level, she drives the lily-headed spear steeply downward in her right hand, its point through a split round shield; her left arm sweeps back beneath her spread feather wings, wet petals of her skirt flying, her face utterly peaceful, one eye winking.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in rain, at the main gate: twin drum towers of red sandstone, a deep arch, a black portcullis, a carved stone griffin. One split round shield.",
+   "faces": [
+    "a tranquil gaze, lips gently closed, rain beaded on her brow",
+    "a warm, sly grin, one painted lid winking, lily crown tilted",
+    "serenity gone cold, silver-green eyes narrowed, scarred jaw clenched",
+    "mouth a perfect circle, rose paint running down one cheek, crown slipped over one ear"
+   ]
+  }
+ ],
+ "tokens": 11753,
+ "secs": 112
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--tailoring-1",
+   "name": "One-Winged Heroine Copyist",
+   "twist": "a feather-tailor who copies a legendary one-winged lady knight down to her limp and her battle cry, sews herself the same single great wing, and holds it over any stranger caught in the rain",
+   "personality": "Earnest, gallant and starry-eyed; asks herself what her heroine would do before every choice, then does it at once.",
+   "archetypes": [
+    "knight in shining armor",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a fine-boned elf face with long pointed ears, fair rosy skin, wide bright teal eyes, straight dark brows, a small scar painted on one cheek in imitation of her heroine, and short windswept coral-red hair with one long braid",
+   "bodyText": "slender elf build, long legs, narrow waist, small firm bust, toned bare midriff and bare thighs",
+   "heightCm": 173,
+   "clothes": "a snug silvered breastband shaped like two folded wings, a very short pleated teal skirt over fitted teal shorts, a thin coral sash knotted at one hip, bare midriff, silvered knee-high greaves over bare legs, and one huge white feathered wing sewn as a sleeve from left shoulder to wrist",
+   "clothingSubtype": "skimpy winged-knight costume with silvered greaves",
+   "kit": "a long curved quill needle with coral thread, a hip pouch of white raptor feathers",
+   "variant": "curved quill needle",
+   "work": "Tailoring: lays each feather along the sleeve, then pushes the curved needle through its quill and draws the thread tight",
+   "palette": [
+    [
+     "kingfisher teal",
+     "#1f8a8c"
+    ],
+    [
+     "feather white",
+     "#f1eee4"
+    ],
+    [
+     "coral red",
+     "#f0705a"
+    ]
+   ],
+   "pose": "Standing tall with feet planted apart and chest lifted, she stretches her left arm straight out to the side so the great white wing sleeve hangs open from shoulder to wrist. Her right hand reaches across her chest, pushing the curved needle through a quill at the shoulder. Chin high, a proud bright smile, wet hair on her cheek.",
+   "shape": "power stance",
+   "setting": "At dusk, in rain, in the chapel of falling wings: molted raptor feathers on cords, empty nest circles, layered wing boards, prey-shaped stones.",
+   "faces": [
+    "chin lifted, calm noble gaze, a small hopeful smile",
+    "a broad gallant grin, teal eyes shining, one brow raised",
+    "brows drawn low, jaw set, a fierce righteous glare",
+    "eyes huge, mouth open, blushing to the ear tips as if her heroine had just spoken to her"
+   ]
+  },
+  {
+   "id": "elf-woman--tailoring-2",
+   "name": "One-Button-A-Day Shirt Heiress",
+   "twist": "a pampered heiress who offers to mend every handsome warrior's shirt, sews on one button a day so that he must go bare-chested all winter, and once wrecked a whole feast hall because somebody asked for his back",
+   "personality": "Spoiled, purring and openly hungry for a good pair of shoulders; sweet as cream until she hears the word no, then a red storm.",
+   "archetypes": [
+    "spoiled rich",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a soft, full-lipped elf face with long pointed ears hung with gold hoops, warm peach skin always flushed deep pink across the cheeks and nose, heavy-lidded amber eyes, a beauty mark under the lip, and long tumbling honey-blonde curls",
+   "bodyText": "voluptuous elf build, very full bust, soft waist, wide hips and plush thighs, with deep cleavage, bare shoulders and bare legs showing",
+   "heightCm": 166,
+   "clothes": "a low-cut gold-embroidered fuchsia bodice, firmly boned and laced at the front over deep cleavage, short fitted fuchsia silk breeches ending high on the thigh, an open sheer plum silk robe trimmed in white fur slipping off both shoulders, a gold thigh chain, bare feet with gold anklets",
+   "clothingSubtype": "revealing heiress's silk lounging dress",
+   "kit": "a big cream linen warrior's shirt, a gold needle on a short thread, one amber button, a string of amber buttons round her wrist",
+   "variant": "gold needle, amber buttons",
+   "work": "Tailoring: threads one amber button onto the gold needle, then winds the thread round its shank and bites it off",
+   "palette": [
+    [
+     "hot fuchsia",
+     "#d42a7a"
+    ],
+    [
+     "rich gold",
+     "#e3b23c"
+    ],
+    [
+     "deep plum",
+     "#4e1c4f"
+    ]
+   ],
+   "pose": "Lying on her back with her curls spilling round her, hips turned, both bare legs raised and crossed at the ankle. Her left arm hugs the big linen shirt against her flushed cheek and bodice. Her right hand holds up the gold needle with a single amber button dangling on its thread. Heavy-lidded eyes, lower lip caught between her teeth.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in clear weather, in the longhouse hall: dragon-carved posts, a long central fire trench, round painted shields, white bearskins on a broad bench.",
+   "faces": [
+    "flushed cheeks, heavy-lidded eyes, lips softly parted",
+    "a flushed, greedy grin, biting the corner of her lip",
+    "face burning red, pupils tiny, teeth bared in a berserk snarl",
+    "scarlet to the ear tips, eyes round, mouth a wobbling gasp of delight"
+   ]
+  },
+  {
+   "id": "elf-woman--tailoring-3",
+   "name": "Puppet-Tongued Arming Tailor",
+   "twist": "an arming tailor who pays every officer the sweetest compliments while the little dragon puppet on her hand tells him what she really thinks, and who then scolds the puppet so charmingly that he tips them both",
+   "personality": "Sugary, quick and merciless; everything cruel she says is a joke, and every joke is the truth.",
+   "archetypes": [
+    "two-faced",
+    "joker"
+   ],
+   "changed": "",
+   "face": "a sharp, foxy elf face with long pointed ears, cool ivory skin with a dusting of freckles, narrow bright violet eyes, a pointed chin, a crooked dimple on one side only, and sleek black hair cut in a slanting bob with one lemon-yellow streak",
+   "bodyText": "slender elf build, wiry arms, small bust, trim waist and long lean legs, with bare thighs showing between armour and boots",
+   "heightCm": 165,
+   "clothes": "a close-fitted violet velvet brigandine studded with silver rivets, one bright steel pauldron on the right shoulder, puffed and slashed lemon-yellow sleeves, short steel hip plates over fitted black shorts, bare thighs, knee-high plated boots with yellow ribbon garters",
+   "clothingSubtype": "brigandine half-armour with a jester's slashed sleeves",
+   "kit": "a small lemon-yellow felt dragon glove puppet with one brass button eye, a long steel needle on violet thread, a row of spare brass buttons on her belt",
+   "variant": "dragon glove puppet, needle",
+   "work": "Tailoring: stabs the needle through a padded lining, then draws the long thread out tight while the puppet holds the end",
+   "palette": [
+    [
+     "lemon yellow",
+     "#f2d93b"
+    ],
+    [
+     "royal violet",
+     "#6a3fb0"
+    ],
+    [
+     "bright steel",
+     "#cfd6de"
+    ]
+   ],
+   "pose": "Standing side-on with her weight on her back leg and one hip cocked, she holds the dragon puppet on her left hand at chest height, the end of the violet thread clamped in its felt jaws. Her right arm pulls the needle far back past her shoulder, the thread taut between them. She smiles sweetly, one brow wickedly raised.",
+   "shape": "draw or aim",
+   "setting": "At noon, in gloom, in the brass tooth redoubt: squat brass walls with tooth-shaped battlements, stone casting molds, red seams, a padded arming coat on a wooden stand.",
+   "faces": [
+    "a sweet, polite smile with eyes that do not quite join in",
+    "a wide crooked grin, one dimple, one brow cocked",
+    "smile gone, violet eyes narrowed to slits, lip curled in contempt",
+    "eyes popping, cheeks puffed, caught between horror and a burst of laughter"
+   ]
+  },
+  {
+   "id": "elf-woman--tailoring-4",
+   "name": "Prim Quilt-Pin Post Guard",
+   "twist": "a prim seamstress who silently quilts a coat for everyone left out in the cold, pins the sleeves of anyone who raises a hand to them, and is the secret author of the filthiest novel passed round the barracks",
+   "personality": "Proper, soft-footed and nearly wordless; gentle with the helpless, deadly calm with bullies, and given to blushing at her own thoughts.",
+   "archetypes": [
+    "secret pervert",
+    "silent protector"
+   ],
+   "changed": "",
+   "face": "a round, gentle elf face with long pointed ears, light brown skin with a warm glow, large dark green eyes behind small round brass spectacles, a short straight nose, a prim little mouth, and chestnut hair in a neat braided crown",
+   "bodyText": "curvy elf build, full bust, defined waist, round hips and strong legs, all modestly covered, the curves clear under the fitted quilting",
+   "heightCm": 163,
+   "clothes": "a high-collared moss-green quilted wool coat, fitted close at bust and waist and buttoned to the chin, flaring to the knee, an oat-coloured knitted shawl crossed over the chest and tied behind, thick oxblood wool stockings, sturdy laced brown boots, oxblood fingerless mitts",
+   "clothingSubtype": "plain quilted winter coat and shawl",
+   "kit": "a fan of hand-long steel quilting pins with red glass heads, a fat oxblood pincushion strapped to her left wrist",
+   "variant": "thrown quilting pins",
+   "work": "Tailoring: pins the wool layers flat in rows, then runs the quilting needle along each line and smooths it with her palm",
+   "palette": [
+    [
+     "moss green",
+     "#4f7a3a"
+    ],
+    [
+     "oxblood",
+     "#7d1f2b"
+    ],
+    [
+     "oat cream",
+     "#e6d3ae"
+    ]
+   ],
+   "pose": "Stepping forward on a bent front knee, coat skirts swinging, she has just flicked her right hand out low from the hip, fingers spread, and three long red-headed pins fly from it in a fan. Her left forearm is drawn across her chest, showing the wrist pincushion full of more pins. Steady eyes over her spectacles, cheeks faintly pink.",
+   "shape": "throw or toss",
+   "setting": "At night by firelight, in thin fog, at the snow posts: untouched snow, nine black posts in a line, frozen manacles, a distant burning brazier.",
+   "faces": [
+    "lips primly closed, quiet watchful eyes over her spectacles",
+    "a small, knowing, rather naughty grin, cheeks pink",
+    "brows level, mouth a hard line, a cold unblinking stare",
+    "spectacles askew, face crimson, mouth open as if her novel had been read aloud"
+   ]
+  },
+  {
+   "id": "elf-woman--tailoring-5",
+   "name": "Nine-Loose-Stitches Ash Dawdler",
+   "twist": "a war-weary tailor who tacks every coat together with nine loose stitches because in her experience nobody outlives a hem, and who is only ever a little surprised when a customer comes back to complain",
+   "personality": "Drowsy, dry and impossible to alarm; has watched four wars burn past and yawned through the last two.",
+   "archetypes": [
+    "jaded",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a long, handsome elf face with long drooping pointed ears, deep bronze skin, sleepy half-closed pale grey eyes with faint shadows beneath, a strong straight nose, a wide lazy mouth, and loose ash-silver hair falling past the shoulders",
+   "bodyText": "curvy elf build, full bust, soft waist, broad round hips and thick thighs, every curve plain under tight laced hide, with bare shoulders and arms",
+   "heightCm": 168,
+   "clothes": "a strapless dark brown hide corset laced tight up the front, skintight cobalt-blue hide breeches laced down the outside of both legs with slivers of bare skin between the laces, soft flat brown ankle boots, and a half-made burnt-orange wool coat with white tacking stitches draped over her head like a hood",
+   "clothingSubtype": "skintight laced hide with a borrowed unfinished coat",
+   "kit": "a wooden spool of white tacking thread, a bone needle tucked behind one ear",
+   "variant": "tacking spool, bone needle",
+   "work": "Tailoring: tacks two coat panels together in long loose stitches, then snaps the thread and shakes the coat out",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2350b8"
+    ],
+    [
+     "burnt orange",
+     "#d9661f"
+    ],
+    [
+     "dark umber",
+     "#2b211f"
+    ]
+   ],
+   "pose": "Ambling forward mid-step with her hips swaying and one heel dragging, the unfinished orange coat over her head like a hood, its empty sleeves dangling. Her left hand holds the coat closed under her chin. Her right hand hangs slack at her thigh with the spool loose in her fingers, white thread trailing behind. A huge yawn, half-closed eyes turned to the viewer.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in light ashfall, on the brazed scute road: badlands, dropped kilns, sun-red kiln bells, thin blue tin scutes, a fired-clay post shelter.",
+   "faces": [
+    "eyelids half down, mouth slack, utterly unbothered",
+    "a slow lopsided grin, one sleepy eye more open than the other",
+    "eyes flat and cold under lowered brows, jaw tight, patience gone",
+    "wide awake for once, grey eyes round, ears shot upright, mouth hanging open"
+   ]
+  }
+ ],
+ "tokens": 8902,
+ "secs": 79
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: "
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--melee-unorthodox-1",
+   "name": "Desert Plague-Bell Street King",
+   "twist": "a back-alley brawler who swears the cracked plague bell he stole tolls the deaths of kings, has rung it at forty kings and killed none, and gives his own supper to anyone, or anything, he has declared part of his gang",
+   "personality": "cocky, theatrical, quick to swing and quicker to share; loyal to the last crust",
+   "archetypes": [
+    "delinquent",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a desert Bedouin face, warm brown skin, a strong hooked nose with an old break, thick slashed eyebrows, kohl-rimmed amber eyes, a small scar through the upper lip, short black curls shaved at the sides",
+   "bodyText": "a bara build, huge shoulders and thick pecs over sharply sculpted abs, heavy thighs; smooth brown skin bare from collarbones to hips",
+   "heightCm": 188,
+   "clothes": "a cropped black wool plague-doctor's mantle with a ragged violet lining, open over his bare chest; very short tight black trunk hose slashed with violet, bare thighs, tall buckled black boots, one fingerless glove, a bone-white beaked plague mask hanging from his belt",
+   "clothingSubtype": "skimpy gothic plague-doctor street tough",
+   "kit": "a cracked iron plague bell, big as a bucket, fixed on a waist-high ash haft; a round of flatbread; three corked yellow-green vials on his belt",
+   "variant": "hafted plague bell",
+   "work": "Alchemy: swirls a yellow-green draught in a round flask; taps in powder from a folded paper with one finger",
+   "palette": [
+    [
+     "plague black",
+     "#25212b"
+    ],
+    [
+     "bruise violet",
+     "#6b3f8c"
+    ],
+    [
+     "venom yellow-green",
+     "#b7c93a"
+    ]
+   ],
+   "pose": "He squats low on flat heels, knees spread wide and back rounded, the plague bell standing mouth-down between his boots. His left forearm rests lazily across the top of its haft; his right hand holds a torn piece of flatbread down to a small brown rat. Chin lifted, he gives a crooked, proud half-smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in snowfall, in the plague city: cold mist, drifting lights, toppled candles, frost on stone. A small brown rat by his boot.",
+   "faces": [
+    "chin raised, heavy-lidded amber eyes on the viewer, one slashed eyebrow cocked",
+    "a wide crooked grin showing one sharp canine, head tipped back in challenge",
+    "brows slammed down, nose wrinkled, teeth bared in a street snarl",
+    "eyes huge, mouth hanging open, a dark blush across the broken nose, all the swagger gone"
+   ]
+  },
+  {
+   "id": "southerner-man--melee-unorthodox-2",
+   "name": "Tribal False-Advance Drum Mender",
+   "twist": "a war drummer who once beat the advance because a polite stranger in an officer's cloak asked him to, and who now mends every drum in the army, flattens enemies with his own, and still believes the stranger made an honest mistake",
+   "personality": "gentle, trusting and quietly sorry; thanks people for scolding him",
+   "archetypes": [
+    "penitent",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a tribal savanna herder's face, deep warm brown skin, broad high cheekbones, a wide soft nose, full lips, large trusting dark eyes, a row of small raised dots above each brow, close-cropped hair dyed with red ochre",
+   "bodyText": "a bara build, massive rounded shoulders and arms, a deep chest over hard sculpted abs; smooth brown skin showing at the open vest and bare arms",
+   "heightCm": 178,
+   "clothes": "a sleeveless brick-red drummer's vest with rows of cowrie-shell fastenings, worn open over his bare chest; braided cream raffia epaulettes, a broad beaded regimental belt, fitted indigo breeches, hide boots with fringed tops",
+   "clothingSubtype": "open tribal regimental drummer's uniform",
+   "kit": "a waist-high iron-bound war drum of dark wood with a hide head, rope lacing and a broad carrying strap; one knobbed beater tucked through his belt",
+   "variant": "iron-bound war drum",
+   "work": "Crafting: hauls the drum's rope lacing tight; smooths wet hide over the rim with both palms",
+   "palette": [
+    [
+     "brick red",
+     "#a63a2b"
+    ],
+    [
+     "raffia cream",
+     "#e6d3a3"
+    ],
+    [
+     "deep indigo",
+     "#2c3566"
+    ]
+   ],
+   "pose": "Leaning far back with his weight on his bent left leg, he braces his right boot against the side of the war drum and hauls its rope lacing taut toward his chest, both fists wrapped in the cord. His shoulders swell with the pull. Brows drawn up softly, lips pressed together, he watches the drumhead with sorrowful care.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in snowfall, in the fort: tents in rows, a palisade, plain company banners, weapon racks.",
+   "faces": [
+    "soft dark eyes on the viewer, brows slightly raised, a small apologetic half-smile",
+    "a broad, bright, guileless grin, cheeks lifted high",
+    "jaw set, full lips pressed thin, dark eyes burning with hurt anger",
+    "eyes round and shining, mouth a small open circle, cheeks flushed, brows shot up"
+   ]
+  },
+  {
+   "id": "southerner-man--melee-unorthodox-3",
+   "name": "Desert Roof-Falling Weathercock Smith",
+   "twist": "a clumsy smith who fell off a tower with an iron weathercock in his arms, landed on a bandit chief and was promoted for it, and who has been falling on more and more important people ever since, with his eye on the guildmaster's chair",
+   "personality": "flustered, sunny and apologetic, with a careful list of everyone worth impressing",
+   "archetypes": [
+    "klutz",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a desert Berber face, sun-tanned skin, round cheeks, a straight broad nose with a soot smudge, bright hazel eyes, a short neat dark beard, wavy chestnut hair falling over a dented brow band",
+   "bodyText": "a musclegut build, big muscles with a big round belly, thick forearms and a heavy chest; smooth tanned skin on the bare belly and upper arms",
+   "heightCm": 180,
+   "clothes": "a dented pewter half-plate: a short breastplate that stops above his bare round belly, two mismatched pauldrons, one with a loose strap, and plate greaves; a marigold sash knotted at the hip, snug sky-blue breeches, a smith's thick gloves",
+   "clothingSubtype": "mismatched castle half-plate with bare belly",
+   "kit": "a wrought-iron weathercock, a rooster with a sharp beak and a sickle-feathered tail, on a chest-high iron spike",
+   "variant": "wrought-iron weathercock",
+   "work": "Smithing: hammers a bent tail feather flat on the anvil; files the rooster's beak to a point",
+   "palette": [
+    [
+     "dented pewter",
+     "#8f949a"
+    ],
+    [
+     "marigold",
+     "#e8a21d"
+    ],
+    [
+     "sky blue",
+     "#5fa3d1"
+    ]
+   ],
+   "pose": "Caught in mid-air, body pitched steeply forward and clear of the ground, he plunges behind the iron weathercock, both gloved hands clamped on its spike, the rooster's beak leading. One knee is tucked under his round belly, the other leg kicks up behind; the loose pauldron flaps on its strap. Eyes wide, he grins in panic.",
+   "shape": "leap",
+   "setting": "At noon, in clear weather, in the dovecote: a round tower, chalk-white walls of nest holes, a revolving ladder on a pole, grey doves, deep feathers.",
+   "faces": [
+    "bright hazel eyes on the viewer, an eager, slightly nervous smile, hair falling over the brow band",
+    "a beaming, proud grin, round cheeks pushed up, chin lifted",
+    "thick brows knotted, cheeks puffed, beard bristling over clenched teeth",
+    "eyes popping, mouth wide in a crooked yelp, cheeks scarlet, brow band slipped sideways"
+   ]
+  },
+  {
+   "id": "southerner-man--melee-unorthodox-4",
+   "name": "Mediterranean Chain-Hemmed Cloak Papa",
+   "twist": "a wine-duke's heir who has never been refused anything, joined a wolfkin hunting company because he liked the collars, and now tailors, feeds and scolds the whole pack while he fights with a cloak too expensive to let anyone else touch",
+   "personality": "lordly, fussy and generous; cannot imagine that anyone would not want his help",
+   "archetypes": [
+    "team mom/dad",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a Mediterranean Italian face, smooth olive skin, a proud Roman nose, full cheeks, dark almond eyes with long lashes, a glossy curled moustache and swept-back black hair with one silver streak",
+   "bodyText": "a musclegut build, big muscles with a big round belly, broad back and thick arms; olive skin showing at the open collar and forearms",
+   "heightCm": 176,
+   "clothes": "a wolfkin hunt uniform cut to his figure: a pine-green laced-hide jerkin stretched snug over chest and belly, sleeves rolled to the elbow, a wine-red neckcloth, close-fitted dark green hide breeches, fur-cuffed boots, a belt of carved bone toggles",
+   "clothingSubtype": "body-hugging wolfkin hunt uniform",
+   "kit": "a heavy silver-grey wolf-fur cloak lined in wine-red silk, its hem sewn with a thick steel chain; a pincushion strapped to his left wrist",
+   "variant": "chain-hemmed fur cloak",
+   "work": "Tailoring: pins a fur cuff with three pins held between his lips; draws a waxed thread through thick hide",
+   "palette": [
+    [
+     "pine green",
+     "#2f5a43"
+    ],
+    [
+     "wolf silver",
+     "#b9bec2"
+    ],
+    [
+     "wine red",
+     "#7d1f38"
+    ]
+   ],
+   "pose": "Feet planted wide and hips twisted hard, he whips the chain-hemmed cloak round in a level sweep at waist height, both fists gripping its fur collar, the wine-red lining fanned open and the heavy hem stretched out flat. His round belly turns with the swing. Nose high, one eyebrow arched, he looks grandly disapproving.",
+   "shape": "side swing",
+   "setting": "In the morning, in clear weather, on the archery lawn: striped mown grass, round straw targets with painted rings, arrow stands, tall poplars.",
+   "faces": [
+    "nose slightly raised, long-lashed dark eyes calmly weighing the viewer, moustache immaculate",
+    "a warm, lordly grin, cheeks round, one eyebrow lifted",
+    "brows drawn sharply together, lips tight under the moustache, a scolding glare",
+    "eyes wide in outrage, mouth agape, one curl of the moustache sprung loose, cheeks pink"
+   ]
+  },
+  {
+   "id": "southerner-man--melee-unorthodox-5",
+   "name": "Tribal Crocodile-Tail Mango Critic",
+   "twist": "a forager who warns people of disasters in six quiet words, is always right and never says how he knew, and finds something wrong with every gift the survivors bring him",
+   "personality": "soft-spoken, unreadable and impossible to please; secretly keeps every gift",
+   "archetypes": [
+    "sourpuss",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a tribal river-delta face, fair skin with a light scatter of freckles, long narrow pale-green eyes, a fine straight nose, sharp cheekbones, a thin downturned mouth, three white clay stripes on the chin, long copper-brown hair in loose ropes",
+   "bodyText": "a hunk build, broad shoulders, a defined chest and narrow waist, long strong legs; fair smooth skin bare over torso, hip and thigh",
+   "heightCm": 187,
+   "clothes": "a low-slung coral-red loin wrap knotted at one hip and open along the thigh, a wide belt of teal river-shell discs, a short net shawl of knotted driftwood-brown cord falling off one shoulder, shell anklets, bare feet",
+   "clothingSubtype": "revealing delta-tribe wrap and net shawl",
+   "kit": "a dried crocodile tail as long as his leg, ridged and hard as oak, with a cord-bound grip; a ripe mango; a small gathering pouch",
+   "variant": "dried crocodile-tail club",
+   "work": "Nature: splits a seed pod with his thumbnail and sniffs it; digs up a root with a pointed stick",
+   "palette": [
+    [
+     "coral red",
+     "#e0614f"
+    ],
+    [
+     "river-shell teal",
+     "#2f8f8b"
+    ],
+    [
+     "driftwood brown",
+     "#8a6a4c"
+    ]
+   ],
+   "pose": "Stretched on his side with one long bare leg drawn up, he rests his left elbow on the dried crocodile tail lying beneath it like a bolster. His right hand holds a mango with a single bite taken from it at arm's length. His nose is wrinkled and his mouth turned down, one pale eye sliding knowingly toward the viewer.",
+   "shape": "recline or lie",
+   "setting": "At dusk, in thin fog, in the serpent cove: wrecks on the rocks, scorched rock, glints of gold, huge claw marks.",
+   "faces": [
+    "narrow pale-green eyes level on the viewer, thin mouth faintly turned down",
+    "a slow, sly grin on one side of the mouth, eyes half-lidded and confident",
+    "brows low, nostrils tight, a cold flat glare through loose ropes of hair",
+    "pale eyes round, lips parted, a pink flush spreading under the freckles"
+   ]
+  },
+  {
+   "id": "southerner-man--melee-unorthodox-6",
+   "name": "Tribal Blow-for-a-Discount Bargainer",
+   "twist": "a trade-speaker who offers every stubborn merchant three free punches for a tenth off the price, has not taken a day's rest in six years, and goes home disappointed when they simply agree",
+   "personality": "earnest, tireless and polite; lights up at every bruise and notes it down as progress",
+   "archetypes": [
+    "workaholic",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a tribal highland face, fair skin reddened over the cheekbones, a broad flat-bridged nose with a bone ring, deep-set grey eyes, a square jaw, two blue dots tattooed under each eye, pale sandy hair in tight rows ending in a short knot",
+   "bodyText": "a hunk build, square shoulders, a full chest, tight waist and strong thighs, every muscle plain under close cloth; fair skin bare at the throat, shoulders and one side of the ribs",
+   "heightCm": 182,
+   "clothes": "berry-red cloth bands wound skintight round his torso, leaving the shoulders and one side of the ribs bare; skin-close white hide breeches laced from hip to ankle, a collar of white beads, soft hide ankle boots",
+   "clothingSubtype": "skintight wound cloth and laced hide",
+   "kit": "heavy bronze trade rings coiled in a solid stack round each forearm from wrist to elbow; a knotted tally cord at his hip",
+   "variant": "bronze trade-ring armguards",
+   "work": "Negotiation: slides one bronze ring off his wrist across the table; ties another knot in the tally cord",
+   "palette": [
+    [
+     "berry red",
+     "#b0264f"
+    ],
+    [
+     "trade bronze",
+     "#b5793a"
+    ],
+    [
+     "chalk white",
+     "#eee9dd"
+    ]
+   ],
+   "pose": "Knees bent and weight driven into his back foot, he rolls his left shoulder forward and holds his ringed left forearm upright before his jaw, the bronze coils scored with one bright dent. His right fist waits low beside his hip. A thin cut marks his bare shoulder; his teeth show in a breathless, delighted grin.",
+   "shape": "brace or block",
+   "setting": "At night by lamplight, in the cold, in the curio room: skulls, tusks, horned masks and giant shells crammed along one winding path.",
+   "faces": [
+    "steady grey eyes on the viewer, square jaw relaxed, an attentive, courteous look",
+    "a fierce, confident grin, cheekbones flushed, eyes bright",
+    "deep-set eyes hard, jaw clenched, nostrils flared round the bone ring",
+    "brows shot up, mouth open in a startled gasp, red to the ears"
+   ]
+  }
+ ],
+ "tokens": 10814,
+ "secs": 101
+}

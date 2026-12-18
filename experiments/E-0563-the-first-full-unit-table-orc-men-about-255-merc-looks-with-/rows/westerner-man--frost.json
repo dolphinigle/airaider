@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 courteous burial-tailor fanning ice spikes off a cold pressing iron, other hand on his lapel (cast or channel); 2 old plate knight nose to nose with the snapped-off head of his ice lion (kneel or crouch); 3 undefeated wrestler on the rugs icing his shoulder with his own frozen fist (sit); 4 fair-shares envoy airborne, whirling ice-weighted scales (leap); 5 polite gunsmith duelling with an ice-ball pistol, ice dagger held back at his hip (draw or aim); 6 kennelmaster lugging a wet hound and a frozen marrowbone (haul carry or drag). No shape repeats; with the scenery hidden: a killing, a mishap, a sulk, a brawl, a crooked duel, a devoted chore."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--frost-1",
+   "name": "European Cold-Iron Burial Tailor",
+   "twist": "a charming campaign tailor who compliments every enemy's shoulders, guesses his measurements at a glance, and has the burial coat cut before the fight is over",
+   "personality": "Warm, polite and never in a hurry; he remembers your collar size and your children's names, and would kill you without creasing his cuffs.",
+   "archetypes": [
+    "affably evil",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a European face, fair rosy-beige skin, a long straight nose, heavy-lidded pale green eyes, a cleft chin, a neat dark auburn moustache, auburn hair combed back in a smooth wave",
+   "bodyText": "bara build: huge rounded chest and shoulders, thick arms, sculpted abs showing through the tight coat front, powerful thighs; fair rosy-beige skin at the throat and hands",
+   "heightCm": 189,
+   "clothes": "a dragon-guard officer's coat in oxblood wool cut skin-close to the waist, overlapping scale-shaped felt lappets down both sleeves, a high collar with two small curved horn tips, the top four horn toggles undone over his chest, a wide pewter-buckled belt, close-fitted charcoal breeches, tall black boots with claw-shaped toe caps",
+   "clothingSubtype": "dragonkin guard uniform, tailored body-hugging",
+   "kit": "a heavy tailor's pressing iron with a horn handle and a thickly frosted sole, a linen measuring ribbon round his neck, a pincushion on his left wrist",
+   "variant": "frozen pressing iron",
+   "work": "Tailoring: draws the linen ribbon across a pair of shoulders, then presses a seam flat with the cold iron",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1f2a"
+    ],
+    [
+     "pewter",
+     "#9a9c98"
+    ],
+    [
+     "pale mint frost",
+     "#c4ead9"
+    ]
+   ],
+   "pose": "Standing tall and relaxed, weight on his back leg, he holds the frosted pressing iron straight out in his right hand, sole facing forward, a wide fan of ice spikes bursting from it. His left hand calmly smooths his open collar. His chin is slightly lifted, with a pleasant, unhurried smile.",
+   "shape": "cast or channel",
+   "setting": "At dusk, under a clear sky, in the siege camp: black pavilions in a muddy grid, a sharpened palisade, stacked pikes, a red command tent.",
+   "faces": [
+    "a mild, pleasant half-smile, heavy-lidded eyes calmly sizing up the viewer",
+    "a broad charming grin under the moustache, one eyebrow raised",
+    "smile gone thin and cold, eyes narrowed, jaw set, frost on his collar",
+    "eyes wide, moustache crooked, cheeks pink, two pins dropping from his parted lips"
+   ]
+  },
+  {
+   "id": "westerner-man--frost-2",
+   "name": "European Snapped-Lion Ice Knight",
+   "twist": "a big simple old knight who carves ice lions for every friend he has, has never once finished one without knocking its head off, and apologises to each head in person",
+   "personality": "Gentle, slow and endlessly hopeful; he breaks down doors by leaning on them and says sorry to the hinges.",
+   "archetypes": [
+    "dumb muscle",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a European face, weathered fair skin with ruddy cheeks, a broad crooked nose, round grey-blue eyes with deep laugh lines, a square jaw under a short silver beard, cropped silver hair sticking up at the crown",
+   "bodyText": "mature build: a broad, solid veteran's body with a deep chest, thick neck and heavy forearms, still strong in his fifties; weathered fair skin at the face, neck and bare hands",
+   "heightCm": 177,
+   "clothes": "dented blued-steel half-plate: a rounded breastplate, one large left pauldron with a bent rim, plate thighs and knee cops, over a quilted mustard arming coat with rolled sleeves that bare his forearms, a brown belt buckled one hole wrong, scuffed steel-capped boots, one greave strap hanging undone",
+   "clothingSubtype": "battered blued half-plate over quilted arming coat",
+   "kit": "a short carving maul with a block of clear ice for its head, hung at his belt; a palm-sized lion's head of clear ice and its headless ice body",
+   "variant": "ice-headed carving maul",
+   "work": "Artistry: taps a curl of mane into the ice lion with the maul, then blows the ice chips off its nose",
+   "palette": [
+    [
+     "blued steel",
+     "#3f5570"
+    ],
+    [
+     "mustard",
+     "#c99a2e"
+    ],
+    [
+     "clear ice",
+     "#d6eef5"
+    ]
+   ],
+   "pose": "Down on both knees and sunk back on his heels, shoulders rounded, he cups the small broken ice lion's head in both bare hands, raised nose to nose with his own face. The headless ice lion stands against his knee. His brows are pinched up in a sheepish, tender apology.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in gloom, in the shrine of borrowed beats: a temple roofed like a drum, copper braces, red hide rings, crossed clubs in niches.",
+   "faces": [
+    "a soft, open, slightly puzzled look, beard tilted, eyes friendly",
+    "a huge proud grin crinkling his whole face, ice chips in his beard",
+    "brows lowered, jaw pushed out, cheeks red, a stubborn bull's glare",
+    "mouth a round O, eyes huge, silver hair on end, blushing to the ears"
+   ]
+  },
+  {
+   "id": "westerner-man--frost-3",
+   "name": "European Ice-Fisted Steppe Wrestler",
+   "twist": "an undefeated wrestler who says titles are worth less than the rug he wins them on, and has turned down three fortunes to lose just one match",
+   "personality": "Dry, tired and scornful of everyone's speeches, yet too proud to throw a fight, cheat a hold or stay down.",
+   "archetypes": [
+    "cynic",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a European face, fair pink-toned skin, a thick flattened nose, hooded hazel eyes under heavy straight brows, a wide stubborn jaw, small thickened ears, dark blond hair shaved at the sides and tied in a short topknot",
+   "bodyText": "musclegut build: big muscles with a big round belly, massive shoulders, thick chest and tree-trunk thighs; fair pink-toned smooth skin bare from collarbones to belly",
+   "heightCm": 184,
+   "clothes": "a tiny steppe wrestler's jacket in turquoise silk covering only the shoulders, upper back and arms, tied by one cord under his bare chest; snug saffron wrestling breeches cut high on the thigh, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow embroidered waistband, tall upturned-toe felt boots",
+   "clothingSubtype": "open-chested steppe wrestling dress",
+   "kit": "a boulder-like gauntlet of rough clear ice encasing his right fist, white linen wraps on his left forearm",
+   "variant": "ice boulder fist",
+   "work": "Intimidation: closes his bare fist until ice swells over the knuckles, then rests it slowly on the table in front of the debtor",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa39a"
+    ],
+    [
+     "saffron",
+     "#e8a21c"
+    ],
+    [
+     "ink brown",
+     "#3a2620"
+    ]
+   ],
+   "pose": "Sitting heavily on the floor with legs spread wide, one knee up and the other boot stretched forward, he leans back on his wrapped left hand. His right arm crosses his bare chest, pressing the ice-covered fist to his sore left shoulder. Belly relaxed, head tipped, he gives a flat, unimpressed look.",
+   "shape": "sit",
+   "setting": "At night by lamplight, fog in the smoke ring, in the felt tent court: white felt, orange lattice, layered red rugs, a silver milk-tree fountain.",
+   "faces": [
+    "flat, bored stare from under heavy brows, mouth a straight line",
+    "a slow crooked grin, chin high, finally interested",
+    "brows crushed together, teeth bared, breath frosting before his lips",
+    "one eye twitching wide, jaw hanging, topknot slipping loose, cheeks blotched red"
+   ]
+  },
+  {
+   "id": "westerner-man--frost-4",
+   "name": "European Even-Share Scale Envoy",
+   "twist": "an envoy who weighs every share, meal and grudge on his own scales until the pans hang level, and thumps his comrades on the arm for slouching while he fixes their collars",
+   "personality": "Bossy, tidy and fiercely protective; he plans your whole day for you and takes the blow meant for you.",
+   "archetypes": [
+    "control freak",
+    "big brother"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin lightly freckled over a high-bridged nose, sharp bright blue eyes, strong straight brows, high cheekbones, a clean-shaven angular jaw, jet-black hair in one tight, perfectly even braid",
+   "bodyText": "hunk build: broad shoulders, a hard full chest, a narrow waist and clearly cut abs, long strong legs; fair lightly freckled skin on his bare arms and sides",
+   "heightCm": 186,
+   "clothes": "a desert envoy's outfit of white linen bands wound skintight over chest and stomach, with bare skin at both sides of the waist, a short deep-teal shoulder cape pinned with a brass disc, skintight teal breeches cross-wrapped in white cord from knee to ankle, a brass-studded belt, flat strapped sandals",
+   "clothingSubtype": "desert wrapped linen, skintight",
+   "kit": "large brass balance scales with long chains, a solid cube of ice frozen into each pan",
+   "variant": "ice-weighted balance scales",
+   "work": "Negotiation: sets a coin in one pan and waits for the beam to settle, then slides the exact share across the table with one finger",
+   "palette": [
+    [
+     "deep teal",
+     "#0f5f66"
+    ],
+    [
+     "white linen",
+     "#f1ece0"
+    ],
+    [
+     "brass",
+     "#c08f3a"
+    ]
+   ],
+   "pose": "High in mid-air, whole body clear, left knee tucked up and right leg stretched down behind, he grips the brass beam of the scales in his right hand as the two ice-filled pans fly outward on taut chains. His open left hand reaches forward for balance. Braid whipping level, brows drawn, lips pressed in stern focus.",
+   "shape": "leap",
+   "setting": "In the afternoon, in bitter cold, in the giant's heart: a black hexagonal chamber, a huge red crystal heart in golden chains, kneeling iron angels.",
+   "faces": [
+    "level, exacting look, one brow slightly raised, lips neatly closed",
+    "a warm, confident big-brother grin, chin up, braid over his shoulder",
+    "hard blue glare, nostrils flared, jaw clenched, frost on his brows",
+    "eyes bulging in horror, mouth open, braid half undone, freckles lost in a blush"
+   ]
+  },
+  {
+   "id": "westerner-man--frost-5",
+   "name": "European Ice-Ball Duelling Gunsmith",
+   "twist": "a gunsmith of perfect manners who bows to each opponent, praises his pistol, and has already frozen the powder inside it",
+   "personality": "Gracious, soft-voiced and attentive to your face; behind your back he has sold your secrets and spoiled your gun.",
+   "archetypes": [
+    "gentleman",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a European face, pale ivory skin, a narrow aquiline nose, slanting light-brown eyes, a beauty mark under the left eye, a smooth oval jaw, ash-blond hair side-parted and tied at the nape with a black ribbon",
+   "bodyText": "hunk build: square shoulders, a firm full chest, a trim waist and strong legs under plain fitted cloth; pale ivory skin at the face, throat and forearms",
+   "heightCm": 182,
+   "clothes": "a plain gunsmiths' guild uniform: a bottle-green wool waistcoat buttoned neatly to the top, a cream linen shirt with sleeves folded to the elbow, a simple knotted black neckcloth, straight buff breeches, a plain black belt with a ball pouch, polished black knee boots",
+   "clothingSubtype": "plain guild craftsman's uniform",
+   "kit": "a long walnut-stocked flintlock duelling pistol with a rime-covered barrel, a short dagger of clear ice, a small brass ball mould hanging from his belt",
+   "variant": "ice-ball duelling pistol",
+   "work": "Smithing: closes the brass mould round a trickle of water, then taps out a perfect ball of ice",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a33"
+    ],
+    [
+     "buff",
+     "#d3b483"
+    ],
+    [
+     "walnut",
+     "#5b3a24"
+    ]
+   ],
+   "pose": "Side-on in a formal duelling stance, heels nearly together and back perfectly straight, he levels the long frosted pistol at full stretch in his right hand, one finger on the trigger. His left hand is held back at his hip, gripping a short ice dagger, point down. He sights along the barrel with a small, courteous smile.",
+   "shape": "draw or aim",
+   "setting": "At noon, in drifting dust, in the quiet mold temple: paired ceramic casting halves, chalk seam marks, hollow kneeling stools.",
+   "faces": [
+    "a polite, attentive look, lips softly closed, head slightly inclined",
+    "a gracious, dazzling grin that stays a little too long",
+    "mask dropped: lip curled in contempt, light-brown eyes icy and narrow",
+    "eyebrows shot up, neckcloth askew, a strained smile, sweat at his temple"
+   ]
+  },
+  {
+   "id": "westerner-man--frost-6",
+   "name": "Roman Marrowbone Kennelmaster",
+   "twist": "a kennelmaster who fetches whatever his lady captain drops before the hounds can reach it, glows for a week at one pat on the head, and freezes the boots of any man who makes her frown to the floor",
+   "personality": "Sunny, tireless and desperate for praise; the sweetness stops dead the moment a rival stands too close to her.",
+   "archetypes": [
+    "yandere",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair warm-toned skin, a strong straight nose running from the brow, big round amber eyes, full lips, a broad jaw, short thick chestnut curls dripping wet",
+   "bodyText": "bara build: massive chest and shoulders, thick arms, sculpted hard abs, heavy thighs; fair warm-toned smooth skin, nearly all of it bare and wet with rain",
+   "heightCm": 187,
+   "clothes": "a skimpy dragonkin handler's outfit: a copper scale collar-piece lying over his shoulders and the top of his bare chest, a low belt of overlapping copper scales, very short black hide trunks, a copper scale guard on his left forearm, a woman's sky-blue silk ribbon tied round his right upper arm, black strapped sandals",
+   "clothingSubtype": "dragonkin scale harness with short hide trunks",
+   "kit": "an arm-long marrowbone club sealed in clear ice, a young spotted hound",
+   "variant": "frozen marrowbone club",
+   "work": "Animal Handling: rubs a wet hound dry against his chest, then cracks frozen marrow loose and shares it along the trough",
+   "palette": [
+    [
+     "copper",
+     "#b8632f"
+    ],
+    [
+     "sky-blue silk",
+     "#7cc4ee"
+    ],
+    [
+     "wet black",
+     "#1d1a1f"
+    ]
+   ],
+   "pose": "Trudging forward with his weight over a bent front knee, he lugs a big wet spotted hound against his bare chest, left arm hooked under its belly, its long legs dangling. His right hand drags the ice-sealed marrowbone club low beside his thigh. His arms and abs are tight with the load, his face beaming and eager for praise.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in rain, in the hound kennels: a half-circle of plum-coloured brick kennels, arched doors, a long trough, a heap of knucklebones.",
+   "faces": [
+    "bright, hopeful amber eyes, lips just parted, wet curls on his brow",
+    "a huge open beaming grin, head tilted as if for a pat",
+    "a fixed sweet smile under dead-cold, unblinking eyes, frost on his lashes",
+    "scarlet to the ears, eyes sparkling wide, mouth wobbling, curls sprung up"
+   ]
+  }
+ ],
+ "tokens": 9827,
+ "secs": 92
+}

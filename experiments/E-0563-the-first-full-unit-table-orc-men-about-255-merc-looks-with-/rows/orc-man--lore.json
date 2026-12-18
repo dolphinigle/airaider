@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 slender overdue-book collector sweeping an iron-bound codex on its chain, side swing; 2 silver-haired stone-reader taking a wax rubbing and glancing back with a secret smile, turn; 3 lounging bestiary author measuring a tiger's fang with calipers, recline or lie; 4 huge half-dressed moocher setting off a borrowed spell scroll with a roast leg in his teeth, cast or channel; 5 big tender saga-teller holding an ox skull face to face, laughing through tears, power stance. No shape repeats, and the most-used shapes (sit, kneel, lean) are avoided. With the scenery hidden: a fight, a secret, a lazy experiment, an accident, a eulogy."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--lore-1",
+   "name": "Overdue-Codex Collector",
+   "twist": "the company archivist who walks into dragon strongholds to fetch back overdue books, and settles arguments with the heaviest one he owns",
+   "personality": "Gruff, blunt and bored by wonders; grumbles the whole way there and the whole way back, and has never once come home without the book.",
+   "archetypes": [
+    "grump",
+    "jaded"
+   ],
+   "changed": "",
+   "face": "a narrow, handsome orc face with pale sage-green skin, sharp cheekbones, short neat tusks, heavy-lidded amber eyes with tired shadows under them, a permanent frown line, and long ink-black hair in a loose half-knot",
+   "bodyText": "slender adult orc build, long-limbed with a narrow waist, flat lightly cut stomach and wiry forearms; pale sage-green chest and stomach bare",
+   "heightCm": 188,
+   "clothes": "a sleeveless ink-blue archivist's long vest hanging wide open over a bare chest, low-slung fitted chalk-white linen breeches laced at the hips, a verdigris sash knotted at one side, wrapped forearms, soft black knee boots",
+   "clothingSubtype": "open-vested archivist",
+   "kit": "a thick iron-bound codex on a long iron chain, a hide scroll case at the hip, a ring of brass archive keys on the belt",
+   "variant": "chained iron codex",
+   "work": "archive keeping: checks a returned book page by page with a scowl; chains the codex back onto its shelf",
+   "palette": [
+    [
+     "ink blue",
+     "#1f2f55"
+    ],
+    [
+     "chalk white",
+     "#e9e4d6"
+    ],
+    [
+     "verdigris",
+     "#4f9a86"
+    ]
+   ],
+   "pose": "He whips the iron-bound codex round in a level sweep at the full length of its chain, both hands gripping the chain at his hip, torso twisted, front knee bent and back leg stretched long. The open vest flares behind him. His face is flat and unimpressed, one brow raised.",
+   "shape": "side swing",
+   "setting": "In the afternoon, in cold clear air, in the Dragonkin's home: a fortress carved into a volcano, black stone terraces, lava falls.",
+   "faces": [
+    "heavy-lidded flat stare, mouth set in a tired frown",
+    "a crooked, grudging grin with one tusk showing, one brow raised",
+    "brows slammed down, teeth bared, glaring hard at the viewer",
+    "eyes wide at last, jaw dropped, hair slipping out of its knot, cheeks flushed dark green"
+   ]
+  },
+  {
+   "id": "orc-man--lore-2",
+   "name": "Wax-Rubbing Stone Reader",
+   "twist": "an old master of carved stones who reads a city's secrets off its walls, and answers his apprentices' every question with a better question",
+   "personality": "Soft-spoken, amused and cryptic; lets the young ones get lost for an hour, then is quietly proud when they find the way.",
+   "archetypes": [
+    "mysterious",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a distinguished older orc face with smooth slate-grey skin, fine lines at the eyes, a straight broken-once nose, one silver-capped tusk, pale violet eyes, a trimmed silver beard and a long silver braid over one shoulder",
+   "bodyText": "mature adult orc build, broad-shouldered and firmly muscled with a solid waist, the settled strength of a fit older man; slate-grey skin showing at the throat and forearms",
+   "heightCm": 191,
+   "clothes": "a skintight oxblood doeskin tunic laced up both sides, moulded to the chest and stomach, with a deep laced neckline and sleeves pushed to the elbow, skintight dove-grey hide breeches, a narrow tool belt, tall oxblood boots",
+   "clothingSubtype": "laced second-skin hide",
+   "kit": "a sheet of thin rubbing paper, a fist-sized block of saffron wax, a belt with a horsehair brush and a small stone chisel",
+   "variant": "wax rubbing block",
+   "work": "inscription reading: brushes moss off an old carving; rubs coloured wax over paper until the pattern rises",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1f2b"
+    ],
+    [
+     "dove grey",
+     "#a9a6a1"
+    ],
+    [
+     "saffron wax",
+     "#e0a526"
+    ]
+   ],
+   "pose": "Caught mid-rub with his back three-quarters to us, he pins a sheet of paper flat on a carved standing stone with his left palm and drags the saffron wax block across it with his right. His head turns back over his shoulder, silver braid swinging, with a small knowing smile.",
+   "shape": "turn",
+   "setting": "At dusk, in thin fog, outside the Westerners' home: a walled city, a stone castle on a hill, and one standing stone carved with knotwork.",
+   "faces": [
+    "calm half-smile, pale eyes steady and knowing",
+    "a slow confident grin, silver-capped tusk gleaming, eyes crinkled",
+    "smile gone, eyes narrowed cold, jaw hard under the beard",
+    "brows shot up, lips parted, a smear of yellow wax across one flushed cheek"
+   ]
+  },
+  {
+   "id": "orc-man--lore-3",
+   "name": "Tiger-Fang Bestiary Author",
+   "twist": "a monster scholar who does all his most dangerous research lying down, and has lost two fingertips to chapter nine without putting off lunch",
+   "personality": "Unhurried and good-humoured about everything, including the animal about to bite him; only a new measurement makes his eyes burn.",
+   "archetypes": [
+    "laid-back",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a weathered, good-looking older orc face with warm olive-green skin, laugh lines, a wide jaw with blunt tusks, bright copper eyes behind small round brass spectacles, grey-streaked dark curls and salt-and-pepper stubble",
+   "bodyText": "mature adult orc build, thick-armed and deep-chested with a solid, slightly softened middle; olive-green arms bare with old bite scars, the tips of two left fingers missing",
+   "heightCm": 183,
+   "clothes": "a sleeveless peacock-teal brigandine studded with brass rivets, unbuckled at the throat to show the upper chest, one brass pauldron on the left shoulder, splinted brass vambraces, coral silk waist wrap, fitted dark breeches with brass greaves",
+   "clothingSubtype": "scholar's brigandine, one-shouldered",
+   "kit": "large brass calipers, a small blank-covered field book tucked in the waist wrap, a pouch of dried meat",
+   "variant": "brass calipers",
+   "work": "beast lore: measures fangs and claws with calipers; sketches the beast in his field book",
+   "palette": [
+    [
+     "peacock teal",
+     "#12707a"
+    ],
+    [
+     "rivet brass",
+     "#c9a04a"
+    ],
+    [
+     "coral silk",
+     "#e58d74"
+    ]
+   ],
+   "pose": "He sprawls on his side along the deck cushions, propped on his left elbow with that hand under his jaw, ankles crossed, and reaches out his right hand to close the brass calipers on the tiger's bared upper fang. His spectacles have slid down his nose, and he wears a lazy, delighted smile.",
+   "shape": "recline or lie",
+   "setting": "At noon, under a clear sky, in the gambling barge: plum silk curtains, round card tables, towers of ivory counters, floor cushions, a tiger on a gold chain.",
+   "faces": [
+    "drowsy easy look over the top of his spectacles",
+    "a broad lazy grin, copper eyes gleaming with an idea",
+    "spectacles low, brows knotted, tusks bared in a rare scowl",
+    "spectacles knocked crooked, eyes huge, curls on end, a delighted gasp"
+   ]
+  },
+  {
+   "id": "orc-man--lore-4",
+   "name": "Borrowed-Scroll Tester",
+   "twist": "a lore-man who owns nothing, not even his glove, and finds out what a forbidden scroll does by setting it off beside the bed he borrowed",
+   "personality": "Shameless, cheerful and explosive; eats your supper, reads your sealed scroll, and is laughing before the smoke clears.",
+   "archetypes": [
+    "freeloader",
+    "loose cannon"
+   ],
+   "changed": "",
+   "face": "a broad, roguish orc face with deep moss-green skin, a thick neck, big upcurved tusks, wild bright yellow eyes, singed eyebrows, a bushy russet beard and a messy russet mane",
+   "bodyText": "bear adult orc build, huge and heavy, with thick arms, a wide heavy chest and a big solid belly; moss-green chest, belly and thighs mostly bare",
+   "heightCm": 195,
+   "clothes": "a short lime-green wrapped hip-cloth slung under the belly and baring both thighs, a too-small wine-velvet officer's half-cape tied across a bare chest, one mismatched tan glove, a wide tan hide belt, loose unlaced boots",
+   "clothingSubtype": "skimpy borrowed finery",
+   "kit": "an unrolled spell scroll painted with spirals, a roast mutton leg, a belt hung with three more sealed scroll tubes",
+   "variant": "spell scroll",
+   "work": "scroll testing: cracks the wax seal with his thumb; unrolls the scroll at arm's length and tries it",
+   "palette": [
+    [
+     "lime green",
+     "#9fc23c"
+    ],
+    [
+     "wine velvet",
+     "#7d2148"
+    ],
+    [
+     "tan hide",
+     "#c79a66"
+    ]
+   ],
+   "pose": "Feet wide and belly forward, he holds the unrolled scroll out in his gloved left hand while a twisting plume of green fire bursts up from his bare right palm. The blast blows his beard and half-cape back. A roast mutton leg is clamped in his teeth, and his yellow eyes are wild with glee.",
+   "shape": "cast or channel",
+   "setting": "At night by lamplight, with fog at the doorway, in the barracks vault: low grey barrel vault, iron cots in two rows, folded red blankets.",
+   "faces": [
+    "easy shameless look, crumbs in his beard, one brow up",
+    "a huge tusky grin, yellow eyes blazing with mischief",
+    "beard bristling, teeth clenched, a wild furious glare",
+    "face smudged with soot, beard tip smoking, eyes round, mouth a small startled circle"
+   ]
+  },
+  {
+   "id": "orc-man--lore-5",
+   "name": "Ox-Skull Saga Teller",
+   "twist": "the company's saga-keeper, who knots a life story for every ox that goes in the pot, weeps through the telling, and then serves everyone seconds",
+   "personality": "Warm and generous to a fault, every feeling enormous; sobs, laughs and hugs within one verse, and has fixed your boots before you asked.",
+   "archetypes": [
+    "mood swinger",
+    "nice guy"
+   ],
+   "changed": "",
+   "face": "a big, gentle orc face with blue-grey skin, round cheeks, a wide flat nose, short rounded tusks, large wet sea-blue eyes, a full black beard in two braids and a shaved head",
+   "bodyText": "bear adult orc build, towering and thick, with massive shoulders, heavy arms and a broad solid belly, all clear under close-fitting cloth; blue-grey hands, neck and head bare",
+   "heightCm": 198,
+   "clothes": "a snug cobalt quilted wool jerkin, high-collared and laced down the front, stretched close over the chest and belly, with fitted cobalt sleeves, close-cut brown wool breeches, a wide butter-yellow knotted sash, fur-topped brown boots",
+   "clothingSubtype": "fitted quilted winter wool",
+   "kit": "a boiled white ox skull, a long bundle of knotted butter-yellow memory cords looped at the sash",
+   "variant": "knotted memory cords",
+   "work": "saga keeping: ties a new knot for each deed; runs the cords through his fingers while he recites",
+   "palette": [
+    [
+     "cobalt wool",
+     "#2f5fae"
+    ],
+    [
+     "peat brown",
+     "#5e3d2a"
+    ],
+    [
+     "butter yellow",
+     "#f2dc9a"
+    ]
+   ],
+   "pose": "He stands planted with feet apart, rain running down his shaved head, and holds a white ox skull up at eye level in his right hand, face to face with it. His left hand presses flat over his heart. Tears streak his round cheeks even as a wide, tender laugh breaks across his face.",
+   "shape": "power stance",
+   "setting": "In the morning, in a rainstorm, in the broth bones: a yard heaped with white ox bones, a cauldron on three mammoth tusks, a fence of shoulder blades.",
+   "faces": [
+    "soft kind gaze, eyes a little wet, a gentle smile",
+    "a beaming grin, cheeks round, braided beard lifted",
+    "tears still on his cheeks, brows crushed down, roaring with tusks bared",
+    "lip trembling, eyes huge and brimming, cheeks flushed deep blue"
+   ]
+  }
+ ],
+ "tokens": 6885,
+ "secs": 62
+}

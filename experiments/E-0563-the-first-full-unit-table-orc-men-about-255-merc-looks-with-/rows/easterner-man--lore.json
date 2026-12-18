@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 rogue perched on a crane beam, bare-chested, biting a peach over a stolen novel (sit); 2 near-naked penitent dragging a coffin heaped with rescued books (haul carry or drag); 3 armoured historian with a great bronze seal raised in both hands over an open book (overhead); 4 bundled grump sighting along a bronze ruler at arm's length, red brush by his ear (draw or aim); 5 flirt down on one knee in the snow, a small bat hanging from his finger (kneel or crouch). No shape repeats, none is near its cap, and no tool or picture repeats the other lore looks. With the scenery hidden they still read as a thief's snack, a penance, a verdict, an inspection and a flirtation."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--lore-1",
+   "name": "Chinese Last-Chapter Book Thief",
+   "twist": "a charming library burglar hunting the lost final chapter of one romance novel, who returns every other book he steals with a polite review tucked inside",
+   "personality": "Sly, warm and quick-fingered; will talk about anything for a minute and about the missing chapter for a week.",
+   "archetypes": [
+    "rogue",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a Chinese face, warm ivory skin, single-lidded fox-sharp dark eyes, a straight nose, a small mole under the left eye, a crooked smile, long black hair in a loose half-knot with strands across the cheek",
+   "bodyText": "a short, broad bara build, thick pecs, heavy round shoulders and sculpted abs, warm ivory skin bare from throat to hips",
+   "heightCm": 173,
+   "clothes": "a sheer coral silk gauze robe, open all the way down and slipped off both shoulders to the elbows, over a bare chest; low-slung celadon silk trousers slit up the outer thighs and tied at the ankles; a braided brass-beaded cord round the hips; soft black cloth shoes",
+   "clothingSubtype": "undone silk robe, rakish scholar",
+   "kit": "a worn thread-bound novel with a blue paper cover, a ripe peach, a ring of slim brass lockpicks on the hip cord",
+   "variant": "stolen thread-bound novel",
+   "work": "Lore: hunts down lost books in the archive; slides a volume off the shelf with two fingers, then flicks through to its last page",
+   "palette": [
+    [
+     "coral gauze",
+     "#e2674c"
+    ],
+    [
+     "celadon silk",
+     "#b4d6c0"
+    ],
+    [
+     "old brass",
+     "#b08a35"
+    ]
+   ],
+   "pose": "He sits sideways on a thick beam, one knee drawn up and the other leg dangling, the open novel propped against his raised thigh under his left hand. His right hand holds a bitten peach at his lips, juice on his chin. His bare torso curls over the page, and his eyes lift from it with a caught, crooked smile.",
+   "shape": "sit",
+   "setting": "In the afternoon, clear, at the sally crane: a huge timber treadwheel crane on a cliff-edge platform, wicker basket over empty air, clouds drifting beneath the jib.",
+   "faces": [
+    "a lazy half-smile, one brow slightly raised, eyes sharp on the viewer",
+    "a broad crooked grin, chin tipped up, eyes narrowed with mischief",
+    "jaw set, brows low, a cold flat stare with the smile gone",
+    "eyes wide, mouth open, cheeks red, hair fallen over his nose"
+   ]
+  },
+  {
+   "id": "easterner-man--lore-2",
+   "name": "Japanese Coffin-Hauling Book Rescuer",
+   "twist": "a former temple guard who once burned a library on orders, and now drags books out of ruins by the coffin-load, sure that every one of them will forgive him",
+   "personality": "Gentle, hopeful and tireless; thanks each book aloud and goes quiet near any fire.",
+   "archetypes": [
+    "idealist",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a Japanese face, light golden skin, soft dark-brown eyes with a tired crease beneath, thick straight brows, a strong square jaw, a faint burn scar along the right jawline, short tousled black hair under a twisted white headband",
+   "bodyText": "a hunk build, wide shoulders, firm chest, defined abs and powerful thighs, light golden skin bare almost everywhere, old pale burn scars over both forearms",
+   "heightCm": 180,
+   "clothes": "a snug unbleached white fundoshi, a cropped sleeveless indigo happi jacket hanging open over a bare chest, a thick straw rope belt, indigo shin wraps, straw sandals; hips and thighs bare",
+   "clothingSubtype": "festival bearer in fundoshi and open happi",
+   "kit": "a lidless black wooden coffin heaped with old books, a thick straw hauling rope tied to its front handle",
+   "variant": "book-filled coffin",
+   "work": "Lore: saves and mends damaged books in the archive; brushes ash from a cover with his palm, then presses a loose page flat",
+   "palette": [
+    [
+     "festival indigo",
+     "#2c4286"
+    ],
+    [
+     "unbleached white",
+     "#eee6d3"
+    ],
+    [
+     "rice straw",
+     "#c99c48"
+    ]
+   ],
+   "pose": "Striding toward us and bent deep into the load, he drags the book-heaped coffin behind him by the straw rope stretched tight across his bare chest. Both fists grip the rope beside his ribs, the front thigh bulges under his weight, and the back foot pushes off its toes. Dust streaks his sweating skin, and he smiles hopefully through clenched teeth.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, dusty, in the desecrated cathedral: a broken altar, saints' faces scratched out, tall black banners, blood-red candles.",
+   "faces": [
+    "a soft, tired calm, lips closed, kind steady eyes",
+    "a bright open grin, dust on his cheeks, eyes shining",
+    "brows drawn hard together, jaw clenched, eyes wet and burning",
+    "eyes huge, mouth a wobbling line, headband slipped over one brow, cheeks pink"
+   ]
+  },
+  {
+   "id": "easterner-man--lore-3",
+   "name": "Korean Pardon-Begging Name Striker",
+   "twist": "a flawlessly polite armoured historian who begs each liar's pardon, then stamps his name out of the company's history for ever",
+   "personality": "Gracious, immaculate and merciless; has never raised his voice or doubted a verdict.",
+   "archetypes": [
+    "knight templar",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a Korean face, fair cool-toned skin, long single-lidded grey-brown eyes, a high-bridged nose, sharp cheekbones, a thin neat moustache and chin beard, black hair pulled into a smooth topknot with a silver pin",
+   "bodyText": "a tall bara build, massive pecs and arms, a thick neck and hard sculpted abs, fair cool-toned skin bare at the midriff and upper arms",
+   "heightCm": 183,
+   "clothes": "a cropped cuirass of violet-black lacquered lamellar ending above bare abs, broad verdigris-bronze shoulder guards shaped as lion heads, matching bronze forearm guards, a split skirt of lamellar plates over fitted black trousers, a wide rust-red silk waist cord, black felt boots",
+   "clothingSubtype": "cropped lamellar, court officer",
+   "kit": "a forearm-long bronze seal with a lion-shaped handle and a flat ink-wet base, a thick open chronicle on a low wooden block",
+   "variant": "great bronze seal",
+   "work": "Lore: keeps the company's chronicle in the archive; runs one finger down a page, then presses the seal flat and leans on it",
+   "palette": [
+    [
+     "violet-black lacquer",
+     "#2d1f40"
+    ],
+    [
+     "verdigris bronze",
+     "#3f9580"
+    ],
+    [
+     "rust silk",
+     "#a8482a"
+    ]
+   ],
+   "pose": "Feet planted wide before the open chronicle on its low block, he holds the great bronze seal high above his head, both hands locked round its lion handle, elbows bent and bare abs drawn tight. Black ink runs from its flat base down one forearm guard. His chin dips courteously, and he gives a small, regretful, perfectly calm smile.",
+   "shape": "overhead",
+   "setting": "At dawn, in the cold, in the ink works: a black-stained stone vault, fat glass jars of violet, green and rust ink, baskets of oak galls, candles, one long black puddle.",
+   "faces": [
+    "composed and courteous, chin level, cool steady eyes",
+    "a refined, confident smile with a glint of teeth, one brow lifted",
+    "an icy glare from under lowered brows, nostrils flared, lips pressed thin",
+    "eyes round, mouth ajar, a splash of ink across his nose, topknot coming loose"
+   ]
+  },
+  {
+   "id": "easterner-man--lore-4",
+   "name": "Chinese Ritual-Circle Proofreader",
+   "twist": "a sour scholar hired to inspect forbidden ritual circles, who has corrected ninety of them in red ink and complains that no cultist alive can draw a straight line",
+   "personality": "Curt, exact and permanently annoyed; grumbles through every job and has never left one unfinished.",
+   "archetypes": [
+    "grump",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a Chinese face, pale skin reddened by cold at the nose and cheekbones, narrow dark eyes, a long thin nose, hollow cheeks, deep frown lines between fine brows, small round brass spectacles, long black hair in a tight low tail",
+   "bodyText": "a tall slender build, narrow waist, long limbs and fine long-fingered hands, pale skin showing only at the face, neck and hands",
+   "heightCm": 183,
+   "clothes": "a plain ash-brown quilted cotton robe with a crossed collar, belted close at a narrow waist and reaching mid-shin, a thick moss-green wool scarf wound twice, sleeves tied back with cord, plain dark trousers, padded cloth boots",
+   "clothingSubtype": "plain winter scholar's robe",
+   "kit": "a long bronze sighting ruler, a brush wet with vermilion ink, a small ink pot hanging from the belt, brass spectacles",
+   "variant": "bronze sighting ruler",
+   "work": "Lore: checks copied spells and charts for errors in the archive; lays the ruler along a line, then strikes it through in red",
+   "palette": [
+    [
+     "ash-brown cotton",
+     "#786b5a"
+    ],
+    [
+     "vermilion ink",
+     "#d0331d"
+    ],
+    [
+     "moss wool",
+     "#4d6136"
+    ]
+   ],
+   "pose": "Standing side-on with his feet set apart, he holds the bronze ruler out level at the full length of his left arm and sights along it, one eye narrowed behind his spectacles. His right hand is drawn back beside his ear, holding the red-wet brush like an arrow at full draw. Snow dusts his scarf, and his mouth twists in disgust.",
+   "shape": "draw or aim",
+   "setting": "At night by candlelight, in snowfall, at the standing stones: tall old stones in dark woods, rings of candles, a ritual circle, robed effigies, a stone altar.",
+   "faces": [
+    "a flat, unimpressed stare over his spectacles, mouth turned down",
+    "a rare smug grin, one corner of the mouth high, spectacles gleaming",
+    "a fierce scowl, teeth bared, deep furrows between the brows",
+    "spectacles knocked crooked, eyes bulging, mouth open, whole face scarlet"
+   ]
+  },
+  {
+   "id": "easterner-man--lore-5",
+   "name": "Chinese Monster-Romance Collector",
+   "twist": "a sunny scholar of monsters' love stories who flirts with every witness, bats included, and believes there is no creature alive that has not once been kissed",
+   "personality": "Affectionate, shameless and easy to like; compliments everyone in the room and means all of it.",
+   "archetypes": [
+    "deredere",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a Chinese face, sun-warmed light tan skin, bright double-lidded brown eyes with thick lashes, full lips, deep dimples, a broad straight nose, wavy chin-length dark-brown hair tucked behind one ear with a gold hoop",
+   "bodyText": "a hunk build, broad chest, trim waist and strong thighs clearly shaped under close-fitting cloth, light tan skin at the face, throat and hands",
+   "heightCm": 181,
+   "clothes": "a marigold quilted silk jacket in a desert-court cut, high-collared and long-sleeved, buttoned tight across the chest and ending at the hip, a magenta sash wound snugly round the waist, close-fitted peacock-blue cotton trousers gathered at the ankles, curled-toe embroidered boots",
+   "clothingSubtype": "fitted desert-court silks",
+   "kit": "a narrow palm-leaf book tied with magenta cord, a small tame brown bat, a split fig",
+   "variant": "palm-leaf love book",
+   "work": "Lore: gathers and binds creature tales for the archive; threads a cord through the palm leaves, then pulls the knot snug",
+   "palette": [
+    [
+     "marigold silk",
+     "#eda51f"
+    ],
+    [
+     "magenta sash",
+     "#b01f63"
+    ],
+    [
+     "peacock cotton",
+     "#0e727c"
+    ]
+   ],
+   "pose": "Down on one knee in fresh snow, he holds his right hand up beside his cheek with a small brown bat hanging upside down from his crooked finger, half a fig in its claws. His left hand presses the palm-leaf book flat over his heart. Snowflakes catch in his wavy hair, and he gives us a dimpled, shameless smile from under his lashes.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in snowfall, in the black woods: an old timber hunting lodge among dark trees, black banners, blood-red candles on the porch.",
+   "faces": [
+    "a relaxed, friendly smile, warm eyes, head slightly tilted",
+    "a huge dimpled grin with one brow cocked, openly flirting",
+    "smile gone, brows low, lips pressed tight, a hot protective glare",
+    "blushing to the ears, eyes wide, lips parted, hair sticking up on one side"
+   ]
+  }
+ ],
+ "tokens": 7803,
+ "secs": 71
+}

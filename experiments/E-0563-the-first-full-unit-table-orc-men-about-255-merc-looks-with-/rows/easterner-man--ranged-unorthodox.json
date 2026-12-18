@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--ranged-unorthodox-1",
+   "name": "Korean Three-Stone Bolas Lecturer",
+   "twist": "a scarred old beast-catcher who announces which leg his bolas will wrap, explains why to the recruits behind him, and is insufferable because the bolas always agree",
+   "personality": "Dry, patient and endlessly correcting; hard on novices, and secretly proud when one of them corrects him.",
+   "archetypes": [
+    "old hand",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a Korean face, warm tan skin, broad high cheekbones, single-lidded dark eyes with crow's-feet, a once-broken nose, a short black chin beard, long black hair in one thick braid with shaved sides",
+   "bodyText": "a hunk's build: wide shoulders, full chest, defined abs and strong thighs, smooth warm tan skin with old rope scars across the forearms; chest, stomach and outer thighs bare",
+   "heightCm": 177,
+   "clothes": "an orcish harness of two wide ochre hide straps crossing the bare chest at a carved bone ring, one boar-hide shoulder guard, a low hide war-belt over a moss-green split hide kilt open to the hip on both sides with short dark breeches beneath, fur-topped hide boots",
+   "clothingSubtype": "orcish hunter's harness and split kilt",
+   "kit": "bolas of three grooved river stones on braided hide cords, a second set of bolas looped on the belt, a small bundle of carved bone lore-tallies at the hip",
+   "variant": "three-stone bolas",
+   "work": "Lore: sorts old beast bones into a skeleton on a table, then taps the joint a recruit has put in wrong",
+   "palette": [
+    [
+     "hide ochre",
+     "#b9772f"
+    ],
+    [
+     "moss green",
+     "#4c5a2e"
+    ],
+    [
+     "carved bone",
+     "#e3d6b4"
+    ]
+   ],
+   "pose": "Weight driven onto his bent front leg, back heel lifted, he has just let the bolas go: his right arm reaches forward with fingers open, the three stones spreading into a wide star an arm's length ahead. His left hand points one finger down at knee height. One eyebrow is raised, his mouth open mid-lecture.",
+   "shape": "throw or toss",
+   "setting": "At noon, in gloom, in the thrall mines: rough-hewn tunnels, deserted posts, empty armour, threads of dark light.",
+   "faces": [
+    "level, appraising look, one eyebrow slightly raised, lips pressed in mild doubt",
+    "a broad, knowing grin with crow's-feet deep, chin lifted, plainly proven right",
+    "brows hard down, jaw set, teeth bared on a sharp correction",
+    "eyes wide, mouth hanging open, cheeks reddening, caught out in a mistake"
+   ]
+  },
+  {
+   "id": "easterner-man--ranged-unorthodox-2",
+   "name": "Chinese Flame-Spitting Liquor Miser",
+   "twist": "a merry drunk of a camp cook who breathes burning liquor over his enemies, and mourns every mouthful because he paid for it and did not get to swallow it",
+   "personality": "Rosy, rumpled and generous with jokes only; counts every cup poured and forgives any sin except spilling.",
+   "archetypes": [
+    "drunkard",
+    "miser"
+   ],
+   "changed": "",
+   "face": "a Chinese face, light golden skin flushed pink across the nose, a square jaw, thick straight brows, narrow laughing eyes, a small mole under the lip, messy black hair falling out of a loose topknot",
+   "bodyText": "a bara build: huge rounded chest, massive arms, thick thighs and sharply sculpted abs, smooth light golden skin; almost all of it bare",
+   "heightCm": 180,
+   "clothes": "a tiny open vermilion silk vest that stops at the ribs, a snug black silk loincloth tied low on the hips with a jade-green cord, bare thighs, black cloth wraps from wrist to elbow, straw sandals with ankle ties",
+   "clothingSubtype": "tavern cook's cropped vest and loincloth",
+   "kit": "a big glazed jade-green liquor jar on a rope handle, a short pitch torch, a small purse tied shut with five knots at the hip",
+   "variant": "fire-breathed liquor",
+   "work": "Cooking: tips a thimble of liquor into a flaming wok, then tosses the meat and licks the thimble clean",
+   "palette": [
+    [
+     "vermilion silk",
+     "#d2381f"
+    ],
+    [
+     "jar jade green",
+     "#3f9a78"
+    ],
+    [
+     "soot black",
+     "#1d1a1c"
+    ]
+   ],
+   "pose": "Feet planted wide, hips forward and chest thrown out, he blows a long roaring plume of fire from pursed lips across the short torch held out in his left hand. His right arm hugs the liquor jar protectively against his ribs. His cheeks are puffed and flushed, his brows pinched in sorrow.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in clear weather, in the main gate: iron-strapped oak doors, a stone arch, a huge wooden bar, cart ruts in the mud.",
+   "faces": [
+    "sleepy half-lidded eyes, flushed nose, a faint lopsided smile",
+    "a huge rosy grin, one brow cocked, loose hair across his forehead",
+    "eyes narrowed to slits, flushed cheeks, lips tight with outrage over a spilled cup",
+    "eyes bulging, cheeks puffed full, a dribble of liquor on his chin"
+   ]
+  },
+  {
+   "id": "easterner-man--ranged-unorthodox-3",
+   "name": "Japanese Lime-Egg Recluse",
+   "twist": "a loner who speaks to almost nobody, answers each slight with exactly one eggshell of blinding lime, and answers each kindness by leaving a dozen real eggs at the door",
+   "personality": "Awkward, watchful and painfully fair; blushes at a greeting, never forgets an insult, and hopes nobody learns who leaves the eggs.",
+   "archetypes": [
+    "recluse",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a Japanese face, pale cool skin, a long straight nose, deep-set single-lidded grey-brown eyes with shadows beneath, a narrow chin, straight black hair hanging over one eye to the jaw",
+   "bodyText": "a tall hunk's build: broad shoulders, firm chest and narrow waist clearly shaped under close-fitted wool, strong legs; pale cool skin showing only at the face and throat",
+   "heightCm": 184,
+   "clothes": "a western gothic doublet of dark plum wool cut tight to the chest and waist, with a stiff high collar standing to the jaw and a long row of small pewter buttons, close-fitted charcoal breeches, tall black boots, long chalk-dusted grey gloves",
+   "clothingSubtype": "gothic high-collared fitted doublet",
+   "kit": "hollow white eggshells filled with lime and sealed with wax, a small brass funnel, a padded wooden egg box on a hip strap",
+   "variant": "blinding lime eggs",
+   "work": "Intimidation: sets one white egg upright on the table before a liar, then rolls it slowly towards him with a gloved fingertip",
+   "palette": [
+    [
+     "dark plum",
+     "#4b2644"
+    ],
+    [
+     "chalk white",
+     "#efece4"
+    ],
+    [
+     "funnel brass",
+     "#b08a3c"
+    ]
+   ],
+   "pose": "Standing with his back mostly to us and shoulders hunched over his task, he twists round at the waist to look over his high collar, startled. His left hand cups a white eggshell close to his chest; his right tips the little brass funnel into it, a thin stream of white powder falling. A blush crosses his nose.",
+   "shape": "turn",
+   "setting": "In the afternoon, in cold air, in the lime burners: squat stone kilns in a chalk cliff, white smoke, glowing vents, powder-dusted barrows.",
+   "faces": [
+    "guarded stare over the high collar, hair across one eye, lips closed",
+    "a small crooked grin, unexpectedly sure of himself, eyes bright beneath the fringe",
+    "chin lowered behind the collar, a cold unblinking glare, mouth a thin line",
+    "bright red to the ears, eyes wide, mouth wobbling, white powder on his nose"
+   ]
+  },
+  {
+   "id": "easterner-man--ranged-unorthodox-4",
+   "name": "Japanese Say-Please Net Caster",
+   "twist": "a beast-catcher who grumbles that he alone can net the company's runaway animals, nets a passing officer now and then to prove it, and will not untangle him without a please",
+   "personality": "Smug, sarcastic and forever complaining; turns up first whenever an animal or a friend is truly lost.",
+   "archetypes": [
+    "smug tease",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Japanese face, sun-browned skin, a strong blunt jaw, thick angled brows, heavy-lidded amber-brown eyes, a nick through the left eyebrow, short spiky black hair tied back with an orange cord",
+   "bodyText": "a bara build: enormous shoulders and chest, heavy arms, thick legs and carved abs, sun-browned skin; bare upper arms and a bare strip of abs below the breastplate",
+   "heightCm": 178,
+   "clothes": "wolfkin war gear: a short breastplate of blue-grey iron scales laced with orange cord, a thick silver-grey fur mantle across the shoulders, scale thigh guards over dark fitted hide trousers, iron-plated bracers, fur-trimmed boots strung with carved fangs",
+   "clothingSubtype": "cropped scale armour with wolfkin furs",
+   "kit": "a round casting net of dark knotted cord edged with lead weights, a coiled hand-line at the belt, a strip of dried meat",
+   "variant": "weighted casting net",
+   "work": "Animal Handling: lowers a net softly over a bolting goat, then scratches its ears while he works the cords free",
+   "palette": [
+    [
+     "iron blue-grey",
+     "#54677d"
+    ],
+    [
+     "wolf silver",
+     "#b9bcc0"
+    ],
+    [
+     "cord orange",
+     "#e2762b"
+    ]
+   ],
+   "pose": "He leans back with both elbows propped behind him on a chest-high ledge, ankles crossed, hips slouched forward. The weighted net hangs in heavy folds from his left forearm. His right hand holds a strip of dried meat at the corner of his mouth, caught between his teeth. Head tilted, he smirks with one brow up.",
+   "shape": "lean",
+   "setting": "At night, by lamplight, in clear weather, in the executioner's square: wet black cobbles, a high granite scaffold, a notched block, shuttered windows.",
+   "faces": [
+    "heavy-lidded, bored look, mouth pulled slightly to one side",
+    "a smug, toothy grin, head tilted, one brow raised",
+    "scowling deeply, nicked brow drawn down, lip curled over a clenched tooth",
+    "smirk collapsed, eyes round, blushing hard, fur mantle bristling round his neck"
+   ]
+  },
+  {
+   "id": "easterner-man--ranged-unorthodox-5",
+   "name": "Chinese Warm-Brick Tough",
+   "twist": "a mine-town brawler who tried every weapon in the armoury, decided a thrown brick beat them all, and heats the same bricks at night to slip into his crew's bedrolls",
+   "personality": "Cocky, loud and uncomplicated; picks fights over any word against his crew, and is easily led by anyone who feeds him.",
+   "archetypes": [
+    "delinquent",
+    "dumb muscle"
+   ],
+   "changed": "",
+   "face": "a Chinese face, wind-reddened fair skin, a snub nose with a scar across the bridge, a wide mouth, bold upturned dark eyes, one chipped tooth, rough-cropped black hair with a long thin tail at the nape",
+   "bodyText": "a lean build: wiry, long-armed and hard-muscled without bulk, a young man's rangy frame; wind-reddened fair skin showing at the face, throat and scraped knuckles",
+   "heightCm": 173,
+   "clothes": "a thick mustard-yellow Nordic wool tunic with a plain woven border, its sleeves pushed to the elbow, a sheepskin jerkin hanging open over it, loose brown wool trousers bound with cord from ankle to knee, heavy felt-lined boots, a rough knitted grey scarf",
+   "clothingSubtype": "plain northern miner's wool",
+   "kit": "red clay bricks in a wooden back-hod with rope straps, one brick wrapped in a scrap of grey blanket",
+   "variant": "thrown clay bricks",
+   "work": "Mining: wedges a crowbar into a cracked seam, then heaves his whole weight back until the slab drops",
+   "palette": [
+    [
+     "mustard wool",
+     "#d0a02c"
+    ],
+    [
+     "brick red",
+     "#9c4230"
+    ],
+    [
+     "sheepskin cream",
+     "#d9ccb0"
+    ]
+   ],
+   "pose": "He sits slumped low with one leg stretched out and the other knee drawn up, the brick-filled hod resting beside his hip. His left arm hugs a blanket-wrapped brick to his chest, his chin tucked on top of it. His right hand balances a bare red brick on his raised knee. He grins sleepily, chipped tooth showing.",
+   "shape": "sit",
+   "setting": "In the morning, in blowing snow dust, in the avalanche burial chairs: rough timber seats, snow shovels, ice-packed stretchers, red prayer ties.",
+   "faces": [
+    "chin up, flat challenging stare, lips slightly parted over the chipped tooth",
+    "a wide, cocky, chip-toothed grin, scarred nose wrinkled",
+    "forehead thrust forward, teeth gritted, brows jammed together, spoiling for a fight",
+    "jaw dropped, eyes blank and round, scarf slipping, utterly lost"
+   ]
+  },
+  {
+   "id": "easterner-man--ranged-unorthodox-6",
+   "name": "Korean Iron-Ball Polo Heir",
+   "twist": "a great house's heir who has never heard the word no, buys gifts for the whole company without asking, and drives iron balls at bandits in the honest belief that they have joined his game",
+   "personality": "Sunny, lavish and tireless; solves everyone's troubles with his purse or his legs, and is baffled when anyone refuses.",
+   "archetypes": [
+    "nice guy",
+    "spoiled rich"
+   ],
+   "changed": "",
+   "face": "a Korean face, clear fair skin, a smooth oval jaw, soft full lips, bright double-lidded brown eyes, a beauty mark high on one cheek, glossy chestnut-black hair in a high ponytail with a gold clasp",
+   "bodyText": "a lean athlete's build: long legs, trim waist, tight defined muscle and light shoulders; clear fair skin showing at the throat, collarbones and forearms",
+   "heightCm": 180,
+   "clothes": "a catkin cavalry officer's short turquoise silk jacket with gold frogging, worn open at the throat with sleeves turned back, a cream sash wound tight at the waist and hung with tiny gold bells, close-cut cream riding breeches, tall tan boots with curled toes",
+   "clothingSubtype": "catkin cavalry officer's silks",
+   "kit": "a long wooden ball-stick with a curved, spoon-shaped head bound in gold wire, a netted bag of fist-sized iron balls at the hip",
+   "variant": "ball-stick and iron balls",
+   "work": "Athletics: sprints the length of the yard with a recruit's pack on his back, then vaults the rail and hands it over",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1f9fa6"
+    ],
+    [
+     "frogging gold",
+     "#e0b13a"
+    ],
+    [
+     "riding cream",
+     "#f1e6cc"
+    ]
+   ],
+   "pose": "Deep in a sideways stance, front knee bent low and back leg stretched long, he sweeps the ball-stick just above the ground with both hands, its curved head meeting an iron ball at the instant of the strike. His torso coils through the blow, ponytail and sash bells flung outward. He beams, eyes bright with delight.",
+   "shape": "side swing",
+   "setting": "At dusk, in gloom, in the robbed crypt: carved royal tombs, canvas lean-tos, loot piles, a cookfire.",
+   "faces": [
+    "open, pleasant gaze, soft lips at rest, ponytail over one shoulder",
+    "a dazzling, generous grin, chin high, gold clasp gleaming",
+    "brows drawn, eyes hard, lips pressed tight in wounded pride",
+    "blinking in disbelief, mouth a small round o, pink-cheeked, having just been told no"
+   ]
+  }
+ ],
+ "tokens": 9509,
+ "secs": 87
+}

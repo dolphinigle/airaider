@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 scarred gibbon-fighter hanging one-armed from a post top, raking with the other claw (leap); 2 lanky bat recruit in slashed halberdier dress, yawning fangs on watch (lean); 3 sunny raccoon-dog herbalist snapping arrows on crossed forearms (brace or block); 4 bare-chested spider noble pulling silk thread taut from a torn cloak (draw or aim); 5 gilded pheasant in mountain-scale armour, low spinning spur sweep (side swing); 6 near-naked porcupine scholar hunched over a scroll with a dried apricot (sit). No shape repeats, overhead is avoided, no beast repeats the job's other tables, and without the scenery they read as a climb-strike, a doze, a block, a stitch, a sweep and a sulk."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--melee-natural-or-beast-1",
+   "name": "Chinese Papercut Gibbon Fusser",
+   "twist": "a scarred, glaring post-fighter who buttons every recruit's collar and scolds them into second helpings, and hides the tiny paper rabbits he cuts for them inside his hat",
+   "personality": "gruff, watchful and endlessly fussing; melts at small animals and denies it with a scowl",
+   "archetypes": [
+    "team mom/dad",
+    "scary softie"
+   ],
+   "changed": "",
+   "face": "a Chinese face with fair, wind-reddened skin, narrow single-lidded dark eyes, a long straight nose and a pale scar running from brow to jaw, shaggy black hair tied at the nape under a round fur-brimmed wool hat",
+   "bodyText": "slender build, long-limbed and wiry, with very long arms and narrow hips, fair skin showing only at the face, neck and fingers",
+   "heightCm": 178,
+   "clothes": "a thick oatmeal wool Nordic tunic to the thigh, belted snug at a narrow waist, a short rust-orange felted vest with plain horn toggles, spruce-green wool trousers bound from ankle to knee in cloth wraps, soft fur-lined boots",
+   "clothingSubtype": "plain Nordic winter wool",
+   "kit": "a pair of hide climbing gloves with hooked iron claws at the fingertips; his gibbon beast form, a huge long-armed grey gibbon with a white-ringed face",
+   "variant": "gibbon beast form, hooked climbing gloves",
+   "work": "Artistry: cuts paper window charms for the barracks; snips a folded red sheet with small shears, then shakes it open into a ring of rabbits",
+   "palette": [
+    [
+     "rust orange",
+     "#b4552d"
+    ],
+    [
+     "oatmeal",
+     "#d8c9a6"
+    ],
+    [
+     "spruce green",
+     "#2f4a43"
+    ]
+   ],
+   "pose": "Hanging in mid-air by his left hand from the top of a post, knees tucked, body swung far out, his long right arm raking down and tearing pale strips from a second post with iron claws. He glares, teeth bared. Behind him his huge grey gibbon swings in the same reach.",
+   "shape": "leap",
+   "setting": "At night by firelight, in a snowstorm, in the snow circle: trampled snow terrace, black standing posts, a half-frozen waterfall, a huge icicle-rimmed bronze gong.",
+   "faces": [
+    "a heavy level glare under the fur brim, mouth set in a worried line",
+    "a crooked, confident grin that pulls his scar upward, eyes warm",
+    "brows crushed together, teeth bared in a scolding snarl",
+    "eyes wide and cheeks scarlet, mouth open in denial, a paper rabbit slipping out from under his hat"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-natural-or-beast-2",
+   "name": "Chinese Yawning Bat Sentry",
+   "twist": "a raw recruit who volunteers for every night watch to prove himself, dozes off on his feet at each one, and has still never lost a post, because intruders flee the first time he yawns",
+   "personality": "sweet, eager and hopelessly sleepy; apologises mid-yawn and always signs up again",
+   "archetypes": [
+    "nemuidere",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a Chinese face of a young adult man with pale ivory skin, heavy-lidded dark eyes with faint shadows beneath, a small straight nose, a soft full lower lip and two long white fangs, tousled chin-length black hair",
+   "bodyText": "slender build, tall and lanky with a long neck, narrow waist and long legs, pale ivory skin at the throat and collarbones",
+   "heightCm": 184,
+   "clothes": "a Western halberdier's fitted doublet in mustard and dark plum stripes, its puffed sleeves slashed over dove-grey linen, the collar unbuttoned at the throat, close-fitted striped hose, knee-high black hide boots, a wide plum beret with one drooping grey feather",
+   "clothingSubtype": "slashed halberdier's uniform",
+   "kit": "black hide gauntlets with long curved bat claws; his bat beast form, a giant dark-furred fruit bat with broad folded wings",
+   "variant": "bat beast form, curved claw gauntlets",
+   "work": "Intimidation: frightens prisoners into talking; leans in close over the table, then yawns slowly until every fang shows",
+   "palette": [
+    [
+     "mustard",
+     "#c9a227"
+    ],
+    [
+     "dark plum",
+     "#3d2440"
+    ],
+    [
+     "dove grey",
+     "#9a9aa6"
+    ]
+   ],
+   "pose": "Slumped sideways with his left shoulder and temple propped against a thick root, long legs crossed at the ankle, caught in an enormous yawn that bares both fangs. His right clawed gauntlet half rises toward his mouth, his left hangs limp. Behind him his giant bat droops, wings folded, yawning too.",
+   "shape": "lean",
+   "setting": "At dusk, under gloomy cloud, in the thorn castle: crushed stone walls, thick roots and vines, giant blooms, thorn walls.",
+   "faces": [
+    "eyes half shut, head tipping a little, lips parted over the tips of his fangs",
+    "a wide, proud, sleepy grin with both fangs showing",
+    "suddenly sharp, brows low, fangs bared in a hiss",
+    "jolted awake, eyes huge, beret slipping over one brow, cheeks pink"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-natural-or-beast-3",
+   "name": "Korean Sunny Raccoon-Dog Herbalist",
+   "twist": "a prim herb-gatherer who wanders into ambushes admiring the flowers and out of them without a scratch, and who blushes at pestles, pears and most root vegetables for reasons he will not explain",
+   "personality": "beaming, absent-minded and very polite, with a filthy imagination that shows only in his ears turning red",
+   "archetypes": [
+    "airhead",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a Korean face with light warm-beige skin, a broad friendly jaw, round cheeks, wide-set single-lidded brown eyes and a small mole under the left one, fluffy ash-brown hair with a short fringe",
+   "bodyText": "bara build, short and massive, with a huge chest, thick arms and thighs and sculpted abs outlined through the cloth, light warm-beige skin at the face and hands",
+   "heightCm": 173,
+   "clothes": "a waist-length Korean jeogori jacket in celadon green, cut so close that it strains over his chest, abs and arms, its cream collar crossed high and tied with a short bow at the right breast, tight plum breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, cream cloth leg wraps, straw-soled shoes",
+   "clothingSubtype": "body-hugging hanbok jacket and breeches",
+   "kit": "thick quilted cream bracers capped with stubby black digging claws; a sprig of white blossom behind one ear; his raccoon-dog beast form, a huge fluffy brown beast with a dark eye mask",
+   "variant": "raccoon-dog beast form, quilted claw bracers",
+   "work": "Nature: gathers healing plants for the company; parts the leaves with his claws, then lifts a root whole and sniffs it",
+   "palette": [
+    [
+     "celadon green",
+     "#8fb79a"
+    ],
+    [
+     "plum",
+     "#6b2f55"
+    ],
+    [
+     "cream",
+     "#f0e4c8"
+    ]
+   ],
+   "pose": "Feet dug in wide, knees bent, massive forearms crossed before his chest as two arrows snap against his quilted bracers, the broken shafts flying apart. He smiles sunnily over his wrists, ears red, the blossom still behind one ear. Behind him his huge raccoon dog rears with its forepaws crossed the same way.",
+   "shape": "brace or block",
+   "setting": "At noon, in thin mist, in the honey crypt: arched brick niches, giant sealed honey jars, wild combs dripping from the vault, beeswax blocks.",
+   "faces": [
+    "a mild, faraway smile, brows lifted, blossom behind his ear",
+    "a huge sunny grin that squeezes his eyes into bright crescents, still on the viewer",
+    "cheeks puffed, brows drawn down, a stubborn glare",
+    "scarlet to the ears, eyes round, lips pressed tight on a guilty thought"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-natural-or-beast-4",
+   "name": "Japanese Spider-Silk Doomed Noble",
+   "twist": "a ruined court noble who mends cloaks in the middle of burning cities because he does not care if he leaves them, and cares very much that nobody dies in a crooked hem",
+   "personality": "icy, languid and withering; afraid of nothing except poor tailoring",
+   "archetypes": [
+    "death seeker",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Japanese face with porcelain-pale skin, a high-bridged narrow nose, long hooded violet-grey eyes, thin arched brows and a beauty mark beside the mouth, waist-long straight black hair with one lock bound in pale gold cord",
+   "bodyText": "bara build, broad and heavily muscled with a deep bare chest, thick shoulders and sculpted abs, porcelain-pale skin with snowflakes melting on it",
+   "heightCm": 181,
+   "clothes": "an ash-violet silk kimono embroidered with pale gold webs, shrugged off both shoulders and hanging from the sash so the chest, abs and arms are bare, black hakama slit up both sides to show the thighs, black split-toed socks and lacquered sandals",
+   "clothingSubtype": "off-shoulder court silks",
+   "kit": "black lacquer finger guards tipped with curved spider fangs; a long bone needle with white spider silk; a torn black cloak under repair; his spider beast form, a giant black spider banded in gold",
+   "variant": "spider beast form, fang finger guards",
+   "work": "Tailoring: mends the company's cloaks with his own silk; draws the thread out to arm's length, then snips it with one fang",
+   "palette": [
+    [
+     "ash violet",
+     "#7a6a9a"
+    ],
+    [
+     "lacquer black",
+     "#1c1a22"
+    ],
+    [
+     "pale gold",
+     "#dcc27a"
+    ]
+   ],
+   "pose": "Standing in profile with chest bare and back arched, he draws a long white thread taut, his right fang-tipped hand pulling the needle back past his cheek, his left arm straight out gripping the torn cloak. He looks down his nose at the seam, bored. Behind him his giant spider rears, forelegs spread the same way.",
+   "shape": "draw or aim",
+   "setting": "In the morning, in falling snow, in the cursed city: ruined stone streets, tall iron fire braziers, hanging chains, charred ground.",
+   "faces": [
+    "chin raised, eyes half lidded, a look of complete indifference",
+    "a thin, superior smile with one brow arched",
+    "cold fury, nostrils flared, eyes narrowed to slits",
+    "composure cracked, eyes wide and cheeks pink, a loose thread stuck across his nose"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-natural-or-beast-5",
+   "name": "Chinese Golden-Pheasant Seam Connoisseur",
+   "twist": "a jade miner who judges every fight by its line and colour, smiles warmly at the ugly ones, and has always arranged beforehand where his opponent will fall so that it looks well",
+   "personality": "genial, theatrical and patient; hands out compliments like bait",
+   "archetypes": [
+    "aesthete",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a Chinese face with smooth golden-fair skin, high cheekbones, upswept phoenix eyes lined in scarlet, a straight elegant nose and a knowing mouth, glossy black hair in a high topknot with two long golden tail feathers",
+   "bodyText": "hunk build, tall with broad shoulders, a full chest, a trim waist and powerful thighs, golden-fair skin at the face, throat and upper arms",
+   "heightCm": 182,
+   "clothes": "a fitted cuirass of gilded mountain-pattern scales ending at the waist, with teal enamel shoulder guards shaped like layered feathers and bare upper arms, tight scarlet trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, gilded greaves over teal boots, a short teal half-cape down the back",
+   "clothingSubtype": "gilded mountain-scale half-armour",
+   "kit": "long curved bronze spurs on both heels; teal gauntlets with short bronze talons; his golden-pheasant beast form, a giant bird with a gold crest, scarlet breast and long barred tail",
+   "variant": "golden-pheasant beast form, heel spurs",
+   "work": "Mining: digs jade and judges the seam; scores the rock with one talon, then turns the raw stone to see its colour",
+   "palette": [
+    [
+     "pheasant gold",
+     "#e0a52c"
+    ],
+    [
+     "feather teal",
+     "#147a7e"
+    ],
+    [
+     "scarlet",
+     "#b8232f"
+    ]
+   ],
+   "pose": "Spinning low on his bent left leg, his right leg stretched long and level in a wide sweep, the bronze spur cutting a curling arc through the snow. His left talons touch the ground, his right arm opens behind him like a wing. He smiles serenely. Behind him his giant golden pheasant wheels, tail fanned.",
+   "shape": "side swing",
+   "setting": "At dawn, in falling snow, in the larkward grove: grassy glades under snow, a small hillside chapel, white cloth lanterns, silver rings, carved feathers.",
+   "faces": [
+    "a calm, appraising look with one brow slightly raised",
+    "a dazzling, confident grin, chin tilted to his best side",
+    "the smile gone, scarlet-lined eyes hard and cold",
+    "aghast, mouth open, staring past a bent golden feather fallen over his brow"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-natural-or-beast-6",
+   "name": "Japanese Bristling Porcupine Scholar",
+   "twist": "a beast-lore scholar so shy that he bristles with quills whenever he is greeted, grumbles for an hour about being disturbed, and then answers the question better than anyone alive",
+   "personality": "bashful, prickly and muttering; hates company, never fails it",
+   "archetypes": [
+    "shrinking violet",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Japanese face with light tan skin flushed across the nose, a square jaw, thick frowning brows, downcast-cornered dark brown eyes and a small bandage on one cheek, spiky dark hair with white tips",
+   "bodyText": "hunk build, compact and powerful with a broad bare chest, firm abs, strong bare thighs and big shoulders, light tan skin pink from the cold",
+   "heightCm": 172,
+   "clothes": "a white cotton fundoshi tied tight on the hips, a very short persimmon-orange happi coat hanging open off one shoulder, a collar of black-and-white quills across the upper back, slate-blue cloth shin wraps, straw sandals",
+   "clothingSubtype": "festival fundoshi and open happi",
+   "kit": "slate-blue hand wraps with three long quills fixed over each set of knuckles; an unrolled beast-lore scroll; his porcupine beast form, a huge dark porcupine with white-banded quills",
+   "variant": "porcupine beast form, knuckle quills",
+   "work": "Lore: identifies beasts from what they leave behind; holds a shed quill up to the eye, then runs a finger down the scroll to match it",
+   "palette": [
+    [
+     "persimmon",
+     "#d9642b"
+    ],
+    [
+     "cotton white",
+     "#efe9dc"
+    ],
+    [
+     "slate blue",
+     "#4a6078"
+    ]
+   ],
+   "pose": "Sitting hunched with bare knees drawn up and shoulders raised, an unrolled scroll held against his shins in his left hand, his right hand stopped halfway to his mouth with a dried apricot. Caught looking, he scowls over the scroll, blushing, the quills on his back standing up. Behind him his huge porcupine hunches and bristles too.",
+   "shape": "sit",
+   "setting": "In the afternoon, in clear cold air, in the cave town: pale cone-shaped rock spires, round doors, knotted ropes, coloured rugs, apricots drying on a ledge.",
+   "faces": [
+    "chin tucked, a wary frown up from under his brows",
+    "a small grin that turns confident despite his pink cheeks",
+    "a full scowl with gritted teeth, quills flared behind his neck",
+    "bright red, eyes round, half an apricot stuck in his mouth, every quill on end"
+   ]
+  }
+ ],
+ "tokens": 10313,
+ "secs": 92
+}

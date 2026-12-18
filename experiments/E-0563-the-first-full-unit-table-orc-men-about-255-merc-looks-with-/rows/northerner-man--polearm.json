@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sergeant on tiptoe hanging stolen breeches on a pulley line (overhead); 2 blank-faced giant mid-stumble in garlic rope, flask held level (walk or stride); 3 self-declared hero stabbing straight down while lecturing with one finger (thrust or lunge); 4 flushed painter measuring a foe with his thumb, trowel glaive cocked at the hip (draw or aim); 5 tired pathfinder flipping a crab apple underhand (throw or toss); 6 sleepy runner leaning far back off his planted pole in a high kick, scarf clutched to his throat (lean). No shape repeats. Sit and kneel, the table's fullest, are avoided, and four of the six come from shapes at 11 or fewer, or at 12 with no other use here. With the scenery hidden they still read as a prank, a stumble, a lecture, a flirtation, a verdict and a lazy dodge."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--polearm-1",
+   "name": "Nordic Breeches-Hoisting Muster Sergeant",
+   "twist": "a muster sergeant who hangs every late recruit's breeches out over the street at dusk, then believes without question whatever excuse the recruit gives him, and has never noticed the herring they tie to his own belt",
+   "personality": "sly, merry and endlessly gullible; plans a prank for days and falls for a worse one before supper",
+   "archetypes": [
+    "trickster",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair pink-cheeked skin, a broad snub nose, round sky-blue eyes, a dimpled chin, short strawberry-blond curls and a neat curled moustache",
+   "bodyText": "musclegut build, big muscles with a big round belly, thick arms and heavy thighs filling out his clothes, fair smooth skin at the throat and forearms",
+   "heightCm": 181,
+   "clothes": "a close-cut aubergine quilted doublet buttoned tight over his round belly, sleeves rolled to the elbow, butter-yellow fitted hose hugging his thick thighs, a wide sea-green belt, turned-down brown boots, a small sea-green felt cap with a gull feather",
+   "clothingSubtype": "fitted western doublet and hose",
+   "kit": "a boat-hook pike with a short steel spike and one curled iron hook, a dried herring tied by a string to the back of his belt",
+   "variant": "boat-hook pike",
+   "work": "Leadership: runs the evening muster; counts heads along the line with a pointing finger, then straightens a recruit's collar and claps his shoulder",
+   "palette": [
+    [
+     "aubergine",
+     "#5a2a52"
+    ],
+    [
+     "butter yellow",
+     "#e8c766"
+    ],
+    [
+     "sea green",
+     "#3f8f83"
+    ]
+   ],
+   "pose": "Stretched up on his toes with his round belly pushed forward, he lifts the boat-hook pike high above his head in both hands, a pair of patched breeches dangling from its hook. The herring swings at the back of his belt. His face is turned to us, lips pressed tight over a bursting grin.",
+   "shape": "overhead",
+   "setting": "At dusk, in gloom, in the sail block houses: rows of wooden pulleys, salt-warped boarding, patched awnings. Two more pairs of breeches hang from a pulley line overhead.",
+   "faces": [
+    "round blue eyes wide and friendly, a small innocent smile beneath the curled moustache",
+    "a dimpled, mischievous grin, one eyebrow cocked, cheeks bunched pink",
+    "brows pulled down hard, moustache bristling, lips pushed out in an indignant scowl",
+    "mouth a perfect round hole, eyebrows up under his curls, cheeks blazing red, cap tipped askew"
+   ]
+  },
+  {
+   "id": "northerner-man--polearm-2",
+   "name": "Nordic Garlic-Tangled Flask Filler",
+   "twist": "a terrifying monster-scarer who says nothing kind to anyone, secretly tops up every comrade's holy water flask each night, and has never once done it without getting caught in the garlic",
+   "personality": "cold, blunt and impossible to read, with enormous clumsy feet and a hidden habit of looking after everybody",
+   "archetypes": [
+    "kuudere",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a Nordic face, pale wind-reddened skin, a heavy straight brow, a long broken-bridged nose, ice-grey eyes, long white-blond hair in two loose braids and a thick white-blond beard",
+   "bodyText": "bear build, huge and broad with thick heavy muscle beneath a soft layer, a wide chest and solid round belly, bare pale skin with light blond hair on the chest and stomach",
+   "heightCm": 190,
+   "clothes": "a short soot-black bearskin mantle across the shoulders, chest and belly completely bare, frost-blue woven bands round his upper arms, low-slung fitted soot-black hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, cloudberry-orange wool leg wraps, heavy fur-topped boots",
+   "clothingSubtype": "bare-chested northern furs",
+   "kit": "a stake spear, a thick ash pole sharpened to a fire-blackened wooden point beneath a silver collar, a small glass flask of water, a long rope of garlic bulbs",
+   "variant": "silver-collared stake spear",
+   "work": "Intimidation: stares down troublemakers at the gate; looms forward until his shadow covers them, then slowly folds his great arms",
+   "palette": [
+    [
+     "frost blue",
+     "#a9c8dc"
+    ],
+    [
+     "soot black",
+     "#26262b"
+    ],
+    [
+     "cloudberry orange",
+     "#e08a35"
+    ]
+   ],
+   "pose": "Caught in a lurching stride, one boot snagged in a garlic rope that loops up his leg and over one bare shoulder, he tips forward with the stake spear jabbed to the floor in his left hand. His right hand holds a small open flask perfectly level. His face stays utterly blank, only his ears red.",
+   "shape": "walk or stride",
+   "setting": "At night by lamplight, in thin fog, in the monster kit alcove: chapel-blue vault, garlic ropes, silver nets, mirror shields, a horned skull. A row of glass flasks on a shelf.",
+   "faces": [
+    "ice-grey eyes level and unreadable, mouth a flat line within the white-blond beard",
+    "one corner of the mouth lifted in a small, sure grin, eyes narrowed and warm",
+    "heavy brow lowered, pale eyes hard as ice, jaw set and nostrils flared",
+    "face still stiff but eyes huge, ears and nose scarlet, a garlic bulb caught in one braid"
+   ]
+  },
+  {
+   "id": "northerner-man--polearm-3",
+   "name": "Nordic Prophecy-Correcting Drill Hero",
+   "twist": "a miner certain that he is the ninth hero of an ancient saga, who has found eight mistakes in the prophecy so far and stops in the middle of fights to explain each of them to the enemy",
+   "personality": "theatrical, pedantic and fearless; poses for posterity and corrects it at the same time",
+   "archetypes": [
+    "chuunibyou hero",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair freckled skin, a sharp high-bridged nose, pale green eyes, strong cheekbones, a clean-shaven square jaw, copper-red hair swept up high with shaved sides",
+   "bodyText": "bara build, massive chest, huge shoulders and arms, sharply sculpted abs showing through tight hide, fair freckled smooth skin on his bare arms",
+   "heightCm": 184,
+   "clothes": "a sleeveless malachite-green hide jerkin laced skintight down both sides so every muscle shows, a high bone-toggled collar, skintight bone-pale hide breeches, a crimson sash knotted at the back of the hips, crimson wrist wraps, knee-high laced boots",
+   "clothingSubtype": "skintight laced northern hide",
+   "kit": "a drill spear with a long spiral-twisted iron point on a dark oak shaft bound in crimson cord",
+   "variant": "spiral drill spear",
+   "work": "Mining: bores blasting holes by hand; leans on the drill shaft and twists it a quarter turn, then blows the stone dust from the hole",
+   "palette": [
+    [
+     "malachite green",
+     "#1f8a5b"
+    ],
+    [
+     "bone",
+     "#e6dcc4"
+    ],
+    [
+     "crimson",
+     "#b3202e"
+    ]
+   ],
+   "pose": "One boot planted high on a broken block, chest thrown out, he stabs the drill spear straight down past his raised knee with his right fist, its spiral point sunk deep in cracked orange earth. His left hand is raised beside his face, forefinger up like a lecturer's. His chin is lifted, his smile superior.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in clear weather, in the termite cathedral: ruined nave, lumpy orange mounds, pillars bored full of holes, cream fungus, a tilted rose window. One fallen stone block.",
+   "faces": [
+    "chin raised, green eyes half-lidded, one eyebrow arched in patient superiority",
+    "a blazing hero's grin, teeth bright, copper hair swept back, eyes alight",
+    "brows slashed down, teeth bared, pale green eyes burning straight at the viewer",
+    "jaw dropped, freckles lost in a hot blush, one raised forefinger wilting beside his cheek"
+   ]
+  },
+  {
+   "id": "northerner-man--polearm-4",
+   "name": "Slavic Thumb-Measuring Fresco Zealot",
+   "twist": "a bawdy temple painter who holds that every fine body is a prayer, has put all his lovers on the chapel ceiling as saints, and measures each enemy for a place up there before he knocks him flat",
+   "personality": "lustful, joyful and perfectly at peace; praises the gods and a good backside in the same breath",
+   "archetypes": [
+    "lusty",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin always flushed across the cheeks and nose, broad high cheekbones, deep-set hazel eyes, a full lower lip, dark brown hair shaved at the sides with one long forelock, a thick drooping moustache",
+   "bodyText": "musclegut build, big muscles with a big round belly, heavy chest and powerful arms, fair flushed skin, the smooth bare belly pushing out beneath the breastplate",
+   "heightCm": 183,
+   "clothes": "a short vermilion-lacquered breastplate ending above his bare round belly, large gilded pauldrons, a gilded steel collar, lapis-blue padded sleeves under gilded vambraces, fitted lapis-blue breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, vermilion knee plates over tall boots",
+   "clothingSubtype": "painted half-plate over a bare belly",
+   "kit": "a fresco-trowel glaive with a broad flat diamond-shaped blade on a long gilded shaft, three paintbrushes stuck through his belt at the hip",
+   "variant": "fresco-trowel glaive",
+   "work": "Artistry: paints chapel ceilings; spreads wet plaster with a long sweep of the trowel, then dabs in a rosy cheek with a fine brush",
+   "palette": [
+    [
+     "vermilion",
+     "#d8412f"
+    ],
+    [
+     "old gold",
+     "#d9a441"
+    ],
+    [
+     "lapis blue",
+     "#2c4fa3"
+    ]
+   ],
+   "pose": "Side-on with his weight sunk on his bent back leg, he holds the trowel glaive cocked low at his right hip, its broad blade pointing forward. His left arm is stretched out straight, thumb upright, like a painter judging proportions. Rain runs down his bare belly. One eye is narrowed over a delighted, flushed grin.",
+   "shape": "draw or aim",
+   "setting": "In the morning, in a storm, in the hanging gardens: stacked palace terraces, wind-torn wisteria, pomegranate trees, blue-glazed walls with golden lions, thin falling streams.",
+   "faces": [
+    "flushed cheeks, heavy-lidded hazel eyes, a slow contented smile beneath the moustache",
+    "a broad, bawdy grin, cheeks glowing red, one eyebrow lifted in open invitation",
+    "flushed dark, brows knotted, moustache drooping over clenched teeth, eyes fierce with faith",
+    "scarlet to the forehead, eyes popping, lips pursed, forelock standing straight up"
+   ]
+  },
+  {
+   "id": "northerner-man--polearm-5",
+   "name": "Nordic Crab-Apple Verdict Pathfinder",
+   "twist": "a worn-out pathfinder whom every recruit brings his quarrels to, who settles each one with the toss of a crab apple, tells both sides that they lost, and walks them home with an arm round each neck",
+   "personality": "tired, dry and steady as a wall; surprised by nothing, and always the first to turn up when someone needs him",
+   "archetypes": [
+    "big brother",
+    "jaded"
+   ],
+   "changed": "",
+   "face": "a Nordic face, weathered fair skin, crow's-feet round tired slate-blue eyes, a wide blunt nose, a scar through one eyebrow, tousled ash-brown hair greying at the temples and a short full beard",
+   "bodyText": "bara build, towering and massive, a deep chest, huge shoulders and sculpted abs hidden beneath plain wool, weathered fair skin, brown body hair showing at the open collar and on the thick forearms",
+   "heightCm": 190,
+   "clothes": "a plain lichen-green wool tunic cut short at the waist, open at the collar, sleeves shoved up over his forearms, a short walnut-brown hooded cape, fitted walnut-brown wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, rowan-red woven leg bands, worn sealskin boots",
+   "clothingSubtype": "plain northern traveller's wool",
+   "kit": "a ski-staff spear with a narrow iron blade at the top and a small round wooden snow ring near the foot, a little red crab apple, a birch-bark pouch of crab apples at his belt",
+   "variant": "ski-staff spear",
+   "work": "Nature: finds trails and forage; parts the grass to read a track with two fingers, then shakes a branch and catches the falling fruit",
+   "palette": [
+    [
+     "lichen green",
+     "#8c9a78"
+    ],
+    [
+     "walnut brown",
+     "#5b4030"
+    ],
+    [
+     "rowan red",
+     "#c4472f"
+    ]
+   ],
+   "pose": "Standing loose with his weight on one leg and one shoulder slumped, he flips a crab apple up from his open right palm, the small red fruit hanging in the air at eye level. His left hand holds the ski-staff spear upright, close against his side. His tired eyes are on us, with a crooked half-smile.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, in crisp cold, at the great balance: a cloister of rippled gold sand, thin blue pillars, an immense copper balance with one pan full of stones.",
+   "faces": [
+    "tired slate-blue eyes, scarred eyebrow slightly raised, mouth relaxed within the short beard",
+    "a warm, crooked grin, crow's-feet deep, chin tipped up like a comrade's greeting",
+    "jaw clenched beneath the beard, brows low, eyes flat and dangerous",
+    "scarred eyebrow shot up, eyes wide awake for once, beard parted round a dumbfounded gape, cheeks pink"
+   ]
+  },
+  {
+   "id": "northerner-man--polearm-6",
+   "name": "Nordic Draught-Dreading Discus Runner",
+   "twist": "a champion runner who yawns his way through every blade that comes at him, but lives in terror of draughts, wet feet and catching a chill, and will not enter a battle without his grandmother's scarf",
+   "personality": "lazy and unshakeable in danger, a trembling wreck about everything harmless",
+   "archetypes": [
+    "laid-back",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair sun-flushed skin, a long straight nose, sleepy sea-blue eyes with pale lashes, a narrow chin, smooth cheeks, long honey-gold hair tied in a messy knot",
+   "bodyText": "hunk build, tall and athletic, broad shoulders, defined chest and abs, long powerful runner's legs, fair smooth skin bare nearly all over",
+   "heightCm": 189,
+   "clothes": "a very short ivory linen loincloth slung low on the hips with a turquoise beaded belt, bare chest and bare legs, turquoise enamelled armbands, bronze anklets, strapped sandals, a long thick coral wool scarf wound twice round his neck",
+   "clothingSubtype": "southern runner's loincloth with a wool scarf",
+   "kit": "a discus-bladed polearm, a round bronze blade as wide as a dinner plate on a slim olive-wood shaft",
+   "variant": "discus-bladed polearm",
+   "work": "Athletics: trains the company's runners; stretches one long leg along a rail, then bursts off the starting line on his toes",
+   "palette": [
+    [
+     "coral",
+     "#ee7b5c"
+    ],
+    [
+     "ivory",
+     "#f3ead6"
+    ],
+    [
+     "turquoise",
+     "#2aa5a8"
+    ]
+   ],
+   "pose": "Leaning far back with his body almost level, he hangs by his straight right arm from the grounded discus-bladed polearm, one sandal planted and the other leg kicked high in front of him. His left hand clutches the coral scarf snug against his throat. His sleepy face is turned to us, mid-yawn.",
+   "shape": "lean",
+   "setting": "At dawn, in clear weather, in the grinding room: six tall sandstone wheels in water troughs, bare blades laid on blue felt, wet grey grit up the walls.",
+   "faces": [
+    "eyelids drooping over sea-blue eyes, a lazy half-smile above the coral scarf",
+    "an easy, dazzling grin, head tilted, a loose honey-gold strand across one cheek",
+    "sleepy eyes gone sharp and cold, brows drawn, jaw tight above the scarf",
+    "scarf yanked up to his chin, eyes enormous, teeth chattering, nose bright pink"
+   ]
+  }
+ ],
+ "tokens": 12256,
+ "secs": 113
+}

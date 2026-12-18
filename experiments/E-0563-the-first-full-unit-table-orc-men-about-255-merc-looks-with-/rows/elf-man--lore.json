@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 smiling tree-ring historian spears an empty armour while hugging a log slice (thrust or lunge); 2 swaggering prophecy forger twists to gild a line on his own backplate (turn); 3 gloomy horse-death historian lifts a horseshoe from red wax (kneel or crouch); 4 sun-priest reckoner strides along working a huge abacus (walk or stride); 5 towering retainer roofs a book with his own back in the rain (sit). There are five different shapes, and overhead, lean and recline are avoided. Without the scenery they still read as a fight for a keepsake, a vain forgery, a mourning rite, a holy sum and a vow kept slowly."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--lore-1",
+   "name": "Beaming Tree-Ring Historian",
+   "twist": "a historian who reads old winters in the rings of felled trees, has searched forty forests for the one winter that took his village, and beams at anyone who asks how the search is going",
+   "personality": "Sunny, chatty and helpful to everyone, never speaks of home, and cannot walk past a tree stump without counting it.",
+   "archetypes": [
+    "stepford smiler",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a handsome long-eared elf face, warm peach skin pink from cold, a strong square jaw, a wide bright smile with deep dimples, pale grey eyes with tired shadows under them, thick honey-blond hair tied half back",
+   "bodyText": "a tall hunk build, broad shoulders, full chest, carved abs and heavy arms, the whole bare torso showing, peach skin flushed by the cold",
+   "heightCm": 192,
+   "clothes": "a sleeveless spruce-green wool coat with a thick cream fleece collar, worn wide open on a bare chest; low-slung fitted tan hide trousers laced up both outer thighs with bare skin between the laces; a wide cranberry woven belt, fur-topped boots and fingerless wool mitts",
+   "clothingSubtype": "open-coated northern woodsman scholar",
+   "kit": "a long ash logging pike with an iron spike and side hook; a round slice of tree trunk as wide as his chest, its rings marked with small red pins, on a rope sling",
+   "variant": "hooked logging pike",
+   "work": "tree-ring lore: wets a cut stump with his thumb to darken the rings, then walks a red pin inward ring by ring",
+   "palette": [
+    [
+     "spruce green",
+     "#2f6b4f"
+    ],
+    [
+     "raw pine",
+     "#d9b27a"
+    ],
+    [
+     "cranberry",
+     "#a8263a"
+    ]
+   ],
+   "pose": "In a long low lunge, front knee deep and back leg straight, he drives the logging pike one-handed clean through the breastplate of an empty suit of armour, its helmet tipping off. His left arm hugs the tree slice tight against his bare ribs. He smiles brightly, eyes wide and fixed, coat flaring behind.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in snowfall, in the logging camp: stacked timber, deserted posts, empty armour, threads of dark light between the trees.",
+   "faces": [
+    "a pleasant, polished smile that stops short of his tired grey eyes",
+    "a dazzling dimpled grin, chin up, fleece collar framing his jaw",
+    "the smile gone, jaw clenched, grey eyes hard and wet-bright",
+    "brows shot up, smile frozen crooked, cheeks blazing pink to the ear tips"
+   ]
+  },
+  {
+   "id": "elf-man--lore-2",
+   "name": "Prophecy-Forging Gilt-Back Rogue",
+   "twist": "a rune scholar thrown out of five academies for writing himself into ancient prophecies, who gilds a fresh line of his destiny onto his own armour every dawn and dares fate to argue",
+   "personality": "Cocky, theatrical and allergic to rules, quotes his own forged verses as scripture, and is annoyingly brilliant at the real ones.",
+   "archetypes": [
+    "bad boy",
+    "chuunibyou"
+   ],
+   "changed": "",
+   "face": "a sharp, wicked elf face, cool ivory skin, a narrow chin, slanted amber eyes, a nicked left eyebrow, a gold stud in his lower lip, long ears with three gold rings, choppy black hair with one scarlet forelock",
+   "bodyText": "a lean build, wiry and tight-muscled, narrow waist, bare sinewy arms and a strip of bare ivory lower back and hip showing between the plates",
+   "heightCm": 173,
+   "clothes": "a short oxblood-lacquered breastplate and backplate that end above the waist, the backplate covered in gilded spirals and a coiling dragon; one tall spiked left pauldron, black scale tassets over fitted black breeches, oxblood greaves, bare arms and a single black gauntlet on the left hand",
+   "clothingSubtype": "one-shouldered lacquered half-plate, bad-boy dark hero",
+   "kit": "a long-handled fine gilding brush; a small brass pot of liquid gold hooked on his belt; a rolled rubbing of old runes tucked in the belt",
+   "variant": "gilding brush",
+   "work": "rune lore: traces a worn carving with one fingertip, then copies the stroke in gold with a long brush",
+   "palette": [
+    [
+     "oxblood lacquer",
+     "#6e1420"
+    ],
+    [
+     "bright gold",
+     "#e8b030"
+    ],
+    [
+     "soot black",
+     "#1d1a1f"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, hips cocked and weight on one leg, he twists hard at the waist and reaches his bare right arm back over his shoulder, drawing the long brush through a wet gold spiral on his backplate. His gauntleted left hand rests on his hip. He smirks back at us over the spiked pauldron.",
+   "shape": "turn",
+   "setting": "At dawn, in cold clear air, in the crystal hollow: corkscrew violet trees, pink crystal clusters, floating pebbles, standing stones carved with eyes, lilac grass.",
+   "faces": [
+    "a lazy half-smirk, nicked eyebrow raised, amber eyes half-lidded",
+    "a broad fanged grin, chin thrown high, scarlet forelock across one eye",
+    "teeth bared, brows slammed low, amber eyes burning under the black fringe",
+    "mouth fallen open, a smear of gold paint across his nose, ears straight up"
+   ]
+  },
+  {
+   "id": "elf-man--lore-3",
+   "name": "Hoofprint Mourner of Lost Chargers",
+   "twist": "a gloomy war historian who records every battle only by the horses that died in it, because nobody else does, and who goes red-eyed and unstoppable on any field where a mount is struck down",
+   "personality": "Melancholy, dry and quietly bitter about people, endlessly tender with animals, and frightening once the frenzy takes him.",
+   "archetypes": [
+    "shundere",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a mournful beautiful elf face, pale skin with a cool undertone, hollow cheeks, heavy-lidded dark red eyes, a thin scar across the bridge of the nose, a downturned full mouth, long drooping ears, loose ash-brown hair to the shoulders",
+   "bodyText": "a lean build, long flat muscle, sharp collarbones, a hard flat stomach and bare thighs showing, pale skin with old thin scars along the forearms",
+   "heightCm": 173,
+   "clothes": "a cropped storm-blue wool riding jacket hanging open on a bare chest, its sleeves pushed to the elbow; a short cream hide breechclout on a braided horsehair belt, leaving hips and thighs bare; tall worn brown riding boots to above the knee and a plaited horsehair choker",
+   "clothingSubtype": "stripped-down cavalry rider, skimpy",
+   "kit": "worn iron horseshoes strung on a cord; a shallow wooden tray of soft red wax; a bone stylus behind one ear",
+   "variant": "horseshoe and wax tray",
+   "work": "battle lore: presses a dead charger's shoe into warm wax, then smooths the rim of the print with his thumb",
+   "palette": [
+    [
+     "storm blue",
+     "#3d5a80"
+    ],
+    [
+     "wax red",
+     "#b3322e"
+    ],
+    [
+     "straw cream",
+     "#ead9ae"
+    ]
+   ],
+   "pose": "Down on both knees, thighs apart and back bowed, he lifts a worn horseshoe out of a tray of red wax with his right hand, a clean curved print left beneath it. His left palm steadies the tray's edge. Loose hair falls past one cheek, and his dark red eyes are lowered, his mouth soft with grief.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamplight, in a storm, in the stables: pink brick bays, chestnut horses behind green half-doors, hay racks, saddles on brackets. Horseshoes lie in the straw.",
+   "faces": [
+    "heavy-lidded and downcast in mood, mouth turned down, red eyes resting on the viewer",
+    "a small crooked grin that seems to surprise him, eyes warming",
+    "red eyes blazing wide, teeth gritted, hair wild across the scarred nose",
+    "eyes round, lips parted, long ears jerked upright, a blush over his pale cheeks"
+   ]
+  },
+  {
+   "id": "elf-man--lore-4",
+   "name": "Sun-Creed Abacus Reckoner",
+   "twist": "a temple calendar-scholar who is serenely certain that the gods dropped one single day when they made the world, and has been re-adding all of time on a giant abacus, without a day off, so he can hand it back to them",
+   "personality": "Calm, radiant and tireless, answers every doubt with a blessing and a sum, and thinks sleep is a rounding error.",
+   "archetypes": [
+    "zealot",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a serene, noble elf face, deep golden-tan skin, a long straight nose, high smooth cheekbones, clear lapis-blue eyes, a small painted gold sun on the brow, long swept ears, white hair cropped short at the sides and combed back",
+   "bodyText": "a hunk build, big square chest, thick shoulders and a tight waist drawn clearly under the wrapped cloth, bare golden-tan arms dusted with ash",
+   "heightCm": 181,
+   "clothes": "saffron linen bands wound skintight round the whole torso from hips to collar, every muscle showing through; snug ivory breeches laced at the calf, a narrow lapis sash knotted at the side of the hip, a broad brass sun collar, brass armbands and strapped sandals",
+   "clothingSubtype": "wrapped sun-temple scholar, skintight",
+   "kit": "a great brass-framed abacus as long as his torso, strung with lapis and ivory beads",
+   "variant": "giant brass abacus",
+   "work": "calendar lore: runs a thumb down a column of beads, then snaps one across and walks on to the next count",
+   "palette": [
+    [
+     "saffron",
+     "#f09a1a"
+    ],
+    [
+     "ivory",
+     "#f4ead2"
+    ],
+    [
+     "lapis",
+     "#2347a0"
+    ]
+   ],
+   "pose": "Striding straight toward us in mid-step, front sandal landing and back heel lifting, he carries the great abacus propped upright against his left hip, left arm wrapped round its frame. His right hand flicks a lapis bead along its wire. Sweat shines on his arms, and he looks up from the beads with calm, shining certainty.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in falling ash, in the bellows of noon: scarlet bellows fins, banded clay planets, brass meridian rings, one brass sun.",
+   "faces": [
+    "a tranquil level gaze, lips gently closed, gold sun bright on his brow",
+    "a glowing, assured grin, lapis eyes shining, a smudge of ash on one cheek",
+    "brows drawn down hard, nostrils flared, a cold righteous stare",
+    "eyes huge, mouth a small round gap, one lapis bead held up beside his face"
+   ]
+  },
+  {
+   "id": "elf-man--lore-5",
+   "name": "One-Page-a-Day Book Retainer",
+   "twist": "a towering, soft-handed retainer who swore to read his dying lord's favourite book to the end, and has read exactly one page each dusk ever since, so that his service never has to be over",
+   "personality": "Solemn, gentle and slow to speak, careful with everything smaller than himself, and immovable on a matter of honour.",
+   "archetypes": [
+    "gentle giant",
+    "loyal retainer"
+   ],
+   "changed": "Height 183 raised to 194, the top of the range: a slender man can only read as a gentle giant by towering.",
+   "face": "a long, gentle elf face, fair porcelain skin, a narrow straight nose, soft sea-green eyes with long lashes, a tiny mole under the left eye, very long level ears, dark silver hair in one thick braid over the shoulder",
+   "bodyText": "a slender build stretched very tall, long neck, narrow hips, endless legs and large graceful hands, the slim shape clear under close-fitted cloth",
+   "heightCm": 194,
+   "clothes": "a high-collared dark teal wool doublet buttoned close from throat to hip, hugging his narrow waist; fitted dove-lavender breeches, tall buff boots, close buff gloves with the fingertips cut away, and a short lavender half-cape pinned with a silver house brooch",
+   "clothingSubtype": "mourning court retainer, body-hugging",
+   "kit": "an old thick book in pale buff binding with a long lavender ribbon marker; an oiled hide book satchel",
+   "variant": "ribboned heirloom book",
+   "work": "archive lore: turns a brittle page with a flat bone slip, then lays the ribbon down the fold",
+   "palette": [
+    [
+     "dark teal",
+     "#17494d"
+    ],
+    [
+     "dove lavender",
+     "#9a8fb5"
+    ],
+    [
+     "parchment buff",
+     "#cfc6b0"
+    ]
+   ],
+   "pose": "He sits on a low stone step with his very long legs folded close, knees high, and curves his whole back over the open book in his lap like a roof. One large hand shields the top of the page, the other holds the ribbon. Rain runs off his braid and shoulders, and he glances up with a small, tender smile.",
+   "shape": "sit",
+   "setting": "At dusk, in rain, in the gabled square: tall dark-red brick houses, white stepped gables, a stone market cross, wet red cobbles.",
+   "faces": [
+    "quiet and grave, sea-green eyes soft, chin slightly lowered",
+    "a warm, sure grin, eyes creased, braid over his shoulder",
+    "lips pressed thin, brows level and heavy, a cold steady stare",
+    "eyes wide, pink to the ear tips, the book clutched up against his chin"
+   ]
+  }
+ ],
+ "tokens": 8581,
+ "secs": 79
+}

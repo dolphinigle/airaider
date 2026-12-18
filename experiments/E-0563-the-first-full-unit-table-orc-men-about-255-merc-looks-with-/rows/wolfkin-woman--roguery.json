@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--roguery-1",
+   "name": "Last-Spark Gibbet Picker",
+   "twist": "a hedge-witch's sworn handmaid who steals her lady's condemned spellbook back from every witch hunt, and always waits until the torches are lit because an easy rescue is no fun",
+   "personality": "breathless, grinning and reckless with her own neck, utterly solemn about her lady's",
+   "archetypes": [
+    "thrill-seeker",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a heart-shaped human face with warm peach skin, wide amber eyes, a small scorch-nicked left eyebrow, full lips and a beauty mark under the mouth; tousled chin-length copper-red hair with soot-dark tips and upright russet wolf ears",
+   "bodyText": "a voluptuous build, very full bust, soft waist, wide hips and heavy thighs, peach human skin bare at the shoulders, midriff and legs, a bushy russet wolf tail with a dark tip",
+   "heightCm": 162,
+   "clothes": "a small plum velvet bodice laced tight under the bust with deep cleavage, very short plum velvet shorts with marigold piping, a marigold silk half-cape with singed edges pinned at one shoulder, soot-black thigh-high wool stockings with garter straps, fur-cuffed ankle boots, fingerless black gloves",
+   "clothingSubtype": "witch's handmaid, singed velvet",
+   "kit": "two long iron lockpicks, a roll of spare picks on her garter, an empty book-strap slung across her hips",
+   "variant": "long gibbet picks",
+   "work": "Roguery: picks the locks of cages and strongboxes; feels out the pins with one pick, then eases the lock round with the other",
+   "palette": [
+    [
+     "plum velvet",
+     "#5b2347"
+    ],
+    [
+     "marigold silk",
+     "#e3a02b"
+    ],
+    [
+     "soot black",
+     "#2e2a2b"
+    ]
+   ],
+   "pose": "Stretched up on the toes of one boot, the other leg kicked back for balance, she reaches both arms high above her head, working two long iron picks into the padlock of a hanging cage. Her back arches, her tail curls up, and she bites her lip through a thrilled grin, eyes fixed on the lock.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in snowfall, at the witch hunt: pyres at the forest's edge, holy banners, burned books; one low-hanging iron gibbet cage with a spellbook inside.",
+   "faces": [
+    "bright amber eyes steady on the viewer, lips just parted, ears pricked forward",
+    "a wide daring grin with one fang showing, scorched eyebrow cocked",
+    "chin lowered, brows drawn hard together, jaw set in solemn anger, ears flat",
+    "eyes huge, cheeks scarlet, mouth a wobbling open oval, ears shot straight up"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--roguery-2",
+   "name": "Itching-Powder Dance Judge",
+   "twist": "a pickpocket who puffs itching powder down rich collars, lifts the purse while its owner writhes, and pays back one copper to anyone whose dance truly made her laugh",
+   "personality": "silky, playful and cruel, delighted by other people's discomfort and a strict critic of it",
+   "archetypes": [
+    "trickster",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a long elegant human face with cool ivory skin, narrow raspberry-pink eyes, high sharp cheekbones, a thin pointed nose and a sly curling mouth; waist-length ash-white hair in one sleek high tail and tall pale grey wolf ears, the right one pierced with three gold rings",
+   "bodyText": "a slender build, long-legged and narrow-waisted with a small high bust and a graceful bare back, ivory human skin, a slim pale grey wolf tail",
+   "heightCm": 175,
+   "clothes": "a skintight bodice of laced hide in mint and cream diamonds, cut open down the whole back with raspberry ribbon lacing, matching tight laced breeches of mint-dyed hide, a narrow raspberry ruff at the neck, long cream kidskin gloves, knee-high raspberry boots with curled toes",
+   "clothingSubtype": "diamond-patterned fairground trickster",
+   "kit": "a swansdown powder puff with an ivory handle, a round brass powder tin on her hip, a fat embroidered purse with cut strings",
+   "variant": "itching-powder puff",
+   "work": "Roguery: lifts purses in crowds; dabs the puff at a collar, then slips the purse free with two fingers",
+   "palette": [
+    [
+     "mint hide",
+     "#9fd3b8"
+    ],
+    [
+     "raspberry",
+     "#b3245c"
+    ],
+    [
+     "sugar cream",
+     "#f0e4cb"
+    ]
+   ],
+   "pose": "Seen from behind with her weight on one long leg and the other heel lifted, she twists at the waist to look back over her bare shoulder. Her left hand hides the swansdown puff at the small of her back; her right dangles the embroidered purse by its cut strings beside her cheek. Her smile is slow and wicked, eyes half-lidded.",
+   "shape": "turn",
+   "setting": "At dusk, in a storm, at the winter fair: a frozen city river, candy-striped booths, trapped ships, bonfires.",
+   "faces": [
+    "half-lidded pink eyes on the viewer, one corner of the mouth curled, ears at ease",
+    "a gleeful sharp-toothed grin, eyes narrowed to bright slits, chin raised",
+    "smile gone, cold flat stare from under lowered brows, lip lifted off one fang",
+    "eyes popped wide, nose wrinkled, cheeks blazing pink, neck scrunched into her ruff as if itching"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--roguery-3",
+   "name": "Air-Hole Sledge Smuggler",
+   "twist": "a smuggler who once spent eleven days nailed inside a herring cask, and now builds the neatest hiding places on the coast, never asks what the cargo is, and bores air holes in every one just in case",
+   "personality": "exact, dry and unhurried, with a survivor's flat humour and no patience for sloppy joinery",
+   "archetypes": [
+    "consummate professional",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a strong oval human face with sun-browned golden skin, level sea-green eyes, a once-broken nose, a pale scar through the upper lip and a square chin; thick dark chestnut hair in a rough side braid and brown wolf ears, the left tip missing",
+   "bodyText": "a curvy build with a full bust, firm waist, round hips and strong working arms, golden-brown human skin bare across the chest, belly and thighs, faint old rope scars on the forearms, a thick brown wolf tail",
+   "heightCm": 171,
+   "clothes": "a low-cut teal wool wrap top knotted between the breasts and leaving the belly bare, a russet hide skirt slit to the hip on both sides over short teal wool trunks, a wide tool belt slung low, a bone-white fur collar worn off the shoulders, tall russet sealskin boots with cord lacing",
+   "clothingSubtype": "northern shore smuggler, slit hide skirt",
+   "kit": "an iron auger with a wooden cross-handle, bone pegs and a small mallet on her tool belt",
+   "variant": "cross-handled iron auger",
+   "work": "Roguery: builds secret compartments for smuggled goods; twists the auger down through the pine, then taps a bone peg flush",
+   "palette": [
+    [
+     "russet hide",
+     "#8a4b2c"
+    ],
+    [
+     "sea-glass teal",
+     "#3f8c8a"
+    ],
+    [
+     "whalebone white",
+     "#e0d3b4"
+    ]
+   ],
+   "pose": "Sitting astride a low pine sledge, boots planted wide and one thigh bare through the slit skirt, she leans her weight down on the auger standing upright between her knees. Both hands grip its wooden cross-handle mid-twist, shoulders and forearms tight, pale shavings curling round the bit. Her face is calm and exact, one eye narrowed at the hole.",
+   "shape": "sit",
+   "setting": "At dawn, in dusty air, in the whalebone cold dock: a tide cave vault, whalebone ribs, winter longboats, low pine sledges.",
+   "faces": [
+    "level sea-green gaze on the viewer, mouth closed and even, notched ear turned outward",
+    "a crooked confident grin pulling at the lip scar, one brow raised",
+    "eyes hard as flint, jaw clenched, nostrils flared, both ears pinned back",
+    "brows flown up, colour flooding her cheeks, mouth clamped in a crooked embarrassed line, braid fluffed out"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--roguery-4",
+   "name": "Two-Army Seal Lifter",
+   "twist": "a deserter who lifts the wax from sealed orders with a warm knife, sells each army the other's plans at the same fixed price, and has never told anyone which of the two she walked away from",
+   "personality": "cold, solitary and tired of everyone's cause, courteous only to exact change",
+   "archetypes": [
+    "lone wolf",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a narrow angular human face with pale olive-beige skin, heavy-lidded silver-grey eyes with faint shadows beneath, straight dark brows, a long straight nose and thin unsmiling lips; blunt jaw-length blue-black hair falling over one eye and black wolf ears",
+   "bodyText": "a slender build, lean and fine-boned with a modest bust, flat bare stomach and long legs, pale olive-beige human skin, a sleek black wolf tail",
+   "heightCm": 164,
+   "clothes": "a cropped slate-lilac naval officer's jacket with tarnished silver braid, worn open over an oxblood linen breast-wrap with the midriff bare, pale patches on the sleeves where the badges were cut away, tight high-waisted slate breeches with a double row of silver buttons, oxblood over-the-knee boots, one grey glove",
+   "clothingSubtype": "stripped naval officer's jacket, worn open",
+   "kit": "a thin flat-bladed seal knife, a folded blank parchment with a red wax seal, a small brass oil lamp, a flat dispatch case on her belt",
+   "variant": "warm seal knife",
+   "work": "Roguery: opens and recloses stolen dispatches; warms the thin blade over the lamp, then slides it flat beneath the wax",
+   "palette": [
+    [
+     "slate lilac",
+     "#6f6a94"
+    ],
+    [
+     "tarnished silver",
+     "#a9adb0"
+    ],
+    [
+     "oxblood",
+     "#5a1f24"
+    ]
+   ],
+   "pose": "Lying back in the curve of a huge empty beetle husk as if in a couch, one boot hooked over its rim and the other leg stretched long, she holds the folded parchment up before her chest in her gloved left hand. Her bare right hand slides the thin knife flat beneath its red wax seal. Her face is bored and cold, eyes lowered to the blade.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, in gloom, in the swarmed temple: blackened stone, webs, egg sacs, husks; a huge beetle husk, a small brass oil lamp beside it.",
+   "faces": [
+    "heavy-lidded grey eyes on the viewer, mouth flat, hair over one eye",
+    "a thin, assured grin on one side only, visible eye gleaming",
+    "stare gone icy, brows low and straight, teeth just bared, ears laid back",
+    "hair blown aside to show both eyes round, a blush across her nose, lips pressed in mortified silence"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--roguery-5",
+   "name": "Stocking-Cosh Runaway Heiress",
+   "twist": "a merchant prince's heiress who took up burglary because it was the only thing she was ever told she could not do, robs her father's friends dressed as a housemaid and tipsy on their wine, and turns stone sober if anyone lays a finger on the real maid who taught her",
+   "personality": "spoiled, flirtatious and merrily tipsy, frighteningly clear-eyed when her one true friend is threatened",
+   "archetypes": [
+    "spoiled rich",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a soft round-cheeked human face with rosy fair skin, large cornflower-blue eyes with long lashes, a tipsy flush over a snub nose and a glossy pouting mouth; long honey-blonde ringlets and fluffy golden wolf ears",
+   "bodyText": "a curvy build with a full bust, nipped waist, round hips and plush thighs, rosy fair human skin showing at the neckline and above the stocking, a well-brushed golden wolf tail",
+   "heightCm": 167,
+   "clothes": "a wine-red housemaid's dress, square-necked and fitted close over a structured bodice, with short puffed sleeves and a full skirt pinned up to mid-thigh over cream knee breeches trimmed with lace, a plain cream apron, a cream linen cap between the ears, one powder-blue silk stocking on the left leg and the right leg bare below the breeches, buckled black shoes",
+   "clothingSubtype": "stolen housemaid's uniform",
+   "kit": "a powder-blue silk stocking knotted round a heavy lump of stolen coin, an open green glass wine bottle, a ring of housekeeper's keys at her waist",
+   "variant": "coin-filled silk stocking",
+   "work": "Roguery: burgles mansions in servant's dress; dusts along a shelf with one hand, then tips the silver into her apron with the other",
+   "palette": [
+    [
+     "wine red",
+     "#7d1f3a"
+    ],
+    [
+     "linen cream",
+     "#f3ead6"
+    ],
+    [
+     "powder blue",
+     "#8fb4d6"
+    ]
+   ],
+   "pose": "High in mid-leap, front knee drawn up and back leg stretched out behind, she whips the coin-heavy blue stocking sideways at full stretch in her right hand. Her left arm flings out wide for balance, gripping the wine bottle by its neck. Skirt, ringlets and tail stream behind her; her cheeks are still flushed, but her eyes are sharp and furious.",
+   "shape": "leap",
+   "setting": "At noon, in rain, in the salt court: a courtyard of raked white salt, a single black post, canvas awnings, water jars on a shelf.",
+   "faces": [
+    "dreamy blue eyes on the viewer, rosy cheeks, lips in a light expectant pout",
+    "a dazzling, sure-of-herself grin, head tipped, one ear flopped sideways",
+    "flush faded, eyes clear and cold, brows sharp, small fangs bared",
+    "eyes round as coins, cap slipping over one ear, mouth agape, blushing to the neck"
+   ]
+  }
+ ],
+ "tokens": 8764,
+ "secs": 79
+}

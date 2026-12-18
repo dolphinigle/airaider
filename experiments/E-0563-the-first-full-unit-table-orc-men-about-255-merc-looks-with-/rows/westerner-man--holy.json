@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 leap, bare-chested drifter hurdling with a torn-off weathervane; 2 thrust or lunge, near-naked glazier driving a stained-glass glaive; 3 lean, silver-haired cook eyeing a gold coin beside his \"legendary\" roasting spit; 4 sit, armoured prince plucking a lyre beside a second cup; 5 kneel or crouch, liveried climber trimming a ram's hoof by a glowing bell; 6 side swing, beaming old army doctor whipping a chained censer. No shape repeats. Haul, draw, recline and overhead are left out. Sit and kneel are used once each, far under the cap. With the scenery hidden: a joyful chase, a paid bodyguard, a flirt over money, a private vigil, a careful chore, a mad cure."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--holy-1",
+   "name": "European Weathervane Vagabond",
+   "twist": "a runaway drifter who goes only where his stolen chapel weathervane points, and pretends not to notice that it has pointed at his captain for three years",
+   "personality": "sunny, restless and allergic to orders, yet melts completely at one word of praise",
+   "archetypes": [
+    "free spirit",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a European face with fair, wind-reddened skin, a straight freckled nose, bright hazel eyes, a wide mouth and a dimpled square chin, shaggy copper-blond hair blown across his brow",
+   "bodyText": "hunk build, broad shoulders, a full smooth chest, a tight narrow waist and strong calves, fair freckled skin bare from throat to hips",
+   "heightCm": 178,
+   "clothes": "a sleeveless weathered-teal wool coat hanging wide open over a bare chest, a russet neckerchief, low-slung straw-coloured buckskin breeches torn off at the knee, a rope belt, bare feet with cord-wrapped ankles",
+   "clothingSubtype": "open-coated vagabond",
+   "kit": "a chest-high iron weathervane rod topped with a gilded cockerel and arrow that glows with holy light",
+   "variant": "gilded chapel weathervane",
+   "work": "Intimidation: looms over a debtor with the glowing cockerel an inch from his nose; then beams and looks round for his captain's nod",
+   "palette": [
+    [
+     "weathered teal",
+     "#2f6f73"
+    ],
+    [
+     "straw gold",
+     "#d9b45b"
+    ],
+    [
+     "russet",
+     "#8a3f24"
+    ]
+   ],
+   "pose": "High in a hurdling leap, front knee driven up and back leg trailing, bare chest open and coat flying behind him, he whips the weathervane forward one-handed in his right fist, its gilded cockerel blazing, his left arm flung wide for balance, laughing with his whole face.",
+   "shape": "leap",
+   "setting": "In the afternoon, in a storm, in the field of spears: rusted spears standing upright among scarlet poppies, split shields, a toppled war chariot, a low blood-red sun.",
+   "faces": [
+    "head tilted, hair in his eyes, an easy half-smile at the viewer",
+    "a huge open grin, eyes bright, chin lifted as if waiting to be praised",
+    "brows down and teeth bared, wet hair stuck to his brow, eyes hard on the viewer",
+    "cheeks scarlet, eyes round, mouth in a wobbling delighted gape"
+   ]
+  },
+  {
+   "id": "westerner-man--holy-2",
+   "name": "European Stained-Glass Bodyguard",
+   "twist": "a glazier sellsword who will not lift his glaive until the purse is counted, and who forces free scarves and hot pies on anyone in his charge who looks cold",
+   "personality": "dry, flat and strictly business in every sentence, fussing like a father in every action",
+   "archetypes": [
+    "team mom/dad",
+    "heartless sellsword"
+   ],
+   "changed": "",
+   "face": "a European face with fair cool-toned skin, a heavy brow, a strong broken-bridged nose, pale grey eyes and a wide clean-shaven jaw, thick dark-brown hair tied in a short tail with two thin elven braids at the temples",
+   "bodyText": "bara build, massive shoulders and arms, a huge smooth chest, sharply sculpted abs and thick thighs, fair skin bare almost everywhere",
+   "heightCm": 184,
+   "clothes": "a narrow elven harness of plum hide straps crossing his bare chest, one leaf-shaped silver pauldron on the left shoulder, a snug plum elven loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bare thighs, tall sea-green laced elven boots, a sea-green knitted scarf round his neck",
+   "clothingSubtype": "elven harness and loincloth",
+   "kit": "a glaive with a broad leaf blade of sea-green and plum stained glass set in lead, glowing from within",
+   "variant": "stained-glass glaive",
+   "work": "Artistry: scores and snaps coloured glass along a drawn line; presses soft lead round each pane with his thumb",
+   "palette": [
+    [
+     "deep plum",
+     "#4b2346"
+    ],
+    [
+     "sea-glass green",
+     "#7fc2a0"
+    ],
+    [
+     "lead silver",
+     "#8f98a3"
+    ]
+   ],
+   "pose": "In a long low lunge, front thigh bent deep and back leg driven straight, he rams the glowing glass glaive forward at waist height, right hand at the butt and left hand guiding the shaft, chest twisted open, coloured light spilling over his abs, his face bored and unblinking.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in the cold, in the courtroom: black oak panelling, an iron-barred dock, a judge's bench high as a pulpit, huge gold scales.",
+   "faces": [
+    "flat grey stare, mouth level, scarf snug at his throat",
+    "one corner of his mouth hitched in a sure, dry grin, brow raised",
+    "jaw clenched, heavy brow low, a cold glare straight at the viewer",
+    "eyes wide, ears and cheeks red, lips pressed tight as if caught being kind"
+   ]
+  },
+  {
+   "id": "westerner-man--holy-3",
+   "name": "European Roasting-Spit Chosen One",
+   "twist": "a silver-haired camp cook who swears his blessed roasting spit is Dawnpiercer, lance of prophecy, and whose destined true love is always whoever's gold weighs the most",
+   "personality": "grandiose, velvet-voiced and shamelessly mercenary, with a secret title for every gesture",
+   "archetypes": [
+    "chuunibyou hero",
+    "kanedere"
+   ],
+   "changed": "",
+   "face": "a European face with fair rosy skin, a long elegant nose, crinkled bright-blue eyes and high cheekbones, swept-back silver hair and a neat waxed silver moustache",
+   "bodyText": "mature build, a handsome man in his fifties with broad shoulders, a solid deep chest and a trim firm waist under close cloth, fair skin showing at the hands and face",
+   "heightCm": 181,
+   "clothes": "a high-collared saffron brocade jacket in southern desert style, buttoned to the throat and cut tight over chest and arms, a wide pomegranate silk sash, narrow ivory silk trousers gathered close at the ankle, curled-toe pomegranate slippers, three gold rings",
+   "clothingSubtype": "fitted southern court brocade",
+   "kit": "a shoulder-high gilded roasting spit with a crank handle and a glowing sun-forged tip, a fat gold coin, a small spice pouch on the sash",
+   "variant": "gilded roasting spit",
+   "work": "Cooking: turns a joint over the coals by the spit's crank; flicks saffron from his fingertips with a sweeping flourish",
+   "palette": [
+    [
+     "saffron",
+     "#e39a1f"
+    ],
+    [
+     "pomegranate",
+     "#8e1b3a"
+    ],
+    [
+     "ivory",
+     "#f0e2c4"
+    ]
+   ],
+   "pose": "Leaning back with one elbow on the counter and his ankles crossed, hips at an easy slant, he holds a gold coin up beside his cheek between two fingers of his right hand, his left hand resting on the upright spit, one silver brow arched in a slow, smitten smile.",
+   "shape": "lean",
+   "setting": "At noon, in rain, in the assay office: a slate floor, tall leaded windows, dark timber beams. An oak counter with brass balance scales.",
+   "faces": [
+    "chin raised, one silver brow arched, a knowing little smile",
+    "a dazzling rakish grin under the moustache, gold coin held beside his cheek",
+    "nostrils flared, brows slashed down, a theatrical hero's glare at the viewer",
+    "moustache askew, cheeks pink, eyes bulging, mouth fallen open in outrage"
+   ]
+  },
+  {
+   "id": "westerner-man--holy-4",
+   "name": "European Second-Cup Lyre Prince",
+   "twist": "a prince without a country whose sun-strung lyre burns demons to ash, who pays for a second cup at every table and answers with a riddle when asked who it is for",
+   "personality": "gracious, remote and faintly amused, as if he had already read how this ends",
+   "archetypes": [
+    "aloof prince",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a European face with very fair porcelain skin, a high-bridged narrow nose, heavy-lidded violet-blue eyes, a fine sharp jaw and a small mole under the left eye, long straight black hair falling past his collar",
+   "bodyText": "hunk build, tall, wide square shoulders, a strong chest and a lean waist shaped by the plate, fair skin showing at the throat, hands and face",
+   "heightCm": 188,
+   "clothes": "white-enamelled half-plate fitted close to the body, breastplate chased with pale-gold sunrays, layered pauldrons, plate greaves and sabatons, a midnight-blue padded doublet open at the throat, close midnight-blue breeches, a short midnight half-cape on one shoulder, bare hands",
+   "clothingSubtype": "white-enamelled princely half-plate",
+   "kit": "a small pale-gold lyre strung with threads of sunlight, two pewter cups",
+   "variant": "sun-strung lyre",
+   "work": "Lore: traces a worn crest in an old book with one fingertip; plucks a single glowing string to test an old verse",
+   "palette": [
+    [
+     "white enamel",
+     "#e9edf2"
+    ],
+    [
+     "midnight blue",
+     "#1c2a5a"
+    ],
+    [
+     "pale gold",
+     "#d6b66a"
+    ]
+   ],
+   "pose": "Seated sideways with one armoured leg stretched out and the other foot drawn up, back straight, he rests the lyre against his raised thigh, left hand steadying its frame and right fingers parting two glowing strings, his head inclined, a small private smile on his lips.",
+   "shape": "sit",
+   "setting": "At dawn, in clear weather, in the barrel booths: giant tipped barrels, curved oak staves, black iron hoops, red cushions, pale sawdust. Two pewter cups on a small table.",
+   "faces": [
+    "heavy-lidded calm gaze, lips closed, black hair framing his face",
+    "a slow, certain smile, chin slightly raised, eyes gleaming with a secret",
+    "eyes narrowed to ice, jaw set, brows drawn faintly together",
+    "composure broken, violet-blue eyes wide, a vivid blush over the bridge of his nose"
+   ]
+  },
+  {
+   "id": "westerner-man--holy-5",
+   "name": "European Bell-Ram Steward",
+   "twist": "a stable hand who worked out that a blessed bell on a prize ram keeps ghouls off a whole valley, and intends to ride that one ram all the way to a lord's chair",
+   "personality": "quick, tireless and politely certain he is the cleverest man present, with a plan for every handshake",
+   "archetypes": [
+    "ambitious",
+    "genius"
+   ],
+   "changed": "",
+   "face": "a European face with fair sun-flushed skin, a short straight nose, sharp green eyes, thick level brows and a broad cleft chin, sandy hair cropped at the sides and neatly parted on top",
+   "bodyText": "bara build, towering shoulders, a huge chest and sculpted abs showing through damp linen, thick smooth forearms, fair skin at the throat and arms",
+   "heightCm": 187,
+   "clothes": "a steward's forest-green livery waistcoat buttoned tight across his chest, an oat linen shirt open at the neck with sleeves rolled above the elbow, plain charcoal wool breeches, a short hide work apron, polished black knee boots",
+   "clothingSubtype": "plain steward's livery",
+   "kit": "a large brass handbell glowing with holy light, a short hooked hoof knife",
+   "variant": "blessed brass handbell",
+   "work": "Animal Handling: pares a ram's hoof in thin curls; runs a flat palm down its flank to settle it",
+   "palette": [
+    [
+     "forest livery green",
+     "#2f5a34"
+    ],
+    [
+     "charcoal wool",
+     "#33302e"
+    ],
+    [
+     "oat linen",
+     "#dccba4"
+    ]
+   ],
+   "pose": "Down on one knee beside a great white curl-horned ram, he holds its bent foreleg across his thigh with his left hand and draws the hoof knife along the hoof with his right, forearms flexed, the glowing handbell set by his boot, his face lifted with a keen, calculating half-smile.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lamplight, in clear weather, in the flax field: straight strips of sky-blue flax flowers, a tall scarecrow in dented armour, striped beehives on posts.",
+   "faces": [
+    "alert green eyes, one brow slightly up, a polite measuring look",
+    "a bright winning grin, chin high, sure of the prize",
+    "brows level and hard, lips thin, a sharp impatient glare",
+    "parted hair sprung loose, eyes huge, cheeks red, a lopsided grimace"
+   ]
+  },
+  {
+   "id": "westerner-man--holy-6",
+   "name": "European Be-Well Censer Doctor",
+   "twist": "an army doctor drilled for thirty years by a healing order to say 'be well' before every blow, who beams with joy at each patient who stops moving and writes him down as cured",
+   "personality": "placid, obedient and tender in manner, with pure glee bubbling up the moment he is allowed to treat someone",
+   "archetypes": [
+    "psycho",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a European face with pale fair skin, hollow cheeks, a hooked nose, very wide light-brown eyes and deep smile lines, iron-grey hair combed flat to the skull and a short trimmed grey beard",
+   "bodyText": "mature build, a wiry-strong man near sixty with square shoulders, a firm chest and long sinewy arms, pale fair skin at the face, throat and hands",
+   "heightCm": 178,
+   "clothes": "a fitted celadon elven officer's coat with a high collar, leaf-shaped copper epaulettes and a double row of copper leaf buttons, its short skirts swept back, a rust-red officer's sash across the chest, close indigo-violet breeches, tall indigo riding boots, rust-red gloves",
+   "clothingSubtype": "elven field officer's uniform",
+   "kit": "a heavy pierced-copper censer on a long chain, filled with white holy fire, a roll of bandage at the belt",
+   "variant": "chained censer flail",
+   "work": "Doctor: winds a bandage in perfectly even turns; pats the finished knot twice and smiles",
+   "palette": [
+    [
+     "pale celadon",
+     "#c9d3b0"
+    ],
+    [
+     "copper rust",
+     "#b5533c"
+    ],
+    [
+     "indigo violet",
+     "#3a2f5b"
+    ]
+   ],
+   "pose": "Boots braced wide and hips wrung round, he whips the blazing censer in a flat arc at waist height, its chain stretched taut from his right fist, his left hand gripping the slack by his hip, coat skirts flaring, white fire streaming from the copper, his eyes huge and his smile blissful.",
+   "shape": "side swing",
+   "setting": "In the morning, in drifting dust, in the spill town: an alchemist's works burst open, dripping ooze, dissolved bones, glistening pools, acid-eaten wood.",
+   "faces": [
+    "a mild fixed smile, very wide unblinking eyes on the viewer",
+    "a blissful toothy grin, deep smile lines, eyes shining too brightly",
+    "the smile gone, eyes bulging, teeth clenched in the grey beard",
+    "smile slipped sideways, brows shot up, flat hair sticking up, cheeks blotched pink"
+   ]
+  }
+ ],
+ "tokens": 10414,
+ "secs": 95
+}

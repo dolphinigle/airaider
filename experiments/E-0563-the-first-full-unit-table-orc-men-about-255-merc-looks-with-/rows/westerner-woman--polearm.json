@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 bored truce-broker stabs out sideways while she checks a coin (thrust or lunge); 2 grinning smith strolls on tumbling logs, pole held as a balance bar (walk or stride); 3 scowling hedge-warden feeds a wren nesting in her weapon (kneel or crouch); 4 scarred kennel-mistress bounds with a war flail, fox cub in her collar (leap); 5 brand-new corporal commands a row of helmeted turnips (power stance); 6 blushing mine-shorer caught with a chin-high stack of clay cups (haul carry or drag). No shape repeats, the crowded side swing, sit, lean and recline are avoided, and without scenery the six still read as indifference, clowning, grudging tenderness, fierce rescue, vanity and embarrassment."
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--polearm-1",
+   "name": "European Coin-an-Insult Truce-Broker",
+   "twist": "a hired truce-broker who names her price once, adds a coin for every insult, and spends all the insult money buying her old alley gang out of debtors' jail",
+   "personality": "Dry, bored and strictly business, with a street brawler's temper that only shows when someone touches her crew",
+   "archetypes": [
+    "heartless sellsword",
+    "delinquent"
+   ],
+   "changed": "",
+   "face": "a European face, fair cool-toned skin, heavy-lidded grey eyes, a straight nose with a small old break, a full lower lip with a thin scar through it, choppy jaw-length ash-blonde hair shaved close over one ear",
+   "bodyText": "a voluptuous build, very full bust, narrow waist, wide hips and heavy thighs, fair skin showing at the deep neckline, the bare shoulders and the laced gaps down both legs",
+   "heightCm": 173,
+   "clothes": "a skintight plum hide bodice laced down the front with a deep neckline, skintight plum hide breeches laced open in a narrow gap down each outer thigh, a slate-blue half-cape pinned at the back of the neck, straw-yellow silk garters, long fingerless gloves, knee boots with brass toe caps",
+   "clothingSubtype": "laced-hide street duellist",
+   "kit": "a shoulder-high brandistock, a slim dark wooden staff with one long and two short steel blades sprung from its tip; a fat coin purse on her belt; one gold coin",
+   "variant": "three-bladed brandistock",
+   "work": "Negotiation: slides a contract across the table with one finger; stacks the coins for each insult in a neat row",
+   "palette": [
+    [
+     "plum hide",
+     "#5b1f3d"
+    ],
+    [
+     "straw silk",
+     "#e0cf8e"
+    ],
+    [
+     "slate blue",
+     "#4a6480"
+    ]
+   ],
+   "pose": "Hips cocked and weight sunk on her bent right leg, she drives the brandistock straight out sideways in her right hand, arm fully extended, its three blades punched through a round shield. She is not even looking: her left hand holds a gold coin up before her half-lidded, unimpressed eyes.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in gloom, in the green-copper lung: a low foundry, split vent stones, long copper vent fins, old bellows. A battered round wooden shield.",
+   "faces": [
+    "half-lidded and bored, lips closed, one brow a hair higher than the other",
+    "a crooked, cocky grin on one side, chin tipped up, eyes narrowed in triumph",
+    "jaw set and teeth bared, brows hard down, the scar on her lip pulled white",
+    "eyes popped wide and mouth hanging open, cheeks pink, all her cool gone"
+   ]
+  },
+  {
+   "id": "westerner-woman--polearm-2",
+   "name": "Roman Hedgehog-Joke Smith",
+   "twist": "a company smith who has never once hurried, hammers a joke into every weapon she mends, and is still waiting for an enemy to laugh before the iron hedgehog lands",
+   "personality": "Easygoing and endlessly amused, happiest when a terrible joke goes down badly",
+   "archetypes": [
+    "joker",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin flushed warm over the cheeks, a strong high-bridged nose, round dark brown eyes with laugh lines, a wide mouth with a gap between the front teeth, thick black curls tied up in a messy knot",
+   "bodyText": "a curvy build, full bust, soft waist and round hips, with a smith's firm forearms, fair skin bare at the arms, the collarbones and a strip of midriff, wet with rain",
+   "heightCm": 169,
+   "clothes": "an orc-style company work uniform: a sleeveless pine-green wool tunic cropped at the ribs and fastened with boar-tusk toggles, a broad tan hide belt with an iron ring buckle, tan hide breeches rolled at the knee, cranberry cloth wraps on forearms and shins, heavy hobnailed ankle boots",
+   "clothingSubtype": "orcish work uniform, tusk-toggled",
+   "kit": "a shoulder-high morning-star pole, an ash haft topped with a spiked iron ball forged as a smiling curled hedgehog, two arrows stuck in the haft; a small smith's hammer in her belt",
+   "variant": "hedgehog morning-star pole",
+   "work": "Smithing: taps a spike into place with the small hammer; holds the piece up and snorts at her own joke",
+   "palette": [
+    [
+     "pine green",
+     "#2f5b46"
+    ],
+    [
+     "tan hide",
+     "#b98a57"
+    ],
+    [
+     "cranberry",
+     "#a52a45"
+    ]
+   ],
+   "pose": "Strolling along the top of rolling logs, one boot planted on a turning log and the other knee lifted high for the next step, she holds the arrow-stuck morning-star pole level across her hips in both hands like a tightrope walker's bar. Her curls are dripping, her hips sway, and her gap-toothed grin is completely untroubled.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in rain, in the woodpile yard: a long stacked woodpile under a lean-to, a chopping block with an axe in it, wood chips. Tumbling logs.",
+   "faces": [
+    "relaxed and sleepy-eyed, a lazy half smile, one curl stuck to her forehead",
+    "a huge gap-toothed grin, cheeks bunched, eyes crinkled nearly to slits",
+    "brows drawn level and mouth flat, the laughter switched off, stare steady",
+    "mouth a round O, brows shot up under her curls, cheeks blazing red"
+   ]
+  },
+  {
+   "id": "westerner-woman--polearm-3",
+   "name": "European Wren-Nest Hedge-Warden",
+   "twist": "a hedge-warden with a fearsome glare who has not swung her crook-pike in three weeks because a wren nested in its curve, and who growls at anyone who calls that kind",
+   "personality": "Gruff, blunt and full of complaints, yet slow to anger and careful with every living thing",
+   "archetypes": [
+    "gentle giant",
+    "grump"
+   ],
+   "changed": "kept gentle giant as fearsome by glare, scars and wolf fur rather than by size, to suit the dealt slender build and height",
+   "face": "a European face, fair skin thick with freckles, a long narrow jaw, pale green eyes under heavy straight auburn brows, three old claw scars across one cheekbone, waist-long auburn hair in two loose braids",
+   "bodyText": "a slender build, long legs, a narrow waist and a small firm bust, lean shoulders, fair freckled skin bare at the midriff, the back, the shoulders and one whole thigh",
+   "heightCm": 167,
+   "clothes": "a northern outfit cut bare: a heather-lilac wool band top crossed over the bust and tied behind the neck, a low-slung oatmeal wool skirt split to the hip over short chestnut hide shorts, a grey wolf-fur collar, knotwork-tooled chestnut belt, fur-cuffed hide boots",
+   "clothingSubtype": "bare-midriff northern furs",
+   "kit": "a shoulder-high crook-pike, a pale wooden shaft with a short spear point and a wide curled iron crook, a small wren's nest with a brown wren sitting in the crook; a pouch of dried apricots",
+   "variant": "crook-headed shepherd's pike",
+   "work": "Nature: ties a bent sapling upright with twine; crumbles soil between her fingers and scowls at it",
+   "palette": [
+    [
+     "heather lilac",
+     "#9a86b8"
+    ],
+    [
+     "oatmeal wool",
+     "#d9cbb0"
+    ],
+    [
+     "chestnut hide",
+     "#6b3f2a"
+    ]
+   ],
+   "pose": "Squatting low on her heels with her knees apart, the crook-pike lying flat on the ground before her, she cups her left hand over the little nest as a sunshade. With her right finger and thumb she holds out a crumb of dried apricot to the wren, brows in a ferocious scowl, lips softly parted.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, under a clear sky, in the cave town: pale cone-shaped rock spires, round doors, knotted ropes, apricots drying on a flat ledge, coloured rugs.",
+   "faces": [
+    "a level glower, heavy brows low, mouth pressed into a flat line",
+    "a reluctant, proud grin breaking through the scowl, freckled cheeks lifted",
+    "a thunderous glare, nostrils flared, teeth showing, the claw scars creased",
+    "caught being kind: eyes wide, cheeks crimson under the freckles, mouth twisted in denial"
+   ]
+  },
+  {
+   "id": "westerner-woman--polearm-4",
+   "name": "European Fox-Cub Kennel-Mistress",
+   "twist": "a scarred kennel-mistress who forgives every enemy aloud in the gentlest voice while she flattens him, and hides whichever orphaned cub she found this week in her fur collar",
+   "personality": "Terrible to look at and serene to listen to, with a sly wink and a weakness for anything small and furry",
+   "archetypes": [
+    "scary softie",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a European face, pale rosy skin, a broad brow and a soft rounded jaw, deep blue eyes, a long diagonal scar from forehead to cheek across the nose, short tousled snow-blonde hair pushed back from her face",
+   "bodyText": "a curvy build, full round bust, trim waist, wide hips and strong thighs, pale rosy skin bare at the stomach, the upper chest, the arms and the thighs, crossed with a few old bite scars",
+   "heightCm": 162,
+   "clothes": "a cropped marigold bodice with boned cups and short puffed off-shoulder sleeves, tiny ink-navy laced hip shorts, a navy garter belt holding thigh-high marigold wool stockings, low buckled navy boots, a very deep white fur collar clasped high at the neck",
+   "clothingSubtype": "skimpy kennel-hand's bodice and shorts",
+   "kit": "a hinged war flail, a long ash haft with an iron-studded striking bar swinging from a short chain at its end; a small red fox cub tucked in the fur collar; a dog whistle on a cord at her hip",
+   "variant": "long-hafted war flail",
+   "work": "Animal Handling: lifts a pup by the scruff to check its ears; brushes burrs from a hound's coat",
+   "palette": [
+    [
+     "marigold",
+     "#e6a11e"
+    ],
+    [
+     "ink navy",
+     "#1f2747"
+    ],
+    [
+     "fur white",
+     "#f1ece2"
+    ]
+   ],
+   "pose": "High in a bounding leap, front knee drawn up and back leg stretched long behind her, she whips the war flail round at waist height in both hands, its studded bar flung out at the end of the taut chain. The fox cub peeks from her fur collar, ears flat. Her scarred face is perfectly calm, smiling tenderly.",
+   "shape": "leap",
+   "setting": "At noon, in snowfall, in the iron snowmelt pit: a high quarry, stone basins, a cast-iron furnace, flat iron masks, half-shaped snow bricks.",
+   "faces": [
+    "calm and still, deep blue eyes steady, the faintest kindly smile under the scar",
+    "a warm, sly grin, one eye in a wink, the fur collar brushing her chin",
+    "a black, murderous glare, scar drawn tight, lips curled off her teeth",
+    "melting: eyes huge and shining, cheeks hot pink, mouth wobbling between a snarl and a squeal"
+   ]
+  },
+  {
+   "id": "westerner-woman--polearm-5",
+   "name": "Roman Turnip-Drill Corporal",
+   "twist": "a corporal promoted three days ago who rehearses her commands on turnips in helmets, and has made the one that looks most like her second-in-command",
+   "personality": "Grand, theatrical and sure of her own beauty, with a beginner's nerves showing at every seam",
+   "archetypes": [
+    "narcissist",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a Roman face, clear fair skin, a fine aquiline nose, large amber-brown eyes with long lashes, high arched brows, a small beauty mark beside the mouth, glossy dark chestnut hair in a high tail with one perfect curl at each temple",
+   "bodyText": "a slender young adult build, long neck, small high bust, narrow waist and long slim legs, fair skin showing at the throat and in a band of bare thigh above the boots",
+   "heightCm": 170,
+   "clothes": "an orc-style officer's uniform cut close to the body: a fitted moss-green hide tunic coat ending at the hip with a double row of bone buttons, a stiff boar-bristle crest on one shoulder, a vermilion sash across the chest, short fitted moss-green breeches, tall bone-white laced boots to mid-thigh",
+   "clothingSubtype": "body-hugging orcish officer's uniform",
+   "kit": "a shoulder-high Jeddart staff, a long slim single-edged blade riveted along the upper shaft with a small side hook, a vermilion tassel below it; a brand-new corporal's baton in her belt",
+   "variant": "long-bladed Jeddart staff",
+   "work": "Leadership: straightens a recruit's helmet with two fingers; sweeps an arm forward and poses until the line moves",
+   "palette": [
+    [
+     "moss green",
+     "#6e7a35"
+    ],
+    [
+     "vermilion",
+     "#c73a22"
+    ],
+    [
+     "bone white",
+     "#e8dfc9"
+    ]
+   ],
+   "pose": "Chest out and chin high, one tall boot planted on an upturned crate, she holds the Jeddart staff grounded upright in her left hand and flings her right arm forward, palm open in grand command. Her back is arched a little too far, her mouth open mid-order, her eyes darting nervously sideways.",
+   "shape": "power stance",
+   "setting": "At night by lamplight, storm rain at the open hatch, in the turnip cellar: dirt walls, piled purple turnips, salt fish on strings. An upturned crate, a row of turnips in helmets.",
+   "faces": [
+    "chin lifted, lashes low, a small self-satisfied smile",
+    "a dazzling, theatrical grin, one brow arched, head tossed back a little",
+    "brows pinched and lips pursed in an outraged officer's scowl, cheeks puffed",
+    "mouth wide in horror, eyes round, one perfect curl sprung loose over her nose"
+   ]
+  },
+  {
+   "id": "westerner-woman--polearm-6",
+   "name": "Roman Secret-Cup Mine-Shorer",
+   "twist": "a flat-voiced mine-shorer who props every tunnel before anyone asks, fires a clay cup for each soldier in the company, and would rather be buried than be caught giving them out",
+   "personality": "Cool, blunt and sparing with words, until someone thanks her and she turns scarlet",
+   "archetypes": [
+    "hajidere",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a Roman face, smooth fair skin, a straight nose running flush from the brow, dark violet-grey eyes, strong level black brows, full unsmiling lips, blunt-fringed black hair cut straight at the collarbones",
+   "bodyText": "a voluptuous build, heavy full bust, cinched waist, broad soft hips and thick thighs, fair skin bare at one shoulder, the cleavage and the sides of the hips",
+   "heightCm": 165,
+   "clothes": "a copper scale cuirass shaped to the bust with a low neckline and one bare shoulder, a single layered copper pauldron on the other, catfolk-style teal silk trousers slit open at the hips and gathered at the ankle, a twisted ivory silk sash hung with tiny round bells, copper greaves over soft curl-toed boots",
+   "clothingSubtype": "one-shouldered scale armour over catfolk silks",
+   "kit": "a rhomphaia, a long straight wooden haft with an equally long, gently curved single-edged blade, shoulder-high in all; a tall stack of small unglazed clay cups; a miner's chalk line at her sash",
+   "variant": "long-bladed rhomphaia",
+   "work": "Mining: wedges a timber prop tight with her shoulder; lays a palm flat on the rock and holds still",
+   "palette": [
+    [
+     "burnished copper",
+     "#b5652f"
+    ],
+    [
+     "deep teal",
+     "#1f6f78"
+    ],
+    [
+     "ivory silk",
+     "#efe6d0"
+    ]
+   ],
+   "pose": "Frozen mid-step with her knees close and one heel lifted, she hugs a tall wobbling stack of clay cups to her scaled breastplate with her left arm, chin pressed on the topmost cup to steady it. Her right hand trails the rhomphaia low, blade tip down by her boot. Her face is stiffly blank and burning scarlet.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in snowfall, in the marl kiln wood: shallow marl pits, scarred brick moulds, striped drying frames among bare trees. A small brick kiln.",
+   "faces": [
+    "blank and cool, level brows, lips closed, gaze perfectly steady",
+    "a small, sure grin she has not quite managed to hide, eyes warm",
+    "an icy stare, brows lowered a fraction, jaw tight, lips thin",
+    "scarlet to the ears, eyes wide and glassy, lips clamped in a wavy line"
+   ]
+  }
+ ],
+ "tokens": 11888,
+ "secs": 110
+}

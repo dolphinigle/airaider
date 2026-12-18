@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 dragging a loaded iron-shod stretcher through snow by its poles: haul carry or drag. 2 mid-air heel-click in the rain, wooden clogs worn on his fists: leap. 3 seated with an iron canary cage on his thigh, finger through the bars, eyes far away: sit. 4 spinning backhand with a silver candelabrum, sneering over his shoulder: turn. 5 yawning while one arm heaves an open easel high: overhead. 6 belly-first charge in a spiked cuirass, arms flung back: thrust or lunge. No shape repeats. The crowded shapes (kneel, side swing, throw, walk) are avoided. With the scenery hidden, they still read as a medic hauling, a novice dancing, a miner with his bird, a dandy duelling, a lazy hero and a willing battering ram."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--melee-unorthodox-1",
+   "name": "European Stretcher-Pole Avenger",
+   "twist": "a field doctor who drags every fallen comrade home on the same iron-shod stretcher, then walks back out and breaks its poles over whoever felled them, one blow for every stitch",
+   "personality": "steady, commanding and protective; gives orders nobody remembers agreeing to, and never lets a debt of blood go unpaid",
+   "archetypes": [
+    "born leader",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a European face with fair, wind-reddened skin, a broad straight nose, a heavy square jaw with short auburn stubble, deep-set grey eyes and thick auburn hair tied back in a short tail",
+   "bodyText": "a bara build, huge shoulders, thick chest and heavy arms filling out his tunic, a flat hard waist, fair skin showing at the face, throat and bare forearms",
+   "heightCm": 189,
+   "clothes": "a thick madder-red wool tunic with a band of plain woven braid at the neck, sleeves shoved up to the elbows, cut to the hip and belted tight; a short undyed sheepskin shoulder cape; dark pine-green wool trousers bound from ankle to knee with cream wrappings; fur-lined turnshoe boots; a belt pouch of rolled bandages",
+   "clothingSubtype": "plain northern wool, field healer",
+   "kit": "a canvas stretcher with two long iron-shod ash poles, a strapped wooden medicine chest, bandage rolls and splints",
+   "variant": "iron-shod stretcher",
+   "work": "Doctor: winds a bandage tight around a splint; ties off a stitch and bites the thread",
+   "palette": [
+    [
+     "madder red",
+     "#a63a2e"
+    ],
+    [
+     "sheepskin cream",
+     "#e6dac0"
+    ],
+    [
+     "pine green",
+     "#2f4a3a"
+    ]
+   ],
+   "pose": "Leaning hard forward in a heavy step, he drags the loaded stretcher behind him, one pole end gripped in each fist at his hips, its far ends ploughing furrows. The medicine chest, splints and bandage rolls are strapped on the canvas. His forearms strain, his cape is dusted white, and his jaw is set as he glares ahead.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in snowfall, in the elder ruins: vast wrong-angled ruins, warped stone, tentacles from cracks, staring eyes, violet glow.",
+   "faces": [
+    "a level, weighing look, brows low, mouth closed and calm",
+    "a broad, assured grin with one brow raised, chin up",
+    "teeth bared, brows crushed together, a cold promise in the grey eyes",
+    "eyes wide and mouth dropped open, cheeks flushing red to the ears"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-unorthodox-2",
+   "name": "European Clog-Fisted Novice",
+   "twist": "a novice clog-maker who misheard his first lesson in clog-fighting, put them on his hands instead of his feet, won the bout, and now cheerfully teaches it that way to everyone",
+   "personality": "loud, sunny and unstoppable; asks a hundred questions, waits for no answers, and celebrates other people's good news harder than they do",
+   "archetypes": [
+    "genki",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a European face of a young adult man with fair, rosy skin, a scatter of freckles over a wide snub nose, round ruddy cheeks, a strong cleft chin, bright hazel eyes and wet, tousled straw-blond hair",
+   "bodyText": "a musclegut build, big muscles with a big round belly, thick arms and heavy thighs, fair freckled skin bare on the arms and at the open throat",
+   "heightCm": 183,
+   "clothes": "a sleeveless mustard-yellow hide jerkin laced skintight down the front, stretched over chest and round belly with the lacing straining; skintight teal wool hose moulded to his thighs and calves; a narrow tool belt with a clog-maker's hooked knife; ankle boots of soft brown hide",
+   "clothingSubtype": "skintight laced craftsman's jerkin and hose",
+   "kit": "a pair of heavy iron-rimmed wooden clogs worn on his fists, a hooked clog knife on the belt",
+   "variant": "iron-rimmed fist clogs",
+   "work": "Crafting: hollows a clog with a long hooked knife; taps an iron rim onto the sole",
+   "palette": [
+    [
+     "mustard yellow",
+     "#d9a62b"
+    ],
+    [
+     "deep teal",
+     "#1f6f78"
+    ],
+    [
+     "alder wood",
+     "#b98253"
+    ]
+   ],
+   "pose": "Caught high in a sideways leap, he clicks his boot heels together to the left, knees bent outward, round belly bouncing against its laces. Both arms are flung wide at shoulder height, a wooden clog worn on each fist with its sole facing out. Wet hair flies up as he beams with his whole face.",
+   "shape": "leap",
+   "setting": "In the morning, in a storm, at the leper gate: small peeling grey side gate, wooden clappers on strings, faded angel mural, barred window, rain puddles.",
+   "faces": [
+    "bright and attentive, brows up, lips parted as if about to ask something",
+    "a huge open grin, cheeks bunched, eyes sparkling",
+    "cheeks puffed and brows knotted, doing his very best glare",
+    "eyes popping, mouth a wide wobbling oval, blushing across the freckles"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-unorthodox-3",
+   "name": "European Canary-Cage Survivor",
+   "twist": "the only miner to walk out of a collapsed siege tunnel, who carried the canary out in its iron cage, now fights with that cage on its chain while the bird rides his shoulder, and tells every captain flatly which of his plans will kill people",
+   "personality": "curt, dry and unflinchingly honest; steady in any danger, undone by silence, gentle only with the bird",
+   "archetypes": [
+    "blunt",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a European face with very pale skin, high hollow cheekbones, a narrow high-bridged nose, a small old scar through the left brow, shadowed dark blue eyes and jaw-length black hair with one early white streak",
+   "bodyText": "a slender build, narrow waist, long limbs and fine wiry muscle, pale smooth skin bare at the chest, stomach and thighs, with a few faint blue coal scars on the ribs",
+   "heightCm": 176,
+   "clothes": "a cropped coal-black waistcoat hanging open over his bare chest and ending above the navel; very short dusty-rose linen breeches rolled high on the thighs, held by a wide black belt; loose black stockings slid down to the calves; scuffed ankle boots; a thin rose neckerchief",
+   "clothingSubtype": "skimpy miner's undress, cropped waistcoat and short breeches",
+   "kit": "a dented round iron birdcage on a long chain, a live yellow canary inside it, a small brass candle lamp",
+   "variant": "chained iron birdcage",
+   "work": "Mining: chips along a seam with a short pick; lifts his lamp to watch the canary",
+   "palette": [
+    [
+     "coal black",
+     "#25232a"
+    ],
+    [
+     "canary yellow",
+     "#f2cf3a"
+    ],
+    [
+     "dusty rose",
+     "#b9737a"
+    ]
+   ],
+   "pose": "He sits on the ground with one bare leg stretched out and the other knee drawn up, shoulders slack. The iron birdcage rests on his outstretched thigh, its chain pooled beside his hip. His left forefinger reaches through the bars to the canary while his right hand holds the candle lamp near. His face is lifted, his eyes wide and far away.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in fog, at the hanging drops: porcelain path, floating blue roofs, strings of motionless water drops, a round mirror pool.",
+   "faces": [
+    "a flat, tired stare, lips pressed in a straight line",
+    "a crooked, knowing grin that finally reaches the shadowed eyes",
+    "eyes narrowed to slits, lip curled, jaw tight",
+    "pupils tiny, brows shot up, mouth half open and pale cheeks suddenly pink"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-unorthodox-4",
+   "name": "European Candelabrum Heartthrob",
+   "twist": "a lord's envoy who declares swords vulgar, duels with the silver candelabrum from whichever table he last dined at, and has left every hostess in four duchies one candlestick short and in love",
+   "personality": "velvet-voiced, vain and disdainful; flatters beautifully, remembers no names, and considers losing his temper a thing for servants",
+   "archetypes": [
+    "snob",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a European face with smooth ivory skin, a long aristocratic nose, sharply arched brows, a beauty mark under the right eye, full lips, pale green eyes and glossy chestnut hair swept back in waves",
+   "bodyText": "a bara build with a massive chest, broad back, thick thighs and sculpted abs outlined under close-cut cloth, ivory skin showing only at the face and hands",
+   "heightCm": 186,
+   "clothes": "a high-collared plum velvet doublet cut to hug every line of chest, waist and arm, closed with a row of small silver buttons; pale mint silk cuffs and a folded mint neckcloth; close-fitted plum breeches; polished black knee boots with silver buckles",
+   "clothingSubtype": "body-hugging court velvet",
+   "kit": "a heavy five-branched silver candelabrum with stubs of white candle",
+   "variant": "silver five-branched candelabrum",
+   "work": "Negotiation: slides a sealed treaty across the table; pours the other side's wine with a slow smile",
+   "palette": [
+    [
+     "plum velvet",
+     "#5b2350"
+    ],
+    [
+     "table silver",
+     "#c9ced6"
+    ],
+    [
+     "pale mint",
+     "#a9d8c2"
+    ]
+   ],
+   "pose": "Mid-spin on the ball of his left foot, his broad back turned to the viewer, he whips the candelabrum round in a backhand strike, right arm extended behind him at chest height, silver branches leading. His left hand rests elegantly at the small of his back. He looks over his right shoulder with a bored, superior half-smile.",
+   "shape": "turn",
+   "setting": "In the afternoon, in falling ash, at the horizon of wings: wings of stone, pale fan vanes, gold sunrise plates around a single sunrise.",
+   "faces": [
+    "lids half lowered, one brow arched, faintly unimpressed",
+    "a slow, dazzling, seductive grin with the chin tilted down",
+    "nostrils flared, lips thin, an icy look down the long nose",
+    "composure cracked, brows leaping, mouth agape, ivory cheeks scarlet"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-unorthodox-5",
+   "name": "European Yawning Easel Hero",
+   "twist": "a portrait painter who claims his three-legged easel is Trinity Fang, slayer of the Last Moon, announces every strike by a title longer than the fight, and lies down for a nap the moment it is over",
+   "personality": "grandiose in speech and lazy in everything else; certain destiny will do most of the work, and irritatingly often right",
+   "archetypes": [
+    "chuunibyou hero",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a European face with fair skin, a slim straight nose, a pointed chin, long drowsy amber eyes, a stripe of cobalt paint across one cheekbone and messy, ear-length copper-orange hair",
+   "bodyText": "a lean build, tight defined abs, long smooth arms and a narrow waist, fair skin bare across the chest, stomach and hips, smudged with paint",
+   "heightCm": 178,
+   "clothes": "a ragged grey wolf-pelt mantle slung over one shoulder and fastened by a fang clasp, leaving his chest bare; a necklace of carved fangs; low-slung cobalt-blue hide trousers laced up the outer thighs with skin showing through the lacing; one bare arm wrapped in cobalt cord; grey fur-topped boots",
+   "clothingSubtype": "bare-chested wolfkin pelt and laced hide",
+   "kit": "a chest-high three-legged oak easel with iron-tipped legs, a bundle of brushes tied at the belt",
+   "variant": "iron-tipped painter's easel",
+   "work": "Artistry: squints past an upright brush to measure a face; lays in one long stroke of blue",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2450b0"
+    ],
+    [
+     "wolf grey",
+     "#8b8f94"
+    ],
+    [
+     "copper orange",
+     "#d9652a"
+    ]
+   ],
+   "pose": "Weight rolling onto his front foot, hips loose and back arched, he heaves the open easel high above his head in his right hand, its three iron-tipped legs splayed forward like claws. His left hand half covers an enormous yawn. One amber eye is open and gleaming, and the pelt mantle swings out behind him.",
+   "shape": "overhead",
+   "setting": "At dawn, in rain, in the masters' tombs: long undercroft, carved stone guildmasters lying on tombs, rusted shears and hammers, blue votive lamps.",
+   "faces": [
+    "drowsy, lids drooping, mouth slack at one corner",
+    "a grand, gleaming hero's grin with the chin thrown high",
+    "brows slashed down, one eye blazing through fallen copper hair",
+    "wide awake at last, eyes round, jaw dropped, hair sticking up"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-unorthodox-6",
+   "name": "Roman Hedgehog-Plate Alchemist",
+   "twist": "a Roman alchemist who tests his pain salves by putting on a spiked cuirass and running into things belly first, and reviews each collision afterward in one flat, satisfied sentence",
+   "personality": "dry as chalk and impossible to alarm; expects the worst, enjoys it thoroughly, and recommends it to no one",
+   "archetypes": [
+    "deadpan snarker",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair skin, a strong aquiline nose, full soft cheeks, a round dimpled chin, heavy-lidded brown eyes and short dark-brown curls combed forward over the brow",
+   "bodyText": "a chubby build, a big soft belly, full cheeks, little visible muscle, plump fair arms and soft sides bulging at the cuirass straps, faint pink bruises on the bare upper arms",
+   "heightCm": 184,
+   "clothes": "a rounded brass cuirass made to fit his big belly, studded all over with short blunt-tipped spikes and ending at the waistband, its side straps showing bare soft flanks; spiked brass shoulder caps over bare arms; fitted wine-red breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; verdigris-green greaves over brown boots",
+   "clothingSubtype": "spiked brass half-armour",
+   "kit": "a spiked brass belly cuirass, spiked shoulder caps, a row of small stoppered salve jars on a strap across his back",
+   "variant": "spiked belly cuirass",
+   "work": "Alchemy: dabs a green salve on his own bruise; scrapes verdigris from a copper plate into a jar",
+   "palette": [
+    [
+     "hedgehog brass",
+     "#c99a3b"
+    ],
+    [
+     "wine red",
+     "#6e1f33"
+    ],
+    [
+     "verdigris green",
+     "#4fa08a"
+    ]
+   ],
+   "pose": "Driving off his long back leg, he hurls himself forward belly first, the spiked cuirass leading, spine arched and front knee deeply bent. Both plump arms are flung back behind him with palms open. His chin is up and his cheeks are flushed, his expression perfectly flat except for one tiny, pleased curl at the corner of his mouth.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in bitter cold, in the gold vault: round vault, walls of small gold drawers, one crown on a velvet pillar, coins in trays, frosted breath.",
+   "faces": [
+    "utterly blank, heavy lids, one brow a hair higher than the other",
+    "a smug, full-cheeked grin, eyes half closed but fixed on the viewer",
+    "a cold, level scowl, curls shadowing the brow, lips pressed thin",
+    "cheeks blazing pink, eyes wide, lips caught in a startled wobbling smile"
+   ]
+  }
+ ],
+ "tokens": 9104,
+ "secs": 84
+}

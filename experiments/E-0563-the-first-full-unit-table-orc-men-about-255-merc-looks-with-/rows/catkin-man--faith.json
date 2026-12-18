@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 toyger daredevil hurling a ribboned javelin (throw or toss); 2 shy \"dark lord\" lying beside a stone cat, sheltering it with his cape (recline or lie); 3 drowsy sword-gilder slumped on the blade he paints (lean); 4 prim sneerer blocking a spirit with a relic gauntlet while hiding a naughty book behind his back (brace or block); 5 bear knight tipping slime out of his boot (sit); 6 smiling saint sending white fire from a steel fan, a stolen handkerchief at his heart (cast or channel). No shape repeats, none is one of the table's fullest except lean and sit (6 each), and with the scenery hidden they read as a dare, a secret kindness, a nap, a cover-up, a chore and a jealous blessing."
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--faith-1",
+   "name": "Toyger Ribbon-Javelin Daredevil",
+   "twist": "a trench-jumping daredevil who throws his blessed javelin as far ahead as he can, then races the whole company to fetch it, and sews a new ribbon on its tail for every dare he has won",
+   "personality": "restless, grinning and proud; cannot refuse a dare, salutes a worthy foe and is bored by any safe road",
+   "archetypes": [
+    "thrill-seeker",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a toyger cat's head with bright orange fur and bold black tiger stripes, a broad white muzzle, rounded ears, one ear notched, wide amber eyes, no hair on the head",
+   "bodyText": "hunk furry build, broad shoulders, narrow waist and hard round muscle, orange fur striped black with a cream-white chest; bare striped arms and a long ringed tail",
+   "heightCm": 181,
+   "clothes": "a sleeveless vermilion hide jerkin laced skintight up both sides so every muscle shows through, skintight bone-cream hide breeches laced down the outer thighs with slits of striped fur between the laces, sky-blue cloth wraps from wrist to elbow, soft ankle boots",
+   "clothingSubtype": "skintight laced-hide skirmisher",
+   "kit": "a blessed javelin with a leaf-shaped silver head and a tail of sky-blue and vermilion ribbons, two spare javelins in a hide back-quiver, a needle case on the belt",
+   "variant": "ribboned blessed javelin",
+   "work": "Tailoring: pulls a long thread tight through a ribbon hem, then bites the thread off with a fang",
+   "palette": [
+    [
+     "vermilion",
+     "#d8432b"
+    ],
+    [
+     "bone cream",
+     "#e9dcc0"
+    ],
+    [
+     "sky blue",
+     "#5aa9d6"
+    ]
+   ],
+   "pose": "At the instant of release, his weight slams onto his bent front leg and his back toes drag. His right arm is stretched far forward, the javelin just leaving his open fingers with its head blazing white and its ribbons streaming. His left arm is flung back for balance, his tail is whipped out straight, and he grins with all his fangs showing.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, in gloom, in the dug-in ruins: trenches through a fallen city, rows of tents, a timber palisade, company banners, weapon racks.",
+   "faces": [
+    "chin up, ears pricked, a small daring half-smile, amber eyes fixed on the viewer",
+    "a huge fanged grin, one brow cocked, whiskers spread wide",
+    "ears flat, muzzle wrinkled, fangs bared, a hard proud stare",
+    "ears shot straight up, eyes perfectly round, cheeks puffed, mouth hanging open in a crooked gape"
+   ]
+  },
+  {
+   "id": "catkin-man--faith-2",
+   "name": "Lilac-Point Skull-Sceptre Dark Lord",
+   "twist": "a painfully shy miner who proclaims himself the Dread Lord of the Ninth Pit, with a cursed eye under his patch, and who sneaks out on wet nights to keep the rain off a stone cat",
+   "personality": "booming and sinister for exactly one sentence, then tongue-tied; hides from company and does his kindnesses where nobody can see",
+   "archetypes": [
+    "chuunibyou villain",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a Balinese cat's head with pale cream fur shading to a dusky lilac mask and lilac ears, a soft full muzzle, one wide ice-blue eye, a black eyepatch stitched with a silver star over the other, shaggy dark violet hair falling over his brow",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, thick arms and heavy thighs, pale cream fur with lilac forearms and a snow-white chest and belly; nearly all of him bare",
+   "heightCm": 183,
+   "clothes": "a short black-violet cape with a ragged high collar and acid-lime lining, two crossed black hide straps with silver studs framing his bare chest, a brief black-violet loincloth on a wide silver-buckled belt, black hide bracers, bare legs and bare paws",
+   "clothingSubtype": "skimpy theatrical dark lord",
+   "kit": "a short black iron sceptre topped with a silvered saint's skull, its eye sockets lit with pale spirit fire, a miner's chisel on the belt",
+   "variant": "silver skull sceptre",
+   "work": "Mining: taps a chisel along a rock seam, then levers the loosened block free with his weight",
+   "palette": [
+    [
+     "black violet",
+     "#3a2352"
+    ],
+    [
+     "acid lime",
+     "#b5d334"
+    ],
+    [
+     "worn silver",
+     "#b9bec8"
+    ]
+   ],
+   "pose": "Stretched out on his side, belly resting on the stone and knees loosely bent, he props himself on his right elbow with the glowing sceptre lying beside him. His left arm holds his cape out like a tent over a small stone cat tucked against his chest. His wet hair drips, and his one eye looks up, wide and embarrassed at being caught.",
+   "shape": "recline or lie",
+   "setting": "At night, by lamplight, in rain, in the stone village: a grey stone square, stone bread on stone stalls, stone apple trees, a small stone cat.",
+   "faces": [
+    "head ducked into the high collar, ears half lowered, his one blue eye peeking up at the viewer",
+    "a grand villain's fanged grin, chin high, two fingers framing the starred eyepatch",
+    "ears back, brow low under violet hair, teeth clenched, his one eye glaring",
+    "ears drooping sideways, eyepatch slipped askew over a perfectly ordinary eye, muzzle flushed, mouth wobbling"
+   ]
+  },
+  {
+   "id": "catkin-man--faith-3",
+   "name": "Chausie Sleep-Gilding Flamberge Knight",
+   "twist": "a sword-gilder who dozes through sermons, drills and sieges, and paints blessings on blades so that they will burn bright enough to wake him when a fight worth having finally comes",
+   "personality": "drowsy, mild and unhurried until blood is spilled, then wide awake, smiling and frightening",
+   "archetypes": [
+    "nemuidere",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a chausie cat's head with ticked sandy-tawny fur, tall black-tipped ears, dark tear lines, a long lean muzzle, heavy-lidded yellow-green eyes, tousled blue-black hair flattened on one side from sleep",
+   "bodyText": "hunk furry build, wide shoulders, deep chest and strong forearms, sandy-tawny fur with faint leg bars and a pale buff chest showing at the open collar",
+   "heightCm": 179,
+   "clothes": "a plain ecru linen shirt with the collar unlaced and the sleeves rolled past the elbows, tucked into plain fitted gentian-blue wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a simple rope belt, scuffed brown boots, gold paint smudged on the cuffs",
+   "clothingSubtype": "plain craftsman's linen and wool",
+   "kit": "a tall wavy-bladed flamberge with gold flame patterns half painted down its flat, a fine gilding brush, a small clay pot of gold paint hung from the belt",
+   "variant": "gilded flamberge greatsword",
+   "work": "Artistry: draws a brush of gold down the flat of a blade, then blows softly on the wet line",
+   "palette": [
+    [
+     "ecru linen",
+     "#d9c9a3"
+    ],
+    [
+     "gentian blue",
+     "#2f55a8"
+    ],
+    [
+     "leaf gold",
+     "#e0aa2c"
+    ]
+   ],
+   "pose": "Slumped against the upright flamberge, he lets it carry his weight, his left arm hooked round its crossguard and his cheek squashed on his own forearm. His right hand trails the brush down the flat, leaving a glowing gold line that wanders slightly crooked. One boot is crossed over the other, his tail hangs limp, and his eyes are barely open above a sleepy smile.",
+   "shape": "lean",
+   "setting": "At dusk, under a clear sky, in the lava forge: a volcanic cavern, a river of bright lava, a black anvil, a chain bridge, half-made greatswords upright in cinders.",
+   "faces": [
+    "head tipped to one side, eyelids half down, a vague sleepy look at the viewer",
+    "a slow, lazy grin with one fang showing, yellow-green eyes suddenly bright",
+    "fully awake, pupils thin as slits, ears forward, a cold snarl",
+    "hair on end, ears askew, eyes huge, a smear of gold paint across his nose, mouth agape"
+   ]
+  },
+  {
+   "id": "catkin-man--faith-4",
+   "name": "Snowshoe Relic-Gauntlet Prig",
+   "twist": "a prim temple inspector who raids quack shops for cursed jars, sneers at everything on the shelves, and confiscates every racy woodcut book for his own very private study",
+   "personality": "dry, superior and impeccably mannered; insults his friends to their faces and has a far dirtier mind than any of them",
+   "archetypes": [
+    "hinedere",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a snowshoe cat's head with seal-brown fur, a crisp white blaze and white muzzle, neat dark ears, narrow sapphire eyes with one brow always raised, a small brass monocle, no hair on the head",
+   "bodyText": "bara furry build, huge shoulders, massive chest and sculpted abs, thick arms, seal-brown fur with white paws and a bright white chest; chest, abs and upper arms bare",
+   "heightCm": 190,
+   "clothes": "an ivory shoulder mantle with a stiff high collar primly buttoned at the throat and nothing beneath it, leaving his chest and abs bare, a broad cherry-red waist sash knotted at the hip, low-slung ivory breeches open down the sides to show his thighs, polished knee boots",
+   "clothingSubtype": "revealing temple inspector's vestments",
+   "kit": "a silver relic gauntlet on the right arm, engraved with knotwork, a verdigris saint's medallion set in its palm, a slim red book of woodcuts",
+   "variant": "silver relic gauntlet",
+   "work": "Intimidation: plants one gauntleted hand on the table beside a suspect, then leans in slowly with a raised brow",
+   "palette": [
+    [
+     "ivory",
+     "#f1eadb"
+    ],
+    [
+     "cherry red",
+     "#a3122f"
+    ],
+    [
+     "verdigris",
+     "#4fa08b"
+    ]
+   ],
+   "pose": "Braced on a deep back leg, his bare abs tight, he holds his silver right forearm up before his chest. A lunging green smoke-spirit flattens against the round shield of white light flaring from the gauntlet's palm. His left hand hastily hides a slim red book behind his hip. His monocle hangs loose and he sneers sidelong, his muzzle faintly flushed.",
+   "shape": "brace or block",
+   "setting": "In the cold morning, in the apothecary shop: shelves of glass jars with leeches, roots and snakes, tiny drawers, a brass mortar, a stuffed pelican.",
+   "faces": [
+    "one brow raised above the monocle, muzzle tilted up, a cool look of mild contempt",
+    "a smug, closed-lipped smirk widening to one fang, eyes knowing",
+    "ears flat, lip curled off his fangs, sapphire eyes narrowed to slits",
+    "monocle popping off, ears folded back, white muzzle flushed deep pink, mouth open in stammering denial"
+   ]
+  },
+  {
+   "id": "catkin-man--faith-5",
+   "name": "Cream Ragamuffin Cistern Knight",
+   "twist": "a huge armoured knight who wades the sewers before every dawn to bless the poor quarter's water, quite certain that nobody will thank him and that they will foul it again by supper",
+   "personality": "gives away his boots, his bread and his sleep while explaining in a flat voice why none of it will help",
+   "archetypes": [
+    "nice guy",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a ragamuffin cat's head with thick cream and pale apricot fur, a great fluffy cheek ruff, a broad blunt muzzle, small rounded ears, tired moss-green eyes with heavy pouches under them, no hair on the head",
+   "bodyText": "bear furry build, enormous and thick all over, barrel chest, heavy solid belly and tree-trunk arms, cream and apricot fur with a paler white chest ruff spilling over the collar",
+   "heightCm": 192,
+   "clothes": "a bottle-green brigandine with pewter rivets cut short at the waist, dented pewter pauldrons and vambraces, a mustard quilted collar, fitted mustard wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; pewter knee plates and heavy armoured boots",
+   "clothingSubtype": "short brigandine and half-plate",
+   "kit": "a long-hafted morningstar with silver spikes round a ball of blessed rock salt, a bandolier of corked clay vials",
+   "variant": "silver-spiked salt morningstar",
+   "work": "Alchemy: grinds blessed salt in a stone mortar, then taps the powder into a clay vial",
+   "palette": [
+    [
+     "pewter",
+     "#7c8791"
+    ],
+    [
+     "mustard",
+     "#c99a1e"
+    ],
+    [
+     "bottle green",
+     "#1f4a35"
+    ]
+   ],
+   "pose": "Sitting heavily with his knees wide and his shoulders sagging, he holds one armoured boot upside down in his right hand, a long rope of green slime sliding out of it. His left hand steadies the morningstar leaning on his shoulder-side knee. His bare furry foot is lifted clear, toes spread, and he watches the slime with weary, deadpan resignation.",
+   "shape": "sit",
+   "setting": "At dawn, in gloom, in the sewers: vaulted stone drains, dripping ooze, glistening pools, dissolved bones, an acid-eaten wooden crate beneath him.",
+   "faces": [
+    "level, tired eyes, ears relaxed, the flat patient look of a man expecting bad news",
+    "a warm, lopsided grin pushing up his fluffy cheeks, eyes crinkled but open",
+    "brow heavy, ears back, ruff bristling, lower fangs showing",
+    "ruff puffed to twice its size, eyes round, a blob of green slime sliding down his forehead"
+   ]
+  },
+  {
+   "id": "catkin-man--faith-6",
+   "name": "Bay-Cat Handkerchief Fan Saint",
+   "twist": "a serene squad-leader who blesses everyone he meets, remembers every person who has ever smiled too long at his captain, and forgives them only after he has fanned them down a flight of stairs",
+   "personality": "gentle, soft-spoken and faintly bawdy; his kindness is real, and so is what happens to anyone who comes between him and his beloved",
+   "archetypes": [
+    "yandere",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a bay cat's head with deep chestnut-red fur, pale stripes on the cheeks, small dark round ears, a gentle rounded muzzle, large soft rose-brown eyes that never quite blink, long silver-white hair in a loose braid over one shoulder",
+   "bodyText": "musclegut furry build, big muscles with a big round belly, thick shoulders and heavy arms, chestnut-red fur with a pale peach chest just visible at the throat",
+   "heightCm": 181,
+   "clothes": "a high-necked plum wool coat cut to the hips and buttoned close over his chest and round belly, hugging both, long tight sleeves with peach silk cuffs, snug plum trousers tucked into tall soft boots, a wide jade-green silk belt wound twice below the belly",
+   "clothingSubtype": "body-hugging temple officer's coat",
+   "kit": "a large steel folding war-fan with jade-lacquered ribs and peach silk leaves, a lace-edged peach handkerchief",
+   "variant": "steel prayer war-fan",
+   "work": "Leadership: lays a calm hand on a recruit's shoulder, then points the closed fan down the line",
+   "palette": [
+    [
+     "plum",
+     "#6b1f4a"
+    ],
+    [
+     "soft peach",
+     "#f0a58c"
+    ],
+    [
+     "jade",
+     "#5fbf9a"
+    ]
+   ],
+   "pose": "Upright and calm, his weight on his back foot, he extends his right arm with the steel fan spread wide, and a broad curling fan-shape of white spirit fire pours off its ribs. His left hand presses a peach handkerchief over his heart. His silver braid and tail stream sideways, and he smiles tenderly with wide, fixed eyes.",
+   "shape": "cast or channel",
+   "setting": "At noon, in a storm, on the night market steps: a steep crooked stone stairway, tiny stalls, round red paper lanterns, skewers over coals, a cat-headed arch.",
+   "faces": [
+    "a soft, saintly smile, head slightly bowed, rose-brown eyes steady on the viewer",
+    "a radiant fanged grin, cheeks lifted, the peach handkerchief held to his cheek",
+    "the smile still in place but the eyes wide and cold, pupils tiny, ears flattened",
+    "ears straight up, muzzle flushed, braid coming undone, the handkerchief clutched to his mouth"
+   ]
+  }
+ ],
+ "tokens": 11011,
+ "secs": 101
+}

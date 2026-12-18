@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "elf-man--survival-1",
+   "name": "Avalanche-Reed Mug Sipper",
+   "twist": "a winter scout who lived nine days under an avalanche by breathing through one hollow reed, and has used the same reed ever since to drink from everybody else's mug",
+   "personality": "wry, unkillable and utterly shameless; owes money to the whole wall crew and greets each of them like a favourite cousin",
+   "archetypes": [
+    "tough survivor",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a narrow, weathered elf face with long ears, the left one nicked by frostbite, sharp cheekbones, pale wind-burnt skin, sly hazel eyes, a crooked smile, and shaggy chestnut hair with one white streak",
+   "bodyText": "slender build, long-limbed and wiry with narrow hips and a slim waist; only the face, throat and strong bony hands show",
+   "heightCm": 183,
+   "clothes": "a plain mustard wool patrol coat, belted tight at the waist and cut to mid-thigh, its front closed by two rows of mismatched buttons from many regiments; a cranberry knitted scarf, slate wool trousers, and worn tall boots bound with cord",
+   "clothingSubtype": "plain infantry winter uniform with borrowed buttons",
+   "kit": "an arm-long hollow drinking reed, a coil of cord and a dented tin cup hanging from the belt",
+   "variant": "hollow breathing reed",
+   "work": "Survival: teaches avalanche craft; probes deep snow with the long reed, then scoops out a breathing hollow with both hands",
+   "palette": [
+    [
+     "mustard wool",
+     "#c99a2e"
+    ],
+    [
+     "slate blue-grey",
+     "#4d5a68"
+    ],
+    [
+     "cranberry",
+     "#9c2238"
+    ]
+   ],
+   "pose": "Leaning sideways with one elbow on a barrel top, hips cocked and long legs crossed at the ankle, he stretches his neck toward an arm-long reed. His right fingers steady it between his lips, its far end dipped in a steaming wooden mug. His left hand hangs loose at his belt. One eyebrow is raised, his cheeks hollowed mid-sip.",
+   "shape": "lean",
+   "setting": "At dawn, in gloom, in the shieldloom palisade: screens of painted round shields lashed to snow-bent beams, hide lacing. A barrel with a steaming wooden mug.",
+   "faces": [
+    "a lazy half-smile, one eyebrow up, hazel eyes sizing up the viewer",
+    "a broad crooked grin, chin lifted, eyes creased with cheek",
+    "jaw set hard, brows low, a cold survivor's stare",
+    "eyes wide, lips pursed round nothing, ears shot upright, caught in the act"
+   ]
+  },
+  {
+   "id": "elf-man--survival-2",
+   "name": "Flat-Voiced Snow-Citadel Builder",
+   "twist": "a snow-shelter builder who declares every little snow hut the Eternal Citadel of the White Doom in a completely flat voice, carves a throne inside each one, and will not let anyone sleep there until they have knelt",
+   "personality": "bone-dry, unhurried and sincerely convinced of his own legend; insults the storm as if it were a late servant",
+   "archetypes": [
+    "deadpan snarker",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a handsome, stony elf face with long swept-back ears, a straight nose, a square jaw, light brown skin, half-lidded ice-blue eyes, a painted white crescent under the right eye, and black hair in a high knot",
+   "bodyText": "hunk build, broad shoulders, full chest and thick arms tapering to a trim waist, every muscle clear under close-fitted cloth; only the face and neck are bare",
+   "heightCm": 186,
+   "clothes": "a waist-length quilted teal jacket fitted close to the chest and arms, its high collar trimmed in cream fur, with a copper crescent clasp at the throat; fitted dark teal wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; cream fur mittens and knee-high fur boots with copper buckles",
+   "clothingSubtype": "fitted quilted snow-builder's dress",
+   "kit": "a sword-long curved bone snow knife with a copper-bound grip and a carved crescent pommel",
+   "variant": "long bone snow knife",
+   "work": "Survival: builds snow shelters; slices blocks from packed snow with the long knife, then sets them in a rising spiral and shaves the joints smooth",
+   "palette": [
+    [
+     "deep teal",
+     "#0f6670"
+    ],
+    [
+     "bright copper",
+     "#c8703a"
+    ],
+    [
+     "cream fur",
+     "#efe3c8"
+    ]
+   ],
+   "pose": "Feet wide and hips twisted, he sweeps the long bone knife level through a chest-high block of packed snow, his right arm stretched across his body and the blade halfway through. His left mitten presses flat on top of the block. Powder curls along the cut. His face stays perfectly blank, eyes half-lidded, chin regally high.",
+   "shape": "side swing",
+   "setting": "In the morning, in a snowstorm, in the snow bear den: deep white pit, two huge white bears, blue frozen pool, claw-grooved walls. A half-built snow hut.",
+   "faces": [
+    "heavy-lidded and blank, chin slightly raised",
+    "the smallest smug curl of one corner of the mouth, eyes gleaming with certainty",
+    "brows drawn down, icy stare, lips pressed thin",
+    "eyes suddenly round, a dark blush over the nose, mouth a small stiff line"
+   ]
+  },
+  {
+   "id": "elf-man--survival-3",
+   "name": "Boot-Print Jealous Tracker",
+   "twist": "a prim tracker who can name any man by his boot print, keeps a clay cast of his greatest rival's sole to prove his own is better, and notes in a locked little book exactly whose prints lead to whose tent at night",
+   "personality": "immaculately proper in speech, viciously competitive, and far too well informed about everyone's evenings",
+   "archetypes": [
+    "rival",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a delicate, haughty elf face with long fine ears, fair rosy skin, a pointed chin, a beauty mark beneath the lower lip, violet eyes behind small round brass spectacles, and sleek pale-mint hair cut straight at the jaw",
+   "bodyText": "slender build, graceful and lightly toned, with a smooth bare chest, flat stomach, slim waist and the side of one long thigh showing",
+   "heightCm": 177,
+   "clothes": "a sleeveless jade silk long vest hanging fully open over a bare chest and stomach, edged in plum embroidery; a wide plum sash, close ivory trousers slashed open along the outer thighs and tied with ribbons, long fingerless plum gloves, and polished soft knee boots",
+   "clothingSubtype": "open silk vest over bare skin, slashed trousers",
+   "kit": "a clay cast of a boot sole, a small brass-locked notebook tucked in the sash, a notched tracking stick hung at the hip",
+   "variant": "clay boot-print cast",
+   "work": "Survival: tracks people and beasts; measures a print against the notched stick, then pours wet clay into it and lifts out the cast",
+   "palette": [
+    [
+     "jade silk",
+     "#2fa077"
+    ],
+    [
+     "ripe plum",
+     "#6b2a5e"
+    ],
+    [
+     "ivory",
+     "#f1e8d6"
+    ]
+   ],
+   "pose": "Balanced on his left leg, back mostly to us, he twists at the waist to look down over his right shoulder, his right boot kicked up behind him with the sole showing. His right hand holds a clay boot cast beside that sole. His left arm floats out for balance, vest swinging open. His lips are pursed, his cheeks pink with outrage.",
+   "shape": "turn",
+   "setting": "In the afternoon, in falling snow, in the lantern orchard: pear trees, striped felt awnings, hanging copper rings, painted wicker panniers. A line of boot prints in the snow.",
+   "faces": [
+    "prim and composed, chin tucked, violet eyes level over the spectacles",
+    "a triumphant little smirk, one brow arched, eyes bright with a secret",
+    "nostrils flared, teeth clenched, glaring over the rims",
+    "scarlet to the ear tips, spectacles slipping, mouth open in denial"
+   ]
+  },
+  {
+   "id": "elf-man--survival-4",
+   "name": "Never-Rising Hammock Scrounger",
+   "twist": "a wilderness scrounger who has sworn to live off the land without ever getting up, lifts lords' dinners from his hammock with a split-cane pole, and always drops half on the poorest doorstep within reach",
+   "personality": "drowsy, charming and light-fingered; plans a perfect theft for an hour to save himself six steps",
+   "archetypes": [
+    "rogue",
+    "slacker"
+   ],
+   "changed": "",
+   "face": "a roguish elf face with long ears hung with small gold hoops, warm bronze skin, a broken-and-mended nose, sleepy amber eyes, a dimpled chin, and tousled sun-bleached blond hair falling over one brow",
+   "bodyText": "hunk build, big smooth chest, defined abs, heavy shoulders and strong bare thighs, warm bronze skin showing almost everywhere",
+   "heightCm": 179,
+   "clothes": "a tiny cobalt wool vest, open and cropped at the ribs, with a white sheepskin collar; a snug cobalt breechclout tied with tangerine cords at the bare hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; white sheepskin leg wraps from ankle to knee and soft hide shoes",
+   "clothingSubtype": "breechclout and cropped sheepskin vest",
+   "kit": "a knotted rope hammock and a long split-cane reaching pole with a pinching tip",
+   "variant": "split-cane reaching pole",
+   "work": "Survival: forages and scrounges; slings the rope hammock between two anchors, then plucks fruit and eggs from high ledges with the cane pole",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2450b8"
+    ],
+    [
+     "tangerine",
+     "#f08a24"
+    ],
+    [
+     "sheepskin white",
+     "#f4efe4"
+    ]
+   ],
+   "pose": "Sprawled on his back in a sagging rope hammock, one leg dangling over the edge and the other knee drawn up, he reaches a long cane pole upward with his right hand, a ripe apricot pinched in its split tip. His left hand is tucked behind his head. His chest is stretched open, his eyes sleepy, his smile sly.",
+   "shape": "recline or lie",
+   "setting": "At noon, in clear cold air, in the cave town: pale cone-shaped rock spires, round doors, pigeon holes, coloured rugs airing. Apricots drying on a ledge above a hammock.",
+   "faces": [
+    "eyes half shut, a faint contented smile, hair over one brow",
+    "a warm dimpled grin, one eye winking, gold hoops swinging",
+    "fully awake for once, amber eyes narrowed, jaw tight",
+    "eyes popping open, brows high, a sheepish grimace and flushed ears"
+   ]
+  },
+  {
+   "id": "elf-man--survival-5",
+   "name": "Backwards-Walking Omen Pathfinder",
+   "twist": "a pathfinder who obeys all four hundred rules of the old ranger's omen book, and enters every cursed place walking backwards so that it will think he is already leaving",
+   "personality": "placid, dutiful and immovable; will halt a whole army for one magpie and apologise politely for the delay",
+   "archetypes": [
+    "by-the-book",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a calm, strong elf face with long ears pierced by tiny bone charms, deep tan skin, a wide jaw, a thin scar through the left eyebrow, gentle grey-green eyes, and dark auburn hair in one thick braid over the shoulder",
+   "bodyText": "bara build, massive chest and shoulders, huge arms, thick thighs and sharply sculpted abs, all pressing against tight laced hide; deep tan skin shows at the bare arms and through the lacing",
+   "heightCm": 188,
+   "clothes": "a sleeveless bone-white hide jerkin, skintight, laced with poppy-red cord down the chest and both sides so strips of skin show, ending at the waist; skintight charcoal hide breeches laced along the outer thighs, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; red cord wound round both wrists, and charcoal ankle boots",
+   "clothingSubtype": "skintight laced hide with charm cords",
+   "kit": "a large wooden spool of white trail cord, a small brass oil lantern at the hip, a thumb-worn little book strapped to the thigh",
+   "variant": "trail-cord spool",
+   "work": "Survival: marks safe ways in and out; pays white cord off the spool step by step, then knots a bone charm at every turning",
+   "palette": [
+    [
+     "bone white",
+     "#e6dcc3"
+    ],
+    [
+     "poppy red",
+     "#d9302c"
+    ],
+    [
+     "charcoal",
+     "#33343a"
+    ]
+   ],
+   "pose": "Facing us, he steps carefully backwards, right leg reaching behind on the toes, weight still on his bent left leg. His left hand holds the big wooden spool against his ribs. His right arm stretches toward us, white cord pinched taut between finger and thumb. The hip lantern swings forward, his braid sways, his face is perfectly serene.",
+   "shape": "walk or stride",
+   "setting": "At night, by lantern, in gloom, in the asylum keep: warped stone, tentacles curling from cracks, staring eyes in the walls, violet glow. White cord along the floor.",
+   "faces": [
+    "serene and attentive, lips softly closed, eyes steady",
+    "a quiet, certain grin, head slightly bowed, bone charms swinging",
+    "brows lowered, jaw squared, a stern and silent warning",
+    "eyes huge, teeth gritted in a wobbling smile, a red-corded hand clutching his braid at the chest"
+   ]
+  }
+ ],
+ "tokens": 8419,
+ "secs": 77
+}

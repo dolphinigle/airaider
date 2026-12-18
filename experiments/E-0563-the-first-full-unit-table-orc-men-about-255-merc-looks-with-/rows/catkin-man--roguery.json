@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 a smiling smuggler shoves a straw-heaped barrow, and the barrow is the contraband (haul carry or drag); 2 a twice-hanged novice sights down an arm-long key he is filing (draw or aim); 3 a big-bellied swindler swings round an iron pole in a spurred kick, forged deed in hand (side swing); 4 a wedding-crasher flings a once-bitten cake over his shoulder (throw or toss); 5 a thief in a stolen watch coat dozes in a cargo sling, hugging a gilded weathercock (recline or lie). No shape repeats. Sit, lean and kneel are avoided because the table is heavy with them. Without the scenery they still read as a smuggling run, a patient craft, a showy brawl, a spoiled feast and a nap on the loot."
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--roguery-1",
+   "name": "Kanaani Declared-Straw Barrow Smuggler",
+   "twist": "a genial smuggler who declares every last straw in his barrow at every border, pays each toll to the copper, and has never once been asked about the stolen barrows",
+   "personality": "Patient, polite and scrupulously correct, with a smile that is always two checkpoints ahead",
+   "archetypes": [
+    "schemer",
+    "by-the-book"
+   ],
+   "changed": "",
+   "face": "a sand-gold spotted cat's head with a broad square muzzle, large wide-set ears, small dark cheek spots, calm pale-green eyes and a mild closed-lipped smile; no hair, only short sleek fur",
+   "bodyText": "bara furry build: huge chest and shoulders, thick arms, sculpted abs; sand-gold fur with dark brown spots and a pale cream chest, a long ringed tail, chest, stomach and outer thighs bare",
+   "heightCm": 189,
+   "clothes": "a short sleeveless moss-green waistcoat hanging wide open over the bare chest, a broad plum sash wound low on the hips, straw-coloured linen breeches slashed open down both outer thighs and tied with cord, rope-soled ankle boots, plum wrist wraps",
+   "clothingSubtype": "open-chested carter",
+   "kit": "a fine carved oak wheelbarrow with an iron-rimmed wheel, heaped with loose golden straw; a bundle of notched toll tally sticks hanging from the sash",
+   "variant": "smuggled oak wheelbarrow",
+   "work": "Roguery: smuggling; he heaps straw over a stolen barrow, then wheels it along at an honest man's pace",
+   "palette": [
+    [
+     "moss green",
+     "#5f7a3a"
+    ],
+    [
+     "straw gold",
+     "#d9b95c"
+    ],
+    [
+     "plum",
+     "#6b2f52"
+    ]
+   ],
+   "pose": "Leaning into the load, front knee bent and back leg driving straight, he shoves the straw-heaped barrow forward, a fist round each handle, shoulders and arms swollen with the weight. The tally sticks swing at his hip, his tail curls up behind him, and his face is turned to us with a mild, perfectly innocent smile.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in thin fog, in the Orcs' home: a sprawling war camp, hide tents, spiked palisades, a muddy track with loose straw.",
+   "faces": [
+    "mild closed-lipped smile, ears upright, pale-green eyes calm and attentive",
+    "broad confident grin showing both fangs, one brow raised, eyes narrowed in amusement",
+    "smile gone, ears flattened, muzzle wrinkled, a cold level glare",
+    "ears shot sideways, eyes round, jaw dropped, a straw stuck to his whiskers"
+   ]
+  },
+  {
+   "id": "catkin-man--roguery-2",
+   "name": "Torbie Twice-Hanged Key Novice",
+   "twist": "a burglar who outlived two hangings and a walling-up, and since the thieves' guild strikes dead men off its rolls, has started over as its keenest novice for the third time",
+   "personality": "Wry about death, dead serious about homework, and the first to volunteer for any lesson",
+   "archetypes": [
+    "tough survivor",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a patched brown-tabby and ginger cat's head, the colours split unevenly down the nose, a notch out of the left ear, a pale scar through one brow, keen copper eyes and a stubborn jaw; no hair, only short dense fur",
+   "bodyText": "hunk furry build: broad shoulders, a strong chest and narrow waist clear under close-fitted cloth; brown tabby fur patched with ginger and a white chest, only the white throat, the hands and a striped tail showing",
+   "heightCm": 180,
+   "clothes": "a close-fitted teal quilted doublet buttoned to the collarbones and darned at both elbows, snug rust-red wool breeches, bone-coloured linen gaiters laced to the knee, soft flat shoes, and a frayed old gallows rope wound twice round the waist as a belt",
+   "clothingSubtype": "fitted burglar's doublet",
+   "kit": "a gaoler's iron key as long as his forearm, a slim steel file, a ring of small blank keys on the rope belt",
+   "variant": "giant gaol key, file",
+   "work": "Roguery: key-cutting; he files one tooth of the key, then sights along it to check the line",
+   "palette": [
+    [
+     "deep teal",
+     "#1f6f73"
+    ],
+    [
+     "rust red",
+     "#a8482a"
+    ],
+    [
+     "bone",
+     "#d8cdb0"
+    ]
+   ],
+   "pose": "Side-on with one foot up on a low stool, he holds the huge iron key straight out in his left hand and sights along it with one eye narrowed, like a marksman. His right hand draws the slim file back along its teeth, elbow high. His tongue tip is caught between his teeth and his notched ear is pricked.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in rain, in the skull taproom: stacked yellow skulls, a candle in every jaw, a giant thighbone bar, dark violet curtains; a low wooden stool.",
+   "faces": [
+    "steady copper eyes, one corner of the mouth tucked up, notched ear tilted",
+    "wide proud grin with a chipped fang, both ears high, eyes bright",
+    "brows low, scarred brow creased, teeth bared, ears pinned back",
+    "fur puffed at the cheeks, eyes huge, a paw clutched to his own throat"
+   ]
+  },
+  {
+   "id": "catkin-man--roguery-3",
+   "name": "Highlander Flagpole-Selling Swindler",
+   "twist": "a velvet-tongued swindler who has sold the company's flagpole to four different barons, and puts on a grand show each time one comes to collect it",
+   "personality": "Warm, shameless and theatrical, convinced that any brawl is only a sale with applause",
+   "archetypes": [
+    "smooth talker",
+    "showman"
+   ],
+   "changed": "",
+   "face": "an apricot cat's head with backward-curling ears, a wide blunt muzzle, full cheeks, sparkling violet eyes, a gold hoop in one ear, and swept-back wavy hair in deep midnight blue with one loose curl on the brow",
+   "bodyText": "musclegut furry build: big muscles with a big round belly, heavy arms and thick thighs; apricot fur with a cream chest and belly, a short bobbed tail, chest, belly and thighs bare",
+   "heightCm": 179,
+   "clothes": "very short brass-buttoned magenta velvet trunks cut high on the thick thighs, a short midnight-blue shoulder cape lined in magenta and clasped across the bare chest with a brass chain, midnight-blue thigh-high boots with big brass spurs, magenta wrist cuffs",
+   "clothingSubtype": "showman's trunks and cape",
+   "kit": "heavy brass star-shaped spurs on both boots, a rolled parchment deed with a dangling red wax seal",
+   "variant": "brass-spurred kicking boots",
+   "work": "Roguery: swindling; he unrolls a forged deed with a flourish, then presses the wax seal down",
+   "palette": [
+    [
+     "hot magenta",
+     "#b8246a"
+    ],
+    [
+     "midnight blue",
+     "#1c2450"
+    ],
+    [
+     "bright brass",
+     "#d0a03a"
+    ]
+   ],
+   "pose": "Right hand clamped high on an iron pole, he swings his whole heavy body out round it, left boot planted against its stone base and right leg lashing out in a wide, level kick, brass spur leading. His left arm is flung out behind with the rolled deed, cape flaring, and he beams at us with all his teeth.",
+   "shape": "side swing",
+   "setting": "At night by firelight, in the cold, at the flagpole: a tall iron flagpole on a stone base, a banner at the top, a drum and a horn at its foot.",
+   "faces": [
+    "silky half-smile, violet eyes half-lidded, one curl on his brow",
+    "dazzling showman's grin, chin high, ears perked, one eye winking",
+    "grin turned to a snarl, brows drawn down, hair tousled",
+    "mouth a perfect O, cheeks flushed, ears sprung straight, curl standing on end"
+   ]
+  },
+  {
+   "id": "catkin-man--roguery-4",
+   "name": "Seychellois Cake-Damning Wedding Crasher",
+   "twist": "a bouncing gate-crasher who has got into forty-one weddings in a stolen usher's uniform, dances harder than any groom, and has not yet met a cake he could forgive",
+   "personality": "Tireless, loud and delighted to be anywhere, and bitterly disappointed by everything served there",
+   "archetypes": [
+    "genki",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a white cat's head with fawn-brown patches over both tall ears and one eye, a long neat wedge muzzle, bright turquoise eyes, a pink nose and very mobile brows; no hair, only short silky fur",
+   "bodyText": "hunk furry build: athletic V-shaped torso, round firm chest, strong thighs; white fur with fawn-brown patches and a pale cream chest, a long fawn tail, a strip of bare stomach showing under the jacket",
+   "heightCm": 182,
+   "clothes": "a tight mint-green usher's jacket cropped above the navel, with white piping and two rows of pearl buttons straining over the chest, skin-hugging white fitted breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, polished coral knee boots, white gloves, a small coral flower pinned at the collar",
+   "clothingSubtype": "fitted ceremonial usher",
+   "kit": "a silver plate stacked with small iced honey cakes, one cake with a single bite gone, a silver cake knife in the boot top",
+   "variant": "stolen cake plate",
+   "work": "Roguery: gate-crashing; he bows guests through a door, then slides the silver off the table behind them",
+   "palette": [
+    [
+     "mint green",
+     "#7fc4a8"
+    ],
+    [
+     "ivory white",
+     "#f2efe4"
+    ],
+    [
+     "coral",
+     "#e0614a"
+    ]
+   ],
+   "pose": "Up on the toes of one boot with the other heel kicked back, he flicks a once-bitten honey cake away over his right shoulder, gloved fingers just opening. His left arm holds the stacked silver plate well out to the side. Crumbs cling to his muzzle, his nose is wrinkled in disgust, and his eyes are still sparkling at us.",
+   "shape": "throw or toss",
+   "setting": "In the afternoon, under a clear sky, in the Elves' home: a city of pale towers grown into giant trees, a broad mossy bough walkway.",
+   "faces": [
+    "bright turquoise stare, brows already lifting in judgement, crumbs on his muzzle",
+    "huge beaming grin, ears straight up, cheeks bunched under his eyes",
+    "nose wrinkled, lips curled off his fangs, brows jammed together",
+    "cheeks stuffed full, eyes popping, ears flat out sideways"
+   ]
+  },
+  {
+   "id": "catkin-man--roguery-5",
+   "name": "Thai-Lilac Sleeping-Watchman Thief",
+   "twist": "a drowsy roof thief who works in a stolen watchman's coat, because nobody has ever questioned a watchman found asleep, and who has dozed through four of his own manhunts",
+   "personality": "Barely awake, impossible to alarm, and drily insulting whenever somebody manages to wake him",
+   "archetypes": [
+    "nemuidere",
+    "deadpan snarker"
+   ],
+   "changed": "",
+   "face": "a plush lavender-grey cat's head with a heavy square jaw, thick cheeks, small rounded ears, a mauve nose and sleepy amber eyes under drooping lids; no hair, only short velvety fur",
+   "bodyText": "bara furry build: massive chest, heavy round shoulders, thick arms and sculpted abs filling out a plain coat; lavender-grey fur with a pale silver chest, a thick tail, the silver chest showing where the collar hangs open",
+   "heightCm": 193,
+   "clothes": "a plain slate-blue wool watchman's coat with pewter buttons, a size too small and left undone to the breastbone, a wide mustard shoulder belt across it, plain slate trousers, heavy oxblood boots, and a broad-brimmed oiled felt hat tipped back on his head",
+   "clothingSubtype": "plain town watch",
+   "kit": "a stolen gilded weathercock as long as his arm, a wooden watchman's rattle hanging from the belt",
+   "variant": "stolen gilded weathercock",
+   "work": "Roguery: roof theft; he unscrews a gilded ornament from its spike, then lowers it on a cord",
+   "palette": [
+    [
+     "slate blue",
+     "#4a5868"
+    ],
+    [
+     "mustard",
+     "#c99a2e"
+    ],
+    [
+     "oxblood",
+     "#6e1f28"
+    ]
+   ],
+   "pose": "He lies back in a wide canvas cargo sling as if in a hammock, one boot crossed over the other knee, the other leg dangling over the edge. His left arm hugs the gilded weathercock to his chest, and his right hand lazily lifts his hat brim with one finger. One amber eye is half open at us, his mouth flat and unimpressed.",
+   "shape": "recline or lie",
+   "setting": "At noon, in light rain, at the house bridge: tall crooked plaster houses in ochre and white, upper floors over the river, a wooden hoist holding a canvas sling.",
+   "faces": [
+    "amber eyes half-lidded, mouth flat, one ear drooping",
+    "slow lopsided smirk with one fang showing, eyes barely open",
+    "lids lowered to slits, jaw set, ears pressed back, a tired and dangerous glare",
+    "both eyes suddenly wide open, fur on end, hat knocked crooked"
+   ]
+  }
+ ],
+ "tokens": 10667,
+ "secs": 100
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "westerner-woman--smithing-1",
+   "name": "European Rapier-Hoop Bladesmith",
+   "twist": "a duelling-sword smith who sells a blade only to someone who can touch her with it, teases every loser about his footwork, and has not made a sale in two years",
+   "personality": "playful, unhurried and fiercely proud; she jokes about everything except her steel",
+   "archetypes": [
+    "tease",
+    "proud warrior"
+   ],
+   "changed": "",
+   "face": "a European face with fair rosy skin, a straight narrow nose, a beauty mark beside full lips, arched brows and grey-green eyes; glossy black hair in a high tail with a loose curl at the temple",
+   "bodyText": "curvy build with a full bust, a narrow waist, round hips and strong thighs; fair rosy skin bare at the shoulders, cleavage and upper thighs",
+   "heightCm": 174,
+   "clothes": "a skintight ice-blue laced hide corset with a low square neckline and brass busk, fitted black-cherry hide breeches laced up the outer thighs with skin showing between the laces, long black-cherry fencing gloves, soft thigh-high boots, a narrow brass-buckled sword belt",
+   "clothingSubtype": "laced hide duellist",
+   "kit": "a slim unsharpened rapier with a swept brass hilt, a small hilt-fitting hammer tucked in the belt",
+   "variant": "hoop-bent rapier",
+   "work": "bladesmith: bends a new blade into a hoop, then lets it straighten and sights along its edge",
+   "palette": [
+    [
+     "ice blue",
+     "#a9cfe0"
+    ],
+    [
+     "black cherry",
+     "#4a1426"
+    ],
+    [
+     "polished brass",
+     "#c99a3b"
+    ]
+   ],
+   "pose": "Standing tall with one boot planted high and her hip cocked, she bends the slim rapier into a full steel hoop before her, right hand gripping the swept hilt, gloved left hand holding the point. Her face is framed inside the hoop, chin tilted, one eye winking, lips in a teasing smile.",
+   "shape": "power stance",
+   "setting": "In the morning, in cold air, in the paper lantern inn: sliding white paper walls, straw mats, a sunken hearth, a crane scroll. A low black lacquer table under her raised boot.",
+   "faces": [
+    "chin tilted, one brow raised, a small knowing smile at the viewer",
+    "a broad cocky grin with one eye winking, curl swinging at her temple",
+    "brows drawn low, jaw set, a proud hard glare straight at the viewer",
+    "eyes wide, cheeks pink, mouth open in an outraged laugh, hair tail flying"
+   ]
+  },
+  {
+   "id": "westerner-woman--smithing-2",
+   "name": "Roman Goblet-Saving Silversmith",
+   "twist": "a silver-cup smith who falls in love with every customer exactly as far as his purse reaches, and falls over everything else, yet has never once let a goblet touch the ground",
+   "personality": "sweet, flustered and shamelessly fond of money; apologises to furniture and flirts with anyone wearing rings",
+   "archetypes": [
+    "kanedere",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair peach skin, a high-bridged nose, large honey-brown eyes, a short upper lip and a flush across the cheeks; wavy strawberry-blonde hair slipping out of a pinned braid crown",
+   "bodyText": "slender build with a long waist, a modest bust, slim hips and long legs; fair peach skin bare at the shoulders, midriff, back and thighs",
+   "heightCm": 163,
+   "clothes": "a structured coral silk bandeau bodice with silver shoulder clasps, a low-slung sea-green wrap skirt open to the hip on both sides over fitted coral shorts, a bare midriff crossed by a fine silver belly chain, silver armlets, laced sandals",
+   "clothingSubtype": "revealing Roman silks",
+   "kit": "a chased silver goblet, a wooden-handled agate burnisher, a small polishing cloth tucked in the belly chain",
+   "variant": "agate burnisher, silver goblet",
+   "work": "silversmith: rubs a goblet bright with the burnisher, then turns it to look for dull spots",
+   "palette": [
+    [
+     "coral",
+     "#f0705a"
+    ],
+    [
+     "sea green",
+     "#2f9c86"
+    ],
+    [
+     "bright silver",
+     "#d5dae0"
+    ]
+   ],
+   "pose": "Sitting where she has slipped, leaning back with both long legs kicked up and one sandal dangling from her toes. Her left hand holds the silver goblet high and perfectly upright, while her right still presses the burnisher to its rim. Juice streaks her thighs; she gives a flushed, relieved, lopsided smile.",
+   "shape": "sit",
+   "setting": "At dusk, in rain, in the grape treading court: purple-stained terracotta tiles, baskets of dark grapes, a giant screw press. A shallow vat full of grapes beneath her.",
+   "faces": [
+    "soft hopeful eyes and a small sweet smile, a loose wave across one cheek",
+    "a dazzling greedy grin, eyes shining, cheeks flushed",
+    "puffed flushed cheeks, knitted brows and a sharp offended pout",
+    "eyes huge, mouth in a wobbling gasp, braid crown sliding over one brow"
+   ]
+  },
+  {
+   "id": "westerner-woman--smithing-3",
+   "name": "Roman False-Scar Sword Seller",
+   "twist": "an army smith who batters brand-new sabres until they look like veterans of famous battles, sells each cowardly officer the heroic tale to go with his, and remembers exactly who bought one",
+   "personality": "grand, glib and coldly observant; claims a hundred battles and is always elsewhere when one begins",
+   "archetypes": [
+    "braggart",
+    "manipulator"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair lightly freckled skin, a strong aquiline nose, narrow hazel eyes, thin arched brows and a wide mobile mouth; chestnut hair cut to a sleek chin-length bob",
+   "bodyText": "slender build with straight shoulders, a small high bust, a trim waist and lean legs; fair freckled skin at the open collar and bare forearms",
+   "heightCm": 161,
+   "clothes": "a plain mustard-yellow wool army jacket, waist-length and neatly fitted, its collar open and sleeves rolled above the elbow, a cream linen shirt, close slate-blue breeches, a short scorched hide half-apron tied at one hip, scuffed knee boots",
+   "clothingSubtype": "plain army smith's uniform",
+   "kit": "a hemp rope tied round the hilts of three shining new sabres, a small ball-headed hammer in a belt loop",
+   "variant": "rope-dragged new sabres",
+   "work": "sword finisher: drags new blades over stones, then taps false notches into their edges",
+   "palette": [
+    [
+     "mustard yellow",
+     "#d3a128"
+    ],
+    [
+     "slate blue",
+     "#44546e"
+    ],
+    [
+     "cream linen",
+     "#efe5cc"
+    ]
+   ],
+   "pose": "Strutting forward with her chest lifted and front heel just landing, she drags three shining sabres by a taut rope gripped in her right hand behind her hip, their blades scraping along the ground. Her left hand is pressed grandly to her breast, her chin is high and her smile sly.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in blowing dust, in the wild orchard: overgrown village cottages, hanging vines, giant blooms, thorn walls. A stony path underfoot.",
+   "faces": [
+    "chin raised, eyes half-lidded and measuring, a faint polite smile",
+    "a grand showy grin, brows high, head tossed back a little",
+    "narrowed cold eyes, flat mouth, a still and calculating stare",
+    "eyes popping, a frozen false smile, sweat beading at her hairline"
+   ]
+  },
+  {
+   "id": "westerner-woman--smithing-4",
+   "name": "European Ember-Bellows Votary",
+   "twist": "a forge-shrine votary who is serenely certain that every fire in the world has been badly laid, and corrects each one, campfire, beacon or dragon, with her own blessed bellows",
+   "personality": "calm, devout and impossible to please; thanks nobody, forgives slowly and sighs at birthday candles",
+   "archetypes": [
+    "sourpuss",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a European face with pale cool skin, a smudge of soot on one sharp cheekbone, heavy-lidded pale blue eyes, a slightly upturned nose and a down-curved full mouth; long ash-white hair in two thick plaits",
+   "bodyText": "curvy build with a heavy bust, a soft defined waist, wide hips and full thighs; pale cool skin bare at the shoulders, belly, hips and thighs, dusted with soot",
+   "heightCm": 169,
+   "clothes": "a cropped verdigris-green hide bodice, stiff and closely laced, with a deep neckline, tiny rust-red hide shorts slung low under a wide studded belt, one long rust-red forge glove to the upper arm, bone-white thigh wraps, heavy ankle boots, a necklace of small iron nails",
+   "clothingSubtype": "skimpy forge votary",
+   "kit": "a large two-handled forge bellows of rust-red hide and carved wood, with a long iron snout and a caged box of live coals at its mouth",
+   "variant": "coal-snouted forge bellows",
+   "work": "forge-tender: pumps the bellows in long slow strokes, then rakes the coals level",
+   "palette": [
+    [
+     "verdigris green",
+     "#4fa58c"
+    ],
+    [
+     "rust red",
+     "#a5401f"
+    ],
+    [
+     "bone white",
+     "#e9e1d0"
+    ]
+   ],
+   "pose": "Side-on in a wide stance, hips set back and torso leaning into her aim, she levels the great bellows at chest height. Her left hand steadies the lower handle and her gloved right hand squeezes the upper one shut. A long jet of orange embers bursts from the iron snout. Plaits blown back, she looks calmly disappointed.",
+   "shape": "draw or aim",
+   "setting": "At night by firelight, in ashfall, in the brazed scute road: badlands, dropped kilns, post shelters, thin blue tin scutes, sun-red kiln bells.",
+   "faces": [
+    "heavy-lidded, mouth turned down, a calm look of mild disappointment",
+    "a rare smug grin, chin lifted, pale eyes bright with certainty",
+    "brows pinched hard, lip curled, a burning righteous glare",
+    "eyes round, mouth open, soot-smudged cheeks blazing red, one plait singed and smoking"
+   ]
+  },
+  {
+   "id": "westerner-woman--smithing-5",
+   "name": "Roman Helmet-Borrowing Camp Armourer",
+   "twist": "a camp armourer who mothers two hundred soldiers with warm bread and mended buckles, scolds them in her old general's exact phrases, and tries on his helmet whenever she thinks nobody is awake",
+   "personality": "warm, tireless and bossy; goes starry-eyed and stiff-backed at any mention of the general",
+   "archetypes": [
+    "team mom/dad",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair warm skin, a softly curved high-bridged nose, big dark brown eyes, dimpled full cheeks and a small scar through one brow; thick dark auburn hair in a loose low braid",
+   "bodyText": "voluptuous build with a very full bust, a soft cinched waist, broad round hips and thick thighs; fair warm skin bare at the throat, cleavage and forearms",
+   "heightCm": 165,
+   "clothes": "a forest-green officer-style wool jacket cut to hug her figure, unbuttoned to the bust over a firm ivory bodice, sleeves pushed up, copper buttons and plain copper shoulder knots, very snug ivory riding breeches, a wide brown belt, tall polished brown boots",
+   "clothingSubtype": "body-hugging armourer's uniform",
+   "kit": "an oversized dented copper-bronze general's helmet with a green horsehair crest, a riveting hammer in the belt, a linen satchel of bread rolls at the hip",
+   "variant": "riveting hammer, crested helmet",
+   "work": "armourer: taps a dent out of a helmet from the inside, then buffs the metal with her sleeve",
+   "palette": [
+    [
+     "forest green",
+     "#24573a"
+    ],
+    [
+     "warm copper",
+     "#c4733c"
+    ],
+    [
+     "ivory",
+     "#f3ead6"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, weight on one leg and hip swung out, she twists to look back over her shoulder. Both hands hold the brim of the oversized crested helmet just settled on her head, tipping it up from her eyes. Her braid swings across her back; she blushes with a guilty, delighted smile.",
+   "shape": "turn",
+   "setting": "At dawn, in drifting dust, in the dug-in ruins: trenches through a fallen city, tents in rows, a palisade, plain company banners, weapon racks.",
+   "faces": [
+    "warm steady eyes and a gentle dimpled smile, braid over one shoulder",
+    "a proud beaming grin, dimples deep, chin held high like a general",
+    "stern scolding frown, scarred brow lowered, lips pressed tight",
+    "scarlet cheeks, round eyes, mouth caught in a stammering half-smile"
+   ]
+  }
+ ],
+ "tokens": 8292,
+ "secs": 78
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 grumbling bara smith wades the shallows sighting a fat-bored hand cannon (draw or aim, the table's least used) | 2 lean target-painter hoists his own painted scowl hand over hand (haul carry or drag) | 3 shaven, bearded cook-tyrant props himself on a grounded fire lance with a bowl of noodles (lean) | 4 sweet, ambitious forager rams a ribbed pole gun down a burrow as it fires (thrust or lunge) | 5 bullet-catching conjuror takes a one-kneed stage bow, lead ball in his teeth (kneel or crouch) | 6 omen-fearing sourpuss crouched behind a shield with a gun through its boss (brace or block). Six different shapes; side swing, turn, recline, sit and throw avoided; with the scenery hidden: a sighting, a hoist, a meal, a stab, a bow, a shield wall of one."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--firearm-1",
+   "name": "Japanese Fog-Wading Cannon Grumbler",
+   "twist": "a company gunsmith who complains without pause about the fog, the fish and every recruit's boots, and always wades in first so the young ones can step where he stepped",
+   "personality": "crotchety, long-winded and stern, with a care for the recruits he would deny under torture",
+   "archetypes": [
+    "curmudgeon",
+    "daddy"
+   ],
+   "changed": "",
+   "face": "a Japanese face with warm tanned skin, a broad square jaw under short black stubble, single-lidded dark eyes, heavy straight brows pinched in a permanent furrow and a nick across the nose bridge; thick black hair tied in a rough short tail",
+   "bodyText": "a bara build, huge rounded chest and shoulders, thick arms, sharply sculpted abs and heavy thighs, warm tanned skin smooth and bare across the chest, stomach and legs",
+   "heightCm": 182,
+   "clothes": "a tiny open vest of orange-and-black striped hide that stops at the ribs, a snug charcoal cloth loincloth wrapped tight and tied at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a braided collar cord with one brass cat bell, hide wraps on the forearms and shins, bare thighs and bare feet",
+   "clothingSubtype": "catfolk caravan hunter's skimpy hides",
+   "kit": "a short, very fat-bored iron hand cannon with a curved persimmon-wood stock and a smouldering match cord, a small smith's hammer and a powder horn hung at the back of one hip",
+   "variant": "fat-bored ozutsu cannon",
+   "work": "Smithing: hammers a glowing gun barrel round an iron rod, then squints down the bore and scowls at it",
+   "palette": [
+    [
+     "persimmon orange",
+     "#d9702a"
+    ],
+    [
+     "charcoal black",
+     "#2b2a2d"
+    ],
+    [
+     "sea-foam green",
+     "#8fb8a4"
+    ]
+   ],
+   "pose": "Wading forward with one thigh lifting out of the water, he sights along the fat cannon, its curved stock pressed to his right cheek, right hand at the grip, left palm under the barrel. Both arms are flexed hard, chest wet, the match cord glowing. Brows knotted, mouth twisted in a grumble, eyes sharp.",
+   "shape": "draw or aim",
+   "setting": "At night by lamplight, in thin fog, in the salt-shed delta: cedar smokehouses, netted winter fish, river shallows, red buoys. An iron lantern on a post.",
+   "faces": [
+    "heavy brows pinched, mouth flat and unimpressed, eyes steady on the viewer",
+    "a reluctant, lopsided grin breaking through the stubble, chin lifted, eyes warm",
+    "jaw set hard, teeth bared, brows crushed low in a stern glare",
+    "brows shot up, mouth hanging open mid-complaint, cheeks red, the cat bell tilted at his collar"
+   ]
+  },
+  {
+   "id": "easterner-man--firearm-2",
+   "name": "Chinese Duckfoot-Pistol Bluffer",
+   "twist": "a target-painter who paints his own fiercest scowl on every board the company shoots at, and roars threats over a four-barrelled pistol he has never once dared to load",
+   "personality": "a tireless clown with a terrifying voice, gone the moment anyone steps closer",
+   "archetypes": [
+    "joker",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a Chinese face with light golden skin, high sharp cheekbones, long narrow laughing eyes, a pointed chin and a smear of yellow paint on one cheek; glossy black hair in a high, messy topknot with two brushes stuck through it",
+   "bodyText": "a lean build, long wiry arms, narrow waist and a flat, lightly cut stomach, light golden skin bare on the arms, shoulders and a strip of midriff",
+   "heightCm": 179,
+   "clothes": "a sleeveless jade-green hide jerkin laced skintight down the side and cropped above the navel, a high collar with knotted cloth buttons, tight dark green fitted breeches, a narrow yellow waist cord, vermilion wrist wraps and soft black cloth boots",
+   "clothingSubtype": "Chinese acrobat's laced hide",
+   "kit": "a flintlock pistol with four short barrels splayed like a duck's foot, tucked in his waist cord; two paintbrushes in his hair, a small paint pot at his hip; a round wooden target board painted with a scowling face, on a rope",
+   "variant": "four-barrel duckfoot pistol",
+   "work": "Artistry: dabs wet paint round a snarling mouth on a target board, then leans back and copies the snarl himself",
+   "palette": [
+    [
+     "jade green",
+     "#2f9e6e"
+    ],
+    [
+     "bright yellow",
+     "#f2c62e"
+    ],
+    [
+     "vermilion",
+     "#dc3f27"
+    ]
+   ],
+   "pose": "He hauls a rope hand over hand, left fist high near his face, right fist pulling down at his hip, leaning far back with one boot braced forward. The painted target hangs on the rope's end at shoulder height beside him, and he pulls the same ferocious scowl as the board, one corner of his mouth slipping into a grin.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in clear cold, at the climbing wall: a sheer practice wall with red and blue handholds, hanging nets and ropes, a deep bark pit.",
+   "faces": [
+    "one eyebrow cocked, lips pressed on a joke he is about to tell",
+    "a huge, crooked, toothy grin, eyes narrowed to merry slits, paint on his cheek",
+    "an overdone tiger snarl, nose wrinkled, brows slanted, chin thrust out",
+    "eyes round, shoulders jerked up to his ears, a wobbling smile, a brush sliding out of his topknot"
+   ]
+  },
+  {
+   "id": "easterner-man--firearm-3",
+   "name": "Chinese Noodle-Throne Fire-Lancer",
+   "twist": "a roaring arena cook who has declared himself emperor of all kitchens, demands a bow before each bowl, and eats his own noodles in the middle of a battle because nobody else deserves the first taste",
+   "personality": "loud, jolly and magnificently vain, generous to anyone who admits he is the greatest",
+   "archetypes": [
+    "boisterous bruiser",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a Chinese face with ruddy golden skin, a shaven head, a full square-cut black beard with two white streaks, thick upswept brows, deep laugh lines and a strong wide nose",
+   "bodyText": "a mature build, the thick, seasoned muscle of a man past forty, broad chest, solid waist and heavy forearms with old oven burns, ruddy golden skin bare from throat to hips",
+   "heightCm": 174,
+   "clothes": "a sleeveless plum-purple brocade coat worn wide open on a bare chest and stomach, loose pearl-white silk trousers slung low on the hips, a broad coral sash knotted at one side, a string of big coral beads, a gold ring in one ear and bare feet",
+   "clothingSubtype": "Chinese river-warlord silks",
+   "kit": "a shoulder-high fire lance, a stout bamboo gun tube bound in brass bands on a dark wooden shaft; a white porcelain noodle bowl and long chopsticks; a cleaver in his sash",
+   "variant": "brass-banded fire lance",
+   "work": "Cooking: flings a rope of noodles through boiling broth, then lifts one strand high and tastes it with shut eyes",
+   "palette": [
+    [
+     "plum purple",
+     "#6b2c6e"
+    ],
+    [
+     "pearl white",
+     "#ece6da"
+    ],
+    [
+     "coral",
+     "#f0705a"
+    ]
+   ],
+   "pose": "He leans his whole weight sideways on the grounded fire lance, the crook of his left elbow hooked over its top and that hand cupping a steaming bowl, ankles crossed. His right hand lifts a long tangle of noodles on chopsticks toward his open, grinning mouth. The coat hangs off one shoulder, head high, gaze lordly.",
+   "shape": "lean",
+   "setting": "In the afternoon, in a storm, in the flooded arena: painted galleys locked prow to prow, burning pitch on the water, dark fins circling. A wet galley deck.",
+   "faces": [
+    "chin raised, lids half lowered, a calm, kingly look down his nose",
+    "a roaring, white-toothed grin splitting the streaked beard, cheeks ruddy",
+    "brows slammed together, nostrils wide, beard bristling over clenched teeth",
+    "eyes bulging, jaw dropped, a noodle stuck in his beard, scalp flushed pink"
+   ]
+  },
+  {
+   "id": "easterner-man--firearm-4",
+   "name": "Korean Burrow-Gun Promotion Seeker",
+   "twist": "a sweet-natured shore forager who has asked to be made captain forty times, believes every compliment is a promotion, and sews himself a new rank cord for each one",
+   "personality": "eager, loyal and simple, climbing a ladder he has not noticed is leaning on nothing",
+   "archetypes": [
+    "ambitious",
+    "himbo"
+   ],
+   "changed": "",
+   "face": "a Korean face with fair, wind-pinked skin, a long handsome jaw, soft single-lidded brown eyes with crow's feet, straight brows and a deep dimple in one cheek; neatly cropped black hair gone iron grey in front",
+   "bodyText": "a mature build, the full, settled muscle of a handsome man in his forties, deep chest, strong back and thick thighs, fair wind-pinked skin showing at the face, throat and hands",
+   "heightCm": 173,
+   "clothes": "a slate-blue quilted Korean jacket cut close to the chest and arms and tied at one side, covered from neck to wrist, fitted dark brown breeches, a wide mustard belly band wound tight at the waist, a cluster of knotted mustard rank cords on one shoulder, and tall hide boots",
+   "clothingSubtype": "Korean close-fitted soldier's quilts",
+   "kit": "a ribbed bronze hand gun socketed on a long wooden pole, a slow-match cord round one wrist, and a lidded foraging basket of seaweed and shells on his back",
+   "variant": "ribbed bronze pole gun",
+   "work": "Nature: pries shellfish from a wet rock with a flat blade, then sniffs a strand of seaweed and drops it in his basket",
+   "palette": [
+    [
+     "slate blue",
+     "#4a6a94"
+    ],
+    [
+     "mustard",
+     "#c99a2c"
+    ],
+    [
+     "bark brown",
+     "#4a3426"
+    ]
+   ],
+   "pose": "In a long, deep lunge he rams the pole gun steeply down into a sandy burrow, left hand forward on the pole, right hand driving from behind his hip. Orange flame and white smoke burst up round the buried muzzle. His jacket strains across his back, rank cords flying, face turned up with a proud, dimpled smile.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in thin fog, on the burrow beach: a grey shore riddled with burrows, webs, egg sacs, pale husks.",
+   "faces": [
+    "a mild, hopeful look, brows a little raised, waiting to be praised",
+    "a broad, dimpled grin, chest puffed, rank cords pushed forward on his shoulder",
+    "brows drawn, lips tight, trying very hard to look like a captain",
+    "mouth a round O, ears and cheeks bright pink, grey forelock standing on end"
+   ]
+  },
+  {
+   "id": "easterner-man--firearm-5",
+   "name": "Japanese Bullet-Biting Conjuror",
+   "twist": "a stage conjuror who catches pistol balls in his teeth, lectures the camp on modest manners, and picks pockets only for love letters so he can reread the wicked parts",
+   "personality": "grand, gleaming and theatrical, the very picture of propriety until his ears turn red",
+   "archetypes": [
+    "showman",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a Japanese face with smooth ivory skin, an elegant high-bridged nose, long dark almond eyes, a beauty mark under the left eye and a clean, strong jaw; wavy chin-length chestnut-black hair swept back from one side",
+   "bodyText": "a hunk build, wide shoulders, full chest and a trim waist filling out plain wool, strong hands, smooth ivory skin showing only at the face, neck and hands",
+   "heightCm": 182,
+   "clothes": "a plain oatmeal wool Nordic tunic to mid-thigh with narrow braided trim at the neck, a moss-green wool half-cloak pinned at one shoulder with a round iron brooch, straight russet wool trousers, a simple hide belt with a flat pouch, and laced turn-shoes",
+   "clothingSubtype": "plain Nordic traveller's wool",
+   "kit": "a flintlock pistol with two barrels, one above the other, that swivel on a brass pin; a single lead ball; folded letters peeking from his belt pouch",
+   "variant": "turn-over twin-barrel pistol",
+   "work": "Roguery: rolls a stolen ring across his knuckles, then shows an empty palm and slides the ring up his sleeve",
+   "palette": [
+    [
+     "oatmeal",
+     "#d8c7a3"
+    ],
+    [
+     "moss green",
+     "#66743a"
+    ],
+    [
+     "russet",
+     "#9c4a2a"
+    ]
+   ],
+   "pose": "Down on one knee in a grand stage bow, he bites a lead ball between his white front teeth and grins around it. His right arm sweeps wide to the side with the smoking pistol pointed at the floor, his left hand pressed flat over his heart. The cloak fans behind him, head tilted up, eyes glittering.",
+   "shape": "kneel or crouch",
+   "setting": "At dusk, in rain, in the sun temple: round walls of beaten gold, a huge rayed sun face, a fire bowl, rain falling through the open roof.",
+   "faces": [
+    "a composed, proper half-smile, brows level, hair swept neatly back",
+    "a dazzling stage grin with the lead ball held between his teeth",
+    "eyes cold and narrowed, lips thin, chin lowered in offended dignity",
+    "scarlet to the ears, eyes wide, lips clamped on a guilty squeak, hair fallen over his brow"
+   ]
+  },
+  {
+   "id": "easterner-man--firearm-6",
+   "name": "Korean Omen-Counting Shield Gunner",
+   "twist": "a sour pathfinder who finds an ill omen in every sunrise, birthday and free meal, and has hung so many lucky things on his gun-shield that he can hardly see over it",
+   "personality": "never pleased and never surprised, oddly calm once the worst omen has come true",
+   "archetypes": [
+    "sourpuss",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a Korean face with pale, cool-toned skin, broad flat cheekbones, hooded narrow black eyes, a straight nose and a full, down-turned mouth; long straight black hair in a low braid with a red thread woven in",
+   "bodyText": "a hunk build, tall and broad-shouldered, powerful chest and arms under close armour, long strong legs, pale cool-toned skin bare at the face, throat and upper arms",
+   "heightCm": 185,
+   "clothes": "a Korean scale coat of small verdigris-green bronze scales, fitted to the chest and split at the hips, with bare upper arms below short scaled shoulder guards, oxblood padded trousers tucked into black boots, bone-white cord ties, scaled forearm guards and an open-faced bronze helmet with a short oxblood plume",
+   "clothingSubtype": "Korean bronze scale armour",
+   "kit": "a round iron-bound shield with a short matchlock barrel set through its centre, hung with dried red peppers, a horseshoe, knotted white cords and a magpie feather; a hatchet at his belt",
+   "variant": "round gun-shield",
+   "work": "Survival: crouches to press two fingers into a hoofprint, then ties a white cord on a twig and frowns at the sky",
+   "palette": [
+    [
+     "verdigris green",
+     "#4f8f84"
+    ],
+    [
+     "oxblood",
+     "#6e1f24"
+    ],
+    [
+     "bone white",
+     "#e6dcc3"
+    ]
+   ],
+   "pose": "Low behind the round shield, back leg braced straight, he jams his left shoulder and forearm into it as its centre barrel fires, a tongue of flame and smoke leaping forward. His right hand grips the inner trigger bar. The lucky charms swing wildly on the rim, and over it his eyes are flat, his mouth sourly turned down.",
+   "shape": "brace or block",
+   "setting": "In the morning, in gloom, in the red potters' row: squat clay kilns, stacked red jars, crimson aprons on a line, brass tap handles.",
+   "faces": [
+    "lids heavy, mouth turned down, a look of settled disappointment",
+    "a rare, smug grin on one side of his mouth, brows lifted, proved right",
+    "hooded eyes burning, teeth set, brows drawn in a hard line under the helmet rim",
+    "eyes huge, lips pulled back in horror, helmet knocked crooked, a magpie feather stuck to his cheek"
+   ]
+  }
+ ],
+ "tokens": 10164,
+ "secs": 93
+}

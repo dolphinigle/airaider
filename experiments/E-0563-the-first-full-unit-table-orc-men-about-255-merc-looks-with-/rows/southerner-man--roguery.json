@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--roguery-1",
+   "name": "Mediterranean Treasure-Map Forger",
+   "twist": "a forger who prints false treasure maps on his captain's orders, burns any with one crooked coastline, and has begun packing a shovel because the captain told a buyer they were real",
+   "personality": "Exacting, tireless and humourless about his craft; doubts every line he cuts and never one word his captain says.",
+   "archetypes": [
+    "perfectionist",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a straight high-bridged Greek nose, heavy dark brows drawn together, a square clean-shaven jaw, hazel eyes and short black curls pushed back with a smear of ink at the temple",
+   "bodyText": "a hunk build, broad shoulders, full chest and thick corded forearms; olive skin showing at the open collar and the bare forearms",
+   "heightCm": 182,
+   "clothes": "a loose lemon-yellow linen work shirt, sleeves rolled above the elbow and collar unlaced to the breastbone, under an ink-stained black canvas apron tied at the waist; straight chalk-white linen trousers and plain rope-soled sandals",
+   "clothingSubtype": "plain southern craftsman's linens with a printer's apron",
+   "kit": "a round goatskin ink dabber with a wooden handle hung from his apron string, and a small brass magnifying lens on a neck cord",
+   "variant": "map press, ink dabber",
+   "work": "Roguery: prints forged treasure maps; dabs ink over the carved block, then hauls the press bar round and peels up the sheet",
+   "palette": [
+    [
+     "lemon yellow",
+     "#e8cf4a"
+    ],
+    [
+     "ink black",
+     "#22232b"
+    ],
+    [
+     "chalk white",
+     "#ece7da"
+    ]
+   ],
+   "pose": "Leaning far back with one sandal braced forward and his weight on the bent back leg, he hauls the long wooden press bar towards his chest with both fists, forearms corded, the ink dabber swinging at his hip. His head is turned to us, brows knotted and lips pressed tight in fierce concentration.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, clear, in the printing house: an attic crossed by strings of drying sheets, tall wooden screw presses, paper reams to the ceiling. A forged island map lies on the press.",
+   "faces": [
+    "level, measuring hazel stare, lips pressed flat, one brow slightly lowered",
+    "a rare proud grin, chin lifted, ink smear creasing at the temple",
+    "brows slammed together, nostrils flared, jaw clenched in cold disgust",
+    "eyes huge, mouth fallen open in horror, curls dropping over his forehead"
+   ]
+  },
+  {
+   "id": "southerner-man--roguery-2",
+   "name": "Tribal Hollow-Spar Smuggler",
+   "twist": "a smuggler who hides silk inside hollowed ship's spars, sells the hiding place to the customs men whenever their bribe beats his wages, and sneers at both sides for paying",
+   "personality": "Sarcastic, quick and condescending; always on the winning side by morning, and still rude to it.",
+   "archetypes": [
+    "opportunist",
+    "hinedere"
+   ],
+   "changed": "",
+   "face": "a Tribal desert-clan face with tanned skin, a narrow hooked nose, sharp high cheekbones, sly half-lidded amber eyes, a thin scar through one eyebrow and long dark copper hair in a loose side braid",
+   "bodyText": "a lean build, wiry and narrow-waisted with a tight flat stomach and long sinewy arms; tanned skin bare across the chest, stomach and arms",
+   "heightCm": 175,
+   "clothes": "a tiny open lilac silk vest edged with copper embroidery, chest and stomach bare; low-slung deep teal silk trousers slit open down the outer thighs and gathered at the ankle, a copper-studded hip belt with two small round bells, fingerless wraps and soft curl-toed boots",
+   "clothingSubtype": "revealing catkin silks with bells",
+   "kit": "a long plain wooden ramming pole with a padded end, a roll of crimson silk, and a short hooked knife sheathed at his belt",
+   "variant": "padded ramming pole",
+   "work": "Roguery: smuggles goods in hollow timber; rolls the silk tight, then rams it down the bore and hammers in a wooden plug",
+   "palette": [
+    [
+     "dusty lilac",
+     "#a98bc0"
+    ],
+    [
+     "deep teal",
+     "#17606a"
+    ],
+    [
+     "bright copper",
+     "#c8733a"
+    ]
+   ],
+   "pose": "In a long low lunge, front knee deeply bent and back leg stretched straight, he drives the padded pole forward with both hands into the open end of a hollow spar, a tail of crimson silk still trailing from the hole. His braid swings forward; he looks sidelong at us with a curled, contemptuous smirk.",
+   "shape": "thrust or lunge",
+   "setting": "At night by lamplight, in blowing dust, in the wreckmast saddle: stranded ship spars stacked over deep snow, pale sailcloth flags, brass belaying pegs. One hollow spar lies on trestles.",
+   "faces": [
+    "half-lidded amber stare, one scarred eyebrow raised, mouth flat with boredom",
+    "a crooked, superior grin showing one sharp canine, chin tipped up",
+    "eyes narrowed to slits, lip curled off his teeth, cheekbones sharp",
+    "smirk collapsed, eyes round, cheeks dark red, braid flung over his shoulder"
+   ]
+  },
+  {
+   "id": "southerner-man--roguery-3",
+   "name": "Tribal Spyglass-Fetching Thief",
+   "twist": "a thief who steals presents for the captain he adores, falls down most of the stairs on the way back, and has three times proudly presented the captain with the captain's own spyglass",
+   "personality": "Eager, affectionate and hopelessly clumsy; a scolding makes his day nearly as much as a pat on the head.",
+   "archetypes": [
+    "inudere",
+    "klutz"
+   ],
+   "changed": "",
+   "face": "a Tribal river-clan face with tanned skin, a broad soft nose, wide round brown eyes, a strong rounded jaw, a small gap between his front teeth and thick tousled chestnut hair with two thin beaded locks",
+   "bodyText": "a bara build, huge rounded shoulders, heavy pecs, thick arms and sharply sculpted abs showing through the tight hide; tanned skin bare on the arms, shoulders and collarbones",
+   "heightCm": 185,
+   "clothes": "a skintight sleeveless coral-dyed hide vest laced up the front, strained across the chest, with a row of small shell beads along the neckline; skintight dark brown hide breeches laced down both thighs, seafoam cloth wraps from wrist to elbow, bare feet with a beaded anklet",
+   "clothingSubtype": "skintight laced hide, tribal beadwork",
+   "kit": "a rope ladder with carved bone rungs, and a stolen brass-bound spyglass",
+   "variant": "bone-runged rope ladder",
+   "work": "Roguery: climbs in through high windows; hooks the bone-runged ladder over a sill, then gathers it hand over hand into a coil",
+   "palette": [
+    [
+     "warm coral",
+     "#e8785a"
+    ],
+    [
+     "seafoam green",
+     "#8fcdb4"
+    ],
+    [
+     "bark brown",
+     "#4a3024"
+    ]
+   ],
+   "pose": "He sits flat on the ground where he has landed, thick legs splayed, the bone-runged rope ladder tangled round one thigh and looped over his shoulder. He leans eagerly forward, holding the brass spyglass out to us on both open palms, shoulders hunched, cheeks pink, with a hopeful gap-toothed smile.",
+   "shape": "sit",
+   "setting": "In the morning, in thin fog, at the great lighthouse: a three-tiered white tower on a wave-beaten rock, fire in its crown, a spiral outer ramp, stone tritons.",
+   "faces": [
+    "wide brown eyes turned up hopefully, lips slightly parted, beaded locks by his cheek",
+    "a huge gap-toothed beaming grin, cheeks round and pink",
+    "thick brows bunched, jaw stuck out, trying hard to look fearsome",
+    "scarlet to the ears, eyes watery and round, mouth in a wobbling gasp"
+   ]
+  },
+  {
+   "id": "southerner-man--roguery-4",
+   "name": "Tribal Poppy-Dust Barracks Flirt",
+   "twist": "a barracks thief who puts whole dormitories to sleep with poppy dust, leaves every soldier he robs a compliment on his shoulders, and dives under the nearest cot if one of them so much as rolls over",
+   "personality": "Shameless, purring and full of threats he could never carry out; flirts with anything, flees from everything.",
+   "archetypes": [
+    "lecher",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a Tribal highland face with tanned skin, a strong flat-bridged nose, full lips, heavy-lidded green eyes lined with dark kohl, a neat black goatee, and black hair shaved at the sides with short thick locs on top",
+   "bodyText": "a bara build, massive chest, broad back, thick arms and hard sculpted abs outlined under close cloth; tanned skin on the face, neck and hands",
+   "heightCm": 178,
+   "clothes": "a body-hugging plum wool wrap tunic with long tight sleeves and a high collar, crossed over the chest and ending at the hip, bordered in marigold zigzag weave; close-fitted moss-green wool breeches, a wide woven marigold belt and soft felt-soled ankle boots",
+   "clothingSubtype": "body-hugging woven highland wrap",
+   "kit": "a small painted gourd of golden poppy dust on a belt cord, and a set of bone lockpicks tucked in the belt",
+   "variant": "poppy-dust gourd",
+   "work": "Roguery: robs sleeping barracks; taps dust from the gourd into his palm and blows, then works a bone pick round in a locker",
+   "palette": [
+    [
+     "ripe plum",
+     "#6b2f5c"
+    ],
+    [
+     "marigold",
+     "#eda427"
+    ],
+    [
+     "moss green",
+     "#66743a"
+    ]
+   ],
+   "pose": "Bent forward from the hips on soft feet, one heel lifted, he holds his flat right palm just below his pursed lips and blows a curling ribbon of golden dust across the air. His left hand cups the open painted gourd at his belt. One kohl-lined eye winks at us over the dust.",
+   "shape": "cast or channel",
+   "setting": "At dawn, in rain, in the barracks vault: a low grey barrel vault like a tunnel, empty iron cots in two straight rows, red blankets folded square, locker niches in the stone.",
+   "faces": [
+    "heavy-lidded green eyes, one brow lifted, full lips in a lazy half-smile",
+    "a broad, wolfish grin with a wink, goatee framing white teeth",
+    "teeth bared in a loud, overdone snarl, kohl-lined eyes bulging",
+    "threat gone, eyes popping, sweat on his brow, teeth clenched in a panicked grimace"
+   ]
+  },
+  {
+   "id": "southerner-man--roguery-5",
+   "name": "Mediterranean All-Is-Safe Trap-Tester",
+   "twist": "a thieves' guild's trap-tester, drilled to say 'All is safe' in the same calm voice after every blade and dart, who only smiles for real when one nearly gets him and has begun springing traps nobody asked him to test",
+   "personality": "Blank, calm and obedient on the surface; underneath, bored to tears by anything that cannot kill him.",
+   "archetypes": [
+    "brainwashed",
+    "blood knight"
+   ],
+   "changed": "",
+   "face": "a Mediterranean face with olive skin, a long straight Roman nose, a cleft chin, pale grey eyes with an empty steady gaze, a fixed gentle smile and wavy dark brown hair cropped close at the nape",
+   "bodyText": "a hunk build, wide shoulders, firm chest, defined abs and strong long thighs; olive skin bare over almost the whole body, with a few thin old dart scars along the ribs",
+   "heightCm": 182,
+   "clothes": "a very short ivory pleated linen kilt, open at both hips over fitted ivory linen shorts; a narrow azure hide strap crossing the bare chest to a single small bronze shoulder plate, a bronze-studded azure belt, azure forearm wraps and high strapped sandals",
+   "clothingSubtype": "skimpy Roman arena kilt with a chest strap",
+   "kit": "an arm-span bronze-capped trap-testing rod with a small claw at one end, and three spent iron trap darts tucked in his belt",
+   "variant": "clawed trap-testing rod",
+   "work": "Roguery: tests and clears traps; prods each flagstone with the rod, then twists the claw to pull the trigger pin",
+   "palette": [
+    [
+     "azure blue",
+     "#2f86c9"
+    ],
+    [
+     "ivory linen",
+     "#efe6cf"
+    ],
+    [
+     "old bronze",
+     "#9a6b35"
+    ]
+   ],
+   "pose": "Up on the balls of his feet in a long, slow stretch, hips tilted and ribs lifted, he holds the bronze-capped rod level above his head, one hand near each end, arms and stomach drawn taut. His head tips lazily against one raised arm; he gives us a calm fixed smile, his pale eyes bright.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in a storm, in the thorn cell: a circular stone cell overgrown with black briars, dark red roses, a man-shaped bramble cage, petals covering the floor.",
+   "faces": [
+    "empty pale grey stare, head perfectly level, a small fixed smile",
+    "the blankness gone, a fierce delighted grin, eyes blazing",
+    "smile vanished, chin lowered, cold unblinking glare from under dark brows",
+    "smile frozen crookedly in place, eyes wide and blinking, a sudden blush"
+   ]
+  }
+ ],
+ "tokens": 8463,
+ "secs": 80
+}

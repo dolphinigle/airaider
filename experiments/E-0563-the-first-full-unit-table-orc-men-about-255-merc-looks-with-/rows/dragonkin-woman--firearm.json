@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 backless laundry thief unpegging a shirt, caught glancing back (turn); 2 scarred doctor wedged on her crutch-gun against the wind, firing, a chick in her bodice (brace or block); 3 flushed miser on a wrecked boat biting a coin (sit); 4 sapper ramming a spade-butted gun through a jar (thrust or lunge); 5 wistful truce officer draped over a chain link with a smoking signal pistol (lean); 6 armoured siren springing off a ladder with chained pistols (leap). No shape repeats, none is overhead, and all six stay under the table cap. With the scenery hidden they still read as a theft, a rescue, a greedy flirtation, a brute charge, a sad victory and a deadly show-off."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--firearm-1",
+   "name": "Outfit-Swapping Washing-Line Drifter",
+   "twist": "a roaming thief who owns nothing but her pistol, steals a fresh outfit off every fort's washing line, and always pegs up yesterday's in its place with a kiss mark on the collar",
+   "personality": "breezy, teasing and impossible to pin down; laughs at locks, orders and anyone who asks where she will be tomorrow",
+   "archetypes": [
+    "free spirit",
+    "tease"
+   ],
+   "changed": "",
+   "face": "a lively heart-shaped adult face with sun-warmed peach skin, tilted teal eyes, a beauty mark under the left eye and a wide teasing mouth; slim swept-back cream horns, a few orange scales on the temples, tousled chin-length persimmon hair",
+   "bodyText": "slender adult build, long supple back, narrow waist, small high bust and long legs; bare back, midriff and one whole leg show; a few orange scales along the spine and hips, a slim orange dragon tail",
+   "heightCm": 171,
+   "clothes": "a backless cream linen halter bodice tied at the neck and waist, a low-slung teal wrap skirt slit to the hip over short fitted cream breeches, one striped teal stocking, a thin cord anklet, bare feet",
+   "clothingSubtype": "stolen mismatched laundry, backless",
+   "kit": "a small flintlock pocket pistol with a round screw-off barrel tucked in the back of her skirt band, a string of wooden clothes pegs at her hip, a stolen red shirt",
+   "variant": "screw-barrel pocket pistol",
+   "work": "Roguery: slips a garment off the line with two fingers, then pegs her old one up in its place",
+   "palette": [
+    [
+     "persimmon orange",
+     "#e2703a"
+    ],
+    [
+     "washed cream",
+     "#f3e6cc"
+    ],
+    [
+     "deep teal",
+     "#1f7a78"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, she looks back over her right shoulder with a caught, delighted grin, a wooden peg between her teeth. Up on the balls of her bare feet, she pinches open a peg with her right hand while her left gathers the red shirt against her hip. The pocket pistol sits in her skirt band, tail curling.",
+   "shape": "turn",
+   "setting": "At dawn, in thin fog, in the washing lines: a flagged yard, white sheets hanging in layers like walls, wicker baskets, a stone drain.",
+   "faces": [
+    "a lazy half-smile, one eyebrow lifted, teal eyes amused",
+    "a broad cheeky grin with a wooden peg held in the corner of her teeth",
+    "brows drawn low, lips pressed thin, a cold sharp stare through loose hair",
+    "eyes round, cheeks scarlet, mouth open in a lopsided laugh of being caught"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--firearm-2",
+   "name": "Crutch-Gun Omen Doctor",
+   "twist": "a scarred ship's doctor who murmurs riddling death omens until her patients are too frightened to leave their beds, and hides an orphaned gull chick in her bodice that she swears is only an ingredient",
+   "personality": "glaring, soft-voiced and cryptic; hopelessly tender with anything small and fluffy, and furious when it is noticed",
+   "archetypes": [
+    "scary softie",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a sharp, narrow adult face with pale cool skin, a long scar slanting from the brow across the nose to the cheek, heavy-lidded amber eyes and dark lips; black ridged horns curving back, a few violet scales on the cheekbones, long wet sea-green hair",
+   "bodyText": "slender adult build, wiry and taut, with a narrow waist, slim hips and long lean legs outlined under close-laced hide; bare shoulders and collarbones show; a few violet scales on the shoulders, a thin dark violet dragon tail",
+   "heightCm": 169,
+   "clothes": "a strapless black-violet sealhide corset bodice laced skintight down the front, matching sealhide breeches laced up the outer thighs with strips of skin showing, long fingerless hide gloves, a bone-white linen neck scarf, tall black sea boots",
+   "clothingSubtype": "skintight laced sealhide, sea doctor",
+   "kit": "a long flintlock gun whose stock is a padded wooden crutch, a hide roll of surgeon's tools strapped to one thigh, a fluffy grey gull chick peeping from the top of her bodice",
+   "variant": "crutch-stocked long gun",
+   "work": "Doctor: winds a bandage tight round a sprained wrist, then ties it off in a small neat bow",
+   "palette": [
+    [
+     "black violet",
+     "#2b2238"
+    ],
+    [
+     "sea green",
+     "#4fb89a"
+    ],
+    [
+     "bone white",
+     "#e9e2d0"
+    ]
+   ],
+   "pose": "Wedged hard against the wind, back leg locked straight and front knee bent, she fires the long gun with its crutch pad jammed under her right armpit, right hand at the trigger, flame at the muzzle. Her left hand cups the gull chick against her chest. She glares down the barrel, hair and scarf streaming sideways.",
+   "shape": "brace or block",
+   "setting": "At noon, in a storm, in the great lighthouse: a spiral outer ramp, white stone tiers, a roaring fire in the crown, stone tritons, high waves.",
+   "faces": [
+    "heavy-lidded and unreadable, a faint knowing curve at the lips",
+    "a crooked confident grin that pulls at the scar, amber eyes gleaming",
+    "a murderous glare, brows knotted, teeth just bared",
+    "blushing to the ears, eyes wide, one gloved hand hastily covering the gull chick at her neckline"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--firearm-3",
+   "name": "Breath-Lit Copper-Biting Legend Seller",
+   "twist": "a lusty lore-scholar who sells scandalous sea legends at a copper each, flirts shamelessly for a discount on everything, and lights her gun with her own breath because she will not pay for match cord",
+   "personality": "smug, hot-blooded and stingy to the bone; sure she is the cleverest person present, and openly hungry for handsome company as long as they buy the drinks",
+   "archetypes": [
+    "smug",
+    "miser"
+   ],
+   "changed": "",
+   "face": "a full, ripe adult face, always flushed deep pink across the cheeks and nose, with fair rosy skin, half-closed honey-gold eyes and plump glossy lips; thick copper horns curling like a ram's, a few rose scales at the hairline, heavy rose-pink waves piled up and slipping loose",
+   "bodyText": "voluptuous adult build, very full bust, soft waist, wide hips and heavy thighs; deep cleavage, belly and thighs show, skin flushed warm; a few rose scales on the hips and collarbones, a thick rose-pink dragon tail",
+   "heightCm": 175,
+   "clothes": "a small structured copper-brown hide bustier laced low at the front, snug matching hide shorts, an ice-blue fur stole slipping off both elbows, a coin-hung hip chain, mended ice-blue thigh-high wool stockings, fur-cuffed ankle boots",
+   "clothingSubtype": "skimpy furs, mended and thrifty",
+   "kit": "a long slim iron gun on a straight wooden tiller with a bare touch hole and no lock, a fat coin purse, a small legend book tied with string, a few copper coins",
+   "variant": "breath-lit tiller gun",
+   "work": "Lore: runs a fingertip down a page of old legends, then snaps the book shut and holds out her palm for a copper",
+   "palette": [
+    [
+     "rose pink",
+     "#e86a92"
+    ],
+    [
+     "old copper",
+     "#b5652f"
+    ],
+    [
+     "ice blue",
+     "#bfe0ec"
+    ]
+   ],
+   "pose": "She sits with one heavy thigh crossed over the other, leaning forward a little, biting the edge of a copper coin held in her right hand and smiling round it at the viewer. Her left hand shields a small stack of coins on her bare thigh. The long gun rests against her hip, her tail curled round the fat purse.",
+   "shape": "sit",
+   "setting": "In the afternoon, in light snowfall, in the frozen fjord: sea ice with cut holes, hanging nets, shell totems, wrecked boats. She is on an upturned hull.",
+   "faces": [
+    "flushed cheeks, half-closed eyes, a superior little smile",
+    "deeply flushed, a triumphant grin with a copper coin between her teeth",
+    "flushed and scowling, chin lifted, lips curled in outrage at the price",
+    "burning red, eyes huge, biting her lower lip with a wobbling guilty smile"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--firearm-4",
+   "name": "Three-Knock Spade-Gun Sapper",
+   "twist": "the last sapper dug out of a collapsed mine, who knocks three times on every wall, door and jar in case somebody is still inside, and solves whatever does not answer by breaking it open with her gun",
+   "personality": "simple, strong and good-natured; steady as a pit prop until a small dark space brings the old cave-in back, and then she hits first",
+   "archetypes": [
+    "dumb muscle",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a broad, honest adult face with warm tan skin, a strong jaw, a twice-broken nose, tired steel-grey eyes with shadows beneath, and a small burn mark on the chin; blunt brick-red horns, one snapped short, a few brick-red scales on the brow, a thick mustard-blonde braid",
+   "bodyText": "curvy adult build, full bust, firm waist, round hips and strong thighs, with solid arms; bare forearms and an open collar show; a few brick-red scales on the forearms, a heavy brick-red dragon tail",
+   "heightCm": 172,
+   "clothes": "a mustard wool sapper's jacket cut close to the body, buttoned under the bust and open at the collar over a white linen shirt, sleeves rolled to the elbow, a wide slate hide belt, fitted slate breeches with padded knees, heavy brick-red boots",
+   "clothingSubtype": "body-hugging sapper's uniform",
+   "kit": "a short heavy flintlock gun whose wooden butt ends in a broad iron spade blade, a powder horn, a coil of rope on her belt, an old dented miner's candle tin",
+   "variant": "spade-butted trench gun",
+   "work": "Mining: knocks three times on the rock face with her knuckles, then drives the spade blade into the seam",
+   "palette": [
+    [
+     "sapper mustard",
+     "#c9982b"
+    ],
+    [
+     "brick red",
+     "#8a3324"
+    ],
+    [
+     "pit slate",
+     "#4a5560"
+    ]
+   ],
+   "pose": "In a low, powerful lunge, front knee deep and back leg driving, she rams the gun butt-first straight ahead, its iron spade blade bursting through the neck of a clay jar in a spray of shards. Her right hand grips the stock, her left the barrel. Teeth clenched, eyes wide and haunted, braid flying behind her.",
+   "shape": "thrust or lunge",
+   "setting": "At night, by lamplight, in the buried jars: rows of huge clay jars sunk to their necks, rope handles, a low curved mud ceiling, long dipping ladles.",
+   "faces": [
+    "calm and blank, tired grey eyes, lips slightly parted",
+    "a big simple grin, nose crinkled, proud of herself",
+    "jaw clenched, brows down, a hard hollow stare",
+    "eyes wide and startled, cheeks pink, mouth in a small round o"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--firearm-5",
+   "name": "Red-Star Truce Officer",
+   "twist": "a harbour truce officer who hugs both sides until they sign, fires one red star over the water for every peace she makes, and then grows sad for no reason she can name as she watches it go out",
+   "personality": "warm, open-armed and fond of everyone she meets; carries a quiet gloom that comes at sunset, and never lets it stop her trying again",
+   "archetypes": [
+    "deredere",
+    "shundere"
+   ],
+   "changed": "",
+   "face": "a soft oval adult face with light golden skin, large drooping violet eyes, long lashes, faint freckles and a gentle full mouth; smooth brass-coloured horns sweeping up and outward, a few lavender scales under the eyes, long straight lavender hair with a blunt fringe",
+   "bodyText": "curvy adult build, full bust, defined waist, round hips and soft thighs under a neat plain coat; throat and knees show; a few lavender scales on the neck and knuckles, a smooth lavender dragon tail",
+   "heightCm": 170,
+   "clothes": "a plain navy wool officer's coat with a single row of brass buttons, left open at the throat, belted at the waist and cut to mid-thigh, a simple white linen shirt, snug navy knee breeches, white stockings, low buckled black shoes",
+   "clothingSubtype": "plain harbour officer's uniform",
+   "kit": "a stubby wide-mouthed brass flintlock signal pistol, a belt pouch of red signal shells, a rolled truce parchment tied with a red ribbon",
+   "variant": "brass signal-star pistol",
+   "work": "Negotiation: smooths a truce parchment flat with both palms, then warmly clasps a hand to close it",
+   "palette": [
+    [
+     "harbour navy",
+     "#243a73"
+    ],
+    [
+     "dusk lavender",
+     "#b79ad6"
+    ],
+    [
+     "polished brass",
+     "#d1a546"
+    ]
+   ],
+   "pose": "She leans her full weight forward over a huge iron link, hips back and one shoe crossed behind the other, cheek sunk into her right palm. Her left arm hangs loosely over the far side, the brass signal pistol dangling from her fingers with a thread of smoke at its mouth. Her small smile is fond, her violet eyes wet.",
+   "shape": "lean",
+   "setting": "At dusk, under a clear sky, in the harbour chain: a colossal rusty chain draped in weed, a squat tower, red-sailed galleys, a bronze sea-god.",
+   "faces": [
+    "a gentle, faraway look, drooping violet eyes, the faintest smile",
+    "a bright, open-hearted grin, cheeks round, eyes shining",
+    "brows drawn together, lips tight, hurt and anger in wet eyes",
+    "bright pink, eyes wide and brimming, mouth wobbling between a laugh and a sob"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--firearm-6",
+   "name": "Chained-Pistol Picnic Siren",
+   "twist": "a cook in shining plate who charms enemy captains into a private picnic, disarms them before dessert, and then runs straight back to her own captain to have her head patted for it",
+   "personality": "velvet-voiced, dangerous and always three moves ahead with strangers; helplessly eager, loyal and proud the moment someone she serves says well done",
+   "archetypes": [
+    "femme fatale",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a striking long adult face with smooth ivory skin, high cheekbones, narrow leaf-green eyes, a beauty mark above the lip and crimson-painted lips; tall polished silver horns, a few crimson scales along the jaw, glossy crimson hair swept over one shoulder",
+   "bodyText": "voluptuous adult build, very full bust, tight waist, broad hips and full strong thighs; deep cleavage above the breastplate and bare upper thighs show; a few crimson scales on the thighs, a long crimson dragon tail with a silver band",
+   "heightCm": 178,
+   "clothes": "a fluted silver breastplate cut low over a crimson corset bodice, one large silver pauldron on the left shoulder, silver gauntlets, short plate hip guards over fitted crimson hide shorts, leaf-green garters, silver thigh-high plate boots",
+   "clothingSubtype": "one-shouldered half-plate with garters",
+   "kit": "a pair of slim silver wheellock pistols joined butt to butt by a long fine chain, a small carving knife in her garter, a pouch of cooking spices at her hip",
+   "variant": "chain-linked twin wheellocks",
+   "work": "Cooking: peels an apple in one long ribbon, then lays the slices in a fan on the pastry",
+   "palette": [
+    [
+     "apple crimson",
+     "#b3122a"
+    ],
+    [
+     "bright silver",
+     "#c9ced6"
+    ],
+    [
+     "leaf green",
+     "#4c8a3a"
+    ]
+   ],
+   "pose": "She is high in a springing leap, front knee drawn up, back leg stretched long behind, body turned to the viewer. Her right arm aims one silver pistol down ahead of her, flame bursting at its muzzle; her left arm is flung back with the other, the chain arcing between them. Crimson hair streams; she smiles sweetly.",
+   "shape": "leap",
+   "setting": "In the morning, in thin fog, in the apple orchard: rows of gnarled trees heavy with red fruit, round baskets, long grass, a tipping three-legged ladder behind her.",
+   "faces": [
+    "a cool velvet gaze, chin slightly lowered, crimson lips just curved",
+    "a dazzling confident grin, eyes bright with eager pride",
+    "narrowed green eyes, lips parted over sharp teeth, ice-cold fury",
+    "blushing hard, eyes sparkling wide, mouth open in a breathless delighted gasp"
+   ]
+  }
+ ],
+ "tokens": 10340,
+ "secs": 95
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 silver-flecked haggler hugging a chin-high tower of books, iron abacus held up for praise (haul carry or drag); 2 bored bear swinging a stone padlock with everyone's boots tied to his hip (side swing); 3 rookie smith on stilts, dangling a stolen boot from a stilt spur (sit); 4 gloomy armoured tailor trapping a rod between crossed fulling clubs (brace or block); 5 suspicious deserter pricking a gift peach with a silver pin, boot on his bladed hood (power stance); 6 silent mask-dancer, weighted rainbow sleeve arched high, rose in his teeth (overhead). Six different shapes; none uses the table's fullest (kneel, leap, lean, cast). With the scenery hidden they still read as a shopping spree, a weary chore, a cruel tease, a grim defence, a distrusted gift and a courting dance."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--melee-unorthodox-1",
+   "name": "Japanese Abacus-Rattling Book Haggler",
+   "twist": "a seasoned company negotiator who beats any price down to nothing just to hear 'well done' from the captain, and has spent every coin he saved before he reaches the end of the street",
+   "personality": "Bright, devoted and shameless about wanting praise; ruthless over a price, helpless before a pretty binding.",
+   "archetypes": [
+    "inudere",
+    "spendthrift"
+   ],
+   "changed": "",
+   "face": "a Japanese face with warm fair skin, deep laugh lines at single-lidded brown eyes, a straight narrow nose and a short salt-and-pepper beard; tousled black hair streaked with grey, tied in a stubby tail",
+   "bodyText": "a mature build, a fit man in his late forties with a solid chest, firm waist and strong forearms; warm fair skin showing at the arms, collarbones and the laced gaps down his thighs",
+   "heightCm": 175,
+   "clothes": "a skintight sleeveless wrap top of persimmon cloth in the catfolk style, wound close over the chest and tied at one side, a low neckline, teal breeches fitted like a second skin and laced open down the outer thighs, a wide cord choker with one brass bell, stacked brass armlets, soft split-toe ankle boots",
+   "clothingSubtype": "catfolk bazaar wraps, skintight",
+   "kit": "an iron-framed war abacus as long as his forearm with heavy steel beads and a wrist cord, a tall stack of colourful bound books, an empty coin purse hanging inside out at his belt",
+   "variant": "iron war abacus",
+   "work": "Negotiation: flicks the abacus beads down one by one as the price falls; slaps a palm on the counter to seal the bargain",
+   "palette": [
+    [
+     "persimmon orange",
+     "#e0692a"
+    ],
+    [
+     "lagoon teal",
+     "#1f7f86"
+    ],
+    [
+     "pale brass",
+     "#d9bd6c"
+    ]
+   ],
+   "pose": "Mid-step and leaning back under the load, he hugs a chin-high tower of bound books to his chest with his left arm, the top one sliding. His right hand holds the iron abacus up beside his head, thumb on the last bead, the purse dangling empty at his belt. He beams over the books, eyebrows raised, waiting for praise.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in thin fog, in the bookbinders' row: a crooked covered lane, walls stacked with red, green and blue books, hanging calfskins, small gilding stoves.",
+   "faces": [
+    "bright hopeful eyes, brows lifted, a small expectant smile",
+    "a huge proud grin, laugh lines deep, chin up for praise",
+    "brows drawn hard, jaw set, a haggler's cold flat stare",
+    "mouth fallen open, cheeks red, eyes wide with guilt over the money"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-unorthodox-2",
+   "name": "Chinese Stone-Padlock Errand Bear",
+   "twist": "a retired strongman who has never managed to refuse a favour, so he walks into every battle carrying half the company's boots and fights with the stone training weights someone once asked him to hold",
+   "personality": "Tired, kind and impossible to startle; says yes with a sigh and means it every time.",
+   "archetypes": [
+    "jaded",
+    "doormat"
+   ],
+   "changed": "",
+   "face": "a Chinese face with sun-warmed light tan skin, heavy-lidded dark eyes with tired creases beneath, a broad flat-bridged nose and full cheeks; thick black hair in a loose, slipping topknot and a drooping moustache",
+   "bodyText": "a bear build, huge and heavy, with a thick chest, massive round shoulders and a broad solid belly; smooth light tan skin bare from neck to hips and down the thick thighs, no body hair",
+   "heightCm": 185,
+   "clothes": "a strongman's brief plum-red wrapped loincloth held by a very wide studded hide belt, bare chest and thighs, an indigo cloth band round each upper arm, bone-white wrapped shins, straw sandals",
+   "clothingSubtype": "fairground strongman, skimpy",
+   "kit": "a pair of big carved stone padlock weights with thick handles, two pairs of comrades' boots tied by a cord to his belt at the left hip",
+   "variant": "stone padlock weights",
+   "work": "Athletics: swings the stone padlocks in slow circles for the recruits to copy; hauls a fallen comrade up a rope hand over hand",
+   "palette": [
+    [
+     "plum red",
+     "#7c2740"
+    ],
+    [
+     "washed indigo",
+     "#46598c"
+    ],
+    [
+     "bone white",
+     "#e3dac4"
+    ]
+   ],
+   "pose": "Feet wide and belly turning with the blow, he swings one stone padlock in a low level arc across his body at the end of a straight right arm, a round wooden shield bursting to splinters against it. His left hand holds the second stone low behind him as a counterweight. The tied boots fly out from his hip. His eyes are half shut, mouth slack with boredom.",
+   "shape": "side swing",
+   "setting": "At night by firelight, in drifting dust, in the roosted castle: a keep with its roof torn off, scorched rock, huge claw marks, glints of gold; a splintering wooden shield.",
+   "faces": [
+    "heavy-lidded and calm, mouth slightly downturned beneath the moustache",
+    "a slow, warm, sure grin that rounds his cheeks",
+    "brows low, nostrils flared, a weary glare that has run out of patience",
+    "one eyebrow jumped high, moustache crooked, cheeks faintly pink"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-unorthodox-3",
+   "name": "Chinese Iron-Stilt Rookie Smith",
+   "twist": "a novice smith who forged his own fighting stilts to prove himself to the veterans, practises on them until his legs shake, and has discovered how much he enjoys watching people fall over",
+   "personality": "Tireless, eager and polite to his seniors; delighted, with sparkling eyes, by anyone else's tumble.",
+   "archetypes": [
+    "earnest rookie",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a Chinese face with clear fair skin, sharp upswept dark eyes, a high-bridged nose, a small mole beneath the left eye and a strong adult jaw; wet black hair cropped at the sides with a long swept fringe",
+   "bodyText": "a hunk build, a young adult man with broad shoulders, a full hard chest and powerful thighs, every line showing through the fitted clothes; clear fair skin at the face, neck and hands",
+   "heightCm": 176,
+   "clothes": "a high-collared moss-green jacket with knotted cloth buttons, cut close to the chest and arms, fitted charcoal breeches, oxblood hide bracers, a narrow oxblood belt, knee-high wrapped boots buckled into stilt frames",
+   "clothingSubtype": "close-fitted martial student, body-hugging",
+   "kit": "a pair of knee-length iron stilts strapped to his boots, each ending in a hooked spur, a smith's small file, one stolen soldier's boot",
+   "variant": "spurred iron stilts",
+   "work": "Smithing: draws a glowing spur to a point with quick light taps; files the edge and tries it against his thumbnail",
+   "palette": [
+    [
+     "moss green",
+     "#5d7a3a"
+    ],
+    [
+     "oxblood",
+     "#6b1f24"
+    ],
+    [
+     "charcoal",
+     "#34363b"
+    ]
+   ],
+   "pose": "Sitting high with his knees apart and the iron stilts hanging, he stretches his right leg out straight, a stolen boot dangling by its loop from the stilt's hooked spur. His left hand grips the edge beside his hip; his right holds a small file loosely on his thigh. Head tilted, rain on his fringe, he watches the boot sway with a sweet, wicked smile.",
+   "shape": "sit",
+   "setting": "At dawn, in light rain, at the sunken colossus: a rusted iron giant sunk to its chest in a black swamp, mossy shoulders, one raised hand, lily pads, herons.",
+   "faces": [
+    "attentive bright eyes, lips closed, a polite upright look",
+    "a wide, sparkling grin with one wicked canine showing",
+    "eyes narrowed to slits, teeth set, wet fringe across his brow",
+    "eyes round, ears and cheeks scarlet, a wobbling tight-lipped mouth"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-unorthodox-4",
+   "name": "Korean Fulling-Club Gloom Tailor",
+   "twist": "a mournful regimental tailor who beats cloth smooth and enemies flat with the same two wooden clubs, sighs that nothing will come of it, and would walk into a furnace if the captain mentioned it",
+   "personality": "Grey-mooded and soft-voiced, forever expecting the worst; his obedience to the captain has no bottom.",
+   "archetypes": [
+    "shundere",
+    "blind loyalist"
+   ],
+   "changed": "",
+   "face": "a Korean face with pale ivory skin, broad high cheekbones, downturned single-lidded eyes with bluish shadows beneath, a wide blunt nose and a short thick black beard; long black hair half loose from a low knot",
+   "bodyText": "a bear build, wide and weighty, with a barrel chest, thick neck, heavy arms and a big solid middle that fills the armour; pale ivory skin at the face, throat and bared forearms",
+   "heightCm": 179,
+   "clothes": "a Korean cuirass of overlapping slate-blue lacquered scales, broad round shoulder guards, a split skirt of scales over padded ash-grey trousers, dusty-rose quilted sleeves rolled to the elbow, a rose silk cord knotted across the chest, iron-plated boots",
+   "clothingSubtype": "Korean scale armour with quilted tailoring",
+   "kit": "a pair of smooth, heavy birchwood fulling clubs as long as his forearms with iron-banded ends, a pincushion tied on his left bracer",
+   "variant": "twin fulling clubs",
+   "work": "Tailoring: beats folded cloth smooth on a stone with alternating clubs; bites the thread and draws a seam tight",
+   "palette": [
+    [
+     "slate blue",
+     "#4a5f7a"
+    ],
+    [
+     "dusty rose",
+     "#c08a92"
+    ],
+    [
+     "pale birch",
+     "#dcc7a0"
+    ]
+   ],
+   "pose": "Sunk low on bent knees with his weight driven into his back foot, he crosses both fulling clubs in front of his chest, one in each fist, and traps a notched iron rod in the fork between them, the rod bending. His shoulders bunch beneath the scales and loose hair falls over one cheek. He looks along the clubs with wet, mournful, unyielding eyes.",
+   "shape": "brace or block",
+   "setting": "At dusk, in blowing dust, in the clauseworks: a red fort of fire-brick pylons, black brass hinges, tall iron-bound doors; one notched iron rod.",
+   "faces": [
+    "downcast brows, shadowed eyes looking up, mouth a soft sad line",
+    "a rare, small, steady grin, eyes still a little sad",
+    "brows knotted, jaw clenched in his beard, a dark wet glare",
+    "eyes wide, lips parted, a blush climbing from beard to cheekbones"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-unorthodox-5",
+   "name": "Chinese Bladed-Hood Peach Tester",
+   "twist": "a cocky deserter turned company thief who would take a spear for any of his crew, yet tests every gift they hand him with a silver pin, and fights with a bladed hood on a chain so that nobody ever gets close",
+   "personality": "Loud, swaggering and loyal to the bone; sure that every bed, bowl and kind word has a trick in it.",
+   "archetypes": [
+    "delinquent",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a Chinese face with golden-tan skin, thick slashed eyebrows with a nick through the right one, narrow restless dark eyes, a once-broken nose and a square jaw; messy black hair with a short braid at the nape",
+   "bodyText": "a hunk build, with square shoulders, a deep chest, hard abs and thick forearms; golden-tan skin showing down the open front of the coat",
+   "heightCm": 173,
+   "clothes": "a hip-length mustard-yellow soldier's coat with black frog fastenings torn open to the waist and sleeves ripped off at the shoulder, a navy cloth sash low on the hips, fitted navy trousers, black shin wraps, scuffed black cloth boots",
+   "clothingSubtype": "deserter's army coat worn open, military",
+   "kit": "an iron basket-shaped hood with short curved blades around its rim on a long thin chain, a silver hairpin, a ripe peach",
+   "variant": "flying guillotine hood",
+   "work": "Roguery: eases a lock open with the silver pin, ear against the door; checks behind him twice before lifting the lid",
+   "palette": [
+    [
+     "mustard yellow",
+     "#cf9f1f"
+    ],
+    [
+     "deep navy",
+     "#1f2c4d"
+    ],
+    [
+     "peach pink",
+     "#f2a488"
+    ]
+   ],
+   "pose": "Planted with legs apart, left boot resting on top of the bladed iron hood, its chain looped over his belt. His left hand holds a ripe peach at chest height, well away from his face; his right has pushed a silver hairpin into it. Chin pulled back, chest bare in the open coat, he squints at the peach with one suspicious eyebrow raised.",
+   "shape": "power stance",
+   "setting": "In the afternoon, in clear weather, in the foundry: a soaring soot-black brick hall, an iron crucible pouring orange metal, sand moulds in the floor, hanging chains.",
+   "faces": [
+    "chin up, one nicked eyebrow raised, a wary sidelong smirk",
+    "a cocky, crooked grin, all teeth, jaw thrust out",
+    "brows slammed down, lip curled, a street fighter's snarl",
+    "eyes huge, teeth gritted, sweat at the temple, cheeks burning"
+   ]
+  },
+  {
+   "id": "easterner-man--melee-unorthodox-6",
+   "name": "Korean Rainbow-Sleeve Mask Dancer",
+   "twist": "a wandering mask-dancer who has broken a heart in every market town without speaking a word, and whose long striped sleeves, weighted with lead, come down on anyone who threatens the crowd",
+   "personality": "Quiet, watchful and unhurried; courts with a look and a flower, and guards with the whole of his body.",
+   "archetypes": [
+    "silent protector",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a Korean face with smooth light beige skin, long single-lidded amber-brown eyes, a straight nose, full lips and a clean, strong jaw; glossy chestnut-black hair to the shoulders, half tied up with a white cord",
+   "bodyText": "a bara build, with a massive chest, huge shoulders and arms, a thick waist and deeply sculpted abs; smooth light beige skin bare from throat to hips",
+   "heightCm": 181,
+   "clothes": "a tiny open cobalt-blue vest that leaves the whole chest and stomach bare, detached dancer's sleeves tied at the elbows and falling far past the hands in red, yellow, blue and white stripes, loose-hipped white trousers slung low and bound tight from knee to ankle with cobalt ribbon, white cloth shoes",
+   "clothingSubtype": "Korean mask-dance costume, bare-chested",
+   "kit": "a pair of extra-long striped dance sleeves with lead weights sewn into the tips, a carved wooden dance mask hanging at the back of his belt, a red rose",
+   "variant": "lead-weighted dance sleeves",
+   "work": "Crafting: carves a wooden mask's smile with short curling cuts; sews a lead weight into a sleeve hem and tests its swing",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2350b8"
+    ],
+    [
+     "rose red",
+     "#d42a45"
+    ],
+    [
+     "rice white",
+     "#f5f1e6"
+    ]
+   ],
+   "pose": "Balanced on his bent left leg with the right knee lifted high, he throws his right arm straight up, the long striped sleeve arching over his head in a full crescent, its weighted tip starting down. His left arm is stretched low to the side, that sleeve trailing in a curve. Bare chest open, a red rose between his teeth, his long eyes calm and certain.",
+   "shape": "overhead",
+   "setting": "At noon, in thin fog, in the bull ring: a bright yellow sand circle, blood-red barriers, white double arcades in tiers, dropped roses, a black bull in the gate.",
+   "faces": [
+    "calm steady eyes, lips closed, the faintest knowing curve",
+    "a slow, confident, heart-stealing grin, one brow lifted",
+    "eyes hard and level, jaw tight, hair across one cheek",
+    "lips parted, eyes wide, a sudden deep blush across nose and ears"
+   ]
+  }
+ ],
+ "tokens": 9648,
+ "secs": 89
+}

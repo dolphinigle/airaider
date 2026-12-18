@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "elf-man--tailoring-1",
+   "name": "Pocket-Sewing Moth Saint",
+   "twist": "a fearsome, soft-handed tailor who sews shut the pockets of every man he judges a thief, sure that he is saving their souls, and has never once pricked anyone or harmed a moth",
+   "personality": "Hushed, patient and frighteningly certain; gentle with every living thing, and deaf to any plea once he has judged.",
+   "archetypes": [
+    "gentle giant",
+    "knight templar"
+   ],
+   "changed": "gentle giant kept as a fearsome stare with careful hands, not as size, since the dealt body is slender and 175 cm",
+   "face": "a narrow pale elf face with hollow cheeks, heavy straight black brows, piercing pale green eyes, long pointed ears and short sleek black hair combed flat",
+   "bodyText": "slender build, narrow waist, long neck and long fine fingers; only the face and hands show",
+   "heightCm": 175,
+   "clothes": "a plum wool coat cut close as a glove from chin to mid-thigh, its high collar closed by a long row of chalk-white bone buttons, tight buttoned sleeves, every pocket sewn shut with big verdigris cross-stitches, slim plum breeches, tall black boots",
+   "clothingSubtype": "severe buttoned zealot's coat",
+   "kit": "a silver thimble on the right middle finger, a pale moth, a curved needle and verdigris thread pinned at the collar, a small pouch of thread at the belt",
+   "variant": "silver thimble, curved needle",
+   "work": "Tailoring: pinches a pocket's mouth closed, then draws the cross-stitch tight",
+   "palette": [
+    [
+     "slate plum",
+     "#4a3550"
+    ],
+    [
+     "chalk white",
+     "#ece6d8"
+    ],
+    [
+     "verdigris",
+     "#4f9a86"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, shoulders rounded protectively, he twists to look back over his left shoulder with a hard, warning stare. His right hand is raised near his chest with a pale moth resting on the silver thimble, and his left hand curves round it as a shield. Weight on his back leg, coat hem blown sideways.",
+   "shape": "turn",
+   "setting": "In the morning, in a storm, in the shipyard cradle: a half-built warship on its slip, pale curved ribs against the sky, a giant unpainted eagle figurehead, shavings underfoot.",
+   "faces": [
+    "calm pale stare, lips closed, chin level above the high collar",
+    "a thin, confident grin, brows lifted, eyes bright with certainty",
+    "heavy brows driven down, jaw set, a cold judging glare",
+    "eyes huge, mouth a small round O, a moth sitting on the tip of his nose"
+   ]
+  },
+  {
+   "id": "elf-man--tailoring-2",
+   "name": "Two-Left-Mittens Hermit",
+   "twist": "a bashful pass hermit who cuts up his own clothes to sew warm mittens for every traveller, smiles sweetly at them all, and gives the ones he dislikes two left hands",
+   "personality": "Blushing, stammering and sugar-sweet in company; alone he is spiteful, funny and far kinder than he would ever admit.",
+   "archetypes": [
+    "two-faced",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a handsome broad-jawed elf face with wind-reddened fair skin, freckles across a straight nose, shy amber eyes, long pointed ears and shaggy auburn hair falling over one eye",
+   "bodyText": "hunk build, broad shoulders, firm chest, defined stomach and strong thighs; chest, stomach, arms and thighs bare, fair skin flushed pink by the cold",
+   "heightCm": 176,
+   "clothes": "a tattered cropped moss-green sheepskin vest hanging open with squares cut out of it, very short ragged hide shorts with scissored edges, a frayed persimmon scarf, shaggy fur boots to the knee, one ice-blue mitten on the left hand",
+   "clothingSubtype": "ragged cut-up mountain furs",
+   "kit": "a long cord strung with dozens of persimmon, moss and ice-blue mittens, a bone needle trailing persimmon yarn, small iron snips on the belt",
+   "variant": "bone needle, mitten cord",
+   "work": "Tailoring: snips a mitten shape from his own vest, then whips the thumb seam closed",
+   "palette": [
+    [
+     "persimmon",
+     "#e0622f"
+    ],
+    [
+     "moss green",
+     "#6f7f35"
+    ],
+    [
+     "ice blue",
+     "#a9d3e6"
+    ]
+   ],
+   "pose": "Wading forward with his whole body slanted into the pull, front knee high and back leg driving, he tows a long cord of bright mittens that trails far behind him. The cord wraps once round his waist, and both fists grip it at his hip. The bone needle is clamped in his teeth, in a sly sideways smile.",
+   "shape": "haul carry or drag",
+   "setting": "At noon, in clear weather, in the cloud pass: a narrow snowy saddle between two fanged white summits, a sea of cloud, stone cairns wearing horned skulls, frozen flags.",
+   "faces": [
+    "shy half-smile, chin tucked into the scarf, amber eyes peeking through his hair",
+    "a wide, wicked grin, one brow up, cheeks pink",
+    "smile gone, eyes narrow and poisonous, teeth bared",
+    "scarlet to the ear tips, eyes round, biting the edge of his scarf"
+   ]
+  },
+  {
+   "id": "elf-man--tailoring-3",
+   "name": "Cloth-Tasting Bridge Tippler",
+   "twist": "a tavern tailor who can name any cloth's mill, weaver and goat by chewing a corner of it, wagers his shirts on it for wine, is always right, and lectures the losers until dawn",
+   "personality": "Merry, rumpled and insufferable; corrects everyone's hem with a warm arm round their neck and a bottle in hand.",
+   "archetypes": [
+    "drunkard",
+    "know-it-all"
+   ],
+   "changed": "",
+   "face": "a warm tan elf face with a strong nose, sleepy hazel eyes, wine-pink cheeks, light golden stubble, long pointed ears with a brass ring, and tousled dark-gold curls to the jaw",
+   "bodyText": "hunk build, tall, with a wide smooth chest, flat muscled stomach and solid arms; chest and stomach bare, warm tan skin damp with rain",
+   "heightCm": 191,
+   "clothes": "a burgundy velvet robe lined in mustard silk, hanging wide open and slipped off one shoulder, low-slung teal breeches with loosened laces at the hip, a mustard sash tied at one side, bare feet in soft slippers",
+   "clothingSubtype": "rumpled velvet lounging robe",
+   "kit": "a fat ring of cloth swatches hanging at the hip, one loose teal brocade swatch, a straw-wrapped wine bottle, a pincushion on the left wrist",
+   "variant": "cloth swatch ring",
+   "work": "Tailoring: bites a corner of cloth to judge the weave, then chalks the cut in one sweep",
+   "palette": [
+    [
+     "wine burgundy",
+     "#7a1530"
+    ],
+    [
+     "mustard",
+     "#d19a1e"
+    ],
+    [
+     "deep teal",
+     "#136a70"
+    ]
+   ],
+   "pose": "Lounging with his bare shoulder and hip against a doorpost, one ankle crossed over the other, he bites the corner of a teal brocade swatch held to his mouth in his left hand, tugging it taut. His right hand dangles the wine bottle by its neck beside his thigh. One brow is raised, knowing and smug.",
+   "shape": "lean",
+   "setting": "At night by lamplight, in rain, in the house bridge: tall crooked plaster houses in ochre and white, upper floors hanging over the water, wooden hoists, an open doorpost.",
+   "faces": [
+    "drowsy half-lidded look, lips parted in a lazy smile, cheeks pink",
+    "a big, lopsided, triumphant grin, one brow high",
+    "frowning down his nose, lips pursed, offended by what he sees",
+    "eyes popping, cheeks stuffed with a scrap of cloth, curls on end"
+   ]
+  },
+  {
+   "id": "elf-man--tailoring-4",
+   "name": "Storm-Shirt Champion Father",
+   "twist": "an undefeated duelling champion who sews copper thread into every recruit's undershirt, then wears each one to fight the lightning himself, because no one he feeds will be the first to learn whether it works",
+   "personality": "Proud, loud and fearless; scolds his comrades about supper and wet socks in the same voice he uses to challenge the sky.",
+   "archetypes": [
+    "proud warrior",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a square-jawed elf face with deep bronze skin, a scar through the left brow, bright blue eyes, long pointed ears, and thick silver hair shaved at the sides and braided down the back",
+   "bodyText": "bara build, huge shoulders, heavy chest, sculpted abs and massive arms; arms and the sides of the chest bare, deep bronze skin with faint branching lightning scars on the forearms",
+   "heightCm": 188,
+   "clothes": "a skintight sleeveless ultramarine hide jerkin laced down both sides over bare skin, its seams stitched in bright copper thread, skintight cream hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, wide copper-studded wristbands, tall ultramarine boots",
+   "clothingSubtype": "laced hide duelling wear",
+   "kit": "a foot-long copper needle with a wooden grip, a cream linen undershirt with copper-thread seams, a spool of copper thread on the belt",
+   "variant": "foot-long copper needle",
+   "work": "Tailoring: couches copper thread along a seam, then touches it with the needle to run a spark through",
+   "palette": [
+    [
+     "ultramarine",
+     "#2545b8"
+    ],
+    [
+     "bright copper",
+     "#c46a35"
+    ],
+    [
+     "warm cream",
+     "#f3dfa8"
+    ]
+   ],
+   "pose": "Side-on in a wide, grounded stance, chest swelling, he points the long copper needle down across his body in his right hand. A blue spark arcs from its tip to the linen undershirt clenched in his outstretched left fist, its copper seams glowing. His braid lifts in the charge, and he grins with fierce pride.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in thin fog, in the lightning roof: a round tower top beneath tall copper spikes, glass jars with trapped blue sparks, a scorched star on the stone floor.",
+   "faces": [
+    "steady, proud gaze, chin up, mouth firm",
+    "a broad, warm, victorious grin, scarred brow raised",
+    "teeth gritted, brows low, a champion's challenging glare",
+    "eyes round, mouth agape, silver hair standing straight up with static"
+   ]
+  },
+  {
+   "id": "elf-man--tailoring-5",
+   "name": "Discount-Sleeve Courtesy Knight",
+   "twist": "an immaculate knight-tailor who recuts each wounded soldier's coat to fit whatever the battle left of him, returns it with a perfect bow, and offers a straight-faced discount for every missing sleeve",
+   "personality": "Exquisitely polite, utterly dry; never laughs at his own jokes, and never lets a wounded man feel pitied.",
+   "archetypes": [
+    "deadpan snarker",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a long refined elf face with cool ivory skin, a thin high nose, flat grey heavy-lidded eyes, a small mole under the lip, long pointed ears, and smooth ash-lilac hair tied in a low tail",
+   "bodyText": "slender build, long-limbed and upright, with a trim waist and slim strong arms; only the face, neck and fingers show",
+   "heightCm": 183,
+   "clothes": "slim bright-silver half-plate closely fitted at the waist: a fluted breastplate, small pauldrons and articulated arm plates over a black-green quilted arming doublet, a neat raspberry silk neckcloth, black-green breeches, polished greaves, fingerless black-green gloves",
+   "clothingSubtype": "courtly fluted half-plate",
+   "kit": "a raspberry wool soldier's coat, a small brass seam-ripper tucked in the belt, a row of threaded needles pinned along the neckcloth",
+   "variant": "brass seam-ripper",
+   "work": "Tailoring: rips out the old sleeve seam, then folds and fells the new edge flat",
+   "palette": [
+    [
+     "bright silver",
+     "#c3c8d0"
+    ],
+    [
+     "raspberry",
+     "#b5235e"
+    ],
+    [
+     "black-green",
+     "#16302a"
+    ]
+   ],
+   "pose": "Standing side-on like an archer at full draw, weight on his back leg, he holds the raspberry coat by its shoulder in his outstretched left fist. His right fist drags the sleeve back to his cheek, the shoulder seam half torn open with loose threads stretched between. His back is perfectly straight, his face completely bored.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in the cold, in the field hospital: a white canvas awning, a line of folded linen, frost on the trampled grass.",
+   "faces": [
+    "flat, heavy-lidded look, mouth a perfectly straight line",
+    "a small, sure, one-sided grin, one brow lifted",
+    "icy stare, nostrils thin, lips pressed white",
+    "eyes wide, ivory cheeks blotched pink, neckcloth askew, mouth open mid-word"
+   ]
+  }
+ ],
+ "tokens": 8844,
+ "secs": 82
+}

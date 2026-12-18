@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 grumpy, prim star-ore picker flicking a glowing stone over his shoulder into his back-basket (throw or toss); 2 silent armoured lode warden glancing back while he straightens one stone in his tray (turn); 3 village foreman pushing a frame saw through his one boulder (thrust or lunge); 4 scheming sapper walking a T-auger round with a rice ball in hand (walk or stride); 5 boastful shaft diver sprawled on his side with a frayed rope (recline or lie). No shape repeats, the crowded sit, side swing, leap and kneel are avoided, and with the scenery hidden they read as scolding, sorting, obsession, mooching and bragging."
+ ],
+ "rows": [
+  {
+   "id": "easterner-man--mining-1",
+   "name": "Korean Scolding Star-Ore Picker",
+   "twist": "a prim, grumbling ore picker who calls every tentacle beyond the stars indecent, and is always the first to volunteer to go back",
+   "personality": "Gruff, proper and forever complaining; blushes at his own thoughts, and never once leaves a crewmate's basket unfilled.",
+   "archetypes": [
+    "secret pervert",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Korean face with fair, warm-toned skin, single-lidded narrow dark eyes, thick straight brows drawn into a scowl, a broad straight nose and a square clean-shaven jaw; black hair in a strictly neat topknot under a plain headband",
+   "bodyText": "bara build, huge rounded chest and shoulders, thick arms, sharply sculpted abs, fair warm-toned skin bare from collar to hips, smooth and hairless",
+   "heightCm": 176,
+   "clothes": "a stiff white high neckband tied with a perfect small bow, a sleeveless plum ramie jeogori vest worn wide open over the bare chest, low-slung celadon baji trousers bound tight at the knee with cord, bare shins, straw-soled miner's shoes, padded hide gloves",
+   "clothingSubtype": "open-chested hanbok workwear with a prim collar",
+   "kit": "a wooden A-frame back-carrier with a deep wicker ore basket, long iron ore tongs hung at the belt",
+   "variant": "A-frame ore basket",
+   "work": "ore picking: twists a loose stone free of the rock, then flicks it over his shoulder into the basket",
+   "palette": [
+    [
+     "dusky plum",
+     "#6b3a5e"
+    ],
+    [
+     "pale celadon",
+     "#a9c9b0"
+    ],
+    [
+     "old brass",
+     "#b08a3c"
+    ]
+   ],
+   "pose": "Planted on spread feet with his hips twisted, he flicks a glowing ore stone back over his right shoulder, the stone in mid-air above the basket on his back. His right arm is bent high with the fingers open, his left hand grips the basket strap across his chest. He scowls sideways, cheeks bright red.",
+   "shape": "throw or toss",
+   "setting": "At night, in gloom, beyond the stars: a void of floating stones, warped rock, tentacles curling from cracks, staring eyes. A ledge studded with glowing ore.",
+   "faces": [
+    "flat, disapproving stare, lips pressed thin, chin tucked above the neat white neckband",
+    "a crooked, confident grin he is trying to keep respectable, one brow raised, a faint blush",
+    "brows slammed together, teeth bared in a furious scolding snarl, head pushed forward",
+    "eyes huge, face scarlet to the ears, mouth a wobbling line, one gloved hand clutching his collar shut"
+   ]
+  },
+  {
+   "id": "easterner-man--mining-2",
+   "name": "Japanese Numbered-Stone Lode Warden",
+   "twist": "a silent lode warden who keeps every stone he has ever dug in its exact order, and will hold up a whole border in a storm until a customs man puts one back where it belongs",
+   "personality": "Grave, exact and immovable; cannot bear a thing out of line, and grieves for lost miners without saying so.",
+   "archetypes": [
+    "control freak",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a Japanese face with light beige skin, a long high-bridged nose, level hooded grey-brown eyes, sharp high cheekbones and a thin old scar through the chin; jet hair combed straight back into a long, tight tail",
+   "bodyText": "hunk build, broad shoulders, firm full chest, narrow waist and long strong legs, light beige skin showing on one bare shoulder and arm",
+   "heightCm": 182,
+   "clothes": "a one-shouldered cuirass of overlapping sea-green scales in the dragonkin manner, a single horn-ridged pauldron on the left shoulder, the right shoulder and arm bare, a black lacquered belt with a coral clasp, scaled thigh plates over fitted black breeches, claw-toed greaves",
+   "clothingSubtype": "one-shouldered dragonkin scale armour",
+   "kit": "a flat black wooden tray divided into small squares, each holding one ore stone, and a short crow-beaked hand pick at the belt",
+   "variant": "sorted ore tray",
+   "work": "ore grading: turns a stone to its cut face, then sets it square in its own place in the tray",
+   "palette": [
+    [
+     "sea-green scale",
+     "#3f7f74"
+    ],
+    [
+     "black lacquer",
+     "#1d1b20"
+    ],
+    [
+     "coral",
+     "#e0694f"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarter angle, he has stopped and turned his head and bare shoulder back, weight on his rear leg. His left arm holds the flat ore tray level against his hip; his right finger and thumb straighten one crooked stone in its square. His wet hair tail whips sideways, his face calm and severe.",
+   "shape": "turn",
+   "setting": "At dawn, in a storm, at the border post: a striped barrier pole, a road of white sand, a tiny domed sentry box, two flags, opened trunks.",
+   "faces": [
+    "utterly still, level gaze, mouth closed, chin perfectly straight",
+    "a small, certain grin at one corner of the mouth, eyes narrowed with quiet pride",
+    "cold fury, brows low, jaw clenched hard, nostrils flared, head lowered",
+    "eyes wide and fixed, one eyelid twitching, mouth slightly open, a lock of hair fallen out of place across his nose"
+   ]
+  },
+  {
+   "id": "easterner-man--mining-3",
+   "name": "Japanese Blue-Heart Boulder Sawyer",
+   "twist": "a village quarry foreman whom forty diggers follow without question, and who has spent nine years sawing through one grey boulder he is sure has a blue heart",
+   "personality": "Warm, commanding and tireless; carries everyone's load, and hears nothing you say while the saw is moving.",
+   "archetypes": [
+    "born leader",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a Japanese face with sun-tanned golden skin, bright intent dark-brown eyes with double lids, strong slanting brows, a wide firm mouth and a small mole under the left eye; short, thick, tousled brown-black hair held up by a twisted rust-orange headcloth",
+   "bodyText": "hunk build, tall and powerful, wide back, heavy shoulders and strong thighs all clearly drawn under close-fitted cloth, sun-tanned golden skin at the face, neck and hands",
+   "heightCm": 185,
+   "clothes": "a close-fitted deep indigo quilted work shirt with long tight sleeves, laced up to the throat, a snug indigo bib-apron bodice crossed at the back, fitted indigo momohiki trousers tucked into wrapped shin guards, a rust-orange waist sash, split-toed work boots, everything dusted pale with stone powder",
+   "clothingSubtype": "fitted Japanese quarryman's workwear",
+   "kit": "a long wooden frame saw with a toothless iron blade for cutting stone, a small water gourd at the sash",
+   "variant": "stone-cutting frame saw",
+   "work": "stone sawing: drives the long blade forward through the cut, then draws it back through wet grit",
+   "palette": [
+    [
+     "deep indigo",
+     "#2b3a73"
+    ],
+    [
+     "rust orange",
+     "#c8622a"
+    ],
+    [
+     "stone-dust cream",
+     "#ddd3bd"
+    ]
+   ],
+   "pose": "In a long, low lunge, front knee bent and back leg straight, he drives the frame saw forward through a deep cut in the boulder. Both hands grip the saw's wooden end post, arms nearly straight, back and shoulders stretched along the push. His head is up, eyes shining, a smile spreading over his dusty face.",
+   "shape": "thrust or lunge",
+   "setting": "At noon, in clear weather, on the covered porch: deep eaves, timber posts, a wet village lane beyond. A great grey boulder on wooden blocks, half sawn through.",
+   "faces": [
+    "steady, open gaze, chin up, a smear of stone dust across one cheek",
+    "a broad, confident leader's grin, teeth showing, eyes bright",
+    "a hard, commanding glare, brows driven down, mouth open in a shouted order",
+    "eyes round and shining, jaw dropped, headcloth slipping over one brow, both cheeks flushed"
+   ]
+  },
+  {
+   "id": "easterner-man--mining-4",
+   "name": "Japanese Rice-Ball Auger Sapper",
+   "twist": "a smiling sapper who bores for ore at every crossroads on somebody else's lunch, and has already sold shares in a mine he has not found yet",
+   "personality": "Breezy, shameless and always counting; every favour is a rung, every meal is yours, and the bill never comes back.",
+   "archetypes": [
+    "ambitious",
+    "freeloader"
+   ],
+   "changed": "",
+   "face": "a Japanese face with fair, rosy skin, long fox-like amber-brown eyes, thin arched brows, a narrow pointed chin and a slim straight nose; chin-length ash-brown hair, half tied back, with a loose lock over one eye",
+   "bodyText": "lean build, wiry arms, narrow hips, a flat and tightly cut stomach, fair rosy skin showing at the open chest",
+   "heightCm": 173,
+   "clothes": "a short mustard wool soldier's jacket with a thick wolf-grey fur collar and bone toggles, worn unfastened to the waist over a bare chest, a wine-red officer's sash tied at one hip, fitted grey wool breeches with hide knee patches, fur-topped marching boots, a string of wolf teeth at the neck",
+   "clothingSubtype": "open wolfkin sapper's uniform",
+   "kit": "a tall iron earth auger with a wooden crossbar handle, a half-eaten rice ball, a bundle of short claim stakes at the belt",
+   "variant": "T-handled earth auger",
+   "work": "test boring: walks the crossbar round to sink the auger, then rubs the drawn-up earth between his fingers",
+   "palette": [
+    [
+     "mustard wool",
+     "#c99a2e"
+    ],
+    [
+     "wolf grey",
+     "#7d7f86"
+    ],
+    [
+     "wine red",
+     "#7a2234"
+    ]
+   ],
+   "pose": "He strides round the upright auger in mid-step, front boot landing and back heel lifting, body leaning into the crossbar. His left hand and forearm push the bar along at chest height; his right hand holds a half-eaten rice ball near his mouth. One cheek bulges with rice, and he grins slyly out of the corner of his eye.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, in thin fog, at the crossroads: bare brown heath, rutted dirt roads, a many-armed signpost, an empty iron gibbet. Loose earth round a borehole.",
+   "faces": [
+    "an easy half-smile, eyes narrowed and measuring, fur collar up against his jaw",
+    "a wide, cocky grin with a grain of rice stuck to his chin, one brow up",
+    "the smile gone, eyes cold and sharp, lips curled back from his teeth",
+    "cheeks stuffed full, eyes popping, brows shot up, caught with a rice ball at his lips"
+   ]
+  },
+  {
+   "id": "easterner-man--mining-5",
+   "name": "Korean Seven-Deaths Shaft Diver",
+   "twist": "a shaft diver who tells every room about the seven mines he has died in, goes down the worst rope without a blink, and is gone by the back door when a fist fight starts",
+   "personality": "Grand, lazy and theatrical; shrugs at his own death, adores an audience, and strongly dislikes being punched.",
+   "archetypes": [
+    "death seeker",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a Korean face with light honey skin, heavy-lidded sleepy black eyes, a strong straight nose with a small nick across the bridge, full lips and a broad jaw; long loose wavy black hair with one white streak falling past the shoulders",
+   "bodyText": "bara build, massive chest, thick round shoulders and heavy thighs, deeply sculpted abs, light honey skin bare nearly everywhere, smooth and hairless, with faint old rope scars on the forearms",
+   "heightCm": 185,
+   "clothes": "a tiny cropped vermilion silk vest hanging open and slipping off one shoulder, a short white wrapped loincloth tied low on the hips with a teal knotted cord, bare chest, stomach and thighs, teal cloth wraps on the forearms and shins, bare feet",
+   "clothingSubtype": "Korean shaft diver's loincloth and cropped vest",
+   "kit": "a long coil of frayed hemp descending rope with a three-pronged iron hook at its end",
+   "variant": "descending rope and hook",
+   "work": "shaft diving: pays the rope out through his fists on the way down, then hooks an ore sack for the haul up",
+   "palette": [
+    [
+     "vermilion silk",
+     "#d8402f"
+    ],
+    [
+     "starch white",
+     "#f1ede4"
+    ],
+    [
+     "deep teal",
+     "#1f6f78"
+    ]
+   ],
+   "pose": "Stretched on his side along a padded table, one knee drawn up and the other leg long, he props his head on his left fist. His right hand lifts the frayed end of the rope before him, pinched between two fingers; the rest of the coil lies across his bare waist, the iron hook by his hip. He smiles lazily, brows raised.",
+   "shape": "recline or lie",
+   "setting": "In the morning, in cold weather, in the flatiron room: a pyramid-shaped iron stove studded with flatirons, padded white tables, a giant screw press, stacked pleated collars.",
+   "faces": [
+    "drowsy, unbothered gaze through heavy lids, head tipped, hair loose over one shoulder",
+    "a huge, showy grin, chin lifted, one brow cocked",
+    "a dark, hollow glare, jaw set, the white streak falling between his eyes",
+    "eyes bulging, mouth stretched in a silent yelp, shoulders hunched to his ears, vest sliding off"
+   ]
+  }
+ ],
+ "tokens": 8605,
+ "secs": 77
+}

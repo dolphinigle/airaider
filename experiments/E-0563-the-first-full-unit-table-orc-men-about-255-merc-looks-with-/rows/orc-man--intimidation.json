@@ -1,0 +1,303 @@
+{
+ "plan": [
+  "PLAN: 1 a smiling officer bows over his cane, offering tea (lean). 2 a dice-house doorman strolls with a dice tower on his hand (walk or stride). 3 an eviction man hauls a hook-chain to pull a house down (haul carry or drag). 4 a flirtatious night questioner goes blank mid-smile over a grounded club (power stance). 5 a surrender-herald peels a pear on his war drum (sit). 6 a sneering inspector levels giant shears and peers through a stolen button (draw or aim). 7 a vain toll-taker presses a full cask over his head (overhead). There are seven different shapes, and the group keeps clear of throw, kneel, turn, recline, side swing, thrust and brace, which the table has most of. With the scenery hidden: a courtesy, a game, a demolition, a memory, a breakfast, an inspection and a show-off."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--intimidation-1",
+   "name": "Cordial Ransom Officer",
+   "twist": "the company's ransom officer, who pours every captive lord a perfect cup of tea, asks after his children by name, and has never once had to raise his voice or lower his price",
+   "personality": "warm manners over a cold, exact mind; keeps every promise, including the terrible ones",
+   "archetypes": [
+    "affably evil",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a broad, heavy-jawed orc face with deep moss-green skin, short polished tusks capped in brass, neat black hair combed back with grey temples, a trimmed chin beard, calm pale amber eyes and a small courteous smile",
+   "bodyText": "a huge bear build, thick arms and a heavy chest over a broad solid belly, deep moss-green skin showing at the throat and the bared forearms",
+   "heightCm": 198,
+   "clothes": "a waist-length plum wool officer's jacket buttoned tight across chest and belly, sleeves turned back to the elbow, ivory neckcloth, brass shoulder cords, a wide black belt, and fitted ivory breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, tucked into tall polished black boots",
+   "clothingSubtype": "close-buttoned parade officer",
+   "kit": "a stout black cane with a spiked iron mace-head for a handle, a small white porcelain teacup",
+   "variant": "mace-headed cane",
+   "work": "ransom officer: pours the tea without spilling a drop, then taps the cane once on the floor for an answer",
+   "palette": [
+    [
+     "plum",
+     "#4a1f3d"
+    ],
+    [
+     "old brass",
+     "#c79a3a"
+    ],
+    [
+     "ivory",
+     "#e9dfc8"
+    ]
+   ],
+   "pose": "He leans forward from the waist toward the viewer, his great weight propped on the mace-headed cane under his left hand, the right hand holding out a tiny porcelain teacup between two thick fingers. His head is tilted politely, his smile gentle, his amber eyes perfectly cold.",
+   "shape": "lean",
+   "setting": "At dusk, in falling ash, in the puppet stage: a dream theatre on strings, deserted posts, empty armour, threads of dark light.",
+   "faces": [
+    "small courteous smile, brows level, pale eyes steady and unreadable on the viewer",
+    "broad confident grin showing both brass-capped tusks, eyes creased and warm",
+    "the smile gone, jaw set, brows low, a flat freezing stare",
+    "eyebrows shot up, mouth a small round O, a dark flush over his cheeks, neckcloth askew"
+   ]
+  },
+  {
+   "id": "orc-man--intimidation-2",
+   "name": "Dice-Tower Doorman",
+   "twist": "a gambling-house doorman who offers every cheat a wager so baffling, his left eyebrow against their shadow, that they pay up just to get away from him",
+   "personality": "dreamy, cheerful and utterly sincere; will bet on anything, and wins unnervingly often",
+   "archetypes": [
+    "cloudcuckoolander",
+    "gambler"
+   ],
+   "changed": "",
+   "face": "a round, full-cheeked orc face with warm ochre-green skin, wide mismatched eyes, one gold and one brown, a flat broad nose, one tusk longer than the other, a missing left eyebrow, and rust-red hair in a loose crooked topknot",
+   "bodyText": "a massive bear build, rounded heavy shoulders and a big firm belly filling out the quilted cloth, warm ochre-green skin showing only at the face, neck and hands",
+   "heightCm": 196,
+   "clothes": "a high-collared persimmon quilted jacket wrapped close over chest and belly, long tight sleeves bound at the wrist with cord, a broad ink-blue belly-wrap wound snugly round the middle, close ink-blue trousers bound with celadon shin wraps, straw sandals over split-toed socks",
+   "clothingSubtype": "quilted eastern gambling-house doorman",
+   "kit": "five large bone dice, a lacquered bamboo dice cup",
+   "variant": "bone dice and cup",
+   "work": "gambling-house doorman: rattles the cup under a cheat's nose, then slaps it down and waits without blinking",
+   "palette": [
+    [
+     "persimmon",
+     "#d4622a"
+    ],
+    [
+     "ink blue",
+     "#27345f"
+    ],
+    [
+     "celadon",
+     "#9fbfa0"
+    ]
+   ],
+   "pose": "He ambles forward in mid-stride, one sandal lifted, a wobbling tower of five bone dice balanced on the back of his raised right hand. His left arm swings out for balance with the lacquered dice cup hanging from its fingers. He watches the top die with wide-eyed delight, tongue tip caught between his tusks.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in thin fog, in a Japanese castle town: curved tiled roofs beside a wide river.",
+   "faces": [
+    "head tipped, wide mismatched eyes gazing at the viewer, a faint puzzled smile",
+    "huge lopsided grin, cheeks bunched, one bare brow ridge raised in a dare",
+    "cheeks drawn in, brow ridges lowered, an unblinking stare, long tusk jutting",
+    "eyes perfectly round, jaw dropped, topknot springing loose, cheeks flushed dark"
+   ]
+  },
+  {
+   "id": "orc-man--intimidation-3",
+   "name": "Clause-Quoting House-Puller",
+   "twist": "an eviction man who lectures witches on the finer points of tenancy law while he pulls their homes down, and takes jobs no one else dares because he no longer minds which curse gets him",
+   "personality": "pedantic, tireless and dry; corrects the wording of hexes aimed at him",
+   "archetypes": [
+    "know-it-all",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a lean, sharp-boned orc face with ash-grey skin, a long straight nose, thin upright tusks, hollow cheeks, heavy-lidded pale green eyes with dark rings, and wet black hair cropped at the sides and tied in a short tail",
+   "bodyText": "a tall hunk build, wide shoulders, a hard defined chest and narrow waist, long corded arms, ash-grey skin bare from the shoulders down, with old pale curse-burns up both forearms",
+   "heightCm": 190,
+   "clothes": "a sleeveless oxblood hide jerkin laced skintight up both sides with a tall stiff collar, bog-black hide breeches laced tight down the outer thighs, verdigris-dyed cloth wound round both palms and wrists, a narrow belt, knee-high laced boots caked in mud",
+   "clothingSubtype": "laced-hide bailiff",
+   "kit": "a long iron grapple chain with a three-pronged hook, a rolled writ sealed with red wax tucked in the belt",
+   "variant": "grapple chain",
+   "work": "eviction bailiff: sets the hook with a tug, then hauls the chain in hand over hand",
+   "palette": [
+    [
+     "oxblood",
+     "#6b1a1c"
+    ],
+    [
+     "bog black",
+     "#231c1a"
+    ],
+    [
+     "verdigris",
+     "#3f8f80"
+    ]
+   ],
+   "pose": "He hauls on the taut grapple chain with both wrapped fists, body thrown far back, heels ploughing through mud, every muscle of his bare arms standing out. Rain streams down his hollow cheeks. His chin is lifted and his mouth open mid-lecture, his tired eyes entirely unafraid.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in a storm, at the witch's stilts: a round hide hut on three crooked stilts above a marsh, hanging dolls, his hook caught on one stilt.",
+   "faces": [
+    "one brow raised, lips pressed thin, heavy-lidded eyes waiting on the viewer to be wrong",
+    "smug closed-jaw grin, chin high, tusks gleaming, eyes narrowed in triumph",
+    "teeth bared, nostrils flared, sunken eyes burning under wet hair",
+    "mouth open with no words in it, eyes wide, a dark blush climbing above the collar"
+   ]
+  },
+  {
+   "id": "orc-man--intimidation-4",
+   "name": "Midnight Yard Questioner",
+   "twist": "a gaol-yard questioner who flirts confessions out of the hardest men, and goes silent in the middle of a wink whenever thunder rolls like the siege guns of his youth",
+   "personality": "shameless, velvety and patient; hides his bad nights behind worse jokes",
+   "archetypes": [
+    "haunted veteran",
+    "lecher"
+   ],
+   "changed": "",
+   "face": "a handsome weathered orc face with rich olive-green skin, a strong square jaw with silver-flecked stubble, a scar splitting the right brow, thick ringed tusks, deep brown eyes, and long silver-streaked dark hair falling loose and wet",
+   "bodyText": "a bara build, enormous rounded shoulders, a deep heavy chest, sculpted abs and thick thighs, rich olive-green skin bare from throat to hips, with pale powder-burn scars speckled over the left ribs",
+   "heightCm": 184,
+   "clothes": "bare chest crossed by a single wide terracotta hide baldric, one turquoise-enamelled shoulder plate on the left shoulder, broad hide wrist guards, a low-slung belt with turquoise studs, and fitted salt-white breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, with open-sided thigh lacing and soft terracotta boots",
+   "clothingSubtype": "bare-chested yard gaoler",
+   "kit": "a waist-high studded ironwood great club, a ring of iron keys at the hip",
+   "variant": "studded great club",
+   "work": "night questioner: paces a slow circle with the club trailing, then stops close and grounds it",
+   "palette": [
+    [
+     "turquoise",
+     "#1fa3a0"
+    ],
+    [
+     "terracotta",
+     "#8a4a2b"
+    ],
+    [
+     "salt white",
+     "#f2efe6"
+    ]
+   ],
+   "pose": "He stands planted with feet wide, the great club grounded upright before his left boot, his left hand closed hard on its grip. His right hand has stopped flat over the scars on his ribs. Rain runs down his bare chest; half a rakish smile remains, but his eyes stare straight through the viewer.",
+   "shape": "power stance",
+   "setting": "At night by lamplight, in a storm, in the salt court: raked white salt, a single black post, footprints, canvas awnings.",
+   "faces": [
+    "lazy half-smile, scarred brow lifted, warm eyes travelling over the viewer",
+    "wide roguish grin, one eye narrowed in a wink, the other on the viewer, wet hair across his cheek",
+    "jaw clenched, scarred brow drawn down, eyes hard and haunted",
+    "smile frozen crooked, eyes stretched wide, cheeks flushed dark to the ear tips"
+   ]
+  },
+  {
+   "id": "orc-man--intimidation-5",
+   "name": "Breakfast Surrender-Herald",
+   "twist": "a sworn herald of his creed who demands a city's surrender by sitting down in front of it on his war drum and having breakfast, one slow drumbeat an hour, until someone opens the gate",
+   "personality": "serene, devout and impossible to hurry; certain of the end, so in no rush to reach it",
+   "archetypes": [
+    "crusader",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a clean-cut orc face with cool blue-green skin, high cheekbones, a straight broken-once nose, short even tusks, half-lidded steel-blue eyes, a notch in one long ear, and thick white-blond hair tied at the nape",
+   "bodyText": "a solid hunk build, broad square shoulders and a strong chest filling the plain wool, cool blue-green skin showing only at the face and the large bare hands",
+   "heightCm": 182,
+   "clothes": "a plain undyed wool coat buttoned to the chin and cut to the knee, a thick slate-blue shoulder mantle pinned with a bare iron pin, a madder-red cord knotted three times round the upper arm for his vows, heavy wool trousers, sturdy scuffed brown boots",
+   "clothingSubtype": "plain wool campaign pilgrim",
+   "kit": "a squat hide-skinned war drum, a padded drum beater hung from the belt, a short broad knife, a green pear",
+   "variant": "war drum",
+   "work": "surrender-herald: strikes one slow beat on the drum, then lowers the beater and waits",
+   "palette": [
+    [
+     "undyed wool",
+     "#b9ad94"
+    ],
+    [
+     "madder red",
+     "#a8322d"
+    ],
+    [
+     "slate blue",
+     "#5d7187"
+    ]
+   ],
+   "pose": "He sits at ease on his squat war drum, knees apart, boots flat, elbows resting on his thighs. His left hand turns a green pear while the broad knife in his right lifts one long unbroken curl of peel. His breath smokes; he looks up from under half-closed lids, mildly, completely unworried.",
+   "shape": "sit",
+   "setting": "In the morning, in the cold, in the Elves' home: a city of pale towers grown into giant trees.",
+   "faces": [
+    "half-lidded, calm and level, mouth relaxed, eyes resting on the viewer",
+    "slow sure grin on one side, one short tusk showing, lids still low",
+    "lids lifted at last, stare direct and burning, lips tight over his tusks",
+    "blinking wide, brows high, mouth slightly open, long ears flushed dark and pinned back"
+   ]
+  },
+  {
+   "id": "orc-man--intimidation-6",
+   "name": "Button-Reaping Kit Inspector",
+   "twist": "the company's dreaded kit inspector, who snips one button off any uniform that disappoints him, calls the jar his Collection of Souls, and secretly sews every one back on before morning",
+   "personality": "withering, theatrical and impossible to please; kindest when he is sure nobody is looking",
+   "archetypes": [
+    "hinedere",
+    "chuunibyou villain"
+   ],
+   "changed": "",
+   "face": "a long, sardonic orc face with dusky teal-green skin, a hooked nose, slim curved tusks, arched thin black brows, narrow violet eyes ringed with dark kohl, and ink-black hair swept sharply over one side with a single white lock",
+   "bodyText": "a powerful bara build, a huge chest and thick arms straining plain sturdy cloth over a flat, sculpted middle, dusky teal-green skin showing at the face, throat and hands",
+   "heightCm": 193,
+   "clothes": "a plain ink-black wool inspector's tunic belted at the waist and buttoned in one mustard-buttoned row, a short mustard shoulder cape lined in violet, straight black wool trousers with a thin mustard side stripe, violet wrist cuffs, plain blackened boots",
+   "clothingSubtype": "drab inspector's uniform with a villain's cape",
+   "kit": "a pair of giant black iron tailor's shears, one brass button, a stoppered glass jar full of buttons on the belt",
+   "variant": "giant iron shears",
+   "work": "kit inspector: flicks a collar straight with one finger, then snips off the offending button",
+   "palette": [
+    [
+     "ink black",
+     "#1d1b22"
+    ],
+    [
+     "mustard",
+     "#c79a1e"
+    ],
+    [
+     "violet",
+     "#6f4aa0"
+    ]
+   ],
+   "pose": "He stands side-on with his right arm straight out, the giant black shears levelled open toward the viewer like a drawn pistol. His left hand pinches a brass button up to his left eye as though it were a monocle. His short cape flares, one brow arches high, and his lip curls in magnificent contempt.",
+   "shape": "draw or aim",
+   "setting": "At night by lamplight, in rain, in the pattern archive: hanging brown paper bodies, flat sleeves on strings, measuring tapes looped like vines, a drum of pins.",
+   "faces": [
+    "one thin brow arched, lip curled, violet eyes weighing the viewer and finding little",
+    "sinister showman's grin, chin lowered, eyes gleaming up through the white lock",
+    "snarling, kohl-dark eyes blazing, brows in a hard V, tusks bared",
+    "composure in ruins, eyes bulging, mouth wobbling, a dark blush from nose to ears"
+   ]
+  },
+  {
+   "id": "orc-man--intimidation-7",
+   "name": "Adored Undercroft Toll-Taker",
+   "twist": "a smugglers' toll-taker who frightens boatmen into paying by lifting their own cargo over his head, and sweetly believes the screams are admiration",
+   "personality": "vain, sunny and trusting; sulks without an audience and thanks everyone who runs away",
+   "archetypes": [
+    "narcissist",
+    "innocent"
+   ],
+   "changed": "",
+   "face": "a strikingly pretty orc face with bright jade-green skin, full lips, small white tusks with gold bands, a beauty mark under one eye, big long-lashed honey-gold eyes, and glossy coral-red curls falling to the shoulders",
+   "bodyText": "a showpiece bara build, vast shoulders, a high full chest, crisply sculpted abs and massive thighs, bright jade-green skin oiled and bare nearly all over",
+   "heightCm": 189,
+   "clothes": "tiny coral hide trunks laced at both hips, a wide gold-plated champion's belt, a gilded collar of flat scales lying on the collarbones, gold bands round both upper arms, sea-green silk wound round the wrists, gilded strap sandals laced to the knee",
+   "clothingSubtype": "gilded strongman's trunks",
+   "kit": "a full tarred oak cask, a gilt hand mirror hung from the belt",
+   "variant": "lifted oak cask",
+   "work": "undercroft toll-taker: hoists the cask from the punt, then holds it aloft until the coin appears",
+   "palette": [
+    [
+     "coral",
+     "#e8746a"
+    ],
+    [
+     "bright gold",
+     "#e0b040"
+    ],
+    [
+     "sea green",
+     "#1e6b57"
+    ]
+   ],
+   "pose": "He presses a full oak cask high above his head on both open palms, arms locked, back arched, one knee bent forward to show off the thigh. Water drips from the staves down his oiled chest. He beams straight at the viewer, lashes lowered, delighted with himself.",
+   "shape": "overhead",
+   "setting": "On a clear morning, in the flooded cellar: still green water mirroring squat round arches, a moored punt, floating barrels.",
+   "faces": [
+    "chin tilted to his best side, soft full-lipped smile, honey eyes on the viewer",
+    "dazzling grin, gold-banded tusks shining, curls tossed back, eyes sparkling",
+    "lower lip pushed out, brows knotted, glaring in deeply wounded pride",
+    "gasping, eyes huge and wet, one curl out of place, cheeks flushed dark"
+   ]
+  }
+ ],
+ "tokens": 10652,
+ "secs": 98
+}

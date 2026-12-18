@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-man--melee-unorthodox-1",
+   "name": "Meteor-Kicking Shaft Diver",
+   "twist": "a miner who was lowered down so many bad shafts on a rope that he made the rope his weapon, and now kicks a ball of raw copper at anything that looks more dangerous than he is",
+   "personality": "Loud, jolly and restless; buys the first round, starts the first fight, and is bored by any room with a safe way out.",
+   "archetypes": [
+    "thrill-seeker",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a handsome broad orc face, warm moss-green skin, short thick tusks with one copper-capped, a twice-broken nose, bright amber eyes, a wild copper-orange topknot with shaved sides",
+   "bodyText": "hunk build, broad shoulders, a hard defined chest and flat carved abs, strong rope-scarred forearms; moss-green chest and stomach bare",
+   "heightCm": 182,
+   "clothes": "a short sleeveless saffron silk jacket hanging wide open over a bare chest, loose indigo trousers slung low on the hips and tied with a copper-coloured cord, linen shin wraps, flat rope-soled shoes",
+   "clothingSubtype": "open-jacketed travelling brawler",
+   "kit": "a meteor hammer: a fist-sized ball of raw copper ore on a long hemp rope; a small clay wine gourd tied at the hip",
+   "variant": "meteor hammer",
+   "work": "Mining: swings the copper ball to crack a loose ore face, then hauls the broken lumps up the shaft hand over hand on the same rope",
+   "palette": [
+    [
+     "saffron",
+     "#e8a521"
+    ],
+    [
+     "deep indigo",
+     "#2b2f6b"
+    ],
+    [
+     "raw copper",
+     "#b8613a"
+    ]
+   ],
+   "pose": "Balanced on his left foot, he kicks the copper ball straight forward off his right instep, leg high and toes pointed. The rope runs taut from the ball back to his right hand, while his left hand holds the spare coils out wide for balance. His open jacket flares, his torso leans back, and he laughs with his tusks bared.",
+   "shape": "throw or toss",
+   "setting": "At dawn, in thin fog, in the lily court: a wide square lily pond, flat round stepping stones, stone shell fountains, orange carp, tall reeds, a tiny red pavilion.",
+   "faces": [
+    "amber eyes bright and alert, one corner of the mouth already lifting",
+    "a huge open grin, copper-capped tusk shining, chin thrown up",
+    "brows slammed down, teeth clenched behind the tusks, shoulders squared",
+    "eyes popping, eyebrows shot up, mouth a round gape, topknot hairs sprung loose"
+   ]
+  },
+  {
+   "id": "orc-man--melee-unorthodox-2",
+   "name": "Weeping Ribbon-Blade Tailor",
+   "twist": "a raid-camp tailor who sobs over every torn seam and laughs over every torn enemy, and fights with four steel ribbons he swears are only for taking measurements",
+   "personality": "Giggling, sobbing and raging within one breath; adores beautiful cloth, and takes a badly sewn hem as reason enough for violence.",
+   "archetypes": [
+    "mood swinger",
+    "psycho"
+   ],
+   "changed": "",
+   "face": "a sharp, beautiful orc face, pale grey-green skin, long slim tusks, high cheekbones, wide pale yellow eyes ringed with smeared black paint, long loose black hair with one magenta streak",
+   "bodyText": "hunk build, wide shoulders tapering to a tight waist, defined chest and abs, long powerful thighs; nearly all of his pale grey-green skin bare, with neat decorative cross-stitch tattoos over the ribs",
+   "heightCm": 185,
+   "clothes": "a snug magenta fundoshi without a front flap, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a black hide chest strap stuck with bone pins, one long patchwork sleeve of magenta and black scraps on the left arm, black thigh wraps, black ankle boots",
+   "clothingSubtype": "savage patchwork skimpy wear",
+   "kit": "an urumi: a bone-hilted sword with four long, thin, flexible steel ribbon blades; bone pins on the chest strap",
+   "variant": "four-bladed urumi",
+   "work": "Tailoring: pulls a long thread through torn banner cloth with a bone needle, then bites the thread off and smooths the seam flat with his palm",
+   "palette": [
+    [
+     "hot magenta",
+     "#c2257a"
+    ],
+    [
+     "soot black",
+     "#1f1b1e"
+    ],
+    [
+     "old bone",
+     "#dccfae"
+    ]
+   ],
+   "pose": "Feet planted wide and hips twisted, he sweeps the urumi level across his body with his right hand, the four steel ribbons curling in one wide flat arc at waist height. His left arm, in its patchwork sleeve, stretches out behind him with fingers spread. His hair whips sideways; he laughs wildly while tears streak the black paint on his cheeks.",
+   "shape": "side swing",
+   "setting": "In the afternoon, in gloom, in the raided village: burning barns, hide tents, skull totems, spiked logs, torn red banners.",
+   "faces": [
+    "head tilted, wide yellow eyes unblinking, a faint dreamy smile, paint smudged under the eyes",
+    "an enormous delighted grin, happy tears at the corners of his eyes",
+    "lips peeled back from slim tusks, eyes blazing, black paint running",
+    "lower lip trembling, eyes huge and brimming, cheeks flushed, a bone pin held between his teeth"
+   ]
+  },
+  {
+   "id": "orc-man--melee-unorthodox-3",
+   "name": "Bench-Fighting Big Brother",
+   "twist": "a champion wrestler who was told to leave his weapons at the door so often that he learned to fight with the seating, and always puts the bench back afterward",
+   "personality": "Sweet, simple and steady; gives bad advice with a good heart, a friendly punch on the arm, and his own body between his friends and trouble.",
+   "archetypes": [
+    "big brother",
+    "himbo"
+   ],
+   "changed": "",
+   "face": "a square, open, good-natured orc face, deep forest-green skin, stubby blunt tusks, thick straight brows, warm brown eyes, a cauliflower ear, short tousled chestnut hair and neat sideburns",
+   "bodyText": "bara build, massive chest, shoulders and arms, a thick neck, a tight waist with sculpted abs faintly showing through the linen; deep forest-green forearms and throat bare",
+   "heightCm": 187,
+   "clothes": "a plain cream linen shirt laced at the throat, sleeves rolled to the elbow, tucked smoothly into a plain belt; fitted woad-blue wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; mustard knee socks, sturdy brown shoes",
+   "clothingSubtype": "plain village wrestler",
+   "kit": "a heavy oak bench with four stout legs, three crossbow bolts stuck in its seat",
+   "variant": "oak bench",
+   "work": "Athletics: squats low under a loaded oak bench, then presses it up to his chest while counting the lifts on his fingers and losing count",
+   "palette": [
+    [
+     "cream linen",
+     "#eee3c6"
+    ],
+    [
+     "woad blue",
+     "#3f6796"
+    ],
+    [
+     "mustard",
+     "#c9962e"
+    ]
+   ],
+   "pose": "Knees bent and weight driven into his back foot, he braces the oak bench upright at his left side like a tower shield, left hand on its upper leg and right hand gripping its edge. Three bolts stand in the seat. His chest and hips face open, sleeves strain over his arms, and he turns a broad, reassuring grin toward the viewer.",
+   "shape": "brace or block",
+   "setting": "At night, by candlelight, in the throne room: white and gold marble, a steep stair to a winged throne, malachite urns, tall candle trees, a blue runner carpet.",
+   "faces": [
+    "a calm, friendly look, brows relaxed, a small patient smile around blunt tusks",
+    "a big lopsided grin, cheeks bunched, brown eyes warm",
+    "jaw set hard, thick brows low, neck muscles standing out",
+    "blinking in total confusion, mouth half open, one eyebrow up, ears dark with a blush"
+   ]
+  },
+  {
+   "id": "orc-man--melee-unorthodox-4",
+   "name": "Anvil-on-a-Chain Lecturer",
+   "twist": "a smith who put his anvil on a chain so he would never have to borrow a worse one, and lovingly explains to every foe, friend and griffin what they are doing wrong",
+   "personality": "Corrects everyone and adores everyone; his lectures end in a hug, and he is right just often enough to keep going.",
+   "archetypes": [
+    "know-it-all",
+    "deredere"
+   ],
+   "changed": "",
+   "face": "a strong, handsome orc face, dusky teal-green skin, thick tusks with etched silver bands, a high forehead, lively pale grey eyes, small round brass spectacles, a short braided white-blond beard and a neat tied-back tail of hair",
+   "bodyText": "bara build, huge rounded shoulders, a deep chest, a narrow hard waist with sculpted abs; dusky teal-green upper arms bare between the plates, speckled with small old forge burns",
+   "heightCm": 189,
+   "clothes": "a cobalt-enamelled breastplate shaped to the chest and abs, one large layered pauldron on the left shoulder, a white quilted arming vest beneath, steel forearm plates, a short split skirt of tan hide strips over white quilted breeches, steel knee and shin plates",
+   "clothingSubtype": "one-shouldered enamelled half-plate",
+   "kit": "a loaf-sized horned iron anvil on a short heavy chain with a wooden grip; a small smith's hammer, iron tongs, a bronze griffin leg ring",
+   "variant": "chained anvil",
+   "work": "Smithing: turns a bronze ring on the anvil's horn with the tongs, then taps it round with small quick blows and holds it up to check the curve",
+   "palette": [
+    [
+     "cobalt enamel",
+     "#2456a8"
+    ],
+    [
+     "quilted white",
+     "#ece9e0"
+    ],
+    [
+     "saddle tan",
+     "#b07d4c"
+    ]
+   ],
+   "pose": "Down on his right knee, he holds the bronze ring over the anvil's horn with tongs in his left hand, the small hammer in his right resting against the curve. The anvil's chain lies coiled beside his raised left knee. He leans over the work, peering at the viewer above his spectacles, mouth open mid-explanation, brows lifted with fond certainty.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in clear cold, on the griffin crag: a jagged red rock spire, a vast dome of iron netting, a nest of whole branches and cartwheels, shed bronze feathers.",
+   "faces": [
+    "peering over brass spectacles, brows politely raised, lips parted to correct something",
+    "a beaming, affectionate grin, pale eyes crinkled behind the lenses",
+    "spectacles low on the nose, a hard disappointed glare, tusks jutting",
+    "spectacles knocked crooked, eyes round, cheeks flushed dark, speechless for once"
+   ]
+  },
+  {
+   "id": "orc-man--melee-unorthodox-5",
+   "name": "Tiptoeing Millstone Cook",
+   "twist": "a drowsy camp cook who deserts before every battle, falls asleep on the way out, and wakes up having beaten the ambush senseless with his millstone handles",
+   "personality": "Frightened of everything and too sleepy to run from it; apologises through a yawn, and always packs supper before fleeing.",
+   "archetypes": [
+    "coward",
+    "nemuidere"
+   ],
+   "changed": "",
+   "face": "a round-jawed, handsome orc face, light sage-green skin, small neat tusks, heavy-lidded dark blue eyes with sleepy shadows beneath, a soft wide mouth, messy dark brown curls flattened on one side",
+   "bodyText": "musclegut build, big muscular arms, chest and thighs with a big round belly, all of it outlined by the tight hide; light sage-green hands and face bare",
+   "heightCm": 191,
+   "clothes": "a skintight raspberry-red doeskin jerkin laced down the front and stretched over the chest and round belly, matching skintight hide breeches laced up the outer thighs, a cream wool neck scarf, a wide soot-brown belt, soft fur-topped cream boots",
+   "clothingSubtype": "skintight laced winter hide",
+   "kit": "a pair of tonfa made from iron-bound wooden millstone handles, tucked through the belt at his hips; a cream wool blanket, a small bamboo basket of dumplings",
+   "variant": "millstone-handle tonfa",
+   "work": "Cooking: grinds buckwheat by turning the millstone with one handle, then pinches dumplings shut while his head slowly nods",
+   "palette": [
+    [
+     "raspberry",
+     "#b02a4c"
+    ],
+    [
+     "warm cream",
+     "#f0e2c8"
+    ],
+    [
+     "soot brown",
+     "#4a3830"
+    ]
+   ],
+   "pose": "He tiptoes forward in an exaggerated long step, one knee lifted high, belly leading and shoulders hunched to his ears. His left hand clutches a blanket trailing off behind him; his right hugs a basket of dumplings to his side. Both tonfa sit in his belt. Snow dusts his curls, and his half-lidded eyes slide nervously toward the viewer.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in light snowfall, in the howl breaks: a cold boulder labyrinth, hunting shelves, split antler hoops, rawhide windbreaks, blue chalk marks.",
+   "faces": [
+    "heavy lids half down, eyes on the viewer, mouth slack and drowsy, curls squashed on one side",
+    "a slow, cosy, pleased grin, eyes sleepy but shining",
+    "a grumpy just-woken scowl, brows knotted, small tusks showing",
+    "wide awake at last, eyes enormous, teeth gritted, scarf clutched up to his chin"
+   ]
+  },
+  {
+   "id": "orc-man--melee-unorthodox-6",
+   "name": "Steel-Parasol Heartbreaker",
+   "twist": "a comb-carver who courts every commander's favour and every commander's spouse with the same carved comb, and settles the jealous ones with a parasol ribbed in steel",
+   "personality": "Silky, attentive and never sincere for longer than an afternoon; finds the one compliment a person is starving for and spends it at a profit.",
+   "archetypes": [
+    "flatterer",
+    "casanova"
+   ],
+   "changed": "",
+   "face": "a smooth, striking orc face, clear jade-green skin, polished ivory tusks with tiny gold tips, a beauty mark under the left eye, hooded hazel eyes, arched brows, a thin curled moustache, glossy swept-back black hair",
+   "bodyText": "musclegut build, thick powerful arms and chest above a big round belly, strong heavy legs, carried with easy grace; jade-green face and hands bare",
+   "heightCm": 181,
+   "clothes": "a body-hugging peacock-teal velvet doublet buttoned from throat to hip, snug over the chest and round belly, with a small ivory ruff; close-fitted ivory hose, a short coral half-cape pinned behind one shoulder, coral garters, polished black buckled shoes",
+   "clothingSubtype": "courtly dandy doublet",
+   "kit": "a coral oiled-silk parasol with sharpened steel ribs and a spiked steel tip; a small carved ivory-white bone comb",
+   "variant": "steel-ribbed parasol",
+   "work": "Crafting: saws fine teeth into a bone comb, then blows the dust away and polishes it with a scrap of velvet",
+   "palette": [
+    [
+     "peacock teal",
+     "#0f6f78"
+    ],
+    [
+     "ivory",
+     "#f3ead6"
+    ],
+    [
+     "coral",
+     "#e8705a"
+    ]
+   ],
+   "pose": "Caught turning on one heel, his back half to the viewer, he looks around with a slow, knowing smile and one raised brow. His left hand holds the open parasol upright beside him, its coral canopy spread behind his head. His right hand extends a carved bone comb at waist height between two fingers. His half-cape swings with the turn.",
+   "shape": "turn",
+   "setting": "At noon, under a clear sky, at the shield wall: hundreds of overlapping painted shields in red, yellow and blue, a narrow ice ditch, grey sleds.",
+   "faces": [
+    "hooded hazel eyes, one brow arched, a faint private smile under the curled moustache",
+    "a dazzling confident grin, gold tusk tips gleaming, head slightly tipped",
+    "charm gone cold, eyes narrowed, lips thin, jaw tight above the ruff",
+    "moustache sprung out of its curl, eyes bulging, a deep blush up to the ears"
+   ]
+  }
+ ],
+ "tokens": 10062,
+ "secs": 93
+}

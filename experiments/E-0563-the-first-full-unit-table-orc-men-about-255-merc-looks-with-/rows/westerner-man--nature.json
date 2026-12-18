@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 grumbling old legionary tents his cloak over a fig tree and hangs a gold earring on it (brace or block); 2 smirking florist on one knee in a mock proposal, pulling a ribbon tight with his teeth (kneel or crouch); 3 big fussing gardener leans over a saddle rack, snipping herbs in an upturned shield (lean); 4 bell-hung root thief tiptoes off with a silk-wrapped mandrake, finger to lips (walk or stride); 5 fixed-smile harvest performer takes a grand bow to one potted sunflower (power stance). No shape repeats, the crowded sit, leap, thrust and recline are avoided, and without scenery the five still read as a gift, a mock proposal, a fussy trim, a theft and a curtain call."
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--nature-1",
+   "name": "Roman Earringed-Fig Grumbler",
+   "twist": "an old legion gardener who spends every wage on gold earrings for his fig tree, because it is the only one in the company who has ever listened to a complaint of his right to the end",
+   "personality": "Crotchety, long-winded and usually right; broke by noon on every payday and delighted about it.",
+   "archetypes": [
+    "curmudgeon",
+    "spendthrift"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, wind-reddened skin, a big hooked nose, heavy grey brows, deep lines beside the mouth, a thick iron-grey beard and cropped grey curls",
+   "bodyText": "a bear build, broad and heavy, with thick arms, a deep chest and a solid round belly; fair smooth skin showing on the bare arms and down the open chest",
+   "heightCm": 178,
+   "clothes": "a banded bronze legionary cuirass left unbuckled down the middle so his chest and belly show between the plates, bronze shoulder bands, a heavy plum wool cloak, snug fig-green wool breeches, a studded belt, fur-lined marching boots",
+   "clothingSubtype": "open banded legion plate",
+   "kit": "a hip-high fig tree in a painted clay pot, its twigs hung with gold earrings; one more gold hoop earring; an empty coin purse on the belt",
+   "variant": "earring-hung potted fig",
+   "work": "fruit-tree keeper: wraps the trunk in wool, then pinches off the frosted leaves",
+   "palette": [
+    [
+     "old bronze",
+     "#8a6a3a"
+    ],
+    [
+     "plum wool",
+     "#5a2f4a"
+    ],
+    [
+     "fig-leaf green",
+     "#6f8f4a"
+    ]
+   ],
+   "pose": "Standing hunched with boots wide, his broad back rounded against the falling snow, he holds his plum cloak out on his raised left arm like a tent over the little fig tree. His right thumb and finger hook a gold hoop earring onto its top twig. Snow lies on his hair and shoulders; his brow scowls while his mouth softens.",
+   "shape": "brace or block",
+   "setting": "At dawn, in snowfall, in the seed aqueduct: collapsed stone sluice faces, hazel trellises, leaf-framed seedbeds. The potted fig tree stands on a low stone ledge.",
+   "faces": [
+    "heavy brows low, mouth pulled down in his beard, a long-suffering look at the viewer",
+    "a broad, gap-toothed grin splitting the grey beard, one brow cocked in triumph",
+    "brows crashed together, nose wrinkled, teeth bared mid-rant",
+    "eyes popping, beard dropped open, cheeks scarlet to the ears"
+   ]
+  },
+  {
+   "id": "westerner-man--nature-2",
+   "name": "European Insult-Bouquet Florist",
+   "twist": "a gorgeous flower-seller who ties every bouquet into a precise insult in the language of flowers, sells it on one knee like a proposal, and explains what it says only once you have paid",
+   "personality": "Smug, cutting and irresistible; says the nastiest thing first and waits to see you blush.",
+   "archetypes": [
+    "smug tease",
+    "jerk"
+   ],
+   "changed": "",
+   "face": "a European face with fair, peach-toned skin, a sharp straight nose, narrow sea-green eyes, a beauty mark under the left eye, a cleft chin and tousled strawberry-blond hair tucked behind one ear",
+   "bodyText": "a hunk build, wide shoulders, full round chest, carved abs and a narrow waist; fair smooth skin bare from throat to hips",
+   "heightCm": 182,
+   "clothes": "a thin cream linen shirt unlaced to the waist and slipped off both shoulders, baring his chest and abs, a wide coral silk waist sash knotted at the side, low-slung fitted teal breeches laced at the hips, soft turned-down boots",
+   "clothingSubtype": "undone romantic shirt",
+   "kit": "a large bouquet of yellow carnations, purple thistles and one drooping white lily; a long coral ribbon; a small hooked flower knife in the sash",
+   "variant": "ribbon-tied insult bouquet",
+   "work": "bouquet-binder: strips the stems with the hooked knife, then draws the ribbon tight round them",
+   "palette": [
+    [
+     "coral silk",
+     "#e86a5a"
+    ],
+    [
+     "cream linen",
+     "#f3ead8"
+    ],
+    [
+     "deep teal",
+     "#2f7f8f"
+    ]
+   ],
+   "pose": "Down on one knee like a suitor, chest open and shoulders bare, he offers the big bouquet up toward the viewer in his left fist. One end of the coral ribbon is clamped in his teeth and his right hand pulls the other end taut, tightening the knot round the stems. He looks up through his lashes, smirking around the ribbon.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, under a clear sky, in the flower market: buckets of tulips, sunflowers and lilies, striped yellow stalls, loose petals over cobbles, a stone horse fountain.",
+   "faces": [
+    "half-lidded eyes, one corner of the mouth curled, chin tipped up",
+    "a wicked white grin, one brow raised, head tilted in challenge",
+    "lip curled in open contempt, eyes narrowed to slits",
+    "smirk wiped off, eyes wide, pink flooding his cheeks and nose"
+   ]
+  },
+  {
+   "id": "westerner-man--nature-3",
+   "name": "European Shield-Garden Father",
+   "twist": "a giant herb-grower who plants one upturned shield for every comrade with exactly the herbs that comrade needs, trims each to the leaf, and scolds anyone who has not finished their greens",
+   "personality": "Fussy, tireless and tender; never satisfied with a leaf, never able to let anyone go hungry.",
+   "archetypes": [
+    "perfectionist",
+    "team mom/dad"
+   ],
+   "changed": "",
+   "face": "a European face with fair, ruddy skin, a broad blunt nose, warm hazel eyes with crow's feet, round cheekbones, a neatly combed chestnut beard and chestnut hair tied in a short tail",
+   "bodyText": "a bear build, huge and thick, with a barrel chest, massive forearms, heavy thighs and a firm round belly; fair smooth skin on the bare forearms and throat",
+   "heightCm": 186,
+   "clothes": "a close-fitted forest-green quilted jerkin buttoned snug over chest and belly and ending at the waist, an oat linen shirt with the sleeves rolled tight above the elbows, fitted rust buckskin breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow belt with a herb pouch at the back hip, tall brown boots",
+   "clothingSubtype": "snug quilted gardener's jerkin",
+   "kit": "a round shield turned hollow side up and planted with thyme, sage and lettuces; tiny iron herb scissors; a herb pouch",
+   "variant": "planted shield, herb scissors",
+   "work": "herb-grower: turns the planted shield a hand's width, then snips the one leaf that sticks out",
+   "palette": [
+    [
+     "forest green",
+     "#2f5a3a"
+    ],
+    [
+     "oat linen",
+     "#c9ad78"
+    ],
+    [
+     "rust buckskin",
+     "#9a4a2a"
+    ]
+   ],
+   "pose": "Leaning sideways with his hip and left forearm on a war saddle, one boot crossed over the other, he bends his huge chest toward the upturned shield of herbs. His left fingers lift a single sage leaf; his right hand closes the tiny scissors on its stem. One eye squints in fierce concentration, the tip of his tongue caught at the corner of his mouth.",
+   "shape": "lean",
+   "setting": "At noon, in a storm, in the saddle and shield loft: sloping rafters, tan hides, war saddles on humped racks, painted round shields. The planted shield rests on one rack.",
+   "faces": [
+    "kind, appraising eyes, lips pressed, one brow slightly raised",
+    "a big warm grin rounding his cheeks above the beard",
+    "a stern fatherly glare, brows knitted, jaw thrust forward",
+    "eyes huge, mouth a small round gap in the beard, cheeks burning"
+   ]
+  },
+  {
+   "id": "westerner-man--nature-4",
+   "name": "Roman Mandrake-Cooing Root Thief",
+   "twist": "a plump root thief who calls every mandrake his darling until it is sold to be chopped, and who will not take a step without red wool in his ears, nine bells on and his fingers crossed",
+   "personality": "Honeyed to your face and poisonous the moment you turn round; calm about every crime, terrified of every magpie.",
+   "archetypes": [
+    "two-faced",
+    "superstitious"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, rosy skin, full soft cheeks, a small aquiline nose, long-lashed dark brown eyes, a dimpled chin, a thin curled black moustache and glossy black ringlets",
+   "bodyText": "a chubby build with a big soft belly, round chest, plump arms and thick thighs, little visible muscle; fair rosy skin bare over most of the body",
+   "heightCm": 180,
+   "clothes": "catfolk court silks cut scant: a tiny open turquoise silk vest that leaves chest and belly bare, a vermilion silk loincloth slung under the belly on a gold cord hung with little bells, bare thighs, gold armlets, strings of eye-beads and knucklebone charms round his neck, soft curl-toed slippers",
+   "clothingSubtype": "skimpy catfolk silks with luck charms",
+   "kit": "a fat mandrake root with a wrinkled, sleeping old-man face and a tuft of leaves, wrapped in a vermilion silk scarf; tufts of red wool in both ears; a short horn digging stick in the waist cord",
+   "variant": "silk-wrapped live mandrake",
+   "work": "mandrake-lifter: loosens the soil with the horn stick, then eases the root free and wraps it in silk",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa3a0"
+    ],
+    [
+     "vermilion silk",
+     "#d6402c"
+    ],
+    [
+     "bell gold",
+     "#e0b040"
+    ]
+   ],
+   "pose": "Tiptoeing forward in an exaggerated creeping step, one slippered foot lifted high and his round belly leading, he cradles the silk-wrapped mandrake in the crook of his left arm, its leaves brushing his shoulder. His right forefinger is pressed to his pursed lips. His dark eyes slide toward the viewer, sweet mouth, sly brows.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in the cold, in the war camp in the woods: a spiked palisade between the trunks, hide tents, skull totems, torn red banners. Freshly dug earth underfoot.",
+   "faces": [
+    "a sugary closed-lip smile under the curled moustache, eyes calculating",
+    "a dazzling dimpled grin, cheeks round, one brow arched",
+    "the sweetness gone, lips thin, eyes cold and spiteful",
+    "eyes bulging, both cheeks puffed, charms clutched up to his chin"
+   ]
+  },
+  {
+   "id": "westerner-man--nature-5",
+   "name": "Roman Sunflower-Ovation Performer",
+   "twist": "a harvest-cult performer trained for years to smile and thank the crowd, who still gives his whole show every night to one potted sunflower, because it always turns its face to him",
+   "personality": "Grand, glittering and obedient; every gesture is for the back row, every answer a stock line, and the smile never moves.",
+   "archetypes": [
+    "showman",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a Roman face with fair, powdered skin, a proud high-bridged nose, wide pale grey eyes rimmed in gold paint, plump clean-shaven cheeks, a fixed bright smile and honey-brown hair in oiled waves",
+   "bodyText": "a chubby build with a big soft belly, full cheeks, rounded chest and heavy thighs, little visible muscle; fair smooth skin at the open throat and through the laced belly window",
+   "heightCm": 176,
+   "clothes": "a skintight violet hide doublet laced up both sides with a round laced window over his belly, skintight marigold hose hugging his thick thighs, a stiff cream collar cut like sunflower petals, a short cream half-cape hanging from one shoulder, gold-buckled shoes",
+   "clothingSubtype": "skintight harvest-pageant costume",
+   "kit": "a wide-brimmed straw hat crowned with dried wheat and marigolds; a small copper watering cup on the belt",
+   "variant": "marigold harvest hat",
+   "work": "sunflower-grower: tips a cup of water round the stalk, then turns the pot toward the sun",
+   "palette": [
+    [
+     "pageant violet",
+     "#5b3a8c"
+    ],
+    [
+     "marigold",
+     "#f2a01e"
+    ],
+    [
+     "petal cream",
+     "#efe0c0"
+    ]
+   ],
+   "pose": "Holding a grand curtain-call bow, right leg stretched forward with toe pointed and weight settled on his bent left leg, he sweeps the wheat-crowned hat out wide in his right hand and presses his left palm to his heart. His soft belly folds over the bow, the half-cape hangs open, and his lifted face keeps a perfect, unblinking smile.",
+   "shape": "power stance",
+   "setting": "At night, by firelight, in thin fog, in the drum plain: huge upright round red hides laced on hoops, white finger marks. One potted sunflower stands before him, beside a brazier.",
+   "faces": [
+    "a bright fixed smile, gold-rimmed eyes wide and perfectly blank",
+    "a dazzling stage grin, chin lifted, cheeks glowing",
+    "the smile held tight over clenched teeth, brows sharply drawn down",
+    "the smile cracked open, eyes round, gold paint smudged, cheeks flaming"
+   ]
+  }
+ ],
+ "tokens": 8989,
+ "secs": 82
+}

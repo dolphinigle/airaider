@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 wire-drawer pulling silver wire through a plate past his cheek like an archer (draw or aim, 10 used); 2 armoured spike-smith taking morning tea seated on his own spike board (sit); 3 wild smith riding a swinging censer chain, mid-air, hammer cocked at a link (leap); 4 blustering sword-filer hiding a novice's ribboned practice sword behind his back (power stance, 11 used); 5 huge romantic twisting two glowing irons into one across his chest (brace or block). No shape repeats and none nears its cap; overhead is avoided. Without scenery: a greedy archer of wire, a calm man on spikes, an airborne laugher, a caught softie, a smitten strongman."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-man--smithing-1",
+   "name": "Sausage-Cheeked Silver-Wire Drawer",
+   "twist": "a honey-voiced wire-smith who praises every customer's sword to the skies, then sells the flaw he found in it to their worst enemy for a hot supper",
+   "personality": "Warm, fatherly and flattering to your face, venomous the moment you leave, and ready to bite anyone who reaches for his plate.",
+   "archetypes": [
+    "two-faced",
+    "glutton"
+   ],
+   "changed": "",
+   "face": "a ruggedly handsome older man's human face with fair, weathered skin, a short salt-and-pepper beard, a strong crooked nose, crow's feet round sly amber eyes, swept-back iron-grey hair and tall grey wolf ears, the left one notched",
+   "bodyText": "mature build: broad shoulders, a heavy firm chest, thick forearms and a solid waist, fair human skin with a deep open chest showing, grey wolf ears and a thick grey wolf tail",
+   "heightCm": 184,
+   "clothes": "a plum-dyed deerskin doublet laced skintight down both sides and open to the breastbone, sleeves cut off at the shoulder, matching skintight side-laced deerskin breeches, a wide copper-studded belt, ivory linen wraps on both forearms, soft plum knee boots",
+   "clothingSubtype": "skintight laced deerskin, craftsman's finery",
+   "kit": "a palm-sized iron drawplate pierced with holes, flat-jawed drawing pincers, a length of bright silver wire, a coil of finished wire and a smoked sausage hanging from the belt",
+   "variant": "drawplate and pincers",
+   "work": "Wire-drawing in the smithy: threads the silver through the next smaller hole of the drawplate, then hauls it through in one long pull.",
+   "palette": [
+    [
+     "ripe plum",
+     "#5e2750"
+    ],
+    [
+     "silk ivory",
+     "#e9dfc8"
+    ],
+    [
+     "bright copper",
+     "#c46a35"
+    ]
+   ],
+   "pose": "Standing side-on like an archer at full draw, weight on his back leg, left arm thrust out straight gripping the iron drawplate, right hand hauling the pincers back past his cheek with the silver wire stretched taut between them. Chest swelling open, one cheek stuffed with food, smiling sweetly at the viewer.",
+   "shape": "draw or aim",
+   "setting": "At night by lamplight, clear, in the spinning grove: trunks joined by hanging sheets of white spider silk, barrel-sized cocoons, black needles below; a brass oil lamp.",
+   "faces": [
+    "a kindly, half-lidded smile with a calculating glint in the amber eyes",
+    "a broad, charming grin through the beard, one cheek stuffed with food",
+    "lip curled off one fang, brows low, ears flat, eyes cold with spite",
+    "eyes round and cheeks bulging mid-mouthful, ears shot straight up, a crumb in the beard"
+   ]
+  },
+  {
+   "id": "wolfkin-man--smithing-2",
+   "name": "Spike-Seat Tea-Sipping Smith",
+   "twist": "an unhurried spike-smith who tests every board of war spikes by sitting on it through his morning tea, and refuses to sell any that fail to make him sigh",
+   "personality": "Cool, dry and impossible to rattle; hardship is the only thing that has ever held his interest, and he thanks it politely.",
+   "archetypes": [
+    "masochist",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a sleek, narrow wolf's head with slate-blue fur, a pale silver muzzle, heavy-lidded pale green eyes, a thin old scar across the bridge of the muzzle, and long straight white-gold hair tied loosely over one shoulder",
+   "bodyText": "slender furry build: long limbs, narrow waist, lean flat stomach, slate-blue fur with a pale silver chest, bare furred upper arms and thighs showing between the armour pieces, a long slim tail",
+   "heightCm": 182,
+   "clothes": "a close-fitted sleeveless cuirass of small verdigris-green bronze scales, a single ridged bronze pauldron on the left shoulder, a short split skirt of bronze scales leaving the thighs bare, tall engraved bronze greaves over bare paws, a saffron cord knotted at the waist",
+   "clothingSubtype": "light bronze scale armour, one-shouldered, bare thighs",
+   "kit": "a thick oak board set with rows of short forged iron spikes, a small clay tea cup, one loose four-pointed iron caltrop",
+   "variant": "spiked oak board",
+   "work": "Forging war spikes in the smithy: draws each hot nail to a point with light quick taps, then presses the point against his own thumb to judge it.",
+   "palette": [
+    [
+     "verdigris bronze",
+     "#4f8a78"
+    ],
+    [
+     "slate blue",
+     "#4b5d78"
+    ],
+    [
+     "saffron",
+     "#e0a12e"
+    ]
+   ],
+   "pose": "Seated upright and perfectly at ease on the spiked oak board, one knee drawn up and the other leg stretched long, tail curled beside him. His right hand lifts the clay cup near his chin; his left rests on the raised knee, balancing the caltrop on one thumb tip. Eyelids low, a faint contented smile.",
+   "shape": "sit",
+   "setting": "At dawn, in grey gloom, in the masked town: candle rings, robed effigies, stone altars, shuttered timber houses; the spiked board on a low altar step.",
+   "faces": [
+    "heavy-lidded and level, one brow a hair raised, ears relaxed",
+    "a slow, lazy, one-sided grin showing a single fang",
+    "chin lowered, pale green eyes narrowed to an icy stare, lips just parted from the fangs",
+    "eyes suddenly wide, a blush showing through the silver muzzle, hair slipping across his face, mouth a small startled o"
+   ]
+  },
+  {
+   "id": "wolfkin-man--smithing-3",
+   "name": "Censer-Riding Mountain Smith",
+   "twist": "a mountain barbarian smith who only wants to go home, but is begged to stay every season because nobody else will ride a swinging chain to mend it, and he cannot stop laughing once he is up there",
+   "personality": "Grumbles and refuses on the ground, howls with joy in the air; breaks every rule of the house and always finishes the job.",
+   "archetypes": [
+    "wild barbarian",
+    "reluctant hero"
+   ],
+   "changed": "",
+   "face": "a broad, rough wolf's head with thick russet-red fur, a cream muzzle and cheeks, bright orange eyes, a torn right ear, shaggy cheek ruffs and a stripe of white war paint across the nose, no hair",
+   "bodyText": "bara furry build: huge rounded shoulders, a massive chest, sculpted abs pressing through the cloth, powerful thighs, russet-red fur with a cream chest tuft at the collar, a bushy cream-tipped tail",
+   "heightCm": 192,
+   "clothes": "a moss-green cable-knit wool tunic, high-necked and long-sleeved, stretched tight over chest, arms and abs and tucked into fitted dark brown cowhide breeches, a broad belt with a carved bone buckle, hide wrist wraps, fur-cuffed climbing boots",
+   "clothingSubtype": "highland barbarian knitwear, body-hugging and covered",
+   "kit": "a short-hafted cross-peen hammer on a wrist thong, a pouch of iron rivets at the belt",
+   "variant": "cross-peen rivet hammer",
+   "work": "Mending great chains in the smithy: closes a hot link round its neighbour with three heavy blows, then hangs his whole weight on it to prove it.",
+   "palette": [
+    [
+     "moss green",
+     "#56693a"
+    ],
+    [
+     "russet fur",
+     "#a3472a"
+    ],
+    [
+     "birch cream",
+     "#efe3cd"
+    ]
+   ],
+   "pose": "Flying through the air on a swinging silver censer, one boot planted on its rim and the other leg kicked out wide behind him. His left hand grips the chain above his head; his right holds the cross-peen hammer cocked back at chest height beside a bent link. Body arched outward, tail streaming, mouth open in a wild laugh.",
+   "shape": "leap",
+   "setting": "At dusk, in rain, in the cathedral nave: pale branching pillars like trees, a great rose window, a forest of candles, carved tomb knights; a huge silver censer on its chain.",
+   "faces": [
+    "a tired, put-upon look, brows tilted, ears drooping outward",
+    "a huge open-mouthed laugh, all fangs, orange eyes blazing",
+    "muzzle wrinkled in a full snarl, cheek ruffs bristling, war paint creased",
+    "jaw dropped, ears pinned sideways, eyes bulging, cheek fur puffed out in every direction"
+   ]
+  },
+  {
+   "id": "wolfkin-man--smithing-4",
+   "name": "Blunt-Edge Blustering Sword-Filer",
+   "twist": "a loud pit swordsmith who swears he could flatten any champion in the cage, backs away from all of them, and secretly files the novices' blades blunt so that nobody gets hurt",
+   "personality": "All bark, threats and folded ears; caught being kind, he denies it at the top of his voice and goes red to the ear tips.",
+   "archetypes": [
+    "paper tiger",
+    "tsundere"
+   ],
+   "changed": "",
+   "face": "a fine-boned wolf's head with creamy white fur, sharp violet eyes, a pink-tinged black nose, tall expressive ears with a steel ring in one, and a spiky, untidy mane of cherry-red hair falling over the brow",
+   "bodyText": "slender furry build: very tall and long-legged, slim toned waist, lean chest and arms, creamy white fur with a pale honey-gold chest, most of the body bare, a fluffy tail",
+   "heightCm": 190,
+   "clothes": "a cropped open sleeveless vest of cobalt-blue hide ending at the ribs, very short tight cobalt hide shorts laced at both hips, a narrow tool belt slung low, cherry-red cloth wraps from wrist to elbow, one red-wrapped thigh, strapped sandals",
+   "clothingSubtype": "skimpy pit-smith's vest and short shorts",
+   "kit": "a long flat steel file, a small blunted practice sword with a yellow ribbon tied at the hilt",
+   "variant": "flat file, practice sword",
+   "work": "Finishing blades in the smithy: pushes the long file down the edge in smooth strokes, then runs a fingertip along it to check that it will not cut.",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2450a8"
+    ],
+    [
+     "cherry red",
+     "#c81f3c"
+    ],
+    [
+     "ribbon yellow",
+     "#f2cf4a"
+    ]
+   ],
+   "pose": "Standing stiffly tall with feet planted wide and chest puffed out, his left hand hiding the ribboned practice sword behind his hip, its blade and yellow ribbon plainly sticking out to one side. His right hand levels the long file at the viewer. Ears folded back, tail bristling, fangs bared, cheeks blushing hard.",
+   "shape": "power stance",
+   "setting": "In the morning, in a storm, in the cage arena: an eight-sided cage of iron bars, empty steep benches, a bronze gong, lamps on long chains, orange sawdust.",
+   "faces": [
+    "chin up, nose wrinkled, violet eyes giving a haughty sidelong-tilted stare straight at the viewer",
+    "a cocky, fang-showing grin, one brow high, red hair tossed back",
+    "a loud, bristling snarl with brows knotted and ears forward, a bead of sweat at the temple",
+    "blushing to the ear tips, eyes huge, muzzle a wobbling line, ears flat, hair on end"
+   ]
+  },
+  {
+   "id": "wolfkin-man--smithing-5",
+   "name": "Two-Irons Wedding-Twist Smith",
+   "twist": "a serene giant who twists two irons into one for every person he falls in love with, reads the marriage in the pattern, and has usually named the wedding day before he has asked their name",
+   "personality": "Placid, tender and utterly certain; bows to every omen, steps round every crack, and is already planning the feast.",
+   "archetypes": [
+    "superstitious",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a noble, heavy-jawed wolf's head with glossy black fur, a silver-grey muzzle and brow marks, soft gold eyes with long lashes, small copper charm rings along the left ear, no hair",
+   "bodyText": "bara furry build: towering and massive, huge bare chest and shoulders, thick arms, sculpted abs, powerful legs, black fur with a silver-grey chest, a heavy black tail",
+   "heightCm": 197,
+   "clothes": "bare-chested, with a short crimson wool shoulder-cape pushed back behind the shoulders and pinned by a copper crescent brooch, a necklace of small copper luck charms, fitted cream doeskin breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, thick hide forge gauntlets, crimson-laced black boots",
+   "clothingSubtype": "bare-chested bridegroom's finery with forge gauntlets",
+   "kit": "long iron tongs, a T-handled twisting wrench, a bar made of two irons glowing orange at its middle",
+   "variant": "twisting wrench",
+   "work": "Pattern-twisting in the smithy: heats two bound rods to orange, then wrings them into one spiral bar with a slow turn of the wrench.",
+   "palette": [
+    [
+     "bridal crimson",
+     "#a5122a"
+    ],
+    [
+     "doeskin cream",
+     "#f0dcb4"
+    ],
+    [
+     "raven black",
+     "#1d1b22"
+    ]
+   ],
+   "pose": "Braced in a wide, deep stance, holding the glowing bar level across his bare chest, left hand clamping one end in the tongs, right hand wrenching the T-handle on the other, the orange middle half wrung into a spiral. Elbows high, chest and arms straining, hips square to the viewer, his face dreamy and lovestruck.",
+   "shape": "brace or block",
+   "setting": "At noon, in a storm, in the corner tower: round stone room, arrow slits, a ladder to a trapdoor, sacks of sand; a brazier on a stone plinth.",
+   "faces": [
+    "calm and gentle, gold eyes soft, the faintest smile on the silver muzzle",
+    "a warm, beaming, confident grin, ears high, eyes shining with adoration",
+    "brows drawn down hard, gold eyes burning, fangs bared in a deep, quiet growl",
+    "eyes enormous, silver muzzle blushing, jaw hanging open, ears splayed with the copper rings askew"
+   ]
+  }
+ ],
+ "tokens": 9308,
+ "secs": 86
+}

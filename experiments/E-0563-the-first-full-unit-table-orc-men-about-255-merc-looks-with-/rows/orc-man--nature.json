@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 a silent belly-heavy orc on a fallen stone head feeds a beetle to his flytrap = sit; 2 a stern hired hedge-grower measures thorns on a stretched bramble whip = power stance; 3 a drowsy armoured giant wakes a frosted lotus from his palm = cast or channel; 4 a lovesick fodder-cutter with a flower ring mows grass low = side swing; 5 a flushed crop-blesser leaps in the rain with a gourd rattle = leap. No shape repeats, the fullest shapes (throw, kneel, turn, recline, walk, lean) are avoided, and without scenery they read as feeding, inspecting, waking, mowing and dancing."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--nature-1",
+   "name": "Beetle-Dangling Flytrap Keeper",
+   "twist": "a plant-keeper too shy to say a word to strangers, who lets his snapping flytrap nip them instead and quietly enjoys every yelp, then talks for hours to the few he trusts",
+   "personality": "silent, bashful and slyly cruel; warm and chatty only with friends and things with leaves",
+   "archetypes": [
+    "sadist",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a broad orc face with deep moss-green skin, short thick tusks, heavy-lidded amber eyes, a faint blush over a wide flat nose, and a long black fringe falling over one eye",
+   "bodyText": "a musclegut orc, big muscles with a big round belly, heavy chest and thick arms bare, small pale nip scars dotting his forearms",
+   "heightCm": 190,
+   "clothes": "a crimson fern-fringed mantle open over his bare chest and belly, a harness of braided green vine crossing under the pecs, fitted dark bark-brown hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, bare feet with vine anklets",
+   "clothingSubtype": "bare-chested swamp druid with a vine harness",
+   "kit": "a man-eating flytrap with crimson jaws in a clay pot, a small brass beetle tin on his hip",
+   "variant": "potted giant flytrap",
+   "work": "carnivorous-plant keeper: dangles a beetle over the open jaws; wipes the leaves clean with a thumb",
+   "palette": [
+    [
+     "pitcher crimson",
+     "#8e1f3b"
+    ],
+    [
+     "venom chartreuse",
+     "#b7c92e"
+    ],
+    [
+     "wet bark brown",
+     "#33261f"
+    ]
+   ],
+   "pose": "Sitting with knees wide and his weight sunk back, he dangles a fat beetle from two fingers of his right hand above the flytrap's gaping crimson jaws, the clay pot standing beside his thigh. His left hand steadies the pot's rim. His head is tucked shyly, with a small, wicked smile behind his fringe.",
+   "shape": "sit",
+   "setting": "At dawn, in thin fog, in the statue plaza: toppled cracked statues, empty plinths, stone rubble. A huge fallen stone head serves as his seat.",
+   "faces": [
+    "chin tucked, one amber eye on the viewer through the long fringe, lips closed",
+    "a slow wicked grin baring both tusks, cheeks blushing",
+    "head lowered, brows knotted, a cold unblinking glare under the fringe",
+    "eyes wide, fringe blown aside, whole face flushed dark, mouth open on no words"
+   ]
+  },
+  {
+   "id": "orc-man--nature-2",
+   "name": "Thorn-by-the-Yard Hedgewright",
+   "twist": "a hired grower of thorn walls who charges by the yard, never asks who is being walled in, and rips out his own finished work if one thorn sits out of line",
+   "personality": "cold, dry and exacting; fair to the last copper and kind to no one, himself least of all",
+   "archetypes": [
+    "heartless sellsword",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a hard square orc face with cool grey-green skin, straight narrow tusks capped in bone, pale grey eyes, a thin scar through the upper lip, and iron-grey hair cropped at the sides and combed flat back",
+   "bodyText": "a bara orc, huge sculpted chest, broad shoulders and a tight waist with the ridges of his abs pressing through close-fitted hide, only his face and neck bare",
+   "heightCm": 187,
+   "clothes": "a high-collared dark teal hide jerkin laced tight down both sides and moulded to his torso, close long sleeves stitched with rust-coloured thorn patterns, bone-toggled forearm guards, thick rust hide gloves, fitted teal wool breeches, tall laced boots",
+   "clothingSubtype": "severe laced-hide hedge-warden",
+   "kit": "a long living bramble whip with a root-wood grip, a short bone measuring stick, a seed pouch on his belt",
+   "variant": "living bramble whip",
+   "work": "thorn-wall grower: draws a bramble out of the soil by its tip; snaps off a crooked thorn with a gloved thumb",
+   "palette": [
+    [
+     "deep teal",
+     "#1f4a4f"
+    ],
+    [
+     "old bone",
+     "#dccfb0"
+    ],
+    [
+     "thorn rust",
+     "#a8542a"
+    ]
+   ],
+   "pose": "Standing square with boots planted wide, he holds the bramble whip stretched taut across his chest, the root-wood grip in his left fist. His gloved right hand presses the bone measuring stick flat along the thorns. The whip's loose end coils around one boot. His jaw is set, one brow raised in cold disapproval.",
+   "shape": "power stance",
+   "setting": "At night by lantern light, in a storm, in the hollowed fort: burrow-eaten walls, torn webs, dry husks. An iron lantern hangs from a peg beside him.",
+   "faces": [
+    "level pale stare, lips pressed thin, collar high under the jaw",
+    "one corner of the mouth lifted in a dry, certain grin, one capped tusk showing",
+    "brows driven down, teeth clenched, eyes like ice",
+    "pale eyes round, combed hair sprung loose over his brow, jaw hanging, dignity gone"
+   ]
+  },
+  {
+   "id": "orc-man--nature-3",
+   "name": "Yawning Lotus-Waker",
+   "twist": "a half-asleep garden warden who wakes frozen flowers with his bare palm and smiles at everyone who passes, because the garden he guarded before this one burned and sleep still shows it to him",
+   "personality": "drowsy, gentle and always smiling; changes the subject when asked why he sleeps so badly",
+   "archetypes": [
+    "nemuidere",
+    "stepford smiler"
+   ],
+   "changed": "",
+   "face": "a handsome long-jawed orc face with soft jade-green skin, slim upturned tusks, sleepy violet eyes with dark shadows beneath, a sweet fixed smile, and long white hair in a loose sliding topknot",
+   "bodyText": "a hunk orc, tall and broad-shouldered with a deep chest, narrow waist and long strong legs under fitted armour, one muscular arm bare to the shoulder",
+   "heightCm": 194,
+   "clothes": "an indigo lacquered lamellar cuirass laced with lotus-pink cord, one large pauldron of layered willow bark on the left shoulder, the right arm bare, a celadon quilted under-robe cut short at the hip, lamellar thigh guards, fitted indigo trousers, plated greaves",
+   "clothingSubtype": "one-shouldered lacquered lamellar, garden guardian",
+   "kit": "a chest-high living willow crook with trailing leaves, a pink lotus bud on a long stem",
+   "variant": "living willow crook",
+   "work": "water-garden warden: warms a frosted bud open over his palm; combs dead leaves from the water with the crook",
+   "palette": [
+    [
+     "lotus pink",
+     "#e58fb0"
+    ],
+    [
+     "celadon",
+     "#9fc7ae"
+    ],
+    [
+     "indigo lacquer",
+     "#2b2d5b"
+    ]
+   ],
+   "pose": "Standing with his weight sagging onto the willow crook in his left hand, he holds his bare right palm out at chest height. A lotus stem spirals up around his wrist, its frost-edged pink bud half open above his fingers in a soft green glow. His head tips sideways, eyelids heavy, smile sweet and tired.",
+   "shape": "cast or channel",
+   "setting": "In the morning, in clear cold, on the moon bridge: steep white half-circle bridge, carved lotus posts, pink water lilies, weeping willows. Frost rims the railing.",
+   "faces": [
+    "sleepy half-lidded violet eyes on the viewer, small fixed smile",
+    "a broad sunny grin, eyes crinkled but open, topknot slipping sideways",
+    "the smile gone, shadowed eyes fully awake and burning, jaw tight",
+    "jolted awake, eyes huge, white hair sticking out, a willow leaf stuck to his cheek"
+   ]
+  },
+  {
+   "id": "orc-man--nature-4",
+   "name": "Daisy-Ring Fodder Mower",
+   "twist": "a fodder-grower who proposes with a daisy ring to every kind buyer by the second meeting, and tells each of them, in strict confidence, that every rival's hay is full of rat bones",
+   "personality": "adoring, hasty and honey-tongued; spiteful the moment a back is turned",
+   "archetypes": [
+    "kekkondere",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a striking orc face with bright olive-green skin, a strong cleft chin, curved tusks with a tiny daisy chain looped round one, warm brown lovestruck eyes, and a thick copper-red braid",
+   "bodyText": "a bara orc, massive sculpted chest, hard carved abs, thick shoulders and heavy thighs, nearly all of it bare and shining with sweat",
+   "heightCm": 185,
+   "clothes": "a tiny open cornflower-blue vest that stops at the ribs, a short fitted marigold loincloth whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a narrow oxhide belt, oxhide wrist wraps, strapped sandals, a daisy ring on one finger",
+   "clothingSubtype": "festival farmhand in vest and loincloth",
+   "kit": "a long-handled fodder scythe with two grips, a whetstone in a horn holder on his belt",
+   "variant": "fodder scythe",
+   "work": "fodder-grower: stamps grass up out of bare dirt; mows it in one low curved stroke",
+   "palette": [
+    [
+     "marigold",
+     "#f0a21c"
+    ],
+    [
+     "cornflower blue",
+     "#4f73d1"
+    ],
+    [
+     "oxhide brown",
+     "#6b3a22"
+    ]
+   ],
+   "pose": "Twisting hard at the waist, knees bent and weight rolling onto his left foot, he sweeps the scythe low across his body with both hands on its grips. Knee-high green grass, sprung up around his sandals, falls in a curved swath behind the blade. His braid swings out, and he beams at the viewer, lovestruck.",
+   "shape": "side swing",
+   "setting": "At dusk, under a clear sky, in the beast auction ring: trampled ochre dirt, wedge-shaped timber pens, feed troughs, a shaggy horned ox in one pen.",
+   "faces": [
+    "soft brown eyes fixed on the viewer, head tilted, hopeful little smile",
+    "a dazzling tusky grin, daisy chain swinging from one tusk",
+    "sweetness dropped, lip curled, eyes narrowed with pure spite",
+    "blushing to the ears, eyes sparkling wide, mouth open in a delighted gasp"
+   ]
+  },
+  {
+   "id": "orc-man--nature-5",
+   "name": "Furrow-Stamping Bloom Dancer",
+   "twist": "a travelling crop-blesser who makes fields sprout by dancing on them, tells every village the saucy version of where flowers come from, and will not stop until he gets an encore",
+   "personality": "bawdy, big-hearted and gloriously vain; never knowingly quiet",
+   "archetypes": [
+    "lusty",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a roguish orc face with vivid emerald skin, cheeks always flushed dark rose, a broad laughing mouth, long polished tusks, bright golden eyes, a hooked nose, and wild chestnut curls plastered wet to his brow",
+   "bodyText": "a hunk orc, very tall, with a broad chest, strong arms and long powerful dancer's legs, the shape of them showing through rain-wet linen",
+   "heightCm": 197,
+   "clothes": "a loose cream linen shirt with full sleeves, tied at the collar and soaked against his chest, a plain poppy-red wool waistcoat buttoned over it, leaf-green wool breeches gathered at the knee, thick cream stockings, sturdy brown buckled shoes",
+   "clothingSubtype": "plain village dancer's linen and wool",
+   "kit": "a painted gourd rattle on a short wooden handle, a seed bag slung at his hip",
+   "variant": "gourd seed-rattle",
+   "work": "crop-blesser: stamps seed into the furrow with both heels; shakes the gourd rattle over the sprouts",
+   "palette": [
+    [
+     "poppy red",
+     "#d93a2b"
+    ],
+    [
+     "linen cream",
+     "#f3e6c4"
+    ],
+    [
+     "leaf green",
+     "#3f8f3a"
+    ]
+   ],
+   "pose": "Caught at the top of a huge dancing leap, knees tucked and heels kicked to one side, he holds the gourd rattle out at shoulder height in his right hand. His left arm is flung wide, fingers spread. Beneath him red poppies burst from two fresh footprints. Wet curls fly, his face flushed and laughing at the viewer.",
+   "shape": "leap",
+   "setting": "In the afternoon, in light rain, on the maypole green: one tall maypole with long pink, yellow and white ribbons, cider barrels, a low flower stage.",
+   "faces": [
+    "flushed cheeks, one brow cocked, a lazy knowing half-smile",
+    "a huge flushed stage grin, all tusks, golden eyes gleaming",
+    "flushed and scowling, nostrils flared, chin thrust out like an insulted star",
+    "scarlet to the ears, eyes popping, wet curls on end, mouth a perfect round"
+   ]
+  }
+ ],
+ "tokens": 6967,
+ "secs": 64
+}

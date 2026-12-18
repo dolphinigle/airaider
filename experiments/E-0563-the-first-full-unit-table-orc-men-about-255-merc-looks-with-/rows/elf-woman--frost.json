@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 sprawled down the throne steps peeling a frozen apple with an ice knife (recline or lie); 2 a flung grapnel caught between the tines of a giant ice tuning fork (brace or block); 3 a silent coast officer mending a stolen compass by lantern (kneel or crouch); 4 an armoured sapper bounding away, scattering ice caltrops behind her (leap); 5 a harlequin lecturer glancing back as she slides a bead on an ice abacus (turn); 6 a weeping, furious duchess-cook firing frozen wine from a bottle at her hip (draw or aim). No shape repeats, and the crowded ones (sit, lean, cast, haul, side swing, thrust) are avoided. Without scenery they still read as insolent idling, a hard parry, a secret kindness, a sly escape, a charming lesson and a tantrum."
+ ],
+ "rows": [
+  {
+   "id": "elf-woman--frost-1",
+   "name": "Throne-Step Apple-Peeling Blizzard Guide",
+   "twist": "a winter guide who has dragged three kings out of blizzards, found that each one whined exactly the same, and now lies down on any throne steps she likes and dares the court to move her",
+   "personality": "dry, coarse and unimpressed; shoves courtiers aside, mocks every title, and expects nothing good from anyone",
+   "archetypes": [
+    "cynic",
+    "bully"
+   ],
+   "changed": "",
+   "face": "a long, sharp adult elf face with wind-burned pale skin, heavy-lidded amber eyes, a thin straight nose, a small scar through the upper lip, long pointed ears with one notched tip, and cropped tousled copper-red hair",
+   "bodyText": "slender build, very tall and long-legged, with a narrow waist, lean toned arms, a flat bare midriff and a modest bust",
+   "heightCm": 180,
+   "clothes": "a skintight bone-white sealhide jerkin laced up the front and cut off under the ribs, baring the midriff; tight rust-red hide breeches laced down both outer thighs with skin showing between the cords; knee-high dark brown fur-cuffed boots; one long brown hide glove on the right hand",
+   "clothingSubtype": "laced sealhide snow-guide gear",
+   "kit": "a skinning knife with a curved blade of clear ice and an antler grip, a frost-coated red apple, a coil of thin snare cord at the belt",
+   "variant": "ice-bladed skinning knife",
+   "work": "Survival: skinning and curing game for the march; she draws the ice blade under a pelt in one long pull, then stretches the hide tight over a willow hoop",
+   "palette": [
+    [
+     "bone white",
+     "#e6dfcf"
+    ],
+    [
+     "rust red",
+     "#a63d22"
+    ],
+    [
+     "seal brown",
+     "#3d2f2a"
+    ]
+   ],
+   "pose": "Sprawled on her back down a flight of steps, propped on her left elbow, one long leg stretched out, the other knee bent high. Her left hand holds up the frosted apple while her gloved right hand turns the ice-bladed knife under a long curl of red peel. Chin raised, one eyebrow up, she gives a bored, insolent half-smile.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in the cold, in the throne room: white and gold marble, a steep stair to a winged throne, malachite urns, a blue runner carpet.",
+   "faces": [
+    "heavy-lidded amber stare, one eyebrow slightly raised, mouth flat and bored",
+    "a crooked, mocking grin with one corner pulled high, chin lifted",
+    "brows low, lip curled off her teeth, chin pushed forward in a hard glare",
+    "amber eyes popped wide, mouth hanging open, ears jerked upright, cheeks blotched red"
+   ]
+  },
+  {
+   "id": "elf-woman--frost-2",
+   "name": "Giant Tuning-Fork Night-Watch Choirmistress",
+   "twist": "a choirmistress who makes the night watch sing every round in perfect pitch, herself first, and is honestly certain the besiegers will put down their ladders and join in by the third verse",
+   "personality": "exacting, upright and radiantly hopeful; corrects a flat note in the middle of an assault and forgives the enemy by supper",
+   "archetypes": [
+    "disciplinarian",
+    "idealist"
+   ],
+   "changed": "",
+   "face": "a proud oval adult elf face with warm golden-tan skin, bright sea-green eyes, straight dark brows, a firm jaw, a beauty mark under the left eye, long pointed ears with small gold hoops, and black hair in one tight high braided bun",
+   "bodyText": "athletic build with defined abs, strong shoulders, firm muscled thighs and a medium bust, with bare arms, midriff and upper thighs",
+   "heightCm": 174,
+   "clothes": "a small marigold halter bodice, structured and gold-piped, tied behind the neck; very short fitted deep teal shorts under a hip-slung ivory pleated wrap open at both sides; tall teal thigh boots with folded ivory tops; ivory fingerless gloves laced to the elbow",
+   "clothingSubtype": "skimpy choir vestments",
+   "kit": "a chest-high two-pronged iron tuning fork, its long tines sheathed in thick clear ice, the grip wrapped in teal cord",
+   "variant": "ice-tined tuning fork",
+   "work": "Artistry: training the fort's choir; she taps the fork on her palm to set the pitch, then lifts one hand sharply to bring in the next row of singers",
+   "palette": [
+    [
+     "marigold",
+     "#e0a021"
+    ],
+    [
+     "deep teal",
+     "#0f5a5e"
+    ],
+    [
+     "ivory",
+     "#f2e8d5"
+    ]
+   ],
+   "pose": "Sunk into a wide, deep stance with her back foot jammed flat, she holds the great tuning fork crosswise before her chest, both hands wide apart on the grip, an iron grapnel trapped fast between its icy tines. Her shoulders and abs are tight with the strain, the ivory wrap swept sideways, her chin high and her smile bright and stubborn.",
+   "shape": "brace or block",
+   "setting": "At dusk, in thin fog, on the wall walk: a narrow stone walk, chest-high crenels, arrow stacks, a horn on a hook. An iron grapnel on a taut rope.",
+   "faces": [
+    "composed and upright, lips closed, sea-green eyes level and expectant",
+    "a broad, shining, hopeful grin with her chin held proudly high",
+    "brows drawn straight down, lips pressed thin, a severe and unblinking stare",
+    "eyes huge, hand clapped over her open mouth, cheeks bright pink, a lock of hair sprung loose"
+   ]
+  },
+  {
+   "id": "elf-woman--frost-3",
+   "name": "Compass-Mending Pickpocket Coast Officer",
+   "twist": "a coast officer who picks the pocket of every smuggler she arrests, mends whatever she finds broken in it, and slips it back without ever saying a word",
+   "personality": "grave, silent and disciplined, with very quick fingers and a kindness she would deny if she spoke",
+   "archetypes": [
+    "the stoic",
+    "rogue"
+   ],
+   "changed": "",
+   "face": "a calm, angular adult elf face with cool deep brown skin, pale grey eyes, high flat cheekbones, full unsmiling lips, long pointed ears swept back, and silver-white hair in a low tail with one loose strand across the brow",
+   "bodyText": "athletic build with a straight back, strong shoulders, a trim waist, powerful thighs and a full, firm bust under close-fitting cloth",
+   "heightCm": 172,
+   "clothes": "a body-hugging bottle-green officer's coat cropped at the waist, with two rows of brass buttons, the collar open to the top of the cleavage; tight oxblood riding breeches; polished black knee boots; a brass-buckled sword belt worn low on the hips",
+   "clothingSubtype": "fitted coast-watch officer's uniform",
+   "kit": "a sheathed cutlass with a blade of sea-green ice, a fine watchmaker's pick tipped with an ice needle, a dented brass pocket compass",
+   "variant": "ice-bladed cutlass",
+   "work": "Crafting: repairing small instruments for the company; she eases a bent needle straight with the pick, then breathes frost on a hinge to shrink it tight",
+   "palette": [
+    [
+     "bottle green",
+     "#1f4a36"
+    ],
+    [
+     "oxblood",
+     "#6b1f2a"
+    ],
+    [
+     "old brass",
+     "#b8923c"
+    ]
+   ],
+   "pose": "Down on one knee and sitting back on her heel, she cradles the open brass compass in her left palm close to her chest. Her right hand holds the fine pick just above its needle. The sheathed cutlass lies along her thigh, her shoulders curved protectively inward, her face grave except for the smallest lift at one corner of her mouth.",
+   "shape": "kneel or crouch",
+   "setting": "At night by lantern, in thin fog, on the sea cliffs: a sheltered rock shelf high above the surf, gulls banking in the wind. A small brass lantern on the stone.",
+   "faces": [
+    "still and grave, lips closed, pale grey eyes steady",
+    "a rare sly grin, one corner higher than the other, eyes narrowed warmly",
+    "jaw set, brows lowered a little, a cold and unmoving stare",
+    "grey eyes wide, lips parted, a deep flush across her cheekbones, ears tipped down"
+   ]
+  },
+  {
+   "id": "elf-woman--frost-4",
+   "name": "Riddling Back-Door Caltrop Sapper",
+   "twist": "a tunnel sapper who murmurs riddles about what waits below, has an escape hole dug under every place she sleeps, and speaks most mysteriously in the moment before she bolts",
+   "personality": "soft-spoken, amused and unreadable on the surface; underneath, always counting the steps to the nearest way out",
+   "archetypes": [
+    "mysterious",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a narrow, fox-like adult elf face with very pale cool skin, slanted violet eyes, thin arched brows, a pointed chin, long pointed ears with a pearl stud in each, and long ash-lilac hair in a loose rain-wet plait",
+   "bodyText": "slender build with a narrow waist, long supple legs, slim shoulders and a small bust shaped by the cuirass, with bare upper thighs",
+   "heightCm": 168,
+   "clothes": "a close-fitting scale cuirass of overlapping oyster-pearl plates; a single ridged pauldron on the left shoulder; a short violet quilted skirt split at both hips over fitted violet shorts; pearl-scaled greaves over tall violet stockings; moss-green cloth wraps on both forearms",
+   "clothingSubtype": "light pearl scale armour",
+   "kit": "an open moss-green belt pouch full of four-spiked ice caltrops, a short-handled sapper's pick hung at the small of her back",
+   "variant": "ice caltrops",
+   "work": "Mining: digging saps and escape tunnels; she scrapes the face loose with short pick strokes, then presses a frosted palm to the roof to hold it firm",
+   "palette": [
+    [
+     "oyster pearl",
+     "#c9c3cf"
+    ],
+    [
+     "violet",
+     "#5b3a86"
+    ],
+    [
+     "moss green",
+     "#8fa332"
+    ]
+   ],
+   "pose": "In mid-air in a long bounding stride, whole body clear, front leg reaching far ahead, back leg kicked out behind. Her torso twists back as her right hand scatters a glittering fan of ice caltrops behind her; her left hand clutches the open pouch at her hip. Her plait streams loose, her smile secretive, her violet eyes a little too wide.",
+   "shape": "leap",
+   "setting": "In the morning, in rain, on the rubbish hill: a steep slope of old bones, oyster shells, smashed pots and cracked wheels, black crows.",
+   "faces": [
+    "a faint knowing smile, violet eyes half narrowed, head slightly tilted",
+    "a sly closed-lipped grin widening to show one sharp tooth, one brow arched",
+    "smile gone, eyes cold slits, chin tucked and lips pressed tight",
+    "violet eyes bulging, teeth clenched in a panicked grimace, sweat on her brow, ears pinned flat"
+   ]
+  },
+  {
+   "id": "elf-woman--frost-5",
+   "name": "Ape-Abacus Harlequin Lecturer",
+   "twist": "a masked lecturer who tours noble menageries teaching the apes to count, thanks each lord so prettily that he lends her his household accounts for the lesson, and has her pupils count his guards",
+   "personality": "warm, witty and attentive; remembers your birthday, praises your coat, and has already sold your gate to the enemy",
+   "archetypes": [
+    "affably evil",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a soft heart-shaped adult elf face with rosy fair skin, round sky-blue eyes with long lashes, a dimple in each cheek, glossy plum-painted lips, long pointed ears, and thick honey-blonde curls pinned to one side",
+   "bodyText": "curvy build with a full bust, a cinched waist, wide round hips and soft strong thighs, with bare shoulders and deep cleavage",
+   "heightCm": 163,
+   "clothes": "a strapless harlequin corset in plum and mustard diamonds, tightly laced at the back; short puffed plum breeches ending high on the thigh; one mustard stocking and one sky-blue stocking; a wide sky-blue pleated neck ruff; plum heeled shoes with bows; a mustard half-mask pushed up into her curls",
+   "clothingSubtype": "masquerade harlequin",
+   "kit": "a brass-framed hand abacus strung with round beads of clear blue ice, a plum satchel of nuts at the hip",
+   "variant": "ice-bead abacus",
+   "work": "Lore: teaching numbers and gathering accounts; she flicks ice beads across the wire one by one, then holds out a nut on her palm for the right answer",
+   "palette": [
+    [
+     "plum",
+     "#6a2350"
+    ],
+    [
+     "mustard",
+     "#d39a1e"
+    ],
+    [
+     "sky blue",
+     "#8cc3dc"
+    ]
+   ],
+   "pose": "Seen from behind at a slant, hips swung to one side and weight on her right leg, she twists back to look over her bare shoulder. Her left hand holds the abacus up at shoulder height while her right forefinger slides one ice bead along its wire. The corset lacing pulls tight down her back; she smiles with dimpled, delighted charm.",
+   "shape": "turn",
+   "setting": "At noon, in the cold, on the ape island: round boulders, a wide blue moat, a bare climbing tree hung with ropes. Two brown apes watch the abacus.",
+   "faces": [
+    "a pleasant, attentive half-smile, blue eyes bright and fixed on the viewer",
+    "a dazzling dimpled grin, head tipped warmly to one side",
+    "the smile still in place but thin, blue eyes flat and ice-cold beneath lowered brows",
+    "eyes round, plum lips in a startled O, cheeks scarlet, half-mask slipping down over one brow"
+   ]
+  },
+  {
+   "id": "elf-woman--frost-6",
+   "name": "Weeping Frozen-Vintage Duchess Cook",
+   "twist": "a ruined duchess who runs the company kitchen and will serve even barley soup only in crystal, sobs aloud over every broken goblet, and uncorks her last frozen vintage at whoever broke it",
+   "personality": "imperious, lavish and stormy; weeps, laughs and rages within one breath, and never once backs away from a fight",
+   "archetypes": [
+    "mood swinger",
+    "ojou-sama"
+   ],
+   "changed": "",
+   "face": "a regal, full-cheeked adult elf face with creamy peach skin, large tear-bright cobalt eyes, a small proud nose, rose-red lips, long pointed ears hung with crystal drops, and rose-pink hair in long coiled ringlets",
+   "bodyText": "curvy build with a heavy full bust, a small waist, generous hips and plush thighs, with deep cleavage, a bare back and one leg bare to the hip",
+   "heightCm": 164,
+   "clothes": "a coral-rose silk gown with a boned bodice plunging to the navel and laced across with gold cord, off both shoulders and open at the back; a long skirt slit to the hip over short cobalt breeches; a small cobalt half-apron tied to one side; champagne-gold heeled sandals; a cobalt velvet choker",
+   "clothingSubtype": "plunging ballgown with a cook's apron",
+   "kit": "a large frosted dark-glass bottle of sparkling wine with a silver collar, two crystal goblets hung from the apron string",
+   "variant": "frozen sparkling-wine bottle",
+   "work": "Cooking: feast dishes and iced drinks for the company; she pours chilled soup into crystal in one thin stream, then wipes each rim with a flourish of her apron",
+   "palette": [
+    [
+     "coral rose",
+     "#e8697a"
+    ],
+    [
+     "cobalt",
+     "#1f3fa8"
+    ],
+    [
+     "champagne gold",
+     "#f0dca8"
+    ]
+   ],
+   "pose": "Feet wide, hips pushed forward and shoulders thrown back, she clamps the frosted bottle against her right hip, right hand under its base, left hand gripping the neck to aim it. A jagged spear of frozen golden wine bursts from its mouth. Her bare leg breaks through the slit skirt, ringlets flying, tears on her cheeks, her mouth open in fury.",
+   "shape": "draw or aim",
+   "setting": "At dawn, under a clear sky, in the glassblowers' isle: a furnace hall, three round glowing mouths, shelves of cobalt swans and goblets, shards on the floor.",
+   "faces": [
+    "chin raised, lips softly closed, cobalt eyes glossy and haughty",
+    "a triumphant, radiant grin with a last tear still on her cheek",
+    "teeth bared, brows crushed together, tears of rage standing in her eyes",
+    "eyes enormous and brimming, lips wobbling open, whole face crimson, one ringlet sprung loose"
+   ]
+  }
+ ],
+ "tokens": 10681,
+ "secs": 96
+}

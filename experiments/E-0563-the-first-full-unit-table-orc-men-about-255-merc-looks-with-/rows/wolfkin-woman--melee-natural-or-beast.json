@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 wolverine cook-hero, one clawed arm flung high under a wide cape: overhead. 2 cassowary duellist strolling with a sapling planted in a helmet: walk or stride. 3 beaver wheelwright bent under a huge wagon wheel: haul carry or drag. 4 magpie novice cutpurse on her back, admiring a stolen button: recline or lie. 5 heron sentry spearing downward on one leg: thrust or lunge. 6 ermine princess in a barefoot roundhouse, saving her slippers: side swing. No shape repeats. Sit, lean, draw or aim and brace or block (the table's fullest shapes) are avoided. With the scenery hidden they still read as a heroic finisher, a mad gardener, glad labour, a thief's daydream, a nervous precise kill and a stingy royal kick."
+ ],
+ "rows": [
+  {
+   "id": "wolfkin-woman--melee-natural-or-beast-1",
+   "name": "Supper-Prophecy Wolverine Cook",
+   "twist": "a camp cook who found her own birthmark described in an old soup recipe, took it for a prophecy, and names every claw strike after a dish on the day's menu",
+   "personality": "blazing, loud and generous, certain that destiny and dinner are the same thing",
+   "archetypes": [
+    "hot-blooded",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with warm tawny skin, thick straight brows, blazing amber eyes, a small scar through the chin and one sharp fang showing; wild chestnut hair in a high bushy ponytail with two cream streaks, dark brown wolf ears with cream tips",
+   "bodyText": "curvy build, full bust, narrow waist and round hips under close-fitted cloth, strong forearms; human skin, a bushy dark brown wolf tail with a cream stripe",
+   "heightCm": 161,
+   "clothes": "a high-necked paprika-orange quilted arming doublet laced snug from throat to hip, its long sleeves buttoned tight to the wrist; fitted navy wool breeches, knee-high brown boots with turned cuffs, a short navy cape pinned with a brass pot-lid brooch, a wide butter-cream waist sash",
+   "clothingSubtype": "fitted quilted arming doublet with a home-made hero's cape",
+   "kit": "wolverine beast form; thick curved claws on both hands, hide knuckle wraps, a small iron ladle hung from her sash",
+   "variant": "wolverine form, bare claws",
+   "work": "Cooking: shreds a whole cabbage into the pot with one rake of her claws, then tastes from the ladle with her chin lifted in triumph",
+   "palette": [
+    [
+     "paprika orange",
+     "#d9541e"
+    ],
+    [
+     "deep navy",
+     "#1c2747"
+    ],
+    [
+     "butter cream",
+     "#f1dfa6"
+    ]
+   ],
+   "pose": "In a deep wide stance, weight sunk on her bent front knee, she has her right clawed hand flung straight up above her head at the peak of a strike, fingers hooked. Her left palm is thrust out flat before her, her cape and ponytail whipping back, mouth wide open in a fierce, joyful yell.",
+   "shape": "overhead",
+   "setting": "At night by lamplight, in thin fog, in the armour gallery: black and white marble squares, empty suits of armour, plumed helmets on plinths, one horned suit twice human height.",
+   "faces": [
+    "chin lifted, brows level, a small proud smile with one fang showing, eyes bright on the viewer",
+    "a huge fanged grin, ears pricked high, eyes blazing with delight",
+    "brows slammed down, teeth bared, ears flat back, a hot glare straight at the viewer",
+    "eyes round, cheeks scarlet, mouth a wobbling open line, ears shot out sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--melee-natural-or-beast-2",
+   "name": "Helmet-Garden Cassowary Duellist",
+   "twist": "a garden warden who is only happy in mortal combat, and plants a sapling in the helmet of every worthy opponent so that they can have a rematch as trees",
+   "personality": "dreamy, polite and alarming, bored by peace and tender with anything that has roots",
+   "archetypes": [
+    "blood knight",
+    "cloudcuckoolander"
+   ],
+   "changed": "",
+   "face": "a long oval face with cool pale skin, heavy-lidded violet eyes, a narrow straight nose and a beauty mark under the left eye; long straight blue-black hair with a blunt fringe and one bright teal lock, tall slim black wolf ears",
+   "bodyText": "slender build, long legs, small high bust, narrow waist and a long neck, all traced by the close uniform; human skin, a sleek black wolf tail",
+   "heightCm": 175,
+   "clothes": "a garden warden's uniform cut like a second skin: a plum high-collared jacket with two rows of bone buttons and lime piping, nipped hard at the waist and ending at the hip; fitted plum riding breeches, tall bone-white gaiters over black boots, a small lime capelet on one shoulder",
+   "clothingSubtype": "fitted garden warden's livery",
+   "kit": "cassowary beast form; long dagger-like iron talon spurs on both boot toes, a dented knight's helmet filled with soil and a green sapling, a small brass trowel at her belt",
+   "variant": "cassowary form, toe-talon spurs",
+   "work": "Nature: scrapes a planting hole with one sweep of her taloned boot, then firms the soil round a seedling with two fingertips",
+   "palette": [
+    [
+     "warden plum",
+     "#6b2d6e"
+    ],
+    [
+     "moss lime",
+     "#a9c23f"
+    ],
+    [
+     "bone white",
+     "#d9d6cf"
+    ]
+   ],
+   "pose": "Strolling at her ease, one long taloned boot crossing in front of the other, hips swaying and tail curled. Her left arm cradles the upturned helmet with its green sapling against her waist, while her right hand arches over the leaves to keep the ash off. Her head is tilted, with a faint, blissful smile.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in light ashfall, in the Abyss: charred ledges over an endless burning drop, hellfire braziers, great hanging chains.",
+   "faces": [
+    "head slightly tilted, heavy-lidded eyes resting on the viewer, lips softly closed, perfectly calm",
+    "a slow, dazzling smile showing both fangs, eyes suddenly wide awake",
+    "violet eyes narrowed to slits, smile gone, chin lowered, ears pinned back",
+    "eyes huge, brows shot up crookedly, a pink blush, lips pursed in a tiny round o"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--melee-natural-or-beast-3",
+   "name": "Splinter-Glad Beaver Wheelwright",
+   "twist": "the company wheelwright who has never left a wagon behind, always takes the heaviest end herself, and counts the day's splinters at supper like sweets",
+   "personality": "steady, warm and unhurried, quietly thrilled whenever the load gets worse",
+   "archetypes": [
+    "the reliable one",
+    "masochist"
+   ],
+   "changed": "",
+   "face": "a strong square-jawed face with sun-browned skin, a broad nose with a healed break, calm hazel eyes and a dusting of freckles; short tousled copper hair shaved at one side, broad russet wolf ears, one nicked at the edge",
+   "bodyText": "athletic build, broad shoulders, carved abs and powerful thighs, bare arms and midriff shining with sweat, old pale scratches on the shoulders; human skin, a thick russet wolf tail",
+   "heightCm": 176,
+   "clothes": "a turquoise wrapped-linen chest binding crossed by a stout tan hide shoulder strap, midriff and back bare; low-slung oxblood work breeches slit open down the outer thighs and laced across the gaps, a wide tool belt, heavy tan boots, turquoise cloth wound round both forearms",
+   "clothingSubtype": "bare-midriff wheelwright's working gear",
+   "kit": "beaver beast form; hide hand guards set with broad chisel-shaped teeth across the knuckles, a wooden mallet and iron wedges on her belt, a huge iron-rimmed wagon wheel",
+   "variant": "beaver form, chisel-tooth hand guards",
+   "work": "Crafting: shaves a spoke smooth with one long scrape of her toothed knuckles, then knocks it into the hub with the heel of her hand",
+   "palette": [
+    [
+     "river turquoise",
+     "#1f9e9a"
+    ],
+    [
+     "raw timber tan",
+     "#c99a62"
+    ],
+    [
+     "oxblood",
+     "#5c1a1f"
+    ]
+   ],
+   "pose": "Bent forward under a huge iron-rimmed wagon wheel laid flat across her upper back, she pushes through one heavy step, front thigh bulging and back heel lifted. Both arms reach up and back, her toothed hand guards hooked over the rim on either side. Sweat runs down her abs, and she beams through gritted teeth.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in blowing dust, in the horde camp: war wagons, beast pens, hide tents, skull totems, torn red banners.",
+   "faces": [
+    "calm level gaze, relaxed jaw, the faintest patient smile",
+    "a broad, warm, gap-toothed grin, cheeks flushed, ears perked",
+    "jaw set hard, brows low, hazel eyes cold and steady on the viewer",
+    "mouth fallen open in a startled laugh, cheeks burning red, ears tipped flat sideways"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--melee-natural-or-beast-4",
+   "name": "Button-Thieving Magpie Novice",
+   "twist": "a novice cutpurse who has so far stolen nothing but buttons, and creeps back every time to sew on a better one because the gap looked so sad",
+   "personality": "cocky in her daydreams, nervous on the job, honest by accident",
+   "archetypes": [
+    "rogue",
+    "rookie"
+   ],
+   "changed": "",
+   "face": "a soft round-cheeked adult face with fair rosy skin, a short upturned nose, full lips and bright sea-blue eyes with long lashes; glossy black chin-length hair with one broad white lock, black wolf ears with white inner fur",
+   "bodyText": "voluptuous build, heavy bust, soft waist, wide hips and plush thighs, all moulded by tight laced hide, shoulders bare; human skin, a fluffy black wolf tail with a white tip",
+   "heightCm": 170,
+   "clothes": "a skintight suit of ink-black laced hide in two parts: a strapless boned bodice with a pearl-white front panel and a deep neckline, and fitted breeches laced up the outer thighs over bare skin; magpie-blue detached sleeves, soft black ankle boots, dozens of mismatched stolen buttons sewn along every seam",
+   "clothingSubtype": "laced-hide thief's suit with a button-studded corset",
+   "kit": "magpie beast form; slim hooked silver talon tips on the fingers of both hands, a needle and blue thread tucked in her bodice, an open drawstring pouch of buttons at her hip, one large gold button",
+   "variant": "magpie form, hooked finger talons",
+   "work": "Tailoring: snips a loose thread with one talon tip, then draws the needle through a button in a long, careful pull",
+   "palette": [
+    [
+     "magpie ink",
+     "#16222e"
+    ],
+    [
+     "pearl white",
+     "#eef0ea"
+    ],
+    [
+     "magpie blue",
+     "#2457b0"
+    ]
+   ],
+   "pose": "Stretched out on her back along a rounded bronze neck, one knee bent up and the other leg dangling, tail hanging loose. She holds a large gold button up at arm's length between two silver talon tips, squinting at it with a smitten, lopsided smile, her left hand curled round the open button pouch on her belly.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, under a clear sky, in the bronze casting pit: a giant clay horse mould in iron hoops, glowing runnels, a finished bronze horse head lying on its side.",
+   "faces": [
+    "a careful, too-innocent look, lips pressed together, blue eyes wide on the viewer",
+    "a cocky lopsided grin, one brow raised, one ear tipped forward",
+    "cheeks puffed, brows knotted, lower lip pushed out, trying hard to look dangerous",
+    "eyes enormous, face crimson to the ears, mouth a jagged guilty grimace"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--melee-natural-or-beast-5",
+   "name": "Suspect-Sketching Heron Sentinel",
+   "twist": "a prim garrison lookout who checks every knot twice and trusts nobody, and whose locked book of dangerous suspects is mostly loving drawings of their forearms",
+   "personality": "stiff, jumpy and correct, with a blush that always arrives one second too late",
+   "archetypes": [
+    "paranoid",
+    "secret pervert"
+   ],
+   "changed": "",
+   "face": "a neat narrow face with light beige skin, pointed chin, thin arched brows, pale grey eyes behind small round brass spectacles and a faint blush across the nose; ash-blonde hair pinned in a tight braided bun with two loose strands, slim grey wolf ears",
+   "bodyText": "curvy build, full bust straining a buttoned coat, cinched waist, rounded hips and firm thighs; human skin, a slim ash-grey wolf tail bristling at the tip",
+   "heightCm": 166,
+   "clothes": "a mustard-yellow infantry coatee buttoned tight over the bust and cut short at the waist, with charcoal cuffs and a stiff standing collar; crossed frost-blue belts, close charcoal breeches, black over-knee boots, a frost-blue wool neckcloth",
+   "clothingSubtype": "fitted garrison infantry coatee",
+   "kit": "heron beast form; a steel-fitted glove on her right hand whose fingers close into one long beak-like point, a small locked notebook on a belt chain, a ring of lockpicks",
+   "variant": "heron form, beak-pointed glove",
+   "work": "Roguery: feels along a lock with one fingertip, then eases it open with the beak tip while glancing behind her",
+   "palette": [
+    [
+     "garrison mustard",
+     "#d6a21e"
+    ],
+    [
+     "charcoal",
+     "#2e2c2b"
+    ],
+    [
+     "frost blue",
+     "#a8c6d8"
+    ]
+   ],
+   "pose": "Balanced on her straight left leg, right knee folded up tight behind her, she tips her whole body forward and spears her right arm steeply downward, steel beak-glove leading in one clean line. Her left hand clamps the chained notebook shut against her chest. Her eyes are razor-sharp behind her spectacles, lips pressed thin.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in clear cold air, on the sally crane: a huge timber treadwheel crane, a cliff-edge platform, a swinging wicker basket, clouds drifting below.",
+   "faces": [
+    "lips pressed prim, one brow raised, grey eyes studying the viewer over her spectacles",
+    "a small, smug, knowing smirk, blush rising, spectacles gleaming",
+    "eyes narrowed to hard slits, teeth clenched, ears pinned back against her bun",
+    "spectacles slipping crooked, face bright scarlet, eyes round, mouth wavering open in denial"
+   ]
+  },
+  {
+   "id": "wolfkin-woman--melee-natural-or-beast-6",
+   "name": "Slipper-Saving Ermine Princess",
+   "twist": "a champion sprinter who crowned herself with her first tin trophy, demands a royal escort everywhere, and fights barefoot because silk slippers cost eleven coppers",
+   "personality": "imperious and penny-pinching, offended by the price of everything including victory",
+   "archetypes": [
+    "miser",
+    "himedere"
+   ],
+   "changed": "",
+   "face": "a delicate haughty face with porcelain-pale skin, high cheekbones, a small pointed nose, glossy rose lips and cold golden eyes with sweeping lashes; waist-long ringlets of silver-white hair, snow-white wolf ears with black tips, a small dented tin coronet",
+   "bodyText": "voluptuous build, very full bust, tight waist, broad hips and thick, strong runner's thighs, with bare midriff, arms and legs; human skin, a plush white wolf tail with a black tip",
+   "heightCm": 165,
+   "clothes": "a fuchsia brocade cropped bodice, boned and laced low over the bust and edged in white ermine; matching high-cut brocade shorts under an open-fronted hip skirt of sheer white silk, one gold garter, a thin gold chain round the bare waist, bare feet with gold anklets",
+   "clothingSubtype": "ermine-trimmed royal bodice and high-cut shorts",
+   "kit": "ermine beast form; sharp gilded claws on her fingers and toes, a pair of fuchsia silk slippers, a tightly knotted coin purse at her hip",
+   "variant": "ermine form, gilded toe claws",
+   "work": "Athletics: springs off her toes into a short sprint, then halts dead and holds out one hand for her winnings",
+   "palette": [
+    [
+     "ermine white",
+     "#f5f0e6"
+    ],
+    [
+     "royal fuchsia",
+     "#c2185b"
+    ],
+    [
+     "tarnished gold",
+     "#a8842c"
+    ]
+   ],
+   "pose": "Spinning on the ball of her bare left foot, she whips her right leg round at waist height in a full roundhouse, gilded toe claws spread and silk skirt flaring. Her left hand holds a pair of silk slippers high and safe by their ribbons, her right hand clutches the purse at her hip, and her nose is lifted in disdain.",
+   "shape": "side swing",
+   "setting": "At noon, under a gloomy sky, in the possessed town: houses burning from within, hellfire braziers, hanging chains, charred ground.",
+   "faces": [
+    "chin high, eyelids half lowered, looking down her nose at the viewer, lips lightly pursed",
+    "a dazzling, superior smile with one small fang, golden eyes gleaming",
+    "lip curled, brows drawn sharply down, ears flat, an icy outraged glare",
+    "coronet slipping, eyes bulging, cheeks hot pink, mouth dropped open in horror"
+   ]
+  }
+ ],
+ "tokens": 10373,
+ "secs": 96
+}

@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 a laughing drover-soldier whips a staff sling round at hip height, bun in his teeth (side swing). 2 a flushed apothecary's man puffs his cheeks on a short brass blowgun (draw or aim). 3 a big sweet duellist sits laughing through tears at an iron monster card (sit). 4 a frightened painter bolts away and flings a boomerang back (throw or toss). 5 a near-bare doctor hauls down a bladed war kite (haul carry or drag). 6 a lone smith lies on his side watching an iron war top spin (recline or lie). No shape repeats, overhead is avoided, and the thin draw or aim count gets one. Without scenery they still read as feast, flirt, tears, flight, labour and omen."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--ranged-unorthodox-1",
+   "name": "Last-Supper Staff-Slinger",
+   "twist": "a jolly pack-yak drover who treats every meal as his last, shares it with the whole column, and then strolls into the worst of the fighting still chewing",
+   "personality": "Warm, loud and generous; jokes about his own funeral menu and means every word of it.",
+   "archetypes": [
+    "foodie",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a broad, handsome orc face with moss-green skin, a wide nose, thick short tusks, laugh lines, warm amber eyes, and a chestnut braided beard with shaggy chestnut hair tied back",
+   "bodyText": "bara build: massive square chest, sculpted abs, huge shoulders and thick arms, moss-green skin showing from throat to navel through the open coat",
+   "heightCm": 187,
+   "clothes": "a mustard quilted infantry war coat studded with iron, cut to the hip and worn wide open over his bare chest and abs, with a shaggy cream yak-fur collar; one dented iron pauldron; a wide belt; fitted pine-green wool trousers; fur-wrapped marching boots",
+   "clothingSubtype": "open mountain-infantry coat",
+   "kit": "a chest-high ash staff sling with a hide cradle, a round iron shot in the cradle, a belt bag of iron shot, a steamed bun",
+   "variant": "staff sling",
+   "work": "Animal Handling: he combs ice out of the pack yaks' coats, then feeds each one a barley cake from his palm",
+   "palette": [
+    [
+     "mustard ochre",
+     "#c8922a"
+    ],
+    [
+     "pine green",
+     "#2f5540"
+    ],
+    [
+     "yak cream",
+     "#e9dcc0"
+    ]
+   ],
+   "pose": "Caught mid-swing, he whips the staff sling round at hip height with both hands, the cradle trailing wide behind him with its iron shot still inside. His hips twist hard, his weight rolls onto the front foot and his open coat flares. A steamed bun is clamped in his grinning teeth, his eyes bright and fearless.",
+   "shape": "side swing",
+   "setting": "In the afternoon, in snowfall, on the pilgrim road: a steep mountain pass, deserted stone posts, empty armour half buried in snow, thin threads of dark light.",
+   "faces": [
+    "neutral: easy half-smile, one cheek still full of food, amber eyes relaxed",
+    "happy confident grin: huge toothy grin around his tusks, crumbs in the beard, eyes crinkled",
+    "serious angry: jaw set, brows low, a calm, flat stare with no fear in it",
+    "shocked flustered comic: cheeks bulging mid-bite, eyes round, brows shot up"
+   ]
+  },
+  {
+   "id": "orc-man--ranged-unorthodox-2",
+   "name": "Kiss-Blowing Dart Apothecary",
+   "twist": "an alchemist's man who copies his adored captain down to the single glove and the raised eyebrow, but cannot copy the captain's modesty, and tells every target his blowgun is only blowing them a kiss",
+   "personality": "Adoring, bawdy and shameless; quotes his captain in one breath and makes a filthy joke of it in the next.",
+   "archetypes": [
+    "hero worshipper",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "a young, roguish orc face with smooth jade-green skin, a deep flush always across cheeks and nose, full lips, slim polished tusks, heavy-lidded violet eyes, and black hair slicked neatly to one side",
+   "bodyText": "hunk build: very tall, broad shoulders, full chest, narrow waist and long strong legs filling out a plain uniform, jade-green forearms and collarbones showing",
+   "heightCm": 199,
+   "clothes": "a plain brick-red apothecary's uniform tunic, side-buttoned and snug across the chest, its top buttons undone and its sleeves rolled above the elbow; straight slate-grey trousers; a brass-buckled belt of stoppered dart vials; one white captain's glove on the left hand; polished black boots",
+   "clothingSubtype": "plain apothecary uniform",
+   "kit": "an arm-long brass-banded wooden blowgun, feather-tufted glass darts, a belt of stoppered vials",
+   "variant": "alchemical blowgun",
+   "work": "Alchemy: he drips sleeping draught into glass darts, then ties each one off with a tuft of red feather",
+   "palette": [
+    [
+     "brick red",
+     "#a63a2b"
+    ],
+    [
+     "slate grey",
+     "#56606e"
+    ],
+    [
+     "polished brass",
+     "#cfa349"
+    ]
+   ],
+   "pose": "In a deep sideways lunge, he holds the blowgun level at his lips, the gloved left hand steadying the barrel and the bare right hand closed round the mouthpiece. His cheeks are puffed full and his chest is swollen with breath. One eyebrow is raised high over a bold violet stare, his face flushed.",
+   "shape": "draw or aim",
+   "setting": "At dusk, in drifting dust, in the forbidden library: endless shelves, warped stone, dark tentacles curling from cracks, violet glow.",
+   "faces": [
+    "neutral: flushed cheeks, one eyebrow raised in a practised imitation, a lazy half-lidded look",
+    "happy confident grin: flushed, a wide wolfish grin, one eye winking",
+    "serious angry: still flushed, brows drawn hard, lips pressed thin, a cold stare",
+    "shocked flustered comic: scarlet to the ears, mouth open, slick hair sprung loose over his brow"
+   ]
+  },
+  {
+   "id": "orc-man--ranged-unorthodox-3",
+   "name": "Monster-Card Weeper",
+   "twist": "a sweet, slow lore-hand who could never remember his monsters until he painted them on iron throwing cards, and now sobs, cheers or rages at each one he draws as if meeting an old friend",
+   "personality": "Simple, loyal and enormous of feeling; his moods change as fast as the cards turn.",
+   "archetypes": [
+    "himbo",
+    "mood swinger"
+   ],
+   "changed": "",
+   "face": "a big, handsome, open orc face with soft sage-green skin, a square dimpled chin, a button-broad nose, blunt tusks, shining sky-blue eyes, and fluffy honey-blond hair falling over his brow",
+   "bodyText": "musclegut build: big muscles with a big round belly, heavy chest and thick thighs pressing against snug cloth, sage-green skin showing only at face, neck and hands",
+   "heightCm": 195,
+   "clothes": "a powder-blue wool duelling doublet, high-necked and long-sleeved, its ivory buttons straining over his chest and round belly and its hem ending at the waist; fitted ivory breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a cherry-red card case strapped to one thigh; tall brown boots",
+   "clothingSubtype": "fitted duelling doublet",
+   "kit": "a fan of palm-sized iron throwing cards with sharpened edges and painted beasts, a cherry-red card case",
+   "variant": "iron throwing cards",
+   "work": "Lore: he paints a new beast onto a blank iron card, then holds it up beside an old bestiary to compare the teeth",
+   "palette": [
+    [
+     "powder blue",
+     "#8fb4d4"
+    ],
+    [
+     "cherry red",
+     "#b8243a"
+    ],
+    [
+     "ivory",
+     "#efe6d0"
+    ]
+   ],
+   "pose": "He sits with knees wide and boots flat, his big belly resting forward. His right hand holds up one iron card painted with a small sad dragon, and his left presses the rest of the fan to his heart. He is laughing with his whole face while fat tears run down both cheeks.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in light fog, in the duelling cloister: green-stone arches, twisted twin columns, racks of thin rapiers, orange trees. A low stone bench.",
+   "faces": [
+    "neutral: soft, slightly puzzled smile, blue eyes wide and trusting",
+    "happy confident grin: beaming, dimples deep, happy tears at the corners of his eyes",
+    "serious angry: lower lip jutting, brows crushed together, wet eyes blazing",
+    "shocked flustered comic: mouth a perfect circle, tears springing out, hair fluffed up"
+   ]
+  },
+  {
+   "id": "orc-man--ranged-unorthodox-4",
+   "name": "Grudge-Painting Boomeranger",
+   "twist": "a mural painter who runs from every fight he is in, yet paints each insult on a boomerang and always pays it back from a safe distance, usually while still running",
+   "personality": "Jumpy, spiteful and exact; forgives nothing and would rather you were facing the other way.",
+   "archetypes": [
+    "vengeful",
+    "coward"
+   ],
+   "changed": "",
+   "face": "a sharp, striking orc face with deep teal-green skin, high cheekbones, a hooked nose, long narrow tusks, darting yellow eyes, and a tall crest of white hair with a smear of coral paint across one cheek",
+   "bodyText": "bara build: huge sculpted chest, hard-cut abs, wide back and powerful thighs, teal-green skin bare from the neck to the hips and marked with streaks of coral and white paint",
+   "heightCm": 188,
+   "clothes": "bare-chested, with a broad shell-and-bone collar; a low-slung turquoise wrap skirt split to the hip on both sides over short dark trunks; a paint-stained cord belt hung with small pigment shells; painted bands round both biceps; bare feet with rope anklets",
+   "clothingSubtype": "bare-chested island wrap",
+   "kit": "a forearm-long hardwood boomerang painted in coral and white, a second boomerang tucked in the belt, small pigment shells",
+   "variant": "painted war boomerang",
+   "work": "Artistry: he grinds coral into pigment, then paints a tiny scowling face onto a fresh boomerang",
+   "palette": [
+    [
+     "hot coral",
+     "#f0654a"
+    ],
+    [
+     "turquoise",
+     "#2fa7a5"
+    ],
+    [
+     "shell white",
+     "#f4efe4"
+    ]
+   ],
+   "pose": "Running flat out, one bare foot pushing off and the other knee driving forward, he twists back at the waist and flings. The boomerang is just leaving the fingertips of his outstretched right hand, and his left arm is thrown out for balance. The split skirt streams, and his wide-eyed, frightened face has a spiteful sneer.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in thin fog, in the tide grotto: a sea cave, a coral shrine, shell totems, wrecked boats, shallow tide pools.",
+   "faces": [
+    "neutral: wary sidelong tilt of the head, yellow eyes on the viewer, mouth tight",
+    "happy confident grin: thin, gloating grin with the tusks showing, one brow cocked",
+    "serious angry: nostrils flared, teeth bared, eyes narrowed to slits",
+    "shocked flustered comic: crest standing on end, eyes huge, teeth clenched in a panicked grimace"
+   ]
+  },
+  {
+   "id": "orc-man--ranged-unorthodox-5",
+   "name": "Heart-Starting Kite Doctor",
+   "twist": "the steadiest doctor in the company, the man everyone wakes in a crisis, who flies a bladed war kite into thunderheads because he is calmly certain lightning can restart a stopped heart",
+   "personality": "Level, patient and kind at the bedside; explains appalling experiments in the same soothing voice.",
+   "archetypes": [
+    "the reliable one",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a calm, rugged orc face with warm olive-brown skin, a straight scarred nose, a strong jaw with dark stubble, sturdy tusks, steady grey eyes, round brass goggles pushed up on the brow, and short black hair with one singed white streak",
+   "bodyText": "hunk build: broad shoulders, full chest, defined abs, corded forearms and strong bare thighs, olive-brown skin wet with rain and marked by one pale branching scar over the ribs",
+   "heightCm": 183,
+   "clothes": "very little: short indigo waxed-canvas trunks cut high on the thigh; a crossed hide chest harness holding rolled bandages and small vials over bare skin; a short canary-yellow oilcloth shoulder cape; thick elbow-length hide gloves; heavy buckled boots",
+   "clothingSubtype": "storm harness and trunks",
+   "kit": "a shield-sized canary-yellow war kite edged with steel blades, its line wound on a wooden reel at the hip, rolled bandages, small vials",
+   "variant": "bladed war kite",
+   "work": "Doctor: he winds a clean bandage round a forearm, then counts the pulse with two fingers on the wrist",
+   "palette": [
+    [
+     "canary yellow",
+     "#f2cf3b"
+    ],
+    [
+     "deep indigo",
+     "#2e3570"
+    ],
+    [
+     "wet hide brown",
+     "#7a4b2c"
+    ]
+   ],
+   "pose": "Leaning far back on bent legs, boots dug in, he hauls the bladed kite down out of the rain hand over hand, right glove high on the taut line and left glove pulling at his chest. The yellow kite tugs just above him. His arms and abs strain, and his face is calm with a small, thrilled smile.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in rain, on the lightning roof: a round stone tower top, tall copper spikes, glass jars of blue sparks, a scorched star on the floor.",
+   "faces": [
+    "neutral: steady, reassuring look, goggles on the brow, rain on his cheeks",
+    "happy confident grin: broad, warm grin with a wild gleam in the grey eyes",
+    "serious angry: stern, level frown, jaw tight, gaze unblinking",
+    "shocked flustered comic: hair blown straight up, soot on his nose, eyes wide, mouth crooked"
+   ]
+  },
+  {
+   "id": "orc-man--ranged-unorthodox-6",
+   "name": "Omen-Top Smith",
+   "twist": "a solitary smith who forges iron war tops, asks one of them every noon whether the day is safe, and takes its answer over any man's",
+   "personality": "Quiet, unhurried and distrustful; he is at peace with fate and has no patience for company.",
+   "archetypes": [
+    "superstitious",
+    "lone wolf"
+   ],
+   "changed": "",
+   "face": "a heavy, brooding orc face with ash-grey-green skin, a broken flat nose, one tusk capped in iron, pale silver eyes under thick brows, a shaved scalp and a full rust-red beard bound with a verdigris ring",
+   "bodyText": "musclegut build: big muscles with a big round belly, huge smith's arms and a thick neck, ash-grey-green skin bare at the arms, speckled with old spark burns",
+   "heightCm": 188,
+   "clothes": "a sleeveless charcoal hide jerkin laced skintight up both sides, moulded to his chest and round belly; matching skintight charcoal hide breeches laced down the outer thighs; a rust-red cord wound many times round one forearm; a necklace of verdigris copper charms; low soft boots",
+   "clothingSubtype": "side-laced skintight hide",
+   "kit": "a fist-sized iron war top with a bladed rim, a rust-red throwing cord, two spare tops on the belt, copper luck charms",
+   "variant": "bladed war top",
+   "work": "Smithing: he files the rim of a glowing-edged top, then sets it on the anvil and checks its balance with one fingertip",
+   "palette": [
+    [
+     "charcoal",
+     "#33343a"
+    ],
+    [
+     "rust red",
+     "#a4492a"
+    ],
+    [
+     "verdigris",
+     "#5fa58c"
+    ]
+   ],
+   "pose": "Stretched out on his side, belly resting on the ground, he props his bearded cheek on his left fist. His right hand hovers open beside a bladed iron top balanced upright on its point, the red cord trailing loose from his fingers. His pale eyes are fixed on it, brows faintly raised, his heavy body completely at ease.",
+   "shape": "recline or lie",
+   "setting": "At noon, under a clear sky, in the tide cells: barnacled sea-cave arches, half-drowned iron gates, green water, seaweed on chains, a bronze bell. A dry rock ledge.",
+   "faces": [
+    "neutral: heavy-lidded, distant calm, silver eyes level",
+    "happy confident grin: rare slow grin, iron-capped tusk showing, one brow lifted",
+    "serious angry: cold glare from under lowered brows, beard jutting",
+    "shocked flustered comic: eyes bulging, a copper charm clutched up against his beard, teeth gritted"
+   ]
+  }
+ ],
+ "tokens": 8209,
+ "secs": 74
+}

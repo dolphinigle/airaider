@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 perches goat-like on a terrace wall, one claw splayed before his face, the other hand holding a half-eaten turnip (kneel or crouch) | 2 vaults a stone block with a bun in his teeth, kicking (leap) | 3 heaves a headless suit of armour over his hip, laughing (throw or toss) | 4 back-kicks through a shield, hands in prayer, looking back in terror (turn) | 5 props himself on a stone crown, tipping sand from his boot (lean) | 6 hauls stretching rice dough high out of a mortar, winking (overhead). No shape repeats and overhead is used once. Without scenery: a sulking dark lord, a greedy gambler, a joyful brawler, a frightened saint, a tired young knight, a flirting cook. Beasts new to this job: ibex, mongoose, orca, unicorn, golden eagle, red panda."
+ ],
+ "rows": [
+  {
+   "id": "elf-man--melee-natural-or-beast-1",
+   "name": "Turnip-Chewing Ibex Demon King",
+   "twist": "a miner who has crowned himself Demon King of the Ninth Abyss, whose dread horned form is plainly a mountain goat, and who complains for an hour at anyone who says so",
+   "personality": "Grandiose, crabby and long-winded; threatens doom over cold porridge, yet always notices first when a tunnel roof is unsafe.",
+   "archetypes": [
+    "chuunibyou villain",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a sharp, handsome elf face with ashen pale skin, long pointed ears, a narrow jaw, heavy dark brows set in a scowl, sulphur-yellow eyes and shaggy black hair to the collar",
+   "bodyText": "a hunk with broad shoulders, a hard defined chest and strong thighs; bare upper arms and a strip of bare chest show between the armour plates",
+   "heightCm": 179,
+   "clothes": "a blackened iron half-plate worn over bare skin, the breastplate open in a deep V at the chest, one jagged horn-ridged pauldron on the left shoulder, a ragged plum half-cloak, a plated war-belt, fitted black hide breeches and split-toed iron-shod boots",
+   "clothingSubtype": "self-styled dark lord's blackened half-plate on bare skin",
+   "kit": "a pair of black hoof-knuckled gauntlets with short hooked claws, a brow band with two swept-back ibex horns, a half-eaten turnip, a black ibex beast form",
+   "variant": "ibex form, hoof-knuckled gauntlets",
+   "work": "Mining: hooks his claws into a crack in the ore face; wrenches the loosened slab free with both arms",
+   "palette": [
+    [
+     "abyss black",
+     "#2a2630"
+    ],
+    [
+     "sulphur yellow",
+     "#d9c23a"
+    ],
+    [
+     "bruised plum",
+     "#6d2f5a"
+    ]
+   ],
+   "pose": "Crouched goat-like on the balls of both feet on a narrow ledge, knees wide and cloak hanging behind him, he splays his clawed left gauntlet grandly before his face. His right hand holds a half-eaten turnip near his mouth, one cheek bulging. He glares between his fingers, the great black ibex form crouched behind him in the same pose.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in the cold, in the cliff monastery: white and maroon walls clinging to a bare cliff, golden roof finials, brass prayer wheels, a narrow terrace wall.",
+   "faces": [
+    "chin raised, heavy brows low, a bored and haughty stare",
+    "a wide wicked grin with one eyebrow arched high",
+    "brows crushed together, teeth bared, yellow eyes blazing",
+    "mouth fallen open, cheeks red, ears drooping, brow band slipped crooked"
+   ]
+  },
+  {
+   "id": "elf-man--melee-natural-or-beast-2",
+   "name": "Bun-Wagering Mongoose Dealer",
+   "twist": "a gaming-house card painter who stakes his own breakfast that no enemy can touch him, and has never once had to hand it over",
+   "personality": "Quick, greedy and cheerful; cheats at cards, never at dodging, and growls if anyone reaches for his plate.",
+   "archetypes": [
+    "gambler",
+    "glutton"
+   ],
+   "changed": "",
+   "face": "a lively, foxy elf face with warm golden-tan skin, long pointed ears, a small scar through one eyebrow, bright amber eyes and tousled sandy hair tied in a short tail",
+   "bodyText": "a slender, wiry adult build with a narrow waist, long legs and lean corded forearms; the forearms and throat show",
+   "heightCm": 177,
+   "clothes": "a gaming-house dealer's livery: a neat bottle-green wool waistcoat with brass buttons, a cream linen shirt with sleeves rolled to the elbow and held by paprika-red ribbon garters, plain fitted cream breeches and soft brown ankle boots",
+   "clothingSubtype": "gaming-house dealer's plain livery",
+   "kit": "hooked bronze finger-claws on both hands, a flat belt case of painted cards, a steamed bun, a sandy mongoose beast form",
+   "variant": "mongoose form, hooked finger-claws",
+   "work": "Artistry: paints a tiny king on a blank card with a hair-fine brush; blows the gilding dust from its edge",
+   "palette": [
+    [
+     "bottle green",
+     "#2f5d44"
+    ],
+    [
+     "card cream",
+     "#efe4c8"
+    ],
+    [
+     "paprika red",
+     "#c2502a"
+    ]
+   ],
+   "pose": "Vaulting sideways through the air, his left clawed hand planted on a waist-high stone block, hips high and legs together, he drives both boots out in a kick. His right hand is flung back with bronze claws spread. A steamed bun is clamped in his grinning teeth. The sandy mongoose form springs behind him in the same arc.",
+   "shape": "leap",
+   "setting": "In the morning, in thin fog, in the stone-breaking yard: heaps of broken white limestone, sledgehammers in a rack, one uncut boulder taller than a house.",
+   "faces": [
+    "a sly half-smile, one eyebrow lifted, weighing the odds",
+    "a bright toothy grin, cheeks dimpled, amber eyes gleaming",
+    "eyes narrowed to slits, lip curled off his teeth",
+    "cheeks stuffed full of bun, eyes huge, crumbs on his chin"
+   ]
+  },
+  {
+   "id": "elf-man--melee-natural-or-beast-3",
+   "name": "Pod-Brother Orca Brewer",
+   "twist": "a wild northern-sea elf who calls the company his pod, drinks every new potion before his juniors may, and gives each of them one friendly punch a day",
+   "personality": "Loud, fearless and warm; laughs in every fight, ignores every rule, and gives surprisingly good advice afterwards.",
+   "archetypes": [
+    "wild barbarian",
+    "big brother"
+   ],
+   "changed": "",
+   "face": "a rugged, square-jawed elf face with wind-reddened fair skin, long pointed ears with bone rings, a broad nose broken once, pale grey eyes, an oval of white war paint by each eye and a thick mane of blue-black hair",
+   "bodyText": "a bara build with a huge chest, massive arms, thick thighs and sculpted abs; fully covered, every muscle filling out the close-fitting cloth",
+   "heightCm": 191,
+   "clothes": "a high-collared, long-sleeved storm-indigo wool jerkin laced tight up the front with bone toggles and moulded to the chest and abs, a bone-white fur mantle across the shoulders, a wide belt, close-fitted indigo wool breeches and fur-topped sea boots",
+   "clothingSubtype": "sea-barbarian's close-laced winter wools",
+   "kit": "heavy knuckle guards set with ivory orca teeth on both hands, three stoppered lime-green potion vials on the belt, a black and white orca beast form",
+   "variant": "orca form, tooth-set knuckle guards",
+   "work": "Alchemy: stirs a bubbling copper pot with a whale rib; swigs a ladleful and thumps his chest",
+   "palette": [
+    [
+     "storm indigo",
+     "#2b3350"
+    ],
+    [
+     "bone white",
+     "#e9e6dc"
+    ],
+    [
+     "potion lime",
+     "#a6c63a"
+    ]
+   ],
+   "pose": "Feet planted wide, back bent and hips twisted hard, he hurls a headless suit of rusted armour across his hip, both tooth-studded fists gripping its empty arm and belt, its legs swinging clear of the floor. His mane whips across his shoulder and his mouth is wide in a laugh. The orca form arches behind him in the same twist.",
+   "shape": "throw or toss",
+   "setting": "At night by lamplight, in the cold, in the homunculus crypt: upright rose crystal pods, silver roots at each base, wax-sealed jars, black flagstones.",
+   "faces": [
+    "an easy, crooked smile, head tipped, grey eyes steady",
+    "a huge open laugh showing strong teeth, eyes creased",
+    "jaw thrust forward, nose wrinkled in a snarl, eyes burning",
+    "cheeks puffed, skin tinged green, eyes watering from a foul potion"
+   ]
+  },
+  {
+   "id": "elf-man--melee-natural-or-beast-4",
+   "name": "Flinching Unicorn Pilgrim",
+   "twist": "a silver-haired pilgrim runner who is sure each day will be his last, and who blesses whatever startles him in the same instant that he kicks it off the road",
+   "personality": "Devout, gentle and permanently terrified; apologises while praying, and murmurs the odd bawdy blessing once he calms down.",
+   "archetypes": [
+    "nervous wreck",
+    "saint"
+   ],
+   "changed": "",
+   "face": "a gracious mature elf face with rosy ivory skin, long pointed ears, fine lines at the eyes, high cheekbones, short silver stubble, worried periwinkle eyes and long silver-white hair in a loose braid",
+   "bodyText": "a mature man's fit build, firm chest, long runner's thighs and a trim, slightly softened waist; chest, stomach, hips and legs bare",
+   "heightCm": 186,
+   "clothes": "a tiny milk-white linen loincloth knotted at both hips with gold cord, a narrow periwinkle silk scarf round the neck, a fine gold chain crossing the bare chest, white linen wraps on the forearms and knee-high gilded greaves with hoof-shaped heels",
+   "clothingSubtype": "pilgrim runner's scant holy wraps",
+   "kit": "gilded hoof-heeled greaves, a gold brow circlet with one short spiral horn, a white unicorn beast form",
+   "variant": "unicorn form, hoof-heeled greaves",
+   "work": "Athletics: leads the recruits' hill run with long, light strides; vaults a fallen log and flinches at a pigeon",
+   "palette": [
+    [
+     "milk white",
+     "#f4efe6"
+    ],
+    [
+     "halo gold",
+     "#d4a63c"
+    ],
+    [
+     "periwinkle",
+     "#8490d6"
+    ]
+   ],
+   "pose": "Seen from behind, balanced on his left leg with his torso tipped forward, he drives his right hoof-heel straight back through a splitting round wooden shield. Both palms are pressed together in prayer at his chest. He looks back over his shoulder with wide, frightened eyes, braid flying. The white unicorn form kicks back behind him in the same motion.",
+   "shape": "turn",
+   "setting": "At noon, in clear weather, at the sleeping saint: a giant reclining saint carved from a brown cliff, marigold garlands, moss-green feet, a narrow road. A splitting wooden shield.",
+   "faces": [
+    "a gentle, uneasy smile, brows tilted up in worry",
+    "a warm, radiant grin with a sly glint in the eyes",
+    "brows drawn, lips pressed thin, a trembling but resolute glare",
+    "eyes round as coins, mouth a wobbling line, braid standing on end"
+   ]
+  },
+  {
+   "id": "elf-man--melee-natural-or-beast-5",
+   "name": "Ballad-Testing Eagle Knight",
+   "twist": "a newly sworn knight who performs every deed in the old ballads himself to learn whether it can be done, then writes in the margin 'true, but bring water'",
+   "personality": "Noble, eager and literal-minded; would shield a stranger without a thought, and never admits that his feet hurt.",
+   "archetypes": [
+    "knight in shining armor",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a fresh, open young adult elf face with sun-bronzed skin, long pointed ears, a strong straight nose, a dusting of freckles, clear sky-blue eyes and short windblown chestnut hair",
+   "bodyText": "a tall hunk with wide shoulders, a full sculpted chest, defined abs and powerful thighs; the whole torso and one arm bare and lightly sweating",
+   "heightCm": 193,
+   "clothes": "a bare chest crossed by one tawny hide strap, a single feather-engraved brass pauldron on the right shoulder holding a short sky-blue cape down the back, low-slung fitted ivory breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and tall tawny riding boots",
+   "clothingSubtype": "bare-chested young knight-errant",
+   "kit": "a brass eagle-talon gauntlet on the right hand, a small ballad book buckled to the hip, a golden eagle beast form",
+   "variant": "golden eagle form, talon gauntlet",
+   "work": "Lore: unrolls a faded ballad across his knees; scribbles a correction in the margin with a feather quill",
+   "palette": [
+    [
+     "sky blue",
+     "#5fa6cf"
+    ],
+    [
+     "tawny hide",
+     "#8a5a33"
+    ],
+    [
+     "ivory",
+     "#f1ead6"
+    ]
+   ],
+   "pose": "Standing on his booted left leg, his weight propped on his right arm, the brass talons hooked over a carved stone crown, he tips his empty right boot upside down in his left hand. A long stream of sand pours out of it. His bare right foot hovers, toes curled, and he smiles sheepishly. The golden eagle form leans behind him with one foot lifted.",
+   "shape": "lean",
+   "setting": "In the afternoon, in thin mist, in the singing dunes: knife-edged golden dunes, windblown sand plumes, a camel skeleton, a half-buried stone head with a crown.",
+   "faces": [
+    "an honest, attentive look, chin up, lips slightly parted",
+    "a broad, proud grin, freckled cheeks lifted, eyes shining",
+    "brows low, jaw set, a fierce and steady stare",
+    "face scarlet to the ear tips, eyebrows high, sand in his hair"
+   ]
+  },
+  {
+   "id": "elf-man--melee-natural-or-beast-6",
+   "name": "Winking Red-Panda Rice Pounder",
+   "twist": "a company cook who names each batch of rice cakes after whoever he made blush that morning, and truly adores every one of them",
+   "personality": "Sunny, affectionate and shameless; hugs first, winks second, and is delighted when anyone flirts back.",
+   "archetypes": [
+    "deredere",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a broad, friendly, handsome elf face with warm honey-brown skin, long pointed ears with jade studs, full cheeks, a short russet beard, laughing green eyes and thick russet hair in a topknot",
+   "bodyText": "a musclegut build, big muscles with a big round belly, heavy arms and thick thighs; bare arms, with chest and belly straining against the skintight top",
+   "heightCm": 189,
+   "clothes": "a skintight sleeveless russet wrapped-cloth top laced at the sides and stretched over the chest and round belly, a jade cord round the neck, skintight black-brown laced hide breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, striped russet calf wraps and straw sandals",
+   "clothingSubtype": "field cook's skintight wraps and laced hide",
+   "kit": "black-brown padded paw bracers with short curved claws that leave the fingers free, a lump of sticky white rice dough, a russet red panda beast form with a ringed tail",
+   "variant": "red panda form, clawed paw bracers",
+   "work": "Cooking: hauls sticky rice dough up out of the mortar; slaps it down and folds it with wet hands",
+   "palette": [
+    [
+     "panda russet",
+     "#a8401f"
+    ],
+    [
+     "bark black",
+     "#33211c"
+    ],
+    [
+     "seedling jade",
+     "#62b08a"
+    ]
+   ],
+   "pose": "Feet planted wide, belly forward and back arched, he heaves a thick mass of white rice dough high above his head in both hands, a long sticky rope of it stretching down into a wooden mortar before his knees. Rain runs down his flexed arms. He winks with a delighted grin. The red panda form rears behind him, both paws raised.",
+   "shape": "overhead",
+   "setting": "At dusk, in a rainstorm, on the rice terraces: curving flooded terraces, narrow mud banks, bright green seedlings, a bamboo water hammer. A knee-high wooden mortar.",
+   "faces": [
+    "a soft, fond smile, green eyes warm and half-lidded",
+    "a beaming grin with one eye winking, cheeks round",
+    "beard bristling, brows knotted, lips tight in a hard scowl",
+    "blushing to the ear tips, mouth agape, rice dough stuck to his nose"
+   ]
+  }
+ ],
+ "tokens": 11113,
+ "secs": 100
+}

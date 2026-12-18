@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--leadership-1",
+   "name": "Nordic Salted-Shield Berserk Captain",
+   "twist": "a warband captain who chews his shield rim to splinters in every red frenzy, salts it beforehand so that it at least tastes of something, and tells his frightened recruits it is the best supper the company serves",
+   "personality": "A tireless clown with a terrible pun for every wound; goes silent and red-eyed in a fight, and jokes hardest the night before one.",
+   "archetypes": [
+    "joker",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair wind-reddened skin, a broad straight nose once broken, pale blue eyes with deep laughter lines, a chipped front tooth, honey-blond hair in a loose topknot and a short beard in two small braids",
+   "bodyText": "hunk build, broad square shoulders, full firm chest, thick arms and a trim hard waist; fair skin with light blond chest hair showing at the open mail collar, bare upper arms",
+   "heightCm": 181,
+   "clothes": "a sleeveless waist-length shirt of dark riveted ring mail, split open at the collar over the bare chest, a single iron shoulder plate with a shaggy brown bear-fur trim on the left side, splinted iron forearm guards, a wide oxblood hide belt, fitted dark wool breeches, iron-strapped greaves over fur-topped boots",
+   "clothingSubtype": "one-shouldered berserker mail",
+   "kit": "a round linden-wood shield painted oxblood, its rim ragged with bite marks; a small hide salt pouch on the belt; a bearded hand axe in a belt loop",
+   "variant": "bite-marked round shield",
+   "work": "warband captain: walks the line thumping each recruit's shield straight; sprinkles salt along his own rim and pulls a face to make them laugh",
+   "palette": [
+    [
+     "oxblood",
+     "#6e1f22"
+    ],
+    [
+     "dark ring iron",
+     "#4a4e55"
+    ],
+    [
+     "honey amber",
+     "#d19a3c"
+    ]
+   ],
+   "pose": "Sprawled on his back against a slope, one knee bent up and the other leg stretched long, he props the round shield upright on his hard stomach with his left hand. His right hand pinches white salt onto the bitten rim, fingers high like a cook's, head raised toward the viewer with a wicked chip-toothed grin.",
+   "shape": "recline or lie",
+   "setting": "At night by lamplight, in clear cold, on the salt wharf: tall white salt pyramids, a long grey quay, glittering crusts on ropes and posts, flat black barges.",
+   "faces": [
+    "easy half-smile, one brow up, a joke clearly waiting, eyes on the viewer",
+    "huge chip-toothed grin, laughter lines deep, chin tipped up, eyes on the viewer",
+    "jaw clenched and teeth bared, reddened eyes wide and fixed on the viewer, brow low",
+    "mouth hanging open, brows shot up, salt stuck in his beard, cheeks pink, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "northerner-man--leadership-2",
+   "name": "Nordic Three-Bowl Ambush Teacher",
+   "twist": "a scout captain who once lost a whole squad to an ambush he had laughed off, and now teaches every recruit to spot a trap with three bowls and a hidden bell, cheating outrageously until they learn to catch him at it",
+   "personality": "Sly, twinkling and impossible to beat fairly; gives his own supper to anyone who catches him cheating, and goes quiet when somebody asks why he teaches it.",
+   "archetypes": [
+    "trickster",
+    "penitent"
+   ],
+   "changed": "",
+   "face": "a Nordic face, ruddy fair skin thick with freckles, a wide blunt nose, heavy-lidded sea-green eyes, round strong cheekbones, swept-back copper-red hair and a full, neatly combed copper beard",
+   "bodyText": "bear build, massive rounded shoulders, a deep heavy chest, huge arms and a solid thick belly filling the snug jacket; freckled fair skin with light copper hair on the bared forearms",
+   "heightCm": 190,
+   "clothes": "a close-fitting quilted teal jacket in catfolk style, fastened on the slant with knotted cord loops and hugging his chest and belly, sleeves pushed up to the elbows, a broad striped marigold sash wound tight at the waist, snug plum wool trousers bound at the calf with cord, soft split-toed boots",
+   "clothingSubtype": "catfolk quilted street-player's jacket",
+   "kit": "three hammered bronze bowls and one small round brass bell; a cord bracelet with seven plain wooden beads on the left wrist",
+   "variant": "three bronze trick bowls",
+   "work": "scout captain: slides three bowls round each other while the recruits watch his hands; lifts one to show nothing beneath it",
+   "palette": [
+    [
+     "deep teal",
+     "#1f6a6d"
+    ],
+    [
+     "marigold",
+     "#e0992b"
+    ],
+    [
+     "plum",
+     "#5b2f4f"
+    ]
+   ],
+   "pose": "Squatting low with his knees spread wide and his great weight forward on the balls of his feet, he shuffles upturned bronze bowls on the floor, thick forearms crossed, each hand cupping one bowl, a third bowl between his boots. A brass bell peeks from his left sleeve cuff. He looks up from under his brows, smirking.",
+   "shape": "kneel or crouch",
+   "setting": "In the afternoon, in dry cold, in the clay tablet hall: stepped mud-brick walls, small baked tablets in square niches, two bearded winged bulls, flat bowls of burning oil.",
+   "faces": [
+    "mild innocent look, heavy lids, the smallest curl at one corner of the mouth, eyes on the viewer",
+    "broad sly grin through the copper beard, one eye narrowed, head tilted, eyes on the viewer",
+    "beard bristling, brows drawn hard together, mouth a flat angry line, eyes locked on the viewer",
+    "caught out, eyes round, freckled cheeks scarlet, lips pushed into a guilty O, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "northerner-man--leadership-3",
+   "name": "Slavic Back-Door Farewell Captain",
+   "twist": "a contract captain who finishes every command to the letter and slips away barefoot before breakfast on the last day, because if one soldier thanks him he will turn scarlet and forget how to speak",
+   "personality": "Exact, calm and dependable in any crisis; hopeless at one kind word, and secretly keeps every farewell gift he was ever given.",
+   "archetypes": [
+    "hajidere",
+    "consummate professional"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair clear skin flushed pink across the cheeks and ears, high flat cheekbones, a straight narrow nose, grey almond-shaped eyes, a clean-shaven square jaw, ash-brown hair cut short at the sides with a neat side parting",
+   "bodyText": "bara build, enormous sculpted chest and shoulders, thick arms, a narrow waist with sharply cut abs showing through the thin cloth, powerful thighs; smooth fair skin with no body hair, bare arms and bare feet",
+   "heightCm": 186,
+   "clothes": "a sleeveless high-necked elven shirt of thin celadon silk, stretched skintight over chest and abs and laced up both open sides with silver cord, bare skin showing through the lacing, skintight dove-grey doeskin breeches stitched with a silver vine down each thigh, a slim silver belt, bare feet",
+   "clothingSubtype": "elven side-laced officer's silks",
+   "kit": "a pair of tall grey riding boots; a wreath of blue cornflowers; a slim leaf-embossed muster book tucked in the back of the belt",
+   "variant": "leaf-embossed muster book",
+   "work": "contract captain: runs a finger down the muster book and nods each soldier into place; snaps the book shut at the exact count",
+   "palette": [
+    [
+     "celadon",
+     "#a9cbb0"
+    ],
+    [
+     "dove grey",
+     "#8c9199"
+    ],
+    [
+     "cornflower blue",
+     "#4b6fc9"
+    ]
+   ],
+   "pose": "Frozen on tiptoe in mid-sneak, seen from behind at three-quarters, his huge back twisting as he looks round over his shoulder at the viewer, scarlet to the ears. His left hand dangles the pair of riding boots by their tops; his right clutches the cornflower wreath against his hip, badly hidden.",
+   "shape": "turn",
+   "setting": "In the morning, under a clear sky, outside the turf inn: a grass roof with a grazing goat, round yellow windows, benches of cut sod, a crooked chimney.",
+   "faces": [
+    "composed and exact, lips level, a faint pink on the cheekbones, eyes on the viewer",
+    "small proud grin that has slipped out, ears pink, chin lifted, eyes on the viewer",
+    "cold hard stare, jaw set, brows straight and low, eyes on the viewer",
+    "scarlet to the ears, mouth opening on no words, brows high, eyes wide on the viewer"
+   ]
+  },
+  {
+   "id": "northerner-man--leadership-4",
+   "name": "Slavic Lemon-Grove Battle Orator",
+   "twist": "a company commander who rehearses his thundering battle speeches to potted lemon trees, with a sip of lemon brandy for every line he likes, and who on the day pours out the glass, drops the speech and simply gets everybody home",
+   "personality": "Grand, tipsy and in love with his own voice, with a wink for the whole front row; stone sober the instant one of his own is in danger.",
+   "archetypes": [
+    "showman",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a Slavic face, warm fair skin with a brandy glow over the nose, a long elegant hooked nose, bright hazel eyes under thick arched brows, a wide mobile mouth, a cleft chin, dark chestnut curls falling to the collar and a thin curled moustache",
+   "bodyText": "hunk build, tall and broad-shouldered with a strong chest, solid arms and a lean waist under loose cloth; fair smooth skin with no body hair, showing at the throat and hands",
+   "heightCm": 190,
+   "clothes": "a plain elven coat of undyed cream linen, knee-length and loose, with a tall soft collar and wide falling sleeves, worn open over a simple violet wool tunic belted with a plain cord, loose moss-brown trousers tucked into soft folded boots",
+   "clothingSubtype": "plain elven linen day coat",
+   "kit": "a long parchment speech scroll on a wooden roller; a small stemmed glass of yellow lemon brandy",
+   "variant": "battle-speech scroll",
+   "work": "company commander: sweeps the scroll wide on the great line; holds the silence with one raised brow before the next",
+   "palette": [
+    [
+     "cream linen",
+     "#e9dfc4"
+    ],
+    [
+     "soft violet",
+     "#7a5aa0"
+    ],
+    [
+     "lemon yellow",
+     "#f0cf3a"
+    ]
+   ],
+   "pose": "Chest thrown out and one boot planted high on an upturned pot, he strikes a hero's stance, his right arm flung wide with the half-unrolled speech scroll trailing from his fist. His left hand holds the little glass of lemon brandy level at his breastbone. Head high, mouth open in a ringing line, cheeks glowing, he plays straight to the viewer.",
+   "shape": "power stance",
+   "setting": "At noon, under a clear sky, in the glasshouse garden: small green-tinted panes, lemon trees in terracotta pots, purple nightshade on lead frames, cracked watering jars.",
+   "faces": [
+    "gracious stage smile, one arched brow raised, nose faintly pink, eyes on the viewer",
+    "dazzling grin under the curled moustache, head thrown slightly back, eyes shining at the viewer",
+    "suddenly sober, smile gone, brows low, lips pressed hard, eyes burning at the viewer",
+    "forgotten his line, mouth agape, moustache crooked, brows up in his curls, eyes on the viewer"
+   ]
+  },
+  {
+   "id": "northerner-man--leadership-5",
+   "name": "Slavic Own-Gate Vanguard Captain",
+   "twist": "a vanguard captain who once slept behind a bribed gatekeeper's gate, and now lugs his own oak gate from camp to camp, sets it up himself every night, and complains that whoever offers to help is after the latch",
+   "personality": "Sour, suspicious and never pleased; checks each knot twice, sniffs every gift, and has not lost one sleeping soldier since.",
+   "archetypes": [
+    "sourpuss",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a Slavic face, pale skin with shadowed eyes, broad heavy cheekbones, a short strong nose, narrow dark brown eyes, a deep crease between thick black brows, black hair shaved at the sides with a long forelock, heavy black stubble",
+   "bodyText": "bara build, gigantic sculpted chest, boulder shoulders, veined arms and hard-cut abs, thick thighs; pale bare skin with dark hair across the chest and down the middle of the abs",
+   "heightCm": 183,
+   "clothes": "a cropped crimson catfolk vest with black cord edging, hanging wide open over the bare chest and abs, a wide black cord choker with one small brass bell, low-slung loose saffron trousers slashed open along both thighs and gathered at the ankle, a knotted black hip cord, wrapped forearms, strapped sandals",
+   "clothingSubtype": "open-vested catfolk caravan guard",
+   "kit": "a chest-high oak gate leaf banded with black iron, with a heavy ring latch; an iron gate key on the hip cord",
+   "variant": "portable oak gate",
+   "work": "vanguard captain: heaves the gate upright across the camp's way in; rattles the latch twice and scowls at whoever is watching",
+   "palette": [
+    [
+     "crimson",
+     "#b3202c"
+    ],
+    [
+     "saffron",
+     "#e8a21f"
+    ],
+    [
+     "weathered oak",
+     "#7b5a3a"
+    ]
+   ],
+   "pose": "Knees bent and back straining, he heaves the chest-high oak gate along on its edge beside him, right arm hooked over its top bar, left hand gripping a lower crossbar, biceps and abs standing out hard. His open vest swings off one shoulder, sweat shines on his chest, and he glowers at the viewer with his lip curled.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in thin fog, on the bridge approach: a broad stone bridge, worn milestones, an empty road climbing beyond it.",
+   "faces": [
+    "sour flat stare, one corner of the mouth pulled down, deep crease between the brows, eyes on the viewer",
+    "grudging crooked grin, one brow raised as if proved right, eyes narrowed at the viewer",
+    "teeth bared in a snarl, black brows crushed together, neck tight, eyes fixed on the viewer",
+    "eyes bulging at the viewer, forelock fallen across his nose, mouth twisted, cheeks blotched red"
+   ]
+  }
+ ],
+ "tokens": 8983,
+ "secs": 84
+}

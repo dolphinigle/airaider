@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--single-weapon-1",
+   "name": "Painted-Bunting One-Sword Scabbard Splurger",
+   "twist": "a roaring tavern brawler and company tailor who spends every payday on one more gorgeous scabbard, owns forty-one of them and no bed, and has only ever had the one battered sword to put in them",
+   "personality": "loud, generous, always broke, delighted by anything shiny and by anyone willing to wrestle him for it",
+   "archetypes": [
+    "spendthrift",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a broad, handsome dragon face with a cobalt-blue snout and brow, a bright scarlet throat, lime-green scales behind the jaw, short swept-back ivory horns, warm amber eyes and a big toothy grin, no hair",
+   "bodyText": "hunk build: broad shoulders, full chest, narrow waist and strong thighs, every line showing through close-fitted cloth; cobalt head and arms, lime-green back and tail, scarlet-scaled chest hidden but for the throat",
+   "heightCm": 186,
+   "clothes": "a snugly tailored plum quilted doublet buttoned to the collar, its tight sleeves pieced from bright brocade scraps, close-fitted mustard wool hose, a wide belt, and soft cuffed ankle boots; only head, hands and tail show",
+   "clothingSubtype": "patchwork dandy's fitted doublet and hose",
+   "kit": "one notched plain baselard sword with an I-shaped wooden hilt; eight gaudy scabbards in velvet, enamel and tasselled silk slung in a fan from belt and back; an empty purse; a round black loaf",
+   "variant": "I-hilted baselard",
+   "work": "Tailoring: pins a doublet tight across a chest, then bites off the thread with his fangs",
+   "palette": [
+    [
+     "bunting cobalt",
+     "#2f4fc4"
+    ],
+    [
+     "throat scarlet",
+     "#d8362a"
+    ],
+    [
+     "finch lime",
+     "#a6d22e"
+    ]
+   ],
+   "pose": "Standing with feet apart and hips cocked, he slides the notched old sword halfway into a new crimson velvet scabbard, right hand on the wooden hilt, left hand holding the scabbard out at chest height. Other scabbards fan out behind his hips like tail feathers, the black loaf sits in the curl of his tail, and he laughs with open delight.",
+   "shape": "draw or aim",
+   "setting": "In the afternoon, in clear weather, at the bread wall: tall cracked ochre plaster, one small barred hatch, black loaves on a wooden chute, crows' nests along the top.",
+   "faces": [
+    "easy half-smile, amber eyes bright, chin up",
+    "huge toothy grin, cheeks bunched, eyes sparkling",
+    "brows slammed down, fangs bared, nostrils flared",
+    "jaw dropped, eyes round, scarlet throat puffed out in dismay"
+   ]
+  },
+  {
+   "id": "dragonkin-man--single-weapon-2",
+   "name": "Nuthatch-Masked Own-Breeches Mender",
+   "twist": "a company smith who cuts every patch for other people's gear out of his own clothes, tells each owner exactly how stupidly he broke it, and is now down to his last half a pair of breeches",
+   "personality": "steady as an anvil, brutally honest, never late, baffled that anyone calls it kindness",
+   "archetypes": [
+    "blunt",
+    "the reliable one"
+   ],
+   "changed": "",
+   "face": "a heavy-jawed dragon face with slate-blue scales, a black stripe like a mask running through both eyes, an apricot chin and throat, thick blunt curled horns, level pale-gold eyes and a flat, unimpressed mouth, no hair",
+   "bodyText": "musclegut build: massive arms and chest over a big round solid belly; slate-blue scales with a glowing apricot chest and belly, bared from collar to waist, one thick thigh showing through the holes",
+   "heightCm": 182,
+   "clothes": "the rags of a sleeveless charcoal work shirt, open and hanging from both shoulders off a bare chest and belly, sturdy rust-brown breeches with neat square holes cut from thighs and knees, a rope belt, bare clawed feet",
+   "clothingSubtype": "ragged smith, patches cut away",
+   "kit": "a longsword snapped to half its length and reground to a square chisel end, its grip bound in cord; a small riveting hammer and a pouch of brass buckles on the belt",
+   "variant": "snapped chisel-tipped sword",
+   "work": "Smithing: rivets a brass buckle onto a strap, then tugs it hard to test the hold",
+   "palette": [
+    [
+     "nuthatch slate",
+     "#5f7f9f"
+    ],
+    [
+     "belly apricot",
+     "#e9a15c"
+    ],
+    [
+     "mask black",
+     "#22201f"
+    ]
+   ],
+   "pose": "Sitting astride a half-stitched saddle as if on a horse, belly forward and bare feet flat on the boards, he slices a neat square out of his own breeches at the thigh. His right hand guides the short chisel-ended blade, his left pulls the cloth taut. He looks up from under his brows with a flat, unimpressed stare.",
+   "shape": "sit",
+   "setting": "At night by lamp, with fog at the small window, in the saddler's loft: an attic draped with oxblood harness, boots hanging in pairs, saddles on humps, beeswax cakes.",
+   "faces": [
+    "flat level stare, mouth a straight line",
+    "one-sided confident grin with a single fang showing",
+    "black-striped brows lowered, jaw set, teeth clenched",
+    "eyes popped wide, mouth crooked, apricot cheeks flushed darker"
+   ]
+  },
+  {
+   "id": "dragonkin-man--single-weapon-3",
+   "name": "Fig-Split Sheathed-Sword Word Saver",
+   "twist": "a loremaster who saves his words like coppers and his sword's edge like gold, so he beats raiders with the blade still in its scabbard, says nothing to anyone all year, and spends the whole hoard of talk in one night on a friend",
+   "personality": "painfully shy, tight-fisted, gentle, and impossible to stop once he trusts you",
+   "archetypes": [
+    "miser",
+    "dandere"
+   ],
+   "changed": "",
+   "face": "a round-cheeked dragon face with deep fig-purple scales splitting to rosy pink along the jaw and throat, small pale-green horns, long drooping ear-fins and large shy green eyes that peer up from a lowered brow, no hair",
+   "bodyText": "musclegut build: huge rounded shoulders and thick arms over a big smooth round belly; fig-purple scales with a rosy-pink chest and belly, almost all of him bare",
+   "heightCm": 193,
+   "clothes": "a narrow moss-green breechclout tied on a knotted cord, a single strap of small carved bone beads across the bare chest, twine-mended sandals, one plain cloth band round the left upper arm; chest, belly, hips and thighs bare",
+   "clothingSubtype": "thrifty desert scholar's breechclout",
+   "kit": "a straight wide-bladed firangi sword tied shut in its battered wooden scabbard with three windings of cord; a coin pouch sewn closed; a small blank wax tablet on the belt",
+   "variant": "tied-shut sheathed firangi",
+   "work": "Lore: presses wax over a carved stone to copy it, then smooths the old wax flat to use again",
+   "palette": [
+    [
+     "fig purple",
+     "#4a2a55"
+    ],
+    [
+     "split-fig pink",
+     "#e0707f"
+    ],
+    [
+     "moss green",
+     "#8fa04a"
+    ]
+   ],
+   "pose": "Knees bent and belly turning with the blow, he sweeps the sheathed sword level in his right fist, the corded scabbard snapping a spear shaft in two at waist height. His left hand is raised to hide half his blushing snout, one wide green eye peeking between the spread claws. His heavy tail swings out behind for balance.",
+   "shape": "side swing",
+   "setting": "At dusk, in ashfall, among the noon nose stones: a canyon bend, tall scent stacks, dark hanging plaits, ringed sandstone guideposts, square ochre hide panels. A spear shaft breaks.",
+   "faces": [
+    "chin tucked, green eyes peering up shyly, lips pressed shut",
+    "sudden broad warm grin, cheeks round and pink",
+    "brows knotted, lips curled back from clenched fangs",
+    "eyes enormous, mouth a wobbling line, whole snout flushed"
+   ]
+  },
+  {
+   "id": "dragonkin-man--single-weapon-4",
+   "name": "Bee-Eater Two-Sided Ivory Flatterer",
+   "twist": "a scrimshaw carver who gives each rival an ivory medallion with a loving portrait on the front, and lets him find the cruel caricature on the back only once the sword is already through his shield",
+   "personality": "warm, attentive, beautifully mannered, and without one drop of mercy",
+   "archetypes": [
+    "two-faced",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a sleek, handsome dragon face with turquoise scales, a brilliant yellow throat, a dark line through narrow crimson eyes, long backswept black horns, a chestnut mane combed back to the shoulders and a charming closed-lip smile",
+   "bodyText": "bara build: huge sculpted chest, boulder shoulders, hard sculpted abs and massive thighs; turquoise scales with a yellow throat and upper chest, the muscle standing out under skintight hide",
+   "heightCm": 191,
+   "clothes": "a sleeveless dark chestnut hide jerkin laced skintight down both sides and cut low at the chest, matching skintight laced breeches, cream cloth wound tightly round both forearms, knee-high boots with ivory toggles",
+   "clothingSubtype": "laced-hide gentleman corsair",
+   "kit": "a long spiral narwhal-tusk sword with a silver shell guard; a palm-sized round ivory medallion on a ribbon, carved with a smiling portrait",
+   "variant": "spiral narwhal-tusk sword",
+   "work": "Crafting: scratches a fine line into ivory, then rubs soot into the cut with his thumb",
+   "palette": [
+    [
+     "bee-eater turquoise",
+     "#1fa7a8"
+    ],
+    [
+     "throat yellow",
+     "#f6c92f"
+    ],
+    [
+     "mane chestnut",
+     "#7e3420"
+    ]
+   ],
+   "pose": "In a long elegant lunge, front knee deep and back leg stretched straight, he drives the spiral tusk sword through the centre of a round wooden shield with his right hand. His left hand holds out the ivory medallion on its ribbon, palm up like a courtly gift. His mane streams back and he smiles with perfect warmth.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in ashfall, at the stranded scrimshaw pans: ivory rib minarets, rimmed salt pans, a shipwreck's hull with turquoise painted strips. One pierced round shield.",
+   "faces": [
+    "gentle closed-lip smile, crimson eyes half-lidded and attentive",
+    "dazzling confident grin, head tilted, one brow raised",
+    "smile gone, eyes cold slits, lip curled off one fang",
+    "mane fallen over one eye, mouth open, yellow throat flushed orange"
+   ]
+  },
+  {
+   "id": "dragonkin-man--single-weapon-5",
+   "name": "Ermine-Flecked Wall-Breaking Highness",
+   "twist": "a tunnel-master who believes no lesser hand is worthy of hard work, so he does the whole company's digging himself without one day off, breaks fortress walls alone, and permits his comrades the honour of following him through",
+   "personality": "tireless, immaculate, insufferably grand, sincerely offended by an idle minute",
+   "archetypes": [
+    "workaholic",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a proud, fine-boned dragon face with white scales flecked in small black marks like ermine, a straight narrow snout held high, tall gold-capped horns curving up like a crown, cool violet eyes and a small superior smile, no hair",
+   "bodyText": "hunk build: broad square shoulders, deep chest, trim waist and powerful legs in fitted plate; white black-flecked scales showing at head, upper arms and tail, with a pale gold throat",
+   "heightCm": 187,
+   "clothes": "gilded half-plate: a fluted breastplate shaped to the chest, one large layered shoulder guard on the left, plate gauntlets and greaves, over a fitted royal-purple arming coat cut at the hip and purple breeches, bare upper arms",
+   "clothingSubtype": "regal one-shouldered gilded half-plate",
+   "kit": "a heavy one-handed mace with a four-sided iron head faced in blunt pyramids, on a purple-wrapped haft; an iron rock wedge and an unlit brass miner's lamp on the belt",
+   "variant": "pyramid-faced breaching mace",
+   "work": "Mining: drives an iron wedge into a seam, then levers the split rock loose with his shoulder",
+   "palette": [
+    [
+     "ermine white",
+     "#f2eee4"
+    ],
+    [
+     "gilt gold",
+     "#c9982e"
+    ],
+    [
+     "royal purple",
+     "#5b2a8c"
+    ]
+   ],
+   "pose": "Caught in one long unhurried stride toward the viewer, front boot landing on a fallen shield, he walks through the hole he has just broken. His right hand trails the pyramid-faced mace low at his side, his left pushes a cracked shield aside with two fingers. Splinters hang round his shoulders; his chin is high, his smile faintly bored.",
+   "shape": "walk or stride",
+   "setting": "At noon, in rain, at the shield wall: a round wall of overlapping red, yellow and blue painted shields, a narrow ice ditch, grey sleds. One jagged breach in the shields.",
+   "faces": [
+    "chin raised, violet eyes cool, the faintest superior smile",
+    "radiant self-satisfied grin, fangs gleaming, brows lifted",
+    "glaring down his snout, jaw tight, nostrils flared",
+    "composure cracked, eyes wide, mouth agape, pale cheeks pink"
+   ]
+  },
+  {
+   "id": "dragonkin-man--single-weapon-6",
+   "name": "Starling-Speckled Love-Letter Shelterer",
+   "twist": "a captain who has charmed half the province, answers every love letter with the single word 'no', and gives up his own coat in any storm so that not one of those letters ever gets wet",
+   "personality": "smooth, unreadable, devastating in four words or fewer, tender only where nobody is looking",
+   "archetypes": [
+    "casanova",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a long, elegant dragon face with glossy green-black scales scattered with cream speckles, a strong jaw, slim swept-back horns, calm heavy-lidded lilac eyes, a still mouth and a long silver-lilac mane falling wet over one shoulder",
+   "bodyText": "bara build: enormous shoulders, thick sculpted chest and abs and heavy arms, outlined where wet linen clings; green-black speckled scales with a cream chest, covered to the collar",
+   "heightCm": 198,
+   "clothes": "a plain cream linen shirt with long sleeves, rain-soaked and clinging, a simple buttoned dark-teal wool waistcoat, plain brown wool breeches and worn tall riding boots; his heavy grey greatcoat is off",
+   "clothingSubtype": "plain off-duty captain's shirt and waistcoat",
+   "kit": "a slim straight riding sword with a heart-shaped steel pommel; a heavy grey wool greatcoat; a ribbon-tied bundle of blank folded letters with red wax seals",
+   "variant": "heart-pommelled riding sword",
+   "work": "Leadership: straightens a soldier's collar without a word, then points him to his place with two fingers",
+   "palette": [
+    [
+     "starling green-black",
+     "#1f4a44"
+    ],
+    [
+     "speckle cream",
+     "#eadfc2"
+    ],
+    [
+     "mane lilac",
+     "#b7a9d6"
+    ]
+   ],
+   "pose": "Stretched on his side on the wet ground, propped on his left elbow, he lies beside a little tent made from his own greatcoat draped over the heart-shaped pommel of his upright sword. His right hand holds the coat's hem down snugly over a ribbon-tied bundle of letters. Rain runs off his mane, and his face stays perfectly calm.",
+   "shape": "recline or lie",
+   "setting": "At dawn, in a storm, at the tanning racks: a windy ridge of striped and spotted hides laced in square frames, one enormous wyvern wing pegged out against the sky.",
+   "faces": [
+    "heavy-lidded calm gaze, mouth perfectly still",
+    "slow, assured grin at one corner, a single fang showing",
+    "lilac eyes narrowed to ice, jaw hard, mane across his brow",
+    "eyes suddenly wide, lips parted, cream speckles flushed pink"
+   ]
+  }
+ ],
+ "tokens": 11592,
+ "secs": 108
+}

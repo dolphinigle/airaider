@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 rapier beauty posing as the statue on an empty sea plinth (power stance); 2 boastful smith cutting a spear in half while already leaning towards the way out (side swing); 3 lanky flirt lugging the too-short bench she just built, axe in hand (haul carry or drag); 4 hussar in mid-air slicing a market melon (leap); 5 silent handler lying in a web hammock with her pet spider (recline or lie); 6 serene tailor-zealot ripping her broadsword from its scabbard (draw or aim). No shape repeats. Lean, thrust, walk, sit and kneel are avoided; power stance, haul and draw are among the table's rarer shapes. With the scenery hidden: a vain pose, a bluffer's cut, a flirt with furniture, a melon duel, a spider's bed, a calm quick-draw."
+ ],
+ "rows": [
+  {
+   "id": "orc-woman--single-weapon-1",
+   "name": "Empty-Plinth Rapier Beauty",
+   "twist": "a glamorous ruin-climber who claims the empty plinth at the top of every deadly climb, poses on it as its new statue, and sweetly dares her rivals to come up and take it from her",
+   "personality": "Fearless, vain and wickedly charming; bored by safety, generous to admirers, merciless to anyone who copies her.",
+   "archetypes": [
+    "thrill-seeker",
+    "queen bee"
+   ],
+   "changed": "",
+   "face": "a striking orc face with smooth jade-green skin, high cheekbones, a small beauty mark under the left eye, short polished tusks, full coral lips, amber eyes, and glossy black hair swept into a high wind-blown tail",
+   "bodyText": "curvy orc build with a full bust, narrow waist and round hips, strong climber's thighs, jade-green skin showing at the shoulders, cleavage and outer thighs",
+   "heightCm": 172,
+   "clothes": "a sea-green laced hide corset-bodice fitted tight to the waist with a deep cleavage cut, matching skintight hide breeches laced open down both outer thighs, long pearl-white fingerless gloves, a coral silk scarf knotted at the hip, soft knee-high climbing boots",
+   "clothingSubtype": "laced-hide ruin climber with a duellist's glamour",
+   "kit": "a slender cup-hilted rapier with a pearl-set pommel, an empty scabbard on a narrow belt, a coil of thin climbing rope at the hip",
+   "variant": "cup-hilted rapier",
+   "work": "Artistry: sculpts plaster statues of herself for the towns she passes; smooths wet plaster over a cheek with her thumb, then steps back and tilts her own chin to match it",
+   "palette": [
+    [
+     "sea green",
+     "#1f8a7a"
+    ],
+    [
+     "pearl white",
+     "#ece6d8"
+    ],
+    [
+     "coral",
+     "#e8705a"
+    ]
+   ],
+   "pose": "She stands tall on top of a stone plinth like its statue, weight on one leg and hip pushed out, the rapier's point resting by her boot with her right palm on the pommel. Her left hand lifts her hair off her neck, chin high, a smug half-smile aimed down at the viewer.",
+   "shape": "power stance",
+   "setting": "At dawn, under a clear sky, in the lighthouse cliffs: a lighthouse on the sea rocks, cracked statues, stone rubble, one empty plinth.",
+   "faces": [
+    "chin lifted, lids half lowered, a cool and knowing little smile",
+    "a dazzling confident grin with both tusks showing, one brow arched",
+    "eyes narrowed to slits, lips pressed thin, nostrils flared with cold fury",
+    "mouth fallen open, cheeks flushed dark, eyes huge, hair blown across her nose"
+   ]
+  },
+  {
+   "id": "orc-woman--single-weapon-2",
+   "name": "Kraken-Tale Kopis Smith",
+   "twist": "a swordsmith who calls every legend a lie except the one where she killed a kraken alone before lunch, and who remembers an urgent errand whenever someone asks to see the scar",
+   "personality": "Dry, sour and hilariously boastful; trusts nobody's word, least of all her own, and is far better with a blade than her nerve allows.",
+   "archetypes": [
+    "cynic",
+    "braggart"
+   ],
+   "changed": "",
+   "face": "a handsome orc face with olive-green skin, heavy-lidded violet eyes, a broad nose with a bronze ring, one chipped tusk, a wry crooked mouth, and thick copper-red curls cropped at the jaw",
+   "bodyText": "voluptuous orc build with a very full bust, soft waist, wide hips and heavy thighs, forge-strong arms, olive-green skin bare at the midriff, back and legs",
+   "heightCm": 170,
+   "clothes": "a violet wrapped-silk halter holding a full bust with deep cleavage, a low-slung violet loincloth skirt split high on both hips over short fitted hide shorts, a wide bronze-plated belt, a single bronze forearm guard, chartreuse cord anklets, strapped sandals",
+   "clothingSubtype": "desert sword-dancer silks with a smith's bronze",
+   "kit": "a broad forward-curving kopis with a hooked bronze grip, a small smith's hammer hung at the belt",
+   "variant": "forward-curved kopis",
+   "work": "Smithing: forges curved blades and tells a taller tale with each; draws a glowing blade from the coals with tongs, then turns it on the anvil to hammer in the curve",
+   "palette": [
+    [
+     "ink violet",
+     "#4a2a7a"
+    ],
+    [
+     "old bronze",
+     "#b87a35"
+    ],
+    [
+     "chartreuse",
+     "#c9d46a"
+    ]
+   ],
+   "pose": "Caught at the end of a wide level cut, the kopis is stretched out to her right in one fist, a severed spearhead spinning in the air beside the blade. Her hips and front foot already twist away to the left, her left arm flung out for balance, with a boastful grin and nervous sidelong eyes.",
+   "shape": "side swing",
+   "setting": "In the afternoon, in thin fog, in the octopus mosaic: a square desert trench, a bright purple octopus floor mosaic, snapped columns, baskets of sand. A severed spearhead in the air.",
+   "faces": [
+    "one brow raised, mouth pulled flat to the side, deeply unconvinced",
+    "a huge boastful grin around the chipped tusk, chin thrust forward",
+    "brows low, lip curled off the tusks in sour contempt",
+    "a frozen, sweating smile, eyes bulging, cheeks dark with embarrassment"
+   ]
+  },
+  {
+   "id": "orc-woman--single-weapon-3",
+   "name": "Short-Bench Axe Flirt",
+   "twist": "a back-alley brawler turned bench-maker who builds every bench one hand too short so that two people have to squeeze, and who will fight a whole street for anyone in her old crew",
+   "personality": "Cocky, teasing and quick to swing; winks at everybody, means it kindly, and never forgets a friend.",
+   "archetypes": [
+    "delinquent",
+    "shameless flirt"
+   ],
+   "changed": "",
+   "face": "a sharp, pretty orc face with pale moss-green skin, a healed nick through one eyebrow, a strong narrow jaw, slim tusks, bright hazel eyes, and ash-white hair shaved at one side and falling loose on the other",
+   "bodyText": "slender, very tall orc build with long legs, a lean waist, a modest bust and wiry arms, pale moss-green skin showing at the midriff, collarbones and thighs",
+   "heightCm": 186,
+   "clothes": "a cropped cranberry wool vest laced loosely over a birch-cream bust wrap, bare midriff, low-slung smoke-blue breeches with wide cut-outs at both hips and thighs, an open smoke-blue coat slipping off one shoulder with a shaggy cream fur collar, scuffed heavy boots",
+   "clothingSubtype": "street-tough winter wear worn half undone",
+   "kit": "a one-handed bearded axe with a cord-wrapped haft, a small newly made hornbeam bench, a drawknife tucked in the belt",
+   "variant": "bearded hand axe",
+   "work": "Crafting: makes hornbeam benches and stools; shaves a long curl off a plank with the drawknife, then sits on the finished bench and pats the tiny space beside her",
+   "palette": [
+    [
+     "cranberry",
+     "#a81f3c"
+    ],
+    [
+     "smoke blue",
+     "#7f9bb5"
+    ],
+    [
+     "birch cream",
+     "#e8d9b8"
+    ]
+   ],
+   "pose": "Mid-step and leaning back against the weight, she lugs the short wooden bench on her left hip with her left arm hooked under its seat. The bearded axe hangs low in her right hand, a pale wood curl caught on its edge. She winks at the viewer with a lopsided, tusky grin.",
+   "shape": "haul carry or drag",
+   "setting": "At dusk, in light snowfall, in the hornbeam surety: a sunken court among coppiced hornbeams, tall brass scales, wire loops, red ribbons on the branches.",
+   "faces": [
+    "head cocked, a lazy half-smirk with one tusk showing",
+    "a broad cocky grin and a wink, snow in her loose hair",
+    "jaw jutting, nicked eyebrow pulled down hard, teeth bared",
+    "cheeks blazing dark green, eyes round, her smirk collapsed into a wobble"
+   ]
+  },
+  {
+   "id": "orc-woman--single-weapon-4",
+   "name": "Melon-Duelling Hussar",
+   "twist": "a battle-mad hussar who challenges whole garrisons at the top of her lungs, duels market melons when nobody answers, and hides behind the melons when somebody finally does",
+   "personality": "Loud, gleeful and fierce in full charge; goes to pieces the moment someone calmly says yes.",
+   "archetypes": [
+    "blood knight",
+    "paper tiger"
+   ],
+   "changed": "",
+   "face": "a bold orc face with deep emerald skin, round cheeks, a short upturned nose, thick dark brows, sturdy tusks capped in gold, wide golden eyes, and a long black plait tied with a melon-pink ribbon",
+   "bodyText": "curvy orc build with a full bust, firm waist, wide hips and powerful rider's thighs, deep emerald skin showing at the cleavage, midriff and upper thighs",
+   "heightCm": 173,
+   "clothes": "a cropped sunflower-yellow hussar jacket with navy braid, worn unbuttoned over a fitted navy bodice with a deep neckline, bare midriff, tight navy riding shorts with yellow side braid, a melon-pink waist sash, tall black riding boots to mid-thigh",
+   "clothingSubtype": "open light-cavalry dress uniform",
+   "kit": "a deeply curved cavalry sabre with a brass knuckle guard, an empty scabbard on slings at the hip",
+   "variant": "curved cavalry sabre",
+   "work": "Nature: grows the company's melons and gathers wild greens; thumps a melon and bends an ear to it, then cuts the stem with a flick of a small knife",
+   "palette": [
+    [
+     "sunflower",
+     "#e8b52a"
+    ],
+    [
+     "hussar navy",
+     "#1e2a52"
+    ],
+    [
+     "melon pink",
+     "#e8607a"
+    ]
+   ],
+   "pose": "High in mid-leap with both boots clear of the ground, knees tucked to one side, she has slashed the sabre down across her body in her right hand. A striped melon hangs in the air in two clean pink halves below the blade. Her left arm is thrown back, plait flying, mouth wide in a wild, joyful roar.",
+   "shape": "leap",
+   "setting": "In the morning, in a windy storm, in the mudbrick gate: ochre gate towers bristling with palm poles, a cobalt door, heaped striped melons. One melon sliced in mid-air.",
+   "faces": [
+    "chest out, brows low, a swaggering closed-mouth glare",
+    "a wild delighted grin, gold-capped tusks gleaming",
+    "teeth clenched, eyes blazing, plait whipping behind her",
+    "all bluster gone, eyes like saucers, lips wobbling, sweat on her brow"
+   ]
+  },
+  {
+   "id": "orc-woman--single-weapon-5",
+   "name": "Web-Hammock Silent Outrider",
+   "twist": "a wordless night outrider who hand-raised an orphaned giant spider, and has it spin a blanket over any comrade who sleeps cold, then denies it with a blank stare",
+   "personality": "Grave, still and unreadable; answers in one word or none, and does her kindnesses when everyone is asleep.",
+   "archetypes": [
+    "the stoic",
+    "kuudere"
+   ],
+   "changed": "",
+   "face": "a calm, elegant orc face with cool grey-green skin, a long straight nose, level dark brows, pale silver eyes, small neat tusks, a thin scar on the chin, and straight plum-black hair cut blunt at the collarbone",
+   "bodyText": "slender orc build with long limbs, a narrow waist, a small bust and toned legs, cool grey-green skin showing at the throat, collarbones and forearms",
+   "heightCm": 180,
+   "clothes": "a plain ash-lilac outrider's jacket cut short at the waist, collar unhooked and the front open to the breastbone over a white linen shirt, sleeves rolled to the elbow, fitted charcoal-brown riding breeches, a plain amber-dyed neckerchief, worn knee boots",
+   "clothingSubtype": "plain outrider's uniform, loosened off duty",
+   "kit": "a long single-edged messer with a plain wooden grip; a companion: a velvety grey spider the size of a cat",
+   "variant": "long single-edged messer",
+   "work": "Animal Handling: tends the company's horses and her spider; lifts a horse's hoof onto her knee to clean it, then holds out a scrap of meat on her flat palm for the spider",
+   "palette": [
+    [
+     "ash lilac",
+     "#a99bc0"
+    ],
+    [
+     "charcoal brown",
+     "#3a302c"
+    ],
+    [
+     "lamp amber",
+     "#d9862b"
+    ]
+   ],
+   "pose": "She lies back in a sagging hammock of thick grey web, one long leg hanging over the edge, the bare messer flat across her thighs under her right hand. Her left hand is raised, a single silk thread looped round one finger and running to the velvety grey spider sitting on her shin. Her face is still, her eyes soft.",
+   "shape": "recline or lie",
+   "setting": "At night by lantern light, under a clear sky, in the spider hollow: dead pines, sheets of grey web, dew beads, a dark funnel hole. A web hammock, one oil lantern.",
+   "faces": [
+    "perfectly level gaze, lips closed, nothing given away",
+    "a small, sure grin at one corner of the mouth, silver eyes warm",
+    "brows drawn a fraction lower, jaw set, an icy stare",
+    "stare still flat but cheeks burning dark, a strand of web stuck across her nose"
+   ]
+  },
+  {
+   "id": "orc-woman--single-weapon-6",
+   "name": "Plain-Hem Broadsword Zealot",
+   "twist": "a sworn blade of the Saint of Plain Thread who tells duchesses to their faces that their gowns are ugly, unpicks every jewel from the cloth, and gives the stones to the poorhouse",
+   "personality": "Serene, devout and brutally honest; holds no malice at all, which makes it worse.",
+   "archetypes": [
+    "blunt",
+    "zealot"
+   ],
+   "changed": "",
+   "face": "a broad, beautiful orc face with warm yellow-green skin, freckles across a strong flat nose, full unpainted lips, heavy curved tusks, steady dark brown eyes, and wheat-blonde hair in a thick braid coiled round her head",
+   "bodyText": "voluptuous, tall orc build with a very full bust, thick waist, broad hips and strong heavy thighs, warm yellow-green skin showing at the cleavage, upper arms and thighs",
+   "heightCm": 184,
+   "clothes": "a cream canvas brigandine corset studded with copper rivets, moulded to a full bust with an open neckline, one rose-copper shoulder plate, copper forearm guards, short hip plates over fitted olive shorts, bare upper thighs, olive wool stockings under copper knee and shin plates",
+   "clothingSubtype": "brigandine and half-plate on a plain-living crusader",
+   "kit": "a basket-hilted broadsword, a plain wooden scabbard on an olive belt, a spool of undyed thread and a pair of small shears hung from the belt",
+   "variant": "basket-hilted broadsword",
+   "work": "Tailoring: sews and mends the company's plain, sound clothes; snips a gem off a velvet cuff with small shears, then draws a long thread tight through a straight hem",
+   "palette": [
+    [
+     "linen cream",
+     "#efe3c8"
+    ],
+    [
+     "rose copper",
+     "#c77b5a"
+    ],
+    [
+     "olive",
+     "#5b6b2c"
+    ]
+   ],
+   "pose": "In a deep wide stance with her weight sunk on the back leg, she rips the broadsword up and across from the scabbard at her left hip, the blade three-quarters bared in her right fist, her left hand gripping the scabbard's mouth. Her shoulders coil behind the draw, her face perfectly calm, her eyes fixed on the viewer.",
+   "shape": "draw or aim",
+   "setting": "At noon, in cold air, in the gem cutters' vault: a low blue-domed cellar, foot-driven grinding wheels, heaps of rough rubies and emeralds, water-globe lamps, an iron chest.",
+   "faces": [
+    "a steady, peaceful gaze, lips relaxed, utterly sure",
+    "a broad, serene grin, freckled cheeks lifted, tusks shining",
+    "brows down, mouth a hard straight line, eyes boring forward",
+    "brows shot up, mouth a small round hole, freckles lost in a dark blush"
+   ]
+  }
+ ],
+ "tokens": 10045,
+ "secs": 91
+}

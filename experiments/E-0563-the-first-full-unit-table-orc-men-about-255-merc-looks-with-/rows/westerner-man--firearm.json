@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--firearm-1",
+   "name": "European One-Grain Punsmith",
+   "twist": "a gunsmith who casts every ball in the company to one exact weight, tells one terrible pun per ball, and keeps a tally of who did not laugh",
+   "personality": "sunny, fussy and tireless; jokes through any disaster, but goes pale if someone moves his tools a finger's width",
+   "archetypes": [
+    "joker",
+    "control freak"
+   ],
+   "changed": "",
+   "face": "a northern European face, fair ruddy skin, a broad freckled nose, bright grey-blue eyes with laugh lines, a square jaw under a short, sharply trimmed copper-red beard, copper hair combed back into a tight knot",
+   "bodyText": "hunk build: broad shoulders, a deep chest, thick forearms and a trim waist, all plain to see under close-fitting wool; fair ruddy skin at the face, neck and hands",
+   "heightCm": 186,
+   "clothes": "a cobalt wool tunic cut close to the chest and arms, laced tight down both sides, with mustard woven bands at collar and cuffs; a snug oat-coloured sheepskin vest; fitted dark wool breeches, neatly crossed leg wraps, low hide boots, a wide belt with a round bronze buckle",
+   "clothingSubtype": "Nordic craftsman's fitted wool",
+   "kit": "a short all-iron flintlock carbine on a back strap, a small iron pouring ladle, a hinged brass ball mould, a belt pouch of lead balls",
+   "variant": "all-iron flintlock carbine",
+   "work": "Smithing: pours lead into the ball mould, then files each cast seam smooth",
+   "palette": [
+    [
+     "cobalt blue",
+     "#2c4a8a"
+    ],
+    [
+     "mustard",
+     "#d3a02f"
+    ],
+    [
+     "oat",
+     "#d9cdb4"
+    ]
+   ],
+   "pose": "He crouches on the balls of his feet, knees wide, back straight, the iron carbine strapped across his back. His right hand tips the ladle, a thin bright thread of molten lead falling into the brass mould held dead level in his left. He glances up from it with a huge, crooked grin, one eyebrow raised.",
+   "shape": "kneel or crouch",
+   "setting": "At night, in a storm, in the weighing house: colossal iron scales hung from the rafters, lead weights shaped like sitting bears. He is inside one broad hanging pan.",
+   "faces": [
+    "level gaze, one eyebrow slightly raised, the corner of his mouth already twitching",
+    "a huge crooked grin, cheeks bunched, eyes creased with delight at his own joke",
+    "brows clamped low, jaw set hard, lips pressed thin, a cold exact stare",
+    "eyes popping, mouth fallen open, a red flush to the ears, one lock sprung loose from his neat hair"
+   ]
+  },
+  {
+   "id": "westerner-man--firearm-2",
+   "name": "Roman Warlord-Flattering Portraitist",
+   "twist": "a portrait painter who gives every warlord a finer jaw than he was born with, and who is also the one man in the company who has never once left his post",
+   "personality": "calm, courteous and immovable; praises whoever holds power, and stands in front of whoever does not",
+   "archetypes": [
+    "the reliable one",
+    "flatterer"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair skin, a strong high-bridged nose, a cleft chin, steady hazel eyes under straight dark brows, clean-shaven, short black curls",
+   "bodyText": "hunk build: wide square shoulders, a full chest, strong arms and a firm narrow waist under a plain uniform; fair skin at the face, throat and bared forearms",
+   "heightCm": 182,
+   "clothes": "a plain persimmon cotton soldier's jacket in the eastern cut, crossed right over left and tied at the side, sleeves bound back above the elbow with black cord; a black cloth sash; loose black trousers gathered into pale celadon shin wraps; black cloth boots",
+   "clothingSubtype": "eastern foot-gunner's plain uniform",
+   "kit": "a long octagonal-barrelled snaplock arquebus with a thick painted wooden stock, a black powder flask, a roll of fine paintbrushes tucked in the sash",
+   "variant": "octagonal snaplock arquebus",
+   "work": "Artistry: lays in a portrait's jawline with a fine brush, then steps back and softens the nose",
+   "palette": [
+    [
+     "persimmon",
+     "#c8552b"
+    ],
+    [
+     "ink black",
+     "#23252b"
+    ],
+    [
+     "pale celadon",
+     "#a9c4a4"
+    ]
+   ],
+   "pose": "Feet planted wide, knees bent, he holds the long arquebus crosswise at arm's length before his chest, left hand under the barrel, right hand at the narrow of the butt. A crude hatchet is buried in the painted stock between his fists. His forearms strain and his jacket whips sideways, but his face stays perfectly calm, with a small polite smile.",
+   "shape": "brace or block",
+   "setting": "In the morning, in a storm, in the Orcs' home: sprawling war camp, hide tents, spiked palisades. A crude orc hatchet is stuck in his gun's stock.",
+   "faces": [
+    "composed and attentive, steady eyes, lips closed in faint courtesy",
+    "a warm, assured grin with white teeth, chin lifted, one brow raised in admiration",
+    "straight brows drawn down, nostrils flared, jaw locked, an unblinking stare",
+    "eyes wide, lips parted in a stiff failed smile, pink rising over his cheekbones"
+   ]
+  },
+  {
+   "id": "westerner-man--firearm-3",
+   "name": "European Tiptoe Wyrm-Crusader",
+   "twist": "a sworn crusader who has walked alone into nine dragon dens, yet takes the longest way round any town to avoid saying good afternoon, leaving foraged mushrooms on doorsteps as he goes",
+   "personality": "fearless before monsters, helpless before neighbours; kind in secret, and mortified when thanked",
+   "archetypes": [
+    "crusader",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a European face, fair weathered skin, a long straight nose, deep-set green eyes, a faint scar through the left brow, heavy dark stubble, dark brown hair to the jaw with broad grey streaks at the temples",
+   "bodyText": "mature build: a seasoned, solid man in his late forties, heavy shoulders, thick chest, strong thighs; fair weathered skin showing at the face, neck and bare hands",
+   "heightCm": 182,
+   "clothes": "russet-brown three-quarter plate: a ridged breastplate, large rounded shoulder plates, jointed arm plates, and long lobster-tail thigh guards ending at the knee; a short moss-green half-cape pinned with a white star; a cream padded collar; tall scuffed brown riding boots",
+   "clothingSubtype": "russet cuirassier's three-quarter plate",
+   "kit": "a wheellock musket with a flared fishtail butt, an open-faced russet helmet filled with golden mushrooms, a small foraging knife at the belt",
+   "variant": "fishtail-butt wheellock musket",
+   "work": "Survival: cuts mushrooms at the stem, then sorts them by smell into his helmet",
+   "palette": [
+    [
+     "russet iron",
+     "#6b3a26"
+    ],
+    [
+     "moss green",
+     "#5d6e34"
+    ],
+    [
+     "cream",
+     "#efe5cc"
+    ]
+   ],
+   "pose": "He steals forward on exaggerated tiptoe in heavy plate, one knee lifted high, shoulders hunched to his ears. His left arm cradles the upturned helmet of golden mushrooms against his breastplate; his right hand hugs the musket upright and close to his side. He peeks toward us, caught, lips pressed together, a deep blush over his stubble.",
+   "shape": "walk or stride",
+   "setting": "In the afternoon, under a clear sky, in the Elves' home: a city of pale towers grown into giant trees. A round wooden door stands beside him.",
+   "faces": [
+    "guarded and quiet, chin tucked, green eyes watchful under heavy brows",
+    "a rare, confident grin breaking through the stubble, eyes warm and crinkled",
+    "a burning glare, brows knotted, teeth bared, the scarred brow pulled low",
+    "scarlet from collar to hairline, eyes huge, mouth a crooked wobbling line"
+   ]
+  },
+  {
+   "id": "westerner-man--firearm-4",
+   "name": "European Garter-Hiding Purity Captain",
+   "twist": "a hound-master captain who flogs soldiers for owning wicked books and love tokens, shoots those who hide them, and keeps the very best pieces for private study",
+   "personality": "icy, immaculate and merciless in public; quick to blush, and quicker to punish whoever noticed",
+   "archetypes": [
+    "secret pervert",
+    "knight templar"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a narrow aquiline nose, high hollow cheeks, cold light-blue eyes behind small round gold-rimmed spectacles, a thin waxed moustache, silver hair swept back without a strand loose",
+   "bodyText": "mature build: a lean-waisted, straight-backed man of fifty with a firm chest and strong shoulders filling a tailored coat; pale fair skin at the face, throat and hands",
+   "heightCm": 179,
+   "clothes": "a dove-grey cavalry officer's coat tailored tight to chest and waist, with crimson facings, two rows of silver buttons and a stiff high collar; a narrow crimson waist sash; close-fitting white breeches; polished black riding boots above the knee; one white glove on the right hand",
+   "clothingSubtype": "fitted cavalry officer's dress",
+   "kit": "a wheellock pistol with a round ball-shaped butt and silver inlay, a rose-pink lace garter, a coiled hound leash and a small silver whistle at the belt",
+   "variant": "ball-butted wheellock pistol",
+   "work": "Animal Handling: brushes down the hounds in strict order of rank, then checks each paw with gloved fingers",
+   "palette": [
+    [
+     "dove grey",
+     "#a9adb3"
+    ],
+    [
+     "crimson",
+     "#9c1c30"
+    ],
+    [
+     "rose pink",
+     "#e79aae"
+    ]
+   ],
+   "pose": "He stands side-on and bolt upright, heels close, right arm extended level with the wheellock pistol, flame bursting from its muzzle. His left hand is folded behind his back, its fist full of a rose-pink lace garter that spills between the fingers. His chin is high and his mouth severe, but a hot blush runs across his cheekbones.",
+   "shape": "draw or aim",
+   "setting": "At dawn, in the cold, in the banquet kitchen: a wall of glowing ovens, copper pans hung in size order, a flour-white pastry table, piled pheasants.",
+   "faces": [
+    "prim and chilly, chin raised, eyes cool behind the small spectacles",
+    "a thin, knowing grin beneath the waxed moustache, one silver brow arched",
+    "a merciless glare over the spectacle rims, lips curled, cheeks drawn tight",
+    "spectacles slipped down his nose, face blazing pink, mouth open in a spluttered denial"
+   ]
+  },
+  {
+   "id": "westerner-man--firearm-5",
+   "name": "European Ring-Offering Punt-Gun Cook",
+   "twist": "a camp cook who is sure he was born to be adored, has never hurried for fire, flood or king, and holds out his ring to be kissed by the very men he is shooting at",
+   "personality": "drowsy, magnificent and impossible to offend; mistakes every scream for applause",
+   "archetypes": [
+    "laid-back",
+    "kamidere"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin flushed pink by the sun, a broad short nose, full cheeks, heavy-lidded sky-blue eyes, a thick golden beard in two short braids, long wavy golden hair",
+   "bodyText": "musclegut build: big muscles with a big round belly, huge arms, thick chest and sturdy legs; fair sun-pinked skin, smooth and bare from throat to hips",
+   "heightCm": 176,
+   "clothes": "a smoke-grey fur mantle thrown back off both shoulders, chest and belly fully bare; a low-slung turquoise hide kilt split high on both thighs, held by a wide belt of carved bone plates; saffron cord wound round both upper arms; a fang necklace; fur-cuffed boots",
+   "clothingSubtype": "wolfkin hunt-feast furs, bare-chested",
+   "kit": "a short, fat-barrelled punt gun hung from a broad hide sling, a large gold signet ring, a long horn tasting spoon through the belt",
+   "variant": "sling-hung punt gun",
+   "work": "Cooking: stirs the pot with slow full turns, then tastes from the horn spoon with his eyes half shut",
+   "palette": [
+    [
+     "turquoise",
+     "#2a9c98"
+    ],
+    [
+     "smoke grey",
+     "#6f6c6c"
+    ],
+    [
+     "saffron",
+     "#e8a21c"
+    ]
+   ],
+   "pose": "He stands square and easy, weight back on his heels, big bare belly forward. The fat punt gun hangs from its sling at his right hip, his right fist on its grip, a great bloom of flame leaving the muzzle. His left hand is held out, limp-wristed and regal, showing the gold ring. His eyes are half closed, his smile serene.",
+   "shape": "power stance",
+   "setting": "At noon, in thin fog, in the caravan ring: round-topped caravans carved and painted red, green and gold, a central firepit, hanging pans.",
+   "faces": [
+    "heavy-lidded and placid, head tipped back, looking down his nose",
+    "a broad, lazy grin of total self-satisfaction, golden beard spread wide",
+    "eyes suddenly wide awake and hard, brows low, lip curled in royal disgust",
+    "blue eyes round, full cheeks glowing red, mouth agape in wounded disbelief"
+   ]
+  },
+  {
+   "id": "westerner-man--firearm-6",
+   "name": "European Matching-Tears Admirer",
+   "twist": "a company tailor who worships his captain so completely that he cuts every tear her clothes suffer into his own, and quietly hunts down whoever made the first one",
+   "personality": "tender, eager and soft-spoken; borrows her phrases and her walk, and turns deadly when anyone else says her name fondly",
+   "archetypes": [
+    "yandere",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a European face, very fair skin with a dusting of freckles, a soft rounded nose, a strong wide jaw, large amber-brown eyes, clean-shaven, pale ash-blond hair cropped short with one long thin braid falling past the left ear",
+   "bodyText": "musclegut build: big muscles with a big round belly, heavy shoulders and thick arms straining at tight torn hide; very fair freckled skin showing through every rip",
+   "heightCm": 181,
+   "clothes": "a plum laced-hide jerkin, skintight over chest and round belly, ragged with rips at the ribs, shoulder and back; one sleeve torn away to bare the whole arm; skintight tan breeches split over one thigh; an emerald ribbon tied round the bare upper arm; battered tall boots",
+   "clothingSubtype": "ragged skintight musketeer's hide",
+   "kit": "a slender light wheellock hunting rifle with its spring and chain on the outside of the lock, small iron tailor's shears, a pincushion strapped to the left wrist",
+   "variant": "light tschinke hunting rifle",
+   "work": "Tailoring: snips a tear to a measured length, then whip-stitches its edge so it frays no further",
+   "palette": [
+    [
+     "plum",
+     "#5b2650"
+    ],
+    [
+     "emerald",
+     "#1f8a5a"
+    ],
+    [
+     "wet tan",
+     "#a87b55"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, he twists at the waist to look back over his left shoulder. His left hand pulls the wet jerkin taut at the small of his back; his right hand works the small shears into it, opening a neat new rip. The slender rifle rests upright against his hip. He smiles softly, cheeks pink, eyes shining.",
+   "shape": "turn",
+   "setting": "At dusk, in rain, in the bamboo gorge: dense jade-green bamboo, a mossy stone lantern, a thin waterfall, round stepping stones.",
+   "faces": [
+    "a gentle, attentive look, head slightly tilted, lips softly closed",
+    "a bright, proud grin, freckled cheeks lifted, eyes sparkling",
+    "smile gone, eyes wide and flat, jaw tight, staring straight through the viewer",
+    "a deep blush over the freckles, eyes enormous, biting his lower lip in a helpless flutter"
+   ]
+  }
+ ],
+ "tokens": 12386,
+ "secs": 114
+}

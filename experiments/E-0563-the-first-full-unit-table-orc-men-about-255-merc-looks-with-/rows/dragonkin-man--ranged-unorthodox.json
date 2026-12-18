@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 the doctor holds his leech jar high to inspect it, overhead; 2 the tipsy captain looks back with a finger to his grinning lips and an avalanche horn at his hip, turn; 3 the miner leaps as his flexed chest bursts the iron buttons off his jacket, leap; 4 the smith stoops along a cue to line up a ricochet shot, draw or aim; 5 the craftsman leans in behind an open steel-ribbed parasol, brace or block; 6 the beast-handler ambles with a fat toad on his head and a bowl of tea, walk or stride. No shape repeats. I used the table's less-used shapes (overhead, turn, leap, draw or aim, brace or block, walk or stride) and skipped the fullest. Without scenery they read as inspection, secret, explosion, calculation, shelter and stroll."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-man--ranged-unorthodox-1",
+   "name": "Leopard-Gecko Leech-Flinging Physician",
+   "twist": "a snobbish physician who flings hungry leeches at his enemies from twenty paces, complains that common blood ruins their palate, and salts every last one off the company's youngsters himself before he will sit down to supper",
+   "personality": "Haughty, exacting and cutting about everyone's manners, yet steady as a wall and first awake when one of his young ones coughs.",
+   "archetypes": [
+    "snob",
+    "daddy"
+   ],
+   "changed": "",
+   "face": "an anthro dragon's face with a long elegant muzzle, lemon-yellow scales spotted in dark aubergine, a pale lilac chin, two slim swept-back ivory horns, heavy-lidded violet eyes and one permanently raised brow ridge, no hair",
+   "bodyText": "hunk furry build, fully scaled in lemon yellow with aubergine spots, a pale lilac chest and stomach, broad shoulders, full pecs, a tight waist and a thick spotted tail; chest, abs and arms bare",
+   "heightCm": 191,
+   "clothes": "a sleeveless aubergine velvet physician's coat worn wide open on the bare chest, its tall stiff collar framing the jaw, a narrow white linen neckcloth, low-slung fitted white breeches laced at the hips, a slim belt with a salt pouch, polished black knee boots",
+   "clothingSubtype": "open-coated court physician",
+   "kit": "a round glass leech jar with a brass lid, long silver tongs, a hide pouch of coarse salt",
+   "variant": "flung war leeches",
+   "work": "Doctor: lifts a leech from the jar with the silver tongs; sprinkles a pinch of salt over a bite on a forearm",
+   "palette": [
+    [
+     "lemon yellow",
+     "#e8c93a"
+    ],
+    [
+     "aubergine",
+     "#43214d"
+    ],
+    [
+     "linen white",
+     "#f1ece2"
+    ]
+   ],
+   "pose": "Standing tall with his weight on one hip and back slightly arched, he raises the round glass jar high above his head in his left hand, dark leeches curling inside it. His right hand holds the silver tongs at chest height, one fat leech dangling from their tips. His chin is lifted, one brow raised in cool disdain.",
+   "shape": "overhead",
+   "setting": "In the afternoon, in crisp cold air, on the salt wharf: tall white salt pyramids, a long grey quay, glittering crusts on ropes and posts, flat black barges.",
+   "faces": [
+    "chin raised, heavy-lidded violet eyes looking down his muzzle at the viewer, mouth closed and unimpressed",
+    "a smooth superior grin showing one fang, one brow ridge lifted, eyes warm on the viewer",
+    "brows hard down, muzzle wrinkled, teeth bared in a cold, stern scowl straight at the viewer",
+    "eyes wide, brow ridges shot up, mouth hanging open in scandal, neckcloth crooked, a flush across his lilac chin"
+   ]
+  },
+  {
+   "id": "dragonkin-man--ranged-unorthodox-2",
+   "name": "Woodpecker-Crested Avalanche-Horn Captain",
+   "twist": "a drunken captain who drinks his ale from the same great horn he blows to bring whole hillsides down on armies, gives each avalanche a pet name, and giggles while he waits for one to wake",
+   "personality": "Merry, swaying and generous with his ale, with a bright unhinged delight in anything that is about to fall on somebody.",
+   "archetypes": [
+    "psycho",
+    "drunkard"
+   ],
+   "changed": "",
+   "face": "an anthro dragon's face with a broad blunt muzzle, glossy black scales, white stripes down both cheeks, short thick curled horns, round pale-gold eyes with tiny pupils, and a wild crimson mane swept up in a crest and spilling down his neck",
+   "bodyText": "musclegut furry build, fully scaled in glossy black with a cream-white chest and belly, huge shoulders and arms, big muscles with a big round belly, a heavy tail; arms and the round belly bare below the short cuirass",
+   "heightCm": 197,
+   "clothes": "a short sea-green lacquered lamellar cuirass ending above the bare round belly, one matching layered shoulder guard on the left side, a wide iron-studded belt slung under the belly, dark wool breeches, lamellar thigh guards at the sides, fur-cuffed iron-shod boots",
+   "clothingSubtype": "cropped lamellar, belly bare",
+   "kit": "a great curved whalebone horn as long as his arm, banded in bronze, on a braided cord",
+   "variant": "avalanche war horn",
+   "work": "Leadership: jabs a claw at each soldier's place in the line; slaps a passing recruit's back while pouring him ale",
+   "palette": [
+    [
+     "woodpecker black",
+     "#1f1d24"
+    ],
+    [
+     "crest crimson",
+     "#c8202f"
+    ],
+    [
+     "sea-green lacquer",
+     "#3f8f7f"
+    ]
+   ],
+   "pose": "Standing with his broad armoured back half to us and his weight rolled tipsily onto one leg, he twists round over his left shoulder to face us. His left hand presses one claw to his grinning lips, hushing us. His right hand holds the great horn against his hip, ale dripping from its rim. His crimson mane is dusted white, his eyes bright and mad.",
+   "shape": "turn",
+   "setting": "At noon, in light snowfall, on the snowbound skerry road: a winter porter fortress on an icebound island, carved whalebone markers, blue-grey furs.",
+   "faces": [
+    "a lazy lopsided smile, pale-gold eyes slightly unfocused but fixed on the viewer, crimson crest rumpled",
+    "a huge toothy grin from ear to ear, pupils tiny, cheeks ruddy with ale, head tipped with confidence",
+    "muzzle lowered, fangs clenched, eyes glaring up from under the brows, mane bristling with fury",
+    "eyes popping, jaw dropped crooked, crest standing straight on end, ale foam on his chin"
+   ]
+  },
+  {
+   "id": "dragonkin-man--ranged-unorthodox-3",
+   "name": "Clownfish-Banded Button-Bursting Miner",
+   "twist": "a bawdy miner who found that one good flex fires the iron buttons off his old sapper's jacket like shot, roars with laughter as they fly, then sobs his heart out over yet another ruined uniform",
+   "personality": "Loud, frank and shamelessly proud of his chest, with laughter, tears and temper all arriving inside the same minute.",
+   "archetypes": [
+    "mood swinger",
+    "lusty"
+   ],
+   "changed": "",
+   "face": "an anthro dragon's face with a short strong muzzle, vivid orange scales crossed by two black-edged white bands, small stubby black horns, big wet amber eyes, thick brow ridges and always-flushed cheeks, no hair",
+   "bodyText": "bara furry build, fully scaled in vivid orange with black-edged white bands, a cream-white chest, enormous round pecs, sculpted abs, massive shoulders, thick thighs and a strong banded tail; chest, abs and one thigh showing through the torn uniform",
+   "heightCm": 192,
+   "clothes": "a faded plum-coloured sapper's uniform jacket, waist-length and far too tight, its front torn open over bare chest and abs, sleeves split over the biceps, a frayed standing collar, two rows of big iron buttons with half missing, matching skin-tight breeches ripped at one thigh, scuffed miner's boots",
+   "clothingSubtype": "ragged burst sapper uniform",
+   "kit": "big domed iron buttons on the jacket, a pouch of spare buttons, a needle and thread stuck in the collar",
+   "variant": "flex-fired iron buttons",
+   "work": "Mining: wrenches a loose boulder from the rock face with both arms; wipes his brow and tips ore into a basket",
+   "palette": [
+    [
+     "clownfish orange",
+     "#f07c22"
+    ],
+    [
+     "band white",
+     "#f3ece0"
+    ],
+    [
+     "faded plum",
+     "#6b3a5b"
+    ]
+   ],
+   "pose": "High in a bounding leap, one knee driven up and the other leg trailing, he throws his chest out and flexes both arms hard with his fists at his sides. The tight jacket bursts open over his pecs and iron buttons shoot away from it in a wide spray. He laughs wildly, with tears on his flushed cheeks.",
+   "shape": "leap",
+   "setting": "On a clear morning, in the snow bear den: a deep white pit banked with packed snow, two huge white bears, a blue frozen pool, claw-grooved walls.",
+   "faces": [
+    "cheeks flushed, amber eyes shiny, a soft frank smile at the viewer, torn collar hanging open",
+    "a broad bawdy grin, one brow ridge bouncing up, cheeks flushed, chest puffed out proudly",
+    "flushed and raging, brows knotted, fangs bared, angry tears standing in eyes locked on the viewer",
+    "cheeks flaming, eyes huge and brimming, mouth wobbling wide open as a last button pops off his collar"
+   ]
+  },
+  {
+   "id": "dragonkin-man--ranged-unorthodox-4",
+   "name": "Dart-Frog Cue-Shot Angle Lecturer",
+   "twist": "a smiling smith who strikes iron balls with a long cue and names the kneecap each will reach on its fourth bounce, and who spent last week quietly moving the furniture to make sure of it",
+   "personality": "Genial, patient and endlessly instructive; corrects everybody's geometry and never mentions what he has already arranged.",
+   "archetypes": [
+    "know-it-all",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "an anthro dragon's face with a sleek narrow muzzle, bright blue scales speckled with black, long straight backward horns capped in copper, shrewd narrowed green eyes, and a long copper-red mane tied loosely at the nape",
+   "bodyText": "bara furry build, fully scaled in bright blue with black speckles, a pale sky-blue chest, huge pecs, sculpted abs, thick forearms, powerful bare thighs and a long speckled tail; nearly everything bare",
+   "heightCm": 186,
+   "clothes": "a short lime-yellow loincloth on a broad copper-ringed belt, its sides open to the hip, a single crossed chest strap holding a ball pouch, one long black smith's glove on the left hand, copper armbands, bare legs and open-toed footwraps",
+   "clothingSubtype": "loinclothed smith with chest strap",
+   "kit": "a shoulder-high ash cue tipped in copper, a pouch of polished iron balls",
+   "variant": "cue-struck iron balls",
+   "work": "Smithing: rolls a glowing iron ball round in a shaping cup; holds it up in tongs and squints at its curve",
+   "palette": [
+    [
+     "dart-frog blue",
+     "#1f6fd6"
+    ],
+    [
+     "copper red",
+     "#b5622b"
+    ],
+    [
+     "lime yellow",
+     "#b7c932"
+    ]
+   ],
+   "pose": "Bent deep from the hips with one leg stretched long behind him and his chest almost touching the stone slab, he sights along the level cue. His gloved left hand makes a bridge for its copper tip, his right fist draws the butt back beside his hip. An iron ball waits just before the tip. He wears a knowing, narrow-eyed smile.",
+   "shape": "draw or aim",
+   "setting": "At night, in lamplit gloom, in the holy grotto: carved totems, an underground spring, glowing wisps, offerings. A long flat stone slab with iron balls on it.",
+   "faces": [
+    "a mild closed-mouth smile, green eyes narrowed and calculating on the viewer, mane over one shoulder",
+    "a confident knowing grin, one brow ridge arched, chin tipped up as if proved right",
+    "smile gone, brows drawn sharply down, lips curled off his fangs, stare cold and level",
+    "green eyes bulging, muzzle agape, mane slipped loose over his brow, blushing violet across the snout"
+   ]
+  },
+  {
+   "id": "dragonkin-man--ranged-unorthodox-5",
+   "name": "Luna-Moth Borrowed-Parasol Enigma",
+   "twist": "a soft-spoken craftsman who built a parasol that shoots its own steel ribs, lends it to anyone who asks and stands in the rain without it, and smiles as if he already knows who will not be bringing it back",
+   "personality": "Gentle, obliging and unable to refuse, with a quiet amused way of answering questions nobody has asked yet.",
+   "archetypes": [
+    "doormat",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "an anthro dragon's face with a slender tapering muzzle, pale moon-green scales, a dark eye-shaped marking above each brow, two feathery fern-like horns curving outward, sleepy silver eyes and a faint secret smile, no hair",
+   "bodyText": "hunk furry build, fully scaled in pale moon green with a cream chest mostly covered, broad shoulders, a strong chest and a trim waist clear under fitted cloth, a long tail ending in two ribbon-like fins",
+   "heightCm": 181,
+   "clothes": "a burgundy quilted jack laced tight from hip to high collar, closely fitted over chest and waist, narrow sleeves buttoned to the wrist, fitted dark burgundy breeches, ochre hide gloves, a slim ochre belt with rib loops, tall ochre boots",
+   "clothingSubtype": "tight-laced duellist's quilted jack",
+   "kit": "a wide ochre oiled-paper parasol with sharpened steel ribs, a belt of spare steel ribs",
+   "variant": "rib-shooting parasol",
+   "work": "Crafting: bends a steel rib over his knee to test its spring; glues a patch of oiled paper smooth with his thumb",
+   "palette": [
+    [
+     "luna green",
+     "#b9dfb0"
+    ],
+    [
+     "burgundy",
+     "#6d1a36"
+    ],
+    [
+     "ochre",
+     "#c58a2e"
+    ]
+   ],
+   "pose": "Braced low with his front knee bent and back leg locked straight, he holds the open parasol out to one side like a round shield, its shaft level in both gloved hands, one near the canopy and one at the trigger grip. A single steel rib shoots forward from its rim. His head and chest stay clear beside it, his smile small and calm.",
+   "shape": "brace or block",
+   "setting": "At dawn, in drifting dust, in the necropolis: a fallen city of tombs, doors standing open, bone piles, rusted shields, green grave-light.",
+   "faces": [
+    "sleepy silver eyes resting on the viewer, head bowed a little, a faint secret smile",
+    "a soft confident grin with the tips of his fangs showing, silver eyes glinting with private amusement",
+    "smile vanished, silver eyes cold and fully open, brows low, jaw tight, staring straight at the viewer",
+    "eyes perfectly round, mouth a small startled gap, dark green blush over his muzzle, high collar askew"
+   ]
+  },
+  {
+   "id": "dragonkin-man--ranged-unorthodox-6",
+   "name": "Mandrill-Snouted Spit-Toad Stroller",
+   "twist": "a sneering beast-handler who wears a fat venom-spitting toad on his head like a hat, lets it fight all his battles because it has better aim and better manners, and has never walked faster than it likes to be carried",
+   "personality": "Sarcastic, condescending and never in a hurry; insults his friends fondly and his enemies only if they are still awake.",
+   "archetypes": [
+    "hinedere",
+    "laid-back"
+   ],
+   "changed": "",
+   "face": "an anthro dragon's face with a long heavy muzzle striped bright cobalt blue with a red ridge down the middle, umber-brown scales elsewhere, broad flat horns curving sideways, half-shut orange eyes and a curled, sneering lip, no hair",
+   "bodyText": "musclegut furry build, fully scaled in umber brown with a pale sand chest, big muscles with a big round belly filling out the coat, thick neck, heavy forearms and a fat ridged tail; only hands, neck and face uncovered",
+   "heightCm": 196,
+   "clothes": "a plain oatmeal felt herder's coat crossed over the chest and buttoned at the shoulder, knee-length and roomy, stretched round the belly above a wide plain brown sash, loose brown wool trousers, soft upturned felt boots",
+   "clothingSubtype": "plain steppe herder's coat",
+   "kit": "a fat mottled green spitting toad the size of a bread loaf, a wooden tea bowl, a small wicker grub box on the sash",
+   "variant": "venom-spitting toad",
+   "work": "Animal Handling: drops a grub onto the toad's tongue; runs a slow palm down a restless pony's neck",
+   "palette": [
+    [
+     "umber brown",
+     "#7a5a3a"
+    ],
+    [
+     "mandrill cobalt",
+     "#3457b2"
+    ],
+    [
+     "oatmeal felt",
+     "#d9cbb0"
+    ]
+   ],
+   "pose": "Ambling towards us in a slow loose step, belly leading and one felt boot swinging forward, he carries the fat green toad squatting on top of his head between his flat horns. His right hand holds a steaming wooden tea bowl at his chest; his left lifts a grub up to the toad. He looks at us with half-shut eyes and a curled lip.",
+   "shape": "walk or stride",
+   "setting": "At dusk, in rain, in the nomad's yurt: white felt walls on a red lattice frame, orange painted roof spokes, a central stove, layered patterned rugs.",
+   "faces": [
+    "half-shut orange eyes on the viewer, lip curled on one side, the toad squatting calmly on his head",
+    "a slow smug grin baring one fang, one brow ridge raised, the toad puffed up proudly between his horns",
+    "eyes narrowed to slits, blue muzzle wrinkled in a snarl, the toad glaring with its throat swollen",
+    "orange eyes wide open at last, jaw slack, blushing to the horns, the toad slipping down over one brow"
+   ]
+  }
+ ],
+ "tokens": 10516,
+ "secs": 93
+}

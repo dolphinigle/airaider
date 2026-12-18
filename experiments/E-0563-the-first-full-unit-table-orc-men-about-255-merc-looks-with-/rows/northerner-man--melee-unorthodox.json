@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--melee-unorthodox-1",
+   "name": "Nordic Coracle-Shell Ferry Hermit",
+   "twist": "an old ferryman who eats, sleeps and fights beneath an iron-rimmed coracle so that nobody can sit down next to him, and tips every recruit into the river until they can swim, then leaves dry socks by their bedrolls",
+   "personality": "Gruff, solitary and short of words; trusts his boat before any man, and hides his pride in the recruits badly.",
+   "archetypes": [
+    "lone wolf",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a Nordic face with wind-reddened fair skin, a broad crooked nose, pale grey deep-set eyes, crow's feet, and a thick ash-blond beard in one short plait, hair tied back and greying at the temples",
+   "bodyText": "musclegut build, big rounded shoulders and thick rower's arms over a big round solid belly, fair weathered skin, ash-blond hair on the forearms and at the open collar",
+   "heightCm": 181,
+   "clothes": "an undyed oat-wool fisherman's smock with the sleeves shoved above the elbow and the neck unlaced, stretched over his belly, a wide rope belt, thick teal wool breeches, tarred knee boots, a rolled knitted cap",
+   "clothingSubtype": "plain northern ferryman's wool",
+   "kit": "a round tarred-hide coracle with an iron-banded rim and a rope arm-strap inside, a curved bone needle with waxed cord, a short paddle tucked through the belt",
+   "variant": "iron-rimmed coracle shield",
+   "work": "Crafting: boat and hide mending; hauls a waxed stitch tight through the hide, then smears hot tar along the seam with a brush",
+   "palette": [
+    [
+     "tarred hide brown",
+     "#33281f"
+    ],
+    [
+     "oat wool",
+     "#cfc09c"
+    ],
+    [
+     "river teal",
+     "#3d7273"
+    ]
+   ],
+   "pose": "Left boot up on a block, he props the upturned coracle against his raised thigh and round belly, left forearm hooked over its iron rim. His right hand has just hauled the bone needle out to full arm's length, waxed cord taut from the seam. Head lifted, he gives a sidelong, grudging squint.",
+   "shape": "brace or block",
+   "setting": "At dawn, in thin fog, at the river crossing: a pontoon bridge, tents in rows, a palisade, plain company banners. A wooden block and a steaming tar pot.",
+   "faces": [
+    "level pale stare from under heavy brows, mouth a flat line in the beard",
+    "a crooked, confident grin lifting one side of the beard, eyes creased",
+    "brows slammed down, nostrils wide, teeth showing through the beard",
+    "eyes round, cheeks red above the beard, mouth open, caught being kind"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-unorthodox-2",
+   "name": "Slavic Spinning-Top Pit Tormentor",
+   "twist": "a miner who blew a year's wages at a fair on a spiked iron whipping top, sets it loose among his enemies' feet to watch them hop, and bets his next year's wages on which of them falls over first",
+   "personality": "Jolly, generous and cruel; laughs at every stubbed toe and is broke again by sundown.",
+   "archetypes": [
+    "spendthrift",
+    "sadist"
+   ],
+   "changed": "",
+   "face": "a Slavic face with rosy fair skin, full cheeks, a short upturned nose, narrow hazel eyes with a sly slant, a dimpled chin under neat chestnut stubble, and tousled chestnut curls",
+   "bodyText": "chubby build, a big soft belly, full cheeks and heavy soft arms with little visible muscle, rosy fair skin, chestnut hair on the chest and forearms",
+   "heightCm": 184,
+   "clothes": "a waist-length sleeveless coat of blackened iron scales edged in brass, open at the throat over bare chest hair and straining round his belly, one fluted brass-trimmed pauldron on the left shoulder, scale-backed gloves, fitted cherry-red breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, plated greaves over black boots, too many gold rings and a fat gold neck chain",
+   "clothingSubtype": "short scale armour with fairground finery",
+   "kit": "a cabbage-sized iron spinning top with a ring of blunt spikes and brass bands, a short whip with a long red cord",
+   "variant": "spiked iron whipping top",
+   "work": "Mining: ore digging; swings a short pick into the seam, then shovels the broken ore into a basket",
+   "palette": [
+    [
+     "cherry red",
+     "#b5202e"
+    ],
+    [
+     "fairground brass",
+     "#d8a23a"
+    ],
+    [
+     "blackened iron",
+     "#43474f"
+    ]
+   ],
+   "pose": "He stands at his ease, weight on his right hip, belly forward. The spiked iron top spins upright on his open left palm, held out at chest height, its brass bands blurred. His right hand lets the whip hang, red cord pooling by his boot. Chin tucked, he looks up past the top with a lazy, wicked smile.",
+   "shape": "power stance",
+   "setting": "In the morning, in light rain, in the burnt forest: black needle-thin trunks in pale ash, bright pink fireweed, a melted iron cage, a red smoky sky.",
+   "faces": [
+    "sleepy-lidded look with the corner of the mouth already curling",
+    "a wide dimpled grin, full cheeks pushed up, one brow cocked",
+    "smile gone, hazel eyes cold and narrow, jaw pushed forward",
+    "brows shot up, cheeks scarlet, mouth a round O, curls on end"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-unorthodox-3",
+   "name": "Slavic Harpoon-Needle Novice Tailor",
+   "twist": "a painfully shy novice tailor who fights with a harpoon-sized needle, stitches his enemies to the furniture by their sleeves so he need not hurt them, and mends every hole before he lets them go",
+   "personality": "Earnest, blushing and stubborn; practises alone until his fingers bleed and apologises to everyone he pins.",
+   "archetypes": [
+    "earnest rookie",
+    "recluse"
+   ],
+   "changed": "",
+   "face": "a Slavic face with clear pale skin, broad high cheekbones, a straight nose dusted with freckles, large dark blue eyes, a clean-shaven square jaw, and a straight flaxen fringe falling over one brow",
+   "bodyText": "bara build, huge shoulders, a massive chest, thick arms and sculpted abs showing through the close cloth, a narrow waist, clear pale skin, no body hair",
+   "heightCm": 189,
+   "clothes": "a plum wool jacket cut close as a glove, hooked up the side to a high collar and moulded to chest and abs, cuffs embroidered in poppy red, a flax-white linen collar edge, fitted dark plum breeches, soft black knee boots, a thick hide palm-guard on the right hand, a pincushion band on the left wrist",
+   "clothingSubtype": "close-tailored Slavic side-hooked jacket",
+   "kit": "an arm-long polished iron needle with a wide eye, a long poppy-red cord threaded through it, a wooden cord spool at the belt",
+   "variant": "harpoon-sized sewing needle",
+   "work": "Tailoring: coat mending; draws a long thread through a torn sleeve, then bites it off and smooths the seam flat",
+   "palette": [
+    [
+     "midnight plum",
+     "#4d2b52"
+    ],
+    [
+     "flax white",
+     "#eae1cb"
+    ],
+    [
+     "poppy red",
+     "#d93a2b"
+    ]
+   ],
+   "pose": "Side-on, knees bent and weight on his back foot, he holds the arm-long needle cocked beside his right cheek like a harpoon. His left arm stretches straight ahead, red cord pulled taut between his fingers and the needle's eye. He sights down his arm, lower lip caught in his teeth, cheeks pink.",
+   "shape": "draw or aim",
+   "setting": "At night, by firelight, in the scorched keep: smoke-blackened plaster, painted hunting scenes, a melted chandelier on the floor, a charred high-backed chair, starry sky through the roof.",
+   "faces": [
+    "shy steady look from under the flaxen fringe, lips pressed together",
+    "a bright, surprised-at-himself grin, chin up, freckled cheeks pink",
+    "brows drawn hard together, jaw set, blue eyes fierce and unblinking",
+    "scarlet to the ears, eyes huge, mouth wobbling, fringe blown askew"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-unorthodox-4",
+   "name": "Slavic Birch-Whisk Steam Zealot",
+   "twist": "a bathhouse keeper who believes steam and a good birch thrashing cure every ill in the world, from gout to treason, has thrashed two dukes back to health, and grumbles that nobody ever washes behind the ears",
+   "personality": "Serene in his creed and cranky about all else; lectures at length and is annoyingly often right.",
+   "archetypes": [
+    "zealot",
+    "curmudgeon"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair skin flushed from steam, wide flat cheekbones, a strong hooked nose, light green eyes, deep frown lines, a thick wheat-brown moustache over a stubbled jaw, and damp cropped wheat-brown hair",
+   "bodyText": "bara build, broad heavy shoulders, a deep slabbed chest, thick arms and sculpted abs, big bare thighs, fair skin flushed pink and beaded with water, wheat-brown hair on the chest, stomach and legs",
+   "heightCm": 185,
+   "clothes": "a bell-shaped grey felt bath cap, a short fitted white linen loincloth knotted at the hip, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a twisted green cord round one bicep, felt wrist wraps, woven birch-bark shoes tied up the bare calves",
+   "clothingSubtype": "bathhouse loincloth and felt cap",
+   "kit": "a pair of long leafy birch whisks, their twigs bound and cored with iron wire, with cord-wrapped handles",
+   "variant": "paired iron-wired birch whisks",
+   "work": "Nature: birch and herb gathering; bends a branch down and cuts the leafy twigs, then binds them into a tight bundle",
+   "palette": [
+    [
+     "birch leaf green",
+     "#7ea247"
+    ],
+    [
+     "bleached linen",
+     "#f0e8d5"
+    ],
+    [
+     "felt grey",
+     "#8b847a"
+    ]
+   ],
+   "pose": "Feet planted wide, hips twisted hard, he whips both birch whisks level across his body from right to left at chest height, leafy twigs bent back by the speed, a few green leaves flying loose. Stomach muscles clench, bare thighs brace, steam lifts off his wet shoulders. He scowls under the felt cap, mouth open in mid-lecture.",
+   "shape": "side swing",
+   "setting": "At noon, in clear cold, at the Westerners' home: a European walled city, a stone castle on a hill, frosted grass by the road.",
+   "faces": [
+    "calm, unimpressed green stare under the felt cap, moustache level",
+    "a broad, righteous grin beneath the moustache, flushed cheeks shining",
+    "frown lines cut deep, moustache bristling, teeth bared mid-scolding",
+    "cap slipping over one brow, eyes popping, face beet red, moustache askew"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-unorthodox-5",
+   "name": "Nordic False-Eyepatch Board Gambler",
+   "twist": "a dice cheat who so adores his one-eyed captain that he wears a patch over a perfectly good eye, copies the man's laugh and swagger, and settles every lost wager by throwing the iron-edged game board",
+   "personality": "Loud, lucky and crooked; will bet his boots on a raindrop, and quotes his captain in every sentence.",
+   "archetypes": [
+    "gambler",
+    "hero worshipper"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair cold-pinked skin, a long straight nose broken once, a bright ice-blue right eye, a black patch over the left eye, a wide mouth with a chipped tooth, a clean-shaven heavy jaw, and long copper-red hair shaved at one side",
+   "bodyText": "musclegut build, big muscles with a big round belly, heavy bare chest and thick throwing arms, fair cold-pinked skin wet with rain, no body hair",
+   "heightCm": 190,
+   "clothes": "a sleeveless grey wolf-fur vest hanging wide open over his bare chest and round belly, a turquoise wool sash wound low under the belly, fitted ochre-orange hide breeches laced open down the outer thighs, fur-topped boots, a silver arm ring, a cord of bone dice round the neck",
+   "clothingSubtype": "open-furred raider gambler",
+   "kit": "a round oak game board carved with plain squares, its rim banded in sharpened iron, on a long tether cord tied to his right wrist, a pouch of bone game pieces at the belt",
+   "variant": "iron-edged tafl board",
+   "work": "Roguery: lock and purse work; feels a lock open with two bent picks, then palms the coins up his sleeve",
+   "palette": [
+    [
+     "sash turquoise",
+     "#1d9fa3"
+    ],
+    [
+     "wolf fur grey",
+     "#9b9fa5"
+    ],
+    [
+     "ochre orange",
+     "#d87a20"
+    ]
+   ],
+   "pose": "Uncoiled from a discus spin, weight thrown onto his bent left leg and right leg swinging behind, he has just loosed the iron-edged board. It flies flat a forearm beyond his open right hand, tether cord trailing from the wrist. Left arm flung back for balance, belly twisting, he grins wide with his one bare eye alight.",
+   "shape": "throw or toss",
+   "setting": "At dusk, in rain, at the Northerners' home: a Nordic longhouse town, dark timber, snowy roofs, a frozen fjord.",
+   "faces": [
+    "one ice-blue eye steady and weighing the odds, mouth half-smiling",
+    "a huge chipped-tooth grin, chin up, patch tilted at a jaunty angle",
+    "copper brows crashing down, bare eye blazing, jaw clenched hard",
+    "patch slid up to show the good eye beneath, both eyes wide, face crimson"
+   ]
+  },
+  {
+   "id": "northerner-man--melee-unorthodox-6",
+   "name": "Slavic Watchful-Sled Napping Guardsman",
+   "twist": "a guardsman sure that every quiet place is an ambush, who paints staring eyes on his iron-runnered sled so that it can keep watch while he naps in it, and fights by hiding underneath and kicking",
+   "personality": "Drowsy and terrified in equal parts; does nothing he can avoid, and sleeps with one eye open.",
+   "archetypes": [
+    "slacker",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a Slavic face with milky fair skin, round full cheeks, a soft button nose, heavy-lidded grey-brown eyes with shadows beneath, a short fluffy dark-blond beard, and flattened dark-blond hair sticking up at the crown",
+   "bodyText": "chubby build, a big soft belly, full cheeks, thick soft thighs and little visible muscle, milky fair skin, dark-blond hair on the chest and the backs of the hands",
+   "heightCm": 186,
+   "clothes": "a powder-blue guardsman's kaftan with rows of marigold braid loops, half unhooked so the cream shirt and a wedge of soft hairy chest show, straining over the belly, a marigold sash tied crooked, roomy cocoa-brown trousers, down-at-heel brown boots, a fur-trimmed blue cap",
+   "clothingSubtype": "unhooked Slavic guard infantry kaftan",
+   "kit": "a man-long wooden sled with sharpened iron runners and a high curled prow, painted with flowers and two big staring eyes, a fine paintbrush, a small clay paint pot",
+   "variant": "iron-runnered painted sled",
+   "work": "Artistry: folk painting on wood; loads the brush from a clay pot, then pulls one slow curling petal along the board",
+   "palette": [
+    [
+     "powder blue",
+     "#7db0d8"
+    ],
+    [
+     "marigold",
+     "#e9b636"
+    ],
+    [
+     "cocoa brown",
+     "#5b3b29"
+    ]
+   ],
+   "pose": "Sunk on his back in the painted sled, soft belly up and ankles crossed over its curled prow, he hugs the clay paint pot to his chest with his left hand. The brush droops from his right fingers over the sled's edge, its tip wet with blue. One eye is shut; the other stares wide open, brow hitched high.",
+   "shape": "recline or lie",
+   "setting": "In the afternoon, in thin fog, at the sleeping saint: a giant reclining saint carved from a brown cliff, marigold garlands, moss-green feet, a narrow road.",
+   "faces": [
+    "heavy-lidded, worried look, a smear of blue paint on one cheek",
+    "a slow, smug, sleepy grin, round cheeks bunched, cap tipped back",
+    "brows knotted, cheeks puffed, grey-brown eyes glaring with lost sleep",
+    "both eyes bulging, beard on end, cap jumping off his hair, mouth agape"
+   ]
+  }
+ ],
+ "tokens": 11582,
+ "secs": 106
+}

@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "orc-man--negotiation-1",
+   "name": "Self-Bidding Contract Auctioneer",
+   "twist": "the company's contract-seller, who auctions its services from the tabletop, always offers himself as the first lot, and drives up the price by bidding on himself",
+   "personality": "Boundlessly loud and sunny, in love with his own reflection, and sulks for an hour if nobody bids",
+   "archetypes": [
+    "genki",
+    "narcissist"
+   ],
+   "changed": "",
+   "face": "a handsome broad-jawed orc face with bright emerald-green skin, short polished tusks capped in gold, sparkling amber eyes, thick groomed brows and a long sunny-blond mane brushed back in waves",
+   "bodyText": "bara build, a towering orc with huge shoulders, a massive chest and sharply sculpted abs, emerald-green skin, his midriff and left arm bare",
+   "heightCm": 199,
+   "clothes": "a mirror-polished gilt breastplate cropped above the bare abs, one oversized fluted pauldron and full plate arm on the right side, a short peacock-blue half-cape pinned at the left shoulder, fitted ivory breeches, gilt knee-high greaves over brown boots",
+   "clothingSubtype": "one-shouldered gilded parade half-plate with a bare midriff",
+   "kit": "a large brass auction handbell with a turned wooden handle, a small round hand mirror hanging at the belt",
+   "variant": "auction handbell",
+   "work": "contract auctioneer: rings the handbell high over the bidders, then sweeps an open palm down his own breastplate to show off the lot",
+   "palette": [
+    [
+     "mirror gold",
+     "#d9a62e"
+    ],
+    [
+     "peacock blue",
+     "#12708f"
+    ],
+    [
+     "ivory",
+     "#efe6d0"
+    ]
+   ],
+   "pose": "One boot planted up on a table edge, hips cocked and chest thrown out, he raises the brass handbell high above his head in his plated right hand, while his bare left hand spreads proudly across his own gilt breastplate; blond mane tossed back, grinning wide with his chin lifted.",
+   "shape": "overhead",
+   "setting": "In the afternoon, dusty, in the bent stag hostel: an old timber hunting hostel, red stag cloth, cast brass spurs on the walls, one long oak table.",
+   "faces": [
+    "chin tilted up, one groomed brow raised, a pleased little smile as if posing for a portrait",
+    "a huge dazzling grin, gold-capped tusks gleaming, eyes sparkling, mane tossed back",
+    "brows slammed down, lower lip jutting in a furious wounded sulk, tusks bared",
+    "jaw dropped, eyes round with disbelief, cheeks flushed dark green, a lock of blond hair fallen over his nose"
+   ]
+  },
+  {
+   "id": "orc-man--negotiation-2",
+   "name": "Two-Tally Water Broker",
+   "twist": "a soft-voiced go-between who settles water rights between hill farms, gives each side one half of a bamboo tally, and never mentions that the halves do not match",
+   "personality": "Velvet-gentle to your face, quietly merciless once you turn away, and always amused by something he will not explain",
+   "archetypes": [
+    "two-faced",
+    "mysterious"
+   ],
+   "changed": "",
+   "face": "a long, striking orc face with slate grey-green skin, narrow pale-gold eyes, high sharp cheekbones, slim straight tusks, a thin scar through the left lip and straight black hair half tied up, wet strands framing the jaw",
+   "bodyText": "bara build, very broad shoulders, a thick heavy chest and sculpted abs filling out his plain clothes, slate grey-green skin showing at the throat, forearms and bare feet",
+   "heightCm": 193,
+   "clothes": "a plain deep-indigo wrapped cotton jacket ending at the waist, sleeves rolled to the elbow, a short rice-straw rain cape over the shoulders and back, fitted moss-grey work trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, the trousers rolled to mid-calf, bare feet",
+   "clothingSubtype": "plain hill-farmer's work clothes with a straw rain cape",
+   "kit": "two split halves of a bamboo tally stick, a small oiled-paper lantern, a bundle of spare tallies tied at the back of the belt",
+   "variant": "split bamboo tally",
+   "work": "water-rights broker: splits a notched bamboo tally with a twist of both wrists, then offers one half forward with a small bow",
+   "palette": [
+    [
+     "deep indigo",
+     "#25305c"
+    ],
+    [
+     "rice straw",
+     "#c8ad6a"
+    ],
+    [
+     "moss grey",
+     "#6b7260"
+    ]
+   ],
+   "pose": "He leans his back against a wooden pole, one knee bent and the bare sole resting on it, holding two mismatched halves of a bamboo tally side by side before his chest, one in each hand; head tipped down, pale eyes lifted, a thin private smile, rain dripping from his straw cape.",
+   "shape": "lean",
+   "setting": "At night, in rain, in the terrace paddies: flooded mirror-bright terraces, low mud banks, vivid green shoots, straw hats hanging on a pole, one lit paper lantern hung beside them.",
+   "faces": [
+    "eyes half-lidded, a faint closed-lip smile that gives nothing away",
+    "a slow, knowing grin on one side of the mouth, slim tusks showing, one brow raised",
+    "the smile gone, eyes narrowed to cold gold slits, jaw set hard",
+    "eyes wide, lips parted mid-word, a dark flush across the cheekbones, wet hair stuck to his forehead"
+   ]
+  },
+  {
+   "id": "orc-man--negotiation-3",
+   "name": "Egg-Cradling Truce Novice",
+   "twist": "a novice peacemaker on his first posting, who has sworn no blood will be shed at any table he sets, and disarms quarrellers with a sash while keeping the shrine's eggs from harm",
+   "personality": "Gentle, devout and tireless, tries ten times as hard as anyone asks, and lets slip a surprisingly earthy joke once the blades are down",
+   "archetypes": [
+    "saint",
+    "earnest rookie"
+   ],
+   "changed": "",
+   "face": "a fresh, open young adult orc face with pale sage-green skin, warm hazel eyes, a strong straight nose, small blunt tusks, a dusting of darker green freckles and short tousled russet curls",
+   "bodyText": "hunk build, firm round chest, trim waist, defined abs and strong thighs, pale sage-green skin with a light sheen of sweat, the chest, stomach and outer thighs bare",
+   "heightCm": 183,
+   "clothes": "a sleeveless coral silk vest hanging fully open over the bare chest, a wide jade sash belt, a milk-white wrapped skirt slit to both hips over short fitted white shorts, coral cloth wraps round the forearms, flat rope sandals tied up the calves",
+   "clothingSubtype": "open-chested shrine peacemaker's silks with a hip-slit skirt",
+   "kit": "a long white silk truce sash with a small jade weight at each end, one pale snake egg",
+   "variant": "weighted truce sash",
+   "work": "truce mediator: lays the white sash straight across the table between two sides, then presses both open palms down on it",
+   "palette": [
+    [
+     "coral",
+     "#f0705a"
+    ],
+    [
+     "milk white",
+     "#f4efe2"
+    ],
+    [
+     "jade",
+     "#2f9c7c"
+    ]
+   ],
+   "pose": "In a deep forward lunge, front knee bent and back leg stretched long, he snaps the white sash out from his extended right hand, its far end coiled tight round the hilt of a curved sabre caught in mid-air; his left hand cups the pale egg safely against his bare chest, brows knit, mouth set in earnest effort.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, clear, in the snake shrine: lemon-yellow walls, plaster serpents winding up the pillars, live green snakes among milk saucers, eggs in baskets, one curved sabre in the air.",
+   "faces": [
+    "calm, warm gaze and a soft, patient smile, curls falling over the brow",
+    "a bright, proud grin with blunt tusks showing, freckled cheeks lifted, a sly glint in the eyes",
+    "brows drawn down hard, jaw squared, eyes blazing with stubborn resolve",
+    "eyes huge, mouth a wobbling open line, cheeks and ears flushed deep green, curls standing on end"
+   ]
+  },
+  {
+   "id": "orc-man--negotiation-4",
+   "name": "Scrap-Weight Ransom Haggler",
+   "twist": "a penny-pinching ransom-buyer who gets captives out of slavers' houses by proving their chains are worth more than the asking price, and keeps count of every copper by which he has beaten one rival broker",
+   "personality": "Sour, stingy and fiercely competitive; complains that every rescue is ruining him and has never walked away from one",
+   "archetypes": [
+    "miser",
+    "rival"
+   ],
+   "changed": "",
+   "face": "a hard, good-looking orc face with ochre-olive skin, sharp yellow-green eyes, a crooked once-broken nose, one chipped tusk, short stubble and an ash-brown braid running back between shaved temples",
+   "bodyText": "hunk build, tall and hard, with wide shoulders, a full chest, a narrow waist, tight abs and long powerful legs, ochre-olive skin, nearly all of the torso and thighs bare",
+   "heightCm": 197,
+   "clothes": "two crossed dark-brown leather straps over the bare chest with small copper coins riveted along them, very short fitted black-brown hide shorts, a wide patched belt with a fat locked purse, one sour-lime scarf knotted round the neck, worn knee-high boots with mismatched laces",
+   "clothingSubtype": "coin-studded straps and short hide shorts, thriftily patched",
+   "kit": "a long copper-bound steelyard scale with a hook and a sliding weight, a fat locked purse at the belt",
+   "variant": "steelyard scale",
+   "work": "ransom haggler: hoists the steelyard with a load on its hook, then nudges the sliding weight one notch along the beam",
+   "palette": [
+    [
+     "tarnished copper",
+     "#a85c32"
+    ],
+    [
+     "black-brown hide",
+     "#2c211d"
+    ],
+    [
+     "sour lime",
+     "#a9b83a"
+    ]
+   ],
+   "pose": "Feet wide and back arched against the load, he heaves the steelyard up by its top ring in his flexed right fist, a heavy bundle of empty iron manacles dangling from its hook; his left thumb and finger pinch the sliding weight on the beam, and he smirks sideways with one eye narrowed.",
+   "shape": "haul carry or drag",
+   "setting": "At dawn, in gloom, in the taken temple: old stone columns, cage wagons, iron collars on a peg rack, one heavy bundle of empty manacles.",
+   "faces": [
+    "one eye narrowed, mouth pressed flat, sizing up what you are worth",
+    "a sharp, triumphant smirk with the chipped tusk showing, brows high",
+    "teeth clenched, nostrils flared, a vein standing out at the shaved temple, eyes burning",
+    "eyes bulging, jaw hanging in horror as if just told the price, stubbled cheeks flushed"
+   ]
+  },
+  {
+   "id": "orc-man--negotiation-5",
+   "name": "Platter-Shield Tribute Broker",
+   "twist": "a caravan passage-broker who buys safe roads with silver gifts, adores whichever client is richest, and is certain each delivery will be the one where he gets eaten",
+   "personality": "Sugary and clinging wherever there is money, trembling everywhere else, and somehow still brings every caravan through",
+   "archetypes": [
+    "kanedere",
+    "nervous wreck"
+   ],
+   "changed": "",
+   "face": "a round-cheeked, handsome orc face with deep teal-green skin, large dark violet eyes, short thick tusks with silver rings, a neat pointed goatee and glossy black curls slicked back with one coming loose",
+   "bodyText": "musclegut build, big muscles with a big round belly, thick arms and a heavy chest straining his clothes, deep teal-green skin showing only at the face and hands",
+   "heightCm": 181,
+   "clothes": "a tightly fitted aubergine brocade doublet with a high collar and a long row of silver buttons straining over the round belly, snug rose-pink slashed sleeves, close-fitted dark aubergine breeches, polished black boots with silver buckles, silver rings on every finger",
+   "clothingSubtype": "snug, showy merchant-broker's brocade doublet and breeches",
+   "kit": "a large round engraved silver tribute platter, a small jewelled casket",
+   "variant": "silver tribute platter",
+   "work": "passage broker: buffs the silver platter in quick circles with his cuff, then holds it out at full arm's length while leaning away",
+   "palette": [
+    [
+     "aubergine",
+     "#5a2350"
+    ],
+    [
+     "tribute silver",
+     "#b9bec6"
+    ],
+    [
+     "rose pink",
+     "#d9799a"
+    ]
+   ],
+   "pose": "Shrinking back on his heels with knees bent together, he holds the big silver platter up before his shoulder like a shield in his left hand, peeking over its rim with wide violet eyes and a strained, ingratiating smile; his right arm hugs the jewelled casket tight against his round belly, grey ash dusting his curls.",
+   "shape": "brace or block",
+   "setting": "At noon, in ashfall, in the noon nose stones: a canyon bend, tall scent stacks, dark scent plaits, ringed sandstone guideposts, square ochre hide panels.",
+   "faces": [
+    "a polite, tight smile, brows pinched with worry, one bead of sweat at the temple",
+    "a beaming, honeyed grin, violet eyes shining, ringed tusks gleaming, one brow raised",
+    "cheeks puffed, brows crushed together, teeth gritted in a trembling, indignant glare",
+    "eyes enormous, mouth stretched in a silent shriek, curls sprung loose, cheeks flushed dark teal"
+   ]
+  }
+ ],
+ "tokens": 7744,
+ "secs": 70
+}

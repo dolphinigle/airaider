@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "westerner-man--melee-natural-or-beast-1",
+   "name": "Roman Toadstone Copper-Biter",
+   "twist": "a silver-haired miner who blows a month's gold on one gaudy trinket before noon, then argues over a single copper of toll until dark",
+   "personality": "cheerful, wasteful and stingy by turns, never sorry for long",
+   "archetypes": [
+    "spendthrift",
+    "miser"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair weathered skin, a strong high-bridged nose, deep laugh lines, heavy-lidded amber eyes, short swept-back silver hair and a trimmed silver beard",
+   "bodyText": "a mature build, broad-shouldered and solid with firm older muscle, fair weathered skin bare and wet across the smooth chest, stomach and thighs",
+   "heightCm": 179,
+   "clothes": "a moss-gold wool half-tunic pinned at one shoulder and fallen open to the waist, baring most of the chest and one whole side, a short pleated coral kilt slit high on both thighs, a wide bronze-studded belt, laced miner's sandals, a round brown toadstone jewel on a brow cord",
+   "clothingSubtype": "one-shouldered Roman miner's half-tunic",
+   "kit": "bronze knuckle guards with blunt webbed digging claws, a gaudy jewelled goblet, one worn copper coin, a flat empty purse on the belt; his beast form, a huge warty bronze-green toad with gold eyes",
+   "variant": "toad beast form, webbed digging claws",
+   "work": "Mining: scoops loose ore from the seam with his webbed claws, then tips it into a basket and picks through it for anything that glitters",
+   "palette": [
+    [
+     "moss gold",
+     "#8a8427"
+    ],
+    [
+     "wet coral",
+     "#e0694e"
+    ],
+    [
+     "toadstone brown",
+     "#4b3526"
+    ]
+   ],
+   "pose": "Sitting slumped with knees wide and one sandalled foot stretched out, he bites down on a worn copper coin held in his right hand, one eyebrow raised. His left hand rests a gaudy jewelled goblet on his thigh, brimming with rainwater. Behind him his huge bronze toad squats in the same sulky slump.",
+   "shape": "sit",
+   "setting": "In the afternoon, in rain, at the sluice gate: massive rusted iron gates, white water jets, a lion-mouth spout, slimy weed curtains; a low stone ledge.",
+   "faces": [
+    "heavy-lidded amber eyes on the viewer, one brow slightly raised, mouth set in a dry half-smile",
+    "a broad roguish grin, laugh lines deep, chin tipped up, eyes bright",
+    "brows hard down, jaw jutting through the silver beard, lips pressed tight, glaring",
+    "eyes popping, mouth fallen open, cheeks red, the brow jewel slipped crooked"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-natural-or-beast-2",
+   "name": "European Cup-Sniffing Mountain Hound",
+   "twist": "a gentle-voiced infiltrator who wishes peace on everyone he meets, and sniffs every cup, pillow and handshake they offer him for poison",
+   "personality": "serene and kind on the surface, quietly certain that everybody is plotting",
+   "archetypes": [
+    "saint",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a European face, fair ruddy skin, a broad straight nose, round cheeks, soft drooping hazel eyes, thick wavy chestnut hair with one white streak and a full chestnut beard",
+   "bodyText": "a bear build, very broad and heavy with thick arms, a deep chest and a solid round belly, fair ruddy skin showing at the face and throat",
+   "heightCm": 184,
+   "clothes": "a close-fitted quilted russet wool jerkin laced tight down both sides and straining over the chest, belly and upper arms, snug cream wool sleeves, fitted cream breeches, tall russet boots with soft felt soles, an alpine-blue neckcloth, a small oak tasting cask hung at the throat",
+   "clothingSubtype": "laced quilted mountain traveller's jerkin",
+   "kit": "padded hide paw gloves with short blunt iron claws, a small oak tasting cask at the throat, a ring of lockpicks on the belt; his beast form, a giant russet-and-white mountain hound",
+   "variant": "mountain hound form, paw gloves",
+   "work": "Roguery: sniffs along a locked chest for poisoned needles, then eases its lock open with a pick held between two claws",
+   "palette": [
+    [
+     "hound russet",
+     "#8a3f1d"
+    ],
+    [
+     "warm cream",
+     "#efe2c6"
+    ],
+    [
+     "alpine blue",
+     "#3f74b5"
+    ]
+   ],
+   "pose": "Sunk into a deep forward step, his whole weight behind a straight right arm, he drives an open paw-gloved palm into a bronze shield that folds inward around his hand. His left palm lies flat over his heart. His smile is calm, his eyes sharp and sidelong. Behind him his giant hound lunges with the same paw outstretched.",
+   "shape": "thrust or lunge",
+   "setting": "At night by firelight, in a storm, in the Dragonkin' home: a fortress carved into a volcano, lava falls; a buckling bronze shield.",
+   "faces": [
+    "soft drooping hazel eyes on the viewer, a tranquil closed smile, head slightly bowed",
+    "a warm confident grin through the chestnut beard, round cheeks lifted",
+    "smile gone, brows lowered, nostrils flared, a cold suspicious stare",
+    "eyes huge, cheeks puffed and scarlet, lips pursed around a mouthful of bad wine"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-natural-or-beast-3",
+   "name": "European Birthday-Keeping Vulture Captain",
+   "twist": "a captain who embraces every recruit, remembers all their birthdays, and has already decided in which order he will spend them",
+   "personality": "warm, attentive and generous, without one grain of mercy underneath",
+   "archetypes": [
+    "deredere",
+    "affably evil"
+   ],
+   "changed": "",
+   "face": "a European face, fair rosy skin, a long hooked nose, high cheekbones, pale gold eyes rimmed with dark lashes, tousled copper-blond hair, clean-shaven with a cleft chin",
+   "bodyText": "a hunk build, tall with wide shoulders, a full chest, a narrow waist and strong thighs, fair rosy skin showing at the open collar and forearms",
+   "heightCm": 186,
+   "clothes": "a plain saffron linen shirt with the sleeves rolled to the elbow and the collar unlaced, tucked into fitted slate wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, a plain belt, worn black riding boots, a short ruff of rust-gold feathers at the back of the neck",
+   "clothingSubtype": "plain shirt and breeches with a feather ruff",
+   "kit": "hooked black iron talons over the fingertips of both hands, a string of knotted birthday ribbons tied at the belt; his beast form, a great bearded vulture with a rust-gold breast and slate wings",
+   "variant": "bearded vulture form, fingertip talons",
+   "work": "Leadership: taps the weak points on a drill dummy with one talon, then claps each recruit on the back and steers him into line",
+   "palette": [
+    [
+     "saffron",
+     "#e39a2d"
+    ],
+    [
+     "slate wing",
+     "#36414d"
+    ],
+    [
+     "pale bone",
+     "#dcd3bf"
+    ]
+   ],
+   "pose": "Standing tall at ease with his boots apart, he hugs a wired skeleton to his side, his left arm slung fondly round its shoulder bones, while one black talon of his right hand slips neatly between two of its ribs. He beams like a proud host. Behind him his great vulture spreads one slate wing in the same embrace.",
+   "shape": "power stance",
+   "setting": "At dawn, in clear weather, in the university theatre: steep oval standing rings, a white marble table, trays of saws, wax models; a wired skeleton on a stand.",
+   "faces": [
+    "pale gold eyes resting kindly on the viewer, a small welcoming smile, head tilted",
+    "a dazzling open grin, eyes creased, cleft chin lifted",
+    "the smile kept but thin, eyes flat and cold, hooked nose lowered toward the viewer",
+    "brows shot up, mouth a round o, a blush across the cheekbones, neck feathers puffed out"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-natural-or-beast-4",
+   "name": "European Throne-Sprawled Moth Tailor",
+   "twist": "a tailor who has not taken a day off in eleven years, resews the robes of emperors without asking because the hems offend him, and wears almost nothing since no cloth yet deserves him",
+   "personality": "tireless, exact and insufferably pleased with every stitch",
+   "archetypes": [
+    "smug",
+    "workaholic"
+   ],
+   "changed": "",
+   "face": "a European face, fair skin with a dusting of freckles, a narrow straight nose, sharp cheekbones, sly grey-violet eyes with faint shadows beneath, silky ash-brown hair parted to one side, a thin neat moustache",
+   "bodyText": "a hunk build, compact and well cut, with a full smooth chest, defined abs, round shoulders and thick thighs, fair freckled skin bare nearly all over",
+   "heightCm": 176,
+   "clothes": "a thick collar of plum-grey fur sitting on bare shoulders, crossed rose wool cords over the bare chest, a small wine-red reindeer-hide loincloth on a braided northern belt, fur-topped wine boots to mid-calf, feathered bronze moth antennae on a thin brow band",
+   "clothingSubtype": "northern fur collar and loincloth",
+   "kit": "small hooked silver thumb-spurs, a long bone needle with rose thread, a half-mended purple robe; his beast form, a giant emperor moth with rose eyespots on plum-grey wings",
+   "variant": "emperor moth form, hooked thumb-spurs",
+   "work": "Tailoring: pins a torn seam flat with one thumb-spur, then draws the needle through in long even pulls",
+   "palette": [
+    [
+     "moth plum",
+     "#8c6c92"
+    ],
+    [
+     "eyespot rose",
+     "#f2afa6"
+    ],
+    [
+     "deep wine",
+     "#541f35"
+    ]
+   ],
+   "pose": "Sprawled sideways across a broad seat, his back against one armrest and both booted legs hooked over the other, he draws a bone needle out to the full length of his right arm. His left hand pinches the hem of a purple robe spread over his bare stomach. He smirks straight at us. His giant moth drapes its wings behind.",
+   "shape": "recline or lie",
+   "setting": "At noon, in clear weather, in the emperor's box: a high balcony of purple marble, a gold throne beneath a shell canopy, lion armrests, a steep drop.",
+   "faces": [
+    "sly half-lidded eyes on the viewer, one corner of the thin moustache lifted",
+    "a full self-satisfied grin, chin high above the fur collar, one brow arched",
+    "eyes narrowed to slits, nose wrinkled, lips curled, antennae tipped forward",
+    "eyes wide, freckled cheeks burning, mouth gaping, hair fallen over one eye, antennae askew"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-natural-or-beast-5",
+   "name": "Roman Pack-Stacked Tortoise Legionary",
+   "twist": "a legion alchemist who has never managed to say no, so he carries the whole squad's packs into every battle and says sorry to each man he flattens",
+   "personality": "timid, obliging and mortified by his own strength",
+   "archetypes": [
+    "doormat",
+    "shrinking violet"
+   ],
+   "changed": "",
+   "face": "a Roman face, fair pink-cheeked skin, a large rounded nose, soft full cheeks, worried dark brown eyes under thick straight brows, cropped black curls, a short black beard",
+   "bodyText": "a bear build, huge and rounded with sloping heavy shoulders, thick forearms, a wide chest and a big solid belly, fair skin showing at the forearms and knees",
+   "heightCm": 179,
+   "clothes": "a faded grey-green legion tunic, fitted over the chest and belly and ending above the knee, a wide violet soldier's scarf pulled up to the chin, a studded military belt with hanging hide strips, a short ochre marching cape, knee wraps and hobnailed sandals",
+   "clothingSubtype": "Roman infantry marching uniform",
+   "kit": "iron knuckle guards shaped like a tortoise beak, a tall bundle of five soldiers' packs, bedrolls and tin cups strapped to the back, a padded roll of corked flasks on the belt; his beast form, an enormous ochre-shelled tortoise",
+   "variant": "tortoise form, beak knuckles",
+   "work": "Alchemy: grinds sulphur crust in a bowl with his iron knuckles, then pours it slowly into a flask through a cloth",
+   "palette": [
+    [
+     "shy violet",
+     "#6f4fc0"
+    ],
+    [
+     "legion grey-green",
+     "#66735a"
+    ],
+    [
+     "shell ochre",
+     "#cfa23f"
+    ]
+   ],
+   "pose": "Bent nearly double beneath a tower of packs and bedrolls strapped to his back, trudging with one knee high and his left hand gripping the straps, he throws his beak-knuckled right fist out sideways, bursting a large clay jar into shards. He winces an apology over his violet scarf. Behind him his enormous tortoise plods under its shell.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in the cold, in the mud baths: a low cavern, bubbling grey mud pits, ochre clay, thick hanging ropes; a large clay jar.",
+   "faces": [
+    "worried brown eyes peeking at the viewer over the violet scarf, brows tilted up",
+    "a surprised, proud grin breaking above the lowered scarf, round cheeks glowing",
+    "thick brows drawn hard together, jaw clenched, cheeks red, finally angry",
+    "scarf yanked up to the nose, eyes enormous, whole face crimson, shoulders hunched to the ears"
+   ]
+  },
+  {
+   "id": "westerner-man--melee-natural-or-beast-6",
+   "name": "European Going-My-Way Swan Knight",
+   "twist": "an ageing knight who shadows the company's recruits through every danger, bows to whatever attacks them before breaking it, and insists that he merely happens to be walking the same road",
+   "personality": "immaculate manners, a savage temper and a soft heart he flatly denies",
+   "archetypes": [
+    "tsundere",
+    "gentleman"
+   ],
+   "changed": "",
+   "face": "a European face, pale fair skin, a long aristocratic nose, fine creases around icy blue eyes, black brows, shoulder-length white hair tied at the nape, a sharp white goatee",
+   "bodyText": "a mature build, upright and long-legged with square shoulders, a firm chest and lean strong thighs, pale fair skin showing at the throat and upper arms",
+   "heightCm": 180,
+   "clothes": "a white-lacquered catfolk scale cuirass with curling gilt edges and a high collar, layered feather-shaped shoulder plates, bare upper arms above white vambraces, jade silk trousers gathered into white greaves, pointed orange knee plates shaped like a swan's bill, a jade sash knotted at the back",
+   "clothingSubtype": "catfolk lacquered scale armour",
+   "kit": "pointed swan-bill knee plates, white vambraces edged with steel feather blades; his beast form, a giant white swan with an orange bill and spread wings",
+   "variant": "swan form, bill-shaped knee plates",
+   "work": "Survival: wades in to test a ford with his own weight, then breaks reeds and bundles them into dry bedding for the camp",
+   "palette": [
+    [
+     "swan white",
+     "#f3f3ee"
+    ],
+    [
+     "bill orange",
+     "#f07a1c"
+    ],
+    [
+     "court jade",
+     "#1f9a82"
+    ]
+   ],
+   "pose": "High in the air with his whole body clear, he drives his pointed right knee up and forward through a hanging wet hide, which rips open around it. His left leg trails long, both feather-bladed arms sweep back like wings, his white hair streams. His chin is haughty, his cheeks faintly pink. Behind him his giant swan beats upward.",
+   "shape": "leap",
+   "setting": "At dusk, in thin fog, at the dye vats: a honeycomb of round clay vats, red, yellow and indigo dye, narrow mud rims, a wet hanging hide.",
+   "faces": [
+    "icy blue eyes level on the viewer, chin raised, lips politely closed",
+    "a proud gleaming grin, one black brow cocked, goatee jutting",
+    "black brows slanted low, teeth bared, eyes blazing, neck stretched tall",
+    "cheeks flaming pink, mouth open in a spluttering denial, eyes round, a white lock sprung loose"
+   ]
+  }
+ ],
+ "tokens": 10337,
+ "secs": 93
+}

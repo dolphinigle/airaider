@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 shoulder rammed behind a javelin-stuck hide drill pad, scowling (brace or block); 2 signal blanket snapped high above a rolling smoke column, beaming (overhead); 3 long low lunge driving a notched sounding staff into water, blank-faced (thrust or lunge); 4 lounging in armour, peeping one-eyed into his own order tube (lean); 5 caught from behind, trying an honour star on his own chest (turn). No shape repeats, and all five avoid the shapes already at 8. With the scenery hidden they still read as a target captain, a smoke-signal hero, a silent ford-tester, a suspicious schemer and a secret praise-seeker."
+ ],
+ "rows": [
+  {
+   "id": "southerner-man--leadership-1",
+   "name": "Desert Javelin-Catching Drill Captain",
+   "twist": "a drill captain who makes every recruit throw javelins at him, because no lesser target is worthy of his company, and who complains about each one that misses and each one that hits",
+   "personality": "Fierce, proud and foul-tempered; nothing is ever good enough, and he has never once stepped out of the way or left a recruit behind.",
+   "archetypes": [
+    "proud warrior",
+    "grump"
+   ],
+   "changed": "",
+   "face": "a Desert Arab face with tanned skin, a strong hooked nose, heavy black brows knotted together, deep-set amber eyes and a square jaw with a short black beard; thick black hair shaved at the sides and tied in a rough topknot",
+   "bodyText": "a hunk build with broad shoulders, a deep chest, hard abs and powerful thighs, the tanned skin bare and smooth across chest, stomach and arms",
+   "heightCm": 184,
+   "clothes": "an orcish war harness of two wide rust-red hide straps crossing his bare chest at a carved bone ring, one boar-hide pauldron on the left shoulder, a low-slung rust-red hide war kilt split high on both thighs, a broad belt set with bone tusks, soot-black wrapped forearms and heavy hide boots",
+   "clothingSubtype": "orcish war harness and split kilt",
+   "kit": "a thick ox-hide drill pad stuffed with straw, as broad as his chest, with two arm loops on the back and three blunt wooden javelins stuck in its front",
+   "variant": "ox-hide drill pad",
+   "work": "drill captain: braces the hide pad against a volley, then wrenches the javelins out and tosses them back",
+   "palette": [
+    [
+     "rust red",
+     "#8e2f1f"
+    ],
+    [
+     "tusk bone",
+     "#d9c9a3"
+    ],
+    [
+     "soot black",
+     "#2b2724"
+    ]
+   ],
+   "pose": "Dropped low behind the hide pad, he rams his left shoulder into its back, left forearm through the loops and right palm spread against its edge. His front knee is deeply bent, his back leg driven straight and his abs clenched. Three javelins jut from the pad as he glares over its top rim, teeth bared in a scowl.",
+   "shape": "brace or block",
+   "setting": "At night by firelight, in thin fog, on the cedar charcoal road: huge old cedar trunks, black charcoal baskets, vermilion kiln tags. An iron fire basket burns beside him.",
+   "faces": [
+    "brows low and mouth turned down, an unimpressed stare at the viewer",
+    "a fierce, proud grin with the chin lifted and one brow raised",
+    "teeth bared and nose wrinkled, a furious glare from under knotted brows",
+    "eyes popped wide and jaw dropped, cheeks darkening, the scowl completely lost"
+   ]
+  },
+  {
+   "id": "southerner-man--leadership-2",
+   "name": "Desert Smoke-Wyrm Signal Hero",
+   "twist": "a signal captain who believes his smoke signals summon the Great Cloud Wyrm, has never once sent the message he was given, and has won four battles by accident because of it",
+   "personality": "Sunny, dreamy and gloriously sure of his destiny; he names every puff of smoke and forgets what the order was.",
+   "archetypes": [
+    "airhead",
+    "chuunibyou hero"
+   ],
+   "changed": "",
+   "face": "a Desert Bedouin face with tanned skin, a long straight nose, wide dark-lashed hazel eyes, a dimpled chin and a broad easy mouth, clean-shaven; loose sun-bleached brown curls falling to the jaw under a thin gold brow cord",
+   "bodyText": "a bara build with massive shoulders, a huge chest, thick arms and sharply sculpted abs, the tanned skin smooth and almost all bare",
+   "heightCm": 186,
+   "clothes": "a very short turquoise wrapped loincloth knotted low on one hip that leaves both thick thighs bare, a narrow saffron silk sash round the waist, a tiny open turquoise shoulder cape pinned at the collarbone with a gold sunburst, wide gold armlets and flat strapped sandals",
+   "clothingSubtype": "skimpy desert hero costume",
+   "kit": "a large saffron wool signal blanket with white tassels, and a wide copper smoke pan of smouldering herbs",
+   "variant": "smoke-signal blanket",
+   "work": "signal captain: smothers the smoking pan with the blanket, then whips it up to release a great puff",
+   "palette": [
+    [
+     "turquoise",
+     "#1fa6a0"
+    ],
+    [
+     "saffron",
+     "#f0a91e"
+    ],
+    [
+     "warm white",
+     "#f3eee0"
+    ]
+   ],
+   "pose": "Feet planted on either side of the copper smoke pan, he has both arms flung high above his head, a corner of the saffron blanket gripped in each fist so it billows out behind him like wings. His back is arched, his abs stretched long and one heel lifted. Thick white smoke curls up past his hip as he beams proudly, chin high.",
+   "shape": "overhead",
+   "setting": "At dusk, under heavy cloud, in the brass hospice: a hillside almshouse terrace, cream pennant ladders, glazed clay tiles, plain brass plaques.",
+   "faces": [
+    "a dreamy half-smile, hazel eyes wide and pleasantly empty",
+    "a dazzling heroic grin, chin up and curls tossed back",
+    "brows drawn down in a grand dramatic glower, jaw set like a legend",
+    "eyes round and mouth a small open circle, blushing, having forgotten everything"
+   ]
+  },
+  {
+   "id": "southerner-man--leadership-3",
+   "name": "Desert Silent Ford-Sounding Retainer",
+   "twist": "a vanguard captain who has sounded every ford and wet ledge ahead of his lord for eleven years, lays a flat stone wherever his lord's foot should land, and answers all thanks with 'It was in the way'",
+   "personality": "Cool, blunt and unreadable; his devotion is total, and it shows only in dry boots and safe crossings.",
+   "archetypes": [
+    "kuudere",
+    "loyal retainer"
+   ],
+   "changed": "",
+   "face": "a Desert Berber face with brown skin, a narrow high-bridged nose, long heavy-lidded grey eyes, sharp cheekbones and a thin straight mouth, clean-shaven; straight black hair cropped at the nape with a long fringe swept to one side",
+   "bodyText": "a lean build, long-limbed and wiry with a narrow waist and corded forearms, the brown skin showing only at the face, throat and hands",
+   "heightCm": 175,
+   "clothes": "a plain dragonkin travelling jacket of slate-green wool with a stiff standing collar and overlapping scale-cut shoulder layers, closed to the throat with horn toggles, straight pearl-grey trousers tucked into tall oiled boots, a plain copper-brown belt and fingerless wool gloves",
+   "clothingSubtype": "plain dragonkin travelling wear",
+   "kit": "a shoulder-high ash sounding staff cut with depth notches, ringed with copper bands and shod with an iron point; a small satchel of flat stepping stones at his hip",
+   "variant": "notched sounding staff",
+   "work": "vanguard captain: drives the notched staff down to find the bottom, then sets a flat stone on the safe spot",
+   "palette": [
+    [
+     "slate green",
+     "#4f6f64"
+    ],
+    [
+     "pearl grey",
+     "#c9ccc8"
+    ],
+    [
+     "copper brown",
+     "#a3603a"
+    ]
+   ],
+   "pose": "Stretched into a long low lunge on a wet rock, front knee bent over his boot and back leg reaching far behind, he drives the notched staff steeply down into the water. His right hand pushes from the butt and his left guides the shaft. His fringe hangs forward over calm, half-lidded eyes, his face perfectly blank.",
+   "shape": "thrust or lunge",
+   "setting": "At dawn, in clear weather, at the hanging waterfall: a broad curtain of water over an overhanging cliff, ferns, rainbow spray, a bronze serpent head rising from the pool.",
+   "faces": [
+    "completely blank, heavy-lidded grey eyes level on the viewer",
+    "one corner of the mouth lifted in a small, quietly certain smile",
+    "eyes narrowed to cold slits, jaw tight, mouth a hard line",
+    "eyes suddenly wide above a deep blush, lips pressed shut, chin sinking into his collar"
+   ]
+  },
+  {
+   "id": "southerner-man--leadership-4",
+   "name": "Indian Triple-Order Commander",
+   "twist": "a commander who writes three sets of orders for every battle, two of them false, to catch the spy he is sure is among his officers, and who has now fooled himself twice",
+   "personality": "Smug, suspicious and enormously pleased with himself; he checks every knot, cup and compliment twice, and calls it genius.",
+   "archetypes": [
+    "paranoid",
+    "smug"
+   ],
+   "changed": "",
+   "face": "an Indian Rajput face with brown skin, a proud aquiline nose, sly almond-shaped dark eyes lined with kohl, one high arched brow and a full mouth under a thin curled black moustache; glossy black hair combed back to the collar",
+   "bodyText": "a hunk build with square shoulders, a full chest, strong bare arms and long muscular legs, the brown skin smooth and oiled",
+   "heightCm": 188,
+   "clothes": "a polished steel four-plate cuirass etched with peacock feathers and cut off at the waist, over a sleeveless short mail vest, steel bracers on bare arms, and tight peacock-blue breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow marigold turban band and curled-toe riding boots",
+   "clothingSubtype": "Indian four-plate armour with fitted breeches",
+   "kit": "three identical brass order tubes with marigold wax caps, one of them opened",
+   "variant": "brass order tubes",
+   "work": "company commander: seals three order tubes with wax, then shuffles them and hands one out with a smirk",
+   "palette": [
+    [
+     "peacock blue",
+     "#17497a"
+    ],
+    [
+     "polished steel",
+     "#aab2b8"
+    ],
+    [
+     "marigold",
+     "#e08a1c"
+    ]
+   ],
+   "pose": "Lounging with his back and one boot sole flat against a pillar, hips loose, he holds an opened brass tube up to one eye like a spyglass in his right hand and peeps inside. His left arm hugs the other two tubes tight to his ribs. His free eye slides toward the viewer, brow arched, with a smug, crooked smile.",
+   "shape": "lean",
+   "setting": "At noon, in gloom, in the shrine of borrowed beats: a round temple roofed like a drum, copper-braced pillars, red hide rings, crossed clubs in offering niches.",
+   "faces": [
+    "one brow arched, kohl-lined eyes weighing the viewer with quiet suspicion",
+    "a slow, superior grin that curls the moustache, eyes half closed",
+    "eyes narrowed hard and lip curled, an accusing glare",
+    "eyes bulging and mouth twisted open, sweat on the brow, moustache askew"
+   ]
+  },
+  {
+   "id": "southerner-man--leadership-5",
+   "name": "Desert Honour-Star Captain",
+   "twist": "a stone-faced captain who pins an honour star on every soldier who earns one, has never been given one himself, and has been caught trying one on when he thought nobody was looking",
+   "personality": "Grave, silent and tireless; he endures anything without a word, and a single 'well done' would undo him completely.",
+   "archetypes": [
+    "the stoic",
+    "inudere"
+   ],
+   "changed": "",
+   "face": "a Desert Persian face with fair skin, a long noble nose, large soft brown eyes under straight thick brows, a faint old scar through the left brow and a heavy jaw with neat dark stubble; dark chestnut hair in a short thick braid at the nape",
+   "bodyText": "a bara build with huge shoulders, a massive chest, thick arms and a hard sculpted waist straining every seam, the fair skin showing at the face, throat and hands",
+   "heightCm": 181,
+   "clothes": "a close-cut plum wool riding coat moulded to his chest and back and ending at the hip, quilted in fine diamonds, with a high pistachio silk collar and a tight row of cloth buttons, fitted camel-coloured wool trousers, a broad wrapped pistachio waist sash and soft knee boots",
+   "clothingSubtype": "body-hugging desert riding coat",
+   "kit": "a small silver honour star on a pistachio ribbon, and an unrolled camel-felt pouch with a row of matching stars",
+   "variant": "ribboned honour star",
+   "work": "company captain: polishes each honour star on his sleeve, then pins it on a soldier's chest with a solemn nod",
+   "palette": [
+    [
+     "plum",
+     "#5a2348"
+    ],
+    [
+     "camel",
+     "#c49a62"
+    ],
+    [
+     "pistachio",
+     "#a9bf86"
+    ]
+   ],
+   "pose": "Seen from behind at three-quarters, his broad back twisting in the tight coat and one heel lifted, he looks back over his shoulder. His right hand holds the silver star against his own breast, and his left clutches the open felt pouch at his hip. His mouth is perfectly stern, but his eyes are wide and his ears and cheeks are red.",
+   "shape": "turn",
+   "setting": "On a cold afternoon, in the glass arcade: a long arched roof of small leaded panes on timber ribs, white plaster shopfronts, window displays of gloves and tiered cakes.",
+   "faces": [
+    "grave and still, mouth level, soft brown eyes steady on the viewer",
+    "a sudden bright, eager grin, eyes shining and cheeks warm",
+    "brows straight and low, jaw clenched, a heavy silent glare",
+    "scarlet to the ears, eyes huge and hopeful, mouth wobbling between stern and delighted"
+   ]
+  }
+ ],
+ "tokens": 7862,
+ "secs": 70
+}

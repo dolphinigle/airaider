@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 relic-swapper stretched low to trade a true pearl for a painted fake: thrust or lunge. 2 weary old thief-teacher flinging his cloak wide like a net, cosh cocked low: throw or toss. 3 near-naked sworn burglar standing rigid as if he were a suit of armour, sulking: power stance. 4 armoured escape artist lounging as his own judge, open manacles on a finger: sit. 5 gleeful lock-fiend hunched ear-down over a giant padlock: kneel or crouch. No shape repeats, and all sit well under the caps (no overhead). With the scenery hidden: a swap, a fight, a bluff, a mock verdict, an obsession."
+ ],
+ "rows": [
+  {
+   "id": "orc-man--roguery-1",
+   "name": "Pearl-Swapping Temple Darling",
+   "twist": "a relic thief who hugs every priest he robs, leaves a painted clay copy in place of each treasure, and sincerely believes the gods prefer the copy because it was made with love",
+   "personality": "sunny, trusting and affectionate to everyone's face, and cheerfully slanderous about them the moment they turn away",
+   "archetypes": [
+    "idealist",
+    "two-faced"
+   ],
+   "changed": "",
+   "face": "a broad, open orc face with sea-green skin, short polished tusks, a wide flat nose, soft amber eyes, deep dimples, and thick coral-dyed hair swept back in short waves",
+   "bodyText": "a bara build, huge rounded chest and shoulders, thick arms, sculpted abs showing as ridges through the close-fitted cloth, heavy thighs; only the face, neck and hands are bare",
+   "heightCm": 185,
+   "clothes": "a waist-length quilted teal wool doublet cut close to the torso, high collar, coral lacing down both sides, long tight sleeves buttoned at the wrist; fitted cream wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; tall soft brown boots, a small padded satchel worn high on the back",
+   "clothingSubtype": "fitted burglar's doublet with a pilgrim's neatness",
+   "kit": "a fist-sized true pearl, a painted clay copy of it, a padded satchel with a fine paintbrush tucked in its strap",
+   "variant": "painted relic copy",
+   "work": "relic swapping: weighs the true piece in one palm, then slides the painted copy into its place",
+   "palette": [
+    [
+     "sea teal",
+     "#1f7f86"
+    ],
+    [
+     "bright coral",
+     "#e5785c"
+    ],
+    [
+     "pearl cream",
+     "#f1e6d0"
+    ]
+   ],
+   "pose": "Stretched forward in a long, low lunge, front knee bent deep and back leg straight behind him, he lifts the glowing true pearl away in his left hand while his right hand slides the painted clay copy forward into its place, tongue tip caught between his tusks, eyes wide with tender delight.",
+   "shape": "thrust or lunge",
+   "setting": "In the afternoon, in a dusty haze, in the drowned temple: shell totems, hanging nets, wrecked boats, tide pools. An open giant shell on a stone altar.",
+   "faces": [
+    "soft trusting smile, brows lifted, warm amber eyes on the viewer",
+    "huge dimpled grin, tusks showing, head tipped in fond confidence",
+    "sweetness gone, eyes narrowed cold, lip curled off one tusk",
+    "mouth a round O, cheeks darkened, brows shot up, caught out"
+   ]
+  },
+  {
+   "id": "orc-man--roguery-2",
+   "name": "Cloak-Casting Thieves' Tutor",
+   "twist": "a worn-out old burglar who teaches the company's novices to break out of gaols by locking them in one, then comes in himself, sighing, when they take too long",
+   "personality": "dry, tired and impossible to surprise, hard on his pupils and secretly proud of every lock they beat",
+   "archetypes": [
+    "jaded",
+    "old hand"
+   ],
+   "changed": "",
+   "face": "a weathered orc face with dull olive-green skin, heavy-lidded grey eyes, a strong broken nose, one tusk capped in brass, deep lines by the mouth, a short iron-grey beard and cropped grey hair",
+   "bodyText": "a mature bara build, towering, massive shoulders and chest, forearms thick as posts, a flat hard sculpted stomach under the shirt, powerful legs",
+   "heightCm": 196,
+   "clothes": "a plain mustard linen shirt tucked in at the waist, sleeves rolled above the elbows, under a short sleeveless plum wool jerkin ending at the waist; plain fitted brown wool breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; worn turned-down boots and a heavy tobacco-brown wool cloak, now off his shoulders",
+   "clothingSubtype": "plain working burglar's clothes",
+   "kit": "a heavy brown wool cloak, a short lead-weighted cosh with a wrist cord, a ring of skeleton keys at the hip",
+   "variant": "cloak and cosh",
+   "work": "teaching burglary: turns a skeleton key slowly for his pupils, then snaps the lock shut for them to try",
+   "palette": [
+    [
+     "tobacco brown",
+     "#6b4a2e"
+    ],
+    [
+     "mustard",
+     "#c99a2b"
+    ],
+    [
+     "faded plum",
+     "#6a4560"
+    ]
+   ],
+   "pose": "Weight driving onto his front foot, he casts the heavy brown cloak from his outstretched left hand so it billows open ahead of him like a thrown net, while his right hand holds the short cosh cocked low behind his hip, shoulders twisted, heavy-lidded face bored and utterly sure.",
+   "shape": "throw or toss",
+   "setting": "In the morning, in rain, in the guardroom: painted red brick, a wall of iron keys on hooks, a round stove, dice on a drumhead table.",
+   "faces": [
+    "heavy-lidded, unimpressed stare, mouth a flat line in the grey beard",
+    "slow crooked grin around the brass-capped tusk, one brow raised",
+    "brows low and hard, jaw set, grey eyes like a slammed door",
+    "both eyes finally wide open, beard bristling, jaw hanging loose"
+   ]
+  },
+  {
+   "id": "orc-man--roguery-3",
+   "name": "Sworn Heirloom Burglar",
+   "twist": "a fallen house's last retainer who steals back his lady's heirlooms one by one, takes nothing else, and is personally offended by how badly every mansion is dusted",
+   "personality": "solemn, incorruptible and devoted unto death, and displeased by every kindness, party and cushion he is offered",
+   "archetypes": [
+    "loyal retainer",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a handsome, severe orc face with smooth ash-grey skin, sharp cheekbones, slim straight tusks, dark wine-red eyes, a permanent frown line, and long black hair tied in a high sleek tail",
+   "bodyText": "a hunk build, broad shoulders, defined chest, cut abs and a narrow waist, long muscular legs; chest, stomach, arms and thighs bare",
+   "heightCm": 182,
+   "clothes": "a cropped black silk half-vest open over the bare chest and ending at the ribs, a wine-red silk loincloth knotted on both hips and cut high on the bare thighs, a narrow black belt of small tool loops, black cloth wraps from wrist to elbow and from ankle to knee, soft split-toed shoes",
+   "clothingSubtype": "skimpy silk night-burglar with a retainer's colours",
+   "kit": "his lady's silver crested helm, a knight's longsword, a row of slim picks on the belt",
+   "variant": "heirloom helm, slim picks",
+   "work": "heirloom recovery: lifts the piece from its stand with a cloth, then wipes the dust ring left behind",
+   "palette": [
+    [
+     "ink black",
+     "#1d1b22"
+    ],
+    [
+     "wine magenta",
+     "#a3224f"
+    ],
+    [
+     "polished silver",
+     "#c3c8cf"
+    ]
+   ],
+   "pose": "Standing rigid as a statue, heels together and bare chest lifted, he cradles the silver crested helm under his left arm and rests his right hand on the pommel of the longsword grounded point-down before him, chin level, only his sour wine-red eyes sliding toward us in pure disapproval.",
+   "shape": "power stance",
+   "setting": "At noon, in fog, in the armour hall: facing ranks of empty plate armour, crested helms, a rearing steel horse, black and white floor. One bare armour stand.",
+   "faces": [
+    "grave, level stare, mouth turned faintly down, frown line set",
+    "a small proud smirk he seems to resent, chin raised, one tusk gleaming",
+    "eyes blazing, teeth bared between straight tusks, brows drawn to a point",
+    "grey cheeks gone dark, eyes round, lips pressed in a scandalised wobble"
+   ]
+  },
+  {
+   "id": "orc-man--roguery-4",
+   "name": "Twelve-Times-Acquitted Escape Artist",
+   "twist": "a roaring escape artist who has slipped out of twelve trials, and after each one sneaks back by night to sit in the judge's place and find himself not guilty",
+   "personality": "loud, jolly and unbearably smug, loves a brawl and a drink, and loves most of all the look on a gaoler's face",
+   "archetypes": [
+    "smug tease",
+    "boisterous bruiser"
+   ],
+   "changed": "",
+   "face": "a rakish orc face with bright jade-green skin, thick curved tusks, a square jaw, laughing gold eyes, a notched eyebrow, a ring in one pointed ear, and a wild auburn mane shaved on one side",
+   "bodyText": "a hunk build, big square shoulders, strong chest under the plates, one thick arm bare to the shoulder with the bicep showing, solid thighs",
+   "heightCm": 186,
+   "clothes": "a fitted oxblood brigandine studded with brass rivets and belted at the waist, a single brass-edged steel pauldron on the left shoulder, the right arm bare but for a riveted bracer, a short mail skirt over bottle-green breeches, steel knee plates and greaves over heavy boots",
+   "clothingSubtype": "one-shouldered brigandine, swaggering rogue's armour",
+   "kit": "a pair of opened iron manacles, a wooden judge's gavel, a bent hairpin tucked behind one ear",
+   "variant": "hairpin and manacles",
+   "work": "escape craft: works a bent pin inside a manacle by touch, then shakes the cuff open off his wrist",
+   "palette": [
+    [
+     "oxblood",
+     "#7d1f24"
+    ],
+    [
+     "brass",
+     "#c8963c"
+    ],
+    [
+     "bottle green",
+     "#1f4a35"
+    ]
+   ],
+   "pose": "Sitting sprawled and sideways, one armoured leg hooked up over the chair arm and the other boot planted wide, he dangles the opened manacles from one raised finger of his bare right arm, his left hand resting the gavel on his thigh, head tilted, gold eyes half-lidded over a huge smug grin.",
+   "shape": "sit",
+   "setting": "At night by lamplight, in a storm, in the courtroom: black oak panels, an iron-barred dock, huge gold scales, rising benches. The judge's high carved chair.",
+   "faces": [
+    "lazy half-lidded look, one corner of the mouth already curling",
+    "enormous open grin, tusks and teeth, notched brow cocked",
+    "grin gone, gold eyes burning, jaw thrust forward, mane bristling",
+    "eyes popping, mouth crooked in a nervous laugh, green cheeks flushed"
+   ]
+  },
+  {
+   "id": "orc-man--roguery-5",
+   "name": "Giggling Padlock Fiend",
+   "twist": "a lock-mad housebreaker who cannot bear to see a lock shut, empties slavers' chains with no thought for the people in them, and wears every beaten padlock round his neck like a lover's gift",
+   "personality": "gleeful, unblinking and fixated, whispers endearments to locks and breaks the fingers of anyone who interrupts",
+   "archetypes": [
+    "psycho",
+    "obsessive"
+   ],
+   "changed": "",
+   "face": "a wide, wild orc face with deep moss-green skin, jagged uneven tusks, pale yellow eyes with tiny pupils, a heavy brow, a scar through the upper lip, and a wet slate-blue crest of hair down the middle of a shaved head",
+   "bodyText": "a musclegut build, big muscles with a big round belly, slab shoulders and enormous arms; chest, belly, back and arms fully bare and rain-wet",
+   "heightCm": 193,
+   "clothes": "bare-chested, a thick necklace of broken rusted padlocks hanging on the upper chest, a wide rust-brown belt slung under the belly, baggy slate-blue breeches torn off at the knee with acid-yellow patches, acid-yellow cloth wrapped round both fists, bare feet",
+   "clothingSubtype": "bare-chested housebreaker with a trophy necklace",
+   "kit": "a giant iron padlock, a long hooked pick, a necklace of broken padlocks",
+   "variant": "long hooked pick",
+   "work": "lock-breaking: feels each pin with the hooked pick, then threads the beaten lock onto his necklace",
+   "palette": [
+    [
+     "acid yellow",
+     "#b7c62e"
+    ],
+    [
+     "rust",
+     "#9c4a24"
+    ],
+    [
+     "slate blue",
+     "#3f5674"
+    ]
+   ],
+   "pose": "Squatting low on wide bare feet, round belly resting between his thighs, he hugs the giant padlock up against his cheek with his left arm, ear pressed to the iron, while his right hand eases the long hooked pick into its keyhole, pale eyes stretched wide at us over a trembling, blissful grin.",
+   "shape": "kneel or crouch",
+   "setting": "At dawn, in a storm, in the slave market: cold grey marble, a raised auction block, empty shackles in rows, a veiled justice statue, rain in the gutters.",
+   "faces": [
+    "unblinking pale stare, head tilted, a faint twitch of a smile",
+    "ecstatic jagged grin, pupils tiny, brows high, wet crest falling forward",
+    "grin frozen into a snarl, heavy brow crushed down, eyes fixed",
+    "jaw dropped in heartbreak, eyes watering, scarred lip quivering"
+   ]
+  }
+ ],
+ "tokens": 7511,
+ "secs": 68
+}

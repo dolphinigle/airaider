@@ -1,0 +1,219 @@
+{
+ "plan": [
+  "PLAN: 1 rides his own anvil through the air on a burst of gunpowder: leap. 2 jams broken spearheads between the rungs of a short iron ladder: brace or block. 3 makes a half-bow while sliding a half-glowing blade out of a snowbank: draw or aim. 4 bowls a huge round iron salt pan along on its rim like a hoop: walk or stride. 5 cups a hand behind his ear for applause, iron clapping-hands in the other fist: power stance. No shape repeats, and the table's fullest shapes (sit, lean, side swing) are avoided. With the scenery hidden they still read as a joyride, a sour deadlock, a courteous threat, a gentle errand and a curtain call."
+ ],
+ "rows": [
+  {
+   "id": "catkin-man--smithing-1",
+   "name": "Steppe-Cat Anvil-Riding Powder Smith",
+   "twist": "a roaming smith who refuses to be tied down even by his own anvil, so he blasts it into the air with gunpowder and rides it to wherever he feels like working next",
+   "personality": "Sunny, reckless and brilliant; owes rent nowhere, keeps no plan past noon, and calls every crater a useful result.",
+   "archetypes": [
+    "free spirit",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a steppe wildcat's head with short pale-sand fur, faint smoky cheek stripes, a white muzzle, one singed eyebrow tuft, wide-set ears with dark tips and bright amber eyes; no hair",
+   "bodyText": "hunk furry build, broad shoulders, firm round pecs and a tight six-pack, pale-sand fur with faint smoky spots and a lighter cream chest, a ringed black-tipped tail; chest, belly and hips' edge bare",
+   "heightCm": 175,
+   "clothes": "a cropped cobalt-blue open vest that stops above the ribs, bare chest and belly, low-slung sunflower-yellow breeches laced open down both outer thighs, two crossed hide belts hung with powder horns, soot-stained linen forearm wraps, soft ankle boots",
+   "clothingSubtype": "open-vested powder tinker",
+   "kit": "a small iron anvil with a rope grip round its waist, a short smouldering linstock, two powder horns, a light hammer in the belt",
+   "variant": "gunpowder-launched anvil",
+   "work": "Smithing: packs black powder into the hollow under the anvil; hammers a horseshoe flat on it wherever it lands",
+   "palette": [
+    [
+     "sunflower yellow",
+     "#f2bf27"
+    ],
+    [
+     "cobalt blue",
+     "#2a4fb0"
+    ],
+    [
+     "soot brown",
+     "#3a2a22"
+    ]
+   ],
+   "pose": "High in mid-air astride his small iron anvil, knees clamped to its sides and boots kicked wide, a burst of white powder smoke billowing beneath it. His right hand grips the rope round the anvil's waist, his left flings the smouldering linstock out for balance, vest and tail streaming up, mouth open in a delighted grin.",
+   "shape": "leap",
+   "setting": "At dawn, in gloom, in the thieves' quarter: crooked alleys, patched lean-tos, loot piles, a cookfire. A scorched stone block stands on the cobbles below.",
+   "faces": [
+    "Relaxed half-smile, amber eyes bright and curious, one singed brow tuft raised, ears loose",
+    "Huge fearless grin with both fangs showing, soot smudged on his white muzzle, ears pricked high",
+    "Brows slammed down, teeth bared, ears flattened sideways, amber eyes narrowed hard at the viewer",
+    "Eyes perfectly round, cheek fur blown out stiff, mouth a small crooked O, ears shot straight up"
+   ]
+  },
+  {
+   "id": "catkin-man--smithing-2",
+   "name": "Black-Lion Ladder-Rung Guild Climber",
+   "twist": "a sour guild smith who forges one new rung onto his iron ladder for every master he has outranked, fights with it, and has complained about the view from each step",
+   "personality": "Cold, tireless and impossible to please; flatters nobody, forgets no insult, and finds the top of everything badly made.",
+   "archetypes": [
+    "ambitious",
+    "sourpuss"
+   ],
+   "changed": "",
+   "face": "a black lion's head with short smoke-black fur, a heavy square muzzle, a permanently curled upper lip, a notch in the left ear and pale yellow-green eyes; thick copper-orange hair swept back into a short tail",
+   "bodyText": "bara furry build, huge shoulders, massive pecs, thick arms and sculpted abs showing through tight cloth, narrow waist, smoke-black fur with a lighter ash-grey chest, a copper-tufted tail",
+   "heightCm": 194,
+   "clothes": "a high-collared deep-teal quilted arming jacket, waist-length and tight as a second skin over chest and arms, skintight black hide breeches laced at the hips, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; ochre-stitched smith's gauntlets, a slim ochre belt, tall black boots",
+   "clothingSubtype": "fitted arming jacket and laced hide",
+   "kit": "a chest-high wrought-iron ladder with mismatched rungs, two broken black spearheads caught in it, a rivet hammer at the back of the belt",
+   "variant": "wrought-iron battle ladder",
+   "work": "Smithing: draws a new rung out on the anvil; rivets it to the rails with short hard blows",
+   "palette": [
+    [
+     "deep teal",
+     "#12606b"
+    ],
+    [
+     "guild ochre",
+     "#c9962b"
+    ],
+    [
+     "hide black",
+     "#1d1a20"
+    ]
+   ],
+   "pose": "Braced in a deep side-on stance, rear leg locked and front knee bent, both gauntleted hands clamped on the rails of his iron ladder, held slanted before his chest. Two broken black spearheads are jammed between its rungs as he wrenches it round, shoulders swelling, copper hair whipping, lip curled in plain disgust.",
+   "shape": "brace or block",
+   "setting": "At dusk, in snowfall, in the cursed city: ruined towers, hellfire braziers, hanging chains, charred ground.",
+   "faces": [
+    "Flat, unimpressed stare, upper lip faintly curled, one copper strand loose on his brow",
+    "A slow, superior smirk baring one fang, chin lifted, pale eyes gleaming with cold confidence",
+    "Muzzle wrinkled in a snarl, fangs bared, notched ear pinned back, yellow-green eyes blazing",
+    "Jaw dropped in outrage, eyes bulging, copper hair standing on end, whiskers bent every way"
+   ]
+  },
+  {
+   "id": "catkin-man--smithing-3",
+   "name": "Blue-Point Point-First Sword Courier",
+   "twist": "a courteous knight-smith who writes to each cruel lord for his sword measurements, forges him a flawless blade, and delivers it in person, point first",
+   "personality": "Warm, attentive and beautifully mannered; protects the weak without hesitation and asks after a tyrant's health while choosing the spot.",
+   "archetypes": [
+    "affably evil",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a blue-point cat's head with cream fur shading to a slate-blue mask and ears, a long elegant muzzle, neat white whiskers and calm sapphire eyes; wavy burgundy hair combed to one side and tucked behind one ear",
+   "bodyText": "hunk furry build, square shoulders, full hard pecs under fitted plate, strong bare upper arms and a trim waist, cream fur with slate-blue forearms and tail and a lighter white chest",
+   "heightCm": 176,
+   "clothes": "a fitted coral-enamelled breastplate with polished steel edges, a single coral pauldron on the left shoulder, bare upper arms, steel gauntlets, short coral tassets over snug cream breeches, a pine-green sash knotted at the hip, polished knee-high greaves",
+   "clothingSubtype": "enamelled half-plate, one-shouldered",
+   "kit": "a newly forged longsword blade with a cloth-wrapped bare tang, a small finishing hammer and a pair of slim tongs at the belt",
+   "variant": "unhilted new longsword",
+   "work": "Smithing: quenches a glowing blade in packed snow; draws it out slowly and sights the edge",
+   "palette": [
+    [
+     "coral enamel",
+     "#e5674f"
+    ],
+    [
+     "cream",
+     "#f2e6cf"
+    ],
+    [
+     "pine green",
+     "#1f5a45"
+    ]
+   ],
+   "pose": "Standing side-on in a gracious half-bow, front leg extended and weight on the back one, his right gauntlet draws the new longsword by its wrapped tang out of packed snow, the freed steel dark, the last span still glowing orange in a curl of steam. His left hand rests politely over his breastplate, and he smiles sweetly at the viewer.",
+   "shape": "draw or aim",
+   "setting": "At noon, in crisp cold, in the snow court: deep snow, trench-like dug paths, snow-capped lion statues, a red sled, icicles long as spears.",
+   "faces": [
+    "Gentle, attentive smile, sapphire eyes calm and unblinking, burgundy hair neatly in place",
+    "Charming confident grin with one fang just showing, head tilted as if welcoming a guest",
+    "Smile gone, sapphire eyes ice-cold under lowered brows, fangs set, ears turned back",
+    "Eyes wide, slate-blue ears splayed flat, mouth open mid-apology, hair fallen across his nose"
+   ]
+  },
+  {
+   "id": "catkin-man--smithing-4",
+   "name": "Eurasian-Lynx Cannonball-Flattening Pan Smith",
+   "twist": "an old siege gunner's smith who was told that there can be no more wars once the cannonballs run out, believed it, and has been hammering every one he finds into salt pans ever since",
+   "personality": "Soft-spoken, trusting and steady as a wall; gives pans to anyone who asks, and goes very still at any sudden bang.",
+   "archetypes": [
+    "innocent",
+    "haunted veteran"
+   ],
+   "changed": "",
+   "face": "a lynx's head with thick pale-rust fur, a great white cheek ruff, long black ear tufts, an old powder burn across the bridge of the nose and soft, tired green-gold eyes; no hair",
+   "bodyText": "bear furry build, barrel chest, heavy rounded belly over solid muscle, huge forearms and thick thighs, shaggy pale-rust fur with dark flecks and a lighter white chest and belly, a stubby black-tipped tail; nearly all of it bare",
+   "heightCm": 191,
+   "clothes": "a brief violet hip wrap knotted low under the belly and cut high on both thighs, a salt-white rope harness crossing the bare chest, one broad hide bracer, a violet headband behind the ear tufts, flat rope sandals",
+   "clothingSubtype": "salt-worker's hip wrap and rope harness",
+   "kit": "a shallow round iron salt pan as wide as his arm is long, a short-handled flatting hammer, one cannonball in a rope net at the hip",
+   "variant": "flatting hammer, iron pan",
+   "work": "Smithing: beats a red-hot cannonball out flat in widening rings; bowls the finished pan along on its rim to the salt beds",
+   "palette": [
+    [
+     "faded violet",
+     "#6b3fa0"
+    ],
+    [
+     "salt white",
+     "#efe9dc"
+    ],
+    [
+     "rope tan",
+     "#b98d57"
+    ]
+   ],
+   "pose": "Ambling forward in a big rolling stride, one sandalled foot lifting, he bowls a wide, hammer-dimpled iron pan along upright on its rim like a hoop. His left palm guides its top edge, his right hand swings the short flatting hammer loosely at his thigh, the netted cannonball bumping his hip, belly forward, tired eyes crinkled in a shy, hopeful smile.",
+   "shape": "walk or stride",
+   "setting": "In the morning, in blowing dust, at the stranded scrimshaw pans: a shipwreck in the desert, ivory rib minarets, rimmed salt pans, turquoise painted planks.",
+   "faces": [
+    "Mild, sleepy half-smile, green-gold eyes soft and a little far away, ear tufts drooping",
+    "Broad, proud grin pushing his white cheek ruff out wide, eyes bright and crinkled",
+    "Heavy brows low, jaw set, fangs just bared, green-gold eyes hard and suddenly a soldier's",
+    "Ruff puffed to twice its size, eyes huge and round, ear tufts bolt upright, lips wobbling"
+   ]
+  },
+  {
+   "id": "catkin-man--smithing-5",
+   "name": "Indochinese-Tiger Iron-Applause Smith",
+   "twist": "a smith who cannot finish so much as a hinge without a curtain call, so he forged a pair of iron hands to clap for him whenever the company refuses to",
+   "personality": "Smug, theatrical and shamelessly charming; needles everybody until they laugh, and counts the laugh as applause.",
+   "archetypes": [
+    "smug tease",
+    "showman"
+   ],
+   "changed": "",
+   "face": "a tiger's head with deep orange fur, narrow broken black stripes, a white muzzle and brows, a small brass ring in the right ear and half-lidded golden eyes; no hair",
+   "bodyText": "bara furry build, enormous shoulders and chest, thick arms filling his sleeves, sculpted abs and a tight waist under plain cloth, deep orange striped fur with a lighter ivory chest, a long striped tail",
+   "heightCm": 190,
+   "clothes": "a plain moss-green linen shirt buttoned to the collarbones and tucked in tight, long sleeves snug on the arms, a cream neckerchief, fitted brick-red wool breeches, whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a simple hide belt, worn brown work boots",
+   "clothingSubtype": "plain workshop shirt and breeches",
+   "kit": "a hand-long iron clapper shaped as two hinged open hands on a short handle, a small hammer tucked at the back of the belt",
+   "variant": "hinged iron clapping-hands",
+   "work": "Smithing: forges a hinge knuckle round a pin; snaps the finished joint open and shut with a flourish",
+   "palette": [
+    [
+     "moss green",
+     "#6f8a3c"
+    ],
+    [
+     "brick red",
+     "#8c3f2b"
+    ],
+    [
+     "cream",
+     "#f0e2bd"
+    ]
+   ],
+   "pose": "Standing with boots planted wide and hips cocked, chest tipped toward the viewer, he cups his right hand behind one striped ear as if begging for louder cheers. His left hand holds the iron clapping-hands out at hip height, its two metal palms pressed together. Tail curled high, one brow raised, golden eyes half-lidded over an insufferable smirk.",
+   "shape": "power stance",
+   "setting": "At night by candlelight, in the whispering dome: a pale blue dome moulded with white plaster ears and open mouths, listening horns on stands, silver candle branches.",
+   "faces": [
+    "Half-lidded golden eyes, one white brow raised, a small knowing smirk",
+    "Dazzling stage grin with every fang on show, chin up, brass earring swinging",
+    "Smirk gone, brows crashed together, fangs bared, ears flat, golden eyes burning",
+    "Stripes bunched up in horror, eyes enormous, whiskers sprung out, mouth hanging open as if booed"
+   ]
+  }
+ ],
+ "tokens": 11096,
+ "secs": 104
+}

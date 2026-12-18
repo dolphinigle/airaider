@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 caught-spear belly guard, one fist closed on a thrown spear (brace or block); 2 fishing a satchel out of a beast's den with a hooked falx, mead horn held level (kneel or crouch); 3 one-man dawn parade with an empty helmet under his arm (walk or stride); 4 fish-bill blade run through a shield, soup bowl held clear (thrust or lunge); 5 knotting a grudge cord round his sabre's hilt (sit); 6 crooked sword batting a glazed tile to pieces (side swing). No shape repeats. Table-heavy lean is avoided; thrust is kept once, because the soup bowl makes it a new picture. Scenery hidden: a protector, a burglar, a parade, a bored supper, a quiet grudge, a trick."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--single-weapon-1",
+   "name": "Nordic Given-Away-Armour Knight",
+   "twist": "a grey hedge knight who has given his shining armour away, one piece at a time, to green recruits who needed it more, and now fights winter battles in a single shoulder plate and a fur loincloth",
+   "personality": "gruff, stubborn and gallant; barks at every recruit's footwork and quietly checks that his old armour still fits them",
+   "archetypes": [
+    "old hand",
+    "knight in shining armor"
+   ],
+   "changed": "",
+   "face": "a Nordic face in his fifties, fair wind-reddened skin, a broad twice-broken nose, deep-set pale blue eyes, heavy brow, swept-back iron-grey hair and a thick braided grey beard",
+   "bodyText": "musclegut build, big muscles with a big round belly, massive shoulders and thick thighs; fair skin bare almost everywhere, grey hair over his chest and belly",
+   "heightCm": 181,
+   "clothes": "one mirror-bright steel shoulder plate strapped across his bare hairy chest by a royal blue belt, a short white fox-fur loincloth under a wide belt, one polished steel greave, fur-topped boots, bare belly and thighs",
+   "clothingSubtype": "knightly plate remnants with a fur loincloth",
+   "kit": "a straight knightly sword with a walrus-ivory hilt, a caught bone-tipped spear",
+   "variant": "walrus-ivory-hilted sword",
+   "work": "Negotiation: plants his sword point-down between two quarrelling sides, then pushes their hands together over the pommel",
+   "palette": [
+    [
+     "mirror steel",
+     "#c3ccd6"
+    ],
+    [
+     "royal blue",
+     "#2746a0"
+    ],
+    [
+     "fox-fur white",
+     "#efe9dc"
+    ]
+   ],
+   "pose": "Feet skidding wide and knees bent, he has stopped a bone-tipped spear in flight, his left fist clenched round its shaft a hand's width from his bare round belly. His right hand holds the ivory-hilted sword low and out to the side, point forward. Chin down, he glares from under his brow with one corner of his mouth lifting.",
+   "shape": "brace or block",
+   "setting": "At night by firelight, in dusty blown snow, in the frost camp: hide huts, great bone tent poles, bone fetishes, war drums, painted poles.",
+   "faces": [
+    "level, weathered stare, beard still, one grey brow slightly raised",
+    "broad proud grin splitting the braided beard, eyes creased",
+    "brow crashed down, teeth bared in a barked order, nostrils wide",
+    "eyes round, mouth fallen open in his beard, cheeks red with embarrassed pride"
+   ]
+  },
+  {
+   "id": "northerner-man--single-weapon-2",
+   "name": "Nordic Midnight-Regent Den Burglar",
+   "twist": "a mead-happy burglar who calls himself the Midnight Regent of Winter, whispers dreadful dooms at sleeping beasts while he robs their dens, and turns stone sober the moment it is a comrade he has to fetch out",
+   "personality": "theatrical, flirtatious and merrily drunk; a terrible dark lord and a very dependable friend",
+   "archetypes": [
+    "chuunibyou villain",
+    "yottadere"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair skin flushed pink over the nose, high sharp cheekbones, long straight nose, one ice-blue and one amber eye ringed in smudged black paint, long loose white-blond hair, short blond stubble",
+   "bodyText": "hunk build, tall with broad shoulders, full chest and a defined stomach; fair skin, blond hair across his bare chest and down his stomach",
+   "heightCm": 190,
+   "clothes": "a costume of doom: a black raven-feather mantle with a towering collar, worn open over his bare hairy chest, a crown of black-lacquered antlers, a wide violet sash belt with silver moons, fitted black wool breeches, tall fur-cuffed boots",
+   "clothingSubtype": "dark winter lord stage costume",
+   "kit": "a one-handed falx with an inward-hooked blade, a silver-rimmed mead horn, a stolen travelling satchel",
+   "variant": "one-handed hooked falx",
+   "work": "Roguery: hooks a purse off a peg with the falx tip, then slides it silently down the blade into his mantle",
+   "palette": [
+    [
+     "raven black",
+     "#1b1a24"
+    ],
+    [
+     "midnight violet",
+     "#5a2f8c"
+    ],
+    [
+     "moon silver",
+     "#c9cfdb"
+    ]
+   ],
+   "pose": "Crouched low on the balls of his feet, one knee nearly on the ground, he stretches his right arm far out to the side and lifts a fat travelling satchel by its strap on the falx's hooked tip. His left hand holds the mead horn perfectly level by his chest. His face is turned to the viewer with a wicked, tipsy smirk.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in dusty blown snow, in the snow wastes: a cave in a drift, gnawed bones, claw-marked trees, huge tracks across the ice.",
+   "faces": [
+    "heavy-lidded, lofty look down his nose, cheeks faintly pink",
+    "crooked villain's grin, painted amber eye gleaming, cheeks flushed",
+    "suddenly sober, jaw set, both mismatched eyes cold and steady",
+    "antler crown slipping sideways, eyes huge, mouth a wobbling line, blushing to the ears"
+   ]
+  },
+  {
+   "id": "northerner-man--single-weapon-3",
+   "name": "Nordic Empty-Helmet Parade Captain",
+   "twist": "a jarl's bouncing youngest son who finds every living soldier too slouching for his standards, and so parades at dawn with empty helmets, praises their posture, and gives each one a better rank than his own lieutenants",
+   "personality": "loud, tireless and sunny, and a shameless snob about everyone he meets; leads from the front because nobody else keeps up",
+   "archetypes": [
+    "genki",
+    "snob"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair rosy skin, round freckled cheeks, a short upturned nose, bright green eyes, thick copper-red hair cropped at the sides and a neatly combed copper moustache and short beard",
+   "bodyText": "musclegut build, big muscles with a big round belly, barrel chest, heavy arms and thick legs; fair freckled skin, copper hair on his forearms and at his open collar",
+   "heightCm": 187,
+   "clothes": "a plain oatmeal wool jacket cut short at the waist and buttoned snug over his round belly, sleeves rolled to the elbow, a plain brown belt, fitted moss-green wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and well-brushed brown boots",
+   "clothingSubtype": "plain northern wool, immaculately kept",
+   "kit": "a straight side-sword with finger rings and a crab-claw guard, an empty iron helmet",
+   "variant": "crab-claw-guard side-sword",
+   "work": "Leadership: straightens a row of shields with his palm, then marches down the line tapping each one with his sword",
+   "palette": [
+    [
+     "oatmeal wool",
+     "#d8c7a3"
+    ],
+    [
+     "moss green",
+     "#5c6b34"
+    ],
+    [
+     "copper red",
+     "#b4552a"
+    ]
+   ],
+   "pose": "Mid-march toward the viewer, left knee lifted high and toe pointed, belly and chest pushed proudly out, he holds the side-sword upright before his right shoulder in a crisp salute. His left arm hugs an empty iron helmet against his ribs. His chin is up, and he beams with his brows raised.",
+   "shape": "walk or stride",
+   "setting": "At dawn, in gloom, in the puppet castle: deserted stone guard posts, empty armour on the floor, hanging threads of dark light.",
+   "faces": [
+    "chin lifted, bright appraising eyes, moustache perfectly level",
+    "huge toothy beam, freckled cheeks bunched, brows high",
+    "nose wrinkled in outrage, brows knotted, mouth open mid-shout",
+    "eyes popping, moustache askew, face as red as his hair"
+   ]
+  },
+  {
+   "id": "northerner-man--single-weapon-4",
+   "name": "Nordic Own-Funeral-Feast Cook",
+   "twist": "a sneering cook who prepares his own funeral feast before every battle, has had to come back and eat it himself thirty times so far, and finds fault with the seasoning each time",
+   "personality": "dry, scornful and quite unafraid; insults your palate, your stance and your odds, then saves you the best portion",
+   "archetypes": [
+    "hinedere",
+    "death seeker"
+   ],
+   "changed": "",
+   "face": "a Nordic face, very fair skin, long narrow jaw, a straight high-bridged nose, hooded grey eyes with dark shadows beneath them, a thin scar through the upper lip, ash-brown hair tied in a loose wet knot, clean-shaven",
+   "bodyText": "bara build, huge chest and shoulders, thick arms and hard sculpted abs; very fair smooth skin bare from throat to hips, old pale scars across the ribs",
+   "heightCm": 189,
+   "clothes": "catfolk festival dress: a tiny sleeveless coral silk vest hanging wide open off his bare chest, a braided gold cord with small round bells low on his hips, loose sea-green silk trousers slit open up both thighs, bare feet with ankle wraps",
+   "clothingSubtype": "catfolk silks, open-chested",
+   "kit": "a sword made from a swordfish's long bill with a cord-wrapped grip, a small glazed soup bowl",
+   "variant": "swordfish-bill sword",
+   "work": "Cooking: fillets a fish in one long pull of the blade, then tastes the broth from the bowl and adds one pinch of salt",
+   "palette": [
+    [
+     "coral silk",
+     "#e8674f"
+    ],
+    [
+     "sea green",
+     "#2f8f83"
+    ],
+    [
+     "bell gold",
+     "#d9a93a"
+    ]
+   ],
+   "pose": "In a deep, lazy lunge, front bare foot planted and back leg long, he has driven the swordfish-bill blade straight through a round wooden shield, its pale tip out the far side. His left hand holds the full soup bowl up behind him at ear height, perfectly level. His bare chest is wide open, his lip curled in a bored sneer.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in rain, in the market arcade: broad stone arches, folded stall shades overhead, wet flagstones. One painted round shield.",
+   "faces": [
+    "hooded, unimpressed stare, mouth flat",
+    "lopsided scornful grin, one brow arched, scarred lip lifted",
+    "cold narrow glare, jaw tight, lip curled off his teeth",
+    "sneer collapsed, grey eyes wide, pink creeping over pale cheeks"
+   ]
+  },
+  {
+   "id": "northerner-man--single-weapon-5",
+   "name": "Slavic Knot-for-Knot Nettle Gatherer",
+   "twist": "a herb gatherer who says yes to everyone's chores with a mild smile, ties a knot in a red cord for each one nobody thanked him for, and repays them all exactly, knot for knot, with nettles in the right man's towel",
+   "personality": "soft-voiced, obliging and endlessly patient; forgets nothing at all",
+   "archetypes": [
+    "doormat",
+    "vengeful"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair cool-toned skin, broad high cheekbones, a soft rounded nose, slightly slanted hazel eyes with long dark lashes, straight chestnut hair in a chin-length cut, light stubble",
+   "bodyText": "hunk build, broad shoulders, firm full chest, trim waist and strong thighs; fair skin, a light dusting of chestnut hair between the pectorals",
+   "heightCm": 185,
+   "clothes": "a skintight sleeveless cream doeskin vest laced down the front and open to the breastbone, skintight nettle-green hide breeches laced up the outer thighs with skin showing between the laces, linen forearm wraps, bare feet",
+   "clothingSubtype": "laced hide forester's wear",
+   "kit": "a karabela sabre with an eagle-head hilt, a long knotted red cord, a small bundle of nettles tucked in the belt",
+   "variant": "eagle-hilted karabela",
+   "work": "Nature: strips nettle stems between gloved fingers, then twists the fibres into cord against his thigh",
+   "palette": [
+    [
+     "nettle green",
+     "#3f7a3a"
+    ],
+    [
+     "doeskin cream",
+     "#e6d3b1"
+    ],
+    [
+     "cord red",
+     "#c2202e"
+    ]
+   ],
+   "pose": "Sitting on the edge of a stone slab, one bare foot on the floor and the other heel hooked up on the slab, he holds the bare karabela upright between his thighs, point down. Both hands pull a fresh knot tight in the red cord wound round its eagle-head hilt. Head slightly bowed, he looks up at the viewer with a small, sweet, unsettling smile.",
+   "shape": "sit",
+   "setting": "At noon, in cold air, in the gladiators' baths: barrel vault, red painted fighters on cracked ochre plaster, long sunken pool, bronze scrapers, stone slabs.",
+   "faces": [
+    "mild, obliging look, lips softly closed, head a little lowered",
+    "sweet wide grin that leaves the hazel eyes watchful",
+    "smile gone, unblinking flat stare from under dark lashes",
+    "mouth open, brows shot up, ears and cheeks scarlet at being thanked"
+   ]
+  },
+  {
+   "id": "northerner-man--single-weapon-6",
+   "name": "Slavic Crooked-Sword Smith Recruit",
+   "twist": "a beaming smith recruit who apologises to everyone for the crooked sword he forged, cheerfully loses every practice bout with it, and has told nobody that he put the bend there on purpose",
+   "personality": "eager, humble and hard-working on the surface, and patiently two moves ahead underneath; truly does want the medal",
+   "archetypes": [
+    "earnest rookie",
+    "schemer"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair skin smudged with soot, wide flat cheekbones, a strong square jaw, a blunt nose, clever dark brown eyes, short tousled wheat-blond hair and thick blond brows",
+   "bodyText": "bara build, massive chest and shoulders, thick smith's forearms and sculpted abs; a young adult man, fair skin, blond hair over his chest and down his abs",
+   "heightCm": 183,
+   "clothes": "a waist-length mustard wool infantry jacket with pewter frogging, flung open over his bare hairy chest and abs, a plum neckcloth, fitted white uniform breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and black knee boots",
+   "clothingSubtype": "open infantry uniform",
+   "kit": "a one-handed sword with a sharp crooked kink halfway along its blade",
+   "variant": "kink-bladed sword",
+   "work": "Smithing: hammers the glowing blade over the anvil's edge, then sights along it and taps the kink a hair further",
+   "palette": [
+    [
+     "mustard wool",
+     "#d39a1e"
+    ],
+    [
+     "plum",
+     "#6b2450"
+    ],
+    [
+     "pewter",
+     "#8d9196"
+    ]
+   ],
+   "pose": "Hips and shoulders twisted through a full level swing, weight rolling onto his bent front leg, he bats a glossy scarlet roof tile out of the air with the crooked blade in his right fist, the tile cracking apart against the kink. His left arm is flung back for balance, palm open, jacket flying. He grins with one knowing eye narrowed.",
+   "shape": "side swing",
+   "setting": "In the afternoon, in rain, in the glazing shed: open timber shed, stacks of shiny scarlet, teal and gold roof tiles, dripping glaze tubs, a dragon-shaped ridge piece.",
+   "faces": [
+    "open, attentive look, brows up, soot on one cheek",
+    "dazzling eager grin, one eye slightly narrowed",
+    "jaw clenched, blond brows low, dark eyes sharp and calculating",
+    "caught out: eyes wide, stiff guilty smile, face bright red"
+   ]
+  }
+ ],
+ "tokens": 11804,
+ "secs": 110
+}

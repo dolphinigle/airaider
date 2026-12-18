@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN:"
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--elemental-1",
+   "name": "Slavic Cinder-Lunged Muster Chief",
+   "twist": "a round, giggling muster chief who breathed in a burning city for three days and lived, and has been blowing it back out through an orc bone pipe ever since, at anyone who gives him half a reason",
+   "personality": "gleeful, wry and frightening; shares his last crust with his squad, then laughs himself breathless in the middle of a killing",
+   "archetypes": [
+    "psycho",
+    "tough survivor"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair, wind-reddened skin, full round cheeks, a broad flat-bridged nose, pale grey eyes ringed with soot, a small burn scar on the chin, cropped ash-blond hair and a thick drooping moustache",
+   "bodyText": "chubby build, a big soft belly, full cheeks, heavy round arms and little visible muscle, fair skin smudged with soot at the throat and forearms, no body hair",
+   "heightCm": 187,
+   "clothes": "a plain mustard wool orc warband tunic, belted tight under the big belly and fastened with bone toggles, its sleeves rolled to the elbow, a soot-black hide collar, loose black wool trousers, hide shin wraps and heavy hobnailed boots",
+   "clothingSubtype": "plain orcish warband uniform",
+   "kit": "a long carved bone pipe with a wide smouldering bowl, a hide pouch of cinders on the belt",
+   "variant": "cinder-blowing bone pipe",
+   "work": "Leadership: walks the muster line tugging straps tight, then jabs the pipe stem at each man to send him to his post",
+   "palette": [
+    [
+     "orc mustard",
+     "#b08a2e"
+    ],
+    [
+     "soot black",
+     "#2b2627"
+    ],
+    [
+     "old bone",
+     "#d9cdb0"
+    ]
+   ],
+   "pose": "Deep in a belly-first lunge, front knee bent and back leg straight, he holds the long bone pipe to his lips with his right hand and blows a roaring cone of glowing cinders into a masked vampire in a black tailcoat, whose chest crumbles to ash. His left hand grips the vampire's lapel. His eyes are wide with glee.",
+   "shape": "thrust or lunge",
+   "setting": "At night by candlelight, in ashfall, in the red-moon ballroom: a red moon, black banners, bats, open coffins, blood-red candles.",
+   "faces": [
+    "heavy-lidded and amused, a thread of grey smoke leaving one corner of his mouth",
+    "a huge gap-toothed grin under the moustache, cheeks bunched, eyes glittering",
+    "chin lowered, teeth bared and glowing faintly orange behind them, pale eyes fixed and cold",
+    "cheeks puffed out and eyes bulging, a burst of soot coughed over his own moustache"
+   ]
+  },
+  {
+   "id": "northerner-man--elemental-2",
+   "name": "Nordic Cobble-Flail Smiling Cuirassier",
+   "twist": "the last man of a sworn order that died holding one well, who still guards any well he camps beside, and beams like a host at a feast while he asks trespassers to leave once",
+   "personality": "sunny, courteous and unbending; jokes all day, keeps every article of a creed nobody else is alive to keep, and never says why he does not sleep",
+   "archetypes": [
+    "stepford smiler",
+    "crusader"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair, rain-flushed skin, a long straight nose, a strong cleft chin, bright sea-green eyes with tired shadows beneath them, a short copper beard and wet copper hair combed back",
+   "bodyText": "hunk build, broad shoulders, full chest, narrow waist and defined abs, fair skin with copper hair across the chest and down the stomach",
+   "heightCm": 182,
+   "clothes": "a waist-short teal cavalry jacket with cream facings and copper buttons, hanging open over a bare wet chest, a polished copper gorget at the collarbones, tight cream riding breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and tall brown cavalry boots",
+   "clothingSubtype": "western cavalry uniform worn open",
+   "kit": "a long iron chain with a wooden grip, its head a clump of mossy cobblestones held together by earth magic",
+   "variant": "cobblestone chain flail",
+   "work": "Intimidation: rolls a cobblestone slowly across his knuckles, then closes his fist and lets the gravel trickle out while he smiles",
+   "palette": [
+    [
+     "cavalry teal",
+     "#12566a"
+    ],
+    [
+     "bright copper",
+     "#b5652e"
+    ],
+    [
+     "breeches cream",
+     "#efe6d2"
+    ]
+   ],
+   "pose": "Twisting hard through the hips with his weight on the bent front leg, he sweeps the chain flail level at waist height, both hands on the wooden grip. The clump of mossy cobbles smashes a raider's round shield into splinters. His open jacket flies back from his wet chest, and his bright smile never reaches his tired eyes.",
+   "shape": "side swing",
+   "setting": "At dusk, in rain, in the fort yard by the well: a deep round well under a shingled roof, a wet rope, mossy stones, stacked buckets.",
+   "faces": [
+    "a pleasant fixed smile, brows relaxed, the eyes above it tired and far too still",
+    "a dazzling wide grin with one brow raised, rain beading in the copper beard",
+    "the smile gone flat and tight, jaw clenched, green eyes hard and burning",
+    "the smile slipping sideways, brows shot up, cheeks red, caught with wet eyes"
+   ]
+  },
+  {
+   "id": "northerner-man--elemental-3",
+   "name": "Slavic Amber-Static Crown Borrower",
+   "twist": "a prize vaulter who means to be a prince by thirty and practises for it in borrowed crowns, but whose amber magic makes every bit of treasure in reach cling to him the moment he blushes",
+   "personality": "friendly, driven and always counting the next rung; can plan ten years ahead, and cannot survive one kind word without turning scarlet",
+   "archetypes": [
+    "hajidere",
+    "ambitious"
+   ],
+   "changed": "",
+   "face": "a Slavic face with fair skin flushed pink over broad high cheekbones, a short straight nose with a light dusting of freckles, hazel-gold eyes, full lips, a clean-shaven square jaw and thick honey-brown hair standing up with static",
+   "bodyText": "hunk build, a vaulter's wide shoulders, deep chest, sharp abs and powerful thighs, fair skin with a light trail of brown hair on the chest and below the navel",
+   "heightCm": 183,
+   "clothes": "low-slung violet silk desert trousers slit open from hip to ankle to show the thighs, a wide turquoise bead collar on a bare chest, a narrow tooled hide belt low on the hips, gold bands on both upper arms, flat desert sandals",
+   "clothingSubtype": "revealing desert dancer's silks",
+   "kit": "a fist-sized polished amber globe on a short bronze handle, a strip of fox fur tied to the belt, a borrowed gold crown",
+   "variant": "amber static globe",
+   "work": "Athletics: springs over a vaulting bar with one hand down, then lands and chalks his palms for the next height",
+   "palette": [
+    [
+     "glowing amber",
+     "#e08a1e"
+    ],
+    [
+     "royal violet",
+     "#5b2a7a"
+    ],
+    [
+     "bead turquoise",
+     "#2aa79b"
+    ]
+   ],
+   "pose": "Caught from behind and twisting round at the waist to look back over his left shoulder, weight on one leg, he steadies a too-large gold crown on his head with his right hand. His left hand clutches the crackling amber globe to his chest. Coins, a goblet and a necklace cling to his bare back and thigh. He is blushing hard.",
+   "shape": "turn",
+   "setting": "At dawn, in thin fog, in the dragon's hoard: a black cavern, dunes of gold coins, cups and crowns, half-melted columns, a huge shed claw.",
+   "faces": [
+    "a polite, measuring look with lips closed, a few stray hairs floating upward",
+    "a confident lopsided grin, chin lifted as if already crowned, a coin stuck to his cheek",
+    "brows drawn low and jaw set, small gold sparks crackling through his raised hair",
+    "scarlet to the ears, mouth open with no words, every hair standing straight on end"
+   ]
+  },
+  {
+   "id": "northerner-man--elemental-4",
+   "name": "Nordic Ink-Lifting Archive Charmer",
+   "twist": "a water-mage thief who lifts the ink clean off secret charts and carries it out in a bottle, and who is so openly fond of everyone that the clerks he robs hold the lamp for him",
+   "personality": "warm, easy and silver-tongued; hugs his marks, means every compliment, and steals from them anyway",
+   "archetypes": [
+    "deredere",
+    "smooth talker"
+   ],
+   "changed": "",
+   "face": "a Nordic face with very fair, cold-pinked skin, a high-bridged nose, dimples in both cheeks, warm dark-blue eyes, a smooth strong jaw and long pale-blond hair in one thick braid with small copper rings",
+   "bodyText": "bara build, massive chest, thick arms, broad back and sculpted abs pressing through the fitted hide, very fair smooth skin with no body hair",
+   "heightCm": 185,
+   "clothes": "a high-necked wine-red hide jerkin laced skin-close down both sides, long fitted sleeves with knotwork-stamped cuffs, a small reindeer-fur collar, the jerkin ending at the waist, tight reindeer-cream hide breeches whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and fur-topped laced boots",
+   "clothingSubtype": "body-hugging Nordic laced hide",
+   "kit": "a slim whalebone stylus, a small round glass ink bottle, an unrolled paper chart of plain blue lines",
+   "variant": "ink-lifting whalebone stylus",
+   "work": "Roguery: draws the ink off a page with the stylus tip, then corks it in the bottle and rolls the blank sheet back up",
+   "palette": [
+    [
+     "northern wine",
+     "#6b1f33"
+    ],
+    [
+     "reindeer cream",
+     "#cdb797"
+    ],
+    [
+     "stolen ink blue",
+     "#1d3b8f"
+    ]
+   ],
+   "pose": "Down on one knee over the unrolled chart, his broad back curved and his braid slipping forward, he lifts the whalebone stylus in his right hand and draws a long glossy ribbon of blue ink up off the paper. His left hand holds the glass bottle beneath the ribbon's curling end. Half the chart is already blank. He glances up with a dimpled smile.",
+   "shape": "kneel or crouch",
+   "setting": "In the morning, in snowfall, in the cracked rain archive: a broken-roofed stone hall, warped paper aqueduct charts, blue beads, porcelain overflow mouths.",
+   "faces": [
+    "soft open gaze, lips just parted, as if you were the best company he has had all week",
+    "a full dimpled grin with one brow lifted, sure you have already said yes",
+    "the warmth gone, blue eyes narrowed and level, jaw tight above the fur collar",
+    "brows high and cheeks pink, a splash of blue ink dripping from the end of his nose"
+   ]
+  },
+  {
+   "id": "northerner-man--elemental-5",
+   "name": "Nordic Candle-Drill Mongoose Master",
+   "twist": "a stage beast-master who drills his fingertip flames and his mongoose to the same strict count, and will not let a curtain rise until all five flames have stood level, because one leaning flame once cost him a theatre",
+   "personality": "calm, exacting and grave; corrects everyone's posture, his own first, and reads a warning in every draught, spilled salt and crooked hat",
+   "archetypes": [
+    "superstitious",
+    "disciplinarian"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair rosy skin, full round cheeks, a small upturned nose, a soft double chin, pale ice-blue eyes lined in dark kohl, white-blond brows and short white-blond hair curled neatly at the temples",
+   "bodyText": "chubby build, a big soft belly, full cheeks, plump chest and thick soft arms with little visible muscle, fair rosy skin, no body hair",
+   "heightCm": 181,
+   "clothes": "a desert fire-king's stage costume: a short sleeveless peacock-green brocade vest open over the bare belly, a broad gilt collar, a brass crown of flame points, gilt wrist cuffs, snug saffron silk trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape, and rose-pink curled slippers",
+   "clothingSubtype": "desert fire-king opera costume",
+   "kit": "a long-handled brass candle snuffer, a small trained mongoose with a rose-pink ribbon collar",
+   "variant": "fingertip flames, brass snuffer",
+   "work": "Animal Handling: raises one finger to bring the mongoose upright, then rewards it with a morsel from his palm",
+   "palette": [
+    [
+     "stage saffron",
+     "#f0b21f"
+    ],
+    [
+     "peacock green",
+     "#0c7a5a"
+    ],
+    [
+     "slipper rose",
+     "#d9577e"
+    ]
+   ],
+   "pose": "Stretched out on his side, propped on his left elbow with his soft belly spilling forward and slippered ankles crossed, he holds up his right hand with a small flame standing on each fingertip. Four burn straight and the fifth leans. The snuffer lies against his hip, and the mongoose stands stiffly upright before him. He studies the crooked flame, one brow raised.",
+   "shape": "recline or lie",
+   "setting": "At noon, in clear weather, in the opera house: tiers of red velvet boxes, a painted curtain of clouds, rows of empty seats. A long velvet bench.",
+   "faces": [
+    "composed and level, lips pressed together, kohl-lined eyes inspecting you for faults",
+    "a small proud grin dimpling his round cheeks, chin raised beneath the brass crown",
+    "white brows drawn hard together, nostrils flared, a stern unblinking stare",
+    "kohl-lined eyes huge and mouth a round O, brass crown tipped crooked, cheeks bright red"
+   ]
+  },
+  {
+   "id": "northerner-man--elemental-6",
+   "name": "Nordic Hailstone-Kicking Weather Showman",
+   "twist": "a travelling storm-caller who tells every crowd that luck, glory and his own act are all a swindle, then kicks a hailstone the size of a man's head through the target and bows until they throw money",
+   "personality": "grand in gesture and dry as dust in speech; believes in nothing but a full purse and the half-second when the whole crowd gasps",
+   "archetypes": [
+    "showman",
+    "cynic"
+   ],
+   "changed": "",
+   "face": "a Nordic face with fair weathered skin, a long crooked nose, deep creases beside the mouth, hooded slate-grey eyes, a dark-blond full beard tied with straw cord and dark-blond hair in a high topknot",
+   "bodyText": "bara build, huge shoulders and chest, thick thighs and a hard flat stomach under the cloth, fair weathered skin with dark-blond hair on the forearms and at the open collar",
+   "heightCm": 187,
+   "clothes": "a plain slate-grey Chinese cross-collared cotton jacket, sleeves tied back to the elbow, a wide persimmon cloth waist sash knotted at the side, loose straw-coloured trousers bound tight from knee to ankle with grey wraps, flat black cloth kicking shoes",
+   "clothingSubtype": "plain Chinese kickball player's cottons",
+   "kit": "a head-sized rough white hailstone, a small drawstring coin bag tied to the sash",
+   "variant": "kicked giant hailstone",
+   "work": "Nature: holds a wet palm up to read the wind, then splits a hailstone and counts its rings to judge the next storm",
+   "palette": [
+    [
+     "persimmon sash",
+     "#d4552a"
+    ],
+    [
+     "slate cotton",
+     "#5f6b75"
+    ],
+    [
+     "pale straw",
+     "#e6dca8"
+    ]
+   ],
+   "pose": "High in mid-air, his heavy body tipped nearly sideways, he scissors his legs, and his right foot strikes the giant hailstone square, its frost bursting off in a white ring. His left knee is tucked, his left arm is flung wide for balance and his right hand is spread in a showman's flourish. His face is utterly bored.",
+   "shape": "leap",
+   "setting": "In the afternoon, in a storm, in the horseshoe yard: walls covered in nailed horseshoes, a ring of five anvils on stumps, a leaf-shaped bellows.",
+   "faces": [
+    "hooded eyes half shut, one corner of the mouth pulled down, wholly unimpressed",
+    "a broad stage grin through the beard, one brow arched high for the back row",
+    "grey eyes narrowed to slits, crooked nose wrinkled, teeth set in the beard",
+    "jaw dropped and brows leaping, topknot knocked askew, crushed ice caught in his beard"
+   ]
+  }
+ ],
+ "tokens": 10685,
+ "secs": 99
+}

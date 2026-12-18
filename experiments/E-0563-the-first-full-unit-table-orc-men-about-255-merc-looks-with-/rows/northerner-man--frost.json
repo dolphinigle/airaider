@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 ruin scholar heaving a maul made of a frozen ale cask at the top of its swing (overhead); 2 self-declared winter demon, hand over one eye, ice-clawed arm flung out (cast or channel); 3 calm binder in scale armour dragging a press bar round over an ice-clasped tome (haul carry or drag); 4 sweet, unwilling envoy on the floor cutting a name out of a contract with an ice letter knife (sit); 5 silent gull hermit driving an ice-bladed oar forward over a nest of eggs (thrust or lunge); 6 smiling serenader, boot up, playing an ice-stringed balalaika (power stance). No shape repeats. Lean, the table's fullest shape, is avoided. Without the scenery they read as a brawl, a boast, a labour, a secret, a discipline and a love song."
+ ],
+ "rows": [
+  {
+   "id": "northerner-man--frost-1",
+   "name": "Nordic Frozen-Cask Ruin Toaster",
+   "twist": "a roaring ruin scholar who reads the last unpaid tavern bills of dead cities, swears he will settle every one, and pays whatever comes to collect with a cask of ale frozen solid on a stick",
+   "personality": "Loud, jolly and far cleverer than he looks; tells wonderful history, a third of it invented to see who nods along.",
+   "archetypes": [
+    "boisterous bruiser",
+    "trickster"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair wind-reddened skin, a broad twice-broken nose, freckles across heavy cheekbones, bright green eyes, a thick copper moustache braided at both ends, copper hair in a short messy topknot",
+   "bodyText": "hunk build, broad shoulders, deep chest and thick arms filling out every seam of his tunic, narrow waist, fair freckled skin showing at the neck and hands",
+   "heightCm": 188,
+   "clothes": "a moss-green wool tunic laced tight down both sides so it hugs chest and waist, long close sleeves bound at the wrist with amber cord, a wide brown hide belt, fitted dark hide breeches, knee boots wrapped in cord",
+   "clothingSubtype": "close-laced Viking traveller's wool",
+   "kit": "a long ash-hafted maul whose head is an iron-hooped oak cask burst open by frozen amber ale, jagged ice jutting from both ends; a drinking horn and a roll of old parchment on his belt",
+   "variant": "frozen ale-cask maul",
+   "work": "Lore: holds a cracked clay tablet up to the lamp and squints along its lines; slaps his thigh and scratches the find onto parchment",
+   "palette": [
+    [
+     "ale amber",
+     "#c9862a"
+    ],
+    [
+     "moss green",
+     "#4d6b38"
+    ],
+    [
+     "pale frost",
+     "#cfe6ea"
+    ]
+   ],
+   "pose": "Feet planted wide, knees bent, chest open, he holds the cask maul at the very top of its swing, right hand high under the icy head, left hand at the end of the haft. His torso is twisted to the right, tunic stretched tight across his chest. He grins with all his teeth, one eyebrow cocked.",
+   "shape": "overhead",
+   "setting": "At dawn, in dusty air, in the flooded ruins: sunken streets of a fallen city, glistening pools, acid-eaten wood, dripping ooze.",
+   "faces": [
+    "one eyebrow slightly raised, moustache tilted over a half-smile, green eyes on the viewer",
+    "a huge open grin under the braided moustache, cheeks bunched, eyes bright with mischief",
+    "brows slammed down, nose wrinkled, teeth bared beneath the moustache, eyes hard on the viewer",
+    "eyes popping, mouth a round hole, moustache braids sticking out sideways, freckled cheeks bright red"
+   ]
+  },
+  {
+   "id": "northerner-man--frost-2",
+   "name": "Slavic Nine-Coat Winter Demon",
+   "twist": "a cheerful deserter from nine regiments who proclaims that the demon of the Last Winter is sealed in his left arm, and walks out on any army whose officers ask him to sign for it",
+   "personality": "Theatrical, breezy and impossible to command; every sneeze is a seal weakening, every open gate is an invitation.",
+   "archetypes": [
+    "chuunibyou",
+    "free spirit"
+   ],
+   "changed": "",
+   "face": "a Slavic face, very pale skin, wide high cheekbones, a snub nose, one grey eye and one ice-white eye, shaggy black hair with a white forelock, black stubble on a strong round jaw",
+   "bodyText": "musclegut build, big muscles with a big round belly pushing out between the open coat fronts, thick arms, very pale smooth hairless chest",
+   "heightCm": 181,
+   "clothes": "a plum-crimson hussar jacket with tarnished gold frogging, worn wide open over his bare chest and belly, the left sleeve torn off at the shoulder; a short fur-edged officer's cape with mismatched brass regimental buttons; high-waisted black cavalry breeches with a gold side stripe, tall black riding boots",
+   "clothingSubtype": "deserter hussar, open military",
+   "kit": "his bare left arm wrapped in unravelling linen bandages and cased from elbow to fingertips in a huge gauntlet of violet-white ice with long hooked claws",
+   "variant": "ice demon-claw gauntlet",
+   "work": "Intimidation: slowly unwinds one turn of bandage before a captive's eyes; clutches his own wrist and staggers as if the arm were pulling free",
+   "palette": [
+    [
+     "plum crimson",
+     "#701f40"
+    ],
+    [
+     "tarnished gold",
+     "#b8964a"
+    ],
+    [
+     "violet ice",
+     "#c8ccf0"
+    ]
+   ],
+   "pose": "Weight on his bent back leg, belly and chest thrust proudly forward, he flings his left arm straight out at shoulder height, ice claws spread wide and frost streaming from the fingertips. His right hand is spread over his face, the ice-white eye glaring between two fingers. Loose bandages and cape whip back, mouth curled in a wild smile.",
+   "shape": "cast or channel",
+   "setting": "In the afternoon, in gloom, in the sealed field citadel: a quarantine fort of enormous lime-white doors, pale sealed windows, black drop handles.",
+   "faces": [
+    "chin lowered, white forelock over one brow, a knowing smirk, mismatched eyes fixed on the viewer",
+    "head thrown slightly back, a broad triumphant grin, both eyes gleaming at the viewer",
+    "white eye wide and grey eye narrowed, lips drawn back from clenched teeth, brows sharp",
+    "mouth wobbling open, both eyes huge, forelock standing on end, pale cheeks blazing pink"
+   ]
+  },
+  {
+   "id": "northerner-man--frost-3",
+   "name": "Nordic Captain's-Every-Word Binder",
+   "twist": "a company bookbinder who writes down everything his captain says, coughs and orders alike, binds it in iron and ice, and follows the newest volume to the letter without ever raising his pulse",
+   "personality": "Slow, cool and utterly obedient; shrugs at sieges, but will correct anyone who misquotes the captain.",
+   "archetypes": [
+    "blind loyalist",
+    "cool guy"
+   ],
+   "changed": "",
+   "face": "a Nordic face, fair ruddy skin, a long straight nose, heavy-lidded pale blue eyes, a deep scar through the left eyebrow, wheat-blond hair shaved at the sides and combed straight back, a full square-cut blond beard",
+   "bodyText": "musclegut build, big muscles with a big round belly, massive forearms and shoulders, fair ruddy skin, blond hair thick over the chest and belly where the armour hangs open",
+   "heightCm": 187,
+   "clothes": "a sleeveless vest of black iron scales hanging open over his bare hairy chest and belly, a single riveted iron pauldron on the right shoulder, iron forearm guards over oxblood hide, a broad oxblood belt with gilt studs, heavy dark wool trousers with iron knee plates, thick boots",
+   "clothingSubtype": "open scale armour with one pauldron",
+   "kit": "a huge iron-cornered tome clasped shut in clear ice on a length of chain; a long iron press bar; a bone folder and a spool of waxed thread at his belt",
+   "variant": "ice-clasped chained tome",
+   "work": "Crafting: pulls waxed thread tight through a folded stack of pages; lays his palm on the finished cover until clasps of ice close over its edge",
+   "palette": [
+    [
+     "black iron",
+     "#2d3137"
+    ],
+    [
+     "oxblood",
+     "#7c2a24"
+    ],
+    [
+     "gilt cream",
+     "#e6d3a0"
+    ]
+   ],
+   "pose": "Body leaning far back, heels dug in and belly pushed forward, he drags the long iron press bar toward himself with both fists, right above left, forearms corded and shoulders swollen. The chained tome hangs from his belt against his left hip, frost smoking off its clasps. His face is perfectly bored, heavy lids half lowered.",
+   "shape": "haul carry or drag",
+   "setting": "In the morning, in fog, in the bindery: black iron screw presses, red and blue leather book spines, marbled papers on strings. One press holds a frosted book.",
+   "faces": [
+    "heavy lids half lowered, mouth level in the blond beard, scarred brow relaxed, eyes on the viewer",
+    "one corner of the mouth lifted into a slow sure grin, chin up, eyes calm on the viewer",
+    "scarred brow pressed low, jaw set hard under the beard, a cold flat stare at the viewer",
+    "heavy lids suddenly wide open, beard dropped with the jaw, a blush climbing above it"
+   ]
+  },
+  {
+   "id": "northerner-man--frost-4",
+   "name": "Slavic Name-Cutting Unwilling Envoy",
+   "twist": "a contract envoy who has begged to be sent home since his first day, and stays only to cut one beloved scout's name out of every dangerous contract, along with the fingers of anyone who writes it back in",
+   "personality": "Sighing, gentle and soft-spoken until the scout is mentioned; then just as gentle, and terrifying.",
+   "archetypes": [
+    "reluctant hero",
+    "yandere"
+   ],
+   "changed": "",
+   "face": "a Slavic face, milk-pale skin, broad cheekbones, soft full lips, a small mole under the left eye, drowsy amber eyes with dark shadows beneath them, ash-brown hair falling in loose waves to the jaw, clean-shaven",
+   "bodyText": "bara build, huge rounded chest, sculpted abs, thick bare thighs and heavy arms, milk-pale smooth hairless skin on show almost everywhere",
+   "heightCm": 181,
+   "clothes": "a cropped cream sheepskin vest with poppy-red embroidery, open over his bare chest and abs; very short fitted dark-green wool breeches edged with cream fur and cut high on the thigh; a red woven garter round the right thigh, red-laced felt boots to mid-calf",
+   "clothingSubtype": "skimpy embroidered winter folk dress",
+   "kit": "a slender letter knife of clear ice, long as a stiletto, with a red-corded grip; a blank contract sheet with a red wax seal; a small locket on a cord at his neck",
+   "variant": "ice letter knife",
+   "work": "Negotiation: slides a contract back across the table with one fingertip; smiles softly as frost creeps from his hand over the wet ink",
+   "palette": [
+    [
+     "poppy red",
+     "#c9322d"
+    ],
+    [
+     "sheepskin cream",
+     "#efe6d4"
+    ],
+    [
+     "fir green",
+     "#2a5c50"
+    ]
+   ],
+   "pose": "Sitting on the floor, left knee drawn up, right leg stretched long, big shoulders slumped. His left hand holds the contract flat against his raised thigh while his right draws the ice letter knife delicately through the sheet, a small strip curling loose. Head tilted, he gazes up from under his hair with a tender, sleepless smile.",
+   "shape": "sit",
+   "setting": "At noon, in the cold, in the notice passage: walls layered in pinned blank papers, red wax seals, torn corners, a hand-shaped signpost, an ink stand.",
+   "faces": [
+    "tired amber eyes on the viewer, lips parted in a small sigh, hair loose across one cheek",
+    "a warm confident grin, head tilted, amber eyes glowing a little too brightly at the viewer",
+    "face gone still, smile vanished, amber eyes wide and unblinking, jaw tight",
+    "hair mussed, lips pressed in a wavering line, eyes round, blushing hard up to the ears"
+   ]
+  },
+  {
+   "id": "northerner-man--frost-5",
+   "name": "Slavic Nest-Stepping Gull Hermit",
+   "twist": "a cliff hermit who raises orphaned gulls and has fought off nine egg-raiding crews in total silence, without waking a single nesting bird or cracking one egg",
+   "personality": "Still, grave and endlessly patient; grieves over each lost chick for a season and never mentions it.",
+   "archetypes": [
+    "zen master",
+    "the stoic"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair weathered skin, a high-bridged hooked nose, hollow cheeks under broad cheekbones, calm deep-set slate-blue eyes, dark brown hair in one long braid, a short dark beard with a grey streak at the chin",
+   "bodyText": "hunk build, wide shoulders, hard square chest, defined abs and long strong legs, fair weathered skin, dark hair across the chest and down the belly",
+   "heightCm": 190,
+   "clothes": "bare-chested under a narrow slate-blue wool stole crossed at the back and knotted on the left shoulder, a rust-coral woven belt, loose oatmeal linen trousers slit open from hip to knee and tied at the shin, bare feet, a cord of white feathers round one upper arm",
+   "clothingSubtype": "bare-chested shore hermit's linen",
+   "kit": "a weathered long-handled boat oar whose blade is sheathed in a broad leaf-shaped edge of pale blue ice; a small feed pouch at his belt",
+   "variant": "ice-bladed boat oar",
+   "work": "Animal Handling: holds out a sliver of fish on an open palm without moving; binds a splint to a gull's wing with two slow turns of thread",
+   "palette": [
+    [
+     "sea slate",
+     "#4b6878"
+    ],
+    [
+     "oatmeal linen",
+     "#d8c8a8"
+    ],
+    [
+     "rust coral",
+     "#c8684a"
+    ]
+   ],
+   "pose": "In a long low lunge, front knee bent deep, back leg stretched straight on the ball of a bare foot, he drives the oar forward at chest height, left hand leading on the shaft, right hand at the butt by his hip. The ice blade reaches far ahead. His braid streams behind him, his chest is taut, his face completely calm.",
+   "shape": "thrust or lunge",
+   "setting": "At dusk, in clear weather, at the sea cliffs: a sheltered high shelf, gulls banking into the wind. A nest of speckled eggs lies on the rock.",
+   "faces": [
+    "slate-blue eyes level on the viewer, mouth relaxed in the short beard, brow perfectly smooth",
+    "a quiet sure grin creasing the hollow cheeks, eyes warm and steady on the viewer",
+    "brows drawn down a little, eyes cold as slate, lips pressed thin, nostrils flared",
+    "one white feather stuck in his beard, eyes wide, mouth slightly open, colour high on his cheekbones"
+   ]
+  },
+  {
+   "id": "northerner-man--frost-6",
+   "name": "Slavic One-Song Balalaika Suitor",
+   "twist": "a serenader drilled for ten years by a sea cult to sing a single hymn, who now sings it as a love song to everyone he meets with only the name changed, and forgets each name by breakfast",
+   "personality": "Smooth, warm and curiously empty; pays the same three compliments in the same order and never stops smiling.",
+   "archetypes": [
+    "casanova",
+    "brainwashed"
+   ],
+   "changed": "",
+   "face": "a Slavic face, fair rosy skin, wide smooth cheekbones, deep dimples, a straight short nose, long-lashed glassy sea-green eyes, honey-gold hair in a thick side-swept wave, clean-shaven with a cleft chin",
+   "bodyText": "bara build, massive chest and shoulders straining plain cloth, sculpted abs faintly shaping the jacket, thick thighs, fair rosy skin showing at the face, throat and hands",
+   "heightCm": 182,
+   "clothes": "a plain indigo catfolk boatman's jacket cut short at the waist, high-collared and closed to the throat with round brass bell toggles; fitted marigold-brown wool trousers whose crotch area bulges, hiding a large genital inside it, smooth and rounded, never outlining its shape; a narrow mint-green neck cord with one small bell, soft split-toed boots",
+   "clothingSubtype": "plain catfolk boatman's dress",
+   "kit": "a big three-cornered wooden balalaika strung with three glowing threads of ice, frost flowers spreading over its soundboard",
+   "variant": "ice-stringed balalaika",
+   "work": "Artistry: breathes on a peg and draws a new string of ice out between finger and thumb; plucks it with his head tilted and the same smile",
+   "palette": [
+    [
+     "night indigo",
+     "#333f7c"
+    ],
+    [
+     "marigold brown",
+     "#b97a2c"
+    ],
+    [
+     "mint",
+     "#93c9a8"
+    ]
+   ],
+   "pose": "Standing tall and open, right boot planted up high, left leg straight, hips square to the front. He holds the balalaika up across his chest, left hand on its neck, right fingers spread over the ice strings as frost petals drift off them. His head is tipped in invitation, dimples deep, smile perfect, sea-green eyes a little too empty.",
+   "shape": "power stance",
+   "setting": "At night, by lamplight, in dusty air, in the fishing village: nets, eyes in every window, warped stone, violet glow. An upturned boat and a lantern.",
+   "faces": [
+    "a fixed pleasant smile, dimples showing, glassy sea-green eyes resting on the viewer",
+    "a dazzling confident grin, one brow lifted, gold hair falling over the temple, eyes on the viewer",
+    "the smile frozen in place while the brows drop, teeth set, sea-green eyes suddenly sharp",
+    "smile slipped crooked, eyes blinking wide and truly awake, rosy cheeks gone scarlet"
+   ]
+  }
+ ],
+ "tokens": 12371,
+ "secs": 112
+}

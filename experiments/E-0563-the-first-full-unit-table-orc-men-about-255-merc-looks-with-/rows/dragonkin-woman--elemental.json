@@ -1,0 +1,261 @@
+{
+ "plan": [
+  "PLAN: 1 wax-mage gang broker sweeping a seal-headed mace low, red wax setting round a raider's boots (side swing). 2 lava surgeon raising a molten thread off her obsidian lancet to eat through a sword (cast or channel). 3 cook glancing back, a globe of soup floating above her spoon (turn). 4 chilli-chewing thief blowing a kiss of flame at a shield (thrust or lunge). 5 flushed glass artist heaving a branch of lightning-glass out of the earth (haul carry or drag). 6 noblewoman standing perfectly still in her own private snowfall, snow leopard at her side (power stance). No shape repeats in the group. Four of the six are the table's least-used shapes, and there is no overhead. With the scenery hidden they read as a street brawl, a cruel experiment, a flirtation, a fiery robbery, hard labour and stillness."
+ ],
+ "rows": [
+  {
+   "id": "dragonkin-woman--elemental-1",
+   "name": "Wax-Sealing Gang Broker",
+   "twist": "a back-alley gang's truce-broker who trusts no handshake, checks every seal twice, and sets liars to the floor in red wax until they tell her crew the truth",
+   "personality": "Cocky, twitchy and quick to swing; suspects every kindness, and would take a blade for any of her crew.",
+   "archetypes": [
+    "delinquent",
+    "paranoid"
+   ],
+   "changed": "",
+   "face": "a sharp, narrow face with warm beige skin, a nicked left eyebrow, wary amber slit-pupilled eyes, a small plaster strip across the nose, short choppy black hair with a red underlayer, two straight charcoal horns swept back, a few dark red scales on the cheekbones",
+   "bodyText": "slender build, long-limbed and wiry with a narrow waist and small bust; lean bare forearms, a few dark red scales at the wrists, a slim charcoal dragon tail with a red underside",
+   "heightCm": 175,
+   "clothes": "a plain charcoal wool guild-runner's uniform worn badly: a short high-collared jacket with brass hooks half undone over a white linen shirt, sleeves shoved to the elbows, straight charcoal trousers held by a wide hide belt, scuffed ankle boots, a wax-red neckerchief",
+   "clothingSubtype": "plain guild-runner uniform worn delinquent-style",
+   "kit": "a short brass mace with a broad flat seal for a head, sticks of red sealing wax in a belt loop, a rolled contract tied with cord at the hip",
+   "variant": "seal-headed wax mace",
+   "work": "Negotiation: pours a pool of wax onto a contract, then leans her weight on the brass seal and lifts it to check the print",
+   "palette": [
+    [
+     "charcoal wool",
+     "#3a3d45"
+    ],
+    [
+     "sealing-wax red",
+     "#b3202a"
+    ],
+    [
+     "worn brass",
+     "#c49a3c"
+    ]
+   ],
+   "pose": "Twisting low through the hips with her weight on a bent front leg, she sweeps the brass seal mace level at shin height in both hands. A thick ribbon of molten red wax streams off its head and sets hard around an armoured raider's boots. Her tail whips out behind her, her teeth bared in a crooked grin, her eyes wide and wary.",
+   "shape": "side swing",
+   "setting": "At dusk, in drifting dust, in the empty chapel: candles burning on bare stone, claw marks across the old pews, thin mist.",
+   "faces": [
+    "chin tucked, narrowed amber eyes sizing up the viewer, mouth flat",
+    "a cocky lopsided grin with one fang showing, nicked eyebrow raised",
+    "brows slammed down, teeth clenched, scaled cheekbones tight with anger",
+    "eyes huge, cheeks red, shoulders hunched up to her ears, mouth a wobbling line"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--elemental-2",
+   "name": "Lava-Lancet Quack Genius",
+   "twist": "a company surgeon convinced that lava cures everything, who sneers at each patient for being too dull to appreciate it, and has tested every dose on her own arm first",
+   "personality": "Condescending, brilliant and reckless; insults you all the way through saving your life.",
+   "archetypes": [
+    "hinedere",
+    "mad scientist"
+   ],
+   "changed": "",
+   "face": "a heart-shaped face with pale ash-toned skin, heavy-lidded molten orange eyes with dark smudges beneath, a beauty mark under the lip, messy ash-white hair in a loose knot, thick curling black horns with glowing orange cracks, a few black scales along the temples",
+   "bodyText": "curvy build with a full bust, a defined waist and wide hips; bare midriff, thighs and shoulders, small healed burn marks up the left forearm, black scales over the hips, a thick black dragon tail cracked with orange",
+   "heightCm": 176,
+   "clothes": "a cropped bone-white surgeon's coat slipping off both shoulders, scorched at the hem, over a tight black hide bodice cut low that ends under the ribs, very short black hide shorts laced at the hips, one thigh strap of little vials, strapped sandals to the knee",
+   "clothingSubtype": "skimpy scorched surgeon",
+   "kit": "a long obsidian lancet with a bone handle, round brass-rimmed spectacles pushed up on the head, stoppered clay vials on the thigh strap",
+   "variant": "obsidian lava lancet",
+   "work": "Doctor: draws a bead of lava up on the lancet tip, then seals a wound's edge in one slow stroke",
+   "palette": [
+    [
+     "bone white",
+     "#e6dfcf"
+    ],
+    [
+     "obsidian black",
+     "#1c1a22"
+    ],
+    [
+     "lava orange",
+     "#f0601c"
+    ]
+   ],
+   "pose": "Back arched and one hip thrown out, she lifts the obsidian lancet before her in her right hand like a conductor. A glowing thread of lava climbs from the ground past its tip and coils round a raider's outstretched sword, the blade sagging as it melts. Her left hand rests on her bare waist, and she smirks with lit-up orange eyes.",
+   "shape": "cast or channel",
+   "setting": "At night by lantern, rain on the high windows, in the war map room: a sunken floor of coloured sand mountains, tiny lead armies, a timber viewing balcony.",
+   "faces": [
+    "heavy-lidded and bored, one brow arched, chin lifted",
+    "a smug, gleaming grin, orange eyes bright with a new idea",
+    "lip curled in contempt, eyes narrowed, horn cracks glowing hotter",
+    "spectacles fallen crooked onto her nose, cheeks burning pink, mouth open in protest"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--elemental-3",
+   "name": "Floating-Soup Wedding Planner",
+   "twist": "a water-mage cook who serves soup in floating globes just out of reach, has picked the wedding flowers by the second spoonful, and drops the globe in the lap of anyone who says he needs time to think",
+   "personality": "Playful, unhurried and shamelessly smitten; teases everyone, and means every word about the wedding.",
+   "archetypes": [
+    "tease",
+    "kekkondere"
+   ],
+   "changed": "",
+   "face": "a soft oval face with honey-tan skin, round dimpled cheeks, sly leaf-green slit-pupilled eyes, full lips, long wavy chestnut hair in a thick side braid, smooth cream-coloured horns curving up like a lyre, a few pale green scales beside the eyes",
+   "bodyText": "voluptuous build with a very full bust, soft waist and broad round hips, all covered and closely outlined; honey-tan hands, pale green scales on the knuckles, a plump leaf-green dragon tail with a cream underside",
+   "heightCm": 178,
+   "clothes": "a butter-yellow fine-wool dress fitted close from a high buttoned neck to the knee, long tight sleeves, a leaf-green laced waist-cincher, a narrow cream linen half-apron, thick green hose, soft brown ankle boots",
+   "clothingSubtype": "body-hugging camp-kitchen dress",
+   "kit": "a long olivewood spoon, a second matching spoon tied to her belt with a cherry-red ribbon, a small posy of white wildflowers tucked in the braid",
+   "variant": "olivewood soup spoon",
+   "work": "Cooking: stirs the broth in mid-air with a circling spoon, then tips a floating globe into a waiting bowl",
+   "palette": [
+    [
+     "butter yellow",
+     "#edc85a"
+    ],
+    [
+     "leaf green",
+     "#5c8f45"
+    ],
+    [
+     "cherry ribbon",
+     "#c93a4b"
+    ]
+   ],
+   "pose": "Seen from behind with her weight on one hip, she turns to look back over her right shoulder with a sly dimpled smile. Her right hand holds the olivewood spoon out to the side, a melon-sized globe of golden soup floating above it with noodles and herbs drifting inside. Her left hand smooths the cherry ribbon at her belt, her tail curled in a hook.",
+   "shape": "turn",
+   "setting": "At noon, in clear weather, in the roadside camp above a wagon road: a canvas awning against a grassy bank, a small cookfire, an iron pot.",
+   "faces": [
+    "a soft knowing half-smile, green eyes lidded, head tilted",
+    "a broad dimpled grin, one eyebrow lifted in a dare",
+    "lips pressed thin, eyes cold and level, the dimples gone",
+    "both cheeks scarlet, eyes round, one hand pressed to her open mouth"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--elemental-4",
+   "name": "Chilli-Kiss Larder Thief",
+   "twist": "a heartbreaker who seduces her way into noble kitchens, chews a hot chilli to blow her kisses as fire, and leaves with the roast for whoever is hungriest at camp and never with the host",
+   "personality": "Silken, merry and always hungry; loves everybody for one evening and feeds them for a week.",
+   "archetypes": [
+    "casanova",
+    "foodie"
+   ],
+   "changed": "",
+   "face": "a fine-boned face with deep bronze skin, high cheekbones, long-lashed turquoise slit-pupilled eyes, a gold ring in one nostril, glossy lips, a sleek chin-length bob of copper-red hair, slim turquoise horns sweeping out sideways with gold caps, a few turquoise scales down the neck",
+   "bodyText": "slender build with a long flat stomach, small high bust and long dancer's legs; bare bronze midriff, back and thighs, turquoise scales tracing the ribs, a long thin turquoise dragon tail with a gold ring near the tip",
+   "heightCm": 173,
+   "clothes": "a small turquoise brocade halter bodice with a deep front opening and bare back, fitted cream hide shorts under an open hip-slung turquoise silk skirt split to the waist on both sides, gold arm rings, soft cream thief's boots to mid-calf",
+   "clothingSubtype": "revealing silk-clad seducer thief",
+   "kit": "a long string of dried red chillies, a ring of skeleton keys at the hip, a small roast ham in a net bag on the belt",
+   "variant": "chilli flame breath",
+   "work": "Roguery: works a thin pick in a larder lock, then slips a ham off its hook into the net bag",
+   "palette": [
+    [
+     "turquoise silk",
+     "#1fa6a0"
+    ],
+    [
+     "chilli red",
+     "#d8321f"
+    ],
+    [
+     "cream gold",
+     "#f0cf7c"
+    ]
+   ],
+   "pose": "Deep in a long lunge, bare front thigh bent and back leg stretched straight, she leans in with her right palm flat beneath her lips, blowing a kiss. A roaring plume of scarlet fire pours off her fingertips and breaks over a knight's raised shield, its rim glowing red. Her left hand trails the chilli string behind her, one turquoise eye winking.",
+   "shape": "thrust or lunge",
+   "setting": "In the morning, in light ashfall, inside the heraldry of a vast shield: geometric enamel hills, heavy iron edging, large flat animal crests.",
+   "faces": [
+    "a smooth half-lidded gaze, glossy lips just parted",
+    "a dazzling grin with a red chilli held between her teeth",
+    "eyes hard, jaw set, a curl of smoke at her lips",
+    "cheeks puffed and crimson, eyes watering, a tiny flame escaping her mouth"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--elemental-5",
+   "name": "Lightning-Glass Grave Sculptor",
+   "twist": "a glass artist who plants old spears in a storm, digs up the branching glass the lightning leaves behind, and lusts openly after every broad back in the company in the flattest voice anyone has ever heard",
+   "personality": "Dry as dust and permanently overheated; jokes flatly through disaster, then goes red-eyed and silent in a fight until nothing stands.",
+   "archetypes": [
+    "deadpan snarker",
+    "berserker"
+   ],
+   "changed": "",
+   "face": "a full-cheeked face with fair skin always flushed deep pink across the cheeks and nose, half-closed violet slit-pupilled eyes, parted full lips, damp plum-dark hair in a high ponytail with loose strands, jagged blue-grey horns forked like lightning, a few blue scales on the brow",
+   "bodyText": "curvy build with a heavy bust, firm waist, round hips and strong thighs; flushed skin and beads of sweat at the open collar, branching pale lightning scars on the neck, a sturdy storm-blue dragon tail with a ridged spine",
+   "heightCm": 171,
+   "clothes": "a wine-plum glasswright's guild uniform cut very close: a double-buttoned short tunic straining across the bust with the collar and top buttons undone to show cleavage, tight storm-blue breeches, a broad hide belt, heavy thigh-high brown boots, long hide work gloves",
+   "clothingSubtype": "body-hugging glasswright's guild uniform",
+   "kit": "long copper-jawed glass tongs, a short digging trowel on the belt, a soft brush tucked behind the belt buckle",
+   "variant": "copper-jawed glass tongs",
+   "work": "Artistry: brushes the soil off a spur of lightning-glass, then grinds its edge smooth with wet sand",
+   "palette": [
+    [
+     "wine plum",
+     "#5b2340"
+    ],
+    [
+     "storm blue",
+     "#4d6f9c"
+    ],
+    [
+     "smoky sea glass",
+     "#a7c7b0"
+    ]
+   ],
+   "pose": "Leaning far back on her heels with thick thighs straining, she hauls on the long copper tongs with both gloved hands. A branching, antler-like trunk of smoky green glass as tall as her waist comes up out of the split earth, soil crumbling off it. Her tail is braced behind her, her face flushed and sweating under a flat, half-lidded stare.",
+   "shape": "haul carry or drag",
+   "setting": "In the afternoon, under storm clouds, in the field of spears: rusted spears standing upright among scarlet poppies, split shields, a toppled war chariot.",
+   "faces": [
+    "flushed cheeks, half-closed violet eyes, a perfectly flat mouth",
+    "still flushed, one corner of the mouth hooked into a hungry, confident grin",
+    "flushed dark, eyes glowing red, jaw clenched, hair strands across her face",
+    "flushed to the horns, eyes popped wide, biting her lower lip"
+   ]
+  },
+  {
+   "id": "dragonkin-woman--elemental-6",
+   "name": "Private-Snowfall Leopard Duchess",
+   "twist": "a ransomed duchess who keeps a small silent snowfall around herself wherever she goes, tames wild beasts by waiting for them to bow first, and buries to the neck anyone who raises his voice in it",
+   "personality": "Serene, imperious and impossible to hurry; expects the best cushion, and steps in front of the weak without a word.",
+   "archetypes": [
+    "zen master",
+    "ojou-sama"
+   ],
+   "changed": "",
+   "face": "a regal long face with porcelain skin, calm pale lilac slit-pupilled eyes, straight dark brows, a small composed mouth, floor-sweeping silver-blonde hair in a looped crown braid with the rest loose, tall spiralling white horns hung with a silver chain, a few pearly scales on the forehead",
+   "bodyText": "voluptuous build with a very full bust, tightly laced waist and lush hips; porcelain shoulders and one thigh bare, pearly scales on the collarbones, a long white dragon tail tufted with silver fur at the end",
+   "heightCm": 174,
+   "clothes": "a floor-length ivory deer-hide gown laced skintight down both sides from bust to hip, a straight boned neckline leaving the shoulders bare, one high slit up the left thigh, long glacial-blue hide gloves above the elbow, a silver girdle chain, white heeled boots",
+   "clothingSubtype": "skintight laced noble gown",
+   "kit": "a white horsehair whisk with a pale jade handle, a snow leopard companion with a silver collar",
+   "variant": "jade-handled snow whisk",
+   "work": "Animal Handling: holds an open palm still before a snarling beast, then combs its ruff with slow strokes",
+   "palette": [
+    [
+     "ivory hide",
+     "#f2efe6"
+    ],
+    [
+     "glacial blue",
+     "#a9cfe3"
+    ],
+    [
+     "dusky lilac",
+     "#8d86b8"
+    ]
+   ],
+   "pose": "Standing tall and utterly still with one hip settled and her bare thigh through the slit, she holds her left palm upturned at chest height as soft snow falls in a narrow column around her alone. Her right hand lets the jade whisk hang at her side. A snow leopard sits against her leg with its head bowed, her face calm and faintly amused.",
+   "shape": "power stance",
+   "setting": "At dawn, in gloom, in the reclaimed temple: new candles on old stone, candle rings on the floor, a worn altar, cracked columns.",
+   "faces": [
+    "perfectly composed, lilac eyes level, snowflakes caught on her lashes",
+    "a slow superior smile, chin raised, one brow lifted",
+    "eyes like ice, mouth a thin line, frost creeping along her horns",
+    "porcelain cheeks suddenly rose pink, eyes wide, a clump of snow on her head"
+   ]
+  }
+ ],
+ "tokens": 10602,
+ "secs": 97
+}
